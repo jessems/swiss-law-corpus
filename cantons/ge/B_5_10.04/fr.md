@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173790/fr"
+version: "2010-06-03"
+source: "https://www.lexfind.ch/tolv/173791/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ e) les remplaçantes et remplaçants.
 
 Chapitre II Conditions générales de travail
 Art. 1A (11) Autorité compétente
-1 La conseillère ou le conseiller d'Etat chargé du département de l’instruction publique, de la culture et du sport (17) (ci-après : département) est l'autorité compétente pour la catégorie
+1 La conseillère ou le conseiller d'Etat chargé du département de l’instruction publique, de la culture et du sport (18) (ci-après : département) est l'autorité compétente pour la catégorie
 des fonctionnaires sous sa responsabilité.
 2 La directrice ou le directeur de l'établissement scolaire de rattachement est l'autorité compétente pour les autres catégories de personnel sous sa responsabilité. L'engagement et
 l'augmentation du taux d'activité peuvent être soumis à l'accord du secrétaire général ou de la secrétaire générale par la conseillère ou le conseiller d'Etat chargé du département.
@@ -162,18 +162,18 @@ Art. 21 Exécution du travail
 1 Les membres du corps enseignant se doivent de remplir tous les devoirs de leur fonction consciencieusement et avec diligence.
 2 Ils se doivent de respecter leur horaire de travail.
 3 Ils se doivent d’assumer personnellement leur travail et de s’abstenir de toute occupation étrangère au service pendant les heures de travail.
-Art. 21A(12) Utilisation des ressources informatiques
-1 Le personnel de l'instruction publique qui dispose de l'accès à un poste de travail informatique, à Internet ou à un compte de messagerie électronique doit utiliser ces ressources
-informatiques à des fins professionnelles.
+Art. 21A Utilisation du téléphone et des ressources informatiques (19)
+1 Le personnel de l'instruction publique qui dispose de l'accès à un téléphone, à un poste de travail informatique, à Internet, à un compte de messagerie ou à tout autre outil de
+communication électronique mis à disposition par l'Etat doit utiliser ces ressources à des fins professionnelles.(19)
 2 Leur utilisation à titre privé n'est tolérée que si elle est minime en temps et en fréquence, qu'elle n'entraîne qu'une utilisation négligeable des ressources informatiques, qu'elle ne
 compromet ni n'entrave l'activité professionnelle ou celle du service, qu'elle ne relève pas d'une activité lucrative privée, et qu'elle n'est ni illicite, ni contraire à la bienséance ou à la
 décence.
 3 Toute propagande politique ou religieuse est interdite.
 4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
 5 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
-un accès au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département, son secrétaire général ou toute autorité judiciaire. Ces
-mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.
-6 Le collège des secrétaires généraux précise par voie de directive l'utilisation par les membres du personnel des ressources informatiques et les mesures de contrôle y relatives.
+un accès à la liste des appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département ou son secrétaire
+général. Ces mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(19)
+6 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les membres du personnel et les mesures de contrôle y relatives. (19)
 
 Art. 22 Absences
 1 Un membre du corps enseignant empêché de se présenter à son lieu de travail à l’heure prescrite doit en informer le plus tôt possible son supérieur direct et justifier son absence.
@@ -291,8 +291,8 @@ Art. 30 Congé maternité
 1 En cas de maternité, l’intéressée a droit à un congé avec traitement plein pour son accouchement pour autant qu’elle exerce une activité faisant l’objet d’une rétribution mensuelle.
 2 La durée de ce congé est fixée :
 a) pendant les 6 premiers mois, à 3 semaines. Demeurent réservées les dispositions de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité, du
-25 septembre 1952, et de la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005;(2)
 
+25 septembre 1952, et de la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005;(2)
 b) au-delà du 6 e mois, à 20 semaines.
 3 Le jour de l’accouchement est compté dans la période de congé maternité.
 4 Si, pour des raisons médicales attestées par le médecin-conseil de l'Etat, l'absence doit durer plus de 20 semaines, les dispositions relatives à la maladie sont applicables dès le
@@ -371,8 +371,8 @@ mesure d'éloignement ou une résiliation pour motif fondé au sens de l'article
 personnel enseignant dans le délai imparti.
 Art. 40A(7) Résiliation en temps inopportun
 1 Les articles 336c et 336d du code des obligations sont applicables par analogie, sous réserve de l'alinéa 2.
-2 Après l'accouchement, le délai de protection de la mère est de 20 semaines.
 
+2 Après l'accouchement, le délai de protection de la mère est de 20 semaines.
 3 Les cas de révocation, selon l'article 130, alinéa 1, lettre c, chiffre 5, de la loi sur l'instruction publique, et de résiliation pour motif fondé (période probatoire), avec effet immédiat,
 demeurent réservés. (7)
 Art. 40B(7) Proposition de réintégration faite par l'autorité de recours
@@ -436,8 +436,7 @@ Elle doit comprendre au moins la directrice ou le directeur de l’école, une r
 concernées de l’école et un expert du domaine d’enseignement extérieur aux écoles. La commission comprend si possible au moins une personne du sexe sous-représenté.
 2 La représentante ou le représentant du corps enseignant veille en particulier au déroulement régulier de la procédure et vérifie si la candidate ou le candidat est titulaire des titres
 exigés.
-Art. 51B(10) Caractère officiel des commissions
-Les commissions instituées par le présent chapitre sont pour le surplus régies par les dispositions de la loi concernant les membres des commissions officielles, du 24 septembre 1965.
+Art. 51B(17)
 
 Chapitre III Domicile
 Art. 52(11) Domicile et résidence
@@ -1087,7 +1086,9 @@ a. : 48, 50
 14. n.t. : 31/2, 33/4
 15. n. : 30A; n.t. : 29/1c
 16. n.t. : 4/3, 65, 80, 97, 111
-17. n.t. : rectification selon 7C/1, B 2 05 (1A/1)
+17. a. : 51B
+18. n.t. : rectification selon 7C/1, B 2 05 (1A/1)
+19. n.t. : 21A (note), 21A/1, 21A/5, 21A/6
 
 21.04.2004 29.04.2004
 
@@ -1109,4 +1110,6 @@ a. : 48, 50
 18.12.2008 01.01.2009
 01.04.2009 09.04.2009
 29.04.2009 07.05.2009
+10.03.2010 01.06.2010
 18.05.2010 18.05.2010
+26.05.2010 03.06.2010
