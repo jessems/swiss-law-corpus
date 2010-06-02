@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.01"
 title: "Règlement sur l’organisation et le personnel de la prison"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176205/fr"
+version: "2010-06-03"
+source: "https://www.lexfind.ch/tolv/176206/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31492"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 30 septembre 1985
 (Entrée en vigueur : 15 octobre 1985)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu les articles 1 et 33 de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984 (ci-après : loi),
+vu les articles 1 et 33 de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984 (ci-après : la loi),
 arrête :
 
 Chapitre I Dispositions générales
@@ -86,19 +86,19 @@ d) de communiquer des renseignements à l’intention d’un détenu ou de sa pa
 e) de favoriser un détenu, les membres de sa famille, son avocat ou toute autre personne désireuse d’entrer en contact avec lui;
 f) d’utiliser dans son intérêt, les services d’un détenu;
 g) d’user de la force sans y être contraint.
-Art. 9A (6) Utilisation des ressources informatiques
-1 Le fonctionnaire qui dispose de l'accès à un poste de travail informatique, à Internet ou à un compte de messagerie électronique doit utiliser ces ressources informatiques à des fins
-professionnelles.
+Art. 9A Utilisation du téléphone et des ressources informatiques (10)
+1 Le personnel de la fonction publique qui dispose de l'accès à un téléphone, à un poste de travail informatique, à Internet, à un compte de messagerie ou à tout autre outil de
+communication électronique mis à disposition par l'Etat doit utiliser ces ressources à des fins professionnelles.(10)
 2 Leur utilisation à titre privé n'est tolérée que si elle est minime en temps et en fréquence, qu'elle n'entraîne qu'une utilisation négligeable des ressources informatiques, qu'elle ne
 compromet ni n'entrave l'activité professionnelle ou celle du service, qu'elle ne relève pas d'une activité lucrative privée, et qu'elle n'est ni illicite, ni contraire à la bienséance ou à la
 décence.
 3 Toute propagande politique ou religieuse est interdite.
 4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
 5 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
-un accès au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département, son secrétaire général ou toute autorité judiciaire. Ces
-mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.
+un accès à la liste des appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département ou son secrétaire
+général. Ces mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(10)
 
-6 Le collège des secrétaires généraux précise par voie de directive l'utilisation par les membres du personnel des ressources informatiques et les mesures de contrôle y relatives.
+6 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les membres du personnel et les mesures de contrôle y relatives. (10)
 
 Chapitre III Obligations et droits des surveillantes et des gardiens
 Art. 10 Formation
@@ -240,8 +240,10 @@ Entrée en vigueur
 16.02.2010
 
 18.05.2010
+26.05.2010
 
 18.05.2010
+03.06.2010
 
 Modifications :
 1. n.t. : 5/1, 29/d
@@ -255,3 +257,4 @@ Modifications :
 n.t. : 28;
 a. : 29/c (d. : 29/d >> 29/c)
 9. n.t. : rectification selon 7C/1, B 2 05 (7, 29A/1)
+10. n.t. : 9A (note), 9A/1, 9A/5, 9A/6
