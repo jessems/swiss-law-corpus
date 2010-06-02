@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.01"
 title: "Règlement d'application de la loi sur la police"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/179322/fr"
+version: "2010-06-03"
+source: "https://www.lexfind.ch/tolv/179324/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31799"
 format: "pdf"
 ---
@@ -111,21 +111,30 @@ Art. 16 Procédure
 La procédure est réglée par la loi et les ordres de service.
 
 Chapitre VIII Ressources informatiques
-Art. 17 Utilisation des ressources informatiques
-1 Le fonctionnaire de police qui dispose de l'accès à un poste de travail informatique, à Internet ou à un compte de messagerie électronique doit utiliser ces ressources informatiques à
-des fins professionnelles.
+Art. 17 Utilisation du téléphone et des ressources informatiques (4)
+1 Le fonctionnaire de police qui dispose de l'accès à un téléphone, à un poste de travail informatique, à Internet, à un compte de messagerie ou à tout autre outil de communication
+électronique mis à disposition par l'Etat doit utiliser ces ressources à des fins professionnelles.(4)
 2 Leur utilisation à titre privé n'est tolérée que si elle est minime en temps et en fréquence, qu'elle n'entraîne qu'une utilisation négligeable des ressources informatiques, qu'elle ne
 compromet ni n'entrave l'activité professionnelle ou celle du service, qu'elle ne relève pas d'une activité lucrative privée, et qu'elle n'est ni illicite, ni contraire à la bienséance ou à la
 décence.
 3 Toute propagande politique ou religieuse est interdite.
 4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
-5 Lorsque les intérêts prépondérants de l'Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l'exigent, des contrôles individualisés, et le cas échéant
-un accès au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département, son secrétaire général ou toute autorité judiciaire. Ces
-mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(1)
-6 Le collège des secrétaires généraux précise par voie de directive l'utilisation par les membres du personnel des ressources informatiques et les mesures de contrôle y relatives. (1)
+5 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
+un accès à la liste des appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département ou son secrétaire
+général. Ces mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(4)
+6 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les membres du personnel et les mesures de contrôle y relatives. (4)
 
-Chapitre IX Dispositions finales et transitoires
-Art. 18 Entrée en vigueur
+Chapitre IX(5) Equipement
+Art. 18(5) Principe et modalités d'exécution
+1 L'Etat fournit aux membres du corps de police l'équipement nécessaire à l'accomplissement de leurs missions.
+2 Les modalités d'exécution sont fixées par le département.
+
+Chapitre X(5) Agents de la PSI
+Art. 19(5) Agents de la PSI
+Le présent règlement s'applique également aux agents de la police de la sécurité internationale.
+
+Chapitre XI(5) Dispositions finales et transitoires
+Art. 20(5) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er octobre 2008.
 
 RSG
@@ -147,12 +156,18 @@ Entrée en vigueur
 19.11.2008
 21.12.2009
 18.05.2010
+26.05.2010
+01.06.2010
 
 27.11.2008
 01.01.2010
 18.05.2010
+03.06.2010
+01.06.2010
 
 Modifications :
 1. n.t. : 17/5, 17/6
 2. n.t. : chap. II, 2, 3, 4, 5
 3. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+4. n.t. : 17 (note), 17/1, 17/5, 17/6
+5. n. : (d. : chap. IX >> chap. XI) chap. IX, (d. : 18 >> 20) 18, chap. X, 19
