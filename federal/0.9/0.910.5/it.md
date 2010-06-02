@@ -4,8 +4,8 @@ sr: "0.910.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/334_326_441"
 title: "Statuto del 16 ottobre 1945 dell'Organizzazione delle Nazioni Unite per l'Alimentazione e l'Agricoltura (FAO) (con All.)"
 lang: "it"
-version: "1991-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/334_326_441/19911118/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-334_326_441-19911118-it-pdf-a.pdf"
+version: "2010-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/334_326_441/20100603/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-334_326_441-20100603-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 19 dicembre 19462
 Strumento d’accettazione depositato dalla Svizzera il 19 febbraio 1947
 Entrata in vigore per la Svizzera il 19 febbraio 1947
 
-(Stato 10 maggio 2005)
+(Stato 3 giugno 2010)
 
 Preambolo
 Gli Stati aderenti al presente Statuto, decisi a promuovere il comune benessere con
@@ -52,7 +52,7 @@ b)
 
 il miglioramento dell’insegnamento e dell’amministrazione in materia di nutrizione, alimentazione e agricoltura e la diffusione delle conoscenze teoriche e pratiche nel campo della nutrizione e dell’agricoltura;
 
-RU 1974 1746; FF 1946 III 1078 ediz. ted.
+RU 1974 1746; FF 1946 III 1078 ediz. ted. e 1946 III 1054 ediz. franc.
 1
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
@@ -793,14 +793,16 @@ Venezuela
 
 Agricoltura
 
-Campo d’applicazione l’11 marzo 2005
+Campo d’applicazione il 3 giugno 201027
 Stati partecipanti
 
 Accettazione
+Ratifica
 
 Afghanistan
 Albania
 Algeria
+Andorra
 Angola
 Antigua e Barbuda
 Arabia Saudita
@@ -817,6 +819,7 @@ Belgio
 Belize
 Benin
 Bhutan
+Bielorussia
 Bolivia
 Bosnia ed Erzegovina
 Botswana
@@ -832,19 +835,14 @@ Ceca, Repubblica
 Centrafricana, Repubblica
 Ciad
 Cile
-Cinaa
+Cina a
 Cipro
 Colombia
-Comore, Isole
-Comunità europea (CE/UE/CEE)
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea del Nord
-Corea del Sud
 
 1° dicembre
 12 novembre
 19 novembre
+17 novembre
 14 novembre
 7 novembre
 23 novembre
@@ -861,6 +859,7 @@ Corea del Sud
 7 novembre
 9 novembre
 7 novembre
+19 novembre
 16 ottobre
 8 novembre
 1° novembre
@@ -879,12 +878,8 @@ Corea del Sud
 1° aprile
 14 settembre
 17 ottobre
-14 novembre
-26 novembre
-9 novembre
-9 novembre
-14 novembre
-25 novembre
+
+27
 
 16
 
@@ -893,6 +888,7 @@ Entrata in vigore
 1949
 1973
 1963
+2007
 1977
 1983
 1948
@@ -909,6 +905,7 @@ Entrata in vigore
 1983
 1961
 1981
+2005
 1945
 1993
 1966
@@ -927,16 +924,11 @@ Entrata in vigore
 1973
 1960
 1945
-1977
-1991
-1961
-1961
-1977
-1949
 
 1° dicembre
 12 novembre
 19 novembre
+17 novembre
 14 novembre
 7 novembre
 23 novembre
@@ -953,6 +945,7 @@ Entrata in vigore
 7 novembre
 9 novembre
 7 novembre
+19 novembre
 16 ottobre
 8 novembre
 1° novembre
@@ -971,16 +964,15 @@ Entrata in vigore
 1° aprile
 14 settembre
 17 ottobre
-14 novembre
-26 novembre
-9 novembre
-9 novembre
-14 novembre
-25 novembre
+
+Completa quello in RU 2005 2090 e 2010 3263.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1949
 1973
 1963
+2007
 1977
 1983
 1948
@@ -997,6 +989,7 @@ Entrata in vigore
 1983
 1961
 1981
+2005
 1945
 1993
 1966
@@ -1015,12 +1008,6 @@ Entrata in vigore
 1973
 1960
 1945
-1977
-1991
-1961
-1961
-1977
-1949
 
 0.910.5
 
@@ -1029,12 +1016,19 @@ Organizzazione per l’Alimentazione e l’Agricoltura
 Stati partecipanti
 
 Accettazione
+Ratifica
 
+Comore, Isole
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea del Nord
+Corea del Sud
 Costa Rica
 Costa d’Avorio
 Croazia
 Cuba
 Danimarca
+Faeröer, Isole b
 Dominica
 Dominicana, Repubblica
 Ecuador
@@ -1069,19 +1063,18 @@ Honduras
 India
 Indonesia
 Iran
-Iraq
-Irlanda
-Islanda
-Israele
-Italia
-Kenya
-Kirghizistan
 
+14 novembre
+9 novembre
+9 novembre
+14 novembre
+25 novembre
 7 aprile
 9 novembre
 8 novembre
 19 ottobre
 16 ottobre
+17 novembre
 12 novembre
 16 ottobre
 16 ottobre
@@ -1116,21 +1109,20 @@ Kirghizistan
 16 ottobre
 28 novembre
 1° dicembre
-16 ottobre
-3 settembre
-16 ottobre
-23 novembre
-12 settembre
-27 gennaio
-8 novembre
 
 Entrata in vigore
 
+1977
+1961
+1961
+1977
+1949
 1948
 1961
 1993
 1945
 1945
+2007
 1979
 1945
 1945
@@ -1165,19 +1157,18 @@ Entrata in vigore
 1945
 1949
 1953
-1945
-1946
-1945
-1949
-1946
-1964
-1993
 
+14 novembre
+9 novembre
+9 novembre
+14 novembre
+25 novembre
 7 aprile
 9 novembre
 8 novembre
 19 ottobre
 16 ottobre
+17 novembre
 12 novembre
 16 ottobre
 16 ottobre
@@ -1212,19 +1203,18 @@ Entrata in vigore
 16 ottobre
 28 novembre
 1° dicembre
-16 ottobre
-3 settembre
-16 ottobre
-23 novembre
-12 settembre
-27 gennaio
-8 novembre
 
+1977
+1961
+1961
+1977
+1949
 1948
 1961
 1993
 1945
 1945
+2007
 1979
 1945
 1945
@@ -1259,13 +1249,6 @@ Entrata in vigore
 1945
 1949
 1953
-1945
-1946
-1945
-1949
-1946
-1964
-1993
 17
 
 0.910.5
@@ -1275,7 +1258,15 @@ Agricoltura
 Stati partecipanti
 
 Accettazione
+Ratifica
 
+Iraq
+Irlanda
+Islanda
+Israele
+Italia
+Kenya
+Kirghizistan
 Kiribati
 Kuwait
 Laos
@@ -1302,6 +1293,7 @@ Micronesia
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -1313,16 +1305,14 @@ Nigeria
 Niue
 Norvegia
 Nuova Zelanda
-Cook, Isole
-Oman
-Paesi Bassi
-Pakistan
-Palau
-Panama
-Papua Nuova Guinea
-Paraguay
-Perù
 
+16 ottobre
+3 settembre
+16 ottobre
+23 novembre
+12 settembre
+27 gennaio
+8 novembre
 15 novembre
 9 novembre
 21 novembre
@@ -1349,6 +1339,7 @@ Perù
 20 ottobre
 2 novembre
 12 novembre
+17 novembre
 14 novembre
 11 settembre
 14 novembre
@@ -1360,20 +1351,18 @@ Perù
 12 novembre
 16 ottobre
 16 ottobre
-11 novembre
-8 novembre
-16 ottobre
-7 settembre
-12 novembre
-16 ottobre
-8 novembre
-30 ottobre
-17 giugno
 
 18
 
 Entrata in vigore
 
+1945
+1946
+1945
+1949
+1946
+1964
+1993
 1999
 1961
 1951
@@ -1400,6 +1389,7 @@ Entrata in vigore
 1995
 2001
 1973
+2007
 1977
 1947
 1977
@@ -1411,16 +1401,14 @@ Entrata in vigore
 1999
 1945
 1945
-1985
-1971
-1945
-1947
-1999
-1945
-1975
-1945
-1952
 
+16 ottobre
+3 settembre
+16 ottobre
+23 novembre
+12 settembre
+27 gennaio
+8 novembre
 15 novembre
 9 novembre
 21 novembre
@@ -1447,6 +1435,7 @@ Entrata in vigore
 20 ottobre
 2 novembre
 12 novembre
+17 novembre
 14 novembre
 11 settembre
 14 novembre
@@ -1458,16 +1447,14 @@ Entrata in vigore
 12 novembre
 16 ottobre
 16 ottobre
-11 novembre
-8 novembre
-16 ottobre
-7 settembre
-12 gennaio
-16 ottobre
-8 novembre
-30 ottobre
-17 giugno
 
+1945
+1946
+1945
+1949
+1946
+1964
+1993
 1999
 1961
 1951
@@ -1494,6 +1481,7 @@ Entrata in vigore
 1995
 2001
 1973
+2007
 1977
 1947
 1977
@@ -1505,15 +1493,6 @@ Entrata in vigore
 1999
 1945
 1945
-1985
-1971
-1945
-1947
-1999
-1945
-1975
-1945
-1952
 
 0.910.5
 
@@ -1522,13 +1501,24 @@ Organizzazione per l’Alimentazione e l’Agricoltura
 Stati partecipanti
 
 Accettazione
+Ratifica
 
+Cook, Isole
+Oman
+Paesi Bassi
+Pakistan
+Palau
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
 Polonia a
 Portogallo
 Qatar
-Regno Unito b
+Regno Unito c
 Romania
 Ruanda
+Russia
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
 Salomone, Isole
@@ -1538,7 +1528,7 @@ Santa Lucia
 São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Siria
 Slovacchia
@@ -1558,24 +1548,23 @@ Tanzania
 Thailandia
 Timor Est
 Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Tuvalu
-Ucraina
-Uganda
-Ungheria a
-Uruguay
-Uzbekistan
 
+11 novembre
+8 novembre
+16 ottobre
+7 settembre
+12 novembre
+16 ottobre
+8 novembre
+30 ottobre
+17 giugno
 9 novembre
 11 settembre
 8 novembre
 16 ottobre
 9 novembre
 19 novembre
+11 aprile
 7 novembre
 7 novembre
 11 novembre
@@ -1605,26 +1594,25 @@ Uzbekistan
 27 agosto
 29 novembre
 23 maggio
-7 novembre
-19 novembre
-25 novembre
-6 aprile
-20 ottobre
-29 novembre
-29 novembre
-19 novembre
-6 novembre
-30 novembre
-2 novembre
 
 Entrata in vigore
 
+1985
+1971
+1945
+1947
+1999
+1945
+1975
+1945
+1952
 1957
 1946
 1971
 1945
 1961
 1963
+2006
 1983
 1981
 1985
@@ -1654,24 +1642,23 @@ Entrata in vigore
 1947
 2003
 1960
-1981
-1963
-1955
-1948
-1995
-2003
-2003
-1963
-1967
-1945
-2001
 
+11 novembre
+8 novembre
+16 ottobre
+7 settembre
+12 gennaio
+16 ottobre
+8 novembre
+30 ottobre
+17 giugno
 9 novembre
 11 settembre
 8 novembre
 16 ottobre
 9 novembre
 19 novembre
+11 aprile
 7 novembre
 7 novembre
 11 novembre
@@ -1701,24 +1688,23 @@ Entrata in vigore
 27 agosto
 29 novembre
 23 maggio
-7 novembre
-19 novembre
-25 novembre
-6 aprile
-20 ottobre
-29 novembre
-29 novembre
-19 novembre
-6 novembre
-30 novembre
-2 novembre
 
+1985
+1971
+1945
+1947
+1999
+1945
+1975
+1945
+1952
 1957
 1946
 1971
 1945
 1961
 1963
+2006
 1983
 1981
 1985
@@ -1748,17 +1734,6 @@ Entrata in vigore
 1947
 2003
 1960
-1981
-1963
-1955
-1948
-1995
-2003
-2003
-1963
-1967
-1945
-2001
 19
 
 0.910.5
@@ -1768,7 +1743,20 @@ Agricoltura
 Stati partecipanti
 
 Accettazione
+Ratifica
 
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Tuvalu
+Ucraina
+Uganda
+Ungheria a
+Unione europea
+Uruguay
+Uzbekistan
 Vanuatu
 Venezuela
 Vietnam
@@ -1776,6 +1764,18 @@ Yemen
 Zambia
 Zimbabwe
 
+7 novembre
+19 novembre
+25 novembre
+6 aprile
+20 ottobre
+29 novembre
+29 novembre
+19 novembre
+6 novembre
+26 novembre
+30 novembre
+2 novembre
 7 novembre
 16 ottobre
 11 novembre
@@ -1785,11 +1785,24 @@ Zimbabwe
 
 a
 b
+c
 
 20
 
 Entrata in vigore
 
+1981
+1963
+1955
+1948
+1995
+2003
+2003
+1963
+1967
+1991
+1945
+2001
 1983
 1945
 1950
@@ -1798,12 +1811,36 @@ Entrata in vigore
 1981
 
 7 novembre
+19 novembre
+25 novembre
+6 aprile
+20 ottobre
+29 novembre
+29 novembre
+19 novembre
+6 novembre
+26 novembre
+30 novembre
+2 novembre
+7 novembre
 16 ottobre
 11 novembre
 22 maggio
 22 novembre
 7 novembre
 
+1981
+1963
+1955
+1948
+1995
+2003
+2003
+1963
+1967
+1991
+1945
+2001
 1983
 1945
 1950
@@ -1813,6 +1850,7 @@ Entrata in vigore
 
 La Cina e la Polonia, già membri originari della FAO, nonché l’Ungheria, che vi aveva
 aderito nel 1946, dopo essersi ritirate dall’Organizzazione ne sono ridivenute membri.
+Membro associato
 L’accettazione dello Statuto vale anche per tutte le colonie e i possedimenti d’oltremare di
 Sua Maestà, nonché per tutti i territori sotto la protezione di Sua Maestà o sui quali Ella
 esercita un mandato in nome della Società delle Nazioni.
