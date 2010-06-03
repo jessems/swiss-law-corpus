@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "722.112"
 title: "Verordnung zum Schutze des Aahorns"
 lang: "de"
-version: "2009-02-27"
-source: "https://www.lexfind.ch/tolv/82488/de"
+version: "2010-06-04"
+source: "https://www.lexfind.ch/tolv/82492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16729"
 format: "pdf-layout"
 ---
@@ -100,9 +100,7 @@ In der Erholungszone ist eine extensive Erholungsnutzung mit Infrastrukturanlage
 
 <sup>1</sup> Die Wasserzone bezweckt die Erhaltung und Verbesserung eines natürlichen Seeuferzustandes.
 
-<sup>2</sup> In dieser Zone sind das Anlegen, Stationieren sowie das Durchfahren mit Wasserfahrzeugen aller Art verboten. Von diesem Verbot sind die Sportfischerei ab Ruderboot oder Motorboot mit stillstehendem Motor, die Berufsfischerei, die Seepolizei und die Fischereiaufsicht ausgenommen.
-
-<sup>3</sup> Das Baden ist nur an den hiefür besonders bezeichneten Stellen gestattet.
+<sup>2</sup> In dieser Zone sind das Baden sowie das Anlegen, Stationieren und das Durchfahren mit Wasserfahrzeugen aller Art verboten. Von diesem Verbot sind die Berufsfischerei, die Seepolizei, die Fischereiaufsicht und das Schiffsinspektorat ausgenommen. Das Befahren dieser Zone für den Hochwasserschutz und zum Einsammeln von Schwemmholz ist gestattet.
 
 # III. Schlussbestimmungen
 
@@ -122,7 +120,7 @@ Das zuständige Departement kann Ausnahmen von den vorstehenden Bestimmungen bew
 
 ###### § 14 Rechtsschutz
 
-Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können innert 20 Tagen beim Regierungsrat nach Massgabe der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^7] angefochten werden.
+Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können innert 20 Tagen beim Regierungsrat nach Massgabe des Verwaltungsrechtspflegegesetzes vom 6. Juni 1974[^7] angefochten werden.
 
 ###### § 15 Strafbestimmungen
 
@@ -143,12 +141,12 @@ Mit dem Inkrafttreten dieser Verordnung wird die Verordnung zum Schutz des Aahor
 
 <sup>2</sup> Sie tritt mit der Publikation im Amtsblatt in Kraft.[^9]
 
-[^1]: GS 22-58.
+[^1]: GS 22-58 mit Änderung vom 25. Mai 2010 (GS 22-105).
 [^2]: SRSZ 400.100.
 [^3]: SR 747.201.
 [^4]: SRSZ 784.210.
 [^5]: SR 451.31.
-[^6]: Gegen die neu vorgesehenen Bestimmungen für die Wasserzone sind drei Einsprachen hängig. Solange nicht rechtskräftig über diese Einsprachen entschieden ist, gelten die in § 10 aufgeführten Bestimmungen, welche aus § 5 der bisherigen Verordnung zum Schutze des Aahorns vom 5. Mai 1980 übernommen wurden.
+[^6]: Fassung vom 25. Mai 2010.
 [^7]: SRSZ 234.110.
 [^8]: GS 17-227.
-[^9]: 27. Februar 2009 (Abl 2009 464).
+[^9]: 27. Februar 2009 (Abl 2009 464); Änderung vom 25. Mai 2010 ist am 4. Juni 2010 (Abl 2010 1223) in Kraft getreten.
