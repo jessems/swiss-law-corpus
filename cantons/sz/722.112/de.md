@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "722.112"
 title: "Verordnung zum Schutze des Aahorns"
 lang: "de"
-version: "2009-02-27"
-source: "https://www.lexfind.ch/tolv/82488/de"
+version: "2010-06-04"
+source: "https://www.lexfind.ch/tolv/82492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16729"
 format: "pdf"
 ---
@@ -42,7 +42,6 @@ Ausserdem soll das Landschaftsbild in seiner Eigenart bewahrt bleiben.
 
 Geltungsbereich
 
-1
 Das Schutzgebiet wird in folgende Zonen aufgeteilt:
 Naturschutzzone,
 Landschaftsschutzzone,
@@ -53,6 +52,7 @@ Die Grenzen des Geltungsbereiches und der einzelnen Zonen sind im Nutzungsplan M
 soweit erforderlich, im Gelände markiert.
 3
 Der Nutzungsplan ist Bestandteil dieser Verordnung.
+1
 
 II. Zonenvorschriften
 §3
@@ -65,7 +65,7 @@ Die land- und forstwirtschaftliche Nutzung ist im Rahmen der nachfolgenden Besti
 gestattet.
 1
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 1
 
@@ -74,7 +74,6 @@ SRSZ 1.2.2010
 
 Allgemeine Verhaltensvorschriften
 
-1
 Im Schutzgebiet ist untersagt:
 a) das Lagern und Campieren sowie das Überlassen von Flächen hiezu;
 b) das Feuermachen, ausgenommen an den markierten Feuerstellen und im
@@ -89,6 +88,8 @@ h) das Töten, Verletzen, Fangen oder Stören von wildlebenden Tieren, ausgenomm
 i) das Pflücken, Ausgraben oder Zerstören von wildwachsenden Pflanzen;
 j) das Ansiedeln von Tieren und Pflanzen.
 
+1
+
 §5
 
 Geschiebebewirtschaftung
@@ -99,7 +100,6 @@ Kantons, des Bezirkes und der Gemeinde erteilten Rahmenbewilligungen.
 
 Bauten und Anlagen
 
-1
 Im Schutzgebiet ist das Errichten und Ändern von Bauten und Anlagen aller
 Art untersagt, ausser den im Schutzplan bezeichneten Wegen sowie Bauten und
 Anlagen im Zusammenhang mit Verbesserungen zu Gunsten des Naturschutzes,
@@ -110,6 +110,7 @@ Verkehrseinrichtungen sowie Geländeveränderungen (wie Ablagerungen, Abgrabunge
 3
 Im Übrigen gelten die Planungs- und Bauvorschriften von Bund, Kanton und
 Gemeinde.
+1
 
 §7
 
@@ -151,15 +152,15 @@ Spielplatz zulässig.
 
 Wasserzone
 
-1
 Die Wasserzone bezweckt die Erhaltung und Verbesserung eines natürlichen
 Seeuferzustandes.
 2
-In dieser Zone sind das Anlegen, Stationieren sowie das Durchfahren mit Wasserfahrzeugen aller Art verboten. Von diesem Verbot sind die Sportfischerei ab
-Ruderboot oder Motorboot mit stillstehendem Motor, die Berufsfischerei, die
-Seepolizei und die Fischereiaufsicht ausgenommen.
-3
-Das Baden ist nur an den hiefür besonders bezeichneten Stellen gestattet.
+In dieser Zone sind das Baden sowie das Anlegen, Stationieren und das Durchfahren mit Wasserfahrzeugen aller Art verboten. Von diesem Verbot sind die
+Berufsfischerei, die Seepolizei, die Fischereiaufsicht und das Schiffsinspektorat
+ausgenommen. Das Befahren dieser Zone für den Hochwasserschutz und zum
+Einsammeln von Schwemmholz ist gestattet.
+
+1
 
 III. Schlussbestimmungen
 § 11
@@ -171,12 +172,12 @@ Wird die zur Pflege notwendige Nutzung unterlassen, kann das zuständige Departe
 
 Wiederherstellung
 
-1
 Wer dieser Verordnung zuwiderhandelt oder die mit einer Bewilligung verbundenen Auflagen nicht erfüllt, hat auf seine Kosten den vorschriftswidrigen Zustand zu beseitigen.
 2
 Das zuständige Departement kann dem Pflichtigen eine angemessene Frist
 ansetzen und nach deren unbenütztem Ablauf die nötigen Arbeiten zur Behebung des vorschriftswidrigen Zustandes durch einen Dritten und auf Kosten des
 Pflichtigen vornehmen lassen.
+1
 
 § 13
 
@@ -184,7 +185,7 @@ Ausnahmen
 
 Das zuständige Departement kann Ausnahmen von den vorstehenden Bestimmungen bewilligen, wenn dadurch der Schutzzweck nicht beeinträchtigt wird
 oder es der Schutz vor Naturgefahren erfordert.
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 3
 
@@ -194,8 +195,7 @@ SRSZ 1.2.2010
 Rechtsschutz
 
 Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können
-innert 20 Tagen beim Regierungsrat nach Massgabe der Verordnung über die
-Verwaltungsrechtspflege vom 6. Juni 19747 angefochten werden.
+innert 20 Tagen beim Regierungsrat nach Massgabe des Verwaltungsrechtspflegegesetzes vom 6. Juni 19747 angefochten werden.
 § 15
 
 Strafbestimmungen
@@ -223,7 +223,7 @@ Sie tritt mit der Publikation im Amtsblatt in Kraft.9
 
 1
 
-GS 22-58.
+GS 22-58 mit Änderung vom 25. Mai 2010 (GS 22-105).
 SRSZ 400.100.
 3
 SR 747.201.
@@ -232,15 +232,14 @@ SRSZ 784.210.
 5
 SR 451.31.
 6
-Gegen die neu vorgesehenen Bestimmungen für die Wasserzone sind drei Einsprachen hängig.
-Solange nicht rechtskräftig über diese Einsprachen entschieden ist, gelten die in § 10 aufgeführten Bestimmungen, welche aus § 5 der bisherigen Verordnung zum Schutze des Aahorns vom
-5. Mai 1980 übernommen wurden.
+Fassung vom 25. Mai 2010.
 7
 SRSZ 234.110.
 8
 GS 17-227.
 9
-27. Februar 2009 (Abl 2009 464).
+27. Februar 2009 (Abl 2009 464); Änderung vom 25. Mai 2010 ist am 4. Juni 2010 (Abl
+2010 1223) in Kraft getreten.
 2
 
 4
