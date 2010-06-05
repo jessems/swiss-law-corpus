@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.200"
 title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "2010-04-09"
-source: "https://www.lexfind.ch/tolv/16521/de"
+version: "2010-06-06"
+source: "https://www.lexfind.ch/tolv/16522/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3829"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ Jetzt gilt das G über die Verwaltungsgebühren vom 9. 3. 1972.
 § 3 in der Fassung von § 3 Ziff. 125 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 1
-1. 5. 2010 84
+1. 10. 2010 85
 
 952.200
 
@@ -150,7 +150,7 @@ Jetzt: Art. 107 Abs. 6 der Signalisationsverordnung vom 5. 9. 1979.
 § 9 in der Fassung von § 3 Ziff. 125 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 3
-1. 5. 2010 84
+1. 10. 2010 85
 
 952.200
 
@@ -241,7 +241,7 @@ Für diese Bewilligungen ist eine Gebühr zu erheben.
 § 15 Abs. 1 und 2 in der Fassung der V vom 19. 12. 1972.
 
 5
-1. 5. 2010 84
+1. 10. 2010 85
 
 952.200
 
@@ -324,7 +324,7 @@ sie überdies fortlaufend zu numerieren.
 § 22 Abs. 1: Dieses G ist aufgehoben. Massgebend ist jetzt das Bau- und Planungsgesetz vom 17. 11. 1999 (SG 730.100).
 
 7
-1. 5. 2010 84
+1. 10. 2010 85
 
 952.200
 
@@ -406,7 +406,7 @@ Ersatz verlorener Kennzeichen und Ausweise
 § 34 gestrichen durch RRB vom 18. 12. 1984 (wirksam seit 1. 1. 1985).
 
 9
-1. 5. 2010 84
+1. 10. 2010 85
 
 952.200
 
@@ -552,7 +552,7 @@ am 16. 8. 2003); Ziff. 9 lit. g und h aufgehoben durch RRB vom 23. 3. 2010
 (wirksam seit 9. 4. 2010).
 
 11
-1. 5. 2010 84
+1. 10. 2010 85
 
 952.200
 
@@ -667,7 +667,7 @@ Nachprüfung gemäss Art. 33 VTS) . . .
 100.–
 
 13
-1. 5. 2010 84
+1. 10. 2010 85
 
 952.200
 
@@ -706,8 +706,8 @@ gelten die Bestimmungen in § 14 b der Verordnung zum Verwaltungsgebührengesetz
 (wirksam seit 1. 4. 2003, publiziert am 16. 8. 2003); lit. A Ziff. 1 lit. b in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006); lit. A Ziff. 9, 10 und
 11c in der Fassung des RRB vom 26. 10. 2004 (wirksam seit 31. 10. 2004; lit. A
 Ziff. 11a, 11b, 12 und 13 in der Fassung des RRB vom 16. 12. 1997 (wirksam seit
-1. 1. 1998); lit. A Ziff. 14 in der Fassung des RRB vom 7. 2. 2007 (wirksam seit
-1. 7. 2007); lit. B in der Fassung des erstgenannten RRB vom 12. 8. 2003; lit. C in
+1. 1. 1998); lit. A Ziff. 14 in der Fassung des RRB vom 1. 6. 2010 (wirksam seit
+6. 6. 2010); lit. B in der Fassung des erstgenannten RRB vom 12. 8. 2003; lit. C in
 der Fassung des vorerwähnten RRB vom 16. 12. 1997.
 
 952.200
@@ -773,7 +773,7 @@ dem Ansatz gemäss § 39 Ziff. 7 lit. c erhoben.
 2.–
 
 15
-1. 5. 2010 84
+1. 10. 2010 85
 
 952.200
 9. Überführen, Abschleppen und Sicherstellen von
@@ -852,16 +852,15 @@ Aufwand
 
 Strassenverkehr: V
 
-14. a) Kontrollschilder für Fahrzeuge werden leihweise abgegeben und bleiben Eigentum der Behörde.
-b) Kontrollschilder von besonderem Interesse
-können gegen eine einmalige Leihgebühr an
-die Meistbietende oder an den Meistbietenden
-abgegeben werden. Die Behörde setzt das Mindestgebot fest. Die Kantonspolizei erlässt ein
-Reglement.
-c) Für alle übrigen, nicht in Versteigerung gelangenden Kontrollschilder, beträgt die Abgabegebühr pro Schild . . . . . . . . . . . . . . . . . . . . . . . .
-
-20.–
-
+14. a) Kontrollschilder für Fahrzeuge werden leihweise abgegeben und
+bleiben Eigentum der Behörde.
+b) Kontrollschilder von besonderem Interesse können gegen eine
+einmalige Leihgebühr an die Meistbietende oder an den Meistbietenden abgegeben werden. Die Behörde setzt das Mindestgebot fest. Die Kantonspolizei erlässt ein Reglement.
+c) Gegen Entrichtung einer von der Behörde festgesetzten einmaligen Leihgebühr kann die Zuteilung einer bestimmten Kontrollschildernummer (Wunschkontrollschild) beantragt werden, falls
+diese verfügbar ist. Die Kantonspolizei erlässt ein Reglement.
+d) Für alle übrigen, nicht in Versteigerung gelangenden oder als
+Wunschkontrollschilder verwendeten Kontrollschilder, beträgt
+die Abgabegebühr pro Schild . . . . . . . . . . . . . . . . . . . . . . . . 20.–
 B. Gebühren zum Vollzug der eidgenössischen Chauffeurverordnung
 (ARV)
 1. Bewilligung zur Befreiung der Arbeitgeberaufstellung
@@ -910,7 +909,7 @@ ab 200.–
 60.–
 
 17
-1. 5. 2010 84
+1. 10. 2010 85
 
 952.200
 
@@ -941,10 +940,6 @@ für die längste erlaubte Parkzeit zu entrichtende
 Gebühr im Stundendurchschnitt die Ansätze gemäss den Ziff. 1 und 2 nicht überschreiten.
 4. Die in den staatlichen Parkhäusern erhobenen Parkierungsgebühren werden in gesonderten Erlassen
 festgelegt.
-5. Park&Ride-Gebühren (inkl. Verkehrslenkung
-und Parkierungsinfrastruktur):
-a) mit Transport . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-b) ohne Transport . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 23)
 
@@ -952,9 +947,6 @@ b) ohne Transport . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 1.–
 –.50
-
-15.–
-10.–
 
 § 40a beigefügt durch RRB vom 6. 12. 1988 (wirksam seit 1. 1. 1989); Ziff. 2 in
 der Fassung des RRB vom 15. 10. 1996 (wirksam seit 20. 10. 1996); Ziff. 5 beigefügt durch RRB vom 16. 12. 1997 (wirksam seit 1. 1. 1998).
@@ -989,4 +981,4 @@ Anstelle des aufgehobenen Polizeistrafgesetzes von 1872 gilt jetzt das Kantonale
 25)
 
 19
-1. 5. 2010 84
+1. 10. 2010 85
