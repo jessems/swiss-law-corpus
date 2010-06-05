@@ -4,285 +4,236 @@ sr: "0.420.514.291"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2274_2274_2274"
 title: "Convenzione dell'11 ottobre 1973 relativa all'istituzione del centro europeo per le previsioni meteorologiche a medio termine"
 lang: "it"
-version: "2007-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2274_2274_2274/20070604/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2274_2274_2274-20070604-it-pdf-a.pdf"
+version: "2010-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2274_2274_2274/20100606/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2274_2274_2274-20100606-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Testo originale
-
 0.420.514.291
+Testo originale
 
 Convenzione
 relativa all’istituzione del centro europeo
 per le previsioni meteorologiche a medio termine
-Conchiusa a Bruxelles l’11 ottobre 1973
-Istrumento di ratificazione depositato dalla Svizzera il 24 aprile 1974
+Conclusa a Bruxelles l’11 ottobre 1973
+Strumento di ratifica depositato il 24 aprile 1974
 Entrata in vigore per la Svizzera il 1° novembre 1975
+Emendata a Bruxelles il 22 aprile 20051
 
-(Stato 4 giugno 2007)
+(Stato 6 giugno 2010)
 
-Considerando l’interesse che presenta per l’economia europea un miglioramento
-notevole delle previsioni meteorologiche a medio termine;
-Considerando che le ricerche scientifiche e tecniche da intraprendere a tal fine
-daranno un eccellente impulso allo sviluppo della meteorologia in Europa;
-Considerando che il miglioramento delle previsioni meteorologiche a medio termine
-contribuirà alla protezione ed alla sicurezza della popolazione;
-Considerando che per raggiungere questi obiettivi è necessario l’impiego di mezzi
-che oltrepassano generalmente l’ambito nazionale;
-Considerando che dalla relazione presentata dal Gruppo di esperti incaricato di elaborare un progetto al riguardo risulta che l’istituzione di un Centro europeo autonomo dotato di statuto internazionale è il mezzo appropriato per conseguire i predetti
-obiettivi;
-Considerando inoltre che questo Centro potrà contribuire alla formazione postuniversitaria dei ricercatori;
-Considerando che le attività di questo Centro permetteranno altresì di apportare il
-necessario contributo a taluni programmi dell’Organizzazione meteorologica mondiale (O.M.M.), in particolare al sistema mondiale dell’Osservazione meteorologica
-mondiale (W.M.M.) e al Programma di ricerche sull’atmosfera globale (G.A.R.P.)
-intrapreso dall’Organizzazione meteorologica mondiale in collaborazione con il
-Consiglio internazionale delle Unioni scientifiche (I.C.S.U.);
-Considerando l’interesse che la creazione di tale centro può peraltro presentare per
-lo sviluppo dell’industria europea nel settore dell’informatica,
-Hanno deciso di creare un Centro europeo per le previsioni meteorologiche a medio
-termine e di definire le condizioni per il suo funzionamento e a questo effetto hanno
-designato come plenipotenziari:
-(Seguono i nomi dei plenipotenziari)
-I quali, dopo avere scambiato i loro pieni poteri, riconosciuti in buona e debita
-forma,
-Hanno convenuto quanto segue:
+Gli Stati firmatari della presente Convenzione,
+riconoscendo l’importanza sempre maggiore delle minacce di natura meteorologica
+alla vita, alla salute, all’economia e alla proprietà;
+ritenendo che il miglioramento delle previsioni meteorologiche a medio termine
+contribuisce alla protezione e alla sicurezza della popolazione;
+ritenendo inoltre che le ricerche scientifiche e tecniche intraprese a tal fine offrono
+un eccellente impulso allo sviluppo della meteorologia in Europa;
+considerando che per raggiungere questo fine e questi obiettivi è necessario
+l’impiego di mezzi che oltrepassano generalmente l’ambito nazionale;
+notando l’interesse che presenta per l’economia europea un miglioramento notevole
+delle previsioni meteorologiche a medio termine;
+riaffermando che l’istituzione di un Centro europeo autonomo dotato di statuto
+internazionale è il mezzo appropriato per conseguire questo fine e questi obiettivi;
+ritenendo che questo Centro può apportare un valido contributo allo sviluppo delle
+basi scientifiche per il monitoraggio ambientale;
+notando che questo Centro può contribuire alla formazione postuniversitaria dei
+ricercatori;
+assicurando che le attività di questo Centro permetteranno altresì di apportare il
+necessario contributo a taluni programmi dell’Organizzazione meteorologica mondiale (OMM) e ad altri organismi pertinenti;
+considerando l’interesse che la creazione di tale Centro può peraltro presentare per
+lo sviluppo dell’industria europea nel settore dell’informatica;
+essendo consapevoli della volontà di allargare l’appartenenza di tale Centro ad altri
+stati,
+hanno convenuto le disposizioni seguenti:
 
 RU 1975 2274
+1
+L’emendamento della Conv. è stato approvato dal CF il 29 nov. 2006. La Conv. nella
+presente versione emendata è entrata in vigore per la Svizzera il 6 giu. 2010 (2010 3125).
 
 1
 
 0.420.514.291
+Art. 1
 
 Scienza e ricerca
 
-Art. 1
+Istituzione, Consiglio, Stati membri, sede e lingue
+
 1. È istituito un Centro europeo per le previsioni meteorologiche a medio termine,
 qui appresso denominato «Centro».
-2. Gli organi del Centro sono il Consiglio ed il direttore. Il Consiglio è assistito da
-un Comitato consultivo scientifico e da un Comitato finanziario. Ciascuno di tali
-organi e Comitati esercita le proprie funzioni entro i limiti e alle condizioni fissati
-dalla presente Convenzione.
-3. I membri del Centro, qui appresso denominati «Stati membri», sono gli Stati firmatari della presente Convenzione.
+2. Gli organi del Centro sono il Consiglio ed il Direttore Generale. Il Consiglio è
+assistito da un Comitato Scientifico Consultivo e da un Comitato Finanze. Ciascuno
+di tali organi e Comitati esercita le proprie funzioni entro i limiti e alle condizioni
+fissati dalla presente Convenzione.
+3. I membri del Centro, qui appresso denominati «Stati membri», sono gli Stati
+firmatari della presente Convenzione.
 4. Il Centro ha personalità giuridica sul territorio di ciascuno degli Stati membri. In
 particolare, ha la capacità giuridica di stipulare contratti, di acquistare e cedere beni
 mobili ed immobili e di stare in giudizio.
 5. La sede del Centro è situata a Shinfield Park, presso Reading (Berkshire), nel
-territorio del Regno Unito di Gran Bretagna e Irlanda del Nord.
-6. Le lingue ufficiali del Centro sono il francese, l’inglese, l’italiano, l’olandese e il
-tedesco.
-Le lingue di lavoro sono il francese, l’inglese e il tedesco.
+territorio del Regno Unito di Gran Bretagna e Irlanda del Nord, salvo decisione
+diversa del Consiglio conformemente all’articolo 6, paragrafo 1, lettera (g).
+6. Le lingue ufficiali del Centro sono le lingue ufficiali degli Stati membri.
+Le lingue di lavoro del Centro sono il francese, l’inglese e il tedesco.
 Il Consiglio stabilisce in quale misura vengono rispettivamente utilizzate le lingue
-ufficiali e le lingue di lavoro.
+ufficiali e le lingue di lavoro in conformità all’articolo 6, paragrafo 2, lettera (l).
 Art. 2
-1. Gli obiettivi del Centro sono:
+
+Fini, obiettivi e attività
+
+1. Il fine principale del Centro è lo sviluppo della capacità di previsione meteorologica a medio termine e l’offerta di previsioni meteorologiche a medio termine agli
+Stati membri.
+2. Gli obiettivi del Centro sono:
+(a) sviluppare e utilizzare in modo regolare modelli globali e sistemi di assimilazione dei dati per la dinamica, la termodinamica e la composizione
+dell’involucro fluido della Terra e delle parti interagenti del sistema Terra,
+allo scopo di:
+i. preparare previsioni utilizzando metodi numerici,
+ii. fornire le condizioni iniziali per le previsioni, e
+iii. contribuire al monitoraggio delle parti rilevanti del sistema Terra;
+(b) effettuare ricerche scientifiche e tecniche intese a migliorare la qualità di dette previsioni;
+(c) raccogliere e conservare dati adeguati;
+(d) mettere a disposizione degli Stati membri, nelle forme più idonee, i risultati
+delle attività di cui alle lettere (a) e (b) e i dati di cui alla lettera (c);
+(e) mettere a disposizione degli Stati membri per le loro ricerche, con priorità
+per le ricerche nel settore delle previsioni meteorologiche numeriche, una
+sufficiente percentuale, stabilita dal Consiglio, della sua capacità di calcolo;
 
 2
-
-a)
-
-sviluppare modelli dinamici dell’atmosfera per la preparazione di previsioni
-meteorologiche a medio termine utilizzando metodi numerici;
-
-b)
-
-elaborare in maniera regolare i dati necessari alla preparazione di previsioni
-meteorologiche a medio termine;
-
-c)
-
-effettuare ricerche scientifiche e tecniche intese a migliorare la qualità di dette previsioni;
-
-d)
-
-raccogliere e conservare i dati meteorologici adeguati;
-
-e)
-
-mettere a disposizione dei centri meteorologici degli Stati membri, nelle
-forme più idonee, i risultati degli studi e delle ricerche di cui alle lettere a)
-e c) e i dati di cui alle lettere b) e d);
-
-f)
-
-mettere a disposizione dei centri meteorologici degli Stati membri per le loro
-ricerche, con priorità per le ricerche nel settore delle previsioni meteorologiche numeriche, una sufficiente percentuale, stabilita dal Consiglio, della sua
-capacità di calcolo;
-
-g)
-
-contribuire all’attuazione dei programmi dell’Organizzazione meteorologica
-mondiale;
 
 Istituzione del centro europeo per le previsioni meteorologiche
 a medio termine
 
-h)
-
 0.420.514.291
 
-contribuire al perfezionamento del personale scientifico dei centri meteorologici degli Stati membri nel settore delle previsioni meteorologiche numeriche.
-
-2. Il Centro crea e gestisce gli impianti necessari al conseguimento degli obiettivi
-definiti al paragrafo 1.
-3. In linea generale, il Centro pubblica o rende in ogni altro modo disponibili, alle
-condizioni fissate dal Consiglio, i risultati scientifici e tecnici delle sue attività, purché detti risultati non siano contemplati all’articolo 15.
+(f) contribuire all’attuazione dei programmi dell’Organizzazione meteorologica
+mondiale;
+(g) contribuire al perfezionamento del personale scientifico degli Stati membri
+nel settore delle previsioni meteorologiche numeriche.
+3. Il Centro crea e gestisce gli impianti necessari al conseguimento dei fini definiti
+al paragrafo 1 e degli obiettivi definiti al paragrafo 2.
+4. In linea generale, il Centro pubblica o rende in ogni altro modo disponibili, alle
+condizioni fissate dal Consiglio, i risultati scientifici e tecnici delle sue attività,
+purché detti risultati non siano contemplati all’articolo 15.
+5. Il Centro può condurre attività richieste da terze parti che siano in linea con i fini
+e gli obiettivi del Centro e che siano approvate dal Consiglio conformemente
+all’articolo 6, paragrafo 2, lettera (g). Il costo di queste attività verrà sostenuto dalla
+terza parte in questione.
+6. Il Centro può portare avanti Programmi opzionali conformemente all’articolo 11,
+paragrafo 3.
 Art. 3
+
+Cooperazione con altre entità
+
 1. Per il conseguimento dei suoi obiettivi, il Centro collabora il più ampiamente
 possibile, conformemente alla tradizione meteorologica internazionale, con i governi
 e con gli organismi nazionali degli Stati membri, nonché con gli Stati non membri
 del Centro e con le organizzazioni internazionali scientifiche o tecniche, governative
-o non governative, le cui attività siano collegate con i suoi obiettivi.
-2. Il Centro ha inoltre la facoltà di concludere accordi di cooperazione:
-a)
-
-con degli Stati, alle condizioni previste dall’articolo 6 paragrafo 1 lettera e),
-
-b)
-
-con gli organismi scientifici e tecnici nazionali degli Stati membri e con le
+o non governative, le cui attività siano collegate ai suoi obiettivi.
+2. A tale scopo, il Centro ha la facoltà di concludere accordi di cooperazione:
+(a) con Stati, alle condizioni previste dall’articolo 6, paragrafo 1, lettera (e) o
+paragrafo 3, lettera (j);
+(b) con gli organismi scientifici e tecnici nazionali degli Stati membri e con le
 organizzazioni internazionali di cui al paragrafo 1, alle condizioni previste
-dall’articolo 6 paragrafo 3 lettera k).
-
+dall’articolo 6, paragrafo 3, lettera (j);
+(c) con organismi tecnici e scientifici nazionali di Stati non membri, alle condizioni previste dall’articolo 6, paragrafo 1, lettera (e).
 3. Nel quadro degli accordi di cooperazione di cui al paragrafo 2, soltanto gli organismi pubblici degli Stati membri possono beneficiare della messa a disposizione di
 una parte della capacità di calcolo del Centro.
 Art. 4
+
+Consiglio
+
 1. Il Consiglio dispone dei poteri e adotta i provvedimenti necessari all’esecuzione
 della presente Convenzione.
 2. Il Consiglio è composto al massimo di due rappresentanti per ogni Stato membro;
 uno dei due dovrebbe essere un rappresentante del suo servizio meteorologico
 nazionale. I rappresentanti possono essere assistiti nelle riunioni del Consiglio da
 consulenti.
-Un rappresentante dell’Organizzazione meteorologica mondiale è invitato a partecipare ai lavori del Consiglio in qualità di osservatore.
-3. Il Consiglio elegge tra i suoi membri un presidente ed un vicepresidente i cui
-mandati durano un anno e che non possono essere rieletti più di due volte consecutive.
-4. Il Consiglio si riunisce almeno una volta all’anno. Esso viene convocato a richiesta del presidente o a richiesta di almeno un terzo degli Stati membri. Le riunioni del
-Consiglio si tengono nella sede del Centro, a meno che il Consiglio decida altrimenti
-in casi eccezionali.
-
 3
 
 0.420.514.291
 
 Scienza e ricerca
 
-5. Per l’esecuzione del loro mandato, il presidente e il vicepresidente possono fare
-appello al concorso del direttore.
+Un rappresentante dell’Organizzazione meteorologica mondiale è invitato a partecipare ai lavori del Consiglio in qualità di osservatore.
+3. Il Consiglio elegge tra i suoi membri un Presidente ed un Vicepresidente i cui
+mandati durano un anno e che non possono essere rieletti più di due volte consecutive.
+4. Il Consiglio si riunisce almeno una volta all’anno. Esso viene convocato a richiesta del Presidente o a richiesta di almeno un terzo degli Stati membri. Le riunioni del
+Consiglio si tengono nella sede del Centro, a meno che in casi eccezionali il Consiglio decida altrimenti.
+5. Per l’esecuzione del loro mandato. il Presidente e il Vicepresidente possono fare
+appello al concorso del Direttore Generale.
 6. Il Consiglio può istituire comitati a carattere consultivo di cui determina la composizione e il mandato.
 Art. 5
-1. Per la costituzione del quorum di ciascuna sessione del Consiglio occorre la presenza dei rappresentanti della maggioranza degli Stati membri con diritto di voto.
+
+Votazioni nel Consiglio
+
+1. Per la costituzione del quorum di ciascuna sessione del Consiglio occorre la
+presenza dei rappresentanti della maggioranza degli Stati membri con diritto di voto.
 2. Ciascuno Stato membro dispone in Consiglio di un voto. Uno Stato membro
 perde il suo diritto di voto in Consiglio se l’importo dei suoi contributi arretrati
 supera l’importo dei contributi da esso dovuti in virtù dell’articolo 13 per l’esercizio
 finanziario in corso e per l’esercizio precedente. Il Consiglio, che delibera secondo
-le disposizioni dell’articolo 6 paragrafo 3 lettera m), può tuttavia autorizzare tale
+le disposizioni dell’articolo 6, paragrafo 3, lettera (l), può tuttavia autorizzare tale
 Stato membro a votare.
 3. Le decisioni del Consiglio su una questione urgente possono essere adottate
 mediante un voto per corrispondenza nell’intervallo tra le sessioni del Consiglio. In
 tal caso, la partecipazione alla votazione della maggioranza degli Stati membri con
 diritto di voto è necessaria per costituire il quorum in tali decisioni.
-4. Per la costatazione dell’unanimità e delle diverse maggioranze previste nella presente Convenzione, sono presi in considerazione solo i voti espressi a favore o contro la decisione sottoposta alla votazione nonché, nei casi in cui il Consiglio delibera
-secondo la procedura prevista all’articolo 6 paragrafo 2 i contributi finanziari degli
-Stati membri che partecipano alla votazione.
+4. Per la constatazione dell’unanimità e delle diverse maggioranze previste nella
+presente Convenzione, sono presi in considerazione solo i voti espressi a favore o
+contro la decisione sottoposta alla votazione nonché, nei casi in cui il Consiglio
+delibera secondo la procedura prevista all’articolo 6, paragrafo 2, i contributi finanziari degli Stati membri che partecipano alla votazione.
 Art. 6
+
+Maggioranze nelle votazioni
+
 1. Il Consiglio, deliberando all’unanimità:
+(a) fissa il limite massimo delle spese per l’esecuzione del programma delle
+attività del Centro relativo ai cinque anni successivi all’entrata in vigore
+della presente Convenzione;
+(b) delibera sull’adesione di Stati, conformemente alle disposizioni dell’articolo 23, e ne stabilisce le condizioni conformemente alle disposizioni
+dell’articolo 13, paragrafo 3;
 
 4
-
-a)
-
-fissa il limite massimo delle spese per l’esecuzione del programma delle attività del Centro relativo ai cinque anni successivi all’entrata in vigore della
-presente Convenzione;
-
-b)
-
-delibera sull’ammissione di nuovi membri, conformemente alle disposizioni
-dell’articolo 23, e ne stabilisce le condizioni conformemente alle disposizioni dell’articolo 13 paragrafo 3;
-
-c)
-
-decide, conformemente alle disposizioni dell’articolo 20, in merito al ritiro
-della qualità di membro ad uno Stato, il quale non partecipa al voto su questo punto;
-
-d)
-
-decide in merito allo scioglimento del Centro conformemente alle disposizioni dell’articolo 21 paragrafi 1 e 2;
-
-e)
-
-autorizza il direttore a negoziare accordi di cooperazione con degli Stati;
-esso può autorizzarlo a concludere detti accordi;
 
 Istituzione del centro europeo per le previsioni meteorologiche
 a medio termine
 
-f)
-
 0.420.514.291
 
-conclude, con uno o più Stati membri, conformemente alle disposizioni
-dell’articolo 22 del protocollo sui privilegi e le immunità1 previsto all’articolo 16, ogni accordo complementare per l’esecuzione di tale protocollo.
-
-2. Il Consiglio, deliberando a maggioranza dei due terzi degli Stati membri, sempreché l’insieme dei contributi di questi Stati rappresenti almeno due terzi del totale
-dei contributi nel bilancio del Centro:
-a)
-
-adotta il regolamento finanziario del Centro;
-
-b)
-
-adotta, conformemente alle disposizioni dell’articolo 12 paragrafo 3 il bilancio annuale e la tabella dell’organico del Centro ad esso allegata ed eventualmente i bilanci suppletivi o rettificativi ed approva la valutazione globale
-delle spese e delle entrate da prevedere per i tre esercizi successivi; se non ha
-ancora adottato tale bilancio, autorizza il direttore a procedere, nel corso di
-un mese determinato, ad impegni e spese superiori ai limiti di cui all’articolo 12 paragrafo 5 primo comma;
-
-c)
-
-decide, su proposta del direttore, in merito ai beni immobili ed alle attrezzature il cui acquisto o affitto da parte del Centro comporti una spesa rilevante;
-
-d)
-
-delibera sulle misure da prendere in caso di denuncia della presente Convenzione ai sensi dell’articolo 19;
-
-e)
-
-decide l’eventuale mantenimento del Centro, nel caso di denuncia della presente Convenzione ai sensi dell’articolo 21 paragrafo l; gli Stati membri che
-procedono alla denuncia non partecipano al voto su tale punto;
-
-f)
-
-fissa, conformemente all’articolo 21 paragrafo 3 le modalità di liquidazione
-del Centro in caso di scioglimento del medesimo.
-
-3. Il Consiglio, deliberando a maggioranza di due terzi:
-
-1
-
-a)
-
-adotta il proprio regolamento interno;
-
-b)
-
-adotta lo statuto e la tabella degli stipendi del personale del Centro, stabilisce
-la natura e le norme relative alla concessione dei vantaggi accessori di cui il
-personale beneficia e fissa i diritti degli agenti relativi ai diritti di proprietà
-industriale e ai diritti d’autore derivanti da lavori effettuati dagli agenti
-nell’esercizio delle loro funzioni;
-
-c)
-
-approva l’accordo da concludere, conformemente alle disposizioni dell’articolo 16, tra il Centro e lo Stato nel cui territorio è situata la sede del Centro;
-
-d)
-
-nomina il direttore del Centro e il suo supplente per una durata di cinque
-anni al massimo; il loro mandato può essere rinnovato una o più volte, ogni
-volta per una durata non superiore a cinque anni;
-
-e)
-
-fissa il numero dei revisori dei conti, la durata del loro mandato, l’ammontare della loro retribuzione e procede alla loro nomina conformemente all’articolo 14 paragrafo 2;
+(c) decide, conformemente alle disposizioni dell’articolo 20, in merito al ritiro
+della qualità di membro ad uno Stato, il quale non partecipa al voto su questo punto;
+(d) decide in merito allo scioglimento del Centro conformemente alle disposizioni dell’articolo 21, paragrafi 1 e 2;
+(e) autorizza il Direttore Generale a negoziare accordi di cooperazione con Stati
+non membri e con i loro organismi tecnici e scientifici nazionali; esso può
+autorizzare il Direttore Generale a concludere detti accordi;
+(f) conclude, con uno o più Stati membri, conformemente alle disposizioni
+dell’articolo 22 del Protocollo sui privilegi e sulle immunità2 previsto
+all’articolo 16, ogni accordo complementare per l’esecuzione di tale protocollo;
+(g) decide in merito al trasferimento della sede del Centro, conformemente
+all’articolo 1, paragrafo 5.
+2. Il Consiglio, deliberando a maggioranza dei due terzi degli Stati membri, sempreché l’insieme dei contributi di questi Stati rappresenti almeno due terzi del totale dei
+contributi nel bilancio del Centro:
+(a) adotta il regolamento finanziario del Centro;
+(b) adotta, conformemente alle disposizioni dell’articolo 12, paragrafo 3, il
+bilancio annuale e la tabella dell’organico del Centro ad esso allegata ed
+eventualmente i bilanci suppletivi o rettificativi ed avvalla la valutazione
+globale delle spese e delle entrate da prevedere per i tre esercizi successivi;
+se non ha ancora adottato tale bilancio, autorizza il Direttore Generale a procedere, nel corso di un mese determinato, ad impegni e spese superiori ai
+limiti di cui all’articolo 12, paragrafo 5, primo comma;
+(c) adotta, fatte salve le disposizioni del paragrafo 1, lettera (a), il programma di
+attività del Centro, conformemente alle disposizioni dell’articolo 11, paragrafo 1;
+(d) decide, su proposta del Direttore Generale, in merito ai beni immobili ed alle
+attrezzature il cui acquisto o affitto da parte del Centro comporti una spesa
+rilevante;
+(e) adotta la procedura per i Programmi opzionali conformemente all’articolo 11, paragrafo 3;
+(f) adotta Programmi opzionali specifici conformemente all’articolo 11, paragrafo 3;
+(g) approva le attività richieste da terze parti conformemente all’articolo 2,
+paragrafo 5;
+(h) decide la politica di distribuzione dei prodotti del Centro e di altri risultati
+della sua attività;
+2
 
 RS 0.192.110.942.9
 
@@ -292,154 +243,158 @@ RS 0.192.110.942.9
 
 Scienza e ricerca
 
-f)
+(i)
 
-può porre fine al mandato del direttore o del suo supplente o procedere alla
-loro sospensione conformemente alle disposizioni statutarie loro applicabili;
+delibera sulle misure da prendere in caso di denuncia della presente Convenzione ai sensi dell’articolo 19;
 
-g)
+(j)
 
-approva il regolamento interno del Comitato consultivo scientifico conformemente all’articolo 7 paragrafo 4;
+decide l’eventuale mantenimento del Centro, nel caso di denuncia della presente Convenzione ai sensi dell’articolo 21, paragrafo 1; gli Stati membri
+che procedono alla denuncia non partecipano al voto su tale punto;
 
-h)
+(k) fissa, conformemente all’articolo 21, paragrafo 3, le modalità di liquidazione
+del Centro in caso di scioglimento del medesimo;
+(l)
 
-fissa, conformemente all’articolo 13 paragrafi 1 e 3 la tabella dei contributi
-finanziari degli Stati membri e decide di ridurre temporaneamente il contributo di uno Stato membro in circostanze speciali riguardanti tale Stato, conformemente all’articolo 13 paragrafo 2;
+stabilisce in quale misura vengono rispettivamente utilizzate le lingue ufficiali e le lingue di lavoro in conformità all’articolo 1, paragrafo 6.
 
-i)
+3. Il Consiglio, deliberando a maggioranza di due terzi:
+(a) adotta il proprio regolamento interno;
+(b) adotta lo statuto e la tabella degli stipendi del personale del Centro, stabilisce
+la natura e le norme relative alla concessione dei vantaggi accessori di cui il
+personale beneficia e fissa i diritti degli agenti relativi ai diritti di proprietà
+industriale e ai diritti d’autore derivanti da lavori effettuati dagli agenti
+nell’esercizio delle loro funzioni;
+(c) approva l’accordo da concludere, conformemente alle disposizioni dell’articolo 16, tra il Centro e lo Stato nel cui territorio è situata la sede del Centro;
+(d) nomina il Direttore Generale del Centro e il suo supplente per una durata
+massima di cinque anni; il loro mandato può essere rinnovato una o più
+volte, ogni volta per una durata non superiore a cinque anni;
+(e) fissa il numero dei revisori dei conti, la durata del loro mandato, l’ammontare della loro retribuzione e procede alla loro nomina conformemente
+all’articolo 14, paragrafo 2;
+(f) può porre fine al mandato del Direttore Generale o del suo supplente o procedere alla loro sospensione conformemente alle disposizioni statutarie loro
+applicabili;
+(g) approva il regolamento interno del Comitato Scientifico Consultivo conformemente all’articolo 7, paragrafo 4;
+(h) fissa, conformemente all’articolo 13, paragrafi 1 e 3, la tabella dei contributi
+finanziari degli Stati membri e decide di ridurre temporaneamente il contributo di uno Stato membro in circostanze speciali riguardanti tale Stato, conformemente all’articolo 13, paragrafo 2;
 
-adotta, fatte salve le disposizioni del paragrafo 1 lettera a), il programma di
-attività del Centro, conformemente alle disposizioni dell’articolo 11;
+6
 
-j)
+(i)
 
 delibera ogni anno, dopo aver preso conoscenza della relazione dei revisori
 dei conti, sui conti dell’esercizio trascorso, nonché sul bilancio delle attività
 e delle passività del Centro e dà atto al direttore dell’esecuzione del bilancio;
 
-k)
+(j)
 
-autorizza il direttore a negoziare accordi di cooperazione con gli organismi
-scientifici e tecnici nazionali degli Stati membri, e con le organizzazioni
-internazionali scientifiche o tecniche governative o non governative le cui
-attività hanno un rapporto con i suoi obiettivi; può autorizzarlo a concludere
-tali accordi;
-
-l)
-
-fissa le condizioni alle quali l’utilizzazione delle licenze di cui gli Stati
-membri beneficiano conformemente all’articolo 15 paragrafi 1 e 2 può
-essere estesa ad applicazioni diverse dalle previsioni meteorologiche;
-
-m) decide sull’eventuale mantenimento del diritto di voto di uno Stato membro
-nel caso previsto dall’articolo 5 paragrafo 2. Lo Stato membro in questione
-non partecipa al voto su questo punto;
-n)
-
-adotta, conformemente all’articolo 18, le raccomandazioni rivolte agli Stati
-membri sugli emendamenti da apportare alla presente Convenzione;
-
-o)
-
-determina, conformemente all’articolo 17 del protocollo sui privilegi e sulle
-immunità previsto all’articolo 16, le categorie di membri del personale cui si
-applicano, in tutto o in parte, gli articoli 13 e 15 di tale protocollo, nonché le
-categorie di esperti cui si applica l’articolo 14 dello stesso protocollo.
-
-4. Quando non è prevista una maggioranza speciale, il Consiglio delibera a maggioranza semplice.
-Art. 7
-1. Il Comitato consultivo scientifico è composto di dodici membri nominati dal
-Consiglio a titolo personale per una durata di quattro anni. Esso è rinnovato per un
-quarto ogni anno, restando inteso che ciascuno dei membri non può accettare più di
-due mandati consecutivi.
-Un rappresentante dell’Organizzazione meteorologica mondiale è invitato a partecipare ai lavori del Comitato.
-
-6
+autorizza il Direttore Generale a negoziare accordi di cooperazione con gli
+Stati membri, con gli organismi scientifici e tecnici nazionali degli Stati
+membri e con organizzazioni internazionali scientifiche o tecniche governative o non governative le cui attività hanno un rapporto con i suoi obiettivi;
+può inoltre autorizzare il Direttore Generale a concludere tali accordi;
 
 Istituzione del centro europeo per le previsioni meteorologiche
 a medio termine
 
 0.420.514.291
 
+(k) fissa le condizioni alle quali l’utilizzazione delle licenze di cui gli Stati
+membri beneficiano conformemente all’articolo 15, paragrafi 2 e 3, può
+essere estesa ad applicazioni diverse dalle previsioni meteorologiche;
+(l)
+
+decide sull’eventuale mantenimento del diritto di voto di uno Stato membro
+nel caso previsto dall’articolo 5, paragrafo 2. Lo Stato membro in questione
+non partecipa al voto su questo punto;
+
+(m) raccomanda agli Stati membri, conformemente all’articolo 18, eventuali
+emendamenti alla presente Convenzione;
+(n) determina, conformemente all’articolo 17 del protocollo sui privilegi e sulle
+immunità previsto all’articolo 16, le categorie di membri del personale cui si
+applicano, in tutto o in parte, gli articoli 13 e 15 di tale protocollo, nonché le
+categorie di esperti cui si applica l’articolo 14 dello stesso protocollo;
+(o) adotta la strategia di lungo termine conformemente all’articolo 11, paragrafo 2.
+4. Quando non è prevista una maggioranza speciale, il Consiglio delibera a maggioranza semplice.
+Art. 7
+
+Comitato Scientifico Consultivo
+
+1. Il Comitato Scientifico Consultivo è composto di dodici membri nominati dal
+Consiglio a titolo personale per una durata di quattro anni. Esso è rinnovato per un
+quarto ogni anno, restando inteso che ciascuno dei membri non può accettare più di
+due mandati consecutivi.
+Un rappresentante dell’Organizzazione meteorologica mondiale è invitato a partecipare ai lavori del Comitato.
 I membri del Comitato sono scelti tra i ricercatori degli Stati membri in modo da
-rappresentare la gamma più estesa possibile di discipline aventi attinenza con le attività del Centro. Il direttore presenta al Consiglio un elenco di candidati.
-2. Il Comitato formula pareri e raccomandazioni al Consiglio sul progetto di programma di attività del Centro elaborato dal direttore e su qualsiasi altro problema
-presentatogli dal Consiglio. Il direttore tiene il Comitato al corrente dell’esecuzione
-del programma. Il Comitato esprime pareri sui risultati ottenuti.
+rappresentare la gamma più estesa possibile di discipline aventi attinenza con le
+attività del Centro. Il Direttore Generale presenta al Consiglio un elenco di candidati.
+2. Il Comitato formula pareri e raccomandazioni al Consiglio sul progetto di programma di attività del Centro elaborato dal Direttore Generale e su qualsiasi altro
+problema presentatogli dal Consiglio. Il Direttore Generale tiene il Comitato al
+corrente dell’esecuzione del programma. Il Comitato esprime pareri sui risultati
+ottenuti.
 3. Il Comitato può invitare taluni esperti, in particolare persone facenti parte dei
 servizi che utilizzano le prestazioni del Centro, a partecipare ai suoi lavori quando si
 tratti di risolvere determinati problemi.
 4. Il Comitato stabilisce il proprio regolamento interno. Quest’ultimo entra in vigore
-dopo essere stato approvato dal Consiglio che delibera conformemente all’articolo 6
-paragrafo 3 lettera g).
+dopo essere stato approvato dal Consiglio che delibera conformemente all’articolo 6,
+paragrafo 3, lettera (g).
 Art. 8
-1. Il Comitato finanziario si compone di:
-a)
 
-un rappresentante di ciascuno dei quattro Stati membri che versano i contributi più alti;
+Comitato Finanze
 
-b)
-
-tre rappresentanti degli altri Stati membri, designati da questi ultimi per la
-durata di un anno; ciascuno di detti Stati non può essere rappresentato più di
-due volte consecutive in seno al Comitato.
-
-2. Alle condizioni previste dal regolamento finanziario, il Comitato formula pareri e
-raccomandazioni ad uso del Consiglio su tutti i problemi finanziari sottoposti a
-quest’ultimo ed esercita le competenze delegategli dal Consiglio in materia finanziaria.
-Art. 9
-1. Il direttore è il capo dei servizi del Centro. Egli rappresenta quest’ultimo nei rapporti esterni. Egli presiede, sotto l’autorità del Consiglio, all’attuazione dei compiti
-devoluti al Centro. Prende parte a tutte le riunioni del Consiglio, senza diritto di
-voto.
-Il Consiglio designa la persona che assicura l’interim del direttore.
-2. Il direttore:
-a)
-
-adotta tutte le misure necessarie per il buon funzionamento del Centro;
-
-b)
-
-esercita, fatto salvo il disposto dell’articolo 10 paragrafo 4 i poteri che gli
-sono conferiti dallo statuto del personale;
-
-c)
-
-sottopone al Consiglio il progetto di programma di attività del Centro cui
-sono acclusi i pareri e le raccomandazioni del Comitato consultivo scientifico;
-
+1. Il Comitato Finanze si compone di:
 7
 
 0.420.514.291
 
 Scienza e ricerca
 
-d)
+(a) un rappresentante di ciascuno dei quattro Stati membri che versano i contributi più alti;
+(a) rappresentanti degli altri Stati membri, designati da questi ultimi per la durata di un anno; ciascuno di detti Stati non può essere rappresentato più di due
+volte consecutive in seno al Comitato. Il numero di questi rappresentanti è
+pari a un quinto del numero degli altri Stati membri.
+2. Alle condizioni previste dal regolamento finanziario, il Comitato formula pareri e
+raccomandazioni ad uso del Consiglio su tutti i problemi finanziari sottoposti a
+questo ultimo ed esercita le competenze delegategli dal Consiglio in materia finanziaria.
+Art. 9
 
-prepara ed esegue il bilancio del Centro conformemente alle disposizioni del
+Direttore Generale
+
+1. Il Direttore Generale è il capo dei servizi del Centro. Egli rappresenta
+quest’ultimo nei rapporti esterni. Egli presiede, sotto l’autorità del Consiglio,
+all’attuazione dei compiti devoluti al Centro. Prende parte a tutte le riunioni del
+Consiglio, senza diritto di voto.
+Il Consiglio designa la persona che assicura l’interim del Direttore Generale.
+2. Il Direttore Generale:
+(a) adotta tutte le misure necessarie per il buon funzionamento del Centro;
+(b) esercita, fatto salvo il disposto dell’articolo 10, paragrafo 4, i poteri che gli
+sono conferiti dallo statuto del personale;
+(c) sottopone al Consiglio il progetto di programma di attività e un progetto di
+strategia di lungo termine del Centro accludendo i pareri e le raccomandazioni del Comitato Scientifico Consultivo;
+(d) prepara ed esegue il bilancio del Centro conformemente alle disposizioni del
 regolamento finanziario;
-
-e)
-
-tiene il conto esatto di tutte le entrate e spese del Centro, conformemente alle
+(e) tiene il conto esatto di tutte le entrate e spese del Centro, conformemente alle
 disposizioni del regolamento finanziario;
-
-f)
-
-sottopone annualmente all’approvazione del Consiglio i conti relativi
+(f) sottopone annualmente all’approvazione del Consiglio i conti relativi
 all’esecuzione del bilancio e il consuntivo delle attività e delle passività, elaborati conformemente alle disposizioni del regolamento finanziario, nonché
-la relazione di attività del Centro;
-
-g)
-
-conclude, conformemente all’articolo 6 paragrafo 1 lettera e) e paragrafo 3
-lettera k), gli accordi di cooperazione necessari per la realizzazione degli
+la relazione sull’attività del Centro;
+(g) conclude, conformemente all’articolo 6, paragrafo 1, lettera (e) e paragrafo
+3, lettera (j), gli accordi di cooperazione necessari per la realizzazione degli
 obiettivi del Centro.
+3. Nell’adempimento delle sue funzioni, il Direttore Generale è assistito dal personale del Centro.
 
-3. Nell’adempimento delle sue funzioni, il direttore è assistito dal personale del
-Centro.
+8
+
+Istituzione del centro europeo per le previsioni meteorologiche
+a medio termine
+
 Art. 10
+
+0.420.514.291
+
+Personale
+
 1. Fatte salve le disposizioni del secondo comma, il personale del Centro è retto
-dallo statuto del personale adottato dal Consiglio che delibera conformemente all’articolo 6 paragrafo 3 lettera b).
+dallo statuto del personale adottato dal Consiglio che delibera conformemente
+all’articolo 6, paragrafo 3, lettera (b).
 Se le condizioni di impiego di un agente del Centro non dipendono da tale statuto,
 esse sono sottoposte al diritto applicabile nello Stato in cui l’interessato esercita le
 sue attività.
@@ -449,32 +404,54 @@ essere riservato ai cittadini di un determinato Stato membro.
 3. Si può ricorrere ad agenti degli organismi nazionali degli Stati membri, messi a
 disposizione del Centro a tempo determinato.
 4. Il Consiglio approva la nomina e il licenziamento degli agenti dei gradi superiori,
-definiti dallo statuto del personale, nonché del controllore finanziario e del suo supplente.
+definiti dallo statuto del personale, nonché del controllore finanziario e del suo
+supplente.
 5. Le controversie che possono sorgere dall’applicazione dello statuto del personale
-o dall’esecuzione di contratti di assunzione del personale sono disciplinate alle condizioni previste dallo statuto.
-6. Chiunque lavori al Centro è soggetto all’autorità del direttore e deve rispettare
-tutte le norme generali approvate dal Consiglio.
+o dall’esecuzione di contratti di assunzione del personale sono disciplinate alle
+condizioni previste dallo statuto.
+6. Chiunque lavori al Centro è soggetto all’autorità del Direttore Generale e deve
+rispettare tutte le norme generali approvate dal Consiglio.
 7. Ciascuno Stato membro è tenuto a rispettare il carattere internazionale delle
-responsabilità del direttore e degli altri agenti del Centro. Nell’esercizio delle loro
-funzioni, il direttore e gli altri agenti non devono chiedere né accettare istruzioni da
-alcun governo o autorità estranea al Centro.
+responsabilità del Direttore Generale e degli altri agenti del Centro. Nell’esercizio
+delle loro funzioni, il Direttore Generale e gli altri agenti non devono chiedere né
+accettare istruzioni da alcun governo o autorità estranea al Centro.
+Art. 11
 
-8
+Programma di attività, strategia di lungo termine e programmi
+opzionali
 
-Istituzione del centro europeo per le previsioni meteorologiche
-a medio termine
+1. Il programma di attività del Centro è adottato, su proposta del Direttore Generale,
+dal Consiglio che delibera conformemente all’articolo 6, paragrafo 2, lettera (c).
+Il programma abbraccia in linea di massima un periodo di quattro anni e deve, ogni
+anno, essere adattato e completato per un periodo supplementare di un anno. Il
+programma determina il limite massimo delle spese per tutta la durata del programma e contiene inoltre una stima, suddivisa per anno e per grandi categorie, delle
+spese inerenti alla loro esecuzione.
+Il limite massimo di cui sopra può essere modificato soltanto secondo la procedura
+di cui all’articolo 6, paragrafo 2, lettera (c).
+2. Almeno ogni cinque anni, il Consiglio prende in considerazione la preparazione
+di una strategia di lungo termine da attuarsi nei periodi e per la durata decisa dal
+Consiglio stesso. La strategia di lungo termine deve contenere una visione degli
+obiettivi strategici del Centro e indicare la direzione da seguire per lo sviluppo
+dell’attività del Centro nel corso del periodo di attuazione della strategia.
+9
 
 0.420.514.291
 
-Art. 11
-Il programma di attività del Centro è adottato, su proposta del direttore, dal Consiglio che delibera conformemente all’articolo 6 paragrafo 3 lettera i).
-Il programma abbraccia in linea di massima un periodo di quattro anni e deve, ogni
-anno, essere adattato e completato per un periodo supplementare di un anno. Il programma determina il limite massimo delle spese per tutta la durata del programma e
-contiene inoltre una stima, suddivisa per anno e per grandi categorie, delle spese
-inerenti alla loro esecuzione.
-Il limite massimo di cui sopra può essere modificato soltanto secondo la procedura
-di cui all’articolo 6 paragrafo 3 lettera i).
+Scienza e ricerca
+
+La strategia è adottata, su proposta del Direttore Generale, dal Consiglio che delibera
+conformemente all’articolo 6, paragrafo 3, lettera (o).
+3. Un programma opzionale è un programma proposto da uno Stato membro o da un
+gruppo di Stati membri a cui partecipano tutti gli Stati membri tranne quelli che
+hanno ufficialmente dichiarato di non voler partecipare. Questo programma contribuisce al raggiungimento dei fini e degli obiettivi del Centro conformemente
+all’articolo 2, paragrafo 1 e paragrafo 2.
+(a) La procedura relativa ai programmi opzionali viene adottata dal Consiglio
+conformemente all’articolo 6, paragrafo 2, lettera (e).
+(b) I programmi opzionali specifici vengono adottati dal Consiglio conformemente all’articolo 6, paragrafo 2, lettera (f).
 Art. 12
+
+Bilancio
+
 1. Il bilancio del Centro è stabilito per ogni esercizio finanziario, prima dell’apertura del medesimo, alle condizioni fissate dal regolamento finanziario.
 Le spese del Centro sono coperte con i contributi finanziari degli Stati membri e con
 gli eventuali altri introiti del Centro.
@@ -484,52 +461,50 @@ moneta dello Stato in cui ha sede il Centro.
 Alle condizioni previste dal regolamento finanziario possono essere concessi stanziamenti d’impegno per un periodo eccedente l’esercizio finanziario.
 Viene inoltre stabilita una stima globale delle spese e delle entrate, suddivise per
 grandi categorie, da prevedere per i tre esercizi successivi.
-3. Il Consiglio, che delibera conformemente all’articolo 6 paragrafo 2 lettera b),
+3. Il Consiglio, che delibera conformemente all’articolo 6, paragrafo 2, lettera (b),
 adotta il bilancio di ogni esercizio e la tabella dell’organico ad esso allegata nonché,
-eventualmente, i bilanci suppletivi o rettificativi, ed approva la stima globale delle
+eventualmente, i bilanci suppletivi o rettificativi, ed avvalla la stima globale delle
 spese e delle entrate da prevedere per i tre esercizi successivi.
 4. L’adozione del bilancio da parte del Consiglio comporta:
-a)
-
-l’obbligo per ogni Stato membro di mettere a disposizione del Centro i contributi finanziari fissati nel bilancio;
-
-b)
-
-l’autorizzazione, per il direttore, di procedere agli impegni ed alle spese nel
-limite degli stanziamenti che sono stati autorizzati.
-
+(a) l’obbligo per ogni Stato membro di mettere a disposizione del Centro i contributi finanziari fissati nel bilancio;
+(b) l’autorizzazione, per il Direttore Generale, di procedere agli impegni ed alle
+spese nel limite degli stanziamenti che sono stati autorizzati.
 5. Se all’inizio di un esercizio finanziario il bilancio non è ancora stato adottato dal
-Consiglio, il direttore potrà procedere mensilmente agli impegni e alle spese per
-capitoli, purché non superino un dodicesimo degli stanziamenti iscritti nel bilancio
-dell’esercizio precedente, senza che tale misura possa avere l’effetto di mettere a sua
-disposizione stanziamenti superiori ad un dodicesimo di quelli previsti nel progetto
-del bilancio.
+Consiglio, il Direttore Generale potrà procedere mensilmente agli impegni e alle
+spese per capitoli, purché non superino un dodicesimo degli stanziamenti iscritti nel
+bilancio dell’esercizio precedente, senza che tale misura possa avere l’effetto di
+mettere a sua disposizione stanziamenti superiori ad un dodicesimo di quelli previsti
+nel progetto del bilancio.
 
-9
+10
+
+Istituzione del centro europeo per le previsioni meteorologiche
+a medio termine
 
 0.420.514.291
-
-Scienza e ricerca
 
 Gli Stati membri versano ogni mese, a titolo previsionale, conformemente alla
 tabella di cui all’articolo 13, le somme necessarie per garantire l’applicazione delle
 disposizioni del primo comma.
 6. Il bilancio è eseguito alle condizioni fissate dal regolamento finanziario.
 Art. 13
-1. Ogni Stato membro versa annualmente al Centro un contributo, in valuta convertibile, fissato sulla base della tabella adottata ogni tre anni dal Consiglio, che delibera conformemente all’articolo 6 paragrafo 3 lettera h). Tale tabella si basa sulla
-media del prodotto nazionale lordo di ogni Stato membro relativo agli ultimi tre anni
+
+Contributi degli Stati membri
+
+1. Ogni Stato membro versa annualmente al Centro un contributo, in valuta convertibile, fissato sulla base della tabella adottata ogni tre anni dal Consiglio, che delibera conformemente all’articolo 6, paragrafo 3, lettera (h). Tale tabella si basa sulla
+media del reddito nazionale lordo di ogni Stato membro relativo agli ultimi tre anni
 civili per i quali vi sono statistiche.
-2. Il Consiglio, che delibera conformemente all’articolo 6 paragrafo 3 lettera h), può
-decidere di ridurre temporaneamente il contributo di uno Stato membro a causa di
-circostanze particolari di tale Stato. È considerata circostanza particolare l’esistenza
-in uno Stato membro di un prodotto nazionale lordo, per abitante, inferiore ad un
-importo determinato dal Consiglio, che delibera secondo la procedura di cui
-all’articolo 6 paragrafo 3.
+2. Il Consiglio, che delibera conformemente all’articolo 6, paragrafo 3, lettera (h),
+può decidere di ridurre temporaneamente il contributo di uno Stato membro a causa
+di circostanze particolari di tale Stato. È considerata circostanza particolare l’esistenza in uno Stato membro di un reddito nazionale lordo, per abitante, inferiore ad
+un importo determinato dal Consiglio, che delibera secondo la procedura di cui
+all’articolo 6, paragrafo 3.
 3. Quando uno Stato diventa parte della presente Convenzione posteriormente
 all’entrata in vigore della medesima, la tabella dei contributi è modificata dal Consiglio secondo la base di calcolo di cui al paragrafo 1. La nuova tabella diventa effettiva alla data alla quale lo Stato in questione diventa parte della presente Convenzione.
-Se uno Stato diventa parte della presente Convenzione posteriormente al 31 dicembre dell’anno della sua entrata in vigore, esso ha l’obbligo di versare, oltre al contributo previsto al paragrafo 1, un contributo supplementare unico alle spese precedentemente sostenute dal Centro. L’importo di tale contributo supplementare è fissato dal Consiglio, che delibera secondo la procedura di cui all’articolo 6 paragrafo 1.
+Se uno Stato diventa parte della presente Convenzione posteriormente al 31 dicembre dell’anno della sua entrata in vigore, esso ha l’obbligo di versare, oltre al contributo previsto al paragrafo 1, un contributo supplementare unico alle spese precedentemente sostenute dal Centro. L’importo di tale contributo supplementare è fissato
+dal Consiglio, che delibera secondo la procedura di cui all’articolo 6, paragrafo 1.
 Salvo decisione contraria presa dal Consiglio, che delibera secondo la procedura di
-cui all’articolo 6 paragrafo 1, ogni contributo supplementare versato ai sensi del
+cui all’articolo 6, paragrafo 1, ogni contributo supplementare versato ai sensi del
 secondo comma viene dedotto dai contributi degli altri Stati membri. Tale riduzione
 è calcolata proporzionalmente ai contributi effettivamente versati da ogni Stato
 membro prima dell’esercizio in corso.
@@ -539,95 +514,60 @@ effettiva alla data alla quale lo Stato in questione cessa di essere parte della
 Convenzione.
 5. Le modalità di versamento dei contributi sono stabilite dal regolamento finanziario.
 
-10
-
-Istituzione del centro europeo per le previsioni meteorologiche
-a medio termine
+11
 
 0.420.514.291
-
 Art. 14
+
+Scienza e ricerca
+
+Revisione contabile
+
 1. I conti relativi alla totalità delle entrate e spese del bilancio, nonché il bilancio
 dell’attivo e passivo del Centro vengono verificati, alle condizioni previste dal
-regolamento finanziario, da revisori dei conti che offrano ogni garanzia d’indipendenza. Tale verifica viene effettuata sui documenti e, se necessario, sul posto, ed
-ha lo scopo di costatare la legittimità e la regolarità delle entrate e spese e di accertarsi della sana gestione finanziaria del Centro. 1 revisori dei conti presentano al
-Consiglio una relazione sui conti annui.
-2. Il Consiglio, che delibera su proposta del Comitato finanziario conformemente
-all’articolo 6 paragrafo 3 lettera e), stabilisce il numero dei revisori dei conti, la
+regolamento finanziario, da revisori dei conti che offrano ogni garanzia d’indipendenza. Tale verifica viene effettuata sui documenti e, se necessario, sul posto, ed ha
+lo scopo di costatare la legittimità e la regolarità delle entrate e spese e di accertarsi
+della sana gestione finanziaria del Centro. I revisori dei conti presentano al Consiglio una relazione sui conti annui.
+2. Il Consiglio, che delibera su proposta del Comitato Finanze conformemente
+all’articolo 6, paragrafo 3, lettera (e), stabilisce il numero dei revisori dei conti, la
 durata del loro mandato, l’ammontare della loro retribuzione e procede alla loro
 nomina.
-3. Il direttore fornisce ai revisori dei conti tutte le informazioni e l’assistenza necessari ai fini della verifica di cui al paragrafo 1.
+3. Il Direttore Generale fornisce ai revisori dei conti tutte le informazioni e
+l’assistenza necessari ai fini della verifica di cui al paragrafo 1.
 Art. 15
-1. Ciascuno Stato membro beneficia, a titolo gratuito, per le proprie necessità nel
+
+Diritti di proprietà e licenze
+
+1. Il Centro è proprietario esclusivo a livello mondiale di tutti i suoi prodotti e di
+tutti gli altri risultati delle sue attività.
+2. Ciascuno Stato membro beneficia, a titolo gratuito, per le proprie necessità nel
 settore della previsione meteorologica, di una licenza non esclusiva e di ogni altro
 diritto d’uso non esclusivo, sui diritti di proprietà industriale, sui programmi di
 ordinatori e sulle cognizioni tecnologiche che sono conseguenti ai lavori eseguiti in
 applicazione della presente Convenzione e che appartengono al Centro.
-2. Quando i diritti di cui al paragrafo 1 non appartengono al Centro, quest’ultimo si
+3. Quando i diritti di cui al paragrafo 2 non appartengono al Centro, quest’ultimo si
 adopererà per ottenere i diritti necessari secondo le condizioni fissate dal Consiglio.
-3. Le condizioni alle quali le licenze di cui al paragrafo 1 possono essere estese ad
+4. Le condizioni alle quali le licenze di cui al paragrafo 2 possono essere estese ad
 applicazioni diverse dalle previsioni meteorologiche sono oggetto di una decisione
-del Consiglio adottata conformemente all’articolo 6 paragrafo 3 lettera 1).
+del Consiglio adottata conformemente all’articolo 6, paragrafo 3, lettera (k).
 Art. 16
+
+Privilegi, immunità e responsabilità
+
 I privilegi e le immunità di cui il Centro, i rappresentanti degli Stati membri, nonché
 il personale e gli esperti del Centro godono nel territorio degli Stati membri sono
-fissati in un protocollo allegato2 alla presente Convenzione, di cui costituisce parte
+fissati in un protocollo allegato alla presente Convenzione, di cui costituisce parte
 integrante, e in un accordo da concludersi fra il Centro e lo Stato sul cui territorio è
 situata la sede del Centro. Detto accordo è approvato dal Consiglio che delibera
-conformemente all’articolo 6 paragrafo 3 lettera c).
+conformemente all’articolo 6, paragrafo 3, lettera (c).
 Art. 17
+
+Controversie
+
 1. Ogni controversia che opponga fra loro gli Stati membri oppure uno o più Stati
-membri ed il Centro sull’interpretazione o sull’applicazione della presente Convenzione, ivi compreso il protocollo sui privilegi e le immunità3 previsto all’articolo 16,
-2
-3
-
-RS 0.192.110.942.9
-RS 0.192.110.942.9
-
-11
-
-0.420.514.291
-
-Scienza e ricerca
-
+membri ed il Centro sull’interpretazione o sull’applicazione della presente Convenzione, ivi compreso il protocollo sui privilegi e le immunità previsto all’articolo 16,
 o su uno dei casi previsti all’articolo 24 di detto protocollo, che non possa essere
 risolta grazie ai buoni uffici del Consiglio, è sottoposta, su istanza inviata da una
-delle parti in causa all’altra, ad un tribunale arbitrale, costituito conformemente alle
-disposizioni del paragrafo 2 primo comma, a meno che le parti non convengano tra
-di esse, entro un termine di tre mesi, di risolvere la controversia in un altro modo.
-2. Ognuna delle parti della controversia, anche se costituita da più Stati membri,
-designa un membro del tribunale arbitrale entro due mesi dalla data di ricevimento
-della istanza di cui al paragrafo 1. Tali membri designano, entro due mesi dalla designazione del secondo membro, un terzo membro che sarà il presidente del tribunale
-e che non può essere cittadino di uno Stato membro parte della controversia. Se uno
-dei tre membri non è stato designato entro i termini previsti, il presidente della Corte
-internazionale di giustizia, su istanza di una delle parti, procederà alla sua designazione.
-Il tribunale arbitrale decide a maggioranza dei voti. Le sue decisioni hanno carattere
-obbligatorio per le parti della controversia. Ciascuna parte assume a proprio carico le
-spese relative al membro da essa designato presso il tribunale e alla sua rappresentanza nella procedura dinnanzi al tribunale. Le parti della controversia assumono,
-a proprio carico, in parti uguali, le spese riguardanti il presidente del tribunale e le
-altre spese, a meno che il tribunale non decida altrimenti. Il tribunale fissa le sue
-altre norme di procedura.
-Art. 18
-1. Ogni Stato membro può inviare al direttore proposte di emendamento della presente Convenzione. Il direttore sottopone dette proposte agli altri Stati membri
-almeno tre mesi prima del loro esame da parte del Consiglio. Quest’ultimo esamina
-le proposte e può, deliberando conformemente all’articolo 6 paragrafo 3 lettera n),
-raccomandare agli Stati membri di accettare gli emendamenti proposti.
-2. Gli emendamenti raccomandati dal Consiglio possono essere accettati soltanto
-per iscritto dagli Stati membri. Essi entrano in vigore trenta giorni dopo la data in cui
-il Segretario Generale del Consiglio delle Comunità Europee ha ricevuto l’ultima
-notifica scritta di accettazione.
-Art. 19
-1. Al termine di un periodo di cinque anni dalla data d’entrata in vigore, la presente
-Convenzione può essere denunciata da qualsiasi Stato membro mediante notifica al
-Segretario Generale del Consiglio delle Comunità Europee. La denuncia diventa
-effettiva alla fine del secondo esercizio finanziario successivo all’anno durante il
-quale essa è stata notificata.
-2. Lo Stato membro che ha denunciato la Convenzione rimane tenuto a contribuire
-al finanziamento di tutti gli impegni assunti dal Centro anteriormente alla denuncia
-ed a rispettare gli obblighi che lo Stato in questione, in qualità di Stato membro,
-aveva contratto nei confronti del Centro, anteriormente alla denuncia.
-3. Lo Stato membro che ha denunciato la presente Convenzione decade dai suoi
-diritti sul patrimonio del Centro e dovrà indennizzarlo, alle condizioni fissate dal
 12
 
 Istituzione del centro europeo per le previsioni meteorologiche
@@ -635,27 +575,86 @@ a medio termine
 
 0.420.514.291
 
-Consiglio che delibera conformemente all’articolo 6 paragrafo 2 lettera d), per ogni
+delle parti in causa all’altra, ad un tribunale arbitrale, costituito conformemente alle
+disposizioni del paragrafo 2, primo comma, a meno che le parti non convengano tra
+di esse, entro un termine di tre mesi, di risolvere la controversia in un altro modo.
+2. Ognuna delle parti della controversia, anche se costituita da più Stati membri,
+designa un membro del tribunale arbitrale entro due mesi dalla data di ricevimento
+della istanza di cui al paragrafo 1. Tali membri designano, entro due mesi dalla
+designazione del secondo membro, un terzo membro che sarà il presidente del
+tribunale e che non può essere cittadino di uno Stato membro parte della controversia. Se uno dei tre membri non è stato designato entro i termini previsti, il presidente
+della Corte internazionale di giustizia, su istanza di una delle parti, procederà alla
+sua designazione.
+Il tribunale arbitrale decide a maggioranza dei voti. Le sue decisioni hanno carattere
+obbligatorio per le parti della controversia. Ciascuna parte assume a proprio carico le
+spese relative al membro da essa designato presso il tribunale e alla sua rappresentanza nella procedura dinanzi al tribunale. Le parti della controversia assumono, a
+proprio carico, in parti uguali, le spese riguardanti il presidente del tribunale e le
+altre spese, a meno che il tribunale non decida altrimenti. Il tribunale fissa le sue
+altre norme di procedura.
+Art. 18
+
+Emendamenti della Convenzione
+
+1. Ogni Stato membro può inviare al Direttore Generale proposte di emendamento
+della presente Convenzione. Il Direttore Generale sottopone dette proposte agli altri
+Stati membri almeno tre mesi prima del loro esame da parte del Consiglio.
+Quest’ultimo esamina le proposte e può, deliberando conformemente all’articolo 6,
+paragrafo 3, lettera (m), raccomandare agli Stati membri di accettare gli emendamenti proposti.
+2. Gli emendamenti raccomandati dal Consiglio possono essere accettati soltanto
+per iscritto dagli Stati membri. Essi entrano in vigore trenta giorni dopo la data in cui
+il Segretario Generale del Consiglio dell’Unione Europea ha ricevuto l’ultima notifica scritta di accettazione.
+Art. 19
+
+Denuncia della Convenzione
+
+1. Al termine di un periodo di cinque anni dalla data di entrata in vigore, la presente
+Convenzione può essere denunciata da qualsiasi Stato membro mediante notifica al
+Segretario Generale del Consiglio dell’Unione Europea. La denuncia diventa effettiva alla fine del secondo esercizio finanziario successivo all’anno durante il quale
+essa è stata notificata.
+2. Lo Stato membro che ha denunciato la Convenzione rimane tenuto a contribuire
+al finanziamento di tutti gli impegni assunti dal Centro prima che la denuncia diventi
+effettiva e a rispettare gli obblighi che lo Stato in questione, in qualità di Stato membro, aveva contratto nei confronti del Centro, prima che la denuncia diventi effettiva.
+
+13
+
+0.420.514.291
+
+Scienza e ricerca
+
+3. Lo Stato membro che ha denunciato la presente Convenzione decade dai suoi
+diritti sul patrimonio del Centro e dovrà indennizzarlo, alle condizioni fissate dal
+Consiglio che delibera conformemente all’articolo 6, paragrafo 2, lettera (i), per ogni
 perdita, per il Centro, di beni situati sul territorio di detto Stato, a meno che non
 venga concluso un accordo speciale per assicurare al Centro l’uso di tali beni.
 Art. 20
+
+Non adempimento degli obblighi
+
 Lo Stato membro che non adempia agli obblighi derivanti dalla presente Convenzione può essere privato della sua qualità di membro mediante decisione adottata dal
-Consiglio conformemente all’articolo 6 paragrafo 1 lettera c). Le disposizioni
-dell’articolo 19 paragrafi 2 e 3 sono applicabili per analogia.
+Consiglio conformemente all’articolo 6, paragrafo 1, lettera (c). Le disposizioni
+dell’articolo 19, paragrafi 2 e 3 sono applicabili per analogia.
 Art. 21
-1. Salvo decisione contraria del Consiglio, adottata conformemente all’articolo 6
-paragrafo 2 lettera e), il Centro viene sciolto se la denuncia della Convenzione da
+
+Scioglimento del Centro
+
+1. Salvo decisione contraria del Consiglio, adottata conformemente all’articolo 6,
+paragrafo 2, lettera (j), il Centro viene sciolto se la denuncia della Convenzione da
 parte di uno o più Stati membri comporta, per gli altri Stati membri, l’aumento di un
 quinto della percentuale dei contributi rispetto alla loro percentuale iniziale.
 2. Oltre che nel caso di cui al paragrafo 1, il Centro può essere sciolto in qualsiasi
-momento dal Consiglio, che delibera conformemente all’articolo 6 paragrafo 1 lettera d).
+momento dal Consiglio, che delibera conformemente all’articolo 6, paragrafo 1,
+lettera (d).
 3. In caso di scioglimento del Centro, il Consiglio designa un organo di liquidazione.
-Salvo decisione contraria del Consiglio, adottata conformemente all’articolo 6 paragrafo 2 lettera e), l’attivo è suddiviso, al momento dello scioglimento, tra gli Stati
-membri proporzionalmente ai contributi da essi effettivamente versati da quando
-sono parte alla presente Convenzione.
+Salvo decisione contraria del Consiglio, adottata conformemente all’articolo 6,
+paragrafo 2, lettera (j), l’attivo è suddiviso, al momento dello scioglimento, tra gli
+Stati membri proporzionalmente ai contributi da essi effettivamente versati da
+quando sono parte alla presente Convenzione.
 Se esiste un passivo, esso viene assunto da tali Stati membri proporzionalmente ai
 contributi fissati per l’esercizio finanziario in corso.
 Art. 22
+
+Entrata in vigore
+
 1. La presente Convenzione è aperta, presso il Segretariato Generale del Consiglio
 delle Comunità Europee, alla firma degli Stati europei menzionati nell’allegato, fino
 all’11 aprile 1974.
@@ -665,62 +664,7 @@ del Consiglio delle Comunità Europee.
 2. La presente Convenzione entra in vigore il primo giorno del secondo mese successivo alla data in cui è stata ratificata, accettata o approvata da almeno due terzi
 degli Stati firmatari, compreso lo Stato membro sul cui territorio è situata la sede del
 Centro, purché l’insieme dei contributi di tali Stati raggiunga, secondo la tabella
-riportata in allegato, almeno l’80 % del totale dei contributi.
-
-13
-
-0.420.514.291
-
-Scienza e ricerca
-
-Per qualsiasi altro Stato firmatario, la presente Convenzione entra in vigore il primo
-giorno del secondo mese successivo alla data del deposito del suo strumento di ratifica, di accettazione o di approvazione.
-Art. 23
-A decorrere dall’entrata in vigore della presente Convenzione ogni Stato non firmatario menzionato nell’allegato può aderire alla Convenzione previo accordo del
-Consiglio che delibera conformemente all’articolo 6 paragrafo 1 lettera b). Gli strumenti di adesione sono depositati negli archivi del Segretariato Generale del Consiglio delle Comunità Europee.
-Per lo Stato aderente, la presente Convenzione entra in vigore il primo giorno del
-secondo mese successivo al deposito del suo strumento di adesione.
-Art. 24
-Il Segretariato Generale del Consiglio delle Comunità Europee notifica agli Stati
-firmatari ed aderenti:
-a)
-
-ogni firma della presente Convenzione;
-
-b)
-
-il deposito di ogni strumento di ratifica, di accettazione, di approvazione o di
-adesione;
-
-c)
-
-l’entrata in vigore della presente Convenzione;
-
-d)
-
-ogni notifica scritta dell’accettazione di emendamenti della presente Convenzione;
-
-e)
-
-l’entrata in vigore di ogni emendamento;
-
-f)
-
-ogni denuncia della presente Convenzione o perdita della qualità di membro
-del Centro.
-
-Non appena la presente Convenzione entrerà in vigore, il Segretario Generale del
-Consiglio delle Comunità Europee provvederà alla sua registrazione presso il Segretariato generale delle Nazioni Unite, conformemente all’articolo 102 della Carta
-delle Nazioni Unite.
-Art. 25
-1. La durata del primo esercizio finanziario va dalla data di entrata in vigore della
-presente Convenzione al 31 dicembre dell’anno in corso. Se tale esercizio inizia
-durante il secondo semestre, esso dura fino al 31 dicembre dell’anno successivo.
-2. Gli Stati che hanno firmato la presente Convenzione, ma non l’hanno ancora
-ratificata, accettata od approvata possono farsi rappresentare alle riunioni del Consiglio e partecipare ai lavori senza diritto di voto per un periodo di dodici mesi a
-decorrere dall’entrata in vigore della presente Convenzione. Tale periodo può essere
-prorogato per un nuovo periodo di sei mesi dal Consiglio, che delibera secondo la
-procedura di cui all’articolo 6 paragrafo 3.
+riportata in allegato, almeno l’80 per cento del totale dei contributi.
 
 14
 
@@ -729,19 +673,50 @@ a medio termine
 
 0.420.514.291
 
-3. Nel corso della prima riunione, il Comitato consultivo scientifico determina,
-mediante estrazione a sorte, i nove membri del Comitato il cui mandato scade,
-conformemente all’articolo 7 paragrafo 1 primo comma, al termine del primo,
-secondo e terzo anno di funzionamento del Comitato.
-Art. 26
-La presente Convenzione, redatta in unico esemplare, in lingua francese, inglese,
-italiana, olandese e tedesca, i cinque testi facenti tutti ugualmente fede, sarà depositata negli archivi del Segretariato Generale del Consiglio delle Comunità Europee,
-che provvederà a rimetterne copia certificata conforme ai governi di tutti gli Stati
-firmatari o aderenti.
-In fede di che, i plenipotenziari sottoscritti hanno apposto la loro firma in calce alla
-presente Convenzione.
-Fatto a Bruxelles, addi’ undici ottobre milienovecentosettantatrè.
-(Seguono le firme)
+Per qualsiasi altro Stato firmatario, la presente Convenzione entra in vigore il primo
+giorno del secondo mese successivo alla data del deposito del suo strumento di
+ratifica, di accettazione o di approvazione.
+Art. 23
+
+Adesione di Stati
+
+1. A decorrere dall’entrata in vigore della presente Convenzione ogni Stato non
+firmatario può aderire alla Convenzione previo accordo del Consiglio che delibera
+conformemente all’articolo 6, paragrafo 1, lettera (b). Uno Stato che desidera aderire
+alla Convenzione notifica in merito il Direttore Generale e quest’ultimo informa gli
+Stati membri di tale richiesta almeno tre mesi prima che la richiesta venga sottoposta
+alla decisione del Consiglio. Il Consiglio definisce i termini e le condizioni
+dell’adesione dello Stato membro in questione, conformemente all’articolo 6, paragrafo 1, lettera (b).
+2. Gli strumenti di adesione sono depositati negli archivi del Segretariato Generale
+del Consiglio dell’Unione Europea. Per lo Stato aderente, la presente Convenzione
+entra in vigore il primo giorno del secondo mese successivo al deposito del suo
+strumento di adesione.
+Art. 24
+
+Notifica delle firme e questioni attinenti
+
+Il Segretariato Generale del Consiglio dell’Unione Europea notifica agli Stati firmatari ed aderenti:
+(a) ogni firma della presente Convenzione;
+(b) il deposito di ogni strumento di ratifica, di accettazione, di approvazione o di
+adesione;
+(c) l’entrata in vigore della presente Convenzione;
+(d) ogni notifica scritta dell’accettazione di emendamenti della presente Convenzione;
+(e) l’adozione e l’entrata in vigore di ogni emendamento;
+(f) ogni denuncia della presente Convenzione o perdita della qualità di membro
+del Centro.
+Non appena la presente Convenzione e i suoi eventuali emendamenti entreranno in
+vigore, il Segretario Generale del Consiglio dell’Unione Europea provvederà alla
+loro registrazione presso il Segretariato Generale delle Nazioni Unite, conformemente all’articolo 102 dello Statuto delle Nazioni Unite3.
+Art. 25
+
+Primo esercizio finanziario
+
+1. La durata del primo esercizio finanziario va dalla data di entrata in vigore della
+presente Convenzione al 31 dicembre dell’anno in corso. Se tale esercizio inizia
+durante il secondo semestre, esso dura fino al 31 dicembre dell’anno successivo.
+3
+
+RS 0.120
 
 15
 
@@ -749,19 +724,46 @@ Fatto a Bruxelles, addi’ undici ottobre milienovecentosettantatrè.
 
 Scienza e ricerca
 
+2. Gli Stati che hanno firmato la presente Convenzione, ma non l’hanno ancora
+ratificata, accettata od approvata possono farsi rappresentare alle riunioni del Consiglio e partecipare ai lavori senza diritto di voto per un periodo di dodici mesi a
+decorrere dall’entrata in vigore della presente Convenzione. Tale periodo può essere
+prorogato per un nuovo periodo di sei mesi dal Consiglio, che delibera secondo la
+procedura di cui all’articolo 6, paragrafo 3.
+3. Nel corso della prima riunione, il Comitato Scientifico Consultivo determina,
+mediante estrazione a sorte, i nove membri del Comitato il cui mandato scade,
+conformemente all’articolo 7, paragrafo 1, primo comma, al termine del primo,
+secondo e terzo anno di funzionamento del Comitato.
+Art. 26
+
+Deposito della Convenzione
+
+La presente Convenzione, e tutti i suoi emendamenti, redatta in unico esemplare, in
+lingua danese, finlandese, francese, greca, inglese, irlandese, italiana, norvegese,
+olandese, portoghese, spagnola, svedese, tedesca e turca, tutte le versioni facenti
+ugualmente fede, sarà depositata negli archivi del Segretariato Generale del Consiglio dell’Unione Europea, che provvederà a rimetterne copia certificata conforme ai
+governi di tutti gli Stati firmatari o aderenti.
+(Seguono le firme)
+
+16
+
+Istituzione del centro europeo per le previsioni meteorologiche
+a medio termine
+
+0.420.514.291
+
 Allegato
 
 Tabella provvisoria dei contributi
-La tabella sotto riportata serve esclusivamente ai fini dell’articolo 22 paragrafo 2
-della Convenzione. Essa non pregiudica in alcun modo le decisioni che dovranno
-essere adottate dal Consiglio in merito alle future tabelle dei contributi, ai sensi
-dell’articolo 13 paragrafo 1 della Convenzione.
-Paesi che hanno partecipato all’elaborazione della Convenzione
-%
+La tabella sotto riportata serve esclusivamente ai fini dell’implementazione
+dell’articolo 22, paragrafo 2 della Convenzione. Essa non pregiudica in alcun modo
+le decisioni che dovranno essere adottate dal Consiglio in merito alle future tabelle
+dei contributi, ai sensi dell’articolo 13, paragrafo 1 della Convenzione.
+Paesi che hanno partecipato all’elaborazione
+della Convenzione
 
 Belgio
 Danimarca
-Repubblica federale di Germania
+Repubblica Federale di Germania
 Spagna
 Francia
 Grecia
@@ -779,7 +781,7 @@ Svezia
 Turchia
 Regno Unito
 
-16
+%
 
 3,25
 1,98
@@ -801,12 +803,13 @@ Regno Unito
 1,81
 16,66
 
-Istituzione del centro europeo per le previsioni meteorologiche
-a medio termine
+17
 
 0.420.514.291
 
-Campo d'applicazione il 4 giugno 20074
+Scienza e ricerca
+
+Campo di applicazione il 13 luglio 20104
 Stati partecipanti
 
 Ratifica
@@ -821,6 +824,7 @@ Germania
 Grecia
 Irlanda
 Italia
+Lussemburgo
 Norvegia
 Paesi Bassi
 Portogallo
@@ -840,6 +844,7 @@ Turchia
 20 luglio
 31 gennaio
 31 luglio
+maggio5
 29 novembre
 26 settembre
 26 novembre
@@ -851,6 +856,9 @@ Turchia
 16 marzo
 
 4
+5
+
+18
 
 Entrata in vigore
 
@@ -863,6 +871,7 @@ Entrata in vigore
 1976
 1975
 1977
+2002 A
 1988 A
 1974
 1975
@@ -873,33 +882,46 @@ Entrata in vigore
 1974
 1976 A
 
-1° dicembre 1975
-1° novembre 1975
-1° novembre 1975
-1° novembre 1975
-1° novembre 1975
-1° novembre 1975
-1° settembre 1976
-1° novembre 1975
-1° settembre 1977
-1° gennaio 1989
-1° novembre 1975
-1° gennaio 1976
-1° novembre 1975
-1° novembre 1975
-1° novembre 1975
-1° novembre 1975
-1° novembre 1975
+1° dicembre
+1° novembre
+1° novembre
+1° novembre
+1° novembre
+1° novembre
+1° settembre
+1° novembre
+1° settembre
+1° luglio
+1° gennaio
+1° novembre
+1° gennaio
+1° novembre
+1° novembre
+1° novembre
+1° novembre
+1° novembre
 1° maggio
-1976
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
+La data esatta dell’adesione non è stata comunicata dal depositario.
 
-17
-
-0.420.514.291
-
-18
-
-Scienza e ricerca
+1975
+1975
+1975
+1975
+1975
+1975
+1976
+1975
+1977
+2002
+1989
+1975
+1976
+1975
+1975
+1975
+1975
+1975
+1976
