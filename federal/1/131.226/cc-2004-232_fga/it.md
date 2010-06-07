@@ -4,8 +4,8 @@ sr: "131.226"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/232_fga"
 title: "Costituzione del Cantone dei Grigioni, del 14 settembre 2003"
 lang: "it"
-version: "2008-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20080306/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-232_fga-20080306-it-pdf-a.pdf"
+version: "2010-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20100608/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-232_fga-20100608-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ del Cantone dei Grigioni
 
 131.226
 
-del 18 maggio 2003/14 settembre 20031 (Stato 6 marzo 2008)
+del 18 maggio 2003/14 settembre 2003 (Stato 8 giugno 2010)
 
 Noi, Popolo del Cantone dei Grigioni,
 coscienti della nostra responsabilità dinanzi a Dio e nei confronti del prossimo e del
@@ -56,8 +56,6 @@ equivalenti dei Grigioni.
 2 Il Cantone e i comuni sostengono e prendono i provvedimenti neces-
 
 sari per la salvaguardia e l’incentivazione delle lingue romancia e
-
-1
 
 Accettata in votazione popolare il 18 mag. 2003/14 set. 2003. Garantita dall’AF il
 15 giu. 2004 (FF 2004 3241 art. 1 927).
@@ -182,8 +180,7 @@ i membri del Governo;
 
 3.
 
-i membri grigioni del Consiglio nazionale e del Consiglio
-degli Stati;
+i membri grigioni del Consiglio nazionale e del Consiglio degli Stati;
 
 4.
 
@@ -310,8 +307,7 @@ quali oppone un controprogetto;
 4.
 
 i decreti del Gran Consiglio in merito a nuove spese uniche di
-oltre dieci milioni di franchi e a nuove spese annualmente
-ricorrenti di oltre un milione di franchi;
+oltre dieci milioni di franchi e a nuove spese annualmente ricorrenti di oltre un milione di franchi;
 
 5.
 
@@ -339,9 +335,7 @@ la stipulazione, la modifica o la denuncia di convenzioni intercantonali e inter
 3.
 
 i decreti del Gran Consiglio in merito a nuove spese uniche fra
-un milione e dieci milioni di franchi nonché a nuove spese
-annualmente ricorrenti fra 300 000 franchi e un milione di
-franchi.
+un milione e dieci milioni di franchi nonché a nuove spese annualmente ricorrenti fra 300 000 franchi e un milione di franchi.
 
 2 Il Gran Consiglio può sottoporre a referendum facoltativo decreti di
 
@@ -404,7 +398,7 @@ Eleggibilità
 1 Può essere eletto nelle autorità e nei tribunali cantonali nonché nel
 
 Consiglio degli Stati chiunque abbia diritto di voto nel Cantone. La
-legge può prevedere che il requisito di eleggibilità debba essere soddisfatto soltanto al momento dell'assunzione della carica.4
+legge può prevedere che il requisito di eleggibilità debba essere soddisfatto soltanto al momento dell’assunzione della carica.4
 2 Altri requisiti di eleggibilità per le autorità e i tribunali cantonali
 
 nonché le condizioni di assunzione del personale statale sono disciplinati tramite legge.
@@ -570,8 +564,7 @@ e dei tribunali;
 
 6.
 
-il tipo e l’ampiezza della delega di compiti derivanti dalla
-sovranità e di altri importanti compiti pubblici a enti esterni
+il tipo e l’ampiezza della delega di compiti derivanti dalla sovranità e di altri importanti compiti pubblici a enti esterni
 all’Amministrazione cantonale.
 
 3 La validità delle leggi può essere limitata. Prima di essere prorogate,
@@ -876,8 +869,8 @@ hanno voto consultivo e possono presentare proposte.
 2
 
 Qualora non sia prescritta la forma di legge, il Tribunale cantonale e
-il Tribunale amministrativo possono emanare ordinanze nell'ambito
-dell'amministrazione della giustizia e della vigilanza sulla giustizia, se
+il Tribunale amministrativo possono emanare ordinanze nell’ambito
+dell’amministrazione della giustizia e della vigilanza sulla giustizia, se
 sono espressamente autorizzati dalla legge a farlo.
 3
 
@@ -932,7 +925,7 @@ dai tribunali distrettuali;
 
 3.
 
-dalle e dai presidenti di circolo.
+…9
 
 Art. 55
 Giurisdizione
@@ -943,6 +936,7 @@ amministrativa
 
 al Tribunale amministrativo, per quanto la legge non disponga altrimenti.
 2 In veste di corte costituzionale, il Tribunale amministrativo giudica:
+
 1.
 
 i ricorsi per violazione di diritti costituzionali e politici nonché
@@ -951,29 +945,34 @@ rango superiore;
 
 2.
 
-i ricorsi per violazione dell'autonomia dei comuni, dei circoli e
-di altri enti di diritto pubblico, nonché delle Chiese riconosciute dallo Stato.9
+i ricorsi per violazione dell’autonomia dei comuni, dei circoli
+e di altri enti di diritto pubblico, nonché delle Chiese riconosciute dallo Stato.10
 
 3 Nelle pratiche di diritto costituzionale le leggi e le ordinanze posso-
 
 no essere sia impugnate direttamente sia esaminate in caso di applicazione.
-Art. 56
-Ulteriori autorità
-giudiziarie e
-extragiudiziarie
+
 9
+10
 
 14
 
-Tramite legge possono essere istituite ulteriori autorità giudiziarie e
-extragiudiziarie.
-
+Abrogato nella votazione popolare del 17 mag. 2009. Garantito dall’AF l’8 giu. 2010
+(FF 2010 3839 art. 1 n. 5 1905).
 Accettato nella votazione popolare del 26 nov. 2006. Garantito dall’AF il 6 mar. 2008
 (FF 2008 2171 art. 1 n. 8, 2007 6913).
 
 131.226
 
 Grigioni
+
+Art. 56
+Ulteriori autorità
+giudiziarie e
+extragiudiziarie
+
+Tramite legge possono essere istituite ulteriori autorità giudiziarie e
+extragiudiziarie.
 
 5. Esercizio di diritti di cooperazione nella confederazione
 Art. 57
@@ -1024,15 +1023,16 @@ patriziali
 1 I comuni patriziali sono costituiti dalle cittadine e dai cittadini origi-
 
 nari del comune e ivi domiciliati.
-2 Lo stato giuridico, i compiti e l’organizzazione dei comuni patriziali
-
-nonché l’unione con il comune politico sono stabiliti dalla legge.
 
 15
 
 Confederazione e Cantoni
 
 131.226
+
+2 Lo stato giuridico, i compiti e l’organizzazione dei comuni patriziali
+
+nonché l’unione con il comune politico sono stabiliti dalla legge.
 
 B. Collaborazione e aggregazione fra comuni
 Art. 62
@@ -1094,18 +1094,18 @@ altre autorità a norma di legge.
 2 I comuni possono prevedere che l’assemblea comunale sia sostituita
 
 o affiancata da una forma di parlamento comunale.
-Art. 67
-Vigilanza
-
-1 Il Governo esercita la vigilanza sui comuni e sugli organi responsa-
-
-bili della collaborazione fra comuni.
 16
 
 131.226
 
 Grigioni
 
+Art. 67
+Vigilanza
+
+1 Il Governo esercita la vigilanza sui comuni e sugli organi responsa-
+
+bili della collaborazione fra comuni.
 2 La vigilanza si limita al controllo della legalità, salvo diversa dispo-
 
 sizione di legge.
@@ -1713,8 +1713,8 @@ Art. 40 cpv. 5 frasi 2 e 3 nonché cpv. 6:
 5 Sussidiariamente
 
 si potranno esigere imposte comunali
-secondo equi e giusti principi. La riscossione di un’imposta
-alla fonte nonché la tassazione della sostanza e del reddito delle persone giuridiche spetta solo al Cantone.
+secondo equi e giusti principi. La riscossione di un’imposta alla fonte nonché la tassazione della sostanza e del reddito delle
+persone giuridiche spetta solo al Cantone.
 
 6 Eventuali
 
@@ -1766,9 +1766,7 @@ e dei loro supplenti è prorogato fino al 31 luglio 2006.
 
 2.
 
-Il periodo di carica delle e dei presidenti di circolo nonché
-delle loro e dei loro supplenti è prorogato fino al 31 luglio
-2006.
+Il periodo di carica delle e dei presidenti di circolo nonché delle loro e dei loro supplenti è prorogato fino al 31 luglio 2006.
 
 3.
 
@@ -1839,172 +1837,359 @@ Indice analitico
 I numeri arabi si riferiscono agli articoli.
 Le indicazioni sono solo informali e non sono giuridicamente vincolanti.
 
-Acque 83
-Alta vigilanza 33
+Acque
+– approvvigionamento 82
+– vigilanza 83
+Aiuto umanitario 92
 Amministrazione cantonale
+– alta vigilanza 33
 – dipartimenti 49
 – direzione e sorveglianza 43
+– Tribunale amministrativo v. Tribunali
 – vigilanza 22, 30, 33, 47, 50, 52, 67, 74,
-83, 97, 99 v. anche Autorità, Funzionari
-Approvvigionamento idrico ed energetico
-82
+83, 97, 99 v. anche Vigilanza, Autorità, Cantone
 Autorità
+– autorità collegialmente 38
+– autorità dei comuni v. Comuni
+– autorità giudiziarie 51, 56
+– buona fede 5
 – cantonali, eleggibilità 21
-– circolari 11, 54, 79, 103, 105
+– cooperazione 4
+– competenza 103
 – destituzione 21
 – giudiziarie v. Tribunale (i)
-– Governo 22–24, 33–34, 36, 38–50, 58, 59,
-74, 103, 104
-– Gran Consiglio 11, 12, 14, 16, 18, 19, 22–
-24, 27–37, 30, 42, 44, 46–52, 58–59, 68,
-70, 97, 101, 102, 104–106
+– Governo 21–25, 33–34, 36, 38–50, 58,
+59, 74, 103, 104
+– Gran Consiglio 11, 14, 16, 18, 19, 21–
+25, 27–37, 30, 42, 44, 46–52, 58, 59,
+68, 70, 97, 101, 102, 104–106
 – incompatibilità 22
-– legislativa, esercitata dal popolo 10, 11,
-12–15, 16–18
+– informazione 25
+– legislativa, esercitata dal popolo 10,
+11, 12–15, 16–18
+– organizzazione e compiti 31
 – responsabilità 24, 26
-– sospensione 21
-Catastrofi Protezione da 79
-Chiese. Riconosciute dallo Stato 55, 94, 98–
-100
-Circoli
-– elezione dei presidenti e dei supplenti 11
-– lingua ufficiale 3
-– organizzazione e vigilanza 73, 74
-– principi di elezione e di votazione 10
-– responsabilità 26
-– stato giuridico e compiti 70–72
-– suddivisione del territorio cantonale 68,
-69
-– uffici circolari organi di governo 103
-Collaborazione
-– interanzionale 92
-– nazionale 2
-Commissione di giustizia del Gran
-Consiglio 105
-Commissioni dei dipartimenti 103
-Competenze d’elezione 11
-Comuni
-– parrocchiali 98, 99
+Cancelleria 49
+Cantone
+– generalmente 1, 21, 22, 30
+– Amministrazione cantonale v. Amministrazione cantonale
+– Chiese. alta vigilanza del Cantone 99
+– collaborazione transfrontaliera 92
+– collaborazione 2, 47
+– convenzioni intercantonali 17, 32,
+45
+– competenze in materia fiscale 94
+– compiti
+– principi 75, 76, 77
+– acque 83
+– attività ricreative e sport 91
+– cultura e ricerca 90
 
-– patriziali 61
-– politici
-– affari sociali, salute e famiglia 86–88
-– collaborazione e aggregazione fra
-comuni 62–64
-– compiti pubblici 75, 76
-– corporazioni regionali 69
-– diritto di voto e di elezione 9
-– diritto previgente 103
-– economia 84, 85
-– iniziativa 12
-– istruzione, cultura e tempo libero 89–
-91
-– legiferazione 31
+– famiglia 88
+– infrastruttura 82
+– integrazione 86
+– istruzione 89
 – lingue 3
-– ordinamento finanziario 94, 96
 – ordine pubblico e sicurezza 79
-– organizzazioni regionali di collaborazione 107
-– pianificazione 80–82
-– referendum facoltativo 17
-– responsabilità 26
-– stato giuridico e organizzazione 65–67
-– tipi di comune 60, 61
-Consiglieri di Stato
-– attività accessoria e rappresentanza degli
-interessi 41
-– competenze d’elezione 11
-– cooperazione in Gran Consiglio 44
-– durata del mandato 23
-– eleggibilità 21
-– incompatibilità 22
-– immunità 24
-Consiglio degli Stati 57
-Consiglio nazionale 57
-Conto(i)
-– consuntivo, approvazione del 35
-– consuntivo, referendum facoltativo 17
-– preventivo, referendum facoltativo 17
-Controprogetto del Gran Consiglio ad
-iniziativa popolare 16
-Controversie di diritto pubblico. Giudizio
-55
-Convenzioni
-– intercantonali 16, 17, 32, 45
-– internazionali 16, 17, 32, 45, 58
-Cooperazione tra autorità 4
-Corporazioni v. Comuni, Chiese
+– pianificazione territoriale 80
+– politica economica 84
+– protezione dell’ambiente 81
+– protezione della natura e del patrimonio culturale 81
+– regalie e monopoli 85
+– salute 87
+– sostegno di partiti politici 20
+– convenzioni intercantonali e internazionali 16, 17, 32, 45
+– Costituzione cantonale
+– revisione 12, 13, 16, 101
+– vecchia 102, 103
+– diritto cantonale 43, 60, 65, 72, 74, 99
+– diritto di voto e di elezione 9
+– iniziativa cantonale 59
+– lingue ufficiali 3
+– perequazione finanziaria 96
+– rappresentanza da parte del Governo
+42
+– rappresentanza degli interessi 41
+– referendum cantonale 58
+– relazioni con altri Cantoni, con la
+Confederazione e con Nazioni limitrofe 2
+– responsabilità dello Stato 26
+– suddivisione dei compiti tra Cantone e
+comuni 31, 64
+– territorio cantonale
+– divisione 68
+– circondario elettorale 39, 57
+– trasferimento delle competenze
+– ad altri enti che svolgono compiti
+pubblici 50
+– ai circoli 70
+– ai corporazioni regionali 72
+– Tribunale cantonale
+– cooperazione in Gran Consiglio
+51a2
+– elezioni 36
+– finanze 51a1
+– giurisdizione civile e penale 54
+– legislazione 51a3
+– vigilanza dal Gran Consiglio 33, 52
+– vigilanza sulla giustizia 52
 
 29
 
 131.226
 
-Costituzione
-– adeguamento della legislazione 104
-– giurisdizione costituzionale 55
-– entrata in vigore, modifiche ed
-abrogazioni 102
-– federale 8
-– iniziativa tendente alla modifica della 12
-– modifica parziale/totale 101
-– nuove elezioni ed elezioni sostitutive di
-autorità e tribunali 105
-– progetti di modifica della 44
-– validità limitata del diritto previgente 103
-Cultura 89, 90
-Dipartimenti 49
-Diritti(o)
-– alla salvaguardia della buona fede 5
-– al giudice costituzionale 55
-– d’iniziativa 12, 106
-– costituzionale
-– legale
-– d’urgenza 18
-– di elezione e di voto 10
-– di referendum cantonale 58
-– di referendum 16–18, 106
-– facoltativo 17, 18
-– obbligatorio 16
-– di voto e di elezione 9, 10
-– fondamentali e obiettivi sociali 7, 8
-– politici 9–19, 21
-– stato di 5
-Distretto 68, 71, 74
-Divisione territoriale del Cantone 68
-Economia cantonale. Sviluppo economico
-93
-Educazione. Commissione dell’educazione
+Catastrofi. Protezione da 79
+Chiese
+– Chiese riconosciute dallo Stato 55, 94,
+98–100
+– autonomia 55, 99
+– competenze in materia fiscale 94
+– comuni parrocchiali 98
+– autonomia 99
+– competenze in materia fiscale 94
+Circoli
+– assemblee di circolo 10
+– autonomia 55
+– circondario elettorale 27, 39, 57
+– collaborazione 76
+– comune del circolo 103
+– consiglio di circolo 103
+– imposte circolari 103
+– lingua ufficiale 3
+– organi 73
+– organizzazione e vigilanza 73, 74
+– presidente di circolo
+– periodo di carica 105
+– elezione 11
+– responsabilità dello Stato 26
+– stato giuridico e compiti 70–72
+– suddivisione del territorio cantonale 68
+– trasferimento delle competenze ai
+corporazioni regionali 72
+– vigilanza dal Governo 74
+Collaborazione
+– autorità 4
+– internazionale 92
+– nazionale 2
+Commissioni
+– dei dipartimenti 103
+– del Gran Consiglio 24, 36
+– di giustizia 105
+– dell’educazione e d’igiene 103
+Competenze d’elezione dal popolo 11
+Comuni
+– aggregazione 63, 64
+– autonomia comunale 55, 65
+– collaborazione e aggregazione fra
+comuni 62–64, 67
+– compiti
+– principi 75, 76
+– affari sociali, integrazione, salute e
+famiglia 86–88
+– competenze in materia fiscale 94,
 103
-Eleggibilità 21
-Elezioni
-– dei Consiglieri degli Stati 11, 22, 23, 36,
-39, 40
-– del Consiglio degli Stati 57
-– del Governo 11, 22, 23, 36, 39, 40
-– del Gran Consiglio 27
-– del Tribunale cantonale e del Tribunale
-amministrativo 36
-– di autorità giudiziarie 11, 21, 22
-Energia 82
-Giudice costituzionale. Diritto al 9
-Giurisdizione
-– amministrativa 55
-– civile 54
-– costituzionale 55
-– penale 54
-Giustizia. Vigilanza sulla 33
+– economia 84, 85
+– istruzione, cultura e ricerca, attività
+ricreative e sport 89–91
+– lingue 3
+– ordine pubblico e sicurezza 79
 
 30
 
 Confederazione e Cantoni
 
+– pianificazione territoriale, ambiente,
+energia, trasporti e telecomunicazioni 80–83
+– comuni parrocchiali 98, 99
+– comuni patriziali 61
+– comuni politici 60
+– diritto d’iniziativa 12
+– diritto di voto e di elezione alle straniere e agli stranieri 94
+– doppia imposizione intercomunale 95
+– landsgemeinde 73
+– organi 66
+– assemblea comunale 10, 66
+– autorità comunali 11, 66
+– autorità esecutiva 66
+– parlamento comunale 66
+– organizzazioni e corporazioni regionali
+69, 72, 74, 107
+– perequazione finanziaria 96
+– referendum facoltativo 17
+– responsabilità 26
+– ripartizione dei compiti con il Cantone
+31
+– stato giuridico e organizzazione 65–67
+– trasferimento delle competenze ai
+corporazioni regionali 70, 74
+– vigilanza 67
+Confederazione
+– Assemblea federale
+– incompatibilità 22
+– inoltro di un’iniziativa cantonale 12,
+59
+– Costituzione federale 7, 8
+– cura delle relazioni con la Confederazione da parte dal Governo 47
+– diritto federale
+– esecuzione del diritto federale sulla
+protezione dell’uomo e del suo ambiente naturale 81
+– principio della preminenza del diritto di rango superiore 55
+– diritti di cooperazione nella confederazione
+– elezioni del Consiglio degli Stati 57
+– iniziativa cantonale 59
+– referendum cantonale 58
+– relazioni con la Confederazione 2
+– Tribunale federale
+– incompatibilità 22
+Consiglieri di Stato v. Governo
+Consiglio degli Stati 21, 57
+Consiglio nazionale 21, 57
+Conto consuntivo
+– approvazione del 35
+– del Tribunale cantonale e Tribunale
+amministrativo 51a
+– referendum facoltativo 17
+
+Grigioni
+
+Conto preventivo
+– del Tribunale cantonale e Tribunale
+amministrativo 51a
+– fissaggio da parte del Gran Consiglio
+35
+– approvazione da parte del Governo 46
+– referendum facoltativo 17
+Controprogetto 16
+Controversie di diritto pubblico.
+Giudizio 55
+Convenzioni
+– competenza 32, 45
+– intercantonali 16, 17, 32, 45
+– internazionali 16, 17, 32, 45, 58
+– votazione popolare 16, 58
+Corporazioni regionali 69, 72, 74, 107
+Costituzione
+– adeguamento della legislazione 104
+– disposizioni finali e transitorie 101,
+106
+– diritti fondamentali 7, 31, 55
+– entrata in vigore, modifiche ed
+abrogazioni 102, 103
+– federale 8
+– giurisdizione costituzionale 552
+– iniziativa tendente alla modifica della
+12
+– modifica parziale/totale 12, 13, 16, 101
+– nuove elezioni ed elezioni sostitutive
+di autorità e tribunali 105
+– progetti di modifica della 44
+– validità limitata del diritto previgente
+103
+Cultura 89, 90
+Decisioni
+– come oggetto di una iniziativa 12, 13
+– come oggetto di un referendum 16–19
+– del Governo 38, 48
+– del Gran Consiglio 34, 35, 42, 44, 101,
+102
+– finanze 35, 93
+– leggi federali e decreti federali 58
+– validità del diritto previgente 103
+Delegazione / Delega del potere legislativo 503
+Dipartimenti 49
+Diritti(o)
+– alla salvaguardia della buona fede 5
+– al giudice costituzionale 55
+– all’informazione e alla consultazione
+28
+– autonomia dei comuni 55, 65
+– d’urgenza 18
+– di voto e di elezione 9, 10
+– fondamentali e obiettivi sociali 7, 8
+
+131.226
+– iniziativa e referendum v. Iniziativa,
+referendum
+– politici 9–19, 21, 106
+– privato
+– comunità religiose 100
+– diritti privati preesistenti 85
+– stato di 5
+Disposizioni finali 102–107
+Distretto
+– responsabilità dello Stato 26
+– stato giuridico 71
+– suddivisione del territorio cantonale 68
+– tribunali distrettuali 11, 54
+– vigilanza dal Governo 74
+Divisione territoriale del Cantone 68
+Economia
+– promozione 84
+– sviluppo economico 93
+Educazione
+– commissione dell’educazione
+– elezione 103
+– generale v. Insegnamento
+Eleggibilità 21
+Elezioni
+– da parte del Governo 47
+– da parte del Gran Consiglio
+– presidenza del Governo 36, 40
+– Tribunale amministrativo 36
+– Tribunale cantonale 36
+– popolare
+– Consiglio nazionale e del Consiglio
+degli Stati 11, 57
+– Governo 11, 39
+– Gran Consiglio 11, 27
+– tribunali distrettuali 11
+Energia 82
+Esecuzione
+– del diritto d’urgenza 18
+– del diritto federale 81
+– delle leggi, delle ordinanze e dei
+decreti 42
+Età
+– come condizione di diritto di voto 9
+Famiglia 88
+Finanza, ordinamento finanziario 93–97
+Formazione v. Insegnamento
+Funzione ufficiale
+– assunzione 21
+– destituzione 21
+– durata del mandato
+– autorità giudiziaria 23, 105
+– Consiglio degli Stati 23, 105
+– Governo 23, 39
+– Gran Consiglio 23, 105
+
+31
+
+131.226
+– presidente e vicepresidente del Governo 39, 40
+– presidenti di circolo 105
+– eleggibilità 9
+– funzioni ufficiali delle autorità giudiziarie 105
+– incompatibilità 22
+– incombente. elezione da parte del Gran
+Consiglio 36
+– incombente. elezione da parte del
+popolo 11
+– responsabilità 24, 26
+Giudice v. Tribunale
+Giurisdizione
+– amministrativa 55
+– civile e penale 54
+– costituzionale 55
+– vigilanza 52
+Giustizia. Vigilanza sulla 33, 51a
 Governo
 – attività accessorie e rappresentanza di
 interessi 41
 – competenza normativa 45
 – compiti in generale 42
 – composizione 38
-– convenzioni intercantonali 45
-– convenzioni internazionali 45
+– convenzioni intercantonali e internazionali 45
 – cooperazione con il Gran Consiglio 44
 – direzione dell’amministrazione 43
 – durata del mandato 23
@@ -2015,165 +2200,372 @@ interessi 41
 – finanze 46
 – immunità 24
 – incompatibilità 22
+– organizzazione 38–41
 – presidenza 36, 40
 – preventivo e consuntivo 46
+– resoconto e altri compiti 47
+– responsabilità 26
+– situazioni straordinarie 48
 Gran Consiglio
-– approvazione del consuntivo 35
+– approvazione da parte del Gran Consiglio
+– fusione dei circoli 68
+– situazioni straordinarie 48
 – commissioni del 36
 – competenze normative 31, 32
 – composizione 27
 – compiti 30
+– controprogetto 15, 16
+– cooperazione con il Governo 44
+– decisioni
+– Costituzione 101, 102
+– diritto d’urgenza 18
+– esecuzione 42
+
+32
+
+Confederazione e Cantoni
+
+– sottoposto a referendum 16–19
+– sulle iniziative 14, 15
 – domande di grazia 37
-– durata del mandato 23
+– durata del mandato 23, 105
 – eleggibilità 21
-– elezione 11, 27, 36
-– fissazione del preventivo 35
+– elezione del 11, 27, 70
+– elezione da parte del 36, 40
+– finanze 35
+– vigilanza 97
 – immunità 24
 – incompatibilità 22
+– iniziativa cantonale 59
 – legiferazione 31, 32
-– nuove spese annualmente 35
-– nuove spese uniche 35
-– obiettivi politici e linee guida 34
+– obiettivi politici e linee guida, programmazione governativa 34
+– partecipazione dei presidenti del
+Tribunale cantonale e del Tribunale
+amministrativo in sessioni 51a2
+– preventivo e consuntivo 46
 – pubblicità delle sedute 29
+– referendum cantonale 58
+– responsabilità 26
 – ripartizione dei seggi 27
 – statuto dei membri 28
-– vigilanza ed alta vigilanza 33
-Gravi turbamenti della sicurezza pubblica
-48
+– vigilanza ed alta vigilanza 33, 51, 52
 Grazia 37
-Imposte 35, 94, 95, 103
-– imposte di culto 99
-Incompatibilità di cariche e impieghi 22
+Imposte
+– cerchia delle e dei contribuenti 31
+– compiti 35, 94, 103
+– doppia imposizione 95
+– imposte circolari 103
+– imposte comunali 65, 103
+– imposte di culto 94, 99
+– principi dell’imposizione 95
+– tassazione della sostanza 103
+Incompatibilità 22
 Iniziativa
-– cantonale
-– inoltrata dal Governo 59
-– inoltrata dal Gran Consiglio 59
+– cantonale 59
+– iniziativa privata 59
 – popolare 12–15
-– forma della 13
-– nullità della 14
-– oggetto 12
-Istruzione pubblica, cultura e tempo
-libero 89–91
+– forma 13
+– nullità 14, 106
+– oggetto 12, 101
+– procedura 15, 16
+Insegnamento 89
+Istituti autonomi
+– responsabilità 26
+Istruzione pubblica
+– Commissione dell’educazione
+– elezione 103
+– generale v. Insegnamento
+Leggi
+– autorizzazione ad emanare ordinanze
+32
+– controprogetto 16
+– diritto d’urgenza 18
+– esecuzione da parte del Governo 42
 
 Grigioni
 
-Leggi
-– diritto d’urgenza 18
-– efficacia 31
-– facoltativo 17
-– iniziativa popolare 12
-– legiferazione del Gran Consiglio 31, 32
-– osservanza 1
-– promulgazione 23
-Libertà. Personale 1
-Lingue del Cantone.
+– iniziativa popolare e referendum 12–19
+– leggi federali
+– referendum cantonale 58
+– legiferazione del Gran Consiglio 31,
+32, 104
+– progetti 44
+– Stato di diritto 1, 5, 33
+– validità limitata e efficacia 31
+– violazione 55
+– soggetto:
+– aggregazione di comuni 63
+– attività accessoria dei giudici 51,
+105
+– autorità giudiziarie 56
+– carattere pubblico dei dibattimenti
+in tribunale. eccezioni 53
+– collaborazione fra comuni 62
+– comuni patriziali 61
+– comunità religiose.
+riconoscimento 98
+– contributi 31
+– delega di compiti 31
+– diritti all’informazione e alla consultazione 28
+– diritti politici 73
+– diritto di voto e di eleggibilità per
+gli stranieri 9
+– disposizioni transitorie 103
+– distretti. stato giuridico 71
+– domande di grazia 37
+– giurisdizione amministrativa 55
+– immunità 24
+– incompatibilità 22
+– limitazioni dei diritti fondamentali
+31
+– monopoli e regalie 85
+– organi dei comuni politici 66
+– organizzazione e compiti delle autorità e dei tribunali 31
+– perequazione finanziaria 96
+– piano finanziario e materia fiscale
+35, 94, 99
+– poteri elettorale per le autorità 11,
+36
+– prestazioni statali 31
+– rappresentanza degli interessi 41
+– requisiti di eleggibilità e condizioni
+di assunzione del personale statale
+21
+– responsabilità dello Stato. eccezioni
+26
+– situazioni straordinarie 48
+– suddivisione dei compiti tra Cantone e comuni 31, 76
+– supplenti al Gran Consiglio 27
+– vigilanza
+– circoli, distretti e corporazioni
+regionali 74
+– comuni 67
+
+131.226
+
+Libertà preambolo
+– Stato di diritto fondato sulla libertà 1
+Lingue
+– minoranze 3
 – molteplicità linguistica 90
 – ufficiali 3
-Modifica della Costituzione cantonale 101
 Monopoli 85
-Obiettivi politici 34
-Ordinamento finanziario 93–97
-Ordinanze o decreti senza base legale 48
+Ordinanze o decreti senza base legale
+48
 Ordine pubblico 47, 79
-Parrocchie v. Comuni parrocchiali
+Parrocchie v. Chiese
 Partiti politici 20
 Patriziati 60, 61
-Perequazione finanziaria 82
-Personale cantonale
+Perequazione finanziaria 96
+Personale statale
+– eleggibilità e assunzione 21
 – incompatibilità 22
 – responsabilità 26
 – vigilanza 33, 47, 50
 Pianificazione territoriale 80–82
+Piano finanziario
+– competenza del Gran Consiglio 34, 35
+– competenza del Governo 34, 46
+Privati/-a
+– acque 83
+– agiscono secondo il principio della
+buona fede 5
+– collaborazione con i privati 76
+– diritto privato v. Diritto privato
+– iniziativa 75
+Programmazione governativa 34
+Propri religiosi nominazione 99
 Protezione dell’ambiente 81, 82
-Quiete e sicurezza pubblica v. Tutela
-dell’ordine –
-Rapporto di gestione sull’amministrazione
-pubblica 47
+Pubblica/-o
+– acque 83
+– compiti
+– altri enti svolgono 31, 33, 50
+– esame 78
+– esecuzione 75–77
+– diritto pubblico
+– Chiese riconosciute 98
+– controversie di 55
+– corporazioni del 26, 60, 70, 72
+– edifici ed impianti 864
+– ordine 47, 79
+– sicurezza 48, 79
+– infrastruttura 82
+– interesse 5, 76, 85
+– risorse 93
+– salute 87
+– scuole 89
+– trasporti 82
+
+33
+
+131.226
+
+Pubblicità
+– degli dibattimenti fra le parti in tribunale 53
+– delle sedute del Gran Consiglio 29
+– informazione del pubblico 25
+Rapporto
+– del Governo 47
+– del Tribunale cantonale e del Tribunale
+amministrativo 51a1
 Referendum
 – cantonale 58
 – facoltativo 17, 18
 – obbligatorio 16
-Regalie e monopoli 85
+– referendum finanziario v. Referendum
+finanziario
+– richiesta di referendum
+– contro le leggi cantonali 12, 17, 101
+– contro le leggi e decreti federali 58
+Referendum finanziario
+– facoltativo 17
+– obbligatorio 16
+Regalie 85
 Relazioni del Cantone
 – con altri Cantoni 2
 – con la Confederazione 2
 – con Nazioni limitrofe 2
+Religione v. Chiese
 Responsabilità dello Stato 26
 Responsabilità individuale e sociale 6
-Revisione
-– parziale 12, 16, 101
-– totale 12, 13, 101
+Revisione v. Costituzione
 Ricerca 90
-
-131.226
 Ricorso (i)
 – contro decisioni di autorità 55
 – contro la decisione di nullità d’una
 iniziativa popolare 14
 Salute pubblica 87
 – Commissione d’igiene 103
-Scuole v. istruzione pubblica, cultura e
-tempo libero
+– integrazione 86
+Scuole
+– Commissione dell’educazione 103
+– generale v. Insegnamento
+– lingue nelle scuole 3
+– scuole pubbliche 89
 Segreto professionale 28
 Separazione e limitazione dei poteri 4
-Sicurezza pubblica v. Tutela dell’ordine –
-Sovranità dello Stato 2, 31
+Sicurezza pubblica e ordine pubblico
+47, 48, 79
+Situazioni straordinarie 48
+Sociale
+– famiglia 88
+– integrazione 86
+Sovranità v. Stato
+
+34
+
+Confederazione e Cantoni
+
+Spesa
+– competenza del Gran Consiglio 35
+– spese amministrative dei circoli 103
+– referendum facoltativo 17
+– referendum obbligatorio 16
 Sport e attività ricreative 91
-Stato di diritto 5
-Stato sovrano. Il Cantone come 2
-Statuti dei Circoli 103
+Stato
+– convenzioni internazionali v. Convenzioni
+– finanza 44, 46, 93–97
+– operato dello Stato
+– obiettivi e mezzi 42
+– principi 1–5
+– responsabilità fondata sull’equità 26
+– separazione e limitazione dei poteri 4
+– sovranità dello Stato 2, 31
+– Stato di diritto 5
+– vigilanza v. Vigilanza
 Tasso fiscale 17, 103
-Trattati di Stato
-– competenza 32, 45
-– votazione popolare 16
+Telecomunicazione 82
+Trasporto pubblici 82
+Trattati di Stato v. Convenzioni
 Tribunale (i)
-– conto annnuale 51a
-– durata del mandato 23
-– finanze
+– attività accessoria dei giudici 51, 105
+– circoscrizioni giudiziarie 71
+– conto annuale e preventivo 51a
+– durata del mandato 23, 105
 – eleggibilità 21
 – elezione membri
 – Tribunali distrettuali 11
 – Tribunale cantonale e Tribunale
 amministrativo 36
-– giurisdizione
-– amministrativa 55
-– civile 54
-– costituzionale 55
-– penale 54
+– giurisdizione 54, 55
 – incompatibilità 22
 – indipendenza e imparzialità 51
 – informazione 25
+– organizzazione dei tribunali, amministrazione 312, 51
 – progetto di preventivo 51a
 – pubblicità dei dibattimenti 53
 – rapporto annuale 51a
 – separazione e limitazione dei poteri 4
-– stato di diritto 5
-– ulteriori autorità giudiziarie ed extragiudiziarie 56
-– vigilanza sulla giustizia 52
-Tutela dell’ordine e della sicurezza 47, 48,
-79
-Uguaglianza 75, 86
-Vie di comunicazione 82
-Votazione sulle varianti 19
+– sospensione e destituzione 213
+– Tribunale amministrativo
+– elezione 36
+– finanze 51a1
+– giurisdizione costituzionale e amministrativa 55
+– legislazione 51a3
+– nullità di un’iniziativa 14
+– partecipazione alle sedute del Gran
+Consiglio 51a2
+– vigilanza da parte del Gran Consiglio 33, 52
+– Tribunale cantonale
+– elezione 36
+– finanze 51a1
 
-31
+Grigioni
+
+– giurisdizione civile e penale 54
+– vigilanza da parte del Gran Consiglio 33, 52
+– vigilanza sulla giustizia 52
+– tribunali distrettuali
+– elezione 11
+– giurisdizione civile e penale 54, 71
+– ulteriori autorità giudiziarie ed extragiudiziarie 56
+Uguaglianza
+– fra donna e uomo 75
+– integrazione sociale e professionale 86
+– pari opportunità 75
+– persone svantaggiate a causa di un
+handicap o di una malattia 86
+Varianti (votazione) 19
+Vie di comunicazione v. Trasporto
+Vigilanza (alta vigilanza)
+– autorità di vigilanza. incompatibilità
+22
+– del Cantone
+– acque 83
+– comuni parrocchiali 99
 
 131.226
-Voto
-– acquisto, presupposti, esercizio del diritto
-di 9
-– competenza d’elezione 11
-– diritto di 9
-– forma del diritti di 9
+– del Governo
+– circoli, distretti e corporazioni regionali 74
+– comuni 67
+– enti che svolgono compiti pubblici
+47, 50
+– del Gran Consiglio
+– finanze 97
+– giustizia 52
+– Governo 33
+– istanza suprema di vigilanza 30
+– del Tribunale cantonale
+– giustizia civile e penale 52
+Votazione
+– a maggioranza
+– del Consiglio degli Stati 57
+– del Governo 39
+– del Gran Consiglio 27
+– diritto di 9, 10
+– elezioni v. Elezioni
 – in Gran Consiglio 28
+– iniziativa e referendum 12–19, 101
+– principi 10
+– procedura 15
+– sulla legislazione 58, 59
+– sulle varianti 19
+Voto v. Votazione
 
-32
+35
+
+131.226
+
+36
 
 Confederazione e Cantoni
-
-– iniziativa popolare 12
-– per alzata di mano 10
-– referendum
-– facoltativo 17
-– obbligatorio 16
-– segretezza del 1
