@@ -4,2658 +4,1873 @@ sr: "131.225"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/258_fga"
 title: "Constitution du Canton de Saint-Gall, du 10 juin 2001"
 lang: "fr"
-version: "2008-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258_fga/20080306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258_fga-20080306-fr-pdf-a.pdf"
-format: "pdf"
+version: "2010-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258_fga/20100608/fr/xml/fedlex-data-admin-ch-eli-cc-2002-258_fga-20100608-fr-xml-3.xml"
+format: "akn"
 ---
 
 131.225
 
-Traduction1
+Traduction[^1]
 
-Constitution
-du Canton de Saint-Gall
-du 10 juin 2001 (Etat le 6 mars 2008)
+Constitution <br>du Canton de Saint-Gall
 
-Conscients de notre responsabilité devant Dieu envers la communauté humaine et
-l’ensemble de la Création, nous, Saint-Galloises et Saint-Gallois, sommes résolus à
+du 10 juin 2001 (État le 8 juin 2010)[^2]
+
+Conscients de notre responsabilité devant Dieu envers la communauté humaine et l’ensemble de la Création, nous, Saint-Galloises et Saint-Gallois, sommes résolus à
+
 faire évoluer notre canton dans le respect de la liberté et du droit,
-nous engager pour le bien de la communauté et de chacun de ses individus dans un
-esprit de solidarité et de tolérance,
+
+nous engager pour le bien de la communauté et de chacun de ses individus dans un esprit de solidarité et de tolérance,
+
 contribuer au maintien de la paix.
-Conscients des limites du pouvoir de l’Etat, nous arrêtons la Constitution qui suit:
 
-I. Dispositions générales
-Art. 1
-Canton de
-Saint-Gall
+Conscients des limites du pouvoir de l’État, nous arrêtons la Constitution qui suit:
 
-1 Le canton de Saint-Gall est un Etat membre de la Confédération
+# I. Dispositions générales
 
-suisse.
-2 Il est un Etat de droit libéral, démocratique et social construit sur des
+## Canton de Saint‑Gall
 
-valeurs chrétiennes et humanistes.
-3 Il collabore activement avec la Confédération, avec les autres can-
+###### Art. 1
 
-tons et avec l’étranger.
-4 Son chef-lieu est Saint-Gall.
+<sup>1</sup> Le canton de Saint-Gall est un État membre de la Confédération suisse.
 
-II. Droits fondamentaux, devoirs fondamentaux et
-principes de l’activité de l’Etat régi par le droit
-1. Droits fondamentaux
-Art. 2
-Droits fondamentaux
-a) garantis par la
-Constitution
-fédérale
+<sup>2</sup> Il est un État de droit libéral, démocratique et social construit sur des valeurs chrétiennes et humanistes.
 
-Les droits fondamentaux sont garantis conformément à la Constitution
-fédérale, notamment:
+<sup>3</sup> Il collabore activement avec la Confédération, avec les autres cantons et avec l’étranger.
 
-Acceptée en votation populaire du 10 juin 2001. Garantie par l’Ass. féd. le 13 juin 2002
-(FF 2002 4166 1771).
-1
+<sup>4</sup> Son chef-lieu est Saint-Gall.
 
-Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
+# II. D Droits fondamentaux, devoirs fondamentaux et principes de l’activité de l’État régi par le droit
 
-1
+## 1. D Droits fondamentaux
 
-Constitutions cantonales
+### Droits fondamentaux
 
-131.225
-a.
+#### a. garantis par la Constitution fédérale
 
-le respect et la protection de la dignité humaine;
+###### Art. 2
 
-b.
+Les droits fondamentaux sont garantis conformément à la Constitution fédérale, notamment:
 
-l’égalité dans et devant la loi, la protection contre toute espèce
-de discrimination et l’égalité entre femmes et hommes;
+- a. le respect et la protection de la dignité humaine;
+- b. l’égalité dans et devant la loi, la protection contre toute espèce de discrimination et l’égalité entre femmes et hommes;
+- c. la protection contre l’arbitraire et la protection de la bonne foi;
+- d. le droit à la vie et la liberté personnelle, notamment à l’intégrité physique et psychique;
+- e. le droit des enfants et des jeunes à être protégés et encouragés;
+- f. le droit d’obtenir de l’aide dans des situations de détresse;
+- g. le droit à la protection de la sphère privée, y compris le droit à la protection contre l’emploi abusif de données personnelles;
+- h. le droit au mariage et à la famille;
+- i. la liberté de conscience et de croyance;
+- j. la liberté d’opinion et la liberté d’information;
+- k. la liberté des médias;
+- l. la liberté de la langue;
+- m. le droit à un enseignement de base suffisant et gratuit;
+- n. la liberté de l’enseignement et de la recherche scientifiques;
+- o. la liberté de l’art;
+- p. la liberté de réunion;
+- q. la liberté d’association;
+- r. la liberté d’établissement pour les Suissesses et les Suisses;
+- s. la protection des Suissesses et des Suisses contre l’expulsion, l’extradition et le refoulement;
+- t. la garantie de la propriété;
+- u. la liberté économique;
+- v. la liberté syndicale des partenaires sociaux et de leurs organisations;
+- w. le droit de pétition;
+- x. la libre formation de l’opinion des citoyennes et des citoyens ainsi que l’expression fidèle et sûre de leur volonté dans l’exercice de leurs droits politiques.
 
-c.
+#### b. garantis par la Constitution cantonale
 
-la protection contre l’arbitraire et la protection de la bonne foi;
-
-d.
-
-le droit à la vie et la liberté personnelle, notamment à
-l’intégrité physique et psychique;
-
-e.
-
-le droit des enfants et des jeunes à être protégés et encouragés;
-
-f.
-
-le droit d’obtenir de l’aide dans des situations de détresse;
-
-g.
-
-le droit à la protection de la sphère privée, y compris le droit à
-la protection contre l’emploi abusif de données personnelles;
-
-h.
-
-le droit au mariage et à la famille;
-
-i.
-
-la liberté de conscience et de croyance;
-
-j.
-
-la liberté d’opinion et la liberté d’information;
-
-k.
-
-la liberté des médias;
-
-l.
-
-la liberté de la langue;
-
-m. le droit à un enseignement de base suffisant et gratuit;
-
-2
-
-n.
-
-la liberté de l’enseignement et de la recherche scientifiques;
-
-o.
-
-la liberté de l’art;
-
-p.
-
-la liberté de réunion;
-
-q.
-
-la liberté d’association;
-
-r.
-
-la liberté d’établissement pour les Suissesses et les Suisses;
-
-s.
-
-la protection des Suissesses et des Suisses contre l’expulsion,
-l’extradition et le refoulement;
-
-t.
-
-la garantie de la propriété;
-
-u.
-
-la liberté économique;
-
-v.
-
-la liberté syndicale des partenaires sociaux et de leurs organisations;
-
-w.
-
-le droit de pétition;
-
-x.
-
-la libre formation de l’opinion des citoyennes et des citoyens
-ainsi que l’expression fidèle et sûre de leur volonté dans
-l’exercice de leurs droits politiques.
-
-131.225
-
-Saint-Gall
-
-Art. 3
-b) garantis par la
-Constitution
-cantonale
+###### Art. 3
 
 La présente Constitution garantit en outre:
-a.
 
-le droit de fonder, de diriger ou de fréquenter une école privée;
+- a. le droit de fonder, de diriger ou de fréquenter une école privée;
+- b. le droit des enfants en âge de scolarité obligatoire de recevoir de l’aide si la fréquentation de l’école leur cause des désavantages en raison de leur lieu d’habitation, à cause d’un handicap ou pour des raisons sociales;
+- c. le droit des personnes ayant terminé leur scolarité obligatoire de recevoir, en vue de leur formation ou de leur perfectionnement, une aide variable selon leurs propres capacités financières et celles de leurs parents;
+- d. le droit d’obtenir une réponse à une pétition dans un délai raisonnable.
 
-b.
+#### c. dans le cadre d’une procédure
 
-le droit des enfants en âge de scolarité obligatoire de recevoir
-de l’aide si la fréquentation de l’école leur cause des désavantages en raison de leur lieu d’habitation, à cause d’un handicap
-ou pour des raisons sociales;
+###### Art. 4
 
-c.
+Conformément à la Constitution fédérale, toute personne a, dans une procédure judiciaire ou administrative, le droit notamment:
 
-le droit des personnes ayant terminé leur scolarité obligatoire
-de recevoir, en vue de leur formation ou de leur perfectionnement, une aide variable selon leurs propres capacités financières et celles de leurs parents;
+- a. à ce que sa cause soit traitée équitablement;
+- b. à ce que sa cause soit jugée dans un délai raisonnable;
+- c. d’être entendue;
+- d. à l’assistance judiciaire gratuite ainsi qu’à l’assistance gratuite d’un défenseur;
+- e. à ce que sa cause soit jugée par un tribunal indépendant;
+- f. d’être protégée en cas de privation de liberté;
+- g. à un procès pénal équitable.
 
-d.
+#### d. Restrictions
 
-le droit d’obtenir une réponse à une pétition dans un délai raisonnable.
+###### Art. 5
 
-Art. 4
-c) dans le cadre
-d’une procédure
+<sup>1</sup> Conformément à la Constitution fédérale, les restrictions apportées à un droit fondamental par l’État doivent être fondées sur une base légale, sauf en cas de danger sérieux, direct et imminent.
 
-Conformément à la Constitution fédérale, toute personne a, dans une
-procédure judiciaire ou administrative, le droit notamment:
-a.
+<sup>2</sup> Elles doivent être justifiées par un intérêt public ou par la protection d’un droit fondamental d’autrui et proportionnées au but visé.
 
-à ce que sa cause soit traitée équitablement;
+<sup>3</sup> L’essence des droits fondamentaux est inviolable.
 
-b.
+## 2. D Devoirs fondamentaux
 
-à ce que sa cause soit jugée dans un délai raisonnable;
+### Principe
 
-c.
+###### Art. 6
 
-d’être entendue;
+Toute personne est responsable d’elle-même et co-responsable de la communauté ainsi que de la sauvegarde des ressources naturelles.
 
-d.
+### Prestations personnelles
 
-à l’assistance judiciaire gratuite ainsi qu’à l’assistance gratuite
-d’un défenseur;
+###### Art. 7
 
-e.
+<sup>1</sup> Toute personne peut être tenue de fournir certaines prestations personnelles, notamment des travaux d’utilité publique en cas de catastrophe ou de situation d’urgence.
 
-à ce que sa cause soit jugée par un tribunal indépendant;
+<sup>2</sup> La loi fixe les conditions liées à la fourniture de ces prestations.
 
-f.
+## 3. P Principes de l’activité de l’État régi par le droit
 
-d’être protégée en cas de privation de liberté;
+### Légitimité
 
-g.
+###### Art. 8
 
-à un procès pénal équitable.
+<sup>1</sup> L’activité de l’État est fondée sur le droit.
 
-Art. 5
-d) Restrictions
+<sup>2</sup> Elle doit répondre à un intérêt public et être proportionnée au but visé.
 
-1 Conformément à la Constitution fédérale, les restrictions apportées à
+<sup>3</sup> Les autorités et les particuliers doivent agir de manière conforme aux règles de la bonne foi.
 
-un droit fondamental par l’Etat doivent être fondées sur une base
-légale, sauf en cas de danger sérieux, direct et imminent.
-2 Elles doivent être justifiées par un intérêt public ou par la protection
+# III. B Buts de l’État
 
-d’un droit fondamental d’autrui et proportionnées au but visé.
-3 L’essence des droits fondamentaux est inviolable.
+## Principe
 
-3
+###### Art. 9
 
-Constitutions cantonales
+<sup>1</sup> Dans les limites de leurs compétences et des moyens disponibles, les citoyennes et citoyens ainsi que les autorités du canton et des communes s’efforcent d’atteindre les buts que l’État s’est fixés.
 
-131.225
+<sup>2</sup> Aucun droit à des prestations de l’État ne peut être déduit directement des buts de l’État.
 
-2. Devoirs fondamentaux
-Art. 6
-Principe
+## Formation
 
-Toute personne est responsable d’elle-même et co-responsable de la
-communauté ainsi que de la sauvegarde des ressources naturelles.
-Art. 7
+###### Art. 10
 
-Prestations
-personnelles
+<sup>1</sup>
 
-1 Toute personne peut être tenue de fournir certaines prestations per-
+L’État se fixe pour but:
 
-sonnelles, notamment des travaux d’utilité publique en cas de catastrophe ou de situation d’urgence.
-2 La loi fixe les conditions liées à la fourniture de ces prestations.
+- a. de donner aux enfants et aux jeunes une formation et une éducation en fonction de leurs aspirations et de leurs aptitudes;
+- b. d’assurer l’égalité des chances à tous les niveaux;
+- c. d’assurer l’existence d’établissements d’enseignement publics ainsi que d’un éventail de filières très large et d’excellente qualité;
+- d. de permettre le perfectionnement des facultés et des aptitudes acquises durant la formation.
 
-3. Principes de l’activité de l’Etat régi par le droit
-Art. 8
-Légitimité
+<sup>2</sup> Il veille à développer les facultés intellectuelles, sociales, créatrices, émotionnelles et physiques des enfants et des adolescents ainsi qu’à encourager la collaboration entre l’école et les parents dans les domaines de l’éducation et de la formation.
 
-1 L’activité de l’Etat est fondée sur le droit.
-2 Elle doit répondre à un intérêt public et être proportionnée au but
+<sup>3</sup> Il s’efforce de faire en sorte que l’enseignement scolaire et scientifique soit dispensé et la recherche menée de manière responsable vis-à-vis de l’être humain et de son environnement.
 
-visé.
-3 Les autorités et les particuliers doivent agir de manière conforme aux
+## Culture
 
-règles de la bonne foi.
+###### Art. 11
 
-III. Buts de l’Etat
-Art. 9
-Principe
+L’État se fixe pour but de veiller:
 
-1 Dans les limites de leurs compétences et des moyens disponibles, les
+- a. à la création et au développement de valeurs culturelles;
+- b. à la conservation et à la transmission de l’héritage culturel;
+- c. à la diffusion de créations culturelles contemporaines.
 
-citoyennes et citoyens ainsi que les autorités du canton et des communes s’efforcent d’atteindre les buts que l’Etat s’est fixés.
-2 Aucun droit à des prestations de l’Etat ne peut être déduit directe-
+## Sécurité sociale
 
-ment des buts de l’Etat.
-Art. 10
-Formation
+###### Art. 12
 
-4
+En complément de la responsabilité individuelle et de l’initiative privée, l’État se fixe pour but d’assurer la sécurité sociale de la population, notamment des familles, des enfants, des jeunes ainsi que des personnes seules, âgées ou handicapées.
 
-1 L’Etat se fixe pour but:
+## Protection de la famille
 
-a.
+###### Art. 13
 
-de donner aux enfants et aux jeunes une formation et une éducation en fonction de leurs aspirations et de leurs aptitudes;
+<sup>1</sup> L’État se fixe pour but de protéger et d’encourager la famille.
 
-b.
+<sup>2</sup> Il encourage notamment la création de conditions appropriées pour la prise en charge des enfants.
 
-d’assurer l’égalité des chances à tous les niveaux;
+## Intégration sociale
 
-c.
+###### Art. 14
 
-d’assurer l’existence d’établissements d’enseignement publics
-ainsi que d’un éventail de filières très large et d’excellente
-qualité;
+L’État se fixe pour but d’assurer l’intégration sociale.
 
-131.225
+## Santé
 
-Saint-Gall
+###### Art. 15
 
-d.
+L’État se fixe pour but de faire en sorte que la population puisse:
 
-de permettre le perfectionnement des facultés et des aptitudes
-acquises durant la formation.
+- a. bénéficier de services de santé suffisants à des conditions supportables;
+- b. bénéficier d’un large éventail de services efficaces de prévention et d’éducation dans le domaine de la santé;
+- c. faire du sport.
 
-2 Il veille à développer les facultés intellectuelles, sociales, créatrices,
+## Protection de l’environnement
 
-émotionnelles et physiques des enfants et des adolescents ainsi qu’à
-encourager la collaboration entre l’école et les parents dans les domaines de l’éducation et de la formation.
-3 Il s’efforce de faire en sorte que l’enseignement scolaire et scientifi-
+###### Art. 16
 
-que soit dispensé et la recherche menée de manière responsable vis-àvis de l’être humain et de son environnement.
-Art. 11
-Culture
+L’État se fixe pour but:
 
-L’Etat se fixe pour but de veiller:
-a.
+- a. de préserver l’être humain et son environnement naturel contre les atteintes nuisibles ou incommodantes;
+- b. d’assurer le maintien du pouvoir de régénération des ressources naturelles;
+- c. de faire en sorte que les charges soient supportées de manière appropriée par ceux qui les causent.
 
-à la création et au développement de valeurs culturelles;
+## Aménagement du territoire
 
-b.
+###### Art. 17
 
-à la conservation et à la transmission de l’héritage culturel;
+L’État se fixe pour but d’assurer:
 
-c.
+- a. une occupation rationnelle du territoire;
+- b. une utilisation judicieuse et mesurée du sol;
+- c. la protection du paysage.
 
-à la diffusion de créations culturelles contemporaines.
+## Transports
 
-Art. 12
-Sécurité sociale
+###### Art. 18
 
-En complément de la responsabilité individuelle et de l’initiative
-privée, l’Etat se fixe pour but d’assurer la sécurité sociale de la population, notamment des familles, des enfants, des jeunes ainsi que des
-personnes seules, âgées ou handicapées.
+<sup>1</sup>
 
-Protection
-de la famille
+L’État se fixe pour but de faire en sorte que:
 
-1 L’Etat se fixe pour but de protéger et d’encourager la famille.
+- a. l’ensemble du territoire cantonal soit suffisamment accessible;
+- b. les moyens de transport publics et privés soient utilisés de manière judicieuse et conforme aux besoins.
 
-Art. 13
-2 Il encourage notamment la création de conditions appropriées pour la
+<sup>2</sup> Il tient compte des besoins des plus faibles parmi les usagers de la voie publique.
 
-prise en charge des enfants.
-Art. 14
-Intégration
-sociale
+## Économie et travail
 
-L’Etat se fixe pour but d’assurer l’intégration sociale.
-Art. 15
+###### Art. 19
 
-Santé
+L’État se fixe pour but:
 
-L’Etat se fixe pour but de faire en sorte que la population puisse:
-a.
+- a. d’assurer l’existence d’une économie diversifiée et compétitive qui fournisse des emplois stables et variés et qui serve l’objectif de la prospérité commune;
+- b. de maintenir de bons rapports entre les partenaires sociaux;
+- c. de veiller à ce que la population active puisse gagner sa vie en travaillant à des conditions acceptables;
+- d. de faire en sorte que le canton et les communes soient attrayants, d’un point de vue économique, tant pour la population que pour les entreprises.
 
-bénéficier de services de santé suffisants à des conditions supportables;
+## Agriculture et économie forestière
 
-b.
+###### Art. 20
 
-bénéficier d’un large éventail de services efficaces de prévention et d’éducation dans le domaine de la santé;
+L’État se fixe pour but d’assurer la subsistance d’une économie agricole et forestière produisant de manière à la fois durable et performante et capable de remplir les multiples tâches qu’elle assure au service de la nature, de la communauté et de l’économie.
 
-c.
+## Approvisionnement et élimination des déchets
 
-faire du sport.
+###### Art. 21
 
-5
+L’État se fixe pour but de veiller à ce que:
 
-Constitutions cantonales
+- a. l’approvisionnement en eau et en énergie soit assuré et que ces ressources soient utilisées de manière parcimonieuse;
+- b. les ressources soient utilisées avec ménagement;
+- c. les déchets soient évités, diminués et recyclés.
 
-131.225
-Art. 16
-Protection de
-l’environnement
+## Sécurité et ordre publics
 
-L’Etat se fixe pour but:
-a.
+###### Art. 22
 
-de préserver l’être humain et son environnement naturel contre
-les atteintes nuisibles ou incommodantes;
+L’État se fixe pour but d’assurer la sécurité et l’ordre publics.
 
-b.
+## Relations extérieures
 
-d’assurer le maintien du pouvoir de régénération des ressources naturelles;
+###### Art. 23
 
-c.
+<sup>1</sup>
 
-de faire en sorte que les charges soient supportées de manière
-appropriée par ceux qui les causent.
+L’État se fixe pour but de collaborer avec la Confédération, les autres cantons et l’étranger, notamment:
 
-Art. 17
-Aménagement
-du territoire
+- a. pour s’acquitter de tâches communes;
+- b. pour assurer et développer l’entente réciproque entre les populations ainsi que pour contribuer au maintien de la paix.
 
-L’Etat se fixe pour but d’assurer:
-a.
+<sup>2</sup> Il veille à ce que la Confédération respecte l’indépendance cantonale.
 
-une occupation rationnelle du territoire;
+# IV. T Tâches de l’État
 
-b.
+## Principe
 
-une utilisation judicieuse et mesurée du sol;
+###### Art. 24
 
-c.
+<sup>1</sup> L’État s’attache, dans l’accomplissement de ses tâches, à réaliser les buts qu’il s’est fixés.
 
-la protection du paysage.
+<sup>2</sup> Les particuliers qui assument des tâches d’intérêt public peuvent recevoir une aide de l’État.
 
-Art. 18
-Transports
+## Accomplissement
 
-1 L’Etat se fixe pour but de faire en sorte que:
+###### Art. 25
 
-a.
+<sup>1</sup> L’État accomplit, conformément à la loi, les tâches qui doivent être remplies dans l’intérêt public et dont l’accomplissement n’est pas suffisamment assuré par les particuliers.
 
-l’ensemble du territoire cantonal soit suffisamment accessible;
+<sup>2</sup>
 
-b.
+Il accomplit lui-même les tâches qui lui incombent, notamment lorsqu’il s’agit:
 
-les moyens de transport publics et privés soient utilisés de manière judicieuse et conforme aux besoins.
+- a. d’assurer l’approvisionnement de base de la population;
+- b. de tirer parti d’un bénéfice de manière équitable.
 
-2 Il tient compte des besoins des plus faibles parmi les usagers de la
+<sup>3</sup> La loi règle les conditions auxquelles l’accomplissement des tâches de l’État peut être délégué à des particuliers ainsi que les voies de recours et la surveillance.
 
-voie publique.
-Art. 19
-Economie et
-travail
+## Répartition entre le canton et les communes
 
-6
+###### Art. 26
 
-L’Etat se fixe pour but:
-a.
+<sup>1</sup> La loi charge le canton de l’accomplissement des tâches de l’État lorsque les communes ne sont pas en mesure de les remplir de manière économique et efficace, que ce soit seules ou en collaboration avec d’autres communes.
 
-d’assurer l’existence d’une économie diversifiée et compétitive qui fournisse des emplois stables et variés et qui serve
-l’objectif de la prospérité commune;
+<sup>2</sup> Lorsque les communes accomplissent des tâches de l’État, elles décident de la manière dont elles entendent le faire et sont responsables de leur financement.
 
-b.
+<sup>3</sup> Lorsqu’elle prévoit qu’une tâche de l’État doit être remplie conjointement par le canton et les communes, la loi détermine qui, du canton ou des communes, sera principalement responsable de l’accomplissement et du financement de cette tâche.
 
-de maintenir de bons rapports entre les partenaires sociaux;
+## Accomplissement décentralisé
 
-c.
+###### Art. 27
 
-de veiller à ce que la population active puisse gagner sa vie en
-travaillant à des conditions acceptables;
+Le canton remplit les tâches de l’État de manière décentralisée notamment lorsque la nature de la tâche, l’économie des moyens ou l’efficacité de l’accomplissement de la tâche l’exigent.
 
-d.
+## Monopoles et régales
 
-de faire en sorte que le canton et les communes soient attrayants, d’un point de vue économique, tant pour la population que pour les entreprises.
+###### Art. 28
 
-131.225
+<sup>1</sup> Lorsque l’intérêt public le commande, l’État peut, par voie législative, créer des monopoles et les exploiter.
 
-Saint-Gall
+<sup>2</sup> Les droits régaliens et les droits particuliers existants sont réservés.
 
-Art. 20
-Agriculture et
-économie
-forestière
+## Souveraineté sur les eaux
 
-L’Etat se fixe pour but d’assurer la subsistance d’une économie agricole et forestière produisant de manière à la fois durable et performante et capable de remplir les multiples tâches qu’elle assure au service
-de la nature, de la communauté et de l’économie.
-Art. 21
+###### Art. 29
 
-Approvisionnement et élimination des déchets
+<sup>1</sup> Les eaux relèvent de la souveraineté de l’État.
 
-L’Etat se fixe pour but de veiller à ce que:
-a.
+<sup>2</sup> Les droits particuliers existants sont réservés.
 
-l’approvisionnement en eau et en énergie soit assuré et que ces
-ressources soient utilisées de manière parcimonieuse;
+## Examen
 
-b.
+###### Art. 30
 
-les ressources soient utilisées avec ménagement;
+Les tâches de l’État doivent faire l’objet d’un examen régulier qui détermine si elles sont toujours nécessaires et supportables financièrement et si elles sont remplies de manière économique et efficace.
 
-c.
+# V. D Droits politiques
 
-les déchets soient évités, diminués et recyclés.
+## 1. D Droit de vote
 
-Art. 22
-Sécurité et ordre
-publics
+### Personnes ayant le droit de vote
 
-L’Etat se fixe pour but d’assurer la sécurité et l’ordre publics.
-Art. 23
-
-Relations
-extérieures
-
-1 L’Etat
-
-se fixe pour but de collaborer avec la Confédération, les
-autres cantons et l’étranger, notamment :
-a.
-
-pour s’acquitter de tâches communes;
-
-b.
-
-pour assurer et développer l’entente réciproque entre les populations ainsi que pour contribuer au maintien de la paix.
-
-2 Il veille à ce que la Confédération respecte l’indépendance cantona-
-
-le.
-
-IV. Tâches de l’Etat
-Art. 24
-Principe
-
-1 L’Etat s’attache, dans l’accomplissement de ses tâches, à réaliser les
-
-buts qu’il s’est fixés.
-2 Les particuliers qui assument des tâches d’intérêt public peuvent
-
-recevoir une aide de l’Etat.
-Art. 25
-Accomplissement
-
-1 L’Etat accomplit, conformément à la loi, les tâches qui doivent être
-
-remplies dans l’intérêt public et dont l’accomplissement n’est pas
-suffisamment assuré par les particuliers.
-2 Il
-
-accomplit lui-même les tâches qui lui incombent, notamment
-lorsqu’il s’agit:
-7
-
-Constitutions cantonales
-
-131.225
-a.
-
-d’assurer l’approvisionnement de base de la population;
-
-b.
-
-de tirer parti d’un bénéfice de manière équitable.
-
-3 La loi règle les conditions auxquelles l’accomplissement des tâches
-
-de l’Etat peut être délégué à des particuliers ainsi que les voies de
-recours et la surveillance.
-Art. 26
-Répartition entre
-le canton et les
-communes
-
-1 La loi charge le canton de l’accomplissement des tâches de l’Etat
-
-lorsque les communes ne sont pas en mesure de les remplir de manière
-économique et efficace, que ce soit seules ou en collaboration avec
-d’autres communes.
-2 Lorsque
-
-les communes accomplissent des tâches de l’Etat, elles
-décident de la manière dont elles entendent le faire et sont responsables de leur financement.
-
-3 Lorsqu’elle prévoit qu’une tâche de l’Etat doit être remplie conjoin-
-
-tement par le canton et les communes, la loi détermine qui, du canton
-ou des communes, sera principalement responsable de l’accomplissement et du financement de cette tâche.
-Art. 27
-Accomplissement
-décentralisé
-
-Le canton remplit les tâches de l’Etat de manière décentralisée notamment lorsque la nature de la tâche, l’économie des moyens ou
-l’efficacité de l’accomplissement de la tâche l’exigent.
-
-Monopoles et
-régales
-
-1 Lorsque l’intérêt public le commande, l’Etat peut, par voie législati-
-
-Art. 28
-ve, créer des monopoles et les exploiter.
-2 Les droits régaliens et les droits particuliers existants sont réservés.
-
-Art. 29
-Souveraineté sur
-les eaux
-
-1 Les eaux relèvent de la souveraineté de l’Etat.
-2 Les droits particuliers existants sont réservés.
-
-Art. 30
-Examen
-
-8
-
-Les tâches de l’Etat doivent faire l’objet d’un examen régulier qui
-détermine si elles sont toujours nécessaires et supportables financièrement et si elles sont remplies de manière économique et efficace.
-
-131.225
-
-Saint-Gall
-
-V. Droits politiques
-1. Droit de vote
-Art. 31
-Personnes ayant
-le droit de vote
+###### Art. 31
 
 Ont le droit de vote les Suissesses et les Suisses qui:
-a.
 
-sont âgés de 18 ans révolus;
+- a. sont âgés de 18 ans révolus;
+- b. ne sont pas interdits pour cause de maladie mentale ou de faiblesse d’esprit.
 
-b.
+### Exercice du droit de vote
 
-ne sont pas interdits pour cause de maladie mentale ou de faiblesse d’esprit.
+###### Art. 32
 
-Art. 32
-Exercice du droit 1 Les personnes ayant le droit de vote peuvent en faire usage lors:
-de vote
+<sup>1</sup>
 
-a.
+Les personnes ayant le droit de vote peuvent en faire usage lors:
 
-de scrutins cantonaux si elles habitent le canton;
+- a. de scrutins cantonaux si elles habitent le canton;
+- b. de scrutins communaux si elles habitent la commune concernée. La loi peut prévoir des exceptions.
 
-b.
+<sup>2</sup> Les personnes ayant le droit de vote peuvent prendre part aux votations et élections cantonales et communales ainsi que signer des initiatives ou des demandes de référendum.
 
-de scrutins communaux si elles habitent la commune concernée. La loi peut prévoir des exceptions.
+### Éligibilité
 
-2 Les personnes ayant le droit de vote peuvent prendre part aux vota-
+#### a. Principe
 
-tions et élections cantonales et communales ainsi que signer des
-initiatives ou des demandes de référendum.
-Art. 33
-Eligibilité
-a) Principe
+###### Art. 33
 
-1 Peuvent être élues au sein d’une autorité toutes les personnes ayant
+<sup>1</sup> Peuvent être élues au sein d’une autorité toutes les personnes ayant le droit de vote.
 
-le droit de vote.
-2 La loi peut subordonner l’éligibilité aux tribunaux à des conditions
+<sup>2</sup> La loi peut subordonner l’éligibilité aux tribunaux à des conditions spéciales.
 
-spéciales.
-Art. 34
-b) Incompatibilités
+#### b. Incompatibilités
 
-1 Les parents et les enfants, les frères et soeurs, les conjoints et les
+###### Art. 34
 
-personnes cohabitant maritalement, les grands-parents et les petitsenfants, les belles-soeurs et les beaux-frères ainsi que les beauxparents et les beaux-fils ou belles-filles ne peuvent pas être simultanément membres d’une même autorité. La loi peut prévoir d’autres cas
-d’incompatibilité.
-2 Les cas d’incompatibilité ne s’appliquent pas au Parlement cantonal
+<sup>1</sup> Les parents et les enfants, les frères et sœurs, les conjoints et les personnes cohabitant maritalement, les grands-parents et les petits-enfants, les belles-sœurs et les beaux-frères ainsi que les beaux-parents et les beaux-fils ou belles-filles ne peuvent pas être simultanément membres d’une même autorité. La loi peut prévoir d’autres cas d’incompatibilité.
 
-et aux assemblées législatives communales.
-3 Nul ne peut appartenir à une autorité qui exerce sur lui une surveil-
+<sup>2</sup> Les cas d’incompatibilité ne s’appliquent pas au Parlement cantonal et aux assemblées législatives communales.
 
-lance directe. La loi peut prévoir des exceptions.
+<sup>3</sup> Nul ne peut appartenir à une autorité qui exerce sur lui une surveillance directe. La loi peut prévoir des exceptions.
 
-9
+### Exercice d’une fonction
 
-Constitutions cantonales
+###### Art. 35
 
-131.225
-Art. 35
-Exercice d’une
-fonction
+<sup>1</sup> Pour exercer leur fonction, les personnes élues doivent remplir les conditions mises à l’exercice du droit de vote.
 
-1 Pour exercer leur fonction, les personnes élues doivent remplir les
+<sup>2</sup> La loi peut prévoir des exceptions à l’exigence du domicile.
 
-conditions mises à l’exercice du droit de vote.
-2 La loi peut prévoir des exceptions à l’exigence du domicile.
+## 2. É Élections
 
-2. Elections
-Art. 36
-Etendue
+### Étendue
+
+###### Art. 36
 
 Les personnes ayant le droit de vote élisent:
-a.
 
-les membres du Parlement cantonal;
+- a. les membres du Parlement cantonal;
+- b. les membres du Gouvernement;
+- c. les représentants au Conseil des États et, conformément au droit fédéral, les membres du Conseil national;
+- d. les présidentes et présidents ainsi que les autres membres des tribunaux civils et pénaux de première instance, à l’exception des juges spéciaux désignés par la loi;
+- e. les présidentes et présidents ainsi que les membres des conseils communaux;
+- f. les membres des assemblées législatives communales;
+- g. les membres d’autres autorités désignées par la loi.
 
-b.
+### Parlement cantonal
 
-les membres du Gouvernement;
+###### Art. 37
 
-c.
+<sup>1</sup> Les députés au Parlement cantonal sont élus selon le système de la représentation proportionnelle.
 
-les représentants au Conseil des Etats et, conformément au
-droit fédéral, les membres du Conseil national;
+<sup>2</sup> L’élection a lieu dans les circonscriptions électorales de Saint-Gall, Rorschach, Rheintal, Werdenberg, Sarganserland, See-Gaster, Toggenburg et Wil.
 
-d.
+<sup>3</sup> Le nombre des députés à élire est réparti entre les circonscriptions électorales proportionnellement à leur population. La loi détermine le mode de calcul de cette répartition.
 
-les présidentes et présidents ainsi que les autres membres des
-tribunaux civils et pénaux de première instance, à l’exception
-des juges spéciaux désignés par la loi;
+### Gouvernement et Conseil des États
 
-e.
+###### Art. 38
 
-les présidentes et présidents ainsi que les membres des
-conseils communaux;
+<sup>1</sup> Les membres du Gouvernement et les députés au Conseil des États sont élus selon le système majoritaire.
 
-f.
+<sup>2</sup> Le canton tient lieu de circonscription électorale.
 
-les membres des assemblées législatives communales;
+### Tribunaux civils et pénaux de première instance
 
-g.
+###### Art. 39
 
-les membres d’autres autorités désignées par la loi.
+<sup>1</sup> Les présidentes et présidents ainsi que les autres membres des tribunaux civils et pénaux de première instance sont élus selon le système majoritaire.
 
-Art. 37
-Parlement
-cantonal
+<sup>2</sup> La loi définit les circonscriptions électorales.
 
-1 Les députés au Parlement cantonal sont élus selon le système de la
+### Autorités communales
 
-représentation proportionnelle.
-2 L’élection a lieu dans les circonscriptions électorales de Saint-Gall,
+###### Art. 40
 
-Rorschach, Rheintal,
-Toggenburg et Wil.
+<sup>1</sup> Les membres des assemblées législatives communales sont élus selon le système de la représentation proportionnelle. Les communes peuvent définir des circonscriptions électorales.
 
-Werdenberg,
+<sup>2</sup> Lorsqu’une commune définit des circonscriptions électorales, le nombre des membres à élire est réparti entre les circonscriptions électorales proportionnellement à leur population. La loi et le règlement communal déterminent le mode de calcul de cette répartition et règlent la procédure.
 
-Sarganserland,
+<sup>3</sup> La présidente ou le président ainsi que les membres des conseils communaux et les membres des autres autorités communales désignées par la loi sont élus selon le système majoritaire.
 
-See-Gaster,
+## 3. I Initiative
 
-3 Le nombre des députés à élire est réparti entre les circonscriptions
+### Initiative constitutionnelle
 
-électorales proportionnellement à leur population. La loi détermine le
-mode de calcul de cette répartition.
-Art. 38
-Gouvernement et 1 Les membres du Gouvernement et les députés au Conseil des Etats
-Conseil des Etats
+###### Art. 41
 
-sont élus selon le système majoritaire.
+L’initiative constitutionnelle permet à 8000 personnes ayant le droit de vote de demander:
 
-2 Le canton tient lieu de circonscription électorale.
+- a. la révision totale de la Constitution cantonale ou
+- b. une révision partielle de la Constitution cantonale, sous la forme soit d’une proposition conçue en termes généraux, soit d’un projet rédigé.
 
-10
+### Initiative législative
 
-131.225
+###### Art. 42
 
-Saint-Gall
+L’initiative législative permet à 6000 personnes ayant le droit de vote de demander, sous la forme d’un projet rédigé, l’adoption, la modification ou l’abrogation d’une loi.
 
-Art. 39
-Tribunaux civils
-et pénaux de
-première
-instance
+### Initiative de type unique
 
-1 Les présidentes et présidents ainsi que les autres membres des tribu-
+###### Art. 43
 
-naux civils et pénaux de première instance sont élus selon le système
-majoritaire.
-2 La loi définit les circonscriptions électorales.
+<sup>1</sup> L’initiative de type unique permet à 4000 personnes ayant le droit de vote d’octroyer, sous la forme d’une proposition conçue en termes généraux, un mandat législatif au Parlement cantonal.
 
-Art. 40
-Autorités
-communales
+<sup>2</sup> Le Parlement cantonal remplit le mandat législatif soit en proposant une révision partielle de la Constitution cantonale, soit en adoptant, modifiant ou abrogeant une loi.
 
-1 Les
+### Recevabilité
 
-membres des assemblées législatives communales sont élus
-selon le système de la représentation proportionnelle. Les communes
-peuvent définir des circonscriptions électorales.
+###### Art. 44
 
-2 Lorsqu’une
+<sup>1</sup> La loi définit les conditions de recevabilité et règle la procédure.
 
-commune définit des circonscriptions électorales, le
-nombre des membres à élire est réparti entre les circonscriptions
-électorales proportionnellement à leur population. La loi et le règlement communal déterminent le mode de calcul de cette répartition et
-règlent la procédure.
+<sup>2</sup>
 
-3 La présidente ou le président ainsi que les membres des conseils
+Une initiative est notamment irrecevable en tout ou en partie lorsqu’elle:
 
-communaux et les membres des autres autorités communales désignées par la loi sont élus selon le système majoritaire.
+- a. viole le droit supérieur;
+- b. n’est pas réalisable;
+- c. ne respecte pas le principe de l’unité de la forme et celui de l’unité de la matière.
 
-3. Initiative
-Art. 41
-Initiative
-constitutionnelle
+### Délai
 
-L’initiative constitutionnelle permet à 8000 personnes ayant le droit de
-vote de demander:
-a.
-
-la révision totale de la Constitution cantonale ou
-
-b.
-
-une révision partielle de la Constitution cantonale, sous la
-forme soit d’une proposition conçue en termes généraux, soit
-d’un projet rédigé.
-
-Art. 42
-Initiative
-législative
-
-L’initiative législative permet à 6000 personnes ayant le droit de vote
-de demander, sous la forme d’un projet rédigé, l’adoption, la modification ou l’abrogation d’une loi.
-Art. 43
-
-Initiative de type
-unique
-
-1 L’initiative de type unique permet à 4000 personnes ayant le droit de
-
-vote d’octroyer, sous la forme d’une proposition conçue en termes
-généraux, un mandat législatif au Parlement cantonal.
-
-11
-
-Constitutions cantonales
-
-131.225
-
-2 Le Parlement cantonal remplit le mandat législatif soit en proposant
-
-une révision partielle de la Constitution cantonale, soit en adoptant,
-modifiant ou abrogeant une loi.
-Art. 44
-Recevabilité
-
-1 La loi définit les conditions de recevabilité et règle la procédure.
-2 Une initiative est notamment irrecevable en tout ou en partie lors-
-
-qu’elle:
-a.
-
-viole le droit supérieur;
-
-b.
-
-n’est pas réalisable;
-
-c.
-
-ne respecte pas le principe de l’unité de la forme et celui de
-l’unité de la matière.
-
-Art. 45
-Délai
+###### Art. 45
 
 Les signatures doivent être récoltées en l’espace de cinq mois.
 
-Contre-projet
+### Contre-projet
 
-1 Le Parlement cantonal peut présenter un contre-projet à une initiati-
+###### Art. 46
 
-Art. 46
-ve.
-2 Les
+<sup>1</sup> Le Parlement cantonal peut présenter un contre-projet à une initiative.
 
-citoyennes et citoyens se prononcent simultanément sur
-l’initiative et sur le contre-projet. Ils peuvent approuver les deux
-projets à la fois. En cas d’acceptation des deux projets, ils décident
-quel est celui auquel ils donnent leur préférence.
-Art. 47
+<sup>2</sup> Les citoyennes et citoyens se prononcent simultanément sur l’initiative et sur le contre-projet. Ils peuvent approuver les deux projets à la fois. En cas d’acceptation des deux projets, ils décident quel est celui auquel ils donnent leur préférence.
 
-Initiative
-au niveau
-communal
+### Initiative au niveau communal
 
-La loi et le règlement communal déterminent les objets potentiels de
-l’initiative au niveau communal ainsi que les délais et la procédure
-applicables.
+###### Art. 47
 
-4. Votations
-Art. 48
-Votation
-obligatoire
+La loi et le règlement communal déterminent les objets potentiels de l’initiative au niveau communal ainsi que les délais et la procédure applicables.
 
-12
+## 4. V Votations
+
+### Votation obligatoire
+
+###### Art. 48
 
 Sont obligatoirement soumis au vote populaire:
-a.
 
-les projets de révision totale ou partielle de la Constitution;
+- a. les projets de révision totale ou partielle de la Constitution;
+- b. les traités interétatiques qui, en raison de leur contenu, doivent être considérés comme ayant rang constitutionnel, notamment s’ils prévoient un transfert de compétences législatives;
+- c. les initiatives que le Parlement cantonal n’approuve pas ou auxquelles il oppose un contre-projet;
+- d. les décisions relatives à de nouvelles dépenses supérieures au montant prévu par la loi, de même que les lois qui sont à l’origine de telles dépenses.
 
-b.
+### Référendum facultatif
 
-les traités interétatiques qui, en raison de leur contenu, doivent
-être considérés comme ayant rang constitutionnel, notamment
-s’ils prévoient un transfert de compétences législatives;
+#### a. Objets
 
-c.
+###### Art. 49
 
-les initiatives que le Parlement cantonal n’approuve pas ou
-auxquelles il oppose un contre-projet;
+<sup>1</sup>
 
-131.225
+Le référendum facultatif permet à 4000 personnes ayant le droit de vote ou à un tiers des membres du Parlement cantonal d’exiger un vote populaire sur:
 
-Saint-Gall
+- a. une loi;
+- b. un traité interétatique qui, en raison de son contenu, doit être considéré comme ayant rang législatif;
+- c. une décision relative à de nouvelles dépenses supérieures au montant prévu par la loi.
 
-d.
+<sup>2</sup> Les actes normatifs ayant pour objet la rémunération du personnel de l’État et des enseignants du niveau primaire ne sont pas sujets au référendum.
 
-les décisions relatives à de nouvelles dépenses supérieures au
-montant prévu par la loi, de même que les lois qui sont à
-l’origine de telles dépenses.
+#### b. Délai et procédure
 
-Art. 49
-Référendum
-facultatif
-a) Objets
+###### Art. 50
 
-1 Le référendum facultatif permet à 4000 personnes ayant le droit de
+<sup>1</sup> Les signatures doivent être récoltées en l’espace de quarante jours.
 
-vote ou à un tiers des membres du Parlement cantonal d’exiger un
-vote populaire sur:
-a.
+<sup>2</sup> La loi détermine les autres conditions de recevabilité du référendum et règle la procédure.
 
-une loi;
+### Majorité
 
-b.
+###### Art. 51
 
-un traité interétatique qui, en raison de son contenu, doit être
-considéré comme ayant rang législatif;
+Le projet soumis au vote populaire est accepté s’il recueille la majorité des suffrages valablement exprimés dans le canton.
 
-c.
+### Votations au niveau communal
 
-une décision relative à de nouvelles dépenses supérieures au
-montant prévu par la loi.
+###### Art. 52
 
-2 Les actes normatifs ayant pour objet la rémunération du personnel de
+La loi et le règlement communal déterminent les objets qui, au niveau communal, sont obligatoirement soumis au vote populaire ou qui sont sujets au référendum facultatif, de même que les délais et la procédure.
 
-l’Etat et des enseignants du niveau primaire ne sont pas sujets au
-référendum.
-Art. 50
-b) Délai et
-procédure
+## 5. P Participation au processus de formation de l’opinion
 
-1 Les signatures doivent être récoltées en l’espace de quarante jours.
-2 La loi détermine les autres conditions de recevabilité du référendum
+### Consultation
 
-et règle la procédure.
-Art. 51
-Majorité
+###### Art. 53
 
-Le projet soumis au vote populaire est accepté s’il recueille la majorité
-des suffrages valablement exprimés dans le canton.
-Art. 52
+L’adoption de dispositions constitutionnelles ou législatives ou la concrétisation d’autres projets cantonaux peut être précédée d’une procédure de consultation publique ou d’une consultation des milieux intéressés.
 
-Votations au
-niveau communal
+### Partis politiques
 
-La loi et le règlement communal déterminent les objets qui, au niveau
-communal, sont obligatoirement soumis au vote populaire ou qui sont
-sujets au référendum facultatif, de même que les délais et la procédure.
+###### Art. 54
 
-5. Participation au processus de formation de l’opinion
-Art. 53
-Consultation
+<sup>1</sup> Les partis politiques contribuent à former l’opinion et la volonté publiques.
 
-L’adoption de dispositions constitutionnelles ou législatives ou la
-concrétisation d’autres projets cantonaux peut être précédée d’une
-procédure de consultation publique ou d’une consultation des milieux
-intéressés.
+<sup>2</sup> Le canton et les communes peuvent les soutenir dans l’accomplissement de cette tâche.
 
-13
+# VI. A Autorités
 
-Constitutions cantonales
+## 1. P Principes
 
-131.225
-Art. 54
-Partis politiques
+### Séparation des pouvoirs
 
-1 Les partis politiques contribuent à former l’opinion et la volonté
+#### a. Principe
 
-publiques.
-2 Le
+###### Art. 55
 
-canton et les communes
-l’accomplissement de cette tâche.
+<sup>1</sup>
 
-peuvent
+Les autorités suivantes prennent leurs décisions indépendamment les unes des autres:
 
-les
+- a. le Parlement cantonal, le Gouvernement et les tribunaux;
+- b.[^3] les parlements, les exécutifs et les conseils de naturalisation communaux.
 
-soutenir
+<sup>2</sup> Les autorités judiciaires rendent leurs jugements en toute indépendance. Elles ne sont liées que par le droit.
 
-dans
+<sup>3</sup> Les membres du conseil de naturalisation qui ont été désignés par la commune bourgeoise et qui appartiennent au parlement communal sont tenus de se récuser lorsque le parlement communal statue sur l’octroi du droit de cité communal.[^4]
 
-VI. Autorités
-1. Principes
-Art. 55
-Séparation des
-pouvoirs
-a) Principe
+#### b. Parlement cantonal
 
-1 Les autorités suivantes prennent leurs décisions indépendamment les
-
-unes des autres:
-a.
-
-le Parlement cantonal, le Gouvernement et les tribunaux;
-
-b.
-
-les parlements et les exécutifs communaux.
-
-2 Les autorités judiciaires rendent leurs jugements en toute indépen-
-
-dance. Elles ne sont liées que par le droit.
-Art. 56
-b) Parlement
-cantonal
+###### Art. 56
 
 Ne sont pas admis à siéger au Parlement cantonal:
-a.
 
-les membres du Gouvernement ainsi que la ou le secrétaire
-d’Etat;
+- a. les membres du Gouvernement ainsi que la ou le secrétaire d’État;
+- b. les juges au Tribunal cantonal et au Tribunal administratif ainsi que les membres des autres autorités judiciaires désignés par la loi;
+- c. les collaboratrices et collaborateurs de l’administration cantonale désignés par la loi.
 
-b.
+#### c. Autorités judiciaires
 
-les juges au Tribunal cantonal et au Tribunal administratif ainsi que les membres des autres autorités judiciaires désignés par
-la loi;
-
-c.
-
-les collaboratrices et collaborateurs de l’administration cantonale désignés par la loi.
-
-Art. 57
-c) Autorités
-judiciaires
-
-14
+###### Art. 57
 
 Ne sont pas admis comme membres d’une autorité judiciaire:
-a.
 
-les membres du Gouvernement ainsi que la ou le secrétaire
-d’Etat;
+- a. les membres du Gouvernement ainsi que la ou le secrétaire d’État;
+- b. les collaboratrices et collaborateurs de l’administration cantonale désignés par la loi.
 
-b.
+#### d. Parlements communaux
 
-les collaboratrices et collaborateurs de l’administration cantonale désignés par la loi.
-
-131.225
-
-Saint-Gall
-
-Art. 58
-d) Parlements
-communaux
+###### Art. 58
 
 Ne sont pas admis à siéger aux parlements communaux:
-a.
 
-la présidente ou le président ainsi que les membres de
-l’exécutif communal, de même que la secrétaire communale
-ou le secrétaire communal;
+- a. la présidente ou le président ainsi que les membres de l’exécutif communal, de même que la secrétaire communale ou le secrétaire communal;
+- b. les collaboratrices et collaborateurs de l’administration communale désignés dans le règlement communal.
 
-b.
+### Durée de fonction
 
-les collaboratrices et collaborateurs de l’administration communale désignés dans le règlement communal.
+###### Art. 59
 
-Art. 59
-Durée de
-fonction
+<sup>1</sup>
 
-1 La durée de fonction est de:
+La durée de fonction est de:
 
-a.
+- a. quatre ans pour les membres du Parlement cantonal, du Gouvernement et des autres autorités du canton et des communes;
+- b. une année pour la présidente ou le président du Parlement cantonal;
+- c. une année pour la présidente ou le président du Gouvernement;
+- d. quatre ans pour la ou le secrétaire d’État;
+- e. six ans pour les membres des tribunaux.
 
-quatre ans pour les membres du Parlement cantonal, du Gouvernement et des autres autorités du canton et des communes;
+<sup>2</sup> Pour les autres autorités, la loi peut, dans des cas particuliers, prévoir une durée de fonction différente.
 
-b.
+### Information
 
-une année pour la présidente ou le président du Parlement cantonal;
+###### Art. 60
 
-c.
+<sup>1</sup> Les autorités informent le public de leurs activités de manière spontanée ou sur demande, dans la mesure où aucun intérêt public ni aucun intérêt privé digne d’être protégé ne s’y oppose.
 
-une année pour la présidente ou le président du Gouvernement;
+<sup>2</sup> La loi réglemente la diffusion de l’information ainsi que l’accès aux informations officielles.
 
-d.
+### Immunité
 
-quatre ans pour la ou le secrétaire d’Etat;
+###### Art. 61
 
-e.
+<sup>1</sup> Les membres du Parlement cantonal et du Gouvernement ne peuvent être poursuivis pénalement pour les propos qu’ils tiennent durant les délibérations du Parlement cantonal et de ses organes.
 
-six ans pour les membres des tribunaux.
+<sup>2</sup> Le Parlement cantonal peut, dans un cas particulier, lever l’immunité en cas d’abus manifeste.
 
-2 Pour les autres autorités, la loi peut, dans des cas particuliers, prévoir
+### Responsabilité
 
-une durée de fonction différente.
-Art. 60
-Information
+###### Art. 62
 
-1 Les autorités informent le public de leurs activités de manière spon-
+<sup>1</sup> Le canton, les communes et les autres corporations et établissements de droit public répondent des dommages causés de manière illicite par leurs organes, leurs autorités, leurs employés et leurs délégués dans l’exercice de leurs fonctions.
 
-tanée ou sur demande, dans la mesure où aucun intérêt public ni aucun
-intérêt privé digne d’être protégé ne s’y oppose.
-2 La loi réglemente la diffusion de l’information ainsi que l’accès aux
+<sup>2</sup> La loi prévoit une responsabilité pour les dommages causés de manière licite dans les situations où l’équité l’exige.
 
-informations officielles.
-Art. 61
-Immunité
+## 2. P Parlement cantonal
 
-1 Les membres du Parlement cantonal et du Gouvernement ne peuvent
+### Composition
 
-être poursuivis pénalement pour les propos qu’ils tiennent durant les
-délibérations du Parlement cantonal et de ses organes.
-2 Le Parlement cantonal peut, dans un cas particulier, lever l’immunité
-
-en cas d’abus manifeste.
-Art. 62
-Responsabilité
-
-1 Le canton, les communes et les autres corporations et établissements
-
-de droit public répondent des dommages causés de manière illicite par
-leurs organes, leurs autorités, leurs employés et leurs délégués dans
-l’exercice de leurs fonctions.
-15
-
-Constitutions cantonales
-
-131.225
-2 La
-
-loi prévoit une responsabilité pour les dommages causés de
-manière licite dans les situations où l’équité l’exige.
-
-2. Parlement cantonal
-Art. 632
-Composition
+###### Art. 63[^5]
 
 Le Parlement cantonal se compose de 120 membres.
-Art. 64
 
-Compétence
-a) Elections
+### Compétence
+
+#### a. Élections
+
+###### Art. 64
 
 Le Parlement cantonal élit:
-a.
 
-ses organes, conformément à son règlement interne;
+- a. ses organes, conformément à son règlement interne;
+- b. ses représentants dans les assemblées et les commissions parlementaires intercantonales ou internationales;
+- c. la présidente ou le président du Gouvernement;
+- d. sur proposition du Gouvernement, la ou le secrétaire d’État;
+- e. la présidente ou le président ainsi que les autres membres du Tribunal cantonal et du Tribunal administratif;
+- f. les membres d’autres autorités et organes désignés par la loi.
 
-b.
+#### b. Affaires traitées
 
-ses représentants dans les assemblées et les commissions parlementaires intercantonales ou internationales;
-
-c.
-
-la présidente ou le président du Gouvernement;
-
-d.
-
-sur proposition du Gouvernement, la ou le secrétaire d’Etat;
-
-e.
-
-la présidente ou le président ainsi que les autres membres du
-Tribunal cantonal et du Tribunal administratif;
-
-f.
-
-les membres d’autres autorités et organes désignés par la loi.
-
-Art. 65
-b) Affaires
-traitées
-
-2
-
-16
+###### Art. 65
 
 Le Parlement cantonal:
-a.
 
-arrête les modifications constitutionnelles;
+- a. arrête les modifications constitutionnelles;
+- b. adopte, modifie ou abroge les lois;
+- c. approuve la conclusion ou la dénonciation de traités interétatiques de rang constitutionnel ou législatif;
+- d. se donne un règlement interne et définit les instruments parlementaires;
+- e. s’informe au sujet des relations extérieures et définit les objectifs à atteindre dans ce domaine;
+- f. décide du budget ainsi que de la quotité de l’impôt et approuve le compte d’État;
+- g. décide des nouvelles dépenses qui excèdent le montant fixé par la loi;
+- h. examine la planification des tâches ainsi que la planification financière conformément à la loi;
+- i. discute de rapports;
+- j. exerce la surveillance sur le Gouvernement et l’administration de l’État;
+- k. exerce la surveillance sur la gestion des tribunaux;
+- l. dépose des initiatives cantonales conformément à la Constitution fédérale;
+- m. accomplit les autres tâches que lui attribue la loi.
 
-b.
+### Vote
 
-adopte, modifie ou abroge les lois;
+###### Art. 66
 
-c.
+<sup>1</sup> Les décisions se prennent à la majorité des membres votants du Parlement cantonal.
 
-approuve la conclusion ou la dénonciation de traités interétatiques de rang constitutionnel ou législatif;
+<sup>2</sup> Le règlement interne peut prévoir que certains objets requièrent l’acceptation de la majorité de tous les membres du Parlement cantonal.
 
-d.
+### Législation
 
-se donne un règlement interne et définit les instruments parlementaires;
+###### Art. 67
 
-e.
+Le Parlement cantonal est appelé à légiférer, avec l’accord exprès ou tacite du peuple, en particulier lorsqu’il s’agit, sous une forme générale:
 
-s’informe au sujet des relations extérieures et définit les objectifs à atteindre dans ce domaine;
+- a. de définir les droits et les obligations des particuliers ainsi que du canton, des communes et d’autres corporations de droit public ou
+- b. de tracer les grandes lignes de l’organisation et des procédures aux niveaux cantonal et communal ainsi que pour d’autres corporations et établissements de droit public.
 
-f.
+### Urgence
 
-décide du budget ainsi que du taux de l’impôt et approuve le
-compte d’Etat;
+###### Art. 68
 
-g.
+S’il y a urgence et si la majorité de ses membres l’approuve, le Parlement cantonal peut décider l’entrée en vigueur immédiate d’une loi ou d’un arrêté financier. Les actes normatifs édictés selon la procédure d’urgence doivent être soumis au référendum au plus tard dans l’année qui suit leur entrée en vigueur.
 
-décide des nouvelles dépenses qui excèdent le montant fixé
-par la loi;
+## 3. G Gouvernement
 
-h.
+### Collège gouvernemental
 
-examine la planification des tâches ainsi que la planification
-financière conformément à la loi;
+###### Art. 69
 
-Accepté en votation populaire du 11 mars 2007. Garantie par l’Ass. féd. le 6 mars 2008
-(FF 2008 2273 art. 1, ch. 7, 2007 7197).
+<sup>1</sup> Le Gouvernement se compose de sept membres.
 
-131.225
+<sup>2</sup> Il prend et défend ses décisions en autorité collégiale.
 
-Saint-Gall
+### Présidence
 
-i.
-
-discute de rapports;
-
-j.
-
-exerce la surveillance sur le Gouvernement et l’administration
-de l’Etat;
-
-k.
-
-exerce la surveillance sur la gestion des tribunaux;
-
-l.
-
-dépose des initiatives cantonales conformément à la Constitution fédérale;
-
-m. accomplit les autres tâches que lui attribue la loi.
-Art. 66
-Vote
-
-1 Les décisions se prennent à la majorité des membres votants du
-
-Parlement cantonal.
-2 Le
-
-règlement interne peut prévoir que certains objets requièrent
-l’acceptation de la majorité de tous les membres du Parlement cantonal.
-Art. 67
-
-Législation
-
-Le Parlement cantonal est appelé à légiférer, avec l’accord exprès ou
-tacite du peuple, en particulier lorsqu’il s’agit, sous une forme générale:
-a.
-
-de définir les droits et les obligations des particuliers ainsi que
-du canton, des communes et d’autres corporations de droit public ou
-
-b.
-
-de tracer les grandes lignes de l’organisation et des procédures
-aux niveaux cantonal et communal ainsi que pour d’autres
-corporations et établissements de droit public.
-
-Art. 68
-Urgence
-
-S’il y a urgence et si la majorité de ses membres l’approuve, le Parlement cantonal peut décider l’entrée en vigueur immédiate d’une loi ou
-d’un arrêté financier. Les actes normatifs édictés selon la procédure
-d’urgence doivent être soumis au référendum au plus tard dans l’année
-qui suit leur entrée en vigueur.
-
-3. Gouvernement
-Art. 69
-Collège gouvernemental
-
-1 Le Gouvernement se compose de sept membres.
-2 Il prend et défend ses décisions en autorité collégiale.
-
-17
-
-Constitutions cantonales
-
-131.225
-Art. 70
-Présidence
+###### Art. 70
 
 La présidente ou le président du Gouvernement:
-a.
 
-préside les séances;
+- a. préside les séances;
+- b. supervise le travail du Gouvernement;
+- c. représente le Gouvernement lorsque cette tâche n’est pas confiée à un autre membre;
+- d. remplit les tâches spéciales que la loi confie à la présidente ou au président de l’autorité collégiale.
 
-b.
+### Compétence
 
-supervise le travail du Gouvernement;
+#### a. Tâches gouvernementales
 
-c.
+###### Art. 71
 
-représente le Gouvernement lorsque cette tâche n’est pas
-confiée à un autre membre;
+<sup>1</sup> Le Gouvernement définit, dans les limites que lui fixe la législation, les objectifs et les moyens de l’action étatique. Il planifie et coordonne l’activité de l’État.
 
-d.
+<sup>2</sup> Il représente l’État.
 
-remplit les tâches spéciales que la loi confie à la présidente ou
-au président de l’autorité collégiale.
+<sup>3</sup> Il dirige l’administration de l’État et décide de son organisation.
 
-Art. 71
-Compétence
-a) Tâches
-gouvernementales
+#### b. Élections
 
-1 Le Gouvernement définit, dans les limites que lui fixe la législation,
+###### Art. 72
 
-les objectifs et les moyens de l’action étatique. Il planifie et coordonne
-l’activité de l’Etat.
-2 Il représente l’Etat.
-3 Il dirige l’administration de l’Etat et décide de son organisation.
+<sup>1</sup> Le Gouvernement procède aux élections qui lui incombent en vertu de la loi.
 
-Art. 72
-b) Elections
+<sup>2</sup> Il désigne ses représentants dans les organismes non-étatiques.
 
-1 Le Gouvernement procède aux élections qui lui incombent en vertu
+#### c. Tâches
 
-de la loi.
-2 Il désigne ses représentants dans les organismes non-étatiques.
+###### Art. 73
 
-Art. 73
-c) Tâches
+Le Gouvernement:
 
-18
+- a. prépare en règle générale les dossiers du Parlement cantonal;
+- b.
+  assure l’exécution de la Constitution, des lois, des traités interétatiques ainsi que des arrêtés du Parlement cantonal, au moyen notamment:
+  - 1. d’ordonnances,
+  - 2. d’actes d’exécution,
+  - 3. de la conclusion de conventions;
+- c. présente un rapport d’activité au Parlement cantonal;
+- d. soumet au Parlement cantonal le budget et le compte d’État;
+- e. soumet au Parlement cantonal, conformément à la loi, la planification des tâches et la planification financière;
+- f. répond aux procédures de consultation des autorités fédérales lorsqu’il ne délègue pas cette tâche à des services subordonnés;
+- g. assure la direction du canton en cas de situation exceptionnelle;
+- h. tranche certains litiges particuliers;
+- i. statue sur les recours en grâce;
+- j. se charge des autres tâches que lui attribue la loi.
 
-Le Gouvernement :
-a.
+#### d. Relations extérieures
 
-prépare en règle générale les dossiers du Parlement cantonal;
+###### Art. 74
 
-b.
+<sup>1</sup> Le Gouvernement dirige la collaboration de l’État avec la Confédération, les autres cantons et l’étranger.
 
-assure l’exécution de la Constitution, des lois, des traités
-interétatiques ainsi que des arrêtés du Parlement cantonal, au
-moyen notamment:
-1. d’ordonnances,
-2. d’actes d’exécution,
-3. de la conclusion de conventions;
+<sup>2</sup>
 
-c.
+Dans les limites de ses compétences:
 
-présente un rapport d’activité au Parlement cantonal;
+- a. il conclut des traités interétatiques;
+- b. il désigne les représentants de l’État dans les organismes inter-étatiques;
+- c. il informe le Parlement cantonal de tout ce qui a trait aux relations extérieures, en particulier des négociations en cours en vue de la conclusion de traités interétatiques importants.
 
-d.
+<sup>3</sup>
 
-soumet au Parlement cantonal le budget et le compte d’Etat;
+Conformément à la Constitution fédérale, le Gouvernement a la compétence:
 
-e.
+- 1. de déposer des initiatives cantonales, lorsque ce droit n’est pas exercé par le Parlement cantonal;
+- 2. de prendre part aux référendums cantonaux.
 
-soumet au Parlement cantonal, conformément à la loi, la planification des tâches et la planification financière;
+#### e. Urgence
 
-f.
+###### Art. 75
 
-répond aux procédures de consultation des autorités fédérales
-lorsqu’il ne délègue pas cette tâche à des services subordonnés;
+Lorsqu’une réglementation doit être édictée sans délai sans que la procédure ordinaire ne puisse être respectée par manque de temps, le Gouvernement peut légiférer provisoirement par voie d’ordonnance. Il demande immédiatement au Parlement cantonal d’édicter les dispositions légales nécessaires. La durée d’application maximale de l’ordonnance est de deux ans.
 
-131.225
+#### f. Délégation
 
-Saint-Gall
+###### Art. 76
 
-g.
+Dans les limites prévues par la loi, le Gouvernement peut déléguer ses compétences à:
 
-assure la direction du canton en cas de situation exceptionnelle;
+- a. des services qui lui sont subordonnés;
+- b. des commissions jouissant de compétences d’exécution;
+- c. des établissements de droit public;
+- d. des particuliers.
 
-h.
+## 4. J Justice
 
-tranche certains litiges particuliers;
+### Principes
 
-i.
+###### Art. 77
 
-statue sur les recours en grâce;
+<sup>1</sup> En cas de litige, toute personne a droit à ce que sa cause soit jugée par une autorité judiciaire. En matière de droit public, la loi peut exclure l’accès au juge dans des cas particuliers.
 
-j.
+<sup>2</sup> La loi règle, sous réserve du droit fédéral, les procédures civile et pénale, les procédures de droit constitutionnel et de droit administratif ainsi que l’organisation des tribunaux.
 
-se charge des autres tâches que lui attribue la loi.
+<sup>3</sup> La procédure et l’organisation judiciaires garantissent que la justice soit administrée avec célérité et fiabilité.
 
-Art. 74
-d) Relations
-extérieures
+### Procédure
 
-1 Le Gouvernement dirige la collaboration de l’Etat avec la Confédé-
+#### a. en matière civile
 
-ration, les autres cantons et l’étranger.
-2 Dans les limites de ses compétences:
+###### Art. 78
 
-a.
+<sup>1</sup> La juridiction civile est exercée par les tribunaux civils de première instance et par le Tribunal cantonal. La loi peut prévoir d’autres tribunaux.
 
-il conclut des traités interétatiques;
+<sup>2</sup>
 
-b.
+La loi prévoit deux juridictions ordinaires statuant respectivement en première et en seconde instance. Elle déroge à ce principe lorsque:
 
-il désigne les représentants de l’Etat dans les organismes interétatiques;
+- a. seule la juridiction suprême du canton est compétente;
+- b. le litige porte sur une question d’importance mineure.
 
-c.
+#### b. en matière pénale
 
-il informe le Parlement cantonal de tout ce qui a trait aux relations extérieures, en particulier des négociations en cours en
-vue de la conclusion de traités interétatiques importants.
+###### Art. 79
 
-3 Conformément
+<sup>1</sup> La juridiction pénale est exercée par les tribunaux pénaux de première instance et par le Tribunal cantonal.
 
-à la Constitution fédérale, le Gouvernement a la
+<sup>2</sup> La loi peut déléguer certaines compétences juridictionnelles en matière de droit pénal administratif aux autorités administratives du canton et des communes. L’accès au juge est réservé.
 
-compétence:
-1.
+<sup>3</sup> La loi prévoit deux juridictions ordinaires statuant respectivement en première et en seconde instance. Elle déroge à ce principe lorsque le litige porte sur une question d’importance mineure.
 
-de déposer des initiatives cantonales, lorsque ce droit n’est pas
-exercé par le Parlement cantonal;
+#### c. en matière constitutionnelle et en matière administrative
 
-2.
+###### Art. 80
 
-de prendre part aux référendums cantonaux.
+La juridiction en matière constitutionnelle et en matière administrative est exercée par:
 
-Art. 75
-e) Urgence
+- a. les autorités administratives du canton et des communes;
+- b. le tribunal administratif en tant qu’instance suprême;
+- c. les autres autorités judiciaires chargées de la juridiction administrative.
 
-Lorsqu’une réglementation doit être édictée sans délai sans que la
-procédure ordinaire ne puisse être respectée par manque de temps, le
-Gouvernement peut légiférer provisoirement par voie d’ordonnance. Il
-demande immédiatement au Parlement cantonal d’édicter les dispositions légales nécessaires. La durée d’application maximale de
-l’ordonnance est de deux ans.
-Art. 76
+### Contrôle concret des normes
 
-f) Délégation
+###### Art. 81
 
-Dans les limites prévues par la loi, le Gouvernement peut déléguer ses
-compétences à:
-a.
+Les autorités juridictionnelles contrôlent la conformité des dispositions des lois et des ordonnances au droit supérieur à l’occasion de leur application dans un cas concret.
 
-des services qui lui sont subordonnés;
+# VII. R Régime des finances
 
-b.
+## Principes de gestion financière
 
-des commissions jouissant de compétences d’exécution;
+###### Art. 82
 
-c.
+<sup>1</sup> La loi assure l’équilibre des finances cantonales et communales.
 
-des établissements de droit public;
+<sup>2</sup> Le canton et les communes utilisent les fonds publics de manière économique et efficace.
 
-d.
+<sup>3</sup> Ils établissent le budget et le compte d’État ou les comptes communaux en respectant les principes de transparence et de publicité.
 
-des particuliers.
+## Recettes
 
-19
+### a. canton
 
-Constitutions cantonales
+###### Art. 83
 
-131.225
+<sup>1</sup>
 
-4. Justice
-Art. 77
-Principes
+Le canton tire ses ressources financières en particulier:
 
-1 En cas de litige, toute personne a droit à ce que sa cause soit jugée
+- a. des impôts et des taxes qu’il prélève;
+- b. des rendements de son patrimoine;
+- c. des contributions et des indemnités pour prestations versées par des tiers.
 
-par une autorité judiciaire. En matière de droit public, la loi peut
-exclure l’accès au juge dans des cas particuliers.
-2 La loi règle, sous réserve du droit fédéral, les procédures civile et
+<sup>2</sup> Il peut emprunter des fonds pour financer ses investissements et pour garantir ses liquidités.
 
-pénale, les procédures de droit constitutionnel et de droit administratif
-ainsi que l’organisation des tribunaux.
-3 La procédure et l’organisation judiciaires garantissent que la justice
+<sup>3</sup> Les impôts sont prélevés selon les principes de l’égalité de traitement, de l’universalité et de la capacité économique.
 
-soit administrée avec célérité et fiabilité.
-Art. 78
-Procédure
-a) en matière
-civile
+### b. communes
 
-1 La juridiction civile est exercée par les tribunaux civils de première
+###### Art. 84
 
-instance et par le Tribunal cantonal. La loi peut prévoir d’autres tribunaux.
-2 La loi prévoit deux juridictions ordinaires statuant respectivement en
+<sup>1</sup> La loi fixe les impôts communaux.
 
-première et en seconde instance. Elle déroge à ce principe lorsque:
-a.
+<sup>2</sup> Chaque commune détermine ses autres sources de revenus dans la mesure où elles ne sont pas fixées par la loi.
 
-seule la juridiction suprême du canton est compétente;
+## Péréquation financière
 
-b.
+###### Art. 85
 
-le litige porte sur une question d’importance mineure.
+La péréquation financière est régie par la loi. Elle a pour but de mettre à la disposition des communes politiques les moyens dont elles ont besoin, d’atténuer les différences entre les capacités financières des communes et de compenser les charges financières excessives des communes.
 
-Art. 79
-b) en matière
-pénale
+## Compensation des avantages
 
-1 La juridiction pénale est exercée par les tribunaux pénaux de premiè-
+###### Art. 86
 
-re instance et par le Tribunal cantonal.
-2 La
+<sup>1</sup> La loi peut prévoir le paiement d’une compensation au canton lorsqu’une commune politique bénéficie d’avantages particuliers du fait de l’accomplissement de certaines tâches par le canton.
 
-loi peut déléguer certaines compétences juridictionnelles en
-matière de droit pénal administratif aux autorités administratives du
-canton et des communes. L’accès au juge est réservé.
+<sup>2</sup> Elle peut aussi prévoir le paiement d’une compensation à une commune politique lorsque d’autres communes ou le canton bénéficient d’avantages particuliers du fait de l’accomplissement de certaines tâches par la commune en question.
 
-3 La loi prévoit deux juridictions ordinaires statuant respectivement en
+<sup>3</sup> Un droit de participation est garanti à toutes les personnes intéressées.
 
-première et en seconde instance. Elle déroge à ce principe lorsque le
-litige porte sur une question d’importance mineure.
-Art. 80
-c) en matière
-constitutionnelle
-et en matière
-administrative
+## Contrôle des finances
 
-20
-
-La juridiction en matière constitutionnelle et en matière administrative
-est exercée par:
-a.
-
-les autorités administratives du canton et des communes;
-
-b.
-
-le tribunal administratif en tant qu’instance suprême;
-
-c.
-
-les autres autorités judiciaires chargées de la juridiction administrative.
-
-131.225
-
-Saint-Gall
-
-Art. 81
-Contrôle concret
-des normes
-
-Les autorités juridictionnelles contrôlent la conformité des dispositions des lois et des ordonnances au droit supérieur à l’occasion de
-leur application dans un cas concret.
-
-VII. Régime des finances
-Art. 82
-Principes de
-gestion financière
-
-1 La loi assure l’équilibre des finances cantonales et communales.
-2 Le canton et les communes utilisent les fonds publics de manière
-
-économique et efficace.
-3 Ils établissent le budget et le compte d’Etat ou les comptes commu-
-
-naux en respectant les principes de transparence et de publicité.
-Art. 83
-Recettes
-a) canton
-
-1 Le canton tire ses ressources financières en particulier:
-
-a.
-
-des impôts et des taxes qu’il prélève;
-
-b.
-
-des rendements de son patrimoine;
-
-c.
-
-des contributions et des indemnités pour prestations versées
-par des tiers.
-
-2 Il peut emprunter des fonds pour financer ses investissements et pour
-
-garantir ses liquidités.
-3 Les impôts sont prélevés selon les principes de l’égalité de traite-
-
-ment, de l’universalité et de la capacité économique.
-Art. 84
-b) communes
-
-1 La loi fixe les impôts communaux.
-2 Chaque commune détermine ses autres sources de revenus dans la
-
-mesure où elles ne sont pas fixées par la loi.
-Art. 85
-Péréquation
-financière
-
-La péréquation financière est régie par la loi. Elle a pour but de mettre
-à la disposition des communes politiques les moyens dont elles ont
-besoin, d’atténuer les différences entre les capacités financières des
-communes et de compenser les charges financières excessives des
-communes.
-
-21
-
-Constitutions cantonales
-
-131.225
-Art. 86
-Compensation
-des avantages
-
-1 La loi peut prévoir le paiement d’une compensation au canton lors-
-
-qu’une commune politique bénéficie d’avantages particuliers du fait
-de l’accomplissement de certaines tâches par le canton.
-2 Elle peut aussi prévoir le paiement d’une compensation à une com-
-
-mune politique lorsque d’autres communes ou le canton bénéficient
-d’avantages particuliers du fait de l’accomplissement de certaines
-tâches par la commune en question.
-3 Un droit de participation est garanti à toutes les personnes intéres-
-
-sées.
-Art. 87
-Contrôle des
-finances
+###### Art. 87
 
 Les finances du canton et des communes sont contrôlées conformément à la loi par des organes spécialisés indépendants.
 
-VIII. Communes
-Art. 88
-Types de
-communes
+# VIII. C Communes
 
-1 Sont considérées comme communes:
+## Types de communes
 
-a.
+###### Art. 88
 
-les communes politiques;
+<sup>1</sup>
 
-b.
+Sont considérées comme communes:
 
-les communes scolaires;
+- a. les communes politiques;
+- b. les communes scolaires;
+- c. les communes municipales.
 
-c.
+<sup>2</sup> Les communes scolaires et les communes municipales sont des formes de communes spéciales.
 
-les communes municipales.
+<sup>3</sup> La loi peut prévoir d’autres types de communes spéciales.
 
-2 Les
+## Autonomie communale
 
-communes scolaires et les communes municipales sont des
-formes de communes spéciales.
+###### Art. 89
 
-3 La loi peut prévoir d’autres types de communes spéciales.
+<sup>1</sup> Les communes sont autonomes dans la mesure où la loi ne restreint pas leur liberté de décision.
 
-Art. 89
-Autonomie
-communale
+<sup>2</sup> Les communes sont autorisées à légiférer dans les domaines que la loi ne régit pas de manière exhaustive ainsi que dans tous ceux où la loi les y autorise expressément.
 
-1 Les communes sont autonomes dans la mesure où la loi ne restreint
+<sup>3</sup> Le canton prend en considération les conséquences que son action peut avoir sur les communes.
 
-pas leur liberté de décision.
-2 Les communes sont autorisées à légiférer dans les domaines que la
+## Tâches
 
-loi ne régit pas de manière exhaustive ainsi que dans tous ceux où la
-loi les y autorise expressément.
-3 Le canton prend en considération les conséquences que son action
+###### Art. 90
 
-peut avoir sur les communes.
-Art. 90
-Tâches
+Les communes remplissent les tâches que le canton leur attribue en vertu de la Constitution et des lois ainsi que les tâches d’intérêt public qu’elles s’imposent elles-mêmes dans les limites de leur autonomie.
 
-22
+## Communes politiques
 
-Les communes remplissent les tâches que le canton leur attribue en
-vertu de la Constitution et des lois ainsi que les tâches d’intérêt public
-qu’elles s’imposent elles-mêmes dans les limites de leur autonomie.
+###### Art. 91
 
-131.225
+<sup>1</sup> Le territoire du canton de Saint-Gall est divisé en communes politiques.
 
-Saint-Gall
+<sup>2</sup> Leur nombre et leur nom sont déterminés par la loi.
 
-Art. 91
-Communes
-politiques
+<sup>3</sup> Les communes politiques remplissent les tâches communales qui ne sont pas assumées par les communes spéciales.
 
-1 Le territoire du canton de Saint-Gall est divisé en communes politi-
+## Communes scolaires
 
-ques.
-2 Leur nombre et leur nom sont déterminés par la loi.
-3 Les communes politiques remplissent les tâches communales qui ne
+###### Art. 92
 
-sont pas assumées par les communes spéciales.
-Art. 92
-Communes
-scolaires
+Les communes scolaires remplissent les tâches que la loi leur confie dans les domaines de l’éducation et de la formation.
 
-Les communes scolaires remplissent les tâches que la loi leur confie
-dans les domaines de l’éducation et de la formation.
-Art. 93
+## Communes municipales
 
-Communes
-municipales
+###### Art. 93
 
-Les communes municipales remplissent, avec les moyens dont elles
-disposent, des tâches d’utilité publique, culturelles ou autres, dans
-l’intérêt de la collectivité. Leurs prestations profitent à l’ensemble de
-la communauté.
+Les communes municipales remplissent, avec les moyens dont elles disposent, des tâches d’utilité publique, culturelles ou autres, dans l’intérêt de la collectivité. Leurs prestations profitent à l’ensemble de la communauté.
 
-Organisation
-a) Fondements
+## Organisation
 
-1 La
+### a. Fondements
 
-Art. 94
-loi règle les droits politiques et trace les grandes lignes de
-l’organisation et du régime financier des communes.
+###### Art. 94
 
-2 Chaque
+<sup>1</sup> La loi règle les droits politiques et trace les grandes lignes de l’organisation et du régime financier des communes.
 
-commune adopte un règlement communal qui porte en
-particulier sur son organisation et sur les compétences de ses autorités.
-Art. 95
+<sup>2</sup> Chaque commune adopte un règlement communal qui porte en particulier sur son organisation et sur les compétences de ses autorités.
 
-b) Organes
-communaux
+### b. Organes communaux
 
-1 Les organes communaux sont les suivants:
+###### Art. 95
 
-a.
+<sup>1</sup>
 
-le corps électoral, qui se prononce lors d’une assemblée communale ou aux urnes;
+Les organes communaux sont les suivants:
 
-b.
+- a. le corps électoral, qui se prononce lors d’une assemblée communale ou aux urnes;
+- b. le conseil communal;
+- b<sup>bis</sup>. [^6] le conseil de naturalisation;
+- c. le parlement communal dans les communes n’ayant pas d’assemblée communale;
+- d. la commission de gestion dans les communes ayant une assemblée communale.
 
-le conseil communal;
+<sup>2</sup> La loi peut instituer d’autres autorités communales.
 
-c.
+## Collaboration
 
-le parlement communal dans les communes n’ayant pas
-d’assemblée communale;
+### a. Principe
 
-d.
+###### Art. 96
 
-la commission de gestion dans les communes ayant une assemblée communale.
+<sup>1</sup>
 
-2 La loi peut instituer d’autres autorités communales.
+Toute commune collabore, par le biais de conventions, avec d’autres communes, en particulier:
 
-Art. 96
-Collaboration
-a) Principe
+- a. en procédant à un transfert de tâches ou en les accomplissant en commun;
+- b.[^7]
+  en créant:
+  - 1. des syndicats de communes en vue de l’accomplissement d’un certain nombre de tâches;
+  - 2. des associations à but déterminé en vue de l’accomplissement d’une tâche ou de plusieurs tâches connexes. Les corporations et établissements qui remplissent des tâches communales peuvent y adhérer lorsque leurs activités présentent un rapport particulier avec le but de ces associations.
 
-1 Toute commune collabore, par le biais de conventions, avec d’autres
+<sup>2</sup> La loi règle la procédure et encourage la collaboration intercommunale.
 
-communes, en particulier:
-a.
+<sup>3</sup> Si une commune refuse une collaboration qui s’impose, la loi peut prévoir de ne pas tenir compte, dans la péréquation financière, des coûts supplémentaires résultant de ce refus ou de réduire certaines contributions.
 
-en procédant à un transfert de tâches ou en les accomplissant
-en commun;
-23
+### b. Syndicat de communes et association à but déterminé
 
-Constitutions cantonales
+###### Art. 97[^8]
 
-131.225
-b.
+<sup>1</sup> La décision d’adhérer à un syndicat de communes ou à une association à but déterminé est du ressort des communes. Une commune peut, conformément à la loi, être contrainte à adhérer à un syndicat si l’utilisation économique des ressources ou l’exécution efficace des tâches l’exige. Les personnes ayant le droit de vote dans les communes membres du syndicat constituent le corps électoral du syndicat.
 
-en créant des syndicats de communes.
+<sup>2</sup> Le corps électoral des communes membres d’une association à but déterminé prend ses décisions conformément à la convention constitutive de l’association et aux réglementations communales.
 
-2 La loi règle la procédure et encourage la collaboration intercommu-
+## Modification de l’effectif des communes
 
-nale.
-3 Si une commune refuse une collaboration qui s’impose, la loi peut
+### a. Procédure
 
-prévoir de ne pas tenir compte, dans la péréquation financière, des
-coûts supplémentaires résultant de ce refus ou de réduire certaines
-contributions.
-Art. 97
-b) Syndicat de
-communes
+###### Art. 98
 
-1 En vue de l’accomplissement de tâches communes, les communes
+<sup>1</sup>
 
-peuvent se regrouper en syndicats. La loi règle la procédure.
-2 La décision d’adhérer à un syndicat ou de s’en retirer est du ressort
+La loi règle:
 
-des communes. Une commune peut, conformément à la loi, être
-contrainte à adhérer à un syndicat si les principes d’une utilisation
-économique des ressources ou d’une exécution efficace des tâches
-l’exigent.
-3 Les personnes ayant le droit de vote dans les communes membres du
+- a. la fusion de communes;
+- b. la scission d’une commune pour en réunir une partie à une autre commune ou pour en former une nouvelle;
+- c. la suppression des communes qui ne remplissent plus de tâches d’intérêt public.
 
-syndicat constituent le corps électoral du syndicat. Ce corps électoral
-est appelé à se prononcer conformément à la convention constitutive
-du syndicat.
-Art. 98
-Modification de
-l’effectif des
-communes
-a) Procédure
+<sup>2</sup> Elle règle le transfert des droits et des obligations.
 
-1 La loi règle:
+### b. Encouragement des fusions
 
-a.
+###### Art. 99
 
-la fusion de communes;
+<sup>1</sup> La loi encourage la fusion de communes dans l’intérêt d’une utilisation économique des ressources et de l’accomplissement efficace des tâches.
 
-b.
+<sup>2</sup>
 
-la scission d’une commune pour en réunir une partie à une autre commune ou pour en former une nouvelle;
+Si une commune refuse une fusion qui s’impose ou si, par son refus, elle entrave considérablement d’autres communes dans l’accomplissement de leurs tâches, la loi peut prévoir:
 
-c.
+- a. de ne pas tenir compte, dans la péréquation financière, des coûts supplémentaires résultant de ce refus ou de réduire certaines contributions;
+- b. une obligation de fusionner.
 
-la suppression des communes qui ne remplissent plus de tâches d’intérêt public.
+## Surveillance
 
-2 Elle règle le transfert des droits et des obligations.
+###### Art. 100
 
-Art. 99
-b) Encouragement des fusions
+<sup>1</sup> Les communes sont placées sous la surveillance du canton.
 
-1 La loi encourage la fusion de communes dans l’intérêt d’une utilisa-
+<sup>2</sup> Dans les domaines relevant de l’autonomie communale, la surveillance se limite au contrôle de la légalité.
 
-tion économique des ressources et de l’accomplissement efficace des
-tâches.
-2 Si une commune refuse une fusion qui s’impose ou si, par son refus,
+<sup>3</sup> Dans les domaines ne relevant pas de l’autonomie communale, elle comprend le contrôle de la légalité et de l’opportunité, à moins que la loi n’en dispose autrement.
 
-elle entrave considérablement d’autres communes dans l’accomplissement de leurs tâches, la loi peut prévoir :
+# IX. A Acquisition du droit de cité
 
-24
+## Principe
 
-a.
-
-de ne pas tenir compte, dans la péréquation financière, des
-coûts supplémentaires résultant de ce refus ou de réduire certaines contributions;
-
-b.
-
-une obligation de fusionner.
-
-131.225
-
-Saint-Gall
-
-Art. 100
-Surveillance
-
-1 Les communes sont placées sous la surveillance du canton.
-2 Dans les domaines relevant de l’autonomie communale, la surveil-
-
-lance se limite au contrôle de la légalité.
-3 Dans les domaines ne relevant pas de l’autonomie communale, elle
-
-comprend le contrôle de la légalité et de l’opportunité, à moins que la
-loi n’en dispose autrement.
-
-IX. Acquisition du droit de cité
-Art. 101
-Principe
+###### Art. 101
 
 Le droit de cité de la commune politique fonde le droit de cité cantonal.
-Art. 102
 
-Octroi du droit
-de cité communal
+## Octroi du droit de cité communal
 
-1 Le droit de cité communal est octroyé de concert par la commune
+###### Art. 102
 
-politique et par la commune municipale. Lorsque la commune politique comprend plusieurs communes municipales, la personne qui
-sollicite l’octroi du droit de cité désigne la commune municipale
-compétente.
-2 S’il n’y a pas de communes municipales, la commune politique est
+<sup>1</sup> Le droit de cité communal est octroyé de concert par la commune politique et par la commune municipale. Lorsque la commune politique comprend plusieurs communes municipales, la personne qui sollicite l’octroi du droit de cité désigne la commune municipale compétente.
 
-seule compétente.
-Art. 103
-Conseil de
-naturalisation
+<sup>2</sup> S’il n’y a pas de communes municipales, la commune politique est seule compétente.
 
-1 Le conseil de naturalisation est composé à nombre égal de membres
+## Conseil de naturalisation
 
-du conseil communal de la commune municipale et de membres du
-conseil communal de la commune politique. La présidente ou le
-président du conseil communal de la commune politique préside le
-conseil de naturalisation et tranche en cas d’égalité des voix.
-2 S’il n’y a pas de communes municipales, le conseil communal de la
+###### Art. 103
 
-commune politique assume les tâches du conseil de naturalisation.
-3 Si la loi ne prévoit pas de réglementation spéciale, les dispositions
+<sup>1</sup> Le conseil de naturalisation est composé à nombre égal de membres du conseil communal de la commune municipale et de membres du conseil communal de la commune politique. La présidente ou le président du conseil communal de la commune politique préside le conseil de naturalisation et tranche en cas d’égalité des voix.
 
-relatives au conseil communal de la commune politique s’appliquent
-par analogie.
-Art. 104
-Acquisition du
-droit de cité en
-général
+<sup>2</sup> S’il n’y a pas de communes municipales, le conseil communal de la commune politique assume les tâches du conseil de naturalisation.
 
-1 A la demande du conseil de naturalisation, le corps électoral de la
+<sup>3</sup> Si la loi ne prévoit pas de réglementation spéciale, les dispositions relatives au conseil communal de la commune politique s’appliquent par analogie.
 
-commune politique décide de l’octroi du droit de cité communal. Dans
-les communes dotées d’un parlement, la décision incombe à ce dernier.
+### a. Procédure
 
-25
+###### Art. 104[^9]
 
-Constitutions cantonales
+<sup>1</sup> Le conseil de naturalisation décide de l’octroi du droit de cité communal. Il publie chaque naturalisation dans l’organe officiel de la commune politique; il motive sa décision en fournissant des informations sur l’aptitude du requérant à être naturalisé.
 
-131.225
+<sup>2</sup> Les membres du corps électoral de la commune politique peuvent former opposition à toute décision de naturalisation devant le conseil de naturalisation conformément à la loi; l’opposition doit être formulée par écrit et dûment motivée. Le conseil de naturalisation donne au requérant l’occasion de s’exprimer.
 
-2 Une fois le droit de cité communal octroyé, le Gouvernement décide
+<sup>3</sup> L’assemblée communale et, dans les communes n’ayant pas d’assemblée communale,[^10] le parlement communal statue sur les oppositions aux décisions de naturalisation valablement formées.
 
-de l’octroi du droit de cité cantonal.
-3 La loi règle la procédure. Elle peut poser des conditions minimales.
+<sup>4</sup> Une fois le droit de cité communal octroyé, le Gouvernement décide de l’octroi du droit de cité cantonal.
 
-Art. 105
-Cas spéciaux
-a) Suissesses et
-Suisses
+### b. Réglementation complémentaire
 
-Les droits de cité communal et cantonal sont octroyés, sur demande,
-aux Suissesses et aux Suisses qui sont domiciliés dans la commune
-politique depuis cinq ans au moins.
+###### Art. 104a[^11]
 
-b) Jeunes
-étrangers et
-apatrides
+<sup>1</sup> La loi peut fixer des conditions minimales à l’octroi du droit de cité communal.
 
-1 Les
+<sup>2</sup>
 
-Art. 106
-droits de cité communal et cantonal sont octroyés de façon
-autonome aux jeunes étrangers et apatrides:
-a.
+Elle règle:
 
-s’ils présentent leur requête avant leur vingtième anniversaire;
+- a. la suite de la procédure;
+- b. les critères déterminant la validité de l’opposition, en particulier les exigences auxquelles doit satisfaire l’exposé des motifs;
+- c. les voies de recours.
 
-b.
+## Cas spéciaux
 
-s’ils sont domiciliés depuis dix ans en Suisse, dont cinq au
-moins dans la commune politique.
+### a. Suissesses et Suisses
 
-2 La loi fixe les autres conditions.
+###### Art. 105
 
-Art. 107
-c) Compétence
+Les droits de cité communal et cantonal sont octroyés, sur demande, aux Suissesses et aux Suisses qui sont domiciliés dans la commune politique depuis cinq ans au moins.
 
-1 Le conseil de naturalisation octroie le droit de cité de la commune
+### b. Jeunes étrangers et apatrides
 
-politique.
-2 Les personnes qui obtiennent le droit de cité de la commune politi-
+###### Art. 106
 
-que acquièrent également la citoyenneté de la commune municipale
-dans laquelle elles vivent.
-3 Une fois le droit de cité communal octroyé, le Gouvernement décide
+<sup>1</sup>
 
-de l’octroi du droit de cité cantonal.
-Art. 108
-d) Procédure
+Les droits de cité communal et cantonal sont octroyés de façon autonome aux jeunes étrangers et apatrides:
+
+- a. s’ils présentent leur requête avant leur vingtième anniversaire;
+- b. s’ils sont domiciliés depuis dix ans en Suisse, dont cinq au moins dans la commune politique.
+
+<sup>2</sup> La loi fixe les autres conditions.
+
+### c. Compétence
+
+###### Art. 107
+
+<sup>1</sup> Le conseil de naturalisation octroie le droit de cité de la commune politique.
+
+<sup>2</sup> Les personnes qui obtiennent le droit de cité de la commune politique acquièrent également la citoyenneté de la commune municipale dans laquelle elles vivent.
+
+<sup>3</sup> Une fois le droit de cité communal octroyé, le Gouvernement décide de l’octroi du droit de cité cantonal.
+
+### d. Procédure
+
+###### Art. 108
 
 La loi règle la procédure et les voies de recours.
 
-X. Communautés religieuses de droit public
-Art. 109
-Liste des
-communautés
-reconnues
+# X. C Communautés religieuses de droit public
 
-26
+## Liste des communautés reconnues
 
-1 Sont reconnues comme collectivités de droit public les communautés
+###### Art. 109
 
-religieuses suivantes:
-a.
+<sup>1</sup>
 
-l’Eglise catholique et ses paroisses;
+Sont reconnues comme collectivités de droit public les communautés religieuses suivantes:
 
-b.
+- a. l’Église catholique et ses paroisses;
+- b. l’Église réformée et ses paroisses;
+- c. la communauté catholique chrétienne;
+- d. la communauté juive.
 
-l’Eglise réformée et ses paroisses;
+<sup>2</sup> L’évêché de Saint-Gall, l’Église réformée, l’Église catholique chrétienne et la communauté juive se constituent eux-mêmes.
 
-c.
+## Autonomie
 
-la communauté catholique chrétienne;
+###### Art. 110
 
-d.
+<sup>1</sup> Les communautés religieuses sont autonomes.
 
-la communauté juive.
+<sup>2</sup> La loi peut leur accorder la souveraineté en matière fiscale et prévoir le prélèvement de l’impôt par l’État.
 
-131.225
+## Organisation
 
-Saint-Gall
+###### Art. 111
 
-2 L’évêché de Saint-Gall, l’Eglise réformée, l’Eglise catholique chré-
+<sup>1</sup> Les communautés religieuses définissent les grandes lignes de leur organisation dans un acte constitutif qu’elles doivent soumettre au vote de leurs membres.
 
-tienne et la communauté juive se constituent eux-mêmes.
-Art. 110
-Autonomie
+<sup>2</sup>
 
-1 Les communautés religieuses sont autonomes.
-2 La loi peut leur accorder la souveraineté en matière fiscale et prévoir
-le prélèvement de l’impôt par l’Etat.
+Le Gouvernement approuve l’acte constitutif:
 
-Art. 111
-Organisation
+- a. si le droit de vote et l’organisation de la communauté religieuse en tant qu’Église reconnue par l’État sont conformes aux principes démocratiques;
+- b. si la gestion financière de la communauté est conforme aux principes de la transparence et de la publicité;
+- c. s’il ne contient pas de disposition contraire au droit fédéral ou cantonal.
 
-1 Les communautés religieuses définissent les grandes lignes de leur
+# XI. R Révision de la Constitution
 
-organisation dans un acte constitutif qu’elles doivent soumettre au
-vote de leurs membres.
-2 Le Gouvernement approuve l’acte constitutif :
+## 1. P Procédure de révision
 
-a.
+### Principe
 
-si le droit de vote et l’organisation de la communauté religieuse en tant qu’Eglise reconnue par l’Etat sont conformes aux
-principes démocratiques;
+###### Art. 112
 
-b.
+<sup>1</sup> La Constitution cantonale est modifiée par voie de révision totale ou partielle.
 
-si la gestion financière de la communauté est conforme aux
-principes de la transparence et de la publicité;
+<sup>2</sup> À moins que la présente Constitution n’en dispose autrement, la révision se déroule selon la procédure applicable aux lois.
 
-c.
+## 2. R Révision totale
 
-s’il ne contient pas de disposition contraire au droit fédéral ou
-cantonal.
+### Ouverture
 
-XI. Révision de la Constitution
-1. Procédure de révision
-Art. 112
-Principe
-
-1 La Constitution cantonale est modifiée par voie de révision totale ou
-
-partielle.
-2 A moins que la présente Constitution n’en dispose autrement, la
-
-révision se déroule selon la procédure applicable aux lois.
-
-2. Révision totale
-Art. 113
-Ouverture
+###### Art. 113
 
 La procédure de révision totale de la Constitution cantonale est ouverte par un arrêté du parlement cantonal ou par une initiative constitutionnelle.
 
-27
+### Votation préliminaire
 
-131.225
+###### Art. 114
 
-Constitutions cantonales
+<sup>1</sup> Le corps électoral se prononce sur le principe d’une révision totale lors d’une votation préliminaire.
 
-Votation
-préliminaire
+<sup>2</sup> Il est appelé à dire, lors de la même votation, s’il veut que la révision totale soit faite par le Parlement cantonal ou par une Assemblée constituante.
 
-1 Le corps électoral se prononce sur le principe d’une révision totale
+### Assemblée constituante
 
-Art. 114
-lors d’une votation préliminaire.
-2 Il est appelé à dire, lors de la même votation, s’il veut que la révision
+###### Art. 115
 
-totale soit faite par le Parlement cantonal ou par une Assemblée constituante.
-Art. 115
-Assemblée
-constituante
+<sup>1</sup> S’il décide de confier la révision à une Assemblée constituante, le corps électoral en élit les membres en appliquant par analogie les dispositions relatives à l’élection du Parlement cantonal.
 
-1 S’il décide de confier la révision à une Assemblée constituante, le
+<sup>2</sup> L’Assemblée constituante se compose de 180 membres.
 
-corps électoral en élit les membres en appliquant par analogie les
-dispositions relatives à l’élection du Parlement cantonal.
-2 L’Assemblée constituante se compose de 180 membres.
-3 Les dispositions de la présente Constitution sur la séparation des
+<sup>3</sup> Les dispositions de la présente Constitution sur la séparation des pouvoirs en relation avec le Parlement cantonal et sur la durée de fonction ne sont pas applicables.
 
-pouvoirs en relation avec le Parlement cantonal et sur la durée de
-fonction ne sont pas applicables.
-Art. 116
-Votation
+### Votation
 
-1 Le projet de nouvelle Constitution adopté par l’Assemblée consti-
+###### Art. 116
 
-tuante ou le Parlement cantonal est soumis intégralement ou par
-parties au corps électoral.
-2 Les parties peuvent être soumises au corps électoral simultanément
+<sup>1</sup> Le projet de nouvelle Constitution adopté par l’Assemblée constituante ou le Parlement cantonal est soumis intégralement ou par parties au corps électoral.
 
-ou par étapes. Elles entrent en vigueur à la même date.
-3 Si une partie de la nouvelle Constitution est rejetée, le corps électoral
+<sup>2</sup> Les parties peuvent être soumises au corps électoral simultanément ou par étapes. Elles entrent en vigueur à la même date.
 
-doit se prononcer soit sur une version corrigée de la partie rejetée, soit
-sur l’ensemble du projet de nouvelle Constitution. Si l’objet est une
-nouvelle fois rejeté, la révision totale est considérée comme ayant
-échoué.
+<sup>3</sup> Si une partie de la nouvelle Constitution est rejetée, le corps électoral doit se prononcer soit sur une version corrigée de la partie rejetée, soit sur l’ensemble du projet de nouvelle Constitution. Si l’objet est une nouvelle fois rejeté, la révision totale est considérée comme ayant échoué.
 
-3. Révision partielle
-Art. 117
-Ouverture
+## 3. R Révision partielle
 
-28
+### Ouverture
 
-La procédure de révision partielle de la Constitution cantonale est
-ouverte par:
-a.
+###### Art. 117
 
-un arrêté du Parlement cantonal adopté spontanément ou à la
-suite d’une initiative de type unique;
+La procédure de révision partielle de la Constitution cantonale est ouverte par:
 
-b.
+- a. un arrêté du Parlement cantonal adopté spontanément ou à la suite d’une initiative de type unique;
+- b. une initiative constitutionnelle.
 
-une initiative constitutionnelle.
+# XII. D Dispositions finales
 
-131.225
+## Abrogation
 
-Saint-Gall
-
-XII. Dispositions finales
-Art. 118
-Abrogation
+###### Art. 118
 
 Sont abrogés:
-a.
 
-la Constitution du canton de Saint-Gall du 16 novembre
-18903;
+- a. la Constitution du canton de Saint-Gall du 16 novembre 1890[^12];
+- b. l’arrêté du Grand Conseil concernant la modification partielle de la Constitution cantonale du 4 février 1912[^13];
+- c. l’arrêté du Grand Conseil concernant la modification partielle de la Constitution cantonale en vue de l’introduction du référendum financier du 20 janvier 1924[^14].
 
-b.
+## Adaptation des lois en vigueur
 
-l’arrêté du Grand Conseil concernant la modification partielle
-de la Constitution cantonale du 4 février 19124;
+###### Art. 119
 
-c.
+<sup>1</sup> Le Parlement cantonal adapte les lois qui ne sont pas conformes à la présente Constitution dans les trois ans qui suivent l’entrée en vigueur de cette dernière.
 
-l’arrêté du Grand Conseil concernant la modification partielle
-de la Constitution cantonale en vue de l’introduction du référendum financier du 20 janvier 19245.
+<sup>2</sup> Il peut exceptionnellement prolonger ce délai s’il n’a pas, pour des raisons pertinentes, la possibilité de procéder aux adaptations nécessaires dans le délai imparti.
 
-Art. 119
-Adaptation des
-lois en vigueur
+## Dispositions transitoires
 
-1 Le Parlement cantonal adapte les lois qui ne sont pas conformes à la
+### a. Durée de fonction
 
-présente Constitution dans les trois ans qui suivent l’entrée en vigueur
-de cette dernière.
-2 Il peut exceptionnellement prolonger ce délai s’il n’a pas, pour des
+###### Art. 120
 
-raisons pertinentes, la possibilité de procéder aux adaptations nécessaires dans le délai imparti.
-Art. 120
-Dispositions
-transitoires
-a) Durée de
-fonction
+Les membres des organes et des autorités du canton et des communes restent en place jusqu’au terme de leur durée de fonction. Les élections de remplacement sont régies par l’ancien droit.
 
-Les membres des organes et des autorités du canton et des communes
-restent en place jusqu’au terme de leur durée de fonction. Les élections de remplacement sont régies par l’ancien droit.
-Art. 121
+### b. Élection du Parlement cantonal
 
-b) Election du
-Parlement
-cantonal
+###### Art. 121
 
-3
+Jusqu’à l’entrée en vigueur de dispositions légales concrétisant l’art. 37, al. 2, de la présente Constitution, les circonscriptions électorales du canton sont les suivantes:
 
-4
-5
+- a. circonscription électorale de Saint-Gall, comprenant les communes politiques de Saint-Gall, Eggersriet, Wittenbach, Häggenschwil, Muolen, Waldkirch, Andwil, Gossau et Gaiserwald;
+- b. circonscription électorale de Rorschach, comprenant les communes politiques de Mörschwil, Goldach, Steinach, Berg, Tübach, Untereggen, Rorschacherberg, Rorschach et Thal;
+- c. circonscription électorale du Rheintal, comprenant les communes politiques de Rheineck, St. Margrethen, Au, Berneck, Balgach, Diepoldsau, Widnau, Rebstein, Marbach, Altstätten, Eichberg, Oberriet et Rüthi;
+- d. circonscription électorale de Werdenberg, comprenant les communes politiques de Sennwald, Gams, Grabs, Buchs, Sevelen et Wartau;
+- e. circonscription électorale du Sarganserland, comprenant les communes politiques de Sargans, Vilters-Wangs, Bad Ragaz, Pfäfers, Mels, Flums, Walenstadt et Quarten;
+- f. circonscription électorale de See-Gaster, comprenant les communes politiques d’Amden, Weesen, Schänis, Benken, Kaltbrunn, Rieden, Gommiswald, Ernetschwil, Uznach, Schmerikon, Rapperswil, Jona, Eschenbach, Goldingen et St. Gallenkappel;
+- g. circonscription électorale du Toggenburg, comprenant les communes politiques de Wildhaus, Alt St. Johann, Stein, Nesslau, Krummenau, Ebnat-Kappel, Wattwil, Lichtensteig, Oberhelfenschwil, Brunnadern, Hemberg, St. Peterzell, Krinau, Bütschwil, Lütisburg, Mosnang, Kirchberg, Mogelsberg et Ganterschwil;
+- h. circonscription électorale de Wil, comprenant les communes politiques de Jonschwil, Oberuzwil, Uzwil, Flawil, Degers-heim, Wil, Bronschhofen, Zuzwil, Oberbüren, Niederbüren et Niederhelfenschwil.
 
-Jusqu’à l’entrée en vigueur de dispositions légales concrétisant l’art.
-37, al. 2, de la présente Constitution, les circonscriptions électorales
-du canton sont les suivantes:
-a.
+### c. Initiative et référendum
 
-circonscription électorale de Saint-Gall, comprenant les
-communes politiques de Saint-Gall, Eggersriet, Wittenbach,
-Häggenschwil, Muolen, Waldkirch, Andwil, Gossau et
-Gaiserwald;
+###### Art. 122
 
-b.
+<sup>1</sup> Les demandes d’initiatives qui ont été présentées et déclarées valables avant l’entrée en vigueur de la présente Constitution sont régies par l’ancien droit pour ce qui est du nombre de signatures requis et du délai de récolte des signatures.
 
-circonscription électorale de Rorschach, comprenant les
-communes politiques de Mörschwil, Goldach, Steinach, Berg,
-Tübach, Untereggen, Rorschacherberg, Rorschach et Thal;
+<sup>2</sup> Les initiatives de type unique sont traitées conformément aux dispositions de la loi du 27 novembre 1967 sur le référendum et l’initiative relatives à l’initiative législative, qui s’appliquent par analogie.
 
-[FF 1890 V 247, 1911 I 769, 1926 II 839, 1949 II 1422, 1953 I 729, 1960 I 188,
-1961 I 1582, 1965 II 801, 1967 I 1065 II 181, 1970 II 1369, 1972 I 1257, 1993 II 181 IV
-473, 1995 I 957, 1997 III 1033]
-[FF 1912 I 570]
-[FF 1924 I 534]
+<sup>3</sup> Les lois et arrêtés concernant des conventions interétatiques ou de nouvelles dépenses, qui sont sujets au référendum facultatif, sont soumis à l’application de l’ancien droit pour ce qui est du délai de récolte des signatures si le vote final au Grand Conseil a eu lieu avant l’entrée en vigueur de la présente Constitution.
 
-29
+### d. Communes municipales
 
-Constitutions cantonales
+###### Art. 123
 
-131.225
-c.
+<sup>1</sup> Les communes municipales qui existent au moment de l’entrée en vigueur de la présente Constitution sont reconnues comme communes spéciales si elles remplissent des tâches d’utilité publique, culturelles ou autres, dans l’intérêt de la collectivité et si elles disposent d’un patrimoine.
 
-circonscription électorale du Rheintal, comprenant les
-communes politiques de Rheineck, St.Margrethen, Au,
-Berneck, Balgach, Diepoldsau, Widnau, Rebstein, Marbach,
-Altstätten, Eichberg, Oberriet et Rüthi;
+<sup>2</sup> Le Gouvernement constate la suppression des communes municipales qui ne remplissent pas les conditions posées à l’al. 1 du présent article. Leurs droits et leurs obligations sont transférés à la commune politique.
 
-d.
+### e. Droit de cité
 
-circonscription électorale de Werdenberg, comprenant les
-communes politiques de Sennwald, Gams, Grabs, Buchs,
-Sevelen et Wartau;
+###### Art. 124
 
-e.
+À partir de l’entrée en vigueur de la présente Constitution, les citoyennes et citoyens des communes municipales obtiennent automatiquement le droit de cité communal selon le nouveau droit.
 
-circonscription électorale du Sarganserland, comprenant les
-communes politiques de Sargans, Vilters-Wangs, Bad Ragaz,
-Pfäfers, Mels, Flums, Walenstadt et Quarten;
+### f. Acquisition du droit de cité
 
-f.
+###### Art. 125
 
-circonscription électorale de See-Gaster, comprenant les
-communes politiques d’Amden, Weesen, Schänis, Benken,
-Kaltbrunn, Rieden, Gommiswald, Ernetschwil, Uznach,
-Schmerikon, Rapperswil, Jona, Eschenbach, Goldingen et
-St.Gallenkappel;
+À partir de l’entrée en vigueur de la présente Constitution, la compétence pour octroyer le droit de cité se détermine conformément à ses dispositions.
 
-g.
+## Entrée en vigueur
 
-circonscription électorale du Toggenburg, comprenant les
-communes politiques de Wildhaus, Alt St.Johann, Stein,
-Nesslau, Krummenau, Ebnat-Kappel, Wattwil, Lichtensteig,
-Oberhelfenschwil, Brunnadern, Hemberg, St.Peterzell, Krinau,
-Bütschwil, Lütisburg, Mosnang, Kirchberg, Mogelsberg et
-Ganterschwil;
+###### Art. 126
 
-h.
+La présente Constitution entre en vigueur le 1<sup>er</sup> janvier 2003.
 
-circonscription électorale de Wil, comprenant les communes
-politiques de Jonschwil, Oberuzwil, Uzwil, Flawil, Degersheim, Wil, Bronschhofen, Zuzwil, Oberbüren, Niederbüren et
-Niederhelfenschwil.
+# Index des matières
 
-Art. 122
-c) Initiative et
-référendum
+Les chiffres renvoient aux articles et divisions d’articles de la constitution
 
-1 Les demandes d’initiatives qui ont été présentées et déclarées vala-
+**Administration**
 
-bles avant l’entrée en vigueur de la présente Constitution sont régies
-par l’ancien droit pour ce qui est du nombre de signatures requis et du
-délai de récolte des signatures.
-2 Les initiatives de type unique sont traitées conformément aux dispo-
+- – incompatibilités 34
+- – organisation 71
+- – surveillance 65
+- – tribunal administratif 80
 
-sitions de la loi du 27 novembre 1967 sur le référendum et l’initiative
-relatives à l’initiative législative, qui s’appliquent par analogie.
-3 Les lois et arrêtés concernant des conventions interétatiques ou de
+Age
 
-nouvelles dépenses, qui sont sujets au référendum facultatif, sont
-soumis à l’application de l’ancien droit pour ce qui est du délai de
-récolte des signatures si le vote final au Grand Conseil a eu lieu avant
-l’entrée en vigueur de la présente Constitution.
-
-30
-
-131.225
-
-Saint-Gall
-
-Art. 123
-d) Communes
-municipales
-
-1 Les communes municipales qui existent au moment de l’entrée en
-
-vigueur de la présente Constitution sont reconnues comme communes
-spéciales si elles remplissent des tâches d’utilité publique, culturelles
-ou autres, dans l’intérêt de la collectivité et si elles disposent d’un
-patrimoine.
-2 Le Gouvernement constate la suppression des communes municipa-
+- – cas spéciaux du droit de cité 106
+- – comme condition du droit de vote 31
 
-les qui ne remplissent pas les conditions posées au 1er alinéa du présent article. Leurs droits et leurs obligations sont transférés à la commune politique.
-Art. 124
-e) Droit de cité
-
-A partir de l’entrée en vigueur de la présente Constitution, les citoyennes et citoyens des communes municipales obtiennent automatiquement le droit de cité communal selon le nouveau droit.
-Art. 125
-
-f) Acquisition du
-droit de cité
-
-A partir de l’entrée en vigueur de la présente Constitution, la compétence pour octroyer le droit de cité se détermine conformément à ses
-dispositions.
-Art. 126
-
-Entrée en
-vigueur
-
-La présente Constitution entre en vigueur le 1er janvier 2003.
-
-31
-
-131.225
-
-Constitutions cantonales
-
-Table des matières
-I. Dispositions générales
-Canton de Saint-Gall
-
-Art. 1
-
-II. Droits fondamentaux, devoirs fondamentaux et
-principes de l’activité de l’Etat régi par le droit
-1. Droits fondamentaux
-Droits fondamentaux
-a) garantis par la Constitution fédérale
-b) garantis par la Constitution cantonale
-c) dans le cadre d’une procédure
-d) Restrictions
-
-Art. 2
-Art. 3
-Art. 4
-Art. 5
-
-2. Devoirs fondamentaux
-Principe
-Prestations personnelles
-
-Art. 6
-Art. 7
-
-3. Principes de l’activité de l’Etat régi par le droit
-Légitimité
-
-Art. 8
-
-III. Buts de l’Etat
-Principe
-Formation
-Culture
-Sécurité sociale
-Protection de la famille
-Intégration sociale
-Santé
-Protection de l’environnement
-Aménagement du territoire
-Transports
-Economie et travail
-Agriculture et économie forestière
-Approvisionnement et élimination des déchets
-32
-
-Art. 9
-Art. 10
-Art. 11
-Art. 12
-Art. 13
-Art. 14
-Art. 15
-Art. 16
-Art. 17
-Art. 18
-Art. 19
-Art. 20
-Art. 21
-
-Saint-Gall
-
-Sécurité et ordre publics
-Relations extérieures
-
-131.225
-
-Art. 22
-Art. 23
-
-IV. Tâches de l’Etat
-Principe
-Accomplissement
-Répartition entre le canton et les communes
-Accomplissement décentralisé
-Monopoles et régales
-Souveraineté sur les eaux
-Examen
-
-Art. 24
-Art. 25
-Art. 26
-Art. 27
-Art. 28
-Art. 29
-Art. 30
-
-V. Droits politiques
-1. Droit de vote
-Personnes ayant le droit de vote
-Exercice du droit de vote
-Eligibilité
-a) Principe
-b) Incompatibilités
-Exercice d’une fonction
-
-Art. 31
-Art. 32
-Art. 33
-Art. 34
-Art. 35
-
-2. Elections
-Etendue
-Parlement cantonal
-Gouvernement et Conseil des Etats
-Tribunaux civils et pénaux de première instance
-Autorités communales
-
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-
-3. Initiative
-Initiative constitutionnelle
-Initiative législative
-Initiative de type unique
-Recevabilité
-Délai
-Contre-projet
-
-Art. 41
-Art. 42
-Art. 43
-Art. 44
-Art. 45
-Art. 46
-33
-
-131.225
-
-Initiative au niveau communal
-
-Constitutions cantonales
-
-Art. 47
-
-4. Votations
-Votation obligatoire
-Référendum facultatif
-a) Objets
-b) Délai et procédure
-Majorité
-Votations au niveau communal
-
-Art. 48
-Art. 49
-Art. 50
-Art. 51
-Art. 52
-
-5. Participation au processus de formation de
-l’opinion
-Consultation
-Partis politiques
-
-Art. 53
-Art. 54
-
-VI. Autorités
-1. Principes
-Séparation des pouvoirs
-a) Principe
-b) Parlement cantonal
-c) Autorités judiciaires
-d) Parlements communaux
-Durée de fonction
-Information
-Immunité
-Responsabilité
-
-Art. 55
-Art. 56
-Art. 57
-Art. 58
-Art. 59
-Art. 60
-Art. 61
-Art. 62
-
-2. Parlement cantonal
+Agriculture 20
+
+**Aménagement du territoire** 17
+
+**Approvisionnement** 21
+
+**Arrêtés** v. Lois
+
+Autorités
+
+- – autorités communales 40, 94, 95
+- – autorités fédérales 73
+- – autorités judiciaires 57, 77
+- – bonne foi 8
+- – buts 9
+- – durée de fonction 59, 120
+- – éligibilité 33
+- – élection 36, 64
+- – incompatibilités 34, 55
+- – information 60
+- – juridiction 78–80
+- – principes 55–62
+- – responsabilité 62
+
+**Budget, compte d’État**
+
+- – décision 65
+- – préparation et présentation 73
+- – principes de gestion financière 82
+- – recettes 83
+
+Canton
+
+- – circonscription électorale 38
+- – citoyen v. Citoyen
+- – Constitution cantonale v. Constitution
+- – division en communes politiques 91
+- – droit de cité v. Droit de cité
+- – durée de fonction 59
+- – finances 82, 83, 86
+- – indépendance 23
+- – tâches de l’État 26, 27
+- – Tribunal cantonal v. Tribunaux
+
+**Chef-lieu** du canton 1
+
+Citoyen/nes
+
+- – corps électoral 95
+- – droit de cité cantonal v. Droit de cité
+- – exclusion du droit de vote 31
+- – liberté d’établissement 2
+- – prestations personnelles 7
+- – Suissesses et les Suisses 31
+
+**Citoyenneté de la commune municipale** v. Droit de cité
+
+Communes
+
+- – autonomie 89
+- – autorités communales 40, 94, 95
+- – collaboration intercommunale 96, 97
+- – communes municipales 93
+  - – dispositions transitoires 123
+- – communes politiques
+  - – finances 85, 86
+  - – scrutins communaux 32
+  - – tâches 91
+- – communes scolaires
+  - – tâches 92
+- – conseil communal 95, 103
+- – droit de cité de la commune politique v. Droit de cité
+- – durée de fonction 59
+- – élection 40
+- – finances 82, 84–87
+- – impôts communaux 84
+- – initiative 47
+- – organisation 94, 95
+- – parlement communal 58, 95, 104
+- – règlements communaux 40, 47, 52, 58, 94
+- – responsabilité 62
+- – surveillance 65, 100
+- – syndicats de communes 96, 97
+- – tâches 90
+- – types de communes 88
+- – votations 52
+
 Composition
-Compétence
-a) Elections
-b) Affaires traitées
-Vote
-Législation
-Urgence
 
-34
+- – des communes 98, 99
+- – des communautés religieuses 109
+- – du Parlement cantonal 63
 
-Art. 63
-Art. 64
-Art. 65
-Art. 66
-Art. 67
-Art. 68
+Confédération
 
-Saint-Gall
+- – collaboration 1, 74
+- – droit supérieur 81
+- – élection des représentants au Conseil des États et au Conseil national 36
+- – initiative cantonale 65, 74
+- – relations extérieures 23, 74
 
-131.225
+**Conseil de naturalisation**55, 95, 103, 104, 107
 
-3. Gouvernement
-Collège gouvernemental
-Présidence
-Compétence
-a) Tâches gouvernementales
-b) Elections
-c) Tâches
-d) Relations extérieures
-e) Urgence
-f) Délégation
+Conseil des États 36, 38
 
-Art. 69
-Art. 70
-Art. 71
-Art. 72
-Art. 73
-Art. 74
-Art. 75
-Art. 76
+Constitution
 
-4. Justice
-Principes
-Procédure
-a) en matière civile
-b) en matière pénale
-c) en matière constitutionnelle et en matière
-administrative
-Contrôle concret des normes
+- – Assemblée constituante 115
+- – canton 3, 41, 43, 112-117
+- – communes 90
+- – dispositions finales et transitoires 119–125
+- – droits fondamentaux 2–5
+- – Gouvernement 73, 74
+- – initiative v. Initiative
+- – Parlement cantonal 65, 119
+- – révision de la Constitution
+  - – révision totale 113
+  - – révision partielle 117, 125-130
 
-Art. 77
-Art. 78
-Art. 79
-Art. 80
-Art. 81
+Consultation 53
 
-VII. Régime des finances
-Principes de gestion financière
-Recettes
-a) canton
-b) communes
-Péréquation financière
-Compensation des avantages
-Contrôle des finances
+Déchets 21
 
-Art. 82
-Art. 83
-Art. 84
-Art. 85
-Art. 86
-Art. 87
+Devoirs fondamentaux 6, 7
 
-VIII. Communes
-Types de communes
-Autonomie communale
-Tâches
-Communes politiques
-Communes scolaires
+Droit de cité
 
-Art. 88
-Art. 89
-Art. 90
-Art. 91
-Art. 92
+- – citoyenneté de la commune municipale 55, 104, 107
+- – droit de cité cantonal 101, 104–107
+- – droit de cité de la commune politique 55, 101, 102, 104–107, 124
+- – organe compétent 55, 95, 104, 104*a*
 
-35
+Droit de vote
 
-131.225
+- – capacité vocale 31
+- – contre-projet 46
+- – droit de vote 32–34
+- – élections 36
+- – initiative 41–43
+- – principes 31–35
 
-Communes municipales
-Organisation
-a) Fondements
-b) Organes communaux
-Collaboration
-a) Principe
-b) Syndicat de communes
-Modification de l’effectif des communes
-a) Procédure
-b) Encouragement des fusions
-Surveillance
+Droits fondamentaux v. Droits
 
-Constitutions cantonales
+**Droits politiques** v. Droits, Droit de vote
 
-Art. 93
-Art. 94
-Art. 95
-Art. 96
-Art. 97
-Art. 98
-Art. 99
-Art. 100
+Droit(s)
 
-IX. Acquisition du droit de cité
-Principe
-Octroi du droit de cité communal
-Conseil de naturalisation
-Acquisition du droit de cité en général
-Cas spéciaux
-a) Suissesses et Suisses
-b) Jeunes étrangers et apatrides
-c) Compétence
-d) Procédure
+- – droits fondamentaux
+  - – après la Constitution fédérale
+    - – assistance judiciaire gratuite 4
+    - – droit au mariage et à la famille 2
+    - – droit à un enseignement de base suffisant et gratuit 2
+    - – droit de pétition 2
+    - – droit d’être entendue 4
+    - – garantie de la propriété 2
+    - – liberté d’association 2
+    - – liberté de la recherche scientifiques 2
+    - – liberté de l’art 2
+    - – liberté de l’enseignement 2
+    - – liberté d’établissement 2
+    - – liberté de conscience et de croyance 2
+    - – liberté de la langue 2
+    - – liberté de réunion 2
+    - – liberté des médias 2
+    - – liberté d’opinion et la liberté d’information, libre formation de l’opinion 2
+    - – liberté économique 2
+    - – liberté personnelle 2
+    - – liberté syndicale 2
+    - – tribunal indépendant 4, 77
+  - – après la Constitution cantonale
+    - – droit d’obtenir une réponse à une pétition 3
+    - – formation, enseignement 3
+  - – dans le cadre d’une procédure 4
+- – droits politiques
+  - – droit de vote 31–35
+  - – droit de cité v. Droit de cité
+  - – éligibilité 33
+  - – initiative v. Initiative
+  - – libre formation de l’opinion des citoyennes et des citoyens ainsi que l’expression fidèle et sûre de leur volonté 2<sup>x</sup>
+  - – organisation 94
+  - – votations 36, 40
 
-Art. 101
-Art. 102
-Art. 103
-Art. 104
-Art. 105
-Art. 106
-Art. 107
-Art. 108
+Eaux
 
-X. Communautés religieuses de droit public
-Liste des communautés reconnues
-Autonomie
-Organisation
+- – approvisionnement en eau 21
+- – souveraineté sur les eaux 29
 
-Art. 109
-Art. 110
-Art. 111
+École v. Formation
 
-XI. Révision de la Constitution
-1. Procédure de révision
-Principe
+Économie
 
-Art. 112
+- – agriculture et économie forestière 20
+- – et travail 19
 
-2. Révision totale
-Ouverture
-Votation préliminaire
-Assemblée constituante
-36
+Égalité
 
-Art. 113
-Art. 114
-Art. 115
+- – des chances v. Formation
+- – devant la loi 2
 
-Saint-Gall
+Églises
 
-Votation
+- – communauté juive 109
+- – communautés religieuses de droit public 109
+- – communautés religieuses reconnues 109–111
+- – liberté de conscience et de croyance 2
 
-131.225
+Élections
 
-Art. 116
+- – Assemblée constituante 115
+- – élections de remplacement 120
+- – Parlement cantonal 64
+- – principes 36–64
+- – Gouvernement 72
 
-3. Révision partielle
-Ouverture
+Éligibilité
 
-Art. 117
+- – incompatibilités 34
+- – principe 33
 
-XII. Dispositions finales
-Abrogation
-Adaptation des lois en vigueur
-Dispositions transitoires
-a) Durée de fonction
-b) Election du Parlement cantonal
-c) Initiative et référendum
-d) Communes municipales
-e) Droit de cité
-f) Acquisition du droit de cité
-Entrée en vigueur
+Énergie 21
 
-Art. 118
-Art. 119
-Art. 120
-Art. 121
-Art. 122
-Art. 123
-Art. 124
-Art. 125
-Art. 126
+Enseignement v. Formation
 
-37
+Établissement
 
-131.225
+- – liberté d’établissement 2
+- – comme condition du droit de vote 32
 
-38
+État
 
-Constitutions cantonales
+- – buts 9–23
+- – restrictions apportées aux droits fondamentaux 5
+- – tâches 24–30, 71, 74
+- – tâches de l’État 26, 27, 30
+
+Exécution 73<sup>b</sup>, 76
+
+Famille 2<sup>h</sup>, 12–14
+
+**Finances**, régime des finances 82–87
+
+Fonction
+
+- – durée de fonction 59
+  - – Assemblée constituante 115
+  - – disposition transitoire 120
+- – éligibilité 33
+- – incompatibilités 34
+
+Formation
+
+- – aide variable selon les capacités financières 3
+- – but de l’État 10
+- – communes scolaires 88, 92
+- – droit fondamental 2
+- – école privée 3
+- – égalité des chances 10
+- – enseignement de base 2, 3, 49
+
+Gouvernement
+
+- – durée de fonction 59
+- – élection 36, 64, 72
+- – immunité 61
+- – présidence 36, 70
+- – principes 69–76
+- – responsabilité 62
+
+Grâce compétence du Gouvernement 73
+
+**Immunité** des membres du Parlement cantonal et du Gouvernement 61
+
+**Impôts** 83, 84, 110
+
+**Incompatibilités**
+
+- – Gouvernement et Parlement cantonal 55–57
+
+Initiative
+
+- – du Gouvernement 74
+- – du Parlement cantonal
+  - – contre-projet 46, 48
+  - – initiative cantonale 65, 74
+  - – initiative législative 42, 65
+- – initiative constitutionnelle 41
+- – initiative de type unique 43
+- – initiative législative 42
+- – initiatives au niveau communal 47
+- – recevabilité et délai 44, 45
+- – signer des initiatives 32
+- – votation 48
+
+Intégration 14
+
+Juges
+
+- – incompatibilités 56, 57
+- – juges spéciaux 36
+- – principes v. Tribunaux
+
+Juridiction
+
+- – assistance judiciaire gratuite 4
+- – en matière administrative et constitutionnelle 80
+- – en matière civile 20, 79
+- – en matière pénale 77, 79
+- – principes 77–81
+- – séparation des pouvoirs 55
+
+**Lois** (actes, arrêtés)
+
+- – exécution 73<sup>b</sup>
+- – initiative législative 42, 43, 122
+- – législation 67
+- – référendum facultatif 49
+
+Liberté de conscience et de croyance 2
+
+**Liberté de presse** v. Liberté d’opinion et d’information, Liberté des médias
+
+**Liberté****de réunion et d’association** 2
+
+**Liberté d’opinion et la liberté d’information** 2
+
+**Liberté personnelle**2
+
+**Libertés** 2, v. aussi Droits, Protection
+
+Majoritaire, représentation
+
+- – autres autorités communales 40
+- – Gouvernement et les députés au Conseil des États 38
+- – présidente ou président ainsi que les membres des conseils communaux 40
+- – présidentes et présidents ainsi que les autres membres des tribunaux civils et pénaux 39
+
+**Monopoles et régales**28
+
+**Naturalisation** 101-108
+
+**Parenté** entre membres d’une même autorité 34
+
+Parlement cantonal
+
+- – adaptation des lois en vigueur 119
+- – contre-projet 46
+- – durée de fonction 59
+- – élection 36, 37, 121
+- – élection des membres du Tribunal cantonal et du Tribunal administratif 64
+- – immunité 61
+- – incompatibilités 34, 56
+- – initiative, référendum 43, 46, 48, 49
+- – législation 67
+- – principes 63–68
+- – révision partielle de la Constitution 117
+- – révision totale de la Constitution 113–116
+- – surveillance par 65
+
+Participation
+
+- – consultation 53
+- – partis politiques 54
+- – v. aussi Naturalisation, Droit de pétition, Initiative, Référendum
+
+Partis politiques 54
+
+**Péréquation financière** 85
+
+Proportionnelle, représentation
+
+- – membres des assemblées législatives communales 40
+- – Parlement cantonal 37
+
+**Proposition** conçue en termes généraux
+
+- – initiative de type unique 43
+- – initiative constitutionnelle 41
+
+**Projet** rédigé
+
+- – initiative constitutionnelle 41
+- – initiative législative 42
+- – votation 116
+
+Propriété
+
+- – garantie 2
+
+Protection
+
+- – aide dans des situations de détresse 2
+- – contre la discrimination 2
+- – contre l’arbitraire 2
+- – contre l’expulsion, l’extradition et le refoulement 2
+- – de la bonne foi 2
+- – de la dignité humaine 2
+- – de la sphère privée 2
+- – de l’environnement 16
+- – des enfants et des jeunes 2
+- – en cas de privation de liberté 4
+
+**Public**
+
+- – intérêt public 5, 8, 24, 25, 28, 60, 90, 93, 98, 123
+- – ordre publics et sécurité 22
+
+Rapport
+
+- – du Gouvernement 73
+- – du Parlement cantonal 65
+
+Référendum
+
+- – délai et procédure 50
+- – dispositions transitoires 122
+- – initiative cantonale 74
+- – majorité 51
+- – référendum facultatif 49
+- – signer des demandes de référendum 32
+- – urgence 68
+- – votations au niveau communal 52
+
+**Religion** v. Églises
+
+**Relations extérieures** 23
+
+Responsabilité des autorités et employés et leurs délégués 62
+
+**Révision** de la Constitution
+
+- – initiative constitutionnelle 41
+- – révision totale 48, 113
+- – révision partielle 48, 117
+- – révision de la Constitution 48, 112–117
+
+**Santé** 15
+
+Sécurité et ordre publics 22
+
+Sécurité sociale 12
+
+**Séparation des pouvoirs** 55, 65, 73, 115
+
+**Sport** 15
+
+**Tâches de l’État** v. État
+
+**Traités interétatiques**48, 49, 65, 73, 74, 122
+
+**Transports** 18
+
+**Travail** 18
+
+Tribunaux
+
+- – contrôle concret des normes 81
+- – droit constitutionnel 4, 77
+- – durée de fonction 59
+- – élection 36, 39
+- – éligibilité 33
+- – incompatibilités 34
+- – indépendance 55
+- – juridiction 78–80
+- – organisation 77
+- – surveillance du 65
+- – tribunal administratif 64, 80
+- – Tribunal cantonal 64, 78, 79
+- – tribunaux pénaux de première instance 79
+
+Urgence 68, 75
+
+**Votations** 32, 46, 48–52, 66, 111, 114, 116
+
+Vote populaire
+
+- – contre-projet 46
+- – procédure 50
+- – révision totale ou partielle de la Constitution 48
+- – sur des lois 49
+- – sur des initiatives v. Initiative
+
+[^1]: Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
+[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
+[^3]: Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 4 1955).
+[^4]: Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 4 1955).
+[^5]: Accepté en votation populaire du 11 mars 2007, en vigueur depuis le 12 mars 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1, ch. 7, 2007 7197).
+[^6]: Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 4 1955).
+[^7]: Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 4 1955).
+[^8]: Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 4 1955).
+[^9]: Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 4 1955).
+[^10]: La traduction publiée dans la FF 2010 1955 a été rectifiée.
+[^11]: Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 4 1955).
+[^12]: [FF 1890 V 247, 1911 I 769, 1926 II 839, 1949 II 1422, 1953 I 729, 1960 I 188, 1961 I 1582, 1965 II 801, 1967 I 1065 II 181, 1970 II 1369, 1972 I 1257, 1993 IIV473,1995I957,1997III1033]
+[^13]: [FF 1912 I 570]
+[^14]: [FF 1924 I 534]
