@@ -4,8 +4,8 @@ sr: "131.217"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga"
 title: "Verfassung des Kantons Glarus, vom 1. Mai 1988"
 lang: "de"
-version: "2009-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga/20090528/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_730_706_654_fga-20090528-de-pdf-a.pdf"
+version: "2010-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga/20100608/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_730_706_654_fga-20100608-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Glarus
 
 131.217
 
-vom 1. Mai 1988 (Stand am 28. Mai 2009)
+vom 1. Mai 1988 (Stand am 8. Juni 2010)
 
 Präambel
 Das Volk des Landes Glarus,
@@ -48,8 +48,8 @@ offensichtlicher Gefahr.
 
 überwiegendes öffentliches Interesse erfordern.
 
-Angenommen an der Landsgemeinde vom 1. Mai 1988. Gewährleistungsbeschluss vom
-4. Dez. 1989 (BBl 1989 III 1723 730).
+Angenommen an der Landsgemeinde vom 1. Mai 1988. Gewährleistungsbeschluss
+vom 4. Dez. 1989 (BBl 1989 III 1723 730).
 1
 Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
@@ -217,7 +217,7 @@ Art. 20
 
 Bundes, des Kantons und der Gemeinde.
 2 Das Kantonsbürgerrecht ist mit dem Gemeindebürgerrecht untrennbar verbunden.4
-3 ...5
+3 …5
 4 Das Gesetz regelt Erwerb und Verlust des Kantons- und des Gemeindebürger-
 
 rechts.6
@@ -392,12 +392,14 @@ Art. 33
 
 Spitäler und Heime
 
-1 Der Kanton führt ein Kantonsspital.
-2 Die Gemeinden sorgen für die stationäre Altersbetreuung.10
+1 Der Kanton gewährleistet den Betrieb eines Spitals mit Standort im Kanton Glarus
+
+(Kantonsspital). Das Gesetz regelt die vom Kantonsspital zu erbringenden Leistungen und die Rechtsform.10
+2 Die Gemeinden sorgen für die stationäre Altersbetreuung.11
 3 Sie können Alters- und Pflegeheime führen oder deren Führung an Dritte übertra-
 
-gen.11
-4 Das Gesetz regelt die Aufsicht.12
+gen.12
+4 Das Gesetz regelt die Aufsicht.13
 
 Fünfter Abschnitt: Schutz der Familie
 Art. 34
@@ -412,14 +414,13 @@ Schulpflicht
 2 Jedermann soll die öffentlichen Schulen ohne Beeinträchtigung seiner Glaubens-
 
 und Gewissensfreiheit besuchen können.
-3 Beiden Geschlechtern sind die gleichen Ausbildungsmöglichkeiten zu gewährleis-
-
-ten.
-
 10
 11
 12
+13
 
+Angenommen an der Landsgemeinde vom 3. Mai 2009. Gewährleistungsbeschluss vom
+8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
 Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
 Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
@@ -433,6 +434,9 @@ Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
 
 Kantonsverfassungen
 
+3 Beiden Geschlechtern sind die gleichen Ausbildungsmöglichkeiten zu gewährleis-
+
+ten.
 4 Während der obligatorischen Schulzeit ist der Unterricht an allen öffentlichen
 
 Schulen für Kantonseinwohner unentgeltlich. Soweit das Gesetz nichts anderes
@@ -463,20 +467,15 @@ b.
 
 er führt und fördert Berufsschulen und Fortbildungskurse;
 
-c.
-
-er fördert zusammen mit den Gemeinden den Musikunterricht.
-
+c.14 er fördert den ausserschulischen Musikunterricht.
 4 Der Kanton kann Aufgaben der Berufsbildung privaten Unternehmen, Wirtschafts-
 
 und Berufsverbänden oder andern Organisationen übertragen.
 5 Er erleichtert die Ausbildung durch Stipendien und soziale Massnahmen.
 
-Art. 38
-
-Kindergärten und Kinderhorte
-
-Der Kanton regelt die Führung der Kindergärten und Kinderhorte.
+Art. 3815
+Kinderhorte
+Der Kanton regelt die Führung der Kinderhorte.
 Art. 39
 
 Sonderschulen und Erziehungsheime
@@ -484,14 +483,28 @@ Sonderschulen und Erziehungsheime
 1 Geistig und körperlich behinderte Kinder erhalten unentgeltlich eine angemessene
 
 Erziehung und Ausbildung.
-2 Der
-
-Kanton und die Gemeinden unterstützen oder führen Sonderschulen und
-Erziehungsheime.
-
+2 Der Kanton unterstützt oder führt Sonderschulen und Erziehungsheime.16
 3 Das Gesetz regelt die Aufsicht des Kantons über die Sonderschulen und Erzie-
 
 hungsheime.
+
+14
+15
+16
+
+8
+
+Angenommen an der Landsgemeinde vom 3. Mai 2009. Gewährleistungsbeschluss vom
+8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
+Angenommen an der Landsgemeinde vom 3. Mai 2009. Gewährleistungsbeschluss vom
+8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
+Angenommen an der Landsgemeinde vom 3. Mai 2009. Gewährleistungsbeschluss vom
+8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
+
+131.217
+
+Glarus
+
 Art. 40
 
 Kulturförderung; Erwachsenenbildung; Jugendarbeit
@@ -501,12 +514,6 @@ Kulturförderung; Erwachsenenbildung; Jugendarbeit
 schaftliche Schaffen.
 2 Sie unterstützen die Erwachsenenbildung.
 3 Sie fördern die Jugendarbeit.
-
-8
-
-131.217
-
-Glarus
 
 Art. 41
 
@@ -557,6 +564,13 @@ Art. 46
 1 Der Kanton und die Gemeinden fördern den öffentlichen Verkehr. Sie können sich
 
 an Verkehrsunternehmen beteiligen oder solche betreiben.
+
+9
+
+131.217
+
+Kantonsverfassungen
+
 2 Der Kanton und die Gemeinden fördern eine ausreichende und umweltgerechte
 
 Energieversorgung sowie einen sparsamen Energieverbrauch. Sie können sich an
@@ -570,12 +584,7 @@ Regalrechte
 zu.
 2 Er regelt durch Gesetz die Gewinnung und Nutzung der Erdwärme.
 
-9
-
-131.217
 Art. 48
-
-Kantonsverfassungen
 
 Gebäudeversicherung
 
@@ -620,27 +629,19 @@ Finanzhaushalt
 
 1 Der Kanton, die Gemeinden und die andern öffentlich-rechtlichen Körperschaften
 
-müssen ihren Haushalt nach den Grundsätzen der Gesetzmässigkeit, der Sparsamkeit
-und der Wirtschaftlichkeit führen und auf die Bedürfnisse der Volkswirtschaft ausrichten.
-2 Das Gesetz bestimmt die Einzelheiten der Ausgabenbefugnisse.
-3 Es regelt Umfang und Durchführung von Finanzkontrollen durch unabhängige
-
-Organe.13
-4 Der Kanton und die Gemeinden erstellen Finanzplanungen.14
-
-13
-14
-
-10
-
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+müssen ihren Haushalt nach den Grundsätzen der Gesetzmässigkeit, des Haushaltgleichgewichts, der Sparsamkeit, der Dringlichkeit, der Wirtschaftlichkeit, des Ver10
 
 131.217
 
 Glarus
+
+ursacherprinzips, der Vorteilsabgeltung, der Wirkungsorientierung, der Zielorientierung und des Verbots der Zweckbindung von Hauptsteuern, unter Vorbehalt der
+kantonalen Bausteuer, führen.17
+2 Das Gesetz bestimmt die Einzelheiten der Ausgabenbefugnisse.
+3 Es regelt Umfang und Durchführung von Finanzkontrollen durch unabhängige
+
+Organe.18
+4 Der Kanton und die Gemeinden erstellen Finanzplanungen.19
 
 Art. 53
 
@@ -681,6 +682,23 @@ Gemeinden erbracht.
 
 Aufgaben des Kantons und der Gemeinden verpflichtet werden.
 
+17
+18
+19
+
+Angenommen an der Landsgemeinde vom 3. Mai 2009. Gewährleistungsbeschluss vom
+8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
+Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
+6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
+18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+
+11
+
+131.217
+
+Kantonsverfassungen
+
 Drittes Kapitel: Politische Rechte der Bürger und Landsgemeinde
 Erster Abschnitt: Politische Rechte
 Art. 56
@@ -689,7 +707,7 @@ Voraussetzungen des Stimmrechts
 
 1 Alle Schweizer sind im Kanton und in der Gemeinde stimmberechtigt, wenn sie
 
-hier wohnhaft sind und das 16. Altersjahr zurückgelegt haben.15
+hier wohnhaft sind und das 16. Altersjahr zurückgelegt haben.20
 2 Ausgeschlossen vom Stimmrecht ist, wer wegen Geisteskrankheit oder Geistes-
 
 schwäche entmündigt ist.
@@ -702,18 +720,7 @@ Inhalt des Stimmrechts
 
 1 Auf kantonaler Ebene hat jeder Stimmberechtigte das Recht:
 
-15
-
-Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
-12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
-
-11
-
-131.217
-
-Kantonsverfassungen
-
-a.16 an der Landsgemeinde oder an der Urne zu wählen und, ab zurückgelegtem
+a.21 an der Landsgemeinde oder an der Urne zu wählen und, ab zurückgelegtem
 18. Altersjahr, gewählt zu werden;
 b.
 
@@ -731,7 +738,7 @@ der angrenzenden Kantone abzustimmen.
 
 2 Auf Gemeindeebene hat jeder Stimmberechtigte das Recht:
 
-a.17 an der Gemeindeversammlung oder an der Urne zu wählen und, ab zurückgelegtem 18. Altersjahr, gewählt zu werden;
+a.22 an der Gemeindeversammlung oder an der Urne zu wählen und, ab zurückgelegtem 18. Altersjahr, gewählt zu werden;
 b.
 
 Anträge zuhanden der Gemeindeversammlung zu stellen;
@@ -748,7 +755,28 @@ Memorialsanträge
 1 Die Stimmberechtigten haben das Recht, zuhanden der Landsgemeinde selbständig
 
 oder gemeinsam mit andern Stimmberechtigten Memorialsanträge zu stellen. Dieses
-Recht steht auch den Gemeinden und ihren Vorsteherschaften zu.18
+Recht steht auch den Gemeinden und ihren Vorsteherschaften zu.23
+
+20
+21
+22
+23
+
+12
+
+Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
+12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
+Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
+12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
+Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
+12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
+Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
+12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
+
+131.217
+
+Glarus
+
 2 Ein Memorialsantrag kann jeden Gegenstand betreffen, der in die Zuständigkeit
 der Landsgemeinde fällt; er darf nichts enthalten, was dem Bundesrecht oder, wenn
 er nicht eine Verfassungsänderung betrifft, der Kantonsverfassung widerspricht.
@@ -774,26 +802,9 @@ lungnahme zu ihrer rechtlichen Zulässigkeit innert drei Monaten dem Landrat.
 2 Der
 
 Landrat entscheidet über die rechtliche Zulässigkeit der Anträge und beschliesst über deren Erheblichkeit; die zulässigen Anträge sind erheblich, wenn sie
-
-16
-17
-18
-
-12
-
-Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
-12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
-Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
-12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
-Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
-12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
-
-131.217
-
-Glarus
-
 wenigstens zehn Stimmen auf sich vereinigen. Gegen die Entscheide des Landrates
-über die rechtliche Zulässigkeit besteht kein kantonales Rechtsmittel.19
+über die rechtliche Zulässigkeit besteht kein kantonales Rechtsmittel.24
+
 3 Der Landrat legt die Memorialsanträge nach dem Beschluss über die Erheblichkeit
 
 spätestens der übernächsten Landsgemeinde vor.
@@ -817,7 +828,18 @@ Stellung der Landsgemeinde
 
 Die Landsgemeinde ist die Versammlung der stimmberechtigten Landeseinwohner.
 Sie ist das oberste Organ des Kantons.
+
+24
+
+Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
+28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+
+13
+
+131.217
 Art. 62
+
+Kantonsverfassungen
 
 Landsgemeindememorial
 
@@ -844,27 +866,14 @@ Einberufung
 1 Die ordentliche Landsgemeinde versammelt sich am ersten Sonntag im Mai in
 
 Glarus.
-19
-
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-
-13
-
-131.217
-
-Kantonsverfassungen
-
 2 Der Regierungsrat entscheidet über eine allfällige Verschiebung.
 3 Eine ausserordentliche Landsgemeinde findet statt, wenn die Landsgemeinde es
 
 beschliesst, wenn es mindestens 2000 Stimmberechtigte unter Angabe der zu behandelnden Gegenstände verlangen oder wenn der Landrat die Stimmberechtigten zur
 Behandlung dringlicher Geschäfte zusammenruft.
-4 Die
+4 Die Einberufung erfolgt spätestens 14 Tage vor der Versammlung durch das Amts-
 
-Einberufung erfolgt spätestens 14 Tage vor der Versammlung durch das
-Amtsblatt.
-
+blatt.
 5 Der Regierungsrat kann Massnahmen zur Erleichterung der Teilnahme treffen,
 
 besonders für Stimmberechtigte aus entfernteren Gemeinden.
@@ -886,6 +895,13 @@ Verhandlungen
 
 veröffentlichten Vorlagen des Landrates; andere Gegenstände dürfen nicht beraten
 werden.
+
+14
+
+131.217
+
+Glarus
+
 2 Jeder stimmberechtigte Teilnehmer hat das Recht, zu den Sachvorlagen Anträge
 
 auf Unterstützung, Abänderung, Ablehnung, Verschiebung oder Rückweisung zu
@@ -915,12 +931,6 @@ zu mehren.
 Schlussabstimmung durchzuführen.
 4 Bei Wahlen wird in jedem Fall abgestimmt.
 
-14
-
-131.217
-
-Glarus
-
 Art. 67
 
 Ermittlung der Mehrheit
@@ -939,7 +949,7 @@ a.
 
 die Wahl des Landammanns und des Landesstatthalters;
 
-b.20
+b.25
 
 die Wahl der Gerichtspräsidenten und der weiteren Richter;
 
@@ -947,13 +957,28 @@ c.
 
 die Wahl des Staatsanwaltes und der Verhörrichter.
 
-Art. 6921
+Art. 6926
 
 Gesetzgebung und Sachbefugnisse
 
 1 Die Landsgemeinde ist zuständig für die Änderung der Kantonsverfassung. Sie
 
 erlässt zudem in der Form des Gesetzes alle grundlegenden und wichtigen Bestimmungen.
+
+25
+26
+
+Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
+6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+
+15
+
+131.217
+
+Kantonsverfassungen
+
 2 Sie ist im Weiteren zuständig für:
 
 a.
@@ -985,20 +1010,6 @@ die Festsetzung des Steuerfusses.
 übertragen, sofern die Ermächtigung auf ein bestimmtes Gebiet beschränkt und nach
 Zweck und Umfang näher umschrieben wird.
 
-20
-21
-
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-
-15
-
-131.217
-
-Kantonsverfassungen
-
 Dritter Abschnitt: Kantonale Urnenwahlen
 Art. 70
 
@@ -1029,13 +1040,20 @@ Gewaltentrennung
 
 Die gesetzgebende, die vollziehende und die richterliche Gewalt sind dem Grundsatz
 nach getrennt.
-Art. 7422
+
+16
+
+131.217
+
+Glarus
+
+Art. 7427
 
 Wählbarkeit
 
 1 Alle Stimmberechtigten ab zurückgelegtem 18. Altersjahr sind wählbar als Land-
 
-rat, Regierungsrat oder Richter, als Ständerat oder als Mitglied der weiteren Behörden des Kantons und der Gemeinden.23
+rat, Regierungsrat oder Richter, als Ständerat oder als Mitglied der weiteren Behörden des Kantons und der Gemeinden.28
 2 Das Gesetz kann für bestimmte Behörden zusätzliche Wählbarkeitsvoraussetzun-
 
 gen vorsehen.
@@ -1048,13 +1066,30 @@ Unvereinbarkeiten
 
 1 Die Mitglieder des Regierungsrates, der Gerichte sowie die im Gesetz bezeichne-
 
-ten kantonalen Angestellten können dem Landrat nicht angehören.24
+ten kantonalen Angestellten können dem Landrat nicht angehören.29
+2 Die Mitglieder des Regierungsrates können kein Richteramt ausüben. Sie dürfen
 
-22
-23
-24
+zudem weder einer Gemeindebehörde noch den eidgenössischen Räten angehören
+und nicht Angestellte oder Lehrpersonen des Kantons oder einer Gemeinde sein.
+Das Gesetz regelt die Unvereinbarkeit des Regierungsamtes mit anderweitigen
+Nebenbeschäftigungen.30
+3 Die Mitglieder des Verwaltungsgerichtes können weder einer andern Kantonsbe-
 
-16
+hörde angehören noch Angestellte des Kantons sein. Sie dürfen zudem keiner Gemeindebehörde angehören.31
+4 Die Mitglieder von Verwaltungskommissionen dürfen nicht Angestellte des Kan-
+
+tons sein. Durch Gesetz können für die einzelnen Rekurskommissionen weitere
+Unvereinbarkeiten festgelegt werden.32
+5 Das Gesetz bestimmt, welche Tätigkeiten mit den Aufgaben einer Gerichts- oder
+
+Strafverfolgungsbehörde unvereinbar sind.
+
+27
+28
+29
+30
+31
+32
 
 Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
@@ -1062,34 +1097,25 @@ Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
 Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
+6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
+6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
+6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+
+17
 
 131.217
-
-Glarus
-
-2 Die Mitglieder des Regierungsrates können kein Richteramt ausüben. Sie dürfen
-
-zudem weder einer Gemeindebehörde noch den eidgenössischen Räten angehören
-und nicht Angestellte oder Lehrpersonen des Kantons oder einer Gemeinde sein.
-Das Gesetz regelt die Unvereinbarkeit des Regierungsamtes mit anderweitigen
-Nebenbeschäftigungen.25
-3 Die Mitglieder des Verwaltungsgerichtes können weder einer andern Kantonsbe-
-
-hörde angehören noch Angestellte des Kantons sein. Sie dürfen zudem keiner Gemeindebehörde angehören.26
-4 Die Mitglieder von Verwaltungskommissionen dürfen nicht Angestellte des Kan-
-
-tons sein. Durch Gesetz können für die einzelnen Rekurskommissionen weitere
-Unvereinbarkeiten festgelegt werden.27
-5 Das Gesetz bestimmt, welche Tätigkeiten mit den Aufgaben einer Gerichts- oder
-
-Strafverfolgungsbehörde unvereinbar sind.
 Art. 76
+
+Kantonsverfassungen
 
 Verwandtenausschluss
 
 1 Eltern und Kinder, Geschwister, Ehegatten, eingetragene Partnerinnen oder Part-
 
-ner, Grosseltern und Enkelkinder, Schwäger und Schwägerinnen sowie Schwiegereltern und Schwiegerkinder können nicht der gleichen Kantons- oder Gemeindebehörde angehören.28
+ner, Grosseltern und Enkelkinder, Schwäger und Schwägerinnen sowie Schwiegereltern und Schwiegerkinder können nicht der gleichen Kantons- oder Gemeindebehörde angehören.33
 2 Diese Vorschrift gilt nicht für den Landrat.
 
 Art. 77
@@ -1101,7 +1127,7 @@ Ausstand
 esse haben, müssen bei der Beschlussfassung in den Ausstand treten.
 2 Weitergehende gesetzliche Vorschriften bleiben vorbehalten.
 
-Art. 7829
+Art. 7834
 
 Amtsdauer und Wiederwahl
 
@@ -1113,29 +1139,6 @@ Angestellten des Kantons und der Gemeinden beträgt vier Jahre.
 Landrat beginnt sie mit der konstituierenden Sitzung und für die Mitglieder des
 Regierungsrates sowie für die Richter an der Landsgemeinde. Die Amtsdauer der
 Ständeräte beginnt mit der konstituierenden Sitzung nach der Gesamterneuerungswahl des Nationalrates.
-25
-26
-27
-28
-29
-
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-
-17
-
-131.217
-
-Kantonsverfassungen
-
 3 Nach Ablauf der Amtsdauer ist die Wiederwahl zulässig.
 4 Vorbehalten bleiben die Vorschriften für den Landammann, den Landesstatthalter
 
@@ -1159,6 +1162,21 @@ Information der Öffentlichkeit
 
 Die Behörden informieren die Stimmberechtigten fristgerecht über Abstimmungsvorlagen, laufend über Sachgeschäfte und frühzeitig über wichtige Probleme und
 Vorhaben.
+
+33
+34
+
+18
+
+Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
+18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
+6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+
+131.217
+
+Glarus
+
 Art. 81
 
 Notrecht
@@ -1179,7 +1197,7 @@ Art. 82
 
 Stellung und Aufgabe des Landrates
 
-1 Der Landrat ist das Parlament des Kantons. Er zählt 80 Mitglieder.
+1 Der Landrat ist das Parlament des Kantons. Er zählt 60 Mitglieder.35
 2 Er ist die oberste Aufsichtsbehörde des Kantons über Regierung, Verwaltung und
 
 Gerichte.
@@ -1189,14 +1207,7 @@ Landsgemeinde vor.
 4 Er erlässt Verordnungen, Verwaltungs- und Finanzbeschlüsse und entscheidet über
 
 grundlegende oder allgemeinverbindliche Planungen.
-
-18
-
-131.217
-
-Glarus
-
-Art. 8330
+Art. 8336
 
 Landratsbüro
 
@@ -1220,14 +1231,27 @@ Sitzungen
 3 Sitzungen unter Ausschluss der Öffentlichkeit sind nur zulässig, wenn zwei Drittel
 
 der anwesenden Mitglieder es in geheimer Abstimmung beschliessen.
+
+35
+36
+
+Angenommen an der Landsgemeinde vom 4. Mai 2008.
+Angenommen an der Landsgemeinde vom 1. Mai 2005. Gewährleistungsbeschluss vom
+12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 1 2813).
+
+19
+
+131.217
 Art. 86
 
-Landratsverordnung31
+Kantonsverfassungen
+
+Landratsverordnung37
 
 1 Der Landrat regelt durch Verordnung seine Organisation, seine Sitzungen, das
 
 Verhandlungsverfahren, die Wahl und Organisation der Kommissionen sowie die
-Rechte und Pflichten der Landratsmitglieder.32
+Rechte und Pflichten der Landratsmitglieder.38
 2 Verfassungsänderungen,
 
 Gesetze und Verordnungen unterliegen einer zweiten
@@ -1235,25 +1259,42 @@ Gesetze und Verordnungen unterliegen einer zweiten
 Lesung.
 3 Die Landräte verhandeln und stimmen ohne Instruktion.
 
-Art. 86a33
+Art. 86a39
 
 Informationsrechte
 
 1 Jedes Mitglied des Landrates kann für seine parlamentarischen Aufgaben von den
 
 Departementen, der Staatskanzlei und den übrigen Trägern von Verwaltungsaufgaben sowie von den Gerichten Auskünfte über Rechts- oder Sachfragen, die nicht
-dem Amtsgeheimnis unterliegen, erhalten.34
+dem Amtsgeheimnis unterliegen, erhalten.40
 2 Die Kommissionen des Landrates erhalten Auskunft oder Akteneinsicht, soweit sie
 
 diese zur Erfüllung ihrer Aufgaben benötigen. In begründeten Fällen kann der Regierungsrat einzelne seiner Mitglieder, kantonale Angestellte oder kantonale Lehrpersonen vom Amtsgeheimnis entbinden. Ebenso kann in begründeten Fällen die
-30
-31
-32
-33
-34
+Verwaltungskommission der Gerichte einzelne Mitglieder oder Angestellte eines
+Gerichts in Fragen der Gerichtsverwaltung vom Amtsgeheimnis entbinden.41
+3 Setzt der Landrat zur Klärung von Vorkommnissen von grosser Tragweite eine
 
-Angenommen an der Landsgemeinde vom 1. Mai 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 1 2813).
+Untersuchungskommission ein, so kann diese vom Regierungsrat, in Fragen der
+Gerichtsverwaltung von den Gerichten oder in Fragen der Zusammenarbeit von
+Kanton und Gemeinden von den Gemeindebehörden sämtliche notwendigen Informationen einholen. Die Mitglieder von Behörden sowie die Angestellten und Lehrpersonen des Kantons und der Gemeinden müssen auch über Wahrnehmungen, die
+dem Amtsgeheimnis unterliegen, Auskunft erteilen. Private Personen können nach
+Massgabe des Gesetzes über die Verwaltungsrechtspflege befragt werden.42
+Art. 87
+
+Mitwirkung des Regierungsrates
+
+Die Mitglieder des Regierungsrates nehmen an den Sitzungen des Landrates und
+nach Bedarf an den Sitzungen seiner Kommissionen mit beratender Stimme teil.
+
+37
+38
+39
+40
+41
+42
+
+20
+
 Angenommen an der Landsgemeinde vom 1. Mai 2005. Gewährleistungsbeschluss vom
 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 1 2813).
 Angenommen an der Landsgemeinde vom 1. Mai 2005. Gewährleistungsbeschluss vom
@@ -1262,52 +1303,30 @@ Angenommen an der Landsgemeinde vom 1. Mai 1994. Gewährleistungsbeschluss vom
 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 1 I 969).
 Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-
-19
+Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
 
 131.217
 
-Kantonsverfassungen
+Glarus
 
-Verwaltungskommission der Gerichte einzelne Mitglieder oder Angestellte eines
-Gerichts in Fragen der Gerichtsverwaltung vom Amtsgeheimnis entbinden.35
-3 Setzt der Landrat zur Klärung von Vorkommnissen von grosser Tragweite eine
-
-Untersuchungskommission ein, so kann diese vom Regierungsrat, in Fragen der
-Gerichtsverwaltung von den Gerichten oder in Fragen der Zusammenarbeit von
-Kanton und Gemeinden von den Gemeindebehörden sämtliche notwendigen Informationen einholen. Die Mitglieder von Behörden sowie die Angestellten und Lehrpersonen des Kantons und der Gemeinden müssen auch über Wahrnehmungen, die
-dem Amtsgeheimnis unterliegen, Auskunft erteilen. Private Personen können nach
-Massgabe des Gesetzes über die Verwaltungsrechtspflege befragt werden.36
-Art. 87
-
-Mitwirkung des Regierungsrates
-
-Die Mitglieder des Regierungsrates nehmen an den Sitzungen des Landrates und
-nach Bedarf an den Sitzungen seiner Kommissionen mit beratender Stimme teil.
 Art. 88
 
 Wahlbefugnisse
 
 1 Der Landrat wählt die Behörden- und Kommissionsmitglieder und die kantonalen
 
-Angestellten, soweit die Gesetzgebung es vorsieht; ferner ernennt er die Kommandanten der kantonalen Bataillone.37
+Angestellten, soweit die Gesetzgebung es vorsieht; ferner ernennt er die Kommandanten der kantonalen Bataillone.43
 2 Er ist im Weitern zuständig für die Wahl des Jugendanwaltes und der öffentlichen
 
-Verteidiger.38
-Art. 8939
+Verteidiger.44
+Art. 8945
 
 Rechtsetzung
 
 Der Landrat ist zuständig für:
-
-35
-36
-37
-38
-39
-
-20
-
 a.
 
 die Beratung von Vorlagen und die Antragstellung zuhanden der Landsgemeinde;
@@ -1323,21 +1342,6 @@ den Erlass von Verordnungen aufgrund von Ermächtigungen der Landsgemeinde;
 d.
 
 den Erlass von Einführungsbestimmungen zu Bundesrecht und von Ausführungsbestimmungen zu interkantonalem Recht, soweit diese keinen Gegenstand der Gesetzgebung betreffen;
-
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-
-Glarus
-
-131.217
 
 e.
 
@@ -1359,8 +1363,29 @@ a.
 
 die Festsetzung des Voranschlags, die Prüfung und Abnahme der Staatsrechnung und die Genehmigung des Finanzplans;
 
-b.40 Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 1 Million Franken und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 200 000 Franken im Jahr
+b.46 Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 1 Million Franken und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 200 000 Franken im Jahr
 nicht übersteigen;
+
+43
+44
+45
+46
+
+Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
+6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+
+21
+
+131.217
+
+Kantonsverfassungen
+
 c.
 
 der freie Erwerb von Grundstücken als Anlage oder zur Vorsorge im Betrag
@@ -1397,12 +1422,8 @@ e.
 
 die Erteilung von Konzessionen, soweit das Gesetz nichts anderes vorsieht;
 
-f. 41 die Festlegung der Besoldungen und Taggelder sowie der Leistungen der
+f.47 die Festlegung der Besoldungen und Taggelder sowie der Leistungen der
 Sozialversicherungen für die Behördenmitglieder und Angestellten des Kantons sowie für die Lehrpersonen des Kantons und der Gemeinden;
-
-40
-41
-
 g.
 
 der Entscheid von Kompetenzstreitigkeiten zwischen dem Regierungsrat und
@@ -1410,27 +1431,15 @@ den Gerichten;
 
 h.
 
-das Recht der Begnadigung in den durch Gesetz Vorgesehenen fällen;
+das Recht der Begnadigung in den durch Gesetz vorgesehenen Fällen;
 
 i.
 
 die Anordnung kantonaler Truppenaufgebote, wenn die öffentliche Ordnung
 im Kanton gestört ist oder Gefahr von aussen droht;
 
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-
-21
-
-131.217
-k.
-
-Kantonsverfassungen
-
-die Abnahme der Rechnungen und Geschäftsberichte der Glarner Kantonalbank und der Kantonalen Sachversicherung.
-
+k.48 die Abnahme der Rechnung und des Geschäftsberichtes der Kantonalen
+Sachversicherung.
 Art. 92
 
 Mitwirkung im Bund
@@ -1456,10 +1465,23 @@ Art. 93
 Der Landrat kann seine Befugnisse an den Regierungsrat übertragen, sofern die
 Ermächtigung auf ein bestimmtes Gebiet beschränkt und nach Zweck und Umfang
 näher umschrieben wird.
+47
+48
+
+22
+
+Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 3. Mai 2009. Gewährleistungsbeschluss vom
+8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
+
+131.217
+
+Glarus
 
 Zweiter Abschnitt: Regierungsrat und kantonale Verwaltung
 Erster Unterabschnitt: Regierungsrat
-Art. 9442
+Art. 9449
 
 Stellung und Aufgabe des Regierungsrates
 
@@ -1475,7 +1497,7 @@ der Landsgemeinde und des Landrates.
 Rechtsetzung mit, ist beim Vollzug der Gesetze und in der Verwaltungsrechtspflege
 tätig, beaufsichtigt nach Gesetz die Gemeinden und die anderen Träger öffentlicher
 Aufgaben und sorgt für die Verbindung der Behörden mit der Öffentlichkeit.
-Art. 9543
+Art. 9550
 
 Kollegial- und Departementalsystem
 
@@ -1484,20 +1506,6 @@ Kollegial- und Departementalsystem
 
 zugewiesen.
 3 Das Gesetz regelt die Organisation des Regierungsrates in den Grundzügen.
-
-42
-43
-
-22
-
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-
-131.217
-
-Glarus
 
 Art. 96
 
@@ -1509,7 +1517,7 @@ Regierungsrates.
 2 Er leitet die Planung, Koordination und Information im Regierungsrat.
 3 Der Landesstatthalter ist der Stellvertreter des Landammanns.
 
-Art. 9744
+Art. 9751
 
 Wahl des Landammanns und des Landesstatthalters
 
@@ -1518,10 +1526,28 @@ Wahl des Landammanns und des Landesstatthalters
 dem Kreis der Mitglieder des Regierungsrates für zwei Jahre gewählt. Die Amtszeit
 beginnt mit der Landsgemeinde.
 2 Erfolgt die Wahl im Laufe der Amtszeit, so wird diese nicht angerechnet.
+
+49
+50
+51
+
+Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
+6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
+6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
+6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+
+23
+
+131.217
+
+Kantonsverfassungen
+
 3 Der abtretende Landammann ist für die folgenden zwei Jahre weder als Landam-
 
 mann noch als Landesstatthalter, der abtretende Landesstatthalter nur als Landammann wählbar.
-Art. 9845
+Art. 9852
 
 Wahlbefugnisse
 
@@ -1539,12 +1565,7 @@ a.
 den Entwurf von Erlassen und Beschlüssen zuhanden des Landrates und der
 Landsgemeinde und die Durchführung von Vernehmlassungen hiezu;
 
-b.46 den Erlass von Vollzugs- und Verwaltungsverordnungen sowie von Verordnungen aufgrund von Ermächtigungen der Landsgemeinde oder des Landrates;
-
-44
-45
-46
-
+b.53 den Erlass von Vollzugs- und Verwaltungsverordnungen sowie von Verordnungen aufgrund von Ermächtigungen der Landsgemeinde oder des Landrates;
 c.
 
 den Abschluss, die Änderung oder die Kündigung interkantonaler Vereinbarungen und anderer Verträge, soweit nicht der Landrat oder die Landsgemeinde zuständig ist;
@@ -1554,19 +1575,7 @@ d.
 Verordnungen und Verfügungen in Notlagen und andern fällen zeitlicher
 Dringlichkeiten, insbesondere zur raschen Einführung von Bundesrecht; diese Erlasse sind sobald als möglich dem Landrat oder der nächsten Landsgemeinde vorzulegen.
 
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-
-23
-
-131.217
 Art. 100
-
-Kantonsverfassungen
 
 Finanzbefugnisse
 
@@ -1576,8 +1585,26 @@ a.
 der Entwurf des Voranschlags, die Führung der Staatsrechnung sowie die
 Aufstellung des Finanzplans;
 
-b.47 Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 200 000 Franken, und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 40 000 Franken im Jahr
+b.54 Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 200 000 Franken, und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 40 000 Franken im Jahr
 nicht übersteigen;
+
+52
+53
+54
+
+24
+
+Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+
+Glarus
+
+131.217
+
 c.
 
 der freie Erwerb von Grundstücken als Anlage oder zur Vorsorge bis zum
@@ -1596,21 +1623,13 @@ Art. 101
 Sachbefugnisse
 
 Dem Regierungsrat obliegt es:
-a.48 Verfassung, Gesetze, Verordnungen und Verträge zu vollziehen, soweit dafür nicht andere Organe zuständig sind;
-b.49 Beschlüsse, Entscheide und Urteile anderer kantonaler Behörden zu vollstrecken, soweit dafür nicht andere Organe zuständig sind;
-
-47
-48
-49
-50
-
-24
-
+a.55 Verfassung, Gesetze, Verordnungen und Verträge zu vollziehen, soweit dafür nicht andere Organe zuständig sind;
+b.56 Beschlüsse, Entscheide und Urteile anderer kantonaler Behörden zu vollstrecken, soweit dafür nicht andere Organe zuständig sind;
 c.
 
 die kantonalen öffentlichen Dienste zu leiten und zu beaufsichtigen;
 
-d.50
+d.57
 
 über Verwaltungsbeschwerden zu entscheiden, soweit die Gesetzgebung es
 vorsieht;
@@ -1632,19 +1651,6 @@ h.
 
 über Begnadigungsgesuche zu entscheiden, soweit nicht der Landrat zuständig ist.
 
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-
-131.217
-
-Glarus
-
 Zweiter Unterabschnitt: Kantonale Verwaltung
 Art. 102
 
@@ -1656,14 +1662,31 @@ Beachtung der Rechtmässigkeit, Wirksamkeit und Wirtschaftlichkeit.
 2 Das Gesetz regelt die Grundzüge der Verwaltungsorganisation sowie das Verwal-
 
 tungsverfahren und das Verwaltungsbeschwerdeverfahren.
-Art. 10351
+
+55
+56
+57
+
+Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
+6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
+6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
+6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+
+25
+
+131.217
+Art. 10358
+
+Kantonsverfassungen
 
 Organisation
 
 1 Die kantonale Verwaltung wird in Departemente gegliedert. Jedes Mitglied des
 
 Regierungsrates steht einem Departement vor. Der Regierungsrat verteilt die Departemente unter seine Mitglieder und ordnet die Stellvertretung.
-2 Der Ratschreiber führt die Staatskanzlei als Stabsstelle des Regierungsrates; er
+2 Der Ratsschreiber führt die Staatskanzlei als Stabsstelle des Regierungsrates; er
 
 untersteht dem Landammann.
 3 Die Departemente und die Staatskanzlei sowie die ihnen nachgeordneten Verwal-
@@ -1673,7 +1696,7 @@ Durch Gesetz oder Verordnung können ihnen Geschäfte zur selbständigen Erledig
 4 Durch Gesetz können Verwaltungsaufgaben auf Organisationen und Personen des
 
 öffentlichen oder privaten Rechts übertragen werden. Dabei müssen der Rechtsschutz und die Aufsicht des Kantons sichergestellt sein.
-Art. 10452
+Art. 10459
 
 Kommissionen
 
@@ -1684,7 +1707,7 @@ onen eingesetzt werden, die den Regierungsrat oder die Departemente bei der Vorb
 
 oder Aufsichtsbefugnisse können einer Kommission nur durch
 Gesetz oder landrätliche Verordnung übertragen werden.
-Art. 10553
+Art. 10560
 
 Dienstrecht
 
@@ -1695,23 +1718,6 @@ stellten des Kantons sowie der Lehrpersonen des Kantons und der Gemeinden.
 
 kantonalen Angestellten sowie für die Lehrpersonen.
 
-51
-52
-53
-
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-
-25
-
-131.217
-
-Kantonsverfassungen
-
 Dritter Abschnitt: Gerichte
 Art. 106
 
@@ -1721,6 +1727,24 @@ Richterliche Unabhängigkeit
 2 Sie dürfen Erlasse nicht anwenden, die Bundesrecht oder kantonalen Verfassungs-
 
 und Gesetzesrecht widersprechen.
+
+58
+59
+60
+
+26
+
+Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
+6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
+6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+
+131.217
+
+Glarus
+
 Art. 107
 
 Vermittlung
@@ -1763,7 +1787,7 @@ Schiedsgerichtsbarkeit
 2 Schiedsgerichtsurteile können nach Gesetz an ein ordentliches Gericht weitergezo-
 
 gen werden.
-Art. 11054
+Art. 11061
 
 Jugendstrafrechtspflege
 
@@ -1774,28 +1798,30 @@ Art. 111
 Strafverfolgungsbehörden
 
 1 Die Strafverfolgung obliegt den Verhörrichtern und dem Staatsanwalt.
-
-54
-
-26
-
-Angenommen an der Landsgemeinde vom 4. Mai 2003. Gewährleistungsbeschluss vom
-10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 2, 2003 8087).
-
-131.217
-
-Glarus
-
 2 Das Gesetz regelt die richterlichen Aufgaben der Strafverfolgungsbehörden sowie
 
 die Befugnisse der kantonalen Behörden und Verwaltungsstellen und der Gemeindebehörden, Bussen auszusprechen.
-Art. 11255
+Art. 11262
 
 Obergericht
 
 Das Obergericht urteilt in Zivil- und Strafsachen als letzte, in Zivilsachen auch als
 einzige kantonale Instanz. Es besteht aus dem Präsidenten und sechs Mitgliedern.
+
+61
+62
+
+Angenommen an der Landsgemeinde vom 4. Mai 2003. Gewährleistungsbeschluss vom
+10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 2, 2003 8087).
+Angenommen an der Landsgemeinde vom 4. Mai 2003. Gewährleistungsbeschluss vom
+10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 2, 2003 8087).
+
+27
+
+131.217
 Art. 113
+
+Kantonsverfassungen
 
 Verwaltungsgericht
 
@@ -1803,7 +1829,7 @@ Verwaltungsgericht
 
 Verwaltungsgericht beurteilt verwaltungs- und andere öffentlich-rechtliche
 Streitigkeiten als erste oder als Beschwerdeinstanz. Es besteht aus dem Präsidenten
-sowie acht Richtern und bildet aus diesen zwei Kammern.56
+sowie acht Richtern und bildet aus diesen zwei Kammern.63
 2 für besondere Verwaltungsstreitigkeiten können durch Gesetz verwaltungsunab-
 
 hängige Rekurskommissionen eingesetzt werden.
@@ -1826,24 +1852,7 @@ die der Jugendstrafrechtsbehörden. Die Strafverfolgungsbehörden unterstehen de
 Strafkammer des Kantonsgerichtes.
 4 Die Verwaltungskommission der Gerichte besteht aus den Präsidenten des Ober-,
 
-des Verwaltungs- und des Kantonsgerichtes. Sie wählt und beaufsichtigt nach Gesetz die Angestellten der Gerichte und der Strafverfolgungsbehörden.57
-
-55
-56
-57
-
-Angenommen an der Landsgemeinde vom 4. Mai 2003. Gewährleistungsbeschluss vom
-10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 2, 2003 8087).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-
-27
-
-131.217
-
-Kantonsverfassungen
+des Verwaltungs- und des Kantonsgerichtes. Sie wählt und beaufsichtigt nach Gesetz die Angestellten der Gerichte und der Strafverfolgungsbehörden.64
 
 Sechstes Kapitel:
 Gemeinden, Zweckverbände und Korporationen
@@ -1868,6 +1877,21 @@ Zweckverbände
 1 Gemeinden können mit andern Gemeinden innerhalb oder ausserhalb des Kantons
 
 für bestimmte Aufgaben Zweckverbände bilden.
+
+63
+64
+
+28
+
+Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
+28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+
+131.217
+
+Glarus
+
 2 Der Gründungsvertrag und das Organisationsstatut sowie deren Änderungen be-
 
 dürfen der Zustimmung der beteiligten Gemeinden und der Genehmigung des Regierungsrates.
@@ -1890,24 +1914,9 @@ Zusammenarbeit
 
 die im gemeinsamen Interesse liegen, mit andern Gemeinden oder Zweckverbänden
 zusammen.
-3 Die
+3 …65
 
-Ortsgemeinde, der Tagwen und die Schulgemeinde sprechen sich bei der
-Aufstellung des Voranschlages, bei der Finanzplanung sowie bei der Erhebung von
-Abgaben gegenseitig ab.58
-
-58
-
-28
-
-Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft bis 31. Dez. 2010.
-Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
-
-131.217
-
-Glarus
-
-Art. 11859
+Art. 11866
 
 Bestandes- und Grenzänderungen
 
@@ -1926,7 +1935,7 @@ Gemeindeautonomie
 noch der Kanton zuständig sind.
 2 Sie bestimmen, soweit Verfassung und Gesetz nichts anderes vorsehen, ihre Orga-
 
-nisation durch Erlass einer Gemeindeordnung selbst, wählen ihre Behörden, Angestellten und Lehrpersonen und erfüllen ihre Aufgaben nach eigenem Ermessen.60
+nisation durch Erlass einer Gemeindeordnung selbst, wählen ihre Behörden, Angestellten und Lehrpersonen und erfüllen ihre Aufgaben nach eigenem Ermessen.67
 Art. 120
 
 Aufsicht
@@ -1937,6 +1946,23 @@ der Aufsicht des Regierungsrates.
 2 Der Regierungsrat prüft, soweit die Gesetzgebung nichts anderes bestimmt, nur die
 
 Rechtmässigkeit von Verfügungen, Beschlüssen und Erlassen der Gemeinden.
+65
+66
+67
+
+Aufgehoben an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
+12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
+Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
+28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+
+29
+
+131.217
+
+Kantonsverfassungen
+
 3 Er trifft bei Unregelmässigkeiten geeignete Massnahmen; er kann in schwerwie-
 
 genden Fällen das Recht der Selbstverwaltung einschränken oder aufheben.
@@ -1950,30 +1976,13 @@ Rechtsschutz
 
 1 Gegen letztinstanzliche Verfügungen, Beschlüsse und Erlasse von Organen der
 
-Gemeinden und Zweckverbände kann jeder, der ein eigenes schutzwürdiges Interesse hat, innert der gesetzlichen Frist beim Regierungsrat oder bei einem Departement
-Beschwerde erheben. Beide Parteien können den Beschwerdeentscheid nach Massgabe des Gesetzes an das Verwaltungsgericht weiterziehen.61
+Gemeinden und Zweckverbände kann jeder, der ein eigenes schutzwürdiges Interesse hat, innert der gesetzlichen Frist beim Regierungsrat oder bei einem Departement Beschwerde erheben. Beide Parteien können den Beschwerdeentscheid nach
+Massgabe des Gesetzes an das Verwaltungsgericht weiterziehen.68
 2 In Wahl- und Abstimmungssachen ist jeder Stimmberechtigte unter Vorbehalt
 gesetzlicher Ausnahmen beschwerdeberechtigt.
 
-59
-60
-61
-
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-
-29
-
-131.217
-
-Kantonsverfassungen
-
-Zweiter Abschnitt: Arten von Gemeinden62
-Art. 12263
+Zweiter Abschnitt: Arten von Gemeinden69
+Art. 12270
 
 Einheitsgemeinde
 
@@ -1984,13 +1993,7 @@ Kanton noch die Kirchgemeinden zuständig sind (Einheitsgemeinden).
 3 Die Gemeinde besorgt insbesondere auch alle Schulangelegenheiten, soweit das
 
 Gesetz nichts anderes bestimmt.
-Art. 123-12664
-Gegenseitige Unterstützungspflicht
-
-126a65
-
-Das Gesetz regelt die gegenseitige Unterstützungspflicht von Tagwen, Orts- und
-Schulgemeinde.
+Art. 123–126a71
 Art. 127
 
 Kirchgemeinde
@@ -2004,6 +2007,25 @@ schriften ihrer Kirche die Angelegenheiten ihrer Konfession für das Kirchgemein
 3 Die Organisation und Verwaltung der Kirchgemeinde müssen den Grundsätzen der
 
 Kantonsverfassung und der Gemeindegesetzgebung entsprechen.
+68
+69
+70
+71
+
+30
+
+Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
+6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
+18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
+18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+Aufgehoben an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
+18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+
+131.217
+
+Glarus
 
 Dritter Abschnitt: Organisation der Gemeinden
 Art. 128
@@ -2016,39 +2038,16 @@ a.
 
 die Stimmberechtigten;
 
-b.66 die Vorsteherschaft;
+b.72 die Vorsteherschaft;
+c.73 die Geschäftsprüfungskommission der Gemeinde respektive ein Rechnungsprüfungsorgan einer Kirchgemeinde.
+2 In
 
-62
-63
-64
-65
-66
+der Gemeinde bildet der Gemeinderat die Vorsteherschaft, in der Kirchgemeinde der Kirchenrat.74
 
-30
-
-Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
-Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
-Aufgehoben an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
-Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft bis 31. Dez. 2010.
-Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-
-131.217
-
-Glarus
-
-c.67 die Geschäftsprüfungskommission der Gemeinde respektive ein Rechnungsprüfungsorgan einer Kirchgemeinde.
-2 In der Gemeinde bildet der Gemeinderat die Vorsteherschaft, in der Kirchgemein-
-
-de der Kirchenrat.68
 3 Die Gemeinden können ein Gemeindeparlament einführen. Es umfasst mindestens
 
 20 Mitglieder und konstituiert sich im Rahmen von Gesetz und Gemeindeordnung
-selbst.69
+selbst.75
 Art. 129
 
 Antragsrecht
@@ -2057,7 +2056,7 @@ Antragsrecht
 
 Stimmberechtigte hat das Recht, der Vorsteherschaft jederzeit Anträge
 zuhanden der Stimmberechtigten einzureichen über Gegenstände, die in deren
-Zuständigkeit fallen.70
+Zuständigkeit fallen.76
 
 2 Das Gesetz regelt die Zulässigkeit, die Form und das Verfahren der Behandlung
 
@@ -2068,34 +2067,25 @@ Gemeindeversammlung, Urnenwahl und Urnenabstimmung
 
 1 Die Stimmberechtigten üben das Stimmrecht grundsätzlich an der Gemeindever-
 
-sammlung aus; diese tritt nach Bedarf, jährlich aber mindestens einmal, zusammen.71
+sammlung aus; diese tritt nach Bedarf, jährlich aber mindestens einmal, zusammen.77
 2 Eine ausserordentliche Gemeindeversammlung findet statt, wenn die Vorsteher-
 
-schaft es beschliesst, wenn es von der im Gesetz bezeichneten Anzahl Stimmberechtigten, unter Angabe der zu behandelnden Geschäfte verlangt wird oder wenn der
-Regierungsrat eine solche anordnet.72
-3 für bestimmte Angelegenheiten können Gesetz oder Gemeindeordnung die Urnen-
-
-wahl oder Urnenabstimmung vorsehen. Die Gemeindeversammlung kann ausnahmsweise auch in andern fällen die Urnenwahl oder die Urnenabstimmung beschliessen.
-4 Die Mitglieder des Gemeindeparlaments werden an der Urne nach dem Verhält-
-
-niswahlverfahren gewählt; das Gesetz regelt die Wahlkreise.73
-67
-68
-69
-
-70
-71
+schaft es beschliesst, wenn es von der im Gesetz bezeichneten Anzahl Stimmberechtigten, unter Angabe der zu behandelnden Geschäfte verlangt wird oder wenn
+der Regierungsrat eine solche anordnet.78
 72
 73
+74
+75
+76
+77
+78
 
+Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
+28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
 Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
 Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
-Aufgehoben an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629). Angenommen an der Landsgemeinde
-vom 4. Mai 2008. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1
-Ziff. 1 1191).
 Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
 Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
@@ -2111,22 +2101,39 @@ Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
 
 Kantonsverfassungen
 
+3 für bestimmte Angelegenheiten können Gesetz oder Gemeindeordnung die Urnen-
+
+wahl oder Urnenabstimmung vorsehen. Die Gemeindeversammlung kann ausnahmsweise auch in andern fällen die Urnenwahl oder die Urnenabstimmung beschliessen.
+4 Die Mitglieder des Gemeindeparlaments werden an der Urne nach dem Verhält-
+
+niswahlverfahren gewählt; das Gesetz regelt die Wahlkreise.79
 5 Der Gemeindepräsident sowie die Mitglieder des Gemeinderates werden an der
 
-Urne nach dem Mehrheitswahlverfahren gewählt.74
+Urne nach dem Mehrheitswahlverfahren gewählt.80
 6 Das Gesetz legt die Zuständigkeiten und die Wahlverfahren für die übrigen Wah-
 
-len fest.75
+len fest.81
 Art. 131
 
 Befugnisse der Stimmberechtigten
 
 1 Die Stimmberechtigten sind insbesondere zuständig für:
 
-a.76 die Wahl des Präsidenten sowie der Mitglieder der Vorsteherschaft;
-b.77 die Wahl des Präsidenten sowie der Mitglieder der Geschäftsprüfungskommission oder die Wahl des Rechnungsprüfungsorgans;
-c.78 die Wahl der übrigen Gemeindebehörden, Kommissionen und Angestellten,
+a.82 die Wahl des Präsidenten sowie der Mitglieder der Vorsteherschaft;
+b.83 die Wahl des Präsidenten sowie der Mitglieder der Geschäftsprüfungskommission oder die Wahl des Rechnungsprüfungsorgans;
+c.84 die Wahl der übrigen Gemeindebehörden, Kommissionen und Angestellten,
 soweit diese nicht der Vorsteherschaft übertragen ist;
+
+79
+80
+81
+82
+83
+84
+85
+
+32
+
 d.
 
 den Erlass der Gemeindeordnung;
@@ -2139,7 +2146,7 @@ f.
 
 die Festsetzung des Voranschlags;
 
-g.79
+g.85
 
 die Genehmigung der Gemeinderechnungen und der zugehörigen Berichte
 der Geschäftsprüfungskommission respektive des Rechnungsprüfungsorgans;
@@ -2147,6 +2154,25 @@ der Geschäftsprüfungskommission respektive des Rechnungsprüfungsorgans;
 h.
 
 Ausgabenbeschlüsse und Beschlüsse über Erwerb, Veräusserung und Belastung von Grundstücken, soweit nach der Gemeindeordnung nicht die Vorsteherschaft zuständig ist;
+
+Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
+28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
+28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
+28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
+28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
+28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
+28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+
+131.217
+
+Glarus
 
 i.
 
@@ -2163,32 +2189,6 @@ Beschlüsse über die Mitgliedschaft in Zweckverbänden, über die Genehmigung u
 sowie über den Abschluss weiterer Verträge;
 
 m. weitere ihnen von der Vorsteherschaft vorgelegte Beschlüsse.
-74
-75
-76
-77
-78
-79
-
-32
-
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-
-131.217
-
-Glarus
-
 2 In den Gemeinden mit Gemeindeparlament sind die Stimmberechtigten obligato-
 
 risch zuständig für:
@@ -2207,9 +2207,9 @@ den Erlass der Gemeindeordnung;
 d.
 
 Beschlüsse nach Absatz 1 Buchstabe h im Rahmen der Gemeindeordnung
-sowie die Beschlüsse nach Absatz 1 Buchstaben i, k und l.80
+sowie die Beschlüsse nach Absatz 1 Buchstaben i, k und l.86
 
-Art. 13281
+Art. 13287
 
 Dringliche Beschlussfassung
 
@@ -2220,7 +2220,7 @@ gefasste Beschluss des Gemeindeparlaments öffentlich kundgemacht wird und wenn
 danach nicht die vom Gesetz bezeichnete Anzahl Stimmberechtigte innert Frist
 verlangt, dass der Beschluss als Antrag an die nächste Gemeindeversammlung oder
 die nächste Urnenabstimmung gelangt.
-Art. 13382
+Art. 13388
 
 Fakultatives Referendum
 
@@ -2245,15 +2245,9 @@ den Abschluss bestimmter Verträge nach Artikel 131 Absatz 1 Buchstabe l.
 Erlasse und Beschlüsse unterstehen dem fakultativen Referendum; das
 Gesetz regelt Fristen und Quoren.
 
-3 Gemeinden
-
-mit Gemeindeparlament bezeichnen in der Gemeindeordnung die
-Erlasse und Beschlüsse des Gemeindeparlaments, die dem fakultativen Referendum
-unterliegen oder die vom Gemeindeparlament den Stimmberechtigten zur Abstimmung vorgelegt werden.
-
-80
-81
-82
+86
+87
+88
 
 Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
@@ -2268,11 +2262,17 @@ Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
 
 Kantonsverfassungen
 
+3 Gemeinden
+
+mit Gemeindeparlament bezeichnen in der Gemeindeordnung die
+Erlasse und Beschlüsse des Gemeindeparlaments, die dem fakultativen Referendum
+unterliegen oder die vom Gemeindeparlament den Stimmberechtigten zur Abstimmung vorgelegt werden.
+
 Vierter Abschnitt: Korporationen
 Art. 134
 1 Die Errichtung neuer Korporationen und Änderungen im Bestand derselben bedür-
 
-fen der Genehmigung des Regierungsrates oder eines Departementes.83
+fen der Genehmigung des Regierungsrates oder eines Departementes.89
 2 Die Korporationen können ihr Vermögen selbständig verwalten und nutzen, soweit
 
 das Gesetz nichts anderes vorsieht.
@@ -2283,7 +2283,7 @@ Art. 135
 
 Kirchen
 
-1 Die evangelisch–reformierte und die römisch-katholische Landeskirche und ihre
+1 Die evangelisch-reformierte und die römisch-katholische Landeskirche und ihre
 
 Kirchgemeinden sind staatlich anerkannte, selbständige Körperschaften des öffentlichen Rechts.
 2 Der Landrat kann auch andere Religionsgemeinschaften als Körperschaften des
@@ -2316,17 +2316,7 @@ Verfügungen, Beschlüsse und Erlasse der Kirchenbehörden kann nach
 Gesetz und kirchlichen Vorschriften Beschwerde beim Verwaltungsgericht erhoben
 werden.
 
-5 Die Verpflichtungen des Staates und der Gemeinden, die auf historischen Rechts-
-
-titeln beruhen, bleiben gewahrt.
-Art. 137
-
-Steuern und Beiträge
-
-1 Die öffentlich-rechtlich anerkannten Kirchen und ihre Kirchgemeinden sind be-
-
-rechtigt, nach Gesetz Steuern zu erheben.
-83
+89
 
 34
 
@@ -2337,6 +2327,16 @@ Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
 
 Glarus
 
+5 Die Verpflichtungen des Staates und der Gemeinden, die auf historischen Rechts-
+
+titeln beruhen, bleiben gewahrt.
+Art. 137
+
+Steuern und Beiträge
+
+1 Die öffentlich-rechtlich anerkannten Kirchen und ihre Kirchgemeinden sind be-
+
+rechtigt, nach Gesetz Steuern zu erheben.
 2 Der
 
 Kanton und die Gemeinden können die überkonfessionellen öffentlichen
@@ -2380,19 +2380,19 @@ grundsätzlich nach dem für die Gesetzgebung vorgesehenen Verfahren. Abänderun
 
 den, ob die Revision fortzusetzen ist.
 
+35
+
+131.217
+
+Kantonsverfassungen
+
 Neuntes Kapitel: Schlussbestimmungen
 Art. 141
 
 Inkrafttreten
 
 Diese Verfassung tritt mit der Annahme durch die Landsgemeinde in Kraft.
-
-35
-
-131.217
 Art. 142
-
-Kantonsverfassungen
 
 Aufhebung bisherigen Rechts
 
@@ -2440,11 +2440,6 @@ Art. 145
 
 Vorsteherschaften sowie über die Finanzordnung der Gemeinden bleiben bis zur
 gesetzlichen Neuordnung in Kraft.
-2 Durch Gesetz oder durch Vereinbarung zwischen den Gemeinden ist innerhalb von
-
-vier Jahren nach Inkrafttreten dieser Verfassung zu bestimmen, welche Gemeinden
-oder Zweckverbände die Aufgaben der Wahlgemeinden übernehmen und welche
-Behörden und Amtsstellen dafür vorgesehen sind.
 
 36
 
@@ -2452,7 +2447,12 @@ Behörden und Amtsstellen dafür vorgesehen sind.
 
 Glarus
 
-3 ... 84
+2 Durch Gesetz oder durch Vereinbarung zwischen den Gemeinden ist innerhalb von
+
+vier Jahren nach Inkrafttreten dieser Verfassung zu bestimmen, welche Gemeinden
+oder Zweckverbände die Aufgaben der Wahlgemeinden übernehmen und welche
+Behörden und Amtsstellen dafür vorgesehen sind.
+3 …90
 
 Art. 146
 
@@ -2466,7 +2466,7 @@ Erforderliche Rechtsetzung
 fassung eine Übersicht über die erforderliche Rechtsetzung vor.
 
 Schluss- und Übergangsbestimmungen
-zur Änderung vom 7. Mai 200685
+zur Änderung vom 7. Mai 200691
 Art. 147
 
 Inkrafttreten der Änderungen vom 7. Mai 2006
@@ -2483,32 +2483,28 @@ Zusammenlegung von Gemeinden
 
 der Form der Einheitsgemeinde (Zusammenschluss von Orts-, Schulgemeinde und
 Tagwen):
-Bilten, Mühlehorn, Obstalden, Filzbach, Niederurnen, Oberurnen, Näfels und Mollis;
+Bilten, Mühlehorn, Obstalden, Filzbach, Niederurnen, Oberurnen, Näfels
+und Mollis;
 Netstal, Riedern, Glarus und Ennenda;
-Mitlödi, Sool, Schwändi, Schwanden, Haslen86, Luchsingen, Betschwanden, Rüti,
-Braunwald, Linthal, Matt, Engi und Elm.
+Mitlödi, Sool, Schwändi, Schwanden, Haslen92, Luchsingen, Betschwanden,
+Rüti, Braunwald, Linthal, Matt, Engi und Elm.
 2 Vorbehalten bleiben weitere freiwillige Zusammenschlüsse.
 3 Die Stimmberechtigten der zusammengeschlossenen Gemeinden bestimmen den
 
 Namen der neuen Gemeinde.
-4 Soweit die einzelnen Gemeinden gemäss Absatz 1 sich nicht bis zum 31. Dezem-
 
-ber 2010 selber zusammenschliessen, erfolgt der Zusammenschluss ohne weitere
-Beschlussfassung auf den 1. Januar 2011.
-5 Das Gemeindegesetz kann vorsehen, dass für eine Übergangsfrist von einer Amts-
-
-dauer Gemeinden, die gemäss Absatz 1 zusammengeschlossen werden, ein An84
-85
-86
+90
+91
+92
 
 Aufgehoben an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
 Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
-Der Zusammenschluss der Ortsgemeinden Nidfurn, Leuggelbach und Haslen
-tritt am 1. Juli 2006 in Kraft. Es rechtfertigt sich, dass der Landrat dies im Zuge
-der vorliegenden Bereinigung vorwegnimmt; «Haslen» umfasst also die Gemeinden
-Nidfurn, Leuggelbach und Haslen.
+Der Zusammenschluss der Ortsgemeinden Nidfurn, Leuggelbach und Haslen tritt am
+1. Juli 2006 in Kraft. Es rechtfertigt sich, dass der Landrat dies im Zuge der vorliegenden
+Bereinigung vorwegnimmt; «Haslen» umfasst also die Gemeinden Nidfurn, Leuggelbach
+und Haslen.
 
 37
 
@@ -2516,7 +2512,13 @@ Nidfurn, Leuggelbach und Haslen.
 
 Kantonsverfassungen
 
-spruch auf mindestens einen Sitz in der Gemeindeexekutive zusteht. Der Anspruch
+4 Soweit die einzelnen Gemeinden gemäss Absatz 1 sich nicht bis zum 31. Dezem-
+
+ber 2010 selber zusammenschliessen, erfolgt der Zusammenschluss ohne weitere
+Beschlussfassung auf den 1. Januar 2011.
+5 Das Gemeindegesetz kann vorsehen, dass für eine Übergangsfrist von einer Amts-
+
+dauer Gemeinden, die gemäss Absatz 1 zusammengeschlossen werden, ein Anspruch auf mindestens einen Sitz in der Gemeindeexekutive zusteht. Der Anspruch
 kann für jede Gemeinde oder aber für eine Gemeindegruppe bestehen.
 Art. 149
 
@@ -2558,6 +2560,13 @@ Zuständigkeiten des Regierungsrates
 
 an den unerlässlichen Vorschriften, so trifft der Regierungsrat für die erforderliche
 Dauer die nötigen Anordnungen.
+
+38
+
+131.217
+
+Glarus
+
 2 Der Regierungsrat als Aufsichtsbehörde nach Artikel 138 ff. Gemeindegesetz kann
 
 gestützt auf diese Verfassungsbestimmung alle Anordnungen treffen, welche in der
@@ -2566,18 +2575,12 @@ und der Errichtung von drei Einheitsgemeinden und der Übernahme der Aufgaben
 der bisherigen Fürsorgegemeinden und Vormundschaftsbehörden durch den Kanton
 bzw. der Auflösung der Fürsorgegemeinden andererseits erforderlich sind oder der
 reibungslosen und sparsamen Umsetzung der neuen Gemeindestruktur dienen. Er
-38
-
-131.217
-
-Glarus
-
 hat namentlich darauf zu achten, dass Aktiven möglichst erhalten, wirkungsvoll und
 sparsam eingesetzt, sowie bestimmungsgemäss bzw. nicht derart verwendet werden,
 dass es zum Nachteil anderer Gemeinden gereicht.
 3 Diese Bestimmung tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
-Art. 15487
+Art. 15493
 
 Zuständigkeiten der neuen Vorsteherschaften
 
@@ -2592,8 +2595,8 @@ Ausgleich der Vermögensverhältnisse, Finanzierungsbeschluss
 
 1 Die Landsgemeinde erlässt in einem besonderen Beschluss die Bestimmungen über
 
-die Art und die Finanzierung des Ausgleichs der unterschiedlichen Vermögensverhältnisse bei den sich zusammenschliessenden Gemeinden gemäss Artikel 148
-Absatz 1. Sie bestimmt namentlich die Höhe des Kantonsbeitrages und legt den
+die Art und die Finanzierung des Ausgleichs der unterschiedlichen Vermögensverhältnisse bei den sich zusammenschliessenden Gemeinden gemäss Artikel
+148 Absatz 1. Sie bestimmt namentlich die Höhe des Kantonsbeitrages und legt den
 Höchstbetrag fest, der einer zusammengeschlossenen Gemeinde nach Artikel 148
 Absatz 1 unter dem Titel des Ausgleichs unterschiedlicher Vermögensverhältnisse
 zukommen kann.
@@ -2602,7 +2605,7 @@ zukommen kann.
 es um die Anpassung der von ihr im Jahre 2006 festgelegten Beiträge an die Verhältnisse am 31. Dezember 2010 geht.
 3 Diese Bestimmung tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
-87
+93
 
 Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
@@ -2613,54 +2616,12 @@ Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
 
 Kantonsverfassungen
 
-Anhang
+Anhang94
 
-Verzeichnis der Ortsgemeinden und der Tagwen
-Bilten
-Mühlehorn
-Obstalden
-Filzbach
-Niederurnen
-Oberurnen
-Näfels
-Mollis
-Netstal
-Riedern
+Verzeichnis der Gemeinden
+Glarus Nord
 Glarus
-Ennenda
-Mitlödi
-
-Sool
-Schwändi
-Schwanden
-Luchsingen
-Haslen
-Betschwanden
-Rüti
-Braunwald
-Linthal (bestehend aus den Tagwen Dorf,
-Matt und Ennetlinth)
-Engi
-Matt
-Elm
-
-Verzeichnis der Schulgemeinden
-Mühlehorn
-Obstalden
-Filzbach
-Niederurnen
-Näfels-Berg
-Mollis
-Netstal
-Glarus-Riedern
-
-Mitlödi
-Schwanden
-Haslen, Leuggelbach, Nidfurn
-Rüti
-Braunwald
-Linthal
-Sernftal
+Glarus Süd
 
 Verzeichnis der Kirchgemeinden
 A. Evangelisch-reformierte Kirchgemeinden
@@ -2683,11 +2644,16 @@ B. Römisch-katholische Kirchgemeinden
 Niederurnen
 Oberurnen
 Näfels
+
+94
+
 40
 
 Netstal
 Glarus-Riedern-Ennenda
 Glarner Hinterland-Sernftal
+
+Stand am: 8. Juni 2010, in Kraft seit 1. Januar 2011.
 
 Glarus
 
@@ -2695,7 +2661,8 @@ Glarus
 
 Sachregister
 Die Zahlen verweisen auf Artikel der Verfassung
-Abgaben 50, 1173
+
+Abgaben 50
 Altersbetreuung, stationäre 332
 Amtsblatt 62, 63, 65
 Amtsdauer 78, 154
@@ -2714,15 +2681,14 @@ Aufsicht (Oberaufsicht)
 – Fürsorgewesen 29, 151
 – Gesundheitswesen 32
 – Gewässer 24
-– Alters- und Pflegeheime 33
+– Spitäler und Heime 33
 – Schul- und Bildungswesen 37
 – Sonderschulen und Erziehungsheime 39
 – Sozialwesen 26
 – des Landrates über
 – Gerichte 82
-– Kantonalbank 91
 – Regierung 82, 91
-– Sachversicherung 91
+– Sachversicherung 482, 91
 – Verwaltung 82
 – des Obergerichtes über
 – Kantonsgericht 114
@@ -2788,21 +2754,21 @@ Finanzordnung
 – Gebühren 50
 – Haushalt 52
 – Planung 52, 90, 100
-– Steuerfuss 69
 
 41
 
 131.217
+– Steuerfuss 69
 – Steuern 50
 – Steuerpflicht 51
 – Voranschlag und Rechnung 53, 62, 90,
-100, 1173
-Finanzplanung 52 4, 90 a, 100 a, 117 3
+100
+Finanzplanung 52, 90a, 100a
 Fraktionen 84
 Fürsorge 28, 151, 153; Anhang
-Gebäudeversicherung 48
+Gebäudeversicherung 481
 Gemeinden
-– Arten 122ff.
+– Arten und Aufgaben 122ff.
 – Aufsicht 120
 – Ausgaben 131
 – Autonomie, (Selbständigkeit) 115, 119
@@ -2816,7 +2782,7 @@ Gemeinden
 – Organe 128
 – Organisation 128ff.
 – Ortsgemeinde 148ff.
-– Parlament 128 3
+– Parlament 1283
 – Rechnung 131
 – Rechtsschutz 121
 – Referendum, fakultatives 133
@@ -2843,19 +2809,17 @@ Gerichte
 – Verwaltungsgericht 113, 120
 – Verwaltungskommission 114
 – Zuständigkeiten und Organisation 114
-Geschworene, eidgenössische
-– Wahl 88
 Gesundheitswesen
 – Allgemeines 32
-– Alters- und Pflegeheime 33
-– Krankenversicherung 32
+– Spitäler und Heime 33
+– Krankenversicherung 324
 – Spitäler 33
+– Sport 41
 
 42
 
 Kantonsverfassungen
 
-– Sport 41
 Gewässer s. Bauwesen
 Glaubens- und Gewissensfreiheit 6
 Grenzänderungen, von Gemeinden 118
@@ -2872,7 +2836,7 @@ Jugendanwaltschaft
 – Strafrechtspflege 110
 – Wahl 88
 Jugendarbeit 40
-Kantonalbank 49, 91
+Kantonalbank 49
 Kantonsbürgerrecht s. Bürgerrecht
 Kantonsspital 33
 Kantonsverfassung
@@ -2884,11 +2848,12 @@ Kantonsverfassung
 – Aufhebung bisherigen Rechts 142
 – Inkrafttreten 141
 – Übergangsrecht 143–146
+Kinderhorte 38
 Kirchen- und Kultusfreiheit 7
 Kirchenrat 128
 Kirchgemeinde 127, 128
 Kommissionen 84, 88, 104, 131
-Kompetenzstreitigkeiten 91
+Kompetenzstreitigkeiten 91g
 Konkordate und Verträge
 – Kompetenz der Gemeinden 131, 133
 – Kompetenz des Landrates 89
@@ -2903,11 +2868,11 @@ Landammann
 – Stellung und Aufgabe 96
 – Unvereinbarkeiten 75
 – Wahl 68, 97
-Landeskirchen 135
-– Autonomie 136
 
 Glarus
 
+Landeskirchen 135
+– Autonomie 136
 – Steuern 137
 – Stimm- und Wahlrecht 136
 Landesstatthalter
@@ -2922,7 +2887,7 @@ Landrat
 – Informationsrechte 86a
 – Kommissionen und Fraktionen 84
 – Kompetenzdelegation 93, 154
-– Landratsverordnung 86
+– Landratsverordnungen 86
 – Rechtsetzung 89
 – Sachbefugnisse 91
 – Sitzungen 85, 87
@@ -2955,16 +2920,19 @@ Memorialsanträge 58, 59
 Militär
 – Kompetenzen des Landrates 88, 91
 – Wahl der Kommandanten 88
+Musikunterricht
+– Förderung des ausserschulischen 37
 Niederlassungsfreiheit 13
 Notrecht 81, 89, 99
-Obergerichtskommission 112
-Öffentliche Ordnung 25, 91
-Ortsgemeinde 1173, 122, 126a, 1282,
-149, 150, 151; Anhang
-Persönliche Freiheit 5
+Öffentlich-rechtliche Körperschaften
+18, 50, 52, 113, 127, 135–137
 
 131.217
 
+Öffentliche Ordnung 25, 91
+Ortsgemeinde 122, 1282, 149, 150, 151;
+Anhang
+Persönliche Freiheit 5
 Petitionsrecht 60
 Politische Rechte
 – Antragsrecht zuhanden der Stimmberechtigten 129
@@ -2991,34 +2959,36 @@ Rechtspflege
 Rechtsschutz
 – Akteneinsicht 16
 – Begründungspflicht 16
-– gegenüber Gemeinden und Zweckverbänden 121
+– gegen letztinstanzliche Verfügungen,
+Beschlüsse und Erlasse von Organen
+der Gemeinden und Zweckverbänden
+121
 – rechtliches Gehör 16
 – Rechtsmittelbelehrung 16
 – unentgeltliche Rechtspflege 16
 – verfassungsmässiger Richter 16
-Rechtsweggarantie, in öffentlichrechtlichen Angelegenheiten 59 2, 113 1
+Rechtsweggarantie, in öffentlich-rechtlichen Angelegenheiten 592, 1131
 Referendum, fakultatives 133
 Regierungsrat
 – Amtsdauer und Wiederwahl 78
 – Finanzbefugnisse 100
-– Kollegialsystem 95
+– Kollegial- und Departementalsystem
+95
 – Kompetenzdelegation 103
 – Landammann s. dort
 – Landesstatthalter s. dort
 – Mitwirkung im Landrat 87
 – Rechtsetzung 99
-– Sachbefugnisse 101
 – Stellung und Aufgabe 94
-– Unvereinbarkeiten 75
-– Wahl 71
-– Wahlbefugnisse 98
-– Zuständigkeiten 147, 153
-Rekurskommissionen 113
 
 43
 
 131.217
-
+– Unvereinbarkeiten 75
+– Wahl 71
+– Wahlbefugnisse 98
+– Zuständigkeiten 101, 147, 153
+Rekurskommissionen 113, 114
 Richter
 – Amtsdauer und Wiederwahl 78
 – Unvereinbarkeiten 75
@@ -3027,20 +2997,21 @@ Rückwirkungsverbot 19
 Sachen (öffentliche) s. Bauwesen
 Schiedsgericht 109
 Schul- und Bildungswesen
+– Aufsicht 37
 – Berufsbildung 37
 – Berufsschule 37
 – Erwachsenenbildung 40
 – Erziehungsheime 39
 – Kantonsschule 37
-– Kindergärten und -horte 38
+– Kinderhorte 38
 – Musikunterricht 37
 – Privatschulen 36
-– Schulgemeinde 1173, 126a, 1282, 149
+– Schulgemeinde 1282, 149
 – Schulpflicht 35
 – Sonderschulen 39
 – Stipendien 37
 – Unentgeltlichkeit 35
-– Volksschule 37
+– Volksschule 35
 Sonderschulen 39
 Soziale Sicherheit 26, 27
 Sozialwesen
@@ -3050,9 +3021,9 @@ Sozialwesen
 – Ausländer 30
 – Fürsorgegemeinde 151
 – Schutz der Arbeitnehmer 28
-– Sicherheit 26
+– Soziale Sicherheit und Wohlfahrt 26
 – Sozialhilfe 29
-– Versicherung 27
+– Sozialversicherungen 27
 – Vormundschaftswesen 29, 152
 – Wohnungsbau 31
 Staat
@@ -3067,17 +3038,18 @@ Staatsanwalt
 Staatsgewalt
 – Ausübung 1
 – Beschränkung 2
+
+44
+
+Kantonsverfassungen
+
+– Haftung 18
 – Trennung 73
 Staatskanzlei 103
 Ständerat
 – Amtsdauer und Wiederwahl 78
 – Unvereinbarkeiten 75
 – Wahl 72
-
-44
-
-Kantonsverfassungen
-
 Standesinitiative 92
 Standesreferendum 92
 Steuerfuss (Festsetzung)
@@ -3086,22 +3058,20 @@ Steuern 50
 Stimmrecht
 – auf Gemeindeebene 57
 – auf Kantonsebene 57
-– Stimmrechtsalter 561
+– Voraussetzungen des Stimmrechts 56
 Strafgerichtskommission 108
 Strafkammer 108
 Strafrecht
-– Untersuchung 16
-– Versorgung 16
-– Vollzug 16
+– Rechtsschutz 16
+– Gerichte s. dort
 Strassen s. Bauwesen
-Tagwen 1173, 126a, 150
-Truppenaufgebote 91
+Tagwen 150
+Truppen, kantonale 91
 Umweltschutz 22
 Unterrichts- und Lehrfreiheit 11
-Unterstützungspflicht, gegenseitige
-126a
 Unvereinbarkeiten 75
 Vereins- und Versammlungsfreiheit 12
+Verfahrensgarantien 16
 Verhaftung 16
 Verhörrichter
 – Aufgaben 111
@@ -3117,19 +3087,18 @@ Verwaltung, kantonale
 – Rechtspflege durch den Regierungsrat
 94, 101
 Verwandtenausschluss 76
-Volksschule 37
-Voranschlag 53, 623, 90a, 100a, 1173,
-131f
+Volksschule 35
+Voranschlag 53, 623, 90a, 100a, 131f
 Vormundschaftsbehörde 152, 153
-Vorsteherschaft 58 1, 128 1, 129 1, 130 2,
-131, 132, 133 1, 138 3, 145 1, 154
-Wählbarkeit, kantonale und kommunale
-57, 74
-Wahlkreise 70
-Wahlrecht 57
+Vorsteherschaft 581, 1281, 1291, 1302,
+131, 132, 1331, 1383, 1451, 154
 
 Glarus
 
+Wählbarkeit, kantonale und kommunale
+57, 74, 78
+Wahlkreise 70
+Wahlrecht 57
 Wahlverfahren
 – Gemeinde 130
 – Kanton 70–72
@@ -3137,15 +3106,14 @@ Wirtschaft
 – Förderung 42
 – Gebäudeversicherung 48
 – Kantonalbank 49
+
+131.217
 – Landwirtschaft 44
 – Polizei 43
 – Regalrechte 47
 – Verkehr und Energie 46
 – Waldwirtschaft 45
 – Wirtschaftsfreiheit 15
-
-131.217
-
 Zivilkammer 108
 Zweckverbände 116, 131
 – Aufsicht 120
