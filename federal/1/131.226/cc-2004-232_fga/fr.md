@@ -4,8 +4,8 @@ sr: "131.226"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/232_fga"
 title: "Constitution du Canton des Grisons, du 14 septembre 2003"
 lang: "fr"
-version: "2008-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20080306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-232_fga-20080306-fr-pdf-a.pdf"
+version: "2010-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20100608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-232_fga-20100608-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du Canton des Grisons
-Acceptée par le peuple le 18 mai 2003/14 septembre 2003 (Etat le 6 mars 2008)
+du 18 mai 2003/14 septembre 2003 (Etat le 8 juin 2010)
 
 Nous, peuple du Canton des Grisons,
 conscients de notre responsabilité devant Dieu ainsi qu’envers les personnes et la
@@ -54,8 +54,8 @@ Langues
 
 canton. Elles ont la même valeur juridique.
 
-Acceptée en votation populaire du 18 mai et 14 sept. 2003. Garantie par l’Ass. féd. le 15 juin
-2004 (FF 2004 3437 art. 1 993).
+Acceptée en votation populaire du 18 mai et 14 sept. 2003. Garantie par l’Ass. féd.
+le 15 juin 2004 (FF 2004 3437 art. 1 993).
 1
 
 Les textes originaux sont publiés, sous le même chiffre, dans les éditions allemande et italienne
@@ -683,8 +683,8 @@ Grâce
 Le Grand Conseil tranche les recours en grâce. Le législateur peut
 déléguer cette compétence au Gouvernement.
 
-Accepté en votation populaire du 26 sept. 2004. Garantie par l’Ass. féd. le 6 oct. 2005 (FF
-2005 5625 art. 1, ch. 5 2715).
+Accepté en votation populaire du 26 sept. 2004. Garantie par l’Ass. féd. le 6 oct. 2005
+(FF 2005 5625 art. 1, ch. 5 2715).
 
 131.226
 
@@ -946,6 +946,7 @@ et juridiction
 pénale
 
 8
+9
 
 14
 
@@ -960,10 +961,12 @@ les tribunaux de district;
 
 3.
 
-les présidents ou présidentes de cercle.
+…9
 
 Accepté en votation populaire du 26 nov. 2006. Garantie par l’Ass. féd. le 6 mars 2008
 (FF 2008 2273 art. 1, ch. 8, 2007 7197).
+Abrogé en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 8 juin 2010
+(FF 2010 3977 art. 1 ch. 5 1955).
 
 131.226
 
@@ -990,7 +993,7 @@ politiques ou du principe de la primauté du droit de rang supérieur;
 
 de recours pour violation de l’autonomie des communes, des
 cercles, d’autres corporations de droit public ou des Eglises
-reconnues par l’Etat. 9
+reconnues par l’Etat. 10
 
 3 Dans le cadre de la procédure devant la juridiction constitutionnelle,
 
@@ -1028,7 +1031,7 @@ cantonale
 
 Art. 59
 
-9
+10
 
 présenter une initiative cantonale à l’Assemblée.
 
@@ -1174,6 +1177,7 @@ Bernina (cercles de Brusio et Poschiavo);
 
 Hinterrhein (cercles d’Avers, Domleschg, Rheinwald, Schams
 et Thusis);
+
 17
 
 Constitutions cantonales
@@ -1681,12 +1685,6 @@ droit privé
 
 Les autres communautés religieuses relèvent du droit privé.
 
-25
-
-Constitutions cantonales
-
-131.226
-
 IX. Révision de la Constitution cantonale
 Art. 101
 Révision totale
@@ -1696,6 +1694,13 @@ partielle
 1 La Constitution cantonale peut être révisée en tout temps, totalement
 
 ou partiellement.
+
+25
+
+Constitutions cantonales
+
+131.226
+
 2 La révision partielle peut porter sur une disposition isolée ou sur
 
 plusieurs dispositions ayant un rapport entre elles.
@@ -1749,17 +1754,18 @@ tes, les dispositions suivantes de la Constitution du Canton des Grisons du 2 oc
 Art. 27, al. 1 et 2:
 1 Pour les assister dans le traitement des questions importantes
 
-relevant des domaines de l’éducation et de la santé, les dépar26
+relevant des domaines de l’éducation et de la santé, les départements se voient adjoindre, pour chacun de ces domaines, une
+commission désignée par le Gouvernement.
+2 La Commission de l’éducation est composée de neuf mem-
+
+bres, la Commission de la santé de cinq. Le chef du département préside la commission d’office. Les autres membres de
+
+26
 
 131.226
 
 Grisons
 
-tements se voient adjoindre, pour chacun de ces domaines, une
-commission désignée par le Gouvernement.
-2 La Commission de l’éducation est composée de neuf mem-
-
-bres, la Commission de la santé de cinq. Le chef du département préside la commission d’office. Les autres membres de
 la commission sont nommés pour une durée de quatre ans, renouvelable.
 2.
 
@@ -1810,12 +1816,6 @@ adaptations doivent être entreprises sans délai.
 
 pondant aux adaptations de la législation exigées par la présente
 Constitution dans un délai de trois ans à compter de l’entrée en vigueur de cette dernière.
-
-27
-
-Constitutions cantonales
-
-131.226
 Art. 105
 Autorités
 administratives
@@ -1825,6 +1825,11 @@ et judiciaires
 
 et judiciaires restent en fonction jusqu’à la fin de leur période de
 fonction:
+27
+
+Constitutions cantonales
+
+131.226
 1.
 
 la période de fonction des membres du Grand Conseil et de
@@ -1872,29 +1877,28 @@ et de référendums annoncés à la Chancellerie d’Etat avant l’adoption
 de la présente Constitution sont déterminés en vertu de l’ancien droit.
 2 Les objets adoptés par le Grand Conseil à l’entrée en vigueur de la
 
-présente Constitution cantonale doivent être soumis au peuple
-conformément à l’ancien droit.
+présente Constitution cantonale doivent être soumis au peuple conformément à l’ancien droit.
 3 Les
 
 initiatives populaires demandant une révision partielle de la
 Constitution du 2 octobre 1892 qui sont déposées avant l’adoption de
 la nouvelle Constitution sont transformées par le Grand Conseil en
 projets de révision partielle de la nouvelle Constitution cantonale.
-
-28
-
-131.226
-
-Grisons
-
 Art. 107
+
 Syndicats
 régionaux
+
+28
 
 1 Les organisations régionales de coopération intercommunale qui, à
 
 l’entrée en vigueur de la nouvelle Constitution cantonale, n’ont pas
 encore le statut de syndicat régional au sens de cette dernière, sont
+
+Grisons
+
+131.226
 considérées comme des syndicats régionaux jusqu’au 31 décembre
 2006.
 2 La direction de ces organisations a jusqu’au 31 décembre 2004 pour
@@ -1904,363 +1908,736 @@ constitution d’un syndicat régional.
 
 29
 
-Constitutions cantonales
-
 131.226
 
-Table des matières
-I. Dispositions générales et principes de l’activité de
-l’Etat
-Le Canton des Grisons
-Rapports avec la Confédération, les cantons et l’étranger
-Langues
-Séparation et équilibre des pouvoirs
-Etat fondé sur le droit
-Responsabilité individuelle et sociale
+Constitutions cantonales
 
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-Art. 5
-Art. 6
-
-II. Droits fondamentaux et buts sociaux
-Droits fondamentaux et buts sociaux
-Garanties de procédure et protection juridique
-
-Art. 7
-Art. 8
-
-III. Droits politiques
-1. Généralités
-Droit de vote et d’éligibilité
-Principes en matière d’élections et de votations
-Personnes et autorités élues par le peuple
-
-Art. 9
-Art. 10
-Art. 11
-
-2. Initiative populaire
-Objet
-Forme
-Irrecevabilité
-Procédure
-
-Art. 12
-Art. 13
-Art. 14
-Art. 15
-
-3. Référendum
-Référendum obligatoire
-Référendum facultatif
-Droit d’urgence
-Questions de principe et variantes
-
-Art. 16
-Art. 17
-Art. 18
-Art. 19
-
-4. Partis politiques
-Statut
+Index des matières
+Les chiffres renvoient aux articles et divisions d’articles de la constitution
+Administration cantonale
+– départements 49
+– direction et surveillance 43
+– haute surveillance 33
+– surveillance 22, 30, 33, 47, 50, 52, 67,
+74, 83, 97, 99 v. aussi Surveillance,
+Autorités, Canton
+– Tribunal administratif v. Tribunaux
+Age
+– comme condition du droit de vote 9
+Aide humanitaire 92
+Aménagement du territoire 80–82
+Arrêts
+– actes normatifs restant en vigueur 103
+– comme objet d’une initiative 12, 13
+– comme objet d’un référendum 16–19
+– du Gouvernement 38, 48
+– du Grand Conseil 34, 35, 42, 44, 101,
+102
+– finances 35, 93
+– lois et arrêtés fédérales 58
+Autorités
+– autorité collégiale 38
+– autorités de la commune v. Communes
+– autorités judiciaires 51, 56
+– bonne foi 5
+– cantonales, éligibilité 21
+– collaboration 4
+– compétence 103
+– destitution 21
+– Gouvernement 21–25, 33–34, 36, 38–
+50, 58, 59, 74, 103, 104
+– Grand Conseil 11, 14, 16, 18, 19, 21–
+25, 27–37, 30, 42, 44, 46–52, 58, 59,
+68, 70, 97, 101, 102, 104–106
+– incompatibilités 22
+– information 25
+– justice v. Tribunaux
+– organisation et tâches 31
+– pouvoir législatif du peuple 10, 11,
+12–15, 16–18
+– responsabilité 24, 26
+Budget
+– du Tribunal cantonal e Tribunal
+administratif 51a
+– fixation par le Grand Conseil 35
+– approbation par le Gouvernement 46
+– référendum facultatif 17
+Bourgeoisies 60, 61
 
 30
 
-Art. 20
-
-131.226
+Canton
+– en général 1, 21, 22, 30
+– administration cantonale v. Administration cantonale
+– collaboration 2, 47
+– conventions intercantonales 17, 32,
+45
+– compétences fiscales 94
+– Constitution cantonale
+– ancienne 102, 103
+– révision 12, 13, 16, 101
+– coopération transfrontalière 92
+– conventions intercantonales ou internationales 16, 17, 32, 45
+– droit cantonal 43, 60, 65, 72, 74, 99
+– droit de vote et d’éligibilité 9
+– Eglises. haute surveillance du Canton
+99
+– initiative cantonale 59
+– langues officielles 3
+– péréquation financière 96
+– référendum cantonal 58
+– rapports avec la Confédération, les
+cantons et l’étranger 2
+– répartition des tâches entre le Canton
+et les communes 31, 64
+– représentation d’intérêts 41
+– représentation par le Gouvernement 42
+– responsabilité de l’Etat 26
+– tâches
+– principes 75, 76, 77
+– aménagement du territoire 80
+– culture et recherche 90
+– eaux 83
+– éducation 89
+– famille 88
+– infrastructure 82
+– intégration 86
+– langues 3
+– loisirs et sports 91
+– politique économique 84
+– protection de la nature et du patrimoine 81
+– protection de l’environnement 81
+– régales et monopoles 85
+– santé 87
+– sécurité et ordre publics 79
+– soutien de partis politiques 20
+– territoire cantonal
+– division du 68
+– circonscription électorale 39, 57
+– transfert de fonctions
 
 Grisons
 
-IV. Autorités et tribunaux
-1. Généralités
-Eligibilité
-Incompatibilités
-Durée de fonction
-Immunité
-Information
-Responsabilité de l’Etat
+– à d’autres organismes chargés de
+tâches publiques 50
+– aux cercles 70
+– aux syndicats régionaux 72
+– Tribunal cantonal
+– compétences législatives 51a3
+– élections 36
+– finances 51a1
+– juridiction civile et juridiction pénale 54
+– participation aux délibérations du
+Grand Conseil 51a2
+– surveillance par le Grand Conseil
+33, 52
+– surveillance sur la justice 52
+Catastrophe protection en cas de 79
+Chancellerie 49
+Cercles
+– assemblées de cercles 10
+– autonomie 55
+– circonscription électorale 27, 39, 57
+– collaboration 76
+– communes du cercle 103
+– conseil du cercle 103
+– division du territoire cantonal 68
+– impôts de cercle 103
+– langues officielles 3
+– organes 73
+– organisation et surveillance 73, 74
+– président ou présidente de cercle
+– élection 11
+– période de fonction 105
+– responsabilité de l’Etat 26
+– statut et tâches 70–72
+– surveillance par le Gouvernement 74
+– transfert de fonctions aux syndicats
+régionaux 72
+Collaboration
+– autorités 4
+– internationale 92
+– nationale 2
+Commissions
+– de l’éducation et de la santé 103
+– des départements 103
+– du Grand Conseil 24, 36
+– de justice 105
+Communes
+– autonomie communale 55, 65
+– bourgeoisies 61
+– communes politiques 60
+– coopération intercommunale 62–64, 67
+– double imposition par les communes
+95
+– droit de vote aux personnes de nationalité étrangère 94
+– droit d’initiative 12
+– fusion 63, 64
 
-Art. 21
-Art. 22
-Art. 23
-Art. 24
-Art. 25
-Art. 26
+131.226
+– landsgemeinde 73
+– organes 66
+– assemblée communale 10, 66
+– autorités communales 11, 66
+– exécutif communal 66
+– parlement communal 66
+– organisations et syndicats régionaux
+69, 72, 74, 107
+– paroisses 98, 99
+– péréquation financière 96
+– référendum facultatif 17
+– répartition des tâches avec le canton 31
+– responsabilité 26
+– statut et organisation 65–67
+– surveillance 67
+– tâches
+– généralités 75, 76
+– affaires sociales, intégration, santé
+et famille 86–88
+– aménagement du territoire, environnement, énergie, transports et
+communications 80–83
+– compétences fiscales 94, 103
+– économie 84, 85
+– éducation, culture et recherche,
+loisirs et sports 89–91
+– langue 3
+– sécurité et ordre publics 79
+– transfert de fonctions aux cercles 70,
+74
+Compte
+– approbation 35
+– du Tribunal cantonal e Tribunal
+administratif 51a
+– référendum facultatif 17
+Confédération
+– Assemblée fédérale
+– dépôt d’une initiative cantonale 12,
+59
+– incompatibilités 22
+– Constitution fédérale 7, 8
+– droit fédéral
+– exécution du droit fédéral sur la
+protection de l’être humain et de
+son environnement naturel 81
+– principe de la primauté du droit de
+rang supérieur 55
+– droits de participation au niveau
+fédéral
+– élections au Conseil des Etats 57
+– initiative cantonale 59
+– référendum cantonal 58
+– occupation des relations avec la
+Confédération par le Gouvernement 47
+– rapports avec la Confédération 2
+– Tribunal fédéral
+– incompatibilités 22
+Conseil des Etats 21, 57
 
-2. Le Grand Conseil
-A. Organisation
-Composition et élection
-Statut des membres du conseil
-Publicité des séances
-
-Art. 27
-Art. 28
-Art. 29
-
-B. Tâches
-Principe
-Activité législative
-Autres compétences législatives
-Surveillance et haute surveillance
-Planification
-Finances
-Elections
-Grâce
-
-Art. 30
-Art. 31
-Art. 32
-Art. 33
-Art. 34
-Art. 35
-Art. 36
-Art. 37
-
-3. Le Gouvernement
-A. Organisation
-Composition
-Election
-Présidence
-Occupation accessoire et représentation d’intérêts
-
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-
-B. Tâches
-Tâches du Gouvernement
-Direction de l’administration
-
-Art. 42
-Art. 43
 31
+
+131.226
+Conseil national 21, 57
+Conseillers d’Etat v. Gouvernement
+Constitution
+– actes normatifs restant en vigueur 103
+– adaptation de la législation 104
+– dispositions finales et transitoires 101,
+106
+– droits fondamentaux 7, 31, 55
+– élections de renouvellement et les
+élections de remplacement des
+autorités administratives et judiciaires
+105
+– entrée en vigueur, modifications et
+abrogations 102, 103
+– fédérale 8
+– juridiction constitutionnelle 552
+– projets de modifications constitutionnelles 44
+– révision totale et révision partielle 12,
+13, 16, 101
+Contre-projet 16
+Conventions
+– compétences 32, 45
+– intercantonales 16, 17, 32, 45
+– internationales 16, 17, 32, 45, 58
+– votations populaires 16, 58
+Culture 89, 90
+Délégation, du pouvoir législatif 503
+Départements 49
+Dépenses
+– compétences du Grand Conseil 35
+– dépenses administratifs des cercles 103
+– référendum facultatif 17
+– référendum obligatoire 16
+Dispositions finales 102–107
+Districts 68, 71, 74
+– division du territoire cantonal 68
+– responsabilité de l’Etat 26
+– statut juridique 71
+– surveillance par le Gouvernement 74
+– tribunaux de district 11, 54
+Division du territoire cantonal 68
+Droit(s)
+– autonomie des communes 55, 65
+– bonne foi 5
+– de vote et d’éligibilité 9, 10
+– d’urgence 18
+– Etat fondé sur le droit 5
+– fondamentaux et buts sociaux 7, 8
+– information et de consultation 28
+– initiative et référendum v. Initiative,
+référendum
+– juridiction constitutionnelle 55
+– politiques 9–19, 21, 106
+– privé
+
+32
 
 Constitutions cantonales
 
-131.226
-
-Collaboration avec le Grand Conseil
-Pouvoir de légiférer
-Finances
-Autres tâches
-Situations extraordinaires
-C. Administration
-Départements et Chancellerie d’Etat
-Autres organismes chargés de tâches publiques
-
-Art. 44
-Art. 45
-Art. 46
-Art. 47
-Art. 48
-Art. 49
-Art. 50
-
-4. Tribunaux
-Indépendance et impartialité
-Finances, droits de participation aux délibérations du
-Grand Conseil et compétences législatives
-Surveillance des autorités judiciaires
-Publicité des débats
-Juridiction civile et juridiction pénale
-Juridiction constitutionnelle et juridiction administrative
-Autres autorités judiciaires ou extrajudiciaires
-
-Art. 51
-Art. 51a
-Art. 52
-Art. 53
-Art. 54
-Art. 55
-Art. 56
-
-5. Exercice des droits de participation au niveau
-fédéral
-Conseil des Etats
-Référendum cantonal
-Initiative cantonale
-
-Art. 57
-Art. 58
-Art. 59
-
-V. Organisation du canton
-1. Communes et coopération intercommunale
-A. Types de communes
-Communes politiques
-Bourgeoisies
-B. Coopération intercommunale et fusion de communes
-Coopération intercommunale
-Fusion
-Encouragement de la coopération intercommunale et de la
-fusion des communes
-32
-
-Art. 60
-Art. 61
-Art. 62
-Art. 63
-Art. 64
-
-131.226
+– communautés religieuses 100
+– droits privés existants 85
+Eaux
+– approvisionnement 82
+– surveillance 83
+Ecclésiastiques nominations 99
+Ecole
+– Commission de l’éducation 103
+– écoles publiques 89
+– généralités v. Enseignement
+– langues aux écoles 3
+Economie
+– évolution de l’économie 93
+– encouragement 84
+Education
+– commission de l’éducation
+– élection 103
+– généralités v. Enseignement
+Égalité
+– égalité des chances 75
+– entre hommes et femmes 75
+– insertion sociale et professionnelle 86
+– personnes désavantagées en raison
+d’un handicap ou d’une maladie 86
+Eglises
+– Eglises reconnues en droit public 55,
+94, 98–100
+– autonomie 55, 99
+– compétences fiscales 94
+– paroisses 98
+– autonomie 99
+– compétences fiscales 94
+Elections
+– par le Grand Conseil
+– président ou la présidente du Gouvernement 36, 40
+– Tribunal administratif 36
+– Tribunal cantonal 36
+– par le Gouvernement 47
+– populaires
+– Conseil national et Conseil des
+Etats 11, 57
+– Gouvernement 11, 39
+– Grand Conseil 11, 27
+– tribunaux de district 11
+Eligibilité 21
+Energie 82
+Enseignement 89
+Etat
+– activité de l’Etat
+– objectifs et moyens 42
+– principes 1–5
+– responsabilité lorsque l’équité
+l’exige 26
 
 Grisons
 
-C. Statut et organisation
-Autonomie communale
-Organes
-Surveillance
+– conventions internationaux v. Conventions
+– Etat fondé sur le droit 5
+– finances 44, 46, 93–97
+– séparation et équilibre des pouvoirs 4
+– souveraineté 2, 31
+– surveillance v. Surveillance
+Exécution
+– du droit d’urgence 18
+– du droit fédéral 81
+– les lois et les ordonnances ainsi que les
+décrets 42
+Famille 88
+Finances, régime des 93–97
+Fonction officielle
+– destitution 21
+– durée de fonction
+– autorités judiciaires 23, 105
+– Conseil des Etats 23, 105
+– Gouvernement 23, 39
+– Grand Conseil 23, 105
+– présidence et vice-présidence du
+Gouvernement 39, 40
+– présidents et présidentes de cercle
+105
+– éligibilité 9
+– engagement 21
+– fonctions officielles des autorités
+judiciaires 105
+– incompatibilités 22
+– responsabilité 24, 26
+– titulaires. élection par le Grand Conseil
+36
+– titulaires. élection par le peuple 11
+Formation v. Enseignement
+Gouvernement
+– budget et compte d’Etat 46
+– collaboration avec le Grand Conseil 44
+– compétences et tâches en général 42
+– composition 38
+– conventions intercantonales ou internationales 45
+– direction de l’administration 43
+– durée de fonction 23
+– élaboration du plan financier 46
+– élection 11, 39
+– élection du président / de la présidente
+36
+– éligibilité 21
+– finances 46
+– immunité 24
+– incompatibilités 22
+– occupation accessoire et représentation
+d’intérêts 41
+– pouvoir de légiférer 45
+– présidence 36, 40
+– rapport et autres compétences 47
 
-Art. 65
-Art. 66
-Art. 67
-
-2. Cercles, districts et syndicats régionaux
-A. Subdivisions du territoire cantonal
-Districts et cercles
-Syndicats régionaux
-
-Art. 68
-Art. 69
-
-B. Statut et tâches
-Cercles
-Districts
-Syndicats régionaux
-
-Art. 70
-Art. 71
-Art. 72
-
-C. Organisation et surveillance
-Organes
-Surveillance
-
-Art. 73
-Art. 74
-
-VI. Tâches publiques
-1. Généralités
-Principes
-Compétence et coopération
-Décentralisation de l’activité de l’Etat
-Réexamen des tâches
-
-Art. 75
-Art. 76
-Art. 77
-Art. 78
-
-2. Maintien de l’ordre public
-Sécurité et ordre publics
-
-Art. 79
-
-3. Aménagement du territoire, environnement,
-énergie, transports et communications
-Aménagement du territoire
-Protection de l’environnement, de la nature et du
-patrimoine
-Infrastructure
-Cours d’eau
-
-Art. 80
-Art. 81
-Art. 82
-Art. 83
+131.226
+– responsabilité 26
+– situations extraordinaires 48
+Grand Conseil
+– approbation par le Grand Conseil
+– fusion des cercles 68
+– situations extraordinaires 48
+– arrêts
+– Constitution cantonale 101, 102
+– droit d’urgence 18
+– exécution 42
+– soumis au référendum 16–19
+– sur des initiatives 14, 15
+– budget et compte d’Etat 35
+– collaboration avec le Gouvernement
+44
+– commissions 36
+– compétences et tâches 30
+– composition 27
+– contre-projet 15, 16
+– demandes de grâce 37
+– durée de fonction 23, 105
+– élection du 11, 27, 70
+– élections par le 36, 40
+– éligibilité 21
+– finances 35
+– surveillance 97
+– immunité 24
+– incompatibilités 22
+– initiative cantonale 59
+– législation 31, 32
+– objectifs politiques et planification 34
+– participation des présidents du Tribunal cantonal et du Tribunal administratif au séances 51a2
+– pouvoir de légiférer 31, 32
+– publicité des séances 29
+– référendum cantonal 58
+– répartition des sièges 27
+– responsabilité 26
+– statut des membres du conseil 28
+– surveillance et haute surveillance 33,
+51, 52
+Grâce 37
+Impôts
+– compétences 35, 94, 103
+– double imposition 95
+– impôts communaux 65, 103
+– impôts de cercle 103
+– impôt ecclésiastique 94, 99
+– impôt sur les bénéfices 103
+– principes de l’imposition 95
+– qualité de contribuable 31
+Incompatibilités 22
+Initiative
+– cantonale 59
+– initiative privée 59
+– populaire 12–15
+– forme 13
 
 33
 
-Constitutions cantonales
-
 131.226
+– irrecevabilité 14, 106
+– objet 12, 101
+– procédure 15, 16
+Institutions autonomes
+– responsabilité 26
+Juge v. Tribunaux
+Juridiction
+– juridiction administrative 55
+– juridiction civile et juridiction pénale
+54
+– juridiction constitutionnelle 55
+– surveillance 52
+Justice. surveillance sur la 33, 51a
+Langues
+– minorités 3
+– officielles 3
+– pluralité linguistique 90
+Liberté préambule
+– Etat de droit libéral 1
+Lois
+– autorisation à l’édition des décrets 32
+– contre-projet 16
+– droit d’urgence 18
+– Etat fondé sur le droit 1, 5, 33
+– exécution par le Gouvernement 42
+– initiative populaire et référendum 12–
+19
+– législation du Grand Conseil 31, 32,
+104
+– lois fédérales
+– référendum cantonal 58
+– projets 44
+– validité limitée et efficacité 31
+– violation 55
+– sujet:
+– autorités judiciaires 56
+– bourgeoisies 61
+– communautés religieuses.
+reconnaissance 98
+– conditions d’éligibilité et conditions
+d’engagement du personnel de
+l’Etat 21
+– contributions 31
+– coopération intercommunale 62
+– dispositions transitoires 103
+– districts. statut juridique 71
+– droit de vote et d’éligibilité des
+étrangers 9
+– droits d’information et de consultation 28
+– droits politiques 73
+– fusion de communes 63
+– immunité 24
+– incompatibilités 22
+– juridiction administrative 55
+– monopoles et régales 85
 
-4. Economie
-Politique économique
-Régales et monopoles
-
-Art. 84
-Art. 85
-
-5. Affaires sociales, santé et famille
-Intégration
-Santé
-Famille
-6. Education, culture et loisirs
-Education
-Culture et recherche
-Loisirs et sports
-
-Art. 86
-Art. 87
-Art. 88
-Art. 89
-Art. 90
-Art. 91
-
-7. Coopération internationale
-Coopération transfrontalière et aide humanitaire
-
-Art. 92
-
-VII. Régime des finances
-Principes
-Compétences fiscales
-Principes de l’imposition
-Péréquation financière
-Surveillance en matière financière
-
-Art. 93
-Art. 94
-Art. 95
-Art. 96
-Art. 97
-
-VIII. Etat et Eglises
-Eglises reconnues par l’Etat et paroisses
-Autonomie
-Communautés religieuses de droit privé
-
-Art. 98
-Art. 99
-Art. 100
-
-IX. Révision de la Constitution cantonale
-Révision totale et révision partielle
-
-Art. 101
-
-X. Dispositions finales
-Entrée en vigueur
-Actes normatifs restant en vigueur
-Adaptation de la législation
-Autorités administratives et judiciaires
 34
 
-Art. 102
-Art. 103
-Art. 104
-Art. 105
+Constitutions cantonales
 
-131.226
+– occupation accessoire des juges 51,
+105
+– organes communales 66
+– organisation et tâches des autorités
+et des tribunaux 31
+– péréquation financière 96
+– planification financière et matières
+fiscales 35, 94, 99
+– pouvoirs électorales des autorités
+11, 36
+– prestations de l’Etat 31
+– publicité des débats des tribunaux.
+exceptions 53
+– recours en grâce 37
+– répartition des tâches entre le Canton et les communes 31, 76
+– représentation d’intérêts 41
+– représentation d’intérêts 41
+– responsabilité de l’Etat. exceptions
+26
+– restrictions des droits fondamentaux
+31
+– situations extraordinaires 48
+– suppléance au Grand Conseil 27
+– surveillance
+– cercles, districts et syndicats régionaux 74
+– communes 67
+– transfert de tâches 31
+Monopoles 85
+Ordonnances ou décrets sans base
+légale 48
+Ordre publique 47, 79
+Paroisses v. Eglises
+Partis politiques 20
+Péréquation financière 96
+Personnel de l’Etat
+– éligibilité et engagement 21
+– incompatibilités 22
+– responsabilité 26
+– surveillance 33, 47, 50
+Planification financière
+– compétences du Grand Conseil 34, 35
+– compétences du Gouvernement 34, 46
+Planification des objectifs politiques 34
+Pouvoir électoral du peuple 11
+Privés
+– agir de manière conforme aux règles
+de la bonne foi 5
+– collaboration avec le secteur privé 76
+– cours d’eau 83
+– droit privé v. Droit privé
+– initiative 75
+Protection de l’environnement 81, 82
 
 Grisons
 
-Droits politiques
-Syndicats régionaux
+Public / Publique
+– constructions et installations 864
+– droit public
+– Eglises reconnues 98
+– litiges de 55
+– syndicats régionaux régis par le 26,
+60, 70, 72
+– eaux 83
+– écoles 89
+– fonds 93
+– infrastructure 82
+– intérêt 5, 76, 85
+– ordre 47, 79
+– santé 87
+– sécurité 48, 79
+– tâches
+– autres organismes chargés 31, 33,
+50
+– exécution 75–77
+– réexamen 78
+– transport 82
+Publicité
+– des débats des autorités
+judiciaires 53
+– des séances du Grand Conseil 29
+– information du public 25
+Rapport
+– du Gouvernement 47
+– du Tribunal cantonal et du Tribunal
+administratif 51a1
+Recherche 90
+Recours
+– contre décisions des autorités 55
+– contre la décision de l’irrecevabilité
+d’une initiative populaire 14
+Referendum
+– cantonal 58
+– demande d’un référendum
+– contre des lois cantonales 12, 17,
+101
+– contre des lois et arrêtés fédérales
+58
+– facultatif 17, 18
+– obligatoire 16
+– référendum financière v. Référendum
+financière
+Référendum financière
+– facultatif 17
+– obligatoire 16
+Régales 85
+Religion v. Eglises
+Responsabilité de l’Etat 26
+Responsabilité individuelle et sociale 6
+Révision v. Constitution
+Routes v. Transport
 
-Art. 106
-Art. 107
+131.226
+
+Santé publique 87
+– Commission de la santé 103
+– intégration 86
+Secret professionnel 28
+Sécurité et ordre publique 47, 48, 79
+Séparation et équilibre des pouvoirs 4
+Situations extraordinaires 48
+Social
+– famille 88
+– intégration 86
+Souveraineté v. Etat
+Sports et loisirs 91
+Surveillance (haute surveillance)
+– autorité de surveillance. incompatibilités 22
+– du Canton
+– eaux 83
+– paroisses 99
+– du Grand Conseil
+– autorité de surveillance suprême 30
+– en matière financière 97
+– Gouvernement 33
+– justice 52
+– du Gouvernement
+– cercles, districts et syndicats régionaux 74
+– communes 67
+– organismes chargés de tâches publiques 47, 50
+– du Tribunal cantonal
+– justice en matière civile et pénale
+52
+Syndicats régionaux 69, 72, 74, 107
+Taux d’imposition 17, 103
+Télécommunications 82
+Traités de l’Etat v. Conventions
+Transports publics 82
+Tribunaux
+– autres autorités judiciaires ou extrajudiciaires 56
+– circonscriptions de juridiction 71
+– compte annuel 51a
+– durée de fonction 23, 105
+– élection des membres
+– tribunaux de district 11
+– Tribunal cantonal et Tribunal administratif 36
+– éligibilité 21
+– incompatibilités 22
+– indépendance et impartialité 51
+– information 25
+– juridiction 54, 55
+– occupation accessoire des juges 51,
+105
 
 35
 
 131.226
+– organisation des tribunaux, administration 312, 51
+– projet de budget 51a
+– publicité des débats 53
+– rapport de gestion annuel 51a
+– séparation et équilibre des pouvoirs 4
+– surveillance de la justice 52
+– suspension et destitution 213
+– Tribunal administratif
+– élection 36
+– finances 51a1
+– juridiction constitutionnelle et administrative 55
+– législation 51a3
+– participation aux séances du Grand
+Conseil 51a2
+– recevabilité des initiatives 14
+– surveillance par le Grand Conseil
+33, 52
+– Tribunal cantonal
+– élection 36
+– finances 51a1
+– juridiction civile et pénale 54
 
 36
 
 Constitutions cantonales
+
+– surveillance par le Grand Conseil
+33, 52
+– surveillance sur tous les domaines
+de la justice 52
+– tribunaux de district
+– élection 11
+– juridiction civile et pénale 54, 71
+Votation
+– dans le Grand Conseil 28
+– droit de vote 9, 10
+– élections v. Elections
+– initiative et référendum 12–19, 101
+– majoritaire
+– du Conseil des Etats 57
+– du Gouvernement 39
+– du Grand Conseil 27
+– principes 10
+– procédure 15
+– sur les lois 58, 59
+– variantes 19
+Vote v. Votations
