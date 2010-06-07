@@ -4,2534 +4,1880 @@ sr: "131.225"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/258_fga"
 title: "Verfassung des Kantons St. Gallen, vom 10. Juni 2001"
 lang: "de"
-version: "2008-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258_fga/20080306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258_fga-20080306-de-pdf-a.pdf"
-format: "pdf"
+version: "2010-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258_fga/20100608/de/xml/fedlex-data-admin-ch-eli-cc-2002-258_fga-20100608-de-xml-3.xml"
+format: "akn"
 ---
 
-Verfassung
-des Kantons St. Gallen
-
 131.225
 
-vom 10. Juni 2001 (Stand am 6. März 2008)
+Verfassung <br>des Kantons St. Gallen
 
-Im Bewusstsein unserer Verantwortung vor Gott für die menschliche Gemeinschaft
-und die gesamte Schöpfung wollen wir Sankt Gallerinnen und Sankt Galler
+vom 10. Juni 2001 (Stand am 8. Juni 2010)[^1]
+
+Im Bewusstsein unserer Verantwortung vor Gott für die menschliche Gemeinschaft und die gesamte Schöpfung wollen wir Sankt Gallerinnen und Sankt Galler
+
 unser geschichtlich gewachsenes Staatswesen in Freiheit und Recht gestalten,
-uns für das Wohl der Einzelnen und der Gemeinschaft in Solidarität und Toleranz
-einsetzen,
+
+uns für das Wohl der Einzelnen und der Gemeinschaft in Solidarität und Toleranz einsetzen,
+
 an der Bewahrung des Friedens mitwirken.
-Im Wissen um die Grenzen aller staatlichen Macht geben wir uns die folgende
-Verfassung:1
 
-I. Allgemeine Bestimmungen
-Art. 1
-Kanton
-St. Gallen
+Im Wissen um die Grenzen aller staatlichen Macht geben wir uns die folgende <br>Verfassung:
 
-1 Der Kanton St. Gallen ist ein Gliedstaat der Schweizerischen Eidge-
+# I. Allgemeine Bestimmungen
 
-nossenschaft.
-2 Er ist ein auf christlich-humanistischer Grundlage gewachsener frei-
+## Kanton <br>St. Gallen
 
-heitlicher, demokratischer und sozialer Rechtsstaat.
-3 Er arbeitet aktiv mit dem Bund, mit anderen Kantonen und mit dem
+###### Art. 1
 
-Ausland zusammen.
-4 Hauptstadt ist St. Gallen.
+<sup>1</sup> Der Kanton St. Gallen ist ein Gliedstaat der Schweizerischen Eidgenossenschaft.
 
-II. Grundrechte und Grundpflichten sowie Grundsätze
-rechtsstaatlichen Handelns
-1. Grundrechte
-Art. 2
-Grundrechte
-a. nach Bundesverfassung
+<sup>2</sup> Er ist ein auf christlich-humanistischer Grundlage gewachsener freiheitlicher, demokratischer und sozialer Rechtsstaat.
+
+<sup>3</sup> Er arbeitet aktiv mit dem Bund, mit anderen Kantonen und mit dem Ausland zusammen.
+
+<sup>4</sup> Hauptstadt ist St. Gallen.
+
+# II. Grundrechte und Grundpflichten sowie Grundsätze <br>rechtsstaatlichen Handelns
+
+## 1. Grundrechte
+
+### Grundrechte
+
+#### a. nach Bundesverfassung
+
+###### Art. 2
 
 Die Grundrechte sind nach Massgabe der Bundesverfassung gewährleistet, namentlich:
-a.
 
-1
+- a. Achtung und Schutz der Menschenwürde;
+- b. Rechtsgleichheit, Schutz vor jeder Diskriminierung sowie Gleichstellung von Frau und Mann;
+- c. Schutz vor Willkür sowie Wahrung von Treu und Glauben;
+- d. Recht auf Leben und auf persönliche Freiheit, insbesondere auf körperliche und geistige Unversehrtheit;
+- e. Anspruch von Kindern und Jugendlichen auf Schutz und Förderung;
+- f. Recht auf Hilfe in Notlagen;
+- g. Schutz der Privatsphäre, einschliesslich Schutz vor Missbrauch persönlicher Daten;
+- h. Recht auf Ehe und Familie;
+- i. Glaubens- und Gewissensfreiheit;
+- j. Meinungs- und Informationsfreiheit;
+- k. Medienfreiheit;
+- l. Sprachenfreiheit;
+- m. Anspruch auf ausreichenden und unentgeltlichen Grundschulunterricht;
+- n. Freiheit der wissenschaftlichen Lehre und Forschung;
+- o. Kunstfreiheit;
+- p. Versammlungsfreiheit;
+- q. Vereinigungsfreiheit;
+- r. Niederlassungsfreiheit für Schweizerinnen und Schweizer;
+- s. Schutz von Schweizerinnen und Schweizern vor Ausweisung, Auslieferung sowie Ausschaffung;
+- t. Eigentumsgarantie;
+- u. Wirtschaftsfreiheit;
+- v. Koalitionsfreiheit der Sozialpartner und ihrer Organisationen;
+- w. Petitionsrecht;
+- x. freie Willensbildung und unverfälschte Stimmabgabe in Ausübung der politischen Rechte.
 
-Achtung und Schutz der Menschenwürde;
+#### b. nach Kantonsverfassung
 
-Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
-vom 13. Juni 2002 (BBl 2002 4471 1869).
-
-1
-
-131.225
-
-Kantonsverfassungen
-
-b.
-
-Rechtsgleichheit, Schutz vor jeder Diskriminierung sowie
-Gleichstellung von Frau und Mann;
-
-c.
-
-Schutz vor Willkür sowie Wahrung von Treu und Glauben;
-
-d.
-
-Recht auf Leben und auf persönliche Freiheit, insbesondere
-auf körperliche und geistige Unversehrtheit;
-
-e.
-
-Anspruch von Kindern und Jugendlichen auf Schutz und Förderung;
-
-f.
-
-Recht auf Hilfe in Notlagen;
-
-g.
-
-Schutz der Privatsphäre, einschliesslich Schutz vor Missbrauch persönlicher Daten;
-
-h.
-
-Recht auf Ehe und Familie;
-
-i.
-
-Glaubens- und Gewissensfreiheit;
-
-j.
-
-Meinungs- und Informationsfreiheit;
-
-k.
-
-Medienfreiheit;
-
-l.
-
-Sprachenfreiheit;
-
-m. Anspruch auf ausreichenden und unentgeltlichen Grundschulunterricht;
-n.
-
-Freiheit der wissenschaftlichen Lehre und Forschung;
-
-o.
-
-Kunstfreiheit;
-
-p.
-
-Versammlungsfreiheit;
-
-q.
-
-Vereinigungsfreiheit;
-
-r.
-
-Niederlassungsfreiheit für Schweizerinnen und Schweizer;
-
-s.
-
-Schutz von Schweizerinnen und Schweizern vor Ausweisung,
-Auslieferung sowie Ausschaffung;
-
-t.
-
-Eigentumsgarantie;
-
-u.
-
-Wirtschaftsfreiheit;
-
-v.
-
-Koalitionsfreiheit der Sozialpartner und ihrer Organisationen;
-
-w.
-
-Petitionsrecht;
-
-x.
-
-freie Willensbildung und unverfälschte Stimmabgabe in Ausübung der politischen Rechte.
-
-Art. 3
-b. nach Kantonsverfassung
-
-2
+###### Art. 3
 
 Diese Verfassung gewährleistet überdies:
-a.
 
-das Recht, Privatschulen zu gründen und zu führen sowie zu
-besuchen;
+- a. das Recht, Privatschulen zu gründen und zu führen sowie zu besuchen;
+- b. den Anspruch von Schulpflichtigen auf Unterstützung, wenn sie beim Schulbesuch wegen der Lage ihres Wohnortes, wegen Behinderung oder aus sozialen Gründen benachteiligt sind;
+- c. den Anspruch auf Beihilfen für die Aus- und Weiterbildung über den Grundschulunterricht hinaus nach Massgabe der wirtschaftlichen Leistungsfähigkeit der bewerbenden Person und ihrer Eltern;
+- d. das Recht, auf eine Petition innert angemessener Frist eine Antwort zu erhalten.
 
-b.
+#### c. in Verfahren
 
-den Anspruch von Schulpflichtigen auf Unterstützung, wenn
-sie beim Schulbesuch wegen der Lage ihres Wohnortes, we-
+###### Art. 4
 
-131.225
+Jede Person hat in Verfahren vor Verwaltungs- und Gerichtsinstanzen nach Massgabe der Bundesverfassung namentlich das Recht auf:
 
-St. Gallen
+- a. gleiche und gerechte Behandlung;
+- b. Beurteilung innert angemessener Frist;
+- c. rechtliches Gehör;
+- d. unentgeltliche Rechtspflege und unentgeltlichen Rechtsbeistand;
+- e. Beurteilung durch unabhängige Gerichte;
+- f. Schutz im Fall eines Freiheitsentzugs;
+- g. ein faires Strafverfahren.
 
-gen Behinderung oder aus sozialen Gründen benachteiligt
-sind;
-c.
+#### d. Einschränkungen
 
-den Anspruch auf Beihilfen für die Aus- und Weiterbildung
-über den Grundschulunterricht hinaus nach Massgabe der
-wirtschaftlichen Leistungsfähigkeit der bewerbenden Person
-und ihrer Eltern;
+###### Art. 5
 
-d.
+<sup>1</sup> Staatliche Einschränkungen von Grundrechten bedürfen nach Massgabe der Bundesverfassung einer gesetzlichen Grundlage, ausgenommen bei ernster, unmittelbarer und nicht anders abwendbarer Gefahr.
 
-das Recht, auf eine Petition innert angemessener Frist eine
-Antwort zu erhalten.
+<sup>2</sup> Sie müssen durch ein öffentliches Interesse oder durch den Schutz von Grundrechten Dritter gerechtfertigt und verhältnismässig sein.
 
-Art. 4
-c. in Verfahren
+<sup>3</sup> Der Kerngehalt der Grundrechte ist unantastbar.
 
-Jede Person hat in Verfahren vor Verwaltungs- und Gerichtsinstanzen
-nach Massgabe der Bundesverfassung namentlich das Recht auf:
-a.
+## 2. Grundpflichten
 
-gleiche und gerechte Behandlung;
+### Grundsatz
 
-b.
-
-Beurteilung innert angemessener Frist;
-
-c.
-
-rechtliches Gehör;
-
-d.
-
-unentgeltliche Rechtspflege und unentgeltlichen Rechtsbeistand;
-
-e.
-
-Beurteilung durch unabhängige Gerichte;
-
-f.
-
-Schutz im Fall eines Freiheitsentzugs;
-
-g.
-
-ein faires Strafverfahren.
-
-Art. 5
-d. Einschränkungen
-
-1 Staatliche Einschränkungen von Grundrechten bedürfen nach Mass-
-
-gabe der Bundesverfassung einer gesetzlichen Grundlage, ausgenommen bei ernster, unmittelbarer und nicht anders abwendbarer Gefahr.
-2 Sie müssen durch ein öffentliches Interesse oder durch den Schutz
-
-von Grundrechten Dritter gerechtfertigt und verhältnismässig sein.
-3 Der Kerngehalt der Grundrechte ist unantastbar.
-
-2. Grundpflichten
-Art. 6
-Grundsatz
+###### Art. 6
 
 Jede Person trägt Verantwortung für sich selbst sowie Mitverantwortung für die Gemeinschaft und die Erhaltung der Lebensgrundlagen.
-Art. 7
 
-Persönliche
-Dienstleistungen
+### Persönliche Dienstleistungen
 
-1 Jede Person kann zu persönlicher Dienstleistung verpflichtet werden,
+###### Art. 7
 
-namentlich zur Leistung von gemeinnütziger Arbeit bei Katastrophen
-und in Notlagen.
+<sup>1</sup> Jede Person kann zu persönlicher Dienstleistung verpflichtet werden, namentlich zur Leistung von gemeinnütziger Arbeit bei Katastrophen und in Notlagen.
 
-3
+<sup>2</sup> Das Gesetz bestimmt die Voraussetzungen.
 
-131.225
+## 3. Grundsätze rechtsstaatlichen Handelns
 
-Kantonsverfassungen
+### Rechtmässigkeit
 
-2 Das Gesetz bestimmt die Voraussetzungen.
+###### Art. 8
 
-3. Grundsätze rechtsstaatlichen Handelns
-Art. 8
-Rechtmässigkeit
+<sup>1</sup> Grundlage staatlichen Handelns ist das Recht.
 
-1 Grundlage staatlichen Handelns ist das Recht.
-2 Staatliches Handeln muss im öffentlichen Interesse liegen und ver-
+<sup>2</sup> Staatliches Handeln muss im öffentlichen Interesse liegen und verhältnismässig sein.
 
-hältnismässig sein.
-3 Behörden und Private verhalten sich nach Treu und Glauben.
+<sup>3</sup> Behörden und Private verhalten sich nach Treu und Glauben.
 
-III. Staatsziele
-Art. 9
-Grundsatz
+# III. Staatsziele
 
-1 Stimmberechtigte und Behörden von Kanton und Gemeinden streben
+## Grundsatz
 
-im Rahmen ihrer Zuständigkeiten und der verfügbaren Mittel die
-Erfüllung der Staatsziele an.
-2 Aus
+###### Art. 9
 
-den Staatszielen können keine unmittelbaren Ansprüche auf
-staatliche Leistungen abgeleitet werden.
-Art. 10
+<sup>1</sup> Stimmberechtigte und Behörden von Kanton und Gemeinden streben im Rahmen ihrer Zuständigkeiten und der verfügbaren Mittel die Erfüllung der Staatsziele an.
 
-Bildung
+<sup>2</sup> Aus den Staatszielen können keine unmittelbaren Ansprüche auf staatliche Leistungen abgeleitet werden.
 
-1 Der Staat setzt sich zum Ziel, dass:
+## Bildung
 
-a.
+###### Art. 10
 
-Kinder und Jugendliche eine auf den Grundlagen ihrer Eignungen und Neigungen aufbauende Bildung und Erziehung erhalten;
-
-b.
-
-die Chancengleichheit auf allen Stufen gegeben ist;
-
-c.
-
-öffentliche Bildungseinrichtungen sowie vielfältige Bildungsangebote von hoher Qualität bestehen;
-
-d.
-
-durch Weiterbildung die in der Ausbildung erworbenen Fähigkeiten und Fertigkeiten weiterentwickelt werden können.
-
-2 Er fördert insbesondere die geistigen, sozialen, schöpferischen, emoti-
-
-onalen und körperlichen Fähigkeiten der Kinder und Jugendlichen sowie
-die Zusammenarbeit von Schule und Eltern in Erziehung und Bildung.
-3 Er tritt dafür ein, dass in Unterricht, wissenschaftlicher Lehre und
-
-Forschung Verantwortung gegenüber Mensch und Mitwelt wahrgenommen und vermittelt wird.
-Art. 11
-Kultur
-
-4
+<sup>1</sup>
 
 Der Staat setzt sich zum Ziel, dass:
-a.
 
-kulturelle Werte geschaffen und entfaltet werden;
+- a. Kinder und Jugendliche eine auf den Grundlagen ihrer Eignungen und Neigungen aufbauende Bildung und Erziehung erhalten;
+- b. die Chancengleichheit auf allen Stufen gegeben ist;
+- c. öffentliche Bildungseinrichtungen sowie vielfältige Bildungsangebote von hoher Qualität bestehen;
+- d. durch Weiterbildung die in der Ausbildung erworbenen Fähigkeiten und Fertigkeiten weiterentwickelt werden können.
 
-b.
+<sup>2</sup> Er fördert insbesondere die geistigen, sozialen, schöpferischen, emotionalen und körperlichen Fähigkeiten der Kinder und Jugendlichen sowie die Zusammenarbeit von Schule und Eltern in Erziehung und Bildung.
 
-kulturelles Erbe bewahrt und überliefert wird;
+<sup>3</sup> Er tritt dafür ein, dass in Unterricht, wissenschaftlicher Lehre und Forschung Verantwortung gegenüber Mensch und Mitwelt wahrgenommen und vermittelt wird.
 
-131.225
+## Kultur
 
-St. Gallen
+###### Art. 11
 
-c.
+Der Staat setzt sich zum Ziel, dass:
 
-zeitgenössisches Kulturschaffen vermittelt wird.
+- a. kulturelle Werte geschaffen und entfaltet werden;
+- b. kulturelles Erbe bewahrt und überliefert wird;
+- c. zeitgenössisches Kulturschaffen vermittelt wird.
 
-Art. 12
-Soziale
-Sicherung
+## Soziale <br>Sicherung
 
-Der Staat setzt sich in Ergänzung zu persönlicher Verantwortung und
-privater Initiative die soziale Sicherung der Bevölkerung, namentlich
-von Familien, Kindern, Jugendlichen, Alleinstehenden, Betagten und
-Behinderten, zum Ziel.
-Art. 13
+###### Art. 12
 
-Schutz
-der Familie
+Der Staat setzt sich in Ergänzung zu persönlicher Verantwortung und privater Initiative die soziale Sicherung der Bevölkerung, namentlich von Familien, Kindern, Jugendlichen, Alleinstehenden, Betagten und Behinderten, zum Ziel.
 
-1 Der Staat setzt sich zum Ziel, die Familie zu schützen und zu för-
+## Schutz <br>der Familie
 
-dern.
-2 Er
+###### Art. 13
 
-fördert insbesondere geeignete Bedingungen für die Kinderbetreuung.
-Art. 14
+<sup>1</sup> Der Staat setzt sich zum Ziel, die Familie zu schützen und zu fördern.
 
-Soziale
-Integration
+<sup>2</sup> Er fördert insbesondere geeignete Bedingungen für die Kinderbetreuung.
+
+## Soziale <br>Integration
+
+###### Art. 14
 
 Der Staat setzt sich die soziale Integration zum Ziel.
-Art. 15
 
-Gesundheit
+## Gesundheit
 
-Der Staat setzt sich zum Ziel, dass:
-a.
-
-die Bevölkerung zu für sie tragbaren Bedingungen eine ausreichende Gesundheitsversorgung erhält;
-
-b.
-
-eine wirksame und breit gefächerte Gesundheitsvorsorge und
-Gesundheitserziehung bestehen;
-
-c.
-
-die Bevölkerung Sport betreiben kann.
-
-Art. 16
-Umweltschutz
+###### Art. 15
 
 Der Staat setzt sich zum Ziel, dass:
-a.
 
-der Mensch und die natürliche Umwelt vor schädlichen oder
-lästigen Einwirkungen bewahrt werden;
+- a. die Bevölkerung zu für sie tragbaren Bedingungen eine ausreichende Gesundheitsversorgung erhält;
+- b. eine wirksame und breit gefächerte Gesundheitsvorsorge und Gesundheitserziehung bestehen;
+- c. die Bevölkerung Sport betreiben kann.
 
-b.
+## Umweltschutz
 
-die Erneuerungsfähigkeit der natürlichen Lebensgrundlagen
-erhalten wird;
-
-c.
-
-die Lasten von denen angemessen getragen werden, die sie
-verursachen.
-
-Art. 17
-Raumplanung
+###### Art. 16
 
 Der Staat setzt sich zum Ziel, dass:
-a.
 
-das Land geordnet besiedelt wird;
+- a. der Mensch und die natürliche Umwelt vor schädlichen oder lästigen Einwirkungen bewahrt werden;
+- b. die Erneuerungsfähigkeit der natürlichen Lebensgrundlagen erhalten wird;
+- c. die Lasten von denen angemessen getragen werden, die sie verursachen.
 
-b.
+## Raumplanung
 
-der Boden zweckmässig und haushälterisch genutzt wird;
-
-c.
-
-die Landschaft geschützt wird.
-5
-
-131.225
-
-Kantonsverfassungen
-
-Art. 18
-Verkehr
-
-1 Der Staat setzt sich zum Ziel, dass:
-
-a.
-
-der ganze Kanton verkehrsmässig ausreichend erschlossen ist;
-
-b.
-
-öffentliche und private Verkehrsmittel sinnvoll und bedarfsgerecht eingesetzt werden.
-
-2 Er
-
-berücksichtigt die Bedürfnisse von schwächeren Verkehrsteilnehmerinnen und Verkehrsteilnehmern.
-Art. 19
-
-Wirtschaft
-und Arbeit
+###### Art. 17
 
 Der Staat setzt sich zum Ziel, dass:
-a.
 
-eine vielseitige und wettbewerbsfähige Wirtschaft besteht, die
-ein gesichertes und vielfältiges Arbeitsplatzangebot bereitstellt
-sowie der Förderung der allgemeinen Wohlfahrt dient;
+- a. das Land geordnet besiedelt wird;
+- b. der Boden zweckmässig und haushälterisch genutzt wird;
+- c. die Landschaft geschützt wird.
 
-b.
+## Verkehr
 
-die Sozialpartnerschaft gepflegt wird;
+###### Art. 18
 
-c.
-
-Erwerbsfähige ihren Lebensunterhalt durch Arbeit zu angemessenen Bedingungen bestreiten können;
-
-d.
-
-Kanton und Gemeinden für Menschen und Unternehmungen
-als Wirtschaftsstandorte attraktiv sind.
-
-Art. 20
-Land- und
-Waldwirtschaft
-
-Der Staat setzt sich zum Ziel, dass eine leistungsfähige und nachhaltig
-produzierende Land- und Waldwirtschaft besteht, die ihre vielfältigen
-Aufgaben für Natur, Mensch und Wirtschaft erfüllen kann.
-Art. 21
-
-Versorgung
-und Entsorgung
+<sup>1</sup>
 
 Der Staat setzt sich zum Ziel, dass:
-a.
 
-die Versorgung mit Wasser und Energie gesichert ist und der
-Verbrauch sparsam erfolgt;
+- a. der ganze Kanton verkehrsmässig ausreichend erschlossen ist;
+- b. öffentliche und private Verkehrsmittel sinnvoll und bedarfsgerecht eingesetzt werden.
 
-b.
+<sup>2</sup> Er berücksichtigt die Bedürfnisse von schwächeren Verkehrsteilnehmerinnen und Verkehrsteilnehmern.
 
-mit Ressourcen schonend umgegangen wird;
+## Wirtschaft <br>und Arbeit
 
-c.
+###### Art. 19
 
-Abfälle vermieden, vermindert und wieder verwertet werden.
+Der Staat setzt sich zum Ziel, dass:
 
-Art. 22
-Sicherheit
-und Ordnung
+- a. eine vielseitige und wettbewerbsfähige Wirtschaft besteht, die ein gesichertes und vielfältiges Arbeitsplatzangebot bereitstellt sowie der Förderung der allgemeinen Wohlfahrt dient;
+- b. die Sozialpartnerschaft gepflegt wird;
+- c. Erwerbsfähige ihren Lebensunterhalt durch Arbeit zu angemessenen Bedingungen bestreiten können;
+- d. Kanton und Gemeinden für Menschen und Unternehmungen als Wirtschaftsstandorte attraktiv sind.
 
-6
+## Land- und Waldwirtschaft
 
-Der Staat setzt sich zum Ziel, die öffentliche Sicherheit und Ordnung
-zu wahren.
+###### Art. 20
 
-131.225
+Der Staat setzt sich zum Ziel, dass eine leistungsfähige und nachhaltig produzierende Land- und Waldwirtschaft besteht, die ihre vielfältigen Aufgaben für Natur, Mensch und Wirtschaft erfüllen kann.
 
-St. Gallen
+## Versorgung <br>und Entsorgung
 
-Art. 23
-Aussenbeziehungen
+###### Art. 21
 
-1 Der Staat setzt sich zum Ziel, in Zusammenarbeit mit dem Bund,
+Der Staat setzt sich zum Ziel, dass:
 
-anderen Kantonen und dem Ausland insbesondere:
-a.
+- a. die Versorgung mit Wasser und Energie gesichert ist und der Verbrauch sparsam erfolgt;
+- b. mit Ressourcen schonend umgegangen wird;
+- c. Abfälle vermieden, vermindert und wieder verwertet werden.
 
-Aufgaben gemeinsam zu lösen;
+## Sicherheit <br>und Ordnung
 
-b.
+###### Art. 22
 
-das gegenseitige Verständnis der Bevölkerungen auf- und auszubauen sowie einen Beitrag zur Bewahrung des Friedens zu
-leisten.
+Der Staat setzt sich zum Ziel, die öffentliche Sicherheit und Ordnung zu wahren.
 
-2 Er tritt dafür ein, dass der Bund die Eigenständigkeit der Kantone
+## Aussenbeziehungen
 
-wahrt.
+###### Art. 23
 
-IV. Staatsaufgaben
-Art. 24
-Grundsatz
+<sup>1</sup>
 
-1 Der Staat strebt bei der Erfüllung der Staatsaufgaben die Verwirk-
+Der Staat setzt sich zum Ziel, in Zusammenarbeit mit dem Bund, anderen Kantonen und dem Ausland insbesondere:
 
-lichung der Staatsziele an.
-2 Soweit
+- a. Aufgaben gemeinsam zu lösen;
+- b. das gegenseitige Verständnis der Bevölkerungen auf- und auszubauen sowie einen Beitrag zur Bewahrung des Friedens zu leisten.
 
-Aufgaben von öffentlichem Interesse von Privaten wahrgenommen werden, kann der Staat diese unterstützen.
-Art. 25
+<sup>2</sup> Er tritt dafür ein, dass der Bund die Eigenständigkeit der Kantone wahrt.
 
-Erfüllung
+# IV. Staatsaufgaben
 
-1 Der Staat erfüllt nach Gesetz Aufgaben, die im öffentlichen Interesse
+## Grundsatz
 
-erfüllt werden müssen, soweit Private sie nicht angemessen erfüllen.
-2 Er erfüllt Staatsaufgaben insbesondere, wenn:
+###### Art. 24
 
-a.
+<sup>1</sup> Der Staat strebt bei der Erfüllung der Staatsaufgaben die Verwirklichung der Staatsziele an.
 
-die Grundversorgung der Bevölkerung sicherzustellen ist;
+<sup>2</sup> Soweit Aufgaben von öffentlichem Interesse von Privaten wahrgenommen werden, kann der Staat diese unterstützen.
 
-b.
+## Erfüllung
 
-ein Nutzen gleichmässig anfallen soll.
+###### Art. 25
 
-3 Das
+<sup>1</sup> Der Staat erfüllt nach Gesetz Aufgaben, die im öffentlichen Interesse erfüllt werden müssen, soweit Private sie nicht angemessen erfüllen.
 
-Gesetz regelt die Voraussetzungen für die Übertragung der
-Erfüllung von Staatsaufgaben an Private sowie den Rechtsschutz und
-die Aufsicht.
-Art. 26
+<sup>2</sup>
 
-Zuteilung
-an Kanton und
-Gemeinden
+Er erfüllt Staatsaufgaben insbesondere, wenn:
 
-1 Das Gesetz teilt Staatsaufgaben dem Kanton zur Erfüllung zu, wenn
+- a. die Grundversorgung der Bevölkerung sicherzustellen ist;
+- b. ein Nutzen gleichmässig anfallen soll.
 
-die Gemeinden nicht in der Lage sind, sie allein oder in Zusammenarbeit mit anderen Gemeinden wirtschaftlich und wirksam zu erfüllen.
-2 Wenn Gemeinden Staatsaufgaben erfüllen, entscheiden sie über die
+<sup>3</sup> Das Gesetz regelt die Voraussetzungen für die Übertragung der Erfüllung von Staatsaufgaben an Private sowie den Rechtsschutz und die Aufsicht.
 
-Art der Erfüllung und sind für die Finanzierung verantwortlich.
-3 Das Gesetz legt fest, wer die Hauptverantwortung für die Erfüllung
+## Zuteilung <br>an Kanton und Gemeinden
 
-und Finanzierung trägt, wenn es Staatsaufgaben Kanton und Gemeinden zur gemeinsamen Erfüllung zuweist.
+###### Art. 26
 
-7
+<sup>1</sup> Das Gesetz teilt Staatsaufgaben dem Kanton zur Erfüllung zu, wenn die Gemeinden nicht in der Lage sind, sie allein oder in Zusammenarbeit mit anderen Gemeinden wirtschaftlich und wirksam zu erfüllen.
 
-131.225
+<sup>2</sup> Wenn Gemeinden Staatsaufgaben erfüllen, entscheiden sie über die Art der Erfüllung und sind für die Finanzierung verantwortlich.
 
-Kantonsverfassungen
+<sup>3</sup> Das Gesetz legt fest, wer die Hauptverantwortung für die Erfüllung und Finanzierung trägt, wenn es Staatsaufgaben Kanton und Gemeinden zur gemeinsamen Erfüllung zuweist.
 
-Art. 27
-Dezentrale Aufgabenerfüllung
+## Dezentrale Aufgabenerfüllung
 
-Der Kanton erfüllt Staatsaufgaben dezentral, wenn insbesondere die
-Art der Aufgabe, wirtschaftlicher Mitteleinsatz oder wirksame Aufgabenerfüllung es verlangen.
-Art. 28
+###### Art. 27
 
-Monopole
-und Regale
+Der Kanton erfüllt Staatsaufgaben dezentral, wenn insbesondere die Art der Aufgabe, wirtschaftlicher Mitteleinsatz oder wirksame Aufgabenerfüllung es verlangen.
 
-1 Der Staat kann, wenn es das öffentliche Interesse erfordert, durch
+## Monopole <br>und Regale
 
-Gesetz Monopole begründen und wahrnehmen.
-2 Bestehende Regalrechte und Privatrechte bleiben vorbehalten.
+###### Art. 28
 
-Art. 29
-Gewässerhoheit
+<sup>1</sup> Der Staat kann, wenn es das öffentliche Interesse erfordert, durch Gesetz Monopole begründen und wahrnehmen.
 
-1 Dem Staat steht die Hoheit über die Gewässer zu.
-2 Bestehende Privatrechte bleiben vorbehalten.
+<sup>2</sup> Bestehende Regalrechte und Privatrechte bleiben vorbehalten.
 
-Art. 30
-Überprüfung
+## Gewässerhoheit
 
-Staatsaufgaben sind regelmässig daraufhin zu überprüfen, ob sie notwendig und finanzierbar sind sowie wirtschaftlich und wirksam erfüllt
-werden.
+###### Art. 29
 
-V. Politische Rechte
-1. Stimmrecht
-Art. 31
-Stimmfähigkeit
+<sup>1</sup> Dem Staat steht die Hoheit über die Gewässer zu.
+
+<sup>2</sup> Bestehende Privatrechte bleiben vorbehalten.
+
+## Überprüfung
+
+###### Art. 30
+
+Staatsaufgaben sind regelmässig daraufhin zu überprüfen, ob sie notwendig und finanzierbar sind sowie wirtschaftlich und wirksam erfüllt werden.
+
+# V. Politische Rechte
+
+## 1. Stimmrecht
+
+### Stimmfähigkeit
+
+###### Art. 31
 
 Stimmfähig sind Schweizerinnen und Schweizer, die:
-a.
 
-das 18. Altersjahr zurückgelegt haben;
+- a. das 18. Altersjahr zurückgelegt haben;
+- b. nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt sind.
 
-b.
+### Stimmberechtigung
 
-nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt sind.
+###### Art. 32
 
-Art. 32
-Stimmberechtigung
+<sup>1</sup>
 
-1 Stimmfähige sind stimmberechtigt:
+Stimmfähige sind stimmberechtigt:
 
-a.
+- a. in kantonalen Angelegenheiten, wenn sie im Kanton wohnen;
+- b. in Gemeindeangelegenheiten, wenn sie in der betreffenden Gemeinde wohnen. Das Gesetz kann Ausnahmen vorsehen.
 
-in kantonalen Angelegenheiten, wenn sie im Kanton wohnen;
+<sup>2</sup> Wer stimmberechtigt ist, kann in Kanton und Gemeinden an Wahlen und Abstimmungen teilnehmen sowie Referenden und Initiativen unterzeichnen.
 
-b.
+### Wählbarkeit
 
-in Gemeindeangelegenheiten, wenn sie in der betreffenden
-Gemeinde wohnen. Das Gesetz kann Ausnahmen vorsehen.
+#### a. Grundsatz
 
-2 Wer stimmberechtigt ist, kann in Kanton und Gemeinden an Wahlen
+###### Art. 33
 
-und Abstimmungen teilnehmen sowie Referenden und Initiativen
-unterzeichnen.
+<sup>1</sup> Wählbar in Behörden ist, wer stimmfähig ist.
 
-8
+<sup>2</sup> Das Gesetz kann für die Wählbarkeit in die Gerichte besondere Voraussetzungen bestimmen.
 
-131.225
+#### b. Ausschliessungsgründe
 
-St. Gallen
+###### Art. 34
 
-Art. 33
-Wählbarkeit
-a. Grundsatz
+<sup>1</sup> Eltern und Kinder, Geschwister, Ehegatten sowie Personen, die in eheähnlichen Verhältnissen zusammenleben, Grosseltern und Enkelkinder, Schwägerinnen und Schwäger sowie Schwiegereltern und Schwiegerkinder gehören nicht gleichzeitig der gleichen Behörde an. Das Gesetz kann weitere Ausschliessungsgründe vorsehen.
 
-1 Wählbar in Behörden ist, wer stimmfähig ist.
-2 Das Gesetz kann für die Wählbarkeit in die Gerichte besondere Vor-
+<sup>2</sup> Die Ausschliessungsgründe gelten nicht für den Kantonsrat und das Gemeindeparlament.
 
-aussetzungen bestimmen.
-Art. 34
-b. Ausschliessungsgründe
+<sup>3</sup> Niemand darf einer Behörde angehören, die ihn unmittelbar beaufsichtigt. Das Gesetz kann Ausnahmen vorsehen.
 
-1 Eltern und Kinder, Geschwister, Ehegatten sowie Personen, die in
+### Ausübung <br>des Amtes
 
-eheähnlichen Verhältnissen zusammenleben, Grosseltern und Enkelkinder, Schwägerinnen und Schwäger sowie Schwiegereltern und
-Schwiegerkinder gehören nicht gleichzeitig der gleichen Behörde an.
-Das Gesetz kann weitere Ausschliessungsgründe vorsehen.
-2 Die Ausschliessungsgründe gelten nicht für den Kantonsrat und das
+###### Art. 35
 
-Gemeindeparlament.
-3 Niemand darf einer Behörde angehören, die ihn unmittelbar beauf-
+<sup>1</sup> Die gewählte Person kann ihr Amt nur ausüben, wenn sie die Voraussetzungen der Stimmberechtigung erfüllt.
 
-sichtigt. Das Gesetz kann Ausnahmen vorsehen.
-Art. 35
-Ausübung
-des Amtes
+<sup>2</sup> Das Gesetz kann Ausnahmen vom Wohnsitzerfordernis vorsehen.
 
-1 Die gewählte Person kann ihr Amt nur ausüben, wenn sie die Voraus-
+## 2. Wahlen
 
-setzungen der Stimmberechtigung erfüllt.
-2 Das Gesetz kann Ausnahmen vom Wohnsitzerfordernis vorsehen.
+### Umfang
 
-2. Wahlen
-Art. 36
-Umfang
+###### Art. 36
 
 Die Stimmberechtigten wählen:
-a.
 
-die Mitglieder des Kantonsrates;
+- a. die Mitglieder des Kantonsrates;
+- b. die Mitglieder der Regierung;
+- c. die Mitglieder des Ständerates und nach Bundesrecht die Mitglieder des Nationalrates;
+- d. die Präsidentinnen und Präsidenten sowie die weiteren Mitglieder der erstinstanzlichen Zivil- und Strafgerichte, ausgenommen die durch Gesetz bezeichneten Spezialrichterinnen und Spezialrichter;
+- e. die Präsidentinnen und Präsidenten sowie die Mitglieder der Räte der Gemeinden;
+- f. die Mitglieder der Gemeindeparlamente;
+- g. die Mitglieder weiterer durch Gesetz bezeichneter Behörden.
 
-b.
+### Kantonsrat
 
-die Mitglieder der Regierung;
+###### Art. 37
 
-c.
+<sup>1</sup> Die Mitglieder des Kantonsrates werden nach Proporz gewählt.
 
-die Mitglieder des Ständerates und nach Bundesrecht die Mitglieder des Nationalrates;
+<sup>2</sup> Sie werden in den Wahlkreisen St. Gallen, Rorschach, Rheintal, Werdenberg, Sarganserland, See-Gaster, Toggenburg und Wil gewählt.
 
-d.
+<sup>3</sup> In jedem Wahlkreis werden so viele Mitglieder gewählt, als es seinem Anteil an der Zahl der Einwohnerinnen und Einwohner im Kanton entspricht. Das Gesetz bezeichnet die Grundlage der Berechnung.
 
-die Präsidentinnen und Präsidenten sowie die weiteren Mitglieder der erstinstanzlichen Zivil- und Strafgerichte, ausgenommen die durch Gesetz bezeichneten Spezialrichterinnen
-und Spezialrichter;
+### Regierung <br>und Ständerat
 
-e.
+###### Art. 38
 
-die Präsidentinnen und Präsidenten sowie die Mitglieder der
-Räte der Gemeinden;
+<sup>1</sup> Die Mitglieder der Regierung und des Ständerates werden nach Majorz gewählt.
 
-f.
+<sup>2</sup> Der Kanton bildet einen Wahlkreis.
 
-die Mitglieder der Gemeindeparlamente;
+### Erstinstanzliche Zivil- und Strafgerichte
 
-g.
+###### Art. 39
 
-die Mitglieder weiterer durch Gesetz bezeichneter Behörden.
+<sup>1</sup> Präsidentinnen und Präsidenten sowie die weiteren Mitglieder der erstinstanzlichen Zivil- und Strafgerichte werden nach Majorz gewählt.
 
-9
+<sup>2</sup> Das Gesetz legt die Wahlkreise fest.
 
-131.225
+### Gemeindebehörden
 
-Kantonsverfassungen
+###### Art. 40
 
-Art. 37
-Kantonsrat
+<sup>1</sup> Die Mitglieder der Gemeindeparlamente werden nach Proporz gewählt. Die Gemeinden können Wahlkreise festlegen.
 
-1 Die Mitglieder des Kantonsrates werden nach Proporz gewählt.
-2 Sie
+<sup>2</sup> Legen die Gemeinden Wahlkreise fest, werden in jedem Wahlkreis so viele Mitglieder gewählt, als es seinem Anteil an der Zahl der Einwohnerinnen und Einwohner in der Gemeinde entspricht. Gesetz und Gemeindeordnung regeln die Berechnung und das Verfahren.
 
-werden in den Wahlkreisen St. Gallen, Rorschach, Rheintal,
-Werdenberg, Sarganserland, See-Gaster, Toggenburg und Wil gewählt.
+<sup>3</sup> Die Präsidentin oder der Präsident und die Mitglieder der Räte sowie die Mitglieder weiterer durch Gesetz bezeichneter Behörden der Gemeinden werden nach Majorz gewählt.
 
-3 In jedem Wahlkreis werden so viele Mitglieder gewählt, als es sei-
+## 3. Initiative
 
-nem Anteil an der Zahl der Einwohnerinnen und Einwohner im Kanton entspricht. Das Gesetz bezeichnet die Grundlage der Berechnung.
-Art. 38
-Regierung
-und Ständerat
+### Verfassungs-<br>initiative
 
-1 Die
-
-Mitglieder der Regierung und des Ständerates werden nach
-Majorz gewählt.
-
-2 Der Kanton bildet einen Wahlkreis.
-
-Art. 39
-Erstinstanzliche
-Zivil- und Strafgerichte
-
-1 Präsidentinnen und Präsidenten sowie die weiteren Mitglieder der
-
-erstinstanzlichen Zivil- und Strafgerichte werden nach Majorz gewählt.
-2 Das Gesetz legt die Wahlkreise fest.
-
-Art. 40
-Gemeindebehörden
-
-1 Die
-
-Mitglieder der Gemeindeparlamente werden nach Proporz
-gewählt. Die Gemeinden können Wahlkreise festlegen.
-
-2 Legen die Gemeinden Wahlkreise fest, werden in jedem Wahlkreis
-
-so viele Mitglieder gewählt, als es seinem Anteil an der Zahl der Einwohnerinnen und Einwohner in der Gemeinde entspricht. Gesetz und
-Gemeindeordnung regeln die Berechnung und das Verfahren.
-3 Die Präsidentin oder der Präsident und die Mitglieder der Räte sowie
-
-die Mitglieder weiterer durch Gesetz bezeichneter Behörden der
-Gemeinden werden nach Majorz gewählt.
-
-3. Initiative
-Art. 41
-Verfassungsinitiative
-
-10
+###### Art. 41
 
 8000 Stimmberechtigte können mit der Verfassungsinitiative verlangen:
-a.
 
-die Gesamtrevision der Kantonsverfassung;
+- a. die Gesamtrevision der Kantonsverfassung;
+- b. in Form der allgemeinen Anregung oder des ausformulierten Entwurfs eine Teilrevision der Kantonsverfassung.
 
-b.
+### Gesetzes-<br>initiative
 
-in Form der allgemeinen Anregung oder des ausformulierten
-Entwurfs eine Teilrevision der Kantonsverfassung.
+###### Art. 42
 
-131.225
+6000 Stimmberechtigte können in Form des ausformulierten Entwurfs den Erlass, die Änderung oder die Aufhebung eines Gesetzes verlangen.
 
-St. Gallen
+### Einheits-<br>initiative
 
-Art. 42
-Gesetzesinitiative
+###### Art. 43
 
-6000 Stimmberechtigte können in Form des ausformulierten Entwurfs
-den Erlass, die Änderung oder die Aufhebung eines Gesetzes verlangen.
-Art. 43
+<sup>1</sup> 4000 Stimmberechtigte können mit der Einheitsinitiative in Form der allgemeinen Anregung dem Kantonsrat einen Rechtsetzungsauftrag erteilen.
 
-Einheitsinitiative
+<sup>2</sup> Der Kantonsrat erfüllt den Rechtsetzungsauftrag durch eine Teilrevision der Kantonsverfassung oder durch Erlass, Änderung oder Aufhebung eines Gesetzes.
 
-1 4000 Stimmberechtigte können mit der Einheitsinitiative in Form der
+### Zulässigkeit
 
-allgemeinen Anregung dem Kantonsrat einen Rechtsetzungsauftrag
-erteilen.
-2 Der Kantonsrat erfüllt den Rechtsetzungsauftrag durch eine Teilrevi-
+###### Art. 44
 
-sion der Kantonsverfassung oder durch Erlass, Änderung oder Aufhebung eines Gesetzes.
-Art. 44
-Zulässigkeit
+<sup>1</sup> Das Gesetz bestimmt die Anforderungen an die Zulässigkeit und legt das Verfahren fest.
 
-1 Das Gesetz bestimmt die Anforderungen an die Zulässigkeit und legt
+<sup>2</sup>
 
-das Verfahren fest.
-2 Initiativen sind insbesondere ganz oder teilweise unzulässig, wenn
+Initiativen sind insbesondere ganz oder teilweise unzulässig, wenn sie:
 
-sie:
-a.
+- a. gegen übergeordnetes Recht verstossen;
+- b. undurchführbar sind;
+- c. die Einheit der Materie oder der Form nicht wahren.
 
-gegen übergeordnetes Recht verstossen;
+### Frist
 
-b.
-
-undurchführbar sind;
-
-c.
-
-die Einheit der Materie oder der Form nicht wahren.
-
-Art. 45
-Frist
+###### Art. 45
 
 Die Frist für die Unterschriftensammlung beträgt fünf Monate.
 
-Gegenvorschlag
-zu einer
-Initiative
+### Gegenvorschlag zu einer <br>Initiative
 
-1 Der Kantonsrat kann einer Initiative einen Gegenvorschlag gegen-
+###### Art. 46
 
-Art. 46
-überstellen.
-2 Die Abstimmung über die Initiative und den Gegenvorschlag findet
+<sup>1</sup> Der Kantonsrat kann einer Initiative einen Gegenvorschlag gegenüberstellen.
 
-gleichzeitig statt. Die Stimmberechtigten können beiden Vorlagen
-zustimmen. Sie befinden darüber, welcher Vorlage sie im Fall der
-Annahme beider Vorlagen den Vorzug geben.
-Art. 47
-Initiative in der
-Gemeinde
+<sup>2</sup> Die Abstimmung über die Initiative und den Gegenvorschlag findet gleichzeitig statt. Die Stimmberechtigten können beiden Vorlagen zustimmen. Sie befinden darüber, welcher Vorlage sie im Fall der Annahme beider Vorlagen den Vorzug geben.
 
-Gesetz und Gemeindeordnung bestimmen Gegenstand, Fristen und
-Verfahren der Initiative in der Gemeinde.
+### Initiative in der Gemeinde
 
-11
+###### Art. 47
 
-131.225
+Gesetz und Gemeindeordnung bestimmen Gegenstand, Fristen und Verfahren der Initiative in der Gemeinde.
 
-Kantonsverfassungen
+## 4. Abstimmungen
 
-4. Abstimmungen
-Art. 48
-Obligatorische
-Abstimmung
+### Obligatorische Abstimmung
+
+###### Art. 48
 
 Eine obligatorische Abstimmung findet statt über:
-a.
 
-Gesamt- oder Teilrevision der Verfassung;
+- a. Gesamt- oder Teilrevision der Verfassung;
+- b. eine zwischenstaatliche Vereinbarung, wenn ihr nach Massgabe ihres Inhalts Verfassungsrang zukommt, insbesondere wenn damit die Befugnis zur Gesetzgebung übertragen wird;
+- c. eine Initiative, wenn der Kantonsrat nicht zustimmt oder ihr einen Gegenvorschlag gegenüberstellt;
+- d. Beschlüsse über neue Ausgaben, die den im Gesetz festgelegten Betrag übersteigen, und Gesetze, die solche Ausgaben auslösen.
 
-b.
+### Fakultatives <br>Referendum
 
-eine zwischenstaatliche Vereinbarung, wenn ihr nach Massgabe ihres Inhalts Verfassungsrang zukommt, insbesondere
-wenn damit die Befugnis zur Gesetzgebung übertragen wird;
+#### a. Gegenstände
 
-c.
+###### Art. 49
 
-eine Initiative, wenn der Kantonsrat nicht zustimmt oder ihr
-einen Gegenvorschlag gegenüberstellt;
+<sup>1</sup>
 
-d.
+4000 Stimmberechtigte oder ein Drittel der Mitglieder des Kantonsrates können im Verfahren des fakultativen Referendums verlangen, dass eine Abstimmung stattfindet über:
 
-Beschlüsse über neue Ausgaben, die den im Gesetz festgelegten Betrag übersteigen, und Gesetze, die solche Ausgaben auslösen.
+- a. Gesetze;
+- b. zwischenstaatliche Vereinbarungen, wenn ihnen nach Massgabe ihres Inhalts Gesetzesrang zukommt;
+- c. Beschlüsse über neue Ausgaben, die den im Gesetz festgelegten Betrag übersteigen.
 
-Art. 49
-Fakultatives
-Referendum
-a. Gegenstände
+<sup>2</sup> Erlasse über die Besoldungen des Staatspersonals und der Lehrkräfte der Grundschule unterstehen nicht dem Referendum.
 
-1 4000 Stimmberechtigte oder ein Drittel der Mitglieder des Kantons-
+#### b. Frist und <br>Verfahren
 
-rates können im Verfahren des fakultativen Referendums verlangen,
-dass eine Abstimmung stattfindet über:
-a.
+###### Art. 50
 
-Gesetze;
+<sup>1</sup> Die Frist für die Unterschriftensammlung beträgt vierzig Tage.
 
-b.
+<sup>2</sup> Das Gesetz bestimmt die weiteren Anforderungen an die Gültigkeit des Referendums und legt das Verfahren fest.
 
-zwischenstaatliche Vereinbarungen, wenn ihnen nach Massgabe ihres Inhalts Gesetzesrang zukommt;
+### Mehrheits-<br>entscheid
 
-c.
+###### Art. 51
 
-Beschlüsse über neue Ausgaben, die den im Gesetz festgelegten Betrag übersteigen.
+Die Vorlage ist angenommen, wenn sie die Mehrheit der gültigen Stimmen erhalten hat.
 
-2 Erlasse über die Besoldungen des Staatspersonals und der Lehrkräfte
+### Abstimmung <br>in der Gemeinde
 
-der Grundschule unterstehen nicht dem Referendum.
-Art. 50
-b. Frist und Verfahren
+###### Art. 52
 
-1 Die Frist für die Unterschriftensammlung beträgt vierzig Tage.
-2 Das Gesetz bestimmt die weiteren Anforderungen an die Gültigkeit
+Gesetz und Gemeindeordnung bestimmen die Gegenstände, die in der Gemeinde der obligatorischen Abstimmung oder dem fakultativen Referendum unterstehen, sowie Fristen und Verfahren.
 
-des Referendums und legt das Verfahren fest.
-Art. 51
-Mehrheitsentscheid
+## 5. Mitwirkung
 
-Die Vorlage ist angenommen, wenn sie die Mehrheit der gültigen
-Stimmen erhalten hat.
-Art. 52
+### Vernehmlassung
 
-Abstimmung
-in der Gemeinde
+###### Art. 53
 
-12
+Vor Erlass von Verfassungs- und Gesetzesbestimmungen und bei anderen kantonalen Vorhaben kann eine öffentliche Vernehmlassung oder eine Anhörung durchgeführt werden.
 
-Gesetz und Gemeindeordnung bestimmen die Gegenstände, die in der
-Gemeinde der obligatorischen Abstimmung oder dem fakultativen
-Referendum unterstehen, sowie Fristen und Verfahren.
+### Politische <br>Parteien
 
-131.225
+###### Art. 54
 
-St. Gallen
+<sup>1</sup> Die politischen Parteien wirken bei der Meinungs- und Willensbildung mit.
 
-5. Mitwirkung
-Art. 53
-Vernehmlassung
+<sup>2</sup> Kanton und Gemeinden können sie in dieser Aufgabe unterstützen.
 
-Vor Erlass von Verfassungs- und Gesetzesbestimmungen und bei
-anderen kantonalen Vorhaben kann eine öffentliche Vernehmlassung
-oder eine Anhörung durchgeführt werden.
-Art. 54
+# VI. Behörden
 
-Politische
-Parteien
+## 1. Grundsätze
 
-1 Die politischen Parteien wirken bei der Meinungs- und Willensbil-
+### Gewaltenteilung
 
-dung mit.
-2 Kanton und Gemeinden können sie in dieser Aufgabe unterstützen.
+#### a. Grundsatz
 
-VI. Behörden
-1. Grundsätze
-Art. 55
-Gewaltenteilung
-a. Grundsatz
+###### Art. 55
 
-1 Die Beschlüsse fassen je unabhängig voneinander:
+<sup>1</sup>
 
-a.
+Die Beschlüsse fassen je unabhängig voneinander:
 
-Kantonsrat, Regierung und Gerichte;
+- a. Kantonsrat, Regierung und Gerichte;
+- b.[^2] Gemeindeparlament, Rat und Einbürgerungsrat.
 
-b.
+<sup>2</sup> Die richterlichen Behörden handeln in der Rechtsprechung unabhängig. Sie sind ausschliesslich dem Recht verpflichtet.
 
-Gemeindeparlament und Rat.
+<sup>3</sup> Die von der Ortsgemeinde bezeichneten Mitglieder des Einbürgerungsrates, die dem Gemeindeparlament angehören, treten bei Beschlüssen des Gemeindeparlamentes über die Erteilung des Gemeinde- und Ortsbürgerrechts in Ausstand.[^3]
 
-2 Die richterlichen Behörden handeln in der Rechtsprechung unab-
+#### b. Kantonsrat
 
-hängig. Sie sind ausschliesslich dem Recht verpflichtet.
-Art. 56
-b. Kantonsrat
+###### Art. 56
 
 Dem Kantonsrat gehören nicht an:
-a.
 
-die Mitglieder der Regierung sowie die Staatssekretärin oder
-der Staatssekretär;
+- a. die Mitglieder der Regierung sowie die Staatssekretärin oder der Staatssekretär;
+- b. die Richterinnen und Richter des Kantonsgerichtes und des Verwaltungsgerichtes sowie die durch Gesetz bezeichneten Mitglieder anderer richterlicher Behörden;
+- c. die durch Gesetz bezeichneten Mitarbeiterinnen und Mitarbeiter der Staatsverwaltung.
 
-b.
+#### c. richterliche Behörde
 
-die Richterinnen und Richter des Kantonsgerichtes und des
-Verwaltungsgerichtes sowie die durch Gesetz bezeichneten
-Mitglieder anderer richterlicher Behörden;
-
-c.
-
-die durch Gesetz bezeichneten Mitarbeiterinnen und Mitarbeiter der Staatsverwaltung.
-
-Art. 57
-c. richterliche
-Behörde
+###### Art. 57
 
 Einer richterlichen Behörde gehören nicht an:
-a.
 
-die Mitglieder der Regierung sowie die Staatssekretärin oder
-der Staatssekretär;
+- a. die Mitglieder der Regierung sowie die Staatssekretärin oder der Staatssekretär;
+- b. die durch Gesetz bezeichneten Mitarbeiterinnen und Mitarbeiter der Staatsverwaltung.
 
-b.
+#### d. Gemeindeparlament
 
-die durch Gesetz bezeichneten Mitarbeiterinnen und Mitarbeiter der Staatsverwaltung.
-13
-
-131.225
-
-Kantonsverfassungen
-
-Art. 58
-d. Gemeindeparlament
+###### Art. 58
 
 Dem Gemeindeparlament gehören nicht an:
-a.
 
-die oder der Ratsvorsitzende und die Mitglieder des Rates sowie die Ratsschreiberin oder der Ratsschreiber;
+- a. die oder der Ratsvorsitzende und die Mitglieder des Rates sowie die Ratsschreiberin oder der Ratsschreiber;
+- b. die durch Gemeindeordnung bezeichneten Mitarbeiterinnen und Mitarbeiter der Gemeindeverwaltung.
 
-b.
+### Amtsdauer
 
-die durch Gemeindeordnung bezeichneten Mitarbeiterinnen
-und Mitarbeiter der Gemeindeverwaltung.
+###### Art. 59
 
-Art. 59
-Amtsdauer
+<sup>1</sup>
 
-1 Die Amtsdauer beträgt:
+Die Amtsdauer beträgt:
 
-a.
+- a. für den Kantonsrat, die Regierung und weitere Behörden des Kantons und der Gemeinde vier Jahre;
+- b. für die Präsidentin oder den Präsidenten des Kantonsrates ein Jahr;
+- c. für die Regierungspräsidentin oder den Regierungspräsidenten ein Jahr;
+- d. für die Staatssekretärin oder den Staatssekretär vier Jahre;
+- e. für die Mitglieder der Gerichte sechs Jahre.
 
-für den Kantonsrat, die Regierung und weitere Behörden des
-Kantons und der Gemeinde vier Jahre;
+<sup>2</sup> Das Gesetz kann in besonderen Fällen für weitere Behörden eine andere Amtsdauer vorsehen.
 
-b.
+### Information
 
-für die Präsidentin oder den Präsidenten des Kantonsrates ein
-Jahr;
+###### Art. 60
 
-c.
+<sup>1</sup> Die Behörden informieren von sich aus oder auf Anfrage über ihre Tätigkeit, soweit keine öffentlichen oder schützenswerten privaten Interessen entgegenstehen.
 
-für die Regierungspräsidentin oder den Regierungspräsidenten
-ein Jahr;
+<sup>2</sup> Das Gesetz regelt die Informationsverbreitung und den Zugang zu amtlichen Informationen.
 
-d.
+### Immunität
 
-für die Staatssekretärin oder den Staatssekretär vier Jahre;
+###### Art. 61
 
-e.
+<sup>1</sup> Die Mitglieder des Kantonsrates und der Regierung können für Äusserungen in den Verhandlungen des Kantonsrates und seiner Organe strafrechtlich nicht verfolgt werden.
 
-für die Mitglieder der Gerichte sechs Jahre.
+<sup>2</sup> Der Kantonsrat kann die Immunität im Einzelfall aufheben, wenn sie offensichtlich missbraucht wird.
 
-2 Das Gesetz kann in besonderen Fällen für weitere Behörden eine
+### Haftung
 
-andere Amtsdauer vorsehen.
-Art. 60
-Information
+###### Art. 62
 
-1 Die Behörden informieren von sich aus oder auf Anfrage über ihre
+<sup>1</sup> Kanton, Gemeinden und weitere öffentlich-rechtliche Körperschaften sowie öffentlich-rechtliche Anstalten haften für den Schaden, den ihre Organe, Behörden und Angestellten sowie Beauftragte bei der Ausübung ihrer amtlichen Tätigkeit widerrechtlich verursachen.
 
-Tätigkeit, soweit keine öffentlichen oder schützenswerten privaten
-Interessen entgegenstehen.
-2 Das Gesetz regelt die Informationsverbreitung und den Zugang zu
+<sup>2</sup> Das Gesetz sieht die Haftung für Schäden aus rechtmässigem Handeln in Fällen vor, in denen es die Billigkeit erfordert.
 
-amtlichen Informationen.
-Art. 61
-Immunität
+## 2. Kantonsrat
 
-1 Die Mitglieder des Kantonsrates und der Regierung können für Äus-
+### Bestand
 
-serungen in den Verhandlungen des Kantonsrates und seiner Organe
-strafrechtlich nicht verfolgt werden.
-2 Der Kantonsrat kann die Immunität im Einzelfall aufheben, wenn sie
-
-offensichtlich missbraucht wird.
-Art. 62
-Haftung
-
-1 Kanton, Gemeinden und weitere öffentlich-rechtliche Körperschaf-
-
-ten sowie öffentlich-rechtliche Anstalten haften für den Schaden, den
-ihre Organe, Behörden und Angestellten sowie Beauftragte bei der
-Ausübung ihrer amtlichen Tätigkeit widerrechtlich verursachen.
-
-14
-
-131.225
-
-St. Gallen
-
-2 Das Gesetz sieht die Haftung für Schäden aus rechtmässigem Han-
-
-deln in Fällen vor, in denen es die Billigkeit erfordert.
-
-2. Kantonsrat
-Art. 632
-Bestand
+###### Art. 63[^4]
 
 Der Kantonsrat besteht aus 120 Mitgliedern.
-Art. 64
 
-Zuständigkeit
-a. Wahlen
+### Zuständigkeit
+
+#### a. Wahlen
+
+###### Art. 64
 
 Der Kantonsrat wählt:
-a.
 
-seine Organe nach Massgabe des Geschäftsreglements;
+- a. seine Organe nach Massgabe des Geschäftsreglements;
+- b. seine Vertretungen in interkantonalen und internationalen parlamentarischen Versammlungen und Kommissionen;
+- c. die Regierungspräsidentin oder den Regierungspräsidenten;
+- d. auf Antrag der Regierung die Staatssekretärin oder den Staatssekretär;
+- e. die Präsidentin oder den Präsidenten sowie die weiteren Mitglieder des Kantonsgerichtes und des Verwaltungsgerichtes;
+- f. weitere durch Gesetz bezeichnete Behörden und Organe.
 
-b.
+#### b. Sachgeschäfte
 
-seine Vertretungen in interkantonalen und internationalen parlamentarischen Versammlungen und Kommissionen;
-
-c.
-
-die Regierungspräsidentin oder den Regierungspräsidenten;
-
-d.
-
-auf Antrag der Regierung die Staatssekretärin oder den Staatssekretär;
-
-e.
-
-die Präsidentin oder den Präsidenten sowie die weiteren Mitglieder des Kantonsgerichtes und des Verwaltungsgerichtes;
-
-f.
-
-weitere durch Gesetz bezeichnete Behörden und Organe.
-
-Art. 65
-b. Sachgeschäfte
-
-2
+###### Art. 65
 
 Der Kantonsrat:
-a.
 
-beschliesst Verfassungsänderungen;
+- a. beschliesst Verfassungsänderungen;
+- b. beschliesst Erlass, Änderung und Aufhebung von Gesetzen;
+- c. genehmigt Abschluss und Kündigung zwischenstaatlicher Vereinbarungen mit Verfassungs- und Gesetzesrang;
+- d. erlässt ein Geschäftsreglement und legt die parlamentarischen Instrumente fest;
+- e. informiert sich über die Aussenbeziehungen und legt Ziele für deren Ausgestaltung fest;
+- f. beschliesst über Voranschlag und Steuerfuss sowie über die Genehmigung der Rechnung;
+- g. beschliesst über neue Ausgaben, die den im Gesetz festgelegten Betrag übersteigen;
+- h. behandelt nach Massgabe des Gesetzes den Aufgaben- und Finanzplan;
+- i. berät Berichte;
+- j. beaufsichtigt Regierung und Staatsverwaltung;
+- k. beaufsichtigt den Geschäftsgang der Gerichte;
+- l. reicht nach Massgabe der Bundesverfassung Standesinitiativen ein;
+- m. erfüllt weitere Aufgaben, die ihm das Gesetz überträgt.
 
-b.
+### Abstimmungen
 
-beschliesst Erlass, Änderung und Aufhebung von Gesetzen;
+###### Art. 66
 
-c.
+<sup>1</sup> In den Abstimmungen entscheidet die Mehrheit der stimmenden Mitglieder des Kantonsrates.
 
-genehmigt Abschluss und Kündigung zwischenstaatlicher
-Vereinbarungen mit Verfassungs- und Gesetzesrang;
+<sup>2</sup> Das Geschäftsreglement kann für bestimmte Geschäfte die Zustimmung der Mehrheit der Mitglieder des Kantonsrates vorsehen.
 
-d.
+### Gesetzgebung
 
-erlässt ein Geschäftsreglement und legt die parlamentarischen
-Instrumente fest;
+###### Art. 67
 
-e.
+Der Kantonsrat erlässt ein Gesetz mit ausdrücklicher oder stillschweigender Zustimmung der Stimmberechtigten, wenn in allgemeiner Form insbesondere:
 
-informiert sich über die Aussenbeziehungen und legt Ziele für
-deren Ausgestaltung fest;
+- a. Rechte und Pflichten von Privaten sowie von Kanton, Gemeinden und anderen öffentlich-rechtlichen Körperschaften festgelegt werden;
+- b. die Grundzüge von Organisation und Verfahren in Kanton, Gemeinden und anderen öffentlich-rechtlichen Körperschaften und Anstalten geordnet werden.
 
-f.
+### Dringlichkeit
 
-beschliesst über Voranschlag und Steuerfuss sowie über die
-Genehmigung der Rechnung;
+###### Art. 68
 
-g.
+Aus Gründen zeitlicher Dringlichkeit kann der Kantonsrat mit Zustimmung der Mehrheit seiner Mitglieder Gesetze oder Finanzbeschlüsse sofort in Vollzug setzen. Spätestens nach einem Jahr müssen diese dem Referendum unterstellt werden.
 
-beschliesst über neue Ausgaben, die den im Gesetz festgelegten Betrag übersteigen;
+## 3. Regierung
 
-Angenommen in der Volksabstimmung vom 11. März 2007. Gewährleistungsbeschluss
-vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 7, 2007 7663).
+### Kollegium
 
-15
+###### Art. 69
 
-131.225
+<sup>1</sup> Die Regierung besteht aus sieben Mitgliedern.
 
-Kantonsverfassungen
+<sup>2</sup> Sie fasst und vertritt ihre Beschlüsse als Kollegium.
 
-h.
+### Vorsitz
 
-behandelt nach Massgabe des Gesetzes den Aufgaben- und
-Finanzplan;
-
-i.
-
-berät Berichte;
-
-j.
-
-beaufsichtigt Regierung und Staatsverwaltung;
-
-k.
-
-beaufsichtigt den Geschäftsgang der Gerichte;
-
-l.
-
-reicht nach Massgabe der Bundesverfassung Standesinitiativen
-ein;
-
-m. erfüllt weitere Aufgaben, die ihm das Gesetz überträgt.
-Art. 66
-Abstimmungen
-
-1 In
-
-den Abstimmungen entscheidet die Mehrheit der stimmenden
-Mitglieder des Kantonsrates.
-
-2 Das Geschäftsreglement kann für bestimmte Geschäfte die Zustim-
-
-mung der Mehrheit der Mitglieder des Kantonsrates vorsehen.
-Art. 67
-Gesetzgebung
-
-Der Kantonsrat erlässt ein Gesetz mit ausdrücklicher oder stillschweigender Zustimmung der Stimmberechtigten, wenn in allgemeiner
-Form insbesondere:
-a.
-
-Rechte und Pflichten von Privaten sowie von Kanton, Gemeinden und anderen öffentlich-rechtlichen Körperschaften
-festgelegt werden;
-
-b.
-
-die Grundzüge von Organisation und Verfahren in Kanton,
-Gemeinden und anderen öffentlich-rechtlichen Körperschaften
-und Anstalten geordnet werden.
-
-Art. 68
-Dringlichkeit
-
-Aus Gründen zeitlicher Dringlichkeit kann der Kantonsrat mit Zustimmung der Mehrheit seiner Mitglieder Gesetze oder Finanzbeschlüsse sofort in Vollzug setzen. Spätestens nach einem Jahr
-müssen diese dem Referendum unterstellt werden.
-
-3. Regierung
-Art. 69
-Kollegium
-
-1 Die Regierung besteht aus sieben Mitgliedern.
-2 Sie fasst und vertritt ihre Beschlüsse als Kollegium.
-
-16
-
-131.225
-
-St. Gallen
-
-Art. 70
-Vorsitz
+###### Art. 70
 
 Die Regierungspräsidentin oder der Regierungspräsident:
-a.
 
-leitet die Verhandlungen;
+- a. leitet die Verhandlungen;
+- b. überwacht den Geschäftsgang;
+- c. vertritt die Regierung, soweit kein anderes Mitglied damit betraut wird;
+- d. erfüllt die besonderen Aufgaben, die das Gesetz der oder dem Vorsitzenden der Kollegialbehörde überträgt.
 
-b.
+### Zuständigkeit
 
-überwacht den Geschäftsgang;
+#### a. Regierungsaufgaben
 
-c.
+###### Art. 71
 
-vertritt die Regierung, soweit kein anderes Mitglied damit betraut wird;
+<sup>1</sup> Die Regierung bezeichnet im Rahmen der Gesetzgebung Ziele und Mittel staatlichen Handelns. Sie plant und koordiniert die Staatstätigkeit.
 
-d.
+<sup>2</sup> Sie vertritt den Staat.
 
-erfüllt die besonderen Aufgaben, die das Gesetz der oder dem
-Vorsitzenden der Kollegialbehörde überträgt.
+<sup>3</sup> Sie leitet die Staatsverwaltung und bestimmt deren Organisation.
 
-Art. 71
-Zuständigkeit
-a. Regierungsaufgaben
+#### b. Wahlen
 
-1 Die Regierung bezeichnet im Rahmen der Gesetzgebung Ziele und
+###### Art. 72
 
-Mittel staatlichen Handelns. Sie plant und koordiniert die Staatstätigkeit.
-2 Sie vertritt den Staat.
-3 Sie leitet die Staatsverwaltung und bestimmt deren Organisation.
+<sup>1</sup> Die Regierung nimmt die Wahlen vor, die ihr das Gesetz zuweist.
 
-Art. 72
-b. Wahlen
+<sup>2</sup> Sie bezeichnet ihre Vertretungen in nichtstaatlichen Einrichtungen.
 
-1 Die Regierung nimmt die Wahlen vor, die ihr das Gesetz zuweist.
-2 Sie bezeichnet ihre Vertretungen in nichtstaatlichen Einrichtungen.
+#### c. Sachgeschäfte
 
-Art. 73
-c. Sachgeschäfte
+###### Art. 73
 
 Die Regierung:
-a.
 
-bereitet in der Regel die Geschäfte des Kantonsrates vor;
+- a. bereitet in der Regel die Geschäfte des Kantonsrates vor;
+- b.
+  setzt Verfassung, Gesetze, zwischenstaatliche Vereinbarungen sowie Beschlüsse des Kantonsrates um, insbesondere durch:
+  - 1. Verordnungen;
+  - 2. Vollzugshandlungen;
+  - 3. Vertragsabschlüsse;
+- c. berichtet dem Kantonsrat über ihre Tätigkeit;
+- d. unterbreitet dem Kantonsrat Voranschlag und Rechnung;
+- e. unterbreitet dem Kantonsrat nach Massgabe des Gesetzes den Aufgaben- und Finanzplan;
+- f. erstellt Vernehmlassungen zuhanden der Bundesbehörden, soweit sie nicht nachgeordnete Stellen damit beauftragt;
+- g. stellt die Führung in ausserordentlichen Lagen sicher;
+- h. entscheidet in besonderen Rechtsstreitigkeiten;
+- i. entscheidet über Begnadigungsgesuche;
+- j. erfüllt weitere Aufgaben, die ihr das Gesetz überträgt.
 
-b.
+#### d. Aussenbeziehungen
 
-setzt Verfassung, Gesetze, zwischenstaatliche Vereinbarungen
-sowie Beschlüsse des Kantonsrates um, insbesondere durch:
-1. Verordnungen;
-2. Vollzugshandlungen;
-3. Vertragsabschlüsse;
+###### Art. 74
 
-c.
+<sup>1</sup> Die Regierung leitet die staatliche Zusammenarbeit mit dem Bund, den anderen Kantonen und dem Ausland.
 
-berichtet dem Kantonsrat über ihre Tätigkeit;
+<sup>2</sup>
 
-d.
+Im Rahmen ihrer Zuständigkeiten:
 
-unterbreitet dem Kantonsrat Voranschlag und Rechnung;
+- a. schliesst sie zwischenstaatliche Vereinbarungen ab;
+- b. bezeichnet sie Vertretungen des Staates in zwischenstaatlichen Einrichtungen;
+- c. informiert sie den Kantonsrat über die Aussenbeziehungen, insbesondere über laufende Verhandlungen zu wichtigen zwischenstaatlichen Vereinbarungen.
 
-e.
+<sup>3</sup>
 
-unterbreitet dem Kantonsrat nach Massgabe des Gesetzes den
-Aufgaben- und Finanzplan;
+Die Regierung ist nach Massgabe der Bundesverfassung zuständig:
 
-f.
+- 1. zur Einreichung von Standesinitiativen, soweit nicht der Kantonsrat das Recht ausübt;
+- 2. zur Mitwirkung beim Standesreferendum.
 
-erstellt Vernehmlassungen zuhanden der Bundesbehörden,
-soweit sie nicht nachgeordnete Stellen damit beauftragt;
+#### e. Dringlichkeit
 
-g.
+###### Art. 75
 
-stellt die Führung in ausserordentlichen Lagen sicher;
+Soweit unaufschiebbarer Regelungsbedarf besteht und das ordentliche Verfahren wegen zeitlicher Dringlichkeit nicht durchgeführt werden kann, setzt die Regierung durch Verordnung vorläufig Recht. Sie stellt dem Kantonsrat ohne Verzug Antrag auf Erlass gesetzlicher Bestimmungen. Die Verordnung wird längstens zwei Jahre angewendet.
 
-h.
+#### f. Übertragung
 
-entscheidet in besonderen Rechtsstreitigkeiten;
+###### Art. 76
 
-i.
+Zuständigkeiten der Regierung können nach Massgabe des Gesetzes übertragen werden auf:
 
-entscheidet über Begnadigungsgesuche;
+- a. der Regierung nachgeordnete Dienststellen;
+- b. Kommissionen mit ausführenden Befugnissen;
+- c. öffentlich-rechtliche Anstalten;
+- d. Private.
 
-17
+## 4. Justiz
 
-131.225
+### Grundsätze
 
-Kantonsverfassungen
+###### Art. 77
 
-j.
+<sup>1</sup> Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung durch eine richterliche Behörde. Das Gesetz kann in öffentlich-rechtlichen Streitigkeiten die richterliche Beurteilung in besonderen Fällen ausschliessen.
 
-erfüllt weitere Aufgaben, die ihr das Gesetz überträgt.
+<sup>2</sup> Das Gesetz regelt unter Vorbehalt des Bundesrechts die Verfahren der Zivil-, Straf-, Staats- und Verwaltungsrechtspflege sowie die Gerichtsorganisation.
 
-Art. 74
-d. Aussenbeziehungen
+<sup>3</sup> Rechtspflegeverfahren und Gerichtsorganisation gewährleisten, dass rasch und verlässlich Recht gesprochen wird.
 
-1 Die Regierung leitet die staatliche Zusammenarbeit mit dem Bund,
+### Rechtspflege
 
-den anderen Kantonen und dem Ausland.
-2 Im Rahmen ihrer Zuständigkeiten:
+#### a. in Zivilsachen
 
-a.
+###### Art. 78
 
-schliesst sie zwischenstaatliche Vereinbarungen ab;
+<sup>1</sup> Die Zivilgerichtsbarkeit wird durch erstinstanzliche Zivilgerichte und das Kantonsgericht ausgeübt. Das Gesetz kann weitere Gerichte vorsehen.
 
-b.
+<sup>2</sup>
 
-bezeichnet sie Vertretungen des Staates in zwischenstaatlichen
-Einrichtungen;
+Das Gesetz sieht vor, dass zwei ordentliche Instanzen Recht sprechen. Es weicht von diesem Grundsatz ab, wenn:
 
-c.
+- a. die oberste Gerichtsinstanz im Kanton als einzige zuständig ist;
+- b. Bagatellsachen zu entscheiden sind.
 
-informiert sie den Kantonsrat über die Aussenbeziehungen,
-insbesondere über laufende Verhandlungen zu wichtigen zwischenstaatlichen Vereinbarungen.
+#### b. in Strafsachen
 
-3 Die Regierung ist nach Massgabe der Bundesverfassung zuständig:
+###### Art. 79
 
-1.
+<sup>1</sup> Die Strafgerichtsbarkeit wird durch erstinstanzliche Strafgerichte und das Kantonsgericht ausgeübt.
 
-zur Einreichung von Standesinitiativen, soweit nicht der Kantonsrat das Recht ausübt;
+<sup>2</sup> Das Gesetz kann Verwaltungsstrafbefugnisse den Verwaltungsbehörden des Kantons und der Gemeinden übertragen. Die richterliche Überprüfung bleibt vorbehalten.
 
-2.
+<sup>3</sup> Das Gesetz sieht vor, dass zwei ordentliche Gerichtsinstanzen Recht sprechen. Es weicht von diesem Grundsatz ab, wenn Bagatellsachen zu entscheiden sind.
 
-zur Mitwirkung beim Standesreferendum.
+#### c. in Staats- und Verwaltungssachen
 
-Art. 75
-e. Dringlichkeit
+###### Art. 80
 
-Soweit unaufschiebbarer Regelungsbedarf besteht und das ordentliche
-Verfahren wegen zeitlicher Dringlichkeit nicht durchgeführt werden
-kann, setzt die Regierung durch Verordnung vorläufig Recht. Sie stellt
-dem Kantonsrat ohne Verzug Antrag auf Erlass gesetzlicher Bestimmungen. Die Verordnung wird längstens zwei Jahre angewendet.
-Art. 76
+Die Rechtspflege in Staats- und Verwaltungssachen wird ausgeübt durch:
 
-f. Übertragung
+- a. Verwaltungsbehörden des Kantons und der Gemeinden;
+- b. das Verwaltungsgericht als oberstes Gericht;
+- c. weitere gerichtliche Instanzen der Verwaltungsrechtspflege.
 
-Zuständigkeiten der Regierung können nach Massgabe des Gesetzes
-übertragen werden auf:
-a.
+### Konkrete <br>Normenkontrolle
 
-der Regierung nachgeordnete Dienststellen;
+###### Art. 81
 
-b.
+Recht sprechende Instanzen überprüfen im konkreten Anwendungsfall eine Gesetzes- oder Verordnungsvorschrift auf ihre Übereinstimmung mit übergeordnetem Recht.
 
-Kommissionen mit ausführenden Befugnissen;
+# VII. Finanzordnung
 
-c.
+## Haushaltsgrundsätze
 
-öffentlich-rechtliche Anstalten;
+###### Art. 82
 
-d.
+<sup>1</sup> Das Gesetz stellt sicher, dass die Finanzhaushalte von Kanton und Gemeinden ausgeglichen sind.
 
-Private.
+<sup>2</sup> Kanton und Gemeinden verwenden die öffentlichen Mittel wirtschaftlich und wirksam.
 
-4. Justiz
-Art. 77
-Grundsätze
+<sup>3</sup> Sie berücksichtigen für Voranschlag und Rechnung die Grundsätze von Transparenz und Öffentlichkeit.
 
-1 Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung
+## Einnahmen
 
-durch eine richterliche Behörde. Das Gesetz kann in öffentlich-rechtlichen Streitigkeiten die richterliche Beurteilung in besonderen Fällen
-ausschliessen.
-18
+### a. Kanton
 
-131.225
+###### Art. 83
 
-St. Gallen
+<sup>1</sup>
 
-2 Das Gesetz regelt unter Vorbehalt des Bundesrechts die Verfahren
+Der Kanton beschafft sich die Mittel insbesondere:
 
-der Zivil-, Straf-, Staats- und Verwaltungsrechtspflege sowie die
-Gerichtsorganisation.
-3 Rechtspflegeverfahren und Gerichtsorganisation gewährleisten, dass
+- a. durch Steuern und andere Abgaben;
+- b. aus den Erträgen seines Vermögens;
+- c. aus Beiträgen und Leistungsentschädigungen Dritter.
 
-rasch und verlässlich Recht gesprochen wird.
-Art. 78
-Rechtspflege
-a. in Zivilsachen
+<sup>2</sup> Er kann Fremdmittel zur Finanzierung von Investitionen und zur Sicherstellung der Liquidität aufnehmen.
 
-1 Die Zivilgerichtsbarkeit wird durch erstinstanzliche Zivilgerichte und
+<sup>3</sup> Steuern werden nach Massgabe der Gleichmässigkeit, der Allgemeinheit und der wirtschaftlichen Leistungsfähigkeit erhoben.
 
-das Kantonsgericht ausgeübt. Das Gesetz kann weitere Gerichte vorsehen.
-2 Das Gesetz sieht vor, dass zwei ordentliche Instanzen Recht spre-
+### b. Gemeinde
 
-chen. Es weicht von diesem Grundsatz ab, wenn:
-a.
+###### Art. 84
 
-die oberste Gerichtsinstanz im Kanton als einzige zuständig ist;
+<sup>1</sup> Das Gesetz bestimmt die Gemeindesteuern.
 
-b.
+<sup>2</sup> Die Gemeinde bestimmt ihre weiteren Einnahmen, soweit das Gesetz diese nicht festlegt.
 
-Bagatellsachen zu entscheiden sind.
+## Finanzausgleich
 
-Art. 79
-b. in Strafsachen
+###### Art. 85
 
-1 Die
+Das Gesetz regelt den Finanzausgleich. Dieser hat zum Ziel, den politischen Gemeinden die notwendigen Mittel zur Verfügung zu stellen, finanzielle Unterschiede zwischen den Gemeinden zu verringern und übermässige Belastungen der Gemeinden auszugleichen.
 
-Strafgerichtsbarkeit wird durch erstinstanzliche Strafgerichte
-und das Kantonsgericht ausgeübt.
+## Vorteilsabgeltung
 
-2 Das
+###### Art. 86
 
-Gesetz kann Verwaltungsstrafbefugnisse den Verwaltungsbehörden des Kantons und der Gemeinden übertragen. Die richterliche
-Überprüfung bleibt vorbehalten.
+<sup>1</sup> Das Gesetz kann die Abgeltung von Vorteilen an den Kanton vorsehen, wenn der politischen Gemeinde aus der Erfüllung von Aufgaben durch den Kanton besondere Vorteile erwachsen.
 
-3 Das Gesetz sieht vor, dass zwei ordentliche Gerichtsinstanzen Recht
+<sup>2</sup> Es kann die Abgeltung von Vorteilen an politische Gemeinden vorsehen, wenn anderen Gemeinden oder dem Kanton aus der Erfüllung von Aufgaben besondere Vorteile erwachsen.
 
-sprechen. Es weicht von diesem Grundsatz ab, wenn Bagatellsachen
-zu entscheiden sind.
-Art. 80
-c. in Staats- und
-Verwaltungssachen
+<sup>3</sup> Die Mitwirkung aller Beteiligten wird gewahrt.
 
-Die Rechtspflege in Staats- und Verwaltungssachen wird ausgeübt
-durch:
-a.
+## Kontrolle der <br>Finanzhaushalte
 
-Verwaltungsbehörden des Kantons und der Gemeinden;
+###### Art. 87
 
-b.
+Die Finanzhaushalte werden nach Massgabe des Gesetzes durch unabhängige und fachkundige Organe kontrolliert.
 
-das Verwaltungsgericht als oberstes Gericht;
+# VIII. Gemeinden
 
-c.
+## Gemeindearten
 
-weitere gerichtliche Instanzen der Verwaltungsrechtspflege.
+###### Art. 88
 
-Art. 81
-Konkrete
-Normenkontrolle
+<sup>1</sup>
 
-Recht sprechende Instanzen überprüfen im konkreten Anwendungsfall
-eine Gesetzes- oder Verordnungsvorschrift auf ihre Übereinstimmung
-mit übergeordnetem Recht.
+Gemeinden sind:
 
-19
+- a. die politische Gemeinde;
+- b. die Schulgemeinde;
+- c. die Ortsgemeinde.
 
-131.225
+<sup>2</sup> Schulgemeinde und Ortsgemeinde sind Spezialgemeinden.
 
-Kantonsverfassungen
+<sup>3</sup> Das Gesetz kann weitere Spezialgemeinden vorsehen.
 
-VII. Finanzordnung
-Art. 82
-Haushaltsgrundsätze
+## Gemeindeautonomie
 
-1 Das Gesetz stellt sicher, dass die Finanzhaushalte von Kanton und
+###### Art. 89
 
-Gemeinden ausgeglichen sind.
-2 Kanton
+<sup>1</sup> Die Gemeinde ist autonom, soweit das Gesetz ihre Entscheidungsfreiheit nicht einschränkt.
 
-und Gemeinden verwenden die öffentlichen Mittel wirtschaftlich und wirksam.
+<sup>2</sup> In der Rechtsetzung hat die Gemeinde Entscheidungsfreiheit, wenn das Gesetz keine abschliessende Regelung trifft oder die Gemeinde ausdrücklich zur Rechtsetzung ermächtigt.
 
-3 Sie berücksichtigen für Voranschlag und Rechnung die Grundsätze
+<sup>3</sup> Der Kanton beachtet bei seinem Handeln die möglichen Auswirkungen auf die Gemeinden.
 
-von Transparenz und Öffentlichkeit.
-Art. 83
-Einnahmen
-a. Kanton
+## Aufgaben
 
-1 Der Kanton beschafft sich die Mittel insbesondere:
-
-a.
-
-durch Steuern und andere Abgaben;
-
-b.
-
-aus den Erträgen seines Vermögens;
-
-c.
-
-aus Beiträgen und Leistungsentschädigungen Dritter.
-
-2 Er kann Fremdmittel zur Finanzierung von Investitionen und zur
-
-Sicherstellung der Liquidität aufnehmen.
-3 Steuern
-
-werden nach Massgabe der Gleichmässigkeit, der Allgemeinheit und der wirtschaftlichen Leistungsfähigkeit erhoben.
-Art. 84
-
-b. Gemeinde
-
-1 Das Gesetz bestimmt die Gemeindesteuern.
-2 Die Gemeinde bestimmt ihre weiteren Einnahmen, soweit das Gesetz
-
-diese nicht festlegt.
-Art. 85
-Finanzausgleich
-
-Das Gesetz regelt den Finanzausgleich. Dieser hat zum Ziel, den politischen Gemeinden die notwendigen Mittel zur Verfügung zu stellen,
-finanzielle Unterschiede zwischen den Gemeinden zu verringern und
-übermässige Belastungen der Gemeinden auszugleichen.
-
-Vorteilsabgeltung
-
-1 Das Gesetz kann die Abgeltung von Vorteilen an den Kanton vor-
-
-Art. 86
-sehen, wenn der politischen Gemeinde aus der Erfüllung von Aufgaben durch den Kanton besondere Vorteile erwachsen.
-2 Es kann die Abgeltung von Vorteilen an politische Gemeinden vor-
-
-sehen, wenn anderen Gemeinden oder dem Kanton aus der Erfüllung
-von Aufgaben besondere Vorteile erwachsen.
-3 Die Mitwirkung aller Beteiligten wird gewahrt.
-
-20
-
-131.225
-
-St. Gallen
-
-Art. 87
-Kontrolle der
-Finanzhaushalte
-
-Die Finanzhaushalte werden nach Massgabe des Gesetzes durch
-unabhängige und fachkundige Organe kontrolliert.
-
-VIII. Gemeinden
-Art. 88
-Gemeindearten
-
-1 Gemeinden sind:
-
-a.
-
-die politische Gemeinde;
-
-b.
-
-die Schulgemeinde;
-
-c.
-
-die Ortsgemeinde.
-
-2 Schulgemeinde und Ortsgemeinde sind Spezialgemeinden.
-3 Das Gesetz kann weitere Spezialgemeinden vorsehen.
-
-Art. 89
-Gemeindeautonomie
-
-1 Die Gemeinde ist autonom, soweit das Gesetz ihre Entscheidungs-
-
-freiheit nicht einschränkt.
-2 In der Rechtsetzung hat die Gemeinde Entscheidungsfreiheit, wenn
-
-das Gesetz keine abschliessende Regelung trifft oder die Gemeinde
-ausdrücklich zur Rechtsetzung ermächtigt.
-3 Der Kanton beachtet bei seinem Handeln die möglichen Auswirkun-
-
-gen auf die Gemeinden.
-Art. 90
-Aufgaben
+###### Art. 90
 
 Die Gemeinde erfüllt die Aufgaben, die der Kanton ihr durch Verfassung und Gesetz zuweist, sowie im Rahmen ihrer Autonomie Aufgaben, die sie im öffentlichen Interesse selbst wählt.
 
-Politische
-Gemeinde
+## Politische <br>Gemeinde
 
-1 Das
+###### Art. 91
 
-Art. 91
-Gebiet des Kantons St. Gallen ist in politische Gemeinden
-gegliedert.
+<sup>1</sup> Das Gebiet des Kantons St. Gallen ist in politische Gemeinden gegliedert.
 
-2 Das Gesetz bestimmt Zahl und Namen.
-3 Die politische Gemeinde erfüllt die Gemeindeaufgaben, soweit diese
+<sup>2</sup> Das Gesetz bestimmt Zahl und Namen.
 
-nicht von Spezialgemeinden wahrgenommen werden.
-Art. 92
-Schulgemeinde
+<sup>3</sup> Die politische Gemeinde erfüllt die Gemeindeaufgaben, soweit diese nicht von Spezialgemeinden wahrgenommen werden.
+
+## Schulgemeinde
+
+###### Art. 92
 
 Die Schulgemeinde erfüllt die ihr durch das Gesetz übertragenen Aufgaben im Schul- und Bildungsbereich.
-21
 
-131.225
+## Ortsgemeinde
 
-Kantonsverfassungen
+###### Art. 93
 
-Art. 93
-Ortsgemeinde
+Die Ortsgemeinde erfüllt mit ihren Mitteln gemeinnützige, kulturelle und andere Aufgaben im öffentlichen Interesse. Ihre Leistungen kommen der Allgemeinheit zugute.
 
-Die Ortsgemeinde erfüllt mit ihren Mitteln gemeinnützige, kulturelle
-und andere Aufgaben im öffentlichen Interesse. Ihre Leistungen
-kommen der Allgemeinheit zugute.
-Art. 94
+## Organisation
 
-Organisation
-a. Grundlagen
+### a. Grundlagen
 
-1 Das Gesetz regelt die politischen Rechte sowie die Grundzüge von
+###### Art. 94
 
-Organisation und Finanzhaushalt der Gemeinde.
-2 Die
+<sup>1</sup> Das Gesetz regelt die politischen Rechte sowie die Grundzüge von Organisation und Finanzhaushalt der Gemeinde.
 
-Gemeinde erlässt eine Gemeindeordnung, die insbesondere
-Organisation und Zuständigkeit der Behörden regelt.
-Art. 95
+<sup>2</sup> Die Gemeinde erlässt eine Gemeindeordnung, die insbesondere Organisation und Zuständigkeit der Behörden regelt.
 
-b. Gemeindeorgane
+### b. Gemeindeorgane
 
-1 Organe der Gemeinde sind:
+###### Art. 95
 
-a.
+<sup>1</sup>
 
-die Bürgerschaft, die in der Bürgerversammlung oder an der
-Urne entscheidet;
+Organe der Gemeinde sind:
 
-b.
+- a. die Bürgerschaft, die in der Bürgerversammlung oder an der Urne entscheidet;
+- b. der Rat;
+- b<sup>bis</sup>.[^5] der Einbürgerungsrat;
+- c. das Parlament in Gemeinden ohne Bürgerversammlung;
+- d. die Geschäftsprüfungskommission in Gemeinden mit Bürgerversammlung.
 
-der Rat;
+<sup>2</sup> Das Gesetz kann weitere Gemeindebehörden einsetzen.
 
-c.
+## Zusammenarbeit
 
-das Parlament in Gemeinden ohne Bürgerversammlung;
+### a. Grundsatz
 
-d.
+###### Art. 96
 
-die Geschäftsprüfungskommission in Gemeinden mit Bürgerversammlung.
+<sup>1</sup>
 
-2 Das Gesetz kann weitere Gemeindebehörden einsetzen.
+Die Gemeinde arbeitet durch Vereinbarung mit anderen Gemeinden zusammen, insbesondere durch:
 
-Art. 96
-Zusammenarbeit
-a. Grundsatz
+- a. Übertragung oder gemeinsame Erfüllung von Aufgaben;
+- b.[^6]
+  Schaffung von:
+  - 1. Gemeindeverbänden zur Erfüllung mehrerer Aufgaben,
+  - 2. Zweckverbänden zur Erfüllung einer oder mehrerer sachlich zusammenhängender Aufgaben. Körperschaften und Anstalten, die Gemeindeaufgaben erfüllen, können dem Zweckverband angehören, wenn sie zum Verbandszweck eine besondere Beziehung haben.
 
-1 Die Gemeinde arbeitet durch Vereinbarung mit anderen Gemeinden
+<sup>2</sup> Das Gesetz regelt das Verfahren und fördert die Zusammenarbeit.
 
-zusammen, insbesondere durch:
-a.
+<sup>3</sup> Es kann vorsehen, dass Mehraufwendungen im Finanzausgleich nicht berücksichtigt oder Beiträge herabgesetzt werden, wenn eine gebotene Zusammenarbeit unterbleibt.
 
-Übertragung oder gemeinsame Erfüllung von Aufgaben;
+### b. Gemeindeverband
 
-b.
+###### Art. 97[^7]
 
-Schaffung von Gemeindeverbänden.
+<sup>1</sup> Die Gemeinde entscheidet über die Mitgliedschaft im Gemeindeverband oder im Zweckverband. Sie kann nach Massgabe des Gesetzes zur Mitgliedschaft verpflichtet werden, wenn ein wirtschaftlicher Mitteleinsatz oder eine wirksame Aufgabenerfüllung es verlangen. Die Stimmberechtigten der im Gemeindeverband zusammengeschlossenen Gemeinden bilden die Verbandsbürgerschaft.
 
-2 Das Gesetz regelt das Verfahren und fördert die Zusammenarbeit.
-3 Es
+<sup>2</sup> Die Bürgerschaften der in einem Zweckverband beteiligten Gemeinden entscheiden nach Massgabe von Verbandsvereinbarung und Gemeindeordnung.
 
-kann vorsehen, dass Mehraufwendungen im Finanzausgleich
-nicht berücksichtigt oder Beiträge herabgesetzt werden, wenn eine
-gebotene Zusammenarbeit unterbleibt.
-Art. 97
+## Änderungen <br>im Bestand <br>der Gemeinden
 
-b. Gemeindeverband
+### a. Verfahren
 
-1 Gemeinden können sich zur Erfüllung gemeinsamer Aufgaben zu
+###### Art. 98
 
-einem Gemeindeverband zusammenschliessen. Das Gesetz regelt das
-Verfahren.
-2 Die Gemeinde entscheidet über Beitritt und Austritt. Eine Gemeinde
+<sup>1</sup>
 
-kann nach Massgabe des Gesetzes zur Mitgliedschaft verpflichtet
-werden, wenn ein wirtschaftlicher Mitteleinsatz oder eine wirksame
-Aufgabenerfüllung es verlangen.
-22
+Das Gesetz regelt:
 
-131.225
+- a. die Vereinigung von Gemeinden zu einer neuen Gemeinde;
+- b. die Abtrennung von Gemeindeteilen zur Vereinigung mit einer anderen Gemeinde oder zur Bildung einer neuen Gemeinde;
+- c. die Aufhebung von Gemeinden, die keine Aufgaben im öffentlichen Interesse mehr erfüllen.
 
-St. Gallen
+<sup>2</sup> Es regelt den Übergang von Rechten und Pflichten.
 
-3 Die
+### b. Förderung <br>der Vereinigung
 
-Stimmberechtigten der im Gemeindeverband zusammengeschlossenen Gemeinden bilden die Verbandsbürgerschaft. Diese
-entscheidet nach Massgabe der Verbandsvereinbarung.
-Art. 98
+###### Art. 99
 
-Änderungen
-im Bestand
-der Gemeinden
-a. Verfahren
+<sup>1</sup> Das Gesetz fördert die Vereinigung von Gemeinden im Interesse eines wirtschaftlichen Mitteleinsatzes oder einer wirksamen Aufgabenerfüllung.
 
-1 Das Gesetz regelt:
+<sup>2</sup>
 
-a.
+Unterbleibt eine gebotene Vereinigung oder werden andere Gemeinden in der Aufgabenerfüllung erheblich behindert, kann es vorsehen, dass:
 
-die Vereinigung von Gemeinden zu einer neuen Gemeinde;
+- a. Mehraufwendungen im Finanzausgleich nicht berücksichtigt oder Beiträge herabgesetzt werden;
+- b. Gemeinden vereinigt werden.
 
-b.
+## Aufsicht
 
-die Abtrennung von Gemeindeteilen zur Vereinigung mit einer
-anderen Gemeinde oder zur Bildung einer neuen Gemeinde;
+###### Art. 100
 
-c.
+<sup>1</sup> Die Gemeinde steht unter der Aufsicht des Kantons.
 
-die Aufhebung von Gemeinden, die keine Aufgaben im öffentlichen Interesse mehr erfüllen.
+<sup>2</sup> Die Aufsicht beschränkt sich im Bereich der Gemeindeautonomie auf die Überprüfung der Rechtmässigkeit.
 
-2 Es regelt den Übergang von Rechten und Pflichten.
+<sup>3</sup> Sie umfasst ausserhalb der Gemeindeautonomie die Überprüfung von Rechtmässigkeit und Angemessenheit, wenn das Gesetz nichts anderes vorsieht.
 
-Art. 99
-b. Förderung
-der Vereinigung
+# IX. Einbürgerung
 
-1 Das Gesetz fördert die Vereinigung von Gemeinden im Interesse
+## Grundsatz
 
-eines wirtschaftlichen Mitteleinsatzes oder einer wirksamen Aufgabenerfüllung.
-2 Unterbleibt eine gebotene Vereinigung oder werden andere Gemein-
+###### Art. 101
 
-den in der Aufgabenerfüllung erheblich behindert, kann es vorsehen,
-dass:
-a.
+Das Gemeindebürgerrecht der politischen Gemeinde ist Grundlage des Kantonsbürgerrechts.
 
-Mehraufwendungen im Finanzausgleich nicht berücksichtigt
-oder Beiträge herabgesetzt werden;
+## Erteilung <br>des Gemeindebürgerrechts
 
-b.
+###### Art. 102
 
-Gemeinden vereinigt werden.
+<sup>1</sup> Politische Gemeinde und Ortsgemeinde wirken bei der Erteilung des Gemeindebürgerrechts zusammen. Die um das Bürgerrecht nachsuchende Person bezeichnet die zuständige Ortsgemeinde, wenn im Gebiet der politischen Gemeinde mehrere Ortsgemeinden bestehen.
 
-Art. 100
-Aufsicht
+<sup>2</sup> Besteht keine Ortsgemeinde, ist die politische Gemeinde allein zuständig.
 
-1 Die Gemeinde steht unter der Aufsicht des Kantons.
-2 Die Aufsicht beschränkt sich im Bereich der Gemeindeautonomie
+## Einbürgerungsrat
 
-auf die Überprüfung der Rechtmässigkeit.
-3 Sie
+###### Art. 103
 
-umfasst ausserhalb der Gemeindeautonomie die Überprüfung
-von Rechtmässigkeit und Angemessenheit, wenn das Gesetz nichts
-anderes vorsieht.
+<sup>1</sup> Von den Räten der politischen Gemeinde und der Ortsgemeinde bezeichnete Ratsmitglieder bilden einen paritätisch zusammengesetzten Einbürgerungsrat. Die Präsidentin oder der Präsident des Rates der politischen Gemeinde führt den Vorsitz und entscheidet bei Stimmengleichheit.
 
-IX. Einbürgerung
-Art. 101
-Grundsatz
+<sup>2</sup> Besteht keine Ortsgemeinde, erfüllt der Rat der politischen Gemeinde die Aufgaben des Einbürgerungsrates.
 
-Das Gemeindebürgerrecht der politischen Gemeinde ist Grundlage des
-Kantonsbürgerrechts.
+<sup>3</sup> Trifft das Gesetz keine besondere Regelung, gelten sachgemäss die Bestimmungen über den Rat der politischen Gemeinde.
 
-23
+### a. Verfahren
 
-131.225
+###### Art. 104[^8]
 
-Kantonsverfassungen
+<sup>1</sup> Der Einbürgerungsrat beschliesst über die Erteilung des Gemeinde- und des Ortsbürgerrechts. Er gibt die Einbürgerung im amtlichen Publikationsorgan der politischen Gemeinde bekannt und legt seinen Beschluss mit Informationen über die Eignung der gesuchstellenden Person für die Einbürgerung öffentlich auf.
 
-Art. 102
-Erteilung
-des Gemeindebürgerrechts
+- Stimmberechtigte der politischen Gemeinde können beim Einbürgerungsrat nach Massgabe des Gesetzes schriftlich und begründet Einsprache gegen die Einbürgerung erheben. Der Einbürgerungsrat gibt der um das Bürgerrecht nachsuchenden Person Gelegenheit zur Stellungnahme.
 
-1 Politische Gemeinde und Ortsgemeinde wirken bei der Erteilung des
+<sup>3</sup> Über die Einbürgerung, gegen die gültig Einsprache erhoben wurde, entscheidet in Gemeinden mit Bürgerversammlung die Bürgerversammlung, in Gemeinden mit Parlament das Gemeindeparlament.
 
-Gemeindebürgerrechts zusammen. Die um das Bürgerrecht nachsuchende Person bezeichnet die zuständige Ortsgemeinde, wenn im
-Gebiet der politischen Gemeinde mehrere Ortsgemeinden bestehen.
-2 Besteht
+<sup>4</sup> Die Regierung beschliesst über die Erteilung des Kantonsbürgerrechts, nachdem das Gemeindebürgerrecht erteilt worden ist.
 
-keine Ortsgemeinde, ist die politische Gemeinde allein
+### b. Ergänzendes <br>Recht
 
-zuständig.
-Art. 103
-Einbürgerungsrat 1 Von
+###### Art. 104a[^9]
 
-den Räten der politischen Gemeinde und der Ortsgemeinde
-bezeichnete Ratsmitglieder bilden einen paritätisch zusammengesetzten Einbürgerungsrat. Die Präsidentin oder der Präsident des Rates der
-politischen Gemeinde führt den Vorsitz und entscheidet bei Stimmengleichheit.
+<sup>1</sup> Das Gesetz kann Mindestvoraussetzungen für die Erteilung des Gemeinde- und Ortsbürgerrechts aufstellen.
 
-2 Besteht keine Ortsgemeinde, erfüllt der Rat der politischen Gemein-
+<sup>2</sup>
 
-de die Aufgaben des Einbürgerungsrates.
-3 Trifft das Gesetz keine besondere Regelung, gelten sachgemäss die
+Das Gesetz regelt:
 
-Bestimmungen über den Rat der politischen Gemeinde.
-Art. 104
-Einbürgerung
-im Allgemeinen
+- a. das weitere Verfahren;
+- b. die Voraussetzungen für die Gültigkeit der Einsprache, insbesondere die Anforderungen an die Begründung;
+- c. den Rechtsschutz.
 
-1 Die Stimmberechtigten der politischen Gemeinde beschliessen über
+## Besondere Einbürgerung
 
-die Erteilung des Gemeinde- und Ortsbürgerrechts auf Antrag des
-Einbürgerungsrates. Besteht ein Gemeindeparlament, fasst dieses
-Beschluss.
-2 Die Regierung beschliesst über die Erteilung des Kantonsbürger-
+### a. Schweizerinnen und Schweizer
 
-rechts, nachdem das Gemeindebürgerrecht erteilt worden ist.
-3 Das Gesetz regelt das Verfahren. Es kann Mindestvoraussetzungen
+###### Art. 105
 
-aufstellen.
-Art. 105
-Besondere Einbürgerung
-a. Schweizerinnen und
-Schweizer
+Schweizerinnen und Schweizern wird das Gemeinde- und das Kantonsbürgerrecht auf Ersuchen erteilt, wenn sie wenigstens fünf Jahre in der politischen Gemeinde wohnen.
 
-Schweizerinnen und Schweizern wird das Gemeinde- und das Kantonsbürgerrecht auf Ersuchen erteilt, wenn sie wenigstens fünf Jahre
-in der politischen Gemeinde wohnen.
+### b. ausländische und staatenlose Jugendliche
 
-b. ausländische
-und staatenlose
-Jugendliche
+###### Art. 106
 
-1 Ausländischen und staatenlosen Jugendlichen wird das Gemeinde-
+<sup>1</sup>
 
-Art. 106
+Ausländischen und staatenlosen Jugendlichen wird das Gemeinde- und Kantonsbürgerrecht selbstständig erteilt, wenn sie:
 
-24
+- a. das Gesuch vor Vollendung des 20. Altersjahres stellen;
+- b. insgesamt während zehn Jahren in der Schweiz wohnen, davon während wenigstens fünf Jahren in der politischen Gemeinde.
 
-und Kantonsbürgerrecht selbstständig erteilt, wenn sie:
-a.
+<sup>2</sup> Das Gesetz regelt die weiteren Voraussetzungen.
 
-das Gesuch vor Vollendung des 20. Altersjahres stellen;
+### c. Zuständigkeit
 
-b.
+###### Art. 107
 
-insgesamt während zehn Jahren in der Schweiz wohnen, davon während wenigstens fünf Jahren in der politischen Gemeinde.
+<sup>1</sup> Der Einbürgerungsrat erteilt das Bürgerrecht der politischen Gemeinde.
 
-131.225
+<sup>2</sup> Mit der Erteilung des Bürgerrechts der politischen Gemeinde erwirbt die eingebürgerte Person auch das Ortsbürgerrecht der zugehörigen Ortsgemeinde.
 
-St. Gallen
+<sup>3</sup> Die Regierung beschliesst über die Erteilung des Kantonsbürgerrechts, nachdem das Gemeindebürgerrecht erteilt worden ist.
 
-2 Das Gesetz regelt die weiteren Voraussetzungen.
+### d. Verfahren
 
-Art. 107
-c. Zuständigkeit
-
-1 Der
-
-Einbürgerungsrat erteilt das Bürgerrecht der politischen Gemeinde.
-
-2 Mit der Erteilung des Bürgerrechts der politischen Gemeinde erwirbt
-
-die eingebürgerte Person auch das Ortsbürgerrecht der zugehörigen
-Ortsgemeinde.
-3 Die Regierung beschliesst über die Erteilung des Kantonsbürger-
-
-rechts, nachdem das Gemeindebürgerrecht erteilt worden ist.
-Art. 108
-d. Verfahren
+###### Art. 108
 
 Das Gesetz regelt Verfahren und Rechtsschutz.
 
-X. Öffentlich-rechtlich anerkannte
-Religionsgemeinschaften
-Art. 109
-Bestand und
-Anerkennung
+# X. Öffentlich-rechtlich anerkannte <br>Religionsgemeinschaften
 
-1 Als
+## Bestand und <br>Anerkennung
 
-öffentlich-rechtliche Körperschaften sind folgende Religionsgemeinschaften anerkannt:
-a.
+###### Art. 109
 
-der Katholische Konfessionsteil und seine Kirchgemeinden;
+<sup>1</sup>
 
-b.
+Als öffentlich-rechtliche Körperschaften sind folgende Religionsgemeinschaften anerkannt:
 
-die Evangelische Kirche und ihre Kirchgemeinden;
+- a. der Katholische Konfessionsteil und seine Kirchgemeinden;
+- b. die Evangelische Kirche und ihre Kirchgemeinden;
+- c. die Christkatholische Kirchgemeinde;
+- d. die Jüdische Gemeinde.
 
-c.
+<sup>2</sup> Das Bistum St. Gallen, die Evangelische Kirche, die Christkatholische Kirche und die Jüdische Gemeinde bestehen nach ihrem Selbstverständnis.
 
-die Christkatholische Kirchgemeinde;
+## Autonomie
 
-d.
+###### Art. 110
 
-die Jüdische Gemeinde.
+<sup>1</sup> Die Religionsgemeinschaften sind autonom.
 
-2 Das Bistum St. Gallen, die Evangelische Kirche, die Christkatholi-
+<sup>2</sup> Das Gesetz kann ihnen Steuerhoheit gewähren und den Steuerbezug durch den Staat vorsehen.
 
-sche Kirche und die Jüdische Gemeinde bestehen nach ihrem Selbstverständnis.
-Art. 110
-Autonomie
+## Organisation
 
-1 Die Religionsgemeinschaften sind autonom.
-2 Das Gesetz kann ihnen Steuerhoheit gewähren und den Steuerbezug
+###### Art. 111
 
-durch den Staat vorsehen.
-Art. 111
-Organisation
+<sup>1</sup> Die Religionsgemeinschaften regeln die Grundzüge ihrer Organisation in einem Erlass, der ihren Stimmberechtigten zur Abstimmung vorzulegen ist.
 
-1 Die Religionsgemeinschaften regeln die Grundzüge ihrer Organisa-
+<sup>2</sup>
 
-tion in einem Erlass, der ihren Stimmberechtigten zur Abstimmung
-vorzulegen ist.
-2 Die Regierung genehmigt den Erlass, wenn:
+Die Regierung genehmigt den Erlass, wenn:
 
-25
+- a. Stimmrecht und staatskirchenrechtliche Organisation demokratischen Grundsätzen entsprechen;
+- b. der Finanzhaushalt den Grundsätzen von Transparenz und Öffentlichkeit entspricht;
+- c. kein Widerspruch zu Bundes- und kantonalem Recht besteht.
 
-131.225
+# XI. Revision der Verfassung
 
-Kantonsverfassungen
+## 1. Revisionsverfahren
 
-a.
+### Grundsatz
 
-Stimmrecht und staatskirchenrechtliche Organisation demokratischen Grundsätzen entsprechen;
+###### Art. 112
 
-b.
+<sup>1</sup> Die Kantonsverfassung wird durch Gesamt- oder Teilrevision geändert.
 
-der Finanzhaushalt den Grundsätzen von Transparenz und Öffentlichkeit entspricht;
+<sup>2</sup> Soweit diese Verfassung nichts anderes bestimmt, erfolgt die Revision im Verfahren der Gesetzgebung.
 
-c.
+## 2. Gesamtrevision
 
-kein Widerspruch zu Bundes- und kantonalem Recht besteht.
+### Einleitung
 
-XI. Revision der Verfassung
-1. Revisionsverfahren
-Art. 112
-Grundsatz
+###### Art. 113
 
-1 Die Kantonsverfassung wird durch Gesamt- oder Teilrevision geän-
+Das Verfahren der Gesamtrevision der Kantonsverfassung wird mit einem Beschluss des Kantonsrates oder einer Verfassungsinitiative eingeleitet.
 
-dert.
-2 Soweit diese Verfassung nichts anderes bestimmt, erfolgt die Revi-
+### Vorabstimmung
 
-sion im Verfahren der Gesetzgebung.
+###### Art. 114
 
-2. Gesamtrevision
-Art. 113
-Einleitung
+<sup>1</sup> Die Stimmberechtigten stimmen in einer Vorabstimmung über die Durchführung der Gesamtrevision ab.
 
-Das Verfahren der Gesamtrevision der Kantonsverfassung wird mit
-einem Beschluss des Kantonsrates oder einer Verfassungsinitiative
-eingeleitet.
-Art. 114
+<sup>2</sup> Sie übertragen in der gleichen Vorabstimmung dem Kantonsrat oder einem Verfassungsrat die Durchführung.
 
-Vorabstimmung
+### Verfassungsrat
 
-1 Die Stimmberechtigten stimmen in einer Vorabstimmung über die
+###### Art. 115
 
-Durchführung der Gesamtrevision ab.
-2 Sie übertragen in der gleichen Vorabstimmung dem Kantonsrat oder
+<sup>1</sup> Ist die Durchführung einem Verfassungsrat übertragen worden, wählen die Stimmberechtigten diesen in sachgemässer Anwendung der Vorschriften über die Wahl des Kantonsrates.
 
-einem Verfassungsrat die Durchführung.
-Art. 115
-Verfassungsrat
+<sup>2</sup> Der Verfassungsrat besteht aus 180 Mitgliedern.
 
-1 Ist
+<sup>3</sup> Die Bestimmungen dieser Verfassung über die Gewaltenteilung für den Kantonsrat und über die Amtsdauer werden nicht angewendet.
 
-die Durchführung einem Verfassungsrat übertragen worden,
-wählen die Stimmberechtigten diesen in sachgemässer Anwendung
-der Vorschriften über die Wahl des Kantonsrates.
+### Abstimmung
 
-2 Der Verfassungsrat besteht aus 180 Mitgliedern.
-3 Die Bestimmungen dieser Verfassung über die Gewaltenteilung für
+###### Art. 116
 
-den Kantonsrat und über die Amtsdauer werden nicht angewendet.
+<sup>1</sup> Der vom Kantonsrat oder vom Verfassungsrat angenommene Entwurf der neuen Verfassung wird in seiner Gesamtheit oder in Teilen den Stimmberechtigten vorgelegt.
 
-26
+<sup>2</sup> Teile können gleichzeitig oder zeitlich gestaffelt vorgelegt werden. Sie werden gemeinsam rechtsgültig.
 
-131.225
+<sup>3</sup> Wird ein Teil der neuen Verfassung abgelehnt, ist den Stimmberechtigten eine zweite Vorlage über den abgelehnten Teil oder über den gesamten Entwurf der neuen Verfassung zu unterbreiten. Wird auch diese abgelehnt, ist die Gesamtrevision gescheitert.
 
-St. Gallen
+## 3. Teilrevision
 
-Art. 116
-Abstimmung
+### Einleitung
 
-1 Der vom Kantonsrat oder vom Verfassungsrat angenommene Ent-
-
-wurf der neuen Verfassung wird in seiner Gesamtheit oder in Teilen
-den Stimmberechtigten vorgelegt.
-2 Teile können gleichzeitig oder zeitlich gestaffelt vorgelegt werden.
-
-Sie werden gemeinsam rechtsgültig.
-3 Wird
-
-ein Teil der neuen Verfassung abgelehnt, ist den Stimmberechtigten eine zweite Vorlage über den abgelehnten Teil oder über
-den gesamten Entwurf der neuen Verfassung zu unterbreiten. Wird
-auch diese abgelehnt, ist die Gesamtrevision gescheitert.
-
-3. Teilrevision
-Art. 117
-Einleitung
+###### Art. 117
 
 Das Verfahren der Teilrevision der Kantonsverfassung wird eingeleitet mit:
-a.
 
-einem Beschluss des Kantonsrates von sich aus oder auf
-Grund einer Einheitsinitiative;
+- a. einem Beschluss des Kantonsrates von sich aus oder auf Grund einer Einheitsinitiative;
+- b. einer Verfassungsinitiative.
 
-b.
+# XII. Schlussbestimmungen
 
-einer Verfassungsinitiative.
+## Aufhebung bisherigen Rechts
 
-XII. Schlussbestimmungen
-Art. 118
-Aufhebung bisherigen Rechts
-
-3
-
-4
-5
+###### Art. 118
 
 Es werden aufgehoben:
-a.
 
-die Verfassung des Kantons St. Gallen vom 16. November
-18903;
+- a. die Verfassung des Kantons St. Gallen vom 16. November 1890[^10];
+- b. der Grossratsbeschluss betreffend teilweise Änderung der Kantonsverfassung vom 4. Februar 1912[^11];
+- c. der Grossratsbeschluss betreffend teilweise Änderung der Kantonsverfassung zwecks Ermöglichung des Finanzreferendums vom 20. Januar 1924[^12].
 
-b.
+## Anpassung <br>bestehender <br>Gesetze
 
-der Grossratsbeschluss betreffend teilweise Änderung der
-Kantonsverfassung vom 4. Februar 19124;
+###### Art. 119
 
-c.
+<sup>1</sup> Der Kantonsrat passt bestehende Gesetze, die mit dieser Verfassung nicht übereinstimmen, innert dreier Jahre seit Vollzugsbeginn dieser Verfassung an.
 
-der Grossratsbeschluss betreffend teilweise Änderung der
-Kantonsverfassung zwecks Ermöglichung des Finanzreferendums vom 20. Januar 19245.
+<sup>2</sup> Der Kantonsrat kann die Frist im Einzelfall verlängern, wenn es sich aus triftigen Gründen als unmöglich erweist, die Anpassung vorzunehmen.
 
-[BBl 1890 V 1, 1911 II 134, 1926 II 800, 1949 II 1148, 1953 I 565, 1960 I 186,
-1961 I 1561, 1962 II 800, 1965 II 769, 1967 I 1053 II 177, 1970 II 1353, 1972 I 1269,
-1993 II 180 IV 465, 1995 I 969, 1997 III 1157]
-[BBl 1912 I 609]
-[BBl 1924 I 528]
+## Übergangsbestimmungen
 
-27
+### a. Amtsdauer
 
-131.225
+###### Art. 120
 
-Kantonsverfassungen
+Organe und Behörden von Kanton und Gemeinden bleiben bis zum Ablauf ihrer Amtsdauer im Amt. Für Ersatzwahlen gilt das bisherige Recht.
 
-Art. 119
-Anpassung
-bestehender
-Gesetze
+### b. Wahl des Kantonsrates
 
-1 Der Kantonsrat passt bestehende Gesetze, die mit dieser Verfassung
+###### Art. 121
 
-nicht übereinstimmen, innert dreier Jahre seit Vollzugsbeginn dieser
-Verfassung an.
-2 Der Kantonsrat kann die Frist im Einzelfall verlängern, wenn es sich
+Bis zum Erlass gesetzlicher Bestimmungen nach Art. 37 Abs. 2 dieser Verfassung bestehen:
 
-aus triftigen Gründen als unmöglich erweist, die Anpassung vorzunehmen.
-Art. 120
-Übergangsbestimmungen
-a. Amtsdauer
+- a. der Wahlkreis St. Gallen mit den politischen Gemeinden St. Gallen, Eggersriet, Wittenbach, Häggenschwil, Muolen, Waldkirch, Andwil, Gossau und Gaiserwald;
+- b. der Wahlkreis Rorschach mit den politischen Gemeinden Mörschwil, Goldach, Steinach, Berg, Tübach, Untereggen, Rorschacherberg, Rorschach und Thal;
+- c. der Wahlkreis Rheintal mit den politischen Gemeinden Rheineck, St. Margrethen, Au, Berneck, Balgach, Diepoldsau, Widnau, Rebstein, Marbach, Altstätten, Eichberg, Oberriet und Rüthi;
+- d. der Wahlkreis Werdenberg mit den politischen Gemeinden Sennwald, Gams, Grabs, Buchs, Sevelen und Wartau;
+- e. der Wahlkreis Sarganserland mit den politischen Gemeinden Sargans, Vilters-Wangs, Bad Ragaz, Pfäfers, Mels, Flums, Walenstadt und Quarten;
+- f. der Wahlkreis See-Gaster mit den politischen Gemeinden Amden, Weesen, Schänis, Benken, Kaltbrunn, Rieden, Gommiswald, Ernetschwil, Uznach, Schmerikon, Rapperswil, Jona, Eschenbach, Goldingen und St. Gallenkappel;
+- g. der Wahlkreis Toggenburg mit den politischen Gemeinden Wildhaus, Alt St. Johann, Stein, Nesslau, Krummenau, Ebnat-Kappel, Wattwil, Lichtensteig, Oberhelfenschwil, Brunnadern, Hemberg, St. Peterzell, Krinau, Bütschwil, Lütisburg, Mosnang, Kirchberg, Mogelsberg und Ganterschwil;
+- h. der Wahlkreis Wil mit den politischen Gemeinden Jonschwil, Oberuzwil, Uzwil, Flawil, Degersheim, Wil, Bronschhofen, Zuzwil, Oberbüren, Niederbüren und Niederhelfenschwil.
 
-Organe und Behörden von Kanton und Gemeinden bleiben bis zum
-Ablauf ihrer Amtsdauer im Amt. Für Ersatzwahlen gilt das bisherige
-Recht.
-Art. 121
+### c. Initiative und Referendum
 
-b. Wahl des
-Kantonsrates
+###### Art. 122
 
-28
+<sup>1</sup> Für Initiativbegehren, die vor Vollzugsbeginn dieser Verfassung zulässig erklärt und angemeldet worden sind, wird für Unterschriftenzahlen und Frist für die Unterschriftensammlung das bisherige Recht angewendet.
 
-Bis zum Erlass gesetzlicher Bestimmungen nach Art. 37 Abs. 2 dieser
-Verfassung bestehen:
-a.
+<sup>2</sup> Die Behandlung von Einheitsinitiativen richtet sich sachgemäss nach den für die Gesetzesinitiative geltenden Bestimmungen des Gesetzes über Referendum und Initiative vom 27. November 1967.
 
-der Wahlkreis St. Gallen mit den politischen Gemeinden
-St. Gallen, Eggersriet, Wittenbach, Häggenschwil, Muolen,
-Waldkirch, Andwil, Gossau und Gaiserwald;
+<sup>3</sup> Für Gesetze sowie Beschlüsse über zwischenstaatliche Vereinbarungen und neue Ausgaben, die dem fakultativen Referendum unterstehen, wird für die Frist für die Unterschriftensammlung das bisherige Recht angewendet, wenn die Schlussabstimmung im Grossen Rat vor Vollzugsbeginn dieser Verfassung erfolgte.
 
-b.
+### d. Orts-<br>gemeinden
 
-der Wahlkreis Rorschach mit den politischen Gemeinden
-Mörschwil, Goldach, Steinach, Berg, Tübach, Untereggen,
-Rorschacherberg, Rorschach und Thal;
+###### Art. 123
 
-c.
+<sup>1</sup> Die bei Vollzugsbeginn dieser Verfassung bestehenden Ortsgemeinden sind als Spezialgemeinden anerkannt, wenn sie gemeinnützige, kulturelle oder andere Aufgaben im öffentlichen Interesse erfüllen und über Vermögen verfügen.
 
-der Wahlkreis Rheintal mit den politischen Gemeinden Rheineck, St. Margrethen, Au, Berneck, Balgach, Diepoldsau, Widnau, Rebstein, Marbach, Altstätten, Eichberg, Oberriet und
-Rüthi;
+<sup>2</sup> Die Regierung stellt die Aufhebung der Ortsgemeinden fest, welche die Voraussetzungen nach Absatz 1 dieser Bestimmung nicht erfüllen. Rechte und Pflichten gehen an die politische Gemeinde über.
 
-d.
+### e. Bürgerrecht
 
-der Wahlkreis Werdenberg mit den politischen Gemeinden
-Sennwald, Gams, Grabs, Buchs, Sevelen und Wartau;
+###### Art. 124
 
-e.
+Bürgerinnen und Bürger einer Ortsgemeinde erhalten ab Vollzugsbeginn dieser Verfassung ohne weiteres das Gemeindebürgerrecht nach neuem Recht.
 
-der Wahlkreis Sarganserland mit den politischen Gemeinden
-Sargans, Vilters-Wangs, Bad Ragaz, Pfäfers, Mels, Flums,
-Walenstadt und Quarten;
+### f. Einbürgerung
 
-f.
+###### Art. 125
 
-der Wahlkreis See-Gaster mit den politischen Gemeinden
-Amden, Weesen, Schänis, Benken, Kaltbrunn, Rieden, Gommiswald, Ernetschwil, Uznach, Schmerikon, Rapperswil, Jona,
-Eschenbach, Goldingen und St. Gallenkappel;
+Die Zuständigkeit für Einbürgerungen richtet sich ab Vollzugsbeginn dieser Verfassung nach deren Bestimmungen.
 
-g.
+## Vollzugsbeginn
 
-der Wahlkreis Toggenburg mit den politischen Gemeinden
-Wildhaus, Alt St. Johann, Stein, Nesslau, Krummenau, EbnatKappel, Wattwil, Lichtensteig, Oberhelfenschwil, Brunnadern,
-Hemberg, St. Peterzell, Krinau, Bütschwil, Lütisburg, Mosnang, Kirchberg, Mogelsberg und Ganterschwil;
-
-131.225
-
-St. Gallen
-
-h.
-
-der Wahlkreis Wil mit den politischen Gemeinden Jonschwil,
-Oberuzwil, Uzwil, Flawil, Degersheim, Wil, Bronschhofen,
-Zuzwil, Oberbüren, Niederbüren und Niederhelfenschwil.
-
-Art. 122
-c. Initiative und
-Referendum
-
-1 Für
-
-Initiativbegehren, die vor Vollzugsbeginn dieser Verfassung
-zulässig erklärt und angemeldet worden sind, wird für Unterschriftenzahlen und Frist für die Unterschriftensammlung das bisherige Recht
-angewendet.
-
-2 Die Behandlung von Einheitsinitiativen richtet sich sachgemäss nach
-
-den für die Gesetzesinitiative geltenden Bestimmungen des Gesetzes
-über Referendum und Initiative vom 27. November 1967.
-3 Für Gesetze sowie Beschlüsse über zwischenstaatliche Vereinbarun-
-
-gen und neue Ausgaben, die dem fakultativen Referendum unterstehen, wird für die Frist für die Unterschriftensammlung das bisherige Recht angewendet, wenn die Schlussabstimmung im Grossen Rat
-vor Vollzugsbeginn dieser Verfassung erfolgte.
-Art. 123
-d. Ortsgemeinden
-
-1 Die bei Vollzugsbeginn dieser Verfassung bestehenden Ortsgemein-
-
-den sind als Spezialgemeinden anerkannt, wenn sie gemeinnützige,
-kulturelle oder andere Aufgaben im öffentlichen Interesse erfüllen und
-über Vermögen verfügen.
-2 Die Regierung stellt die Aufhebung der Ortsgemeinden fest, welche
-
-die Voraussetzungen nach Absatz 1 dieser Bestimmung nicht erfüllen.
-Rechte und Pflichten gehen an die politische Gemeinde über.
-Art. 124
-e. Bürgerrecht
-
-Bürgerinnen und Bürger einer Ortsgemeinde erhalten ab Vollzugsbeginn dieser Verfassung ohne weiteres das Gemeindebürgerrecht
-nach neuem Recht.
-Art. 125
-
-f. Einbürgerung
-
-Die Zuständigkeit für Einbürgerungen richtet sich ab Vollzugsbeginn
-dieser Verfassung nach deren Bestimmungen.
-Art. 126
-
-Vollzugsbeginn
+###### Art. 126
 
 Diese Verfassung wird ab 1. Januar 2003 angewendet.
 
-29
+# Sachregister
 
-Kantonsverfassungen
-
-131.225
-
-Sachregister
 Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
 
-Abstimmungen 32, 46, 48–52, 66, 111,
-114, 116
-Alter
-– als Voraussetzung zur
-Stimmberechtigung 31
-– besondere Einbürgerung 106
-Amt
-– Amtsbericht s. Bericht
-– Amtsdauer 59
-– Übergangsbestimmungen 93
-– Verfassungsrat 115
-– Ausschliessungsgründe 34
-– Wählbarkeit 33
-Anregung allgemeine
-– bei Einheitsinitiative 43
-– bei Verfassungsinitiative 41
-Begnadigung
-Kompetenz der Regierung 73
-Behörden
-– Allgemeines 55–62
-– Amtsdauer 59
-– Ausschliessungsgründe 34
-– Bundesbehörden 73
-– Haftung 62
-– Information 60
-– Staatsbehörden
-– Gemeindebehörden 40, 94, 95
-– richterliche Behörde 57, 77
-– Treu und Glauben 8
-– Wählbarkeit 33
-Bericht
-– Kantonsrat 65
-– Regierung 73
-Beschlüsse s. Gesetze
-Bestand
-– der Gemeinden 98, 99
-– der Religionsgemeinschaften 109
-– des Kantonsrats 63
-Bildung
-– Beihilfe zur Ausbildung 3
-– Chancengleichheit 10
-– Grundrecht 2
-– Grundschule 2, 3, 49
-– Privatschule 3
-– Schulgemeinde 92
-– Spezialgemeinde 88
-– Staatsziel 10
+Abfälle 21
 
-30
+**Abstimmungen** 32, 46, 48–52, 66, 111, 114, 116
+
+Alter
+
+- – für Stimmberechtigung 31
+- – besondere Einbürgerung 106
+
+Amt
+
+- – Amtsdauer 59
+  - – Übergangsbestimmungen 120
+  - – Verfassungsrat 115
+- – Ausschliessungsgründe 34
+- – Wählbarkeit 33
+
+**Anregung** allgemeine
+
+- – bei Einheitsinitiative 43
+- – bei Verfassungsinitiative 41
+
+Arbeit 21
+
+Aussenbeziehungen 23
+
+Begnadigung <br>Kompetenz der Regierung 73
+
+Behörden
+
+- – Allgemeines 55–62
+- – Amtsdauer 59, 120
+- – Ausschliessungsgründe 34, 55
+- – Bundesbehörden 73
+- – Haftung 62
+- – Information 60
+- – Gemeindebehörden 40, 94, 95
+- – Rechtspflege 78–80
+- – richterliche Behörde 57, 77
+- – Treu und Glauben 8
+- – Wahl 36, 64
+- – Wählbarkeit 33
+- – Ziele 9
+
+Bericht
+
+- – Kantonsrat 65
+- – Regierung 73
+
+**Beschlüsse** s. Gesetze
+
+Bestand
+
+- – der Gemeinden 98, 99
+- – der Religionsgemeinschaften 109
+- – des Kantonsrats 63
+
+Bildung
+
+- – Beihilfen nach Massgabe der wirtschaftlichen Leistungsfähigkeit 3
+- – Chancengleichheit 10
+- – Grundrecht 2
+- – Grundschule 2, 3, 49
+- – Privatschule 3
+- – Schulgemeinde 88, 92
+- – Staatsziel 10
 
 Bund
-– Aussenbeziehungen 23, 74
-– Bundesrecht 81
-– Vorschlagsrecht (Standesinitiative) 65,
-74
-– Zusammenarbeit 1
+
+- – Aussenbeziehungen 23, 74
+- – Bundesrecht 81
+- – Standesinitiative 65, 74
+- – Wahl der Repräsentanten im Stände- und Nationalrat 36
+- – Zusammenarbeit 1, 74
+
 Bürger
-– Ausschluss vom Stimmrecht 31
-– Bürgerpflicht
-– persönliche Dienstleistungen 7
-– Bürgerschaft 95
-– Erwerb 105, 106, 124
-– Kantonsbürger 101, 104–107
-– Niederlassungsfreiheit 2
-– Schweizerbürger 31
+
+- – Ausschluss vom Stimmrecht 31
+- – Bürgerpflicht, persönliche Dienstleistungen 7
+- – Bürgerschaft 95
+- – Kantonsbürger s. Bürgerrecht
+- – Niederlassungsfreiheit 2
+- – Schweizerbürger 31
+
 Bürgerrecht
-– Gemeindebürgerrecht 101, 102,
-104–107, 124
-– Kantonsbürgerrecht 101, 104–107
-– Ortsbürgerrecht 104, 107
-Chancengleichheit s. Bildung
+
+- – Gemeindebürgerrecht 55, 101, 102, <br> 104–107, 124
+- – Kantonsbürgerrecht 101, 104–107
+- – Ortsbürgerrecht 55, 104, 107
+- – zuständiges Organ 55, 95, 104, 104*a*
+
+Gleichheit s. Bildung
+
+- – Chancengleichheit s. Bildung
+- – vor dem Gesetz 2
+
 Dringlichkeit 68, 75
+
 Eigentum
-– Garantie 2
-Einbürgerungsrat 103, 104, 107
-Entwurf ausformulierter
-– Abstimmung 116
-– bei Gesetzesinitiative 42
-– bei Verfassungsinitiative 41
+
+- – Garantie 2
+
+**Einbürgerung** 101-108
+
+**Einbürgerungsrat**55, 95, 103, 104, 107
+
+Energie 21
+
+**Entwurf** ausformulierter
+
+- – Abstimmung 116
+- – bei Gesetzesinitiative 42
+- – bei Verfassungsinitiative 41
+
+Familie 2<sup>h</sup>, 12–14
+
+**Finanzausgleich** 85
+
+**Finanzordnung** 82–87
+
 Gemeinden
-– Abstimmung 52
-– Amtsdauer 59
-– Arten 88
-– Aufgaben 90
-– Aufsicht 65, 100
-– Autonomie 89
-– Bürgerrecht 101, 102, 104, 107, 124
-– Finanzhaushalt 82, 84
-– Gemeindebürgerrecht s. Bürgerrecht
-– Gemeindeordnung 40, 47, 52, 58, 94
-– Gemeinderat 95
-– Haftung 62
-– Initiative 47
-– Kirchgemeinden
-– öffentlich-rechtliche
-Körperschaften 109
-– Organisation 94, 95
-– Ortsgemeinden
-– Aufgaben 93
 
-St. Gallen
+- – Abstimmung 52
+- – Amtsdauer 59
+- – Arten 88
+- – Aufgaben 90
+- – Aufsicht 65, 100
+- – Autonomie 89
+- – Finanzhaushalt 82, 84–87
+- – Gemeindebehörden 40, 94, 95
+- – Gemeindebürgerrecht s. Bürgerrecht
+- – Gemeindeordnung 40, 47, 52, 58, 94
+- – Gemeindeverbände 96, 97
+- – Gemeinderat 95, 103
+- – Haftung 62
+- – Initiative 47
+- – Organisation 94, 95
+- – Ortsgemeinden 93
+  - – Übergangsbestimmungen 123
+- – Parlament 58, 95, 104
+- – politische Gemeinden
+  - – Aufgaben 91
+  - – Finanzhaushalt 85, 86
+  - – Stimmrecht in Gemeindeangelegenheiten 32
+- – Schulgemeinden
+  - – Aufgaben 92
+- – Steuer 84
+- – Wahl 40
+- – Zusammenarbeit 96, 97
 
-– Einbürgerungsrat 103
-– Gemeindearten 88
-– Gemeindebürgerrecht 102
-– Ortsbürgerrecht 107
-– Übergangsbestimmungen 123
-– Parlament 58, 104
-– politische Gemeinden
-– Arten 86
-– Aufgaben 91
-– Einbürgerungsrat 103
-– Einteilung des Kantons St. Gallen
-in politische Gemeinden 91
-– Finanzhaushalt 85, 86
-– Gemeindebürgerrecht 101, 104, 107
-– Stimmrecht 32
-– Schulgemeinden
-– Aufgaben 92
-– Gemeindearten 88
-– Steuer 84
-– Wahl 40
-– Zusammenarbeit 96, 97
 Gerichte
-– Amtsdauer 59
-– Aufsicht 65
-– Ausschliessungsgründe 34
-– Beaufsichtigung 65
-– Beschlussfähigkeit 55
-– Grundrecht 4, 77
-– Kantonsgericht
-– Strafsachen 79
-– Wahl 64
-– Zivilsachen 78
-– Organisation 77
-– Verwaltungsgericht
-– Rechtspflege 80
-– Wahl 64
-– Wahl 36, 39
-– Wählbarkeit 33
-Gesetze (Erlasse, Beschlüsse)
-– Fakultatives Referendum 49
-– Gesetzesinitiative 122
-– Gesetzgebung 67
-– Vollziehung
-Gewaltenteilung 55, 65, 73, 115
+
+- – Amtsdauer 59
+- – Aufsicht, Beaufsichtigung 65
+- – Ausschliessungsgründe 34
+- – Grundrecht 4, 77
+- – Kantonsgericht 64, 78, 79
+- – konkrete Normenkontrolle 81
+- – Organisation 77
+- – Rechtspflege 78–80
+- – Unabhängigkeit 55
+- – Verwaltungsgericht 64, 80
+- – Wahl 36, 39
+- – Wählbarkeit 33
+
+**Gesetze** (Erlasse, Beschlüsse)
+
+- – Fakultatives Referendum 49
+- – Gesetzesinitiative 42, 43, 122
+- – Gesetzgebung 67
+- – Vollziehung 73<sup>b</sup>
+
+**Gesundheit** 15
+
+**Gewaltenteilung** 55, 65, 73, 115
+
 Gewässer
-– staatliche Hoheitsrechte 29
-– Wasserversorgung 21
+
+- – Gewässerhoheit 29
+- – Wasserversorgung 21
+
 Glaubens- und Gewissensfreiheit 2
+
 Grundpflichten 6, 7
+
 Grundrechte s. Rechte
+
 Grundschule s. Bildung
-Haftung der Angestellten u. Behörden 62
-Hauptstadt des Kantons 1
-Immunität der Mitglieder des Kantonsrates und der Regierung 61
 
-131.225
+Haftung der Angestellten und Behörden sowie ihrer Beauftragten 62
+
+**Hauptstadt** des Kantons 1
+
+**Immunität** der Mitglieder des Kantonsrates und der Regierung 61
+
 Informationsfreiheit 2
+
 Initiative
-– des Kantonsrates
-– Gegenvorschlag 46, 48
-– Gesetzesinitiative 65
-– Standesinitiative 65, 74
-– Verfassungsrevision
-– Gesamtrevision 113
-– Teilrevision 117
-– Vorschlagsrecht 46
-– der Regierung 74
-– Teilnahme 32
-– Volksinitiative
-– Einheitsinitiative 43
-– Gesetzesinitiative 42
-– Verfassungsinitiative 41
-– Allgemeines 113–115
-– Teilrevision 117, 125–130
-– Übergangsbestimmungen 122
+
+- – Abstimmung 48
+- – des Kantonsrates
+  - – Gegenvorschlag 46, 48
+  - – Gesetzesinitiative 42, 65
+  - – Standesinitiative 65, 74
+- – der Regierung 74
+- – Initiative in der Gemeinde 47
+- – Initiativen unterzeichnen 32
+- – Einheitsinitiative 43
+- – Gesetzesinitiative 42
+- – Verfassungsinitiative 41
+- – Zulässigkeit und Frist 44, 45
+
+Integration 14
+
 Kanton
-– Amtsdauer 59
-– Eigenständigkeit 23
-– Finanzhaushalt 82, 83, 86
-– Gliederung in politische Gemeinden
-91
-– Kantonsbürger s. Bürger
-– Kantonsbürgerrecht s. Bürgerrecht
-– Kantonsgericht s. Gerichte
-– Kantonsverfassung 3, 41, 43, 112–117
-– Staatsaufgaben 26, 27
-– Wahlkreis 38
+
+- – Amtsdauer 59
+- – Eigenständigkeit 23
+- – Finanzhaushalt 82, 83, 86
+- – Gliederung politische Gemeinden 91
+- – Kantonsbürger s. Bürger
+- – Kantonsbürgerrecht s. Bürgerrecht
+- – Kantonsgericht s. Gerichte
+- – Kantonsverfassung s. Verfassung
+- – Staatsaufgaben 26, 27
+- – Wahlkreis 38
+
 Kantonsrat
-– Allgemeines 63–68
-– Amtsdauer 59
-– Anpassung bestehender Gesetze 119
-– Ausschliessungsgründe 34, 56
-– Gegenvorschlag 46
-– Gesamtrevision 113–116
-– Immunität 61
-– Initiative und Referendum 43, 46, 48,
-49
-– Teilrevision 117
-– Wahl 36, 37, 121
-– Wahl des Kantons- und Verwaltungsgerichtes 64
+
+- – Allgemeines 63–68
+- – Amtsdauer 59
+- – Anpassung bestehender Gesetze 119
+- – Ausschliessungsgründe 34, 56
+- – Gegenvorschlag 46
+- – Gesamtrevision 113–116
+- – Gesetzgebung 67
+- – Immunität 61
+- – Initiative, Referendum 43, 46, 48, 49
+- – Teilrevision 117
+- – Wahl 36, 37, 121
+- – Wahl des Kantons- und Verwaltungsgerichtes 64
+
 Kirchen
-– anerkannte Religionsgemeinschaften
-109–111
-– Glaubensfreiheit 2
-– Jüdische Gemeinde 109
-– Kirchgemeinden s. Gemeinden
+
+- – anerkannte Religionsgemeinschaften 109–111
+- – Glaubensfreiheit 2
+- – Jüdische Gemeinde 109
+- – Kirchgemeinden als öffentlich-rechtliche Körperschaften 109
+
+Land- und Waldwirtschaft 20
+
 Majorzwahlen
-– erstinstanzliche Zivil- u. Strafgerichte
-39
-– Gemeindepräsident u. Gemeinderat 40
-– Regierung u. Ständerat 38
 
-31
+- – andere Behörden der Gemeinden 40
+- – erstinstanzliche Zivil- u. Strafgerichte 39
+- – Gemeindepräsident u. Gemeinderat 40
+- – Regierung u. Ständerat 38
 
-131.225
+**Meinungs- und Informationsfreiheit**2
+
+Mitwirkung
+
+- – Vernehmlassung 53
+- – Politische Parteien 54
+- – s. auch Einbürgerung, Petitionsrecht, Initiative, Referendum
+
+**Monopole und Regale**28
+
 Niederlassung
-– Niederlassungsfreiheit 2
-– als Voraussetzung zur Stimmberechtigung 32
-Öffentliches Interesse 5, 8, 24, 25, 28,
-60, 90, 93, 98, 123
-Ortsbürgerrecht s. Bürgerrecht
-Ortsgemeinden s. Gemeinden
-Persönliche Freiheit 2
-Petitionsrecht 2
-politische Gemeinden s. Gemeinden
-politische Rechte s. Rechte
-Pressefreiheit s. Informationsfreiheit
+
+- – Niederlassungsfreiheit 2
+- – als Voraussetzung zur Stimmberechtigung 32
+
+**Öffentlich**
+
+- – öffentliches Interesse 5, 8, 24, 25, 28, 60, 90, 93, 98, 123
+- – Sicherheit und Ordnung 22
+
+**Ortsbürgerrecht** s. Bürgerrecht
+
+**Ortsgemeinden** s. Gemeinden
+
+**Persönliche Freiheit** 2
+
+**Petitionsrecht**2
+
+**politische Gemeinden** s. Gemeinden
+
+politische Parteien 54
+
+**politische Rechte** s. Rechte
+
+**Pressefreiheit** s. Meinungs- und Informationsfreiheit, Medienfreiheit
+
 Proporzwahlen
-– Gemeindeparlament 40
-– Kantonsrat 37
+
+- – Gemeindeparlament 40
+- – Kantonsrat 37
+
+**Raumplanung** 17
+
 Rechte
-– Grundrechte
-– nach Bundesverfassung
-– Eigentumsgarantie 2
-– Glaubens- u. Gewissensfreiheit 2
-– Medienfreiheit 2
-– Petitionsrecht 2, 3
-– auf Beurteilung durch eine
-richterliche Behörde 4, 77
-– persönliche Freiheit 2
-– rechtliches Gehör 4
-– Vereinigungsfreiheit 2
-– Wirtschaftsfreiheit 2
-– nach Kantonsverfassung 3
-– politische Rechte
-– Niederlassung 44
-– Organisation 94
-– Stimmrecht 31–35
-– Volksinitiative s. Initiative
-– Wählbarkeit 33
-– Wahlen 36, 40
+
+- – Grundrechte
+  - – in Verfahren 4
+  - – nach Bundesverfassung
+    - – Anspruch auf ausreichenden und unentgeltlichen Grundschulunterricht 2
+    - – auf Beurteilung durch eine <br> richterliche Behörde 4, 77
+    - – Ehe und Familie 2
+    - – Eigentumsgarantie 2
+    - – Freiheit der wissenschaftlichen Lehre und Forschung 2
+    - – Glaubens- u. Gewissensfreiheit 2
+    - – Koalitionsfreiheit 2
+    - – Kunstfreiheit 2
+    - – Medienfreiheit 2
+    - – Meinungs- und Informationsfreiheit, freie Willensbildung 2
+    - – Niederlassungsfreiheit 2
+    - – Petitionsrecht 2
+    - – persönliche Freiheit 2
+    - – rechtliches Gehör 4
+    - – Sprachenfreiheit 2
+    - – unentgeltliche Rechtspflege 4
+    - – Vereinigungs- und Versammlungsfreiheit 2
+    - – Wirtschaftsfreiheit 2
+  - – nach Kantonsverfassung
+    - – Antwort auf eine Petition 3
+    - – Bildung 3
+- – politische Rechte
+  - – Bürgerrecht s. Bürgerrecht
+  - – freie Willensbildung und unverfälschte Stimmabgabe 2<sup>x</sup>
+  - – Niederlassung 44
+  - – Organisation 94
+  - – Stimmrecht 31–35
+  - – Volksinitiative s. Initiative
+  - – Wählbarkeit 33
+  - – Wahlen 36, 40
+
 Rechtspflege
-– Allgemeines 77–81
-– unentgeltliche Rechtspflege 4
-– Gewaltenteilung 55
+
+- – Allgemeines 77–81
+- – unentgeltliche Rechtspflege 4
+- – Gewaltenteilung 55
+
 Referendum
-– Dringlichkeit 68
-– fakultatives Referendum 49
-– Standesreferendum 74
-– Teilnahmerecht 32
-– Übergangsbestimmungen 122
+
+- – Abstimmung in der Gemeinde 52
+- – Begehren unterschreiben 32
+- – Dringlichkeit 68
+- – fakultatives Referendum 49
+- – Frist und Verfahren 50
+- – Mehrheitsentscheid 51
+- – Standesreferendum 74
+- – Übergangsbestimmungen 122
+
 Regierung
-– Allgemeines 69–76
-– Amtsdauer 59
-– Haftung 62
-– Immunität 61
-– Wahl 36, 64, 72
-Religion s. Kirchen
 
-32
+- – Allgemeines 69–76
+- – Amtsdauer 59
+- – Haftung 62
+- – Immunität 61
+- – Wahl 36, 64, 72
+- – Vorsitz 36, 70
 
-Kantonsverfassungen
+**Religion** s. Kirchen
 
-Revision der Verfassung
-– Gesamtrevision 48, 113
-– Teilrevision 48, 117
-– Verfassungsrevision 48, 112–117
-– Volksbegehren 46, 114–118
+**Revision** der Verfassung
+
+- – Gesamtrevision 48, 113
+- – Teilrevision 48, 117
+- – Verfassungsinitiative 41
+- – Verfassungsrevision 48, 112–117
+
 Richter
-– Allgemeines s. Gerichte
-– Ausschliessungsgründe 56, 57
-– Spezialrichter 36
-Schweizerbürger s. Bürger
+
+- – Allgemeines s. Gerichte
+- – Ausschliessungsgründe 56, 57
+- – Spezialrichter 36
+
+Schule s. Bildung
+
+Schutz
+
+- – der Kinder und Jugendlichen 2
+- – der Menschenwürde 2
+- – der Privatsphäre 2
+- – Hilfe in Notlagen 2
+- – im Fall eines Freiheitsentzugs 4
+- – Umweltschutz 16
+- – vor Ausweisung, Auslieferung sowie Ausschaffung 2
+- – vor Diskriminierung 2
+- – vor Willkür 2
+- – von Treu und Glauben 2
+
 Sicherheit und Ordnung 22
-Sport 15
+
+Soziale Sicherung 12
+
+**Sport** 15
+
 Staat
-– Aufgaben 24–30
-– Staatliche Einschränkungen von
-Grundrechte 5
-– Staatsaufgaben 26, 27, 30
-– Vertretung 71, 74
-– Ziele 9–23
+
+- – Aufgaben 24–30, 71, 74
+- – Staatliche Einschränkungen von Grundrechte 5
+- – Staatsaufgaben 24–27, 30
+- – Ziele 9–23
+
 Ständerat 36, 38
-Steuern 83, 84, 110
+
+**Steuern** 83, 84, 110
+
 Stimmrecht
-– Allgemeines 31–35
-– Gegenvorschlag 46
-– Grundrecht 2
-– Initiative 41–43
-– Organisation von Religionsgemeinschaften 111
-– Stimmberechtigung 32–34
-– Stimmfähigkeit 31
-– Wahlen 36
-Strafrechtspflege 77, 79
-Teilrevision s. Revision
-Unterrichtswesen s. Bildung
-Unvereinbarkeiten
-– Regierung und Kantonsrat 55–57
-Vereinigungsfreiheit 2
+
+- – Allgemeines 31–35
+- – Gegenvorschlag 46
+- – Initiative 41–43
+- – Stimmberechtigung 32–34
+- – Stimmfähigkeit 31
+- – Wahlen 36
+
+**Strafrechtspflege** 77, 79
+
+**Teilrevision** s. Revision
+
+**Umweltschutz** 16
+
+**Unterrichtswesen** s. Bildung
+
+**Unvereinbarkeiten**
+
+- – Regierung und Kantonsrat 55–57
+
+**Vereinigungs- und Versammlungs****freiheit** 2
+
 Verfassung
-– Gemeinden 90
-– Grundrechte 2–5
-– Kanton 3, 41, 43
-– Kantonsrat 65, 119
-– Regierung 73, 74
-– Verfassungsrat 115
-– Verfassungsrevision s. Revision
-– Volksinitiative s. Initiative
-Verwaltung
-– Aufsicht 65
-– Ausschliessungsgründe 34
-– Organisation 71
-– Rechtspflege 80
-– Verwaltungsgericht 80
-Verwandtschaft zwischen Mitgliedern
-derselben Behörde 34
 
-St. Gallen
+- – Gemeinden 90
+- – Grundrechte 2–5
+- – Kanton 3, 41, 43, 112-117
+- – Kantonsrat 65, 119
+- – Regierung 73, 74
+- – Übergangs- und Schlussbestimmungen 119–125
+- – Verfassungsrat 115
+- – Verfassungsrevision
+  - – Gesamtrevision 113
+  - – Teilrevision 117, 125-130
+- – Volksinitiative s. Initiative
 
-Volk
-– Volksabstimmung
-– Gesamt- oder Teilrevision 48
-– über Gesetze 49
-– über Volksinitiativen s. Initiative
-– Verfahren 50
-Voranschlag (Budget)
-– Aufstellung 73
-– Beschluss 65
-– Transparenz 82
-Vorschlagsrecht s. Initiative
+**Verkehr** 18
+
+Vernehmlassung 53
+
+Versorgung 21
+
+**Verwaltung**
+
+- – Aufsicht 65
+- – Ausschliessungsgründe 34
+- – Organisation 71
+- – Rechtspflege 80
+- – Verwaltungsgericht 80
+
+**Verwandtschaft** zwischen Mitgliedern derselben Behörde 34
+
+Volksabstimmung
+
+- – Gegenvorschlag 46
+- – Gesamt- oder Teilrevision der Verfassung 48
+- – über Gesetze 49
+- – über Volksinitiativen s. Initiative
+- – Verfahren 50
+
+Vollzug 73<sup>b</sup>, 76
+
+**Voranschlag** (Budget) und Rechnung
+
+- – Aufstellung und Unterbreitung 73
+- – Beschluss 65
+- – Einnahmen 83
+- – Haushaltsgrundsätze 82
+
 Wählbarkeit
-– Allgemeines 104
-– Amt, Behörden, Gerichte 33
 
-131.225
-– Ausschliessungsgründe 34
+- – Ausschliessungsgründe 34
+- – Grundsatz 33
+
 Wahlen
-– Allgemeines 36–64
-– Ersatzwahlen 120
-– Kantonsrat 64
-– Regierung 72
-– Verfassungsrat 115
-Wasser s. Gewässer
-Wirtschaftsfreiheit 2
-Zivilrechtspflege 20, 79
-Zwischenstaatliche Vereinbarung
-48, 49, 65, 73, 74, 122
 
-33
+- – Allgemeines 36–64
+- – Ersatzwahlen 120
+- – Kantonsrat 64
+- – Regierung 72
+- – Verfassungsrat 115
 
-131.225
+**Wasser** s. Gewässer
 
-34
+Wirtschaft
 
-Kantonsverfassungen
+- – Land- und Waldwirtschaft 20
+- – und Arbeit 19
+
+**Zivilrechtspflege** 20, 79
+
+**Zwischenstaatliche Vereinbarung****<br>**48, 49, 65, 73, 74, 122
+
+[^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleis-tungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
+[^2]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 4 2153).
+[^3]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 4 2153).
+[^4]: Angenommen in der Volksabstimmung vom 11. März 2007, in Kraft seit 12. März 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 7, 2007 7663).
+[^5]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 4 2153).
+[^6]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 4 2153).
+[^7]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 4 2153).
+[^8]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 4 2153).
+[^9]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 4 2153).
+[^10]: [BBl 1890 V 1, 1911 II 134, 1926 II 800, 1949 II 1148, 1953 I 565, 1960 I 186, 1961 I 1561, 1965 II 769, 1967 I 1053 II 177, 1970 II 1353, 1972 I 1269, 1993 IIV465,1995I969,1997III1157]
+[^11]: [BBl 1912 I 609]
+[^12]: [BBl 1924 I 528]
