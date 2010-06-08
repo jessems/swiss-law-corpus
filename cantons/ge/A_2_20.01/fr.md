@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/179739/fr"
+version: "2010-06-09"
+source: "https://www.lexfind.ch/tolv/179740/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Art. 3 Département de l’instruction publique, de la culture et du sport
 Dépendent du département de l’instruction publique, de la culture et du sport :
 a) la commission cantonale des sports;
 b) la conférence de l'instruction publique;
-c) la commission de l'enseignement musical de base;
+c) la commission cantonale pour l’éducation et l’enseignement artistiques; (2)
 d) la commission consultative d'éducation routière;
 e) la commission d'insertion scolaire et professionnelle;
 f) la commission de l'enseignement privé;
@@ -316,8 +316,11 @@ Entrée en vigueur
 01.06.2010
 
 19.05.2010
+09.06.2010
 
 01.06.2010
+09.06.2010
 
-Modification :
+Modifications :
 1. n. : 7/k
+2. n.t. : 3/c
