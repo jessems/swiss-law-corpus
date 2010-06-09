@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100601-it-pdf-a.pdf"
+version: "2010-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100610/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100610-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 1° giugno 2010)
+del 7 dicembre 1998 (Stato 10 giugno 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -5971,8 +5971,8 @@ all’O del 28 giu. 2006 (RU 2006 2995), il n. I cpv. 1 dell’O dell’8 nov. 2
 4845), il n. II cpv. 1 dell’O del 16 mag. 2007 (RU 2007 2327), il n. I dell’O del DFE del
 17 ott. 2007 (RU 2007 4971), il n. III 2 dell’O dell’UFAG del 27 giu. 2007 (RU 2007
 3417), il n. III cpv. 1 dell’O del 14 nov. 2007 (RU 2007 6225), il n. IV cpv. 1 dell’O del
-25 giu. 2008 (RU 2008 3559), il n. II cpv. 1 dell'O del 18 nov. 2009 (RU 2009 5871) e il
-n. I dell'O dell'UFAG del 7 mag. 2010, in vigore dal 10 mag. 2010 (RU 2010 2057).
+25 giu. 2008 (RU 2008 3559), il n. II cpv. 1 dell'O del 18 nov. 2009 (RU 2009 5871), e
+dal n. I dell'O dell'UFAG del 10 giu. 2010, in vigore dal 10 giu. 2010 (RU 2010 2761).
 
 49
 
@@ -6843,7 +6843,8 @@ gente doganale
 
 Voce/i di tariffa
 
-Contingente doganale (tonnellate)
+Contingente
+doganale (tonnellate)
 
 [1]
 
@@ -6861,12 +6862,16 @@ Patate, comprese patate da semina
 
 14.1
 14.1.1
+14.1.2
 14.2
 
 77
+78
 
 Aumento temporaneo del contingente
 doganale per il 201077
+Aumento temporaneo del contingente
+doganale per il 201078
 Prodotti a base di patate
 
 0701.1010
@@ -6875,22 +6880,23 @@ Prodotti a base di patate
 
 18 250
 
+0701.9010
+
+800
+
 0710.1010
 9021
 0712.9021
 1105.1011
 2011
 2001.9031
-2004.1012
-1013
-1092
-1093
 
 4 000
 
 3 300
 
-Valido dal 10 mag. al 4 giu. 2010.
+Valido dal 10 mag. 2010
+Valido dal 10 giu. 2010
 
 57
 
@@ -6903,7 +6909,8 @@ gente doganale
 
 Voce/i di tariffa
 
-Contingente doganale (tonnellate)
+Contingente
+doganale (tonnellate)
 
 [1]
 
@@ -6913,6 +6920,10 @@ Contingente doganale (tonnellate)
 
 [1]
 
+2004.1012
+1013
+1092
+1093
 9028
 9051
 2005.2021
@@ -6986,10 +6997,6 @@ doganale
 1011
 1020
 1021
-1090
-1091
-2010
-2011
 
 166.076
 [2]
@@ -7014,13 +7021,15 @@ di tariffa
 
 0705.
 
-0706.
-
 Contingente
 doganale
 (tonnellate)
 [1]
 
+1090
+1091
+2010
+2011
 9011
 9018
 9020
@@ -7072,10 +7081,6 @@ doganale
 2960
 2961
 2970
-2971
-1010
-1011
-1020
 
 59
 
@@ -7097,6 +7102,8 @@ di tariffa
 
 [1]
 
+0706.
+
 0707.
 
 0708.
@@ -7110,6 +7117,10 @@ doganale
 (tonnellate)
 [1]
 
+2971
+1010
+1011
+1020
 1021
 1030
 1031
@@ -7161,10 +7172,6 @@ doganale
 4021
 4090
 4091
-6011
-6012
-6090
-7010
 
 916.01
 
@@ -7189,6 +7196,10 @@ doganale
 (tonnellate)
 [1]
 
+6011
+6012
+6090
+7010
 7011
 7090
 9011
@@ -7246,6 +7257,12 @@ doganale
 
 4.500
 
+61
+
+916.01
+
+Agricoltura
+
 10. Disciplinamento del mercato: frutta fresca
 Numero del
 contingente
@@ -7265,52 +7282,18 @@ di tariffa
 
 Mele, pere e cotogne, fresche
 
-Contingente
-doganale
-(tonnellate)
-[1]
-
 0808. 1021 15.800
 1022 [2]
 1031
 1032
 2021
 2022
-
-61
-
-916.01
-
-Numero del
-contingente
-doganale
-[1]
-
-Agricoltura
-
-Prodotto
-
-Voce/i
-di tariffa
-
-[1]
-
-[1]
-
-Contingente
-doganale
-(tonnellate)
-[1]
-
 2031
 2032
+
 18
 
 Albicocche, ciliege, prugne e prugnole, fresche
-
-19
-
-Altre frutta fresche
 
 0809. 1011 16 340
 1018 [2]
@@ -7324,6 +7307,11 @@ Altre frutta fresche
 4092
 4093
 4095
+
+19
+
+Altre frutta fresche
+
 ex 0810.
 ex
 ex
@@ -7334,6 +7322,11 @@ ex
 ex
 ex
 ex
+
+Contingente
+doganale
+(tonnellate)
+[1]
 
 1010 13 360
 1011 [2]
@@ -7349,6 +7342,12 @@ ex
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] È possibile superare il quantitativo previsto dal contingente doganale
 [3] Esclusi i prodotti destinati alla trasformazione industriale
+
+62
+
+916.01
+
+Importazione di prodotti agricoli
 
 11. Disciplinamento del mercato: frutta per sidro e prodotti di frutta
 Numero del
@@ -7374,7 +7373,17 @@ Frutta da sidro e per la distillazione
 Prodotti a base di frutta a granella
 (in equivalenti di frutta a granella)
 
-62
+29
+
+Pectina, per l’amidazione, l’idrolizzazione
+la saponificazione, la standardizzazione;
+contingente doganale autonomo
+
+31
+
+Prodotti a base di frutta a granella
+(in equivalenti di frutta a granella)
+contingente doganale autonomo
 
 ex
 
@@ -7399,48 +7408,13 @@ doganale
 9041
 9051
 9071
-
-244
-
-916.01
-
-Importazione di prodotti agricoli
-
-Numero del
-contingente
-doganale
-[1]
-
-Prodotto
-
-Voce/i
-di tariffa
-
-[1]
-
-[1]
-
-Contingente
-doganale
-(tonnellate)
-[1]
-
 9081
 2202. 9021
 9051
 9071
 2206. 0011
-29
 
-Pectina, per l’amidazione, l’idrolizzazione
-la saponificazione, la standardizzazione;
-contingente doganale autonomo
-
-31
-
-Prodotti a base di frutta a granella
-(in equivalenti di frutta a granella)
-contingente doganale autonomo
+244
 
 ex 1302. 2019 240
 ex
@@ -7463,6 +7437,12 @@ ex
 2206. 0011
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
+
+63
+
+916.01
+
+Agricoltura
 
 12. Disciplinamento del mercato: grano duro, cereali panificabili e
 cereali grezzi
@@ -7514,49 +7494,24 @@ Aumento temporaneo del contingente doganale
 per il 2008
 
 27.2
-
-Contingente
-doganale
-(tonnellate)
-[1]
-
-30 000
-30 000
-
-63
-
-916.01
-
-Agricoltura
-
-Numero del
-contingente
-doganale
-
-Prodotto
-
-Voce/i
-di tariffa
-
 28
 
 Cereali grezzi per l’alimentazione umana
 
-1003.
-1004.
-1005.
-
 Contingente
 doganale
 (tonnellate)
 [1]
 
+30 000
+30 000
+1003.
+1004.
+1005.
+
 0061
 0031
 9021
-
-70.000.00
-[2]
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] È possibile superare il quantitativo previsto dal contingente doganale
@@ -7611,6 +7566,15 @@ doganale
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] È possibile superare il quantitativo previsto dal contingente doganale
 
+64
+
+70.000.00
+[2]
+
+916.01
+
+Importazione di prodotti agricoli
+
 14. Preparazioni dei tipi utilizzati per l’alimentazione degli animali
 Numero del
 contingente
@@ -7637,15 +7601,9 @@ doganale
 1021
 1029
 
-[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
-
-64
-
 6000
 
-916.01
-
-Importazione di prodotti agricoli
+[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
 15. Disciplinamento del mercato: caseina
 Numero del
@@ -7679,7 +7637,7 @@ Caseina
 
 Agricoltura
 
-Allegato 4a78
+Allegato 4a79
 (art. 22a e 22 b–22g)
 
 Prodotti che soggiacciono a prescrizioni specifiche
@@ -7738,7 +7696,7 @@ Voce di tariffa
 
 9110
 
-78
+79
 
 66
 
@@ -9599,7 +9557,7 @@ Designazione della merce
 
 Agricoltura
 
-Allegato 4b79
+Allegato 4b80
 (art. 22e)
 
 Liberazione del contingente doganale dei cereali panificabili
@@ -9617,7 +9575,7 @@ Periodo per l’importazione all’aliquota di dazio
 5 luglio – 31 dicembre
 4 ottobre – 31 dicembre
 
-79
+80
 
 86
 
@@ -9627,7 +9585,7 @@ n. I cpv. 2 dell’O dell’UFAG del 22 feb. 2010, in vigore dal 1° mar. 2010 (
 Importazione di prodotti agricoli
 
 916.01
-Allegato 580
+Allegato 581
 (art. 26)
 
 Eccezioni all’obbligo del permesso generale d’importazione per
@@ -9661,7 +9619,7 @@ Uve fresche per la torchiatura
 Succo d’uva, anche diluito con acqua o con aggiunta di anidride carbonica
 Vino naturale bianco e rosso
 
-80
+81
 
 Quantitativo
 massimo
@@ -9696,7 +9654,7 @@ Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1°
 
 Agricoltura
 
-Allegato 681
+Allegato 682
 (art. 26)
 
 Importazioni di merci nel traffico viaggiatori non computate
@@ -9732,7 +9690,7 @@ sidro di mele o di pere
 Vini naturali rossi e bianchi, importati da persone di età superiore ai
 17 anni
 
-81
+82
 
 88
 
@@ -9758,7 +9716,7 @@ Nuovo testo giusta il n. II cpv. 2 dell’O del 16 mag. 2007 (RU 2007 2327).
 
 Importazione di prodotti agricoli
 
-Allegato 782
+Allegato 783
 (art. 29)
 
 Elenco delle aliquote di tassa applicabili al traffico merci
@@ -9775,7 +9733,7 @@ f.
 g.
 h.
 
-82
+83
 
 Tassa per lotto di
 merci soggetto a
@@ -9812,7 +9770,7 @@ Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1°
 
 Agricoltura
 
-Allegato 883
+Allegato 884
 (art. 1 cpv. 1)
 
 Altri prodotti agricoli che soggiacciono all’obbligo del PGI
@@ -9837,7 +9795,7 @@ Voce di tariffa
 1517. 9062
 1517. 9067
 
-83
+84
 
 90
 

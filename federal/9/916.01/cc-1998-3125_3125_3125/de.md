@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100601-de-pdf-a.pdf"
+version: "2010-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100610/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100610-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. Juni 2010)
+vom 7. Dezember 1998 (Stand am 10. Juni 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -5916,7 +5916,8 @@ Ziff. II Abs. 1 der V vom 16. Mai 2007 (AS 2007 2327), Ziff. III 2 der V vom
 27. Juni 2007 (AS 2007 3417), Ziff. I der V des EVD vom 17. Okt. 2007 (AS 2007 4971),
 Ziff. III Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. IV der V des EVD vom
 25. Juni 2008 (AS 2008 3559), Ziff. II Abs. 1 der V vom 18. Nov. 2009 (AS 2009 5871)
-und Ziff. I der V des BLW vom 7. Mai 2010, in Kraft seit 10. Mai 2010 (AS 2010 2057).
+und Ziff. I der V des BLW vom 10. Juni 2010, in Kraft seit 10. Juni 2010
+(AS 2010 2761).
 
 51
 
@@ -6059,7 +6060,6 @@ gattung
 1091
 2011
 2091
-3011
 
 295
 
@@ -6105,6 +6105,7 @@ Schafgattung
 
 Übriges
 
+3011
 3091
 0206. 1011
 1021
@@ -6157,7 +6158,6 @@ Schafgattung
 0201. 1011
 1091
 2011
-2091
 
 20
 
@@ -6192,6 +6192,7 @@ Zollkontingentes
 
 [1]
 
+2091
 3011
 3091
 0202. 1011
@@ -6242,26 +6243,25 @@ SR 0.632.231.53
 0201. 2091
 davon sogenanntes US-Style-Beef:
 3091
-
+0202. 2091
+3091
 [b] im Sinne einer Mindestmenge
 davon Rindfleisch der Qualität
+0201. 1011
+1091
 «high grade» in Übereinstimmung mit
 den Bestimmungen des Bundesamtes
+2011
 der folgenden Tarifnummern:
+2091
+3011
+3091
 
 2000
 [a]
 
 700
 [b]
-
-0202. 2091
-3091
-0201. 1011
-1091
-2011
-2091
-3011
 
 500
 [c]
@@ -6289,7 +6289,6 @@ Zollkontingentes
 
 [1]
 
-3091
 0202. 1011
 1091
 2011
@@ -6337,12 +6336,13 @@ Luftgetrockneter Rohschinken
 4110
 4210
 4310
-0205. 0010
 
 –
 
 4500
 [d]
+
+0205. 0010
 
 4000
 [e]
@@ -6806,7 +6806,7 @@ Zollkontingentes für 201076
 0701.9010 3 300
 
 SR 455.1
-gültig ab 10. Mai bis 4. Juni 2010
+gültig ab 10. Mai 2010
 
 59
 
@@ -6819,13 +6819,29 @@ Zollkontingentes
 
 Erzeugnis
 
-14.2
-
-Kartoffelprodukte
-
 Tarifnummer(n) Umfang des
 Zollkontingentes
 (Tonnen)
+
+[1]
+
+[1]
+
+[1]
+
+14.1.2
+
+Vorübergehende Erhöhung des
+Zollkontingentes für 201077
+Kartoffelprodukte
+
+14.2
+
+[1]
+
+0701.9010
+
+800
 
 0710.1010
 9021
@@ -6856,11 +6872,15 @@ Zollkontingentes
 
 15
 
+77
+
 60
 
 Erzeugnis
 
 Gemüse
+
+gültig ab 10. Juni 2010
 
 Tarifnummer(n)
 
@@ -6890,13 +6910,6 @@ Zollkontingentes
 1041
 1050
 1051
-1060
-1061
-1070
-1071
-9010
-9011
-9020
 
 166 076
 [2]
@@ -6920,6 +6933,13 @@ Zollkontingentes
 
 [1]
 
+1060
+1061
+1070
+1071
+9010
+9011
+9020
 9021
 9090
 0704. 1010
@@ -6967,13 +6987,6 @@ Zollkontingentes
 1990
 1991
 2110
-2111
-2910
-2911
-2920
-2921
-2930
-2931
 
 61
 
@@ -6996,6 +7009,13 @@ Zollkontingentes
 
 [1]
 
+2111
+2910
+2911
+2920
+2921
+2930
+2931
 2940
 2941
 2950
@@ -7044,13 +7064,6 @@ ex
 2038
 2041
 2048
-2091
-2098
-9080
-9081
-0709. 2010
-2011
-2090
 
 62
 
@@ -7073,6 +7086,13 @@ Zollkontingentes
 
 [1]
 
+2091
+2098
+9080
+9081
+0709. 2010
+2011
+2090
 3010
 3011
 4010
@@ -7500,7 +7520,7 @@ Kasein
 
 Landwirtschaft
 
-Anhang 4a77
+Anhang 4a78
 (Art. 22a und 22b–22g)
 
 Marktordnungsspezifische Vorschriften: Unterstellte Produkte
@@ -7561,7 +7581,7 @@ Warenbezeichnung
 
 9110
 
-77
+78
 
 68
 
@@ -9443,7 +9463,7 @@ Technische einbasische Fettsäuren; saure Öle aus der Raffination:
 
 Landwirtschaft
 
-Anhang 4b78
+Anhang 4b79
 (Art. 22e)
 
 Freigabe des Zollkontingents Brotgetreide
@@ -9461,7 +9481,7 @@ Periode für die Einfuhr zum Kontingentszollansatz
 5. Juli – 31. Dezember
 4. Oktober – 31. Dezember
 
-78
+79
 
 88
 
@@ -9472,7 +9492,7 @@ gemäss Ziff. I Abs. 2 der V des BLW vom 22. Febr. 2010, in Kraft seit 1. März 
 Agrareinfuhrverordnung
 
 916.01
-Anhang 579
+Anhang 580
 (Art. 26)
 
 Ausnahmen von der Generaleinfuhrbewilligungspflicht
@@ -9510,7 +9530,7 @@ Weintrauben zur Kelterung
 Traubensaft, auch mit Wasser verdünnt oder mit Kohlensäure versetzt
 Roter und weisser Naturwein
 
-79
+80
 
 Maximalmenge
 
@@ -9545,7 +9565,7 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 
 Landwirtschaft
 
-Anhang 680
+Anhang 681
 (Art. 26)
 
 Einfuhren im Reiseverkehr, die dem Zollkontingent
@@ -9577,7 +9597,7 @@ Birnenwein
 Roter und weisser Naturwein, eingeführt von Personen im Mindestalter
 von 17 Jahren
 
-80
+81
 
 90
 
@@ -9603,7 +9623,7 @@ Fassung gemäss Ziff. II Abs. 2 der V vom 16. Mai 2007 (AS 2007 2327).
 Agrareinfuhrverordnung
 
 916.01
-Anhang 781
+Anhang 782
 (Art. 29)
 
 Verzeichnis der anwendbaren Gebührensätze im
@@ -9620,7 +9640,7 @@ f.
 g.
 h.
 
-81
+82
 
 Gebühr pro
 veranlagte Warenpartie in Franken
@@ -9653,7 +9673,7 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 
 Landwirtschaft
 
-Anhang 882
+Anhang 883
 (Art. 1 Abs. 1)
 
 Weitere der Generaleinfuhrbewilligungspflicht
@@ -9678,7 +9698,7 @@ Tarifnummer
 
 1517. 9062
 
-82
+83
 
 92
 
