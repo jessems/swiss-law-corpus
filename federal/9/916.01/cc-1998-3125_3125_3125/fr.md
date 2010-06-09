@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100601-fr-pdf-a.pdf"
+version: "2010-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100610/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100610-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -5842,7 +5842,8 @@ al. 1 de l’O du 8 nov. 2006 (RO 2006 4845), le ch. II al. 1 de l’O du 16 mai
 (RO 2007 2327), le ch. I de l’O du DFE du 17 oct. 2007 (RO 2007 4971), le ch. III 2 de
 l’O du 27 juin 2007 (RO 2007 3417), le ch. III al. 1 de l’O du 14 nov. 2007 (RO 2007
 6225), le ch. IV al. 1 de l’O du 25 juin 2008 (RO 2008 3559), le ch. II al. 1 de l’O du
-18 nov. 2009 (RO 2009 5871) et le ch. I de l'O de l'OFAG du 7 mai 2010, en vigueur depuis le 10 mai 2010 (RO 2010 2057).
+18 nov. 2009 (RO 2009 5871) et le ch. I de l'O de l'OFAG du 10 juin 2010, en vigueur
+depuis le 10 juin 2010 (RO 2010 2761).
 
 916.01
 
@@ -6738,12 +6739,15 @@ Pommes de terre, plants inclus
 
 14.1
 14.1.1
+14.1.2
 14.2
 
 0701.1010
 9010
 Augmentation temporaire du contingent 0701.9010
 tarifaire pour 201076
+Augmentation temporaire du contingent 0701.9010
+tarifaire pour 201077
 Produits à base de pommes de terre
 0710.1010
 9021
@@ -6766,6 +6770,7 @@ Produits à base de pommes de terre
 
 18 250
 3 300
+800
 4 000
 
 [1] Les indications qui s’écartent du tarif général sont imprimées en caractères italiques
@@ -6783,6 +6788,7 @@ Désignation de la marchandise
 Légumes
 
 76
+77
 
 Numéro(s)
 du tarif
@@ -6793,10 +6799,6 @@ du tarif
 0020
 0021
 0030
-0031
-0090
-0091
-0703. 1011
 
 Contingent
 tarifaire
@@ -6806,7 +6808,8 @@ tarifaire
 166 076
 [2]
 
-valable du 10 mai au 4 juin 2010
+valable à partir du 10 mai 2010
+valable à partir du 10 juin 2010
 
 59
 
@@ -6824,6 +6827,10 @@ Numéro(s)
 du tarif
 [1]
 
+0031
+0090
+0091
+0703. 1011
 1013
 1020
 1021
@@ -6874,10 +6881,6 @@ du tarif
 1121
 1191
 1198
-1910
-1911
-1920
-1921
 
 60
 
@@ -6905,6 +6908,10 @@ tarifaire
 (en tonnes)
 [1]
 
+1910
+1911
+1920
+1921
 1930
 1931
 1940
@@ -6956,10 +6963,6 @@ ex
 0030
 0031
 0040
-0041
-0050
-0708. 1010
-1011
 
 61
 
@@ -6977,6 +6980,10 @@ Numéro(s)
 du tarif
 [1]
 
+0041
+0050
+0708. 1010
+1011
 1020
 1021
 2010
@@ -7023,11 +7030,6 @@ du tarif
 9071
 9080
 9083
-9084
-9099
-[1] Les indications qui s’écartent du tarif général sont imprimées
-en caractères italiques gras
-[2] Le dépassement du contingent tarifaire est possible
 
 62
 
@@ -7039,6 +7041,27 @@ tarifaire
 916.01
 
 Importations agricoles
+
+Numéro du
+contingent
+tarifaire
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+[1]
+
+Contingent
+tarifaire
+(en tonnes)
+[1]
+
+9084
+9099
+[1] Les indications qui s’écartent du tarif général sont imprimées
+en caractères italiques gras
+[2] Le dépassement du contingent tarifaire est possible
 
 9. Organisation de marché: légumes congelés
 Numéro du
@@ -7132,35 +7155,56 @@ ex
 1011
 ex
 2010
-ex
-2011
-ex
-2020
-ex
-2021
-ex
-2030
-ex
-9093
-ex
-9094
-ex
-9096
 
 13 360
 [2]
 [3]
 
-[1] Les indications qui s’écartent du tarif général sont imprimées
-en caractères italiques gras
-[2] Le dépassement du contingent tarifaire est possible
-[3] Sans les produits destinés à la transformation industrielle
-
 63
 
 916.01
 
+Numéro du
+contingent
+tarifaire
+[1]
+
 Agriculture
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+[1]
+
+[1]
+
+ex
+ex
+ex
+ex
+ex
+ex
+ex
+
+Contingent
+tarifaire
+(tonnes)
+[1]
+
+2011
+2020
+2021
+2030
+9093
+9094
+9096
+
+[1] Les indications qui s’écartent du tarif général sont imprimées
+en caractères italiques gras
+[2] Le dépassement du contingent tarifaire est possible
+[3] Sans les produits destinés à la transformation industrielle
 
 11. Organisation de marché: fruits à cidre et produits de fruits
 Numéro du
@@ -7184,6 +7228,13 @@ Fruits pour la cidrerie et la distillation
 21
 
 31
+
+64
+
+Contingent
+tarifaire
+(tonnes)
+[1]
 
 0808. 1011
 2011
@@ -7228,28 +7279,40 @@ contingent tarifaire autonome
 9051
 9071
 9081
-2202. 9021
-9051
-9071
-2206. 0011
 
 3100
 
 ex
 
-[1] Les indications qui s’écartent du tarif général sont imprimées
-en caractères italiques gras
+916.01
 
-64
+Importations agricoles
+
+Numéro du
+contingent
+tarifaire
+[1]
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+[1]
+
+[1]
 
 Contingent
 tarifaire
 (tonnes)
 [1]
 
-916.01
-
-Importations agricoles
+2202. 9021
+9051
+9071
+2206. 0011
+[1] Les indications qui s’écartent du tarif général sont imprimées
+en caractères italiques gras
 
 12. Organisation de marché: blé dur, blé panifiable et
 céréales secondaires destinés à l’alimentation de l’homme
@@ -7340,11 +7403,33 @@ Jus de raisin
 0806. 1021
 2009. 6111
 6122
+
+[2]
+
+65
+
+916.01
+
+Numéro du
+contingent
+tarifaire
+
+Agriculture
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+Contingent
+tarifaire
+(hectolitres)
+[1]
+
 6910
 2202. 9018
 9041
-
-[2]
+23, 24 et 25 Vin
 
 2204. 2121
 2131
@@ -7356,17 +7441,9 @@ Jus de raisin
 
 1 700 000
 
-23, 24 et 25 Vin
-
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
 [2] Dépassement du contingent tarifaire possible
-
-65
-
-916.01
-
-Agriculture
 
 14. Préparations des types utilisés pour l’alimentation des animaux
 Numéro du
@@ -7433,7 +7510,7 @@ Caséine
 
 Importations agricoles
 
-Annexe 4a77
+Annexe 4a78
 (art. 22a, et 22b à 22g)
 
 Dispositions spécifiques aux organisations de marché:
@@ -7488,7 +7565,7 @@ Numéro du tarif
 0508.
 0511.
 
-77
+78
 
 9011
 0091
@@ -9399,7 +9476,7 @@ Acides gras monocarboxyliques industriels; huiles acides de raffinage:
 
 Importations agricoles
 
-Annexe 4b78
+Annexe 4b79
 (art. 22e)
 
 Libération du contingent tarifaire de céréales panifiables
@@ -9417,7 +9494,7 @@ Période réservée à l'importation au taux du contingent
 5 juillet – 31 décembre
 4 octobre – 31 décembre
 
-78
+79
 
 Introduite par le ch. III al. 3 de l’O du 14 nov. 2007 (RO 2007 6225). Nouvelle teneur
 selon le ch. I al. 2 de l’O de l'OFAG du 22 fév. 2010, en vigueur depuis le 1er mars 2010
@@ -9429,7 +9506,7 @@ selon le ch. I al. 2 de l’O de l'OFAG du 22 fév. 2010, en vigueur depuis le 1
 
 Agriculture
 
-Annexe 579
+Annexe 580
 (art. 26)
 
 Exceptions au régime du permis général d’importation pour les
@@ -9468,7 +9545,7 @@ Raisins de cuve
 Jus de raisin, même additionnés d’eau ou d’acide carbonique
 Vins naturels, rouges et blancs
 
-79
+80
 
 88
 
@@ -9501,7 +9578,7 @@ illimitée
 
 Importations agricoles
 
-Annexe 680
+Annexe 681
 (art. 26)
 
 Importations dans le trafic des voyageurs non imputées
@@ -9534,7 +9611,7 @@ poiré
 Vin naturel rouge et blanc, importé par des personnes âgées d’au moins
 17 ans
 
-80
+81
 
 Quantité maximale
 
@@ -9575,7 +9652,7 @@ Nouvelle teneur selon le ch. II al. 2 de l’O du 16 mai 2007 (RO 2007 2327).
 
 Agriculture
 
-Annexe 781
+Annexe 782
 (art. 29)
 
 Tarif des émoluments pour le trafic des marchandises
@@ -9593,7 +9670,7 @@ g.
 
 h.
 
-81
+82
 
 90
 
@@ -9630,7 +9707,7 @@ le 1er janv. 2008 (RO 2007 6225).
 Importations agricoles
 
 916.01
-Annexe 882
+Annexe 883
 (art. 1, al. 1)
 
 Autres produits agricoles soumis au régime
@@ -9653,7 +9730,7 @@ Numéro du tarif
 1517. 1092
 1517. 1097
 
-82
+83
 
 Désignation de la marchandise
 
