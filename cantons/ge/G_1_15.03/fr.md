@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 15.03"
 title: "Règlement instituant une commission consultative militaire"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/177740/fr"
+version: "2010-06-10"
+source: "https://www.lexfind.ch/tolv/177741/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31634"
 format: "pdf"
 ---
@@ -22,26 +22,26 @@ du 15 décembre 1986
 Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 Attributions
-1 Il est institué une commission consultative militaire chargée de conseiller le président du département dans le cadre de la politique militaire relevant de la compétence du canton,
-notamment dans la représentation et la défense des intérêts légitimes de Genève auprès de la Confédération.(5)
+1 Il est institué une commission consultative militaire chargée de conseiller le conseiller d'Etat chargé des affaires militaires dans le cadre de la politique militaire relevant de la
+compétence du canton, notamment dans la représentation et la défense des intérêts légitimes de Genève auprès de la Confédération.(11)
 2 Cette commission peut également être appelée à collaborer à la définition des besoins généraux du canton dans le domaine militaire.
 Art. 2 (2) Composition
-1 La commission comprend au maximum 10 membres, à savoir : (9)
-a) le conseiller d'Etat chargé du département de la sécurité, de la police et de l’environnement (10);
-b) (9)
-c) le directeur des affaires militaires;
+1 La commission comprend au maximum 11 membres, à savoir :
+a) le conseiller d'Etat chargé des affaires militaires;
+b) le directeur des affaires militaires;
+c) le commandant de la région territoriale 1;
 d) le chef de l'Etat-major de liaison territorial cantonal GE;
-e) le commandant de l'instruction en formation sauvetage 76 et commandant de la place d'armes de Genève; (9)
+e) le commandant des écoles de sauvetage 76 et commandant de la place d'armes de Genève;
 f) le président de la Société militaire du canton de Genève (section de la Société suisse des officiers);
 g) 1 membre de la députation genevoise aux Chambres fédérales;
-h) 3 membres désignés par le Conseil d'Etat sur proposition du président du département, dont au moins un représentant des milieux de l'économie privée;
-i) le chef de l'état-major civil cantonal de la défense. (7)
+h) 3 membres désignés par le Conseil d'Etat sur proposition du conseiller d'Etat chargé des affaires militaires, dont au moins 1 représentant des milieux de l'économie privée;
+i) le chef de l'état-major civil cantonal de la défense. (11)
 2 Les officiers généraux genevois en activité sont membres de droit de la commission; ils ne sont pas compris dans l’effectif maximum mentionné à l’alinéa 1.
 3 Selon la nature des problèmes traités, la commission peut en outre ponctuellement s’adjoindre la collaboration de spécialistes qualifiés.
 4 Le directeur des affaires militaires assure le secrétariat de la commission. (7)
 Art. 3 (5) Nomination des membres, durée du mandat
-Les membres de la commission sont nommés par le Conseil d’Etat, sur proposition du président du département; la durée de leur mandat s’identifie à celle du commandement,
-respectivement de la charge à raison desquels ils sont appelés à y siéger.
+Les membres de la commission sont nommés par le Conseil d’Etat, sur proposition du conseiller d'Etat chargé des affaires militaires; la durée de leur mandat s’identifie à celle du
+commandement, respectivement de la charge à raison desquels ils sont appelés à y siéger.
 
 RSG
 
@@ -69,6 +69,7 @@ Entrée en vigueur
 28.02.2006
 10.03.2010
 18.05.2010
+01.06.2010
 
 28.09.1989
 22.02.1990
@@ -80,6 +81,7 @@ Entrée en vigueur
 28.02.2006
 01.06.2010
 18.05.2010
+10.06.2010
 
 Modifications :
 1. n.t. : 2/1
@@ -92,3 +94,4 @@ Modifications :
 8. n.t. : rectification selon 7C/1, B 2 05 (2)
 9. n.t. : 2/1 phr. 1, 2/1e; a. : 2/1b
 10. n.t. : rectification selon 7C/1, B 2 05 (2/1a)
+11. n.t. : 1/1, 2/1
