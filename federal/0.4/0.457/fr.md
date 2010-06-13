@@ -4,8 +4,8 @@ sr: "0.457"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/930_930_930"
 title: "Convention européenne du 18 mars 1986 sur la protection des animaux vertébrés utilisés à des fins expérimentales ou à d'autres fins scientifiques (avec annexes)"
 lang: "fr"
-version: "2005-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/930_930_930/20051202/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-930_930_930-20051202-fr-pdf-a.pdf"
+version: "2010-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/930_930_930/20100614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-930_930_930-20100614-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 17 juin 19932
 Instrument de ratification déposé par la Suisse le 3 novembre 1993
 Entrée en vigueur pour la Suisse le 1er juin 1994
 
-(Etat le 28 novembre 2006)
+(Etat le 14
+
+juin 2010)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
@@ -46,7 +48,7 @@ Sont convenus de ce qui suit:
 
 RO 1994 930; FF 1992 V 953
 1
-Voir aussi les art. 30 à 38 modifiés par les art. 1 à 3 du prot. d'amendement
+Voir aussi les art. 30 à 38 modifiés par les art. 1 à 3 du prot. d’amendement
 du 22 juin 1998, en vigueur pour la Suisse depuis le 2 déc. 2005 (RS 0.457.1).
 2
 Art. 1 al. 1 let. b de l’AF du 17 juin 1993 (RO 1994 918).
@@ -132,7 +134,8 @@ utilisés dans des procédures;
 
 j.
 
-«méthode humanitaire pour le sacrifice»: sacrifice d’un animal avec un minimum de souffrance physique et mentale, compte tenu de l’espèce.
+«méthode humanitaire pour le sacrifice»: sacrifice d’un animal avec un
+minimum de souffrance physique et mentale, compte tenu de l’espèce.
 
 Art. 2
 Une procédure ne peut être pratiquée que pour l’un ou plusieurs des buts suivants et
@@ -208,7 +211,7 @@ défectuosité ou souffrance constatées dans les délais les plus brefs.
 Titre III
 Conduite des procédures
 Art. 6
-1. Il n’est pas effectué de procédure pour l’un des buts indiqués à l’article 2 s’il peut
+1. Il n’est pas effectué de procédure pour l’un des buts indiqués à l’art. 2 s’il peut
 être recouru raisonnablement et pratiquement à une autre méthode scientifiquement
 acceptable n’impliquant pas l’utilisation d’un animal.
 2. Chaque Partie devrait encourager les recherches scientifiques tendant à développer des méthodes qui pourraient donner la même information que celle obtenue dans
@@ -220,9 +223,6 @@ responsable; lors du choix entre procédures, devraient être sélectionnées ce
 utilisent le nombre minimal d’animaux, qui causent le moins de dommages durables,
 de douleurs, de souffrances et d’angoisse et qui sont susceptibles de donner les
 résultats les plus satisfaisants.
-Art. 8
-Des méthodes d’anesthésie générale ou locale ou des méthodes analgésiques ou
-d’autres méthodes conçues pour éliminer autant que possible les dommages dura-
 
 4
 
@@ -230,7 +230,9 @@ Protection des animaux vertébrés utilisés à des fins expérimentales
 
 0.457
 
-bles, les douleurs, les souffrances ou l’angoisse sont appliquées dans toute procédure
+Art. 8
+Des méthodes d’anesthésie générale ou locale ou des méthodes analgésiques ou
+d’autres méthodes conçues pour éliminer autant que possible les dommages durables, les douleurs, les souffrances ou l’angoisse sont appliquées dans toute procédure
 et pendant toute sa durée, à moins que:
 a.
 
@@ -240,7 +242,8 @@ bien-être de l’animal causée par anesthésie ou analgésie, ou que
 b.
 
 l’utilisation d’anesthésie ou d’analgésie ne soit incompatible avec l’objet de
-la procédure. Dans ce cas, des mesures législatives et/ou administratives appropriées doivent être prises pour qu’une telle procédure ne soit effectuée
+la procédure. Dans ce cas, des mesures législatives et/ou administratives
+appropriées doivent être prises pour qu’une telle procédure ne soit effectuée
 inutilement.
 
 Art. 9
@@ -263,19 +266,15 @@ compris la solution de problèmes scientifiques.
 
 Art. 10
 Au cours d’une procédure, tout animal utilisé continue à relever des dispositions de
-l’article 5, à moins que ces dispositions ne soient incompatibles avec l’objectif de la
+l’art. 5, à moins que ces dispositions ne soient incompatibles avec l’objectif de la
 procédure.
 Art. 11
 1. A la fin de toute procédure, il est décidé si l’animal doit être gardé en vie ou
 sacrifié par une méthode humanitaire. Un animal n’est pas gardé en vie si, quand
 bien même son état de santé serait redevenu normal à tous autres égards, il est probable qu’il continue à subir des douleurs ou une angoisse permanentes.
-2. Les décisions visées au paragraphe 1 du présent article sont prises par une personne compétente, notamment un vétérinaire ou la personne qui, conformément à
-l’article 13, est responsable de la procédure, ou qui l’a conduite.
-3. Lorsque, à l’issue d’une procédure:
-a.
-
-un animal doit être gardé en vie, il reçoit les soins nécessités par son état de
-santé, il est placé sous la surveillance d’un vétérinaire ou d’une autre personne compétente, et il est maintenu dans des conditions conformes aux dis-
+2. Les décisions visées au par. 1 du présent article sont prises par une personne
+compétente, notamment un vétérinaire ou la personne qui, conformément à l’art. 13,
+est responsable de la procédure, ou qui l’a conduite.
 
 5
 
@@ -283,17 +282,23 @@ santé, il est placé sous la surveillance d’un vétérinaire ou d’une autre
 
 Protection de la nature et du paysage
 
-positions de l’article 5. Il peut toutefois être dérogé aux conditions fixées
-dans ce paragraphe lorsque de l’avis d’un vétérinaire l’animal ne souffrirait
-pas des conséquences d’une telle dérogation;
+3. Lorsque, à l’issue d’une procédure:
+a.
+
+un animal doit être gardé en vie, il reçoit les soins nécessités par son état de
+santé, il est placé sous la surveillance d’un vétérinaire ou d’une autre personne compétente, et il est maintenu dans des conditions conformes aux dispositions de l’art. 5. Il peut toutefois être dérogé aux conditions fixées dans
+ce paragraphe lorsque de l’avis d’un vétérinaire l’animal ne souffrirait pas
+des conséquences d’une telle dérogation;
+
 b.
 
 un animal ne doit pas être gardé en vie ou ne peut bénéficier des dispositions
-de l’article 5 pour son bien-être, il est sacrifié par une méthode humanitaire
-le plus tôt possible.
+de l’art. 5 pour son bien-être, il est sacrifié par une méthode humanitaire le
+plus tôt possible.
 
 4. Aucun animal utilisé dans une procédure qui lui a causé une douleur ou une
-souffrance intenses ou durables, que l’anesthésie ou l’analgésie ait été ou non employée, ne peut être utilisé dans une nouvelle procédure à moins que son état de
+souffrance intenses ou durables, que l’anesthésie ou l’analgésie ait été ou non
+employée, ne peut être utilisé dans une nouvelle procédure à moins que son état de
 santé et de bien-être ne soit redevenu normal, et à condition que:
 a.
 
@@ -305,27 +310,18 @@ b.
 la nouvelle procédure n’implique que des interventions mineures.
 
 Art. 12
-Nonobstant les autres dispositions de la présente Convention, lorsque les buts légitimes de la procédure le requièrent, l’autorité responsable peut autoriser la’ mise en
+Nonobstant les autres dispositions de la présente Convention, lorsque les buts légitimes de la procédure le requièrent, l’autorité responsable peut autoriser la mise en
 liberté de l’animal concerné à condition qu’elle se soit assurée que le maximum
 possible de soins a été apporté à sauvegarder le bien-être de celui-ci. Les procédures
-avec mise en liberté de l’animal ne sont pas autorisées aux seules fins
-d’enseignement ou de formation.
+avec mise en liberté de l’animal ne sont pas autorisées aux seules fins d’enseignement ou de formation.
 
 Titre IV
 Autorisations
 Art. 13
-Une procédure dans les buts visés à l’article 2 ne peut être effectuée que par des
-personnes autorisées, ou sous la responsabilité directe d’une personne autorisée, ou
-si le projet expérimental ou autre projet scientifique visé est autorisé conformément
-aux dispositions de la législation nationale. Cette autorisation n’est accordée qu’aux
+Une procédure dans les buts visés à l’art. 2 ne peut être effectuée que par des personnes autorisées, ou sous la responsabilité directe d’une personne autorisée, ou si le
+projet expérimental ou autre projet scientifique visé est autorisé conformément aux
+dispositions de la législation nationale. Cette autorisation n’est accordée qu’aux
 personnes jugées compétentes par l’autorité responsable.
-
-Titre V
-Etablissements d’élevage ou établissements fournisseurs
-Art. 14
-Les établissements d’élevage et les établissements fournisseurs sont enregistrés
-auprès de l’autorité responsable, sous réserve d’une dispense accordée aux termes de
-l’article 21 ou 22. De tels établissements enregistrés satisfont aux conditions énoncées à l’article 5.
 
 6
 
@@ -333,10 +329,16 @@ Protection des animaux vertébrés utilisés à des fins expérimentales
 
 0.457
 
+Titre V
+Etablissements d’élevage ou établissements fournisseurs
+Art. 14
+Les établissements d’élevage et les établissements fournisseurs sont enregistrés
+auprès de l’autorité responsable, sous réserve d’une dispense accordée aux termes de
+l’art. 21 ou 22. De tels établissements enregistrés satisfont aux conditions énoncées à
+l’art. 5.
 Art. 15
-L’enregistrement prévu à l’article 14 mentionne la personne responsable de
-l’établissement, qui est compétente pour administrer ou faire administrer les soins
-appropriés aux animaux des espèces élevées ou détenues dans l’établissement.
+L’enregistrement prévu à l’art. 14 mentionne la personne responsable de l’établissement, qui est compétente pour administrer ou faire administrer les soins appropriés
+aux animaux des espèces élevées ou détenues dans l’établissement.
 Art. 16
 1. Des dispositions sont prises dans les établissements d’élevage enregistrés pour la
 tenue d’un registre dans lequel sont inscrits tous les animaux qui y sont élevés, et
@@ -348,8 +350,7 @@ qui arrivent dans l’établissement et en sortent, les dates des mouvements eff
 le fournisseur des animaux concernés, et le nom et l’adresse du destinataire.
 3. L’autorité responsable prescrit la nature des registres qui doivent être tenus et mis
 à sa disposition par la personne responsable des établissements mentionnés aux
-paragraphes 1 et 2 du présent article. Ces registres sont conservés pendant une
-période minimale de trois ans à partir de la date de la dernière inscription.
+par. 1 et 2 du présent article. Ces registres sont conservés pendant une période minimale de trois ans à partir de la date de la dernière inscription.
 Art. 17
 1. Dans tout établissement, chaque chien et chat, avant son sevrage, fait l’objet d’un
 marquage individuel et permanent, pratiqué de la manière la moins douloureuse
@@ -357,17 +358,10 @@ possible.
 2. Lorsqu’un chien ou un chat non marqué entre pour la première fois dans un
 établissement après son sevrage, il est marqué le plus tôt possible.
 3. Quand un chien ou un chat non sevré et qu’il n’a pas été possible de marquer
-préalablement est transféré d’un établissement à un autre, un document
-d’enregistrement contenant des informations complètes, spécifiant notamment
-l’identité de sa mère, est tenu jusqu’à son marquage.
+préalablement est transféré d’un établissement à un autre, un document d’enregistrement contenant des informations complètes, spécifiant notamment l’identité de sa
+mère, est tenu jusqu’à son marquage.
 4. Les caractéristiques de l’identité et de l’origine de chaque chien ou chat doivent
 figurer sur les registres de l’établissement.
-
-Titre VI
-Etablissements utilisateurs
-Art. 18
-Les établissements utilisateurs sont enregistrés auprès de l’autorité responsable ou
-approuvés autrement par elle et satisfont aux conditions énoncées à l’article 5.
 
 7
 
@@ -375,6 +369,11 @@ approuvés autrement par elle et satisfont aux conditions énoncées à l’arti
 
 Protection de la nature et du paysage
 
+Titre VI
+Etablissements utilisateurs
+Art. 18
+Les établissements utilisateurs sont enregistrés auprès de l’autorité responsable ou
+approuvés autrement par elle et satisfont aux conditions énoncées à l’art. 5.
 Art. 19
 Des dispositions sont prises pour que les établissements utilisateurs disposent
 d’installations et d’équipements adaptés aux espèces animales et aux procédures
@@ -426,27 +425,26 @@ Coturnix coturnix
 article à d’autres espèces, en particulier de l’ordre des primates, dès lors qu’apparaît
 une perspective raisonnable de disposer d’un approvisionnement suffisant
 d’animaux des espèces concernées et élevés à cette fin.
-3. Les animaux errants des espèces domestiques ne sont pas utilisés dans des procédures. La dispense générale prévue au paragraphe 1 du présent article ne peut pas
-être étendue aux chiens et chats errants.
-Art. 22
-Dans les établissements utilisateurs, seuls des animaux provenant d’établissements
-d’élevage enregistrés ou d’établissements fournisseurs enregistrés sont utilisés, à
-moins qu’une dispense générale ou spéciale n’ait été obtenue conformément aux
-dispositions à prendre par la Partie.
-
+3. Les animaux errants des espèces domestiques ne sont pas utilisés dans des procédures. La dispense générale prévue au par. 1 du présent article ne peut pas être
+étendue aux chiens et chats errants.
 8
 
 Protection des animaux vertébrés utilisés à des fins expérimentales
 
 0.457
 
+Art. 22
+Dans les établissements utilisateurs, seuls des animaux provenant d’établissements
+d’élevage enregistrés ou d’établissements fournisseurs enregistrés sont utilisés, à
+moins qu’une dispense générale ou spéciale n’ait été obtenue conformément aux
+dispositions à prendre par la Partie.
 Art. 23
 Lorsqu’elles sont autorisées par l’autorité responsable, des procédures peuvent être
 effectuées en dehors des établissements utilisateurs.
 Art. 24
 Des dispositions sont prises pour que dans les établissements utilisateurs des registres soient tenus et présentés à toute demande de l’autorité responsable. Ces registres
-répondent notamment aux exigences de l’article 27 et indiquent en outre pour tous
-les animaux acquis le nombre, l’espèce, le fournisseur et la date d’arrivée.
+répondent notamment aux exigences de l’art. 27 et indiquent en outre pour tous les
+animaux acquis le nombre, l’espèce, le fournisseur et la date d’arrivée.
 
 Titre VII
 Enseignement et formation
@@ -455,9 +453,7 @@ Art. 25
 pour l’exercice d’une profession ou d’autres activités, y compris les soins des animaux utilisés ou destinés à être utilisés, sont notifiées à l’autorité responsable et
 effectuées par une personne compétente ou sous sa surveillance, cette personne
 ayant la responsabilité de veiller à ce que les procédures soient conformes à la législation nationale au sens de la présente Convention.
-2 Les procédures envisagées aux fins d’enseignement, de formation ou de recyclage
-dans des buts autres que ceux mentionnés au paragraphe 1 ci-dessus ne sont pas
-autorisées.
+2. Les procédures envisagées aux fins d’enseignement, de formation ou de recyclage dans des buts autres que ceux mentionnés au par. 1 ci-dessus ne sont pas autorisées.
 3. Les procédures mentionnées au paragraphe 1 du présent article sont limitées à
 celles strictement nécessaires aux fins de l’enseignement ou de la formation concernés et ne sont autorisées que si leur objectif ne peut être atteint par des méthodes
 audiovisuelles de valeur comparable ou par tout autre moyen approprié.
@@ -466,18 +462,17 @@ Les personnes effectuant des procédures ou y prenant part, ainsi que les person
 assurant les soins aux animaux utilisés dans des procédures, y compris le contrôle,
 doivent avoir reçu un enseignement et une formation appropriés.
 
-Titre VIII
-Informations statistiques
-Art. 27
-1. Chaque Partie rassemble les données statistiques sur l’utilisation des animaux
-dans des procédures; ces données sont communiquées au public lorsque cette communication est licite.
-
 9
 
 0.457
 
 Protection de la nature et du paysage
 
+Titre VIII
+Informations statistiques
+Art. 27
+1. Chaque Partie rassemble les données statistiques sur l’utilisation des animaux
+dans des procédures; ces données sont communiquées au public lorsque cette communication est licite.
 2. Des données sont rassemblées en ce qui concerne:
 a.
 
@@ -498,11 +493,10 @@ le nombre d’animaux des catégories sélectionnées utilisés dans des procéd
 Art. 28
 1. Sous réserve des dispositions de la législation nationale en matière de secret et de
 confidentialité, chaque Partie communique chaque année au Secrétaire Général du
-Conseil de l’Europe des données concernant les points mentionnés au paragraphe 2
-de l’article 27, présentées dans la forme prévue à l’annexe B à la Convention.
+Conseil de l’Europe des données concernant les points mentionnés au par. 2 de
+l’art. 27, présentées dans la forme prévue à l’annexe B à la Convention.
 2. Le Secrétaire Général du Conseil de l’Europe publie les informations statistiques
-reçues des Parties en ce qui concerne les points mentionnés au paragraphe 2 de
-l’article 27.
+reçues des Parties en ce qui concerne les points mentionnés au par. 2 de l’art. 27.
 3. Chaque Partie est invitée à communiquer au Secrétaire Général du Conseil de
 l’Europe l’adresse de son autorité nationale auprès de laquelle des informations sur
 des statistiques nationales plus complètes peuvent être obtenues sur demande.
@@ -510,22 +504,22 @@ Ces adresses figureront dans les publications de statistiques établies par le S
 Général du Conseil de l’Europe.
 
 Titre IX
-Reconnaissance des procédures effectuées sur le territoire d’une autre
-Partie
+Reconnaissance des procédures effectuées sur le territoire
+d’une autre Partie
 Art. 29
 1. En vue d’éviter des répétitions inutiles de procédures exigées par la législation en
 matière de santé et de sécurité, chaque Partie reconnaît, lorsque cela est possible, les
 résultats des procédures effectuées sur le territoire d’une autre Partie.
 2. A cette fin, les Parties s’engagent à s’accorder mutuellement assistance, notamment en fournissant des informations sur leur droit et sur leur pratique administrative
-concernant les exigences des procédures requises pour appuyer les demandes
-d’enregistrement des produits, ainsi que des informations factuelles concernant les
-procédures effectuées sur leur territoire et les autorisations ou tout autre détail administratif portant sur de telles procédures.
-
 10
 
 Protection des animaux vertébrés utilisés à des fins expérimentales
 
 0.457
+
+concernant les exigences des procédures requises pour appuyer les demandes
+d’enregistrement des produits, ainsi que des informations factuelles concernant les
+procédures effectuées sur leur territoire et les autorisations ou tout autre détail administratif portant sur de telles procédures.
 
 Titre X
 Consultations multilatérales
@@ -548,7 +542,7 @@ d’approbation seront déposés près le Secrétaire Général du Conseil de l�
 Art. 32
 1. La présente Convention entrera en vigueur le premier jour du mois qui suit
 l’expiration d’une période de six mois après la date à laquelle quatre Etats membres
-du Conseil de l’Europe auront exprimé leur consentement à être liés par la Convention conformément aux dispositions de l’article 31.
+du Conseil de l’Europe auront exprimé leur consentement à être liés par la Convention conformément aux dispositions de l’art. 31.
 2. Pour tout Signataire qui exprimera ultérieurement son consentement à être lié par
 la Convention, celle-ci entrera en vigueur le premier jour du mois qui suit
 l’expiration d’une période de six mois après la date du dépôt de l’instrument de
@@ -556,12 +550,6 @@ ratification, d’acceptation ou d’approbation.
 Art. 33
 1. Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
 Conseil de l’Europe pourra inviter tout Etat non membre du Conseil à adhérer à la
-présente Convention, par une décision prise à la majorité prévue à l’article 20.d du
-Statut du Conseil de l’Europe3, et à l’unanimité des représentants des Etats contractants ayant le droit de siéger au Comité.
-
-3
-
-RS 0.192.030
 
 11
 
@@ -569,6 +557,8 @@ RS 0.192.030
 
 Protection de la nature et du paysage
 
+présente Convention, par une décision prise à la majorité prévue à l’art. 20.d du
+Statut du Conseil de l’Europe3, et à l’unanimité des représentants des Etats contractants ayant le droit de siéger au Comité.
 2. Pour tout Etat adhérent, la Convention entrera en vigueur le premier jour du mois
 qui suit l’expiration d’une période de six mois après la date du dépôt de l’instrument
 d’adhésion près le Secrétaire Général du Conseil de l’Europe.
@@ -576,7 +566,7 @@ Art. 34
 1. Tout Signataire peut, au moment de la signature ou au moment du dépôt de son
 instrument de ratification, d’acceptation, d’approbation ou d’adhésion, formuler une
 ou plusieurs réserves; toutefois, aucune réserve ne pourra être formulée au sujet des
-articles 1 à 14 et 18 à 20.
+art. 1 à 14 et 18 à 20.
 2. Toute Partie qui a formulé une réserve en vertu du paragraphe précédent peut la
 retirer en tout ou en partie en adressant une notification au Secrétaire Général du
 Conseil de l’Europe. Le retrait prendra effet à la date de réception de la notification
@@ -600,18 +590,23 @@ qui suit l’expiration d’une période de six mois après la date de réceptio
 Art. 36
 1. Toute Partie peut, à tout moment, dénoncer la présente Convention en adressant
 une notification au Secrétaire Général du Conseil de l’Europe.
-2. La dénonciation prendra effet le premier jour du mois qui suit l’expiration d’une
-période de six mois après la date de réception de la notification par le Secrétaire
-Général.
+
+3
 
 12
+
+RS 0.192.030
 
 Protection des animaux vertébrés utilisés à des fins expérimentales
 
 0.457
 
+2. La dénonciation prendra effet le premier jour du mois qui suit l’expiration d’une
+période de six mois après la date de réception de la notification par le Secrétaire
+Général.
 Art. 37
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, aux Communautés européennes et à tout Etat ayant adhéré à la
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
+Conseil de l’Europe, aux Communautés européennes et à tout Etat ayant adhéré à la
 présente Convention:
 a.
 
@@ -625,11 +620,12 @@ d’adhésion;
 c.
 
 toute date d’entrée en vigueur de la présente Convention conformément à ses
-articles 32, 33 et 35;
+art. 32, 33 et 35;
 
 d.
 
-tout autre acte, notification ou communication ayant trait à la présente Convention.
+tout autre acte, notification ou communication ayant trait à la présente
+Convention.
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Convention.
@@ -649,7 +645,7 @@ Annexe A
 
 Lignes directrices relatives à l’hébergement et aux soins
 des animaux
-(article 5 de la Convention)
+(art. 5 de la Convention)
 
 Introduction
 1. Les Etats membres du Conseil de l’Europe ont décidé qu’ils se proposaient de
@@ -666,15 +662,15 @@ l’expérimentateur et ses assistants, qui exigent un contrôle total de l’an
 environnement. Dans ce conflit d’intérêts, il peut parfois n’être prêté qu’un intérêt
 secondaire à l’animal.
 3. C’est pourquoi, la Convention européenne sur la protection des animaux vertébrés utilisés à des fins expérimentales ou à d’autres fins scientifiques prévoit dans
-son article 5 que: «Tout animal utilisé ou destiné à être utilisé dans une procédure
+son art. 5 que: «Tout animal utilisé ou destiné à être utilisé dans une procédure
 bénéficie d’un logement, d’un environnement, au moins d’une certaine liberté de
 mouvement, de nourriture, d’eau et de soins appropriés à sa santé et à son bien-être.
 Toute restriction apportée à sa capacité de satisfaire ses besoins physiologiques et
 éthologiques est limitée autant que possible.»
 4. La présente annexe contient un certain nombre de lignes directrices fondées sur
 les connaissances et la pratique actuelle relatives à l’hébergement et aux soins des
-animaux. Elle explique et complète les principes de base adoptés dans l’article 5. Le
-but ainsi recherché est d’aider les autorités, les institutions et les individus dans leur
+animaux. Elle explique et complète les principes de base adoptés dans l’art. 5. Le but
+ainsi recherché est d’aider les autorités, les institutions et les individus dans leur
 poursuite des objectifs du Conseil de l’Europe.
 5. Le mot «soins», employé en relation avec les animaux servant ou devant servir à
 des procédures, couvre tous les aspects de la relation entre l’animal et l’homme. Il
@@ -683,7 +679,7 @@ obtenir et maintenir un animal dans un état physique et mental où il souffre l
 possible et supporte le mieux les procédures. Les soins durent depuis le moment où
 l’animal est choisi pour être utilisé dans les procédures jusqu’à celui où il est sacrifié
 par une méthode humanitaire ou écarté d’une autre manière par l’établissement, à la
-fin de la procédure, conformément aux dispositions de l’article 11 de la Convention.
+fin de la procédure, conformément aux dispositions de l’art. 11 de la Convention.
 14
 
 Protection des animaux vertébrés utilisés à des fins expérimentales
@@ -699,7 +695,8 @@ animaux lorsque les normes recommandées d’espace pourraient s’avérer insuf
 lignes directrices de cette annexe devrait tenir compte des impératifs de ces différentes situations. En outre, il convient de préciser le statut de ces lignes directrices. A la
 différence des dispositions de la Convention, elles ne sont pas contraignantes: il
 s’agit de recommandations à usage discrétionnaire destinées à servir de guide en
-matière de pratiques et de normes auxquelles toutes les personnes concernées devraient s’efforcer en conscience de parvenir. C’est pour cette raison que le mot
+matière de pratiques et de normes auxquelles toutes les personnes concernées
+devraient s’efforcer en conscience de parvenir. C’est pour cette raison que le mot
 «devrai(en)t» a dû être utilisé dans tout le texte, même lorsque le mot «doit (doivent)» eût semblé plus approprié. Il est évident, par exemple, que nourriture et eau
 doivent être fournies (voir 3.7.2 et 3.8).
 7. Finalement, pour des raisons pratiques et financières, des installations existantes
@@ -709,7 +706,7 @@ devraient autant que possible être observées en adaptant le nombre et la taill
 animaux aux cages et enclos existants.
 
 Définitions
-Au sens de l’annexe A, outre les définitions contenues dans l’article 1.2 de la Convention, on entend par:
+Au sens de l’annexe A, outre les définitions contenues dans l’art. 1.2 de la Convention, on entend par:
 a.
 
 locaux d’hébergement: pièces où les animaux sont logés normalement, soit
@@ -735,7 +732,9 @@ d.
 enclos extérieur: surface entourée par exemple d’une clôture, de murs, de
 barreaux ou de grillage métallique et fréquemment située à l’extérieur d’une
 construction fixe, dans laquelle les animaux gardés en cage ou en enclos
-peuvent se mouvoir librement pendant certaines périodes de temps confor15
+peuvent se mouvoir librement pendant certaines périodes de temps confor-
+
+15
 
 0.457
 
@@ -745,17 +744,14 @@ mément à leurs besoins éthologiques et physiologiques, par exemple pour
 prendre de l’exercice;
 e.
 
+1.
+
 stalle: petit compartiment à trois côtés, normalement muni d’une mangeoire
 et de séparations latérales et où un ou deux animaux peuvent être tenus attachés.
 
-1.
-
 Installations
 
-1.1.
-
-Fonctions et conception générale
-
+1.1. Fonctions et conception générale
 1.1.1. Toute installation devrait être conçue de manière à assurer un environnement
 approprié aux espèces qui y sont logées. Elle devrait également être conçue en vue
 d’empêcher l’accès des personnes non autorisées.
@@ -763,10 +759,7 @@ Les installations qui sont intégrées dans un bâtiment plus important devraien
 limitant le nombre des entrées et empêchant la circulation de personnes non autorisées.
 1.1.2. Il est recommandé d’avoir un programme de maintenance des installations
 pour prévenir toute défaillance du matériel.
-1.2.
-
-Locaux d’hébergement
-
+1.2. Locaux d’hébergement
 1.2.1. Toutes les mesures nécessaires devraient être prises pour assurer un nettoyage
 rapide et efficace des locaux et le maintien de normes d’hygiène satisfaisantes. Les
 plafonds et les murs devraient être résistants et offrir une surface lisse, étanche et
@@ -804,19 +797,13 @@ chèvres, cochons, chevaux, volailles, etc.) devraient au moins respecter les no
 héberger des rongeurs. Très souvent ces locaux peuvent également être utilisés pour
 héberger des espèces plus volumineuses. Il conviendrait de veiller à ne pas faire
 cohabiter des espèces incompatibles.
-1.2.5. Les locaux où sont hébergés des animaux devraient être équipés
-d’installations permettant, le cas échéant, la réalisation de procédures mineures et de
-manipulations.
-1.3.
-
-Laboratoires et salles générales et spéciales de procédure
-
+1.2.5. Les locaux où sont hébergés des animaux devraient être équipés d’installations permettant, le cas échéant, la réalisation de procédures mineures et de manipulations.
+1.3. Laboratoires et salles générales et spéciales de procédure
 1.3.1. Dans les établissements d’élevage ou fournisseurs, des installations appropriées pour la préparation des expéditions d’animaux prêts à être expédiés devraient
 être disponibles.
-1.3.2. Tous les établissements devraient également disposer au minimum
-d’installations de laboratoire permettant d’établir des diagnostics simples,
-d’effectuer des examens post-mortem, et/ou de recueillir des échantillons en vue
-d’examens de laboratoire plus approfondis qui seront effectués ailleurs.
+1.3.2. Tous les établissements devraient également disposer au minimum d’installations de laboratoire permettant d’établir des diagnostics simples, d’effectuer des
+examens post-mortem, et/ou de recueillir des échantillons en vue d’examens de
+laboratoire plus approfondis qui seront effectués ailleurs.
 1.3.3. Des dispositions devraient être prises pour la réception des animaux de telle
 sorte que ceux-ci, lors de leur arrivée, ne mettent pas en danger les animaux déjà
 présents dans l’installation, par exemple par la mise en quarantaine. Des salles
@@ -829,10 +816,7 @@ ou blessés d’être hébergés séparément.
 salles d’opération séparées, équipées de manière à permettre d’effectuer des procédures chirurgicales dans des conditions d’asepsie. Il conviendrait de disposer de
 locaux pour permettre aux animaux de se rétablir après une opération lorsque ceci
 s’avère nécessaire.
-1.4.
-
-Locaux de service
-
+1.4. Locaux de service
 1.4.1. Les locaux utilisés pour entreposer la nourriture devraient être frais, secs, à
 l’abri de la vermine et des insectes et ceux utilisés pour les litières devraient être
 secs et à l’abri de la vermine et des insectes. Les autres matières qui pourraient être
@@ -858,18 +842,14 @@ d’une résistance appropriée et le système de ventilation suffisamment puiss
 1.4.4. Des dispositions devraient être prises pour le stockage dans des conditions
 d’hygiène satisfaisantes et l’élimination des carcasses et des déchets d’animaux. Si
 l’incinération sur place n’est pas possible ou souhaitable, il conviendrait de prendre
-les dispositions appropriées pour assurer l’élimination de ces substances conformément aux règlements et arrêtés locaux. Des précautions spéciales devraient
-s’imposer avec les déchets hautement toxiques ou radioactifs.
+les dispositions appropriées pour assurer l’élimination de ces substances conformément aux règlements et arrêtés locaux. Des précautions spéciales devraient s’imposer avec les déchets hautement toxiques ou radioactifs.
 1.4.5. La conception et la construction des zones de circulation devraient correspondre aux normes d’hébergement des animaux. Les couloirs devraient être suffisamment larges pour permettre une circulation aisée du matériel roulant.
 
 2.
 
 Milieu ambiant dans les locaux d’hébergement et son contrôle
 
-2.1.
-
-Ventilation
-
+2.1. Ventilation
 2.1.1. Les locaux d’hébergement des animaux devraient disposer d’un système de
 ventilation approprié aux exigences des espèces hébergées. L’objectif du système de
 ventilation est de fournir de l’air pur et de réduire les odeurs, les gaz toxiques, la
@@ -885,10 +865,7 @@ le plus efficace ne peut compenser de mauvaises habitudes de nettoyage ou la né
 courants d’air nocifs.
 2.1.4. Il devrait être interdit de fumer dans les locaux dans lesquels se trouvent des
 animaux.
-2.2.
-
-Température
-
+2.2. Température
 2.2.1. Le tableau 1 donne la gamme dans laquelle il est recommandé de maintenir la
 température. Il conviendrait aussi de souligner que les chiffres ne s’appliquent qu’à
 des animaux adultes et normaux. Les nouveau-nés et les jeunes ont souvent besoin
@@ -903,29 +880,21 @@ devrait tenir compte des éventuelles modifications de la thermo-régulation des
 animaux dues à des conditions physiologiques particulières ou aux effets des procédures.
 2.2.2. Dans les conditions climatiques qui prévalent en Europe, il peut être nécessaire de prévoir un système de ventilation muni de dispositifs à la fois pour le chauffage et le refroidissement de l’air.
 2.2.3. Dans les établissements utilisateurs, la température des locaux d’hébergement
-des animaux devrait être contrôlée de façon précise. En effet, la température ambiante est un facteur physique ayant un effet important sur le métabolisme de tous
+des animaux devrait être contrôlée de façon précise. En effet, la température
+ambiante est un facteur physique ayant un effet important sur le métabolisme de tous
 les animaux.
-2.3.
-
-Humidité
-
+2.3. Humidité
 Les variations extrêmes de l’humidité relative (HR) ont un effet néfaste sur la santé
 et le bien-être des animaux. Il est recommandé par conséquent que le niveau de HR
 dans les locaux soit approprié aux espèces hébergées et soit normalement maintenu à
-55 pour cent +/– 10 pour cent. Des valeurs inférieures à 40 pour cent ou supérieures
-à 70 pour cent devraient être évitées pendant une période prolongée.
-2.4.
-
-Eclairage
-
+55 % +/– 10 %. Des valeurs inférieures à 40 % ou supérieures à 70 % devraient être
+évitées pendant une période prolongée.
+2.4. Eclairage
 Dans les locaux dépourvus de fenêtres, il est nécessaire d’assurer un éclairage artificiel contrôlé pour, à la fois, satisfaire aux exigences biologiques des animaux et
 fournir un environnement de travail satisfaisant. Il est également nécessaire
 d’exercer un contrôle de l’intensité lumineuse et du cycle lumière-obscurité. Lorsqu’on élève des animaux albinos, il devrait être tenu compte de leur sensibilité à la
 lumière (voir aussi 2.6.).
-2.5.
-
-Bruit
-
+2.5. Bruit
 Le bruit peut être un facteur important de trouble dans les locaux destinés aux animaux. Les locaux d’hébergement et les salles de procédure devraient être isolés
 contre les sources de bruits élevés dans la gamme de sons audibles et des sons à
 haute fréquence, afin d’éviter des troubles du comportement et de la physiologie des
@@ -934,10 +903,7 @@ fonctions organiques mais, puisque certains bruits sont souvent inévitables, il
 être opportun dans certaines circonstances de fournir dans les locaux d’hébergement
 et les salles d’expériences un fond sonore continu, d’intensité modérée, comme par
 exemple de la musique douce.
-2.6.
-
-Système d’alarme
-
+2.6. Système d’alarme
 Une installation abritant un grand nombre d’animaux est vulnérable. Il est en conséquence recommandé de protéger correctement les installations en prévoyant des
 systèmes destinés à détecter les incendies et l’entrée de personnes non autorisées.
 Les défauts techniques ou les pannes du système de ventilation constituent un autre
@@ -964,18 +930,12 @@ système d’alarme perturbe aussi peu que possible les animaux.
 
 Soins
 
-3.1.
-
-Santé
-
+3.1. Santé
 3.1.1. La personne responsable de l’établissement devrait veiller à ce qu’une inspection régulière des animaux et un contrôle des conditions dans lesquelles ils sont
 hébergés et soignés soient assurés par un vétérinaire ou une autre personne compétente.
 3.1.2. En raison du risque potentiel qu’ils constituent pour les animaux, la santé et
 l’hygiène du personnel devraient faire l’objet d’une attention particulière.
-3.2.
-
-Capture
-
+3.2. Capture
 Les animaux sauvages ou issus d’animaux errants ne devraient être capturés que par
 des méthodes humanitaires et par des personnes expérimentées qui ont une connaissance approfondie des habitudes et des habitats des animaux à capturer. S’il faut
 utiliser dans l’opération de capture un anesthésique ou un quelconque médicament,
@@ -983,10 +943,7 @@ celui-ci devrait être administré par un vétérinaire ou par une autre personn
 vétérinaire aux fins de traitement. Si, de l’avis du vétérinaire, l’animal ne peut survivre qu’avec des souffrances et des douleurs, il devrait être immédiatement sacrifié
 par une méthode humanitaire. En l’absence d’un vétérinaire, tout animal gravement
 blessé devrait être immédiatement sacrifié par une méthode humanitaire.
-3.3.
-
-Conditions d’emballage et de transport
-
+3.3. Conditions d’emballage et de transport
 Tout transport est sans aucun doute pour les animaux une épreuve pénible qu’il
 faudrait atténuer dans la mesure du possible. Les animaux devraient être en bonne
 santé pour pouvoir être transportés et l’expéditeur a le devoir de contrôler qu’ils le
@@ -1006,10 +963,7 @@ au lieu de destination. Même dans le cas d’Etats non parties à la Convention
 de respecter strictement les dispositions de celle-ci. Il est également recommandé de
 respecter strictement les lois et règlements nationaux, ainsi que les règlements relatifs aux animaux vivants de l’Association internationale des transports aériens et de
 l’Association pour le transport aérien des animaux (Animal Air Transport Association).
-3.4.
-
-Réception et déballage
-
+3.4. Réception et déballage
 Les colis contenant des animaux devraient être récupérés et déballés sans délai
 superflu. Après inspection, les animaux devraient être transférés dans des cages ou
 des enclos propres où on leur donnera de la nourriture et de l’eau de manière appropriée. Les animaux malades ou en mauvaise condition physique devraient être mis
@@ -1017,12 +971,9 @@ en observation et gardés à l’écart des autres animaux. Ils devraient être 
 que possible par un vétérinaire ou une autre personne compétente et soignés selon le
 cas. Les animaux n’ayant aucune chance de guérison devraient être immédiatement
 sacrifiés par une méthode humanitaire. Enfin, tous les animaux reçus doivent être
-enregistrés et marqués conformément aux dispositions des articles 16, 17 et 24 de la
+enregistrés et marqués conformément aux dispositions des art. 16, 17 et 24 de la
 Convention. Les boîtes ayant servi au transport devraient être détruites immédiatement si l’on ne dispose pas d’installations de décontamination.
-3.5
-
-Quarantaine, isolement et acclimatation
-
+3.5 Quarantaine, isolement et acclimatation
 3.5.1. Les buts de la quarantaine sont:
 a.
 
@@ -1063,10 +1014,7 @@ Protection de la nature et du paysage
 
 durée du transport et l’âge de l’animal. La durée de cette période sera décidée par la
 personne compétente.
-3.6.
-
-Mise en cage
-
+3.6. Mise en cage
 3.6.1. On peut distinguer deux grands systèmes pour l’hébergement des animaux. Il
 s’agit en premier lieu du système existant dans les établissements d’élevage, fournisseurs et utilisateurs du secteur bio-médical et destinés à l’hébergement d’animaux,
 tels que des rongeurs, des lapins, des carnivores, des oiseaux et des primates non
@@ -1089,10 +1037,7 @@ l’évacuation des déjections.
 devraient permettre la satisfaction de certains besoins éthologiques (possibilité de
 grimper, de s’isoler ou de s’abriter temporairement par exemple). Ils devraient en
 outre permettre un nettoyage efficace et éviter le contact avec d’autres animaux.
-3.7.
-
-Alimentation
-
+3.7. Alimentation
 3.7.1. Dans le choix, la production et la préparation des aliments, des précautions
 devraient être prises pour éviter toute contamination chimique, physique et microbiologique. Ils devraient être emballés, le cas échéant, dans des sacs fermés étanches
 portant l’indication de la date de fabrication. L’emballage, le transport et le stockage
@@ -1115,15 +1060,11 @@ Protection des animaux vertébrés utilisés à des fins expérimentales
 telle qu’elle permette de satisfaire les besoins physiologiques de l’animal. De plus, il
 conviendrait de prendre les dispositions nécessaires afin que chaque animal ait accès
 aux aliments.
-3.8.
-
-Eau
-
+3.8. Eau
 3.8.1. Tous les animaux doivent disposer en permanence d’eau potable non contaminée. Pendant le transport, il est admis que l’eau soit fournie comme partie d’une
 alimentation humide. Cependant, l’eau est un véhicule des micro-organismes, et
 c’est pourquoi elle devrait être fournie de façon que les risques soient minimisés.
-Deux méthodes sont couramment utilisées, les biberons et les systèmes
-d’abreuvement automatiques.
+Deux méthodes sont couramment utilisées, les biberons et les systèmes d’abreuvement automatiques.
 3.8.2. Pour de petits animaux comme les rongeurs et les lapins, on emploie souvent
 des biberons. Lorsque de tels récipients sont utilisés, ils devraient être faits d’un
 matériau translucide, afin de permettre le contrôle du contenu. Le goulot devrait être
@@ -1144,13 +1085,10 @@ définis microbiologiquement. Dans de tels cas, l’eau devrait être traitée. 
 réseau d’alimentation public est généralement chlorurée afin de limiter le développement de micro-organismes. Cette chloruration ne suffit pas toujours à limiter la
 croissance de certains germes pathogènes potentiels, comme par exemple les pseudomonas. Une précaution supplémentaire peut consister à augmenter le taux de
 chlore dans l’eau ou à acidifier l’eau pour obtenir l’effet recherché.
-3.8.5 Les poissons, amphibiens et reptiles ont une tolérance très variable d’espèce à
+3.8.5. Les poissons, amphibiens et reptiles ont une tolérance très variable d’espèce à
 espèce à l’égard de l’acidité, du chlore et autres produits chimiques. C’est pourquoi
 des dispositions devraient être prises pour adapter l’alimentation en eau des aquariums et viviers aux besoins et aux seuils de tolérance des espèces individuelles.
-3.9.
-
-Litières
-
+3.9. Litières
 Les litières devraient être sèches, absorbantes, sans poussière, non toxiques, exemptes de tout agent d’infection ou de vermine ou de toute autre forme de contamination. Il conviendrait tout particulièrement d’éviter l’utilisation de sciure ou de maté-
 
 23
@@ -1161,22 +1099,17 @@ Protection de la nature et du paysage
 
 riaux de litière dérivés de bois chimiquement traité. On peut employer également
 certains sous-produits ou déchets industriels (comme le papier déchiqueté).
-3.10.
-
-Exercice et maniement
-
+3.10. Exercice et maniement
 3.10.1. Il conviendrait de saisir toutes les occasions possibles pour permettre aux
 animaux de prendre de l’exercice.
 3.10.2. Le comportement de l’animal au cours d’une procédure dépend énormément
 de sa confiance en l’homme, confiance qu’il faut développer. L’animal sauvage ou
 issu d’un animal errant ne sera probablement jamais l’animal idéal pour les expériences. Ce n’est pas le cas de l’animal domestique né et élevé au contact de
-l’homme. La confiance une fois établie devrait cependant être préservée. On recommande donc de maintenir des contacts fréquents, de façon que les animaux se
+l’homme. La confiance une fois établie devrait cependant être préservée. On
+recommande donc de maintenir des contacts fréquents, de façon que les animaux se
 familiarisent avec la présence et avec l’activité de l’homme. Le cas échéant, il faudrait consacrer un certain temps à parler aux animaux, s’en occuper et les nettoyer.
 Le personnel devrait faire preuve de bienveillance, de douceur et de fermeté lorsqu’il s’occupe des animaux.
-3.11.
-
-Nettoyage
-
+3.11. Nettoyage
 3.11.1. La qualité d’une installation réservée aux animaux dépend énormément de
 sa bonne hygiène. Des instructions claires devraient être données pour le renouvellement des litières, dans les cages et les enclos.
 3.11.2. Il conviendrait d’établir un programme de règles adéquates pour le nettoyage, le lavage, la décontamination et si nécessaire la stérilisation des cages et des
@@ -1187,13 +1120,11 @@ que dans les locaux de lavage et de stockage.
 le cas échéant, des matériaux recouvrant le sol dans les cages, enclos et enclos
 extérieurs pour éviter qu’ils ne deviennent une source d’infection et d’infestation par
 des parasites.
-3.12.
-
-Sacrifice humanitaire des animaux
-
+3.12. Sacrifice humanitaire des animaux
 3.12.1. Toute méthode humanitaire de sacrifice des animaux exige des connaissances qui ne peuvent être acquises que par une formation appropriée.
 3.12.2. Un animal profondément inconscient peut être saigné, mais des médicaments qui paralysent les muscles avant la perte de conscience, ceux ayant les effets
-du curare, et l’électrocution sans passage de courant à travers le cerveau, ne devraient pas être utilisés sans anesthésie préalable.
+du curare, et l’électrocution sans passage de courant à travers le cerveau, ne
+devraient pas être utilisés sans anesthésie préalable.
 L’enlèvement du corps ne devrait pas intervenir avant l’apparition de la rigidité
 cadavérique.
 
@@ -1204,9 +1135,9 @@ Protection des animaux vertébrés utilisés à des fins expérimentales
 0.457
 
 Tableaux et diagrammes afférents à l’annexe A
-de la Convention européenne sur la protection des animaux vertébrés utilisés à des fins expérimentales ou à d’autres fins scientifiques
+de la Convention européenne sur la protection des animaux vertébrés
+utilisés à des fins expérimentales ou à d’autres fins scientifiques
 (lignes directrices relatives à l’hébergement et aux soins des animaux)
-
 Tableau 1
 Lignes directrices pour la température des locaux
 (animaux hébergés en cages ou en enclos intérieurs)
@@ -1352,6 +1283,7 @@ et la partie horizontale supérieure du couvercle ou de la cage.
 Lors de la planification des procédures, il faudrait tenir compte de la croissance
 potentielle des animaux afin de leur assurer un espace approprié conformément à ce
 tableau durant toutes les phases des procédures.
+Voir également les diagrammes 1 à 5 et 8 à 12.
 
 26
 
@@ -1359,7 +1291,6 @@ Protection des animaux vertébrés utilisés à des fins expérimentales
 
 0.457
 
-Voir également les diagrammes 1 à 5 et 8 à 12.
 Tableau 4
 Lignes directrices pour la mise en cage de petits rongeurs de reproduction
 Espèces
@@ -1561,29 +1492,25 @@ Tableau 8
 Lignes directrices pour l’hébergement de chiens en enclos
 (stockage, procédures et reproduction)
 Poids du chien
-
-Surface adjacente d’exercice
-minimale par chien
-
 kg
 
-Surface au sol minimale de l’enclos par
-chien
+Surface au sol minima- Surface adjacente d’exercice
+le de l’enclos par chien minimale par chien
 m2
-
-kg
-
-m2
-
 jusqu’à 3 chiens plus de 3
 chiens
 m2
+
+kg
+
 m2
 
-<6
-6–10
-10–20
-20–30
+m2
+
+< 6
+6– 10
+10– 20
+20– 30
 > 30
 
 0,5
@@ -1649,13 +1576,13 @@ pour un ou deux
 animaux
 m2
 
-<1
+< 1
 1– 3
 3– 5
 5– 7
 7– 9
-9–15
-15–25
+9– 15
+15– 25
 
 0,25
 0,35
@@ -1684,13 +1611,15 @@ Lignes directrices pour la mise en cage de porcs
 
 kg
 
-Hauteur
 Surface au sol
-minimale de la cage par minimale
-de la cage
-porc
-cm
+minimale de la cage
+par porc
 m2
+
+Hauteur
+minimale
+de la cage
+cm
 
 5–15
 15–25
@@ -1700,11 +1629,11 @@ m2
 0,55
 0,80
 
-Poids du porc
-
 50
 60
 80
+
+Poids du porc
 
 Note: Ce tableau s’appliquerait également aux porcelets. Les porcs ne devraient pas
 être gardés dans des cages sauf nécessité absolue pour le but de la procédure et, dans
@@ -1752,8 +1681,8 @@ m2
 Porcs
 10– 30
 30– 50
-50–100
-100–150
+50– 100
+100– 150
 > 150
 
 2
@@ -1814,10 +1743,10 @@ Chèvres
 
 Bovins
 < 60
-60–100
-100–150
-150–200
-200–400
+60– 100
+100– 150
+150– 200
+200– 400
 > 400
 
 2,0
@@ -1880,34 +1809,19 @@ Lignes directrices pour l’hébergement des animaux de ferme en stalles
 Espèces et poids
 kg
 
-Porcs
-100–150
-> 150
-Moutons
-< 70
-Chèvres
-< 70
-Bovins
-60–100
-100–150
-150–200
-200–350
-350–500
-> 500
-Chevaux
-adultes
-
-Surface minimale Longueur minide la stalle
-male
-de la stalle
-2
-m
-m
-
-Hauteur minimale
+Surface minimale Longueur minima- Hauteur minimale
+le
 de la séparation
+de la stalle
+de la stalle
 entre les stalles
 m
+m2
+m
+
+Porcs
+100– 150
+> 150
 
 1,2
 2,5
@@ -1918,17 +1832,31 @@ m
 0,9
 1,4
 
+Moutons
+< 70
+
 0,7
 
 1,0
 
 0,9
 
+Chèvres
+< 70
+
 0,8
 
 1,0
 
 0,9
+
+Bovins
+60– 100
+100– 150
+150– 200
+200– 350
+350– 500
+> 500
 
 0,6
 0,9
@@ -1951,6 +1879,9 @@ m
 1,4
 1,4
 
+Chevaux
+adultes
+
 4,0
 
 2,5
@@ -1959,13 +1890,6 @@ m
 
 Note: Les stalles devraient être suffisamment larges pour permettre aux animaux de
 s’étendre confortablement.
-
-32
-
-0.457
-
-Protection des animaux vertébrés utilisés à des fins expérimentales
-
 Tableau 13
 Lignes directrices pour la mise en cage d’oiseaux
 (stockage et procédures dans des établissements utilisateurs)
@@ -1978,22 +1902,6 @@ par oiseau
 Surface
 minimale
 pour 2 oiseaux
-cm2
-
-Surface
-Hauteur
-minimale
-minimale
-pour 3 oiseaux ou de la cage
-plus
-cm2/oiseau
-cm
-
-Longueur
-minimale de
-mangeoire par
-oiseau
-cm
 
 g
 
@@ -2012,6 +1920,26 @@ Poulets
 1200
 1400
 
+(Mâles adultes)
+32
+
+cm2
+
+Surface
+Hauteur
+minimale
+minimale
+pour 3 oiseaux ou de la cage
+plus
+cm2/oiseau
+cm
+
+Longueur
+minimale de
+mangeoire par
+oiseau
+cm
+
 200
 400
 600
@@ -2024,20 +1952,24 @@ Poulets
 550
 650
 
-25
-35
-45
-45
-45
-
 3
 7
 10
 12
 12
 
-(Mâles adultes)
-> 2400
+25
+35
+45
+45
+45
+
+0.457
+
+Protection des animaux vertébrés utilisés à des fins expérimentales
+
+>2400
+
 1800
 
 1200
@@ -2051,6 +1983,8 @@ Poulets
 Cailles
 120– 140
 
+350
+
 250
 
 200
@@ -2059,8 +1993,6 @@ Cailles
 
 4
 
-350
-
 Note: Par «surface», on entend le produit de la longueur et de la largeur de la cage
 mesurée de l’intérieur et horizontalement, NON le produit de la longueur et de la
 largeur du sol de la cage.
@@ -2068,8 +2000,8 @@ Pour la définition de la «hauteur de la cage», voir la note du tableau 6.
 Les ouvertures des mailles dans des sols grillagés ne devraient pas dépasser 10 x 10
 mm pour les poussins et 25 x 25 mm pour les jeunes volailles et les adultes. Le
 diamètre du fil de fer devrait être d’au moins 2 mm. L’inclinaison du sol ne devrait
-pas dépasser 14 pour cent (8°). Les abreuvoirs devraient avoir la même longueur que
-les mangeoires. Lorsque des abreuvoirs à tétine ou des coupes sont utilisés, chaque
+pas dépasser 14 % (8°). Les abreuvoirs devraient avoir la même longueur que les
+mangeoires. Lorsque des abreuvoirs à tétine ou des coupes sont utilisés, chaque
 oiseau devrait avoir accès à deux abreuvoirs à tétine ou à deux coupes. Les cages
 devraient être équipées de perchoirs et permettre aux oiseaux dans des cages séparées de se voir.
 
@@ -2235,9 +2167,9 @@ Annexe B
 
 Tableaux statistiques et notes explicatives sur la manière
 de les compléter en application des dispositions
-des articles 27 et 28 de la Convention
+des art. 27 et 28 de la Convention
 Introduction
-En vertu des articles 27 et 28 de la Convention, chaque Partie rassemble des données
+En vertu des art. 27 et 28 de la Convention, chaque Partie rassemble des données
 statistiques ayant trait à certains aspects des procédures visées par la Convention, et
 communique ces informations au Secrétaire Général du Conseil de l’Europe, qui les
 publie.
@@ -2249,10 +2181,10 @@ sont rassemblées par année civile.
 Généralités
 Les animaux à compter sont ceux qui sont destinés à être utilisés d’une manière
 susceptible de leur causer des dommages durables, des douleurs, des souffrances ou
-de l’angoisse (voir article 1.2.c de la Convention). Le comptage a lieu lorsque les
+de l’angoisse (voir art. 1.2.c de la Convention). Le comptage a lieu lorsque les
 animaux sont utilisés dans une procédure. Chaque animal n’est compté qu’une fois
 dans le même tableau. Les animaux qui ne sont pas soumis à des procédures du type
-défini à l’article 1.2.c ne sont pas comptés aux fins de collationner des informations
+défini à l’art. 1.2.c ne sont pas comptés aux fins de collationner des informations
 statistiques en vertu de la présente Convention.
 En raison de la nature même de la recherche biologique, il est inévitable qu’il y ait
 des cas où il est difficile de déterminer dans quelle colonne d’un tableau il convient
@@ -2262,16 +2194,15 @@ Sous réserve des directives que les autorités compétentes peuvent donner, il 
 son animal.
 Il est toutefois essentiel de veiller à ce qu’aucun animal ne soit compté deux fois
 dans le même tableau.
-
+Tableau 1
+Nombre et sortes d’animaux utilisés dans des procédures
+Dans ce tableau, le nombre total d’animaux utilisés dans des procédures est mentionné, ce total étant ventilé par types ou classes d’animaux.
 46
 
 Protection des animaux vertébrés utilisés à des fins expérimentales
 
 0.457
 
-Tableau 1
-Nombre et sortes d’animaux utilisés dans des procédures
-Dans ce tableau, le nombre total d’animaux utilisés dans des procédures est mentionné, ce total étant ventilé par types ou classes d’animaux.
 Tableau 2
 Nombre d’animaux utilisés dans des procédures à des fins sélectionnées
 Ce tableau a pour objet de montrer le nombre d’animaux utilisés dans les domaines
@@ -2295,6 +2226,11 @@ La colonne «Partie concernée seulement» n’est remplie que lorsque la procé
 exigée par la législation de la Partie dans laquelle la procédure est effectuée, y
 compris les obligations internationales auxquelles cette Partie est soumise (par
 exemple en tant que Partie à la Convention relative à l’élaboration d’une Pharmacopée européenne6 ou en tant qu’Etat membre des Communautés européennes).
+La colonne «Autres Parties seulement» est remplie si la procédure est spécialement
+destinée à satisfaire les exigences de pays autres que la Partie, y compris les exigences du commerce et celles de conventions, auxquelles elle n’est pas partie.
+La rubrique «Les deux» est utilisée lorsque la procédure est destinée à satisfaire des
+exigences des deux groupes; dans ce cas, aucune mention n’est portée dans les deux
+autres colonnes.
 
 6
 
@@ -2306,11 +2242,6 @@ RS 0.812.21
 
 Protection de la nature et du paysage
 
-La colonne «Autres Parties seulement» est remplie si la procédure est spécialement
-destinée à satisfaire les exigences de pays autres que la Partie, y compris les exigences du commerce et celles de conventions, auxquelles elle n’est pas partie.
-La rubrique «Les deux» est utilisée lorsque la procédure est destinée à satisfaire des
-exigences des deux groupes; dans ce cas, aucune mention n’est portée dans les deux
-autres colonnes.
 Tableau 1
 Nombre et sortes d’animaux utilisés dans des procédures en … (année) en …
 (Partie)
@@ -2333,21 +2264,14 @@ Autres mammifères (altri Mammalia)
 Oiseaux (Aves)
 Reptiles (Reptilia)
 Amphibiens (Amphibia)
-
-48
-
-Protection des animaux vertébrés utilisés à des fins expérimentales
-
-0.457
-
 Poissons (Pisces)
 Total
 
-49
+48
 
 0.457
 
-Protection de la nature et du paysage
+Protection des animaux vertébrés utilisés à des fins expérimentales
 
 Tableau 2
 Nombre d’animaux utilisés dans des procédures à des fins sélectionnées en
@@ -2355,6 +2279,11 @@ Nombre d’animaux utilisés dans des procédures à des fins sélectionnées en
 Toutes espèces Espèces sélectionnées
 Rongeurs
 et lapins
+
+Chiens
+et chats
+
+Primates
 
 1 Etudes biologiques (y compris
 médicales) de nature fondamentale
@@ -2371,16 +2300,11 @@ par des tests de toxicologie
 ou autres tests d’innocuité
 5 Enseignement et formation
 
-50
-
-Chiens
-et chats
-
-Primates
+49
 
 0.457
 
-Protection des animaux vertébrés utilisés à des fins expérimentales
+Protection de la nature et du paysage
 
 Tableau 3
 Nombre d’animaux utilisés dans des procédures à des fins sélectionnées
@@ -2392,11 +2316,6 @@ Classification détaillée du point 4 du tableau 2
 Toutes espèces Espèces sélectionnées
 Rongeurs
 et lapins
-
-Chiens
-et chats
-
-Primates
 
 1 Substances utilisées ou destinées à
 être utilisées principalement en
@@ -2416,13 +2335,20 @@ corporelle
 être utilisées comme additifs
 alimentaires à l’usage de la
 consommation humaine
-6 Risques potentiels réels des contaminants dans l’environnement général
+6 Risques potentiels réels des
+contaminants dans l’environnement
+général
 
-51
+50
+
+Chiens
+et chats
+
+Primates
 
 0.457
 
-Protection de la nature et du paysage
+Protection des animaux vertébrés utilisés à des fins expérimentales
 
 Tableau 4
 Nombre d’animaux utilisés dans des procédures portant sur des maladies
@@ -2451,130 +2377,148 @@ Toutes espèces Espèces sélectionnées
 Rongeurs
 et lapins
 
-Partie concernée seulement
-Autres Parties seulement
-Les deux
-
-52
-
 Chiens
 et chats
 
 Primates
 
+Partie concernée seulement
+Autres Parties seulement
+Les deux
+
+51
+
 0.457
 
-Protection des animaux vertébrés utilisés à des fins expérimentales
+Protection de la nature et du paysage
 
-Champ d’application de la convention le 4 août 2004
+Champ d’application le 14 juin 20107
 Etats parties
 
 Ratification
 
 Allemagne*
 Belgique
+Bulgarie
 Chypre
-Communauté européenne
-(CE/UE/CEE)*
 Danemark*
 Espagne
 Finlande
 France*
 Grèce
+Lituanie
 Macédoine*
 Norvège
-Pays-Bas*
+Pays-Bas* a
 République tchèque*
+Roumanie
 Royaume-Uni*
+Slovénie*
 Suède
 Suisse
+Union européenne*
 
 19 avril
 20 décembre
+20 juillet
 9 décembre
-
-1991
-1991
-1993
-
-1er novembre
-1er juillet
-1er juillet
-
-1991
-1992
-1994
-
-30 avril
 8 septembre
 12 septembre
 14 juin
 5 juin
 27 mai
+14 juin
 22 janvier
 9 juillet
 21 janvier
 20 mars
+16 novembre
 17 décembre
+15 décembre
 15 septembre
 3 novembre
+30 avril
 
-1998
+*
+
+a
+
+7
+
+52
+
+Entrée en vigueur
+
+1991
+1991
+2004
+1993
 2000
 1989
 1990
 2000
 1992
+2007
 2004
 1986
 1997
 2003
+2006
 1999
+2006
 1988
 1993
+1998
 
 1er novembre
+1er juillet
+1er février
+1er juillet
 1er avril
 1er janvier
 1er janvier
 1er décembre
 1er décembre
+1er janvier
 1er août
 1er janvier
 1er août
 1er octobre
+1er juin
+1er juillet
 1er juillet
 1er janvier
 1er juin
+1er novembre
 
-1998
+1991
+1992
+2005
+1994
 2001
 1991
 1991
 2000
 1992
+2008
 2004
 1991
 1997
 2003
+2007
 2000
+2007
 1991
 1994
-
-*
-
-Entrée en vigueur
+1998
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
 
-53
-
-0.457
-
-54
-
-Protection de la nature et du paysage
+RO 1994 981, 2004 5001 et 2010 3255.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
