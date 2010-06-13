@@ -4,14 +4,13 @@ sr: "0.457"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/930_930_930"
 title: "Convenzione europea del 18 marzo 1986 sulla protezione degli animali vertebrati usati a fini sperimentali o ad altri fini scientifici"
 lang: "it"
-version: "2005-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/930_930_930/20051202/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-930_930_930-20051202-it-pdf-a.pdf"
+version: "2010-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/930_930_930/20100614/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-930_930_930-20100614-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.457
+Traduzione1
 
 Convenzione europea
 sulla protezione degli animali vertebrati
@@ -21,7 +20,7 @@ Approvata dall’Assemblea federale il 17 giugno 19933
 Istrumento di ratificazione depositato dalla Svizzera il 3 novembre 1993
 Entrata in vigore per la Svizzera il 1° giugno 1994
 
-(Stato 28 novembre 2006)
+(Stato 14 giugno 2010)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
@@ -46,7 +45,7 @@ RU 1994 930; FF 1992 V 778
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-Vedi anche gli art. 30–38 modificati dagli art. 1–3 du Prot. d'emendamento
+Vedi anche gli art. 30–38 modificati dagli art. 1–3 du Prot. d’emendamento
 del 22 giu. 1998, in vigore per la Svizezra dal 2 dic. 2005 (RS 0.457.1).
 3
 Art. 1 cpv. 1 lett. b del DF dei 17 giu. 1993 (RU 1994 918).
@@ -83,12 +82,12 @@ c.
 «esperimento»: l’impiego di un animale a fini sperimentali o altri fini scientifici che possono causare dolore, sofferenza, angoscia o danni durevoli,
 compresa qualsiasi azione volta o suscettibile di determinare la nascita di un
 animale in queste condizioni; sono tuttavia esclusi i metodi meno dolorosi
-accettati dalla prassi moderna (ossia i «metodi umanitari») per
-l’eliminazione e la marcatura degli animali. Un esperimento comincia quando un animale è preparato per la prima volta ai fini dell’utilizzazione e
-termina quando non occorrono ulteriori osservazioni per l’esperimento in
-corso. L’eliminazione del dolore, della sofferenza, dell’angoscia o dei danni
-durevoli mediante l’efficace applicazione sugli animali di anestetici, analgesici o di altri metodi, non pone l’impiego di un animale al di fuori del campo
-di applicazione di questa definizione;
+accettati dalla prassi moderna (ossia i «metodi umanitari») per l’eliminazione e la marcatura degli animali. Un esperimento comincia quando un
+animale è preparato per la prima volta ai fini dell’utilizzazione e termina
+quando non occorrono ulteriori osservazioni per l’esperimento in corso.
+L’eliminazione del dolore, della sofferenza, dell’angoscia o dei danni durevoli mediante l’efficace applicazione sugli animali di anestetici, analgesici o
+di altri metodi, non pone l’impiego di un animale al di fuori del campo di
+applicazione di questa definizione;
 
 d.
 
@@ -213,6 +212,9 @@ Metodi d’anestesia generale o locale oppure metodi analgesici o d’altro gene
 ad eliminare per quanto possibile i danni durevoli, i dolori, le sofferenze o
 l’angoscia, devono essere applicati in ogni esperimento e per tutta la sua durata, a
 meno che:
+
+4
+
 a.
 
 il dolore provocato dall’esperimento non sia inferiore all’alterazione del
@@ -223,16 +225,14 @@ b.
 l’impiego dell’anestesia o dell’analgesico non sia incompatibile con l’oggetto dell’esperimento. In questo caso, devono essere presi provvedimenti legislativi e/o amministrativi appropriati affinché un tale esperimento non sia
 effettuato inutilmente.
 
-Art. 9
-1. Allorché si prevede di sottoporre un animale ad un esperimento che gli causerà o
-rischia di causargli dolori considerevoli che possono prolungarsi, l’esperimento deve
-4
-
 Protezione degli animali vertebrati usati a fini sperimentali
 o ad altri fini scientifici – Conv. europea
 
 0.457
 
+Art. 9
+1. Allorché si prevede di sottoporre un animale ad un esperimento che gli causerà o
+rischia di causargli dolori considerevoli che possono prolungarsi, l’esperimento deve
 essere espressamente notificato e giustificato presso l’autorità responsabile o essere
 da questa espressamente autorizzato.
 2. Devono essere adottati provvedimenti legislativi e/o amministrativi appropriati
@@ -276,16 +276,15 @@ se un animale non deve essere mantenuto in vita o non può beneficiare per il
 suo benessere delle disposizioni di cui all’articolo 5, è eliminato al più presto
 mediante un metodo umanitario.
 
-4. Nessun animale, sottoposto ad un esperimento che gli ha causato dolore o sofferenza intensi o durevoli, con o senza l’impiego di metodi anestetici o analgesici, può
-essere utilizzato in un altro esperimento, salvo in caso di una normalizzazione del
-suo stato di salute e di benessere e a condizione che:
-
 5
 
 0.457
 
 Protezione della natura e del paesaggio
 
+4. Nessun animale, sottoposto ad un esperimento che gli ha causato dolore o sofferenza intensi o durevoli, con o senza l’impiego di metodi anestetici o analgesici, può
+essere utilizzato in un altro esperimento, salvo in caso di una normalizzazione del
+suo stato di salute e di benessere e a condizione che:
 a.
 
 per tutta la durata del nuovo esperimento esso sia sottoposto ad un’anestesia
@@ -320,11 +319,7 @@ Art. 15
 La registrazione prevista dall’articolo 14 menziona la persona responsabile dello
 stabilimento che è competente per prestare o fare prestare le cure appropriate agli
 animali delle specie in esso allevate o tenute.
-Art. 16
-1. Ogni stabilimento d’allevamento registrato prende disposizioni per la tenuta di un
-registro che annoveri tutti gli animali in esso allevati ed indichi il numero e la specie
-degli animali che vengono dimessi dallo stabilimento con la data d’uscita nonché il
-nome e l’indirizzo del destinatario.
+
 6
 
 Protezione degli animali vertebrati usati a fini sperimentali
@@ -332,6 +327,11 @@ o ad altri fini scientifici – Conv. europea
 
 0.457
 
+Art. 16
+1. Ogni stabilimento d’allevamento registrato prende disposizioni per la tenuta di un
+registro che annoveri tutti gli animali in esso allevati ed indichi il numero e la specie
+degli animali che vengono dimessi dallo stabilimento con la data d’uscita nonché il
+nome e l’indirizzo del destinatario.
 2. Ogni stabilimento fornitore registrato prende disposizioni per la tenuta di un
 registro che indichi il numero e la specie degli animali da esso accolti e dimessi, le
 rispettive date d’entrata e d’uscita, nonché il nome e l’indirizzo del fornitore e del
@@ -360,15 +360,14 @@ Devono essere prese disposizioni affinché gli stabilimenti utilizzatori siano d
 d’installazioni e d’impianti adeguati alle specie animali usate e agli esperimenti
 praticati, e affinché siano concepiti, costruiti e funzionino in modo da assicurare la
 massima efficacia possibile nella conduzione degli esperimenti con lo scopo di
-ottenere risultati coerenti con il minor numero possibile d’animali e il minimo di
-danni durevoli, dolori, sofferenze o angoscia.
-
 7
 
 0.457
 
 Protezione della natura e del paesaggio
 
+ottenere risultati coerenti con il minor numero possibile d’animali e il minimo di
+danni durevoli, dolori, sofferenze o angoscia.
 Art. 20
 Negli stabilimenti utilizzatori:
 a.
@@ -424,9 +423,7 @@ ogni Parte dovrà determinare.
 Art. 23
 Possono essere effettuati esperimenti al di fuori degli stabilimenti utilizzatori, dietro
 autorizzazione dell’autorità responsabile.
-Art. 24
-Devono essere prese disposizioni affinché gli stabilimenti utilizzatori tengano dei
-registri da sottoporre all’autorità competente ogniqualvolta essa lo richieda. Questi
+
 8
 
 Protezione degli animali vertebrati usati a fini sperimentali
@@ -434,6 +431,9 @@ o ad altri fini scientifici – Conv. europea
 
 0.457
 
+Art. 24
+Devono essere prese disposizioni affinché gli stabilimenti utilizzatori tengano dei
+registri da sottoporre all’autorità competente ogniqualvolta essa lo richieda. Questi
 registri soddisfano segnatamente ai requisiti dell’articolo 27 ed indicano inoltre il
 numero, la specie, il fornitore e la data d’entrata di tutti gli animali acquistati.
 
@@ -462,6 +462,13 @@ Art. 27
 1. Ogni Parte raccoglie i dati statistici sull’impiego degli animali in esperimenti;
 questi dati sono oggetto di una comunicazione pubblica, quando quest’ultima è
 lecita.
+
+9
+
+0.457
+
+Protezione della natura e del paesaggio
+
 2. Si raccolgono dati in merito a:
 a.
 
@@ -472,12 +479,6 @@ b.
 il numero d’animali delle categorie selezionate utilizzati in esperimenti a
 scopi medici diretti nonché per l’insegnamento e la formazione;
 
-9
-
-0.457
-
-Protezione della natura e del paesaggio
-
 c.
 
 il numero d’animali delle categorie selezionate utilizzati in esperimenti per
@@ -485,8 +486,7 @@ la salvaguardia dell’uomo e del suo ambiente;
 
 d.
 
-il numero d’animali delle categorie selezionate utilizzati in esperimenti
-prescritti dalla legge.
+il numero d’animali delle categorie selezionate utilizzati in esperimenti prescritti dalla legge.
 
 Art. 28
 1. Fatte salve le disposizioni della legislazione nazionale in materia di segreto e
@@ -515,11 +515,6 @@ dei prodotti, nonché informazioni fattuali concernenti gli esperimenti effettua
 loro territorio e le autorizzazioni od ogni altro dettaglio amministrativo che verta su
 tali esperimenti.
 
-Titolo X
-Consultazioni multilaterali
-Art. 30
-Le Parti procedono, entro cinque anni dall’entrata in vigore della presente Convenzione e in seguito ogni cinque anni, o più spesso se la maggioranza delle Parti lo
-richiede, a consultazioni multilaterali in seno al Consiglio d’Europa al fine di esaminare l’applicazione della presente Convenzione nonché l’opportunità di una sua
 10
 
 Protezione degli animali vertebrati usati a fini sperimentali
@@ -527,6 +522,11 @@ o ad altri fini scientifici – Conv. europea
 
 0.457
 
+Titolo X
+Consultazioni multilaterali
+Art. 30
+Le Parti procedono, entro cinque anni dall’entrata in vigore della presente Convenzione e in seguito ogni cinque anni, o più spesso se la maggioranza delle Parti lo
+richiede, a consultazioni multilaterali in seno al Consiglio d’Europa al fine di esaminare l’applicazione della presente Convenzione nonché l’opportunità di una sua
 revisione o di un’estensione di alcune sue disposizioni. Queste consultazioni si
 svolgono nel corso di riunioni convocate dal Segretario Generale del Consiglio
 d’Europa. Le Parti comunicheranno al Segretario Generale del Consiglio d’Europa,
@@ -551,16 +551,10 @@ Art. 33
 Consiglio d’Europa potrà invitare ogni Stato non membro del Consiglio ad aderire
 alla presente Convenzione, mediante decisione presa a maggioranza secondo
 l’articolo 20d dello Statuto del Consiglio d’Europa4, e all’unanimità dei rappresentanti degli Stati contraenti con diritto di seggio in seno al Comitato.
-2. La Convenzione entrerà in vigore per ogni Stato membro il primo giorno del
-mese successivo alla scadenza di un periodo di sei mesi dopo la data del deposito
-dello strumento di adesione presso il Segretario Generale del Consiglio d’Europa.
-Art. 34
-1. Ogni Stato firmatario può, all’atto della firma o del deposito del proprio strumento di ratifica, di accettazione, di approvazione o di adesione, formulare una o più
-riserve; tuttavia, nessuna riserva potrà essere formulata in merito agli articoli 1 a 14
-e 18 a 20.
+
 4
 
-RS 0. 192.030
+RS 0.192.030
 
 11
 
@@ -568,6 +562,13 @@ RS 0. 192.030
 
 Protezione della natura e del paesaggio
 
+2. La Convenzione entrerà in vigore per ogni Stato membro il primo giorno del
+mese successivo alla scadenza di un periodo di sei mesi dopo la data del deposito
+dello strumento di adesione presso il Segretario Generale del Consiglio d’Europa.
+Art. 34
+1. Ogni Stato firmatario può, all’atto della firma o del deposito del proprio strumento di ratifica, di accettazione, di approvazione o di adesione, formulare una o più
+riserve; tuttavia, nessuna riserva potrà essere formulata in merito agli articoli 1 a 14
+e 18 a 20.
 2. Ogni Parte che ha formulato una riserva in virtù del paragrafo precedente, può
 ritirarla interamente o in parte inviando una notifica al Segretario Generale del
 Consiglio d’Europa. Il ritiro avrà effetto a partire dalla data di ricezione della notifica da parte del Segretario Generale.
@@ -594,13 +595,18 @@ Art. 36
 2. La denuncia avrà effetto il primo giorno dei mese successivo alla scadenza di un
 periodo di sei mesi dopo la data di ricezione della notifica da parte del Segretario
 Generale.
+
+12
+
+Protezione degli animali vertebrati usati a fini sperimentali
+o ad altri fini scientifici – Conv. europea
+
+0.457
+
 Art. 37
 Il Segretario Generale del Consiglio d’Europa notificherà agli Stati membri del
 Consiglio d’Europa, alle Comunità Europee e ad ogni Stato che ha aderito alla
 presente Convenzione:
-
-12
-
 a.
 
 ogni firma;
@@ -608,11 +614,6 @@ ogni firma;
 b.
 
 il deposito di ogni strumento di ratifica, accettazione, approvazione o adesione;
-
-Protezione degli animali vertebrati usati a fini sperimentali
-o ad altri fini scientifici – Conv. europea
-
-0.457
 
 c.
 
@@ -671,8 +672,8 @@ umanitari o allontanato in un altro modo dallo stabilimento, ad esperimento ulti
 conformemente alle disposizioni dell’articolo Il della Convenzione.
 6. L’allegato ha lo scopo di offrire consigli sulla struttura dei locali destinati agli
 animali. Vi sono tuttavia svariati metodi d’allevamento e di custodia degli animali
-da laboratorio, che differiscono essenzialmente per il grado di controllo
-dell’ambiente microbiologico. Occorre tener presente che il personale interessato
+da laboratorio, che differiscono essenzialmente per il grado di controllo dell’ambiente microbiologico. Occorre tener presente che il personale interessato dovrà
+talvolta essere in grado di valutare il carattere e le condizioni degli animali quando le
 14
 
 Protezione degli animali vertebrati usati a fini sperimentali
@@ -680,16 +681,14 @@ o ad altri fini scientifici – Conv. europea
 
 0.457
 
-dovrà talvolta essere in grado di valutare il carattere e le condizioni degli animali
-quando le norme raccomandate in materia di spazio dovessero risultare insufficienti,
-ad esempio nel caso di animali particolarmente aggressivi. L’applicazione delle
-direttive contenute nel presente allegato dovrà tener conto degli imperativi di queste
-differenti situazioni. E inoltre opportuno specificare il carattere delle direttive. A
-differenza delle disposizioni della Convenzione, esse non sono vincolanti: si tratta di
-raccomandazioni da applicare a discrezione e destinate a fungere da guida in materia
-di pratiche e norme che tutte le persone interessate dovrebbero, in coscienza, sforzarsi di raggiungere. Per questo motivo si è insistito in tutto il testo con il condizionale del verbo «dovere» anche laddove sarebbe risultato più opportuno il presente. A
-ovvio, ad esempio, che il cibo e l’acqua «devono» essere forniti (v. punti 3.7.2 e
-3.8).
+norme raccomandate in materia di spazio dovessero risultare insufficienti, ad esempio nel caso di animali particolarmente aggressivi. L’applicazione delle direttive
+contenute nel presente allegato dovrà tener conto degli imperativi di queste differenti
+situazioni. E inoltre opportuno specificare il carattere delle direttive. A differenza
+delle disposizioni della Convenzione, esse non sono vincolanti: si tratta di raccomandazioni da applicare a discrezione e destinate a fungere da guida in materia di
+pratiche e norme che tutte le persone interessate dovrebbero, in coscienza, sforzarsi
+di raggiungere. Per questo motivo si è insistito in tutto il testo con il condizionale del
+verbo «dovere» anche laddove sarebbe risultato più opportuno il presente. A ovvio,
+ad esempio, che il cibo e l’acqua «devono» essere forniti (v. punti 3.7.2 e 3.8).
 7. Infine, per ragioni pratiche e finanziarie, le installazioni già esistenti negli stabulari non dovrebbero essere sostituite finché sono in buono stato o comunque ancora
 servibili. Fino a loro rimpiazzo con installazioni conformi alle presenti direttive,
 quest’ultime andrebbero osservate per quanto possibile adattando segnatamente il
@@ -712,8 +711,7 @@ animali è limitata in misura maggiore o minore, a seconda dei tasso di popolame
 
 c.
 
-«recinto interno»: superficie cinta per esempio da muri, sbarre o da una
-griglia metallica, che ospita uno o più animali; la libertà di movimento degli
+«recinto interno»: superficie cinta per esempio da muri, sbarre o da una griglia metallica, che ospita uno o più animali; la libertà di movimento degli
 animali è in genere meno limitata che in una gabbia, pur essendo in funzione
 delle dimensioni del recinto e del tasso di popolamento;
 
@@ -734,16 +732,13 @@ animali.
 
 0.457
 
-Protezione della natura e del paesaggio
-
 1.
+
+Protezione della natura e del paesaggio
 
 Installazioni
 
-1.1
-
-Funzione e concezione generale
-
+1.1 Funzione e concezione generale
 1.1.1 Tutte le installazioni dovrebbero essere concepite in modo da assicurare un
 ambiente appropriato alle specie ospitate e impedire l’accesso ai non addetti.
 Anche le installazioni integrate in un edificio più importante dovrebbero essere
@@ -751,10 +746,7 @@ protette da adeguate norme di costruzione e da disposizioni che limitino il nume
 delle entrate ed impediscano la circolazione di persone non autorizzate.
 1.1.2 Si raccomanda un programma di manutenzione delle strutture per evitare
 qualsiasi cedimento del materiale.
-1.2
-
-Locali di ricovero
-
+1.2 Locali di ricovero
 1.2.1 Si dovrebbero adottare tutte le misure necessarie per garantire una rapida ed
 efficiente pulizia dei locali e il rispetto di norme d’igiene soddisfacenti. I soffitti ed i
 muri dovrebbero essere resistenti e avere una superficie liscia, impermeabile e
@@ -790,12 +782,9 @@ RS 0.454
 Protezione degli animali vertebrati usati a fini sperimentali
 o ad altri fini scientifici – Conv. europea
 
-1.3
-
 0.457
 
-Laboratori e sale generali e speciali di sperimentazione
-
+1.3 Laboratori e sale generali e speciali di sperimentazione
 1.3.1 Gli stabilimenti di allevamento o di fornitura dovrebbero essere dotati di
 impianti adeguati per effettuare le consegne degli animali pronti per la spedizione.
 1.3.2 Tutti gli stabilimenti dovrebbero inoltre avere una dotazione minima di apparecchi di laboratorio per diagnosi semplici, esami post-mortem e/o per raccogliere
@@ -811,10 +800,7 @@ degli animali malati o feriti.
 1.3.5 Se necessario, sarebbe inoltre opportuno disporre di una o più sale operatorie
 separate, attrezzate in modo da consentire l’attuazione di procedimenti chirurgici in
 condizioni di asepsi. Sarebbero opportuni locali da convalescenza postoperatoria.
-1.4
-
-Locali di servizio
-
+1.4 Locali di servizio
 1.4.1 I locali in cui si conservano gli alimenti dovrebbero essere freschi, asciutti e al
 riparo da vermi ed insetti ed i locali delle lettiere dovrebbero essere asciutti ed al
 riparo da vermi ed insetti. Gli altri materiali che potrebbero essere contaminati, o
@@ -839,17 +825,14 @@ sufficientemente larghi per una circolazione agevole del materiale rotabile.
 
 0.457
 
-Protezione della natura e del paesaggio
-
 2.
+
+Protezione della natura e del paesaggio
 
 Ambiente nei locali di ricovero degli animali e
 suo controllo
 
-2.1
-
-Ventilazione
-
+2.1 Ventilazione
 2.1.1 I locali di ricovero degli animali dovrebbero essere muniti di un sistema di
 ventilazione adeguato alle esigenze delle specie ospitate. Scopo della ventilazione è
 introdurre aria pura e ridurre gli odori, i gas tossici, la polvere ed ogni tipo di agente
@@ -864,10 +847,7 @@ di ventilazione non può compensare scadenti metodi di pulizia o negligenza.
 2.1.3 L’impianto di ventilazione dovrebbe essere progettato in modo da evitare
 correnti d’aria nocive.
 2.1.4 Dovrebbe essere vietato fumare nei locali di ricovero degli animali.
-2.2
-
-Temperatura
-
+2.2 Temperatura
 2.2.1 Nella tavola 1 figura la gamma di temperature raccomandate: le cifre riguardano soltanto animali adulti e normali. I neonati ed i piccoli richiedono sovente una
 temperatura più elevata. Nel regolare la temperatura dei locali si dovrebbe tener
 conto delle eventuali modifiche della termoregolazione degli animali, dovute a
@@ -877,19 +857,13 @@ impianto di ventilazione munito di un dispositivo di riscaldamento e di raffredd
 2.2.3 Negli stabilimenti utilizzatori, la temperatura dei locali di ricovero degli
 animali dovrebbe essere controllata con precisione, essendo la temperatura ambiente
 un fattore fisico che esercita un importante effetto sul metabolismo di tutti gli animali.
-2.3
-
-Umidità
-
+2.3 Umidità
 Le variazioni estreme dell’umidità relativa (UR) esercitano un effetto dannoso sulla
 salute e sul benessere degli animali. Si raccomanda quindi che il grado di UR nei
-locali di permanenza sia adeguato alle specie ospitate, ed in genere mantenuto a 55
-per cento ± 10 per cento. È opportuno evitare per un periodo prolungato valori
+locali di permanenza sia adeguato alle specie ospitate, ed in genere mantenuto a
+55 per cento ± 10 per cento. È opportuno evitare per un periodo prolungato valori
 inferiori al 40 per cento o superiori al 70 per cento di UR.
-2.4
-
-Illuminazione
-
+2.4 Illuminazione
 Nei locali sprovvisti di finestre, occorre fornire un’illuminazione artificiale controllata, sia per rispettare le esigenze biologiche degli animali, sia per fornire un soddisfacente ambiente di lavoro. È parimenti necessario controllare l’intensità luminosa
 
 18
@@ -901,10 +875,7 @@ o ad altri fini scientifici – Conv. europea
 
 e il ciclo luce/buio. Per gli animali albini si dovrà tener conto della loro particolare
 sensibilità alla luce (vedi anche punto 2.6).
-2.5
-
-Rumore
-
+2.5 Rumore
 Il rumore può costituire un importante fattore di disturbo per gli animali. I locali di
 ricovero e le sale di esperimento dovrebbero essere isolati contro qualsiasi fonte di
 intenso rumore nella gamma dei suoni udibili e dei suoni ad alta frequenza, per
@@ -912,10 +883,7 @@ evitare disturbi del comportamento e della fisiologia degli animali. Rumori impr
 taluni rumori sovente inevitabili, può essere opportuno, in determinate circostanze,
 fornire nei locali di ricovero e nelle sale di esperimento un fondo sonoro continuo di
 intensità moderata, quale la musica dolce.
-2.6
-
-Impianto di allarme
-
+2.6 Impianto di allarme
 Una struttura che ospita numerosi animali è vulnerabile. Si raccomanda quindi di
 proteggere correttamente le installazioni mediante impianti che segnalino gli incendi
 e l’intrusione di persone non autorizzate. I difetti tecnici od i guasti dell’impianto di
@@ -936,18 +904,12 @@ disturbi il meno possibile gli animali.
 
 Cure
 
-3.1
-
-Salute
-
+3.1 Salute
 3.1.1 La persona responsabile dello stabilimento dovrebbe assicurarsi che un veterinario, od altra persona competente esegua regolari ispezioni degli animali e delle
 condizioni in cui sono alloggiati e curati.
 3.1.2 Dato il potenziale rischio che rappresentano per gli animali la salute e l’igiene
 del personale, queste ultime dovrebbero essere oggetto di particolare attenzione.
-3.2
-
-Cattura
-
+3.2 Cattura
 La cattura di animali selvatici e randagi avverrà soltanto con metodi umanitari e ad
 opera di persone esperte che conoscono a fondo le abitudini e gli habitat degli animali da catturare. Se per la cattura occorre un anestetico o un altro farmaco, esso
 dovrebbe essere somministrato da un veterinario o da un’altra persona competente.
@@ -961,10 +923,7 @@ Ogni animale gravemente ferito dovrebbe essere sottoposto al più presto alle cu
 un veterinario. Qualora, secondo il veterinario, l’animale potesse sopravvivere
 soltanto in condizioni di sofferenza e dolore, esso dovrebbe essere immediatamente
 eliminato con metodi umanitari. In mancanza di veterinario, qualsiasi animale gravemente ferito dovrebbe essere immediatamente eliminato con metodi umanitari.
-3.3
-
-Condizioni di imballo e di trasporto
-
+3.3 Condizioni di imballo e di trasporto
 Indubbiamente, ogni trasporto costituisce per gli animali uno stress, da alleviare per
 quanto possibile. Ai fini del trasporto, gli animali dovrebbero essere sani e lo spedizioniere è tenuto a controllare che lo siano effettivamente. Animali malati o comunque non idonei fisicamente non dovrebbero mai essere trasportati, salvo che per
 ragioni terapeutiche o diagnostiche. Occorre prestare particolare attenzione alle
@@ -981,10 +940,7 @@ animali nel trasporto internazionale6 anche nel caso di Stati che non vi fanno p
 Si raccomanda altresì di rispettare rigorosamente le leggi ed i regolamenti nazionali,
 nonché i regolamenti relativi agli animali vivi, emessi dall’«Associazione internazionale dei trasporti aerei» e dall’«Associazione del trasporto aereo di animali»
 (Animal Air Transport Association).
-3.4
-
-Ricezione ed apertura dei colli
-
+3.4 Ricezione ed apertura dei colli
 I colli contenenti animali dovrebbero essere ritirati ed aperti senza inutili ritardi.
 Dopo l’ispezione, gli animali dovrebbero essere trasferiti in gabbie pulite o in recinti
 puliti, ed adeguatamente nutriti e dissetati. Gli animali malati o comunque in cattive
@@ -995,17 +951,6 @@ possibilità di guarigione dovrebbero essere eliminati senza indugi con metodo u
 conformemente agli articoli 16, 17 e 24 della Convenzione. I contenitori che sono
 serviti per il trasporto dovrebbero essere immediatamente distrutti, qualora non fosse
 possibile disinfettarli.
-3.5
-
-Quarantena, isolamento ed acclimatazione
-
-3.5.1
-
-Gli scopi della quarantena sono:
-
-a)
-
-proteggere gli altri animali ospitati,
 
 6
 
@@ -1016,6 +961,14 @@ RS 0.452
 Protezione degli animali vertebrati usati a fini sperimentali
 o ad altri fini scientifici – Conv. europea
 
+0.457
+
+3.5 Quarantena, isolamento ed acclimatazione
+3.5.1 Gli scopi della quarantena sono:
+a)
+
+proteggere gli altri animali ospitati,
+
 b)
 
 proteggere l’uomo da infezioni zoonotiche, e
@@ -1023,8 +976,6 @@ proteggere l’uomo da infezioni zoonotiche, e
 c)
 
 promuovere una buona prassi scientifica.
-
-0.457
 
 A meno che la salute degli animali introdotti in un’azienda di allevamento non sia
 soddisfacente, si raccomanda di metterli in quarantena. In taluni casi, ad esempio per
@@ -1037,14 +988,8 @@ per altri animali o per l’uomo.
 sintomi di cattiva salute o siano sospettati di essere in cattiva salute, così da costituire un rischio per l’uomo o per altri animali.
 3.5.3 Anche se si fosse constatato che gli animali sono sani, è buona prassi zootecnica imporre loro un periodo di acclimatazione, prima di utilizzarli in un esperimento, la cui durata dipende da vari fattori, come lo stress subito dall’animale che dipende a sua volta da vari fattori, come la durata del trasporto e l’età dell’animale. La
 durata di tale periodo verrà decisa da una persona competente.
-3.6
-
-Ingabbiamento
-
-3.6.1
-
-Si possono distinguere due principali modi di ospitare gli animali:
-
+3.6 Ingabbiamento
+3.6.1 Si possono distinguere due principali modi di ospitare gli animali:
 Uno è quello seguito nelle aziende di allevamento, nelle aziende fornitrici e negli
 istituti utenti del ramo biomedico, consistente nell’ospitare roditori, conigli, carnivori, uccelli e primati animali, talvolta anche ruminanti, suini ed equini.
 Gli orientamenti relativi a gabbie, recinti interni od esterni e box adatti a queste
@@ -1056,22 +1001,18 @@ unicamente su animali da fattoria o su animali di analoghe dimensioni. Le attrez
 norme veterinarie.
 3.6.2 Le gabbie ed i recinti interni non dovrebbero essere fabbricati con un materiale nocivo agli animali. Dovrebbero essere studiati in modo da impedire agli animali
 di ferirsi e, se non eliminabili dopo l’uso, essere costruiti con materiale resistente,
-adatto alle tecniche di pulizia e di disinfezione. Si dovrebbe progettare con particolare attenzione il pavimento delle gabbie e dei recinti interni, che dovrà variare secondo la specie e l’età degli animali od essere studiato in modo da poter rimuovere
-agevolmente gli escrementi.
-
-21
+adatto alle tecniche di pulizia e di disinfezione. Si dovrebbe progettare con particolare attenzione il pavimento delle gabbie e dei recinti interni, che dovrà variare secon21
 
 0.457
 
 Protezione della natura e del paesaggio
 
+do la specie e l’età degli animali od essere studiato in modo da poter rimuovere
+agevolmente gli escrementi.
 3.6.3 I recinti esterni dovrebbero essere progettati tenendo presente il benessere
 della specie da ospitare. Essi dovrebbero consentire la soddisfazione di taluni bisogni etologici (arrampicarsi, isolarsi o ripararsi temporaneamente, ecc.), nonché
 un’accurata pulitura e la possibilità di evitare il contatto con altri animali.
-3.7
-
-Alimentazione
-
+3.7 Alimentazione
 3.7.1 Nelle operazioni di scelta, produzione e preparazione degli alimenti per animali, si dovrebbero adottare precauzioni per evitare qualsiasi infezione di origine
 chimica, fisica e microbiologica. Gli alimenti dovrebbero essere imballati, se necessario, in sacchi chiusi, impermeabili, recanti la data di preparazione. L’imballo, il
 trasporto ed il magazzinaggio dovrebbero essere studiati in modo da evitare la contaminazione, il deterioramento o la distruzione. I depositi dovrebbero essere a bassa
@@ -1085,10 +1026,7 @@ urina, ecc., è necessario procedere a una pulizia quotidiana.
 3.7.2 La somministrazione degli alimenti varia secondo la specie, ma dovrebbe
 comunque soddisfare i bisogni fisiologici dell’animale. Si dovrebbe fare in modo
 che ogni animale possa accedere al mangime.
-3.8
-
-Acqua
-
+3.8 Acqua
 3.8.1 Tutti gli animali devono disporre in permanenza di acqua potabile, non infetta.
 Durante il trasporto, è ammesso che l’acqua venga somministrata quale parte di
 alimentazione umida. Tuttavia l’acqua è un veicolo di microorganismi e dovrebbe
@@ -1104,8 +1042,7 @@ ricovero degli animali.
 3.8.3 Gli abbeveratoi automatici dovrebbero essere regolarmente verificati e ben
 tenuti e si dovrebbe controllarne regolarmente il funzionamento per evitare incidenti
 e l’insorgere di infezioni. Se si usano gabbie a fondo compatto, occorre cercare di
-ridurre al minimo il rischio di allagamenti. là inoltre necessario procedere regolarmente ad un esame batteriologico dell’apparecchio per tenere sotto controllo la
-qualità dell’acqua.
+ridurre al minimo il rischio di allagamenti. là inoltre necessario procedere regolar-
 
 22
 
@@ -1114,6 +1051,8 @@ o ad altri fini scientifici – Conv. europea
 
 0.457
 
+mente ad un esame batteriologico dell’apparecchio per tenere sotto controllo la
+qualità dell’acqua.
 3.8.4 L’acqua proveniente dalle canalizzazioni pubbliche contiene alcuni microorganismi considerati in genere non pericolosi, a meno che non si lavori con animali
 definiti microbiologicamente. In tali casi l’acqua dovrebbe essere trattata. L’acqua
 delle canalizzazioni pubbliche è in genere clorata, per evitare il moltiplicarsi di
@@ -1124,18 +1063,12 @@ nell’acidificare l’acqua per ottenere l’effetto voluto.
 3.8.5 I pesci, gli anfibi ed i rettili presentano una tolleranza molto varia da specie a
 specie, nei confronti dell’acidità, del cloro e di altri prodotti chimici. Per tali ragioni
 occorre adottare disposizioni per fornire agli acquari ed ai vivai l’acqua proporzionata al fabbisogno e alla soglia di tolleranza delle singole specie.
-3.9
-
-Lettiere
-
+3.9 Lettiere
 Le lettiere dovrebbero essere asciutte, assorbenti, non polverose, non tossiche, esenti
 da qualsiasi agente infettivo, da vermi o da qualsiasi altra forma di contaminazione.
 Si dovrebbe soprattutto evitare segatura o materiale derivato da legna trattata chimicamente. Si possono utilizzare anche taluni sottoprodotti o rifiuti industriali (come la
 carta triturata).
-3.10
-
-Moto e maneggiamento degli animali
-
+3.10 Moto e maneggiamento degli animali
 3.10.1 È consigliabile cogliere ogni occasione per far fare del moto agli animali.
 3.10.2 Il comportamento dell’animale durante un esperimento dipende enormemente dalla fiducia che ripone nell’uomo, fiducia che occorre coltivare. L’animale
 selvatico, o randagio, non sarà probabilmente mai l’animale ideale per gli esperimenti. Diverso è il caso dell’animale domestico, nato ed elevato a contatto
@@ -1144,10 +1077,7 @@ intrattenere frequenti contatti, in modo che gli animali si abituino alla presen
 all’attività dell’uomo. Se necessario, occorrerà dedicare un certo tempo a prendere
 confidenza con gli animali, ad occuparsene ed a pulirli. Nel trattare con gli animali il
 personale dovrà dimostrare benevolenza, dolcezza e fermezza.
-3.11
-
-Pulitura
-
+3.11 Pulitura
 3.11.1 La qualità di uno stabulario dipende enormemente dalle sue condizioni
 igieniche. Si dovrebbero impartire chiare istruzioni per il rinnovo delle lettiere nelle
 gabbie e nei recinti.
@@ -1156,19 +1086,17 @@ lavaggio, la disinfezione e, se necessario, la sterilizzazione delle gabbie e de
 accessori, delle bottiglie e di ogni altro materiale. Occorrerebbe inoltre mantenere un
 grado elevato di pulizia ed ordine nei locali riservati agli animali, nonché nei locali
 di lavaggio e nei magazzini.
-3.11.3 Bisognerebbe fare regolarmente pulizia e, se necessario, sostituire i materiali
-che ricoprono il pavimento nelle gabbie, nei recinti interni ed esterni affinché non
-diventino fonte d’infezione e d’infestazione da parassiti.
 
 23
 
 0.457
-3.12
 
 Protezione della natura e del paesaggio
 
-Eliminazione umanitaria degli animali
-
+3.11.3 Bisognerebbe fare regolarmente pulizia e, se necessario, sostituire i materiali
+che ricoprono il pavimento nelle gabbie, nei recinti interni ed esterni affinché non
+diventino fonte d’infezione e d’infestazione da parassiti.
+3.12 Eliminazione umanitaria degli animali
 3.12.1 Ogni metodo umanitario di eliminazione degli animali esige conoscenze
 ottenibili soltanto attraverso una formazione specifica.
 3.12.2 Un animale in stato di profonda incoscienza può essere dissanguato, ma i
@@ -1290,14 +1218,6 @@ Orientamenti per la permanenza in gabbia di piccoli roditori e di conigli
 (in attesa e durante gli esperimenti)
 Specie
 
-Superficie minima
-del pavimento della
-gabbia cm2
-
-Altezza
-della gabbia
-cm
-
 Topo
 Ratto
 Criceto siriano
@@ -1308,6 +1228,14 @@ Coniglio
 3 kg
 4 kg
 5 kg
+
+Superficie minima
+del pavimento della
+gabbia
+cm2
+
+Altezza
+della gabbia
 
 180
 350
@@ -1331,12 +1259,13 @@ Coniglio
 40
 40
 
+cm
+
 Nota: Per «altezza della gabbia» si intende la distanza verticale tra il pavimento
 della gabbia e la parte superiore orizzontale del coperchio o della gabbia. Nel progettare gli esperimenti, si dovrebbe tener conto del potenziale di crescita degli animali
 per assicurare loro un adeguato spazio conformemente alla presente tavola durante
 tutte le fasi degli esperimenti.
 Vedi anche i diagrammi da 1 a 5 e da 8 a 12.
-
 26
 
 Protezione degli animali vertebrati usati a fini sperimentali
@@ -1509,7 +1438,6 @@ Nel calcolo della superficie minima del pavimento, si può includere la superfic
 piani da riposo. La superficie minima del pavimento per una gatta e la sua prole
 comprende la superficie di 0,18 m2 dello scomparto per i gattini.
 Vedi anche diagramma 7.
-
 Tavola 7
 Orientamenti per il ricovero in gabbia di cani
 (durante gli esperimenti)
@@ -1544,7 +1472,8 @@ Nota: I cani non dovrebbero rimanere in gabbia più a lungo di quanto strettamen
 necessario ai fini dell’esperimento. I cani in gabbia dovrebbero poter uscire per fare
 del moto almeno una volta al giorno, qualora ciò non sia incompatibile con la finalità dell’esperimento. Si dovrebbe fissare un termine al di là del quale un animale non
 dovrebbe rimanere in gabbia senza moto quotidiano. Le superfici per il moto
-
+dovrebbero essere sufficientemente vaste affinché i cani possano muoversi liberamente. Non si dovrebbero utilizzare pavimenti a griglia nelle gabbie per cani se non
+qualora sia necessario per l’esperimento.
 28
 
 Protezione degli animali vertebrati usati a fini sperimentali
@@ -1552,15 +1481,12 @@ o ad altri fini scientifici – Conv. europea
 
 0.457
 
-dovrebbero essere sufficientemente vaste affinché i cani possano muoversi liberamente. Non si dovrebbero utilizzare pavimenti a griglia nelle gabbie per cani se non
-qualora sia necessario per l’esperimento.
 Date le grandi differenze di altezza e data la limitata interdipendenza tra misura e
 peso delle varie razze di cani, l’altezza della gabbia dovrebbe essere stabilita in
 funzione dell’altezza dei corpo dei singoli animali, misurando a partire dall’altezza
 delle spalle. Come norma generale, l’altezza minima della gabbia dovrebbe essere
 due volte quella misurata dall’altezza delle spalle.
 Per la definizione di «altezza della gabbia», vedi nota della tavola 6.
-
 Tavola 8
 Orientamenti per il ricovero di cani in recinti
 (in attesa, nonché durante gli esperimenti e la fase riproduttiva)
@@ -1586,10 +1512,10 @@ oltre
 3 cani
 m2
 
-<6
-6–10
-10–20
-20–30
+< 6
+6– 10
+10– 20
+20– 30
 > 30
 
 0,5
@@ -1658,13 +1584,13 @@ della
 gabbia
 cm
 
-<1
+< 1
 1– 3
 3– 5
 5– 7
 7– 9
-9–15
-15–25
+9– 15
+15– 25
 
 0,25
 0,35
@@ -1749,8 +1675,8 @@ m2
 Suini
 10– 30
 30– 50
-50–100
-100–150
+50– 100
+100– 150
 > 150
 
 2
@@ -1811,10 +1737,10 @@ Caprini
 
 Bovini
 < 60
-60–100
-100–150
-150–200
-200–400
+60– 100
+100– 150
+150– 200
+200– 400
 > 400
 
 2,0
@@ -1885,35 +1811,16 @@ kg
 
 m2
 
+m
+
+m
+
 Suini
-100–150
-1,2
+100– 150
 > 150
-2,5
-Ovini
-< 70
-0,7
-Caprini
-< 70
-0,8
-Bovinir
-60–100
-0,6
-100–150
-0,9
-150–200
+
 1,2
-200–350
-1,8
-350–500
-2,1
-> 500
-2,6
-Equini adulti 4,0
-
-m
-
-m
+2,5
 
 2,0
 2,5
@@ -1921,13 +1828,38 @@ m
 0,9
 1,4
 
+Ovini
+< 70
+
+0,7
+
 1,0
 
 0,9
 
+Caprini
+< 70
+
+0,8
+
 1,0
 
 0,9
+
+Bovinir
+60– 100
+100– 150
+150– 200
+200– 350
+350– 500
+> 500
+
+0,6
+0,9
+1,2
+1,8
+2,1
+2,6
 
 1,0
 1,4
@@ -1935,7 +1867,6 @@ m
 1,8
 1,9
 2,2
-2,5
 
 0,9
 0,9
@@ -1943,6 +1874,11 @@ m
 1,4
 1,4
 1,4
+
+Equini adulti 4,0
+
+2,5
+
 1,6
 
 Nota: I box dovrebbero essere sufficientemente ampi in modo che gli animali possano distendersi comodamente.
@@ -2016,7 +1952,7 @@ Polli
 
 (Maschi
 adulti)
-> 2400
+>2400
 
 1800
 
@@ -2159,8 +2095,7 @@ Diagramma 8
 Indicazioni per stabilire il rapporto tra il numero di topi/gabbia e la superficie
 del pavimento della gabbia
 (Animali in attesa e durante gli esperimenti)
-Le linee rappresentano i pesi medi e corrispondono alla linea EU-EU del
-diagramma 1.
+Le linee rappresentano i pesi medi e corrispondono alla linea EU-EU del diagramma 1.
 
 41
 
@@ -2172,8 +2107,7 @@ Diagramma 9
 Indicazioni per stabilire il rapporto tra il numero di ratti/gabbia e la superficie
 del pavimento della gabbia
 (Animali in attesa e durante gli esperimenti)
-Le linee rappresentano i pesi medi e corrispondono alla linea EU-EU del
-diagramma 2.
+Le linee rappresentano i pesi medi e corrispondono alla linea EU-EU del diagramma 2.
 
 42
 
@@ -2185,8 +2119,7 @@ o ad altri fini scientifici – Conv. europea
 Diagramma 10
 Orientamento per stabilire il rapporto tra il numero di criceti/gabbia e la superficie del pavimento della gabbia
 (Animali in attesa e durante gli esperimenti)
-Le linee rappresentano i pesi medi e corrispondono alla linea EU-EU del
-diagramma 3.
+Le linee rappresentano i pesi medi e corrispondono alla linea EU-EU del diagramma 3.
 
 43
 
@@ -2198,8 +2131,7 @@ Diagramma 11
 Orientamento per stabilire il rapporto tra il numero di porcellini
 d’India/gabbia e la superficie del pavimento della gabbia (Animali in attesa e
 durante gli esperimenti)
-Le linee rappresentano i pesi medi e corrispondono alla linea EU-EU del
-diagramma 4.
+Le linee rappresentano i pesi medi e corrispondono alla linea EU-EU del diagramma 4.
 
 44
 
@@ -2212,8 +2144,7 @@ Diagramma 12
 Orientamento per stabilire il rapporto tra il numero di conigli/gabbia e la
 superficie dei pavimento della gabbia
 (Animali in attesa e durante gli esperimenti)
-Le linee rappresentano i pesi medi e corrispondono alla linea EU-EU del
-diagramma 5.
+Le linee rappresentano i pesi medi e corrispondono alla linea EU-EU del diagramma 5.
 
 45
 
@@ -2382,7 +2313,8 @@ di igiene del corpo
 5 Sostanze usate o destinate ad
 essere usate come additivi alimentari
 per il consumo dell’uomo
-6 Rischi potenziali reali di contaminati nell’ambiente generale
+6 Rischi potenziali reali di
+contaminati nell’ambiente generale
 
 50
 
@@ -2415,7 +2347,6 @@ cancerogeni)
 4 Altre malattie umane e animali
 Nota: Quando un esperimento verte sul cancro in tutte le rubriche, dalla 2 alla 4, va
 applicata di preferenza la classificazione cancro.
-
 Tavola 5
 Numero di animali utilizzati in esperimenti richiesti dalla legge nel … (anno) e
 in ... (Parte)
@@ -2439,109 +2370,133 @@ Entrambi i gruppi
 
 Protezione della natura e del paesaggio
 
-Campo d’applicazione il 4 agosto 2004
+Campo d’applicazione il 14 giugno 20108
 Stati partecipanti
 
 Ratifica
 
 Belgio
+Bulgaria
 Cipro
-Comunità europea
-(CE/UE/CEE)*
 Danimarca*
 Finlandia
 Francia*
 Germania*
 Grecia
+Lituania
 Macedonia*
 Norvegia
-Paesi Bassi*
+Paesi Bassi* a
 Regno Unito*
 Repubblica Ceca*
+Romania
+Slovenia*
 Spagna
 Svezia
 Svizzera
+Unione europea*
 
 20 dicembre
+20 luglio
 9 dicembre
-
-1991
-1993
-
-1° luglio
-1° luglio
-
-1992
-1994
-
-30 aprile
 8 settembre
 14 giugno
 5 giugno
 19 aprile
 27 maggio
+14 giugno
 22 gennaio
 9 luglio
 21 gennaio
 17 dicembre
 20 marzo
+16 novembre
+15 dicembre
 12 settembre
 15 settembre
 3 novembre
+30 aprile
 
-1998
+*
+
+a
+
+8
+
+52
+
+Entrata in vigore
+
+1991
+2004
+1993
 2000
 1990
 2000
 1991
 1992
+2007
 2004
 1986
 1997
 1999
 2003
+2006
+2006
 1989
 1988
 1993
+1998
 
-1° novembre
+1° luglio
+1° febbraio
+1° luglio
 1° aprile
 1° gennaio
 1° dicembre
 1° novembre
 1° dicembre
+1° gennaio
 1° agosto
 1° gennaio
 1° agosto
 1° luglio
 1° ottobre
+1° giugno
+1° luglio
 1° gennaio
 1° gennaio
 1° giugno
+1° novembre
 
-1998
+1992
+2005
+1994
 2001
 1991
 2000
 1991
 1992
+2008
 2004
 1991
 1997
 2000
 2003
+2007
+2007
 1991
 1991
 1994
-
-*
-
-Entrata in vigore
-
-52
+1998
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazione non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul sito Internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e dichiarazione non sono pubblicate nella RU. I testi francesi e inglesi si
+possono consultare sul sito Internet del Consiglio d’Europa:
+http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Per il Regno in Europa.
+
+RU 1994 981, 2004 5001 e 2010 3255.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
