@@ -3,392 +3,243 @@ jurisdiction: "AI"
 number: "935.310"
 title: "Verordnung über das Gastgewerbe und den Handel mit alkoholischen Getränken"
 lang: "de"
-version: "2009-10-19"
-source: "https://www.lexfind.ch/tolv/3449/de"
+version: "2010-06-14"
+source: "https://ai.clex.ch/api/de/texts_of_law/935.310/versions/1668/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1040"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2009
-1
-
 935.310
 
-Verordnung
-über das Gastgewerbe und den Handel mit alkoholischen
-Getränken (Gastgewerbeverordnung, GaV)
-vom 20. Juni 19941
+Verordnung über das Gastgewerbe und den Handel mit alkoholischen Getränken \*
 
-Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 59 des Gesetzes über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 24. April 1994 (GAG),2
+(Gastgewerbeverordnung, GaV)
+
+vom 20.06.1994 (Stand 14.06.2010)
+
+Der Grosse Rat des Kantons Appenzell I.Rh.,
+
+gestützt auf Art. 59 des Gesetzes über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 24. April 1994 (GaG), \*
+
 beschliesst:
 
-l. Patent- und Bewilligungsgesuche
-Art. 13
-1
+# l. Patent- und Bewilligungsgesuche
 
-Gesuche um Erteilung eines Patentes oder einer Bewilligung zur Führung eines
-Gastgewerbebetriebes sind schriftlich dem Bezirksrat einzureichen.
-2
+###### Art. 1 Gesuche zur Führung eines Gastgewerbebetriebes
 
-Dem Gesuch sind beizulegen:
-a) Ausweise der zuständigen Amtsstellen, aus welchen hervorgeht, dass der Bewerber handlungsfähig ist und kein Ausschlussgrund im Sinne von Art. 27 lit. d
-GaG besteht;
-b) Auszug aus dem Zentralstrafregister;
-c) Arztzeugnis;
-d) Ausweis über eine abgeschlossene Haftpflichtversicherung.
+<sup>1</sup> Gesuche um Erteilung eines Patentes oder einer Bewilligung zur Führung eines Gastgewerbebetriebes sind schriftlich dem Bezirksrat einzureichen.
 
-Gesuche zur
-Führung eines
-Gastgewerbebetriebes
+<sup>2</sup> Dem Gesuch sind beizulegen:
 
-Bewerber* um ein Patent im Sinne von Art. 10 GaG haben zusätzlich einen Fähigkeitsausweis über eine erfolgreich bestandene Fachprüfung für den Wirteberuf beizulegen.
-3
+- a) Ausweise der zuständigen Amtsstellen, aus welchen hervorgeht, dass der Bewerber handlungsfähig ist und kein Ausschlussgrund im Sinne von Art. 27 lit. d GaG besteht;
+- b) Auszug aus dem Zentralstrafregister;
+- c) Arztzeugnis;
+- d) Ausweis über eine abgeschlossene Haftpflichtversicherung.
 
-Art. 24
-Gesuche um Erteilung eines Patentes für den Handel mit alkoholischen Getränken
-sind schriftlich dem Bezirksrat einzureichen.
+<sup>3</sup> Bewerber[^1] um ein Patent im Sinne von Art. 10 GaG haben zusätzlich einen Fähigkeitsausweis über eine erfolgreich bestandene Fachprüfung für den Wirteberuf beizulegen. \*
 
-1 Mit Revisionen vom 14. September 1998, 31. Oktober 2005 und 19. Oktober 2009.
-2 Titel und Ingress abgeändert durch GrRB vom 31. Oktober 2005.
-3 Abgeändert (Abs. 3) durch GrRB vom 31. Oktober 2005.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-4 Bisherige Absatzzahl 1 und Abs. 2 aufgehoben durch GrRB vom 31. Oktober 2005.
+###### Art. 2 \* Gesuche für den Handel mit alkoholischen Getränken
 
-Gesuche für den
-Handel mit alkoholischen Getränken
+<sup>1</sup> Gesuche um Erteilung eines Patentes für den Handel mit alkoholischen Getränken sind schriftlich dem Bezirksrat einzureichen.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2009
+###### Art. 3 Prüfung der Gesuche
 
-935.310
+<sup>1</sup> Der Bezirksrat prüft, ob die Voraussetzungen für die Erteilung des Patentes oder der Bewilligung vorliegen. Zu diesem Zweck können notfalls weitere Informationen eingeholt werden.
 
-2
+###### Art. 4 Erteilung der Patente bzw. Bewilligungen
 
-Art. 3
-Prüfung der Gesuche
+<sup>1</sup> Sofern der Gesuchsteller die gesetzlichen Voraussetzungen erfüllt und keine anderen Abweisungsgründe vorliegen, wird das Patent oder die Bewilligung vom Bezirksrat schriftlich erteilt. Das Patent bzw. die Bewilligung muss den Namen des Inhabers, die Betriebsart und die Bezeichnung der Lokalität bzw. des Grundstücks enthalten. Vor der Erteilung des Patentes oder der Bewilligung darf der Betrieb vom Gesuchsteller nicht geführt werden.
 
-Der Bezirksrat prüft, ob die Voraussetzungen für die Erteilung des Patentes oder
-der Bewilligung vorliegen. Zu diesem Zweck können notfalls weitere Informationen
-eingeholt werden.
-Art. 4
+<sup>2</sup> Patente und Bewilligungen können befristet oder unbefristet erteilt werden.
 
-Erteilung der
-Patente bzw.
-Bewilligungen
+###### Art. 5 \* Betriebsbewilligung
 
-1
+<sup>1</sup> Die Bewilligung zur Eröffnung eines neuen Betriebes und zur Erweiterung eines bestehenden Betriebes wird vom Bezirksrat nur erteilt, wenn
 
-Sofern der Gesuchsteller die gesetzlichen Voraussetzungen erfüllt und keine anderen Abweisungsgründe vorliegen, wird das Patent oder die Bewilligung vom Bezirksrat schriftlich erteilt. Das Patent bzw. die Bewilligung muss den Namen des Inhabers, die Betriebsart und die Bezeichnung der Lokalität bzw. des Grundstücks
-enthalten. Vor der Erteilung des Patentes oder der Bewilligung darf der Betrieb vom
-Gesuchsteller nicht geführt werden.
-2
+- a) die für den Betrieb vorgesehenen Räumlichkeiten den Vorschriften der Bau-, Feuer- und Gesundheitspolizei genügen und sich für die vorgesehene Verwendung eignen;
+- b) die erforderlichen Betriebseinrichtungen vorhanden sind;
+- c) sanitarisch genügend Einrichtungen zur Verfügung stehen und diese den Anforderungen der Hygiene entsprechen;
+- d) \* eine allfällig notwendige baupolizeiliche und raumplanerische Bewilligung vorliegt.
 
-Patente und Bewilligungen können befristet oder unbefristet erteilt werden.
-Art. 51
+# II. Bauliche und hygienische Anforderungen an Gastgewerberäumlichkeiten
 
-Betriebsbewilligung
+###### Art. 6 Neu- und Umbauten sowie Neueröffnungen
 
-Die Bewilligung zur Eröffnung eines neuen Betriebes und zur Erweiterung eines
-bestehenden Betriebes wird vom Bezirksrat nur erteilt, wenn
-a) die für den Betrieb vorgesehenen Räumlichkeiten den Vorschriften der Bau-,
-Feuer- und Gesundheitspolizei genügen und sich für die vorgesehene Verwendung eignen;
-b) die erforderlichen Betriebseinrichtungen vorhanden sind;
-c) sanitarisch genügend Einrichtungen zur Verfügung stehen und diese den Anforderungen der Hygiene entsprechen;
-d) eine allfällig notwendige baupolizeiliche und raumplanerische Bewilligung vorliegt.
-II. Bauliche und hygienische Anforderungen
-an Gastgewerberäumlichkeiten
-Art. 6
+<sup>1</sup> Bei Neu- und Umbauten sowie Neueröffnungen von Gastgewerbebetrieben und Wirtschaftslokalen sind nebst den einschlägigen eidgenössischen und kantonalen Vorschriften die baulichen Richtlinien der Gesellschaft Schweizerischer Lebensmittelinspektoren massgebend.
 
-Neu- und Umbauten sowie
-Neueröffnungen
+<sup>2</sup> Die sich daraus ergebenden Bauauflagen sind unter Beizug des kantonalen Lebensmittelinspektors festzusetzen.
 
-1
+<sup>3</sup> Abweichungen von den baulichen Richtlinien der Gesellschaft Schweizerischer Lebensmittelinspektoren bedürfen der Genehmigung der Standeskommission.
 
-Bei Neu- und Umbauten sowie Neueröffnungen von Gastgewerbebetrieben und
-Wirtschaftslokalen sind nebst den einschlägigen eidgenössischen und kantonalen
-Vorschriften die baulichen Richtlinien der Gesellschaft Schweizerischer Lebensmittelinspektoren massgebend.
-2
+###### Art. 7 Aufenthalt von Tieren in Wirtschaftslokalen
 
-Die sich daraus ergebenden Bauauflagen sind unter Beizug des kantonalen Lebensmittelinspektors festzusetzen.
-3
+<sup>1</sup> Die Haltung oder Fütterung von Tieren in Wirtschaftslokalen, Küchen und Vorratsräumen ist untersagt.
 
-Abweichungen von den baulichen Richtlinien der Gesellschaft Schweizerischer
-Lebensmittelinspektoren bedürfen der Genehmigung der Standeskommission.
+<sup>2</sup> Der Patent- bzw. Bewilligungsinhaber ist dafür verantwortlich, dass in Wirtschaftslokalen keine Tiere frei herumlaufen, die Sitzplätze der Gäste benützen, gefüttert werden oder sonst den Betrieb oder die Gäste stören. Hunde sind an der kurzen Leine zu halten.
 
-1 Abgeändert durch GrRB vom 31. Oktober 2005. Angefügt (lit. d) durch GrRB vom 19. Oktober 2009.
+# III. Jugendschutz
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2009
-3
+###### Art. 8 \* Aufenthalt in Gastgewerbe- und Dancingbetrieben
 
-935.310
+<sup>1</sup> Das Verbot gemäss Art. 39 Abs. 1 GaG gilt bei Jugendveranstaltungen nicht. Es ist nach Weisung des Bezirksrates eine angemessene Aufsicht sicherzustellen.
 
-Art. 7
-1
+<sup>2</sup> Das Verbot gemäss Art. 39 Abs. 2 GaG ist in allen Dancingbetrieben gut sichtbar anzuschlagen.
 
-Die Haltung oder Fütterung von Tieren in Wirtschaftslokalen, Küchen und Vorratsräumen ist untersagt.
-2
+# IV. Dekorationen
 
-Der Patent- bzw. Bewilligungsinhaber ist dafür verantwortlich, dass in Wirtschaftslokalen keine Tiere frei herumlaufen, die Sitzplätze der Gäste benützen, gefüttert
-werden oder sonst den Betrieb oder die Gäste stören. Hunde sind an der kurzen
-Leine zu halten.
+###### Art. 9 Zulässigkeit
 
-Aufenthalt von
-Tieren in Wirtschaftslokalen
+<sup>1</sup> Fasnachtsdekorationen dürfen während höchstens 18 Tagen angebracht und müssen spätestens am Aschermittwoch wieder entfernt werden.
 
-III. Jugendschutz
-Art. 81
-1
+<sup>2</sup> Ausserhalb der Fasnachtszeit sind Dekorationen nur ausnahmsweise bei besonderen Anlässen gestattet.
 
-Das Verbot gemäss Art. 39 Abs. 1 GaG gilt bei Jugendveranstaltungen nicht. Es ist
-nach Weisung des Bezirksrates eine angemessene Aufsicht sicherzustellen.
-2
+<sup>3</sup> In Nebenräumen sind Dekorationen nicht gestattet.
 
-Das Verbot gemäss Art. 39 Abs. 2 GaG ist in allen Dancingbetrieben gut sichtbar
-anzuschlagen.
+###### Art. 10 Anforderungen und Aufsicht
 
-Aufenthalt in
-Gastgewerbeund Dancingbetrieben
+<sup>1</sup> Patent- oder Bewilligungsinhaber, die eine Dekoration anbringen wollen, haben dies dem Bezirksrat zu melden. Der Bezirksrat hat die Dekoration zu kontrollieren und dafür zu sorgen, dass diese den Anforderungen dieser Verordnung genügen. Für die Kontrolle und Bewilligung kann er eine Gebühr erheben.
 
-IV. Dekorationen
-Art. 9
-1
+<sup>2</sup> Dekorationen, die gegen die guten Sitten verstossen, oder den feuer- und gesundheitspolizeilichen Anforderungen nicht genügen, dürfen nicht bewilligt werden und sind unverzüglich zu entfernen.
 
-Fasnachtsdekorationen dürfen während höchstens 18 Tagen angebracht und müssen spätestens am Aschermittwoch wieder entfernt werden.
+# V. Ausnahme von der Polizeistunde
 
-Zulässigkeit
+###### Art. 11 Keine Polizeistunde
 
-2
+<sup>1</sup> Die Polizeistunde entfällt an folgenden Tagen:
 
-Ausserhalb der Fasnachtszeit sind Dekorationen nur ausnahmsweise bei besonderen Anlässen gestattet.
-3
+- a) am Schmutzigen Donnerstag, am Fasnachtssamstag und -montag;
+- b) am Landsgemeindesonntag;
+- c) an der Bundesfeier;
+- d) an der Grossviehschau in Appenzell und in Oberegg;
+- e) am Silvesterabend.
 
-In Nebenräumen sind Dekorationen nicht gestattet.
-Art. 10
+<sup>2</sup> Der Bezirksrat kann geschlossenen Gesellschaften diese Ausnahme ebenfalls gestatten.
 
-1
+<sup>3</sup> Über weitere Ausnahmen entscheidet die Standeskommission.
 
-Patent- oder Bewilligungsinhaber, die eine Dekoration anbringen wollen, haben
-dies dem Bezirksrat zu melden. Der Bezirksrat hat die Dekoration zu kontrollieren
-und dafür zu sorgen, dass diese den Anforderungen dieser Verordnung genügen.
-Für die Kontrolle und Bewilligung kann er eine Gebühr erheben.
+###### Art. 12 Keine Verlängerungen
 
-Anforderungen
-und Aufsicht
+<sup>1</sup> Am Aschermittwoch, Ostersonntag, Pfingstsonntag, Fronleichnam, Eidgenössischem Bettag und Weihnachtsheiligtag sowie in der Karwoche (Palmsonntag bis Karsamstag) und bei einer durch die Standeskommission oder durch den Bezirksrat angeordneten Trauer dürfen nur gemäss Abs. 2 dieses Artikels Ausnahmen von der Polizeistunde bewilligt werden. Die ordentliche Polizeistunde (24.00 Uhr) gilt an diesen Tagen für alle Gastgewerbebetriebe gemäss Art. 10 Abs. 1 und Art. 14 Abs. 1 GaG. An diesen Tagen entfällt die Karenzzeit von ein bzw. zwei Stunden. \*
 
-2
+<sup>2</sup> Der Bezirksrat kann Ausnahmen gestatten. \*
 
-Dekorationen, die gegen die guten Sitten verstossen, oder den feuer- und gesundheitspolizeilichen Anforderungen nicht genügen, dürfen nicht bewilligt werden und
-sind unverzüglich zu entfernen.
-V. Ausnahme von der Polizeistunde
-Art. 11
-1
+###### Art. 13 Verfahren
 
-Die Polizeistunde entfällt an folgenden Tagen:
-a) am Schmutzigen Donnerstag, am Fasnachtssamstag und -montag;
-b) am Landsgemeindesonntag;
-1 Abgeändert durch GrRB vom 31. Oktober 2005.
+<sup>1</sup> Gesuche um Verlängerung der Polizeistunde sind mindestens zwei Tage vorher beim Hauptmannamt bzw. vier Wochen vorher bei der Standeskommission einzureichen. Gesuche bei der Standeskommission haben in schriftlicher Form zu erfolgen.
 
-Keine Polizeistunde
+# VI. Tanzen und Musizieren
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2009
+###### Art. 14 Tanzanlässe
 
-935.310
+<sup>1</sup> Tanzanlässe dürfen nur in Räumen abgehalten werden, die für diesen Zweck in gesundheits- wie feuerpolizeilicher Hinsicht geeignet sind.
 
-c)
-d)
-e)
+<sup>2</sup> Nach der Polizeistunde darf nicht mehr musiziert werden.
 
-4
+# VIa. Raucherbetriebe \*
 
-an der Bundesfeier;
-an der Grossviehschau in Appenzell und in Oberegg;
-am Silvesterabend.
+###### Art. 14a \* Bewilligung und Kontrolle
 
-2
+<sup>1</sup> Bewilligungen für Raucherbetriebe gemäss Bundesgesetz zum Schutz vor Passivrauchen erteilt das Justiz-, Polizei- und Militärdepartement.
 
-Der Bezirksrat kann geschlossenen Gesellschaften diese Ausnahme ebenfalls gestatten.
-3
+<sup>2</sup> Das Lebensmittelinspektorat ist berechtigt, die Einhaltung der Vorgaben für Raucherbetriebe und Raucherräume zu kontrollieren und gegebenenfalls Meldung an die zuständige Stelle zu machen.
 
-Über weitere Ausnahmen entscheidet die Standeskommission.
-Art. 121
+# VII. Gebühren
 
-Keine Verlängerungen
+###### Art. 15 \* Patentpflichtige Gastgewerbebetriebe
 
-1
+<sup>1</sup> Die jährliche Grundgebühr beträgt für:
 
-Am Aschermittwoch, Ostersonntag, Pfingstsonntag, Fronleichnam, Eidgenössischem Bettag und Weihnachtsheiligtag sowie in der Karwoche (Palmsonntag bis
-Karsamstag) und bei einer durch die Standeskommission oder durch den Bezirksrat
-angeordneten Trauer dürfen nur gemäss Abs. 2 dieses Artikels Ausnahmen von der
-Polizeistunde bewilligt werden. Die ordentliche Polizeistunde (24.00 Uhr) gilt an diesen Tagen für alle Gastgewerbebetriebe gemäss Art. 10 Abs. 1 und Art. 14 Abs. 1
-GaG. An diesen Tagen entfällt die Karenzzeit von ein bzw. zwei Stunden.
-2
+- a) Beherbergungsbetriebe:
+- b) Wirtschaften:
+- c) Dancingbetriebe:
 
-Der Bezirksrat kann Ausnahmen gestatten.
-Art. 13
+###### Art. 16 Bewilligungspflichtige Gastgewerbebetriebe
 
-Verfahren
+<sup>1</sup> Die jährliche Bewilligungstaxe beträgt für:
 
-Gesuche um Verlängerung der Polizeistunde sind mindestens zwei Tage vorher
-beim Hauptmannamt bzw. vier Wochen vorher bei der Standeskommission einzureichen. Gesuche bei der Standeskommission haben in schriftlicher Form zu erfolgen.
-VI. Tanzen und Musizieren
+- a) Vereinswirtschaften
+- b) \* Pensionen mit sechs und mehr Gästen (bis zehn Betten keine Gebühr)
+- c) Kioskwirtschaften
+- d) Alp- bzw. Berghütten mit einfachen Übernachtungsmöglichkeiten und Massenlager
+- e) Campingplätze
+- f) für jeden Getränke- und Speiseautomaten
 
-Tanzanlässe
+<sup>2</sup> Für Degustationen beträgt die jährliche Gebühr bis Fr. 500.--.
 
-1
+<sup>3</sup> Für Fest- und Gelegenheitswirtschaften beträgt die tägliche Gebühr bis Fr. 1'000.--.
 
-Art. 14
-Tanzanlässe dürfen nur in Räumen abgehalten werden, die für diesen Zweck in
-gesundheits- wie feuerpolizeilicher Hinsicht geeignet sind.
-2
+###### Art. 17 Verlängerung Polizeistunde
 
-Nach der Polizeistunde darf nicht mehr musiziert werden.
-VII. Gebühren
-Art. 152
+<sup>1</sup> Für jede bewilligungspflichtige Verlängerung der Polizeistunde ist eine Gebühr von Fr. 10.-- pro Stunde in die Bezirkskasse zu entrichten, wobei es dem Bezirksrat überlassen ist, diese zu erlassen.
 
-Patentpflichtige
-Gastgewerbebetriebe
+###### Art. 18 Reduktion der Gebühren
 
-Die jährliche Grundgebühr beträgt für:
-a) Beherbergungsbetriebe
-b) Wirtschaften
-c) Dancingbetriebe
+<sup>1</sup> Werden patent- oder bewilligungspflichtige Betriebe während des Jahres eröffnet, ist die Gebühr pro rata zu bezahlen.
 
-bis
-bis
-bis
+###### Art. 19 Kanzleigebühren
 
-Fr. 1000.—
-Fr.
-500.—
-Fr. 10000.—
+<sup>1</sup> Die zuständigen Organe sind befugt, für ihre Bemühungen bei der Erteilung bzw. Erneuerung eines Patentes oder einer Bewilligung eine Kanzleigebühr zu erheben.
 
-1 Abgeändert (Abs. 1) durch GrRB vom 31. Oktober 2005. Abgeändert (Abs. 2) durch GrRB vom
-19. Oktober 2009.
-2 Abs. 2 aufgehoben durch GrRB vom 14. September 1998 (Inkrafttreten: 1. Januar 2000). Absatzzahl
-1 und zweiter Satz des bisherigen Abs. 1 aufgehoben durch GrRB vom 31. Oktober 2005.
+<sup>2</sup> Barauslagen, namentlich die Kosten von Expertisen, können zusätzlich in Rechnung gestellt werden.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2009
+###### Art. 20 Einzug der Gebühren
 
-935.310
+<sup>1</sup> Der Einzug der Taxen ist Sache der Bezirke.
 
-5
+# VIII. Übergangsbestimmung
 
-Art. 161
-1
+###### Art. 21 \* …
 
-Die jährliche Bewilligungstaxe beträgt für:
-a) Vereinswirtschaften
+# IX. Inkrafttreten
 
-Fr. 100.—
+###### Art. 22 \* Inkrafttreten
 
-b)
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
-Pensionen mit sechs und mehr Gästen
-bis zehn Betten keine Gebühr
+cGS -
 
-pro Bett Fr. 3.—
+# Änderungstabelle – Nach Beschluss
 
-c)
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 20.06.1994 | 20.06.1994 | Erlass | Erstfassung | - |
+| 14.09.1998 | 01.01.2000 | Art. 15 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Erlasstitel | geändert | - |
+| 31.10.2005 | 31.10.2005 | Ingress | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 1 Abs. 3 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 2 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 5 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 8 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 12 Abs. 1 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 15 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 16 Abs. 1, b) | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 21 | aufgehoben | - |
+| 31.10.2005 | 31.10.2005 | Art. 22 | geändert | - |
+| 19.10.2009 | 19.10.2009 | Art. 5 Abs. 1, d) | eingefügt | - |
+| 19.10.2009 | 19.10.2009 | Art. 12 Abs. 2 | geändert | - |
+| 14.06.2010 | 14.06.2010 | Titel VIa. | eingefügt | - |
+| 14.06.2010 | 14.06.2010 | Art. 14a | eingefügt | - |
 
-Kioskwirtschaften
+# Änderungstabelle – Nach Artikel
 
-d)
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 20.06.1994 | 20.06.1994 | Erstfassung | - |
+| Erlasstitel | 31.10.2005 | 31.10.2005 | geändert | - |
+| Ingress | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 1 Abs. 3 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 2 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 5 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 5 Abs. 1, d) | 19.10.2009 | 19.10.2009 | eingefügt | - |
+| Art. 8 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 12 Abs. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 12 Abs. 2 | 19.10.2009 | 19.10.2009 | geändert | - |
+| Titel VIa. | 14.06.2010 | 14.06.2010 | eingefügt | - |
+| Art. 14a | 14.06.2010 | 14.06.2010 | eingefügt | - |
+| Art. 15 | 14.09.1998 | 01.01.2000 | geändert | - |
+| Art. 15 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 16 Abs. 1, b) | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 21 | 31.10.2005 | 31.10.2005 | aufgehoben | - |
+| Art. 22 | 31.10.2005 | 31.10.2005 | geändert | - |
 
-bis
-
-Fr. 1000.—
-
-Fr. 50.—
-
-bis
-
-Fr. 1000.—
-
-Alp- bzw. Berghütten mit einfachen Übernachtungsmöglichkeiten und Massenlager
-
-Fr. 50.—
-
-bis
-
-Fr. 500.—
-
-e)
-
-Campingplätze
-
-Fr. 100.—
-
-bis
-
-Fr. 5000.—
-
-f)
-
-für jeden Getränke- und Speiseautomaten
-
-Fr. 50.—
-
-bis
-
-Fr. 500.—
-
-Bewilligungspflichtige Gastgewerbebetriebe
-
-2
-
-Für Degustationen beträgt die jährliche Gebühr bis Fr. 500.—.
-
-3
-
-Für Fest- und Gelegenheitswirtschaften beträgt die tägliche Gebühr bis Fr. 1'000.--.
-Art. 17
-
-Für jede bewilligungspflichtige Verlängerung der Polizeistunde ist eine Gebühr von
-Fr. 10.— pro Stunde in die Bezirkskasse zu entrichten, wobei es dem Bezirksrat
-überlassen ist, diese zu erlassen.
-
-Verlängerung
-Polizeistunde
-
-Art. 18
-Werden patent- oder bewilligungspflichtige Betriebe während des Jahres eröffnet,
-ist die Gebühr pro rata zu bezahlen.
-
-Reduktion der
-Gebühren
-
-Art. 19
-1
-
-Die zuständigen Organe sind befugt, für ihre Bemühungen bei der Erteilung bzw.
-Erneuerung eines Patentes oder einer Bewilligung eine Kanzleigebühr zu erheben.
-
-Kanzleigebühren
-
-2
-
-Barauslagen, namentlich die Kosten von Expertisen, können zusätzlich in Rechnung gestellt werden.
-Art. 20
-Der Einzug der Taxen ist Sache der Bezirke.
-
-1 Abgeändert (Abs. 1 lit. b) durch GrRB vom 31. Oktober 2005.
-
-Einzug der Gebühren
-
-Gesetzessammlung Appenzell I. Rh. – Oktober 2009
-
-935.310
-
-6
-
-VIII. Übergangsbestimmung
-Art. 211
-
-IX. Inkrafttreten
-Art. 222
-Inkrafttreten
-
-Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
-
-1 Aufgehoben durch GrRB vom 31. Oktober 2005.
-2 Abgeändert durch GrRB vom 31. Oktober 2005.
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
