@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "311.010"
 title: "Verordnung über die Ordnungsbussen"
 lang: "de"
-version: "2009-06-15"
-source: "https://www.lexfind.ch/tolv/5698/de"
+version: "2010-06-14"
+source: "https://www.lexfind.ch/tolv/5700/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1501"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2009
+Gesetzessammlung Appenzell I. Rh. – Juni 2010
 1
 
 311.010
@@ -17,7 +17,7 @@ Gesetzessammlung Appenzell I. Rh. – Juni 2009
 Verordnung
 über die Ordnungsbussen
 (VOB)
-vom 15. Juni 2009
+vom 15. Juni 20091
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 4 Abs. 2 des Übertretungsstrafgesetzes (UeStG) vom 30. April
@@ -58,10 +58,12 @@ Bussen zusammengezählt.
 Übersteigt jedoch die Bussensumme Fr. 300.--, ist für alle verübten Übertretungen
 das Ordnungsbussenverfahren ausgeschlossen.
 
+1Mit Revision vom 14. Juni 2010.
+
 Zusammentreffen mehrerer
 Übertretungen
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2009
+Gesetzessammlung Appenzell I. Rh. – Juni 2010
 
 311.010
 
@@ -127,19 +129,12 @@ Inkrafttreten
 
 Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
-Appenzell, 15. Juni 2009
-Namens des Grossen Rates
-Der Präsident:
-Der Ratschreiber:
-Ruedi Eberle
-Markus Dörig
-
-Gesetzessammlung Appenzell I. Rh. – Juni 2009
+Gesetzessammlung Appenzell I. Rh. – Juni 2010
 3
 
 311.010
 
-Anhang: Ordnungsbussen
+Anhang: Ordnungsbussen1
 Busse in Fr.
 1.
 
@@ -236,18 +231,20 @@ Sammeln von zu vielen Pilzen, pro Kilo (Art. 25 Verordnung
 
 100.--
 
+1Titel Ziff. 6 sowie Ziff. 6.1 und 6.2 angefügt durch GrRB vom 14. Juni 2010.
+
+Gesetzessammlung Appenzell I. Rh. – Juni 2010
+
+311.010
+
+4
+
 2.4.
 
 Nichtmitführen von Fischereipatent oder Fangstatistik
 (Art. 4 Fischereiverordnung)
 
 50.--
-
-Gesetzessammlung Appenzell I. Rh. – Juni 2009
-
-311.010
-
-4
 
 3.
 
@@ -294,10 +291,29 @@ Nichtbefolgen der Weisungen des Patent- oder Bewilligungsinhabers oder dessen Pe
 zum Verlassen des Lokals durch den Gast (Art. 54 Abs. 2
 GaG)
 
+80.--
+
 5.2.
 
 Widersetzen gegen Beherbergungskontrolle oder falsche Angaben durch den Gast (Art. 54 Abs. 2 GaG)
 
-80.--
+100.--
+
+6.
+
+Gesundheitsgesetzgebung
+
+6.1
+
+Rauchen in einem Raum, für den ein Rauchverbot gemäss
+Bundesgesetz zum Schutz vor Passivrauchen gilt (Art. 8a
+Verordnung zum Gesundheitsgesetz)
+
+40.--
+
+6.2
+
+Unterlassen der Kennzeichnung als Raucherbetrieb (Art. 3
+lit. b Bundesgesetz zum Schutz vor Passivrauchen)
 
 100.--
