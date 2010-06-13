@@ -4,8 +4,8 @@ sr: "0.457"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/930_930_930"
 title: "Europäisches Übereinkommen vom 18. März 1986 zum Schutz der für Versuche und andere wissenschaftliche Zwecke verwendeten Wirbeltiere (mit Anhängen)"
 lang: "de"
-version: "2005-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/930_930_930/20051202/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-930_930_930-20051202-de-pdf-a.pdf"
+version: "2010-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/930_930_930/20100614/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-930_930_930-20100614-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. Juni 19933
 Schweizerische Ratifikationsurkunde hinterlegt am 3. November 1993
 Inkrafttreten für die Schweiz am 1. Juni 1994
 
-(Stand am 28. November 2006)
+(Stand am 14. Juni 2010)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen –
@@ -48,8 +48,8 @@ AS 1994 930; BBl 1992 V 1003
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
 2
-Siehe jedoch die Art. 30-38, geändert durch die Art. 1-3 des Prot. vom 22. Juni 1998, in
-Kraft für die Schweiz seit 2. Dez. 2005 (SR 0.457.1).
+Siehe jedoch die Art. 30–38, geändert durch die Art. 1-3 des Prot. vom 22. Juni 1998,
+in Kraft für die Schweiz seit 2. Dez. 2005 (SR 0.457.1).
 3
 Art. 1 Abs. 1 Bst b des BB vom 17. Juni 1993 (AS 1994 918).
 
@@ -117,7 +117,7 @@ h.
 Verwendung in Verfahren liefert;
 
 Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
 
@@ -203,8 +203,7 @@ dass festgestellte Mängel oder Leiden so schnell wie möglich abgestellt werden
 Teil III
 Durchführung der Verfahren
 Art. 6
-1. Ein Verfahren darf zu einem der in Artikel 2 aufgeführten Zwecke nicht durchgeführt werden, wenn es vertretbar und durchführbar ist, eine andere wissenschaftlich
-zufrieden stellende Methode, bei der kein Tier verwendet wird, anzuwenden.
+1. Ein Verfahren darf zu einem der in Artikel 2 aufgeführten Zwecke nicht durchgeführt werden, wenn es vertretbar und durchführbar ist, eine andere wissenschaftlich zufrieden stellende Methode, bei der kein Tier verwendet wird, anzuwenden.
 2. Jede Vertragspartei sollte die wissenschaftliche Forschung zur Entwicklung von
 Methoden fördern, welche dieselben Informationen liefern wie die Verfahren.
 Art. 7
@@ -218,7 +217,7 @@ und die Wahrscheinlichkeit am grössten ist, zufrieden stellende Ergebnisse zu e
 4
 
 Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
 
@@ -316,7 +315,7 @@ zuständigen Behörde sachkundig sind.
 6
 
 Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
 
@@ -415,7 +414,7 @@ dass genügend gezüchtete Tiere der betreffenden Art zur Verfügung stehen.
 8
 
 Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
 
@@ -500,7 +499,7 @@ Statistiken erscheinen.
 10
 
 Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
 
@@ -579,7 +578,7 @@ oder mehrere Hoheitsgebiete bezeichnen, auf die dieses Übereinkommen Anwendung 
 SR 0.193.030
 
 Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
 
@@ -617,17 +616,25 @@ d.
 jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem Übereinkommen.
 
+13
+
+0.457
+
+Natur- und Heimatschutz
+
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu Strassburg am 18. März 1986 in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
 Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den Europäischen Gemeinschaften und
 allen zum Beitritt zu diesem Übereinkommen eingeladenen Staaten beglaubigte
 Abschriften.
 (Es folgen die Unterschriften)
-13
+
+14
+
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
-
-Natur- und Heimatschutz
 
 Anhang A
 
@@ -663,14 +670,13 @@ Menschen, wenn es in Verbindung mit Tieren benutzt wird, die zur Verwendung in
 Verfahren bestimmt sind oder in Verfahren verwendet werden. Es umfasst die Gesamtheit aller materiellen und nichtmateriellen Mittel, die der Mensch einsetzt, um
 ein Tier physisch und psychisch in einem Zustand zu erhalten, in dem es möglichst
 wenig leidet und die Verfahren am besten übersteht. Die Pflege beginnt in dem
-Augenblick, in dem beschlossen wird, ein Tier in einem Verfahren zu verwenden,
-14
-
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+15
 
 0.457
 
+Natur- und Heimatschutz
+
+Augenblick, in dem beschlossen wird, ein Tier in einem Verfahren zu verwenden,
 und wird fortgesetzt, bis es tierschutzgerecht getötet wird oder der betreffende
 Betrieb in Übereinstimmung mit Artikel 11 des Übereinkommens nach Abschluss
 des Verfahrens anderweitig über das Tier verfügt.
@@ -695,6 +701,9 @@ wie möglich berücksichtigt werden, indem Anzahl und Grösse der Tiere den vorh
 Begriffsbestimmungen
 Neben den Begriffsbestimmungen des Artikels 1 Absatz 2 des Übereinkommens
 gelten für diesen Anhang ausserdem folgende Begriffsbestimmungen:
+
+16
+
 a.
 
 Tierräume bezeichnet Räume, in denen Tiere normalerweise zur Zucht oder
@@ -708,18 +717,17 @@ oder, falls angebracht, durch ein Netz abgegrenzt ist und in dem ein oder
 mehrere Tiere gehalten oder transportiert werden; je nach Belegungsdichte
 und Grösse des Behälters ist die Bewegungsfreiheit der Tiere mehr oder weniger eingeschränkt;
 
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
+
+0.457
+
 c.
 
 Box bezeichnet eine beispielsweise durch Wände, Stäbe oder Maschendraht
 abgegrenzte Fläche, auf der ein oder mehrere Tiere gehalten werden; je nach
-
-15
-
-0.457
-
-Natur- und Heimatschutz
-
 Grösse des umgrenzten Bereichs und Belegungsdichte ist die Bewegungsfreiheit der Tiere in der Regel weniger eingeschränkt als in einem Käfig;
+
 d.
 
 Auslauf bezeichnet eine beispielsweise durch Zäune, Wände, Stäbe oder Maschendraht abgegrenzte Fläche, die häufig ausserhalb fester Gebäude angelegt wird und auf der Tiere, die in Käfigen oder Boxen gehalten werden, sich
@@ -736,20 +744,14 @@ dem ein oder zwei Tiere angebunden werden können.
 
 Anlagen
 
-1.1.
-
-Funktionen und allgemeine Gestaltung
-
+1.1. Funktionen und allgemeine Gestaltung
 1.1.1. Jede Anlage soll so ausgelegt sein, dass sie der untergebrachten Tierart einen
 angemessenen Lebensraum bietet. Sie soll ausserdem so gestaltet sein, dass Unbefugte keinen Zutritt haben.
 Anlagen, die zu einem grösseren Gebäudekomplex gehören, sollen ausserdem durch
 angemessene Baumassnahmen und Vorrichtungen geschützt werden, welche die
 Anzahl der Eingänge begrenzen und den Durchgang Unbefugter verhindern.
 1.1.2. Es wird empfohlen, Schäden an den Anlagen mit Hilfe eines Wartungsprogramms zu verhüten.
-1.2.
-
-Tierräume
-
+1.2. Tierräume
 1.2.1. Zur Sicherstellung einer raschen und gründlichen Reinigung der Räume und
 zur Aufrechterhaltung zufrieden stellender Hygienerichtwerte sollen alle erforderlichen Massnahmen getroffen werden. Decken und Wände sollen fest sein und eine
 glatte, undurchlässige und leicht abwaschbare Oberfläche haben. Besondere Aufmerksamkeit soll den Verbindungsstellen mit Türen, Kanälen, Rohren und Kabeln
@@ -764,15 +766,14 @@ können.
 sollen mit einem besonders widerstandsfähigen Belag versehen sein, der der starken
 Abnutzung durch Tiere und Reinigungsverfahren gewachsen ist. Dieser Belag soll
 für die Tiere nicht gesundheitsschädlich sein und soll verhindern, dass sie sich
-verletzen. In solchen Räumen sind Abflüsse wünschenswert. Geräte und Vorrichtungen sollen besonders geschützt werden, damit sie nicht von den Tieren beschädigt
-werden oder die Tiere verletzen können. Stehen Ausläufe zur Verfügung, so sollen
-16
-
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+17
 
 0.457
 
+Natur- und Heimatschutz
+
+verletzen. In solchen Räumen sind Abflüsse wünschenswert. Geräte und Vorrichtungen sollen besonders geschützt werden, damit sie nicht von den Tieren beschädigt
+werden oder die Tiere verletzen können. Stehen Ausläufe zur Verfügung, so sollen
 gegebenenfalls Massnahmen ergriffen werden, durch die der Zugang für die Öffentlichkeit und für Tiere unterbunden wird.
 1.2.3. Räume, die für die Haltung landwirtschaftlicher Nutztiere (Rinder, Schafe,
 Ziegen, Schweine, Pferde, Hühner usw.) bestimmt sind, sollen zumindest den
@@ -784,10 +785,7 @@ Unterbringung grösserer Tierarten genutzt werden. Es soll darauf geachtet werde
 dass untereinander unverträgliche Arten nicht zusammen untergebracht werden.
 1.2.5. Tierräume sollen gegebenenfalls über Anlagen zur Durchführung kleinerer
 Verfahren und Eingriffe verfügen.
-1.3.
-
-Labors sowie allgemeine und besondere Räume für Verfahren
-
+1.3. Labors sowie allgemeine und besondere Räume für Verfahren
 1.3.1. Bei Zucht- und Lieferbetrieben sollen angemessene Vorrichtungen zur Vorbereitung von Tierlieferungen zum Versand vorhanden sein.
 1.3.2. Alle Betriebe sollen zumindest über Laborvorrichtungen zur Durchführung
 einfacher Diagnosetests, von Sektionen und/oder zur Entnahme von Proben verfügen, die andernorts umfangreicheren Laboruntersuchungen unterworfen werden.
@@ -801,28 +799,27 @@ nicht wünschenswert ist, Verfahren oder Beobachtungen in den Tierräumen durchz
 Verfügung stehen, die mit den entsprechenden Geräten für die Durchführung chirurgischer Verfahren unter aseptischen Bedingungen ausgerüstet sind. Im Bedarfsfall
 sollen Räumlichkeiten vorhanden sein, in denen die Tiere sich nach operativen
 Eingriffen erholen können.
-1.4.
-
-Betriebsräume
-
+1.4. Betriebsräume
 1.4.1. Lagerräume für Futtermittel sollen kühl, trocken, gegen Ungeziefer und
 Insekten gesichert und Lagerräume für Einstreu trocken sowie gegen Ungeziefer und
 Insekten gesichert sein. Andere Stoffe, die verunreinigt sein oder eine Gefahr bedeuten könnten, sollen getrennt gelagert werden.
-1.4.2. Es sollen Lagerräume für saubere Käfige, Instrumente und andere Geräte
-vorhanden sein.
 5
+
+18
 
 SR 0.454
 
-17
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
 
-Natur- und Heimatschutz
-
-1.4.3. Reinigungs- und Waschräume sollen so gross sein, dass die für die Desinfektion und Reinigung benutzter Geräte erforderlichen Vorrichtungen dort untergebracht werden können. Das Reinigungsverfahren soll so organisiert sein, dass sauberes und verschmutztes Gerät getrennt transportiert wird, damit die Verunreinigung
-frisch gereinigter Geräte vermieden wird. Wände und Böden sollen mit einem entsprechend widerstandsfähigen Belag versehen sein, und das Lüftungssystem soll so
-ausgelegt sein, dass überschüssige Wärme und Feuchtigkeit abgeführt werden.
+1.4.2. Es sollen Lagerräume für saubere Käfige, Instrumente und andere Geräte
+vorhanden sein.
+1.4.3. Reinigungs- und Waschräume sollen so gross sein, dass die für die Desinfektion und Reinigung benutzter Geräte erforderlichen Vorrichtungen dort untergebracht werden können. Das Reinigungsverfahren soll so organisiert sein, dass
+sauberes und verschmutztes Gerät getrennt transportiert wird, damit die Verunreinigung frisch gereinigter Geräte vermieden wird. Wände und Böden sollen mit einem
+entsprechend widerstandsfähigen Belag versehen sein, und das Lüftungssystem soll
+so ausgelegt sein, dass überschüssige Wärme und Feuchtigkeit abgeführt werden.
 1.4.4. Für die hygienische Lagerung und Beseitigung von Tierkadavern und tierischen Abfällen sollen Vorkehrungen getroffen werden. Ist eine Verbrennung an Ort
 und Stelle nicht möglich oder wünschenswert, so sollen entsprechende Vorkehrungen für eine sichere Beseitigung solcher Stoffe unter Berücksichtigung der örtlichen
 Vorschriften und Regelungen getroffen werden. Besondere Vorsichtsmassnahmen
@@ -835,10 +832,7 @@ leicht transportiert werden kann.
 
 Raumklima in den Tierräumen und Überwachung
 
-2.1.
-
-Belüftung
-
+2.1. Belüftung
 2.1.1. Die Tierräume sollen über ein angemessenes Belüftungssystem verfügen, das
 den Anforderungen der untergebrachten Arten entspricht. Durch das Belüftungssystem sollen Frischluft zugeführt und Gerüche, Schadgase, Staub und Krankheitserreger jeglicher Art soweit wie möglich abgeführt werden. Es dient auch zur Beseitigung überschüssiger Wärme und Feuchtigkeit.
 2.1.2. Die Raumluft soll häufig erneuert werden. Eine Luftaustauschrate von 15 bis
@@ -848,46 +842,33 @@ kein Ersatz für schlechte Reinigungspraktiken und Nachlässigkeit ist.
 2.1.3. Das Belüftungssystem soll so ausgelegt sein, dass schädliche Zugluft vermieden wird.
 2.1.4. In Räumen, in denen Tiere untergebracht sind, soll das Rauchen verboten
 sein.
-2.2.
-
-Temperatur
-
+2.2. Temperatur
 2.2.1. Tabelle 1 gibt den empfohlenen Temperaturbereich an, der eingehalten werden soll. Ausserdem sollte darauf hingewiesen werden, dass diese Werte nur für
-ausgewachsene, normale Tiere gelten. Neugeborene und junge Tiere benötigen
-häufig viel höhere Temperaturen. Die Temperatur in den Räumen soll in Übereinstimmung mit möglichen Veränderungen im Wärmehaushalt der Tiere geregelt
-18
-
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+19
 
 0.457
 
+Natur- und Heimatschutz
+
+ausgewachsene, normale Tiere gelten. Neugeborene und junge Tiere benötigen
+häufig viel höhere Temperaturen. Die Temperatur in den Räumen soll in Übereinstimmung mit möglichen Veränderungen im Wärmehaushalt der Tiere geregelt
 werden, die auf bestimmten physiologischen Bedingungen basieren oder auf die
 Auswirkungen der Verfahren zurückzuführen sind.
 2.2.2. Unter den in Europa herrschenden Klimabedingungen kann ein Belüftungssystem erforderlich sein, das so ausgelegt ist, dass die zugeführte Luft sowohl erwärmt als auch gekühlt werden kann.
 2.2.3. In Verwenderbetrieben kann eine exakte Temperaturregelung in den Tierräumen erforderlich sein, da die Umgebungstemperatur ein physikalischer Faktor ist,
 der den Stoffwechsel aller Tiere stark beeinflusst.
-2.3.
-
-Luftfeuchte
-
+2.3. Luftfeuchte
 Extreme Schwankungen der relativen Luftfeuchte haben negative Auswirkungen auf
 Gesundheit und Wohlbefinden der Tiere. Es ist daher zu empfehlen, die relative
 Luftfeuchte in Tierräumen den Bedürfnissen der betroffenen Arten anzupassen; sie
 soll normalerweise bei 55 % ± 10 % liegen. Eine relative Luftfeuchte von weniger
 als 40 % und mehr als 70 % über längere Zeiträume hinweg soll vermieden werden.
-2.4.
-
-Beleuchtung
-
+2.4. Beleuchtung
 In fensterlosen Räumen ist eine künstliche Beleuchtung sowohl zur Befriedigung der
 biologischen Bedürfnisse der Tiere als auch zur Gewährleistung ausreichender
 Arbeitsbedingungen erforderlich. Ausserdem ist eine Regelung der Lichtstärke und
 des Tag-Nacht-Rhythmus notwendig. Bei der Haltung von Albinos soll die Lichtempfindlichkeit dieser Tiere berücksichtigt werden (vgl. Nummer 2.6).
-2.5.
-
-Lärm
-
+2.5. Lärm
 Lärm kann einen grossen Störfaktor in Tierhaltungen darstellen. Tierräume und
 Räume, in denen Verfahren durchgeführt werden, sollen gegen starke Geräuschquellen im Bereich der hörbaren Töne oder der höheren Frequenzen isoliert werden,
 damit Verhalten und Physiologie der Tiere nicht gestört werden. Plötzlich auftretender Lärm kann zu erheblichen Veränderungen bei den Organfunktionen führen; da er
@@ -895,10 +876,7 @@ jedoch nicht immer vermieden werden kann, ist es bisweilen ratsam, in den Räume
 für die Tierhaltung und in den Räumen, in denen Verfahren durchgeführt werden,
 für kontinuierliche Hintergrundgeräusche von mässiger Lautstärke, beispielsweise
 gedämpfte Musik, zu sorgen.
-2.6.
-
-Alarmvorrichtungen
-
+2.6. Alarmvorrichtungen
 Eine Anlage, in der viele Tiere untergebracht sind, hat Schwachstellen. Es ist daher
 empfehlenswert, eine solche Anlage ordnungsgemäss durch ein System zu schützen,
 das Feuer sowie das Eindringen Unbefugter meldet. Technische Fehler oder der
@@ -908,14 +886,15 @@ bedeuten kann oder die sich in weniger schwerwiegenden Fällen so negativ auf ei
 Verfahren auswirkt, dass es fehlschlägt und wiederholt werden muss. Daher sollen
 entsprechende Überwachungsvorrichtungen in Verbindung mit der Klimaanlage
 installiert werden, damit das Personal ihren normalen Betrieb überwachen kann.
-Gegebenenfalls soll ein Notstromaggregat zur Verfügung stehen, damit die Geräte,
-von denen das Überleben der Tiere abhängt, und die Beleuchtung im Fall einer
-19
+20
+
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
 
-Natur- und Heimatschutz
-
+Gegebenenfalls soll ein Notstromaggregat zur Verfügung stehen, damit die Geräte,
+von denen das Überleben der Tiere abhängt, und die Beleuchtung im Fall einer
 Betriebsstörung oder eines Stromausfalls weiterarbeiten. Eindeutige Anweisungen
 für Notfälle sollen deutlich sichtbar angebracht sein. Für Behälter, in denen Fische
 untergebracht sind, sind Alarmsysteme zu empfehlen, die ein Versagen der Wasserversorgung melden. Es soll sorgfältig darauf geachtet werden, dass der Betrieb einer
@@ -925,18 +904,12 @@ Alarmvorrichtung die Tiere möglichst wenig stört.
 
 Pflege
 
-3.1.
-
-Gesundheit
-
+3.1. Gesundheit
 3.1.1. Die für den Betrieb zuständige Person soll dafür sorgen, dass eine regelmässige Kontrolle der Tiere und eine Überwachung ihrer Unterbringung und Pflege
 durch einen Tierarzt oder eine andere sachkundige Person gewährleistet ist.
 3.1.2. Soweit die Gesundheit und Hygiene des Personals eine potentielle Gefahr für
 die Tiere darstellen, soll gebührende Aufmerksamkeit darauf verwendet werden.
-3.2.
-
-Einfangen
-
+3.2. Einfangen
 Wildlebende und verwilderte Tiere sollen nur mit Hilfe schonender Methoden und
 von erfahrenem Personal gefangen werden, das über genaue Kenntnisse der Gewohnheiten und Standorte der zu fangenden Tiere verfügt. Muss während des Fangvorgangs ein Betäubungsmittel oder ein anderes Arzneimittel verwendet werden, so
 soll es von einem Tierarzt oder einer anderen sachkundigen Person verabreicht
@@ -944,10 +917,7 @@ werden. Ein schwerverletztes Tier soll so schnell wie möglich von einem Tierarz
 behandelt werden. Kann das Tier nach Ansicht des Tierarztes nur unter Leiden oder
 Schmerzen weiterleben, so soll es sofort tierschutzgerecht getötet werden. Ist ein
 Tierarzt nicht zur Stelle, so soll ein Tier, das schwer verletzt ist, sofort tierschutzgerecht getötet werden.
-3.3.
-
-Verpacken und Transport
-
+3.3. Verpacken und Transport
 Jeder Transport stellt für die Tiere zweifelsohne eine Belastung dar, die möglichst
 gering gehalten werden soll. Für den Transport sollen die Tiere bei guter Gesundheit
 sein, und es ist die Pflicht des Lieferanten, dies sicherzustellen. Kranke Tiere oder
@@ -958,21 +928,16 @@ ihre Jungen sollen von dem Transport ausgeschlossen werden. Lieferant und Transp
 extreme Temperaturen, Fehlen von Futter und Wasser, lange Verzögerungen usw.
 vermieden werden. Der Empfänger soll ordnungsgemäss über die Einzelheiten des
 Transports und der Transportpapiere informiert werden, damit eine schnelle Abwicklung und Entgegennahme am Bestimmungsort gewährleistet ist. Selbst bei
-Staaten, die nicht Vertragsparteien des Europäischen Übereinkommens über den
-
-20
-
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+21
 
 0.457
 
+Natur- und Heimatschutz
+
+Staaten, die nicht Vertragsparteien des Europäischen Übereinkommens über den
 Schutz von Tieren auf internationalen Transporten6 sind, wird empfohlen, die Bestimmungen jenes Übereinkommens strikt einzuhalten. Ausserdem wird die strikte
 Einhaltung innerstaatlicher Gesetze und sonstiger Vorschriften sowie der Vorschriften des Internationalen Luftverkehrsverbands (IATA) und des Tier-Lufttransportverbands (Animal Air Transport Association) für lebende Tiere empfohlen.
-3.4.
-
-Annahme und Auspacken
-
+3.4. Annahme und Auspacken
 Tierlieferungen sollen ohne vermeidbare Verzögerungen in Empfang genommen
 und ausgepackt werden. Nach einer Begutachtung sollen die Tiere in sauberen
 Käfigen oder Boxen untergebracht und angemessen mit Futter und Wasser versorgt
@@ -983,14 +948,8 @@ falls erforderlich, behandelt werden. Tiere, bei denen keine Aussicht besteht, d
 sie sich erholen, sollen sofort tierschutzgerecht getötet werden. Schliesslich müssen
 alle in Empfang genommenen Tiere nach den Artikeln 16, 17 und 24 des Übereinkommens registriert und gekennzeichnet werden. Transportbehälter sollen sofort
 vernichtet werden, wenn eine ordnungsgemässe Desinfektion nicht möglich ist.
-3.5.
-
-Quarantäne, Isolierung und Eingewöhnung
-
-3.5.1.
-
-Zweck der Quarantäne ist es,
-
+3.5. Quarantäne, Isolierung und Eingewöhnung
+3.5.1. Zweck der Quarantäne ist es,
 a.
 
 andere Tiere im Betrieb zu schützen;
@@ -1020,20 +979,18 @@ darstellen können.
 einem Verfahren verwendet werden. Die hierfür erforderliche Zeit hängt von verschiedenen Faktoren ab, beispielsweise der Belastung, der die Tiere ausgesetzt
 6
 
+22
+
 SR 0.452
 
-21
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
 
-Natur- und Heimatschutz
-
 waren, die wiederum selbst von verschiedenen Faktoren wie der Dauer des Transports und dem Alter des Tieres beeinflusst wird. Die Dauer der Eingewöhnung wird
 von einer sachkundigen Person bestimmt.
-3.6.
-
-Unterbringung
-
+3.6. Unterbringung
 3.6.1. Man kann zwischen zwei grossen Systemen der Unterbringung von Tieren
 unterscheiden.
 Einerseits gibt es ein System, das in Zucht-, Liefer- und Verwenderbetrieben im
@@ -1055,34 +1012,27 @@ standhält. Besondere Aufmerksamkeit soll der Ausführung von Käfig- und Boxenb
 tragen. Sie sollen die Befriedigung bestimmter ethologischer Bedürfnisse (beispielsweise zu klettern oder sich zeitweise zu verstecken oder Unterschlupf zu suchen)
 ermöglichen und so ausgelegt sein, dass sie gründlich gereinigt werden können und
 der Kontakt mit anderen Tieren vermieden wird.
-3.7.
-
-Fütterung
-
+3.7. Fütterung
 3.7.1. Bei der Auswahl, Herstellung und Zubereitung des Futters sollen Vorkehrungen getroffen werden, damit eine chemische, physikalische und mikrobiologische
 Kontamination vermieden wird. Das Futter soll gegebenenfalls in dichten, geschlossenen Säcken verpackt und mit dem Herstellungsdatum versehen werden. Es soll so
 verpackt, transportiert und gelagert werden, dass Kontamination, Qualitätsminderung oder Verderb vermieden wird. Lagerräume sollen kühl, dunkel, trocken und
 gegen Ungeziefer und Insekten gesichert sein. Leicht verderbliche Futtermittel wie
 Grünfutter, Gemüse, Obst, Fleisch, Fisch usw. sollen in Kühlräumen, Kühlschränken
 oder Gefrierschränken gelagert werden.
-Sämtliche Futterbehälter, Tränken und andere für die Fütterung benötigten Geräte
-sollen regelmässig gereinigt und, falls erforderlich, sterilisiert werden. Wird feuchtes
 
-22
-
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+23
 
 0.457
 
+Natur- und Heimatschutz
+
+Sämtliche Futterbehälter, Tränken und andere für die Fütterung benötigten Geräte
+sollen regelmässig gereinigt und, falls erforderlich, sterilisiert werden. Wird feuchtes
 Futter verwendet oder wird das Futtermittel leicht durch Wasser, Urin usw. verunreinigt, so ist eine tägliche Reinigung erforderlich.
 3.7.2. Die Futterverteilung kann je nach Tierart variieren, soll jedoch so gehandhabt
 werden, dass den physiologischen Bedürfnissen der Tiere entsprochen wird. Es soll
 dafür gesorgt werden, dass jedes Tier Zugang zum Futter hat.
-3.8.
-
-Wasser
-
+3.8. Wasser
 3.8.1. Sauberes Trinkwasser soll allen Tieren jederzeit zur Verfügung stehen. Während eines Transports kann Wasser gegebenenfalls als Bestandteil eines Feuchtfutters gegeben werden. Wasser ist jedoch ein Träger für Mikroorganismen und soll
 daher so angeboten werden, dass das mögliche Risiko auf ein Mindestmass beschränkt wird. Zwei Methoden werden üblicherweise angewandt: Flaschen und
 automatische Tränksysteme.
@@ -1112,23 +1062,19 @@ wird.
 Chlor und vielen anderen Chemikalien von Art zu Art sehr unterschiedlich. Daher
 soll dafür gesorgt werden, dass die Wasserzufuhr für Aquarien und Behälter den
 Bedürfnissen und Toleranzgrenzen der einzelnen Arten angepasst wird.
-3.9.
 
-Einstreu
+24
 
-Die Einstreu soll trocken, saugfähig, staubfrei, ungiftig und frei von Krankheitserregern, Ungeziefer oder jeder anderen Art von Kontamination sein. Es soll besonders
-23
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
 
-Natur- und Heimatschutz
-
+3.9. Einstreu
+Die Einstreu soll trocken, saugfähig, staubfrei, ungiftig und frei von Krankheitserregern, Ungeziefer oder jeder anderen Art von Kontamination sein. Es soll besonders
 darauf geachtet werden, dass kein Sägemehl oder andere Bestandteile von Holz
 verwendet werden, das chemisch behandelt wurde. Bestimmte industrielle Nebenprodukte oder Abfallprodukte wie Papierschnitzel können auch verwendet werden.
-3.10.
-
-Bewegung und allgemeiner Umgang
-
+3.10. Bewegung und allgemeiner Umgang
 3.10.1. Es sollte alles getan werden, um den Tieren Gelegenheit zu geben, sich zu
 bewegen.
 3.10.2. Wie sich ein Tier während eines Verfahrens verhält, hängt sehr stark von
@@ -1139,10 +1085,7 @@ Aufzucht Kontakt zum Menschen hatte, ist dies anders. Ein einmal geschaffenes
 Vertrauensverhältnis sollte jedoch aufrechterhalten werden. Daher werden fortgesetzte häufige Kontakte empfohlen, damit sich die Tiere an die Gegenwart des
 Menschen und seine Tätigkeiten gewöhnen. Gegebenenfalls soll Zeit aufgewendet
 werden, um die Tiere anzusprechen, sich mit ihnen zu beschäftigen und sie zu putzen. Das Personal soll liebevoll, sanft und bestimmt im Umgang mit den Tieren sein.
-3.11.
-
-Reinigung
-
+3.11. Reinigung
 3.11.1. Die Qualität einer Anlage hängt in sehr grossem Masse von den hygienischen Verhältnissen ab. Für die Erneuerung der Einstreu in Käfigen und Boxen
 sollen klare Anweisungen gegeben werden.
 3.11.2. Es soll ein Arbeitsplan für die Reinigung, das Waschen, die Desinfektion
@@ -1152,10 +1095,7 @@ Ordnung soll auch in den Tierräumen sowie in Wasch- und Lagerräumen herrschen.
 3.11.3. Das den Boden von Boxen, Käfigen und Ausläufen bedeckende Material
 soll regelmässig gereinigt und gegebenenfalls erneuert werden, damit es nicht zu
 einer Quelle für Infektionen und Parasitenbefall wird.
-3.12.
-
-Tierschutzgerechtes Töten von Tieren
-
+3.12. Tierschutzgerechtes Töten von Tieren
 3.12.1. Jedes tierschutzgerechte Töten eines Tieres erfordert Fachkenntnisse, die nur
 durch eine entsprechende Ausbildung erlangt werden können.
 3.12.2. Ein Tier in tiefer Bewusstlosigkeit kann entblutet werden; Arzneimittel,
@@ -1166,12 +1106,11 @@ vorherige Verabreichung von Betäubungsmitteln angewandt werden.
 Die Beseitigung eines Tierkadavers soll erst erlaubt sein, wenn die Totenstarre
 eingetreten ist.
 
-24
-
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+25
 
 0.457
+
+Natur- und Heimatschutz
 
 Tabellen und Abbildungen zu Anhang A
 des Europäischen Übereinkommens zum Schutz
@@ -1235,11 +1174,12 @@ Hinweis: In besonderen Fällen, beispielsweise wenn sehr junge oder haarlose Tie
 untergebracht werden, können höhere Raumtemperaturen als die hier angegebenen
 erforderlich sein.
 
-25
+26
+
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
-
-Natur- und Heimatschutz
 
 Tabelle 2
 Richtlinien für die Dauer der Quarantäne vor Ort
@@ -1322,12 +1262,11 @@ soll das mögliche Wachstum eines Tieres berücksichtigt werden, damit während
 aller Phasen der Verfahren ein entsprechend dieser Tabelle ausreichender Raum für
 das Tier zur Verfügung steht.
 Vgl. Abbildungen 1 bis 5 und 8 bis 12.
-26
-
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+27
 
 0.457
+
+Natur- und Heimatschutz
 
 Tabelle 4
 Richtlinien für die Käfighaltung kleiner Nagetiere in der Zucht
@@ -1366,7 +1305,6 @@ Arten
 cm
 
 Hinweis: Zur Definition von «Käfighöhe» vgl. Hinweis zu Tabelle 3.
-
 Tabelle 5
 Richtlinien für die Käfighaltung von Zuchtkaninchen
 Mindesthöhe
@@ -1416,11 +1354,12 @@ Hinweis: Zur Definition von «Käfighöhe» vgl. Hinweis zu Tabelle 3.
 Die Mindestgrundfläche je Muttertier mit Wurf schliesst die Fläche des Nestes ein.
 Vgl. auch Abbildung 6.
 
-27
+28
 
 0.457
 
-Natur- und Heimatschutz
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 Tabelle 6
 Richtlinien zur Unterbringung von Katzen
@@ -1488,7 +1427,6 @@ mit einbezogen werden. Die Mindestabmessungen der Käfigfläche je Muttertier mi
 Wurf schliessen die 0, 18 m2 grosse Fläche des Kastens mit ein, in dem die Jungen
 sich befinden.
 Vgl. auch Abbildung 7.
-
 Tabelle 7
 Richtlinien zur Unterbringung von Hunden in Käfigen
 (während der Verfahren)
@@ -1522,33 +1460,30 @@ cm
 Hinweis: Hunde sollen nicht länger als für den Zweck des Verfahrens unbedingt
 erforderlich in Käfigen gehalten werden. Wenn es mit dem Zweck des Verfahrens
 vereinbar ist, soll Hunden mindestens einmal täglich die Möglichkeit gegeben werden, sich frei zu bewegen. Es soll ein Zeitraum festgesetzt werden, über den hinaus
-
-28
-
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+ein Hund nicht ohne täglichen Auslauf in einem Käfig gehalten werden soll. Die als
+29
 
 0.457
 
-ein Hund nicht ohne täglichen Auslauf in einem Käfig gehalten werden soll. Die als
+Natur- und Heimatschutz
+
 Auslauf vorgesehenen Flächen sollen so gross sein, dass der Hund sich frei bewegen
 kann. Bei den für die Hundehaltung vorgesehenen Käfigen sollen keine Gitterböden
 verwendet werden, es sei denn, sie sind für das Verfahren erforderlich.
-Angesichts der erheblichen Grössenunterschiede und des begrenzten Zusammenhangs von Grösse und Gewicht bei unterschiedlichen Hunderassen soll die Käfighöhe entsprechend der Schulterhöhe des einzelnen Tieres bemessen sein. In der Regel
-soll die Mindesthöhe des Käfigs das Doppelte der Schulterhöhe betragen.
+Angesichts der erheblichen Grössenunterschiede und des begrenzten Zusammenhangs von Grösse und Gewicht bei unterschiedlichen Hunderassen soll die Käfighöhe entsprechend der Schulterhöhe des einzelnen Tieres bemessen sein. In der
+Regel soll die Mindesthöhe des Käfigs das Doppelte der Schulterhöhe betragen.
 Zur Definition von «Käfighöhe» vgl. Hinweis zu Tabelle 6.
-
 Tabelle 8
 Richtlinien für die Haltung von Hunden in Boxen
 (Vorratshaltung sowie Haltung während der Verfahren und zur Zucht)
+Mindesthöhe des
+angrenzenden Auslaufs
+je Hund
+
 Gewicht
 des Hundes
 
 Mindestgrundfläche
-je Hund
-
-Mindesthöhe des
-angrenzenden Auslaufs
 je Hund
 
 kg
@@ -1563,10 +1498,10 @@ m2
 3 Hunde
 m2
 
-<6
-6–10
-10–20
-20–30
+< 6
+6– 10
+10– 20
+20– 30
 > 30
 
 0,5
@@ -1594,11 +1529,12 @@ nur dann verwendet werden, wenn das Verfahren dies erfordert. Trennwände zwisch
 können.
 Alle Boxen sollen über geeignete Abflüsse verfügen.
 
-29
+30
+
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
-
-Natur- und Heimatschutz
 
 Tabelle 9
 Richtlinien für die Käfighaltung nicht-menschlicher Primaten
@@ -1628,13 +1564,13 @@ für ein oder zwei
 Tiere
 m2
 
-<1
+< 1
 1– 3
 3– 5
 5– 7
 7– 9
-9–15
-15–25
+9– 15
+15– 25
 
 0,25
 0,35
@@ -1659,12 +1595,11 @@ cm
 
 Hinweis: Zur Definition von «Käfighöhe» vgl. Hinweis zu Tabelle 6.
 
-30
+31
 
 0.457
 
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+Natur- und Heimatschutz
 
 Tabelle 10
 Richtlinien zur Käfighaltung von Schweinen
@@ -1731,8 +1666,8 @@ m
 Schweine
 10– 30
 30– 50
-50–100
-100–150
+50– 100
+100– 150
 > 150
 
 2
@@ -1793,10 +1728,10 @@ Ziegen
 
 Rinder
 < 60
-60–100
-100–150
-150–200
-200–400
+60– 100
+100– 150
+150– 200
+200– 400
 > 400
 
 2,0
@@ -1843,11 +1778,13 @@ Ausgewachsene Pferde 13,5
 –
 
 –
-31
+
+32
+
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
-
-Natur- und Heimatschutz
 
 Tabelle 12
 Richtlinien zur Unterbringung von landwirtschaftlichen Nutztieren
@@ -1874,6 +1811,10 @@ zwischen den
 Standplätzen
 m
 
+Schweine
+100– 150
+> 150
+
 1,2
 2,5
 
@@ -1883,17 +1824,31 @@ m
 0,9
 1,4
 
+Schafe
+< 70
+
 0,7
 
 1,0
 
 0,9
 
+Ziegen
+< 70
+
 0,8
 
 1,0
 
 0,9
+
+Rinder
+60– 100
+100– 150
+150– 200
+200– 350
+350– 500
+> 500
 
 0,6
 0,9
@@ -1916,37 +1871,20 @@ m
 1,4
 1,4
 
-4,0
+Ausgewachsene Pferde 4,0
 
 2,5
 
 1,6
 
-Schweine
-100–150
-> 150
-Schafe
-< 70
-Ziegen
-< 70
-Rinder
-60–100
-100–150
-150–200
-200–350
-350–500
-> 500
-Ausgewachsene Pferde
-
 Hinweis: Die Standplätze sollen so breit sein, dass die Tiere bequem darin liegen
 können.
 
-32
+33
 
 0.457
 
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+Natur- und Heimatschutz
 
 Tabelle 13
 Richtlinien zur Käfighaltung von Vögeln
@@ -2056,11 +1994,12 @@ sein. Sind Nippeltränken oder Wassernäpfe vorhanden, so soll jedes Tier zwei v
 ihnen erreichen können. Die Käfige sollen mit Sitzstangen ausgestattet sein und den
 in Einzelkäfigen untergebrachten Tieren Sichtkontakt ermöglichen.
 
-33
+34
+
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
-
-Natur- und Heimatschutz
 
 Abbildung 1
 Mäuse
@@ -2069,12 +2008,11 @@ Mindestabmessung der Käfiggrundfläche
 Die durchgezogene Linie EU-EU gibt die Mindestfläche an, die einer Maus unter
 Berücksichtigung ihres Gewichtes eingeräumt werden soll.
 
-34
-
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+35
 
 0.457
+
+Natur- und Heimatschutz
 
 Abbildung 2
 Ratten
@@ -2083,11 +2021,12 @@ Mindestabmessung der Käfiggrundfläche
 Die durchgezogene Linie EU-EU gibt die Mindestfläche an, die einer Ratte unter
 Berücksichtigung ihres Gewichtes eingeräumt werden soll.
 
-35
+36
+
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
-
-Natur- und Heimatschutz
 
 Abbildung 3
 Goldhamster
@@ -2096,12 +2035,11 @@ Mindestabmessung der Käfiggrundfläche
 Die durchgezogene Linie EU-EU gibt die Mindestfläche an, die einem Goldhamster
 unter Berücksichtigung seines Gewichtes eingeräumt werden soll.
 
-36
-
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+37
 
 0.457
+
+Natur- und Heimatschutz
 
 Abbildung 4
 Meerschweinchen
@@ -2109,11 +2047,12 @@ Meerschweinchen
 Mindestabmessung der Käfiggrundfläche
 Die durchgezogene Linie EU-EU gibt die Mindestfläche an, die einem Meerschweinchen unter Berücksichtigung seines Gewichtes eingeräumt werden soll.
 
-37
+38
+
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
-
-Natur- und Heimatschutz
 
 Abbildung 5
 Kaninchen
@@ -2122,12 +2061,11 @@ Mindestabmessung der Käfiggrundfläche
 Die durchgezogene Linie EU-EU gibt die Mindestfläche an, die einem Kaninchen
 unter Berücksichtigung seines Gewichtes eingeräumt werden soll.
 
-38
-
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+39
 
 0.457
+
+Natur- und Heimatschutz
 
 Abbildung 6
 Kaninchen
@@ -2137,11 +2075,12 @@ mit noch nicht abgesetzten Jungen
 Die durchgezogene Linie EU-EU gibt die Mindestfläche an, die einem Muttertier
 unter Berücksichtigung seines Gewichtes eingeräumt werden soll.
 
-39
+40
+
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
-
-Natur- und Heimatschutz
 
 Abbildung 7
 Katzen
@@ -2150,12 +2089,11 @@ Mindestabmessung der Käfiggrundfläche
 Die durchgezogene Linie EU-EU gibt die Mindestfläche an, die einer Katze unter
 Berücksichtigung ihres Gewichtes eingeräumt werden soll.
 
-40
-
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+41
 
 0.457
+
+Natur- und Heimatschutz
 
 Abbildung 8
 Hinweis für das Verhältnis zwischen Anzahl der Mäuse
@@ -2164,11 +2102,12 @@ pro Käfig und Käfiggrundfläche
 Die Linien stellen das Durchschnittsgewicht dar und entsprechen der Linie EU-EU
 in Abbildung 1.
 
-41
+42
+
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
-
-Natur- und Heimatschutz
 
 Abbildung 9
 Hinweis für das Verhältnis zwischen Anzahl der Ratten
@@ -2177,12 +2116,11 @@ pro Käfig und Käfiggrundfläche
 Die Linien stellen das Durchschnittsgewicht dar und entsprechen der Linie EU-EU
 in Abbildung 2.
 
-42
-
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+43
 
 0.457
+
+Natur- und Heimatschutz
 
 Abbildung 10
 Hinweis für das Verhältnis zwischen Anzahl der Hamster
@@ -2191,11 +2129,12 @@ pro Käfig und Käfiggrundfläche
 Die Linien stellen das Durchschnittsgewicht dar und entsprechen der Linie EU-EU
 in Abbildung 3.
 
-43
+44
+
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
-
-Natur- und Heimatschutz
 
 Abbildung 11
 Hinweis für das Verhältnis zwischen Anzahl der Meerschweinchen
@@ -2204,12 +2143,11 @@ pro Käfig und Käfiggrundfläche
 Die Linien stellen das Durchschnittsgewicht dar und entsprechen der Linie EU-EU
 in Abbildung 4.
 
-44
-
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+45
 
 0.457
+
+Natur- und Heimatschutz
 
 Abbildung 12
 Hinweis für das Verhältnis zwischen Anzahl der Kaninchen
@@ -2218,11 +2156,12 @@ pro Käfig und Käfiggrundfläche
 Die Linien stellen das Durchschnittsgewicht dar und entsprechen der Linie EU-EU
 in Abbildung 5.
 
-45
+46
+
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 0.457
-
-Natur- und Heimatschutz
 
 Anhang B
 
@@ -2255,18 +2194,17 @@ Entscheidung. Vorbehältlich der von den zuständigen Behörden etwa erlassenen
 Richtlinien ist es Sache des Wissenschaftlers zu entscheiden, an welcher Stelle das
 von ihm verwendete Tier erfasst werden soll.
 Es ist jedoch wesentlich, dafür zu sorgen, dass kein Tier in derselben Tabelle zweimal erfasst wird.
+
+47
+
+0.457
+
+Natur- und Heimatschutz
+
 Tabelle 1
 Anzahl und Art der in Verfahren verwendeten Tiere
 In dieser Tabelle wird die Gesamtzahl der in Verfahren verwendeten Tiere nach Art
 oder Klasse angegeben.
-
-46
-
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
-
-0.457
-
 Tabelle 2
 Anzahl der zu bestimmten Zwecken in Verfahren verwendeten Tiere
 In dieser Tabelle soll die Anzahl der Tiere angegeben werden, die in folgenden
@@ -2293,22 +2231,23 @@ durchgeführt wird; dies gilt auch in den Fällen, in denen für diese Vertragsp
 internationale Verpflichtungen bestehen (z.B. als Vertragspartei des Übereink.7)
 über die Ausarbeitung einer Europäischen Pharmakopöe oder als Mitgliedstaat der
 Europäischen Gemeinschaften).
+
+7
+
+48
+
+SR 0.812.21
+
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
+
+0.457
+
 Die Spalte «Nur andere Vertragsparteien» ist auszufüllen, wenn das Verfahren
 speziell zur Erfüllung von im Ausland bestehenden Erfordernissen einschliesslich
 Handelserfordernissen dient; dies gilt auch für Erfordernisse in Übereinkommen, bei
 denen die betroffene Vertragspartei nicht Vertragspartei ist.
 Die Spalte «Beides» ist auszufüllen, wenn das Verfahren Erfordernisse beider Gruppen erfüllen soll; in diesem Fall werden die anderen beiden Spalten nicht ausgefüllt.
-
-7
-
-SR 0.812.21
-
-47
-
-0.457
-
-Natur- und Heimatschutz
-
 Tabelle
 Anzahl und Art der ... (Jahr) in ...... (Vertragspartei) in Verfahren
 verwendeten Tiere
@@ -2330,16 +2269,16 @@ Rinder (Bos)
 andere Säugetiere (andere Mammalia)
 Vögel (Aves)
 Reptilien (Reptilia)
-Amphibien (Amphibia)
-Fische (Pisces)
-Gesamt
 
-48
+49
 
 0.457
 
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+Natur- und Heimatschutz
+
+Amphibien (Amphibia)
+Fische (Pisces)
+Gesamt
 
 Tabelle 2
 Anzahl der ... (Jahr) in ...... (Vertragspartei) zu bestimmten
@@ -2350,12 +2289,6 @@ Bestimmte Arten
 Nager
 und
 Kaninchen
-
-Hunde
-und
-Katzen
-
-Primaten
 
 1 Biologische (einschliesslich
 medizinische) Untersuchungen im
@@ -2372,11 +2305,18 @@ oder sonstige
 Unbedenklichkeitsprüfungen
 5 Bildung und Ausbildung
 
-49
+50
+
+Hunde
+und
+Katzen
+
+Primaten
 
 0.457
 
-Natur- und Heimatschutz
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
 Tabelle 3
 Anzahl der ... (Jahr) in ...... (Vertragspartei) zu bestimmten Zwecken zum
@@ -2390,6 +2330,12 @@ Bestimmte Arten
 Nager
 und
 Kaninchen
+
+Hunde
+und
+Katzen
+
+Primaten
 
 1 Stoffe, die überwiegend in der
 Landwirtschaft verwendet werden
@@ -2413,18 +2359,11 @@ Verwendung bestimmt sind
 Gefahren von Kontaminanten
 in der allgemeinen Umwelt
 
-50
-
-Hunde
-und
-Katzen
-
-Primaten
+51
 
 0.457
 
-Schutz der für Versuche und andere wissenschaftliche Zwecke
-verwendeten Wirbeltiere – Europäisches Übereink.
+Natur- und Heimatschutz
 
 Tabelle 4
 Anzahl der ... (Jahr) in ...... (Vertragspartei) im Zusammenhang
@@ -2450,7 +2389,6 @@ Kanzerogenitätsprüfungen)
 Mensch und Tier
 Anmerkung: Erfasst ein Verfahren unter den Punkten 2 bis 4 auch Krebs, so soll das
 Verfahren in Spalte 1 aufgeführt werden.
-
 Tabelle 5
 Anzahl der ... (Jahr) in ...... (Vertragspartei) in gesetzlich vorgesehenen
 Verfahren verwendeten Tiere
@@ -2461,126 +2399,140 @@ Nager
 und
 Kaninchen
 
+Nur Vertragspartei
+Nur andere Vertragsparteien
+Beides
+
+52
+
 Hunde
 und
 Katzen
 
 Primaten
 
-Nur Vertragspartei
-Nur andere Vertragsparteien
-Beides
-
-51
-
 0.457
 
-Natur- und Heimatschutz
+Schutz der für Versuche und andere wissenschaftliche Zwecke
+verwendeten Wirbeltiere. Europäisches Übereink.
 
-Geltungsbereich des Übereinkommens am 4. August 2004
+Geltungsbereich am 14. Juni 20108
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
 Belgien
+Bulgarien
 Dänemark*
 Deutschland*
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union*
 Finnland
 Frankreich*
 Griechenland
+Litauen
 Mazedonien*
-Niederlande*
+Niederlande* a
 Norwegen
+Rumänien
 Schweden
 Schweiz
+Slowenien*
 Spanien
 Tschechische Republik*
 Vereinigtes Königreich*
 Zypern
 
-20. Dezember
-8. September
+20. Dezember 1991
+20. Juli
+2004
+8. September 2000
 19. April
-
 1991
-2000
-1991
-
-1. Juli
-1. April
-1. November
-
-1992
-2001
-1991
-
 30. April
+1998
 14. Juni
-5. Juni
-27. Mai
-22. Januar
-21. Januar
-9. Juli
-15. September
-3. November
-12. September
-20. März
-17. Dezember
-9. Dezember
-
-1998
 1990
+5. Juni
 2000
+27. Mai
 1992
+14. Juni
+2007
+22. Januar
 2004
+21. Januar
 1997
+9. Juli
 1986
-1988
-1993
-1989
+16. November 2006
+15. September 1988
+3. November 1993
+15. Dezember 2006
+12. September 1989
+20. März
 2003
-1999
-1993
+17. Dezember 1999
+9. Dezember 1993
 
-1. November
-1. Januar
-1. Dezember
-1. Dezember
-1. August
-1. August
-1. Januar
-1. Januar
-1. Juni
-1. Januar
-1. Oktober
 1. Juli
-1. Juli
-
-1998
-1991
-2000
 1992
+1. Februar
+2005
+1. April
+2001
+1. November 1991
+1. November 1998
+1. Januar
+1991
+1. Dezember 2000
+1. Dezember 1992
+1. Januar
+2008
+1. August
 2004
+1. August
 1997
+1. Januar
 1991
+1. Juni
+2007
+1. Januar
 1991
+1. Juni
 1994
+1. Juli
+2007
+1. Januar
 1991
+1. Oktober
 2003
+1. Juli
 2000
+1. Juli
 1994
+
+a
 
 *
 
-52
+8
 
-In-Kraft-Treten
-
+Für das Königreich in Europa.
 Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite des Europarates:
-http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+und englischen Texte können auf der Internetseite des Europarates:
+http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
+
+AS 1994 980, 2004 5001 und 2010 3255. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+
+53
+
+0.457
+
+54
+
+Natur- und Heimatschutz
