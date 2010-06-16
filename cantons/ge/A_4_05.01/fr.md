@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172799/fr"
+version: "2010-06-17"
+source: "https://www.lexfind.ch/tolv/172800/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Art. 5 Procédure et autorité compétente (9)
 1 Le candidat confédéré et, le cas échéant, son conjoint ou son partenaire enregistré et ses enfants mineurs, s’ils sont compris dans la demande, présentent une requête signée
 accompagnée des actes officiels suivants :(8)
 a) les documents établissant l’état civil du ou des candidats;
-b) une attestation de séjour établie depuis moins de 3 mois;
+b) (14)
 c) une photographie.
 2 La procédure est engagée si :
 a) la durée de séjour répond aux normes cantonales;
@@ -64,7 +64,7 @@ Art. 11 Introduction de la requête
 1 Le candidat étranger et, le cas échéant, son conjoint ou son partenaire enregistré et ses enfants mineurs, s’ils sont compris dans la demande, présentent la requête signée en
 naturalisation suisse et genevoise, accompagnée des actes officiels suivants :(8)
 a) les documents établissant l’état civil du ou des candidats;
-b) une attestation de séjour établie depuis moins de 3 mois;
+b) (14)
 c) une photographie. (12)
 2 La procédure est engagée si :
 a) la durée du séjour répond aux normes fédérales et cantonales;
@@ -237,11 +237,13 @@ Entrée en vigueur
 04.02.2009
 30.11.2009
 18.05.2010
+09.06.2010
 
 01.01.2008
 12.02.2009
 08.12.2009
 18.05.2010
+17.06.2010
 
 Modifications :
 1. n.t. : 33/c
@@ -260,3 +262,4 @@ a. : 7, 8, 9
 11. a. : 21/3
 12. a. : 11/1c (d. : 11/1d >> 11/1c)
 13. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
+14. a. : 5/1b, 11/1b
