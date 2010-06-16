@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 30.08"
 title: "Règlement concernant la protection de la santé et la sécurité du travail au sein de l’administration cantonale"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/174303/fr"
+version: "2010-06-17"
+source: "https://www.lexfind.ch/tolv/174305/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31319"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ Art. 6 Obligations du personnel, des élèves et étudiants
 1 Le personnel, les élèves et étudiants sont tenus de collaborer à la mise en œuvre des prescriptions sur l’hygiène, la protection de la santé et la prévention des accidents et maladies
 professionnels.
 2 Ils doivent, en particulier, utiliser les équipements individuels de protection et employer correctement les dispositifs de sécurité et s’abstenir de les enlever ou de les modifier sans
-autorisation du supérieur hiérarchique ou del’enseignant.
+autorisation du supérieur hiérarchique ou de l’enseignant.
 3 Ils ont l’obligation de signaler immédiatement au supérieur hiérarchique ou à l’enseignant les anomalies et les défauts compromettant l’hygiène, la protection de la santé et la sécurité
 qu’ils constatent.
 Art. 7 Tâches des services spécialisés
@@ -92,15 +92,15 @@ Art. 9 Consultation des travailleurs ou de leurs représentants
 l’hygiène, la protection de la santé et la sécurité au travail.
 2 Dans ce but, chaque département ou établissement peut créer un comité d’hygiène et de sécurité au travail composé de spécialistes et de représentants, à parts égales, du personnel
 avec et sans responsabilités hiérarchiques.
-3 Dans les départements ou établissements qui n’ont pas créé un tel comité, les membres du personnel peuvent saisir la commission de coordination pour toutes les questions visées à
-l’alinéa 1.
+3 Dans les départements qui n’ont pas créé un tel comité, les membres du personnel peuvent saisir la commission de santé et de sécurité au travail pour toutes les questions visées à
+l’alinéa 1.(3)
 
-Chapitre IV Coordination
-Art. 10 Commission de coordination
-1 Le Conseil d’Etat crée une commission de coordination pour la prévention des risques professionnels au sein de l’Etat (ci-après : commission), dont il nomme le président. Cette
-commission comprend des représentants de chaque département et des services spécialisés, ainsi que des représentants du personnel.
-2 La commission désigne elle-même son secrétariat. Elle établit périodiquement un rapport sur les activités en matière d’hygiène, de protection de la santé et de sécurité au travail au
-sein de l’Etat.
+Chapitre IV Commission de santé et de sécurité au travail au sein de l'administration(3)
+Art. 10 Commission de santé et de sécurité au travail (3)
+1 Le Conseil d’Etat crée une commission de santé et de sécurité au travail (ci‑après : la commission) dont il nomme le président. Cette commission comprend des représentants de
+chaque département et des services spécialisés, ainsi que des représentants du personnel choisis au sein de l'administration. Le mandat de la commission est de 4 ans. Le secrétariat
+de la commission est assuré par l'office du personnel.(3)
+2 La commission établit périodiquement un rapport sur les activités en matière d'hygiène, de protection de la santé et de sécurité au travail au sein de l'administration. (3)
 3 La commission a pour mission :
 a) d’assister le Conseil d’Etat dans la définition et la mise en œuvre d’une politique coordonnée de prévention des risques professionnels dans l’administration publique. A cet
 effet, elle assure notamment les collaborations visées à l’article 7;
@@ -141,10 +141,13 @@ Entrée en vigueur
 
 28.02.2006
 11.11.2008
+09.06.2010
 
 28.02.2006
 11.11.2008
+17.06.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (7/5)
 2. n.t. : rectification selon 7C/1, B 2 05 (3/2, 7/5)
+3. n.t. : 9/3, chap. IV, 10 (note), 10/1, 10/2
