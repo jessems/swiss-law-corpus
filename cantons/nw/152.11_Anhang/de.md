@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen)"
 lang: "de"
-version: "2010-01-12"
-source: "https://www.lexfind.ch/tolv/68037/de"
+version: "2010-06-22"
+source: "https://www.lexfind.ch/tolv/68041/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13265"
 format: "pdf"
 ---
@@ -93,7 +93,7 @@ Datenschutz
 II.
 
 Finanzdirektion
-3 Die Finanzdirektion (FD) ist für folgende Aufgabenbereiche zuständig:
+1 Die Finanzdirektion (FD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -212,7 +212,7 @@ Auszubildende
 
 Verwaltungsorganisation mit Führungsstruktur und -instrumenten sowie Organisationsentwicklung
 
-4 Der Finanzdirektion sind zugewiesen:
+2 Der Finanzdirektion sind zugewiesen:
 
 a.
 
@@ -628,8 +628,6 @@ a.
 
 b.
 
-c.
-
 Direktionssekretariat
 1.
 
@@ -668,6 +666,10 @@ Amt für Volksschulen und Sport
 
 Volksschulen
 
+1a.
+
+Sonderpädagogik 3
+
 2.
 
 Heilpädagogische Schule
@@ -687,6 +689,8 @@ Weiterbildung von Lehrpersonen
 6.
 
 Sport
+
+c.
 
 Amt für Berufsbildung und Mittelschule
 
@@ -823,11 +827,11 @@ Bäuerliches Bodenrecht und Pachtrecht
 
 Viehversicherung
 
+c.
+
 6.
 
 baulicher und stofflicher Gewässerschutz in der Landwirtschaft
-
-c.
 
 7.
 
@@ -964,14 +968,13 @@ Gesundheits- und Sozialdirektion
 
 a.
 
-Direktionssekretariat
-
 b.
 
 c.
 
 d.
 
+Direktionssekretariat
 1.
 
 Planung und Organisation
@@ -1099,11 +1102,12 @@ Koordination der Zusammenarbeit der mit Gewalt, Drohung und Nachstellung befasst
 Beratungsstellen
 
 Amt für Asyl und Flüchtlinge
+
 1.
 
 Sozialhilfe für Asylbewerberinnen und Asylbewerber, Personen mit einem Nichteintretensentscheid, vorläufig
-
 aufgenommene Personen sowie für anerkannte Flüchtlinge
+
 2.
 
 Rückkehrberatung
@@ -1235,14 +1239,13 @@ transnationale Ehe- und Partnerschaftsvermittlung
 Konsumkredit
 
 –
-
-Schutz vor Passivrauchen 2
-
 2.
 
 c.
 
 d.
+
+Schutz vor Passivrauchen 2
 
 Standortentwicklung
 –
@@ -1305,3 +1308,7 @@ Fassung gemäss Regierungsratsbeschluss vom 16. Dezember 2008, A 2008, 2563
 2
 
 Fassung gemäss Regierungsratsbeschluss vom 12. Januar 2010, A 2010, 72
+
+3
+
+Fassung gemäss Regierungsratsbeschluss vom 22. Juni 2010, A 2010, 1253
