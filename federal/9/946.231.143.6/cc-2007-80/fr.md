@@ -4,18 +4,19 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/80"
 title: "Ordonnance du 14 février 2007 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2008-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20080828/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20080828-fr-pdf-a.pdf"
+version: "2010-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20100623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20100623-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
 instituant des mesures à l’encontre de la
 République islamique d’Iran
+du 14 février 2007 (Etat le 23
 
 946.231.143.6
 
-du 14 février 2007 (Etat le 28 août 2008)
+juin 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -394,49 +395,115 @@ Commerce extérieur
 Annexe 323
 (art. 2, al. 1)
 
-Personnes physiques, entreprises et entités visées par
-les mesures prévues à l’art. 2
+Personnes physiques, entreprises et entités visées
+par les mesures prévues à l’art. 2
 A. Entreprises et entités
-Nom
+Numéro de
+référence de
+l’ONU
 
-1
+Nom
 
 Information d’identification
 
-Atomic Energy Organisation
+E.37.A.7. 7th of Tir
+
+Subordinate of DIO (E.37.A.6.), widely
+recognized as being directly involved in
+the nuclear programme
+
+E.03.III.1. Abzar Boresh Kaveh Co.
+(BK Co.)
+
+Involved in the production of centrifuge
+components
+
+E.29.I.1.
+
+Amin Industrial Complex sought temperature controllers which may be used in
+nuclear research and operational/production facilities. Amin Industrial Complex
+is owned or controlled by, or acts on
+behalf of, the DIO (E.37.A.6.).
+
+Amin Industrial Complex
+aka
+Amin Industrial Compound
+Amin Industrial Company
+
+Location: P.O. Box 91735-549, Mashad,
+Iran; Amin Industrial Estate, Khalage
+Rd., Seyedi District, Mashad, Iran;
+Kaveh Complex, Khalaj Rd., Seyedi St.,
+Mashad, Iran
+E.47.A.1. Ammunition and Metallurgy
+Industries Group (AMIG)
+aka
+Ammunition Industries
+Group
+E.29.I.2.
+
+23
+
+8
+
+Armament Industries Group
+(AIG)
+
+AMIG controls 7th of Tir (E.37.A.7.),
+which is designated for its role in Iran’s
+centrifuge programme. AMIG is in turn
+owned and controlled by the DIO
+(E.37.A.6.)
+Armament Industries Group manufacturers and services a variety of small arms
+and light weapons, including large- and
+medium-calibre guns and related technology. AIG conducts the majority of its
+procurement activity through Hadid
+Industries Complex.
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 18 juin 2010, en vigueur depuis le
+23 juin 2010 (RO 2010 2879).
+
+946.231.143.6
+
+Mesures à l'encontre de la République d'Iran
+
+Numéro de
+référence de
+l’ONU
+
+Nom
+
+Information d’identification
+
+Location: Sepah Islam Road, Karaj
+Special Road Km 10, Iran; Pasdaran
+Ave., P.O. Box 19585/777, Tehran, Iran
+E.37.A.1. Atomic Energy Organisation
 of Iran (AEOI)
+E.47.A.8. Bank Sepah
+Bank Sepah International
 
-2
+Bank Sepah provides support for the AIO
+and subordinates, including SHIG
+(E.37.B.1.) and SBIG (E.37.B.2.).
 
-Mesbah Energy Company
+E.03.III.2. Barzagani Tejarat Tavanmad Subsidiary of Saccal System companies.
+Saccal companies
+This company tried to purchase sensitive
+goods for an entity listed in resolution
+1737 (2006).
+E.47.A.7. Cruise Missile Industry
+Group
+aka
 
-Provider for A40 research reactor Arak
+Production and development of cruise
+missiles. Responsible for naval missiles
+including cruise missiles
 
-3
-
-Kala-Electric, aka
-Kalaye Electric
-
-Provider for PFEP Natanz
-
-4
-
-Pars Trash Company
-
-Involved in centrifuge programme,
-identified in IAEA reports
-
-5
-
-Farayand Technique
-
-Involved in centrifuge programme,
-identified in IAEA reports
-
-6
-
-Defence Industries Organisation
-(DIO)
+Naval Defence Missile
+Industry Group
+E.37.A.6. Defence Industries
+Organisation (DIO)
 
 Overarching MODAFL-controlled entity,
 some of whose subordinates have been
@@ -444,140 +511,41 @@ involved in the centrifuge programme
 making components, and in the missile
 programme
 
-7
+E.29.I.3.
 
-7th of Tir
+Defense Technology and Science
+Research Center is owned or controlled
+by, or acts on behalf of, MODAFL,
+which oversees Iran’s defence R&D,
+production, maintenance, exports, and
+procurement.
 
-Subordinate of DIO, widely recognized as
-being directly involved in the nuclear
-programme
+Defense Technology and
+Science Research Center
+(DTSRC)
 
-8
+Location: Pasdaran Ave, PO Box
+19585/777, Tehran, Iran
+E.29.I.4.
 
-Shahid Hemmat Industrial Group
-(SHIG)
+Doostan International
+Company (DICO)
 
-Subordinate entity of AIO
+E.03.III.3. Electro Sanam Company
+(E. S. Co./E. X. Co.)
 
-9
-
-Shahid Bagheri Industrial Group
-(SBIG)
-
-Subordinate entity of AIO
-
-10 Fajr Industrial Group
-
-Formerly Instrumentation Factory Plant,
-subordinate entity of AIO
-
-11 Ammunition and Metallurgy
-Industries Group (AMIG), aka
-Ammunition Industries Group
-
-AMIG controls 7th of Tir, which is
-designated for its role in Iran’s centrifuge
-programme. AMIG is in turn owned and
-controlled by DIO
-
-23
-
-8
-
-Nouvelle teneur selon le ch. II de l’O du 23 avril 2008 (RO 2008 1821).
-
-946.231.143.6
-
-Mesures à l'encontre de la République d'Iran
-
-Nom
-
-Information d’identification
-
-12 Esfahan Nuclear Fuel Research
-and Production Centre (NFRPC)
-and Esfahan Nuclear Technology
-Centre (ENTC)
-
-Parts of the AEOI’s Nuclear Fuel Production and Procurement Company, which is
-involved in enrichment-related activities
-
-13 Kavoshyar Company
-
-Subsidiary company of AEOI, which has
-sought glass fibres, vacuum chamber
-furnaces and laboratory equipment for
-Iran’s nuclear programme
-
-14 Parchin Chemical Industries
-
-Branch of DIO, which produces
-ammunition, explosives, as well as solid
-propellants for rockets and missiles
-
-15 Karaj Nuclear Research Centre
-
-Part of AEOI’s research division
-
-16 Novin Energy Company,
-aka Pars Novin
-
-Operates within AEOI and has transferred
-funds on behalf of AEOI to entities
-associated with Iran’s nuclear programme
-
-17 Cruise Missile Industry Group,
-aka Naval Defence Missile
-Industry Group
-
-Production and development of cruise
-missiles. Responsible for naval missiles
-including cruise missiles
-
-18 Bank Sepah and Bank Sepah Inter- Bank Sepah provides support for AIO and
-national
-subordinates, including SHIG and SBIG
-19 Sanam Industrial Group
-
-Subordinate to AIO, which has purchased
-equipment on AIO’s behalf for the missile
-programme
-
-20 Ya Mahdi Industries Group
-
-Subordinate to AIO, which is involved in
-international purchases of missile
-equipment
-
-21 Qods Aeronautics Industries
-
-Produces unmanned aerial vehicles
-(UAVs), parachutes, paragliders,
-paramotors, etc. Iranian Revolutionary
-Guard Corps (IRGC) has boasted of using
-these products as part of its asymmetric
-warfare doctrine
-
-22 Pars Aviation Services Company
-
-Maintains various aircraft including
-MI-171, used by IRGC Air Force
-
-23 Sho’a’ Aviation
-
-Produces micro-lights which IRGC has
-claimed it is using as part of its asymmetric
-warfare doctrine
-
-24 Abzar Boresh Kaveh Co.
-(BK Co.)
-
-Involved in the production of centrifuge
-components
+Doostan International Company supplies
+elements to Iran’s ballistic missile program.
+AIO front-company, involved in the
+ballistic missile programme
 
 9
 
 946.231.143.6
+
+Numéro de
+référence de
+l’ONU
 
 Nom
 
@@ -585,73 +553,66 @@ Commerce extérieur
 
 Information d’identification
 
-25 Barzagani Tejarat Tavanmad
-Saccal companies
+Parts of the AEOI (E.37.A.1.) Nuclear
+Fuel Production and Procurement Company, which is involved in enrichmentEsfahan Nuclear Technology related activities.
+Centre (ENTC)
 
-Subsidiary of Saccal System companies.
-This company tried to purchase sensitive
-goods for an entity listed in resolution 1737
-(2006)
+E.47.A.2. Esfahan Nuclear Fuel
+Research and Production
+Centre (NFRPC)
 
-26 Electro Sanam Company (E. S.
-Co./E. X. Co.)
-
-AIO front-company, involved in the
-ballistic missile programme
-
-27 Ettehad Technical Group
+E.03.III.4. Ettehad Technical Group
 
 AIO front-company, involved in the
 ballistic missile programme
 
-28 Industrial Factories of Precision
-(IFP) Machinery, aka
-Instrumentation Factories Plant
+E.37.B.3. Fajr Industrial Group
 
-Used by AIO for some acquisition attempts
+Formerly Instrumentation Factory Plant,
+subordinate entity of AIO
 
-29 Jabber Ibn Hayan
+E.29.I.5.
 
-AEOI laboratory involved in fuel-cycle
-activities
+Farasakht Industries is owned or controlled by, or act on behalf of, the Iran Aircraft Manufacturing Company, which in
+turn is owned or controlled by
+MODAFL.
 
-30 Joza Industrial Co.
+Farasakht Industries
 
-AIO front-company, involved in the
-ballistic missile programme
+Location: P.O. Box 83145-311, Kilometer 28, Esfahan-Tehran Freeway, Shahin
+Shahr, Esfahan, Iran
+E.37.A.5. Farayand Technique
 
-31 Khorasan Metallurgy Industries
+Involved in centrifuge programme,
+identified in IAEA reports
 
-Subsidiary of the Ammunition Industries
-Group (AMIG) which depends on DIO.
-Involved in the production of centrifuges
-components
+E.29.II.1. Fater (or Faater) Institute
 
-32 Niru Battery Manufacturing
-Company
+Khatam al-Anbiya (E.29.II.7.) subsidiary. Fater has worked with foreign suppliers, likely on behalf of other Khatam
+al-Anbiya companies on IRGC projects
+in Iran.
 
-Subsidiary of the DIO. Its role is to manufacture power units for the Iranian military
-including missile systems
+E.29.I.6.
 
-33 Pishgam (Pioneer) Energy
-Industries
+First East Export Bank (P.L.C.) is owned
+or controlled by, or acts on behalf of,
+Bank Mellat. Over the last seven years,
+Bank Mellat has facilitated hundreds of
+millions of dollars in transactions for
+Iranian nuclear, missile, and defense
+entities.
 
-Has participated in construction of the
-Uranium Conversion Facility at Esfahan
+First East Export Bank
+(P.L.C.)
 
-34 Safety Equipment Procurement
-(SEP)
-
-AIO front-company, involved in the
-ballistic missile programme
-
-35 TAMAS Company
-
-Involved in enrichment-related activities.
-TAMAS is the overarching body, under
-which four subsidiaries have been established, including one for uranium extraction
-to concentration and another in charge of
-uranium processing, enrichment and waste.
+Location: Unit Level 10 (B1), Main
+Office Tower, Financial Park Labuan,
+Jalan Merdeka, 87000 WP Labuan,
+Malaysia; Business Registration Number
+LL06889 (Malaysia)
+E.29.II.2. Gharagahe Sazandegi Ghaem Gharagahe Sazandegi Ghaem is owned
+or controlled by Khatam al-Anbiya
+(E.29.II.7.).
 
 10
 
@@ -659,9 +620,539 @@ uranium processing, enrichment and waste.
 
 Mesures à l'encontre de la République d'Iran
 
-B. Personnes physiques
+Numéro de
+référence de
+l’ONU
 
-1
+Nom
+
+Information d’identification
+
+E.29.II.3. Ghorb Karbala
+
+Ghorb Karbala is owned or controlled by
+Khatam al-Anbiya (E.29.II.7.).
+
+E.29.II.4. Ghorb Nooh
+
+Ghorb Nooh is owned or controlled by
+Khatam al-Anbiya (E.29.II.7.).
+
+E.29.II.5. Hara Company
+
+Hara Company is owned or controlled by
+Ghorb Nooh (E.29.II.4.).
+
+E.29.II.6. Imensazan Consultant
+Engineers Institute
+
+Owned or controlled by, or acts on behalf
+of, Khatam al-Anbiya (E.29.II.7.)
+
+E.03.III.5. Industrial Factories of
+Precision (IFP) Machinery
+
+Used by AIO for some acquisition
+attempts
+
+aka
+Instrumentation Factories
+Plant
+E.29.III.1. Irano Hind Shipping
+Company
+
+Entity owned, controlled, or acting on
+behalf of the Islamic Republic of Iran
+Shipping Lines (IRISL)
+Location: 18 Mehrshad Street, Sadaghat
+Street, Opposite of Park Mellat,
+Vali-e-Asr Ave., Tehran, Iran; 265,
+Next to Mehrshad, Sedaghat St.,
+Opposite of Mellat Park, Vali Asr Ave.,
+Tehran 1A001, Iran
+
+E.29.III.2. IRISL Benelux NV
+
+Entity owned, controlled, or acting on
+behalf of the Islamic Republic of Iran
+Shipping Lines (IRISL)
+Location: Noorderlaan 139, B-2030,
+Antwerp, Belgium; V.A.T. Number
+BE480224531 (Belgium)
+
+E.03.III.6. Jabber Ibn Hayan
+
+AEOI (E.37.A.1.) laboratory involved in
+fuel-cycle activities
+
+E.03.III.7. Joza Industrial Co.
+
+AIO front-company, involved in the
+ballistic missile programme
+
+E.37.A.3. Kala-Electric
+
+Provider for PFEP Natanz
+
+aka
+Kalaye Electric
+E.47.A.5. Karaj Nuclear Research
+Centre
+
+Part of AEOI’s (E.37.A.1.) research
+division
+
+11
+
+946.231.143.6
+
+Commerce extérieur
+
+Numéro de
+référence de
+l’ONU
+
+Nom
+
+Information d’identification
+
+E.29.I.7.
+
+Kaveh Cutting Tools
+Company
+
+Kaveh Cutting Tools Company is owned
+or controlled by, or acts on behalf of, the
+DIO (E.37.A.6.).
+Location: 3rd Km of Khalaj Road,
+Seyyedi Street, Mashad 91638, Iran; Km
+4 of Khalaj Road, End of Seyedi Street,
+Mashad, Iran; P.O. Box 91735-549,
+Mashad, Iran; Khalaj Rd., End of
+Seyyedi Alley, Mashad, Iran; Moqan St.,
+Pasdaran St., Pasdaran Cross Rd.,
+Tehran, Iran
+
+E.47.A.3. Kavoshyar Company
+
+Subsidiary company of AEOI
+(E.37.A.1.), which has sought glass
+fibres, vacuum chamber furnaces and
+laboratory equipment for Iran’s nuclear
+programme
+
+E.29.II.7. Khatam al-Anbiya
+Construction Headquarters
+(KAA)
+
+Khatam al-Anbiya Construction Headquarters is an IRGC-owned company
+involved in large scale civil and military
+construction projects and other engineering activities. It undertakes a significant
+amount of work on Passive Defense
+Organization projects. In particular,
+KAA subsidiaries were heavily involved
+in the construction of the uranium
+enrichment site at Qom/Fordow.
+
+E.03.III.8. Khorasan Metallurgy
+Industries
+
+Subsidiary of AMIG (E.47.A.1.) which
+depends on DIO. Involved in the production of centrifuges components
+
+E.29.I.8.
+
+M. Babaie Industries is subordinate to
+Shahid Ahmad Kazemi Industries Group
+(formally the Air Defense Missile Industries Group) of AIO.
+
+M. Babaie Industries
+
+Location: P.O. Box 16535-76, Tehran,
+16548, Iran
+E.29.II.8. Makin
+
+12
+
+Makin is owned or controlled by or
+acting on behalf of Khatam al-Anbiya
+(E.29.II.7.), and is a subsidiary of
+Khatam al-Anbiya.
+
+946.231.143.6
+
+Mesures à l'encontre de la République d'Iran
+
+Numéro de
+référence de
+l’ONU
+
+Nom
+
+Information d’identification
+
+E.29.I.9.
+
+Malek Ashtar University
+
+A subordinate of the DTRSC (E.29.I.3.)
+within MODAFL. This includes research
+groups previously falling under the
+Physics Research Center (PHRC). IAEA
+inspectors have not been allowed to
+interview staff or see documents under
+the control of this organization to resolve
+the outstanding issue of the possible
+military dimension to Iran’s nuclear
+program.
+Location: Corner of Imam Ali Highway
+and Babaei Highway, Tehran, Iran
+
+E.37.A.2. Mesbah Energy Company
+
+Provider for A40 research reactor Arak
+
+E.29.I.10. Ministry of Defense Logistics Ministry of Defense Logistics Export
+Export (MODLEX)
+sells Iranian-produced arms to customers
+around the world in contravention of
+resolution 1747 (2007), which prohibits
+Iran from selling arms or related materiel.
+Location: PO Box 16315-189, Tehran,
+Iran; located on the west side of Dabestan Street, Abbas Abad District, Tehran,
+Iran
+E.29.I.11. Mizan Machinery
+Manufacturing (3M)
+aka
+3MG
+
+Mizan Machinery Manufacturing is
+owned or controlled by, or acts on behalf
+of, SHIG (E.37.B.1.).
+Location: P.O. Box 16595-365, Tehran,
+Iran
+
+E.29.I.12. Modern Industries Technique Modern Industries Technique Company
+Company (MITEC)
+is responsible for design and construction
+of the IR-40 heavy water reactor in Arak.
+aka
+MITEC has spearheaded procurement for
+Rahkar Company
+the construction of the IR-40 heavy water
+reactor.
+Rahkar Industries
+Rahkar Sanaye Company
+
+Location: Arak, Iran
+
+Rahkar Sanaye Novin
+E.03.III.9. Niru Battery Manufacturing
+Company
+
+Subsidiary of the DIO (E.37.A.6.). Its
+role is to manufacture power units for the
+Iranian military including missile systems.
+13
+
+946.231.143.6
+
+Numéro de
+référence de
+l’ONU
+
+Nom
+
+E.47.A.6. Novin Energy Company
+aka
+Pars Novin
+E.29.I.13. Nuclear Research Center for
+Agriculture and Medicine
+(NFRPC)
+aka
+Center for Agricultural
+Research and Nuclear
+Medicine
+Karaji Agricultural and
+Medical Research Center
+
+Commerce extérieur
+
+Information d’identification
+
+Operates within AEOI (E.37.A.1.) and
+has transferred funds on behalf of AEOI
+to entities associated with Iran’s nuclear
+programme.
+The Nuclear Research Center for Agriculture and Medicine is a large research
+component of the AEOI (E.37.A.1.). The
+NFRPC is AEOI’s center for the development of nuclear fuel and is involved
+in enrichment-related activities.
+Location: P.O. Box 31585-4395, Karaj,
+Iran
+
+E.29.II.9. Omran Sahel
+
+Omran Sahel is owned or controlled by
+Ghorb Nooh (E.29.II.4.).
+
+E.29.II.10. Oriental Oil Kish
+
+Oriental Oil Kish is owned or controlled
+by or acting on behalf of Khatam
+al-Anbiya (E.29.II.7.).
+
+E.47.A.4. Parchin Chemical Industries
+
+Branch of DIO (E.37.A.6.), which produces ammunition, explosives, as well as
+solid propellants for rockets and missiles
+
+E.47.B.2. Pars Aviation Services
+Company
+
+Maintains various aircraft including
+MI-171, used by IRGC Air Force
+
+E.37.A.4. Pars Trash Company
+
+Involved in centrifuge programme,
+identified in IAEA reports
+
+E.29.I.14. Pejman Industrial Services
+Corporation
+
+Pejman Industrial Services Corporation
+is owned or controlled by, or acts on
+behalf of, SBIG (E.37.B.2.).
+Location: P.O. Box 16785-195, Tehran,
+Iran
+
+E.03.III.10. Pishgam (Pioneer) Energy
+Industries
+
+14
+
+Has participated in construction of the
+Uranium Conversion Facility at Esfahan
+
+946.231.143.6
+
+Mesures à l'encontre de la République d'Iran
+
+Numéro de
+référence de
+l’ONU
+
+Nom
+
+Information d’identification
+
+E.47.B.1. Qods Aeronautics Industries
+
+Produces unmanned aerial vehicles
+(UAVs), parachutes, paragliders, paramotors, etc. Iranian Revolutionary Guard
+Corps (IRGC) has boasted of using these
+products as part of its asymmetric
+warfare doctrine.
+
+E.29.II.11. Rah Sahel
+
+Rah Sahel is owned or controlled by or
+acting on behalf of Khatam al-Anbiya
+(E.29.II.7.).
+
+E.29.II.12. Rahab Engineering Institute
+
+Rahab is owned or controlled by or
+acting on behalf of Khatam al-Anbiya
+(E.29.II.7.), and is a subsidiary of
+Khatam al-Anbiya.
+
+E.29.I.15. Sabalan Company
+
+Sabalan is a cover name for SHIG
+(E.37.B.1.).
+Location: Damavand Tehran Highway,
+Tehran, Iran
+
+E.03.III.11. Safety Equipment
+Procurement (SEP)
+
+AIO front-company, involved in the
+ballistic missile programme
+
+E.29.I.16. Sahand Aluminum Parts
+Industrial Company
+(SAPICO)
+
+SAPICO is a cover name for SHIG
+(E.37.B.1.).
+
+E.29.II.13. Sahel Consultant Engineers
+
+Sahel Consultant Engineers is owned or
+controlled by Ghorb Nooh (E.29.II.4.).
+
+E.47.A.9. Sanam Industrial Group
+
+Subordinate to AIO, which has purchased equipment on AIO’s behalf for the
+missile programme
+
+E.29.II.14. Sepanir
+
+Sepanir is owned or controlled by or
+acting on behalf of Khatam al-Anbiya
+(E.29.II.7.).
+
+E.29.II.15. Sepasad Engineering
+Company
+
+Sepasad Engineering Company is owned
+or controlled by or acting on behalf of
+Khatam al-Anbiya (E.29.II.7.).
+
+E.37.B.2. Shahid Bagheri Industrial
+Group (SBIG)
+
+Subordinate entity of AIO
+
+E.37.B.1. Shahid Hemmat Industrial
+Group (SHIG)
+
+Subordinate entity of AIO
+
+Location: Damavand Tehran Highway,
+Tehran, Iran
+
+15
+
+946.231.143.6
+
+Numéro de
+référence de
+l’ONU
+
+Nom
+
+Commerce extérieur
+
+Information d’identification
+
+E.29.I.17. Shahid Karrazi Industries
+
+Shahid Karrazi Industries is owned or
+controlled by, or act on behalf of, SBIG
+(E.37.B.2.).
+
+E.29.I.18. Shahid Satarri Industries
+
+Shahid Sattari Industries is owned or
+controlled by, or acts on behalf of, SBIG
+(E.37.B.2.).
+
+Location: Tehran, Iran
+aka
+Shahid Sattari Group
+Equipment Industries
+E.29.I.19. Shahid Sayyade Shirazi
+Industries (SSSI)
+
+Location: Southeast Tehran, Iran
+Shahid Sayyade Shirazi Industries is
+owned or controlled by, or acts on behalf
+of, the DIO (E.37.A.6.).
+Location: Next To Nirou Battery Mfg.
+Co, Shahid Babaii Expressway, Nobonyad Square, Tehran, Iran; Pasdaran St.,
+P.O. Box 16765, Tehran 1835, Iran;
+Babaei Highway, Next to Niru M.F.G,
+Tehran, Iran
+
+E.47.B.3. Sho’a’ Aviation
+
+Produces micro-lights which IRGC has
+claimed it is using as part of its asymmetric warfare doctrine
+
+E.29.III.3. South Shipping Line Iran
+(SSL)
+
+Entity owned, controlled, or acting on
+behalf of the Islamic Republic of Iran
+Shipping Lines (IRISL)
+Location: Apt. No. 7, 3rd Floor, No. 2,
+4th Alley, Gandi Ave., Tehran, Iran;
+Qaem Magham Farahani St., Tehran,
+Iran
+
+E.29.I.20. Special Industries Group
+(SIG)
+
+Special Industries Group is a subordinate
+of DIO (E.37.A.6.).
+Location: Pasdaran Avenue, PO Box
+19585/777, Tehran, Iran
+
+E.03.III.12. TAMAS Company
+
+16
+
+Involved in enrichment-related activities.
+TAMAS is the overarching body, under
+which four subsidiaries have been established, including one for uranium
+extraction to concentration and another
+in charge of uranium processing, enrichment and waste.
+
+946.231.143.6
+
+Mesures à l'encontre de la République d'Iran
+
+Numéro de
+référence de
+l’ONU
+
+Nom
+
+Information d’identification
+
+E.29.I.21. Tiz Pars
+
+Tiz Pars is a cover name for SHIG
+(E.37.B.1.). Between April and July
+2007, Tiz Pars attempted to procure a
+five axis laser welding and cutting
+machine, which could make a material
+contribution to Iran’s missile program,
+on behalf of SHIG.
+Location: Damavand Tehran Highway,
+Tehran, Iran
+
+E.47.A.10. Ya Mahdi Industries Group
+
+Subordinate to AIO, which is involved in
+international purchases of missile equipment
+
+E.29.I.22. Yazd Metallurgy Industries
+(YMI)
+
+Yazd Metallurgy Industries is a subordinate of DIO (E.37.A.6.).
+
+aka
+Yazd Ammunition
+Manufacturing and
+Metallurgy Industries
+Directorate of Yazd
+Ammunition and Metallurgy
+Industries
+
+Location: Pasdaran Avenue, Next To
+Telecommunication Industry, Tehran
+16588, Iran; Postal Box 89195/878,
+Yazd, Iran; P.O. Box 89195-678, Yazd,
+Iran; Km 5 of Taft Road, Yazd, Iran
+
+B. Personnes physiques
+Numéro de
+référence de
+l’ONU
 
 Nom
 
@@ -669,14 +1160,41 @@ Prénom
 
 Information d’identification
 
-Qannadi
+I.47.C.1.
 
-Mohammad
+Abbasi-Davani
 
-AEOI Vice President for Research &
-Development
+Fereidoun
 
-2
+Senior MODAFL scientist with links
+to the Institute of Applied Physics,
+working closely with Mohsen Fakhrizadeh-Mahabadi (I.47.C.2.)
+
+I.37.C.3.
+
+Agha-Jani
+
+Dawood
+
+Head of the PFEP Natanz
+
+I.47.D.2.
+
+Ahmadian
+
+Ali Akbar
+
+Vice Admiral, Chief of IRGC Joint
+Staff
+
+I.03.I.1.
+
+Alai
+
+Amir Moayyed Involved in managing the assembly
+and engineering of centrifuges
+
+I.37.C.2.
 
 Asgarpour
 
@@ -684,322 +1202,408 @@ Behman
 
 Operational Manager (Arak)
 
-3
+17
 
-Agha-Jani
+946.231.143.6
 
-Dawood
+Commerce extérieur
 
-Head of the PFEP (Natanz)
+Numéro de
+référence de
+l’ONU
 
-4
+Nom
 
-Monajemi
+Prénom
 
-Ehsan
+Information d’identification
 
-Construction Project Manager (Natanz)
+I.03.I.2.
 
-5
+Ashiani
+
+Mohammad
+Fedai
+
+Involved in the production of ammonium uranyl carbonate and management of the Natanz enrichment
+complex
+
+I.03.I.3.
+
+Ashtiani
+
+Abbas Rezaee
+
+A senior official at the AEOI
+(E.37.A.1.) Office of Exploration and
+Mining Affairs
+
+I.37.D.4.
+
+Bahmanyar
+
+Bahmanyar
+Morteza
+
+Head of Finance & Budget Dept,
+AIO
+
+I.03.I.4.
+
+Bakhtiar
+
+Haleh
+
+Involved in the production of magnesium at a concentration of 99.9 %
+
+I.03.I.5.
+
+Behzad
+
+Morteza
+
+Involved in making centrifuge components
+
+I.37.D.2.
+
+Dastjerdi
+
+Ahmad Vahid
+
+I.47.C.8.
+
+Derakhshandeh Ahmad
+
+Chairman and Managing Director of
+Bank Sepah (E.47.A.8.), which
+provides support for the AIO and
+subordinates, including SHIG
+(E.37.B.1.) and SBIG (E.37.B.2.)
+
+I.03.I.6.
+
+Eslami
+
+Mohammad
+
+Dr., Head of Defence Industries
+Training and Research Institute
+
+I.37.D.3.
+
+Esmaeli
+
+Reza-Gholi
+
+Head of Trade & International
+Affairs Dept, AIO
+
+I.47.C.2.
+
+FakhrizadehMahabadi
+
+Mohsen
+
+Senior MODAFL scientist and former head of the Physics Research
+Centre (PHRC). The IAEA have
+asked to interview him about the
+activities of the PHRC over the
+period he was head but Iran has
+refused.
+
+I.47.D.5.
+
+Hejazi
+
+Mohammad
+
+Brigadier General, Commander of
+Bassij resistance force
+
+I.47.C.5.
+
+Hojati
+
+Mohsen
+
+Head of Fajr Industrial Group
+(E.37.B.3.), which is designated for
+its role in the ballistic missile programme
+
+I.03.I.7.
+
+Hosseini
+
+Seyyed Hussein AEOI (E.37.A.1.) official involved in
+the heavy water research reactor
+project at Arak
+
+18
+
+Head of the AIO
+
+946.231.143.6
+
+Mesures à l'encontre de la République d'Iran
+
+Numéro de
+référence de
+l’ONU
+
+Nom
+
+Prénom
+
+Information d’identification
+
+I.47.C.6.
+
+Ketabachi
+
+Mehrdada
+Akhlaghi
+
+Head of SBIG (E.37.B.2.), which is
+designated for its role in the ballistic
+missile programme
+
+I.37.C.6.
+
+Leilabadi
+
+Ali Hajinia
+
+Director General of Mesbah Energy
+Company
+
+I.47.C.7.
+
+Maleki
+
+Naser
+
+Head of SHIG (E.37.B.1.), which is
+designated for its role in Iran’s ballistic missile programme. Naser Maleki
+is also a MODAFL official overseeing work on the Shahab-3 ballistic
+missile programme. The Shahab-3 is
+Iran’s long range ballistic missile
+currently in service.
+
+I.03.I.9.
+
+Mohajerani
+
+Hamid-Reza
+
+Involved in production management
+at the Uranium Conversion Facility
+(UCF) at Esfahan
+
+I.37.C.5.
 
 Mohammadi
 
 Jafar
 
-Technical Adviser to the AEOI (in charge
-of managing the production of valves for
-centrifuges)
+Technical Adviser to the AEOI
+(E.37.A.1.), in charge of managing
+the production of valves for centrifuges
 
-6
+I.37.C.4.
 
-Hajinia
-Leilabadi
+Monajemi
 
-Ali
+Ehsan
 
-Director General of Mesbah Energy
-Company
+Construction Project Manager,
+Natanz
 
-7
+I.03.I.10.
+
+Naqdi
+
+Mohammad
+Reza
+
+Brigadier-General, former Deputy
+Chief of Armed Forces General Staff
+for Logistics and Industrial Research/
+Head of State Anti-Smuggling Headquarters, engaged in efforts to get
+round the sanctions imposed by
+resolutions 1737 (2006) and 1747
+(2007)
+
+I.37.C.7.
 
 Nejad Nouri
 
 Mohammad
 Mehdi
 
-Lt Gen, Rector of Malek Ashtar University
-of Defence Technology (chemistry dept,
-affiliated to MODAFL, has conducted
-experiments on beryllium)
+Lt Gen, Rector of Malek Ashtar
+University of Defence Technology,
+chemistry dept, affiliated to
+MODALF, has conducted experiments on beryllium
 
-8
+I.03.I.11.
 
-Salimi
+Nobari
 
-Hosein
+Houshang
 
-Gen, Commander of the Air Force, IRGC
-(Pasdaran)
+Involved in the management of the
+Natanz enrichment complex
 
-9
+I.37.C.1.
 
-Vahid Dastjerdi Ahmad
+Qannadi
 
-Head of the AIO
+Mohammad
 
-10 Esmaeli
+AEOI (E.37.A.1.) Vice President for
+Research & Development
 
-Reza-Gholi
+19
 
-Head of Trade & International Affairs
-Dept, AIO
+946.231.143.6
 
-11 Bahmanyar
+Commerce extérieur
 
-Bahmanyar
+Numéro de
+référence de
+l’ONU
+
+Nom
+
+Prénom
+
+Information d’identification
+
+I.47.C.4.
+
+Rahimi
+
+Amir
+
+Head of Esfahan Nuclear Fuel
+Research and Production Center
+(E.47.A.2.), which is part of the
+AEOI’s Nuclear Fuel Production and
+Procurement Company, which is
+involved in enrichment-related
+activities
+
+I.29.I.1.
+
+Rahiqi
+
+Javad
+
+Head of the AEOI Esfahan Nuclear
+Technology Center (E.47.A.2.)
+Date of birth: 24 April 1954
+Place of birth: Mashad
+
+I.03.I.12.
+
+Rashidi
+
+Abbas
+
+Involved in enrichment work at
+Natanz
+
+I.47.D.1.
+
+Rezaie
+
 Morteza
 
-Head of Finance & Budget Dept, AIO
+Brigadier General, Deputy Commander of IRGC
 
-12 Rahim Safavi
+I.03.I.8.
 
-Yahya
+Sabet
+
+M. Javad Karimi Head of Novin Energy Company
+(E.47.A.6.)
+
+I.47.D.4.
+
+Safari
+
+Morteza
+
+Rear Admiral, Commander of IRGC
+Navy
+
+I.37.E.1.
+
+Safavi
+
+Yahya Rahim
 
 Maj Gen, Commander, IRGC (Pasdaran)
 
-13 Abbasi-Davani
+I.47.C.3.
 
-Fereidoun
-
-Senior MODAFL scientist with links to the
-Institute of Applied Physics, working
-closely with Mohsen FakhrizadehMahabadi, designated below
-
-14 FakhrizadehMahabadi
-
-Mohsen
-
-Senior MODAFL scientist and former head
-of the Physics Research Centre (PHRC).
-The IAEA have asked to interview him
-about the activities of the PHRC over the
-period he was head but Iran has refused
-
-15 Safdari
+Safdari
 
 Seyed Jaber
 
 Manager of the Natanz Enrichment
 Facilities
 
-16 Rahimi
+I.37.D.1.
 
-Amir
+Salimi
 
-Head of Esfahan NFRPC, which is part of
-the AEOI’s Nuclear Fuel Production and
-Procurement Company, which is involved
-in enrichment-related activities
-11
+Hosein
 
-946.231.143.6
+General, Commander of the Air
+Force, IRGC (Pasdaran)
 
-Commerce extérieur
+I.47.D.6.
 
-Nom
-
-Prénom
-
-Information d’identification
-
-17 Hojati
-
-Mohsen
-
-Head of Fajr Industrial Group, which is
-designated for its role in the ballistic
-missile programme
-
-18 Akhlaghi
-Ketabachi
-
-Mehrdada
-
-Head of SBIG, which is designated for its
-role in the ballistic missile programme
-
-19 Maleki
-
-Naser
-
-Head of SHIG, which is designated for its
-role in Iran’s ballistic missile programme.
-Naser Maleki is also a MODAFL official
-overseeing work on the Shahab-3 ballistic
-missile programme. The Shahab-3 is Iran’s
-long range ballistic missile currently in
-service.
-
-20 Derakhshandeh
-
-Ahmad
-
-Chairman and Managing Director of Bank
-Sepah, which provides support for the AIO
-and subordinates, including SHIG and
-SBIG
-
-21 Rezaie
-
-Morteza
-
-Brigadier General, Deputy Commander of
-IRGC
-
-22 Ahmadian
-
-Ali Akbar
-
-Vice Admiral, Chief of IRGC Joint Staff
-
-23 Zahedi
-
-Mohammad
-Reza
-
-Brigadier General, Commander of IRGC
-Ground Forces
-
-24 Safari
-
-Morteza
-
-Rear Admiral, Commander of IRGC Navy
-
-25 Hejazi
-
-Mohammad
-
-Brigadier General, Commander of Bassij
-resistance force
-
-26 Soleimani
+Soleimani
 
 Qasem
 
-Brigadier General, Commander of Qods
-force
+Brigadier General, Commander of
+Qods force
 
-27 Zolqadr
+I.03.I.13.
 
-n/a
+Soleymani
 
-General, IRGC officer, Deputy Interior
-Minister for Security Affairs
+Ghasem
 
-28 Moayyed Alai
+Director of Uranium Mining Operations at the Saghand Uranium Mine
 
-Amir
+I.47.D.3.
 
-Involved in managing the assembly and
-engineering of centrifuges
-
-29 Fedai Ashiani
-
-Mohammad
-
-Involved in the production of ammonium
-uranyl carbonate and management of the
-Natanz enrichment complex
-
-30 Rezaee Ashtiani Abbas
-
-A senior official at the AEOI Office of
-Exploration and Mining Affairs
-
-31 Bakhtiar
-
-Haleh
-
-Involved in the production of magnesium at
-a concentration of 99.9 %
-
-32 Behzad
-
-Morteza
-
-Involved in making centrifuge components
-
-12
-
-946.231.143.6
-
-Mesures à l'encontre de la République d'Iran
-
-Nom
-
-Prénom
-
-Information d’identification
-
-33 Eslami
-
-Mohammad
-
-Dr., Head of Defence Industries Training
-and Research Institute
-
-34 Hosseini
-
-Seyyed Hussein AEOI official involved in the heavy water
-research reactor project at Arak
-
-35 Karimi Sabet
-
-M. Javad
-
-Head of Novin Energy Company, which is
-designated under resolution 1747 (2007)
-
-36 Mohajerani
-
-Hamid-Reza
-
-Involved in production management at the
-Uranium Conversion Facility (UCF) at
-Esfahan
-
-37 Naqdi
+Zahedi
 
 Mohammad
 Reza
 
-Brigadier-General, former Deputy Chief of
-Armed Forces General Staff for Logistics
-and Industrial Research/Head of State AntiSmuggling Headquarters, engaged in
-efforts to get round the sanctions imposed
-by resolutions 1737 (2006) and 1747
-(2007)
+Brigadier General, Commander of
+IRGC Ground Forces
 
-38 Nobari
+I.47.D.7.
 
-Houshang
+Zolqadr
 
-Involved in the management of the Natanz
-enrichment complex
+MohammadBaqer
 
-39 Rashidi
+General, IRGC officer, Deputy
+Interior Minister for Security Affairs
 
-Abbas
+20
 
-Involved in enrichment work at Natanz
+Mesures à l'encontre de la République d'Iran
 
-40 Soleymani
-
-Ghasem
-
-Director of Uranium Mining Operations at
-the Saghand Uranium Mine
+946.231.143.6
 
 Abréviations:
 AEOI
@@ -1014,6 +1618,8 @@ PFEP
 PHRC
 SBIG
 SHIG
+UCF
+aka
 
 Atomic Energy Organisation of Iran
 Aerospace Industries Organisation
@@ -1021,40 +1627,29 @@ Ammunition and Metallurgy Industries Group, aka
 Ammunition Industries Group
 Defence Industries Organisation
 Esfahan Nuclear Technology Centre
-Iranian Revolutionary Guard Corps
+Islamic Revolutionary Guard Corps
 Ministry of Defence and Armed Forces Logistics
 Nuclear Fuel Research and Production Centre
 Pilot Fuel Enrichment Plant
 Physics Research Centre
 Shahid Bagheri Industrial Group
 Shahid Hemmat Industrial Group
-
-13
-
-946.231.143.6
-
-UCF
-aka
-n/a
-
-14
-
 Uranium Conversion Facility
 also known as
-not available
 
-Commerce extérieur
+21
 
 946.231.143.6
 
-Mesures à l'encontre de la République d'Iran
+Commerce extérieur
 
 Annexe 424
 (art. 3b, al. 1)
 
 Personnes physiques visées par les mesures prévues à l’art. 3b
-
-1
+Numéro de
+référence de
+l’ONU
 
 Nom
 
@@ -1062,14 +1657,42 @@ Prénom
 
 Information d’identification
 
-Qannadi
+I.47.C.1.
 
-Mohammad
+Abbasi-Davani
 
-AEOI Vice President for Research &
-Development
+Fereidoun
 
-2
+Senior MODAFL scientist with links
+to the Institute of Applied Physics,
+working closely with Mohsen
+Fakhrizadeh-Mahabadi (I.47.C.2.)
+
+I.37.C.3.
+
+Agha-Jani
+
+Dawood
+
+Head of the PFEP Natanz
+
+I.47.D.2.
+
+Ahmadian
+
+Ali Akbar
+
+Vice Admiral, Chief of IRGC Joint
+Staff
+
+I.03.I.1.
+
+Alai
+
+Amir Moayyed Involved in managing the assembly
+and engineering of centrifuges
+
+I.37.C.2.
 
 Asgarpour
 
@@ -1077,15 +1700,358 @@ Behman
 
 Operational Manager (Arak)
 
-3
+I.03.I.2.
 
-Agha-Jani
+Ashiani
 
-Dawood
+Mohammad
+Fedai
 
-Head of the PFEP (Natanz)
+Involved in the production of ammonium uranyl carbonate and management of the Natanz enrichment
+complex
 
-4
+I.03.I.3.
+
+Ashtiani
+
+Abbas Rezaee
+
+A senior official at the AEOI
+(E.37.A.1.) Office of Exploration and
+Mining Affairs
+
+I.37.D.4.
+
+Bahmanyar
+
+Bahmanyar
+Morteza
+
+Head of Finance & Budget Dept,
+AIO
+
+I.03.I.4.
+
+Bakhtiar
+
+Haleh
+
+Involved in the production of magnesium at a concentration of 99.9 %
+
+I.03.I.5.
+
+Behzad
+
+Morteza
+
+Involved in making centrifuge components
+
+I.37.D.2.
+
+Dastjerdi
+
+Ahmad Vahid
+
+I.47.C.8.
+
+Derakhshandeh Ahmad
+
+Chairman and Managing Director of
+Bank Sepah (E.47.A.8.), which
+provides support for the AIO and
+subordinates, including SHIG
+(E.37.B.1.) and SBIG (E.37.B.2.)
+
+I.03.I.6.
+
+Eslami
+
+Dr., Head of Defence Industries
+Training and Research Institute
+
+24
+
+22
+
+Mohammad
+
+Head of the AIO
+
+Introduite par le ch. III de l’O du 23 avril 2008 (RO 2008 1821). Nouvelle teneur selon le
+ch. I de l’O du DFE du 18 juin 2010, en vigueur depuis le 23 juin 2010 (RO 2010 2879).
+
+946.231.143.6
+
+Mesures à l'encontre de la République d'Iran
+
+Numéro de
+référence de
+l’ONU
+
+Nom
+
+Prénom
+
+Information d’identification
+
+I.37.D.3.
+
+Esmaeli
+
+Reza-Gholi
+
+Head of Trade & International
+Affairs Dept, AIO
+
+I.47.C.2.
+
+FakhrizadehMahabadi
+
+Mohsen
+
+Senior MODAFL scientist and former head of the Physics Research
+Centre (PHRC). The IAEA have
+asked to interview him about the
+activities of the PHRC over the
+period he was head but Iran has
+refused.
+
+I.47.D.5.
+
+Hejazi
+
+Mohammad
+
+Brigadier General, Commander of
+Bassij resistance force
+
+I.47.C.5.
+
+Hojati
+
+Mohsen
+
+Head of Fajr Industrial Group
+(E.37.B.3.), which is designated for
+its role in the ballistic missile programme
+
+I.03.I.7.
+
+Hosseini
+
+Seyyed Hussein AEOI (E.37.A.1.) official involved in
+the heavy water research reactor
+project at Arak
+
+I.47.C.6.
+
+Ketabachi
+
+Mehrdada
+Akhlaghi
+
+Head of SBIG (E.37.B.2.), which is
+designated for its role in the ballistic
+missile programme
+
+I.37.C.6.
+
+Leilabadi
+
+Ali Hajinia
+
+Director General of Mesbah Energy
+Company
+
+I.47.C.7.
+
+Maleki
+
+Naser
+
+Head of SHIG (E.37.B.1.), which is
+designated for its role in Iran’s ballistic missile programme. Naser Maleki
+is also a MODAFL official overseeing work on the Shahab-3 ballistic
+missile programme. The Shahab-3 is
+Iran’s long range ballistic missile
+currently in service.
+
+I.03.I.9.
+
+Mohajerani
+
+Hamid-Reza
+
+Involved in production management
+at the Uranium Conversion Facility
+(UCF) at Esfahan
+
+I.37.C.5.
+
+Mohammadi
+
+Jafar
+
+Technical Adviser to the AEOI
+(E.37.A.1.), in charge of managing
+the production of valves for centrifuges
+
+I.37.C.4.
+
+Monajemi
+
+Ehsan
+
+Construction Project Manager,
+Natanz
+23
+
+946.231.143.6
+
+Commerce extérieur
+
+Numéro de
+référence de
+l’ONU
+
+Nom
+
+Prénom
+
+Information d’identification
+
+I.03.I.10.
+
+Naqdi
+
+Mohammad
+Reza
+
+Brigadier-General, former Deputy
+Chief of Armed Forces General Staff
+for Logistics and Industrial Research/
+Head of State Anti-Smuggling Headquarters, engaged in efforts to get
+round the sanctions imposed by
+resolutions 1737 (2006) and 1747
+(2007)
+
+I.37.C.7.
+
+Nejad Nouri
+
+Mohammad
+Mehdi
+
+Lt Gen, Rector of Malek Ashtar
+University of Defence Technology,
+chemistry dept, affiliated to
+MODALF, has conducted experiments on beryllium
+
+I.03.I.11.
+
+Nobari
+
+Houshang
+
+Involved in the management of the
+Natanz enrichment complex
+
+I.37.C.1.
+
+Qannadi
+
+Mohammad
+
+AEOI (E.37.A.1.) Vice President for
+Research & Development
+
+I.47.C.4.
+
+Rahimi
+
+Amir
+
+Head of Esfahan Nuclear Fuel
+Research and Production Center
+(E.47.A.2.), which is part of the
+AEOI’s Nuclear Fuel Production and
+Procurement Company, which is
+involved in enrichment-related
+activities
+
+I.29.I.1.
+
+Rahiqi
+
+Javad
+
+Head of the AEOI Esfahan Nuclear
+Technology Center (E.47.A.2.)
+Date of birth: 24 April 1954
+Place of birth: Mashad
+
+I.03.I.12.
+
+Rashidi
+
+Abbas
+
+Involved in enrichment work at
+Natanz
+
+I.47.D.1.
+
+Rezaie
+
+Morteza
+
+Brigadier General, Deputy Commander of IRGC
+
+I.03.I.8.
+
+Sabet
+
+M. Javad
+Karimi
+
+Head of Novin Energy Company
+(E.47.A.6.)
+
+I.47.D.4.
+
+Safari
+
+Morteza
+
+Rear Admiral, Commander of IRGC
+Navy
+
+I.37.E.1.
+
+Safavi
+
+Yahya Rahim
+
+Maj Gen, Commander, IRGC
+(Pasdaran)
+
+24
+
+946.231.143.6
+
+Mesures à l'encontre de la République d'Iran
+
+Numéro de
+référence de
+l’ONU
+
+Nom
+
+Prénom
+
+Information d’identification
+
+I.47.C.3.
 
 Safdari
 
@@ -1094,31 +2060,73 @@ Seyed Jaber
 Manager of the Natanz Enrichment
 Facilities
 
-5
+I.37.D.1.
 
-Rahimi
+Salimi
 
-Amir
+Hosein
 
-Head of Esfahan NFRPC, which is part of
-the AEOI’s Nuclear Fuel Production and
-Procurement Company, which is involved
-in enrichment-related activities
+General, Commander of the Air
+Force, IRGC (Pasdaran)
+
+I.47.D.6.
+
+Soleimani
+
+Qasem
+
+Brigadier General, Commander of
+Qods force
+
+I.03.I.13.
+
+Soleymani
+
+Ghasem
+
+Director of Uranium Mining Operations at the Saghand Uranium Mine
+
+I.47.D.3.
+
+Zahedi
+
+Mohammad
+Reza
+
+Brigadier General, Commander of
+IRGC Ground Forces
+
+I.47.D.7.
+
+Zolqadr
+
+MohammadBaqer
+
+General, IRGC officer, Deputy
+Interior Minister for Security Affairs
 
 Abréviations:
 AEOI
-NFRPC
+AIO
+IRGC
+MODAFL
 PFEP
-
-24
+PHRC
+SBIG
+SHIG
+UCF
 
 Atomic Energy Organisation of Iran
-Nuclear Fuel Research and Production Centre
+Aerospace Industries Organisation
+Islamic Revolutionary Guard Corps
+Ministry of Defence and Armed Forces Logistics
 Pilot Fuel Enrichment Plant
+Physics Research Centre
+Shahid Bagheri Industrial Group
+Shahid Hemmat Industrial Group
+Uranium Conversion Facility
 
-Introduite par le ch. III de l’O du 23 avril 2008 (RO 2008 1821).
-
-15
+25
 
 946.231.143.6
 
@@ -1151,7 +2159,7 @@ worldwide, including Future Bank
 
 25
 
-16
+26
 
 Introduite par le ch. II de l’O du 27 août 2008, en vigueur depuis le 28 août 2008
 (RO 2008 4101).
