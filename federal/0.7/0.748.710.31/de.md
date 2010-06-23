@@ -4,8 +4,8 @@ sr: "0.748.710.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935"
 title: "Protokoll vom 24. Februar 1988 zur Bekämpfung widerrechtlicher gewalttätiger Handlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, in Ergänzung des am 23. September 1971 in Montreal beschlossenen Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt"
 lang: "de"
-version: "2006-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20060705/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20060705-de-pdf-a.pdf"
+version: "2010-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20100624/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20100624-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 19902
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Oktober 1990
 In Kraft getreten für die Schweiz am 8. November 1990
 
-(Stand am 25. Juli 2006)
+(Stand am 24. Juni 2010)
 
 Die Vertragsstaaten dieses Protokolls,
 in der Erwägung, dass widerrechtliche gewalttätige Handlungen, welche die Sicherheit von Personen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, gefährden oder zu gefährden geeignet sind oder eine Gefahr für den sicheren Betrieb
@@ -53,7 +53,7 @@ entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1990 1934
 3
-SR 0.748.710.3. Die in Art. II erwähnten Änd. sind eingefügt im genannten Übereink.
+SR 0.748.710.3
 
 1
 
@@ -61,14 +61,8 @@ SR 0.748.710.3. Die in Art. II erwähnten Änd. sind eingefügt im genannten Üb
 
 Luftfahrt
 
-Art. II
-(1) In Artikel 1 des Übereinkommens wird der folgende neue Absatz 1bis hinzugefügt:
+Art. II und III
 …4
-(2) In Artikel 1 Absatz 2 Buchstabe a des Übereinkommens werden nach den Worten «Absatz 1» die folgenden Worte eingefügt:
-…5
-Art. III
-In Artikel 5 des Übereinkommens wird der folgende Absatz 2bis hinzugefügt:
-…6
 Art. IV
 Dieses Protokoll liegt am 24. Februar 1988 in Montreal für die Teilnehmerstaaten
 der vom 9. bis 24. Februar 1988 in Montreal abgehaltenen Internationalen Luftrechtskonferenz zur Unterzeichnung auf. Nach dem 1. März 1988 liegt das Protokoll
@@ -83,30 +77,29 @@ Art. VI
 (1) Sobald zehn Unterzeichnerstaaten ihre Ratifikationsurkunden zu diesem Protokoll hinterlegt haben, tritt es zwischen diesen Staaten am dreissigsten Tag nach
 Hinterlegung der zehnten Ratifikationsurkunde in Kraft. Für jeden Staat, der seine
 Ratifikationsurkunde später hinterlegt, tritt es am dreissigsten Tag nach Hinterlegung seiner Ratifikationsurkunde in Kraft.
-
-4
-5
-6
-
-2
-
-Text eingefügt im genannten Übereink.
-Text eingefügt im genannten Übereink.
-Text eingefügt im genannten Übereink.
-
-Bekämpfung widerrechtlicher Handlungen gegen die
-Sicherheit der Zivilluftfahrt – Prot.
-
-0.748.710.31
-
-(2) Die Depositare lassen dieses Protokoll sogleich nach seinem Inkrafttreten gemäss Artikel 102 der Charta der Vereinten Nationen7 und gemäss Artikel 83 des
-Abkommens über die Internationale Zivilluftfahrt (Chicago, 1944)8 registrieren.
+(2) Die Depositare lassen dieses Protokoll sogleich nach seinem Inkrafttreten gemäss Artikel 102 der Charta der Vereinten Nationen5 und gemäss Artikel 83 des
+Abkommens über die Internationale Zivilluftfahrt (Chicago, 1944)6 registrieren.
 Art. VII
 (1) Dieses Protokoll steht nach seinem Inkrafttreten jedem Staat, der nicht Unterzeichnerstaat ist, zum Beitritt offen.
 (2) Ein Staat, der nicht Vertragsstaat des Übereinkommens ist, kann diesem Protokoll beitreten, wenn er gleichzeitig das Übereinkommen nach dessen Artikel 15
 ratifiziert oder ihm beitritt.
 (3) Die Beitrittsurkunden werden bei den Depositaren hinterlegt; der Beitritt wird
 am dreissigsten Tag nach der Hinterlegung wirksam.
+4
+5
+6
+
+2
+
+Die Änderungen können unter AS 1990 1935 konsultiert werden.
+SR 0.120
+SR 0.748.0
+
+Bekämpfung widerrechtlicher Handlungen gegen die
+Sicherheit der Zivilluftfahrt. Prot.
+
+0.748.710.31
+
 Art. VIII
 (1) Jede Vertragspartei dieses Protokolls kann es durch eine an die Depositare
 gerichtete schriftliche Notifikation kündigen.
@@ -126,16 +119,15 @@ den Zeitpunkt jeder Unterzeichnung und der Hinterlegung jeder Ratifikations- ode
 
 b)
 
-den Eingang jeder Kündigungsnotifikation zu diesem Protokoll und den Zeitpunkt des Eingangs.
+den Eingang jeder Kündigungsnotifikation zu diesem Protokoll und den
+Zeitpunkt des Eingangs.
 
 (2) Die Depositare notifizieren den in Absatz 1 bezeichneten Staaten auch den
 Zeitpunkt, zu dem dieses Protokoll nach Artikel VI in Kraft tritt.
-
-7
-8
-
-SR 0.120
-SR 0.748.0
+Zu Urkund dessen haben die unterzeichneten, hierzu von ihren Regierungen gehörig
+befugten Bevollmächtigten dieses Protokoll unterschrieben.
+Geschehen zu Montreal am 24. Februar 1988 in vier Urschriften, jede in vier verbindlichen Wortlauten in englischer, französischer, russischer und spanischer Sprache.
+(Es folgen die Unterschriften)
 
 3
 
@@ -143,38 +135,27 @@ SR 0.748.0
 
 Luftfahrt
 
-Zu Urkund dessen haben die unterzeichneten, hierzu von ihren Regierungen gehörig
-befugten Bevollmächtigten dieses Protokoll unterschrieben.
-Geschehen zu Montreal am 24. Februar 1988 in vier Urschriften, jede in vier verbindlichen Wortlauten in englischer, französischer, russischer und spanischer Sprache.
-(Es folgen die Unterschriften)
-
-4
-
-Bekämpfung widerrechtlicher Handlungen gegen die
-Sicherheit der Zivilluftfahrt – Prot.
-
-0.748.710.31
-
-Geltungsbereich am 5. Juli 20069
+Geltungsbereich am 24. Juni 20107
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Albanien
 Algerien
 Andorra*
+Angola
 Äquatorialguinea
 Argentinien
 Armenien
 Aserbaidschan
 Äthiopien
 Australien
+Bahamas
 Bahrain
 Bangladesch
 Barbados
@@ -193,16 +174,14 @@ Burkina Faso
 Chile
 China*
 Hongkong
-Costa Rica
 Cook-Inseln
+Costa Rica
 Dänemark
 Färöer
 Deutschland
 Dominica
 Dschibuti
 Ecuador
-El Salvador
-Estland
 
 25. Juli
 2000
@@ -212,6 +191,8 @@ Estland
 1995 B
 22. Mai
 2006 B
+16. Januar
+2008 B
 14. Januar
 2004 B
 12. Februar
@@ -222,6 +203,8 @@ Estland
 15. Dezember 1999
 23. Oktober
 1990 B
+2. Mai
+2008
 12. Februar
 1996 B
 27. Juni
@@ -255,10 +238,10 @@ Estland
 1999
 18. Juni
 1997
-22. April
-2003
 14. April
 2005 B
+22. April
+2003
 23. November 1989
 27. September 1994
 25. April
@@ -269,9 +252,6 @@ Estland
 2004 B
 4. März
 2004 B
-8. April
-1998
-22. Dezember 1993 B
 
 24. August
 2000
@@ -280,6 +260,8 @@ Estland
 5. November 1995
 21. Juni
 2006
+15. Februar
+2008
 13. Februar
 2004
 13. März
@@ -290,6 +272,8 @@ Estland
 14. Januar
 2000
 22. November 1990
+1. Juni
+2008
 13. März
 1996
 27. Juli
@@ -322,10 +306,10 @@ Estland
 1999
 1. Juli
 1997
-22. Mai
-2003
 14. Mai
 2005
+22. Mai
+2003
 23. Dezember 1989
 1. Oktober 1994
 25. Mai
@@ -336,31 +320,29 @@ Estland
 2004
 3. April
 2004
-8. Mai
-1998
-21. Januar
-1994
 
-9
+7
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+4
 
-5
+AS 1990 1939, 1991 2337, 2004 1627, 2005 1613 5003, 2006 2971, 2008 3979 und
+2010 3381. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+
+Bekämpfung widerrechtlicher Handlungen gegen die
+Sicherheit der Zivilluftfahrt. Prot.
 
 0.748.710.31
-
-Luftfahrt
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+El Salvador
+Estland
 Fidschi
 Finnland
 Frankreich*
@@ -372,6 +354,7 @@ Grenada
 Griechenland
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Honduras
 Indien
@@ -383,6 +366,7 @@ Israel
 Italien
 Jamaika
 Japan
+Jemen
 Jordanien
 Kambodscha
 Kamerun
@@ -393,19 +377,17 @@ Katar
 Kenia
 Kirgisistan
 Kolumbien
+Komoren
 Korea (Nord)
 Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
 Laos
-Lettland
-Libanon
-Liberia
-Libyen
-Liechtenstein
-Litauen
 
+8. April
+1998
+22. Dezember 1993 B
 21. September 1992 B
 3. April
 1998
@@ -426,6 +408,8 @@ Litauen
 1994 B
 1. Oktober
 1998 B
+17. Oktober
+2008 B
 19. Juni
 2004 B
 20. Januar
@@ -448,6 +432,8 @@ Litauen
 2005
 24. April
 1998 B
+5. Januar
+2007 B
 18. September 1992
 8. November 1996 B
 13. März
@@ -465,6 +451,8 @@ Litauen
 2000 B
 14. Januar
 2004 B
+10. März
+2008 B
 19. Juli
 1995
 27. Juni
@@ -477,18 +465,11 @@ Litauen
 1989
 7. Oktober
 2002 B
-13. April
-1997 B
-27. Mai
-1996
-10. März
-2003
-26. Juli
-1996 B
-26. Februar
-2001 B
-4. Dezember 1996 B
 
+8. Mai
+1998
+21. Januar
+1994
 21. Oktober 1992
 3. Mai
 1998
@@ -506,6 +487,7 @@ Litauen
 1991
 10. November 1994
 31. Oktober 1998
+16. November 2008
 19. Juli
 2002
 19. Februar
@@ -527,6 +509,8 @@ Litauen
 17. September 2005
 24. Mai
 1998
+4. Februar
+2007
 18. Oktober 1992
 8. Dezember 1996
 12. April
@@ -542,6 +526,8 @@ Litauen
 2000
 13. Februar
 2004
+9. April
+2008
 18. August
 1995
 27. Juli
@@ -551,37 +537,30 @@ Litauen
 6. August
 1989
 6. November 2002
-13. Mai
-1997
-26. Juni
-1996
-9. April
-2003
-25. August
-1996
-28. März
-2001
-3. Januar
-1997
-
-6
-
-Bekämpfung widerrechtlicher Handlungen gegen die
-Sicherheit der Zivilluftfahrt – Prot.
+5
 
 0.748.710.31
+
+Luftfahrt
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Lesotho
+Lettland
+Libanon
+Liberia
+Libyen
+Liechtenstein
+Litauen
 Luxemburg
 Madagaskar
+Malaysia
 Malediven
 Mali
 Malta
@@ -595,6 +574,7 @@ Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -603,7 +583,9 @@ Neuseeland
 Nicaragua
 Niederlande*
 Aruba
+Niger
 Nigeria
+Niue
 Norwegen
 Oman
 Österreich
@@ -613,20 +595,24 @@ Panama
 Papua-Neuguinea
 Paraguay
 Peru
-Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien
-Russland
-St. Lucia
-St. Vincent und die Grenadinen
-Samoa
-São Tomé und Príncipe
 
+8. Juni
+2010 B
+13. April
+1997 B
+27. Mai
+1996
+10. März
+2003
+26. Juli
+1996 B
+26. Februar
+2001 B
+4. Dezember 1996 B
 14. November 2003
 30. März
 1998
+8. September 2006
 22. März
 1999 B
 31. Oktober
@@ -651,6 +637,8 @@ São Tomé und Príncipe
 1997 B
 22. Dezember 1993 B
 22. September 1999 B
+9. Januar
+2007 N
 16. Januar
 2003 B
 20. Mai
@@ -665,8 +653,10 @@ São Tomé und Príncipe
 11. Juli
 1995
 12. Dezember 2005
+23. Dezember 2008
 25. März
 2003 B
+30. September 2009 B
 29. Mai
 1990
 27. November 1992 B
@@ -682,26 +672,25 @@ São Tomé und Príncipe
 2002 B
 7. Juni
 1989
-17. Dezember 2003
-12. August
-2004
-18. Dezember 2001
-16. Mai
-2002
-3. September 1998
-31. März
-1989
-11. Juni
-1990 B
-29. November 1991
-9. Juli
-1998 B
-8. Mai
-2006 B
 
+8. Juli
+2010
+13. Mai
+1997
+26. Juni
+1996
+9. April
+2003
+25. August
+1996
+28. März
+2001
+3. Januar
+1997
 14. Dezember 2003
 29. April
 1998
+8. Oktober 2006
 21. April
 1999
 30. November 1990
@@ -723,6 +712,8 @@ São Tomé und Príncipe
 21. Januar
 1994
 22. Oktober 1999
+3. Juni
+2006
 15. Februar
 2003
 21. Juni
@@ -735,8 +726,11 @@ São Tomé und Príncipe
 10. August
 1995
 12. Dezember 2005
+22. Januar
+2009
 24. April
 2003
+30. Oktober 2009
 28. Juni
 1990
 27. Dezember 1992
@@ -752,38 +746,30 @@ São Tomé und Príncipe
 2002
 6. August
 1989
-16. Januar
-2004
-11. September 2004
-17. Januar
-2002
-15. Juni
-2002
-3. Oktober 1998
-6. August
-1989
-11. Juli
-1990
-29. Dezember 1991
-8. August
-1998
-7. Juni
-2006
-7
+
+6
+
+Bekämpfung widerrechtlicher Handlungen gegen die
+Sicherheit der Zivilluftfahrt. Prot.
 
 0.748.710.31
-
-Luftfahrt
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
+São Tomé und Príncipe
+Samoa
 Saudi-Arabien
 Schweden
 Schweiz
@@ -795,6 +781,9 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Suriname
@@ -816,12 +805,20 @@ Uruguay
 Usbekistan
 Vanuatu
 Vereinigte Arabische Emirate
-Vereinigte Staaten
-Vereinigtes Königreich*
-Insel Man
-Vietnam
-Zentralafrikanische Republik
 
+17. Dezember 2003
+12. August
+2004
+18. Dezember 2001
+16. Mai
+2002
+3. September 1998
+31. März
+1989
+8. Mai
+2006 B
+9. Juli
+1998 B
 21. Februar
 1989
 26. Juli
@@ -842,6 +839,10 @@ Zentralafrikanische Republik
 1991
 11. Februar
 1997
+3. September 2008 B
+11. Juni
+1990 B
+29. November 1991
 21. September 1998 B
 15. Mai
 2000
@@ -879,16 +880,21 @@ Zentralafrikanische Republik
 9. November 2005 B
 9. März
 1989
-19. Oktober
-1994
-15. November 1990
-14. Februar
-1997
-25. August
-1999 B
-1. Juli
-1991 B
 
+16. Januar
+2004
+11. September 2004
+17. Januar
+2002
+15. Juni
+2002
+3. Oktober 1998
+6. August
+1989
+7. Juni
+2006
+8. August
+1998
 6. August
 1989
 25. August
@@ -909,6 +915,10 @@ Zentralafrikanische Republik
 1991
 13. März
 1997
+10. Oktober 2008
+11. Juli
+1990
+29. Dezember 1991
 21. Oktober 1998
 14. Juni
 2000
@@ -949,6 +959,39 @@ Zentralafrikanische Republik
 9. Dezember 2005
 6. August
 1989
+7
+
+0.748.710.31
+
+Luftfahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Vereinigte Staaten
+Vereinigtes Königreich*
+Insel Man
+Vietnam
+Zentralafrikanische Republik
+Zypern
+
+19. Oktober
+1994
+15. November 1990
+14. Februar
+1997
+25. August
+1999 B
+1. Juli
+1991 B
+23. April
+2002 B
+
 18. November 1994
 15. Dezember 1990
 14. Februar
@@ -956,46 +999,16 @@ Zentralafrikanische Republik
 24. September 1999
 31. Juli
 1991
-
-8
-
-0.748.710.31
-
-Bekämpfung widerrechtlicher Handlungen gegen die
-Sicherheit der Zivilluftfahrt – Prot.
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Zypern
-
-23. April
+23. Mai
+2002
 
 *
 
-In-Kraft-Treten
-
-2002 B
-
-23. Mai
-
-2002
+8
 
 Vorbehalte und Erklärungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internet-Seite der
-Internationalen Zivilluftfahrtsorganisation:
-http://www.icao.int/cgi/goto_leb_fr.pl?icao/fr/leb/treaty_f.htm eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-9
-
-0.748.710.31
-
-10
-
-Luftfahrt
+mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der
+Internationalen Zivilluftfahrtsorganisation: http://www.icao.int/icao/en/leb/treaty.htm
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
+bezogen werden.
