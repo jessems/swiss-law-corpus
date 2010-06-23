@@ -4,8 +4,8 @@ sr: "0.748.710.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/462_462_462"
 title: "Convenzione del 23 settembre 1971 per la repressione di atti illeciti contro la sicurezza dell'aviazione civile"
 lang: "it"
-version: "2007-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20070712/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20070712-it-pdf-a.pdf"
+version: "2010-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20100624/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20100624-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 14 giugno 19772
 Ratificata dalla Svizzera con strumento depositato il 17 gennaio 1978
 Entrata in vigore per la Svizzera il 16 febbraio 1978
 
-(Stato 12 luglio 2007)
+(Stato 24 giugno 2010)
 
 Gli Stati partecipi della presente convenzione,
 Considerando che gli atti illeciti diretti contro la sicurezza dell’aviazione civile
@@ -69,9 +69,9 @@ RU 1978 461
 
 0.748.710.3
 
-Aviazione civile
+Aviazione
 
-1bis3. Commette un’infrazione penale chiunque, illecitamente ed intenzionalmente,
+1bis. Commette un’infrazione penale chiunque, illecitamente ed intenzionalmente,
 per mezzo di qualunque dispositivo, sostanza o arma:
 a)
 
@@ -84,7 +84,7 @@ distrugge o danneggia gravemente le attrezzature di un aeroporto adibito
 all’aviazione civile internazionale o di aeromezzi che non sono in servizio e
 che si trovano nell’aeroporto, oppure interrompe i servizi dell’aeroporto,
 
-se tale atto pregiudica o è di natura tale da pregiudicare la sicurezza in tale aeroporto.
+se tale atto pregiudica o è di natura tale da pregiudicare la sicurezza in tale aeroporto.3
 2. Commette parimenti un’infrazione penale ogni persona che:
 a)
 
@@ -118,18 +118,18 @@ Ogni Stato contraente s’impegna a reprimere mediante pene severe le infrazioni
 elencate all’articolo 1.
 Art. 4
 1. La presente convenzione non è applicabile agli aeromobili utilizzati a scopi militari, di dogana o di polizia.
-
 3
 4
 
 2
 
-Introdotto dall’art. II cpv. 1 del Prot. del 24 feb. 1988, in vigore per la Svizzera
-dall’ 8 nov. 1990 nelle sue relazione con gli stati parte al Prot. (RS 0.748.710.31).
+Introdotto dall’art. II cpv. 1 del Prot. del 24 feb. 1988, in vigore per la Svizzera dall’ 8
+nov. 1990 nelle sue relazione con gli stati parte al Prot. (RU 1990 1935; FF 1989 III 375).
 Parole introdotte dall’art. II cpv. 2 del Prot. del 24 feb. 1988, in vigore per la Svizzera
-dall’ 8 nov. 1990 nelle sue relazione con gli stati parte al Prot. (RS 0.748.710.31)
+dall’ 8 nov. 1990 nelle sue relazione con gli stati parte al Prot. (RU 1990 1935; FF 1989
+III 375).
 
-Repressione di atti illeciti contro la sicurezza dell'aviazione civile
+Repressione di atti illeciti contro la sicurezza dell’aviazione civile
 
 0.748.710.3
 
@@ -189,12 +189,12 @@ uno degli Stati contemplati al capoverso 1 del presente articolo.
 
 0.748.710.3
 
-Aviazione civile
+Aviazione
 
-2bis5. Ogni Stato contraente adotta altresì le misure necessarie per stabilire la propria
+2bis. Ogni Stato contraente adotta altresì le misure necessarie per stabilire la propria
 competenza giurisdizionale riguardo alle infrazioni di cui al capoverso 1bis dell’articolo 1 ed al capoverso 2 dello stesso articolo, nella misura in cui quest’ultimo capoverso si riferisce a tali infrazioni, nel caso in cui il presunto trasgressore si trova sul
 suo territorio ed esso non lo estrada ai sensi dell’articolo 8, verso lo Stato di cui alla
-lettera a) del capoverso 1 del presente articolo.
+lettera a) del capoverso 1 del presente articolo.5
 3. La presente convenzione non esclude alcuna competenza penale esercitata
 conformemente alle leggi nazionali.
 Art. 6
@@ -226,10 +226,10 @@ d’estradizione conchiuso fra gli Stati contraenti. Gli Stati contraenti s’im
 
 4
 
-Introdotto dall’art. III del Prot. del 24 feb. 1988, in vigore per la Svizzera
-dall’ 8 nov. 1990 nelle sue relazione con gli stati parte al Prot. (RS 0.748.710.31)
+Introdotto dall’art. III del Prot. del 24 feb. 1988, in vigore per la Svizzera dall’ 8 nov.
+1990 nelle sue relazione con gli stati parte al Prot. (RU 1990 1935; FF 1989 III 375).
 
-Repressione di atti illeciti contro la sicurezza dell'aviazione civile
+Repressione di atti illeciti contro la sicurezza dell’aviazione civile
 
 0.748.710.3
 
@@ -272,7 +272,7 @@ materia penale.
 
 0.748.710.3
 
-Aviazione civile
+Aviazione
 
 Art. 12
 Ogni Stato contraente che ha motivo di credere che sarà commessa una delle infrazioni previste dall’articolo 1 fornisce, conformemente alle disposizioni della propria
@@ -315,7 +315,7 @@ in vigore giusta il capoverso 3 del presente articolo potrà aderirvi in qualsia
 
 6
 
-Repressione di atti illeciti contro la sicurezza dell'aviazione civile
+Repressione di atti illeciti contro la sicurezza dell’aviazione civile
 
 0.748.710.3
 
@@ -357,9 +357,9 @@ RS 0.748.0
 
 0.748.710.3
 
-Aviazione civile
+Aviazione
 
-Campo d'applicazione il 12 luglio 20078
+Campo d'applicazione il 24 giugno 20108
 Stati partecipanti
 
 Ratifica
@@ -403,9 +403,6 @@ Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corea (Nord)*
-Corea (Sud)*
-Costa Rica
 
 26 settembre
 6 ottobre
@@ -443,9 +440,6 @@ Costa Rica
 1° agosto
 19 marzo
 6 luglio
-13 agosto
-2 agosto
-21 settembre
 
 8
 
@@ -489,9 +483,6 @@ Entrata in vigore
 1991 A
 1987
 1977 A
-1980 A
-1973 A
-1973
 
 26 ottobre
 5 novembre
@@ -529,9 +520,6 @@ Entrata in vigore
 31 agosto
 18 aprile
 5 agosto
-12 settembre
-1° settembre
-21 ottobre
 
 1984
 1995
@@ -569,14 +557,14 @@ Entrata in vigore
 1991
 1987
 1977
-1980
-1973
-1973
 
-Una versione aggiornata del campo d'applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Completa quelli in RU 1978 469, 1979 1535, 1981 1631, 1982 1564, 1984 279, 1985
+250, 1986 908, 1987 1162, 1989 926, 1990 1873, 1992 936, 2004 1625, 2007 4211 e
+2010 3379.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
-Repressione di atti illeciti contro la sicurezza dell'aviazione civile
+Repressione di atti illeciti contro la sicurezza dell’aviazione civile
 
 Stati partecipanti
 
@@ -585,6 +573,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Corea (Nord)*
+Corea (Sud)*
+Costa Rica
 Côte d'Ivoire
 Croazia
 Danimarca*
@@ -626,10 +617,10 @@ Isole Cook
 Isole Marshall
 Israele
 Italia**
-Kazakistan
-Kenya
-Kuwait
 
+13 agosto
+2 agosto
+21 settembre
 9 gennaio
 12 giugno
 17 gennaio
@@ -671,14 +662,14 @@ Kuwait
 31 maggio
 30 giugno
 19 febbraio
-4 aprile
-11 gennaio
-23 novembre
 
 0.748.710.3
 
 Entrata in vigore
 
+1980 A
+1973 A
+1973
 1973 A
 1993 S
 1973
@@ -720,10 +711,10 @@ Entrata in vigore
 1989 A
 1972
 1974
-1995 A
-1977 A
-1979 A
 
+12 settembre
+1° settembre
+21 ottobre
 8 febbraio
 8 ottobre
 16 febbraio
@@ -765,10 +756,10 @@ Entrata in vigore
 30 giugno
 26 gennaio
 21 marzo
-4 maggio
-10 febbraio
-23 dicembre
 
+1980
+1973
+1973
 1973
 1991
 1973
@@ -810,14 +801,11 @@ Entrata in vigore
 1989
 1973
 1974
-1995
-1977
-1979
 9
 
 0.748.710.3
 
-Aviazione civile
+Aviazione
 
 Stati partecipanti
 
@@ -828,6 +816,9 @@ successione (S)
 
 Entrata in vigore
 
+Kazakstan
+Kenya
+Kuwait
 Laos
 Lesotho
 Libano
@@ -858,8 +849,9 @@ Nepal
 Nicaragua
 Niger
 Nigeria
+Niue
 Norvegia
-Nuova Zelanda
+Nuova Zelanda*
 Isole Cook
 Oman*
 Paesi Bassi*
@@ -868,11 +860,12 @@ Aruba
 Pakistan
 Palau
 Panama
-Papua Nuova Guinea*
-Paraguay
-Perù*
-Polonia*
 
+4 aprile
+1995 A
+11 gennaio
+1977 A
+23 novembre 1979 A
 27 marzo
 1989
 27 luglio
@@ -921,6 +914,7 @@ Polonia*
 1° settembre 1972
 3 luglio
 1973 A
+30 settembre 2009 A
 1° agosto
 1973 A
 12 febbraio
@@ -932,6 +926,9 @@ Polonia*
 27 agosto
 1973
 
+4 maggio
+10 febbraio
+23 dicembre
 26 aprile
 26 agosto
 22 gennaio
@@ -962,6 +959,7 @@ Polonia*
 6 dicembre
 26 gennaio
 2 agosto
+30 ottobre
 31 agosto
 14 marzo
 12 settembre
@@ -972,10 +970,6 @@ Polonia*
 15 febbraio
 2 settembre
 26 gennaio
-16 settembre
-4 aprile
-28 maggio
-27 febbraio
 
 10
 
@@ -983,20 +977,15 @@ Polonia*
 16 gennaio
 3 agosto
 24 aprile
-4 dicembre
-5 marzo
-28 aprile
-28 gennaio
 
 1985
 1974 A
 1995 A
 1972
-1975 S
-1974
-1978 A
-1975
 
+1995
+1977
+1979
 1989
 1978
 1978
@@ -1027,6 +1016,7 @@ Polonia*
 1973
 1973
 1973
+2009
 1973
 1974
 1986
@@ -1037,12 +1027,8 @@ Polonia*
 1974
 1995
 1973
-1975
-1974
-1978
-1975
 
-Repressione di atti illeciti contro la sicurezza dell'aviazione civile
+Repressione di atti illeciti contro la sicurezza dell’aviazione civile
 
 0.748.710.3
 
@@ -1055,13 +1041,18 @@ successione (S)
 
 Entrata in vigore
 
-Portogallo
+Papua Nuova Guinea*
+Paraguay
+Perù*
+Polonia*
+Portogallo*
 Qatar*
 Regno Unito* **
 Rep. Centrafricana
 Romania*
 Ruanda
 Russia
+Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
@@ -1094,12 +1085,14 @@ Turkmenistan
 Ucraina*
 Uganda
 Ungheria
-Uruguay
-Uzbekistan
-Vanuatu
-Venezuela*
-Vietnam*
 
+4 dicembre 1975 S
+5 marzo
+1974
+28 aprile
+1978 A
+28 gennaio
+1975
 15 gennaio
 1973
 26 agosto
@@ -1113,6 +1106,7 @@ Vietnam*
 3 novembre 1987
 19 febbraio
 1973
+10 settembre 2008 A
 8 novembre 1983 A
 29 novembre 1991 A
 6 maggio
@@ -1169,14 +1163,11 @@ Vietnam*
 19 luglio
 1982 A
 27 dicembre 1972
-12 gennaio
-1977 A
-7 febbraio
-1994 A
-6 novembre 1989 A
-21 novembre 1983
-17 settembre 1979 A
 
+16 settembre
+4 aprile
+28 maggio
+27 febbraio
 14 febbraio
 25 settembre
 24 novembre
@@ -1184,6 +1175,7 @@ Vietnam*
 14 settembre
 3 dicembre
 21 marzo
+10 ottobre
 8 dicembre
 29 dicembre
 7 luglio
@@ -1216,12 +1208,11 @@ Vietnam*
 28 marzo
 18 agosto
 26 gennaio
-11 febbraio
-9 marzo
-6 dicembre
-21 dicembre
-17 ottobre
 
+1975
+1974
+1978
+1975
 1973
 1981
 1973
@@ -1229,6 +1220,7 @@ Vietnam*
 1975
 1987
 1973
+2008
 1983
 1991
 1978
@@ -1261,16 +1253,11 @@ Vietnam*
 1973
 1982
 1973
-1977
-1994
-1989
-1983
-1979
 11
 
 0.748.710.3
 
-Aviazione civile
+Aviazione
 
 Stati partecipanti
 
@@ -1279,10 +1266,20 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela*
+Vietnam*
 Yemen
 Zambia
 Zimbabwe
 
+12 gennaio
+7 febbraio
+6 novembre
+21 novembre
+17 settembre
 29 settembre
 3 marzo
 6 febbraio
@@ -1294,20 +1291,35 @@ Zimbabwe
 
 Entrata in vigore
 
-1986 A
+1977 A
+1994 A
+1989 A
+1983
+1979 A
+1986
 1987 A
 1989 A
 
+11 febbraio
+9 marzo
+6 dicembre
+21 dicembre
+17 ottobre
 29 ottobre
 2 aprile
 8 marzo
 
+Riserve e dichiarazioni.
+Obiezioni.
+Riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
+possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
+Sezione trattati internazionali, 3003 Berna.
+
+1977
+1994
+1989
+1983
+1979
 1986
 1987
 1989
-
-Riserve e dichiarazioni.
-Obiezioni.
-Riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi inglesi si possono consultare sul sito Internet dell’Organizzazione dell’aviazione civile internazionale:
-http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm od ottenere presso la Direzione
-del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
