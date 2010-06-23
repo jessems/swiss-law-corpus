@@ -4,8 +4,8 @@ sr: "0.748.710.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/462_462_462"
 title: "Convention du 23 septembre 1971 pour la répression d'actes illicites dirigés contre la sécurité de l'aviation civile"
 lang: "fr"
-version: "2007-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20070712/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20070712-fr-pdf-a.pdf"
+version: "2010-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20100624/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20100624-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 14 juin 19771
 Instruments de ratification déposés par la Suisse le 17 janvier 1978
 Entrée en vigueur pour la Suisse le 16 février 1978
 
-(Etat le 12 juillet 2007)
+(Etat le 24 juin 2010)
 
 Les Etats parties à la présente convention,
 Considérant que les actes illicites dirigés contre la sécurité de l’aviation civile compromettent la sécurité des personnes et des biens, gênent sérieusement l’exploitation
@@ -113,14 +113,17 @@ Art. 3
 Tout Etat contractant s’engage à réprimer de peines sévères les infractions énumérées à l’article 1.
 
 2
+
 3
 
 2
 
 Introduit par l’art. II 1 du Prot. du 24 fév. 1988, en vigueur pour la Suisse depuis le
-8 nov. 1990 dans ses relations avec les Etats parties audit protocole (RS 0.748.710.31).
+8 nov. 1990 dans ses relations avec les Etats parties audit protocole (RO 1990 1935;
+FF 1989 III 418).
 Mots introduits par l’art. II 2 du Prot. du 24 fév. 1988, en vigueur pour la Suisse depuis le
-8 nov. 1990 dans ses relations avec les Etats parties audit protocole (RS 0.748.710.31).
+8 nov. 1990 dans ses relations avec les Etats parties audit protocole (RO 1990 1935;
+FF 1989 III 418).
 
 Répression d’actes illicites dirigés
 contre la sécurité de l’aviation civile
@@ -222,7 +225,8 @@ conformément aux lois de cet Etat.
 4
 
 Introduit par l’art. III du Prot. du 24 fév. 1988, en vigueur pour la Suisse depuis le
-8 nov. 1990 dans ses relations avec les Etats parties audit protocole (RS 0.748.710.31)
+8 nov. 1990 dans ses relations avec les Etats parties audit protocole (RO 1990 1935;
+FF 1989 III 418)
 
 Répression d’actes illicites dirigés
 contre la sécurité de l’aviation civile
@@ -354,7 +358,7 @@ RS 0.748.0
 
 Aviation
 
-Champ d'application le 12 juillet 20077
+Champ d'application le 24 juin 20107
 Etats parties
 
 Ratification
@@ -391,7 +395,7 @@ Cameroun*
 Canada
 Cap-Vert
 Chili
-Chine
+Chine*
 Hong Kong*
 Chypre
 Colombie
@@ -399,7 +403,6 @@ Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)*
-Corée (Sud)*
 
 26 septembre
 30 mai
@@ -438,7 +441,6 @@ Corée (Sud)*
 19 mars
 6 juillet
 13 août
-2 août
 
 7
 
@@ -483,78 +485,87 @@ Entrée en vigueur
 1987
 1977 A
 1980 A
-1973 A
 
 26 octobre
-1984
 26 janvier
-1973
-5 novembre 1995
+5 novembre
 5 mars
-1978
 30 juillet
-2006
 21 août
-1985
 14 juillet
-1974
-26 décembre 1973
+26 décembre
 11 août
-1973
 13 mars
-1974
 26 janvier
-1985
 21 mars
-1984
 28 juillet
-1978
-5 septembre 1976
+5 septembre
 2 mars
-1973
-12 septembre 1976
+12 septembre
 27 janvier
-1989
 17 août
-1979
 6 mars
-1992
 27 janvier
-1979
 26 janvier
-1973
 16 mai
-1986
 24 mars
-1973
-18 novembre 1987
-8 décembre 1996
+18 novembre
+8 décembre
 10 août
-1973
 26 janvier
-1973
-19 novembre 1977
+19 novembre
 30 mars
-1974
 10 octobre
-1980
 1er juillet
-1997
 26 août
-1973
 3 janvier
-1975
 31 août
-1991
 18 avril
-1987
 5 août
-1977
-12 septembre 1980
-1er septembre 1973
+12 septembre
 
+1984
+1973
+1995
+1978
+2006
+1985
+1974
+1973
+1973
+1974
+1985
+1984
+1978
+1976
+1973
+1976
+1989
+1979
+1992
+1979
+1973
+1986
+1973
+1987
+1996
+1973
+1973
+1977
+1974
+1980
+1997
+1973
+1975
+1991
+1987
+1977
+1980
+
+RO 1978 469, 1979 1535, 1981 1631, 1982 1564, 1984 279, 1985 250, 1986 908, 1987
+1162, 1989 926, 1990 1873, 1992 936, 2004 1625, 2007 4211 et 2010 3379.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.748.710.3
 
@@ -570,6 +581,7 @@ succession (S)
 
 Entrée en vigueur
 
+Corée (Sud)*
 Costa Rica
 Côte d'Ivoire
 Croatie
@@ -601,6 +613,7 @@ Honduras*
 Hongrie
 Iles Cook
 Iles Marshall
+Iles Salomon
 Inde*
 Indonésie*
 Iran
@@ -611,9 +624,9 @@ Israël
 Italie**
 Jamaïque
 Japon
-Jordanie
-Kazakhstan
 
+2 août
+1973 A
 21 septembre 1973
 9 janvier
 1973 A
@@ -667,6 +680,8 @@ Kazakhstan
 2005 A
 31 mai
 1989 A
+6 mai
+1982 S
 12 novembre 1982
 27 août
 1976 A
@@ -684,98 +699,84 @@ Kazakhstan
 16 septembre 1983
 12 juin
 1974 A
-13 février
-1973
-4 avril
-1995 A
 
+1er septembre 1973
 21 octobre
+1973
 8 février
+1973
 8 octobre
+1991
 16 février
-24 décembre
+1973
+24 décembre 1992
 19 juin
-25 octobre
-14 mai
-11 février
-26 janvier
-21 janvier
-26 janvier
-25 avril
-4 avril
-12 août
-30 juillet
-29 juillet
-28 décembre
-11 janvier
-14 février
-9 septembre
-18 novembre
-1er juin
-2 février
-19 septembre
-26 janvier
-8 juin
-13 mai
-26 janvier
-14 mai
-30 juin
-12 décembre
-26 septembre
-9 août
-10 octobre
-11 novembre
-29 juillet
-26 janvier
-21 mars
-16 octobre
-12 juillet
-15 mars
-4 mai
-
-1973
-1973
-1991
-1973
-1992
 1975
+25 octobre
 1979
+14 mai
 1981
+11 février
 1977
+26 janvier
 1973
+21 janvier
 1994
+26 janvier
 1973
+25 avril
 1979
+4 avril
 1973
+12 août
 1973
+30 juillet
 1976
+29 juillet
 1976
-1978
+28 décembre 1978
+11 janvier
 1974
+14 février
 1974
-1978
-1978
+9 septembre 1978
+18 novembre 1978
+1er juin
 1984
+2 février
 1991
-1976
+19 septembre 1976
+26 janvier
 1973
+8 juin
 1984
+13 mai
 1987
+26 janvier
 1973
+14 mai
 2005
+30 juin
 1989
-1982
-1976
+7 juillet
+1978
+12 décembre 1982
+26 septembre 1976
+9 août
 1973
+10 octobre
 1974
-1976
+11 novembre 1976
+29 juillet
 1973
+26 janvier
 1973
+21 mars
 1974
+16 octobre
 1983
+12 juillet
 1974
-1973
-1995
 9
 
 0.748.710.3
@@ -791,6 +792,8 @@ succession (S)
 
 Entrée en vigueur
 
+Jordanie
+Kazakhstan
 Kenya
 Koweït
 Laos
@@ -823,6 +826,7 @@ Népal
 Nicaragua
 Niger
 Nigéria
+Nioué
 Norvège
 Nouvelle-Zélande
 Iles Cook
@@ -832,9 +836,11 @@ Ouzbékistan
 Pakistan
 Palaos
 Panama
-Papouasie-Nouvelle-Guinée*
-Paraguay
 
+13 février
+1973
+4 avril
+1995 A
 11 janvier
 1977 A
 23 novembre 1979 A
@@ -887,6 +893,7 @@ Paraguay
 1er septembre 1972
 3 juillet
 1973 A
+30 septembre 2009 A
 1er août
 1973 A
 12 février
@@ -905,10 +912,11 @@ Paraguay
 1995 A
 24 avril
 1972
-4 décembre 1975 S
-5 mars
-1974
 
+15 mars
+1973
+4 mai
+1995
 10 février
 1977
 23 décembre 1979
@@ -965,6 +973,8 @@ Paraguay
 1973
 2 août
 1973
+30 octobre
+2009
 31 août
 1973
 14 mars
@@ -981,9 +991,6 @@ Paraguay
 2 septembre 1995
 26 janvier
 1973
-16 septembre 1975
-4 avril
-1974
 
 10
 
@@ -1001,6 +1008,8 @@ succession (S)
 
 Entrée en vigueur
 
+Papouasie-Nouvelle-Guinée*
+Paraguay
 Pays-Bas*
 Antilles néerlandaises
 Aruba
@@ -1008,7 +1017,6 @@ Pérou*
 Philippines
 Pologne*
 Portugal*
-Macao
 Qatar*
 République centrafricaine
 République dominicaine
@@ -1018,8 +1026,8 @@ Royaume-Uni* **
 Russie
 Rwanda
 Sainte-Lucie
+Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
-Salomon, Iles
 Sao Tomé-et-Principe
 Sénégal
 Serbie
@@ -1043,10 +1051,13 @@ Tonga
 Trinité-et-Tobago
 Tunisie*
 Turkménistan
-Turquie
 
+4 décembre
+5 mars
 27 août
 
+1975 S
+1974
 1973
 
 20 décembre
@@ -1054,7 +1065,6 @@ Turquie
 26 mars
 28 janvier
 15 janvier
-9 août
 26 août
 1er juillet
 28 novembre
@@ -1064,8 +1074,8 @@ Turquie
 19 février
 3 novembre
 8 novembre
+10 septembre
 29 novembre
-6 mai
 8 mai
 3 février
 23 juillet
@@ -1089,14 +1099,12 @@ Turquie
 9 février
 16 novembre
 25 mai
-23 décembre
 
 1985
 1978 A
 1973
 1975
 1973
-1999
 1981
 1991 A
 1973
@@ -1106,8 +1114,8 @@ Turquie
 1973
 1987
 1983 A
+2008 A
 1991 A
-1982 S
 2006 A
 1978
 2001
@@ -1131,8 +1139,9 @@ Turquie
 1972
 1981 A
 1999 A
-1975
 
+16 septembre
+4 avril
 26 septembre
 11 juillet
 1er janvier
@@ -1140,7 +1149,6 @@ Turquie
 25 avril
 27 février
 14 février
-19 juillet
 25 septembre
 31 juillet
 28 décembre
@@ -1150,8 +1158,8 @@ Turquie
 21 mars
 3 décembre
 8 décembre
+10 octobre
 29 décembre
-7 juillet
 7 juin
 5 mars
 27 avril
@@ -1175,8 +1183,9 @@ Turquie
 26 janvier
 16 décembre
 24 juin
-22 janvier
 
+1975
+1974
 1973
 1974
 1986
@@ -1184,7 +1193,6 @@ Turquie
 1973
 1975
 1973
-1999
 1981
 1991
 1973
@@ -1194,8 +1202,8 @@ Turquie
 1973
 1987
 1983
+2008
 1991
-1978
 2006
 1978
 1992
@@ -1219,7 +1227,6 @@ Turquie
 1973
 1981
 1999
-1976
 11
 
 0.748.710.3
@@ -1233,6 +1240,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Turquie
 Ukraine*
 Uruguay
 Vanuatu
@@ -1242,6 +1250,7 @@ Yémen
 Zambie
 Zimbabwe
 
+23 décembre
 26 février
 12 janvier
 6 novembre
@@ -1258,6 +1267,7 @@ Zimbabwe
 
 Entrée en vigueur
 
+1975
 1973
 1977 A
 1989 A
@@ -1267,6 +1277,7 @@ Entrée en vigueur
 1987 A
 1989 A
 
+22 janvier
 28 mars
 11 février
 6 décembre
@@ -1276,6 +1287,7 @@ Entrée en vigueur
 2 avril
 8 mars
 
+1976
 1973
 1977
 1989
@@ -1287,7 +1299,7 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Objections.
-Les réserves et déclarations et les objections ne sont pas publiées au RO. Les textes en
-anglais pourront être consultés à l’adresse du site Internet de l’Organisation de l’aviation
-civile internationale (OACI): http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm
-ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais
+pourront être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile
+internationale (OACI): http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm ou
+obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
