@@ -4,8 +4,8 @@ sr: "0.748.710.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/462_462_462"
 title: "Übereinkommen vom 23. September 1971 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt"
 lang: "de"
-version: "2007-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20070712/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20070712-de-pdf-a.pdf"
+version: "2010-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20100624/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20100624-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,14 +21,13 @@ Von der Bundesversammlung genehmigt am 14. Juni 19772
 Schweizerische Ratifikationsurkunden hinterlegt am 17. Januar 1978
 In Kraft getreten für die Schweiz am 16. Februar 1978
 
-(Stand am 12. Juli 2007)
+(Stand am 24. Juni 2010)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in der Erwägung, dass widerrechtliche Handlungen gegen die Sicherheit der Zivilluftfahrt die Sicherheit von Personen und Sachen gefährden, den Betrieb von Luftverkehrsdiensten ernstlich beeinträchtigen und das Vertrauen der Völker der Welt in
 die Sicherheit der Zivilluftfahrt untergraben.
 In der Erwägung, dass solche Handlungen Anlass zu ernster Besorgnis geben,
-In der Erwägung, dass es zur Abschreckung von solchen Handlungen dringend
-notwendig ist, geeignete Massnahmen zur Bestrafung der Täter vorzusehen,
+In der Erwägung, dass es zur Abschreckung von solchen Handlungen dringend notwendig ist, geeignete Massnahmen zur Bestrafung der Täter vorzusehen,
 haben folgendes vereinbart:
 Art. 1
 (1) Eine strafbare Handlung begeht jede Person, die widerrechtlich und vorsätzlich
@@ -48,12 +47,6 @@ Vorrichtung oder eine andere Sache bringt oder bringen lässt, die geeignet
 ist, dieses Luftfahrzeug zu zerstören oder derart zu beschädigen, dass es
 flugunfähig wird oder dass die Beschädigung geeignet ist, seine Flugsicherheit zu gefährden; oder
 
-d)
-
-Flugnavigationseinrichtungen zerstört oder beschädigt oder ihren Betrieb
-beeinträchtigt, wenn eine solche Handlung geeignet ist, die Sicherheit eines
-im Flug befindlichen Luftfahrzeugs zu gefährden; oder
-
 AS 1978 462; BBl 1976 III 1259
 1
 Mit den deutschen und österreichischen Behörden gemeinsam ausgearbeitete Übersetzung
@@ -65,9 +58,16 @@ AS 1978 461
 1
 
 0.748.710.3
-e)
 
 Luftfahrt
+
+d)
+
+Flugnavigationseinrichtungen zerstört oder beschädigt oder ihren Betrieb
+beeinträchtigt, wenn eine solche Handlung geeignet ist, die Sicherheit eines
+im Flug befindlichen Luftfahrzeugs zu gefährden; oder
+
+e)
 
 wissentlich unrichtige Angaben macht und dadurch die Sicherheit eines im
 Flug befindlichen Luftfahrzeugs gefährdet.
@@ -99,6 +99,13 @@ Handlungen beteiligt.
 
 Art. 2
 Im Sinne dieses Übereinkommens
+
+3
+
+4
+
+2
+
 a.
 
 gilt ein Luftfahrzeug als im Flug befindlich von dem Augenblick an, in dem
@@ -115,24 +122,20 @@ einen bestimmten Flug bis zum Ablauf von vierundzwanzig Stunden nach
 jeder Landung; der Zeitraum, in dem sich das Luftfahrzeug im Einsatz befindet, umfasst in jedem Fall den gesamten Zeitraum, während dessen sich
 das Luftfahrzeug im Sinne des Buchstabens a im Flug befindet.
 
-Art. 3
-Jeder Vertragsstaat verpflichtet sich, die in Artikel 1 genannten strafbaren Handlungen mit schweren Strafen zu bedrohen.
-3
-4
-
-2
-
 Eingefügt durch Art. II 1 des Prot. vom 24. Febr. 1988, in Kraft getreten für die Schweiz
-in ihrem Verhältnis mit den Vertragsstaaten des Prot. am 8. Nov. 1990 (SR 0.748.710.31).
+in ihrem Verhältnis mit den Vertragsstaaten des Prot. am 8. Nov. 1990 (AS 1990 1935;
+BBl 1989 III 425).
 Worte eingefügt durch Art. II 2 des Prot. vom 24. Febr. 1988, in Kraft getreten für die
 Schweiz in ihrem Verhältnis mit den Vertragsstaaten des Prot. am 8. Nov. 1990
-(SR 0.748.710.31).
+(AS 1990 1935; BBl 1989 III 425).
 
 Bekämpfung widerrechtlicher Handlungen
 gegen die Sicherheit der Zivilluftfahrt
 
 0.748.710.3
 
+Art. 3
+Jeder Vertragsstaat verpflichtet sich, die in Artikel 1 genannten strafbaren Handlungen mit schweren Strafen zu bedrohen.
 Art. 4
 (1) Dieses Übereinkommen findet keine Anwendung auf Luftfahrzeuge, die im
 Militär-, Zoll- oder Polizeidienst verwendet werden.
@@ -160,8 +163,7 @@ in einem solchen anderen Staat aufgefunden wurde.
 (5) In den Fällen des Artikels 1 Absatz 1 Buchstabe d findet dieses Übereinkommen
 nur Anwendung, wenn die Flugnavigationseinrichtungen in der internationalen
 Luftfahrt verwendet werden.
-(6) Die Absätze 2, 3, 4 und 5 dieses Artikels finden auch in den Fällen des Artikels
-1 Absatz 2 Anwendung.
+(6) Die Absätze 2, 3, 4 und 5 dieses Artikels finden auch in den Fällen des Artikels 1 Absatz 2 Anwendung.
 Art. 5
 (1) Jeder Vertragsstaat trifft die notwendigen Massnahmen, um seine Gerichtsbarkeit über die strafbaren Handlungen in folgenden Fällen zu begründen:
 a)
@@ -173,6 +175,12 @@ b)
 
 wenn die strafbare Handlung gegen ein in diesem Staat eingetragenes Luftfahrzeug oder an Bord desselben begangen wird;
 
+3
+
+0.748.710.3
+
+Luftfahrt
+
 c)
 
 wenn das Luftfahrzeug, an Bord dessen die strafbare Handlung begangen
@@ -182,14 +190,9 @@ d)
 
 wenn die strafbare Handlung gegen ein Luftfahrzeug begangen wird, das
 ohne Besatzung an eine Person vermietet wurde, die ihre Hauptbetriebsleitung oder, wenn eine solche nicht besteht, ihren ständigen Aufenthalt in
-3
-
-0.748.710.3
-
-Luftfahrt
-
 diesem Staat hat, oder wenn die strafbare Handlung an Bord eines solchen
 Luftfahrzeugs begangen wird.
+
 (2) Ebenso trifft jeder Vertragsstaat die notwendigen Massnahmen, um seine Gerichtsbarkeit über die strafbaren Handlungen nach Artikel 1 Absatz 1 Buchstaben a,
 b und c nach Artikel 1 Absatz 2, soweit dieser sich auf solche strafbare Handlungen
 bezieht, für den Fall zu begründen, dass der Verdächtige sich in seinem Hoheitsgebiet befindet und dass der betreffende Staat ihn nicht nach Artikel 8 an einen der in
@@ -216,24 +219,25 @@ er unverzüglich den in Artikel 5 Absatz 1 genannten Staaten, dem Staat, dessen
 Staatsangehörigkeit die in Haft genommene Person besitzt, sowie, wenn er es für
 angebracht hält, jedem anderen interessierten Staat die Tatsache, dass diese Person
 in Haft ist, und die Umstände an, welche die Haft rechtfertigen. Der Staat, der die
-vorläufige Untersuchung nach Absatz 2 durchführt, unterrichtet die genannten
-Staaten unverzüglich über das Ergebnis der Untersuchung und teilt ihnen mit, ob er
-seine Gerichtsbarkeit auszuüben beabsichtigt.
-Art. 7
-Der Vertragsstaat, in dessen Hoheitsgebiet der Verdächtige aufgefunden wird, ist,
-wenn er ihn nicht ausliefert, verpflichtet, den Fall ohne irgendeine Ausnahme und
 5
 
 4
 
 Eingefügt durch Art. III des Prot. vom 24. Febr. 1988 in Kraft getreten für die Schweiz in
-ihrem Verhältnis mit den Vertragsstaaten des Prot. am 8. Nov. 1990 (SR 0.748.710.31).
+ihrem Verhältnis mit den Vertragsstaaten des Prot. am 8. Nov. 1990 (AS 1990 1935; BBl
+1989 III 425).
 
 Bekämpfung widerrechtlicher Handlungen
 gegen die Sicherheit der Zivilluftfahrt
 
 0.748.710.3
 
+vorläufige Untersuchung nach Absatz 2 durchführt, unterrichtet die genannten
+Staaten unverzüglich über das Ergebnis der Untersuchung und teilt ihnen mit, ob er
+seine Gerichtsbarkeit auszuüben beabsichtigt.
+Art. 7
+Der Vertragsstaat, in dessen Hoheitsgebiet der Verdächtige aufgefunden wird, ist,
+wenn er ihn nicht ausliefert, verpflichtet, den Fall ohne irgendeine Ausnahme und
 unabhängig davon, ob die strafbare Handlung in seinem Hoheitsgebiet begangen
 wurde, seinen zuständigen Behörden zum Zwecke der Strafverfolgung zu unterbreiten. Diese Behörden treffen ihre Entscheidung in der gleichen Weise wie im Fall
 einer gemeinrechtlichen strafbaren Handlung schwerer Art nach dem Recht dieses
@@ -262,18 +266,18 @@ Betriebsstellen bilden, welche einer gemeinsamen oder internationalen Eintragung
 unterliegende Luftfahrzeuge einsetzen, bezeichnen in geeigneter Weise für jedes
 Luftfahrzeug den Staat unter ihnen, der die Gerichtsbarkeit ausüben und die Eigenschaften des Eintragungsstaats im Sinne dieses Übereinkommens haben soll; sie
 zeigen dies der Internationalen Zivilluftfahrt-Organisation an, die allen Vertragsstaaten dieses Übereinkommens davon Kenntnis gibt.
-Art. 10
-(1) Die Vertragsstaaten bemühen sich in Übereinstimmung mit dem internationalen
-und dem nationalen Recht, alle geeigneten Massnahmen zur Verhinderung der in
-Artikel 1 genannten strafbaren Handlungen zu treffen.
-(2) Ist wegen der Begehung einer der in Artikel 1 genannten strafbaren Handlungen
-ein Flug verzögert oder unterbrochen worden, so erleichtert jeder Vertragsstaat, in
 5
 
 0.748.710.3
 
 Luftfahrt
 
+Art. 10
+(1) Die Vertragsstaaten bemühen sich in Übereinstimmung mit dem internationalen
+und dem nationalen Recht, alle geeigneten Massnahmen zur Verhinderung der in
+Artikel 1 genannten strafbaren Handlungen zu treffen.
+(2) Ist wegen der Begehung einer der in Artikel 1 genannten strafbaren Handlungen
+ein Flug verzögert oder unterbrochen worden, so erleichtert jeder Vertragsstaat, in
 dessen Hoheitsgebiet sich das Luftfahrzeug, die Fluggäste oder die Besatzung befinden, so bald wie möglich den Fluggästen und der Besatzung die Fortsetzung der
 Reise und gibt das Luftfahrzeug und seine Ladung unverzüglich den zum Besitz
 berechtigten Personen zurück.
@@ -309,10 +313,6 @@ oder Anwendung dieses Übereinkommens, die nicht durch Verhandlungen beigelegt
 werden kann, wird auf Verlangen eines dieser Staaten einem Schiedsverfahren
 unterworfen. Können sich die Parteien binnen sechs Monaten nach dem Zeitpunkt,
 zu dem das Schiedsverfahren verlangt worden ist, über seine Ausgestaltung nicht
-einigen, so kann jede dieser Parteien die Streitigkeit dem Internationalen Gerichtshof
-unterbreiten, indem sie einen seiner Satzung entsprechenden Antrag stellt.
-(2) Jeder Staat kann bei der Unterzeichnung oder der Ratifikation des Übereinkommens oder dem Beitritt zu diesem erklären, dass er sich durch Absatz 1 nicht als
-gebunden betrachtet. Die anderen Vertragsstaaten sind gegenüber einem Vertragsstaat, der einen solchen Vorbehalt gemacht hat, durch Absatz 1 nicht gebunden.
 6
 
 Bekämpfung widerrechtlicher Handlungen
@@ -320,6 +320,10 @@ gegen die Sicherheit der Zivilluftfahrt
 
 0.748.710.3
 
+einigen, so kann jede dieser Parteien die Streitigkeit dem Internationalen Gerichtshof
+unterbreiten, indem sie einen seiner Satzung entsprechenden Antrag stellt.
+(2) Jeder Staat kann bei der Unterzeichnung oder der Ratifikation des Übereinkommens oder dem Beitritt zu diesem erklären, dass er sich durch Absatz 1 nicht als
+gebunden betrachtet. Die anderen Vertragsstaaten sind gegenüber einem Vertragsstaat, der einen solchen Vorbehalt gemacht hat, durch Absatz 1 nicht gebunden.
 (3) Ein Vertragsstaat, der einen Vorbehalt nach Absatz 2 gemacht hat, kann diesen
 Vorbehalt jederzeit durch eine an die Depositarregierungen gerichtete Notifikation
 zurückziehen.
@@ -345,9 +349,6 @@ sowie über alle sonstigen Mitteilungen.
 Inkrafttreten gemäss Artikel 102 der Charta der Vereinten Nationen6 und gemäss
 Artikel 83 des Abkommens über die Internationale Zivilluftfahrt (Chicago, 1944)7
 registrieren.
-Art. 16
-(1) Jeder Vertragsstaat kann dieses Übereinkommen durch eine an die Depositarregierungen gerichtete schriftliche Notifikation kündigen.
-(2) Die Kündigung wird sechs Monate nach Eingang der Notifikation bei den Depositarregierungen wirksam.
 
 6
 7
@@ -361,6 +362,9 @@ SR 0.748.0
 
 Luftfahrt
 
+Art. 16
+(1) Jeder Vertragsstaat kann dieses Übereinkommen durch eine an die Depositarregierungen gerichtete schriftliche Notifikation kündigen.
+(2) Die Kündigung wird sechs Monate nach Eingang der Notifikation bei den Depositarregierungen wirksam.
 Zu Urkund dessen haben die unterzeichneten, hierzu von ihren Regierungen gehörig
 befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 Geschehen zu Montreal am 23. September 1971 in drei Urschriften, jede in vier
@@ -375,13 +379,12 @@ Sprache.
 Bekämpfung widerrechtlicher Handlungen
 gegen die Sicherheit der Zivilluftfahrt
 
-Geltungsbereich am 12. Juli 20078
+Geltungsbereich am 24. Juni 20108
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -421,8 +424,6 @@ Dschibuti
 Ecuador
 El Salvador
 Estland
-Fidschi
-Finnland
 
 26. September 1984 B
 20. Mai
@@ -485,10 +486,6 @@ Finnland
 1977 B
 25. September 1979 B
 22. Dezember 1993 B
-5. März
-1973
-13. Juli
-1973 B
 
 26. Oktober
 1984
@@ -555,15 +552,13 @@ Finnland
 1979
 21. Januar
 1994
-4. April
-1973
-12. August
-1973
 
 8
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1978 469, 1979 1535, 1981 1631, 1982 1564, 1984 279, 1985 250, 1986 908,
+1987 1162, 1989 926, 1990 1873, 1992 936, 2004 1625, 2007 4211 und 2010 3379. Eine
+aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 9
 
@@ -575,11 +570,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Fidschi
+Finnland
 Frankreich*
 Gabun
 Gambia
@@ -622,9 +618,11 @@ Kuwait
 Laos
 Lesotho
 Libanon
-Liberia
-Libyen
 
+5. März
+1973
+13. Juli
+1973 B
 30. Juni
 1976 B
 29. Juni
@@ -663,7 +661,7 @@ Libyen
 16. September 1983
 12. Juni
 1974 B
-29. September 1986 B
+29. September 1986
 13. Februar
 1973
 8. November 1996 B
@@ -698,11 +696,11 @@ Libyen
 27. Juli
 1978 B
 23. Dezember 1977 B
-1. Februar
-1982 B
-19. Februar
-1974 B
 
+4. April
+1973
+12. August
+1973
 30. Juli
 1976
 29. Juli
@@ -774,10 +772,6 @@ Libyen
 1978
 22. Januar
 1978
-3. März
-1982
-21. März
-1974
 
 10
 
@@ -790,11 +784,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Liberia
+Libyen
 Liechtenstein
 Litauen
 Luxemburg
@@ -826,6 +821,7 @@ Aruba
 Niederländische Antillen
 Niger
 Nigeria
+Niue
 Norwegen
 Oman*
 Österreich
@@ -835,10 +831,11 @@ Panama
 Papua-Neuguinea*
 Paraguay
 Peru*
-Philippinen
-Polen*
-Portugal*
 
+1. Februar
+1982 B
+19. Februar
+1974 B
 23. Februar
 2001 B
 4. Dezember 1996 B
@@ -886,6 +883,10 @@ Portugal*
 1973
 20. Dezember 1985
 
+3. März
+1982
+21. März
+1974
 25. März
 2001
 3. Januar
@@ -940,6 +941,8 @@ Portugal*
 1973
 2. August
 1973
+30. Oktober
+2009
 31. August
 1973
 4. März
@@ -956,16 +959,11 @@ Portugal*
 1974
 28. Mai
 1978
-25. April
-1973
-27. Februar
-1975
-14. Februar
-1973
 
 1. September 1972
 3. Juli
 1973 B
+30. September 2009 B
 1. August
 1973 B
 2. Februar
@@ -983,12 +981,6 @@ Portugal*
 1974
 28. April
 1978 B
-26. März
-1973
-28. Januar
-1975
-15. Januar
-1973
 
 11
 
@@ -1000,11 +992,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Philippinen
+Polen*
+Portugal*
 Ruanda
 Rumänien*
 Russland
@@ -1024,6 +1018,7 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Südafrika*
@@ -1045,11 +1040,13 @@ Uganda
 Ukraine*
 Ungarn
 Uruguay
-Usbekistan
-Vanuatu
-Venezuela*
-Vereinigte Arabische Emirate
 
+26. März
+1973
+28. Januar
+1975
+15. Januar
+1973
 3. November 1987
 15. August
 1975
@@ -1085,6 +1082,7 @@ Vereinigte Arabische Emirate
 1972
 30. Mai
 1978 B
+10. September 2008 B
 8. November 1983 B
 29. November 1991 B
 30. Mai
@@ -1121,13 +1119,13 @@ Vereinigte Arabische Emirate
 27. Dezember 1972
 12. Januar
 1977 B
-7. Februar
-1994 B
-6. November 1989 B
-21. November 1983
-14. April
-1981 B
 
+25. April
+1973
+27. Februar
+1975
+14. Februar
+1973
 3. Dezember 1987
 14. September 1975
 21. März
@@ -1164,6 +1162,8 @@ Vereinigte Arabische Emirate
 1973
 29. Juni
 1978
+10. Oktober
+2008
 8. Dezember 1983
 29. Dezember 1991
 26. Januar
@@ -1201,12 +1201,6 @@ Vereinigte Arabische Emirate
 1973
 11. Februar
 1977
-9. März
-1994
-6. Dezember 1989
-21. Dezember 1983
-14. Mai
-1981
 
 12
 
@@ -1219,17 +1213,26 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Usbekistan
+Vanuatu
+Venezuela*
+Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich* **
 Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+7. Februar
+1994 B
+6. November 1989 B
+21. November 1983
+14. April
+1981 B
 1. November 1972
 25. Oktober
 1973
@@ -1239,6 +1242,12 @@ Zypern
 27. Juli
 1973
 
+9. März
+1994
+6. Dezember 1989
+21. Dezember 1983
+14. Mai
+1981
 26. Januar
 1973
 24. November 1973
@@ -1250,15 +1259,15 @@ Zypern
 1973
 
 *
-
 **
 
 Vorbehalte und Erklärungen.
 Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internet-Seite der
+mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der
 Internationalen Zivilluftfahrtsorganisation:
-http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 13
 
