@@ -4,8 +4,8 @@ sr: "0.784.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/52"
 title: "Europäisches Übereinkommen vom 24. Januar 2001 über den rechtlichen Schutz von zugangskontrollierten Diensten und von Zugangskontrolldiensten"
 lang: "de"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/52/20050901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-52-20050901-de-pdf-a.pdf"
+version: "2010-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/52/20100625/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-52-20100625-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 20042
 Ratifikationsurkunde von der Schweiz hinterlegt am 11. Mai 2005
 In Kraft getreten für die Schweiz am 1. September 2005
 
-(Stand am 7. Februar 2006)
+(Stand am 25. Juni 2010)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die übrigen Staaten und die Europäische
@@ -106,8 +106,7 @@ macht;
 c.
 
 «Zugangskontrollvorrichtung» jedes Gerät oder Computerprogramm und/
-oder jede Vorrichtung, das oder die dazu bestimmt oder entsprechend angepasst ist, um den Zugang zu einem unter Buchstabe a dieses Artikels
-genannten Dienst in verständlicher Form zu ermöglichen;
+oder jede Vorrichtung, das oder die dazu bestimmt oder entsprechend angepasst ist, um den Zugang zu einem unter Buchstabe a dieses Artikels genannten Dienst in verständlicher Form zu ermöglichen;
 
 SR 0.784.405
 
@@ -165,8 +164,7 @@ g.
 Handelsförderung, Marketing oder Werbung für illegale Vorrichtungen.
 
 Jede Vertragspartei kann jederzeit durch eine an den Generalsekretär des Europarats
-gerichtete Erklärung anzeigen, dass sie neben den in Absatz 1 dieses Artikels
-genannten Handlungen weitere Handlungen für widerrechtlich erklärt.
+gerichtete Erklärung anzeigen, dass sie neben den in Absatz 1 dieses Artikels genannten Handlungen weitere Handlungen für widerrechtlich erklärt.
 
 Kapitel III: Sanktionen und Rechtsbehelfe
 Art. 5
@@ -210,10 +208,7 @@ Internationale Zusammenarbeit
 
 Die Vertragsparteien kommen überein, sich bei der Umsetzung dieses Übereinkommens gegenseitig zu unterstützen. Die Vertragsparteien gewähren sich gegenseitig
 gemäss den Bestimmungen der einschlägigen internationalen Rechtsinstrumente auf
-dem Gebiet der internationalen Zusammenarbeit im straf- und verwaltungsrechtlichen Bereich und gemäss ihrem innerstaatlichen Recht die grösstmögliche
-Zusammenarbeit bei Untersuchungen und gerichtlichen Verfahren betreffend die
-straf- oder verwaltungsrechtlich relevanten Zuwiderhandlungen, die gemäss diesem
-Übereinkommen festgestellt werden.
+dem Gebiet der internationalen Zusammenarbeit im straf- und verwaltungsrechtlichen Bereich und gemäss ihrem innerstaatlichen Recht die grösstmögliche Zusammenarbeit bei Untersuchungen und gerichtlichen Verfahren betreffend die strafoder verwaltungsrechtlich relevanten Zuwiderhandlungen, die gemäss diesem Übereinkommen festgestellt werden.
 Art. 9
 
 Multilaterale Konsultationen
@@ -262,8 +257,7 @@ Vertragsparteien dem Generalsekretär die Annahme der Änderung angezeigt haben.
 6. Das Ministerkomitee kann gestützt auf eine Empfehlung einer multilateralen
 Konsultationssitzung mit der in Artikel 20 Buchstabe d der Satzung des Europarats5
 vorgesehenen Mehrheit der Stimmen und mit einhelliger Zustimmung der Vertreter
-der Vertragsparteien, die Anspruch auf einen Sitz im Ministerkomitee haben,
-beschliessen, dass eine bestimmte Änderung nach Ablauf eines Zeitabschnitts von
+der Vertragsparteien, die Anspruch auf einen Sitz im Ministerkomitee haben, beschliessen, dass eine bestimmte Änderung nach Ablauf eines Zeitabschnitts von
 zwei Jahren nach dem Tag, an dem sie zur Annahme aufgelegt wurde, in Kraft tritt,
 es sei denn, eine Vertragspartei hat dem Generalsekretär des Europarats einen Einwand gegen das Inkrafttreten notifiziert. Wenn ein solcher Einwand notifiziert
 wurde, tritt die Änderung am ersten Tag des Monats nach dem Tag in Kraft, an dem
@@ -311,8 +305,7 @@ Art. 12
 Unterzeichnung und Inkrafttreten
 
 1. Dieses Übereinkommen liegt für die Mitgliedstaaten des Europarats, die anderen
-Vertragsstaaten des Europäischen Kulturabkommens sowie die Europäische
-Gemeinschaft zur Unterzeichnung auf. Diese Staaten und die Europäische Gemeinschaft können ihre Zustimmung, gebunden zu sein, ausdrücken:
+Vertragsstaaten des Europäischen Kulturabkommens sowie die Europäische Gemeinschaft zur Unterzeichnung auf. Diese Staaten und die Europäische Gemeinschaft können ihre Zustimmung, gebunden zu sein, ausdrücken:
 a.
 
 indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung
@@ -441,58 +434,70 @@ zu diesem Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
 Rechtlicher Schutz von zugangskontrollierten Diensten
 und von Zugangskontrolldiensten
 
-Geltungsbereich am 19. Juli 2005
+Geltungsbereich am 25. Juni 20107
 Vertragsstaaten
 
 Ratifikation
 
+Inkrafttreten
+
+Bosnien und Herzegowina
 Bulgarien
+Frankreich
+Kroatien
 Moldau*
 Niederlandea
 Rumänien
 Schweiz
 Zypern
 
+5. Mai
+2010
 17. Juli
+2003
+1. September 2006
+4. Juli
+2007
 26. März
+2003
 23. Januar
+2004
 26. August
+2002
 11. Mai
-27. November
+2005
+27. November 2002
+
+1. September 2010
+1. November 2003
+1. Januar
+2007
+1. November 2007
+1. Juli
+2003
+1. Mai
+2004
+1. Juli
+2003
+1. September 2005
+1. Juli
+2003
 
 *
 
 a
 
-In-Kraft-Treten
-
-2003
-2003
-2004
-2002
-2005
-2002
-
-1. November
-1. Juli
-1. Mai
-1. Juli
-1. September
-1. Juli
-
-2003
-2003
-2004
-2003
-2005
-2003
+7
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite des Europarates:
+http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder bei der Direktion
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereinkommen findet Anwendung auf das Königreich in Europa.
+
+AS 2006 255 und 2010 3433. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 9
 
