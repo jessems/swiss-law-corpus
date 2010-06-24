@@ -4,8 +4,8 @@ sr: "0.784.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/52"
 title: "Convenzione europea del 24 gennaio 2001 sulla tutela dei servizi ad accesso condizionato e dei servizi di accesso condizionato"
 lang: "it"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/52/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-52-20050901-it-pdf-a.pdf"
+version: "2010-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/52/20100625/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-52-20100625-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 14 dicembre 20042
 Ratificata con strumento depositato dalla Svizzera l’11 maggio 2005
 Entrata in vigore per la Svizzera il 1° settembre 2005
 
-(Stato 7 febbraio 2006)
+(Stato 25 giugno 2010)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, gli altri Stati e la Comunità europea,
@@ -104,7 +104,8 @@ articolo sia subordinato ad autorizzazione preliminare e individuale;
 
 c.
 
-«dispositivo di accesso condizionato», apparecchiature o programmi per elaboratori elettronici concepiti o adattati al fine di consentire l’accesso in forma intelligibile ad uno dei servizi menzionati al paragrafo a del presente
+«dispositivo di accesso condizionato», apparecchiature o programmi per elaboratori elettronici concepiti o adattati al fine di consentire l’accesso in
+forma intelligibile ad uno dei servizi menzionati al paragrafo a del presente
 articolo;
 
 RS 0.784.405
@@ -121,7 +122,8 @@ Art. 3
 senza l’autorizzazione del fornitore di servizi.
 Destinatari
 
-La presente Convenzione si applica a tutte le persone fisiche o giuridiche che offrono un servizio protetto, come definito all’articolo 2 lettera a, indipendentemente
+La presente Convenzione si applica a tutte le persone fisiche o giuridiche che
+offrono un servizio protetto, come definito all’articolo 2 lettera a, indipendentemente
 dalla loro nazionalità e dal fatto che una delle Parti possa essere competente in
 materia.
 
@@ -206,7 +208,8 @@ Consultazioni multilaterali
 1. Entro due anni dall’entrata in vigore della presente Convenzione e successivamente ogni due anni, in ogni caso ogni qual volta una Parte lo richiede, si procederà
 a consultazioni multilaterali in seno al Consiglio d’Europa, al fine di esaminare
 l’applicazione della presente Convenzione come pure l’opportunità di effettuare una
-revisione o un ampliamento di alcune delle sue disposizioni, in particolare per quanto concerne le definizioni di cui all’articolo 2. Queste consultazioni avverranno
+revisione o un ampliamento di alcune delle sue disposizioni, in particolare per
+quanto concerne le definizioni di cui all’articolo 2. Queste consultazioni avverranno
 durante riunioni convocate dal Segretario Generale del Consiglio d’Europa.
 2. Ogni Parte può farsi rappresentare alle consultazioni multilaterali da uno o più
 delegati. Ogni Parte ha diritto di voto. Ogni Stato partecipante alla presente Convenzione dispone di un voto. Sulle questioni di sua competenza, la Comunità europea
@@ -426,20 +429,26 @@ Tutela dei servizi ad accesso condizionato e dei servizi di accesso condizionato
 
 0.784.03
 
-Campo d’applicazione il 19 luglio 2005
+Campo d’applicazione il 25 giugno 20107
 Stati Parte
 
 Ratifica
 
+Bosnia ed Erzegovina
 Bulgaria
 Cipro
+Croazia
+Francia
 Moldova*
 Paesi Bassia
-Rumania
+Romania
 Svizzera
 
+5 maggio
 17 luglio
 27 novembre
+4 luglio
+1° settembre
 26 marzo
 23 gennaio
 26 agosto
@@ -449,24 +458,35 @@ Svizzera
 
 a
 
+7
+
 Entrata in vigore
 
+2010
 2003
 2002
+2007
+2006
 2003
 2004
 2002
 2005
 
+1° settembre
 1° novembre
 1° luglio
+1° novembre
+1° gennaio
 1° luglio
 1° maggio
 1° luglio
 1° settembre
 
+2010
 2003
 2003
+2007
+2007
 2003
 2004
 2003
@@ -478,6 +498,10 @@ essere consultati sul Sito Internet del Consiglio d’Europa:
 http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenuti presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 La Conv. s'applica al Regno in Europa.
+
+Completa quello in RU 2006 255 e 2010 3433.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http:// www.dfae.admin.ch/trattati).
 
 9
 
