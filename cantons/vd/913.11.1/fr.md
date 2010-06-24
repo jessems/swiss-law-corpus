@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "913.11.1"
 title: "RÈGLEMENT d'application de la loi du 29 novembre 1961 sur les améliorations foncières"
 lang: "fr"
-version: "2009-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2cdfb6b2-3253-4286-b061-56e04d655db6/html"
+version: "2010-06-25"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/913.11.1?id=7526d03c-f526-419e-ba90-e45d7f640957"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22710"
 format: "portal-html"
 ---
@@ -21,7 +21,7 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu l'article 124 de la loi du 29 novembre 1961 sur les améliorations foncières[^1]
 
-vu le préavis du Département de l'agriculture, de l'industrie et du commerce
+vu le préavis du Département de l'agriculture, de l'industrie et du commerce[^2]
 
 arrête
 
@@ -31,37 +31,37 @@ arrête
 
 <sup>1</sup> Le présent règlement traite des opérations effectuées en application de la loi du 29 novembre 1961 sur les améliorations foncières (LAF)[^1] .
 
-###### Art. 2 Haute surveillance[^2]
+###### Art. 2 Haute surveillance[^3]
 
 <sup>1</sup> Le service en charge des améliorations foncières (ci-après : le service) exerce la haute surveillance des opérations d'améliorations foncières et édicte, après consultation de la commission des directives relatives aux entreprises d'améliorations foncières, les instructions et normes nécessaires.
 
 ## Section I Opérations classiques d'améliorations foncières
 
-###### Art. 2a Etude préliminaire[^3] – a) Cahier des charges
+###### Art. 2a Etude préliminaire[^4] – a) Cahier des charges
 
 <sup>1</sup> L'étude préliminaire est réalisée sur la base d'un cahier des charges soumis à l'approbation du service. La question de la mise à disposition des terrains nécessaires aux mesures de compensation écologique, à la création de réseaux de biotopes ou à la remise à ciel ouvert de cours d'eau fait partie de cette étude.
 
-###### Art. 2b b) Réunion des organismes intéressés[^4]
+###### Art. 2b b) Réunion des organismes intéressés[^5]
 
 <sup>1</sup> Le service juge de l'opportunité de convoquer les organismes pouvant avoir un intérêt à faire valoir dans le projet (municipalités, services de l'Etat, entreprises et services publics et autres associations habilitées à se prononcer). Lors de cette réunion, chaque intéressé communique les renseignements nécessaires à la poursuite de l'étude et indique les contraintes à prendre en compte.
 
-###### Art. 2c c) Consultation publique[^5]
+###### Art. 2c c) Consultation publique[^6]
 
-<sup>1</sup> Sous réserve de l'article 85g, la consultation publique est organisée par le service.
+<sup>1</sup> Sous réserve de l'article 85g LAF[^1] , la consultation publique est organisée par le service. Les résultats de cette consultation servent de base au préavis établi par le service à l'intention des initiateurs.
 
-###### Art. 3 Commission de classification[^6]
+###### Art. 3 Commission de classification[^7]
 
 <sup>1</sup> Le président, à défaut le vice-président, et le secrétaire engagent la commission de classification par leur signature collective.
 
 <sup>2</sup> L'âge limite pour exercer l'activité de commissaire est fixé en principe à 70 ans.
 
-###### Art. 4 Organisation des enquêtes[^7]
+###### Art. 4 Organisation des enquêtes[^8]
 
 <sup>1</sup> Les enquêtes incombant aux syndicats d'améliorations foncières en vertu des articles 63 et 85p LAF[^1] sont organisées par le service après examen des dossiers.
 
 <sup>2</sup> La mise à l'enquête de l'avant-projet des travaux est précédée d'une consultation des services de l'Etat, organisée par le service.
 
-###### Art. 5 Liquidation d'enquête[^8]
+###### Art. 5 Liquidation d'enquête[^9]
 
 <sup>1</sup> La liquidation des réclamations se fait :
 
@@ -78,7 +78,7 @@ arrête
 
 <sup>6</sup> Par ailleurs, si une modification implique des charges financières, le comité de direction, le service et, le cas échéant, l'entreprise de grands travaux doivent être consultés.
 
-<sup>7</sup> Sont réservées les dispositions de l'article 5 LAF, alinéas 3 et 4 et de l'article 17 du règlement d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement[^9] .
+<sup>7</sup> Sont réservées les dispositions de l'article 5 LAF, alinéas 3 et 4 et de l'article 17 du règlement d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement[^10] .
 
 ###### Art. 6 Modifications après enquête
 
@@ -86,27 +86,27 @@ arrête
 
 <sup>2</sup> Toutes les modifications doivent être datées et portées en surcharge de couleur après biffage des éléments caducs.
 
-###### Art. 7 Consultation des services de l'Etat[^10]
+###### Art. 7 Consultation des services de l'Etat[^11]
 
 <sup>1</sup> Les services interviennent lors de la consultation sur l'avant-projet. Les services ne sont admis à intervenir à l'occasion des enquêtes sur des objets soumis à leur consultation que s'ils agissent en qualité de représentants de l'Etat de Vaud, propriétaire d'immeubles.
 
 <sup>2</sup> Les services qui seront appelés à délivrer ultérieurement une autorisation spéciale émettent un préavis liant.
 
-<sup>3</sup> La consultation a une durée de 30 jours. L'intervention se fait par écrit ; elle doit être motivée. Le service transmet les interventions à la commission de classification qui tente de régler les divergences éventuelles entre les services et le syndicat ou entre les services eux-mêmes.
+<sup>3</sup> La consultation a une durée de trois mois. L'intervention se fait par écrit ; elle doit être motivée. Le service transmet les interventions à la commission de classification qui tente de régler les divergences éventuelles entre les services et le syndicat ou entre les services eux-mêmes.
 
 <sup>4</sup> A défaut d'entente, le service se détermine formellement en émettant un avis ou en rendant une décision. Dans le premier cas, la commission de classification cherche à intégrer l'avis du service à son projet. Elle communique ses conclusions au service, par écrit et en les motivant. Dans le second cas, le service notifie sa décision, qui fait l'objet d'une annonce dans la Feuille des avis officiels. La publication tient lieu, pour les tiers, de notification de la décision qui peut être consultée au service pendant le délai de recours. Le recours éventuel contre la décision d'un service doit être liquidé avant l'enquête.
 
 <sup>5</sup> Lorsque, dans ce cadre, une modification est apportée à l'avant-projet des travaux, l'accord des autres services concernés doit être obtenu.
 
-<sup>6</sup> Sont réservées les dispositions de l'article 17 du règlement d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement[^9] .
+<sup>6</sup> Sont réservées les dispositions de l'article 17 du règlement d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement[^10] .
 
 <sup>7</sup> Avant la mise à l'enquête du projet d'exécution, la commission de classification prend contact avec les services directement intéressés par les modifications intervenues depuis la consultation de l'avant-projet des travaux et avec ceux qui ont demandé à être consultés sur le dossier d'exécution. La commission de classification joint au dossier d'enquête les préavis desdits services.
 
 ###### Art. 8 Mutations de la propriété
 
-<sup>1</sup> Sous réserve des articles 34 et 53 à 55 du présent règlement, fondés sur l'article 36 de la loi du 23 mai 1972 sur le registre foncier , les mutations de la propriété sont soumises à la forme authentique.
+<sup>1</sup> Sous réserve des articles 34 et 53 à 55 du présent règlement, fondés sur l'article 36 de la loi du 23 mai 1972 sur le registre foncier[^12] , les mutations de la propriété sont soumises à la forme authentique.
 
-###### Art. 9 Acte authentique lors de mutations de la propriété[^11]
+###### Art. 9 Acte authentique lors de mutations de la propriété[^13]
 
 <sup>1</sup> Le notaire précise dans l'acte que, sous réserve du sort des versements anticipés, l'acquéreur reprend dans le syndicat les droits et obligations du vendeur, notamment que l'acquéreur :
 
@@ -116,7 +116,7 @@ arrête
 
 <sup>2</sup> En cas de mutation, sur la base d'une pièce justificative remise par les parties au caissier du syndicat, celui-ci rembourse les versements anticipés au vendeur ou les transfère sur le compte de l'acquéreur.
 
-###### Art. 10 Mutations avant le transfert de propriété (remaniement parcellaire)[^12]
+###### Art. 10 Mutations avant le transfert de propriété (remaniement parcellaire)[^14]
 
 <sup>1</sup> Les mutations sont inscrites au registre foncier sur la base de l'ancien état, sans garantie quant à l'attribution dans le nouvel état. En cas de fractionnement d'une parcelle de l'ancien état, le plan de mutation est établi sur la base du plan cadastral en vigueur; il est admis de ne pas matérialiser les limites (procéder par limites théoriques). L'autorisation de morcellement prévue à l'article 112 LAF[^1] reste nécessaire.
 
@@ -139,7 +139,7 @@ arrête
 
 ## Section II Spécificités relatives aux opérations d'améliorations foncières dans les terrains à bâtir
 
-###### Art. 11a Avance de frais relative aux études préliminaires[^13]
+###### Art. 11a Avance de frais relative aux études préliminaires[^15]
 
 <sup>1</sup> Sous réserve de l'alinéa 2, le montant maximal de l'avance est de 1 franc par m² de surfaces comprises à l'intérieur du périmètre provisoire des études préliminaires délimité initialement par l'autorité compétente.
 
@@ -147,35 +147,35 @@ arrête
 
 <sup>3</sup> La complexité est liée notamment aux difficultés particulières inhérentes au parcellaire et à l'état des droits réels.
 
-###### Art. 11b Groupe d'experts chargé des études préliminaires[^14]
+###### Art. 11b Groupe d'experts chargé des études préliminaires[^16]
 
 <sup>1</sup> Le groupe d'experts prévu à l'article 85e LAF[^1] se compose d'un géomètre officiel et d'un urbaniste chargés d'élaborer le projet des études préliminaires, ainsi que d'un notaire ou d'autres spécialistes à titre de conseil.
 
 <sup>2</sup> L'autorité compétente fixe un cahier des charges pour le groupe d'experts.
 
-###### Art. 11c Dossier pour l'examen des services de l'Etat[^15]
+###### Art. 11c Dossier pour l'examen des services de l'Etat[^17]
 
-<sup>1</sup> Le projet est remis en quatre exemplaires au service en vue de la procédure d'examen prévue à l'article 85f LAF[^1] .
+<sup>1</sup> Le projet est remis en huit exemplaires au service en vue de la procédure d'examen prévue à l'article 85f LAF[^1] .
 
-###### Art. 11d Constitution d'un syndicat par la commune[^16]
+###### Art. 11d Constitution d'un syndicat par la commune[^18]
 
 <sup>1</sup> Avant d'ordonner un syndicat d'améliorations foncières en application de l'article 85k LAF[^1] , la municipalité requiert le préavis du service.
 
 <sup>2</sup> Elle communique sa décision au service chargé de procéder à toutes les opérations nécessaires à la constitution et au suivi de l'entreprise jusqu'à sa dissolution.
 
-###### Art. 11e Règles générales d'application[^17]
+###### Art. 11e Règles générales d'application[^19]
 
 <sup>1</sup> Sous réserve des articles 11a à 11d, les dispositions générales régissant les opérations d'améliorations foncières sont au surplus applicables par analogie pour les terrains à bâtir.
 
 # Chapitre II Création du syndicat
 
-###### Art. 12 Liste des propriétaires pour la majorité (syndicat volontaire)[^18]
+###### Art. 12 Liste des propriétaires pour la majorité (syndicat volontaire)[^20]
 
 <sup>1</sup> La liste, par chapitre cadastral, des propriétaires dont les immeubles sont compris dans le périmètre provisoire de l'entreprise projetée est établie sur les formules délivrées par le service. Elle est dressée, à la demande des initiateurs, par un ingénieur géomètre breveté ou par le conservateur du registre foncier.
 
 <sup>2</sup> Cette liste est nécessaire pour les deux procédures de l'article 22 LAF[^1] .
 
-###### Art. 13 Dossier de la constitution du syndicat[^19]
+###### Art. 13 Dossier de la constitution du syndicat[^21]
 
 <sup>1</sup> Le dossier de la constitution comprend les pièces suivantes :
 
@@ -188,7 +188,7 @@ arrête
 
 <sup>1</sup> Le périmètre général qui est soumis à l'enquête correspond au périmètre provisoire, modifié le cas échéant pour le rendre conforme aux règles de l'article 52, alinéa 1, LAF[^1] .
 
-###### Art. 15 Secteurs[^20]
+###### Art. 15 Secteurs[^22]
 
 <sup>1</sup> Les secteurs sont des portions de territoire comprises dans le périmètre général et dans lesquelles les opérations sont menées de manière indépendante.
 
@@ -200,13 +200,13 @@ arrête
 
 <sup>5</sup> Seuls l'élection du comité de direction, de la commission de gestion, de la commission de classification, la désignation du ou des techniciens, ainsi que les problèmes d'intérêts communs à tous les secteurs sont de la compétence exclusive de l'assemblée générale plénière.
 
-###### Art. 16 Secteurs forestiers[^21]
+###### Art. 16 Secteurs forestiers[^23]
 
 <sup>1</sup> Dans les secteurs forestiers, l'étude des ouvrages est faite par un ingénieur forestier.
 
 <sup>2</sup> Le Service des forêts, de la faune et de la nature (SFFN) fixe la composition des dossiers.
 
-###### Art. 17 Sous-périmètres (remaniement parcellaire)[^22]
+###### Art. 17 Sous-périmètres (remaniement parcellaire)[^24]
 
 <sup>1</sup> Le périmètre général ou le secteur sont subdivisés en sous-périmètres, de manière à respecter les règles d'attribution des immeubles prévues à l'article 55 LAF[^1] .
 
@@ -214,13 +214,13 @@ arrête
 
 <sup>1</sup> Le comité de direction requiert, par district, l'inscription de la mention «améliorations foncières» au registre foncier. S'il s'agit de fractions de communes, la réquisition mentionne le numéro des parcelles; elle est alors accompagnée d'un plan des périmètres.
 
-<sup>2</sup> Le registre foncier est dispensé de l'avis aux propriétaires prévu par l'article 969 du Code civil suisse .
+<sup>2</sup> Le registre foncier est dispensé de l'avis aux propriétaires prévu par l'article 969 du Code civil suisse[^25] .
 
 ###### Art. 19 Relevé des servitudes
 
 <sup>1</sup> Le registre foncier dresse, sur demande de l'ingénieur géomètre du syndicat, une liste des numéros des servitudes, des charges foncières et des droits annotés.
 
-###### Art. 20 Modifications ultérieures du périmètre[^23]
+###### Art. 20 Modifications ultérieures du périmètre[^26]
 
 <sup>1</sup> Si la commission de classification se propose de modifier ultérieurement le périmètre, elle doit obtenir la majorité des propriétaires attestée, pour chaque extension et chaque diminution, à moins qu'il ne s'agisse de petites modifications.
 
@@ -232,16 +232,16 @@ arrête
 
 # Chapitre III Avant-projet des travaux
 
-###### Art. 21 …[^24]
+###### Art. 21 …[^27]
 
-###### Art. 22 Protection des sources[^25]
+###### Art. 22 Protection des sources[^28]
 
 <sup>1</sup> La protection des sources doit être résolue avec :
 
-- Le Service des eaux, sols et assainissement/SESA (eaux souterraines) et le Laboratoire cantonal (inspection des eaux) pour tous les captages qui doivent être protégés au sens de la loi sur la santé publique[^26] , de la LAF[^1] et des lois fédérale et cantonale sur la protection des eaux[^27] ;
+- Le Service des eaux, sols et assainissement/SESA (eaux souterraines) et le Laboratoire cantonal (inspection des eaux) pour tous les captages qui doivent être protégés au sens de la loi sur la santé publique[^29] , de la LAF[^1] et des lois fédérale et cantonale sur la protection des eaux[^30] ;
 - La municipalité pour les sources privées non soumises au contrôle institué par la loi sur la santé publique.
 
-###### Art. 23 Défrichements[^28]
+###### Art. 23 Défrichements[^31]
 
 <sup>1</sup> Aucune surface soumise au régime forestier ne peut être défrichée sans autorisation du SFFN.
 
@@ -251,21 +251,21 @@ arrête
 
 # Chapitre IV Remaniement parcellaire
 
-## Section I Estimation des immeubles et calcul des valeurs foncières de l'ancien état[^29]
+## Section I Estimation des immeubles et calcul des valeurs foncières de l'ancien état[^32]
 
-###### Art. 24 Estimation[^30]
+###### Art. 24 Estimation[^33]
 
 <sup>1</sup> La commission de classification procède à l'estimation des immeubles et des valeurs passagères. Elle taxe également le domaine public qui passera au domaine privé dans le nouvel état. Dans les sous-périmètres forestiers, l'estimation des immeubles et des bois sur pied est faite en collaboration avec un ingénieur forestier.
 
-###### Art. 25 Prise de possession anticipée[^31]
+###### Art. 25 Prise de possession anticipée[^34]
 
 <sup>1</sup> Lorsque l'entreprise de grands travaux demande la prise de possession anticipée, une enquête sur l'estimation des immeubles est organisée au préalable; elle porte sur l'ensemble du périmètre et vaut également enquête sur les taxes-types.
 
-###### Art. 26 Calcul des valeurs foncières de l'ancien état[^32]
+###### Art. 26 Calcul des valeurs foncières de l'ancien état[^35]
 
 <sup>1</sup> Le calcul des valeurs foncières de l'ancien état s'opère sur la base des surfaces techniques déterminées par l'ingénieur géomètre du syndicat. Ces surfaces sont publiées à l'occasion de l'enquête sur les estimations et le nouvel état. A l'occasion de ce calcul, les surfaces cadastrales doivent être contrôlées; les surfaces erronées font l'objet d'une rectification au registre foncier par l'intermédiaire du Service de l'information sur le territoire.
 
-###### Art. 27 Emprise des ouvrages collectifs[^33]
+###### Art. 27 Emprise des ouvrages collectifs[^36]
 
 <sup>1</sup> La valeur de l'emprise nécessaire aux ouvrages du syndicat est prélevée sur la valeur des immeubles, selon la quote-part fixée pour chaque immeuble.
 
@@ -275,15 +275,15 @@ arrête
 
 <sup>1</sup> L'article 97 LAF[^1] s'applique par analogie à l'acquisition de l'emprise nécessaire à la correction de routes cantonales et de cours d'eau, ou aux élargissements de chemins communaux hors gabarit «améliorations foncières».
 
-###### Art. 29 Prétention[^34]
+###### Art. 29 Prétention[^37]
 
 <sup>1</sup> La prétention du propriétaire est constituée par le total des valeurs nettes de ses immeubles, indiqués également par sous-périmètre.
 
 <sup>2</sup> La valeur nette des immeubles est obtenue en soustrayant la valeur d'emprise de la valeur foncière de l'ancien état.
 
-## Section II Répartition des immeubles[^35]
+## Section II Répartition des immeubles[^38]
 
-###### Art. 30 Limites du nouveau domaine public[^36]
+###### Art. 30 Limites du nouveau domaine public[^39]
 
 <sup>1</sup> Le projet du nouvel état ne peut tenir compte d'un nouveau domaine public hors gabarit "améliorations foncières" que si les questions suivantes sont résolues dans un délai imparti par la commission de classification :
 
@@ -296,11 +296,11 @@ arrête
 
 <sup>2</sup> Le dossier pour le transfert de propriété n'en tiendra compte que si les nouvelles limites territoriales sont approuvées à temps. A défaut, le dossier sera présenté sur la base des limites existantes.
 
-###### Art. 32 Voeux des propriétaires[^37]
+###### Art. 32 Voeux des propriétaires[^40]
 
 <sup>1</sup> Avant l'étude de la répartition des immeubles, la commission de classification demande aux propriétaires quels sont leurs voeux pour l'attribution des nouveaux immeubles.
 
-###### Art. 33[^38]
+###### Art. 33[^41]
 
 <sup>1</sup> Pour l'enquête sur le nouvel état, les sous-périmètres définis antérieurement doivent être mis à jour en fonction des modifications apportées au plan des zones ou au cadastre viticole.
 
@@ -312,7 +312,7 @@ arrête
 
 <sup>5</sup> Lorsqu'une plus-value ou moins-value considérable résulte de l'adaptation des sous-périmètres, les prétentions de tous les propriétaires sont modifiées de manière à répartir la plus-value ou moins-value proportionnellement aux prétentions.
 
-###### Art. 34 Suppression de chapitres cadastraux[^39]
+###### Art. 34 Suppression de chapitres cadastraux[^42]
 
 <sup>1</sup> La suppression de chapitres cadastraux est possible dans les cas suivants :
 
@@ -327,17 +327,17 @@ arrête
 
 <sup>2</sup> La valeur de la prétention est versée dans le cadre du paiement des soultes.
 
-###### Art. 35 Attribution[^40]
+###### Art. 35 Attribution[^43]
 
 <sup>1</sup> Le périmètre dans lequel la commisiion de classification attribue le nouvel état doit correspondre exactement au périmètre du syndicat ou du secteur intéressé.
 
-###### Art. 36 Protection des sources[^41]
+###### Art. 36 Protection des sources[^44]
 
 <sup>1</sup> Lors de l'estimation des valeurs passagères, il doit être tenu compte que le droit à une source ou à un pompage d'eau souterraine implique l'obligation de s'abstenir de tout acte qui puisse nuire à la qualité ou à la quantité d'eau captée, alors même qu'il n'existe pas de zones de protection inscrites au registre foncier.
 
 <sup>2</sup> Si la parcelle sourcière ne peut être attribuée au bénéficiaire du droit d'eau, il convient d'établir des zones de protection selon les directives du SESA (eaux souterraines).
 
-<sup>3</sup> Les zones de protection, au sens des lois fédérale et cantonale sur la protection des eaux[^27] , doivent faire l'objet de servitudes.
+<sup>3</sup> Les zones de protection, au sens des lois fédérale et cantonale sur la protection des eaux[^30] , doivent faire l'objet de servitudes.
 
 ## Section III Nouvel état de propriété
 
@@ -347,7 +347,7 @@ arrête
 
 <sup>2</sup> Si les enquêtes sur le nouvel état ont lieu en même temps dans les deux syndicats, le ou les périmètres doivent être modifiés pour supprimer le recouvrement.
 
-###### Art. 38 Compte de l'ancien état[^42]
+###### Art. 38 Compte de l'ancien état[^45]
 
 <sup>1</sup> Le compte de l'ancien état est établi par chapitre cadastral. Pour les immeubles propriété de l'Etat, le compte est établi par service. Les chapitres cadastraux de l'ancien état doivent correspondre à ceux inscrits au registre foncier, sous réserve des surfaces et de l'application des dispositions prévues aux articles 11 et 34.
 
@@ -361,7 +361,7 @@ arrête
 
 <sup>1</sup> Les limites du nouveau domaine public étant fixées par un projet susceptible de modification lors de sa réalisation, les surfaces des parcelles riveraines sont provisoires, leurs limites avec le domaine public dépendant de l'exécution des travaux. Ces limites sont fixées d'entente avec le service gérant.
 
-###### Art. 40 Compte du nouvel état et tableau comparatif[^43]
+###### Art. 40 Compte du nouvel état et tableau comparatif[^46]
 
 <sup>1</sup> Les chapitres cadastraux du nouvel état doivent correspondre exactement à ceux inscrits au registre foncier, sous réserve de la création de chapitre en copropriété, de la création d'un chapitre "Syndicat" et de la suppression de chapitres (voir art. 34). Pour les immeubles propriété de l'Etat, le compte est établi par service.
 
@@ -375,15 +375,15 @@ arrête
 
 ## Section IV Entrée en vigueur du nouvel état
 
-###### Art. 43 Mise en culture des nouveaux immeubles (secteur agricole ou viticole)[^44]
+###### Art. 43 Mise en culture des nouveaux immeubles (secteur agricole ou viticole)[^47]
 
 <sup>1</sup> La mise en culture des nouveaux immeubles est autorisée par le département en charge des améliorations foncières aux conditions prévues par l'article 67 LAF[^1] .
 
-###### Art. 44 Mise en exploitation des nouveaux immeubles (secteur forestier)[^45]
+###### Art. 44 Mise en exploitation des nouveaux immeubles (secteur forestier)[^48]
 
 <sup>1</sup> La commission de classification notifie la date de mise en exploitation des forêts aux conditions prévues par l'article 80 LAF[^1] .
 
-###### Art. 45 Transfert de propriété des autres droits[^46]
+###### Art. 45 Transfert de propriété des autres droits[^49]
 
 <sup>1</sup> Le département en charge des améliorations foncières arrête la date de ce transfert. Lorsqu'il est fait application des dispositions de la LAF[^1] relatives aux terrains à bâtir, la date du transfert coïncide avec l'inscription du nouvel état au registre foncier.
 
@@ -391,7 +391,7 @@ arrête
 
 <sup>3</sup> Le nouvel état de propriété est définitif sous réserve des articles 53 à 55.
 
-###### Art. 46 Tableau des soultes[^47]
+###### Art. 46 Tableau des soultes[^50]
 
 <sup>1</sup> L'ingénieur géomètre établit, pour l'ensemble de l'entreprise ou par secteur, un tableau des soultes qui indique la soulte totale par propriétaire. Ce tableau est ensuite complété par l'inscription "Titre exécutoire pour le paiement des soultes", avec la date du transfert. Il est signé par la commission de classification.
 
@@ -405,7 +405,7 @@ arrête
 
 <sup>2</sup> Pour les remaniements de terrains à bâtir, la procédure d'inscription du nouvel état précède le transfert de propriété.
 
-###### Art. 48 Enquête sur l'inscription du nouvel état[^48]
+###### Art. 48 Enquête sur l'inscription du nouvel état[^51]
 
 <sup>1</sup> Le feuillet et les pièces justificatives sont soumis à l'enquête publique au registre foncier. Le dossier du nouvel état est tenu à disposition à titre de justificatif des opérations entreprises par le registre foncier. Un avis personnel est adressé, sous pli simple, à chaque propriétaire, créancier hypothécaire et bénéficiaire de droits personnels, cinq jours avant le début de l'enquête.
 
@@ -415,7 +415,7 @@ arrête
 
 ###### Art. 49 Liquidation des observations de l'enquête sur l'inscription du nouvel état
 
-<sup>1</sup> Les observations sont liquidées par le registre foncier qui se détermine par écrit sur chaque intervention formulée sur ses opérations et écarte les observations qui auraient dû être présentées à une autre enquête ou devant une autre autorité. Les décisions du registre foncier sont prises et notifiées conformément à l'article 31 de la loi sur le registre foncier . L'autorité de recours est le Département des finances.
+<sup>1</sup> Les observations sont liquidées par le registre foncier qui se détermine par écrit sur chaque intervention formulée sur ses opérations et écarte les observations qui auraient dû être présentées à une autre enquête ou devant une autre autorité. Les décisions du registre foncier sont prises et notifiées conformément à l'article 31 de la loi sur le registre foncier[^12] . L'autorité de recours est le Département des finances.
 
 ###### Art. 50 Mise à jour des titres hypothécaires
 
@@ -429,11 +429,11 @@ arrête
 
 # Chapitre V Exécution des travaux
 
-###### Art. 52 Périmètre de plus-value[^49]
+###### Art. 52 Périmètre de plus-value[^52]
 
 <sup>1</sup> Si la commission de classification entend faire application de l'article 37 LAF[^1] , le périmètre de plus-value doit être mis à l'enquête avant le début des travaux.
 
-###### Art. 53 Exécution du projet et modifications en cours d'exécution[^50]
+###### Art. 53 Exécution du projet et modifications en cours d'exécution[^53]
 
 <sup>1</sup> Les travaux doivent être exécutés conformément aux documents d'enquête.
 
@@ -447,7 +447,7 @@ arrête
 
 # Chapitre VI Opérations finales
 
-###### Art. 54 Modifications des limites et des servitudes résultant de l'exécution des travaux[^51]
+###### Art. 54 Modifications des limites et des servitudes résultant de l'exécution des travaux[^54]
 
 <sup>1</sup> Les modifications de surfaces, qui peuvent notamment provenir des changements aux limites ou aux servitudes suite à l'exécution des travaux, font l'objet d'un tableau des soultes complémentaires établi par la commission de classification. Les soultes sont calculées à la valeur moyenne de l'immeuble ou à la valeur d'estimation d'enquête et basées sur la différence entre la nouvelle et l'ancienne surface, la nouvelle pouvant être issue de la mensuration combinée aux travaux géométriques de remaniement parcellaire. La commission de classification envoie ce tableau à chaque propriétaire concerné en les invitant par lettre signature à faire part d'éventuelles observations dans les 30 jours.
 
@@ -455,9 +455,9 @@ arrête
 
 ###### Art. 55 Autres modifications des limites et servitudes
 
-<sup>1</sup> D'autres modifications ne peuvent être apportées aux limites ou servitudes qu'en application de l'article 36 de la loi sur le registre foncier .
+<sup>1</sup> D'autres modifications ne peuvent être apportées aux limites ou servitudes qu'en application de l'article 36 de la loi sur le registre foncier[^12] .
 
-###### Art. 56 Dossier pour le registre foncier suite aux modifications de limites[^52]
+###### Art. 56 Dossier pour le registre foncier suite aux modifications de limites[^55]
 
 <sup>1</sup> Le dossier pour le registre foncier, établi par la commission de classification, accompagne le dossier des documents cadastraux finals, sauf si une situation exceptionnelle a justifiée une livraison antérieure.
 
@@ -469,7 +469,7 @@ arrête
 
 <sup>1</sup> Si un périmètre de plus-value a été fixé en application de l'article 52, l'enquête sur la contribution de plus-value peut intervenir dès la fin des travaux et, au plus tard, en même temps que l'enquête sur la répartition des frais.
 
-###### Art. 58 Moins-values[^53]
+###### Art. 58 Moins-values[^56]
 
 <sup>1</sup> Les indemnités relatives aux moins values doivent être fixées par la commission de classification lorsque les travaux sont terminés. Elles sont mises à l'enquête au plus tard avec la répartition des frais.
 
@@ -479,68 +479,81 @@ arrête
 
 <sup>1</sup> Les frais sont exigibles le jour où les observations et recours relatifs à l'enquête sont liquidés. Le tableau d'enquête est complété par la date d'exigibilité et par l'inscription «Titre exécutoire pour le paiement des frais», puis signé par la c.cl.
 
+###### Art. 59a Emoluments administratifs[^57]
+
+<sup>1</sup> Le département, par son service, peut prélever les émoluments administratifs suivants principalement selon le temps consacré et la complexité du dossier
+
+| a) | pour les syndicats de terrains à bâtir |  |  |  |
+|---|---|---|---|---|
+|  | 1. pour les décisions | Fr. 250.- à Fr. 2'500.- |  |  |
+|  | 2. pour toute autre prestation | Fr. 250.- à Fr.10'000.- |  |  |
+| b) | pour les décisions et toutes les autres prestations relatives aux corrections de limites en zone à bâtir | Fr. 500.- à Fr. 5'000.- |  |  |
+| c) | pour les autorisations de morcellement | Fr. 250.- à Fr. 2'500.- |  |  |
+| d) | pour les décisions de restitution de subvention | Fr. 250.- à Fr. 2'500.- |  |  |
+
 ###### Art. 60 Abrogation
 
 <sup>1</sup> Le règlement du 20 septembre 1985 d'application de la loi du 29 novembre 1961 sur les améliorations foncières est abrogé.
 
-###### Art. 61 Disposition d'exécution[^54]
+###### Art. 61 Disposition d'exécution[^58]
 
 <sup>1</sup> Le département en charge des améliorations foncières est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
 
 [^1]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
-[^2]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 2; entrée en vigueur au 01.10.2006)
-[^3]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 2a; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 2a; entrée en vigueur au 01.10.2006)
-[^4]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 2b; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 2b; entrée en vigueur au 01.10.2006)
-[^5]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 2c; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 2c; entrée en vigueur au 01.10.2006) / Modif. 5 du 01.07.2009 (Modification Al. 1; entrée en vigueur au 01.07.2009) / Modif. 6 du 16.06.2010 (Modification Art. 2c; entrée en vigueur au 25.06.2010; Introduction Art. 59a; entrée en vigueur au 25.06.2010)
-[^6]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 3; entrée en vigueur au 01.10.2006) / Modif. 5 du 01.07.2009 (Modification Al. t; entrée en vigueur au 01.07.2009; Introduction Al. 2; entrée en vigueur au 01.07.2009)
-[^7]: Historique: Modif. 2 du 29.01.1993 (Modification Al. 2; entrée en vigueur au 29.01.1993; Introduction Al. 6; entrée en vigueur au 29.01.1993) / Modif. 4 du 09.08.2006 (Modification Art. 4; entrée en vigueur au 01.10.2006) / Modif. 5 du 01.07.2009 (Modification Al. 1; entrée en vigueur au 01.07.2009)
-[^8]: Historique: Modif. 1 du 06.12.1991 (Modification Al. 3; entrée en vigueur au 06.12.1991; Introduction Al. 7; entrée en vigueur au 06.12.1991) / Modif. 3 du 01.12.1999 (Modification Al. 1,7; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1-4,6; entrée en vigueur au 01.10.2006)
-[^9]: Ordonnance du 19.10.1988 relative à l’étude de l’impact sur l’environnement (RS 814.011)
-[^10]: Historique: Modif. 1 du 06.12.1991 (Introduction Al. 5; entrée en vigueur au 06.12.1991) / Modif. 2 du 29.01.1993 (Modification Al. 1,4; entrée en vigueur au 29.01.1993) / Modif. 3 du 01.12.1999 (Introduction Al. 1bis; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1,3,4,7; entrée en vigueur au 01.10.2006) / Modif. 6 du 16.06.2010 (Modification Al. 3; entrée en vigueur au 25.06.2010; Introduction Art. 59a; entrée en vigueur au 25.06.2010)
-[^11]: Historique: Modif. 1 du 06.12.1991 (Modification Art. 9; entrée en vigueur au 06.12.1991) / Modif. 5 du 01.07.2009 (Modification Art. 9; entrée en vigueur au 01.07.2009)
-[^12]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 3; entrée en vigueur au 01.10.2006)
-[^13]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 11a; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006)
-[^14]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 11b; entrée en vigueur au 01.12.1999)
-[^15]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 11c; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 11c; entrée en vigueur au 01.10.2006) / Modif. 6 du 16.06.2010 (Modification Art. 11c; entrée en vigueur au 25.06.2010; Introduction Art. 59a; entrée en vigueur au 25.06.2010)
-[^16]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 11d; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 11d; entrée en vigueur au 01.10.2006)
-[^17]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 11e; entrée en vigueur au 01.12.1999)
-[^18]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 1; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. t,1; entrée en vigueur au 01.10.2006)
-[^19]: Historique: Modif. 3 du 01.12.1999 (Modification Art. 13; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 13; entrée en vigueur au 01.10.2006)
-[^20]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 5; entrée en vigueur au 01.10.2006)
-[^21]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 2; entrée en vigueur au 01.12.1999)
-[^22]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 17; entrée en vigueur au 01.10.2006)
-[^23]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 1,2; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1-2; entrée en vigueur au 01.10.2006)
-[^24]: Historique: Modif. 3 du 01.12.1999 (Abrogation Art. 21; entrée en vigueur au 01.12.1999)
-[^25]: Historique: Modif. 3 du 01.12.1999 (Modification Art. 22; entrée en vigueur au 01.12.1999)
-[^26]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[^27]: Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20) et loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
-[^28]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 1,2; entrée en vigueur au 01.12.1999)
-[^29]: Historique: Modif. 4 du 09.08.2006 (Modification ; entrée en vigueur au 01.10.2006)
-[^30]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 24; entrée en vigueur au 01.10.2006)
-[^31]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 25; entrée en vigueur au 01.10.2006)
-[^32]: Historique: Modif. 3 du 01.12.1999 (Modification Art. 26; entrée en vigueur au 01.12.1999)
-[^33]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006)
-[^34]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 29; entrée en vigueur au 01.10.2006)
-[^35]: Historique: Modif. 4 du 09.08.2006 (Modification ; entrée en vigueur au 01.10.2006)
-[^36]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 30; entrée en vigueur au 01.10.2006)
-[^37]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 32; entrée en vigueur au 01.10.2006)
-[^38]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 2-4; entrée en vigueur au 01.10.2006)
-[^39]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006)
-[^40]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 35; entrée en vigueur au 01.10.2006)
-[^41]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 2; entrée en vigueur au 01.12.1999)
-[^42]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 1; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1,4; entrée en vigueur au 01.10.2006)
-[^43]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 40; entrée en vigueur au 01.10.2006)
-[^44]: Historique: Modif. 3 du 01.12.1999 (Modification Art. 43; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 43; entrée en vigueur au 01.10.2006)
-[^45]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 44; entrée en vigueur au 01.10.2006)
-[^46]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 1; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006)
-[^47]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006)
-[^48]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 1,3; entrée en vigueur au 01.12.1999; Abrogation Al. 2; entrée en vigueur au 01.12.1999)
-[^49]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 52; entrée en vigueur au 01.10.2006)
-[^50]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 2; entrée en vigueur au 01.10.2006)
-[^51]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 1; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006)
-[^52]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 1-2; entrée en vigueur au 01.10.2006)
-[^53]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006)
-[^54]: Historique: Modif. 3 du 01.12.1999 (Modification Art. 61; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 61; entrée en vigueur au 01.10.2006)
-[^55]: Loi du 09.10.2012 sur le registre foncier ( BLV 211.61)
-[^56]: Voir l'organigramme de l'Etat de Vaud
-[^57]: Code civil suisse du 10 décembre 1907, RS 210
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 2; entrée en vigueur au 01.10.2006)
+[^4]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 2a; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 2a; entrée en vigueur au 01.10.2006)
+[^5]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 2b; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 2b; entrée en vigueur au 01.10.2006)
+[^6]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 2c; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 2c; entrée en vigueur au 01.10.2006) / Modif. 5 du 01.07.2009 (Modification Al. 1; entrée en vigueur au 01.07.2009) / Modif. 6 du 16.06.2010 (Modification Art. 2c; entrée en vigueur au 25.06.2010)
+[^7]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 3; entrée en vigueur au 01.10.2006) / Modif. 5 du 01.07.2009 (Modification Al. t; entrée en vigueur au 01.07.2009; Introduction Al. 2; entrée en vigueur au 01.07.2009)
+[^8]: Historique: Modif. 2 du 29.01.1993 (Modification Al. 2; entrée en vigueur au 29.01.1993; Introduction Al. 6; entrée en vigueur au 29.01.1993) / Modif. 4 du 09.08.2006 (Modification Art. 4; entrée en vigueur au 01.10.2006) / Modif. 5 du 01.07.2009 (Modification Al. 1; entrée en vigueur au 01.07.2009)
+[^9]: Historique: Modif. 1 du 06.12.1991 (Modification Al. 3; entrée en vigueur au 06.12.1991; Introduction Al. 7; entrée en vigueur au 06.12.1991) / Modif. 3 du 01.12.1999 (Modification Al. 1,7; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1-4,6; entrée en vigueur au 01.10.2006)
+[^10]: Ordonnance du 19.10.1988 relative à l’étude de l’impact sur l’environnement (RS 814.011)
+[^11]: Historique: Modif. 1 du 06.12.1991 (Introduction Al. 5; entrée en vigueur au 06.12.1991) / Modif. 2 du 29.01.1993 (Modification Al. 1,4; entrée en vigueur au 29.01.1993) / Modif. 3 du 01.12.1999 (Introduction Al. 1bis; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1,3,4,7; entrée en vigueur au 01.10.2006) / Modif. 6 du 16.06.2010 (Modification Al. 3; entrée en vigueur au 25.06.2010)
+[^12]: Loi du 09.10.2012 sur le registre foncier ( BLV 211.61)
+[^13]: Historique: Modif. 1 du 06.12.1991 (Modification Art. 9; entrée en vigueur au 06.12.1991) / Modif. 5 du 01.07.2009 (Modification Art. 9; entrée en vigueur au 01.07.2009)
+[^14]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 3; entrée en vigueur au 01.10.2006)
+[^15]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 11a; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006)
+[^16]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 11b; entrée en vigueur au 01.12.1999)
+[^17]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 11c; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 11c; entrée en vigueur au 01.10.2006) / Modif. 6 du 16.06.2010 (Modification Art. 11c; entrée en vigueur au 25.06.2010)
+[^18]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 11d; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 11d; entrée en vigueur au 01.10.2006)
+[^19]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 11e; entrée en vigueur au 01.12.1999)
+[^20]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 1; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. t,1; entrée en vigueur au 01.10.2006)
+[^21]: Historique: Modif. 3 du 01.12.1999 (Modification Art. 13; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 13; entrée en vigueur au 01.10.2006)
+[^22]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 5; entrée en vigueur au 01.10.2006)
+[^23]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 2; entrée en vigueur au 01.12.1999)
+[^24]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 17; entrée en vigueur au 01.10.2006)
+[^25]: Code civil suisse du 10 décembre 1907, RS 210
+[^26]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 1,2; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1-2; entrée en vigueur au 01.10.2006)
+[^27]: Historique: Modif. 3 du 01.12.1999 (Abrogation Art. 21; entrée en vigueur au 01.12.1999)
+[^28]: Historique: Modif. 3 du 01.12.1999 (Modification Art. 22; entrée en vigueur au 01.12.1999)
+[^29]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^30]: Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20) et loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
+[^31]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 1,2; entrée en vigueur au 01.12.1999)
+[^32]: Historique: Modif. 4 du 09.08.2006 (Modification ; entrée en vigueur au 01.10.2006)
+[^33]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 24; entrée en vigueur au 01.10.2006)
+[^34]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 25; entrée en vigueur au 01.10.2006)
+[^35]: Historique: Modif. 3 du 01.12.1999 (Modification Art. 26; entrée en vigueur au 01.12.1999)
+[^36]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006)
+[^37]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 29; entrée en vigueur au 01.10.2006)
+[^38]: Historique: Modif. 4 du 09.08.2006 (Modification ; entrée en vigueur au 01.10.2006)
+[^39]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 30; entrée en vigueur au 01.10.2006)
+[^40]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 32; entrée en vigueur au 01.10.2006)
+[^41]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 2-4; entrée en vigueur au 01.10.2006)
+[^42]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006)
+[^43]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 35; entrée en vigueur au 01.10.2006)
+[^44]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 2; entrée en vigueur au 01.12.1999)
+[^45]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 1; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1,4; entrée en vigueur au 01.10.2006)
+[^46]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 40; entrée en vigueur au 01.10.2006)
+[^47]: Historique: Modif. 3 du 01.12.1999 (Modification Art. 43; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 43; entrée en vigueur au 01.10.2006)
+[^48]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 44; entrée en vigueur au 01.10.2006)
+[^49]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 1; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006)
+[^50]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006)
+[^51]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 1,3; entrée en vigueur au 01.12.1999; Abrogation Al. 2; entrée en vigueur au 01.12.1999)
+[^52]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 52; entrée en vigueur au 01.10.2006)
+[^53]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 2; entrée en vigueur au 01.10.2006)
+[^54]: Historique: Modif. 3 du 01.12.1999 (Modification Al. 1; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006)
+[^55]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 1-2; entrée en vigueur au 01.10.2006)
+[^56]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006)
+[^57]: Historique: Modif. 6 du 16.06.2010 (Introduction Art. 59a; entrée en vigueur au 25.06.2010)
+[^58]: Historique: Modif. 3 du 01.12.1999 (Modification Art. 61; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 61; entrée en vigueur au 01.10.2006)
