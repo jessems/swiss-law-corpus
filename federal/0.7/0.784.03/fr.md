@@ -4,8 +4,8 @@ sr: "0.784.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/52"
 title: "Convention européenne du 24 janvier 2001 sur la protection juridique des services à accès conditionnel et des services d'accès conditionnel"
 lang: "fr"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/52/20050901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-52-20050901-fr-pdf-a.pdf"
+version: "2010-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/52/20100625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-52-20100625-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,10 +21,11 @@ Approuvée par l’Assemblée fédérale le 14 décembre 20041
 Instrument de ratification déposé par la Suisse le 11 mai 2005
 Entrée en vigueur pour la Suisse le 1er septembre 2005
 
-(Etat le 7 février 2006)
+(Etat le 25 juin 2010)
 
 Préambule
-Les Etats membres du Conseil de l’Europe, les autres Etats et la Communauté européenne,
+Les Etats membres du Conseil de l’Europe, les autres Etats et la Communauté
+européenne,
 signataires de la présente Convention,
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses membres;
@@ -58,7 +59,8 @@ RO 2006 245
 Télécommunications
 
 tenant compte des instruments juridiques internationaux existants qui contiennent
-des dispositions relatives à la protection des services à accès conditionnel et des services d’accès conditionnel,
+des dispositions relatives à la protection des services à accès conditionnel et des
+services d’accès conditionnel,
 sont convenus de ce qui suit:
 
 Section I
@@ -69,9 +71,12 @@ Art. 1
 
 Objet et but
 
-La présente Convention concerne les services de la société d’information et les services de radiodiffusion fournis moyennant paiement et basés sur, ou consistant en,
-un accès conditionnel. Le but de la présente Convention est de rendre illicite sur le
-territoire des Parties un certain nombre d’activités qui permettent un accès non autorisé à des services protégés, et de rapprocher les législations des Parties dans ce domaine.
+La présente Convention concerne les services de la société d’information et les
+services de radiodiffusion fournis moyennant paiement et basés sur, ou consistant
+en, un accès conditionnel. Le but de la présente Convention est de rendre illicite sur
+le territoire des Parties un certain nombre d’activités qui permettent un accès non
+autorisé à des services protégés, et de rapprocher les législations des Parties dans ce
+domaine.
 Art. 2
 
 Définitions
@@ -117,8 +122,7 @@ d.
 0.784.03
 
 «dispositif illicite» désigne tout équipement, logiciel et/ou dispositif conçu
-ou adapté pour permettre l’accès sous une forme intelligible à l’un des services mentionnés au par. a du présent article, sans l’autorisation du prestataire
-de services.
+ou adapté pour permettre l’accès sous une forme intelligible à l’un des services mentionnés au par. a du présent article, sans l’autorisation du prestataire de services.
 
 Art. 3
 
@@ -166,7 +170,8 @@ g.
 
 la promotion commerciale, le marketing ou la publicité en faveur de dispositifs illicites.
 
-Chaque Partie peut, à tout moment, dans une déclaration adressée au Secrétaire Général du Conseil de l’Europe, déclarer qu’elle rendra également illégales d’autres
+Chaque Partie peut, à tout moment, dans une déclaration adressée au Secrétaire
+Général du Conseil de l’Europe, déclarer qu’elle rendra également illégales d’autres
 activités que celles mentionnées au par. 1 de cet article.
 
 Section III
@@ -200,7 +205,8 @@ Les Parties adoptent les mesures nécessaires pour garantir que les prestataires
 services protégés dont les intérêts sont affectés par une activité illicite spécifiée à
 l’art. 4 ci-dessus aient accès aux voies de droit appropriées, et notamment qu’ils
 puissent intenter une action en dommages-intérêts et obtenir une injonction ou une
-autre mesure préventive, ainsi que, le cas échéant, demander que les dispositifs illicites soient éliminés des circuits commerciaux.
+autre mesure préventive, ainsi que, le cas échéant, demander que les dispositifs
+illicites soient éliminés des circuits commerciaux.
 
 Section IV
 
@@ -212,8 +218,11 @@ Coopération internationale
 
 Les Parties s’engagent à s’accorder mutuellement assistance pour la mise en œuvre
 de la présente Convention. Les Parties s’accordent mutuellement, conformément aux
-dispositions des instruments internationaux pertinents en matière de coopération internationale dans le domaine pénal ou administratif et à leur droit interne, les mesures les plus larges de coopération dans les enquêtes et les procédures judiciaires relatives aux infractions pénales ou administratives établies conformément à la présente
-Convention.
+dispositions des instruments internationaux pertinents en matière de coopération
+internationale dans le domaine pénal ou administratif et à leur droit interne, les
+mesures les plus larges de coopération dans les enquêtes et les procédures judiciaires
+relatives aux infractions pénales ou administratives établies conformément à la
+présente Convention.
 Art. 9
 
 Consultations multilatérales
@@ -243,7 +252,9 @@ et des services d'accès conditionnel
 3. Tout Etat visé à l’art. 12, par. 1, ou la Communauté européenne, qui n’est pas
 partie à la présente Convention, peut se faire représenter aux réunions de consultation par un observateur.
 4. Après chaque consultation, les Parties soumettent au Comité des Ministres du
-Conseil de l’Europe un rapport sur la consultation et sur le fonctionnement de la présente Convention, en y incluant, si elles l’estiment nécessaire, des propositions visant à amender la Convention.
+Conseil de l’Europe un rapport sur la consultation et sur le fonctionnement de la
+présente Convention, en y incluant, si elles l’estiment nécessaire, des propositions
+visant à amender la Convention.
 5. Sous réserve des dispositions de la présente Convention, les Parties établissent le
 règlement intérieur des réunions de consultation.
 Art. 10
@@ -268,8 +279,11 @@ du Statut du Conseil de l’Europe4 et à l’unanimité des voix des représent
 Parties habilitées à siéger au sein du Comité, qu’un amendement donné entrera en
 vigueur à l’expiration d’une période de deux ans à compter de la date à laquelle il
 aura été transmis pour acceptation, sauf si une Partie a notifié au Secrétaire Général
-du Conseil de l’Europe une objection à son entrée en vigueur. Lorsqu’une telle objection a été notifiée, l’amendement entrera en vigueur le premier jour du mois suivant la date à laquelle la Partie à la Convention qui a notifié l’objection aura déposé
-son instrument d’acceptation auprès du Secrétaire Général du Conseil de l’Europe.
+du Conseil de l’Europe une objection à son entrée en vigueur. Lorsqu’une telle
+objection a été notifiée, l’amendement entrera en vigueur le premier jour du mois
+suivant la date à laquelle la Partie à la Convention qui a notifié l’objection aura
+déposé son instrument d’acceptation auprès du Secrétaire Général du Conseil de
+l’Europe.
 
 3
 4
@@ -298,8 +312,10 @@ ou multilatéraux relatifs aux questions réglées par la présente Convention, 
 de compléter ou de renforcer les dispositions de celle-ci ou de faciliter l’application
 des principes qu’elle consacre.
 3. Lorsque deux ou plusieurs Parties ont déjà conclu un accord ou un traité sur un
-sujet couvert par la présente Convention, ou lorsqu’elles ont établi d’une autre manière leurs relations quant à ce sujet, elles auront la faculté d’appliquer ledit accord,
-traité ou arrangement au lieu de la présente Convention, si ce dernier facilite la coopération internationale.
+sujet couvert par la présente Convention, ou lorsqu’elles ont établi d’une autre
+manière leurs relations quant à ce sujet, elles auront la faculté d’appliquer ledit
+accord, traité ou arrangement au lieu de la présente Convention, si ce dernier facilite
+la coopération internationale.
 4. Dans leurs relations mutuelles, les Parties qui sont membres de la Communauté
 européenne appliquent les règles de la Communauté et n’appliquent donc les règles
 découlant de la présente Convention que dans la mesure où il n’existe aucune règle
@@ -365,9 +381,9 @@ par une déclaration adressée au Secrétaire Général du Conseil de l’Europe
 l’application de la présente Convention à tout autre territoire désigné dans la déclaration. La Convention entrera en vigueur à l’égard de ce territoire le premier jour du
 mois qui suit l’expiration d’une période de trois mois après la date de réception de la
 déclaration par le Secrétaire Général.
-3. Toute déclaration faite en vertu des deux paragraphes précédents pourra être retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification
-adressée au Secrétaire Général. Le retrait prendra effet le premier jour du mois qui
-suit l’expiration d’une période de trois mois après la date de réception de la notification par le Secrétaire Général.
+3. Toute déclaration faite en vertu des deux paragraphes précédents pourra être
+retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification adressée au Secrétaire Général. Le retrait prendra effet le premier jour du mois
+qui suit l’expiration d’une période de trois mois après la date de réception de la notification par le Secrétaire Général.
 Art. 15
 
 Réserves
@@ -437,9 +453,10 @@ En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la 
 Convention.
 Fait à Strasbourg, le 24 janvier 2001, en français et en anglais, les deux textes faisant
 également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
-l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe, aux autres Etats
-parties à la Convention Culturelle européenne, à la Communauté européenne et à
-tout Etat invité à adhérer à la présente Convention.
+l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie
+certifiée conforme à chacun des Etats membres du Conseil de l’Europe, aux autres
+Etats parties à la Convention Culturelle européenne, à la Communauté européenne et
+à tout Etat invité à adhérer à la présente Convention.
 (Suivent les signatures)
 
 8
@@ -449,20 +466,26 @@ tout Etat invité à adhérer à la présente Convention.
 Protection juridique des services à accès conditionnel
 et des services d'accès conditionnel
 
-Champ d’application le 19 juillet 2005
+Champ d’application le 25 juin 20106
 Etats parties
 
 Ratification
 
+Bosnie et Herzégovine
 Bulgarie
 Chypre
+Croatie
+France
 Moldova*
 Pays-Basa
 Roumanie
 Suisse
 
+5 mai
 17 juillet
 27 novembre
+4 juillet
+1er septembre
 26 mars
 23 janvier
 26 août
@@ -472,35 +495,50 @@ Suisse
 
 a
 
+6
+
 Entrée en vigueur
 
+2010
 2003
 2002
+2007
+2006
 2003
 2004
 2002
 2005
 
+1er septembre
 1er novembre
 1er juillet
+1er novembre
+1er janvier
 1er juillet
 1er mai
 1er juillet
 1er septembre
 
+2010
 2003
 2003
+2007
+2007
 2003
 2004
 2003
 2005
 
 Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit international public (DDIP), Section des traités
-internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
+http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 La Convention s’applique au Royaume en Europe.
+
+RO 2006 255 et 2010 3433
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 9
 
