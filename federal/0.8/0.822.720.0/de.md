@@ -4,8 +4,8 @@ sr: "0.822.720.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602"
 title: "Übereinkommen Nr. 100 vom 29. Juni 1951 über die Gleichheit des Entgelts männlicher und weiblicher Arbeitskräfte für gleichwertige Arbeit"
 lang: "de"
-version: "2004-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20040923/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20040923-de-pdf-a.pdf"
+version: "2010-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20100625/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20100625-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 15. Juni 19722
 Schweizerische Ratifikationsurkunde hinterlegt am 25. Oktober 1972
 In Kraft getreten für die Schweiz am 25. Oktober 1973
 
-(Stand am 12. April 2005)
+(Stand am 25. Juni 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -50,10 +50,10 @@ Art. 2
 1. Jedes Mitglied hat mit den Mitteln, die den bestehenden Verfahren zur Festsetzung der Entgeltsätze entsprechen, die Anwendung des Grundsatzes der Gleichheit
 des Entgelts männlicher und weiblicher Arbeitskräfte für gleichwertige Arbeit auf
 AS 1973 1602; BBl 1971 II 1530
+1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1973 1601
-1
 
 1
 
@@ -150,8 +150,8 @@ die Durchführung des Übereinkommens mit Abweichungen erfolgt, so sind die
 Einzelheiten dieser Abweichungen anzugeben.
 2. Das beteiligte Mitglied, die beteiligten Mitglieder oder die beteiligte internationale Behörde können jederzeit durch eine spätere Erklärung auf das Recht der Inanspruchnahme jeder in einer früheren Erklärung mitgeteilten Abweichung ganz oder
 teilweise verzichten.
-3. Das beteiligte Mitglied, die beteiligten Mitglieder oder die beteiligte internationale Behörde können dem Generaldirektor zu jedem Zeitpunkt, in dem dieses Übereinkommen nach Artikel 9 gekündigt werden kann, eine Erklärung übermitteln, durch
-die der Inhalt jeder früheren Erklärung in sonstiger Weise abgeändert und die in dem
+3. Das beteiligte Mitglied, die beteiligten Mitglieder oder die beteiligte internationale Behörde können dem Generaldirektor zu jedem Zeitpunkt, in dem dieses Übereinkommen nach Artikel 9 gekündigt werden kann, eine Erklärung übermitteln,
+durch die der Inhalt jeder früheren Erklärung in sonstiger Weise abgeändert und die
 
 3
 
@@ -163,8 +163,8 @@ SR 0.820.1
 
 Arbeitnehmerschutz
 
-betreffenden Zeitpunkt bestehende Lage in Bezug auf die Durchführung dieses
-Übereinkommens angegeben wird.
+in dem betreffenden Zeitpunkt bestehende Lage in Bezug auf die Durchführung
+dieses Übereinkommens angegeben wird.
 Art. 9
 1. Jedes Mitglied, das dieses Übereinkommen ratifiziert hat, kann es nach Ablauf
 von zehn Jahren, gerechnet von dem Tag, an dem es zum ersten Mal in Kraft getreten ist, durch Anzeige an den Generaldirektor des Internationalen Arbeitsamtes
@@ -188,7 +188,9 @@ Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsek
 Vereinten Nationen4 vollständige Auskünfte über alle von ihm nach Massgabe der
 vorausgehenden Artikel eingetragenen Ratifikationen, Erklärungen und Kündigungen.
 Art. 12
-Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
+Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses
+Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder
+teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
 
 4
 
@@ -227,14 +229,14 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 23. September 2004
+Geltungsbereich am 25. Juni 20105
 Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -267,17 +269,13 @@ Chile
 China*
 Macaua b
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark*
 Deutschland*
 Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
-El Salvador
-Eritrea
-Estland
-Fidschi
 
 22. August
 1969
@@ -346,14 +344,6 @@ Fidschi
 1978 N
 11. März
 1957
-12. Oktober
-2000
-22. Februar
-2000
-10. Mai
-1996
-17. April
-2002
 
 22. August
 1970
@@ -422,21 +412,20 @@ Fidschi
 1978
 11. März
 1958
-12. Oktober
-2001
-22. Februar
-2001
-10. Mai
-1997
-17. April
-2003
+
+5
 
 6
 
-Gleichheit des Entgelts männlicher und weiblicher Arbeitskräfte
-für gleichwertige Arbeit
+Diese Veröffentlichung ergänzt die früheren in AS 1973 1606, 1975 2501, 1982 839,
+1984 577, 1985 1774, 1986 1192, 1989 1264, 2005 1749 und 2010 3437.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.822.720.0
+
+Gleichheit des Entgelts männlicher und weiblicher Arbeitskräfte
+für gleichwertige Arbeit
 
 Vertragsstaaten
 
@@ -444,8 +433,12 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+El Salvador
+Eritrea
+Estland
+Fidschi
 Finnland
 Frankreich*
 Französisch Polynesien
@@ -482,14 +475,18 @@ Kap Verde
 Kasachstan
 Kenia
 Kirgisistan
+Kiribati
 Kolumbien
 Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Süd-)
-Kroatien
-Kuba
 
+12. Oktober
+2000
+22. Februar
+2000
+10. Mai
+1996
+17. April
+2002
 14. Januar
 1963
 10. März
@@ -554,19 +551,21 @@ Kuba
 2001
 31. März
 1992 N
+17. Juni
+2009
 7. Juni
 1963
 23. Oktober
 1978 N
-26. November 1999
-16. Juni
-1969
-8. Dezember 1997
-8. Oktober
-1991 N
-13. Januar
-1954
 
+12. Oktober
+2001
+22. Februar
+2001
+10. Mai
+1997
+17. April
+2003
 14. Januar
 1964
 10. März
@@ -631,18 +630,12 @@ Kuba
 2002
 31. März
 1992
+17. Juni
+2010
 7. Juni
 1964
 23. Oktober
 1978
-26. November 2000
-16. Juni
-1970
-8. Dezember 1998
-8. Oktober
-1991
-13. Januar
-1955
 7
 
 0.822.720.0
@@ -655,8 +648,14 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Süd-)
+Kroatien
+Kuba
+Laos
 Lesotho
 Lettland
 Libanon
@@ -675,7 +674,9 @@ Mazedonien
 Mexiko
 Moldau
 Mongolei
+Montenegro
 Mosambik
+Namibia
 Nepal
 Neuseeland*
 Tokelau
@@ -693,15 +694,17 @@ Peru
 Philippinen
 Polen
 Portugal*
-Ruanda
-Rumänien
-Russland
-Sambia
-San Marino
-São Tomé und Príncipe
-Saudi-Arabien
-Schweden
 
+26. November 1999
+16. Juni
+1969
+8. Dezember 1997
+8. Oktober
+1991 N
+13. Januar
+1954
+13. Juni
+2008
 27. Januar
 1998
 27. Januar
@@ -733,8 +736,12 @@ Schweden
 2000
 3. Juni
 1969
+3. Juni
+2006 N
 6. Juni
 1977
+6. April
+2010
 10. Juni
 1976
 3. Juni
@@ -767,22 +774,17 @@ Schweden
 1954
 20. Februar
 1967
-2. Dezember 1980
-28. Mai
-1957
-30. April
-1956
-20. Juni
-1972
-23. Mai
-1985
-1. Juni
-1982 N
-15. Juni
-1978
-20. Juni
-1962
 
+26. November 2000
+16. Juni
+1970
+8. Dezember 1998
+8. Oktober
+1991
+13. Januar
+1955
+13. Juni
+2009
 27. Januar
 1999
 27. Januar
@@ -814,8 +816,12 @@ Schweden
 2001
 3. Juni
 1970
+3. Juni
+2006
 6. Juni
 1978
+6. April
+2011
 10. Juni
 1977
 3. Juni
@@ -848,28 +854,13 @@ Schweden
 1955
 20. Februar
 1968
-2. Dezember 1981
-28. Mai
-1958
-30. April
-1957
-20. Juni
-1973
-23. Mai
-1986
-1. Juni
-1982
-15. Juni
-1979
-20. Juni
-1963
 
 8
 
+0.822.720.0
+
 Gleichheit des Entgelts männlicher und weiblicher Arbeitskräfte
 für gleichwertige Arbeit
-
-0.822.720.0
 
 Vertragsstaaten
 
@@ -877,11 +868,20 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Ruanda
+Rumänien
+Russland
+Sambia
+Samoa
+San Marino
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -907,20 +907,30 @@ Tschechische Republik
 Tunesien
 Türkei
 Turkmenistan
+Uganda
 Ukraine
 Ungarn
 Uruguay
 Usbekistan
-Vereinigte Arabische Emirate
-Venezuela
-Vereinigtes Königreich*
-Gibraltar
-Insel Man
-Jersey
-Vietnam
-Zentralafrikanische Republik
-Zypern
+Vanuatu
 
+2. Dezember 1980
+28. Mai
+1957
+30. April
+1956
+20. Juni
+1972
+30. Juni
+2008
+23. Mai
+1985
+1. Juni
+1982 N
+15. Juni
+1978
+20. Juni
+1962
 25. Oktober
 1972
 22. Oktober
@@ -969,6 +979,8 @@ Zypern
 1967
 15. Mai
 1997
+2. Juni
+2005
 10. August
 1956
 8. Juni
@@ -976,22 +988,26 @@ Zypern
 16. November 1989
 13. Juli
 1992 N
-24. Februar
-1997
-10. August
+28. Juli
+2006
+
+2. Dezember 1981
+28. Mai
+1958
+30. April
+1957
+20. Juni
+1973
+30. Juni
+2009
+23. Mai
+1986
+1. Juni
 1982
 15. Juni
-1971
-3. Mai
-1978
-12. November 1974
-12. November 1974
-7. Oktober
-1997
-9. Juni
-1964
-19. November 1987
-
+1979
+20. Juni
+1963
 25. Oktober
 1973
 22. Oktober
@@ -1041,6 +1057,8 @@ Zypern
 1968
 15. Mai
 1998
+2. Juni
+2006
 10. August
 1957
 8. Juni
@@ -1048,10 +1066,52 @@ Zypern
 16. November 1990
 13. Juli
 1992
+28. Juli
+2007
+9
+
+0.822.720.0
+
+Arbeitnehmerschutz
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigtes Königreich*
+Gibraltar
+Insel Man
+Jersey
+Vietnam
+Zentralafrikanische Republik
+Zypern
+
+10. August
+1982
 24. Februar
-1998
+1997
+15. Juni
+1971
+3. Mai
+1978
+12. November 1974
+12. November 1974
+7. Oktober
+1997
+9. Juni
+1964
+19. November 1987
+
 10. August
 1983
+24. Februar
+1998
 15. Juni
 1972
 3. Mai
@@ -1066,32 +1126,15 @@ Zypern
 
 *
 
-Vorbehalte und Erklärungen.
-
-9
-
-0.822.720.0
-
-Vertragsstaaten
-
 a
 b
 
 10
 
-Arbeitnehmerschutz
-
-Ratifikation
-Nachfolgeerklärung
-(N)
-
-In-Kraft-Treten
-
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Internationalen Arbeitsorganisation: http://www.ilo.org/ilolex/french/convdisp1.htm
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: http://www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der Direktion
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Anwendbar ohne Änderung.
 Vom 4. Oktober 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund
 einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember
