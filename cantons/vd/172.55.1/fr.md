@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2010-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/acc06a22-66cc-41f8-ab8b-933986768b79/html"
+version: "2010-06-25"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d446037e-8bc6-4731-a90f-f5cac3aa494a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -420,7 +420,7 @@ arrête
 | 16. | a) | examen des plans d'enquête, contrôle des installations existantes et nouvelles | (minimum Fr. 150.- maximum Fr. 1500.-) |  |  |
 |  | b) | octroi du permis pour la révision et l'adaptation des réservoirs et conduites |  |  | Fr. 2500.- |
 | 17. | Déplacements pour visions locales, inspections et contrôles |  | Fr. 120.- par heure et fraction d'heure |  |  |
-| 18. | Autorisation de morcellement du sol |  | Fr. 200.- | à | Fr. 1400.- |
+| 18. | ... |  |  |  |  |
 | 19. | Examen préalable de projet d'aménagements sur routes cantonales et sur routes communales pour des bénéficiaires privés |  | Fr. 160.- à Fr. 3000.- (selon le temps consacré et la complexité du dossier) |  |  |
 | 20. | Mise à l'enquête publique des projets sur routes cantonales, hors traversée de localité, pour des bénéficiaires privés |  | Fr. 500.- à Fr. 20 000.- (selon le temps consacré et la complexité du dossier |  |  |
 
