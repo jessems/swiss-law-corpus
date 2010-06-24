@@ -4,8 +4,8 @@ sr: "0.822.720.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602"
 title: "Convenzione n. 100 del 29 giugno 1951 sulla parità di rimunerazione, per lavoro uguale, tra manodopera maschile e femminile"
 lang: "it"
-version: "2004-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20040923/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20040923-it-pdf-a.pdf"
+version: "2010-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20100625/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20100625-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 15 giugno 19722
 Ratificata con strumento depositato dalla Svizzera il 25 ottobre 1972
 Entrata in vigore per la Svizzera il 25 ottobre 1973
 
-(Stato 12 aprile 2005)
+(Stato 25 giugno 2010)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -48,11 +48,13 @@ senza discriminazioni fondate sul sesso.
 
 Art. 2
 1. Ogni Membro dovrà, con mezzi adeguati ai metodi vigenti per la determinazione
-delle aliquote di rimunerazione, promuovere e, in quanto compatibile con detti metodi, garantire a tutti i lavoratori l’applicazione del principio della parità di rimunerazione, per lavoro uguale, fra manodopera maschile e femminile.
-2. Detto principio potrà essere applicato per mezzo:
+delle aliquote di rimunerazione, promuovere e, in quanto compatibile con detti
+metodi, garantire a tutti i lavoratori l’applicazione del principio della parità di rimunerazione, per lavoro uguale, fra manodopera maschile e femminile.
+
 RU 1973 1602; FF 1971 II 1181
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 RU 1973 1601
 
@@ -62,6 +64,7 @@ RU 1973 1601
 
 Tutela dei lavoratori
 
+2. Detto principio potrà essere applicato per mezzo:
 a)
 
 della legislazione nazionale;
@@ -104,7 +107,7 @@ dodici mesi dopo la registrazione della sua ratificazione.
 
 2
 
-Parità salariale uomo-donna - Convenzione
+Parità salariale uomo-donna. Conv.
 
 0.822.720.0
 
@@ -122,7 +125,8 @@ convenzionali e il contenuto di tali modificazioni;
 
 c)
 
-i territori cui ritiene inapplicabile la convenzione ed i motivi della negata applicazione;
+i territori cui ritiene inapplicabile la convenzione ed i motivi della negata
+applicazione;
 
 d)
 
@@ -133,7 +137,8 @@ i territori per cui si riserva di decidere, dopo esame più attento delle condiz
 delle riserve contenute nella dichiarazione precedente in virtù del presente articolo
 paragrafo 1 capoversi b), c) e d).
 4. Ciascun Membro potrà, nei periodi in cui la presente convenzione può essere disdetta conformemente alle disposizioni dell’articolo 9, notificare al Direttore generale
-una nuova dichiarazione modificante, in qualsiasi altro aspetto, i termini delle dichiarazioni precedenti e indicante le condizioni in territori determinati.
+una nuova dichiarazione modificante, in qualsiasi altro aspetto, i termini delle
+dichiarazioni precedenti e indicante le condizioni in territori determinati.
 Art. 8
 1. Le dichiarazioni notificate al Direttore generale dell’Ufficio internazionale del
 Lavoro, conformemente all’articolo 35 paragrafi 4 e 5 della Costituzione dell’Organizzazione internazionale del Lavoro4 devono indicare se le disposizioni della convenzione saranno applicate nel territorio con o senza modificazioni; la dichiarazione
@@ -190,7 +195,9 @@ parzialmente la presente, e salve le disposizioni contrarie della nuova convenzi
 
 a)
 
-la ratificazione, da parte di un Membro, della convenzione modificante implicherebbe di diritto, nonostante l’articolo 9, la disdetta della presente convenzione, sempreché la convenzione modificante sia entrata in vigore;
+la ratificazione, da parte di un Membro, della convenzione modificante
+implicherebbe di diritto, nonostante l’articolo 9, la disdetta della presente
+convenzione, sempreché la convenzione modificante sia entrata in vigore;
 
 b)
 
@@ -199,7 +206,7 @@ convenzione non potrebbe più essere ratificata dai Membri.
 
 RS 0.120
 
-Parità salariale uomo-donna - Convenzione
+Parità salariale uomo-donna. Conv.
 
 0.822.720.0
 
@@ -215,7 +222,7 @@ parimente fede.
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 23 settembre 2004
+Campo d'applicazione il 25 giugno 20106
 Stati partecipanti
 
 Ratifica
@@ -252,6 +259,7 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina*
@@ -259,11 +267,6 @@ Macaoa b
 Cipro
 Colombia
 Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Sud)
-Costa Rica
-Croazia
 
 22 agosto
 3 giugno
@@ -295,6 +298,7 @@ Croazia
 25 maggio
 16 novembre
 16 ottobre
+1° gennaio
 29 marzo
 20 settembre
 2 novembre
@@ -302,11 +306,8 @@ Croazia
 19 novembre
 7 giugno
 23 ottobre
-26 novembre
-16 giugno
-8 dicembre
-2 giugno
-8 ottobre
+
+6
 
 6
 
@@ -342,6 +343,7 @@ Entrata in vigore
 1970
 1972
 1979 S
+1993 S
 1966
 1971
 1990
@@ -349,11 +351,6 @@ Entrata in vigore
 1987
 1963
 1978 S
-1999
-1969
-1997
-1960
-1991 S
 
 22 agosto
 3 giugno
@@ -385,6 +382,7 @@ Entrata in vigore
 25 maggio
 16 novembre
 16 ottobre
+1° gennaio
 29 marzo
 20 settembre
 2 novembre
@@ -392,17 +390,17 @@ Entrata in vigore
 19 novembre
 7 giugno
 23 ottobre
-26 novembre
-16 giugno
-8 dicembre
-2 giugno
-8 ottobre
+
+Completa quelli in RU 1973 1606, 1975 2501, 1982 839, 1984 577, 1985 1774,
+1986 1192, 1989 1264, 2005 1749 e 2010 3437.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1970
 1958
 1962
 1976
-2005
+2004
 1979
 1957
 1995
@@ -428,6 +426,7 @@ Entrata in vigore
 1971
 1973
 1979
+1993
 1967
 1972
 1991
@@ -435,15 +434,10 @@ Entrata in vigore
 1988
 1964
 1978
-2000
-1970
-1998
-1961
-1991
 
 0.822.720.0
 
-Parità salariale uomo-donna - Convenzione
+Parità salariale uomo-donna. Conv.
 
 Stati partecipanti
 
@@ -451,11 +445,17 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Cuba
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Sud)
+Costa Rica
 Côte d'Ivoire
+Croazia
+Cuba
 Danimarca*
 Dominica
-Equatore
+Dominicana, Repubblica
+Ecuador
 Egitto
 El Salvador
 Emirati Arabi Uniti
@@ -489,18 +489,17 @@ Haiti
 Honduras
 India
 Indonesia
-Iran
-Iraq
-Irlanda
-Islanda
-Israele
-Italia
-Kazakistan
 
-13 gennaio
+26 novembre
+16 giugno
+8 dicembre
+2 giugno
 5 maggio
+8 ottobre
+13 gennaio
 22 giugno
 28 febbraio
+22 settembre
 11 marzo
 26 luglio
 12 ottobre
@@ -535,20 +534,19 @@ Kazakistan
 9 agosto
 25 settembre
 11 agosto
-10 giugno
-28 agosto
-18 dicembre
-17 febbraio
-9 giugno
-8 giugno
-18 maggio
 
 Entrata in vigore
 
-1954
+1999
+1969
+1997
+1960
 1961
+1991 S
+1954
 1960
 1983
+1953
 1957
 1960
 2000
@@ -583,18 +581,17 @@ Entrata in vigore
 1956
 1958
 1958
-1972
-1963
-1974
-1958
-1965
-1956
-2001
 
-13 gennaio
+26 novembre
+16 giugno
+8 dicembre
+2 giugno
 5 maggio
+8 ottobre
+13 gennaio
 22 giugno
 28 febbraio
+22 settembre
 11 marzo
 26 luglio
 12 ottobre
@@ -629,18 +626,17 @@ Entrata in vigore
 9 agosto
 25 settembre
 11 agosto
-10 giugno
-28 agosto
-18 dicembre
-17 febbraio
-9 giugno
-8 giugno
-18 maggio
 
-1955
+2000
+1970
+1998
+1961
 1962
+1991
+1955
 1961
 1984
+1954
 1958
 1961
 2001
@@ -675,13 +671,6 @@ Entrata in vigore
 1957
 1959
 1959
-1973
-1964
-1975
-1959
-1966
-1957
-2002
 7
 
 0.822.720.0
@@ -694,8 +683,17 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Iran
+Iraq
+Irlanda
+Islanda
+Israele
+Italia
+Kazakstan
 Kenya
 Kirghizistan
+Kiribati
+Laos
 Lesotho
 Lettonia
 Libano
@@ -714,7 +712,9 @@ Maurizio
 Messico
 Moldova
 Mongolia
+Montenegro
 Mozambico
+Namibia
 Nepal
 Nicaragua
 Niger
@@ -727,21 +727,18 @@ Pakistan
 Panama
 Papua Nuova Guinea
 Paraguay
-Perù
-Polonia
-Portogallo*
-Regno Unito*
-Gibilterra
-Isola di Man
-Jersey
-Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
-Romania
-Ruanda
 
+10 giugno
+28 agosto
+18 dicembre
+17 febbraio
+9 giugno
+8 giugno
+18 maggio
 7 maggio
 31 marzo
+17 giugno
+13 giugno
 27 gennaio
 27 gennaio
 1° giugno
@@ -760,7 +757,9 @@ Ruanda
 23 agosto
 23 marzo
 3 giugno
+3 giugno
 6 giugno
+6 aprile
 10 giugno
 31 ottobre
 9 agosto
@@ -773,25 +772,22 @@ Ruanda
 3 giugno
 2 giugno
 24 giugno
-1° febbraio
-25 ottobre
-20 febbraio
-15 giugno
-3 maggio
-12 novembre
-12 novembre
-9 giugno
-1° gennaio
-22 settembre
-28 maggio
-2 dicembre
 
 8
 
 Entrata in vigore
 
+1972
+1963
+1974
+1958
+1965
+1956
+2001
 2001
 1992 S
+2009
+2008
 1998
 1992
 1977
@@ -810,7 +806,9 @@ Entrata in vigore
 1952
 2000
 1969
+2006 S
 1977
+2010
 1976
 1967
 1966
@@ -823,21 +821,18 @@ Entrata in vigore
 1958
 2000
 1964
-1960
-1954
-1967
-1971
-1978
-1974
-1974
-1964
-1993 S
-1953
-1957
-1980
 
+10 giugno
+28 agosto
+18 dicembre
+17 febbraio
+9 giugno
+8 giugno
+18 maggio
 7 maggio
 31 marzo
+17 giugno
+13 giugno
 27 gennaio
 27 gennaio
 1° giugno
@@ -856,7 +851,9 @@ Entrata in vigore
 23 agosto
 23 marzo
 3 giugno
+3 giugno
 6 giugno
+6 aprile
 10 giugno
 31 ottobre
 9 agosto
@@ -869,21 +866,18 @@ Entrata in vigore
 3 giugno
 2 giugno
 24 giugno
-1° febbraio
-25 ottobre
-20 febbraio
-15 giugno
-3 maggio
-12 novembre
-12 novembre
-9 giugno
-1° gennaio
-22 settembre
-28 maggio
-2 dicembre
 
+1973
+1964
+1975
+1959
+1966
+1957
+2002
 2002
 1992
+2010
+2009
 1999
 1993
 1978
@@ -902,7 +896,9 @@ Entrata in vigore
 1953
 2001
 1970
+2006
 1978
+2011
 1977
 1968
 1967
@@ -915,22 +911,10 @@ Entrata in vigore
 1959
 2001
 1965
-1961
-1955
-1968
-1972
-1978
-1974
-1974
-1965
-1993
-1954
-1958
-1981
 
 0.822.720.0
 
-Parità salariale uomo-donna - Convenzione
+Parità salariale uomo-donna. Conv.
 
 Stati partecipanti
 
@@ -938,15 +922,26 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Perù
+Polonia
+Portogallo*
+Regno Unito*
+Gibilterra
+Isola di Man
+Jersey
+Rep. Centrafricana
+Romania
+Ruanda
 Russia
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
+Samoa
 San Marino
 São Tomé e Príncipe
+Seicelle
 Senegal
-Serbia e Montenegro
-Seychelles
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -968,24 +963,30 @@ Tunisia
 Turchia
 Turkmenistan
 Ucraina
+Uganda
 Ungheria
 Uruguay
-Uzbekistan
-Venezuela
-Vietnam
-Yemen
-Zambia
-Zimbabwe
 
+1° febbraio
+25 ottobre
+20 febbraio
+15 giugno
+3 maggio
+12 novembre
+12 novembre
+9 giugno
+28 maggio
+2 dicembre
 30 aprile
 25 agosto
 18 agosto
 4 dicembre
+30 giugno
 23 maggio
 1° giugno
+23 novembre
 22 ottobre
 24 novembre
-23 novembre
 15 novembre
 30 maggio
 7 giugno
@@ -1007,26 +1008,32 @@ Zimbabwe
 19 luglio
 15 maggio
 10 agosto
+2 giugno
 8 giugno
 16 novembre
-13 luglio
-10 agosto
-7 ottobre
-29 luglio
-20 giugno
-14 dicembre
 
 Entrata in vigore
 
+1960
+1954
+1967
+1971
+1978
+1974
+1974
+1964
+1957
+1980
 1956
 2000
 1983
 2001
+2008
 1985
 1982 S
+1999
 1962
 2000 S
-1999
 1968
 2002
 1957
@@ -1048,24 +1055,30 @@ Entrata in vigore
 1967
 1997
 1956
+2005
 1956
 1989
-1992 S
-1982
-1997
-1976
-1972
-1989
 
+1° febbraio
+25 ottobre
+20 febbraio
+15 giugno
+3 maggio
+12 novembre
+12 novembre
+9 giugno
+28 maggio
+2 dicembre
 30 aprile
 25 agosto
 18 agosto
 4 dicembre
+30 giugno
 23 maggio
 1° giugno
+23 novembre
 22 ottobre
 23 maggio
-23 novembre
 15 novembre
 30 maggio
 7 giugno
@@ -1087,24 +1100,30 @@ Entrata in vigore
 19 luglio
 15 maggio
 10 agosto
+2 giugno
 8 giugno
 16 novembre
-13 luglio
-10 agosto
-7 ottobre
-29 luglio
-20 giugno
-14 dicembre
 
+1961
+1955
+1968
+1972
+1978
+1974
+1974
+1965
+1958
+1981
 1957
 2001
 1984
 2002
+2009
 1986
 1982
+2000
 1963
 1953
-2000
 1969
 2003
 1958
@@ -1126,18 +1145,37 @@ Entrata in vigore
 1968
 1998
 1957
+2006
 1957
 1990
-1992
-1983
-1998
-1977
-1973
-1990
-
 9
 
 0.822.720.0
+
+Tutela dei lavoratori
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Yemen (Sana'a)
+Zambia
+Zimbabwe
+
+13 luglio
+28 luglio
+10 agosto
+7 ottobre
+29 luglio
+20 giugno
+14 dicembre
+
 *
 
 a
@@ -1145,17 +1183,39 @@ b
 
 10
 
-Tutela dei lavoratori
+Entrata in vigore
+
+1992 S
+2006
+1982
+1997
+1976
+1972
+1989
+
+13 luglio
+28 luglio
+10 agosto
+7 ottobre
+29 luglio
+20 giugno
+14 dicembre
+
+1992
+2007
+1983
+1998
+1977
+1973
+1990
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
-Svizzera. I testi francese e inglese possono essere consultati sul sito internet
-dell’Organizzazione internazionale del lavoro:
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
+essere consultati sul sito internet dell’Organizzazione internazionale del lavoro:
 http://www.ilo.org/ilolex/french/convdisp1.htm oppure ottenuti presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Applicabile senza modifica.
-Dal 4 ottobre 1999 al 19 dicembre 1999 la Convenzione era applicabile a Macao in base a
-una dichiarazione d’estensione territoriale del Portogallo. Il 20 dicembre 1999 Macao è
-diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
-In virtù della dichiarazione cinese del 13 luglio 1999 la Convenzione è applicabile dal
-20 dicembre 1999 anche alla RAS Macao.
+Dal 4 ott. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una
+Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 13 lug. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla
+RAS Macao.
