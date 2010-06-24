@@ -3,13 +3,13 @@ jurisdiction: "TI"
 number: "841.110"
 title: "Regolamento di applicazione della Legge cantonale sul lavoro"
 lang: "it"
-version: "2008-09-26"
-source: "https://www.lexfind.ch/tolv/118674/it"
+version: "2010-06-25"
+source: "https://www.lexfind.ch/tolv/118676/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21524"
 format: "pdf"
 ---
 
-10.1.1.1.1: R di applicazione della L cantonale sul lavoro - 22 gennaio 1970
+10.1.1.1.1: R di applicazione della Legge cantonale sul lavoro - 22 gennaio 1970
 
 10.1.1.1.1
 Regolamento
@@ -144,16 +144,15 @@ Zone di confine
 a) delimitazione
 [9]
 Art. 9
-Sono considerate zone di conﬁne, secondo l’art. 22 della legge cantonale, i Comuni di
-Borgnone, Brissago, Caviano, Indemini, Monteggio, Ponte Tresa, Mendrisio, Coldrerio, Genestrerio,
-Balerna, Castel San Pietro, Chiasso, Morbio Inferiore, Caneggio, Cabbio, Vacallo, Sagno, Morbio
-Superiore, Bruzella, Muggio, Stabio, Novazzano, Ligornetto, Riva San Vitale, Meride, Arzo, Besazio,
-Tremona, Rancate, Capolago, Arogno, Brusino Arsizio e Lugano.
+Sono considerate zone di conﬁne, secondo l’art. 22 della legge cantonale, i comuni di Arogno,
+Balerna, Besazio, Breggia, Brissago, Brusino Arsizio, Castel San Pietro, Centovalli, Chiasso, Coldrerio,
+Gambarogno, Ligornetto, Lugano, Mendrisio, Meride, Monteggio, Morbio Inferiore, Novazzano, Ponte
+Tresa, Riva San Vitale, Stabio e Vacallo.
 b) prolungamento di orario
-
 [10]
 Art. 10
 Nelle zone di conﬁne, in deroga a quanto stabilito dagli articoli 20 e 21 della legge cantonale,
+
 sono ammessi i seguenti prolungamenti d’orari:
 a) negozi di tabacchi, edicole di giornali e stazioni di vendita di carburanti, lubrificati e affini:
 apertura ammessa ﬁno alle ore 22.00 nei primi 5 giorni della settimana e ﬁno alle ore 23.00 al sabato,
@@ -220,8 +219,8 @@ concernente le commissioni, i gruppi di lavoro e le rappresentanze presso enti c
 Consiglio di Stato.
 CAPITOLO IV
 Norme finali
-
 Norme abrogative
+
 Art. 18
 Sono abrogati:
 a) il decreto esecutivo in applicazione della legge sul lavoro dell’11 maggio 1953, del 21 dicembre 1953;
@@ -258,9 +257,9 @@ Lett. modificata dal R 14.7.1993; in vigore dal 16.7.1993 - BU 1993, 313.
 Lett. introdotta dal R 9.7.1996; in vigore dal 12.7.1996 - BU 1996, 211. Essa ha carattere transitorio e avrà
 effetto al più tardi fino all’entrata in vigore della nuova legge.
 [9]
-Art. modiﬁcato dal R 7.12.2004; in vigore dal 10.12.2004 - BU 2004, 443; precedenti modiﬁche: BU 1994, 198
-e 217; BU 1996, 85, 87 e 459; BU 1997, 467; BU 1998, 417; BU 1999, 349; BU 2000, 376; BU 2001, 389; BU
-2002, 395; BU 2003, 419; BU 2004, 163.
+Art. modiﬁcato dal R 22.6.2010; in vigore dal 25.6.2010 - BU 2010, 222; precedenti modiﬁche: BU 1994, 198 e
+217; BU 1996, 85, 87 e 459; BU 1997, 467; BU 1998, 417; BU 1999, 349; BU 2000, 376; BU 2001, 389; BU 2002,
+395; BU 2003, 419; BU 2004, 163, 443.
 [10]
 Art. modificato dal R 14.6.1994; in vigore dal 1.7.1994 - BU 1994, 198.
 [11]
