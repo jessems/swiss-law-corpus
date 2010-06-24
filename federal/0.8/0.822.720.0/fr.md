@@ -4,8 +4,8 @@ sr: "0.822.720.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602"
 title: "Convention n<sup>o</sup> 100 du 29 juin 1951 concernant l'égalité de rémunération entre la main-d'œuvre masculine et la main-d'œuvre féminine pour un travail de valeur égale"
 lang: "fr"
-version: "2004-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20040923/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20040923-fr-pdf-a.pdf"
+version: "2010-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20100625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20100625-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 15 juin 19721
 Instrument de ratification déposé par la Suisse le 25 octobre 1972
 Entrée en vigueur pour la Suisse le 25 octobre 1973
 
-(Etat le 12 avril 2005)
+(Etat le 25 juin 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -116,8 +116,8 @@ Egalité de rémunération homme-femme
 0.822.720.0
 
 Art. 7
-1. Les déclarations qui seront communiquées au Directeur général du Bureau international du Travail, conformément au paragraphe 2 de l’article 35 de la Constitution
-de l’Organisation internationale du Travail2, devront faire connaître:
+1. Les déclarations qui seront communiquées au Directeur général du Bureau international du Travail, conformément au par. 2 de l’art. 35 de la Constitution de
+l’Organisation internationale du Travail2, devront faire connaître:
 a)
 
 lés territoires pour lesquels le Membre intéressé s’engage à ce que les dispositions de la convention soient appliquées sans modification;
@@ -137,23 +137,20 @@ d)
 les territoires pour lesquels il réserve sa décision en attendant un examen
 plus approfondi de la situation à l’égard desdits territoires.
 
-2. Les engagements mentionnés aux alinéas a) et b) du premier paragraphe du
-présent article seront réputés parties intégrantes de la ratification et porteront des
-effets identiques.
+2. Les engagements mentionnés aux al. a) et b) du premier paragraphe du présent
+article seront réputés parties intégrantes de la ratification et porteront des effets
+identiques.
 3. Tout Membre pourra renoncer, par une nouvelle déclaration, à tout ou partie des
-réserves contenues dans sa déclaration antérieure en vertu des alinéas b), c) et d) du
+réserves contenues dans sa déclaration antérieure en vertu des al. b), c) et d) du
 premier paragraphe du présent article.
 4. Tout Membre pourra, pendant les périodes au cours desquelles la présente
-convention peut être dénoncée conformément aux dispositions de l’article 9, communiquer au Directeur général une nouvelle déclaration modifiant à tout autre égard
-les termes de toute déclaration antérieure et faisant connaître la situation dans des
-territoires déterminés.
+convention peut être dénoncée conformément aux dispositions de l’art. 9, communiquer au Directeur général une nouvelle déclaration modifiant à tout autre égard les
+termes de toute déclaration antérieure et faisant connaître la situation dans des territoires déterminés.
 Art. 8
 1. Les déclarations communiquées au Directeur général du Bureau international du
-Travail conformément aux paragraphes 4 et 5 de l’article 35 de la Constitution de
-l’Organisation internationale du Travail3 doivent indiquer si les dispositions de la
-convention seront appliquées dans le territoire avec ou sans modifications; lorsque la
-déclaration indique que les dispositions de la convention s’appliquent sous réserve
-de modifications, elle doit spécifier en quoi consistent lesdites modifications.
+Travail conformément aux par. 4 et 5 de l’art. 35 de la Constitution de l’Organisation internationale du Travail3 doivent indiquer si les dispositions de la convention
+seront appliquées dans le territoire avec ou sans modifications; lorsque la déclaration
+indique que les dispositions de la convention s’appliquent sous réserve de modifications, elle doit spécifier en quoi consistent lesdites modifications.
 2. Le Membre ou les Membres ou l’autorité internationale intéressés pourront
 renoncer entièrement ou partiellement, par une déclaration ultérieure, au droit
 d’invoquer une modification indiquée dans une déclaration antérieure.
@@ -171,9 +168,9 @@ RS 0.820.1
 Protection des travailleurs
 
 3. Le Membre ou les Membres ou l’autorité internationale intéressés pourront,
-pendant les périodes au cours desquelles la convention peut être dénoncée conformément aux dispositions de l’article 9, communiquer au Directeur général une
-nouvelle déclaration modifiant à tout autre égard les termes d’une déclaration antérieure et faisant connaître la situation en ce qui concerne l’application de cette
-convention.
+pendant les périodes au cours desquelles la convention peut être dénoncée conformément aux dispositions de l’art. 9, communiquer au Directeur général une nouvelle
+déclaration modifiant à tout autre égard les termes d’une déclaration antérieure et
+faisant connaître la situation en ce qui concerne l’application de cette convention.
 Art. 9
 1. Tout Membre ayant ratifié la présente convention peut la dénoncer à l’expiration
 d’une période de dix années après la date de la mise en vigueur initiale de la convention, par un acte communiqué au Directeur général du Bureau international du
@@ -195,10 +192,9 @@ des Membres de l’Organisation sur la date à laquelle la présente convention 
 en vigueur.
 Art. 11
 Le Directeur général du Bureau international du Travail communiquera au Secrétaire
-général des Nations Unies aux fins d’enregistrement, conformément à l’article 102
-de la Charte des Nations Unies4, des renseignements complets au sujet de toutes
-ratifications, de toutes déclarations et de tous actes de dénonciation qu’il aura
-enregistrés conformément aux articles précédents.
+général des Nations Unies aux fins d’enregistrement, conformément à l’art. 102 de la
+Charte des Nations Unies4, des renseignements complets au sujet de toutes ratifications, de toutes déclarations et de tous actes de dénonciation qu’il aura enregistrés
+conformément aux articles précédents.
 
 4
 
@@ -220,7 +216,8 @@ totale ou partielle de la présente convention, et à moins que la nouvelle conv
 ne dispose autrement:
 a)
 
-la ratification par un Membre de la nouvelle convention portant revision entraînerait de plein droit, nonobstant l’article 9 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention portant revision soit entrée en vigueur;
+la ratification par un Membre de la nouvelle convention portant revision entraînerait de plein droit, nonobstant l’art. 9 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention portant
+revision soit entrée en vigueur;
 
 b)
 
@@ -240,7 +237,7 @@ foi.
 
 Protection des travailleurs
 
-Champ d’application le 23 septembre 2004
+Champ d’application le 25 juin 20105
 Etats parties
 
 Ratification
@@ -258,7 +255,7 @@ Arabie Saoudite
 Argentine
 Arménie
 Australie*
-Ile Norfolk a
+Ile Norfolka
 Autriche
 Azerbaïdjan
 Bahamas
@@ -285,8 +282,6 @@ Macaoa b
 Chypre
 Colombie
 Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
 
 22 août
 30 mars
@@ -326,8 +321,8 @@ Congo (Kinshasa)
 19 novembre
 7 juin
 23 octobre
-26 novembre
-16 juin
+
+5
 
 6
 
@@ -371,8 +366,6 @@ Entrée en vigueur
 1987
 1963
 1978 S
-1999
-1969
 
 22 août
 30 mars
@@ -412,8 +405,6 @@ Entrée en vigueur
 19 novembre
 7 juin
 23 octobre
-26 novembre
-16 juin
 
 1970
 2001
@@ -453,8 +444,11 @@ Entrée en vigueur
 1988
 1964
 1978
-2000
-1970
+
+RO 1973 1606, 1975 2501, 1982 839, 1984 577, 1985 1774, 1986 1192, 1989 1264,
+2005 1749 et 2010 3437
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.822.720.0
 
@@ -466,6 +460,8 @@ Ratification
 Déclaration de
 succession (S)
 
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
 Côte d'Ivoire
@@ -509,6 +505,8 @@ Iraq
 Irlande
 Islande
 
+26 novembre
+16 juin
 8 décembre
 2 juin
 5 mai
@@ -554,6 +552,8 @@ Islande
 
 Entrée en vigueur
 
+1999
+1969
 1997
 1960
 1961
@@ -597,6 +597,8 @@ Entrée en vigueur
 1974
 1958
 
+26 novembre
+16 juin
 8 décembre
 2 juin
 5 mai
@@ -640,6 +642,8 @@ Entrée en vigueur
 18 décembre
 17 février
 
+2000
+1970
 1998
 1961
 1962
@@ -682,7 +686,6 @@ Entrée en vigueur
 1964
 1975
 1959
-
 7
 
 0.822.720.0
@@ -703,6 +706,8 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
+Kiribati
+Laos
 Lesotho
 Lettonie
 Liban
@@ -721,7 +726,9 @@ Mauritanie
 Mexique
 Moldova
 Mongolie
+Monténégro
 Mozambique
+Namibie
 Népal
 Nicaragua
 Niger
@@ -729,14 +736,12 @@ Nigéria
 Norvège
 Nouvelle-Zélande*
 Tokelau
+Ouganda
 Ouzbékistan
 Pakistan
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas
-Pérou
-Philippines
 
 9 juin
 8 juin
@@ -746,6 +751,8 @@ Philippines
 18 mai
 7 mai
 31 mars
+17 juin
+13 juin
 27 janvier
 27 janvier
 1er juin
@@ -764,7 +771,9 @@ Philippines
 23 août
 23 mars
 3 juin
+3 juin
 6 juin
+6 avril
 10 juin
 31 octobre
 9 août
@@ -772,14 +781,12 @@ Philippines
 24 septembre
 3 juin
 3 juin
+2 juin
 13 juillet
 11 octobre
 3 juin
 2 juin
 24 juin
-16 juin
-1er février
-29 décembre
 
 8
 
@@ -793,6 +800,8 @@ Entrée en vigueur
 2001
 2001
 1992 S
+2009
+2008
 1998
 1992
 1977
@@ -811,7 +820,9 @@ Entrée en vigueur
 1952
 2000
 1969
+2006 S
 1977
+2010
 1976
 1967
 1966
@@ -819,14 +830,12 @@ Entrée en vigueur
 1959
 1983
 1983
+2005
 1992 S
 2001
 1958
 2000
 1964
-1971
-1960
-1953
 
 9 juin
 8 juin
@@ -836,6 +845,8 @@ Entrée en vigueur
 18 mai
 7 mai
 31 mars
+17 juin
+13 juin
 27 janvier
 27 janvier
 1er juin
@@ -854,7 +865,9 @@ Entrée en vigueur
 23 août
 23 mars
 3 juin
+3 juin
 6 juin
+6 avril
 10 juin
 31 octobre
 9 août
@@ -862,14 +875,12 @@ Entrée en vigueur
 24 septembre
 3 juin
 3 juin
+2 juin
 13 juillet
 11 octobre
 3 juin
 2 juin
 24 juin
-16 juin
-1er février
-29 décembre
 
 1966
 1957
@@ -879,6 +890,8 @@ Entrée en vigueur
 2002
 2002
 1992
+2010
+2009
 1999
 1993
 1978
@@ -897,7 +910,9 @@ Entrée en vigueur
 1953
 2001
 1970
+2006
 1978
+2011
 1977
 1968
 1967
@@ -905,14 +920,12 @@ Entrée en vigueur
 1960
 1984
 1984
+2006
 1992
 2002
 1959
 2001
 1965
-1972
-1961
-1954
 
 0.822.720.0
 
@@ -924,92 +937,101 @@ Ratification
 Déclaration de
 succession (S)
 
+Pays-Bas
+Pérou
+Philippines
 Pologne
-25 octobre
 Portugal*
-20 février
 République centrafricaine
-9 juin
 République dominicaine
-22 septembre
 République tchèque
-1er janvier
 Roumanie
-28 mai
 Royaume-Uni*
-15 juin
 Gibraltar
-3 mai
 Jersey
-12 novembre
 Ile de Man
-12 novembre
 Russie
-30 avril
 Rwanda
-2 décembre
 Sainte-Lucie
-18 août
 Saint-Kitts-et-Nevis
-25 août
 Saint-Marin
-23 mai
-Saint-Vincent-et-les Grenadines 4 décembre
+Saint-Vincent-et-les Grenadines
+Samoa
 Sao Tomé-et-Principe
-1er juin
 Sénégal
-22 octobre
-Serbie et Monténégro
-24 novembre
+Serbie
 Seychelles
-23 novembre
 Sierra Leone
-15 novembre
 Singapour
-30 mai
 Slovaquie
-1er janvier
 Slovénie
-29 mai
 Soudan
-22 octobre
 Sri Lanka
-1er avril
 Suède
-20 juin
 Suisse
-25 octobre
 Swaziland
-5 juin
 Syrie
-7 juin
 Tadjikistan
-26 novembre
 Tanzanie
-26 février
 Tchad
-29 mars
 Thaïlande
-8 février
 Togo
-8 novembre
 Trinité-et-Tobago
-29 mai
 Tunisie
-11 octobre
 Turkménistan
-15 mai
 Turquie
-19 juillet
 Ukraine
-10 août
-Uruguay
-16 novembre
-Venezuela
+
+16 juin
+1er février
+29 décembre
+25 octobre
+20 février
+9 juin
+22 septembre
+1er janvier
+28 mai
+15 juin
+3 mai
+12 novembre
+12 novembre
+30 avril
+2 décembre
+18 août
+25 août
+23 mai
+4 décembre
+30 juin
+1er juin
+22 octobre
+24 novembre
+23 novembre
+15 novembre
+30 mai
+1er janvier
+29 mai
+22 octobre
+1er avril
+20 juin
+25 octobre
+5 juin
+7 juin
+26 novembre
+26 février
+29 mars
+8 février
+8 novembre
+29 mai
+11 octobre
+15 mai
+19 juillet
 10 août
 
 Entrée en vigueur
 
+1971
+1960
+1953
 1954
 1967
 1964
@@ -1026,6 +1048,7 @@ Entrée en vigueur
 2000
 1985
 2001
+2008
 1982 S
 1962
 2000 S
@@ -1050,9 +1073,10 @@ Entrée en vigueur
 1997
 1967
 1956
-1989
-1982
 
+16 juin
+1er février
+29 décembre
 25 octobre
 20 février
 9 juin
@@ -1069,6 +1093,7 @@ Entrée en vigueur
 25 août
 23 mai
 4 décembre
+30 juin
 1er juin
 22 octobre
 23 mai
@@ -1093,9 +1118,10 @@ Entrée en vigueur
 15 mai
 19 juillet
 10 août
-16 novembre
-10 août
 
+1972
+1961
+1954
 1955
 1968
 1965
@@ -1112,6 +1138,7 @@ Entrée en vigueur
 2001
 1986
 2002
+2009
 1982
 1963
 1953
@@ -1136,9 +1163,6 @@ Entrée en vigueur
 1998
 1968
 1957
-1990
-1983
-
 9
 
 0.822.720.0
@@ -1151,11 +1175,17 @@ Ratification
 Déclaration de
 succession (S)
 
+Uruguay
+Vanuatu
+Venezuela
 Vietnam
 Yémen
 Zambie
 Zimbabwe
 
+16 novembre
+28 juillet
+10 août
 7 octobre
 29 juillet
 20 juin
@@ -1170,16 +1200,25 @@ b
 
 Entrée en vigueur
 
+1989
+2006
+1982
 1997
 1976
 1972
 1989
 
+16 novembre
+28 juillet
+10 août
 7 octobre
 29 juillet
 20 juin
 14 décembre
 
+1990
+2007
+1983
 1998
 1977
 1973
@@ -1195,5 +1234,5 @@ Applicable sans modification.
 Du 4 oct. 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une
 déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
 devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 13 juillet 1999, la conv. est également applicable à
-la RAS Macao à partir du 20 déc. 1999.
+En vertu de la déclaration chinoise du 13 juillet 1999, la conv. est également applicable
+à la RAS Macao à partir du 20 déc. 1999.
