@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.820"
 title: "Verordnung betreffend die Maturitätsprüfungen im Kanton Basel-Stadt"
 lang: "de"
-version: "2009-12-03"
-source: "https://www.lexfind.ch/tolv/15130/de"
+version: "2010-06-27"
+source: "https://www.lexfind.ch/tolv/15132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3586"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ vom 13. 1. 2004 (wirksam seit 11. 8. 2003, publiziert am 21. 1. 2004).
 2)
 
 1
-1. 1. 2010 83
+1. 10. 2010 85
 
 413.820
 
@@ -136,7 +136,7 @@ Ausnahmen werden vom Erziehungsrat beschlossen und vom Regierungsrat genehmigt.
 2008).
 
 3
-1. 1. 2010 83
+1. 10. 2010 85
 
 413.820
 
@@ -163,15 +163,13 @@ Examinatorinnen und Examinatoren
 der Prüfungsfächer in der obersten Klasse.
 2
 Entsprechen diese Lehrpersonen nicht der Bestimmung von § 5 dieser Verordnung, hat die Prüfungsleitung der Kantonalen Maturitätskommission vor Beginn des letzten Jahreskurses ein Gesuch um Erteilung einer Prüfungserlaubnis einzureichen.
-Expertinnen und Experten
-§ 12. Expertinnen und Experten sind die von der Kantonalen Maturitätskommission zugelassenen Personen.
-2
-Die Expertinnen und Experten nehmen Einblick in die Aufgabenstellungen sowie in die schriftlichen Arbeiten und sind an den mündlichen Prüfungen anwesend.
 
 7)
 
 § 8 Abs. 1 geändert durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008); Abs. 3
-und 4 aufgehoben durch denselben RRB; Abschn. II. dieses RRB enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die die Maturitätsprüfung vor dem Schuljahr 2011/12 ablegen, gilt für die §§ 8, 17 und 19 bisheriges Recht.
+und 4 aufgehoben durch denselben RRB; Abschn. II. dieses RRB enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die die Maturitätsprüfung vor dem Schuljahr 2011/12 ablegen, gilt für die §§ 8, 17 und 19 bisheriges Recht. Ebenfalls bisheriges Recht gilt für Schülerinnen und Schüler,
+welche die Maturitätsprüfungen vor dem Schuljahr 2011/2012 nicht bestehen
+und sie vor dem Schuljahr 2012/2013 nachholen wollen. (Vorgängiger Satz eingefügt durch RRB vom 22. 6. 2010, wirksam seit 27. 6. 2010).
 8)
 § 11 geändert durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
 
@@ -181,6 +179,10 @@ Maturitätsprüfungsverordnung
 
 413.820
 
+Expertinnen und Experten
+§ 12. Expertinnen und Experten sind die von der Kantonalen Maturitätskommission zugelassenen Personen.
+2
+Die Expertinnen und Experten nehmen Einblick in die Aufgabenstellungen sowie in die schriftlichen Arbeiten und sind an den mündlichen Prüfungen anwesend.
 Prüfungsvorbereitung und Notensetzung
 § 13. Die Examinatorinnen und Examinatoren bereinigen zusammen mit den Expertinnen und Experten die Aufgabenstellungen für
 die schriftlichen Arbeiten, legen gemeinsam die Noten der schriftlichen und mündlichen Prüfungen fest und validieren diese gemäss § 20
@@ -215,7 +217,7 @@ geschrieben.
 Abs. 3–5 aufgehoben durch denselben RRB.
 
 5
-1. 1. 2010 83
+1. 10. 2010 85
 
 413.820
 
@@ -249,25 +251,24 @@ wobei die Zeugnisnote doppelt gezählt wird.
 Ergibt die Berechnung einer Maturitätsnote ein arithmetisches Mittel mit ,25 oder besser, so wird auf die nächste halbe Note und ergibt sie
 ein arithmetisches Mittel mit ,75 oder besser, wird sie auf die nächste
 ganze Note aufgerundet.
-Maturitätsnoten der Nichtprüfungsfächer
-§ 19.11) Die Maturitätsnoten in den Fächern, in denen keine Maturitätsprüfung stattfindet, entsprechen der letzten Zeugnisnote, die in den
-betreffenden Fächern erteilt wurde.
 
 10)
 
+6
+
 § 17: Titel sowie Abs. 1 in der Fassung des RRB vom 1. 7. 2008 (wirksam seit
 11. 8. 2008); Abs. 2, 3 und 4 eingefügt durch denselben RRB; dadurch wurden
-die bisherigen Abs. 2 und 3 zu Abs. 5 und 6; Abschn. II. dieses RRB enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die die Maturitätsprüfung vor dem Schuljahr 2011/12 ablegen, gilt für die §§ 8, 17 und 19 bisheriges Recht.
-11)
-§ 19 Abs. 2–4 aufgehoben durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008);
-Abschn. II. dieses RRB enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die die Maturitätsprüfung vor dem Schuljahr 2011/12 ablegen, gilt für die §§ 8, 17 und 19 bisheriges Recht.
-
-6
+die bisherigen Abs. 2 und 3 zu Abs. 5 und 6; Abschn. II. dieses RRB enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die die Maturitätsprüfung vor dem Schuljahr 2011/12 ablegen, gilt für die §§ 8, 17 und 19 bisheriges Recht. Ebenfalls bisheriges Recht gilt für Schülerinnen und Schüler,
+welche die Maturitätsprüfungen vor dem Schuljahr 2011/2012 nicht bestehen
+und sie vor dem Schuljahr 2012/2013 nachholen wollen. (Vorgängiger Satz eingefügt durch RRB vom 22. 6. 2010, wirksam seit 27. 6. 2010).
 
 Maturitätsprüfungsverordnung
 
 413.820
 
+Maturitätsnoten der Nichtprüfungsfächer
+§ 19.11) Die Maturitätsnoten in den Fächern, in denen keine Maturitätsprüfung stattfindet, entsprechen der letzten Zeugnisnote, die in den
+betreffenden Fächern erteilt wurde.
 Validierung der Noten der Nichtprüfungsfächer und der Prüfungsfächer
 § 20. Die Maturitätsnoten der Fächer, in denen keine Maturitätsprüfungen stattfinden, werden durch die Unterschrift der Lehrpersonen,
 die den abschliessenden Unterricht erteilt haben, validiert12).
@@ -288,7 +289,26 @@ Unerlaubte Hilfsmittel und andere Unredlichkeit
 § 22. Bei der Maturaarbeit und den Maturitätsprüfungen können die
 Benützung unerlaubter Hilfsmittel, die versuchte Benützung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit zur Verweigerung der
 Zulassung zu den Maturitätsprüfungen bzw. zur Verweigerung des Maturitätsausweises führen.
+
+11)
+
+§ 19 Abs. 2–4 aufgehoben durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008);
+Abschn. II. dieses RRB enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die die Maturitätsprüfung vor dem Schuljahr 2011/12 ablegen, gilt für die §§ 8, 17 und 19 bisheriges Recht. Ebenfalls bisheriges Recht gilt
+für Schülerinnen und Schüler, welche die Maturitätsprüfungen vor dem Schuljahr 2011/2012 nicht bestehen und sie vor dem Schuljahr 2012/2013 nachholen
+wollen. (Vorgängiger Satz eingefügt durch RRB vom 22. 6. 2010, wirksam seit
+27. 6. 2010).
+12)
+§ 20 Abs. 1 geändert durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
+
+7
+1. 10. 2010 85
+
+413.820
+
+Mittelschulen
+
 2
+
 Über die Verweigerung der Zulassung zu den Maturitätsprüfungen
 bzw. des Maturitätsausweises entscheidet das Aufsichtsorgan der
 Schule auf Antrag der Prüfungsleitung.
@@ -301,18 +321,6 @@ zugelassen werden.
 4
 In besonders schweren Fällen kann die Vorsteherin oder der Vorsteher des Erziehungsdepartementes auf Antrag des Aufsichtsorgans der
 Schule den Ausschluss für immer verfügen.
-
-12)
-
-§ 20 Abs. 1 geändert durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
-
-7
-1. 1. 2010 83
-
-413.820
-
-Mittelschulen
-
 Fernbleiben und Rücktritt von den Maturitätsprüfungen
 § 23. Die Prüfungsleitung ist über das Fernbleiben oder den Rücktritt
 einer Schülerin oder eines Schülers von den Maturitätsprüfungen umgehend zu benachrichtigen.
@@ -336,7 +344,6 @@ Schülerinnen und Schüler, welche den letzten Jahreskurs wiederholen, entscheid
 Erfolgt in der 5. Klasse eine freiwillige Repetition nach den Herbstferien, so gilt dies als erster gescheiterter Versuch, die Maturität zu erlangen.
 B. Schweizerschule São Paulo
 § 25.14)
-
 13)
 
 § 24: Abs. 2 in der Fassung des RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008);
@@ -384,7 +391,7 @@ Abschnittstitel C geändert durch RRB vom 13. 1. 2004 (wirksam seit 11. 8.
 § 26 Abs. 1 geändert durch RRB vom 13. 1. 2004 (wirksam seit 11. 8. 2003, publiziert am 21. 1. 2004).
 
 9
-1. 1. 2010 83
+1. 10. 2010 85
 
 413.820
 
@@ -456,7 +463,7 @@ ohne Benützung eines Wörterbuches (2 Stunden). Mündlich: Lesen und Übersetze
 Form.
 
 11
-1. 1. 2010 83
+1. 10. 2010 85
 
 413.820
 
@@ -537,4 +544,4 @@ Wirksam seit 9. 8. 1999, publiziert am 1. 4. 2000.
 19)
 
 13
-1. 1. 2010 83
+1. 10. 2010 85
