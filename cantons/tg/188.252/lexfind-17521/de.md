@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "188.252"
 title: "Verordnung der Katholischen Synode über die Zentralsteuer und den Finanzausgleich"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/86139/de"
+version: "2010-06-28"
+source: "https://www.lexfind.ch/tolv/86142/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17521"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Berechnung
 
 1) 188.21
 
-1/2009
+1/2011
 
 1
 
@@ -85,7 +85,7 @@ Budget mit den von der Synode zu beschliessenden Einnahmen und Ausgaben gemäss 
 
 2
 
-1/2009
+1/2011
 
 Zentralsteuer und Finanzausgleich - V der Katholischen Synode
 
@@ -101,10 +101,9 @@ c. Kirchgemeinden, die einmalige und finanziell aufwendige Ausgaben
 zum Erhalt kunsthistorisch wertvoller Sakralbauten, -gemälde und
 -gegenstände auf sich nehmen müssen.
 § 9 3)
-4)1 Zum Bezug von Finanzausgleichsbeiträgen im Sinne von § 8 lit. a und
-b sind grundsätzlich alle Kirchgemeinden berechtigt, deren Steuerfuss
-30 % beträgt. Anspruch haben ferner alle Kirchgemeinden, deren Kirchensteuerfuss mindestens 27 % beträgt, sofern der Gesamtsteuerfuss
-333 % und mehr beträgt.
+4)1 Zum Bezug von Finanzausgleichsbeiträgen im Sinne von § 8 litera a
+und b sind grundsätzlich alle Kirchgemeinden berechtigt, deren Steuerfuss
+mindestens 27 % beträgt.
 2
 Für Finanzausgleichsbeiträge gemäss § 8 litera c sind die Leistungskraft
 der Gemeinde und die Grösse der Aufgabe massgebend.
@@ -127,10 +126,13 @@ Auflagen
 
 1991.
 
-4) Fassung gemäss V vom 30. Juni 2008.
+4) Fassung gemäss V vom 28. Juni 2010, in Kraft getreten auf das Rechnungsjahr
+
+2010.
+
 5) Fassung gemäss V vom 30. Juni 2008, in Kraft gesetzt auf den 1. Januar 2009.
 
-1/2009
+1/2011
 
 3
 
@@ -160,4 +162,4 @@ Inkrafttreten
 § 14
 Diese Verordnung tritt sofort in Kraft.
 
-1/2009
+1/2011
