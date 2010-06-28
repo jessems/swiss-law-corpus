@@ -3,56 +3,63 @@ jurisdiction: "FR"
 number: "122.90.12"
 title: "Verordnung über die Verwaltungseinheiten mit leistungsorientierter Führung"
 lang: "de"
-version: "2009-03-31"
-source: "https://www.lexfind.ch/tolv/26784/de"
+version: "2010-06-29"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.90.12/versions/5046/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5820"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.90.12
-Verordnung
-vom 31. März 2009
 
-über die Verwaltungseinheiten mit leistungsorientierter
-Führung
+Verordnung über die Verwaltungseinheiten mit leistungsorientierter Führung
+
+vom 29.06.2010 (Fassung in Kraft getreten am 29.06.2010)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 13. September 2007 zur Änderung gewisser
-Bestimmungen über die leistungsorientierte Führung;
+
+gestützt auf das Gesetz vom 13. September 2007 zur Änderung gewisser Bestimmungen über die leistungsorientierte Führung;
+
 in Erwägung:
-Nach Artikel 59 des Gesetzes vom 16. Oktober 2001 über die Organisation
-des Staatsrates und der Verwaltung (SVOG) kann der Staatsrat einzelnen
-Verwaltungseinheiten die leistungsorientierte Führung bewilligen. Die
-Bewilligung wird nach einer vorgängigen Abklärung erteilt; diese wird in
-einem Evaluationsbericht festgehalten, der dem Staatsrat vorgelegt wird.
-Die Finanz- und Geschäftsprüfungskommission ist angehört worden und
-hat sich positiv zur Bewilligungserteilung an die dazu bestimmten
-Einheiten geäussert.
+
+Nach Artikel 59 des Gesetzes vom 16. Oktober 2001 über die Organisation des Staatsrates und der Verwaltung (SVOG) kann der Staatsrat einzelnen Verwaltungseinheiten die leistungsorientierte Führung bewilligen. Die Bewilligung wird nach einer vorgängigen Abklärung erteilt; diese wird in einem Evaluationsbericht festgehalten, der dem Staatsrat vorgelegt wird. Die Finanz- und Geschäftsprüfungskommission ist angehört worden und hat sich positiv zur Bewilligungserteilung an die in Artikel 2 bezeichneten Einheiten geäussert.
+
 Auf Antrag der Finanzdirektion,
 
 beschliesst:
-Art. 1
-Die folgenden Verwaltungseinheiten haben bereits eine Bewilligung für
-die leistungsorientierte Führung im Sinne von Artikel 59 SVOG und
-Kapitel 5a des Gesetzes vom 25. November 1994 über den Finanzhaushalt
-des Staates (FHG):
-– das Amt für Kulturgüter (KGA);
-– das Amt für Wald, Wild und Fischerei (WaldA);
-– das Landwirtschaftliche Institut des Kantons Freiburg (LIG);
-– das Tiefbauamt (TBA).
 
-1
+###### Art. 1
 
-122.90.12
-Art. 2
-Neu erhalten die folgenden Verwaltungseinheiten eine Bewilligung für die
-leistungsorientierte Führung:
-– das Amt für Archäologie (AAFR), frühestens ab dem Voranschlag
-2012;
-– die Finanzverwaltung (FinV), frühestens ab dem Voranschlag 2011;
-– das Amt für Informatik und Telekommunikation (ITA), frühestens ab
-dem Voranschlag 2012.
-Art. 3
-Diese Verordnung tritt sofort in Kraft.
+<sup>1</sup> Die folgenden Verwaltungseinheiten haben bereits eine Bewilligung für die leistungsorientierte Führung im Sinne von Artikel 59 SVOG und Abschnitt 5a des Gesetzes vom 25. November 1994 über den Finanzhaushalt des Staates (FHG):
 
-2
+- a) das Amt für Kulturgüter (KGA);
+- b) das Amt für Wald, Wild und Fischerei (WaldA);
+- c) das Landwirtschaftliche Institut des Kantons Freiburg (LIG);
+- d) das Tiefbauamt (TBA);
+- e) das Amt für Archäologie (AAFR);
+- f) die Finanzverwaltung (FinV);
+- g) das Amt für Informatik und Telekommunikation (ITA).
+
+###### Art. 2
+
+<sup>1</sup> Neu erhalten die beiden folgenden Verwaltungseinheiten eine Bewilligung für die leistungsorientierte Führung:
+
+- a) das Amt für Personal und Organisation (POA), frühestens für den Voranschlag 2013;
+- b) die Anstalten von Bellechasse (AB), frühestens für den Voranschlag 2013.
+
+###### Art. 3
+
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft.
+
+2010_078
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 29.06.2010 | Erlass | Grunderlass | 29.06.2010 | 2010_078 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 29.06.2010 | 29.06.2010 | 2010_078 |
