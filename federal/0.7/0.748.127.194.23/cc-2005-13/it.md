@@ -4,8 +4,8 @@ sr: "0.748.127.194.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/13"
 title: "Accordo del 2 maggio 2001 tra il Consiglio federale svizzero e il Governo della Repubblica dell'India concernente il traffico aereo di linea (con all.)"
 lang: "it"
-version: "2002-01-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20020111/it/xml/fedlex-data-admin-ch-eli-cc-2005-13-20020111-it-xml-1.xml"
+version: "2010-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20100630/it/xml/fedlex-data-admin-ch-eli-cc-2005-13-20100630-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Concluso il 2 maggio 2001
 
 Entrato in vigore mediante scambio di note l’11 gennaio 2002
 
-(Stato 11 gennaio 2002)
+(Stato 30 giugno 2010)
 
 Considerando che la Confederazione Svizzera <br>e <br>la Repubblica dell’India,
 
@@ -281,7 +281,7 @@ Linea 2
 
 | Punti d’origine: | Punti intermedi: | Punti di destinazione: | Punti oltre: |
 |---|---|---|---|
-| Punti in Svizzera | – | Calcutta | – |
+| Punti in Svizzera | – | Calcutta, Goa | Male |
 
 # Sezione III
 
@@ -294,7 +294,7 @@ Linea 2
 (d) Ciascuna impresa designata può servire punti non menzionati nelle sezioni I e II, a condizione che non siano esercitati diritti di traffico fra detti punti e il territorio dell’altra Parte. In un simile caso, l’impresa in questione informa le autorità aeronautiche interessate trenta giorni prima dell’inizio di queste operazioni.
 
 [^1]: RS 0.748.0
-[^2]: Questo par. del testo originale francese è stato rettificato mediante scambio di note del 20 mar. 2003 e dell’11 ago. 2004. La modifica è entrata in vigore l’11 ago. 2004. Lo scambio di note non è pubblicato nella RU.
+[^2]: Questo par. del testo originale francese è stato rettificato mediante scambio di note del 20 mar. 2003 e dell’11 ago. 2004. La mod. è entrata in vigore l’11 ago. 2004. Lo scambio di note non è pubblicato nella RU.
 [^3]: RS 0.748.710.1
 [^4]: RS 0.748.710.2
 [^5]: RS 0.748.710.3
