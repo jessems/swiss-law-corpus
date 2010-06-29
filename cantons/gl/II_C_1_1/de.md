@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II C/1/1"
 title: "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/37006/de"
+version: "2010-06-30"
+source: "https://www.lexfind.ch/tolv/37007/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7350"
 format: "pdf"
 ---
@@ -169,31 +169,31 @@ Die Ratsmitglieder erhalten für jede Sitzung des Landrates, des Büros und
 der Kommissionen ein Sitzungsgeld von 150 Franken.
 2 Das Landratspräsidium und die Kommissionspräsidien erhalten für die von
 ihnen geleiteten Sitzungen das doppelte Sitzungsgeld.
-Art. 8
-Entschädigung des Landratspräsidiums
+Art. 8*
+Entschädigung des Landratspräsidiums und der Kommissionspräsidien
 Dem Landratspräsidium steht für das Amtsjahr eine Entschädigung von
-5 Prozent des Lohnmaximums in Lohnband 16 zu.
+5 Prozent des Lohnmaximums in Lohnband 16 zu, den Präsidien der ständigen Kommissionen im Landrat eine Entschädigung von 3 Prozent.
 Art. 9
 Ausserordentliche Entschädigung
 Das Büro kann Präsidien oder Mitgliedern von Kommissionen eine ausserordentliche Aufwand- und Spesenentschädigung zusprechen, wenn sie
 durch eine Aufgabe ungewöhnlich beansprucht wurden.
 Art. 10
 Kontrolle und Auszahlung
-1 Dem Landratspräsidium bzw. den Kommissionspräsidien obliegt die Kon-
+1
 
-trolle über die Sitzungsgelder und Reiseentschädigungen der Ratsmitglieder.
+Dem Landratspräsidium bzw. den Kommissionspräsidien obliegt die Kontrolle über die Sitzungsgelder und Reiseentschädigungen der Ratsmitglieder.
 2
 Die Auszahlung der Sitzungs- und Reiseentschädigungen erfolgt jeweils im
 Januar und Juni.
 Art. 11
 Jahresgehalt der Regierungsräte
-1 Das
+1
 
-Jahresgehalt entspricht 110 Prozent des Lohnmaximums in Lohnband 16.
+Das Jahresgehalt entspricht 110 Prozent des Lohnmaximums in Lohnband 16.
 2 Landammann und Landesstatthalter beziehen eine Zulage. Sie entspricht
 für den Landammann 12 Prozent und für den Landesstatthalter 3 Prozent
 des Lohnmaximums in Lohnband 16.
-1. 7. 2008 – 33
+1. 7. 2010 – 35
 
 3
 
@@ -254,8 +254,7 @@ Schlichtungsstelle gemäss Bundesgesetz über die Gleichstellung von Frau
 und Mann, der Rekurskommission gemäss Artikel 8 Energiegesetz, der
 Anwaltskommission (einschliesslich der Anwaltsprüfungskommission), der
 Jugendanwaltschaft, der Steuerrekurskommission und der Vormundschaftsbehörden beziehen ein Sitzungsgeld von 200 Franken, die nicht vollamtlichen Präsidien ein solches von 250 Franken.
-2
-Die Gerichte, die obgenannten Behörden und Kommissionen können für
+2 Die Gerichte, die obgenannten Behörden und Kommissionen können für
 das Studium umfangreicher Akten oder Rechtsschriften ein zusätzliches
 Sitzungsgeld, in besonders aufwändigen Fällen auch ein doppeltes Sitzungsgeld beschliessen.
 3 Die übrigen Kommissionen beziehen ein Sitzungsgeld analog der Regelung des Sitzungsgeldes für den Landrat.
@@ -269,20 +268,23 @@ Reiseentschädigung
 1 Die Reiseentschädigung für Sitzungen des Landrates, des Büros und der
 Kommissionen wird jedem Ratsmitglied ausgerichtet, das an der betreffenden Sitzung teilgenommen hat. Pro Tag wird nur eine Reiseentschädigung
 ausbezahlt.
-2
-Das Landratspräsidium und die Mitglieder des Büros erhalten die Reiseentschädigung ebenfalls für die Vertretung des Landrats an Veranstaltungen, zu denen sie aufgrund ihrer Funktion eingeladen wurden.
+2 Das Landratspräsidium und die Mitglieder des Büros erhalten die Reiseentschädigung ebenfalls für die Vertretung des Landrats an Veranstaltungen, zu denen sie aufgrund ihrer Funktion eingeladen wurden.
 3
 Sind Augenscheine auf Bergen und Alpen mit einem Fussmarsch von mindestens 1 Stunde verbunden, kann zur Reiseentschädigung eine Zulage von
 10 Franken in Rechnung gestellt werden.
-4 Im Übrigen gelten die Bestimmungen der Personalverordnung.
+4
+Im Übrigen gelten die Bestimmungen der Personalverordnung.
 
 3. Abschnitt: Entlöhnung des Staats- und Lehrpersonals
 Art. 18
 Lohnfindung bei Neuanstellungen
 1 Die Anstellungsinstanz legt das Anfangsgehalt im Einvernehmen mit dem
 zuständigen Personaldienst fest.
+2
+Das Anfangsgehalt hängt von der Funktion und der nutzbaren Erfahrung
+ab. Ergänzend werden interne Lohnvergleiche und die Lage auf dem
 
-1. 7. 2008 – 33
+1. 7. 2010 – 35
 
 5
 
@@ -290,18 +292,16 @@ II C/1/1
 
 Lohnverordnung
 
-2 Das Anfangsgehalt hängt von der Funktion und der nutzbaren Erfahrung
-
-ab. Ergänzend werden interne Lohnvergleiche und die Lage auf dem
 Arbeitsmarkt berücksichtigt. Für besondere Berufsgruppen kann die zuständige Instanz Richtlinien erlassen.
-3 Das Anfangsgehalt kann unter dem für eine Funktion vorgesehenen Lohnband liegen, wenn noch nicht alle nötigen Voraussetzungen erfüllt werden.
+3
+Das Anfangsgehalt kann unter dem für eine Funktion vorgesehenen Lohnband liegen, wenn noch nicht alle nötigen Voraussetzungen erfüllt werden.
 Der Lohn wird in diesem Fall innerhalb von drei Jahren schrittweise angehoben.
 4
 Es kann befristet ein festes Gehalt vereinbart werden.
 Art. 19
 Lohnfestsetzung
-1
-Individuelle Lohnerhöhungen sowie Lohnkürzungen sind vom Ergebnis der
+1 Individuelle Lohnerhöhungen sowie Lohnkürzungen sind vom Ergebnis der
+
 Gesamtbeurteilung (Leistung, Verhalten, Zielerreichung) sowie von der
 Bandposition abhängig.
 2 Die Lohnvorschläge werden aufgrund der Budgetvorgaben innerhalb der
@@ -313,16 +313,17 @@ die den betreffenden Abrechnungskreisen zur Verfügung stehende Lohnsumme einzuh
 Erfolgt der Eintritt oder die Festlegung eines neuen Lohnes nach dem
 1. August, so tritt die erste individuelle Lohnanpassung in der Regel auf
 Beginn des übernächsten Kalenderjahres ein.
-4 Auf eine Lohnerhöhung kann verzichtet werden, wenn die Abwesenheit
+4
+Auf eine Lohnerhöhung kann verzichtet werden, wenn die Abwesenheit
 einer Mitarbeiterin oder eines Mitarbeiters vom Arbeitsplatz sechs Monate
 übersteigt oder wenn aus anderen Gründen eine Leistungsbeurteilung nicht
 sinnvoll ist.
-5
-In gekündigten Arbeitsverhältnissen wird keine Lohnerhöhung gewährt.
-
+5 In gekündigten Arbeitsverhältnissen wird keine Lohnerhöhung gewährt.
 Art. 20
 Zulagen und Entschädigungen
-1 Zulagen und Entschädigungen für unregelmässige oder zusätzliche
+1
+
+Zulagen und Entschädigungen für unregelmässige oder zusätzliche
 Dienstleistungen werden vom Regierungsrat festgelegt.
 2 Zur Gewinnung und Erhaltung hervorragend qualifizierter Mitarbeiterinnen
 und Mitarbeiter kann der Regierungsrat bzw. die Verwaltungskommission
@@ -340,27 +341,27 @@ II C/1/1
 
 Art. 21
 Leistungsprämien
-1 Einmalige Leistungen oder besondere Belastungen können speziell belohnt werden, insbesondere durch Ausrichtung von Einzel- oder Gruppenprämien oder Gewährung von zusätzlichen freien Tagen.
+1 Einmalige
+
+Leistungen oder besondere Belastungen können speziell belohnt werden, insbesondere durch Ausrichtung von Einzel- oder Gruppenprämien oder Gewährung von zusätzlichen freien Tagen.
 2 Der Regierungsrat beantragt dem Landrat mit dem Voranschlag die für
 Prämien zur Verfügung stehenden Mittel. Er beschliesst über die Zuteilung
 der Mittel und die Grundsätze der Verteilung.
-
 Art. 22
 Treueprämien
-1
-Bei pflichtgetreuer Erfüllung des 10. und danach aller weiteren fünf Dienstjahre erhalten die Mitarbeiterinnen und Mitarbeiter eine Treueprämie. Diese
+1 Bei pflichtgetreuer Erfüllung des 10. und danach aller weiteren fünf Dienstjahre erhalten die Mitarbeiterinnen und Mitarbeiter eine Treueprämie. Diese
 beträgt für das 10. und 15. Dienstjahr ein Vierundzwanzigstel, ab dem
 20. Dienstjahr ein Zwölftel der Jahresbesoldung. Als Bemessungsgrundlage
 gilt der Durchschnitt des Beschäftigungsumfanges der letzten fünf Jahre.
 Anstelle des Barbetrages kann den Mitarbeiterinnen und Mitarbeitern, sofern es die dienstlichen Verhältnisse zulassen, bezahlter Urlaub gewährt
 werden.
-2
-Bei Teilzeitbeschäftigung im Stundenlohn ist für die Berechnung der Treueprämie der in den letzten sechs Monaten bezogene Lohn massgebend.
+2 Bei Teilzeitbeschäftigung im Stundenlohn ist für die Berechnung der Treueprämie der in den letzten sechs Monaten bezogene Lohn massgebend.
 3 Bei Wiedereintritt werden frühere Dienstjahre angerechnet; Lehrjahre werden nicht angerechnet.
 
 Art. 23
 Lohnfortzahlung bei Todesfall
 1 Hinterlassen Mitarbeiterinnen und Mitarbeiter Familienangehörige, für die
+
 sie im Zeitpunkt des Ablebens zu sorgen hatten, so haben sie Anspruch auf
 einen Besoldungsnachgenuss, der dem zuletzt bezogenen Gehalt (ohne
 Zulagen) entspricht. Der Besoldungsnachgenuss wird bei weniger als 15
@@ -370,8 +371,7 @@ Dienstjahren für drei Monate, ab dem 15. Dienstjahr für sechs Monate ausgerich
 4. Abschnitt: Ergänzende Bestimmungen für das Lehrpersonal
 Art. 24
 Lohnfindung bei Neuanstellung
-1
-Der Regierungsrat bestimmt die zuständige Instanz für die Lohnfestsetzungen von Lehrpersonen und regelt die Besoldung von Lehrpersonen ohne
+1 Der Regierungsrat bestimmt die zuständige Instanz für die Lohnfestsetzungen von Lehrpersonen und regelt die Besoldung von Lehrpersonen ohne
 entsprechende Ausbildung.
 
 1. 7. 2008 – 33
@@ -429,13 +429,15 @@ II C/1/1
 
 Art. 29
 Übergangsregelung
-1 Die Entschädigungen, Gehälter und Jahrespauschalen der Behördenmitglieder werden unter Vorbehalt von Absatz 2 auf den 1. Januar 2008 in Kraft
+1 Die Entschädigungen, Gehälter und Jahrespauschalen der Behördenmit-
+
+glieder werden unter Vorbehalt von Absatz 2 auf den 1. Januar 2008 in Kraft
 gesetzt.
-2 Die Gehälter der Gerichtspräsidien (Art. 13 Abs. 1) werden nach Ablauf der
+2
+Die Gehälter der Gerichtspräsidien (Art. 13 Abs. 1) werden nach Ablauf der
 Amtsdauer angepasst. Auf den 1. Januar 2008 in Kraft gesetzt wird die Festlegung des Pensums des Obergerichtspräsidiums auf 50 Prozent (Art. 13
 Abs. 2) mit entsprechender Anpassung des Jahresgehalts auf der Grundlage des bisherigen Rechts.
-3
-Die Löhne der Kindergarten-, Primar- und Sekundarlehrpersonen werden
+3 Die Löhne der Kindergarten-, Primar- und Sekundarlehrpersonen werden
 in den ersten acht Dienstjahren auf den 1. Januar 2008 wie folgt angehoben:
 im ersten Dienstjahr um 5 Prozent, im zweiten Dienstjahr um 4 Prozent, im
 dritten Dienstjahr um 3 Prozent, im vierten Dienstjahr um 2,5 Prozent, im
@@ -445,10 +447,8 @@ siebten Dienstjahr um 1 Prozent und im achten Dienstjahr um 0,5 Prozent.
 1. Januar 2008 grundsätzlich um 12 Prozent angehoben.
 5 Die Löhne der Berufsfachschullehrpersonen I werden auf den 1. Januar
 2008 grundsätzlich um 3 Prozent angehoben.
-6
-Die Löhne der Staatsangestellten und der Lehrpersonen werden auf den
+6 Die Löhne der Staatsangestellten und der Lehrpersonen werden auf den
 1. Januar 2010 in die neuen Lohnbänder überführt.
-
 Art. 30
 Aufhebung bisherigen Rechts
 Mit Inkrafttreten dieser Verordnung werden aufgehoben:
@@ -461,7 +461,12 @@ f. Kapitel IX der Landratsverordnung vom 13. April 1994 über die Entschädigung
 Art. 31
 Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 2008 in Kraft.
-1. 7. 2008 – 33
+Änderung der Verordnung:
+LR 5. Mai 2010
+(SBE 11. Bd. Heft 6 S. 436)
+Art. 8 in Kraft ab 30. Juni 2010 (Landratsverordnung)
+
+1. 7. 2010 – 35
 
 9
 
