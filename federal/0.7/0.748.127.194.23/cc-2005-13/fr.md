@@ -4,8 +4,8 @@ sr: "0.748.127.194.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/13"
 title: "Accord du 2 mai 2001 entre le Conseil fédéral suisse et le Gouvernement de la République de l'Inde relatif au trafic aérien de lignes (avec annexe)"
 lang: "fr"
-version: "2002-01-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20020111/fr/xml/fedlex-data-admin-ch-eli-cc-2005-13-20020111-fr-xml-1.xml"
+version: "2010-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20100630/fr/xml/fedlex-data-admin-ch-eli-cc-2005-13-20100630-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Conclu le 2 mai 2001
 
 Entré en vigueur par échange de notes le 11 janvier 2002
 
-(Etat le 11 janvier 2002)
+(Etat le 30 juin 2010)
 
 La Confédération suisse <br>et <br>la République de l’Inde,
 
@@ -279,7 +279,7 @@ Route 2
 
 | Points d’origine: | Points intermédiaires: | Points de destination: | Points au-delà: |
 |---|---|---|---|
-| Points en Suisse | – | Calcutta | – |
+| Points en Suisse | – | Calcutta ou Goa | Male |
 
 # Section III
 
