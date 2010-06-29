@@ -4,8 +4,8 @@ sr: "0.748.127.194.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/13"
 title: "Abkommen vom 2. Mai 2001 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Indien über den Luftlinienverkehr (mit Anhang)"
 lang: "de"
-version: "2002-01-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20020111/de/xml/fedlex-data-admin-ch-eli-cc-2005-13-20020111-de-xml-1.xml"
+version: "2010-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20100630/de/xml/fedlex-data-admin-ch-eli-cc-2005-13-20100630-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 2. Mai 2001
 
 In Kraft getreten durch Notenaustausch am 11. Januar 2002
 
-(Stand am 11. Januar 2002)
+(Stand am 30. Juni 2010)
 
 Da die Schweizerische Eidgenossenschaft <br>und <br>die Republik Indien
 
@@ -279,7 +279,7 @@ Route 2
 
 | Abflugpunkte | Zwischenlandepunkte | Anflugpunkte | Punkte darüber hinaus |
 |---|---|---|---|
-| Punkte in der Schweiz | – | Calcutta | – |
+| Punkte in der Schweiz | – | Calcutta oder Goa | Male |
 
 # Abschnitt III
 
