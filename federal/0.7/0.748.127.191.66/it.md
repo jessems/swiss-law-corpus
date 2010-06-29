@@ -4,14 +4,15 @@ sr: "0.748.127.191.66"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/892_892_892"
 title: "Accordo del 4 febbraio 1986 tra la Confederazione Svizzera e lo Stato del Bahrein concernente il traffico aereo di linea (con all.)"
 lang: "it"
-version: "2001-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/892_892_892/20011208/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-892_892_892-20011208-it-pdf-a.pdf"
+version: "2010-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/892_892_892/20100630/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-892_892_892-20100630-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+0.748.127.191.66
+
 Traduzione1
 
-0.748.127.191.66
 Accordo
 tra la Confederazione Svizzera e lo Stato del Bahrein
 concernente il traffico aereo di linea
@@ -19,13 +20,13 @@ Concluso il 4 febbraio 1986
 Approvato dall’Assemblea federale il 9 giugno 19872
 Entrato in vigore mediante scambio di note il 25 dicembre 1993
 
-(Stato 16 settembre 2003)
+(Stato 7 luglio 2011)
 
 Considerando che la Svizzera e lo Stato del Bahrein fanno parte della Convenzione
 relativa all’aviazione civile internazionale, aperta alla firma a Chicago il 7 dicembre
 19443,
-al fine di sviluppare la cooperazione internazionale nel campo dei trasporti aerei, e
-al fine di creare le basi necessarie per stabilire servizi aerei regolari,
+al fine di sviluppare la cooperazione internazionale nel campo dei trasporti aerei, e al
+fine di creare le basi necessarie per stabilire servizi aerei regolari,
 il Consiglio federale svizzero e il Governo dello Stato di Bahrein hanno designato i
 loro plenipotenziari i quali, debitamente autorizzati, hanno convenuto quanto segue:
 Art. 1
@@ -38,41 +39,38 @@ a.
 il termine «Convenzione» indica la Convenzione relativa all’aviazione civile
 internazionale, aperta alla firma a Chicago il 7 dicembre 1944, e include
 ogni allegato adottato giusta l’articolo 90 della Convenzione e ogni emendamento agli Allegati o alla Convenzione conformemente agli articoli 90 e
-94 purché detti allegati e emendamenti siano applicabili dalle due Parti
-contraenti;
+94 purché detti allegati e emendamenti siano applicabili dalle due Parti contraenti;
 
-b.
-
-la locuzione «autorità aeronautiche» indica, per la Svizzera, l’Ufficio federale dell’aviazione civile e, per il Bahrein, la Direzione dell’aviazione civile
-o, in ambedue i casi, qualsiasi persona o ente autorizzato ad esplicare le
-funzioni attualmente attribuite a dette autorità;
-
+b.4 l’espressione «autorità aeronautiche» indica, per la Svizzera, l’Ufficio federale dell’aviazione civile, per il Bahrein, il Ministero dei trasporti rappresentato dall’Ufficio degli affari dell’aviazione civile, oppure, nei due casi, qualsiasi persona o ente autorizzato a esercitare le funzioni attualmente attribuite
+a dette autorità;
 c.
 
 la locuzione «impresa designata» indica un’impresa di trasporti aerei che una
 Parte ha designato conformemente all’articolo 5 del presente Accordo per
 esercitare i servizi aerei convenuti;
 
-d.
-
-il termine «tariffa» indica il prezzo per il trasporto dei passeggeri, dei bagagli e delle merci e le condizioni d’applicazione, comprese le provvigioni e
-altre rimunerazioni supplementari per l’emissione o la vendita di titoli di
-trasporto, eccettuate le rimunerazioni e condizioni inerenti al trasporto degli
-invii postali.
-
 RU 1994 892; FF 1986 III 389
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
-Art. 1 cpv. 1 lett.d DF del 9 giugno 1987 (RU 1987 1626).
+Art. 1 cpv. 1 lett.d DF del 9 giu. 1987 (RU 1987 1626).
 3
 RS 0.748.0
+4
+Nuovo testo giusta la mod. del 27 set. 2000, in vigore dal 7 lug. 2011
+(RU 2006 653, 2011 3957).
 
 1
 
 0.748.127.191.66
+d.
 
 Aviazione
+
+il termine «tariffa» indica il prezzo per il trasporto dei passeggeri, dei bagagli e delle merci e le condizioni d’applicazione, comprese le provvigioni e
+altre rimunerazioni supplementari per l’emissione o la vendita di titoli di trasporto, eccettuate le rimunerazioni e condizioni inerenti al trasporto degli
+invii postali.
 
 2. L’Allegato è parte integrante del presente Accordo. Salvo che una disposizione
 contraria non lo preveda espressamente, qualsiasi riferimento alI’Accordo concerne
@@ -82,9 +80,9 @@ Art. 2
 Concessione di diritti
 
 1. Le Parti s’accordano l’un l’altra i diritti specificati nel presente Accordo per
-l’apertura dei servizi aerei sulle linee indicate nelle tavole dell’Allegato. Detti servizi e linee sono qui di seguito designati «servizi convenuti» e «linee indicate».
-2. Salve restando le disposizioni del presente Accordo, l’impresa designata di
-ciascuna Parte fruisce, nell’esercizio dei servizi aerei internazionali:
+l’apertura dei servizi aerei sulle linee indicate nelle tavole dell’Allegato. Detti servizi
+e linee sono qui di seguito designati «servizi convenuti» e «linee indicate».
+2. Salve restando le disposizioni del presente Accordo, l’impresa designata di ciascuna Parte fruisce, nell’esercizio dei servizi aerei internazionali:
 a.
 
 del diritto di sorvolare, senza atterrarvi, il territorio dell’altra Parte;
@@ -101,9 +99,9 @@ provenienti da punti sul territorio dell’altra Parte;
 
 d.
 
-del diritto d’imbarcare e sbarcare sul territorio di Paesi terzi e nei punti
-specificati nell’Allegato, passeggeri, bagagli, merci e invii postali a destinazione di o provenienti da punti specificati nell’Allegato sul territorio
-dell’altra Parte.
+del diritto d’imbarcare e sbarcare sul territorio di Paesi terzi e nei punti specificati nell’Allegato, passeggeri, bagagli, merci e invii postali a destinazione
+di o provenienti da punti specificati nell’Allegato sul territorio dell’altra
+Parte.
 
 3. Nessun disposto del presente articolo conferisce all’impresa designata di una
 Parte il diritto di imbarcare sul territorio dell’altra, mediante rimunerazione, passeggeri, bagagli, merci e invii postali destinati a un altro punto del territorio di
@@ -117,22 +115,22 @@ Art. 3
 
 Esercizio dei diritti
 
-1. Le imprese designate fruiscono di possibilità pari ed eque per l’esercizio dei
-servizi convenuti tra i territori delle due Parti.
+1. Le imprese designate fruiscono di possibilità pari ed eque per l’esercizio dei servizi convenuti tra i territori delle due Parti.
 2. L’impresa designata di ciascuna Parte deve tener conto degli interessi
 dell’impresa designata dell’altra Parte, al fine di non pregiudicarne indebitamente i
 servizi convenuti.
-3. I servizi convenuti mirano essenzialmente a offrire una capacità di trasporto corrispondente alla domanda di traffico fra il territorio della Parte che ha designato
-l’impresa e i punti serviti sulle linee indicate.
-4. Il diritto di ciascuna impresa designata di effettuare trasporti in traffico internazionale fra il territorio dell’altra Parte e i territori di Paesi terzi deve essere esercitato
 
 2
 
-Traffico aereo di linea – Acc. con il Bahrein
+Traffico aereo di linea. Acc. con il Bahrein
 
 0.748.127.191.66
 
-giusta i principi generali di sviluppo normale ammessi dalle due Parti e alla condizione che la capacità sia adeguata:
+3. I servizi convenuti mirano essenzialmente a offrire una capacità di trasporto
+corrispondente alla domanda di traffico fra il territorio della Parte che ha designato
+l’impresa e i punti serviti sulle linee indicate.
+4. Il diritto di ciascuna impresa designata di effettuare trasporti in traffico internazionale fra il territorio dell’altra Parte e i territori di Paesi terzi deve essere esercitato giusta i principi generali di sviluppo normale ammessi dalle due Parti e alla
+condizione che la capacità sia adeguata:
 a.
 
 alla domanda di traffico da e verso il territorio della Parte che ha designato
@@ -147,9 +145,9 @@ c.
 
 alle esigenze di un esercizio economico dei servizi convenuti.
 
-5. Nessuna delle Parti ha il diritto di limitare unilateralmente l’esercizio dell’impresa
-designata dall’altra Parte, salve restando le disposizioni del presente Accordo o
-a condizioni uniformi quali quelle previste dalla Convenzione.
+5. Nessuna delle Parti ha il diritto di limitare unilateralmente l’esercizio
+dell’impresa designata dall’altra Parte, salve restando le disposizioni del presente
+Accordo o a condizioni uniformi quali quelle previste dalla Convenzione.
 Art. 4
 
 Applicazione di leggi e regolamenti
@@ -158,38 +156,31 @@ Applicazione di leggi e regolamenti
 l’uscita degli aeromobili adibiti alla navigazione aerea internazionale, o i loro voli
 sopra detto territorio, sono applicabili all’impresa designata dell’altra Parte.
 2. Le leggi e i regolamenti che disciplinano, sul territorio di una Parte, l’entrata, la
-permanenza e l’uscita di passeggeri, equipaggi, bagagli, merci o invii postali - come
+permanenza e l’uscita di passeggeri, equipaggi, bagagli, merci o invii postali – come
 quelli concernenti le modalità d’entrata, d’uscita, d’emigrazione e d’immigrazione,
 la dogana e i provvedimenti sanitari – sono applicabili ai passeggeri, equipaggi,
 bagagli, merci e invii postali trasportati dagli aeromobili dell’impresa designata
 dell’altra Parte quando questi aeromobili si trovano su detto territorio.
-3. Nessuna Parte ha il diritto di favorire la propria impresa rispetto a quella designata dell’altra quanto all’applicazione delle leggi e dei regolamenti indicati nel
-presente articolo.
-Art. 4bis4
+3. Nessuna Parte ha il diritto di favorire la propria impresa rispetto a quella designata dell’altra quanto all’applicazione delle leggi e dei regolamenti indicati nel presente articolo.
+Art. 4bis 5
 
 Sicurezza dell’aviazione
 
-1. Conformemente ai loro diritti e obblighi in virtù del diritto internazionale, le Parti
-riaffermano che i loro obblighi reciproci di proteggere la sicurezza dell’aviazione
-civile contro gli interventi illeciti fanno parte integrante del presente Accordo. Senza
-limitare il complesso dei loro diritti e obblighi in virtù del diritto internazionale, le
-Parti agiscono in particolare conformemente alle disposizioni della Convenzione
-concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili, firmata a
-Tokyo il 14 settembre 19635, e della Convenzione per la repressione della cattura
-illecita di aeromobili, firmata all’Aia il 16 dicembre 19706.
-2. Le Parti si accordano reciprocamente, su richiesta, tutta l’assistenza necessaria per
-prevenire gli atti di cattura illecita di aeromobili civili e altri atti illeciti diretti contro
-la sicurezza di detti aeromobili, dei loro passeggeri ed equipaggi, degli aeroporti e
-delle attrezzature e servizi della navigazione aerea, nonché qualsiasi altra minaccia
-per la sicurezza dell’aviazione civile.
-
-4
+1.6 Conformemente ai loro diritti e obblighi in virtù del diritto internazionale, le
+Parti riaffermano che i loro obblighi reciproci di proteggere la sicurezza
+dell’aviazione civile contro gli interventi illeciti fanno parte integrante del presente
+Accordo. Senza limitare il complesso dei loro diritti e obblighi in virtù del diritto
+internazionale, le Parti agiscono in particolare conformemente alle disposizioni della
+Convenzione concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili, firmata a Tokyo il 14 settembre 19637, della Convenzione per la repressione
 5
 6
+7
 
-Introdotto dallo scambio di note del 17 feb./5 mar. 1997 (RU 2002 510).
+Introdotto dallo scambio di note del 17 feb./5 mar. 1997, in vigore dal 5 mar. 1997
+(RU 2002 510).
+Nuovo testo giusta la mod. del 27 set. 2000, in vigore dal 7 lug. 2011
+(RU 2006 653, 2011 3957).
 RS 0.748.710.1
-RS 0.748.710.2
 
 3
 
@@ -197,28 +188,54 @@ RS 0.748.710.2
 
 Aviazione
 
+della cattura illecita di aeromobili, firmata all’Aia il 16 dicembre 19708, della Convenzione per la repressione di atti illeciti contro la sicurezza dell’aviazione civile,
+firmata a Montreal il 23 settembre 19719 e del Protocollo aggiuntivo per la repressione degli atti illeciti di violenza negli aeroporti adibiti all’aviazione civile internazionale, firmato a Montreal il 24 febbraio 198810, e di ogni altra convenzione od
+ogni altro protocollo relativi alla sicurezza dell’aviazione civile ai quali le Parti
+aderiscono.
+2. Le Parti si accordano reciprocamente, su richiesta, tutta l’assistenza necessaria
+per prevenire gli atti di cattura illecita di aeromobili civili e altri atti illeciti diretti
+contro la sicurezza di detti aeromobili, dei loro passeggeri ed equipaggi, degli aeroporti e delle attrezzature e servizi della navigazione aerea, nonché qualsiasi altra
+minaccia per la sicurezza dell’aviazione civile.
 3. Nei loro rapporti reciproci, le Parti si conformano alle disposizioni relative alla
-sicurezza dell’aviazione stabilite dall’Organizzazione dell’aviazione civile internazionale e designate come Allegati alla Convenzione7, per quanto queste disposizioni si applichino alle Parti medesime; esse esigono che gli esercenti degli aeromobili immatricolati nei loro propri registri o che hanno la sede principale delle loro
+sicurezza dell’aviazione stabilite dall’Organizzazione dell’aviazione civile internazionale e designate come Allegati alla Convenzione11, per quanto queste disposizioni si applichino alle Parti medesime; esse esigono che gli esercenti degli aeromobili immatricolati nei loro propri registri o che hanno la sede principale delle loro
 attività o la loro residenza permanente sul loro territorio, nonché gli esercenti di
 aeroporti situati sul loro territorio, si conformino a dette disposizioni concernenti la
 sicurezza dell’aviazione.
 4. Ciascuna Parte conviene che detti esercenti possono essere tenuti a osservare le
 leggi e i regolamenti relativi alla sicurezza dell’aviazione al momento dell’entrata,
 dell’uscita o durante il soggiorno sul territorio dell’altra Parte, di cui si tratta nel
-precedente numero 3. Ciascuna Parte vigila affinché vengano effettivamente applicati sul suo territorio provvedimenti per proteggere qualsiasi aeromobile e per
-garantire l’ispezione dei passeggeri, dell’equipaggio, dei bagagli a mano, dei bagagli, delle merci e delle provviste di bordo prima e durante l’imbarco e il carico.
-Ciascuna Parte esamina anche con spirito favorevole qualsiasi richiesta dell’altra
-Parte di prendere ragionevoli provvedimenti di sicurezza speciali per fronteggiare
-una particolare minaccia..
-5. In caso di incidente o di minaccia di incidente, di cattura illecita di aeromobili civili o di altri atti illeciti diretti contro la sicurezza di detti aeromobili, dei loro
+precedente numero 3. Ciascuna Parte vigila affinché vengano effettivamente applicati sul suo territorio provvedimenti per proteggere qualsiasi aeromobile e per garantire l’ispezione dei passeggeri, dell’equipaggio, dei bagagli a mano, dei bagagli, delle
+merci e delle provviste di bordo prima e durante l’imbarco e il carico. Ciascuna
+Parte esamina anche con spirito favorevole qualsiasi richiesta dell’altra Parte di
+prendere ragionevoli provvedimenti di sicurezza speciali per fronteggiare una particolare minaccia..
+5. In caso di incidente o di minaccia di incidente, di cattura illecita di aeromobili
+civili o di altri atti illeciti diretti contro la sicurezza di detti aeromobili, dei loro
 passeggeri o equipaggi, degli aeroporti o delle attrezzature e servizi di navigazione
 aerea, le Parti si adoperano per facilitare le comunicazioni e adottano tutti i provvedimenti appropriati per porre fine con rapidità e sicurezza a questo incidente o a
 questa minaccia di incidente.
+
+8
+9
+10
+11
+
+4
+
+RS 0.748.710.2
+RS 0.748.710.3
+RS 0.748.710.31
+RS 0.748.0
+
+Traffico aereo di linea. Acc. con il Bahrein
+
 Art. 5
+
+0.748.127.191.66
 
 Designazione e autorizzazione d’esercizio
 
-1. Ciascuna Parte ha il diritto di designare un’impresa di trasporti aerei per l’esercizio dei servizi convenuti. La designazione è notificata per scritto fra le autorità aeronautiche delle due Parti.
+1.12 Ciascuna Parte ha il diritto di designare una o più imprese di trasporti aerei per
+l’esercizio dei servizi convenuti. La designazione è notificata per scritto fra le autorità aeronautiche delle due Parti.
 2. Ricevuta la notificazione, le autorità aeronautiche delle due Parti accordano senza
 indugio all’impresa designata dall’altra la necessaria autorizzazione d’esercizio,
 salve le disposizioni dei paragrafi 3 e 4 del presente articolo.
@@ -226,22 +243,11 @@ salve le disposizioni dei paragrafi 3 e 4 del presente articolo.
 dall’altra provi d’essere in grado di soddisfare alle condizioni stabilite dalle leggi e
 dai regolamenti da loro normalmente applicati, conformemente alle disposizioni
 della Convenzione, per l’esercizio dei servizi aerei internazionali.
-4. Ciascuna Parte può rifiutare di accordare l’autorizzazione d’esercizio di cui al paragrafo 2 del presente articolo, oppure, nei limiti ch’essa ritenga necessari, condizionare l’attuazione dei diritti definiti nell’articolo 2 del presente Accordo, qualora
+4. Ciascuna Parte può rifiutare di accordare l’autorizzazione d’esercizio di cui al
+paragrafo 2 del presente articolo, oppure, nei limiti ch’essa ritenga necessari, condizionare l’attuazione dei diritti definiti nell’articolo 2 del presente Accordo, qualora
 non avesse la prova che una parte preponderante della proprietà nonché il controllo
 effettivo dell’impresa appartengano alla Parte che l’ha designata o a suoi cittadini.
-
-7
-
-4
-
-RS 0.748.0
-
-Traffico aereo di linea – Acc. con il Bahrein
-
-0.748.127.191.66
-
-5. Ricevuta l’autorizzazione d’esercizio prevista nel paragrafo 2 del presente articolo, l’impresa designata può in ogni momento esercitare qualsiasi servizio convenuto,
-sempreché sia in vigore una tariffa stabilita conformemente alle disposizioni
+5. Ricevuta l’autorizzazione d’esercizio prevista nel paragrafo 2 del presente articolo, l’impresa designata può in ogni momento esercitare qualsiasi servizio convenuto, sempreché sia in vigore una tariffa stabilita conformemente alle disposizioni
 dell’articolo 13 del presente Accordo.
 Art. 6
 
@@ -266,16 +272,35 @@ l’impresa non esercita i servizi convenuti conformemente alle condizioni
 prescritte nel presente Accordo.
 
 2. Tranne ove la revoca, la sospensione o il condizionamento di cui al paragrafo 1
-del presente articolo risultassero immediatamente necessari per evitare altre infrazioni a leggi e regolamenti, tale diritto potrà essere esercitato solamente dopo
-consultazione con l’altra Parte.
-Art. 7
+del presente articolo risultassero immediatamente necessari per evitare altre infrazioni a leggi e regolamenti, tale diritto potrà essere esercitato solamente dopo consultazione con l’altra Parte.
 
-Riconoscimento di certificati e licenze
+12
 
-I certificati di navigabilità, i brevetti d’idoneità e le licenze rilasciati o convalidati da
-una Parte sono riconosciuti dall’altra durante la loro validità se le condizioni del
-rilascio o della convalida dei suelencati documenti risultano equivalenti o superiori
-alle norme minime che potessero essere via via sancite, giusta la Convenzione.
+Nuovo testo giusta la mod. del 27 set. 2000, in vigore dal 7 lug. 2011
+(RU 2006 653, 2011 3957).
+
+5
+
+0.748.127.191.66
+Art. 713
+
+Aviazione
+
+Sicurezza tecnica
+
+1. Per l’esercizio dei trasporti aerei previsti nel presente Accordo, ogni Parte riconosce come validi i certificati di navigabilità, i certificati d’idoneità e le licenze rilasciati o convalidati dall’altra Parte e ancora validi, a condizione che le esigenze
+richieste per ottenere questi certificati e licenze documenti corrispondano almeno
+alle esigenze minime stabilite in base alla Convenzione. Ogni Parte può tuttavia
+rifiutare di riconoscere come validi, per i voli effettuati sopra il suo territorio, certificati d’idoneità e le licenze rilasciati o convalidati in favore dei propri cittadini
+dall’altra Parte o da qualsiasi altro Stato.
+2. Ogni Parte può domandare consultazioni sulle norme di sicurezza applicate
+dall’altra agli impianti aeroportuali, ai membri d’equipaggio, agli aeromobili e
+all’esercizio dell’impresa designata. Se, dopo siffatte consultazioni, constata che in
+questi campi l’altra Parte non mantiene né applica efficacemente le norme di sicurezza e le esigenze corrispondenti almeno alle norme minime stabilite in base alla
+Convenzione, la Parte interessata notifica all’altra queste constatazioni e i passi
+ritenuti necessari per adempiere queste norme minime e l’altra Parte deve prendere
+adeguate misure per rimediarvi. Nel caso in cui l’altra Parte non prenda entro un
+tempo adeguato siffatte misure, si applicano le disposizioni dell’articolo 6 del presente accordo concernenti la revoca e la sospensione dell’autorizzazione d’esercizio.
 Art. 8
 
 Esonero da dazi e tasse
@@ -286,17 +311,15 @@ loro provviste di bordo, comprese le derrate alimentari, le bevande e i tabacchi
 sono, all’entrata nel territorio dell’altra Parte, esonerati da ogni tributo o tassa, a
 condizione che dette attrezzature, riserve e provviste rimangano a bordo degli aeromobili sino a riesportazione avvenuta.
 2. Sono parimenti esenti da questi tributi e tasse, fatti salvi gli emolumenti per servizi resi:
+
+13
+
+6
+
 a.
 
 le provviste di bordo prese sul territorio di una Parte, nei limiti stabiliti dalle
-sue autorità, per essere consumate a bordo degli aeromobili impiegati in
-servizio internazionale dall’impresa designata dell’altra Parte;
-
-5
-
-0.748.127.191.66
-
-Aviazione
+sue autorità, per essere consumate a bordo degli aeromobili impiegati in servizio internazionale dall’impresa designata dell’altra Parte;
 
 b.
 
@@ -308,25 +331,37 @@ c.
 
 i carburanti e lubrificanti per l’approvvigionamento degli aeromobili impiegati in servizio internazionale dall’impresa designata dell’altra Parte, anche
 se detti approvvigionamenti sono utilizzati dagli aeromobili in volo sopra il
-territorio della Parte ove furono imbarcati.
+territorio della Parte ove furono imbarcati;
 
+Nuovo testo giusta la mod. del 27 set. 2000, in vigore dal 7 lug. 2011
+(RU 2006 653, 2011 3957).
+
+Traffico aereo di linea. Acc. con il Bahrein
+
+0.748.127.191.66
+
+d.14 i documenti necessari all’impresa designata da una Parte, ivi compresi i
+biglietti di passaggio, i titoli di trasporto aereo e il materiale di pubblicità,
+come anche ogni veicolo, materiale e attrezzatura utilizzati dall’impresa
+designata per esigenze commerciali e operative all’interno dell’aeroporto, a
+condizione che suddetti materiale e attrezzatura servano al trasporto dei passeggeri e della merce.
 3. Le attrezzature normali di bordo, come anche i prodotti e gli approvvigionamenti
 a bordo degli aeromobili impiegati dall’impresa designata di una Parte, possono
 essere sbarcati sul territorio dell’altra Parte solamente con il consenso delle autorità
 doganali di questo. In tal caso essi possono essere posti sotto la vigilanza di dette
 autorità fintanto che non siano riesportati o adibiti ad altro uso, conformemente ai
 regolamenti doganali.
-4. Le esenzioni previste dal presente articolo si applicano parimenti quando
-l’impresa designata da una Parte ha concluso accordi con una o più imprese sulla locazione o il trasferimento, sul territorio dell’altra Parte, di oggetti specificati nei capoversi 1 e 2 del presente articolo, a condizione che detta o dette imprese beneficino
+4. Le esenzioni previste dal presente articolo si applicano parimenti quando l’impresa designata da una Parte ha concluso accordi con una o più imprese sulla locazione o il trasferimento, sul territorio dell’altra Parte, di oggetti specificati nei capoversi 1 e 2 del presente articolo, a condizione che detta o dette imprese beneficino
 anche di dette esenzioni dell’altra Parte.
-Art. 9
+Art. 915
 
 Transito diretto
 
-I passeggeri, i bagagli e le merci in transito diretto sul territorio di una Parte, se
-rimangono nella zona dell’aeroporto loro riservata, sono al massimo sottoposti a un
-controllo molto semplificato. I bagagli e le merci in transito diretto sono esenti da
-tasse e tributi, compresi i dazi.
+I passeggeri, i bagagli e le merci in transito diretto sul territorio di una Parte e che
+non abbandonano la zona dell’aeroporto loro riservata sono unicamente sottoposti a
+un controllo molto semplificato. Fanno eccezione le misure di sicurezza connesse ad
+azioni violente, alla pirateria aerea nonché al contrabbando di sostanze stupefacenti.
+I bagagli e le merci in transito diretto sono esenti da dazi e da altre tasse analoghe.
 Art. 10
 
 Tasse d’utilizzazione
@@ -345,18 +380,26 @@ Attività commerciali
 1. L’impresa designata di una delle Parti ha il diritto di tenere sul territorio dell’altra
 Parte rappresentanze adeguate, che possono comprendere personale commerciale,
 operativo e tecnico, trasferito o assunto sul posto.
-2. Per l’attività commerciale si applica il principio della reciprocità. Le autorità
-competenti di ciascuna Parte accordano l’appoggio necessario per il buon funzionamento delle rappresentanze dell’impresa designata dall’altra Parte.
 
-6
+14
+15
 
-Traffico aereo di linea – Acc. con il Bahrein
+Introdotta dalla mod. del 27 set. 2000, in vigore dal 7 lug. 2011
+(RU 2006 653, 2011 3957).
+Nuovo testo giusta la mod. del 27 set. 2000, in vigore dal 7 lug. 2011
+(RU 2006 653, 2011 3957).
+
+7
 
 0.748.127.191.66
 
-3. In particolare, ciascuna Parte accorda all’impresa designata dell’altra il diritto di
-vendere titoli di trasporto aereo sul suo territorio, direttamente e, all’arbitrio
-dell’impresa, per il tramite dei suoi agenti.
+Aviazione
+
+2. Per l’attività commerciale si applica il principio della reciprocità. Le autorità
+competenti di ciascuna Parte accordano l’appoggio necessario per il buon funzionamento delle rappresentanze dell’impresa designata dall’altra Parte.
+3.16 Ciascuna Parte accorda all’impresa designata dell’altra Parte il diritto di vendere titoli di trasporto aereo sul suo territorio, direttamente e, a discrezione
+dell’impresa, per il tramite dei suoi agenti. Ciascuna impresa è autorizzata a vendere
+detti titoli e ognuno può acquistarli, in moneta di quel territorio o in valute liberamente convertibili di altri Stati.
 Art. 12
 
 Convenzione e trasferimenti degli introiti
@@ -365,46 +408,54 @@ Ciascuna impresa designata avrà il diritto di convertire e trasferire nel suo P
 saggio ufficiale, le eccedenze d’introiti realizzate sulle spese locali col trasporto di
 passeggeri, bagagli, merci e invii postali. Se il servizio dei pagamenti tra le Parti è
 disciplinato da un accordo speciale, questo è applicabile.
-Art. 13
+Art. 1317
 
 Tariffe
 
-1. Le tariffe che ogni impresa designata deve applicare in connessione con i trasporti
-da o verso il territorio dell’altra Parte sono fissate a aliquote ragionevoli, tenendo
-conto di tutti gli elementi determinanti, comprendenti le spese d’esercizio, un utile
-ragionevole, le caratteristiche di ogni servizio e le tariffe riscosse da altre imprese di
-trasporti aerei.
-2. Le tariffe di cui al paragrafo 1 del presente articolo sono fissate quanto possibile
-mediante intesa fra le imprese designate delle due Parti e dopo consultazione delle
-altre imprese di trasporti aerei che servono, completamente o parzialmente, la stessa
-linea. Le imprese designate devono, per quanto possibile, applicare a tal fine la
-procedura d’allestimento delle tariffe definita dall’organismo internazionale che
-formula proposte in materia.
-3. Le tariffe così fissate saranno sottoposte all’approvazione delle autorità aeronautiche dell’altra Parte almeno sessanta giorni prima della data prevista per la loro
-entrata in vigore. Questo termine può essere ridotto in casi speciali, con riserva del
-consenso di dette autorità. Se nessuna delle autorità aeronautiche notifica la sua non
-approvazione entro trenta giorni dalla data di sottomissione, le tariffe sono considerate approvate.
-4. Se le imprese designate non possono intendersi o se le autorità aeronautiche di
-una Parte non approvano le tariffe, le autorità aeronautiche si sforzeranno di allestire
-la tariffa di comune intesa. I negoziati cominceranno entro trenta giorni a contare dal
-momento in cui sarà manifesto che le imprese designate non possono giungere a
-un’intesa o dopo che le autorità aeronautiche di una Parte avranno notificato alle
-autorità aeronautiche dell’altra la loro non approvazione delle tariffe.
-5. Persistendo il disaccordo, la controversia è sottoposta alla procedura prevista
-nell’articolo 17 del presente Accordo.
-6. Le tariffe già stabilite resteranno in vigore fino a quando, giusta il presente
-articolo o l’articolo 17 del presente Accordo, saranno fissate nuove tariffe, tuttavia
-non oltre dodici mesi a contare dal giorno della negata approvazione da parte delle
-autorità aeronautiche di una Parte.
-7. Le autorità aeronautiche delle Parti si sforzeranno di assicurarsi che le imprese
-designate si conformino alle tariffe fissate e depositate presso le autorità aeronautiche delle Parti, e che nessuna impresa proceda illegalmente a qualsiasi riduzione, direttamente o indirettamente.
-7
+1. Le tariffe applicate dall’impresa designata di una Parte per i servizi contemplati
+nel presente Accordo vanno fissate ad aliquote ragionevoli, tenendo conto di tutti gli
+elementi determinanti, inclusi in particolare gli interessi degli utenti, le spese
+d’esercizio, le particolari caratteristiche di ogni servizio, i tassi di commissione, un
+utile ragionevole, le tariffe di altre imprese e altre considerazioni di ordine economico sugli avvenimenti di mercato.
+2. Le autorità aeronautiche prestano particolare attenzione alle tariffe contro le quali
+possono essere sollevate obiezioni in virtù del fatto che sono eccessivamente discriminanti, troppo elevate o restrittive a causa dell’abuso di una posizione dominante,
+artificiosamente basse a seguito di sussidi o sostegni, diretti o indiretti, o esagerate.
+3. Le tariffe sono sottoposte all’approvazione almeno 24 ore prima della data prevista per la loro entrata in vigore. Le autorità aeronautiche approvano o rifiutano le
+tariffe sottoposte per il trasporto di sola andata o di andata e ritorno fra i territori
+delle due Parti che iniziano nel loro proprio territorio. Nel caso di un rifiuto, notificano la non approvazione alle autorità aeronautiche dell’altra Parte il prima possibile
+o almeno entro quattordici giorni dalla ricezione delle tariffe.
+4. Nessuna delle autorità aeronautiche intraprende unilateralmente provvedimenti
+atti a impedire l’introduzione delle tariffe proposte o il mantenimento di quelle già in
+vigore per il trasporto fra i territori delle due Parti che inizia nel territorio dell’altra
+Parte.
+5. A prescindere dal precedente paragrafo 4, qualora ritengano che una tariffa per il
+trasporto verso il proprio territorio rientri nelle categorie menzionate a tale scopo nel
+paragrafo 2, le autorità aeronautiche d’ambedue le Parti devono notificare la loro
+16
+17
+
+8
+
+Nuovo testo giusta la mod. del 27 set. 2000, in vigore dal 7 lug. 2011
+(RU 2006 653, 2011 3957).
+Nuovo testo giusta la mod. del 27 set. 2000, in vigore dal 7 lug. 2011
+(RU 2006 653, 2011 3957).
+
+Traffico aereo di linea. Acc. con il Bahrein
 
 0.748.127.191.66
 
+non approvazione alle autorità aeronautiche dell’altra Parte il più rapidamente possibile o almeno entro quattordici giorni dal momento della ricezione delle tariffe.
+6. Le autorità aeronautiche di ciascuna Parte possono esigere negoziati su ogni
+tariffa oggetto della non approvazione. Simili negoziati devono avere luogo entro
+trenta giorni dalla ricezione di una richiesta in tal senso. Se le Parti raggiungono
+un’intesa, ciascuna di esse si adopera al meglio per attuarla efficacemente. Se non si
+giunge a un’intesa, prevale la decisione di quella Parte dal cui territorio inizia il
+trasporto.
+7. Per i trasporti fra i territori delle Parti, le autorità aeronautiche autorizzano la o le
+imprese designate dell’altra Parte a parificare le loro tariffe con quelle che un’impresa di trasporti aerei di ciascuna Parte o di uno Stato terzo è già stata autorizzata
+ad applicare per la stessa coppia di città.
 Art. 14
-
-Aviazione
 
 Approvazione degli orari
 
@@ -436,12 +487,19 @@ Composizione delle controversie
 1. Qualsiasi controversia inerente al presente Accordo, che non venisse composta
 mediante negoziati diretti o per via diplomatica, sarà sottoposta a domanda di una
 delle Parti, a un tribunale arbitrale.
-2. In tal caso, ciascuna Parte designerà un arbitro; i due arbitri coopteranno un
-presidente, cittadino di uno Stato terzo. Se, entro un termine di due mesi a decorrere
-dal giorno in cui una delle Parti ha proposto la composizione arbitrale della controversia i due arbitri non sono stati designati, o se, nel corso del mese successivo, gli
-arbitri non hanno designato il presidente, ciascuna Parte può chiedere al presidente
-del Consiglio dell’Organizzazione per l’aviazione civile internazionale di procedere
-alle designazioni necessarie.
+2. In tal caso, ciascuna Parte designerà un arbitro; i due arbitri coopteranno un presidente, cittadino di uno Stato terzo. Se, entro un termine di due mesi a decorrere dal
+giorno in cui una delle Parti ha proposto la composizione arbitrale della controversia
+i due arbitri non sono stati designati, o se, nel corso del mese successivo, gli arbitri
+non hanno designato il presidente, ciascuna Parte può chiedere al presidente del
+
+9
+
+0.748.127.191.66
+
+Aviazione
+
+Consiglio dell’Organizzazione per l’aviazione civile internazionale di procedere alle
+designazioni necessarie.
 3. Il tribunale arbitrale fisserà la propria procedura e deciderà la ripartizione delle
 spese da essa risultanti.
 4. Le Parti s’impegnano a conformarsi a qualsiasi decisione resa secondo il presente
@@ -453,18 +511,10 @@ Modificazioni
 1. Se una delle Parti giudica necessario modificare una qualsiasi disposizione del
 presente Accordo, tale modificazione, convenuta tra le Parti, sarà applicata provvisoriamente dal giorno della firma. Essa entrerà in vigore appena le due Parti si
 saranno notificate l’adempimento delle formalità costituzionali.
-
-8
-
-Traffico aereo di linea – Acc. con il Bahrein
-
-0.748.127.191.66
-
-2. L’Allegato potrà essere modificato per convenzione diretta tra le autorità aeronautiche delle Parti. Le modificazioni saranno applicate provvisoriamente dal giorno
-della firma e entreranno in vigore dopo essere state confermate per scambio di note
-diplomatiche.
-3. In caso di conclusione di una convenzione generale multilaterale relativa al
-trasporto aereo, alla quale ciascuna delle Parti diverrebbe legata, il presente Accordo
+2.18 L’Allegato al presente Accordo potrà essere modificato per convenzione diretta
+tra le autorità aeronautiche delle Parti. Le modificazioni entreranno in vigore dal
+giorno della loro firma.
+3. In caso di conclusione di una convenzione generale multilaterale relativa al trasporto aereo, alla quale ciascuna delle Parti diverrebbe legata, il presente Accordo
 sarebbe emendato al fine di essere conforme alle disposizioni di detta convenzione.
 Art. 19
 
@@ -473,9 +523,7 @@ Disdetta
 1. Ciascuna Parte contraente può, in ogni momento, disdire il Presente Accordo
 mediante notificazione; la notificazione va fatta simultaneamente all’Organizzazione
 per l’aviazione civile internazionale.
-2. La disdetta diverrà efficace alla fine di un periodo d’orario, sempreché siano
-trascorsi dodici mesi dalla sua ricezione. Nel frattempo, essa può essere tuttavia
-revocata di comune intesa.
+2. La disdetta diverrà efficace alla fine di un periodo d’orario, sempreché siano trascorsi dodici mesi dalla sua ricezione. Nel frattempo, essa può essere tuttavia revocata di comune intesa.
 3. Qualora l’altra Parte non ne attestasse la ricevuta, la notificazione si reputa pervenuta quattordici giorni dopo che l’Organizzazione per l’aviazione civile internazionale ne avrà ricevuta comunicazione.
 Art. 20
 
@@ -491,6 +539,17 @@ Il presente Accordo sarà applicato provvisoriamente dal giorno della firma; ess
 entrerà in vigore appena le due Parti si saranno notificate l’adempimento delle
 rispettive formalità costituzionali concernenti la conclusione e l’entrata in vigore
 degli accordi internazionali.
+18
+
+10
+
+Nuovo testo giusta la mod. del 27 set. 2000, in vigore dal 7 lug. 2011
+(RU 2006 653, 2011 3957).
+
+Traffico aereo di linea. Acc. con il Bahrein
+
+0.748.127.191.66
+
 In fede di che, i plenipotenziari delle due Parti hanno firmato il presente Accordo.
 Fatto a Manama, il 4 febbraio 1986, in doppio esemplare, in lingua francese e inglese, i due testi facendo parimenti fede.
 
@@ -502,72 +561,73 @@ Governo del Bahrein:
 
 Harald Borner
 
-Sheikh Hamad Abdulla Al Khalifa
+Sheikh Hamad
+Abdulla Al Khalifa
 
-9
+11
 
 0.748.127.191.66
 
 Aviazione
 
-Traduzione8
-Allegato9
+Allegato19
+Traduzione20
 
 Tavole delle linee
 Tavola I
-Linee sulle quali l’impresa designata o le imprese designate dalla Svizzera possono
-esercitare servizi aerei:
-Punti di partenza
+Linee sulle quali le imprese designate dalla Svizzera possono esercitare servizi aerei:
+Punti di decollo
 
-Punti intermedi
+Punti di scalo intermedi
 
-Punti in Bahrein
+Punti in Bahrain
 
-Punti oltre
+Punti oltre il Bahrain
 
 Svizzera
 
-Ogni punto
+Tutti i punti
 
-Bahrein
+Tutti i punti
 
-Ogni punto
+Tutti i punti
 
 Tavola II
-Linee sulle quali l’impresa designata o le imprese designate dal Bahrein possono
-esercitare servizi aerei:
-Punti di partenza
+Linee sulle quali le imprese designate dal Bahrein possono esercitare servizi aerei:
+Punti di decollo
 
-Punti intermedi
+Punti di scalo intermedi
 
 Punti in Svizzera
 
-Punti oltre
+Punti oltre la Svizzera
 
-Bahrein
+Bahrain
 
-Ogni punto*
+Tutti i punti
 
-Ogni punto
+Tutti i punti
 
-Ogni punto*
+Tutti i punti in
+Europa e tutti i punti
+in America del
+Nord*
 
 *
 
-fatte salve le condizioni convenute
+L’esercizio verso punti oltre la Svizzera situati in America del Nord sottostà a condizioni
+speciali che devono essere convenute dalle autorità aeronautiche delle due Parti
+contraenti.
 
-Note
-1. A scelta delle imprese designate possono essere tralasciati i punti lungo le linee
-indicate, durante tutti o taluni voli.
-2. I punti sulle linee indicate non devono necessariamente essere serviti nell’ordine
-in cui sono enumerati, a condizione che il servizio sia esercitato su una linea in certa
-misura diretta.
-3. Ciascuna impresa designata può terminare qualsiasi servizio convenuto nel territorio dell’altra Parte.
+Nota:
+La o le imprese designate dallo Stato del Bahrein sono autorizzate a servire punti in
+Svizzera separatamente o in combinazione su uno stesso volo a condizione che non
+siano esercitati diritti di traffico su questi punti; fanno eccezione gli scali (own stopover traffic).
 
-8
-9
+19
+20
 
-10
+12
 
+Nuovo testo giusta la mod. in vigore dal 30 giu. 2010 (RU 2012 4887).
 Traduzione dal testo originale inglese.
-Nuovo testo giusta la modificazione in vigore dall’8 dic. 2001 (RU 2003 3317).
