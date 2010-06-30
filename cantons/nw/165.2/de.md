@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.2"
 title: "Gesetz über die kantonale Pensionskasse"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/67486/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/67487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13155"
 format: "pdf"
 ---
@@ -58,8 +58,8 @@ Geltungsbereich
 Arbeitgeber.
 2 Der Regierungsrat kann für bestimmte Personalkategorien den Anschluss bei einer anderen Vorsorgeeinrichtung
 bewilligen.
-3 Hauptamtlich und nebenamtlich tätige Mitglieder von Behörden und Kommissionen können durch Beschluss des
-Regierungsrates diesem Gesetz unterstellt werden.
+3 Dieses Gesetz gilt für die Mitglieder des Regierungsrates. Hauptamtlich und nebenamtlich tätige Mitglieder von
+Behörden und Kommissionen können durch Beschluss des Regierungsrates diesem Gesetz unterstellt werden 18 .
 
 Art. 5
 
@@ -87,9 +87,10 @@ und die ihren Sitz im Kanton haben.
 
 2 Die Pensionskassenkommission kann für bestimmte Personalkategorien den Anschluss bei einer anderen
 Vorsorgeeinrichtung bewilligen.
-3 Im Anschlussvertrag ist die Finanzierung der erforderlichen Vorsorgekapitalien, der technischen Rückstellungen und
 
+3 Im Anschlussvertrag ist die Finanzierung der erforderlichen Vorsorgekapitalien, der technischen Rückstellungen und
 der Wertschwankungsreserven zu regeln.
+
 Art. 6
 
 Versicherte Personen
@@ -155,8 +156,8 @@ eine Versicherungsleistung ausgerichtet wird, kann das Mitglied den bisher versi
 Jahren beibehalten. In diesem Fall muss es für die Differenz zwischen dem bisherigen und dem neuen versicherten
 Lohn sowohl seine Beiträge als auch die der Arbeitgeberin oder des Arbeitgebers übernehmen.
 5 Für Arbeitnehmerinnen und Arbeitnehmer, welche nicht gemäss der Entlöhnungsverordnung 4 entlöhnt werden,
-setzt die Pensionskasse den versicherten Lohn sinngemäss nach den vorstehenden Bestimmungen fest.
 
+setzt die Pensionskasse den versicherten Lohn sinngemäss nach den vorstehenden Bestimmungen fest.
 Art. 9
 
 Unbezahlter Urlaub
@@ -327,7 +328,9 @@ mit Beendigung der Lohnfortzahlung oder der Taggeldleistungen.
 
 Art. 14
 
-3. freiwillige Einlagen
+3.
+
+freiwillige Einlagen
 
 1 Aktive versicherte Personen können unter Beachtung der bundesrechtlichen Einschränkungen durch Einlagen
 zusätzliche Vorsorgeleistungen finanzieren:
@@ -386,8 +389,8 @@ den Spargutschriften samt Zins, wobei die Spargutschriften des laufenden Kalende
 BVG-Alter der versicherten
 Person
 
-Spargutschriften des versicherten
-Lohnes
+Spargutschriften des
+versicherten Lohnes
 
 25–29
 
@@ -467,7 +470,7 @@ Berichtigung von Leistungen der Pensionskasse, Verjährung
 
 1 Stellt sich nachträglich heraus, dass eine Leistung unrichtig festgesetzt worden ist, berichtigt die Pensionskasse
 diese für künftige Zahlungen. Geschuldete Leistungen werden von der Pensionskasse mit Zinsen nachbezahlt.
-2 Wer eine Leistung der Pensionskasse entgegennimmt, auf die er keinen Anspruch hat, , muss sie mit Zinsen
+2 Wer eine Leistung der Pensionskasse entgegennimmt, auf die er keinen Anspruch hat, muss sie mit Zinsen
 zurückerstatten. Die Strafverfolgung bleibt vorbehalten. Von der Rückforderung kann abgesehen werden, wenn die
 Leistungsempfängerin oder der Leistungsempfänger gutgläubig war und die Rückforderung zu einer grossen Härte führt.
 3 Die Ansprüche auf das Rentenstammrecht im Sinne von Art. 41 BVG 2 verjähren nicht, sofern die versicherte
@@ -734,10 +737,10 @@ Art. 34
 1 Ist die versicherte Person im Sinne der IV mindestens zu 70 % invalid, wird eine volle Invalidenrente gewährt. Die
 jährliche Vollinvalidenrente beträgt bis zum Zeitpunkt der ordentlichen Pensionierung 60 % des versicherten Lohnes.
 Danach wird sie abgelöst durch die Altersrente. Für die Bestimmung der Altersrente wird das Sparguthaben der
-versicherten Person bis zur Vollendung des ordentlichen Rentenalters mit Spargutschriften und Zinsen weitergeäufnet.
+versicherten Person bis zur Vollendung des ordentlichen Rentenalters mit Spargutschriften und Zinsen weiter geäufnet.
 Der massgebende versicherte Lohn entspricht dem beim Eintritt der Arbeitsunfähigkeit geltenden versicherten Lohn,
-welcher jeweils im Umfang der generellen Anpassung der Lohnsumme gemäss Art. 33 des Personalgesetzes 3
-angepasst wird.
+welcher jeweils im Umfang der vom Bundesrat beschlossenen Anpassung der ordentlichen Renten gemäss dem
+Bundesgesetz über die Alters- und Hinterlassenenversicherung 17 angepasst wird 16 .
 2 Hat sich der anrechenbare Jahreslohn bereits zwischen dem Eintritt der Arbeitsunfähigkeit und dem
 Invalidenrentenbeginn vermindert, wird das Sparguthaben, aufgrund des versicherten Lohnes vor der Minderung des
 anrechenbaren Jahresverdienstes, weitergeäufnet.
@@ -834,9 +837,9 @@ Invalidenrentnerin beziehungsweise eines Invalidenrentners zwei Drittel der lauf
 oder der Verstorbene ordentlicherweise pensioniert worden wäre.
 2 Danach beträgt sie zwei Drittel der ordentlichen Altersrente. Für die Bestimmung der ordentlichen Altersrente wird
 das Sparguthaben der verstorbenen Person bis zur Vollendung des ordentlichen Rentenalters mit Spargutschriften und
-Zinsen weitergeäufnet. Der massgebende versicherte Lohn entspricht dem beim Tod geltenden versicherten Lohn, die
-alljährlich im Umfang der Veränderung der Lohnsumme des Personals des Kantons gemäss Art. 33 Abs. 1 Ziff. 2 des
-Personalgesetzes 3 angepasst wird.
+Zinsen weitergeäufnet. Der massgebende versicherte Lohn entspricht dem beim Tod geltenden versicherten Lohn,
+welcher jeweils im Umfang der vom Bundesrat beschlossenen Anpassung der ordentlichen Renten gemäss dem
+Bundesgesetz über die Alters- und Hinterlassenenversicherung 17 angepasst wird.
 3 Die Höhe der Ehegattenrente beträgt beim Tod einer Altersrentnerin oder eines Altersrentners zwei Drittel der
 laufenden Altersrente.
 
@@ -1025,7 +1028,7 @@ Art. 51
 Grundsätze
 
 Aktive versicherte Personen können einen Teil ihres vorhandenen Sparguthabens nach Massgabe der
-bundesrechtlichen Bestimmungen über die Wohneigentumsförderung (Art. 30a–30f BVG 2 sowie Art. 331d und Art.
+bundesrechtlichen Bestimmungen über die Wohneigentumsförderung (Art. 30a–Art. 30f BVG 2 sowie Art. 331d und Art.
 331e OR 7 ) für Wohneigentum zum eigenen Bedarf vorbeziehen oder verpfänden.
 IV. ZUSÄTZLICHE BESTIMMUNGEN FÜR DIE ANGESCHLOSSENEN ARBEITGEBERINNEN UND
 ARBEITGEBER
@@ -1186,15 +1189,14 @@ Erlass von Reglementen im Rahmen des Personalgesetzes 3 ;
 7.
 
 Erlass von Reglementen zum Vollzug dieses Gesetzes, insbesondere betreffend:
-
 a.
 
 die Vermögensanlagen;
 
 b.
 
-die Durchführung der freiwilligen Versicherung von teilbeschäftigten Versicherten für denjenigen Lohnteil, der bei
-andern Arbeitgebern bezogen wird;
+die Durchführung der freiwilligen Versicherung von teilbeschäftigten Versicherten für denjenigen Lohnteil, der
+bei andern Arbeitgebern bezogen wird;
 
 c.
 
@@ -1315,19 +1317,19 @@ Art. 67
 1. Personalgesetz
 
 Das Gesetz vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz) 3 wird wie folgt geändert:
-...
+…
 Art. 68
 
 2. Entschädigungsgesetz
 
 Das Gesetz vom 23. Juni 1999 über die Entschädigung der Behördenmitglieder (Entschädigungsgesetz) 11 wird wie
-folgt geändert: ...
+folgt geändert: …
 Art. 69
 
 3. Gemeindegesetz
 
 Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz) 13 wird wie folgt
-geändert: ...
+geändert: …
 Art. 70
 
 Aufhebung bisherigen Rechts
@@ -1402,3 +1404,15 @@ A 1988, 1023
 15
 
 A 1995,1797
+
+16
+
+Fassung gemäss Landratsbeschluss vom 18. November 2009, A 2009, 2103, A 2010, 739; in Kraft 1. Mai 2010
+
+17
+
+SR 831.10, Art. 33ter
+
+18
+
+Fassung gemäss Landratsbeschluss vom 17. Dezember 2008, A 2008, 2533, A 2009, 355; in Kraft seit 1. Juli 2010
