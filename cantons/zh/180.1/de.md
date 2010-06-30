@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "180.1"
 title: "Kirchengesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/132020/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/132022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23504"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Kirche erklärt hat.
 2 Erklärungen über Austritt oder Nichtzugehörigkeit sind der
 Kirchenpflege am Wohnsitz der betreffenden Person schriftlich einzureichen.
 
-1. 1. 10 - 67
+1. 7. 10 - 69
 
 1
 
@@ -135,9 +135,10 @@ c. die Rechnungsprüfungskommission.
 bedarf der Genehmigung durch den Kirchenrat beziehungsweise den
 Synodalrat.
 4 Die Kirchgemeinden stehen unter der Aufsicht des Bezirksrates
-und des Regierungsrates, soweit sie staatliches Recht anwenden.
+und des Regierungsrates, soweit sie staatliches Recht unmittelbar
+anwenden.14
 
-1. 1. 10 - 67
+1. 7. 10 - 69
 
 3
 
@@ -158,8 +159,9 @@ Pfarrwahl
 § 13.4 1 Die Stimmberechtigten der Kirchgemeinden wählen ihre
 Pfarrerinnen beziehungsweise Pfarrer auf eine Amtsdauer von höchstens sechs Jahren.
 2 Vorbehalten bleiben jene Pfarrstellen, für welche die Kirchenordnungen ein besonderes Besetzungsverfahren vorsehen.
-3 Zuständigkeit und Verfahren für die Wahl der Pfarrerinnen beziehungsweise Pfarrer richten sich nach dem Gesetz über die politischen
-Rechte.
+3 Zuständigkeit und Verfahren für die Wahl der Pfarrerinnen bzw.
+Pfarrer richten sich nach dem Gesetz über die politischen Rechte vom
+1. September 20037. Dieses Gesetz kommt unmittelbar zur Anwendung.14
 4 Die Wählbarkeitsvoraussetzungen sowie die Voraussetzungen für
 die Amtsausübung richten sich nach dem Recht der kantonalen kirchlichen Körperschaften beziehungsweise der Kirchen.
 
@@ -192,7 +194,6 @@ Anwendung
 des Gemeindegesetzes
 
 § 17.4 Auf die Kirchgemeinden sind die Bestimmungen des Gemeindegesetzes6 sinngemäss anwendbar. Vorbehalten bleiben abweichende Bestimmungen dieses Gesetzes oder der Organisationsordnungen der kantonalen kirchlichen Körperschaften.
-
 4
 
 Kirchengesetz (KiG)
@@ -200,8 +201,10 @@ Kirchengesetz (KiG)
 180.1
 
 C. Rechtsschutz
-§ 18.4 1 Anordnungen von kirchlichen Behörden sind bei den
-staatlichen Organen anfechtbar, soweit sie sich unmittelbar auf kantonales Recht stützen.
+§ 18.4 1 Anordnungen kirchlicher Organe sind bei den staatlichen
+Organen anfechtbar, soweit sie sich unmittelbar auf kantonales Recht
+stützen. Die Zuständigkeit der Rechtsmittelinstanz bestimmt sich durch
+sinngemässe Anwendung des kantonalen Verwaltungsverfahrensrechts.14
 2 Im Übrigen gewährleisten die kantonalen kirchlichen Körperschaften einen dem kantonalen Recht gleichwertigen Rechtsschutz.
 Soweit sie keine eigenen Bestimmungen erlassen, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz10 und den entsprechenden Bestimmungen des Gemeindegesetzes6.
 3 Entscheide kirchlicher Behörden können letztinstanzlich an die
@@ -226,7 +229,7 @@ anderer rechtlicher Grundlagen bleiben vorbehalten.
 samtbetrag der Kostenbeiträge an die kantonalen kirchlichen Körper- der Kostenschaften jeweils für eine Beitragsperiode von sechs Jahren fest. Der beiträge
 Regierungsrat entscheidet über die jährliche Aufteilung des Rahmenkredits.
 
-1. 1. 10 - 67
+1. 7. 10 - 69
 
 5
 
@@ -278,9 +281,9 @@ Kirchengesetz (KiG)
 180.1
 
 B. Steuern natürlicher und juristischer Personen
-§ 25.4 1 Die Kirchgemeinden erheben von den Angehörigen
-ihrer Konfession und den juristischen Personen nach Massgabe des
-Steuergesetzes11 die Kirchensteuer.
+§ 25.4 1 Die Kirchgemeinden erheben von den Angehörigen ihrer
+Konfession und den juristischen Personen nach Massgabe des Steuergesetzes vom 8. Juni 199711 die Kirchensteuer. Dieses Gesetz kommt
+unmittelbar zur Anwendung.14
 2 Die Erträge aus den Kirchensteuern der juristischen Personen
 dürfen nicht für kultische Zwecke verwendet werden. Über die Verwendung dieser Steuererträge legen die kantonalen kirchlichen Körperschaften gesamthaft Rechenschaft ab.
 3 Im Übrigen bestimmen die kirchlichen Körperschaften selbstständig über die Verwendung der Steuererträge.
@@ -293,7 +296,7 @@ a. das Grossmünster und die Klosterkirche Kappel auf Grund von
 Verträgen zwischen dem Kanton und der Evangelisch-reformierten Landeskirche,
 b. die Klosterkirche Rheinau auf Grund eines Vertrages zwischen
 dem Kanton und der Römisch-katholischen Körperschaft.
-3 Der Rechtsschutz richtet sich nach § 82 lit. k des Verwaltungsrechtspflegegesetzes10.
+3 Der Rechtsschutz richtet sich nach den §§ 81 ff. des Verwaltungsrechtspflegegesetzes10.14
 
 4. Abschnitt: Schlussbestimmungen
 A. Aufhebung und Änderung bisherigen Rechts
@@ -301,7 +304,7 @@ A. Aufhebung und Änderung bisherigen Rechts
 die evangelisch-reformierte Landeskirche vom 7. Juli 1963 und das Gesetz über das katholische Kirchenwesen vom 7. Juli 1963 aufgehoben.
 § 28.4 Das bisherige Recht wird gemäss Anhang geändert.
 
-1. 1. 10 - 67
+1. 7. 10 - 69
 
 Änderung
 
@@ -391,8 +394,10 @@ ABl 2006, 573.
 12 LS 632.1.
 13 Aufgehoben durch Finanzkontrollgesetz vom 30. Juni 2008 (OS 63, 543; ABl
 2007, 2325). In Kraft seit 1. Januar 2009.
+14 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
 2
 
-1. 1. 10 - 67
+1. 7. 10 - 69
 
 9
