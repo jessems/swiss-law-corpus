@@ -1,34 +1,33 @@
 ---
 jurisdiction: "ZH"
 number: "415.11"
-title: "Gesetz über die Universität Zürich"
+title: "Universitätsgesetz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/122265/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/122271/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22064"
 format: "pdf"
 ---
 
-Universitätsgesetz, UniG
+Universitätsgesetz (UniG)
 
 415.11
 
-Gesetz
-über die Universität Zürich
-(Universitätsgesetz, UniG)8
+Universitätsgesetz (UniG)20
 (vom 15. März 1998)1
 1. Teil: Grundlagen
 § 1. 1 Die Universität ist eine öffentlichrechtliche Anstalt des Rechtsform
 Kantons mit eigener Rechtspersönlichkeit.
 2 Die Universität plant, regelt und führt ihre Angelegenheiten im
 Rahmen von Verfassung und Gesetz selbstständig.
-§ 2. 1 Die Universität leistet wissenschaftliche Arbeit in Forschung Zweck
-und Lehre im Interesse der Allgemeinheit. Sie erbringt in diesem und Auftrag
+§ 2. 1 Die Universität leistet wissenschaftliche Arbeit in Forschung Zweck und
+und Lehre im Interesse der Allgemeinheit. Sie erbringt in diesem Auftrag
 Zusammenhang auch Dienstleistungen.
 2 Die Universität vermittelt wissenschaftliche Bildung. Sie schafft
 damit die Grundlagen zur Ausübung von akademischen Tätigkeiten
 und Berufen.
-3 Die Universität pflegt die akademische Weiterbildung und fördert den wissenschaftlichen Nachwuchs.
+3 Die Universität pflegt die akademische Weiterbildung und fördert
+den wissenschaftlichen Nachwuchs.
 § 3. 1 Die Freiheit von Forschung und Lehre ist gewährleistet.
 Freiheit und
 2 Zur wissenschaftlichen Arbeit gehört die ethische Beurteilung Verantwortung
@@ -44,21 +43,17 @@ zerischen und ausländischen Bildungs- und Forschungseinrichtungen.
 und Wissenschaftern sowie von Studierenden.
 3 Der Regierungsrat kann über die Zusammenarbeit im Hochschulbereich und über Hochschulbeiträge interkantonale Vereinbarungen
 abschliessen.
-
-1. 10. 07 - 58
+§ 6. 1 Die Universität schliesst mit dem Kanton und den vom ZusammenRegierungsrat bezeichneten Trägerschaften Verträge ab über die For- arbeit im
+schungs- und Lehrleistungen, welche im Gesundheitsbereich erbracht Gesundheitsbereich
+werden.
+1. 7. 10 - 69
 
 1
 
 415.11
 
-Universitätsgesetz, UniG
+Universitätsgesetz (UniG)
 
-Zusammenarbeit im
-Gesundheitsbereich
-
-§ 6. 1 Die Universität schliesst mit dem Kanton und den vom
-Regierungsrat bezeichneten Trägerschaften Verträge ab über die Forschungs- und Lehrleistungen, welche im Gesundheitsbereich erbracht
-werden.
 2 Der Regierungsrat regelt in einer Verordnung Gegenstand und
 Verfahren der Vertragsschliessung.
 3 Kommt zwischen den Vertragspartnern keine Einigung zu Stande,
@@ -78,11 +73,12 @@ Wettbewerbsverzerrungen führen.
 6 Das Finanzreglement regelt die Einzelheiten.
 
 Beziehungen
-zur Öffentlichkeit
+zur
+Öffentlichkeit
 
 § 7. 1 Die Universität pflegt die Kommunikation mit der Öffentlichkeit und orientiert über ihre Tätigkeit sowie über ihre Anliegen
 und Bedürfnisse.
-2 Die Universität kann zu Gunsten der Öffentlichkeit besondere
+2 Die Universität kann zugunsten der Öffentlichkeit besondere
 wissenschaftliche und kulturelle Leistungen erbringen.
 
 2. Teil: Die Angehörigen der Universität
@@ -96,20 +92,23 @@ des Lehrkörpers bilden und bestehende aufheben.
 3 Der Lehrkörper trägt Forschung, Lehre und Dienstleistungen
 und wirkt mit bei administrativen Aufgaben.
 
+Mittelbau
+
+§ 9. 1 Der Mittelbau setzt sich zusammen aus den wissenschaftlichen Abteilungsleiterinnen und -leitern, den Oberassistentinnen und
+Oberassistenten, den wissenschaftlichen Mitarbeiterinnen und Mitarbeitern sowie den Assistierenden, auch wenn sie aus Drittmitteln
+entlöhnt werden.
+
 2
 
-Universitätsgesetz, UniG
+Universitätsgesetz (UniG)
 
 415.11
 
-§ 9. 1 Der Mittelbau setzt sich zusammen aus den wissenschaft- Mittelbau
-lichen Abteilungsleiterinnen und -leitern, den Oberassistentinnen und
-Oberassistenten, den wissenschaftlichen Mitarbeiterinnen und Mitarbeitern sowie den Assistierenden, auch wenn sie aus Drittmitteln
-entlöhnt werden.
 2 Der Universitätsrat kann weitere Kategorien von Angehörigen
 des Mittelbaus bilden und bestehende aufheben.
 3 Der Mittelbau wirkt mit bei Forschung, Lehre und Dienstleistungen sowie bei administrativen Aufgaben.
 4 Den Angehörigen des Mittelbaus wird im Rahmen ihrer Anstellung angemessene Gelegenheit gegeben, sich durch eigene wissenschaftliche Tätigkeit zu qualifizieren.
+
 § 10. Das administrative und technische Personal setzt sich aus Administratives
 den Personen zusammen, die den Betrieb an der Universität sicher- und technisches
 Personal
@@ -133,17 +132,16 @@ sen am Gewinn zu beteiligen.
 2 Bei Computerprogrammen, die vom Universitätspersonal in Ausübung seiner dienstlichen Tätigkeit oder in Zusammenhang damit geschaffen werden, liegen die ausschliesslichen Verwendungsbefugnisse
 bei der Universität. Die Urheberin oder der Urheber ist angemessen
 am Gewinn zu beteiligen.
+3 Erzielt das Universitätspersonal aus der Nutzung von urheberrechtlich geschützten Werken, die es in Ausübung seiner dienstlichen
+Tätigkeit geschaffen hat, einen erheblichen Gewinn, kann es verpflichtet werden, die Universität angemessen daran zu beteiligen.
 
-1. 10. 07 - 58
+1. 7. 10 - 69
 
 3
 
 415.11
 
-Universitätsgesetz, UniG
-
-3 Erzielt das Universitätspersonal aus der Nutzung von urheberrechtlich geschützten Werken, die es in Ausübung seiner dienstlichen
-Tätigkeit geschaffen hat, einen erheblichen Gewinn, kann es verpflichtet werden, die Universität angemessen daran zu beteiligen.
+Universitätsgesetz (UniG)
 
 B. Studierende
 Immatrikulation
@@ -165,8 +163,8 @@ für einzelne Lehrgebiete Zulassungsbeschränkungen anordnen, soweit
 dies mit Rücksicht auf die Gewährleistung eines ordnungsgemässen
 Studienbetriebs erforderlich ist.
 2 Die Anordnung von Zulassungsbeschränkungen setzt voraus, dass
-1. die Universität geeignete Massnahmen zur Vermeidung der Beschränkungen ergriffen hat;
-2. die finanziellen Mittel des Kantons eine Verbesserung der Aufnahmefähigkeit der Universität nicht zulassen;
+1. die Universität geeignete Massnahmen zur Vermeidung der Beschränkungen ergriffen hat,
+2. die finanziellen Mittel des Kantons eine Verbesserung der Aufnahmefähigkeit der Universität nicht zulassen,
 3. die Koordination mit anderen Hochschulträgern gewährleistet ist.
 3 Die Zulassungsbeschränkungen sind für jedes Studienjahr neu
 anzuordnen.
@@ -175,14 +173,13 @@ Aufnahme des Studiums durch Eignungsverfahren und nach Studienbeginn durch Vorpr
 5 Studienanwärterinnen und -anwärter können einer anderen Universität zur Immatrikulation zugewiesen werden.11
 6 Ausserkantonale Studierende sind unter Vorbehalt von § 42 unter
 den gleichen Bedingungen zuzulassen wie zürcherische Studierende.
+7 Der Regierungsrat kann die Zahl der ausländischen Studierenden, die zum Zeitpunkt der Erlangung des Hochschulzulassungsausweises ihren gesetzlichen Wohnsitz im Ausland hatten, beschränken.19
 
 4
 
-Universitätsgesetz, UniG
+Universitätsgesetz (UniG)
 
 415.11
-
-7 Der Regierungsrat kann die Zahl der ausländischen Studierenden, die zum Zeitpunkt der Erlangung des Hochschulzulassungsausweises ihren gesetzlichen Wohnsitz im Ausland hatten, beschränken.19
 
 § 15. 1 Der Universitätsrat legt die Normalstudiendauer fest und Studiendauer
 kann die Dauer des Studiums und der einzelnen Studienabschnitte beschränken. Für besondere Fälle sind Fristverlängerungen vorzusehen.
@@ -220,13 +217,13 @@ und sportliche
 führen oder unterstützen.
 Einrichtungen
 
-1. 10. 07 - 58
+1. 7. 10 - 69
 
 5
 
 415.11
 
-Universitätsgesetz, UniG
+Universitätsgesetz (UniG)
 
 3. Teil: Gliederung der Universität
 Fakultäten
@@ -234,25 +231,22 @@ Fakultäten
 § 22. 1 Die Universität gliedert sich in Fakultäten. Die Universitätsordnung bezeichnet die Fakultäten.
 2 In den Fakultäten können weitere Organisationseinheiten gebildet werden, denen Kompetenzen übertragen werden können.
 
-Institute
-und Kliniken
+Institute und
+Kliniken
 
 § 23. 1 An den Fakultäten bestehen für die einzelnen Forschungsund Lehrgebiete Institute. Ihnen sind bezüglich der universitären
 Belange die Kliniken der Universitätsspitäler gleichgestellt.
 2 Die Institute verwalten sich im Rahmen der Institutsordnung
 selbst.
-3 Die Institutsordnung legt die Bereiche fest, in welchen das
-Institut in eigenem Namen Rechte und Pflichten gegenüber Dritten
-begründen kann.
+3 Die Institutsordnung legt die Bereiche fest, in welchen das Institut
+in eigenem Namen Rechte und Pflichten gegenüber Dritten begründen kann.
 
 Aufgaben
 der Fakultäten
 und Institute
 
-§ 24. 1 Die Fakultäten und Institute sind verantwortlich für
-Forschung, Lehre und Dienstleistungen.
-2 Die Fakultäten verleihen den Doktortitel und andere akademische
-Grade nach Massgabe der Prüfungs- und Promotionsordnungen.
+§ 24. 1 Die Fakultäten und Institute sind verantwortlich für Forschung, Lehre und Dienstleistungen.
+2 Die Fakultäten verleihen den Doktortitel und andere akademische Grade nach Massgabe der Prüfungs- und Promotionsordnungen.
 3 Die Fakultäten erlassen Studienordnungen und regeln die Weiterbildung.
 
 4. Teil: Kantonale Behörden
@@ -261,8 +255,8 @@ Kantonsrat
 § 25. 1 Der Kantonsrat übt die Oberaufsicht aus.
 2 Ihm obliegen:
 1. Beschluss über das Globalbudget sowie Bewilligung der weiteren
-Staatsleistungen;
-2.12 Genehmigung des Rechenschaftsberichts;
+Staatsleistungen,
+2.12 Genehmigung des Rechenschaftsberichts,
 3. Genehmigung der Vereinbarungen über Hochschulbeiträge und
 weiterer Konkordate.
 
@@ -272,22 +266,27 @@ Regierungsrat
 die Universität.
 2 Er hat zuhanden des Kantonsrates folgende Aufgaben:
 1. Verabschiedung des Globalbudgets sowie Antragstellung zu den
-weiteren Staatsleistungen;
-2.12 Verabschiedung des Rechenschaftsberichts;
+weiteren Staatsleistungen,
+2.12 Verabschiedung des Rechenschaftsberichts,
 3. Abschluss der Vereinbarungen über Hochschulbeiträge und weiterer Konkordate.
 6
 
-Universitätsgesetz, UniG
+Universitätsgesetz (UniG)
 
 415.11
 
 3
 
-Er ist abschliessend zuständig für:
-1. Erlass der Verordnung über die Zusammenarbeit im Gesundheitsbereich;
-2. Genehmigung der Personalverordnung und des Finanzreglements;
-3. Wahl des Universitätsrates;
-4. Anordnung von Zulassungsbeschränkungen.
+1.
+2.
+3.
+4.
+
+Er ist in eigener Kompetenz zuständig für:20
+Erlass der Verordnung über die Zusammenarbeit im Gesundheitsbereich,
+Genehmigung der Personalverordnung und des Finanzreglements,
+Wahl des Universitätsrates,
+Anordnung von Zulassungsbeschränkungen.
 § 27.9
 
 5. Teil: Die Organe der Universität
@@ -311,45 +310,46 @@ sowie die Universitätsleitung mit beratender Stimme teil und haben
 das Antragsrecht. Die Universitätsleitung regelt den Beizug weiterer
 Vertreterinnen oder Vertreter der Professorenschaft und der Stände
 mit beratender Stimme.17
-§ 29.12 1 Der Universitätsrat ist das oberste Organ der Universität. Funktion
-2 Dem Universitätsrat obliegen zuhanden des Regierungsrates die und Aufgaben
+§ 29.12 1 Der Universitätsrat ist das oberste Organ der Universität. Funktion und
+2 Dem Universitätsrat obliegen zuhanden des Regierungsrates die Aufgaben
 folgenden Aufgaben:
-1. Antragstellung zum Globalbudget sowie zu den weiteren Staatsleistungen;
+1. Antragstellung zum Globalbudget sowie zu den weiteren Staatsleistungen,
 2. Antragstellung auf Genehmigung der Personalverordnung und des
-Finanzreglements;
-1. 10. 07 - 58
+Finanzreglements,
+1. 7. 10 - 69
 
 7
 
 415.11
 
-Universitätsgesetz, UniG
+Universitätsgesetz (UniG)
 
-3. Antragstellung betreffend Zulassungsbeschränkungen;
+3. Antragstellung betreffend Zulassungsbeschränkungen,
 4. Verabschiedung des Rechenschaftsberichts.
 3 Für die Antragstellung gilt das Organisationsrecht des Regierungsrates.
 4 Der Universitätsrat übt die unmittelbare Aufsicht über die Universität aus.
-5 Er ist abschliessend zuständig für:
+5 Er ist in eigener Kompetenz zuständig für:20
 1. Erlass der Universitätsordnung und weiterer Verordnungen im
-gesamtuniversitären Bereich;
-2. Genehmigung des Leitbilds der Universität;
-3. Verabschiedung des Entwicklungs- und Finanzplans;
-4. Verabschiedung der Evaluationsplanung der Universität;
+gesamtuniversitären Bereich,
+2. Genehmigung des Leitbilds der Universität,
+3. Verabschiedung des Entwicklungs- und Finanzplans,
+4. Verabschiedung der Evaluationsplanung der Universität,
 5. Erlass der Prüfungs-, Promotions- und Habilitationsordnungen der
-Fakultäten;
-6. Genehmigung der Institutsordnungen;
+Fakultäten,
+6. Genehmigung der Institutsordnungen,
 7. Wahl und Entlassung der Rektorin oder des Rektors sowie der
-Prorektorinnen und Prorektoren;
+Prorektorinnen und Prorektoren,
 8. Genehmigung der Anstellung der Verwaltungsdirektorin oder des
-Verwaltungsdirektors;
+Verwaltungsdirektors,
 9. Ernennung, Beförderung und Entlassung der Professorinnen und
-Professoren sowie der Leiterin oder des Leiters der Evaluationsstelle;
-10. Schaffung, Umwandlung und Aufhebung von Fakultäten, Instituten und weiteren Organisationseinheiten der Universität;
-11. Genehmigung von Kompetenzzentren;
-12. Schaffung, Umwandlung und Aufhebung von Lehrstühlen;
-13. Wahl der Rekurskommission für die Universität;
+Professoren sowie der Leiterin oder des Leiters der Evaluationsstelle,
+10. Schaffung, Umwandlung und Aufhebung von Fakultäten, Instituten und weiteren Organisationseinheiten der Universität,
+11. Genehmigung von Kompetenzzentren,
+12. Schaffung, Umwandlung und Aufhebung von Lehrstühlen,
+13. Wahl der Rekurskommission für die Universität,
 14. Festlegung der Kontrakte.
-6 Vorbehalten bleibt für die Medizinische Fakultät betreffend Ziffern 10, 12 und 14 die Regelung gemäss § 6.
+6 Vorbehalten bleibt für die Medizinische Fakultät betreffend
+Ziff. 10, 12 und 14 die Regelung gemäss § 6.
 
 B. Senat, Universitätsleitung, Erweiterte Universitätsleitung
 Senat
@@ -362,7 +362,7 @@ Entlassung der Rektorin oder des Rektors sowie der Prorektorinnen
 und Prorektoren.
 8
 
-Universitätsgesetz, UniG
+Universitätsgesetz (UniG)
 
 415.11
 
@@ -371,55 +371,57 @@ nehmen.
 
 § 31. 1 Die Universitätsleitung setzt sich zusammen aus:
 Universitätsleitung
-1. der Rektorin oder dem Rektor;
-2. den Prorektorinnen und Prorektoren;
+1. der Rektorin oder dem Rektor,
+2. den Prorektorinnen und Prorektoren,
 3. der Verwaltungsdirektorin oder dem Verwaltungsdirektor.
 2 Die Universitätsleitung ist das operative Leitungsorgan der Universität für den gesamtuniversitären Bereich.
 3 Sie hat insbesondere die folgenden Aufgaben:
-1. Koordination von Forschung, Lehre und Dienstleistungen;
-2. Beschlussfassung über die Organisation, soweit die Universitätsgesetzgebung keine anderen Zuständigkeiten vorsieht;
-3. Führung des Finanzhaushalts;
+1. Koordination von Forschung, Lehre und Dienstleistungen,
+2. Beschlussfassung über die Organisation, soweit die Universitätsgesetzgebung keine anderen Zuständigkeiten vorsieht,
+3. Führung des Finanzhaushalts,
 4. Erlass der Institutsordnungen unter Vorbehalt der Genehmigung
-durch den Universitätsrat;
+durch den Universitätsrat,
 5. Führung der Berufungsverhandlungen und Antragstellung auf
 Ernennung und Beförderung von Professorinnen und Professoren
-zuhanden des Universitätsrates;
+zuhanden des Universitätsrates,
 6.12 Erstellung des Rechenschaftsberichts zuhanden des Universitätsrates.
-4 Sie ist für alle universitären Angelegenheiten zuständig, die
-keinem anderen Organ übertragen sind.
+4 Sie ist für alle universitären Angelegenheiten zuständig, die keinem anderen Organ übertragen sind.
 5 Die Rektorin oder der Rektor führt den Vorsitz in der Universitätsleitung und in der Erweiterten Universitätsleitung. Sie oder er
 vertritt die Universität gegen aussen.
 § 32.12 1 Die Erweiterte Universitätsleitung setzt sich zusammen Erweiterte
 Universitätsaus:
 leitung
-1. der Universitätsleitung;
-2. den Dekaninnen und Dekanen der Fakultäten;
+1. der Universitätsleitung,
+2. den Dekaninnen und Dekanen der Fakultäten,
 3. den Delegierten der Stände.
 2 An den Sitzungen der Erweiterten Universitätsleitung nehmen
 die Delegierten des administrativen und technischen Personals sowie
 die Präsidentin oder der Präsident der Gleichstellungskommission mit
 beratender Stimme teil.
 3 Die Erweiterte Universitätsleitung ist das oberste Organ im akademischen Bereich.
-4 Sie hat insbesondere die folgenden Aufgaben:
-1. Verabschiedung des Leitbilds der Universität unter Vorbehalt der
-Genehmigung durch den Universitätsrat;
-1. 10. 07 - 58
+
+1. 7. 10 - 69
 
 9
 
 415.11
 
-Universitätsgesetz, UniG
+Universitätsgesetz (UniG)
 
+4
+
+Sie hat insbesondere die folgenden Aufgaben:
+1. Verabschiedung des Leitbilds der Universität unter Vorbehalt der
+Genehmigung durch den Universitätsrat,
 2. Verabschiedung des Entwicklungs- und Finanzplans zuhanden des
-Universitätsrates;
+Universitätsrates,
 3. Verabschiedung der Prüfungs- und Promotionsordnungen der
-Fakultäten zuhanden des Universitätsrates;
+Fakultäten zuhanden des Universitätsrates,
 4. Erlass des Reglements für die Wahl der Delegierten der Stände in
-Organe der Universität;
-5. Genehmigung der Organisationsreglemente der Fakultäten;
+Organe der Universität,
+5. Genehmigung der Organisationsreglemente der Fakultäten,
 6. Erteilung der venia legendi sowie Verleihung von akademischen
-Titeln;
+Titeln,
 7. Wahl der ständigen Kommissionen der Universität.
 
 C. Fakultäts- und Institutsorgane
@@ -437,20 +439,21 @@ Für einzelne Geschäfte können weitere Personen beigezogen werden.
 Stimme teil.
 3 Die Fakultätsversammlung ist das oberste Organ der Fakultät.
 4 Sie hat insbesondere folgende Aufgaben:
-1. Antragstellung auf Erlass der Prüfungs- und Promotionsordnungen zuhanden der Erweiterten Universitätsleitung;
+1. Antragstellung auf Erlass der Prüfungs- und Promotionsordnungen zuhanden der Erweiterten Universitätsleitung,
 2. Verabschiedung des Organisationsreglements4 der Fakultät unter
-Vorbehalt der Genehmigung durch die Erweiterte Universitätsleitung;
-3. Wahl der Dekanin oder des Dekans;
+Vorbehalt der Genehmigung durch die Erweiterte Universitätsleitung,
+3. Wahl der Dekanin oder des Dekans,
 4. Antragstellung auf Erteilung der venia legendi sowie Verleihung
-von akademischen Titeln zuhanden der Erweiterten Universitätsleitung;
+von akademischen Titeln zuhanden der Erweiterten Universitätsleitung,
 5. Verleihung des Doktortitels und anderer akademischer Grade.
-5 Das Organisationsreglement4 regelt die Organisation der Fakultät und die Vertretung der Stände und des administrativen und technischen Personals.
 
 10
 
-Universitätsgesetz, UniG
+Universitätsgesetz (UniG)
 
 415.11
+
+5 Das Organisationsreglement4 regelt die Organisation der Fakultät und die Vertretung der Stände und des administrativen und technischen Personals.
 
 § 34 a.15 Die Antragstellung auf Berufung und Beförderung von FakultätsProfessorinnen und Professoren zuhanden der Universitätsleitung er- kommission
 folgt durch eine Kommission der Fakultät. Bei Berufungen gehören ihr
@@ -460,10 +463,10 @@ oder Dekan
 tritt sie gegen aussen.
 2 Die Dekanin oder der Dekan ist für alle Angelegenheiten der
 Fakultät zuständig, die keinem anderen Organ übertragen sind.
-§ 36. Institutsorgane sind die Institutsversammlung sowie die Institutsorgane
-Vorsteherin oder der Vorsteher des Instituts.
-§ 37. 1 Die Institutsversammlung stellt Antrag auf Erlass der Institutsversammlung
-Institutsordnung zuhanden der Universitätsleitung.
+§ 36. Institutsorgane sind die Institutsversammlung sowie die Vor- Institutsorgane
+steherin oder der Vorsteher des Instituts.
+§ 37. 1 Die Institutsversammlung stellt Antrag auf Erlass der Insti- Institutsversammlung
+tutsordnung zuhanden der Universitätsleitung.
 2 Die Institutsordnung regelt die Organisation des Instituts, die
 Zusammensetzung der Institutsversammlung sowie die Vertretung der
 Stände und des administrativen und technischen Personals.
@@ -482,23 +485,22 @@ der Kapitalkosten zur Verfügung. Er erstellt die Neu-, Um- und
 Erweiterungsbauten. Der Regierungsrat regelt die Zuständigkeiten
 der Baufachorgane.
 3 Der Kanton haftet subsidiär für die Verbindlichkeiten der Universität.
-
-1. 10. 07 - 58
+1. 7. 10 - 69
 
 11
 
 415.11
 
-Universitätsgesetz, UniG
+Universitätsgesetz (UniG)
 
 Drittmittel
 und Dienstleistungen
 
 § 40. 1 Die finanzielle Unterstützung der Universität durch Dritte
-sowie die Erbringung von Dienstleistungen zu Gunsten Dritter dürfen
+sowie die Erbringung von Dienstleistungen zugunsten Dritter dürfen
 die Freiheit von Forschung und Lehre nicht beeinträchtigen.
 2 Das Finanzreglement regelt die Grundsätze für den Einsatz von
-Drittmitteln und für die Erbringung von Dienstleistungen zu Gunsten
+Drittmitteln und für die Erbringung von Dienstleistungen zugunsten
 Dritter.
 3 Dienstleistungen sind in der Regel mindestens kostendeckend in
 Rechnung zu stellen.
@@ -513,14 +515,12 @@ bemessen.
 2 Für Studierende, welche die durch den Universitätsrat festgesetzte Studiendauer ohne wichtigen Grund überschreiten, können
 die Studiengebühren höchstens bis zu den anrechenbaren Nettokosten
 erhöht werden.
-3 Für besondere Kurse und Veranstaltungen können von den
-Studierenden spezielle Gebühren erhoben werden.
+3 Für besondere Kurse und Veranstaltungen können von den Studierenden spezielle Gebühren erhoben werden.
 4 Die Universitätsleitung kann in besonderen Fällen die Gebühren
 ganz oder teilweise erlassen.
 
 Gebühren für
-ausserkantonale
-Studierende
+ausserkantonale Studierende
 
 § 42. 1 Der Regierungsrat kann von Studierenden mit massgebendem Wohnsitz ausserhalb des Kantons Zürich eine zusätzliche Gebühr
 als Beitrag an die Deckung der Nettokosten der Universität erheben.
@@ -537,17 +537,17 @@ Beitrag leistet, der die anteilmässigen Nettokosten deckt.
 
 12
 
-Universitätsgesetz, UniG
+Universitätsgesetz (UniG)
 
 415.11
 
 § 42 a.11 Nachdiplomstudien und berufsbegleitende Weiterbil- Gebühren für
 dungsveranstaltungen sind kostendeckend in Rechnung zu stellen. Der Weiterbildungsveranstaltungen
 Universitätsrat regelt die Ausnahmen.
-§ 42 b.11 1 Für Dienstleistungen sozialer und kultureller Einrichtun- Gebühren
-gen sowie von Einrichtungen des Hochschulsports, welche die Univer- für soziale,
+§ 42 b.11 1 Für Dienstleistungen sozialer und kultureller Einrich- Gebühren
+tungen sowie von Einrichtungen des Hochschulsports, welche die Uni- für soziale,
 und
-sität oder in ihrem Auftrag Dritte für Universitätsangehörige erbrin- kulturelle
+versität oder in ihrem Auftrag Dritte für Universitätsangehörige erbrin- kulturelle
 sportliche
 gen, kann die Universitätsleitung angemessene Gebühren festsetzen. Einrichtungen
 2 Die Gebühren dürfen die anrechenbaren Nettokosten nicht übersteigen.
@@ -566,21 +566,21 @@ Abweichungen davon vorsehen, soweit es die universitären Verhältnisse erforder
 Kostenrechnung
 
 7. Teil: Rechtspflege und Titelschutz
-§ 46.14 1 Entscheide des Universitätsrates sind nach Massgabe des Rechtspflege
-Verwaltungsrechtspflegegesetzes2 weiterziehbar.
-2 Entscheide der übrigen Organe der Universität unterliegen nach
-Massgabe des Verwaltungsrechtspflegegesetzes2 dem Rekurs an eine
-vom Universitätsrat gewählte Rekurskommission. Vorbehalten bleiben die Bestimmungen der eidgenössischen Medizinalgesetzgebung.
+§ 46. 1 Anordnungen des Universitätsrates können gemäss Ver- Rechtspflege
+waltungsrechtspflegegesetz vom 24. Mai 19592 mit Beschwerde beim
+Verwaltungsgericht angefochten werden.20
+2 Anordnungen der übrigen Organe der Universität können mit
+Rekurs bei der Rekurskommission der Zürcher Hochschulen angefochten werden. Vorbehalten bleiben die Bestimmungen der eidgenössischen Medizinalgesetzgebung.20
 3 Der Universitätsrat regelt Zusammensetzung und Verfahren der
 Rekurskommission.
 
-1. 10. 07 - 58
+1. 7. 10 - 69
 
 13
 
 415.11
 
-Universitätsgesetz, UniG
+Universitätsgesetz (UniG)
 
 4 Angefochtene Verfügungen über das Ergebnis von Prüfungen
 und Promotionen werden auf Rechtsverletzungen und Verletzungen
@@ -628,7 +628,7 @@ Aufhebung bisherigen Rechts
 
 14
 
-Universitätsgesetz, UniG
+Universitätsgesetz (UniG)
 
 415.11
 
@@ -668,8 +668,10 @@ seit 1. Januar 2006 (OS 60, 447).
 2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
 19 Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl
 2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
+20 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
 2
 
-1. 10. 07 - 58
+1. 7. 10 - 69
 
 15
