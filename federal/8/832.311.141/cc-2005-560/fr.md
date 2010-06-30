@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/560"
 title: "Ordonnance du 29 juin 2005 sur la sécurité et la protection de la santé des travailleurs dans les travaux de construction (Ordonnance sur les travaux de construction, OTConst)"
 short: "OTConst"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/560/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-560-20090101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/560/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-560-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur la sécurité et la protection de la santé des travailleurs
 dans les travaux de construction
 (Ordonnance sur les travaux de construction, OTConst)
-du 29 juin 2005 (Etat le 1er janvier 2009)
+du 29 juin 2005 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 83, al. 1, de la loi du 20 mars 1981 sur l’assurance-accidents (LAA)1,
@@ -820,13 +820,16 @@ Capacités de charge et de résistance
 
 1 Seuls les échafaudages et les éléments d’échafaudage qui répondent aux exigences
 
-de la loi fédérale du 19 mars 1976 sur la sécurité d’installations et d’appareils techniques (LSIT)10 peuvent être utilisés.
+de la loi du 12 juin 2009 sur la sécurité des produits10 peuvent être utilisés.11
 
 10
+11
 
 12
 
-RS 819.1
+RS 930.11
+Nouvelle teneur selon le ch. II 10 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
 
 Ordonnance sur les travaux de construction
 
@@ -1439,7 +1442,7 @@ parois peuvent être verticales.
 a.
 
 les relations suivantes entre la profondeur et le recul horizontal ne peuvent
-pas être observées:11
+pas être observées:12
 1. dans les terrains très compacts et résistants: au maximum 3 : 1,
 2. dans les terrains meubles et moins résistants: au maximum 2 : 1,
 3. dans les terrains ébouleux: au maximum 1 : 1;
@@ -1479,7 +1482,7 @@ non étayées à proximité ne mettent personne en danger.
 
 20 cm au maximum.
 
-11
+12
 
 20
 
@@ -1528,14 +1531,14 @@ Travaux de déconstruction ou de démolition
 
 Art. 60
 
-Généralités12
+Généralités13
 
 1 Avant le début des travaux, il convient d’évaluer les risques pour la sécurité et la
 
 santé.
 2 Les mesures nécessaires doivent être prises aux fins d’éviter que:
 
-12
+13
 
 a.
 
@@ -1582,7 +1585,7 @@ rages ou des postes de surveillance. Il y a lieu de prendre en considération no
 4 Les travaux ne peuvent être effectués que sous la surveillance permanente d’une
 
 personne compétente.
-Art. 60a13
+Art. 60a14
 
 Obligation d’annoncer des travaux d’assainissement portant
 sur des matériaux de construction qui contiennent de l’amiante
@@ -1610,7 +1613,7 @@ comportant:
 2 La CNA fixe le délai dans lequel l’avis doit être donné et détermine sa forme; elle
 consulte au préalable les organisations intéressées.
 
-Art. 60b14
+Art. 60b15
 
 Entreprises de désamiantage reconnues
 
@@ -1621,8 +1624,8 @@ peuvent être exécutés que par des entreprises de désamiantage reconnues.
 
 a.
 
-13
 14
+15
 
 22
 
@@ -1641,7 +1644,7 @@ Ordonnance sur les travaux de construction
 b.
 
 qui emploient des travailleurs formés spécialement à cet effet conformément
-à l’art. 8, al. 1, OPA15 et qui ont été annoncés à la CNA conformément au
+à l’art. 8, al. 1, OPA16 et qui ont été annoncés à la CNA conformément au
 tit. 4 de l’OPA (prévention dans le domaine de la médecine du travail);
 
 c.
@@ -1656,7 +1659,7 @@ qui garantissent qu’elles observent le droit applicable, notamment les disposi
 3 Si les présentes conditions ne sont plus remplies, la CNA peut retirer la reconnais-
 
 sance.
-Art. 60c16
+Art. 60c17
 
 Qualification des spécialistes en désamiantage
 
@@ -1697,7 +1700,7 @@ Obligation d’annoncer
 
 1 Les employeurs sont tenus d’annoncer à la CNA, avant leur mise en chantier, tous
 
-les travaux souterrains.17
+les travaux souterrains.18
 2 Ne
 
 tombent pas sous le coup de cette disposition les travaux de contrôle et
@@ -1707,9 +1710,9 @@ d’entretien des tunnels existants et ceux effectués à l’intérieur desdits
 
 celui-ci; elle consulte au préalable les organisations intéressées.
 
-15
 16
 17
+18
 
 RS 832.30
 Introduit par le ch. I de l’O du 2 juillet 2008, en vigueur depuis le 1er janv. 2009
@@ -2036,12 +2039,12 @@ c.
 des mesures particulières, telles que ceintures de sauvetage avec cordes de
 sauvetage installées ou moyens de communication, sont prises pour permettre aux travailleurs de s’enfuir et garantir leur sauvetage.
 
-Chapitre 10a 18 Voies de droit
+Chapitre 10a 19 Voies de droit
 Art. 83a
 Les décisions de la CNA fondées sur l’art. 60b peuvent être attaquées par voie de
 recours conformément aux dispositions générales de la procédure fédérale.
 
-18
+19
 
 28
 
@@ -2058,7 +2061,7 @@ Art. 84
 Exécution
 
 L’exécution de la présente ordonnance est régie par les dispositions d’exécution de
-la LAA et en particulier de l’OPA19. L’organe d’exécution compétent coordonne ses
+la LAA et en particulier de l’OPA20. L’organe d’exécution compétent coordonne ses
 activités avec celles des organes d’exécution de la LTr.
 Art. 85
 
@@ -2068,38 +2071,38 @@ Sont abrogées:
 a.
 
 l’ordonnance du 29 mars 2000 sur la sécurité et la protection de la santé des
-travailleurs dans les travaux de construction20;
+travailleurs dans les travaux de construction21;
 
 b.
 
 l’ordonnance du 13 septembre 1963 concernant la prévention des accidents
-dans les travaux de fouilles et de puits ainsi que dans les travaux similaires21;
+dans les travaux de fouilles et de puits ainsi que dans les travaux similaires22;
 
 c.
 
 l’ordonnance du 15 octobre 1985 concernant l’obligation d’annoncer les travaux à exécuter dans la construction de tunnels et de galeries ainsi que
-l’abattage de roches à ciel ouvert22;
+l’abattage de roches à ciel ouvert23;
 
 d.
 
 l’ordonnance du 27 mai 1949 concernant les mesures à prendre pour prévenir les accidents dans les travaux du bâtiment en cas d’emploi d’échafaudages suspendus à plate-forme mobile pour travaux de crépissage, peinture,
-etc.23;
+etc.24;
 
 e.
 
 l’ordonnance I du Département fédéral de l’économie publique du 8 septembre 1948 concernant les mesures techniques de protection et de lutte contre
-la silicose24;
+la silicose25;
 
 f.
 
 l’ordonnance du 6 mai 1952 concernant les moyens de prévenir les accidents
 dans les travaux à ciel ouvert d’extraction et de préparation de roches, de
-minéraux, de gravier, de sable, d’argile, de tourbe et de matériaux analogues25;
+minéraux, de gravier, de sable, d’argile, de tourbe et de matériaux analogues26;
 
 g.
 
 l’ordonnance du 12 mai 1971 sur les mesures de prévention des accidents à
-prendre en cas de construction ou de transformation de bâtiments ruraux26.
+prendre en cas de construction ou de transformation de bâtiments ruraux27.
 
 Art. 86
 
@@ -2107,7 +2110,6 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-19
 20
 21
 22
@@ -2115,6 +2117,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 24
 25
 26
+27
 
 RS 832.30
 [RO 2000 1403]

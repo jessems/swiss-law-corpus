@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/560"
 title: "Ordinanza del 29 giugno 2005 sulla sicurezza e la protezione della salute dei lavoratori nei lavori di costruzione (Ordinanza sui lavori di costruzione, OLCostr)"
 short: "OLCostr"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/560/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-560-20090101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/560/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-560-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sulla sicurezza e la protezione della salute dei lavoratori
 nei lavori di costruzione
 (Ordinanza sui lavori di costruzione, OLCostr)
-del 29 giugno 2005 (Stato 1° gennaio 2009)
+del 29 giugno 2005 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 83 capoverso 1 della legge del 20 marzo 19811 sull’assicurazione
@@ -779,15 +779,16 @@ Art. 37
 
 Portata e resistenza
 
-1 Devono essere utilizzati soltanto ponteggi e elementi di ponteggi che rispondono
+1 Devono essere utilizzati soltanto i ponteggi e gli elementi di ponteggi che soddi-
 
-alle esigenze della messa in circolazione secondo la legge federale del 19 marzo
-197610 sulla sicurezza delle installazioni e degli apparecchi tecnici (LSIT).
+sfano i requisiti dell’immissione in commercio secondo la legge federale del
+12 giugno 200910 sulla sicurezza dei prodotti.11
 2 Devono poter sopportare tutte le forze che possono sollecitarle, anche durante il
 
 montaggio, l’adattamento e lo smontaggio, segnatamente:
 
 10
+11
 
 12
 
@@ -802,16 +803,17 @@ i carichi utili;
 c.
 
 le forze del vento;
-
-d.
-
-il carico dovuto alla neve;
-
-RS 819.1
+RS 930.11
+Nuovo testo giusta il n. II 10 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
 
 Lavori di costruzione
 
 832.311.141
+
+d.
+
+il carico dovuto alla neve;
 
 e.
 
@@ -1453,12 +1455,12 @@ vanno assicurati.
 Capitolo 6: Lavori di smantellamento
 Art. 60
 
-In generale11
+In generale12
 
 1 Prima d’iniziare i lavori occorre valutare i rischi in termini di sicurezza e di salute.
 2 Bisogna prendere le misure necessarie per impedire che:
 
-11
+12
 
 20
 
@@ -1502,7 +1504,7 @@ alla rottura delle funi e agli schizzi di materiale.
 4 I lavori possono essere eseguiti solo sotto la continua sorveglianza di una persona
 
 competente.
-Art. 60a12
+Art. 60a13
 
 Obbligo di annunciare i lavori di risanamento dei materiali
 di costruzione all’amianto
@@ -1532,7 +1534,7 @@ superficie di 2 m2.
 2 L’INSAI fissa il termine entro il quale l’avviso dev’essere notificato e ne determi-
 
 na la forma, previa consultazione delle organizzazioni interessate.
-Art. 60b13
+Art. 60b14
 
 Ditte riconosciute specializzate in bonifiche da amianto
 
@@ -1541,8 +1543,8 @@ Ditte riconosciute specializzate in bonifiche da amianto
 quantità possono essere eseguiti solo da ditte riconosciute specializzate in bonifiche
 da amianto.
 
-12
 13
+14
 
 Introdotto dal n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
 Introdotto dal n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
@@ -1563,7 +1565,7 @@ e garantiscono che tale specialista sia presente ai lavori di bonifica da amiant
 b.
 
 impiegano lavoratori formati per tali lavori secondo l’articolo 8 capoverso 1
-OPI14 e annunciati all’INSAI secondo il titolo quarto (prevenzione nel settore della medicina del lavoro) dell’OPI;
+OPI15 e annunciati all’INSAI secondo il titolo quarto (prevenzione nel settore della medicina del lavoro) dell’OPI;
 
 c.
 
@@ -1577,7 +1579,7 @@ garantiscono l’osservanza del diritto applicabile, segnatamente della presente
 3 Se queste condizioni non sono più soddisfatte, l’INSAI può revocare il riconosci-
 
 mento.
-Art. 60c15
+Art. 60c16
 
 Qualifiche degli specialisti in bonifiche da amianto
 
@@ -1616,14 +1618,14 @@ Obbligo di notifica
 
 1 I datori di lavoro sono tenuti a notificare all’INSAI tutti i lavori in sotterraneo
 
-prima della loro esecuzione.16
+prima della loro esecuzione.17
 2 Non sono soggetti all’obbligo di notifica i lavori di controllo e di manutenzione
 
 delle gallerie esistenti e quelli eseguiti all’interno delle gallerie.
 
-14
 15
 16
+17
 
 22
 
@@ -1950,12 +1952,12 @@ vengono assicurati la fuga e il salvataggio dei lavoratori mediante misure
 particolari, quali le cinture di salvataggio munite di fune di salvataggio o
 dotate di un mezzo di comunicazione.
 
-Capitolo 10a:17 Protezione giuridica
+Capitolo 10a:18 Protezione giuridica
 Art. 83a
 Contro le decisioni dell’INSAI secondo l’articolo 60b può essere interposto ricorso
 conformemente alle disposizioni generali sull’amministrazione della giustizia federale.
 
-17
+18
 
 Introdotto dal n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
 
@@ -1971,7 +1973,7 @@ Art. 84
 Esecuzione
 
 L’esecuzione della presente ordinanza è retta dalle disposizioni di esecuzione della
-LAINF e in particolare dell’OPI18. L’organo d’esecuzione competente coordina le
+LAINF e in particolare dell’OPI19. L’organo d’esecuzione competente coordina le
 sue attività con quelle degli organi di esecuzione della LL.
 Art. 85
 
@@ -1980,35 +1982,35 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 29 marzo 200019 sulla sicurezza e la protezione della salute
+l’ordinanza del 29 marzo 200020 sulla sicurezza e la protezione della salute
 dei lavoratori nei lavori di costruzione;
 
 b.
 
-l’ordinanza del 13 settembre 196320 concernente la prevenzione degli infortuni nell’esecuzione di scavi, pozzi e lavori del genere;
+l’ordinanza del 13 settembre 196321 concernente la prevenzione degli infortuni nell’esecuzione di scavi, pozzi e lavori del genere;
 
 c.
 
-l’ordinanza del 15 ottobre 198521 concernente l’obbligo di annunciare i lavori per la costruzione di gallerie e l’abbattimento delle rocce all’aperto;
+l’ordinanza del 15 ottobre 198522 concernente l’obbligo di annunciare i lavori per la costruzione di gallerie e l’abbattimento delle rocce all’aperto;
 
 d.
 
-l’ordinanza del 27 maggio 194922 concernente le misure da prendere per
+l’ordinanza del 27 maggio 194923 concernente le misure da prendere per
 prevenire gli infortuni nell’edilizia in caso d’impiego di ponti sospesi a piattaforma mobile;
 
 e.
 
-l’ordinanza I del Dipartimento federale dell’economia pubblica dell’8 settembre 194823 concernente le misure intese a prevenire e a combattere la
+l’ordinanza I del Dipartimento federale dell’economia pubblica dell’8 settembre 194824 concernente le misure intese a prevenire e a combattere la
 silicosi;
 
 f.
 
-l’ordinanza del 6 maggio 195224 concernente le misure da prendere per prevenire gli infortuni nei lavori all’aperto per l’estrazione e la preparazione di
+l’ordinanza del 6 maggio 195225 concernente le misure da prendere per prevenire gli infortuni nei lavori all’aperto per l’estrazione e la preparazione di
 pietre, minerali, ghiaia, sabbia, argilla, torba e materiali del genere;
 
 g.
 
-l’ordinanza del 12 maggio 197125 concernente le misure di prevenzione
+l’ordinanza del 12 maggio 197126 concernente le misure di prevenzione
 degli infortuni relative alla costruzione e trasformazione di edifici rurali.
 
 Art. 86
@@ -2017,7 +2019,6 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1°gennaio 2006.
 
-18
 19
 20
 21
@@ -2025,6 +2026,7 @@ La presente ordinanza entra in vigore il 1°gennaio 2006.
 23
 24
 25
+26
 
 28
 
