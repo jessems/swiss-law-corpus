@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.4.1"
 title: "Gesetz über die Besteuerung der Motorfahrzeuge und Anhänger"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/26568/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/26571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5797"
 format: "pdf"
 ---
@@ -173,11 +173,12 @@ dessen Verlauf die Steuerforderung oder das Recht auf
 Steuerrückerstattung entstanden sind.
 Art. 13
 Wohnsitzwechsel
-1 Der Vorsteher der Einwohnerkontrolle teilt dem Amt für Strassenverkehr
-und Schifffahrt von Amtes wegen den Namen, den Vornamen, das
-Geburtsdatum, den Heimatort, die Adresse und das Datum der Ankunft
-jedes neuen Einwohners, der sich in der Gemeinde niederlässt und
-Motorfahrzeughalter ist, mit.
+1 Der Vorsteher der Einwohnerkontrolle erkundigt sich bei allen neuen
+Einwohnern, die sich in der Gemeinde niederlassen, ob sie
+Motorfahrzeughalter sind. Er teilt dem Amt für Strassenverkehr und
+Schifffahrt von Amtes wegen den Namen, den Vornamen, das
+Geburtsdatum, den Heimatort, die Adresse und das Datum der Ankunft der
+Motorfahrzeughalter mit.
 2 Die Mitteilung erfolgt innert einer Frist von fünfzehn Tagen in einer vom
 Amt für Strassenverkehr und Schifffahrt genehmigten Form.
 3 Die Verpflichtung des Fahrzeughalters, beim Amt für Strassenverkehr
