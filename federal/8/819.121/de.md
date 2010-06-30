@@ -4,8 +4,8 @@ sr: "819.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/7"
 title: "Verordnung vom 20. November 2002 über die Sicherheit von Druckgeräten (Druckgeräteverordnung)"
 lang: "de"
-version: "2009-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/7/20091229/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-7-20091229-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/7/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-7-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,15 +15,16 @@ Verordnung
 819.121
 
 (Druckgeräteverordnung)
-vom 20. November 2002 (Stand am 29. Dezember 2009)
+vom 20. November 2002 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 4 und 16 Absatz 2 des Bundesgesetzes vom 19. März 19761
-über die Sicherheit von technischen Einrichtungen und Geräten (STEG)
-sowie auf Artikel 83 Absatz 1 des Bundesgesetzes vom 20. März 19812 über die
-Unfallversicherung (UVG)
-sowie in Ausführung des Elektrizitätsgesetzes (EleG) vom 24. Juni 19023
-und des Bundesgesetzes vom 6. Oktober 19954 über die technischen Handelshemmnisse (THG),
+gestützt auf Artikel 4 Absatz 1 des Bundesgesetzes vom 12. Juni 20091 über
+die Produktesicherheit (PrSG)
+und auf Artikel 83 Absatz 1 des Bundesgesetzes vom 20. März 19812 über
+die Unfallversicherung (UVG),
+in Ausführung des Elektrizitätsgesetzes vom 24. Juni 19023 (EleG)
+und des Bundesgesetzes vom 6. Oktober 19954 über die technischen
+Handelshemmnisse (THG),5
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -31,9 +32,10 @@ Art. 1
 
 Gegenstand und Geltungsbereich
 
-1 Diese Verordnung regelt das Inverkehrbringen und die nachträgliche Kontrolle
+1 Diese
 
-über die Einhaltung dieser Vorschriften von folgenden Druckgeräten und Baugruppen:
+Verordnung regelt das Inverkehrbringen sowie die Marktüberwachung
+betreffend die folgenden Druckgeräte und Baugruppen:6
 a.
 
 Behälter und Rohrleitungen;
@@ -53,17 +55,23 @@ beheiztes überhitzungsgefährdetes Druckgerät aufweisen;
 d.
 
 Baugruppen für die Erzeugung von Warmwasser mit einer Temperatur von
-nicht höher als 110 °C, die von Hand mit festen Brennstoffen beschickt werden und deren Produkt aus dem maximal zulässigen Druck und dem Volumen (Produkt PS × V) grösser als 50 bar × Liter ist;
+nicht höher als 110 °C, die von Hand mit festen Brennstoffen beschickt werden und deren Produkt aus dem maximal zulässigen Druck und dem Volumen (Produkt PS  V) grösser als 50 bar  Liter ist;
 
 AS 2003 38
 1
-SR 819.1
+SR 930.11
 2
 SR 832.20
 3
 SR 734.0
 4
 SR 946.51
+5
+Fassung gemäss Anhang 4 Ziff. II 5 der V über die Produktesicherheit vom 19. Mai 2010,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
+6
+Fassung gemäss Anhang 4 Ziff. II 5 der V über die Produktesicherheit vom 19. Mai 2010,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
 
 1
 
@@ -93,11 +101,11 @@ als 0,5 bar über dem normalen Atmosphärendruck (1013 mbar) liegt.
 Ausrüstungsteile, sei es, dass diese für einzelne Druckgeräte oder für ganze Baugruppen bestimmt sind.
 3 Sie gilt nicht für:
 
-5
-6
 7
-
 8
+9
+
+10
 
 2
 
@@ -126,12 +134,11 @@ Triebwasserwege in Wasserkraftanlagen wie Druckrohre, -stollen und
 e.
 
 Geräte, die in den Geltungsbereich eines der folgenden Erlasse fallen:
-1. Übereinkommen vom 7. Dezember 19445 über die internationale Zivilluftfahrt,
-2. Kriegsmaterialgesetz vom 13. Dezember 19966,
-3. Verordnung vom 17. April 19857 über die Beförderung gefährlicher
+1. Übereinkommen vom 7. Dezember 19447 über die internationale Zivilluftfahrt,
+2. Kriegsmaterialgesetz vom 13. Dezember 19968,
+3. Verordnung vom 17. April 19859 über die Beförderung gefährlicher
 Güter auf der Strasse,
-4. Verordnung vom 3. Dezember 19968 über die Beförderung gefährlicher
-Güter mit der Eisenbahn,
+4. Verordnung vom 3. Dezember 199610 über die Beförderung gefährlicher Güter mit der Eisenbahn,
 
 SR 0.748.0
 SR 514.51
@@ -147,8 +154,6 @@ Druckgeräteverordnung
 6.
 7.
 
-9
-10
 11
 12
 13
@@ -159,33 +164,37 @@ Druckgeräteverordnung
 18
 19
 20
+21
+22
+
+23
 
 819.121
 
-Verordnung vom 10. Januar 19739 über die Beförderung gefährlicher
+Verordnung vom 10. Januar 197311 über die Beförderung gefährlicher
 Güter zur See,
-Verordnung vom 26. Juni 199510 über Druckgaspackungen,
-Verordnung vom 20. November 200211 über die Sicherheit von einfachen Druckbehältern;
+Verordnung vom 26. Juni 199512 über Druckgaspackungen,
+Verordnung vom 20. November 200213 über die Sicherheit von einfachen Druckbehältern;
 
 f.
 
 Geräte, die zum Betrieb von Fahrzeugen vorgesehen sind, welche in den
 Geltungsbereich fallen:
-1. des Strassenverkehrsgesetzes vom 19. Dezember 195812,
-2. der Verordnung vom 27. Oktober 197613 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr;
+1. des Strassenverkehrsgesetzes vom 19. Dezember 195814,
+2. der Verordnung vom 27. Oktober 197615 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr;
 
 g.
 
 Geräte, die nach Artikel 9 höchstens unter die Kategorie I fallen würden und
 die in den Geltungsbereich fallen:
-1. der Verordnung vom 9. April 199714 über elektrische Niederspannungserzeugnisse,
-2. der Verordnung vom 2. März 199815 über Geräte und Schutzsysteme
+1. der Verordnung vom 9. April 199716 über elektrische Niederspannungserzeugnisse,
+2. der Verordnung vom 2. März 199817 über Geräte und Schutzsysteme
 zur Verwendung in explosionsgefährdeten Bereichen,
-3. der Medizinprodukteverordnung vom 17. Oktober 200116,
-4.17 von Artikel 2 Absatz 2 der Verordnung vom 12. Juni 199518 über die
-Sicherheit von technischen Einrichtungen und Geräten (STEV),
-5. der Aufzugsverordnung vom 23. Juni 199919,
-6.20 der Maschinenverordnung vom 2. April 2008 (MaschV);
+3. der Medizinprodukteverordnung vom 17. Oktober 200118,
+4.19 von Artikel 12 Absätze 1 und 2 der Verordnung vom 19. Mai 201020
+über die Produktesicherheit (PrSV),
+5. der Aufzugsverordnung vom 23. Juni 199921,
+6.22 der Maschinenverordnung vom 2. April 200823;
 
 h.
 
@@ -198,8 +207,6 @@ i.
 Bohrlochkontrollgeräte, die für die industrielle Exploration und Gewinnung
 von Erdöl, Erdgas oder Erdwärme sowie für Untertagespeicher verwendet
 werden und die dazu bestimmt sind, den Bohrlochdruck zu halten oder zu
-regeln; hierzu zählen der Bohrlochkopf (Eruptionskreuz), die BlowoutPreventer (BOP), die Leitungen und Verteilersysteme sowie die jeweils
-davor befindlichen Geräte;
 
 [ AS 1973 123. AS 2007 4477 Ziff. I 88]
 [AS 1995 3434, 2002 836, 2005 3389 Ziff. II 5. AS 2005 6507 Art. 19]. Siehe heute: die
@@ -210,12 +217,14 @@ SR 741.51
 SR 734.26
 SR 734.6
 SR 812.213
-Fassung gemäss Anhang 2 Ziff. 3 der Maschinenverordnung vom 2. April 2008, in Kraft
-seit 29. Dez. 2009 (SR 819.14).
-SR 819.11
+Fassung gemäss Anhang 4 Ziff. II 5 der V über die Produktesicherheit vom 19. Mai 2010,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
+SR 930.111
 SR 819.13
-Eingefügt durch Anhang 2 Ziff. 3 der Maschinenverordnung vom 2. April 2008, in Kraft
-seit 29. Dez. 2009 (SR 819.14).
+Eingefügt durch Anhang 2 Ziff. 3 der Maschinenverordnung vom 2. April 2008
+(AS 2008 1785). Fassung gemäss Anhang 4 Ziff. II 5 der V über die Produktesicherheit
+vom 19. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2583).
+SR 819.14
 
 3
 
@@ -223,6 +232,8 @@ seit 29. Dez. 2009 (SR 819.14).
 
 Unfallbekämpfung
 
+regeln; hierzu zählen der Bohrlochkopf (Eruptionskreuz), die Blowout-Preventer (BOP), die Leitungen und Verteilersysteme sowie die jeweils davor
+befindlichen Geräte;
 j.
 
 Geräte mit Gehäusen und Teilen von Maschinen, bei denen die Abmessungen, die Wahl der Werkstoffe und die Bauvorschriften in erster Linie auf
@@ -246,6 +257,9 @@ Gehäuse für elektrische Hochspannungsbetriebsmittel wie Schaltgeräte,
 Steuer- und Regelgeräte, Transformatoren und umlaufende Maschinen;
 
 m. Gehäuse für die Ummantelung von Komponenten von Übertragungssystemen wie z. B. Elektro- und Telefonkabel;
+
+4
+
 n.
 
 Schiffe, Raketen, Luftfahrzeuge oder bewegliche Offshore-Anlagen sowie
@@ -267,7 +281,7 @@ Flaschen und Dosen für kohlensäurehaltige Getränke, die für den Endverbrauch
 
 r.
 
-Behälter für den Transport und den Vertrieb von Getränken mit einem Produkt PS × V von maximal 500 bar × Liter und einem maximal zulässigen
+Behälter für den Transport und den Vertrieb von Getränken mit einem Produkt PS  V von maximal 500 bar  Liter und einem maximal zulässigen
 Druck von maximal 7 bar;
 
 s.
@@ -279,23 +293,22 @@ t.
 Behälter für Flüssigkeiten, die gegen die Atmosphäre hin offen sind und bei
 denen der Druck nur durch die statische Höhe der Flüssigkeit entsteht.
 
+Druckgeräteverordnung
+
 Art. 2
+
+819.121
 
 Begriffe
 
 In dieser Verordnung bedeutet:
+
+24
+25
+
 a.
 
-4
-
 Druckgerät: Behälter, Rohrleitungen, Ausrüstungsteile mit Sicherheitsfunktion und druckhaltende Ausrüstungsteile sowie alle an drucktragenden Teilen angebrachten Elemente wie Flansche, Stutzen, Kupplungen, Trageelemente, Hebeösen;
-
-Druckgeräteverordnung
-
-21
-22
-
-819.121
 
 b.
 
@@ -315,10 +328,10 @@ d.
 Ausrüstungsteil mit Sicherheitsfunktion: Einrichtung, die zum Schutz des
 Druckgerätes bei einem Überschreiten der zulässigen Grenzen bestimmt ist;
 dazu gehören:
-1. Einrichtungen zur unmittelbaren Druckbegrenzung wie Sicherheitsventile, Berstscheibenabsicherungen, Knickstäbe, gesteuerte Sicherheitseinrichtungen (CSPRS21),
+1. Einrichtungen zur unmittelbaren Druckbegrenzung wie Sicherheitsventile, Berstscheibenabsicherungen, Knickstäbe, gesteuerte Sicherheitseinrichtungen (CSPRS24),
 2. Einrichtungen zur mittelbaren Druckbegrenzung, die entweder Korrekturvorrichtungen auslösen oder ein Abschalten beziehungsweise
 Abschalten und Sperren bewirken, wie Druck-, Temperatur- oder Fluidniveauschalter sowie mess- und regeltechnische Schutzeinrichtungen
-(SRMCR22);
+(SRMCR25);
 
 e.
 
@@ -341,13 +354,6 @@ maximal zulässiger Druck (PS): der höchste Druck, für den das Druckgerät
 ausgelegt ist; der Hersteller hat den maximal zulässigen Druck PS festzulegen für:
 1. die Anschlussstelle der Ausrüstungsteile mit Sicherheitsfunktion,
 2. den höchsten Punkt des Druckgerätes, oder
-3. falls die Stellen nach den Ziffern 1 und 2 nicht geeignet sind: für eine
-andere geeignete Stelle;
-
-i.
-
-zulässige minimale/maximale Temperatur (TS): die minimale/maximale
-Temperatur, für die das Gerät ausgelegt ist; die minimale/maximale Temperatur TS ist vom Hersteller anzugeben;
 
 Controlled Safety Pressure Relief Systems
 Safety Related Measurement Control and Regulation
@@ -355,8 +361,17 @@ Safety Related Measurement Control and Regulation
 5
 
 819.121
+3.
 
 Unfallbekämpfung
+
+falls die Stellen nach den Ziffern 1 und 2 nicht geeignet sind: für eine
+andere geeignete Stelle;
+
+i.
+
+zulässige minimale/maximale Temperatur (TS): die minimale/maximale
+Temperatur, für die das Gerät ausgelegt ist; die minimale/maximale Temperatur TS ist vom Hersteller anzugeben;
 
 j.
 
@@ -367,8 +382,8 @@ Volumens fest eingebauter innen liegender Teile;
 k.
 
 Nennweite (DN): eine numerische Grössenbezeichnung, welche für alle Bauteile eines Rohrsystems benutzt wird, für die nicht der Aussendurchmesser
-oder die Gewindegrösse angegeben werden; es handelt sich um eine gerundete Zahl, die als Nenngrösse dient und nur näherungsweise mit den Fertigungsmassen in Beziehung steht; die Nennweite wird durch DN, gefolgt von
-einer Zahl, ausgedrückt;
+oder die Gewindegrösse angegeben werden; es handelt sich um eine gerundete Zahl, die als Nenngrösse dient und nur näherungsweise mit den Fertigungsmassen in Beziehung steht; die Nennweite wird durch DN, gefolgt
+von einer Zahl, ausgedrückt;
 
 l.
 
@@ -384,15 +399,15 @@ Inverkehrbringen
 
 1 Als Inverkehrbringen gilt die entgeltliche oder unentgeltliche Übertragung oder
 
-Überlassung neuer Druckgeräte und Baugruppen. Etwas gilt als übertragen oder
-überlassen, sobald es dem Benutzer erstmals zur Verfügung steht.
+Überlassung von Druckgeräten und Baugruppen. Etwas gilt als übertragen oder
+überlassen, sobald es der Benutzerin oder dem Benutzer erstmals zur Verfügung
+steht.26
 2 Dem Inverkehrbringen gleichgestellt ist die Inbetriebnahme von Druckgeräten und
 
 Baugruppen zum gewerblichen Gebrauch im eigenen Betrieb, falls zuvor kein
 Inverkehrbringen stattgefunden hat.
-3 Nicht als Inverkehrbringen gilt die Übertragung oder Überlassung von Druckgerä-
+3 …27
 
-ten und Baugruppen zu Testzwecken, zur Weiterbearbeitung oder zum Export.
 Art. 4
 
 Fluide
@@ -401,6 +416,11 @@ Fluide
 
 und Fluiden der Gruppe 2.
 2 Fluide der Gruppe 1 sind Fluide, die gemäss Anhang 6 wie folgt einzustufen sind:
+
+26
+27
+
+6
 
 a.
 
@@ -413,6 +433,14 @@ brandfördernd;
 c.
 
 hoch entzündlich;
+Fassung gemäss Anhang 4 Ziff. II 5 der V über die Produktesicherheit vom 19. Mai 2010,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
+Aufgehoben durch Anhang 4 Ziff. II 5 der V über die Produktesicherheit vom 19. Mai
+2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2583).
+
+819.121
+
+Druckgeräteverordnung
 
 d.
 
@@ -433,12 +461,6 @@ giftig.
 
 3 Die Gruppe 2 umfasst diejenigen Fluide, die nicht unter die Gruppe 1 fallen.
 
-6
-
-819.121
-
-Druckgeräteverordnung
-
 2. Abschnitt: Voraussetzungen für das Inverkehrbringen
 Art. 5
 
@@ -452,43 +474,30 @@ gefährden.
 2 Die nachstehenden Druckgeräte und Baugruppen dürfen nur in Verkehr gebracht
 
 werden, wenn sie die grundlegenden Sicherheitsanforderungen nach Anhang 1
-erfüllen; ihre genauere Kategorisierung im Hinblick auf das zu wählende Konformitätsbewertungsverfahren richtet sich nach den in der nachstehenden Tabelle angegebenen Diagrammen in Anhang 2:
+erfüllen; ihre genauere Kategorisierung im Hinblick auf das zu wählende Konformitätsbewertungsverfahren richtet sich nach den in der nachstehenden Tabelle
+angegebenen Diagrammen in Anhang 2:
 a.
 
 b.
 
-c.
-
 Behälter für Gase, verflüssigte Gase, unter Druck
-gelöste Gase, Dämpfe und diejenigen Flüssigkeiten, deren Dampfdruck bei der zulässigen
-maximalen Temperatur um mehr als 0,5 bar über
-dem normalen Atmosphärendruck (1013 mbar)
-liegt und für die gilt:
+gelöste Gase, Dämpfe und diejenigen Flüssigkeiten, deren Dampfdruck bei der zulässigen maximalen Temperatur um mehr als 0,5 bar über dem
+normalen Atmosphärendruck (1013 mbar) liegt
+und für die gilt:
 1. bei Fluiden der Gruppe 1: das Volumen ist
 grösser als 1 Liter und das Produkt aus
-PS × V ist grösser als 25 bar × Liter oder der
+PS  V ist grösser als 25 bar  Liter oder der
 Druck PS ist grösser als 200 bar,
 2. bei Fluiden der Gruppe 2: das Volumen ist
-grösser als 1 Liter und das Produkt PS × V
-ist grösser als 50 bar × Liter oder der Druck
+grösser als 1 Liter und das Produkt PS  V
+ist grösser als 50 bar  Liter oder der Druck
 PS ist grösser als 1000 bar;
 Behälter für Flüssigkeiten, deren Dampfdruck bei
-der zulässigen maximalen Temperatur um
-höchstens 0,5 bar über dem normalen
-Atmosphärendruck (1013 mbar) liegt und für die
-gilt:
+der zulässigen maximalen Temperatur um höchstens 0,5 bar über dem normalen Atmosphärendruck (1013 mbar) liegt und für die gilt:
 1. bei Fluiden der Gruppe 1: das Volumen ist
-grösser als 1 Liter und das Produkt PS × V
-ist grösser als 200 bar × Liter oder der Druck
+grösser als 1 Liter und das Produkt PS  V
+ist grösser als 200 bar  Liter oder der Druck
 PS ist grösser als 500 bar,
-2. bei Fluiden der Gruppe 2: der Druck PS ist
-grösser als 10 bar und das Produkt PS × V ist
-grösser als 10 000 bar × Liter oder der Druck
-PS ist grösser als 1000 bar;
-befeuerte oder anderweitig beheizte überhitzungsgefährdete Druckgeräte zur Erzeugung
-von Dampf oder Heisswasser mit einer
-Temperatur von mehr als 110 °C und einem
-Volumen von mehr als 2 Litern;
 
 Anhang 2, Diagramm 1
 
@@ -496,42 +505,54 @@ Anhang 2, Diagramm 2
 
 Anhang 2, Diagramm 3
 
-Anhang 2, Diagramm 4
-
-Anhang 2, Diagramm 5
-
 7
 
 819.121
 
+2.
+
+Unfallbekämpfung
+
+bei Fluiden der Gruppe 2: der Druck PS ist
+grösser als 10 bar und das Produkt PS  V ist
+grösser als 10 000 bar  Liter oder der Druck
+PS ist grösser als 1000 bar;
+
+Anhang 2, Diagramm 4
+
+c.
+
+befeuerte oder anderweitig beheizte überhitzungsgefährdete Druckgeräte zur Erzeugung von
+Dampf oder Heisswasser mit einer Temperatur
+von mehr als 110 °C und einem Volumen von
+mehr als 2 Litern;
+
+Anhang 2, Diagramm 5
+
 d.
 
-e.
-
 Rohrleitungen für Gase, verflüssigte Gase, unter
-Druck gelöste Gase, Dämpfe und diejenigen
-Flüssigkeiten, deren Dampfdruck bei der
-zulässigen maximalen Temperatur um mehr als
-0,5 bar über dem normalen Atmosphärendruck
-(1013 mbar) liegt und für die gilt:
+Druck gelöste Gase, Dämpfe und diejenigen Flüssigkeiten, deren Dampfdruck bei der zulässigen
+maximalen Temperatur um mehr als 0,5 bar über
+dem normalen Atmosphärendruck (1013 mbar)
+liegt und für die gilt:
 1. bei Fluiden der Gruppe 1: der DN ist grösser
 als 25,
 2. bei Fluiden der Gruppe 2: der DN ist grösser
-als 32 und das Produkt PS × DN ist grösser
+als 32 und das Produkt PS  DN ist grösser
 als 1000 bar;
+
+e.
+
 Rohrleitungen für Flüssigkeiten, deren Dampfdruck bei der zulässigen maximalen Temperatur
-um höchstens 0,5 bar über dem normalen
-Atmosphärendruck (1013 mbar) liegt und für die
-gilt:
+um höchstens 0,5 bar über dem normalen Atmosphärendruck (1013 mbar) liegt und für die gilt:
 1. bei Fluiden der Gruppe 1: der DN ist grösser
-als 25 und das Produkt PS × DN ist grösser
+als 25 und das Produkt PS  DN ist grösser
 als 2000 bar,
 2. bei Fluiden der Gruppe 2: der Druck PS ist
 grösser als 10 bar und der DN ist grösser als
-200 und das Produkt PS × DN ist grösser als
+200 und das Produkt PS  DN ist grösser als
 5000 bar;
-
-Unfallbekämpfung
 
 Anhang 2, Diagramm 6
 Anhang 2, Diagramm 7
@@ -543,8 +564,7 @@ f.
 
 Baugruppen für die Erzeugung von Dampf oder
 Heisswasser mit einer Temperatur von über
-110 °C, die mindestens ein befeuertes oder
-anderweitig beheiztes, überhitzungsgefährdetes
+110 °C, die mindestens ein befeuertes oder anderweitig beheiztes, überhitzungsgefährdetes
 Druckgerät nach Buchstabe c aufweisen;
 
 Gesamtbewertung
@@ -557,6 +577,12 @@ Baugruppen nach Artikel 1 Absatz 1 Buchstabe e;
 Gesamtbewertung
 nach Artikel 10
 
+8
+
+Druckgeräteverordnung
+
+819.121
+
 h.
 
 Schnellkochtöpfe, bei denen der Dampfdruck des
@@ -564,11 +590,9 @@ Fluids um mehr als 0,5 bar über dem normalen
 Atmosphärendruck (1013 mbar) liegt;
 
 Anhang 2, Diagramm 5
-und zusätzlich Entwurfskontrolle nach
-einem Prüfverfahren,
-das mindestens den
-Modulen der Kategorie
-III entspricht
+und zusätzlich Entwurfskontrolle nach einem Prüfverfahren, das
+mindestens den Modulen der Kategorie III
+entspricht
 
 i.
 
@@ -577,37 +601,30 @@ Fluids um mehr als 0,5 bar über dem normalen
 Atmosphärendruck (1013 mbar) liegt.
 
 Anhang 2, Diagramm 2
-und zusätzlich ein
-Prüfverfahren, das
-mindestens den
-Modulen der Kategorie
-III entspricht.
-
-8
-
-Druckgeräteverordnung
-
-819.121
+und zusätzlich ein Prüfverfahren, das mindestens den Modulen der
+Kategorie III entspricht.
 
 3 Abweichend von Absatz 2 genügt es für das Inverkehrbringen von Baugruppen für
 
 die Erzeugung von Warmwasser mit einer Temperatur von nicht höher als 110 °C,
-die von Hand mit festen Brennstoffen beschickt werden und deren Produkt PS × V
-grösser als 50 bar × Liter ist, dass sie nur die grundlegenden Anforderungen der
+die von Hand mit festen Brennstoffen beschickt werden und deren Produkt PS  V
+grösser als 50 bar  Liter ist, dass sie nur die grundlegenden Anforderungen der
 Ziffern 2.10, 2.11, 3.4 und 5.1.2 Buchstaben a und d von Anhang 1 erfüllen. Sie
 müssen entweder einer Entwurfsprüfung (Modul B1) im Hinblick auf ihre Konformität mit den genannten Anforderungen oder einer umfassenden Qualitätssicherung
 (Modul H) unterzogen werden.
 4 Setzt sich ein Behälter aus mehreren Kammern zusammen, so wird der Behälter in
 
-die höchste Kategorie der einzelnen Kammern eingestuft. Befinden sich unterschiedliche Fluide in einer Kammer, so erfolgt die Einstufung nach jenem Fluid, welches
-die höchste Kategorie erfordert.
-5 Die Absätze 1–4 gelten sinngemäss auch für Ausrüstungsteile mit Sicherheitsfunk-
+die höchste Kategorie der einzelnen Kammern eingestuft. Befinden sich unterschiedliche Fluide in einer Kammer, so erfolgt die Einstufung nach jenem Fluid,
+welches die höchste Kategorie erfordert.
+5 Die
 
-tion, für druckhaltende Ausrüstungsteile sowie für an drucktragende Teile angebrachte Elemente wie Flansche, Stutzen, Kupplungen, Trageelemente, Hebeösen.
+Absätze 1–4 gelten sinngemäss auch für Ausrüstungsteile mit Sicherheitsfunktion, für druckhaltende Ausrüstungsteile sowie für an drucktragende Teile
+angebrachte Elemente wie Flansche, Stutzen, Kupplungen, Trageelemente, Hebeösen.
+
 6 Andere Druckgeräte und Baugruppen als die in den Absätzen 2 und 3 genannten
 
 dürfen nur in Verkehr gebracht werden, wenn sie nach den anerkannten Regeln der
-Technik gemäss Artikel 3 STEG ausgelegt und hergestellt worden sind.
+Technik ausgelegt und hergestellt worden sind.28
 Art. 6
 
 Technische Normen
@@ -615,15 +632,22 @@ Technische Normen
 1 Das Staatssekretariat für Wirtschaft (SECO) bezeichnet die technischen Normen,
 
 welche geeignet sind, die grundlegenden Sicherheitsanforderungen zu konkretisieren.
-2 Soweit möglich bezeichnet es international harmonisierte Normen.
-3 Es kann unabhängige schweizerische Normenorganisationen beauftragen, techni-
+2–4 …29
 
-sche Normen zu schaffen.
-4 Die
+28
+29
 
-bezeichneten technischen Normen werden mit Titel sowie Fundstelle im
-Bundesblatt veröffentlicht23.
+Fassung gemäss Anhang 4 Ziff. II 5 der V über die Produktesicherheit vom 19. Mai 2010,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
+Aufgehoben durch Anhang 4 Ziff. II 5 der V über die Produktesicherheit vom 19. Mai
+2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2583).
+
+9
+
+819.121
 Art. 7
+
+Unfallbekämpfung
 
 Erfüllung der Anforderungen
 
@@ -633,39 +657,11 @@ kel 6 hergestellt, so wird vermutet, dass die grundlegenden Sicherheitsanforderu
 2 Wer Druckgeräte und Baugruppen, die den technischen Normen nach Artikel 6
 
 nicht entsprechen, in Verkehr bringt, muss nachweisen können, dass sie die grundlegenden Sicherheitsanforderungen auf andere Weise erfüllen.
-
-23
-
-Die Listen der Titel der bezeichneten Normen und deren Text können beim
-Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29,
-8400 Winterthur, bezogen werden.
-
-9
-
-819.121
-
-Unfallbekämpfung
-
 3 Wer Druckgeräte und Baugruppen, die nicht den grundlegenden Sicherheitsanfor-
 
-derungen genügen müssen, in Verkehr bringt, muss nachweisen können, dass diese
-nach den anerkannten Regeln der Technik gemäss Artikel 3 STEG hergestellt worden sind.
-Art. 8
-
-Ausstellungen und Vorführungen
-
-Druckgeräte und Baugruppen, die den Voraussetzungen für das Inverkehrbringen
-nicht entsprechen, dürfen ausgestellt oder vorgeführt werden, wenn:
-a.
-
-ein Schild deutlich darauf hinweist, dass die Voraussetzungen für das Inverkehrbringen nicht erfüllt sind und die Druckgeräte und Baugruppen deshalb
-nicht in Verkehr gebracht werden dürfen; und
-
-b.
-
-die erforderlichen Massnahmen getroffen wurden, damit die Sicherheit und
-die Gesundheit von Personen sowie die Sicherheit von Sachen gewährleistet
-sind.
+derungen genügen müssen, in Verkehr bringt, muss nachweisen können, dass sie
+nach den anerkannten Regeln der Technik hergestellt worden sind.30
+Art. 831
 
 3. Abschnitt: Konformitätsbewertungsverfahren
 Art. 9
@@ -680,6 +676,9 @@ Baugruppe vor dem Inverkehrbringen einem der in Anhang 3 beschriebenen Konformit
 2 Er kann entsprechend der Kategorie, unter die das Gerät oder die Baugruppe gemäss
 
 den Diagrammen nach Anhang 2 fällt, unter folgenden Verfahren auswählen:
+
+30
+31
 
 10
 
@@ -708,12 +707,21 @@ d.
 Kategorie IV:
 1. Module B + D,
 2. Module B + F,
-3. Modul G, oder
-4. Modul H1.
+
+Fassung gemäss Anhang 4 Ziff. II 5 der V über die Produktesicherheit vom 19. Mai 2010,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
+Aufgehoben durch Anhang 4 Ziff. II 5 der V über die Produktesicherheit vom 19. Mai
+2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2583).
 
 Druckgeräteverordnung
 
+3.
+4.
+
 819.121
+
+Modul G, oder
+Modul H1.
 
 3 Er kann sich auch für ein Verfahren entscheiden, das für eine höhere Kategorie
 
@@ -763,21 +771,21 @@ für Einzelanfertigungen von Druckgeräten nach Artikel 5 Absatz 2 Buchstabe c, 
 nach Modul H führt die Konformitätsbewertungsstelle die Abnahme nach
 Anhang 1 Ziffer 3.2.2 für jedes Stück durch oder lässt diese durchführen.
 
-2 Der Hersteller hat die Konformitätsbewertungsstelle über das vorgesehene Produk-
+2 Der Hersteller hat die Konformitätsbewertungsstelle über das vorgesehene Pro-
 
-tionsprogramm zu unterrichten, damit die Stelle ihre Aufgaben nach Absatz 1 wahrnehmen kann.
-Art. 12
-
-Ausnahmen zu Versuchszwecken
-
-Die zuständigen Behörden können ausnahmsweise gestatten, dass einzelne Druckgeräte und Baugruppen, auf die die Verfahren nach den Artikel 9–11 anwendbar
+duktionsprogramm zu unterrichten, damit die Stelle ihre Aufgaben nach Absatz 1
+wahrnehmen kann.
 
 11
 
 819.121
+Art. 12
 
 Unfallbekämpfung
 
+Ausnahmen zu Versuchszwecken
+
+Die zuständigen Behörden können ausnahmsweise gestatten, dass einzelne Druckgeräte und Baugruppen, auf die die Verfahren nach den Artikel 9–11 anwendbar
 wären, zu Versuchszwecken in Verkehr gebracht oder in Betrieb genommen werden,
 ohne dass die Verfahren angewandt wurden.
 Art. 13
@@ -789,6 +797,7 @@ Konformitätserklärung
 niedergelassener Vertreter, dass das Druckgerät oder die Baugruppe alle Voraussetzungen für das Inverkehrbringen, insbesondere die grundlegenden Sicherheitsanforderungen, erfüllt und die nötigen Konformitätsbewertungsverfahren erfolgreich
 durchlaufen hat.
 2 Die Konformitätserklärung muss die Angaben nach Anhang 5 enthalten.
+3 Sie muss in einer schweizerischen Amtssprache oder in Englisch abgefasst sein.32
 
 Art. 14
 
@@ -830,19 +839,23 @@ fest, auf Grund derer zertifiziert werden kann, dass die Werkstofftypen, die ent
 durchführen; im Fall von Werkstoffen, deren Verwendung vor dem Inkrafttreten
 dieser Verordnung als sicher befunden wurde, hat die Konformitätsbewertungsstelle
 bei der Überprüfung der Übereinstimmung die vorhandenen Daten zu berücksichtigen.
+32
+
+12
+
+Eingefügt durch Anhang 4 Ziff. II 5 der V über die Produktesicherheit vom 19. Mai 2010,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
+
+Druckgeräteverordnung
+
+819.121
+
 4 Vor Erteilung einer Werkstoffzulassung unterrichtet die Konformitätsbewertungs-
 
 stelle das SECO und teilt diesem die entsprechenden Angaben mit.
 5 Die Konformitätsbewertungsstelle, die eine Werkstoffzulassung erteilt hat, zieht
 
 die Zulassung zurück, wenn sie feststellt, dass
-
-12
-
-Druckgeräteverordnung
-
-819.121
-
 a.
 
 die Zulassung nicht hätte erteilt werden dürfen; oder
@@ -863,7 +876,7 @@ Fachbereich:
 a.
 
 nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-199624 akkreditiert sein;
+199633 akkreditiert sein;
 
 b.
 
@@ -904,13 +917,8 @@ angemessener Frist hinreichende technische Unterlagen beibringen können.
 2 Bei Serienanfertigungen beginnt die Frist von zehn Jahren mit der Herstellung des
 
 letzten Exemplars zu laufen.
-Art. 19
 
-Sprache der Unterlagen und der Auskünfte
-
-Der Schriftwechsel und die Aufzeichnungen im Zusammenhang mit der Konformitätsbewertung, die Konformitätserklärung und die technischen Unterlagen sind in
-einer schweizerischen Amtssprache oder in Englisch zu halten. Das Gleiche gilt für
-24
+33
 
 SR 946.512
 
@@ -920,14 +928,7 @@ SR 946.512
 
 Unfallbekämpfung
 
-mündliche Auskünfte über die Unterlagen, die vom Hersteller verlangt werden
-können.
-Art. 20
-
-Anleitungen
-
-Die Betriebs-, Bedienungs- und Wartungsanleitungen und die Informationsbroschüren für die Druckgeräte und Baugruppen müssen in den schweizerischen Amtssprachen der Landesteile abgefasst sein, in denen die Druckgeräte und Baugruppen
-verwendet werden.
+Art. 19 und 2034
 Art. 21
 
 Kennzeichnung
@@ -935,55 +936,21 @@ Kennzeichnung
 Druckgeräte und Baugruppen müssen eine Kennzeichnung tragen, anhand derer der
 Hersteller und Importeur oder der Inverkehrbringer ermittelt werden kann.
 
-5. Abschnitt: Nachträgliche Kontrolle
+5. Abschnitt:35 Marktüberwachung
 Art. 22
-
-Zuständigkeit sowie Mitwirkung anderer Behörden
-und Organisationen
-
-1 Die Zuständigkeiten für die nachträgliche Kontrolle sowie die Mitwirkung anderer
-
-Behörden und Organisationen bei der nachträglichen Kontrolle richten sich nach den
-Artikeln 11 und 12 STEV25.
-2 Soweit elektrische Bestandteile oder Installationen betroffen sind, richtet sich die
-
-Zuständigkeit nach der Elektrizitätsgesetzgebung.
+Die Marktüberwachung betreffend Druckgeräte und Baugruppen richtet sich nach
+den Artikeln 20–28 PrSV36.
 Art. 23
-
-Aufgaben und Befugnisse der Kontrollorgane und Massnahmen
-
-Die Aufgaben und Befugnisse der Kontrollorgane und die Massnahmen, die diese
-treffen können, richten sich nach den Artikeln 13 und 13a STEV26.
+Aufgehoben
 
 6. Abschnitt: Schlussbestimmungen
 Art. 24
 
 Übergangsbestimmungen
 
-1 Dampfkessel und Dampfgefässe nach der Verordnung vom 9. April 192527 über
+1 Dampfkessel und Dampfgefässe nach der Verordnung vom 9. April 192537 über
 
-Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen sowie Druckbehälter nach der Verordnung vom 19. März 193828 betreffend Aufstellung und Betrieb
-
-25
-26
-27
-
-28
-
-14
-
-SR 819.11
-SR 819.11
-[BS 8 381; AS 1974 1381 Ziff. II, 1999 704, 2006 2437 Art. 8 Ziff. 1. AS 2007 2943
-Art. 17 Abs. 1 Ziff. 1]. Siehe heute: die Druckgeräteverwendungsverordnung vom
-15. Juni 2007 (SR 832.312.12).
-[BS 8 398; AS 2006 2437 Art. 8 Ziff. 2. AS 2007 2943 Art. 17 Abs. 1 Ziff. 2]. Siehe
-heute: die Druckgeräteverwendungsverordnung vom 15. Juni 2007 (SR 832.312.12).
-
-Druckgeräteverordnung
-
-819.121
-
+Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen sowie Druckbehälter nach der Verordnung vom 19. März 193838 betreffend Aufstellung und Betrieb
 von Druckbehältern dürfen bis zum 30. Juni 2005 auch entsprechend den Vorschriften dieser bisherigen Verordnungen in Verkehr gebracht werden.
 2 Für die Aufstellung und den Betrieb von Druckgeräten, die nach dieser Verord-
 
@@ -995,12 +962,29 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-15
+34
+35
+36
+37
+
+38
+
+14
+
+Aufgehoben durch Anhang 4 Ziff. II 5 der V über die Produktesicherheit vom 19. Mai
+2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2583).
+Fassung gemäss Anhang 4 Ziff. II 5 der V über die Produktesicherheit vom 19. Mai 2010,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
+SR 930.111
+[BS 8 381; AS 1974 1381 Ziff. II, 1999 704, 2006 2437 Art. 8 Ziff. 1. AS 2007 2943
+Art. 17 Abs. 1 Ziff. 1]. Siehe heute: die Druckgeräteverwendungsverordnung vom
+15. Juni 2007 (SR 832.312.12).
+[BS 8 398; AS 2006 2437 Art. 8 Ziff. 2. AS 2007 2943 Art. 17 Abs. 1 Ziff. 2]. Siehe
+heute: die Druckgeräteverwendungsverordnung vom 15. Juni 2007 (SR 832.312.12).
+
+Druckgeräteverordnung
 
 819.121
-
-Unfallbekämpfung
-
 Anhang 1
 (Art. 5 Abs. 2)
 
@@ -1070,12 +1054,11 @@ Druckgeräte sind unter Berücksichtigung aller für die Gewährleistung der
 Sicherheit der Geräte während ihrer gesamten Lebensdauer entscheidenden
 Faktoren fachgerecht zu entwerfen. In den Entwurf fliessen geeignete
 Sicherheitsfaktoren ein, bei denen umfassende Methoden verwendet werden,
-
-16
-
-Druckgeräteverordnung
+15
 
 819.121
+
+Unfallbekämpfung
 
 von denen bekannt ist, dass sie geeignete Sicherheitsmargen in Bezug auf
 alle relevanten Ausfallarten konsistent einbeziehen.
@@ -1105,8 +1088,8 @@ Die Auslegung auf die erforderliche Belastbarkeit erfolgt auf der Grundlage
 folgender Verfahren:
 a. in der Regel eine Berechnungsmethode gemäss Ziffer 2.2.3, gegebenenfalls ergänzt durch eine experimentelle Auslegungsmethode gemäss
 Ziffer 2.2.4; oder
-b. eine experimentelle Auslegungsmethode ohne Berechnung gemäss Ziffer 2.2.4, wenn das Produkt PS × V kleiner als 6000 bar × Liter oder
-das Produkt PS × DN kleiner als 3000 bar ist.
+b. eine experimentelle Auslegungsmethode ohne Berechnung gemäss Ziffer 2.2.4, wenn das Produkt PS  V kleiner als 6000 bar  Liter oder
+das Produkt PS  DN kleiner als 3000 bar ist.
 
 2.2.3
 
@@ -1122,15 +1105,13 @@ entsprechend den Bedingungen von Ziffer 6, soweit anwendbar, ergeben.
 Zur Erfüllung der obigen Anforderungen kann eine der nachfolgenden
 Methoden, die geeignet ist, gegebenenfalls in Ergänzung oder Kombination angewandt werden:
 
-17
+16
 
-819.121
+Druckgeräteverordnung
 
 b.
 
-18
-
-Unfallbekämpfung
+819.121
 
 – Auslegung nach Formeln
 – Auslegung nach Analyseverfahren
@@ -1164,18 +1145,18 @@ Berechnungstemperatur
 – Bruchzähigkeit.
 – Auf die Werkstoffeigenschaften sind geeignete Verbindungsfaktoren anzuwenden, die beispielsweise von der Art der zerstörungsfreien Prüfungen, von den Eigenschaften der Werkstoffverbindungen und von den in Betracht gezogenen Betriebsbedingungen
 abhängen.
-– Beim Entwurf sind alle nach vernünftigem Ermessen vorhersehbaren Verschleissmechanismen (insbesondere Korrosion, Kriechen, Ermüdung) entsprechend der beabsichtigen Verwendung des
-Gerätes zu berücksichtigen. In den Betriebsanleitungen gemäss
+– Beim Entwurf sind alle nach vernünftigem Ermessen vorhersehbaren Verschleissmechanismen (insbesondere Korrosion, Kriechen,
+Ermüdung) entsprechend der beabsichtigen Verwendung des Gerätes zu berücksichtigen. In den Betriebsanleitungen gemäss Zif17
 
-Druckgeräteverordnung
+819.121
 
 c.
 
 2.2.4
 
-819.121
+Unfallbekämpfung
 
-Ziffer 3.4 ist auf Entwurfsmerkmale hinzuweisen, die für die
+fer 3.4 ist auf Entwurfsmerkmale hinzuweisen, die für die
 Lebensdauer des Gerätes von Belang sind, beispielsweise:
 – für Kriechen: Auslegungslebensdauer in Stunden bei
 spezifizierten Temperaturen
@@ -1195,8 +1176,7 @@ In diesem Programm sind die Prüfbedingungen sowie die Annahme- und
 Ablehnungskriterien festzulegen. Die Ist-Werte der wesentlichen Abmessungen und der Eigenschaften der Ausgangswerkstoffe der Druckgeräte sind
 vor der Prüfung festzustellen.
 Während der Prüfungen müssen erforderlichenfalls die kritischen Bereiche
-des Druckgerätes mittels geeigneter Instrumente, mit denen sich Verformungen und Spannungen hinreichend genau messen lassen, beobachtet werden
-können.
+des Druckgerätes mittels geeigneter Instrumente, mit denen sich Verformungen und Spannungen hinreichend genau messen lassen, beobachtet werden können.
 Das Prüfprogramm muss Folgendes umfassen:
 a. Eine Druckfestigkeitsprüfung, durch die überprüft werden soll, dass bei
 einem Druck mit einer gegenüber dem maximal zulässigen Druck festgelegten Sicherheitsmarge das Gerät keine signifikante Undichtigkeit
@@ -1210,13 +1190,13 @@ b. Bei Kriech- oder Ermüdungsrisiko: geeignete Prüfungen, die entsprechend den
 Betriebsdauer bei bestimmten Temperaturen, Zahl der Zyklen bei
 bestimmten Spannungswerten usw.) festgelegt werden.
 
-19
+18
 
-819.121
-
-Unfallbekämpfung
+Druckgeräteverordnung
 
 c.
+
+819.121
 
 Falls erforderlich: ergänzende Prüfungen hinsichtlich weiterer besonderer Einwirkungen gemäss Ziffer 2.2.1, wie Korrosion, aggressive Einwirkungen von aussen usw.
 
@@ -1271,13 +1251,13 @@ c. der Inhaltsstoff den Werkstoff, aus dem das Druckgerät hergestellt ist,
 erwiesenermassen nicht angreift und nach vernünftigem Ermessen auch
 kein anderer interner Schädigungsprozess vorhersehbar ist.
 
-20
+19
 
-Druckgeräteverordnung
+819.121
 
 2.5
 
-819.121
+Unfallbekämpfung
 
 Entleerungs- und Entlüftungsmöglichkeiten
 Es müssen, falls erforderlich, geeignete Vorrichtungen zur Entleerung und
@@ -1322,16 +1302,17 @@ auf folgende Gefahren zu achten:
 
 2.9.1
 
+20
+
 beim Füllen:
 a. Überfüllen oder zu hoher Druck, insbesondere im Hinblick auf den Füllungsgrad und den Dampfdruck bei der Bezugstemperatur;
 b. Instabilität des Druckgerätes.
 
-21
+Druckgeräteverordnung
 
-819.121
 2.9.2
 
-Unfallbekämpfung
+819.121
 
 beim Entleeren:
 unkontrolliertes Freisetzen des unter Druck stehenden Fluids;
@@ -1373,14 +1354,13 @@ Einrichtungen zur Druckbegrenzung sind so auszulegen, dass der Druck
 nicht betriebsmässig den maximal zulässigen Druck PS überschreitet; eine
 kurzzeitige Drucküberschreitung ist jedoch im Einklang mit Ziffer 6.3,
 sofern diese anwendbar ist, zulässig.
-
-22
-
-Druckgeräteverordnung
+2.11.3 Einrichtungen zur Temperaturüberwachung
+21
 
 819.121
 
-2.11.3 Einrichtungen zur Temperaturüberwachung
+Unfallbekämpfung
+
 Einrichtungen zur Temperaturüberwachung müssen über eine sicherheitstechnisch angemessene und auf die Messaufgabe abgestimmte Ansprechzeit
 verfügen.
 2.12
@@ -1424,15 +1404,15 @@ Kategorien II, III und IV von einer zuständigen unabhängigen Stelle vorgenomme
 Artikel 16 Absatz 1)um
 a. eine Konformitätsbewertungsstelle;
 b. eine Prüfstelle.
+Zur Erteilung dieser Zulassungen führt die genannte unabhängige Stelle die
+in den entsprechenden technischen Normen nach Artikel 6 vorgesehenen
 
-23
+22
+
+Druckgeräteverordnung
 
 819.121
 
-Unfallbekämpfung
-
-Zur Erteilung dieser Zulassungen führt die genannte unabhängige Stelle die
-in den entsprechenden technischen Normen nach Artikel 6 vorgesehenen
 Untersuchungen und Prüfungen oder gleichwertige Untersuchungen und
 Prüfungen durch oder lässt diese durchführen.
 3.1.3
@@ -1460,11 +1440,12 @@ zur Endabnahme des hergestellten Druckgerätes identifizieren zu können.
 3.2
 
 Abnahme
-Die Abnahme der Druckgeräte umfasst folgende Prüfungen:
 
 3.2.1
 
 Schlussprüfung
+
+Die Abnahme der Druckgeräte umfasst folgende Prüfungen:
 Druckgeräte müssen einer Schlussprüfung unterzogen werden, bei der durch
 Sichtprüfung und Kontrolle der zugehörigen Unterlagen zu überprüfen ist,
 ob die Anforderungen dieser Verordnung erfüllt sind. Hierbei können Prüfungen, die während der Fertigung durchgeführt worden sind, berücksichtigt
@@ -1472,7 +1453,6 @@ werden. Soweit von der Sicherheit her erforderlich, wird die Schlussprüfung
 innen und aussen an allen Teilen des Gerätes, gegebenenfalls während des
 Fertigungsprozesses (z. B. falls bei der Schlussprüfung nicht mehr zu
 besichtigen), durchgeführt.
-
 3.2.2
 
 Druckprüfung
@@ -1482,16 +1462,15 @@ Für serienmässig hergestellte Geräte der Kategorie I kann diese Prüfung auf
 statistischer Grundlage durchgeführt werden.
 Ist der hydrostatische Druckversuch nachteilig oder nicht durchführbar, so
 können andere Prüfungen, die sich als wirksam erwiesen haben, durchgeführt werden. Für andere Prüfungen als den hydrostatischen Druckversuch
-
-24
-
-Druckgeräteverordnung
-
-819.121
-
 müssen zuvor zusätzliche Massnahmen, wie zerstörungsfreie Prüfungen oder
 andere gleichwertige Verfahren, angewandt werden.
+
+23
+
+819.121
 3.2.3
+
+Unfallbekämpfung
 
 Prüfung der Sicherheitseinrichtungen
 Bei Baugruppen umfasst die Abnahme auch eine Prüfung der Ausrüstungsteile mit Sicherheitsfunktion. Dabei wird überprüft, ob die Anforderungen
@@ -1540,17 +1519,18 @@ denen auf Fälle unsachgemässer Verwendung hingewiesen wird, die erfahrungsgem�
 Die erforderlichen Angaben sind auf dem Druckgerät oder einem an ihm fest
 angebrachten Typenschild zu machen. Dabei gelten folgende Ausnahmen:
 a. Eine wiederholte Kennzeichnung von Einzelteilen, beispielsweise von
-Rohrteilen, die für dieselbe Baugruppe bestimmt sind, kann gegebenenfalls durch Verwendung einer entsprechenden Dokumentation vermie25
+Rohrteilen, die für dieselbe Baugruppe bestimmt sind, kann gegebenenfalls durch Verwendung einer entsprechenden Dokumentation vermieden werden. Dies gilt für alle Kennzeichnungen und Etikettierungen
+nach diesem Anhang.
 
-819.121
+24
+
+Druckgeräteverordnung
 
 b.
 c.
 
-Unfallbekämpfung
+819.121
 
-den werden. Dies gilt für alle Kennzeichnungen und Etikettierungen
-nach diesem Anhang.
 Ist das Druckgerät zu klein (z.B. Ausrüstungsteile), so können die unter
 Ziffer 3.3.2 aufgeführten Angaben auf einem am Druckgerät befestigten
 Etikett gemacht werden.
@@ -1605,18 +1585,18 @@ Bestimmungen nach Ziffer 6.5 entsprechen. Insbesondere müssen die Werkstoffe so
 kommt; muss aus bestimmten Gründen ein spröder Werkstoff verwendet
 werden, so sind entsprechende Massnahmen zu treffen.
 
-26
-
-Druckgeräteverordnung
-
-819.121
-
 4.1.2
 
 Sie müssen gegen die im Druckgerät geführten Fluide in ausreichendem
 Masse chemisch beständig sein; die für die Betriebssicherheit erforderlichen
-chemischen und physikalischen Eigenschaften dürfen während der vorgesehenen Lebensdauer nicht wesentlich beeinträchtigt werden.
 
+25
+
+819.121
+
+Unfallbekämpfung
+
+chemischen und physikalischen Eigenschaften dürfen während der vorgesehenen Lebensdauer nicht wesentlich beeinträchtigt werden.
 4.1.3
 
 Sie dürfen durch Alterung nicht wesentlich beeinträchtigt werden.
@@ -1675,16 +1655,16 @@ niedergelassenen zuständigen Stelle zertifiziertes Qualitätsmanagementsystem a
 unterzogen wurde, so wird davon ausgegangen, dass die vom Hersteller ausgestellten Bescheinigungen den Nachweis der Übereinstimmung mit den
 entsprechenden Anforderungen der Ziffer 4.3 bieten.
 
-27
-
-819.121
-
 5
-
-Unfallbekämpfung
 
 Spezifische Anforderungen für bestimmte Druckgeräte
 Für die unter die Ziffern 5.1 und 5.2 fallenden Druckgeräte gelten die nachstehenden Anforderungen zusätzlich zu den Anforderungen nach den Ziffern 1–4.
+
+26
+
+Druckgeräteverordnung
+
+819.121
 
 5.1
 
@@ -1694,8 +1674,9 @@ nach Artikel 5 Absatz 2 Buchstaben a–e, h und i
 5.1.1
 
 Die nachstehenden zusätzlichen Anforderungen gelten, sofern diese Druckgeräte Teil sind von:
-a. Dampf- und Heisswassererzeugern nach Artikel 5 Absatz 2 Buchstabe c, wie z.B. befeuerte Dampf- und Heisswasserkessel, Überhitzer und
-Zwischenüberhitzer, Abhitzekessel, Abfallverbrennungskessel, elektrisch beheizte Kessel oder Elektrodenkessel und Dampfdrucktöpfe,
+a. Dampf- und Heisswassererzeugern nach Artikel 5 Absatz 2 Buchstabe c, wie z.B. befeuerte Dampf- und Heisswasserkessel, Überhitzer
+und Zwischenüberhitzer, Abhitzekessel, Abfallverbrennungskessel,
+elektrisch beheizte Kessel oder Elektrodenkessel und Dampfdrucktöpfe,
 zusammen mit ihren Ausrüstungsteilen und gegebenenfalls ihren Systemen zur Speisewasserbehandlung und zur Brennstoffzufuhr;
 b. Prozessheizgeräten für andere Medien als Dampf und Heisswasser nach
 Artikel 5 Absatz 2 Buchstaben a und b, wie z. B. Erhitzer für chemische
@@ -1706,8 +1687,8 @@ und ähnliche Prozesse sowie Druckgeräte für die Nahrungsmittelindustrie.
 Diese Druckgeräte sind so zu berechnen, auszulegen und zu bauen, dass das
 Risiko eines signifikanten Versagens druckhaltender Teile auf Grund von
 Überhitzung vermieden oder minimiert wird. Insbesondere muss gegebenenfalls sichergestellt werden, dass:
-a. geeignete Schutzvorrichtungen vorgesehen werden, damit Betriebsparameter wie die Wärmezufuhr, die Wärmeabgabe und, wo zutreffend,
-der Flüssigkeitsstand begrenzt werden können, um das Risiko einer örtlichen oder generellen Überhitzung zu vermeiden;
+a. geeignete Schutzvorrichtungen vorgesehen werden, damit Betriebsparameter wie die Wärmezufuhr, die Wärmeabgabe und, wo zutreffend, der
+Flüssigkeitsstand begrenzt werden können, um das Risiko einer örtlichen oder generellen Überhitzung zu vermeiden;
 b. falls erforderlich, Probenentnahmestellen vorgesehen werden, damit die
 Eigenschaften der Fluide bewertet werden können, um Risiken im
 Zusammenhang mit Ablagerungen oder Korrosion zu vermeiden;
@@ -1725,12 +1706,13 @@ Rohrleitungen nach Artikel 5 Absatz 2 Buchstaben d und e
 Durch Auslegung und Bau muss Folgendes sichergestellt sein:
 a. Der Gefahr einer Überbeanspruchung durch unzulässige Bewegung
 oder übermässige Kräfte z. B. an Flanschen, Verbindungen, Kompensatoren oder Schlauchleitungen ist durch Unterstützung, Befestigung,
+Verankerung, Ausrichtung oder Vorspannung in geeigneter Weise vorzubeugen.
+b. Falls sich im Innern von Rohrleitungen für gasförmige Fluide Kondensflüssigkeit bilden kann, sind Einrichtungen zur Entwässerung bzw. zur
+Entfernung von Ablagerungen aus tiefliegenden Bereichen vorzusehen,
 
-28
+27
 
-Druckgeräteverordnung
-
-b.
+819.121
 
 c.
 d.
@@ -1741,11 +1723,8 @@ g.
 
 6
 
-819.121
+Unfallbekämpfung
 
-Verankerung, Ausrichtung oder Vorspannung in geeigneter Weise vorzubeugen.
-Falls sich im Innern von Rohrleitungen für gasförmige Fluide Kondensflüssigkeit bilden kann, sind Einrichtungen zur Entwässerung bzw. zur
-Entfernung von Ablagerungen aus tiefliegenden Bereichen vorzusehen,
 um Schäden auf Grund von Wasserschlag oder Korrosion zu vermeiden.
 Die Möglichkeit von Schäden durch Turbulenzen oder Wirbelbildung
 ist gebührend zu berücksichtigen. Dabei gelten die entsprechenden
@@ -1790,20 +1769,25 @@ c. Rm,t bezeichnet die Zugfestigkeit bei Berechnungstemperatur.
 Die zulässige allgemeine Membranspannung darf bei überwiegend statischen Belastungen und bei Temperaturen ausserhalb des Bereichs, in dem
 Kriechphänomene signifikant sind, je nach verwendetem Werkstoff den
 jeweils niedrigeren der folgenden Werte nicht überschreiten:
-29
+a. ferritischer Stahl, einschliesslich normalgeglühter (normalisierend
+gewalzter) Stahl und mit Ausnahme von Feinkornstahl und Stahl mit
+besonderer Wärmebehandlung: 2/3 von Re,t und 5/12 von Rm,20;
+b. austenitischer Stahl:
+– wenn die Bruchdehnung über 30 % beträgt: 5/6 von Re,t
+
+28
+
+Druckgeräteverordnung
 
 819.121
 
-Unfallbekämpfung
+–
 
-a.
+c.
+d.
+e.
 
-ferritischer Stahl, einschliesslich normalgeglühter (normalisierend
-gewalzter) Stahl und mit Ausnahme von Feinkornstahl und Stahl mit
-besonderer Wärmebehandlung: 2/3 von Re,t und 5/12 von Rm,20;
-austenitischer Stahl:
-– wenn die Bruchdehnung über 30 % beträgt: 5/6 von Re,t
-– oder alternativ hierzu, wenn die Bruchdehnung über 35 % beträgt:
+oder alternativ hierzu, wenn die Bruchdehnung über 35 % beträgt:
 5/6 von Re,t und 1/3 von Rm,t
 unlegierter und niedriglegierter Stahlguss: 10/19 von Re,t und 1/3 von
 Rm,20;
@@ -1811,11 +1795,6 @@ Aluminium: 2/3 von Re,t;
 nicht aushärtbare Aluminiumlegierungen: 2/3 von Re,t und 5/12 von
 Rm,20.
 
-b.
-
-c.
-d.
-e.
 6.2
 
 Verbindungskoeffizienten
@@ -1862,11 +1841,11 @@ Bruchdehnung im normgemäss durchgeführten Zugversuch mindestens
 von höchstens 20 °C, jedoch höchstens bei der vorgesehenen tiefsten
 Betriebstemperatur, mindestens 27 J beträgt.
 
-30
+29
 
 819.121
 
-Druckgeräteverordnung
+Unfallbekämpfung
 
 Anhang 2
 (Art. 5 Abs. 2)
@@ -1898,11 +1877,11 @@ Mit den Abgrenzungskurven in den nachstehenden Konformitätsbewertungsdiagrammen
 
 Diagramm 1 für Behälter nach Artikel 5 Absatz 2 Buchstabe a Ziffer 1
 
-31
+30
 
 819.121
 
-Unfallbekämpfung
+Druckgeräteverordnung
 
 PS
 (bar)
@@ -1930,9 +1909,8 @@ x
 =
 PS
 V
-0
 x
-5
+50
 = 5
 PS
 V
@@ -1980,11 +1958,11 @@ unter die Kategorie I oder II fallen, sind in die Kategorie III einzustufen.
 Diagramm 2 für Behälter nach Artikel 5 Absatz 2 Buchstabe a Ziffer 2 und
 Buchstabe i
 
-32
+31
 
 819.121
 
-Druckgeräteverordnung
+Unfallbekämpfung
 
 PS
 (bar)
@@ -2081,11 +2059,11 @@ Volumen
 
 Ausnahme: Tragbare Feuerlöscher und Flaschen für Atemschutzgeräte sind mindestens in die Kategorie III einzustufen.
 
-33
+32
 
 819.121
 
-Unfallbekämpfung
+Druckgeräteverordnung
 
 Diagramm 3 für Behälter nach Artikel 5 Absatz 2 Buchstabe b Ziffer 1
 
@@ -2127,8 +2105,6 @@ PS = 0.5 bar
 0,1
 0,1
 
-34
-
 1
 
 10
@@ -2142,9 +2118,11 @@ PS = 0.5 bar
 Volumen
 (L)
 
+33
+
 819.121
 
-Druckgeräteverordnung
+Unfallbekämpfung
 
 Diagramm 4 für Behälter nach Artikel 5 Absatz 2 Buchstabe b Ziffer 2
 
@@ -2204,14 +2182,15 @@ PS = 0.5 bar
 Volumen
 (L)
 
-Baugruppen für die Erzeugung von Warmwasser nach Artikel 5 Absatz 2 Buchstabe f und Artikel 10 müssen entweder einer Entwurfsprüfung (Modul B1) im Hinblick auf ihre Konformität mit den grundlegenden Anforderungen nach Anhang 1
-Ziffern 2.10, 2.11, 3.4, 5.1 Buchstaben a und d oder einer umfassenden Qualitätssicherung (Modul H) unterzogen werden.
+Baugruppen für die Erzeugung von Warmwasser nach Artikel 5 Absatz 2 Buchstabe f und Artikel 10 müssen entweder einer Entwurfsprüfung (Modul B1) im
+Hinblick auf ihre Konformität mit den grundlegenden Anforderungen nach Anhang
+1 Ziffern 2.10, 2.11, 3.4, 5.1 Buchstaben a und d oder einer umfassenden Qualitätssicherung (Modul H) unterzogen werden.
 
-35
+34
 
 819.121
 
-Unfallbekämpfung
+Druckgeräteverordnung
 
 Diagramm 5 für Druckgeräte nach Artikel 5 Absatz 2 Buchstaben c und h
 
@@ -2290,11 +2269,11 @@ Volumen
 
 Ausnahme: Schnellkochtöpfe unterliegen einer Entwurfskontrolle nach einem mindestens einem der Module der Kategorie III entsprechenden Prüfverfahren.
 
-36
+35
 
 819.121
 
-Druckgeräteverordnung
+Unfallbekämpfung
 
 Diagramm 6 für Rohrleitungen nach Artikel 5 Absatz 2 Buchstabe d Ziffer 1
 
@@ -2313,6 +2292,8 @@ III
 
 II
 100
+
+N
 
 =
 
@@ -2340,7 +2321,6 @@ PS
 
 PS
 xD
-N
 
 1
 
@@ -2366,11 +2346,11 @@ DN
 Ausnahme: Rohrleitungen, die für instabile Gase bestimmt sind und nach diesem
 Diagramm unter die Kategorie I oder II fallen, sind in die Kategorie III einzustufen.
 
-37
+36
 
 819.121
 
-Unfallbekämpfung
+Druckgeräteverordnung
 
 Diagramm 7 für Rohrleitungen nach Artikel 5 Absatz 2 Buchstabe d Ziffer 2
 
@@ -2404,8 +2384,7 @@ D
 = 50
 N 3
 D =
-x N
-D
+x DN
 PS x
 PS
 00
@@ -2435,14 +2414,13 @@ DN
 
 10000
 
-Ausnahme: Rohrleitungen, die Fluide mit Temperaturen von mehr als 350 °C enthalten und nach diesem Diagramm unter die Kategorie II fallen, sind in die Kategorie
-III einzustufen.
+Ausnahme: Rohrleitungen, die Fluide mit Temperaturen von mehr als 350 °C enthalten und nach diesem Diagramm unter die Kategorie II fallen, sind in die Kategorie III einzustufen.
 
-38
+37
 
 819.121
 
-Druckgeräteverordnung
+Unfallbekämpfung
 
 Diagramm 8 für Rohrleitungen nach Artikel 5 Absatz 2 Buchstabe e Ziffer 1
 
@@ -2484,6 +2462,8 @@ PS = 0,5 bar
 0,1
 0,1
 
+38
+
 1
 
 10
@@ -2496,11 +2476,9 @@ PS = 0,5 bar
 
 DN
 
-39
-
 819.121
 
-Unfallbekämpfung
+Druckgeräteverordnung
 
 Diagramm 9 für Rohrleitungen nach Artikel 5 Absatz 2 Buchstabe e Ziffer 2
 
@@ -2530,9 +2508,8 @@ DN
 
 10
 
-0
 50
-0
+00
 
 1
 PS = 0.5 bar
@@ -2540,8 +2517,6 @@ PS = 0.5 bar
 
 0,1
 0,1
-
-40
 
 1
 
@@ -2555,9 +2530,12 @@ PS = 0.5 bar
 
 DN
 
-Druckgeräteverordnung
+39
 
 819.121
+
+Unfallbekämpfung
+
 Anhang 3
 (Art. 9 Abs. 1)
 
@@ -2605,11 +2583,11 @@ Der Hersteller oder der Inverkehrbringer bewahrt zusammen mit den technischen Un
 Der Hersteller trifft alle erforderlichen Massnahmen, damit das Fertigungsverfahren die Übereinstimmung der gefertigten Druckgeräte mit den in Ziffer 2 genannten technischen Unterlagen und mit den für sie geltenden
 Anforderungen dieser Verordnung gewährleistet.
 
-41
+40
+
+Druckgeräteverordnung
 
 819.121
-
-Unfallbekämpfung
 
 Modul A1
 (Interne Fertigungskontrolle mit Überwachung der Abnahme)
@@ -2655,11 +2633,11 @@ Ein Baumuster kann für mehrere Versionen eines Druckgerätes verwendet
 werden, sofern die Unterschiede zwischen den verschiedenen Versionen das
 Sicherheitsniveau nicht beeinträchtigen.
 
-42
-
-Druckgeräteverordnung
+41
 
 819.121
+
+Unfallbekämpfung
 
 3
 
@@ -2708,11 +2686,12 @@ Sie führt die entsprechenden Untersuchungen und erforderlichen Prüfungen
 durch oder lässt sie durchführen, um festzustellen, ob die vom Hersteller
 gewählten Lösungen die grundlegenden Anforderungen der Verordnung
 erfüllen, sofern die in Artikel 6 genannten Normen nicht angewandt wurden.
-43
+
+42
+
+Druckgeräteverordnung
 
 819.121
-
-Unfallbekämpfung
 
 4.4
 
@@ -2764,11 +2743,11 @@ Verfügung gehalten.
 Der Hersteller oder der Inverkehrbringer bewahrt zusammen mit den technischen Unterlagen eine Kopie der Baumusterprüfbescheinigung und ihrer
 Ergänzungen nach Herstellung des letzten Druckgerätes zehn Jahre lang auf.
 
-44
-
-Druckgeräteverordnung
+43
 
 819.121
+
+Unfallbekämpfung
 
 Ist der Hersteller nicht in der Schweiz ansässig, so fällt diese Verpflichtung
 zur Bereithaltung der technischen Unterlagen der Person zu, die für das
@@ -2796,6 +2775,8 @@ sofern die Unterschiede zwischen den verschiedenen Versionen das Sicherheitsnive
 
 3
 
+44
+
 Die technischen Unterlagen müssen eine Bewertung der Übereinstimmung
 des Druckgerätes mit den für es geltenden Anforderungen der Verordnung
 ermöglichen. Soweit es für die Bewertung erforderlich ist, müssen sie Entwurf, Fertigung und Funktionsweise des Druckgerätes abdecken und Folgendes enthalten:
@@ -2812,13 +2793,13 @@ e. die erforderlichen Nachweise der Eignung der für den Entwurf gewählten Lös
 Normen nicht vollständig angewandt wurden; dieser Nachweis schliesst
 die Ergebnisse von Prüfungen ein, die in geeigneten Laboratorien des
 Herstellers oder in seinem Auftrag durchgeführt wurden;
-45
 
-819.121
+Druckgeräteverordnung
+
 f.
 g.
 
-Unfallbekämpfung
+819.121
 
 die Ergebnisse der Konstruktionsberechnungen, Prüfungen usw.;
 Angaben zu den erforderlichen Qualifikationen oder Zulassungen nach
@@ -2863,18 +2844,16 @@ in der Schweiz ansässigen Vertreter eine Entwurfsprüfbescheinigung auszustelle
 
 6
 
-46
-
 Der Antragsteller unterrichtet die Konformitätsbewertungsstelle, der die
 technischen Unterlagen zur Entwurfsprüfbescheinigung vorliegen, über alle
 Änderungen an dem zugelassenen Entwurf, die einer neuen Zulassung
-
-Druckgeräteverordnung
+45
 
 819.121
 
-bedürfen, soweit diese Änderungen die Übereinstimmung mit den grundlegenden Anforderungen oder den vorgeschriebenen Bedingungen für die
-Benutzung des Druckgerätes beeinträchtigen können. Diese neue Zulassung
+Unfallbekämpfung
+
+bedürfen, soweit diese Änderungen die Übereinstimmung mit den grundlegenden Anforderungen oder den vorgeschriebenen Bedingungen für die Benutzung des Druckgerätes beeinträchtigen können. Diese neue Zulassung
 wird in Form einer Ergänzung der ursprünglichen Entwurfsprüfbescheinigung erteilt.
 7
 
@@ -2918,12 +2897,13 @@ Ist der Hersteller nicht in der Schweiz ansässig, so fällt diese Verpflichtung
 zur Bereithaltung der technischen Unterlagen der Person zu, die für das
 Inverkehrbringen verantwortlich ist.
 
-47
+46
 
-819.121
+Druckgeräteverordnung
+
 4
 
-Unfallbekämpfung
+819.121
 
 Die Abnahme unterliegt einer Überwachung in Form unangemeldeter Besuche durch die vom Hersteller ausgewählte Konformitätsbewertungsstelle.
 Bei diesen Besuchen muss die Konformitätsbewertungsstelle:
@@ -2967,17 +2947,16 @@ Kopie der Baumusterprüfbescheinigung oder der Entwurfsprüfbescheinigung.
 3.2
 
 Das Qualitätssicherungssystem muss die Übereinstimmung der Druckgeräte
-mit der in der Baumusterprüfbescheinigung oder der Entwurfsprüfbescheinigung beschriebenen Bauart und mit den für sie geltenden Anforderungen der
-Verordnung gewährleisten.
+mit der in der Baumusterprüfbescheinigung oder der Entwurfsprüfbescheinigung beschriebenen Bauart und mit den für sie geltenden Anforderungen
+der Verordnung gewährleisten.
 Alle vom Hersteller berücksichtigten Grundlagen, Anforderungen und
 Vorschriften sind systematisch und ordnungsgemäss in Form schriftlicher
 Massnahmen, Verfahren und Anweisungen zusammenzustellen. Diese
-
-48
-
-Druckgeräteverordnung
+47
 
 819.121
+
+Unfallbekämpfung
 
 Unterlagen über das Qualitätssicherungssystem sollen sicherstellen, dass die
 Qualitätssicherungsprogramme, -pläne, -handbücher und -berichte einheitlich ausgelegt werden. Sie müssen insbesondere eine angemessene
@@ -3017,11 +2996,11 @@ erforderlich ist.
 Sie teilt ihre Entscheidung dem Hersteller mit. Die Mitteilung enthält die
 Ergebnisse der Prüfung und eine Begründung der Entscheidung.
 
-49
+48
+
+Druckgeräteverordnung
 
 819.121
-
-Unfallbekämpfung
 
 4
 
@@ -3035,10 +3014,11 @@ erfüllt.
 
 4.2
 
-Der Hersteller gewährt der Konformitätsbewertungsstelle zu Inspektionszwecken Zugang zu den Herstellungs-, Abnahme-, Prüf- und Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur Verfügung. Hierzu
-gehören insbesondere:
+Der Hersteller gewährt der Konformitätsbewertungsstelle zu Inspektionszwecken Zugang zu den Herstellungs-, Abnahme-, Prüf- und Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur Verfügung.
+Hierzu gehören insbesondere:
 a. Unterlagen über das Qualitätssicherungssystem;
-b. Qualitätssicherungsunterlagen, wie Kontrollberichte, Prüf- und Eichdaten, Berichte über die Qualifikation der in diesem Bereich beschäftigten Mitarbeiter usw.
+b. Qualitätssicherungsunterlagen, wie Kontrollberichte, Prüf- und Eichdaten, Berichte über die Qualifikation der in diesem Bereich beschäftigten
+Mitarbeiter usw.
 
 4.3
 
@@ -3066,20 +3046,18 @@ einen Prüfbericht.
 
 5
 
-50
-
 Der Hersteller hält nach Herstellung des letzten Druckgerätes zehn Jahre
 lang folgende Unterlagen für die Kontrollorgane bereit:
 a. die Unterlagen gemäss Ziffer 3.1 Buchstabe b;
 b. die Aktualisierungen gemäss Ziffer 3.4 Absatz 2;
-c. die Entscheidungen und Berichte der Konformitätsbewertungsstelle
-gemäss den Ziffern 3.3 letzter Absatz, 3.4 letzter Absatz, 4.3 und 4.4.
+c. die Entscheidungen und Berichte der Konformitätsbewertungsstelle gemäss den Ziffern 3.3 letzter Absatz, 3.4 letzter Absatz, 4.3 und 4.4.
 
-Druckgeräteverordnung
-
-6
+49
 
 819.121
+6
+
+Unfallbekämpfung
 
 Jede Konformitätsbewertungsstelle übermittelt dem SECO zweckdienliche
 Informationen über die von ihr zurückgezogenen Zulassungen für Qualitätssicherungssysteme und – auf Anforderung – über die von ihr erteilten Zulassungen.
@@ -3091,7 +3069,8 @@ Modul D1 (Qualitätssicherung Produktion)
 1
 
 Dieses Modul beschreibt das Verfahren, bei dem der Hersteller sicherstellt
-und erklärt, dass die betreffenden Druckgeräte die für sie geltenden Anforderungen der Verordnung erfüllen. Der Hersteller stellt eine schriftliche Konformitätserklärung aus.
+und erklärt, dass die betreffenden Druckgeräte die für sie geltenden Anforderungen der Verordnung erfüllen. Der Hersteller stellt eine schriftliche
+Konformitätserklärung aus.
 
 2
 
@@ -3116,12 +3095,6 @@ f. Prüfberichte.
 Der Hersteller unterhält ein zugelassenes Qualitätssicherungssystem für die
 Herstellung, Endabnahme und andere Prüfungen gemäss Ziffer 4. Er unterliegt der Überwachung gemäss Ziffer 5.
 
-51
-
-819.121
-
-Unfallbekämpfung
-
 4
 
 Qualitätssicherungssystem
@@ -3130,10 +3103,19 @@ Qualitätssicherungssystem
 
 Der Hersteller beantragt bei einer Konformitätsbewertungsstelle seiner Wahl
 die Bewertung seines Qualitätssicherungssystems. Der Antrag enthält Folgendes:
-a. alle einschlägigen Angaben über die betreffenden Druckgeräte;
-b. die Unterlagen über das Qualitätssicherungssystem.
 
+50
+
+Druckgeräteverordnung
+
+a.
+b.
 4.2
+
+819.121
+
+alle einschlägigen Angaben über die betreffenden Druckgeräte;
+die Unterlagen über das Qualitätssicherungssystem.
 
 Das Qualitätssicherungssystem muss die Übereinstimmung der Druckgeräte
 mit den für sie geltenden Anforderungen der Verordnung gewährleisten.
@@ -3167,24 +3149,23 @@ der Bewertung der betreffenden Druckgerätetechnik verfügen. Das Bewertungsverf
 Die Entscheidung wird dem Hersteller mitgeteilt. Die Mitteilung enthält die
 Ergebnisse der Prüfung und eine Begründung der Entscheidung.
 
-52
-
-Druckgeräteverordnung
-
 4.4
-
-819.121
 
 Der Hersteller verpflichtet sich, die Verpflichtungen aus dem Qualitätssicherungssystem in seiner zugelassenen Form zu erfüllen und dafür zu sorgen,
 dass es stets sachgemäss und effizient funktioniert.
 Der Hersteller oder der Inverkehrbringer unterrichtet die Konformitätsbewertungsstelle, die das Qualitätssicherungssystem zugelassen hat, über
 alle geplanten Aktualisierungen des Qualitätssicherungssystems.
+51
+
+819.121
+
+Unfallbekämpfung
+
 Die Konformitätsbewertungsstelle prüft die geplanten Änderungen und
 entscheidet, ob das geänderte Qualitätssicherungssystem noch den in Ziffer 4.2 genannten Anforderungen entspricht oder ob eine erneute Bewertung
 erforderlich ist.
 Sie teilt ihre Entscheidung dem Hersteller mit. Die Mitteilung enthält die
 Ergebnisse der Prüfung und eine Begründung der Entscheidung.
-
 5
 
 Überwachung unter der Verantwortung der
@@ -3197,8 +3178,8 @@ erfüllt.
 
 5.2
 
-Der Hersteller gewährt der Konformitätsbewertungsstelle zu Inspektionszwecken Zugang zu den Herstellungs-, Abnahme-, Prüf- und Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur Verfügung. Hierzu
-gehören insbesondere:
+Der Hersteller gewährt der Konformitätsbewertungsstelle zu Inspektionszwecken Zugang zu den Herstellungs-, Abnahme-, Prüf- und Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur Verfügung.
+Hierzu gehören insbesondere:
 a. Unterlagen über das Qualitätssicherungssystem;
 b. Qualitätssicherungsunterlagen, wie Kontrollberichte, Prüf- und Eichdaten, Berichte über die Qualifikationen der in diesem Bereich beschäftigten Mitarbeiter usw.
 
@@ -3221,16 +3202,17 @@ c. erforderliche Verfolgung von Korrekturmassnahmen;
 d. gegebenenfalls an die Zulassung des Systems geknüpfte besondere
 Bedingungen;
 e. wesentliche Änderungen von Fertigungsorganisation, Fertigungskonzepten oder -techniken.
-53
-
-819.121
-
-Unfallbekämpfung
-
 Bei diesen Besuchen kann die Konformitätsbewertungsstelle bei Bedarf
 Prüfungen zur Kontrolle des ordnungsgemässen Funktionierens des Qualitätssicherungssystems durchführen oder durchführen lassen. Sie übergibt
 dem Hersteller einen Bericht über den Besuch und im Falle einer Prüfung
 einen Prüfbericht.
+
+52
+
+Druckgeräteverordnung
+
+819.121
+
 6
 
 Der Hersteller hält nach Herstellung des letzten Druckgerätes zehn Jahre
@@ -3238,8 +3220,7 @@ lang folgende Unterlagen für die Kontrollorgane bereit:
 a. die technischen Unterlagen gemäss Ziffer 2;
 b. die Unterlagen gemäss Ziffer 4.1 Buchstabe b;
 c. die Aktualisierungen gemäss Ziffer 4.4 Absatz 2;
-d. die Entscheidungen und Berichte der Konformitätsbewertungsstelle
-gemäss den Ziffern 4.3 letzter Absatz, 4.4 letzter Absatz, 5.3 und 5.4.
+d. die Entscheidungen und Berichte der Konformitätsbewertungsstelle gemäss den Ziffern 4.3 letzter Absatz, 4.4 letzter Absatz, 5.3 und 5.4.
 
 7
 
@@ -3276,12 +3257,6 @@ b. die Unterlagen über das Qualitätssicherungssystem;
 c. die technischen Unterlagen über das zugelassene Baumuster und eine
 Kopie der Baumusterprüfbescheinigung.
 
-54
-
-Druckgeräteverordnung
-
-819.121
-
 3.2
 
 Im Rahmen des Qualitätssicherungssystems wird jedes Druckgerät geprüft.
@@ -3290,7 +3265,13 @@ gleichwertige Prüfungen und insbesondere eine Abnahme nach Anhang 1
 Ziffer 3.2 durchgeführt, um die Übereinstimmung mit den massgeblichen
 Anforderungen der Verordnung zu gewährleisten. Alle vom Hersteller
 berücksichtigten Grundlagen, Anforderungen und Vorschriften sind systematisch und ordnungsgemäss in Form schriftlicher Massnahmen, Verfahren
-und Anweisungen zusammenzustellen. Diese Unterlagen über das Qualitätssicherungssystem sollen sicherstellen, dass die Qualitätssicherungsprogramme, -pläne, -handbücher und -berichte einheitlich ausgelegt werden. Sie
+und Anweisungen zusammenzustellen. Diese Unterlagen über das Qualitäts53
+
+819.121
+
+Unfallbekämpfung
+
+sicherungssystem sollen sicherstellen, dass die Qualitätssicherungsprogramme, -pläne, -handbücher und -berichte einheitlich ausgelegt werden. Sie
 müssen insbesondere eine angemessene Beschreibung folgender Punkte enthalten:
 a. Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und
 Befugnisse des Managements in Bezug auf die Druckgerätequalität;
@@ -3300,7 +3281,6 @@ d. Qualitätssicherungsunterlagen wie Kontrollberichte, Prüf- und Eichdaten, Be
 Bereich beschäftigten Mitarbeiter, insbesondere des für die Ausführung
 der dauerhaften Verbindungen und die zerstörungsfreien Prüfungen
 nach Anhang 1 Ziffern 3.1.2 und 3.1.3 zuständigen Personals.
-
 3.3
 
 Die Konformitätsbewertungsstelle bewertet das Qualitätssicherungssystem,
@@ -3322,23 +3302,22 @@ des Qualitätssicherungssystems.
 Die Konformitätsbewertungsstelle prüft die geplanten Änderungen und
 entscheidet, ob das geänderte Qualitätssicherungssystem noch den in Ziffer 3.2 genannten Anforderungen entspricht oder ob eine erneute Bewertung
 erforderlich ist.
-Sie teilt ihre Entscheidung dem Hersteller mit. Die Mitteilung enthält die
-Ergebnisse der Prüfung und eine Begründung der Entscheidung.
-55
-
-819.121
-
-Unfallbekämpfung
 
 4
-
-Überwachung unter der Verantwortung der
-Konformitätsbewertungsstelle
-
 4.1
 
+54
+
+Sie teilt ihre Entscheidung dem Hersteller mit. Die Mitteilung enthält die
+Ergebnisse der Prüfung und eine Begründung der Entscheidung.
+Überwachung unter der Verantwortung der
+Konformitätsbewertungsstelle
 Die Überwachung soll gewährleisten, dass der Hersteller die Verpflichtungen aus dem zugelassenen Qualitätssicherungssystem vorschriftsmässig
 erfüllt.
+
+Druckgeräteverordnung
+
+819.121
 
 4.2
 
@@ -3376,25 +3355,25 @@ Prüfbericht.
 
 5
 
-56
-
 Der Hersteller hält nach Herstellung des letzten Druckgerätes zehn Jahre
 lang folgende Unterlagen für die Kontrollorgane bereit:
 a. die Unterlagen gemäss Ziffer 3.1 Buchstabe b;
 b. die Aktualisierungen gemäss Ziffer 3.4 Absatz 2;
-c. die Entscheidungen und Berichte der Konformitätsbewertungsstelle
-gemäss den Ziffern 3.3 letzter Absatz, 3.4 letzter Absatz, 4.3 und 4.4.
-
-Druckgeräteverordnung
+c. die Entscheidungen und Berichte der Konformitätsbewertungsstelle gemäss den Ziffern 3.3 letzter Absatz, 3.4 letzter Absatz, 4.3 und 4.4.
 
 6
-
-819.121
 
 Jede Konformitätsbewertungsstelle übermittelt dem SECO zweckdienliche
 Informationen über die von ihr zurückgezogenen Zulassungen für Qualitätssicherungssysteme und – auf Anforderung – über die von ihr erteilten Zulassungen.
 Jede Konformitätsbewertungsstelle übermittelt darüber hinaus den übrigen
 Konformitätsbewertungsstellen zweckdienliche Informationen über die von
+
+55
+
+819.121
+
+Unfallbekämpfung
+
 ihr zurückgezogenen oder verweigerten Zulassungen für Qualitätssicherungssysteme.
 
 Modul E1 (Qualitätssicherung Produkt)
@@ -3428,12 +3407,6 @@ Der Hersteller unterhält ein zugelassenes Qualitätssicherungssystem für die
 Endabnahme der Druckgeräte und andere Prüfungen gemäss Ziffer 4. Er
 unterliegt der Überwachung gemäss Ziffer 5.
 
-57
-
-819.121
-
-Unfallbekämpfung
-
 4
 
 Qualitätssicherungssystem
@@ -3450,6 +3423,13 @@ b. die Unterlagen über das Qualitätssicherungssystem.
 Im Rahmen des Qualitätssicherungssystems wird jedes Druckgerät geprüft.
 Es werden Prüfungen gemäss der in Artikel 6 genannten Normen oder
 gleichwertige Prüfungen und insbesondere eine Abnahme nach Anhang 1
+
+56
+
+Druckgeräteverordnung
+
+819.121
+
 Ziffer 3.2 durchgeführt, um die Übereinstimmung mit den massgeblichen
 Anforderungen der Verordnung zu gewährleisten. Alle vom Hersteller
 berücksichtigten Grundlagen, Anforderungen und Vorschriften sind systematisch und ordnungsgemäss in Form schriftlicher Massnahmen, Verfahren
@@ -3464,7 +3444,6 @@ e. Qualitätssicherungsunterlagen wie Kontrollberichte, Prüf- und Eichdaten, Be
 Bereich beschäftigten Mitarbeiter, insbesondere des für die Ausführung
 der dauerhaften Verbindungen nach Anhang 1 Ziffer 3.1.2 zuständigen
 Personals.
-
 4.3
 
 Die Konformitätsbewertungsstelle bewertet das Qualitätssicherungssystem,
@@ -3478,16 +3457,9 @@ Ergebnisse der Prüfung und eine Begründung der Entscheidung.
 
 4.4
 
-58
-
 Der Hersteller verpflichtet sich, die Verpflichtungen aus dem zugelassenen
 Qualitätssicherungssystem zu erfüllen und dafür zu sorgen, dass es stets
 sachgemäss und effizient funktioniert.
-
-Druckgeräteverordnung
-
-819.121
-
 Der Hersteller oder der Inverkehrbringer unterrichtet die Konformitätsbewertungsstelle, die das Qualitätssicherungssystem zugelassen hat, über
 alle geplanten Aktualisierungen des Qualitätssicherungssystems.
 Die Konformitätsbewertungsstelle prüft die geplanten Änderungen und
@@ -3495,6 +3467,13 @@ entscheidet, ob das geänderte Qualitätssicherungssystem noch den in Ziffer 4.2
 erforderlich ist.
 Sie teilt ihre Entscheidung dem Hersteller mit. Die Mitteilung enthält die
 Ergebnisse der Prüfung und eine Begründung der Entscheidung.
+
+57
+
+819.121
+
+Unfallbekämpfung
+
 5
 
 Überwachung unter der Verantwortung der
@@ -3534,28 +3513,29 @@ c. erforderliche Verfolgung von Korrekturmassnahmen;
 d. gegebenenfalls an die Zulassung des Systems geknüpfte besondere
 Bedingungen;
 e. wesentliche Änderungen von Fertigungsorganisation, Fertigungskonzepten oder -techniken.
-
-59
-
-819.121
-
-Unfallbekämpfung
-
 Bei diesen Besuchen kann die Konformitätsbewertungsstelle bei Bedarf
 Prüfungen zur Kontrolle des ordnungsgemässen Funktionierens des Qualitätssicherungssystems vornehmen oder vornehmen lassen. Sie übergibt dem
 Hersteller einen Bericht über den Besuch und im Falle einer Prüfung einen
 Prüfbericht.
+
 6
+
+58
 
 Der Hersteller hält nach Herstellung des letzten Druckgerätes zehn Jahre
 lang folgende Unterlagen für die Kontrollorgane bereit:
 a. die technischen Unterlagen gemäss Ziffer 2;
 b. die Unterlagen gemäss Ziffer 4.1 Buchstabe b;
 c. die Aktualisierungen gemäss Ziffer 4.4 Absatz 2;
-d. die Entscheidungen und Berichte der Konformitätsbewertungsstelle
-gemäss den Ziffern 4.3 letzter Absatz, 4.4 letzter Absatz, 5.3 und 5.4.
 
+Druckgeräteverordnung
+
+d.
 7
+
+819.121
+
+die Entscheidungen und Berichte der Konformitätsbewertungsstelle gemäss den Ziffern 4.3 letzter Absatz, 4.4 letzter Absatz, 5.3 und 5.4.
 
 Jede Konformitätsbewertungsstelle übermittelt dem SECO zweckdienliche
 Informationen über die von ihr zurückgezogenen Zulassungen für Qualitätssicherungssysteme und – auf Anforderung – über die von ihr erteilten Zulassungen.
@@ -3567,8 +3547,8 @@ Modul F (Prüfung der Produkte)
 1
 
 Dieses Modul beschreibt das Verfahren, bei dem der Hersteller sicherstellt
-und erklärt, dass die Druckgeräte, die den Bestimmungen von Ziffer 3 unterliegen, die für sie geltenden Anforderungen dieser Verordnung erfüllen und
-der in folgenden Unterlagen beschriebenen Bauart entsprechen:
+und erklärt, dass die Druckgeräte, die den Bestimmungen von Ziffer 3 unterliegen, die für sie geltenden Anforderungen dieser Verordnung erfüllen
+und der in folgenden Unterlagen beschriebenen Bauart entsprechen:
 a. Baumusterprüfbescheinigung; oder
 b. Entwurfsprüfbescheinigung.
 
@@ -3586,12 +3566,6 @@ Die Konformitätsbewertungsstelle nimmt die entsprechenden Untersuchungen und Pr
 entsprechenden Anforderungen dieser Verordnung zu überprüfen.
 Der Hersteller oder der Inverkehrbringer bewahrt eine Kopie der Konformitätserklärung nach Herstellung des letzten Druckgerätes zehn Jahre lang auf.
 
-60
-
-Druckgeräteverordnung
-
-819.121
-
 4
 
 Kontrolle und Erprobung jedes einzelnen Druckgerätes
@@ -3602,9 +3576,17 @@ Alle Druckgeräte werden einzeln geprüft und dabei entsprechenden Kontrollen un
 Normen vorgesehen sind, oder gleichwertigen Untersuchungen und Prüfungen unterzogen, um ihre Übereinstimmung mit der Bauart und mit den für
 sie geltenden Anforderungen dieser Verordnung zu überprüfen. Die Konformitätsbewertungsstelle hat dabei insbesondere folgende Aufgaben:
 a. Sie überprüft, ob das Personal für die Ausführung der dauerhaften Verbindungen und die zerstörungsfreien Prüfungen gemäss Anhang 1 Ziffern 3.1.2 und 3.1.3 qualifiziert oder zugelassen ist.
-b. Sie überprüft die vom Werkstoffhersteller gemäss Anhang 1 Ziffer 4.3
+59
+
+819.121
+b.
+c.
+
+Unfallbekämpfung
+
+Sie überprüft die vom Werkstoffhersteller gemäss Anhang 1 Ziffer 4.3
 ausgestellte Bescheinigung.
-c. Sie führt die Endabnahme und die Prüfungen gemäss Anhang 1 Ziffer 3.2 durch oder lässt sie durchführen und prüft die etwaigen Sicherheitseinrichtungen.
+Sie führt die Endabnahme und die Prüfungen gemäss Anhang 1 Ziffer 3.2 durch oder lässt sie durchführen und prüft die etwaigen Sicherheitseinrichtungen.
 
 4.2
 
@@ -3639,32 +3621,26 @@ Druckgerätes abdecken.
 Die technischen Unterlagen müssen Folgendes enthalten:
 a. eine allgemeine Beschreibung des Druckgerätes;
 b. Entwürfe, Fertigungszeichnungen und -pläne von Bauteilen, Unterbaugruppen, Schaltkreisen usw.;
-
-61
-
-819.121
-
-Unfallbekämpfung
-
-c.
-
-Beschreibungen und Erläuterungen, die zum Verständnis der genannten
+c. Beschreibungen und Erläuterungen, die zum Verständnis der genannten
 Zeichnungen und Pläne sowie der Funktionsweise des Druckgerätes
 erforderlich sind;
-eine Liste der in Artikel 6 genannten, ganz oder teilweise angewandten
+d. eine Liste der in Artikel 6 genannten, ganz oder teilweise angewandten
 Normen sowie eine Beschreibung der zur Erfüllung der grundlegenden
 Anforderungen der Verordnung gewählten Lösungen, soweit die in
 Artikel 6 genannten Normen nicht angewandt worden sind;
-die Ergebnisse der Konstruktionsberechnungen, Prüfungen usw.;
-Prüfberichte;
+e. die Ergebnisse der Konstruktionsberechnungen, Prüfungen usw.;
+f. Prüfberichte;
+
+60
+
+Druckgeräteverordnung
+
+g.
+
+819.121
+
 angemessene Einzelangaben zur Zulassung der Fertigungs- und Kontrollverfahren und zur Qualifikation oder Zulassung des betreffenden
 Personals gemäss Anhang 1 Ziffern 3.1.2 und 3.1.3.
-
-d.
-
-e.
-f.
-g.
 
 4
 
@@ -3685,18 +3661,12 @@ sie vornehmen und prüft die etwaigen Sicherheitseinrichtungen.
 
 4.1
 
-Die Konformitätsbewertungsstelle bringt an den Druckgeräten ihre Kennnummer an oder lässt diese anbringen und stellt eine Konformitätsbescheinigung über die vorgenommenen Prüfungen aus. Diese Bescheinigung ist zehn
-Jahre lang aufzubewahren.
+Die Konformitätsbewertungsstelle bringt an den Druckgeräten ihre Kennnummer an oder lässt diese anbringen und stellt eine Konformitätsbescheinigung über die vorgenommenen Prüfungen aus. Diese Bescheinigung
+ist zehn Jahre lang aufzubewahren.
 
 4.2
 
 Der Hersteller oder der Inverkehrbringer muss auf Verlangen die Konformitätserklärung und die Konformitätsbescheinigung der Konformitätsbewertungsstelle vorlegen können.
-
-62
-
-Druckgeräteverordnung
-
-819.121
 
 Modul H (Umfassende Qualitätssicherung)
 1
@@ -3710,6 +3680,12 @@ Konformitätserklärung aus.
 Der Hersteller unterhält ein zugelassenes Qualitätssicherungssystem für
 Entwurf, Herstellung, Endabnahme und andere Prüfungen gemäss Ziffer 3.
 Er unterliegt der Überwachung gemäss Ziffer 4.
+
+61
+
+819.121
+
+Unfallbekämpfung
 
 3
 
@@ -3747,24 +3723,19 @@ d. entsprechende Fertigungs-, Qualitätskontroll- und Qualitätssicherungstechni
 gemäss Anhang 1 Ziffer 3.2.2;
 e. vor, während und nach der Herstellung durchgeführte Untersuchungen
 und Prüfungen unter Angabe ihrer Häufigkeit;
-
-63
-
-819.121
-
-Unfallbekämpfung
-
-f.
-
-Qualitätssicherungsunterlagen, wie Kontrollberichte, Prüf- und Eichdaten, Berichte über die Qualifikation oder Zulassung der in diesem
+f. Qualitätssicherungsunterlagen, wie Kontrollberichte, Prüf- und Eichdaten, Berichte über die Qualifikation oder Zulassung der in diesem
 Bereich beschäftigten Mitarbeiter, insbesondere des für die Ausführung
 der dauerhaften Verbindungen und die zerstörungsfreien Prüfungen
 gemäss Anhang 1 Ziffern 3.1.2 und 3.1.3 zuständigen Personals;
-Mittel, mit denen die Erreichung der geforderten Qualität für den Entwurf und die Druckgeräte sowie die wirksame Arbeitsweise des Qualitätssicherungssystems überwacht werden können.
+g. Mittel, mit denen die Erreichung der geforderten Qualität für den Entwurf und die Druckgeräte sowie die wirksame Arbeitsweise des Qualitätssicherungssystems überwacht werden können.
 
-g.
+62
+
+Druckgeräteverordnung
 
 3.3
+
+819.121
 
 Die Konformitätsbewertungsstelle bewertet das Qualitätssicherungssystem,
 um festzustellen, ob es die in Ziffer 3.2 genannten Anforderungen erfüllt.
@@ -3800,28 +3771,22 @@ erfüllt.
 
 Der Hersteller gewährt der Konformitätsbewertungsstelle zu Inspektionszwecken Zugang zu den Entwicklungs-, Herstellungs-, Abnahme-, Prüf- und
 Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur Verfügung. Hierzu gehören insbesondere:
-
-64
-
-Druckgeräteverordnung
-
-a.
-b.
-c.
-
-819.121
-
-Unterlagen über das Qualitätssicherungssystem;
-die vom Qualitätssicherungssystem für den Entwicklungsbereich vorgesehenen Qualitätsberichte wie Ergebnisse von Analysen, Berechnungen, Prüfungen usw.;
-die vom Qualitätssicherungssystem für den Fertigungsbereich vorgesehenen Qualitätsberichte wie Prüfberichte, Prüfdaten, Eichdaten, Berichte über die Qualifikation der in diesem Bereich beschäftigten Mitarbeiter usw.
+a. Unterlagen über das Qualitätssicherungssystem;
+b. die vom Qualitätssicherungssystem für den Entwicklungsbereich vorgesehenen Qualitätsberichte wie Ergebnisse von Analysen, Berechnungen, Prüfungen usw.;
+c. die vom Qualitätssicherungssystem für den Fertigungsbereich vorgesehenen Qualitätsberichte wie Prüfberichte, Prüfdaten, Eichdaten, Berichte über die Qualifikation der in diesem Bereich beschäftigten Mitarbeiter usw.
 
 4.3
 
 Die Konformitätsbewertungsstelle führt regelmässig Nachprüfungen
 (Audits) durch, um sicherzustellen, dass der Hersteller das Qualitätssicherungssystem aufrechterhält und anwendet, und übergibt ihm einen Bericht
+63
+
+819.121
+
+Unfallbekämpfung
+
 über die Nachprüfung. Die Häufigkeit der Nachprüfungen ist so zu wählen,
 dass alle drei Jahre eine vollständige Neubewertung vorgenommen wird.
-
 4.4
 
 Darüber hinaus kann die Konformitätsbewertungsstelle dem Hersteller
@@ -3845,20 +3810,12 @@ Der Hersteller hält nach Herstellung des letzten Druckgerätes zehn Jahre
 lang folgende Unterlagen für die Kontrollorgane bereit:
 a. die Unterlagen gemäss Ziffer 3.1 Buchstabe b;
 b. die Aktualisierungen gemäss Ziffer 3.4 Absatz 2;
-c. die Entscheidungen und Berichte der Konformitätsbewertungsstelle
-gemäss den Ziffern 3.3 letzter Absatz, 3.4 letzter Absatz, 4.3 und 4.4.
+c. die Entscheidungen und Berichte der Konformitätsbewertungsstelle gemäss den Ziffern 3.3 letzter Absatz, 3.4 letzter Absatz, 4.3 und 4.4.
 
 6
 
 Jede Konformitätsbewertungsstelle übermittelt dem SECO zweckdienliche
 Informationen über die von ihr zurückgezogenen Zulassungen für Qualitätssicherungssysteme und – auf Anforderung – über die von ihr erteilten Zulassungen.
-
-65
-
-819.121
-
-Unfallbekämpfung
-
 Jede Konformitätsbewertungsstelle übermittelt darüber hinaus den übrigen
 Konformitätsbewertungsstellen zweckdienliche Informationen über die von
 ihr zurückgezogenen oder verweigerten Zulassungen für Qualitätssicherungssysteme.
@@ -3874,7 +3831,13 @@ Zusätzlich zu den Anforderungen des Moduls H gilt Folgendes:
 Der Hersteller beantragt bei der Konformitätsbewertungsstelle die Prüfung
 des Entwurfs.
 
+64
+
+Druckgeräteverordnung
+
 1.2
+
+819.121
 
 Aus dem Antrag müssen Auslegung, Herstellungs- und Funktionsweise des
 Druckgerätes ersichtlich sein; der Antrag muss eine Bewertung der Übereinstimmung mit den entsprechenden Anforderungen dieser Verordnung
@@ -3909,18 +3872,13 @@ Jede Konformitätsbewertungsstelle übermittelt darüber hinaus den übrigen
 Konformitätsbewertungsstellen zweckdienliche Informationen über die von
 ihr zurückgezogenen oder verweigerten Entwurfsprüfbescheinigungen.
 
-66
-
-Druckgeräteverordnung
-
 2
 
-819.121
-
 Die Abnahme gemäss Anhang 1 Ziffer 3.2 unterliegt einer verstärkten
-Überwachung in Form unangemeldeter Besuche durch die Konformitätsbewertungsstelle. Bei diesen Besuchen führt die Konformitätsbewertungsstelle Kontrollen an den Druckgeräten durch.
+Überwachung in Form unangemeldeter Besuche durch die Konformitätsbewertungsstelle. Bei diesen Besuchen führt die Konformitätsbewertungsstelle
+Kontrollen an den Druckgeräten durch.
 
-67
+65
 
 819.121
 
@@ -3978,7 +3936,7 @@ Behörden) durch das Berufsgeheimnis in Bezug auf alles gebunden, wovon
 es bei der Durchführung seiner Aufgaben im Rahmen dieser Verordnung
 Kenntnis erhält.
 
-68
+66
 
 Druckgeräteverordnung
 
@@ -4016,7 +3974,7 @@ j. gegebenenfalls Verweis auf die anderen angewandten Schweizer Verordnungen;
 k. Angaben zum Unterzeichner, der bevollmächtigt ist, die Erklärung für
 den Hersteller oder seinen in der Schweiz ansässigen Vertreter rechtsverbindlich zu unterzeichnen.
 
-69
+67
 
 819.121
 
@@ -4028,12 +3986,12 @@ Anhang 6
 Fluide der Gruppe 1
 Fluide der Gruppe 1 sind Stoffe oder Zubereitungen entsprechend den Definitionen
 nach Artikel 2 Absatz 2 Buchstaben a–g der Richtlinie 67/548/EWG des Rates vom
-27. Juni 196729 zur Angleichung der Rechts- und Verwaltungsvorschriften für die
+27. Juni 196739 zur Angleichung der Rechts- und Verwaltungsvorschriften für die
 Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe:
 
-29
+39
 
-70
+68
 
 a.
 
