@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.11"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/72459/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/72461/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14336"
 format: "pdf"
 ---
@@ -424,14 +424,7 @@ andere bewirtschaftete Parkflächen, regelmässig überwacht werden müssen.
 
 3. Beanspruchung der Kantonspolizei für gemeindepolizeiliche
 Aufgaben54
-Vergütung
-Art. 53. 55
-1
-Die Vergütung der Gemeinde für ausserordentliche Beanspruchungen der
-Kantonspolizei56 kann insbesondere erhöht werden, wenn in einer Gemeinde:
-a) eine dauernde Bereitschaft sichergestellt werden muss;
-b) regelmässig wiederkehrende Einsätze im sicherheitspolizeilichen Bereich
-geleistet werden müssen.
+Art. 53.55
 
 II. Dienstvorschriften für Polizeikräfte
 1. Zwangsmittel
@@ -441,7 +434,6 @@ Art. 54.
 Eine Verwaltungsbehörde oder ein von ihr beauftragtes Organ kann die
 polizeiliche Zuführung einer Person anordnen, wenn:
 a) eine gesetzliche Pflicht zum persönlichen Erscheinen besteht;
-
 b) das persönliche Erscheinen zur Abklärung eines Sachverhaltes
 unerlässlich ist und keine anderen geeigneten Mittel, wie Erhebungen bei
 Amtsstellen oder Privaten, zur Verfügung stehen.
@@ -450,72 +442,62 @@ wenn der Betroffene erfolglos zum freiwilligen Erscheinen aufgefordert und
 die Zuführung unter Ansetzung einer angemessenen Frist angedroht worden
 ist.
 
-Einbringung57 und Gewahrsam 58
+Einbringung56 und Gewahrsam 57
 a) Voraussetzungen der Einbringung
-Art. 55.59
-1 Die Einbringung einer Person ist insbesondere zulässig, wenn diese:
+Art. 55.58
+1
+Die Einbringung einer Person ist insbesondere zulässig, wenn diese:
 a) bei oder unmittelbar nach der Begehung eines Verbrechens oder
 Vergehens angetroffen wird;
 b) eines Verbrechens oder Vergehens dringend verdächtigt wird und Fluchtoder Kollusionsgefahr besteht;
 c) bei einer Übertretung angetroffen wird und sich über die Personalien nicht
 ausweist oder trotz Aufforderung nicht von der Übertretung ablässt.
 b) Durchführung
-Art. 56.60
-1 Jedes unnötige Aufsehen ist zu vermeiden.
-2
-Die eingebrachte oder in Gewahrsam genommene Person ist zu überwachen,
+Art. 56.59
+1
+Jedes unnötige Aufsehen ist zu vermeiden.
+2 Die eingebrachte oder in Gewahrsam genommene Person ist zu überwachen,
 soweit dies erforderlich erscheint.
-3 Sie ist vor Angriffen Dritter zu schützen.
+3
+Sie ist vor Angriffen Dritter zu schützen.
 c) Abnahme von Gegenständen
 Art. 57.
-1
-Gegenstände, welche die betroffene Person auf sich trägt, sind ihr
+1 Gegenstände, welche die betroffene Person auf sich trägt, sind ihr
 abzunehmen, soweit dies aus Sicherheitsgründen erforderlich ist.
 2 Über die abgenommenen Gegenstände wird ein Verzeichnis geführt.
-3
-Die Beseitigung oder die Vernichtung von Gegenständen, die mit einer
+3 Die Beseitigung oder die Vernichtung von Gegenständen, die mit einer
 strafbaren Handlung in Beziehung stehen, ist zu verhindern.
 Öffnen verschlossener Räume
-Art. 58.61
-1
-Ist nicht Gefahr im Verzug, so dürfen bei einer Hausdurchsuchung 62 oder
-einer Verhaftung63 verschlossene Räume gewaltsam erst geöffnet werden,
+Art. 58.60
+1 Ist nicht Gefahr im Verzug, so dürfen bei einer Hausdurchsuchung 61 oder
+einer Verhaftung62 verschlossene Räume gewaltsam erst geöffnet werden,
 wenn der Inhaber erfolglos zur freiwilligen Öffnung aufgefordert worden ist
 oder eine besondere Gefährdung für die Einsatzkräfte vorliegt.
-Überwachung des Fernmeldeverkehrs
-Art. 58bis.64
-1 Der Kommandant der Kantonspolizei kann im Rahmen von Art. 3a des
-Bundesgesetzes betreffend die Überwachung des Post- und
-Fernmeldeverkehrs vom 6. Oktober 200065 eine Überwachung des
-Fernmeldeverkehrs anordnen, um eine vermisste Person zu finden66.
-2
-Für Personen, die ab der Stadt St.Gallen vermisst werden, steht diese
-Kompetenz dem Kommandanten der Stadtpolizei St.Gallen zu.
+Art. 58bis.63
 
-2. Transporte67
+2. Transporte64
 Durchführung
-Art. 60.68
-1
-Die Transporte werden durch die Polizei oder im Auftrag der Polizei durch
+Art. 60.65
+1 Die Transporte werden durch die Polizei oder im Auftrag der Polizei durch
 Gefangenenbetreuer oder aufgrund einer öffentlich-rechtlichen Vereinbarung
 durch Dritte durchgeführt.
-Art. 61.69
-Art. 62.70
+Art. 61.66
+Art. 62.67
 Fesselung
-Art. 63.71
+Art. 63.68
 1 Der Transportierte wird in der Regel gefesselt.
-Durchsuchung72
+Durchsuchung69
 Art. 64.
 1
 Der Transportierte kann bei Übernahme und Übergabe durchsucht werden.
 2 Die mitgeführten Gegenstände werden auf ihre Vollständigkeit geprüft.
 
-3. Polizeilicher Informationsaustausch 73
-Art. 64bis.74
+3. Polizeilicher Informationsaustausch 70
+Art. 64bis.71
 
 III. Schlussbestimmungen
 Dienstreglement
-Art. 65.75
+Art. 65.72
 1
 Das Sicherheits- und Justizdepartement erlässt durch Dienstreglement
 nähere Vorschriften, insbesondere über:
@@ -523,21 +505,20 @@ a) die Organisation der Dienstzweige;
 b) Uniform und Ausrüstung;
 c) die Berechtigung für Fahrzeugpauschalen und Wohnungsentschädigungen;
 d) das allgemeine Verhalten von Polizeibeamten.
+
 Änderung bisherigen Rechts
 Art. 66.
 Die Einführungsverordnung zum Bundesgesetz über den Strassenverkehr vom
-20. November 1979 76 wird wie folgt geändert:
+20. November 1979 73 wird wie folgt geändert:
 
 Art. 3 Abs. 1.
-1
-Das Polizeikommando kann ausserhalb der Arbeitszeit des
+1 Das Polizeikommando kann ausserhalb der Arbeitszeit des
 Strassenverkehrs- und Schiffahrtsamtes in dringenden Fällen
 Bewilligungen für Sonntags- und Nachtfahrten erteilen.
 Ersatzfahrzeuge
 
 Art. 17bis (neu).
-1
-Das Strassenverkehrs- und Schiffahrtsamt sowie die
+1 Das Strassenverkehrs- und Schiffahrtsamt sowie die
 Kantonspolizei und die Stadtpolizei St.Gallen erteilen
 Bewilligungen für die Übertragung der Kontrollschilder auf ein
 Ersatzfahrzeug.
@@ -552,17 +533,17 @@ Aufhebung bisherigen Rechts
 Art. 67.
 1 Es werden aufgehoben:
 a) die Vollzugsverordnung zum Gesetz über die Kantonspolizei vom 7.
-Februar 195677;
+Februar 195674;
 b) die Verordnung über die Vergütungen der Gemeinden für die
 Beanspruchung der Kantonspolizei für gemeindepolizeiliche Aufgaben
-vom 20. Dezember 195478.
-Art. 68 und 69. 79
+vom 20. Dezember 195475.
+Art. 68 und 69. 76
 Vollzugsbeginn
 Art. 70.
 1 Diese Verordnung wird ab 1. Januar 1981 angewendet.
 
 1 nGS 15-70; nGS 24-12; nGS 29-23; nGS 34-33; nGS 40-45. In Vollzug ab
-1. Januar 1981. Geändert durch Abschnitt II des X. Nachtrags zur VV zur
+1. Januar1981. Geändert durch Abschnitt II des X. Nachtrags zur VV zur
 Dienst- und Besoldungsordnung für das Staatspersonal vom 20. November
 1984, nGS 19-94 (sGS 143.21) [aufgehoben durch VStD, sGS 143.20];
 Nachtrag vom 2. Dezember 1986, nGS 21-139; II. Nachtrag vom
@@ -572,16 +553,15 @@ nGS 25-23 (sGS 143.21) [aufgehoben durch VStD, sGS 143.20]; III.
 Nachtrag vom 15. Januar 1991, nGS 26-12; IV. Nachtrag vom 1. Juli 1997,
 nGS 32-59; V. Nachtrag vom 17. November 1998, nGS 33-107; Art. 4 der V
 über die Amtsnotariate vom 13. Juni 2000, nGS 35-43 (sGS 911.21); Art. 51
-der Verordnung über die Gefängnisse und Vollzugsanstalten vom 13. Juni
-2000, nGS 35-46 (sGS 962.14); VI. Nachtrag vom 14. November 2000, nGS
-35-60; VII. Nachtrag vom 22. Februar 2005, nGS 40-24;Art. 36 der
-
-Verordnung über das Informationssystem der Kantonspolizei vom 16. Mai
-2006, nGS 41-55 (sGS 451.12); Abschnitt II Ziff. 1 des X. Nachtrags zur EV
-zum Schweizerischen Zivilgesetzbuch vom 13. Februar 2007, nGS 42-54
-(sGS 911.11)Abschnitt II Ziff. 23 des VI. Nachtrags zur GeschR vom
-30. Oktober 2007, nGS 42-101 (sGS 141.3); VIII. Nachtrag vom 30. Oktober
-2007, nGS 42-121.
+der V über die Gefängnisse und Vollzugsanstalten vom 13. Juni 2000, nGS
+35-46 (sGS 962.14); VI. Nachtrag vom 14. November 2000, nGS 35-60; VII.
+Nachtrag vom 22. Februar 2005, nGS 40-24;Art. 36 der V über das
+Informationssystem der Kantonspolizei vom 16. Mai 2006, nGS 41-55 (sGS
+451.12); Abschnitt II Ziff. 1 des X. Nachtrags zur EV zum Schweizerischen
+Zivilgesetzbuch vom 13. Februar 2007, nGS 42-54 (sGS 911.11); Abschnitt II
+Ziff. 23 des VI. Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101
+(sGS 141.3); VIII. Nachtrag vom 30. Oktober 2007, nGS 42-121; IX.
+Nachtrag vom 13. April 2010, nGS 45-60.
 2 sGS 451.1.
 3 Art. 15 ff. PG, sGS 451.1.
 4 Geändert durch VI. Nachtrag zum GeschR.
@@ -591,6 +571,7 @@ Nachtrag.
 7 Fassung gemäss VIII. Nachtrag.
 8 Fassung gemäss VII. Nachtrag.
 9 Fassung gemäss V. Nachtrag.
+
 10 StVG, sGS 140.1; VStD, sGS 143.20; BesV, sGS 143.2.
 11 Geändert durch VI. Nachtrag zum GeschR.
 12 Fassung gemäss VII. Nachtrag.
@@ -640,31 +621,28 @@ Vollzugsanstalten.
 51 Geändert durch VI. Nachtrag zum GeschR.
 52 Eingefügt durch V. Nachtrag.
 53 Art 26 Abs. 2 PG, sGS 451.1.
-54 Art. 27 PG, sGS 451.1; Überschrift beziehtsich auf Art. 52bis und 53.
-55 Fassung gemäss V. Nachtrag.
-56 Art. 27 Abs. 2 PG, sGS 451.1.
-57 Art. 114 StP, sGS 962.1.
-58 Art. 40 ff. PG, sGS 451.1.
+54 Art. 27 PG, sGS 451.1;Überschrift bezieht sich auf Art. 52bis und 53.
+55 Aufgehoben durch IX. Nachtrag.
+56 Art. 114 StP, sGS 962.1.
+57 Art. 40 ff. PG, sGS 451.1.
+58 Fassung gemäss VII. Nachtrag.
 59 Fassung gemäss VII. Nachtrag.
 60 Fassung gemäss VII. Nachtrag.
-61 Fassung gemäss VII. Nachtrag.
-
-62 Art. 146 f. StP, sGS 962.1.
-63 Art. 113 ff. StP, sGS 962.1.
-64 Eingefügt durch VIII. Nachtrag.
-65 SR 780.1.
-66 Art. 12 Bst. f PG, sGS 451.1.
-67 Übereinkunft betreffend die Polizeitransporte vom 23. Juni 1909, SR
+61 Art. 146 f. StP, sGS 962.1.
+62 Art. 113 ff. StP, sGS 962.1.
+63 Aufgehoben durch IX. Nachtrag.
+64 Übereinkunft betreffend die Polizeitransporte vom 23. Juni 1909, SR
 354.1.
+65 Fassung gemäss VII. Nachtrag.
+66 Aufgehoben durch VII. Nachtrag.
+67 Aufgehoben durch VII. Nachtrag.
 68 Fassung gemäss VII. Nachtrag.
-69 Aufgehoben durch VII. Nachtrag.
-70 Aufgehoben durch VII. Nachtrag.
-71 Fassung gemäss VII. Nachtrag.
-72 Art. 31 PG, sGS 451.1.
-73 Eingefügt durch V. Nachtrag.
-74 Aufgehoben durch V über das Informationssystem der Kantonspolizei.
-75 Geändert durch VI. Nachtrag zum GeschR.
-76 sGS 711.1.
-77 nGS 12-40 (sGS 451.11).
-78 bGS 2, 368 (sGS 415.15).
-79 Aufgehoben durch V. Nachtrag.
+69 Art. 31 PG, sGS 451.1.
+70 Eingefügt durch V. Nachtrag.
+71 Aufgehoben durch V über das Informationssystem der Kantonspolizei.
+72 Geändert durch VI. Nachtrag zum GeschR.
+73 sGS 711.1.
+74 nGS 12-40 (sGS 451.11).
+75 bGS 2, 368 (sGS 415.15).
+
+76 Aufgehoben durch V. Nachtrag.
