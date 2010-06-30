@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.4"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/131701/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/131705/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23437"
 format: "pdf"
 ---
@@ -37,11 +37,10 @@ Begriffe
 Öffentliche Organe:
 a. Der Kantonsrat, die Gemeindeparlamente sowie die Gemeindeversammlungen,
 b. Behörden und Verwaltungen des Kantons und der Gemeinden,
-c. Organisationen und Personen des öffentlichen und privaten
-Rechts, soweit sie mit der Erfüllung öffentlicher Aufgaben betraut
-sind.
+c. Organisationen und Personen des öffentlichen und privaten Rechts,
+soweit sie mit der Erfüllung öffentlicher Aufgaben betraut sind.
 
-1. 10. 08 - 62
+1. 7. 10 - 69
 
 1
 
@@ -96,8 +95,8 @@ sein Verwaltungshandeln nicht mehr, so bewahrt es diese noch höchstens zehn Jah
 die Informationen und Findmittel dem zuständigen Archiv an. Informationen, die nicht archiviert werden, sind zu vernichten.
 4 Für die kantonale Verwaltung regelt der Regierungsrat das
 Nähere in einer Verordnung.
-§ 6.16 1 Das öffentliche Organ kann das Bearbeiten von Informa- Bearbeiten im
-tionen Dritten übertragen, sofern keine rechtliche Bestimmung oder Auftrag
+§ 6.16 1 Das öffentliche Organ kann das Bearbeiten von Informa- Bearbeiten
+tionen Dritten übertragen, sofern keine rechtliche Bestimmung oder im Auftrag
 vertragliche Vereinbarung entgegensteht.
 2 Es bleibt für den Umgang mit Informationen nach diesem Gesetz
 verantwortlich.
@@ -118,7 +117,7 @@ jeweiligen Stand der Technik.
 geeignet und erforderlich ist.
 2 Das Bearbeiten besonderer Personendaten bedarf einer hinreichend bestimmten Regelung in einem formellen Gesetz.
 
-1. 10. 08 - 62
+1. 7. 10 - 69
 
 3
 
@@ -217,7 +216,7 @@ Zwecke
 2 Die Empfängerin oder der Empfänger hat nachzuweisen, dass die
 Personendaten anonymisiert werden, aus den Auswertungen keine
 Rückschlüsse auf betroffene Personen möglich sind und die ursprünglichen Personendaten nach der Auswertung vernichtet werden.
-1. 10. 08 - 62
+1. 7. 10 - 69
 
 5
 
@@ -257,8 +256,7 @@ d. die Widerrechtlichkeit des Bearbeitens feststellt.
 Sperren von
 Personendaten
 
-§ 22.16 1 Die betroffene Person kann die Bekanntgabe ihrer Personendaten an Private sperren lassen, wenn das öffentliche Organ auf
-Grund einer spezialgesetzlichen Bestimmung Personendaten voraussetzungslos bekannt geben kann.
+§ 22.16 1 Die betroffene Person kann die Bekanntgabe ihrer Personendaten an Private sperren lassen, wenn das öffentliche Organ aufgrund einer spezialgesetzlichen Bestimmung Personendaten voraussetzungslos bekannt geben kann.
 2 Das öffentliche Organ gibt Personendaten trotz Sperrung bekannt,
 wenn die gesuchstellende Person nachweist, dass die Sperrung sie an
 der Verfolgung eigener Rechte gegenüber der betroffenen Person hindert.
@@ -300,7 +298,7 @@ ren und betrifft das Gesuch Personendaten oder als vertraulich klas- betroffener
 sifizierte Informationen, gibt das öffentliche Organ den betroffenen Dritter
 Dritten Gelegenheit zur Stellungnahme innert angemessener Frist.
 
-1. 10. 08 - 62
+1. 7. 10 - 69
 
 7
 
@@ -386,7 +384,7 @@ e. informiert die Öffentlichkeit über Anliegen des Datenschutzes,
 f. beurteilt Erlasse und Vorhaben, die den Datenschutz betreffen,
 g. bietet Aus- und Weiterbildungen in Fragen des Datenschutzes an.
 
-1. 10. 08 - 62
+1. 7. 10 - 69
 
 9
 
@@ -409,7 +407,8 @@ und Einwirkungsbefugnisse
 sind.
 2 Will das öffentliche Organ einer Empfehlung nicht folgen, erlässt
 es eine Verfügung.
-3 Die oder der Beauftragte ist berechtigt, die Verfügung nach Massgabe des Verwaltungsrechtspflegegesetzes vom 24. Mai 19597 anzufechten.
+3 Die oder der Beauftragte ist berechtigt, die Verfügung nach
+Massgabe des Verwaltungsrechtspflegegesetzes vom 24. Mai 19597 anzufechten.
 
 Zusammenarbeit
 
@@ -429,20 +428,25 @@ Berichterstattung
 § 39.16 Die oder der Beauftragte berichtet dem Wahlorgan periodisch über Umfang und Schwerpunkte der Tätigkeiten, über wichtige
 Feststellungen und Beurteilungen sowie über die Wirkung des Gesetzes. Der Bericht wird veröffentlicht.
 
-VIII. Strafbestimmungen
-Vertragswidriges Bearbeiten
-von Personendaten
+Rechtsschutz
 
-§ 40.16 1 Wer als beauftragte Person gemäss § 6 ohne ausdrückliche
-Ermächtigung des auftraggebenden öffentlichen Organs Personendaten für sich oder andere verwendet oder anderen bekannt gibt, wird
-mit Busse bestraft.
-2 Die Untersuchung und Beurteilung von Widerhandlungen obliegt den Statthalterämtern.
+§ 39 a.18 1 Gegen Anordnungen der oder des Beauftragten in personalrechtlichen oder administrativen Belangen kann bei der Verwaltungskommission der Geschäftsleitung des Kantonsrates Rekurs
+erhoben werden.
+2 Die Schweigepflicht gemäss § 38 gilt auch für die Rechtsmittelinstanzen.
+3 Im Übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 19597.
 
 10
 
 Gesetz über die Information und den Datenschutz (IDG)
 
 170.4
+
+VIII. Strafbestimmungen
+§ 40.16 1 Wer als beauftragte Person gemäss § 6 ohne ausdrückliche VertragswidriErmächtigung des auftraggebenden öffentlichen Organs Personen- ges Bearbeiten
+Personendaten für sich oder andere verwendet oder anderen bekannt gibt, wird von
+daten
+mit Busse bestraft.
+2 Die Untersuchung und Beurteilung von Widerhandlungen obliegt den Statthalterämtern.
 
 IX. Schluss- und Übergangsbestimmungen
 § 41.16 Informationsbestände mit besonderen Personendaten, die Übergangsrecht
@@ -464,25 +468,14 @@ Abs. 1,
 b. Finanzkontrollgesetz12: § 25 Abs. 2.
 § 43.16 Mit Inkrafttreten dieses Gesetzes wird das Datenschutz- Aufhebung bisherigen Rechts
 gesetz vom 6. Juni 1993 aufgehoben.
-a.
-b.
-c.
-d.
-e.
-f.
-
 § 44.16 Die nachfolgenden Gesetze werden wie folgt geändert:
 Anpassung
-Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni anderer Erlasse
+a. Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni anderer Erlasse
 19264: . . .15
-Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 19815: . . .15
-Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 19597: . . .15
-Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 27. September 19988: . . .15
-Gesetz über die Versicherungskasse für das Staatspersonal vom
-6. Juni 19939: . . .15
-Archivgesetz vom 24. September 199510: . . .15
+b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 19815: . . .15
+c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 19597: . . .15
 
-1. 10. 08 - 62
+1. 7. 10 - 69
 
 11
 
@@ -490,6 +483,10 @@ Archivgesetz vom 24. September 199510: . . .15
 
 Gesetz über die Information und den Datenschutz (IDG)
 
+d. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 27. September 19988: . . .15
+e. Gesetz über die Versicherungskasse für das Staatspersonal vom
+6. Juni 19939: . . .15
+f. Archivgesetz vom 24. September 199510: . . .15
 g. Gesetz über den öffentlichen Personenverkehr vom 6. März
 198814: . . .15
 h. Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 200611: . . .15
@@ -514,6 +511,8 @@ ABl 2005, 1283.
 16 In Kraft seit 1. Oktober 2008 (OS 63, 317).
 17 Fassung gemäss § 44 lit. h des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 135; ABl 2005, 1283). In Kraft seit
 1. Oktober 2008 (OS 63, 317).
+18 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
 2
 
 12
