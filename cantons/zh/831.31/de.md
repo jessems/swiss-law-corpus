@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.31"
 title: "Zusatzleistungsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/125682/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/125686/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22508"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ lichen Bedürfnissen der anspruchsberechtigten Person bemessen und persönliche
 beträgt mindestens einen Drittel des Höchstbetrages nach § 11 Abs. 2 Auslagen
 ZLG4.
 
-1. 10. 08 - 62
+1. 7. 10 - 69
 
 1
 
@@ -138,10 +138,11 @@ b. ärztlich verordnete Badekuren, wenn die versicherte Person während des Kura
 § 11. 1 Bedarf eine zu Hause lebende Person wegen Alter, Invali- Zu Hause
 dität, Unfall oder Krankheit der Hilfe, Pflege oder Betreuung, werden lebende
 die Kosten vergütet. Dies gilt auch, wenn die Leistungen in einem Personen
-a. Im AllgemeiTagesheim, Tagesspital oder Ambulatorium erbracht werden.
-nen
+a. Im
+Tagesheim, Tagesspital oder Ambulatorium erbracht werden.
+Allgemeinen
 
-1. 10. 08 - 62
+1. 7. 10 - 69
 
 3
 
@@ -151,8 +152,7 @@ Zusatzleistungsverordnung (ZLV)
 
 2 Werden die Leistungen durch private Träger erbracht, werden die
 Kosten insoweit vergütet, als sie den Kosten für die Leistungserbringung durch öffentliche oder gemeinnützige Träger entsprechen.
-3 Sind die Tarife der Leistungserbringenden nach den Einkommens- oder Vermögensverhältnissen abgestuft, wird nur der tiefste
-Tarif angerechnet.
+3 Sind die Tarife der Leistungserbringenden nach den Einkommensoder Vermögensverhältnissen abgestuft, wird nur der tiefste Tarif angerechnet.
 4 Werden die Leistungen durch Personen erbracht, die weder im
 gleichen Haushalt leben noch von einer anerkannten Spitex-Organisation eingesetzt sind, so werden höchstens Fr. 25 pro Stunde, insgesamt
 aber nicht mehr als Fr. 4800 pro Kalenderjahr, vergütet.
@@ -216,7 +216,8 @@ die Benützung eines andern Transportmittels angewiesen, so werden
 diese Kosten vergütet.
 § 16. 1 Die Anschaffungs- oder Mietkosten für Hilfsmittel werden Hilfsmittel
 vergütet, sofern deren Ausführung einfach und zweckmässig ist.
-a. Im Allgemei2 Stehen Hilfsmittel leihweise zur Verfügung, besteht in der Regel nen
+a. Im
+2 Stehen Hilfsmittel leihweise zur Verfügung, besteht in der Regel Allgemeinen
 kein Anspruch auf ein neues Gerät.
 3 Vergütet werden:
 a. ein Drittel des Kostenbeitrages der AHV für Hilfsmittel gemäss
@@ -232,7 +233,7 @@ niedriger ist.
 Ausführung einfach und zweckmässig ist, hat die oder der Versicherte
 eine entsprechende Bescheinigung einer Ärztin oder eines Arztes, einer
 Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
-1. 10. 08 - 62
+1. 7. 10 - 69
 
 5
 
@@ -294,10 +295,10 @@ Zusatzleistungsverordnung (ZLV)
 
 E. Finanzierung
 § 23. 1 Die Gemeinden melden dem Kantonalen Sozialamt auf Festsetzung der
-den von ihm festgesetzten Zeitpunkt die zur Beitragsberechnung Kostenanteile
-erforderlichen Angaben.
-2 Das Kantonale Sozialamt setzt die Kostenanteile gemäss § 34
-Abs. 2 ZLG4 fest und richtet sie aus.
+den von ihm festgesetzten Zeitpunkt die zur Beitragsberechnung erfor- Kostenanteile
+derlichen Angaben.
+2 Das Kantonale Sozialamt setzt die Kostenanteile gemäss §§ 33
+Abs. 2 und 34 Abs. 2 ZLG4 fest und richtet sie aus.14
 
 F. Schlussbestimmung
 § 24. Diese Verordnung tritt rückwirkend auf den 1. Januar 2008 Inkrafttreten
@@ -318,8 +319,10 @@ LS 412.100.
 11 SR 831.301.
 12 SR 832.10.
 13 SR 832.102.
+14 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 385; ABl 2010, 1242). In Kraft
+seit 1. Juli 2010.
 2
 
-1. 10. 08 - 62
+1. 7. 10 - 69
 
 7
