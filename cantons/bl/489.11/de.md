@@ -3,400 +3,206 @@ jurisdiction: "BL"
 number: "489.11"
 title: "Verordnung über den Leitungskataster"
 lang: "de"
-version: "1993-05-15"
-source: "https://www.lexfind.ch/tolv/8543/de"
+version: "2010-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/489.11/versions/20/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2346"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 489.11
 
-Verordnung
-über den Leitungskataster
-Vom 27. April 1993
+Verordnung<br>über den Leitungskataster
 
-GS 31.228
+(LKV)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 26 Absatz 6 des
-Strassengesetzes vom 24. März 19861, beschliesst:
+Vom 27.04.2010 (Stand 01.07.2010)
 
-A.
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 26 Absatz 6 des Strassengesetzes vom 24. März 1986[^1], beschliesst:
 
-Allgemeines
+# 1 Allgemeines
 
-§1
-Zweck
-Der Leitungskataster dient der Planung und dem Unterhalt von Versorgungs- und
-Entsorgungsnetzen.
-§2
-Umfang
-In den Leitungskataster einer Gemeinde sind alle Leitungen einschliesslich der
-dazugehörenden ober- und unterirdischen baulichen Anlagen aufzunehmen.
-Priorität kommt der Erstellung im Siedlungsgebiet zu.
+###### § 1 Begriff und Zweck
 
-B.
+<sup>1</sup> Der Leitungskataster (LK) ist ein Geobasisdatensatz nach kantonalem Recht.
 
-Zuständigkeit
+<sup>2</sup> Er gibt Auskunft über bestehende Leitungen, Objekte und ihre Attribute.
 
-§3
-Aufsicht
-1
-Die Aufsicht über die Anlage und die Nachführung der gemeindeweisen Leitungskataster obliegt der Volkswirtschafts- und Sanitätsdirektion.
-2
-Das Vermessungsamt ist die zuständige Dienststelle. Es berät die Gemeinden
-bei der Anlage und der Nachführung, erstellt administrative und technische
-Ausführungsvorschriften und verifiziert den Leitungskataster.
-§4
-Arbeitsvergebung
-1
-Die Arbeitsvergebung für die Anlage und für die Nachführung der Leitungskataster erfolgt durch die Gemeinde. Die Genehmigung des Vermessungsamtes
-ist erforderlich.
-1
+###### § 2 Umfang
 
-GS 29.252, SGS 430
+<sup>1</sup> Der Leitungskataster umfasst die Leitungen, einschliesslich der dazugehörenden ober- und unterirdischen baulichen Objekte über das ganze Gemeindegebiet.
 
-50 - 1.8.1993
+# 2 Organisation
 
-2
+###### § 3 Aufsicht
 
-489.11
+<sup>1</sup> Die Aufsicht über den Leitungskataster obliegt dem Amt für Geoinformation.
 
-2
+<sup>2</sup> Die Aufsicht umfasst insbesondere:
 
-Die Arbeiten dürfen nur an Bauverwaltungen oder Unternehmen vergeben
-werden, die über einen ausgebildeten, verantwortlichen Vermessungsfachmann
-verfügen.
-§5
-Aufbewahrung/Datensicherung
-1
-Nach Abschluss der Anlage des Leitungskatasters sind die Erstellungsakten
-durch die Gemeinde zu archivieren. Das gleiche gilt für die Nachführungsakten.
-2
-Die Originalpläne sind gegen Elementarschäden zu versichern.
-3
-Digitale Abspeicherungen von Leitungskatastern sind nach den Grundsätzen der
-Datensicherungsnorm der Schweizerischen Normenvereinigung für das amtliche
-Vermessungswesen sicherzustellen (SN 612010 [kann beim Vermessungsamt
-eingesehen werden]).
+- a. den Erlass von administrativen und technischen Vorschriften;
+- b. die Festlegung der Mindestanforderungen an die Qualität der Geobasisdaten Leitungskataster;
+- c. die Überprüfung der Einhaltung von Vorschriften und Anforderungen.
 
-C.
+<sup>3</sup> Das Amt für Geoinformation stellt Werkzeuge zur Qualitätsprüfung kostenlos zur Verfügung.
 
-Technische Grundlagen und Vorschriften
+<sup>4</sup> Es stellt bei der Erarbeitung von administrativen und technischen Vorschriften die Mitwirkung der GIS-Koordinationsgruppe Gemeinden - Kanton und der Werkeigentümer auf geeignete Weise sicher.
 
-§6
-Form des Leitungskatasters
-1
-Der Leitungskataster kann analog auf Plänen oder durch Abspeicherung der
-digitalen Daten erfasst werden. Dabei unterscheidet man zwischen der Grundlagen-Information (Grundlagepläne) und der eigentlichen Leitungs-Information
-(Leitungspläne). Die Kombination der Verfahren pro Informationsbereich ist
-zulässig.
-2
-Das analoge oder kombinierte Verfahren erfolgt in der Regel im Zwei- oder
-Mehrblattsystem.
-§7
-Digitale Datenschnittstelle
-Der Kanton, die Gemeinden und die Leitungseigentümer (Werke) legen gemeinsam eine Schnittstelle für den Austausch der digitalen Daten im Leitungskataster
-fest.
-§8
-Einteilung der Pläne
-1
-Die Planeinteilung richtet sich nach den Koordinatenlinien (Rastersystem).
-2
-Begonnene Kataster mit anderen Planeinteilungen können mit Einverständnis
-des Vermessungsamtes beibehalten werden.
-§9
-Massstab
-1
-Der Massstab der Pläne im Baugebiet ist 1:200. Ausserhalb des Baugebietes
-entspricht der Massstab mindestens demjenigen der betreffenden Grundbuchpläne.
-2
-Leitungskataster, welche in anderen Massstäben angelegt oder begonnen
+###### § 4 Gemeinde
 
-3
+<sup>1</sup> Die Gemeinde ist zuständig für die Anlage und Nachführung des Leitungskatasters.
 
-489.11
+<sup>2</sup> Sie bestimmt eine Datenverwaltungsstelle und orientiert darüber das Amt für Geoinformation und die Werkeigentümer.
 
-4
+###### § 5 Werkeigentümer
 
-worden sind, können beibehalten werden. Die Umarbeitung auf den Massstab
-1:200 ist anzustreben.
+<sup>1</sup> Die Werkeigentümer sind verpflichtet bei der Anlegung und Nachführung des Leitungskatasters mitzuwirken.
 
-o.
+<sup>2</sup> Die Werkeigentümer sind für die Erhebung, Nachführung und Verwaltung der Geobasisdaten Leitungskataster ihres Werkes verantwortlich. Die Erhebung der erdverlegten Leitungen und Objekte hat am offenen Graben zu erfolgen.
 
-§ 10
-Grundlagen
-1
-Die Daten der amtlichen Vermessung (Grundbuchpläne, digitale Daten der
-Grundbuchpläne) bilden die Basis für die Erstellung der Grundlagepläne. Weitergehende Anforderungen an den Grundlageplaninhalt regelt die Gemeinde.
-2
-Wenn die Genauigkeit der Grundbuchpläne und des Verfahrens gewährleistet
-sind, darf die Vergrösserung im Verhältnis von höchstens 1: 2,5 (Original: Vergrösserung) erfolgen. Andernfalls ist eine Revision der amtlichen Vermessung
-vorzunehmen. Das Verfahren ist vorgängig mit dem Vermessungsamt abzusprechen.
-§ 11
-Signaturen
-Die Darstellung der Leitungen und Objekte erfolgt nach den gültigen Zeichenvorlagen des Kantons.
-§ 12
-Inhalt des Leitungskatasters
-1
-Im Leitungskataster sind zum Inhalt des Grundlageplanes alle Werkleitungen mit
-ihren zugehörigen ober- und unterirdischen baulichen Anlagen zu erfassen.
-2
-Er erstreckt sich im Minimum über das öffentliche Areal, wobei die Hauptleitungen in allen Fällen zu erfassen sind.
-3
-Die Gemeinden können Mehranforderungen, z.B. die Aufnahme von Hausanschlüssen u.a., beschliessen. Sie regeln in diesem Fall die Kostentragung.
-4
-Im Leitungsinformationsbereich sind aufzunehmen:
-a. die Objekte der Wasserversorgung
-b. die Objekte der Gasversorgung
-c. die Objekte der Elektrizitätsversorgung
-d. die elektrischen Nebenanlagen und Markierungen an Strassen
-e. die Objekte von Telefon, Rohrpost und Gemeinschaftsantennenanlagen
-f. die Objekte der Kanalisation und Strassenentwässerung
-g. die Objekte der öffentlichen Sauberwasserleitungen und Drainagen
-h. die Objekte der kanalisierten Gewässer
-i. die Objekte der Wärmeversorgung
-k. die Objekte der öffentlichen Verkehrsbetriebe
-l. die Objekte der Schiessanlagen
-m. Militärische Anlagen: Über die Aufnahme der Leitungen von Militäranlagen
-entscheidet die zuständige Festungssektorstelle
-n. die konzessionierten Privatleitungen und unterirdischen Objekte vor den
-Baulinien
-50 - 1.8.1993
+<sup>3</sup> Sie transferieren die aktualisierten und qualitätsgeprüften Geobasisdaten Leitungskataster ihres Werkes in INTERLIS an die Datenverwaltungsstelle.
 
-489.11
-die Leitungen ausser Betrieb im Rahmen der Nachführung.
+<sup>4</sup> Der Transfer erfolgt mindestens jeweils per Quartalsende.
 
-§ 13
-Vermessungstechnische Richtlinien
-1
-Alle sichtbaren und zugänglichen Leitungen und Objekte sind in der Regel auf
-das Lagefixpunktnetz der amtlichen Vermessung (Polygonpunkte) einzumessen
-und in die Pläne einzutragen.
-2
-Die Messungen haben mit Zentimetergenauigkeit möglichst nach der polaren
-oder orthogonalen Methode zu erfolgen.
-3
-Die Lage der nicht sichtbaren, unzugänglichen Leitungen und Objekte wird
-anhand der Detailpläne der Leitungseigentümer in den Leitungskataster übertragen.
-4
-Liegen keine einwandfreien, mit dem Ausbau übereinstimmenden Projektpläne
-vor, so sind die Leitungen und Objekte mit geeigneten Methoden durch den
-Leitungseigentümer zu rekonstruieren und einzumessen. Leitungen, deren
-genauer Lauf vorläufig nicht erhoben werden kann, sind als "unsichere Leitungen"
-darzustellen.
-§ 14
-Zeitpunkt der Einmessung
-1
-Alle neuen Leitungen und Objekte sind vor dem Eindecken der Gräben einzumessen und in die Pläne einzutragen.
-2
-Werden Leitungen freigelegt, die anhand der Projektpläne der Leitungseigentümer in den Leitungskataster übernommen wurden, so sind sie neu einzumessen und gegebenenfalls in den Plänen richtigzustellen.
-3
-Werden neue oder freigelegte Leitungen und Objekte vor dem Einmessen
-eingedeckt, so sind sie auf Kosten des Leitungseigentümers soweit freizulegen,
-dass die einwandfreie Einmessung möglich wird.
-4
-Das Meldewesen für die Einmessung von Leitungen und Objekten ist Sache der
-Gemeinden. Das mit den Ausführungsarbeiten beauftragte Unternehmen orientiert die Gemeinde zuhanden der Nachführungsstelle mindestens 24 Stunden im
-voraus.
-§ 15
-SIA-Empfehlung 405
-Soweit die kantonalen Vorschriften nichts anderes vorsehen, wird die Anpassung
-an die SIA-Empfehlung 405, August 1985, Planwerke für unterirdische Leitungen
-(kann beim Vermessungsamt eingesehen werden), angestrebt.
+###### § 6 Datenverwaltungsstelle
 
-D.
+<sup>1</sup> Die Aufgaben der Datenverwaltungsstelle umfassen insbesondere:
 
-Kostenverteilung
+- a. die laufende Entgegennahme der aktuellen Geobasisdaten Leitungskataster der Werke, deren Qualitätsprüfung und Zusammenführung;
+- b. die Verwaltung und Sicherung der Geobasisdaten Leitungskataster;
+- c. die kontrollierte Abgabe der Geobasisdaten Leitungskataster und daraus abgeleiteter Produkte;
+- d. die Weitergabe der Geobasisdaten Leitungskataster an die GIS-Fachstelle nach jeder Datenlieferung der Werkeigentümer.
 
-§ 16
-Grundsatz
-1
-Die Kosten für die Anlage des Leitungskatasters sind vom Kanton, der Ge-
+# 3 Anforderungen und Inhalte
 
-5
+###### § 7 Grundlagen Leitungskataster
 
-489.11
+<sup>1</sup> Die Daten der amtlichen Vermessung bilden die Georeferenzdaten des Leitungskatasters.
 
-meinde und den Leitungseigentümern zu tragen.
-2
-Die Kosten umfassen die Aufwendungen für die Grundlagenbeschaffung und die
-Erstellung des Leitungskatasters. Darunter fallen folgende Arbeiten:
-a. Beschaffung der Daten der amtlichen Vermessung für die Grundlagepläne;
-b. Erstellen der Planeinteilung;
-c. Erstellen der Grundlagepläne;
-d. Einmessung aller sichtbaren und zugänglichen Leitungen und Objekte;
-e. Beschaffung der Werkleitungspläne sowie der Übertrag der Leitungen;
-f. Erstellen der Leitungspläne;
-g. Reproduktionsarbeiten;
-h. Datenverwaltung, -sicherung.
-§ 17
-Verteilung bei der Anlage
-Die Kosten für die Anlage des Leitungskatasters gemäss § 16 Buchstaben a–c
-(Grundlagenbeschaffung) werden in der Regel wie folgt aufgeteilt:
-a. Strasseneigentümer (Kanton, Gemeinden, Private)
-20%
-b. Wasserversorgung
-15%
-c. Kanalisation
-10%
-d. Elektrizitätswerk
-10%
-e. PTT
-10%
-f. Gaswerk
-10%
-g. Kanton
-10%
-h. Gemeinschaftsantennen (TV-Radio)
-5%
-i. Öffentliche Verkehrsbetriebe (sofern diese über unter- oder ober5%
-irdische Anlagen verfügen)
-k. andere (Bestimmungsanteil der Gemeinde)
-5%
-Bei denjenigen Gemeinden, für welche der Kanton die Vereinbarung vom 4. März
-1986 mit der PTT abgeschlossen und eine Pauschalentschädigung für die Kosten
-der Grundlagenbeschaffung gemäss § 16 Buchstaben a–c erhalten hat, wird der
-PTT-Anteil vom Kanton übernommen.
-2
-Die Kosten für die Anlage des Leitungskatasters gemäss § 16 Buchstaben d–f
-werden jedem Leitungseigentümer nach Aufwand in Rechnung gestellt; die
-Aufwendungen für § 16 Buchstaben g und h im Verhältnis der Summe von § 16
-Buchstaben d–f.
-3
-Fehlen einzelne der im Absatz 1 erwähnten Kostenträger oder treten neue
-hinzu, so werden die Prozentanteile proportional gemäss vertraglicher Vereinbarung erhöht bzw. reduziert.
-4
-Der Anteil der Strasseneigentümer (§ 17 Absatz 1) wird proportional zu den
-Strassenlängen berechnet.
-5
-Die Gemeinden können den Bestimmungsanteil gemäss Absatz 1 Buchstabe k
+###### § 8 Form des Leitungskatasters
 
-6
+<sup>1</sup> Die Daten des Leitungskatasters werden in digitaler Form als Geobasisdaten nach kantonalem Recht geführt.
 
-489.11
+<sup>2</sup> Der Objektkatalog Leitungskataster (Objektkatalog LKBL) in seiner jeweils gültigen Fassung legt Inhalt und Struktur der Geobasisdaten Leitungskataster verbindlich fest.
 
-auf andere Kostenträger oder auf die in Absatz 1 aufgeführten Beteiligten abwälzen.
-§ 18
-Vertrag
-Die Kostentragung gemäss § 17 ist in jeder Gemeinde mit den beteiligten Kostenträgern vertraglich zu regeln.
-§ 19
-Einkauf bei späterer Beteiligung
-1
-Allfällige, erst später am Leitungskataster beteiligte Stellen haben eine den
-Interessen sowie dem Stand des Leitungskatasters entsprechende, vertraglich
-festzulegende Einkaufssumme zu entrichten.
-2
-Die Einkaufssumme ist der Gemeinde zu bezahlen. Sie wird den bisherigen
-Kostenträgern entsprechend ihrer prozentualen Beteiligung gutgeschrieben.
+<sup>3</sup> Das Geodatenmodell Leitungskataster (Geodatenmodell LKBL) in seiner jeweils gültigen Fassung beschreibt den Inhalt gemäss Objektkatalog und die Datenstruktur in der normierten Datenbeschreibungssprache INTERLIS.
 
-1
+<sup>4</sup> Das Darstellungsmodell Leitungskataster (Darstellungsmodell LKBL) in seiner jeweils gültigen Fassung legt Detaillierungsgrad, Signaturen und Legenden fest.
 
-50 - 1.8.1993
+###### § 9 Inhalt des Leitungskatasters
 
-§ 20
-Verteilung bei der Nachführung
-1
-Die Kosten für die Nachführung der Leitungsinformationen werden dem Verursacher (Verwaltung, Werk) direkt in Rechnung gestellt.
-2
-Die Kosten für die Nachführung der Grundlagenpläne (Datenbezug, Plannachführung), für die Reproduktionsarbeiten und für die Datenverwaltung und die
-Datensicherung werden periodisch gemäss § 17 Absatz 1 aufgeteilt. Die PTTBetriebe entgelten die Nachführung gemäss der Vereinbarung vom 4. März 1986
-zwischen den PTT und dem Kanton.
-§ 21
-Bisherige Kosten
-1
-Die seit 1. Januar 1969 entstandenen Kosten für die Anlage des Leitungskatasters sollen bei einem Vertragsabschluss den beteiligten Leitungseigentümern belastet werden, und zwar getrennt nach Anlage und Nachführung.
-2
-Voraussetzung ist, dass die betreffenden Daten für die Anlage des Leitungskatasters nach Massgabe dieser Verordnung verwendbar sind.
-§ 22
-Rechnungswesen
-Über die Anlage und Nachführung des Leitungskatasters hat die Gemeinde eine
-gesonderte Rechnung zu führen.
+<sup>1</sup> Der Objektkatalog LKBL umfasst folgende Medien:
 
-E.
+- a. Abwasser;
+- b. Wasser;
+- c. Gas;
+- d. Elektrizität;
+- e. Kommunikation;
+- f. Fernwärme;
+- g. Diverse.
 
-Inanspruchnahme
+<sup>2</sup> Bereits erfasste und neue Hausanschlüsse sind Bestandteil des Leitungskatasters.
 
-§ 23
-Benützung, Gebühren
-1
-Der Leitungskataster steht allen Stellen, die an der Kostentragung der Anlage
-und der Nachführung beteiligt sind, unentgeltlich zu Verfügung. Plankopien oder
+# 4 Kostenverteilung
 
-7
+###### § 10 Grundlagenbeschaffung
 
-489.11
+<sup>1</sup> Der Bezug der Georeferenzdaten aus der amtlichen Vermessung erfolgt über die GIS-Fachstelle zu Lasten des Kantons.
 
-digitale Datensätze werden zum Selbstkostenpreis abgegeben.
-2
-Anderen Interessenten, die nicht an der Kostentragung beteiligt sind, steht der
-Leitungskataster gegen Gebühren zur Verfügung.
-a. Die Kosten für Plankopien oder für digitale Datensätze werden gemäss den
-Ansätzen des Vermessungsamtes für die Nachführung im amtlichen Vermessungswesen berechnet.
-b. Die Erlöse bei der Abgabe von Plankopien oder von digitalen Datensätzen
-stehen den Gemeinden zu.
-c. Die Abgabe von digitalen Datensätzen darf nur mit Bewilligung des Vermessungsamtes erfolgen.
-3
-Bei der Abgabe von digitalen Datensätzen ist der Empfänger schriftlich über die
-Qualität und die Vollständigkeit der Daten sowie über den erlaubten Verwendungszweck zu informieren.
+###### § 11 Erhebung, Nachführung und Verwaltung
 
-F.
+<sup>1</sup> Die Erhebung, Nachführung und Verwaltung der Geobasisdaten Leitungskataster des Werkes und deren Transfer zur Datenverwaltungsstelle gehen zu Lasten des jeweiligen Werkeigentümers.
 
-Umarbeitung grafischer Leitungskataster
+###### § 12 Datenverwaltungsstelle
 
-8
+<sup>1</sup> Die Kosten für die Aufgaben der Datenverwaltungsstelle gemäss § 6 gehen zu Lasten der Gemeinde.
 
-489.11
+###### § 13 Änderungen des Geodatenmodells LK und des Darstellungsmodells LK
 
-§ 28
-Akten, Pläne und Daten über den Leitungskataster dürfen nur an Aussenstehende herausgegeben werden, welche ein schützenwertes Interesse glaubhaft
-machen können.
+<sup>1</sup> Fallen Änderungen des Objektkataloges LKBL, des Geodatenmodells LKBL und des Darstellungsmodells LKBL an, so gehen die Kosten für die Federführung und die Koordination zu Lasten des Kantons. Die Kosten für die paritätische Mitwirkung der Gemeinden und Werkeigentümer geht zu deren Lasten.
 
-H.
+<sup>2</sup> Die Kosten für Anpassungen an den Daten der Werkeigentümer gehen zu deren Lasten.
 
-Schlussbestimmung
+###### § 14 Datenaustausch
 
-§ 29
-Aufhebung bisherigen Rechts
-Der Regierungsratsbeschluss vom 23. Dezember 19681 betreffend die Anlage
-und Führung von Leitungskatastern in den basellandschaftlichen Gemeinden und
-das Reglement vom 2. Juli 19752 der Baudirektion über die Anlage und Führung
-von Leitungskatastern werden aufgehoben.
-§ 30
-Inkrafttreten
-Diese Verordnung tritt am 15. Mai 1993 in Kraft.
+<sup>1</sup> Der Datenaustausch zwischen den innerhalb einer Gemeinde am Leitungskataster beteiligten Werkeigentümern, der Datenverwaltungsstelle und der GIS-Fachstelle ist kostenlos. Darunter fallen der Datentransfer und die Nutzung entsprechender Geodienste.
 
-§ 24
-Zweck
-Bestehende, vom Vermessungsamt verifizierte Leitungskataster können in
-digitale Form umgearbeitet werden.
-§ 25
-Verfahren
-1
-Das Verfahren zur Umarbeitung in die digitale Form sowie die Arbeitsvergebung
-bedürfen der Genehmigung des Vermessungsamtes.
-2
-Jegliche digitale Umarbeitung des Leitungskatasters ist dem Vermessungsamt
-zur Verifikation vorzulegen.
-§ 26
-Qualität der Umarbeitung
-Die Qualität der digitalen Form muss bezüglich Genauigkeit, Darstellung und
-Vollständigkeit derjenigen des der Umarbeitung zugrunde liegenden grafischen
-Leitungskatasters entsprechen.
-§ 27
-Kostenverteilung
-Die Kostentragung für die Umarbeitung wird zwischen der Gemeinde und den am
-Leitungskataster beteiligten Stellen mit besonderer Vereinbarung vertraglich
-geregelt.
+<sup>2</sup> Der Datentransfer erfolgt in INTERLIS.
 
-G.
+# 5 Zugang und Nutzung
 
-Geheimhaltung
-1
-2
+###### § 15 Zugangsberechtigung
 
-50 - 1.8.1993
+<sup>1</sup> Die Geobasisdaten Leitungskataster sind nur beschränkt öffentlich zugänglich (Zugangsberechtigungsstufe B, gemäss Geoinformationsverordnung, GeoVO[^2]).
 
-GS 23.769, SGS 489
-GS 25.932, SGS 489.1
+<sup>2</sup> Der Zugang wird gewährt:
+
+- a. den innerhalb einer Gemeinde am Leitungskataster beteiligten Werkeigentümern;
+- b. den Mitarbeitenden der kantonalen und kommunalen Verwaltung, sofern die Geobasisdaten Leitungskataster für die Erfüllung ihres gesetzlichen Auftrages notwendig sind;
+- c. Dritten, wenn sie im Auftrag des Kantons oder der Gemeinde handeln oder ein berechtigtes Interesse nachweisen und die Geheimhaltungsinteressen wahren.
+
+###### § 16 Geodienste
+
+<sup>1</sup> Die Datenverwaltungsstelle stellt den Zugang zu den Geobasisdaten Leitungskataster über einen Darstellungsdienst sicher.
+
+<sup>2</sup> Die GIS-Fachstelle stellt den Zugang zu den Geobasisdaten Leitungskataster über einen Darstellungsdienst und über einen Downloaddienst sicher.
+
+###### § 17 Datenabgabe
+
+<sup>1</sup> Die Datenabgabe erfolgt durch die Datenverwaltungsstelle oder die GIS-Fachstelle.
+
+<sup>2</sup> Die Daten müssen mindestens in INTERLIS und im DXF-Format verfügbar sein.
+
+<sup>3</sup> Bei der Abgabe der Geobasisdaten Leitungskataster und daraus abgeleiteter Produkte ist der Empfänger insbesondere zu informieren über:
+
+- a. die Qualität;
+- b. die Aktualität;
+- c. die Vollständigkeit der Daten;
+- d. die Nutzungsbedingungen;
+- e. die Geheimhaltungspflicht gemäss Geoinformationsverordnung, GeoVO[^3];
+- f. die speziellen Verpflichtungen bei Aufgrabungen.
+
+###### § 18 Urheberrecht
+
+<sup>1</sup> Das Urheberrecht der Geobasisdaten Leitungskataster des Werkes liegt beim jeweiligen Werkeigentümer.
+
+# 6 Schluss und Übergangsbestimmungen
+
+###### § 19 Einführung noch nicht vertraglich geregelter Leitungskataster
+
+<sup>1</sup> Gemeinden, welche noch über keinen vertraglich geregelten Leitungskataster gemäss Verordnung vom 27. April 1993[^4] über den Leitungskataster verfügen, haben diesen bis zum 31. Dezember 2016 anzulegen.
+
+###### § 20 Bestehende vertraglich geregelte Leitungskataster
+
+<sup>1</sup> Bestehende Verträge über die Anlage oder Nachführung des Leitungskatasters sind spätestens auf den 31. Dezember 2013 von der Gemeinde zu kündigen.
+
+<sup>2</sup> Die Anpassung des bestehenden Leitungskatasters an die neuen Vorschriften muss bis zum 31. Dezember 2016 abgeschlossen sein.
+
+<sup>3</sup> Das Amt für Geoinformation koordiniert die organisatorische Umstellung mit der Gemeinde und den Werkeigentümern.
+
+###### § 21 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 27. April 1993[^5] über den Leitungskataster wird aufgehoben.
+
+###### § 22 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2010 in Kraft.
+
+GS 37.0078
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 27.04.2010 | 01.07.2010 | Erlass | Erstfassung | GS 37.0078 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 27.04.2010 | 01.07.2010 | Erstfassung | GS 37.0078 |
+
+[^1]: GS 29.252, SGS 430
+[^2]: GS 36.694, SGS 211.58
+[^3]: GS 36.694, SGS 211.58
+[^4]: GS 31.228
+[^5]: GS 31.228, SGS 489.11
