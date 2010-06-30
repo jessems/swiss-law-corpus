@@ -4,8 +4,8 @@ sr: "819.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/8"
 title: "Ordinanza del 20 novembre 2002 sulla sicurezza dei recipienti semplici a pressione (Ordinanza sui recipienti a pressione)"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/8/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-8-20030101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/8/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-8-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,16 @@ sulla sicurezza dei recipienti semplici a pressione
 819.122
 
 (Ordinanza sui recipienti a pressione)
-del 20 novembre 2002 (Stato 14 gennaio 2003)
+del 20 novembre 2002 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
-visti gli articoli 4 e 16 capoverso 2 della legge federale del 19 marzo 19761 sulla
-sicurezza delle installazioni e degli apparecchi tecnici (LSIT);
+visto l’articolo 4 capoverso 1 della legge federale del 12 giugno 20091
+sulla sicurezza dei prodotti (LSPro);
 visto l’articolo 83 capoverso 1 della legge federale del 20 marzo 19812
-sull’assicurazione contro gli infortuni (LAINF);
-in esecuzione della legge federale del 24 giugno 19023 sugli impianti elettrici (LIE)
-e della legge federale del 6 ottobre 19954 sugli ostacoli tecnici al commercio
-(LOTC),
+sull’assicurazione contro gli infortuni (LAINF),
+in esecuzione della legge del 24 giugno 19023 sugli impianti elettrici (LIE);
+in esecuzione della legge federale del 6 ottobre 19954 sugli ostacoli tecnici
+al commercio (LOTC),5
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -32,18 +32,16 @@ Art. 1
 
 Oggetto e campo d’applicazione
 
-1 La presente ordinanza disciplina la messa in circolazione e i controlli successivi
+1 La presente ordinanza disciplina la messa in circolazione e la sorveglianza del
 
-dei recipienti semplici a pressione fabbricati in serie (recipienti a pressione).
+mercato dei recipienti semplici a pressione fabbricati in serie (recipienti a pressione).6
 2 Sono considerati recipienti a pressione i recipienti saldati, soggetti a una pressione
-
 interna relativa superiore a 0,5 bar e destinati a contenere aria o azoto.
 3 La presente ordinanza si applica ai recipienti a pressione, se:
 
 a.
 
-le parti e gli elementi di assemblaggio che sopportano la pressione sono
-fabbricati in acciaio di qualità non legato, in alluminio non legato oppure in
+le parti e gli elementi di assemblaggio che sopportano la pressione sono fabbricati in acciaio di qualità non legato, in alluminio non legato oppure in
 lega di alluminio termoindurente;
 
 b.
@@ -53,29 +51,35 @@ fondi bombati con la concavità rivolta verso l’interno e/o da fondi piani –
 l’asse di rivoluzione di questi fondi è lo stesso della parte cilindrica –, o da
 due fondi bombati aventi lo stesso asse di rivoluzione;
 
-c.
-
-la pressione massima ammissibile è inferiore o pari a 30 bar e il prodotto
-di tale pressione per la capacità (PS × V) raggiunge al massimo
-10 000 bar × litro;
-
 RU 2003 107
 1
-RS 819.1
+RS 930.11
 2
 RS 832.20
 3
 RS 734.0
 4
 RS 946.51
+5
+Nuovo testo giusta il n. II 6 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
+6
+Nuovo testo giusta il n. II 6 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
 
 1
 
 819.122
 
-d.
-
 Prevenzione degli infortuni
+
+c.
+
+la pressione massima ammissibile è inferiore o pari a 30 bar e il prodotto di
+tale pressione per la capacità (PS  V) raggiunge al massimo 10 000 bar 
+litro;
+
+d.
 
 la temperatura minima ammissibile non è inferiore a 50 °C sotto zero e la
 temperatura massima ammissibile non è superiore a 300 °C per recipienti in
@@ -131,9 +135,7 @@ ne dispone per la prima volta.
 
 sione a scopo professionale in esercizio proprio, nel caso in cui non sia preceduta da
 alcuna messa in circolazione.
-3 Non sono considerati messa in circolazione il trasferimento o la cessione di reci-
-
-pienti a pressione per lo svolgimento d’esperimenti, la trasformazione o l’esportazione.
+3 ...7
 
 Sezione 2: Condizioni per la messa in circolazione
 Art. 4
@@ -142,18 +144,23 @@ Principio
 
 1 I recipienti a pressione possono essere messi in circolazione solo se, correttamente
 
-installati, sottoposti ad adeguata manutenzione e utilizzati secondo la loro destinazione, non mettono in pericolo la sicurezza di persone e beni nonché la salute delle
-persone.
-2 I recipienti a pressione il cui prodotto PS × V è superiore a 50 bar × litro devono
+installati, sottoposti ad adeguata manutenzione e utilizzati secondo la loro destina7
 
-soddisfare i requisiti essenziali di sicurezza indicati nell’allegato 2.
 2
+
+Abrogato dal n. II 6 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti, con
+effetto dal 1° lug. 2010 (RU 2010 2583).
 
 Recipienti semplici a pressione
 
 819.122
 
-3 I recipienti a pressione il cui prodotto PS × V è inferiore o pari a 50 bar × litro
+zione, non mettono in pericolo la sicurezza di persone e beni nonché la salute delle
+persone.
+2 I recipienti a pressione il cui prodotto PS  V è superiore a 50 bar  litro devono
+
+soddisfare i requisiti essenziali di sicurezza indicati nell’allegato 2.
+3 I recipienti a pressione il cui prodotto PS  V è inferiore o pari a 50 bar  litro
 
 devono essere fabbricati secondo le regole tecniche vigenti in materia e recare le
 iscrizioni previste all’allegato 3 numero 1.
@@ -161,14 +168,11 @@ Art. 5
 
 Norme tecniche
 
-1 Il Segretariato di Stato dell’economia (Seco) designa le norme tecniche in grado di
+1 La Segreteria di Stato dell’economia (SECO)8 designa le norme tecniche in grado
 
-attuare i requisiti essenziali di sicurezza.
-2 Per quanto possibile, designa norme armonizzate a livello internazionale.
-3 Può incaricare organizzazioni svizzere di normalizzazione indipendenti di elaborare tali norme tecniche.
-4 Le norme tecniche designate sono pubblicate nel Foglio federale con il titolo e
+di attuare i requisiti essenziali di sicurezza.
+2 a 4 ...9
 
-l’indicazione della fonte5.
 Art. 6
 
 Conformità con i requisiti
@@ -184,46 +188,7 @@ di sicurezza sono rispettati in altro modo.
 3 Se nessun requisito essenziale di sicurezza è stato precisato, si deve poter dimo-
 
 strare che il recipiente a pressione è stato costruito conformemente alle norme tecniche riconosciute.
-Art. 7
-
-Lingua di redazione della documentazione, delle informazioni
-e delle istruzioni per l’uso
-
-1 I documenti e la corrispondenza relativi alla valutazione della conformità, alla di-
-
-chiarazione di conformità e alla documentazione tecnica sono redatti in una lingua
-ufficiale svizzera o in inglese. Lo stesso vale per le informazioni orali concernenti la
-documentazione, che possono essere chieste al fabbricante o alla persona che si
-occupa della messa in circolazione.
-2 Le istruzioni per l’uso di cui all’allegato 3 numero 2 sono redatte nelle lingue ufficiali svizzere delle regioni in cui i recipienti a pressione sono utilizzati.
-
-Art. 8
-
-Esposizioni e presentazioni
-
-Recipienti a pressione non conformi alle condizioni per la messa in circolazione
-possono essere esposti o presentati se:
-
-5
-
-Le liste dei titoli delle norme designate e il loro testo possono essere richiesti al Centro
-informativo svizzero per norme tecniche (switec), Bürglistrasse 29,
-8400 Winterthur.
-
-3
-
-819.122
-
-Prevenzione degli infortuni
-
-a.
-
-una targhetta indica chiaramente che le condizioni per la messa in circolazione non sono soddisfatte e pertanto non possono essere messi in circolazione; e
-
-b.
-
-sono state adottate le misure necessarie per garantire la sicurezza e la salute
-delle persone nonché la sicurezza dei beni.
+Art. 7 e 810
 
 Sezione 3: Procedura di valutazione della conformità
 Art. 9
@@ -232,13 +197,29 @@ Esame preliminare
 
 1 Chi intende fabbricare o mettere in circolazione, conformemente alle norme tecni-
 
-che di cui all’articolo 5 capoverso 1, recipienti a pressione il cui prodotto PS × V è
-superiore a 50 bar × litro, deve prima ottenere, sulla base della documentazione
-tecnica relativa alla costruzione di cui all’allegato 3 numero 3, un’attestazione di
-gradimento da parte di un organismo di valutazione della conformità.
-2 Al posto della procedura di attestazione di cui al capoverso 1, è possibile optare
+che di cui all’articolo 5 capoverso 1, recipienti a pressione il cui prodotto PS  V è
+superiore a 50 bar  litro, deve prima ottenere, sulla base della documentazione tecnica relativa alla costruzione di cui all’allegato 3 numero 3, un’attestazione di gradimento da parte di un organismo di valutazione della conformità.
 
-per la procedura di esame per la certificazione di cui all’articolo 10.
+8
+9
+10
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Abrogati dal n. II 6 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti, con
+effetto dal 1° lug. 2010 (RU 2010 2583).
+Abrogati dal n. II 6 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti, con
+effetto dal 1° lug. 2010 (RU 2010 2583).
+
+3
+
+819.122
+
+Prevenzione degli infortuni
+
+2 Al posto della procedura di attestazione di cui al capoverso 1, è possibile optare per
+la procedura di esame per la certificazione di cui all’articolo 10.
+
 Art. 10
 
 Procedura d’esame per la certificazione
@@ -246,7 +227,7 @@ Procedura d’esame per la certificazione
 1 Chi intende fabbricare o mettere in circolazione, nel parziale rispetto o nel mancato
 
 rispetto delle norme tecniche di cui all’articolo 5 capoverso 1, recipienti a pressione
-il cui prodotto PS × V è superiore a 50 bar × litro, deve prima sottoporre a un organismo di valutazione della conformità un modello di recipiente affinché proceda
+il cui prodotto PS  V è superiore a 50 bar  litro, deve prima sottoporre a un organismo di valutazione della conformità un modello di recipiente affinché proceda
 all’esame per la certificazione.
 2 La domanda d’esame per la certificazione va presentata presso un unico organismo
 
@@ -254,18 +235,18 @@ di valutazione della conformità per un modello rappresentativo di recipiente. L
 domanda deve contenere:
 a.
 
-il nome e l’indirizzo del fabbricante, nonché il luogo di fabbricazione dei recipienti a pressione;
+il nome e l’indirizzo del fabbricante, nonché il luogo di fabbricazione dei
+recipienti a pressione;
 
 b.
 
-la documentazione tecnica relativa alla costruzione di cui all’allegato 3 numero 3.
+la documentazione tecnica relativa alla costruzione di cui all’allegato 3
+numero 3.
 
 3 La domanda va accompagnata da un recipiente a pressione rappresentativo della
 
 produzione prevista.
 4 L’organismo di valutazione della conformità:
-
-4
 
 a.
 
@@ -281,11 +262,7 @@ c.
 verifica che esso sia stato fabbricato conformemente alla documentazione
 tecnica relativa alla costruzione e che possa essere utilizzato in tutta sicurezza nelle condizioni di servizio previste;
 
-Recipienti semplici a pressione
-
 d.
-
-819.122
 
 effettua esami e prove per verificare se il recipiente soddisfa i requisiti
 essenziali di sicurezza.
@@ -293,8 +270,8 @@ essenziali di sicurezza.
 5 Se il modello soddisfa le disposizioni che lo riguardano, l’organismo di valutazione della conformità rilascia al fabbricante un attestato d’esame per la certificazione. Tale attestato contiene le conclusioni degli esami, le condizioni cui è eventualmente soggetto, nonché le descrizioni e i disegni necessari menzionati
 nell’allegato 3 per identificare il modello approvato.
 6 L’organismo di valutazione della conformità che revoca un attestato d’esame per la
-certificazione ne informa il Seco.
 
+certificazione ne informa il Seco.
 Art. 11
 
 Esame dei prodotti o controllo di fabbricazione interno
@@ -302,15 +279,21 @@ Esame dei prodotti o controllo di fabbricazione interno
 Prima di essere messi in circolazione, i recipienti a pressione fabbricati conformemente alle norme tecniche di cui all’articolo 5 capoverso 1 oppure al modello approvato, devono essere sottoposti:
 a.
 
-all’esame dei prodotti di cui agli articoli 12–14, se il prodotto PS × V è superiore a 3000 bar × litro;
+4
+
+all’esame dei prodotti di cui agli articoli 12–14, se il prodotto PS  V è superiore a 3000 bar  litro;
+
+Recipienti semplici a pressione
 
 b.
 
-al controllo di fabbricazione interno di cui agli articoli 15 e 16 o, a scelta
-del fabbricante, all’esame dei prodotti di cui agli articoli 12–14 se il prodotto PS × V è inferiore o pari a 3000 bar × litro e superiore a 50 bar × litro.
-
 Art. 12
 
+819.122
+
+al controllo di fabbricazione interno di cui agli articoli 15 e 16 o, a scelta del
+fabbricante, all’esame dei prodotti di cui agli articoli 12–14 se il prodotto PS
+ V è inferiore o pari a 3000 bar  litro e superiore a 50 bar  litro.
 Esame dei prodotti. Principio
 
 Nell’ambito dell’esame dei prodotti, il fabbricante dichiara e garantisce che i recipienti a pressione esaminati ai sensi dell’articolo 13 sono conformi al modello
@@ -330,22 +313,16 @@ alla costruzione di cui all’allegato 3 numero 3.
 genei. Egli bada che il processo di fabbricazione garantisca l’omogeneità di ogni
 lotto.
 3 Allega a questi lotti l’attestato d’esame per la certificazione di cui all’articolo 10
-oppure, qualora i recipienti non siano fabbricati conformemente a un modello approvato, la documentazione tecnica relativa alla costruzione di cui all’allegato 3
+oppure, qualora i recipienti non siano fabbricati conformemente a un modello
+approvato, la documentazione tecnica relativa alla costruzione di cui all’allegato 3
 numero 3.
-4 Durante il processo di fabbricazione, il fabbricante può apporre il numero di iden-
+4 Durante il processo di fabbricazione, il fabbricante può apporre il numero di identi-
 
-tificazione dell’organismo di valutazione della conformità previo consenso di
-quest’ultimo.
+ficazione dell’organismo di valutazione della conformità previo consenso di quest’ultimo.
 5 Redige la dichiarazione di conformità ai sensi dell’articolo 17.
+6 Su richiesta, deve poter presentare l’attestato di conformità all’organismo di valu-
 
-5
-
-819.122
-
-Prevenzione degli infortuni
-
-6 Su richiesta, deve poter presentare l’attestato di conformità all’organismo di valutazione della conformità.
-
+tazione della conformità.
 Art. 14
 
 Esame dei prodotti. Controlli da parte dell’organismo di valutazione
@@ -354,24 +331,36 @@ della conformità
 1 L’organismo di valutazione della conformità controlla mediante esami e prove
 idonee la conformità dei recipienti a pressione alle disposizioni della presente ordinanza.
 2 All’atto dell’esame di un lotto, l’organismo verifica che i recipienti a pressione
-
-siano stati fabbricati e controllati conformemente alla documentazione tecnica relativa alla costruzione ed esegue su ciascun recipiente del lotto una prova idraulica
+siano stati fabbricati e controllati conformemente alla documentazione tecnica
+relativa alla costruzione ed esegue su ciascun recipiente del lotto una prova idraulica
 oppure una prova pneumatica d’efficacia equivalente, ad una pressione Ph pari a 1,5
 volte la pressione di calcolo al fine di verificare la loro integrità. La prova pneumatica è subordinata all’accettazione delle procedure di sicurezza della prova da parte
 delle autorità competenti.
+
+5
+
+819.122
+
+Prevenzione degli infortuni
+
 3 L’organismo di valutazione della conformità esegue, inoltre, prove su campioni
+
 prelevati, a scelta del fabbricante, da un segmento di produzione di prova o da un
 recipiente a pressione, al fine di controllare la qualità delle saldature longitudinali.
-Tuttavia, quando per le saldature longitudinali e perimetrali viene utilizzato un diverso procedimento di saldatura, le prove sono ripetute sulle saldature perimetrali.
-4 Per i recipienti a pressione il cui spessore delle pareti è determinato conforme-
+Tuttavia, quando per le saldature longitudinali e perimetrali viene utilizzato un
+diverso procedimento di saldatura, le prove sono ripetute sulle saldature perimetrali.
+4 Per i recipienti a pressione il cui spessore delle pareti è determinato conformemen-
 
-mente alla procedura descritta nell’allegato 2 numero 2.1.2, le prove di cui ai capoversi 2 e 3 sono sostituite da una prova idraulica effettuata su cinque recipienti a
-pressione prelevati a caso da ciascun lotto.
+te alla procedura descritta nell’allegato 2 numero 2.1.2, le prove di cui ai capoversi
+2 e 3 sono sostituite da una prova idraulica effettuata su cinque recipienti a pressione
+prelevati a caso da ciascun lotto.
 5 Per i lotti accettati, l’organismo di valutazione della conformità appone il proprio
+
 numero di identificazione su ogni recipiente a pressione e fornisce un attestato
 scritto di conformità relativo alle prove effettuate.
-6 Se un lotto è rifiutato, l’organismo di valutazione della conformità prende le misure appropriate per evitarne la messa in circolazione.
+6 Se un lotto è rifiutato, l’organismo di valutazione della conformità prende le misu-
 
+re appropriate per evitarne la messa in circolazione.
 Art. 15
 
 Controllo di fabbricazione interno. Obblighi del fabbricante
@@ -384,9 +373,6 @@ conformità, un documento che definisce i procedimenti di fabbricazione nonché 
 i dettagli inerenti al sistema che garantiscono la conformità dei recipienti a pressione
 con le norme tecniche di cui all’articolo 5 capoverso 1 o con un modello approvato.
 Questo documento comprende in particolare:
-
-6
-
 a.
 
 una descrizione dei mezzi di produzione e di controllo adeguati alla costruzione dei recipienti;
@@ -394,12 +380,7 @@ una descrizione dei mezzi di produzione e di controllo adeguati alla costruzione
 b.
 
 una documentazione di controllo che indichi gli esami e le prove appropriate
-da eseguirsi nel corso della fabbricazione, con le relative modalità e
-frequenze di esecuzione;
-
-Recipienti semplici a pressione
-
-819.122
+da eseguirsi nel corso della fabbricazione, con le relative modalità e frequenze di esecuzione;
 
 c.
 
@@ -419,9 +400,17 @@ Art. 16
 
 Controllo di fabbricazione interno. Sorveglianza del collaudo
 
-1 L’organismo di valutazione della conformità sorveglia la fabbricazione di reci-
+1 L’organismo di valutazione della conformità sorveglia la fabbricazione di recipien-
 
-pienti a pressione il cui prodotto PS × V è superiore a 200 bar × litro. La sorveglianza compete all’organismo di valutazione della conformità che ha rilasciato:
+ti a pressione il cui prodotto PS  V è superiore a 200 bar  litro. La sorveglianza
+compete all’organismo di valutazione della conformità che ha rilasciato:
+
+6
+
+Recipienti semplici a pressione
+
+819.122
+
 a.
 
 l’attestato d’esame per la certificazione se i recipienti a pressione sono fabbricati conformemente a un modello approvato; o
@@ -430,12 +419,11 @@ b.
 
 l’attestato di conformità per la documentazione tecnica relativa alla costruzione di cui all’allegato 3 numero 3.
 
-fabbricante di recipienti a pressione il cui prodotto PS × V è superiore a
-200 bar × litro deve concedere, a scopo di controllo, all’organismo di valutazione
-della conformità l’accesso ai luoghi di fabbricazione e di deposito nonché il prelievo
-dei recipienti e consegnargli tutti i documenti necessari, segnatamente:
-2 Il
+2 Il fabbricante di recipienti a pressione il cui prodotto PS  V è superiore a 200 bar
 
+ litro deve concedere, a scopo di controllo, all’organismo di valutazione della
+conformità l’accesso ai luoghi di fabbricazione e di deposito nonché il prelievo dei
+recipienti e consegnargli tutti i documenti necessari, segnatamente:
 a.
 
 la documentazione tecnica relativa alla costruzione;
@@ -452,38 +440,42 @@ d.
 
 il rapporto sugli esami e le prove eseguiti.
 
-3 L’organismo di valutazione della conformità si accerta che il fabbricante di recipienti a pressione, il cui prodotto PS × V è superiore a 200 bar × litro, verifichi
-effettivamente gli esami e le prove conformemente all’articolo 15 capoverso 1 lettera c. A scopo di controllo, procede a un prelievo senza preavviso sui luoghi di fabbricazione o di deposito di un recipiente a pressione.
+3 L’organismo di valutazione della conformità si accerta che il fabbricante di reci-
+
+pienti a pressione, il cui prodotto PS  V è superiore a 200 bar  litro, verifichi
+effettivamente gli esami e le prove conformemente all’articolo 15 capoverso 1
+lettera c. A scopo di controllo, procede a un prelievo senza preavviso sui luoghi di
+fabbricazione o di deposito di un recipiente a pressione.
+
 4 Fornisce al Seco il rapporto di controllo.
 
-Art. 17
+Art. 1711
 
 Dichiarazione di conformità
 
 1 Mediante la dichiarazione di conformità, il fabbricante del recipiente a pressione o
 
-chi lo mette in circolazione attesta che il recipiente a pressione corrisponde alla
-documentazione tecnica relativa alla costruzione di cui all’allegato 3 numero 3 e per
-la quale è stato rilasciato un attestato di conformità, oppure a un modello approvato.
-2 Allega la dichiarazione di conformità al recipiente a pressione.
+il suo rappresentante con sede in Svizzera attesta che il recipiente a pressione corrisponde alla documentazione tecnica relativa alla costruzione di cui all’allegato 3
+numero 3 e per la quale è stato rilasciato un attestato di conformità, oppure a un
+modello approvato.
+2 La dichiarazione di conformità deve essere redatta in una lingua ufficiale svizzera
 
-7
-
-819.122
-
+o in inglese.
 Art. 18
-
-Prevenzione degli infortuni
 
 Organismi di valutazione della conformità
 
 1 Gli organismi di valutazione della conformità, a cui si deve ricorrere per le proce-
 
 dure di cui agli articoli 9–16, devono essere per il settore specifico:
+
+11
+12
+
 a.
 
-accreditati ai sensi dell’ordinanza del 17 giugno 19966 sull’accreditamento e
-sulla designazione;
+accreditati ai sensi dell’ordinanza del 17 giugno 199612 sull’accreditamento
+e sulla designazione;
 
 b.
 
@@ -493,70 +485,63 @@ c.
 
 autorizzati in altro modo dal diritto svizzero.
 
+Nuovo testo giusta il n. II 6 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
+RS 946.512
+
+7
+
+819.122
+
+Prevenzione degli infortuni
+
 2 Chi si riferisce alla documentazione di organismi non menzionati nel capoverso 1
 
 deve dimostrare in maniera credibile che le procedure applicate e la qualifica
 dell’organismo in questione soddisfano le esigenze svizzere (art. 18 cpv. 2 LOTC).
 
-Sezione 4: Controllo successivo
+Sezione 4:13 Sorveglianza del mercato
 Art. 19
-
-Competenza e partecipazione di altre autorità e organizzazioni
-
-1 La competenza e la partecipazione di altre autorità e organizzazioni in materia di
-
-controlli successivi sono disciplinate dagli articoli 11 e 12 dell’ordinanza del
-12 giugno 19957 sulla sicurezza delle installazioni e degli apparecchi tecnici (OSIT).
-2 Se si tratta di componenti o installazioni elettrici, la competenza è disciplinata
-
-dalla legislazione sugli impianti elettrici.
+La sorveglianza dei recipienti semplici a pressione è disciplinata dagli articoli 20–28
+dell’ordinanza del 19 maggio 201014 sulla sicurezza dei prodotti.
 Art. 20
-
-Compiti, competenze e provvedimenti degli organi di controllo
-
-Gli articoli 13 e 13a OSIT8 disciplinano i compiti e le competenze degli organi di
-controllo nonché i provvedimenti che questi ultimi possono adottare.
+Abrogato
 
 Sezione 5: Disposizioni finali
 Art. 21
 
 Disposizioni transitorie
 
-1 I recipienti a pressione conformi all’ordinanza del 19 marzo 19389 concernente
+1 I recipienti a pressione conformi all’ordinanza del 19 marzo 193815 concernente
 
 l’impianto e l’esercizio di recipienti a pressione possono ancora essere messi in
 circolazione fino al 30 giugno 2005 conformemente alle disposizioni di tale ordinanza.
-2 L’impianto e l’esercizio di recipienti a pressione messi in circolazione conformemente alla presente ordinanza, sono disciplinati dalle disposizioni dell’ordinanza
+2 L’impianto e l’esercizio di recipienti a pressione messi in circolazione conforme-
+
+mente alla presente ordinanza, sono disciplinati dalle disposizioni dell’ordinanza
 concernente l’impianto e l’esercizio di recipienti a pressione.
-
-6
-7
-8
-9
-
-8
-
-RS 946.512
-RS 819.11
-RS 819.11
-RS 832.312.12
-
-Recipienti semplici a pressione
-
 Art. 22
-
-819.122
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
-9
+13
+14
+15
+
+8
+
+Nuovo testo giusta il n. II 6 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
+RS 930.111
+[CS 8 388; RU 1954 233, 2006 2437 art. 8 n. 2. RU 2007 2943 art. 17 cpv. 1 lett. b n. 1].
+Vedi ora l'O del 15 giu. 2007 sulla sicurezza e la protezione della salute dei lavoratori
+nell’utilizzo di attrezzature a pressione (RS 832.312.12).
+
+Recipienti semplici a pressione
 
 819.122
-
-Prevenzione degli infortuni
-
 Allegato 1
 (art. 2 cpv. 2)
 
@@ -566,8 +551,7 @@ Definizioni e simboli
 Definizioni
 a.
 
-La temperatura minima ammissibile (TSmin) è la temperatura più bassa
-specificata dal fabbricante per la quale il recipiente è stato concepito.
+La temperatura minima ammissibile (TSmin) è la temperatura più bassa specificata dal fabbricante per la quale il recipiente è stato concepito.
 
 b.
 
@@ -595,8 +579,6 @@ varianti della famiglia devono comprendere almeno una virola;
 devono comprendere virole. Le variazioni di lunghezza che implicano
 modifiche delle aperture e/o dei manicotti saldati devono essere indicate sul progetto di ciascuna variante.
 
-10
-
 e.
 
 Un lotto di recipienti è costituito al massimo da 3000 recipienti a pressione
@@ -606,26 +588,31 @@ f.
 
 Si tratta di fabbricazione in serie qualora più recipienti a pressione di uno
 stesso tipo siano fabbricati secondo un processo di fabbricazione continuo
-nel corso di un determinato periodo, conformemente ad una concezione comune e con i medesimi procedimenti di fabbricazione.
+nel corso di un determinato periodo, conformemente ad una concezione
+comune e con i medesimi procedimenti di fabbricazione.
 
 g.
 
 Certificato di controllo: documento nel quale il fabbricante certifica che i
 prodotti consegnati sono conformi alle ordinazioni e nel quale fornisce i
-risultati – segnatamente la composizione chimica e le caratteristiche meccaniche – delle prove correnti di stabilimento, eseguite sui prodotti ottenuti
-con gli stessi procedimenti di fabbricazione utilizzati per i prodotti forniti,
-ma non necessariamente sui prodotti consegnati.
+risultati – segnatamente la composizione chimica e le caratteristiche meccaniche – delle prove correnti di stabilimento, eseguite sui prodotti ottenuti con
+gli stessi procedimenti di fabbricazione utilizzati per i prodotti forniti, ma
+non necessariamente sui prodotti consegnati.
 
-Recipienti semplici a pressione
+9
+
+819.122
 
 2
 
-819.122
+10
+
+Prevenzione degli infortuni
 
 Simboli
 A
 
-allungamento dopo la rottura (L0 = 5,65 √S0)
+allungamento dopo la rottura (L0 = 5,65 S0)
 
 %
 
@@ -661,13 +648,13 @@ bar
 
 Rp1,0
 
-limite convenzionale di elasticità a 1,0%
+limite convenzionale di elasticità a 1,0 %
 
 N/mm2
 
 Rp0,2
 
-limite convenzionale di elasticità a 0,2%
+limite convenzionale di elasticità a 0,2 %
 
 N/mm2
 
@@ -713,11 +700,9 @@ Rm, min
 
 resistenza minima alla trazione a temperatura ambiente N/mm2
 
-11
-
 819.122
 
-Prevenzione degli infortuni
+Recipienti semplici a pressione
 
 Allegato 2
 (art. 4 cpv. 2)
@@ -748,8 +733,7 @@ come descritto nell’allegato 3, redatto dal fabbricante.
 
 Recipienti d’acciaio
 Gli acciai di qualità non legati, devono soddisfare le seguenti disposizioni:
-a. essere di acciaio non effervescente e forniti previo trattamento di
-normalizzazione o in uno stato equivalente;
+a. essere di acciaio non effervescente e forniti previo trattamento di normalizzazione o in uno stato equivalente;
 b. il tenore di carbonio sul prodotto deve essere inferiore allo 0,25 % e il
 tenore di zolfo e fosforo deve essere ciascuno inferiore allo 0,05 %;
 c. presentare le caratteristiche meccaniche sul prodotto semilavorato qui
@@ -759,24 +743,24 @@ inferiore a 580 N/mm2;
 – l’allungamento dopo rottura deve essere:
 – se il campione è prelevato parallelamente alla direzione di
 laminazione,
-spessore ≥ 3 mm, A
-≥ 22 %
-≥ 17 %
+spessore  3 mm, A
+ 22 %
 spessore < 3 mm, A80mm
+ 17 %
 – se il campione è prelevato perpendicolarmente alla direzione
 di laminazione,
-spessore ≥ 3 mm, A
-≥ 20 %
+spessore  3 mm, A
+ 20 %
 spessore < 3 mm, A80mm
-≥ 15 %
+ 15 %
 
-12
-
-Recipienti semplici a pressione
-
-–
+11
 
 819.122
+
+Prevenzione degli infortuni
+
+–
 
 il valore medio dell’energia di rottura (KCV), determinato su 3
 campioni, deve essere almeno di 35 J/cm2 in senso longitudinale e
@@ -799,10 +783,10 @@ inferiore o pari a 350 N/mm2,
 – l’allungamento dopo rottura deve essere:
 – se il campione è prelevato parallelamente alla
 direzione di laminazione
-A ≥ 16 %
+A  16 %
 – se il campione è prelevato perpendicolarmente
 alla direzione di laminazione,
-A ≥ 14 %
+A  14 %
 
 1.2
 
@@ -827,13 +811,13 @@ Tutte le parti dei recipienti non soggette a pressione e assemblate mediante
 saldatura devono essere fabbricate con materiali compatibili con quelli degli
 elementi ai quali sono saldate.
 
-13
+12
 
-819.122
+Recipienti semplici a pressione
 
 2
 
-Prevenzione degli infortuni
+819.122
 
 Progettazione dei recipienti a pressione
 Nella progettazione dei recipienti a pressione il fabbricante deve, a seconda
@@ -863,21 +847,21 @@ bombati diversi da quelli emisferici devono avere un profilo cilindrico.
 2.1
 
 Spessore delle pareti
-Se il prodotto PS × V non è superiore a 3000 bar × litro, il fabbricante
-sceglie uno dei metodi di cui ai numeri 2.1.1 e 2.1.2 per determinare lo spessore delle pareti del recipiente a pressione; se il prodotto PS × V è superiore
-a 3000 bar × litro oppure se la temperatura massima ammissibile supera i
+Se il prodotto PS  V non è superiore a 3000 bar  litro, il fabbricante sceglie uno dei metodi di cui ai numeri 2.1.1 e 2.1.2 per determinare lo spessore
+delle pareti del recipiente a pressione; se il prodotto PS  V è superiore a
+3000 bar  litro oppure se la temperatura massima ammissibile supera i
 100 °C, lo spessore è determinato conformemente al metodo di cui al numero 2.1.1.
 Lo spessore effettivo della parete della virola e dei fondi deve essere tuttavia
 almeno di 2 mm per i recipienti di acciaio e almeno di 3 mm per quelli di
 alluminio o lega di alluminio.
 
-14
+13
 
-Recipienti semplici a pressione
+819.122
 
 2.1.1
 
-819.122
+Prevenzione degli infortuni
 
 Metodo di calcolo
 Lo spessore minimo delle parti soggette a pressione va calcolato tenendo
@@ -896,7 +880,8 @@ deve essere moltiplicato per il coefficiente 1,15.
 
 Metodo sperimentale
 Lo spessore delle pareti deve essere determinato in modo da permettere al
-recipiente di resistere, a temperatura ambiente, ad una pressione uguale almeno a 5 volte la pressione massima ammissibile, con un valore di deformazione circonferenziale permanente inferiore o uguale all’1 %.
+recipiente di resistere, a temperatura ambiente, ad una pressione uguale
+almeno a 5 volte la pressione massima ammissibile, con un valore di deformazione circonferenziale permanente inferiore o uguale all’1 %.
 
 3
 
@@ -918,18 +903,19 @@ a quelle dei materiali saldati ed esenti da difetti di superficie e/o interni, t
 da nuocere alla sicurezza dei recipienti a pressione.
 Le saldature devono essere eseguite da saldatori o operatori qualificati,
 d’adeguata perizia, secondo procedimenti di saldatura approvati. Le prove
-per l’approvazione e la qualificazione sono eseguite da organismi di controllo autorizzati. In Svizzera sono quelli accreditati conformemente all’articolo 7 capoverso 1 dell’ordinanza del 17 giugno 199610 sull’accreditamento
-e sulla designazione.
+per l’approvazione e la qualificazione sono eseguite da organismi di controllo autorizzati. In Svizzera sono quelli accreditati conformemente all’articolo
+7 capoverso 1 dell’ordinanza del 17 giugno 199616 sull’accreditamento e
+sulla designazione.
 
-10
+16
+
+14
 
 RS 946.512
 
-15
+Recipienti semplici a pressione
 
 819.122
-
-Prevenzione degli infortuni
 
 Nel corso della produzione il fabbricante deve altresì garantire una costante
 qualità delle saldature mediante esami appropriati secondo modalità adeguate. Su tali esami va redatto un rapporto.
@@ -939,11 +925,11 @@ Messa in servizio dei recipienti a pressione
 Ogni recipiente a pressione deve esser accompagnato dalle istruzioni per
 l’uso redatte dal fabbricante conformemente all’allegato 3 numero 2.
 
-16
+15
 
 819.122
 
-Recipienti semplici a pressione
+Prevenzione degli infortuni
 
 Allegato 3
 (art. 4, 7, 9, 10, 12, 13, 16 e 17)
@@ -952,7 +938,8 @@ Documentazione, istruzione e contrassegno
 1
 
 Indicazioni
-Il recipiente a pressione o la targhetta segnaletica deve recare le seguenti indicazioni:
+Il recipiente a pressione o la targhetta segnaletica deve recare le seguenti
+indicazioni:
 a. pressione massima ammissibile (PS in bar);
 b. temperatura massima ammissibile (TSmax in °C);
 c. temperatura minima ammissibile (TSmin in °C);
@@ -989,18 +976,21 @@ c. un documento descrittivo che precisi:
 – i controlli scelti,
 – tutte le informazioni pertinenti relative alla progettazione dei recipienti a pressione.
 
+16
+
+Recipienti semplici a pressione
+
+819.122
+
+Ove siano utilizzate le procedure di cui agli articoli 11–16, detta documentazione deve comprendere inoltre:
+a. gli attestati relativi all’adeguata qualificazione dei procedimenti di saldatura e dei saldatori o degli operatori;
+b. il certificato di controllo dei materiali utilizzati per la fabbricazione delle parti e degli assemblaggi sottoposti a pressione del recipiente a pressione;
+c. un rapporto sugli esami e sulle prove effettuate o la descrizione dei controlli previsti.
+
 17
 
 819.122
 
-Prevenzione degli infortuni
-
-Ove siano utilizzate le procedure di cui agli articoli 11–16, detta documentazione deve comprendere inoltre:
-a. gli attestati relativi all’adeguata qualificazione dei procedimenti di saldatura e dei saldatori o degli operatori;
-b. il certificato di controllo dei materiali utilizzati per la fabbricazione
-delle parti e degli assemblaggi sottoposti a pressione del recipiente a
-pressione;
-c. un rapporto sugli esami e sulle prove effettuate o la descrizione dei
-controlli previsti.
-
 18
+
+Prevenzione degli infortuni
