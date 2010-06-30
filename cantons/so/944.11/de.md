@@ -3,101 +3,113 @@ jurisdiction: "SO"
 number: "944.11"
 title: "Einführungsverordnung zum Bundesgesetz über den Konsumkredit"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/80119/de"
+version: "2010-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/944.11/versions/3306/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16185"
-format: "pdf"
+format: "lexwork"
 ---
 
 944.11
-Einführungsverordnung zum
-Bundesgesetz über den Konsumkredit
+
+Einführungsverordnung zum Bundesgesetz über den Konsumkredit
+
 (EV KKG)
-KRB Nr. RG 210a/2003 vom 17.März 2004
+
+Vom 17.03.2004 (Stand 01.07.2010)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 39 des Bundesgesetzes über den Konsumkredit (KKG)
-1
-vom 23. März 2001 ), Artikel 71 Absatz 2 der Kantonsverfassung vom
-2
-8. Juni 1986 )
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
-16. Dezember 2003 (RRB Nr. 2003/2399)
+
+gestützt auf Artikel 39 des Bundesgesetzes über den Konsumkredit (KKG) vom 23. März 2001[^1], Artikel 71 Absatz 2 der Kantonsverfassung vom 8. Juni 1986[^2]
+
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 16. Dezember 2003 (RRB Nr. 2003/2399)
+
 beschliesst:
 
-I. Allgemeines
-§ 1.
-Zweck
-Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über den
-Konsumkredit (KKG).
-§ 2.
-Bewilligungsbehörde
-1
-Der Vollzug des Bundesrechts obliegt dem Volkswirtschaftsdepartement.
-2
-Das Volkswirtschaftsdepartement ist ermächtigt, zur Prüfung der Bewilligungsvoraussetzungen mit geeigneten Dritten Leistungsvereinbarungen
-abzuschliessen.
-§ 3.
-Bewilligungspflicht
-Die Gewährung und Vermittlung von Konsumkrediten im Sinne der Bundesgesetzgebung über den Konsumkredit ist bewilligungspflichtig.
+# 1. Allgemeines
 
-II. Verfahren
-§ 4.
-Gesuch
-Wer eine Tätigkeit nach dem KKG ausüben will, hat der Bewilligungsbehörde vorgängig ein schriftliches Gesuch sowie die für die Beurteilung
-notwendigen Unterlagen einzureichen.
+###### § 1 Zweck
 
-________________
-1
+<sup>1</sup> Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über den Konsumkredit (KKG).
 
-)
-)
+###### § 2 Bewilligungsbehörde
 
-2
+<sup>1</sup> Der Vollzug des Bundesrechts obliegt dem Volkswirtschaftsdepartement.
 
-SR 212.214.1.
-BGS 111.1.
+<sup>2</sup> Das Volkswirtschaftsdepartement ist ermächtigt, zur Prüfung der Bewilligungsvoraussetzungen mit geeigneten Dritten Leistungsvereinbarungen abzuschliessen.
 
-1
+###### § 3 Bewilligungspflicht
 
-944.11
-§ 5.
-Erneuerung der Bewilligung
-Wer die Bewilligung erneuern will, hat sechs Monate vor Ablauf der Bewilligungsdauer ein neues Gesuch einzureichen.
-§ 6.
-Publikation
-Erteilung und Entzug von Bewilligungen sind im Amtsblatt zu publizieren.
+<sup>1</sup> Die Gewährung und Vermittlung von Konsumkrediten im Sinne der Bundesgesetzgebung über den Konsumkredit ist bewilligungspflichtig.
 
-III. Gebühren
-§ 7.
-Gebühren
-1
-Die Gebühren richten sich nach § 37 des kantonalen Gebührentarifs ).
+# 2. Verfahren
 
-IV. Rechtsschutz
-§ 8.
-Beschwerde an das Verwaltungsgericht
-Gegen Entscheide des Volkswirtschaftsdepartements kann innert 10 Tagen
-beim Verwaltungsgericht Beschwerde erhoben werden.
+###### § 4 Gesuch
 
-V. Schlussbestimmungen
-§ 9.
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2004 in Kraft. Vorbehalten bleibt das
-fakultative Referendum.
-Im Namen des Kantonsrates
-Gabriele Plüss Fritz Brechbühl
-Präsidentin
-Ratssekretär
+<sup>1</sup> Wer eine Tätigkeit nach dem KKG ausüben will, hat der Bewilligungsbehörde vorgängig ein schriftliches Gesuch sowie die für die Beurteilung notwendigen Unterlagen einzureichen.
+
+###### § 5 Erneuerung der Bewilligung
+
+<sup>1</sup> Wer die Bewilligung erneuern will, hat sechs Monate vor Ablauf der Bewilligungsdauer ein neues Gesuch einzureichen.
+
+###### § 6 Publikation
+
+<sup>1</sup> Erteilung und Entzug von Bewilligungen sind im Amtsblatt zu publizieren.
+
+# 3. …\*
+
+###### § 7\* …
+
+# 3<sup>bis</sup> Strafbestimmungen\*
+
+###### § 7<sup>bis</sup>\* Strafbestimmung
+
+<sup>1</sup> Wer vorsätzlich oder fahrlässig
+
+- a) unvollständige oder unwahre Angaben macht, um in den Besitz einer Bewilligung zu gelangen;
+- b) ohne Bewilligung eine bewilligungspflichtige Tätigkeit ausübt;
+- c) nach der Verweigerung, dem Ablauf oder dem Entzug der Bewilligung eine bewilligungspflichtige Tätigkeit ausübt;
+
+wird mit einer Busse bis zu 20'000 Franken bestraft.
+
+# 4. Rechtsschutz
+
+###### § 8 Beschwerde an das Verwaltungsgericht
+
+<sup>1</sup> Gegen Entscheide des Volkswirtschaftsdepartements kann innert 10 Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
+
+# 5. Schlussbestimmungen
+
+###### § 9 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2004 in Kraft. Vorbehalten bleibt das fakultative Referendum.
+
 Dieser Beschluss unterliegt dem fakultativen Referendum.
+
 Die Referendumsfrist ist am 2. Juli 2004 unbenutzt abgelaufen.
+
 Publiziert im Amtsblatt vom 9. Juli 2004.
 
-________________
-1
+GS 99, 94
 
-)
+# \* Änderungstabelle - Nach Beschluss
 
-2
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 17.03.2004 | 01.01.2004 | Erlass | Erstfassung | GS 99, 94 |
+| 26.01.2010 | 01.07.2010 | Titel 3. | aufgehoben | - |
+| 26.01.2010 | 01.07.2010 | § 7 | aufgehoben | - |
+| 26.01.2010 | 01.07.2010 | Titel 3<sup>bis</sup> | eingefügt | - |
+| 26.01.2010 | 01.07.2010 | § 7<sup>bis</sup> | eingefügt | - |
 
-BGS 615.11.
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.03.2004 | 01.01.2004 | Erstfassung | GS 99, 94 |
+| Titel 3. | 26.01.2010 | 01.07.2010 | aufgehoben | - |
+| § 7 | 26.01.2010 | 01.07.2010 | aufgehoben | - |
+| Titel 3<sup>bis</sup> | 26.01.2010 | 01.07.2010 | eingefügt | - |
+| § 7<sup>bis</sup> | 26.01.2010 | 01.07.2010 | eingefügt | - |
+
+[^1]: SR 212.214.1.
+[^2]: BGS 111.1.
