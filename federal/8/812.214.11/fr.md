@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20100401-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er avril 2010)
+du 9 novembre 2001 (Etat le 1er juillet 2010)
 
 L’Institut suisse des produits thérapeutiques (institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -34,8 +34,11 @@ Sont reconnues au titre de pharmacopée les éditions suivantes:
 a.
 
 Pharmacopoea Europaea, 6e édition (Ph. Eur. 6), de mars 20067, supplément 6.1 à la Pharmacopoea Europaea de mars 20077, supplément 6.2 à la
-Pharmacopoea Europaea de mars 20077, supplément 6.3 à la Pharmacopoea Europaea de mars 20077, supplément 6.4 à la Pharmacopoea Europaea de mars 20087; supplément 6.5 à la Pharmacopoea Europaea de mars
-20087, supplément 6.6 à la Pharmacopoea Europaea de mars 20087 et supplément 6.7 à la Pharmacopoea Europaea de mars 20097;
+Pharmacopoea Europaea de mars 20077, supplément 6.3 à la Pharmacopoea Europaea de mars 20077, supplément 6.4 à la Pharmacopoea
+Europaea de mars 20087; supplément 6.5 à la Pharmacopoea Europaea de
+mars 20087, supplément 6.6 à la Pharmacopoea Europaea de mars 20087,
+supplément 6.7 à la Pharmacopoea Europaea de mars 20097 et supplément
+6.8 à la Pharmacopoea Europaea de juin 20097;
 
 RO 2001 3008
 1
@@ -53,12 +56,12 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 6
-Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 11 déc. 2009, en vigueur
-depuis le 1er avril. 2010 (RO 2009 7091).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 12 mars 2010, en vigueur
+depuis le 1er juillet 2010 (RO 2010 1313).
 7
 Original publié par le Conseil de l’Europe. L’édition originale française peut être obtenue
-à l’OFCL, Vente des publications fédérales, 3003 Berne, aux conditions fixées par
-l’O du 23 nov. 2005 sur les émoluments des publications (RS 172.041.11). Jusqu’à la
+à l’OFCL, Vente des publications fédérales, 3003 Berne, aux conditions fixées
+par l’O du 23 nov. 2005 sur les émoluments des publications (RS 172.041.11). Jusqu’à la
 publication de la version allemande, les épreuves des textes en langue allemande peuvent
 être obtenues auprès de la division Pharmacopée de Swissmedic, Institut suisse
 des produits thérapeutiques.
@@ -70,8 +73,8 @@ b.
 
 Substances thérapeutiques
 
-Pharmacopoea Helvetica, 10e édition (Ph. Helv. 10), de mai 20068, supplément 10.1 à la Pharmacopoea Helvetica de juin 20078 et supplément 10.2 à
-la Pharmacopoea Helvetica de septembre 20088.
+Pharmacopoea Helvetica, 10e édition (Ph. Helv. 10), de mai 20068, supplément 10.1 à la Pharmacopoea Helvetica de juin 20078, supplément 10.2 à la
+Pharmacopoea Helvetica de septembre 20088 et supplément 10.3 à la Pharmacopoea Helvetica de mars 20108.
 
 Art. 1a9
 
@@ -92,8 +95,8 @@ La présente ordonnance entre en vigueur le 1er janvier 2002.
 2
 
 Publiée par Swissmedic, Institut suisse des produits thérapeutiques; elle peut être obtenue
-à l’OFCL, Vente des publications fédérales, 3003 Berne, aux conditions fixées par
-l’O du 23 nov. 2005 sur les émoluments des publications (RS 172.041.11).
+à l’OFCL, Vente des publications fédérales, 3003 Berne, aux conditions fixées
+par l’O du 23 nov. 2005 sur les émoluments des publications (RS 172.041.11).
 Introduit par le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
