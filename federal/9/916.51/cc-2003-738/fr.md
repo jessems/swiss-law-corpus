@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/738"
 title: "Ordonnance du 26 novembre 2003 relative à la déclaration de produits agricoles issus de modes de production interdits en Suisse (Ordonnance agricole sur la déclaration, OAgrD)"
 short: "OAgrD"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20090101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de modes de production interdits en Suisse
 916.51
 
 (Ordonnance agricole sur la déclaration, OAgrD)
-du 26 novembre 2003 (Etat le 1er janvier 2009)
+du 26 novembre 2003 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 18, al. 1, et 177 de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -43,30 +43,13 @@ les œufs de poules domestiques (Gallus domesticus), au sens de l’art. 68 de
 l’ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires
 d’origine animale.3
 
-2 Elle s’applique aussi aux préparations et aux produits à base de viande ci-après, qui
+2 Elle s’applique aussi aux préparations de viande visées à l’art. 3, al. 3, et aux
 
-ont été fabriqués à partir des produits agricoles visés à l’al. 1:
-a.
-
-préparations de viande;
-
-b.
-
-produits de salaison crus et cuits;
-
-c.
-
-produits de salaison crus à cuire;
-
-d.
-
-préparations de viande hachée crue;
-
-e.
-
-préparations aux œufs.
-
-3 Par préparations de viande, on entend la viande rôtie, étuvée ou cuite.
+produits à base de viande visés à l’art. 3, al. 4, de l’ordonnance du DFI du
+23 novembre 2005 sur les denrées alimentaires d’origine animale4, pour autant que
+la part de viande s’élève au moins à 20 % de la masse, et aux préparations aux
+œufs.5
+3 Elle ne s’applique pas aux produits de charcuterie échaudés, crus ou à chair cuite.6
 4 Par préparations aux œufs, on entend les œufs au plat, les œufs cuits ainsi que les
 
 œufs cuits écalés (contenus dans des préparations gastronomiques).
@@ -79,6 +62,14 @@ RS 817.022.108
 3
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6441).
+4
+RS 817.022.108
+5
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2549).
+6
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2549).
 
 1
 
@@ -105,16 +96,16 @@ préparations dans des établissements communautaires tels que les cafés-restau
 les hôpitaux ou les établissements de restauration collective.
 3 Sont interdites en Suisse:
 
-a.4 la production de viande visée à l’art. 1, al. 1, let. a, au moyen d’hormones
+a.7 la production de viande visée à l’art. 1, al. 1, let. a, au moyen d’hormones
 relevant de l’annexe 4 de l’ordonnance du 18 août 2004 sur les médicaments
-vétérinaires5 ou d’antibiotiques et autres substances antimicrobiennes relevant de l’art. 160, al. 8, LAgr qui sont utilisés comme stimulateurs de performance;
-b.6 la production d’œufs visés à l’art. 1, al. 1, let. b, sans que les exigences en
+vétérinaires8 ou d’antibiotiques et autres substances antimicrobiennes relevant de l’art. 160, al. 8, LAgr qui sont utilisés comme stimulateurs de performance;
+b.9 la production d’œufs visés à l’art. 1, al. 1, let. b, sans que les exigences en
 matière d’élevage de poules domestiques figurant à l’annexe 1, tableau 9, de
-l’ordonnance du 23 avril 2008 sur la protection des animaux7 soient remplies.
+l’ordonnance du 23 avril 2008 sur la protection des animaux10 soient remplies.
 4 Pour établir la preuve qu’un produit ou qu’une préparation n’est pas issu d’un
 
 mode de production interdit en Suisse (preuve de l’équivalence des interdictions
-concernant le mode de production), il convient de se référer aux art. 6, 7a ou 8.8
+concernant le mode de production), il convient de se référer aux art. 6, 7a ou 8.11
 Art. 3
 
 Déclaration de la viande
@@ -129,11 +120,11 @@ Déclaration des œufs
 
 Les œufs et les préparations à base de ces œufs doivent porter la mention «élevage
 en batteries non admis en Suisse».
-4
-5
-6
 7
 8
+9
+10
+11
 
 2
 
@@ -145,7 +136,7 @@ Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er 
 RS 455.1
 Nouvelle teneur selon l’annexe 2 de l’O du 27 août 2008 concernant l’importation et le
 transit de produits animaux par voie aérienne en provenance de pays tiers, en vigueur
-depuis le 1er oct. 2008 (RS 916.443.13).
+depuis le 1er oct. 2008 (RO 2008 4173).
 
 Ordonnance agricole sur la déclaration
 
@@ -157,7 +148,7 @@ Forme de la déclaration
 
 1 La déclaration doit être conforme aux dispositions des art. 26 à 28 de l’ordonnance
 
-du 23 novembre 2005 sur les denrées alimentaires et les objets usuels9.10
+du 23 novembre 2005 sur les denrées alimentaires et les objets usuels12.13
 2 Elle doit figurer sur chaque emballage ou étiquette des produits agricoles préem-
 
 ballés. Pour les produits agricoles non emballés, elle doit figurer à l’endroit où ces
@@ -183,8 +174,8 @@ le produit ou la préparation provient d’un pays dans lequel il existe, selon 
 liste des pays visés à l’art. 7, une interdiction légale équivalente du mode de
 production de la matière première correspondante; et
 
-b.11 le flux de marchandises par lot au sens des art. 19 à 21 de l’ordonnance du
-DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires12 est traçable.
+b.14 le flux de marchandises par lot au sens des art. 19 à 21 de l’ordonnance du
+DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires15 est traçable.
 Art. 7
 
 Liste des pays
@@ -200,10 +191,10 @@ de toute la documentation nécessaire.
 
 d’interdiction des modes de production.
 
-9
-10
-11
 12
+13
+14
+15
 
 RS 817.02
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
@@ -221,7 +212,7 @@ Agriculture
 4 L’office vérifie chaque année si les pays remplissent toujours les conditions leur
 
 permettant de figurer sur la liste. Si tel n’est pas le cas, il les radie.
-Art. 7a13
+Art. 7a16
 
 Preuve de l’équivalence des interdictions concernant le mode de
 production, sur la base des programmes nationaux pour le bétail non
@@ -243,7 +234,7 @@ c.
 
 si le flux de marchandises peut être entièrement reconstitué grâce aux lots au
 sens des art. 19 à 21 de l’ordonnance du DFE du 23 novembre 2005 sur
-l’étiquetage et la publicité des denrées alimentaires14.
+l’étiquetage et la publicité des denrées alimentaires17.
 
 Art. 8
 
@@ -253,32 +244,32 @@ de production, sur la base de directives de production
 1 La preuve de l’équivalence des interdictions concernant le mode de production, sur
 
 la base de directives de production, est fournie si:
-a.15 l’importateur dispose d’une décision exécutoire visée à l’art. 9, al. 3, laquelle
+a.18 l’importateur dispose d’une décision exécutoire visée à l’art. 9, al. 3, laquelle
 reconnaît l’équivalence quant à l’interdiction concernée d’un mode de production;
 b.
 
 toute marchandise importée est accompagnée de l’attestation délivrée par
 l’organisme de certification; et
 
-c.16 le flux de marchandises par lot au sens des art. 19 à 21 de l’ordonnance du
-DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires17 est traçable.
+c.19 le flux de marchandises par lot au sens des art. 19 à 21 de l’ordonnance du
+DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires20 est traçable.
 2 L’attestation de l’organisme de certification doit contenir notamment le nom des
 
 entreprises de production, de transformation et de commercialisation et confirmer
 que l’interdiction de production reconnue comme équivalente par l’office est respectée.
 
-13
-
-14
-15
 16
+
 17
+18
+19
+20
 
 4
 
 Introduit par l’annexe 2 de l’O du 27 août 2008 concernant l’importation et le transit de
 produits animaux par voie aérienne en provenance de pays tiers, en vigueur depuis le
-1er oct. 2008 (RS 916.443.13).
+1er oct. 2008 (RO 2008 4173).
 RS 817.022.21
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6441).
@@ -331,7 +322,7 @@ Publication
 1 L’office établit périodiquement une liste des produits qui, en vertu de la reconnais-
 
 sance des directives de production relevant du droit privé, sont reconnus comme
-équivalents quant à l’interdiction d’un mode de production.18
+équivalents quant à l’interdiction d’un mode de production.21
 2 Cette liste mentionne notamment l’importateur, le produit, le pays de production de
 la matière première et l’entreprise de production.
 3 L’office est libre de choisir la forme de la publication.
@@ -342,12 +333,12 @@ Organismes de certification
 
 Pour le domaine spécifique concerné, les organismes de certification doivent être:
 
-18
-19
+21
+22
 
 a.
 
-accrédités en Suisse en vertu de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation19;
+accrédités en Suisse en vertu de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation22;
 
 b.
 
@@ -395,8 +386,8 @@ personnes doivent connaître la législation suisse pertinente;
 
 c.
 
-garantir que les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données20 et celles de l’ordonnance du 14 juin 1993 relative à la loi
-fédérale sur la protection des données21 sont observées;
+garantir que les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données23 et celles de l’ordonnance du 14 juin 1993 relative à la loi
+fédérale sur la protection des données24 sont observées;
 
 d.
 
@@ -424,11 +415,11 @@ Art. 15
 Abrogation du droit en vigueur
 
 L’ordonnance du 3 novembre 1999 relative à la déclaration de produits agricoles
-issus de modes de production interdits en Suisse22 est abrogée.
+issus de modes de production interdits en Suisse25 est abrogée.
 
-20
-21
-22
+23
+24
+25
 
 6
 
@@ -440,14 +431,14 @@ Ordonnance agricole sur la déclaration
 
 916.51
 
-Art. 1623
+Art. 1626
 Art. 17
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-23
+26
 
 Abrogés par le ch. IV 76 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
