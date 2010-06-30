@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Verordnung vom 7. November 2007 über die Gebühren des Bundesamtes für Strassen (Gebührenverordnung ASTRA, GebV-ASTRA)"
 short: "GebV-ASTRA"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20080101-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren des Bundesamtes für Strassen
 (Gebührenverordnung ASTRA, GebV-ASTRA)
-vom 7. November 2007 (Stand am 1. Januar 2008)
+vom 7. November 2007 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -79,8 +79,13 @@ Gemäss Bundesgesetzgebung erhobene Gebühren und Kosten
 
 Verzicht auf Gebührenerhebung
 
-Daten aus dem Managementinformationssystem Strasse und Strassenverkehr werden
-kostenlos abgegeben, wenn sie für den Eigengebrauch bestimmt sind. Davon ausgenommen sind Spezialauswertungen, die auf Bestellung hin hergestellt werden.
+1 Daten aus dem Managementinformationssystem Strasse und Strassenverkehr wer-
+
+den kostenlos abgegeben, wenn sie für den Eigengebrauch bestimmt sind. Davon
+ausgenommen sind Spezialauswertungen, die auf Bestellung hin hergestellt werden.
+2 Für die Weitergabe von Daten des Bundesinventars nach Artikel 3 Absatz 1 der
+
+Verordnung vom 14. April 20104 über das Bundesinventar der historischen Verkehrswege der Schweiz wird keine Gebühr erhoben.5
 Art. 6
 
 Gebührenzuschlag
@@ -109,7 +114,7 @@ Art. 9
 
 Aufhebung bisherigen Rechts
 
-Die Gebührenverordnung ASTRA vom 19. Juni 19954 wird aufgehoben.
+Die Gebührenverordnung ASTRA vom 19. Juni 19956 wird aufgehoben.
 Art. 10
 
 Übergangsbestimmung
@@ -120,11 +125,14 @@ Art. 11
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
-
 4
+5
+6
 
 2
 
+SR 451.13
+Eingefügt durch Anhang Ziff. 1 der V über das Bundesinventar der historischen Verkehrswege der Schweiz vom 14. April 2010, in Kraft seit 1. Juli 2010 (AS 2010 1593).
 [AS 1995 3991, 1998 1796 Art. 1 Ziff. 3, 2002 4212 Art. 29 Abs. 2 Ziff. 3, 2003 3369,
 2006 1673 4705 Ziff. II 61]
 
@@ -141,7 +149,7 @@ Franken
 
 Erteilung oder Verweigerung von Bewilligungen für Importund grenzüberschreitende Transitfahrten mit einem Ausnahmefahrzeug oder mit unteilbarem Ladegut (Art. 78 Abs. 2
 und 79 Abs. 1 und 5 der Verkehrsregelnverordnung vom
-13. Nov. 19625, VRV)
+13. Nov. 19627, VRV)
 
 1.1
 
@@ -231,7 +239,7 @@ elektronischem Datenträger (Rohdaten), pro Auswertung
 3.6
 3.7
 
-5
+7
 
 400
 
@@ -311,7 +319,7 @@ der Nationalstrassen
 5.1
 
 Bewilligungen für Versorgungs- und Verpflegungseinrichtungen auf Rastplätzen (Art. 7 der Nationalstrassenverordnung
-vom 7. Nov. 20076, NSV)
+vom 7. Nov. 20078, NSV)
 
 300
 
@@ -328,7 +336,7 @@ nach Zeitaufwand
 
 bis 5000
 
-6
+8
 
 4
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Ordonnance du 7 novembre 2007 régissant les émoluments de l'Office fédéral des routes (Ordonnance sur les émoluments de l'OFROU, OEmol-OFROU)"
 short: "OEmol-OFRO"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20080101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des routes
 172.047.40
 
 (Ordonnance sur les émoluments de l’OFROU, OEmol-OFROU)
-du 7 novembre 2007 (Etat le 1er janvier 2008)
+du 7 novembre 2007 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -62,7 +62,9 @@ le temps consacré, pour les autres cas.
 2 Le tarif horaire pour les émoluments fixés en fonction du temps consacré varie
 
 entre 100 et 300 francs en fonction des connaissances techniques requises.
+3 Seules les demi-heures et les heures de travail pleines sont prises en compte pour le
 
+calcul de l’émolument.
 RO 2007 5773
 1
 RS 172.010
@@ -74,18 +76,19 @@ RS 172.041.1
 1
 
 172.047.40
+Art. 5
 
 Emoluments et frais perçus selon la législation fédérale
 
-3 Seules les demi-heures et les heures de travail pleines sont prises en compte pour le
-
-calcul de l’émolument.
-Art. 5
-
 Renonciation aux émoluments
 
-Les données extraites du système d’information pour la gestion des routes et du
+1 Les données extraites du système d’information pour la gestion des routes et du
+
 trafic sont remises gratuitement si elles sont destinées à l’usage privé. Cette disposition ne s'applique pas aux exploitations spéciales faisant l’objet d’une commande.
+2 Aucun émolument n’est perçu pour la transmission des données de l’inventaire
+fédéral visé à l’art. 3, al. 1, de l’ordonnance du 14 avril 2010 concernant l’inventaire
+fédéral des voies de communication historiques de la Suisse4.5
+
 Art. 6
 
 Supplément d’émolument
@@ -116,7 +119,7 @@ Art. 9
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 19 juin 1995 sur les émoluments de l’OFROU4 est abrogée.
+L’ordonnance du 19 juin 1995 sur les émoluments de l’OFROU6 est abrogée.
 Art. 10
 
 Disposition transitoire
@@ -124,22 +127,37 @@ Disposition transitoire
 Les procédures administratives et les prestations qui ne sont pas encore achevées au
 moment de l’entrée en vigueur de la présente ordonnance sont régies par le droit
 antérieur.
+
+4
+5
+
+6
+
+2
+
+RS 451.13
+Introduit par le ch. 1 de l’annexe à l’O du 14 avril 2010 concernant l’inventaire fédéral
+des voies de communication historiques de la Suisse, en vigueur depuis le 1er juillet 2010
+(RO 2010 1593).
+[RO 1995 3991, 1998 1796 art. 1 ch. 3, 2002 4212 art. 29 al. 2 ch. 3, 2003 3369,
+2006 1673 4705 ch. II 61]
+
+Ordonnance sur les émoluments de l’OFROU
+
 Art. 11
+
+172.047.40
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-4
-
-2
-
-[RO 1995 3991, 1998 1796 art. 1 ch. 3, 2002 4212 art. 29 al. 2 ch. 3, 2003 3369, 2006
-1673 4705 ch. II 61]
-
-Ordonnance sur les émoluments de l’OFROU
+3
 
 172.047.40
+
+Emoluments et frais perçus selon la législation fédérale
+
 Annexe
 (art. 4)
 
@@ -151,7 +169,7 @@ francs
 Octroi ou refus d’autorisations pour l’importation ou le transit
 transfrontalier avec un véhicule spécial ou un chargement
 indivisible (art. 78, al. 2, et 79, al. 1 et 5, de l’ordonnance du
-13 nov. 1962 sur les règles de la circulation routière, OCR5)
+13 nov. 1962 sur les règles de la circulation routière, OCR7)
 
 1.1
 
@@ -248,18 +266,17 @@ d’évaluation sur support de données électronique
 
 2100
 
-5
+7
 
-400
+4
 
 RS 741.11
 
-3
+400
+
+Ordonnance sur les émoluments de l’OFROU
 
 172.047.40
-
-Emoluments et frais perçus selon la législation fédérale
-
 francs
 
 3.8
@@ -324,7 +341,7 @@ nationales
 
 Autorisation pour des installations destinées au ravitaillement
 et à la restauration sur les aires de repos
-(art. 7 de l’ordonnance du 7 nov. 2007 sur les routes nationales6)
+(art. 7 de l’ordonnance du 7 nov. 2007 sur les routes nationales8)
 
 65
 
@@ -346,8 +363,14 @@ routière: en fonction du temps consacré
 jusqu’à
 5000
 
-6
-
-4
+8
 
 RS 725.111
+
+5
+
+172.047.40
+
+6
+
+Emoluments et frais perçus selon la législation fédérale
