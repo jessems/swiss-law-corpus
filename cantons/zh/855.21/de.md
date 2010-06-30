@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "855.21"
 title: "Verordnung über Invalideneinrichtungen für erwachsene Personen"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/855.21-059.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/855.21-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23498"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -99,9 +99,9 @@ Neben den Regelungen gemäss § 14 Abs. 2 IEG enthalten die mit den Einrichtunge
 - b. die Finanzierung des Bauvorhabens oder der Anschaffung sichergestellt ist,
 - c. bei Bauvorhaben der Bau und die Räumlichkeiten den Bedürfnissen der invaliden Menschen entsprechen und einer zweckmässigen und wirtschaftlichen Betriebsführung dienen.
 
-###### § 13 b. Subventionen
+###### § 13[^5] b. Subventionen
 
-<sup>1</sup> Mit der Genehmigung des Bauvorhabens oder der Anschaffung werden die anrechenbaren Ausgaben und die Beitragshöhe festgelegt.
+<sup>1</sup> Mit der Genehmigung des Bauvorhabens oder der Anschaffung werden die anrechenbaren Ausgaben und die Beitragshöhe durch das Kantonale Sozialamt festgelegt.
 
 <sup>2</sup> Anrechenbar sind Ausgaben für Bauvorhaben und Anschaffungen, die direkt zur Erfüllung der vereinbarten Leistungen notwendig sind. Nicht anrechenbar sind
 
@@ -110,6 +110,8 @@ Neben den Regelungen gemäss § 14 Abs. 2 IEG enthalten die mit den Einrichtunge
 - c. Mehrauslagen wegen besonders kostspieliger Ausführung oder Ausstattung der Bauten,
 - d. die Erwerbskosten für Land, das nicht als Bauplatz samt erforderlichem Umschwung benötigt wird,
 - e. die Kosten für andere unnötige, unzweckmässige oder den Verhältnissen nicht angemessene Vorkehrungen.
+
+<sup>3</sup> Nach Abschluss der Bauarbeiten oder Tätigung der Anschaffung ist eine von den zuständigen Organen genehmigte Investitionsrechnung einzureichen. Das Kantonale Sozialamt richtet nach deren Überprüfung den Staatsbeitrag aus. Es kann vorgängig Teilzahlungen leisten.
 
 ###### § 14 c. Ausführung
 
@@ -138,7 +140,7 @@ Neben den Regelungen gemäss § 14 Abs. 2 IEG enthalten die mit den Einrichtunge
 
 <sup>1</sup> Die Ausrichtung von Subventionen an Organisationen gemäss § 19 IEG setzt voraus, dass diese kantonsweit tätig sind, ihre Dienstleistungen nach wirtschaftlichen Gesichtspunkten erbringen und an den Dienstleistungen ein öffentliches Interesse besteht.
 
-<sup>2</sup> In erster Linie werden Organisationen subventioniert, die Dienstleistungen für erwachsene invalide Menschen anbieten, die auf Grund der Schwere ihrer Behinderung andere behindertengerechte Angebote nicht selbstständig nutzen können.
+<sup>2</sup> In erster Linie werden Organisationen subventioniert, die Dienstleistungen für erwachsene invalide Menschen anbieten, die aufgrund der Schwere ihrer Behinderung andere behindertengerechte Angebote nicht selbstständig nutzen können.
 
 <sup>3</sup> Das Kantonale Sozialamt schliesst mit den Organisationen Leistungsvereinbarungen gemäss § 14 IEG ab.
 
@@ -154,3 +156,4 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 [^2]: LS 855.2.
 [^3]: SR 831.26.
 [^4]: SR 830.1.
+[^5]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 388; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
