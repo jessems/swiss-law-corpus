@@ -1,0 +1,167 @@
+---
+jurisdiction: "BE"
+number: "326.1"
+title: "Einführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten"
+lang: "de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/132615/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23623"
+format: "pdf"
+---
+
+326.1
+2. September 2009
+
+Einführungsgesetz
+zum Bundesgesetz über die Hilfe an Opfer von Straftaten (EG OHG)
+Der Grosse Rat des Kantons Bern,
+gestützt auf Artikel 9, 15 und 29 des Bundesgesetzes vom 23. März 2007 über die Hilfe an Opfer von
+Straftaten (Opferhilfegesetz, OHG [SR 312.5]),
+auf Antrag des Regierungsrates,
+beschliesst:
+1. Beratungsstellen
+Art. 1
+Angebot
+1 Die Gesundheits- und Fürsorgedirektion sorgt für ein Angebot an Beratungsstellen im Sinne von Artikel
+
+9 OHG.
+2 Sie koordiniert das Angebot und kann den Beratungsstellen die dazu notwendigen Weisungen erteilen.
+3 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion schliesst Leistungsverträge mit den
+
+Beratungsstellen ab.
+4 Sie kann zur Erfüllung besonderer Aufgaben andere Verträge mit Dritten abschliessen.
+
+Art. 2
+Information über die Opferhilfe
+Die Beratungsstellen machen ihr Angebot in der Öffentlichkeit und bei Institutionen bekannt.
+Art. 3
+Leistungsverträge
+1. Voraussetzungen
+1 Für den Abschluss von Leistungsverträgen gelten die folgenden Voraussetzungen:
+
+a
+
+ein ausgewiesener Bedarf gemäss Planung der Gesundheits- und Fürsorgedirektion,
+
+b
+
+eine genügende fachliche Ausbildung der in der Beratung tätigen Personen,
+
+c
+
+eine der Aufgabe entsprechende Organisation der Beratungsstellen.
+
+2 Beim Abschluss von Leistungsverträgen ist auf die Einhaltung der orts- und branchenüblichen
+
+Arbeitsbedingungen zu achten.
+Art. 4
+2. Inhalt
+Die Leistungsverträge regeln insbesondere folgenden Inhalt:
+a
+
+die zu erbringenden Leistungen,
+
+b
+
+die Abgeltung,
+
+c
+
+die Folgen einer Unter- oder Überdeckung,
+
+d
+
+die Ziele und die Überprüfung von deren Erreichung,
+
+e
+
+die Bereitstellung der notwendigen Daten und Informationen.
+
+Art. 5
+3. Verletzung der Verträge
+1 Verletzt eine Beratungsstelle vertragliche Pflichten, kann die zuständige Stelle der Gesundheits- und
+
+Fürsorgedirektion die Abgeltungen nach erfolgloser Mahnung durch Verfügung kürzen, einstellen oder sie
+samt Zins seit der Auszahlung zurückfordern.
+2 Bei schwerwiegenden Pflichtverletzungen können die Verträge fristlos gekündigt werden.
+
+Art. 6
+Aufsicht
+1 Die Beratungsstellen unterstehen der Aufsicht der Gesundheits- und Fürsorgedirektion.
+2 Sie stellen der Gesundheits- und Fürsorgedirektion fristgerecht alle Daten zur Verfügung, die für die
+
+Planung und die Aufsichtstätigkeit erforderlich sind.
+2. Beratung, Soforthilfe und längerfristige Hilfe der Beratungsstellen
+Art. 7
+Angebot
+1 Die Beratungsstellen beraten das Opfer sowie seine Angehörigen und leisten Soforthilfe und
+
+längerfristige Hilfe rasch und formlos.
+2 Auf Begehren des Opfers oder seiner Angehörigen erlässt die Gesundheits- und Fürsorgedirektion eine
+
+Verfügung.
+3 Der Regierungsrat regelt den Umfang der Soforthilfe und der längerfristigen Hilfe der Beratungsstellen
+
+durch Verordnung.
+3. Kostenbeiträge für längerfristige Hilfe Dritter
+Art. 8
+Angebot
+1 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion legt den Kostenbeitrag an die
+
+längerfristige Hilfe Dritter auf Gesuch des Opfers oder seiner Angehörigen in Briefform fest.
+2 Auf Begehren des Opfers oder seiner Angehörigen erlässt die Gesundheits- und Fürsorgedirektion eine
+
+Verfügung.
+3 Der Regierungsrat regelt den Umfang der längerfristigen Hilfe Dritter durch Verordnung.
+
+4. Entschädigung und Genugtuung
+Art. 9
+Die Gesundheits- und Fürsorgedirektion setzt die Höhe der Entschädigung und der Genugtuung auf
+Gesuch des Opfers oder seiner Angehörigen fest.
+5. Gemeinsame Bestimmungen
+Art. 10
+Akteneinsicht
+Die Gesundheits- und Fürsorgedirektion ist befugt, die gerichtlichen Akten einzusehen.
+Art. 11
+Befreiung von der Mitteilungspflicht
+Mitarbeiterinnen und Mitarbeiter der Gesundheits- und Fürsorgedirektion, welche Gesuche um Leistungen
+gemäss Opferhilfegesetz bearbeiten, sind von der Mitteilungspflicht gemäss Artikel 201 des Gesetzes vom
+15. März 1995 über das Strafverfahren (StrV [BSG 321.1]) ausgenommen.
+Art. 12
+Geltendmachung von auf den Kanton übergegangenen Ansprüchen
+Die Gesundheits- und Fürsorgedirektion ist zuständig für die Geltendmachung von auf den Kanton
+übergegangenen Ansprüchen.
+Art. 13
+Lastenausgleich
+
+Die Aufwendungen des Kantons für die Opferhilfe unterliegen der Lastenverteilung gemäss der
+Sozialhilfegesetzgebung.
+Art. 14
+Vertretung gegenüber Bund und Kantonen
+Die Gesundheits- und Fürsorgedirektion vertritt den Kanton gegenüber dem Bund und den anderen
+Kantonen.
+Art. 15
+Rechtspflege
+Die Verfügungen der Gesundheits- und Fürsorgedirektion können mit Beschwerde beim
+Verwaltungsgericht des Kantons Bern angefochten werden.
+6. Schlussbestimmungen
+Art. 16
+Änderung von Erlassen
+Folgende Erlasse werden geändert:
+1. Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung
+(Organisationsgesetz, OrG [BSG 152.01])
+2. Gesetz vom 6. Oktober 1940 betreffend die Einführung des Schweizerischen Strafgesetzbuches
+(EG StGB [BSG 311.1])
+3. Gesetz vom 15. März 1995 über das Strafverfahren (StrV [BSG 321.1])
+Art. 17
+Inkrafttreten
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+Bern, 2. September 2009
+Im Namen des Grossen Rates
+Die Präsidentin: Bornoz Flück
+Der Vizestaatsschreiber: Schwob
+RRB Nr. 0613 vom 28. April 2010:
+Inkraftsetzung auf den 1. Juli 2010
+Anhang
+2.9.2009 EG
+BAG 10–43, in Kraft am 1. 7. 2010
