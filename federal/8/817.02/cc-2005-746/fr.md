@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/746"
 title: "Ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels (ODAlOUs)"
 short: "ODAlOUs"
 lang: "fr"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/746/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-746-20090501-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/746/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-746-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,16 @@ sur les denrées alimentaires et les objets usuels
 817.02
 
 (ODAlOUs)
-du 23 novembre 2005 (Etat le 1er mai 2009)
+du 23 novembre 2005 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu la loi du 9 octobre 1992 sur les denrées alimentaires (LDAl)1,
 vu les art. 16, al. 2, et 17 de la loi du 21 mars 2003 sur le génie génétique (LGG)2,
 vu l’art. 29 de la loi du 7 octobre 1983 sur la protection de l’environnement (LPE)3,
-vu l’art. 4 de la loi fédérale du 19 mars 1976 sur la sécurité d’installations et
-d’appareils techniques (LSIT)4,
+vu l’art. 4, al. 1, de la loi fédérale du 12 juin 2009 sur la sécurité des produits
+(LSPro)4,
 en application de la loi fédérale du 6 octobre 1995 sur les entraves techniques au
-commerce (LETC)5,
+commerce (LETC)5, 6
 arrête:
 
 Chapitre 1
@@ -61,11 +61,6 @@ d.
 l’importation, le transit et l’exportation des denrées alimentaires et des objets
 usuels;
 
-e.
-
-la perception d’émoluments par les autorités fédérales et les autorités cantonales pour l’exécution de la législation sur les denrées alimentaires et les
-objets usuels;
-
 RO 2005 5451
 1
 RS 817.0
@@ -74,16 +69,25 @@ RS 814.91
 3
 RS 814.01
 4
-RS 819.1
+RS 930.11
 5
 RS 946.51
+6
+Nouvelle teneur selon le ch. II 4 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
 
 1
 
 817.02
-f.
 
 Denrées alimentaires et objets usuels
+
+e.
+
+la perception d’émoluments par les autorités fédérales et les autorités cantonales pour l’exécution de la législation sur les denrées alimentaires et les
+objets usuels;
+
+f.
 
 la délégation de la compétence législative et la procédure fédérale de décision en matière de denrées alimentaires et d’objets usuels.
 
@@ -91,19 +95,19 @@ la délégation de la compétence législative et la procédure fédérale de d�
 
 a.
 
-de l’ordonnance du 23 novembre 2005 sur la production primaire6 et de
+de l’ordonnance du 23 novembre 2005 sur la production primaire7 et de
 l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le
-contrôle des viandes7 ainsi que des actes législatifs afférents;
+contrôle des viandes8 ainsi que des actes législatifs afférents;
 
 b.
 
 de l’ordonnance du 30 octobre 1985 concernant les émoluments perçus par
-l’Office vétérinaire fédéral8.
+l’Office vétérinaire fédéral9.
 
 3 Les art. 10, 14 à 29 et 50 à 54 ne s’appliquent pas au tabac, aux produits du tabac
 
 ni aux produits contenant des succédanés du tabac; ces produits sont régis par les
-dispositions correspondantes de l’ordonnance du 27 octobre 2004 sur le tabac9.10
+dispositions correspondantes de l’ordonnance du 27 octobre 2004 sur le tabac10.11
 Art. 2
 
 Définitions
@@ -117,18 +121,18 @@ de denrées alimentaires, notamment qui en fabrique, en transforme, en traite,
 en entrepose, en transporte, en étiquette, en promeut ou en remet; tout établissement qui fabrique, transforme, traite, entrepose, transporte, étiquette,
 promeut ou remet des objets usuels est assimilé à un établissement du secteur alimentaire;
 
-b.11 détaillant: tout établissement du secteur alimentaire qui s’occupe de denrées
+b.12 détaillant: tout établissement du secteur alimentaire qui s’occupe de denrées
 alimentaires ou d’objets usuels, notamment qui fabrique, transforme, traite
 ou entrepose des denrées alimentaires ou des objets usuels sur le lieu de vente ou de remise au consommateur; sont réputés tels les magasins, les restaurants, les établissements de restauration collective et les restaurants
 d’entreprise, de même que les centres de distribution des grands distributeurs
 et les grossistes;
 
-6
 7
 8
 9
 10
 11
+12
 
 2
 
@@ -143,10 +147,6 @@ remise: la détention en vue de la vente, la mise en vente, la cession à titre
 gratuit ou onéreux et la distribution de denrées alimentaires ou d’objets
 usuels;
 
-e.
-
-conditionnement: l’enveloppe ou le contenant en contact direct avec la denrée alimentaire;
-
 RS 916.020
 RS 817.190
 RS 916.472
@@ -159,6 +159,10 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1e
 Ordonnance
 
 817.02
+
+e.
+
+conditionnement: l’enveloppe ou le contenant en contact direct avec la denrée alimentaire;
 
 f.
 
@@ -207,39 +211,40 @@ exemple les produits phytosanitaires, les produits biocides ou les médicaments 
 2. qui peuvent apparaître dans les denrées alimentaires sous l’effet de
 conditions environnementales ou de processus chimiques ou biologiques, par exemple les hydrocarbures chlorés, les métaux lourds, les
 radionucléides, les nitrosamines ou les mycotoxines;
+
+3
+
+817.02
 n.
+
+Denrées alimentaires et objets usuels
 
 auxiliaires technologiques: les substances ou préparations qui sont utilisées
 pour des raisons d’ordre technologique lors de la transformation des matières premières, des produits intermédiaires, des produits semi-finis ou des
 denrées alimentaires; les auxiliaires technologiques doivent être retirés, dans
-3
-
-817.02
-
-Denrées alimentaires et objets usuels
-
 la mesure où la technique le permet, des matières premières, des produits
 intermédiaires, des produits semi-finis ou des denrées alimentaires auxquels
 ils sont ajoutés au cours du processus de transformation;
-o.12 zoonose: toute maladie infectieuse naturellement transmissible, directement
+
+o.13 zoonose: toute maladie infectieuse naturellement transmissible, directement
 ou indirectement, entre l’animal et l’être humain;
-p.13 agent zoonotique: tout virus, bactérie, champignon, parasite ou autre organisme susceptible de provoquer une zoonose;
-q.14 résistance antimicrobienne: l’aptitude de certains microorganismes à survivre ou même à proliférer en présence d’une concentration donnée d’un
+p.14 agent zoonotique: tout virus, bactérie, champignon, parasite ou autre organisme susceptible de provoquer une zoonose;
+q.15 résistance antimicrobienne: l’aptitude de certains microorganismes à survivre ou même à proliférer en présence d’une concentration donnée d’un
 agent antimicrobien qui suffirait habituellement à inhiber ou à tuer les
 microorganismes de la même espèce.
 2 Les autres notions de la législation suisse sur les denrées alimentaires s’entendent
 
-au sens des définitions des règlements européens suivants15 (état au 1er janv. 2006):
+au sens des définitions des règlements européens suivants16 (état au 1er janv. 2006):
 
-12
 13
 14
 15
-
 16
+
 17
 18
 19
+20
 
 4
 
@@ -247,29 +252,23 @@ a.
 
 Règlement (CE) n° 178/2002 du Parlement européen et du Conseil, du
 28 janvier 2002, établissant les principes généraux et les prescriptions générales de la législation alimentaire, instituant l’autorité européenne de sécurité
-des aliments et fixant des procédures relatives à la sécurité des denrées alimentaires16;
+des aliments et fixant des procédures relatives à la sécurité des denrées alimentaires17;
 
 b.
 
 Règlement (CE) n° 852/2004 du Parlement européen et du Conseil, du
-29 avril 2004, relatif à l’hygiène des denrées alimentaires17;
+29 avril 2004, relatif à l’hygiène des denrées alimentaires18;
 
 c.
 
 Règlement (CE) n° 853/2004 du Parlement européen et du Conseil, du
-29 avril 2004, fixant des règles spécifiques d’hygiène applicables aux denrées alimentaires d’origine animale18;
+29 avril 2004, fixant des règles spécifiques d’hygiène applicables aux denrées alimentaires d’origine animale19;
 
 d.
 
 Règlement (CE) n° 854/2004 du Parlement européen et du Conseil, du
 29 avril 2004, fixant les règles spécifiques d’organisation des contrôles officiels concernant les produits d’origine animale destinés à la consommation
-humaine19;
-
-e.
-
-Règlement (CE) n° 882/2004 du Parlement européen et du Conseil, du
-29 avril 2004, relatif aux contrôles officiels effectués pour s’assurer de la
-conformité avec la législation sur les aliments pour animaux et les denrées
+humaine20;
 
 Introduite par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4909).
@@ -278,8 +277,8 @@ Introduite par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv.
 Introduite par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4909).
 Les textes des documents de la Communauté européennes cités aux let. a à e peuvent
-être consultés auprès de l’Office fédéral de la santé publique ou être commandés contre
-paiement
+être consultés auprès de l’Office fédéral de la santé publique, 3003 Berne ou être
+commandés contre paiement.
 JOCE L 31 du 1.2.2002, p. 1.
 JOCE L 226 du 25.6.2004, p. 3.
 JOCE L 226 du 25.6.2004, p. 22.
@@ -289,7 +288,13 @@ JOCE L 226 du 25.6.2004, p. 83.
 
 Ordonnance
 
-alimentaires et avec les dispositions relatives à la santé animale et au bienêtre des animaux20.
+e.
+
+Règlement (CE) n° 882/2004 du Parlement européen et du Conseil, du
+29 avril 2004, relatif aux contrôles officiels effectués pour s’assurer de la
+conformité avec la législation sur les aliments pour animaux et les denrées
+alimentaires et avec les dispositions relatives à la santé animale et au bienêtre des animaux21.
+
 Art. 3
 
 Personne responsable
@@ -366,11 +371,7 @@ les champignons comestibles et la levure;
 
 m. les sucres, les articles de pâtisserie et les articles de confiserie, la mélasse, la
 glace comestible;
-n.
-
-20
-
-le cacao, le chocolat et les produits à base de cacao;
+21
 
 JOCE L 191 du 28.5.2004, p. 1.
 
@@ -379,6 +380,10 @@ JOCE L 191 du 28.5.2004, p. 1.
 817.02
 
 Denrées alimentaires et objets usuels
+
+n.
+
+le cacao, le chocolat et les produits à base de cacao;
 
 o.
 
@@ -396,8 +401,8 @@ sirops, les limonades);
 
 r.
 
-les boissons alcooliques21 (notamment le vin, le cidre et les vins de fruits, la
-bière, les boissons spiritueuses22);
+les boissons alcooliques22 (notamment le vin, le cidre et les vins de fruits, la
+bière, les boissons spiritueuses23);
 
 s.
 
@@ -449,8 +454,8 @@ la santé du consommateur ou que ce dernier soit induit en erreur.
 denrée alimentaire autorisée en vertu de l’al. 1 peut être ajoutée à titre
 d’ingrédient à une denrée alimentaire composée au sens de l’art. 4, al. 3. Les conditions d’autorisation s’appliquent par analogie à la denrée alimentaire composée.
 
-21
 22
+23
 
 6
 
@@ -576,7 +581,7 @@ une valeur qui dépasse sa vraie nature;
 f.
 
 les indications ou les présentations de toute nature pouvant prêter à confusion avec des désignations protégées par l’ordonnance du 28 mai 1997 sur
-les AOP et les IGP23, par une législation cantonale analogue ou par un traité
+les AOP et les IGP24, par une législation cantonale analogue ou par un traité
 international ratifié par la Suisse;
 
 g.
@@ -589,7 +594,7 @@ dans le cas des produits soumis à autorisation: la mention à des fins publicit
 
 3 Le DFI précise les limites de la publicité admise.
 
-23
+24
 
 8
 
@@ -635,7 +640,7 @@ sur les objets distribués à titre gratuit aux jeunes.
 
 4 Le DFI édicte des dispositions complémentaires en la matière.
 
-Art. 11a24
+Art. 11a25
 
 Limitation de la publicité concernant les préparations
 pour nourrissons
@@ -658,7 +663,7 @@ famille des produits gratuits ou à bas prix, des échantillons ou tout autre ca
 promotionnel, ni directement ni indirectement par l’intermédiaire des services de
 santé.
 
-24
+25
 
 Introduit par le ch. I de l’O du 7 mars 2008 (RO 2008 789).
 
@@ -703,22 +708,22 @@ b.
 
 les établissements dont les activités se limitent au transport;
 
-c.25 les établissements dont les activités se limitent à l’entreposage de denrées
+c.26 les établissements dont les activités se limitent à l’entreposage de denrées
 alimentaires d’origine animale à température non contrôlée;
-d.26 les établissements de vente au détail dont les activités se limitent à
+d.27 les établissements de vente au détail dont les activités se limitent à
 l’approvisionnement direct des consommateurs en denrées alimentaires
 d’origine animale;
-e.27 les établissements de vente au détail qui fournissent des denrées alimentaires
+e.28 les établissements de vente au détail qui fournissent des denrées alimentaires
 d’origine animale à d’autres détaillants, si les opérations se limitent au
 stockage ou au transport;
-f.28 les établissements de vente au détail qui fournissent des denrées alimentaires
+f.29 les établissements de vente au détail qui fournissent des denrées alimentaires
 d’origine animale à d’autres détaillants, pour autant qu’il s’agisse d’une
 activité marginale, localisée et restreinte;
 
-25
 26
 27
 28
+29
 
 10
 
@@ -901,7 +906,7 @@ lorsqu’il est effectué selon les données de la Norme générale Codex pour l
 denrées alimentaires irradiées «Codex General Standard for Irradiated
 Foods») et du Code d’usages international recommandé pour le traitement
 des aliments par irradiation «Recommended International Code of Practice
-for Radiation Processing of Food» du Codex Alimentarius.29
+for Radiation Processing of Food» du Codex Alimentarius.30
 
 2 Font exception les denrées alimentaires exposées aux rayonnements ionisants émis
 par des instruments de mesure ou d’inspection, pour autant:
@@ -949,7 +954,7 @@ OGM, qui contiennent de tels organismes ou qui en sont issus et qui sont destin�
 être remis au consommateur sont soumis à l’autorisation de l’OFSP.
 2 L’autorisation est accordée:
 
-29
+30
 
 a.
 
@@ -977,17 +982,17 @@ Denrées alimentaires et objets usuels
 5.
 6.
 
-loi fédérale du 9 mars 1978 sur la protection des animaux30,
+loi fédérale du 9 mars 1978 sur la protection des animaux31,
 LPE,
 LGG,
-loi du 18 décembre 1970 sur les épidémies31,
-loi du 29 avril 1998 sur l’agriculture32, et
-loi du 1er juillet 1966 sur les épizooties33;
+loi du 18 décembre 1970 sur les épidémies32,
+loi du 29 avril 1998 sur l’agriculture33, et
+loi du 1er juillet 1966 sur les épizooties34;
 
-c.34 si les denrées alimentaires, les additifs et les auxiliaires technologiques qui
+c.35 si les denrées alimentaires, les additifs et les auxiliaires technologiques qui
 sont des OGM ou qui en contiennent, satisfont en sus aux exigences relatives
 au droit de l’environnement applicables à ces produits selon l’ordonnance du
-10 septembre 2008 sur la dissémination dans l’environnement35.
+10 septembre 2008 sur la dissémination dans l’environnement36.
 3
 
 S’agissant des denrées alimentaires, des additifs ou des auxiliaires technologiques
@@ -996,9 +1001,9 @@ d’autorisation. Il soumet la demande à l’Office fédéral de l’environnem
 ainsi que, le cas échéant, à l’Office vétérinaire fédéral (OVF) et à l’Office fédéral de
 l’agriculture (OFAG) pour évaluation dans leurs domaines de compétence.
 L’autorisation ne peut être délivrée que si les services spécialisés approuvent la mise
-en circulation. 36
+en circulation. 37
 
-4 Pour le surplus, la procédure d’autorisation est définie par le DFI. 37
+4 Pour le surplus, la procédure d’autorisation est définie par le DFI. 38
 
 Art. 23
 
@@ -1027,15 +1032,15 @@ dure visant à évaluer si le matériel remplit la condition fixée à l’al. 1
 3 L’OFSP effectue l’évaluation et établit une liste du matériel qui remplit la condi-
 
 tion fixée à l’al. 1, let. c.
-30
-
 31
+
 32
 33
 34
 35
 36
 37
+38
 
 14
 
@@ -1046,12 +1051,12 @@ RS 818.101
 RS 910.1
 RS 916.40
 Nouvelle teneur selon le ch. 8 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 RS 814.911
 Nouvelle teneur selon le ch. 8 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 Nouvelle teneur selon le ch. 8 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 
 817.02
 
@@ -1172,7 +1177,7 @@ alimentaires soit communiquée à l’OFSP avant la remise des denrées alimenta
 b.
 
 l’OFSP soit informé de la justification scientifique d’une allégation au sens
-de la let. a.38
+de la let. a.39
 
 Art. 27
 
@@ -1204,7 +1209,7 @@ semi-finis doit être formulée de manière à ce que les denrées alimentaires 
 à partir de ces produits puissent être composées et étiquetées conformément aux
 prescriptions légales.
 
-38
+39
 
 16
 
@@ -1276,9 +1281,9 @@ corps médical).
 4 Pour les produits destinés aux soins dentaires et buccaux, des indications sur la
 
 prévention des caries ainsi que sur toute autre propriété de prévention relevant de la
-médecine dentaire sont autorisées pour autant qu’elles puissent être prouvées scientifiquement.39
+médecine dentaire sont autorisées pour autant qu’elles puissent être prouvées scientifiquement.40
 
-39
+40
 
 Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 789).
 
@@ -1377,8 +1382,8 @@ mise en contact avec les diverses parties superficielles du corps humain (épide
 systèmes pileux et capillaire, ongles, lèvres et organes génitaux externes) ou avec les
 dents et les muqueuses buccales en vue, exclusivement ou principalement, de les
 nettoyer, de les parfumer, d’en modifier l’aspect, de les protéger, de les maintenir en
-bon état ou de corriger les odeurs corporelles. 40
-2 et 3 ...41
+bon état ou de corriger les odeurs corporelles. 41
+2 et 3 ...42
 4 Le DFI précise:
 
 a.
@@ -1420,8 +1425,8 @@ Objets destinés aux nourrissons ou aux enfants en bas âge
 
 Le DFI fixe les exigences s’appliquant aux objets destinés aux nourrissons ou aux
 enfants en bas âge, ainsi qu’à leur étiquetage.
-40
 41
+42
 
 Nouvelle teneur selon le ch. I de l’O du 8 avril 2009, en vigueur depuis le 1er mai 2009
 (RO 2009 1611).
@@ -1433,7 +1438,7 @@ Abrogés par le ch. I de l’O du 8 avril 2009, avec effet au 1er mai 2009 (RO 2
 
 Denrées alimentaires et objets usuels
 
-Art. 3942
+Art. 3943
 
 Migration des substances toxiques ou allergènes émanant d’objets
 usuels en contact avec le corps humain
@@ -1500,7 +1505,7 @@ Jouets
 1 Sont réputés jouets tous les objets conçus ou manifestement destinés à être utilisés
 
 pour jouer par des enfants de moins de 14 ans.
-42
+43
 
 20
 
@@ -1593,7 +1598,7 @@ Chapitre 4
 
 Hygiène
 
-Art. 4743
+Art. 4744
 
 Hygiène
 
@@ -1615,7 +1620,7 @@ risques d’atteinte à la santé humaine.
 3 Les récipients, les appareils, les instruments, les emballages, les moyens de trans-
 
 port, etc. intervenant dans la manipulation de denrées alimentaires ainsi que les
-locaux destinés à la fabrication, à la conservation et à la vente de denrées alimentaires doivent être propres et en bon état. 44
+locaux destinés à la fabrication, à la conservation et à la vente de denrées alimentaires doivent être propres et en bon état. 45
 Art. 48
 
 Ordonnances départementales
@@ -1649,8 +1654,8 @@ les concentrations maximales de substances étrangères admises dans les denrée
 
 taires:
 
-43
 44
+45
 
 22
 
@@ -1690,7 +1695,7 @@ des conditions hygiéniques.
 2 La personne responsable est tenue à l’autocontrôle pour satisfaire aux exigences de
 
 l’al. 1.
-3 Les instruments importants de l’autocontrôle sont notamment:45
+3 Les instruments importants de l’autocontrôle sont notamment:46
 
 a.
 
@@ -1720,7 +1725,7 @@ Traçabilité
 alimentaires, ainsi que toutes les substances susceptibles d’être transformées en
 denrées alimentaires doivent être traçables à toutes les étapes de la fabrication, de la
 transformation et de la distribution. L’art. 5 de l’ordonnance du 23 novembre 2005
-sur la production primaire46 est réservé.
+sur la production primaire47 est réservé.
 2 Toute personne qui fait le commerce des produits visés à l’al. 1 doit pouvoir indi-
 
 quer aux autorités cantonales d’exécution compétentes:
@@ -1739,8 +1744,8 @@ provenance soit suffisante pour exclure toute mise en danger de la sécurité de
 denrées alimentaires. L’importance de cette responsabilité est proportionnelle au
 potentiel de risque caractérisant le produit considéré.
 
-45
 46
+47
 
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4909).
@@ -1762,7 +1767,7 @@ surveillance permanente fondées sur les principes HACCP, visant à maîtriser l
 risques biologiques, chimiques et physiques. L’art. 53 est réservé.
 2 Ce système d’assurance-qualité doit inclure les fonctions suivantes:
 
-a.47 identifier et analyser les risques qu’il s’agit de prévenir, d’éliminer ou de
+a.48 identifier et analyser les risques qu’il s’agit de prévenir, d’éliminer ou de
 ramener à un niveau acceptable («hazard analysis», HA);
 b.
 
@@ -1783,7 +1788,7 @@ e.
 
 établir les mesures correctives à prendre lorsque la surveillance révèle la perte de maîtrise d’un point critique;
 
-f.48 établir la procédure visant à vérifier le respect des mesures prévues aux let. a
+f.49 établir la procédure visant à vérifier le respect des mesures prévues aux let. a
 à e; les procédures de vérification doivent être exécutées régulièrement, ainsi
 que lors de tout changement de production susceptible d’avoir une incidence
 négative sur la sécurité des denrées alimentaires;
@@ -1799,8 +1804,8 @@ encouru et au volume de production.
 4 Le DFI peut réduire ces exigences de manière appropriée pour les détaillants.
 5 L’al. 1 ne s’applique pas:
 
-47
 48
+49
 
 24
 
@@ -1887,11 +1892,11 @@ rappel.
 
 infection alimentaire en relation avec son établissement, elle veille à ce que des
 échantillons des denrées alimentaires en cause ou des souches d’agents infectieux
-soient conservés et, si nécessaire, mis à la disposition des autorités d’exécution.49
-3 Elle est tenue de collaborer avec les autorités d’exécution.50
+soient conservés et, si nécessaire, mis à la disposition des autorités d’exécution.50
+3 Elle est tenue de collaborer avec les autorités d’exécution.51
 
-49
 50
+51
 
 Introduit par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4909).
@@ -1913,7 +1918,7 @@ par écrit ou sous toute autre forme équivalente.
 2 Le DFI peut préciser les modalités applicables à l’autocontrôle et à sa documenta-
 
 tion.
-Art. 55a51
+Art. 55a52
 
 Analyses visant à détecter les agents zoonotiques
 
@@ -1946,7 +1951,7 @@ priée. Ils sont exécutés en principe sans préavis.
 
 tres suivants:
 
-51
+52
 
 26
 
@@ -1978,7 +1983,7 @@ Introduit par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 
 
 Ordonnance
 
-f.52 des éventuelles garanties fournies par l’autorité compétente du pays
+f.53 des éventuelles garanties fournies par l’autorité compétente du pays
 d’origine;
 g.
 
@@ -2042,7 +2047,7 @@ peut demander le remboursement du prix d’achat de l’échantillon pour autant
 celui-ci dépasse un certain montant.
 2 Le DFI fixe le seuil de remboursement.
 
-52
+53
 
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4909).
@@ -2080,15 +2085,15 @@ Exigences s’appliquant aux laboratoires et aux inspectorats
 
 des analyses officielles doivent être évalués, accrédités et exploités conformément à
 la norme européenne EN ISO/CEI 17025 «Prescriptions générales concernant la
-compétence des laboratoires d’étalonnage et d’essais»53.
+compétence des laboratoires d’étalonnage et d’essais»54.
 2 Les services d’inspection officiels ainsi que les organismes privés mandatés pour
 
 effectuer des inspections officielles doivent être évalués, accrédités et exploités
 conformément à la norme européenne EN ISO/CEI 17020 «Critères généraux pour
-le fonctionnement des différents types d’organismes procédant à l’inspection»54.
+le fonctionnement des différents types d’organismes procédant à l’inspection»55.
 3 L’accréditation et l’évaluation des laboratoires d’essais et des services d’inspection
 
-sont régies par l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation55.
+sont régies par l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation56.
 Art. 63
 
 Exigences s’appliquant aux personnes chargées du contrôle officiel
@@ -2098,11 +2103,11 @@ Exigences s’appliquant aux personnes chargées du contrôle officiel
 la cohérence des contrôles à tous les échelons.
 2 Les personnes chargées du contrôle officiel doivent:
 
-53
-
 54
 
 55
+
+56
 
 28
 
@@ -2130,16 +2135,16 @@ Ordonnance
 3 Elles doivent être indépendantes des établissements qu’elles inspectent. Elles sont
 
 tenues de se récuser lorsqu’elles se trouvent dans l’un des cas prévus à l’art. 10,
-al. 1, de la loi fédérale du 20 décembre 1968 sur la procédure administrative56.
+al. 1, de la loi fédérale du 20 décembre 1968 sur la procédure administrative57.
 4 Les établissements de découpe soumis à une autorisation en vertu de l’art. 13
 
 doivent être contrôlés par des personnes titulaires d’un certificat de capacité de
-vétérinaire officiel au sens de l’ordonnance du 24 janvier 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public57.58
+vétérinaire officiel au sens de l’ordonnance du 24 janvier 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public58.59
 5 L’OFSP et la Direction générale des douanes organisent un programme commun
 
 de formation et de perfectionnement pour les personnes chargées du contrôle officiel
 à la frontière.
-Art. 6459
+Art. 6460
 
 Programme de contrôle national pluriannuel
 
@@ -2177,21 +2182,21 @@ organisations intervenant dans la gestion des crises.
 3 Au besoin, les plans d’urgence doivent être adaptés, en particulier en cas de réor-
 
 ganisation des autorités compétentes et sur la base des résultats d’exercices de
-préparation aux situations de crise.60
+préparation aux situations de crise.61
 
-56
 57
 58
-
 59
+
 60
+61
 
 RS 172.021
 RS 916.402
 Nouvelle teneur selon le ch. 1 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
 formation de base, la formation qualifiante et la formation continue des personnes
 travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RS 916.402).
+(RO 2007 561).
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4909).
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
@@ -2203,7 +2208,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1e
 
 Denrées alimentaires et objets usuels
 
-Art. 65a61
+Art. 65a62
 
 Monitorage des agents zoonotiques
 
@@ -2215,7 +2220,7 @@ agents zoonotiques.
 la diffusion des agents zoonotiques au niveau des denrées alimentaires. Ce monitorage vise les agents zoonotiques pertinents du point de vue de l’épidémiologie
 humaine.
 
-Art. 65b62
+Art. 65b63
 
 Monitorage des résistances antimicrobiennes
 
@@ -2227,8 +2232,8 @@ Ordonnances départementales
 
 Le DFI règle:
 
-61
 62
+63
 
 30
 
@@ -2273,7 +2278,7 @@ Importation, transit et exportation des denrées alimentaires
 et des objets usuels
 Art. 67
 
-Placement sous régime douanier63
+Placement sous régime douanier64
 
 1 Les denrées alimentaires, les objets usuels, les matières premières, les produits
 
@@ -2282,11 +2287,11 @@ douanières en cas d’importation, de transit et d’exportation. Les dispositi
 2 L’entreposage dans un entrepôt douanier ouvert, dans un entrepôt de marchandises
 
 de grande consommation ou dans un dépôt franc sous douane est assimilé à
-l’importation.64
+l’importation.65
 3 Les bureaux de douane procèdent aux contrôles nécessaires. La répartition des
 
 compétences stipulée par l’ordonnance du 18 avril 2007 concernant l’importation, le
-transit et l’exportation d’animaux et de produits animaux (OITE)65 est réservée.66
+transit et l’exportation d’animaux et de produits animaux (OITE)66 est réservée.67
 4 Dans le cadre de leur activité de contrôle, les bureaux de douane peuvent demander
 le concours des autorités cantonales d’exécution.
 
@@ -2301,8 +2306,8 @@ un organisme accrédité, et attestant que la denrée alimentaire est conforme �
 législation suisse sur les denrées alimentaires.
 2 Les envois pour lesquels les documents requis font défaut lors de l’importation
 
-pourront être refoulés à la frontière.67
-3 et 4 ...68
+pourront être refoulés à la frontière.68
+3 et 4 ...69
 
 Art. 69
 
@@ -2310,20 +2315,20 @@ Exportation de denrées alimentaires et d’objets usuels
 
 1 Les denrées alimentaires et les objets usuels qui ne satisfont pas aux exigences des
 
-art. 13 ou 14 LDAl sont interdits d’exportation.69
+art. 13 ou 14 LDAl sont interdits d’exportation.70
 
-63
 64
 65
 66
 67
 68
 69
+70
 
 Nouvelle teneur selon le ch. 47 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. 47 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 RS 916.443.10
 Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 789).
 Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 789).
@@ -2365,7 +2370,7 @@ tatrice si le pays de destination l’exige pour une importation. L’établisse
 joindre à sa demande les dispositions légales du pays de destination.
 6 L’autorité cantonale d’exécution compétente surveille les entreprises exportatrices.
 
-Art. 7070
+Art. 7071
 
 Ordonnances du département
 
@@ -2394,12 +2399,12 @@ ayant donné lieu à contestation.
 
 les autorités communales et les autorités cantonales sont exonérées de tout émolument lorsqu’elles sollicitent des prestations en leur propre faveur.
 
-70
+71
 
 32
 
 Nouvelle teneur selon le ch. 47 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 817.02
 
@@ -2407,7 +2412,7 @@ Ordonnance
 
 4 Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émolu-
 
-ments71 s’appliquent pour autant que la présente ordonnance n’en dispose autrement.
+ments72 s’appliquent pour autant que la présente ordonnance n’en dispose autrement.
 Art. 72
 
 Calcul des émoluments
@@ -2430,11 +2435,11 @@ Art. 73
 Débours
 
 Sont réputés débours les frais supplémentaires afférant à un contrôle ou à une prestation donnée; outre les frais visés à l’art. 6, al. 2, de l’ordonnance générale du
-8 septembre 2004 sur les émoluments72, il s’agit notamment:
+8 septembre 2004 sur les émoluments73, il s’agit notamment:
 a.
 
 des honoraires au sens de l’ordonnance du 12 décembre 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des
-commissions extraparlementaires73;
+commissions extraparlementaires74;
 
 b.
 
@@ -2457,9 +2462,9 @@ Art. 75
 
 contestation, dans les limites tarifaires suivantes:
 
-71
 72
 73
+74
 
 a.
 
@@ -2469,18 +2474,19 @@ b.
 
 pour les inspections: au maximum 4000 francs par inspection;
 
-c.
-
-pour l’analyse d’échantillons: au maximum 6000 francs par échantillon.
 RS 172.041.1
 RS 172.041.1
-RS 172.311
+[RO 1997 167. RO 2009 6137 ch. II 2]. Voir actuellement les art. 8l à 8t de l’O du
+25 nov. 1998 sur l’organisation du gouvernement et de l’administration (RS 172.010.1).
 
 33
 
 817.02
+c.
 
 Denrées alimentaires et objets usuels
+
+pour l’analyse d’échantillons: au maximum 6000 francs par échantillon.
 
 2 Les émoluments sont calculés en fonction du temps consacré, de l’appareillage
 
@@ -2488,7 +2494,7 @@ requis ainsi que du matériel utilisé.
 2bis Les cantons perçoivent des émoluments pour le contrôle des ateliers de découpe
 
 qui nécessitent une autorisation en vertu de l’art. 13. Ces émoluments sont fixés
-selon le principe de l’al. 2.74
+selon le principe de l’al. 2.75
 3 Les prestations spéciales et autres contrôles qui ne sont pas effectués d’office et qui
 
 occasionnent un surcroît de travail dépassant le cadre des contrôles ordinaires font
@@ -2523,7 +2529,7 @@ fédéraux intéressés, il leur annonce officiellement la modification prévue.
 département peut, dans un délai de 30 jours, demander au Conseil fédéral de trancher. Celui-ci statue sur la modification et charge le DFI de modifier l’ordonnance
 en conséquence.
 
-74
+75
 
 34
 
@@ -2613,9 +2619,9 @@ douanes. Ces autorités peuvent s’octroyer réciproquement l’accès à leurs
 par procédure d’appel.
 4 Le traitement des données est soumis à la loi fédérale du 19 juin 1992 sur la pro-
 
-tection des données75.
+tection des données76.
 
-75
+76
 
 RS 235.1
 
@@ -2647,7 +2653,7 @@ concrétiser les art. 49 à 55. L’al. 2 est réservé.
 transforment, traitent, entreposent ou remettent du lait de vache ou des produits à
 base de lait de vache doivent soumettre à l’autorité cantonale compétente une
 demande d’autorisation au plus tard le 30 juin 2006. Si de tels établissements sont,
-au 1er janvier 2006, déjà au bénéfice d’un agrément au sens de l’art. 5 de l’ordonnance du 7 décembre 1998 sur la qualité du lait76, celui-ci est vérifié d’office par
+au 1er janvier 2006, déjà au bénéfice d’un agrément au sens de l’art. 5 de l’ordonnance du 7 décembre 1998 sur la qualité du lait77, celui-ci est vérifié d’office par
 l’autorité cantonale d’exécution compétente d’ici au 30 juin 2006. Cette autorité
 peut exiger des adaptations et des preuves supplémentaires.
 3 L’autorité cantonale d’exécution examine, immédiatement après réception, chaque
@@ -2663,20 +2669,20 @@ demande fasse l’objet d’une décision définitive.
 de statuer définitivement sur l’autorisation. Si des manquements sont constatés, elle
 peut octroyer l’autorisation en la liant à la condition que ceux-ci soient éliminés dans
 les six mois. Si aucune correction n’est apportée dans le délai prescrit, l’autorisation
-devient caduque.77
+devient caduque.78
 5 Les établissements soumis à l’obligation d’annoncer en vertu de l’art. 12 et qui ont
 
 commencé leur activité avant le 1er janvier 2006 doivent annoncer leur activité à
 l’autorité cantonale d’exécution compétente d’ici au 30 juin 2006.
 6 Jusqu’à l’entrée en vigueur de la loi fédérale du 17 juin 2005 sur le Tribunal admi-
 
-nistratif fédéral78, les décisions sur opposition des bureaux de douane peuvent faire
+nistratif fédéral79, les décisions sur opposition des bureaux de douane peuvent faire
 l’objet d’un recours auprès de l’OFSP. Le délai de recours est régi par l’art. 55, al. 2,
 LDAl.
 
-76
 77
 78
+79
 
 36
 
@@ -2694,7 +2700,7 @@ Ordonnance
 sont afférentes, les denrées alimentaires et les objets usuels peuvent encore être
 importés, fabriqués et étiquetés selon l’ancien droit jusqu’au 31 décembre 2007. Ils
 peuvent être, selon l’ancien droit, remis au consommateur jusqu’à épuisement des
-stocks. L’al. 8 est réservé.79
+stocks. L’al. 8 est réservé.80
 8 En dérogation au délai visé à l’al. 7, les délais suivants s’appliquent:
 
 a.
@@ -2713,15 +2719,15 @@ pour toutes les denrées alimentaires d’origine animale: délai transitoire ju
 
 9 Dans des cas particuliers, le DFI peut prévoir d’autres exceptions en ce qui concer-
 
-ne les délais transitoires.80
+ne les délais transitoires.81
 Art. 81
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-79
 80
+81
 
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4909).
@@ -2734,7 +2740,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1e
 
 Denrées alimentaires et objets usuels
 
-Annexe 181
+Annexe 182
 (art. 72)
 
 Emoluments perçus par les autorités fédérales
@@ -2766,11 +2772,11 @@ Francs
 1.7
 1.8
 
-81
 82
 83
 84
 85
+86
 
 38
 
@@ -2782,19 +2788,19 @@ Tests de marché visé à l’art. 7
 Traitement des denrées alimentaires visé à l’art. 20
 Autorisation de nouvelles adjonctions visées à l’art. 20, al. 10,
 de l’ordonnance du DFI du 23 novembre 2005 sur les aliments
-spéciaux82
+spéciaux83
 Examen de la composition, autorisation de mise sur le marché;
 appréciation et autorisation de la publicité
 Autorisation visée à l’art. 22, al. 1
 Autorisation visée à l’art. 6, al. 5, de l’ordonnance du DFI du
 23 novembre 2005 sur l’eau potable, l’eau de source et l’eau
-minérale83
+minérale84
 Autorisation visée à l’art. 7 de l’ordonnance du DFI du
 23 novembre 2005 sur l’addition de substances essentielles ou
-physiologiquement utiles aux denrées alimentaires84
+physiologiquement utiles aux denrées alimentaires85
 Autorisation visée à l’art. 3, al. 2, de l’ordonnance du DFI du
 23 novembre 2005 sur les champignons comestibles et la
-levure85
+levure86
 
 200–3500
 200–2500
@@ -2823,7 +2829,7 @@ Francs
 1.9
 
 Autorisations visée à l’art. 5, al. 2, de l’ordonnance du DFI
-du 23 novembre 2005 sur les boissons alcooliques86
+du 23 novembre 2005 sur les boissons alcooliques87
 
 2
 2.1
@@ -2847,22 +2853,22 @@ technologique et des méthodes d’analyse
 3.4
 3.5
 
-86
 87
 88
+89
 
 Objets usuels
 Autorisation des tests de marché visé à l’art. 32, al. 1
 Autorisation de substances ou de produits visés aux art. 8,
 al. 1, 10, al. 1, 17, al. 1, et 21, al. 3, de l’ordonnance du DFI
-du 23 novembre 2005 sur les objets et matériaux87
+du 23 novembre 2005 sur les objets et matériaux88
 Autorisation d’un gaz propulseur pour générateurs d’aérosols
 Autorisation d’un jouet contenant des substances ou
 des préparations en quantités non inoffensives pour la santé
 de l’enfant
 Autorisation d’une substance visée à l’art. 2, al. 6,
 de l’ordonnance du DFI du 23 novembre 2005 sur les
-cosmétiques88
+cosmétiques89
 
 200–3500
 
@@ -2923,77 +2929,75 @@ I
 Sont abrogés:
 1.
 
-l’ordonnance du 1er mars 1995 sur les denrées alimentaires89;
+l’ordonnance du 1er mars 1995 sur les denrées alimentaires90;
 
 2.
 
 l’arrêté fédéral du 6 juillet 1937 concernant le Manuel suisse des denrées
-alimentaires90;
+alimentaires91;
 
 3.
 
-l’arrêté fédéral du 14 décembre 1964 concernant le Manuel suisse des denrées alimentaires91;
+l’arrêté fédéral du 14 décembre 1964 concernant le Manuel suisse des denrées alimentaires92;
 
 4.
 
 l’arrêté fédéral du 29 septembre 1944 instituant une commission du Manuel
-des denrées alimentaires92;
+des denrées alimentaires93;
 
 5.
 
-l’ordonnance du 1er mars 1995 sur les objets usuels93;
+l’ordonnance du 1er mars 1995 sur les objets usuels94;
 
 6.
 
 l’ordonnance du 1er mars 1995 sur l’importation, le transit et l’exportation
-des denrées alimentaires et des objets usuels94;
+des denrées alimentaires et des objets usuels95;
 
 7.
 
 l’ordonnance du 1er mars 1995 sur les conditions minimales que doivent
-remplir les contrôleurs des denrées alimentaires95;
+remplir les contrôleurs des denrées alimentaires96;
 
 8.
 
 l’ordonnance du 1er mars 1995 concernant les émoluments perçus pour le
-contrôle des denrées alimentaires96;
+contrôle des denrées alimentaires97;
 
 9.
 
 l’ordonnance du 17 avril 1991 concernant le diplôme fédéral de chimiste en
-denrées alimentaires97;
+denrées alimentaires98;
 
 10. l’ordonnance du 17 avril 1991 concernant le diplôme fédéral d’inspecteur
-des denrées alimentaires98;
+des denrées alimentaires99;
 11. l’ordonnance du 4 juin 1984 sur le prélèvement d’échantillons de denrées
-alimentaires et d’objets usuels99.
-
-89
+alimentaires et d’objets usuels100.
 
 90
-91
-92
-93
-94
-95
-96
-97
-98
-99
 
 [RO 1995 1491, 1996 1211, 1997 292 1145 1198 art. 24, 1998 108, 1999 303
 ch. I 8 1848, 2002 573, 2003 4793 ch. I 4 4915 ch. II, 2004 457 3035 3065 ch. II 1,
 2005 1057 1063 2695 ch. II 15]
+91
 [RS 4 756; RO 1964 1177 art. 3]
+92
 [RO 1964 1177]
+93
 [RS 4 757]
+94
 [RO 1995 1643, 1998 144, 2002 669, 2004 1111 ch. II, 2005 2695 ch. II 16]
+95
 [RO 1995 1751, 2002 675, 2004 3065 ch. II 2]
+96
 [RO 1995 1756]
+97
 [RO 1995 1759, 2002 679, 2004 1115 4533 art. 20 al. 2]
+98
 [RO 1991 1096, 1995 1765, 2002 681]
+99
 [RO 1991 1104, 1995 1766]
-[RO 1984 679, 1995 1768]
+100 [RO 1984 679, 1995 1768]
 
 41
 
@@ -3003,71 +3007,10 @@ Denrées alimentaires et objets usuels
 
 II
 Les ordonnances suivantes sont modifiées comme suit:
-
-1. Ordonnance du 18 août 2004 sur les médicaments vétérinaires100:
-Art. 3, al. 1, let. a
-…
-Art. 8, al. 3, première phrase
-…
-Art. 9, al. 1
-…
-Art. 10a
-…
-Art. 12
-…
-Art. 14
-…
-Art. 24, al. 1
-…
-Art. 26, let. c
-…
-Art. 39, al. 1 et 3
-Abrogés
-Annexe 4
-…
-100
-
-42
-
-RS 812.212.27. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Ordonnance
-
-817.02
-
-2. Ordonnance du 18 mai 2005 sur la réduction des risques liés
-aux produits chimiques101:
-Annexe 1.3, ch. 2, let. b
-…
-Annexe 1.7, ch. 3.1, al. 1, let. c
-…
-Annexe 1.8, ch. 1, al. 1, let. c
-…
-Annexe 1.10, ch. 3, al. 2
-…
-Annexe 1.13, ch. 3, al. 2
-…
-
-3. Ordonnance du 27 octobre 2004 sur le tabac102:
-Art. 1
-…
-Art. 6, al. 1, let. a, ch. 1 et 4
-…
-Art. 11, let. a
-…
+…101
 
 101
 
-RS 814.81. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-102 RS 817.06. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+42
 
-43
-
-817.02
-
-44
-
-Denrées alimentaires et objets usuels
+Les modifications peuvent être consultées au RO 2005 5451.
