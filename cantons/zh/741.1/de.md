@@ -1,42 +1,31 @@
 ---
 jurisdiction: "ZH"
 number: "741.1"
-title: "Gesetz über die Verkehrsabgaben und den Vollzug des Strassenverkehrsrechts des Bundes"
+title: "Verkehrsabgabengesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/121611/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/121615/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21979"
 format: "pdf"
 ---
 
 741.1
 
-Verkehrsabgabengesetz
+Verkehrsabgabengesetz (VAG)
 
-Gesetz
-über die Verkehrsabgaben und den Vollzug
-des Strassenverkehrsrechts des Bundes
-(Verkehrsabgabengesetz)
+Verkehrsabgabengesetz (VAG)11
 (vom 11. September 1966)1
 I. Verkehrsabgaben
 § 1. Für Motorfahrzeuge und Anhänger, die mit zürcherischen
 Kontrollschildern verkehrsberechtigt sind oder mit Standort im Kanton Zürich auf den öffentlichen Strassen im Verkehr stehen, wird vom
 Halter eine Verkehrsabgabe erhoben.
-a.
-
-b.
-
-c.
-
-d.
-
 § 2. Die jährliche Verkehrsabgabe beträgt
-für Motorwagen mit Hubkolbenmotor,
+a. für Motorwagen mit Hubkolbenmotor,
 ausgenommen schwere Lastwagen:
 bis 800 cm3 Hubraum
 Zuschlag für je weitere volle oder
 angebrochene 100 cm3 Hubraum
-für schwere Lastwagen
+b. für schwere Lastwagen
 (Gesamtgewicht über 3,5 t):
 bis 1,5 t Nutzlast
 Zuschlag für
@@ -46,17 +35,20 @@ je weitere volle oder angebrochene
 0,5 t Nutzlast von 5 t bis 10 t
 je weitere volle oder angebrochene
 0,5 t Nutzlast über 10 t
-für Motorräder mit Hubkolbenmotor:
+c. für Motorräder mit Hubkolbenmotor:
 bis 300 cm3 Hubraum
 Zuschlag für je weitere volle oder
 angebrochene 100 cm3 Hubraum
-für Anhänger an Motorwagen:
+d. für Anhänger an Motorwagen:
 bis 0,5 t Nutzlast
 Zuschlag für
 je weitere volle oder angebrochene
 0,5 t Nutzlast bis 5 t
-
-1. 1. 07 - 55
+je weitere volle oder angebrochene
+0,5 t Nutzlast von 5 t bis 10 t
+je weitere volle oder angebrochene
+0,5 t Nutzlast über 10 t
+1. 7. 10 - 69
 
 Fr.
 
@@ -98,16 +90,6 @@ Fr.
 
 18.75
 
-1
-
-741.1
-je weitere volle oder angebrochene
-0,5 t Nutzlast von 5 t bis 10 t
-je weitere volle oder angebrochene
-0,5 t Nutzlast über 10 t
-
-Verkehrsabgabengesetz
-
 Fr.
 
 22.50
@@ -115,6 +97,11 @@ Fr.
 Fr.
 
 26.25
+1
+
+741.1
+
+Verkehrsabgabengesetz (VAG)
 
 § 3.8 Fahrräder und deren Anhänger sowie Fahrzeuge mit ausschliesslich elektrischem Antrieb sind abgabefrei.
 § 4. 1 Trolleybusse und ihre Anhänger sowie die ausschliesslich
@@ -140,20 +127,17 @@ zurückzugeben.
 Verkehr stehend.
 § 8. Bei verspäteter Rückgabe der Kontrollschilder sowie bei
 unberechtigter Inverkehrsetzung eines Fahrzeuges oder bei anderweitiger Umgehung der Abgabepflicht sind die entsprechenden Verkehrsabgaben unabhängig von einer allfälligen Bestrafung nachzuzahlen.
-
-2
-
-Verkehrsabgabengesetz
-
-741.1
-
 § 9. 1 Der Regierungsrat kann durch Verordnung4 ergänzende
 Vorschriften erlassen, namentlich über die Erhebung der Verkehrsabgaben bei Standort-, Halter- und Fahrzeugwechsel und für ausländische Fahrzeuge sowie über Veranlagung, Bezug, Verjährung und
 Rückerstattung der Verkehrsabgaben.
-2 Der Regierungsrat kann den Gemeinden gegen angemessene
-Entschädigung den Bezug der Verkehrsabgaben und die Ausgabe der
-Kennzeichen und Schilder für Fahrräder übertragen. Dies gilt auch für
-die hinsichtlich Haftpflicht und Versicherung bundesrechtlich gleichgestellten Fahrzeuge.
+2 . . .12
+
+2
+
+Verkehrsabgabengesetz (VAG)
+
+741.1
+
 § 10.8 1 Der Regierungsrat setzt die Verkehrsabgaben für besondere Arten von Motorfahrzeugen und Anhängern, für Fahrzeuge mit
 besonderer Antriebsart sowie für besondere Bewilligungen nach den
 Ansätzen von § 2 fest. Er beachtet dabei die Auswirkungen des Fahrzeugbetriebs auf die Umwelt.
@@ -171,19 +155,7 @@ Fahrzeuge und die Führer prüfen, die Fahrzeug- und Führerausweise
 erteilen und entziehen, die Fahrradkennzeichen ausgeben und alle
 übrigen Aufgaben besorgen, welche die Bundesgesetzgebung über den
 Strassenverkehr5 den Kantonen überträgt oder vorbehält.
-2 Der Regierungsrat kann seine Befugnis, über Rekurse gegen die
-Verweigerung oder den Entzug des Führerausweises zu entscheiden,
-einer besonderen Rekurskommission übertragen. Der Entscheid der
-Rekurskommission ist endgültig, sofern nicht der Weiterzug an eine
-richterliche Behörde offensteht. Der Regierungsrat bestellt die Rekurskommission und ordnet das Verfahren.9
-1. 1. 07 - 55
-
-3
-
-741.1
-
-Verkehrsabgabengesetz
-
+2 . . .12
 § 14. Die zuständige Direktion des Regierungsrates setzt die
 Prüfungs- und Verwaltungsgebühren sowie die Gebühren für die
 Überlassung der Kontrollschilder und Fahrradkennzeichen fest.
@@ -192,8 +164,18 @@ wem er es überlassen hat. Vorbehalten bleibt das Recht, der Polizei in
 sinngemässer Anwendung der Bestimmungen der Strafprozessordnung2 über das Zeugnisverweigerungsrecht die Auskunft zu verweigern.
 2 Der gewerbsmässige Vermieter von Motorfahrzeugen oder Fahrrädern hat ausserdem ein Verzeichnis der Mieter zu führen, in das die
 Polizei jederzeit Einsicht nehmen kann.
+
+1. 7. 10 - 69
+
+3
+
+741.1
+
+Verkehrsabgabengesetz (VAG)
+
 3 Der Halter eines Motorfahrzeuges oder Anhängers ist verpflichtet, den Verlust von Kontrollschildern oder Fahrzeugausweisen unverzüglich der ausstellenden Behörde zu melden. Abhandengekommene,
 beschädigte oder unleserlich gewordene Kontrollschilder und Ausweise werden auf Kosten des Halters ersetzt.
+
 § 16. 1 Der Regierungsrat oder die von ihm bezeichnete Amtsstelle kann im Rahmen der Bundesgesetzgebung für bestimmte Strassen Fahrverbote, Verkehrsbeschränkungen und Anordnungen zur
 Regelung des Verkehrs erlassen.
 2 Der Regierungsrat kann diese Befugnis durch Verordnung4 allen
@@ -205,16 +187,9 @@ untersagen.
 § 17. 1 Der Regierungsrat erlässt durch Verordnung4 die nötigen
 weiteren Vorschriften zum Vollzug des Strassenverkehrsrechts des
 Bundes5.
-2 Der Regierungsrat sorgt für die Durchführung des Verkehrsunterrichts für Motorfahrzeugführer und Radfahrer, die wiederholt
-Verkehrsregeln übertreten haben.
+2 Die zuständige Direktion des Regierungsrates sorgt für die Durchführung des Verkehrsunterrichts für Motorfahrzeugführer und Radfahrer, die wiederholt Verkehrsregeln übertreten haben.11
 3 Der Regierungsrat kann den Höchsttarif für den obligatorischen
 Fahrunterricht festlegen.
-
-4
-
-Verkehrsabgabengesetz
-
-741.1
 
 III. Straf- und Schlussbestimmungen
 § 18.10 Zuwiderhandlungen gegen die Vorschriften dieses Gesetzes
@@ -223,6 +198,13 @@ bestraft. In leichten Fällen kann ein Verweis erteilt werden.
 § 19. Das Gesetz betreffend das Strassenwesen vom 20. August
 1893 wird wie folgt abgeändert: . . .6
 § 20. 1 Dieses Gesetz tritt nach der Annahme durch die Stimmberechtigten und nach der amtlichen Veröffentlichung des kantonsrätlichen Erwahrungsbeschlusses auf den 1. Januar 1967 in Kraft.
+
+4
+
+Verkehrsabgabengesetz (VAG)
+
+741.1
+
 2 Das Gesetz über den Verkehr mit Motorfahrzeugen und Fahrrädern vom 18. Februar 1923 wird auf den gleichen Zeitpunkt aufgehoben.
 
 1
@@ -242,8 +224,12 @@ In Kraft seit 1. Januar 1998 (OS 54, 290).
 10 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
 des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+11 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
+12 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
 2
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 5
