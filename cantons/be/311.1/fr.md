@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "311.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Strafgesetzbuches"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/119963/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/119970/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21722"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Loi
 sur l'introduction du Code pénal suisse (LiCPS) [Teneur du 26. 6. 2003]
 Le Grand Conseil du canton de Berne,
 vu les articles 335 et 393 du Code pénal suisse (CPS) [RS 311.0] et les articles 16 et 17 de la loi fédérale
-du 4 octobre 1991 sur l’aide aux victimes d’infractions (LAVI) [RS 312.5], [Teneur du 14. 12. 2004]
+du 4 octobre 1991 sur l'aide aux victimes d'infractions (LAVI) [RS 312.5], [Teneur du 14. 12. 2004]
 sur proposition du Conseil-exécutif,
 arrête:
 Titre premier: Le droit pénal cantonal
@@ -333,26 +333,9 @@ Art. 29
 Modification au Code de procédure pénale
 Le Code de procédure pénale du 20 mai 1928 [RSB 321.1] est modifié et complété de la façon suivante:
 Titre IV: Aide aux victimes d'infractions [Teneur du 26. 6. 2003]
-Art. 30 [Introduit le 15. 3. 1995]
+Art. 30
 
-Compétence
-1 La Direction de la santé publique et de la prévoyance sociale se charge de l'exécution de l'aide aux
-
-victimes d'infractions en application de la loi fédérale sur l'aide aux victimes d'infractions. Elle veille à
-fournir les prestations de conseil nécessaires, décide de la prise en charge des frais de consultation et fixe
-le montant de l'indemnisation et de la réparation morale. [Teneur du 26. 6. 2003]
-2 Elle est habilitée à consulter les dossiers judiciaires.
-3 Les décisions rendues par la Direction de la santé publique et de la prévoyance sociale [Teneur du 26. 6.
-
-2003] sont susceptibles de recours au Tribunal administratif.
-4 Pour le surplus, les dispositions de la loi sur la procédure et la juridiction administratives sont
-
-applicables.
-5 En cas d'indemnisation ou de réparation morale, la Direction de la santé publique et de la prévoyance
-
-sociale [Teneur du 26. 6. 2003] fait valoir les prétentions du canton vis-à-vis de l'auteur de l'infraction. Le
-tribunal pénal statue sur de telles prétentions au même titre que sur les prétentions civiles de la victime en
-application de l'article 9 de la loi fédérale sur l'aide aux victimes d'infractions [RS 312.5].
+... [Abrogé le 2. 9. 2009]
 Titre IVa: Droit des étrangers [Introduit le 25. 6. 1996]
 Art. 31 [Introduit le 25. 6. 1996]
 1 Le juge de l'arrestation statue en dernière instance cantonale [Teneur du 29. 10. 2008] sur la légalité et
@@ -439,7 +422,6 @@ Berne, 3 juin 1940
 Au nom du Grand Conseil,
 le président: Meier
 le remplaçant du chancelier: Roos
-
 Approuvée par le Conseil fédéral le 19 novembre 1940
 Appendice
 6.10.1940 L
@@ -450,6 +432,7 @@ BL 1952/33; L sur la réforme judiciaire; en vigueur dès le 1. 8. 1952
 7.2.1954 L
 BL 1954/5; L sur l'Université (art. 46); RSB 436.11; en vigueur dès le 1. 10. 1954
 3.10.1965 L
+
 BL 1965/244; L sur les mesures éducatives et de placement (art. 74); RSB 860.3; en vigueur dès le 1. 1.
 1966
 17.4.1966 L
@@ -489,14 +472,13 @@ vigueur de la présente modification, qu'elles aient été autorisées précéde
 ROB 00–78; en vigueur dès le 1. 1. 2001
 26.6.2003 L
 ROB 03–112; en vigueur dès le 1. 1. 2004
-
 25.6.2003 L
 ROB 04–25 (art. 92); L sur l'exécution des peines et mesures (LEPM); en vigueur dès le 1. 7. 2004
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
-Dispositions transitoires concernant la modification de la loi sur l’introduction du Code pénal suisse
-Dans un délai de douze mois à compter de l’entrée en vigueur du nouveau droit, le tribunal qui a rendu le
-jugement entré en force examine les mesures d’internement ordonnées sous le régime de l’ancien droit
+Dispositions transitoires concernant la modification de la loi sur l'introduction du Code pénal suisse
+Dans un délai de douze mois à compter de l'entrée en vigueur du nouveau droit, le tribunal qui a rendu le
+jugement entré en force examine les mesures d'internement ordonnées sous le régime de l'ancien droit
 (section VI, ch.2, al.2 des dispositions transitoires de la modification du Code pénal suisse du 13
 décembre 2002).
 8.9.2005 L
@@ -504,9 +486,13 @@ ROB 06–130; en vigueur dès le 1. 1. 2007
 12.6.2006 L
 ROB 06–131 (II.); L sur le commerce et l'industrie (LCI); en vigueur dès le 1. 1. 2007
 11.3.2007 L
+
 ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 29.10.2008 O
-ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+2.9.2009 L
+ROB 10–43 (art. 16); L portant introduction de la loi fédérale sur l'aide aux victimes d'infractions (LiLAVI);
+en vigueur dès le 1. 7. 2010
