@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "817.001"
 title: "Verordnung zum Einführungsgesetz zum Lebensmittelgesetz"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/73271/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/73272/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14491"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ vom 22. April 2008
 
 Der Regierungsrat des Kantons Schaffhausen,
 in Ausführung des Bundesgesetzes vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz,
-LMG) 1), der Lebensmittel- und Gebrauchsgegenständeverordnung
+1)
+LMG) , der Lebensmittel- und Gebrauchsgegenständeverordnung
 2)
 vom 23. November 2005 (LGV) , der Verordnung vom 23. November 2005 über das Schlachten und die Fleischkontrolle
 (VSFK) 3), der Verordnung des EVD vom 23. November 2005 über
@@ -39,18 +40,17 @@ des Innern
 te für die Lebensmittelkontrolleurinnen und -kontrolleure.
 §2
 1
-Das Amt für Lebensmittelkontrolle und Umweltschutz (ALU) leitet Amt für
-die Lebensmittelkontrolle, soweit sie nicht dem Veterinäramt über- Lebensmittelkontrolle und
-tragen ist.
-Umweltschutz
-und
+Das Interkantonale Labor 9) leitet die Lebensmittelkontrolle, soweit Interkantonales
+Labor 9) und
+sie nicht dem Veterinäramt übertragen ist.
+Veterinäramt
 2
-Die Kantonstierärztin oder der Kantonstierarzt (Veterinäramt) lei- Veterinäramt
-tet die Lebensmittelkontrolle im Bereich:
+Die Kantonstierärztin oder der Kantonstierarzt (Veterinäramt) leitet die Lebensmittelkontrolle im Bereich:
+
 Amtsblatt 2008, S.545
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 1
 
@@ -62,10 +62,10 @@ a) der Tierhaltung und der Schlachtung;
 b) der Betriebe, die ausschliesslich der Fleischzerlegung dienen;
 c) der Fleischverarbeitungsbetriebe, die einer Schlachtanlage angegliedert sind oder einer Bewilligung nach Art. 13 LGV bedürfen.
 3
-Das ALU und das Veterinäramt koordinieren ihre Vollzugstätigkeiten.
+Das Interkantonale Labor 9) und das Veterinäramt koordinieren ihre Vollzugstätigkeiten.
 4
-Das ALU untersucht Lebensmittel und Gebrauchsgegenstände
-gemäss der Vereinbarung über eine gemeinsame Lebensmittelkontrolle der Kantone Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus und Schaffhausen 7).
+Das Interkantonale Labor 9) untersucht Lebensmittel und
+Gebrauchsgegenstände gemäss der Vereinbarung über eine gemeinsame Lebensmittelkontrolle der Kantone Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus und Schaffhausen 7).
 5
 Die kantonalen Vollzugsorgane beurteilen die Gesuchsunterlagen
 für Neubauten, Umbauten und Einrichtungen von Betrieben, welche der Lebensmittelgesetzgebung unterstehen, auf deren Rechtmässigkeit. Im Sinne der eidgenössischen Hygienebestimmungen
@@ -103,17 +103,18 @@ Das Veterinäramt organisiert die Tätigkeiten der Fleischkontrollorgane im Sinn
 
 Schaffhauser Rechtsbuch 1997
 
-817.001
-
 Kantonale Lebensmittelverordnung
+
+817.001
 
 2
 Die Fleischkontrollorgane melden dem Veterinäramt Verstösse
 gegen die Tierschutz- und Tierseuchengesetzgebung.
 3
 Das Veterinäramt bestimmt die zuständigen Laboratorien für mikrobiologische, parasitologische und chemische Untersuchungen
-von Proben, soweit diese nicht durch das ALU bearbeitet werden
-können.
+9)
+von Proben, soweit diese nicht durch das Interkantonale Labor
+bearbeitet werden können.
 
 §5
 1
@@ -155,7 +156,7 @@ und die Fleischkontrolle (VSFK) und Art. 2 Abs. 2 und 4 des
 Einführungsgesetzes zum Lebensmittelgesetz vom 17. Dezember 2007 (EG LMG),
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 3
 
@@ -202,9 +203,9 @@ In Ausführung von Art. 39, 40 und 45 des Bundesgesetzes
 
 Schaffhauser Rechtsbuch 1997
 
-817.001
-
 Kantonale Lebensmittelverordnung
+
+817.001
 
 §1
 Diese Verordnung regelt die Entschädigung der Fleischkontrollorgane gestützt auf Art. 48 VSFK.
@@ -244,7 +245,7 @@ Abschluss 13,5 TP
 lit. d bis l unverändert
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 5
 
@@ -267,15 +268,27 @@ Diese Verordnung tritt am 1. Mai 2008 in Kraft.
 Sie ist im Amtsblatt zu veröffentlichen 8) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
-1) SR 817.0.
-2) SR 817.02.
-3) SR 817.190.
-4) SR 817.190.1.
-5) SR 916.402.
-6) SHR 817.100.
-7) SHR 817.002.
-8) Amtsblatt 2008, S. 545.
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
 
 6
+
+SR 817.0.
+SR 817.02.
+SR 817.190.
+SR 817.190.1.
+SR 916.402.
+SHR 817.100.
+SHR 817.002.
+Amtsblatt 2008, S. 545.
+Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
+2010 (Amtsblatt 2010, S. 726).
 
 Schaffhauser Rechtsbuch 1997
