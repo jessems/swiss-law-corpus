@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "836.11"
 title: "Verordnung zum EG FamZG"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/125080/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/125084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22431"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Einkommen gemäss § 10 EG FamZG erfolgt durch die Familienausgleichskasse der o
 regelt das Nähere.
 3 Arbeitnehmende nicht beitragspflichtiger Arbeitgebender melden den Anspruch bei ihrer Familienausgleichskasse an.
 
-1. 7. 09 - 65
+1. 7. 10 - 69
 
 1
 
@@ -139,7 +139,7 @@ rüber separat Buch und weist die entsprechende Schwankungsreserve weiterer
 Aufgaben
 gesondert aus.
 
-1. 7. 09 - 65
+1. 7. 10 - 69
 
 3
 
@@ -222,10 +222,13 @@ Sozialamts mit Wirkung auf Beginn eines Kalenderjahres.
 
 § 20. Die Familienausgleichskassen zeigen dem Kantonalen b. AnzeigeSozialamt jede Änderung der Verhältnisse, die für die Anerkennung pflicht
 massgeblich sind, unverzüglich an.
-§ 21. Familienausgleichskassen, die nicht mehr als anerkannte c. Verzicht auf
-Kasse tätig sein wollen, können auf die Anerkennung mit Wirkung auf Anerkennung
-das Ende eines Kalenderjahres verzichten und zeigen dies dem Kantonalen Sozialamt bis Ende August dieses Jahres an. Dieses trifft die
+§ 21. 1 Familienausgleichskassen, die nicht mehr als anerkannte c. Verzicht auf
+Kasse tätig sein wollen, können auf die Anerkennung mit Wirkung auf und Entzug der
+7
+das Ende eines Kalenderjahres verzichten und zeigen dies dem Kan- Anerkennung
+tonalen Sozialamt bis Ende August dieses Jahres an. Dieses trifft die
 erforderlichen weiteren Anordnungen, wobei die Kasse anzuhören ist.
+2 Der Entzug der Anerkennung erfolgt durch Verfügung des Kantonalen Sozialamtes mit Wirkung auf Beginn eines Kalenderjahres.6
 § 22. Die Familienausgleichskasse darf frühestens auf den Zeit- d. Auflösung
 der Kasse
 punkt des Wegfalls der Anerkennung aufgelöst werden.
@@ -235,21 +238,23 @@ Familienausgleichskassen und die kantonale Familienausgleichskasse über die
 zug der Anerkennung.
 
 C. Kantonale Familienausgleichskasse
-§ 24. Die kantonale Familienausgleichskasse leistet der kanto- Kostenersatz
+§ 24. 1 Die kantonale Familienausgleichskasse leistet der kanto- Kostenersatz
 nalen AHV-Ausgleichskasse eine kostendeckende Vergütung für die
 Besorgung ihrer Geschäfte.
+2 Das Kantonale Sozialamt entschädigt die kantonale Familienausgleichskasse für die Führung des Zentralregisters und bestimmt den
+Ansatz.6
 
-3. Abschnitt: Statistik
-§ 25. Das Kantonale Sozialamt sorgt für die Datenerhebung
-gemäss Art. 20 der Verordnung über die Familienzulagen vom 31. Oktober 20075.
-
-1. 7. 09 - 65
+1. 7. 10 - 69
 
 5
 
 836.11
 
 Verordnung zum EG FamZG
+
+3. Abschnitt: Statistik
+§ 25. Das Kantonale Sozialamt sorgt für die Datenerhebung
+gemäss Art. 20 der Verordnung über die Familienzulagen vom 31. Oktober 20075.
 
 4. Abschnitt: Inkrafttreten
 § 26. Diese Verordnung tritt am 1. Juli 2009 in Kraft.
@@ -261,6 +266,10 @@ LS 836.1.
 3 SR 831.10.
 4 SR 836.2.
 5 SR 836.21.
+6 Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 386; ABl 2010, 1242). In Kraft
+seit 1. Juli 2010.
+7 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 386; ABl 2010, 1242). In Kraft
+seit 1. Juli 2010.
 2
 
 6
