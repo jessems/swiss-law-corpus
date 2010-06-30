@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.30"
 title: "Règlement de la Caisse cantonale de compensation"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/58501/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/58502/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11060"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la Caisse cantonale de compensation
 
 Etat au
 er
-1 janvier 2009
+1 juillet 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre
@@ -123,8 +123,10 @@ Le directeur est chargé de l'administration de la Caisse.
 
 3
 
-Il la représente auprès de l'administration fédérale, des agences et des tiers.
-
+Il la représente auprès de l’administration fédérale, des agences et des tiers.
+En son absence, la caisse est représentée par son remplaçant, membre de la
+direction. Le directeur peut conférer par délégation de compétence le droit de
+signature aux collaborateurs qu’il désigne.
 4
 
 Le directeur établit chaque année un projet de budget ainsi qu'un rapport de
@@ -137,15 +139,16 @@ er
 effet au 1 janvier 2009
 18)
 Teneur selon A du 19 décembre 1972 (RLN V 216) et A du 27 août 2008 (FO 2008 N° 41)
-avec effet au 1er janvier 2009
+er
+avec effet au 1 janvier 2009
 19)
 FO 1999 N° 89; actuellement L du 6 novembre 2007 (RSN 820.30)
 20)
 RSN 822.10
 21)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 27 août 2008 (FO 2008 N° 41) avec
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 27 août 2008 (FO 2008 N° 41) avec
 er
-effet au 1 janvier 2009
+effet au 1 janvier 2009 et A du 12 mai 2010 (FO 2010 N° 20)
 
 2
 
@@ -173,7 +176,6 @@ désignent l’agent responsable. Le canton répond des dommages causés par
 des fonctionnaires ou employés, au sens de l’article 70, alinéa 1, de la loi
 fédérale sur l’assurance-vieillesse et survivants (LAVS). Les communes
 répondent de ces dommages vis-à-vis du canton.
-
 Art. 5 1Les agences sont notamment chargées, conformément à l'article 116
 RAVS:
 – de donner des renseignements;
@@ -199,12 +201,17 @@ indépendante et personnes n'exerçant aucune activité lucrative, sont tenus de
 participer aux frais d'administration par le paiement d'une cotisation spéciale,
 dont le taux est fixé par la direction de la Caisse, avec préavis de la
 commission de la gestion.
+
 22)
 
-Introduit par A du 27 août 2008 (FO 2008 N° 41) avec effet au 1er janvier 2009
-Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1er janvier 2009
+er
+
+Introduit par A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
+er
+Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
 24)
-Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1er janvier 2009
+er
+Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
 23)
 
 3
@@ -232,13 +239,21 @@ Règlement approuvé par le Département fédéral de l'intérieur le 13 juillet
 L'arrêté modifiant le règlement de la Caisse cantonale de compensation, du 27
 août 200827), a été approuvé par le Département fédéral de l'intérieur le 26
 novembre 2008.
+L'arrêté modifiant le règlement de la Caisse cantonale de compensation, du 12
+mai 201028), a été approuvé par le Département fédéral de l'intérieur le 28 juin
+2010.
 
 25)
 
-Abrogé par A du 27 août 2008 (FO 2008 N° 41) avec effet au 1er janvier 2009
-Abrogé par A du 27 août 2008 (FO 2008 N° 41) avec effet au 1er janvier 2009
+er
+
+Abrogé par A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
+er
+Abrogé par A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
 27)
 FO 2008 N° 41
+28)
+FO 2010 N° 20
 26)
 
 4
