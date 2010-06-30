@@ -1,24 +1,20 @@
 ---
 jurisdiction: "ZH"
 number: "234.1"
-title: "Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland (BewG)"
+title: "Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "1989-01-01"
-source: "https://zh.odat.ch/cc/234.1-044.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/234.1-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22331"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland (BewG)[^1]
+Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland[^1] (EG BewG)[^2]
 
-(vom 4. Dezember 1988)[^2]
+(vom 4. Dezember 1988)[^3]
 
-###### § 1
-
-Der Erwerb eines Grundstückes wird einer Person im Ausland bewilligt, wenn das Grundstück einer natürlichen Person als Hauptwohnung am Ort ihres rechtmässigen und tatsächlichen Wohnsitzes dient, solange dieser andauert.
-
-Eine Bewilligung wird in der Regel erst erteilt, wenn der Aufenthalt in der Schweiz ein Jahr gedauert hat und nach aller Wahrscheinlichkeit länger dauern wird.
+###### § 1[^4]
 
 ###### § 2
 
@@ -28,9 +24,14 @@ Der Erwerb eines Grundstückes wird einer Person im Ausland bewilligt, wenn das 
 
 Die weiteren Bewilligungsvoraussetzungen regelt das Bundesrecht.
 
-###### § 4
+###### § 4[^2]
 
-Der Regierungsrat bestellt als Beschwerdeinstanz auf eine Amtsdauer von vier Jahren die Rekurskommission für Grunderwerb durch Personen im Ausland mit drei Mitgliedern und drei Ersatzmitgliedern. Er bezeichnet den Präsidenten und dessen Stellvertreter und setzt die Entschädigungen fest.
+Es werden bezeichnet:
+
+- a. die Bezirksräte als Bewilligungsbehörden,
+- b. die zuständige Direktion des Regierungsrates als beschwerdeberechtigte kantonale Behörde,
+- c. die Baurekurskommissionen als erste und das Verwaltungsgericht als zweite Beschwerdeinstanz,
+- d. die Zürcher Kantonalbank als Depositenstelle zur Hinterlegung von Anteilen an Immobiliengesellschaften.
 
 ###### § 5
 
@@ -38,10 +39,12 @@ Der Regierungsrat regelt Vollzug, Zuständigkeiten und Verfahren.
 
 ###### § 6
 
-Dieses Gesetz untersteht der Volksabstimmung.
+<sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-Es tritt nach der Genehmigung durch den Bundesrat auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^3].
+<sup>2</sup> Es tritt nach der Genehmigung durch den Bundesrat auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^5].
 
 [^1]: SR 211.412.41.
-[^2]: OS 50, 563.
-[^3]: In Kraft seit 1. Januar 1989 (OS 50, 565).
+[^2]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^3]: OS 50, 563.
+[^4]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^5]: In Kraft seit 1. Januar 1989 (OS 50, 565).
