@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "922.1"
 title: "Gesetz über Jagd und Vogelschutz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/128732/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/128734/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22938"
 format: "pdf"
 ---
@@ -22,15 +22,15 @@ I. Jagdrecht
 Gemeinden nach den Grundsätzen der Revierpacht.
 § 2. 1 Das Gebiet jeder politischen Gemeinde bildet in der Regel
 ein Jagdrevier.
-2 Den Gemeinden ist gestattet, ihr Gebiet in mehrere Reviere einzuteilen oder mit dem Gebiet benachbarter Gemeinden ganz oder teilweise zusammenzulegen oder einzelne Teile zur Abrundung der
+2 Den Gemeinden ist gestattet, ihr Gebiet in mehrere Reviere einzuteilen oder mit dem Gebiet benachbarter Gemeinden ganz oder
+teilweise zusammenzulegen oder einzelne Teile zur Abrundung der
 Reviere mit solchen benachbarter Gemeinden auszutauschen. Die
 Einteilung in Reviere mit weniger als 500 ha Flächeninhalt ist nur
 ausnahmsweise und nur mit Bewilligung der zuständigen Direktion24
 zulässig.
 § 2bis. 1 Verlangt eine Jagdgesellschaft oder eine Reviergemeinde
-für die nächste Pachtdauer eine Grenzbereinigung zur Erzielung jagdtechnisch befriedigender Reviergrenzen, sind die Pächter der beteiligten Reviere und die Gemeinden verpflichtet, auf Verhandlungen
-einzutreten. Kommt eine freiwillige Vereinbarung bis zum 1. Juli des
-letzten Pachtjahres nicht zustande, entscheidet die zuständige Direktion24 endgültig.
+für die nächste Pachtdauer eine Grenzbereinigung zur Erzielung jagdtechnisch befriedigender Reviergrenzen, sind die Pächter der beteiligten Reviere und die Gemeinden verpflichtet, auf Verhandlungen einzutreten. Kommt eine freiwillige Vereinbarung bis zum 1. Juli des letzten
+Pachtjahres nicht zustande, entscheidet die Direktion.32
 2 Die zuständige Direktion24 legt das Verfahren und die Bedingungen für Grenzbereinigungen und Gebietsaustausche fest.
 § 3. 1 Die Gemeinden können auf die Verpachtung ihres Gebietes
 oder eines Teiles desselben verzichten und das nicht verpachtete
@@ -44,7 +44,8 @@ befugt, die Jagd auf Wild in Vogelschutzgebieten ganz oder für gewisse
 Zeiten zu verbieten.
 3 Für Wildschaden in diesen Gebieten haftet die Gemeinde.
 4 Die Gemeinde sorgt in ihren Wildschongebieten für die Wildhut.
-1. 1. 07 - 55
+
+1. 7. 10 - 69
 
 1
 
@@ -70,10 +71,10 @@ Gemeinde befugt, das Revier für den Rest der Periode neu zu verpachten.
 zuständigen Direktion24 gewählten Schätzungskommissionen, welchen
 Vertreter der Gemeinden und der Jägerschaft angehören.
 2 Ist nach Ablauf der ersten vier Pachtjahre eine Wertverminderung des Reviers von mehr als 30% eingetreten, haben die Pächter Anspruch auf eine Neubewertung und auf eine angemessene Pachtzinsreduktion.
-3 Gegen die Revierbewertung der Schätzungskommission ist der
-Rekurs an die zuständige Direktion24 zulässig. Diese entscheidet endgültig.
+3 Gegen die Revierbewertung der Schätzungskommission kann bei
+der Direktion Rekurs erhoben werden.32
 § 7. 1 Die Verpachtung der Jagd geschieht auf dem Wege der
-öffentlichen Versteigerung auf Grund einheitlicher, von der zuständigen Direktion24 festzusetzender Bedingungen. Die Gemeinde schlägt
+öffentlichen Versteigerung aufgrund einheitlicher, von der zuständigen Direktion24 festzusetzender Bedingungen. Die Gemeinde schlägt
 die Pacht dem Bewerber mit dem höchsten oder zweithöchsten Angebot zu.
 2 Die zuständige Direktion legt für jedes Revier den höchstzulässigen Pachtzins fest. Dieser soll in der Regel 50% über dem geschätzten
 Revierwert liegen.25
@@ -81,6 +82,7 @@ Revierwert liegen.25
 sind, ohne Rücksicht auf höhere Angebote bevorzugen, wenn sie für
 einen weidgerechten Jagdbetrieb hinreichende Gewähr bieten und ihr
 Steigerungsangebot angemessen erscheint.
+
 2
 
 Gesetz über Jagd und Vogelschutz
@@ -107,13 +109,11 @@ den Pachtzins haften sie solidarisch.
 Rekurs an die zuständige Direktion24 zulässig.
 5 Mit Zustimmung der zuständigen Direktion24 und der verpachtenden Gemeinden können sich die Gesellschaften mehrerer benachbarter Reviere zusammenschliessen. Die Befugnisse der einzelnen
 Pächter erstrecken sich in diesem Fall auf das ganze Gebiet.
-§ 10. 1 Zürichsee, Greifensee und Pfäffikersee sind staatliche
-Schongebiete. Der Regierungsrat kann geeignete Personen mit dem
-Abschuss schädlicher Vögel betrauen.
-2 Er trifft die nötigen Anordnungen für den Wildschutz auf diesen
-Seen.6
-
-1. 1. 07 - 55
+§ 10.32 1 Zürichsee, Greifensee und Pfäffikersee sind staatliche
+Schongebiete. Die Direktion kann geeignete Personen mit dem Abschuss schädlicher Vögel betrauen.
+2 Sie trifft die nötigen Anordnungen für den Wildschutz auf diesen
+Seen.
+1. 7. 10 - 69
 
 3
 
@@ -123,24 +123,24 @@ Gesetz über Jagd und Vogelschutz
 
 § 11. 1 Von der Pacht eines Jagdreviers und vom Besitz eines
 Jagdpasses sind ausgeschlossen:
-a. Unmündige, Bevormundete und Verbeiständete;
-b. Personen, die für sich oder ihre Angehörigen öffentliche Unterstützung beziehen oder eine solche nicht zurückerstattet haben;
+a. Unmündige, Bevormundete und Verbeiständete,
+b. Personen, die für sich oder ihre Angehörigen öffentliche Unterstützung beziehen oder eine solche nicht zurückerstattet haben,
 c.23 Personen, auf welche infolge Konkurses oder fruchtloser Pfändung Verlustscheine bestehen, sofern sie nicht den Nachweis
 erbringen, dass diese durch Zahlung, Verjährung, Nachlass oder
 Verzicht der Gläubiger hinfällig geworden sind, sowie Personen,
-gegen die der Konkurs mangels Aktiven eingestellt worden ist;
-d. Personen, die mit der Bezahlung von Steuern im Verzug sind;
-e. Personen, die durch rechtskräftiges Urteil von der Jagdberechtigung ausgeschlossen sind;
+gegen die der Konkurs mangels Aktiven eingestellt worden ist,
+d. Personen, die mit der Bezahlung von Steuern im Verzug sind,
+e. Personen, die durch rechtskräftiges Urteil von der Jagdberechtigung ausgeschlossen sind,
 f.
 Personen, die keine ausreichende Jagdhaftpflichtversicherung im
-Sinne von § 19 nachweisen;
-g. Personen, die sich nicht über die erforderlichen jagdlichen Fähigkeiten ausweisen können;
+Sinne von § 19 nachweisen,
+g. Personen, die sich nicht über die erforderlichen jagdlichen Fähigkeiten ausweisen können,
 h. Personen, die durch ihr Verhalten bewiesen haben, dass sie die
-Schusswaffe unvorsichtig führen;
+Schusswaffe unvorsichtig führen,
 i.
 Personen, die einmal wegen schwerer oder mehrmals wegen
 leichter Verletzung der Jagd- und Fischereivorschriften oder
-wegen Missachtung von jagdlichen Vorschriften im Zusammenhang mit seuchenpolizeilichen Massnahmen bestraft worden sind;
+wegen Missachtung von jagdlichen Vorschriften im Zusammenhang mit seuchenpolizeilichen Massnahmen bestraft worden sind,
 k. Personen, die wegen eines Verbrechens oder wegen eines vorsätzlich begangenen Vergehens zu einer Freiheitsstrafe verurteilt
 worden sind.
 2 In den Fällen gemäss lit. h, i und k hat die zuständige Direktion24
@@ -163,7 +163,7 @@ Gesetz über Jagd und Vogelschutz
 
 § 14bis. 1 Der Ausweis über die erforderlichen jagdlichen Fähigkeiten gemäss § 11 lit. g wird durch das Bestehen einer Jägerprüfung
 erbracht. Sie erstreckt sich auf theoretische und praktische Kenntnisse.
-Der Regierungsrat kann sämtliche oder bestimmte Jagdpassinhaber zu
+Die Direktion32 kann sämtliche oder bestimmte Jagdpassinhaber zu
 jagdlichen Bedingungsschiessen verpflichten.
 2 Wenn später begründete Zweifel entstehen, ob die erforderlichen
 jagdlichen Fähigkeiten noch vorhanden sind, ist der Inhaber eines
@@ -175,8 +175,8 @@ eine Prüfungskommission.
 5 Der Regierungsrat kann mit andern Kantonen und mit Nachbarländern Gegenrechtserklärungen über die Anerkennung von Fähigkeitsausweisen austauschen.
 § 15. Jagdpass und Jagdkarte sind den mit der Jagdaufsicht
 betrauten Personen auf Verlangen vorzuweisen.
-§ 16.28 1 Jagdpässe werden für das ganze Jahr, für einzelne
-Wochen oder Tage ausgestellt.
+§ 16.28 1 Jagdpässe werden für das ganze Jahr, für einzelne Wochen
+oder Tage ausgestellt.
 2 Die zuständige Direktion setzt die Gebühren fest. Sie betragen
 zwischen Fr. 20 und Fr. 500. Ihre Höhe richtet sich nach der Gültigkeitsdauer des Passes, der Art der Jagdberechtigung (Pächter, Aufseher oder Gast) und dem Wohnsitzkanton des Passbezügers.
 3 Die Gebühren für Jagdpässe fallen in die Staatskasse.
@@ -190,7 +190,7 @@ er nicht hätte verabfolgt werden dürfen.
 Schaden, den er oder die von ihm dabei verwendeten Hunde verursachen. Er ist verpflichtet, sich für den Schaden bei einer in der
 Schweiz konzessionierten Versicherungsgesellschaft zu versichern.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 5
 
@@ -242,20 +242,20 @@ Gesetz über Jagd und Vogelschutz
 II. Jagdbetrieb
 § 27. 1 Es gelten als
 a. jagdbare Tiere:
-1. Rehe und Wildschweine mit den Ausnahmen in lit. b Ziffer 3;
-2. Hasen, wilde Kaninchen, Eichhörnchen12;
-3. Füchse, Dachse, verwilderte Hauskatzen, Steinmarder;
-4. Fasanenhähne;
-5. Ringel- und Türkentauben;
-6. Stockenten, Haubentaucher, Blässhühner;
+1. Rehe und Wildschweine mit den Ausnahmen in lit. b Ziff. 3,
+2. Hasen, wilde Kaninchen, Eichhörnchen12,
+3. Füchse, Dachse, verwilderte Hauskatzen, Steinmarder,
+4. Fasanenhähne,
+5. Ringel- und Türkentauben,
+6. Stockenten, Haubentaucher, Blässhühner,
 7. Raben-, Saat-12 und Nebelkrähen, Elstern, Eichelhäher;
 b. geschützte Tiere:
-1. Steinwild;
-2. Gems- und Hirschwild (Rot-, Dam-, Sikawild);
+1. Steinwild,
+2. Gems- und Hirschwild (Rot-, Dam-, Sikawild),
 3. Rehkitze, Frischlinge (solange sie gesäugt werden) und die sie
-begleitenden Muttertiere;
+begleitenden Muttertiere,
 4. Luchse, Wildkatzen, Fischotter, Biber, Igel, Wiesel, Edelmarder,
-Iltisse;
+Iltisse,
 5. sämtliche in lit. a nicht aufgeführten Vogelarten, die in der
 Schweiz frei vorkommen.
 2 Die zuständige Direktion28 kann auch andere Tiere als geschützt
@@ -270,7 +270,7 @@ ist die Jagd verboten.
 2 Bei der Jagd darf die Schussabgabe nicht aus einem Motorfahrzeug erfolgen. Das Fahrzeug darf auch nicht als Deckung oder als Auflage für das Gewehr benützt werden.
 3 Die Jagd auf Wasservögel aus einem Boot mit laufendem Motor
 ist untersagt.20
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 7
 
@@ -345,7 +345,7 @@ im Innern von Gebäuden, unter Vordächern und in eingefriedigten
 Geflügelhöfen und Kleintierhaltungen unter Verwendung von Kastenfallen gestattet. Sie können dieses Recht jagdberechtigten Personen
 des betreffenden Reviers übertragen.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 9
 
@@ -415,7 +415,7 @@ kann den Gemeinden das Recht einräumen, den Bestand an verwilderten Haustauben 
 Schäden an Bauwerken oder im Interesse der Hygiene erforderlich
 ist.
 2 Für den bei der Ausübung dieser Befugnisse entstehenden Schaden sind die Grundbesitzer haftbar.
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 11
 
@@ -436,14 +436,14 @@ sind für den entstehenden Schaden haftbar.
 § 42. 1 Bei Ausübung der in § 41 bezeichneten Befugnisse darf die
 Sicherheit von Personen und Eigentum nicht gefährdet, das Wild nicht
 angelockt und dürfen Waldungen nicht betreten werden. Widerrechtliches Erlegen von Tieren wird bestraft.
-2 Die auf Grund von § 41 rechtmässig erlegten Tiere werde ohne
+2 Die aufgrund von § 41 rechtmässig erlegten Tiere werde ohne
 Pflicht zur Entschädigung Eigentum des Grundeigentümers oder
 Pächters.
 3 Als Abwehrmittel sind nur Waffen zulässig, die bei der Jagd von
 den Revierpächtern und Jagdaufsichtsorganen verwendet werden dürfen. Vorbehalten bleibt die Verwendung von Kastenfallen gemäss § 36
 Abs. 4.
-§ 43. Hat sich in einem Revier der Bestand einer jagdbaren
-Wildart über das tragbare Mass hinaus vermehrt, kann der Gemeinderat vom Pächter deren Verminderung im Rahmen der nach § 28 Abs. 2
+§ 43. Hat sich in einem Revier der Bestand einer jagdbaren Wildart über das tragbare Mass hinaus vermehrt, kann der Gemeinderat
+vom Pächter deren Verminderung im Rahmen der nach § 28 Abs. 2
 erlassenen Vorschriften verlangen. Das Begehren muss vor dem 1. Oktober gestellt werden. Kommt der Pächter diesem Verlangen nicht
 oder ungenügend nach, kann der Gemeinderat den Pachtvertrag vor
 dem 1. Februar auf Ende des Pachtjahres kündigen. Gegen die Kündigung kann der Pächter an die zuständige Direktion24 rekurrieren.
@@ -460,17 +460,17 @@ Gesetz über Jagd und Vogelschutz
 922.1
 
 3 Aus dem kantonalen Wildschadenfonds werden dem Pächter zurückerstattet:
-1. 100% für Schäden durch geschütztes Wild;
-2. bis 80% für Schäden durch Wildschweine und Eichhörnchen12;
+1. 100% für Schäden durch geschütztes Wild,
+2. bis 80% für Schäden durch Wildschweine und Eichhörnchen12,
 3. bis 70% für Schäden durch jagdbares Raubwild und jagdbare
 Vögel, ausgenommen Fasane.
 4 Die Schadenersatzpflicht kann ermässigt oder aufgehoben werden, wenn der Geschädigte zweckmässige und zumutbare Abwehrmassnahmen unterlassen hat.
-Von der Wildschadenvergütung sind ausgeschlossen:
-1. Schäden durch bundesrechtlich geschützte Vögel;
-2. Vogelschäden innerhalb einer Bauzone;
+5 Von der Wildschadenvergütung sind ausgeschlossen:
+1. Schäden durch bundesrechtlich geschützte Vögel,
+2. Vogelschäden innerhalb einer Bauzone,
 3. Wildschäden in Zierpflanzenkulturen, Hausgärten, Parkanlagen
 und Örtlichkeiten, wo die Jagd ohne Bewilligung nicht ausgeübt
-werden darf und diese nicht erteilt worden ist;
+werden darf und diese nicht erteilt worden ist,
 4. Wildschäden an einzelstehenden Bäumen.
 
 § 45bis. 1 Die Gemeinde trifft auf ihrem Gebiet die erforderlichen
@@ -489,7 +489,7 @@ vierjährige Amtsdauer gewählter sachverständiger Schiedsrichter.
 2 Die Klage ist beim Gemeinderat schriftlich einzureichen, der sie
 an den Schiedsrichter weiterleitet.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 13
 
@@ -537,16 +537,18 @@ Gesetz über Jagd und Vogelschutz
 
 922.1
 
-3 Die zuständige Direktion24 kann mit Zustimmung der Bundesbehörden und des betreffenden Pächters einzelnen zuverlässigen
-Sachverständigen die Bewilligung erteilen, zu wissenschaftlichen
-Zwecken geschützte Vögel zu fangen oder zu erlegen und Nester und
-Eier von jagdbaren und von geschützten Vögeln zu sammeln, vorausgesetzt, dass die Sachverständigen kein Gewerbe daraus machen und
-der zuständigen Direktion24 Bericht erstatten.
+3 Die zuständige Direktion24 kann mit Zustimmung der Bundesbehörden und des betreffenden Pächters einzelnen zuverlässigen Sachverständigen die Bewilligung erteilen, zu wissenschaftlichen Zwecken
+geschützte Vögel zu fangen oder zu erlegen und Nester und Eier von
+jagdbaren und von geschützten Vögeln zu sammeln, vorausgesetzt,
+dass die Sachverständigen kein Gewerbe daraus machen und der
+zuständigen Direktion24 Bericht erstatten.
 
-§ 51. 1 Der Regierungsrat unterstützt Massnahmen zur Erhaltung
-und Vermehrung der geschützten Vogelarten, insbesondere durch
-Anlage von Vogelschutzgebieten, Schonung von Schilf- und Gebüschgruppen, Anbringen von Nistkästen und kann im Rahmen des Voranschlagskredits an gleichartige Bestrebungen von Vereinen und an
-die Instruktion des Forstpersonals, der Jagdaufseher und der Wildhüter Subventionen gewähren.22
+§ 51. 1 Die Direktion32 unterstützt Massnahmen zur Erhaltung und
+Vermehrung der geschützten Vogelarten, insbesondere durch Anlage
+von Vogelschutzgebieten, Schonung von Schilf- und Gebüschgruppen,
+Anbringen von Nistkästen und kann im Rahmen des Voranschlagskredits an gleichartige Bestrebungen von Vereinen und an die Instruktion
+des Forstpersonals, der Jagdaufseher und der Wildhüter Subventionen
+gewähren.22
 2 Bei Meliorationen, Bodenverbesserungen usw. soll soweit möglich für zweckmässigen Ersatz der verschwindenden Nistgelegenheiten
 für Vögel und für Schutzstätten des Wildes gesorgt werden.
 § 52. Die Erziehungsbehörden sorgen dafür, dass die Jugend mit
@@ -564,7 +566,7 @@ das Revier zuständigen Gemeinderats.
 der Jagdaufseher und Wildhüter kommt die nämliche Beweiskraft zu
 wie nach § 336 bis 338 StPO3 den Meldungen der Polizeiangestellten.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 15
 
@@ -574,9 +576,9 @@ Gesetz über Jagd und Vogelschutz
 
 § 54. Zur Ausübung der Jagdpolizei sind verpflichtet:
 1. die von Behörden und Revierpächtern bestellten Wildhüter und
-Jagdaufseher;
-2. das Forstpersonal und die Fischereiaufseher;
-3. die Polizeibeamten und Feldhüter des Kantons und der Gemeinden;
+Jagdaufseher,
+2. das Forstpersonal und die Fischereiaufseher,
+3. die Polizeibeamten und Feldhüter des Kantons und der Gemeinden,
 4. die eidgenössischen Grenzwächter, soweit die Mitwirkung ohne
 Beeinträchtigung ihrer dienstlichen Aufgaben möglich ist.
 § 55. 1 Mit Waldarbeiten beschäftigte Personen dürfen an ihren
@@ -636,20 +638,21 @@ zulässig.
 19 Siehe auch SR 922.01 Art. 1 und Art. 2.
 20 Siehe SR 922.01 Art. 2 Abs. 1 lit. g.
 21 Vom Bundesrat genehmigt am 19. Juni 1929.
-22 Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
-seit 1. Januar 1991 (OS 51, 350).
 2
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 17
 
 922.1
-23
+
+22
 
 Gesetz über Jagd und Vogelschutz
 
-Fassung gemäss G vom 28. September 1997 (OS 54, 367). In Kraft seit
+Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
+seit 1. Januar 1991 (OS 51, 350).
+23 Fassung gemäss G vom 28. September 1997 (OS 54, 367). In Kraft seit
 1. Januar 1998 (OS 54, 418).
 24 Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August
 1998 (OS 54, 624).
@@ -668,5 +671,7 @@ Fassung gemäss G vom 28. September 1997 (OS 54, 367). In Kraft seit
 31 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
 des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+32 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
 
 18
