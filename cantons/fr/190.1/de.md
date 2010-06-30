@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "190.1"
 title: "Gesetz über die Beziehungen zwischen den Kirchen und dem Staat"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/26600/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/26601/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5798"
 format: "pdf"
 ---
@@ -42,6 +42,7 @@ b) Kirchliche Körperschaften
 1 Die anerkannten Kirchen organisieren sich als kirchliche Körperschaften
 auf der Ebene der Pfarrei (Kirchgemeinde) und wenn nötig auf regionaler
 und kantonaler Ebene gemäss Kirchenstatut.
+
 1
 
 Beziehungen zwischen den Kirchen und dem Staat – G
@@ -214,7 +215,6 @@ Steuerfuss
 1 Der Steuerfuss der Kirchensteuern ist in Prozenten der entsprechenden
 
 einfachen Kantonssteuer festgesetzt.
-
 2 Der maximale Steuerfuss beträgt:
 
 a) 20 % der einfachen Kantonssteuer für die natürlichen Personen;
@@ -330,7 +330,9 @@ Administrative Zusammenarbeit
 1 Der Staat und die Gemeinden wirken bei der Erstellung des
 Mitgliederregisters der kirchlichen Körperschaften unentgeltlich mit. Sie
 liefern den kirchlichen Körperschaften namentlich die Daten über die
-Konfessionszugehörigkeit der betroffenen Personen.
+Konfessionszugehörigkeit der betroffenen Personen. Artikel 16a des
+Gesetzes vom 23. Mai 1986 über die Einwohnerkontrolle ist für die
+kirchlichen Körperschaften anwendbar.
 2 Unter den zwischen den betroffenen Parteien vereinbarten Bedingungen
 kann sich die administrative Zusammenarbeit auf weitere Gebiete
 erstrecken, namentlich auf die Benützung von Gemeindelokalen.
@@ -361,8 +363,6 @@ Voraussetzungen der Gewährung von Vorrechten
 1 Auf Ersuchen kann der Staatsrat einer konfessionellen Gemeinschaft des
 Privatrechts Vorrechte im Sinne von Artikel 29 gewähren, wenn die
 Gemeinschaft:
-a) sich auf eine in der Schweiz überlieferte religiöse Bewegung oder auf
-eine solche von weltweiter Bedeutung beruft, und
 
 8
 
@@ -370,6 +370,8 @@ Beziehungen zwischen den Kirchen und dem Staat – G
 
 190.1
 
+a) sich auf eine in der Schweiz überlieferte religiöse Bewegung oder auf
+eine solche von weltweiter Bedeutung beruft, und
 b) dem Ökumenischen Rat der Kirchen angehört oder seit dreissig Jahren
 im Kanton zugegen ist, und
 c) im Kanton mindestens hundert Mitglieder zählt, und
@@ -405,8 +407,6 @@ die Vorrechte ferner entziehen, wenn eine Gemeinschaft ihm die
 Änderungen ihrer Statuten nicht mitteilt.
 2 Eine Gemeinschaft kann jederzeit auf die ihr gewährten Vorrechte
 verzichten.
-3 Der Staatsrat legt den Zeitpunkt fest, an dem der Entzug oder der
-Verzicht wirksam wird.
 
 9
 
@@ -414,6 +414,10 @@ Beziehungen zwischen den Kirchen und dem Staat – G
 
 190.1
 
+3
+
+Der Staatsrat legt den Zeitpunkt fest, an dem der Entzug oder der
+Verzicht wirksam wird.
 6. KAPITEL
 Annahme der ersten Statute
 I. Römisch-katholische Kirche
@@ -453,15 +457,15 @@ c) Übrige Delegierte
 c vorgesehenen Delegierten bezeichnet werden. Sie sorgt für eine
 geografisch und sprachlich angemessene Verteilung der Delegierten der
 Priester.
-2 Delegierte im Sinne der genannten Bestimmung (Art. 31 Abs. 1 Bst. b
-und c) können alle Angehörigen der römisch-katholischen Konfession
-
 10
 
 Beziehungen zwischen den Kirchen und dem Staat – G
 
 190.1
 
+2 Delegierte im Sinne der genannten Bestimmung (Art. 31 Abs. 1 Bst. b
+
+und c) können alle Angehörigen der römisch-katholischen Konfession
 schweizerischer oder ausländischer Nationalität sein, die ihren Wohnsitz
 im Kanton haben und mindestens 18 Jahre alt sind.
 Art. 34
@@ -497,7 +501,6 @@ Art. 37
 eigenen Gesetzgebung revidiert.
 2 Die durch die Revision verursachten Kosten werden gemäss Artikel 36
 getragen.
-
 11
 
 Beziehungen zwischen den Kirchen und dem Staat – G
@@ -590,7 +593,6 @@ seiner ständigen Ordnung der bisherigen Gesetzgebung unterstellt.
 1) Datum des Inkrafttretens des Gesetzes in seiner Übergangsordnung: 1. März
 
 1992 (StRB 8.10.1991).
-
 2) Datum des Inkrafttretens des Gesetzes in seiner ständigen Ordnung: 1. Januar
 
 1998 (StRB 16.12.1997).
