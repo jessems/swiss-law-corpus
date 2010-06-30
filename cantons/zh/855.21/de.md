@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "855.21"
 title: "Verordnung über Invalideneinrichtungen für erwachsene Personen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/131990/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/131994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23498"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ invalide Menschen anbieten.
 Schweizerischem Obligationenrecht abgeschlossen. Die Beschäftigten
 arbeiten nach geregelten Arbeitszeiten und werden gemäss ihrer Leistung entlöhnt.
 
-1. 1. 08 - 59
+1. 7. 10 - 69
 
 1
 
@@ -132,10 +132,11 @@ a. das Bauvorhaben oder die Anschaffung der Bedarfsplanung nach
 b. die Finanzierung des Bauvorhabens oder der Anschaffung sichergestellt ist,
 c. bei Bauvorhaben der Bau und die Räumlichkeiten den Bedürfnissen der invaliden Menschen entsprechen und einer zweckmässigen
 und wirtschaftlichen Betriebsführung dienen.
-§ 13. 1 Mit der Genehmigung des Bauvorhabens oder der Anschaf- b. Subventionen
-fung werden die anrechenbaren Ausgaben und die Beitragshöhe festgelegt.
+§ 13.5 1 Mit der Genehmigung des Bauvorhabens oder der An- b. Subventionen
+schaffung werden die anrechenbaren Ausgaben und die Beitragshöhe
+durch das Kantonale Sozialamt festgelegt.
 
-1. 1. 08 - 59
+1. 7. 10 - 69
 
 3
 
@@ -152,6 +153,8 @@ c. Mehrauslagen wegen besonders kostspieliger Ausführung oder
 Ausstattung der Bauten,
 d. die Erwerbskosten für Land, das nicht als Bauplatz samt erforderlichem Umschwung benötigt wird,
 e. die Kosten für andere unnötige, unzweckmässige oder den Verhältnissen nicht angemessene Vorkehrungen.
+3 Nach Abschluss der Bauarbeiten oder Tätigung der Anschaffung
+ist eine von den zuständigen Organen genehmigte Investitionsrechnung einzureichen. Das Kantonale Sozialamt richtet nach deren Überprüfung den Staatsbeitrag aus. Es kann vorgängig Teilzahlungen leisten.
 
 c. Ausführung
 
@@ -175,25 +178,19 @@ f. dem Vorsichtsprinzip folgen.
 2 Die Jahresrechnung umfasst mindestens Bilanz, Betriebsrechnung,
 Anhang und Bericht der Revisionsstelle.
 
-D. Weitere Bestimmungen
-Subventionen
-an Organisationen (§ 19 IEG)
-
-§ 16. 1 Die Ausrichtung von Subventionen an Organisationen
-gemäss § 19 IEG setzt voraus, dass diese kantonsweit tätig sind, ihre
-Dienstleistungen nach wirtschaftlichen Gesichtspunkten erbringen
-und an den Dienstleistungen ein öffentliches Interesse besteht.
-
 4
 
 Invalideneinrichtungen für erwachsene Personen (IEV) – V
 
 855.21
 
-2 In erster Linie werden Organisationen subventioniert, die Dienstleistungen für erwachsene invalide Menschen anbieten, die auf Grund
+D. Weitere Bestimmungen
+§ 16. 1 Die Ausrichtung von Subventionen an Organisationen Subventionen
+gemäss § 19 IEG setzt voraus, dass diese kantonsweit tätig sind, ihre an OrganisatioDienstleistungen nach wirtschaftlichen Gesichtspunkten erbringen nen (§ 19 IEG)
+und an den Dienstleistungen ein öffentliches Interesse besteht.
+2 In erster Linie werden Organisationen subventioniert, die Dienstleistungen für erwachsene invalide Menschen anbieten, die aufgrund
 der Schwere ihrer Behinderung andere behindertengerechte Angebote nicht selbstständig nutzen können.
 3 Das Kantonale Sozialamt schliesst mit den Organisationen Leistungsvereinbarungen gemäss § 14 IEG ab.
-
 § 17. Hat eine Einrichtung nach bisherigem Recht Betriebsbei- Übergangsträge von Bund und Kanton erhalten, werden diese bei gleichbleiben- bestimmung
 (§ 24 IEG)
 den Leistungen in der bisherigen Höhe bis Ende 2010 ausgerichtet.
@@ -207,8 +204,10 @@ OS 62, 604; Begründung siehe ABl 2007, 2363.
 LS 855.2.
 3 SR 830.1.
 4 SR 831.26.
+5 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 388; ABl 2010, 1242). In Kraft
+seit 1. Juli 2010.
 2
 
-1. 1. 08 - 59
+1. 7. 10 - 69
 
 5
