@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "331.1"
 title: "Justizvollzugsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/331.1-055.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/331.1-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22620"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -393,7 +393,7 @@ Der Abschluss des Arbeitseinsatzes wird der verurteilten Person bestätigt.
 
 ###### § 44 b. Geschlossener Vollzug
 
-Als geschlossen werden Anstalten oder deren Abteilungen bezeichnet, die auf Grund ihrer Beschaffenheit und ihres Betriebs geeignet sind, Fluchten oder Gefahren für Dritte zu verhindern. Kommen andere Vollzugsformen nicht in Frage, werden Freiheitsstrafen und Verwahrungen geschlossen vollzogen.
+Als geschlossen werden Anstalten oder deren Abteilungen bezeichnet, die aufgrund ihrer Beschaffenheit und ihres Betriebs geeignet sind, Fluchten oder Gefahren für Dritte zu verhindern. Kommen andere Vollzugsformen nicht in Frage, werden Freiheitsstrafen und Verwahrungen geschlossen vollzogen.
 
 ###### § 45 Arbeitsexternat und Wohnexternat
 
@@ -454,18 +454,14 @@ Wer eine Freiheitsstrafe im tageweisen Vollzug verbüsst, erhält weder Urlaub n
 
 ###### § 54 c. Abbruch
 
-Der tageweise Vollzug wird abgebrochen und der Vollzug der Strafe erfolgt gemäss
-
-§ 49 Abs. 2, wenn die verurteilte Person
+Der tageweise Vollzug wird abgebrochen und der Vollzug der Strafe erfolgt gemäss § 49 Abs. 2, wenn die verurteilte Person
 
 - a. nicht zum angesetzten Termin der Strafe oder eines Vollzugsabschnittes in der Vollzugseinrichtung erscheint,
 - b. ein schweres Disziplinarvergehen gemäss § 153 Abs. 3 begeht.
 
 ###### § 55 Halbgefangenschaft – a. Nachweis der Arbeitsstelle bei Strafantritt
 
-Die verurteilte Person muss bei Antritt ihrer Strafe belegen, dass sie die Voraussetzungen von
-
-§ 39 Abs. 1 lit. c noch immer erfüllt.
+Die verurteilte Person muss bei Antritt ihrer Strafe belegen, dass sie die Voraussetzungen von § 39 Abs. 1 lit. c noch immer erfüllt.
 
 ###### § 56 b. Urlaub und Ausgang sowie weitere Vollzugsmodalitäten
 
@@ -489,7 +485,7 @@ Die verurteilte Person muss bei Antritt ihrer Strafe belegen, dass sie die Vorau
 
 <sup>1</sup> Die verurteilte Person kann während der Strafverbüssung in eine andere gleichartige Vollzugseinrichtung versetzt werden, wenn dies erforderlich ist:
 
-- a. auf Grund der Beschäftigungs- oder Ausbildungssituation,
+- a. aufgrund der Beschäftigungs- oder Ausbildungssituation,
 - b. aus gesundheitlichen Gründen,
 - c. aus Sicherheitsgründen,
 - d. zur Optimierung der Insassenzusammensetzung.
@@ -709,13 +705,13 @@ Können die Therapeutin, der Therapeut oder die Massnahmenvollzugseinrichtung di
 
 <sup>1</sup> Als Verletzung der Mitwirkungspflicht gemäss § 20 Abs. 3 StJVG[^2] gilt es, wenn die verurteilte Person
 
-- a. auf Grund ihres Verhaltens den Abschluss eines Behandlungsvertrags mit der Therapeutin oder dem Therapeuten verhindert,
+- a. aufgrund ihres Verhaltens den Abschluss eines Behandlungsvertrags mit der Therapeutin oder dem Therapeuten verhindert,
 - b. die Vollzugsregelung mit dem Amt nicht befolgt,
 - c. die Abmachungen mit der Therapeutin oder dem Therapeuten nicht einhält,
 - d. die Regelungen der Massnahmenvollzugseinrichtung nicht befolgt,
 - e. die Behandlung verweigert.
 
-<sup>2</sup> In diesen Fällen wird der Vollzug der Massnahme nach vorgängiger Verwarnung eingestellt und die Massnahme im Sinne von Art. 62 c Abs. 1 StGB[^7] bzw. Art. 63a Abs. 2 lit. b StGB[^7] aufgehoben.
+<sup>2</sup> In diesen Fällen wird der Vollzug der Massnahme nach vorgängiger Verwarnung eingestellt und die Massnahme im Sinne von Art. 62 c Abs. 1 StGB6 bzw. Art. 63a Abs. 2 lit. b StGB6 aufgehoben.
 
 ###### § 87 Sicherheitshaft
 
@@ -811,7 +807,7 @@ Für die Zuständigkeit und das Verfahren zum Erlass eines Vollzugsplanes sowie 
 
 <sup>2</sup> Die Gegenstände werden sachgemäss inventarisiert, verwahrt und bei der Entlassung zurückgegeben oder beim Übertritt in eine andere Vollzugseinrichtung mitgegeben.
 
-<sup>3</sup> Übermässig umfangreiches Gepäck oder Gegenstände, deren Aufbewahrung besonderen Aufwand verursacht, können zurückgewiesen oder auf Kosten der verurteilten Person eingelagert werden. Die Effekten können zu Gunsten der verurteilten Person verwertet werden, wenn diese sie nicht anderweitig unterbringen lassen oder wenn sie die Kosten für die Einlagerung nicht bezahlen will oder kann. Nicht verwertbare Artikel werden vernichtet.
+<sup>3</sup> Übermässig umfangreiches Gepäck oder Gegenstände, deren Aufbewahrung besonderen Aufwand verursacht, können zurückgewiesen oder auf Kosten der verurteilten Person eingelagert werden. Die Effekten können zugunsten der verurteilten Person verwertet werden, wenn diese sie nicht anderweitig unterbringen lassen oder wenn sie die Kosten für die Einlagerung nicht bezahlen will oder kann. Nicht verwertbare Artikel werden vernichtet.
 
 ###### § 101 Hinterlegung von Ausweisschriften
 
@@ -999,7 +995,7 @@ Verurteilte Personen in Halbgefangenschaft oder im Arbeitsexternat können in de
 - b. die Kontrollen von Personal, verurteilten Personen und Besucherinnen und Besuchern sowie des Warenverkehrs und
 - c. das Verhalten von Personal und verurteilten Personen bei besonderen Vorkommnissen.
 
-<sup>3</sup> Wegen Fluchtgefahr oder zur Verhinderung der Gefährdung von Besucherinnen und Besuchern, Angestellten, Mitgefangenen und von Eigentum Dritter können die den verurteilten Personen und Besucherinnen und Besuchern auf Grund dieser Verordnung zustehenden Rechte im Einzelfall dauernd oder vorübergehend allgemein eingeschränkt werden.
+<sup>3</sup> Wegen Fluchtgefahr oder zur Verhinderung der Gefährdung von Besucherinnen und Besuchern, Angestellten, Mitgefangenen und von Eigentum Dritter können die den verurteilten Personen und Besucherinnen und Besuchern aufgrund dieser Verordnung zustehenden Rechte im Einzelfall dauernd oder vorübergehend allgemein eingeschränkt werden.
 
 <sup>4</sup> Solche Einschränkungen werden von der Direktorin oder dem Direktor der Vollzugseinrichtung in Absprache mit der Amtsleiterin oder dem Amtsleiter getroffen.
 
@@ -1060,7 +1056,7 @@ Soweit dies durch die jeweilige Vollzugsform geboten ist, regelt die Hausordnung
 - c. des zuständigen Organs des Gerichts, bei dem das Strafverfahren anhängig ist,
 - d. des Amts.
 
-<sup>2</sup> Die Aufnahme in den Vollzug von Auslieferungshaft sowie die Entlassung erfolgt auf Grund eines durch das Bundesamt für Justiz ausgestellten Auslieferungshaftbefehls.
+<sup>2</sup> Die Aufnahme in den Vollzug von Auslieferungshaft sowie die Entlassung erfolgt aufgrund eines durch das Bundesamt für Justiz ausgestellten Auslieferungshaftbefehls.
 
 ###### § 130 Unterbringung in Einzelhaft
 
@@ -1262,7 +1258,7 @@ Folgende Disziplinarmassnahmen sind zulässig:
 
 <sup>1</sup> Gegenstände, die bei der Begehung von Disziplinarverstössen verwendet wurden, werden sichergestellt. Sie werden zu den Effekten gelegt, wenn das Eigentum festgestellt werden kann.
 
-<sup>2</sup> Ist die Feststellung des Eigentums nicht möglich, werden die Gegenstände zu Gunsten eines Fonds zur Unterstützung von Gefangenen oder Entlassenen verwertet. Ist eine Verwertung nicht möglich oder eignen sich die Gegenstände nur zu einem rechtswidrigen Gebrauch, werden sie vernichtet.
+<sup>2</sup> Ist die Feststellung des Eigentums nicht möglich, werden die Gegenstände zugunsten eines Fonds zur Unterstützung von Gefangenen oder Entlassenen verwertet. Ist eine Verwertung nicht möglich oder eignen sich die Gegenstände nur zu einem rechtswidrigen Gebrauch, werden sie vernichtet.
 
 ###### § 157 Allgemeine Einschränkungen
 
@@ -1317,7 +1313,7 @@ Für den Vollzug des Arrests können verurteilte Personen in Halbgefangenschaft,
 
 <sup>1</sup> Nach Abklärung des Sachverhalts wird der inhaftierten Person Gelegenheit zur Stellungnahme gegeben. Sachverhalt und Stellungnahme sind schriftlich festzuhalten.
 
-<sup>2</sup> Der Disziplinarentscheid erfolgt auf Grund einer umfassenden Würdigung, insbesondere der objektiven Schwere des Disziplinarvergehens, des bisherigen Verhaltens im Vollzug und der Beweggründe. Die Massnahme soll zum begangenen Disziplinarvergehen in Beziehung stehen und geeignet sein, künftige Verstösse gegen die Anstaltsdisziplin zu verhindern.
+<sup>2</sup> Der Disziplinarentscheid erfolgt aufgrund einer umfassenden Würdigung, insbesondere der objektiven Schwere des Disziplinarvergehens, des bisherigen Verhaltens im Vollzug und der Beweggründe. Die Massnahme soll zum begangenen Disziplinarvergehen in Beziehung stehen und geeignet sein, künftige Verstösse gegen die Anstaltsdisziplin zu verhindern.
 
 <sup>3</sup> Der Disziplinarentscheid wird mit kurzer Begründung und Rechtsmittelbelehrung schriftlich mitgeteilt und der inhaftierten Person in einer verständlichen Sprache erläutert. Bei zeitlicher Dringlichkeit wird der Entscheid mündlich eröffnet und sobald als möglich schriftlich bestätigt.
 
@@ -1339,9 +1335,9 @@ Für den Vollzug des Arrests können verurteilte Personen in Halbgefangenschaft,
 
 # 7. Teil: Rechtsmittel und Schlussbestimmungen
 
-###### § 167 Rekurs und Rekursinstanz
+###### § 167[^8] Rekurs
 
-Die Anordnungen des Amts für Justizvollzug und seiner Hauptabteilungen können mit Rekurs angefochten werden. Vorgesetzte Behörde im Sinne von § 29 Abs. 2 StJVG[^2] ist die Direktion der Justiz und des Innern.
+Die Anordnungen des Amtes für Justizvollzug und seiner Hauptabteilungen können mit Rekurs nach §§ 19 ff. des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^9] angefochten werden.
 
 ###### § 168 Abweichungen für Vollzugsversuche
 
@@ -1368,3 +1364,5 @@ Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 [^5]: SR 351.1.
 [^6]: SR 311.1.
 [^7]: SR 311.0.
+[^8]: Fassung gemäss RRB vom 26. Mai 2010 (OS 65, 342; ABl 2010, 1187). In Kraft seit 1. Juli 2010.
+[^9]: LS 175.2.
