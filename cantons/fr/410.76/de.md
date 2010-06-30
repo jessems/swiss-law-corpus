@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "410.76"
 title: "Verordnung über die Entschädigung der FR-IKT-Ausbildenden für die Ausbildung der Lehrpersonen und das Informatikmaterial"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/24492/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/24496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5485"
 format: "pdf"
 ---
@@ -14,7 +14,9 @@ Verordnung
 vom 6. Juli 2004
 
 über die Entschädigung der fri-tic-Ausbildenden für die
-Ausbildung der Lehrpersonen und das Informatikmaterial
+Ausbildung der Lehrpersonen und das
+Informatikmaterial 1)
+1) Verlängert bis 30.6.2012 durch die Verordnung vom 6.7.2010.
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Dekret vom 18. September 2001 über ein Globalkonzept
@@ -39,12 +41,11 @@ Da die fri-tic-Ausbildenden Dozierende der tertiären Stufe vertreten, wird
 die Entschädigung für diese Tätigkeit in ihrer Besoldungsklasse festgelegt,
 die um eine Vertretungsentschädigung gemäss Artikel 99 StPG erhöht und
 dem Beschäftigungsgrad entsprechend ausbezahlt wird.
-In Anwendung von Artikel 108 und 117 des Reglements vom 17.
-Dezember 2002 über das Staatspersonal (StPR) wird die Entschädigung so
-berechnet, dass sie den Besoldungsunterschied ausgleicht, auf den die
-betroffenen Lehrpersonen Anspruch gehabt hätten, wenn sie in die
-Funktion befördert worden wären, die sie vorübergehend in Teilzeit
-ausüben.
+In Anwendung von Artikel 108 und 117 des Reglements vom 17. Dezember
+2002 über das Staatspersonal (StPR) wird die Entschädigung so berechnet,
+dass sie den Besoldungsunterschied ausgleicht, auf den die betroffenen
+Lehrpersonen Anspruch gehabt hätten, wenn sie in die Funktion befördert
+worden wären, die sie vorübergehend in Teilzeit ausüben.
 Somit basiert die Berechnung der maximalen monatlichen Entschädigung
 auf einem potentiellen Unterschied von vier Stufen in Klasse 27 (unterste
 Klasse für eine Lehrperson der Universität in der Lehrerbildung für die
@@ -53,8 +54,8 @@ Sekundarstufen I und II), also Fr. 158.50 × 4.
 
 410.76
 Weil das Informatikmaterial zu den Arbeitsmitteln der fri-tic-Ausbildenden
-gehört, muss diesem Personal zudem eine Entschädigung für die
-Benutzung des privaten Materials gewährt werden.
+gehört, muss diesem Personal zudem eine Entschädigung für die Benutzung
+des privaten Materials gewährt werden.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
@@ -67,8 +68,8 @@ Beschäftigungsgrad.
 die Entschädigung 832 Franken im Jahr.
 4 Die Entschädigung wird in zwei Teilen, im Februar und im August,
 ausbezahlt.
-5 Sie wird der Teuerung angepasst und ist bei der Pensionskasse des
-Staates Freiburg versichert.
+5 Sie wird der Teuerung angepasst und ist bei der Pensionskasse des Staates
+Freiburg versichert.
 6 Sie wird nur ausbezahlt, wenn die Ausbildung tatsächlich erteilt wurde.
 Art. 2
 Fri-tic-Ausbildende erhalten für die Benützung der privaten

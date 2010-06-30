@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "410.76"
 title: "Verordnung über die Entschädigung der FR-IKT-Ausbildenden für die Ausbildung der Lehrpersonen und das Informatikmaterial"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/24492/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/24496/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5485"
 format: "pdf"
 ---
@@ -15,12 +15,13 @@ du 6 juillet 2004
 
 fixant le montant des indemnités versées aux formateurs et
 formatrices fri-tic pour le temps consacré à la formation et
-pour le matériel informatique
+pour le matériel informatique 1)
+1) Prorogée jusqu’au 30.6.2012 par l’ordonnance du 6.7.2010.
 
 Le Conseil d’Etat du canton de Fribourg
 Vu le décret du 18 septembre 2001 relatif à une conception générale de
-l’intégration des technologies de l’information et de la communication
-dans l’enseignement, à tous les degrés de la scolarité ;
+l’intégration des technologies de l’information et de la communication dans
+l’enseignement, à tous les degrés de la scolarité ;
 Vu l'article 99 de la loi du 17 octobre 2001 sur le personnel de l'Etat
 (LPers) ;
 Considérant :
@@ -39,8 +40,8 @@ proportionnellement au taux d’activité.
 En application des articles 108 et 117 du règlement du 17 décembre 2002
 du personnel de l'Etat (RPers), l’indemnité sera calculée de manière à
 couvrir la différence de traitement auquel les enseignants et enseignantes
-concernés auraient pu prétendre s’ils avaient été promus à la fonction
-qu’ils sont appelés à remplacer partiellement.
+concernés auraient pu prétendre s’ils avaient été promus à la fonction qu’ils
+sont appelés à remplacer partiellement.
 Le calcul de l’indemnité mensuelle maximale se fonde en conséquence sur
 une différence potentielle de quatre paliers en classe 27 (classe minimale
 
@@ -58,10 +59,9 @@ du sport,
 Arrête :
 Art. 1
 1 L’enseignant ou l’enseignante qui a suivi une formation certifiée et qui
-exerce la fonction de formateur ou formatrice fri-tic reçoit une indemnité
-en sus du traitement fixé dans la classe attribuée à sa fonction.
-2 L’indemnité est proportionnelle au taux d’activité consacré à la
-formation.
+exerce la fonction de formateur ou formatrice fri-tic reçoit une indemnité en
+sus du traitement fixé dans la classe attribuée à sa fonction.
+2 L’indemnité est proportionnelle au taux d’activité consacré à la formation.
 3 Le montant est de 832 francs par année pour un taux d’activité, en tant
 que formateur ou formatrice fri-tic, de 10 %.
 4 L’indemnité est versée deux fois par année, en février et en août.
