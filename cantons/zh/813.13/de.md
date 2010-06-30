@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.13"
 title: "Patientinnen- und Patientengesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://zh.odat.ch/cc/813.13-064.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/813.13-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23053"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -57,6 +57,8 @@ Die Behandlung richtet sich nach den anerkannten Regeln der Berufsausübung.
 
 <sup>3</sup> Vorbehalten bleibt das besondere Verfahren bei der Anordnung von Zwangsmassnahmen.
 
+<sup>4</sup> Gegen Entscheide der Kantonalen Ethikkommission kann Rekurs an den Regierungsrat erhoben werden.[^4]
+
 # 2. Abschnitt: Behandlungsverhältnis im Allgemeinen
 
 ## A. Aufnahme, Verlegung und Entlassung
@@ -65,7 +67,7 @@ Die Behandlung richtet sich nach den anerkannten Regeln der Berufsausübung.
 
 <sup>1</sup> Über die Aufnahme von Patientinnen und Patienten entscheiden die Institutionen gemäss ihrem Leistungs- und Versorgungsauftrag. Dabei berücksichtigen sie die Beurteilung der einweisenden Ärztinnen und Ärzte.
 
-<sup>2</sup> Vorbehalten bleiben die Aufnahme- und Beistandspflichten gemäss Gesundheitsgesetz[^4].
+<sup>2</sup> Vorbehalten bleiben die Aufnahme- und Beistandspflichten gemäss Gesundheitsgesetz[^5].
 
 ###### § 7 Eintrittsorientierung
 
@@ -136,7 +138,7 @@ Im Rahmen der betrieblichen Möglichkeiten und des Gesundheitszustandes nehmen d
 
 <sup>2</sup> Das Einverständnis für Informationen über den Gesundheitszustand an die gesetzliche Vertretung, die Bezugspersonen sowie die vorbehandelnde Ärztin oder den vorbehandelnden Arzt wird vermutet, ausser die Patientin oder der Patient äussert sich dagegen.
 
-<sup>3</sup> Informationen auf Grund besonderer gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB[^5] bleiben vorbehalten.
+<sup>3</sup> Informationen aufgrund besonderer gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB[^6] bleiben vorbehalten.
 
 ###### § 16 Vor- und Nachbehandlung
 
@@ -166,9 +168,9 @@ Vor- und nachbehandelnde Ärztinnen und Ärzte sowie in geeigneter Weise auch an
 
 <sup>1</sup> Patientinnen und Patienten wird auf Wunsch Einsicht in die Patientendokumentation gewährt. Das Einsichtsrecht der gesetzlichen Vertretung richtet sich nach ihrem Recht auf Aufklärung. Die Akteneinsicht kann mit Rücksicht auf schutzwürdige Interessen Dritter eingeschränkt werden.
 
-<sup>2</sup> Bezugspersonen und Dritten darf Einsicht in die Patientendokumentation nur mit dem Einverständnis der Patientinnen und Patienten oder auf Grund besonderer gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB[^5] gewährt werden.
+<sup>2</sup> Bezugspersonen und Dritten darf Einsicht in die Patientendokumentation nur mit dem Einverständnis der Patientinnen und Patienten oder aufgrund besonderer gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB[^6] gewährt werden.
 
-<sup>3</sup> Das Verfahren richtet sich nach der Datenschutzgesetzgebung[^6].
+<sup>3</sup> Das Verfahren richtet sich nach der Datenschutzgesetzgebung[^7].
 
 <sup>4</sup> Für die Abgabe von Kopien aus Patientendokumentationen wird eine kostendeckende Gebühr verlangt.
 
@@ -188,11 +190,11 @@ Vor- und nachbehandelnde Ärztinnen und Ärzte sowie in geeigneter Weise auch an
 
 <sup>3</sup> In Notfällen wird die Einwilligung vermutet.
 
-###### § 21a[^7] Unabhängige Instanz für Transplantationen
+###### § 21a[^8] Unabhängige Instanz für Transplantationen
 
-<sup>1</sup> Unabhängige Instanz für die Zustimmung zur Entnahme regenerierbarer Gewebe oder Zellen urteilsunfähiger oder unmündiger Personen gemäss Art. 13 Abs. 2 lit. i des Transplantationsgesetzes vom 8. Oktober 2004[^8] ist die Kantonale Ethikkommission.
+<sup>1</sup> Unabhängige Instanz für die Zustimmung zur Entnahme regenerierbarer Gewebe oder Zellen urteilsunfähiger oder unmündiger Personen gemäss Art. 13 Abs. 2 lit. i des Transplantationsgesetzes vom 8. Oktober 2004[^9] ist die Kantonale Ethikkommission.
 
-<sup>2</sup> Gegen Entscheide dieser Kommission kann Rekurs an den Regierungsrat erhoben werden.
+<sup>2</sup> ...[^10]
 
 ###### § 22 Ausdehnung von operativen Eingriffen
 
@@ -216,7 +218,7 @@ Zeigt sich im Verlaufe einer Operation, dass sie unvorhergesehen über das verei
 - b. Personen im Straf- oder Massnahmevollzug,
 - c. nicht urteilsfähigen Personen, wenn die Zustimmung der gesetzlichen Vertretung oder der vormundschaftlichen Organe nicht rechtzeitig eingeholt werden kann.
 
-<sup>2</sup> Die auf Grund allgemeiner Rechtsgrundsätze bestehenden Berechtigungen zu kurzfristig zwangsweisen Hilfeleistungen und Abwehrmassnahmen bei drohenden Übergriffen auf Leib und Leben bleiben vorbehalten.
+<sup>2</sup> Die aufgrund allgemeiner Rechtsgrundsätze bestehenden Berechtigungen zu kurzfristig zwangsweisen Hilfeleistungen und Abwehrmassnahmen bei drohenden Übergriffen auf Leib und Leben bleiben vorbehalten.
 
 ###### § 25 Freiheitseinschränkende Massnahmen
 
@@ -302,7 +304,7 @@ Zeigt sich im Verlaufe einer Operation, dass sie unvorhergesehen über das verei
 
 <sup>5</sup> Die gesetzliche Vertretung und die Bezugspersonen können Einsicht in den Obduktionsbefund verlangen.
 
-###### § 33[^9]
+###### § 33[^11]
 
 # 4. Abschnitt: Schlussbestimmungen
 
@@ -315,9 +317,11 @@ Dieses Gesetz tritt spätestens auf den 1. Januar 2005 in Kraft[^2].
 [^1]: OS 59, 180.
 [^2]: In Kraft seit 1. Januar 2005 (OS 59, 360).
 [^3]: ABl 2002, 273.
-[^4]: LS 810.1.
-[^5]: SR 311.0.
-[^6]: LS 170.4, LS 170.41.
-[^7]: Eingefügt durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft seit 1. Juli 2008.
-[^8]: SR 810.21.
-[^9]: Aufgehoben durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft seit 1. Juli 2008.
+[^4]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^5]: LS 810.1.
+[^6]: SR 311.0.
+[^7]: LS 170.4, LS 170.41.
+[^8]: Eingefügt durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft seit 1. Juli 2008.
+[^9]: SR 810.21.
+[^10]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^11]: Aufgehoben durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft seit 1. Juli 2008.
