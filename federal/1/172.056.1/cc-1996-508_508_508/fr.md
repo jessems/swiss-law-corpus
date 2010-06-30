@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Loi fédérale du 16 décembre 1994 sur les marchés publics (LMP)"
 short: "LMP"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20100101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,8 @@ sur les marchés publics
 
 172.056.1
 
-du 16 décembre 1994 (Etat le 1er janvier 2010)
+(LMP)
+du 16 décembre 1994 (Etat le 1er juillet 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 85, ch. 1, de la constitution1;
@@ -68,12 +69,8 @@ c.
 
 les écoles polytechniques fédérales et leurs établissements de recherche;
 
-d.4
-
-les services postaux et les services des automobiles de la Poste Suisse, pour
+d.4 les services postaux et les services des automobiles de la Poste Suisse, pour
 autant que leurs activités ne concurrencent pas celles de tiers non soumis à
-l’Accord GATT. En outre, les services des automobiles de la Poste Suisse ne
-
 RO 1996 508
 1
 [RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 164 al. 1 let. g de la
@@ -84,7 +81,7 @@ RS 0.632.231.422
 FF 1994 IV 995
 4
 Nouvelle teneur selon le ch. 3 de l’appendice à loi du 30 avril 1997 sur l’organisation de
-la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
+la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
 
 1
 
@@ -92,6 +89,7 @@ la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
 
 Règlements pour l'administration
 
+l’Accord GATT. En outre, les services des automobiles de la Poste Suisse ne
 sont soumis à la loi que pour les marchés qu’ils passent dans le cadre de
 l’activité qu’ils exercent en Suisse dans le domaine du transport de personnes;
 e.5 l’Inspection fédérale de la sécurité nucléaire;
@@ -155,11 +153,10 @@ plantes l’exige ou
 c.
 
 lorsqu’il porte atteinte aux droits de la propriété intellectuelle.
-
-Introduite par l’art. 25 ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2009
-(RS 732.2).
+Introduite par l’art. 25 ch. 1 de la LF du 22 juin 2007 sur l'Inspection fédérale de la
+sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2007 5635; FF 2006 8383).
 Introduite par l’art. 27 de la loi du 12 juin 2009 sur les musées et les collections,
-en vigueur depuis le 1er janv. 2010 (RS 432.30; RO 2009 6427).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5113 6427; FF 2007 6437).
 
 Marchés publics - LF
 
@@ -227,7 +224,7 @@ b.
 
 c.
 
-9,575 millions de francs pour les ouvrages;
+10,07 millions de francs pour les ouvrages;
 
 d.8
 
@@ -235,12 +232,12 @@ d.8
 adjudicateur désigné à l’art. 2, al. 2, et pour les marchés que les services des
 automobiles de la Poste Suisse passent dans le cadre de l’activité qu’ils exercent en Suisse dans le domaine du transport de personnes.
 
-Pour le premier semestre de l’année 2010, ces valeurs seuils se montent à 248 950 fr. pour
-les fournitures, à 248 950 fr. pour les services, à 9,575 millions pour les ouvrages et à
-766 000 fr. pour les fournitures, les services et les marchés visés à la let. d (art. 1 de l’O
-du DFE du 11 déc. 2009 – RS 172.056.12).
+Pour le deuxième semestre de l’année 2010 et l'année 2011, ces valeurs seuils se montent
+à 230 000 fr. pour les fournitures et pour les services, à 8,7 millions pour les ouvrages et à
+700 000 fr. pour les fournitures, les services et les marchés visés à la let. d (art. 1 de l’O
+du DFE du 11 juin 2010 – RO 2010 2647).
 Nouvelle teneur selon le ch. 3 de l’appendice à loi du 30 avril 1997 sur l’organisation de
-la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
+la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
 
 3
 
@@ -528,9 +525,9 @@ le tribunal de la conclusion du contrat.
 11
 
 Nouvelle teneur selon le ch. 3 de l’appendice à la loi du 30 avril 1997 sur l’organisation
-de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
+de la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
 Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 7
 
@@ -680,9 +677,9 @@ la décision.
 
 RS 172.021
 Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 9
 
@@ -746,12 +743,12 @@ prévue à l’art. 32, al. 2, ou 33.
 10
 
 Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 RS 170.32
 Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 Marchés publics - LF
 
@@ -765,10 +762,7 @@ Modification du droit en vigueur
 
 172.056.1
 
-La loi fédérale d’organisation judiciaire du 16 décembre 194319 est modifiée
-comme suit:
-Art. 100, let. X
-…
+...19
 Art. 37
 
 Dispositions transitoires
@@ -788,23 +782,10 @@ Référendum et entrée en vigueur
 Date de l’entrée en vigueur: 1er janvier 199620
 
 19
-
 20
 
-[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
-1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
-1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
-art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
-ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
-1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 750 art. 17 1445
-annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847
-annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe
-ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3
-1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1,
-2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985
-annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131
-al. 1]
-ACF du 11 déc. 1995 (RO 1996 517)
+La modification peut être consultée au RO 1996 508.
+ACF du 11 déc. 1995
 
 11
 
