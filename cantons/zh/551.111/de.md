@@ -1,18 +1,18 @@
 ---
 jurisdiction: "ZH"
 number: "551.111"
-title: "Dienstreglement für das Polizeikorps des Kantons Zürich"
+title: "Dienstreglement für das kantonale Polizeikorps"
 lang: "de"
-version: "2006-05-01"
-source: "https://zh.odat.ch/cc/551.111-053.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/551.111-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22224"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Dienstreglement für das Polizeikorps des Kantons Zürich
+Dienstreglement für das kantonale Polizeikorps[^1]
 
-(vom 8. März 1951)[^1]
+(vom 8. März 1951)[^2]
 
 # I. Grundlagen
 
@@ -60,9 +60,9 @@ Es steht der Polizei nicht zu, sich durch Besorgung von Diensten, die nicht in i
 
 ###### § 10
 
-<sup>1</sup> Den Korpsangehörigen ist die Ausübung einer bezahlten oder zeitraubenden Nebenbeschäftigung untersagt. Der Regierungsrat oder die Sicherheitsdirektion[^2] können zeitlich begrenzte Ausnahmen bewilligen. Erteilte Bewilligungen können jederzeit entzogen werden, wenn die Ausübung der Nebengeschäfte den Dienst beeinträchtigt.
+<sup>1</sup> Den Korpsangehörigen ist die Ausübung einer bezahlten oder zeitraubenden Nebenbeschäftigung untersagt. Der Regierungsrat oder die Sicherheitsdirektion[^3] können zeitlich begrenzte Ausnahmen bewilligen. Erteilte Bewilligungen können jederzeit entzogen werden, wenn die Ausübung der Nebengeschäfte den Dienst beeinträchtigt.
 
-<sup>2</sup> . . .[^3]
+<sup>2</sup> . . .[^4]
 
 ###### § 11
 
@@ -98,7 +98,7 @@ Wirtschaftsbetriebe, die Gäste beherbergen, sind regelmässig durch Einsichtnah
 
 ###### § 16
 
-Bettler und Landstreicher sind nach den Vorschriften von Bund und Kanton[^4] zu behandeln.
+Bettler und Landstreicher sind nach den Vorschriften von Bund und Kanton[^5] zu behandeln.
 
 ###### § 17
 
@@ -114,9 +114,9 @@ Die benachbarten Stationierten sind zu gegenseitiger Hilfeleistung verpflichtet.
 
 <sup>2</sup> Werden Ausgeschriebene und Gesuchte in einer anderen Station ermittelt, so ist dem betreffenden Stationierten unverzüglich Kenntnis zu geben.
 
-###### § 20
+###### § 20[^1]
 
-Werden unberechtigte Amtshandlungen anderer Polizeiorgane oder Behörden im Stationskreis festgestellt (zum Beispiel Verstösse gegen Art. 355 und 356 StGB[^5]), so ist dem Polizeikommando unverzüglich Meldung zu erstatten.
+Werden unberechtigte Amtshandlungen anderer Polizeiorgane oder Behörden im Stationskreis festgestellt, ist dem Polizeikommando unverzüglich Meldung zu erstatten.
 
 ###### § 21
 
@@ -308,9 +308,9 @@ Die Fesselung von Personen ist statthaft:
 
 ## 5. Abkommandierungen
 
-###### § 52
+###### § 52[^1]
 
-Über die Zuteilung von Korpsangehörigen an Strafuntersuchungs- und Verwaltungsbehörden befindet die Sicherheitsdirektion[^2].
+Über die Zuteilung von Korpsangehörigen an andere Strafverfolgungsbehörden und an Verwaltungsbehörden befindet das Polizeikommando.
 
 # III. Ausbildung
 
@@ -363,7 +363,7 @@ Bei Verbrechen gegen Leib und Leben und bei aussergewöhnlichen Todesfällen ist
 
 <sup>1</sup> Sind die Mitwirkung des Erkennungsdienstes oder die Anordnung aussergewöhnlicher Fahndungsmassnahmen angezeigt, so hat dies der Stationierte sofort dem Polizeikommando zu melden.
 
-<sup>2</sup> Bei schweren Verbrechen hat das Polizeikommando sofort die Sicherheitsdirektion[^2] und die Oberstaatsanwaltschaft zu benachrichtigen. Bei Ereignissen von besonderer Bedeutung (Naturkatastrophen, schwere Eisenbahnunglücke usw.) sind ausserdem die Mitglieder des Regierungsrates zu orientieren.[^8]
+<sup>2</sup> Bei schweren Verbrechen hat das Polizeikommando sofort die Sicherheitsdirektion[^3] und die Oberstaatsanwaltschaft zu benachrichtigen. Bei Ereignissen von besonderer Bedeutung (Naturkatastrophen, schwere Eisenbahnunglücke usw.) sind ausserdem die Mitglieder des Regierungsrates zu orientieren.[^8]
 
 ###### § 61
 
@@ -383,7 +383,7 @@ Die persönliche Freiheit ist gewährleistet. Niemand darf verhaftet werden auss
 
 ###### § 64[^8]
 
-In der Regel darf eine Verhaftung nur auf Grund eines von einer zuständigen Behörde (Untersuchungsbehörde, Offiziere der Kantonspolizei und der Stadtpolizei Zürich, Gerichte, Vollzugsbehörde) erlassenen Haftbefehls vorgenommen werden.
+In der Regel darf eine Verhaftung nur aufgrund eines von einer zuständigen Behörde (Untersuchungsbehörde, Offiziere der Kantonspolizei und der Stadtpolizei Zürich, Gerichte, Vollzugsbehörde) erlassenen Haftbefehls vorgenommen werden.
 
 ###### § 65
 
@@ -479,7 +479,7 @@ Die Polizei hat, wenn andere verfügbare Mittel nicht ausreichen, in einer den U
 - 2. wenn andere Personen mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen werden,
 - 3. wenn die dienstlichen Aufgaben nicht anders als durch Waffengebrauch auszuführen sind, insbesondere
   - a. wenn Personen, welche ein schweres Verbrechen oder ein schweres Vergehen begangen haben oder eines solchen dringend verdächtigt sind, sich der Festnahme oder einer bereits vollzogenen Verhaftung durch Flucht zu entziehen versuchen,
-  - b. wenn sie auf Grund erhaltener Informationen oder auf Grund persönlicher Feststellungen annehmen darf oder muss, dass Personen für andere eine unmittelbar drohende Gefahr an Leib und Leben darstellen und sich diese der Festnahme oder einer bereits vollzogenen Verhaftung durch Flucht zu entziehen versuchen,
+  - b. wenn sie aufgrund erhaltener Informationen oder aufgrund persönlicher Feststellungen annehmen darf oder muss, dass Personen für andere eine unmittelbar drohende Gefahr an Leib und Leben darstellen und sich diese der Festnahme oder einer bereits vollzogenen Verhaftung durch Flucht zu entziehen versuchen,
   - c. zur Befreiung von Geiseln,
   - d. zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an Einrichtungen, die der Allgemeinheit dienen oder die für die Allgemeinheit wegen ihrer Verletzlichkeit eine besondere Gefahr bilden.
 
@@ -532,15 +532,7 @@ Im Polizeirapport sind alle Feststellungen klar, übersichtlich und sachlich zus
 
 Die Ferien sind auf das ganze Jahr so zu verteilen, dass sich die Korpsangehörigen gegenseitig vertreten können und der Dienstbetrieb keine Einbusse erleidet.
 
-###### § 89
-
-Die Sicherheitsdirektion[^2] bestimmt die Anzahl der Ruhetage.
-
-###### § 90[^12]
-
-<sup>1</sup> Heiratet ein Korpsangehöriger, so sind ihm ohne Anrechnung auf die ordentlichen Ruhetage zwei Freitage zu gewähren.
-
-<sup>2</sup> Zur Teilnahme an der Bestattung eines nahen Verwandten werden dem Korpsangehörigen je nach der Entfernung des Bestattungsortes ein bis zwei Freitage gewährt ohne Anrechnung auf die ordentlichen Ruhetage.
+§§ 89 und 90.[^12]
 
 ###### § 91
 
@@ -550,54 +542,28 @@ Die Stationierten haben ihre Urlaubsgesuche dem Bezirkschef, die übrigen Korpsa
 
 Für die Meldepflicht bei Krankheit und Unfall gilt das Reglement des Regierungsrates über die Kostentragung bei Krankheit und Unfall der Angehörigen des Polizeikorps[^13].
 
-# VIII. Disziplinarwesen
+§§ 93–96.[^12]
 
-###### § 93
-
-Als Disziplinarfehler gelten Übertretungen der im Gesetz betreffend das Kantonspolizeikorps[^14], in der Verordnung zu diesem Gesetz[^15], im Dienstreglement und in allgemeinen Weisungen enthaltenen Vorschriften sowie Zuwiderhandlungen gegen Befehle der Vorgesetzten.
-
-###### § 94
-
-Disziplinarstrafen sind:
-
-- 1. mündlicher oder schriftlicher Verweis mit oder ohne Eintrag in der Strafkontrolle,
-- 2. für Kasernierte Konsignierung bis zu sechs Tagen bei Widerhandlungen gegen die Kasernenordnung,
-- 3. Ordnungsbusse,
-- 4. Androhung der Entlassung,
-- 5. strafweise Versetzung in das provisorische Anstellungsverhältnis mit Kündigungsfrist von 14 Tagen,
-- 6. disziplinarische Entlassung.
-
-###### § 95
-
-<sup>1</sup> Die Disziplinargewalt steht der Sicherheitsdirektion[^2], gegenüber den Offizieren dem Regierungsrat zu; in den Fällen von § 94 Ziffern 1 bis 4 spricht gegenüber Unteroffizieren, Gefreiten, Soldaten und Rekruten das Polizeikommando, gegenüber Offizieren die Sicherheitsdirektion[^2] die Strafen aus.
-
-<sup>2</sup> Den Betroffenen ist Vorhalt zu machen und Gelegenheit zur Rechtfertigung zu geben.
-
-###### § 96
-
-Gegen Disziplinarentscheide ist das Rechtsmittel des Rekurses zulässig. Der Rekurs ist innert 30 Tagen[^16] von der Eröffnung des Disziplinarentscheides an schriftlich und begründet bei der vorgesetzten Behörde einzureichen.[^17]
-
-# IX. Schlussbestimmung
+# VIII. Schlussbestimmung[^1]
 
 ###### § 97
 
 Dieses Reglement hebt das Dienstreglement vom 15. März 1911 auf. Es tritt am 1. April 1951 in Kraft.
 
-[^1]: OS 38, 596 und GS IV, 78. Vom Regierungsrat erlassen.
-[^2]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^3]: Aufgehoben durch RRB vom 24. Januar 1996 (OS 53, 326). In Kraft seit 24. Januar 1996.
-[^4]: LS 331, § 11.
-[^5]: SR 311.0.
+[^1]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 373; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^2]: OS 38, 596 und GS IV, 78. Vom Regierungsrat erlassen.
+[^3]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
+[^4]: Aufgehoben durch RRB vom 24. Januar 1996 (OS 53, 326). In Kraft seit 24. Januar 1996.
+[^5]: LS 331, § 11.
 [^6]: SR 354.1.
 [^7]: Heute zweite Wagenklasse.
 [^8]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 470). In Kraft seit 1. Januar 2005.
 [^9]: LS 551.151.
 [^10]: LS 321.
 [^11]: SR 312.0.
-[^12]: Vgl. RRB Nr. 102 vom 8. Januar 1986. In Kraft seit 1. Januar 1986.
+[^12]: Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 373; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
 [^13]: LS 551.137.
 [^14]: LS 551.1.
 [^15]: LS 551.11.
-[^16]: Fassung gemäss RRB vom 22. April 1998 (OS 54, 553).
-[^17]: Gegen vorzeitige Entlassung, Einstellung im Amte und Versetzung in das provisorische Dienstverhältnis ist gemäss § 74 des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959 (LS 175.2) der Rekurs an das Verwaltungsgericht zulässig.
-[^18]: Heute Institut für Rechtsmedizin.
+[^16]: SR 311.0.
+[^17]: Fassung gemäss RRB vom 22. April 1998 (OS 54, 553). In Kraft seit 1. Januar 1998.
