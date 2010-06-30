@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/14"
 title: "Ordinanza del 21 dicembre 2006 sugli impianti a fune adibiti al trasporto di persone (Ordinanza sugli impianti a fune; OIFT)"
 short: "OIFT"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-14-20100101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-14-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti a fune adibiti al trasporto di persone
 743.011
 
 (Ordinanza sugli impianti a fune; OIFT)
-del 21 dicembre 2006 (Stato 1° gennaio 2010)
+del 21 dicembre 2006 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 26 della legge federale del 23 giugno 20061 sugli impianti a fune
@@ -141,8 +141,8 @@ II della direttiva CE sugli impianti a fune7.
 GU L 106 del 3.5.2000, p. 21–48
 Abrogato dall'art. 83 dell'O del 4 nov. 2009 sul trasporto di viaggiatori, in vigore dal
 1° gen. 2010 (RU 2009 6027).
-GU L 106 del 3.5.2000, p. 21–48
-GU L 106 del 3.5.2000, p. 21–48
+GU L 106 del 3.5.2000, pagg. 21–48
+GU L 106 del 3.5.2000, pagg. 21–48
 
 743.011
 
@@ -350,7 +350,7 @@ Termini di disbrigo
 concessione entro:
 a.
 
-9 mesi, per la procedura ordinaria di approvazione dei piani;
+nove mesi, per la procedura ordinaria di approvazione dei piani;
 
 b.
 
@@ -358,14 +358,14 @@ b.
 
 c.
 
-3 mesi, per la procedura semplificata.
+tre mesi, per la procedura semplificata.
 
 2 Il termine di disbrigo è calcolato a partire dal momento in cui l’UFT riceve la
 
 documentazione completa concernente la domanda.
 10
 
-GU L 106 del 3.5.2000, p. 21–48
+GU L 106 del 3.5.2000, pagg. 21–48
 
 5
 
@@ -388,8 +388,9 @@ esamina il rispetto delle altre disposizioni.
 Art. 17
 Collaudo ecologico
 L’UFT può vincolare l’approvazione dei piani alla condizione di provare, al più tardi
-entro 5 anni dalla messa in servizio dell’impianto, che le misure richieste a tutela
-dell’ambiente siano state applicate correttamente e abbiano ottenuto gli effetti desiderati.
+entro cinque anni dalla messa in servizio dell’impianto, che le misure richieste a
+tutela dell’ambiente siano state applicate correttamente e abbiano ottenuto gli effetti
+desiderati.
 Art. 18
 
 Inizio della costruzione
@@ -607,7 +608,7 @@ emana direttive sul ricorso a periti.
 
 8
 
-GU L 106 del 3.5.2000, p. 21–48
+GU L 106 del 3.5.2000, pagg. 21–48
 
 743.011
 
@@ -688,7 +689,7 @@ c.
 
 che l’impianto, così come è stato costruito, soddisfi i requisiti essenziali.
 
-GU L 106 del 3.5.2000, p. 21–48
+GU L 106 del 3.5.2000, pagg. 21–48
 
 9
 
@@ -1211,34 +1212,42 @@ di vigilanza e alla Segreteria di Stato dell’economia (SECO).
 tate e i motivi, e informare l’opinione pubblica.
 Art. 61
 
-Controlli successivi (sorveglianza del mercato)
+Sorveglianza del mercato21
 
-1 L’autorità di vigilanza può verificare presso i fabbricanti e i commercianti se le
+1 L’autorità di vigilanza può controllare i componenti rilevanti ai fini della sicurezza
 
-esigenze in materia di sicurezza per quanto concerne i componenti rilevanti ai fini
-della sicurezza e i sottosistemi sono rispettate.
-2 Se l’autorità di vigilanza stabilisce che le esigenze in materia di sicurezza non sono
+e i sottosistemi immessi sul mercato e, se necessario, prelevare campioni.22
+2 Le competenze dell’autorità di vigilanza sono disciplinate dall’articolo 10 capo-
 
-rispettate, adotta le misure necessarie. Se è necessario al fine di garantire la sicurezza, essa può vietare l’ulteriore immissione in commercio oppure decidere la revoca,
-il sequestro o la confisca.
+versi 2–5 della legge federale del 12 giugno 200923 sulla sicurezza dei prodotti.24
 3 Le autorità di vigilanza e la SECO si tengono costantemente e reciprocamente
+
 informati.
 
-Sezione 2: Emolumenti
-Art. 62
-Gli emolumenti sono disciplinati dall’ordinanza del 25 novembre 199821 sugli
-emolumenti relativi ai compiti dell’Ufficio federale dei trasporti e dalle disposizioni
-cantonali in merito.
-
 21
+22
+23
+24
 
-RS 742.102
+Nuovo testo giusta il n. I 5 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in
+materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
+Nuovo testo giusta il n. I 5 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in
+materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
+RS 930.11
+Nuovo testo giusta il n. I 5 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in
+materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
 
 17
 
 743.011
 
 Impianti a fune
+
+Sezione 2: Emolumenti
+Art. 62
+Gli emolumenti sono disciplinati dall’ordinanza del 25 novembre 199825 sugli
+emolumenti relativi ai compiti dell’Ufficio federale dei trasporti e dalle disposizioni
+cantonali in merito.
 
 Capitolo 5:
 Organismi di valutazione della conformità, procedura di valutazione
@@ -1253,7 +1262,7 @@ Requisiti
 tà devono:
 a.
 
-essere titolari di un accreditamento ai sensi dell’ordinanza sull’accreditamento e sulla designazione del 17 giugno 199622 e di un’assicurazione di
+essere titolari di un accreditamento ai sensi dell’ordinanza sull’accreditamento e sulla designazione del 17 giugno 199626 e di un’assicurazione di
 responsabilità civile che garantisca loro una copertura in caso di sinistro di
 almeno 5 milioni di franchi; oppure
 
@@ -1273,7 +1282,21 @@ Art. 64
 Diritti e doveri
 
 Gli organismi di valutazione della conformità sono soggetti, per analogia, ai diritti e
-ai doveri stabiliti dagli allegati V e VII della direttiva CE sugli impianti a fune23.
+ai doveri stabiliti dagli allegati V e VII della direttiva CE sugli impianti a fune27.
+
+25
+26
+27
+
+18
+
+RS 742.102
+RS 946.512
+GU L 106 del 3.5.2000, pagg. 21–48
+
+743.011
+
+Ordinanza
 
 Sezione 2: Procedura di valutazione della conformità
 Art. 65
@@ -1282,14 +1305,7 @@ Componenti di sicurezza
 
 A scelta del fabbricante, la valutazione della conformità di componenti di sicurezza
 è eseguita secondo una delle procedure di cui all’allegato V della direttiva CE sugli
-impianti a fune24, ossia:
-
-22
-23
-24
-
-18
-
+impianti a fune28, ossia:
 a.
 
 «Esame CE del tipo» (Modulo B), in relazione a «Garanzia qualità di produzione» (Modulo D) oppure a «Verifica su prodotto» (Modulo F);
@@ -1302,20 +1318,12 @@ c.
 
 «Verifica dell’esemplare unico» (Modulo G).
 
-RS 946.512
-GU L 106 del 3.5.2000, p. 21–48
-GU L 106 del 3.5.2000, p. 21–48
-
-743.011
-
-Ordinanza
-
 Art. 66
 
 Sottosistemi
 
 La valutazione della conformità di sottosistemi si svolge come stabilito dall’allegato
-VII della direttiva CE sugli impianti a fune25.
+VII della direttiva CE sugli impianti a fune29.
 
 Sezione 3: Requisiti dei periti
 Art. 67
@@ -1342,12 +1350,21 @@ Capitolo 6: Disposizioni penali
 Art. 69
 Conformemente all’articolo 25 capoverso 1 lettera d della legge sugli impianti a
 fune è punito chi intenzionalmente o per negligenza infrange:
-
-25
-
 a.
 
+28
+29
+
 l’articolo 34;
+
+GU L 106 del 3.5.2000, pagg. 21–48
+GU n. L 106 del 3/5/2000 pagg. 21–48
+
+19
+
+743.011
+
+Impianti a fune
 
 b.
 
@@ -1361,14 +1378,6 @@ d.
 
 l’articolo 57.
 
-GU n. L 106 del 3/5/2000 pagg. 21–48
-
-19
-
-743.011
-
-Impianti a fune
-
 Capitolo 7: Disposizioni finali
 Sezione 1: Abrogazione e modifica del diritto in vigore
 Art. 70
@@ -1378,24 +1387,24 @@ Abrogazione del diritto in vigore
 Sono abrogate le seguenti ordinanze:
 a.
 
-ordinanza del 10 marzo 198626 sulla costruzione e sull’esercizio di funivie e
+ordinanza del 10 marzo 198630 sulla costruzione e sull’esercizio di funivie e
 funicolari con concessione federale;
 
 b.
 
-ordinanza dell’8 novembre 197827 sul rilascio della concessione agli impianti a fune;
+ordinanza dell’8 novembre 197831 sul rilascio della concessione agli impianti a fune;
 
 c.
 
-ordinanza del 22 marzo 197228 sulle funivie esenti dalla concessione federale e le sciovie;
+ordinanza del 22 marzo 197232 sulle funivie esenti dalla concessione federale e le sciovie;
 
 d.
 
-ordinanza del 24 ottobre 196129 sulle funivie sussidiate esenti dalla concessione federale;
+ordinanza del 24 ottobre 196133 sulle funivie sussidiate esenti dalla concessione federale;
 
 e.
 
-ordinanza del 15 febbraio 195730 concernente la prevenzione degli infortuni
+ordinanza del 15 febbraio 195734 concernente la prevenzione degli infortuni
 nella costruzione e nell’esercizio di teleferiche e di funicolari che servono al
 trasporto di persone sui cantieri e nelle imprese commerciali e industriali.
 
@@ -1404,7 +1413,7 @@ Art. 71
 Modifica di altre ordinanze
 
 Le seguenti ordinanze sono modificate come segue:
-…31
+…35
 
 Sezione 2: Disposizioni transitorie
 Art. 72
@@ -1413,16 +1422,14 @@ Impianti esistenti
 
 1 Le concessioni e autorizzazioni d’esercizio federali rilasciate conformemente al
 
-diritto anteriore e le autorizzazioni cantonali, rimangono valide fino alla loro scadenza, tuttavia non oltre il 31 dicembre 2027. L’autorità di vigilanza è competente
-fino a quel momento.
-2 Per il rinnovo dell’autorizzazione d’esercizio si applica l’articolo 38.
+diritto anteriore e le autorizzazioni cantonali, rimangono valide fino alla loro sca-
 
-26
-27
-28
-29
 30
 31
+32
+33
+34
+35
 
 20
 
@@ -1439,6 +1446,10 @@ Le modifiche possono essere consultate alla RU 2007 39.
 
 Ordinanza
 
+denza, tuttavia non oltre il 31 dicembre 2027. L’autorità di vigilanza è competente
+fino a quel momento.
+2 Per il rinnovo dell’autorizzazione d’esercizio si applica l’articolo 38.
+
 Art. 73
 
 Controlli periodici
@@ -1448,42 +1459,42 @@ Controlli periodici
 trolli periodici di cui al numero 94 e all’allegato 2 delle seguenti ordinanze:
 a.
 
-ordinanza dell’11 aprile 198632 sulle teleferiche a movimento continuo;
+ordinanza dell’11 aprile 198636 sulle teleferiche a movimento continuo;
 
 b.
 
-ordinanza del 12 gennaio 198733 sulle seggiovie;
+ordinanza del 12 gennaio 198737 sulle seggiovie;
 
 c.
 
-ordinanza del 18 febbraio 198834 sulle funivie a va e vieni;
+ordinanza del 18 febbraio 198838 sulle funivie a va e vieni;
 
 d.
 
-ordinanza del 17 giugno 199135 sulle funivie.
+ordinanza del 17 giugno 199139 sulle funivie.
 
 2 Per gli impianti titolari di un’autorizzazione cantonale rimangono applicabili le
 
 direttive cantonali.
-Art. 7436
+Art. 7440
 
 Conformità di componenti di sicurezza e di sottosistemi
 
 La conformità di componenti di sicurezza e di sottosistemi può essere attestata anche
 mediante rapporti di periti fino all’entrata in vigore, ma non oltre il 31 dicembre
 2010, di un capitolo concernente gli impianti a fune dell’allegato 1 dell’accordo del
-21 giugno 199937 tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità.
+21 giugno 199941 tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità.
 
 Sezione 3: Entrata in vigore
 Art. 75
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-32
-33
-34
-35
 36
 37
+38
+39
+40
+41
 
 RS 743.121.1
 RS 743.121.2
