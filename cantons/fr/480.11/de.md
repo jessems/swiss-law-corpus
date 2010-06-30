@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "480.11"
 title: "Reglement über die kulturellen Angelegenheiten"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/27742/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/27743/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5946"
 format: "pdf"
 ---
@@ -236,10 +236,18 @@ Kulturelle Angelegenheiten – R
 480.11
 
 c) kulturelle Veranstaltungen, die einen ausserordentlichen Charakter
-haben oder vom Staat organisiert werden, finanziell zu unterstützen.
+haben oder vom Staat organisiert werden, finanziell zu unterstützen;
+d) namentlich den Erwerb, die Erneuerung oder die Ersetzung von
+Einrichtungen in Gastspielhäusern von regionaler Bedeutung
+ausserhalb der Gemeinden des Vereins Coriolis Infrastructures
+finanziell zu unterstützen, sofern diese Unterstützung durch die
+Beiträge der Spielbanken gedeckt ist.
 Art. 16
+
 Finanzierungsmittel
+
 1 Der Fonds wird gespeist durch:
+
 a) freiwillige Leistungen nach Artikel 34a des Gesetzes vom 6. Juni 2000
 über die direkten Kantonssteuern;
 b) den Ertrag seines Vermögens;
@@ -253,8 +261,11 @@ Verfahren
 Die Direktion entscheidet über die Verwendung des Fonds. Über
 Subventionen von über 50 000 Franken entscheidet der Staatsrat.
 Art. 18
+
 Verwaltung
-Der Fonds wird von einer Verwaltungskommission verwaltet. Sie setzt
+
+1 Der Fonds wird von einer Verwaltungskommission verwaltet. Sie setzt
+
 sich aus fünf vom Staatsrat gewählten Mitgliedern zusammen. Die
 Vorsteherin
 oder
@@ -266,32 +277,31 @@ und
 die
 Staatsschatzverwalterin oder der Staatsschatzverwalter sind Mitglieder von
 Amtes wegen.
+2 Die Vorsteherin oder der Vorsteher der Sicherheits- und Justizdirektion
+wird bei Entscheiden, die Finanzhilfen durch Beiträge der Spielbanken
+betreffen, mit einbezogen.
 5. Kommission für kulturelle Angelegenheiten
 Art. 19
 Zusammensetzung
 Bei der Zusammensetzung der Kommission für kulturelle Angelegenheiten
 (Kommission) nach Artikel 15 Abs. 2 KAG wird auf die kulturelle
-Identität der verschiedenen Regionen geachtet und so die Abstimmung und
-die Zusammenarbeit unter den Regionen gefördert.
-Art. 20
-
-Arbeitsweise
-
-1 Das Sekretariat der Kommission wird vom Amt besorgt.
-2 Die Kommission tritt mindestens zweimal pro Jahr zusammen und sooft
-
-es die Präsidentin oder der Präsident für nötig erachtet. Sie muss
-einberufen werden, wenn drei Mitglieder es verlangen.
 6
 
 Kulturelle Angelegenheiten – R
 
 480.11
 
+Identität der verschiedenen Regionen geachtet und so die Abstimmung und
+die Zusammenarbeit unter den Regionen gefördert.
+Art. 20
+Arbeitsweise
+1 Das Sekretariat der Kommission wird vom Amt besorgt.
+2 Die Kommission tritt mindestens zweimal pro Jahr zusammen und sooft
+es die Präsidentin oder der Präsident für nötig erachtet. Sie muss
+einberufen werden, wenn drei Mitglieder es verlangen.
 3 Sie ist nur beschlussfähig, wenn die Mehrheit der Mitglieder anwesend
-
 ist. Die Verhandlungen werden in einem Protokoll festgehalten.
-Sie entscheidet mit der Mehrheit der anwesenden Mitglieder. Die
+4 Sie entscheidet mit der Mehrheit der anwesenden Mitglieder. Die
 Präsidentin oder der Präsident stimmt mit; bei Stimmengleichheit hat sie
 oder er den Stichentscheid. Ein Mitglied kann eine geheime Abstimmung
 verlangen.
@@ -300,8 +310,6 @@ Ausnahmsweise kann sie die Gesuchstellerinnen oder -steller anhören.
 6 Sie kann mit der Zustimmung der Direktion eine oder mehrere
 Fachpersonen beiziehen. Die Direktion entscheidet über eine allfällige
 Entschädigung der Fachpersonen.
-4
-
 6. Stipendium zur Förderung literarischen Schaffens
 Art. 21
 Definition und Zweck
@@ -317,17 +325,20 @@ Bewerbungen
 1 Wer sich für ein Förderstipendium bewirbt, muss seit mindestens drei
 
 Jahren im Kanton Freiburg wohnhaft sein.
-
 2 Die Ausschreibung des Stipendiums, die Bedingungen und die Frist für
 
 die Einreichung der Bewerbungsunterlagen werden in der lokalen Presse
 veröffentlicht.
+
+7
+
+Kulturelle Angelegenheiten – R
+
+480.11
+
 Art. 23
-
 Literaturgattungen
-
 1 Das Stipendium wird für ein literarisches Projekt in einer der folgenden
-
 Gattungen gewährt: Roman, Erzählung, Novelle, Gedichtsammlung,
 Theaterstück, Opernlibretto, Drehbuch.
 2 Das Thema kann frei gewählt werden. Werk und Projekt müssen in
@@ -339,18 +350,11 @@ Auswahl der Begünstigten
 1 Über die Auswahl der Begünstigten entscheidet die Direktion auf Antrag
 
 der Kommission.
-
-7
-
-Kulturelle Angelegenheiten – R
-
-480.11
-
-2
-
 Ausnahmsweise kann die Direktion das Förderstipendium ohne
 Ausschreibung vergeben oder auf die Gewährung des Stipendiums
 verzichten. Sie kann sich auch von Fachleuten beraten lassen.
+
+2
 
 Art. 25
 Veröffentlichung des literarischen Werks
@@ -382,18 +386,17 @@ Häufigkeit und Betrag
 1 Der Preis wird in der Regel alle zwei Jahre verliehen.
 2 Die Preissumme beträgt maximal 20 000 Franken.
 
-Art. 28
-Weitere Beiträge
-Die Direktion kann auf Antrag der Kommission zusätzlich zum Preis eine
-Veröffentlichung oder eine künstlerische Veranstaltung finanziell
-unterstützen, die der Preisträgerin oder dem Preisträger gewidmet ist.
-
 8
 
 Kulturelle Angelegenheiten – R
 
 480.11
 
+Art. 28
+Weitere Beiträge
+Die Direktion kann auf Antrag der Kommission zusätzlich zum Preis eine
+Veröffentlichung oder eine künstlerische Veranstaltung finanziell
+unterstützen, die der Preisträgerin oder dem Preisträger gewidmet ist.
 8. Kunst am Bau
 Art. 29
 Grundsätze
@@ -432,8 +435,6 @@ c) Entscheid
 
 die Empfehlung der Beratergruppe oder der Jury zur Kenntnis genommen
 hat.
-2 Über Beiträge für die Kunst am Bau von über 20 000 Franken entscheidet
-der Staatsrat.
 
 9
 
@@ -441,6 +442,9 @@ der Staatsrat.
 
 Kulturelle Angelegenheiten – R
 
+2 Über Beiträge für die Kunst am Bau von über 20 000 Franken entscheidet
+
+der Staatsrat.
 Art. 33
 
 Aufgabe der Gemeinden
@@ -482,3 +486,9 @@ Inkrafttreten
 Dieses Reglement tritt am 1. Januar 2008 in Kraft.
 
 10
+
+Kulturelle Angelegenheiten – R
+
+480.11
+
+11
