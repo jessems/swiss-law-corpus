@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "430.120.1"
 title: "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/85115/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/85120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17261"
 format: "pdf-layout"
 ---
@@ -53,7 +53,7 @@ Die zuständigen Behörden jedes Kantons erlassen Ausführungsbestimmungen, die 
 - b) Erlass von Vergaberichtlinien;
 - c) Anpassung der in den Anhängen aufgeführten Schwellenwerte;
 
-c)<sup>bis</sup>Entgegennahme und Weiterleitung eines Gesuches um Befreiung von Auftraggeberinnen und Auftraggebern von der Unterstellung unter diese Vereinbarung, sofern andere Unternehmen die Möglichkeit haben, diese Dienstleistungen in demselben geographischen Gebiet unter im Wesentlichen gleichen Bedingungen anzubieten (Ausklinkklausel);
+c)<sup>bis</sup> Entgegennahme und Weiterleitung eines Gesuches um Befreiung von Auftraggeberinnen und Auftraggebern von der Unterstellung unter diese Vereinbarung, sofern andere Unternehmen die Möglichkeit haben, diese Dienstleistungen in demselben geographischen Gebiet unter im Wesentlichen gleichen Bedingungen anzubieten (Ausklinkklausel);
 
 - d) (...)
 - e) Kontrolle über die Durchführung der Vereinbarung durch die Kantone und Bezeichnung einer Kontrollstelle;
@@ -159,9 +159,7 @@ Bei der Vergabe von Aufträgen werden folgende Grundsätze eingehalten:
 
 - a) das offene Verfahren, bei dem die Auftraggeberin oder der Auftraggeber den geplanten Auftrag öffentlich ausschreibt und alle Anbieterinnen und Anbieter ein Angebot einreichen können;
 - b) das selektive Verfahren, bei dem die Auftraggeberin oder der Auftraggeber den geplanten Auftrag öffentlich ausschreibt. Alle Anbieterinnen und Anbieter können einen Antrag auf Teilnahme einreichen. Die Auftraggeberin oder der Auftraggeber bestimmt auf Grund von Eignungskriterien die Anbieterinnen und Anbieter, die ein Angebot einreichen dürfen. Die Auftraggeberin oder der Auftraggeber kann in der Ausschreibung die Zahl der zur Angebotsabgabe eingeladenen Anbieterinnen und Anbieter beschränken, wenn sonst die Auftragsvergabe nicht effizient abgewickelt werden kann. Dabei muss ein wirksamer Wettbewerb gewährleistet sein;
-
-b)<sup>bis</sup>das Einladungsverfahren, bei dem die Auftraggeberin oder der Auftraggeber bestimmt, welche Anbieterinnen oder Anbieter ohne Ausschreibung direkt zur Angebotsabgabe eingeladen werden. Die Auftraggeberin oder der Auftraggeber muss wenn möglich mindestens drei Angebote einholen;
-
+- b) <sup>bis</sup> das Einladungsverfahren, bei dem die Auftraggeberin oder der Auftraggeber bestimmt, welche Anbieterinnen oder Anbieter ohne Ausschreibung direkt zur Angebotsabgabe eingeladen werden. Die Auftraggeberin oder der Auftraggeber muss wenn möglich mindestens drei Angebote einholen;
 - c) das freihändige Verfahren, bei dem die Auftraggeberin oder der Auftraggeber einen Auftrag ohne Ausschreibung direkt vergibt.
 
 <sup>2</sup> (...)
@@ -280,58 +278,55 @@ Die Ausführungsbestimmungen gewährleisten:
 
 - a) Government Procurement Agreement GPA[^24] (WTO-Übereinkommen über das öffentliche Beschaffungswesen)
 
-| Auftraggeberin oder | Auftragswert CHF |  |
-|---|---|---|
-| Auftraggeber | (Auftragswert SZR) |  |
-|  | Bauarbeiten Lieferungen (Gesamtwert) | Dienstleistungen |
-| Kantone | 9 575 000 383 000 (5 000 000) (200 000) | 383 000 (200 000) |
-| Behörden und öffentliche | 9 575 000 766 000 | 766 000 |
-| Unternehmen in den | (5 000 000) (400 000) | (400 000) |
+| Auftraggeberin oder | Auftragswert CHF |  |  |
+|---|---|---|---|
+| Auftraggeber | (Auftragswert SZR) |  |  |
+|  | Bauarbeiten | Lieferungen | Dienstleistungen (Gesamtwert) |
+| Kantone | 8 700 000 (5 000 000) | 350 000 (200 000) | 350 000 (200 000) |
+| Behörden und öffentliche | 8 700 000 | 700 000 | 700 000 |
+| Unternehmen in den | (5 000 000) | (400 000) | (400 000) |
 
 Sektoren Wasser, Energie, Verkehr und Telekommunikation
 
 - b) Gemäss Bilateralem Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft[^25] sind auch folgende Auftraggeberinnen und Auftraggeber dem Staatsvertragsbereich unterstellt:
 
-| Auftraggeberin oder | Auftragswert CHF |  |
-|---|---|---|
-| Auftraggeber | (Auftragswert SZR) |  |
-|  | Bauarbeiten Lieferungen (Gesamtwert) | Dienstleistungen |
-| Gemeinden/Bezirke | 9 575 000 383 000 (6 000 000) (240 000) | 383 000 (240 000) |
-| Private Unternehmen | 9 575 000 766 000 | 766 000 |
-| mit ausschliesslichen | (6 000 000) (480 000) | (480 000) |
-
-oder besonderen Rechten in den Sektoren Wasser, Energie und Verkehr (inkl. Drahtseilbahnen und Skiliftanlagen)
-
-| Öffentliche sowie auf | 8 000 000 | 640 000 | 640 000 |
+| Auftraggeberin oder | Auftragswert CHF |  |  |
 |---|---|---|---|
-| Grund eines besonderen | (5 000 000) | (400 000) | (400 000) |
+| Auftraggeber | (Auftragswert EURO) |  |  |
+|  | Bauarbeiten | Lieferungen | Dienstleistungen (Gesamtwert) |
+| Gemeinden/Bezirke | 8 700 000 (6 000 000) | 350 000 (240 000) | 350 000 (240 000) |
+| Private Unternehmen | 8 700 000 | 700 000 | 700 000 |
+| mit ausschliesslichen oder besonderen Rechten in den Sektoren Wasser, | (6 000 000) | (480 000) | (480 000) |
+| Energie und Verkehr |  |  |  |
+| Öffentliche sowie auf- | 8 000 000 | 640 000 | 640 000 |
+| grund eines besonderen | (5 000 000) | (400 000) | (400 000) |
 
 oder ausschliesslichen Rechts tätige private Unternehmen im Bereich des Schienenverkehrs und der Gas- und Wärmeversorgung
 
-| Öffentliche sowie auf | 8 000 000 | 960 000 | 960 000 |
+| Öffentliche sowie auf- | 8 000 000 | 960 000 | 960 000 |
 |---|---|---|---|
-| Grund eines besonderen | (5 000 000) | (600 000) | (600 000) |
+| grund eines besonderen | (5 000 000) | (600 000) | (600 000) |
 
-oder ausschliesslichen Rechts tätige private Unternehmen im Bereich der Telekommunikation
+oder ausschliesslichen Rechts tätige private Unternehmen im Bereich der Telekommunikation[^26]
 
-# Anhang 2[^26]
+# Anhang 2[^27]
 
 # Schwellenwerte und Verfahren im von Staatsverträgen nicht erfassten Bereich
 
-| Verfahrensarten | Lieferungen Dienstleistungen Bauarbeiten (Auftragswert CHF) (Auftragswert CHF) (Auftragswert CHF) |
-|---|---|
-|  | Bauneben-Bauhauptgewerbe gewerbe |
-| Freihändige | unter unter unter unter |
-| Vergabe | 100 000 150 000 150 000 300 000 |
-| Einladungs- | unter unter unter unter |
-| verfahren | 250 000 250 000 250 000 500 000 |
+| Verfahrensarten | Lieferungen | Dienstleistungen | Bauarbeiten CHF) (Auftragswert |
+|---|---|---|---|
+|  |  |  | Bauhaupt- Baunebengewerbe |
+| Freihändige | unter | unter | unter unter |
+| Vergabe | 100 000 | 150 000 | 150 000 300 000 |
+| Einladungs- | unter | unter | unter unter |
+| verfahren | 250 000 | 250 000 | 250 000 500 000 |
 
-| Offenes/selektives | ab 250 000 | ab 250 000 | ab 250 000 | ab 500 000 |
-|---|---|---|---|---|
+| Offenes/selektives | ab 250 000 | ab 250 000 | ab 250 000 ab 500 000 |
+|---|---|---|---|
 
 Verfahren
 
-[^1]: Abl 2003 2099.
+[^1]: GS 20-482 mit Änderung vom 15. Juni 2010 (GS 22-108).
 [^2]: Fassung gemäss Beschluss des InöB vom 15. März 2001.
 [^3]: SR 0.632.231.422.
 [^4]: SR 0.172.052.68.
@@ -351,9 +346,10 @@ Verfahren
 [^18]: Fassung gemäss Beschluss des InöB vom 15. März 2001.
 [^19]: Fassung gemäss Beschluss des InöB vom 15. März 2001.
 [^20]: Fassung gemäss Beschluss des InöB vom 15. März 2001.
-[^21]: Am 1. März 2005 in Kraft getreten (Abl 2005 146)
+[^21]: Am 1. März 2005 in Kraft getreten (Abl 2005 146); Änderung vom 15. Juni 2010 am 1. Juli 2010 (Abl 2010 1379).
 [^22]: SR 172.056.4.
-[^23]: Fassung gemäss Beschluss des InöB vom 15. März 2001.
+[^23]: Fassung vom 15. Juni 2010.
 [^24]: SR 0.632.231.422.
 [^25]: SR 0.172.052.68.
-[^26]: Fassung gemäss Beschluss des InöB vom 15. März 2001.
+[^26]: Dieser Bereich ist ausgeklinkt (VO des UVEK über die Nichtunterstellung unter das öffentliche Beschaffungsrecht, insbesondere Anhang – SR 172.056.111).
+[^27]: Fassung gemäss Beschluss des InöB vom 15. März 2001.
