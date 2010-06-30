@@ -4,8 +4,8 @@ sr: "819.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/7"
 title: "Ordinanza del 20 novembre 2002 sulla sicurezza delle attrezzature a pressione (Ordinanza sulle attrezzature a pressione)"
 lang: "it"
-version: "2009-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/7/20091229/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-7-20091229-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/7/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-7-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,15 +15,16 @@ sulla sicurezza delle attrezzature a pressione
 819.121
 
 (Ordinanza sulle attrezzature a pressione)
-del 20 novembre 2002 (Stato 29 dicembre 2009)
+del 20 novembre 2002 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
-visti gli articoli 4 e 16 capoverso 2 della legge federale del 19 marzo 19761
-sulla sicurezza delle installazioni e degli apparecchi tecnici (LSIT),
+visto l’articolo 4 capoverso 1 della legge federale del 12 giugno 20091
+sulla sicurezza dei prodotti (LSPro);
 visto l’articolo 83 capoverso 1 della legge federale del 20 marzo 19812
-sull’assicurazione contro gli infortuni (LAINF),
-in esecuzione della legge federale del 24 giugno 19023 sugli impianti elettrici (LIE),
-e della legge federale del 6 ottobre 19954 sugli ostacoli tecnici al commercio (LOTC),
+sull’assicurazione contro gli infortuni (LAINF);
+in esecuzione della legge del 24 giugno 19023 sugli impianti elettrici (LIE);
+in esecuzione della legge federale del 6 ottobre 19954 sugli ostacoli tecnici
+al commercio (LOTC),5
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -31,10 +32,9 @@ Art. 1
 
 Oggetto e campo d’applicazione
 
-1 La presente ordinanza disciplina la messa in circolazione e i controlli successivi
+1 La presente ordinanza disciplina la messa in circolazione e la sorveglianza del
 
-della conformità alle prescrizioni delle attrezzature a pressione e degli insiemi
-seguenti:
+mercato delle attrezzature a pressione e degli insiemi seguenti:6
 a.
 
 recipienti e tubazioni;
@@ -54,18 +54,22 @@ d.
 
 insiemi previsti per la produzione di acqua calda a una temperatura non
 superiore a 110 °C, alimentati manualmente con combustibile solido e il cui
-prodotto tra la pressione massima ammissibile e il volume (prodotto PS × V)
-è superiore a 50 bar × litro;
 
 RU 2003 38
 1
-RS 819.1
+RS 930.11
 2
 RS 832.20
 3
 RS 734.0
 4
 RS 946.51
+5
+Nuovo testo giusta il n. II 5 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
+6
+Nuovo testo giusta il n. II 5 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
 
 1
 
@@ -73,6 +77,8 @@ RS 946.51
 
 Prevenzione degli infortuni
 
+prodotto tra la pressione massima ammissibile e il volume (prodotto PS  V)
+è superiore a 50 bar  litro;
 e.
 
 insiemi diversi da quelli indicati nella lettera c, che comprendono almeno un
@@ -95,11 +101,11 @@ vapore del fluido alla temperatura massima ammissibile è superiore di oltre
 sori a pressione destinati a singole attrezzature a pressione o a insiemi interi.
 3 Essa non è applicabile:
 
-5
-6
 7
-
 8
+9
+
+10
 
 2
 
@@ -129,11 +135,10 @@ pressione per impianti idroelettrici e i relativi accessori specifici;
 e.
 
 ad attrezzature che rientrano nel campo d’applicazione di uno degli atti normativi seguenti:
-1. Convenzione del 7 dicembre 19445 relativa all’aviazione civile internazionale,
-2. legge federale del 13 dicembre 19966 sul materiale bellico,
-3. ordinanza del 17 aprile 19857 concernente il trasporto di merci pericolose su strada,
-4. ordinanza del 3 dicembre 19968 concernente il trasporto di merci pericolose per ferrovia,
-
+1. Convenzione del 7 dicembre 19447 relativa all’aviazione civile internazionale,
+2. legge federale del 13 dicembre 19968 sul materiale bellico,
+3. ordinanza del 17 aprile 19859 concernente il trasporto di merci pericolose su strada,
+4. ordinanza del 3 dicembre 199610 concernente il trasporto di merci pericolose per ferrovia,
 RS 0.748.0
 RS 514.51
 [RU 1985 620 , 1989 2482, 1994 3006 art. 36 n. 3, 1995 4425 all. 1 n. II 11 4866,
@@ -148,8 +153,6 @@ Attrezzature a pressione
 6.
 7.
 
-9
-10
 11
 12
 13
@@ -161,32 +164,35 @@ Attrezzature a pressione
 19
 20
 21
+22
+
+23
 
 819.121
 
-ordinanza del 10 gennaio 19739 concernente il trasporto marittimo di
+ordinanza del 10 gennaio 197311 concernente il trasporto marittimo di
 merci pericolose,
-ordinanza del 26 giugno 199510 concernente i generatori di aerosol,
-ordinanza del 20 novembre 200211 sulla sicurezza dei recipienti semplici a pressione;
+ordinanza del 26 giugno 199512 concernente i generatori di aerosol,
+ordinanza del 20 novembre 200213 sulla sicurezza dei recipienti semplici a pressione;
 
 f.
 
 ad attrezzature destinate all’esercizio di veicoli che rientrano nel campo
 d’applicazione:
-1. della legge federale del 19 dicembre 195812 sulla circolazione stradale,
-2. dell’ordinanza del 27 ottobre 197613 sull’ammissione alla circolazione
+1. della legge federale del 19 dicembre 195814 sulla circolazione stradale,
+2. dell’ordinanza del 27 ottobre 197615 sull’ammissione alla circolazione
 di persone e veicoli;
 
 g.
 
 ad attrezzature appartenenti al massimo alla categoria I ai sensi dell’articolo 9 e che rientrano nel campo d’applicazione:
-1. dell’ordinanza del 9 aprile 199714 sui prodotti elettrici a bassa tensione,
-2. dell’ordinanza del 2 marzo 199815 sugli apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi,
-3. dell’ordinanza del 17 ottobre 200116 relativa ai dispositivi medici,
-4.17 dell’articolo 2 capoverso 2 dell’ordinanza del 12 giugno 199518 sulla
-sicurezza delle installazioni e degli apparecchi tecnici (OSIT),
-5. dell’ordinanza del 23 giugno 199919 sulla sicurezza degli ascensori,
-6.20 dell’ordinanza del 2 aprile 200821 sulle macchine (OMacch);
+1. dell’ordinanza del 9 aprile 199716 sui prodotti elettrici a bassa tensione,
+2. dell’ordinanza del 2 marzo 199817 sugli apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi,
+3. dell’ordinanza del 17 ottobre 200118 relativa ai dispositivi medici,
+4.19 dell’articolo 12 capoversi 1 e 2 dell’ordinanza del 19 maggio 201020
+sulla sicurezza dei prodotti (OSPro),
+5. dell’ordinanza del 23 giugno 199921 sulla sicurezza degli ascensori,
+6.22 dell’ordinanza del 2 aprile 200823 sulle macchine;
 
 h.
 
@@ -209,12 +215,13 @@ RS 741.51
 RS 734.26
 RS 734.6
 RS 812.213
-Nuovo testo giusta il n. 3 dell’all. 2 dell’O del 2 apr. 2008 sulle macchine, in vigore dal
-29 dic. 2009 ( RS 819.14).
-RS 819.11
+Nuovo testo giusta il n. II 5 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
+RS 930.111
 RS 819.13
-Introdotta dal n. 3 dell’all. 2 dell’O del 2 apr. 2008 sulle macchine, in vigore dal
-29 dic. 2009 (RS 819.14).
+Introdotta dal n. 3 dell’all. 2 dell’O del 2 apr. 2008 sulle macchine (RU 2008 1785).
+Nuovo testo giusta il n. II 5 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
 RS 819.14
 
 3
@@ -271,7 +278,7 @@ alle bottiglie o lattine per bevande gassate, destinate al consumo finale;
 
 r.
 
-ai recipienti destinati al trasporto e alla distribuzione di bevande con un prodotto PS × V non superiore a 500 bar × litro e una pressione massima
+ai recipienti destinati al trasporto e alla distribuzione di bevande con un prodotto PS  V non superiore a 500 bar  litro e una pressione massima
 ammissibile non superiore a 7 bar;
 
 s.
@@ -288,24 +295,27 @@ Art. 2
 Definizioni
 
 Nella presente ordinanza per:
-a.
 
 4
 
+a.
+
 attrezzature a pressione si intendono recipienti, tubazioni, accessori di sicurezza e accessori a pressione nonché tutti gli elementi annessi a parti pressurizzate, quali flange, manicotti, raccordi, supporti, alette mobili;
-
-Attrezzature a pressione
-
-22
-23
-
-819.121
 
 b.
 
 recipiente si intende un alloggiamento progettato e costruito per contenere
-fluidi pressurizzati, compresi gli elementi annessi direttamente sino al dispositivo previsto per il collegamento con altri apparecchi; un recipiente può
+fluidi pressurizzati, compresi gli elementi annessi direttamente sino al dispo-
+
+Attrezzature a pressione
+
+819.121
+
+sitivo previsto per il collegamento con altri apparecchi; un recipiente può
 essere composto di uno o più scomparti;
+
+24
+25
 
 c.
 
@@ -322,11 +332,11 @@ accessori di sicurezza si intendono i dispositivi destinati alla protezione
 delle attrezzature a pressione contro il superamento dei limiti ammissibili;
 tali dispositivi comprendono:
 1. i dispositivi per la limitazione diretta della pressione, quali valvole di
-sicurezza, dispositivi a disco di rottura, barre di schiacciamento, dispositivi di sicurezza pilotati (CSPRS22),
+sicurezza, dispositivi a disco di rottura, barre di schiacciamento, dispositivi di sicurezza pilotati (CSPRS24),
 2. i dispositivi di limitazione che attivano i sistemi di regolazione o che
 chiudono, rispettivamente chiudono e disattivano l’apparecchio, quali i
 commutatori attivati dalla pressione, dalla temperatura o dal livello del
-fluido e i dispositivi di misurazione, controllo e regolazione per la sicurezza (SRMCR23);
+fluido e i dispositivi di misurazione, controllo e regolazione per la sicurezza (SRMCR25);
 
 e.
 
@@ -361,6 +371,11 @@ fabbricante;
 j.
 
 volume (V) si intende il volume interno di uno scomparto, compreso il volume dei raccordi fino alla prima connessione ed escluso il volume degli elementi interni permanenti;
+
+k.
+
+dimensione nominale (DN) si intende la designazione numerica della dimensione comune a tutti i componenti di un sistema di tubazione diversi dai
+
 Controlled Safety Pressure Relief Systems
 Safety Related Measurement Control and Regulation
 
@@ -370,14 +385,10 @@ Safety Related Measurement Control and Regulation
 
 Prevenzione degli infortuni
 
-k.
-
-dimensione nominale (DN) si intende la designazione numerica della dimensione comune a tutti i componenti di un sistema di tubazione diversi dai
 componenti indicati dai diametri esterni o dalla filettatura; si tratta di un
 numero arrotondato per fini di riferimento e che non è in stretta relazione
 con le dimensioni di fabbricazione; la dimensione nominale è contrassegnata
 dalle iniziali DN seguite da un numero;
-
 l.
 
 fluido si intende gas, gas liquefatto, gas disciolto sotto pressione, liquido o
@@ -391,14 +402,13 @@ Messa in circolazione
 
 1 Per messa in circolazione si intende il trasferimento o la cessione, a titolo oneroso
 
-o gratuito, di nuove attrezzature a pressione o di nuovi insiemi. Il trasferimento o la
-cessione di questi sono considerati avvenuti dal momento in cui l’utilizzatore ne
-dispone per la prima volta.
+o gratuito, di attrezzature a pressione o di insiemi. Il trasferimento o la cessione di
+questi sono considerati avvenuti dal momento in cui l’utilizzatore ne dispone per la
+prima volta.26
 2 Alla messa in circolazione è equiparata la messa in servizio di attrezzature a pressione e insiemi a scopo professionale in esercizio proprio, nel caso in cui non sia
 preceduta da alcuna messa in circolazione.
-3 Non sono considerati messa in circolazione il trasferimento o la cessione di attrez-
+3 ...27
 
-zature a pressione per lo svolgimento di esperimenti, la trasformazione o l’esportazione.
 Art. 4
 
 Fluidi
@@ -440,7 +450,15 @@ tossici.
 
 3 Il gruppo 2 comprende i fluidi non inclusi nel gruppo 1.
 
+26
+27
+
 6
+
+Nuovo testo giusta il n. II 5 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
+Abrogato dal n. II 5 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti, con
+effetto dal 1° lug. 2010 (RU 2010 2583).
 
 819.121
 
@@ -471,19 +489,19 @@ pressione, vapori e liquidi la cui tensione di
 vapore alla temperatura massima ammissibile è
 superiore di oltre 0,5 bar alla pressione atmosferica normale (1 013 mbar) ed entro i limiti
 seguenti:
-1. per fluidi del gruppo 1, se il volume è superiore a 1 litro e il prodotto PS × V è superiore a 25 bar × litro o se la pressione PS è
+1. per fluidi del gruppo 1, se il volume è superiore a 1 litro e il prodotto PS  V è superiore a 25 bar  litro o se la pressione PS è
 superiore a 200 bar,
-2. per fluidi del gruppo 2, se il volume è superiore a 1 litro e il prodotto PS × V è superiore a 50 bar × litro o se la pressione PS è
+2. per fluidi del gruppo 2, se il volume è superiore a 1 litro e il prodotto PS  V è superiore a 50 bar  litro o se la pressione PS è
 superiore a 1 000 bar;
 recipienti per liquidi la cui tensione di vapore alla
 temperatura massima ammissibile è superiore di
 al massimo di 0,5 bar alla pressione atmosferica
 normale (1 013 mbar) ed entro i limiti seguenti:
-1. per fluidi del gruppo 1, se il volume è superiore a 1 litro e il prodotto PS × V è superiore a 200 bar × litro o se la pressione PS è
+1. per fluidi del gruppo 1, se il volume è superiore a 1 litro e il prodotto PS  V è superiore a 200 bar  litro o se la pressione PS è
 superiore a 500 bar,
 2. per fluidi del gruppo 2, se la pressione PS è
-superiore a 10 bar e il prodotto PS × V è
-superiore a 10 000 bar × litro o se la
+superiore a 10 bar e il prodotto PS  V è
+superiore a 10 000 bar  litro o se la
 pressione PS è superiore a 1 000 bar;
 attrezzature a pressione a focolare o ad altro tipo
 di riscaldamento, con rischio di surriscaldamento,
@@ -519,18 +537,18 @@ seguenti:
 1. per fluidi del gruppo 1, se la DN è
 superiore a 25,
 2. per fluidi del gruppo 2, se la DN è
-superiore a 32 e il prodotto PS × DN è
+superiore a 32 e il prodotto PS  DN è
 superiore a 1 000 bar;
 tubazioni per liquidi la cui tensione di vapore alla
 temperatura massima ammissibile è superiore di
 al massimo di 0,5 bar alla pressione atmosferica
 normale (1 013 mbar) ed entro i limiti seguenti:
 1. per fluidi del gruppo 1, se la DN è
-superiore a 25 e il prodotto PS × DN è
+superiore a 25 e il prodotto PS  DN è
 superiore a 2 000 bar,
 2. per fluidi del gruppo 2, se la PS è
 superiore a 10 bar e la DN è superiore a 200
-e il prodotto PS × DN è superiore a
+e il prodotto PS  DN è superiore a
 5 000 bar;
 
 Prevenzione degli infortuni
@@ -577,8 +595,6 @@ corrispondente ad
 almeno uno dei moduli
 della categoria III.
 
-819.121
-
 Attrezzature a pressione
 
 i.
@@ -587,6 +603,8 @@ estintori portatili e bombole per apparecchi respiratori, la cui tensione di vap
 temperatura massima ammissibile è superiore di
 oltre 0,5 bar alla pressione atmosferica normale
 (1 013 mbar).
+
+819.121
 
 Allegato 2, tabella 2 e
 procedura di verifica
@@ -597,7 +615,7 @@ della categoria III.
 3 In deroga al capoverso 2, per la messa in circolazione di insiemi previsti per la
 
 produzione di acqua calda a una temperatura non superiore a 110 °C, alimentati
-manualmente con combustibile solido e il cui prodotto PS × V è superiore a 50 bar ×
+manualmente con combustibile solido e il cui prodotto PS  V è superiore a 50 bar 
 litro, è sufficiente che siano soddisfatti i requisiti di sicurezza essenziali di cui
 all’allegato 1 numeri 2.10, 2.11, 3.4 e 5.1.2 lettera a e d. Essi sono oggetto di un
 esame della progettazione (modulo B1) allo scopo di controllarne la conformità ai
@@ -612,20 +630,16 @@ pressione nonché a tutti gli elementi annessi a parti pressurizzate, quali flan
 manicotti, raccordi, supporti, alette mobili;
 6 Le attrezzature a pressione e gli insiemi diversi da quelli di cui ai capoversi 2–3
 
-possono essere messi in circolazione soltanto se sono progettati e fabbricati conformemente alle regole della tecnica riconosciute ai sensi dell’articolo 3 LSIT.
+possono essere messi in circolazione soltanto se sono progettati e fabbricati conformemente alle regole della tecnica riconosciute.28
 Art. 6
 
 Norme tecniche
 
-1 La Segreteria di Stato dell’economia (SECO)24 designa le norme tecniche in grado
+1 La Segreteria di Stato dell’economia (SECO)29 designa le norme tecniche in grado
 
 di attuare i requisiti essenziali di sicurezza.
-2 Per quanto possibile, designa norme armonizzate a livello internazionale.
-3 Può incaricare organizzazioni svizzere di normazione indipendenti di elaborare tali
-norme tecniche.
-4 Le norme tecniche designate sono pubblicate nel Foglio federale con il titolo e
+2 a 4 ...30
 
-l’indicazione della fonte25.
 Art. 7
 
 Conformità con i requisiti
@@ -634,16 +648,23 @@ Conformità con i requisiti
 
 tecniche di cui all’articolo 6, si presuppone che i requisiti essenziali di sicurezza
 siano soddisfatti.
+2 Chi mette in circolazione attrezzature a pressione e insiemi non conformi alle
 
-24
+norme tecniche di cui all’articolo 6, deve poter provare che i requisiti essenziali di
+sicurezza sono rispettati in altro modo.
 
-25
+28
+29
 
+30
+
+Nuovo testo giusta il n. II 5 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
 modifica è stato tenuto conto in tutto il presente testo.
-Le liste dei titoli delle norme e il loro testo possono essere richiesti al Centro informativo
-svizzero per norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur.
+Abrogati dal n. II 5 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti, con
+effetto dal 1° lug. 2010 (RU 2010 2583).
 
 9
 
@@ -651,27 +672,10 @@ svizzero per norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur.
 
 Prevenzione degli infortuni
 
-2 Chi mette in circolazione attrezzature a pressione e insiemi non conformi alle
-
-norme tecniche di cui all’articolo 6, deve poter provare che i requisiti essenziali di
-sicurezza sono rispettati in altro modo.
 3 Chi mette in circolazione attrezzature a pressione e insiemi non conformi ai requi-
 
-siti essenziali di sicurezza, deve poter provare che sono stati fabbricati conformemente alle regole della tecnica riconosciute ai sensi dell’articolo 3 LSIT.
-Art. 8
-
-Esposizioni e presentazioni
-
-Le attrezzature a pressione e gli insiemi non conformi alle condizioni per la messa in
-circolazione possono essere esposti o presentati se:
-a.
-
-una targhetta indica chiaramente che le condizioni per la messa in circolazione non sono soddisfatte e pertanto non possono essere messi in circolazione; e
-
-b.
-
-sono state adottate le misure necessarie per garantire la sicurezza e la salute
-delle persone nonché la sicurezza dei beni.
+siti essenziali di sicurezza deve poter provare che sono stati fabbricati conformemente alle regole della tecnica riconosciute.31
+Art. 832
 
 Sezione 3: Procedura di valutazione della conformità
 Art. 9
@@ -685,9 +689,6 @@ insiemi sottopone ciascuna attrezzatura e ciascun insieme a una procedura di val
 
 ria in cui è classificata l’attrezzatura o in cui è classificato l’insieme ai sensi delle
 tabelle nell’allegato 2:
-
-10
-
 a.
 
 categoria I: modulo A;
@@ -713,21 +714,28 @@ d.
 categoria IV:
 1. moduli B + D,
 2. moduli B + F,
-
-Attrezzature a pressione
-
-3.
-4.
-
-819.121
-
-modulo G, o
-modulo H1.
+3. modulo G, o
+4. modulo H1.
 
 3 Il fabbricante può parimenti scegliere di applicare una delle procedure previste per
 
 una categoria superiore.
+
+31
+32
+
+10
+
+Nuovo testo giusta il n. II 5 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
+Abrogato dal n. II 5 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti, con
+effetto dal 1° lug. 2010 (RU 2010 2583).
+
+Attrezzature a pressione
+
 Art. 10
+
+819.121
 
 Procedura globale di valutazione della conformità degli insiemi
 
@@ -778,13 +786,7 @@ della conformità compie o fa compiere la valutazione finale di cui all’allega
 
 nismo di valutazione della conformità, affinché questo possa svolgere i compiti di
 cui al capoverso 1.
-
-11
-
-819.121
 Art. 12
-
-Prevenzione degli infortuni
 
 Deroghe nell’interesse della sperimentazione
 
@@ -792,7 +794,12 @@ Eccezionalmente e nell’interesse della sperimentazione, le autorità competent
 possono autorizzare la messa in circolazione o in servizio di attrezzature a pressione
 o di insiemi soggetti alle procedure di cui agli articoli 9–11, senza che tali procedure
 siano state applicate.
+11
+
+819.121
 Art. 13
+
+Prevenzione degli infortuni
 
 Dichiarazione di conformità
 
@@ -802,7 +809,9 @@ liato in Svizzera attesta che le attrezzature a pressione e gli insiemi soddisfa
 condizioni per la messa in circolazione, segnatamente quelle concernenti i requisiti
 essenziali di sicurezza, e che sono state effettuate con successo le necessarie procedure di valutazione della conformità.
 2 La dichiarazione di conformità deve contenere le indicazioni di cui all’allegato 5.
+3 La dichiarazione di conformità deve essere redatta in una lingua ufficiale svizzera
 
+o in inglese.33
 Art. 14
 
 Materiali
@@ -846,18 +855,22 @@ conformità informa la SECO comunicandogli gli elementi pertinenti.
 5 L’organismo di valutazione della conformità che ha rilasciato l’approvazione di
 
 materiali revoca tale approvazione se:
+a.
+
+33
 
 12
 
-Attrezzature a pressione
-
-819.121
-
-a.
-
 se constata che non avrebbe dovuto essere rilasciata; o
 
+Introdotto dal n. II 5 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti, in
+vigore dal 1° lug. 2010 (RU 2010 2583).
+
+Attrezzature a pressione
+
 b.
+
+819.121
 
 se il tipo di materiale è contemplato da una norma tecnica ai sensi dell’articolo 6.
 
@@ -872,7 +885,7 @@ Organismi di omologazione e organismi valutazione della conformità
 devono essere, per il relativo settore specifico:
 a.
 
-accreditati ai sensi all’ordinanza del 17 giugno 199626 sull’accreditamento e
+accreditati ai sensi all’ordinanza del 17 giugno 199634 sull’accreditamento e
 sulla designazione;
 
 b.
@@ -914,7 +927,7 @@ una documentazione tecnica sufficiente.
 
 esemplare.
 
-26
+34
 
 RS 946.512
 
@@ -924,21 +937,7 @@ RS 946.512
 
 Prevenzione degli infortuni
 
-Art. 19
-
-Lingua della documentazione e per la comunicazione d’informazioni
-
-I documenti e la corrispondenza relativi alla valutazione della conformità, alla
-dichiarazione di conformità e alla documentazione tecnica sono redatti in una lingua
-ufficiale svizzera o in inglese. Lo stesso vale per le informazioni orali concernenti la
-documentazione, che possono essere chieste al fabbricante.
-Art. 20
-
-Manuali
-
-I manuali per l’esercizio, l’uso e la manutenzione nonché gli opuscoli informativi
-per le attrezzature a pressione e gli insiemi sono redatti nelle lingue ufficiali svizzere
-delle regioni in cui questi sono utilizzati.
+Art. 19 e 2035
 Art. 21
 
 Caratterizzazione
@@ -946,23 +945,11 @@ Caratterizzazione
 Le attrezzature a pressione e gli insiemi devono recare una caratterizzazione che
 consente di identificare il fabbricante e l’importatore o chi li mette in circolazione.
 
-Sezione 5: Controllo successivo
+Sezione 5:36 Sorveglianza del mercato
 Art. 22
-
-Competenza e partecipazione di altre autorità e organizzazioni
-
-1 La competenza e la partecipazione di altre autorità e organi in materia di controlli
-
-successivi sono disciplinate dagli articoli 11 e 12 OSIT27.
-2 Se si tratta di componenti o impianti elettrici, la competenza è disciplinata dalla
-
-legislazione sugli impianti elettrici.
+La sorveglianza delle attrezzature a pressione e degli insiemi è disciplinata dagli
+articoli 20–28 OSPro37.
 Art. 23
-
-Compiti, competenze e provvedimenti degli organi di controllo
-
-Gli articoli 13 e 13a OSIT28 disciplinano i compiti e le competenze degli organi di
-controllo nonché i provvedimenti che questi ultimi possono adottare.
 
 Sezione 6: Disposizioni finali
 Art. 24
@@ -972,26 +959,9 @@ Disposizione transitoria
 1I
 
 generatori di vapore e i recipienti di vapore ai sensi dell’ordinanza del
-9 aprile 192529 concernente l’impianto e l’esercizio dei generatori di vapore e dei
+9 aprile 192538 concernente l’impianto e l’esercizio dei generatori di vapore e dei
 recipienti di vapore nonché i recipienti a pressione ai sensi dell’ordinanza del
-
-27
-28
-29
-
-14
-
-RS 819.11
-RS 819.11
-[CS 41 473; RU 1974 1381 n. II, 1999 704 n. II 30, 2006 2437 art. 8 n. 1. RU 2007 2943
-art. 17 cpv. 1 n. 2]. Vedi ora l’O del 15 giu. 2007 sulla sicurezza e la protezione della
-salute dei lavoratori nell’utilizzo di attrezzature a pressione (RS 832.312.12).
-
-Attrezzature a pressione
-
-819.121
-
-19 marzo 193830 concernente l’impianto e l’esercizio di recipienti a pressione che
+19 marzo 193839 concernente l’impianto e l’esercizio di recipienti a pressione che
 soddisfano le esigenze del diritto anteriore possono essere messi in circolazione sino
 al 30 giugno 2005.
 2 Per l’impianto e l’esercizio di attrezzature a pressione messe in circolazione con-
@@ -1004,19 +974,30 @@ Art. 25
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
+35
+36
+37
+38
 
-30
+39
 
+14
+
+Abrogati dal n. II 5 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti, con
+effetto dal 1° lug. 2010 (RU 2010 2583).
+Nuovo testo giusta il n. II 5 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
+RS 930.111
+[CS 41 473; RU 1974 1381 n. II, 1999 704 n. II 30, 2006 2437 art. 8 n. 1. RU 2007 2943
+art. 17 cpv. 1 n. 2]. Vedi ora l’O del 15 giu. 2007 sulla sicurezza e la protezione della
+salute dei lavoratori nell’utilizzo di attrezzature a pressione (RS 832.312.12).
 [RU 54 233, 2006 2437 art. 8 n. 2. RU 2007 2943 art. 17 cpv. 1 n. 2]. Vedi ora l’O del
 15 giu. 2007 sulla sicurezza e la protezione della salute dei lavoratori nell’utilizzo di
 attrezzature a pressione (RS 832.312.12).
 
-15
+Attrezzature a pressione
 
 819.121
-
-Prevenzione degli infortuni
-
 Allegato 1
 (art. 5 cpv. 2)
 
@@ -1087,11 +1068,11 @@ per tutta la durata di vita prevista. La progettazione comprende coefficienti
 di sicurezza appropriati basati su metodi generali che utilizzano margini di
 sicurezza adatti a prevenire in modo coerente qualsiasi tipo di alterazione.
 
-16
-
-Attrezzature a pressione
+15
 
 819.121
+
+Prevenzione degli infortuni
 
 2.2
 
@@ -1119,7 +1100,7 @@ La progettazione, ai fini di una resistenza adeguata deve essere basata:
 a. in generale, su un metodo di calcolo, riportato nel numero 2.2.3, integrato, se necessario, da un metodo di progettazione sperimentale riportato nel numero 2.2.4; o
 b. su un metodo di progettazione sperimentale senza calcoli , riportato nel
 numero 2.2.4, ove il prodotto della pressione massima ammissibile
-PS × V sia inferiore a 6000 bar × litro e il prodotto PS × DN sia inferiore a 3000 bar.
+PS  V sia inferiore a 6000 bar  litro e il prodotto PS  DN sia inferiore a 3000 bar.
 
 2.2.3
 
@@ -1136,14 +1117,13 @@ in combinazione:
 – progettazione mediante analisi
 – progettazione mediante meccanica della rottura
 
-17
+16
 
-819.121
+Attrezzature a pressione
+
 b.
 
-18
-
-Prevenzione degli infortuni
+819.121
 
 per la resistenza:
 Al fine di determinare la resistenza dell’attrezzatura a pressione si deve
@@ -1182,9 +1162,11 @@ corrosione, scorrimento, fatica) relativi all’uso previsto dell’attrezzatura
 l’attenzione sulle caratteristiche della progettazione che influiscono in modo determinante sulla longevità dell’attrezzatura per
 esempio:
 
-Attrezzature a pressione
+17
 
 819.121
+
+Prevenzione degli infortuni
 
 –
 
@@ -1228,11 +1210,11 @@ c. Se necessario, prove complementari relative ad altri fattori ambientali
 specifici di cui al numero 2.2.1 quali corrosione, aggressioni esterne,
 ecc.
 
-19
+18
+
+Attrezzature a pressione
 
 819.121
-
-Prevenzione degli infortuni
 
 2.3
 
@@ -1288,22 +1270,22 @@ Mezzi di scarico e di sfiato
 Ove occorra, vanno previsti mezzi adeguati per lo scarico e lo sfiato delle
 attrezzature a pressione al fine di:
 
-20
-
-Attrezzature a pressione
-
-a.
-
-b.
-2.6
+19
 
 819.121
+
+Prevenzione degli infortuni
+
+a.
 
 evitare fenomeni dannosi come il colpo d’ariete, il cedimento strutturale
 sottovuoto, la corrosione e le reazioni chimiche incontrollate. Vanno
 tenute presenti tutte le fasi di funzionamento e di prova, in particolare le
 prove sotto pressione;
 consentire le operazioni di pulizia, ispezione e manutenzione in condizioni di assoluta sicurezza.
+
+b.
+2.6
 
 Corrosione e altre aggressioni chimiche
 Ove occorra, va previsto un maggiore spessore o una protezione adeguata
@@ -1352,13 +1334,13 @@ la fuoriuscita incontrollata del fluido pressurizzato;
 per il caricamento e lo scarico:
 collegamento e scollegamento insicuri.
 
-21
+20
 
-819.121
+Attrezzature a pressione
 
 2.10
 
-Prevenzione degli infortuni
+819.121
 
 Protezione contro il superamento dei limiti ammissibili dell’attrezzatura a
 pressione
@@ -1405,14 +1387,14 @@ occorra, dotate di accessori adeguati, ovvero si devono prendere misure adeguate
 limitazione dei danni in caso d’incendio di origine esterna, con particolare
 riguardo all’uso previsto dell’attrezzatura.
 
-22
+21
 
-Attrezzature a pressione
+819.121
 
 3
 3.1
 
-819.121
+Prevenzione degli infortuni
 
 Fabbricazione
 Procedure di fabbricazione
@@ -1452,12 +1434,13 @@ Prove non distruttive
 Per le attrezzature a pressione, le prove non distruttive delle giunzioni permanenti devono essere effettuate da personale adeguatamente qualificato.
 Per le attrezzature a pressione delle categorie III e IV, il personale deve essere stato approvato da un organismo di omologazione indipendente, riconosciuto ai sensi dell’articolo 16.
 
-23
+22
 
-819.121
+Attrezzature a pressione
+
 3.1.4
 
-Prevenzione degli infortuni
+819.121
 
 Trattamento termico
 Se vi è rischio che il processo di fabbricazione modifichi le proprietà dei
@@ -1515,11 +1498,11 @@ Caratterizzazione ed etichettatura
 In occasione dell’etichettatura e della caratterizzazione sono fornite anche le
 informazioni seguenti:
 
-24
-
-Attrezzature a pressione
+23
 
 819.121
+
+Prevenzione degli infortuni
 
 3.3.1
 
@@ -1576,22 +1559,23 @@ Al momento della messa in circolazione, le attrezzature a pressione devono
 essere accompagnate, per quanto occorra, da un foglio illustrativo destinato
 all’utilizzatore contenente tutte le informazioni utili ai fini della sicurezza
 per quanto riguarda:
-25
 
-819.121
+24
 
-Prevenzione degli infortuni
+Attrezzature a pressione
 
 a.
+b.
+c.
+d.
+
+819.121
 
 il montaggio, compreso l’assemblaggio, delle varie attrezzature a pressione;
 la messa in servizio;
 l’impiego;
 la manutenzione e le ispezioni da parte dell’utilizzatore.
 
-b.
-c.
-d.
 3.4.2
 
 Il foglio illustrativo deve riprendere le informazioni presenti nel contrassegno dell’attrezzatura a pressione ai sensi del numero 3.3, tranne l’identificazione della serie, e deve essere corredato, all’occorrenza, della documentazione tecnica nonché dai disegni e dagli schemi necessari a una buona
@@ -1644,16 +1628,15 @@ di assemblaggio di materiali diversi.
 4.2
 4.2.1
 
-26
-
 Il fabbricante dell’attrezzatura a pressione deve definire adeguatamente i
 valori necessari per i calcoli di progettazione di cui al numero 2.2.3 nonché
 le caratteristiche essenziali dei materiali e della loro utilizzazione, di cui al
 numero 4.1.
-
-Attrezzature a pressione
+25
 
 819.121
+
+Prevenzione degli infortuni
 
 4.2.2
 
@@ -1707,12 +1690,13 @@ a. i generatori di vapore e di acqua surriscaldata di cui all’articolo 5 capov
 surriscaldatori e i surriscaldatori intermedi, le caldaie a recupero calorico, le caldaie per l’incenerimento di rifiuti, le caldaie elettriche a elettrodi o a immersione, le autoclavi a pressione, nonché i relativi accessori e, ove occorra, i relativi sistemi per il trattamento dell’acqua di
 alimentazione, i sistemi di alimentazione di combustibile;
 
-27
+26
 
-819.121
+Attrezzature a pressione
+
 b.
 
-Prevenzione degli infortuni
+819.121
 
 gli apparecchi di riscaldamento a scopo industriale che utilizzano fluidi
 diversi dal vapore e dall’acqua surriscaldata di cui all’articolo 5 lettera
@@ -1756,13 +1740,13 @@ siano indicati almeno nella documentazione tecnica onde facilitare le
 operazioni di manutenzione, ispezione o riparazione in condizioni di
 completa sicurezza.
 
-28
+27
 
-Attrezzature a pressione
+819.121
 
 6
 
-819.121
+Prevenzione degli infortuni
 
 Requisiti quantitativi particolari, per attrezzature a pressione specifiche
 Sono di norma applicabili le disposizioni che seguono. Tuttavia, allorché
@@ -1815,24 +1799,22 @@ seguente valore:
 a. per le attrezzature sottoposte a prove distruttive e non distruttive che
 consentono di verificare l’inesistenza di difetti rilevanti per le attrezzature: 1;
 
-29
+28
 
-819.121
+Attrezzature a pressione
+
 b.
 c.
+6.2.2
+6.3
 
-Prevenzione degli infortuni
+819.121
 
 per le attrezzature sottoposte a prove non distruttive mediante sondaggio: 0,85;
 per le attrezzature non sottoposte a prove non distruttive diverse da
 un’ispezione visiva: 0,7.
 
-6.2.2
-
 Ove occorra, si devono prendere in considerazione anche il tipo di sollecitazione e le proprietà meccaniche e tecnologiche del giunto.
-
-6.3
-
 Dispositivi di limitazione della pressione, specie per i recipienti a pressione
 Il picco temporaneo di pressione di cui al numero 2.11.2, deve essere limitato al 10 per cento della pressione massima ammissibile.
 
@@ -1853,11 +1835,12 @@ cento e se l’energia di flessione da urto, misurata in provetta ISO V, è pari
 almeno a 27 J a una temperatura al massimo pari a 20 °C, ma non superiore
 alla temperatura minima di esercizio prevista.
 
-30
-
-Attrezzature a pressione
+29
 
 819.121
+
+Prevenzione degli infortuni
+
 Allegato 2
 (art. 5 cpv. 2)
 
@@ -1882,14 +1865,14 @@ classificato nella categoria più elevata.
 
 3
 
+30
+
 Le linee di demarcazione nelle tabelle di valutazione della conformità che
 seguono indicano il limite superiore per ciascuna categoria.
 
-31
-
 819.121
 
-Prevenzione degli infortuni
+Attrezzature a pressione
 
 Tabella 1 per i recipienti di cui all’articolo 5 capoverso 2 lettera a numero 1
 
@@ -1919,9 +1902,8 @@ x
 =
 PS
 V
-0
 x
-5
+50
 = 5
 PS
 V
@@ -1967,11 +1949,11 @@ Volumen
 Eccezione: i recipienti destinati a contenere un gas instabile appartenenti, secondo la
 presente tabella, alle categorie I e II, devono essere classificati nella categoria III.
 
-32
+31
 
 819.121
 
-Attrezzature a pressione
+Prevenzione degli infortuni
 
 Tabella 2 per recipienti di cui all’articolo 5 capoverso 2 lettera a numero 2
 e lettera i
@@ -2072,11 +2054,11 @@ Volumen
 Eccezione: gli estintori portatili e le bombole per apparecchi respiratori devono
 essere classificati almeno in categoria III.
 
-33
+32
 
 819.121
 
-Prevenzione degli infortuni
+Attrezzature a pressione
 
 Tabella 3 per recipienti di cui all’articolo 5 capoverso 2 lettera b numero 1
 
@@ -2118,8 +2100,6 @@ PS = 0.5 bar
 0,1
 0,1
 
-34
-
 1
 
 10
@@ -2133,9 +2113,11 @@ PS = 0.5 bar
 Volumen
 (L)
 
+33
+
 819.121
 
-Attrezzature a pressione
+Prevenzione degli infortuni
 
 Tabella 4 per recipienti di cui all’articolo 5 capoverso 2 lettera b numero 2
 
@@ -2201,11 +2183,11 @@ capoverso 2 lettera f e all’articolo 10 sono oggetto di un esame della progett
 all’allegato 1 numeri 2.10, 2.11, 3.4 e 5.1 o di un sistema di garanzia qualità totale
 (Modulo H).
 
-35
+34
 
 819.121
 
-Prevenzione degli infortuni
+Attrezzature a pressione
 
 Tabella 5 per attrezzature a pressione di cui all’articolo 5 capoverso 2
 lettera c ed h
@@ -2286,11 +2268,11 @@ Eccezione: le pentole a pressione sono oggetto di un controllo della progettazio
 secondo una procedura di verifica corrispondente ad almeno uno dei moduli della
 categoria III.
 
-36
+35
 
 819.121
 
-Attrezzature a pressione
+Prevenzione degli infortuni
 
 Tabella 6 per tubazioni di cui all’articolo 5 capoverso 2 lettera d numero 1
 
@@ -2309,6 +2291,8 @@ III
 
 II
 100
+
+N
 
 =
 
@@ -2336,7 +2320,6 @@ PS
 
 PS
 xD
-N
 
 1
 
@@ -2362,11 +2345,11 @@ DN
 Eccezione: le tubazioni destinate a contenere gas instabili appartenenti, secondo la
 presente tabella, alle categorie I o II devono essere classificate nella categoria III.
 
-37
+36
 
 819.121
 
-Prevenzione degli infortuni
+Attrezzature a pressione
 
 Tabella 7 per tubazioni di cui all’articolo 5 capoverso 2 lettera d numero 2
 
@@ -2400,8 +2383,7 @@ D
 = 50
 N 3
 D =
-x N
-D
+x DN
 PS x
 PS
 00
@@ -2435,11 +2417,11 @@ Eccezione: tutte le tubazioni contenenti fluidi a una temperatura superiore a 35
 appartenenti alla categoria II devono essere classificate, secondo la presente tabella,
 nella categoria III.
 
-38
+37
 
 819.121
 
-Attrezzature a pressione
+Prevenzione degli infortuni
 
 Tabella 8 per tubazioni di cui all’articolo 5 capoverso 2 lettera e numero 1
 
@@ -2481,6 +2463,8 @@ PS = 0,5 bar
 0,1
 0,1
 
+38
+
 1
 
 10
@@ -2493,11 +2477,9 @@ PS = 0,5 bar
 
 DN
 
-39
-
 819.121
 
-Prevenzione degli infortuni
+Attrezzature a pressione
 
 Tabella 9 per tubazioni di cui all’articolo 5 capoverso 2 lettera e numero 2
 
@@ -2527,9 +2509,8 @@ DN
 
 10
 
-0
 50
-0
+00
 
 1
 PS = 0.5 bar
@@ -2537,8 +2518,6 @@ PS = 0.5 bar
 
 0,1
 0,1
-
-40
 
 1
 
@@ -2552,9 +2531,12 @@ PS = 0.5 bar
 
 DN
 
-Attrezzature a pressione
+39
 
 819.121
+
+Prevenzione degli infortuni
+
 Allegato 3
 (art. 9 cpv. 1)
 
@@ -2565,11 +2547,10 @@ a pressione si applicano anche agli insiemi.
 Modulo A (controllo di fabbricazione interno)
 1
 
-Questo modulo descrive la procedura con cui il fabbricante accerta e dichiara che le attrezzature a pressione soddisfano i requisiti dell’ordinanza a esse
-applicabili. Il fabbricante redige una dichiarazione scritta di conformità.
-
 2
 
+Questo modulo descrive la procedura con cui il fabbricante accerta e dichiara che le attrezzature a pressione soddisfano i requisiti dell’ordinanza a esse
+applicabili. Il fabbricante redige una dichiarazione scritta di conformità.
 Il fabbricante allestisce la documentazione tecnica.
 Nel caso in cui il fabbricante non sia domiciliato in Svizzera, l’obbligo di
 tenere a disposizione la documentazione tecnica incombe a chi mette in circolazione l’attrezzatura a pressione.
@@ -2599,11 +2580,11 @@ di conformità insieme con la documentazione tecnica.
 Il fabbricante prende tutte le misure necessarie affinché il processo di fabbricazione garantisca la conformità dell’attrezzatura a pressione alla documentazione tecnica di cui al numero 2 e ai requisiti della direttiva che a essa si
 applicano.
 
-41
+40
+
+Attrezzature a pressione
 
 819.121
-
-Prevenzione degli infortuni
 
 Modulo A1 (controllo di fabbricazione interno e sorveglianza
 della verifica finale)
@@ -2650,11 +2631,11 @@ il programma di prove.
 Uno stesso tipo può coprire più varianti di un’attrezzatura a pressione a
 condizione che le differenze tra le varianti non influiscano sul livello di sicurezza.
 
-42
-
-Attrezzature a pressione
+41
 
 819.121
+
+Prevenzione degli infortuni
 
 3
 
@@ -2704,11 +2685,12 @@ Esso effettua o fa effettuare gli esami appropriati e le prove necessarie per
 verificare se le soluzioni adottate dal fabbricante soddisfano i requisiti
 essenziali dell’ordinanza qualora non siano state applicate le norme di cui
 all’articolo 6.
-43
+
+42
+
+Attrezzature a pressione
 
 819.121
-
-Prevenzione degli infortuni
 
 4.4
 
@@ -2765,11 +2747,11 @@ per dieci anni dalla data di fabbricazione dell’ultima attrezzatura a pression
 Nel caso in cui il fabbricante non sia domiciliato in Svizzera, l’obbligo di
 tenere a disposizione la documentazione tecnica incombe a chi mette in circolazione l’attrezzatura a pressione nel mercato svizzero.
 
-44
-
-Attrezzature a pressione
+43
 
 819.121
+
+Prevenzione degli infortuni
 
 Modulo B1 (Esame della progettazione)
 1
@@ -2795,6 +2777,8 @@ La domanda può coprire più varianti di un’attrezzatura a pressione, a condiz
 
 3
 
+44
+
 La documentazione tecnica deve consentire di valutare la conformità dell’attrezzatura a pressione ai requisiti dell’ordinanza che le sono applicabili.
 Deve comprendere, nella misura necessaria a tale valutazione, il progetto, la
 fabbricazione e il funzionamento dell’attrezzatura a pressione e contenere:
@@ -2812,11 +2796,9 @@ f. i risultati dei calcoli di progetto e degli esami svolti, ecc.;
 g. le informazioni relative alle qualifiche o approvazioni richieste ai sensi
 dell’allegato 1 numeri 3.1.2 e 3.1.3.
 
-45
+Attrezzature a pressione
 
 819.121
-
-Prevenzione degli infortuni
 
 4
 
@@ -2863,18 +2845,17 @@ valutazione della conformità deve fornire motivi dettagliati per tale rifiuto.
 
 6
 
-46
-
 Il richiedente informa l’organismo di valutazione della conformità che detiene la documentazione tecnica relativa all’attestato di esame della progettazione di tutte le modifiche apportate alla progettazione approvata che
 devono ricevere un’ulteriore approvazione qualora tali modifiche possano
 influire sulla conformità ai requisiti essenziali o modalità di uso prescritte
 dell’attrezzatura a pressione. Questa nuova approvazione viene rilasciata sotto forma di un complemento dell’attestato originale di esame della progettazione.
 
-Attrezzature a pressione
-
-7
+45
 
 819.121
+7
+
+Prevenzione degli infortuni
 
 Ogni organismo di valutazione della conformità comunica alla SECO le
 informazioni utili riguardanti gli attestati di esame della progettazione ritirati
@@ -2919,18 +2900,19 @@ tenere a disposizione la documentazione tecnica incombe a chi mette in circolazi
 
 4
 
+46
+
 La verifica finale è controllata mediante ispezioni senza preavviso di un
 organismo di valutazione della conformità scelto dal fabbricante. Durante
 queste ispezioni, l’organismo di valutazione della conformità:
 a. si accerta che il fabbricante svolga effettivamente la verifica finale ai
 sensi dell’allegato 1 numero 3.2;
 
-47
+Attrezzature a pressione
 
-819.121
 b.
 
-Prevenzione degli infortuni
+819.121
 
 preleva, sul luogo di fabbricazione o di deposito, esemplari di attrezzature a pressione ai fini del controllo. L’organismo di valutazione della
 conformità valuta il numero di attrezzature da prelevare, nonché la
@@ -2948,7 +2930,6 @@ Modulo D (garanzia qualità produzione)
 Il presente modulo descrive la procedura con cui il fabbricante accerta e
 dichiara che le attrezzature a pressione in questione sono conformi al tipo
 oggetto dell’attestato di esame del tipo o dell’attestato di esame della progettazione e soddisfano i requisiti dell’ordinanza a esse applicabili.
-Il fabbricante redige una dichiarazione di conformità.
 
 2
 
@@ -2974,6 +2955,9 @@ dell’attestato di esame del tipo o dell’attestato di esame della progettazio
 Il sistema qualità deve garantire la conformità delle attrezzature a pressione
 al tipo oggetto dell’attestato di esame del tipo o dell’attestato di esame della
 progettazione e ai requisiti della direttiva a esse applicabili.
+
+Il fabbricante redige una dichiarazione di conformità.
+
 Tutti i criteri, i requisiti e le disposizioni adottati dal fabbricante devono
 essere documentati in modo sistematico e ordinato sotto forma di misure,
 procedure e istruzioni scritte. Questa documentazione relativa al sistema
@@ -2981,10 +2965,9 @@ qualità deve permettere un’interpretazione uniforme di programmi, schemi,
 manuali e rapporti riguardanti la qualità. Detta documentazione deve includere in particolare un’adeguata descrizione:
 a. degli obiettivi di qualità, della struttura organizzativa, delle responsabilità di gestione in materia di qualità delle attrezzature a pressione;
 
-48
+47
 
-Attrezzature a pressione
-
+819.121
 b.
 
 c.
@@ -2993,7 +2976,7 @@ d.
 e.
 3.3
 
-819.121
+Prevenzione degli infortuni
 
 dei processi di fabbricazione, degli interventi sistematici e delle tecniche di controllo e garanzia della qualità, segnatamente le modalità operative di giunzione permanente dei pezzi approvate ai sensi dell’allegato 1 numero 3.1.2;
 degli esami e delle prove che saranno effettuati prima, durante e dopo la
@@ -3045,13 +3028,14 @@ Il fabbricante consente all’organismo di valutazione della conformità di
 accedere a fini ispettivi ai locali di fabbricazione, ispezione, prove e deposito
 fornendo tutte le necessarie informazioni, in particolare:
 
-49
+48
 
-819.121
+Attrezzature a pressione
+
 a.
 b.
 
-Prevenzione degli infortuni
+819.121
 
 la documentazione relativa al sistema qualità;
 altra documentazione in materia di qualità quali i rapporti ispettivi e i
@@ -3098,11 +3082,11 @@ Ogni organismo di valutazione della conformità deve comunicare altresì agli
 altri organismi di valutazione della conformità le pertinenti informazioni
 riguardanti le approvazioni dei sistemi qualità da esso ritirate o negate.
 
-50
-
-Attrezzature a pressione
+49
 
 819.121
+
+Prevenzione degli infortuni
 
 Modulo D1 (garanzia qualità produzione)
 1
@@ -3158,9 +3142,10 @@ qualità deve permettere un’interpretazione uniforme di programmi, schemi,
 manuali e rapporti riguardanti la qualità. Detta documentazione deve includere in particolare un’adeguata descrizione:
 a. degli obiettivi di qualità, della struttura organizzativa, delle responsabilità di gestione in materia di qualità delle attrezzature a pressione;
 
-51
+50
 
-819.121
+Attrezzature a pressione
+
 b.
 
 c.
@@ -3169,7 +3154,7 @@ d.
 e.
 4.3
 
-Prevenzione degli infortuni
+819.121
 
 dei processi di fabbricazione, degli interventi sistematici e delle tecniche di controllo e garanzia della qualità, in particolare delle modalità
 operative di giunzione permanente dei pezzi, approvate ai sensi
@@ -3222,14 +3207,13 @@ Il fabbricante consente all’organismo di valutazione della conformità di
 accedere a fini ispettivi ai locali di fabbricazione, ispezione, prove e deposito
 fornendo tutte le necessarie informazioni, in particolare:
 
-52
+51
 
-Attrezzature a pressione
-
+819.121
 a.
 b.
 
-819.121
+Prevenzione degli infortuni
 
 la documentazione relativa al sistema qualità;
 altra documentazione in materia di qualità, quali rapporti ispettivi e i
@@ -3277,11 +3261,11 @@ Ogni organismo di valutazione della conformità comunica altresì agli altri
 organismi di valutazione della conformità le informazioni utili riguardanti le
 approvazioni dei sistemi qualità da esso ritirate o negate.
 
-53
+52
+
+Attrezzature a pressione
 
 819.121
-
-Prevenzione degli infortuni
 
 Modulo E (garanzia qualità prodotti)
 1
@@ -3334,11 +3318,11 @@ determinare se soddisfa i requisiti di cui al numero 3.2. Gli elementi del
 sistema qualità conformi alla pertinente norma tecnica di cui all’articolo 6
 sono presunti conformi a detti requisiti.
 
-54
-
-Attrezzature a pressione
+53
 
 819.121
+
+Prevenzione degli infortuni
 
 Nel gruppo incaricato della valutazione deve essere presente almeno un
 esperto nella tecnologia produttiva relativa alle attrezzature a pressione in
@@ -3397,13 +3381,15 @@ seguenti fattori:
 a. la categoria dell’attrezzatura;
 b. i risultati delle visite di sorveglianza precedenti;
 c. la necessità di garantire il controllo delle misure di correzione;
-55
 
-819.121
+54
+
+Attrezzature a pressione
+
 d.
 e.
 
-Prevenzione degli infortuni
+819.121
 
 se del caso, le condizioni speciali connesse con l’approvazione del sistema;
 modifiche significative nell’organizzazione della fabbricazione, le
@@ -3451,14 +3437,13 @@ d. un elenco delle norme di cui all’articolo 6, applicate in tutte o in parte,
 la descrizione delle soluzioni adottate per soddisfare i requisiti essenziali dell’ordinanza qualora non siano state applicate le norme di cui
 all’articolo 6;
 
-56
+55
 
-Attrezzature a pressione
-
+819.121
 e.
 f.
 
-819.121
+Prevenzione degli infortuni
 
 i risultati dei calcoli di progetto e degli esami svolti, ecc.;
 i rapporti sulle prove effettuate.
@@ -3512,12 +3497,13 @@ gli impianti del fabbricante.
 La decisione viene notificata al fabbricante. La notifica deve contenere le
 conclusioni dell’esame e la motivazione circostanziata della decisione.
 
-57
+56
 
-819.121
+Attrezzature a pressione
+
 4.4
 
-Prevenzione degli infortuni
+819.121
 
 Il fabbricante si impegna a soddisfare gli obblighi derivanti dal sistema
 qualità approvato, e a fare in modo che esso rimanga adeguato ed efficace.
@@ -3571,11 +3557,11 @@ sistema;
 e. modifiche significative nell’organizzazione della fabbricazione, le
 misure o le tecniche.
 
-58
-
-Attrezzature a pressione
+57
 
 819.121
+
+Prevenzione degli infortuni
 
 In occasione di tali visite, l’organismo di valutazione della conformità può
 svolgere o far svolgere, se necessario, prove per verificare il buon funzionamento del sistema qualità. Esso fornisce al fabbricante un rapporto sulla visita e, se sono state svolte prove, una relazione di prova.
@@ -3622,11 +3608,11 @@ dell’ordinanza mediante esame e prova di ogni singolo prodotto conformemente a
 Il fabbricante o chi mette in circolazione conserva copia della dichiarazione
 di conformità per dieci anni dalla data di fabbricazione dell’ultima attrezzatura a pressione.
 
-59
+58
+
+Attrezzature a pressione
 
 819.121
-
-Prevenzione degli infortuni
 
 4
 
@@ -3678,11 +3664,11 @@ c. la documentazione tecnica.
 
 La documentazione tecnica deve consentire di valutare la conformità dell’attrezzatura a pressione ai corrispondenti requisiti dell’ordinanza, di comprenderne il progetto, la fabbricazione e il funzionamento.
 
-60
-
-Attrezzature a pressione
+59
 
 819.121
+
+Prevenzione degli infortuni
 
 La documentazione tecnica comprende:
 a. una descrizione generale dell’attrezzatura a pressione;
@@ -3727,11 +3713,11 @@ Il fabbricante o chi mette in circolazione deve essere in grado di esibire, a
 richiesta, la dichiarazione di conformità e l’attestato di conformità rilasciati
 dall’organismo di valutazione della conformità.
 
-61
+60
+
+Attrezzature a pressione
 
 819.121
-
-Prevenzione degli infortuni
 
 Modulo H (garanzia qualità totale)
 1
@@ -3785,16 +3771,15 @@ e. degli esami e delle prove che saranno effettuati prima, durante e dopo la
 fabbricazione, con indicazione della frequenza;
 f. della documentazione in materia di qualità, quali i rapporti ispettivi e i
 dati sulle prove, le tarature, i rapporti sulle qualifiche o sull’approvazione del personale, in particolare quelle del personale addetto alla
+61
 
-62
-
-Attrezzature a pressione
+819.121
 
 g.
 
 3.3
 
-819.121
+Prevenzione degli infortuni
 
 giunzione permanente dei pezzi e le prove non distruttive ai sensi
 dell’allegato 1 numeri 3.1.2 e 3.1.3;
@@ -3846,11 +3831,11 @@ c. la documentazione prevista dalla parte del sistema qualità dedicato alla
 fabbricazione del sistema qualità quali i rapporti ispettivi e i dati sulle
 prove, le tarature, i rapporti sulle qualifiche del personale, ecc.
 
-63
+62
+
+Attrezzature a pressione
 
 819.121
-
-Prevenzione degli infortuni
 
 4.3
 
@@ -3903,14 +3888,12 @@ disposizioni:
 
 Il fabbricante presenta all’organismo di valutazione della conformità una
 domanda di esame del suo progetto.
-
-64
-
-Attrezzature a pressione
-
-1.2
+63
 
 819.121
+1.2
+
+Prevenzione degli infortuni
 
 La domanda deve consentire di comprendere il progetto, il processo di
 fabbricazione e il funzionamento dell’attrezzatura a pressione nonché di
@@ -3951,12 +3934,11 @@ La verifica finale ai sensi dell’allegato 1 numero 3.2 si svolge secondo crite
 di ancor più severa sorveglianza in forma di visite senza preavviso da parte
 dell’organismo di valutazione della conformità. Durante tali visite, l’organismo di valutazione della conformità deve procedere a esami sulle attrezzature a pressione.
 
-65
+64
+
+Attrezzature a pressione
 
 819.121
-
-Prevenzione degli infortuni
-
 Allegato 4
 (art. 17 cpv. 2)
 
@@ -4009,11 +3991,12 @@ sia assunta dal gruppo cui essi appartengono.
 Il personale degli ispettorati degli utilizzatori è vincolato al segreto professionale per tutto quanto apprende nell’esercizio delle sue funzioni (tranne
 che nei confronti delle autorità competenti) nell’ambito della presente ordinanza.
 
-66
-
-Attrezzature a pressione
+65
 
 819.121
+
+Prevenzione degli infortuni
+
 Allegato 5
 (art. 13 cpv. 2)
 
@@ -4043,23 +4026,20 @@ j. eventualmente, riferimento ad altre ordinanze svizzere applicate;
 k. identificazione del firmatario che ha la delega del fabbricante o del suo
 rappresentante domiciliato in Svizzera.
 
-67
+66
+
+Attrezzature a pressione
 
 819.121
-
-Prevenzione degli infortuni
-
 Allegato 6
 (art. 4 cpv. 2)
 
 Fluidi del gruppo 1
 I fluidi del gruppo 1 sono sostanze o preparazioni che corrispondono alle definizioni
-ai sensi dell’articolo 2 capoverso 2 lettere a–g della Direttiva 67/548/CEE del Consiglio, del 27 giugno 196731, concernente il ravvicinamento delle disposizioni legislative, regolamentari e amministrative relative alla classificazione, all’imballaggio e
+ai sensi dell’articolo 2 capoverso 2 lettere a–g della Direttiva 67/548/CEE del Consiglio, del 27 giugno 196740, concernente il ravvicinamento delle disposizioni legislative, regolamentari e amministrative relative alla classificazione, all’imballaggio e
 all’etichettatura delle sostanze pericolose:
 
-31
-
-68
+40
 
 a.
 
@@ -4107,3 +4087,11 @@ lesioni acute o croniche.
 
 GUCE No L 196 del 16.8.1967; l’ultima modifica risale alla direttiva No 2001/59 del
 6.8.2001 (GUCE No L 225 del 21.8.2001)
+
+67
+
+819.121
+
+68
+
+Prevenzione degli infortuni
