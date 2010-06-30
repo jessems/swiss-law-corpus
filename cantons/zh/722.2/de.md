@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "722.2"
 title: "Einführungsgesetz zum Nationalstrassengesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/722.2-059.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/722.2-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22845"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -38,35 +38,31 @@ Nationalstrassen im Sinne der nachfolgenden Bestimmungen sind die Strassenverbin
 
 ###### § 4 Bauliche Massnahmen
 
-<sup>1</sup> Über die Zulässigkeit baulicher Massnahmen innerhalb der Projektierungszonen und der Baulinien für Nationalstrassen entscheidet, unter Vorbehalt der Genehmigung von Baubewilligungen durch das Eidgenössische Departement des Innern, die Direktion der öffentlichen Bauten. Die Beschwerde an das Verwaltungsgericht gegen Rekursentscheide des Regierungsrates ist ausgeschlossen.
+<sup>1</sup> Über die Zulässigkeit baulicher Massnahmen innerhalb der Projektierungszonen und der Baulinien für Nationalstrassen entscheidet nach Anhörung des Bundesamtes die zuständige Direktion.[^3]
 
-<sup>2</sup> Die polizeiliche Prüfung der Projekte auf Grund des eidgenössischen, kantonalen und des Gemeinderechtes durch die zuständigen Behörden bleibt vorbehalten.
+<sup>2</sup> Die polizeiliche Prüfung der Projekte aufgrund des eidgenössischen, kantonalen und des Gemeinderechtes durch die zuständigen Behörden bleibt vorbehalten.
 
-###### § 5 Landerwerb
+###### § 5[^3] Landerwerb
 
-Der Regierungsrat entscheidet endgültig, ob das für den Bau der Nationalstrassen erforderliche Land, das nicht freihändig erworben werden kann, durch ein Landumlegungsverfahren oder durch Enteignung zu beschaffen ist.
+Der Regierungsrat entscheidet, ob das für den Bau der Nationalstrassen erforderliche Land durch ein Landumlegungsverfahren zu beschaffen ist.
 
 ###### § 6 Umlegungen von Kulturland und Wald
 
-Für Landumlegungen in landwirtschaftlichem Gebiet und im Waldgebiet finden die Vorschriften über die Güterzusammenlegung des Gesetzes betreffend die Förderung der Landwirtschaft[^3]
+Für Landumlegungen in landwirtschaftlichem Gebiet und im Waldgebiet finden die Vorschriften über die Güterzusammenlegung des Gesetzes betreffend die Förderung der Landwirtschaft[^4]
 
-Anwendung mit Ausnahme der Bestimmungen, die der besondern Zweckbestimmung der Zusammenlegung beim Bau von Nationalstrassen nicht entsprechen. Die ergänzenden Vorschriften werden durch Verordnung[^4] festgelegt.
+Anwendung mit Ausnahme der Bestimmungen, die der besondern Zweckbestimmung der Zusammenlegung beim Bau von Nationalstrassen nicht entsprechen. Die ergänzenden Vorschriften werden durch Verordnung[^5] festgelegt.
 
 ###### § 7 Baulandumlegungen
 
 <sup>1</sup> Umlegungen von Bauland können sich auf das Gebiet beidseits der Nationalstrassen erstrecken. Sie können alle Massnahmen umfassen, die im Interesse des Strassenbaues liegen und der bestimmungsgemässen Verwendung und Bewirtschaftung des Bodens dienen, wie Grenzveränderungen, Abtausch von Parzellen, Festlegung von Erschliessungsstrassen und nötigenfalls Zusammenlegung und Neueinteilung sämtlicher Grundstücke. Der Staat ist befugt, Restparzellen in die Umlegung einzuwerfen.
 
-<sup>2</sup> Für das Verfahren finden sinngemäss die Bestimmungen des Planungs- und Baugesetzes[^5] und der Quartierplanverordnung[^6] über die Aufstellung amtlicher Quartierpläne Anwendung mit Ausnahme der Bestimmungen, die der besondern Zweckbestimmung der Umlegung beim Bau von Nationalstrassen nicht entsprechen. Die ergänzenden Vorschriften werden durch Verordnung festgelegt.
+<sup>2</sup> Für das Verfahren finden sinngemäss die Bestimmungen des Planungs- und Baugesetzes[^6] und der Quartierplanverordnung[^7] über die Aufstellung amtlicher Quartierpläne Anwendung mit Ausnahme der Bestimmungen, die der besondern Zweckbestimmung der Umlegung beim Bau von Nationalstrassen nicht entsprechen. Die ergänzenden Vorschriften werden durch Verordnung festgelegt.
 
-###### § 8 Vorzeitige Inbesitznahme
+###### § 8[^3] Vorzeitige Inbesitznahme
 
-Wird das für den Strassenbau erforderliche Land in einem Landumlegungsverfahren im Sinne von § 6 oder § 7 ausgeschieden, so beschliesst der Regierungsrat endgültig über die vorzeitige Inbesitznahme. Ist die Entschädigung für die vorzeitige Inbesitznahme streitig, so hat der Staat das Schätzungsverfahren gemäss dem Gesetz betreffend die Abtretung von Privatrechten[^7] einzuleiten.
+Wird das für den Strassenbau erforderliche Land in einem Landumlegungsverfahren im Sinne von § 6 oder § 7 ausgeschieden, beschliesst der Regierungsrat über die vorzeitige Inbesitznahme. Ist die Entschädigung für die vorzeitige Inbesitznahme streitig, so hat der Staat das Schätzungsverfahren gemäss dem Gesetz betreffend die Abtretung von Privatrechten[^8] einzuleiten.
 
-###### § 9 Kleine Landumlegungen
-
-<sup>1</sup> Erfolgt der Landerwerb freihändig oder im Enteignungsverfahren, so kann der Regierungsrat, wo die Verhältnisse es rechtfertigen, im Bereiche der Nationalstrassen einzelne Grenzbereinigungen, den Abtausch von Parzellen und ähnliche Massnahmen zur Verbesserung der Grundstückverhältnisse anordnen.
-
-<sup>2</sup> Für das Verfahren sind die Bestimmungen des Planungs- und Baugesetzes[^5] und der Quartierplanverordnung über die Grenzbereinigung sinngemäss anwendbar. Vorbehalten bleiben die durch Verordnung festzulegenden Änderungen, die sich aus der besonderen Zweckbestimmung der Landumlegungen beim Bau von Nationalstrassen ergeben.
+###### § 9[^9]
 
 ###### § 10 Stellung des Staates in Umlegungsverfahren
 
@@ -84,7 +80,7 @@ Der Regierungsrat ist befugt, im Bereiche der künftigen Nationalstrassen vorsor
 
 ###### § 13 Nebenanlagen
 
-Zur Erteilung der Rechte für den Bau, die Erweiterung und den Betrieb der Nebenanlagen ist der Regierungsrat unter Vorbehalt der bundesrechtlichen Vorschriften[^8] zuständig.
+Zur Erteilung der Rechte für den Bau, die Erweiterung und den Betrieb der Nebenanlagen ist der Regierungsrat unter Vorbehalt der bundesrechtlichen Vorschriften[^10] zuständig.
 
 # III. Übrige Aufgaben[^1]
 
@@ -102,9 +98,9 @@ Zur Erteilung der Rechte für den Bau, die Erweiterung und den Betrieb der Neben
 
 <sup>1</sup> Die Baukosten der Nationalstrassen sind, soweit sie nicht vom Bund übernommen werden, vom Staate zu tragen.
 
-<sup>2</sup> ...[^9]
+<sup>2</sup> ...[^11]
 
-###### § 16[^10]
+###### § 16[^12]
 
 # V. Zufahrtsstrassen zu den Nationalstrassen
 
@@ -112,13 +108,13 @@ Zur Erteilung der Rechte für den Bau, die Erweiterung und den Betrieb der Neben
 
 <sup>1</sup> Der Regierungsrat bezeichnet nach Anhören der interessierten Gemeinden die Zufahrtsstrassen zu den Nationalstrassen.
 
-<sup>2</sup> ...[^11]
+<sup>2</sup> ...[^13]
 
 ###### § 18 Bau und Verbesserung; Kostentragung
 
 <sup>1</sup> An die Kosten des Neu- oder Ausbaues der Zufahrtsstrassen zu den Nationalstrassen leisten die angeschlossenen Gemeinden nach Massgabe ihres Interesses und ihrer finanziellen Leistungsfähigkeit einen Beitrag von 10 bis 35% Prozent der gesamten Aufwendungen für die Strassenzüge. In besonderen Fällen kann der Mindestansatz unterschritten werden. Die Festsetzung der Beiträge ist Sache des Regierungsrates.
 
-<sup>2</sup> Für die Städte Zürich und Winterthur finden die Bestimmungen des Strassengesetzes[^12] über den Bau und den Unterhalt von Strassen mit überkommunaler Bedeutung Anwendung.[^13]
+<sup>2</sup> Für die Städte Zürich und Winterthur finden die Bestimmungen des Strassengesetzes[^14] über den Bau und den Unterhalt von Strassen mit überkommunaler Bedeutung Anwendung.[^15]
 
 # VI. Strafbestimmungen
 
@@ -144,28 +140,30 @@ Die Verpflichtung, vorschriftswidrig ausgeführte Bauten oder Bauteile zu beseit
 
 ###### § 22 Vollzug
 
-<sup>1</sup> Der Regierungsrat erlässt auf dem Verordnungsweg die ergänzenden Vorschriften[^14] und trifft die Anordnungen für den Vollzug des Bundesgesetzes über die Nationalstrassen[^15] und des Einführungsgesetzes.
+<sup>1</sup> Der Regierungsrat erlässt auf dem Verordnungsweg die ergänzenden Vorschriften[^16] und trifft die Anordnungen für den Vollzug des Bundesgesetzes über die Nationalstrassen[^17] und des Einführungsgesetzes.
 
-<sup>2</sup> Die Verordnung[^14] ist vom Kantonsrat zu genehmigen.
+<sup>2</sup> Die Verordnung[^16] ist vom Kantonsrat zu genehmigen.
 
 ###### § 23 Inkrafttreten
 
-Das Gesetz tritt nach Annahme durch die Stimmberechtigten und nach der Genehmigung durch den Bundesrat[^16] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^17].
+Das Gesetz tritt nach Annahme durch die Stimmberechtigten und nach der Genehmigung durch den Bundesrat[^18] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^19].
 
 [^1]: Fassung gemäss G vom 1. Oktober 2007 (OS 62, 568; ABl 2007, 851). In Kraft seit 1. Januar 2008.
 [^2]: OS 41, 523 und GS V, 443.
-[^3]: LS 910.1.
-[^4]: LS 913.11.
-[^5]: LS 700.1.
-[^6]: LS 701.13.
-[^7]: LS 781.
-[^8]: SR 725.11 ff.
-[^9]: Aufgehoben durch RRB vom 10. März 1996. In Kraft seit 1. Januar 1997 (OS 53, 414).
-[^10]: Aufgehoben durch G vom 1. Oktober 2007 (OS 62, 568; ABl 2007, 851). In Kraft seit 1. Januar 2008.
-[^11]: Aufgehoben durch das Strassengesetz vom 27. September 1981 (OS 48, 273). In Kraft seit 1. Januar 1983 (OS 48, 618).
-[^12]: LS 722.1.
-[^13]: Fassung gemäss Strassengesetz vom 27. September 1981 (OS 48, 273). In Kraft seit 1. Januar 1983 (OS 48, 618).
-[^14]: LS 722.21.
-[^15]: SR 725.11.
-[^16]: Vom Bundesrat genehmigt am 27. September 1963.
-[^17]: In Kraft seit 1. Januar 1964 (OS 41, 635).
+[^3]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^4]: LS 910.1.
+[^5]: LS 913.11.
+[^6]: LS 700.1.
+[^7]: LS 701.13.
+[^8]: LS 781.
+[^9]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^10]: SR 725.11 ff.
+[^11]: Aufgehoben durch RRB vom 10. März 1996. In Kraft seit 1. Januar 1997 (OS 53, 414).
+[^12]: Aufgehoben durch G vom 1. Oktober 2007 (OS 62, 568; ABl 2007, 851). In Kraft seit 1. Januar 2008.
+[^13]: Aufgehoben durch das Strassengesetz vom 27. September 1981 (OS 48, 273). In Kraft seit 1. Januar 1983 (OS 48, 618).
+[^14]: LS 722.1.
+[^15]: Fassung gemäss Strassengesetz vom 27. September 1981 (OS 48, 273). In Kraft seit 1. Januar 1983 (OS 48, 618).
+[^16]: LS 722.21.
+[^17]: SR 725.11.
+[^18]: Vom Bundesrat genehmigt am 27. September 1963.
+[^19]: In Kraft seit 1. Januar 1964 (OS 41, 635).
