@@ -3,160 +3,326 @@ jurisdiction: "ZH"
 number: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "1999-07-01"
-source: "https://zh.odat.ch/cc/281-025.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/281-065.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22220"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs (EG zum SchKG)[^1]
+Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG)
 
-(vom 27. Mai 1913)[^2]
+(vom 26. November 2007)[^1]
 
-# I. Organisation
+Der Kantonsrat,
 
-## 1. Betreibungs- und Konkursämter
+nach Einsichtnahme in die Anträge des Regierungsrates vom 6. September 2006[^2] und der Kommission für Staat und Gemeinden vom 20. April 2007,
 
-###### § 1
+beschliesst:
 
-Jede politische Gemeinde bildet einen Betreibungskreis. Sie wählt auf eine Amtsdauer von vier Jahren einen Betreibungsbeamten.
+# 1. Abschnitt: Betreibungswesen
 
-Mehrere Gemeinden desselben Bezirks können die Aufgaben des Betreibungsbeamten gemeinsam besorgen lassen. Der Zusammenschluss mehrerer Gemeinden zu einem Betreibungskreis (Zweckverband) bedarf der Genehmigung des Regierungsrats, der einen Bericht des Obergerichts einholt.
+## A. Betreibungskreise
 
-###### § 2[^3]
+###### § 1 Im Allgemeinen
 
-Die Einteilung des Kantons in Konkurskreise und die Organisation der Konkursämter richten sich nach dem Notariatsgesetz[^4].
+<sup>1</sup> Ein Betreibungskreis umfasst das Gebiet einer oder mehrerer, in der Regel im gleichen Bezirk liegenden politischen Gemeinden. Für die Städte Zürich und Winterthur können mehrere Kreise gebildet werden.[^3]
 
-###### § 3
+<sup>2</sup> Der Regierungsrat legt nach Anhörung der Gemeinden die Betreibungskreise fest. Er berücksichtigt dabei insbesondere, dass die Betreibungsämter ihre Aufgabe in fachlicher und betriebswirtschaftlicher Hinsicht optimal erfüllen können. Er holt einen Bericht des Obergerichtes ein.[^4]
 
-Die erstinstanzliche Aufsichtsbehörde (§ 11) bezeichnet für jeden Betreibungsbeamten auf dessen Zweiervorschlag einen Stellvertreter. Dieser tritt ein, wenn jener sich im Ausstand befindet oder an der Leitung des Amtes verhindert ist.
+<sup>3</sup> Umfasst ein Betreibungskreis mehrere, in verschiedenen Bezirken liegende Gemeinden, bestimmt sich seine Bezirkszugehörigkeit nach dem Sitz des betreffenden Betreibungsamtes.[^3]
 
-Sind der Betreibungsbeamte und der ordentliche Stellvertreter verhindert, so ernennt die Aufsichtsbehörde einen ausserordentlichen Stellvertreter.
+###### § 2[^4] Zusammenarbeit unter Gemeinden
 
-###### § 4
+<sup>1</sup> Umfasst ein Betreibungskreis mehrere Gemeinden, vereinbaren diese
 
-. . . 10
+- a. den Sitz und die Bezeichnung des Betreibungsamtes,
+- b. wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der Gemeinde oder einem Gemeindeorgan zukommen.
 
-Der Betreibungsbeamte hat zur Sicherung des Retentionsrechtes des Vermieters oder Verpächters gemäss Art. 283 und 284 des Bundesgesetzes über Schuldbetreibung und Konkurs[^5] mitzuwirken.
+<sup>2</sup> Zuständig für den Vertragsabschluss sind die Gemeinderäte. Vorbehalten bleiben § 7 Abs. 2 und 3. Der Vertrag bedarf der Genehmigung des Regierungsrates.
 
-###### § 5
+## B. Betreibungsämter
 
-Der Betreibungsbeamte kann mit Zustimmung der erstinstanzlichen Aufsichtsbehörde einzelne Obliegenheiten unter seiner Verantwortlichkeit durch Angestellte besorgen lassen. Die Ernennung derselben unterliegt ebenfalls der Genehmigung dieser Behörde.
+###### § 3[^3] Bestand
 
-###### § 6
+In jedem Betreibungskreis besteht ein Betreibungsamt, das von der Betreibungsbeamtin oder dem Betreibungsbeamten geleitet wird.
 
-###### § 7
+###### § 4[^3] Amtsräume und Einrichtungen
 
-Die Gebühren für die Schuldbetreibung fallen dem Betreibungsbeamten zu. Vorbehalten bleibt das Recht der Gemeinde, dem Gemeindeammann eine feste Besoldung auszusetzen und dafür die Gebühren zuhanden der Gemeindekasse zu beziehen.
+Die Gemeinde stellt die erforderlichen Räumlichkeiten und Einrichtungen zur Verfügung.
 
-###### § 8[^6]
+###### § 5[^3] Gebühren
 
-Das Konkursamt liefert die nach der Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs zu beziehenden Gebühren an die Staatskasse ab.
+Die vom Betreibungsamt erhobenen Gebühren fallen in die Gemeindekasse.
 
-###### § 9[^7]
+###### § 6[^3] Aufsicht des Gemeinderates
 
-## 2. Depositenanstalten
+<sup>1</sup> Der Gemeinderat beaufsichtigt das Betreibungsamt in organisatorischer und personeller Hinsicht, soweit die Aufsicht nicht in die Zuständigkeit der Aufsichtsbehörden nach § 17 fällt.
 
-###### § 10
+<sup>2</sup> Er kann soweit in die Geschäftsführung des Betreibungsamtes Einsicht nehmen, als es für die Organisation des Amtes, die Abrechnung der vom Amt erhobenen Gebühren und die Festsetzung der Löhne erforderlich ist.
 
-Depositenanstalt im Sinne des Art. 24 des Bundesgesetzes[^5] ist die Kantonalbank mit ihren Filialen.
+<sup>3</sup> Die Aufsichtsbehörden nach § 17 und der Gemeinderat informieren sich gegenseitig über Wahrnehmungen, die für die Aufsichtstätigkeit der anderen Behörde von Bedeutung sein können, namentlich über getroffene Massnahmen.
 
-Wenn in einem Kreise die Benutzung einer Filiale der Kantonalbank erhebliche Schwierigkeiten bietet, so ist das Obergericht ermächtigt, eine andere solide Bank als Depositenanstalt zu bezeichnen.
+## C. Betreibungsbeamtinnen und Betreibungsbeamte
 
-## 3. Aufsichtsbehörden
+###### § 7[^4] Wahlorgan
 
-###### § 11[^6]
+<sup>1</sup> Die Wahl oder Ernennung der Betreibungsbeamtin oder des Betreibungsbeamten richtet sich nach dem Gesetz über die politischen Rechte[^5].
 
-Die Bezirksgerichte sind untere Aufsichtsbehörden über die Betreibungs- und Konkursämter. Obere Aufsichtsbehörde ist das Obergericht.
+<sup>2</sup> Umfasst ein Betreibungskreis mehrere Gemeinden, bestimmt sich das Wahlorgan wie folgt:
 
-Die Bezirksgerichte und das Obergericht üben die Aufsicht nach Massgabe des Gerichtsverfassungsgesetzes aus.
+- a. Sehen alle Gemeinden die Wahl oder Ernennung durch den Gemeinderat vor, ist der Gemeinderat der Sitzgemeinde Wahlorgan. Der Vertrag regelt, ob die Betreibungsbeamtin oder der Betreibungsbeamte gewählt oder ernannt wird.
+- b. In den übrigen Fällen erfolgt die Wahl durch die Gesamtheit der Stimmberechtigten des Betreibungskreises an der Urne.
 
-###### § 12[^7]
+<sup>3</sup> Die Bezeichnung eines anderen Wahlorgans bedarf der Zustimmung der Mehrheit der Stimmenden im Betreibungskreis.
 
-###### § 13[^7]
+###### § 8[^3] Stellvertretung
 
-###### § 14
+Der Gemeinderat ernennt nach vorgängiger Anhörung der Betreibungsbeamtin oder des Betreibungsbeamten die ordentliche und die ausserordentliche Stellvertretung.
 
-Das Recht, Amtseinstellung oder Amtsentsetzung zu verhängen (Art. 14 Ziffern 3 und 4 des Bundesgesetzes)[^5], steht nur dem Obergericht zu.
+###### § 9[^6] Wählbarkeitsvoraussetzung
 
-Hält letzteres die Einleitung einer strafrechtlichen Untersuchung für angezeigt, so hat es den Beamten vorläufig im Amte einzustellen.
+<sup>1</sup> Als Betreibungsbeamtin oder Betreibungsbeamter oder als ordentliche Stellvertretung kann nur gewählt oder ernannt werden, wer über einen Wahlfähigkeitsausweis verfügt.
 
-###### § 15[^1]
+<sup>2</sup> Das Obergericht kann geeigneten Bewerberinnen und Bewerbern im Hinblick auf die Amtsausübung einen befristeten provisorischen Wahlfähigkeitsausweis ausstellen.
 
-Betreibungs- und Konkursbeamte sowie Angestellte derselben, welche dem Verbot des Art. 11 des Bundesgesetzes zuwiderhandeln oder ihre amtliche oder dienstliche Stellung anderweitig missbrauchen, sind, wenn kein strafrechtlich zu verfolgendes Vergehen vorliegt, disziplinarisch verantwortlich, soweit entsprechende Massnahmen vorgesehen sind.
+###### § 10[^3] Arbeitsverhältnis
 
-## 4.[^6] Behörden für Nachlass und Notstundung
+Der Gemeinderat regelt die Arbeitsverhältnisse der Betreibungsbeamtin oder des Betreibungsbeamten und der weiteren Mitarbeitenden des Betreibungsamtes. Diese Personen unterstehen dem Personalrecht der Gemeinde und werden von ihr entlöhnt.
 
-###### § 16[^6]
+## D. Wahlfähigkeitsausweis und Fähigkeitsprüfung
 
-Nachlassrichter ist der Einzelrichter am Bezirksgericht. Oberes Nachlassgericht ist das Obergericht.
+###### § 11[^4] Erteilung und Entzug des Wahlfähigkeitsausweises
 
-# II. Vorschriften für das Betreibungs- und Konkursverfahren
+<sup>1</sup> Das Obergericht erteilt den Wahlfähigkeitsausweis Bewerberinnen und Bewerbern, die
 
-## 1. Staatsrechtliche Folgen der Konkurseröffnung[^8]
+- a. handlungsfähig und vertrauenswürdig sind,
+- b. die Fähigkeitsprüfung für Betreibungsbeamtinnen und Betreibungsbeamte bestanden haben.
 
-###### § 17
+<sup>2</sup> Es kann die Prüfung ganz oder teilweise erlassen, wenn die Bewerberin oder der Bewerber auf gleichwertige andere Weise die Fachkenntnisse nachweist, die für die pflichtgemässe Amtsführung erforderlich sind.
 
-## 2. Vollstreckung öffentlich-rechtlicher Forderungen
+<sup>3</sup> Es entzieht einer Person den Wahlfähigkeitsausweis bei Verlust der Handlungsfähigkeit oder Vertrauenswürdigkeit oder bei einer Amtsentsetzung im Sinne von Art. 14 Abs. 2 Ziff. 4 SchKG[^7]. Das Verfahren richtet sich nach § 19.
 
-###### § 18
+###### § 12[^4] Zulassung zur Prüfung
 
-## 3. Zwangsvollstreckung gegen Gemeinden
+Zur Fähigkeitsprüfung wird zugelassen, wer
 
-§§ 19
+- a. handlungsfähig und vertrauenswürdig ist,
+- b. über eine berufsspezifische Vorbildung verfügt und
+- c. während mehrerer Jahre auf einem Betreibungsamt praktisch tätig war.
 
-−
+###### § 13[^4] Prüfungskommission
 
-- 23.
+<sup>1</sup> Das Obergericht wählt auf seine Amtsdauer eine Prüfungskommission, in der die Betreibungsbeamtinnen und Betreibungsbeamten angemessen vertreten sind.
 
-###### § 24
+<sup>2</sup> Die Prüfungskommission entscheidet über die Zulassung zur Fähigkeitsprüfung und nimmt die Prüfung ab.
 
-Die Bestimmungen der Art. 190 ff. des Bundesgesetzes[^5] finden keine Anwendung auf Gemeinden.
+###### § 14[^4] Gebühren
 
-Erklärt sich eine Gemeinde zahlungsunfähig, so hat sie hievon sofort dem Regierungsrat Mitteilung zu machen, welcher das Betreibungsverfahren gegen dieselbe einstellen oder gänzlich ausschliessen kann. Dieselbe Befugnis steht dem Regierungsrat zu, wenn sich die Zahlungsunfähigkeit der Gemeinde sonst ergibt.[^9]
+<sup>1</sup> Es werden folgende Gebühren erhoben:
 
-###### § 25
+- a. für die Erteilung oder den Entzug des Wahlfähigkeitsausweises Fr. 500 bis Fr. 2500,
+- b. für die Durchführung der Prüfung Fr. 1000 bis Fr. 2500.
 
-Wird die Betreibung gegen eine Gemeinde durch den Regierungsrat eingestellt oder ausgeschlossen, so hat derselbe die Pflicht, einerseits für Aufrechterhaltung des Gemeindehaushaltes zu sorgen und anderseits die Interessen der Gläubiger zu wahren.[^9]
+<sup>2</sup> Die Gebühr kann bei besonders hohem Aufwand bis auf das Doppelte erhöht und bei geringem Aufwand bis auf einen Fünftel herabgesetzt werden.
 
-Der Regierungsrat entscheidet, ob die Gemeindebehörde in ihren Verwaltungsbefugnissen zu belassen, einzuschränken oder einzustellen sei. In den beiden letzten Fällen ist ein Bevollmächtigter zu bezeichnen, welcher gemäss den ihm vom Regierungsrat zu erteilenden Weisungen die Verwaltung der Gemeinde übernimmt.
+###### § 15[^4] Rechtsschutz
 
-Sodann ist das gesamte Vermögen der Gemeinde in Aktiven und Passiven festzustellen, der verfügbare Teil desselben auszuscheiden und nach Massgabe der Vorschriften des Bundesgesetzes[^5] zu verwerten und zu verteilen.
+Gegen Entscheide des Obergerichts im Zusammenhang mit der Erteilung und dem Entzug des Wahlfähigkeitsausweises und gegen Entscheide der Prüfungskommission kann beim Verwaltungsgericht Beschwerde gemäss §§ 41 ff. VRG[^8] erhoben werden.
 
-Der Regierungsrat ist berechtigt und verpflichtet, zur Befriedigung der Gläubiger auch die Steuerkraft der Gemeinde in angemessener Weise in Anspruch zu nehmen.
+# 2. Abschnitt: Konkurswesen
 
-Von den getroffenen Massnahmen ist dem Kantonsrat Kenntnis zu geben.
+###### § 16[^3]
 
-###### § 26
+Die Einteilung des Kantons in Konkurskreise und die Organisation der Konkursämter richten sich nach dem Notariatsgesetz vom 9. Juni 1985[^9].
 
-Die Abschliessung eines Nachlassvertrages im Sinne des Bundesgesetzes[^5] steht den Gemeinden nicht zu.
+# 3. Abschnitt: Aufsichtsbehörden
 
-# III. Strafbestimmungen
+###### § 17[^3] Zuständigkeit
 
-§§ 27
+<sup>1</sup> Die Bezirksgerichte sind untere Aufsichtsbehörden über die Betreibungs- und Konkursämter. Obere Aufsichtsbehörde ist das Obergericht.
 
-−
+<sup>2</sup> Die Bezirksgerichte und das Obergericht üben die Aufsicht nach Massgabe des SchKG[^7] und des GVG[^10] aus.
 
-- 30.
+###### § 18[^3] Beschwerdeverfahren nach Art. 17 und 18 SchKG
 
-###### § 31
+Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfahren und der Weiterzug nach §§ 109 und 110 GVG[^10].
 
-Der zuständige Betreibungs- und Konkursbeamte kann zu dem Zwecke, die Erfüllung der in den Art. 323 und 324 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^10] aufgezählten Verpflichtungen zu erzwingen, eine schriftliche Aufforderung erlassen und in derselben dem Pflichtigen für den Fall des Ungehorsams die Überweisung an die Gerichte gemäss Art. 292 des Strafgesetzbuches[^10]
+###### § 19[^3] Disziplinarverfahren
 
-ausdrücklich androhen.
+<sup>1</sup> Die Einleitung eines Disziplinarverfahrens erfolgt auf Anzeige hin oder von Amtes wegen, wenn objektive Anhaltspunkte für eine Dienstpflichtverletzung vorliegen. Es kann eine vorsorgliche Einstellung im Amt angeordnet werden. Anzeigeerstattenden kommen keine Verfahrensrechte zu.
 
-<sup>242</sup>
+<sup>2</sup> Im Übrigen richten sich das Verfahren und der Weiterzug nach §§ 109 und 110 GVG[^10].
 
-[^1]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^2]: OS 29, 608 und GS II, 545.
-[^3]: Fassung gemäss Notariatsgesetz vom 9. Juni 1985 (OS 49, 423). In Kraft seit 1. Januar 1989 (OS 50, 530).
-[^4]: .
-[^5]: SR 281.1.
-[^6]: Fassung gemäss G vom 28. September 1997 (OS 54, 367). In Kraft seit 1. Januar 1998 (OS 54, 418).
-[^7]: Aufgehoben durch G vom 28. September 1997 (OS 54, 367). In Kraft seit 1. Januar 1998 (OS 54, 418).
-[^8]: Vgl. heute BG betreffend die öffentlich-rechtlichen Folgen der fruchtlosen Pfändung und des Konkurses vom 29. April 1920 (SR 284.1).
-[^9]: Vgl. heute Art. 6 des BG über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts vom 4. Dezember 1947 (SR 282.11).
-[^10]: SR 311.0.
-[^11]: SR 281.35.
-[^12]: Heute II. Zivilkammer
+# 4. Abschnitt: Richterliche Behörden
+
+###### § 20[^3] Zuständigkeit
+
+<sup>1</sup> Nachlassrichter ist die Einzelrichterin oder der Einzelrichter am Bezirksgericht. Oberes Nachlassgericht ist das Obergericht.
+
+<sup>2</sup> Die Zuständigkeit für weitere Entscheide, die das SchKG[^7] richterlichen Behörden zuweist, richtet sich nach dem GVG[^10].
+
+###### § 21[^3] Verfahren
+
+Das ordentliche, das beschleunigte und das summarische Verfahren sowie der Weiterzug richten sich nach den Bestimmungen der ZPO[^11], soweit das SchKG[^7] keine abweichenden Vorschriften enthält.
+
+# 5. Abschnitt: Weitere Zuständigkeiten
+
+###### § 22[^3] Depositenanstalten
+
+<sup>1</sup> Depositenanstalt im Sinne von Art. 24 SchKG[^7] ist die Zürcher Kantonalbank.
+
+<sup>2</sup> Das Obergericht kann in begründeten Fällen eine andere Bank als Depositenanstalt bezeichnen.
+
+###### § 23[^3] Schuldbetreibung gegen Körperschaften des kantonalen öffentlichen Rechts
+
+<sup>1</sup> Für Schuldbetreibungen gegen Gemeinden sind die Notariate zuständig. Bei den Städten Zürich und Winterthur bestimmt das Obergericht das zuständige Notariat.
+
+<sup>2</sup> Für Schuldbetreibungen gegen andere Körperschaften des kantonalen öffentlichen Rechts sind die Betreibungsämter zuständig.
+
+# 6. Abschnitt: Schlussbestimmungen
+
+###### § 24 Ausführungsrecht
+
+Das Obergericht regelt durch Verordnung namentlich folgende Bereiche:
+
+- a. [^4] die näheren Voraussetzungen zur Erlangung des Wahlfähigkeitsausweises für Betreibungsbeamtinnen und Betreibungsbeamte, insbesondere hinsichtlich Ausbildung, Zulassung, Durchführung und Erlass der Fähigkeitsprüfung sowie der Gebühren, und für den Entzug des Wahlfähigkeitsausweises,
+- b. [^4] die Zusammensetzung und Besetzung der Prüfungskommission sowie die Entschädigung der Mitglieder,
+- c. [^3] die Organisation und Geschäftsführung der Betreibungsämter.
+
+###### § 25[^3] Aufhebung bisherigen Rechts
+
+Das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 27. Mai 1913 wird aufgehoben.
+
+###### § 26 Änderungen bisherigen Rechts
+
+Die nachstehenden Gesetze werden wie folgt geändert:
+
+- a. Gemeindegesetz vom 6. Juni 19263: . . . 11, 14
+- b. Verwaltungsrechtspflegegesetz vom 24. Mai 19595: . . . 11, 12
+
+###### § 27 Übergangsrecht
+
+<sup>1</sup> Betreibungsbeamtinnen und Betreibungsbeamte und ihre ordentliche Stellvertretung, die beim Inkrafttreten dieses Gesetzes im Amt sind, können ihr Amt ohne Wahlfähigkeitsausweis längstens ausüben:[^6]
+
+- a. bis zum Ablauf der Amtsdauer 2010 bis 2014, wenn sie gewählt sind,
+- b. bis Ende 2014 in den übrigen Fällen.
+
+<sup>2</sup> Das Obergericht erteilt ihnen den Wahlfähigkeitsausweis ohne Fähigkeitsprüfung, wenn sie beim Inkrafttreten dieses Gesetzes langjährig, erfolgreich und mit angemessener Geschäftslast als Betreibungsbeamtinnen oder Betreibungsbeamte oder als ordentliche Stellvertretungen tätig waren.[^4]
+
+###### § 28[^3] Genehmigung und Inkrafttreten
+
+Dieses Gesetz tritt nach seiner Genehmigung durch den Bund[^7] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
+
+# Anhang
+
+# Betreibungskreise
+
+Gestützt auf § 1 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 26. November 2007[^7] hat der Regierungsrat folgende Betreibungskreise festgelegt[^1]:
+
+## Bezirk Zürich
+
+Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der Gemeindeordnung der Stadt Zürich in der Fassung vom 26. April 1970 einen Betreibungskreis.
+
+## Bezirk Affoltern
+
+- Affoltern a. A., Obfelden, Ottenbach
+- Bonstetten, Hedingen, Stallikon, Wettswil a. A.
+- Aeugst a. A., Hausen a. A., Kappel a. A., Knonau, Maschwanden, Mettmenstetten und Rifferswil
+
+## Bezirk Horgen
+
+- Adliswil, Langnau a. A.
+- Hirzel, Horgen, Oberrieden
+- Hütten, Richterswil, Schönenberg, Wädenswil
+- Kilchberg, Rüschlikon, Thalwil
+
+## Bezirk Meilen
+
+- Erlenbach, Herrliberg, Meilen
+- Hombrechtikon, Stäfa
+- Küsnacht, Zollikon, Zumikon
+- Männedorf, Oetwil a. S., Uetikon a. S.
+
+## Bezirk Hinwil
+
+- Bäretswil, Seegräben, Wetzikon
+- Bubikon, Dürnten, Rüti
+- Fischenthal, Wald
+- Gossau, Grüningen, Hinwil
+
+## Bezirk Uster
+
+- Dübendorf, Wangen-Brüttisellen
+- Egg, Greifensee, Mönchaltorf, Uster
+- Fällanden, Maur, Schwerzenbach
+- Volketswil
+
+## Bezirk Pfäffikon
+
+- Fehraltorf, Hittnau, Pfäffikon, Russikon, Weisslingen
+- Illnau-Effretikon, Kyburg, Lindau
+- Bauma, Sternenberg, Wila, Wildberg
+
+## Bezirk Winterthur
+
+- Dägerlen, Dättlikon, Dinhard, Hettlingen, Neftenbach, Pfungen, Seuzach
+- Altikon, Bertschikon, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Hofstetten, Rickenbach, Schlatt, Wiesendangen
+- Stadtkreis Oberwinterthur
+- Stadtkreise Wülflingen und Veltheim
+- Stadtkreise Winterthur-Stadt, Mattenbach, Seen und Töss sowie die Gemeinde Brütten
+- Turbenthal, Zell
+
+## Bezirk Andelfingen
+
+- Adlikon, Andelfingen, Berg a. I., Buch a. I., Dorf, Flaach, Henggart, Humlikon, Kleinandelfingen, Oberstammheim, Ossingen, Thalheim a. d. Th., Truttikon, Unterstammheim, Volken, Waltalingen
+- Benken, Dachsen, Feuerthalen, Flurlingen, Laufen-Uhwiesen, Marthalen, Rheinau, Trüllikon
+
+## Bezirk Bülach
+
+- Bachenbülach, Bülach, Hochfelden, Höri, Winkel
+- Bassersdorf, Nürensdorf
+- Dietlikon, Wallisellen
+- Eglisau, Glattfelden, Hüntwangen, Rafz, Wasterkingen, Wil
+- Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas
+- Kloten
+- Opfikon
+
+## Bezirk Dielsdorf
+
+- Bachs, Dielsdorf, Neerach, Niederweningen, Oberweningen, Regensberg, Schleinikon, Schöfflisdorf, Stadel, Steinmaur und Weiach
+- Boppelsen, Buchs, Dällikon, Dänikon, Hüttikon, Otelfingen
+- Niederglatt, Niederhasli
+- Oberglatt, Rümlang
+- Regensdorf
+
+## Bezirk Dietikon
+
+- Aesch, Birmensdorf, Uitikon
+- Dietikon
+- Geroldswil, Oetwil a. d. L., Weiningen
+- Oberengstringen, Unterengstringen
+- Schlieren, Urdorf
+
+<sup>1</sup> Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (
+
+ABl 2009, 35 ), 25. März 2009 (
+
+ABl 2009, 507 ) und 27. Mai 2009 (
+
+ABl 2009, 789).
+
+[^1]: OS 63, 553.
+[^2]: ABl 2006, 1201.
+[^3]: Inkrafttreten: 1. Juli 2010.
+[^4]: Inkrafttreten: 1. Januar 2009.
+[^5]: LS 161.
+[^6]: Inkrafttreten: 1. Januar 2010.
+[^7]: SR 281.1.
+[^8]: LS 175.2.
+[^9]: LS 242.
+[^10]: LS 211.1.
+[^11]: LS 271.
+[^12]: LS 131.1.
+[^13]: Vom Bund genehmigt am 18. Januar 2008.
+[^14]: Text siehe OS 63, 553.
