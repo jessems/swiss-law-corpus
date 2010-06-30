@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "900.6"
 title: "Dekret über den kantonalen Plan zur Stützung der Wirtschaft und zur Krisenbewältigung im Kanton Freiburg"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/30607/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/30611/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6349"
 format: "pdf"
 ---
@@ -35,6 +35,11 @@ Vu le message du Conseil d’Etat du 19 mai 2009 ;
 Sur la proposition de cette autorité,
 
 Décrète :
+CHAPITRE PREMIER
+Dispositions générales
+Art. 1
+1 Le prélèvement d’un montant de 39 805 000 francs sur le fonds de relance
+de l’économie fribourgeoise créé par le décret du 6 mai 2009 relatif au
 
 1
 
@@ -42,12 +47,7 @@ Plan de soutien en vue de contrer les effets de la crise – D
 
 900.6
 
-CHAPITRE PREMIER
-Dispositions générales
-Art. 1
-1 Le prélèvement d’un montant de 39 805 000 francs sur le fonds de
-relance de l’économie fribourgeoise créé par le décret du 6 mai 2009 relatif
-au compte d’Etat du canton de Fribourg pour l’année 2008 et à l’institution
+compte d’Etat du canton de Fribourg pour l’année 2008 et à l’institution
 d’un fonds de relance est approuvé.
 2 Le crédit de 5 millions de francs alloué à la mesure relative à la fibre
 optique pour l’ensemble du canton sera libéré par un décret particulier.
@@ -60,10 +60,10 @@ l’année 2013, dans la mesure où ils n’ont pas été utilisés.
 CHAPITRE II
 Dispositions relatives aux dépenses liées
 Art. 2
-1 Des crédits d’engagement pour un montant total de 31 055 000 francs
+1 Des crédits d’engagement pour un montant total de 31 055 000 francs sont
 
-sont ouverts auprès de l’Administration des finances pour le financement
-des mesures du plan de soutien à l’économie. Ces crédits constituent des
+ouverts auprès de l’Administration des finances pour le financement des
+mesures du plan de soutien à l’économie. Ces crédits constituent des
 dépenses liées au sens de la loi sur les finances de l’Etat.
 2 Une partie de ces crédits sera allouée en complément du budget 2009 de
 l’Etat de Fribourg arrêté par le Grand Conseil.
@@ -78,10 +78,21 @@ Fr.
 
 3 500 000
 
-Justification
 Mesure relative au financement de cours
 interentreprises au sens de la loi du 13 décembre
 2007 sur la formation professionnelle
+
+3775/position
+à déterminer
+
+500 000
+
+Mesure relative au financement de places
+d’apprentissage supplémentaires à l’Etat au sens
+de la loi du 17 octobre 2001 sur le personnel de
+l’Etat
+
+Justification
 
 2
 
@@ -98,16 +109,6 @@ Fr.
 3775/position
 à déterminer
 
-500 000
-
-Mesure relative au financement de places
-d’apprentissage supplémentaires à l’Etat au sens
-de la loi du 17 octobre 2001 sur le personnel de
-l’Etat
-
-3775/position
-à déterminer
-
 3 000 000
 
 Mesure relative au financement de stages
@@ -115,15 +116,9 @@ professionnels supplémentaires à l’Etat au sens
 de la loi du 17 octobre 2001 sur le personnel de
 l’Etat et de l’ordonnance du 18 janvier 2005
 relative à l’adoption de mesures favorisant la
-création
-de
-places
-de
-stages
-dans
-l’administration cantonale et l’intégration des
-jeunes demandeurs d’emploi dans le monde du
-travail
+création de places de stages dans l’administration
+cantonale et l’intégration des jeunes demandeurs
+d’emploi dans le monde du travail
 
 3510/319.007
 
@@ -148,8 +143,8 @@ unique d’information
 5 500 000
 
 Mesure relative à l’entretien des routes
-cantonales au sens de la loi du 15 décembre
-1967 sur les routes
+cantonales au sens de la loi du 15 décembre 1967
+sur les routes
 
 3850/314.100
 
@@ -177,6 +172,17 @@ Mesure relative à l’assainissement des bâtiments
 (certificat énergétique) au sens de la loi du 9 juin
 2000 sur l’énergie
 
+3570/562.022
+3570/565.022
+3570/572.010
+3570/575.010
+
+5 000 000
+
+Mesure relative au financement d’installations
+photovoltaïques au sens de la loi du 9 juin 2000
+sur l’énergie
+
 Justification
 
 3
@@ -190,17 +196,6 @@ de charges
 
 Crédits
 Fr.
-
-3570/562.022
-3570/565.022
-3570/572.010
-3570/575.010
-
-5 000 000
-
-Mesure relative au financement d’installations
-photovoltaïques au sens de la loi du 9 juin 2000
-sur l’énergie
 
 3570/318.000
 
@@ -252,8 +247,8 @@ paysage
 
 890 000
 
-Mesure relative à l’entretien des forêts au sens
-de la loi du 2 mars 1999 sur les forêts et la
+Mesure relative à l’entretien des forêts au sens de
+la loi du 2 mars 1999 sur les forêts et la
 protection contre les catastrophes naturelles
 
 3425/565.006
@@ -268,18 +263,6 @@ au sens de la loi fédérale sur l'agriculture et de
 l'ordonnance fédérale sur les améliorations
 structurelles
 
-Justification
-
-4
-
-Plan de soutien en vue de contrer les effets de la crise – D
-
-Centres
-de charges
-
-Crédits
-Fr.
-
 3425/365.019
 3425/380.002
 3425/480.002
@@ -289,11 +272,16 @@ Fr.
 
 1 500 000
 
-900.6
-
-Justification
 Mesure relative à la revitalisation de l’économie
 alpestre
+
+Justification
+
+4
+
+Plan de soutien en vue de contrer les effets de la crise – D
+
+900.6
 
 CHAPITRE III
 Dispositions relatives aux dépenses nouvelles
@@ -305,19 +293,37 @@ ayant achevé leur formation professionnelle ou leurs études depuis moins
 de douze mois peuvent bénéficier d’allocations cantonales d’initiation au
 travail durant une période de six mois.
 Art. 4
-L’octroi de l’allocation est limité aux contrats de travail portant sur une
-durée minimale d’une année et dont le début intervient après le 1er juillet et
-avant le 31 décembre 2009.
+1 L’octroi de l’allocation est limité aux contrats de travail portant sur une
+
+durée minimale d’une année et dont le début intervient après le 1er juillet
+2010 et avant le 31 décembre 2011.
+2 Aucune allocation n'est allouée en application du présent décret
+lorsqu’une allocation similaire est accordée en vertu de la législation
+fédérale.
 Art. 5
 1 Les allocations d’initiation au travail s’élèvent à un maximum de 1000
 
 francs par mois et par contrat.
 2 Ces allocations sont financées par le Fonds cantonal de l’emploi, jusqu’à
 
-concurrence d’un montant maximal de 800 000 francs.
+concurrence d’un montant maximal de 1 800 000 francs.
 Art. 6
 Le Conseil d’Etat édicte un règlement concernant les conditions et les
 modalités d’octroi de ces allocations.
+SECTION 2
+Assurance pour perte de gain pour demandeurs et demandeuses d’emploi
+Art. 7
+Les demandeurs et demandeuses d’emploi ayant droit au versement
+d’indemnités de l’assurance-chômage ou d’un salaire dans le cadre des
+mesures
+de
+réinsertion
+professionnelle
+peuvent
+requérir
+le
+subventionnement partiel des primes consenties pour une assurance pour
+perte de gain conclue à titre privé en vue de couvrir le risque de maladie.
 
 5
 
@@ -325,17 +331,9 @@ Plan de soutien en vue de contrer les effets de la crise – D
 
 900.6
 
-SECTION 2
-Assurance pour perte de gain pour demandeurs et demandeuses d’emploi
-Art. 7
-Les demandeurs et demandeuses d’emploi ayant droit au versement
-d’indemnités de l’assurance-chômage ou d’un salaire dans le cadre des
-mesures de réinsertion professionnelle peuvent requérir le
-subventionnement partiel des primes consenties pour une assurance pour
-perte de gain conclue à titre privé en vue de couvrir le risque de maladie.
 Art. 8
-Peuvent bénéficier de subventions au paiement des primes d’assurance
-pour perte de gain en cas de maladie les personnes :
+Peuvent bénéficier de subventions au paiement des primes d’assurance pour
+perte de gain en cas de maladie les personnes :
 a) qui ont 45 ans révolus ou plus ;
 b) dont le revenu et la fortune n’excèdent pas des seuils déterminés ;
 c) qui sont domiciliées dans le canton de Fribourg ;
@@ -345,21 +343,15 @@ de la LACI ou du salaire versé dans le cadre des mesures de réinsertion
 professionnelle.
 Art. 9
 1 Le subventionnement des primes est couvert, jusqu’au mois de juillet
-2011 au plus tard, par un montant maximal de 300 000 francs, dont
-250 000 francs sont prélevés sur le fonds de relance et 50 000 francs sur le
-budget ordinaire du Service public de l’emploi.
+
+2011 au plus tard, par un montant maximal de 300 000 francs, dont 250 000
+francs sont prélevés sur le fonds de relance et 50 000 francs sur le budget
+ordinaire du Service public de l’emploi.
 2 Si une autre disposition légale prévoyant un subventionnement
 comparable est adoptée dans l’intervalle, la mesure prend fin.
 Art. 10
 Le Conseil d’Etat édicte un règlement concernant les conditions et les
 modalités d’octroi de ces subventions.
-
-6
-
-Plan de soutien en vue de contrer les effets de la crise – D
-
-900.6
-
 SECTION 3
 Formation continue dans les entreprises en réduction de l’horaire de travail
 au sens de la loi fédérale sur l’assurance-chômage (prestations RHT)
@@ -367,24 +359,31 @@ Art. 11
 Les entreprises qui ont bénéficié des prestations RHT pour une durée
 minimale de trois mois dès le 1er janvier 2009 peuvent requérir la prise en
 charge partielle ou totale des frais de la formation accordée à leurs
-collaborateurs et collaboratrices pendant les heures perdues, dans la
-mesure où les prestations RHT sont reconduites pour une durée de trois
-mois au moins.
+collaborateurs et collaboratrices pendant les heures perdues, dans la mesure
+où les prestations RHT sont reconduites pour une durée de trois mois au
+moins.
 Art. 12
 Par formations prises en charge, on entend :
+
+6
+
+Plan de soutien en vue de contrer les effets de la crise – D
+
+900.6
+
 a) les formations individuelles, dont les frais ne sont pris en charge que
 pour les collaborateurs et collaboratrices pouvant justifier d’au moins
 une année d’ancienneté dans l’entreprise ;
-b) les formations collectives organisées au sein de l’entreprise ou dans
-une structure de formation particulière, qui sont ouvertes à l’ensemble
-des collaborateurs et collaboratrices de celle-ci.
+b) les formations collectives organisées au sein de l’entreprise ou dans une
+structure de formation particulière, qui sont ouvertes à l’ensemble des
+collaborateurs et collaboratrices de celle-ci.
 Art. 13
 1 Les frais de formation pris en charge se limitent à un montant maximal de
 
 1500 francs par collaborateur ou collaboratrice et ne peuvent être octroyés
 qu’une fois.
-2 Ils sont financés jusqu’à concurrence d’un montant maximal de
-3 500 000 francs et au plus tard jusqu’en 2013.
+2 Ils sont financés jusqu’à concurrence d’un montant maximal de 3 500 000
+francs et au plus tard jusqu’en 2013.
 Art. 14
 Le Conseil d’Etat édicte un règlement concernant les conditions et les
 modalités d’octroi de ces allocations.
@@ -394,12 +393,6 @@ Art. 15
 1 L’Etat de Fribourg met sur pied une structure à laquelle il contribue par
 
 un versement unique de 2 millions de francs, ayant pour but le financement
-7
-
-Plan de soutien en vue de contrer les effets de la crise – D
-
-900.6
-
 partiel d’entreprises ou de futures entreprises orientées vers les domaines
 scientifique, technologique et à haute valeur ajoutée.
 2 En plus de la contribution de l’Etat, le financement de la structure peut
@@ -418,11 +411,16 @@ au Conseil d’Etat.
 
 2
 
+7
+
+Plan de soutien en vue de contrer les effets de la crise – D
+
+900.6
+
 SECTION 5
 Fonds de soutien à l’innovation
 Art. 17
 1 L’Etat met à la disposition des hautes écoles fribourgeoises un fonds dont
-
 le capital et les revenus permettent d’encourager l’innovation
 technologique et scientifique, notamment par un soutien au transfert
 technologique et à la protection de la propriété intellectuelle ainsi que par
@@ -434,20 +432,11 @@ b) par une partie du produit de l’activité des hautes écoles dans les
 domaines mentionnés à l’alinéa 1 ;
 c) par des dons, legs et autres contributions semblables.
 Art. 18
-Le Conseil d’Etat édicte un règlement concernant la gestion, les
-modalités de la collaboration des hautes écoles avec les entreprises
-fribourgeoises et les conditions d’utilisation du fonds.
+1 Le Conseil d’Etat édicte un règlement concernant la gestion, les modalités
 
-1
-
-8
-
-Plan de soutien en vue de contrer les effets de la crise – D
-
-900.6
-
+de la collaboration des hautes écoles avec les entreprises fribourgeoises et
+les conditions d’utilisation du fonds.
 2 Un inventaire permanent des projets se rapportant aux activités financées
-
 par le fonds est tenu à jour et fait l’objet d’un rapport annuel au Conseil
 d’Etat.
 SECTION 6
@@ -461,6 +450,20 @@ dépenses nouvelles au sens de la loi sur les finances de l’Etat.
 2 Une partie de ces crédits sera allouée en complément du budget 2009 de
 l’Etat de Fribourg arrêté par le Grand Conseil.
 3 Ces crédits sont alloués selon la répartition suivante :
+Centres
+de charges
+
+Crédits
+Fr.
+
+Justification
+
+8
+
+Plan de soutien en vue de contrer les effets de la crise – D
+
+900.6
+
 Centres
 de charges
 
@@ -503,19 +506,14 @@ soutien à l’innovation dans le canton de Fribourg
 
 Justification
 
-9
-
-Plan de soutien en vue de contrer les effets de la crise – D
-
-900.6
-
 CHAPITRE IV
 Dispositions finales
 Art. 20
 1 Le Conseil d’Etat fixe la date d’entrée en vigueur du présent décret dont
+
 les effets prennent fin le 31 décembre 2013. 1)
 2 Le présent décret est soumis au referendum financier facultatif pour les
 crédits d’engagement prévus à l’article 19.
 1) Date d’entrée en vigueur : 1er août 2009 (ACE 28.7.2009).
 
-10
+9
