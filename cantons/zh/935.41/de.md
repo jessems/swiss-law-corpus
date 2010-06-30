@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "935.41"
 title: "Gesetz über die Geschäftsagenten, Liegenschaftenvermittler und Privatdetektive"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/935.41-055.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/935.41-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21976"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,7 @@ Gesetz über die Geschäftsagenten, Liegenschaftenvermittler und Privatdetektive
 
 ###### § 1
 
-Dem Gesetz untersteht, wer sich als Geschäftsagent, Liegenschaftenvermittler oder Privatdetektiv selbständig oder unselbstständig betätigt.
+Dem Gesetz untersteht, wer sich als Geschäftsagent, Liegenschaftenvermittler oder Privatdetektiv selbstständig oder unselbstständig betätigt.
 
 ###### § 2
 
@@ -74,11 +74,7 @@ An hiefür unpassenden Orten, wie Spitälern, ähnlichen Anstalten, Krankenzimme
 
 <sup>2</sup> Zuwiderhandlungen gegen dieses Gesetz verjähren in sechs Monaten seit der Entdeckung, jedenfalls aber in zwei Jahren seit der Begehung.
 
-###### § 10
-
-Das Gesetz über den Rechtsanwaltsberuf (Anwaltsgesetz) vom 3. Juli 1938[^4], das Bundesgesetz über die Banken und Sparkassen vom 8. November 1934[^5], das Gesetz betreffend den gewerbsmässigen Verkehr mit Wertpapieren vom 22. Dezember 1912[^6]
-
-, das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch[^7] und alle übrigen Sondererlasse bleiben vorbehalten.
+###### § 10[^4]
 
 ###### § 11
 
@@ -87,7 +83,4 @@ Das Gesetz tritt am Tage nach der amtlichen Veröffentlichung des kantonsrätlic
 [^1]: OS 37, 55 und GS VII, 414.
 [^2]: Vom Bundesrat genehmigt am 29. Juli 1944.
 [^3]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^4]: LS 215.1.
-[^5]: SR 952.0.
-[^6]: Obsolet, vgl. SR 954.1.
-[^7]: LS 230.
+[^4]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
