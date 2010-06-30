@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016"
 title: "Ordinanza del 9 aprile 1997 sui prodotti elettrici a bassa tensione (OPBT)"
 short: "OPBT"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1016_1016_1016-20100101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1016_1016_1016-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,15 @@ sui prodotti elettrici a bassa tensione
 734.26
 
 (OPBT)
-del 9 aprile 1997 (Stato 1° gennaio 2010)
+del 9 aprile 1997 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
-visti gli articoli 3 e 55 numero 3 della legge federale del 24 giugno 19021
-concernente gli impianti elettrici a corrente forte e a corrente debole(LIE);
-in esecuzione della legge federale del 19 marzo 19762 sulla sicurezza delle
-installazioni e degli apparecchi tecnici
-e della legge federale del 6 ottobre 19953 sugli ostacoli tecnici al commercio
-(LOTC),
+visti gli articoli 3 e 55 numero 3 della legge del 24 giugno 19021 sugli impianti
+elettrici (LIE);
+in esecuzione della legge federale del 12 giugno 20092 sulla sicurezza dei prodotti
+(LSPro);
+in esecuzione della legge federale del 6 ottobre 19953 sugli ostacoli tecnici
+al commercio (LOTC),4
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -40,7 +40,7 @@ una tensione nominale che non supera 1000 V in corrente alternata o 1500 V in co
 da atti normativi specifici.
 3 Per la compatibilità elettromagnetica si applicano le disposizioni dell’ordinanza del
 
-18 novembre 20094 sulla compatibilità elettromagnetica.5
+18 novembre 20095 sulla compatibilità elettromagnetica.6
 Art. 2
 
 Immissione in commercio
@@ -53,19 +53,21 @@ Svizzera.
 
 impresa è equiparata all’immissione in commercio, se quest’ultima non ha avuto
 luogo in precedenza conformemente al capoverso 1.
-
+RU 1997 1016
 1
-2
-3
-4
-5
-
 RS 734.0
-RS 819.1
+2
+RS 930.11
+3
 RS 946.51
+4
+Nuovo testo giusta il n. II 1 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
+5
 RS 734.5
+6
 Nuovo testo giusta il n. II 4 dell'all. 3 all'O del 18 nov. 2009 sulla compatibilità
-elettromagnetica, in vigore dal 1° gen. 2010 (RS 734.5).
+elettromagnetica, in vigore dal 1° gen. 2010 (RU 2009 6243).
 
 1
 
@@ -73,10 +75,8 @@ elettromagnetica, in vigore dal 1° gen. 2010 (RS 734.5).
 
 Energia
 
-3 Il trasferimento di un prodotto per eseguire test di funzionamento o di sicurezza,
+3 ...7
 
-per l’ulteriore lavorazione o per l’esportazione non è considerato come immissione
-in commercio.
 Art. 3
 
 Sicurezza
@@ -95,8 +95,8 @@ Requisiti principali
 
 compresa fra 50 e 1000 V in corrente alternata o fra 75 e 1500 V in corrente continua possono essere immessi in commercio soltanto se sono conformi ai requisiti
 principali di cui all’allegato I della direttiva 2006/95/CE del Parlamento europeo e
-del Consiglio del 12 dicembre 20066 concernente il ravvicinamento delle legislazioni degli Stati membri relative al materiale elettrico destinato ad essere adoperato
-entro taluni limiti di tensione (versione codificata; direttiva «bassa tensione»).7
+del Consiglio del 12 dicembre 20068 concernente il ravvicinamento delle legislazioni degli Stati membri relative al materiale elettrico destinato ad essere adoperato
+entro taluni limiti di tensione (versione codificata; direttiva «bassa tensione»).9
 2 Sono esclusi i prodotti e i fenomeni elencati nell’allegato II di tale direttiva.
 
 Art. 5
@@ -106,9 +106,9 @@ Norme tecniche
 1 L’Ufficio
 
 federale dell’energia (Ufficio), d’intesa con il Segretariato di Stato
-d’economia (Seco)8 e, qualora si tratti di prodotti a bassa tensione per scopi militari,
+d’economia (Seco)10 e, qualora si tratti di prodotti a bassa tensione per scopi militari,
 con i servizi competenti del Dipartimento federale della difesa, della protezione della
-popolazione e dello sport9, designa le norme tecniche atte a concretizzare i requisiti
+popolazione e dello sport11, designa le norme tecniche atte a concretizzare i requisiti
 principali.
 2 Per quanto possibile, designa norme armonizzate a livello internazionale.
 3 L’Ufficio può incaricare organizzazioni svizzere di normazione indipendenti di
@@ -116,22 +116,25 @@ principali.
 elaborare norme tecniche.
 4 Le norme tecniche designate sono pubblicate nel Foglio federale con titolo e refe-
 
-renza10.
-
-6
+renza12.
 7
 8
 9
 10
+11
+12
 
 2
 
+Abrogato dal n. I 1 dell'O dell'11 giu. 2010 che adegua le ordinanze settoriali in materia di
+sicurezza dei prodotti, con effetto dal 1° lug. 2010 (RU 2010 2749).
 GU n. L 374 del 27.12.2006, pag. 10; consultabile all’indirizzo http://eur-lex-europa.eu
 Nuovo testo giusta il n. II 4 dell'all. 3 all'O del 18 nov. 2009 sulla compatibilità
-elettromagnetica, in vigore dal 1° gen. 2010 (RS 734.5).
+elettromagnetica, in vigore dal 1° gen. 2010 (RU 2009 6243).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-L’elenco dei titoli delle norme designate e il loro testo possono essere richiesti allo switec.
+Le norme possono essere richieste presso il Centro svizzero d’informazioni sulle norme
+tecniche (switec), Bürglistrasse 29, 8400 Winterthur; tel. 052 224 54 54; www.snv.ch
 
 Prodotti elettrici a bassa tensione
 
@@ -245,7 +248,7 @@ tiva «bassa tensione» o che sono elencati nell’allegato II di tale direttiva
 essere immessi in commercio soltanto se sono conformi alle regole tecniche riconosciute.
 2 Per regole tecniche riconosciute si intendono in particolare le norme armonizzate a
 
-livello internazionale IEC11 e CENELEC12, e in mancanza di queste, le norme svizzere13.
+livello internazionale IEC13 e CENELEC14, e in mancanza di queste, le norme svizzere15.
 3 In mancanza di norme tecniche specifiche, devono essere prese in considerazione
 
 le norme applicabili per analogia o eventuali istruzioni tecniche.
@@ -266,16 +269,16 @@ cose.
 in commercio in Svizzera devono poter essere identificati in modo semplice e inequivocabile mediante indicazione sul prodotto a bassa tensione, sull’imballaggio o
 nei relativi documenti.
 
-11
-12
 13
+14
+15
 
 4
 
 International Electrotechnical Commission.
 Comité Européen de Normalisation ELECtrotechnique.
 Le norme possono essere richieste presso il Centro svizzero d’informazioni sulle norme
-tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
+tecniche (switec), Bürglistrasse 29, 8400 Winterthur; tel. 052 224 54 54; www.snv.ch
 
 Prodotti elettrici a bassa tensione
 
@@ -286,7 +289,7 @@ Art. 11
 
 Principio
 
-Chi vuole immettere in commercio un prodotto elettrico14 con il contrassegno di
+Chi vuole immettere in commercio un prodotto elettrico16 con il contrassegno di
 sicurezza facoltativo (art. 16), necessita di un’autorizzazione dell’organo di controllo.
 Art. 12
 
@@ -294,7 +297,7 @@ Condizioni per l’autorizzazione
 
 1 L’autorizzazione è rilasciata se il fabbricante, il suo rappresentante stabilito in
 
-Svizzera o chi immette in commercio prova che il prodotto15 è conforme ai requisiti
+Svizzera o chi immette in commercio prova che il prodotto17 è conforme ai requisiti
 definiti dall’articolo 4 o 9.
 2 La domanda d’autorizzazione deve contenere:
 
@@ -309,7 +312,7 @@ principali;
 
 c.
 
-la prova della compatibilità elettromagnetica secondo le disposizioni dell’ordinanza del 9 aprile 199716 sulla compatibilità elettromagnetica;
+la prova della compatibilità elettromagnetica secondo le disposizioni dell’ordinanza del 9 aprile 199718 sulla compatibilità elettromagnetica;
 
 d.
 
@@ -328,7 +331,7 @@ Laboratori di prova e organismi di valutazione della conformità
 rapporti e certificati devono:
 a.
 
-essere accreditati conformemente all’ordinanza del 17 giugno 199617 sull’accreditamento e sulla designazione;
+essere accreditati conformemente all’ordinanza del 17 giugno 199619 sull’accreditamento e sulla designazione;
 
 b.
 
@@ -344,17 +347,16 @@ essere autorizzati in altro modo dal diritto svizzero.
 nel capoverso 1, deve dimostrare con verosimiglianza che le procedure applicate e le
 qualifiche di tale organismo sono conformi ai requisiti svizzeri (art. 18 cpv. 2
 LOTC).
-14
-15
 
 16
 17
+18
+19
 
-Nuova espressione giusta l’art. 19 n. 2 dell’O del 2 feb. 2000 sulla procedura
-d’approvazione dei piani (RS 734.25).
-Nuova espressione giusta l’art. 19 n. 2 dell’O del 2 feb. 2000 sulla procedura
-d’approvazione dei piani (RS 734.25). Di detta modificazione è stato tenuto conto in tutto
-il presente testo.
+Nuova espr. giusta l’art. 19 n. 2 dell’O del 2 feb. 2000 sulla procedura d’approvazione dei
+piani (RU 2000 734).
+Nuova espr. giusta l’art. 19 n. 2 dell’O del 2 feb. 2000 sulla procedura d’approvazione dei
+piani (RU 2000 734). Di detta modifica è stato tenuto conto in tutto il presente testo.
 [RU 1997 1008 , 2000 762 I n. 6 3012 art. 34 cpv. 3. RU 2009 6243]. Ora: O del 18 nov.
 2009 (RS 734.5).
 RS 946.512
@@ -384,7 +386,7 @@ Contrassegno di sicurezza
 
 1 Il contrassegno di sicurezza facoltativo ha la forma seguente:
 
-. c = 1,3
+. c  1,3
 d
 
 2 Se tecnicamente non è possibile apporre il contrassegno di cui al capoverso 1, l’or-
@@ -421,7 +423,7 @@ Prodotti elettrici a bassa tensione
 
 734.26
 
-Capitolo 5: Controllo a posteriori
+Capitolo 5: Sorveglianza del mercato20
 Art. 19
 
 Principio
@@ -440,10 +442,11 @@ Art. 20
 
 Competenze dell’organo di controllo
 
-1 Nell’ambito dei controlli a posteriori, l’organo di controllo può esigere la docu-
+1 Nell’ambito della sorveglianza del mercato, l’organo di controllo può esigere la
 
-mentazione e le informazioni necessarie per provare la conformità, prelevare campioni e far effettuare esami nonché penetrare nei locali commerciali durante le ore di
-lavoro usuali.
+documentazione e le informazioni necessarie per provare la conformità, prelevare
+campioni e far effettuare esami nonché accedere ai locali commerciali durante il
+normale orario di lavoro.21
 2 Se chi immette in commercio non fornisce o fornisce solo parzialmente la docu-
 
 mentazione richiesta entro il termine stabilito dall’organo di controllo, quest’ultimo
@@ -466,35 +469,41 @@ in commercio.
 5 Prima di ordinare una verifica, l’organo di controllo dà la possibilità di esprimersi
 
 alla persona che immette in commercio. Un prodotto a bassa tensione scelto dall’organo di controllo va messo gratuitamente a disposizione di quest’ultimo per la verifica.
+
+20
+21
+
+Nuovo testo giusta il n. I 1 dell'O dell'11 giu. 2010 che adegua le ordinanze settoriali in
+materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
+Nuovo testo giusta il n. I 1 dell'O dell'11 giu. 2010 che adegua le ordinanze settoriali in
+materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
+
+7
+
+734.26
 Art. 21
+
+Energia
 
 Provvedimenti
 
 1 Se dal controllo o dalla verifica risulta che le prescrizioni della presente ordinanza
 
-sono state violate, l’organo di controllo ordina adeguati provvedimenti.
-2 Se necessario per proteggere la sicurezza, l’organo di controllo può vietarne l’ulte-
-
-riore immissione in commercio, disporne il ritiro, il sequestro o la confisca e pubblicare i provvedimenti adottati.
-
-7
-
-734.26
-
-Energia
-
+sono state violate, l’organo di controllo dispone provvedimenti secondo l’articolo 10
+capoversi 2–5 LSPro.22
+2 ... 23
 3 L’organo di controllo ha la competenza di accordare assistenza amministrativa
 
 internazionale conformemente all’articolo 22 LOTC.
 
-Capitolo 6: Emolumenti e disposizioni penali18
+Capitolo 6: Emolumenti e disposizioni penali24
 Art. 22
 
 Emolumenti
 
 Per le sue decisioni relative al controllo dei prodotti a bassa tensione, l’organo di
 controllo riscuote un emolumento secondo le disposizioni del regolamento applicabile. Quest’ultimo è applicabile per analogia ai contrassegni di sicurezza facoltativi.
-Art. 2319
+Art. 2325
 Art. 24
 
 Disposizioni penali
@@ -503,65 +512,46 @@ Chiunque, intenzionalmente o per negligenza, utilizzi il contrassegno di sicurez
 facoltativo senza autorizzazione, è punito secondo l’articolo 55 LIE.
 
 Capitolo 7: Disposizioni finali
-Art. 2520
+Art. 2526
 Art. 26
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 1997.
 
-18
-19
-20
+22
+23
+24
+25
+26
 
 8
 
+Nuovo testo giusta il n. I 1 dell'O dell'11 giu. 2010 che adegua le ordinanze settoriali in
+materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
+Abrogato dal n. I 1 dell'O dell'11 giu. 2010 che adegua le ordinanze settoriali in materia di
+sicurezza dei prodotti, con effetto dal 1° lug. 2010 (RU 2010 2749).
 Nuovo testo giusta il n. I 3 dell’O del 2 feb. 2000 (RU 2000 762).
 Abrogato dal n. I 3 dell’O del 2 feb. 2000 (RU 2000 762).
 Abrogato dal n. IV 23 dell'O del 22 ago. 2007 concernente l'aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
-734.26
-
 Prodotti elettrici a bassa tensione
 
+734.26
 Allegato
 
 Abrogazione e modifica del diritto vigente
-1. L’ordinanza del 7 dicembre 199221 sui prodotti elettrici
-a bassa tensione è abrogata.
-2. L’ordinanza del 30 marzo 199422 sulla corrente debole
-è modificata come segue:
-Art. 2 lett. d
-...
+1. L’ordinanza del 7 dicembre 199227 sui prodotti elettrici a bassa tensione è
+abrogata.
+2. a 5.
+...28
 
-3. L’ordinanza del 30 marzo 199423 sulla corrente forte
-è modificata come segue:
-Art. 2 lett. d
-...
-
-4. L’ordinanza del 26 giugno 199124 sulla procedura d’approvazione
-dei progetti d’impianti a corrente forte è modificata come segue:
-Art. 1 cpv. 2 lett. b
-...
-
-5. L’ordinanza del 5 dicembre 199425 sulle installazioni elettriche
-delle ferrovie è modificata come segue:
-Art. 2 lett. h
-...
-
-21
-22
-23
-24
-25
+27
+28
 
 [RU 1992 2504]
-RS 734.1. La modifica qui appresso è inserita nel testo menzionato.
-RS 734.2. La modifica qui appresso è inserita nel testo menzionato.
-[RU 1991 1476, 1992 2499 art. 15 n. 2, 1997 1016 all. n. 4, 1998 54 all. n. 3,
-1999 704 II 19 754 all. n. 2. RU 2000 734 art. 18]
-RS 734.42. La modifica qui appresso è inserita nel testo menzionato.
+Le modifiche possono essere consultate alla RU 1997 1016.
 
 9
 
