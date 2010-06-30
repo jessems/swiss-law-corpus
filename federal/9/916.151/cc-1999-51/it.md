@@ -4,8 +4,8 @@ sr: "916.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/51"
 title: "Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione del materiale vegetale di moltiplicazione (Ordinanza sul materiale di moltiplicazione)"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20090101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ del materiale vegetale di moltiplicazione
 
 916.151
 
-(Ordinanza sulle sementi)
-del 7 dicembre 1998 (Stato 1° gennaio 2009)
+(Ordinanza sul materiale di moltiplicazione)1
+del 7 dicembre 1998 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 148a capoverso 3, 159a, 160 capoversi 1–5, 161, 162, 164 e 177
-della legge del 29 aprile 19981 sull’agricoltura (LAgr);
-visto l’articolo 17 della legge del 21 marzo 20032 sull’ingegneria genetica (LIG),3
+della legge del 29 aprile 19982 sull’agricoltura (LAgr);
+visto l’articolo 17 della legge del 21 marzo 20033 sull’ingegneria genetica (LIG),4
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -29,20 +29,21 @@ Art. 1
 
 Campo di applicazione
 
-1 Salvo disposizione contraria, la presente ordinanza disciplina la produzione e la
+1 Salvo disposizione contraria, la presente ordinanza disciplina la produzione a titolo
 
-commercializzazione del materiale vegetale di moltiplicazione (materiale):
+professionale e la commercializzazione del materiale vegetale di moltiplicazione
+(materiale) per l’utilizzazione a titolo professionale:
 a.
 
-per uso agricolo;
+nell’agricoltura;
 
 b.
 
-per le piante foraggere per uso non agricolo;
+di piante foraggere per uso non agricolo;
 
 c.
 
-per le piante ornamentali.4
+di piante ornamentali.5
 
 2 Essa non si applica al materiale destinato esclusivamente all’esportazione in Stati
 
@@ -54,41 +55,40 @@ a. Materiale vegetale di moltiplicazione, commercializzazione,
 produzione
 
 Ai sensi della presente ordinanza, si intende per:
+
+RU 1999 420
+1
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+2
+RS 910.1
+3
+RS 814.91
+4
+Nuovo testo giusta il n. I 5 dell’O del 19 nov. 2003 concernente la modifica di ordinanze
+in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
+(RU 2003 4793).
+5
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+
+1
+
+916.151
 a.
+
+Agricoltura
 
 materiale vegetale di moltiplicazione: le sementi, le piante, le marze per
 innesto, gli innesti e tutte le altre parti di pianta, incluso il materiale ottenuto
 mediante riproduzione in vitro, destinati a essere moltiplicati, seminati, piantati o ripiantati;
 
-RU 1999 420
-1
-RS 910.1
-2
-RS 814.91
-3
-Nuovo testo giusta il n. I 5 dell’O del 19 nov. 2003 concernente la modifica di ordinanze
-in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
-(RU 2003 4793).
-4
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 943).
-
-1
-
-916.151
-
-Agricoltura
-
-b.
-
-commercializzazione: la cessione a titolo oneroso o gratuito nonché
-l’importazione di materiale;
-
-c.
-
-produzione: la lavorazione professionale, compreso il confezionamento professionale, ad eccezione del confezionamento in un’azienda agricola della
-produzione destinata all’uso proprio;
-
+b.6 commercializzazione: la vendita, la conservazione a fini di vendita, l’offerta
+per la vendita e qualsiasi cessione, fornitura o trasferimento di materiale a
+terzi, con o senza compenso;
+c.7 produzione: la lavorazione, compreso il confezionamento, ad eccezione del
+confezionamento in un’azienda agricola della produzione destinata all’uso
+proprio;
 d.
 
 partita: una quantità omogenea di materiale che costituisce un’unità in vista
@@ -103,6 +103,9 @@ Art. 3
 b. Varietà
 
 Ai sensi della presente ordinanza, si intende per:
+
+6
+7
 
 2
 
@@ -134,6 +137,15 @@ d.
 
 varietà sufficientemente omogenea: una varietà le cui piante, salvo rare aberrazioni, sono simili o geneticamente identiche per tutte le caratteristiche pertinenti, tenuto conto delle peculiarità del loro sistema di riproduzione;
 
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+
+916.151
+
+O sulle sementi
+
 e.
 
 varietà stabile: una varietà che rimane conforme alla definizione delle sue
@@ -147,15 +159,8 @@ varietà nota: una varietà che:
 2. è ammessa in un catalogo nazionale di un altro Paese o in un catalogo
 internazionale o per la quale è in corso una procedura di ammissione,
 nella misura in cui esista con tale Paese o con l’organizzazione internazionale un accordo di riconoscimento reciproco delle disposizioni
-
-916.151
-
-O sulle sementi
-
-3.
-
 relative all’ammissione delle varietà in vista della loro commercializzazione o delle disposizioni relative alla protezione delle novità vegetali,
-è stata ammessa nel catalogo delle varietà, in un catalogo di un altro
+3. è stata ammessa nel catalogo delle varietà, in un catalogo di un altro
 Paese o in un catalogo internazionale di cui al numero 2.
 
 Sezione 2: Catalogo ed elenco delle varietà
@@ -197,11 +202,22 @@ momento;
 d.
 
 la designazione delle varietà adempie le esigenze di cui all’articolo 6 della
-legge del 20 marzo 19755 sulla protezione delle novità vegetali.
+legge del 20 marzo 19758 sulla protezione delle novità vegetali.
 
 2 Il Dipartimento può prevedere deroghe alle condizioni di ammissione segnata-
 
 mente per:
+
+8
+
+RS 232.16
+
+3
+
+916.151
+
+Agricoltura
+
 a.
 
 le varietà destinate esclusivamente alla commercializzazione all’estero, fatte
@@ -219,22 +235,8 @@ d.
 
 le componenti di varietà e i miscugli di linee;
 
-e.6 le varietà di graminacee da foraggio destinate esclusivamente ad uso non
+e.9 le varietà di graminacee da foraggio destinate esclusivamente ad uso non
 agricolo.
-
-5
-6
-
-RS 232.16
-Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 943).
-
-3
-
-916.151
-
-Agricoltura
-
 3 Esso può stabilire condizioni specifiche relative al valore agronomico e di utilizza-
 
 zione; per determinate specie può fissare condizioni supplementari a quelle di cui nel
@@ -256,9 +258,9 @@ varietà conforme alla descrizione depositata all’atto dell’ammissione.
 praticato è parificato a quello esistente in Svizzera.
 Art. 7
 
-Durata dell’ammissione
+Durata dell’ammissione nel catalogo delle varietà10
 
-1 Una varietà è ammessa per una durata di dieci anni.
+1 Una varietà è ammessa per dieci anni nel catalogo delle varietà.11
 2 L’ammissione di una varietà può essere rinnovata per periodi di dieci anni nella
 
 misura in cui siano sempre adempiute le condizioni relative alla distinzione, alla stabilità e all’omogeneità.
@@ -272,8 +274,24 @@ Stralcio dal catalogo delle varietà
 Una varietà può essere stralciata dal catalogo:
 a.
 
+9
+10
+11
+
+4
+
 se le disposizioni della presente ordinanza o quelle emanate in virtù della
 stessa non sono rispettate;
+
+Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 943).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+
+916.151
+
+O sulle sementi
 
 b.
 
@@ -284,21 +302,8 @@ c.
 
 su domanda del costitutore o del suo rappresentante, salvo se rimane garantita una selezione per la conservazione;
 
-d.7 se la varietà produce effetti collaterali inaccettabili per le persone, gli animali o l’ambiente;
-e.8 se le condizioni per l’applicazione delle misure preventive secondo l’articolo 148a capoverso 1 LAgr sono adempiute.
-
-7
-8
-
-4
-
-Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4921).
-Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4921).
-
-916.151
-
-O sulle sementi
-
+d.12 se la varietà produce effetti collaterali inaccettabili per le persone, gli animali o l’ambiente;
+e.13 se le condizioni per l’applicazione delle misure preventive secondo l’articolo 148a capoverso 1 LAgr sono adempiute.
 Art. 9
 
 Elenco delle varietà
@@ -313,13 +318,13 @@ nell’elenco nonché il diritto di accesso ai documenti.
 
 3 L’Ufficio federale è competente di emanare elenchi delle varietà.
 
-Art. 9a9
+Art. 9a14
 
 Varietà geneticamente modificate
 
 1 Il materiale di una varietà geneticamente modificata può essere commercializzato
 
-soltanto se la varietà è autorizzata.10
+soltanto se la varietà è autorizzata.15
 2 Se per la coltivazione viene utilizzata una varietà geneticamente modificata, anche
 
 le varietà da essa risultanti sono considerate geneticamente modificate, tranne nei
@@ -329,53 +334,51 @@ casi in cui è provato che la modificazione genetica non vi è più contenuta.
 geneticamente modificata, è necessaria una nuova autorizzazione.
 4 Il materiale di piante geneticamente modificate che non deve essere commercializ-
 
-zato come varietà necessita parimenti di un’autorizzazione.11
-Art. 9b12
+zato come varietà necessita parimenti di un’autorizzazione.16
+Art. 9b17
 
 Procedura d’autorizzazione per le varietà geneticamente
 modificate
 
 1 Le domande d’autorizzazione per le varietà geneticamente modificate devono
 essere presentate all’Ufficio federale.
-2 Oltre alle esigenze poste dalla presente ordinanza, i documenti relativi alla domanda devono soddisfare anche le esigenze di cui all’articolo 28 dell’ordinanza del
-10 settembre 200813 sull’emissione deliberata nell’ambiente (OEDA).14
-3 L’Ufficio federale dirige e coordina la procedura d’autorizzazione tenuto conto
 
-dell’OEDA. Effettua gli esperimenti in pieno campo eventualmente necessari per il
-rilascio dell’autorizzazione soltanto se questi adempiono le esigenze dell’OEDA.15
-4 L’Ufficio federale rilascia l’autorizzazione per la messa in commercio soltanto se:
-
-a.
-
-9
-10
-11
 12
 13
 14
 15
+16
+17
 
-sono soddisfatte le esigenze poste dalla presente ordinanza e da quella
-sull’emissione deliberata nell’ambiente;
-
+Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4921).
+Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4921).
 Introdotto dal n. 3 dell’all. 5 all’O del 25 ago. 1999 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° nov. 1999 [RU 1999 2748].
+nell’ambiente, in vigore dal 1° nov. 1999 (RU 1999 2748).
 Nuovo testo giusta il n. I dell’O del 5 giu. 2000 (RU 2000 1646).
 Nuovo testo giusta il n. I dell’O del 5 giu. 2000 (RU 2000 1646).
 Introdotto dal n. 3 dell’all. 5 all’O del 25 ago. 1999 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° nov. 1999 [RU 1999 2748].
-RS 814.911
-Nuovo testo giusta il n. 10 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
-Nuovo testo giusta il n. 10 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+nell’ambiente, in vigore dal 1° nov. 1999 (RU 1999 2748).
 
 5
 
 916.151
-b.
 
 Agricoltura
+
+2 Oltre alle esigenze poste dalla presente ordinanza, i documenti relativi alla domanda devono soddisfare anche le esigenze di cui all’articolo 28 dell’ordinanza del
+10 settembre 200818 sull’emissione deliberata nell’ambiente (OEDA).19
+3 L’Ufficio federale dirige e coordina la procedura d’autorizzazione tenuto conto
+
+dell’OEDA. Effettua gli esperimenti in pieno campo eventualmente necessari per il
+rilascio dell’autorizzazione soltanto se questi adempiono le esigenze dell’OEDA.20
+4 L’Ufficio federale rilascia l’autorizzazione per la messa in commercio soltanto se:
+
+a.
+
+sono soddisfatte le esigenze poste dalla presente ordinanza e da quella
+sull’emissione deliberata nell’ambiente;
+
+b.
 
 la messa in commercio della varietà è stata autorizzata dalle autorità competenti anche come derrata alimentare o alimento per animali.
 
@@ -383,11 +386,11 @@ la messa in commercio della varietà è stata autorizzata dalle autorità compet
 
 le condizioni di cui all’articolo 148a capoverso 1 LAgr sono adempiute,
 l’Ufficio federale può rifiutare l’autorizzazione, vincolarla a oneri o a condizioni
-oppure ritirarla per una varietà geneticamente modificata già in commercio.16
+oppure ritirarla per una varietà geneticamente modificata già in commercio.21
 
 Sezione 3:
 Certificazione, produzione, commercializzazione e divieto di
-utilizzazione17
+utilizzazione22
 Art. 10
 
 Categorie di materiale
@@ -425,6 +428,28 @@ materiale certificato in senso lato (s.l.).
 
 cializzazione a talune categorie.
 4 Per determinate specie, esso può definire il materiale di prebase mediante sinonimi.
+
+18
+19
+20
+21
+22
+
+6
+
+RS 814.911
+Nuovo testo giusta il n. 10 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+Nuovo testo giusta il n. 10 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4921).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4921).
+
+916.151
+
+O sulle sementi
+
 5 Il Dipartimento disciplina le esigenze specifiche che devono adempiere le diffe-
 
 renti categorie.
@@ -433,11 +458,6 @@ Art. 11
 Certificazione del materiale
 
 1 Può essere certificato (s.l.) solo:
-
-16
-17
-
-6
 
 a.
 
@@ -452,25 +472,18 @@ c.
 il materiale derivante direttamente da un materiale di categoria superiore
 secondo le norme di filiazione specifiche della specie;
 
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4921).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4921).
+d.23 il materiale proveniente da colture di moltiplicazione che adempiono le esigenze di produzione;
+e.24 il materiale che adempie le esigenze in materia di composizione applicabili
+alla propria categoria.
+1bis Il Dipartimento può prevedere che il materiale di varietà ammesse o annunciate
 
-916.151
+per l’ammissione in un catalogo estero o internazionale oppure in un elenco estero o
+internazionale possa essere certificato (s.l.), se le disposizioni per l’ammissione delle
+varietà in un simile catalogo o in un simile elenco sono equivalenti alle disposizioni
+della presente ordinanza e delle prescrizioni legali emanate in virtù della stessa.25
+2 Esso stabilisce le norme specifiche di filiazione e le esigenze che devono adem-
 
-O sulle sementi
-
-d.
-
-il materiale proveniente da particelle che adempiono le esigenze di produzione;
-
-e.
-
-il materiale che adempie le esigenze applicabili alla propria categoria.
-
-2 Il Dipartimento stabilisce le norme specifiche di filiazione e le esigenze che devo-
-
-no adempiere le particelle e le partite di materiale.
+piere le colture di moltiplicazione e le partite di materiale.26
 3 Esso disciplina la procedura applicabile alla certificazione delle partite di mate-
 
 riale.
@@ -489,7 +502,25 @@ dispone del personale e dell’attrezzatura che garantiscono una qualità di lav
 la procedura di riconoscimento.
 4 Esso stabilisce le condizioni che regolano la produzione di miscugli.
 
+23
+24
+25
+26
+
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+Introdotto dal n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2327).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+
+7
+
+916.151
 Art. 13
+
+Agricoltura
 
 Produzione di materiale non certificato (s.l.)
 
@@ -506,21 +537,23 @@ Condizioni per la commercializzazione
 
 1 Il materiale può essere commercializzato se:
 
-a.
-
-adempie le esigenze fissate per le relative categorie;
-
+a.27 adempie le esigenze fissate per la relativa specie e categoria;
 b.
 
 adempie le esigenze della legislazione in materia di protezione dei vegetali;
 
-c.
+c.28
 
 la sua varietà figura in un catalogo delle varietà, se tale catalogo esiste per la
 specie in questione o, se si tratta di specie per le quali è allestito un elenco
-delle varietà, essa figura nel suddetto elenco per quanto si tratti di materiale
-certificato (s.l.) prodotto in Svizzera.
+delle varietà, essa figura in tale elenco.
 
+1bis Il Dipartimento può prevedere che il materiale di varietà ammesse o annunciate
+
+per l’ammissione in un catalogo estero o internazionale oppure in un elenco estero o
+internazionale possa essere commercializzato, se le disposizioni per l’ammissione
+delle varietà in un simile catalogo o in un simile elenco sono equivalenti alle disposizioni della presente ordinanza e delle prescrizioni legali emanate in virtù della
+stessa.29
 2 Il Dipartimento può prevedere deroghe per la conservazione e l’utilizzazione delle
 
 risorse fitogenetiche per l’alimentazione e l’agricoltura, per le varietà sperimentali,
@@ -528,13 +561,6 @@ per la ricerca o per determinati casi di importanza minore.
 3 In caso di difficoltà temporanee di approvvigionamento generale, l’Ufficio federale
 può autorizzare la commercializzazione di materiale ausiliario che non corrisponde
 interamente alle esigenze.
-
-7
-
-916.151
-
-Agricoltura
-
 4 Il materiale può essere commercializzato solo se imballato e caratterizzato confor-
 
 memente alle esigenze fissate nell’articolo 17.
@@ -542,7 +568,24 @@ memente alle esigenze fissate nell’articolo 17.
 
 di una varietà può essere commercializzato dopo che è scaduta la sua ammissione
 nel catalogo delle varietà.
-Art. 14a18
+
+27
+28
+29
+
+8
+
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+Introdotto dal n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2327).
+
+916.151
+
+O sulle sementi
+
+Art. 14a30
 
 Presenza d’impurità costituite da organismi geneticamente
 modificati
@@ -561,56 +604,59 @@ di impurità costituite da organismi geneticamente modificati non autorizzati.
 3 Una partita di materiale che contiene meno dello 0,5 per cento di materiale prove-
 
 niente da una varietà geneticamente modificata non autorizzata e la cui compatibilità
-con l’ambiente è stata constatata secondo l’OEDA19 o in una procedura estera equivalente in condizioni paragonabili può essere commercializzata senza autorizzazione
-conformemente all’articolo 9a, se:20
-a.21 gli organismi geneticamente modificati sono autorizzati in virtù dell’articolo
-22 dell’ordinanza del 23 novembre 200522 sulle derrate alimentari e sugli
+con l’ambiente è stata constatata secondo l’OEDA31 o in una procedura estera equivalente in condizioni paragonabili può essere commercializzata senza autorizzazione
+conformemente all’articolo 9a, se:32
+a.33 gli organismi geneticamente modificati sono autorizzati in virtù dell’articolo
+22 dell’ordinanza del 23 novembre 200534 sulle derrate alimentari e sugli
 oggetti d’uso, quando la varietà in questione è destinata alla fabbricazione di
 generi alimentari, additivi o ausiliari tecnologici ai sensi di detta ordinanza o
 di prodotti che servono a fabbricarne; o
-
-18
-19
-20
-21
-22
-23
-
-8
-
 b.
 
 gli organismi geneticamente modificati figurano sulla lista degli alimenti per
 animali OGM, prevista nell’articolo 6 capoverso 1 dell’ordinanza del
-26 maggio 199923 concernente la produzione e la messa in commercio degli
+26 maggio 199935 concernente la produzione e la messa in commercio degli
 alimenti per animali, quando la varietà in questione è destinata alla fabbricazione di prodotti di base o di alimenti semplici ai sensi di detta ordinanza, o
 
 c.
 
 la varietà in questione è destinata soltanto alla fabbricazione di materia prima rinnovabile o è utilizzata soltanto nell’orticoltura produttrice.
 
-Introdotto dal n. I dell’O del 5 giu. 2000 (RU 2000 1646).
-RS 814.911
-Nuovo testo giusta il n. 10 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
-Nuovo testo giusta il n. 10 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
-RS 817.02
-RS 916.307
-
-916.151
-
-O sulle sementi
-
 4 Previa
 
 approvazione da parte dell’Ufficio federale dell'ambiente (UFAM) e
 dell’Ufficio federale della sanità pubblica, l’Ufficio federale pubblica una lista degli
-organismi geneticamente modificati che soddisfano le esigenze di cui al capoverso 3.24
+organismi geneticamente modificati che soddisfano le esigenze di cui al capoverso 3.36
 
 5 Se, per una determinata specie, la norma di purezza varietale minima è superiore al
 
 99,5 per cento, la tolleranza è ridotta corrispondentemente.
+30
+31
+32
+33
+34
+35
+36
+
+Introdotto dal n. I dell’O del 5 giu. 2000 (RU 2000 1646).
+RS 814.911
+Nuovo testo giusta il n. 10 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+Nuovo testo giusta il n. 10 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+RS 817.02
+RS 916.307
+Nuovo testo giusta il n. I 5 dell’O del 19 nov. 2003 concernente la modifica di ordinanze
+in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
+(RU 2003 4793).
+
+9
+
+916.151
+
+Agricoltura
+
 6 L’Ufficio federale può definire i metodi di analisi per il controllo della percentuale
 
 del materiale geneticamente modificato.
@@ -621,60 +667,65 @@ umano, l’Ufficio federale, previa approvazione dell’UFAM, annulla la tollera
 questo organismo.
 Art. 15
 
-Commercializzazione di materiale prodotto all’estero
+Importazione di materiale prodotto all’estero37
 
-1 Il materiale prodotto all’estero può essere commercializzato in Svizzera se:
+1 Il materiale prodotto all’estero può essere importato in Svizzera se: 38
 
 a.
 
 le esigenze del Paese d’origine relative alla produzione e alla commercializzazione sono parificate a quelle definite nella presente ordinanza e nelle
 disposizioni emanate in virtù della stessa;
 
-b.
-
-la varietà è ammessa nel catalogo delle varietà.
-
+b.39 la varietà è ammessa nel catalogo delle varietà o nell’elenco delle varietà;
+c.40 si tratta di una deroga in virtù dell’articolo 14 capoverso 2.
 2 L’Ufficio federale tiene un elenco dei Paesi le cui esigenze sono parificate a quelle
 
 definite nel capoverso 1 lettera a.
 3 Per alcune specie il Dipartimento può autorizzare la commercializzazione di mate-
 
 riali di varietà ammesse in un catalogo di un altro Paese o in un catalogo internazionale, qualora le disposizioni sull’ammissione delle varietà in un tale catalogo siano
-equivalenti alle disposizioni della presente ordinanza.25
-4 Se le esigenze del Paese d’origine non adempiono le condizioni di cui al capo-
+equivalenti alle disposizioni della presente ordinanza.41
+3 Il Dipartimento può prevedere che il materiale di varietà ammesse o annunciate per
+l’ammissione in un catalogo estero o internazionale oppure in un elenco estero o
+internazionale possa essere importato, se le disposizioni per l’ammissione delle
+varietà in un simile catalogo o in un simile elenco sono equivalenti alle disposizioni
+della presente ordinanza e delle prescrizioni legali emanate in virtù della stessa.42
 
-verso 1 lettera a, il Dipartimento può sottoporre ad autorizzazione l’importazione di
-determinate categorie di materiale. L’Ufficio federale autorizza l’importazione di
-materiale, se questo adempie le esigenze della presente ordinanza e delle disposizioni emanate in virtù della stessa.
-Art. 16
+Art. 1643
 
-Obbligo di annunciarsi e di domandare il riconoscimento
+Obbligo di domandare il riconoscimento
 
-1 Chiunque
+Il Dipartimento può sottoporre all'obbligo del riconoscimento le aziende che commercializzano materiale di specie che hanno un’importanza particolare.
 
-commercializza materiale certificato (s.l.) deve annunciarsi presso
-l’Ufficio federale.
+37
+38
+39
+40
+41
+42
+43
 
-2 Il Dipartimento può sottoporre al riconoscimento le aziende che commercializzano
+10
 
-materiale di specie che hanno un’importanza particolare.
-
-24
-
-25
-
-Nuovo testo giusta il n. I 5 dell’O del 19 nov. 2003 concernente la modifica di ordinanze
-in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
-(RU 2003 4793).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+Introdotta dal n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2327).
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 943).
-
-9
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
 
 916.151
-Art. 17
 
-Agricoltura
+O sulle sementi
+
+Art. 17
 
 Imballaggio e caratterizzazione
 
@@ -688,7 +739,7 @@ commercializzato soltanto se munito di un’etichetta ufficiale o di un document
 fornitore.
 3 Ogni trattamento, chimico e di altro tipo, del materiale deve essere menzionato
 
-sull’etichetta ufficiale, su un’etichetta del fornitore o sull’imballaggio, conformemente alle disposizioni dell’ordinanza del 23 giugno 199926 sui prodotti fitosanitari.27
+sull’etichetta ufficiale, su un’etichetta del fornitore o sull’imballaggio, conformemente alle disposizioni dell’ordinanza del 23 giugno 199944 sui prodotti fitosanitari.45
 4 Le etichette degli imballaggi contenenti materiale ausiliario devono indicare che si
 
 tratta di materiale che risponde a requisiti minori.
@@ -696,14 +747,14 @@ tratta di materiale che risponde a requisiti minori.
 
 deve figurare l’indicazione «X geneticamente modificato». Tuttavia, per gli imballaggi di materiale contenente tracce involontarie di organismi geneticamente modificati i quali sono stati autorizzati o risultano omologati ai sensi dell’articolo 14a
 capoverso 3 tale indicazione non è necessaria, a condizione che la percentuale di
-dette tracce non superi lo 0,5 per cento.28
+dette tracce non superi lo 0,5 per cento.46
 5 L’imballaggio di materiale certificato (s.l.) deve essere chiuso in modo che, se
 
 aperto, il sistema di chiusura o l’etichetta ufficiale siano danneggiati.
 6 Il Dipartimento può imporre condizioni supplementari relative alla caratterizza-
 
 zione, all’imballaggio e alla relativa chiusura. Per determinate specie, esso può prevedere deroghe concernenti l’imballaggio e la relativa chiusura.
-Art. 17a29
+Art. 17a47
 
 Divieto di utilizzazione
 
@@ -712,31 +763,31 @@ l’autorizzazione per una varietà geneticamente modificata è rifiutata o riti
 l’Ufficio federale può emanare un divieto immediato di utilizzazione per la varietà
 interessata se gli effetti collaterali possono avere gravi conseguenze.
 
-26
-27
-28
+44
+45
+46
 
-29
-
-10
+47
 
 [RU 1999 2045 2748 all. 5 n. 4, 2003 4793 n. I 6 5421, 2004 627 4089, 2005 81.
-RU 2005 3035 art. 68]. Vedi ora l’O del 18 mag. 2005 (RS 916.161).
+RU 2005 3035 art. 68]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
 Nuovo testo giusta l’all. 2 n. 7 dell’O del 23 giu. 1999 sui prodotti fitosanitari,
-in vigore dal 1° ago. 1999 [RU 1999 2045].
+in vigore dal 1° ago. 1999 (RU 1999 2045).
 Introdotto dal n. 3 dell’all. 5 all’O del 25 ago. 1999 sull’emissione deliberata
-nell’ambiente [RU 1999 2748]. Nuovo testo giusta il n. I 5 dell’O del 19 nov. 2003
+nell’ambiente (RU 1999 2748). Nuovo testo giusta il n. I 5 dell’O del 19 nov. 2003
 concernente la modifica di ordinanze in relazione con la legge sull’ingegneria genetica,
 in vigore dal 1° gen. 2004 (RU 2003 4793).
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4921).
 
+11
+
 916.151
 
-O sulle sementi
+Agricoltura
 
 Sezione 4: …
-Art. 1830
-Art. 18a31
+Art. 1848
+Art. 18a49
 
 Sezione 5: Statistica e procedura di opposizione
 Art. 19
@@ -776,19 +827,19 @@ assisterlo nei suoi compiti di controllo.
 
 ressate che lo consigliano nell’esecuzione della presente ordinanza e delle disposizioni emanate in virtù della stessa.
 
-30
-31
+48
+49
+
+12
 
 Abrogato dal n. II dell’O del 25 giu. 2008, con effetto dal 1° gen. 2009 (RU 2008 3809).
 Introdotto dal n. I 5 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in
 relazione con la legge sull’ingegneria genetica (RU 2003 4793). Abrogato dal n. II dell’O
 del 25 giu. 2008, con effetto dal 1° gen. 2009 (RU 2008 3809).
 
-11
-
 916.151
 
-Agricoltura
+O sulle sementi
 
 4 Esso può prelevare, far prelevare o esigere campioni e analizzarli o farli analizzare
 
@@ -796,18 +847,16 @@ a spese delle aziende che fanno certificare, producono o commercializzano il mat
 5 Esso può delegare determinati compiti di sua competenza ad organi indipendenti di
 
 controllo. Questi possono riscuotere tasse adeguate che coprano le loro spese.
-Art. 2332
-Art. 23a33
+Art. 2350
+Art. 23a51
 Art. 24
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-32
-33
-
-12
+50
+51
 
 Abrogato dal n. IV 68 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
@@ -815,3 +864,11 @@ Introdotto dal n. I 5 dell’O del 19 nov. 2003 concernente la modifica di ordin
 relazione con la legge sull’ingegneria genetica (RU 2003 4793). Abrogato dal n. IV 68
 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale,
 con effetto dal 1° gen. 2008 (RU 2007 4477).
+
+13
+
+916.151
+
+14
+
+Agricoltura
