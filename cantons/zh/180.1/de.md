@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "180.1"
 title: "Kirchengesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/180.1-067.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/180.1-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23504"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -125,7 +125,7 @@ Die kantonalen kirchlichen Körperschaften sorgen mit einem Finanzausgleich für
 
 <sup>3</sup> Jede Kirchgemeinde erlässt eine Kirchgemeindeordnung. Diese bedarf der Genehmigung durch den Kirchenrat beziehungsweise den Synodalrat.
 
-<sup>4</sup> Die Kirchgemeinden stehen unter der Aufsicht des Bezirksrates und des Regierungsrates, soweit sie staatliches Recht anwenden.
+<sup>4</sup> Die Kirchgemeinden stehen unter der Aufsicht des Bezirksrates und des Regierungsrates, soweit sie staatliches Recht unmittelbar anwenden.[^4]
 
 ###### § 12[^3] Kirchenpflege
 
@@ -141,7 +141,7 @@ Die kantonalen kirchlichen Körperschaften sorgen mit einem Finanzausgleich für
 
 <sup>2</sup> Vorbehalten bleiben jene Pfarrstellen, für welche die Kirchenordnungen ein besonderes Besetzungsverfahren vorsehen.
 
-<sup>3</sup> Zuständigkeit und Verfahren für die Wahl der Pfarrerinnen beziehungsweise Pfarrer richten sich nach dem Gesetz über die politischen Rechte.
+<sup>3</sup> Zuständigkeit und Verfahren für die Wahl der Pfarrerinnen bzw. Pfarrer richten sich nach dem Gesetz über die politischen Rechte vom 1. September 2003[^5]. Dieses Gesetz kommt unmittelbar zur Anwendung.[^4]
 
 <sup>4</sup> Die Wählbarkeitsvoraussetzungen sowie die Voraussetzungen für die Amtsausübung richten sich nach dem Recht der kantonalen kirchlichen Körperschaften beziehungsweise der Kirchen.
 
@@ -161,15 +161,15 @@ Die Pfarrerinnen und Pfarrer der anerkannten kirchlichen Körperschaften haben A
 
 ###### § 17[^3] Anwendung des Gemeindegesetzes
 
-Auf die Kirchgemeinden sind die Bestimmungen des Gemeindegesetzes[^4] sinngemäss anwendbar. Vorbehalten bleiben abweichende Bestimmungen dieses Gesetzes oder der Organisationsordnungen der kantonalen kirchlichen Körperschaften.
+Auf die Kirchgemeinden sind die Bestimmungen des Gemeindegesetzes[^6] sinngemäss anwendbar. Vorbehalten bleiben abweichende Bestimmungen dieses Gesetzes oder der Organisationsordnungen der kantonalen kirchlichen Körperschaften.
 
 ## C. Rechtsschutz
 
 ###### § 18[^3]
 
-<sup>1</sup> Anordnungen von kirchlichen Behörden sind bei den staatlichen Organen anfechtbar, soweit sie sich unmittelbar auf kantonales Recht stützen.
+<sup>1</sup> Anordnungen kirchlicher Organe sind bei den staatlichen Organen anfechtbar, soweit sie sich unmittelbar auf kantonales Recht stützen. Die Zuständigkeit der Rechtsmittelinstanz bestimmt sich durch sinngemässe Anwendung des kantonalen Verwaltungsverfahrensrechts.[^4]
 
-<sup>2</sup> Im Übrigen gewährleisten die kantonalen kirchlichen Körperschaften einen dem kantonalen Recht gleichwertigen Rechtsschutz. Soweit sie keine eigenen Bestimmungen erlassen, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^5] und den entsprechenden Bestimmungen des Gemeindegesetzes[^4].
+<sup>2</sup> Im Übrigen gewährleisten die kantonalen kirchlichen Körperschaften einen dem kantonalen Recht gleichwertigen Rechtsschutz. Soweit sie keine eigenen Bestimmungen erlassen, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^7] und den entsprechenden Bestimmungen des Gemeindegesetzes[^6].
 
 <sup>3</sup> Entscheide kirchlicher Behörden können letztinstanzlich an die Rekurskommission oder, sofern die Kirchenordnung dies nicht vorsieht, an das Verwaltungsgericht weitergezogen werden. Ausgenommen ist die gerichtliche Beurteilung kultischer Fragen. Bei Entscheiden mit vorwiegend politischem Charakter kann die Kirchenordnung den Weiterzug an die Rekurskommission oder das Verwaltungsgericht ausschliessen.
 
@@ -219,7 +219,7 @@ Auf die Kirchgemeinden sind die Bestimmungen des Gemeindegesetzes[^4] sinngemäs
 
 <sup>2</sup> Rekursentscheide des Regierungsrates können von den kantonalen kirchlichen Körperschaften mit Beschwerde beim Verwaltungsgericht angefochten werden.
 
-<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^5].
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^7].
 
 ###### § 24[^3] Ausführungsbestimmungen
 
@@ -229,7 +229,7 @@ Der Regierungsrat regelt in einer Verordnung die Einzelheiten zu den Kostenbeitr
 
 ###### § 25[^3]
 
-<sup>1</sup> Die Kirchgemeinden erheben von den Angehörigen ihrer Konfession und den juristischen Personen nach Massgabe des Steuergesetzes[^6] die Kirchensteuer.
+<sup>1</sup> Die Kirchgemeinden erheben von den Angehörigen ihrer Konfession und den juristischen Personen nach Massgabe des Steuergesetzes vom 8. Juni 1997[^8] die Kirchensteuer. Dieses Gesetz kommt unmittelbar zur Anwendung.[^4]
 
 <sup>2</sup> Die Erträge aus den Kirchensteuern der juristischen Personen dürfen nicht für kultische Zwecke verwendet werden. Über die Verwendung dieser Steuererträge legen die kantonalen kirchlichen Körperschaften gesamthaft Rechenschaft ab.
 
@@ -237,7 +237,7 @@ Der Regierungsrat regelt in einer Verordnung die Einzelheiten zu den Kostenbeitr
 
 ## C. Kirchliche Liegenschaften im Eigentum des Kantons
 
-###### § 26[^7]
+###### § 26[^9]
 
 <sup>1</sup> Das Grossmünster sowie die Klosterkirchen Kappel und Rheinau stehen im Eigentum des Kantons.
 
@@ -246,7 +246,7 @@ Der Regierungsrat regelt in einer Verordnung die Einzelheiten zu den Kostenbeitr
 - a. das Grossmünster und die Klosterkirche Kappel auf Grund von Verträgen zwischen dem Kanton und der Evangelisch-reformierten Landeskirche,
 - b. die Klosterkirche Rheinau auf Grund eines Vertrages zwischen dem Kanton und der Römisch-katholischen Körperschaft.
 
-<sup>3</sup> Der Rechtsschutz richtet sich nach § 82 lit. k des Verwaltungsrechtspflegegesetzes[^5].
+<sup>3</sup> Der Rechtsschutz richtet sich nach den §§ 81 ff. des Verwaltungsrechtspflegegesetzes[^7].[^4]
 
 # 4. Abschnitt: Schlussbestimmungen
 
@@ -278,7 +278,7 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 Bestehende Verträge zwischen den kirchlichen Körperschaften des öffentlichen Rechts und der Versicherungskasse für das Staatspersonal werden durch den Erlass dieses Gesetzes nicht berührt.
 
-###### § 32[^7] Übertragung kirchlicher Liegenschaften
+###### § 32[^9] Übertragung kirchlicher Liegenschaften
 
 <sup>1</sup> Pfarrliegenschaften und Kirchen, die sich im Eigentum des Kantons befinden, werden innert einer vom Regierungsrat zu bestimmenden Frist ins Eigentum der entsprechenden Kirchgemeinden übertragen.
 
@@ -294,24 +294,25 @@ Die Amtsdauer der von den Stimmberechtigten, vom Regierungsrat und vom Kirchenra
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Gemeindegesetz vom 6. Juni 1926[^4]: . . .[^8]
-- b. Das Gesetz über die politischen Rechte vom 1. September 2003[^9]: . . .[^8]
-- c. . . .[^10]
-- d. Das Gesetz über die Bezirksverwaltung vom 10. März 1985[^11]: . . .[^8]
-- e. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^5]: . . .[^8]
-- f. Das Steuergesetz vom 8. Juni 1997[^6]: . . .[^8]
-- g. Das Erbschafts- und Schenkungssteuergesetz vom 28. September 1986[^12]: . . .[^8]
+- a. Das Gemeindegesetz vom 6. Juni 1926[^6]: . . .[^10]
+- b. Das Gesetz über die politischen Rechte vom 1. September 2003[^5]: . . .[^10]
+- c. . . .[^11]
+- d. Das Gesetz über die Bezirksverwaltung vom 10. März 1985[^12]: . . .[^10]
+- e. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^7]: . . .[^10]
+- f. Das Steuergesetz vom 8. Juni 1997[^8]: . . .[^10]
+- g. Das Erbschafts- und Schenkungssteuergesetz vom 28. September 1986[^13]: . . .[^10]
 
 [^1]: OS 62, 482.
 [^2]: ABl 2006, 573.
 [^3]: Inkrafttreten: 1. Januar 2010 (OS 63, 152).
-[^4]: LS 131.1.
-[^5]: LS 175.2.
-[^6]: LS 631.1.
-[^7]: §§ 26 und 32 in Kraft seit 1. Januar 2008 (OS 62, 499).
-[^8]: Text siehe OS 62, 482.
-[^9]: LS 161.
-[^10]: Aufgehoben durch Finanzkontrollgesetz vom 30. Juni 2008 (OS 63, 543; ABl 2007, 2325). In Kraft seit 1. Januar 2009.
-[^11]: LS 173.1.
-[^12]: LS 632.1.
-[^13]: LS 171.1.
+[^4]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^5]: LS 161.
+[^6]: LS 131.1.
+[^7]: LS 175.2.
+[^8]: LS 631.1.
+[^9]: §§ 26 und 32 in Kraft seit 1. Januar 2008 (OS 62, 499).
+[^10]: Text siehe OS 62, 482.
+[^11]: Aufgehoben durch Finanzkontrollgesetz vom 30. Juni 2008 (OS 63, 543; ABl 2007, 2325). In Kraft seit 1. Januar 2009.
+[^12]: LS 173.1.
+[^13]: LS 632.1.
+[^14]: LS 171.1.
