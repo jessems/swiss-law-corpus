@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "935.100"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/74243/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/74244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14699"
 format: "pdf"
 ---
@@ -106,9 +106,9 @@ Betriebsführung von Bedeutung sind.
 
 Schaffhauser Rechtsbuch 1997
 
-935.100
-
 Gastgewerbegesetz
+
+935.100
 
 3
 Personen, welche um die Bewilligung für einen Dauerbetrieb ersuchen, haben ihre Eignung nachzuweisen durch Erfüllung einer
@@ -209,9 +209,9 @@ Betrieb persönlich. Für die Zeit befristeter Abwesenheit ist eine geeignete Pe
 2
 Der Bewilligungsinhaber oder die Bewilligungsinhaberin hat während der überwiegenden Dauer der Öffnungszeit im Betrieb anwesend zu sein und ist für Ruhe und Ordnung sowie für die EinhalSchaffhauser Rechtsbuch 1997
 
-935.100
-
 Gastgewerbegesetz
+
+935.100
 
 tung der gesetzlichen Vorschriften, auch durch seine bzw. ihre
 Stellvertretung und sein bzw. ihr Personal, verantwortlich.
@@ -225,6 +225,7 @@ Betrieben nicht über 22 Uhr hinaus aufhalten.
 2
 Die Abgabe von Alkohol an Jugendliche richtet sich nach Bundesrecht 1) .
 Art. 15
+1
 Die Abgabe alkoholhaltiger Getränke an offensichtlich Betrunkene Alkohol
 sowie an Alkohol- oder Drogenabhängige ist verboten.
 2
@@ -232,8 +233,6 @@ Untersagt sind auch das Verleiten zum Alkoholgenuss (Animieren) sowie die Abgabe
 und deren Abgabe und Genuss in alkoholfreien Betrieben.
 3
 Alkohol führende Betriebe haben eine Auswahl alkoholfreier Getränke nicht teurer anzubieten als das billigste alkoholhaltige Getränk in gleicher Menge.
-1
-
 Art. 16
 1
 Durch den Betrieb oder Anlass darf die Nachbarschaft in ihrem Lärmschutz
@@ -245,15 +244,14 @@ oder örtlich eingeschränkt oder mit betrieblichen Auflagen belegt
 werden. Vorbehalten bleibt der Bewilligungsentzug.
 Art. 17
 1
-Die Betriebe unterstehen der Aufsicht des Lebensmittelinspekto- Kontrollorgane
-rates und der zuständigen polizeilichen Organe von Kanton und
-Gemeinden.
+Die Betriebe unterstehen der Aufsicht des Interkantonalen Labors Kontrollorgane
+(Lebensmittelinspektorat) 5) und der zuständigen polizeilichen Organe von Kanton und Gemeinden.
 2
 Den amtlichen Kontrollorganen ist jederzeit Zugang zu den Betriebsräumen zu gewähren. Sie sind bei der Erfüllung ihrer Aufgaben zu unterstützen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+1/2011
 
 5
 
@@ -273,6 +271,7 @@ Gästekontrolle zu nehmen und täglich Berichte über Ankunft und
 Aufenthalt der Beherbergten zu verlangen.
 
 C.
+
 Wirtschaftsschluss
 
 6
@@ -311,11 +310,11 @@ Die Durchführung des Wirtschaftsschlusses wird durch die Vollziehungsverordnung
 
 Schaffhauser Rechtsbuch 1997
 
-935.100
-
 Gastgewerbegesetz
 
 III.
+
+935.100
 
 Kleinhandel mit alkoholhaltigen Getränken
 
@@ -420,9 +419,9 @@ werden.
 
 Schaffhauser Rechtsbuch 1997
 
-935.100
-
 Gastgewerbegesetz
+
+935.100
 
 Art. 29
 StrafbestimMit Busse bis zu 10'000 Franken wird bestraft
@@ -462,7 +461,7 @@ suche richten sich nach neuem Recht.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+1/2011
 
 9
 
@@ -495,6 +494,7 @@ Fussnoten:
 2)
 3)
 4)
+5)
 
 10
 
@@ -502,5 +502,7 @@ SR 680, Art. 41; SR 817.02, Art. 37a.
 Eingefügt durch G vom 13. Dezember 2004.
 In Kraft getreten am 1. Januar 2006 (Amtsblatt 2005, S. 1471).
 Amtsblatt 2005, S. 1451.
+Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
+2010 (Amtsblatt 2010, S. 726).
 
 Schaffhauser Rechtsbuch 1997
