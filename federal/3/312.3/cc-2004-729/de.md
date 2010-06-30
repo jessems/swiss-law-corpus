@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Verordnung vom 10. November 2004 über die Mitteilung kantonaler Strafentscheide"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20100101-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 312.3
 
 (Mitteilungsverordnung)
-vom 10. November 2004 (Stand am 1. Januar 2010)
+vom 10. November 2004 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 265 Absatz 1 des Bundesgesetzes vom 15. Juni 19341
@@ -140,7 +140,7 @@ Eidgenössische Institut für Geistiges Eigentum;
 Designgesetz vom 5. Oktober 2001 (SR 232.12): Einsendung an das Eidgenössische Institut für Geistiges Eigentum;
 
 Fassung gemäss Anhang 4 Ziff. II 12 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 SR 171.10
 SR 170.32
 Heute: das BG vom 16. Dez. 2005 über die Ausländerinnen und Ausländer
@@ -213,7 +213,8 @@ an das Bundesamt für Umwelt;
 27. Edelmetallkontrollgesetz vom 20. Juni 1933 (SR 941.31): Einsendung an die
 Eidgenössische Zollverwaltung;
 28. Sprengstoffgesetz vom 25. März 1977 (SR 941.41): Einsendung an das Bundesamt für Polizei;
-29. Bankengesetz vom 8. November 1934 (SR 952.0): Einsendung an die Eidgenössische Finanzmarktaufsicht13;
+28bis.13 Bundesgesetz vom 6. Oktober 1995 über die technischen Handelshemmnisse (SR 946.51): Einsendung an das Staatssekretariat für Wirtschaft.
+29. Bankengesetz vom 8. November 1934 (SR 952.0): Einsendung an die Eidgenössische Finanzmarktaufsicht14;
 30. Börsengesetz vom 24. März 1995 (SR 954.1): Einsendung an die Eidgenössische Finanzmarktaufsicht.
 Art. 4
 
@@ -229,13 +230,16 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 11
 12
 13
+14
 
 4
 
 Eingefügt durch Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
-(SR 221.302.3).
+(AS 2007 3989).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Eingefügt durch Anhang Ziff. 1 der V vom 19. Mai 2010 über das Inverkehrbringen von
+Produkten nach ausländischen Vorschriften, in Kraft seit 1. Juli 2010 (AS 2010 2631).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
@@ -243,7 +247,7 @@ wurde im ganzen Text vorgenommen.
 Mitteilungsverordnung
 
 312.3
-Anhang14
+Anhang15
 
 Übersicht über die Bestimmungen des Bundesrechts,
 welche die Mitteilungspflicht selbst begründen
@@ -299,10 +303,10 @@ Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002, Artikel 70 Absatz 2 (S
 14. Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung, Artikel 90 Absatz 2 AHVG (SR 831.10);
 15. Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung, Artikel 70
 in Verbindung mit Artikel 90 Absatz 2 AHVG (SR 831.20);
-14
+15
 
 Bereinigt gemäss Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
-(SR 221.302.3).
+(AS 2007 3989).
 
 5
 
@@ -311,7 +315,7 @@ Bereinigt gemäss Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug
 Bundesstrafprozess
 
 16. Bundesgesetz vom 19. März 1965 über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung, Artikel 16 Absatz 3 in Verbindung mit Artikel 90 Absatz 2 AHVG [AS 1965 537]15;
+Hinterlassenen- und Invalidenversicherung, Artikel 16 Absatz 3 in Verbindung mit Artikel 90 Absatz 2 AHVG [AS 1965 537]16;
 17. Erwerbsersatzgesetz vom 25. September 1952, Artikel 25 in Verbindung mit
 Artikel 90 Absatz 2 AHVG (SR 834.1);
 18. Bundesgesetz vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft, Artikel 23 in Verbindung mit Artikel 90 Absatz 2 AHVG (SR 836.1);
@@ -319,13 +323,13 @@ Artikel 90 Absatz 2 AHVG (SR 834.1);
 20. Jagdgesetz vom 20. Juni 1986, Artikel 22 Absatz 1 (SR 922.0);
 21. Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten, Artikel 52 Absatz 1 (SR 935.51);
 21bis. Revisionsaufsichtsgesetz vom 16. Dezember 2005, Artikel 24 (SR 221.302);
-22. Bundesgesetz vom 26. September 1958 über die Exportrisikogarantie, Artikel 16 Absatz 5 [AS 1959 391]16;
-23. Geldwäschereigesetz vom 10. Oktober 1997, Artikel 29 Absatz 217
+22. Bundesgesetz vom 26. September 1958 über die Exportrisikogarantie, Artikel 16 Absatz 5 [AS 1959 391]17;
+23. Geldwäschereigesetz vom 10. Oktober 1997, Artikel 29 Absatz 218
 (SR 955.0).
 
-15
 16
 17
+18
 
 6
 
