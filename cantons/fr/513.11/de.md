@@ -3,77 +3,124 @@ jurisdiction: "FR"
 number: "513.11"
 title: "Verordnung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/30469/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/220130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6327"
 format: "pdf"
 ---
 
 513.11
-Verordnung
-vom 6. Oktober 2008
-
-über die Wehrpflichtersatzabgabe
+Verordnung über die Wehrpflichtersatzabgabe
+vom 06.10.2008 (Fassung in Kraft getreten am 01.07.2010)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 12. Juni 1959 über die
-Wehrpflichtersatzabgabe (WPEG) und seine Ausführungsverordnung vom
-30. August 1995 (WPEV);
-gestützt auf das Gesetz vom 8. Mai 2008 zur Aufhebung des
-Ausführungsgesetzes
-zur
-Bundesgesetzgebung
-über
-den
-Militärpflichtersatz;
+gestützt auf das Bundesgesetz vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG) und seine Ausführungsverordnung vom 30. August 1995
+(WPEV);
+gestützt auf das Gesetz vom 8. Mai 2008 zur Aufhebung des Ausführungsgesetzes zur Bundesgesetzgebung über den Militärpflichtersatz;
 auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 Art. 1
 Gegenstand
+1
 Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über die
 Wehrpflichtersatzabgabe.
 Art. 2
 Zuständige Behörde
-Das Amt für Militär und Bevölkerungsschutz ist die für alle Massnahmen
-und Entscheide im Bereich der Wehrpflichtersatzabgabe zuständige
-Behörde.
+1
+Das Amt für Bevölkerungsschutz und Militär ist die für alle Massnahmen
+und Entscheide im Bereich der Wehrpflichtersatzabgabe zuständige Behörde.
 Art. 3
 Zugriff auf Daten der kantonalen Steuerverwaltung
-Die kantonale Steuerverwaltung teilt der zuständigen Behörde über ein
-Abrufverfahren alle Daten mit, die für die Veranlagung und die Erhebung
-der Abgabe erforderlich sind, namentlich:
+1
+Die kantonale Steuerverwaltung teilt der zuständigen Behörde über ein Abrufverfahren alle Daten mit, die für die Veranlagung und die Erhebung der
+Abgabe erforderlich sind, namentlich:
 a) die für die Berechnung der direkten Bundessteuer oder gegebenenfalls
 der Kantonssteuer massgeblichen Grundlagen;
 b) das Ergebnis von Revisionen für die direkte Bundessteuer oder die
 Kantonssteuer;
+c) die Eröffnung und das Ergebnis von Nachsteuerverfahren für die direkte Bundessteuer oder die Kantonssteuer.
 
 1
 
 513.11
-c) die Eröffnung und das Ergebnis von Nachsteuerverfahren für die
-direkte Bundessteuer oder die Kantonssteuer.
 Art. 4
 Beschwerdebehörde
-Das Kantonsgericht ist die in der Bundesgesetzgebung vorgesehene
-Beschwerdebehörde.
+1
+Das Kantonsgericht ist die in der Bundesgesetzgebung vorgesehene Beschwerdebehörde.
 Art. 5
 Gebühren
-Die Verfügungen und Entscheide
-Bevölkerungsschutz sind gebührenfrei.
-
-des
-
-Amtes
-
-für
-
-Militär
-
-und
-
+1
+Die Verfügungen und Entscheide des Amtes für Bevölkerungsschutz und
+Militär sind gebührenfrei.
 Art. 6
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
 2
+
+513.11
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+06.10.2008
+24.10.2008
+09.11.2010
+09.11.2010
+
+Berührtes Element
+Erlass
+Art. 5
+Art. 2
+Art. 5
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+
+Inkrafttreten
+01.01.2009
+01.01.2009
+01.07.2010
+01.07.2010
+
+Quelle (ASF seit 2002)
+2008_106
+2008_106a
+2010_117
+2010_117
+
+Inkrafttreten
+01.01.2009
+01.07.2010
+01.01.2009
+01.07.2010
+
+Quelle (ASF seit 2002)
+2008_106
+2010_117
+2008_106a
+2010_117
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 2
+Art. 5
+Art. 5
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+
+Beschluss
+06.10.2008
+09.11.2010
+24.10.2008
+09.11.2010
+
+3
