@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.11"
 title: "Loi sur les hôpitaux"
 lang: "fr"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/47582/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/47583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8945"
 format: "pdf"
 ---
@@ -158,22 +158,38 @@ hôpital.
 
 Les modifications intermédiaires de moindre importance sont de la
 compétence du Gouvernement qui en informe le Parlement.
-Urgences,
-catastrophes
+Sécurité
+sanitaire,
+urgences et
+sauvetage
 
-Art. 12 1 Le plan hospitalier désigne les établissements tenus d'assumer un
-service des urgences.
+Art. 1229) 1 Un service d'urgence 24 heures sur 24 est organisé sur les trois
+sites de l'Hôpital du Jura.
 2
 
-En cas de catastrophe, le Gouvernement peut disposer des établissements
-hospitaliers pour faire face aux besoins.
+L'Hôpital du Jura assure un service d'urgence préhospitalière (service de
+sauvetage). Il organise à cet effet une centrale d'appels sanitaires urgents
+(CASU 144). Il coopère, dans ce cadre, avec les cantons et pays limitrophes
+de la République et Canton du Jura.
+3
+
+Catastrophes
+
+Le Gouvernement règle les détails par voie d'ordonnance.
+
+Art. 12a30) En cas de catastrophe, le Gouvernement peut disposer des
+établissements hospitaliers pour faire face aux besoins.
 TITRE TROISIEME : Autorisation, reconnaissance et surveillance
 CHAPITRE PREMIER : Dispositions générales
+
 Autorisation et
 reconnaissance
 
 Art. 13 1 L'ouverture et l'extension de tout établissement hospitalier sur le
 territoire cantonal sont soumises à autorisation.
+3
+
+810.11
 2
 
 La reconnaissance est uniquement accordée aux établissements qui
@@ -182,10 +198,6 @@ fournissent des prestations inscrites dans le plan sanitaire.
 
 La reconnaissance est la condition préalable à tout octroi de subventions de
 la part des pouvoirs publics.
-
-3
-
-810.11
 
 Autorité de
 surveillance
@@ -228,6 +240,11 @@ c) la dotation minimale en personnel soignant;
 d) le statut des patients et la responsabilité médicale;
 e) la mission de l'établissement;
 f) la surveillance par les pouvoirs publics;
+
+4
+
+810.11
+
 g) les conditions de travail et de rémunération du personnel définies par
 convention collective de travail ou, à défaut, correspondant à la convention
 collective de travail en vigueur dans les établissements hospitaliers
@@ -236,11 +253,6 @@ publics.
 
 Demeurent réservées les autorisations exigées en vertu d'autres
 législations.
-
-4
-
-810.11
-
 Organe
 compétent
 
@@ -281,6 +293,11 @@ avertissement ou une menace de retrait.
 
 Avant de prononcer le retrait temporaire ou définitif, l'autorité de surveillance
 entend les responsables de l'établissement hospitalier privé.
+
+5
+
+810.11
+
 CHAPITRE III : Etablissements hospitaliers publics
 SECTION 1 : Centre de gestion hospitalière
 Etablissement
@@ -294,11 +311,6 @@ seule entreprise les sites et les autres unités qui lui sont rattachés.
 
 L'Hôpital est une entreprise intégrée, dotée d'un conseil d'administration et
 d'une direction générale.
-
-5
-
-810.11
-
 3
 
 Le Gouvernement peut confier d'autres mandats de gestion à l'Hôpital ou
@@ -343,6 +355,10 @@ ou d'autres spécialistes à participer à ses séances à titre d'experts.21)
 
 Le conseil d'administration détermine son mode de fonctionnement interne
 et les compétences de ses membres.
+
+6
+
+810.11
 5
 
 Le conseil d'administration arrête le règlement interne, les compétences et le
@@ -357,11 +373,6 @@ sanitaire.
 
 Il assume la coordination, la collaboration et la complémentarité des sites,
 gérés comme un tout, et favorise la mobilité médicale entre eux.
-
-6
-
-810.11
-
 3
 
 Le conseil d'administration définit des départements transversaux ou des
@@ -400,6 +411,10 @@ négociation et la conclusion de la convention collective de travail pour le
 personnel avec les syndicats le représentant;
 h) les négociations tarifaires avec les assurances sociales et la fixation des
 différents tarifs, sous réserve de l’approbation par le Gouvernement;
+
+7
+
+810.11
 i) la répartition des ressources budgétaires entre les services;
 j) l’élaboration et la définition des moyens de gestion de l'Hôpital, par
 exemple en matière de comptabilité, d’informatique ou de statistique;
@@ -411,9 +426,6 @@ l’examen des résultats;
 n) la coordination des programmes de développement et de formation du
 personnel;
 o) la réalisation d’études prospectives.
-7
-
-810.11
 3
 
 Révision des
@@ -457,6 +469,10 @@ sites et des autres unités qui lui sont rattachés.
 Les comptes de l'Hôpital sont révisés chaque année par le Contrôle des
 finances ou par une fiduciaire spécialisée en la matière.
 
+8
+
+810.11
+
 SECTION 2 : Sites rattachés à l'Hôpital du Jura21)
 Statut
 
@@ -474,11 +490,6 @@ d'administration dans le cadre du plan hospitalier.
 
 Dans les limites définies par l'Hôpital, les sites peuvent entretenir des
 relations directes avec des tiers.
-
-8
-
-810.11
-
 Direction
 
 Art. 30 1 …22)
@@ -510,9 +521,13 @@ ressources budgétaires, le responsable de site en assume la gestion et
 l'animation.
 Art. 3422)
 SECTION 3 : …22)
+
+9
+
+810.11
+
 Art. 3522)
 SECTION 4 : Etablissements psychiatriques
-
 Mission
 
 Art. 36 1 Les unités de soins psychiatriques figurent au plan hospitalier qui
@@ -533,9 +548,6 @@ psychiatriques
 
 Art. 38 Le Gouvernement détermine par voie d'ordonnance :
 a) l'organisation et la coordination des unités de soins psychiatriques;
-9
-
-810.11
 b) l'organisation, les compétences et le fonctionnement de la direction
 administrative et médicale;
 c) le statut du personnel, après consultation de ses représentants;
@@ -543,6 +555,7 @@ d) les modalités de financement et de gestion;
 e) les rapports entre les unités de soins et leurs usagers, en complément des
 dispositions de la présente loi (art. 46 et suivants).
 SECTION 5 : Établissements médico-sociaux21)
+
 Plan
 
 Art. 39 1 Les établissements médico-sociaux21) reconnus figurent au plan
@@ -563,6 +576,11 @@ patients.
 
 Un représentant du Service de la santé siège d'office dans les commissions
 de gestion des établissements médico-sociaux21).
+
+10
+
+810.11
+
 Délégation
 
 Art. 41 1 Un décret7) précise l'organisation gérontologique cantonale.
@@ -583,10 +601,6 @@ SECTION 6 : Ecoles et formation
 But et moyens
 
 Art. 42 1 L'Etat assume ou soutient la formation aux professions de la santé.
-
-10
-
-810.11
 2
 
 A cette fin, il peut :
@@ -612,11 +626,15 @@ formation
 Art. 45 Les établissements hospitaliers veillent à assurer la formation
 pratique des médecins et autres soignants et à promouvoir leur formation
 continue et leur perfectionnement, conformément à la loi sanitaire8).
+
+11
+
+810.11
+
 CHAPITRE IV : Rapports entre les établissements hospitaliers publics
 et les usagers
 SECTION 1 : Droits des patients et responsabilité des établissements
 hospitaliers
-
 Droit aux soins
 
 Art. 46 1 Chacun a droit aux soins qu'exige son état de santé.
@@ -625,6 +643,7 @@ Art. 46 1 Chacun a droit aux soins qu'exige son état de santé.
 Pour autant qu'elle soit prescrite par un médecin, l'admission d'un patient ne
 peut être refusée. En cas de surcharge, les services des urgences règlent les
 transferts.
+
 Droits des
 patients
 
@@ -638,11 +657,6 @@ au médiateur nommé par le Gouvernement (art. 24a de la loi sanitaire2)).
 Demeure réservé le droit pour le patient de déposer une plainte auprès du
 médecin cantonal ou de la commission de surveillance des droits des patients
 (art. 28d de la loi sanitaire2)).28)
-
-11
-
-810.11
-
 Responsabilité
 civile
 
@@ -664,8 +678,12 @@ transfert
 Art. 49 Les établissements hospitaliers répondent du transfert d'un patient
 dans un hôpital hors du Canton, pour autant que ce transfert ait reçu l'accord
 du médecin responsable.
-SECTION 2 : Tarifs hospitaliers
 
+12
+
+810.11
+
+SECTION 2 : Tarifs hospitaliers
 Principe
 
 Art. 50 Sous réserve des articles 51 à 55, les frais découlant du traitement
@@ -680,7 +698,6 @@ patients assurés. L'Etat est associé à ces négociations.
 
 Les établissements hospitaliers publics facturent leurs prestations
 exclusivement sur la base des conventions tarifaires ou de leurs substituts.
-
 Patients non
 assurés
 
@@ -700,9 +717,6 @@ traitement, il peut faire appel à l'aide sociale.
 
 L'octroi en est réglé par la législation fédérale10) et cantonale11).
 
-12
-
-810.11
 3
 
 Les établissements hospitaliers publics peuvent solliciter directement le
@@ -725,6 +739,10 @@ d'urgence.
 
 Un dépôt en espèces peut être exigé si un patient souhaite être hospitalisé
 en privé ou mi-privé sans posséder l'assurance nécessaire.
+13
+
+810.11
+
 Hospitalisations
 extérieures
 
@@ -756,6 +774,11 @@ Constructions
 
 Art. 57 1 L'élaboration d'avant-projets de construction doit être autorisée par
 le Département.
+
+Travaux de
+construction et
+d'entretien
+
 2
 
 Les projets définitifs sont approuvés par le Gouvernement.
@@ -764,14 +787,9 @@ Les projets définitifs sont approuvés par le Gouvernement.
 
 Les dépenses nécessaires sont arrêtées par l'autorité compétente.
 
-13
-
-810.11
 4
 
-Travaux de
-construction et
-d'entretien
+Toute nouvelle construction doit être conforme au plan sanitaire.
 
 Art. 58 1 Le Gouvernement détermine par voie d'ordonnance les travaux qui
 font partie de l'entretien et de l'assainissement des bâtiments et ceux qui
@@ -781,8 +799,6 @@ correspondent à une nouvelle construction.
 Couverture des
 frais
 d'investissement
-
-Toute nouvelle construction doit être conforme au plan sanitaire.
 
 L'équipement initial fait partie du crédit de construction.
 
@@ -795,7 +811,12 @@ Ils peuvent toutefois être débités aux usagers suivants :
 a) aux patients domiciliés hors du Canton;
 b) aux patients bénéficiant de l'indemnisation d'une assurance responsabilité
 civile ou de celle d'une personne civilement responsable;
+
+14
+
+810.11
 c) aux patients au bénéfice d'une assurance-accidents.
+
 Remboursement
 a) Obligation de
 rembourser
@@ -829,10 +850,6 @@ d'installation utilise le produit d'une aliénation pour construire et installer
 nouveaux locaux, le montant de la subvention cantonale antérieure à
 rembourser est imputé sur la nouvelle subvention à verser.
 
-14
-
-810.11
-
 Comptabilité,
 statistiques
 
@@ -850,8 +867,12 @@ Subsidiarité
 
 Art. 66 Les subventions d'exploitation et d'investissement sont subsidiaires à
 toutes les autres ressources des établissements hospitaliers.
-CHAPITRE II : Répartition des charges Etat - communes
 
+15
+
+810.11
+
+CHAPITRE II : Répartition des charges Etat - communes
 Principe24)
 
 Art. 6712) 1 L'Etat assume seul les dépenses d'investissement et les
@@ -865,6 +886,7 @@ affectées aux hôpitaux publics et aux établissements médico-sociaux.24)
 L'Etat et les communes versent des acomptes calculés sur la base des
 montants prévus au budget; les modalités du décompte et du paiement sont
 fixées par voie d'ordonnance.
+
 4
 
 L'article 99 demeure réservé.
@@ -883,10 +905,6 @@ médico-techniques, ainsi qu'aux travaux d'entretien et d'assainissement
 lourds des bâtiments;
 b) par des crédits d'investissements spéciaux pour les constructions
 nouvelles.
-15
-
-810.11
-
 2
 
 L'Hôpital planifie le renouvellement des équipements et gère l'enveloppe
@@ -900,18 +918,20 @@ budgétaire
 
 Art. 7021) 1 Les frais d'exploitation sont financés au moyen d'une enveloppe
 budgétaire annuelle globale allouée à l'Hôpital.
+2
+
+L'enveloppe budgétaire annuelle fait l'objet d'un contrat de droit administratif
+passé entre le Gouvernement et l'Hôpital.
+
+16
+
+810.11
 
 b) Négociation
 du contrat
 
 Art. 71 1 Le contrat fixant l'enveloppe budgétaire annuelle est négocié entre
 l'Hôpital et le comité des acquéreurs.21)
-
-2
-
-L'enveloppe budgétaire annuelle fait l'objet d'un contrat de droit administratif
-passé entre le Gouvernement et l'Hôpital.
-
 2
 
 Le comité des acquéreurs est composé de quatre membres, dont deux
@@ -942,18 +962,12 @@ Il est déterminé en fonction de la mission dévolue à l'Hôpital, de l'activi
 réelle des sites, des statistiques comparatives réalisées avec d'autres
 fournisseurs de soins et des possibilités de financement de l'Etat et des
 assurances sociales et privées.
-
 3
 
 L'enveloppe tient compte des ressources propres de l'Hôpital, en particulier
 des recettes provenant des lits privés, de la location des locaux et
 installations, de subsides d'exploitation versés par des tiers, ainsi que des
 revenus du patrimoine financier.
-
-16
-
-810.11
-
 e) Exploitations
 annexes
 
@@ -972,6 +986,10 @@ Art. 7521) L'enveloppe budgétaire à allouer peut être réduite lorsque l'Hôp
 a négligé des recettes ou procédé à des dépenses injustifiées au cours des
 exercices précédents.
 
+17
+
+810.11
+
 g) Versement
 
 Art. 7621) Le montant de l'enveloppe incombant à l'Etat est versé à l'Hôpital
@@ -985,6 +1003,7 @@ Art. 7721) 1 L'enveloppe budgétaire est acquise à l'Hôpital.
 Les montants non utilisés doivent obligatoirement être affectés au
 financement de frais hospitaliers; le cas échéant, ils peuvent être mis en
 réserve à cette fin.
+
 3
 
 En cas de dépassement de l'enveloppe, l'Hôpital doit en assumer seul le
@@ -1005,10 +1024,6 @@ d'investissement
 
 Art. 78 L'Etat assume le financement des investissements relatifs aux
 établissements psychiatriques cantonaux.
-
-17
-
-810.11
 
 Frais
 d'exploitation
@@ -1032,6 +1047,10 @@ Le taux de subventionnement varie de 25 % à 50 % en fonction de l'indice
 de ressources de la commune ou du syndicat de communes maître de
 l'ouvrage.27)
 
+18
+
+810.11
+
 3
 
 La subvention cantonale est accordée sous la forme d'une prise en charge
@@ -1045,7 +1064,6 @@ montant de la subvention cantonale.
 Le montant de l'amortissement financier annuel, ainsi que les charges
 d'intérêt annuelles liées à ce mode de financement, sont imputés au Service
 de la santé.
-
 Charges
 d'investissement
 du maître de
@@ -1068,12 +1086,8 @@ Centres de jour
 Art. 83 Les coûts d'investissement et d'exploitation des centres de jour sont
 financés selon les bases légales applicables aux institutions auxquelles ils
 sont administrativement rattachés.
-
-18
-
-810.11
-
 SECTION 4 : Ecoles
+
 Frais
 d'investissement
 et d'exploitation
@@ -1084,6 +1098,11 @@ formation aux professions de la santé sont pris en charge par l'Etat.
 
 Les frais découlant des conventions passées avec d'autres écoles ou
 cantons sont imputés au Service de la santé.
+
+19
+
+810.11
+
 SECTION 5 : Etablissements hospitaliers privés et sis hors du Canton
 Etablissements
 hospitaliers
@@ -1127,20 +1146,20 @@ par le droit public, de prétentions découlant de contrats de droit public et
 d'indemnités non contractuelles.
 3
 
-Pour le surplus, le Code de procédure administrative est applicable.
-
-19
-
-810.11
-
 Procédures
 spéciales
+
+Pour le surplus, le Code de procédure administrative est applicable.
 
 Art. 8928) Demeurent réservées les voies de droit ouvertes en vertu de
 procédures spéciales, notamment en matière d'assurances sociales ou de
 droits des patients.
-CHAPITRE II : Procédure civile
 
+20
+
+810.11
+
+CHAPITRE II : Procédure civile
 Litiges
 
 Art. 90 Lorsque les relations entre les établissements hospitaliers et leurs
@@ -1163,7 +1182,6 @@ Les établissements hospitaliers publics lésés par des actes illicites sont
 habilités à porter plainte et à se constituer partie civile dans les procédures
 pénales consécutives à de tels actes.
 TITRE SIXIEME : Dispositions transitoires et finales
-
 CHAPITRE PREMIER : Transfert des syndicats de communes
 hospitaliers au Centre
 Transfert des
@@ -1180,7 +1198,7 @@ Les syndicats de communes doivent faire approuver et remettre les comptes
 apurés du dernier exercice au Service de la santé jusqu'au 30 juin qui suit
 l'exercice concerné.
 
-20
+21
 
 810.11
 
@@ -1197,6 +1215,7 @@ la Cour administrative du Tribunal cantonal tranche.
 L'approbation des conventions prévues à l'alinéa premier est de la
 compétence exclusive des assemblées de délégués des trois syndicats de
 communes.
+
 Reprise du
 patrimoine lié à
 l'exploitation
@@ -1216,6 +1235,7 @@ créances des syndicats à l'égard des communes.
 Les crédits d'investissement sont financés conformément à la législation en
 vigueur au moment de l'octroi de la subvention cantonale, la date de l'arrêté
 faisant foi.
+
 3
 
 Le crédit d'engagement de sept millions de francs du 21 avril 1993
@@ -1240,7 +1260,7 @@ Art. 97 Les conseils de direction et autres autorités des syndicats de
 communes en fonction lors de l'approbation de la présente loi le restent
 jusqu'à la dissolution ou la transformation du syndicat.
 
-21
+22
 
 810.11
 
@@ -1293,7 +1313,7 @@ Abrogations
 
 Art. 102 Sont abrogés, sous réserve de l'article 99 :
 la loi du 26 octobre 1978 sur les hôpitaux et les écoles préparant aux professions hospitalières;
-22
+23
 
 810.11
 le décret du 30 juin 1988 sur les hôpitaux;
@@ -1328,7 +1348,7 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Claude Schlüchter
 Le vice-chancelier : Jean-Claude Montavon
 
-23
+24
 
 810.11
 
@@ -1399,6 +1419,14 @@ Nouvelle teneur selon le ch. l de la loi du 20 octobre 2004, en vigueur depuis l
 28)
 Nouvelle teneur selon la section 2 de la loi du 20 décembre 2006 sur les droits des
 patients (RSJU 810.02), en vigueur depuis le 1er avril 2007
+29)
+Nouvelle teneur selon le ch. l de la loi du 21 avril 2010, en vigueur depuis le 1er juillet 2010
+30)
+Introduit par le ch. l de la loi du 21 avril 2010, en vigueur depuis le 1er juillet 2010
 2)
 
-24
+25
+
+810.11
+
+26
