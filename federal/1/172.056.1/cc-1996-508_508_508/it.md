@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20100101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,8 @@ sugli acquisti pubblici
 
 172.056.1
 
-del 16 dicembre 1994 (Stato 1° gennaio 2010)
+(LAPub)
+del 16 dicembre 1994 (Stato 1° luglio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numero 1 della Costituzione federale1;
@@ -139,11 +140,11 @@ a.
 sono minacciati i buoni costumi, l’ordine pubblico e la sicurezza;
 
 Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
-30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
+30 apr. 1997, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
 Introdotta dal n. 1 dell’art. 25 della LF del 22 giu. 2007 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.2).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2007 5635; FF 2006 8115).
 Introdotta dall’art. 27 della LF del 12 giu. 2009 sui musei e le collezioni, in vigore dal
-1° gen. 2010 (RS 432.30; RU 2009 6427).
+1° gen. 2010 (RU 2009 5113 6427; FF 2007 6181).
 
 172.056.1
 
@@ -218,21 +219,20 @@ b.
 
 263 000 franchi per prestazioni di servizi;
 
-Per il primo semestre del 2010 questi valori soglia ammontano rispettivamente a 248 950
-franchi per forniture; 248 950 franchi per prestazioni di servizi; 9,575 milioni di franchi
-per opere edili e 766 000 franchi per forniture e servizi su incarico di un committente
-giusta la lett. d o per commesse che i servizi automobilistici della Posta Svizzera
-appaltano in esecuzione della loro attività di trasporto passeggeri in Svizzera (art. 1 dell’O
-del DFE dell'11 dic. 2009; RS 172.056.12).
+c.
+
+10,07 milioni di franchi per opere edili;
+
+Per il secondo semestre dell’anno 2010 e per l’anno 2011 questi valori soglia ammontano
+rispettivamente a 230 000 franchi per forniture e per prestazioni di servizi; 8,7 milioni di
+franchi per opere edili e 700 000 franchi per forniture, prestazioni di servizi e commesse
+giusta la lett. d (art. 1 dell’O del DFE dell'11 giu. 2010 – RU 2010 2647).
 
 3
 
 172.056.1
-c.
 
 Regolamenti per l'amministrazione
-
-10,07 milioni di franchi per opere edili;
 
 d.8 806i000 franchi per forniture e servizi su incarico di un committente giusta
 l’articolo 2 capoverso 2 o per commesse che i servizi automobilistici della
@@ -257,11 +257,11 @@ loro, o suddivide una commessa di forniture o di servizi in diverse commesse sin
 
 a.
 
-al valore effettivo delle commesse periodiche aggiudicate nel corso degli ultimi dodici mesi; o
+al valore effettivo delle commesse periodiche aggiudicate nel corso degli ultimi 12 mesi; o
 
 b.
 
-al valore stimato delle commesse periodiche aggiudicate nel corso dei dodici
+al valore stimato delle commesse periodiche aggiudicate nel corso dei 12
 mesi che seguono l’assegnazione della prima commessa.
 
 4 Se una commessa contiene l’opzione per commesse successive, è determinante il
@@ -287,7 +287,7 @@ il committente assicura in tutte le fasi della procedura la parità di trattamen
 tra gli offerenti svizzeri ed esteri;
 
 Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
-30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
+30 apr. 1997, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 
 172.056.1
@@ -498,7 +498,7 @@ avvenire anche tenendo conto unicamente del criterio del minor prezzo.
 11
 
 Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
-30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
+30 apr. 1997, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
 
 7
 
@@ -582,7 +582,7 @@ all’Accordo GATT e la trasmette al servizio federale competente.
 8
 
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
 172.056.1
 
@@ -655,9 +655,9 @@ I ricorsi devono essere proposti entro 20 giorni dalla notifica della decisione.
 
 RS 172.021
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
 9
 
@@ -717,12 +717,12 @@ Il Consiglio federale designa il servizio cui spetta la decisione.
 10
 
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 RS 170.32
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
 172.056.1
 
@@ -733,10 +733,7 @@ Art. 36
 
 Modificazione del diritto vigente
 
-La legge federale del 16 dicembre 194320 sull’organizzazione giudiziaria è
-modificata come segue:
-Art. 100 lett. x
-…
+…20
 Art. 37
 
 Disposizioni transitorie
@@ -755,22 +752,10 @@ Referendum ed entrata in vigore
 Data dell’entrata in vigore: 1° gennaio 199621
 
 20
-
 21
 
-[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
-1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
-n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
-1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33
-lett. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227
-all. n. 3 4093 all. n. 4, 1996 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6
-2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
-all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029
-art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
-all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
-2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul
-Tribunale federale (RS 173.110).
-DCF dell’11 dic. 1995 (RU 1996 517)
+Le modifiche possono essere consultate alla RU 1996 508.
+DCF dell’11 dic. 1995
 
 11
 
