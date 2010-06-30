@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20100601-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla geoinformazione
 510.620
 
 (OGI)
-del 21 maggio 2008 (Stato 1° giugno 2010)
+del 21 maggio 2008 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2, 5, 6, 9 capoverso 2, 12 capoverso 2, 13
@@ -831,8 +831,8 @@ riscossi emolumenti conformemente alla presente ordinanza.
 5
 6
 
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6189).
 
 11
@@ -911,11 +911,11 @@ base:
 
 12
 
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 RS 172.041.1
-Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6189).
-Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6189).
 
 Geoinformazione. O
@@ -974,7 +974,7 @@ fiscale e utilizza i dati nel quadro delle proprie attività statutarie: 0,5;
 
 b.
 
-è un istituto d’insegnamento statale o riconosciuto dallo Stato e utilizza i dati
+è un istituto d'insegnamento statale o riconosciuto dallo Stato e utilizza i dati
 nel quadro del proprio mandato di formazione: 0,5;
 
 c.
@@ -1011,9 +1011,9 @@ c.
 
 al numero di transazioni.
 
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 
 13
 
@@ -1097,10 +1097,10 @@ b.
 
 casi particolari di pubblicazione di geodati di base;
 
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6189).
 
 Geoinformazione. O
@@ -1195,7 +1195,7 @@ b.
 necessitano di un onere di elaborazione straordinario, ad esempio perché
 implicanti vaste ricerche, particolari procedimenti di riproduzione o una particolare elaborazione elettronica.
 
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 
 15
 
@@ -1342,7 +1342,7 @@ e i pertinenti emolumenti da versare sono efficaci sino alla fine della durata c
 RS 510.622.4
 Introdotto dal n. 2 dell’all. all’O del 2 set. 2009 sul Catasto delle restrizioni di diritto
 pubblico della proprietà, in vigore dal 1° ott. 2009 (RU 2009 4723).
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 
 17
 
@@ -1488,9 +1488,10 @@ all’accesso
 
 Catalogo dei geodati di base del diritto federale
 
-Aggiornato dal n. II dell’O del 6 mag. 2009 (RU 2009 1835), dal n. 2 dell’all. all’’O
-del 2 set. 2009 sul Catasto delle restrizioni di diritto pubblico della proprietà (RU 2009
-4723) e dal n. I dell’O del 14 apr. 2010, in vigore dal 1° giu. 2010 (RU 2010 1649).
+Aggiornato dal n. II dell’O del 6 mag. 2009 (RU 2009 1835), dal n. 2 dell’all. all’'O del
+2 set. 2009 sul Catasto delle restrizioni di diritto pubblico della proprietà (RU 2009 4723),
+dal n. I dell'O del 14 apr. 2010 (RU 2010 1649) e dal n. 4 dell’all. all’O del 14 apr. 2010
+riguardante l’inventario federale delle vie di comunicazione storiche della Svizzera, in vigore dal 1° lug. 2010 (RU 2010 1593).
 
 19
 
@@ -1629,9 +1630,9 @@ Censimento della circolazione stradale sulla rete
 regionale e locale
 Censimenti federali della
 popolazione
-Inventario delle vie di
-comunicazione storiche in
-Svizzera (nazionale)
+Inventario federale delle
+vie di comunicazione
+storiche
 
 RS 431.012.1
 allegato
@@ -1641,9 +1642,7 @@ art. 1 segg.
 RS 451 art. 5
 RS 451.1 art. 23
 cpv. 1 lett. c
-RS 172.217.1
-art. 10 cpv. 3
-lett. a
+RS 451.13
 Inventario delle vie di
 RS 451 art. 5
 comunicazione storiche in RS 451.1 art. 23

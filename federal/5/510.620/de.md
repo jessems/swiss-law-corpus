@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20100601-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.620
 
 (Geoinformationsverordnung, GeoIV)
-vom 21. Mai 2008 (Stand am 1. Juni 2010)
+vom 21. Mai 2008 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2, 5, 6, 9 Absatz 2, 12 Absatz 2, 13 Absätze 1–4,
@@ -149,9 +149,10 @@ Art. 5
 
 Amtlicher Höhenbezug
 
-1 Der amtliche Höhenbezug der Geobasisdaten richtet sich nach dem Landesnivel-
+1 Der
 
-lement 1902 (LN02). Dieses besteht in den Gebrauchshöhen LN02 der Höhenfixpunkte der Landesvermessung.
+amtliche Höhenbezug der Geobasisdaten richtet sich nach dem Landesnivellement 1902 (LN02). Dieses besteht in den Gebrauchshöhen LN02 der Höhenfixpunkte der Landesvermessung.
+
 2 Ausgangspunkt der Höhenmessung ist der «Repère Pierre du Niton» in Genf.
 
 Seine Höhe wird mit 373.60 m festgelegt.
@@ -1485,9 +1486,11 @@ X
 
 9
 
-Bereinigt gemäss Ziff. II der V vom 6. Mai 2009 (AS 2009 1835) und Anhang Ziff. 2 der
-V vom 2. Sept. 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (AS 2009 4723) und Ziff. I der V vom 14. April 2010, in Kraft seit 1. Juni 2010
-(AS 2010 1649).
+Bereinigt gemäss Ziff. II der V vom 6. Mai 2009 (AS 2009 1835), Anhang Ziff. 2 der V
+vom 2. Sept. 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
+(AS 2009 4723), Ziff. I der V vom 14. April 2010 (AS 2010 1649) und Anhang Ziff. 4
+der V vom 14. April 2010 über das Bundesinventar der historischen Verkehrswege der
+Schweiz, in Kraft seit 1. Juli 2010 (AS 2010 1593).
 
 19
 
@@ -1624,6 +1627,15 @@ X
 
 22
 
+Kantone
+[BAFU]
+
+A
+
+X
+
+23
+
 Eidg. Betriebszählungen
 Arealstatistik der Schweiz
 Strassenverkehrszählung
@@ -1635,14 +1647,13 @@ Eidg. Volkszählungen
 
 SR 431.112
 Art. 1 ff.
-Inventar der historischen
+Bundesinventar
 SR 451 Art. 5
-Verkehrswege der Schweiz SR 451.1 Art. 23
-national
+der historischen
+SR 451.1 Art. 23
+Verkehrswege
 Abs. 1 Bst. c
-SR 172.217.1
-Art. 10 Abs. 3
-Bst. a
+SR 451.13
 Inventar der historischen
 SR 451 Art. 5
 Verkehrswege der Schweiz SR 451.1 Art. 23
@@ -1675,6 +1686,10 @@ SR 451 Art. 18a
 Amphibienlaichgebiete
 SR 451.34
 von nationaler Bedeutung Art. 1 ff.
+Biotope von regionaler
+SR 451 Art. 18b
+und lokaler Bedeutung
+SR 451.1 Art. 18
 
 20
 
@@ -1703,24 +1718,39 @@ Download-Dienst
 
 Identifikator
 
-Biotope von regionaler
-und lokaler Bedeutung
+Bundesinventar der Moorlandschaften von
+besonderer Schönheit und
+nationaler Bedeutung
+Bundesinventar der
+schützenswerten Ortsbilder
+der Schweiz (ISOS)
+Kantonales Inventar der
+Auengebiete von
+nationaler und regionaler
+Bedeutung
+Kantonales Inventar der
+Hoch- und Übergangsmoore von nationaler und
+regionaler Bedeutung
+Kantonales Inventar der
+Flachmoore von nationaler
+und regionaler Bedeutung
+Kantonales Inventar der
+Amphibienlaichgebiete
+von nationaler und
+regionaler Bedeutung
+Kantonales Inventar der
+Moorlandschaften von
+besonderer Schönheit und
+von nationaler Bedeutung
+Schweizerischer
+Nationalpark
+Sachplan Militär
 
-SR 451 Art. 18b
-SR 451.1 Art. 18
 SR 451 Art. 23b
 SR 451.35
 Art. 1 ff.
 
-Kantone
-[BAFU]
 BAFU
-
-A
-
-X
-
-23
 
 A
 
@@ -1823,34 +1853,6 @@ A
 X
 
 32
-
-Bundesinventar der Moorlandschaften von
-besonderer Schönheit und
-nationaler Bedeutung
-Bundesinventar der
-schützenswerten Ortsbilder
-der Schweiz (ISOS)
-Kantonales Inventar der
-Auengebiete von
-nationaler und regionaler
-Bedeutung
-Kantonales Inventar der
-Hoch- und Übergangsmoore von nationaler und
-regionaler Bedeutung
-Kantonales Inventar der
-Flachmoore von nationaler
-und regionaler Bedeutung
-Kantonales Inventar der
-Amphibienlaichgebiete
-von nationaler und
-regionaler Bedeutung
-Kantonales Inventar der
-Moorlandschaften von
-besonderer Schönheit und
-von nationaler Bedeutung
-Schweizerischer
-Nationalpark
-Sachplan Militär
 
 Geodätische
 Bezugssysteme
@@ -2985,33 +2987,6 @@ BAZL
 
 A
 
-SR 748.131.1
-Art. 60, 61
-SR 748.131.1
-Art. 62
-SR 748.131.1
-Art. 62a
-SR 748.131.1
-Art. 71–73
-
-BAZL
-
-A
-
-105
-
-BAZL
-
-B
-
-106
-
-BAZL
-
-B
-
-107
-
 Schifffahrts-Gewässernetz
 Sachplan Wasserstrassen
 Sachplan Verkehr Teil
@@ -3041,6 +3016,15 @@ Risikokataster
 Bundesamtes)
 
 24
+
+SR 748.131.1
+Art. 60, 61
+SR 748.131.1
+Art. 62
+SR 748.131.1
+Art. 62a
+SR 748.131.1
+Art. 71–73
 
 ÖREB Kataster
 
@@ -3075,6 +3059,24 @@ A
 X
 
 104
+
+BAZL
+
+A
+
+105
+
+BAZL
+
+B
+
+106
+
+BAZL
+
+B
+
+107
 
 BAZL
 
@@ -4081,6 +4083,7 @@ Anhang 2
 (Art. 52)
 
 Änderungen bisherigen Rechts
+Die nachstehenden Verordnungen werden wie folgt geändert:
 …25
 
 25
