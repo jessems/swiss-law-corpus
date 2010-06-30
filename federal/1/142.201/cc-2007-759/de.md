@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)"
 short: "VZAE"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20100101-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Erwerbstätigkeit
 142.201
 
 (VZAE)
-vom 24. Oktober 2007 (Stand am 1. Januar 2010)
+vom 24. Oktober 2007 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -533,7 +533,7 @@ das Ausbildungsprogramm eingehalten wird.
 
 Ausnahmen sind möglich, wenn sie einer zielgerichteten Aus- oder Weiterbildung
 dienen.10
-4 Die Ausübung einer Erwerbstätigkeit richtet sich nach den Artikeln 38−40.
+4 Die Ausübung einer Erwerbstätigkeit richtet sich nach den Artikeln 3840.
 
 Art. 24
 
@@ -1609,7 +1609,7 @@ die Lohn- und Arbeitsbedingungen nach Artikel 22 AuG eingehalten werden;
 
 c.
 
-die asylrechtlichen Voraussetzungen (Art. 43 Abs. 1−3 AsylG) erfüllt sind.
+die asylrechtlichen Voraussetzungen (Art. 43 Abs. 13 AsylG) erfüllt sind.
 
 2 Der
 
@@ -1619,7 +1619,7 @@ Stellenwechsel von vorläufig Aufgenommenen und Schutzbedürftigen
 19
 20
 
-www.coe.int/T/DG4/Portfolio/?L=E&M=/main_pages/levels.html
+http://www.coe.int/T/DG4/Portfolio/?L=E&M=/main_pages/levels.html
 Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6273).
 
@@ -2462,23 +2462,92 @@ Höchstzahl für den Bund: 1750
 
 2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2010 bis zum 31. Dezember
 2010.
-3. Die durch die Änderung vom 12. Dezember 200847 der Verordnung vom
-24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit freigegebenen,
-aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden.
-Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
+3. Die durch die Änderung vom 12. Dezember 200847 der Verordnung des Bundesrates vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
+4. Die Höchstzahlen für Kurzaufenthaltsbewilligungen, die zu einer Erwerbstätigkeit berechtigen, werden per 1. Juli 2010 um 4500 zusätzliche Einheiten erhöht:
+a.
+
+Zusätzliche Anzahl Kurzaufenthaltsbewilligungen für die Kantone: 2250
+Zürich
+Bern
+Luzern
+Uri
 
 46
 47
 
 36
 
-Fassung gemäss Ziff. II der V vom 4. Dez. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6413).
+454
+283
+99
+8
+
+Schaffhausen
+Appenzell A.Rh.
+Appenzell I.Rh.
+St. Gallen
+
+Fassung gemäss Ziff. I der V vom 28. April 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2203).
 AS 2008 6273
+
+22
+13
+4
+138
 
 142.201
 
 Zulassung, Aufenthalt und Erwerbstätigkeit
+
+Schwyz
+Obwalden
+Nidwalden
+Glarus
+Zug
+Freiburg
+Solothurn
+Basel-Stadt
+Basel-Landschaft
+b.
+
+32
+9
+10
+10
+41
+58
+67
+94
+71
+
+Graubünden
+Aargau
+Thurgau
+Tessin
+Waadt
+Wallis
+Neuenburg
+Genf
+Jura
+
+57
+153
+58
+101
+177
+73
+50
+149
+19
+
+Zusätzliche Anzahl Kurzaufenthaltsbewilligungen für den Bund: 2250
+
+37
+
+142.201
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Anhang 248
 (Art. 20)
@@ -2550,19 +2619,86 @@ Höchstzahl für den Bund: 1000
 
 2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2010 bis zum 31. Dezember
 2010.
-3. Die durch die Änderung vom 12. Dezember 200849 der Verordnung vom
-24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit freigegebenen,
-aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden.
-Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
+3. Die durch die Änderung vom 12. Dezember 200849 der Verordnung des Bundesrates vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 
 48
 49
 
-Fassung gemäss Ziff. II der V vom 4. Dez. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6413).
+38
+
+Fassung gemäss Ziff. I der V vom 28. April 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2203).
 AS 2008 6273
 
-37
+142.201
+
+Zulassung, Aufenthalt und Erwerbstätigkeit
+
+4. Die Höchstzahlen für erstmalige Aufenthaltsbewilligungen, die zu einer Erwerbstätigkeit berechtigen, werden per 1. Juli 2010 um 1000 zusätzliche Einheiten erhöht:
+a.
+
+Zusätzliche Anzahl Aufenthaltsbewilligungen für die Kantone: 500
+Zürich
+Bern
+Luzern
+Uri
+Schwyz
+Obwalden
+Nidwalden
+Glarus
+Zug
+Freiburg
+Solothurn
+Basel-Stadt
+Basel-Landschaft
+
+b.
+
+101
+63
+22
+2
+7
+2
+2
+2
+9
+13
+15
+21
+16
+
+Schaffhausen
+Appenzell A.Rh.
+Appenzell I.Rh.
+St. Gallen
+Graubünden
+Aargau
+Thurgau
+Tessin
+Waadt
+Wallis
+Neuenburg
+Genf
+Jura
+
+5
+3
+1
+31
+13
+34
+13
+22
+39
+16
+11
+33
+4
+
+Zusätzliche Anzahl Aufenthaltsbewilligungen für den Bund: 500
+
+39
 
 142.201
 
@@ -2581,7 +2717,7 @@ Die Schengen-Assoziierungsabkommen umfassen:
 54
 55
 
-38
+40
 
 a.
 

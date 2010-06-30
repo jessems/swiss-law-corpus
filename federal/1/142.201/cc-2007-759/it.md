@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordinanza del 24 ottobre 2007 sull'ammissione, il soggiorno e l'attività lucrativa (OASA)"
 short: "OASA"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20100101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’ammissione, il soggiorno e l’attività lucrativa
 142.201
 
 (OASA)
-del 24 ottobre 2007 (Stato 1° gennaio 2010)
+del 24 ottobre 2007 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -267,13 +267,13 @@ Attività lucrativa di breve durata
 1 Lo straniero che ha ricevuto un permesso d’entrata (art. 5) per esercitare un’attività
 
 lucrativa o per fornire una prestazione di servizi transfrontaliera in Svizzera per
-complessivi quattro mesi in un arco di tempo di dodici mesi (art. 19 cpv. 4 lett. a)
-non deve notificarsi. Fanno eccezione gli artisti di cabaret ai sensi dell’articolo 34.
+complessivi quattro mesi in un arco di tempo di 12 mesi (art. 19 cpv. 4 lett. a) non
+deve notificarsi. Fanno eccezione gli artisti di cabaret ai sensi dell’articolo 34.
 2 Lo straniero che ha ricevuto un permesso d’entrata (art. 5) per esercitare un’attività
 
-lucrativa in Svizzera per un totale di più di quattro mesi in un arco di tempo di
-dodici mesi può, dopo la notificazione, iniziare la sua attività lucrativa, sempreché
-non sia stata pronunciata una decisione contraria.
+lucrativa in Svizzera per un totale di più di quattro mesi in un arco di tempo di 12
+mesi può, dopo la notificazione, iniziare la sua attività lucrativa, sempreché non sia
+stata pronunciata una decisione contraria.
 3 Gli artisti di cabaret (art. 34) e gli altri artisti (art. 19 cpv. 4 lett. b) devono notifi-
 
 carsi indipendentemente dalla durata del soggiorno in Svizzera.
@@ -404,8 +404,8 @@ necessità dei Cantoni e l’interesse economico globale durante il periodo di c
 che:
 a.
 
-in un arco di tempo di dodici mesi esercitano un’attività lucrativa in Svizzera
-per complessivi quattro mesi, a condizione che:
+in un arco di tempo di 12 mesi esercitano un’attività lucrativa in Svizzera per
+complessivi quattro mesi, a condizione che:
 1. la durata e lo scopo del soggiorno siano definiti in anticipo, e
 2. il numero di tali stranieri occupati temporaneamente superi soltanto in
 casi eccezionali e motivati il quarto dell’effettivo totale del personale
@@ -414,7 +414,7 @@ dell’azienda;
 b.
 
 soggiornano in Svizzera per otto mesi al massimo in un arco di tempo
-di dodici mesi ed esercitano un’attività lucrativa come artisti nei settori della
+di 12 mesi ed esercitano un’attività lucrativa come artisti nei settori della
 musica, della letteratura, dello spettacolo o delle arti figurative o come artisti
 di circo o di teatro di varietà.
 
@@ -1255,9 +1255,9 @@ g.
 
 alloggia presso la famiglia ospite e dispone di una camera propria.
 
-2 I permessi per gli impiegati alla pari sono rilasciati per dodici mesi al massimo e
+2 I permessi per gli impiegati alla pari sono rilasciati per 12 mesi al massimo e non
 
-non possono essere prorogati.
+possono essere prorogati.
 Art. 49
 
 Riammissione di stranieri
@@ -1574,8 +1574,7 @@ formazione.
 
 2 Nell’esame della domanda di rilascio anticipato del permesso di domicilio è tenuto
 
-conto del grado d’integrazione dei membri della famiglia di età superiore a dodici
-anni.
+conto del grado d’integrazione dei membri della famiglia di età superiore a 12 anni.
 Art. 6320
 
 Domanda di proroga della durata di validità della carta di soggiorno
@@ -1623,6 +1622,7 @@ Rifugiati esercitanti un’attività lucrativa
 Lo straniero cui la Svizzera ha accordato asilo o che è stato ammesso provvisoriamente come rifugiato è autorizzato a esercitare un’attività lucrativa e a cambiare
 impiego se le disposizioni sulle condizioni di salario e di lavoro (art. 22 LStr) sono
 rispettate.
+
 19
 20
 
@@ -1715,7 +1715,7 @@ L’UFM considera le esigenze del regolamento (CE) n. 1030/2002 del Consiglio, d
 rilasciati a cittadini di paesi terzi.24
 2 Se è rilasciato un permesso d’entrata per esercitare un’attività lucrativa non supe-
 
-riore a quattro mesi in un arco di tempo di dodici mesi nell’ambito di un soggiorno
+riore a quattro mesi in un arco di tempo di 12 mesi nell’ambito di un soggiorno
 soggetto a permesso obbligatorio, non è rilasciata la carta di soggiorno (art. 12
 cpv. 1). Agli artisti di cabaret (art. 34) è rilasciata la carta di soggiorno a prescindere
 dalla durata del soggiorno.
@@ -1740,8 +1740,8 @@ del permesso di dimora
 
 1 La domanda per il ricongiungimento familiare con il coniuge straniero e i figli
 stranieri dello straniero titolare del permesso di dimora va presentata entro cinque
-anni. La domanda per il ricongiungimento dei figli in età superiore ai dodici anni va
-presentata entro dodici mesi.
+anni. La domanda per il ricongiungimento dei figli in età superiore ai 12 anni va
+presentata entro 12 mesi.
 2 I termini di cui al capoverso 1 decorrono dal rilascio del permesso di dimora o
 
 dall’insorgere del legame familiare.
@@ -1786,9 +1786,8 @@ all’UFM. Nel parere è indicato se le condizioni legali per il ricongiungiment
 3 Se le condizioni temporali per il ricongiungimento familiare di cui all’articolo 85
 
 capoverso 7 LStr sono adempite, la domanda d’inclusione nell’ammissione provvisoria va presentata entro cinque anni. La domanda per il ricongiungimento dei figli
-in età superiore ai dodici anni va presentata entro dodici mesi. Se il legame familiare
-insorge dopo la scadenza del termine di cui all’articolo 85 capoverso 7 LStr, tale
-termine decorre da detto momento.
+in età superiore ai 12 anni va presentata entro 12 mesi. Se il legame familiare insorge dopo la scadenza del termine di cui all’articolo 85 capoverso 7 LStr, tale termine
+decorre da detto momento.
 4 Il ricongiungimento familiare differito è autorizzato unicamente se possono essere
 
 fatti valere gravi motivi familiari. Se necessario, i figli con più di 14 anni sono
@@ -2452,20 +2451,94 @@ Contingente a disposizione della Confederazione: 1750
 2. I contingenti sono validi dal 1° gennaio 2010 al 31 dicembre 2010.
 3. I contingenti liberati in virtù della modifica del 12 dicembre 200847
 dell’ordinanza del 24 ottobre 2007 sull’ammissione, il soggiorno e l’attività lucrativa, ma non ancora esauriti, possono continuare a essere utilizzati. Sono computati
-sul contingente della Confederazione (par. 1 lett. b).
+sul contingente della Confederazione (cpv. 1 lett. b).
+4. I contingenti dei permessi di soggiorno di breve durata, con autorizzazione
+all’esercizio di un’attività lucrativa, sono augmenti di 4500 unità dal 1° luglio 2010:
+a.
+
+Numero supplementare di permessi di soggiorno di breve durata per i Cantoni: 2250
+Zurigo
+Berna
+Lucerna
+Uri
 
 46
 47
 
-Nuovo testo giusta il n. II dell'O del 4 dic. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6413).
+454
+283
+99
+8
+
+Sciaffusa
+Appenzello Esterno
+Appenzello Interno
+San Gallo
+
+22
+13
+4
+138
+
+Nuovo testo giusta il n. I dell'O del 28 apr. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2203).
 RU 2008 6273
 
 35
 
 142.201
 
+Svitto
+Obvaldo
+Nidvaldo
+Glarona
+Zugo
+Friburgo
+Soletta
+Basilea Città
+Basilea Campagna
+b.
+
+36
+
 Cittadinanza. Domicilio. Dimora
+
+32
+9
+10
+10
+41
+58
+67
+94
+71
+
+Grigioni
+Argovia
+Turgovia
+Ticino
+Vaud
+Vallese
+Neuchâtel
+Ginevra
+Giura
+
+57
+153
+58
+101
+177
+73
+50
+149
+19
+
+Numero supplementare di permessi di soggiorno di breve durata per la
+Confederazione: 2250
+
+142.201
+
+Ammissione, soggiorno ed attività lucrativa
 
 Allegato 248
 (art. 20)
@@ -2538,16 +2611,89 @@ Contingente a disposizione della Confederazione: 1000
 2. I contingenti sono validi dal 1° gennaio 2010 al 31 dicembre 2010.
 3. I contingenti liberati in virtù della modifica del 12 dicembre 200849
 dell’ordinanza del 24 ottobre 2007 sull’ammissione, il soggiorno e l’attività lucrativa, ma non ancora esauriti, possono continuare a essere utilizzati. Sono computati
-sul contingente della Confederazione (par. 1 lett. b).
+sul contingente della Confederazione (cpv. 1 lett. b).
+4. I contingenti dei permessi di dimora rilasciati per la prima volta, con autorizzazione all’esercizio di un’attività lucrativa, sono augmentati di 1000 unità dal
+1° luglio 2010:
+a.
+
+Numero supplementare di permessi di dimora per i Cantoni: 500
+Zurigo
+Berna
+Lucerna
+Uri
 
 48
 49
 
-36
+101
+63
+22
+2
 
-Nuovo testo giusta il n. II dell'O del 4 dic. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6413).
+Sciaffusa
+Appenzello Esterno
+Appenzello Interno
+San Gallo
+
+5
+3
+1
+31
+
+Nuovo testo giusta il n. I dell'O del 28 apr. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2203).
 RU 2008 6273
+
+37
+
+142.201
+
+Cittadinanza. Domicilio. Dimora
+
+Svitto
+Obvaldo
+Nidvaldo
+Glarona
+Zugo
+Friburgo
+Soletta
+Basilea Città
+Basilea Campagna
+b.
+
+38
+
+7
+2
+2
+2
+9
+13
+15
+21
+16
+
+Grigioni
+Argovia
+Turgovia
+Ticino
+Vaud
+Vallese
+Neuchâtel
+Ginevra
+Giura
+
+13
+34
+13
+22
+39
+16
+11
+33
+4
+
+Numero supplementare di permessi di dimora per la Confederazione: 500
 
 Ammissione, soggiorno ed attività lucrativa
 
@@ -2604,10 +2750,10 @@ RS 0.362.32
 RS 0.362.33
 RS 0.362.514.1. Non ancora pubblicato.
 
-37
+39
 
 142.201
 
-38
+40
 
 Cittadinanza. Domicilio. Dimora
