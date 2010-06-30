@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "351"
 title: "Gewaltschutzgesetz"
 lang: "de"
-version: "2007-04-01"
-source: "https://zh.odat.ch/cc/351-056.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/351-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23422"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -101,7 +101,7 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 <sup>1</sup> Das zuständige Gericht weist das Gesuch um Aufhebung der Schutzmassnahmen ab oder heisst das Gesuch um Verlängerung der Massnahmen gut, wenn der Fortbestand der Gefährdung glaubhaft ist. Es kann eine andere Schutzmassnahme gemäss § 3 Abs. 2 anordnen.
 
-<sup>2</sup> Es entscheidet endgültig. Bei Gesuchen um Verlängerung, Änderung oder Aufhebung von Schutzmassnahmen entscheidet es vorläufig, wenn die Gesuchsgegnerin oder der Gesuchsgegner nicht angehört worden ist.
+<sup>2</sup> Bei Gesuchen um Verlängerung, Änderung oder Aufhebung von Schutzmassnahmen entscheidet das Gericht vorläufig, wenn die Gesuchsgegnerin oder der Gesuchsgegner nicht angehört worden ist.[^4]
 
 <sup>3</sup> Es teilt den Entscheid den Parteien sowie der Polizei mit einer kurzen Begründung schriftlich mit, auch wenn der Entscheid mündlich eröffnet wurde.
 
@@ -110,6 +110,12 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 <sup>1</sup> Entscheidet das zuständige Gericht vorläufig, so setzt es der Gesuchsgegnerin oder dem Gesuchsgegner eine Frist von fünf Tagen, um gegen den Entscheid Einsprache zu erheben. Die Fristansetzung erfolgt unter der Androhung, dass es im Säumnisfall beim vorläufigen Entscheid sein Bewenden habe.
 
 <sup>2</sup> Die Einsprache ist schriftlich begründet zu erheben. Ihr kommt keine aufschiebende Wirkung zu.
+
+###### § 11a[^5] Beschwerde ans Verwaltungsgericht
+
+<sup>1</sup> Gegen Entscheide des zuständigen Gerichts kann innert fünf Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
+
+<sup>2</sup> Dem Lauf der Beschwerdefrist und der Einreichung der Beschwerde kommt keine aufschiebende Wirkung zu.
 
 ###### § 12 Kosten
 
@@ -132,9 +138,9 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 <sup>1</sup> Ist ein Gewahrsam von mehr als 24 Stunden notwendig, so stellt die Polizei innert 24 Stunden ab Beginn des Gewahrsams dem zuständigen Gericht gemäss § 8 Abs. 2 einen begründeten Antrag auf Verlängerung.
 
-<sup>2</sup> Das Gericht hört die gefährdende Person an und entscheidet innert zwei Arbeitstagen ab Antragseingang. Die Verlängerung erfolgt für längstens vier Tage. Die §§ 60 ff. StPO[^4] sind sinngemäss anzuwenden.
+<sup>2</sup> Das Gericht hört die gefährdende Person an und entscheidet innert zwei Arbeitstagen ab Antragseingang. Die Verlängerung erfolgt für längstens vier Tage. Die §§ 60 ff. StPO[^6] sind sinngemäss anzuwenden.
 
-<sup>3</sup> Der Entscheid des Gerichts ist endgültig.
+<sup>3</sup> Der Entscheid ist mit Beschwerde beim Verwaltungsgericht anfechtbar. § 11 a gilt sinngemäss.[^4]
 
 # E. Flankierende Massnahmen
 
@@ -172,11 +178,14 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 Das
 
-Gerichtsverfassungsgesetz vom 13. Juni 1976[^5] wird wie folgt geändert: . . .[^6]
+Gerichtsverfassungsgesetz vom 13. Juni 1976[^7] wird wie folgt geändert: . . .[^8]
 
 [^1]: OS 61, 445. Inkrafttreten: 1. April 2007.
 [^2]: ABl 2005, 762.
 [^3]: SR 311.0.
-[^4]: LS 321.
-[^5]: LS 211.1.
-[^6]: Text siehe OS 61, 445.
+[^4]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^5]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^6]: LS 321.
+[^7]: LS 211.1.
+[^8]: Text siehe OS 61, 445.
+[^9]: SR 312.
