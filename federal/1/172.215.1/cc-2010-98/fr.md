@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordonnance du 17 février 2010 sur l'organisation du Département fédéral des finances (Org DFF)"
 short: "Org DFF"
 lang: "fr"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20100301-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral des finances
 (Org DFF)
-du 17 février 2010 (Etat le 1er mars 2010)
+du 17 février 2010 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -488,17 +488,18 @@ b.
 il assure l’utilisation efficace et économique des ressources financières et
 humaines;
 
-c.
-
-il encourage au sein de l’administration fédérale l’égalité entre hommes et
-femmes ainsi que le plurilinguisme, la représentation équitable des communautés linguistiques et la compréhension mutuelle entre ces communautés;
-
-d.
-
-il assure une formation et un perfectionnement du personnel adaptés aux
+c.10 il encourage au sein de l’administration fédérale l’égalité entre hommes et
+femmes;
+d.11 il encourage au sein de l’administration fédérale le plurilinguisme, la représentation équitable des communautés linguistiques et la compréhension entre
+ces communautés et assure la fonction de délégué au plurilinguisme de
+l’administration fédérale;
+e.12 il assure une formation et un perfectionnement du personnel adaptés aux
 besoins et axés sur la pratique, à l’exception de la formation spécialisée.
-
 2 Dans ce cadre, l’OFPER exerce en particulier les fonctions suivantes:
+
+10
+11
+12
 
 a.
 
@@ -535,7 +536,19 @@ g.
 il coordonne et évalue les dispositions de droit du personnel et de droit de la
 prévoyance qui s’appliquent aux unités administratives autonomes.
 
+Nouvelle teneur selon le ch. II 3 de l'annexe à l'O du 4 juin 2010 sur les langues,
+en vigueur depuis le 1er juillet 2010 (RO 2010 2653).
+Nouvelle teneur selon le ch. II 3 de l'annexe à l'O du 4 juin 2010 sur les langues,
+en vigueur depuis le 1er juillet 2010 (RO 2010 2653).
+Introduite par le ch. II 3 de l'annexe à l'O du 4 juin 2010 sur les langues,
+en vigueur depuis le 1er juillet 2010 (RO 2010 2653).
+
+7
+
+172.215.1
 Art. 11
+
+Chancellerie fédérale et départements fédéraux
 
 Dispositions particulières
 
@@ -552,12 +565,6 @@ il gère le Centre de services en matière de personnel du DFF;
 c.
 
 il gère le centre de formation de l’administration fédérale.
-
-7
-
-172.215.1
-
-Chancellerie fédérale et départements fédéraux
 
 2 Sont rattachés administrativement à l’OFPER:
 
@@ -634,11 +641,13 @@ c.
 
 elle perçoit la retenue d’impôt UE;
 
+Organisation du Département fédéral des finances
+
 d.
 
-elle établit les statistiques relatives à la fiscalité suisse et tient une documentation concernant les régimes fiscaux suisses et étrangers.
+172.215.1
 
-Organisation du Département fédéral des finances
+elle établit les statistiques relatives à la fiscalité suisse et tient une documentation concernant les régimes fiscaux suisses et étrangers.
 
 Section 6
 
@@ -647,8 +656,6 @@ Administration fédérale des douanes
 Art. 14
 
 Objectifs et fonctions
-
-172.215.1
 
 1 L’AFD poursuit les objectifs suivants:
 
@@ -818,7 +825,7 @@ suivants:
 a.
 
 en application de l’art. 6 de l’ordonnance du 5 décembre 2008 concernant la
-gestion de l’immobilier et la logistique de la Confédération (OILC)10, il assure la mise à disposition de locaux, en particulier pour:
+gestion de l’immobilier et la logistique de la Confédération (OILC)13, il assure la mise à disposition de locaux, en particulier pour:
 1. l’administration fédérale,
 2. l’Assemblée fédérale et les Services du Parlement,
 3. les tribunaux fédéraux,
@@ -834,7 +841,7 @@ processus de logistique, il couvre les besoins:
 
 2 Dans ce cadre, l’OFCL exerce en particulier les fonctions suivantes:
 
-10
+13
 
 a.
 
@@ -884,7 +891,7 @@ secrétariat;
 
 d.
 
-il est l’autorité d’exécution de la Confédération conformément à l’ordonnance du 27 novembre 2000 sur les produits de construction11 et dirige le
+il est l’autorité d’exécution de la Confédération conformément à l’ordonnance du 27 novembre 2000 sur les produits de construction14 et dirige le
 secrétariat de la commission des produits de construction.
 
 2 Il peut également proposer ses prestations à des tiers aux conditions de la législa-
@@ -919,7 +926,7 @@ elle contribue à promouvoir la santé, notamment dans le domaine de la protecti
 
 2 Dans ce cadre, la RFA exerce en particulier les fonctions suivantes:
 
-11
+14
 
 12
 
@@ -980,7 +987,7 @@ marchés financiers.
 2 Son
 
 rôle, ses tâches, ses compétences et son organisation sont régis par la
-FINMA12.
+FINMA15.
 
 Section 3
 
@@ -990,7 +997,7 @@ Art. 24
 1 La
 
 Caisse fédérale de pensions PUBLICA gère la prévoyance sociale des
-employeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA13;
+employeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA16;
 
 2 Son rôle, ses tâches, ses compétences et son organisation sont régis par la loi
 
@@ -1012,8 +1019,8 @@ et indépendante conformément aux prescriptions légales.
 
 a.
 
-12
-13
+15
+16
 
 le Conseil fédéral, dans l’exercice de sa surveillance de l’administration
 fédérale;
@@ -1056,7 +1063,7 @@ Art. 28
 Abrogation du droit en vigueur
 
 L’ordonnance du 11 décembre 2000 sur l’organisation du Département fédéral des
-finances14 est abrogée.
+finances17 est abrogée.
 Art. 29
 
 Modification du droit en vigueur
@@ -1068,7 +1075,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2010.
 
-14
+17
 
 14
 
@@ -1082,32 +1089,11 @@ Annexe
 (art. 29)
 
 Modification du droit en vigueur
-Les ordonnances ci-après sont modifiées comme suit:
+...18
 
-1. Ordonnance du 25 novembre 1998 sur l’organisation
-du gouvernement et de l’administration15
-Insérer dans l’annexe 1, let. B, entre «Secrétariat général» et «Administration
-fédérale des finances»:
-...
+18
 
-2. Ordonnance du 26 septembre 2003 sur l’informatique
-dans l’administration fédérale16
-Art. 14, al. 2, let. f et g, 3, let. c et d, et 4
-...
-
-3. Ordonnance du 1er novembre 2006 sur les douanes17
-Insérer après le titre «Titre 4 Administration des douanes» et avant l’art. 222
-Art. 221a
-...
-
-15
-16
-17
-
-RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 172.010.58. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 631.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Les modifications peuvent être consultées au RO 2010 635.
 
 15
 
