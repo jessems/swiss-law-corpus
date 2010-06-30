@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/49892/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/49895/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ a) für interne Beförderungen oder geeignete interne Bewerbungen;
 1) BR 110.100
 2) BR 170.400
 
-1.01.2010
+1.07.2010
 
 1
 
@@ -114,7 +114,7 @@ e) die bisherigen Leistungen und das Verhalten der oder des Gekündigten;
 f) ein allfälliges Mitverschulden der oder des Gekündigten.
 1
 
-1.01.2010
+1.07.2010
 
 Personalverordnung (PV)
 
@@ -169,7 +169,7 @@ Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 5) Fassung gemäss Art. 1 Ziff. 1 der Verordnung betreffend die Übertragung von
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 170.340; am 1. Januar 2009 in Kraft getreten.
-1.01.2010
+1.07.2010
 
 3
 
@@ -226,7 +226,7 @@ eingehen.
 
 4
 
-1.01.2010
+1.07.2010
 
 Personalverordnung (PV)
 
@@ -248,48 +248,59 @@ a) je Arbeitstag der 21. Teil des Monatslohnes;
 b) je Arbeitsstunde der 8,4. Teil des Taglohnes.
 1
 
-Art. 12
-ArbeitsplatzFür die Arbeitsplatzbewertung gemäss Artikel 21 Absatz 2 PG 1) zählen
-bewertung
-a) zu den Grundanforderungen die Ausbildungs- und Zusatzkenntnisse
-sowie die allgemeine Erfahrung;
-b) zu den geistigen Anforderungen die geistigen Fähigkeiten und die
-Ausdrucksfähigkeit;
-c) zu den charakterlichen Anforderungen das Verantwortungsbewusstsein, die Selbstständigkeit, die Führungs- und Teamfähigkeit sowie
-das Einfühlungsvermögen;
-d) zu den körperlichen Anforderungen das Arbeitsvermögen und die Geschicklichkeit;
-e) zu den Beanspruchungen die geistige, die psychische und die körperliche Beanspruchung;
-f) zu den Arbeitsbedingungen die Umgebungseinflüsse.
-Art. 13
+Art. 12 1)
 1
+Für die Arbeitsplatzbewertung gemäss Artikel 21 Absatz 2 PG 2) zählen Objektive
+Einreihung in
+a) die fachlichen Anforderungen;
+Funktions-klassen
+b) die Kommunikationsanforderungen;
+c) die Führungsanforderungen;
+d) der Schwierigkeitsgrad der Aufgaben;
+e) der Verantwortungsrahmen;
+f) der Handlungsspielraum;
+g) die physischen Belastungen;
+h) die Umgebungseinflüsse.
+2
+Die Bewertung der einzelnen Funktionen nach den Kriterien gemäss Absatz 1 ergeben einen analytisch und systematisch ermittelten Wert, der die
+objektive Einreihung der Stellen in die Funktionsklassen bestimmt.
+3
+Für die Einreihung der Funktionen in Funktionsklassen ist die Anstellungsinstanz im Einvernehmen mit dem Personalamt zuständig.
+Art. 13
 Gesuche um Überprüfung von Stelleneinreihungen in andere Gehalts- Höher- und
 klassen sind in der Regel bis Ende April unter Angabe der Gründe und mit Tiefereinreihungen,
 der neuen Stellenbeschreibung dem POA auf dem Dienstweg einzurei- Besitzstand
 chen.
 2
 Über Höher- und Tiefereinreihungen entscheidet die Anstellungsinstanz
-gemäss Artikel 63 PG 2) nach Anhören des POA.
+gemäss Artikel 63 PG 3) nach Anhören des POA.
 3
 Die neue Einreihung gilt in der Regel ab Beginn des folgenden Kalenderjahres.
-4
-Wird eine Stelle ohne Einfluss der Mitarbeiterin oder des Mitarbeiters
-um zwei oder mehr Gehaltsklassen tiefer eingereiht, wird der betragsmässige Besitzstand in der Regel während längstens fünf Jahren gewährleis-
+1
 
-1) BR 170.400
+1) Fassung gemäss RB vom 22. Juni 2010; am 1. Juli 2010 in Kraft getreten.
 2) BR 170.400
+3) BR 170.400
 
-1.01.2010
+1.07.2010
 
 5
 
 170.410
 
 Personalverordnung (PV)
-tet. Beträgt die Tiefereinreihung weniger als zwei Gehaltsklassen, wird
+Wird eine Stelle ohne Einfluss der Mitarbeiterin oder des Mitarbeiters
+um zwei oder mehr Gehaltsklassen tiefer eingereiht, wird der betragsmässige Besitzstand in der Regel während längstens fünf Jahren gewährleistet. Beträgt die Tiefereinreihung weniger als zwei Gehaltsklassen, wird
 der betragsmässige Besitzstand auf unbefristete Zeit gewährt.
 5
 In den Fällen von Absatz 4 werden die Teuerungszulagen und Reallohnerhöhungen solange nicht ausgerichtet, bis der Lohn aufgrund der neuen
 Einreihung den garantierten Betrag erreicht.
+6 1)
+Wenn die Sicherstellung der betrieblichen Aufgaben eine regelmässige und über eine längere Zeit dauernde Stellvertretung der oder des
+direkten Vorgesetzten mit voller Entscheidungsbefugnis erfordert, kann
+die Anstellungsinstanz nach Anhören des Personalamts dafür eine
+Gehaltsklasse gewähren.
+4
 
 Bandbreitenmodell
 
@@ -316,39 +327,39 @@ davon ausgenommen werden.
 Art. 16
 Für die Lohnfestsetzung der neu eintretenden Mitarbeitenden werden die
 Ausbildung, die Berufs- und Lebenserfahrung sowie besondere Kenntnisse und Fertigkeiten in Erziehung, Betreuung und Organisation berücksichtigt. Der interne Quervergleich, die Branchenüblichkeit und die Bedingungen auf dem Arbeitsmarkt sind weitere Kriterien.
-2 1)
-Die Dauer früherer Tätigkeiten nach der für die Stelle erforderlichen
-Ausbildung wird in der Regel angerechnet
-a) mit bis 15 Prozent des Minimums der Gehaltsklasse bei einer Berufserfahrung bis zu 10 Jahren;
-b) mit bis 30 Prozent des Minimums der Gehaltsklasse bei einer Berufserfahrung von 11 bis 20 Jahren;
-c) mit bis 38 Prozent des Minimums der Gehaltsklasse bei einer Berufserfahrung von mehr als 20 Jahren.
 1
 
-1) Artikel 16 Absatz 2 tritt am 1. Januar 2008 in Kraft – siehe Art. 70 Abs. 2
+1) Einfügung gemäss RB vom 22. Juni 2010; am 1. Juli 2010 in Kraft getreten.
 
 6
 
-1.01.2010
+1.07.2010
 
 Personalverordnung (PV)
 
 170.410
 
+1)Die Dauer früherer Tätigkeiten nach der für die Stelle erforderlichen
+Ausbildung wird in der Regel angerechnet
+a) mit bis 15 Prozent des Minimums der Gehaltsklasse bei einer Berufserfahrung bis zu 10 Jahren;
+b) mit bis 30 Prozent des Minimums der Gehaltsklasse bei einer Berufserfahrung von 11 bis 20 Jahren;
+c) mit bis 38 Prozent des Minimums der Gehaltsklasse bei einer Berufserfahrung von mehr als 20 Jahren.
+2
+
 Art. 17
+1
 Das POA setzt die Löhne des Lernpersonals sowie der Praktikantinnen Entlöhnung des
 Lern- und
 und Praktikanten fest.
 Praktikum2
 Das Departement setzt nach Anhören des POA die Entlöhnung der Poli- personals
 zeiaspirantinnen und –aspiranten während der Schule fest.
-1
-
 Art. 18
 1
 Dauert das Arbeitsverhältnis nicht das ganze Jahr, wird der 13. Monats- 13. Monatslohn
 lohn pro rata ausgerichtet. Im Todesfall wird der 13. Monatslohn bis und
 mit dem Sterbemonat berechnet.
-2 1)
+2 2)
 Die Dienststellen können nach Anhören des POA den 13. Monatslohn
 kürzen, streichen oder sistieren. Die Aufträge für die Vorbereitung der
 Entscheide sind bis Ende September dem POA einzureichen.
@@ -357,36 +368,35 @@ Dem Lernpersonal sowie den Praktikantinnen und Praktikanten wird der
 13. Monatslohn unter den gleichen Bedingungen wie den übrigen Mitarbeitenden ausbezahlt.
 Art. 19
 1
-Die Funktionszulage gemäss Artikel 26 Absatz 1 PG 2) wird in der Regel Funktionszulage
+Die Funktionszulage gemäss Artikel 26 Absatz 1 PG 3) wird in der Regel Funktionszulage
 nur für die drei Monate übersteigende Zeit der Aufgabenerweiterung ausgerichtet.
 2
 Werden die Aufgaben dauernd so stark erweitert, dass sie einer höherwertigen Funktion gleichkommen, ist die Einreihung in eine höhere Gehaltsklasse zu prüfen.
 Art. 20
-Leistungen im
-Die Leistungen im Todesfall gemäss Artikel 27 Absatz 2 PG 3) erhalten
-Todesfall
-a) die Ehegattin oder der Ehegatte;
-b) die eingetragene Partnerin oder der eingetragene Partner;
-c) die regelmässig unterstützten Verwandten in gerader Linie oder Geschwister;
-d) die regelmässig unterstützten Pflegekinder oder Pflegeeltern;
-e) andere Personen, die von der verstorbenen Mitarbeiterin oder vom
-verstorbenen Mitarbeiter aufgrund gesetzlicher Bestimmungen oder
-gerichtlicher Entscheide nachweislich regelmässig unterstützt worden
-sind.
+Die Leistungen im Todesfall gemäss Artikel 27 Absatz 2 PG 4) erhalten
 
-1) Fassung gemäss Art. 1 Ziff. 1 der Verordnung betreffend die Übertragung von
+Leistungen im
+Todesfall
+
+1) Artikel 16 Absatz 2 tritt am 1. Januar 2008 in Kraft – siehe Art. 70 Abs. 2
+2) Fassung gemäss Art. 1 Ziff. 1 der Verordnung betreffend die Übertragung von
 
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 170.340; am 1. Januar 2009 in Kraft getreten.
-2) BR 170.400
 3) BR 170.400
-1.01.2010
+4) BR 170.400
+1.07.2010
 
 7
 
 170.410
 
 Personalverordnung (PV)
+a)
+b)
+c)
+d)
+e)
 
 2.
 Kinderzulagen
@@ -398,9 +408,16 @@ Familienzulagen
 für landwirtschaftliche
 Arbeitnehmende
 
-Personalfürsorgefonds
-
 8
+
+die Ehegattin oder der Ehegatte;
+die eingetragene Partnerin oder der eingetragene Partner;
+die regelmässig unterstützten Verwandten in gerader Linie oder Geschwister;
+die regelmässig unterstützten Pflegekinder oder Pflegeeltern;
+andere Personen, die von der verstorbenen Mitarbeiterin oder vom
+verstorbenen Mitarbeiter aufgrund gesetzlicher Bestimmungen oder
+gerichtlicher Entscheide nachweislich regelmässig unterstützt worden
+sind.
 
 SOZIALZULAGEN
 
@@ -430,26 +447,26 @@ Art. 23
 Die Kinder- und Haushaltungszulagen werden den landwirtschaftlichen
 Mitarbeitenden unter Vorbehalt des Bundesrechts nach denselben Kriterien ausgerichtet, die für die übrigen Mitarbeitenden gemäss den Artikeln
 21 und 22 gelten.
+
+1.07.2010
+
+Personalverordnung (PV)
+
+170.410
+
 Art. 24
-1
-Über verzinsliche und unverzinsliche Darlehen aus dem Personalfürsorgefonds bis zu 5 000 Franken entscheidet das POA, über 5 000 Franken
+Über verzinsliche und unverzinsliche Darlehen aus dem Personalfürsor- Personalgefonds bis zu 5 000 Franken entscheidet das POA, über 5 000 Franken fürsorgefonds
 das Departement für Finanzen und Gemeinden.
 2
 Das Departement für Finanzen und Gemeinden legt die Zinsbedingungen
 fest.
 3
 Unverzinsliche Darlehen werden nur in ausgewiesenen Härtefällen gewährt.
-
-1.01.2010
-
-Personalverordnung (PV)
-
-170.410
-
+4
 Im Ausnahmefall können Beiträge à fonds perdu gewährt werden. Bis zu
 2 000 Franken entscheidet das POA, über 2 000 Franken das Departement
 für Finanzen und Gemeinden.
-4
+1
 
 3.
 
@@ -485,43 +502,37 @@ Die Vergütung für eine Übernachtung mit Morgenessen beträgt 100
 Franken.
 Art. 27
 1
-3. ZwischenverFür Zwischenverpflegungen werden bis zu zwölf Franken vergütet.
-pflegung
-2
-Zwischenverpflegungen können verrechnet werden, wenn die Abwesenheit mehr als:
-a) elf Stunden dauert und nur eine Hauptmahlzeit eingenommen wird;
-b) sieben Stunden dauert und keine Hauptmahlzeit eingenommen wird.
-3
-Am Rückreisetag ist die Dauer der Abwesenheit nach 07.00 Uhr massgebend.
+Für Zwischenverpflegungen werden bis zu zwölf Franken vergütet.
 
-1.01.2010
+1.07.2010
+
+3. Zwischenverpflegung
 
 9
 
 170.410
 
-4. Fahrspesen für
-öffentliche
-Verkehrsmittel
-
 Personalverordnung (PV)
+Zwischenverpflegungen können verrechnet werden, wenn die Abwesenheit mehr als:
+a) elf Stunden dauert und nur eine Hauptmahlzeit eingenommen wird;
+b) sieben Stunden dauert und keine Hauptmahlzeit eingenommen wird.
+3
+Am Rückreisetag ist die Dauer der Abwesenheit nach 07.00 Uhr massgebend.
+2
 
 Art. 28
-1
 Für Dienstfahrten und bei Vorstellungsgesprächen von Stellenbewerbenden werden Bahnfahrten der 1. Klasse und die tatsächlichen Kosten anderer öffentlicher Verkehrsmittel vergütet.
 2
 Bahnabonnemente sind zu Lasten des Kantons zu lösen, wenn es wirtschaftlich ist.
 3
 Die Benützung der übertragbaren Generalabonnemente richtet sich nach
 den Weisungen des POA.
-Art. 29
-Die Dienststellen bestimmen die Mitarbeitenden, welche ihre privaten
-Fahrzeuge für Dienstfahrten einzusetzen haben.
-2
-Auf Dienstfahrten am Privatfahrzeug entstandene Schäden werden nach
-den Richtlinien der Regierung für die Schadensregelung bei Motorfahrzeugunfällen über den Fonds für nicht versicherte Risiken der kantonalen
-Verwaltung und Schulbetriebe übernommen. Gesuche sind auf dem
-Dienstweg an das Departement für Finanzen und Gemeinden zu richten.
+
+4. Fahrspesen für
+öffentliche
+Verkehrsmittel
+
+1
 
 5. Einsatz
 privater
@@ -542,10 +553,16 @@ Taxis
 
 1
 
-8. Sonderregelungen
-
 10
 
+Art. 29
+Die Dienststellen bestimmen die Mitarbeitenden, welche ihre privaten
+Fahrzeuge für Dienstfahrten einzusetzen haben.
+2
+Auf Dienstfahrten am Privatfahrzeug entstandene Schäden werden nach
+den Richtlinien der Regierung für die Schadensregelung bei Motorfahrzeugunfällen über den Fonds für nicht versicherte Risiken der kantonalen
+Verwaltung und Schulbetriebe übernommen. Gesuche sind auf dem
+Dienstweg an das Departement für Finanzen und Gemeinden zu richten.
 Art. 30
 Die Kilometervergütung für Dienstfahrten mit dem Auto beträgt 70 Rappen, für solche mit dem Motorrad oder Kleinmotorrad 30 Rappen.
 2
@@ -565,18 +582,17 @@ Die Kosten für Mietwagen und Flugreisen sind zu belegen.
 3
 Taxispesen werden vergütet, sofern besondere Umstände die Benützung
 dieses Transportmittels erfordern.
-Art. 32
-1
-Kann der Verpflegungs- oder Unterkunftsort nicht frei gewählt werden
-oder reichen die Vergütungsansätze nicht aus, können belegte Spesen:
-a) bis zu einem Mehrbetrag von höchstens 20 Prozent der Ansätze gemäss Artikel 26 geltend gemacht werden;
-b) durch die Dienststelle in vollem Umfang bewilligt werden.
-1.01.2010
+1.07.2010
 
 Personalverordnung (PV)
 
 170.410
 
+Art. 32
+Kann der Verpflegungs- oder Unterkunftsort nicht frei gewählt werden 8. Sonderregelungen
+oder reichen die Vergütungsansätze nicht aus, können belegte Spesen:
+a) bis zu einem Mehrbetrag von höchstens 20 Prozent der Ansätze gemäss Artikel 26 geltend gemacht werden;
+b) durch die Dienststelle in vollem Umfang bewilligt werden.
 2
 Die Dienststellenleitenden oder die sie Vertretenden können ausserordentliche Auslagen für die Einladung auswärtiger Gesprächspartnerinnen
 und -partner in bedeutenden Angelegenheiten dem Kanton verrechnen.
@@ -585,6 +601,7 @@ Diese Spesenrechnungen sind zu belegen und gesondert einzureichen sowie vom Depa
 Das Departement kann in besonderen Fällen nach Anhören des POA
 Ausnahmeregelungen verfügen. Dies gilt beispielsweise für längere
 dienstliche Abwesenheiten vom Arbeitsort, wenn freie Tage in eine dienstliche Abwesenheit fallen oder für hohe Spesen wegen Kontrolltätigkeiten.
+1
 
 Art. 33
 1
@@ -593,8 +610,8 @@ Informatik
 kalen und Wohnungen von Mitarbeitenden entscheidet das Departement. und
 für dienstliche
 2
-Zwecke
-Der Kanton übernimmt die Kosten für angeordnete oder bewilligte Telefoneinrichtungen, die Abonnementsgebühr und die Taxen für dienstliche
+Der Kanton übernimmt die Kosten für angeordnete oder bewilligte Tele- Zwecke
+foneinrichtungen, die Abonnementsgebühr und die Taxen für dienstliche
 Gespräche.
 3
 Werden dienstliche Gespräche mit dem privaten Telefon oder in öffentlichen Telefonanlagen geführt, besteht nur Anspruch auf die Taxentschädigung.
@@ -618,27 +635,30 @@ Für sonstige Unkosten werden den verheirateten Mitarbeitenden bis Versetzungen
 In Härtefällen kann das Departement nach Anhören des POA höhere Vergütungen bewilligen.
 4
 Die dem Kanton verrechneten Kosten sind zu belegen.
-Art. 35
-1
-Werden private Räume für die Erfüllung dienstlicher Aufgaben zur Ver- Vergütung
-fügung gestellt, wird der auf den Raum entfallende Mietzinsanteil samt privater
-Diensträume
-Nebenkosten vergütet.
-2
-Die Vergütung für Diensträume im Eigentum der Mitarbeiterin oder des
-Mitarbeiters richtet sich nach den örtlichen Marktverhältnissen.
-1.01.2010
+
+1.07.2010
 
 11
 
 170.410
 
-Personalverordnung (PV)
-Das POA legt auf Antrag der Dienststelle die Vergütung fest.
-Diese Bestimmungen gelten nicht für Lehrpersonen an kantonalen Schulen.
+Vergütung
+privater
+Diensträume
 
+Personalverordnung (PV)
+
+Art. 35
+1
+Werden private Räume für die Erfüllung dienstlicher Aufgaben zur Verfügung gestellt, wird der auf den Raum entfallende Mietzinsanteil samt
+Nebenkosten vergütet.
+2
+Die Vergütung für Diensträume im Eigentum der Mitarbeiterin oder des
+Mitarbeiters richtet sich nach den örtlichen Marktverhältnissen.
 3
+Das POA legt auf Antrag der Dienststelle die Vergütung fest.
 4
+Diese Bestimmungen gelten nicht für Lehrpersonen an kantonalen Schulen.
 
 4.
 
@@ -648,9 +668,6 @@ Zivil- und
 Zivilschutzdienst
 
 Erwerbsausfallentschädigung
-
-Meldepflicht über
-Krankenabsenzen, Arztzeugnis
 
 12
 
@@ -684,25 +701,25 @@ Samstagen, Sonntagen und Feiertagen oder in der Freizeit;
 b) für Dienstleistungen während der Ferien.
 2
 Die Mitarbeitenden haben in den Fällen gemäss Absatz 1 die Erwerbsausfallentschädigung zurückzufordern.
-Art. 38
-1
-Krankheitsabsenzen sind unverzüglich der Dienststelle mitzuteilen. Dies
-gilt auch für Krankheitsfälle während der Ferien, wenn die Mitarbeiterin
-oder der Mitarbeiter die betroffenen Ferientage gemäss Artikel 47 nachbeziehen will.
 
-1.01.2010
+1.07.2010
 
 Personalverordnung (PV)
 
 170.410
 
+Art. 38
+Krankheitsabsenzen sind unverzüglich der Dienststelle mitzuteilen. Dies Meldepflicht über
+gilt auch für Krankheitsfälle während der Ferien, wenn die Mitarbeiterin Krankenabsenzen, Arztzeugnis
+oder der Mitarbeiter die betroffenen Ferientage gemäss Artikel 47 nachbeziehen will.
+2
 Krankheitsabsenzen von mehr als fünf Arbeitstagen sind mit einem Arztzeugnis zu belegen. Dieses muss den Umfang und die voraussichtliche
 Dauer der Arbeitsunfähigkeit enthalten. Die Dienststelle kann in begründeten Fällen ein Arztzeugnis vor Ablauf von fünf Arbeitstagen verlangen.
 3
 Das Arztzeugnis ist der Dienststelle zuhanden des POA einzureichen.
 4
 Die Dienststelle kann nach Anhören des POA jederzeit eine vertrauensärztliche Untersuchung anordnen.
-2
+1
 
 Art. 39
 Während der Arbeitsunfähigkeit zufolge Krankheit wird der ganze Lohn Lohnzahlung
@@ -736,29 +753,30 @@ Mitarbeitende mit
 schwankendem
 Arbeitsumfang
 
-Art. 42
-1
-Die Prämien für die Berufsunfallversicherung übernimmt der Kanton. Prämien,
-Die Prämien für die Nichtberufs-Unfallversicherung gehen zu Lasten der Versicherungsleistungen und
-Mitarbeitenden. Für die SUVA-Versicherten übernimmt der Kanton den selbstverPrämienanteil, der die Prämie der privaten UVG-Versicherten über- schuldete Arbeitsunfähigkeit
-steigt 1).
-1) Artikel 42 Absatz 1 dritter Satz tritt am 1. Januar 2008 in Kraft – siehe Art. 70
-
-Abs. 2.
-1.01.2010
+1.07.2010
 
 13
 
 170.410
 
 Personalverordnung (PV)
+
+Art. 42
+1
+Prämien,
+Die Prämien für die Berufsunfallversicherung übernimmt der Kanton.
+VersicherungsDie Prämien für die Nichtberufs-Unfallversicherung gehen zu Lasten der
+leistungen und
+Mitarbeitenden. Für die SUVA-Versicherten übernimmt der Kanton den
+selbstverschuldete Arbeits- Prämienanteil, der die Prämie der privaten UVG-Versicherten überunfähigkeit
+steigt 1).
+2
 Erwächst aus der Lohnzahlung während der Krankheit oder des Unfalls
 und aus allfälligen Versicherungsleistungen ein finanzieller Vorteil, ist der
 Lohn entsprechend zu kürzen.
 3
 Ist der Unfall auf grobes Verschulden der Mitarbeiterin oder des Mitarbeiters zurückzuführen, entscheidet das Departement auf Antrag des POA
 über eine Lohnkürzung.
-2
 
 Urlaub während
 der
@@ -772,7 +790,7 @@ Beiträge
 
 Art. 43
 Die Mitarbeiterin hat den Bezug des bezahlten Schwangerschafts- und
-Mutterschaftsurlaubs gemäss Artikel 38 PG 1) rechtzeitig mit einer ärztlichen Bestätigung über den voraussichtlichen Geburtstermin der Dienststelle zuhanden des POA zu melden.
+Mutterschaftsurlaubs gemäss Artikel 38 PG 2) rechtzeitig mit einer ärztlichen Bestätigung über den voraussichtlichen Geburtstermin der Dienststelle zuhanden des POA zu melden.
 2
 Fällt die Geburt nicht mit dem prognostizierten Termin zusammen, kann
 der nicht konsumierte Schwangerschaftsurlaub bei früherer Geburt nicht
@@ -797,6 +815,20 @@ nach der Geburt auf das Ende des Mutterschaftsurlaubs künden.
 Art. 44
 Die Pensionskassenbeiträge werden zwischen Mitarbeitenden und Kanton
 wie folgt aufgeteilt:
+
+1) Artikel 42 Absatz 1 dritter Satz tritt am 1. Januar 2008 in Kraft – siehe Art. 70
+
+Abs. 2.
+2) BR 170.400
+
+14
+
+1.07.2010
+
+170.410
+
+Personalverordnung (PV)
+
 BVG-Alter
 (Mann/Frau)
 
@@ -849,28 +881,6 @@ Prozent
 
 10,00
 
-1) BR 170.400
-
-14
-
-1.01.2010
-
-170.410
-
-Personalverordnung (PV)
-
-BVG-Alter
-(Mann/Frau)
-
-Gesamtbeitrag
-Prozent
-
-Mitarbeitende
-Prozent
-
-Kanton
-Prozent
-
 45–49
 
 21,0
@@ -913,6 +923,23 @@ b) mindestens 20 Jahre beim Kanton tätig war und
 c) nicht oder gemäss Absatz 4 nicht genügend pensionsversichert ist.
 2
 Die Abgangsentschädigung wird wie folgt festgesetzt:
+
+1) Einfügung gemäss RB vom 11. August 2009; rückwirkend auf den 1. Januar
+
+2009 in Kraft getreten
+2) Einfügung gemäss RB vom 11. August 2009; am 1. September 2009 in Kraft
+
+getreten
+3) BR 170.400
+
+1.07.2010
+
+15
+
+170.410
+
+Personalverordnung (PV)
+
 Dienstjahre
 
 Alter
@@ -949,6 +976,12 @@ Alter
 24
 25
 26
+27
+28
+29
+30
+31
+32
 
 2,0
 
@@ -1132,58 +1165,6 @@ Alter
 
 8,0
 
-1) Einfügung gemäss RB vom 11. August 2009; rückwirkend auf den 1. Januar
-
-2009 in Kraft getreten
-2) Einfügung gemäss RB vom 11. August 2009; am 1. September 2009 in Kraft
-
-getreten
-3) BR 170.400
-
-1.01.2010
-
-15
-
-170.410
-
-Personalverordnung (PV)
-
-Dienstjahre
-
-Alter
-50
-
-51
-
-52
-
-53
-
-54
-
-55
-
-56
-
-57
-
-58
-
-59
-
-60
-
-61
-
-62
-
-27
-28
-29
-30
-31
-32
-
 5,5
 
 6,0
@@ -1355,9 +1336,7 @@ Wird ein Arbeitsverhältnis wegen schuldhaften Verhaltens einer Mitarbeiterin od
 Ferienanspruch
 bei Stundenlohn
 
-Ausgleich von
-Krankheits- oder
-Unfalltagen während der Ferien
+16
 
 WEITERE RECHTE
 
@@ -1370,24 +1349,22 @@ und beträgt bei einem Ferienanspruch von:
 a) 20 Arbeitstagen 8,33 Prozent;
 b) 25 Arbeitstagen 10,64 Prozent;
 c) 30 Arbeitstagen 13,04 Prozent.
-3
-Als Bruttolohn gelten alle Lohnbezüge mit Ausnahme des 13. Monatslohnes und der Dienstalterszulage gemäss Artikel 42 Absatz 2 PG 1).
-Art. 47
-Ferientage, die durch Krankheit oder Unfall beeinträchtigt werden, dürfen nachbezogen werden, wenn der Erholungszweck der Ferien dadurch
-vereitelt wird.
 
-1
-
-1) BR 170.400
-
-16
-
-1.01.2010
+1.07.2010
 
 Personalverordnung (PV)
 
 170.410
 
+Als Bruttolohn gelten alle Lohnbezüge mit Ausnahme des 13. Monatslohnes und der Dienstalterszulage gemäss Artikel 42 Absatz 2 PG 1).
+3
+
+Art. 47
+Ferientage, die durch Krankheit oder Unfall beeinträchtigt werden, dür- Ausgleich von
+oder
+fen nachbezogen werden, wenn der Erholungszweck der Ferien dadurch KrankheitsUnfalltagen wähvereitelt wird.
+rend der Ferien
+2
 Der Ausgleich ist mit einem Arztzeugnis, das die Arbeitsunfähigkeit vom
 ersten Tag an bescheinigt, geltend zu machen.
 3
@@ -1396,7 +1373,7 @@ Arbeitsunfähigkeit bezogen, zählen sie voll. Davon ausgenommen ist der
 Bezug einzelner Ferientage.
 4
 Diese Bestimmungen gelten nicht für Lehrpersonen an kantonalen Schulen.
-2
+1
 
 Art. 48
 1
@@ -1425,31 +1402,33 @@ entage übertragen werden.
 2
 Ist der Ferienbezug aus betrieblichen oder anderen triftigen Gründen
 nicht möglich, kann die Dienststelle die Übertragung von höchstens fünfzehn Ferientagen bewilligen oder anordnen.
-3
-Über die Übertragung einer höheren Anzahl Ferientage entscheidet das
-Departement nach Anhören des POA.
-Art. 50
-1
-Können ausnahmsweise die Ferien aus betrieblichen oder anderen trifti- Finanzielle AbRückgen Gründen nicht bezogen werden, entscheidet über die finanzielle Ab- geltung,
-forderung zuviel
-geltung nach Anhören des POA:
-bezahlter Ferien
-a) beim Austritt aus dem kantonalen Dienst die Dienststelle;
-b) während des Arbeitsverhältnisses das Departement.
 
-1.01.2010
+1) BR 170.400
+
+1.07.2010
 
 17
 
 170.410
 
 Personalverordnung (PV)
+Über die Übertragung einer höheren Anzahl Ferientage entscheidet das
+Departement nach Anhören des POA.
+3
+
+Finanzielle Abgeltung, Rückforderung zuviel
+bezahlter Ferien
+
+Art. 50
+1
+Können ausnahmsweise die Ferien aus betrieblichen oder anderen triftigen Gründen nicht bezogen werden, entscheidet über die finanzielle Abgeltung nach Anhören des POA:
+a) beim Austritt aus dem kantonalen Dienst die Dienststelle;
+b) während des Arbeitsverhältnisses das Departement.
+2
 Hinterbliebene von Mitarbeitenden haben keinen Anspruch auf finanzielle Abgeltung des Ferienrestguthabens.
 3
 Im Zeitpunkt des Austritts zu viel bezogene Ferien können mit dem
 Lohn verrechnet oder zurückgefordert werden.
-2
-
 Art. 51
 Der Anspruch richtet sich nach dem letzten Eintritt beim Kanton. Die
 Anstellungsinstanz berücksichtigt in besonderen Fällen frühere volle
@@ -1477,9 +1456,6 @@ Mitarbeitenden
 
 Abschiedsgeschenk
 
-Unbezahlte
-Urlaube
-
 Art. 52
 Für die Berechnung der Zulage gemäss Artikel 42 Absatz 2 PG 1) ist in
 der Regel der Lohn des Auszahlungsmonats massgebend.
@@ -1492,32 +1468,33 @@ Mitarbeitenden werden im Rahmen einer Feier geehrt.
 Art. 54
 1
 Die Dienststellen können austretenden Mitarbeitenden nach fünf erfüllten Dienstjahren ein Abschiedsgeschenk überreichen.
-2
-Der Wert des Geschenkes darf nach 5 Dienstjahren höchstens 100 Franken, nach 10 Dienstjahren höchstens 200 Franken und nach 15 Dienstjahren höchstens 400 Franken betragen.
-3
-Die Departemente können diese Ansätze in besonderen Fällen angemessen erhöhen.
-Art. 55
-1
-Die Dienststellen können den Mitarbeitenden bis zu zehn unbezahlte Urlaubstage pro Kalenderjahr bewilligen. Die Anzahl der bewilligten Tage
-ist einmal jährlich dem POA für den Lohnabzug zu melden. Längere unbezahlte Urlaube sind rechtzeitig vor dem Bezug dem POA mitzuteilen.
 
 1) BR 170.400
 
 18
 
-1.01.2010
+1.07.2010
 
 Personalverordnung (PV)
 
 170.410
 
+Der Wert des Geschenkes darf nach 5 Dienstjahren höchstens 100 Franken, nach 10 Dienstjahren höchstens 200 Franken und nach 15 Dienstjahren höchstens 400 Franken betragen.
+3
+Die Departemente können diese Ansätze in besonderen Fällen angemessen erhöhen.
+2
+
+Art. 55
+1
+Die Dienststellen können den Mitarbeitenden bis zu zehn unbezahlte Ur- Unbezahlte
+laubstage pro Kalenderjahr bewilligen. Die Anzahl der bewilligten Tage Urlaube
+ist einmal jährlich dem POA für den Lohnabzug zu melden. Längere unbezahlte Urlaube sind rechtzeitig vor dem Bezug dem POA mitzuteilen.
 2
 Bei unbezahlten Urlauben bis zu zehn Arbeitstagen übernehmen die Mitarbeitenden und der Kanton die Beiträge an die Pensionskasse. Bei einem
 Urlaub von mehr als zehn Arbeitstagen übernimmt die beurlaubte Person
 die Arbeitgeber- und Arbeitnehmerbeiträge.
 3
 Unbezahlte Urlaube von mehr als sechs Monaten werden für die Festlegung des Dienstaltersurlaubs gemäss Artikel 42 PG 1) nicht mitgerechnet.
-
 Art. 56
 1
 Kurzurlaube
@@ -1538,6 +1515,17 @@ derselbe Urlaub gewährt;
 c) höchstens drei Tage für dienstlich befohlene Wohnortswechsel;
 d) höchstens zwei Tage in öffentlichen Angelegenheiten unter Vorbehalt
 von Artikel 57 PG 2) und Artikel 61. Anspruch auf bezahlten Urlaub
+
+1) BR 170.400
+2) BR 170.400
+
+1.07.2010
+
+19
+
+170.410
+
+Personalverordnung (PV)
 für Behördenbesuche und -vorladungen besteht nur, wenn diese im
 öffentlichen Interesse liegen;
 e) höchstens fünf Tage für die Leiterausbildung in J+S, bei den Jungschützen und bei anderen Jugendorganisationen. Bei der Teilnahme
@@ -1548,19 +1536,7 @@ f) höchstens drei Tage für nichtamtliche Delegationen an Berufsverbandstage, s
 und die berufliche Weiterbildung der Mitarbeiterin oder des Mitarbeiters fördert;
 g) für die Dauer des obligatorischen Feuerwehrdienstes;
 h) für die Dauer der militärischen Rekrutierung und Inspektionen;
-1) BR 170.400
-2) BR 170.400
-
-1.01.2010
-
-19
-
-170.410
-
-Personalverordnung (PV)
-i)
-
-höchstens drei Tage pro Fall bei Krankheit eigener Kinder oder pflegebedürftiger Personen, wenn die Hilfeleistung nicht von einer anderen Person wahrgenommen werden kann;
+i) höchstens drei Tage pro Fall bei Krankheit eigener Kinder oder pflegebedürftiger Personen, wenn die Hilfeleistung nicht von einer anderen Person wahrgenommen werden kann;
 j) gesamthaft einen halben Tag für die Stellensuche nach der Kündigung der Arbeitsstelle.
 3
 Die Bestimmungen gemäss den Absätzen 1 und 2 gelten sinngemäss
@@ -1575,6 +1551,8 @@ In besonderen Fällen kann das Departement nach Anhören des POA längere bezahl
 Schutz der
 Gesundheit
 
+20
+
 Art. 57
 1
 Der Kanton trifft geeignete Massnahmen für die gesundheitliche Vorsorge und den Schutz der Mitarbeitenden gegen psychische und physische
@@ -1585,26 +1563,18 @@ Mit einem Rehabilitations-Management wird die Erhaltung der Arbeitsfähigkeit so
 3
 Das POA kann im Auftrag der zuständigen Instanz Massnahmen zur Erhaltung der Gesundheit und vertrauensärztliche Untersuchungen anordnen.
 
-Art. 57a 1)
-Kostenübernahme Das Departement entscheidet über die Kostenübernahme für einen
-Rechtsbeistand
-Rechtsbeistand gemäss Artikel 47 PG 2).
-
-1) Einfügung gemäss Art. 1 Ziff. 1 der Verordnung betreffend die Übertragung von
-
-Befugnissen der Regierung auf die Departemente und Dienststellen, BR
-170.340; am 1. Januar 2009 in Kraft getreten.
-2) BR 170.400
-
-20
-
-1.01.2010
+1.07.2010
 
 Personalverordnung (PV)
 
-IV.
-
 170.410
+
+Art. 57a 1)
+Das Departement entscheidet über die Kostenübernahme für einen Kostenübernahme
+Rechtsbeistand
+Rechtsbeistand gemäss Artikel 47 PG 2).
+
+IV.
 
 Pflichten der Mitarbeitenden
 
@@ -1640,16 +1610,32 @@ Die Mitwirkung als Partei, Zeugin oder Zeuge sowie als Sachverständige
 oder Sachverständiger in einem Gerichtsverfahren bedarf der Ermächtigung des Departements, sofern eine Entbindung vom Amtsgeheimnis erforderlich ist. Die Ermächtigungspflicht gilt auch nach Beendigung des
 Arbeitsverhältnisses.
 
+1) Einfügung gemäss Art. 1 Ziff. 1 der Verordnung betreffend die Übertragung von
+
+Befugnissen der Regierung auf die Departemente und Dienststellen, BR
+170.340; am 1. Januar 2009 in Kraft getreten.
+2) BR 170.400
+1.07.2010
+
+21
+
+170.410
+
+Personalverordnung (PV)
+
 V.
+Öffentliche
+Nebenämter und
+Nebenbeschäftigungen
+
+Personalförderung und -entwicklung,
+1. Allgemeines
 
 Verschiedene Bestimmungen
 
 Art. 61
 1
-Das Gesuch um Bewilligung von Nebenämtern und Nebenbeschäftigun- Öffentliche
-und
-gen ist grundsätzlich vor der Übernahme über den Dienstweg dem Depar- Nebenämter
-Nebenbeschäftitement einzureichen. Finden Nominationen statt, ist eine provisorische gungen
+Das Gesuch um Bewilligung von Nebenämtern und Nebenbeschäftigungen ist grundsätzlich vor der Übernahme über den Dienstweg dem Departement einzureichen. Finden Nominationen statt, ist eine provisorische
 Bewilligung nach Möglichkeit vorher einzuholen.
 2
 Bewilligungspflichtig im Sinne von Artikel 57 Absatz 2 Litera a PG 1)
@@ -1657,18 +1643,7 @@ sind insbesondere:
 a) alle Tätigkeiten, die ganz oder teilweise in die ordentliche Arbeitszeit
 fallen;
 b) alle Tätigkeiten, die zu Interessenkollisionen führen können;
-1) BR 170.400
-
-1.01.2010
-
-21
-
-170.410
-
-Personalverordnung (PV)
-c)
-
-die Ausübung öffentlicher Ämter, mit Ausnahme von Ämtern mit geringer Beanspruchung;
+c) die Ausübung öffentlicher Ämter, mit Ausnahme von Ämtern mit geringer Beanspruchung;
 d) Präsidien in bedeutenden regionalen, kantonalen oder schweizerischen Organisationen;
 e) Vorstandstätigkeiten in Organisationen von gesamtschweizerischer
 Bedeutung;
@@ -1681,47 +1656,43 @@ die Bewilligungspflicht, hat das POA diese zu prüfen.
 4
 Über die Gewährung eines bezahlten Urlaubs und die Ablieferung allfälliger Gebühren und Entschädigungen entscheidet das Departement unter
 Berücksichtigung der Rahmenordnung der Regierung.
-
-Personalförderung und -entwicklung,
-1. Allgemeines
-
-2. Entscheid
-
 Art. 62
 1
 Der Kanton unterstützt und fördert die Aus- und Weiterbildung der Mitarbeitenden und des Lernpersonals.
 2
 Die Mitarbeitenden bemühen sich persönlich um berufliche Weiterbildung. Sie können zur Weiterbildung verpflichtet werden.
 3
-Für jeden bezahlten Urlaubstag gemäss Artikel 42 Absatz 1 PG 1), der für
+Für jeden bezahlten Urlaubstag gemäss Artikel 42 Absatz 1 PG 2), der für
 die im Interesse des Kantons liegende Aus- oder Weiterbildung eingesetzt
 wird, wird ein zusätzlicher bezahlter Aus- oder Weiterbildungstag gewährt, sofern dies betrieblich möglich ist. Diese vom Kanton zusätzlich
 zur Verfügung gestellten Aus- oder Weiterbildungstage dürfen während
+1) BR 170.400
+2) BR 170.400
+
+22
+
+1.07.2010
+
+Personalverordnung (PV)
+
+170.410
+
 der gesamten Anstellungszeit beim Kanton nicht mehr als 30 Tage ausmachen. Diese Bestimmungen gelten nicht für Lehrpersonen an kantonalen
 Schulen.
 4
 Das POA erstellt jährlich ein Kursprogramm für die interne Aus- und
 Weiterbildung und erlässt die erforderlichen Weisungen.
 Art. 63
-Die Dienststelle entscheidet über den Besuch von Aus- und Weiterbildungsveranstaltungen ihrer Mitarbeitenden.
+1
+Die Dienststelle entscheidet über den Besuch von Aus- und Weiterbil- 2. Entscheid
+dungsveranstaltungen ihrer Mitarbeitenden.
 2
 Dauert eine zusammenhängende Aus- oder Weiterbildung während der
 ordentlichen Arbeitszeit über zehn Tage oder übersteigen die Aufwendungen des Kantons gemäss Artikel 65 Absatz 1 8 000 Franken, entscheidet
 die Dienststelle nach Anhören des POA. Die Regelung über die Aus- und
-1
-
-1) BR 170.400
-
-22
-
-1.01.2010
-
-Personalverordnung (PV)
-
-170.410
-
 Weiterbildung ist in diesen Fällen mit der Mitarbeiterin oder mit dem Mitarbeiter schriftlich zu vereinbaren.
 Art. 64
+1
 Der Kanton trägt die Kosten der von ihm veranlassten Personalförde- 3. Kostenübernahme
 rungs- und -entwicklungsmassnahmen.
 2
@@ -1757,10 +1728,17 @@ Kurskosten und Spesen
 -5
 Über die Höhe der Kostenbeteiligung entscheidet die Dienststelle im
 Einvernehmen mit dem POA.
-1
-
 Art. 65
 Übersteigen die Aufwendungen des Kantons (Kurskosten, Spesen, Lohn- 4. Rückzahlungskosten einschliesslich Funktionszulagen, Besondere Sozialzulagen, 13. pflicht
+1
+
+1.07.2010
+
+23
+
+170.410
+
+Personalverordnung (PV)
 Monatslohn und Beiträge an soziale Einrichtungen) pro zusammenhängende Aus- oder Weiterbildung 8 000 Franken, ist die Mitarbeiterin oder
 der Mitarbeiter unter den nachfolgenden Voraussetzungen zur Rückzahlung des übersteigenden Teils verpflichtet.
 2
@@ -1772,36 +1750,25 @@ Die Zweijahresfrist gemäss Absatz 2 kann bei kostenaufwändiger Ausoder Weiterb
 4
 Der Kanton kann die bereits geleisteten und noch entstehenden Kosten
 zurückfordern, wenn die Mitarbeiterin oder der Mitarbeiter ohne stichhaltige Gründe die Aus- oder Weiterbildung nicht antritt oder abbricht oder
-1
-
-1.01.2010
-
-23
-
-170.410
-
-Personalverordnung (PV)
 nicht zur Prüfung antritt. Dasselbe gilt, wenn eine Aus- oder Weiterbildung mit einem formellen Abschluss nicht bestanden wird, weil die zumutbaren Anstrengungen nicht unternommen wurden.
 5
 Das Departement kann bei Vorliegen triftiger Gründe und nach Anhören
 des POA auf die Erstattung verzichten.
 
-5. Beanspruchung
+Art. 66
+5. Beanspruchung 1 Als Arbeitszeit gilt grundsätzlich nur die in die ordentliche Arbeitszeit
 der Arbeitszeit
+fallende Aus- oder Weiterbildung.
+2
+Fällt die Aus- oder Weiterbildung in die Freizeit oder ist sie freiwillig
+und liegen triftige Gründe vor, kann die Dienststelle nach Anhören des
+POA diese ausnahmsweise als Arbeitszeit teilweise oder ganz anrechnen.
 
 Mitarbeiterbeurteilung
 
 Betriebliche
 Vorschläge
 
-Art. 66
-1
-Als Arbeitszeit gilt grundsätzlich nur die in die ordentliche Arbeitszeit
-fallende Aus- oder Weiterbildung.
-2
-Fällt die Aus- oder Weiterbildung in die Freizeit oder ist sie freiwillig
-und liegen triftige Gründe vor, kann die Dienststelle nach Anhören des
-POA diese ausnahmsweise als Arbeitszeit teilweise oder ganz anrechnen.
 Art. 67
 Leistungen, fachliche Qualitäten, Einsatz und Verhalten der Mitarbeitenden sind jährlich zu beurteilen. Dabei sind eine Standortbestimmung vorzunehmen und die weiteren Ziele festzulegen. Bei Vorgesetzten ist zudem
 die Führung zu beurteilen.
@@ -1813,27 +1780,32 @@ werden.
 VI.
 Übergangsbestimmungen
 
-Aufhebung
-bisherigen
-Rechts,
-Inkrafttreten
+24
 
 Schlussbestimmungen
 
 Art. 69
 Für die Festlegung der individuellen Entlöhnung für das Jahr 2007 gelten
 die Bestimmungen der mit dieser Verordnung aufgehobenen Ausführungsbestimmungen zur Personalverordnung, insbesondere Artikel 12 und 17.
+1.07.2010
+
+Personalverordnung (PV)
+
+170.410
+
 Art. 70
-1
-Diese Verordnung tritt gleichzeitig mit dem Personalgesetz in Kraft 1)
-und ersetzt die Ausführungsbestimmungen zur Verordnung über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden vom 23.
+Diese Verordnung tritt gleichzeitig mit dem Personalgesetz in Kraft 1) Aufhebung
+und ersetzt die Ausführungsbestimmungen zur Verordnung über das Ar- bisherigen
+Rechts,
+beitsverhältnis der Mitarbeitenden des Kantons Graubünden vom 23. Inkrafttreten
 Oktober 2001. Vorbehalten bleibt Absatz 2.
 2
 Artikel 16 Absatz 2 und Absatz 3 sowie Artikel 42 Absatz 1 dritter Satz
 treten am 1. Januar 2008 in Kraft.
+1
 
 1) Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
 
-24
+1.07.2010
 
-1.01.2010
+25
