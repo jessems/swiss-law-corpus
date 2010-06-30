@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accord international sur les céréales de 1995"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20090701-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Texte original
 
 Accord international
 sur les céréales de 1995
-(Etat le 1er juillet 2009)
+(Etat le 1er juillet 2010)
 
 Préambule
 Les signataires du présent Accord,
@@ -1172,11 +1172,6 @@ Conférence ministérielle de Singapour en 1996;
 Reconnaissant que les pays bénéficiaires et les membres ont leurs propres politiques
 en matière d’aide alimentaire et des questions qui y sont liées et que l’ultime objectif
 de l’aide alimentaire réside dans l’élimination du besoin d’aide alimentaire luimême;
-Souhaitant améliorer l’efficacité et la qualité de l’aide alimentaire en tant
-qu’instrument à l’appui de la sécurité alimentaire dans les pays en développement,
-notamment pour réduire la pauvreté et la faim des groupes les plus vulnérables, et
-renforcer la coordination et la coopération des membres dans le domaine de l’aide
-alimentaire;
 
 RO 2002 4110
 8
@@ -1188,6 +1183,11 @@ Ac. international sur les céréales
 
 0.916.111.311
 
+Souhaitant améliorer l’efficacité et la qualité de l’aide alimentaire en tant
+qu’instrument à l’appui de la sécurité alimentaire dans les pays en développement,
+notamment pour réduire la pauvreté et la faim des groupes les plus vulnérables, et
+renforcer la coordination et la coopération des membres dans le domaine de l’aide
+alimentaire;
 sont convenues de ce qui suit:
 
 Partie I
@@ -1235,17 +1235,17 @@ dispositions de la présente Convention;
 v) le terme «Convention» désigne la Convention relative à l’aide alimentaire de 1999;
 vi) le sigle «CAD» signifie le Comité d’assistance au développement de
 l’OCDE;
-vii) l’expression «pays en développement» signifie tout pays ou territoire
-éligible à recevoir de l’aide alimentaire aux termes de l’art. VII;
-viii) l’expression «produit éligible» signifie un produit, visé à l’art. IV, qui
-peut être fourni en guise d’aide alimentaire par un membre comme étant
-sa contribution aux termes de la présente Convention;
 23
 
 0.916.111.311
 
 Agriculture
 
+vii) l’expression «pays en développement» signifie tout pays ou territoire
+éligible à recevoir de l’aide alimentaire aux termes de l’art. VII;
+viii) l’expression «produit éligible» signifie un produit, visé à l’art. IV, qui
+peut être fourni en guise d’aide alimentaire par un membre comme étant
+sa contribution aux termes de la présente Convention;
 ix) le «Directeur exécutif» désigne le Directeur exécutif du Conseil international des céréales;
 x) le sigle «f.o.b.» signifie franco à bord;
 xi) les termes «produits alimentaires» ou «aide alimentaire» incluent, le cas
@@ -1276,24 +1276,25 @@ xxi) le terme «valeur» signifie l’engagement d’un membre dans une monnaie 
 xxii) l’expression «équivalent blé» désigne le montant de l’engagement ou
 de la contribution d’un membre, telle qu’évaluée selon l’art. V;
 xxiii) le sigle «OMC» désigne l’Organisation mondiale du commerce;
-xxiv) le terme «année» désigne, sauf indication contraire, la période du
-1er juillet au 30 juin.
-b)
 
 24
-
-Toute mention dans la présente Convention d’un «gouvernement» ou de
-«gouvernements» ou d’un «membre» est réputée valoir aussi pour la Communauté européenne (dénommée ci-après la CE). En conséquence, toute
-mention, dans la présente Convention, de la «signature» ou du «dépôt des
 
 Ac. international sur les céréales
 
 0.916.111.311
 
+xxiv) le terme «année» désigne, sauf indication contraire, la période du
+1er juillet au 30 juin.
+b)
+
+Toute mention dans la présente Convention d’un «gouvernement» ou de
+«gouvernements» ou d’un «membre» est réputée valoir aussi pour la Communauté européenne (dénommée ci-après la CE). En conséquence, toute
+mention, dans la présente Convention, de la «signature» ou du «dépôt des
 instruments de ratification, d’acceptation ou d’approbation» ou d’un «instrument d’adhésion» ou d’une «déclaration d’application à titre provisoire»
 par un gouvernement est réputée, dans le cas de la CE, valoir aussi pour la
 signature ou pour la déclaration d’application à titre provisoire au nom de la
 CE par son autorité compétente, ainsi que pour le dépôt de l’instrument requis par la procédure institutionnelle de la CE pour la conclusion d’un accord international.
+
 c)
 
 Toute mention dans la présente Convention d’un «gouvernement», de «gouvernements» ou d’un «membre» sera considérée, en tant que de besoin,
@@ -1332,12 +1333,6 @@ d)
 
 Que leur engagement soit exprimé en tonnage, en valeur ou en une combinaison de tonnage et de valeur, les membres peuvent également inclure une
 valeur indicative qui représente son coût estimatif total, y compris les coûts
-de transport et autres coûts opérationnels associés aux opérations d’aide alimentaire.
-
-e)
-
-Sous réserve des dispositions de l’art. VI, l’engagement de chaque membre
-sera le suivant:
 
 RS 0.632.21
 RS 0.632.20
@@ -1346,6 +1341,13 @@ RS 0.632.20
 
 0.916.111.311
 
+Agriculture
+
+de transport et autres coûts opérationnels associés aux opérations d’aide alimentaire.
+e)
+
+Sous réserve des dispositions de l’art. VI, l’engagement de chaque membre
+sera le suivant:
 Membre
 
 Argentine
@@ -1364,8 +1366,6 @@ Suisse
 2
 
 26
-
-Agriculture
 
 Tonnage1
 (équivalent blé)
@@ -1443,17 +1443,16 @@ cours d’une période n’excédant pas trois ans, à condition que l’engagem
 soit d’au moins 10 000 tonnes ou une valeur appropriée au cours de la première année de l’adhésion et augmente d’au moins 5000 tonnes par an ou
 une valeur appropriée au cours de chaque année suivante.
 
-j)
-
-Tous les produits fournis en tant qu’aide alimentaire doivent satisfaire aux
-normes internationales de qualité, être compatibles avec les régimes alimentaires et les besoins nutritionnels des bénéficiaires et, à l’exception des semences, être propres à la consommation humaine.
-
 Ac. international sur les céréales
+
+j)
 
 Art. IV
 
 0.916.111.311
 
+Tous les produits fournis en tant qu’aide alimentaire doivent satisfaire aux
+normes internationales de qualité, être compatibles avec les régimes alimentaires et les besoins nutritionnels des bénéficiaires et, à l’exception des semences, être propres à la consommation humaine.
 Produits
 
 a)
@@ -1493,30 +1492,25 @@ les pourcentages stipulés aux al. i) et ii) qui précèdent seront calculés
 séparément en termes de tonnage d’une part et de valeur d’autre part,
 sans compter les coûts de transport et autres coûts opérationnels.
 
+27
+
+0.916.111.311
 c)
+
+Art. V
 
 Dans le cadre de leur engagement, les membres peuvent fournir des micronutriments en association avec des produits éligibles. Ils sont encouragés à
 fournir, le cas échéant, des produits d’aide alimentaire fortifiés, notamment
 dans les situations d’urgence et dans le cadre de projets de développement
 ciblés.
+Equivalence
 
-Art. V
 a)
 
-Equivalence
 Les contributions sont comptabilisées en termes de leur équivalent blé de la
 façon suivante:
-27
-
-0.916.111.311
-
-Agriculture
-
-i)
-ii)
-
-les céréales propres à la consommation humaine équivalent au blé;
-les contributions en riz sont déterminées selon la relation existant entre
+i) les céréales propres à la consommation humaine équivalent au blé;
+ii) les contributions en riz sont déterminées selon la relation existant entre
 le prix international à l’exportation du riz et celui du blé, conformément
 aux règles établies dans le Règlement intérieur;
 iii) l’équivalence des produits de première ou de deuxième transformation
@@ -1524,6 +1518,7 @@ de céréales ou de riz est déterminée selon leur teneur respective en céréa
 intérieur;
 iv) l’équivalence des légumineuses, des semences de céréales, de riz ou autres cultures vivrières et de tous les autres produits éligibles est basée
 sur leur coût d’achat conformément aux règles établies dans le Règlement intérieur.
+
 b)
 
 Dans le cas des contributions sous forme de mélanges de produits, seule la
@@ -1543,6 +1538,10 @@ ces produits ou aux prix du blé pratiqués sur le marché international, confor
 
 Art. VI
 
+28
+
+Agriculture
+
 Report ou crédit
 
 a)
@@ -1560,32 +1559,31 @@ session qui suit la fin de l’année en question. À moins que le Comité n’e
 décide autrement, la quantité non satisfaite est ajoutée à l’engagement du
 membre au titre de l’année suivante.
 
+Ac. international sur les céréales
+
 c)
+
+0.916.111.311
 
 Si un membre dépasse ses obligations au titre d’une année quelconque, jusqu’à 5 % du total de son engagement ou bien le montant de l’excédent, le
 moindre des deux peut être porté à valoir sur l’engagement du membre au titre de l’exercice suivant.
 
 Art. VII
-a)
-
-28
 
 Pays bénéficiaires
+
+a)
 
 Aux termes de la présente Convention, il peut être fourni une aide alimentaire aux pays et territoires en développement qui sont énumérés à
 l’annexe B, à savoir:
 i) les pays les moins avancés;
 ii) les autres pays à faible revenu;
-
-Ac. international sur les céréales
-
-0.916.111.311
-
 iii) les pays à revenu intermédiaire de la tranche inférieure et autres pays
 visés dans la liste de l’OMC des pays en développement importateurs
 nets de produits alimentaires au moment de la négociation de la présente Convention, lorsqu’ils connaissent des urgences alimentaires ou
 des crises financières reconnues à l’échelle internationale induisant des
 urgences alimentaires ou lorsque les opérations d’aide alimentaire visent des groupes vulnérables.
+
 b)
 
 Aux fins du par. a) qui précède, toute modification apportée à la liste du
@@ -1625,6 +1623,9 @@ particulièrement compte de la réhabilitation et des objectifs de développemen
 l’aide alimentaire fournie atteigne à temps les bénéficiaires auxquels elle est
 destinée.
 
+29
+
+0.916.111.311
 e)
 
 Dans toute la mesure du possible, l’aide alimentaire non liée à une urgence
@@ -1643,15 +1644,9 @@ g)
 
 Au moment de l’identification des besoins d’aide alimentaire, les membres
 ou leurs partenaires doivent s’efforcer de se consulter au niveau régional et
-
-29
-
-0.916.111.311
-
-Agriculture
-
 au niveau du pays bénéficiaire, en vue d’élaborer une approche commune
 envers l’analyse des besoins.
+
 h)
 
 Les membres conviennent, le cas échéant, d’identifier les pays et les régions
@@ -1666,6 +1661,8 @@ d’action communs pour les pays prioritaires, si possible sur une base pluriann
 Art. IX
 
 30
+
+Agriculture
 
 Formes et conditions de l’aide
 
@@ -1695,6 +1692,10 @@ L’aide alimentaire fournie en vertu de la présente Convention sous forme de
 dons ne représentera pas moins de 80 % de la contribution d’un membre et,
 dans la mesure du possible, les membres s’efforceront de dépasser progressivement ce pourcentage.
 
+Ac. international sur les céréales
+
+0.916.111.311
+
 d)
 
 Les membres s’engagent à effectuer toutes leurs opérations d’aide alimentaire au titre de la présente Convention de manière à éviter tout préjudice à la
@@ -1708,11 +1709,7 @@ des exportations commerciales de produits agricoles ou autres marchandises et se
 ii) les transactions relevant de l’aide alimentaire, y compris l’aide alimentaire bilatérale qui est monétisée, s’effectuent conformément aux «Principes de la FAO en matière d’écoulement des excédents et obligations
 consultatives».
 
-Ac. international sur les céréales
-
 Art. X
-
-0.916.111.311
 
 Transport et livraison
 
@@ -1759,6 +1756,9 @@ b)
 Les membres prendront pleinement en considération les avantages qu’il y
 aurait à acheminer l’aide alimentaire par des circuits multilatéraux, en particulier le Programme alimentaire mondial.
 
+31
+
+0.916.111.311
 c)
 
 Dans le cadre de l’élaboration et de la mise en oeuvre de leurs opérations
@@ -1774,22 +1774,18 @@ dans le domaine de l’aide alimentaire, en vue de renforcer la cohérence des
 opérations d’aide alimentaire.
 
 Art. XII
-a)
 
 Achats locaux et transactions triangulaires
 
+a)
+
 Afin de promouvoir le développement agricole local, de renforcer les marchés régionaux et locaux et de rehausser la sécurité alimentaire à plus long
 terme des pays bénéficiaires, les membres doivent considérer la possibilité
-31
-
-0.916.111.311
-
-Agriculture
-
 de consacrer ou de diriger leurs contributions en espèces à l’achat de produits alimentaires:
 i) pour l’approvisionnement du pays bénéficiaire auprès d’autres pays en
 développement («transactions triangulaires»); ou
 ii) dans une région d’un pays en développement à des fins d’approvisionnement d’une autre région déficitaire du pays en question («achats locaux»).
+
 b)
 
 Les contributions en espèces ne seront, en principe, pas utilisées pour acheter à un pays un produit alimentaire qui est du même type que celui que le
@@ -1805,23 +1801,30 @@ d)
 Les membres veillent tout particulièrement à éviter toute incidence préjudiciable sur les consommateurs à faible revenu des fluctuations de prix résultant d’achats locaux.
 
 Art. XIII
+a)
 
 32
 
-Efficacité et impact
+Agriculture
 
-a)
+Efficacité et impact
 
 Dans toutes leurs transactions d’aide alimentaire, les membres veillent tout
 particulièrement à:
 i) éviter les effets adverses sur les récoltes, la production et les structures
 locales de commercialisation en adoptant un calendrier judicieux pour
 la distribution de l’aide alimentaire;
-ii) respecter les habitudes alimentaires locales et les besoins nutritionnels
+
+Ac. international sur les céréales
+
+0.916.111.311
+
+ii)
+
+respecter les habitudes alimentaires locales et les besoins nutritionnels
 des bénéficiaires et minimiser tout effet négatif possible sur leurs régimes alimentaires; et
 iii) faciliter la participation des femmes au processus de prise de décision et
 à la mise en oeuvre des opérations d’aide alimentaire, en renforçant ainsi la sécurité alimentaire au niveau des ménages.
-
 b)
 
 Les membres s’efforcent d’appuyer les efforts des gouvernements des pays
@@ -1834,10 +1837,6 @@ Les membres doivent appuyer et, le cas échéant, contribuer au renforcement
 de la capacité et des compétences des gouvernements bénéficiaires et des sociétés civiles respectives pour l’élaboration et la mise en oeuvre de stratégies
 de sécurité alimentaire afin de rehausser l’impact des programmes d’aide
 alimentaire.
-
-Ac. international sur les céréales
-
-0.916.111.311
 
 d)
 
@@ -1884,7 +1883,14 @@ Les membres sont incités à évaluer l’impact de leurs programmes d’aide
 alimentaire, distribués bilatéralement ou multilatéralement ou par le biais
 d’organisations non-gouvernementales, en se servant des indicateurs adéquats, tels que l’état nutritionnel des bénéficiaires et d’autres indicateurs associés à la sécurité alimentaire mondiale.
 
+33
+
+0.916.111.311
 Art. XIV
+
+34
+
+Agriculture
 
 Information et coordination
 
@@ -1901,19 +1907,11 @@ Les membres s’engagent à fournir les données statistiques et autres informat
 i) leurs expéditions d’aide, y compris les achats de produits réalisés grâce
 à des contributions en espèces, des achats locaux ou des opérations
 triangulaires, et celles distribuées par le biais d’organisations internationales;
-
-33
-
-0.916.111.311
-
-Agriculture
-
-ii)
-
-les accords qu’ils ont souscrits pour la fourniture à venir d’aide alimentaire;
+ii) les accords qu’ils ont souscrits pour la fourniture à venir d’aide alimentaire;
 iii) leurs politiques en matière de fourniture et de distribution d’aide alimentaire. Dans la mesure du possible, ces notifications sont faites par
 écrit au Directeur exécutif avant chacune des sessions ordinaires du
 Comité.
+
 c)
 
 Les membres qui effectuent des contributions au titre de la présente Convention sous la forme de contribution multilatérale en espèces à des organisations internationales doivent notifier l’exécution de leurs obligations conformément aux dispositions du Règlement intérieur.
@@ -1929,16 +1927,13 @@ e)
 
 Les membres doivent indiquer à l’avance au Comité le montant de leur engagement qui n’est pas faite sous forme de dons et les modalités de toute aide qui n’est pas fournie sous cette forme.
 
+Ac. international sur les céréales
+
+0.916.111.311
+
 Partie III
 Administration
 Art. XV
-
-11
-
-34
-
-Comité de l’aide alimentaire
-
 a)
 
 Le Comité de l’aide alimentaire, institué par la Convention relative à l’aide
@@ -1956,13 +1951,7 @@ Chaque membre du Comité désigne un représentant résidant au siège du
 Comité à qui les notifications du Secrétariat et autres communications relatives aux travaux du Comité sont normalement adressées. D’autres dispositions peuvent être prises par un membre quelconque du Comité en accord
 avec le Directeur exécutif.
 
-[RO 1968 663]
-
-Ac. international sur les céréales
-
 Art. XVI
-
-0.916.111.311
 
 Pouvoirs et fonctions
 
@@ -1990,6 +1979,10 @@ Le Comité peut recevoir des renseignements des pays bénéficiaires et consulte
 
 Art. XVII
 
+11
+
+Comité de l’aide alimentaire
+
 Président et Vice-Président
 
 a)
@@ -2003,6 +1996,15 @@ Le Président:
 i) approuve le projet d’ordre du jour de chaque session;
 ii) préside les sessions;
 iii) prononce l’ouverture et la clôture de chaque réunion et de chaque session;
+
+[RO 1968 663]
+
+35
+
+0.916.111.311
+
+Agriculture
+
 iv) soumet, au début de chaque session, le projet d’ordre du jour à
 l’approbation du Comité;
 v) dirige les débats et assure l’application du Règlement intérieur;
@@ -2010,7 +2012,6 @@ vi) donne la parole et statue sur toute motion d’ordre conformément au Règle
 vii) soumet les questions à la décision du Comité et annonce les décisions;
 et
 viii) statue sur toute motion d’ordre présentée par les délégués.
-
 c)
 
 Si le Président est obligé de s’absenter pendant une session, ou une partie
@@ -2029,16 +2030,7 @@ e)
 Le Vice-Président, lorsqu’il agit en qualité de Président, ou le Président
 temporaire ont les mêmes pouvoirs et fonctions que le Président.
 
-35
-
-0.916.111.311
 Art. XVIII
-
-Agriculture
-
-Sessions
-
-a)
 
 Le Comité se réunit au moins deux fois par an à l’occasion des sessions statutaires du Conseil international des céréales. Le Comité se réunit aussi à
 tout autre moment sur décision du Président, à la demande de trois membres,
@@ -2060,6 +2052,12 @@ Le siège du Comité est à Londres.
 
 Art. XIX
 
+36
+
+Sessions
+
+a)
+
 Secrétariat
 
 a)
@@ -2071,7 +2069,11 @@ b)
 
 Le Directeur exécutif applique les directives du Comité et exerce les fonctions stipulées par la présente Convention et par son Règlement intérieur.
 
+Ac. international sur les céréales
+
 Art. XX
+
+0.916.111.311
 
 Manquements et différends
 
@@ -2095,8 +2097,6 @@ Dépositaire
 Le Secrétaire général des Nations Unies est désigné comme dépositaire de la présente Convention.
 Art. XXII
 
-36
-
 Signature et ratification
 
 a)
@@ -2107,16 +2107,11 @@ La présente Convention sera ouverte du 1er mai 1999 au 30 juin 1999 inclus,
 b)
 
 La présente Convention est soumise à la ratification, à l’acceptation ou à
-l’approbation de chaque gouvernement signataire conformément à ses pro-
-
-Ac. international sur les céréales
-
-0.916.111.311
-
-cédures constitutionnelles. Les instruments de ratification, d’acceptation ou
+l’approbation de chaque gouvernement signataire conformément à ses procédures constitutionnelles. Les instruments de ratification, d’acceptation ou
 d’approbation seront déposés auprès du dépositaire au plus tard le 30 juin
 1999, étant entendu que le Comité pourra accorder une ou plusieurs prolongations de délai à tout gouvernement signataire qui n’aura pas déposé son
 instrument de ratification, d’acceptation ou d’approbation à cette date.
+
 c)
 
 Tout gouvernement signataire peut déposer auprès du dépositaire une déclaration d’application à titre provisoire de la présente Convention. Il applique
@@ -2130,16 +2125,18 @@ signature, ratification, acceptation, approbation, application à titre provisoi
 de la présente Convention et toute adhésion à cette Convention.
 
 Art. XXIII
+a)
 
 Adhésion
-
-a)
 
 La présente Convention est ouverte à l’adhésion de tout gouvernement visé
 au par. e) de l’art. III qui n’a pas signé la présente Convention. Les instruments d’adhésion seront déposés auprès du dépositaire au plus tard le 30 juin
 1999, étant entendu que le Comité pourra accorder une ou plusieurs prolongations de délai à tout gouvernement qui n’aura pas déposé son instrument à
 cette date.
 
+37
+
+0.916.111.311
 b)
 
 Lorsque la présente Convention sera entrée en vigueur conformément aux
@@ -2155,44 +2152,47 @@ le dépôt de son instrument d’adhésion. Un tel gouvernement applique la pré
 provisoirement y être partie.
 
 Art. XXIV
-a)
-
-Entrée en vigueur
 
 La présente Convention entrera en vigueur le 1er juillet 1999 si, au 30 juin
 1999, des gouvernements dont les engagements cumulés, tels que visés au
 par. e) de l’art. III, représentent au moins 75 pour cent du total des engagements de tous les gouvernements mentionnés dans ledit paragraphe, ont déposé des instruments de ratification, d’acceptation, d’approbation ou
-d’adhésion, ou des déclarations d’application à titre provisoire, et sous réser-
+d’adhésion, ou des déclarations d’application à titre provisoire, et sous réserve que la Convention sur le commerce des céréales de 199512 soit en vigueur.
 
-37
-
-0.916.111.311
-
-Agriculture
-
-ve que la Convention sur le commerce des céréales de 199512 soit en vigueur.
 b)
 
 Si la présente Convention n’entre pas en vigueur conformément aux dispositions du par. a) du présent article, les gouvernements qui auront déposé des
 instruments de ratification, d’acceptation, d’approbation ou d’adhésion, ou
 des déclarations d’application à titre provisoire, pourront décider unanimement qu’elle entrera en vigueur entre eux-mêmes, sous réserve que la Convention sur le commerce des céréales de 1995 soit en vigueur.
 
-Art. XXV
-
-12
-13
+a)
 
 38
 
-Durée et retrait
+Entrée en vigueur
 
 a)
+
+Art. XXV
+
+12
+
+Agriculture
+
+Durée et retrait
 
 À moins qu’elle ne soit prorogée en application du par. b) du présent article
 ou qu’il n’y soit mis fin auparavant en application du par. f) du présent article, la présente Convention restera en vigueur jusqu’au 30 juin 2002 inclus,
 sous réserve que la Convention sur le commerce des céréales de 1995, ou
 une nouvelle Convention sur le commerce des céréales la remplaçant, reste
 en vigueur jusqu’à cette date incluse.
+
+RO 1996 2643
+
+Ac. international sur les céréales
+
+13
+
+0.916.111.311
 
 b)
 
@@ -2216,17 +2216,6 @@ La situation eu égard à toutes les opérations d’aide alimentaire et, en par
 en revue avant de décider de toute prorogation de la présente Convention ou
 de toute nouvelle convention.
 
-RO 1996 2643
-Prorogée jusqu’au 30 juin 2007 par la D du Conseil international des céréales des
-13/14 juin 2005 (RO 2005 2597), jusqu’au 30 juin 2008 par la D du Conseil
-international des céréales du 11 juin 2007 (RO 2007 3349), jusqu’au 30 juin 2009 par la D
-du Comité de l’aide alimentaire du 6 juin 2008 (RO 2008 3763) et jusqu'au 30 juin 2010
-par la D du Comité de l'aide alimentaire du 5 juin 2009 (RO 2009 5385).
-
-Ac. international sur les céréales
-
-0.916.111.311
-
 f)
 
 S’il est mis fin à la présente Convention, le Comité continue d’exister aussi
@@ -2246,7 +2235,19 @@ h)
 Tout membre qui se retire de la présente Convention peut ultérieurement y
 redevenir partie en notifiant sa décision au Comité et au dépositaire. Toutefois, il est établi comme condition à la réadmission de ce membre que celuici soit tenu de s’acquitter de son engagement à compter de l’année où il redevient partie à la présente Convention.
 
+Prorogée jusqu’au 30 juin 2007 par la D du Conseil international des céréales des
+13/14 juin 2005 (RO 2005 2597), jusqu’au 30 juin 2008 par la D du Conseil
+international des céréales du 11 juin 2007 (RO 2007 3349), jusqu’au 30 juin 2009 par la D
+du Comité de l’aide alimentaire du 6 juin 2008 (RO 2008 3763), jusqu'au 30 juin 2010 par
+la D du Comité de l'aide alimentaire du 5 juin 2009 (RO 2009 5385) et jusqu'au 30 juin
+2011 par la D du Comité de l'aide alimentaire du 4 juin 2010 (RO 2010 3171).
+
+39
+
+0.916.111.311
 Art. XXVI
+
+Agriculture
 
 Accord international sur les céréales
 
@@ -2264,23 +2265,19 @@ Fait à Londres, le 13 avril mille neuf cent quatre-vingt dix-neuf.
 
 14
 
+40
+
 RO 1996 2642
 
-39
+Ac. international sur les céréales
 
 0.916.111.311
-
-Agriculture
-
 Annexe A
 
 Coûts de transport et autres coûts opérationnels
 Les coûts de transport et autres coûts opérationnels associés aux contributions d’aide
 alimentaire qui sont inclus aux termes des art. II a) vii), III, X et XIV de la présente
 Convention sont les suivants:
-
-40
-
 a)
 
 Coûts de transport
@@ -2313,9 +2310,12 @@ oeuvre des opérations, non couverts en tant que coûts de transport
 – inscription des bénéficiaires
 – services techniques dans le pays bénéficiaire
 
-Ac. international sur les céréales
+41
 
 0.916.111.311
+
+Agriculture
+
 Annexe B
 
 Pays bénéficiaires
@@ -2324,6 +2324,9 @@ Convention sont les pays et territoires en développement énumérés comme bén
 compter du 1er janvier 1997, et listés ci-après, ainsi que les pays figurant sur la liste
 de l’OMC des pays en développement importateurs nets de produits alimentaires, en
 date du 1er mars 1999.
+
+42
+
 a)
 
 Pays les moins avancés
@@ -2357,11 +2360,9 @@ Pays en développement importateurs nets de produits alimentaires selon
 l’OMC (non compris dans la liste qui précède)
 Barbade, Maurice, Sainte-Lucie, Trinité-et-Tobago.
 
-41
-
 0.916.111.311
 
-Agriculture
+Ac. international sur les céréales
 
 Champ d’application de la convention le 1er mars 200215
 Conformément au par. (b) de l’art. XXIV de la Convention, une Conférence de
@@ -2382,8 +2383,6 @@ Irlande
 
 15
 
-42
-
 Italie
 Japon
 Luxembourg
@@ -2396,3 +2395,11 @@ Etats-Unis d’Amérique
 
 Le champ d’application détaillé sera publiée au moment de l’entrée en vigueur à titre
 définitif de la convention.
+
+43
+
+0.916.111.311
+
+44
+
+Agriculture
