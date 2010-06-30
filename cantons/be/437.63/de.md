@@ -3,329 +3,218 @@ jurisdiction: "BE"
 number: "437.63"
 title: "Sportfondsverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/113256/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/113260/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20938"
 format: "pdf"
 ---
 
 437.63
-29. Oktober 2003
+24. März 2010
 
-Sportfondsverordnung
+Sportfondsverordnung (SpfV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf die Artikel 36, 37, 53 und 75 des Lotteriegesetzes vom 4. Mai 1993 [BSG 935.52],
+gestützt auf Artikel 36, 37, 53 und 75 des Lotteriegesetzes vom 4. Mai 1993 [BSG 935.52],
 auf Antrag der Polizei- und Militärdirektion,
-beschliesst
-1. Allgemeines
+beschliesst:
+
 Art. 1
 Gegenstand
-Diese Verordnung regelt die Verwendung der Mittel des Sportfonds.
+Diese Verordnung regelt die Anlage, die Verwaltung und die Verwendung der Mittel des Sportfonds.
 Art. 2
-Grundsätze
-1 Die Verwendung von Mitteln des Sportfonds zur Erfüllung öffentlich-rechtlicher Verpflichtungen von
-
-Gemeinwesen oder Privaten ist ausgeschlossen.
-2 Der Einsatz von Mitteln des Sportfonds für Vorhaben, die nach der Gesetzgebung aus ordentlichen
-
-Mitteln eines Gemeinwesens unterstützt werden können, ist zulässig, soweit das Gesetz das
-Gemeinwesen nicht zur Übernahme der Kosten verpflichtet.
-3 Es besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen.
-4 Die Gesuchstellenden haben angemessene Eigenleistungen in Form von finanziellen Aufwendungen
-
-oder von unentgeltlichen Arbeitsleistungen zu erbringen.
-Art. 3
-Verwendungszwecke
-Aus dem Sportfonds können Beiträge für folgende Zwecke bewilligt werden (in Klammern der maximale
-Beitragssatz der anrechenbaren Kosten):
-a
-
-Bau und Unterhalt von Sportanlagen (25%),
-
-b
-
-Anschaffung und Reparatur von mobilem Sportmaterial (40%),
-
-c
-
-Sportanlässe,
-
-d
-
-Kurswesen der Sportverbände (100%),
-
-e
-
-besondere Massnahmen zur Förderung des Sports (100%).
-
-Art. 4
-Beitragssätze
-1 Die Polizei- und Militärdirektion legt die Beitragssätze für die einzelnen Verwendungszwecke im
-
-Rahmen der maximalen Sätze gemäss Artikel 3 fest.
-2 Die Beitragssätze sind so festzulegen, dass der Sportfonds jederzeit über genügend Reserven zur
-
-Finanzierung grosser Vorhaben verfügt.
-Art. 5
-Beitragsberechtigung
-Beiträge werden nur ausgerichtet an
-a
-
-Vereine und Verbände,
-
-b
-
-Gemeinden,
-
-c
-
-weitere Organisationen, die den Sport unterstützen.
-
-Art. 6
-Beitragsberechtigte Aufwendungen
-1 Die Polizei- und Militärdirektion legt die beitragsberechtigten Aufwendungen für die verschiedenen
-
-Verwendungszwecke fest.
-2 Insbesondere werden keine Beitrage geleistet an
-
-a
-
-Mietzinse und Leasingraten für Anlagen und Material,
-
-b
-
-Gebäude und Anlagen, die nicht direkt sportlichen Zwecken dienen,
-
-c
-
-Anlagen, deren Erstellung aufgrund gesetzlicher Verpflichtungen Sache der öffentlichen Hand ist,
-mit Ausnahme der speziellen Erweiterungen und Ergänzungen für den Vereins- und
-Freizeitsport,
-
-d
-
-Unternehmen mit Gewinnausschüttungen innerhalb der letzten zehn Jahre oder mit
-Gewinnabsichten,
-
-e
-
-Verbands- und Vereinspublikationen,
-
-f
-
-Betriebskosten und Verwaltungskosten, [Fassung vom 26. 10. 2005]
-
-g
-
-Schuldentilgungen und Kapitalverzinsungen,
-
-h
-
-Sanierungen finanziell Not leidender Vereine und Verbände,
-
-i
-
-persönliche Ausrüstungen,
-
-k
-
-Verbrauchsmaterial.
-
-3 Die Polizei- und Militärdirektion kann weitere Aufwendungen generell von der Beitragsberechtigung
-
-ausschliessen, insbesondere solche, die
-a
-
-nur mittelbar dem sportlichen Zweck dienen,
-
-b
-
-grosse gesundheitliche Risiken beinhalten,
-
-c
-
-eine unzumutbare Belastung für die Bevölkerung oder die Umwelt darstellen.
-
-Art. 7
-Verfahren
-1 Jeder Verband bestimmt mindestens eine für die Gesuche an den Sportfonds verantwortliche Person.
-2 Die Beitragsgesuche der Vereine und Verbände für Sportmaterial, Veranstaltungen und Kurse sind über
-
-die für den Sportfonds verantwortlichen Personen einzureichen.
-3 Im Übrigen legt die Polizei- und Militärdirektion das Verfahren für die Gewährung von Beiträgen fest.
-
-Art. 8
-Verfall
-Eine Beitragszusicherung erlischt nach Ablauf von fünf Jahren ab dem Datum der Zusicherung. Das Amt
-für Migration und Personenstand kann die Frist auf Gesuch hin verlängern.
-2. Beiträge an den Bau und Unterhalt von Sportanlagen
-Art. 9
-Grundsatz
-1 Beiträge werden ausgerichtet an den Bau und Unterhalt von Sportanlagen, die direkt sportlichen
-
-Zwecken dienen.
-2 Trägerschaften und Organisationen, die mit Beiträgen unterstützt werden, sind verpflichtet, die
-
-Sportanlagen der Öffentlichkeit und allen nicht gewinnorientierten Benützergruppen unentgeltlich oder zu
-höchstens kostendeckenden Preisen zur Verfügung zu stellen.
-Art. 10
-Gesuch
-1 Gesuche für Beiträge an den Bau und Unterhalt von Sportanlagen sind vor Baubeginn einzureichen.
-
-2 Die Arbeiten dürfen erst in Angriff genommen werden, wenn die Gesuchstellenden im Besitz der
-
-Beitragszusicherung sind. Kann nicht bis dahin gewartet werden, ist beim Amt für Migration und
-Personenstand schriftlich die Ermächtigung zum früheren Baubeginn einzuholen. Diese wird ohne Präjudiz
-für die Gewährung eines Beitrags erteilt.
-Art. 11
-Beitrag
-1 Beiträge an den Bau und Unterhalt von Sportanlagen werden gestützt auf den Kostenvoranschlag, der
-
-als obere Limite gilt, zugesichert.
-2 Nach Abschluss der Arbeiten ist dem Amt für Migration und Personenstand die detaillierte
-
-Bauabrechnung vorzulegen. Ergibt sich aus der Abrechnung, dass der Kostenvoranschlag wesentlich
-unterschritten worden ist, reduziert das Amt für Migration und Personenstand den zugesicherten Beitrag.
-3 Ein Beitrag ab 50'000 Franken kann nach Massgabe des Baufortschritts gestützt auf Teilabrechnungen
-
-in Teilzahlungen ausgerichtet werden. In diesem Fall ist eine genügende Summe bis zur
-Schlussabrechnung zurückzubehalten.
-3. Beiträge an die Anschaffung und Reparatur von mobilem Sportmaterial
-Art. 12
-Grundsatz
-1 Beiträge werden ausgerichtet für die Anschaffung und die Reparatur des für die betreffende Sportart
-
-notwendigen mobilen Sportmaterials.
-2 Beiträge werden nur ausgerichtet an [Fassung vom 26. 10. 2005]
-
-a
-
-Vereine, Verbände und andere nicht gewinnorientierte Trägerschaften, sofern das Sportmaterial
-von mehreren Personen regelmässig benützt werden kann und im Eigentum der
-beitragsberechtigten Organisation bleibt, [Fassung vom 26. 10. 2005]
-
-b
-
-Gemeinden für Schulturnanlagen, sofern das Sportmaterial den Vereinen und Organisationen
-unentgeltlich zur Verfügung gestellt wird.
-
-Art. 13
-Gesuch
-Es wird keine vorgängige Gesuchseingabe verlangt. Für Material, das mehr als drei Kalenderjahre vor der
-Einreichung des Gesuchs angeschafft worden ist, kann kein Beitrag mehr gewährt werden.
-4. Beiträge an Sportanlässe
-Art. 14
-Für die Durchführung von bedeutenden Sportanlässen können Beiträge à fonds perdu oder zinslose
-Darlehen geleistet werden, insbesondere für [Einleitungssatz Fassung vom 26. 10. 2005]
-a
-
-grössere Sportanlässe, die durch eine Trägerschaft mit Sitz im Kanton Bern organisiert werden
-und die in der Regel auch im Kanton Bern durchgeführt werden,
-
-b
-
-regionale, kantonale und nationale Schulsportveranstaltungen,
-
-c
-
-die Teilnahme an interkantonalen und internationalen Veranstaltungen des Schul- und
-Hochschulsports,
-
-d
-
-die Teilnahme von Berner Vereinen an grossen internationalen Vereinswettbewerben im
-Amateurleistungssport.
-
-5. Beiträge an das Kurswesen
-Art. 15
-1 Beiträge werden ausgerichtet an das Kurswesen der kantonalen und regionalen Sportverbände für
-
-Kurse und Lager, die diese selbst organisieren, ausschreiben und abrechnen.
-2 Der Beitrag an die Verbände wird auf Grund der eingereichten Unterlagen der im Vorjahr tatsächlich
-
-durchgeführten Aktivitäten berechnet.
-
-3 Für die Teilnahme an Kursen und Lagern ist ein angemessener Kostenbeitrag zu leisten.
-
-6. Rückerstattung und Kontrolle
-Art. 16
-Rückerstattung
-1 Bei Zweckentfremdung von Anlagen oder anderer missbräuchlicher Verwendung von Beiträgen besteht
-
-eine Rückerstattungspflicht gemäss Artikel 44 des Lotteriegesetzes [BSG 935.52].
-2 Die Rückerstattungspflicht verjährt nach fünf Jahren.
-
-Art. 17
-Kontrolle
-1 Die Empfängerinnen und Empfänger von Beiträgen haben der Polizei- und Militärdirektion Auskunft über
-
-die Verwendung der Beiträge zu erteilen und alle zur Kontrolle notwendigen Unterlagen vorzulegen.
-2 Die Polizei- und Militärdirektion ist jederzeit zur Inspektion aller aus dem Sportfonds unterstützten
-
-Anlagen, Geräte, Kurse und Anlässe befugt.
-3 Sie kann Organisationen, die Beiträge zweckentfremden oder Auflagen, Auskunftspflichten sowie
-
-Melde- und Abrechnungspflichten missachten, für eine bestimmte Dauer von der Ausrichtung von
-Beiträgen ausschliessen.
-4 Der Bernjurassische Rat verfügt in denjenigen Fällen, in denen er einen Beitrag bewilligt hat, über
-
-dieselben Befugnisse. [Eingefügt am 2. 11. 2005]
-7. Verwaltung des Sportfonds
-Art. 18
-Ausgabenbefugnisse
-1 Für die Bewilligung von Beiträgen aus dem Sportfonds bis 200'000 Franken ist die Polizei- und
-
-Militärdirektion zuständig.
-2 Beiträge über 200'000 Franken bis zu einer Million Franken werden vom Regierungsrat bewilligt.
-3 Beiträge von über einer Million Franken werden vom Grossen Rat bewilligt. Bei Beiträgen über zwei
-
-Millionen Franken bleibt die fakultative Volksabstimmung vorbehalten.
-4 Werden für ein Vorhaben sowohl ordentliche Staatsmittel als auch Mittel aus dem Sportfonds
-
-beansprucht, ist eine einheitliche Vorlage an den Regierungsrat auszuarbeiten, wenn der Beitrag aus dem
-Sportfonds oder die Gesamtausgabe die Direktionskompetenz übersteigt.
-5 Vorbehalten bleiben die Befugnisse des Bernjurassischen Rats gemäss Artikel 19 des Gesetzes vom
-
-13. September 2004 über das Sonderstatut des Berner Juras und über die französischsprachige
-Minderheit des zweisprachigen Verwaltungskreises Biel/Bienne [Fassung vom 14. 10. 2009]
-[Sonderstatutsgesetz, SStG]) [BSG 102.1]. [Eingefügt am 2. 11. 2005]
-Art. 19
-Verwaltung
-1 Der Sportfonds wird durch das Amt für Migration und Personenstand verwaltet.
-2 Verwaltungskosten des Sportfonds werden dem Fonds belastet.
-
-Art. 20
 Anlage
-1 Das Fondsvermögen wird durch die Finanzverwaltung angelegt.
+1 Die Mittel des Sportfonds werden durch die Finanzverwaltung angelegt.
 2 Guthaben werden gemäss dem für den Kanton Bern gültigen Kontokorrentsatz der Berner Kantonalbank
 
-zuzüglich zwei Prozentpunkten verzinst. Weist der Fonds einen negativen Saldo auf, so sind Passivzinsen
-gemäss dem für den Kanton Bern gültigen Kredit-Kontokorrentsatz der Berner Kantonalbank geschuldet.
-8. Schluss- und Übergangsbestimmungen
-Art. 21
+zuzüglich zweier Prozentpunkte verzinst. Weist der Fonds einen negativen Saldo auf, so sind
+Passivzinsen gemäss dem für den Kanton Bern gültigen Kredit-Kontokorrentsatz der Berner Kantonalbank
+geschuldet.
+Art. 3
+Verwaltung
+1 Die Polizei- und Militärdirektion verwaltet die Mittel des Sportfonds.
+2 Die Verwaltungskosten werden dem Fonds belastet.
 
-Hängige Gesuche
-1 Beitragsgesuche, die zum Zeitpunkt des Inkrafttretens dieser Verordnung hängig sind, werden nach den
+Art. 4
+Finanzbefugnisse
+1 Die Polizei- und Militärdirektion ist zuständig für die Gewährung von Beiträgen bis 200 000 Franken.
+2 Der Regierungsrat ist zuständig für die Gewährung von Beiträgen über 200 000 Franken bis eine Million
 
-Bestimmungen dieser Verordnung behandelt.
-Art. 22
+Franken.
+3 Der Grosse Rat ist zuständig für die Gewährung von Beiträgen über eine Million Franken. Bei Beiträgen
+
+über zwei Millionen Franken ist die fakultative Volksabstimmung vorbehalten.
+4 Werden für ein Vorhaben sowohl ordentliche Staatsmittel als auch Lotteriegelder beansprucht, sind
+
+beide Ausgaben zusammenzuzählen und der finanzkompetenten Behörde in einer einheitlichen Vorlage
+zu unterbreiten.
+5 Vorbehalten bleiben die Befugnisse des Bernjurassischen Rates gemäss Artikel 19 des Gesetzes vom
+
+13. September 2004 über das Sonderstatut des Berner Juras und über die französischsprachige
+Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG [BSG 102.1]).
+Art. 5
+Grundsatz der Verwendung
+Es besteht kein Rechtsanspruch auf die Gewährung eines Beitrags aus dem Sportfonds.
+Art. 6
+Beitragsberechtigung
+Beiträge können gewährt werden an
+a
+
+Sportverbände und Sportvereine mit Sitz im Kanton Bern,
+
+b
+
+Gemeinden des Kantons Bern,
+
+c
+
+weitere Organisationen, die den Sport im Kanton Bern unterstützen.
+
+Art. 7
+Beiträge für den Bau und Unterhalt von Sportbauten und Sportanlagen
+1. Grundsätze
+1 Beiträge können gewährt werden für den Bau und Unterhalt von Sportbauten und Sportanlagen, die
+
+unmittelbar der Sportausübung dienen.
+2 Die durch den Sportfonds mitfinanzierten Sportbauten und Sportanlagen sind der Öffentlichkeit und
+
+allen nicht gewinnorientierten Benützergruppen unentgeltlich oder zu höchstens kostendeckenden Preisen
+zur Verfügung zu stellen.
+3 Der Beitrag beträgt 20 Prozent der anrechenbaren Kosten und darf in keinem Fall zwei Millionen
+
+Franken pro Sportbaute und Sportanlage überschreiten.
+4 Anrechenbar sind die Kosten, die im Zusammenhang mit der Erstellung von unmittelbar sportlichen
+
+Zwecken dienenden Sportbauten- und Sportanlageteilen entstehen.
+5 Für Schulsportbauten und Schulsportanlagen sowie Hallenbäder beträgt der Beitrag zehn Prozent und
+
+für Freibäder fünf Prozent der anrechenbaren Kosten.
+Art. 8
+2. Kontingentierung der Beiträge
+1 Die Summe der jährlichen Beiträge gemäss Artikel 7 wird begrenzt. Dazu legt der Regierungsrat jährlich
+
+aufgrund der Einnahmen des Sportfonds eine Obergrenze fest.
+2 Die vollständig eingereichten Gesuche werden nach Datum ihres Eingangs fortlaufend berücksichtigt
+
+und die Beiträge bis zu dieser Obergrenze gewährt. Ist die Obergrenze erreicht, wird die
+Beitragsgewährung auf das Folgejahr verschoben.
+Art. 9
+Beiträge für die Anschaffung von Sportmaterial
+1 Beiträge können gewährt werden für die Anschaffung und Reparatur des mobilen Sportmaterials, das
+
+unmittelbar der Sportausübung dient und üblich ist.
+2 Für persönliches Material und Verbrauchsmaterial werden keine Beiträge gewährt.
+3 Der Beitrag beträgt 40 Prozent der Kosten.
+
+Art. 10
+Beiträge für das Kurswesen
+1 Beiträge können gewährt werden für Kurse und Lager, welche die Sportverbände organisieren,
+
+ausschreiben und abrechnen.
+2 Der Beitrag von 25 bis 75 Prozent richtet sich nach einer sportartabhängigen Pauschale pro
+
+Teilnehmerin und Teilnehmer und Kursdauer. Die Pauschale von 15 bis 100 Franken berücksichtigt die für
+die Kurse üblicherweise notwendige Infrastruktur.
+Art. 11
+Beiträge für sportliche Veranstaltungen und Wettkämpfe
+1 Beiträge können ausgerichtet werden für die Durchführung von sportlichen Veranstaltungen und
+
+Wettkämpfen.
+2 Der Pauschalbeitrag beträgt
+
+a
+
+für nationale sportliche Veranstaltungen und Wettkämpfe 3000 Franken,
+
+b
+
+für kantonale sportliche Veranstaltungen und Wettkämpfe 2000 Franken und
+
+c
+
+für regionale sportliche Veranstaltungen und Wettkämpfe 1000 Franken.
+
+Art. 12
+
+Beiträge für besondere Massnahmen zur Förderung des Sports
+1 Beiträge können im Rahmen der Umsetzung des Sportleitbildes und Sportkonzepts des Kantons Bern
+
+gewährt werden für besondere Massnahmen zur Förderung des Sports, soweit diese nicht die Artikel 7 bis
+11 betreffen.
+2 Der Beitrag beträgt bis zu 100 Prozent der Kosten.
+
+Art. 13
+Ausschluss von Beiträgen
+Keine Beiträge werden gewährt
+a
+
+für kommerzielle Zwecke,
+
+b
+
+für den Profisport,
+
+c
+
+für den Motorsport und in der Regel für Sportarten, die generell als Wagnisse nach Artikel 39 des
+Bundesgesetzes vom 20. März 1981 über die Unfallversicherung (UVG [SR 832.20]) gelten und
+
+d
+
+für Schuldentilgungen und Kapitalverzinsungen.
+
+Art. 14
+Verfahren
+1 Gesuche sind mit den amtlichen Formularen an die Polizei- und Militärdirektion zu richten. Einzelheiten
+
+betreffend Termine zur Einreichung und Behandlung von Gesuchen werden von der zuständigen Stelle
+der Polizei- und Militärdirektion geregelt.
+2 Werden die Termine nicht eingehalten, werden keine Beiträge ausgerichtet.
+3 Neu gegründete Sportverbände, Sportvereine und Organisationen, die den Sport im Kanton Bern
+
+unterstützen, haben den Gesuchsunterlagen Statuten, Gründungsprotokoll und Vorstandslisten
+beizulegen.
+Art. 15
+Verweigerung der Ausrichtung
+Die Ausrichtung der Beiträge kann von der für die Gewährung zuständigen Instanz verweigert werden,
+wenn der Beitrag durch unwahre oder irreführende Angaben im Beitragsgesuch erwirkt worden ist.
+Art. 16
+Kontrolle und Rückerstattung
+1 Die Empfängerinnen und Empfänger von Beiträgen haben der Polizei- und Militärdirektion jederzeit
+
+Auskunft über die Verwendung der Beiträge zu erteilen und die zur Kontrolle notwendigen Unterlagen
+vorzulegen.
+2 Bei missbräuchlicher Verwendung der Beiträge besteht eine Rückerstattungspflicht gemäss Artikel 44
+
+des Lotteriegesetzes.
+3 Die Polizei- und Militärdirektion kann Empfängerinnen oder Empfänger von Beiträgen bei
+
+missbräuchlicher Verwendung der Beiträge für eine bestimmte Dauer von der Ausrichtung von Beiträgen
+ausschliessen.
+Art. 17
+Verjährung
+1 Forderungen aus Beitragsverhältnissen verjähren nach Ablauf von fünf Jahren seit ihrer Entstehung.
+2 Auf begründetes Gesuch hin kann die Polizei- und Militärdirektion diese Frist einmal um höchstens fünf
+
+Jahre verlängern.
+3 Das Gesuch um Verlängerung hat bis spätestens drei Monate vor der Verjährung einzugehen.
+4 Der Anspruch auf Rückerstattung verjährt ein Jahr, nachdem die verfügende Behörde vom Rechtsgrund
+
+des Anspruchs Kenntnis erhalten hat, in jedem Fall aber zehn Jahre nach Entstehung des Anspruchs.
+Art. 18
+Übergangsbestimmung
+
+Die im Zeitpunkt des Inkrafttretens dieser Verordnung hängigen Verfahren werden nach bisherigem Recht
+zu Ende geführt.
+Art. 19
 Aufhebung eines Erlasses
-Die Sport-Toto-Verordnung vom 16. März 1994 (BSG 437.63) wird aufgehoben.
-Art. 23
+Die Sportfondsverordnung vom 29. Oktober 2003 (BSG 437.63) wird aufgehoben.
+Art. 20
 Inkrafttreten
-1 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-
-Bern, 29. Oktober 2003
+Diese Verordnung tritt am 1. Juli 2010 in Kraft.
+Bern, 24. Juli 2010
 Im Namen des Regierungsrates
-Der Präsident: Gasche
+Der Präsident: Käser
 Der Staatsschreiber: Nuspliger
 Anhang
-29.10.2003 V
-BAG 03–103, in Kraft am 1. 1. 2004
-Änderungen
-2.11.2005 V
-Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
-26.10.2005 V
-BAG 05–126, in Kraft am 1. 1. 2006
-14.10.2009 V
-BAG 09–119, in Kraft am 1. 1. 2010
+24.3.2010 V
+BAG 10–33, in Kraft am 1. 7. 2010
