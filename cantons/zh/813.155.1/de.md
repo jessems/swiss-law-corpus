@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.155.1"
 title: "Vollzugsverordnung zur Taxordnung des Universitätsspitals Zürich"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/132699/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/132702/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23641"
 format: "pdf"
 ---
@@ -43,24 +43,31 @@ Leistung:
 
 Taxe:
 
-1. Prothesen, soweit es sich nicht um Implantate
-handelt, Materialien und andere Instrumente oder
-Gegenstände, die dem Patienten mitgegeben
-2. Bei Spitalaustritt mitgegebene Arzneimittel
-sowie von der Patientin oder vom Patienten
-gewünschte Arzneimittel, die nicht im
-Zusammenhang mit der Spitalbehandlung
-stehen
-3. Fremdtransport
-4. Transport und Transportbegleitung, soweit nicht
-bereits durch die Grundtaxe bzw. die Entschädigung für die Basisleistung abgegolten
+1.
 
 Einstandspreis, zuzüglich
 Bewirtschaftungszuschlag von 10%
 Einstandspreis, zuzüglich
 20%
 
-1. 4. 10 - 68
+2.
+
+3.
+4.
+
+Prothesen, soweit es sich nicht um Implantate
+handelt, Materialien und andere Instrumente oder
+Gegenstände, die dem Patienten mitgegeben
+Bei Spitalaustritt mitgegebene Arzneimittel
+sowie von der Patientin oder vom Patienten
+gewünschte Arzneimittel, die nicht im
+Zusammenhang mit der Spitalbehandlung
+stehen
+Fremdtransport
+Transport und Transportbegleitung, soweit nicht
+bereits durch die Grundtaxe bzw. die Entschädigung für die Basisleistung abgegolten
+
+1. 10. 10 - 70
 
 Rechnungsbetrag
 Fr. 60 pro Person
@@ -72,13 +79,20 @@ und Stunde
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
-5. Versäumte, unentschuldigte Konsultationen
+5.
 
-6. Blutalkoholuntersuchung
+Versäumte, unentschuldigte Konsultationen
+
+6.
+
+Blutalkoholuntersuchung
 tagsüber 08.00–18.00 Uhr
-7. Blutalkoholuntersuchung
+Blutalkoholuntersuchung
 nachts 18.00–08.00 Uhr
-8. Bereitstellung eines Geburtsscheins
+Bereitstellung eines Geburtsscheins
+
+7.
+8.
 
 9. Zeugnisse zuhanden des Arbeitgebers
 10. Zeugnisse und Gutachten, soweit nicht
@@ -87,8 +101,9 @@ in der Pauschale enthalten
 11. Persönliche Sonderleistungen wie
 a. Kosten für Telekommunikationsdienstleistungen, wie Telefon/Internet
 b. Todesfallkosten
-c. Abklärung der Garantieverhältnisse, Übersetzungen, Dolmetscherleistungen, Ermitteln
-von Nachbetreuungsplätzen usw.
+c. Abklärung der Garantieverhältnisse,
+Übersetzungen, Dolmetscherleistungen,
+Ermitteln von Nachbetreuungsplätzen usw.
 d. Instandstellung von Einrichtungen
 e. Begleitung der Patientin oder des Patienten
 an den Wohnort, zu Ämtern oder dergleichen
@@ -153,8 +168,7 @@ Paare (11 Std.)
 15. Sitzwache
 16. Zusatzbett für Begleitperson
 17. Familienzimmer auf Geburtshilfe
-18. Online-Beratungen über Internet
-19. Alle weiteren Leistungen, für die keine Tarifpositionen in einem Tarifregelwerk vorhanden
+18.6 Alle weiteren Leistungen, für die keine Tarifpositionen in einem Tarifregelwerk vorhanden
 sind
 
 pro Kurs in Franken
@@ -174,7 +188,6 @@ Fr. 100 pro Stunde
 Fr. 60 pro Stunde
 Fr. 100 pro Nacht
 Fr. 400 pro Nacht
-Fr. 20 pro Beratung
 Fr. 120 pro Stunde,
 zuzüglich Sachkosten
 
@@ -188,7 +201,7 @@ wird sie oder er in der Regel nicht aufgenommen, ausgenommen in Patientinnen
 oder Patienten
 Notfällen.
 
-1. 4. 10 - 68
+1. 10. 10 - 70
 
 3
 
@@ -216,30 +229,30 @@ Fallpauschalen
 für ästhetische
 Chirurgie
 
-§ 8. 1 In der Kategorie ambulant Basis werden für folgende Eingriffe nachstehende Fallpauschalen verrechnet (in Franken):
+§ 8. 1 In der Kategorie ambulant Basis werden für folgende Eingriffe nachstehende Fallpauschalen verrechnet (in Franken):5
 a. Face Lift partiell
 
-4 100
+4 500
 
 b. Rhinoplastik (einfach)
 
-4 000
+4 400
 
 c. Ohrenanlegeplastik
 einseitig
 beidseitig
 
-2 025
-2 700
+2 250
+3 000
 
 d. Blepharoplastik
 1 Lid
 2 Lider
 3 und 4 Lider
 
-1 500
-2 000
-3 000
+1 650
+2 200
+3 300
 
 e. Laparoskopische Sterilisation
 
@@ -247,11 +260,11 @@ e. Laparoskopische Sterilisation
 
 f.
 
-2 500
+2 800
 
 Eigenfettunterspritzung
 
-g. Botox-Behandlungen
+g. Botoxbehandlungen
 Stirne
 Stirne und Augen
 Einzelne kleine Region / Nachspritzen
@@ -271,8 +284,17 @@ Preisreduktion
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
+Pauschalen für ambulante Spiraleneinlage
+(ohne Operationssaalbenutzung)
+a. Einlage Kupferspirale
+b. Einlage Hormonspirale
+
 813.155.1
 
+350
+550
+
+Pauschale für die Pille danach (ambulante Beratung und Abgabe) 60
 2 Für die Kombination mehrerer Eingriffe werden deren Taxen wie
 folgt verrechnet:
 a. Kombination mehrerer ästhetischer Eingriffe
@@ -308,13 +330,10 @@ Publikumspreis.
 2 Bei Leistungen nach § 15 dieser Verordnung berechnet sich die
 Grundtaxe ausschliesslich nach den dort genannten Ansätzen.
 § 10. Besondere diagnostische oder therapeutische Leistungen, Zusätzlich
-die im Bereich der obligatorischen Krankenpflegeversicherung im verrechenbare
-Sinne von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenver- Grundleistungen
-sicherung3 nicht in den allgemeinen Pauschalen enthalten sind (z. B.
-Transplantationen, Dialysen usw.), werden gesondert in Rechnung
-gestellt.
-
-1. 4. 10 - 68
+die im Bereich der obligatorischen Krankenpflegeversicherung im Sinne verrechenbare
+von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenversicherung3 Grundleistungen
+nicht in den allgemeinen Pauschalen enthalten sind (z.B. Transplantationen, Dialysen usw.), werden gesondert in Rechnung gestellt.
+1. 10. 10 - 70
 
 5
 
@@ -547,7 +566,7 @@ c. Patientinnen und Patienten auf der Sterilpflegestation
 Kantone oder weitere Taxgaranten mindestens alle vier Wochen um
 Erneuerung der Kostengutsprache angegangen.
 
-1. 4. 10 - 68
+1. 10. 10 - 70
 
 7
 
@@ -670,32 +689,32 @@ stimmt sich die Grundtaxe wie folgt:
 a. Transplantationen, Dialysen, soweit es sich nicht um Pflichtleistungen der Krankenversicherungsgesetzgebung des Bundes handelt,
 nach den Ansätzen (Gesamtkosten) gemäss den gesamtschweizerisch geltenden Verträgen über Transplantationen,
 b. weitere Eingriffe gemäss nachstehenden Fallpreispauschalen (in
-Franken):
+Franken):5
 1. Face Lift partiell
-4 100
-2. Rhinoplastik (einfach)
-4 000
-3. Ohrenanlegeplastik (beidseits)
-2 700
-4. Blepharoplastik
-2 000
-5. Mammareduktionsplastik (beidseits)
-8 400
-6. Mammaaugmentationsplastik, Mammadeformität
-5 600
-7. Mammaimplantatewechsel
-4 000
-8. Abdominoplastik
-8 400
-9. Mini-Abdominoplastik
 4 500
+2. Rhinoplastik (einfach)
+4 400
+3. Ohrenanlegeplastik (beidseits)
+3 000
+4. Blepharoplastik
+2 200
+5. Mammareduktionsplastik (beidseits)
+9 200
+6. Mammaaugmentationsplastik, Mammadeformität
+6 200
+7. Mammaimplantatewechsel
+4 400
+8. Abdominoplastik
+9 200
+9. Mini-Abdominoplastik
+5 000
 10. Face Lift Total
-9 000
+9 900
 11. Rhinoplastik
-7 100
+7 800
 12. Liposuction eine Region
-4 100
-1. 4. 10 - 68
+4 500
+1. 10. 10 - 70
 
 9
 
@@ -704,27 +723,32 @@ Franken):
 VVO zur Taxordnung des Universitätsspitals Zürich
 
 13. Liposuction pro weitere Region
-700
-14. Mastopexie
-6 000
-15. Oberarmlift (beidseits)
-5 300
-16. Oberschenkellift (beidseitig)
-9 000
-17. Narben-/Weichteilkorrektur klein
-2 900
-18. Narben-/Weichteilkorrektur mittel
-4 400
-19. Narben-/Weichteilkorrektur gross
-5 800
-20. Eigenfettunterspritzung
-5 000
-21. Laparoskopische Sterilisation
-1 900
-22. Abdominale Sterilisation post partum
 800
-23. Subkutane Mastektomie (beidseits)
-5 200
+14. Mastopexie
+6 600
+15. Oberarmlift (beidseits)
+5 800
+16. Oberschenkellift (beidseitig)
+9 900
+17. Narben-/Weichteilkorrektur klein
+3 200
+18. Narben-/Weichteilkorrektur mittel
+4 800
+19. Narben-/Weichteilkorrektur gross
+6 400
+20. Eigenfettunterspritzung
+5 500
+21. Laparoskopische Sterilisation (Einzeleingriff)
+1 900
+22. Laparoskopische Sterilisation (Zusatzeingriff)
+950
+23. Abdominale Sterilisation post Partum
+800
+24. Gelegenheitssterilisation (bei gynäkologischen
+200
+Laparoskopieeingriffen oder bei Kaiserschnitt)
+25. Subkutane Mastektomie (beidseits)
+5 700
 2 Bei Eingriffen nach Abs. 1 mit Implantaten werden diese separat
 gemäss § 14 verrechnet.
 3 Für die Durchführung eines einseitigen Eingriffs bei einer Pauschale, die beide Seiten umfasst, werden 75% der Pauschale verrechnet.
@@ -769,14 +793,15 @@ Verlegungen von Patientinnen und Patienten wird die Pauschale von
 derjenigen Fachabteilung verrechnet, auf der die Patientin oder der
 Patient am längsten liegt. Bei gleicher Aufenthaltsdauer kommt die
 höhere fallbezogene Pauschale zur Anwendung.
-2 Die tagesbezogenen Pauschalen werden nach den Ansätzen der
-jeweiligen Fachabteilung verrechnet. Am Verlegungstag wird der Ansatz der Abteilung mit der höheren Pauschale angewendet.
 
 10
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
 813.155.1
+
+2 Die tagesbezogenen Pauschalen werden nach den Ansätzen der
+jeweiligen Fachabteilung verrechnet. Am Verlegungstag wird der Ansatz der Abteilung mit der höheren Pauschale angewendet.
 
 § 18. Bei einer Überweisung in ein anderes Spital und bei einer Externe
 Aufnahme von einem anderen Spital stellt das Spital seine Leistungen Verlegung
@@ -800,8 +825,10 @@ LS 813.155.
 3 SR 832.10.
 4 Fassung gemäss B vom 9. Dezember 2009 (OS 65, 45). In Kraft seit 1. Januar
 2010.
+5 Fassung gemäss B vom 25. Juni 2010 (OS 65, 476). In Kraft seit 1. Juli 2010.
+6 Fassung gemäss B vom 25. Juni 2010 (OS 65, 513). In Kraft seit 1. Juli 2010.
 2
 
-1. 4. 10 - 68
+1. 10. 10 - 70
 
 11
