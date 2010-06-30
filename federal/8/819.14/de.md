@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/263"
 title: "Verordnung vom 2. April 2008 über die Sicherheit von Maschinen (Maschinenverordnung, MaschV)"
 short: "MaschV"
 lang: "de"
-version: "2009-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20091229/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-263-20091229-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-263-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,39 +16,37 @@ Verordnung
 819.14
 
 (Maschinenverordnung, MaschV)
-vom 2. April 2008 (Stand am 29. Dezember 2009)
+vom 2. April 2008 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 4 und 16 Absatz 2 des Bundesgesetzes vom 19. März 19761
-über die Sicherheit von technischen Einrichtungen und Geräten (STEG);
-gestützt auf Artikel 83 Absatz 1 des Bundesgesetzes vom 20. März 19812
-über die Unfallversicherung (UVG);
-in Ausführung des Elektrizitätsgesetzes vom 24. Juni 19023 (EleG);
-in Ausführung des Bundesgesetzes vom 6. Oktober 19954 über die technischen
-Handelshemmnisse (THG),
+gestützt auf Artikel 4 des Bundesgesetzes vom 12. Juni 20091 über
+die Produktesicherheit (PrSG)
+und auf Artikel 83 Absatz 1 des Bundesgesetzes vom 20. März 19812 über
+die Unfallversicherung (UVG),
+in Ausführung des Elektrizitätsgesetzes vom 24. Juni 19023 (EleG)
+und des Bundesgesetzes vom 6. Oktober 19954 über die technischen
+Handelshemmnisse (THG),5
 verordnet:
 Art. 1
 
 Gegenstand, Geltungsbereich, Begriffe und anwendbares Recht
 
-1 Diese Verordnung regelt das Inverkehrbringen und die nachträgliche Kontrolle
+1 Diese Verordnung regelt das Inverkehrbringen und die Marktüberwachung betref-
 
-(Marktüberwachung) von Maschinen nach der Maschinenrichtlinie5.
-2 Der Geltungsbereich richtet sich nach Artikel 1 der Maschinenrichtlinie. Deren
+fend Maschinen nach der Maschinenrichtlinie 2006/42/EG6 (Maschinenrichtlinie).7
+2 Der
 
-Artikel 3 gilt sinngemäss. Anstelle der EG-Erlasse, auf die Artikel 1 Absatz 2 Buchstaben e und k der Maschinenrichtlinie verweist, gelten die schweizerischen Erlasse
-gemäss Anhang 1 Ziffer 2.
-3 Für die Begriffsbestimmungen gilt Artikel 2 der Maschinenrichtlinie; vorbehalten
+Geltungsbereich richtet sich nach Artikel 1 der Maschinenrichtlinie
+2006/42/EG8. Deren Artikel 3 gilt sinngemäss. Anstelle der EG-Erlasse, auf die
+Artikel 1 Absatz 2 Buchstaben e und k der Maschinenrichtlinie verweist, gelten die
+schweizerischen Erlasse gemäss Anhang 1 Ziffer 2.
+3 Für die Begriffsbestimmungen gilt Artikel 2 der Maschinenrichtlinie 2006/42/EG;
 
-bleiben korrelierende Begriffe nach Anhang 1 Ziffer 1 dieser Verordnung.
-4 Soweit
-
-diese Verordnung keine besonderen Bestimmungen enthält, gelten für
-Maschinen die Bestimmungen der Verordnung vom 12. Juni 19956 über die Sicherheit von technischen Einrichtungen und Geräten (STEV).
+vorbehalten bleiben korrelierende Begriffe nach Anhang 1 Ziffer 1 dieser Verordnung.
 
 AS 2008 1785
 1
-SR 819.1
+SR 930.11
 2
 SR 832.20
 3
@@ -56,19 +54,30 @@ SR 734.0
 4
 SR 946.51
 5
+Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
+6
 Richtlinie 2006/42/EG des Europäischen Parlaments und des Rates vom 17. Mai 2006
 über Maschinen und zur Änderung der Richtlinie 95/16/EG (Neufassung), ABl. L 157
-vom 9.6.2006, S. 24, berichtigt durch ABl. L 76 vom 16.3.2007, S. 35.
-Der Text dieser Richtlinie kann beim Bundesamt für Bauten und Logistik (BBL),
-Verkauf Bundespublikationen, 3003 Bern bezogen werden.
-6
-SR 819.11
+vom 9.6.2006, S. 24; berichtigt durch ABl. L 76 vom 16.3.2007, S. 35; zuletzt geändert
+durch die Verordnung (EG) Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
+7
+Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
+8
+Ausdruck gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583). Diese Änd. wurde im ganzen Erlass
+berücksichtigt.
 
 1
 
 819.14
 
 Unfallbekämpfung
+
+4 Soweit
+
+diese Verordnung keine besonderen Bestimmungen enthält, gelten für
+Maschinen die Bestimmungen der Verordnung vom 19. Mai 20109 über die Produktesicherheit (PrSV).10
 
 Art. 2
 
@@ -84,22 +93,22 @@ Sachen nicht gefährden; und
 
 b.
 
-die Anforderungen nach den folgenden Bestimmungen der Maschinenrichtlinie erfüllt sind: Artikel 5 Absatz 1 Buchstaben a–e sowie Absätze 2 und 3
-und Artikel 12 und 13.
+die Anforderungen nach den folgenden Bestimmungen der Maschinenrichtlinie 2006/42/EG11 erfüllt sind: Artikel 5 Absatz 1 Buchstaben a–e sowie
+Absätze 2 und 3 und Artikel 12 und 13.
 
 2 Dem Inverkehrbringen gleichgestellt ist die Inbetriebnahme von Maschinen, falls
 
 zuvor kein Inverkehrbringen stattgefunden hat.
 3 Für das Vorführen von Maschinen an Messen, Ausstellungen und dergleichen gilt
 
-Artikel 6 Absatz 3 der Maschinenrichtlinie.
+Artikel 6 Absatz 3 der Maschinenrichtlinie 2006/42/EG.
 Art. 3
 
 Technische Normen
 
 Das Staatssekretariat für Wirtschaft (SECO) bezeichnet die technischen Normen, die
 geeignet sind, die grundlegenden Sicherheits- und Gesundheitsschutzanforderungen
-nach Anhang I der Maschinenrichtlinie zu konkretisieren.
+nach Anhang I der Maschinenrichtlinie 2006/42/EG12 zu konkretisieren.
 Art. 4
 
 Konformitätsbewertungsstellen
@@ -108,8 +117,8 @@ Konformitätsbewertungsstellen
 
 a.
 
-nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19967
-akkreditiert sein;
+nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
+199613 akkreditiert sein;
 
 b.
 
@@ -125,28 +134,35 @@ durch das Bundesrecht anderweitig ermächtigt sein.
 zuständigen Bundesbehörden, wenn die Baumusterprüfbescheinigung oder die
 Zulassung des Qualitätssicherungssystems ausgesetzt, widerrufen oder mit Einschränkungen versehen wird oder sich ein Eingreifen der zuständigen Behörde als
 erforderlich erweisen könnte.
-Art. 5
-1 Die
 
-Nachträgliche Kontrolle (Marktüberwachung)
-
-nachträgliche Kontrolle (Marktüberwachung) richtet sich nach den Artikeln 11–13a der STEV8.
-
-7
-8
+9
+10
+11
+12
+13
 
 2
 
+SR 930.111
+Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
+Siehe Fussnote zu Art. 1 Abs. 1.
+Siehe Fussnote zu Art. 1 Abs. 1.
 SR 946.512
-SR 819.11
 
 Maschinenverordnung
 
+Art. 5
+
 819.14
 
+Marktüberwachung14
+
+1 Die Marktüberwachung richtet sich nach den Artikeln 20–28 der PrSV15.16
 2 Hat die Europäische Kommission eine Massnahme nach Artikel 8 oder 9 der
 
-Maschinenrichtlinie ergriffen, so setzen die zuständigen Kontrollorgane die Massnahme für die Schweiz um. Allfällige Verbote oder Einschränkungen des Inverkehrbringens oder Rückrufe von Maschinen werden im Bundesblatt veröffentlicht.
+Maschinenrichtlinie 2006/42/EG17 ergriffen, so setzen die zuständigen Kontrollorgane die Massnahme für die Schweiz um. Allfällige Verbote oder Einschränkungen
+des Inverkehrbringens oder Rückrufe von Maschinen werden im Bundesblatt veröffentlicht.
 Art. 6
 
 Änderung bisherigen Rechts
@@ -165,17 +181,29 @@ Inkrafttreten
 
 Diese Verordnung tritt am 29. Dezember 2009 in Kraft.
 
+14
+15
+16
+17
+
+Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
+SR 930.111
+Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
+Siehe Fussnote zu Art. 1 Abs. 1.
+
 3
 
 819.14
 
 Unfallbekämpfung
 
-Anhang 1
+Anhang 118
 (Art. 1 Abs. 3)
 
 Entsprechungen von Ausdrücken und von Erlassen
-1. Für die korrekte Auslegung der Maschinenrichtlinie 2006/42/EG9, auf die in
+1. Für die korrekte Auslegung der Maschinenrichtlinie 2006/42/EG19, auf die in
 dieser Verordnung verwiesen wird, gelten die folgenden Entsprechungen von Ausdrücken:
 EG-Ausdruck
 
@@ -204,7 +232,7 @@ schweizerisch
 
 Marktaufsicht/Marktüberwachung
 
-nachträgliche Kontrolle
+Marktüberwachung
 
 benannte Stelle
 
@@ -226,17 +254,19 @@ EG-Baumusterprüfverfahren
 
 Baumusterprüfverfahren
 
-9
+18
+19
 
 4
 
-ABl. L 157 vom 9.6.2006, S. 24, berichtigt durch ABl. L 76 vom 16.3.2007, S. 35.
+Bereinigt gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
+Siehe Fussnote zu Art. 1 Abs. 1.
 
 Maschinenverordnung
 
 819.14
 
-2. Schweizerische Erlasse, die den in der Maschinenrichtlinie zitierten EG-Richtlinien entsprechen
+2. Schweizerische Erlasse, die den in der Maschinenrichtlinie 2006/42/EG20 zitierten EG-Richtlinien entsprechen
 Richtlinie 2003/37/EG: Richtlinie 2003/37/EG des
 Europäischen Parlaments und des Rates vom
 26. Mai 2003 über die Typgenehmigung für landoder forstwirtschaftliche Zugmaschinen, ihre
@@ -285,6 +315,10 @@ Verordnung vom 9. April
 1997 über elektrische Niederspannungserzeugnisse (NEV;
 SR 734.26)
 
+20
+
+Siehe Fussnote zu Art. 1 Abs. 1.
+
 5
 
 819.14
@@ -296,63 +330,10 @@ Anhang 2
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
+…21
 
-1. Verordnung vom 12. Juni 199510 über die Sicherheit
-von technischen Einrichtungen und Geräte
-Art. 2 Sachüberschrift und Abs. 1
-…
-1 Aufgehoben
-
-Art. 3 Abs. 1
-Aufgehoben
-Art. 4 Abs. 1
-…
-Art. 5 Abs. 1
-…
-Art. 7 Abs. 2
-Aufgehoben
-Art. 8 Abs. 2
-…
-Art. 9 Abs. 1
-…
-Gliederungstitel vor Art. 11
-…
-
-10
+21
 
 6
 
-SR 819.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Maschinenverordnung
-
-819.14
-
-Anhang 1 Bst. A, Anhang 2 Bst. B und Anhang 3 Bst. A
-Aufgehoben
-
-2. Aufzugsverordnung vom 23. Juni 199911
-Art. 1 Abs. 2
-…
-Art. 2 Abs. 1 Bst. a und abis sowie Abs. 2
-…
-Anhang 1 Ziff. 1.2
-…
-
-3. Druckgeräteverordnung vom 20. November 200212
-Art. 1 Abs. 3 Bst. g Ziff. 4 und 6
-…
-
-11
-12
-
-SR 819.13. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 819.121. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-7
-
-819.14
-
-8
-
-Unfallbekämpfung
+Die Änderungen können unter AS 2008 1785 konsultiert werden.
