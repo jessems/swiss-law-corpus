@@ -3,23 +3,18 @@ jurisdiction: "BL"
 number: "150.11"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/11972/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/11974/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3049"
 format: "pdf"
 ---
 
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
-
-1
-
 Erlasstitel
 
 Verordnung
-zum Personalgesetz (Personalverordnung)1
+zum Personalgesetz (Personalverordnung)
 
-Verordnung
-zum Personalgesetz (Personalverordnung)1
+1
 
 SGS-Nr.
 
@@ -29,43 +24,48 @@ GS-Nr.
 
 33.1471
 
+Verordnung
+zum Personalgesetz (Personalverordnung)1
+
 Erlass-Datum
 
 19. Dezember 2000
 
 In Kraft seit
 
-V Personalverordnung
+1. Januar 2001
 
 Inkrafttreten der
 letzten Änderung
 
-1. August 2009
+1. Januar 2001
 
 150.11
 
 Vom 19. Dezember 2000
 
 GS 33.1471
-
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 5, § 6 Buchstaben b, c und e, § 13 Absatz 2, § 16 Absatz 2, § 19 Absatz 4, § 41 Absatz 4
-und § 42 Absatz 3 des Gesetzes vom 25. September 19972 über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz)
+und § 42 Absatz 3 des Gesetzes vom 25. September 1997 2 über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz)
 beschliesst:
-
 A.
 I.
 
-Allgemeine Bestimmungen
+Allgem eine Bestimmungen
 Allgemeines
 
 §1
 Geltungsbereich
-1
-Wo nichts Abweichendes erwähnt ist, gelten die nachfolgenden Bestimmungen
+W o nichts Abweichendes erwähnt ist, gelten die nachfolgenden Bestimmungen
 für
 a. alle Mitarbeiterinnen und Mitarbeiter des Kantons;
 b.3 alle Lehrpersonen der öffentlichen Schulen des Kantons und der Gemeinden.
+
+1
+
 2
+
 Für die gewählten Mitarbeiterinnen und Mitarbeiter sind mit Ausnahme der
 Lohnzahlung bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls die Bestimmungen, die für den befristeten Arbeitsvertrag gelten, sinngemäss anwendbar.4
 § 25
@@ -82,9 +82,6 @@ Anstellungsbehörde:
 3
 4
 5
-1
-
-Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 
 Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 GS 32.1008, SGS 150
@@ -92,16 +89,20 @@ Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
 Fassung vom 7. Juli 2009 (GS 36.1162), in Kraft seit 1. August 2008.
 Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 
-83 - 1.9.2009
+85 - 1.9.2010
 
 2
+a.
+b.
+c.
 
 150.11
+2. Landschreiberin oder 2. Landschreiber;
+Staatsarchivarin oder Staatsarchivar;
+...1
 
-a. 2. Landschreiberin oder 2. Landschreiber;
-b. Staatsarchivarin oder Staatsarchivar;
-c. ...1
 3
+
 Anstellungsbehörde für die Mitarbeitenden an geschützten Arbeitsplätzen ist
 das Personalamt.
 4
@@ -110,45 +111,20 @@ den jeweiligen Bereichen die Direktionen, ihre Dienststellen gemäss den Weisung
 anderen Erlassen eine andere Stelle hierzu bestimmt ist.
 5
 Anstellungsbehörde für die juristischen Volontärinnen und Volontäre ist bei den
-Gerichten und den Strafverfolgungsbehörden die Geschäftsleitung des Kantonsgerichts, bei der Ombudsstelle der Ombudsman, bei den übrigen kantonalen
-Stellen die Justiz-, Polizei- und Militärdirektion.
+Gerichten die Geschäftsleitung des Kantonsgerichts, bei der Staatsanwaltschaft
+die Staatsanwaltschaft, bei der Ombudsstelle der Ombudsman, bei der Datenschutzstelle deren Vorsteherin bzw. Vorsteher, bei den übrigen kantonalen
+Stellen die Sicherheitsdirektion.2
 6
 Für die nebenamtlichen Richterinnen und Richter sowie die Präsidien übernimmt die Geschäftsleitung des Kantonsgerichts die administrativen Funktionen,
 welche das Personalrecht den Anstellungsbehörden überträgt.
+§ 33
 Ausschreibung
-§ 32
+1
 Stellenausschreibungen werden im Auftrag der Anstellungsbehörde durch das
 Personalamt nach einheitlichen Grundsätzen vorgenommen.
 2
-Stellenausschreibungen der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste erfolgen durch die jeweilige Anstellungsbehörde auf eigene Rechnung.
-
-3
-
-150.11
-
-a. für Anstellungen, die auf Grund ihrer Aufgabenstellung befristet sind;
-b. für den befristeten Einsatz in einer Stellvertretungsfunktion;
-c. für Anstellungen von Lehrpersonen, wenn die Ausbildung unvollständig ist.
-2
-Die Dauer der Befristung überschreitet in der Regel 48 Monate nicht.
-3
-Bei temporären Arbeitsüberlastungen können für die Dauer von 6 Monaten
-befristete Arbeitsverträge abgeschlossenen werden.
-4
-Soll das befristete Arbeitsverhältnis nach dessen Ablauf weitergeführt werden,
-ist ein neuer Arbeitsvertrag abzuschliessen.
-5
-Befristete Arbeitsverträge können von der Anstellungsbehörde für die gleiche
-Funktion und mit der- oder demselben Mitarbeitenden in der Regel nicht mehr als
-dreimal hintereinander abgeschlossen werden.
-Beschwerde
-§ 6bis 1
-Die Zuweisung der Lohnklasse und der Erfahrungsstufe kann von der Mitarbeiterin oder dem Mitarbeiter innert 10 Tagen nach der gegenseitigen Unterzeichnung
-des Arbeitsvertrags beim Regierungsrat bzw. von den Mitarbeiterinnen oder
-Mitarbeitern der Gerichte sowie des Ombudsman beim Ausschuss des Kantonsgerichts mit Beschwerde angefochten werden.
-
-1
-
+Stellenausschreibungen der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste erfolgen durch die jeweilige Anstellungsbehörde auf eigene
+Rechnung.
 §4
 Arbeitsvertrag
 1
@@ -161,25 +137,45 @@ Form nach Abschluss zuzustellen.
 §5
 Unbefristeter Vertrag
 Der Arbeitsvertrag ist in der Regel unbefristet abzuschliessen.
-§6
-Befristeter Vertrag
-Befristete Arbeitsverträge sind abzuschliessen insbesondere für folgende
-Arbeitsverhältnisse:
 
-1
+3
 
-1
+150.11
+
+a.
+b.
+c.
+
+für Anstellungen, die auf Grund ihrer Aufgabenstellung befristet sind;
+für den befristeten Einsatz in einer Stellvertretungsfunktion;
+für Anstellungen von Lehrpersonen, wenn die Ausbildung unvollständig ist.
+
 2
 
-Aufgehoben am 12. Dezember 2006 (GS 35.1073), mit Wirkung ab 1. Januar 2007.
-Fassung vom 5. Juli 2005 (GS 35.592), rückwirkend in Kraft seit 1. Juli 2005.
+Die Dauer der Befristung überschreitet in der Regel 48 Monate nicht.
+Bei temporären Arbeitsüberlastungen können für die Dauer von 6 Monaten
+befristete Arbeitsverträge abgeschlossenen werden.
+4
+Soll das befristete Arbeitsverhältnis nach dessen Ablauf weitergeführt werden,
+ist ein neuer Arbeitsvertrag abzuschliessen.
+5
+Befristete Arbeitsverträge können von der Anstellungsbehörde für die gleiche
+Funktion und mit der- oder demselben Mitarbeitenden in der Regel nicht mehr als
+dreimal hintereinander abgeschlossen werden.
+3
 
+§ 6bis 1
+Beschwerde
+Die Zuweisung der Lohnklasse und der Erfahrungsstufe kann von der Mitarbeiterin oder dem Mitarbeiter innert 10 Tagen nach der gegenseitigen Unterzeichnung
+des Arbeitsvertrags beim Regierungsrat bzw. von den Mitarbeiterinnen oder
+Mitarbeitern der Gerichte sowie des Ombudsman beim Ausschuss des Kantonsgerichts mit Beschwerde angefochten werden.
 §7
 Personalakten
-Die Anstellungsbehörde ist gemäss den Weisungen des Personalamtes für die
+Die Anstellungsbehörde ist gemäss den W eisungen des Personalamtes für die
 Führung der Personalakten verantwortlich.
 2
 Spätestens 10 Jahre nach Auflösung des Arbeitsverhältnisses ist das Personaldossier dem Staatsarchiv zu übergeben.
+
 1
 
 §8
@@ -189,36 +185,50 @@ Anstellungsbehörde sowie dem Personalamt steht das Akteneinsichtsrecht zu.
 2
 Im Bereich der Lehrpersonen haben das Amt für Volksschulen für den Volksschulbereich, das Amt für Berufsbildung und Berufsberatung für den Berufsschulbereich und der Personaldienst der Bildungs-, Kultur- und Sportdirektion sowie
 das Personalamt in sämtliche Personalakten Einsicht.2
+
 1
 
 § 8a3
+
+§6
+Befristeter Vertrag
+1
+Befristete Arbeitsverträge sind abzuschliessen insbesondere für folgende
+Arbeitsverhältnisse:
 
 Beizug einer Fachperson in Bedrohungs- oder
 Gefahrensituationen
 1
 Besteht für Mitarbeiterinnen und Mitarbeiter eine Bedrohungs- oder Gefahrensituation, können die Generalsekretärinnen und Generalsekretäre der Direktionen,
 die Landschreiberin oder der Landschreiber, die Justizverwalterin oder der
-Justizverwalter und der Ombudsman vom Regierungsrat bezeichnete Fach1
+Justizverwalter und der Ombudsman vom Regierungsrat bezeichnete Fach-
+
+1
 2
 3
+
+1
+2
+3
+
+Aufgehoben am 12. Dezember 2006 (GS 35.1073), mit Wirkung ab 1. Januar 2007.
+Fassung vom 4. Mai 2010 (GS 37.83), in Kraft seit 1. Juli 2010.
+Fassung vom 5. Juli 2005 (GS 35.592), rückwirkend in Kraft seit 1. Juli 2005.
 
 Ergänzung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
 Fassung vom 12. April 2005 (GS 35.520), in Kraft seit 1. Juni 2005.
 
-83 - 1.9.2009
+85 - 1.9.2010
 
 4
 
 150.11
 
-5
-
 personen für die Beurteilung der Bedrohungs- oder Gefahrensituation beiziehen.
-2
-Wird zur Beurteilung einer Bedrohungs- oder Gefahrensituation eine Fachperson beigezogen, welche nicht der kantonalen Personalgesetzgebung untersteht, so ist die Schweigepflicht gegenüber Dritten sicherzustellen.
+W ird zur Beurteilung einer Bedrohungs- oder Gefahrensituation eine Fachperson beigezogen, welche nicht der kantonalen Personalgesetzgebung untersteht, so ist die Schweigepflicht gegenüber Dritten sicherzustellen.
 
-a.
+2
 
 II.
 
@@ -226,6 +236,7 @@ Mitarbeiterinnen- und Mitarbeitergespräch
 
 §9
 Allgemeines
+1
 Das Personalamt erlässt Richtlinien zur Durchführung von Mitarbeiterinnen- und
 Mitarbeitergesprächen. Das Mitarbeiter/innengesprächs-Formular bildet einen
 integrierenden Bestandteil dieser Richtlinien.
@@ -237,38 +248,49 @@ Mit den Lehrpersonen werden Mitarbeiterinnen- und Mitarbeitergespräche
 gemäss den Richtlinien der Bildungs-, Kultur- und Sportdirektion durchgeführt.1
 4
 Die Gesprächsunterlagen sind den Personalakten beizufügen.
-1
-
 § 10
 Durchführung
+1
 Die Vorgesetzten führen mit den Mitarbeiterinnen und Mitarbeitern Gespräche
 und zwar
 a. bei unbefristeten und auf mehr als 12 Monate befristeten Arbeitsverträgen
 spätestens einen Monat vor Ablauf der Probezeit;
 b. nach Ablauf der Probezeit in der Regel jährlich.
 2
+
 Mit ihrer Unterschrift auf dem Mitarbeiter/innengesprächs-Formular bestätigen
 die Mitarbeiterinnen und Mitarbeiter, dass das Gespräch stattgefunden hat und
 sie Kenntnis vom Inhalt des Protokolls haben.
-1
-
 § 11
 Zweitbeurteilung
+1
 Ist die Mitarbeiterin oder der Mitarbeiter mit der Beurteilung nicht einverstanden,
-kann sie oder er innerhalb von 10 Arbeitstagen die Wiederholung des Gesprächs
+kann sie oder er innerhalb von 10 Arbeitstagen die W iederholung des Gesprächs
 mit der nächst höher vorgesetzten Person verlangen.
 2
 Die oder der Erstbeurteilende ist zu dem Gespräch beizuziehen.
+§ 12
+Ungenügende Leistungen von Mitarbeitenden
+1
+Ergibt das Gespräch, dass die Mitarbeiterin oder der Mitarbeiter ungenügende
+Leistungen erbringt oder die gestellten Aufgaben nicht anforderungsgemäss
+erfüllt, können die Vorgesetzten der Anstellungsbehörde bzw. dem Kantonsgerichtspräsidium für die Mitarbeiterinnen oder Mitarbeiter der Gerichte Antrag
+1
+
+Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+
+5
 
 150.11
 
-wenn die Probezeit noch nicht abgelaufen ist: auf Verlängerung der Probezeit
-oder Auflösung des Arbeitsvertrages;
+stellen,1
+a. wenn die Probezeit noch nicht abgelaufen ist: auf Verlängerung der Probezeit oder Auflösung des Arbeitsvertrages;
 b. wenn die Probezeit abgelaufen ist: auf Verzögerung des Erfahrungsstufenanstiegs oder Ansetzung einer Bewährungsfrist.
 2
 Die Anstellungsbehörde bzw. das Kantonsgerichtspräsidium beschliesst nach
 Anhörung der betroffenen Mitarbeiterin oder des betroffenen Mitarbeiters über die
-Anträge.1
+Anträge.2
+
 § 13
 Abmahnung bei einer Pflichtwidrigkeit
 Liegt eine offensichtliche Verletzung von vertraglichen oder gesetzlichen Verpflichtungen vor, kann die Anstellungsbehörde eine Bewährungsfrist auch ohne
@@ -279,64 +301,52 @@ Bewährungsfrist
 Die Bewährungsfrist beträgt in der Regel drei bis sechs Monate.
 2
 Bewährungsfrist, Zielsetzung und zu treffende Massnahmen werden der betroffenen Person schriftlich mitgeteilt.
-3 2
+3 3
 Gegen die Ansetzung einer Bewährungsfrist ist unter Vorbehalt von Absatz 4
 eine Eingabe wie folgt möglich:
-a. für Mitarbeitende der Verwaltung an die Direktionsvorsteherin oder den Direktionsvorsteher;
-b. für Mitarbeitende der Gerichte und der Strafverfolgungsbehörden an die
-Geschäftsleitung des Kantonsgerichtes.
+a. für Mitarbeitende der Verwaltung an die Direktionsvorsteherin oder den
+Direktionsvorsteher;
+b.4 für Mitarbeitende der Gerichte an die Geschäftsleitung des Kantonsgerichts.
 4
 Der Direktionsvorsteherin oder dem Direktionsvorsteher direkt unterstellte
 Mitarbeitende können Eingaben gegen die Ansetzung einer Bewährungsfrist an
-den Regierungsrat richten.3
+den Regierungsrat richten.5
 5
 Nach Ablauf der Bewährungsfrist ist in einem neuerlichen Mitarbeiterinnen- und
 Mitarbeitergespräch festzuhalten, ob der Arbeitsvertrag fortgesetzt oder gekündigt werden soll.
 
-1
+§ 156
 
-§ 154
 III.
-
-§ 12
-Ungenügende Leistungen von Mitarbeitenden
-Ergibt das Gespräch, dass die Mitarbeiterin oder der Mitarbeiter ungenügende
-Leistungen erbringt oder die gestellten Aufgaben nicht anforderungsgemäss
-erfüllt, können die Vorgesetzten der Anstellungsbehörde bzw. dem Kantonsgerichtspräsidium für die Mitarbeiterinnen oder Mitarbeiter der Gerichte und der
-Strafverfolgungsbehörde Antrag stellen,2
-
-1
-
-1
-2
-
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
-Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 
 Beendigung
 
 § 16
+
 Kündigung
-Die von der Anstellungsbehörde in Form einer Verfügung ergehende Kündigung
-ist mit eingeschriebenem Brief zuzustellen oder gegen schriftliche Erhaltsbestätigung zu übergeben.
+
 1
 2
 3
 4
+5
+6
 
+Fassung vom 4. Mai 2010 (GS 37.83), in Kraft seit 1. Juli 2010.
 Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
+Fassung vom 4. Mai 2010 (GS 37.83), in Kraft seit 1. Juli 2010.
 Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 Aufgehoben am 4. Dezember 2001 (GS 34.330), mit Wirkung ab 1. Januar 2002.
 
-83 - 1.9.2009
+85 - 1.9.2010
 
 6
 
 150.11
 
-7
-
+Die von der Anstellungsbehörde in Form einer Verfügung ergehende Kündigung
+ist mit eingeschriebenem Brief zuzustellen oder gegen schriftliche Erhaltsbestätigung zu übergeben.
 § 17
 Fristlose Auflösung
 1
@@ -345,26 +355,6 @@ Auflösung ist mit eingeschriebenem Brief zuzustellen oder gegen schriftliche
 Erhaltsbestätigung zu übergeben.
 2
 Das Personalamt ist vor der fristlosen Auflösung anzuhören.
-
-3
-
-150.11
-
-Das Personalamt überprüft regelmässig die durch die Anstellungsbehörde, bei
-Lehrpersonen durch die Bildungs-, Kultur- und Sportdirektion, vorgenommenen
-Einreihungen.
-
-§ 23
-Funktionsbezogene Zulagen
-Die Anstellungsbehörde, bei Lehrpersonen auf Antrag der Anstellungsbehörde
-die Erziehungs- und Kulturdirektion, entscheidet über die Zusprechung der
-funktionsbezogenen Zulagen.
-2
-Das Personalamt überprüft regelmässig die durch die Anstellungsbehörden, für
-Lehrpersonen durch die Bildungs-, Kultur- und Sportdirektion, zugesprochenen
-Zulagen.1
-1
-
 § 18
 Einvernehmliche Auflösung
 Die Auflösung erfolgt in schriftlicher Form.
@@ -378,6 +368,7 @@ Anstellungsbehörde durch die Bildungs-, Kultur- und Sportdirektion.1
 Für Mitarbeiterinnen und Mitarbeiter der Spitäler inkl. der Kantonalen Psychiatrischen Dienste erfolgt die Einleitung der Invalidisierung auf Antrag der Anstellungsbehörde durch die Spitalleitungen.
 4
 Das Personalamt ist von der Einleitung der Invalidisierung zu unterrichten.
+
 1
 
 § 20
@@ -387,44 +378,59 @@ a. mit dem Ablauf der Frist;
 b. durch Kündigung; die Bestimmungen für den unbefristeten Vertrag gelten
 sinngemäss.
 
-§ 242
-§ 253
-Kinder- und Erziehungszulagen
-Die Anstellungsbehörde, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion ist zur Feststellung der Anspruchsberechtigung für Kinder- und Erziehungszulagen zuständig.
-§ 26
-Einreihung in eine andere Lohnklasse
-Für eine Änderung der Lohnklasse in Folge einer Änderung der Funktion ist die
-Anstellungsbehörde, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion
-zuständig.4
-2
-Eine Änderung der Lohnklasse innerhalb der Probezeit ist nicht zulässig.
-1
-
-§ 275
-
 IV.
 
 Lohnwesen
 
 § 21
 Lohnkosten
-Die Direktionen, die Gerichte, die Landeskanzlei und der Ombudsman sind für die
-Einhaltung und Entwicklung der Lohnkosten im Rahmen ihrer Finanzkompetenz
-verantwortlich.
-Einreihungskompetenz
+Die Direktionen, die Gerichte, die Landeskanzlei und der Ombudsman sind für
+die Einhaltung und Entwicklung der Lohnkosten im Rahmen ihrer Finanzkompetenz verantwortlich.
 § 222
-Die Anstellungsbehörde, bei Lehrpersonen die Bildungs-, Kultur- und Sportdirektion reiht die Mitarbeitenden in eine Lohnklasse ein und berechnet die Erfahrungsstufe.
+Einreihungskompetenz
+1
+Die Anstellungsbehörde, bei Lehrpersonen die Bildungs-, Kultur- und Sportdi1
+2
+
+Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+
+7
+
+150.11
+
+rektion reiht die Mitarbeitenden in eine Lohnklasse ein und berechnet die Erfahrungsstufe.
 2
 Grundlagen hierfür sind der Einreihungsplan, die Modellumschreibungen und
 der Stelleninhalt. Die Richtlinien des Personalamtes für die Berechnung des
 beruflichen und ausserberuflichen Erfahrungsanteils sind verbindlich.
+3
+Das Personalamt überprüft regelmässig die durch die Anstellungsbehörde, bei
+Lehrpersonen durch die Bildungs-, Kultur- und Sportdirektion, vorgenommenen
+Einreihungen.
+§ 23
+Funktionsbezogene Zulagen
 1
-
-1
+Die Anstellungsbehörde, bei Lehrpersonen auf Antrag der Anstellungsbehörde
+die Bildungs,- Kultur- und Sportdirektion, entscheidet über die Zusprechung der
+funktionsbezogenen Zulagen.1
 2
-
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+Das Personalamt überprüft regelmässig die durch die Anstellungsbehörden, für
+Lehrpersonen durch die Bildungs-, Kultur- und Sportdirektion, zugesprochenen
+Zulagen.2
+§ 243
+§ 254
+Familien- und Erziehungszulagen
+Die Anstellungsbehörde, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion, ist zur Feststellung der Anspruchsberechtigung für Familien- und Erziehungszulagen zuständig.
+§ 26
+Einreihung in eine andere Lohnklasse
+1
+Für eine Änderung der Lohnklasse in Folge einer Änderung der Funktion ist die
+Anstellungsbehörde, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion
+zuständig.5
+2
+Eine Änderung der Lohnklasse innerhalb der Probezeit ist nicht zulässig.
+§ 276
 
 Beschleunigung und Verzögerung des
 Erfahrungsstufenanstiegs
@@ -436,7 +442,28 @@ Der Stufenanstieg kann für Mitarbeitende, die nachhaltig ausserordentlich gute
 Leistungen erbringen, beschleunigt werden.
 3
 Die Beschleunigung ist in der Regel nur für eine lohnwirksame Stufe zulässig.
+1
+2
+3
 4
+5
+6
+
+Fassung vom 4. Mai 2010 (GS 37.83), in Kraft seit 1. Juli 2010.
+Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+Aufgehoben am 4. Dezember 2001 (GS 34.330), mit Wirkung ab 1. Januar 2002.
+Fassung vom 4. Mai 2010 (GS 37.83), in Kraft seit 1. Juli 2010.
+Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+Fassung vom 4. Dezember 2001 (GS 34.330), in Kraft seit 1. Januar 2002.
+
+85 - 1.9.2010
+
+8
+
+150.11
+
+9
+
 Auf die Gewährung eines beschleunigten Stufenanstiegs besteht kein Anspruch.
 5
 Der Stufenanstieg kann für Mitarbeitende, die ungenügende Leistungen erbringen, verzögert werden.
@@ -445,31 +472,13 @@ Die Verzögerung des Erfahrungsstufenanstiegs ist in der Regel nur für ein Jahr
 zulässig.
 7
 Die Anstellungsbehörde, für Lehrpersonen auf Antrag der Anstellungsbehörde
-1
-2
-3
-4
-5
-
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
-Aufgehoben am 4. Dezember 2001 (GS 34.330), mit Wirkung ab 1. Januar 2002.
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
-Fassung vom 4. Dezember 2001 (GS 34.330), in Kraft seit 1. Januar 2002.
-
-83 - 1.9.2009
-
-8
-
-150.11
-
-9
-
 die Bildungs-, Kultur- und Sportdirektion, teilt den betroffenen Mitarbeiterinnen
 und Mitarbeitern ihrem Entscheid über Beschleunigung oder Verzögerung des
 Erfahrungsstufenanstiegs in Form einer Verfügung schriftlich mit.1
 
-B.
+1
+
+4
 
 § 282
 Arbeitsbewertung
@@ -479,40 +488,45 @@ Auf Antrag der Anstellungsbehörde, der zuständigen Direktion oder des Regierun
 Der Bericht des Personalamtes zu Handen der Anstellungsbehörde, der zuständigen Direktion oder des Regierungsrates hat einen begründeten Antrag zu
 enthalten.
 
-§ 331
+Das Personalamt verkehrt mit den Anstellungsbehörden direkt.
+Das Personalamt kann gegenüber den dezentralen Personalstellen Richtlinien
+zur Handhabung des Personalrechts erlassen.
+3
+Für die Besetzung von offenen Stellen durch Mitarbeitende, denen auf Grund
+von § 19 Absatz 3 Buchstabe b des Gesetzes gekündigt worden ist oder werden
+müsste, steht dem Personalamt ein Mitspracherecht zu.
+2
+
+B.
+I.
+
+Ausbildung; Personalentw icklung
+Ausbildung
+
+§ 33 1
 Begriff, Zuständigkeit
 Das Personalamt koordiniert die Ausbildung bei den handwerklich-technischen
 und den kaufmännischen Berufen. Das Kantonsgericht, die Ombudsstelle und die
 Landeskanzlei wirken je in ihrem Bereich mit.
 
-§ 29
-
+II.
 Übernahme einer neuen Funktion oder Änderung der
 Anstellungsbehörde
-Die Übernahme einer anderen Funktion oder der Wechsel der Anstellungsbehörde bedingt den Abschluss eines neuen Arbeitsvertrages.
-Statistische Aufbereitung
-§ 303
-Das Personalamt führt die Statistik über die Entwicklung der Lohnkosten inklusive
-der funktions- und leistungsbezogenen Zulagen sowie über die Abweichungen
-vom ordentlichen Stufenanstieg.
+Die Übernahme einer anderen Funktion oder der W echsel der Anstellungsbehörde bedingt den Abschluss eines neuen Arbeitsvertrages.
 
-V.
-
-Beschwerdewesen
-
-§ 314
-VI.
-
-II.
-
-Ausbildung; Personalentwicklung
-Ausbildung
+150.11
 
 Personalentwicklung
 
+§ 29
+
+§ 303
+Statistische Aufbereitung
+Das Personalamt führt die Statistik über die Entwicklung der Lohnkosten inklusive der funktions- und leistungsbezogenen Zulagen sowie über die Abweichungen vom ordentlichen Stufenanstieg.
+
 § 34
 Grundsatz
-Der Kanton unterstützt und fördert die Fort- und Weiterbildung seiner Mitarbeiterinnen und Mitarbeiter.
+Der Kanton unterstützt und fördert die Fort- und W eiterbildung seiner Mitarbeiterinnen und Mitarbeiter.
 2
 Er sorgt dafür, dass die Mitarbeiterinnen und Mitarbeiter in ihren Tätigkeitsbereichen unabhängig vom Beschäftigungsgrad auf dem zur Ausübung ihrer Funktion
 erforderlichen Ausbildungsstand sind.
@@ -527,33 +541,29 @@ Generelle Fortbildung umfasst die Vermittlung von Fähigkeiten, die sich nicht
 nur am persönlichen Arbeitsplatz orientieren, sondern allgemein anerkanntes,
 notwendiges Wissen darstellen.
 3
-Weiterbildung bedeutet die Aneignung von Fertigkeiten, Kenntnissen und
+W eiterbildung bedeutet die Aneignung von Fertigkeiten, Kenntnissen und
 Fähigkeiten, die für die Ausübung einer neuen, qualifizierteren Funktion oder
 Tätigkeit notwendig sind.
+
 1
+
+V.
+
+Beschwerdewesen
+
+§ 314
+VI.
 
 Zusammenarbeit mit dem Personalamt
 
 § 32
+
 Kompetenzen
-1
-Das Personalamt verkehrt mit den Anstellungsbehörden direkt.
-2
-Das Personalamt kann gegenüber den dezentralen Personalstellen Richtlinien
-zur Handhabung des Personalrechts erlassen.
-3
-Für die Besetzung von offenen Stellen durch Mitarbeitende, denen auf Grund
-von § 19 Absatz 3 Buchstabe b des Gesetzes gekündigt worden ist oder werden
-müsste, steht dem Personalamt ein Mitspracherecht zu.
 
 1
 2
 3
 4
-
-I.
-
-150.11
 
 Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
 Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
@@ -562,87 +572,41 @@ Aufgehoben am 3. Dezember 2002 (GS 34.706), mit Wirkung ab 1. Januar 2003.
 
 § 36
 Funktionsbezogene Fortbildung
+1
 Die Anstellungsbehörden stellen den Bedarf an funktionsbezogener Fortbildung
-fest.
-2
-Sie sind für die funktionsbezogene Fortbildung verantwortlich.
-3
-Die Kosten sind durch die Anstellungsbehörde, für Lehrpersonen durch die
-Bildungs-, Kultur- und Sportdirektion, zu budgetieren.2
 1
-
-§ 37
-Generelle Fortbildung
-1
-Das Personalamt organisiert die generellen Fortbildungsveranstaltungen sowie
-die Führungsseminare gemäss Mehrjahresplänen.
-1
-2
 
 Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
 
-83 - 1.9.2009
+85 - 1.9.2010
 
 10
 
 150.11
 
+fest.
 2
-
+Sie sind für die funktionsbezogene Fortbildung verantwortlich.
+3
+Die Kosten sind durch die Anstellungsbehörde, für Lehrpersonen durch die
+Bildungs-, Kultur- und Sportdirektion, zu budgetieren.1
+§ 37
+Generelle Fortbildung
+1
+Das Personalamt organisiert die generellen Fortbildungsveranstaltungen sowie
+die Führungsseminare gemäss Mehrjahresplänen.
+2
 Die Auswahl und Zuteilung der Teilnehmerinnen und Teilnehmer wird vom
 Personalamt in Zusammenarbeit mit den Anstellungsbehörden vorgenommen.
 3
 Das Personalamt verwaltet das Budget der generellen Fortbildung.
 4
-Die speziellen Regelungen für die Kantonsspitäler, die Kantonalen Psychiatrischen Dienste sowie für die Lehrpersonen, die Gerichte und die Strafverfolgungsbehörden bleiben vorbehalten.1
+Die speziellen Regelungen für die Kantonsspitäler, die Kantonalen Psychiatrischen Dienste sowie für die Lehrpersonen, die Gerichte und die Strafverfolgungsbehörden bleiben vorbehalten.2
 § 38
 Pflicht zur Fortbildung
 Alle Mitarbeiterinnen und Mitarbeiter sind zur Fortbildung verpflichtet.
-
-11
-
-150.11
-
-Krankheit oder Unfall fern bleiben, haben einen angemessenen Anteil der entstandenen Kosten zurückzuerstatten.
-§ 431
-Erfolgskontrolle
-Die Anstellungsbehörde, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion, können während oder nach Fortbildungsveranstaltungen Erfolgskontrollen
-durchführen.
-§ 44
-Weiterbildungskosten
-Mitarbeiterinnen und Mitarbeiter, denen bezahlter Urlaub und/oder Übernahme
-der Kosten für Weiterbildung von insgesamt mehr als 3'000 Fr. für Kurskosten
-und Spesen bewilligt wurde, verpflichten sich grundsätzlich, während maximal
-dreier Jahre nach Abschluss der Weiterbildung oder nach deren vorzeitigem
-Abbruch im Arbeitsverhältnis mit dem Kanton zu verbleiben.
-2
-Vorzeitige Kündigung durch die Mitarbeiterin oder den Mitarbeiter sowie die
-Auflösung des Arbeitsverhältnisses gemäss § 19 Absatz 3 Buchstaben c, d und
-e des Personalgesetzes vom 25. September 1997 durch die Anstellungsbehörde
-bewirken eine Rückerstattungspflicht.
-3
-Der Fristenlauf beginnt mit dem ersten dem Urlaub, dem Weiterbildungsabschluss oder dem vorzeitigen Abbruch nachfolgenden Tag.
-4
-Die Rückzahlung des 3'000 Fr. übersteigenden Teils der gesamten vom Kanton
-übernommenen Kosten für bezahlten Urlaub, Kurskosten und Spesen beträgt bei
-Auflösung des Arbeitsverhältnisses je nach Nutzen, den der Arbeitgeber aus dem
-bezahlten Urlaub oder der Weiterbildung ziehen kann
-a. im ersten Jahr: zwischen 80 und 100%;
-b. nach einem und bis zu zwei Jahren: zwischen 60 und 80%;
-c. nach zwei Jahren und bis zu drei Jahren: zwischen 20 und 40%.
-5
-Der konkrete Umfang der Beschäftigungsverpflichtung und der Rückzahlung ist
-zwischen der Anstellungsbehörde, bei Lehrpersonen der Bildungs-, Kultur- und
-Sportdirektion, und der Mitarbeiterin oder dem Mitarbeiter vertraglich zu regeln.2
-6
-In Härtefällen kann die Anstellungsbehörde, bei Lehrpersonen die Bildungs-,
-Kultur- und Sportdirektion, auf eine Rückforderung ganz oder teilweise verzichten.3
-1
-
 § 39
 Arbeitszeit
-1
 In der Regel findet die Fortbildung der Mitarbeiterinnen und Mitarbeiter während
 der Arbeitszeit statt, diejenige der Lehrpersonen ausserhalb der Unterrichtszeit.
 2
@@ -650,22 +614,27 @@ Angeordnete Fortbildung gilt als Arbeitszeit. Es besteht jedoch kein Anspruch
 auf besondere Zulagen. Es wird die effektiv aufgewendete Zeit, maximal aber die
 Sollarbeitszeit einer Vollzeitstelle angerechnet.
 3
-Die Verpflichtung der Lehrpersonen aller Schulstufen zur Fort- und Weiterbildung während der Schulferien bestimmt sich nach der Schulgesetzgebung.
+Die Verpflichtung der Lehrpersonen aller Schulstufen zur Fort- und W eiterbildung während der Schulferien bestimmt sich nach der Schulgesetzgebung.
 4
-Für den Besuch nicht angeordneter Fortbildung oder Weiterbildung kann der
+Für den Besuch nicht angeordneter Fortbildung oder W eiterbildung kann der
 Kanton Arbeitszeit zur Verfügung stellen. Zuständig sind die Anstellungsbehörden.
+
+1
+
 § 40
 Finanzierung
 Der Kanton trägt die Kosten für die von ihm veranlasste Fortbildung der Mitarbeiterinnen und Mitarbeiter sowie der Inhaberinnen und Inhaber kantonaler
 Nebenämter.
 2
-Für den Besuch nicht angeordneter Fortbildung oder Weiterbildung kann der
+Für den Besuch nicht angeordneter Fortbildung oder W eiterbildung kann der
 Kanton Beiträge an die Kosten leisten. Zuständig sind die Anstellungsbehörden.
+
 1
 
-§ 41
-Inhaberinnen und Inhaber kantonaler Nebenämter
-Entsteht den Inhaberinnen und Inhabern von kantonalen Nebenämtern durch den
+11
+
+150.11
+
 Besuch von Fortbildungsveranstaltungen ein Verdienstausfall, so haben sie
 Anspruch auf ein Taggeld in der Höhe der für das Nebenamt entrichteten Vergütung.
 § 42
@@ -674,32 +643,73 @@ Mit der Teilnahme an Fortbildungsveranstaltungen kann die Verpflichtung zu
 mündlicher oder schriftlicher Berichterstattung verbunden werden.
 2
 Mitarbeiterinnen und Mitarbeiter, die dem Besuch angeordneter Fortbildungsveranstaltungen ganz oder teilweise ohne sachlichen Grund, wie ärztlich bestätigte
+Krankheit oder Unfall fern bleiben, haben einen angemessenen Anteil der entstandenen Kosten zurückzuerstatten.
+1
 
+§ 43 1
+Erfolgskontrolle
+Die Anstellungsbehörde, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion, können während oder nach Fortbildungsveranstaltungen Erfolgskontrollen
+durchführen.
+§ 44
+Weiterbildungskosten
+1
+Mitarbeiterinnen und Mitarbeiter, denen bezahlter Urlaub und/oder Übernahme
+der Kosten für W eiterbildung von insgesamt mehr als 3'000 Fr. für Kurskosten
+und Spesen bewilligt wurde, verpflichten sich grundsätzlich, während maximal
+dreier Jahre nach Abschluss der W eiterbildung oder nach deren vorzeitigem
+Abbruch im Arbeitsverhältnis mit dem Kanton zu verbleiben.
+2
+Vorzeitige Kündigung durch die Mitarbeiterin oder den Mitarbeiter sowie die
+Auflösung des Arbeitsverhältnisses gemäss § 19 Absatz 3 Buchstaben c, d und
+e des Personalgesetzes vom 25. September 1997 durch die Anstellungsbehörde
+bewirken eine Rückerstattungspflicht.
+3
+Der Fristenlauf beginnt mit dem ersten dem Urlaub, dem W eiterbildungsabschluss oder dem vorzeitigen Abbruch nachfolgenden Tag.
+4
+Die Rückzahlung des 3'000 Fr. übersteigenden Teils der gesamten vom Kanton
+übernommenen Kosten für bezahlten Urlaub, Kurskosten und Spesen beträgt bei
+Auflösung des Arbeitsverhältnisses je nach Nutzen, den der Arbeitgeber aus dem
+bezahlten Urlaub oder der W eiterbildung ziehen kann
+a. im ersten Jahr: zwischen 80 und 100%;
+b. nach einem und bis zu zwei Jahren: zwischen 60 und 80%;
+c. nach zwei Jahren und bis zu drei Jahren: zwischen 20 und 40%.
+5
+
+§ 41
+Inhaberinnen und Inhaber kantonaler Nebenämter
+Entsteht den Inhaberinnen und Inhabern von kantonalen Nebenämtern durch den
+
+Der konkrete Umfang der Beschäftigungsverpflichtung und der Rückzahlung ist
+zwischen der Anstellungsbehörde, bei Lehrpersonen der Bildungs-, Kultur- und
+Sportdirektion, und der Mitarbeiterin oder dem Mitarbeiter vertraglich zu regeln.2
+6
+In Härtefällen kann die Anstellungsbehörde, bei Lehrpersonen die Bildungs-,
+
+1
+2
+
+1
+2
+
+Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
+
+Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+
+85 - 1.9.2010
+
+12
+
+150.11
+
+Kultur- und Sportdirektion, auf eine Rückforderung ganz oder teilweise verzichten.1
 § 45
 Statistische Aufbereitung
 Das Personalamt führt die Statistik über die Art und Anzahl der Fortbildungstage.
 
-1
-
-1
-
-Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
-
-1
-2
-3
-
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
-
-83 - 1.9.2009
-
-12
-
 C.
 
-150.11
 Ferien
 
 § 46
@@ -721,18 +731,40 @@ Kürzung des Ferienanspruches im folgenden Kalenderjahr.
 6
 Die Anstellungsbehörde kontrolliert den Ferienbezug.
 
+13
+bewilligt für:1
+a. Hochzeit
+Eigene Hochzeit (inkl. W ohnungsbezug): 3 Arbeitstage;
+Hochzeiten in eigener Familie: 1 Arbeitstag;
+bis
+a.
+Eintragung der Partnerschaft
+2
+
+b.
+c.
+
+d.
+
+e.
+
+f.
 D.
 I.
 
 Bezahlter und unbezahlter Urlaub
+
+g.4
+
 Allgemeines
 
 § 47
 Grundsatz
-1
 Jeder Urlaub bedarf einer Bewilligung.
 2
 Auf die Bedürfnisse des Betriebes oder der Schule ist Rücksicht zu nehmen.
+
+1
 
 II.
 
@@ -740,78 +772,60 @@ Bezahlter Kurzurlaub
 
 § 48
 Anspruch
+1
 Bezahlter Urlaub wird ausser den nebenamtlichen Richterinnen und Richtern
-bewilligt für:1
-a.
-Hochzeit
-Eigene Hochzeit (inkl. Wohnungsbezug): 3 Arbeitstage;
-Hochzeiten in eigener Familie: 1 Arbeitstag;
-a.bis2 Eintragung der Partnerschaft
 1
 
-1
-2
-
-Fassung vom 13. Februar 2007 (GS 36.16), in Kraft seit 1. März 2007.
-Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
-
-13
+Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
 
 150.11
 
-Eintragung der eigenen Partnerschaft (inkl. Wohnungsbezug): 3 Arbeitstage;
-Eintragungen der Partnerschaft in eigener Familie: 1 Arbeitstag;
-b.
-...1
-c.
-Private Absenzen
-1 für die notwendige Betreuung bei im gleichen Haushalt lebenden Perso. nen: Maximal 3 Arbeitstage pro Fall, maximal aber 5 Arbeitstage pro
-Kalenderjahr;
-2 effektiv benötigte Zeit, maximal aber ½ Arbeitstag pro Besuch bei der
-. erforderlichen Begleitung einer im selben Haushalt lebenden Person zur
-Ärztin oder zum Arzt;
-3 effektiv benötigte Zeit, maximal aber je ½ Arbeitstag bei Begleitung des
-. eigenen Kindes am 1. Tag des Kindergartens und am 1. Schultag der
-Primarschule;
-d.
-Todesfall / Beerdigung
-Todesfall in der eigenen Familie oder Tod einer im gleichen Haushalt
-lebenden Person: maximal 3 Arbeitstage;
-e.
-Beerdigung
-Bei einer gebotenen Teilnahme die effektiv benötigte Zeit, maximal aber 1
-Arbeitstag;
-f.
-Eigener Wohnungswechsel
-effektiv benötigte Zeit, maximal aber 1 Arbeitstag;
-g.2 Aufgebote im Rahmen des Schweizerischen Militär- oder Zivilschutzdienstes (Öffentlichkeitsdienst), für welche keine Entschädigung der Erwerbsersatzordnung ausgerichtet wird,
-wie Orientierungstag, sanitarische Untersuchung, Inspektion, Entlassung
-aus der Dienstpflicht: 1 Arbeitstag;
 h.
-Kulturelle und sportliche Anlässe
-Teilnahme an Anlässen von gesamtschweizerischer Bedeutung als Aktive
-oder Chargierte: Insgesamt 2 Arbeitstage jährlich;
-i.
-...3
-k.
-Dienstjubiläum
-ab dem 25-jährigen Dienstjubiläum im Sinne von § 46 des Personaldekrets
-vom 8. Juni 20004: 1 Arbeitstag.
-2
-Soweit das Ereignis gemäss Absatz 1 Buchstaben a - i in die Ferien, auf Freioder Feiertage fällt, besteht kein Anspruch auf Nachholung des Urlaubs. Der
-Kurzurlaub gemäss Buchstabe k ist innerhalb eines Jahres nachholbar.
 
+i.
+k.
 1
 2
 3
 4
+5
 
+Eintragung der eigenen Partnerschaft (inkl. W ohnungsbezug): 3 Arbeitstage;
+Eintragungen der Partnerschaft in eigener Familie: 1 Arbeitstag;
+...3
+Private Absenzen
+1. für die notwendige Betreuung bei im gleichen Haushalt lebenden Personen: Maximal 3 Arbeitstage pro Fall, maximal aber 5 Arbeitstage pro
+Kalenderjahr;
+2. effektiv benötigte Zeit, maximal aber ½ Arbeitstag pro Besuch bei der
+erforderlichen Begleitung einer im selben Haushalt lebenden Person zur
+Ärztin oder zum Arzt;
+3. effektiv benötigte Zeit, maximal aber je ½ Arbeitstag bei Begleitung des
+eigenen Kindes am 1. Tag des Kindergartens und am 1. Schultag der
+Primarschule;
+Todesfall / Beerdigung
+Todesfall in der eigenen Familie oder Tod einer im gleichen Haushalt lebenden Person: maximal 3 Arbeitstage;
+Beerdigung
+Bei einer gebotenen Teilnahme die effektiv benötigte Zeit, maximal aber 1
+Arbeitstag;
+Eigener W ohnungswechsel
+effektiv benötigte Zeit, maximal aber 1 Arbeitstag;
+Aufgebote im Rahmen des Schweizerischen Militär- oder Zivilschutzdienstes
+(Öffentlichkeitsdienst), für welche keine Entschädigung der Erwerbsersatzordnung ausgerichtet wird,
+wie Orientierungstag, sanitarische Untersuchung, Inspektion, Entlassung aus
+der Dienstpflicht: 1 Arbeitstag;
+Kulturelle und sportliche Anlässe
+Teilnahme an Anlässen von gesamtschweizerischer Bedeutung als Aktive
+oder Chargierte: Insgesamt 2 Arbeitstage jährlich;
+...5
+Dienstjubiläum
+
+Fassung vom 13. Februar 2007 (GS 36.16), in Kraft seit 1. März 2007.
+Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 Aufgehoben am 10. Mai 2005 (GS 35.536), mit Wirkung ab 1. Juli 2005.
 Fassung vom 13. Februar 2007 (GS 36.16), in Kraft seit 1. März 2007.
 Aufgehoben am 13. Februar 2007 (GS 36.16), mit Wirkung ab 1. März 2007.
-GS 33.1248, SGS 150.1
 
-83 - 1.9.2009
+85 - 1.9.2010
 
 14
 
@@ -819,13 +833,23 @@ GS 33.1248, SGS 150.1
 
 15
 
-Für Bewilligungen dieser Kurzurlaube sind die direkten Vorgesetzten und bei
-Lehrpersonen die Schulleitungen zuständig.1
+150.11
 
-IV.
+ab dem 25-jährigen Dienstjubiläum im Sinne von § 46 des Personaldekrets
+vom 8. Juni 2000 1 : 1 Arbeitstag.
 
+d.
+
+bei Lehrpersonen der weiterführenden Schulen auf Antrag der Schulleitung
+die Anstellungsbehörde für Urlaub bis zu 6 Monaten im Rahmen des budgetierten Urlaubskontingentes.
+
+2
+
+Soweit das Ereignis gemäss Absatz 1 Buchstaben a - i in die Ferien, auf Freioder Feiertage fällt, besteht kein Anspruch auf Nachholung des Urlaubs. Der
+Kurzurlaub gemäss Buchstabe k ist innerhalb eines Jahres nachholbar.
 3
-
+Für Bewilligungen dieser Kurzurlaube sind die direkten Vorgesetzten und bei
+Lehrpersonen die Schulleitungen zuständig.2
 § 49
 Weiterer bezahlter Kurzurlaub
 Die Anstellungsbehörde gewährt bezahlten Urlaub für folgende Zwecke:
@@ -839,27 +863,6 @@ III.
 
 Bezahlter Urlaub
 
-§ 50
-
-150.11
-Unbezahlter Urlaub
-
-§ 52
-Unbezahlter Urlaub
-1
-Die Anstellungsbehörde kann Mitarbeiterinnen und Mitarbeitern sowie Inhaberinnen und Inhabern kantonaler Nebenämter unbezahlten Urlaub bis zu 2 Jahren
-bewilligen.
-2
-Zuständig für die Bewilligung unbezahlten Urlaubs ist die Anstellungsbehörde,
-bei Lehrpersonen auf Antrag der Anstellungsbehörde die Bildungs-, Kultur- und
-Sportdirektion.1
-3
-Die Leistung von Prämien für Versicherungen (wie Vorsorgeeinrichtung, Unfallversicherungen) ist Sache der Mitarbeiterin und des Mitarbeiters.
-
-E.
-
-Nebenbeschäftigungen
-
 Bezahlter Urlaub für mit unbefristetem Arbeitsvertrag
 Beschäftigte
 1
@@ -871,39 +874,61 @@ Ablauf von 10 Dienstjahren, vom Antritt des letzten Urlaubes an gerechnet,
 gewährt werden.
 2
 Zuständig für die Bewilligung bezahlten Urlaubes sind:
-a.2 die Direktionsvorsteherinnen und Direktionsvorsteher, die Landschreiberin
+a.3 die Direktionsvorsteherinnen und Direktionsvorsteher, die Landschreiberin
 oder der Landschreiber, der Ombudsman, die Präsidentin oder der Präsidenten des Kantonsgerichts für Urlaub bis zu 1 Monat innerhalb eines
 Kalenderjahres, für Lehrpersonen innerhalb eines Schuljahres;
-b.3 der Regierungsrat, der Ombudsman und die Geschäftsleitung des Kantonsgerichts für Urlaub von mehr als 1 Monat;
-c.4 bei Lehrpersonen im Volksschulbereich auf Antrag der Anstellungsbehörde
+b.4 der Regierungsrat, der Ombudsman und die Geschäftsleitung des Kantonsgerichts für Urlaub von mehr als 1 Monat;
+5
+c. bei Lehrpersonen im Volksschulbereich auf Antrag der Anstellungsbehörde
 das Amt für Volksschulen für Urlaub bis zu 6 Monaten im Rahmen des
 budgetierten Urlaubkontingentes;
-d. bei Lehrpersonen der weiterführenden Schulen auf Antrag der Schulleitung
-die Anstellungsbehörde für Urlaub bis zu 6 Monaten im Rahmen des budgetierten Urlaubskontingentes.
-
-§ 53
-Entgeltliche Nebenbeschäftigungen
-1
-Entgeltliche Nebenbeschäftigungen sind Tätigkeiten, die nicht zum Arbeitsverhältnis gemäss Stellenbeschrieb gehören und für die eine Vergütung ausgerichtet wird.
-2
-Der Begriff Entgelt umfasst alle geldwerten Leistungen, welche die Auslagen
-überschreiten und nicht von geringem Wert sind.
 
 § 51
 Arbeitsverpflichtung
 Die Bestimmungen des § 44 gelten sinngemäss.
 
-F.
+IV.
+
+Unbezahlter Urlaub
+
+§ 52
+Unbezahlter Urlaub
+Die Anstellungsbehörde kann Mitarbeiterinnen und Mitarbeitern sowie Inhaberinnen und Inhabern kantonaler Nebenämter unbezahlten Urlaub bis zu 2 Jahren
+bewilligen.
+2
+Zuständig für die Bewilligung unbezahlten Urlaubs ist die Anstellungsbehörde,
+bei Lehrpersonen auf Antrag der Anstellungsbehörde die Bildungs-, Kultur- und
+Sportdirektion.1
+3
+Die Leistung von Prämien für Versicherungen (wie Vorsorgeeinrichtung, Unfallversicherungen) ist Sache der Mitarbeiterin und des Mitarbeiters.
+
+1
+
+§ 50
 
 1
 2
 3
 4
+5
 
+GS 33.1248, SGS 150.1
 Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+
+E.
+
+Nebenbeschäftigungen
+
+§ 53
+Entgeltliche Nebenbeschäftigungen
+Entgeltliche Nebenbeschäftigungen sind Tätigkeiten, die nicht zum Arbeitsverhältnis gemäss Stellenbeschrieb gehören und für die eine Vergütung ausgerichtet wird.
+2
+Der Begriff Entgelt umfasst alle geldwerten Leistungen, welche die Auslagen
+überschreiten und nicht von geringem W ert sind.
+1
 
 § 54
 Erteilung der Bewilligung
@@ -913,44 +938,71 @@ einzureichen. Über Gesuche von Lehrpersonen entscheidet die Bildungs-, Kulturun
 Führt die Ausübung einer entgeltlichen Nebenbeschäftigung dazu, dass die
 Mitarbeiterin oder der Mitarbeiter den betrieblichen Obliegenheiten nicht mehr im
 geforderten Mass nachkommt, ist die Bewilligung nach Ansetzung einer Bewährungsfrist zu widerrufen oder zu beschränken.
-3
-Werden zur Ausübung der Nebenbeschäftigung Einrichtungen der Anstellungsbehörde in Anspruch genommen, kann diese hierfür eine kostendeckende Entschädigung verlangen.
+
 1
+
+1
+2
+
+Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+
+85 - 1.9.2010
+
+16
+
+150.11
+
+17
+
+150.11
+
+W erden zur Ausübung der Nebenbeschäftigung Einrichtungen der Anstellungsbehörde in Anspruch genommen, kann diese hierfür eine kostendeckende
+Entschädigung verlangen.
+
+e.
+
+F.
+
+f.
+
+Baubewilligungsbehörde:
+1. die Generalsekretärin oder der Generalsekretär der Bau- und Umweltschutzdirektion
+2. die Vorsteherin oder der Vorsteher des Bauinspektorats
+3. die Leiterinnen und Leiter der Bauabteilungen
+Rechnungsprüfungskommission:
+1. die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion
+2. die Vorsteherin oder der Vorsteher des Statistischen Amtes
+3. die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen
+Geschäftsprüfungskommission:
+1. die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion
+2. die Leiterin oder der Leiter der Stabsstelle Gemeinden.
+
+3
 
 Ausübung öffentlicher Ämter
 
 § 55
 Erteilung der Bewilligung
 1
-Mitarbeiterinnen und Mitarbeiter haben Gesuche um Ausübung eines öffentli1
-2
-
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
-
-83 - 1.9.2009
-
-16
-
-150.11
-
-chen Amtes vor der Übernahme bei der Anstellungsbehörde einzureichen. Findet
+Mitarbeiterinnen und Mitarbeiter haben Gesuche um Ausübung eines öffentlichen Amtes vor der Übernahme bei der Anstellungsbehörde einzureichen. Findet
 ein Nominationsverfahren statt, ist das grundsätzliche Einverständnis nach
 Möglichkeit vorgängig einzuholen.
 2
 Führt die Ausübung eines öffentlichen Amtes dazu, dass die Mitarbeiterin oder
 der Mitarbeiter den betrieblichen Obliegenheiten im geforderten Mass nicht mehr
 nachkommt, ist die Bewilligung nach Ansetzung einer Bewährungsfrist zu widerrufen oder zu beschränken.
+§ 55a 1
 Unvereinbarkeit mit Gemeindeämtern
-§ 55a1
-Folgende Funktionen in der kantonalen Verwaltung sind mit der Mitgliedschaft
-in Gemeindebehörden und Kontrollorganen unvereinbar
+Mitarbeiterinnen und Mitarbeiter des Kantons können nicht in Gemeindebehörden
+oder Kontrollorganen Einsitz nehmen, wenn deren Aufgaben mit den Funktionen
+beim Kanton unvereinbar sind. Als unvereinbar gelten insbesondere:2
 a. Gemeinderat:
 1. die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion
 2. die Leiterin oder der Leiter der Stabsstelle Gemeinden
 3. die Vorsteherin oder der Vorsteher des Statistischen Amtes
 4. die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen
-b.2 Schulräte der Volksschulen:
+b.3 Schulräte der Volksschulen:
 1. die Generalsekretärin oder der Generalsekretär der Bildungs-, Kultur- und
 Sportdirektion.
 2. die Mitglieder der Dienststellenleitung und der Bereichsleitungen des
@@ -958,44 +1010,23 @@ Amtes für Volksschulen
 c. Sozialhilfebehörde
 1. die Vorsteherin oder der Vorsteher des Kantonalen Sozialamtes
 2. die Leiterin oder der Leiter der Abteilung Unterstützungen
+4
 d. Vormundschaftsbehörde:
-1. die Generalsekretärin oder der Generalsekretär der Justiz-, Polizei- und
-Militärdirektion
-2. die Statthalterinnen und Statthalter sowie ihre Stellvertreterinnen und
-Stellvertreter
-e. Baubewilligungsbehörde:
-1. die Generalsekretärin oder der Generalsekretär der Bau- und Umweltschutzdirektion
-2. die Vorsteherin oder der Vorsteher des Bauinspektorats
-3. die Leiterinnen und Leiter der Bauabteilungen
-f. Rechnungsprüfungskommission:
-1. die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion
-2. die Vorsteherin oder der Vorsteher des Statistischen Amtes
+die Generalsekretärin oder der Generalsekretär der Sicherheitsdirektion
 
-17
+1
+2
+3
+4
 
 g.
-
-150.11
-3. die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen
-Geschäftsprüfungskommission:
-1. die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion
-2. die Leiterin oder der Leiter der Stabsstelle Gemeinden.
 
 G.
 
 Geschützte Arbeitsplätze
 
-1
-
-1
-2
-
-Fassung vom 4. Dezember 2001 (GS 34.330), in Kraft seit 1. Januar 2002.
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
-
 § 56
 Arbeitsplätze mit beschränkten Leistungsanforderungen
-1
 Der Kanton stellt eine bestimmte Anzahl Arbeitsplätze für Personen zur Verfügung, die aus gesundheitlichen Gründen in ihrer Leistungsfähigkeit eingeschränkt
 sind.
 2
@@ -1004,12 +1035,14 @@ Personalamt kann einen der Leistungsfähigkeit des oder der Mitarbeitenden
 entsprechenden Betrag dem sie oder ihn beschäftigenden Betrieb belasten.
 3
 Die Anstellung erfolgt in der Regel befristet auf zwei Jahre in derselben Lohnklasse wie bisher. Im Anschluss daran entscheidet das Personalamt unter Berücksichtigung aller Umstände über den Abschluss eines neuen Arbeitsvertrages.
+1
+
 § 57
 
 Folgen der Teilinvalidsierung bei Mitarbeiterinnen und
 Mitarbeitern
 1
-Wird eine Mitarbeiterin oder ein Mitarbeiter ohne eigenes Verschulden teilinvalid
+W ird eine Mitarbeiterin oder ein Mitarbeiter ohne eigenes Verschulden teilinvalid
 und ist sie oder er deswegen in der Leistungsfähigkeit eingeschränkt, erfolgt ab
 Rentenbezug ein Lohnausgleich zum bisherigen Lohn.
 2
@@ -1018,8 +1051,22 @@ Beschäftigungsgrades und anderseits eine Funktionsänderung zu verstehen.
 3
 Die Anstellung erfolgt in der Regel befristet auf zwei Jahre in derselben Lohnklasse wie bisher. Im Anschluss daran entscheidet das Personalamt unter Berücksichtigung aller Umstände über den Abschluss eines neuen Arbeitsvertrages.
 
+Fassung vom 4. Dezember 2001 (GS 34.330), in Kraft seit 1. Januar 2002.
+Fassung vom 4. Mai 2010 (GS 37.83), in Kraft seit 1. Juli 2010.
+Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+Fassung vom 4. Mai 2010 (GS 37.83), in Kraft seit 1. Juli 2010.
+
+85 - 1.9.2010
+
+18
 H.
 I.
+
+150.11
+
+19
+
+150.11
 
 Übergangs- und Schlussbestimmungen
 Paritätische Kommission
@@ -1031,57 +1078,47 @@ Die Kommission setzt sich aus vier vom Regierungsrat und vier von der Arbeitsgem
 zusammen.
 2
 Das Präsidium der Kommission wird vom Regierungsrat aus der Mitte der
-83 - 1.9.2009
-
-18
-
-150.11
-
-19
-
-150.11
-
 Kommissionsmitglieder bestimmt. Im übrigen konstituiert sich die Kommission
 selbst.
-
-b.
-
-Reglement vom 22. Januar 19742 über die Vergütung für die gleichzeitige
-Verwendung in verschiedenen Stellen und für die Stellvertretung;
-Regierungsratsverordnung vom 7. Februar 19782 über die Lohnzahlung bei
-Teilinvalidität;
-Regierungsratsbeschluss vom 17. November 19643 betreffend die Abgabe
-einer Wappenscheibe an Beamte und Lehrer für langjährig geleistete Dienste.
-
-c.
 § 59
 Aufgabe der Kommission
-1
 Die Kommission prüft Beschwerden, die dem Regierungsrat infolge der Überführung vom alten ins neue Lohnsystem vorliegen.
 2
 Die Kommission stellt dem Regierungsrat Antrag, die Beschwerde ganz oder
 teilweise gutzuheissen oder sie abzulehnen. Die Mitarbeiterin oder der Mitarbeiter
 wird über den Antrag der Kommission schriftlich informiert.
+
+§ 63
+Aufhebung bisherigen Rechts
+Es werden aufgehoben:
+a. Die Verordnung vom 17. März 1998 1 zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung);
+b. Reglement vom 22. Januar 19742 über die Vergütung für die gleichzeitige
+Verwendung in verschiedenen Stellen und für die Stellvertretung;
+c. Regierungsratsverordnung vom 7. Februar 1978 3 über die Lohnzahlung bei
+Teilinvalidität;
+d. Regierungsratsbeschluss vom 17. November 1964 4 betreffend die Abgabe
+einer W appenscheibe an Beamte und Lehrer für langjährig geleistete Dienste.
+
+1
+
 § 60
 Verfahren
 Die Kommission klärt ab, ob die fragliche Funktion entsprechend den Anforderungen und Belastungen richtig eingereiht ist. Nötigenfalls informiert sie sich
 darüber direkt am jeweiligen Arbeitsplatz oder zieht Sachverständige bei.
 2
-Für die Beschlussfassung müssen mindestens sechs Mitglieder der Kommission
-anwesend sein.
+Für die Beschlussfassung müssen mindestens sechs Mitglieder der Kommission anwesend sein.
 3
-Die Mitglieder der Kommission haben die gesetzlichen Ausstandsvorschriften zu
-befolgen.
-1
-
-d.
+Die Mitglieder der Kommission haben die gesetzlichen Ausstandsvorschriften
+zu befolgen.
 
 § 64
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
-Anhang:4 Modellumschreibungen
-Wird in der gedruckten Gesetzessammlung nicht publiziert. Der Anhang ist zu
+Anhang:5 Modellumschreibungen
+W ird in der gedruckten Gesetzessammlung nicht publiziert. Der Anhang ist zu
 finden unter www.bl.ch/modellumschreibungen.
+
+1
 
 § 61
 Sekretariat
@@ -1093,29 +1130,23 @@ Die der Kommission angehörenden Mitarbeiterinnen und Mitarbeiter des Kantons er
 Mitglieder der Kommission, die nicht Mitarbeiterinnen oder Mitarbeiter des
 Kantons sind, erhalten eine Vergütung für die aufgewendete Zeit gemäss den
 Ansätzen, die für Kommissionssitzungen des Landrates gelten.
+
 1
 
 II.
 
 Aufhebung und Inkrafttreten
 
-§ 63
-Aufhebung bisherigen Rechts
-Es werden aufgehoben:
-a. Die Verordnung vom 17. März 19981 zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung);
-
-1
-
-GS 33.56, SGS 150.11
-
 1
 2
 3
 4
+5
 
+GS 33.56, SGS 150.11
 GS 25.357, SGS 157.93
 GS 26.693, SGS 157.72
 GS 22.727, SGS 157.51
 Ergänzung vom 26. Mai 2009 (GS 36.1107), rückwirkend in Kraft seit 1. April 2009.
 
-83 - 1.9.2009
+85 - 1.9.2010
