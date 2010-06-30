@@ -1,140 +1,135 @@
 ---
 jurisdiction: "BE"
 number: "326.111"
-title: "Einführungsverordnung zum Bundesgesetz vom 4. Oktober 1991 über die Hilfe an Opfer von Straftaten"
+title: "Kantonale Opferhilfeverordnung"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/119432/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/119434/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21649"
 format: "pdf"
 ---
 
 326.111
-13 janvier 1993
+28 avril 2010
 
-Ordonnance
-portant exécution de la loi fédérale sur l'aide aux victimes
-d'infractions
+Ordonnance cantonale
+sur l'aide aux victimes d'infractions (OCAVI)
 Le Conseil-exécutif du canton de Berne,
-vu les articles 3, 16 et 17 de la loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions [RS 312.5]
-(loi sur l'aide aux victimes),
-sur proposition de la Direction de la santé publique et de la prévoyance sociale et de la Direction de la
-justice,
+vu l'article 7, alinéa 3 et l'article 8, alinéa 3 de la loi du 2 septembre 2009 portant introduction de la loi
+fédérale sur l'aide aux victimes d'infractions (LiLAVI) [RSB 326.1],
+sur proposition de la Direction de la santé publique et de la prévoyance sociale,
 arrête:
-I. Conseils aux victimes d'infractions
-Article premier
-Centres de consultation
-L'activité de conseil et l'assistance des victimes d'infractions au sens de la loi sur l'aide aux victimes
-relèvent des centres de consultation communaux et d'institutions de droit privé reconnus.
+1. Dispositions générales
+Art. 1
+Formulaires
+Les demandes de prestations doivent être déposées au moyen des formulaires préparés à cet effet par la
+Direction de la santé publique et de la prévoyance sociale.
 Art. 2
-Reconnaissance
-1 La Direction de la santé publique et de la prévoyance sociale peut reconnaître les centres de
+Garanties de participation aux frais
+Des garanties de participation aux frais peuvent être octroyées sur demande pour les prestations de l'aide
+immédiate et pour les contributions aux frais pour l'aide à plus long terme fournie par un tiers.
+2. Aide immédiate
+Art. 3
+1 L'aide immédiate comprend en règle générale au plus
 
-consultation qui remplissent les conditions suivantes:
 a
+
+21 jours d'hébergement d'urgence,
+
 b
 
-une formation spécifique suffisante des personnes exerçant l'activité de conseil;
-une organisation adaptée à l'activité de conseil.
+21 jours de dépannage financier,
 
-2 La reconnaissance est révoquée si ces conditions ne sont plus remplies par la suite.
+c
 
-Art. 3
-Prise en charge des frais
-1 Les centres de consultation reconnus sont réputés institutions de prévoyance et d'aide sociale
+4 heures d'assistance juridique,
 
-particulière conformément à la loi du 3 décembre 1961 sur les œuvres sociales [Abrogée par L du 11. 6.
-2001 sur l'aide sociale (LASoc); RSB 860.1] .
-2 Le canton prend en charge les frais des centres de consultation dans la mesure où ils sont reconnus. Il
+d
 
-peut prendre en considération le pourcentage de participation aux frais et leur verser des avances.
-3 Les dépenses du canton concernant les centres de consultation font l'objet d'une répartition des charges
+10 heures d'assistance psychologique,
 
-conformément à la loi du 3 décembre 1961 sur les œuvres sociales [Abrogée par L du 11. 6. 2001 sur l'aide
-sociale (LASoc); RSB 860.1] .
+e
+
+1 200 francs pour chacune des assistances médicale, sociale et matérielle.
+
+2 L'étendue de l'aide immédiate est régie par les dispositions sur les contributions aux frais pour l'aide à
+
+plus long terme fournie par un tiers.
+3 Les centres de consultation rendent compte séparément des montants qui dépassent les valeurs
+
+maximales fixées à l'alinéa 1.
+3. Contribution aux frais pour l'aide à plus long terme fournie par un tiers
 Art. 4
-Surveillance et formation
-1 Les centres de consultation reconnus relèvent de la surveillance de la Direction de la santé publique et
+Assistance juridique
+1 La garantie de participation aux frais d'assistance juridique est en règle générale octroyée à raison de
 
-de la prévoyance sociale. Ils lui fournissent les renseignements nécessaires à une surveillance adéquate
-et lui donnent accès à leur comptabilité.
-2 La Direction de la santé publique et de la prévoyance sociale peut soutenir la formation et le
+15 heures au maximum par domaine juridique pour des clarifications ou par instance pour des procédures.
+2 D'autres garanties de participation aux frais peuvent être octroyées.
+3 Le tarif horaire s'élève à 230 francs au maximum, hors débours et TVA.
+4 Le forfait octroyé pour les dépens dans les procédures d'indemnisation et de réparation morale s'élève
 
-perfectionnement du personnel des centres de consultation en octroyant des subventions.
-3 Les dépenses consenties par le canton pour cette formation et ce perfectionnement font l'objet d'une
-
-répartition des charges conformément à la loi du 3 décembre 1961 sur les œuvres sociales [Abrogée par L
-du 11. 6. 2001 sur l'aide sociale (LASoc); RSB 860.1] .
+de 500 à 800 francs. Si les dépenses sont supérieures, elles peuvent être prises en charge au tarif prévu à
+l'alinéa 3, avec imputation des revenus déterminants de l'ayant droit.
 Art. 5
-Assistance
+Assistance psychologique
 
-1 Tout centre de consultation auquel s'adresse la victime d'une infraction est tenu de la conseiller.
-2 Il peut renvoyer la victime d'une infraction qui recourt à lui à un autre centre de consultation reconnu
+1. Fournisseur et étendue
+1 Des contributions peuvent être octroyées pour l'assistance psychologique dispensée
 
-susceptible de lui fournir une meilleure assistance.
-3 Les centres de consultation tiennent une statistique et un registre des personnes qui font appel à eux. Ils
+a
 
-doivent respecter l'obligation de garder le secret prévue à l'article 4 de la loi sur l'aide aux victimes.
+par un ou une médecin spécialiste en psychiatrie et psychothérapie,
+
+b
+
+par un ou une médecin spécialiste en psychiatrie et psychothérapie d'enfants et d'adolescents,
+ou
+
+c
+
+par un ou une psychothérapeute au bénéfice d'une autorisation d'exercer relevant du droit fédéral
+ou cantonal.
+
+2 En dérogation à l'alinéa 1, des contributions peuvent être octroyées, après recours à une expertise, pour
+
+une assistance psychologique dispensée par d'autres thérapeutes.
+3 Un rapport de thérapie actualisé doit être joint à toute demande de contribution.
+4 Le tarif horaire d'une thérapie selon l'alinéa 1, lettre c et l'alinéa 2 s'élève au maximum à 150 francs,
+
+hors débours et TVA.
 Art. 6
-Droit de consulter le dossier
-Le droit de consulter le dossier de la victime est régi par l'article 95, 2 e alinéa du Code de procédure
-pénale du canton de Berne [Abrogé par Code du 15. 3. 1995 de procédure pénale; RSB 321.1] .
-II. Indemnisation et réparation morale
+2. Garantie de participation aux frais
+1 Une garantie de participation aux frais est octroyée en règle générale pour 30 heures d'assistance
+
+psychologique au maximum.
+2 Une garantie de participation aux frais supplémentaire peut être octroyée pour 30 heures au maximum.
+3 Dans des cas exceptionnels, d'autres garanties de participation aux frais peuvent être octroyées, après
+
+recours à une expertise.
 Art. 7
-Compétence
-La Direction de la santé publique et de la prévoyance sociale [Teneur du 22. 10. 2003] fixe le montant de
-l'indemnité et de la réparation morale à la demande de la victime.
+Aide matérielle
+L'étendue du dépannage financier est déterminée par les concepts et normes de calcul de l'aide sociale
+de la Conférence suisse des institutions d'action sociale (Normes CSIAS) [Elles peuvent être commandées
+auprès de la Conférence suisse des institutions d'action sociale (CSIAS), Monbijoustrasse 22, case postale, 3000
+Berne 14.], dans la teneur indiquée par l'article 8 de l'ordonnance du 24 octobre 2001 sur l'aide sociale
+(OASoc) [RSB 860.111].
+
+4. Dispositions transitoires et finales
 Art. 8
-Procédure
-1 Le centre de consultation reconnu transmet immédiatement à la Direction de la santé publique et de la
-
-prévoyance sociale [Teneur du 22. 10. 2003] la demande de la victime, après avoir vérifié qu'elle est
-complète et l'avoir complétée au besoin.
-2 La victime est tenue de donner tout renseignement nécessaire à l'appréciation de sa requête et
-
-d'annexer à sa requête tout document disponible.
-3 Pour le reste, les dispositions de la loi sur la procédure et la juridiction administratives [RSB 155.21] sont
-
-applicables.
-4 La Direction de la santé publique et de la prévoyance sociale [Teneur du 22. 10. 2003] est habilitée à
-
-consulter les actes judiciaires.
+Disposition transitoire
+Les demandes de contributions déposées avant l'entrée en vigueur de la présente ordonnance sont
+traitées selon l'ancien droit.
 Art. 9
-Provision
-1 La Direction de la santé publique et de la prévoyance sociale [Teneur du 22. 10. 2003] statue dans un
-
-délai raisonnable sur l'octroi d'une provision lorsque la victime a besoin d'urgence d'une aide pécuniaire ou
-qu'il n'est pas possible de déterminer dans un bref délai avec une certitude suffisante les conséquences
-de l'infraction.
-2 Elle statue sur le remboursement lorsque la demande d'indemnisation est rejetée ou que le montant de
-
-la provision est supérieur à celui de l'indemnité.
-3 Elle peut renoncer à réclamer le remboursement lorsque celui-ci exposerait la victime à la gêne.
-
+Abrogation d'un acte législatif
+L'ordonnance du 13 janvier 1993 portant exécution de la loi fédérale du 4 octobre 1991 sur l'aide aux
+victimes d'infractions (RSB 326.111) est abrogée.
 Art. 10
-Recours
-1 Les décisions de la Direction de la santé publique et de la prévoyance sociale [Teneur du 22. 10. 2003]
-
-peuvent faire l'objet d'un recours devant le Tribunal administratif.
-2 La procédure administrative et de justice administrative est rapide et gratuite.
-
-Art. 11
-Droits à l'égard de l'auteur de l'infraction
-1 En cas d'indemnisation ou de réparation morale, la Direction de la santé publique et de la prévoyance
-
-sociale [Teneur du 22. 10. 2003] fait valoir les droits du canton à l'égard de l'auteur de l'infraction.
-2 Elle peut y renoncer si cela risque de mettre en péril la réinsertion sociale de ce dernier.
-
-III. Entrée en vigueur
-Art. 12
-
-La présente ordonnance entre en vigueur avec effet rétroactif au 1 er janvier 1993.
-Berne, 13 janvier 1993
+Entrée en vigueur
+La présente ordonnance entre en vigueur le 1er juillet 2010.
+Berne, le 28 avril 2010
 Au nom du Conseil-exécutif,
-le président: Widmer
+le président: Käser
 le chancelier: Nuspliger
 Appendice
-13. 1. 1993 O BL 1993/89; en vigueur dès le 1. 1. 1993
-Modifications
-10. 11. 1993 O BL 1993/725; en vigueur dès le 1. 1. 1994
-22. 10. 2003 O ROB 03–94; en vigueur dès le 1. 1. 2004
+28.4.2010 O
+ROB 10–39; en vigueur dès le 1. 7. 2010
