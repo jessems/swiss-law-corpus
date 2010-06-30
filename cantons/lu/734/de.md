@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "734"
 title: "Verordnung zum Gesetz über die öffentlichen Beschaffungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/60215/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/60216/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11391"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ G 1998 493
 
 Änderungen
 
-Tabelle (19KB)
+Tabelle (37KB)
 
 Rechtstext
 
@@ -43,12 +43,12 @@ HTML
 
 PDF (164KB)
 
-Anhang 1 (27KB)
-Anhang 2 (28KB)
-Anhang 3 (30KB)
+Anhang 1 (61KB)
+Anhang 2 (62KB)
+Anhang 3 (64KB)
 
-Tabelle der Änderungen der Verordnung zum Gesetz über die öffentlichen Beschaffungen vom 7.
-Dezember 1998 (G 1998 493)
+Tabelle der Änderungen der Verordnung zum Gesetz über die öffentlichen Beschaffungen vom
+7. Dezember 1998 (G 1998 493)
 Nr. der
 Änderung
 
@@ -84,20 +84,30 @@ Art der
 G 1999 206
 G 2004 498
 
+geändert
+aufgehoben
+geändert
+
+3.
+
+Änderung
+
+15. 6. 10
+
+—
+
+G 2010 108
+
 § 38
 §§ 4, 35
 §§ 1, 5–8, 11, 17, 19,
 26, 31, 32, 34, 38,
 Anhänge 1–3
 §§ 1a, 37a
-
-geändert
-aufgehoben
-geändert
-
-1
+Anhang 3
 
 eingefügt
+geändert
 
 SRL Nr. 734
 Verordnung
@@ -950,12 +960,12 @@ Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 
 (G 2004 498).
 
 Anhang 31
+
 Schwellenwerte im Staatsvertragsbereich
-a. GATT/WTO-Übereinkommen über das öffentliche Beschaffungswesen (Government Procurement Agreement) vom 15. April 1994 2
 Auftraggeberinnen
 
-Auftragswert CHF
-(Auftragswert SZR*)
+Auftragswert
+CHF
 Bauarbeiten
 (Gesamtwert)
 
@@ -965,97 +975,63 @@ Dienstleistungen
 
 Kantone
 
-9 575 000
-(5 000 000)
+8 700000
 
-383 000
-(200 000)
+350000
 
-383 000
-(200 000)
-
-Behörden und öffentliche Unternehmen in den Sektoren Wasser, Energie,
-Verkehr und Telekommunikation
-
-9 575 000
-(5 000 000)
-
-766 000
-(400 000)
-
-766 000
-(400 000)
-
-* Sonderziehungsrechte
-
-b. Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
-Gemeinschaft über bestimmte Aspekte des öffentlichen Beschaffungswesens vom
-21. Juni 1999 3
-Auftraggeberinnen
-
-Auftragswert CHF
-(Auftragswert EURO)
-Bauarbeiten
-(Gesamtwert)
-
-Lieferungen
-
-Dienstleistungen
+350000
 
 Gemeinden/Bezirke
 
-9 575 000
-(6 000 000)
+8 700000
 
-383 000
-(240 000)
+350000
 
-383 000
-(240 000)
+350000
+
+Behörden und öffentliche Unternehmen
+in den Sektoren Wasser, Energie, Verkehr und Telekommunikation
+
+8 700000
+
+700000
+
+700000
 
 Private Unternehmen mit ausschliesslichen oder besonderen Rechten in den
 Sektoren Wasser, Energie und Verkehr
-(inkl. Drahtseilbahnen und Skiliftanlagen)
-Öffentliche sowie aufgrund eines besonderen oder ausschliesslichen Rechts
-tätige private Unternehmen im Bereich
-des Schienenverkehrs und der Gas- und
+
+8 700000
+
+700000
+
+700000
+
+Öffentliche sowie aufgrund eines besonderen oder ausschliesslichen Rechts tätige private Unternehmen im Bereich des
+Schienenverkehrs und der Gas- und
 Wärmeversorgung
-Öffentliche sowie aufgrund eines besonderen oder ausschliesslichen Rechts
-tätige private Unternehmen im Bereich
-der Telekommunikation
 
-9 575 000
-(6 000 000)
+8 000000
 
-766 000
-(480 000)
+640000
 
-766 000
-(480 000)
+640000
 
-8 000 000
-(5 000 000)
+Öffentliche sowie aufgrund eines besonderen oder ausschliesslichen Rechts tätige private Unternehmen im Bereich der
+Telekommunikation*
 
-640 000
-(400 000)
+8 000000
 
-640 000
-(400 000)
+960000
 
-8 000 000
-(5 000 000)
+960000
 
-960 000
-(600 000)
-
-960 000
-(600 000)
+* Dieser Bereich ist gemäss dem Anhang zur Verordnung des Uvek über die Nichtunterstellung unter das
+öffentliche Beschaffungsrecht vom 18. Juli 20022 auf dem Gebiet der Schweizerischen Eidgenossenschaft
+von der Unterstellung unter das öffentliche Beschaffungsrecht befreit.
 
 1
-
-Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004
-(G 2004 498).
-SR 0.632.231.422
-3
-SR 0.172.052.68
 2
+
+Fassung gemäss Änderung vom 15. Juni 2010, in Kraft seit dem 1. Juli 2010 (G 2010 108).
+SR 172.056.111
