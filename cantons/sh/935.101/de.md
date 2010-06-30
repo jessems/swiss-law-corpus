@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "935.101"
 title: "Verordnung über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/74258/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/74260/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14703"
 format: "pdf"
 ---
@@ -56,14 +56,6 @@ Dauerbewilligungen
 
 Auflagen
 
-Mitteilung
-
-Pensionen
-
-Automaten
-
-2
-
 Gastgewerbeverordnung
 
 § 2
@@ -74,13 +66,24 @@ Departements des Innern.
 Die Bewilligung kann zum Schutze der Gesundheit oder zur Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit mit
 Auflagen verbunden werden.
 § 4
+
+Mitteilung
+
+Pensionen
+
+Automaten
+
+2
+
 1
 Die Erteilung einer gastgewerblichen Dauerbewilligung wird dem
-Lebensmittelinspektorat (Amt für Lebensmittelkontrolle und Umweltschutz), der kantonalen Feuerpolizei sowie der Gemeinde mitgeteilt.
+Interkantonalen Labor (Lebensmittelinspektorat), der kantonalen
+Feuerpolizei sowie der Gemeinde mitgeteilt. 10)
 2
-Die Erteilung von Gelegenheitsbewilligungen ist dem Lebensmittelinspektorat und der Feuerpolizei mitzuteilen.
+Die Erteilung von Gelegenheitsbewilligungen ist dem Interkantonalen Labor (Lebensmittelinspektorat) und der Feuerpolizei mitzuteilen. 10)
 3
 Der Entzug der Bewilligung ist den Gemeinden sowie dem Betriebsinhaber bzw. der Betriebsinhaberin (Pächter oder Hauseigentümer) bekanntzugeben.
+
 § 5
 1
 Als Pensionen gemäss Art. 3 Abs. 1 lit. b des Gastgewerbegesetzes werden insbesondere Betriebsarten wie Bed & Breakfast und
@@ -89,9 +92,8 @@ Als Pensionen gemäss Art. 3 Abs. 1 lit. b des Gastgewerbegesetzes werden insbes
 Für das "Schlafen im Stroh" bzw. "Schlafen in der Scheune" bis
 maximal zehn Gäste ist die Brandschutzerläuterung "Tourismus in
 der Landwirtschaft" der Vereinigung Kantonaler Feuerversicherungen verbindlich.
-§ 6
-Der Standort von Automaten für die Abgabe von Speisen und alkoholfreien Getränken ist vom Aufsteller bzw. von der Aufstellerin
-dem Lebensmittelinspektorat mitzuteilen.
+§ 6 10)
+Der Standort von Automaten für die Abgabe von Speisen und alkoholfreien Getränken ist vom Aufsteller bzw. der Aufstellerin dem Interkantonalen Labor (Lebensmittelinspektorat) mitzuteilen.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -169,10 +171,13 @@ Voraussetzungen
 § 11
 1
 Für die baulichen Voraussetzungen ist die Planungshilfe für Gastwirtschaftsbetriebe, herausgegeben von der Gesellschaft Schweizerischer Lebensmittelinspektoren, grundsätzlich verbindlich. Das
-Lebensmittelinspektorat kann in besonderen Fällen Ausnahmen
-gestatten.
+Interkantonale Labor (Lebensmittelinspektorat) kann in besonderen
+10)
+Fällen Ausnahmen gestatten .
 2
-Das Lebensmittelinspektorat beurteilt die lebensmittel- und gesundheitspolizeilichen Anforderungen.
+Das Interkantonale Labor (Lebensmittelinspektorat) beurteilt die
+10)
+lebensmittel- und gesundheitspolizeilichen Anforderungen.
 3
 Die kantonale Feuerpolizei setzt die Bedingungen für den baulichen und betrieblichen Brandschutz fest.
 
@@ -268,6 +273,16 @@ Preisanschriften
 
 Passivraucherschutz 8)
 
+Meldepflicht bei
+Raucherräumen
+
+Bewilligung für
+Raucherlokale
+
+Bewilligungsgesuche
+
+6
+
 Gastgewerbeverordnung
 
 § 21
@@ -283,20 +298,9 @@ Zuständige kantonale Behörde für den Vollzug und die Erteilung
 von Bewilligungen für Raucherlokale (Raucherlokalbewilligung) ist
 das Departement des Innern (Gewerbepolizei).
 3
-Die Kontrolle obliegt dem interkantonalen Labor (Lebensmittelinspektorat).
-9)
-
-Meldepflicht bei
-Raucherräumen
-
-Bewilligung für
-Raucherlokale
-
-Bewilligungsgesuche
-
-6
-
-§ 22a
+Die Kontrolle obliegt dem Interkantonalen Labor (Lebensmitte10)
+linspektorat).
+§ 22a 9)
 Wer in einem gastgewerblichen Betrieb einen Raucherraum betreibt, muss dies der Gewerbepolizei melden.
 § 22b 9)
 1
@@ -439,8 +443,9 @@ Abgaben und Gebühren
 § 30
 1
 Die Gebühren im Sinne von Art. 24 des Gastgewerbegesetzes für Bewilligungsdie gastgewerblichen Bewilligungen bemessen sich nach Massga- gebühren
-be des Zeit- und Arbeitsaufwandes und der Bedeutung des Geschäfts. Namentlich werden die Aufwendungen des kantonalen Lebensmittelinspektorats und des Sekretariats des Departements des
-Innern berücksichtigt.
+be des Zeit- und Arbeitsaufwandes und der Bedeutung des Geschäfts. Namentlich werden die Aufwendungen des Interkantonalen
+Labors (Lebensmittelinspektorat) und des Sekretariates des Depar10)
+tements des Innern berücksichtigt .
 2
 Für Gelegenheitsbewilligungen ist der Zeit- und Arbeitsaufwand
 der Gemeindebehörden in Rechnung zu stellen. In begründeten
@@ -551,17 +556,28 @@ Gastgewerbeverordnung
 935.101
 
 Fussnoten:
-1) SHR 935.100.
-2) vgl. SHR 170.503.
-3) SR 942.211.
-4) SHR 172.201.
-5) Amtsblatt 2005, S. 1461.
-6) SR 818.31.
-7) SR 818.311.
-8) Fassung gemäss RRB vom 9. März 2010, in Kraft getreten
-am 1. Mai 2010 (Amtsblatt 2010, S. 369).
-9) Eingefügt durch RRB vom 9. März 2010, in Kraft getreten am
-1. Mai 2010 (Amtsblatt 2010, S. 369).
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+
+SHR 935.100.
+vgl. SHR 170.503.
+SR 942.211.
+SHR 172.201.
+Amtsblatt 2005, S. 1461.
+SR 818.31.
+SR 818.311.
+Fassung gemäss RRB vom 9. März 2010, in Kraft getreten am 1.
+Mai 2010 (Amtsblatt 2010, S. 369).
+9) Eingefügt durch RRB vom 9. März 2010, in Kraft getreten am 1. Mai
+2010 (Amtsblatt 2010, S. 369).
+10) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
+2010 (Amtsblatt 2010, S. 726).
 
 Schaffhauser Rechtsbuch 1997
 
