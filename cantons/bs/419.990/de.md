@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "419.990"
 title: "Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK)"
 lang: "de"
-version: "2009-05-14"
-source: "https://www.lexfind.ch/tolv/20292/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/20294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4666"
 format: "pdf"
 ---
@@ -21,13 +21,20 @@ Gestützt auf Art. 12 und Art. 12ter der Interkantonalen Vereinbarung über die 
 (AVO Ausland) der GDK vom 20. November 1997 beschliesst der Vorstand der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK):
 Art. 1
 
-Geltungsbereich
+Geltungsbereich2)
 
-Die vorliegende Verordnung regelt die Gebühren für Tätigkeiten
-und Entscheide des Zentralsekretariats sowie der Rekurskommission2)
-im Zusammenhang mit der interkantonalen Prüfung in Osteopathie,
-der Anerkennung ausländischer Ausbildungsabschlüsse sowie in Vollzug des Personenfreizügigkeitsabkommens CH–EU3) für die Registrierung von Inhaberinnen und Inhabern in- und ausländischer Ausbildungsabschlüsse und für die Erteilung von Auskünften aus dem Register.4)
+1
+
+Die vorliegende Verordnung regelt die Gebühren für die Registrierung von Inhaberinnen und Inhabern in- und ausländischer Ausbildungsabschlüsse und für die Erteilung von Auskünften aus dem Register.
+2
+Die vorliegende Verordnung regelt ausserdem die Gebühren für Tätigkeiten und Entscheide der interkantonalen Prüfungskommission in
+Osteopathie und der Rekurskommission3) im Zusammenhang mit dem
+Vollzug des Personenfreizügigkeitsabkommens CH–EU4), insbesondere mit der Anerkennung ausländischer Ausbildungsabschlüsse gemäss der Anerkennungsverordnung Ausland.
+3
+Ferner regelt sie die Gebühren, die die Rekurskommission für Entscheide über Beschwerden gegen die Entscheide der interkantonalen
+Prüfungskommission erheben kann.
 Art. 2
+
 1
 
 Gebührenansätze
@@ -49,16 +56,15 @@ CHF 1'000
 1)
 
 http://www.gdk-cds.ch/fileadmin/pdf/Themen/Bildung/Rechtsgrundlagen/Vereinb_d.pdf
-Art. 10 Abs. 2 IKV 3.
+Art. 1 geändert durch Beschluss des Vorstands der GDK vom 1. 7. 2010.
 3)
-SR 0.142.112.681.
+Art. 10 Abs. 2 IKV.
 4)
-Art. 1 geändert durch Beschluss der GDK vom 14. 5. 2009 (in Kraft seit 14. 5.
-2009).
+SR 0.142.112.681.
 2)
 
 1
-1. 7. 2009 82
+1. 10. 2010 85
 
 419.990
 
@@ -72,7 +78,7 @@ b) Ist das Beschwerdeverfahren sehr aufwändig, kann die Spruchgebühr angemesse
 Ausbildungsabschluss, die ihren Beruf im Ausland ausüben wollen . . . . . . . . . . . . . . . . . . . . . CHF 100
 6. Schriftliche Auskunftserteilung mit erheblichem Aufwand . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 100 bis 300
 2
-Die Gebühren gemäss Ziffer 2 (für Auskünfte an ausländische Stellen), 3a und 5 sind im Voraus zu entrichten.
+Die Gebühren gemäss Ziffer 16), 27), 3a und 5 sind im Voraus zu entrichten.
 3
 Bei Beschwerdeverfahren gemäss Ziffer 4 kann ein Kostenvorschuss
 in angemessener Höhe verlangt werden.
@@ -97,7 +103,11 @@ Der Zentralsekretär: Franz Wyss
 
 5)
 
-2
-
-Art. 2 Abs. 1 Ziif. 4a in der Fassung des Beschlusses der GDK vom 14. 5. 2009
+Art. 2 Abs. 1 Ziff. 4a in der Fassung des Beschlusses der GDK vom 14. 5. 2009
 (in Kraft seit 14. 5. 2009).
+6)
+Geändert durch Beschluss des Vorstands der GDK vom 1. 7. 2010.
+7)
+Geändert durch Beschluss des Vorstands der GDK vom 1. 7. 2010.
+
+2
