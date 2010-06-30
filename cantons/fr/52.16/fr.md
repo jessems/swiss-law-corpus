@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.16"
 title: "Tarif der Beiträge für den Ersatz und den Einkauf von Schutzplätzen für 2010"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/21467/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/21468/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4900"
 format: "pdf"
 ---
@@ -493,8 +493,8 @@ Abris de la protection civile – T
 
 Art. 4
 Les contributions de remplacement et de rachat ne peuvent être utilisées
-qu’avec l’accord du Service des affaires militaires et de la protection de la
-population (Protection civile).
+qu’avec l’accord du Service de la protection de la population et des
+affaires militaires (Protection civile).
 Art. 5
 Ce tarif entre en vigueur le 1er janvier 2010 et s’applique à tous les
 dossiers enregistrés à la commune après le 31 décembre 2009.
