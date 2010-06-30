@@ -4,8 +4,8 @@ sr: "941.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/561"
 title: "Ordonnance du 17 août 2005 sur les taxes du contrôle des métaux précieux"
 lang: "fr"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/561/20050901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-561-20050901-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/561/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-561-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les taxes du contrôle des métaux précieux
 
 941.319
 
-du 17 août 2005 (Etat le 30 août 2005)
+du 17 août 2005 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 18, al. 1, 19, 34, al. 2, et 37, al. 3, de la loi fédérale du 20 juin 1933
@@ -112,9 +112,7 @@ fr.
 Palladium
 fr.
 
-a.
-
-matière certifiée
+a. matière certifiée
 
 1.10
 
@@ -124,13 +122,11 @@ matière certifiée
 
 2.40
 
-b.
-
-matière non certifiée
+b. matière non certifiée
 
 1.60
 
-1.—
+1.–
 
 3.20
 
@@ -152,9 +148,6 @@ ouvrages en métaux précieux ou multimétaux
 1 Pour l’apposition du poinçon sur des boîtes de montres en métaux précieux et des
 
 boîtes de montres multimétaux, les taxes suivantes sont applicables:
-
-2
-
 Par poinçon simple
 
 Par poinçon double
@@ -171,9 +164,7 @@ fr.
 Laser
 fr.
 
-a.
-
-par le bureau de contrôle
+a. par le bureau de contrôle
 
 –.65
 
@@ -183,9 +174,7 @@ par le bureau de contrôle
 
 2.60
 
-b.
-
-par le fabricant lui-même
+b. par le fabricant lui-même
 
 –.55
 
@@ -194,6 +183,8 @@ par le fabricant lui-même
 –.75
 
 –.75
+
+2
 
 941.319
 
@@ -218,21 +209,17 @@ fr.
 Laser
 fr.
 
-a.
+a. par le bureau de contrôle
 
-par le bureau de contrôle
+1.–
 
-1.—
-
-3.—
+3.–
 
 1.40
 
-4.—
+4.–
 
-b.
-
-par le fabricant lui-même
+b. par le fabricant lui-même
 
 –.80
 
@@ -276,8 +263,7 @@ Pour l’apposition ou l’oblitération de poinçons, marques ou désignations,
 Par apposition ou oblitération
 fr.
 
-Apposition ou oblitération de poinçons, marques ou
-désignations
+Apposition ou oblitération de poinçons, marques ou désignations
 
 4
 
@@ -315,9 +301,7 @@ réduit
 fr.
 fr.
 
-a.
-
-Or
+a. Or
 
 Coupellation (ou microcoupellation)
 ou analyse spectrale
@@ -326,9 +310,7 @@ ou analyse spectrale
 
 70.–
 
-b.
-
-Argent
+b. Argent
 
 Potentiométrie ou analyse spectrale
 
@@ -336,35 +318,28 @@ Potentiométrie ou analyse spectrale
 
 50.–
 
-c.
-
-Argent
+c. Argent
 
 Détermination indirecte de l’argent titré
-simultanément avec d’autres métaux
-précieux
+simultanément avec d’autres métaux précieux
+
+d. Platine
+
+Gravimétrie ou analyse spectrale
+
+210.–
+
+170.–
+
+e. Palladium
+
+Gravimétrie ou analyse spectrale
+
+210.–
+
+170.–
 
 45.–
-
-d.
-
-Platine
-
-Gravimétrie ou analyse spectrale
-
-210.–
-
-170.–
-
-e.
-
-Palladium
-
-Gravimétrie ou analyse spectrale
-
-210.–
-
-170.–
 
 2 La taxe couvre le nombre d’analyses nécessaires à la détermination du titre d’un
 
@@ -387,8 +362,6 @@ Détermination du titre des produits de la fonte
 applicables:
 Métal
 
-4
-
 Méthode
 
 Taxe de
@@ -396,58 +369,42 @@ détermination
 du titre
 fr.
 
-a.
-
-Or
+a. Or
 
 Coupellation ou analyse spectrale
 
 95.–
 
-b.
-
-Argent
+b. Argent
 
 Potentiométrie ou analyse spectrale
 
 75.–
 
-c.
+c. Argent
 
-Argent
-
-Détermination indirecte de l’argent titré simultanément avec d’autres métaux précieux
+Détermination indirecte de l’argent titré simultanément
+avec d’autres métaux précieux
 
 50.–
 
-Taxes du contrôle des métaux précieux
+d. Platine
+
+Gravimétrie ou analyse spectrale
+
+210.–
+
+e. Palladium
+
+Gravimétrie ou analyse spectrale
+
+210.–
+
+4
 
 941.319
 
-Métal
-
-Méthode
-
-Taxe de
-détermination
-du titre
-fr.
-
-d.
-
-Platine
-
-Gravimétrie ou analyse spectrale
-
-210.–
-
-e.
-
-Palladium
-
-Gravimétrie ou analyse spectrale
-
-210.–
+Taxes du contrôle des métaux précieux
 
 2 L’échantillonnage et le marquage des produits de la fonte sont inclus dans la taxe
 
@@ -465,23 +422,17 @@ Taxe par lot
 échantillonné
 fr.
 
-a.
-
-taxe pour la désagrégation par fonte au plomb de matières
+a. taxe pour la désagrégation par fonte au plomb de matières
 déjà riblées
 
 250.–
 
-b.
-
-taxe pour solutions et sels propres
+b. taxe pour solutions et sels propres
 
 150.–
 
-c.
-
-taxe pour solutions et sels sales, normalement destinés à
-l’affinage ou à la récupération
+c. taxe pour solutions et sels sales, normalement destinés à l’affinage ou à la
+récupération
 
 300.–
 
@@ -498,55 +449,51 @@ quinze francs par ouvrage est applicable.
 l’al. 1 est prélevée pour chaque titre. Pour les ouvrages composés de plusieurs
 métaux, la taxe fixée à l’al. 1 est prélevée pour chaque métal.
 
-5
-
-941.319
-
-Commerce
-
 Section 4
 
 Autres taxes forfaitaires
 
 Art. 14
 
-Patentes et autorisations pour le commerce des métaux précieux
+Patentes et autorisations5
 
-Pour les patentes et autorisations pour le commerce des métaux précieux, les taxes
-suivantes sont applicables:
+Pour les patentes et autorisations, les taxes suivantes sont applicables: 6
 fr.
 
-a.
+a. …7
+b. patente de fondeur avec marque de fondeur, octroi ou renouvellement
 
-patente commerciale, octroi ou renouvellement
-
-1630.–
-
-b.
-
-patente de fondeur avec marque de fondeur, octroi ou renouvellement
+5
+6
+7
 
 420.–
 
-c.
+Nouvelle teneur selon le ch. II de l’O du 26 mai 2010, en vigueur depuis le 1er juil. 2010
+(RO 2010 2219).
+Nouvelle teneur selon le ch. II de l’O du 26 mai 2010, en vigueur depuis le 1er juil. 2010
+(RO 2010 2219).
+Abrogée par le ch. II de l’O du 26 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2219).
 
-taxe unique d’octroi d’une marque de fondeur supplémentaire
+5
+
+941.319
+
+Commerce
+
+c. taxe unique d’octroi d’une marque de fondeur supplémentaire
 
 190.–
 
-d.
-
-autorisation individuelle de fondeur avec marque individuelle
+d. autorisation individuelle de fondeur avec marque individuelle
 de fondeur, octroi ou renouvellement
 
 190.–
 
-taxe unique d’octroi de l’autorisation d’exercer la profession
-d’essayeur du commerce
+e. taxe unique d’octroi de l’autorisation d’exercer la profession d’essayeur du
+commerce
 
 630.–
-
-e.
 
 Art. 15
 
@@ -555,16 +502,12 @@ Enregistrement ou renouvellement d’un poinçon de maître
 Pour l’enregistrement ou le renouvellement d’un poinçon de maître, les taxes suivantes sont applicables:
 fr.
 
-a.
-
-enregistrement ou renouvellement d’un poinçon de maître
+a. enregistrement ou renouvellement d’un poinçon de maître
 individuel
 
 525.–
 
-b.
-
-enregistrement ou renouvellement d’un poinçon de maître
+b. enregistrement ou renouvellement d’un poinçon de maître
 collectif
 1. par marque
 2. par participant
@@ -572,18 +515,13 @@ collectif
 525.–
 85.–
 
-Art. 16
+Art. 168
 
 Modification de l’enregistrement d’une patente, d’une autorisation
 ou d’un poinçon de maître
 
-La modification ou la radiation d’une patente ou d’une autorisation pour le commerce des métaux précieux (art. 14) ou d’un poinçon de maître (art. 15) n’est soumise à aucune taxe.
-
-6
-
-941.319
-
-Taxes du contrôle des métaux précieux
+La modification ou la radiation d’une patente ou d’une autorisation (art. 14) ou d’un
+poinçon de maître (art. 15) n’est soumise à aucune taxe.
 
 Art. 17
 
@@ -593,18 +531,11 @@ Pour l’examen de diplôme et l’obtention du diplôme fédéral d’essayeuse
 d’essayeur juré, les taxes suivantes sont applicables:
 fr.
 
-a.
-
-taxe d’inscription à l’examen de diplôme
+a. taxe d’inscription à l’examen de diplôme
 
 135.–
 
-b.
-
-taxe pour l’obtention du diplôme fédéral d’essayeuse jurée ou
-d’essayeur juré
-
-535.–
+b. taxe pour l’obtention du diplôme fédéral d’essayeuse jurée ou d’essayeur juré 535.–
 
 Art. 18
 
@@ -612,7 +543,18 @@ Pesées
 
 Pour les pesées, une taxe de cinq francs par objet pesé est applicable.
 
+8
+
+6
+
+Nouvelle teneur selon le ch. II de l’O du 26 mai 2010, en vigueur depuis le 1er juil. 2010
+(RO 2010 2219).
+
+Taxes du contrôle des métaux précieux
+
 Section 5
+
+941.319
 
 Taxes horaires
 
@@ -635,40 +577,29 @@ Art. 20
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 30 octobre 1985 sur les taxes du contrôle des métaux précieux5 est
+L’ordonnance du 30 octobre 1985 sur les taxes du contrôle des métaux précieux9 est
 abrogée.
-
-5
-
-[RO 1985 1762, 1993 1495, 1995 3113 ch. III, 1998 757]
-
-7
-
-941.319
 Art. 21
-
-Commerce
 
 Modification du droit en vigueur
 
-L’ordonnance du 8 mai 1934 sur le contrôle du commerce des métaux précieux et
-des ouvrages en métaux précieux (ordonnance sur le contrôle des métaux précieux,
-OCMP)6 est modifiée comme suit:
-Art. 97
-...
-Art. 117a
-...
-Art. 186, al. 3
-...
+…10
 Art. 22
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er septembre 2005.
 
-6
+9
+10
+
+[RO 1985 1762, 1993 1495, 1995 3113 ch. III, 1998 757]
+Les mod. peuvent être consultées au RO 2005 4317.
+
+7
+
+941.319
 
 8
 
-RS 941.311. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+Commerce
