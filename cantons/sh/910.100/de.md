@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "910.100"
 title: "Gesetz über die Förderung der Landwirtschaft"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/74098/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/74100/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14667"
 format: "pdf"
 ---
@@ -56,10 +56,8 @@ Schaffhauser Rechtsbuch 1997
 
 Landwirtschaftsgesetz
 
-Geltungsbereich
-
 Art. 3
-Das Gesetz gilt für die Landwirtschaft im Sinne der Bundesgesetzgebung.
+Geltungsbereich Das Gesetz gilt für die Landwirtschaft im Sinne der Bundesgesetzgebung.
 
 Verhältnis zum
 Bundesrecht
@@ -111,8 +109,6 @@ zu erteilen und ihnen Zutritt zu ihren Betriebsstätten zu gewähren.
 
 Schaffhauser Rechtsbuch 1997
 
-910.100
-
 Landwirtschaftsgesetz
 
 II.
@@ -122,6 +118,8 @@ Wirtschaftliche Grundlagen
 1.
 
 Allgemeines
+
+910.100
 
 Art. 8
 Die Massnahmen dieses Abschnittes bezwecken die umweltge- Grundsatz
@@ -220,15 +218,13 @@ und der wirtschaftlichen Lage des Gesuchstellers;
 
 Schaffhauser Rechtsbuch 1997
 
-910.100
-
 Landwirtschaftsgesetz
 
+910.100
+
 d) dem Schwierigkeitsgrad der Bewirtschaftungsverhältnisse.
-Der Regierungsrat legt die Einzelheiten in der Verordnung fest.
-
 4
-
+Der Regierungsrat legt die Einzelheiten in der Verordnung fest.
 Art. 14
 1
 An die Kosten für den Neubau, den Umbau und die Verbesserung Kantonsbeiträge
@@ -336,9 +332,9 @@ zu erreichen.
 
 Schaffhauser Rechtsbuch 1997
 
-910.100
-
 Landwirtschaftsgesetz
+
+910.100
 
 2
 Die Kosten der Pachtlandarrondierungen tragen, soweit sie nicht
@@ -445,11 +441,11 @@ Die Einzelheiten werden im Dekret des Kantonsrates 5) geregelt.
 
 Schaffhauser Rechtsbuch 1997
 
-910.100
-
 Landwirtschaftsgesetz
 
 4.
+
+910.100
 
 Kantonale Darlehen und Beiträge
 
@@ -554,11 +550,11 @@ Ertragswertes zuständig ist.
 
 Schaffhauser Rechtsbuch 1997
 
-910.100
-
 Landwirtschaftsgesetz
 
 2.
+
+910.100
 
 Landwirtschaftliche Pacht
 
@@ -665,9 +661,9 @@ dem Befall von Krankheiten und Schädlingen so zu schützen, dass
 die benachbarten Rebgrundstücke weder gefährdet noch in Mitleidenschaft gezogen werden. Nötigenfalls kann die Rebbaugenossenschaft oder, wo diese fehlt, die Gemeinde nach Ablauf einer
 Schaffhauser Rechtsbuch 1997
 
-910.100
-
 Landwirtschaftsgesetz
+
+910.100
 
 angemessenen Frist geeignete Massnahmen auf Kosten der Säumigen treffen.
 
@@ -698,9 +694,8 @@ Das zuständige Departement ernennt nach Anhören der Bran- Kantonale Rebchenorg
 a) ZusammenProduktion, Kelterung und Handel angemessen vertreten.
 setzung
 2
-Je ein Vertreter des Landwirtschaftsamtes sowie des Kantonalen
-Laboratoriums für Lebensmittelkontrolle und Umweltschutz nehmen
-von Amtes wegen mit beratender Stimme Einsitz.
+Je ein Vertreter des Landwirtschaftsamtes sowie des Interkantonalen Labors 8) nehmen von Amtes wegen mit beratender Stimme
+Einsitz.
 3
 Die Kommission konstituiert sich selber.
 Art. 46
@@ -712,7 +707,7 @@ c) die Regelung der Qualitätsbezahlung des Traubengutes;
 
 Schaffhauser Rechtsbuch 1997
 
-1/2005
+1/2011
 
 13
 
@@ -727,7 +722,8 @@ Kennzeichnung
 
 Art. 47
 Das zuständige Departement regelt nach Anhören der kantonalen
-Rebbaukommission und des Kantonalen Laboratoriums für Lebensmittelkontrolle und Umweltschutz die einheitlichen Produktionsgebiete und die Voraussetzungen für die kontrollierte Ursprungsbezeichnung.
+8)
+Rebbaukommission und des Interkantonalen Labors die einheitlichen Produktionsgebiete und die Voraussetzungen für die kontrollierte Ursprungsbezeichnung.
 
 4.
 
@@ -773,11 +769,11 @@ Betrag.
 
 Schaffhauser Rechtsbuch 1997
 
-910.100
-
 Landwirtschaftsgesetz
 
 B.
+
+910.100
 
 Pflanzenschutz
 
@@ -867,16 +863,16 @@ e) das Dekret betreffend die Viehverpfändung vom 18. Januar
 
 Schaffhauser Rechtsbuch 1997
 
-910.100
-
 Landwirtschaftsgesetz
 
+910.100
+
 Art. 59
-1
 Dieses Gesetz tritt nach der Annahme durch das Volk auf einen Inkrafttreten
 vom Regierungsrat festzulegenden Zeitpunkt in Kraft. 1)
 2
 Es ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
+1
 
 Fussnoten:
 1) In Kraft getreten am 1. Januar 2001 (Amtsblatt 2000, S. 1542).
@@ -888,10 +884,12 @@ Fussnoten:
 6) Aufgehoben durch G vom 4. Juni 2007, in Kraft getreten am 1. Januar 2008 (Amtsblatt 2007, S. 817, S. 1800).
 7) Fassung gemäss G vom 4. Juni 2007, in Kraft getreten am 1. Januar
 2008 (Amtsblatt 2007, S. 817, S. 1800).
+8) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
+2010 (Amtsblatt 2010, S. 726).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2011
 
 17
 
