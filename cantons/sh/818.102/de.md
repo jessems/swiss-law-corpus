@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "818.102"
 title: "Verordnung über die öffentlichen Bäder"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/71133/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/71134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14086"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Die Begriffe Bäder, Saunen, Dampfbäder, Whirlpools, Solarien etc.
 Amtsblatt 2002, S. 1827.
 Schaffhauser Rechtsbuch 1997
 
-1/2003
+1/2011
 
 1
 
@@ -89,26 +89,25 @@ Vorbehalten bleiben die besonderen Vorschriften eidgenössischer
 und kantonaler Erlasse, insbesondere in den Bereichen Umweltschutz, Gifte, Arbeitnehmerschutz, Unfallverhütung und Bau.
 § 6
 1
-Für die stichprobenweise Kontrolle der Bäder und Anlagen gemäss § 2 ist das Amt für Lebensmittelkontrolle und Umweltschutz
-des Kantons Schaffhausen (ALU) zuständig. Diese Kontrolle umfasst chemische, physikalische und mikrobiologische Untersuchungen des Badewassers, allenfalls der Raumluft, und der dazugehörigen Einrichtungen sowie die weiteren Belange, die sich aus der
-Gift-, der Gewässer- und der Umweltschutzgesetzgebung ergeben.
+Für die stichprobenweise Kontrolle der Bäder und Anlagen gemäss § 2 ist das Interkantonale Labor 6) zuständig. Diese Kontrolle
+umfasst chemische, physikalische und mikrobiologische Untersuchungen des Badewassers, allenfalls der Raumluft, und der dazugehörigen Einrichtungen sowie die weiteren Belange, die sich aus
+der Gift-, der Gewässer- und der Umweltschutzgesetzgebung ergeben.
 2
 Der Betreiber oder die Betreiberin der Bäder und Anlagen und die
 für den Betrieb verantwortlichen Personen sind verpflichtet, den
 Kontrollorganen bei der Wahrnehmung ihrer Aufgaben unentgeltlich behilflich zu sein und die erforderlichen Auskünfte zu erteilen.
 3
-Das ALU kann Dritte zu Inspektionen und Probenahmen beiziehen.
+Das Interkantonale Labor 6) kann Dritte zu Inspektionen und Probenahmen beiziehen.
 4
 Das Ergebnis von Untersuchungen und Kontrollen ist der verantwortlichen Person mit Kopie an die Trägerschaft schriftlich mitzuteilen.
 5
-Das ALU kann Massnahmen, insbesondere die Behebung von
-Mängeln oder die Schliessung der Anlage, verfügen.
-
+Das Interkantonale Labor 6) kann Massnahmen, insbesondere die
+Behebung von Mängeln oder die Schliessung der Anlage, verfügen.
 Schaffhauser Rechtsbuch 1997
 
-818.102
-
 Badewasserverordnung
+
+818.102
 
 § 7
 1
@@ -129,23 +128,21 @@ Messergebnissen sowie von Tätigkeiten und Ereignissen enthält.
 5
 Die Aufzeichnungen sind wenigstens während 5 Jahren aufzubewahren.
 § 8
-Besondere Vorkommnisse sind dem ALU unverzüglich zu melden.
-
-Meldepflicht
-
+Besondere Vorkommnisse sind dem Interkantonalen Labor 6) un- Meldepflicht
+verzüglich zu melden.
 § 9
 Der Betreiber oder die Betreiberin der Anlage gibt den Besuchern Information der
 die Resultate der amtlichen Untersuchungen in geeigneter Form Öffentlichkeit
 bekannt.
 § 10
 Kontrollen (Inspektionen und Laboruntersuchungen) sind gebüh- Gebühren
-renpflichtig. Der Gebührentarif für das Kantonale Laboratorium für
-Lebensmittelkontrolle und Umweltschutz vom 24. Dezember 1996 4)
-ist analog anwendbar.
+renpflichtig. Der Gebührentarif für das Interkantonale Labor 6) vom
+4)
+24. Dezember 1996 ist analog anwendbar.
 § 11
 1
-Gegen Verfügungen des ALU kann innert 20 Tagen beim Regie- Rechtsmittel
-rungsrat schriftlich Rekurs erhoben werden.
+Gegen Verfügungen des Interkantonalen Labors 6) kann innert 20 Rechtsmittel
+Tagen beim Regierungsrat schriftlich Rekurs erhoben werden.
 2
 Gegen Rekursentscheide des Regierungsrates kann innert 20
 Tagen schriftlich Verwaltungsgerichtsbeschwerde an das Obergericht erhoben werden.
@@ -157,7 +154,7 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 Sie ist im Amtsblatt zu veröffentlichen 5) und in die kantonale Gesetzessammlung aufzunehmen.
 Schaffhauser Rechtsbuch 1997
 
-1/2003
+1/2011
 
 3
 
@@ -169,8 +166,10 @@ Fussnoten:
 1) SR 818.101.
 2) SHR 810.100.
 3) SIA Norm 385/1 des Schweizerischen Ingenieur- und ArchitektenVereins.
-4) heute: ALU, SHR 817.003.
+4) SHR 817.003.
 5) Amtsblatt 2002, S. 1827.
+6) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
+2010 (Amtsblatt 2010, S. 726).
 
 4
 
