@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187"
 title: "Fernmeldegesetz vom 30. April 1997 (FMG)"
 short: "FMG"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20080801-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Fernmeldegesetz
 784.10
 
 (FMG)
-vom 30. April 1997 (Stand am 1. August 2008)
+vom 30. April 1997 (Stand am 1. Juli 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 36 der Bundesverfassung1,2
@@ -61,15 +61,16 @@ AS 1997 2187
 (SR 101).
 2
 Fassung gemäss Anhang Ziff. 5 des BG vom 6. Okt. 2000 betreffend die Überwachung
-des Post- und Fernmeldeverkehrs, in Kraft seit 1. Jan. 2002 (SR 780.1).
+des Post- und Fernmeldeverkehrs, in Kraft seit 1. Jan. 2002 (AS 2001 3096;
+BBl 1998 4241).
 3
 BBl 1996 III 1405
 4
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 5
 Fassung gemäss Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen,
-in Kraft seit 1. April 2007 (SR 784.40).
+in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
 6
 SR 784.40
 
@@ -95,8 +96,9 @@ Dritte;
 
 c.
 
-fernmeldetechnische Übertragung: elektrisches, magnetisches, optisches
-oder anderes elektromagnetisches Senden oder Empfangen von Informationen über Leitungen oder Funk;
+fernmeldetechnische Übertragung: elektrisches, magnetisches, optisches oder
+anderes elektromagnetisches Senden oder Empfangen von Informationen
+über Leitungen oder Funk;
 
 d.
 
@@ -105,12 +107,14 @@ werden;
 
 dbis.7vollständig entbündelter Zugang zum Teilnehmeranschluss: Bereitstellung
 des Zugangs zum Teilnehmeranschluss für eine andere Anbieterin von
-Fernmeldediensten zur Nutzung des gesamten Frequenzspektrums der Doppelader-Metallleitung;
+Fernmeldediensten zur Nutzung des gesamten Frequenzspektrums der
+Doppelader-Metallleitung;
 dter.8 schneller Bitstrom-Zugang: Herstellung einer Hochgeschwindigkeitsverbindung zur Teilnehmerin oder zum Teilnehmer von der Anschlusszentrale zum
 Hausanschluss auf der Doppelader-Metallleitung durch eine Anbieterin von
 Fernmeldediensten und Überlassung dieser Verbindung an eine andere Anbieterin zur Bereitstellung von Breitbanddiensten;
 e.9 Interkonnektion: Herstellung des Zugangs durch die Verbindung der Anlagen und Dienste zweier Anbieterinnen von Fernmeldediensten, damit ein
-fernmeldetechnisches und logisches Zusammenwirken der verbundenen Teile und Dienste sowie der Zugang zu Diensten Dritter ermöglicht wird;
+fernmeldetechnisches und logisches Zusammenwirken der verbundenen
+Teile und Dienste sowie der Zugang zu Diensten Dritter ermöglicht wird;
 ebis.10 Mietleitungen: Bereitstellung von transparenten Übertragungskapazitäten
 über Punkt-zu-Punkt-Verbindungen;
 eter.11 Kabelkanalisationen: unterirdische Rohre, in welche die Leitungen zur
@@ -128,15 +132,15 @@ f.
 Adressierungselemente: Kommunikationsparameter sowie Nummerierungselemente, wie Kennzahlen, Rufnummern und Kurznummern;
 
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 
 784.10
 
@@ -147,7 +151,8 @@ g.
 Kommunikationsparameter: Elemente zur Identifikation von Personen,
 Computerprozessen, Maschinen, Geräten oder Fernmeldeanlagen, die an einem fernmeldetechnischen Kommunikationsvorgang beteiligt sind;
 
-h.12 Radio- und Fernsehprogramm: eine Folge von Sendungen im Sinne von Artikel 2 RTVG13.
+h.12 Radio- und Fernsehprogramm: eine Folge von Sendungen im Sinne von
+Artikel 2 RTVG13.
 
 2. Kapitel: Fernmeldedienste
 1. Abschnitt: Gemeinsame Bestimmungen
@@ -194,14 +199,14 @@ b.
 das anwendbare Recht, namentlich dieses Gesetz, das RTVG17 und die entsprechenden Ausführungsbestimmungen, einhalten;
 
 Eingefügt durch Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen,
-in Kraft seit 1. April 2007 (SR 784.40).
+in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
 SR 784.40
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Art. 106 Ziff. 2 des BG vom 24. März 2006 über Radio und Fernsehen,
-in Kraft seit 1. April 2007 (SR 784.40).
+in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
 SR 784.40
 
 3
@@ -219,7 +224,7 @@ d.
 
 eine angemessene Anzahl Lehrstellen anbieten.
 
-Art. 7−1018
+Art. 71018
 Art. 1119
 
 Gewährung des Zugangs durch marktbeherrschende Anbieterinnen
@@ -262,9 +267,9 @@ gen gesondert ausweisen.
 
 Vereinbarung über den Zugang zu. Soweit keine überwiegenden öffentlichen oder
 privaten Interessen entgegenstehen, gewährt das Bundesamt Einsicht in die Vereinbarungen.
-5 Keine Pflicht zum Zugang besteht für die Verbreitung von Radio- und Fernsehpro-
+5 Keine Pflicht zum Zugang besteht für die Verbreitung von Radio- und Fernseh-
 
-grammen.
+programmen.
 Art. 11a20
 
 Streitigkeiten über den Zugang
@@ -282,11 +287,11 @@ Auswirkungen ihres Entscheides auf konkurrierende Einrichtungen. Sie kann einstw
 4
 
 Aufgehoben durch Ziff. I des BG vom 24. März 2006, mit Wirkung seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Art. 106 Ziff. 2 des BG vom 24. März 2006 über Radio und Fernsehen,
-in Kraft seit 1. April 2007 (SR 784.40).
+in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 
 784.10
 
@@ -349,13 +354,13 @@ legt insbesondere Preisobergrenzen fest, erlässt Vorschriften für die Preisbek
 24
 
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 
 5
 
@@ -418,11 +423,11 @@ diese veröffentlichen und im Abrufverfahren zugänglich machen.
 6
 
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 
 784.10
 
@@ -489,9 +494,9 @@ diejenigen Daten weiter, die für die Durchsetzung der Fernmeldegesetzgebung von
 29
 
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 
 7
 
@@ -536,7 +541,8 @@ a.
 
 über die notwendigen technischen Fähigkeiten verfügen;
 
-b.32 glaubhaft darlegen, dass das Dienstleistungsangebot, insbesondere in finanzieller Hinsicht, und der Betrieb während der ganzen Konzessionsdauer sichergestellt sind, und ausweisen, welche finanzielle Abgeltung nach Artikel 19 dafür beansprucht wird;
+b.32 glaubhaft darlegen, dass das Dienstleistungsangebot, insbesondere in finanzieller Hinsicht, und der Betrieb während der ganzen Konzessionsdauer
+sichergestellt sind, und ausweisen, welche finanzielle Abgeltung nach Artikel 19 dafür beansprucht wird;
 c.
 
 dafür Gewähr bieten, dass er das anwendbare Recht, namentlich dieses Gesetz, seine Ausführungsbestimmungen sowie die Konzession einhält;
@@ -552,13 +558,13 @@ die Arbeitsbedingungen der Branche gewährleistet.
 8
 
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 
 784.10
 
@@ -583,10 +589,11 @@ c.
 eine ausreichende Versorgung mit öffentlichen Sprechstellen;
 
 d.37 den Zugang zu den schweizerischen Verzeichnissen der Teilnehmerinnen
-und Teilnehmer am öffentlichen Telefondienst; der Bundesrat kann vorsehen, dass eine Grundversorgungskonzessionärin ein Verzeichnis aller Kundinnen und Kunden von Diensten der Grundversorgung führt (Universalverzeichnis);
+und Teilnehmer am öffentlichen Telefondienst; der Bundesrat kann vorsehen, dass eine Grundversorgungskonzessionärin ein Verzeichnis aller
+Kundinnen und Kunden von Diensten der Grundversorgung führt (Universalverzeichnis);
 e.
 
-...38
+…38
 
 1bis Die Dienste der Grundversorgung müssen so angeboten werden, dass Menschen
 mit Behinderungen sie in qualitativer, quantitativer und wirtschaftlicher Hinsicht
@@ -616,17 +623,17 @@ Eidgenössischen Departement für Verkehr, Kommunikation und Energie (Departemen
 39
 
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Aufgehoben durch Anhang Ziff. 5 des Behindertengleichstellungsgesetzes vom
-13. Dez. 2002, mit Wirkung seit 1. Jan. 2004 (SR 151.3).
+13. Dez. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 4487; BBl 2001 1715).
 Eingefügt durch Anhang Ziff. 5 des Behindertengleichstellungsgesetzes vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2004 (SR 151.3).
+13. Dez. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 4487; BBl 2001 1715).
 
 9
 
@@ -688,13 +695,13 @@ Konzessionsgegenstand sowie die Rechte und Pflichten aus der Konzession.
 10
 
 Aufgehoben durch Ziff. I des BG vom 24. März 2006, mit Wirkung seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 
 784.10
 
@@ -747,13 +754,13 @@ und 3 sowie 11b. Der Bundesrat kann den zur Interoperabilität verpflichteten An
 47
 
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 
 11
 
@@ -818,9 +825,9 @@ schreibung durchgeführt, wenn mittels der beantragten Frequenznutzung Fernmelde
 12
 
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen,
-in Kraft seit 1. April 2007 (SR 784.40).
+in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
 SR 784.40
 
 784.10
@@ -883,18 +890,18 @@ Bestehen für einen bestimmten konzessionspflichtigen Sachverhalt keine Konzessi
 57
 
 Eingefügt durch Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen,
-in Kraft seit 1. April 2007 (SR 784.40).
+in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 SR 172.021
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 
 13
 
@@ -959,13 +966,13 @@ einer effizienten und störungsfreien Nutzung sowie zur Sicherung eines gleichbe
 14
 
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 
 784.10
 
@@ -1021,9 +1028,9 @@ regelt das Verfahren, seine Folgen und seine Auswirkungen auf das zivilrechtlich
 63
 
 Fassung gemäss Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen,
-in Kraft seit 1. April 2007 (SR 784.40).
+in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 
 15
 
@@ -1083,9 +1090,9 @@ Normen; Abweichungen bedürfen der Zustimmung des Staatssekretariats für Wirtsc
 16
 
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 SR 946.51
 
 784.10
@@ -1132,32 +1139,34 @@ heimhaltungsvorschriften unterstehen.
 die nötigen Massnahmen. Es kann insbesondere das Erstellen und Betreiben sowie
 das Anbieten und Inverkehrbringen einschränken oder verbieten, die Herstellung des
 vorschriftsgemässen Zustandes oder den Rückruf anordnen oder die Anlage entschädigungslos beschlagnahmen.
+
+67
+68
+
+Zweiter Satz eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April
+2007 (AS 2007 921; BBl 2003 7951).
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+
+17
+
+784.10
 Art. 34
+
+Fernmeldeverkehr
 
 Störung
 
 1 Stört eine Fernmeldeanlage den Fernmeldeverkehr oder den Rundfunk, so kann das
 
 Bundesamt die Betreiberin verpflichten, die Fernmeldeanlage auf eigene Kosten zu
-67
-68
-
-Zweiter Satz eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April
-2007 (AS 2007 921 939; BBl 2003 7951).
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
-
-17
-
-784.10
-
-Fernmeldeverkehr
-
 ändern oder den Betrieb einzustellen, auch wenn sie den Vorschriften über ihr Anbieten, ihr Inverkehrbringen, ihre Inbetriebnahme, ihr Erstellen und ihr Betreiben
 entspricht.
-1bis Stören mehrere Fernmeldeanlagen desselben Modells den Fernmeldeverkehr
-oder den Rundfunk, so kann das Bundesamt das Anbieten und das Inverkehrbringen
-des Modells einstweilig einschränken oder verbieten, auch wenn dieses den Vorschriften über das Anbieten und das Inverkehrbringen entspricht.69
+1bis Das Bundesamt kann das Anbieten und das Inverkehrbringen von Funkanlagen
+
+einschränken oder verbieten, wenn diese Störungen von Anwendungen des Frequenzspektrums, die einen erhöhten Schutz erfordern, verursachen oder verursachen
+können. Dies gilt auch dann, wenn die Funkanlagen den Vorschriften über das
+Anbieten und das Inverkehrbringen entsprechen.69
 1ter Der Bundesrat regelt, unter welchen Voraussetzungen Polizei- und Strafvoll-
 
 zugsbehörden im Interesse der öffentlichen Sicherheit eine störende Fernmeldeanlage erstellen, in Betrieb nehmen oder betreiben können. Beeinträchtigen rechtmässige Störungen andere öffentliche Interessen oder Interessen Dritter übermässig,
@@ -1185,10 +1194,9 @@ Einrichtungen den Gemeingebrauch nicht beeinträchtigen.72
 
 Nutzung des in Anspruch genommenen Grundstücks und tragen die Kosten für die
 Wiederherstellung des ursprünglichen Zustandes.73 Sie sind verpflichtet, ihre Leitungen zu verlegen, wenn von der Grundeigentümerin oder vom Grundeigentümer eine
-Benützung des Grundstücks beabsichtigt ist, die sich mit der Leitungsführung nicht
-verträgt.
 
 69
+
 70
 71
 72
@@ -1196,21 +1204,24 @@ verträgt.
 
 18
 
+Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951).
+Fassung gemäss Anhang Ziff. 2 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
+(AS 2010 2617; BBl 2008 7275).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 
 784.10
 
 Fernmeldegesetz
 
+Benützung des Grundstücks beabsichtigt ist, die sich mit der Leitungsführung nicht
+verträgt.
 3 Der Bundesrat regelt die Einzelheiten, namentlich die Koordinationspflicht der
 
 Anbieterinnen sowie die Voraussetzungen für die Verlegung von Leitungen und
@@ -1265,12 +1276,12 @@ Sendestandorte, zu gestatten, wenn die Anlagen über ausreichende Kapazität ver
 77
 
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Eingefügt durch Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen,
-in Kraft seit 1. April 2007 (SR 784.40).
+in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
 SR 711
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 
 19
 
@@ -1333,13 +1344,13 @@ a.
 
 dem zugeteilten Frequenzbereich, der Frequenzklasse und dem Wert der Frequenzen;
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen,
-in Kraft seit 1. April 2007 (SR 784.40).
+in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
 SR 784.40
 
 784.10
@@ -1424,7 +1435,7 @@ die Verwaltung und technische Kontrolle des Frequenzspektrums und der
 Orbitalpositionen von Satelliten;
 
 Fassung gemäss Art. 106 Ziff. 2 des BG vom 24. März 2006 über Radio und Fernsehen,
-in Kraft seit 1. April 2007 (SR 784.40).
+in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
 
 21
 
@@ -1486,13 +1497,13 @@ Art. 4487
 22
 
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
+(AS 2007 921; BBl 2003 7951).
 Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 
 784.10
 
@@ -1530,6 +1541,13 @@ Art. 45c92
 Daten auf fremden Geräten
 
 Das Bearbeiten von Daten auf fremden Geräten durch fernmeldetechnische Übertragung ist nur erlaubt:
+
+88
+89
+90
+91
+92
+
 a.
 
 für die Fernmeldedienste und ihre Abrechnung; oder
@@ -1540,36 +1558,28 @@ wenn die Benutzerinnen und Benutzer über die Bearbeitung und ihren
 Zweck informiert und darauf hingewiesen werden, dass sie die Bearbeitung
 ablehnen können.
 
+Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+SR 241
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+
+23
+
+784.10
 Art. 46
+
+Fernmeldeverkehr
 
 Persönlichkeitsschutz
 
 Der Bundesrat regelt insbesondere die Identifikation des anrufenden Anschlusses,
 die Anrufumleitung, die Verwendung von Daten über den Fernmeldeverkehr sowie
 die Sicherheit der Fernmeldedienste gegen unbefugte Abhörung und Eingriffe. Er
-
-88
-89
-90
-91
-92
-
-Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
-SR 241
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
-
-23
-
-784.10
-
-Fernmeldeverkehr
-
 trägt dabei dem Persönlichkeitsschutz der Teilnehmerinnen und Teilnehmer am
 Fernmeldeverkehr sowie den überwiegenden öffentlichen Interessen Rechnung.
 
@@ -1608,6 +1618,19 @@ Sicherheit und Verfügbarkeit
 
 Der Bundesrat kann für die Sicherheit und Verfügbarkeit der Fernmeldeinfrastrukturen und -dienste technische und administrative Vorschriften erlassen.
 
+93
+94
+
+24
+
+SR 510.10
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+
+784.10
+
+Fernmeldegesetz
+
 9. Kapitel: Strafbestimmungen
 Art. 49
 
@@ -1616,23 +1639,6 @@ Fälschen oder Unterdrücken von Informationen
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer fernmelde-
 
 dienstliche Aufgaben erfüllt und dabei:95
-
-93
-94
-95
-
-24
-
-SR 510.10
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-
-784.10
-
-Fernmeldegesetz
-
 a.
 
 Informationen fälscht oder unterdrückt;
@@ -1670,6 +1676,34 @@ b.
 ohne die notwendige Konzession oder im Widerspruch dazu das Frequenzspektrum benutzt;
 
 c.101 Adressierungselemente ohne Zuteilung in Betrieb nimmt;
+
+95
+
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+96
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+97
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+98
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+99
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+100 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+101 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+
+25
+
+784.10
+
+Fernmeldeverkehr
+
 d.
 
 Fernmeldeanlagen, die den Vorschriften nicht entsprechen, anbietet, in Verkehr bringt oder in Betrieb nimmt;
@@ -1684,30 +1718,7 @@ Fernmeldeanlagen an unbefugte Personen abgibt.
 
 2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 50 000 Franken.
 
-96
-
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-97
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-98
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-99
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-100 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
-101 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
-
-25
-
-784.10
 Art. 53
-
-Fernmeldeverkehr
 
 Ordnungswidrigkeit
 
@@ -1749,18 +1760,7 @@ und Departement. Sie ist von den Verwaltungsbehörden unabhängig. Sie verfügt
 3 Die Kommission erlässt ein Reglement über ihre Organisation und Geschäftsfüh-
 
 rung, das der Genehmigung des Bundesrates bedarf.
-4 Die Kosten der Kommission werden durch Verwaltungsgebühren gedeckt. Der
 
-Bundesrat regelt die Einzelheiten.
-Art. 57
-
-Aufgaben der Kommission
-
-1 Die Kommission trifft die Entscheide und erlässt die Verfügungen, die nach die-
-
-sem Gesetz und den Ausführungsbestimmungen in ihrer Kompetenz liegen. Sie
-orientiert die Öffentlichkeit über ihre Tätigkeit und erstattet dem Bundesrat jährlich
-einen Tätigkeitsbericht.
 102
 103
 
@@ -1773,6 +1773,18 @@ SR 313.0
 
 Fernmeldegesetz
 
+4 Die Kosten der Kommission werden durch Verwaltungsgebühren gedeckt. Der
+
+Bundesrat regelt die Einzelheiten.
+Art. 57
+
+Aufgaben der Kommission
+
+1 Die Kommission trifft die Entscheide und erlässt die Verfügungen, die nach die-
+
+sem Gesetz und den Ausführungsbestimmungen in ihrer Kompetenz liegen. Sie
+orientiert die Öffentlichkeit über ihre Tätigkeit und erstattet dem Bundesrat jährlich
+einen Tätigkeitsbericht.
 2 Die Kommission kann das Bundesamt beim Vollzug des Fernmelderechtes bei-
 
 ziehen und ihm Weisungen erteilen.
@@ -1819,6 +1831,17 @@ ihrer Erteilung nicht mehr erfüllt sind.
 des Bundesamtes die entsprechenden Massnahmen.
 5 Die zuständige Behörde kann vorsorgliche Massnahmen erlassen.
 
+104
+
+Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+
+27
+
+784.10
+
+Fernmeldeverkehr
+
 Art. 59
 
 Auskunftspflicht
@@ -1829,22 +1852,6 @@ de die Auskünfte zu erteilen, die für dessen Vollzug notwendig sind.105
 2 Meldepflichtige Anbieterinnen von Fernmeldediensten nach Artikel 4 haben dem
 
 Bundesamt regelmässig die zur Erstellung einer amtlichen Fernmeldestatistik erforderlichen Angaben einzureichen.106
-
-104
-
-Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
-105 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
-106 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
-
-27
-
-784.10
-
-Fernmeldeverkehr
-
 2bis Zu statistischen Zwecken gesammelte oder eingereichte Daten dürfen nur zu
 anderen Zwecken genutzt werden, wenn:
 
@@ -1884,6 +1891,32 @@ Zuständigkeitsbereich der Kommission nach Artikel 58 Absatz 4 liegen.
 dere die Schwere des Verstosses und die finanziellen Verhältnisse des Unternehmens.
 Art. 61110
 
+105
+106
+107
+108
+109
+110
+
+28
+
+Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Aufgehoben durch Anhang Ziff. 86 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+
+784.10
+
+Fernmeldegesetz
+
 12. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug und Aufhebung bisherigen Rechts
 Art. 62
@@ -1896,24 +1929,6 @@ Kommission.
 2 Der Bundesrat kann den Erlass der notwendigen administrativen und technischen
 
 Vorschriften dem Bundesamt übertragen.
-
-107
-
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
-108 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
-109 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
-110 Aufgehoben durch Anhang Ziff. 86 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-
-28
-
-784.10
-
-Fernmeldegesetz
-
 Art. 63111
 Art. 64
 
@@ -1944,28 +1959,16 @@ Artikel 4 Absatz 1. Die Funkkonzessionen, die zu den aufgehobenen Fernmeldediens
 2 Für die Grundversorgungskonzession nach altem Recht gelten bis zum Ablauf ihrer
 
 Dauer die bisherigen Bestimmungen.
-Art. 69115
-
-3. Abschnitt: Referendum und Inkrafttreten
-Art. 70
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
 
 111
-112
-113
-114
-115
 
 Aufgehoben durch Anhang Ziff. 86 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-[AS 1992 581, 1993 901 Anhang Ziff. 18]
-Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+112 [AS 1992 581, 1993 901 Anhang Ziff. 18]
+113 Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+114 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
 
 29
 
@@ -1973,17 +1976,25 @@ Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 
 Fernmeldeverkehr
 
+Art. 69115
+
+3. Abschnitt: Referendum und Inkrafttreten
+Art. 70
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Bundesrat bestimmt das Inkrafttreten.
 3 …116
 
 Datum des Inkrafttretens:117
 Art. 56, 57, 64, 67, 68 am 20. Oktober 1997
 alle übrigen Bestimmungen am 1. Januar 1998
 
-116
+115
 
 Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-117 BRB vom 6. Okt. 1997 (AS 1997 2205).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+116 Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+117 BRB vom 6. Okt. 1997
 
 30
 
@@ -1993,184 +2004,16 @@ Fernmeldegesetz
 Anhang
 
 Änderung bisherigen Rechts
-1. ...118
-2. Strafgesetzbuch119
-Art. 150bis
-...
-Art. 179quinquies120
-...
-Art. 179septies
-...
-Art. 321ter
-...
-
-3. Elektrizitätsgesetz vom 24. Juni 1902121
-Art. 5–12
-Aufgehoben
-
-4. Bundesgesetz vom 21. Juni 1991122 über Radio und Fernsehen
-Art. 1
-1 Betrifft nur den französischen Text.
-2 ...
+…118
 
 118
-119
-120
-121
-122
 
-Gegenstandslos
-SR 311.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-Dieser Art. hat heute eine neue Fassung.
-SR 734.0
-[AS 1992 601, 1993 3354, 1997 2187 Anhang Ziff. 4, 2000 1891 Ziff. VIII 2, 2001 2790
-Anhang Ziff. 2, 2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3 1633 Ziff. I 9 4929 Art. 21
-Ziff. 3, 2006 1039 Art. 2. AS 2007 737 Anhang Ziff. I]
+Die Änderungen können unter AS 1997 2187 konsultiert werden.
 
 31
 
 784.10
-Art. 2
-1 Betrifft nur den französischen Text.
-2 ...
-3 Betrifft nur den französischen Text.
-
-Art. 5 Abs. 3
-Betrifft nur den französischen Text.
-Art. 6 Sachüberschrift, Abs. 3 Bst. a und c sowie 4
-Betrifft nur den französischen Text.
-Art. 8 Abs. 1, 2 und 4
-1 und 2 ...
-4 Aufgehoben
-
-Art. 9
-...
-Art. 10 Abs. 3
-...
-Art. 11 Abs. 1 Bst. c, h, i und k
-...
-Art. 12 Abs. 1 zweiter Satz
-Betrifft nur den französischen Text.
-Art. 17 Abs. 1
-...
-Art. 18 Abs. 1 zweiter Satz
-Betrifft nur den französischen Text.
-Tit. vor Art. 20a
-...
 
 32
-
-Fernmeldeverkehr
-
-784.10
-
-Fernmeldegesetz
-
-Art. 20a
-...
-Art. 20b
-...
-Art. 24
-Aufgehoben
-Art. 25 Sachüberschrift sowie Abs. 1 und 3
-...
-1 Betrifft nur den französischen Text.
-3 ...
-
-Art. 28 Sachüberschrift, Abs. 1 erster Satz, 2 erster Satz, 3 zweiter Satz und 4
-...
-1 und 2 Betrifft nur den französischen Text.
-3 ...
-4 ...
-
-Art. 31 Abs. 1 Bst. a, Abs. 3 zweiter Satz und Abs. 4
-1 Bst. a Betrifft nur den französischen Text.
-3 ...
-4 Betrifft nur den französischen Text.
-
-Dritter Abschnitt (Art. 32)
-Aufgehoben
-Art. 33 Sachüberschrift und Art. 34
-Aufgehoben
-Art. 36 Abs. 1 Bst. b
-...
-Art. 37 und 38
-Aufgehoben
-
-33
-
-784.10
-
-Fernmeldeverkehr
-
-Gliederungstitel vor Art. 39
-...
-Art. 39
-...
-Art. 40
-...
-Art. 41 Abs. 3 Bst. b
-...
-Art. 42
-...
-Tit. vor Art. 43
-...
-Art. 43
-...
-Art. 44
-...
-Art. 45 Abs. 2
-...
-Art. 46
-Aufgehoben
-Art. 47 Sachüberschrift, Abs. 1 Einleitungssatz und Bst. b und c sowie Abs. 2
-Sachüberschrift betrifft nur den französischen Text.
-1 ...
-
-b. und c. ...
-2 ...
-
-34
-
-Fernmeldegesetz
-
-784.10
-
-Art. 48 Sachüberschrift und Abs. 1 erster Satz
-Betrifft nur den französischen Text.
-Art. 49
-Aufgehoben
-Gliederungstitel vor Art. 50
-Betrifft nur den französischen Text.
-Art. 50 Abs. 3 erster Satz
-Betrifft nur den französischen Text.
-Art. 51
-...
-Art. 54 erster Satz
-Betrifft nur den französischen Text.
-Art. 55
-...
-Art. 56 Abs. 1 erster Satz und 5
-...
-Art. 58 Abs. 2
-Betrifft nur den französischen Text.
-Art. 63 Abs. 1 Einleitungssatz
-Betrifft nur den französischen Text.
-Art. 65 Abs. 1
-...
-Art. 70 Abs. 1 und 2
-...
-
-35
-
-784.10
-Art. 72 Sachüberschrift und Abs. 1 Einleitungssatz
-Betrifft nur den französischen Text.
-Art. 74 Abs. 2 und 2bis
-...
-Art. 76 Abs. 5 und 6
-...
-
-36
 
 Fernmeldeverkehr
