@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.11"
 title: "Ausführungsreglement zum Gesetz über den Schutz der Kulturgüter"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/25572/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/25575/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5649"
 format: "pdf"
 ---
@@ -17,8 +17,7 @@ d’exécution de la loi sur la protection des biens culturels
 (RELPBC)
 
 Le Conseil d’Etat du canton de Fribourg
-Vu la loi du 7 novembre 1991 sur la protection des biens culturels
-(LPBC) ;
+Vu la loi du 7 novembre 1991 sur la protection des biens culturels (LPBC) ;
 Sur la proposition de la Direction de l’instruction publique et des affaires
 culturelles,
 
@@ -38,9 +37,12 @@ culturel fribourgeois.
 Art. 2
 Procédure et compétence
 La demande d’aide doit être adressée par écrit au Service des biens
-culturels, accompagnée d’une présentation du projet, d’un budget détaillé
-et d’un plan de financement. Le requérant fournira, sur demande, tous les
+culturels, accompagnée d’une présentation du projet, d’un budget détaillé et
+d’un plan de financement. Le requérant fournira, sur demande, tous les
 autres renseignements et pièces justificatives nécessaires.
+2 La Direction de l’instruction publique, de la culture et du sport (ci-après :
+la Direction) décide de l’octroi de l’aide et en détermine la nature, sur le
+préavis de la Commission des biens culturels (ci-après : la Commission).
 1
 
 1
@@ -49,25 +51,26 @@ Protection des biens culturels – R
 
 482.11
 
-2 La Direction de l’instruction publique, de la culture et du sport (ci-après :
-
-la Direction) décide de l’octroi de l’aide et en détermine la nature, sur le
-préavis de la Commission des biens culturels (ci-après : la Commission).
 3 Si l’aide est financière, elle revêt la forme de la subvention.
 4 La Direction fixe le montant de la subvention, jusqu’à concurrence de
+
 20 000 francs. Au-delà de cette somme, le Conseil d’Etat décide.
 2. Aide financière (art. 13 à 18 LPBC)
 Art. 3
+
 Objet
+
 1 Les frais de conservation et de restauration des biens culturels protégés
+
 font l’objet d’une aide financière de l’Etat.
 2 Par frais de conservation on entend les frais effectifs résultant des études
+
 et travaux nécessaires au maintien en état de la substance constructive et
 des éléments caractéristiques du bien culturel, à l’exclusion des frais
 ordinaires d’entretien.
-3 Par frais de restauration on entend les frais effectifs résultant des études
-et travaux nécessaires à la remise en bon état de la substance constructive
-et des éléments caractéristiques du bien culturel détérioré.
+3 Par frais de restauration on entend les frais effectifs résultant des études et
+travaux nécessaires à la remise en bon état de la substance constructive et
+des éléments caractéristiques du bien culturel détérioré.
 Art. 4
 
 Bénéficiaires
@@ -91,21 +94,26 @@ a) Pour les immeubles :
 sont estimés à plus de 50 000 francs ;
 2. les capacités financières du propriétaire justifient une contribution
 de l’Etat.
+b) Pour les meubles :
+1. les frais de conservation ou de restauration du bien culturel protégé
+sont estimés à plus de 10 000 francs ;
+
 2
 
 Protection des biens culturels – R
 
 482.11
 
-b) Pour les meubles :
-1. les frais de conservation ou de restauration du bien culturel protégé
-sont estimés à plus de 10 000 francs ;
 2. les capacités financières du propriétaire justifient une contribution
 de l’Etat.
 2 L’aide financière de l’Etat peut être subordonnée à l’octroi d’une
 subvention par la commune, par la Confédération ou par des tiers.
 Art. 6
+
 Demande
+
+1
+
 Avant d’adresser une demande d’aide financière, le requérant prend
 contact avec le Service des biens culturels afin de connaître les conditions
 liées à l’octroi éventuel d’une subvention.
@@ -131,7 +139,11 @@ matériaux utilisés, établie par le restaurateur mandaté ;
 Direction.
 4 Le requérant est tenu de fournir, sur demande, tous les autres
 renseignements et pièces justificatives nécessaires.
-1
+Art. 7
+Compétence du Conseil d’Etat
+Le Conseil d’Etat est compétent pour décider :
+a) de l’octroi de subventions dont le montant est supérieur à 30 000
+francs ;
 
 3
 
@@ -139,20 +151,17 @@ Protection des biens culturels – R
 
 482.11
 
-Art. 7
-Compétence du Conseil d’Etat
-Le Conseil d’Etat est compétent pour décider :
-a) de l’octroi de subventions dont le montant est supérieur à 30 000
-francs ;
 b) de l’octroi d’autres types d’aide financière, notamment une garantie
 d’un emprunt ou la prise en charge des intérêts et des frais d’un
 emprunt ; le cas échéant, il en fixe le montant et les modalités.
 Art. 8
+
 Conditions
+
 L’octroi d’une aide financière peut être assorti des conditions suivantes :
 a) les directives du Service des biens culturels relatives à l’exécution des
-travaux de conservation ou de restauration doivent être observées par
-le bénéficiaire de la subvention ;
+travaux de conservation ou de restauration doivent être observées par le
+bénéficiaire de la subvention ;
 b) durant l’exécution des travaux, les personnes désignées au titre
 d’experts peuvent procéder aux contrôles ou examens jugés
 nécessaires ;
@@ -160,8 +169,12 @@ c) la commune sur le territoire de laquelle le bien culturel est situé octroie
 de son côté une subvention pour les immeubles d’importance nationale
 et régionale, au sens de l’« Inventaire suisse des biens culturels ».
 Art. 9
+
 Charges
-1 L’autorité peut demander au bénéficiaire d’une aide financière de
+
+1
+
+L’autorité peut demander au bénéficiaire d’une aide financière de
 respecter les devoirs particuliers suivants :
 a) procéder, à ses frais, à l’inscription de la mention au registre foncier,
 pour une durée de dix ans, de la subvention octroyée, en tant que
@@ -175,6 +188,16 @@ bien culturel protégé intervenant dans les dix ans dès l’octroi de l’aide
 financière.
 2 D’autres charges peuvent être fixées par l’autorité qui a octroyé l’aide
 financière.
+Art. 10
+
+Taux de la subvention
+
+1 Le taux de la subvention est de 9 %, 15 % ou 22 % du montant des frais
+
+subventionnables. Il est fixé à :
+a) 22 % pour les biens culturels de haute qualité pour lesquels une
+subvention fédérale est allouée au titre d’objets d’importance
+nationale ;
 
 4
 
@@ -182,13 +205,6 @@ Protection des biens culturels – R
 
 482.11
 
-Art. 10
-Taux de la subvention
-1 Le taux de la subvention est de 9 %, 15 % ou 22 % du montant des frais
-subventionnables. Il est fixé à :
-a) 22 % pour les biens culturels de haute qualité pour lesquels une
-subvention fédérale est allouée au titre d’objets d’importance
-nationale ;
 b) 15 % pour les biens culturels d’importance régionale de haute qualité
 ou de qualité moyenne ;
 c) 9 % pour les biens culturels d’importance locale de haute qualité ou de
@@ -199,10 +215,12 @@ canonique, à l’exception toutefois des couvents.
 2 Le taux fixé conformément à l’alinéa 1 peut exceptionnellement être
 augmenté ou réduit jusqu’à 5 % dans les cas visés par l’article 16 al. 2
 LPBC. Il ne peut toutefois être supérieur à 22 %.
-3 Le Conseil d’Etat détermine de cas en cas le montant des aides
-financières qui ne revêtent pas la forme de la subvention.
+3 Le Conseil d’Etat détermine de cas en cas le montant des aides financières
+qui ne revêtent pas la forme de la subvention.
 Art. 11
+
 Refus de la subvention
+
 Il n’est pas versé de subvention lorsque les conditions cumulatives
 suivantes sont remplies :
 a) le montant de la subvention est inférieur à 4000 francs ;
@@ -224,23 +242,27 @@ Restitution de la subvention
 a) Cas ordinaires
 La restitution totale ou partielle de la subvention peut être exigée lorsque
 celle-ci a été versée à tort, sur la base d’indications fausses, ou lorsque les
+conditions ou les charges liées à la subvention n’ont pas été réalisées ou ne
+l’ont été que partiellement.
+Art. 14
 
+b) Procédure et compétence
+
+1
+
+Lorsque les conditions de la restitution semblent être réalisées, la
+Direction en avise le propriétaire en lui impartissant un délai pour se
+déterminer.
+2 L’autorité qui a octroyé la subvention décide de la restitution, sur le
+préavis de la Commission, et en fixe le montant.
 5
 
 Protection des biens culturels – R
 
 482.11
 
-conditions ou les charges liées à la subvention n’ont pas été réalisées ou ne
-l’ont été que partiellement.
-Art. 14
-b) Procédure et compétence
-1 Lorsque les conditions de la restitution semblent être réalisées, la
-Direction en avise le propriétaire en lui impartissant un délai pour se
-déterminer.
-2 L’autorité qui a octroyé la subvention décide de la restitution, sur le
-préavis de la Commission, et en fixe le montant.
 3 Lorsque la vente de l’objet a lieu durant l’année qui suit le dépôt des
+
 décomptes finals des frais subventionnés, le montant de la restitution
 correspond au montant de la subvention ; pour chaque année suivante, ce
 montant est réduit de 10 %.
@@ -264,17 +286,12 @@ CHAPITRE II
 Mesures de protection des biens culturels meubles
 1. Mise sous protection (art. 21 LPBC)
 Art. 17
+
 Compétence
+
 La mise sous protection des meubles relève de la compétence de la
 Direction, qui décide sur le préavis de la sous-commission des biens
 culturels mobiliers (ci-après : la sous-commission).
-
-6
-
-Protection des biens culturels – R
-
-482.11
-
 Art. 18
 
 Procédure
@@ -282,22 +299,29 @@ a) sur la proposition de la sous-commission
 1 La sous-commission peut proposer à la Direction la mise sous protection
 de meubles figurant au recensement. Sa proposition doit être dûment
 motivée.
-2 La Direction avise le propriétaire concerné de l’ouverture d’une
-procédure de mise sous protection en lui impartissant un délai pour
-formuler sa détermination sur la proposition de la sous-commission. Au
-besoin, la communication est faite par la publication dans la Feuille
-officielle.
+2 La Direction avise le propriétaire concerné de l’ouverture d’une procédure
+de mise sous protection en lui impartissant un délai pour formuler sa
+détermination sur la proposition de la sous-commission. Au besoin, la
+communication est faite par la publication dans la Feuille officielle.
 3 La Direction prend, au besoin, les mesures de protection provisoires
 nécessaires à la sauvegarde de l’objet pour lequel la mise sous protection
 est proposée.
+6
+
+Protection des biens culturels – R
+
 Art. 19
+
+482.11
+
 b) sur la requête du propriétaire
+
+1
+
 Sur requête écrite adressée à la sous-commission, les propriétaires
 peuvent demander la mise sous protection de leurs biens culturels meubles.
 2 La sous-commission examine la requête et formule son préavis à
 l’intention de la Direction.
-1
-
 Art. 20
 
 Nature
@@ -317,21 +341,17 @@ Forme
 
 toutefois l’être par voie contractuelle lorsque l’intérêt de la protection
 l’exige, notamment lorsque celle-ci appelle des solutions négociées.
-2 La décision ou le contrat mentionne expressément la teneur des articles
-23 al. 1, 24, 25 al. 1, 26 al. 2 et 30 LPBC ainsi que les autres effets de la
-mise sous protection.
+2 La décision ou le contrat mentionne expressément la teneur des articles 23
+al. 1, 24, 25 al. 1, 26 al. 2 et 30 LPBC ainsi que les autres effets de la mise
+sous protection.
 3 La mise sous protection d’un meuble par une mesure relevant de
 l’aménagement du territoire demeure réservée.
-
-7
-
-Protection des biens culturels – R
-
-482.11
-
 Art. 22
+
 Modification
+
 1 La décision de mise sous protection est modifiée lorsque la conservation
+
 ou la mise en valeur de l’objet le justifie. Le contrat est révisé lorsque la
 conservation ou la mise en valeur de l’objet le justifie. A défaut d’accord,
 la voie de l’action de droit administratif est réservée.
@@ -342,6 +362,13 @@ modification.
 4 La décision est révoquée lorsqu’il apparaît que la protection n’est pas ou
 plus justifiée. S’il s’agit d’un contrat, celui-ci peut être révisé. A défaut
 d’accord, la voie de l’action de droit administratif est réservée.
+
+7
+
+Protection des biens culturels – R
+
+482.11
+
 2. Aliénation par des personnes morales de droit public (art. 24 LPBC)
 Art. 23
 Demande d’autorisation
@@ -353,9 +380,9 @@ Conditions et charges
 1 L’octroi de l’autorisation d’aliéner peut être assorti de conditions ou de
 charges qui ont pour but d’assurer la conservation de l’objet, sa mise en
 valeur ou, le cas échéant, son maintien dans le canton.
-2 Si l’une des conditions mises à l’octroi de l’autorisation n’est plus
-réalisée ou ne l’est plus que partiellement, l’autorisation est révoquée après
-avoir été précédée d’une mise en demeure.
+2 Si l’une des conditions mises à l’octroi de l’autorisation n’est plus réalisée
+ou ne l’est plus que partiellement, l’autorisation est révoquée après avoir
+été précédée d’une mise en demeure.
 Art. 25
 Compétence
 La Direction autorise l’aliénation dans les soixante jours à compter du
@@ -369,12 +396,6 @@ Annonce de la vente
 
 la vente et de communiquer le nom de l’acquéreur :
 a) au Service des biens culturels ;
-8
-
-Protection des biens culturels – R
-
-482.11
-
 b) à sa commune de domicile ;
 c) si la mesure de protection du meuble comprend des effets relatifs à son
 emplacement, à la commune dans laquelle l’objet est situé.
@@ -387,9 +408,17 @@ a) Procédure
 pour le patrimoine culturel fribourgeois, le Service des biens culturels
 informe le vendeur, les communes et, le cas échéant, la paroisse concernée
 de l’existence du droit de préemption des collectivités publiques.
-2 Le vendeur est tenu de communiquer le prix et les modalités de la vente
-et de fournir toutes les pièces justificatives requises.
+2 Le vendeur est tenu de communiquer le prix et les modalités de la vente et
+de fournir toutes les pièces justificatives requises.
+
+8
+
+Protection des biens culturels – R
+
+482.11
+
 3 Les communes et, le cas échéant, la paroisse se déterminent sur l’exercice
+
 éventuel du droit de préemption.
 Art. 28
 
@@ -404,7 +433,11 @@ de la Direction.
 réservées.
 4. Contrôle de la restauration et du commerce (art. 30 et 31 LPBC)
 Art. 29
+
 Contrôle de la restauration
+
+1
+
 La restauration de meubles protégés qui revêtent une importance
 exceptionnelle pour le canton est subordonnée à l’octroi d’une autorisation
 du Service des biens culturels, qui décide sur le préavis de la souscommission.
@@ -413,7 +446,19 @@ a) la restauration doit être effectuée selon les règles de l’art ;
 b) le programme de restauration doit avoir été approuvé par la souscommission ;
 c) le restaurateur doit disposer des capacités professionnelles et de
 l’expérience requises ;
-1
+d) une documentation scientifique doit être établie selon les directives du
+Service des biens culturels.
+Art. 30
+
+Contrôle du commerce
+
+1 Les commerçants de biens culturels meubles doivent prendre les mesures
+
+nécessaires à la bonne conservation des biens culturels meubles protégés
+dont ils ont la charge.
+2 Ils doivent inscrire dans un registre les opérations d’acquisition et de
+vente des biens culturels qui revêtent une importance exceptionnelle pour le
+patrimoine culturel fribourgeois.
 
 9
 
@@ -421,16 +466,6 @@ Protection des biens culturels – R
 
 482.11
 
-d) une documentation scientifique doit être établie selon les directives du
-Service des biens culturels.
-Art. 30
-Contrôle du commerce
-1 Les commerçants de biens culturels meubles doivent prendre les mesures
-nécessaires à la bonne conservation des biens culturels meubles protégés
-dont ils ont la charge.
-2 Ils doivent inscrire dans un registre les opérations d’acquisition et de
-vente des biens culturels qui revêtent une importance exceptionnelle pour
-le patrimoine culturel fribourgeois.
 CHAPITRE III
 Protection en cas de conflit armé et de crise(art. 32 et 33 LPBC)
 Art. 31
@@ -464,26 +499,27 @@ l’établissement d’une documentation des biens culturels d’importance
 locale ;
 c) il préavise les projets de construction d’abris pour les biens culturels et
 conseille les maîtres d’œuvre dans la réalisation de ceux-là ;
+d) il collabore avec les responsables de la protection des biens culturels,
+désignés par les communes et les groupements de communes, dans
+l’exécution de leurs tâches ;
+e) il contrôle l’exécution des tâches de protection des biens culturels par
+les communes et les groupements de communes.
+2 Le Service des biens culturels peut requérir le concours du Service de la
+protection de la population et des affaires militaires pour l’exécution de
+certaines de ses attributions.
+
 10
 
 Protection des biens culturels – R
 
 482.11
 
-d) il collabore avec les responsables de la protection des biens culturels,
-désignés par les communes et les groupements de communes, dans
-l’exécution de leurs tâches ;
-e) il contrôle l’exécution des tâches de protection des biens culturels par
-les communes et les groupements de communes.
-2 Le Service des biens culturels peut requérir le concours du Service des
-affaires militaires et de la protection de la population pour l’exécution de
-certaines de ses attributions.
 CHAPITRE IV
 Obligation d’avis (art. 34 LPBC)
 Art. 34
 Procédure
-1 Le service compétent qui doit être informé en cas de découverte d’un
-bien culturel est le Service des biens culturels.
+1 Le service compétent qui doit être informé en cas de découverte d’un bien
+culturel est le Service des biens culturels.
 2 Si le bien culturel découvert présente des caractéristiques archéologiques,
 le Service archéologique est également avisé.
 3 Le Service des biens culturels ou le Service archéologique procède à une
@@ -494,9 +530,9 @@ Fouilles archéologiques (art. 37 à 43 LPBC)
 Art. 35
 Notion
 Par fouilles archéologiques (ci-après : fouilles) on entend les fouilles
-d’urgence, les fouilles scientifiques programmées, les analyses de
-bâtiment, d’urgence ou programmées, et les relevés archéologiques ou
-autres opérations semblables.
+d’urgence, les fouilles scientifiques programmées, les analyses de bâtiment,
+d’urgence ou programmées, et les relevés archéologiques ou autres
+opérations semblables.
 2 Les fouilles sont effectuées dans le sol. En cas de nécessité, elles peuvent
 l’être dans un bâtiment ; dans ce cas, le Service archéologique et le Service
 des biens culturels collaborent.
@@ -510,28 +546,33 @@ Compétence
 2 Cette compétence peut être déléguée au Service archéologique pour les
 
 sondages et analyses d’urgence ainsi que pour les relevés.
-11
-
-Protection des biens culturels – R
-
-482.11
-
 3 Le Service archéologique est compétent pour décider de l’exécution des
 
 travaux préliminaires nécessaires.
-4 Les fouilles sont effectuées par le Service archéologique, sous réserve
+4 Les fouilles sont effectuées par le Service archéologique, sous réserve des
 
-des articles 45 et 46 du présent règlement.
+articles 45 et 46 du présent règlement.
 Art. 37
+
 Consultation et information
+
+1
+
 Hormis les cas urgents, les propriétaires et les autres personnes
 intéressées sont consultés sur le début des travaux de fouilles.
 2 La commune, le propriétaire et les voisins touchés par les fouilles sont
 informés du début des travaux.
-1
+
+11
+
+Protection des biens culturels – R
 
 Art. 38
+
+482.11
+
 Forme de la décision
+
 La décision relative aux fouilles peut revêtir la forme :
 a) d’une clause affectant le permis de construire qui réserve expressément
 les fouilles ;
@@ -563,14 +604,7 @@ b) l’éventualité des fouilles n’a pas été réservée dans le cadre de la
 procédure du permis de construire ;
 c) les fouilles sont programmées et décidées en application de l’article 38
 al. 2 LPBC.
-12
-
-Protection des biens culturels – R
-
-482.11
-
 2 Le contrat définit les engagements réciproques de l’Etat et du propriétaire
-
 concerné. Il indique en particulier le déroulement et la durée présumée des
 fouilles et fixe, s’il y a lieu, le montant de l’indemnité ou en détermine le
 mode de calcul.
@@ -585,16 +619,27 @@ Prospection
 des tiers, notamment au moyen d’appareils détecteurs d’objets, en
 particulier de métaux, sont soumises à l’autorisation du Service
 archéologique.
+12
+
+Protection des biens culturels – R
+
+482.11
+
 2 L’autorisation peut être assortie de conditions et de charges nécessaires à
+
 la protection du site.
 Art. 42
 
 Propriété des objets mis au jour
 a) Meubles
-Les objets archéologiques, par nature mobiliers, qui sont mis au jour lors
-de fouilles deviennent la propriété de l’Etat et sont protégés.
+Les objets archéologiques, par nature mobiliers, qui sont mis au jour lors de
+fouilles deviennent la propriété de l’Etat et sont protégés.
 Art. 43
+
 b) Immeubles
+
+1
+
 Les objets archéologiques, par nature immobiliers, appartiennent au
 propriétaire du fonds sur lequel ils ont été mis au jour, sauf s’ils doivent
 être déplacés en vue de leur protection. Le cas échéant, l’article 42 est
@@ -603,8 +648,6 @@ applicable.
 archéologique.
 3 Elle prend les mesures nécessaires à la protection des objets laissés sur
 place pour y être conservés.
-1
-
 Art. 44
 
 Autorisation à des tiers
@@ -614,16 +657,9 @@ adressée au Service archéologique, accompagnée du programme détaillé
 des fouilles projetées, du budget et du plan de financement.
 2 Le Service archéologique préavise la demande à l’intention de la
 Direction.
-
-13
-
-Protection des biens culturels – R
-
-482.11
-
 Art. 45
 b) Compétence
-1 La Direction peut autoriser des tiers à effectuer des fouilles aux
+La Direction peut autoriser des tiers à effectuer des fouilles aux
 conditions suivantes :
 a) le requérant dispose des capacités professionnelles et des aptitudes
 nécessaires ;
@@ -632,15 +668,26 @@ c) son programme de fouilles est approuvé par le Service archéologique ;
 d) il est en mesure d’assurer le financement des fouilles, sous réserve de
 l’article 46 du présent règlement.
 2 La Direction détermine les charges liées à l’octroi de l’autorisation.
-Art. 46
-c) Subvention
-Une subvention peut être octroyée aux tiers autorisés à effectuer des
-fouilles, si celles-ci revêtent un intérêt public important.
-2 La subvention ne peut excéder 20 % du coût des travaux.
-3 La Direction fixe le montant de la subvention, jusqu’à concurrence de la
-somme de 10 000 francs. Au-delà, le Conseil d’Etat décide.
 1
 
+Art. 46
+
+c) Subvention
+
+1
+
+Une subvention peut être octroyée aux tiers autorisés à effectuer des
+fouilles, si celles-ci revêtent un intérêt public important.
+13
+
+Protection des biens culturels – R
+
+482.11
+
+2 La subvention ne peut excéder 20 % du coût des travaux.
+3 La Direction fixe le montant de la subvention, jusqu’à concurrence de la
+
+somme de 10 000 francs. Au-delà, le Conseil d’Etat décide.
 CHAPITRE VI
 Recensement et inventaire
 1. Recensement (art. 44 à 47 LPBC)
@@ -655,26 +702,21 @@ en établissant une documentation sur les biens culturels énoncés à l’artic
 culturel, sur l’état de sa conservation et, de plus, pour les immeubles, sur
 leur implantation dans le site.
 Art. 48
+
 b) Valeur de l’objet
-La valeur de l’objet comme bien culturel est évaluée selon l’échelle
-suivante :
 
 1
 
-14
-
-Protection des biens culturels – R
-
-482.11
-
+La valeur de l’objet comme bien culturel est évaluée selon l’échelle
+suivante :
 A = Haute qualité : objet particulièrement représentatif, rare ou
 d’exécution très soignée, dont la substance d’origine est conservée.
 B = Bonne qualité : objet représentatif ou d’exécution soignée, dont la
 structure d’origine ou les éléments essentiels sont conservés.
 C = Qualité moyenne : objet représentatif par certains éléments
 essentiels dont la substance est conservée.
-2 En référence aux critères de qualification retenus par la Confédération,
-les immeubles recensés portent en outre la mention :
+2 En référence aux critères de qualification retenus par la Confédération, les
+immeubles recensés portent en outre la mention :
 a) d’importance nationale,
 b) d’importance régionale ou
 c) d’importance locale.
@@ -683,11 +725,24 @@ c) État de conservation
 L’état de conservation de l’objet est évalué selon l’échelle suivante :
 1 = objet bien conservé ou restauré selon les règles de l’art ;
 2 = objet partiellement conservé ou dont la restauration est aisée ;
-3 = objet menacé de dégradation ou déprécié par une restauration ou
+
+14
+
+Protection des biens culturels – R
+
+3
+4
+
+482.11
+
+= objet menacé de dégradation ou déprécié par une restauration ou
 une rénovation ;
-4 = objet en état de ruine ou gravement dégradé.
+= objet en état de ruine ou gravement dégradé.
+
 Art. 50
+
 Meubles
+
 Des recensements particuliers sont établis notamment :
 a) pour les biens culturels appartenant à l’Etat ;
 b) pour les biens culturels appartenant aux personnes morales de droit
@@ -695,45 +750,52 @@ public et de droit public canonique ;
 c) pour les biens culturels appartenant à des particuliers ;
 d) pour les biens culturels archéologiques.
 Art. 51
+
 Immeubles
+
 Des recensements particuliers sont établis notamment :
 a) pour les édifices religieux ;
 b) pour les maisons bourgeoises, les châteaux et les maisons de
 campagne ;
 c) pour les maisons rurales ;
 d) pour les chalets d’alpage ;
+e) pour les constructions et ensembles de constructions contemporaines de
+qualité ;
+f) pour les bourgs et les villes historiques ;
+g) pour les ruines et les sites archéologiques.
+Art. 52
+
+Consultation des recensements
+
+1
+
+Le relevé descriptif des biens culturels recensés ainsi que la
+documentation y relative peuvent être consultés par les propriétaires
+concernés et par toute personne qui peut se prévaloir d’un intérêt justifié.
+2 Les communes sont informées du relevé descriptif des biens culturels
+recensés qui se trouvent sur leur territoire.
+Art. 53
+
+Participation aux coûts du recensement
+
+La Direction émet des directives concernant la participation des personnes
+morales de droit public, y compris les personnes morales de droit
+canonique, aux coûts du recensement des objets dont elles sont
+propriétaires.
+
 15
 
 Protection des biens culturels – R
 
 482.11
 
-e) pour les constructions et ensembles de constructions contemporaines
-de qualité ;
-f) pour les bourgs et les villes historiques ;
-g) pour les ruines et les sites archéologiques.
-Art. 52
-Consultation des recensements
-1 Le relevé descriptif des biens culturels recensés ainsi que la
-documentation y relative peuvent être consultés par les propriétaires
-concernés et par toute personne qui peut se prévaloir d’un intérêt justifié.
-2 Les communes sont informées du relevé descriptif des biens culturels
-recensés qui se trouvent sur leur territoire.
-Art. 53
-Participation aux coûts du recensement
-La Direction émet des directives concernant la participation des personnes
-morales de droit public, y compris les personnes morales de droit
-canonique, aux coûts du recensement des objets dont elles sont
-propriétaires.
 2. Inventaire (art. 48 LPBC)
 Art. 54
-Il est tenu des inventaires distincts pour les immeubles et pour les
+1 Il est tenu des inventaires distincts pour les immeubles et pour les
 meubles protégés.
 2 La Direction peut décider d’établir des inventaires particuliers pour des
 catégories spéciales de biens culturels protégés.
 3 L’inventaire peut faire l’objet d’une publication.
-1
-
 CHAPITRE VII
 Organisation
 1. Les Services de la Direction (art. 55 al. 1 LPBC)
@@ -742,19 +804,16 @@ Principe
 Pour l’exercice de ses attributions en matière de protection des biens
 culturels, la Direction dispose du Service des biens culturels et du Service
 archéologique.
-
-16
-
-Protection des biens culturels – R
-
-482.11
-
 Art. 56
+
 Service des biens culturels
+
 1 Le conservateur des biens culturels assume la direction administrative et
+
 scientifique du Service des biens culturels.
 2 Il est engagé par la Direction, à laquelle il est subordonné.
 3 Le Service des biens culturels exerce les attributions suivantes :
+
 a) il collabore avec les communes dans l’exercice de leurs tâches en
 matière de protection des biens culturels, notamment dans l’élaboration
 de leur plan d’aménagement local et de ses révisions et dans la
@@ -768,6 +827,13 @@ spécialistes sur les modes et les techniques de conservation et de
 restauration des biens culturels ;
 e) il veille, en accord avec l’autorité compétente, au respect des devoirs
 incombant aux propriétaires de biens culturels protégés ;
+
+16
+
+Protection des biens culturels – R
+
+482.11
+
 f) il élabore, à l’intention de la Commission, le recensement des biens
 culturels et l’inventaire des biens culturels protégés, à l’exception de
 ceux qui relèvent du Service archéologique et des institutions
@@ -783,27 +849,16 @@ j) il effectue toute autre tâche qui lui est attribuée par la Direction et
 exerce les autres attributions qui lui sont dévolues par la législation
 relative à la protection des biens culturels.
 Art. 57
-
 Service archéologique
-
 1 L’archéologue cantonal assume la direction administrative et scientifique
-
 du Service archéologique.
 2 Il est engagé par la Direction, à laquelle il est subordonné.
-
-17
-
-Protection des biens culturels – R
-
-482.11
-
 3 Le Service archéologique exerce les attributions suivantes :
-
 a) il effectue des fouilles par ses propres moyens ou en recourant à des
 entreprises spécialisées et établit pour chacune d’elles un rapport
 circonstancié ;
-b) il identifie les objets mis au jour et prend les mesures requises pour
-leur conservation ;
+b) il identifie les objets mis au jour et prend les mesures requises pour leur
+conservation ;
 c) il effectue des recherches scientifiques sur le patrimoine archéologique
 cantonal et élabore des documentations et des publications ;
 d) il collabore avec les propriétaires et les communes dans l’exercice de
@@ -816,6 +871,13 @@ f) il élabore, à l’intention de la Commission, le recensement des biens
 archéologiques, mobiliers et immobiliers, et l’inventaire des biens
 archéologiques protégés, notamment l’inventaire des sites
 archéologiques ;
+
+17
+
+Protection des biens culturels – R
+
+482.11
+
 g) il propose à la Direction des mesures de protection provisoires, au sens
 des articles 35 LPBC et 76 LATeC ;
 h) il examine et prépare les dossiers relatifs aux biens culturels
@@ -826,24 +888,24 @@ exerce les autres attributions qui lui sont dévolues par la législation
 relative à la protection des biens culturels.
 2. La Commission des biens culturels
 Art. 58
+
 Composition
+
 1 La Commission doit comprendre :
-a) un représentant des propriétaires des biens culturels protégés ;
-b) trois représentants des communes ;
-c) un représentant des paroisses ;
-d) trois représentants de sociétés ou d’associations fribourgeoises de
+
+a)
+b)
+c)
+d)
+
+un représentant des propriétaires des biens culturels protégés ;
+trois représentants des communes ;
+un représentant des paroisses ;
+trois représentants de sociétés ou d’associations fribourgeoises de
 protection des biens culturels, dont un est architecte ;
-
-18
-
-Protection des biens culturels – R
-
-482.11
-
 e) un représentant des professionnels de l’urbanisme et de l’architecture ;
 f) un historien de l’art ou un restaurateur d’art.
-2 La Commission comprend en outre deux représentants de l’Etat, à
-savoir :
+2 La Commission comprend en outre deux représentants de l’Etat, à savoir :
 a) l’architecte cantonal ;
 b) l’archéologue cantonal.
 2bis Le conservateur des biens culturels assiste aux séances avec voix
@@ -855,19 +917,29 @@ constructions et de l’aménagement participent aux séances avec voix
 consultative. Au besoin, le collaborateur qui a traité l’affaire peut être
 appelé à la présenter ou à répondre à des questions en séance.
 Art. 59
+
 Attributions
-En plus des compétences données en matière d’aménagement du
-territoire et des constructions, la Commission arrête et tient régulièrement
-à jour le recensement des biens culturels.
-2 La Commission est consultée par la Direction sur toute question
-importante en relation avec les activités du Service des biens culturels et
-du Service archéologique ; elle donne son préavis sur les objets suivants :
+
+1 En plus des compétences données en matière d’aménagement du territoire
+
+et des constructions, la Commission arrête et tient régulièrement à jour le
+recensement des biens culturels.
+
+18
+
+Protection des biens culturels – R
+
+482.11
+
+2
+
+La Commission est consultée par la Direction sur toute question
+importante en relation avec les activités du Service des biens culturels et du
+Service archéologique ; elle donne son préavis sur les objets suivants :
 a) les décisions relatives à l’octroi d’aides financières ;
 b) les autorisations d’aliéner les biens culturels meubles appartenant aux
 personnes morales de droit public, y compris les personnes morales de
 droit canonique.
-1
-
 Art. 60
 
 Fonctionnement
@@ -875,22 +947,12 @@ Fonctionnement
 1 La Commission se réunit au moins deux fois par an et aussi souvent que
 
 son président l’estime nécessaire. Elle doit être convoquée si cinq de ses
-membres en font la demande ou si le conseiller d’Etat-Directeur le
-requiert.
+membres en font la demande ou si le conseiller d’Etat-Directeur le requiert.
 2 Elle ne peut prendre de décisions que si la majorité de ses membres sont
 présents. Les décisions sont consignées dans un procès-verbal.
 3 Elle prend ses décisions à la majorité des membres présents. En cas
 d’égalité des voix, le président départage.
-
-19
-
-Protection des biens culturels – R
-
-482.11
-
-4
-
-La Commission peut, avec l’accord de la Direction, consulter un ou
+4 La Commission peut, avec l’accord de la Direction, consulter un ou
 plusieurs experts. La Direction décide, d’entente avec la Direction des
 finances, de la rétribution de l’expert et en fixe le montant.
 Art. 61
@@ -901,44 +963,45 @@ Bureau
 
 membres de la Commission, dont au moins :
 a) un représentant des communes ;
-b) un représentant d’une société ou association fribourgeoise de
-protection des biens culturels.
+b) un représentant d’une société ou association fribourgeoise de protection
+des biens culturels.
 1bis Le conservateur des biens culturels assiste aux séances avec voix
 consultative.
 2 Au besoin, le représentant de la Direction et l’archéologue cantonal
 assistent aux séances avec voix consultative.
 3 Le bureau prépare les travaux de la Commission et traite, sur délégation
 de compétence, les objets d’importance secondaire ou urgents.
-4
-Lorsque l’appréciation de l’intérêt historique, esthétique ou
-archéologique s’avère délicate ou lorsque l’objet pose une question de
-principe, le bureau transmet le dossier à la Commission qui décide.
+4 Lorsque l’appréciation de l’intérêt historique, esthétique ou archéologique
+s’avère délicate ou lorsque l’objet pose une question de principe, le bureau
+transmet le dossier à la Commission qui décide.
+
+19
+
+Protection des biens culturels – R
+
+482.11
+
 3. La sous-commission des biens culturels mobiliers (art. 57 al. 3 LPBC)
 Art. 62
 Institution
 Il est institué une sous-commission des biens culturels mobiliers (ci-après :
 la sous-commission).
 Art. 63
+
 Composition
+
+1
+
 La sous-commission est composée d’un président et de quatre autres
 membres nommés par le Conseil d’Etat.
 2 Elle comprend quatre membres de la Commission, dont au moins :
-a) un représentant d’une société ou association fribourgeoise de
-protection des biens culturels ;
+a) un représentant d’une société ou association fribourgeoise de protection
+des biens culturels ;
 b) un représentant des paroisses ;
 c) un historien de l’art ou un restaurateur d’art.
 2bis Le conservateur des biens culturels assiste aux séances avec voix
 consultative.
-1
-
-20
-
-Protection des biens culturels – R
-
-482.11
-
 3 Au besoin, l’archéologue cantonal, le responsable du patrimoine religieux
-
 ou du patrimoine artistique participent aux séances avec voix consultative.
 Art. 64
 
@@ -947,8 +1010,8 @@ Attributions
 1 La sous-commission préavise à l’intention de la Direction :
 
 a) la mise sous protection des biens culturels meubles ;
-b) les aliénations des biens culturels meubles par des personnes morales
-de droit public ;
+b) les aliénations des biens culturels meubles par des personnes morales de
+droit public ;
 c) le droit de préemption des biens culturels meubles protégés ;
 d) le contrôle de la restauration et du commerce des biens culturels
 meubles protégés.
@@ -964,12 +1027,22 @@ nécessaire. Elle doit être convoquée si deux de ses membres en font la
 demande.
 2 Pour le reste, l’article 60 al. 2 à 4 du présent règlement est applicable par
 analogie.
+
+20
+
+Protection des biens culturels – R
+
+482.11
+
 3 Les collaborateurs de l’Etat ne sont pas indemnisés pour leur activité au
+
 sein de la sous-commission.
 CHAPITRE VIII
 Dispositions transitoires et finales
 Art. 66
+
 Modification du RELATeC
+
 Le règlement du 18 décembre 1984 d’exécution de la loi du 9 mai 1983 sur
 l’aménagement du territoire et les constructions (RSF 710.11) est modifié
 comme il suit :
@@ -978,15 +1051,9 @@ Art. 67
 
 Modification de l’arrêté instituant une Commission de
 l’inventaire du patrimoine artistique
-L’arrêté du 20 décembre 1983 instituant une Commission de l’inventaire
-du patrimoine artistique (RSF 482.42) est modifié comme il suit :
+L’arrêté du 20 décembre 1983 instituant une Commission de l’inventaire du
+patrimoine artistique (RSF 482.42) est modifié comme il suit :
 ...
-21
-
-Protection des biens culturels – R
-
-482.11
-
 Art. 68
 
 Modification de l’arrêté relatif à la conservation du patrimoine
@@ -1002,7 +1069,9 @@ L’arrêté du 22 décembre 1987 instituant une Commission de l’inventaire
 des chalets d’alpage (RSF 482.44) est modifié comme il suit :
 ...
 Art. 70
+
 Abrogations
+
 Sont abrogés :
 a) le règlement du 26 novembre 1971 concernant la conservation des
 monuments historiques et édifices publics, la protection des sites
@@ -1010,14 +1079,21 @@ archéologiques et le subventionnement des restaurations d’immeubles
 anciens (RSF 482.11) ;
 b) l’arrêté du 27 mars 1973 concernant la mise sous protection des
 châteaux baillivaux et maisons bourgeoises (RSF 482.17) ;
+
+21
+
+Protection des biens culturels – R
+
+482.11
+
 c) l’arrêté du 18 janvier 1993 concernant les mesures d’économies
 touchant les subventions en matière de protection des monuments
 historiques (RSF 482.12).
 Art. 71
-...
 
 Droit transitoire
 
+...
 Art. 72
 
 Entrée en vigueur
@@ -1028,9 +1104,3 @@ Entrée en vigueur
 imprimé en livrets.
 
 22
-
-Protection des biens culturels – R
-
-482.11
-
-23
