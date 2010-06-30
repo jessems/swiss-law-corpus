@@ -1,142 +1,132 @@
 ---
 jurisdiction: "BE"
 number: "326.111"
-title: "Einführungsverordnung zum Bundesgesetz vom 4. Oktober 1991 über die Hilfe an Opfer von Straftaten"
+title: "Kantonale Opferhilfeverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/119432/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/119434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21649"
 format: "pdf"
 ---
 
 326.111
-13. Januar 1993
+28. April 2010
 
-Einführungsverordnung
-zum Bundesgesetz vom 4. Oktober 1991 über die Hilfe an Opfer von
-Straftaten
+Kantonale Opferhilfeverordnung (KOHV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf die Artikel 3, 16 und 17 des Bundesgesetzes vom 4. Oktober 1991 über die Hilfe an Opfer von
-Straftaten (Opferhilfegesetz) [SR 312.5]
-auf Antrag der Gesundheits- und Fürsorgedirektion und der Justizdirektion,
+gestützt auf Artikel 7 Absatz 3 und Artikel 8 Absatz 3 des Einführungsgesetzes vom 2. September 2009
+zum Bundesgesetz über die Hilfe an Opfer von Straftaten (EG OHG [BSG 326.1]),
+auf Antrag der Gesundheits- und Fürsorgedirektion,
 beschliesst:
-I. Beratung der Opfer von Straftaten
+1. Allgemeine Bestimmungen
 Art. 1
-Beratungsstellen
-Die Beratung und die Hilfeleistung zugunsten der Opfer von Straftaten im Sinne des Opferhilfegesetzes
-obliegt den anerkannten Beratungsstellen von Gemeinden und privaten Organisationen.
+Formulare
+Für die Gesuchseinreichung sind die entsprechenden Formulare der Gesundheits- und Fürsorgedirektion
+zu verwenden.
 Art. 2
-Anerkennung
-1 Die Gesundheits- und Fürsorgedirektion kann Beratungsstellen anerkennen, die folgende
+Kostengutsprache
+Für Leistungen der Soforthilfe und für Kostenbeiträge für längerfristige Hilfe Dritter können auf Gesuch hin
+Kostengutsprachen erteilt werden.
+2. Soforthilfe
+Art. 3
+1 Die Soforthilfe umfasst in der Regel höchstens die Kosten für
 
-Voraussetzungen erfüllen:
 a
 
-genügende fachliche Ausbildung der in der Beratung tätigen Personen;
+21 Tage Notunterkunft,
 
 b
 
-eine der Aufgabe entsprechende Organisation.
+21 Tage Überbrückungsgeld,
 
-2 Fallen die Voraussetzungen für eine Anerkennung nachträglich weg, ist diese zu widerrufen.
+c
 
-Art. 3
-Kostentragung
-1 Die anerkannten Beratungsstellen gelten als besondere Wohlfahrts- und Fürsorgeeinrichtungen gemäss
+4 Stunden juristische Hilfe,
 
-Gesetz vom 3. 12. 1961 über das Fürsorgewesen [Aufgehoben durch Sozialhilfegesetz vom 11. 6. 2001; BSG
-860.1]
-2 Die Aufwendungen der anerkannten Beratungsstellen werden vom Kanton im Rahmen der Anerkennung
+d
 
-übernommen. Der Kanton kann dabei den Grad der Kostenbeteiligung berücksichtigen und ihnen
-Vorschüsse ausrichten.
-3 Die Aufwendungen des Kantons für die Beratungsstellen unterliegen der Lastenverteilung gemäss
+10 Stunden psychologische Hilfe,
 
-Gesetz vom 3. Dezember 1961 über das Fürsorgewesen [Aufgehoben durch Sozialhilfegesetz vom 11. 6.
-2001; BSG 860.1].
+e
+
+medizinische sowie weitere soziale und materielle Hilfe in der Höhe von je 1200 Franken.
+
+2 Die Bemessung der Soforthilfe richtet sich nach den Bestimmungen über die Kostenbeiträge für
+
+längerfristige Hilfe Dritter.
+3 Über Beträge, welche die Höchstwerte gemäss Absatz 1 übersteigen, legen die Beratungsstellen
+
+gesondert Rechenschaft ab.
+3. Kostenbeiträge für längerfristige Hilfe Dritter
 Art. 4
-Aufsicht und Ausbildung
-1 Die anerkannten Beratungsstellen unterstehen der Aufsicht der Gesundheits- und Fürsorgedirektion. Sie
+Juristische Hilfe
+1 Eine Kostengutsprache wird in der Regel für höchstens 15 Stunden juristische Hilfe für Abklärungen pro
 
-erteilen ihr die für eine sachgerechte Aufsicht erforderlichen Auskünfte und gewähren ihr Einsicht in die
-Buchhaltung.
-2 Die Gesundheits- und Fürsorgedirektion kann die Aus- und Weiterbildung des Personals der
+Rechtsgebiet oder für Verfahren pro Instanz erteilt.
+2 Es können weitere Kostengutsprachen erteilt werden.
+3 Der Stundenansatz beträgt höchstens 230 Franken zuzüglich Auslagen und Mehrwertsteuer.
+4 Im Genugtuungs- und Entschädigungsverfahren beträgt die Pauschale für die Parteikosten 500 bis 800
 
-Beratungsstellen mit Beiträgen unterstützen.
-3 Die Aufwendungen des Kantons für die Aus- und Weiterbildung unterliegen der Lastenverteilung
-
-gemäss Gesetz vom 3. Dezember 1961 über das Fürsorgewesen [Aufgehoben durch Sozialhilfegesetz vom
-11. 6. 2001; BSG 860.1].
+Franken. Übersteigt der Aufwand diese Pauschale, so können die Kosten gemäss dem Ansatz nach
+Absatz 3 unter Berücksichtigung der anrechenbaren Einnahmen der anspruchsberechtigten Person
+übernommen werden.
 Art. 5
+Psychologische Hilfe
 
-Hilfeleistung
-1 Die vom Opfer einer Straftat angesprochene Beratungsstelle ist zur Beratung verpflichtet.
-2 Sie kann das Opfer einer Straftat, das ihre Hilfe in Anspruch nehmen will, an eine andere anerkannte
+1. Leistungserbringer und Bemessung
+1 Kostenbeiträge können geleistet werden für psychologische Hilfe bei
 
-Beratungsstelle verweisen, wenn dadurch bessere Hilfe geleistet werden kann.
-3 Die Beratungsstellen führen eine Statistik und ein Register über die Personen, die ihre Hilfe in Anspruch
+a
 
-nehmen. Sie haben die Schweigepflicht gemäss Artikel 4 des Opferhilfegesetzes zu beachten.
+einer Fachärztin oder einem Facharzt für Psychiatrie und Psychotherapie,
+
+b
+
+einer Fachärztin oder einem Facharzt für Kinder- und Jugendpsychiatrie und -psychotherapie,
+oder
+
+c
+
+einer Psychotherapeutin oder einem Psychotherapeuten mit einer Berufsausübungsbewilligung
+nach eidgenössischem oder kantonalem Recht.
+
+2 In Abweichung von Absatz 1 können nach Einholung einer Expertise Kostenbeiträge für psychologische
+
+Hilfe bei anderen Therapeutinnen oder Therapeuten geleistet werden.
+3 Jedem Gesuch ist ein aktueller Therapiebericht beizulegen.
+4 Der Stundenansatz einer Therapie gemäss Absatz 1 Buchstabe c und Absatz 2 beträgt höchstens 150
+
+Franken zuzüglich Auslagen und Mehrwertsteuer.
 Art. 6
-Akteneinsicht
-Für das Akteneinsichtsrecht des Opfers gilt Artikel 95 Absatz 2 des Gesetzes vom 20. Mai 1928 über das
-Strafverfahren des Kantons Bern. [Aufgehoben durch G vom 15. 3. 1995 über das Strafverfahren; BSG 321.1]
-II. Entschädigung und Genugtuung
+2. Kostengutsprache
+1 Eine Kostengutsprache wird in der Regel für höchstens 30 Stunden psychologische Hilfe erteilt.
+2 Es kann eine weitere Kostengutsprache für höchstens 30 Stunden erteilt werden.
+3 In Ausnahmefällen können weitere Kostengutsprachen nach Einholung einer Expertenmeinung erteilt
+
+werden.
 Art. 7
-Zuständigkeit
-Die Gesundheits- und Fürsorgedirektion [Fassung vom 22. 10. 2003] setzt die Höhe der Entschädigung und
-Genugtuung auf Gesuch des Opfers fest.
+Materielle Hilfe
+Die Bemessung des Überbrückungsgeldes richtet sich nach dem Kapitel B.2 der Richtlinien für die
+Ausgestaltung und Bemessung der Sozialhilfe der Schweizerischen Konferenz für Sozialhilfe (SKOSRichtlinien) in der gemäss Artikel 8 der Verordnung vom 24. Oktober 2001 über die öffentliche Sozialhilfe
+(Sozialhilfeverordnung, SHV [BSG 860.111]) geltenden Fassung. [Die SKOS-Richtlinien können bei der
+Schweizerischen Konferenz für Sozialhilfe, Monbijoustrasse 22, Postfach, 3000 Bern 14, bezogen werden.]
+
+4. Übergangs- und Schlussbestimmungen
 Art. 8
-Gesuchsverfahren
-1 Die anerkannte Beratungsstelle leitet das Gesuch des Opfers nach einer Prüfung auf Vollständigkeit und
-
-nach allfälligen Ergänzungen unverzüglich an die Gesundheits- und Fürsorgedirektion [Fassung vom 22.
-10. 2003] weiter.
-2 Das Opfer ist verpflichtet, alle zur Beurteilung seines Gesuches erforderlichen Informationen
-
-bekanntzugeben und sämtliche Unterlagen, soweit verfügbar, seinem Gesuch beizulegen.
-3 Im übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21]
-4 Die Gesundheits- und Fürsorgedirektion [Fassung vom 22. 10. 2003] ist befugt, die gerichtlichen Akten
-
-einzusehen.
+Übergangsbestimmung
+Für hängige Gesuche um Kostenbeiträge, die vor dem Inkrafttreten dieser Verordnung eingereicht
+wurden, gilt das bisherige Recht.
 Art. 9
-Vorschuss
-1 Benötigt das Opfer sofortige finanzielle Hilfe oder können die Folgen der Straftat nicht kurzfristig mit
-
-hinreichender Sicherheit festgestellt werden, entscheidet die Gesundheits- und Fürsorgedirektion [Fassung
-vom 22. 10. 2003] innert nützlicher Frist über die Ausrichtung eines Vorschusses.
-2 Wird das Entschädigungsgesuch abgelehnt oder übersteigt der Vorschuss die Entschädigung, verfügt
-
-die Gesundheits- und Fürsorgedirektion [Fassung vom 22. 10. 2003] die Rückerstattung.
-3 Die Gesundheits- und Fürsorgedirektion [Fassung vom 22. 10. 2003] kann auf die Rückerstattung
-
-verzichten, wenn dies das Opfer in eine schwierige Lage bringen würde.
+Aufhebung eines Erlasses
+Die Einführungsverordnung vom 13. Januar 1993 zum Bundesgesetz vom 4. Oktober 1991 über die Hilfe
+an Opfer von Straftaten (BSG 326.111) wird aufgehoben.
 Art. 10
-Beschwerde
-1 Verfügungen der Gesundheits- und Fürsorgedirektion [Fassung vom 22. 10. 2003] können mit
-
-Beschwerde beim Verwaltungsgericht angefochten werden.
-2 Das Verwaltungs- und Verwaltungsjustizverfahren ist rasch durchzuführen. Es ist kostenlos.
-
-Art. 11
-Ansprüche gegenüber der Täterschaft
-1 Wird eine Entschädigung oder Genugtuung geleistet, macht die Gesundheits- und Fürsorgedirektion
-
-[Fassung vom 22. 10. 2003] die Ansprüche des Kantons gegenüber der Täterschaft geltend.
-2 Wird dadurch die Wiedereingliederung der Täterschaft gefährdet, kann die Gesundheits- und
-
-Fürsorgedirektion [Fassung vom 22. 10. 2003] auf die Geltendmachung verzichten.
-III. Inkrafttreten
-
-Art. 12
-Diese Verordnung tritt rückwirkend auf den 1. Januar 1993 in Kraft.
-Bern, 13. Januar 1993
+Inkrafttreten
+Diese Verordnung tritt am 1. Juli 2010 in Kraft.
+Bern, 28. April 2010
 Im Namen des Regierungsrates
-Der Präsident: Widmer
+Der Präsident: Käser
 Der Staatsschreiber: Nuspliger
 Anhang
-Änderung
-10.11.1993 EV
-GS 1993/682, in Kraft am 1. 1. 1994
-22.10.2003 EV
-BAG 03–94, in Kraft am 1. 1. 2004
+28.4.2010 V
+BAG 10–39, in Kraft am 1. 7. 2010
