@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.150"
 title: "Beschluss betreffend die definitive Überführung von Dienststellen in die Wirkungsorientierte Verwaltungsführung sowie die Rückführung von Dienststellen in das konventionelle System"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/70656/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/70660/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13997"
 format: "pdf"
 ---
@@ -31,7 +31,6 @@ werden ab dem Jahr 2011 Leistungsaufträge und Globalbudgets
 gemäss Art. 31a des Finanzhaushaltsgesetzes bewilligt:
 – Schulzahnklinik
 – KSD Datenverarbeitung
-– Berufsbildung
 – Berufs-, Studien- und Laufbahnberatung
 – Kantonsforstamt
 – Strassenverkehrs- und Schifffahrtsamt
@@ -60,21 +59,32 @@ dem konventionellen System in der Staatsrechnung geführt:
 – Drucksachen- und Materialzentrale/Lehrmittelverlag
 
 III.
-Das Amt für Lebensmittelkontrolle und Umweltschutz wird bis auf
-weiteres als WoV-Versuchsbetrieb weitergeführt und als Spezialverwaltung in der Staatsrechnung aufgeführt.
+4)
+
+Das Interkantonale Labor
+wird bis auf weiteres als WoVVersuchsbetrieb weitergeführt und als Spezialverwaltung in der
+Staatsrechnung aufgeführt.
 
 IV.
-1
-Dieser Beschluss ersetzt die Beschlüsse des Grossen Rates vom
-2. Dezember 1996 und 8. Dezember 1997 betreffend Globalbudgets und tritt zusammen mit der Änderung des Finanzhaushaltsgesetzes vom 17. August 2009 in Kraft 2).
+1 Dieser Beschluss ersetzt die Beschlüsse des Grossen Rates vom
+2. Dezember 1996 und 8. Dezember 1997 betreffend Globalbudgets und tritt zusammen mit der Änderung des Finanzhaushaltsge2)
+setzes vom 17. August 2009 in Kraft .
+3)
 2
-Er ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
+Er ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
-1) SHR 611.100.
-2) In Kraft getreten am 1. April 2010 (Amtsblatt 2010, S. 462).
-3) Amtsblatt 2010, S. 465.
+1)
+2)
+3)
+4)
 
 2
+
+SHR 611.100.
+In Kraft getreten am 1. April 2010 (Amtsblatt 2010, S. 462).
+Amtsblatt 2010, S. 465.
+Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
+2010 (Amtsblatt 2010, S. 726).
 
 Schaffhauser Rechtsbuch 1997
