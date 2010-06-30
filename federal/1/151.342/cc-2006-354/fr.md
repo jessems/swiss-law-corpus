@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/354"
 title: "Ordonnance du DETEC du 22 mai 2006 concernant les exigences techniques sur les aménagements visant à assurer l'accès des personnes handicapées aux transports publics (OETHand)"
 short: "OETHand"
 lang: "fr"
-version: "2006-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/354/20060702/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-354-20060702-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/354/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-354-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ concernant les exigences techniques sur les aménagements
 visant à assurer l’accès des personnes handicapées
 aux transports publics
 (OETHand)
-du 22 mai 2006 (Etat le 20 juin 2006)
+du 22 mai 2006 (Etat le 1er juillet 2010)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
 vu l’art. 8 de l’ordonnance du 12 novembre 2003 sur les aménagements
-visant à assurer l’accès des personnes handicapées aux transports publics
-(OTHand)1,
+visant à assurer l’accès des personnes handicapées aux transports publics1,
 arrête:
 
 Section 1
@@ -30,10 +29,9 @@ Section 1
 Objet
 
 Art. 1
-1 La
+1 La présente ordonnance réglemente les exigences techniques sur les aménagements
 
-présente ordonnance réglemente les exigences techniques sur les l’aménagements visant à assurer l’accès des personnes handicapées aux installations et aux
-véhicules:
+visant à assurer l’accès des personnes handicapées aux installations et aux véhicules:
 a.
 
 des transports publics en général;
@@ -69,23 +67,21 @@ Art. 2
 
 Constructions, installations et véhicules
 
-1 La norme SN 521 500 «Construction adaptée aux personnes handicapées», édition
+1 La norme SN 521 500/SIA 500 «Constructions sans obstacles», édition de 20093,
 
-de 1988, accompagnée du guide ad hoc3 de l’édition de 1993, est déterminante pour
-les exigences générales auxquelles doivent satisfaire les constructions, les installations et les véhicules.
+est déterminante pour les exigences générales auxquelles doivent satisfaire les
+constructions, les installations et les véhicules.4
 2 Les exigences concernant le transport par voie ferrée, par tramways et par bateau
 
 qui s’écartent de cette norme ou qui vont au-delà de celle-ci sont fixées de manière
 exhaustive dans les actes normatifs suivants:
 a.
 
-dispositions d’exécution du 2 juillet 2006 de l’ordonnance sur les chemins
-de fer (DE-OCF)4;
+dispositions d’exécution du 15 décembre 1983 de l’ordonnance sur les chemins de fer5;
 
 b.
 
-art. 6, al. 2 de l’ordonnance du 14 mars 1994 sur la construction et l’exploitation des bateaux et des installations des entreprises publiques de navigation
-(ordonnance sur la construction des bateaux, OCB)5.
+art. 6, al. 2 de l’ordonnance du 14 mars 1994 sur la construction et l’exploitation des bateaux et des installations des entreprises publiques de navigation6.
 
 Art. 3
 
@@ -94,7 +90,7 @@ Places de parc pour les handicapés moteurs
 1 Si des places de parc sont disponibles aux points d’arrêt pour les voitures de tou-
 
 risme, des places de parc pour handicapés moteurs doivent être aménagées conformément à l’art. 65, al. 5, de l’ordonnance du 5 septembre 1979 sur les règles de la
-signalisation routière6. Le nombre des places de parcs pour les handicapés moteurs
+signalisation routière7. Le nombre des places de parcs pour les handicapés moteurs
 est:
 a.
 
@@ -124,11 +120,14 @@ mité de l’accès principal au point d’arrêt.
 4
 5
 6
+7
 
 2
 
 Cette norme peut être obtenue auprès de l’Association suisse de normalisation,
-Bürglistrasse 29, 8400 Winterthour.
+Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+Nouvelle teneur selon le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
 RS 742.141.11
 RS 747.201.7
 RS 741.21
@@ -164,9 +163,9 @@ Informations acoustiques
 malentendants; il faut notamment veiller à garantir une sonorisation appropriée des
 espaces destinés aux voyageurs. Si nécessaire, elles doivent être répétées ou pouvoir
 l’être sur appel.
-2 Pour chaque installation de guichets, il y a lieu d’équiper un guichet d’un ampli-
+2 Pour chaque installation de guichets munie de dispositifs d’intercommunication, il
 
-ficateur à induction pour malentendants et de le signaliser de manière adéquate.
+y a lieu d’équiper au moins un guichet d’un amplificateur à induction pour malentendants et de le signaliser de manière adéquate. 8
 3 Les informations des affichages généraux doivent remplir, si la chose est techni-
 
 quement possible, les conditions nécessaires afin d’être accessibles par voie acoustique.
@@ -180,17 +179,19 @@ sements ni d’autres phénomènes ayant un effet perturbateur pour les malvoyan
 2 Les informations optiques doivent être écrites en caractères adaptés aux besoins
 
 des malvoyants, en majuscules et en minuscules, avec des jambages, mais sans
-empattements. Les caractères doivent présenter une valeur de contraste d’au moins
-0,7 par rapport à l’arrière-plan.
-3 Les horaires et les informations statiques comparables doivent être affichés de
+empattements. Le rapport de proportion entre les minuscules et les majuscules doit,
+suivant les possibilités, être de 5 pour 7. Compte tenu des couvertures et quelles que
+soient les conditions de luminosité, la valeur de contraste des caractères doit être
+d’au moins 0,6 pour les informations statiques et non autolumineuses par rapport à
+l’arrière-plan et d’au moins 0,4 pour les informations autolumineuses. 9
 
-manière que la ligne supérieure ne soit pas à plus de 160 cm du sol. La taille minimale des majuscules doit être de 4 mm (16 points). Il est possible de s’écarter de ces
-valeurs si des écrans sont installés à une distance raisonnable.
-4 En ce qui concerne les autres informations optiques statiques, la taille des majuscu-
+8
+9
 
-les doit être au moins de 25 mm par mètre d’éloignement, les pictogrammes et les
-indications de voies et de secteurs doivent avoir une taille d’au moins 60 mm par
-mètre d’éloignement.
+Nouvelle teneur selon le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
+Nouvelle teneur selon le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
 
 3
 
@@ -198,17 +199,30 @@ mètre d’éloignement.
 
 Droits fondamentaux
 
-5 Pour les informations dynamiques dont on peut s’approcher à n’importe quelle
+3 Les horaires et les informations statiques comparables doivent être affichés de
 
-distance, la taille minimale des caractères minuscules sans jambage doit être de
-10 mm. Pour les informations dynamiques placées au-dessus des têtes, la taille des
-caractères des informations principales doit être d’au moins 35 mm par mètre
-d’éloignement; la taille des caractères peut s’écarter de ces valeurs pour les affichages généraux et les écrans indiquant au moins les dix prochaines liaisons.
-6 Pour les informations dynamiques, il convient d’utiliser des caractères gras; les
+manière que la ligne supérieure ne soit pas à plus de 160 cm du sol. La taille minimale des majuscules doit être de 4 mm (16 points). Il est possible de s’écarter de ces
+valeurs si des écrans sont installés à une distance raisonnable.
+4 En ce qui concerne les autres informations optiques statiques, hormis le nom des
+gares, la taille des majuscules doit être au moins de 25 mm par mètre d’éloignement
+et la taille des pictogrammes et des indications de voies et de secteurs d’au moins
+60 mm en projection verticale sur l’axe optique. En cas de projection non verticale,
+la taille s’agrandit en conséquence. La distance de référence pour la lecture équivaut
+au rapprochement maximal déterminé par un angle de lecture de 45 degrés pour une
+hauteur des yeux de 1,60 m. 10
+5 Pour les informations électroniques dont on peut s’approcher à n’importe quelle
+
+distance, la taille minimale des caractères majuscules des informations principales
+doit être de 14 mm. Si le rapprochement est limité, la taille des caractères des informations principales doit être d’au moins 25 mm par mètre d’éloignement et par
+projection verticale; en cas de projection non verticale, la taille s’agrandit en conséquence. La distance de référence pour la lecture équivaut au rapprochement maximal, déterminé par un angle de lecture de 45 degrés pour une hauteur des yeux de
+1,60 m. La taille des caractères peut s’écarter de ces valeurs pour les affichages
+indiquant au moins les dix prochaines liaisons. 11
+6 Pour les informations électroniques, il convient d’utiliser des caractères gras; les
 
 représentations par points (pixels) doivent se faire, en règle générale, en clair sur
 fond sombre. Lorsqu’il s’agit d’affichages alternants, la durée d’affichage est d’au
-moins 5 secondes pour 30 signes. Il faut éviter les défilements de texte et les caractères rouges.
+moins 3 secondes pour 20 signes au maximum. Il faut éviter les défilements de texte
+et les caractères rouges. 12
 7 Les affichages sur écran situés aux emplacements importants pour l’information
 
 doivent, en règle générale, être installés de manière que la ligne supérieure ne soit
@@ -223,6 +237,25 @@ Informations particulières pour les malvoyants
 dances, il convient de poser sur les mains courantes, aux endroits appropriés pour
 l’orientation, des informations tactiles concernant le numéro du quai ou de la voie ou
 encore les secteurs du quai.
+
+10
+11
+12
+
+4
+
+Nouvelle teneur selon le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
+Nouvelle teneur selon le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
+Nouvelle teneur selon le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
+
+Exigences techniques concernant les aménagements visant à assurer l'accès
+des personnes handicapées aux transports publics
+
+151.342
+
 2 Aux principaux points d’arrêt et aux points d’arrêts où les correspondances sont
 
 complexes, il convient de poser un système tactile de guidage et de marquer un point
@@ -232,6 +265,8 @@ de rencontre.
 nées aux clients doivent être pourvus d’éléments appropriés pour les aveugles (p. ex.
 socle ou barre métallique). Au besoin, les grandes surfaces vitrées doivent être
 pourvues d’un marquage conforme aux besoins des malvoyants.
+4 Les bords des quais doivent être suffisamment éclairés. 13
+
 Art. 8
 
 Informations particulières pour les personnes en chaise roulante
@@ -249,27 +284,42 @@ Distributeurs automatiques de billets et oblitérateurs
 pouvoir être utilisés par les personnes handicapées. S’il n’est pas possible d’en
 garantir l’utilisation par certaines personnes handicapées, il faut offrir aux groupes
 de personnes concernées des solutions de rechange appropriées.
+2 Les éléments de commande des distributeurs automatiques doivent être placés à
 
-4
+130 cm du sol au maximum. S’il existe, au maximum à la même hauteur, un dispositif pour le paiement sans espèces numéraires, les dispositifs d’introduction de la
+monnaie peuvent être placés plus haut. 14
+3 La hauteur de la fente d’oblitération des distributeurs automatiques et des oblitéra-
 
-Exigences techniques concernant les aménagements visant à assurer l'accès
-des personnes handicapées aux transports publics
-
-151.342
-
-2 Les éléments de commande des distributeurs automatiques et des oblitérateurs
-
-doivent être placés à 130 cm du sol au maximum. S’il existe, au maximum à la
-même hauteur, un dispositif pour le paiement sans espèces numéraires, les dispositifs d’introduction de la monnaie peuvent être placés plus haut.
+teurs placés aux arrêts ne doit pas dépasser 110 cm. Dans les véhicules pourvus de
+distributeurs automatiques ou d’oblitérateurs, l’un d’entre-eux au moins doit être à
+portée des chaises roulantes. 15
 Art. 10
 
 Touches d’ouverture des portes des véhicules (poussoirs)
 
 1 Les poussoirs d’ouverture des portes des véhicules destinés au public doivent être
 
-placés au moins à 100 cm et au plus à 140 cm au-dessus de l’endroit de stationnement. Ils doivent pouvoir être manipulés avec un minimum d’effort musculaire par
-des personnes ayant un moignon de main ou de bras ou portant une prothèse et
-doivent présenter un contraste optique d’au moins 0,7 par rapport à l’arrière-plan.
+placés au moins à 80 cm et au plus à 120 cm au-dessus de l’endroit de stationnement. Ils doivent pouvoir être manipulés avec un minimum d’effort musculaire par
+
+13
+14
+15
+
+Introduit par le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
+Nouvelle teneur selon le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
+Introduit par le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
+
+5
+
+151.342
+
+Droits fondamentaux
+
+des personnes ayant un moignon de main ou de bras ou portant une prothèse, et
+doivent présenter un contraste optique d’au moins 0,6 par rapport à l’arrière-plan.16
 2 Les poussoirs sur les surfaces lisses doivent présenter un relief d’au moins 5 mm
 
 par rapport à la surface.
@@ -304,15 +354,10 @@ acoustique ou par un point de pression.
 5 Les poussoirs à fonction spéciale pour les personnes en chaise roulante doivent être
 
 placés à l’intérieur et à l’extérieur du véhicule, à des endroits appropriés, à au moins
-70 cm et au plus 120 cm au-dessus du stationnement. Ils doivent porter un pictogramme de chaise roulante et se distinguer en bleu des poussoirs destinés au public.
-Leur durée d’ouverture de la porte doit être prolongée au besoin et ils doivent déclencher un signal optique et un signal acoustique appropriés auprès du personnel
-roulant et, au besoin, à proximité de la porte.
-
-5
-
-151.342
-
-Droits fondamentaux
+70 cm et au plus 90 cm au-dessus du stationnement. Ils doivent porter un pictogramme de chaise roulante et se distinguer en bleu des autres poussoirs. Leur durée
+d’ouverture de la porte doit être prolongée au besoin. Si une intervention du personnel roulant est nécessaire, ils doivent déclencher un signal optique et un signal
+acoustique appropriés auprès du personnel roulant et, au besoin, à proximité de la
+porte. 17
 
 Section 3
 Exigences spécifiques concernant le trafic des bus et des trolleybus
@@ -324,6 +369,22 @@ Accessibilité des points d’arrêt
 
 pente ne doit pas dépasser 6 %, pour autant que les conditions topographiques le
 permettent.
+
+16
+17
+
+6
+
+Nouvelle teneur selon le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
+Nouvelle teneur selon le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
+
+Exigences techniques concernant les aménagements visant à assurer l'accès
+des personnes handicapées aux transports publics
+
+151.342
+
 2 Aux arrêts à plusieurs niveaux, la pente des accès ne doit pas, normalement, dépas-
 
 ser 10 % ou 12 % si les accès sont chauffés ou couverts.
@@ -340,8 +401,9 @@ Surface d’accès des chaises roulantes
 
 1 La surface d’accès des chaises roulantes comprend le secteur dont les personnes en
 
-chaise roulante ont besoin pour monter à bord du véhicule, déduction faite de la
-surface occupée par la rampe fixée au véhicule ou la rampe mobile.
+chaise roulante ont besoin pour monter à bord du véhicule, y compris la surface
+occupée par la rampe fixée au véhicule ou par les rampes mobiles en métal ou des
+aides à l’embarquement. 18
 2 Elle ne doit comporter aucun obstacle. Elle doit avoir une longueur d’au moins
 
 200 cm et une largeur d’au moins 140 cm, pour autant que l’espace le permette.
@@ -357,61 +419,67 @@ Aux points d’arrêt, des marques tactilo-visuelles d’au moins 90 cm de côt�
 être posées pour les malvoyants et les aveugles à la hauteur de la première porte du
 véhicule, conformément à la norme SN 640 852 «Marquages tactilo-visuels pour
 piétons aveugles et malvoyants» de l’Association suisse des professionnels de la
-route et des transports, édition de mai 20057.
-Art. 14
+route et des transports, édition de mai 200519.
+Art. 1420
 
 Embarquement et débarquement des personnes en chaise roulante
+ou se servant d’un déambulateur
 
-Pour les voyageurs en chaise roulante, la montée à bord et la descente du véhicule
-doivent être garanties:
+La montée à bord et la descente du véhicule doivent être garanties:
+a.
+
+18
+19
+20
+
+pour les personnes en chaise roulante, par une rampe mobile ou intégrée au
+véhicule, une plateforme élévatrice ou une autre solution technique;
+
+Nouvelle teneur selon le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
+Cette norme peut être obtenue auprès de l’Association suisse de normalisation,
+Bürglistrasse 29, 8400 Winterthour.
+Nouvelle teneur selon le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
 
 7
 
-6
-
-Cette norme peut être obtenue auprès de l’Association suisse de normalisation,
-Bürglistrasse 29, 8400 Winterthour.
-
-Exigences techniques concernant les aménagements visant à assurer l'accès
-des personnes handicapées aux transports publics
-
 151.342
-
-a.
-
-par une rampe mobile ou intégrée au véhicule, un monte-charge ou une autre
-solution technique;
-
 b.
-
-par les conditions suivantes appliquées entre le quai et la zone d’accès au
-compartiment passagers:
-1. une différence de niveau, à viser, de 5 cm au maximum et une largeur
-d’espace libre, à viser, de 5 cm au maximum, ou
-2. une différence de niveau, à viser, de 3 cm au maximum et une largeur
-d’espace libre, à viser, de 7 cm au maximum.
 
 Art. 15
 
+Droits fondamentaux
+
+pour les personnes en chaise roulante ou se servant d’un déambulateur, par
+les conditions suivantes appliquées entre le quai et la zone d’accès au compartiment passagers:
+1. une différence de niveau, à viser, de 5 cm au maximum et une largeur
+de l’espacement, à viser, de 5 cm au maximum, ou
+2. une différence de niveau, à viser, de 3 cm au maximum et une largeur
+de l’espacement, à viser, de 7 cm au maximum.
 Véhicules et équipements des véhicules
 
-1 Il y a lieu d’utiliser des véhicules à plancher surbaissé. Si les conditions topogra-
+1 Il y a lieu d’utiliser des véhicules à plancher surbaissé. Dans des cas justifiés,
 
-phiques l’exigent, il est permis d’utiliser des véhicules à plancher partiellement
-surbaissé. Dans des cas justifiés, les véhicules à haut plancher sont autorisés.
-2 Les véhicules doivent répondre aux exigences définies à l’annexe VII de la direc-
-
-tive 2001/85/CE du Parlement européen et du Conseil du 20 novembre 2001 concernant des dispositions particulières applicables aux véhicules destinés au transport
-des passagers et comportant, outre le siège du conducteur, plus de huit places assises8, et modifiant les directives 70/156/CEE et 97/27/CE. Les divergences suivantes
+notamment si les conditions topographiques l’exigent, des véhicules à haut plancher
+sont autorisés. 21
+2 Les véhicules doivent répondre aux exigences définies à l’annexe VII de la directive 2001/85/CE du Parlement européen et du Conseil du 20 novembre 2001 concernant des dispositions particulières applicables aux véhicules destinés au transport
+des passagers et comportant, outre le siège du conducteur, plus de huit places assises22, et modifiant les directives 70/156/CEE et 97/27/CE. Les divergences suivantes
 sont réservées (les chiffres de l’annexe VII sont entre parenthèses):
-
-8
 
 a.
 
 les rampes pour chaises roulantes, mobiles ou intégrées au véhicule, peuvent
 avoir une pente allant jusqu’à 18 % si le personnel de l’entreprise offre son
 aide lors de l’embarquement ou du débarquement (3.11.4.1.3);
+
+abis.23 les sièges pour handicapés doivent également être utilisables par les personnes déficientes en raison de l’âge et doivent être signalés (3.2.1);
+
+21
+22
+23
+
+8
 
 b.
 
@@ -427,23 +495,29 @@ c.
 
 dans les véhicules de la classe M3, un siège réservé aux personnes handicapées suffit (3.2.1);
 
+Nouvelle teneur selon le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
+JO L 042 du 13.2.2002, p. 1
+Introduite par le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
+
+Exigences techniques concernant les aménagements visant à assurer l'accès
+des personnes handicapées aux transports publics
+
+151.342
+
+cbis.24 la chaise roulante est assurée par une ceinture de sécurité fixée à l’aide
+d’un crochet à un endroit adéquat de la chaise roulante;
 d.
 
 les véhicules de la classe M3 de plus de 12 m de long utilisés essentiellement dans le trafic d’agglomération doivent disposer, si possible, de deux
 emplacements prévus pour les chaises roulantes.
 
-JO no L 042 du 13.2.2002, p. 1
-
-7
-
-151.342
-Art. 16
-
-Droits fondamentaux
+Art. 1625
 
 Contraste des portes
 
-Les malvoyants doivent pouvoir reconnaître les portes sur le côté extérieur du véhicule.
+Les malvoyants doivent pouvoir reconnaître les portes à poussoir sur le côté extérieur du véhicule.
 
 Section 4
 Exigences particulières pour les installations de transport à câbles
@@ -471,41 +545,48 @@ aux chaises roulantes de manœuvrer.
 
 des portes doit être annoncée optiquement et acoustiquement, de manière perceptible
 pour les malvoyants et les malentendants.
-Art. 19
+
+24
+25
+
+Introduite par le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
+Nouvelle teneur selon le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
+
+9
+
+151.342
+Art. 1926
+
+Droits fondamentaux
 
 Embarquement et débarquement des personnes en chaise roulante
+ou se servant d’un déambulateur
 
 1 Si le personnel aide les personnes en chaise roulante à monter à bord d’un véhicule
 
-ou à en descendre, l’inclinaison de la rampe mobile ou intégrée au véhicule, d’une
-plaque d’enjambement ou d’une aide mobile ne doit pas dépasser 18 %.
-2 Si le personnel ne fournit aucune aide, l’embarquement et le débarquement doivent
-
-être garantis:
-
-8
+ou à en descendre, l’accès doit être garanti par une rampe mobile ou intégrée au
+véhicule, une plaque de transbordement ou une aide mobile. L’inclinaison de la
+rampe ou de la plaque de transbordement peut atteindre 18 % au maximum.
+2 Si le personnel ne fournit aucune aide, l’embarquement et le débarquement des
+personnes en chaise roulante ou se servant d’un déambulateur doivent être garantis:
 
 a.
 
 par une rampe mobile ou intégrée au véhicule d’une inclinaison:
 1. de 18 % au maximum pour une différence de niveau de 5 cm au maximum,
-2. de 6 % au maximum pour une différence de niveau de plus de 5 cm.
+2. de 6 % au maximum pour une différence de niveau de plus de 5 cm;
 
 b.
 
-par les conditions suivantes appliquées entre le quai et la zone d’accès au
-compartiment passagers:
-1. une différence de niveau, à viser, de 5 cm au maximum et une largeur
-d’espace libre, à viser, de 5 cm au maximum, ou
-2. une différence de niveau, à viser, de 3 cm au maximum et une largeur
-d’espace libre, à viser, de 7 cm au maximum.
-
-Exigences techniques concernant les aménagements visant à assurer l'accès
-des personnes handicapées aux transports publics
+par la possibilité d’assurer les conditions suivantes, mesurées entre le quai et
+la zone d’accès au compartiment passagers:
+1. une différence de niveau et une largeur d’espace libre de 5 cm au maximum chacune, ou
+2. une différence de niveau de 3 cm au maximum et une largeur d’espace
+libre de 7 cm au maximum.
 
 Art. 20
-
-151.342
 
 Systèmes d’information et de communication pour les clients
 et systèmes d’appel d’urgence
@@ -531,16 +612,29 @@ Evaluation
 
 L’Office fédéral des transports vérifie périodiquement si les exigences doivent être
 adaptées à l’état de la technique et propose des mesures ad hoc au DETEC.
+
+26
+
+10
+
+Nouvelle teneur selon le ch. I de l'O du DETEC du 26 janv. 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 1263).
+
+Exigences techniques concernant les aménagements visant à assurer l'accès
+des personnes handicapées aux transports publics
+
 Art. 22
+
+151.342
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 2 juillet 2006.
 
-9
+11
 
 151.342
 
-10
+12
 
 Droits fondamentaux
