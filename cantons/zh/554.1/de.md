@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "554.1"
 title: "Kantonales Tierschutzgesetz"
 lang: "de"
-version: "1998-08-01"
-source: "https://zh.odat.ch/cc/554.1-055.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/554.1-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22765"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -94,21 +94,19 @@ Die Vollzugsorgane verfügen die Massnahmen zur Behebung von Mängeln der Tierha
 
 # V. Tierversuche
 
-###### § 12 Bewilligungsverfahren
+###### § 12[^4] Bewilligungsverfahren
 
 <sup>1</sup> Die zuständige Direktion[^3] legt der Tierversuchskommission die Gesuche für Tierversuche mit erhöhtem Schweregrad zur Begutachtung vor.
 
 <sup>2</sup> Die Tierversuchskommission ist im Bewilligungsverfahren für Tierversuche zum Rekurs an den Regierungsrat und zur Beschwerde an das Verwaltungsgericht berechtigt. Die gleichen Befugnisse haben mindestens drei gemeinsam handelnde Mitglieder.
 
-<sup>3</sup> Die Beschwerde an das Verwaltungsgericht ist auch dann zulässig, wenn die Verwaltungsgerichtsbeschwerde an das Bundesgericht offensteht.\*
-
-<sup>4</sup> Dem Rekurs und der Beschwerde kann die aufschiebende Wirkung entzogen werden, wenn der Schutz übergeordneter Rechtsgüter, namentlich Leben und Gesundheit von Menschen und Tieren, eine rasche Durchführung des Versuchs erfordert.
+<sup>3</sup> Dem Rekurs und der Beschwerde kann die aufschiebende Wirkung entzogen werden, wenn der Schutz übergeordneter Rechtsgüter, namentlich Leben und Gesundheit von Menschen und Tieren, eine rasche Durchführung des Versuchs erfordert.
 
 ###### § 13 Kontrollen
 
 <sup>1</sup> Die Tierversuchskommission, deren Delegationen und die zuständige Direktion[^3] kontrollieren die Versuchstierhaltungen und die Durchführung von Tierversuchen. Die Tierhaltungen werden mindestens zweimal jährlich unangemeldet besucht.
 
-<sup>2</sup> Über jede Kontrolle wird ein Protokoll erstellt, das dem Inhaber der Bewilligung, der Tierversuchskommission und der zuständigen Direktion[^3] zugestellt wird. Diese verfügt die notwendigen Massnahmen. \* Unter der Verwaltungsgerichtsbeschwerde an das Bundesgericht ist die Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht zu verstehen ( OS 61, 480).
+<sup>2</sup> Über jede Kontrolle wird ein Protokoll erstellt, das dem Inhaber der Bewilligung, der Tierversuchskommission und der zuständigen Direktion[^3] zugestellt wird. Diese verfügt die notwendigen Massnahmen.
 
 <sup>3</sup> Im Übrigen gelten die Bestimmungen von Abschnitt IV dieses Gesetzes sinngemäss.
 
@@ -128,9 +126,9 @@ Der Staat unterstützt und fördert die Erforschung von Methoden zur Verminderun
 
 <sup>1</sup> Wer vorsätzlich oder fahrlässig
 
-- a. gefährliche Wildtiere ohne Bewilligung oder ohne gültige Haftpflichtversicherung hält;
-- b. gefährliche Wildtiere an Personen unter 18 Jahren abgibt;
-- c. widerrechtlich Wildtiere aussetzt oder entweichen lässt;
+- a. gefährliche Wildtiere ohne Bewilligung oder ohne gültige Haftpflichtversicherung hält,
+- b. gefährliche Wildtiere an Personen unter 18 Jahren abgibt,
+- c. widerrechtlich Wildtiere aussetzt oder entweichen lässt,
 - d. als Halter eines Wildtieres dessen Entweichen oder Abhandenkommen nicht unverzüglich der Polizei und der Bewilligungsbehörde meldet, wird mit Busse bestraft.
 
 <sup>2</sup> Die Übertretung verjährt in zwei Jahren, die Strafe der Übertretung in fünf Jahren.
@@ -145,7 +143,7 @@ In Strafverfahren wegen Verletzung von Bestimmungen der Tierschutzgesetzgebung n
 
 ###### § 18 Änderung bisherigen Rechts
 
-Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959 wird wie folgt geändert: . . .[^4]
+Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959 wird wie folgt geändert: . . .[^5]
 
 ###### § 19 Aufhebung bisherigen Rechts
 
@@ -153,10 +151,12 @@ Das Gesetz über den Tierschutz vom 30. November 1969 wird aufgehoben.
 
 ###### § 20 Inkrafttreten
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^5].
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^6].
 
 [^1]: OS 51, 728.
 [^2]: SR 455.
 [^3]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
-[^4]: Text siehe OS 51, 731.
-[^5]: In Kraft gesetzt auf 1. April 1992 (OS 52, 79).
+[^4]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^5]: Text siehe OS 51, 731.
+[^6]: In Kraft gesetzt auf 1. April 1992 (OS 52, 79).
+[^7]: SR 312.
