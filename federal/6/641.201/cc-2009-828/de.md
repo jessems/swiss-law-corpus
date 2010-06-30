@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Mehrwertsteuerverordnung vom 27. November 2009 (MWSTV)"
 short: "MWSTV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-828-20100101-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-828-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Mehrwertsteuerverordnung
 641.201
 
 (MWSTV)
-vom 27. November 2009 (Stand am 1. Januar 2010)
+vom 27. November 2009 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Mehrwertsteuergesetz vom 12. Juni 20091 (MWSTG),
@@ -536,8 +536,8 @@ Administrative und buchhalterische Erfordernisse
 davon ausgenommen sind Holdinggesellschaften, wenn diese aus Gründen der
 Rechnungslegung einen anderen Bilanzstichtag aufweisen.
 2 Jedes Mitglied muss eine interne Mehrwertsteuerabrechnung erstellen, die in der
-Abrechnung der Mehrwertsteuergruppe zu konsolidieren ist.
 
+Abrechnung der Mehrwertsteuergruppe zu konsolidieren ist.
 Art. 22
 
 Mithaftung bei Gruppenbesteuerung
@@ -1040,10 +1040,7 @@ a.
 staatlich geprägten Goldmünzen der Zolltarifnummern 7118.9010 und
 9705.00008;
 
-b.
-
-Bankengold nach Artikel 144a Absätze 1 Buchstabe a und 2 der Edelmetallkontrollverordnung vom 8. Mai 19349;
-
+b.9 Bankengold nach Artikel 178 Absätze 2 Buchstabe a und 3 der Edelmetallkontrollverordnung vom 8. Mai 193410;
 c.
 
 Bankengold in Form von Granalien im Mindestfeingehalt von 995 Tausendsteln, die von einem anerkannten Prüfer-Schmelzer verpackt und versiegelt wurden, oder in einer anderen vom Eidgenössischen Finanzdepartement (EFD) akzeptierten Form im Mindestfeingehalt von 995 Tausendsteln;
@@ -1081,13 +1078,15 @@ abstellen. Für ausländische Währungen, für welche die ESTV keinen Monatsmitt
 4 Steuerpflichtige Personen, die Teil eines Konzerns sind, können für die Umrech-
 
 nung ihren internen Konzernumrechnungskurs verwenden.
-
 8
 9
+10
 
 16
 
 SR 632.10 Anhang
+Fassung gemäss Ziff. I der V vom 18. Juni 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2833).
 SR 941.311
 
 Mehrwertsteuerverordnung
@@ -1153,7 +1152,7 @@ vollumfänglich als Vorsteuer abgezogen haben.
 Steuern
 
 2. Abschnitt: Steuersätze
-Art. 4910
+Art. 4911
 
 Medikamente
 (Art. 25 Abs. 2 Bst. a Ziff. 8 MWSTG)
@@ -1161,7 +1160,7 @@ Medikamente
 Als Medikamente gelten:
 a.
 
-nach Artikel 9 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 200011
+nach Artikel 9 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 200012
 (HMG) zugelassene verwendungsfertige Arzneimittel und TierarzneimittelVormischungen sowie die entsprechenden galenisch fertigen Produkte;
 
 b.
@@ -1176,8 +1175,8 @@ verwendungsfertige Arzneimittel, die nach Artikel 9 Absatz 4 HMG eine befristete
 d.
 
 nicht zugelassene verwendungsfertige Arzneimittel nach Artikel 36 Absätze 1–3 der Arzneimittel-Bewilligungsverordnung vom 17. Oktober
-200112 sowie nach Artikel 7 der Tierarzneimittelverordnung vom 18. August
-200413.
+200113 sowie nach Artikel 7 der Tierarzneimittelverordnung vom 18. August
+200414.
 
 Art. 50
 
@@ -1217,10 +1216,10 @@ Bücher und andere Druckerzeugnisse ohne Reklamecharakter
 
 Als Bücher und andere Druckerzeugnisse ohne Reklamecharakter gelten Druckerzeugnisse, welche die folgenden Voraussetzungen erfüllen:
 
-10
 11
 12
 13
+14
 
 18
 
@@ -1455,7 +1454,7 @@ derzeitigen Zustand oder nach seiner Instandsetzung erneut verwendbar ist und
 dessen Teile nicht unabhängig voneinander veräussert werden.
 2 Nicht als Gebrauchtgegenstände gelten Edelmetalle der Zolltarifnummern 7106–
 
-711214 und Edelsteine der Zolltarifnummern 7102–7105.
+711215 und Edelsteine der Zolltarifnummern 7102–7105.
 Art. 63
 
 Berechtigung zum Abzug fiktiver Vorsteuern
@@ -1473,7 +1472,7 @@ MWSTG bleibt vorbehalten.
 
 3 Der fiktive Vorsteuerabzug ist ausgeschlossen:
 
-14
+15
 
 22
 
@@ -1733,13 +1732,13 @@ Ermittlung und Entstehung der Steuerforderung
 1. Abschnitt: Geschäftsabschluss
 (Art. 34 Abs. 3 MWSTG)
 
-Art. 7615
+Art. 7616
 1 In jedem Kalenderjahr, ausgenommen im Gründungsjahr, muss ein Geschäfts-
 
 abschluss erstellt werden.
 2 Eine Änderung des Abschlussdatums ist der ESTV vorgängig mitzuteilen.
 
-15
+16
 
 26
 
@@ -2131,7 +2130,7 @@ Besondere Verfahren
 tigen Personen ein Verfahren zur annäherungsweisen Abgeltung der angefallenen
 Vorsteuern zur Verfügung bei:
 
-16
+17
 
 32
 
@@ -2143,7 +2142,7 @@ hergestellt oder steuerbelastet eingekauft worden ist;
 b.
 
 Leistungen an Begünstigte nach Artikel 2 des Gaststaatgesetzes vom
-22. Juni 200716 (GSG), sofern der Ort der Leistung im Inland liegt und bei
+22. Juni 200717 (GSG), sofern der Ort der Leistung im Inland liegt und bei
 Lieferungen der Gegenstand selbst hergestellt oder steuerbelastet eingekauft
 worden ist.
 
@@ -2296,7 +2295,7 @@ Altersheime, Pflegeheime, Seniorenresidenzen, sozial tätige Unternehmen wie
 Behindertenwerkstätten, Wohnheime und Sonderschulen, von Gemeinwesen subventionierte Betreiber von Sportanlagen und Kulturzentren, kantonale Gebäudeversicherungen, Wassergenossenschaften, Transportunternehmen des öffentlichen
 Verkehrs, von Gemeinwesen subventionierte privatrechtliche Waldkorporationen,
 Veranstalter und Veranstalterinnen von nicht wiederkehrenden Anlässen in den
-Bereichen Kultur und Sport, Vereine nach den Artikeln 60–79 des Zivilgesetzbuchs17 (ZGB) und Stiftungen nach den Artikeln 80–89bis ZGB.
+Bereichen Kultur und Sport, Vereine nach den Artikeln 60–79 des Zivilgesetzbuchs18 (ZGB) und Stiftungen nach den Artikeln 80–89bis ZGB.
 2 Es bestehen keine betragsmässigen Grenzen für die Anwendung der Pauschalsteu-
 
 ersatzmethode.
@@ -2326,7 +2325,7 @@ lich. Sie müssen der ESTV bis spätestens 60 Tage nach Beginn der Steuerperiode
 schriftlich gemeldet werden, ab welcher der Wechsel erfolgen soll. Bei verspäteter
 Meldung erfolgt der Wechsel auf den Beginn der nachfolgenden Steuerperiode.
 
-17
+18
 
 SR 210
 
@@ -2499,7 +2498,7 @@ Lieferung des Gegenstands im Inland
 Wird ein zum Gebrauch oder zur Nutzung überlassener Gegenstand, der in den
 zollrechtlich freien Verkehr überführt wurde, nach Beendigung dieses Gebrauchs
 oder dieser Nutzung nicht unmittelbar nach dem Ausfuhrverfahren (Art. 61 des
-Zollgesetzes vom 18. März 200518, ZG) veranlagt, sondern an eine Drittperson im
+Zollgesetzes vom 18. März 200519, ZG) veranlagt, sondern an eine Drittperson im
 Inland geliefert, so muss diese die Bezugsteuer entrichten.
 Art. 111
 
@@ -2511,7 +2510,7 @@ Datenträger ohne Marktwert
 der Datenspeicherung, jeder Träger von Daten, der in der Art und Beschaffenheit,
 wie er eingeführt wird:
 
-18
+19
 
 38
 
@@ -2596,7 +2595,7 @@ Von der Einfuhrsteuer sind befreit:
 a.
 
 Gegenstände für Staatsoberhäupter sowie für diplomatische, konsularische
-und internationale Stellen und deren Mitglieder, die nach Artikel 6 der Zollverordnung vom 1. November 200619 (ZV) zollfrei sind;
+und internationale Stellen und deren Mitglieder, die nach Artikel 6 der Zollverordnung vom 1. November 200620 (ZV) zollfrei sind;
 
 b.
 
@@ -2651,9 +2650,9 @@ bei Zahlungserleichterungen
 
 1 Die Höhe der Sicherheit beträgt bei bedingt entstandenen Steuerforderungen oder
 
-in Fällen, in denen Zahlungserleichterungen nach Artikel 76 Absatz 1 ZG20 gewährt
+in Fällen, in denen Zahlungserleichterungen nach Artikel 76 Absatz 1 ZG21 gewährt
 werden:
-19
+20
 
 40
 
@@ -2733,7 +2732,7 @@ Bewilligungsvoraussetzungen
 
 a.
 
-20
+21
 
 die Mehrwertsteuer nach der effektiven Methode abrechnet;
 
@@ -2825,7 +2824,7 @@ Verfügbarkeit und Wiedergabe
 
 Die Verfügbarkeit von für die Steuererhebung oder den Steuerbezug relevanten
 elektronisch oder in vergleichbarer Weise aufbewahrten Daten und Informationen
-richtet sich nach den Bestimmungen des 3. Abschnittes der Geschäftsbücherverordnung vom 24. April 200221. Die steuerpflichtige Person muss sicherstellen, dass
+richtet sich nach den Bestimmungen des 3. Abschnittes der Geschäftsbücherverordnung vom 24. April 200222. Die steuerpflichtige Person muss sicherstellen, dass
 diese Daten und Informationen während der gesetzlichen Aufbewahrungsfrist jederzeit verständlich lesbar gemacht werden können. Sie muss die dazu erforderlichen
 Mittel zur Verfügung stellen.
 Art. 124
@@ -2839,7 +2838,7 @@ elektronische Übermittlung ausdrücklich für zulässig erklärt hat.
 2 Elektronische Daten und Informationen, die Artikel 74 MWSTG unterliegen, sind
 
 im Fall der Nutzung allgemein zugänglicher Netze verschlüsselt zu übermitteln.
-3 Im Übrigen gilt die Verordnung vom 17. Oktober 200722 über die elektronische
+3 Im Übrigen gilt die Verordnung vom 17. Oktober 200723 über die elektronische
 Übermittlung im Rahmen eines Verwaltungsverfahrens.
 
 Art. 125
@@ -2860,8 +2859,8 @@ Effektive Abrechnungsmethode
 
 Abrechnung mit der ESTV die folgenden Werte in geeigneter Weise festhalten:
 
-21
 22
+23
 
 SR 221.431
 SR 172.021.2
@@ -2879,7 +2878,7 @@ das Total aller der Inlandsteuer unterliegenden Entgelte; dieses umfasst namentl
 2. Leistungen, die nach Artikel 22 MWSTG freiwillig versteuert werden
 (Option),
 3. Leistungen, die nach Artikel 23 MWSTG von der Steuer befreit sind,
-4. Leistungen an Begünstigte nach Artikel 2 GSG23, die nach Artikel 143
+4. Leistungen an Begünstigte nach Artikel 2 GSG24, die nach Artikel 143
 dieser Verordnung von der Mehrwertsteuer befreit sind,
 5. Leistungen, für die das Meldeverfahren nach Artikel 38 MWSTG angewendet wurde,
 6. Leistungen, die nach Artikel 21 MWSTG von der Steuer ausgenommen
@@ -2928,7 +2927,7 @@ das Total der im Verlagerungsverfahren abgerechneten Einfuhrsteuer.
 formulars zusammenfassen oder darauf verzichten, sie im Rahmen der periodischen
 Abrechnung zu verlangen.
 
-23
+24
 
 44
 
@@ -2953,7 +2952,7 @@ a.
 das Total aller der Inlandsteuer unterliegenden Entgelte; dieses umfasst namentlich die Entgelte für:
 1. besteuerte Leistungen, aufgeteilt nach Saldosteuersätzen beziehungsweise Pauschalsteuersätzen,
 2. Leistungen, die nach Artikel 23 MWSTG von der Steuer befreit sind,
-3. Leistungen an Begünstigte nach Artikel 2 GSG24, die nach Artikel 143
+3. Leistungen an Begünstigte nach Artikel 2 GSG25, die nach Artikel 143
 dieser Verordnung von der Mehrwertsteuer befreit sind,
 4. Leistungen, für die das Meldeverfahren nach Artikel 38 MWSTG angewendet wurde,
 5. Leistungen, die nach Artikel 21 MWSTG von der Steuer ausgenommen
@@ -2992,7 +2991,7 @@ Absatz 2 MWSTG von der Steuer ausgenommene Tätigkeit verwendet werden.
 formulars zusammenfassen oder darauf verzichten, sie im Rahmen der periodischen
 Abrechnung zu verlangen.
 
-24
+25
 
 SR 192.12
 
@@ -3230,9 +3229,9 @@ Datensicherheit
 1 Die Daten und die zu ihrer Bearbeitung verwendeten Datenträger sind vor unbe-
 
 fugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen.
-2 Die Datensicherheit richtet sich nach der Verordnung vom 14. Juni 199325 zum
+2 Die Datensicherheit richtet sich nach der Verordnung vom 14. Juni 199326 zum
 
-Bundesgesetz über den Datenschutz und dem 1. Kapitel, 3. Abschnitt der Bundesinformatikverordnung vom 26. September 200326 sowie nach den Empfehlungen des
+Bundesgesetz über den Datenschutz und dem 1. Kapitel, 3. Abschnitt der Bundesinformatikverordnung vom 26. September 200327 sowie nach den Empfehlungen des
 Informatikstrategieorgans Bund.
 3 Die ESTV trifft in ihrem Bereich die angemessenen organisatorischen und techni-
 
@@ -3265,15 +3264,15 @@ Aufgaben erforderlich ist.
 
 Personen Daten zu statistischen Zwecken abgeben, sofern diese anonymisiert sind
 und keine Rückschlüsse auf die betroffenen Personen erlauben. Artikel 10 Absätze 4
-und 5 des Bundesstatistikgesetzes vom 9. Oktober 199227 bleibt vorbehalten.
+und 5 des Bundesstatistikgesetzes vom 9. Oktober 199228 bleibt vorbehalten.
 3 Nicht
 
 anonymisierte Daten dürfen für interne Geschäftskontrollen und für die
 interne Geschäftsplanung verwendet werden.
 
-25
 26
 27
+28
 
 SR 235.11
 SR 172.010.58
@@ -3305,7 +3304,7 @@ Artikel 70 Absätze 2 und 3 MWSTG beziehungsweise der in Artikel 105 MWSTG
 festgesetzten Fristen. Ausgenommen sind Daten, die für die Erhebung der Mehrwertsteuer immer wieder benötigt werden.
 2 Vor der Löschung werden die Daten dem Bundesarchiv nach dem Archivierungs-
 
-gesetz vom 26. Juni 199828 zur Archivierung angeboten. Das Steuergeheimnis bleibt
+gesetz vom 26. Juni 199829 zur Archivierung angeboten. Das Steuergeheimnis bleibt
 vorbehalten.
 Art. 139
 
@@ -3330,9 +3329,9 @@ Art. 141
 Beschwerdeverfahren
 (Art. 81 MWSTG)
 
-Die ESTV ist im Sinn von Artikel 89 Absatz 2 Buchstabe a des Bundesgerichtsgesetzes vom 17. Juni 200529 zur Beschwerde an das Bundesgericht berechtigt.
-28
+Die ESTV ist im Sinn von Artikel 89 Absatz 2 Buchstabe a des Bundesgerichtsgesetzes vom 17. Juni 200530 zur Beschwerde an das Bundesgericht berechtigt.
 29
+30
 
 50
 
@@ -3366,7 +3365,7 @@ und begünstigte Personen.
 
 a.
 
-Begünstigte nach Artikel 2 Absatz 1 GSG30, die aufgrund des Völkerrechts,
+Begünstigte nach Artikel 2 Absatz 1 GSG31, die aufgrund des Völkerrechts,
 einer mit dem Bundesrat abgeschlossenen Vereinbarung über die Befreiung
 von den indirekten Steuern oder eines Entscheids des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) nach Artikel 26 Absatz 3
 GSG von den indirekten Steuern befreit sind;
@@ -3380,7 +3379,7 @@ befreit sind.
 
 3 Als begünstigte Personen gelten:
 
-30
+31
 
 a.
 
@@ -3485,10 +3484,10 @@ Telekommunikations- und elektronische Dienstleistungen nach Artikel 10 sowie fü
 Lieferungen von Wasser in Leitungen, Gas und Elektrizität durch Versorgungsbetriebe.
 4 Die Voraussetzungen nach den Absätzen 1–3 für die Beanspruchung einer Steuer-
 
-befreiung gelten nicht für Bezüge von Treibstoff, für die der institutionelle Begünstigte oder die begünstigte Person auf Grund der Artikel 26–28 der Mineralölsteuerverordnung vom 20. November 199631, der Artikel 30 und 31 der Verordnung vom
-23. August 198932 über Zollvorrechte der diplomatischen Missionen in Bern und der
+befreiung gelten nicht für Bezüge von Treibstoff, für die der institutionelle Begünstigte oder die begünstigte Person auf Grund der Artikel 26–28 der Mineralölsteuerverordnung vom 20. November 199632, der Artikel 30 und 31 der Verordnung vom
+23. August 198933 über Zollvorrechte der diplomatischen Missionen in Bern und der
 konsularischen Posten in der Schweiz sowie der Artikel 28 und 29 der Verordnung
-vom 13. November 198533 über Zollvorrechte der internationalen Organisationen,
+vom 13. November 198534 über Zollvorrechte der internationalen Organisationen,
 der Staaten in ihren Beziehungen zu diesen Organisationen und der Sondermissionen fremder Staaten die Befreiung von der Mineralölsteuer beanspruchen kann. In
 diesem Fall muss der Leistungserbringer oder die Leistungserbringerin nachweisen
 können, dass die EZV die Mineralölsteuer nicht erhoben oder rückvergütet hat.
@@ -3512,9 +3511,9 @@ rückerstattung stellen. Die Anträge der begünstigten Personen sind durch die 
 
 betrag pro Antrag festsetzen. Auf Rückerstattungsbeträgen wird kein Vergütungszins ausgerichtet.
 
-31
 32
 33
+34
 
 SR 641.611
 SR 631.144.0
@@ -3555,9 +3554,9 @@ begünstigte Person verpflichtet, der steuerpflichtigen Person den auf die Steue
 entfallenden Betrag zu bezahlen. Wird dieser Betrag nicht bezahlt, so wird er von
 der steuerpflichtigen Person geschuldet, sofern diese ein Verschulden trifft. Beim
 Bezug von Dienstleistungen von Unternehmen mit Sitz im Ausland sind die institutionellen Begünstigten und begünstigten Personen verpflichtet, die Steuer nachzuentrichten.
-2 Die Bestimmungen der Wiener Übereinkommen vom 18. April 196134 über diplo-
+2 Die Bestimmungen der Wiener Übereinkommen vom 18. April 196135 über diplo-
 
-matische Beziehungen und vom 24. April 196335 über konsularische Beziehungen
+matische Beziehungen und vom 24. April 196336 über konsularische Beziehungen
 sowie der Sitzabkommen bleiben vorbehalten.
 Art. 150
 
@@ -3574,8 +3573,8 @@ Konferenzsäle, Lager, Parkplätze, oder die ausschliesslich für die Residenz d
 Chefs oder der Chefin einer diplomatischen Mission, einer ständigen Mission oder
 anderen Vertretung bei zwischenstaatlichen Organisationen oder eines konsularischen Postens bestimmt sind.
 
-34
 35
+36
 
 54
 
@@ -3719,7 +3718,7 @@ Stellung
 (Art. 109 MWSTG)
 
 Das Konsultativgremium ist eine ausserparlamentarische Kommission nach Artikel 57a des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März
-199736.
+199737.
 Art. 158
 
 Zusammensetzung der Kommission
@@ -3766,7 +3765,7 @@ Entscheidkompetenz
 
 wertsteuer der ESTV.
 
-36
+37
 
 SR 172.010
 
@@ -3796,7 +3795,7 @@ tivgremiums öffentlich informiert werden.
 9. Titel: Schlussbestimmungen
 1. Kapitel: Aufhebung und Änderung bisherigen Rechts
 Art. 163
-Die Verordnung vom 29. März 200037 zum Bundesgesetz über die Mehrwertsteuer
+Die Verordnung vom 29. März 200038 zum Bundesgesetz über die Mehrwertsteuer
 wird aufgehoben.
 
 2. Kapitel: Übergangsbestimmungen
@@ -3813,12 +3812,12 @@ Einlageentsteuerung
 (Art. 32 MWSTG)
 
 Die Bestimmungen über die Einlageentsteuerung sind nicht anwendbar bei:
-a.38 nicht als Entgelt geltenden Mittelflüssen (Art. 18 Abs. 2 MWSTG), die mit
+a.39 nicht als Entgelt geltenden Mittelflüssen (Art. 18 Abs. 2 MWSTG), die mit
 Inkrafttreten des neuen Rechts nach Artikel 33 Absatz 1 MWSTG nicht
 mehr zu einer Kürzung des Vorsteuerabzugs führen;
 
-37
 38
+39
 
 58
 
@@ -3833,7 +3832,7 @@ b.
 
 641.201
 
-im Rahmen des Baueigenverbrauchs nach Artikel 9 Absatz 2 des Mehrwertsteuergesetzes vom 2. September 199939 besteuerten Eigenleistungen.
+im Rahmen des Baueigenverbrauchs nach Artikel 9 Absatz 2 des Mehrwertsteuergesetzes vom 2. September 199940 besteuerten Eigenleistungen.
 
 Art. 166
 
@@ -3857,7 +3856,7 @@ Art. 167
 1 Diese Verordnung tritt mit Ausnahme von Artikel 76 am 1. Januar 2010 in Kraft.
 2 Artikel 76 wird zu einem späteren Zeitpunkt in Kraft gesetzt.
 
-39
+40
 
 [AS 2000 1300]
 
