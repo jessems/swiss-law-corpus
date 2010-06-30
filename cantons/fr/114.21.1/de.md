@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.21.1"
 title: "Gesetz über die Einwohnerkontrolle"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/24251/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/24255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5451"
 format: "pdf"
 ---
@@ -23,24 +23,28 @@ auf Antrag dieser Behörde,
 beschliesst:
 I. Anwendungsbereich
 Art. 1
-Zweck
+Zweck der Einwohnerkontrolle
 Die Einwohnerkontrolle hat zum Zweck, den Behörden und öffentlichen
-Verwaltungen die benötigten Grundangaben betreffend die Personen zu
-liefern, welche in einer Gemeinde des Kantons niedergelassen sind oder
-sich dort aufhalten.
+Verwaltungen über Personen, die sich in einer Gemeinde des Kantons
+niedergelassen haben oder aufhalten, die benötigten grundlegenden
+Angaben, einschliesslich der Angaben zu statistischen Zwecken, zu liefern.
 Art. 2
+
 Niederlassung und Aufenthalt
-1 Als in einer Gemeinde niedergelassen gelten jene Personen, welche dort
-wohnen und den Mittelpunkt ihrer persönlichen Beziehungen haben.
-2 Als Aufenthalter in einer Gemeinde gelten jene Personen, welche zu
-einem besonderen Zweck und für eine beschränkte Zeit, jedoch wenigstens
-für drei aufeinanderfolgende Monate oder für drei Monate im gleichen Jahr
-dort wohnen.
+
+Die Begriffe der Niederlassung und des Aufenthalts sind im Bundesrecht
+wie folgt definiert:
+a) Die Niederlassungsgemeinde ist die Gemeinde, in der sich eine Person
+in der Absicht dauernden Verbleibens aufhält, um dort den Mittelpunkt
+ihres Lebens zu begründen, der für Dritte erkennbar sein muss.
+b) Die Aufenthaltsgemeinde ist die Gemeinde, in der sich eine Person zu
+einem bestimmten Zweck ohne Absicht dauernden Verbleibens
+mindestens während dreier aufeinander folgender Monate oder dreier
+Monate innerhalb desselben Jahres aufhält.
 Art. 3
+…
+
 Vorbehalt bezüglich der Ausländer
-Aufenthalt und Niederlassung der Ausländer werden von der
-eidgenössischen und kantonalen Spezialgesetzgebung sowie in den
-Artikeln 24 bis 26 dieses Gesetzes geregelt.
 
 1
 
@@ -48,96 +52,104 @@ Einwohnerkontrolle – G
 
 114.21.1
 
-II. Anmeldung
+II. Registrierung
 Art. 4
+Inhalt der Register
+1 Die Einwohnerregister enthalten den minimalen Inhalt nach dem
+Registerharmonisierungsgesetz des Bundes (Art. 6 RHG).
+2 Sie enthalten zudem folgende Daten:
+a) die Abstammung;
+b) die Muttersprache;
+c) die Identität des Ehegatten oder des eingetragenen Partners und der
+minderjährigen Kinder, die im gemeinsamen Haushalt mit der
+betreffenden Person leben.
+3 Der Staatsrat kann für die Gemeinden die Verpflichtung zur Erfassung
+weiterer Daten im Einwohnerregister vorsehen, sofern diese Daten nützlich
+sind für die Erfüllung der administrativen oder statistischen Aufgaben. Die
+Gemeinden und die Aufsichtsbehörde für Datenschutz werden vorgängig
+angehört.
+Art. 5
 
 Ankunftserklärung
-a) Bei Niederlassung
-Wer sich in einer Gemeinde niederlässt, muss sich innerhalb von acht
-Tagen nach seiner Ankunft anmelden.
-Art. 5
-b) Bei Aufenthalt
-1 Wer in einer Gemeinde Aufenthalt nimmt, muss sich anmelden. Wer in
-mehreren Gemeinden Aufenthalt hat, muss sich in jeder von diesen
-anmelden.
-2 Die Anmeldung muss innerhalb von acht Tagen nach der Ankunft
-erfolgen oder, bei nicht zusammenhängenden Aufenthaltsperioden, sobald
-voraussehbar ist, dass der Aufenthalt länger als drei Monate dauern wird.
-3 Personen, welche in einem Spital gepflegt werden, in einem Heim für
-betagte Menschen aufgenommen oder in einer Strafanstalt gefangen sind,
-sind von der Anmeldung befreit. Der Staatsrat kann weitere Ausnahmen
-vorsehen.
+a) Frist
+1 Wer sich in einer Gemeinde niederlässt, muss innerhalb von vierzehn
+Tagen nach seiner Ankunft angemeldet sein.
+2 Wer in einer Gemeinde Aufenthalt nimmt, muss innerhalb von vierzehn
+Tagen nach seiner Ankunft oder, bei nicht zusammenhängenden
+Aufenthaltsperioden, sobald voraussehbar ist, dass der Aufenthalt länger als
+drei Monate dauern wird, angemeldet sein.
 Art. 6
-Ort und Form der Anmeldung
-1 Die Anmeldung erfolgt auf der Gemeindeverwaltung.
-2 Volljährige Personen sind gehalten, persönlich vorzusprechen, um ihre
-Ankunft anzumelden, sofern sie nicht aus wichtigen Gründen vom
-Gemeindevorsteher davon befreit wurden; ein Ehegatte oder ein
-eingetragener Partner kann jedoch die Anmeldung für den anderen
-Ehegatten oder den anderen Partner vornehmen.
+
+b) Ort und Form der Anmeldung
+
+1 Schweizerische sowie ausländische Staatsangehörige, die sich bereits in
+
+einer Gemeinde des Kantons niedergelassen haben oder aufhalten, melden
+sich beim Vorsteher der Einwohnerkontrolle (der Vorsteher) an.
+2 Volljährige Personen sprechen persönlich vor, um ihre Ankunft
+anzumelden, sofern sie nicht aus wichtigen Gründen vom Vorsteher davon
+befreit wurden; ein Ehegatte oder ein eingetragener Partner kann jedoch die
+Anmeldung für den anderen Ehegatten oder den anderen Partner
+vornehmen. Gemeinden können die Möglichkeit einer Anmeldung auf
+elektronischem Weg vorsehen.
 3 Minderjährige und Bevormundete sind vom gesetzlichen Vertreter oder,
 wenn sie sich in einer Anstalt aufhalten, von der Direktion dieser Anstalt
 anzumelden.
-Art. 7
-Inhalt der Ankunftserklärung
-Die Ankunftserklärung enthält folgende Angaben:
-a) die Identität (Name, Vorname, Geburtsdatum und -ort, Heimatort,
-Abstammung, Geschlecht, AHV-Nummer);
-b) den Zivilstand;
-c) die Muttersprache;
-d) den Beruf;
-e) die Konfession;
+
 2
 
 Einwohnerkontrolle – G
 
 114.21.1
 
-f) die Adresse;
-g) die Namen des Ehegatten oder des eingetragenen Partners und der
-minderjährigen Kinder, die im gemeinsamen Haushalt mit der
-betreffenden Person leben;
-h) den
-Namen
-und
-die
-Adresse
-des
-Arbeitgebers;
-für
-Selbständigerwerbende den Arbeitsort;
-i) den Namen und die Adresse des Vermieters oder Beherbergers;
-j) das Datum der Ankunft in der Gemeinde;
-k) den letzten Niederlassungsort;
-l) die allfälligen anderen Aufenthaltsorte;
-m) die Eigenschaft als Motorfahrzeughalter.
+4
+
+Aus dem Ausland oder aus einem anderen Kanton herkommende
+ausländische Staatsangehörige melden sich bei ihrer Ankunft bei dem für
+Bevölkerungs- und Migrationsfragen zuständigen Amt 1) an.
+5 Der Staatsrat regelt die Modalitäten der Anmeldung von Personen, die
+sich in Kollektivhaushalten nach Artikel 2 Bst. abis der
+Registerharmonisierungsverordnung des Bundes vom 21. November 2007
+(RHV) aufhalten.
+1) Heute: Amt für Bevölkerung und Migration.
+
+Art. 7
+c) Organisation
+1 Der Vorsteher erhebt die für die Führung des Einwohnerregisters
+notwendigen Daten.
+2 Das für Bevölkerungs- und Migrationsfragen zuständige Amt erhebt die
+Personendaten der ausländischen Staatsangehörigen nach Artikel 6 Abs. 4
+und teilt sie der Wohngemeinde mit. Der Vorsteher vergewissert sich, dass
+mit diesen Personen Kontakt aufgenommen wurde, und trägt die übrigen im
+Einwohnerregister zu verzeichnenden Daten ein.
+3 Das Amt übermittelt dem Vorsteher eine Kopie der fremdenpolizeilichen
+Bewilligung, sobald diese ausgestellt worden ist; ferner teilt es ihm jeden
+Entscheid und jede Änderung bei der fremdenpolizeilichen Rechtsstellung
+mit.
+4 Der Vorsteher teilt dem Amt jede Änderung der Daten über Identität,
+Wohnsitz und Wegzug ausländischer Staatsangehöriger mit, damit die
+fremdenpolizeiliche Bewilligung nachgeführt werden kann.
 Art. 8
-Vorlage und Hinterlegung der Schriften
-1 Wer sich in einer Gemeinde niederlässt, hat seinen Heimatschein zu
-hinterlegen.
-2 Wer verpflichtet ist, sich für einen Aufenthalt anzumelden, hat eine
-amtliche Bescheinigung über die Hinterlegung des Heimatscheines in der
-Niederlassungsgemeinde abzugeben (Hinterlegungsbescheinigung).
-3 Sind ein Ehegatte, ein eingetragener Partner oder minderjährige Kinder
-vorhanden, ist die Ankunftserklärung durch die Vorlage eines
-Familienausweises oder eines Partnerschaftsausweises zu vervollständigen.
-Art. 9
-Bescheinigung
+d) Vorlage und Hinterlegung der Schriften
+Alle Meldepflichtigen müssen über die für die Führung der
+Einwohnerregister erforderlichen Daten wahrheitsgetreu Auskunft erteilen.
+2 Schweizerinnen und Schweizer, die sich in einer Gemeinde niederlassen,
+hinterlegen dort ihren Heimatschein oder, wenn kein solcher vorhanden ist,
+ein von den zuständigen Zivilstandsbehörden ausgestelltes gleichwertiges
+Dokument. Wer verpflichtet ist, sich für einen Aufenthalt anzumelden,
+hinterlegt
+eine
+von
+der
+Niederlassungsgemeinde
+ausgestellte
+Niederlassungsbescheinigung.
+3 Ausländische Staatsangehörige nach Artikel 6 Abs. 4 legen ihre für den
+Eintritt in die Schweiz anerkannten Ausweispapiere und, wenn eine solche
+ausgestellt wurde, ihre Aufenthalts- oder Niederlassungsbewilligung vor.
+4 Für Ehegatten, eingetragene Partner oder minderjährige Kinder muss mit
+der Ankunftserklärung der Familien- oder Partnerschaftsausweis oder,
 1
-Wer sich in einer Gemeinde niederlässt, erhält eine
-Niederlassungsbescheinigung, die für eine unbeschränkte Dauer ausgestellt
-wird.
-2 Wer sich in einer Gemeinde als Aufenthalter anmeldet, erhält eine
-Aufenthaltsbescheinigung. Diese wird für die Dauer eines Jahres
-ausgestellt; sie kann erneuert werden.
-Art. 10
-Änderung der Umstände
-1 Jede Änderung der Angaben betreffend Identität und Adresse eines
-Niedergelassenen oder eines Aufenthalters (Art. 7 lit. a und f), ist von der
-betreffenden Person innerhalb von dreissig Tagen mitzuteilen.
-2 Bei Volljährigkeit werden die betroffenen Personen, auch wenn sie im
-Haushalt ihrer Eltern bleiben, vom Gemeindevorsteher aufgeboten, um die
-gleichen Formalitäten wie ein Neuzuzüger zu erfüllen.
 
 3
 
@@ -145,45 +157,56 @@ Einwohnerkontrolle – G
 
 114.21.1
 
-Art. 11
-Wegzugserklärung
-1 Wer die Gemeinde verlässt, in welcher er niedergelassen ist, hat
-unverzüglich seinen Wegzug anzumelden und den Bestimmungsort
-anzugeben.
-2 Artikel 6 findet sinngemäss Anwendung auf die Wegzugserklärung.
-III. Organisation
-Art. 12
+wenn kein solcher vorhanden ist, ein als gleichwertig anerkanntes
+Dokument eingereicht werden.
+5 Personen, die in einer Mietwohnung wohnen oder die innerhalb desselben
+Miethauses umziehen, müssen bei der Anmeldung oder beim
+Wohnungswechsel ihren Mietvertrag vorlegen. Der Vorsteher liest die
+Wohnungsnummer ab und gibt den Mietvertrag zurück.
+Art. 8a
 
-Gemeinde
-a) Grundsatz
-1 Die Einwohnerkontrolle wird von der Gemeinde geführt.
-2 Die Gemeinde ernennt für diese Aufgabe einen Vorsteher.
+Auskunftspflicht
 
-Art. 13
-b) Befugnisse des Vorstehers
-1 Der Vorsteher der Einwohnerkontrolle (nachstehend: der Vorsteher) hat
-folgende Befugnisse:
-a) er nimmt die Ankunfts- und Wegzugserklärungen und die Mitteilungen
-betreffend eine Änderung der Angaben entgegen;
-b) er führt eine Einwohnerkontrolle, in der für alle Niedergelassenen und
-Aufenthalter in der Gemeinde die in Artikel 7 Bst. a–l aufgezählten
-Angaben eingeschrieben sind;
-c) er bewahrt die Heimatscheine und die Hinterlegungsbescheinigungen
-auf und gibt sie den Berechtigten bei ihrem Wegzug zurück;
-d) er sorgt dafür, dass alle Personen die ihnen von diesem Gesetz
-auferlegten Pflichten erfüllen und führt die notwendigen Kontrollen
-durch; er kann dafür, über den Oberamtmann, die Mithilfe der Polizei
-anfordern;
-e) er erledigt im übrigen alle Aufgaben, die ihm von der Gesetzgebung
-über die Einwohnerkontrolle übertragen sind.
-2 Der Vorsteher kann von den öffentlichen Verwaltungen der Gemeinden,
-Pfarreien und des Kantons, von den Arbeitgebern und anderen
-Privatpersonen alle Auskünfte verlangen, welche diese über die Identität
-und den Niederlassungs- oder Aufenthaltsort von Einwohnern machen
-können.
-Art. 14
-Oberamtmann
-Der Oberamtmann hat folgende Befugnisse:
+1
+
+Kommen meldepflichtige Personen ihrer Verpflichtung nicht oder nur
+unvollständig nach, so erteilen die nachfolgenden Personen dem Vorsteher
+auf Anfrage hin die für die Führung des Einwohnerregisters notwendigen
+Auskünfte:
+a) Arbeitgeber über die bei ihnen beschäftigten Personen;
+b) Vermieter und Liegenschaftsverwaltungen über einziehende,
+ausziehende und wohnhafte Mieter;
+c) Logisgeber über die in ihrem Haushalt wohnenden Personen.
+2 Die industriellen Betriebe und die übrigen Stellen, die amtliche Register
+führen, teilen dem Vorsteher auf Anfrage hin für jede Person die Daten mit,
+die zur Bestimmung und Nachführung des Wohnungsidentifikators nötig
+sind.
+3 Zudem kann der Vorsteher von den öffentlichen Verwaltungen der
+Gemeinden, Pfarreien und des Kantons sowie von Privatpersonen alle
+Auskünfte verlangen, die diese über die Identität und den Niederlassungsoder Aufenthaltsort von Einwohnern machen können.
+4 Die Auskünfte sind unentgeltlich.
+Art. 9
+
+Bescheinigung
+
+1
+
+Wer sich in einer Gemeinde niederlässt, erhält eine
+Niederlassungsbescheinigung, die für eine unbeschränkte Dauer ausgestellt
+wird.
+2 Wer sich in einer Gemeinde als Aufenthalter anmeldet, erhält eine
+Aufenthaltsbescheinigung. Diese wird für die Dauer eines Jahres
+ausgestellt; sie kann erneuert werden.
+Art. 10
+
+Änderung der Umstände
+
+1
+
+Jede Änderung der Angaben betreffend Identität und Adresse eines
+Niedergelassenen oder eines Aufenthalters (Art. 6 Bst. a und e–g RHG und
+Art. 4 Abs. 2 Bst. a dieses Gesetzes), ist von der betreffenden Person
+innerhalb von dreissig Tagen mitzuteilen.
 
 4
 
@@ -191,44 +214,57 @@ Einwohnerkontrolle – G
 
 114.21.1
 
-a) er überwacht, insbesondere durch periodische Kontrollen, die Tätigkeit
-der Vorsteher;
-b) er führt, in Form eines Doppels der Kontrollen der Gemeinden, eine
-Einwohnerkontrolle des Bezirks;
-c) er erledigt alle anderen Aufgaben, die ihm von der Gesetzgebung über
-die Einwohnerkontrolle übertragen sind.
+2
+
+Bei Volljährigkeit müssen die betroffenen Personen die gleichen
+Formalitäten wie Neuzuzüger erfüllen.
+Art. 11
+
+Wegzugserklärung
+
+Wer die Gemeinde verlässt, muss dem Vorsteher unverzüglich seinen
+Wegzug melden und den Bestimmungsort angeben.
+III. Organisation
+Art. 12
+
+Gemeinde
+a) Grundsatz
+1 Die Einwohnerkontrolle wird von der Gemeinde geführt.
+2 Die Gemeinde ernennt für diese Aufgabe einen Vorsteher.
+Art. 13
+
+b) Befugnisse des Vorstehers
+
+1 Der Vorsteher der Einwohnerkontrolle hat folgende Befugnisse:
+
+a) er nimmt die Ankunfts- und Wegzugserklärungen und die Mitteilungen
+betreffend eine Änderung der Angaben entgegen;
+b) er führt das Einwohnerregister in elektronischer Form;
+c) er bewahrt die hinterlegten Bescheinigungen auf und gibt sie den
+Berechtigten bei ihrem Wegzug zurück;
+d) er sorgt dafür, dass alle Personen die ihnen von diesem Gesetz
+auferlegten Pflichten erfüllen und führt die notwendigen Kontrollen
+durch; er kann dafür, über den Oberamtmann, die Mithilfe der Polizei
+anfordern;
+e) er erledigt im übrigen alle Aufgaben, die ihm von der Gesetzgebung
+über die Einwohnerkontrolle übertragen sind.
+2…
+Art. 14
+…
+
+Oberamtmann
+
 Art. 15
+
 Direktion
+
 1
+
 Die für die Einwohnerkontrolle zuständige Direktion 1) (die Direktion) hat
 folgende Befugnisse:
 a) Sie ist die obere Aufsichtsbehörde in Sachen Einwohnerkontrolle und
 erlässt Richtlinien und besondere Anordnungen;
-b) Sie übt alle Befugnisse aus, die nicht einer anderen Behörde übertragen
-sind.
-2 Sie verfügt über das Amt für Bevölkerung und Migration (das Amt), um
-ihre Aufgaben zu erfüllen.
-1) Heute: Sicherheits- und Justizdirektion.
-
-IV. Mitteilung und Datenschutz
-Art. 16
-Mitteilung an Behörden und öffentliche Verwaltungen
-1 Der Vorsteher übermittelt von Amtes wegen:
-a) dem Oberamt, der Kantonspolizei und der als vorangehender
-Niederlassungsort bezeichneten schweizerischen Gemeinde ein Doppel
-der Niederlassungs- oder Aufenthaltsbescheinigung;
-b) dem Oberamt, der Kantonspolizei und der als Bestimmungsort
-bezeichneten schweizerischen Gemeinde, die Mitteilung über den
-Wegzug eines Einwohners;
-c) bei einem Todesfall ausserhalb des Kantons die Meldung über den
-Todesfall an das Friedensgericht des Wohnsitzes der verstorbenen
-Person.
-2 Ausserdem kann der Vorsteher, im Einzelfall und auf Anfrage, einer
-Behörde oder einer öffentlichen Verwaltung die Daten bekanntgeben, die
-sie zur Erfüllung ihrer Aufgabe benötigt.
-3 Vorbehalten bleiben die Mitteilungen, die, gestützt auf eine
-Spezialgesetzgebung, von Amtes wegen öffentlichen Verwaltungen
-gemacht werden müssen.
+b) Sie erteilt die Bewilligungen nach Artikel 16a;
 
 5
 
@@ -236,61 +272,175 @@ Einwohnerkontrolle – G
 
 114.21.1
 
-Art. 17
+c) Sie übt alle Befugnisse aus, die nicht einer anderen Behörde übertragen
+sind.
+2 Die Direktion verfügt für die Erfüllung dieser Aufgaben über ein für
+Bevölkerungs- und Migrationsfragen zuständiges Amt 2).
+1) Heute: Sicherheits- und Justizdirektion.
+2) Heute: Amt für Bevölkerung und Migration.
 
-Bekanntgabe an private Personen
-a) Grundsätze
-1 Der Vorsteher kann im Einzelfall einer privaten Person oder
-Organisation, die ein berechtigtes Interesse glaubhaft macht, Name,
-Vorname(n), Geschlecht, Geburtsdatum, Zivilstand, Beruf, Adresse und
-Ankunftsdatum sowie gegebenenfalls das Wegzugsdatum und den neuen
-Wohnort einer bestimmten Person bekanntgeben.
-2 Der Gemeinderat kann die Bekanntgabe der Namen, Vornamen,
-Geburtsdaten und Adressen von Personen, die durch ein allgemeines
-Kriterium definiert sind, erlauben, wenn diese Daten für schützenswerte
-ideelle Zwecke verwendet werden.
-3 Jede andere Bekanntgabe von Daten über eine durch ein allgemeines
-Kriterium definierte Gruppe von Personen ist verboten.
-4 Die Auskünfte werden nach den Registern erteilt.
-Art. 18
-b) Sperrung
-1 Jede Person kann durch eine an den Vorsteher gerichtete Erklärung die
-Bekanntgabe ihrer Daten an private Personen sperren lassen.
-2 Die Bekanntgabe ist trotz Sperrung zulässig, wenn:
-a) eine gesetzliche Bestimmung sie vorsieht;
-b) die Sperrung zur Folge hätte, dass der Gesuchsteller seine
-Rechtsansprüche nicht geltend machen oder andere berechtigte
-Interessen nicht wahrnehmen könnte; die betroffene Person wird wenn
-möglich vorher angehört.
-Art. 18a Datenschutz
-Im Übrigen gilt für den Schutz von Personendaten das Gesetz über den
-Datenschutz.
-Art. 19 und 20
-...
-V. Gebühren, Beschwerden und Strafbestimmungen
-Art. 21
-Gebühren
-1 Die in Ausführung dieses Gesetzes von der Gemeinde, vom Oberamt und
-von der Direktion vorgenommenen Verwaltungshandlungen sind
-gebührenpflichtig.
+Art. 15a
+
+Amt für Bevölkerungs- und Migrationsfragen
+
+Das für Bevölkerungs- und Migrationsfragen zuständige Amt hat folgende
+Befugnisse:
+a) Es liefert den Behörden und öffentlichen Verwaltungen nach Artikel
+16a Abs. 1 und 2 Bst. b die auf der kantonalen Informatikplattform
+abgelegten Daten.
+b) Es liefert dem Bundesamt für Statistik die Daten gemäss der
+Bundesgesetzgebung (Art. 14 RHG).
+c) Es erfüllt die übrigen Aufgaben, die ihm nach der Gesetzgebung über
+die Einwohnerkontrolle übertragen werden.
+Art. 15b
+
+Amt für Statistik
+
+Das Amt für Statistik ist die zuständige Stelle nach Artikel 9 RHG. Sie
+erfüllt alle Aufgaben, die ihr diesbezüglich von der Bundesgesetzgebung
+übertragen werden.
+IV. Mitteilung und Datenschutz
+Art. 16
+Kantonale Informatikplattform
+Der Staat führt eine Informatikplattform, die die in den
+Einwohnerregistern der Gemeinden verzeichneten Daten nach Artikel 4
+umfasst.
+2 Die Plattform bezweckt, die Datenlieferung an die Berechtigten zu
+erleichtern. Sie erlaubt insbesondere:
+a) den Datenaustausch zwischen Gemeinden im Falle des Weg- oder
+Zuzugs von Personen;
+b) die Übertragung der Daten an das Bundesamt für Statistik gemäss der
+Bundesgesetzgebung;
+c) die Übertragung von Daten an die ordnungsgemäss berechtigten
+Behörden und öffentlichen Verwaltungen.
+1
+
 6
 
 Einwohnerkontrolle – G
 
 114.21.1
 
+3 Die in den Einwohnerregistern der Gemeinden geführten Daten werden
+
+auf elektronischem Weg auf die Plattform übertragen; die Übermittlung
+erfolgt in der Regel täglich, jedoch mindestens ein Mal pro Woche.
+Art. 16a
+
+Mitteilung an Behörden und öffentliche Verwaltungen
+a) Abrufverfahren und Mitteilung durch das für Bevölkerungsund Migrationsfragen zuständige Amt
+1 Für den Zugriff der Behörden und öffentlichen Verwaltungen auf die
+Daten der Informatikplattform, die sie für die Erfüllung ihrer Aufgaben
+benötigen, ist eine Bewilligung erforderlich.
+2 Je nachdem, ob ihre Aufgaben einen regelmässigen oder punktuellen
+Zugriff auf die Daten der Informatikplattform erfordern, verfügen diese
+Behörden und Verwaltungen über:
+a) einen direkten Zugriff auf gewisse Daten der Informatikplattform
+mittels Abrufverfahren;
+b) die Möglichkeit, bei dem für Bevölkerungs- und Migrationsfragen
+zuständigen Amt Daten über die Einwohner von mehreren Gemeinden
+zu verlangen.
+3 Der Staatsrat regelt das Bewilligungsverfahren und die Modalitäten des
+Zugriffsrechts, wobei er die Anforderungen des Datenschutzes
+berücksichtigt.
+Art. 16b
+
+b) Mitteilung durch den Vorsteher
+
+1 Der Vorsteher kann im Einzelfall einer Behörde oder einer öffentlichen
+
+Verwaltung auf Anfrage hin die Daten mitteilen, die sie für die Erfüllung
+ihrer Aufgabe benötigt.
+2 Ausserdem übermittelt der Vorsteher bei einem Todesfall ausserhalb des
+Kantons die Meldung über den Todesfall an das Friedensgericht des
+Wohnsitzes der verstorbenen Person.
+Art. 17
+
+Bekanntgabe an private Personen
+a) Grundsätze
+1 Der Vorsteher kann im Einzelfall einer privaten Person oder Organisation,
+die ein berechtigtes Interesse glaubhaft macht, Name, Vorname(n),
+Geschlecht, Geburtsdatum, Zivilstand, Beruf, Adresse und Ankunftsdatum
+sowie gegebenenfalls das Wegzugsdatum und den neuen Wohnort einer
+bestimmten Person bekanntgeben.
+2 Der Gemeinderat kann die Bekanntgabe der Namen, Vornamen,
+Geburtsdaten und Adressen von Personen, die durch ein allgemeines
+
+7
+
+Einwohnerkontrolle – G
+
+114.21.1
+
+Kriterium definiert sind, erlauben, wenn diese Daten für schützenswerte
+ideelle Zwecke verwendet werden.
+3 Jede andere Bekanntgabe von Daten über eine durch ein allgemeines
+Kriterium definierte Gruppe von Personen ist verboten.
+4 Die Auskünfte werden nach den Registern erteilt.
+Art. 17a
+
+b) Mitteilung an private Personen, die eine öffentliche Aufgabe
+wahrnehmen
+Artikel 16a Abs. 1 und 2 Bst. b ist anwendbar für private Personen und
+Organisationen, die mit der Erfüllung einer öffentlichen Aufgabe beauftragt
+sind, über einen Leistungsauftrag verfügen oder vom Staat Subventionen
+empfangen.
+Art. 18
+
+c) Sperrung
+
+1 Jede Person kann durch eine an den Vorsteher gerichtete Erklärung die
+
+Bekanntgabe ihrer Daten an private Personen sperren lassen.
+2 Die Bekanntgabe ist trotz Sperrung zulässig, wenn:
+
+a) eine gesetzliche Bestimmung sie vorsieht;
+b) die Sperrung zur Folge hätte, dass der Gesuchsteller seine
+Rechtsansprüche nicht geltend machen oder andere berechtigte
+Interessen nicht wahrnehmen könnte; die betroffene Person wird wenn
+möglich vorher angehört.
+Art. 18a
+
+Datenschutz
+
+Im Übrigen gilt für den Schutz von Personendaten das Gesetz über den
+Datenschutz.
+Art. 19 und 20
+...
+V. Gebühren, Beschwerden und Strafbestimmungen
+Art. 21
+
+Gebühren
+
+1
+
+Für die in Ausführung dieses Gesetzes vorgenommenen
+Verwaltungshandlungen kann eine Gebühr erhoben werden.
 2 Der Staatsrat setzt den Gebührentarif fest.
 
+8
+
+Einwohnerkontrolle – G
+
 Art. 22
+
+114.21.1
+
 Beschwerden
-1 Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
+
+1
+
+Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
 Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
 anfechtbar. Die Gemeinde ist beschwerdeberechtigt.
 2 Gegen Entscheide des Vorstehers ist vorgängig beim Gemeinderat
 Einsprache zu erheben.
 Art. 23
+
 Strafbestimmungen
+
 1 Mit Busse wird bestraft, wer:
+
 a) die ihm durch dieses Gesetz auferlegten Anmeldungen nicht oder nicht
 innerhalb der vorgeschriebenen Fristen vornimmt;
 b) absichtlich unzutreffende Anmeldungen macht;
@@ -303,37 +453,8 @@ f) erhaltene Auskünfte missbräuchlich verwendet.
 ausgesprochen.
 3…
 VI. Ausländer
-Art. 24
-Anmeldung
-1 Die Ausländer melden sich zur Erfüllung ihrer die Niederlassung oder
-den Aufenthalt betreffenden Pflichten an:
-a) im Saanebezirk auf dem Amt;
-b) in den übrigen Bezirken auf dem Oberamt, welches die Akten
-unverzüglich an das Amt weiterleitet.
-2 Die Ausländer haben ein nach Bundesrecht anerkanntes Ausweispapier
-und gegebenenfalls die Aufenthalts- oder Niederlassungsbewilligung
-vorzuweisen.
-3 Das Amt übermittelt der Gemeinde und dem Oberamt eine Kopie der dem
-Ausländer erteilten Bewilligung.
-7
-
-Einwohnerkontrolle – G
-
-114.21.1
-
-Art. 25
-Pflicht des Vermieters oder Beherbergers
-Der Vermieter oder Beherberger ist verpflichtet, die Ankunft und den
-Wegzug eines der Anmeldepflicht unterstehenden Ausländers innerhalb
-von acht Tagen mitzuteilen.
-Art. 26
-Befugnisse der Gemeinde
-1 Der Gemeindevorsteher führt gestützt auf die vom Amt zugestellten
-Kopien ein Register der ausländischen Einwohner, in welchem wenigstens
-die in der Aufenthalts- oder Niederlassungsbewilligung enthaltenen
-Angaben eingeschrieben sind.
-2 Die Gemeinde sorgt dafür, dass die Ausländer ihre Anmeldepflicht
-erfüllen, und führt die notwendigen Kontrollen durch.
+Art. 24–26
+…
 VII. Übergangs- und Schlussbestimmungen
 Art. 27
 
@@ -348,6 +469,12 @@ a) der Beschluss vom 25. November 1944 betreffend Niederlassung und
 Aufenthalt;
 b) der Beschluss vom 1. Oktober 1938 zur Ergänzung der Vorschriften
 über die Fremdenpolizei.
+9
+
+Einwohnerkontrolle – G
+
+114.21.1
+
 Art. 29
 
 Änderungen
@@ -356,21 +483,18 @@ Das Gesetz vom 21. November 1972 über die öffentlichen Gaststätten, den
 Tanz und den Getränkehandel wird wie folgt geändert:
 ...
 Art. 30
+
 b) Einführungsgesetz zum Strafgesetzbuch
+
 Das Einführungsgesetz vom 9. Mai 1974 zum Strafgesetzbuch wird wie
 folgt geändert:
 ...
-
-8
-
-Einwohnerkontrolle – G
-
-114.21.1
-
 Art. 31
+
 Inkrafttreten
+
 1 Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 2 Er bestimmt den Zeitpunkt seines Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Januar 1987 (StRB 9.9.1986).
 
-9
+10
