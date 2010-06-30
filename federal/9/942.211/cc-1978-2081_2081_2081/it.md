@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Ordinanza dell'11 dicembre 1978 sull'indicazione dei prezzi (OIP)"
 short: "OIP"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20100101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’indicazione dei prezzi
 942.211
 
 (OIP)1
-dell’11 dicembre 1978 (Stato 1° gennaio 2010)
+dell’11 dicembre 1978 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16, 17 e 20 della legge federale del 19 dicembre 19862 contro la
@@ -69,7 +69,7 @@ RS 784.10
 RS 941.20
 5
 Nuovo testo giusta l’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni
-(RS 784.101.1).
+(RU 2007 945).
 
 1
 
@@ -299,7 +299,7 @@ fiere e manifestazioni sportive;
 Introdotto dal n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988
 (RU 1988 241, 2005 2911).
 Nuovo testo giusta l’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni
-(RS 784.101.1).
+(RU 2007 945).
 Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999
 (RU 1999 1637).
 
@@ -396,10 +396,11 @@ Modalità d’indicazione dei prezzi per servizi a valore aggiunto
 a pagamento
 
 1 Nessuna prestazione ai sensi dell’articolo 10 capoverso 1 lettera q, la cui tassa di
-base o il cui prezzo al minuto supera i due franchi, può essere fatturata al consumatore senza che questi sia stato preventivamente informato in modo chiaro e gratuito del
-suo prezzo, almeno nella lingua dell’offerta. Le tasse fisse che diventano effettive nel
+base o il cui prezzo al minuto supera i due franchi, può essere fatturata al consumatore senza che questi sia stato preventivamente informato in modo chiaro e gratuito sul
+prezzo, almeno nella lingua dell’offerta. Le tasse fisse che diventano effettive nel
 corso della chiamata nonché i costi d’attesa per i numeri 090x o i numeri brevi
-devono essere indicati indipendentemente dal loro importo.26
+devono essere indicati indipendentemente dal loro importo; occorre inoltre menzionare che il prezzo indicato per i numeri 090x vale per le chiamate a partire dalla rete
+fissa.26
 2 Per la durata dell’annuncio tariffario al consumatore possono tuttavia essere fattu-
 
 rati:27
@@ -431,12 +432,12 @@ fatturate al consumatore soltanto se quest’ultimo è stato prima informato del
 Introdotto dal n. I dell’O del 28 apr. 1999 (RU 1999 1637). Abrogato dal n. I dell’O del
 21 gen. 2004, con effetto dal 1° giu. 2004 (RU 2004 827).
 Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° giu. 2004 (RU 2004 827).
+Nuovo testo giusta il n. II dell'O del 4 nov. 2009, in vigore dal 1° lug. 2010
+(RU 2009 5821).
 Nuovo testo giusta l’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni
-(RS 784.101.1).
+(RU 2007 945).
 Nuovo testo giusta l’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni
-(RS 784.101.1).
-Nuovo testo giusta l’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni
-(RS 784.101.1).
+(RU 2007 945).
 
 Indicazione dei prezzi
 
@@ -471,6 +472,11 @@ d.32 sul numero massimo di singole informazioni per minuto.
 2 Le relative tasse possono essere riscosse solo dopo che il consumatore ha ricevuto i
 
 dati di cui al capoverso 1 e ha confermato espressamente, tramite il proprio apparecchio terminale mobile, di avere accettato l’offerta.33
+3 In seguito all’accettazione dell’offerta ai sensi del capoverso 2, il consumatore deve
+essere informato gratuitamente, ad ogni unità d’informazione sulla procedura per
+disattivare il servizio. Deve avere la possibilità di rinunciare gratuitamente a questa
+informazione.34
+
 Art. 12
 
 Mance
@@ -483,31 +489,25 @@ in cifre.
 contro, le menzioni «mancia non compresa» o formulazioni analoghe senza indicazione di cifre sono vietate.
 3 È vietato chiedere mance oltre ai prezzi indicati o alla mancia espressa in cifre.
 
-Capitolo 4: Pubblicità
-Art. 13
-
-Indicazione dei prezzi nella pubblicità
-
-1 Se, nella pubblicità, sono menzionati prezzi, categorie o limiti di prezzi in cifre,
-
-devono essere indicati i prezzi pagabili effettivamente.
-
 29
 30
 31
 32
 33
 
+34
+
 Nuovo testo giusta l’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni
-(RS 784.101.1).
+(RU 2007 945).
 Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° giu. 2004 (RU 2004 827).
 Nuovo testo giusta il n. II dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
 Introdotta dall’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni
-(RS 784.101.1).
+(RU 2007 945).
 Introdotto dall’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni
-(RS 784.101.1). Nuovo testo giusta il n. II dell'O del 4 nov. 2009, in vigore dal
+(RU 2007 945). Nuovo testo giusta il n. II dell'O del 4 nov. 2009, in vigore dal
 1° gen. 2010 (RU 2009 5821).
+Introdotto dal n. II dell'O del 4 nov. 2009, in vigore dal 1° lug. 2010 (RU 2009 5821).
 
 7
 
@@ -515,14 +515,37 @@ Introdotto dall’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicaz
 
 Commercio
 
-1bis Se una pubblicità menziona il numero telefonico o altre serie di segni o lettere di
-una prestazione a pagamento ai sensi dell’articolo 10 capoverso 1 lettera q, deve
-anche indicare al consumatore la tassa di base e il prezzo al minuto.34 Se è applicato
-un altro modello tariffario, quest’ultimo deve essere chiaramente indicato. L’indicazione del prezzo è pubblicata utilizzando caratteri di grandezza almeno equivalente a
-quella dei caratteri usati nella pubblicità per indicare il numero del servizio a valore
-aggiunto.35
-2 I produttori, gli importatori e i grossisti possono comunicare prezzi indicativi.36
+Capitolo 4: Pubblicità
+Art. 13
 
+Indicazione dei prezzi nella pubblicità in generale35
+
+1 Se, nella pubblicità, sono menzionati prezzi, categorie o limiti di prezzi in cifre,
+
+devono essere indicati i prezzi pagabili effettivamente.
+1bis ...36
+2 I produttori, gli importatori e i grossisti possono comunicare prezzi indicativi.37
+
+Art. 13a38
+
+Indicazione dei prezzi nella pubblicità per i servizi a valore aggiunto
+nel settore delle telecomunicazioni
+
+1 Se una pubblicità menziona il numero telefonico o altre serie di segni o lettere di
+
+una prestazione a pagamento secondo l’articolo 10 capoverso 1 lettera q, deve anche
+indicare al consumatore la tassa di base e il prezzo al minuto.
+2 Se è applicato un altro modello tariffario, quest’ultimo deve essere chiaramente
+
+indicato.
+3 La pubblicità per un numero 090x deve indicare chiaramente che il prezzo vale per
+
+le chiamate a partire dalla rete fissa.
+4 L’indicazione
+
+del prezzo secondo il presente articolo è pubblicata utilizzando
+caratteri di grandezza almeno equivalente a quella dei caratteri usati nella pubblicità
+per indicare il numero del servizio a valore aggiunto.
 Art. 14
 
 Specificazioni
@@ -532,31 +555,14 @@ Specificazioni
 vendita o il genere e l’unità delle prestazioni di servizi e le tariffe cui il prezzo si riferisce.
 2 Le merci devono essere designate secondo la marca, il tipo, le qualità e le caratte-
 
-ristiche.37
+ristiche.39
 3 L’indicazione dei prezzi deve corrispondere all’illustrazione o al testo cui si rife-
 
 risce la merce designata.
 4 Sono riservate prescrizioni più severe applicantisi alla specificazione recata in altri
 
 atti legislativi.
-Art. 1538
 
-Indicazione fallace dei prezzi
-
-Le disposizioni concernenti l’indicazione fallace dei prezzi (art. 16 a 18) s’applicano
-parimente alla pubblicità.
-
-Capitolo 5: Indicazione fallace di prezzi
-Art. 1639
-
-Indicazione di altri prezzi
-
-1 Oltre al prezzo pagabile effettivamente il fornitore può indicare un prezzo compa-
-
-rativo se:
-a.
-
-34
 35
 36
 37
@@ -565,24 +571,39 @@ a.
 
 8
 
-in precedenza ha effettivamente offerto la merce o la prestazione di servizio
-a questo prezzo (autocomparazione);
-Nuovo testo giusta l’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni
-(RS 784.101.1).
-Introdotto dal n. I dell’O del 28 apr. 1999 (RU 1999 1637). Nuovo testo giusta il n. I
-dell’O del 21 gen. 2004, in vigore dal 1° giu. 2004 (RU 2004 827).
+Nuovo testo giusta il n. II dell'O del 4 nov. 2009, in vigore dal 1° lug. 2010
+(RU 2009 5821).
+Introdotto dal n. I dell’O del 28 apr. 1999 (RU 1999 1637). Abrogato dal n. II dell'O del
+4 nov. 2009, con effetto dal 1° lug. 2010 (RU 2009 5821).
 Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999
 (RU 1999 1637).
-Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999
-(RU 1999 1637).
-Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988
-(RU 1988 241).
+Introdotto dal n. II dell'O del 4 nov. 2009, in vigore dal 1° lug. 2010 (RU 2009 5821).
 Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999
 (RU 1999 1637).
 
 Indicazione dei prezzi
 
+Art. 1540
+
 942.211
+
+Indicazione fallace dei prezzi
+
+Le disposizioni concernenti l’indicazione fallace dei prezzi (art. 16 a 18) s’applicano
+parimente alla pubblicità.
+
+Capitolo 5: Indicazione fallace di prezzi
+Art. 1641
+
+Indicazione di altri prezzi
+
+1 Oltre al prezzo pagabile effettivamente il fornitore può indicare un prezzo compa-
+
+rativo se:
+a.
+
+in precedenza ha effettivamente offerto la merce o la prestazione di servizio
+a questo prezzo (autocomparazione);
 
 b.
 
@@ -622,9 +643,23 @@ altri prezzi all’infuori di quelli pagabili effettivamente.
 plica, giusta la presente ordinanza, a tali indicazioni. Sono eccettuate le indicazioni
 concernenti parecchi prodotti di ugual natura, prodotti diversi, gruppi di prodotti o di
 assortimenti, sempre che l’aliquota di riduzione sia la medesima.
-3 Il capoverso 2 si applica per analogia alle prestazioni di servizio.40
+40
+41
 
-Art. 1841
+Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988
+(RU 1988 241).
+Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999
+(RU 1999 1637).
+
+9
+
+942.211
+
+Commercio
+
+3 Il capoverso 2 si applica per analogia alle prestazioni di servizio.42
+
+Art. 1843
 
 Produttori, importatori e grossisti
 
@@ -636,21 +671,7 @@ agli importatori e ai grossisti.
 prezzi indicativi o mettere a disposizione liste di prezzi, cataloghi di prezzi o simili
 destinati al consumatore, a condizione che i prezzi in questione siano effettivamente
 praticati nel settore del mercato che entra in considerazione per la parte preponderante delle merci o prestazioni di servizi.
-
-40
-41
-
-Introdotto dal n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
-Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999
-(RU 1999 1637).
-
-9
-
-942.211
-
-Commercio
-
-Art. 1942
+Art. 1944
 
 Capitolo 6: Responsabilità
 Art. 20
@@ -658,7 +679,7 @@ L’esercente di fondi di commercio di qualsiasi genere è responsabile dell’i
 corretta dei prezzi e di una pubblicità conforme alle prescrizioni.
 
 Capitolo 7: Disposizioni penali
-Art. 2143
+Art. 2145
 Le infrazioni alla presente ordinanza sono perseguite conformemente alle disposizioni della legge federale del 19 dicembre 1986 contro la concorrenza sleale e della
 legge federale del 9 giugno 1977 sulla metrologia.
 
@@ -672,13 +693,31 @@ Esecuzione
 ordinanza e denunciano le infrazioni alle autorità competenti.
 2 La procedura è retta dal diritto cantonale.
 
+42
+43
+44
+45
+
+10
+
+Introdotto dal n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
+Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999
+(RU 1999 1637).
+Abrogato dal n. I dell’O del 23 ago. 1995 (RU 1995 4186).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988
+(RU 1988 241).
+
+Indicazione dei prezzi
+
 Art. 23
+
+942.211
 
 Alta vigilanza della Confederazione
 
 1 La Confederazione esercita l’alta vigilanza per il tramite del Dipartimento federale
 
-dell’economia44.
+dell’economia46.
 2 Il
 
 Dipartimento federale dell’economia può allestire all’intenzione dei Cantoni
@@ -688,36 +727,11 @@ infrazioni alle autorità cantonali competenti.
 3 Il Dipartimento federale dell’economia può condurre con le branche e con le orga-
 
 nizzazioni interessate negoziati concernenti l’indicazione dei prezzi.
-
-42
-43
-44
-
-10
-
-Abrogato dal n. I dell’O del 23 ago. 1995 (RU 1995 4186).
-Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988
-(RU 1988 241).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic 1997. Di detta modifica è
-stato tenuto conto in tutto il presente testo.
-
-Indicazione dei prezzi
-
 Art. 24
-
-942.211
 
 Modificazione
 
-1. L’ordinanza generale dell’11 aprile 196145 sui prezzi delle merci protette è
-modificata come segue:
-Art. 4
-...
-2. Il decreto del Consiglio federale del 24 luglio 195146 concernente il trasferimento
-dell’imposta sulla cifra d’affari è modificato come segue:
-Titolo
-...
-Art. 1
+1. e 2.47
 ...
 Art. 25
 
@@ -725,19 +739,20 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1979.
 
-Disposizione transitoria concernente la modifica del 21 gennaio 200447
-Fino all’entrata in vigore dell’articolo 4 capoverso 148, i contributi anticipati per lo
+Disposizione transitoria concernente la modifica del 21 gennaio 200448
+Fino all’entrata in vigore dell’articolo 4 capoverso 149, i contributi anticipati per lo
 smaltimento che non sono compresi nel prezzo al minuto devono essere indicati
 separatamente e in modo facilmente leggibile sia in negozio e in vetrina sia nella
 pubblicità.
 
-45
 46
 47
 48
+49
 
-[RU 1961 279, 1999 295 art. 8 lett. a]
-[RU 1951 728]
+Nuova denominazione giusta il DCF non pubblicato del 19 dic 1997. Di detta modifica
+è stato tenuto conto in tutto il presente testo.
+Le modifiche possono essere consultate alla RU 1978 2081.
 RU 2004 827
 Il 1° giu. 2005.
 
