@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "331"
 title: "Straf- und Justizvollzugsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/125192/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/125195/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22445"
 format: "pdf"
 ---
@@ -18,28 +18,27 @@ Straf- und Justizvollzugsgesetz (StJVG)
 Der Kantonsrat,
 nach Einsichtnahme in die Anträge des Regierungsrates vom 6. Dezember 20052 und der Kommission für Justiz und öffentliche Sicherheit
 vom 9. Mai 2006,
-auf der Grundlage der Revision des Schweizerischen Strafgesetzbuches5 vom 13. Dezember 2002 und des Jugendstrafgesetzes vom
-20. Juni 20036,
+auf der Grundlage der Revision des Schweizerischen Strafgesetzbuches6 vom 13. Dezember 2002 und des Jugendstrafgesetzes vom
+20. Juni 20037,
 beschliesst:
 
 1. Abschnitt: Allgemeine Bestimmungen
 § 1. Dieses Gesetz ergänzt den Deliktskatalog des Schweize- Gegenstand
-rischen Strafgesetzbuches5 im Bereich der Übertretungen und regelt
+rischen Strafgesetzbuches6 im Bereich der Übertretungen und regelt
 den Vollzug der strafrechtlichen Sanktionen (Justizvollzug).
-§ 2. 1 Die allgemeinen Bestimmungen des Strafgesetzbuches5 Verhältnis zum
-sowie das Jugendstrafgesetz6 gelten auch für alle nach kantonalem StGB und JStG
-Recht strafbaren Handlungen. Ausdrücklich abweichende Bestimmungen bleiben vorbehalten.
-2 Die Bestimmungen des Strafgesetzbuches5 (Art. 333 und 334) und
-des Jugendstrafgesetzes6 über dessen Verhältnis zu den Vorschriften
+§ 2. 1 Die allgemeinen Bestimmungen des Strafgesetzbuches6 sowie Verhältnis zum
+das Jugendstrafgesetz7 gelten auch für alle nach kantonalem Recht StGB und JStG
+strafbaren Handlungen. Ausdrücklich abweichende Bestimmungen bleiben vorbehalten.
+2 Die Bestimmungen des Strafgesetzbuches6 (Art. 333 und 334) und
+des Jugendstrafgesetzes7 über dessen Verhältnis zu den Vorschriften
 anderer Bundesgesetze gelten sinngemäss für das kantonale Strafrecht.
 3 Der Regierungsrat kann durch Verordnung Bestimmungen über
-die Gegenstände erlassen, für die das Strafgesetzbuch5 eine Verordnungskompetenz des Bundesrates begründet, soweit dieser keine
-Vorschriften erlässt.
+die Gegenstände erlassen, für die das Strafgesetzbuch6 eine Verordnungskompetenz des Bundesrates begründet, soweit dieser keine Vorschriften erlässt.
 § 3. Direktion im Sinne dieses Gesetzes ist die für den Justiz- Zuständige
 Direktion
 vollzug zuständige Direktion des Regierungsrates.
 
-1. 1. 09 - 63
+1. 7. 10 - 69
 
 1
 
@@ -131,7 +130,7 @@ A. Zuständigkeiten
 § 14. 1 Der Direktion obliegen alle im Zusammenhang mit dem Grundsatz
 Vollzug strafrechtlicher Sanktionen anfallenden Aufgaben und Entscheide, die nicht ausdrücklich anderen Instanzen übertragen sind.
 2 Der Regierungsrat bezeichnet die Angelegenheiten, deren Erledigung er einer Amtsstelle überträgt.
-§ 15. Der Regierungsrat regelt unter Vorbehalt von § 352 StPO4 Besondere
+§ 15. Der Regierungsrat regelt unter Vorbehalt von § 352 StPO5 Besondere
 die Zuständigkeit für den Bezug von Bussen und Geldstrafen in einer Zuständigkeiten
 a. Geldstrafen
 Verordnung. Er kann eine einzige Stelle mit dem Bezug betrauen.
@@ -139,7 +138,7 @@ und Bussen
 
 § 16. Das Gericht, das eine Massnahme im Sinne von Art. 68–73 b. Massnahmen
 im Sinne von
-StGB5 verhängt, ist für deren Vollzug zuständig.
+StGB6 verhängt, ist für deren Vollzug zuständig.
 
 Art. 68 ff. StGB
 
@@ -150,10 +149,10 @@ Dem Gericht übertragene Entscheide nach einer Verurtei- Richterliche
 Entscheide
 lung fällt die Instanz, deren Entscheid in Rechtskraft erwachsen ist.
 2 Begehren sind schriftlich zu stellen und zu begründen. Die Direktion hat Parteistellung.
-§ 18. Der Regierungsrat ist für die Wahl der Kommission im FachSinne von Art. 62 d und 64 b StGB5 zuständig. Er regelt die Einzel- kommission
+§ 18. Der Regierungsrat ist für die Wahl der Kommission im FachSinne von Art. 62 d und 64 b StGB6 zuständig. Er regelt die Einzel- kommission
 heiten in einer Verordnung.
 
-1. 1. 09 - 63
+1. 7. 10 - 69
 
 3
 
@@ -191,7 +190,7 @@ Gründen sofort vollzogen werden muss:
 a. Fluchtgefahr,
 b. erhebliche Gefährdung des Massnahmezweckes oder
 c. erhebliche Gefährdung der Öffentlichkeit.
-2 In Fällen von Art. 95 Abs. 5 StGB5 kann dem für die Rückversetzung in den Massnahmevollzug zuständigen Gericht die Anordnung
+2 In Fällen von Art. 95 Abs. 5 StGB6 kann dem für die Rückversetzung in den Massnahmevollzug zuständigen Gericht die Anordnung
 von Sicherheitshaft beantragt werden, wenn ernsthaft zu erwarten ist,
 dass die entlassene Person neue Straftaten begeht.
 3 Die Sicherheitshaft wird nach den Regeln des Vollzugs von Freiheitsstrafen durchgeführt.
@@ -235,7 +234,7 @@ oder stationäre Massnahme und ist die verurteilte Person mit dem
 sofortigen Vollzugsantritt einverstanden, teilt das Gericht dem Amt
 diesen Entscheid unter Beilage der Akten unverzüglich mit.
 
-1. 1. 09 - 63
+1. 7. 10 - 69
 
 5
 
@@ -280,9 +279,8 @@ Kostenbeteiligung
 Rechtsmittel
 
 § 29. 1 Die Vollzugsanordnungen der Gerichte sind mit Rekurs
-gemäss Strafprozessordnung4 anfechtbar.
-2 Die Anordnungen der Verwaltungsbehörden sind an die vorgesetzte Behörde weiterziehbar. Der Rekursentscheid ist endgültig,
-sofern nicht der Weiterzug an eine richterliche Behörde offen steht.
+gemäss Strafprozessordnung5 anfechtbar.
+2 Anordnungen der Verwaltungsbehörden können gemäss dem Verwaltungsrechtspflegegesetz vom 24. Mai 19594 angefochten werden.8
 
 Aufsichtsbeschwerde
 
@@ -295,6 +293,7 @@ Vollzugsverordnung
 a. die Verfahren zur Vorbereitung, Durchführung und Beendigung
 der gemeinnützigen Arbeit, der Freiheitsstrafen und Massnahmen
 sowie des vorzeitigen Straf- und Massnahmeantritts,
+
 6
 
 Straf- und Justizvollzugsgesetz (StJVG)
@@ -304,8 +303,8 @@ Straf- und Justizvollzugsgesetz (StJVG)
 b. den Vollzug freiheitsentziehender Sanktionen in staatlichen Einrichtungen, insbesondere die Rechte und Pflichten der Verurteilten im Anstaltsalltag,
 c. die Durchführung der Bewährungshilfe und der Weisungskontrolle,
 d. die Rahmenbedingungen der Zusammenarbeit mit Privaten im
-Sinne von Art. 379 StGB5,
-e. die Einzelheiten der Verpflichtung der verurteilten Person zur teilweisen Kostenübernahme gemäss Art. 380 StGB5.
+Sinne von Art. 379 StGB6,
+e. die Einzelheiten der Verpflichtung der verurteilten Person zur teilweisen Kostenübernahme gemäss Art. 380 StGB6.
 § 32. Der Regierungsrat kann mit andern Kantonen Verein- Interkantonale
 Vereinbarungen
 barungen treffen
@@ -325,7 +324,7 @@ f. über die Fachkommission gemäss § 18.
 C. Besondere Vorschriften über den Vollzug jugendstrafrechtlicher
 Sanktionen
 § 33. 1 Die Jugendanwältin oder der Jugendanwalt vollzieht Ent- Zuständigkeit
-scheide, mit denen Schutzmassnahmen oder Strafen des JStG6 ange- a. Im Allgemeinen
+scheide, mit denen Schutzmassnahmen oder Strafen des JStG7 ange- a. Im Allgemeinen
 ordnet werden. Besondere Vorschriften bleiben vorbehalten.
 2 Die Jugendanwältin oder der Jugendanwalt zieht die Organe der
 Jugendhilfe bei, namentlich wenn diese sich mit dem Fall schon befasst
@@ -333,9 +332,9 @@ haben.
 § 34. Wo das Bundesrecht den Vollzugsentscheid einer urteilen- b. Entscheide
 den Behörde verlangt, ist jene Behörde zuständig, die den erstinstanz- der urteilenden
 Behörde
-lichen Entscheid erlassen hat. § 384 StPO4 bleibt vorbehalten.
+lichen Entscheid erlassen hat. § 384 StPO5 bleibt vorbehalten.
 
-1. 1. 09 - 63
+1. 7. 10 - 69
 
 7
 
@@ -345,11 +344,10 @@ Straf- und Justizvollzugsgesetz (StJVG)
 
 Rechtsmittel
 
-§ 35. 1 Entscheide im Vollzugsverfahren, die sich auf das Jugendstrafgesetz stützen, sind mit Rekurs gemäss Strafprozessordnung4 anfechtbar.
-2 Andere Entscheide sind an die vorgesetzte Behörde weiterziehbar. Der Rekursentscheid ist endgültig, sofern nicht der Weiterzug
-an eine richterliche Behörde offen steht.
+§ 35. 1 Entscheide im Vollzugsverfahren, die sich auf das Jugendstrafgesetz stützen, sind mit Rekurs gemäss Strafprozessordnung5 anfechtbar.
+2 Andere Entscheide können gemäss dem Verwaltungsrechtspflegegesetz4 angefochten werden.8
 3 Gegen Entscheide der Jugendanwältin oder des Jugendanwaltes
-als urteilende Behörde ist die Einsprache nach § 384 Abs. 5 StPO4
+als urteilende Behörde ist die Einsprache nach § 384 Abs. 5 StPO5
 zulässig.
 
 Strafvollzugskosten
@@ -358,7 +356,7 @@ Strafvollzugskosten
 
 Massnahmevollzugskosten
 
-§ 37. Die Direktion erhebt auf Grund der Abklärungen und des
+§ 37. Die Direktion erhebt aufgrund der Abklärungen und des
 Antrages der Jugendanwaltschaft von Verurteilten und ihren Eltern
 angemessene Ersatzleistungen. Versicherungsleistungen und Schulbeiträge, auf welche Verurteilte einen Rechtsanspruch haben, werden
 zur Kostendeckung verwendet.
@@ -375,7 +373,7 @@ Anordnung von
 Haft
 
 § 39. Wo das kantonale Recht eine Bestrafung mit Haft vorsieht,
-kann nur Busse gemäss Art. 106 StGB5 ausgesprochen werden.
+kann nur Busse gemäss Art. 106 StGB6 ausgesprochen werden.
 
 Übergangsbestimmungen
 a. Geltendes
@@ -407,11 +405,14 @@ OS 61, 391. Inkrafttreten: 1. Januar 2007 (OS 61, 420).
 ABl 2005, 1483.
 3 Heute § 23 des Gesetzes über die Information und den Datenschutz (IDG)
 vom 12. Februar 2007 (LS 170.4).
-4 LS 321.
-5 SR 311.0.
-6 SR 311.1.
+4 LS 175.2.
+5 LS 321.
+6 SR 311.0.
+7 SR 311.1.
+8 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
 2
 
-1. 1. 09 - 63
+1. 7. 10 - 69
 
 9
