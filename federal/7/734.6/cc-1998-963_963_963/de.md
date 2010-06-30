@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/963_963_963"
 title: "Verordnung vom 2. März 1998 über Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen (VGSEB)"
 short: "VGSEB"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/963_963_963/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-963_963_963-20080101-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/963_963_963/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-963_963_963-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,15 +17,15 @@ in explosionsgefährdeten Bereichen
 734.6
 
 (VGSEB)
-vom 2. März 1998 (Stand am 1. Januar 2008)
+vom 2. März 1998 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 3 und 55 Ziffer 3 des Elektrizitätsgesetzes
-vom 24. Juni 19021 (EleG)
-und Artikel 16 Absatz 2 des Bundesgesetzes vom 19. März 19762 über die
-Sicherheit von technischen Einrichtungen und Geräten (STEG),
-sowie in Ausführung des Bundesgesetzes vom 6. Oktober 19953 über die
-technischen Handelshemmnisse (THG),
+gestützt auf die Artikel 3 und 55 Ziffer 3 des Elektrizitätsgesetzes vom
+24. Juni 19021 (EleG),
+in Ausführung des Bundesgesetzes vom 12. Juni 20092 über
+die Produktesicherheit (PrSG)
+und des Bundesgesetzes vom 6. Oktober 19953 über die technischen
+Handelshemmnisse (THG),4
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -38,7 +38,7 @@ Geltungsbereich
 die zur Verwendung in explosionsgefährdeten Bereichen bestimmt sind.
 2 Sie gilt nicht für Erzeugnisse, die in Artikel 1 Ziffer 4 der EG-Richtlinie 94/9 vom
 
-23. März 19944 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für
+23. März 19945 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für
 Geräte und Schutzsysteme zur bestimmungsgemässen Verwendung in explosionsgefährdeten Bereichen (Ex-Geräte-Richtlinie) aufgeführt sind.
 Art. 2
 
@@ -47,20 +47,22 @@ Begriffe
 In dieser Verordnung bedeuten:
 a.
 
-Geräte: Maschinen, Betriebsmittel, stationäre oder ortsbewegliche Vorrichtungen, Steuerungs- und Ausrüstungsteile sowie Warn- und Vorbeugungssysteme, die einzeln oder kombiniert zur Erzeugung, Übertragung, Speicherung, Messung, Regelung oder Umwandlung von Energien und zur Verarbeitung von Werkstoffen bestimmt sind und eigene potentielle Zündquellen
-aufweisen und dadurch eine Explosion verursachen können;
+Geräte: Maschinen, Betriebsmittel, stationäre oder ortsbewegliche Vorrichtungen, Steuerungs- und Ausrüstungsteile sowie Warn- und Vorbeugungssysteme, die einzeln oder kombiniert zur Erzeugung, Übertragung, Speicherung, Messung, Regelung oder Umwandlung von Energien und zur Verar-
 
 AS 1998 963
 1
 SR 734.0
 2
-SR 819.1
+SR 930.11
 3
 SR 946.51
 4
+Fassung gemäss Anhang 4 Ziff. II 2 der V über die Produktesicherheit vom 19. Mai 2010,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
+5
 ABl. Nr. L 100 vom 19.4.1994, S. 1, berichtigt durch ABl. Nr. L 257 vom 10.10.1996,
-S. 44. Der Text der Richtlinie kann beim Schweizerischen Informationszentrum für
-technische Regeln (switec), Mühlebachstrasse 54, 8008 Zürich, bezogen werden.
+S. 44. Der Text der Richtlinie kann bezogen werden beim Schweiz. Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; Telefon
+052 224 54 54; www.snv.ch
 
 1
 
@@ -68,6 +70,8 @@ technische Regeln (switec), Mühlebachstrasse 54, 8008 Zürich, bezogen werden.
 
 Energie
 
+beitung von Werkstoffen bestimmt sind und eigene potentielle Zündquellen
+aufweisen und dadurch eine Explosion verursachen können;
 b.
 
 Schutzsysteme: Vorrichtungen mit Ausnahme der Komponenten von Geräten
@@ -114,9 +118,8 @@ oder Gebrauch in der Schweiz.
 
 systemen und Hilfseinrichtungen zu gewerblichen Zwecken im eigenen Betrieb, falls
 zuvor kein Inverkehrbringen nach Absatz 1 stattgefunden hat.
-3 Nicht als Inverkehrbringen gilt die Übertragung zur Durchführung von Funktions-
+3 …6
 
-oder Sicherheitstests, zur Weiterbearbeitung oder zum Export.
 Art. 4
 
 Sicherheit
@@ -125,7 +128,13 @@ Geräte, Schutzsysteme und Hilfseinrichtungen dürfen bei richtiger Installation
 Wartung sowie bei bestimmungsgemässer Verwendung weder Personen noch
 Sachen gefährden.
 
+6
+
 2
+
+Aufgehoben durch Ziff. I 2 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen
+Verordnungsrechts im Bereich Produktesicherheit, mit Wirkung seit 1. Juli 2010
+(AS 2010 2749).
 
 Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
 
@@ -152,7 +161,7 @@ grundlegenden Anforderungen zu konkretisieren.
 sche Normen zu schaffen.
 4 Die bezeichneten technischen Normen werden mit Titel sowie Fundstelle im Bun-
 
-desblatt veröffentlicht5.
+desblatt veröffentlicht7.
 Art. 7
 
 Konformitätserklärung
@@ -168,7 +177,7 @@ lungen, die eine Konformitätserklärung verlangen, kann eine einzige Erklärung
 
 Englisch abgefasst sein und folgende Angaben enthalten:
 
-5
+7
 
 a.
 
@@ -187,8 +196,8 @@ d.
 
 gegebenenfalls Namen und Adresse der Prüf- und Konformitätsbewertungsstelle nach Artikel 11;
 
-Die Listen der Titel der bezeichneten Normen und deren Texte können bei switec bezogen
-werden.
+Die Listen der Titel der bezeichneten Normen und deren Texte können beim switec
+bezogen werden.
 
 3
 
@@ -251,9 +260,9 @@ Dokumentation.
 die zu ihrer Beurteilung erforderlichen Auskünfte in einer schweizerischen Amtssprache oder in Englisch erteilt werden.
 3 Die technischen Unterlagen müssen während zehn Jahren seit der Herstellung des
 
-Gerätes, des Schutzsystemes oder der Hilfseinrichtung vorgelegt werden können.
-Bei Serienanfertigungen beginnt die Frist mit der Herstellung des letzten Exemplars
-zu laufen.
+Gerätes, des Schutzsystems oder der Hilfseinrichtung vorgelegt werden können. Bei
+Serienanfertigungen beginnt die Frist mit der Herstellung des letzten Exemplars zu
+laufen.
 4
 
 Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
@@ -273,14 +282,12 @@ Produkte» (Anhang 4) durchgeführt werden.
 
 rien M2 und 2 muss das Verfahren «Baumusterprüfung» (Anhang 2) in Verbindung
 mit dem Verfahren «Konformität mit der Bauart» (Anhang 5) oder mit dem Verfahren «Qualitätssicherung Produkte» (Anhang 6) durchgeführt werden.
-3 Für die übrigen Geräte der Gerätekategorien M2 und 2 muss das Verfahren «Inter-
+3 Für die übrigen Geräte der Gerätekategorien M2 und 2 muss das Verfahren «In-
 
-ne Fertigungskontrolle» (Anhang 7) durchgeführt werden, und die dafür notwendigen Unterlagen müssen einer Stelle nach Artikel 11 zur Aufbewahrung übergeben werden.
-4 Für
+terne Fertigungskontrolle» (Anhang 7) durchgeführt werden, und die dafür notwendigen Unterlagen müssen einer Stelle nach Artikel 11 zur Aufbewahrung übergeben werden.
+4 Für die Gerätekategorie 3 muss das Verfahren «Interne Fertigungskontrolle» (An-
 
-die Gerätekategorie 3 muss das Verfahren «Interne Fertigungskontrolle»
-(Anhang 7) durchgeführt werden.
-
+hang 7) durchgeführt werden.
 5 Anstelle der Verfahren nach den Absätzen 1–4 kann in jedem Fall das Verfahren
 
 «Einzelprüfung» (Anhang 8) durchgeführt werden.
@@ -306,11 +313,11 @@ Prüf- und Konformitätsbewertungsstellen
 
 grund der Verfahren nach Artikel 10 ausstellen, müssen:
 
-6
+8
 
 a.
 
-nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19966
+nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19968
 akkreditiert sein;
 
 b.
@@ -360,7 +367,7 @@ b.
 
 die notwendigen Massnahmen zum Schutz von Personen und Sachen getroffen worden sind.
 
-5. Abschnitt: Nachträgliche Kontrolle
+5. Abschnitt: Marktüberwachung9
 Art. 14
 
 Grundsatz
@@ -373,22 +380,22 @@ wonach ein Gerät, ein Schutzsystem oder eine Hilfseinrichtung den Vorschriften
 nicht entspricht.
 2 Vollzugsorgane sind:
 
-a.
+9
 
 6
 
-für Geräte, Schutzsysteme und Hilfseinrichtungen mit elektrischen Zündquellen sowie für elektrische Installationen in explosionsgefährdeten Bereichen: die Kontrollstelle nach Artikel 21 EleG;
+Fassung gemäss Ziff. I 2 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
 
 Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
 
-b.
+a.
 
 734.6
 
-für die übrigen Geräte, Schutzsysteme und Hilfseinrichtungen: die Organe
-nach Artikel 11 der Verordnung vom 12. Juni 19957 über die Sicherheit von
-technischen Einrichtungen und Geräten (STEV).
+für Geräte, Schutzsysteme und Hilfseinrichtungen mit elektrischen Zündquellen sowie für elektrische Installationen in explosionsgefährdeten Bereichen: die Kontrollstelle nach Artikel 21 EleG;
 
+b.10 für die übrigen Geräte, Schutzsysteme und Hilfseinrichtungen: die Organe
+nach Artikel 20 der Verordnung vom 19. Mai 201011 über die Produktesicherheit (PrSV).
 3 Die Vollzugsorgane können von der Zollverwaltung für eine festgesetzte Dauer
 
 Meldungen über die Einfuhr genau bezeichneter Geräte, Schutzsysteme und Hilfseinrichtungen verlangen.
@@ -396,11 +403,11 @@ Art. 15
 
 Befugnisse der Vollzugsorgane
 
-1 Im Rahmen der nachträglichen Kontrolle sind die Vollzugsorgane befugt, die für
+1 Im Rahmen der Marktüberwachung sind die Vollzugsorgane befugt, die für den
 
-den Nachweis der Konformität von Geräten, Schutzsystemen und Hilfseinrichtungen
+Nachweis der Konformität von Geräten, Schutzsystemen und Hilfseinrichtungen
 erforderlichen Unterlagen und Informationen zu verlangen, Muster zu erheben und
-Prüfungen zu veranlassen sowie während der üblichen Arbeitszeit die Geschäftsräume zu betreten.
+Prüfungen zu veranlassen sowie während der üblichen Arbeitszeit die Geschäftsräume zu betreten.12
 2 Bringt der Inverkehrbringer die verlangten Unterlagen innerhalb der von den Voll-
 
 zugsorganen festgesetzten Frist nicht oder nicht vollständig bei, so können diese eine
@@ -425,32 +432,35 @@ die Kosten der Überprüfung.
 
 bringer Gelegenheit zur Stellungnahme. Für die Überprüfung ist ihr ein Gerät, ein
 Schutzsystem oder eine Hilfseinrichtung ihrer Wahl entschädigungslos zur Verfügung zu stellen.
+
+10
+11
+12
+
+Fassung gemäss Anhang 4 Ziff. II 2 der V über die Produktesicherheit vom 19. Mai 2010,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
+SR 930.111
+Fassung gemäss Ziff. I 2 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
+
+7
+
+734.6
 Art. 16
+
+Energie
 
 Massnahmen
 
 1 Ergibt die Kontrolle oder die Überprüfung, dass Vorschriften dieser Verordnung
 
-verletzt sind, so verfügen die Vollzugsorgane die geeigneten Massnahmen.
-2 Ist es zum Schutz der Sicherheit erforderlich, können die Vollzugsorgane das wei-
-
-tere Inverkehrbringen verbieten, den Rückruf, die Beschlagnahme oder die Einziehung verfügen und die Weiterführung des Betriebes untersagen oder einschränken
-sowie die getroffenen Massnahmen veröffentlichen.
+verletzt sind, so verfügen die Vollzugsorgane Massnahmen nach Artikel 10
+Absätze 2–5 PrSG.13
+2 …14
 3 Für
 
 solche Verfügungen erheben die Vollzugsorgane eine Gebühr nach den
 Bestimmungen der für sie anwendbaren Gebührenordnung und auferlegen den
 Betroffenen die erwachsenen Kosten.
-
-7
-
-SR 819.11
-
-7
-
-734.6
-
-Energie
 
 4 Die Vollzugsorgane sind zuständig für die Gewährung der internationalen Amts-
 
@@ -459,30 +469,51 @@ Art. 17
 
 Koordination
 
-1 Die Kommission für technische Einrichtungen und Geräte (Kommission) berät die
-
-Vollzugsorgane bei der Koordination ihrer Kontrolltätigkeiten. Die Kompetenzen
-der Kommission richten sich nach Artikel 9 STEG.
+1 …15
 2 Die Vollzugsorgane informieren sich gegenseitig sowie die Kommission über die
 
 Ergebnisse ihrer Kontrolltätigkeit und melden insbesondere festgestellte Mängel an
 Geräten, Schutzsystemen und Hilfseinrichtungen.
 
 6. Abschnitt: Rechtsmittel
-Art. 18
+Art. 1816
 Der Rechtsschutz gegen Verfügungen der Vollzugsorgane nach Artikel 14 Absatz 2
 richtet sich in den Fällen von Buchstabe a nach Artikel 23 EleG und in den Fällen
-von Buchstabe b nach Artikel 12 STEG.8
+von Buchstabe b nach Artikel 15 PrSG.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 19
 
 Übergangsbestimmung
 
-1 ...9
+1 ...17
 2 Wurden elektrische Geräte, Schutzsysteme und Hilfseinrichtungen nach techni-
 
-schen Normen der A- oder B-Generation geprüft, so müssen sie vor dem Inverkehrbringen vom Eidgenössischen Starkstrominspektorat zugelassen werden. Die Zulassung wird erteilt, wenn aufgrund von Prüfprotokollen einer Stelle nach Artikel 11
+schen Normen der A- oder B-Generation geprüft, so müssen sie vor dem Inverkehr13
+14
+
+15
+16
+17
+
+8
+
+Fassung gemäss Ziff. I 2 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
+Aufgehoben durch Ziff. I der V vom 11. Juni 2010 zur Bereinigung des sektoriellen
+Verordnungsrechts im Bereich Produktesicherheit, mit Wirkung seit 1. Juli 2010
+(AS 2010 2749).
+Aufgehoben durch Anhang 4 Ziff. II 2 der V über die Produktesicherheit vom 19. Mai
+2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2583).
+Fassung gemäss Anhang 4 Ziff. II 2 der V über die Produktesicherheit vom 19. Mai 2010,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
+Aufgehoben durch Ziff. IV 26 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
+Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
+
+734.6
+
+bringen vom Eidgenössischen Starkstrominspektorat zugelassen werden. Die Zulassung wird erteilt, wenn aufgrund von Prüfprotokollen einer Stelle nach Artikel 11
 nachgewiesen wird, dass die Geräte, Schutzsysteme oder Hilfseinrichtungen den
 grundlegenden Anforderungen entsprechen.
 3 Werden elektrische Geräte, Schutzsysteme und Hilfseinrichtungen nach techni-
@@ -490,21 +521,7 @@ grundlegenden Anforderungen entsprechen.
 schen Normen einer jüngeren Normengeneration (C-Generation oder höhere)
 geprüft, so müssen sie vor dem Inverkehrbringen vom Eidgenössischen Starkstrominspektorat zugelassen werden. Die Zulassung wird erteilt, wenn aufgrund von Prüfprotokollen, Prüfberichten oder Konformitätsbescheinigungen einer Stelle nach
 Artikel 11 nachgewiesen wird, dass die Geräte, Schutzsysteme oder Hilfseinrichtungen den grundlegenden Anforderungen entsprechen.
-
-8
-9
-
-8
-
-Fassung gemäss Ziff. I 7 der V vom 2. Febr. 2000 (AS 2000 762).
-Aufgehoben durch Ziff. IV 26 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-
-Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
-
 Art. 20
-
-734.6
 
 Inkrafttreten
 
@@ -646,7 +663,7 @@ Verfahren «Baumusterprüfung»
 1
 
 Die «Baumusterprüfung» ist das Verfahren, bei dem eine Konformitätsbewertungsstelle prüft und bestätigt, dass ein für die betreffende Produktion
-repräsentatives Muster den einschlägigen Vorschriften der Ex-GeräteRichtlinie entspricht.
+repräsentatives Muster den einschlägigen Vorschriften der Ex-Geräte-Richtlinie entspricht.
 
 2
 
@@ -715,8 +732,7 @@ erforderlichen Prüfungen durchgeführt werden sollen.
 5
 
 Entspricht das Baumuster den Bestimmungen der Ex-Geräte-Richtlinie, stellt
-die Konformitätsbewertungsstelle dem Antragsteller eine Baumusterprüfbescheinigung aus. Die Bescheinigung enthält Namen und Anschrift des
-Herstellers, Ergebnisse der Prüfung und die für die Identifizierung des zugelassenen Baumusters erforderlichen Angaben.
+die Konformitätsbewertungsstelle dem Antragsteller eine Baumusterprüfbescheinigung aus. Die Bescheinigung enthält Namen und Anschrift des Herstellers, Ergebnisse der Prüfung und die für die Identifizierung des zugelassenen Baumusters erforderlichen Angaben.
 
 5.1
 
@@ -734,13 +750,13 @@ auszustellen, so gibt sie dafür eine ausführliche Begründung.
 Der Antragsteller unterrichtet die Konformitätsbewertungsstelle, der die
 technischen Unterlagen zur Baumusterprüfbescheinigung vorliegen, über
 alle Änderungen an dem zugelassenen Produkt, die einer neuen Zulassung
-bedürfen, soweit diese Änderungen die Übereinstimmung mit den grundlegenden Anforderungen oder den vorgeschriebenen Bedingungen für die
-Benutzung des Geräts oder Schutzsystems beeinträchtigen können. Diese
-neue Zulassung wird in Form einer Ergänzung der ursprünglichen Baumusterprüfbescheinigung erteilt.
+bedürfen, soweit diese Änderungen die Übereinstimmung mit den grundlegenden Anforderungen oder den vorgeschriebenen Bedingungen für die Benutzung des Geräts oder Schutzsystems beeinträchtigen können. Diese neue
+Zulassung wird in Form einer Ergänzung der ursprünglichen Baumusterprüfbescheinigung erteilt.
 
 7
 
-Jede Konformitätsbewertungsstelle macht den übrigen Konformitätsbewertungsstellen einschlägige Angaben über die Baumusterprüfbescheinigungen und die ausgestellten bzw. zurückgezogenen Ergänzungen.
+Jede Konformitätsbewertungsstelle macht den übrigen Konformitätsbewertungsstellen einschlägige Angaben über die Baumusterprüfbescheinigungen
+und die ausgestellten bzw. zurückgezogenen Ergänzungen.
 
 8
 
@@ -804,18 +820,17 @@ Kopie der Baumusterprüfsbescheinigung.
 Das Qualitätssicherungssystem muss die Übereinstimmung der Geräte mit
 der in der Baumusterprüfbescheinigung beschriebenen Bauart und mit den
 für sie geltenden Anforderungen der Ex-Geräte-Richtlinie gewährleisten.
-Alle vom Hersteller berücksichtigten Grundlagen, Anforderungen und
-Vorschriften sind systematisch und ordnungsgemäss in Form schriftlicher
-Massnahmen, Verfahren und Anweisungen zusammenzustellen. Diese
-Unterlagen über das Qualitätssicherungssystem sollen sicherstellen, dass die
-Qualitätssicherungsprogramme, -pläne, -handbücher und -berichte einheitlich ausgelegt werden.
+Alle vom Hersteller berücksichtigten Grundlagen, Anforderungen und Vorschriften sind systematisch und ordnungsgemäss in Form schriftlicher Massnahmen, Verfahren und Anweisungen zusammenzustellen. Diese Unterlagen
+über das Qualitätssicherungssystem sollen sicherstellen, dass die Qualitätssicherungsprogramme, -pläne, -handbücher und -berichte einheitlich ausgelegt
+werden.
 Sie müssen insbesondere eine angemessene Beschreibung folgender Punkte
 enthalten:
 – Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und
 Befugnisse des Managements in Bezug auf die Gerätequalität;
 – Fertigungsverfahren, Qualitätskontroll- und Qualitätssicherungstechniken und andere systematische Massnahmen;
 – Untersuchungen und Prüfungen, die vor, während und nach der Herstellung durchgeführt werden (mit Angabe ihrer Häufigkeit);
-– Qualitätssicherungsunterlagen wie Kontrollberichte, Prüf- und Eichdaten, Berichte über die Qualifikation der in diesem Bereich beschäftigten Mitarbeiter usw.;
+– Qualitätssicherungsunterlagen wie Kontrollberichte, Prüf- und Eichdaten, Berichte über die Qualifikation der in diesem Bereich beschäftigten
+Mitarbeiter usw.;
 
 16
 
@@ -834,8 +849,7 @@ Die Konformitätsbewertungsstelle bewertet das Qualitätssicherungssystem,
 um festzustellen, ob es die in Ziffer 3.2 genannten Anforderungen erfüllt.
 Bei Qualitätssicherungssystemen, die die entsprechende harmonisierte Norm
 anwenden, wird von der Erfüllung dieser Anforderungen ausgegangen. Mindestens ein Mitglied des Bewertungsteams soll über Erfahrungen mit der
-Bewertung der betreffenden Gerätetechnik verfügen. Das Bewertungsverfahren umfasst auch eine Kontrollbesichtigung des Herstellerwerks. Die
-Entscheidung wird dem Hersteller mitgeteilt. Die Mitteilung enthält die
+Bewertung der betreffenden Gerätetechnik verfügen. Das Bewertungsverfahren umfasst auch eine Kontrollbesichtigung des Herstellerwerks. Die Entscheidung wird dem Hersteller mitgeteilt. Die Mitteilung enthält die
 Ergebnisse der Prüfung und eine Begründung der Entscheidung.
 
 3.4
@@ -860,7 +874,8 @@ erfüllt.
 
 4.2
 
-Der Hersteller gewährt der Konformitätsbewertungsstelle zu Inspektionszwecken Zugang zu den Herstellungs-, Abnahme-, Prüf- und Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur Verfügung. Hierzu gehören insbesondere
+Der Hersteller gewährt der Konformitätsbewertungsstelle zu Inspektionszwecken Zugang zu den Herstellungs-, Abnahme-, Prüf- und Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur Verfügung. Hierzu
+gehören insbesondere
 – Unterlagen über das Qualitätssicherungssystem;
 – Qualitätsberichte, wie Prüfberichte, Prüfdaten, Eichdaten, Berichte über
 die Qualifikation der in diesem Bereich beschäftigten Mitarbeiter usw.
@@ -873,13 +888,13 @@ um sicherzustellen, dass der Hersteller das Qualitätssicherungssystem aufrechth
 4.4
 
 Darüber hinaus kann die Konformitätsbewertungsstelle dem Hersteller
-unangemeldete Besuche abstatten. Bei diesen Besuchen kann die Konformitätsbewertungsstelle bei Bedarf Prüfungen zur Kontrolle des ordnungs17
+unangemeldete Besuche abstatten. Bei diesen Besuchen kann die Konformitätsbewertungsstelle bei Bedarf Prüfungen zur Kontrolle des ordnungsge17
 
 734.6
 
 Energie
 
-gemässen Funktionierens des Qualitätssicherungssystems vornehmen oder
+mässen Funktionierens des Qualitätssicherungssystems vornehmen oder
 vornehmen lassen. Sie stellt dem Hersteller einen Bericht über den Besuch
 und im Fall einer Prüfung einen Prüfbericht zur Verfügung.
 5
@@ -888,8 +903,7 @@ Der Hersteller hält mindestens zehn Jahre lang nach Herstellung des letzten
 Geräts folgende Unterlagen für die Behörden zur Verfügung:
 – die Unterlagen gemäss Ziffer 3.1 zweiter Gedankenstrich;
 – die Aktualisierungen gemäss Ziffer 3.4 zweiter Absatz;
-– die Entscheidungen und Berichte der Konformitätsbewertungsstelle
-gemäss Ziffer 3.4 vierter Absatz, Ziffer 4.3 und Ziffer 4.4.
+– die Entscheidungen und Berichte der Konformitätsbewertungsstelle gemäss Ziffer 3.4 vierter Absatz, Ziffer 4.3 und Ziffer 4.4.
 
 6
 
@@ -915,7 +929,8 @@ Bauart entsprechen und die einschlägigen Anforderungen der Ex-GeräteRichtlinie
 
 2
 
-Der Hersteller trifft alle erforderlichen Massnahmen, damit der Fertigungsprozess die Übereinstimmung der Geräte mit der in der Baumusterprüfbescheinigung beschriebenen Bauart und mit den einschlägigen Anforderungen der Ex-Geräte-Richtlinie gewährleistet. Der Hersteller oder sein in der
+Der Hersteller trifft alle erforderlichen Massnahmen, damit der Fertigungsprozess die Übereinstimmung der Geräte mit der in der Baumusterprüfbescheinigung beschriebenen Bauart und mit den einschlägigen Anforderungen
+der Ex-Geräte-Richtlinie gewährleistet. Der Hersteller oder sein in der
 Schweiz niedergelassener Vertreter stellt eine Konformitätserklärung aus.
 
 3
@@ -1022,7 +1037,8 @@ Kopie der Baumusterprüfsbescheinigung.
 Im Rahmen des Qualitätssicherungssystems wird jedes Gerät geprüft. Es
 werden Prüfungen gemäss den in Artikel 6 genannten Normen oder gleichwertige Prüfungen durchgeführt, um die Übereinstimmung mit den massgeblichen Anforderungen der Ex-Geräte-Richtlinie zu gewährleisten.
 Alle vom Hersteller berücksichtigten Grundlagen, Anforderungen und Vorschriften sind systematisch und ordnungsgemäss in Form schriftlicher Massnahmen, Verfahren und Anweisungen zusammenzustellen. Diese Unterlagen
-über das Qualitätssicherungssystem sollen sicherstellen, dass die Qualitätssicherungsprogramme, -pläne, -handbücher und -berichte einheitlich ausgelegt werden.
+über das Qualitätssicherungssystem sollen sicherstellen, dass die Qualitätssicherungsprogramme, -pläne, -handbücher und -berichte einheitlich ausgelegt
+werden.
 Sie müssen insbesondere eine angemessene Beschreibung folgender Punkte
 enthalten:
 – Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und
@@ -1053,8 +1069,8 @@ Prüfung und eine Begründung der Entscheidung.
 Der Hersteller verpflichtet sich, die Verpflichtungen aus dem zugelassenen
 Qualitätssicherungssystem zu erfüllen und dieses so aufrechtzuerhalten, dass
 es angemessen und wirksam bleibt.
-Der Hersteller oder sein Vertreter unterrichtet die Konformitätsbewertungsstelle, die das Qualitätssicherungssystem zugelassen hat, laufend über
-alle geplanten Aktualisierungen des Qualitätssicherungssystems.
+Der Hersteller oder sein Vertreter unterrichtet die Konformitätsbewertungsstelle, die das Qualitätssicherungssystem zugelassen hat, laufend über alle
+geplanten Aktualisierungen des Qualitätssicherungssystems.
 Die Konformitätsbewertungsstelle prüft die geplanten Änderungen und
 entscheidet, ob das geänderte Qualitätssicherungssystem den in Ziffer 3.2
 genannten Anforderungen noch entspricht oder ob eine erneute Bewertung
@@ -1104,8 +1120,7 @@ Der Hersteller hält mindestens zehn Jahre lang nach Herstellung des letzten
 Geräts folgende Unterlagen für die einzelstaatlichen Behörden zur Verfügung:
 – die Unterlagen gemäss Ziffer 3.1 dritter Gedankenstrich;
 – die Aktualisierungen gemäss Ziffer 3.4 zweiter Absatz;
-– die Entscheidungen und Berichte der Konformitätsbewertungsstelle
-gemäss Ziffer 3.4 vierter Absatz, Ziffer 4.3 und Ziffer 4.4.
+– die Entscheidungen und Berichte der Konformitätsbewertungsstelle gemäss Ziffer 3.4 vierter Absatz, Ziffer 4.3 und Ziffer 4.4.
 
 6
 
@@ -1125,9 +1140,8 @@ Verfahren «Interne Fertigungskontrolle»
 
 Die «interne Fertigungskontrolle» ist das Verfahren, bei dem der Hersteller
 oder sein in der Schweiz niedergelassener Vertreter, der die Verpflichtungen
-nach Ziffer 2 erfüllt, sicherstellt und erklärt, dass die Geräte die einschlägigen Anforderungen der Ex-Geräte-Richtlinie erfüllen. Der Hersteller
-oder sein in der Schweiz niedergelassener Vertreter stellt eine schriftliche
-Konformitätserklärung aus.
+nach Ziffer 2 erfüllt, sicherstellt und erklärt, dass die Geräte die einschlägigen Anforderungen der Ex-Geräte-Richtlinie erfüllen. Der Hersteller oder
+sein in der Schweiz niedergelassener Vertreter stellt eine schriftliche Konformitätserklärung aus.
 
 2
 
@@ -1191,8 +1205,8 @@ Konformitätsbescheinigung über die durchgeführten Prüfungen aus.
 
 3
 
-Zweck der technischen Unterlagen ist es, die Bewertung der Übereinstimmung mit den Anforderungen der Ex-Geräte-Richtlinie sowie das Verständnis der Konzeption, der Herstellung und der Funktionsweise des Geräts
-oder Schutzsystems zu ermöglichen.
+Zweck der technischen Unterlagen ist es, die Bewertung der Übereinstimmung mit den Anforderungen der Ex-Geräte-Richtlinie sowie das Verständnis der Konzeption, der Herstellung und der Funktionsweise des Geräts oder
+Schutzsystems zu ermöglichen.
 Die technischen Unterlagen müssen, soweit für die Bewertung erforderlich,
 folgendes enthalten:
 – eine allgemeine Beschreibung des Produkttyps;

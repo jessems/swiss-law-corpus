@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/963_963_963"
 title: "Ordinanza del 2 marzo 1998 sugli apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi (OASAE)"
 short: "OASAE"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/963_963_963/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-963_963_963-20080101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/963_963_963/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-963_963_963-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,15 +17,15 @@ utilizzati in ambienti esplosivi
 734.6
 
 (OASAE)
-del 2 marzo 1998 (Stato 1° gennaio 2008)
+del 2 marzo 1998 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
-visti gli articoli 3 e 55 numero 3 della legge federale del 24 giugno 19021
-concernente gli impianti elettrici a corrente forte e a corrente debole (LIE),
-visto l’articolo 16 capoverso 2 della legge federale del 19 marzo 19762 sulla
-sicurezza delle installazioni e degli apparecchi tecnici (LSIT)
-e in applicazione della legge federale del 6 ottobre 19953 sugli ostacoli tecnici
-al commercio (LOTC),
+visti gli articoli 3 e 55 numero 3 della legge del 24 giugno 19021 sugli impianti
+elettrici (LIE);
+in esecuzione della legge federale del 12 giugno 20092 sulla sicurezza dei prodotti
+(LSPro);
+in esecuzione della legge federale del 6 ottobre 19953 sugli ostacoli tecnici
+al commercio (LOTC),4
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -38,7 +38,7 @@ Campo d’applicazione
 lazioni di supporto utilizzati in ambienti esplosivi.
 2 La presente ordinanza non è applicabile agli apparecchi di cui all’articolo 1 numero
 
-4 della direttiva 94/9/CE del Parlamento europeo e del Consiglio del 23 marzo 19944
+4 della direttiva 94/9/CE del Parlamento europeo e del Consiglio del 23 marzo 19945
 concernente il ravvicinamento delle legislazioni degli Stati membri relative agli
 apparecchi e ai sistemi di protezione destinati ad essere utilizzati in atmosfera esplosiva.
 Art. 2
@@ -51,20 +51,21 @@ a.
 apparecchi: macchine, apparecchiature, dispositivi fissi o mobili, unità di
 comando e di equipaggiamento, sistemi d’allarme e di prevenzione destinati,
 singolarmente o combinati, a produrre, trasmettere, immagazzinare, misurare, regolare o trasformare energie e a trasformare materiali e che presentano
-potenziali sorgenti di ignizione proprie mediante le quali possono provocare
-un’esplosione;
 
 RU 1998 963
 1
 RS 734.0
 2
-RS 819.1
+RS 930.11
 3
 RS 946.51
 4
-GUCE n. L 100 del 19.4.1994, p. 1, rettificato da GUCE n. L 257 del 10.10.1996, p. 44.
-Il testo della direttiva può essere richiesto al Centro informativo svizzero per norme
-tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
+Nuovo testo giusta il n. II 2 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
+5
+GUCE n. L 100 del 19.4.1994, pag. 1, rettificato da GUCE n. L 257 del 10.10.1996, pag.
+44. Il testo della direttiva può essere richiesto al Centro informativo svizzero per norme
+tecniche (switec), Bürglistrasse 29, 8400 Winterthur; 052 224 54 54; www.snv.ch
 
 1
 
@@ -72,6 +73,8 @@ tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
 
 Energia
 
+potenziali sorgenti di ignizione proprie mediante le quali possono provocare
+un’esplosione;
 b.
 
 sistemi di protezione: dispositivi, eccezion fatta per i componenti di apparecchi ai sensi del capoverso 1, che bloccano le esplosioni sul nascere o che
@@ -117,9 +120,8 @@ titolo oneroso o gratuito di apparecchi, sistemi di protezione e installazioni d
 di protezione e installazioni di supporto a scopo professionale in esercizio proprio,
 nel caso in cui non sia preceduta da alcuna immissione in commercio ai sensi del
 capoverso 1.
-3 Non è considerato immissione in commercio il trasferimento volto allo svolgi-
+3 ...6
 
-mento di esperimenti di funzionalità o sicurezza, alla trasformazione o all’esportazione.
 Art. 4
 
 Sicurezza
@@ -127,9 +129,14 @@ Sicurezza
 Se installati e ispezionati in modo corretto e utilizzati in modo conforme, gli apparecchi, i sistemi di protezione e le installazioni di supporto non devono mettere in
 pericolo persone o cose.
 
+6
+
 2
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi – O
+Abrogato dal n. I 2 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in materia
+di sicurezza dei prodotti, con effetto dal 1° lug. 2010 (RU 2010 2749).
+
+Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
 
 734.6
 
@@ -157,7 +164,7 @@ federale dell’economia esterna, le norme tecniche atte a concretare i requisit
 rare norme tecniche.
 4 Le norme tecniche designate sono pubblicate sul foglio federale con titolo e riferi-
 
-mento5.
+mento7.
 Art. 7
 
 Dichiarazione di conformità
@@ -176,7 +183,7 @@ rilasciare una sola dichiarazione.
 
 o in lingua inglese e deve comprendere le indicazioni seguenti:
 
-5
+7
 
 a.
 
@@ -270,7 +277,7 @@ supporto. In caso di produzione in serie, il termine decorre dal momento della f
 
 4
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi – O
+Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
 
 Art. 10
 
@@ -319,11 +326,11 @@ Organismi di controllo e di valutazione della conformità
 
 o certificati in base alla procedura di cui all’articolo 10 devono:
 
-6
+8
 
 a.
 
-essere accreditati ai sensi dell’ordinanza del 17 giugno 19966 sull’accreditamento e sulla designazione;
+essere accreditati ai sensi dell’ordinanza del 17 giugno 19968 sull’accreditamento e sulla designazione;
 
 b.
 
@@ -369,7 +376,7 @@ b.
 
 sono stati presi i provvedimenti necessari alla protezione delle persone e delle cose.
 
-Sezione 5: Controlli a posteriori
+Sezione 5: Sorveglianza del mercato9
 Art. 14
 
 Principio
@@ -382,22 +389,24 @@ indizi fondati di non conformità alle prescrizioni di apparecchi, sistemi di pr
 o installazioni di supporto.
 2 Gli organi esecutivi sono:
 
-a.
+9
 
 6
+
+Nuovo testo giusta il n. I 2 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in
+materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
+
+Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
+
+a.
+
+734.6
 
 per apparecchi, sistemi di protezione e installazioni di supporto con fonti di
 ignizione elettriche come pure per installazioni elettriche in ambienti esplosivi: l’istanza di controllo di cui all’articolo 21 LIE;
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi – O
-
-b.
-
-734.6
-
-per gli altri apparecchi, sistemi di protezione e installazioni di supporto: gli
-organi di cui all’articolo 11 dell’ordinanza del 12 giugno 19957 sulla sicurezza delle installazioni e degli apparecchi tecnici (OSIT).
-
+b.10 per gli altri apparecchi, sistemi di protezione e installazioni di supporto: gli
+organi di cui all’articolo 20 dell’ordinanza del 19 maggio 201011 sulla sicurezza dei prodotti (OSPr).
 3 Per un periodo definito gli organi esecutivi possono richiedere all’Amministra-
 
 zione delle dogane informazioni sull’importazione di apparecchi, sistemi di protezione e installazioni di supporto designati con precisione.
@@ -405,11 +414,11 @@ Art. 15
 
 Competenze degli organi esecutivi
 
-1 Nell’ambito dei controlli a posteriori gli organi esecutivi sono autorizzati a richie-
+1 Nell’ambito della sorveglianza del mercato gli organi esecutivi sono autorizzati a
 
-dere la documentazione e le informazioni necessarie alla prova della conformità di
-apparecchi, sistemi di protezione e installazioni di supporto, a prelevare campioni e a
-far effettuare collaudi come pure ad accedere ai locali commerciali durante il normale orario di lavoro.
+richiedere la documentazione e le informazioni necessarie alla prova della conformità di apparecchi, sistemi di protezione e installazioni di supporto, a prelevare
+campioni e a far effettuare collaudi nonché ad accedere ai locali commerciali durante
+il normale orario di lavoro.12
 2 Se chi mette in commercio non presenta la documentazione richiesta entro il ter-
 
 mine stabilito dagli organi esecutivi o non la fornisce in modo completo, gli organi
@@ -436,28 +445,31 @@ carico di chi mette in commercio.
 commercio la possibilità di esprimersi in merito. Per la verifica ulteriore deve esser
 messo a loro disposizione gratuitamente un apparecchio, un sistema di protezione o
 un’installazione di supporto di loro scelta.
-Art. 16
 
-Provvedimenti
+10
+11
+12
 
-1 Se il controllo o la verifica ulteriore appurano che sono state violate disposizioni
-
-della presente ordinanza, gli organi esecutivi decidono i provvedimenti adeguati.
-2 Se la garanzia della sicurezza lo richiede, gli organi esecutivi possono vietare
-
-l’ulteriore immissione in commercio, ordinare il ritiro, il sequestro o la confisca e
-proibire o limitare il proseguimento dell’esercizio come pure pubblicare i provvedimenti presi.
-
-7
-
-RS 819.11
+Nuovo testo giusta il n. II 2 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
+RS 930.111
+Nuovo testo giusta il n. I 2 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in
+materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
 
 7
 
 734.6
+Art. 16
 
 Energia
 
+Provvedimenti
+
+1 Se il controllo o la verifica ulteriore appurano che sono state violate prescrizioni
+
+della presente ordinanza, gli organi esecutivi decidono provvedimenti secondo
+l’articolo 10 capoversi 2–5 LSPro.13
+2 ... 14
 3 Per decisioni di questo genere gli organi esecutivi riscuotono emolumenti confor-
 
 memente alle disposizioni applicabili e mettono a carico degli interessati i costi che
@@ -469,30 +481,51 @@ Art. 17
 
 Coordinamento
 
-1 La Commissione delle installazioni e degli apparecchi tecnici (Commissione) pre-
-
-sta consulenza agli organi esecutivi nel coordinamento delle loro attività di controllo. Le competenze della Commissione si basano sull’articolo 9 LSIT.
+1 ...15
 2 Gli organi esecutivi si informano vicendevolmente e informano la Commissione
 
 sui risultati della loro attività di controllo e indicano in particolare i difetti appurati
 di apparecchi, sistemi di protezione e installazioni di supporto.
 
 Sezione 6: Rimedi giuridici
-Art. 188
+Art. 1816
 La protezione giuridica contro le decisioni degli organi esecutivi secondo l’articolo
 14 capoverso 2 è retta, nei casi di cui alla lettera a, dall’articolo 23 LIE e, nei casi di
-cui alla lettera b, dall’articolo 12 LSIT.
+cui alla lettera b, dall’articolo 15 LSPro.
 
 Sezione 7: Disposizioni finali
 Art. 19
 
 Disposizione transitoria
 
-1 ...9
+1 ...17
 2 Se gli apparecchi, i sistemi di protezione o le installazioni di supporto elettrici sono
 
 esaminati sulla base delle norme tecniche delle generazioni A o B, prima di essere
 messi in commercio devono essere omologati dall’Ispettorato federale per gli impianti
+13
+14
+15
+16
+17
+
+8
+
+Nuovo testo giusta il n. I 2 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in
+materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
+Abrogato dal n. I 2 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in materia
+di sicurezza dei prodotti, con effetto dal 1° lug. 2010 (RU 2010 2749).
+Abrogato dal n. II 2 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti, con
+effetto dal 1° lug. 2010 (RU 2010 2583).
+Nuovo testo giusta il n. II 2 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
+Abrogato dal n. IV 26 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+
+Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
+
+734.6
+
 a corrente forte. L’omologazione è accordata se, sulla base di certificati di collaudo
 rilasciati da un organismo ai sensi dell’articolo 11, è provato che gli apparecchi, i
 sistemi di protezione o le installazioni di supporto soddisfano i requisiti essenziali.
@@ -502,20 +535,6 @@ esaminati sulla base di norme tecniche più recenti (generazione C o oltre), pri
 essere messi in commercio devono essere omologati dall’Ispettorato federale per gli
 impianti a corrente forte. L’omologazione è accordata se, sulla base di certificati di
 collaudo, rapporti di collaudo o certificati di conformità rilasciati da organismi ai
-
-8
-9
-
-8
-
-Nuovo testo giusta il n. I 7 dell’O del 2 feb. 2000 (RU 2000 762).
-Abrogato dal n. IV 26 dell'O del 22 ago. 2007 concernente l'aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi – O
-
-734.6
-
 sensi dell’articolo 11, è provato che gli apparecchi, i sistemi di protezione o le installazioni di supporto soddisfano i requisiti essenziali.
 Art. 20
 
@@ -572,7 +591,7 @@ I dispositivi automatizzati antiesplosione compresi nella presente categoria gar
 
 10
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi – O
+Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
 
 734.6
 
@@ -647,7 +666,7 @@ destinati ad essere utilizzati in atmosfera esplosiva.
 
 12
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi – O
+Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
 
 734.6
 Allegato 2
@@ -769,7 +788,7 @@ dell’immissione in commercio del prodotto.
 
 14
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi – O
+Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
 
 734.6
 Allegato 3
@@ -889,7 +908,7 @@ effettuare o fare effettuare verifiche al fine di controllare l’effettivo funz
 
 16
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi – O
+Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
 
 734.6
 
@@ -968,7 +987,7 @@ della conformità.
 
 18
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi – O
+Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
 
 734.6
 Allegato 5
@@ -1057,7 +1076,7 @@ del sistema di garanzia della qualità;
 
 20
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi – O
+Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
 
 734.6
 
@@ -1137,7 +1156,7 @@ ritirate per i sistemi di garanzia della sicurezza.
 
 22
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi – O
+Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
 
 734.6
 Allegato 7
