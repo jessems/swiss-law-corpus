@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "173.1"
 title: "Bezirksverwaltungsgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/173.1-067.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/173.1-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22831"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -76,11 +76,11 @@ Die Statthalterin oder der Statthalter[^1] leitet das Statthalteramt und übt de
 
 ###### § 12 b. Aufgaben
 
-<sup>1</sup> Dem Statthalteramt obliegen vor allem die Aufsicht über die Ortspolizei und das Feuerwehrwesen, der Entscheid über Rechtsmittel aus diesen Gebieten und die Handhabung des Übertretungsstrafrechts; besondere Bestimmungen sind vorbehalten.
+<sup>1</sup> Dem Statthalteramt obliegen vor allem die Aufsicht über die Ortspolizei, das Strassenwesen der Gemeinden und das Feuerwehrwesen, der Entscheid über Rechtsmittel aus diesen Gebieten und die Handhabung des Übertretungsstrafrechts; besondere Bestimmungen sind vorbehalten.[^8]
 
 <sup>2</sup> Das Statthalteramt kann sich der Hilfe der Polizei und der Gemeindebehörden bedienen.
 
-<sup>3</sup> Die Statthalterin oder der Statthalter vollzieht besondere Aufträge des Regierungsrates.[^8]
+<sup>3</sup> Die Statthalterin oder der Statthalter vollzieht besondere Aufträge des Regierungsrates.[^9]
 
 # D. Schlussbestimmungen
 
@@ -94,17 +94,17 @@ Die nachstehenden Gesetze werden aufgehoben:
 
 ###### § 14 Änderung bisherigen Rechts
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^9]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^10]
 
 ###### § 15
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^10].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^11].
 
 # Anhang
 
-# Die Bezirke, ihre Hauptorte und die zugehörigen politischen Gemeinden[^11]
+# Die Bezirke, ihre Hauptorte und die zugehörigen politischen Gemeinden[^12]
 
 ## Bezirk Zürich:
 
@@ -161,8 +161,9 @@ Hauptort Dietikon. Zugehörige Gemeinden: Aesch, Birmensdorf, Dietikon, Geroldsw
 [^5]: LS 131.1.
 [^6]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
 [^7]: Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^8]: Eingefügt durch G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
-[^9]: Text siehe OS 49, 363.
-[^10]: In Kraft seit 1. Juli 1985 (OS 49, 369).
-[^11]: Fassung gemäss G Bildung Bezirk Dietikon vom 10. März 1985 (OS 49, 406). In Kraft seit 1. Juli 1989 (OS 50, 455).
-[^12]: LS 177.1.
+[^8]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^9]: Eingefügt durch G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^10]: Text siehe OS 49, 363.
+[^11]: In Kraft seit 1. Juli 1985 (OS 49, 369).
+[^12]: Fassung gemäss G Bildung Bezirk Dietikon vom 10. März 1985 (OS 49, 406). In Kraft seit 1. Juli 1989 (OS 50, 455).
+[^13]: LS 177.1.
