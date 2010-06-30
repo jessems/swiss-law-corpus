@@ -1,28 +1,24 @@
 ---
 jurisdiction: "ZH"
 number: "954.3"
-title: "Verordnung betreffend die Pfandleiher und Feilträger"
+title: "Verordnung über die Pfandleiher"
 lang: "de"
-version: "2006-05-01"
-source: "https://zh.odat.ch/cc/954.3-053.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/954.3-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23130"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung betreffend die Pfandleiher und Feilträger
+Verordnung über die Pfandleiher[^1]
 
-(vom 28. November 1911)[^1]
+(vom 28. November 1911)[^2]
 
-Der Regierungsrat,
-
-in Anwendung und Ergänzung der Art. 907–915 des Schweizerischen Zivilgesetzbuches[^2] und der §§ 202–214 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^3],
-
-verordnet:
+Der Regierungsrat beschliesst:[^1]
 
 ###### § 1
 
-<sup>1</sup> Pfandleiher und Feilträger sind zu ordnungsmässiger Führung von Geschäftsbüchern verpflichtet.
+<sup>1</sup> Pfandleiher sind zu ordnungsmässiger Führung von Geschäftsbüchern verpflichtet.[^1]
 
 <sup>2</sup> Diese Bücher müssen dauerhaft gebunden und mit fortlaufenden Seitenzahlen versehen sein. Bevor sie in Gebrauch genommen werden, sind sie der Polizeibehörde des Ortes, wo der Geschäftsbetrieb stattfinden soll, zur Prüfung und Bestätigung der vorschriftsgemässen Beschaffenheit sowie zur Beglaubigung der Gesamtzahl der Seiten vorzulegen.
 
@@ -44,27 +40,15 @@ Das vom Pfandleiher geführte Pfandleihbuch muss über jedes abgeschlossene Gesc
 - 8. die Zeit der Fälligkeit des Darlehens,
 - 9. die Unterschrift des Übergebers.
 
-###### § 3
+###### § 3[^3]
 
-<sup>1</sup> Der Feilträger hat jedes Kauf- und Verkaufsgeschäft in sein Geschäftsbuch einzutragen.
+###### § 4[^1]
 
-<sup>2</sup> Dieser Eintrag muss enthalten:
+Pfandleiher haben die ihnen von Behörden oder Privaten zugehenden Benachrichtigungen über verlorene oder dem Eigentümer entfremdete Gegenstände, nach der Zeitfolge geordnet, zehn Jahre aufzubewahren und in einem Vormerkbuch zu registrieren. Werden ihnen Gegenstände unter Umständen angeboten, welche gegen den Inhaber den Verdacht des rechtswidrigen Erwerbes erwecken müssen, so haben sie von dem Vorgang alsbald der Polizeibehörde Anzeige zu machen.
 
-- 1. die fortlaufende Nummer des Geschäftes,
-- 2. die Bezeichnung des Gegenstandes,
-- 3. die genaue Adresse des Übergebers oder Verkäufers,
-- 4. den Ort und Tag der Übergabe des Gegenstandes,
-- 5. den Ankaufspreis,
-- 6. den Tag des Wiederverkaufes,
-- 7. den Namen und Wohnort des Käufers.
+###### § 5[^1]
 
-###### § 4
-
-Pfandleiher und Feilträger haben die ihnen von Behörden oder Privaten zugehenden Benachrichtigungen über verlorene oder dem Eigentümer entfremdete Gegenstände, nach der Zeitfolge geordnet, zehn Jahre aufzubewahren und in einem Vormerkbuch zu registrieren. Werden ihnen Gegenstände unter Umständen angeboten, welche gegen den Inhaber den Verdacht des rechtswidrigen Erwerbes erwecken müssen, so haben sie von dem Vorgang alsbald der Polizeibehörde Anzeige zu machen.
-
-###### § 5
-
-Pfandleiher und Feilträger sind verpflichtet, den Polizeiorganen jederzeit den Eintritt in ihre Geschäftsräume zu gestatten und denselben die Geschäftsbücher und die aufbewahrten Gegenstände vorzuzeigen.
+Pfandleiher sind verpflichtet, den Polizeiorganen jederzeit den Eintritt in ihre Geschäftsräume zu gestatten und denselben die Geschäftsbücher und die aufbewahrten Gegenstände vorzuzeigen.
 
 ###### § 6
 
@@ -86,13 +70,11 @@ Pfandleiher und Feilträger sind verpflichtet, den Polizeiorganen jederzeit den 
 
 Bei gewerbsmässigem Ankauf beweglicher Sachen mit Gewährung des Rückkaufrechtes gilt die Zahlung des Kaufpreises als Hingabe des Darlehens, der Unterschied zwischen dem Kaufpreis und dem verabredeten Rückkaufspreis als bedungener Zins und die Übergabe der Sache als Verpfändung für das Darlehen.
 
-###### § 9
+###### § 9[^3]
 
-Die Bewilligung zum Betrieb eines Feilträgereigeschäftes steht der Sicherheitsdirektion[^4] (§ 211 EG zum ZGB)[^3] zu.
+###### § 10[^1]
 
-###### § 10
-
-Die an Pfandleiher oder Feilträger erteilte Bewilligung kann von der zuständigen Behörde jederzeit widerrufen werden, wenn der Pfandleiher oder Feilträger nicht mehr als vertrauenswürdig erscheint oder wegen Übertretung der für sein Geschäft geltenden Vorschriften wiederholt bestraft worden ist. Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches[^5] über das Verbot, einen Beruf, ein Gewerbe oder ein Handelsgeschäft auszuüben.
+Die an Pfandleiher erteilte Bewilligung kann von der zuständigen Behörde jederzeit widerrufen werden, wenn der Pfandleiher nicht mehr als vertrauenswürdig erscheint oder wegen Übertretung der für sein Geschäft geltenden Vorschriften wiederholt bestraft worden ist. Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches[^4] über das Verbot, einen Beruf, ein Gewerbe oder ein Handelsgeschäft auszuüben.
 
 ###### § 11
 
@@ -100,8 +82,7 @@ Die an Pfandleiher oder Feilträger erteilte Bewilligung kann von der zuständig
 
 Diese Verordnung tritt auf den 1. Januar 1912 in Kraft.
 
-[^1]: OS 29, 328 und GS VII, 479.
-[^2]: SR 210.
-[^3]: LS 230.
-[^4]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^5]: SR 311.0.
+[^1]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 389; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^2]: OS 29, 328 und GS VII, 479.
+[^3]: Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 389; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^4]: SR 311.0.
