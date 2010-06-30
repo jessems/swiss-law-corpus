@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "836.11"
 title: "Verordnung zum EG FamZG"
 lang: "de"
-version: "2009-07-01"
-source: "https://zh.odat.ch/cc/836.11-065.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/836.11-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22431"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -171,9 +171,11 @@ Die Übertragung weiterer Aufgaben gemäss § 18 Abs. 1 lit. h EG FamZG durch de
 
 Die Familienausgleichskassen zeigen dem Kantonalen Sozialamt jede Änderung der Verhältnisse, die für die Anerkennung massgeblich sind, unverzüglich an.
 
-###### § 21 c. Verzicht auf Anerkennung
+###### § 21 c. Verzicht auf und Entzug der Anerkennung
 
-Familienausgleichskassen, die nicht mehr als anerkannte Kasse tätig sein wollen, können auf die Anerkennung mit Wirkung auf das Ende eines Kalenderjahres verzichten und zeigen dies dem Kantonalen Sozialamt bis Ende August dieses Jahres an. Dieses trifft die erforderlichen weiteren Anordnungen, wobei die Kasse anzuhören ist.
+<sup>1</sup> Familienausgleichskassen, die nicht mehr als anerkannte Kasse tätig sein wollen, können auf die Anerkennung mit Wirkung auf das Ende eines Kalenderjahres verzichten und zeigen dies dem Kantonalen Sozialamt bis Ende August dieses Jahres an. Dieses trifft die erforderlichen weiteren Anordnungen, wobei die Kasse anzuhören ist.
+
+<sup>2</sup> Der Entzug der Anerkennung erfolgt durch Verfügung des Kantonalen Sozialamtes mit Wirkung auf Beginn eines Kalenderjahres.[^5]
 
 ###### § 22 d. Auflösung der Kasse
 
@@ -187,13 +189,15 @@ Das Kantonale Sozialamt unterrichtet die Kommission für Familienausgleichskasse
 
 ###### § 24 Kostenersatz
 
-Die kantonale Familienausgleichskasse leistet der kantonalen AHV-Ausgleichskasse eine kostendeckende Vergütung für die Besorgung ihrer Geschäfte.
+<sup>1</sup> Die kantonale Familienausgleichskasse leistet der kantonalen AHV-Ausgleichskasse eine kostendeckende Vergütung für die Besorgung ihrer Geschäfte.
+
+<sup>2</sup> Das Kantonale Sozialamt entschädigt die kantonale Familienausgleichskasse für die Führung des Zentralregisters und bestimmt den Ansatz.[^5]
 
 # 3. Abschnitt: Statistik
 
 ###### § 25
 
-Das Kantonale Sozialamt sorgt für die Datenerhebung gemäss Art. 20 der Verordnung über die Familienzulagen vom 31. Oktober 2007[^5].
+Das Kantonale Sozialamt sorgt für die Datenerhebung gemäss Art. 20 der Verordnung über die Familienzulagen vom 31. Oktober 2007[^6].
 
 # 4. Abschnitt: Inkrafttreten
 
@@ -205,4 +209,6 @@ Diese Verordnung tritt am 1. Juli 2009 in Kraft.
 [^2]: LS 836.1.
 [^3]: SR 831.10.
 [^4]: SR 836.2.
-[^5]: SR 836.21.
+[^5]: Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 386; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^6]: SR 836.21.
+[^7]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 386; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
