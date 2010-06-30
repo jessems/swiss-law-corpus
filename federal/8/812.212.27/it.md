@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordinanza del 18 agosto 2004 sui medicamenti per uso veterinario (Ordinanza sui medicamenti veterinari, OMVet)"
 short: "OMvet"
 lang: "it"
-version: "2010-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20100415/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20100415-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui medicamenti per uso veterinario
 812.212.27
 
 (Ordinanza sui medicamenti veterinari, OMVet)
-del 18 agosto 2004 (Stato 15 aprile 2010)
+del 18 agosto 2004 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 2 lettera b, 42 capoverso 3, 44 e 82 capoverso 2
@@ -411,7 +411,7 @@ di castrazione precoce: il fabbisogno per tre mesi al massimo;
 
 d.
 
-per trattamenti antiparassitari: il fabbisogno per dodici mesi al massimo.
+per trattamenti antiparassitari: il fabbisogno per 12 mesi al massimo.
 
 3 Chi sostituisce la persona o rappresenta lo studio che ha concluso la convenzione
 
@@ -502,7 +502,7 @@ almeno i seguenti termini d’attesa:
 
 rispettate mediante i termini d’attesa minimi, il veterinario prescrittore deve prorogare il termine.
 4 Per medicamenti utilizzati per una diversa destinazione conformemente all’articolo
-12 capoverso 3, il termine d’attesa è di 6 mesi.
+12 capoverso 3, il termine d’attesa è di sei mesi.
 5 Per
 
 medicamenti omeopatici, antroposofici e fitoterapeutici omologati si può
@@ -728,9 +728,10 @@ sia facile da pulire.
 2 Il produttore, il suo rappresentante domiciliato in Svizzera o l’importatore collauda
 
 l’impianto prima della messa in esercizio e istruisce il detentore di animali da reddito circa la corretta utilizzazione.
-3 Sono salve le condizioni per la messa in circolazione secondo le disposizioni della
+3 Sono fatte salve le condizioni per l’immissione in commercio secondo le disposi-
 
-legge federale del 19 marzo 197622 sulla sicurezza delle installazioni e degli apparecchi tecnici.
+zioni della legge federale del 12 giugno 200922 sulla sicurezza dei prodotti
+(LSPro).23
 
 Capitolo 3:
 Obbligo di diligenza e di comunicazione dei detentori di animali
@@ -745,10 +746,13 @@ nell’informazione sul medicamento veterinario e nell’istruzione per l’uso.
 trova nell’azienda.
 
 22
+23
 
 10
 
-RS 819.1
+RS 930.11
+Nuovo testo giusta il n. II 3 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
 
 Medicamenti veterinari
 
@@ -777,7 +781,7 @@ scaduti.
 nale dei trattamenti e indicarvi per scritto il tipo di malattia o ferita.
 3 Queste indicazioni devono figurare, nel caso di animali ad unghia fessa, nel certifi-
 
-cato d’accompagnamento di cui all’articolo 12 dell’ordinanza del 27 giugno 199523
+cato d’accompagnamento di cui all’articolo 12 dell’ordinanza del 27 giugno 199524
 sulle epizoozie e, nel caso di cavalli considerati animali da reddito, nel passaporto
 equino, se esiste. Negli altri casi, i terzi devono poter identificare chiaramente
 l’animale.
@@ -791,8 +795,8 @@ alimentari
 La carne, il latte, le uova e il miele, nonché i prodotti che ne derivano non possono
 essere utilizzati quali derrate alimentari, fintanto che per gli animali interessati non è
 scaduto il termine d’attesa per il medicamento veterinario utilizzato. Sono fatte salve
-le disposizioni dell’articolo 10 capoverso 2 dell’ordinanza del 23 novembre 200524
-concernente la macellazione e il controllo delle carni.25
+le disposizioni dell’articolo 10 capoverso 2 dell’ordinanza del 23 novembre 200525
+concernente la macellazione e il controllo delle carni.26
 
 2 Il latte raccolto prima della scadenza del termine d’attesa può essere utilizzato
 
@@ -809,9 +813,9 @@ Ha l’obbligo di tenere un registro chi è autorizzato a dispensare medicamenti
 animali da reddito secondo l’articolo 24 LATer (persone autorizzate a dispensare
 medicamenti) e chi detiene animali da reddito.
 
-23
 24
 25
+26
 
 RS 916.401
 RS 817.190
@@ -836,7 +840,7 @@ b.
 
 i medicamenti veterinari per i quali occorre rispettare un termine d’attesa;
 
-c.26 i medicamenti utilizzati secondo gli articoli 6 e 12, eccettuati quelli di cui
+c.27 i medicamenti utilizzati secondo gli articoli 6 e 12, eccettuati quelli di cui
 all’articolo 13 capoverso 5;
 d.
 
@@ -891,11 +895,11 @@ Detentori di animali da reddito
 1 I detentori di animali da reddito provvedono affinché le persone che utilizzano un
 
 medicamento veterinario secondo l’articolo 26 registrino le seguenti indicazioni in
-un giornale dei trattamenti:27
+un giornale dei trattamenti:28
 a.
 
-26
 27
+28
 
 12
 
@@ -965,7 +969,7 @@ Durata di conservazione
 
 1 I documenti di cui agli articoli 10, 19 e 26–28 come pure l’originale e le copie
 
-della prescrizione di foraggi medicinali e premiscele di medicamenti vanno conservati durante tre anni, ma almeno sino alla conclusione di una procedura in corso.28
+della prescrizione di foraggi medicinali e premiscele di medicamenti vanno conservati durante tre anni, ma almeno sino alla conclusione di una procedura in corso.29
 2 Sono fatti salvi termini di conservazione più lunghi secondo altri testi legislativi.
 
 Capitolo 5: Esecuzione
@@ -978,7 +982,7 @@ Competenza e facoltà
 
 l’esecuzione della legislazione sugli agenti terapeutici in:
 
-28
+29
 
 a.
 
@@ -998,7 +1002,7 @@ Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010
 
 Sostanze terapeutiche
 
-c.29 aziende registrate secondo l’articolo 3 capoverso 3 dell’ordinanza del 23 novembre 200530 sulla produzione primaria.
+c.30 aziende registrate secondo l’articolo 3 capoverso 3 dell’ordinanza del 23 novembre 200531 sulla produzione primaria.
 2 Essi possono in particolare:
 
 a.
@@ -1041,7 +1045,7 @@ medicamenti veterinari consegnati ai singoli acquirenti nel loro settore di cont
 Servizio d’accreditamento svizzero (SAS) e gli organi di controllo, l’Istituto fissa in
 una direttiva tecnica forma e contenuto dei controlli. Con gli uffici federali competenti provvede a far sì che i controlli effettuati in virtù della presente ordinanza siano
 coordinati con i controlli nel settore di competenza di questi uffici.
-Art. 3131
+Art. 3132
 
 Frequenza e delega dei controlli
 
@@ -1051,9 +1055,9 @@ medicamenti per animali da reddito devono essere controllate almeno ogni cinque
 anni, mentre gli studi per soli animali domestici almeno ogni dieci anni.
 2 Controlli supplementari sono effettuati in funzione dei rischi.
 
-29
 30
 31
+32
 
 14
 
@@ -1069,12 +1073,12 @@ Medicamenti veterinari
 
 3 La frequenza dei controlli delle aziende di produzione primaria è stabilita in base
 
-all’ordinanza del 14 novembre 200732 sul coordinamento dei controlli.
+all’ordinanza del 14 novembre 200733 sul coordinamento dei controlli.
 4 Per i controlli i Cantoni possono avvalersi di organi di controllo accreditati secon-
 
-do la norma europea ISO/IEC 1702033 «Criteri generali per il funzionamento dei
+do la norma europea ISO/IEC 1702034 «Criteri generali per il funzionamento dei
 vari tipi di organismi che effettuano attività di ispezione» e secondo l’ordinanza del
-17 giugno 199634 sull’accreditamento e sulla designazione.
+17 giugno 199635 sull’accreditamento e sulla designazione.
 Art. 32
 
 Obbligo di collaborazione
@@ -1126,7 +1130,7 @@ sulle denunce penali depositate.
 2 L’Istituto valuta i rapporti e li pubblica in forma adeguata.
 3 Gli organi di controllo possono inoltrare i rapporti all’Ufficio cantonale di veteri-
 
-naria ai fini della registrazione nel sistema d’informazione centrale di cui all’articolo 65a dell’ordinanza del 27 giugno 199535 sulle epizoozie.36
+naria ai fini della registrazione nel sistema d’informazione centrale di cui all’articolo 65a dell’ordinanza del 27 giugno 199536 sulle epizoozie.37
 Art. 34
 
 Requisiti posti agli organi di controllo
@@ -1135,12 +1139,12 @@ Requisiti posti agli organi di controllo
 
 presente ordinanza devono disporre di un sistema di gestione della qualità secondo
 
-32
 33
-
 34
+
 35
 36
+37
 
 RS 910.15
 Il testo di questa norma può essere chiesto all’Associazione svizzera di normazione
@@ -1158,13 +1162,13 @@ Introdotto dal n. 3 dell'all. all'O del 15 nov. 2006, in vigore dal 1° gen. 200
 Sostanze terapeutiche
 
 norme internazionali riconosciute ed essere accreditati conformemente all’ordinanza
-del 17 giugno 199637 sull’accreditamento e sulla designazione.
+del 17 giugno 199638 sull’accreditamento e sulla designazione.
 2 Gli ispettori devono disporre, nel loro settore specifico, di una qualifica sufficiente
 
 e di esperienza; devono inoltre perfezionarsi costantemente.
 3 Gli ispettori devono essere indipendenti dalle aziende che ispezionano. Nei casi di
 
-cui all’articolo 10 della legge federale del 20 dicembre 196838 sulla procedura
+cui all’articolo 10 della legge federale del 20 dicembre 196839 sulla procedura
 amministrativa devono ricusarsi.
 
 Sezione 2:
@@ -1205,11 +1209,11 @@ autonomamente dati personali.
 
 rilevati.
 4 I dati possono essere pubblicati in forma anonima.
-5 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199239 sulla protezione dei dati.
+5 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199240 sulla protezione dei dati.
 
-37
 38
 39
+40
 
 16
 
@@ -1237,10 +1241,10 @@ Art. 39
 
 Disposizione transitoria
 
-1 …40
+1 …41
 2 Gli organi di controllo devono soddisfare i requisiti di cui all’articolo 34 al più
 tardi entro cinque anni dall’entrata in vigore della presente ordinanza.
-3 …41
+3 …42
 4 Le premiscele di medicamenti, la cui informazione sul medicamento non contiene
 
 indicazioni sull’idoneità della miscela nel processo di lavorazione previsto (art. 19
@@ -1262,8 +1266,8 @@ Entrata in vigore
 
 2006.
 
-40
 41
+42
 
 Abrogato dal n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e gli
 oggetti d’uso, con effetto al 1° gen. 2006 (RU 2005 5451).
@@ -1343,7 +1347,7 @@ di cui all’articolo 27 capoverso 2. Vanno pure iscritte ulteriori visite dell�
 
 Medicamenti veterinari
 
-Allegato 242
+Allegato 243
 (art. 12–14)
 
 Liste delle sostanze attive della medicina veterinaria
@@ -1372,7 +1376,7 @@ K
 Tr
 V
 
-42
+43
 
 Scopo dell’utilizzazione
 = Antiallergici/antistamminici
@@ -2578,9 +2582,9 @@ Allegato 3
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-...43
+...44
 
-43
+44
 
 30
 
@@ -2589,7 +2593,7 @@ Le modifiche possono essere consultate alla RU 2004 4057.
 Medicamenti veterinari
 
 812.212.27
-Allegato 444
+Allegato 445
 (art. 10a)
 
 Sostanze e preparati che non possono essere somministrati ad
@@ -2597,7 +2601,7 @@ animali da reddito
 Le sostanze e i preparati seguenti non possono essere somministrati ad animali da
 reddito:
 
-44
+45
 
 a.
 

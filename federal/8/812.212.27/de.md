@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Verordnung vom 18. August 2004 über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV)"
 short: "TAMV"
 lang: "de"
-version: "2010-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20100415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20100415-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 812.212.27
 
 (Tierarzneimittelverordnung, TAMV)
-vom 18. August 2004 (Stand am 15. April 2010)
+vom 18. August 2004 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 2 Buchstabe b, 42 Absatz 3, 44 und 82 Absatz 2
@@ -710,16 +710,20 @@ sie leicht zu reinigen ist.
 
 nimmt die Anlage vor der Inbetriebnahme ab und instruiert die Nutztierhalterin oder
 den Nutztierhalter über die korrekte Verwendung.
-3 Vorbehalten bleiben die Voraussetzungen für das Inverkehrbringen gemäss den
+3 Vorbehalten
 
-Bestimmungen des Bundesgesetzes vom 19. März 197622 über die Sicherheit von
-technischen Einrichtungen und Geräten.
+bleiben die Voraussetzungen für das Inverkehrbringen nach den
+Bestimmungen des Bundesgesetzes vom 12. Juni 200922 über die Produktesicherheit
+(PrSG).23
 
 22
+23
 
 10
 
-SR 819.1
+SR 930.11
+Fassung gemäss Anhang 4 Ziff. II 3 der V über die Produktesicherheit vom 19. Mai 2010,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
 
 Tierarzneimittelverordnung
 
@@ -760,7 +764,7 @@ lungsjournals abzugeben und darauf festzuhalten, um welche Krankheit oder Verlet
 3 Diese
 
 Angaben sind für Klauentiere im Begleitdokument nach Artikel 12 der
-Tierseuchenverordnung vom 27. Juni 199523 zu machen und für Pferde, die als
+Tierseuchenverordnung vom 27. Juni 199524 zu machen und für Pferde, die als
 Nutztiere gelten, im Pferdepass, soweit ein solcher vorhanden ist. In den übrigen
 Fällen müssen Dritte das Tier eindeutig identifizieren können.
 Art. 24
@@ -771,15 +775,15 @@ Besondere Sorgfaltspflichten beim Gewinnen von Lebensmitteln
 
 als Lebensmittel verwendet werden, solange bei den entsprechenden Tieren die Absetzfrist des eingesetzten Tierarzneimittels nicht abgelaufen ist. Vorbehalten bleiben
 die Bestimmungen von Artikel 10 Absatz 2 der Verordnung vom 23. November
-200524 über das Schlachten und die Fleischkontrolle.25
+200525 über das Schlachten und die Fleischkontrolle.26
 2 Milch, die vor Ablauf der Absetzfrist gewonnen wird, darf als Futtermittel für
 
 Nutztiere verwendet werden. Jede Verwendung ist bei den getränkten Tieren wie ein
 Arzneimitteleinsatz zu dokumentieren. Es sind die Absetzfristen einzuhalten, die für
 das entsprechende Arzneimittel gelten.
-23
 24
 25
+26
 
 SR 916.401
 SR 817.190
@@ -811,7 +815,7 @@ b.
 
 Tierarzneimittel, für die eine Absetzfrist eingehalten werden muss;
 
-c.26 Arzneimittel, die nach den Artikeln 6 und 12 angewendet werden, ausgenommen diejenigen nach Artikel 13 Absatz 5;
+c.27 Arzneimittel, die nach den Artikeln 6 und 12 angewendet werden, ausgenommen diejenigen nach Artikel 13 Absatz 5;
 d.
 
 nicht zulassungspflichtige Tierarzneimittel (Art. 9 Abs. 2 HMG);
@@ -862,7 +866,7 @@ festhalten.
 
 nen Arzneimittel sowie die Belege über jede Rückgabe oder Vernichtung von Arzneimitteln chronologisch geordnet aufbewahren. Sie müssen auch die Anwendungsanweisungen entsprechend dokumentieren.
 
-26
+27
 
 12
 
@@ -879,7 +883,7 @@ Nutztierhalterinnen und Nutztierhalter
 1 Nutztierhalterinnen und Nutztierhalter sorgen dafür, dass Personen, welche ein
 
 Tierarzneimittel nach Artikel 26 anwenden, folgende Aufzeichnungen in einem
-Behandlungsjournal festhalten:27
+Behandlungsjournal festhalten:28
 a.
 
 das Datum der ersten und letzten Anwendung;
@@ -938,11 +942,11 @@ Aufbewahrungsdauer
 
 1 Die Unterlagen nach den Artikeln 10, 19 und 26–28 sowie das Original und die
 
-Kopien der Verschreibung von Fütterungsarzneimitteln und Arzneimittelvormischungen sind während drei Jahren aufzubewahren, mindestens aber bis zum Abschluss eines laufenden Verfahrens.28
+Kopien der Verschreibung von Fütterungsarzneimitteln und Arzneimittelvormischungen sind während drei Jahren aufzubewahren, mindestens aber bis zum Abschluss eines laufenden Verfahrens.29
 2 Längere Aufbewahrungsfristen nach anderen Erlassen bleiben vorbehalten.
 
-27
 28
+29
 
 Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010
 (AS 2010 1299).
@@ -972,8 +976,8 @@ b.
 
 anderen Detailhandelsbetrieben, deren Arzneimittelsortiment zu einem überwiegenden Teil aus Tierarzneimitteln besteht;
 
-c.29 Betrieben, die nach Artikel 3 Absatz 3 der Verordnung vom 23. November
-200530 über die Primärproduktion registriert sind.
+c.30 Betrieben, die nach Artikel 3 Absatz 3 der Verordnung vom 23. November
+200531 über die Primärproduktion registriert sind.
 2 Sie dürfen insbesondere:
 
 a.
@@ -1017,8 +1021,8 @@ in ihrem Kontrollgebiet bezogen haben.
 
 sundheit (BAG), der schweizerischen Akkreditierungsstelle SAS und den Kontrollorganen in einer technischen Weisung Form und Inhalt der Kontrollen fest. Es ist
 zusammen mit den zuständigen Bundesämtern dafür besorgt, dass die Kontrollen
-29
 30
+31
 
 14
 
@@ -1032,7 +1036,7 @@ Tierarzneimittelverordnung
 
 nach dieser Verordnung mit den Kontrollen im Aufgabenbereich dieser Ämter
 koordiniert werden.
-Art. 3131
+Art. 3132
 
 Inspektionsfrequenz und Delegation der Inspektionen
 
@@ -1043,11 +1047,11 @@ zehn Jahre zu inspizieren.
 2 Je nach Risiko werden zusätzliche Inspektionen durchgeführt.
 3 Die Inspektionsfrequenz der Primärproduktionsbetriebe richtet sich nach der In-
 
-spektionskoordinationsverordnung vom 14. November 200732.
+spektionskoordinationsverordnung vom 14. November 200733.
 4 Die Kantone können zur Inspektion Stellen beiziehen, die nach der europäischen
 
-Norm ISO/IEC 1702033 «Allgemeine Kriterien für den Betrieb verschiedener Typen
-von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199634 akkreditiert sind.
+Norm ISO/IEC 1702034 «Allgemeine Kriterien für den Betrieb verschiedener Typen
+von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199635 akkreditiert sind.
 Art. 32
 
 Mitwirkungspflichten
@@ -1098,11 +1102,11 @@ die erfolgten Strafanzeigen.
 
 2 Das Institut wertet die Berichte aus und veröffentlicht sie in geeigneter Form.
 
-31
 32
 33
-
 34
+
+35
 
 Fassung gemäss Anhang Ziff. 4 der Inspektionskoordinationsverordnung vom
 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6167).
@@ -1121,7 +1125,7 @@ Heilmittel
 3 Die Kontrollorgane können die Berichte dem kantonalen Veterinäramt zur Eingabe
 
 in das zentrale Informationssystem nach Artikel 65a der Tierseuchenverordnung
-vom 27. Juni 199535 übermitteln.36
+vom 27. Juni 199536 übermitteln.37
 Art. 34
 
 Anforderungen an die Kontrollorgane
@@ -1129,13 +1133,13 @@ Anforderungen an die Kontrollorgane
 1 Die Kontrollorgane, die gestützt auf diese Verordnung Kontrollen und Inspektio-
 
 nen durchführen, müssen über ein Qualitätsmanagement-System nach international
-anerkannten Normen verfügen und nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199637 akkreditiert sein.
+anerkannten Normen verfügen und nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199638 akkreditiert sein.
 2 Inspektorinnen und Inspektoren müssen in ihrem Fachgebiet über eine ausrei-
 
 chende Qualifikation sowie über Erfahrung verfügen und sich laufend fortbilden.
 3 Sie müssen von den Betrieben, die sie inspizieren, unabhängig sein. In den Fällen
 
-nach Artikel 10 des Bundesgesetzes vom 20. Dezember 196838 über das Verwaltungsverfahren müssen sie in den Ausstand treten.
+nach Artikel 10 des Bundesgesetzes vom 20. Dezember 196839 über das Verwaltungsverfahren müssen sie in den Ausstand treten.
 
 2. Abschnitt: Anforderungen an die Bearbeitung von Verbrauchsdaten
 Art. 35
@@ -1173,10 +1177,10 @@ Personendaten bearbeiten.
 Verfügung stellen.
 4 Daten dürfen anonymisiert veröffentlicht werden.
 
-35
 36
 37
 38
+39
 
 16
 
@@ -1190,7 +1194,7 @@ Tierarzneimittelverordnung
 
 812.212.27
 
-5 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199239 über
+5 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199240 über
 
 den Datenschutz.
 
@@ -1210,11 +1214,11 @@ Art. 39
 
 Übergangsbestimmungen
 
-1 …40
+1 …41
 2 Die Kontrollorgane haben die Anforderungen nach Artikel 34 bis spätestens fünf
 
 Jahre nach Inkrafttreten dieser Verordnung zu erfüllen.
-3 …41
+3 …42
 4 Arzneimittel-Vormischungen, deren Arzneimittelinformation keine Angaben über
 
 die Eignung der Mischung im vorgesehenen Verarbeitungsprozess enthalten (Art. 19
@@ -1236,9 +1240,9 @@ Kraft.
 
 Kraft.
 
-39
 40
 41
+42
 
 SR 235.1
 Aufgehoben durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5451).
@@ -1328,7 +1332,7 @@ ebenfalls dort festzuhalten.
 
 Heilmittel
 
-Anhang 242
+Anhang 243
 (Art. 12–14)
 
 Liste der veterinärmedizinischen Wirkstoffe,
@@ -1356,7 +1360,7 @@ K
 Tr
 V
 
-42
+43
 
 20
 
@@ -2605,19 +2609,8 @@ Anhang 3
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…43
-
-43
-
-Die Änderungen können unter AS 2004 4057 konsultiert werden.
-
-31
-
-812.212.27
-
-Heilmittel
-
-Anhang 444
+…44
+Anhang 445
 (Art. 10a)
 
 Stoffe und Zubereitungen, die nicht an Nutztiere
@@ -2625,8 +2618,7 @@ verabreicht werden dürfen
 Folgende Stoffe und Zubereitungen dürfen nicht an Nutztiere verabreicht werden:
 
 44
-
-32
+45
 
 a.
 
@@ -2647,4 +2639,13 @@ Aristolochia spp. und deren Zubereitungen, Chloramphenicol, Chloroform,
 Chlorpromazin, Colchicin, Dapson, Dimetridazol, Metronidazol, Nitrofurane
 (einschliesslich Furazolidon), Ronidazol.
 
+Die Änderungen können unter AS 2004 4057 konsultiert werden.
 Eingefügt durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5451).
+
+31
+
+812.212.27
+
+32
+
+Heilmittel
