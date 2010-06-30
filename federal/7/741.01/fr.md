@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Loi fédérale du 19 décembre 1958 sur la circulation routière (LCR)"
 short: "LCR"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20100101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la circulation routière
 
 741.01
 
-du 19 décembre 1958 (Etat le 1er janvier 2010)
+du 19 décembre 1958 (Etat le 1er juillet 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 34ter, 37bis, 64 et 64bis de la constitution1,2
@@ -38,6 +38,10 @@ véhicules automobiles ou des cycles.
 
 mis aux règles de la circulation (art. 26 à 57) sur toutes les routes servant à la circulation publique; les autres usagers de la route ne sont
 soumis à ces règles que sur les routes ouvertes entièrement ou partiellement aux véhicules automobiles ou aux cycles.
+3 Sauf dispositions contraires de la présente loi, la loi du 12 juin 2009
+
+sur la sécurité des produits4 s’applique à la mise sur le marché de
+véhicules automobiles et de cycles ainsi que de leurs composants.5
 Art. 2
 Compétence
 de la
@@ -55,21 +59,20 @@ b.
 interdire temporairement, sur tout le territoire suisse, la circulation des véhicules automobiles ou de certaines catégories
 d’entre eux;
 
-c.
-
-…4
-
 RO 1959 705
 1
 [RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 82, 110, 122 et
 123 de la Constitution du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 24 mars 2000 sur les fors,
-en vigueur depuis le 1er janv. 2001 (RS 272).
+en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 3
 FF 1955 II 1
 4
-Abrogée par le ch. I de la LF du 22 mars 1991 (RO 1992 534; FF 1988 II 1293).
+RS 930.11
+5
+Introduit par l'art. 20 al. 2 ch. 2 de la loi du 12 juin 2009 sur la sécurité des produits, en
+vigueur depuis le 1er juillet 2010 (RO 2010 2573; FF 2008 6771).
 
 1
 
@@ -77,28 +80,32 @@ Abrogée par le ch. I de la LF du 22 mars 1991 (RO 1992 534; FF 1988 II 1293).
 
 Circulation routière
 
+c.
+
+…6
+
 2 La circulation des véhicules motorisés lourds destinés au transport
 
 des marchandises est interdite la nuit de 22 h à 5 h et le dimanche. Le
-Conseil fédéral règle les modalités.5
+Conseil fédéral règle les modalités.7
 3 Le Conseil fédéral établit une liste des routes uniquement ouvertes
 
 aux véhicules à moteur. A moins que l’Assemblée fédérale ne soit
 compétente, il désigne ces routes après avoir entendu les cantons intéressés ou sur leur proposition. Il fixe les catégories de véhicules à
-moteur qui peuvent circuler sur ces routes.6
-3bis L’Office fédéral des routes arrête les mesures concernant la réglementation locale du trafic sur les routes nationales.7 Les communes ont
+moteur qui peuvent circuler sur ces routes.8
+3bis L’Office fédéral des routes arrête les mesures concernant la réglementation locale du trafic sur les routes nationales.9 Les communes ont
 qualité pour recourir contre de telles décisions lorsque des mesures
-touchant la circulation sont ordonnées sur leur territoire.8
+touchant la circulation sont ordonnées sur leur territoire.10
 4 Si les besoins de l’armée ou de la protection civile l’exigent, la cir-
 
 culation peut être restreinte ou interdite temporairement sur certaines
 routes. Le Conseil fédéral désigne les organes militaires et les organes
-de la protection civile compétents. Avant de décider, ces organes prennent l’avis des cantons.9
+de la protection civile compétents. Avant de décider, ces organes prennent l’avis des cantons.11
 5 Pour les routes dont la Confédération est propriétaire, les autorités
 
 fédérales désignées par le Conseil fédéral décident si et à quelles conditions la circulation publique y est permise. Elles placeront les
 signaux nécessaires.
-Art. 2a10
+Art. 2a12
 Prévention
 
 1 La Confédération encourage la sécurité au volant par des campagnes
@@ -107,45 +114,47 @@ de sensibilisation et d’autres mesures de prévention.
 2 Elle peut coordonner et encourager les activités entreprises dans ce
 
 contexte par les cantons et les associations privées.
-Art. 3
+
+6
+7
+8
+9
+
+10
+
+11
+12
+
+2
+
+Abrogée par le ch. I de la LF du 22 mars 1991 (RO 1992 534; FF 1988 II 1293).
+Nouvelle teneur selon l’art. 6 ch. 2 de la loi du 8 oct. 1999 sur le transfert du trafic,
+en vigueur depuis le 1er janv. 2001 (RO 2000 2864; FF 1999 5440).
+Nouvelle teneur selon l’art. 63 de la LF du 8 mars 1960 sur les routes nationales,
+en vigueur depuis le 21 juin 1960 (RO 1960 569; FF 1959 II 97).
+Nouvelle teneur selon le ch. II 18 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Introduit par le ch. I de la LF du 14 déc. 2001 (RO 2002 2767; FF 1999 4106). Nouvelle
+teneur selon le ch. 73 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
+(RO 1991 71; FF 1986 III 197).
+Introduit par le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er fév. 2005
+(RO 2002 2767, 2004 5053 art. 1 al. 1; FF 1999 4106).
+
+Loi fédérale
+
+741.01
+
 Compétence
 des cantons et
 des communes
 
-5
-6
-7
-
-8
-
-9
-10
-
-2
-
 1 La souveraineté cantonale sur les routes est réservée dans les limites
 
+Art. 3
 du droit fédéral.
-
-Nouvelle teneur selon l’art. 6 ch. 2 de la loi du 8 oct. 1999 sur le transfert du trafic,
-en vigueur depuis le 1er janv. 2001 (RS 740.1).
-Nouvelle teneur selon l’art. 63 de la LF du 8 mars 1960 sur les routes nationales,
-en vigueur depuis le 21 juin 1960 (RS 725.11).
-Nouvelle teneur selon le ch. II 18 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Introduit par le ch. I de la LF du 14 déc. 2001 (RO 2002 2767; FF 1999 4106). Nouvelle
-teneur selon le ch. 73 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
-(RO 1991 71 77; FF 1986 III 197).
-Introduit par le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er fév. 2005
-(RO 2002 2767, 2004 5053 art. 1 al. 1; FF 1999 4106).
-
-741.01
-
-Loi fédérale
-
 2 Les cantons sont compétents pour interdire, restreindre ou régler la
 
 circulation sur certaines routes. Ils peuvent déléguer cette compétence
@@ -153,15 +162,15 @@ aux communes sous réserve de recours à une autorité cantonale.
 3 La circulation des véhicules automobiles et des cycles peut être inter-
 
 dite complètement ou restreinte temporairement sur les routes qui ne
-sont pas ouvertes au grand transit; les courses effectuées pour le service de la Confédération sont toutefois autorisées. …11
+sont pas ouvertes au grand transit; les courses effectuées pour le service de la Confédération sont toutefois autorisées. …13
 4 D’autres
 
 limitations ou prescriptions peuvent être édictées lorsqu’elles sont nécessaires pour protéger les habitants ou d’autres personnes touchées de manière comparable contre le bruit et la pollution
 de l’air, pour éliminer les inégalités frappant les personnes handicapées, pour assurer la sécurité, faciliter ou régler la circulation, pour
-préserver la structure de la route, ou pour satisfaire à d’autres exigences imposées par les conditions locales.12 Pour de telles raisons, la
+préserver la structure de la route, ou pour satisfaire à d’autres exigences imposées par les conditions locales.14 Pour de telles raisons, la
 circulation peut être restreinte et le parcage réglementé de façon spéciale, notamment dans les quartiers d’habitation. Les communes ont
 qualité pour recourir lorsque des mesures touchant la circulation sont
-ordonnées sur leur territoire.13 …14.15
+ordonnées sur leur territoire.15 …16.17
 
 5 Tant qu’elles ne sont pas nécessaires pour régler la circulation des
 
@@ -174,32 +183,30 @@ Art. 4
 Obstacles à
 la circulation
 
+13
+14
+15
+
+16
+
+17
+
 1 Il est interdit de créer, sans motifs impérieux, des obstacles à la cir-
 
 culation; ils doivent être signalés de façon suffisante et seront supprimés aussi tôt que possible.
-2 Celui qui doit creuser des tranchées ou déposer des matériaux sur une
-
-route ou qui doit l’utiliser à des fins analogues est tenu de se munir
-d’une autorisation conformément au droit cantonal.
-
-11
-12
-13
-14
-
-15
 
 Phrase abrogée par le ch. 73 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 13 déc. 2002 sur l’égalité pour les
-handicapés, en vigueur depuis le 1er janv. 2004 (RS 151.3).
+handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4487; FF 2001 1605).
 Nouvelle teneur de la phrase selon le ch. 73 de l’annexe à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF
+2001 4000).
 Phrase introduite par le ch. I de la LF du 6 oct. 1989 (RO 1991 71; FF 1986 III 197).
 Abrogée par le ch. 73 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur depuis le
-1er août 1984 (RO 1984 808 809; FF 1982 II 895, 1983 I 776).
+1er août 1984 (RO 1984 808; FF 1982 II 895, 1983 I 776).
 
 3
 
@@ -207,6 +214,10 @@ Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur depuis le
 
 Circulation routière
 
+2 Celui qui doit creuser des tranchées ou déposer des matériaux sur une
+
+route ou qui doit l’utiliser à des fins analogues est tenu de se munir
+d’une autorisation conformément au droit cantonal.
 Art. 5
 Signaux et
 marques
@@ -225,7 +236,7 @@ ou à des fins spéciales.
 des cycles, ainsi qu’à leurs abords, seuls peuvent être employés les
 signaux et marques prévus par le Conseil fédéral; ils ne peuvent être
 placés que par les autorités compétentes ou avec leur approbation.
-Art. 616
+Art. 618
 Publicité
 
 1 Les réclames et autres annonces qui pourraient créer une confusion
@@ -251,35 +262,34 @@ cule pourvu d’un propre dispositif de propulsion lui permettant de circuler su
 2 Les trolleybus et véhicules analogues sont soumis à la présente loi
 dans la mesure prévue par la législation sur les entreprises de trolleybus.
 
-Art. 8
-Construction
-et équipement
-
-16
+18
 
 4
-
-1 Le Conseil fédéral édicte des prescriptions sur la construction et
-
-l’équipement des véhicules automobiles et de leurs remorques.
 
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er août 1975 (RO 1975 1257 1268 art. 1; FF 1973 II 1141).
 
-741.01
-
 Loi fédérale
 
+741.01
+
+Construction
+et équipement
+
+1 Le Conseil fédéral édicte des prescriptions sur la construction et
+
+Art. 8
+l’équipement des véhicules automobiles et de leurs remorques.
 2 Il prend à cet égard les mesures indiquées en vue de sauvegarder la
 
 sécurité de la circulation et d’empêcher le bruit, la poussière, la fumée,
 l’odeur ainsi que les autres effets nuisibles ou incommodants qui
 résultent de l’emploi des véhicules. Il tient compte, de surcroît, des
-besoins des personnes handicapées.17
+besoins des personnes handicapées.19
 3 Il tient compte d’une manière appropriée des exigences relatives à
 
 l’usage militaire des véhicules.
-Art. 918
+Art. 920
 Dimensions
 et poids
 
@@ -306,24 +316,24 @@ dans certains cas, les courses nécessitées par les circonstances.
 3bis A la demande du détenteur, le poids total d’un véhicule automobile
 ou d’une remorque peut être modifié une fois par an ou lorsque le
 véhicule change de détenteur. Les garanties du constructeur relatives
-au poids ne peuvent être dépassées.19
+au poids ne peuvent être dépassées.21
 4 Toute limitation indiquée par un signal des dimensions, du poids et
 
 de la charge par essieu des véhicules est réservée.
 
-17
-18
-
 19
+20
+
+21
 
 Phrase introduite par le ch. 4 de l’annexe à la loi du 13 déc. 2002 sur l’égalité pour les
-handicapés, en vigueur depuis le 1er janv. 2004 (RS 151.3).
+handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4487; FF 2001 1605).
 Nouvelle teneur selon le ch. I 1 de la LF du 8 oct. 1999 concernant l’Ac. entre la
 Confédération suisse et la Communauté européenne sur le transport de marchandises et de
-voyageurs par rail et par route, en vigueur depuis le 1er janv. 2001 (RO 2000 2877 2879;
+voyageurs par rail et par route, en vigueur depuis le 1er janv. 2001 (RO 2000 2877;
 FF 1999 5440).
 Introduit par le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er avril 2003
-(RO 2002 2767 2781; FF 1999 4106).
+(RO 2002 2767; FF 1999 4106).
 
 5
 
@@ -341,7 +351,7 @@ circulation que s’ils sont pourvus d’un permis de circulation et de plaques 
 
 permis de conduire ou, s’il effectue une course d’apprentissage, d’un
 permis d’élève conducteur.
-3 …20
+3 …22
 4 Les conducteurs devront toujours être porteurs de leurs permis et les
 
 présenteront, sur demande, aux organes chargés du contrôle; il en va
@@ -367,25 +377,25 @@ b.
 
 que le véhicule a été fiscalisé ou libéré de l’impôt au sens de la
 loi fédérale du 21 juin 1996 sur l’imposition des véhicules
-automobiles21;
+automobiles23;
 
 c.
 
 que, le cas échéant, la totalité de la redevance ou des sûretés
 dues pour le véhicule au sens de la loi du 19 décembre 1997
-relative à une redevance sur le trafic des poids lourds22 ont été
+relative à une redevance sur le trafic des poids lourds24 ont été
 payées et que le véhicule est équipé de l’instrument de mesure
-prescrit qui permet la perception de la redevance.23
+prescrit qui permet la perception de la redevance.25
 
 3 Un nouveau permis de circulation doit être demandé lorsque le véhi-
 
 cule change de lieu de stationnement d’un canton dans un autre ou
 qu’il passe à un autre détenteur.
 
-20
-21
 22
 23
+24
+25
 
 6
 
@@ -395,13 +405,13 @@ RS 641.51
 RS 641.81
 Nouvelle teneur selon le ch. II de la LF du 5 oct. 2007 sur des mesures visant à améliorer
 les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations,
-en vigueur depuis le 1er avril 2008 (RO 2008 765 767; FF 2006 9029).
+en vigueur depuis le 1er avril 2008 (RO 2008 765; FF 2006 9029).
 
 741.01
 
 Loi fédérale
 
-Art. 1224
+Art. 1226
 Réception
 par type
 
@@ -453,7 +463,7 @@ des véhicules
 trôle officiel.
 2 Le Conseil fédéral peut prévoir que les véhicules dont le type a été
 
-réceptionné seront dispensés du contrôle individuel.25
+réceptionné seront dispensés du contrôle individuel.27
 3 Le véhicule peut être contrôlé en tout temps; il sera soumis à un nou-
 
 veau contrôle si des modifications essentielles y ont été apportées ou
@@ -465,8 +475,8 @@ Permis d’élève
 conducteur
 et permis
 de conduire
-24
-25
+26
+27
 
 1 Le permis de conduire est délivré si l’examen officiel a démontré que
 
@@ -493,9 +503,9 @@ a.
 
 qui n’ont pas l’âge minimum fixé par le Conseil fédéral;
 
-b.26 qui n’ont pas les aptitudes physiques et psychiques suffisantes
+b.28 qui n’ont pas les aptitudes physiques et psychiques suffisantes
 pour conduire avec sûreté des véhicules automobiles;
-c.27 qui souffrent d’une forme de dépendance les rendant inaptes à
+c.29 qui souffrent d’une forme de dépendance les rendant inaptes à
 la conduite;
 d.
 
@@ -508,26 +518,26 @@ d’un permis de conduire n’obtiendra ni permis d’élève conducteur ni
 permis de conduire pendant les six mois au minimum qui suivent cette
 infraction. Si elle commet cette infraction avant d’avoir atteint l’âge
 minimum requis pour obtenir ce permis, le délai d’attente court à partir
-du moment où elle l’atteint.28
+du moment où elle l’atteint.30
 3 Un nouvel examen sera imposé si la capacité de conduire soulève des
 
 doutes.
 4 Tout médecin peut signaler à l’autorité de surveillance des médecins
 
 ainsi qu’à l’autorité compétente pour délivrer ou retirer les permis de
-conduire les personnes qui ne sont pas capables de conduire avec sûreté un véhicule automobile en raison de maladies ou d’infirmités physiques ou mentales ou pour cause de toxicomanie.29
-Art. 1530
+conduire les personnes qui ne sont pas capables de conduire avec sûreté un véhicule automobile en raison de maladies ou d’infirmités physiques ou mentales ou pour cause de toxicomanie.31
+Art. 1532
 Formation
 des conducteurs
 de véhicules
 automobiles
 
-26
-27
 28
 29
 30
 31
+32
+33
 
 8
 
@@ -535,7 +545,7 @@ automobiles
 
 être entreprises que si l’élève est accompagné d’une personne âgée de
 23 ans révolus qui possède depuis trois ans au moins un permis de
-conduire correspondant à la catégorie du véhicule.31
+conduire correspondant à la catégorie du véhicule.33
 
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
 1er janv. 2005 (RO 2002 2767, 2004 2849; FF 1999 4106).
@@ -548,7 +558,7 @@ Introduit par le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er août 1975 (RO 1975 1257 1268 art. 1; FF 1973 II 1141).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
-(RO 1991 71 77; FF 1986 III 197).
+(RO 1991 71; FF 1986 III 197).
 
 741.01
 
@@ -566,7 +576,7 @@ automobiles doit être titulaire d’un permis de moniteur de conduite.
 
 conducteurs de véhicules automobiles. Il peut notamment prescrire
 qu’une partie de la formation soit dispensée par un titulaire du permis
-de moniteur de conduite.32 Les cantons peuvent fixer un plafond pour
+de moniteur de conduite.34 Les cantons peuvent fixer un plafond pour
 le tarif des leçons de conduite obligatoires.
 5 Le Conseil fédéral peut édicter des prescriptions sur la formation
 
@@ -575,7 +585,7 @@ complémentaire des conducteurs de véhicules automobiles.
 
 duire recevront une formation en matière de premiers secours aux
 blessés.
-Art. 15a33
+Art. 15a35
 Permis de
 conduire à
 l’essai
@@ -609,11 +619,11 @@ met une seconde infraction entraînant un retrait.
 sonne concernée au plus tôt un an après l’infraction commise et uniquement sur la base d’une expertise psychologique attestant son aptitude à conduire. Ce délai est prolongé d’un an si la personne concernée
 a conduit un motocycle ou une voiture automobile pendant cette
 période.
-32
-33
+34
+35
 
 Nouvelle teneur des 1re et 2e phrases selon le ch. I de la LF du 6 oct. 1989, en vigueur
-depuis le 1er fév. 1991 (RO 1991 71 77; FF 1986 III 197).
+depuis le 1er fév. 1991 (RO 1991 71; FF 1986 III 197).
 Introduit par le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er déc. 2005
 (RO 2002 2767, 2004 5053 art. 1 al. 2; FF 1999 4106).
 
@@ -638,12 +648,12 @@ obligations imposées dans un cas particulier, lors de la délivrance,
 n’auront pas été observées.
 2 Lorsque la procédure prévue par la loi fédérale du 24 juin 1970 sur
 
-les amendes d’ordre34 n’est pas applicable, une infraction aux prescriptions sur la circulation routière entraîne le retrait du permis d’élèveconducteur ou du permis de conduire ou un avertissement.35
+les amendes d’ordre36 n’est pas applicable, une infraction aux prescriptions sur la circulation routière entraîne le retrait du permis d’élèveconducteur ou du permis de conduire ou un avertissement.37
 3 Les circonstances doivent être prises en considération pour fixer la
 
 durée du retrait du permis d’élève conducteur ou du permis de conduire, notamment l’atteinte à la sécurité routière, la gravité de la faute, les
 antécédents en tant que conducteur ainsi que la nécessité professionnelle de conduire un véhicule automobile. La durée minimale
-du retrait ne peut toutefois être réduite.36
+du retrait ne peut toutefois être réduite.38
 4 Le permis de circulation peut être retiré pour une durée adaptée aux
 
 circonstances:
@@ -653,16 +663,16 @@ en cas d’usage abusif du permis ou des plaques de contrôle;
 
 b.
 
-lorsque les impôts ou les taxes de circulation de tous les véhicules d’un même détenteur n’ont pas été payés.37
+lorsque les impôts ou les taxes de circulation de tous les véhicules d’un même détenteur n’ont pas été payés.39
 
 5 Le permis de circulation est retiré dans les cas suivants:
 
-34
-35
 36
 37
 38
 39
+40
+41
 
 10
 
@@ -670,13 +680,13 @@ a.
 
 lorsque, le cas échéant, la redevance ou les sûretés dues pour le
 véhicule au sens de la loi du 19 décembre 1997 relative à une
-redevance sur le trafic des poids lourds38 n’ont pas été payées
+redevance sur le trafic des poids lourds40 n’ont pas été payées
 et que le détenteur a été mis en demeure sans effet;
 
 b.
 
 lorsque le véhicule n’est pas équipé de l’instrument de mesure
-prescrit qui permet la perception de la redevance.39
+prescrit qui permet la perception de la redevance.41
 
 RS 741.03
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
@@ -684,17 +694,17 @@ Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
 1er janv. 2005 (RO 2002 2767, 2004 2849; FF 1999 4106).
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er avril 2003
-(RO 2002 2767 2781; FF 1999 4106).
+(RO 2002 2767; FF 1999 4106).
 RS 641.81
 Introduit par le ch. II de la LF du 5 oct. 2007 sur des mesures visant à améliorer les
 procédures liées à une redevance sur le trafic des poids lourds liée aux prestations,
-en vigueur depuis le 1er avril 2008 (RO 2008 765 767; FF 2006 9029).
+en vigueur depuis le 1er avril 2008 (RO 2008 765; FF 2006 9029).
 
 741.01
 
 Loi fédérale
 
-Art. 16a40
+Art. 16a42
 Retrait du permis 1 Commet une infraction légère la personne qui:
 de conduire ou
 avertissement
@@ -722,7 +732,7 @@ cours des deux années précédentes, le permis de conduire ne lui a pas
 4 En cas d’infraction particulièrement légère, il est renoncé à toute
 
 mesure administrative.
-Art. 16b41
+Art. 16b43
 Retrait du permis 1 Commet une infraction moyennement grave la personne:
 de conduire
 après une
@@ -751,8 +761,8 @@ usage.
 
 teur ou le permis de conduire est retiré:
 
-40
-41
+42
+43
 
 a.
 
@@ -794,8 +804,8 @@ trois reprises en raison d’infractions qualifiées de moyennement graves au mo
 cinq ans suivant l’expiration d’un retrait, aucune infraction
 donnant lieu à une mesure administrative n’a été commise;
 
-f.42 définitivement si, au cours des cinq années précédentes, le permis a été retiré en vertu de la let. e ou de l’art. 16c, al. 2, let. d.
-Art. 16c43
+f.44 définitivement si, au cours des cinq années précédentes, le permis a été retiré en vertu de la let. e ou de l’art. 16c, al. 2, let. d.
+Art. 16c45
 Retrait du permis 1 Commet une infraction grave la personne:
 de conduire
 après une
@@ -805,8 +815,8 @@ infraction grave
 de la circulation, met
 sérieusement en danger la sécurité d’autrui ou en prend le risque;
 
-42
-43
+44
+45
 
 12
 
@@ -870,7 +880,7 @@ graves au moins; il est renoncé à cette mesure si, dans les cinq
 ans suivant l’expiration d’un retrait, aucune infraction donnant
 lieu à une mesure administrative n’a été commise;
 
-e.44 définitivement si, au cours des cinq années précédentes, le permis a été retiré en application de la let. d ou de l’art. 16b, al. 2,
+e.46 définitivement si, au cours des cinq années précédentes, le permis a été retiré en application de la let. d ou de l’art. 16b, al. 2,
 let. e.
 3 La durée du retrait du permis en raison d’une infraction visée à
 
@@ -880,7 +890,7 @@ l’al. 1, let. f, se substitue à la durée restante du retrait en cours.
 le permis de conduire lui a été retiré en vertu de l’art. 16d, un délai
 d’attente correspondant à la durée minimale prévue pour l’infraction
 est fixé.
-Art. 16cbis45
+Art. 16cbis47
 Retrait du permis 1 Après une infraction commise à l’étranger, le permis d’élève conducde conduire
 teur ou le permis de conduire est retiré aux conditions suivantes:
 après une
@@ -900,8 +910,8 @@ lors de la fixation de la durée du retrait de permis. La durée minimale
 du retrait peut être réduite. Pour les personnes qui ne figurent pas dans
 le registre des mesures administratives (art. 104b), la durée de
 l’interdiction ne peut dépasser celle qui a été prononcée à l’étranger.
-44
-45
+46
+47
 
 Voir aussi les disp. fin. mod. 14.12.2001, à la fin du présent texte.
 Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er sept. 2008
@@ -913,7 +923,7 @@ Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er sept. 
 
 Circulation routière
 
-Art. 16d46
+Art. 16d48
 Retrait du permis 1 Le permis d’élève conducteur ou le permis de conduire est retiré pour
 de conduire
 une durée indéterminée à la personne:
@@ -941,7 +951,7 @@ qui va jusqu’à l’expiration de la durée minimale du retrait prévue pour
 l’infraction commise.
 3 Le permis est retiré définitivement au conducteur incorrigible.
 
-Art. 1747
+Art. 1749
 Restitution
 du permis
 de conduire
@@ -971,8 +981,8 @@ qu’aux conditions citées à l’art. 23, al. 3.
 trompe d’une autre manière la confiance mise en elle, le permis lui est
 retiré à nouveau.
 
-46
-47
+48
+49
 
 14
 
@@ -992,11 +1002,11 @@ Cycles
 
 1 Les cycles doivent répondre aux prescriptions et porter un signe dis-
 
-tinctif. Ce dernier est délivré si l’assurance-responsabilité civile prescrite a été conclue. Il est valable sur tout le territoire suisse.48
+tinctif. Ce dernier est délivré si l’assurance-responsabilité civile prescrite a été conclue. Il est valable sur tout le territoire suisse.50
 2 Le Conseil fédéral édicte les prescriptions relatives à la construction,
 
 à l’équipement, au signe distinctif et à l’assurance des cycles et de
-leurs remorques.49
+leurs remorques.51
 3 Les cantons peuvent soumettre les cycles à un contrôle.
 
 Art. 19
@@ -1008,39 +1018,39 @@ autorisés à conduire un cycle.
 2 Ne sont pas autorisées non plus à conduire un cycle les personnes qui
 
 n’en ont pas l’aptitude par suite d’une maladie ou d’une infirmité physique ou mentale ou qui souffrent d’une forme de dépendance qui les
-rend inaptes à la conduite. Au besoin, l’autorité leur interdira de conduire un cycle.50
+rend inaptes à la conduite. Au besoin, l’autorité leur interdira de conduire un cycle.52
 3 De la même manière, le canton de domicile peut interdire de con-
 
 duire un cycle à toute personne qui a mis en danger la circulation de
 façon grave ou à plusieurs reprises, ou encore qui a circulé en étant
-prise de boisson. L’interdiction sera d’un mois au moins.51
+prise de boisson. L’interdiction sera d’un mois au moins.53
 4 Les cyclistes dont les aptitudes suscitent des doutes peuvent être sou-
 
 mis à un examen.
-Art. 2052
+Art. 2054
 Autres
 véhicules
 
-48
-49
 50
 51
 52
+53
+54
 
 Le Conseil fédéral fixe les dimensions des autres véhicules en tenant
 compte notamment des besoins de l’agriculture et de l’économie
 forestière.
 
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
-(RO 1991 71 77; FF 1986 III 197).
+(RO 1991 71; FF 1986 III 197).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
-(RO 1991 71 77; FF 1986 III 197).
+(RO 1991 71; FF 1986 III 197).
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
 1er janv. 2005 (RO 2002 2767, 2004 2849; FF 1999 4106).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er août 1975 (RO 1975 1257 1268 art. 1; FF 1973 II 1141).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1997, en vigueur depuis le 15 mai 1998
-(RO 1998 1438 1439; FF 1997 IV 1095)
+(RO 1998 1438; FF 1997 IV 1095)
 
 15
 
@@ -1048,7 +1058,7 @@ Nouvelle teneur selon le ch. I de la LF du 19 déc. 1997, en vigueur depuis le 1
 
 Circulation routière
 
-Art. 2153
+Art. 2155
 Voituriers
 
 1 Les enfants n’ayant pas l’âge de la scolarité obligatoire ne sont pas
@@ -1074,7 +1084,7 @@ compétente
 compétence appartient au canton de stationnement pour les permis de
 circulation et au canton de domicile pour les permis de conduire. Le
 Conseil fédéral peut abroger l’obligation d’échanger le permis de conduire en cas de changement de domicile et prévoir des permis fédéraux
-pour les véhicules militaires et leurs conducteurs.54
+pour les véhicules militaires et leurs conducteurs.56
 2 Les mêmes règles s’appliquent aux contrôles des véhicules et aux
 
 examens d’aptitude, ainsi qu’aux autres mesures prévues dans le présent titre.
@@ -1101,8 +1111,8 @@ permis de conduire ou de le soumettre à une interdiction de circuler.
 peut les proposer au canton compétent; il peut aussi les proposer à la
 Confédération, lorsque celle-ci est compétente.
 
-53
-54
+55
+56
 
 16
 
@@ -1110,7 +1120,7 @@ Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
 1er janv. 2005 (RO 2002 2767, 2004 2849; FF 1999 4106).
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
 1er avril 2003, à l’exception de la 2e partie de la 3e phrase en vigueur depuis le
-1er fév. 2005 (RO 2002 2767 2781, 2004 5053 art. 1 al. 1; FF 1999 4106).
+1er fév. 2005 (RO 2002 2767, 2004 5053 art. 1 al. 1; FF 1999 4106).
 
 741.01
 
@@ -1122,7 +1132,7 @@ cule, le canton de domicile prendra, sur requête, une nouvelle décision,
 si l’intéressé rend vraisemblable que la mesure n’est plus justifiée.
 Lorsque ce dernier a changé de domicile, la mesure ne sera levée
 qu’après consultation du canton qui l’a prise.
-Art. 2455
+Art. 2457
 Recours
 
 1 La procédure de recours est régie par les dispositions générales de la
@@ -1172,10 +1182,10 @@ d.
 
 les machines de travail et chariots à moteur.
 
-2 Le Conseil fédéral édicte des dispositions sur:56
+2 Le Conseil fédéral édicte des dispositions sur:58
 
-55
-56
+57
+58
 
 a.
 
@@ -1188,9 +1198,9 @@ les véhicules automobiles et cycles étrangers et leurs conducteurs, ainsi que 
 internationaux;
 
 Nouvelle teneur selon le ch. 73 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur selon le ch. II 12 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 
 17
@@ -1199,7 +1209,7 @@ fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
 
 Circulation routière
 
-c.57 les moniteurs de conduite et leurs véhicules;
+c.59 les moniteurs de conduite et leurs véhicules;
 d.
 
 les permis et plaques de contrôle, y compris ceux qui sont délivrés à court terme pour des véhicules automobiles et leurs
@@ -1210,7 +1220,7 @@ e.
 
 la manière de signaler les véhicules spéciaux;
 
-f.58
+f.60
 
 les signaux avertisseurs spéciaux réservés aux véhicules automobiles du service du feu, du service d’ambulances, de la
 police ou de la douane, lorsqu’ils sont utilisés pour des tâches
@@ -1255,31 +1265,31 @@ d.
 
 le louage de véhicules automobiles à des personnes les conduisant elles-mêmes;
 
-e.59 les cours d’éducation routière destinés à des conducteurs de
+e.61 les cours d’éducation routière destinés à des conducteurs de
 véhicules automobiles et à des cyclistes qui ont contrevenu de
 façon réitérée aux règles de la circulation.
 
-57
-58
-
 59
+60
+
+61
 
 18
 
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er août 1975 (RO 1975 1257 1268 art. 1; FF 1973 II 1141).
 Nouvelle teneur selon le ch. II 12 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
-(RO 1991 71 77; FF 1986 III 197).
+(RO 1991 71; FF 1986 III 197).
 
 741.01
 
 Loi fédérale
 
-3bis …60
-4 …61
+3bis …62
+4 …63
 
 Titre 3
 
@@ -1292,7 +1302,7 @@ fondamentale
 1 Chacun doit se comporter, dans la circulation, de manière à ne pas
 
 gêner ni mettre en danger ceux qui utilisent la route conformément aux
-règles établies.62
+règles établies.64
 2 Une prudence particulière s’impose à l’égard des enfants, des infir-
 
 mes et des personnes âgées, et de même s’il apparaît qu’un usager de
@@ -1315,20 +1325,20 @@ signaux et les marques.
 2 Lorsque fonctionnent les avertisseurs spéciaux des voitures du ser-
 
 vice du feu, du service d’ambulances, de la police ou de la douane, la
-chaussée doit être immédiatement dégagée.63 S’il le faut, les conducteurs arrêtent leur véhicule.64
+chaussée doit être immédiatement dégagée.65 S’il le faut, les conducteurs arrêtent leur véhicule.66
 Art. 28
 Règles
 à observer
 aux passages
 à niveau
 
-60
-
-61
 62
-63
 
+63
 64
+65
+
+66
 
 Les usagers de la route s’arrêteront devant les passages à niveau, lorsque les barrières se ferment ou que des signaux commandent l’arrêt; à
 défaut de barrières ou de signaux, ils s’arrêteront lorsque des véhicules
@@ -1342,10 +1352,10 @@ d’indemnités (RO 1993 325).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er août 1975 (RO 1975 1257 1268 art. 1; FF 1973 II 1141).
 Nouvelle teneur selon le ch. II 12 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 18 mars 2005 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.0).
+en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
 
 19
 
@@ -1373,7 +1383,7 @@ remorques
 
 1 Les conducteurs de véhicules automobiles et de cycles ne doivent
 transporter des passagers qu’aux places aménagées pour ceux-ci. Le
-Conseil fédéral peut prévoir des exceptions; il édictera des prescriptions sur le transport de personnes au moyen de remorques.65
+Conseil fédéral peut prévoir des exceptions; il édictera des prescriptions sur le transport de personnes au moyen de remorques.67
 2 Les véhicules ne doivent pas être surchargés. Le chargement doit être
 
 disposé de telle manière qu’il ne mette en danger ni ne gène personne
@@ -1390,13 +1400,13 @@ fédéral édicte des dispositions sur le transport des animaux, ainsi que
 des matières et des choses dangereuses, nocives ou répugnantes. Il
 peut soit transmettre l’autorisation, l’admission ou le contrôle
 d’emballages de marchandises dangereuses à des entreprises ou organisations appropriées, soit déléguer cette compétence au Département
-fédéral de l’environnement, des transports, de l’énergie et de la communication. 66
+fédéral de l’environnement, des transports, de l’énergie et de la communication. 68
 Art. 31
 Maîtrise
 du véhicule
 
-65
-66
+67
+68
 
 20
 
@@ -1407,7 +1417,7 @@ façon à pouvoir se conformer aux devoirs de la prudence.
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er août 1975 (RO 1975 1257 1268 art. 1; FF 1973 II 1141).
 Nouvelle teneur selon le ch. II 12 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 
 741.01
@@ -1418,10 +1428,10 @@ Loi fédérale
 
 nécessaires pour conduire un véhicule parce qu’elle est sous l’influence de l’alcool, de stupéfiants, de médicaments ou pour d’autres
 raisons, est réputée incapable de conduire pendant cette période et doit
-s’en abstenir.67
+s’en abstenir.69
 3 Le conducteur doit veiller à n’être gêné ni par le chargement ni d’une
 
-autre manière.68 Les passagers sont tenus de ne pas le gêner ni le
+autre manière.70 Les passagers sont tenus de ne pas le gêner ni le
 déranger.
 Art. 32
 Vitesse
@@ -1434,48 +1444,48 @@ circuler lentement et, s’il le faut, de s’arrêter, notamment aux endroits
 où la visibilité n’est pas bonne, aux intersections qu’il ne peut embrasser du regard, ainsi qu’aux passages à niveau.
 2 Le Conseil fédéral limitera la vitesse des véhicules automobiles sur
 
-toutes les routes.69
+toutes les routes.71
 3 L’autorité compétente ne peut abaisser ou augmenter la vitesse maxi-
 
 male fixée par le Conseil fédéral sur certains tronçons de route
-qu’après expertise. Le Conseil fédéral peut prévoir des exceptions.70
-4 …71
-5 …72
+qu’après expertise. Le Conseil fédéral peut prévoir des exceptions.72
+4 …73
+5 …74
 
 Art. 33
 Obligations
 à l’égard
 des piétons
 
-1 Le conducteur facilitera aux piétons la traversée de la chaussée.73
+1 Le conducteur facilitera aux piétons la traversée de la chaussée.75
 2 Avant les passages pour piétons, le conducteur circulera avec une
 
 prudence particulière et, au besoin, s’arrêtera pour laisser la priorité
-aux piétons qui se trouvent déjà sur le passage ou s’y engagent.74
-67
-68
+aux piétons qui se trouvent déjà sur le passage ou s’y engagent.76
 69
 70
 71
 72
 73
 74
+75
+76
 
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
 1er janv. 2005 (RO 2002 2767, 2004 2849; FF 1999 4106).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
-(RO 1991 71 77; FF 1986 III 197).
+(RO 1991 71; FF 1986 III 197).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er janv. 1977 (RO 1975 1257, 1976 2810 ch. II al. 2; FF 1973 II 1141)
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
-1er janv. 2003 (RO 2002 2767 2781; FF 1999 4106).
+1er janv. 2003 (RO 2002 2767; FF 1999 4106).
 Abrogé par le ch. I de la LF du 14 déc. 2001 (RO 2002 2767; FF 1999 4106).
 Abrogé par le ch. I de la LF du 20 mars 1975 (RO 1975 1257, 1976 2810 ch. II al. 2;
 FF 1973 II 1141).
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1961, en vigueur depuis le
-1er janv. 1963 (RO 1962 1407; RS 741.11 art. 99 al. 2; FF 1961 I 393).
+1er janv. 1963 (RO 1962 1407 1409 art. 99 al. 2; FF 1961 I 393).
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1961, en vigueur depuis le
-1er janv. 1963 (RO 1962 1407; RS 741.11 art. 99 al. 2; FF 1961 I 393).
+1er janv. 1963 (RO 1962 1407 1409 art. 99 al. 2; FF 1961 I 393).
 
 21
 
@@ -1509,7 +1519,7 @@ viennent en sens inverse ainsi qu’aux véhicules qui le suivent.
 4 Le conducteur observera une distance suffisante envers tous les usa-
 
 gers de la route, notamment pour croiser, dépasser et circuler de front
-ou lorsque des véhicules se suivent.75
+ou lorsque des véhicules se suivent.77
 Art. 35
 Croisement et
 dépassement
@@ -1532,12 +1542,12 @@ intersections, le dépassement n’est autorisé que si la visibilité est
 bonne et s’il n’en résulte aucune atteinte au droit de priorité des autres
 usagers.
 
-75
+77
 
 22
 
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
-(RO 1991 71 77; FF 1986 III 197).
+(RO 1991 71; FF 1986 III 197).
 
 741.01
 
@@ -1618,7 +1628,7 @@ seront dépassés par la droite, sinon par la gauche exclusivement.
 4 S’il est empêché de circuler sur le côté droit de la route par un tram-
 
 way ou un chemin de fer routier venant en sens inverse, le conducteur
-s’écartera vers la gauche.76
+s’écartera vers la gauche.78
 
 III. Mesures de protection
 Art. 39
@@ -1670,12 +1680,12 @@ ments de parcage ou aux endroits de la route suffisamment éclairés.
 sants à couleur rouge vers l’avant ou à couleur blanche vers l’arrière.
 Le Conseil fédéral peut autoriser des exceptions.
 
-76
+78
 
 24
 
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
-(RO 1991 71 77; FF 1986 III 197).
+(RO 1991 71; FF 1986 III 197).
 
 741.01
 
@@ -1761,8 +1771,8 @@ cyclistes
 1 Les cyclistes doivent circuler sur les pistes et les bandes cyclables.
 2 Il est interdit aux cyclistes de circuler de front. Le Conseil fédéral
 
-peut prévoir des exceptions.77
-3 …78
+peut prévoir des exceptions.79
+3 …80
 4 Les cyclistes ne doivent pas se faire remorquer par des véhicules ou
 
 des animaux.
@@ -1784,8 +1794,8 @@ tramways
 et chemins
 de fer routiers
 
-77
-78
+79
+80
 
 26
 
@@ -1814,7 +1824,7 @@ nuit à l’extérieur des localités.
 2 Les piétons traverseront la chaussée avec prudence et par le plus
 
 court chemin en empruntant, où cela est possible, un passage pour piétons. Ils bénéficient de la priorité sur de tels passages, mais ne doivent
-pas s’y lancer à l’improviste.79
+pas s’y lancer à l’improviste.81
 Art. 50
 Cavaliers,
 animaux
@@ -1844,10 +1854,10 @@ cycles, toutes les personnes impliquées devront s’arrêter immédiatement. El
 
 devront leur porter secours; quant aux autres personnes, elles le feront
 dans la mesure qu’on peut exiger d’elles. Ceux qui sont impliqués dans
-l’accident, mais en premier lieu les conducteurs de véhicules, avertiront la police. Toutes les personnes impliquées, y compris les passagers, doivent prêter leur concours à la reconstitution des faits. Ces per79
+l’accident, mais en premier lieu les conducteurs de véhicules, avertiront la police. Toutes les personnes impliquées, y compris les passagers, doivent prêter leur concours à la reconstitution des faits. Ces per81
 
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1961 en vigueur depuis le 1er janv. 1963
-(RO 1962 1407; RS 741.11 art. 99 al. 2; FF 1961 I 393).
+(RO 1962 1407 1409 art. 99 al. 2; FF 1961 I 393).
 
 27
 
@@ -1921,7 +1931,7 @@ Chapitre 6
 
 Dispositions d’exécution
 
-Art. 53a80
+Art. 53a82
 Contrôles des
 véhicules
 motorisés lourds
@@ -1930,7 +1940,7 @@ Les cantons procèdent aux contrôles des véhicules motorisés lourds
 sur la route en fonction du danger accru, afin, d’une part, de satisfaire
 à la législation en matière de circulation routière et, d’autre part, de
 remplir les objectifs définis par la loi du 8 octobre 1999 sur le transfert
-du trafic81.
+du trafic83.
 Art. 54
 
 Attributions
@@ -1945,7 +1955,7 @@ elle les empêchera de continuer la course. Elle pourra saisir le permis
 de circulation et, s’il le faut, le véhicule.
 1bis La police peut arrêter les véhicules motorisés lourds servant au
 transport des marchandises qui ne peuvent pas atteindre la vitesse
-minimale prescrite et leur faire faire demi-tour.82
+minimale prescrite et leur faire faire demi-tour.84
 2 La police empêchera le conducteur de continuer sa course et saisira
 
 son permis de conduire lorsqu’il se trouve dans un état qui ne lui permet pas de conduire avec sécurité ou lorsqu’il n’a pas le droit, pour
@@ -1963,18 +1973,18 @@ l’autorité compétente pour prononcer le retrait; cette autorité prendra
 sans délai une décision. Jusqu’à droit connu, la saisie opérée par la
 police aura les mêmes effets qu’un retrait du permis.
 
-80
-
-81
 82
 
-Introduit par l’art. 6 ch. 2 de la loi du 8 oct. 1999 sur le transfert du trafic (RS 740.1).
-Nouvelle teneur selon le ch. II 18 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+83
+84
+
+Introduit par l’art. 6 ch. 2 de la loi du 8 oct. 1999 sur le transfert du trafic (RO 2000 2864;
+FF 1999 5440). Nouvelle teneur selon le ch. II 18 de la LF du 6 oct. 2006 sur la réforme de
+la péréquation financière et de la répartition des tâches entre la Confédération et les
+cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 RS 740.1
 Introduit par l’art. 6 ch. 2 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur
-depuis le 1er janv. 2001 (RS 740.1).
+depuis le 1er janv. 2001 (RO 2000 2864; FF 1999 5440).
 
 29
 
@@ -1982,7 +1992,7 @@ depuis le 1er janv. 2001 (RS 740.1).
 
 Circulation routière
 
-Art. 5583
+Art. 5585
 Constat de
 l’incapacité de
 conduire
@@ -2023,16 +2033,16 @@ définit le taux d’alcoolémie qualifié.
 6bis Le Conseil fédéral peut fixer, pour les personnes qui effectuent des
 transports routiers de voyageurs dans le domaine du transport soumis à
 une concession fédérale ou du transport international (art. 6 et 8 de la
-loi du 20 mars 2009 sur le transport de voyageurs84), une valeur du
+loi du 20 mars 2009 sur le transport de voyageurs86), une valeur du
 taux d’alcoolémie inférieure à celle qui est fixée dans l’ordonnance
-visée à l’al. 6. 85
+visée à l’al. 6. 87
 7 Le Conseil fédéral:
 
 a.
 
-83
-84
 85
+86
+87
 
 30
 
@@ -2045,7 +2055,7 @@ Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
 1er janv. 2005 (RO 2002 2767, 2004 2849; FF 1999 4106).
 RS 745.1
 Introduit par le ch. II 12 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 
 741.01
@@ -2067,7 +2077,7 @@ article soient analysés en vue de déterminer, chez la personne
 concernée, l’existence d’une forme de dépendance diminuant
 son aptitude à conduire.
 
-Art. 5686
+Art. 5688
 Durée du travail 1 Le Conseil fédéral règle la durée de travail et de présence des conet du repos
 des conducteurs ducteurs professionnels de véhicules automobiles. Il leur assure un
 professionnels de repos quotidien suffisant ainsi que des jours de congé, de telle manière
@@ -2094,28 +2104,28 @@ voitures automobiles immatriculées à l’étranger.
 3 Le Conseil fédéral peut interdire que l’on calcule le salaire des con-
 
 ducteurs professionnels de véhicules automobiles en fonction du trajet
-parcouru, de la quantité de marchandises transportées ou d’autres critères similaires.87
+parcouru, de la quantité de marchandises transportées ou d’autres critères similaires.89
 Art. 57
 Règles complémentaires
 de circulation
 
-86
-87
 88
+89
+90
 
 1 Le Conseil fédéral peut édicter des règles complémentaires de circu-
 
 lation et prévoir, lorsque des circonstances particulières l’exigent, des
 exceptions aux règles de circulation, notamment pour l’armée et pour
 la protection civile. Il peut également édicter de telles règles pour des
-routes à sens unique.88
+routes à sens unique.90
 
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er août 1975 (RO 1975 1257 1268 art. 1, FF 1973 II 1141).
 Introduit par le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
-(RO 1991 71 77; FF 1986 III 197).
+(RO 1991 71; FF 1986 III 197).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
-(RO 1991 71 77; FF 1986 III 197).
+(RO 1991 71; FF 1986 III 197).
 
 31
 
@@ -2161,16 +2171,16 @@ que les occupants de voitures automobiles utilisent les dispositifs de retenue (
 b.
 
 que les conducteurs et passagers de véhicules à deux roues
-équipés d’un moteur portent un casque protecteur.89
+équipés d’un moteur portent un casque protecteur.91
 
-Art. 57a90
+Art. 57a92
 Police des autoroutes
 
 1 Les cantons divisent les routes réservées à la circulation des véhicu-
 
 les automobiles (autoroutes et semi-autoroutes) en tronçons où la
 police exerce ses attributions de manière à assurer un accomplissement
-efficace des tâches.91
+efficace des tâches.93
 2 Sans égard aux frontières cantonales, la police compétente des auto-
 
 routes assure le service d’ordre et de sécurité sur le tronçon qui lui est
@@ -2183,19 +2193,19 @@ police des autoroutes invite sans délai les organes du canton où l’acte a
 
 tion de son droit, sont réservées.
 
-89
-90
 91
+92
+93
 
 32
 
 Introduit par le ch. I de la LF du 21 mars 1980, en vigueur depuis le 1er juillet 1981
-(RO 1981 505 506; FF 1979 I 217).
+(RO 1981 505; FF 1979 I 217).
 Anciennement art. 57bis. Introduit par le ch. I de la LF du 16 mars 1967, en vigueur depuis
-le 1er sept. 1967 (RO 1967 1154 1155; FF 1966 II 335).
+le 1er sept. 1967 (RO 1967 1154; FF 1966 II 335).
 Nouvelle teneur selon le ch. II 18 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 741.01
 
@@ -2207,7 +2217,7 @@ devoirs réciproques résultant de l’exercice de la police par un canton
 sur le territoire de l’autre. Si, faute d’entente, le service de police n’est
 pas assuré, le Conseil fédéral prend les mesures de précaution nécessaires.
 
-Chapitre 792
+Chapitre 794
 Perturbation des contrôles de la circulation routière
 Art. 57b
 1 Les appareils et les dispositifs qui peuvent rendre plus difficile, per-
@@ -2223,8 +2233,8 @@ ainsi que les remettre de quelque manière que ce soit.
 
 juge en ordonnera la confiscation et la destruction.
 
-Chapitre 893 Gestion du trafic94
-Art. 57c95
+Chapitre 895 Gestion du trafic96
+Art. 57c97
 Gestion du trafic
 par la Confédération
 
@@ -2237,24 +2247,24 @@ tiers.
 
 a.
 
-92
-93
 94
-
 95
+96
+
+97
 
 ordonner des mesures de gestion du trafic motorisé sur les routes nationales, adéquates et nécessaires pour prévenir ou éliminer de graves perturbations du trafic;
 
 Introduit par le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
-(RO 1991 71 77; FF 1986 III 197).
+(RO 1991 71; FF 1986 III 197).
 Introduit par le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er janv. 2003
-(RO 2002 2767 2781; FF 1999 4106).
+(RO 2002 2767; FF 1999 4106).
 Nouvelle teneur selon le ch. II 18 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 18 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 33
 
@@ -2274,7 +2284,7 @@ c.
 émettre des recommandations relatives à la gestion du trafic
 motorisé, afin de garantir la sécurité et la fluidité du trafic et de
 mettre en œuvre les objectifs de la loi du 8 octobre 1999 sur le
-transfert du trafic96.
+transfert du trafic98.
 
 3 La Confédération consulte les cantons lors de l’établissement des
 
@@ -2301,7 +2311,7 @@ transports et de l’utiliser à des fins supplémentaires.
 8 La Confédération peut, contre rémunération, assumer pour le compte
 
 des cantons la préparation et la diffusion des informations routières.
-Art. 57d97
+Art. 57d99
 Gestion du trafic
 par les cantons
 
@@ -2320,15 +2330,15 @@ voisins.
 3 Les cantons peuvent déléguer leurs tâches d’information à la centrale
 
 de gestion du trafic ou à des tiers.
-96
-97
+98
+99
 
 34
 
 RS 740.1
 Introduit par le ch. II 18 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
 et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur
-depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 741.01
 
@@ -2384,21 +2394,20 @@ contribué à l’accident.
 
 prouve qu’une faute du lésé a contribué à l’accident, le juge fixe
 l’indemnité en tenant compte de toutes les circonstances.
-3 …98
-4 C’est d’après le code des obligations99 que se déterminent:
+3 …100
+4 C’est d’après le code des obligations101 que se déterminent:
 
 a.
-
-98
-99
 
 la responsabilité civile, dans les relations entre le détenteur et
 le propriétaire d’un véhicule, pour les dommages subis par ce
 véhicule;
 
+100
+
 Abrogé par le ch. I de la LF du 20 mars 1975 (RO 1975 1257 1875 ch. III;
 FF 1973 II 1141).
-RS 220
+101 RS 220
 
 35
 
@@ -2406,11 +2415,11 @@ RS 220
 
 Circulation routière
 
-b.100 la responsabilité du détenteur pour les dommages causés aux
+b.102 la responsabilité du détenteur pour les dommages causés aux
 objets transportés sur son véhicule, à l’exception de ceux que
 le lésé portait avec lui, notamment les bagages, etc.; la loi
-fédérale du 4 octobre 1985101 sur le transport public est réservée.
-Art. 60102
+fédérale du 4 octobre 1985103 sur le transport public est réservée.
+Art. 60104
 Dommage
 causé par
 plusieurs
@@ -2439,7 +2448,7 @@ dent où sont impliqués plusieurs véhicules automobiles, le dommage
 sera supporté par les détenteurs de tous les véhicules automobiles
 impliqués, en proportion de leur faute, à moins que des circonstances
 spéciales, notamment les risques inhérents à l’emploi du véhicule, ne
-justifient un autre mode de répartition.103
+justifient un autre mode de répartition.105
 2 L’un des détenteurs ne répond envers l’autre des dommages maté-
 
 riels que si le lésé fournit la preuve que les dommages ont été causés
@@ -2448,19 +2457,19 @@ intimé ou d’une personne dont il est responsable, ou encore par une
 défectuosité de son véhicule.
 3 Lorsque plusieurs détenteurs répondent du dommage subi par un
 
-autre détenteur, ils sont solidairement responsables.104
-
-100
-101
+autre détenteur, ils sont solidairement responsables.106
 
 102
 103
+
 104
+105
+106
 
 36
 
 Nouvelle teneur selon l’art. 54 ch. 2 de la LF du 4 oct. 1985 sur les transports publics,
-en vigueur depuis le 1er janv. 1987 [RO 1986 1974].
+en vigueur depuis le 1er janv. 1987 (RO 1986 1974).
 [RO 1986 1974, 1994 2290 ch. V, 1995 3517 ch. I 10 4093 annexe ch. 13, 1998 2856.
 RO 2009 5597 ch. III]. Voir actuellement la loi du 20 mars 2009 sur le transport des
 voyageurs (RS 745.1).
@@ -2484,7 +2493,7 @@ morale
 
 Art. 62
 nité à titre de réparation morale sont régis par les principes du code des
-obligations105 concernant les actes illicites.
+obligations107 concernant les actes illicites.
 2 Lorsque la personne tuée ou blessée jouissait d’un revenu exception-
 
 nellement élevé, le juge peut, en tenant compte de toutes les circonstances, réduire équitablement l’indemnité.
@@ -2509,13 +2518,13 @@ conforme aux dispositions qui suivent.
 
 personnes dont il est responsable au sens de la présente loi, au moins
 dans les Etats dans lesquels la plaque de contrôle suisse est considérée
-comme une attestation d’assurance.106
+comme une attestation d’assurance.108
 3 Peuvent être exclues de l’assurance:
 
-a.107 les prétentions du détenteur pour le dommage matériel qu’il a
+a.109 les prétentions du détenteur pour le dommage matériel qu’il a
 lui-même subi et qui a été causé par des personnes dont il est
 responsable au sens de la présente loi;
-b.108 les prétentions du conjoint ou du partenaire enregistré du
+b.110 les prétentions du conjoint ou du partenaire enregistré du
 détenteur, de ses ascendants ou descendants, ainsi que de ses
 frères et sœurs vivant en ménage commun avec lui, pour les
 dommages matériels qu’ils ont subis;
@@ -2523,17 +2532,17 @@ c.
 
 les prétentions pour dommages matériels, lorsque la responsabilité civile du détenteur n’est pas régie par la présente loi;
 
-105
-106
+107
+108
 
 RS 220
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 5462 5464; FF 1995 I 49).
-107 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 5462 5464; FF 1995 I 49). Voir aussi les disp. fin. de cette
+1er janv. 1996 (RO 1995 5462; FF 1995 I 49).
+109 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 5462; FF 1995 I 49). Voir aussi les disp. fin. de cette
 modification, à la fin du présent texte.
-108 Nouvelle teneur selon le ch. 26 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
+110 Nouvelle teneur selon le ch. 26 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 
 37
 
@@ -2547,7 +2556,7 @@ les prétentions pour cause d’accidents survenus lors de courses
 de vitesse pour lesquelles l’assurance prescrite par l’art. 72 a
 été conclue.
 
-Art. 64109
+Art. 64111
 Assurance
 minimale
 
@@ -2563,7 +2572,7 @@ peut intenter une action directe contre l’assureur.
 exceptions
 2 Les exceptions découlant du contrat d’assurance ou de la loi fédérale
 
-du 2 avril 1908 sur le contrat d’assurance110 ne peuvent être opposées
+du 2 avril 1908 sur le contrat d’assurance112 ne peuvent être opposées
 au lèse.
 3 L’assureur a un droit de recours contre le preneur d’assurance ou
 
@@ -2591,11 +2600,11 @@ délais seront satisfaites en premier lieu, sans égard aux autres prétentions.
 la part lui revenant, parce qu’il ignorait l’existence d’autres prétentions, est libéré de sa responsabilité à l’égard des autres lésés, jusqu’à
 concurrence de la somme versée.
 
-109
+111
 
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er janv. 1976 (RO 1975 1257 1857 ch. III; FF 1973 II 1141).
-110 RS 221.229.1
+112 RS 221.229.1
 
 38
 
@@ -2621,8 +2630,8 @@ jours dès le moment où il a eu connaissance du changement de détenteur.
 faire usage d’un véhicule autre que celui qui est assuré en se servant
 des plaques de contrôle de ce dernier. L’assurance n’est valable que
 pour le véhicule utilisé. L’assureur a un droit de recours contre le
-détenteur si l’utilisation n’était pas autorisée.111
-4 …112
+détenteur si l’utilisation n’était pas autorisée.113
+4 …114
 
 Art. 68
 Attestation
@@ -2644,15 +2653,15 @@ de contrôle dès qu’elle aura reçu l’avis.
 3 Lorsque les plaques de contrôle sont déposées auprès de l’autorité
 
 compétente, les effets de l’assurance sont suspendus. L’autorité en
-informe l’assureur.113
+informe l’assureur.115
 
-111
+113
 
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er mars 2004
-(RO 2002 2767 2781, 2004 647; FF 1999 4106).
-112 Abrogé par le ch. I de la LF du 14 déc. 2001, avec effet au 1er mars 2004
-(RO 2002 2767 2781, 2004 647; FF 1999 4106).
-113 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
+(RO 2002 2767, 2004 647; FF 1999 4106).
+114 Abrogé par le ch. I de la LF du 14 déc. 2001, avec effet au 1er mars 2004
+(RO 2002 2767, 2004 647; FF 1999 4106).
+115 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er août 1975 (RO 1975 1257 1268 art. 1; FF 1973 II 1141).
 
 39
@@ -2665,7 +2674,7 @@ Chapitre 3
 
 Cas spéciaux
 
-Art. 69114
+Art. 69116
 Remorques
 des véhicules
 automobiles;
@@ -2705,25 +2714,25 @@ fédéral selon l’art. 64.
 dommages corporels subis par les passagers de remorques ainsi que la
 responsabilité pour les dommages que se causent l’un à l’autre le véhicule tracteur et le véhicule automobile remorqué sont régis par la présente loi. Le détenteur du véhicule tracteur répond des dommages
 matériels causés à la remorque conformément aux dispositions du code
-des obligations115.
+des obligations117.
 Art. 70
 Cycles
 
 1 La responsabilité civile des cyclistes est régie par le code des obliga-
 
-tions116.
+tions118.
 2 Le signe distinctif pour cycles ne peut être délivré qu’après la con-
 
 clusion d’une assurance couvrant la responsabilité civile de celui qui
 utilise un cycle muni de ce signe. L’assurance couvrira également la
 responsabilité civile de ceux qui, tel le père de famille, sont responsables de la personne utilisant le cycle.
 
-114
+116
 
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
-(RO 1991 71 77; FF 1986 III 197).
-115 RS 220
-116 RS 220
+(RO 1991 71; FF 1986 III 197).
+117 RS 220
+118 RS 220
 
 40
 
@@ -2734,10 +2743,10 @@ Loi fédérale
 3 Le Conseil fédéral fixera les montants jusqu’à concurrence desquels
 
 l’assurance-responsabilité civile devra couvrir les prétentions des lésés
-pour les dommages corporels et matériels.117
+pour les dommages corporels et matériels.119
 4 Peuvent être exclues de l’assurance:
 
-a.118 les prétentions du conjoint ou du partenaire enregistré du
+a.120 les prétentions du conjoint ou du partenaire enregistré du
 cycliste, de ses ascendants ou descendants, ainsi que de ses
 frères et sœurs vivant en ménage commun avec lui, pour les
 dommages matériels qu’ils ont subis;
@@ -2764,7 +2773,7 @@ suspension ou cessation de l’assurance.
 cycle ou le signe distinctif.
 7 Les art. 65 et 66 sont applicables par analogie.
 
-Art. 71119
+Art. 71121
 Entreprises
 de la branche
 automobile
@@ -2780,13 +2789,13 @@ automobiles ou en font le commerce doivent conclure une assuranceresponsabilité
 ceux qui leur sont remis. Les dispositions relatives à l’assurance du
 détenteur sont applicables par analogie.
 
-117
+119
 
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er janv. 1976 (RO 1975 1257 1857 ch. III; FF 1973 II 1141).
-118 Nouvelle teneur selon le ch. 26 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-119 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
+120 Nouvelle teneur selon le ch. 26 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+121 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er janv. 1976 (RO 1975 1257 1857 ch. III; FF 1973 II 1141).
 
 41
@@ -2854,8 +2863,8 @@ Loi fédérale
 
 la responsabilité civile. Ils indiquent à l’organisme d’information
 (art. 79a) quels sont les services compétents pour le règlement des
-sinistres.120
-Art. 74121
+sinistres.122
+Art. 74123
 Bureau national
 d’assurance
 
@@ -2898,7 +2907,7 @@ celles du Bureau national d’assurance.
 
 ration des dommages causés par des véhicules automobiles ou des
 remorques étrangers.
-Art. 75122
+Art. 75124
 1 Celui qui soustrait un véhicule automobile dans le dessein d’en faire
 Véhicules
 utilisés sans droit
@@ -2910,13 +2919,13 @@ savaient dès le début de la course ou pouvaient savoir en prêtant toute
 l’attention commandée par les circonstances que le véhicule avait été
 soustrait.
 
-120
+122
 
 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er fév. 2003
-(RO 2003 222 228; FF 2002 4093).
-121 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er fév. 2003
-(RO 2003 222 228; FF 2002 4093).
-122 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
+(RO 2003 222; FF 2002 4093).
+123 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er fév. 2003
+(RO 2003 222; FF 2002 4093).
+124 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er janv. 1976 (RO 1975 1257 1857 ch. III; FF 1973 II 1141).
 
 43
@@ -2934,7 +2943,7 @@ avait été soustrait.
 3 Lorsqu’aucune faute n’est imputable au détenteur dans la soustrac-
 
 tion de son véhicule, l’assureur ne peut pas lui faire supporter des désavantages pécuniaires.
-Art. 76123
+Art. 76125
 Fonds national
 de garantie
 
@@ -2986,7 +2995,7 @@ prétentions que le lésé peut faire valoir auprès d’une assurance-dommages 
 
 a.
 
-123
+125
 
 44
 
@@ -2995,7 +3004,7 @@ anticipées, lorsque l’absence d’assureur tenu à des prestations
 est contestée;
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er fév. 2003
-(RO 2003 222 228; FF 2002 4093).
+(RO 2003 222; FF 2002 4093).
 
 741.01
 
@@ -3010,23 +3019,23 @@ lésés de nationalité étrangère qui ont leur domicile à l’étranger.
 
 est subrogé à celui-ci dans ses droits pour les dommages de même
 nature que ceux qu’il couvre.
-Art. 76a124
+Art. 76a126
 Financement
 et exécution
 
 1 Le détenteur d’un véhicule automobile verse chaque année une con-
 
 tribution par genre de risque assuré pour couvrir les dépenses visées
-aux art. 74, 76, 79a et 79d.125
+aux art. 74, 76, 79a et 79d.127
 2 Le
 
 bureau national d’assurance et le fonds national de garantie
 déterminent ces contributions; elles doivent être approuvées par
-l’Autorité fédérale de surveillance des marchés financiers (FINMA).126
+l’Autorité fédérale de surveillance des marchés financiers (FINMA).128
 
 3 Les assureurs en responsabilité civile pour véhicules automobiles
 
-perçoivent ces contributions en même temps que la prime.127
+perçoivent ces contributions en même temps que la prime.129
 4 La Confédération ainsi que ses entreprises et établissements sont
 
 exonérés du paiement de la contribution. Les cantons détenteurs de
@@ -3035,7 +3044,7 @@ leurs véhicules sont assurés.
 5 Le Conseil fédéral règle les modalités. Il détermine notamment les
 
 bases de calcul de la contribution et fixe la procédure d’approbation.
-Art. 76b128
+Art. 76b130
 1 Les lésés peuvent intenter action directement contre le Bureau natioDispositions
 communes au
 Bureau national nal d’assurance et le Fonds national de garantie.
@@ -3049,22 +3058,22 @@ soumis à la surveillance de l’Office fédéral des routes.
 national d’assurance ou au Fonds national de garantie ou d’en surveiller l’exécution sont tenues au secret à l’égard des tiers. Elles sont
 habilitées à traiter et à faire traiter les données personnelles, y compris
 
-124
-125
 126
 127
 128
+129
+130
 
 Introduit par le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981
 (RO 1980 1509; FF 1980 I 477). Voir aussi l’art. 108 ci-après.
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er fév. 2003
-(RO 2003 222 228; FF 2002 4093).
+(RO 2003 222; FF 2002 4093).
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 5462 5464; FF 1995 I 49).
+1er janv. 1996 (RO 1995 5462; FF 1995 I 49).
 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er fév. 2003
-(RO 2003 222 228; FF 2002 4093).
+(RO 2003 222; FF 2002 4093).
 
 45
 
@@ -3114,7 +3123,7 @@ loi, du dommage dont les détenteurs des véhicules automobiles ou les
 cyclistes ont à répondre. Le canton est civilement responsable de la
 même manière s’il omet de retirer le permis de circulation et les plaques de contrôle dans les soixante jours qui suivent l’avis donné par
 l’assureur selon l’art. 68 ou après que le détenteur a informé l’autorité
-de la mise hors circulation définitive d’un véhicule.129
+de la mise hors circulation définitive d’un véhicule.131
 2 Le canton ou son assureur ont un droit de recours contre le détenteur,
 
 à moins que ce dernier n’ait pu admettre de bonne foi qu’il était couvert par l’assurance prescrite.
@@ -3123,20 +3132,20 @@ de la mise hors circulation définitive d’un véhicule.129
 vrance, par la Confédération, des permis de circulation et des plaques
 de contrôle ou des signes distinctifs pour cycles.
 
-129
+131
 
 46
 
 Nouvelle teneur de la 2e phrase selon le ch. I de la LF du 6 oct. 1989, en vigueur depuis le
-1er fév. 1991 (RO 1991 71 77; FF 1986 III 197)
+1er fév. 1991 (RO 1991 71; FF 1986 III 197)
 
 741.01
 
 Loi fédérale
 
-Art 78130
-Art. 79131
-Art. 79a132
+Art 78132
+Art. 79133
+Art. 79a134
 Organisme
 d’information
 
@@ -3150,7 +3159,7 @@ nies.
 3 Il peut obliger les autorités et les particuliers à fournir les données
 
 nécessaires à l’organisme d’information.
-Art. 79b133
+Art. 79b135
 Représentants
 chargés du
 règlement des
@@ -3186,15 +3195,15 @@ disposer de pouvoirs suffisants pour représenter valablement
 l’institution d’assurance à l’égard des lésés et satisfaire à leurs
 demandes d’indemnisation en totalité;
 
-130
+132
 
 Abrogé par le ch. 7 de l’annexe à la LF du 20 mars 1981 sur l’assurance-accidents
-(RS 832.20).
-131 Abrogé par le ch. I de la LF du 4 oct. 2002 (RO 2003 222; FF 2002 4093).
-132 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er fév. 2003
-(RO 2003 222 228; FF 2002 4093).
-133 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er fév. 2003
-(RO 2003 222 228; FF 2002 4093).
+(RO 1982 1676; FF 1976 III 143).
+133 Abrogé par le ch. I de la LF du 4 oct. 2002 (RO 2003 222; FF 2002 4093).
+134 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er fév. 2003
+(RO 2003 222; FF 2002 4093).
+135 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er fév. 2003
+(RO 2003 222; FF 2002 4093).
 
 47
 
@@ -3209,7 +3218,7 @@ c.
 5 Ils peuvent exercer leur activité pour le compte d’une ou de plusieurs
 
 institutions d’assurance.
-Art. 79c134
+Art. 79c136
 Règlement
 des sinistres
 
@@ -3241,11 +3250,11 @@ son destinataire.
 3 Des intérêts moratoires sont dus après l’expiration du délai de trois
 
 mois. Les autres prétentions du lésé sont réservées.
-Art. 79d135
+Art. 79d137
 Organisme
 d’indemnisation
 
-134
+136
 
 1 Le lésé domicilié en Suisse peut faire valoir ses prétentions en res-
 
@@ -3262,9 +3271,9 @@ lorsque l’assureur en responsabilité civile étranger tenu de
 fournir des prestations n’a pas nommé en Suisse de représentant chargé du règlement des sinistres;
 
 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er fév. 2003
-(RO 2003 222 228; FF 2002 4093).
-135 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er fév. 2003
-(RO 2003 222 228; FF 2002 4093).
+(RO 2003 222; FF 2002 4093).
+137 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er fév. 2003
+(RO 2003 222; FF 2002 4093).
 
 48
 
@@ -3291,49 +3300,51 @@ b.
 si le lésé a adressé une demande d’indemnisation directement à
 l’assureur étranger et que celui-ci a réagi dans les trois mois.
 
-Art. 79e136
+Art. 79e138
 Réciprocité
 
 1 Les art. 79a à 79d ne sont applicables vis-à-vis d’un autre Etat que si
 
 ce dernier accorde la réciprocité à la Suisse.
-2 La FINMA publie la liste des Etats qui accordent la réciprocité.137
+2 La FINMA publie la liste des Etats qui accordent la réciprocité.139
 
 Chapitre 4
 
 Rapports avec les autres assurances
 
-Art. 80138
+Art. 80140
 Assuranceaccidents
 obligatoire
 
-Les victimes d’un dommage qui sont assurées en vertu de la loi fédérale du 20 mars 1981 sur l’assurance-accidents139 peuvent faire valoir
+Les victimes d’un dommage qui sont assurées en vertu de la loi fédérale du 20 mars 1981 sur l’assurance-accidents141 peuvent faire valoir
 les prétentions découlant de cette loi.
-Art. 81140
+Art. 81142
 
 Assurance
 militaire
 
-136
-137
 138
 139
 140
+
 141
+142
+143
 
 Lorsqu’une personne couverte par l’assurance militaire est tuée ou
 blessée par un véhicule militaire, la Confédération supporte les dommages exclusivement selon la loi fédérale du 19 juin 1992 sur
-l’assurance militaire141.
+l’assurance militaire143.
 
 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er fév. 2003
-(RO 2003 222 228; FF 2002 4093).
+(RO 2003 222; FF 2002 4093).
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 832.20
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 juin 1992 sur l’assurance
-militaire, en vigueur depuis le 1er janv. 1994 (RS 833.1).
+militaire, en vigueur depuis le 1er janv. 1994 (RO 1993 3043; FF 1990 III 189).
 RS 833.1
 
 49
@@ -3346,7 +3357,7 @@ Chapitre 5
 
 Dispositions communes
 
-Art. 82142
+Art. 82144
 Assureur
 
 Les assurances prescrites par la présente loi sont conclues auprès d’une
@@ -3368,15 +3379,15 @@ s’applique à l’action civile.
 
 responsables d’un accident de véhicules automobiles ou de cycles,
 ainsi que les autres droits de recours prévus par la présente loi, se prescrivent par deux ans à partir du jour où la prestation a été complètement effectuée et le responsable connu.
-4 Pour le reste, le code des obligations143 est applicable.
+4 Pour le reste, le code des obligations145 est applicable.
 
-Art. 84144
-Art. 85145
+Art. 84146
+Art. 85147
 Art. 86
 Appréciation
 des preuves
 
-142
+144
 
 Dans les procès relatifs à des prétentions découlant d’accidents causés
 par des véhicules automobiles ou des cycles, le juge apprécie librement les faits sans être lié par les règles de la procédure cantonale sur
@@ -3384,10 +3395,11 @@ la preuve.
 
 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er avril 1994
 (RO 1993 3330, 1994 815; FF 1993 I 757).
-143 RS 220
-144 Abrogé par le ch. 17 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-145 Abrogé par le ch. I let. d de l’annexe à la LF du 18 déc. 1987 sur le droit international
-privé (RS 291).
+145 RS 220
+146 Abrogé par le ch. 17 de l’annexe à la loi du 24 mars 2000 sur les fors (RO 2000 2355;
+FF 1999 2591).
+147 Abrogé par le ch. I let. d de l’annexe à la LF du 18 déc. 1987 sur le droit international
+privé (RO 1988 1776; FF 1983 I 255).
 
 50
 
@@ -3437,7 +3449,7 @@ pour des cas analogues.
 
 un véhicule, une entreprise de la branche automobile ou une manifestation sportive à l’assurance obligatoire et aux dispositions de la présente
 loi relatives à la responsabilité civile est régi par les dispositions
-générales de la procédure fédérale.146
+générales de la procédure fédérale.148
 
 Titre 5
 
@@ -3448,14 +3460,14 @@ Violation des
 règles de la
 circulation
 
-1. Celui qui aura violé les règles de la circulation fixées par la présente loi ou par les prescriptions d’exécution émanant du Conseil fédéral sera puni de l’amende147.
+1. Celui qui aura violé les règles de la circulation fixées par la présente loi ou par les prescriptions d’exécution émanant du Conseil fédéral sera puni de l’amende149.
 
-146
+148
 
 Nouvelle teneur selon le ch. 73 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-147 Nouvelle expression selon le ch. 2 al. 1 de l’annexe à la LF du 13 déc. 2002, en vigueur
-depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787). Il a été tenu compte de cette
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+149 Nouvelle expression selon le ch. 2 al. 1 de l’annexe à la LF du 13 déc. 2002, en vigueur
+depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette
 modification dans tout le présent texte.
 
 51
@@ -3464,13 +3476,13 @@ modification dans tout le présent texte.
 
 Circulation routière
 
-2.148 Celui qui, par une violation grave d’une règle de la circulation,
+2.150 Celui qui, par une violation grave d’une règle de la circulation,
 aura créé un sérieux danger pour la sécurité d’autrui ou en aura pris le
 risque, sera puni d’une peine privative de liberté de trois ans au plus ou
-d’une peine pécuniaire149.
-3.150 Dans les cas de ce genre, l’art. 237, ch. 2, du code pénal suisse151
+d’une peine pécuniaire151.
+3.152 Dans les cas de ce genre, l’art. 237, ch. 2, du code pénal suisse153
 n’est pas applicable.
-Art. 91152
+Art. 91154
 Conducteurs se
 trouvant dans
 l’incapacité de
@@ -3484,11 +3496,11 @@ qualifié (art. 55, al. 6).
 2 Quiconque a conduit un véhicule automobile alors qu’il se trouvait
 
 dans l’incapacité de conduire pour d’autres raisons est puni d’une
-peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.153
+peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.155
 3 Quiconque a conduit un véhicule sans moteur alors qu’il se trouvait
 
 dans l’incapacité de conduire est puni de l’amende.
-Art. 91a154
+Art. 91a156
 Opposition ou
 dérobade aux
 mesures visant
@@ -3509,21 +3521,21 @@ de liberté de trois ans au plus ou d’une peine pécuniaire.
 moteur ou s’il a été impliqué dans un accident en qualité d’usager de la
 route.
 
-148
-149
-
 150
 151
+
 152
 153
 154
+155
+156
 
 52
 
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er août 1975 (RO 1975 1257 1268 art. 1; FF 1973 II 1141).
 Nouvelle expression selon le ch. 2 al. 2 de l’annexe à la LF du 13 déc. 2002, en vigueur
-depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787). Il a été tenu compte de cette
+depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette
 modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er août 1975 (RO 1975 1257 1268 art. 1; FF 1973 II 1141).
@@ -3578,16 +3590,16 @@ pénale n’aura lieu que sur plainte; la peine sera l’amende.
 2. Celui qui, pour faire des courses qu’il n’était manifestement pas
 autorisé à entreprendre, aura utilisé un véhicule automobile qui lui
 était confié sera, sur plainte, puni de l’amende.
-3. Celui qui, sans droit, aura utilisé un cycle, sera puni de l’amende.155
+3. Celui qui, sans droit, aura utilisé un cycle, sera puni de l’amende.157
 Si l’auteur appartient aux proches ou familiers du possesseur, la poursuite pénale n’aura lieu que sur plainte.
-4. Dans ces cas, l’art. 141 du code pénal156 n’est pas applicable.157
+4. Dans ces cas, l’art. 141 du code pénal158 n’est pas applicable.159
 
-155
+157
 
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
-(RO 1991 71 77; FF 1986 III 197).
-156 RS 311.0
-157 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
+(RO 1991 71; FF 1986 III 197).
+158 RS 311.0
+159 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
 1er janv. 2005 (RO 2002 2767, 2004 2849; FF 1999 4106).
 
 53
@@ -3601,7 +3613,7 @@ Conduite sans
 permis de
 conduire ou
 malgré un
-retrait158
+retrait160
 
 1. Celui qui aura conduit un véhicule automobile sans être titulaire du
 permis de conduire nécessaire,
@@ -3618,18 +3630,18 @@ sera puni de l’amende.
 2. Quiconque a conduit un véhicule automobile alors que le permis
 d’élève conducteur ou le permis de conduire lui a été refusé, retiré ou
 interdit d’utilisation sera puni d’une peine privative de liberté de trois
-ans au plus ou d’une peine pécuniaire.159
+ans au plus ou d’une peine pécuniaire.161
 3. Quiconque a conduit un cycle alors que la conduite lui en avait été
-interdite sera puni de l’amende.160
+interdite sera puni de l’amende.162
 4. Quiconque a conduit un véhicule à traction animale alors que la
-conduite lui en avait été interdite sera puni de l’amende.161
+conduite lui en avait été interdite sera puni de l’amende.163
 Art. 96
 
 Circuler
 sans permis
 de circulation
 
-158
+160
 
 1. Celui qui aura conduit un véhicule automobile ou circulé avec une
 remorque accouplée à un tel véhicule, alors que le permis de circulation ou les plaques de contrôle nécessaires faisaient défaut,
@@ -3638,11 +3650,11 @@ l’agrément de l’autorité en vertu de la présente loi,
 
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
 1er janv. 2005 (RO 2002 2767, 2004 2849; FF 1999 4106).
-159 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
+161 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
 1er janv. 2005 (RO 2002 2767, 2004 2849; FF 1999 4106).
-160 Introduit par le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er janv. 2005
+162 Introduit par le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er janv. 2005
 (RO 2002 2767, 2004 2849; FF 1999 4106).
-161 Introduit par le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er janv. 2005
+163 Introduit par le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er janv. 2005
 (RO 2002 2767, 2004 2849; FF 1999 4106).
 
 54
@@ -3654,14 +3666,14 @@ Loi fédérale
 celui qui n’aura pas observé les restrictions ou les conditions auxquelles était soumis de par la loi ou dans un cas d’espèce un permis de circulation ou une autorisation, particulièrement en ce qui concerne le
 poids total admissible du véhicule,
 sera puni de l’amende.
-2.162 Celui qui aura conduit un véhicule automobile en sachant qu’il
+2.164 Celui qui aura conduit un véhicule automobile en sachant qu’il
 n’était pas couvert par l’assurance-responsabilité civile prescrite ou qui
 aurait dû le savoir s’il avait prêté toute l’attention commandée par les
 circonstances, sera puni d’une peine privative de liberté de trois ans au
-plus ou d’une peine pécuniaire.163 La peine privative de liberté sera
-cumulée avec une peine pécuniaire.164
-Dans les cas de peu de gravité, l’auteur sera puni d’une peine pécuniaire.165
-3.166 Le détenteur ou celui qui, à sa place, dispose du véhicule, sera
+plus ou d’une peine pécuniaire.165 La peine privative de liberté sera
+cumulée avec une peine pécuniaire.166
+Dans les cas de peu de gravité, l’auteur sera puni d’une peine pécuniaire.167
+3.168 Le détenteur ou celui qui, à sa place, dispose du véhicule, sera
 passible des mêmes peines s’il avait ou pouvait avoir connaissance de
 l’infraction en prêtant toute l’attention commandée par les circonstances.
 Art. 97
@@ -3669,11 +3681,11 @@ Usage abusif
 de permis et
 de plaques
 
-162
-163
 164
 165
 166
+167
+168
 
 1. Celui qui aura fait usage de permis ou de plaques de contrôle qui
 n’étaient destinés ni à lui-même ni à son véhicule,
@@ -3692,15 +3704,15 @@ de contrôle ou des signes distinctifs pour cycles dans le dessein de les
 utiliser lui-même ou d’en céder l’usage à des tiers,
 
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 5462 5464; FF 1995 I 49).
+1er janv. 1996 (RO 1995 5462; FF 1995 I 49).
 Nouvelle teneur du membre de phrase selon le ch. 2 de l’annexe à la LF du 13 déc. 2002,
-en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
+en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 Phrase introduite par le ch. 2 de l’annexe à la LF du 13 déc. 2002, en vigueur depuis le
-1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
+1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 Nouvelle teneur de la phrase selon le ch. 2 de l’annexe à la LF du 13 déc. 2002, en vigueur
-depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
+depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
-(RO 1991 71 77; FF 1986 III 197).
+(RO 1991 71; FF 1986 III 197).
 
 55
 
@@ -3710,7 +3722,7 @@ Circulation routière
 
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
-2. Dans ces cas, les dispositions spéciales du code pénal suisse167 ne
+2. Dans ces cas, les dispositions spéciales du code pénal suisse169 ne
 sont pas applicables.
 Art. 98
 Signaux et
@@ -3733,26 +3745,26 @@ automobile ou la remorque d’un tel véhicule, ou en avoir transféré le
 lieu de stationnement d’un canton dans un autre, n’aura pas sollicité à
 temps un nouveau permis sera puni d’une amende de 100 francs au
 plus.
-3.168 Le conducteur qui n’aura pas été porteur des permis ou des autorisations nécessaires sera puni d’une amende.
-3.bis169 Celui qui refuse de présenter aux organes de contrôle les permis ou autorisations nécessaires sera puni de l’amende.
+3.170 Le conducteur qui n’aura pas été porteur des permis ou des autorisations nécessaires sera puni d’une amende.
+3.bis171 Celui qui refuse de présenter aux organes de contrôle les permis ou autorisations nécessaires sera puni de l’amende.
 4. Celui qui aura conduit un cycle non muni d’un signe distinctif valable,
 celui qui aura permis à un tiers, notamment à un enfant, de faire usage
 d’un cycle non muni d’un signe distinctif valable,
 sera puni de l’amende.
-5.170 Celui qui aura imité les signaux avertisseurs spéciaux du service
+5.172 Celui qui aura imité les signaux avertisseurs spéciaux du service
 du feu, du service de santé, de la police, de la douane ou de la poste de
 montagne,
 
-167
-168
+169
+170
 
 RS 311.0
 Nouvelle teneur selon le ch. II de la LF du 6 oct. 1995, en vigueur depuis le 1er sept. 1996
-(RO 1996 1075 1077; FF 1993 III 733).
-169 Introduit par le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975
+(RO 1996 1075; FF 1993 III 733).
+171 Introduit par le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975
 (RO 1975 1257 1268 art. 1; FF 1973 II 1141).
-170 Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 18 mars 2005 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.0).
+172 Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 18 mars 2005 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
 
 56
 
@@ -3769,7 +3781,7 @@ véhicule automobile sera puni de l’amende.
 automobiles ou de cycles, effectué des courses d’essai ou n’aura pas
 pris, lors d’une manifestation ou d’une course autorisées, les mesures
 de sécurité prescrites sera puni de l’amende.
-8.171 Celui qui aura mis sur le marché des appareils ou des dispositifs
+8.173 Celui qui aura mis sur le marché des appareils ou des dispositifs
 qui peuvent rendre plus difficile, perturber, voire rendre inefficace, le
 contrôle officiel du trafic routier, les aura acquis, installés, emportés
 dans des véhicules, les aura fixés sur ceux-ci ou les aura utilisés de
@@ -3784,9 +3796,9 @@ la répression
 1. Sauf disposition expresse et contraire de la loi. la négligence est
 aussi punissable.
 Dans les cas de très peu de gravité, le prévenu sera exempté de toute
-peine.172
+peine.174
 2. L’employeur ou le supérieur qui a incité un conducteur à commettre un acte punissable en vertu de la présente loi ou qui n’a pas empêché, selon ses possibilités, une telle infraction est passible de la même
-peine que le conducteur.173
+peine que le conducteur.175
 Lorsque, pour l’acte commis, la loi ne prévoit que l’amende, le juge
 pourra atténuer la peine à l’égard du conducteur ou l’exempter de toute
 peine si les circonstances le justifient.
@@ -3795,13 +3807,13 @@ des actes punissables commis lors de courses d’apprentissage, lorsqu’elle vi
 L’élève conducteur sera responsable des contraventions qu’il aurait pu
 éviter suivant le degré de son instruction.
 
-171
+173
 
 Introduit par le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
-(RO 1991 71 77; FF 1986 III 197).
-172 Nouvelle teneur de la phrase selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
+(RO 1991 71; FF 1986 III 197).
+174 Nouvelle teneur de la phrase selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
 1er janv. 2005 (RO 2002 2767, 2004 2849; FF 1999 4106).
-173 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
+175 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er août 1975 (RO 1975 1257 1268 art. 1; FF 1973 II 1141).
 
 57
@@ -3810,7 +3822,7 @@ Introduit par le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1
 
 Circulation routière
 
-4.174 Lors de courses officielles urgentes, le conducteur d’un véhicule
+4.176 Lors de courses officielles urgentes, le conducteur d’un véhicule
 du service du feu, du service de santé, de la police ou de la douane qui
 aura donné les signaux d’avertissement nécessaires et observé la
 prudence que lui imposaient les circonstances ne sera pas puni pour
@@ -3831,14 +3843,14 @@ n’accepte pas la juridiction pénale étrangère.
 2 Le juge appliquera les dispositions pénales suisses, sans infliger tou-
 
 tefois une peine privative de liberté lorsque la loi étrangère n’en prévoit pas.
-Art. 102175
+Art. 102177
 Relation avec
 d’autres lois
 pénales
 
 1 A défaut de prescriptions contraires de la présente loi, les disposi-
 
-tions générales du code pénal suisse176 sont applicables.
+tions générales du code pénal suisse178 sont applicables.
 2 Sont réservées les dispositions spéciales du code pénal suisse ainsi
 
 que la législation sur la police des chemins de fer.
@@ -3856,13 +3868,13 @@ vertu de la présente loi.
 
 des décisions pénales qui ne sont pas inscrites au casier judiciaire fédéral.
 
-174
+176
 
 Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 18 mars 2005 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.0).
-175 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
+en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
+177 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er août 1975 (RO 1975 1257 1268 art. 1; FF 1973 II 1141).
-176 RS 311.0
+178 RS 311.0
 
 58
 
@@ -3886,14 +3898,14 @@ prévue dans la présente loi.
 que sous une forme anonyme, par écrit ou par moyens électroniques,
 les accidents de la circulation routière qu’ils ont enregistrés. Cet office
 saisit les données à des fins statistiques. Au surplus, la loi fédérale du
-9 octobre 1992 sur la statistique fédérale177 est applicable.178
-3 …179
-4 …180
+9 octobre 1992 sur la statistique fédérale179 est applicable.180
+3 …181
+4 …182
 5 Si le requérant peut invoquer un intérêt suffisant, les cantons com-
 
 muniqueront le nom des détenteurs de véhicules et de leurs assureurs.
 La liste des détenteurs de véhicules peut être publiée.
-Art. 104a181
+Art. 104a183
 Registre des
 véhicules et des
 détenteurs de
@@ -3908,33 +3920,33 @@ a.
 
 contrôle de l’admission à la circulation, de l’assurance des
 véhicules, du dédouanement et de l’imposition selon la loi
-fédérale du 21 juin 1996 sur l’imposition des véhicules automobiles182;
+fédérale du 21 juin 1996 sur l’imposition des véhicules automobiles184;
 
 b.
 
 établissement de la statistique des véhicules;
 
-c.183 identification du détenteur, protection des victimes de la circulation et recherche de personnes ou de véhicules;
+c.185 identification du détenteur, protection des victimes de la circulation et recherche de personnes ou de véhicules;
 d.
 
-177
-178
 179
 180
 181
 182
 183
+184
+185
 
 réquisition et location des véhicules pour l’armée, la protection
 civile et l’approvisionnement économique du pays.
 
 RS 431.01
 Nouvelle teneur selon le ch. I de la LF du 18 juin 1999, en vigueur depuis le 1er oct. 2003
-(RO 2000 2795 3111, 2003 3368; FF 1997 IV 1149).
+(RO 2000 2795, 2003 3368; FF 1997 IV 1149).
 Abrogé par le ch. I de la LF du 18 juin 1999 (RO 2000 2795; FF 1997 IV 1149).
 Abrogé par le ch. I de la LF du 20 mars 1975 (RO 1975 1257; FF 1973 II 1141).
 Introduit par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 1er oct. 2003
-(RO 2000 2795 3111, 2003 3368; FF 1997 IV 1149).
+(RO 2000 2795, 2003 3368; FF 1997 IV 1149).
 RS 641.51
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er oct. 2003
 (RO 2003 222 3368; FF 2002 4093).
@@ -3949,7 +3961,7 @@ Circulation routière
 
 culés en Suisse, le nom, la date de naissance, l’adresse et le pays
 d’origine des détenteurs, ainsi que des indications concernant leur
-assurance-responsabilité civile.184
+assurance-responsabilité civile.186
 4 Outre l’office fédéral chargé de la tenue du registre, les autorités ci-
 
 après traitent dans le registre les données relatives aux personnes et
@@ -3974,13 +3986,13 @@ b.
 
 l’Office fédéral de la statistique, s’agissant des données relatives aux véhicules;
 
-c.185 le Bureau national d’assurance et le Fonds national de garantie
+c.187 le Bureau national d’assurance et le Fonds national de garantie
 dans la mesure où cela est nécessaire à l’accomplissement de
 leurs tâches; ceux-ci sont autorisés, dans le cadre de la présente
 loi, à transmettre à des tiers les données contenues dans le
 registre.
-d.186 les organes douaniers, les organes de police et le Service de
-renseignement de la Confédération (SRC)187, s’agissant des
+d.188 les organes douaniers, les organes de police et le Service de
+renseignement de la Confédération (SRC)189, s’agissant des
 données nécessaires au contrôle de l’admission des véhicules,
 de l’identité du détenteur et de son assureur et à la recherche
 de personnes ou de véhicules;
@@ -3992,6 +4004,8 @@ fédérale du 21 juin 1996 sur l’imposition des véhicules automobiles.
 
 6 Le Conseil fédéral fixe les modalités, notamment en ce qui concerne:
 
+186
+
 a.
 
 la responsabilité du traitement des données;
@@ -4000,23 +4014,19 @@ b.
 
 la liste des données à saisir et la durée de leur conservation;
 
-184
-
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er oct. 2003
 (RO 2003 222 3368; FF 2002 4093).
-185 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er oct. 2003
+187 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er oct. 2003
 (RO 2003 222 3368; FF 2002 4093).
-186 Nouvelle teneur selon le ch. I 7 de l'O du 12 déc. 2008 sur l’adaptation des dispositions
+188 Nouvelle teneur selon le ch. I 7 de l'O du 12 déc. 2008 sur l’adaptation des dispositions
 légales suite au transfert des unités de renseignements du Service d’analyse et de
 prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
-187
+189 Nouvelle expression selon le ch. I 8 de l’O du 4 déc. 2009 concernant l’adaptation de
+dispositions légales à la suite de la création du Service de renseignement de la
+Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6921). Il a été tenu compte
+de cette modification dans tout le présent texte.
 
 60
-
-Nouvelle expression selon le ch. I 8 de l’O du 4 déc. 2009 concernant l’adaptation de
-dispositions légales à la suite de la création du Service de renseignement de la Confédération, en
-vigueur depuis le 1er janv. 2010 (RO 2009 6921). Il a été tenu compte de cette modification dans
-tout le présent texte.
 
 741.01
 
@@ -4034,7 +4044,7 @@ e.
 
 l’organisation et l’exploitation du système de données automatisé;
 
-f.188 la collaboration avec les autorités et les organisations concernées;
+f.190 la collaboration avec les autorités et les organisations concernées;
 g.
 
 les autorités auxquelles les données peuvent être communiquées dans un cas d’espèce;
@@ -4047,14 +4057,14 @@ la sécurité des données.
 
 Liechtenstein qui accomplissent les tâches énoncées aux al. 4 et 5 à
 participer à la gestion et à l’exploitation du registre.
-Art. 104b189
+Art. 104b191
 Registre des
 mesures
 administratives
 
 1 L’Office fédéral des routes gère, en collaboration avec les cantons,
 
-un registre automatisé des mesures administratives (ADMAS).190
+un registre automatisé des mesures administratives (ADMAS).192
 2 Le registre sert à l’accomplissement des tâches légales suivantes:
 
 a.
@@ -4071,7 +4081,7 @@ c.
 
 3 Le registre fait état de toutes les mesures administratives prononcées
 
-par des autorités suisses ou étrangères contre des personnes domiciliées en Suisse:191
+par des autorités suisses ou étrangères contre des personnes domiciliées en Suisse:193
 a.
 
 refus et retrait de permis ou d’autorisations;
@@ -4092,15 +4102,15 @@ e.
 
 avertissement;
 
-188
+190
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er oct. 2003
 (RO 2003 222 3368; FF 2002 4093).
-189 Introduit par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 1er janv. 2001
-(RO 2000 2795 2798; FF 1997 IV 1149).
-190 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis 1er déc. 2005
+191 Introduit par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 1er janv. 2001
+(RO 2000 2795; FF 1997 IV 1149).
+192 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis 1er déc. 2005
 (RO 2002 2767, 2004 5053 art. 1 al. 2; FF 1999 4106).
-191 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis 1er déc. 2005
+193 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis 1er déc. 2005
 (RO 2002 2767, 2004 5053 art. 1 al. 2; FF 1999 4106).
 
 61
@@ -4131,13 +4141,13 @@ j.
 
 révocation ou modification des mesures visées aux let. a à i;
 
-k.192 prolongation de la période probatoire pendant laquelle le permis de conduire est délivré à l’essai;
-l.193 échéance de la validité du permis de conduire à l’essai;
-m.194 révocation ou modification des mesures visées aux let. a à l.
+k.194 prolongation de la période probatoire pendant laquelle le permis de conduire est délivré à l’essai;
+l.195 échéance de la validité du permis de conduire à l’essai;
+m.196 révocation ou modification des mesures visées aux let. a à l.
 4 Outre l’Office fédéral des routes, les autorités de la Confédération et
 
 des cantons chargées de délivrer et de retirer les permis traitent les
-données personnelles contenues dans le registre.195
+données personnelles contenues dans le registre.197
 5 Dans le cadre des procédures visant à évaluer les infractions commi-
 
 ses en matière de circulation routière, les autorités chargées des poursuites pénales et les autorités judiciaires peuvent consulter le registre
@@ -4180,16 +4190,16 @@ la sécurité des données.
 
 Liechtenstein qui accomplissent les tâches énoncées aux al. 4 et 5 à
 participer à la gestion et à l’exploitation du registre.
-192
+194
 
 Introduite par le ch. I de la LF du 14 déc. 2001, en vigueur depuis 1er déc. 2005
 (RO 2002 2767, 2004 5053 art. 1 al. 2; FF 1999 4106).
-193 Introduite par le ch. I de la LF du 14 déc. 2001, en vigueur depuis 1er déc. 2005
+195 Introduite par le ch. I de la LF du 14 déc. 2001, en vigueur depuis 1er déc. 2005
 (RO 2002 2767, 2004 5053 art. 1 al. 2; FF 1999 4106).
-194 Introduite par le ch. I de la LF du 14 déc. 2001, en vigueur depuis 1er déc. 2005
+196 Introduite par le ch. I de la LF du 14 déc. 2001, en vigueur depuis 1er déc. 2005
 (RO 2002 2767, 2004 5053 art. 1 al. 2; FF 1999 4106).
-195 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis 1er déc. 2005
-(RO 2002 2767 2781, 2004 5053; FF 1999 4106).
+197 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis 1er déc. 2005
+(RO 2002 2767, 2004 5053; FF 1999 4106).
 
 62
 
@@ -4197,7 +4207,7 @@ Introduite par le ch. I de la LF du 14 déc. 2001, en vigueur depuis 1er déc. 2
 
 Loi fédérale
 
-Art. 104c196
+Art. 104c198
 Registre des
 autorisations
 de conduire
@@ -4257,7 +4267,7 @@ circulation routière.
 
 6 Le Conseil fédéral fixe les modalités, notamment en ce qui concerne:
 
-196
+198
 
 a.
 
@@ -4280,7 +4290,7 @@ e.
 l’organisation et l’exploitation du système de données automatisé;
 
 Introduit le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er avril 2003
-(RO 2002 2767 2781; FF 1999 4106).
+(RO 2002 2767; FF 1999 4106).
 
 63
 
@@ -4304,7 +4314,7 @@ la sécurité des données.
 
 Liechtenstein qui accomplissent les tâches énoncées aux al. 4 et 5 à
 participer à la gestion et à l’exploitation du registre.
-Art. 104d197
+Art. 104d199
 Registre des
 types
 de véhicules
@@ -4358,10 +4368,10 @@ a.
 les autorités fédérales et cantonales d’immatriculation ainsi
 que les services chargés des contrôles officiels des véhicules;
 
-b. 198 les organes de police, les organes douaniers et le SRC.
+b. 200 les organes de police, les organes douaniers et le SRC.
 5 Le Conseil fédéral fixe les modalités, notamment en ce qui concerne:
 
-197
+199
 
 a.
 
@@ -4377,7 +4387,7 @@ la procédure de communication des données;
 
 Introduit par le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er fév. 2005
 (RO 2002 2767, 2004 5053 art. 1 al. 1; FF 1999 4106).
-198 Nouvelle teneur selon le ch. I 7 de l'O du 12 déc. 2008 sur l’adaptation des dispositions
+200 Nouvelle teneur selon le ch. I 7 de l'O du 12 déc. 2008 sur l’adaptation des dispositions
 légales suite au transfert des unités de renseignements du Service d’analyse et de
 prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
@@ -4453,7 +4463,7 @@ de la loi
 
 de la présente loi et désigne les autorités fédérales compétentes pour
 son exécution. Il peut autoriser l’Office fédéral des routes à régler les
-modalités.199
+modalités.201
 2 Pour le reste, les cantons sont chargés de l’exécution de la présente
 
 loi. Ils prennent les mesures nécessaires à cet effet et désignent les
@@ -4465,7 +4475,7 @@ véhicules automobiles et les cycles, les tramways et chemins de fer
 routiers.
 4 Le Conseil fédéral peut soumettre à des spécialistes ou à des com-
 
-missions d’experts certaines questions touchant l’application de la présente loi. …200.
+missions d’experts certaines questions touchant l’application de la présente loi. …202.
 5 Jusqu’au moment où des dispositions légales auront été prises en la
 
 matière, le Conseil fédéral peut prendre provisoirement les mesures
@@ -4481,7 +4491,7 @@ des autorités et prévoir d’autres dérogations à la présente loi, lorsqu�
 relatifs à la circulation automobile internationale. Dans les limites de
 ces accords, il peut:
 
-199
+201
 
 a.
 
@@ -4492,15 +4502,15 @@ b.
 
 prévoir des autorisations pour des courses effectuées par des
 véhicules suisses ou étrangers dont le poids dépasse les limites
-fixées à l’art. 9; il ne délivre les autorisations qu’à titre exceptionnel et si la sécurité routière et la protection de l’environnement le permettent.201 202
+fixées à l’art. 9; il ne délivre les autorisations qu’à titre exceptionnel et si la sécurité routière et la protection de l’environnement le permettent.203 204
 
 Nouvelle teneur de la phrase selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
-1er avril 2003 (RO 2002 2767 2781; FF 1999 4106).
-200 2e et 3e phrases abrogées par le ch. I de la LF du 14 déc. 2001 (RO 2002 2767;
+1er avril 2003 (RO 2002 2767; FF 1999 4106).
+202 2e et 3e phrases abrogées par le ch. I de la LF du 14 déc. 2001 (RO 2002 2767;
 FF 1999 4106).
-201 Nouvelle teneur de la phrase selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
+203 Nouvelle teneur de la phrase selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
 1er fév. 2005 (RO 2002 2767, 2004 5053 art. 1 al. 1; FF 1999 4106).
-202 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
+204 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er août 1975 (RO 1975 1257 1268 art. 1; FF 1973 II 1141).
 
 66
@@ -4514,7 +4524,7 @@ Loi fédérale
 autorisation ou soumettre à d’autres restrictions les courses de véhicules étrangers en provenance de pays qui ordonnent de telles mesures à
 l’égard des véhicules ou des conducteurs suisses, ou qui appliquent à
 ceux-ci des prescriptions de circulation plus sévères qu’à leurs propres
-véhicules et conducteurs.203
+véhicules et conducteurs.205
 9 Le Conseil fédéral peut conclure des accords internationaux portant
 
 sur la construction et l’équipement de véhicules, l’équipement des
@@ -4522,13 +4532,13 @@ usagers de véhicules, ainsi que sur la reconnaissance réciproque des
 expertises qui s’y rapportent. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication peut
 adhérer aux amendements des réglementations techniques relatives aux
 accords de ce genre, lorsque ces amendements n’exigent pas une
-adaptation du droit suisse.204 Il peut aussi reprendre des modifications
+adaptation du droit suisse.206 Il peut aussi reprendre des modifications
 des annexes de l’Accord européen du 30 septembre 1957 relatif au
-transport international des marchandises dangereuses par route205.206
-207
+transport international des marchandises dangereuses par route207.208
+209
 10 Le Conseil fédéral peut soumettre à autorisation certains travaux sur
 des véhicules, dans la mesure où la sécurité routière ou la protection de
-l’environnement l’exigent. Il fixe les conditions de l’octroi des autorisations et règle la surveillance.208
+l’environnement l’exigent. Il fixe les conditions de l’octroi des autorisations et règle la surveillance.210
 
 Art. 107
 Dispositions
@@ -4543,26 +4553,26 @@ civile conclus sous l’empire de l’ancien droit.
 
 3 Sont abrogées toutes les dispositions contraires à la présente loi,
 
-notamment la loi fédérale du 15 mars 1932209 sur la circulation des
+notamment la loi fédérale du 15 mars 1932211 sur la circulation des
 véhicules automobiles et des cycles.
 
-203
-204
 205
 206
 207
 208
 209
+210
+211
 
 Introduit par le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975
 (RO 1975 1257 1268 art. 1; FF 1973 II 1141).
 Nouvelle teneur de la phrase selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
-1er avril 2003 (RO 2002 2767 2781; FF 1999 4106).
+1er avril 2003 (RO 2002 2767; FF 1999 4106).
 RS 0.741.621
 Phrase introduite par le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er avril 2003
-(RO 2002 2767 2781; FF 1999 4106).
+(RO 2002 2767; FF 1999 4106).
 Introduit par le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991
-(RO 1991 71 77; FF 1986 III 197).
+(RO 1991 71; FF 1986 III 197).
 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er avril 1994
 (RO 1993 3330, 1994 815; FF 1993 I 757).
 [RS 7 593 611; RO 1948 519, 1949 II 1595 art. 4, 1960 1209 art. 28 al. 1 ch. 1 1365 art. 4
@@ -4574,24 +4584,24 @@ al. 6, 1962 1409 art. 99 al. 3]
 
 Circulation routière
 
-Art. 108210
+Art. 108212
 Disposition
 transitoire
 de la révision
 de 1980
 
-Les nouveaux art. 76211 et 76a212 s’appliquent dès leur entrée en
+Les nouveaux art. 76213 et 76a214 s’appliquent dès leur entrée en
 vigueur également aux sinistres intervenus antérieurement et non
 encore réglés. Le Conseil fédéral règle les détails.
 Dates de l’entrée en vigueur:
-Art. 10, al. 3, 104 à 107: 1er octobre 1959213
-Art. 58 à 75, 77 à 89, 96, 97 et 99, ch. 4: 1er janvier 1960214
-Art. 8, 9, 93, 100, 101 et 103: 1er novembre 1960215
-Art. 10, al. 1, 2 et 4, 95 et 99, ch. 3: 1er décembre 1960216
-Tous les autres articles sauf l’art. 12: 1er janvier 1963217
-Art. 12: 1er mars 1967218
+Art. 10, al. 3, 104 à 107: 1er octobre 1959215
+Art. 58 à 75, 77 à 89, 96, 97 et 99, ch. 4: 1er janvier 1960216
+Art. 8, 9, 93, 100, 101 et 103: 1er novembre 1960217
+Art. 10, al. 1, 2 et 4, 95 et 99, ch. 3: 1er décembre 1960218
+Tous les autres articles sauf l’art. 12: 1er janvier 1963219
+Art. 12: 1er mars 1967220
 
-Disposition finale de la modification du 23 juin 1995219
+Disposition finale de la modification du 23 juin 1995221
 1 Le nouvel art. 63, al. 3, let. a, s’applique à tous les dommages inter-
 
 venus après l’entrée en vigueur de la présente modification. Toute disposition contraire du contrat d’assurance est sans effet.
@@ -4599,7 +4609,7 @@ venus après l’entrée en vigueur de la présente modification. Toute disposit
 
 let. a, avant la fin de l’année d’assurance.
 
-Disposition finale de la modification du 14 décembre 2001220
+Disposition finale de la modification du 14 décembre 2001222
 1 La présente modification s’applique à la personne qui aura commis
 
 une infraction légère, moyenne ou grave aux dispositions sur la circulation routière après son entrée en vigueur.
@@ -4610,8 +4620,6 @@ dernier.
 
 retraits du permis de conduire régis par l’ancien art. 16, al. 3, let. e.
 
-210
-211
 212
 213
 214
@@ -4621,6 +4629,8 @@ retraits du permis de conduire régis par l’ancien art. 16, al. 3, let. e.
 218
 219
 220
+221
+222
 
 68
 
@@ -4628,12 +4638,12 @@ Introduit par le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janvie
 (RO 1980 1509; FF. 1980 I 1477).
 Cet article a actuellement une nouvelle teneur.
 Les al. 1 à 3 ont actuellement une nouvelle teneur.
-Ch. 4 de l’ACF du 25 août 1959 [RO 1959 746]
+Ch. 4 de l’ACF du 25 août 1959 (RO 1959 746)
 Art. 61 al. 1 de l’O du 20 nov. 1959 (RS 741.31). Voir toutefois les art. 71 al. 1 et 73 al. 1
 de cette ordonnance.
-Art. 29 al. 1 let. a et art. 30 de l’ACF du 21 oct. 1960 [RO 1960 1209]
-Art. 4 al. 1 de l’ACF du 8 nov. 1960 [RO 1960 1365]
-Art 99 al. 2 de l’O du 13 nov. 1962 (RS 741.11).
-Art. 14 al. 1 de l’ACF du 22 nov. 1966 [RO 1966 1543]
+Art. 29 al. 1 let. a et art. 30 de l’ACF du 21 oct. 1960 (RO 1960 1209)
+Art. 4 al. 1 de l’ACF du 8 nov. 1960 (RO 1960 1365)
+Art 99 al. 2 de l’O du 13 nov. 1962 (RO 1962 1409)
+Art. 14 al. 1 de l’ACF du 22 nov. 1966 (RO 1966 1543)
 RO 1995 5462; FF 1995 I 49
 RO 2002 2767, 2004 2849 5053; FF 1999 4106
