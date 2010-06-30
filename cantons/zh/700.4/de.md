@@ -1,323 +1,227 @@
 ---
 jurisdiction: "ZH"
 number: "700.4"
-title: "Verordnung über den Abstand von Mauern, Einfriedigungen und Pflanzen von Strassen"
+title: "Strassenabstandsverordnung"
 lang: "de"
-version: "1987-01-01"
-source: "https://www.lexfind.ch/tolv/125119/de"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/700.4-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22434"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Strassenabstandsverordnung
+Strassenabstandsverordnung (StrAV)[^1]
 
-700.4
+(vom 19. April 1978)[^2]
 
-Verordnung
-über den Abstand von Mauern,
-Einfriedigungen und Pflanzen von Strassen
-(Strassenabstandsverordnung)
-(vom 19. April 1978)1
 Der Regierungsrat beschliesst:
 
-I. Geltungsbereich
-§ 1. Die Verordnung gilt für das ganze Kantonsgebiet mit Aus- Umfang
-nahme der Städte Zürich und Winterthur.
-Vorbehalten bleiben insbesondere die Bestimmungen über die Baulinien und das Forstwesen.
+# I. Geltungsbereich
 
-II. Begriffe
-§ 2. Mauern und Einfriedigungen im Sinne dieser Verordnung Mauern und
-Einfriedigungen
-sind
-a) Mauern aller Art, wie Zier-, Stütz-, Futter-, Flügel- und Lärmschutzmauern;
-b) sonstige künstlich errichtete Abgrenzungen und Abschirmungen
-von Grundstücken, die höher als Stellriemen in Erscheinung treten,
-wie
-– Wände aus Brettern, Kunststoff und ähnlichen Materialien;
-– Abschrankungen aus Spundeisen, Pfählen, Eisenbahnschwellen
-und dergleichen;
-– Zäune aus Holz, wie Latten- und Staketenzäune, oder Draht sowie Drahtgeflechte und -gitter.
-§ 3. Pflanzen im Sinne dieser Verordnung sind Gewächse, die ge- Pflanzen
-eignet sind, je nach ihrem Abstand von Strassen die Verkehrssicherheit zu beeinträchtigen, wie
-– Bäume aller Art;
-– Sträucher;
-– Grünhecken;
-– hochwachsende Halbsträucher, Blumen und Feldgewächse.
+###### § 1 Umfang
 
-X.X. 03 - xx
+<sup>1</sup> Die Verordnung gilt für das ganze Kantonsgebiet mit Ausnahme der Städte Zürich und Winterthur.
 
-1
+<sup>2</sup> Vorbehalten bleiben insbesondere die Bestimmungen über die Baulinien und das Forstwesen.
 
-700.4
+# II. Begriffe
 
-Strassenabstandsverordnung
+###### § 2 Mauern und Einfriedigungen
 
-Strassen
+Mauern und Einfriedigungen im Sinne dieser Verordnung sind
 
-§ 4. Strassen im Sinne dieser Verordnung sind öffentliche und
-private Strassen und Plätze, Rad- und Fusswege, die nicht ausschliesslich privatem Gebrauch dienen; grundstückinterne Strassen jedoch
-nur, soweit sie als gesetzliche Zufahrt Verwendung finden.
-Vorbehalten bleibt die Gesetzgebung über die Nationalstrassen.
+- a. Mauern aller Art, wie Zier-, Stütz-, Futter-, Flügel- und Lärmschutzmauern;
+- b. sonstige künstlich errichtete Abgrenzungen und Abschirmungen von Grundstücken, die höher als Stellriemen in Erscheinung treten, wie
+  - Wände aus Brettern, Kunststoff und ähnlichen Materialien,
+  - Abschrankungen aus Spundeisen, Pfählen, Eisenbahnschwellen und dergleichen,
+  - Zäune aus Holz, wie Latten- und Staketenzäune, oder Draht sowie Drahtgeflechte und -gitter.
 
-Strassengrenze
+###### § 3 Pflanzen
 
-§ 5. Die Strassengrenze wird nach den Grundsätzen von § 267
-PBG2 in Verbindung mit § 15 ABV3 ermittelt.
-Ist eine Strasse noch nicht dem Planungsrecht entsprechend ausgebaut und steht in absehbarer Zeit kein Ausbau bevor, kann ab hinterkant Gehweg bzw. unter Beachtung eines Schutzstreifens von 0,5–1 m
-– je nach der Art der Strasse und den örtlichen Verhältnissen – gemessen
-werden. In diesen Fällen ist für Mauern und Einfriedigungen im
-Grundbuch ein Beseitigungs-, Anpassungs- und Minderwertrevers anzumerken.
+Pflanzen im Sinne dieser Verordnung sind Gewächse, die geeignet sind, je nach ihrem Abstand von Strassen die Verkehrssicherheit zu beeinträchtigen, wie
 
-Höhe
+- Bäume aller Art,
+- Sträucher,
+- Grünhecken,
+- hochwachsende Halbsträucher, Blumen und Feldgewächse.
 
-§ 6. Die Höhe wird ab der maximalen Höhenlage der dem fahrenden oder ruhenden Verkehr dienenden Fläche auf der jeweiligen Anstösserseite bestimmt.
+###### § 4 Strassen
 
-III. Vorschriften für Mauern und Einfriedigungen
-1. Abstände
-Grundsatz
+<sup>1</sup> Strassen im Sinne dieser Verordnung sind öffentliche und private Strassen und Plätze, Rad- und Fusswege, die nicht ausschliesslich privatem Gebrauch dienen; grundstückinterne Strassen jedoch nur, soweit sie als gesetzliche Zufahrt Verwendung finden.
 
-§ 7. Sofern die Verkehrssicherheit nicht beeinträchtigt wird, dürfen
-an die Strassengrenze gestellt werden:
-a) offene Einfriedigungen;
-b) Mauern und geschlossene Einfriedigungen bis zu 0,8 m Höhe in allen
-Strassenbereichen;
-c) Mauern und geschlossene Einfriedigungen von über 0,8 m Höhe an
-geraden Strassenstrecken und an der Aussenseite von Kurven.
+<sup>2</sup> Vorbehalten bleibt die Gesetzgebung über die Nationalstrassen.
 
-Regelung
-im Einzelfall
+###### § 5 Strassengrenze
 
-§ 8. Bei Mauern und geschlossenen Einfriedigungen von über 0,8 m
-Höhe an der Innenseite von Kurven sowie im Bereich sich verzweigender Strassen und von Ein- und Ausfahrten entscheidet die örtliche
-Baubehörde über die Pflicht zur Einhaltung eines Abstandes und über
-dessen Mass.
-Die Verkehrssicherheit beurteilt sie dabei insbesondere nach folgenden Gesichtspunkten:
-– Verkehrsbedeutung sowie Ausbaugrad und -geschwindigkeit unter
-Berücksichtigung verkehrspolizeilicher Signalisationsvorschriften;
-– Örtliche Verhältnisse (Siedlungsgebiet, freie Landschaft, Wald, Topografie des angrenzenden Landes);
-2
+<sup>1</sup> Die Strassengrenze wird nach den Grundsätzen von § 267 PBG[^3] in Verbindung mit § 15 ABV[^4] ermittelt.
 
-Strassenabstandsverordnung
+<sup>2</sup> Ist eine Strasse noch nicht dem Planungsrecht entsprechend ausgebaut und steht in absehbarer Zeit kein Ausbau bevor, kann ab hinterkant Gehweg bzw. unter Beachtung eines Schutzstreifens von 0,5–1 m – je nach der Art der Strasse und den örtlichen Verhältnissen – gemessen werden. In diesen Fällen ist für Mauern und Einfriedigungen im Grundbuch ein Beseitigungs-, Anpassungs- und Minderwertrevers anzumerken.
 
-700.4
+###### § 6 Höhe
 
-–
+Die Höhe wird ab der maximalen Höhenlage der dem fahrenden oder ruhenden Verkehr dienenden Fläche auf der jeweiligen Anstösserseite bestimmt.
 
-Innenradius der Kurven bzw. Winkel der sich verzweigenden Strassen.
-Die Anordnungen haben sich an das verhältnismässig Notwendige
-zu halten.
-§ 9. Mauern und Einfriedigungen, die dem bestimmungsgemässen Sonderfälle
-Gebrauch der Strasse dienen, wie Stützmauern, Lärmschutzeinrichtungen oder Abschrankungen, sind im Rahmen dieser Funktionen unter
-Beachtung der Verkehrssicherheit von festen Massvorschriften befreit.
-Für Bauabschrankungen bleibt die Verordnung über die Ausführung von Bauarbeiten vorbehalten.
-2. Gestaltung und Konstruktion
-§ 10. Mauern und Einfriedigungen haben den Anforderungen von Gestaltung
-§ 238 PBG2 zu genügen.
-§ 11. Auf der strassenzugewandten Seite dürfen Mauern und Ein- Vorsprünge
-friedigungen keine vorspringenden Bestandteile aufweisen, welche die
-Verkehrssicherheit beeinträchtigen können.
-Eingebaute Türen und Tore dürfen sich in der Regel nicht in den
-Abstandsbereich öffnen lassen.
-§ 12. Die Verwendung von spitzen oder scharfen Materialien zur Gefährliche
-Grundstückabgrenzung gegenüber Strassen ist bis zu einer Höhe von Materialien
-2,5 m untersagt.
-3. Mauern und Einfriedigungen an Staatsstrassen
-§ 13. Gesuche um die Bewilligung von Mauern und Einfriedigun- Meldeverfahren
-gen an Staatsstrassen und an deren Verzweigungen mit untergeordneten
-Strassen bis zu einer Tiefe von 60 m hat die örtliche Baubehörde dem
-zuständigen Kreisingenieur des kantonalen Tiefbauamtes unter Mitteilung an den Gesuchsteller zu melden. Mit der Meldung sind allenfalls
-von der örtlichen Baubehörde beabsichtigte Nebenbestimmungen bekanntzugeben.
-Die Baudirektion entscheidet innert längstens 30 Tagen, wenn sie
-das Vorhaben ihrer Genehmigung unterstellen will. Die örtliche Baubehörde erteilt in diesen Fällen die baurechtliche Bewilligung unter
-Vorbehalt der Genehmigung durch die Baudirektion.
-Die örtliche Baubehörde behandelt das Gesuch dagegen abschliessend, wenn der zuständige Kreisingenieur des kantonalen Tiefbauamtes
-ihr den Verzicht auf eine kantonale Genehmigung mitteilt, jedenfalls
-aber nach 30 Tagen seit der Meldung.
-X.X. 03 - xx
+# III. Vorschriften für Mauern und Einfriedigungen
 
-3
+## 1. Abstände
 
-700.4
+###### § 7 Grundsatz
 
-Strassenabstandsverordnung
+Sofern die Verkehrssicherheit nicht beeinträchtigt wird, dürfen an die Strassengrenze gestellt werden:
 
-IV. Vorschriften für Pflanzen
-1. Abstände
-Grundsatz
+- a. offene Einfriedigungen,
+- b. Mauern und geschlossene Einfriedigungen bis zu 0,8 m Höhe in allen Strassenbereichen,
+- c. Mauern und geschlossene Einfriedigungen von über 0,8 m Höhe an geraden Strassenstrecken und an der Aussenseite von Kurven.
 
-§ 14. Unter Vorbehalt der nachstehenden Bestimmungen sind
-mindestens folgende Pflanzabstände von der Strassengrenze gemäss § 5
-Abs. 1 einzuhalten:
-a) Bäume aller Art: 4 m, gemessen ab Mitte Stamm;
-b) andere Pflanzen: ein Abstand, bei dem sie im Verlaufe ihres natürlichen Wachstums nicht über die Strassengrenze hinausragen, es
-sei denn, sie würden üblicherweise entsprechend unter der Schere
-gehalten; Sträucher und Hecken aber mindestens 0,5 m.
-Gegenüber Fusswegen, freigeführten Trottoirs, Radwegen und
-Strassen, die vorwiegend dem Quartier oder Anstösserverkehr dienen,
-oder im Interesse des Ortsbildes kann der Abstand von Bäumen auf 2 m
-vermindert werden.
+###### § 8 Regelung im Einzelfall
 
-Erleichterungen
+<sup>1</sup> Bei Mauern und geschlossenen Einfriedigungen von über 0,8 m Höhe an der Innenseite von Kurven sowie im Bereich sich verzweigender Strassen und von Ein- und Ausfahrten entscheidet die örtliche Baubehörde über die Pflicht zur Einhaltung eines Abstandes und über dessen Mass.
 
-§ 15.8 Wählt der Grundeigentümer den Abstand von § 14 Abs. 2
-oder misst er die Abstände von der Grenze einer noch nicht dem
-Planungsrecht entsprechend ausgebauten Strasse gemäss § 5 Abs. 2,
-kann die entschädigungslose Beseitigung von Pflanzen verfügt werden,
-wenn die Verkehrssicherheit nicht gewahrt bleibt.
+<sup>2</sup> Die Verkehrssicherheit beurteilt sie dabei insbesondere nach folgenden Gesichtspunkten:
 
-Sichtbereiche
+- Verkehrsbedeutung sowie Ausbaugrad und -geschwindigkeit unter Berücksichtigung verkehrspolizeilicher Signalisationsvorschriften,
+- Örtliche Verhältnisse (Siedlungsgebiet, freie Landschaft, Wald, Topografie des angrenzenden Landes),
+- Innenradius der Kurven bzw. Winkel der sich verzweigenden Strassen.
 
-§ 16.8 Auf der Innenseite von Kurven sowie bei Strassenverzweigungen und Ausfahrten sind Sichtbereiche gemäss dem Anhang zu dieser
-Verordnung freizuhalten.
-In diesen Sichtbereichen dürfen Pflanzen eine Höhe von 0,8 m nicht
-überschreiten; zwischen 0,8 m und 3 m Höhe dürfen auch keine Teile
-von ausserhalb wurzelnden Pflanzen hineinragen.
-Der Grundeigentümer oder Bewirtschafter kann die Grenze des
-Sichtbereichs bei Gemeindestrassen durch die örtliche Baubehörde,
-bei Staatsstrassen durch den Kreisingenieur des kantonalen Tiefbauamtes unentgeltlich bestimmen lassen.
+<sup>3</sup> Die Anordnungen haben sich an das verhältnismässig Notwendige zu halten.
 
-Lichtraumprofil
+###### § 9 Sonderfälle
 
-§ 17. Das Ast- und Blattwerk von Bäumen hat über der bestehenden Strasse einen Lichtraum von 4,5 m Höhe zu wahren.
-An den vom Regierungsrat festgesetzten Versorgungs- und Exportrouten5 ist der Lichtraum bis auf eine Höhe von 4,8 bzw. 5,2 m zu vergrössern.
-Bei Rad- und Fusswegen kann der Lichtraum bis auf eine Höhe
-von 2,5 m verkleinert werden.8
-Diese Lichtraumprofile sind durch den Grundeigentümer dauernd
-freizuhalten.
+<sup>1</sup> Mauern und Einfriedigungen, die dem bestimmungsgemässen Gebrauch der Strasse dienen, wie Stützmauern, Lärmschutzeinrichtungen oder Abschrankungen, sind im Rahmen dieser Funktionen unter Beachtung der Verkehrssicherheit von festen Massvorschriften befreit.
 
-4
+<sup>2</sup> Für Bauabschrankungen bleibt die Verordnung über die Ausführung von Bauarbeiten vorbehalten.
 
-Strassenabstandsverordnung
+## 2. Gestaltung und Konstruktion
 
-700.4
+###### § 10 Gestaltung
 
-2. Beseitigungspflicht
-§ 18. Morsche oder dürre Bäume oder Äste sind zu beseitigen, Beseitigungspflicht
-wenn sie auf die Strasse stürzen könnten.
-Besteht eine unmittelbare Gefährdung, kann der Strasseneigentümer notfalls selber die erforderlichen Massnahmen treffen.
+Mauern und Einfriedigungen haben den Anforderungen von § 238 PBG[^3] zu genügen.
 
-V. Inkrafttreten
-§ 19. Diese Verordnung tritt nach der Genehmigung durch den Inkrafttreten
-Kantonsrat6 und der Veröffentlichung im Amtsblatt auf den vom
-Regierungsrat zu bestimmenden Zeitpunkt in Kraft4.
+###### § 11 Vorsprünge
 
-1
+<sup>1</sup> Auf der strassenzugewandten Seite dürfen Mauern und Einfriedigungen keine vorspringenden Bestandteile aufweisen, welche die Verkehrssicherheit beeinträchtigen können.
 
-OS 46, 802 und GS V, 109.
-700.1.
-3 700.2.
-4 In Kraft seit 1. Juli 1978 (OS 46, 833).
-5 Vgl. Verkehrssicherheitsverordnung vom 15. Juni 1983 (722.15).
-6 Vom Kantonsrat genehmigt am 22. Mai 1978 (OS 46, 807).
-7 Eingefügt durch RRB vom 12. Februar 1986 (OS 49, 680). In Kraft seit 1. Januar
-1987 (OS 49, 689).
-8 Fassung gemäss RRB vom 12. Februar 1986 (OS 49, 680). In Kraft seit 1. Januar
-1987 (OS 49, 689).
-2
+<sup>2</sup> Eingebaute Türen und Tore dürfen sich in der Regel nicht in den Abstandsbereich öffnen lassen.
 
-X.X. 03 - xx
+###### § 12 Gefährliche Materialien
 
-5
+Die Verwendung von spitzen oder scharfen Materialien zur Grundstückabgrenzung gegenüber Strassen ist bis zu einer Höhe von 2,5 m untersagt.
 
-700.4
+## 3.[^5]
 
-Strassenabstandsverordnung
+###### § 13[^5]
 
-Anhang7
-Sichtbereiche auf der Innenseite von Kurven
-sowie bei Strassenverzweigungen und Ausfahrten (§ 16)
-A. Innenseite von Kurven
-1. Abgrenzung des Sichtbereichs
-Der Sichtbereich wird in der Horizontalen mit Hilfe der Sichtweite S,
-d. h. der einfachen Anhaltestrecke, bestimmt. Die Strecke S ist in regelmässigen Abständen in einer Entfernung von 1,50 m vom inneren
-Fahrbahnrand abzutragen. Die Grenze des Sichtbereichs ergibt sich
-gemäss Abb. 1 auf Grund aller abgetragenen Strecken.
+# IV. Vorschriften für Pflanzen
+
+## 1. Abstände
+
+###### § 14 Grundsatz
+
+<sup>1</sup> Unter Vorbehalt der nachstehenden Bestimmungen sind mindestens folgende Pflanzabstände von der Strassengrenze gemäss § 5 Abs. 1 einzuhalten:
+
+- a. Bäume aller Art: 4 m, gemessen ab Mitte Stamm,
+- b. andere Pflanzen: ein Abstand, bei dem sie im Verlaufe ihres natürlichen Wachstums nicht über die Strassengrenze hinausragen, es sei denn, sie würden üblicherweise entsprechend unter der Schere gehalten; Sträucher und Hecken aber mindestens 0,5 m.
+
+<sup>2</sup> Gegenüber Fusswegen, freigeführten Trottoirs, Radwegen und Strassen, die vorwiegend dem Quartier oder Anstösserverkehr dienen, oder im Interesse des Ortsbildes kann der Abstand von Bäumen auf 2 m vermindert werden.
+
+###### § 15[^6] Erleichterungen
+
+Wählt der Grundeigentümer den Abstand von § 14 Abs. 2 oder misst er die Abstände von der Grenze einer noch nicht dem Planungsrecht entsprechend ausgebauten Strasse gemäss § 5 Abs. 2, kann die entschädigungslose Beseitigung von Pflanzen verfügt werden, wenn die Verkehrssicherheit nicht gewahrt bleibt.
+
+###### § 16[^6] Sichtbereiche
+
+<sup>1</sup> Auf der Innenseite von Kurven sowie bei Strassenverzweigungen und Ausfahrten sind Sichtbereiche gemäss dem Anhang zu dieser Verordnung freizuhalten.
+
+<sup>2</sup> In diesen Sichtbereichen dürfen Pflanzen eine Höhe von 0,8 m nicht überschreiten; zwischen 0,8 m und 3 m Höhe dürfen auch keine Teile von ausserhalb wurzelnden Pflanzen hineinragen.
+
+<sup>3</sup> Der Grundeigentümer oder Bewirtschafter kann die Grenze des Sichtbereichs bei Gemeindestrassen durch die örtliche Baubehörde, bei Staatsstrassen durch das Amt für Verkehr unentgeltlich bestimmen lassen.[^1]
+
+###### § 17 Lichtraumprofil
+
+<sup>1</sup> Das Ast- und Blattwerk von Bäumen hat über der bestehenden Strasse einen Lichtraum von 4,5 m Höhe zu wahren.
+
+<sup>2</sup> An den von der Volkswirtschaftsdirektion festgesetzten Versorgungs- und Exportrouten[^7] ist der Lichtraum bis auf eine Höhe von 4,8 bzw. 5,2 m zu vergrössern.[^1]
+
+<sup>3</sup> Bei Rad- und Fusswegen kann der Lichtraum bis auf eine Höhe von 2,5 m verkleinert werden.[^6]
+
+<sup>4</sup> Diese Lichtraumprofile sind durch den Grundeigentümer dauernd freizuhalten.
+
+## 2. Beseitigungspflicht
+
+###### § 18 Beseitigungspflicht
+
+<sup>1</sup> Morsche oder dürre Bäume oder Äste sind zu beseitigen, wenn sie auf die Strasse stürzen könnten.
+
+<sup>2</sup> Besteht eine unmittelbare Gefährdung, kann der Strasseneigentümer notfalls selber die erforderlichen Massnahmen treffen.
+
+# V. Inkrafttreten
+
+###### § 19 Inkrafttreten
+
+Diese Verordnung tritt nach der Genehmigung durch den Kantonsrat[^8] und der Veröffentlichung im Amtsblatt auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^9].
+
+# Anhang[^10]
+
+# Sichtbereiche auf der Innenseite von Kurven sowie bei Strassenverzweigungen und Ausfahrten (§ 16)
+
+## A. Innenseite von Kurven
+
+### 1. Abgrenzung des Sichtbereichs
+
+Der Sichtbereich wird in der Horizontalen mithilfe der Sichtweite S, d. h. der einfachen Anhaltestrecke, bestimmt. Die Strecke S ist in regelmässigen Abständen in einer Entfernung von 1,50 m vom inneren Fahrbahnrand abzutragen. Die Grenze des Sichtbereichs ergibt sich gemäss Abb. 1 aufgrund aller abgetragenen Strecken.
+
 Abb. 1
 
-2. Bestimmung der erforderlichen Sichtweite im Besonderen
-a) Allgemein
-Für Kurven, die mit der erlaubten Höchstgeschwindigkeit befahren
-werden können (innerorts: Radius 75 m und grösser; ausserorts:
-Radius 240 m und grösser), sind folgende Sichtweiten erforderlich:
-innerorts
-ausserorts
+### 2. Bestimmung der erforderlichen Sichtweite im Besonderen
 
-6
+- a) Allgemein Für Kurven, die mit der erlaubten Höchstgeschwindigkeit befahren werden können (innerorts: Radius 75 m und grösser; ausserorts: Radius 240 m und grösser), sind folgende Sichtweiten erforderlich:
 
-Si = 050 m
-Sa = 120 m
+| innerorts | S<sub>i</sub>= 50 m |
+|---|---|
+| ausserorts | S<sub>a</sub>= 120 m |
 
-700.4
+- b) Für engere Kurven, die nicht mit der erlaubten Höchstgeschwindigkeit befahren werden können, ist die erforderliche Sichtweite kleiner:
+  - sie beträgt bei bekanntem Radius: innerorts:
 
-Strassenabstandsverordnung
-
-b) Für engere Kurven, die nicht mit der erlaubten Höchstgeschwindigkeit befahren werden können, ist die erforderliche Sichtweite
-kleiner:
-– sie beträgt bei bekanntem Radius:
-innerorts:
-Radius
-R (m)
-Sichtweite
-Si (m)
-
-30 40 50 60 70
-
-75
-und mehr
-
-30 34 39 43 47
-
-50
+| Radius R (m) | 30 | 40 | 50 | 60 | 70 | 75 und mehr |
+|---|---|---|---|---|---|---|
+| Sichtweite S<sub>i</sub> (m) |  | 3034394347 |  |  |  | 50 |
 
 ausserorts:
-Radius
-R (m)
 
-30 40 50 60 70 80 100 120 140 160 180 200 220
+| Radius R (m) | 30 | 40 | 50 | 60 | 70 | 80 100 | 120 | 140 | 160 | 180 200 220 | 240 und mehr |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Sichtweite S<sub>a</sub> (m) | 30 | 34 | 39 | 43 | 47 | 51 60 | 68 | 77 | 86 | 94 103 111 | 120 |
 
-Sichtweite
-Sa (m)
+- bei unbekanntem Radius kann sie näherungsweise wie folgt bestimmt werden: Abstand H: innerorts: H<sub>i</sub> = 2,50 m, ausserorts: H<sub>a</sub> = 6,00 m. Die Grenze des Sichtbereichs ist anschliessend gemäss Abb. 1 zu ermitteln.
 
-30 34 39 43 47 51 60
+## B. Strassenverzweigungen und Ausfahrten
 
-–
-
-68
-
-77
-
-86
-
-94 103 111
-
-240
-und mehr
-120
-
-bei unbekanntem Radius kann sie näherungsweise wie folgt bestimmt werden:
-
-Abstand H: innerorts: Hi = 2,50 m;
-ausserorts: Ha = 6,00 m.
-Die Grenze des Sichtbereichs ist anschliessend gemäss Abb. 1 zu
-ermitteln.
-
-X.X. 03 - xx
-
-7
-
-700.4
-
-Strassenabstandsverordnung
-
-B. Strassenverzweigungen und Ausfahrten
-1. Übergeordnete Strasse ohne Nebenfahrbahn:
+### 1. Übergeordnete Strasse ohne Nebenfahrbahn:
 
 Knotensichtweite:
-innerorts Ai = 090 m
-ausserorts Aa = 150 m
 
-2. Übergeordnete Strasse mit begleitendem Radweg:
+innerorts
 
-Knotensichtweite AR = 50 m
+A<sub>i</sub>
 
-8
+= 90 m ausserorts A
+
+<sub>a</sub> = 150 m
+
+### 2. Übergeordnete Strasse mit begleitendem Radweg:
+
+Knotensichtweite A<sub>R</sub>
+
+= 50 m
+
+[^1]: Fassung gemäss RRB vom 19. Mai 2010 (OS 65, 289; ABl 2010, 1127). In Kraft seit 1. Juli 2010.
+[^2]: OS 46, 802 und GS V, 109.
+[^3]: LS 700.1.
+[^4]: LS 700.2.
+[^5]: Aufgehoben durch RRB vom 19. Mai 2010 (OS 65, 289; ABl 2010, 1127). In Kraft seit 1. Juli 2010.
+[^6]: Fassung gemäss RRB vom 12. Februar 1986 (OS 49, 680). In Kraft seit 1. Januar 1987 (OS 49, 689).
+[^7]: Vgl. Verkehrssicherheitsverordnung vom 15. Juni 1983 (LS 722.15).
+[^8]: Vom Kantonsrat genehmigt am 22. Mai 1978 (OS 46, 807).
+[^9]: In Kraft seit 1. Juli 1978 (OS 46, 833).
+[^10]: Eingefügt durch RRB vom 12. Februar 1986 (OS 49, 680). In Kraft seit 1. Januar 1987 (OS 49, 689).
