@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "174.01"
 title: "Arrêté portant approbation de l'accord intercantonal sur les marchés publics"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/48901/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/48904/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9229"
 format: "pdf"
 ---
@@ -23,9 +23,7 @@ arrête :
 
 Article premier 1 L'accord intercantonal du 25 novembre 1994 sur les
 marchés publics (AIMP) est approuvé.
-2
-
-Il est publié en annexe au présent arrêté.
+2 Il est publié en annexe au présent arrêté.
 
 Art. 2 Le présent arrêté est soumis au référendum facultatif.
 Art. 3 Le Gouvernement fixe l'entrée en vigueur2) du présent arrêté.
@@ -56,9 +54,7 @@ arrête :
 
 Article premier 1 La modification du 15 mars 2001 de l'accord intercantonal
 sur les marchés publics du 25 novembre 1994 est approuvée.
-2
-
-Elle est intégrée dans le texte de l'accord intercantonal publié en annexe.
+2 Elle est intégrée dans le texte de l'accord intercantonal publié en annexe.
 
 Art. 2 Le présent arrêté est soumis au référendum facultatif.
 Art. 3 Le Gouvernement fixe l'entrée en vigueur4) du présent arrêté.
@@ -87,16 +83,13 @@ Article premier5) 1 Le présent accord vise l’ouverture des marchés publics
 des cantons, des communes et des autres organes assumant des tâches
 cantonales ou communales. Il s’applique également aux tiers, dans la mesure
 où ceux-ci sont obligés par des accords internationaux.
-2
+2 Il vise à harmoniser les règles de passation des marchés conformément à
 
-Il vise à harmoniser les règles de passation des marchés conformément à
 des principes définis en commun, ainsi qu’à transposer les obligations
 découlant de l’Accord relatif aux marchés publics (OMC)8) et de l’Accord entre
 la Communauté européenne et la Confédération suisse sur certains aspects
 relatifs aux marchés publics9).
-3
-
-Il poursuit notamment les objectifs suivants :
+3 Il poursuit notamment les objectifs suivants :
 
 a) assurer une concurrence efficace entre les soumissionnaires;
 b) garantir l’égalité de traitement à tous les soumissionnaires et assurer
@@ -131,11 +124,7 @@ Art. 4 1 Les membres de la Conférence suisse des directeurs cantonaux des
 travaux publics, de l’aménagement du territoire et de la protection de
 l’environnement, représentant les cantons parties au présent accord, forment
 l’autorité intercantonale pour les marchés publics (AiMp).
-2
-
-L’autorité intercantonale est compétente pour :
-
-a)
+2 L’autorité intercantonale est compétente pour :
 
 modifier le présent accord, sous réserve de l’approbation des cantons
 parties;
@@ -143,7 +132,8 @@ b)
 édicter des règles concernant les procédures d’adjudication;
 c)
 adapter les valeurs seuils mentionnées dans les annexes;
-bis 7)
+bis
+7)
 c ) prendre acte et transmettre une demande d’exemption des
 adjudicateurs de l’assujettissement au présent accord, lorsque d’autres
 entités sont libres d’offrir les mêmes services dans la même aire
@@ -159,17 +149,17 @@ pour l’application du présent accord;
 g)7) agir comme organe de contact dans le cadre des traités internationaux;
 h)7) désigner les délégués cantonaux aux commissions nationales et
 internationales et approuver les règles de fonctionnement.
-3
+a)
 
-L’autorité intercantonale prend ses décisions à la majorité des trois-quarts
+3 L’autorité intercantonale prend ses décisions à la majorité des trois-quarts
+
 des représentants présents, pour autant que la moitié des cantons soit
 représentée. Chaque canton partie à l’accord dispose d’une voix, qui est
 exprimée par un membre de son gouvernement.5)
-
+L’autorité intercantonale collabore avec les Conférences des chefs de
+départements cantonaux concernées et avec la Confédération. 5)
 4
 
-L’autorité intercantonale collabore avec les Conférences des chefs de
-départements cantonaux concernées et avec la Confédération.5)
 Art. 56)
 
 4
@@ -187,9 +177,8 @@ internationaux.
 
 Les dispositions des marchés publics soumis aux traités internationaux
 transposent les accords internationaux dans le droit cantonal.
-3
+3 Les dispositions des marchés publics non soumis aux traités internationaux
 
-Les dispositions des marchés publics non soumis aux traités internationaux
 harmonisent les règles cantonales.
 Types de
 marchés
@@ -202,25 +191,23 @@ b) marchés de fournitures (acquisition de biens mobiliers, notamment sous
 forme d’achat, de crédit-bail/leasing, de bail à loyer, de bail à ferme ou de
 location-vente);
 c) marchés de services.
-2
+2 Les dispositions des marchés publics non soumis aux traités internationaux
 
-Les dispositions des marchés publics non soumis aux traités internationaux
 s’appliquent à tous les marchés des adjudicateurs publics.
 Seuils
 
 Art. 7 1 Les seuils de marchés soumis aux traités internationaux sont
 mentionnés dans l’annexe 1.5)
-1bis
+1bis Les seuils des marchés publics non soumis aux traités internationaux sont
 
-Les seuils des marchés publics non soumis aux traités internationaux sont
 mentionnés dans l’annexe 2.7)
-1ter
-
 La taxe sur la valeur ajoutée n’est pas prise en considération pour
 l’estimation de la valeur du marché.7)
-2
+1ter
 
-Si un adjudicateur adjuge plusieurs marchés de construction soumis aux
+2 Si un
+
+adjudicateur adjuge plusieurs marchés de construction soumis aux
 traités internationaux pour la réalisation d’un ouvrage, la valeur totale des
 travaux de bâtiment et de génie civil est déterminante. Les marchés de
 construction soumis aux traités internationaux qui n’atteignent pas
@@ -247,29 +234,24 @@ télécommunications. Sont seuls soumis au présent accord les marchés en
 relation avec l’exécution, en Suisse, de leurs tâches dans les domaines
 précités;
 d) les autres adjudicateurs selon les traités internationaux en vigueur.
-2
+2 Sont en outre soumis aux dispositions relatives aux marchés non soumis
 
-Sont en outre soumis aux dispositions relatives aux marchés non soumis
 aux traités internationaux, lorsqu’ils adjugent d’autres marchés publics :
 a) les autres collectivités assumant des tâches cantonales ou communales
 dans la mesure où elles n’ont pas de caractère commercial ou industriel;
 b) les projets et prestations qui sont subventionnés à plus de 50 % du coût
 total par des fonds publics.
+3 Les marchés auxquels participent plusieurs adjudicateurs visés aux alinéas
 
-3
-
-Les marchés auxquels participent plusieurs adjudicateurs visés aux alinéas
 1 et 2 sont soumis au droit applicable au lieu du siège de l’adjudicateur
 principal. Les marchés lancés par une organisation commune sont soumis au
 droit applicable au lieu du siège de cette organisation. Si celle-ci n’a pas de
 siège, le droit applicable est celui du lieu où l’activité principale est déployée
 ou au lieu d’exécution. Une convention contraire reste réservée.
-4
+4 Les marchés d’un adjudicateur visé aux al. 1 et 2, dont l’exécution n’a pas
 
-Les marchés d’un adjudicateur visé aux al. 1 et 2, dont l’exécution n’a pas
 lieu au siège de l’adjudicateur, sont soumis au droit du lieu du siège de
 l’adjudicateur ou du lieu de l’activité principale.
-
 Soumissionnaires;
 réciprocité
 
@@ -291,8 +273,6 @@ publics;
 Exceptions
 
 Art. 10 1 Le présent accord n’est pas applicable :
-a)
-
 aux marchés passés avec des institutions pour handicapés, des œuvres
 de bienfaisance ou des établissements pénitentiaires;
 b) aux marchés passés dans le cadre de programmes agricoles ou d’aide
@@ -304,9 +284,10 @@ d’une procédure spéciale;
 e) à l’acquisition d’armes, de munitions ou de matériel de guerre et à la
 réalisation d’infrastructures de combat et de commandement pour la
 défense générale et l’armée.
-2
+a)
 
-L’adjudicateur n’est pas tenu d’adjuger un marché selon les dispositions du
+2 L’adjudicateur n’est pas tenu d’adjuger un marché selon les dispositions du
+
 présent accord :
 a) lorsque celui-ci risque de mettre en danger l’ordre ou la sécurité publics;
 b) lorsque la protection de la santé et de la vie de personnes, d’animaux ou
@@ -335,8 +316,6 @@ Types de
 procédures
 
 Art. 12 1 Sont applicables les procédures de mise en concurrence suivantes :
-a)
-
 la procédure ouverte : l’adjudicateur lance un appel d’offres public pour
 le marché prévu. Chaque soumissionnaire peut présenter une offre;
 b)
@@ -354,16 +333,15 @@ L’adjudicateur doit si possible demander au moins trois offres.
 c)
 la procédure de gré à gré : l’adjudicateur adjuge le marché directement
 à un soumissionnaire, sans procéder à un appel d’offres.
-2
+a)
 
-…6)
-
-3
+2 …6)
 
 Les concours d’études ou les concours portant sur les études et la
 réalisation doivent respecter les principes du présent accord. Pour le surplus,
 l’organisateur peut se référer aux règles établies par les organisations
 professionnelles concernées.
+3
 
 Choix de la
 procédure
@@ -372,16 +350,13 @@ Art. 12bis7) 1 Les marchés soumis aux traités internationaux peuvent, au
 choix, être passés selon la procédure ouverte ou la procédure sélective. Dans
 des cas particuliers déterminés par les traités eux-mêmes, ils peuvent être
 passés selon la procédure de gré à gré.
-2
+2 Les marchés publics non soumis aux traités internationaux peuvent en outre
 
-Les marchés publics non soumis aux traités internationaux peuvent en outre
 être passés selon la procédure sur invitation ou la procédure de gré à gré
 selon l’annexe 2.
-
-3
-
 Les cantons ont la faculté d’abaisser les valeurs seuils non soumis aux
 traités internationaux, mais ne peuvent pas invoquer la clause de réciprocité.
+3
 
 8
 
@@ -417,9 +392,8 @@ de justes motifs uniquement;
 7)
 j) l'archivage.
 
-2
+2 Si une procédure de recours est en cours sans que l’effet suspensif ait été
 
-Si une procédure de recours est en cours sans que l’effet suspensif ait été
 prononcé, l’adjudicateur informe immédiatement l’autorité juridictionnelle de la
 conclusion du contrat.
 SECTION 5 : Voies de droit
@@ -429,9 +403,7 @@ recours
 Art. 15 1 Les décisions de l’adjudicateur peuvent faire l’objet d’un recours
 auprès d’une autorité juridictionnelle cantonale. Celle-ci statue de manière
 définitive.
-1bis
-
-Sont réputées décisions sujettes à recours :
+1bis Sont réputées décisions sujettes à recours :
 
 a) l’appel d’offres;
 b) la décision concernant l’inscription des soumissionnaires sur la liste
@@ -449,62 +421,47 @@ d’adjudication.7)
 
 Le recours, dûment motivé, doit être déposé dans les dix jours dès la
 notification de la décision d’adjudication.
-2bis
+2bis Les féries judiciaires ne s’appliquent pas. 7)
+3 En l’absence de dispositions d’exécution cantonales, le Tribunal fédéral est
 
-Les féries judiciaires ne s’appliquent pas.7)
-
-3
-
-En l’absence de dispositions d’exécution cantonales, le Tribunal fédéral est
 compétent pour connaître de tous recours concernant l’application du présent
 accord.
-
 Motifs du recours
 
 Art. 16 1 Le recours peut être formé :
 a) pour violation du droit, y compris l’excès ou l’abus de pouvoir
 d’appréciation;
 b) pour constatation inexacte ou incomplète de faits pertinents.
-2
-
-Le grief d’inopportunité ne peut être invoqué.
-
-3
+2 Le grief d’inopportunité ne peut être invoqué.
 
 En l’absence de dispositions d’exécution cantonales, les dispositions du
 présent accord peuvent être invoquées directement par les soumissionnaires.
+3
 
 Effet suspensif
 
 Art. 17 1 Le recours n’a pas d’effet suspensif.
-2
+2 Toutefois, l’autorité de recours peut, d’office ou sur demande, accorder l’effet
 
-Toutefois, l’autorité de recours peut, d’office ou sur demande, accorder l’effet
 suspensif à un recours, pour autant que celui-ci paraisse suffisamment fondé
 et qu’aucun intérêt public ou privé prépondérant ne s’y oppose.
+3 Si l’effet suspensif est ordonné sur demande du recourant et qu’il soit de
 
-3
-
-Si l’effet suspensif est ordonné sur demande du recourant et qu’il soit de
 nature à causer un préjudice important, le recourant peut aussi être astreint à
 fournir, dans un délai convenable, des sûretés pour les frais de procédure et
 une éventuelle indemnité de dépens. A défaut de versement dans le délai fixé
 par le juge, la décision ordonnant l’effet suspensif devient caduque.
+4 Le recourant est tenu de préparer le préjudice causé par l’effet suspensif s’il
 
-4
-
-Le recourant est tenu de préparer le préjudice causé par l’effet suspensif s’il
 a agi par dol ou par négligence grave.
-
 Décision sur
 recours
 
 Art. 18 1 Si le contrat n’est pas encore conclu, l’autorité de recours peut, soit
 statuer au fond, soit renvoyer la cause au pouvoir adjudicateur dont elle
 annule la décision, au besoin avec des instructions impératives.
-2
+2 Si le contrat est déjà conclu et que le recours est jugé bien fondé, l’autorité
 
-Si le contrat est déjà conclu et que le recours est jugé bien fondé, l’autorité
 de recours constate le caractère illicite de la décision.
 
 10
@@ -518,9 +475,8 @@ sanctions
 Art. 19 1 Chaque canton vérifie le respect, par les soumissionnaires et les
 pouvoirs adjudicateurs, des dispositions en matière de marchés publics, tant
 durant la procédure de passation qu’après l’adjudication.
-2
+2 Chaque canton détermine les sanctions encourues en cas de violation des
 
-Chaque canton détermine les sanctions encourues en cas de violation des
 dispositions en matière de marchés publics.
 SECTION 7 : Dispositions finales
 Adhésion et
@@ -528,11 +484,11 @@ dénonciation
 
 Art. 20 1 Chaque canton peut adhérer à l’accord. Sa déclaration d’adhésion
 est remise à l’autorité intercantonale qui la communique à la Confédération.
-2
-
 Le présent accord peut être dénoncé pour la fin d’une année civile
 moyennant un préavis de six mois adressé à l’autorité intercantonale. Celle-ci
 communique la dénonciation à la Confédération.
+2
+
 Entrée en
 vigueur
 
@@ -540,25 +496,20 @@ Art. 21 1 L’accord, dès que deux cantons au moins y auront adhéré, entrera
 en vigueur lors de sa publication dans le Recueil officiel des lois fédérales et,
 pour les cantons qui y adhèrent ultérieurement, lors de la publication de leur
 adhésion dans ledit Recueil.
-2
+2 Il en est de même des compléments et modifications apportés à l’accord.
+3 L’accord du 25 novembre 1994 11) reste en vigueur dans sa version initiale
 
-Il en est de même des compléments et modifications apportés à l’accord.
-
-3
-
-L’accord du 25 novembre 199411) reste en vigueur dans sa version initiale
 pour tous les cantons qui n’auront pas adhéré à ses modifications du 15 mars
 2001.7)
 Droit transitoire
 
 Art. 22 1 Le présent accord s’applique à la passation de marchés qui sont mis
 en soumission ou adjugés après son entrée en vigueur.
-2
-
 En cas de dénonciation, le présent accord continue à s’appliquer à la
 passation de marchés dont l’appel d’offres ou l’invitation à déposer une
 demande de participation sont publiés avant la fin de l’année civile pour
 laquelle la dénonciation est applicable.
+2
 
 11
 
@@ -568,10 +519,9 @@ Annexe 1
 Valeurs seuils selon les dispositions des traités
 internationaux
 a) Accord relatif aux marchés publics (OMC)
-Valeurs seuils en CHF
-(valeurs seuils en DTS)
-
+Valeurs seuils en CHF12)
 Adjudicateurs
+(valeurs seuils en DTS)
 Marchés de
 construction
 (valeur totale)
@@ -582,13 +532,13 @@ Marchés de services
 
 Cantons
 
-9'575'000
+8'700'000
 (5'000'000)
 
-383'000
+350'000
 (200'000)
 
-383'000
+350'000
 (200'000)
 
 Autorités/entreprises
@@ -598,19 +548,19 @@ l'énergie, des
 transports et des
 télécommunications
 
-9'575'000
+8'700'000
 (5'000'000)
 
-766'000
+700'000
 (400'000)
 
-766'000
+700'000
 (400'000)
 
 b) En vertu de l'accord entre la Communauté européenne et la Confédération, les
 adjudicateurs suivants sont également soumis aux dispositions des traités
 internationaux
-Valeurs seuils en CHF
+Valeurs seuils en CHF12)
 (valeurs seuils en Euro)
 
 Adjudicateurs
@@ -646,22 +596,22 @@ fournitures
 
 Marchés de services
 
-9'575'000
+8'700'000
 (6'000'000)
 
-383'000
+350'000
 (240'000)
 
-383'000
+350'000
 (240'000)
 
-9'575'000
+8'700'000
 (6'000'000)
 
-766'000
+700'000
 (480'000)
 
-766'000
+700'000
 (480'000)
 
 8'000'000
@@ -743,28 +693,25 @@ dès 500'000
 
 RSJU 101
 1er juin 1999
-3)
-RS 172.056.5
-4)
-1er janvier 2005
-5)
-Nouvelle teneur selon la modification du 15 mars 2001, approuvée par le Parlement le 22
+3) RS 172.056.5
+4) 1er janvier 2005
+5) Nouvelle teneur selon la modification du 15 mars 2001, approuvée par le Parlement le 22
 septembre 2004, en vigueur depuis le 1er janvier 2005
-6)
-Abrogé(e) par la la modification du 15 mars 2001, approuvée par le Parlement le 22
+6) Abrogé(e) par la la modification du 15 mars 2001, approuvée par le Parlement le 22
 septembre 2004, en vigueur depuis le 1er janvier 2005
-7)
-Introduit(e) par la modification du 15 mars 2001, approuvée par le Parlement le 22
+7) Introduit(e) par la modification du 15 mars 2001, approuvée par le Parlement le 22
 septembre 2004, en vigueur depuis le 1er janvier 2005
-8)
-RS 0.632.231.422
-9)
-RS 0.172.052.68
-10)
-Titre abrogé par la modification du 15 mars 2001, approuvée par le Parlement le 22
+8) RS 0.632.231.422
+9) RS 0.172.052.68
+10) Titre abrogé par la modification du 15 mars 2001, approuvée par le Parlement le 22
 septembre 2004, en vigueur depuis le 1er janvier 2005
-11)
-RS 172.056.4
+11) RS 172.056.4
+12) Les valeurs-seuils ont été adaptées selon décision de l'autorité intercantonale pour les
+marchés publics (AiMp), en vigueur depuis le 1er juillet 2010
 2)
 
 13
+
+174.01
+
+14
