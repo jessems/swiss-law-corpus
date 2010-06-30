@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Ordinanza del 7 novembre 2007 concernente gli emolumenti dell'Ufficio federale delle strade (Ordinanza sugli emolumenti USTRA, OEmo-USTRA)"
 short: "OEmo-USTRA"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20080101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle strade
 172.047.40
 
 (Ordinanza sugli emolumenti USTRA, OEmo-USTRA)
-del 7 novembre 2007 (Stato 1° gennaio 2008)
+del 7 novembre 2007 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46a della legge del 21 marzo 19971 sull’organizzazione del Governo
@@ -82,9 +82,14 @@ Tasse e spese riscosse secondo il diritto federale
 
 Rinuncia alla riscossione dell’emolumento
 
-I dati del sistema d’informazione manageriale strade e traffico stradale vengono
+1 I dati del sistema d’informazione manageriale strade e traffico stradale vengono
+
 forniti gratuitamente se sono destinati all’uso proprio. Ne sono escluse le valutazioni
 speciali fatte su ordinazione.
+2 Non
+
+è riscosso alcun emolumento per la trasmissione dei dati dell’inventario
+federale di cui all’articolo 3 capoverso 1 dell’ordinanza del 14 aprile 20104 riguardante l’inventario federale delle vie di comunicazione storiche della Svizzera.5
 Art. 6
 
 Supplemento
@@ -115,29 +120,42 @@ Art. 9
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 19 giugno 19954 sugli emolumenti USTRA è abrogata.
+L’ordinanza del 19 giugno 19956 sugli emolumenti USTRA è abrogata.
 Art. 10
 
 Disposizione transitoria
 
 Il diritto previgente rimane applicabile per le procedure amministrative e le prestazioni che non sono ancora concluse al momento dell’entrata in vigore della presente
 ordinanza.
+
+4
+5
+6
+
+2
+
+RS 451.13
+Introdotto dal n. 1 dell’all. all’O del 14 apr. 2010 riguardante l’inventario federale delle
+vie di comunicazione storiche della Svizzera, in vigore dal 1° lug. 2010 (RU 2010 1593).
+[RU 1995 3991, 1998 1796 art. 1 n. 3, 2002 4212 art. 29 cpv. 2 n. 3, 2003 3369, 2006
+1673 4705 n. II 61]
+
+Ordinanza sugli emolumenti USTRA
+
 Art. 11
+
+172.047.40
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-4
-
-2
-
-[RU 1995 3991, 1998 1796 art. 1 n. 3, 2002 4212 art. 29 cpv. 2 n. 3, 2003 3369, 2006
-1673 4705 n. II 61]
-
-O sugli emolumenti USTRA
+3
 
 172.047.40
+
+Tasse e spese riscosse secondo il diritto federale
+
 Allegato
 (art. 4)
 
@@ -149,7 +167,7 @@ Franchi
 Conferimento o diniego di autorizzazioni per le corse
 d’importazione e le corse di transito transfrontaliero con
 un veicolo speciale o con un carico di merce indivisibile
-(art. 78 cpv. 2 e 79 cpv. 1 e 5 dell’O del 13 nov. 19625 sulle
+(art. 78 cpv. 2 e 79 cpv. 1 e 5 dell’O del 13 nov. 19627 sulle
 norme della circolazione stradale, ONC)
 
 1.1
@@ -249,17 +267,15 @@ supporto elettronico (dati generici), per valutazione
 
 2100
 
-5
+7
+
+4
 
 RS 741.11
 
-3
+Ordinanza sugli emolumenti USTRA
 
 172.047.40
-
-Tasse e spese riscosse secondo il diritto federale
-
-Franchi
 
 3.8
 
@@ -293,6 +309,8 @@ di messa in circolazione, per veicolo
 
 Consegna di carte per l’odocronografo (quota dell’USTRA)
 
+Franchi
+
 4.1
 
 Carta del conducente
@@ -325,7 +343,7 @@ strade nazionali
 5.1
 
 Autorizzazioni per impianti di rifornimento e di vitto nelle
-aree di sosta (art. 7 dell’O del 7 nov. 20076 sulle strade
+aree di sosta (art. 7 dell’O del 7 nov. 20078 sulle strade
 nazionali, OSN)
 
 300
@@ -337,8 +355,14 @@ secondo il dispendio
 
 fino a 5000
 
-6
-
-4
+8
 
 RS 725.111
+
+5
+
+172.047.40
+
+6
+
+Tasse e spese riscosse secondo il diritto federale
