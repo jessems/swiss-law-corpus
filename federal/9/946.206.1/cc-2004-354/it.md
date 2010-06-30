@@ -4,8 +4,8 @@ sr: "946.206.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/354"
 title: "Ordinanza del 18 maggio 2004 concernente la confisca degli averi e delle risorse economiche iracheni congelati e il loro trasferimento al Development Fund for Iraq"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/354/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-354-20070701-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/354/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-354-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente la confisca degli averi
 e delle risorse economiche iracheni congelati
 e il loro trasferimento al Development Fund for Iraq
-del 18 maggio 2004 (Stato 1° luglio 2007)
+del 18 maggio 2004 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -87,9 +87,12 @@ Entrata in vigore e durata di validità
 
 gno 2007.
 2 La durata di validità della presente ordinanza è prorogata sino al 30 giugno 2010.4
+3 La durata di validità della presente ordinanza è prorogata sino al 30 giugno 2013.5
 
 4
+5
 
 2
 
 Introdotto dal n. I dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007 (RU 2007 2789).
+Introdotto dal n. I dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2805).

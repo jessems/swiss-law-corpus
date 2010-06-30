@@ -4,8 +4,8 @@ sr: "946.206.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/354"
 title: "Ordonnance du 18 mai 2004 sur la confiscation des avoirs et ressources économiques irakiens gelés et leur transfert au Fonds de développement pour l'Irak"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/354/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-354-20070701-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/354/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-354-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur la confiscation des avoirs et
 ressources économiques irakiens gelés et leur transfert
 au Fonds de développement pour l’Irak
-du 18 mai 2004 (Etat le 1er juillet 2007)
+du 18 mai 2004 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -91,10 +91,16 @@ Entrée en vigueur et durée de validité
 2 La durée de validité de la présente ordonnance est prolongée jusqu’au 30 juin
 
 2010.4
+3 La durée de validité de la présente ordonnance est prolongée jusqu’au 30 juin
+
+2013.5
 
 4
+5
 
 2
 
 Introduit par le ch. I de l’O du 16 mai 2007, en vigueur depuis le 1er juillet 2007
 (RO 2007 2789).
+Introduit par le ch. I de l’O du 11 juin 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2805).
