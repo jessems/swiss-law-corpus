@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.16"
 title: "Tarif der Beiträge für den Ersatz und den Einkauf von Schutzplätzen für 2010"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/21467/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/21468/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4900"
 format: "pdf"
 ---
@@ -499,7 +499,7 @@ Zivilschutz, Beiträge für den Ersatz von Schutzplätzen – T
 
 Art. 4
 Die Einkaufs- und Ersatzbeiträge können nur mit Zustimmung des Amtes
-für Militär und Bevölkerungsschutz (Zivilschutz) verwendet werden.
+für Bevölkerungsschutz und Militär (Zivilschutz) verwendet werden.
 Art. 5
 Dieser Tarif tritt am 1. Januar 2010 in Kraft und gilt für alle Dossiers, die
 nach dem 31. Dezember 2009 bei der Gemeindeverwaltung eingereicht
