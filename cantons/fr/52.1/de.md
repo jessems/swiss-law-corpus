@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.1"
 title: "Gesetz über den Zivilschutz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/20594/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/20595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4716"
 format: "pdf"
 ---
@@ -38,11 +38,13 @@ a) Im Allgemeinen
 Die Gemeinden üben im Bereich des Zivilschutzes alle Aufgaben und
 Befugnisse aus, die ihnen von der Bundesgesetzgebung über den
 Zivilschutz und von diesem Gesetz übertragen werden.
+
 Art. 3
 b) Zusammenarbeit zwischen den Gemeinden
-1 Die Gemeinden arbeiten in den von der Gemeindegesetzgebung
+Die Gemeinden arbeiten in den von der Gemeindegesetzgebung
 vorgesehenen Formen (Gemeindeübereinkunft oder Gemeindeverband)
 zusammen. Die Gemeindeübereinkunft kann vorsehen, dass die Befugnisse
+1
 
 1
 
@@ -55,8 +57,11 @@ werden, das sich aus Gemeinderäten jeder Gemeinde zusammensetzt.
 2 Der Staatsrat kann eine Gemeinde von der Pflicht zur Zusammenarbeit
 befreien, wenn sie die ihr obliegenden Aufgaben alleine bewältigen kann.
 Art. 4
+
 Aufgaben des Staates
+
 1 Der Staat übt in diesem Bereich alle Aufgaben und Befugnisse aus, die
+
 nach der Bundesgesetzgebung dem Kanton zustehen und die nicht den
 Gemeinden übertragen werden.
 2 Der Staatsrat bezeichnet die zuständigen Behörden.
@@ -107,8 +112,11 @@ c) Sie führen praktische Arbeiten zu Gunsten der Gemeinschaft aus (Art.
 27 Abs. 2 Bst. c BZG).
 2 Sie unterstützen die Einsatzkompanien bei Einsätzen in ihrem Sektor.
 Art. 8
+
 c) Einsatzkompanien
+
 1 Die Einsatzkompanien haben folgende Aufgaben:
+
 a) Sie greifen in ausserordentlichen Situationen ein, namentlich im
 Katastrophenfall oder bei bewaffneten Konflikten.
 b) Sie unterstützen die Partnerorganisation und die Führungsorgane des
@@ -119,7 +127,7 @@ Kulturgüter.
 2 Sie unterstützen die lokalen Zivilschutzkorps auf Antrag der Gemeinden.
 Art. 9
 Regionalkommissionen
-1 In jeder Region wird eine Zivilschutzkommission eingesetzt. Sie hat
+In jeder Region wird eine Zivilschutzkommission eingesetzt. Sie hat
 folgende Aufgaben:
 a) Sie wird vor der Ernennung des Kommandanten und der Kader der
 Einsatzkompanien angehört.
@@ -131,6 +139,8 @@ Gesuche für praktische Arbeiten.
 2 Die Kommission setzt sich zusammen aus dem Kommandanten der
 Einsatzkompanie, der das Präsidium innehat, sowie aus den
 Kommandanten der lokalen Zivilschutzkorps.
+1
+
 3
 
 Zivilschutz – G
@@ -153,13 +163,17 @@ d) den Wohnort der schutzdienstpflichtigen Person.
 2 Der Staatsrat legt die Bedingungen für die Einteilung in die
 Personalreserve fest.
 Art. 11
+
 b) Befreiung und Entlassung
+
 1 Die zuständige kantonale Behörde entscheidet über die Befreiung, die
+
 vorzeitige Entlassung und den Ausschluss vom Zivilschutzdienst.
 2 Sie entlässt die Personen, die ihre Dienstpflicht erfüllt haben.
+
 Art. 12
 c) Verwaltung
-1 Die schutzdienstpflichtigen Personen werden von der zuständigen
+Die schutzdienstpflichtigen Personen werden von der zuständigen
 kantonalen Behörde für die Ausbildungsdienste, die Einsätze und die
 Arbeiten zu Gunsten der Gemeinschaft aufgeboten. Die Zuständigkeit der
 Gemeinden gemäss Artikel 14 Abs. 1 Bst. a bleibt vorbehalten.
@@ -167,11 +181,16 @@ Gemeinden gemäss Artikel 14 Abs. 1 Bst. a bleibt vorbehalten.
 Dienstverschiebung und über Urlaubsgesuche.
 3 Sie führt mit Hilfe einer elektronischen Datenverarbeitung die Kontrolle
 über die Schutzdienstpflichtigen.
+1
+
 3. KAPITEL
 Ausbildung und Einsatz
 Art. 13
+
 Ausbildung
+
 1 Der Staat sorgt gemäss den Bestimmungen der Bundesgesetzgebung für
+
 die Ausbildung des Zivilschutzpersonals.
 
 4
@@ -188,8 +207,11 @@ Kader und Spezialisten fest.
 und genehmigt die von den Regionalkommissionen festgelegte Planung für
 die Ausbildungsdienste.
 Art. 14
+
 Einsatz
+
 1 Die lokalen Zivilschutzkorps werden aufgeboten:
+
 a) von den Gemeinden für die dringenden Einsätze; in diesen Fällen
 werden die Schutzdienstpflichtigen direkt von der Gemeindebehörde
 einberufen;
@@ -266,8 +288,11 @@ Der Staat ergreift die notwendigen Massnahmen, wenn ein Eigentümer
 einer Schutzbaute seinen Pflichten nicht nachkommt.
 Art. 21
 Rettungsmaterial
-1 Das Rettungsmaterial der Einsatzkompanien und das Reservematerial
+Das Rettungsmaterial der Einsatzkompanien und das Reservematerial
 werden vom Staat erworben, gelagert und unterhalten.
+
+1
+
 6
 
 Zivilschutz – G
@@ -313,7 +338,7 @@ des Kantons wie folgt aufgeteilt:
 a) 50 % im Verhältnis ihrer zivilrechtlichen Bevölkerung;
 b) 50 % nach dem mit der zivilrechtlichen Bevölkerung gewichteten
 Finanzkraftindex gemäss den vom Staatsrat beschlossenen Werten.
-1) Heute: Amt für Militär und Bevölkerungsschutz.
+1) Heute: Amt für Bevölkerungsschutz und Militär.
 
 7
 
@@ -338,14 +363,20 @@ den Gemeinden übernommen.
 Für die Benützung der Kommandoeinrichtungen durch die
 Einsatzkompanien wird eine Entschädigung entrichtet.
 Art. 26
+
 Rettungsmaterial
+
 1 Die Anschaffungskosten des Rettungsmaterials für die Einsatzkompanien
+
 und des Reservematerials werden vom Kanton getragen.
-2 Die Anschaffungskosten des Rettungsmaterials für die lokalen
+Die Anschaffungskosten des Rettungsmaterials für die lokalen
 Zivilschutzkorps werden von den Gemeinden getragen.
+
+2
+
 Art. 27
 Ersatzbeiträge
-1 Die Bundesgesetzgebung regelt die Ersatzbeiträge, die von den
+Die Bundesgesetzgebung regelt die Ersatzbeiträge, die von den
 Grundeigentümern zu entrichten sind, die keine privaten Schutzräume
 erstellen.
 2 Die Gemeinden ziehen die Ersatzbeiträge ein und führen darüber Buch.
@@ -353,11 +384,16 @@ Sie entscheiden im Rahmen der bundesrechtlichen Bestimmungen und mit
 Genehmigung der zuständigen kantonalen Behörde über deren
 Verwendung.
 3 Die zuständige kantonale Behörde legt alljährlich die Ersatzbeiträge fest.
+1
+
 6. KAPITEL
 Rechtsmittel und Strafverfolgung
 Art. 28
+
 Nicht vermögensrechtliche Ansprüche
+
 1 Gegen die Entscheide, die aufgrund dieses Gesetzes gefällt werden, kann
+
 gemäss dem Gesetz über die Verwaltungsrechtspflege Beschwerde erhoben
 werden.
 
@@ -393,8 +429,11 @@ Exekutivbehörde der betroffenen Körperschaft.
 2 Gegen diesen Entscheid kann direkt bei der zuständigen Bundesbehörde
 Beschwerde erhoben werden.
 Art. 30
+
 Strafverfolgung
+
 1 Die Verfolgung und die Beurteilung der im Bundesrecht vorgesehenen
+
 Widerhandlungen richten sich nach den Bestimmungen der
 Strafprozessordnung.
 2 Die Widerhandlungen müssen jedoch zuerst bei der zuständigen
@@ -431,6 +470,7 @@ a) Einteilung
 Die Personen, die nach den Bestimmungen des bisherigen Rechts eingeteilt
 wurden, werden gestützt auf die Bestimmungen dieses Gesetzes neu
 eingeteilt; die Bestimmungen über die Entlassung bleiben vorbehalten.
+
 Art. 32
 b) Anpassung der Vereinbarungen zwischen Gemeinden
 Die Gemeinden verfügen über eine Frist von zwei Jahren ab Inkrafttreten
