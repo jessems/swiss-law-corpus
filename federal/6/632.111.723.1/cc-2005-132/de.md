@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100501-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 1. Mai 2010)
+vom 27. Januar 2005 (Stand am 1. Juli 2010)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -163,21 +163,21 @@ MMP
 VMP
 BUT
 
-141.90
-248.90
-612.75
+76.70
+209.95
+551.40
 
-145.10
-266.75
-655.10
+90.75
+201.85
+578.85
 
-141.90
-248.90
-612.75
+76.70
+209.95
+551.40
 
-145.10
-266.75
-655.10
+90.75
+201.85
+578.85
 
 EU
 
@@ -193,8 +193,8 @@ EU
 
 2
 
-Bereinigt gemäss Ziff. I der V des EFD vom 13. April 2010, in Kraft seit 1. Mai 2010
-(AS 2010 1499).
+Bereinigt gemäss Ziff. I der V des EFD vom 13. April 2010 (AS 2010 1499) und vom
+15. Juli 2010, in Kraft seit 1. Juli 2010 (AS 2010 3507).
 SR 632.10 Anhang
 Die Preisunterschiede Schweiz – EU entsprechen den Preisdifferenzen für Magermilchpulver, Vollmilchpulver und Butter gemäss Prot. Nr. 2 vom 22. Juli 1972 über bestimmte
 landwirtschaftliche Verarbeitungserzeugnisse (SR 0.632.401.2).
@@ -234,11 +234,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-563.90
+597.70
 
 =
 
-409.10
+218.20
 
 Andere Ausfuhren7
 
@@ -268,11 +268,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-624.20
+526.40
 
 =
 
-417.90
+260.00
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -305,11 +305,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-744.60
+670.70
 
 =
 
-221.30
+142.30
 
 ?
 
@@ -350,11 +350,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-796.00
+705.00
 
 =
 
-239.20
+74.20
 
 5. Die berechneten Ausfuhrbeitragsansätze werden um die Inlandbeihilfen reduziert,
 und das Resultat wird um 50 Prozent gekürzt.
@@ -417,28 +417,28 @@ nach anderen Ländern
 41.47a
 78.36a
 21.61a
-30.25c
-30.25c
-30.25c
-30.25c
-30.25c
-30.25c
-30.25c
-30.25c
+26.50c
+26.50c
+26.50c
+26.50c
+26.50c
+26.50c
+26.50c
+26.50c
 14.40e
 
 107.57a
 41.47a, b
 78.36a
 21.61a
-26.65d
-26.65d
-26.65d
-26.65d
-26.65d
-26.65d
-26.65d
-26.65d
+26.50d
+26.50d
+26.50d
+26.50d
+26.50d
+26.50d
+26.50d
+26.50d
 14.40e
 
 ?
@@ -527,20 +527,20 @@ nach anderen Ländern
 14.65f, g
 18.89f
 0.00
-0.22f
+1.21f
 61.61f
-0.30f
-0.66f
-5.61f
+1.52f
+3.52f
+5.94f
 61.61f
 53.55f
-0.66f
+3.52f
 18.89f
 53.55f
 0.00
 0.00
 0.00
-0.30f
+1.52f
 18.89f
 53.55f
 0.00
@@ -568,19 +568,21 @@ g
 Der Ausfuhrbeitragsansatz basiert auf dem Zollansatz für
 Verarbeitungseier. Er ist um 50 % gekürzt.
 Zur Herstellung von Produkten der Tarifnummer 2103.9000
-1.05
-Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz Schweiz – EU für Weichweizenmehl gemäss Prot.
-Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche
-Verarbeitungserzeugnisse (SR 0.632.401.2). Er ist um 50 %
+Der Ausfuhrbeitragsansatz basiert auf dem Zollansatz für
+Weizenmehl zur menschlichen Ernährung. Er ist um 50 %
 gekürzt.
-Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz Schweiz – Weltmarkt für Weichweizenmehl. Er ist
-um 50 % gekürzt.
+Der Ausfuhrbeitragsansatz basiert auf dem Zollansatz für
+Weizenmehl zur menschlichen Ernährung. Er ist um 50 %
+gekürzt.
 Der Ausfuhrbeitragsansatz entspricht dem Zollansatz für
 Weizenkeime zur Teilentfettung für die menschliche Ernährung. Er ist um 50 % gekürzt.
 Für Waren, die zu einem reduzierten Zollansatz eingeführt
 worden sind, entspricht der Ausfuhrbeitragsansatz dem
 reduzierten Zollansatz.
 In Sirupform
+
+1.05
+
 15.95
 
 5
