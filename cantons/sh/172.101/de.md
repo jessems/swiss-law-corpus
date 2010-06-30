@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/71471/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/71473/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "pdf"
 ---
@@ -66,7 +66,7 @@ Anstalten gebildet:
 a) Sekretariat (mit Gesundheitsamt und Koordinationsstelle für
 Umweltschutz)
 b) Migrationsamt und Passbüro 31)
-c) Amt für Lebensmittelkontrolle und Umweltschutz
+c) Interkantonales Labor 36)
 d) ... 17)
 e) ... 17)
 f) ... 12)
@@ -109,9 +109,9 @@ b) Primar- und Sekundarstufe I
 
 Schaffhauser Rechtsbuch 1997
 
-172.101
-
 Organisationsverordnung
+
+172.101
 
 aa) Schulentwicklung, Steuerung und Aufsicht (mit Schulinspektorat)
 bb) externe Evaluation
@@ -163,13 +163,13 @@ Organisationsverordnung
 
 2
 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet:
-a) Sekretariat
+a) Sekretariat (mit Energiefachstelle) 35)
 b) Rechtsdienst
 c) … 24)
-d) Planungs- und Naturschutzamt (mit Denkmalpflege, Bauinspektorat) 25)
+d) Planungs- und Naturschutzamt (mit Bauinspektorat) 35)
 e) Tiefbauamt
 f) Strassenverkehrs- und Schifffahrtsamt
-g) Hochbauamt (mit Energiefachstelle und Kantonsarchäologie)
+g) Hochbauamt (mit Denkmalpflege und Kantonsarchäologie) 35)
 h) Kantonsforstamt
 i) Koordinationsstelle öffentlicher Verkehr 7)
 3
@@ -210,9 +210,9 @@ Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
 Anstalten gebildet:
 Schaffhauser Rechtsbuch 1997
 
-172.101
-
 Organisationsverordnung
+
+172.101
 
 a) Sekretariat
 b) Wirtschaftsamt
@@ -324,9 +324,9 @@ Januar 2001 (Amtsblatt 2001, S. 63).
 
 Schaffhauser Rechtsbuch 1997
 
-172.101
-
 Organisationsverordnung
+
+172.101
 
 5) Fassung gemäss RRB vom 3. Januar 2001, in Kraft getreten am 1.
 Juni 2001 (Amtsblatt 2001, S. 63).
@@ -364,11 +364,12 @@ Februar 2006 (Amtsblatt 2006, S. 86).
 23) Fassung gemäss RRB vom 10. Juli 2007, in Kraft getreten am 1. Januar 2008 (Amtsblatt 2007, S.1031).
 24) Aufgehoben gemäss RRB vom 2. September 2008, in Kraft getreten
 am 1. Oktober 2008 (Amtsblatt 2008, S. 1249).
-25) Fassung gemäss RRB vom 2. September 2008, in Kraft getreten am
-1. Oktober 2008 (Amtsblatt 2008, S. 1249).
 26) Fassung gemäss RRB vom 23. September 2008, in Kraft getreten
 am 1. Januar 2009 (Amtsblatt 2008, S. 1354).
 27) Aufgehoben durch RRB vom 11. November 2008, in Kraft getreten
+am 11. November 2008 (Amtsblatt 2008, S. 1662).
+28) Fassung gemäss RRB vom 15. Dezember 2009, in Kraft getreten am
+1. Februar 2010 (Amtsblatt 2009, S. 1921).
 
 Schaffhauser Rechtsbuch 1997
 
@@ -380,9 +381,6 @@ Schaffhauser Rechtsbuch 1997
 
 Organisationsverordnung
 
-am 11. November 2008 (Amtsblatt 2008, S. 1662).
-28) Fassung gemäss RRB vom 15. Dezember 2009, in Kraft getreten am
-1. Februar 2010 (Amtsblatt 2009, S. 1921).
 29) Aufgehoben durch RRB vom 15. Dezember 2009, in Kraft getreten
 am 1. Februar 2010 (Amtsblatt 2009, S. 1921).
 30) Eingefügt durch RRB vom 15. Dezember 2009, in Kraft getreten am
@@ -395,6 +393,10 @@ April 2010 (Amtsblatt 2010, S. 41).
 April 2010 (Amtsblatt 2010, S. 41).
 34) Eingefügt durch RRB vom 5. Januar 2010, in Kraft getreten am 1.
 April 2010 (Amtsblatt 2010, S. 41).
+35) Fassung gemäss RRB vom 20. April 2010, in Kraft getreten am 1.
+Juli 2010 (Amtsblatt 2010, S. 643).
+36) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
+2010 (Amtsblatt 2010, S. 726).
 
 8
 
