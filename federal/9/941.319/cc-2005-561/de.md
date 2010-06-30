@@ -4,8 +4,8 @@ sr: "941.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/561"
 title: "Verordnung vom 17. August 2005 über die Gebühren für die Edelmetallkontrolle"
 lang: "de"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/561/20050901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-561-20050901-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/561/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-561-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 941.319
 
-vom 17. August 2005 (Stand am 30. August 2005)
+vom 17. August 2005 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 18 Absatz 1, 19, 34 Absatz 2 und 37 Absatz 3 des
@@ -35,10 +35,8 @@ a.
 für Dienstleistungen und Verfügungen des Zentralamtes für Edelmetallkontrolle, der eidgenössischen Kontrollämter und des kantonalen Kontrollamtes
 La Chaux-de-Fonds;
 
-b.
-
-für die Vornahme von Feingehaltsbestimmungen durch die Handelsprüferinnen und die Handelsprüfer nach Artikel 41 EMKG.
-
+b.3 für die Vornahme von Feingehaltsbestimmungen durch die Handelsprüfer
+nach Artikel 41 EMKG.
 Art. 2
 
 Gebührenpflicht
@@ -49,20 +47,22 @@ Art. 3
 
 Anwendbares Recht
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20043 (AllgGV).
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20044 (AllgGV).
 Art. 4
 
 Gebührenbemessung
 
 Die Gebühren werden pauschal (2.–4. Abschnitt) oder nach Zeitaufwand
 (5. Abschnitt) bemessen.
-
 AS 2005 4317
 1
 SR 941.31
 2
 SR 172.010
 3
+Fassung gemäss Ziff. II der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2219).
+4
 SR 172.041.1
 
 1
@@ -146,10 +146,10 @@ Edelmetallen und Mehrmetallen
 1 Es gelten folgende Gebührensätze für das Anbringen der Stempel auf Uhrgehäusen
 
 aus Edelmetallen und Mehrmetallen:
+Je einfacher
+Stempel
 
 2
-
-Je einfacher Stempel
 
 Je Doppelstempel
 
@@ -196,13 +196,12 @@ Gebühren für die Edelmetallkontrolle
 2 Es gelten folgende Gebührenansätze für das Anbringen der Stempel auf anderen
 
 Waren als Uhrgehäusen aus Edelmetallen und Mehrmetallen:
-Je einfacher Stempel
-
-Je Doppelstempel
-
+Je einfacher
+Stempel
 Mechanisch
 Fr.
 
+Je Doppelstempel
 Laser
 Fr.
 
@@ -245,7 +244,7 @@ der amtliche schweizerische Stempel; oder
 b.
 
 der internationale Stempel nach dem Übereinkommen vom 15. November
-19724 betreffend die Prüfung und Bezeichnung von Edelmetallgegenständen.
+19725 betreffend die Prüfung und Bezeichnung von Edelmetallgegenständen.
 
 4 Als Doppelstempel gilt der kombinierte schweizerisch-internationale Stempel. Der
 Doppelstempel wird als Einheit angebracht. Erfolgt die Stempelung durch den
@@ -275,7 +274,7 @@ Fr.
 Anbringen oder Löschen von Stempeln,
 Marken oder Bezeichnungen
 
-4
+5
 
 –.50
 
@@ -481,16 +480,18 @@ mehreren Metallen wird die Gebühr nach Absatz 1 pro Metall erhoben.
 4. Abschnitt: Weitere pauschal festgelegte Gebühren
 Art. 14
 
-Bewilligungen für den Handel mit Edelmetallen
+Bewilligungen6
 
-Für Bewilligungen für den Handel mit Edelmetallen gelten folgende Gebührenansätze:
+Für Bewilligungen gelten folgende Gebührenansätze:7
 Fr.
+
+6
+7
+8
 
 a.
 
-Handelsbewilligung, Erteilung oder Erneuerung
-
-1630.–
+…8
 
 b.
 
@@ -499,12 +500,12 @@ Erteilung oder Erneuerung
 
 420.–
 
-einmalige Gebühr für die Erteilung eines zusätzlichen
-Schmelzerzeichens
-
-190.–
-
-c.
+Fassung gemäss Ziff. II der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2219).
+Fassung gemäss Ziff. II der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2219).
+Aufgehoben durch Ziff. II der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010
+(AS 2010 2219).
 
 5
 
@@ -514,19 +515,25 @@ Handel
 
 Fr.
 
+c.
+
+einmalige Gebühr für die Erteilung eines zusätzlichen
+Schmelzerzeichens
+
+190.–
+
 d.
 
 individuelle Schmelzbewilligung mit einem individuellen
 Schmelzerzeichen, Erteilung oder Erneuerung
 
-e.
+190.–
 
-einmalige Gebühr für die Erteilung der Berufsausübungsbewilligung als Handelsprüferin oder Handelsprüfer
+e.9 einmalige Gebühr für die Erteilung der Berufsausübungsbewilligung als Handelsprüfer
+
 630.–
 
 Art. 15
-
-190.–
 
 Registrierung und Erneuerung von Verantwortlichkeitsmarken
 
@@ -535,8 +542,6 @@ Fr.
 
 a.
 b.
-
-Art. 16
 
 Registrierung oder Erneuerung einer individuellen
 Verantwortlichkeitsmarke
@@ -550,10 +555,11 @@ Registrierung oder Erneuerung einer KollektivVerantwortlichkeitsmarke
 525.–
 85.–
 
+Art. 1610
+
 Änderung einer Bewilligungs- oder Markeneintragung
 
-Für Änderungen oder Löschungen von Bewilligungen für den Handel mit Edelmetallen (Art. 14) sowie von Verantwortlichkeitsmarken (Art. 15) wird keine
-Gebühr erhoben.
+Für Änderungen oder Löschungen von Bewilligungen (Art. 14) und von Verantwortlichkeitsmarken (Art. 15) wird keine Gebühr erhoben.
 Art. 17
 
 Diplomprüfung und Diplomierung
@@ -561,6 +567,11 @@ Diplomprüfung und Diplomierung
 Für Diplomprüfungen und Diplomierungen von beeidigten Edelmetallprüferinnen
 oder Edelmetallprüfern gelten folgende Gebührenansätze:
 Fr.
+
+9
+10
+
+6
 
 a.
 
@@ -571,19 +582,22 @@ b.
 Gebühr für die Diplomierung von eidgenössischen Edelmetallprüferinnen oder Edelmetallprüfern
 535.–
 
-Art. 18
-
-Wägungen
-
-Für Wägungen wird je Wägegut eine Gebühr von 5 Franken erhoben.
-
-6
+Fassung gemäss Ziff. II der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2219).
+Fassung gemäss Ziff. II der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2219).
 
 135.–
 
 Gebühren für die Edelmetallkontrolle
 
+Art. 18
+
 941.319
+
+Wägungen
+
+Für Wägungen wird je Wägegut eine Gebühr von 5 Franken erhoben.
 
 5. Abschnitt: Gebühren nach Zeitaufwand
 Art. 19
@@ -605,30 +619,23 @@ Art. 20
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. Oktober 19855 über die Gebühren für die Edelmetallkontrolle wird aufgehoben.
+Die Verordnung vom 30. Oktober 198511 über die Gebühren für die Edelmetallkontrolle wird aufgehoben.
 Art. 21
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 8. Mai 19346 über die Kontrolle des Verkehrs mit Edelmetallen und Edelmetallwaren (Edelmetallkontrollverordnung, EMKV) wird wie folgt
-geändert:
-Art. 97
-...
-Art. 117a
-...
-Art. 186 Abs. 3
-...
+…12
 Art. 22
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2005 in Kraft.
 
-5
-6
+11
+12
 
 [AS 1985 1762, 1993 1495, 1995 3113 Ziff. III, 1998 757]
-SR 941.311. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Die Änderungen können unter AS 2005 4317 konsultiert werden
 
 7
 

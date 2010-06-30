@@ -4,8 +4,8 @@ sr: "941.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/561"
 title: "Ordinanza del 17 agosto 2005 sulla tariffa del controllo dei metalli preziosi"
 lang: "it"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/561/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-561-20050901-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/561/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-561-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla tariffa del controllo dei metalli preziosi
 
 941.319
 
-del 17 agosto 2005 (Stato 30 agosto 2005)
+del 17 agosto 2005 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 18, capoverso 1, 19, 34 capoverso 2 e 37 capoverso 3 della legge
@@ -39,7 +39,7 @@ controllo di La Chaux-de-Fonds;
 b.
 
 per la determinazione del titolo da parte di saggiatori del commercio, in virtù
-dell’art. 41 LCMP.
+dell’articolo 41 LCMP.
 
 Art. 2
 
@@ -152,9 +152,11 @@ talliche, sono applicabili le seguenti tasse:
 
 2
 
-Per marchio semplice
+Per marchio
+semplice
 
-Per marchio doppio
+Per marchio
+doppio
 
 Meccanicamente Laser
 fr.
@@ -195,9 +197,11 @@ Tariffa del controllo dei metalli preziosi
 2 Per l’apposizione dei marchi su lavori in metalli preziosi e plurimetallici altri che le
 
 casse d’orologio, sono applicabili le seguenti tasse:
-Per marchio semplice
+Per marchio
+semplice
 
-Per marchio doppio
+Per marchio
+doppio
 
 Meccanicamente Laser
 fr.
@@ -493,17 +497,14 @@ Commercio
 Sezione 4: Altre tasse forfetarie
 Art. 14
 
-Patenti e autorizzazioni per il commercio dei metalli preziosi
+Patenti e autorizzazioni5
 
-Per le patenti e autorizzazioni per il commercio dei metalli preziosi son applicabili le
-tasse seguenti:
+Per le patenti e autorizzazioni sono applicabili le tasse seguenti:6
 fr.
 
 a.
 
-patente commerciale, concessione o rinnovo
-
-1630.–
+...7
 
 b.
 
@@ -512,25 +513,24 @@ rinnovo
 
 420.–
 
-c.
-
-tassa unica per la concessione di un marchio di fonditore supplementare
+tassa unica per la concessione di un marchio di fonditore
+supplementare
 
 190.–
-
-d.
 
 autorizzazione individuale di fonditore con marchio individuale
 di fonditore, concessione o rinnovo
 
 190.–
 
-e.
-
 tassa unica per il rilascio dell’autorizzazione di esercitare la
 professione di saggiatore del commercio.
 
 630.–
+
+c.
+d.
+e.
 
 Art. 15
 
@@ -555,16 +555,28 @@ registrazione o rinnovo di un marchio d’artefice collettivo
 525.–
 85.–
 
-Art. 16
+Art. 168
 
-Modifica della registrazione di una patente, di un’autorizzazione o
-di un marchio d’artefice
+Modifica della registrazione di una patente,
+di un’autorizzazione o di un marchio d’artefice
 
-La modifica o la radiazione di una patente o di una autorizzazione per il commercio
-dei metalli preziosi (art. 14) o di un marchio d’artefice (art. 15) non è sottoposta a
-tasse.
+La modifica o la radiazione di una patente o di una autorizzazione (art. 14) o di un
+marchio d’artefice (art. 15) non è sottoposta a tasse.
+
+5
+6
+7
+8
 
 6
+
+Nuovo testo giusta il n. II dell'O del 26 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2219).
+Nuovo testo giusta il n. II dell'O del 26 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2219).
+Abrogata dal n. II dell'O del 26 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
+Nuovo testo giusta il n. II dell'O del 26 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2219).
 
 941.319
 
@@ -613,38 +625,29 @@ Art. 20
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 30 ottobre 1985 5 sulle tasse del controllo dei metalli preziosi è
+L’ordinanza del 30 ottobre 1985 9 sulle tasse del controllo dei metalli preziosi è
 abrogata.
 Art. 21
 
 Modifica del diritto in vigore
 
-L’ordinanza dell’8 maggio 19346 sul controllo del commercio in metalli preziosi e in
-lavori di metalli preziosi (O sul controllo dei metalli preziosi, OCMP) è modificata
-come segue:
-
-5
-6
-
-[RU 1985 1762, 1993 1495, 1995 3113 n. III, 1998 757]
-RS 941.311. Le modificazioni qui appresso sono state inserite nell'O menzionata.
-
-7
-
-941.319
-
-Commercio
-
-Art. 97
-...
-Art. 117a
-...
-Art. 186 cpv. 3
-...
+...10
 Art. 22
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 2005.
 
+9
+10
+
+[RU 1985 1762, 1993 1495, 1995 3113 n. III, 1998 757]
+Le modifiche possono essere consultate alla RU 2005 4317.
+
+7
+
+941.319
+
 8
+
+Commercio
