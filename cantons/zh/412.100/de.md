@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.100"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2009-04-01"
-source: "https://zh.odat.ch/cc/412.100-065.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/412.100-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23298"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -230,9 +230,9 @@ Die Schulferien dauern für die Schülerinnen und Schüler höchstens 13 Wochen 
 
 <sup>1</sup> Über die Promotion in die nächste Klasse, den Übertritt in die nächste Stufe und über den Wechsel innerhalb der Sekundarstufe entscheiden die betroffenen Lehrpersonen, die Schulleitung und die Eltern gemeinsam. Kann keine Einigung erzielt werden, entscheidet die Schulpflege, bei Übertritten in die Sekundarstufe die für die Oberstufe zuständige Schulpflege.
 
-<sup>2</sup> Ist es auf Grund von Leistung und Entwicklungsstand angezeigt, können Schülerinnen und Schüler Klassen wiederholen oder überspringen.
+<sup>2</sup> Ist es aufgrund von Leistung und Entwicklungsstand angezeigt, können Schülerinnen und Schüler Klassen wiederholen oder überspringen.
 
-<sup>3</sup> Schullaufbahnentscheide werden auf Grund einer Gesamtbeurteilung getroffen. Grundlage für die Gesamtbeurteilung bilden die Schulleistungen.
+<sup>3</sup> Schullaufbahnentscheide werden aufgrund einer Gesamtbeurteilung getroffen. Grundlage für die Gesamtbeurteilung bilden die Schulleistungen.
 
 ## 3. Abschnitt: Sonderpädagogische Massnahmen
 
@@ -306,7 +306,7 @@ Die Gemeinden sorgen für die Überprüfung der angeordneten Massnahmen auf ihre
 
 ###### § 42 Schulpflege
 
-<sup>1</sup> Die Schulpflege leitet und beaufsichtigt die Schulen. Sie vollzieht die kantonalen Erlasse und Beschlüsse, soweit auf Grund der Gesetzgebung oder des Organisationsstatutes nicht ein anderes Organ dafür zuständig ist. Sie vertritt die Schulen gegen aussen.
+<sup>1</sup> Die Schulpflege leitet und beaufsichtigt die Schulen. Sie vollzieht die kantonalen Erlasse und Beschlüsse, soweit aufgrund der Gesetzgebung oder des Organisationsstatutes nicht ein anderes Organ dafür zuständig ist. Sie vertritt die Schulen gegen aussen.
 
 <sup>2</sup> Die Schulpflege führt regelmässig Schulbesuche durch.
 
@@ -474,6 +474,8 @@ Die Eltern und Dritte, denen eine Schülerin oder ein Schüler anvertraut ist, s
 
 <sup>5</sup> Die Verordnung regelt die Teilnahmeverpflichtung und die Form der Berichterstattung.
 
+<sup>6</sup> Anordnungen der Kapitel und der Vorstände können mit Rekurs bei der Direktion angefochten werden.[^10]
+
 ###### § 59 Mitwirkung im Allgemeinen
 
 <sup>1</sup> Die Lehrerschaft nimmt zu wichtigen schulischen Fragen Stellung, insbesondere
@@ -489,17 +491,17 @@ Die Eltern und Dritte, denen eine Schülerin oder ein Schüler anvertraut ist, s
 
 Für Fragen, die nur einen Teil der Lehrerschaft betreffen, kann die Direktion das Mitwirkungsrecht privaten Organisationen übertragen, die diesen Teil der Lehrerschaft vertreten, oder andere Formen der Mitwirkung vorsehen.
 
-## 8. Abschnitt: Finanzen[^10]
+## 8. Abschnitt: Finanzen[^11]
 
-###### § 61[^10] Kostenanteil des Kantons
+###### § 61[^11] Kostenanteil des Kantons
 
-<sup>1</sup> Der Kanton übernimmt insgesamt 32 Prozent der Besoldung für die dem Lehrerpersonalgesetz[^11] unterstehenden Lehrpersonen. Er übernimmt den gleichen Anteil an den Aufwendungen für berufliche Vorsorge, Versicherungen, Abfindungen und Entschädigungen.
+<sup>1</sup> Der Kanton übernimmt insgesamt 32 Prozent der Besoldung für die dem Lehrerpersonalgesetz[^12] unterstehenden Lehrpersonen. Er übernimmt den gleichen Anteil an den Aufwendungen für berufliche Vorsorge, Versicherungen, Abfindungen und Entschädigungen.
 
-<sup>2</sup> Der Regierungsrat teilt die Gemeinden auf Grund der Verordnung in Beitragsklassen ein. Die Verordnung stellt auf die finanzielle Leistungsfähigkeit der Gemeinden ab.
+<sup>2</sup> Der Regierungsrat teilt die Gemeinden aufgrund der Verordnung in Beitragsklassen ein. Die Verordnung stellt auf die finanzielle Leistungsfähigkeit der Gemeinden ab.
 
 <sup>3</sup> Der Regierungsrat kann Grundsätze über die Rechnungslegung erlassen.
 
-###### § 62[^10] Weitere Beiträge an die Gemeinden
+###### § 62[^11] Weitere Beiträge an die Gemeinden
 
 <sup>1</sup> Der Kanton leistet den Gemeinden nach ihrer finanziellen Leistungsfähigkeit Kostenanteile
 
@@ -507,7 +509,7 @@ Für Fragen, die nur einen Teil der Lehrerschaft betreffen, kann die Direktion d
 - b. [^4] entsprechend den für die Lehrerbesoldung geltenden Beitragssätzen für
   - 1. die besonderen Schulen gemäss § 14,
   - 2. befristete Tätigkeiten, die der Bildungsrat bewilligt und der Regierungsrat als beitragsberechtigt erklärt hat,
-  - 3. [^12] eine Jahreslektion je Klasse der 4. bis 6. Primarschule für das Fach Religion und Kultur zu <sup>1</sup>⁄<sub>28</sub> der Stufe 1 des Lohns der Primarlehrpersonen.
+  - 3. [^13] eine Jahreslektion je Klasse der 4. bis 6. Primarschule für das Fach Religion und Kultur zu <sup>1</sup>⁄<sub>28</sub> der Stufe 1 des Lohns der Primarlehrpersonen.
 
 <sup>2</sup> Bis zur vollen Höhe der beitragsberechtigten Kosten richtet der Kanton Kostenanteile an die zusätzlichen Angebote gemäss § 25 aus.
 
@@ -515,7 +517,7 @@ Für Fragen, die nur einen Teil der Lehrerschaft betreffen, kann die Direktion d
 
 <sup>4</sup> Der Regierungsrat kann Pauschalen und Höchstansätze festsetzen und bestimmen, dass Beiträge unter einem Mindestbetrag nicht ausgerichtet werden.
 
-###### § 63[^10] Beiträge an Musikschulen
+###### § 63[^11] Beiträge an Musikschulen
 
 <sup>1</sup> Kanton und Gemeinden leisten Kostenanteile an die Musikschulen, sofern diese die vom Regierungsrat erlassenen Bedingungen und Auflagen erfüllen. Der Kanton entrichtet seine Beiträge als Schülerpauschalen.
 
@@ -523,13 +525,13 @@ Für Fragen, die nur einen Teil der Lehrerschaft betreffen, kann die Direktion d
 
 <sup>3</sup> Er kann Höchstansätze festlegen und bestimmen, dass Beiträge unter einem Mindestbetrag nicht ausgerichtet werden.
 
-###### § 64[^10] Kosten der Sonderschulung
+###### § 64[^11] Kosten der Sonderschulung
 
 <sup>1</sup> Die Wohngemeinde der Eltern trägt die Kosten der Sonderschulung. Darunter fallen die Kosten für Unterricht, Therapien, Erziehung und Betreuung, Schulweg und Unterkunft in Sonderschulen und Schulheimen sowie die Kosten des Einzelunterrichts und für den Unterricht in Spitalschulen.
 
 <sup>2</sup> Von den Eltern werden in der Regel Beiträge an die Verpflegungskosten erhoben.
 
-###### § 65[^10] Beiträge des Kantons an die Sonderschulung
+###### § 65[^11] Beiträge des Kantons an die Sonderschulung
 
 <sup>1</sup> Der Regierungsrat beschliesst über die Beitragsberechtigung von Sonderschulen und Schulheimen. Sie setzt voraus, dass die Einrichtungen einem öffentlichen Bedürfnis entsprechen und die übrigen bundesrechtlichen Voraussetzungen für die Anerkennung erfüllen.
 
@@ -544,17 +546,17 @@ Für Fragen, die nur einen Teil der Lehrerschaft betreffen, kann die Direktion d
   - 2. bis zur Hälfte der beitragsberechtigten Kosten für den Neu- und Umbau von Gebäuden einschliesslich Landerwerb,
   - 3. bis zu drei Viertel der Kosten für auswärtige Sonderschulung.
 
-<sup>3</sup> Die Höhe der Beiträge wird unter Berücksichtigung der Leistungen des Trägers, des Bundes und von Dritten festgesetzt. Die Beitragsgewährung kann mit Auflagen verbunden oder vom Abschluss einer Leistungsvereinbarung abhängig gemacht werden. Die Auflagen oder Leistungsvereinbarungen können insbesondere den Unterricht, das Personal und die Höhe von Schulgeldern betreffen.[^13]
+<sup>3</sup> Die Höhe der Beiträge wird unter Berücksichtigung der Leistungen des Trägers, des Bundes und von Dritten festgesetzt. Die Beitragsgewährung kann mit Auflagen verbunden oder vom Abschluss einer Leistungsvereinbarung abhängig gemacht werden. Die Auflagen oder Leistungsvereinbarungen können insbesondere den Unterricht, das Personal und die Höhe von Schulgeldern betreffen.[^14]
 
-<sup>4</sup> Der Regierungsrat kann Pauschalen und Höchstsätze festsetzen und bestimmen, dass Beiträge unter einem Mindestbetrag nicht ausgerichtet werden.[^8]
+<sup>4</sup> Die Direktion kann Pauschalen und Höchstansätze festsetzen und bestimmen, dass Beiträge unter einem Mindestbetrag nicht ausgerichtet werden.[^15]
 
 <sup>5</sup> Der Regierungsrat kann mit anderen Kantonen Vereinbarungen treffen über die Beteiligung am Betriebsdefizit von Institutionen der Sonderschulung. Gestützt auf solche Vereinbarungen leistet der Kanton anderen Kantonen oder ausserkantonalen Sonderschulen Kostenanteile bis zur vollen Höhe der beitragsberechtigten Ausgaben für zürcherische Kinder und Jugendliche.
 
-###### § 66[^10] Mitteleinsatz der Gemeinden
+###### § 66[^11] Mitteleinsatz der Gemeinden
 
-Gefährdet der Mitteleinsatz einer Gemeinde die Chancengleichheit, insbesondere durch Unter- oder Überschreitung der zugeteilten Vollzeiteinheiten gemäss § 3 des Lehrerpersonalgesetzes[^11], kann der Regierungsrat die Gemeinde zur Senkung oder Erhöhung ihres Mitteleinsatzes anhalten. Kommt die Gemeinde dieser Aufforderung nicht nach, können der Anteil des Kantons an den Lehrerbesoldungen oder die übrigen Kostenbeiträge gekürzt oder verweigert werden.
+Gefährdet der Mitteleinsatz einer Gemeinde die Chancengleichheit, insbesondere durch Unter- oder Überschreitung der zugeteilten Vollzeiteinheiten gemäss § 3 des Lehrerpersonalgesetzes[^12], kann der Regierungsrat die Gemeinde zur Senkung oder Erhöhung ihres Mitteleinsatzes anhalten. Kommt die Gemeinde dieser Aufforderung nicht nach, können der Anteil des Kantons an den Lehrerbesoldungen oder die übrigen Kostenbeiträge gekürzt oder verweigert werden.
 
-###### § 67[^10] Drittmittel
+###### § 67[^11] Drittmittel
 
 <sup>1</sup> Die Unterstützung der Schulen durch Dritte ist zulässig, soweit diese keinen Einfluss auf den Schulbetrieb nehmen können und die zur Verfügung gestellten Mittel nur ergänzenden Charakter haben.
 
@@ -586,7 +588,7 @@ Gefährdet der Mitteleinsatz einer Gemeinde die Chancengleichheit, insbesondere 
 
 <sup>2</sup> Dauert der Privatunterricht länger als ein Jahr, ist die Qualität des Unterrichts jährlich zu überprüfen.
 
-<sup>3</sup> Die Direktion kann für Lehrpersonen an Privatschulen eine Fachaufsicht gemäss § 24 des Lehrerpersonalgesetzes[^11] anordnen oder ihnen bei schweren Pflichtverletzungen das Unterrichten untersagen.
+<sup>3</sup> Die Direktion kann für Lehrpersonen an Privatschulen eine Fachaufsicht gemäss § 24 des Lehrerpersonalgesetzes[^12] anordnen oder ihnen bei schweren Pflichtverletzungen das Unterrichten untersagen.
 
 <sup>4</sup> Die Direktion kann den Privatunterricht bei schwerwiegenden Mängeln untersagen.
 
@@ -618,9 +620,9 @@ Der Regierungsrat kann an die Schulen gemäss § 68 Abs. 2, sofern deren Bestand
 
 ###### § 75[^7] Rekursinstanzen
 
-<sup>1</sup> Anordnungen der Schulpflege können mit Rekurs beim Bezirksrat angefochten werden. Vorbehalten bleibt § 10 des Lehrerpersonalgesetzes[^11].
+<sup>1</sup> Anordnungen der Schulpflege können mit Rekurs beim Bezirksrat angefochten werden. Vorbehalten bleibt § 10 des Lehrerpersonalgesetzes[^12].
 
-<sup>2</sup> Rekursentscheide des Bezirksrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^14] der Beschwerde an das Verwaltungsgericht.
+<sup>2</sup> Rekursentscheide des Bezirksrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^16] der Beschwerde an das Verwaltungsgericht.
 
 ###### § 76 Strafbestimmungen
 
@@ -639,20 +641,20 @@ Der Regierungsrat kann an die Schulen gemäss § 68 Abs. 2, sofern deren Bestand
 | Eltern: | Eltern oder ein Elternteil, denen oder dem die elterliche Sorge zusteht, bzw. die Erziehungsberechtigten. |
 | Schulen: | Die von der Schulpflege bezeichneten Organisationseinheiten mit einer Schulleitung. |
 
-###### § 78[^10] Höhe der Kostenanteile
+###### § 78[^11] Höhe der Kostenanteile
 
 <sup>1</sup> Die Kostenanteile gemäss § 61, die der Kanton den Gemeinden erstmals nach Inkrafttreten dieses Gesetzes ausrichtet, sollen gesamthaft der Summe entsprechen, die ihnen der Kanton gestützt auf folgende Bestimmungen des früheren Rechts ausbezahlt hat:
 
-- 1. § 1 Abs. 1 lit. a Ziffer 1 des Schulleistungsgesetzes[^15],
-- 2. § 29 der Schulleistungsverordnung[^16],
-- 3. § 4 Abs. 1 des Lehrerpersonalgesetzes[^11],
-- 4. § 22 der Lehrerpersonalverordnung[^17].
+- 1. § 1 Abs. 1 lit. a Ziffer 1 des Schulleistungsgesetzes[^17],
+- 2. § 29 der Schulleistungsverordnung[^18],
+- 3. § 4 Abs. 1 des Lehrerpersonalgesetzes[^12],
+- 4. § 22 der Lehrerpersonalverordnung[^19].
 
 <sup>2</sup> Zu diesem Zweck kann der Regierungsrat vom Prozentsatz gemäss § 61 um höchstens 0,75 Prozent abweichen.
 
 ###### § 79 Übergangsordnung
 
-<sup>1</sup> Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung[^18].
+<sup>1</sup> Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung[^20].
 
 <sup>2</sup> Während der Einführungszeit der Neuerungen dieses Gesetzes, höchstens jedoch während fünf Jahren ab Inkrafttreten dieses Gesetzes, kann die Direktion für die Weiterbildung der Lehrpersonen und für Umsetzungsarbeiten zusätzlich unterrichtsfreie Zeit für die Schülerinnen und Schüler von insgesamt höchstens 15 Tagen festlegen.
 
@@ -660,24 +662,24 @@ Der Regierungsrat kann an die Schulen gemäss § 68 Abs. 2, sofern deren Bestand
 
 Mit Inkrafttreten dieses Gesetzes werden folgende Gesetze aufgehoben:
 
-- a. [^19] das Volksschulgesetz vom 11. Juni 1899[^20],
-- b. [^21] das Schulleistungsgesetz vom 2. Februar 1919[^15].
+- a. [^21] das Volksschulgesetz vom 11. Juni 1899[^22],
+- b. [^23] das Schulleistungsgesetz vom 2. Februar 1919[^17].
 
 ###### § 81 Änderung bisherigen Rechts
 
-Die nachfolgenden Gesetze werden wie folgt geändert: . . .[^22]
+Die nachfolgenden Gesetze werden wie folgt geändert: . . .[^24]
 
-- a. Das Gemeindegesetz vom 6. Juni 1926[^23]: . . .[^22]
-- b. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^14]: . . .[^22]
+- a. Das Gemeindegesetz vom 6. Juni 1926[^25]: . . .[^24]
+- b. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^16]: . . .[^24]
 - c. Das
 
 # EG zum ZGB
 
-vom 2. April 1911[^24]: . . .[^22]
+vom 2. April 1911[^26]: . . .[^24]
 
-- d. Das Lehrerpersonalgesetz vom 10. Mai 1999[^11]: . . .[^22]
-- e. Das Mittelschulgesetz vom 13. Juni 1999[^25]: . . .[^22]
-- f. Das Gesetz über die Pädagogische Hochschule vom 25. Oktober 1999[^26]: . . .[^22]
+- d. Das Lehrerpersonalgesetz vom 10. Mai 1999[^12]: . . .[^24]
+- e. Das Mittelschulgesetz vom 13. Juni 1999[^27]: . . .[^24]
+- f. Das Gesetz über die Pädagogische Hochschule vom 25. Oktober 1999[^28]: . . .[^24]
 
 # Übergangsbestimmungen zur Änderung vom 1. Oktober 2007
 
@@ -685,26 +687,26 @@ vom 2. April 1911[^24]: . . .[^22]
 
 ###### § 1 Kostenanteile für die schulpsychologischen Dienste
 
-<sup>1</sup> Bis zur Neuregelung der schulpsychologischen Dienste gemäss § 19 VSG leistet der Kanton den Gemeinden jährliche Kostenanteile von 15 Mio. Franken in der Form von Pauschalbeiträgen auf Grund der Gesamtschülerzahl.
+<sup>1</sup> Bis zur Neuregelung der schulpsychologischen Dienste gemäss § 19 VSG leistet der Kanton den Gemeinden jährliche Kostenanteile von 15 Mio. Franken in der Form von Pauschalbeiträgen aufgrund der Gesamtschülerzahl.
 
 <sup>2</sup> Die Bemessung der Pauschalbeiträge richtet sich nach den Grundsätzen von § 61 Abs. 2 VSG.
 
 ###### § 2 Ablösung der Leistungen der IV an die Sonderpädagogik – a. Finanzierung
 
-<sup>1</sup> Die auf Grund der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) wegfallenden Leistungen der Invalidenversicherung an die sonderpädagogischen Massnahmen werden von Kanton und Gemeinden im ersten Jahr nach Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003 zur NFA insgesamt im Verhältnis von zwei zu eins auf der Grundlage der Versicherungsleistungen der Jahre 2003 und 2004 übernommen. Die Kostenanteile des Kantons für die schulpsychologischen Dienste werden mitberücksichtigt.
+<sup>1</sup> Die aufgrund der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) wegfallenden Leistungen der Invalidenversicherung an die sonderpädagogischen Massnahmen werden von Kanton und Gemeinden im ersten Jahr nach Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003 zur NFA insgesamt im Verhältnis von zwei zu eins auf der Grundlage der Versicherungsleistungen der Jahre 2003 und 2004 übernommen. Die Kostenanteile des Kantons für die schulpsychologischen Dienste werden mitberücksichtigt.
 
-<sup>2</sup> Die Pauschalen und Höchstsätze gemäss § 65 Abs. 4 VSG werden vom Regierungsrat so festgesetzt, dass das Gesamtverhältnis gemäss Abs. 1 erreicht wird.
+<sup>2</sup> Die Pauschalen und Höchstansätze gemäss § 65 Abs. 4 VSG werden von der Direktion so festgesetzt, dass das Gesamtverhältnis gemäss Abs. 1 erreicht wird.[^15]
 
 ###### § 3 b. Entscheide der Schulen und Gemeinden
 
 <sup>1</sup> Entscheide der Invalidenversicherung über Kostengutsprachen, deren Geltungsdauer nach Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003 zur NFA abläuft, werden durch entsprechende Entscheide der Schulen oder Gemeinden ersetzt.
 
-<sup>2</sup> Entscheide der Invalidenversicherung über Kostengutsprachen, deren Geltungsdauer mit Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003 zur NFA abläuft, werden durch entsprechende Entscheide der Schulen oder Gemeinden ersetzt, falls auf Grund der sonderpädagogischen Abklärung ein entsprechender Bedarf ausgewiesen ist.
+<sup>2</sup> Entscheide der Invalidenversicherung über Kostengutsprachen, deren Geltungsdauer mit Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003 zur NFA abläuft, werden durch entsprechende Entscheide der Schulen oder Gemeinden ersetzt, falls aufgrund der sonderpädagogischen Abklärung ein entsprechender Bedarf ausgewiesen ist.
 
-<sup>3</sup> Die Schulen und Gemeinden stellen in ihren Entscheidverfahren sicher, dass die bisherigen Leistungen der Invalidenversicherung im Sinne von Art. 197 Ziff. 2 BV[^27] gewährleistet werden.
+<sup>3</sup> Die Schulen und Gemeinden stellen in ihren Entscheidverfahren sicher, dass die bisherigen Leistungen der Invalidenversicherung im Sinne von Art. 197 Ziff. 2 BV[^29] gewährleistet werden.
 
 [^1]: OS 61, 194; Inkraftsetzung siehe LS 412.100.1.
-[^2]: ABl 2005, 412.
+[^2]: ABl 2004, 927.
 [^3]: Inkrafttreten: 18. August 2008.
 [^4]: Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153). In Kraft seit 1. April 2009.
 [^5]: LS 413.31.
@@ -712,21 +714,23 @@ vom 2. April 1911[^24]: . . .[^22]
 [^7]: Inkrafttreten: 20. August 2007.
 [^8]: Eingefügt durch G über die Ablösung der Leistungen der Invalidenversicherung an die Sonderpädagogik vom 1. Oktober 2007 (OS 62, 565; ABl 2007, 835). In Kraft seit 1. Januar 2008.
 [^9]: SR 210.
-[^10]: Inkrafttreten: 1. Januar 2008.
-[^11]: LS 412.31. Heute: Lehrpersonalgesetz.
-[^12]: Eingefügt durch G vom 12. März 2007 (OS 63, 474; ABl 2006, 1). In Kraft seit 16. August 2008.
-[^13]: Fassung gemäss G über die Ablösung der Leistungen der Invalidenversicherung an die Sonderpädagogik vom 1. Oktober 2007 (OS 62, 565; ABl 2007, 835). In Kraft seit 1. Januar 2008.
-[^14]: LS 175.2.
-[^15]: LS 412.32.
-[^16]: LS 412.321.
-[^17]: LS 412.311. Heute: Lehrpersonalverordnung.
-[^18]: LS 412.100.2.
-[^19]: Inkrafttreten: 15. August 2010.
-[^20]: LS 412.11.
-[^21]: Inkrafttreten: 31. Dezember 2007.
-[^22]: Text siehe OS 61, 194; Inkraftsetzung siehe LS 412.100.1.
-[^23]: LS 131.1.
-[^24]: LS 230.
-[^25]: LS 413.21.
-[^26]: LS 414.41.
-[^27]: SR 101.
+[^10]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^11]: Inkrafttreten: 1. Januar 2008.
+[^12]: LS 412.31. Heute: Lehrpersonalgesetz.
+[^13]: Eingefügt durch G vom 12. März 2007 (OS 63, 474; ABl 2006, 1). In Kraft seit 16. August 2008.
+[^14]: Fassung gemäss G über die Ablösung der Leistungen der Invalidenversicherung an die Sonderpädagogik vom 1. Oktober 2007 (OS 62, 565; ABl 2007, 835). In Kraft seit 1. Januar 2008.
+[^15]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^16]: LS 175.2.
+[^17]: LS 412.32.
+[^18]: LS 412.321.
+[^19]: LS 412.311. Heute: Lehrpersonalverordnung.
+[^20]: LS 412.100.2.
+[^21]: Inkrafttreten: 15. August 2010.
+[^22]: LS 412.11.
+[^23]: Inkrafttreten: 31. Dezember 2007.
+[^24]: Text siehe OS 61, 194; Inkraftsetzung siehe LS 412.100.1.
+[^25]: LS 131.1.
+[^26]: LS 230.
+[^27]: LS 413.21.
+[^28]: LS 414.41.
+[^29]: SR 101.
