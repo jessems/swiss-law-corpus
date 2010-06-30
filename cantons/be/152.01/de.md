@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/128409/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/128412/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -387,11 +387,11 @@ Die Volkswirtschaftsdirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Geb
 Entwicklung, des Arbeitsmarktes, der wirtschaftlichen Landesversorgung, der Landwirtschaft, des
 Veterinärwesens sowie der Forstwirtschaft, des Naturschutzes, der Fischerei, der Jagd und in weiteren
 Umweltbereichen.
-Art. 28 [Fassung vom 5. 6. 2005]
+Art. 28 [Fassung vom 2. 9. 2009]
 Gesundheits- und Fürsorgedirektion
 Die Gesundheits- und Fürsorgedirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet der
-Gesundheit und Sozialhilfe, der Heilmittel-, Betäubungsmittel-, Lebensmittel- und Giftgesetzgebung sowie
-in Umweltbereichen.
+Gesundheit und Sozialhilfe, der Opferhilfe, der Heilmittel-, Betäubungsmittel-, Lebensmittel- und
+Giftgesetzgebung sowie in Umweltbereichen.
 Art. 29 [Fassung vom 31. 3. 2008]
 Justiz-, Gemeinde- und Kirchendirektion
 Die Justiz-, Gemeinde- und Kirchendirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet der
@@ -1875,5 +1875,7 @@ BAG 09–98, in Kraft am 1. 11. 2009
 am 1. 1. 2010
 11.8.2009 GRB
 BAG 09–79, in Kraft am 1. 1. 2010
+2.9.2009 EG
+zum Bundesgesetz über die Hilfe an Opfer von Straftaten, BAG 10–43 (Art. 16), in Kraft am 1. 7. 2010
 13.10.2009 GRB
 BAG 09–107, in Kraft am 1. 1. 2010
