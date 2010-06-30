@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordonnance du 24 octobre 2007 relative à l'admission, au séjour et à l'exercice d'une activité lucrative (OASA)"
 short: "OASA"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20100101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’une activité lucrative
 142.201
 
 (OASA)
-du 24 octobre 2007 (Etat le 1er janvier 2010)
+du 24 octobre 2007 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -2434,13 +2434,13 @@ Admission, séjour et exercice d’une activité lucrative
 Annexe 147
 (art. 19)
 
-Nombres maximums pour les autorisations de séjour
+Nombres maximums d’autorisations pour des séjours
 de courte durée
-1. Le nombre maximum d’autorisations de séjours de courte durée permettant
-d’exercer une activité lucrative est fixé à 3500 au total:
+1. Le nombre maximum d’autorisations pour des séjours de courte durée permettant
+d’exercer une activité lucrative est fixé à 3500, réparti comme suit:
 a.
 
-Nombres maximums pour les cantons: 1750
+nombres maximums pour les cantons: 1750;
 Zurich
 Berne
 Lucerne
@@ -2499,37 +2499,112 @@ Jura
 116
 15
 
-Nombre maximum pour la Confédération: 1750
+nombre maximum pour la Confédération: 1750.
 
-2. Les nombres maximums sont valables du 1er janvier au 31 décembre 2010.
-3. S’ils ne sont pas encore épuisés, les nombres maximums libérés conformément à
-la modification du 12 décembre 200848 de l’ordonnance du 24 octobre 2007 relative
-à l’admission, au séjour et à l’exercice d’une activité lucrative peuvent être utilisés
-ultérieurement. Ils seront imputés sur le nombre maximum de la Confédération
+2. Les nombres maximums sont valables pour la période allant du 1er janvier au
+31 décembre 2010.
+3. S’ils ne sont pas épuisés, les nombres maximums libérés conformément à la
+modification du 12 décembre 200848 de l’ordonnance du 24 octobre 2007 relative à
+l’admission, au séjour et à l’exercice d’une activité lucrative peuvent être utilisés
+ultérieurement. Ils sont imputés sur le nombre maximum pour la Confédération
 (ch. 1, let. b).
+4. Le nombre maximum d’autorisations pour des séjours de courte durée permettant
+d’exercer une activité lucrative est augmenté de 4500 unités à partir du 1er juillet
+2010, réparti comme suit:
+a.
+
+unités supplémentaires pour les cantons: 2250;
+Zurich
+Berne
 
 47
 48
 
-Nouvelle teneur selon le ch. II de l’O du 4 déc. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6413).
+454
+283
+
+Schaffhouse
+Appenzell Rh.-Ext.
+
+22
+13
+
+Nouvelle teneur selon le ch. I de l’O du 28 avril 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 2203).
 RO 2008 6273
 
 35
 
 142.201
 
+Lucerne
+Uri
+Schwyz
+Obwald
+Nidwald
+Glaris
+Zoug
+Fribourg
+Soleure
+Bâle-Ville
+Bâle-Campagne
+b.
+
+36
+
 Droit de cité. Etablissement. Séjour
+
+99
+8
+32
+9
+10
+10
+41
+58
+67
+94
+71
+
+Appenzell Rh.-Int.
+Saint-Gall
+Grisons
+Argovie
+Thurgovie
+Tessin
+Vaud
+Valais
+Neuchâtel
+Genève
+Jura
+
+unités supplémentaires pour la Confédération: 2250.
+
+4
+138
+57
+153
+58
+101
+177
+73
+50
+149
+19
+
+142.201
+
+Admission, séjour et exercice d’une activité lucrative
 
 Annexe 249
 (art. 20)
 
-Nombres maximums pour les autorisations de séjour
+Nombre maximum d’autorisations de séjour
 1. Le nombre maximum d’autorisations de séjour permettant d’exercer une activité
-lucrative est fixé à 2000 au total:
+lucrative est fixé à 2000, réparti comme suit:
 a.
 
-Nombres maximums pour les cantons: 1000
+nombres maximums pour les cantons: 1000;
 Zurich
 Berne
 Lucerne
@@ -2588,23 +2663,98 @@ Jura
 67
 8
 
-Nombre maximum pour la Confédération: 1000
+nombre maximum pour la Confédération: 1000.
 
-2. Les nombres maximums sont valables du 1er janvier au 31 décembre 2010.
-3. S’ils ne sont pas encore épuisés, les nombres maximums libérés conformément à
-la modification du 12 décembre 200850 de l’ordonnance du 24 octobre 2007 relative
-à l’admission, au séjour et à l’exercice d’une activité lucrative pourront être utilisés
-ultérieurement. Ils seront imputés sur le nombre maximum de la Confédération
+2. Les nombres maximums sont valables pour la période allant du 1er janvier au
+31 décembre 2010.
+3. S’ils ne sont pas épuisés, les nombres maximums libérés conformément à la
+modification du 12 décembre 200850 de l’ordonnance du 24 octobre 2007 relative à
+l’admission, au séjour et à l’exercice d’une activité lucrative peuvent être utilisés
+ultérieurement. Ils sont imputés sur le nombre maximum pour la Confédération
 (ch. 1, let. b).
+4. Le nombre maximum d’autorisations de séjour permettant d’exercer une activité
+lucrative est augmenté de 1000 unités à partir du 1er juillet 2010, réparties comme
+suit:
+a.
+
+unités supplémentaires pour les cantons: 500;
+Zurich
+Berne
 
 49
 50
 
-36
+101
+63
 
-Nouvelle teneur selon le ch. II de l’O du 4 déc. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6413).
+Schaffhouse
+Appenzell Rh.-Ext.
+
+5
+3
+
+Nouvelle teneur selon le ch. I de l’O du 28 avril 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 2203).
 RO 2008 6273
+
+37
+
+142.201
+
+Lucerne
+Uri
+Schwyz
+Obwald
+Nidwald
+Glaris
+Zoug
+Fribourg
+Soleure
+Bâle-Ville
+Bâle-Campagne
+b.
+
+38
+
+Droit de cité. Etablissement. Séjour
+
+22
+2
+7
+2
+2
+2
+9
+13
+15
+21
+16
+
+Appenzell Rh.-Int.
+Saint-Gall
+Grisons
+Argovie
+Thurgovie
+Tessin
+Vaud
+Valais
+Neuchâtel
+Genève
+Jura
+
+unités supplémentaires pour la Confédération: 500.
+
+1
+31
+13
+34
+13
+22
+39
+16
+11
+33
+4
 
 Admission, séjour et exercice d’une activité lucrative
 
@@ -2663,10 +2813,10 @@ RS 0.362.32
 RS 0.362.33
 RS 0.362.311; pas encore publié.
 
-37
+39
 
 142.201
 
-38
+40
 
 Droit de cité. Etablissement. Séjour
