@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/77164/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/77165/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15469"
 format: "pdf"
 ---
@@ -552,10 +552,11 @@ Schutz vor dem Passivrauchen
 a) Grundsatz
 Art. 52quater.68
 1 Das Rauchen ist in allgemein zugänglichen, geschlossenen Räumen
-verboten, ausgenommen in Rauchzimmern.
-2 Räume gelten als allgemein zugänglich, wenn sie nicht nur einem
-bestimmten, eng umgrenzten Personenkreis offenstehen. Als allgemein
-zugänglich gelten insbesondere:
+verboten, ausgenommen in Rauchzimmern. Räume gelten als allgemein
+zugänglich, wenn sie nicht nur einem bestimmten, eng umgrenzten
+Personenkreis offenstehen.
+2
+Als allgemein zugänglich gelten insbesondere:
 a) Gebäude der öffentlichen Verwaltung;
 b) Spitäler und andere Gesundheitseinrichtungen;
 c) Kinder- und Jugendheime, Behinderteneinrichtungen sowie Betagten- und
@@ -564,69 +565,55 @@ d) Schulen und andere Bildungseinrichtungen;
 e) Museen, Theater und Kinos;
 f) Sportstätten;
 g) Geschäfte und Einkaufszentren;
-h) gastgewerbliche Betriebe.
-3 Rauchzimmer sind Räume, die von anderen Räumen des Gebäudes und
-deren Belüftung und Entlüftung getrennt und als solche gekennzeichnet sind
-sowie keinem anderen Zweck dienen.
-b) gastgewerblich genutzte Räume
-Art. 52quinquies. 69
-1 In gastgewerblichen Betrieben sind Rauchzimmer auf höchstens einem
-Drittel der Schankfläche in geschlossenen Räumen zulässig, wenn:
-a) für diese Räume ein Patent für einen Betrieb nach dem
-Gastwirtschaftsgesetz vom 26. November 199570 erteilt wurde;
-b) für angrenzende, allgemein zugängliche Räume der Schutz vor
-Passivrauchen gewährleistet ist, insbesondere wenn der Zugang über
-gastgewerblich genutzte Räume erfolgt.
-2 Gastgewerbliche Betriebe können auf Bewilligung der politischen
-Gemeinde hin als Raucherbetriebe geführt werden. Die Bewilligung wird
-erteilt, wenn die Betreiberin oder der Betreiber den Nachweis erbringt, dass
-eine Trennung von Raucher- und Nichtraucherräumen nicht möglich oder
-unzumutbar ist und die Voraussetzungen nach Abs. 1 Bst. a und b erfüllt sind.
+h) gastgewerbliche Betriebe, einschliesslich Bars, Diskotheken, Kantinen und
+Besenbeizen;
+i) Messe- und Ausstellungsräume;
+j) Festzelte und Festwirtschaften.
 3
-Raucherbetriebe sind als solche zu kennzeichnen.
-4 Liegt das Patent für einen Anlass nach dem Gastwirtschaftsgesetz vom
-26. November 1995 71 vor, kann die politische Gemeinde eine Ausnahme vom
-Verbot bewilligen, wenn keine Räume nach Art. 52quater Abs. 2 Bst. a bis g
-dieses Gesetzes betroffen sind.
-Vorschriften der Regierung72
-
+Rauchzimmer sind unbediente Räume, die von anderen Räumen des
+Gebäudes und deren Belüftung und Entlüftung getrennt und als solche
+gekennzeichnet sind sowie keinem anderen Zweck dienen.
+Art. 52quinquies. 69
+Vorschriften der Regierung70
 Art. 53.
-1 Die Regierung 73 erlässt durch Verordnung die zur Verhütung von
+1 Die Regierung 71 erlässt durch Verordnung die zur Verhütung von
 Gesundheitsschädigungen erforderlichen gesundheitspolizeilichen
 Vorschriften, insbesondere über:
 a) Unterhalt und Benützung allgemein zugänglicher Einrichtungen;
 b) die Ausübung von Gewerben.
 Schutz vor Schall und Laser
-Art. 53bis.74
+Art. 53bis.72
 1
 Die politische Gemeinde vollzieht die Bundesgesetzgebung über den Schutz
 des Publikums von Veranstaltungen vor gesundheitsgefährdenden
-Schalleinwirkungen und Laserstrahlen.75
+Schalleinwirkungen und Laserstrahlen.73
 Örtliche Vorkehren
 Art. 54.
+
 1 Die politische Gemeinde trifft durch Reglement die in ihrem Bereich
+
 notwendigen Vorkehren gegen Gesundheitsschädigungen.
 
-5. Heilmittel76
+5. Heilmittel74
 Vollzug
-Art. 54bis.77
+Art. 54bis.75
 1
-Die eidgenössische Heilmittelgesetzgebung 78 wird vollzogen durch:
+Die eidgenössische Heilmittelgesetzgebung 76 wird vollzogen durch:
 a) die Kantonsapotheke;
 b) das Amt für Gesundheits- und Verbraucherschutz, soweit dies die
-eidgenössische Heilmittelgesetzgebung vorsieht79.
+eidgenössische Heilmittelgesetzgebung vorsieht77.
 2 Das zuständige Departement kann Vollzugsaufgaben regionalen oder
 anderen kantonalen Inspektoraten übertragen.
 Verordnungsrecht
-Art. 54ter.80
+Art. 54ter.78
 1 Die Regierung regelt durch Verordnung den Vollzug der eidgenössischen
-Heilmittelgesetzgebung81, namentlich:
-a) Abgabe von Arzneimitteln im Detailhandel 82;
-b) Abgabe und Anwendung bei der Berufsausübung 83;
-c) Abgabe von Tierarzneimitteln 84;
-d) Herstellung von Arzneimitteln in kleinen Mengen 85;
-e) Lagerung von Blut und Blutprodukten 86;
-f) klinische Versuche mit Heilmitteln 87.
+Heilmittelgesetzgebung79, namentlich:
+a) Abgabe von Arzneimitteln im Detailhandel 80;
+b) Abgabe und Anwendung bei der Berufsausübung 81;
+c) Abgabe von Tierarzneimitteln 82;
+d) Herstellung von Arzneimitteln in kleinen Mengen 83;
+e) Lagerung von Blut und Blutprodukten 84;
+f) klinische Versuche mit Heilmitteln 85.
 2
 Zum Detailhandel gehören:
 1. öffentliche Apotheken;
@@ -641,16 +628,16 @@ Heimbewohner;
 Arzneimittelsicherheit und -versorgung bauliche und betriebliche
 Anforderungen für Detailhandelsbetriebe festlegen.
 
-6. Anbau von Hanf88
+6. Anbau von Hanf86
 Meldepflicht
-Art. 54quater.89
+Art. 54quater.87
 1 Der Anbau von Hanf ist meldepflichtig. Ausgenommen sind Anpflanzungen
 von weniger als zehn Pflanzen.
 2
 Die Meldung ist der zuständigen Behörde vor der Aussaat oder Aufzucht zu
 erstatten.
 Kontrollbefugnisse und Massnahmen
-Art. 54quinquies. 90
+Art. 54quinquies. 88
 1
 Die Kontrollorgane können jederzeit und ohne Voranmeldung Proben
 erheben sowie in Bestell- und Lieferscheine, Buchhaltungen, Anbau- und
@@ -659,17 +646,14 @@ Hanfanbau stehen, Einsicht nehmen.
 2
 Unabhängig von einem Strafverfahren nach Art. 55 Bst. d dieses Erlasses
 oder wegen Verstössen gegen das eidgenössische Betäubungsmittelgesetz
-vom 3. Oktober 195191 kann die zuständige Behörde den angepflanzten Hanf
-
+vom 3. Oktober 195189 kann die zuständige Behörde den angepflanzten Hanf
 bei einer Verletzung der Meldepflicht:
 a) beschlagnahmen;
 b) vernichten, wenn keine oder keine sofortige gesetzeskonforme Verwertung
 möglich ist.
-
 Verordnungsrecht
-Art. 54sexies.92
-1
-Die Regierung regelt durch Verordnung:
+Art. 54sexies.90
+1 Die Regierung regelt durch Verordnung:
 a) die für Meldungen, Kontrollen und Massnahmen zuständigen Behörden;
 b) den Inhalt der Meldung. Diese umfasst namentlich Sorte der Pflanze,
 Herkunft des Saatguts, zu erwartender THC-Gehalt, Ort und Grösse der
@@ -680,8 +664,9 @@ zuständigen Behörden und den Strafverfolgungsbehörden.
 
 IV. Schlussbestimmungen
 Strafbestimmungen
-Art. 55.93
-1 Mit Busse wird bestraft:
+Art. 55.91
+1
+Mit Busse wird bestraft:
 a) wer ohne behördliche Bewilligung einen medizinischen Beruf, einen
 anderen Beruf der Gesundheitspflege oder eine Heiltätigkeit ausübt;
 b) wer sich dafür empfiehlt;
@@ -690,8 +675,7 @@ d) wer sonstwie den gesundheitspolizeilichen Vorschriften dieses Gesetzes
 oder der gestützt darauf erlassenen Verordnung zuwiderhandelt.
 Beschlagnahme
 Art. 56.
-1
-Das zuständige Departement94 kann bei Gefahr für die öffentliche
+1 Das zuständige Departement92 kann bei Gefahr für die öffentliche
 Gesundheit beschlagnahmen:
 a) Einrichtungen oder Geräte, die einer verbotenen Tätigkeit dienen oder
 gedient haben;
@@ -701,38 +685,37 @@ Abgabe bestimmt sind.
 dauernden Gefahr zu rechnen, so verfügt es die Verwertung oder die
 Vernichtung. Der Eigentümer erhält den Verwertungserlös nach Abzug der
 Kosten.
-3
-Die Gesetzgebung über die Strafrechtspflege 95 bleibt vorbehalten.
+3 Die Gesetzgebung über die Strafrechtspflege 93 bleibt vorbehalten.
 Aufhebung bisherigen Rechts
 Art. 57.
-1 Es werden aufgehoben:
-a) das Gesetz über das Sanitätswesen vom 1. Januar 1894 96;
+1
+Es werden aufgehoben:
+a) das Gesetz über das Sanitätswesen vom 1. Januar 1894 94;
 b) das Nachtragsgesetz zum Gesetz über das Sanitätswesen vom 27.
-Dezember 192697;
-c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886 98;
+Dezember 192695;
+c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886 96;
 d) der Grossratsbeschluss betreffend Einteilung der Physikatsbezirke vom 14.
-Mai 194599.
+Mai 194597.
 Änderung bisherigen Rechts
 a) Erziehungsgesetz
-Art. 58. 100
+Art. 58. 98
 1
 
 b) Gesetz über die Staatsbeiträge an die Gemeindekrankenhäuser
 Art. 59.
-101
+99
 
 c) Gesetz über die Verwaltungsrechtspflege
 Art. 60.
-102
+100
 
 Übergangsbestimmungen
 a) Privatapotheken
 Art. 61.
-1 Ärzte und Zahnärzte, die eine Privatapotheke geführt haben und sie gemäss
+1
+Ärzte und Zahnärzte, die eine Privatapotheke geführt haben und sie gemäss
 Art. 45 dieses Gesetzes weiterführen wollen, haben innert sechs Monaten
-
 nach Vollzugsbeginn dieses Gesetzes um die Bewilligung nachzusuchen.
-
 b) andere Berufe der Gesundheitspflege sowie private Einrichtungen
 Art. 62.
 1
@@ -744,14 +727,16 @@ b) eine private Einrichtung betrieben hat und sie gemäss Art. 51 dieses
 Gesetzes weiterhin betreiben will.
 Vereinbarungen und Verträge
 Art. 63.
-1 Die Regierung 103 kann im Rahmen ihrer Vollzugskompetenz mit anderen
+1 Die Regierung 101 kann im Rahmen ihrer Vollzugskompetenz mit anderen
 Kantonen und Staaten Vereinbarungen sowie mit privaten Organisationen
 Verträge abschliessen.
+
 Vollzugsbeginn
 Art. 64.
-1 Die Regierung 104 bestimmt den Vollzugsbeginn dieses Gesetzes.
+1
+Die Regierung 102 bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-Übergangsbestimmung des IX. Nachtrags vom 15. April 2008105
+Übergangsbestimmung des IX. Nachtrags vom 15. April 2008103
 II.
 Rauchzimmer müssen innert drei Jahren ab Vollzugsbeginn dieses Erlasses
 über eine von anderen Innenräumen des Gebäudes getrennte Be- und
@@ -785,7 +770,8 @@ Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
 vom 23. September 2007, nGS 43-40 (sGS 813.6); VI. Nachtrag vom
 22. Januar 2008, nGS 43-56; VIII. Nachtrag vom 22. Januar 2008, nGS 4357; IX. Nachtrag vom 15. April 2008, nGS 43-94; X. Nachtrag vom 15. April
 2008, nGS 43-95; Abschnitt II Ziff. 1 des Nachtrags zum EG zur eidg
-Lebensmittelgesetzgebung vom 28. Juli 2009, nGS 44-81 (sGS 315.1).
+Lebensmittelgesetzgebung vom 28. Juli 2009, nGS 44-81 (sGS 315.1); XI.
+Nachtrag vom 27. September 2009, nGS 45-44.
 2 ABl 1978, 747.
 3 nGS 25-61 (sGS 111.1).
 4 Gesundheit, SR 81.
@@ -797,7 +783,6 @@ Lebensmittelgesetzgebung vom 28. Juli 2009, nGS 44-81 (sGS 315.1).
 10 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
 11 Geändert durch Nachtrag zum EG zur eidgenössischen
 Lebensmittelgesetzgebung.
-
 12 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
 13 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
 14 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
@@ -813,6 +798,7 @@ Lebensmittelgesetzgebung.
 23 Geändert durch G über die Umsetzung der Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 24 Eingefügt durch Bevölkerungsschutzgesetz, sGS 421.1.
+
 25 Geändert durch BevSG.
 26 Geändert durch G über die Umsetzung der Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
@@ -870,64 +856,62 @@ Lebensmittelgesetzgebung.
 Lebensmittelgesetzgebung.
 63 Aufgehoben durch Nachtrag zum EG zur eidgenössischen
 Lebensmittelgesetzgebung.
-
 64 Geändert durch Nachtrag zum EG zur eidgenössischen
 Lebensmittelgesetzgebung.
 65 Geändert durch Nachtrag zum EG zur eidgenössischen
 Lebensmittelgesetzgebung.
 66 Fassung gemäss VI. Nachtrag.
 67 Eingefügt durch V. Nachtrag.
-68 Eingefügt durch IX. Nachtrag; in Vollzug ab 1. Oktober 2008.
-69 Eingefügt durch IX. Nachtrag; in Vollzug ab 1. Oktober 2008.
-70 sGS 553.1.
-71 sGS 553.1.
-72 Fassung gemäss IV. NG.
-73 Fassung gemäss IV. NG.
-74 Eingefügt durch VI. Nachtrag.
-75 EidgV über den Schutz des Publikums von Veranstaltungen vor
+68 Fassung gemäss XI. Nachtrag.
+69 Aufgehoben durch XI. Nachtrag.
+70 Fassung gemäss IV. NG.
+71 Fassung gemäss IV. NG.
+72 Eingefügt durch VI. Nachtrag.
+73 EidgV über den Schutz des Publikums von Veranstaltungen vor
 gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom
 28. Februar 2007, SR 814.49.
-76 Geändert durch Nachtrag zum EG zur eidgenössischen
+74 Geändert durch Nachtrag zum EG zur eidgenössischen
+
 Lebensmittelgesetzgebung.
-77 Geändert durch Nachtrag zum EG zur eidgenössischen
+75 Geändert durch Nachtrag zum EG zur eidgenössischen
 Lebensmittelgesetzgebung.
-78 SR 812.2.
-79 Art. 30 und 37 der eidg Tierarzneimittelverordnung vom 18. August
+76 SR 812.2.
+77 Art. 30 und 37 der eidg Tierarzneimittelverordnung vom 18. August
 2004, SR 812.212.27.
-80 Eingefügt durch Nachtrag zum EG zur eidgenössischen
+78 Eingefügt durch Nachtrag zum EG zur eidgenössischen
 Lebensmittelgesetzgebung.
-81 SR 812.2.
-82 Art. 30 des BG über Arzneimittel und Medizinprodukte vom
+79 SR 812.2.
+80 Art. 30 des BG über Arzneimittel und Medizinprodukte vom
 15. Dezember 2000, SR 812.21; Art. 6 der eidg
 Arzneimittelbewilligungsverordnung vom 17. Oktober 2001, SR 812.212.1.
-83 Art. 27a der eidg Arzneimittelverordnung vom 17. Oktober 2001, SR
+81 Art. 27a der eidg Arzneimittelverordnung vom 17. Oktober 2001, SR
 812.212.21.
-84 SR 812.212.27.
-85 Art. 9 Abs. 2 Bst. a, b und c des BG über Arzneimittel und
+82 SR 812.212.27.
+83 Art. 9 Abs. 2 Bst. a, b und c des BG über Arzneimittel und
 Medizinprodukte vom 15. Dezember 2000, SR 812.21.
-86 Art. 34 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom
+84 Art. 34 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom
 15. Dezember 2000, SR 812.21.
-87 Art. 57 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom
+85 Art. 57 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom
 15. Dezember 2000, SR 812.21.
+86 Eingefügt durch Nachtrag zum EG zur eidgenössischen
+Lebensmittelgesetzgebung.
+87 Eingefügt durch Nachtrag zum EG zur eidgenössischen
+Lebensmittelgesetzgebung.
 88 Eingefügt durch Nachtrag zum EG zur eidgenössischen
 Lebensmittelgesetzgebung.
-89 Eingefügt durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
+89 SR 812.121.
 90 Eingefügt durch Nachtrag zum EG zur eidgenössischen
 Lebensmittelgesetzgebung.
-91 SR 812.121.
-92 Eingefügt durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-93 Geändert durch III. Nachtrag zum StP.
-94 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-95 sGS 962.
-96 bGS 2, 3 (sGS 311.1).
-97 bGS 2, 14 (sGS 311.11).
-98 bGS 2, 55 (sGS 313.3).
-99 bGS 2, 15 (sGS 311.15).
-100 Überholt durch Art. 139 lit. a VSG, sGS 213.1.
-101 Überholt durch Abschnitt II des VIII. Nachtrags, nGS 43-57.
-102 Überholt durch V. Nachtrag zum VRP.
-103 Fassung gemäss IV. NG.
-104 Fassung gemäss IV. NG.
-105 nGS 43-94.
+91 Geändert durch III. Nachtrag zum StP.
+92 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+93 sGS 962.
+94 bGS 2, 3 (sGS 311.1).
+95 bGS 2, 14 (sGS 311.11).
+96 bGS 2, 55 (sGS 313.3).
+97 bGS 2, 15 (sGS 311.15).
+98 Überholt durch Art. 139 lit. a VSG, sGS 213.1.
+99 Überholt durch Abschnitt II des VIII. Nachtrags, nGS 43-57.
+100 Überholt durch V. Nachtrag zum VRP.
+101 Fassung gemäss IV. NG.
+102 Fassung gemäss IV. NG.
+103 nGS 43-94.
