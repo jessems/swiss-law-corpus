@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Organisationsverordnung vom 17. Februar 2010 für das Eidgenössische Finanzdepartement (OV-EFD)"
 short: "OV-EFD"
 lang: "de"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20100301-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Organisationsverordnung
-für das eidgenössische Finanzdepartement
+für das Eidgenössische Finanzdepartement
 
 172.215.1
 
 (OV-EFD)
-vom 17. Februar 2010 (Stand am 1. März 2010)
+vom 17. Februar 2010 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -100,8 +100,8 @@ führen,
 
 h.
 
-Querschnittsleistungen: die ausgewiesenen Ressourcenbedürfnisse der Bundesverwaltung in den Bereichen Finanz- und Rechnungswesen, Personal,
-Informatik und Telekommunikation sowie Bauten und Logistik wirtschaftlich, nachhaltig und qualitätsbewusst decken;
+Querschnittsleistungen: die ausgewiesenen Ressourcenbedürfnisse der Bundesverwaltung in den Bereichen Finanz- und Rechnungswesen, Personal, Informatik und Telekommunikation sowie Bauten und Logistik wirtschaftlich,
+nachhaltig und qualitätsbewusst decken;
 
 i.
 
@@ -124,8 +124,7 @@ nach den folgenden Grundsätzen:
 
 a.
 
-Es arbeitet mit der Wirtschaft, den Sozialpartnern und den Kantonen
-zusammen.
+Es arbeitet mit der Wirtschaft, den Sozialpartnern und den Kantonen zusammen.
 
 b.
 
@@ -254,14 +253,12 @@ Ziele und Funktionen
 
 a.
 
-Es wahrt in Zusammenarbeit insbesondere mit dem EDA, dem EVD (Aussenwirtschaft), der SNB und der FINMA die Interessen der Schweiz in
-internationalen Finanz-, Steuer- und Währungsangelegenheiten gegenüber
+Es wahrt in Zusammenarbeit insbesondere mit dem EDA, dem EVD (Aussenwirtschaft), der SNB und der FINMA die Interessen der Schweiz in internationalen Finanz-, Steuer- und Währungsangelegenheiten gegenüber
 dem Ausland.
 
 b.
 
-Es fördert die internationale Wettbewerbsfähigkeit und die Integrität des
-Finanzplatzes Schweiz, den Zutritt zu ausländischen Finanzmärkten und die
+Es fördert die internationale Wettbewerbsfähigkeit und die Integrität des Finanzplatzes Schweiz, den Zutritt zu ausländischen Finanzmärkten und die
 Stabilität des schweizerischen Finanzsektors.
 
 2 Zur Verfolgung seiner Ziele nimmt das SIF die folgenden Funktionen wahr:
@@ -273,8 +270,7 @@ Stabilität des schweizerischen Finanzsektors.
 
 a.
 
-Es unterstützt das EFD und den Bundesrat bei der Koordination und der
-strategischen Führung in internationalen Finanz-, Steuer- und Währungsangelegenheiten sowie in internationalen Zollangelegenheiten, soweit nicht
+Es unterstützt das EFD und den Bundesrat bei der Koordination und der strategischen Führung in internationalen Finanz-, Steuer- und Währungsangelegenheiten sowie in internationalen Zollangelegenheiten, soweit nicht
 aussenwirtschaftspolitische Fragen im Zuständigkeitsbereich des Staatssekretariates für Wirtschaft (SECO) betroffen sind.
 
 b.
@@ -283,8 +279,7 @@ Es erarbeitet die Grundlagen der internationalen Finanz-, Steuer- und Währungsa
 
 c.
 
-Es erarbeitet die Rechtserlasse im Bereich der internationalen Finanz-,
-Steuer- und Währungsangelegenheiten, der Finanzmarktregulierung und der
+Es erarbeitet die Rechtserlasse im Bereich der internationalen Finanz-, Steuer- und Währungsangelegenheiten, der Finanzmarktregulierung und der
 Amtshilfe in Steuersachen.
 SR 172.220.1
 SR 172.010.58
@@ -389,8 +384,7 @@ Sie koordiniert das Risiko- und Versicherungsmanagement des Bundes.
 
 g.
 
-Sie pflegt die Beziehungen des Bundes zur SNB, soweit nicht das SIF
-zuständig ist.
+Sie pflegt die Beziehungen des Bundes zur SNB, soweit nicht das SIF zuständig ist.
 
 Art. 9
 
@@ -466,19 +460,20 @@ b.
 Es stellt eine sparsame und wirtschaftliche Verwendung der finanziellen und
 personellen Ressourcen sicher.
 
-c.
-
-Es fördert innerhalb der Bundesverwaltung die Gleichstellung von Frau und
-Mann sowie die Mehrsprachigkeit, die angemessene Vertretung der Sprachgemeinschaften und deren Verständigung untereinander.
-
-d.
-
-Es stellt eine bedarfsgerechte und praxisnahe Aus- und Weiterbildung des
+c.8 Es fördert innerhalb der Bundesverwaltung die Gleichstellung von Frau und
+Mann.
+d.9 Es fördert innerhalb der Bundesverwaltung die Mehrsprachigkeit, die angemessene Vertretung der Sprachgemeinschaften und die Verständigung zwischen den Sprachgemeinschaften und nimmt die Aufgabe der Delegierten
+oder des Delegierten für Mehrsprachigkeit der Bundesverwaltung wahr.
+e.10 Es stellt eine bedarfsgerechte und praxisnahe Aus- und Weiterbildung des
 Personals sicher; ausgenommen ist die Fachausbildung.
-
 2 Zur Verfolgung seiner Ziele nimmt das EPA insbesondere die folgenden Funk-
 
 tionen wahr:
+
+8
+9
+10
+
 a.
 
 Es erarbeitet die Personal- und Vorsorgepolitik des Bundes, entwickelt sie
@@ -486,8 +481,7 @@ laufend weiter und setzt sie durch.
 
 b.
 
-Es entwickelt die Grundlagen und Instrumente zur Steuerung und Umsetzung der Personal- und Vorsorgepolitik in allen Personalprozessen in der
-gesamten Bundesverwaltung.
+Es entwickelt die Grundlagen und Instrumente zur Steuerung und Umsetzung der Personal- und Vorsorgepolitik in allen Personalprozessen in der gesamten Bundesverwaltung.
 
 c.
 
@@ -509,10 +503,21 @@ Es informiert die Angestellten der Bundesverwaltung in Personalangelegenheiten.
 
 g.
 
-Es koordiniert und beurteilt die personal- und die vorsorgerechtlichen
-Bestimmungen verselbstständigter Verwaltungseinheiten.
+Es koordiniert und beurteilt die personal- und die vorsorgerechtlichen Bestimmungen verselbstständigter Verwaltungseinheiten.
 
+Fassung gemäss Anhang Ziff. II 3 der Sprachenverordnung vom 4. Juni 2010, in Kraft
+seit 1. Juli 2010 (AS 2010 2653).
+Fassung gemäss Anhang Ziff. II 3 der Sprachenverordnung vom 4. Juni 2010, in Kraft
+seit 1. Juli 2010 (AS 2010 2653).
+Eingefügt durch Anhang Ziff. II 3 der Sprachenverordnung vom 4. Juni 2010, in Kraft
+seit 1. Juli 2010 (AS 2010 2653).
+
+7
+
+172.215.1
 Art. 11
+
+Bundeskanzlei und eidgenössische Departemente
 
 Besondere Bestimmungen
 
@@ -529,12 +534,6 @@ Es führt das «Dienstleistungszentrum Personal» des EFD.
 c.
 
 Es führt das Ausbildungszentrum der Bundesverwaltung.
-
-7
-
-172.215.1
-
-Bundeskanzlei und eidgenössische Departemente
 
 2 Dem EPA sind administrativ zugeordnet:
 
@@ -606,14 +605,14 @@ c.
 
 Sie erhebt den EU-Steuerrückbehalt.
 
+Organisationsverordnung für das EFD
+
 d.
+
+172.215.1
 
 Sie erstellt die schweizerische Steuerstatistik und führt eine Dokumentation
 über die in- und die ausländischen Steuerordnungen.
-
-Organisationsverordnung für das EFD
-
-172.215.1
 
 6. Abschnitt: Eidgenössische Zollverwaltung
 Art. 14
@@ -629,14 +628,11 @@ Aufgaben erforderlichen Einnahmen.
 
 b.
 
-Sie bewirtschaftet den Warenverkehr an der Grenze mit einfachen und kostengünstigen Verfahren und beachtet dabei von der Schweiz anerkannte
-internationale Standards zu den Warenflüssen.
+Sie bewirtschaftet den Warenverkehr an der Grenze mit einfachen und kostengünstigen Verfahren und beachtet dabei von der Schweiz anerkannte internationale Standards zu den Warenflüssen.
 
 c.
 
-Sie verhütet und bekämpft illegale Handlungen im Grenzraum und trägt
-damit zur inneren Sicherheit des Landes und zum Schutz der Bevölkerung
-bei.
+Sie verhütet und bekämpft illegale Handlungen im Grenzraum und trägt damit zur inneren Sicherheit des Landes und zum Schutz der Bevölkerung bei.
 
 2 Zur Verfolgung ihrer Ziele nimmt die EZV insbesondere die folgenden Funktionen
 
@@ -678,8 +674,7 @@ a.
 
 Sie handelt in Absprache mit dem SIF und unter Einhaltung von dessen
 Vorgaben völkerrechtliche Verträge in Angelegenheiten zolltechnischer Art
-aus und vollzieht sie, soweit nicht aussenwirtschaftspolitische Fragen im
-Zuständigkeitsbereich des SECO betroffen sind.
+aus und vollzieht sie, soweit nicht aussenwirtschaftspolitische Fragen im Zuständigkeitsbereich des SECO betroffen sind.
 
 b.
 
@@ -703,9 +698,7 @@ Leistungserbringer im Bereich Informatik und Telekommunikation die folgenden
 Ziele:
 a.
 
-Es erbringt Informatik- und Telekommunikationsleistungen zur Unterstützung der Geschäftsprozesse der Leistungsbezüger und gewährleistet die
-erforderliche Sicherheit für Informatikmittel und Daten. Dabei hält es die
-Vorgaben des Informatikrates des Bundes (IRB) ein.
+Es erbringt Informatik- und Telekommunikationsleistungen zur Unterstützung der Geschäftsprozesse der Leistungsbezüger und gewährleistet die erforderliche Sicherheit für Informatikmittel und Daten. Dabei hält es die Vorgaben des Informatikrates des Bundes (IRB) ein.
 
 b.
 
@@ -738,8 +731,7 @@ Es betreibt Systeme und Anwendungen sowie entsprechende Kompetenzzentren.
 
 d.
 
-Es stellt den Betrieb von Rechenzentren für die Katastrophenvorsorge
-sicher.
+Es stellt den Betrieb von Rechenzentren für die Katastrophenvorsorge sicher.
 
 e.
 
@@ -790,7 +782,7 @@ Ziele und Funktionen
 a.
 
 Es sorgt nach Massgabe von Artikel 6 der Verordnung vom 5. Dezember
-20088 über das Immobilienmanagement und die Logistik des Bundes
+200811 über das Immobilienmanagement und die Logistik des Bundes
 (VILB) für die Unterbringung insbesondere:
 1. der Bundesverwaltung;
 2. der Bundesversammlung und der Parlamentsdienste;
@@ -808,7 +800,7 @@ Es deckt als ausschliesslicher Leistungserbringer in allen Phasen des Logistikpr
 
 wahr:
 
-8
+11
 
 a.
 
@@ -821,8 +813,7 @@ Sortimentsartikeln.
 
 c.
 
-Es vertreibt als zentrale Stelle Bundespublikationen und Drucksachen
-zuhanden der Öffentlichkeit sowie der Bundesverwaltung.
+Es vertreibt als zentrale Stelle Bundespublikationen und Drucksachen zuhanden der Öffentlichkeit sowie der Bundesverwaltung.
 
 d.
 
@@ -859,7 +850,7 @@ Es leitet das Kompetenzzentrum für das öffentliche Beschaffungswesen
 d.
 
 Es ist die Vollzugsbehörde des Bundes gemäss der Bauprodukteverordnung
-vom 27. November 20009 und führt das Sekretariat der Kommission für
+vom 27. November 200012 und führt das Sekretariat der Kommission für
 Bauprodukte.
 
 2 Es kann seine Leistungen gemäss den Vorgaben der Finanzhaushaltgesetzgebung
@@ -887,14 +878,13 @@ Trink- und Genuss- sowie zu industriellen Zwecken sicher.
 
 c.
 
-Sie leistet einen Beitrag zur Förderung der Gesundheit, insbesondere im
-Bereich des Jugendschutzes.
+Sie leistet einen Beitrag zur Förderung der Gesundheit, insbesondere im Bereich des Jugendschutzes.
 
 2 Zur Verfolgung ihrer Ziele nimmt die EAV insbesondere die folgenden Funktionen
 
 wahr:
 
-9
+12
 
 12
 
@@ -949,13 +939,13 @@ Art. 23
 1 Die FINMA ist die Aufsichtsbehörde des Bundes über den Finanzmarkt.
 2 Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten
 
-sich nach dem FINMAG10.
+sich nach dem FINMAG13.
 
 3. Abschnitt: Pensionskasse des Bundes PUBLICA
 Art. 24
 1 Die Pensionskasse des Bundes PUBLICA führt für die Arbeitgeber nach Artikel 4
 
-des PUBLICA-Gesetzes vom 20. Dezember 200611 die berufliche Vorsorge durch.
+des PUBLICA-Gesetzes vom 20. Dezember 200614 die berufliche Vorsorge durch.
 2 Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten
 
 sich nach dem PUBLICA-Gesetz.
@@ -971,8 +961,8 @@ des Bundes. Sie nimmt ihre Aufgaben im Rahmen der Gesetzgebung selbstständig
 und unabhängig wahr.
 2 Sie unterstützt durch ihre Prüfungen und Beratungen:
 
-10
-11
+13
+14
 
 a.
 
@@ -1011,7 +1001,7 @@ Art. 28
 
 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 11. Dezember 200012 für das Eidgenössische
+Die Organisationsverordnung vom 11. Dezember 200015 für das Eidgenössische
 Finanzdepartement wird aufgehoben.
 Art. 29
 
@@ -1024,7 +1014,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2010 in Kraft.
 
-12
+15
 
 14
 
@@ -1039,28 +1029,11 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
+…16
 
-1. Regierungs- und Verwaltungsorganisationsverordnung
-vom 25. November 199813
-Anhang 1 Bst. B, einzufügen zwischen Generalsekretariat und
-Eidgenössische Finanzverwaltung
-…
+16
 
-2. Bundesinformatikverordnung vom 26. September 200314
-Art. 14 Abs. 2 Bst. f und g, 3 Bst. c und d sowie 4
-…
-
-3. Zollverordnung vom 1. November 200615
-Einzufügen nach Gliederungstitel «4. Titel: Zollverwaltung» und vor Art. 222
-…
-
-13
-14
-15
-
-SR 172.010.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 172.010.58. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 631.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änd. können unter AS 2010 635 konsultiert werden.
 
 15
 
