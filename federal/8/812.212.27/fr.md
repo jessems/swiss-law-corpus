@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordonnance du 18 août 2004 sur les médicaments vétérinaires (OMédV)"
 short: "OMédv"
 lang: "fr"
-version: "2010-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20100415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20100415-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les médicaments vétérinaires
 812.212.27
 
 (OMédV)
-du 18 août 2004 (Etat le 15 avril 2010)
+du 18 août 2004 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 2, let. b, 42, al. 3, 44 et 82, al. 2, de la loi du 15 décembre 2000
@@ -758,10 +758,9 @@ qu’elles soient faciles à nettoyer.
 2 Le fabricant, son représentant sis en Suisse ou l’importateur réceptionne l’installa-
 
 tion avant sa mise en service et fournit au détenteur d’animaux de rente les instructions nécessaires à son utilisation correcte.
-3 Sont réservées les conditions de mise en circulation conformément aux disposi-
+3 Sont réservées les conditions de mise sur le marché conformément aux dispositions
 
-tions de la loi fédérale du 19 mars 1976 sur la sécurité d’installations et d’appareils
-techniques22.
+de la loi fédérale du 12 juin 2009 sur la sécurité des produits (LSPro)22.23
 
 Chapitre 3
 Devoir de diligence et devoir de communication des détenteurs
@@ -798,14 +797,16 @@ journal des traitements et d’y consigner la maladie ou la blessure dont il s�
 3 S’agissant des animaux à onglons, ces données doivent être consignées dans le
 
 document d’accompagnement au sens de l’art. 12 de l’ordonnance du 27 juin 1995
-sur les épizooties23; s’agissant des chevaux de rente, elles doivent être consignées
+sur les épizooties24; s’agissant des chevaux de rente, elles doivent être consignées
 dans le passeport du cheval, pour autant qu’un tel passeport existe. Dans les autres
 cas, l’animal doit pouvoir être identifié sans équivoque par des tiers.
-
 22
 23
+24
 
-RS 819.1
+RS 930.11
+Nouvelle teneur selon le ch. II 3 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
 RS 916.401
 
 11
@@ -823,7 +824,7 @@ alimentaires
 être utilisés comme denrées alimentaires tant que le délai d’attente du médicament
 vétérinaire utilisé n’est pas échu pour les animaux correspondants. Sont réservées les
 dispositions de l’art. 10, al. 2, de l’ordonnance du 23 novembre 2005 concernant
-l’abattage d’animaux et le contrôle des viandes24.25
+l’abattage d’animaux et le contrôle des viandes25.26
 2 Le lait produit avant l’échéance du délai d’attente peut être utilisé comme aliment
 
 pour animaux de rente. Toute utilisation de ce lait doit être consignée à titre de traitement médicamenteux pour les animaux abreuvés. Il y a lieu de respecter les
@@ -853,7 +854,7 @@ b.
 
 les médicaments vétérinaires pour lesquels un délai d’attente doit être respecté;
 
-c.26 les médicaments utilisés selon les art. 6 et 12, sauf les médicaments visés à
+c.27 les médicaments utilisés selon les art. 6 et 12, sauf les médicaments visés à
 l’art. 13, al. 5;
 d.
 
@@ -871,9 +872,9 @@ Personne habilitée à remettre des médicaments
 
 à remettre des médicaments est tenue de consigner:
 
-24
 25
 26
+27
 
 12
 
@@ -924,7 +925,7 @@ Détenteurs d’animaux de rente
 1 Il incombe au détenteur d’animaux de rente de veiller à ce que les personnes qui
 
 utilisent un médicament vétérinaire visé à l’art. 26 consignent, dans un journal des
-traitements, les données suivantes: 27
+traitements, les données suivantes: 28
 a.
 
 la date de la première et de la dernière utilisation;
@@ -964,7 +965,7 @@ le nom de la personne habilitée qui a prescrit, remis ou administré le médica
 chaque entrée à titre de stocks et chaque restitution ou destruction des médicaments
 visés à l’art. 26, les données suivantes:
 
-27
+28
 
 a.
 
@@ -998,7 +999,7 @@ Durée d’archivage
 1 Les documents visés aux art. 10, 19 et 26 à 28, ainsi que l’original et les copies de
 
 l’ordonnance pour aliments médicamenteux et prémélanges pour aliments médicamenteux, doivent être archivés pendant trois ans, mais au moins jusqu’à la fin de
-la procédure en cours. 28
+la procédure en cours. 29
 2 Sont réservées les durées d’archivage plus longues stipulées par d’autres actes légi-
 
 slatifs.
@@ -1024,12 +1025,12 @@ b.
 
 dans les commerces de détail dont l’assortiment médicamenteux est majoritairement constitué de médicaments vétérinaires;
 
-c.29 dans les exploitations enregistrées conformément à l’art. 3, al. 3, de l’ordonnance du 23 novembre 2005 sur la production primaire30.
+c.30 dans les exploitations enregistrées conformément à l’art. 3, al. 3, de l’ordonnance du 23 novembre 2005 sur la production primaire31.
 2 Ils sont notamment habilités:
 
-28
 29
 30
+31
 
 14
 
@@ -1086,7 +1087,7 @@ une directive technique la forme et le contenu des contrôles. En collaboration 
 les offices fédéraux compétents, il veille à ce que les contrôles prévus par la présente
 ordonnance soient coordonnés avec les contrôles relevant de la compétence desdits
 offices.
-Art. 3131
+Art. 3132
 
 Fréquence et délégation des inspections
 
@@ -1098,12 +1099,12 @@ dix ans au minimum.
 2 Des inspections supplémentaires sont effectuées en fonction des risques.
 3 La fréquence des inspections effectuées dans les exploitations de production pri-
 
-maire est fixée conformément à l’ordonnance du 14 novembre 2007 sur la coordination des inspections32.
+maire est fixée conformément à l’ordonnance du 14 novembre 2007 sur la coordination des inspections33.
 4 Les cantons peuvent déléguer les inspections à des services accrédités conformé-
 
-ment à la norme ISO/IEC 1702033 «Critères généraux pour le fonctionnement de
+ment à la norme ISO/IEC 1702034 «Critères généraux pour le fonctionnement de
 différents types d’organismes procédant à l’inspection» et à l’ordonnance du 17 juin
-1996 sur l’accréditation et la désignation34.
+1996 sur l’accréditation et la désignation35.
 Art. 32
 
 Obligation de collaborer
@@ -1112,11 +1113,11 @@ Obligation de collaborer
 
 les détenteurs d’animaux de rente sont tenus de prêter leur concours aux organes de
 contrôle. Ils doivent notamment:
-31
 32
 33
-
 34
+
+35
 
 Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 nov. 2007 sur la coordination des
 inspections, en vigueur depuis le 1er janv. 2008 (RO 2007 6167).
@@ -1176,7 +1177,7 @@ des plaintes pénales déposées.
 3 Les organes de contrôle peuvent transmettre à l’office vétérinaire cantonal les
 
 rapports pour saisie dans le système d’information central au sens de l’art. 65a de
-l’ordonnance du 27 juin 1995 sur les épizooties35.36
+l’ordonnance du 27 juin 1995 sur les épizooties36.37
 Art. 34
 
 Exigences auxquelles doivent satisfaire les organes de contrôle
@@ -1185,7 +1186,7 @@ Exigences auxquelles doivent satisfaire les organes de contrôle
 
 sente ordonnance doivent disposer d’un système d’assurance-qualité conforme aux
 normes internationales reconnues et être accrédités conformément à l’ordonnance du
-17 juin 1996 sur l’accréditation et la désignation37.
+17 juin 1996 sur l’accréditation et la désignation38.
 2 Les inspecteurs doivent justifier de qualifications professionnelles adéquates et
 
 d’une expérience pratique; ils doivent en outre suivre régulièrement une formation
@@ -1193,12 +1194,12 @@ continue.
 3 Les inspecteurs doivent être indépendants des exploitations qu’ils inspectent. Ils
 
 sont tenus de se récuser lorsqu’ils se trouvent dans l’un des cas prévus par l’art. 10
-de la loi fédérale du 20 décembre 1968 sur la procédure administrative38.
+de la loi fédérale du 20 décembre 1968 sur la procédure administrative39.
 
-35
 36
 37
 38
+39
 
 16
 
@@ -1252,7 +1253,7 @@ et de l’OFAG.
 4 Les données peuvent être publiées sous forme anonymisée.
 5 Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992
 
-sur la protection des données39.
+sur la protection des données40.
 
 Chapitre 6
 
@@ -1270,7 +1271,7 @@ Modification de l’annexe 2
 Le Département fédéral de l’intérieur procède régulièrement à l’adaptation de
 l’annexe 2 en fonction des connaissances techniques et scientifiques.
 
-39
+40
 
 RS 235.1
 
@@ -1283,11 +1284,11 @@ Substances thérapeutiques
 
 Dispositions transitoires
 
-1 …40
+1 …41
 2 Les organes de contrôle doivent satisfaire aux exigences fixées à l’art. 34 dans un
 
 délai de cinq ans à compter de l’entrée en vigueur de la présente ordonnance.
-3 …41
+3 …42
 4 Les prémélanges pour aliments médicamenteux dont l’information n’indique pas si
 
 le mélange est adapté au procédé de préparation prévu (art. 19, let. c) peuvent encore
@@ -1307,8 +1308,8 @@ al. 2 à 4.
 3 Les art. 9 et 18 à 21 entrent en vigueur le 1er juillet 2005.
 4 Les art. 8, al. 2, et 11, al. 2, let. c, entrent en vigueur le 1er janvier 2006.
 
-40
 41
+42
 
 18
 
@@ -1395,7 +1396,7 @@ consignée.
 
 Médicaments vétérinaires
 
-Annexe 242
+Annexe 243
 (art. 12 à 14)
 
 Liste des principes actifs en médecine vétérinaire qui,
@@ -1423,7 +1424,7 @@ K
 Tr
 V
 
-42
+43
 
 Domaine d’application
 =
@@ -2655,9 +2656,9 @@ Annexe 3
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...43
+...44
 
-43
+44
 
 Les modifications peuvent être consultées au RO 2004 4057
 
@@ -2667,7 +2668,7 @@ Les modifications peuvent être consultées au RO 2004 4057
 
 Substances thérapeutiques
 
-Annexe 444
+Annexe 445
 (art. 10a)
 
 Substances et préparations dont l’administration
@@ -2675,7 +2676,7 @@ aux animaux de rente est interdite
 Il est interdit d’administrer aux animaux de rente les substances et les préparations
 suivantes:
 
-44
+45
 
 32
 
