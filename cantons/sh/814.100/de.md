@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "814.100"
 title: "Gesetz über die Einführung des Bundesgesetzes über den Umweltschutz"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/74572/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/74573/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14775"
 format: "pdf"
 ---
@@ -40,11 +40,12 @@ vom 23. Dezember 1999 über den Schutz vor nichtionisierender
 Strahlung (NISV) 15), der Verordnung vom 25. August 1999 über
 den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV) 16), der Verordnung vom 25. August 1999 über den
 Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV) 17), der Verordnung vom 25. August 1999
-über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen (SAMV) 18), der Verordnung vom
+über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Ge18)
+fährdung durch Mikroorganismen (SAMV) , der Verordnung vom
 Amtsblatt 2007, S. 127
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 1
 
@@ -86,16 +87,15 @@ Kontrollen, Messungen und besondere Dienstleistungen, können
 die Vollzugsorgane nach Aufwand zu bemessende Gebühren erheben, sofern keine festen Ansätze vorgesehen sind.
 2
 Die Gebühren für Kontrollen und besondere Dienstleistungen des
-Amtes für Lebensmittelkontrolle und Umweltschutz (ALU) werden
-auf der Basis von Aufwandpunkten oder nach marktüblichen Kriterien erhoben, sofern keine festen Ansätze vorgesehen sind.
+34)
+Interkantonalen Labors werden auf der Basis von Aufwandpunkten oder nach marktüblichen Kriterien erhoben, sofern keine festen
+Ansätze vorgesehen sind.
 3
 Wer um ausserordentliche behördliche Emmissions- oder Immissionskontrollen ersucht, kann zur Bezahlung eines Kostenvorschusses verpflichtet werden. Ergibt die Kontrolle, dass die Anlage
 oder deren Betrieb den Vorschriften oder den Verfügungen entspricht, so können die Kosten der Gesuchstellerin oder dem Gesuchsteller überbunden werden, andernfalls der Inhaberin oder
 dem Inhaber der Anlage.
 
 Schaffhauser Rechtsbuch 1997
-
-814.100
 
 Einführungsgesetz zum USG
 
@@ -106,6 +106,8 @@ Besondere Bestimmungen
 I.
 
 Umweltverträglichkeitsprüfung
+
+814.100
 
 Art. 3
 1
@@ -144,7 +146,7 @@ Rahmen des massgeblichen Verfahrens (Art. 6 dieses Gesetzes)
 Insbesondere obliegen ihr nach Anhörung der Koordinationsstelle:
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 3
 
@@ -190,10 +192,11 @@ Katastrophenschutz
 
 Art. 8
 1
-Das ALU vollzieht die Störfallverordnung, soweit bestimmte Aufgaben nicht anderen Fachstellen und Behörden gemäss der kantonalen Katastrophen- und Nothilfegesetzgebung übertragen werden.
+Das Interkantonale Labor 34) vollzieht die Störfallverordnung, soweit bestimmte Aufgaben nicht anderen Fachstellen und Behörden
+gemäss der kantonalen Katastrophen- und Nothilfegesetzgebung
+übertragen werden.
 2
-Meldestelle im Sinne von Art. 12 Abs. 1 StFV ist die Einsatzzent25)
-rale der Polizei (§ 12 Katastrophen- und Nothilfeverordnung .
+Meldestelle im Sinne von Art. 12 Abs. 1 StFV ist die Einsatzzentrale der Polizei (§ 12 Katastrophen- und Nothilfeverordnung 25).
 3
 Die zentrale Stelle im Sinne von Art. 12 Abs. 2 StFV, welche die
 Meldung von Störfällen an die Alarmstelle des Bundes weiterleitet,
@@ -201,25 +204,28 @@ ist der Regierungsrat (Art. 9 Katastrophen- und Nothilfegesetz) 26).
 4
 Die Pflicht zur Information der Bevölkerung gemäss Art. 13 StFV
 obliegt dem Regierungsrat bzw. dem Gemeinderat bei Ereignissen,
-bei denen der Führungsstab aktiv werden muss (Art. 9 f. Katastrophen- und Nothilfegesetz). In den übrigen Fällen erfolgt die InforSchaffhauser Rechtsbuch 1997
-
-814.100
+bei denen der Führungsstab aktiv werden muss (Art. 9 f. KatastroSchaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum USG
 
-mation der Bevölkerung durch die Schaffhauser Polizei in Absprache mit dem ALU.
+814.100
+
+phen- und Nothilfegesetz). In den übrigen Fällen erfolgt die Information der Bevölkerung durch die Schaffhauser Polizei in Abspra34)
+che mit dem Interkantonalen Labor .
 5
-Die Gemeinden unterstützen das ALU im Bereich der Störfallverordnung, namentlich bei der Erfassung von Daten bei Betriebskontrollen und bei der Einsatzplanung der Wehrdienste. Sie melden
-Vorkommnisse, die für den Vollzug der Störfallverordnung von Bedeutung sein können, dem ALU.
+Die Gemeinden unterstützen das Interkantonale Labor 34) im Bereich der Störfallverordnung, namentlich bei der Erfassung von Daten bei Betriebskontrollen und bei der Einsatzplanung der Wehrdienste. Sie melden Vorkommnisse, die für den Vollzug der Störfallverordnung von Bedeutung sein können, dem Interkantonalen
+Labor 34).
 
 III.
 
 VOC-Lenkungsabgabe
 
 Art. 9
-Das ALU unterzieht die VOC-Buchhaltungen und -Bilanzen gemäss Zuständigkeit
-Art. 10 VOCV sowie die Anträge auf Abgaberückerstattung gestützt
-auf Art. 12 lit. a VOCV der Vorprüfung gemäss den Vollzugsunterlagen der eidgenössischen Oberzolldirektion und überweist die Geschäfte der eidgenössischen Oberzolldirektion zur Bearbeitung.
+34)
+unterzieht die VOC-Buchhaltungen Zuständigkeit
+Das Interkantonale Labor
+und -Bilanzen gemäss Art. 10 VOCV sowie die Anträge auf Abgaberückerstattung gestützt auf Art. 12 lit. a VOCV der Vorprüfung
+gemäss den Vollzugsunterlagen der eidgenössischen Oberzolldirektion und überweist die Geschäfte der eidgenössischen Oberzolldirektion zur Bearbeitung.
 
 IV.
 
@@ -232,23 +238,22 @@ Zuständigkeit
 Art. 10
 1
 Der Vollzug der Luftreinhalte-Verordnung obliegt im Rahmen von Zuständigkeit
-Art. 35 LRV dem Kanton. Zuständig ist das ALU, sofern dieses Ge- des Kantons
-setz oder andere Erlasse des kantonalen Rechts nichts Abweichendes festlegen.
+Art. 35 LRV dem Kanton. Zuständig ist das Interkantonale Labor 34), des Kantons
+sofern dieses Gesetz oder andere Erlasse des kantonalen Rechts
+nichts Abweichendes festlegen.
 2
 Der Vollzug der Verordnung über den Schutz vor nichtionisierender Strahlung im Bereich gewerblicher und industrieller Bauten und
-Anlagen obliegt im Rahmen von Art. 17 NISV dem Kanton. Zuständig ist das ALU, sofern dieses Gesetz oder andere Erlasse des
-kantonalen Rechts nichts Abweichendes festlegen.
+Anlagen obliegt im Rahmen von Art. 17 NISV dem Kanton. Zustän34)
+dig ist das Interkantonale Labor , sofern dieses Gesetz oder andere Erlasse des kantonalen Rechts nichts Abweichendes festlegen.
 Art. 11
-Zuständigkeit
 Die Gemeinden sind zuständig für:
-der Gemeinden
-a) Feuerungsanlagen für Heizöl „Extra leicht“ und für Gasbrennstoffe gemäss Anhang 3 und 4 LRV bis 350 kW Feuerungswärmeleistung;
-b) Holzfeuerungen, sofern ausschliesslich naturbelassenes Holz
-gemäss Anhang 5 Ziff. 3 Abs. 1 lit. a und b LRV verbrannt wird,
-bis 70 kW Feuerungswärmeleistung, und Cheminées;
+
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+Zuständigkeit
+der Gemeinden
+
+1/2011
 
 5
 
@@ -256,6 +261,10 @@ Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum USG
 
+a) Feuerungsanlagen für Heizöl „Extra leicht“ und für Gasbrennstoffe gemäss Anhang 3 und 4 LRV bis 350 kW Feuerungswärmeleistung;
+b) Holzfeuerungen, sofern ausschliesslich naturbelassenes Holz
+gemäss Anhang 5 Ziff. 3 Abs. 1 lit. a und b LRV verbrannt wird,
+bis 70 kW Feuerungswärmeleistung, und Cheminées;
 c) Kohlefeuerungen bis 70 kW Feuerungswärmeleistung gemäss
 Anhang 3 LRV;
 d) Kamine für Anlagen gemäss lit. a bis c;
@@ -277,16 +286,15 @@ Massnahmen
 bei
 Umgehungsleitungen
 
-Feuerungskontrolle
-
 6
 
 Kontrolle und Vollzugsmassnahmen
 
 Art. 12
 1
-Das ALU kann Anordnungen für Eingaben, Messungen und Kontrollen treffen und die Verwendung bestimmter Messmethoden und
-Messgeräte vorschreiben.
+Das Interkantonale Labor 34) kann Anordnungen für Eingaben,
+Messungen und Kontrollen treffen und die Verwendung bestimmter
+Messmethoden und Messgeräte vorschreiben.
 2
 Die Vollzugsbehörden kontrollieren stationäre Anlagen nach Art.
 12 bis 15 und 29 LRV.
@@ -301,19 +309,23 @@ Art. 14
 1
 Wer eine Umgehungsleitung im Sinne von Art. 16 LRV verwendet,
 hat vor ihrem Einbau ein Gesuch zu stellen und vor dem Gebrauch
-die Zustimmung des ALU einzuholen.
+die Zustimmung des Interkantonalen Labors 34) einzuholen.
 2
-Das ALU verfügt die notwendigen Schutzmassnahmen.
-Art. 15
-1
-Die Gemeinden bestimmen für die Durchführung der Feuerungskontrolle eine Feuerungskontrolleurin oder einen Feuerungskontrolleur.
-2
-Das ALU koordiniert die Feuerungskontrolle und erlässt die notwendigen Weisungen.
+Das Interkantonale Labor 34) verfügt die notwendigen Schutzmassnahmen.
+
 Schaffhauser Rechtsbuch 1997
+
+Einführungsgesetz zum USG
 
 814.100
 
-Einführungsgesetz zum USG
+Art. 15
+1
+Die Gemeinden bestimmen für die Durchführung der Feuerungs- Feuerungskontrolle eine Feuerungskontrolleurin oder einen Feuerungskontrol- kontrolle
+leur.
+2
+Das Interkantonale Labor 34) koordiniert die Feuerungskontrolle
+und erlässt die notwendigen Weisungen.
 
 V.
 
@@ -349,21 +361,22 @@ tung, insbesondere durch Ozon oder Feinstaub, kann der Regie- zur
 der
 rungsrat in Absprache mit den Nachbarkantonen vorübergehende, Luftbelastung
 auf ein Gesamtkonzept abgestützte Massnahmen anordnen.
-Art. 19a 31)
-Der Regierungsrat ist zuständig für den Abschluss von Programm- Programmbeziehungsweise Leistungsvereinbarungen im Sinne von Art. 50 beziehungsweise
-Abs. 1 lit. b USG.
-Leistungsvereinbarungen
-mit dem Bund
-
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 7
 
 814.100
 
+Programmbeziehungsweise
+Leistungsvereinbarungen
+mit dem Bund
+
 Einführungsgesetz zum USG
+Art. 19a 31)
+Der Regierungsrat ist zuständig für den Abschluss von Programmbeziehungsweise Leistungsvereinbarungen im Sinne von Art. 50
+Abs. 1 lit. b USG.
 
 VI.
 
@@ -385,8 +398,8 @@ Die Gemeinden erteilen die Bewilligung für den Einsatz von
 Schallverstärkeranlagen gemäss Art. 3 bis 7 und 10 bis 12 der
 Schall- und Laserverordnung.
 2
-Das ALU erteilt die Bewilligung für den Einsatz von Laseranlagen
-gemäss Art. 8 und 9 und 10 bis 12 der Schall- und Laserverordnung.
+Das Interkantonale Labor 34) erteilt die Bewilligung für den Einsatz
+von Laseranlagen gemäss Art. 8 und 9 und 10 bis 12 der Schallund Laserverordnung.
 Art. 21
 Lichtemissionen müssen im Sinne der Vorsorge so weit begrenzt
 werden, als dies technisch und betrieblich möglich und wirtschaftlich tragbar ist, mindestens aber so, dass sie für Mensch und Umwelt weder schädlich noch lästig werden.
@@ -412,20 +425,19 @@ Der Kanton ist insbesondere zuständig für die Planung der Abfallentsorgung (Ar
 3
 Die Gemeinden vollziehen das eidgenössische Abfallrecht, soweit
 nicht nach Bundesrecht, nach diesem Gesetz oder nach anderen
+
+Schaffhauser Rechtsbuch 1997
+
+Einführungsgesetz zum USG
+
+814.100
+
 Erlassen des kantonalen Rechts der Vollzug einer kantonalen Behörde zugewiesen ist.
 4
 Die Gemeinden sind insbesondere zuständig für die vorschriftsgemässe Entsorgung der Abfälle, welche die öffentliche Hand zu
 übernehmen hat (Art. 31b Abs. 1 USG). Die Gemeinden regeln das
 Sammelwesen und die Behandlung der Abfälle, die getrennte
-Sammlung der Abfälle sowie die Erhebung grundsätzlich kostende-
-
-Schaffhauser Rechtsbuch 1997
-
-814.100
-
-Einführungsgesetz zum USG
-
-ckender und verursachergerechter Gebühren in einer Abfallverordnung.
+Sammlung der Abfälle sowie die Erhebung grundsätzlich kostendeckender und verursachergerechter Gebühren in einer Abfallverordnung.
 
 2.
 
@@ -457,23 +469,16 @@ TVA) richtet sich nach Art. 66 des Baugesetzes 28). Leitverfahren der
 Bewilligungsfür die im Zusammenhang mit dem Anlagenbau erforderlichen Be- verfahren
 willigungen ist das Planungsverfahren bzw. das Baubewilligungsverfahren, für die Betriebsbewilligung dagegen das abfallrechtliche
 bzw. subsidiär das arbeitsgesetzliche Bewilligungsverfahren.
-Art. 25
-Das Baudepartement erteilt die Errichtungsbewilligung (Art. 25 Deponien
-TVA). Das ALU ist für die Betriebsbewilligung (Art. 27 TVA) und für
-die Überwachung (Art. 28 ff. TVA) der Deponien zuständig. Beide
-Behörden arbeiten mit den anderen Fachstellen zusammen.
-2
-Die gemäss Abfallplanung bestehenden Deponien werden im
-Richtplan aufgeführt.
-1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 9
 
 814.100
+
+Deponien
 
 Zwischenlager
 
@@ -482,69 +487,76 @@ Grüngutverwertungsanlagen
 
 Einführungsgesetz zum USG
 
+Art. 25
+1
+Das Baudepartement erteilt die Errichtungsbewilligung (Art. 25
+TVA). Das Interkantonale Labor 34) ist für die Betriebsbewilligung
+(Art. 27 TVA) und für die Überwachung (Art. 28 ff. TVA) der Deponien zuständig. Beide Behörden arbeiten mit den anderen Fachstellen zusammen.
+2
+Die gemäss Abfallplanung bestehenden Deponien werden im
+Richtplan aufgeführt.
 Art. 26
 Die Voraussetzungen für Bau und Betrieb von Zwischenlagern gemäss Art. 37 TVA sind im Rahmen des Planungsverfahrens bzw.
-des Baubewilligungsverfahrens zu prüfen. Das ALU stellt dazu in
-Zusammenarbeit mit den betroffenen Fachstellen die erforderlichen
-Anträge und überwacht die Zwischenlager.
+des Baubewilligungsverfahrens zu prüfen. Das Interkantonale La34)
+bor stellt dazu in Zusammenarbeit mit den betroffenen Fachstellen die erforderlichen Anträge und überwacht die Zwischenlager.
 Art. 27
-1
 Die Voraussetzungen für den Bau und Betrieb von Verbrennungsanlagen (Art. 38 ff. TVA) und von Grüngutverwertungsanlagen (Art. 43 und 44 TVA) sind im Planungsverfahren bzw. im Baubewilligungsverfahren sowie im arbeitsgesetzlichen Bewilligungsverfahren zu prüfen.
 2
-Das ALU stellt dazu in Zusammenarbeit mit den betroffenen
-Fachstellen die erforderlichen Anträge und überwacht die Anlagen
-(Art. 42 und 45 TVA) sowie die Abgabe bzw. Verwertung von
-Schlacke (Art. 13 und 39 TVA).
+Das Interkantonale Labor 34) stellt dazu in Zusammenarbeit mit
+den betroffenen Fachstellen die erforderlichen Anträge und überwacht die Anlagen (Art. 42 und 45 TVA) sowie die Abgabe bzw.
+Verwertung von Schlacke (Art. 13 und 39 TVA).
 3
 Betreiberinnen oder Betreiber von Abfallanlagen haben den
 Nachweis zu erbringen, dass sie gegen Störfälle und erhebliche
 Umweltgefährdungen ausreichend versichert sind bzw. über genügende Rückstellungen verfügen.
+1
 
 VIII. Elektrische und elektronische Geräte
 
 Zuständigkeit
 
+10
+
 Art. 28
-Das ALU erteilt Bewilligungen für Betriebe, die elektrische oder elektronische Geräte gemäss Art. 7 VREG zur Entsorgung entgegennehmen.
+Das Interkantonale Labor 34) erteilt Bewilligungen für Betriebe, die
+elektrische oder elektronische Geräte gemäss Art. 7 VREG zur Entsorgung entgegennehmen.
+
+Schaffhauser Rechtsbuch 1997
+
+Einführungsgesetz zum USG
 
 IX.
 
-Zuständigkeit
-
-10
+814.100
 
 Getränkeverpackungen
 
 Art. 29
 1
-Das ALU prüft die Kennzeichnung der Getränkeverpackungen
-gemäss Art. 4 VGV im Rahmen der üblichen Lebensmittelkontrolle.
+Das Interkantonale Labor 34) prüft die Kennzeichnung der Geträn- Zuständigkeit
+keverpackungen gemäss Art. 4 VGV im Rahmen der üblichen Lebensmittelkontrolle.
 2
-Der Eichmeister meldet die im Rahmen seiner Tätigkeiten festgestellten Mängel dem ALU.
-
-Schaffhauser Rechtsbuch 1997
-
-814.100
-
-Einführungsgesetz zum USG
+Der Eichmeister meldet die im Rahmen seiner Tätigkeiten festge34)
+stellten Mängel dem Interkantonalen Labor .
 
 X.
 
 Umgang mit belasteten Standorten
 
 Art. 30
-Das ALU ist zuständig für den Vollzug der Altlasten-Verordnung Zuständigkeit
-sowie die Unterstützung des Bundesamtes beim Vollzug der Verordnung über die Abgabe zur Sanierung von Altlasten.
+34)
+ist zuständig für den Vollzug der Alt- Zuständigkeit
+Das Interkantonale Labor
+lasten-Verordnung sowie die Unterstützung des Bundesamtes beim
+Vollzug der Verordnung über die Abgabe zur Sanierung von Altlasten.
 Art. 31
 1
 Wer auf einer Parzelle, bei der Anzeichen oder Hinweise auf Ver- Vorgehen bei
 unreinigungen vorliegen, wesentliche Mengen von Material aushe- Aushubmaterial
-ben und an einem anderen Ort lagern will, muss das Aushubmaterial vorgängig auf Schadstoffe untersuchen und dem ALU ein entsprechendes Untersuchungsprogramm vorlegen.
+ben und an einem anderen Ort lagern will, muss das Aushubmaterial vorgängig auf Schadstoffe untersuchen und dem Interkantonalen Labor 34) ein entsprechendes Untersuchungsprogramm vorlegen.
 2
-Das ALU beurteilt die Ergebnisse und trifft die notwendigen
-Massnahmen. Es holt vorgängig Vorschläge zur Behandlung oder
-Ablagerung des Aushubmaterials von der Grundeigentümerin oder
-vom Grundeigentümer ein.
+Das Interkantonale Labor 34) beurteilt die Ergebnisse und trifft die
+notwendigen Massnahmen. Es holt vorgängig Vorschläge zur Behandlung oder Ablagerung des Aushubmaterials von der Grundeigentümerin oder vom Grundeigentümer ein.
 Art. 32
 1
 Die Eintragung in den Kataster der belasteten Standorte erfolgt Kataster der
@@ -556,27 +568,16 @@ Der Kataster der belasteten Standorte ist öffentlich. Er kann von
 jedermann eingesehen werden. Die belasteten Standorte werden
 im Richtplan aufgeführt.
 3
-Das ALU veranlasst die Anmerkung „belasteter Standort“ oder
-„Altlast“ gemäss Art. 5 AltlV im Grundbuch.
+Das Interkantonale Labor 34) veranlasst die Anmerkung „belasteter
+Standort“ oder „Altlast“ gemäss Art. 5 AltlV im Grundbuch.
 4
 Für Grundstücke, die im Kataster der belasteten Standorte eingetragen sind, gilt ein Zerstückelungsverbot gemäss Art. 14 Abs. 2
 des Einführungsgesetzes zum Gewässerschutzgesetz (EG
-GSchG) 29). Ausnahmen vom Zerstückelungsverbot richten sich
-nach Art. 14 Abs. 2 EG GSchG und § 16 der Kantonalen Gewässerschutzverordnung 30).
-5
-Das ALU veranlasst die Anmerkung „Zerstückelungsverbot“ im
-Grundbuch.
-Art. 33
-1
-Die zuständigen Baubehörden haben Gesuche über Bauvorhaben Bauvorhaben
-belasteten
-auf belasteten Standorten der zuständigen Behörde zur Einleitung auf
-Standorten
-des Koordinationsverfahrens gemäss Art. 66 Baugesetz zuzustellen.
-
+29)
+GSchG) . Ausnahmen vom Zerstückelungsverbot richten sich
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 11
 
@@ -584,9 +585,22 @@ Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum USG
 
+nach Art. 14 Abs. 2 EG GSchG und § 16 der Kantonalen Gewäs30)
+serschutzverordnung .
+5
+Das Interkantonale Labor 34) veranlasst die Anmerkung „Zerstückelungsverbot“ im Grundbuch.
+
+Bauvorhaben
+auf belasteten
+Standorten
+
+Art. 33
+1
+Die zuständigen Baubehörden haben Gesuche über Bauvorhaben
+auf belasteten Standorten der zuständigen Behörde zur Einleitung
+des Koordinationsverfahrens gemäss Art. 66 Baugesetz zuzustellen.
 2
-Das ALU veranlasst bei Bauvorhaben auf belasteten Standorten
-die Prüfung der Überwachungs- und Sanierungsbedürftigkeit gemäss Art. 7 ff. AltlV.
+Das Interkantonale Labor 34) veranlasst bei Bauvorhaben auf belasteten Standorten die Prüfung der Überwachungs- und Sanierungsbedürftigkeit gemäss Art. 7 ff. AltlV.
 3
 Die Baubewilligung ist erst dann zu erteilen, wenn:
 a) der belastete Standort nicht sanierungsbedürftig ist oder
@@ -596,7 +610,7 @@ c) der belastete Standort saniert wird und die Entsorgung von verunreinigtem Aus
 d) wenn anzunehmen ist, dass allfällig vorhandenes belastetes
 Material im Rahmen der Bauausführung umweltgerecht entsorgt werden kann.
 4
-Nach Beendigung der baulichen Ausführung ist dem ALU umgehend und unaufgefordert der Entsorgungsnachweis zu erbringen.
+Nach Beendigung der baulichen Ausführung ist dem Interkantonalen Labor 34) umgehend und unaufgefordert der Entsorgungsnachweis zu erbringen.
 
 XI.
 
@@ -608,143 +622,177 @@ Biologische Sicherheit
 
 Art. 34
 1
-Das ALU vollzieht die Freisetzungsverordnung im Bereich der
-Bewilligung von Freisetzungsversuchen gemäss Art. 18 ff. FrSV,
-der Überwachung der Sorgfaltspflicht gemäss Art. 26 FrSV, der
-Überwachung von Freisetzungsversuchen gemäss Art. 27 FrSV
-sowie der Marktüberwachung nach Inverkehrbringen gemäss Art.
-28 und 29 FrSV. Das ALU informiert das Bundesamt gemäss Art.
-32 Abs. 2 FrSV über das Auftreten und die Bekämpfung von Organismen, welche die Umwelt, insbesondere Tiere und Pflanzen,
-schädigen.
+Das Interkantonale Labor 34) vollzieht die Freisetzungsverordnung
+im Bereich der Bewilligung von Freisetzungsversuchen gemäss Art.
+18 ff. FrSV, der Überwachung der Sorgfaltspflicht gemäss Art. 26
+FrSV, der Überwachung von Freisetzungsversuchen gemäss Art.
+27 FrSV sowie der Marktüberwachung nach Inverkehrbringen gemäss Art. 28 und 29 FrSV. Das Interkantonale Labor 34) informiert
+das Bundesamt gemäss Art. 32 Abs. 2 FrSV über das Auftreten
+und die Bekämpfung von Organismen, welche die Umwelt, insbesondere Tiere und Pflanzen, schädigen.
 2
-Das ALU vollzieht die Einschliessungsverordnung, namentlich im
-Bereich der Überprüfung der Meldungen und Bewilligungsgesuche
-gemäss Art. 17 ff. ESV und der Überwachung der Betriebe gemäss
-Art. 20 ESV.
-3
-Das kantonale Arbeitsinspektorat vollzieht die Verordnung über
-den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen in Zusammenarbeit mit dem ALU.
+Das Interkantonale Labor 34) vollzieht die Einschliessungsverordnung, namentlich im Bereich der Überprüfung der Meldungen und
 
 Schaffhauser Rechtsbuch 1997
 
+Einführungsgesetz zum USG
+
 814.100
 
-Einführungsgesetz zum USG
+Bewilligungsgesuche gemäss Art. 17 ff. ESV und der Überwachung
+der Betriebe gemäss Art. 20 ESV.
+3
+Das kantonale Arbeitsinspektorat vollzieht die Verordnung über
+den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen in Zusammenarbeit mit dem Interkan34)
+tonalen Labor .
 
 XII.
 
 Pflanzenschutzmittel und Dünger
 
 Art. 35
-Das ALU ist in Zusammenarbeit mit dem Landwirtschaftsamt zu- Zuständigkeit
-ständig für die Marktüberwachung von Pflanzenschutzmitteln (Art.
-64 PSMV) und Dünger (Art. 29 Abs. 2 DüV). Die Kontrolle der
-vorschriftsgemässen Anwendung von Pflanzenschutzmitteln und
-Dünger erfolgt durch das Landwirtschaftsamt.
+Das Interkantonale Labor 34) ist in Zusammenarbeit mit dem Land- Zuständigkeit
+wirtschaftsamt zuständig für die Marktüberwachung von Pflanzenschutzmitteln (Art. 64 PSMV) und Dünger (Art. 29 Abs. 2 DüV). Die
+Kontrolle der vorschriftsgemässen Anwendung von Pflanzenschutzmitteln und Dünger erfolgt durch das Landwirtschaftsamt.
 
 XIII. Gefahrgut
 Art. 36
 1
-Das ALU ist zuständige Vollzugsbehörde im Sinne von Art. 25 Zuständigkeit
-Abs. 1 GGBV. Es ist Meldestelle für Mitteilungen der Betriebe gemäss Art. 7, 15 Abs. 2 und 19 Abs. 4 GGBV.
+Das Interkantonale Labor 34) ist zuständige Vollzugsbehörde im Zuständigkeit
+Sinne von Art. 25 Abs. 1 GGBV. Es ist Meldestelle für Mitteilungen
+der Betriebe gemäss Art. 7, 15 Abs. 2 und 19 Abs. 4 GGBV.
 2
-Das ALU ist im Weiteren zuständig für die Kontrolle der Betriebe
-und der Ausbildung gemäss Art. 10 und 25 Abs. 5 und 6 GGBV.
+Das Interkantonale Labor 34) ist im Weiteren zuständig für die Kontrolle der Betriebe und der Ausbildung gemäss Art. 10 und 25 Abs.
+5 und 6 GGBV.
 
 XIV. Chemikalien
 Art. 37
 1
 Der Vollzug der Chemikaliengesetzgebung ist grundsätzlich Auf- Zuständigkeit
 Kanton und
-gabe des Kantons. Zuständig ist das ALU, sofern dieses Gesetz von
+gabe des Kantons. Zuständig ist das Interkantonale Labor 34), so- von
 Gemeinden
-oder andere Erlasse des kantonalen Rechts nichts Abweichendes
-festlegen.
+fern dieses Gesetz oder andere Erlasse des kantonalen Rechts
+nichts Abweichendes festlegen.
 2
-Die Gemeinden sorgen in Zusammenarbeit mit dem ALU für die
-Sammlung von Stoffen und Zubereitungen aus Haushalten und
-Kleingewerbe und führen sie einer geeigneten Behandlung zu. Der
-Transport von Stoffen und Zubereitungen zur Annahmestelle ist
-Sache der Inhaberin oder des Inhabers.
+Die Gemeinden sorgen in Zusammenarbeit mit dem Interkantona34)
+für die Sammlung von Stoffen und Zubereitungen aus
+len Labor
+Haushalten und Kleingewerbe und führen sie einer geeigneten Behandlung zu. Der Transport von Stoffen und Zubereitungen zur Annahmestelle ist Sache der Inhaberin oder des Inhabers.
 
-C.
-
-Schluss- und Übergangsbestimmungen
-
-Art. 38
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erfor- Vollziehungsverordnung
-derlichen Ausführungsbestimmungen.
-Art. 39
-1
-Dieses Gesetz untersteht dem Referendum.
 Schaffhauser Rechtsbuch 1997
 
-Inkrafttreten
-
-1/2009
+1/2011
 
 13
 
 814.100
 
 Einführungsgesetz zum USG
+
+C.
+Vollziehungsverordnung
+
+Inkrafttreten
+
+Schluss- und Übergangsbestimmungen
+
+Art. 38
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
+Art. 39
+1
+Dieses Gesetz untersteht dem Referendum.
+2
 Der Regierungsrat bestimmt das Inkrafttreten 32).
 3
 Dieses Gesetz ist im Amtsblatt zu veröffentlichen 33) und in die
 kantonale Gesetzessammlung aufzunehmen.
-2
 
 Fussnoten:
-1) SR 814.01.
-2) SR 814.011.
-3) SR 814.012.
-4) SR 814.018.
-5) SR 814.12.
-6) SR 814.318.142.1.
-7) SR 814.41.
-8) SR 814.49.
-9) SR 814.600.
-10) SR 814.610.
-11) SR 814.620.
-12) SR 814.621.
-13) SR 814.680.
-14) SR 814.681.
-15) SR 814.710.
-16) SR 814.911.
-17) SR 814.912.
-18) SR 832.321.
-19) SR 916.161.
-20) SR 916.171.
-21) SR 741.622.
-22) SR 813.1.
-23) SHR 101.000.
-24) SHR 172.200.
-25) SHR 500.101.
-26) SHR 500.100.
-27) SHR 725.100.
-28) SHR 700.100.
-29) SHR 814.200.
-30) SHR 814.201.
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+14)
+15)
+16)
+17)
+18)
+19)
+20)
+21)
+22)
+
 14
+
+SR 814.01.
+SR 814.011.
+SR 814.012.
+SR 814.018.
+SR 814.12.
+SR 814.318.142.1.
+SR 814.41.
+SR 814.49.
+SR 814.600.
+SR 814.610.
+SR 814.620.
+SR 814.621.
+SR 814.680.
+SR 814.681.
+SR 814.710.
+SR 814.911.
+SR 814.912.
+SR 832.321.
+SR 916.161.
+SR 916.171.
+SR 741.622.
+SR 813.1.
 
 Schaffhauser Rechtsbuch 1997
 
-814.100
-
 Einführungsgesetz zum USG
 
-31) Eingefügt durch G vom 4. Juni 2007, in Kraft getreten am 1.
+814.100
 
-Januar 2008 (Amtsblatt 2007, S. 817, S. 1800).
+23)
+24)
+25)
+26)
+27)
+28)
+29)
+30)
+31)
+
+SHR 101.000.
+SHR 172.200.
+SHR 500.101.
+SHR 500.100.
+SHR 725.100.
+SHR 700.100.
+SHR 814.200.
+SHR 814.201.
+Eingefügt durch G vom 4. Juni 2007, in Kraft getreten am 1. Januar
+2008 (Amtsblatt 2007, S. 817, S. 1800).
 32) In Kraft getreten am 1. Mai 2008 (Amtsblatt 2008, S. 552).
 33) Amtsblatt 2007, S. 127.
+34) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
+2010 (Amtsblatt 2010, S. 726).
 
 Vom Bundesrat genehmigt, soweit genehmigungspflichtig, am 5.
 April 2007.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 15
 
