@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "190.1"
 title: "Gesetz über die Beziehungen zwischen den Kirchen und dem Staat"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/26600/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/26601/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5798"
 format: "pdf"
 ---
@@ -102,7 +102,6 @@ Rapports entre les Eglises et l'Etat – L
 
 droit cantonal et au droit fédéral ; l’Autorité diocésaine donne la sienne s’il
 n’est pas contraire au droit canonique.
-
 Art. 8
 b) Referendum
 Le Statut et ses révisions totales sont soumis obligatoirement à une
@@ -219,7 +218,6 @@ Coefficients
 1 Le coefficient des impôts ecclésiastiques est fixé en pour-cent de l’impôt
 
 cantonal de base correspondant.
-
 2 Le coefficient des impôts ne peut dépasser :
 
 a) 20 % de l’impôt cantonal de base, pour les personnes physiques ;
@@ -328,10 +326,10 @@ Collaboration administrative
 L’Etat et les communes collaborent gratuitement à l’établissement du
 registre des membres des corporations ecclésiastiques. Ils fournissent
 notamment à ces dernières les données relatives à l’appartenance
-confessionnelle des personnes concernées.
-2 Aux conditions convenues entre les parties concernées, la collaboration
-administrative peut s’étendre à d’autres domaines, notamment à
-l’utilisation de locaux communaux.
+confessionnelle des personnes concernées. L'article 16a de la loi du 23 mai
+1986 sur le contrôle des habitants est applicable aux corporations
+ecclésiastiques.
+
 1
 
 7
@@ -340,6 +338,10 @@ Rapports entre les Eglises et l'Etat – L
 
 190.1
 
+2 Aux conditions convenues entre les parties concernées, la collaboration
+
+administrative peut s’étendre à d’autres domaines, notamment à
+l’utilisation de locaux communaux.
 Art. 25 1) Biens des bénéfices
 La gestion des biens des bénéfices curiaux et de chapellenie est soumise à
 la surveillance commune de l’Autorité diocésaine et des corporations
@@ -374,19 +376,21 @@ le canton depuis trente ans ;
 c) compter cent membres au moins dans le canton ;
 d) être organisée sous la forme d’une association ayant son siège et un
 lieu de culte dans le canton ;
-e) respecter les principes fondamentaux de l’ordre juridique suisse.
-2 La communauté joint à sa requête un exemplaire de ses statuts ainsi que
-tout autre document nécessaire à la vérification des conditions d’octroi.
-
 8
 
 Rapports entre les Eglises et l'Etat – L
 
 190.1
 
+e) respecter les principes fondamentaux de l’ordre juridique suisse.
+2 La communauté joint à sa requête un exemplaire de ses statuts ainsi que
+tout autre document nécessaire à la vérification des conditions d’octroi.
 Art. 29
+
 Sortes de prérogatives
+
 1 Les prérogatives suivantes peuvent être octroyées :
+
 a) la communication par les communes de l’arrivée ou du départ de toute
 personne ayant déclaré appartenir à la confession de la communauté en
 cause ;
@@ -414,6 +418,13 @@ une communauté ne lui communique pas les modifications de ses statuts.
 ont été octroyées.
 3 Le Conseil d’Etat fixe la date à laquelle le retrait ou la renonciation prend
 effet.
+
+9
+
+Rapports entre les Eglises et l'Etat – L
+
+190.1
+
 CHAPITRE 6
 Adoption des premiers Statuts
 I. Eglise catholique romaine
@@ -424,12 +435,6 @@ a) Composition
 1 Le premier Statut ecclésiastique catholique romain est élaboré et adopté
 par une Assemblée ecclésiastique provisoire de 90 membres, composée
 comme suit :
-9
-
-Rapports entre les Eglises et l'Etat – L
-
-190.1
-
 a) 69 délégués paroissiaux laïcs, élus par les citoyens actifs de confession
 catholique romaine ;
 b) 15 délégués désignés par leurs pairs parmi les prêtres du canton ;
@@ -458,6 +463,12 @@ et c) tous les catholiques romains, suisses ou étrangers, domiciliés dans le
 canton et âgés de 18 ans révolus.
 1
 
+10
+
+Rapports entre les Eglises et l'Etat – L
+
+190.1
+
 Art. 34
 Procédure
 1 L’Assemblée ecclésiastique provisoire est convoquée pour la première
@@ -468,13 +479,6 @@ auprès des institutions concernées, notamment auprès des paroisses.
 3 Le Statut est soumis obligatoirement au vote des citoyens actifs de
 confession catholique romaine après les approbations prévues à l’article 7
 al. 2 et 3.
-
-10
-
-Rapports entre les Eglises et l'Etat – L
-
-190.1
-
 Art. 35
 Délais
 Si le Statut n’est pas adopté dans les cinq ans dès l’entrée en vigueur du
@@ -483,13 +487,15 @@ ecclésiastique, une deuxième Assemblée est nommée pour une période de
 trois ans. Les articles 31 à 34 sont applicables.
 Art. 36
 Financement
-1 Les frais de constitution et de fonctionnement de l’Assemblée
+Les frais de constitution et de fonctionnement de l’Assemblée
 ecclésiastique provisoire sont pris en charge pour moitié par l’Eglise et
 pour moitié par l’Etat.
 2 L’Etat fait l’avance des frais à la charge de l’Eglise. Les frais avancés lui
 sont remboursés une fois le Statut entré en vigueur.
 3 Le Conseil d’Etat arrête, après entente avec l’Assemblée ecclésiastique,
 les dispositions d’exécution nécessaires.
+1
+
 II. Eglise évangélique réformée
 Art. 37
 La Constitution de l’Eglise évangélique réformée est révisée
@@ -502,28 +508,23 @@ votation populaire ecclésiastique, une deuxième procédure de révision est
 ouverte pour une période de trois ans.
 1
 
-CHAPITRE 7
-Dispositions finales
-Art. 38
-
-Règlement de questions financières et patrimoniales
-
-1 Dans les cinq ans dès l’entrée en vigueur de la présente loi dans son
-
-régime ordinaire, l’Etat et les communes règlent définitivement, par
-convention conclue avec les parties concernées, les problèmes concernant
-les obligations liées à la restitution de biens ecclésiastiques ou d’autres
-obligations financières reposant sur des titres historiques. Le Conseil
-d’Etat veille à l’exécution dans le délai prévu de cette disposition.
-
 11
 
 Rapports entre les Eglises et l'Etat – L
 
 190.1
 
+CHAPITRE 7
+Dispositions finales
+Art. 38
+Règlement de questions financières et patrimoniales
+1 Dans les cinq ans dès l’entrée en vigueur de la présente loi dans son
+régime ordinaire, l’Etat et les communes règlent définitivement, par
+convention conclue avec les parties concernées, les problèmes concernant
+les obligations liées à la restitution de biens ecclésiastiques ou d’autres
+obligations financières reposant sur des titres historiques. Le Conseil
+d’Etat veille à l’exécution dans le délai prévu de cette disposition.
 2 Les contestations relatives au règlement des questions visées à l’alinéa 1
-
 sont portées devant la Commission d’expropriation, qui statue sous réserve
 du recours prévu par la loi sur l’expropriation.
 3 Jusqu’à règlement définitif, les droits reconnus antérieurement aux
@@ -552,6 +553,13 @@ Les lois suivantes sont modifiées selon les dispositions reproduites dans
 l’annexe, qui fait partie intégrante de la présente loi: 1)
 1. la loi du 8 mai 1848 sur l’organisation du Conseil d’Etat et de ses
 Directions ;
+
+12
+
+Rapports entre les Eglises et l'Etat – L
+
+190.1
+
 2. la loi du 22 novembre 1911 concernant l’application du code civil
 suisse pour le canton de Fribourg ;
 3. la loi organique du 16 mai 1929 concernant l’Hôpital cantonal ;
@@ -562,12 +570,6 @@ Bellechasse ;
 (EEF) ;
 7. la loi du 10 mai 1963 sur les impôts communaux et paroissiaux ;
 8. la loi organique du 6 mai 1965 de l’Hôpital psychiatrique de Marsens ;
-12
-
-Rapports entre les Eglises et l'Etat – L
-
-190.1
-
 9. la loi du 7 juillet 1972 sur les impôts cantonaux ;
 10. la loi du 18 février 1976 sur l’exercice des droits politiques ;
 11. la loi du 25 septembre 1980 sur les communes ;
@@ -586,7 +588,6 @@ ordinaire.
 1) Date d’entrée en vigueur de la loi dans son régime transitoire : 1er mars 1992
 
 (ACE 8.10.1991).
-
 2) Date d’entrée en vigueur de la loi dans son régime ordinaire : 1er janvier
 
 1998 (ACE 16.12.1997).
