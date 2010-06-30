@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "413.254"
 title: "Ordonnance sur les conditions d’engagement et de rémunération des maîtres aux écoles professionnelles"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/48978/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/48979/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9245"
 format: "pdf"
 ---
@@ -262,9 +262,7 @@ réélection,
 
 démission,
 
-Art. 19 1 La période de fonction des directeurs, des suppléants et des
-maîtres permanents est de six ans. La première période a débuté le 1er
-août 1980.
+Art. 19 1 …16)
 2
 
 Les directeurs, les suppléants et les maîtres permanents nommés en
@@ -851,6 +849,18 @@ réduction de salaire engendrée par la présente modification est opérée
 par compensation sur le renchérissement. Au besoin, cette réduction
 est opérée sur plusieurs années.
 
+Prolongation de
+la période
+administrative
+échéant au 31
+juillet 2010
+
+Art. 48b17) La période de fonction au sens de l'article 19 de la présente
+ordonnance est prolongée jusqu'au 31 décembre 2010. Demeurent
+réservés les cas pour lesquels, à l'entrée en vigueur du présent article,
+l'autorité de nomination a déjà informé la personne concernée qu'elle
+entendait renoncer à ses services.
+
 Entrée en
 vigueur
 
@@ -862,29 +872,26 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Roger Jardin
 Le chancelier : Joseph Boinay
 
-1)
-2)
-3)
-4)
-
-5)
-6)
-
-RSJU 413.11
-RS 412.101
-RS 415.022
-Nouvelle teneur selon le ch. I de l'ordonnance du 4 décembre 1984, en vigueur
-depuis le 1er janvier 1985
-RSJU 173.11
-RSJU 173.411
-
 12
 
 413.254
 
-7)
+1)
 
+RSJU 413.11
+RS 412.101
+3)
+RS 415.022
+4)
+Nouvelle teneur selon le ch. I de l'ordonnance du 4 décembre 1984, en vigueur
+depuis le 1er janvier 1985
+5)
+RSJU 173.11
+6)
+RSJU 173.411
+7)
 RSJU 410.251
+8)
 RSJU 410.252.5
 9)
 RSJU 410.251.1
@@ -904,6 +911,16 @@ depuis le 1er janvier 2009
 15)
 Introduit par le ch. l de l’ordonnance du 16 décembre 2008, en vigueur depuis le 1er
 janvier 2009
-8)
+16)
+Abrogé par le ch. I de l'ordonnance du 8 juin 2010, en vigueur depuis le 1er juillet
+2010
+17)
+Introduit par le ch. I de l'ordonnance du 8 juin 2010, en vigueur depuis le 1er juillet
+2010
+2)
 
 13
+
+413.254
+
+14
