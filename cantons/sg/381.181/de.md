@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/181071/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/181076/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -117,7 +117,7 @@ St.Gallen
 130
 
 1
-Wahlkreis St.Gallen
+Wahlkreis St.Gallen 7
 alle
 Pflegestufen
 alle
@@ -192,7 +192,7 @@ Alterszentrum Kappelhof
 
 Wittenbach
 
-65
+100
 
 Senioren- und Spitex-Zentrum
 
@@ -218,7 +218,7 @@ Altersheim Abendruh
 
 Gossau
 
-18
+36
 
 Gossau
 
@@ -272,7 +272,7 @@ Pflegestufen
 68
 
 2
-Wahlkreis Rorschach
+Wahlkreis Rorschach8
 
 Pflegeheim der Region Rorschach
 
@@ -319,6 +319,12 @@ Steinach
 
 27
 
+Altesheim Trüeterhof
+
+Thal
+
+29
+
 Alterszentrum Altensteig
 
 Rheineck
@@ -351,9 +357,11 @@ alle
 Pflegestufen
 Alle
 Pflegestufen
+alle
+Pflegestufen
 
 3
-Wahlkreis Rheintal
+Wahlkreis Rheintal 9
 
 Alters- und Pflegeheim Hof Haslach Au
 
@@ -361,29 +369,26 @@ Alters- und Pflegeheim Hof Haslach Au
 
 Alters- und Pflegeheim Städtli
 
+42
+
 Berneck
 
-42
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
 
 Alterswohn- und Pflegeheim
 Verahus
+Alters- und Pflegeheim Rheinauen
 
 Balgach
 
 52
-
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-
-Alters- und Pflegeheim Rheinauen
 
 Diepoldsau
 
@@ -517,7 +522,7 @@ Mels
 
 Alters- und Pflegeheim Kirchbünte Flums
 
-53
+62
 
 Alters- und Pflegeheim RIVA
 
@@ -543,12 +548,8 @@ Weesen
 
 43
 
-Alters- und Pflegeheim St.Josef
-
-Weesen
-
-13
-
+alle
+Pflegestufen
 alle
 Pflegestufen
 alle
@@ -567,7 +568,7 @@ alle
 Pflegestufen
 
 4
-Wahlkreis Werdenberg
+Wahlkreis Werdenberg 10
 alle
 Pflegestufen
 alle
@@ -584,7 +585,7 @@ alle
 Pflegestufen
 
 5
-Wahlkreis Sarganserland
+Wahlkreis Sarganserland 11
 alle
 Pflegestufen
 alle
@@ -607,13 +608,17 @@ alle
 Pflegestufen
 
 6
-Wahlkreis See-Gaster
+Wahlkreis See-Gaster 12
 alle
 Pflegestufen
 alle
 Pflegestufen
-alle
-Pflegestufen
+
+Alters- und Pflegeheim St.Josef
+
+Weesen
+
+13
 
 Alters- und Pflegezentrum
 Kreuzstift
@@ -703,17 +708,10 @@ Jona
 
 8
 
-Pension Mürtschen
-
-Eschenbach
-
-42
-
 Alters- und Pflegeheim Alpenblick Eschenbach
+Altersheim Berg
 
 17
-
-Altersheim Berg
 
 St.Gallenkappel 29
 
@@ -755,7 +753,7 @@ alle
 Pflegestufen
 
 7
-Wahlkreis Toggenburg
+Wahlkreis Toggenburg13
 Alters- und Pflegeheim Horb
 
 Alt St.Johann
@@ -779,7 +777,7 @@ Wattwil
 
 Wohn- und Pflegeheim
 Kronenwiese
-Pflegeheim Loreto
+Pflegeheim Rosengarten14
 
 Wattwil
 
@@ -864,7 +862,7 @@ alle
 Pflegestufen
 
 8
-Wahlkreis Wil
+Wahlkreis Wil15
 Dörfli Seniorenwohnsitz AG
 
 Schwarzenbach
@@ -908,7 +906,7 @@ Wil
 
 96
 
-Pflegezentrum Fürstenau Wil14
+Pflegezentrum Fürstenau Wil16
 
 Wil
 
@@ -981,17 +979,19 @@ Pflegestufen
 1695; in Vollzug ab 1. September2005. Geändert durch Nachtrag vom
 3. Oktober 2006, nGS 42-15; II. Nachtrag vom 19. Dezember 2006, nGS 4249; III. Nachtrag vom 30. Mai 2007, nGS 42-97; IV. Nachtrag vom
 18. Dezember 2007, nGS 43-64; V. Nachtrag vom 10. Juni 2008, nGS 43136; VI. Nachtrag vom 3. Februar 2009, nGS 44-71; VII. Nachtrag vom
-22. Dezember 2009, nGS 45-28.
+22. Dezember 2009, nGS 45-28; VIII. Nachtrag vom 15. Juni 2010, nGS 4576.
 2 SR 832.10.
 3 sGS 331.11.
 4 nGS 33-26 (sGS 381.181).
 5 SR 832.10.
 6 SR 172.021.
-7 Fassung gemäss VII. Nachtrag
-8 Fassung gemäss IV. Nachtrag
+7 Fassung gemäss VIII. Nachtrag
+8 Fassung gemäss VIII. Nachtrag
 9 Fassung gemäss VII. Nachtrag
 10 Fassung gemäss VI. Nachtrag.
-11 Fassung gemäss VII. Nachtrag
-12 Fassung gemäss VII. Nachtrag
-13 Fassung gemäss VII. Nachtrag
-14 Änderung des Namens (bisheriger Name: Pflegeheim Wil).
+11 Fassung gemäss VIII. Nachtrag.
+12 Fassung gemäss VIII. Nachtrag
+13 Fassung gemäss VIII. Nachtrag
+14 Änderung des Namens (bisheriger Name: Pflegeheim Loreto).
+15 Fassung gemäss VII. Nachtrag
+16 Änderung des Namens (bisheriger Name: Pflegeheim Wil).
