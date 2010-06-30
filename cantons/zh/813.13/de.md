@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.13"
 title: "Patientinnen- und Patientengesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/129541/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/129545/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23053"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ heitswesen zuständige Direktion des Regierungsrates.
 § 4. Die Behandlung richtet sich nach den anerkannten Regeln Behandlungsgrundsätze
 der Berufsausübung.
 
-1. 4. 09 - 64
+1. 7. 10 - 69
 
 1
 
@@ -58,10 +58,11 @@ begründete Verfügung. Rekursinstanz ist bei den kantonalen Spitälern
 die Direktion des Regierungsrates, bei den übrigen Institutionen der
 Bezirksrat.
 2 Wird eine Patientin oder ein Patient in einer privatrechtlichen
-Institution behandelt, so werden Streitigkeiten über Rechte und
-Pflichten nach diesem Gesetz auf dem Zivilrechtsweg beurteilt.
+Institution behandelt, so werden Streitigkeiten über Rechte und Pflichten nach diesem Gesetz auf dem Zivilrechtsweg beurteilt.
 3 Vorbehalten bleibt das besondere Verfahren bei der Anordnung
 von Zwangsmassnahmen.
+4 Gegen Entscheide der Kantonalen Ethikkommission kann Rekurs
+an den Regierungsrat erhoben werden.10
 
 2. Abschnitt: Behandlungsverhältnis im Allgemeinen
 A. Aufnahme, Verlegung und Entlassung
@@ -91,21 +92,17 @@ und Patienten
 Patientinnen und Patienten Rücksicht und bieten ihnen angemessen
 Gelegenheit, vertrauliche Gespräche zu führen.
 
-Seelsorge
-
-§ 9. 1 Die Patientinnen und Patienten haben das Recht, sich
-durch die eigene Seelsorgerin oder den eigenen Seelsorger betreuen zu
-lassen. Die Spitalseelsorge kann die Patientinnen und Patienten unaufgefordert besuchen.
-
 2
 
 Patientinnen- und Patientengesetz
 
 813.13
 
+§ 9. 1 Die Patientinnen und Patienten haben das Recht, sich Seelsorge
+durch die eigene Seelsorgerin oder den eigenen Seelsorger betreuen zu
+lassen. Die Spitalseelsorge kann die Patientinnen und Patienten unaufgefordert besuchen.
 2 Die Seelsorgerinnen und Seelsorger achten den Willen der Patientinnen und Patienten und nehmen auf den Betrieb der Institution
 Rücksicht.
-
 § 10. 1 Die Patientinnen und Patienten haben das Recht, Besuche Besuche
 zu empfangen.
 2 Aus medizinischen oder betrieblichen Gründen oder auf Wunsch
@@ -135,8 +132,7 @@ Patienten bedarf der Zustimmung ihrer gesetzlichen Vertretung. Fehlt
 eine gesetzliche Vertretung, braucht es die Zustimmung der nachbetreuenden Bezugsperson. Ist die Nachbetreuung nicht gewährleistet, können sich die Ärztinnen und Ärzte zwecks allfälliger Anordnung
 vormundschaftlicher Massnahmen an die Vormundschaftsbehörden
 wenden.
-
-1. 4. 09 - 64
+1. 7. 10 - 69
 
 3
 
@@ -174,7 +170,9 @@ an Dritte
 dürfen nur mit deren Einverständnis erteilt werden.
 2 Das Einverständnis für Informationen über den Gesundheitszustand an die gesetzliche Vertretung, die Bezugspersonen sowie die
 vorbehandelnde Ärztin oder den vorbehandelnden Arzt wird vermutet, ausser die Patientin oder der Patient äussert sich dagegen.
-3 Informationen auf Grund besonderer gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB6 bleiben vorbehalten.
+3 Informationen aufgrund besonderer gesetzlicher Meldepflichten
+und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis
+gemäss Art. 320 und 321 StGB6 bleiben vorbehalten.
 
 Vor- und Nachbehandlung
 
@@ -210,14 +208,14 @@ Betriebsaufgabe.
 die Patientendokumentation gewährt. Das Einsichtsrecht der gesetzlichen Vertretung richtet sich nach ihrem Recht auf Aufklärung. Die
 Akteneinsicht kann mit Rücksicht auf schutzwürdige Interessen Dritter eingeschränkt werden.
 2 Bezugspersonen und Dritten darf Einsicht in die Patientendokumentation nur mit dem Einverständnis der Patientinnen und Patienten
-oder auf Grund besonderer gesetzlicher Meldepflichten und -rechte
-oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss
-Art. 320 und 321 StGB6 gewährt werden.
+oder aufgrund besonderer gesetzlicher Meldepflichten und -rechte oder
+einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320
+und 321 StGB6 gewährt werden.
 3 Das Verfahren richtet sich nach der Datenschutzgesetzgebung4.
 4 Für die Abgabe von Kopien aus Patientendokumentationen wird
 eine kostendeckende Gebühr verlangt.
 
-1. 4. 09 - 64
+1. 7. 10 - 69
 
 5
 
@@ -255,7 +253,7 @@ Transplantationen
 § 21 a.8 1 Unabhängige Instanz für die Zustimmung zur Entnahme
 regenerierbarer Gewebe oder Zellen urteilsunfähiger oder unmündiger Personen gemäss Art. 13 Abs. 2 lit. i des Transplantationsgesetzes
 vom 8. Oktober 20047 ist die Kantonale Ethikkommission.
-2 Gegen Entscheide dieser Kommission kann Rekurs an den Regierungsrat erhoben werden.
+2 . . .11
 
 Ausdehnung
 von operativen
@@ -289,7 +287,7 @@ a. Personen in fürsorgerischer Freiheitsentziehung,
 b. Personen im Straf- oder Massnahmevollzug,
 c. nicht urteilsfähigen Personen, wenn die Zustimmung der gesetzlichen Vertretung oder der vormundschaftlichen Organe nicht
 rechtzeitig eingeholt werden kann.
-2 Die auf Grund allgemeiner Rechtsgrundsätze bestehenden Berechtigungen zu kurzfristig zwangsweisen Hilfeleistungen und Abwehrmassnahmen bei drohenden Übergriffen auf Leib und Leben bleiben
+2 Die aufgrund allgemeiner Rechtsgrundsätze bestehenden Berechtigungen zu kurzfristig zwangsweisen Hilfeleistungen und Abwehrmassnahmen bei drohenden Übergriffen auf Leib und Leben bleiben
 vorbehalten.
 § 25. 1 Massnahmen, welche die Bewegungsfreiheit einschrän- Freiheitsken, dürfen nur bei Selbst- oder Drittgefährdung ergriffen werden einschränkende
 oder wenn dies für eine Zwangsbehandlung zwingend erforderlich ist. Massnahmen
@@ -313,7 +311,7 @@ sind die verantwortlichen Ärztinnen und Ärzte sowie in Notsituatio- Rechtsschu
 nen bis zum Eintreffen der verantwortlichen Ärztinnen und Ärzte das
 zuständige Fachpersonal.
 
-1. 4. 09 - 64
+1. 7. 10 - 69
 
 7
 
@@ -394,7 +392,7 @@ Obduktion erfolgen
 a. mit Einwilligung der gesetzlichen Vertretung, wenn die verstorbene Person unmündig oder entmündigt war,
 b. mit Einwilligung der Bezugspersonen in den übrigen Fällen.
 3 Sind weder Bezugspersonen noch gesetzliche Vertretung vorhanden oder erreichbar, ist die Obduktion unzulässig.
-1. 4. 09 - 64
+1. 7. 10 - 69
 
 9
 
@@ -431,6 +429,10 @@ In Kraft seit 1. Januar 2005 (OS 59, 360).
 seit 1. Juli 2008.
 9 Aufgehoben durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft
 seit 1. Juli 2008.
+10 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
+11 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
 2
 
 10
