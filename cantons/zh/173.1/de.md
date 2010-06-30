@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "173.1"
 title: "Bezirksverwaltungsgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/127978/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/127981/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22831"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Verfügung.
 § 8. Die Bezirksbehörden erstatten den vorgesetzten Behörden Berichterstattung12
 jährlich Bericht über ihre Tätigkeit.
 
-1. 1. 10 - 67
+1. 7. 10 - 69
 
 1
 
@@ -76,7 +76,8 @@ mit Genehmigung des Regierungsrates einen oder mehrere Stellvertreter. Sie oder 
 b. Aufgaben12
 
 § 12. 1 Dem Statthalteramt obliegen vor allem die Aufsicht über
-die Ortspolizei und das Feuerwehrwesen, der Entscheid über Rechtsmittel aus diesen Gebieten und die Handhabung des Übertretungsstrafrechts; besondere Bestimmungen sind vorbehalten.
+die Ortspolizei, das Strassenwesen der Gemeinden und das Feuerwehrwesen, der Entscheid über Rechtsmittel aus diesen Gebieten und
+die Handhabung des Übertretungsstrafrechts; besondere Bestimmungen sind vorbehalten.13
 2 Das Statthalteramt kann sich der Hilfe der Polizei und der
 Gemeindebehörden bedienen.
 3 Die Statthalterin oder der Statthalter vollzieht besondere Aufträge des Regierungsrates.11
@@ -90,7 +91,6 @@ Wahlkreise und politische Gemeinden vom 28. April 1878,
 b. das Gesetz über die Bezirkshauptorte vom 6. Dezember 1931,
 c. das Gesetz betreffend die Organisation der Bezirksbehörden vom
 24. März 1901.
-
 2
 
 Bezirksverwaltungsgesetz (BezVG)
@@ -124,9 +124,11 @@ In Kraft seit 1. Januar 2010 (OS 63, 152).
 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 12 Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS
 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+13 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
 2
 
-1. 1. 10 - 67
+1. 7. 10 - 69
 
 3
 
@@ -182,6 +184,6 @@ Bezirk Dietikon: Hauptort Dietikon. Zugehörige Gemeinden: Aesch,
 Birmensdorf, Dietikon, Geroldswil, Oberengstringen, Oetwil a. d. L.,
 Schlieren, Uitikon, Unterengstringen, Urdorf und Weiningen.
 
-1. 1. 10 - 67
+1. 7. 10 - 69
 
 5
