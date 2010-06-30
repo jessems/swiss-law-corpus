@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordinanza del 17 febbraio 2010 sull'organizzazione del Dipartimento federale delle finanze (Org-DFF)"
 short: "Org-DFF"
 lang: "it"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20100301-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle finanze
 172.215.1
 
 (Org-DFF)
-del 17 febbraio 2010 (Stato 1° marzo 2010)
+del 17 febbraio 2010 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale
@@ -52,7 +52,8 @@ finanze della Confederazione:
 b.
 
 imposte:
-1. conformare il regime fiscale in modo da renderlo compatibile con le esigenze sociali, economiche e ambientali, rispettando in particolare i
+1. conformare il regime fiscale in modo da renderlo compatibile con le
+esigenze sociali, economiche e ambientali, rispettando in particolare i
 principi della competitività, della giustizia, dell’universalità, dell’uguaglianza, della semplicità e dell’imposizione secondo la capacità economica,
 
 RU 2010 635
@@ -342,7 +343,8 @@ c.
 
 si impegna a gestire in modo efficace i crediti e le uscite e a favore di un impiego parsimonioso ed economico delle risorse finanziarie, esercitando il suo
 influsso sull’allestimento dei preventivi, della pianificazione finanziaria e
-sulla preparazione degli affari del Consiglio federale la cui trattazione compete alla Cancelleria federale e ai Dipartimenti e che hanno ripercussioni finanziarie;
+sulla preparazione degli affari del Consiglio federale la cui trattazione compete alla Cancelleria federale e ai Dipartimenti e che hanno ripercussioni
+finanziarie;
 
 d.
 
@@ -387,7 +389,8 @@ elabora atti normativi in ambito di:
 
 e.
 
-rappresenta la Confederazione nella riscossione di pretese contestate e la difesa da pretese patrimoniali ingiustificate;
+rappresenta la Confederazione nella riscossione di pretese contestate e la
+difesa da pretese patrimoniali ingiustificate;
 
 f.
 
@@ -475,20 +478,19 @@ b.
 garantisce un impiego parsimonioso ed economico delle risorse finanziarie e
 del personale;
 
-c.
-
-promuove, all’interno dell’Amministrazione federale, la parità dei sessi, il
-plurilinguismo, l’equa rappresentanza delle comunità linguistiche e la loro
-mutua comprensione;
-
-d.
-
-garantisce una formazione e un perfezionamento del personale conformi alle
+c.8 promuove, all’interno dell’Amministrazione federale, la parità dei sessi;
+d.9 promuove, all’interno dell’Amministrazione federale, il plurilinguismo,
+l’equa rappresentanza delle comunità linguistiche e la loro mutua comprensione e adempie il compito del delegato al plurilinguismo nell’Amministrazione federale;
+e.10 garantisce una formazione e un perfezionamento del personale conformi alle
 esigenze e alla prassi; fa eccezione la formazione specializzata.
-
 2 Allo scopo di perseguire i suoi obiettivi, l’UFPER svolge in particolare le seguenti
 
 funzioni:
+
+8
+9
+10
+
 a.
 
 elabora, sviluppa e applica la politica del personale e di previdenza della
@@ -523,7 +525,19 @@ g.
 
 coordina e valuta le disposizioni in ambito di personale e di diritto previdenziale delle unità amministrative autonome.
 
+Nuovo testo giusta il n. II 3 dell’all. all’O sulle lingue del 4 giu. 2010, in vigore dal
+1° lug. 2010 (RU 2010 2653).
+Nuovo testo giusta il n. II 3 dell’all. all’O sulle lingue del 4 giu. 2010, in vigore dal
+1° lug. 2010 (RU 2010 2653).
+Introdotta dal n. II 3 dell’all. all’O sulle lingue del 4 giu. 2010, in vigore dal
+1° lug. 2010 (RU 2010 2653).
+
+7
+
+172.215.1
 Art. 11
+
+Cancelleria federale e Dipartimenti federali
 
 Disposizioni particolari
 
@@ -540,12 +554,6 @@ gestisce il «Centro Prestazioni di servizi Personale» del DFF;
 c.
 
 gestisce il centro di formazione dell’Amministrazione federale.
-
-7
-
-172.215.1
-
-Cancelleria federale e Dipartimenti federali
 
 2 Sono aggregati amministrativamente all’UFPER:
 
@@ -566,7 +574,8 @@ Obiettivi e funzioni
 
 a.
 
-procura alla Confederazione la maggior parte delle entrate necessarie per finanziare i suoi compiti;
+procura alla Confederazione la maggior parte delle entrate necessarie per
+finanziare i suoi compiti;
 
 b.
 
@@ -588,7 +597,8 @@ della Confederazione, dei Cantoni e dei Comuni;
 
 c.
 
-informa sulle questioni fiscali nazionali e, d’intesa con la SFI, su quelle internazionali;
+informa sulle questioni fiscali nazionali e, d’intesa con la SFI, su quelle
+internazionali;
 
 d.
 
@@ -617,13 +627,13 @@ c.
 
 riscuote la ritenuta di imposta dell’UE;
 
-d.
-
-allestisce la statistica fiscale svizzera e gestisce la documentazione sui regimi fiscali svizzeri ed esteri.
-
 Organizzazione del DFF
 
+d.
+
 172.215.1
+
+allestisce la statistica fiscale svizzera e gestisce la documentazione sui regimi fiscali svizzeri ed esteri.
 
 Sezione 6: Amministrazione federale delle dogane
 Art. 14
@@ -795,8 +805,8 @@ Obiettivi e funzioni
 obiettivi:
 a.
 
-provvede, secondo l’articolo 6 dell’ordinanza del 5 dicembre 20088 sulla gestione immobiliare e la logistica della Confederazione (OILC), in particolare
-per gli spazi:
+provvede, secondo l’articolo 6 dell’ordinanza del 5 dicembre 200811 sulla
+gestione immobiliare e la logistica della Confederazione (OILC), in particolare per gli spazi:
 1. dell’Amministrazione federale,
 2. dell’Assemblea federale e dei Servizi del Parlamento,
 3. dei Tribunali federali,
@@ -838,7 +848,7 @@ Disposizioni particolari
 
 1 L’UFCL adempie i seguenti compiti particolari:
 
-8
+11
 
 a.
 
@@ -864,7 +874,7 @@ d.
 Cancelleria federale e Dipartimenti federali
 
 è l’autorità esecutiva della Confederazione secondo l’ordinanza del
-27 novembre 20009 sui prodotti da costruzione e gestisce la segreteria della
+27 novembre 200012 sui prodotti da costruzione e gestisce la segreteria della
 Commissione dei prodotti da costruzione.
 
 2 Secondo le direttive della legislazione sulle finanze della Confederazione, esso può
@@ -936,7 +946,7 @@ versa ai Cantoni la decima dell’alcol per scopi in ambito di prevenzione.
 
 suisse».
 
-9
+12
 
 12
 
@@ -951,13 +961,13 @@ Art. 23
 1 La FINMA è l’autorità che vigila sui mercati finanziari.
 2 Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disci-
 
-plinati nella LFINMA10.
+plinati nella LFINMA13.
 
 Sezione 3: Cassa pensioni della Confederazione PUBLICA
 Art. 24
 1 La Cassa pensioni della Confederazione PUBLICA attua la previdenza professio-
 
-nale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 200611 su
+nale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 200614 su
 PUBLICA.
 2 Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disci-
 
@@ -992,8 +1002,8 @@ Pareri all’attenzione del Consiglio federale
 Nell’ambito della procedura di corapporto il CDF può formulare autonomamente
 pareri all’attenzione del Consiglio federale.
 
-10
-11
+13
+14
 
 RS 956.1
 RS 172.222.1
@@ -1014,7 +1024,7 @@ Art. 28
 
 Diritto previgente: abrogazione
 
-Ordinanza dell’11 dicembre 200012 sull’organizzazione del Dipartimento federale
+Ordinanza dell’11 dicembre 200015 sull’organizzazione del Dipartimento federale
 delle finanze è abrogata.
 Art. 29
 
@@ -1027,7 +1037,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2010.
 
-12
+15
 
 14
 
@@ -1042,31 +1052,11 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
+…16
 
-1. Ordinanza del 25 novembre 199813 sull’organizzazione del Governo e
-dell’Amministrazione
-Allegato 1 lettera B, introdurre tra Segreteria generale e Amministrazione federale
-delle finanze
-...
+16
 
-2. Ordinanza del 26 settembre 200314 concernente l’informatica e
-la telecomunicazione nell’Amministrazione federale
-Art. 14 cpv. 2 lett. f e g, 3 lett. c e d, nonché 4
-...
-
-3. Ordinanza del 1° novembre 200615 sulle dogane
-Introdurre dopo il «Titolo 4: Amministrazione delle dogane» e prima
-dell’articolo 222
-Art. 221a
-...
-
-13
-14
-15
-
-RS 172.010.1. La modifica qui appresso é inserita nell'O menzionata.
-RS 172.010.58. La modifica qui appresso é inserita nell'O menzionata.
-RS 631.01. La modifica qui appresso é inserita nell'O menzionata.
+Le modifiche possono essere consultate alla RU 2010 635.
 
 15
 
