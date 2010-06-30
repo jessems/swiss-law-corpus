@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/276"
 title: "Alkoholverordnung vom 12. Mai 1999 (AlkV)"
 short: "AlkV"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/276/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-276-20090701-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/276/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-276-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Alkoholverordnung1
 680.11
 
 (AlkV)
-vom 12. Mai 1999 (Stand am 1. Juli 2009)
+vom 12. Mai 1999 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 70 Absatz 1 und 78 des Alkoholgesetzes
@@ -49,12 +49,7 @@ Sprit: Ethylalkohol, der durch Destillation nach ethanolischer Gärung von
 zuckerhaltigen oder eingemaischten pflanzlichen Materialien, aus der Synthese oder durch andere Herstellungsverfahren gewonnen wird und die
 Eigenschaften wie Aroma und Geschmack der verwendeten Ausgangsrohstoffe ganz oder fast ganz verloren hat;
 
-c.
-
-Ausschliesslich durch Vergärung gewonnene alkoholische Erzeugnisse: die
-als Wein, Obstwein, verdünnter Obstwein, Bier, Frucht- und Beerenwein
-definierten Erzeugnisse mit einem Alkoholgehalt von nicht mehr als
-15 Volumenprozenten ohne Zusatz von gebrannten Wassern;
+c.6 Ausschliesslich durch Vergärung gewonnene alkoholische Erzeugnisse:
 
 AS 1999 1731
 1
@@ -69,19 +64,33 @@ SR 313.0
 5
 Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juli 2009
 (AS 2009 1757).
+6
+Fassung gemäss Anhang Ziff. 2 der V vom 19. Mai 2010 über das Inverkehrbringen von
+Produkten nach ausländischen Vorschriften (AS 2010 2631).
 
 1
 
 680.11
-d.
 
 Alkoholmonopol
 
+1.
+2.
+
+d.
+
+die als Wein, Obstwein, verdünnter Obstwein, Bier, Frucht- und
+Beerenwein definierten Erzeugnisse mit einem Alkoholgehalt von nicht
+mehr als 15 Volumenprozenten ohne Zusatz von gebrannten Wassern,
+Naturweine aus frischen Weintrauben mit einem Alkoholgehalt von
+nicht mehr als 18 Volumenprozenten ohne Zusatz von gebrannten
+Wassern;
+
 Landwirt, Landwirtin: Bewirtschafter oder Bewirtschafterinnen im Sinne der
-Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 19986, die einen
+Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 19987, die einen
 Betrieb mit mindestens 1 Hektare, bei Betrieben mit Spezialkulturen mindestens 50 Aren und bei Betrieben mit Reben in Steil- und Terrassenlagen mindestens 30 Aren anrechenbarer Nutzfläche führen;
 
-e.7 Kleinproduzenten und -produzentinnen: Private, deren Jahresproduktion
+e.8 Kleinproduzenten und -produzentinnen: Private, deren Jahresproduktion
 200 Liter reinen Alkohol nicht übersteigt.
 
 2. Kapitel: Herstellung gebrannter Wasser
@@ -120,12 +129,9 @@ brennereien ist neben der fachlichen und persönlichen Eignung die Handlungsfäh
 
 hol- oder Lebensmittelgesetzgebung oder gegen entsprechende ausländische Vorschriften bestraft worden, so kann ihr die Konzession verweigert oder entzogen
 werden.
-3 Gewerbe- und Lohnbrennereien müssen für die Abnahme von gebrannten Wassern
 
-über amtlich geeichte Behälter, Waagen oder Durchlaufzähler verfügen.
-
-6
 7
+8
 
 2
 
@@ -137,6 +143,9 @@ Alkoholverordnung
 
 680.11
 
+3 Gewerbe- und Lohnbrennereien müssen für die Abnahme von gebrannten Wassern
+
+über amtlich geeichte Behälter, Waagen oder Durchlaufzähler verfügen.
 4 Gewerbebrennereien
 
 müssen für die Lagerung von gebrannten Wassern über
@@ -220,7 +229,7 @@ Inhaberin der Brennerei überbunden werden.
 
 Kontrollvorrichtungen dürfen nur durch die Organe der Eidgenössischen
 Alkoholverwaltung angebracht und entfernt werden. Die Eidgenössische Alkoholverwaltung kann den Inhaber oder die Inhaberin der Brennerei im Einzelfall
-ermächtigen, die Kontrollvorrichtung selber zu entfernen.8
+ermächtigen, die Kontrollvorrichtung selber zu entfernen.9
 
 3 Jede Beschädigung oder Störung ist unverzüglich zu melden.
 
@@ -234,7 +243,7 @@ genössischen Alkoholverwaltung angemeldet wurde.
 2 Die Eidgenössische Alkoholverwaltung kann andere Kontrollmassnahmen anord-
 
 nen, die ihr als gerechtfertigt erscheinen.
-Art. 139
+Art. 1310
 
 Landwirte und Landwirtinnen
 
@@ -245,8 +254,8 @@ Art. 14
 Einrichtungen, die zur Herstellung gebrannter Wasser dienen können und für welche
 keine Konzession besteht, unterstehen der Kontrolle der Eidgenössischen Alkoholverwaltung.
 
-8
 9
+10
 
 4
 
@@ -267,7 +276,7 @@ Mindestalkoholgehalt
 
 Erzeugnisse mit einem Alkoholgehalt von mehr als 1,2 Volumenprozenten werden
 fiskalisch belastet.
-Art. 1610
+Art. 1611
 
 Steuerpflichtige
 
@@ -306,7 +315,7 @@ sie im Besitz von Verlustscheinen aus erfolglosen Betreibungs- oder Konkursverfa
 Art. 18
 Die Steuerforderung entsteht:
 
-10
+11
 
 a.
 
@@ -333,7 +342,7 @@ Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juli 2009
 
 Alkoholmonopol
 
-d.11 auf eingeführten gebrannten Wassern im Zeitpunkt der Entstehung der Zollschuld (Art. 69 des Zollgesetzes vom 18. März 200512).
+d.12 auf eingeführten gebrannten Wassern im Zeitpunkt der Entstehung der Zollschuld (Art. 69 des Zollgesetzes vom 18. März 200513).
 
 3. Abschnitt: Veranlagung der inländischen Produktion
 Art. 19
@@ -369,7 +378,7 @@ Gradstärke, so sind sie jeweils am Ende des betreffenden Monats der Brennereiau
 am Ende des Rechnungsjahres auf Grund der Eintragungen in der Brennkarte veranlagt.
 4 Bei
 
-Landwirten und Landwirtinnen mit begrenztem steuerfreiem Eigenbedarf
+Landwirten und Landwirtinnen mit begrenztem steuerfreien Eigenbedarf
 erfolgt die Steuerabrechnung der über die steuerfreie Menge hinaus verbrauchten
 Spirituosen am Ende des Rechnungsjahres.
 
@@ -377,13 +386,13 @@ Spirituosen am Ende des Rechnungsjahres.
 
 Landwirt oder eine Landwirtin nicht mehr, so erfolgt die Besteuerung für das entsprechende Rechnungsjahr.
 
-11
 12
+13
 
 6
 
 Fassung gemäss Anhang 4 Ziff. 30 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 SR 631.0
 
 Alkoholverordnung
@@ -522,7 +531,7 @@ Alkoholverordnung
 sen je erwachsene, im Landwirtschaftsbetrieb ständig tätige Person und 1 Liter je
 Stück Grossvieh. Die Eidgenössische Alkoholverwaltung kann in den Fällen von
 Absatz 1 Buchstabe i die Höchstmenge des steuerfreien Eigenbedarfs in Abweichung von dieser Regel festsetzen.
-Art. 2613
+Art. 2614
 
 Steuerbegünstigung für Kleinproduzenten und -produzentinnen
 
@@ -574,7 +583,7 @@ In Räumen und Behältern, die als Verschlusslager dienen, dürfen Lagerinhaber 
 -inhaberinnen in Ausübung ihrer beruflichen Tätigkeit unter Steueraussetzung
 gebrannte Wasser aus eigener Produktion lagern.
 
-13
+14
 
 Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juli 2009
 (AS 2009 1757).
@@ -602,8 +611,8 @@ werden, wenn sie von einem durch die Eidgenössische Alkoholverwaltung anerkannt
 dokumente zwischen der Grenze und dem Steuerlager sowie umgekehrt anerkannt.
 3 Bei der Einfuhr muss die Steueraussetzung in der Zollanmeldung beantragt wer-
 
-den.14
-4 …15
+den.15
+4 …16
 
 Art. 32
 
@@ -636,15 +645,15 @@ Fehlmengen
 
 lichen Eingängen einerseits und dem Schlusslagerbestand und sämtlichen Ausgängen andererseits. Die Abrechnung der Fehlmenge erfolgt getrennt nach Steuersatzkategorie.
 
-14
 15
+16
 
 10
 
 Fassung gemäss Anhang 4 Ziff. 30 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 Aufgehoben durch Anhang 4 Ziff. 30 der Zollverordnung vom 1. Nov. 2006, mit Wirkung
-seit 1. Mai 2007 (SR 631.01).
+seit 1. Mai 2007 (AS 2007 1469).
 
 Alkoholverordnung
 
@@ -802,9 +811,9 @@ Grosshandel
 ein Bewilligungsgesuch einreichen, das die notwendigen Angaben über die benutzten Räume und die verantwortlichen Personen des Betriebes enthält.
 2 Für die Bewilligung wird eine Gebühr von 500 Franken pro Kalenderjahr erhoben.
 
-Art. 4416
+Art. 4417
 
-16
+17
 
 Aufgehoben durch Ziff. I der V vom 22. April 2009, mit Wirkung seit 1. Juli 2009
 (AS 2009 1757).
@@ -1088,7 +1097,7 @@ genössischen Alkoholverwaltung getroffen werden, sobald die gesetzlichen Voraus
 
 mit dem Erlass der Sicherstellungsverfügung ist bei der zuständigen
 Arrestbehörde ein Arrestgesuch nach Artikel 274 des Bundesgesetzes vom 11. April
-188917 über Schuldbetreibung und Konkurs zu stellen. Dem Gesuch sind eine Ausfertigung der Sicherstellungsverfügung, eine Bescheinigung über den Rechtsgrund
+188918 über Schuldbetreibung und Konkurs zu stellen. Dem Gesuch sind eine Ausfertigung der Sicherstellungsverfügung, eine Bescheinigung über den Rechtsgrund
 und die mutmassliche Höhe des sicherzustellenden Anspruches sowie ein Verzeichnis der zu arrestierenden Gegenstände und ihres Standortes beizulegen. Nach Erlass
 des Arrestbefehls ist unverzüglich am Arrestort Betreibung auf Pfändung anzuheben.
 3 Die Einreichung einer Beschwerde gegen die Sicherstellungsverfügung hemmt den
@@ -1108,7 +1117,7 @@ Gesuch hin Stundung gewähren.
 
 Schuldners oder der Schuldnerin die Eintreibung des zu leistenden Betrages als
 grosse Härte erscheinen liessen, auf Gesuch hin einen teilweisen oder vollständigen
-17
+18
 
 18
 
@@ -1145,32 +1154,32 @@ Die Eidgenössische Alkoholverwaltung vollzieht diese Verordnung.
 Art. 63
 Es werden aufgehoben:
 
-18
 19
 20
 21
 22
+23
 
 a.
 
-die Verordnung vom 6. April 196218 zum Alkohol- und zum Hausbrennereigesetz;
+die Verordnung vom 6. April 196219 zum Alkohol- und zum Hausbrennereigesetz;
 
 b.
 
-die Verordnung vom 21. August 199119 über die Selbstverkaufsabgabe auf
+die Verordnung vom 21. August 199120 über die Selbstverkaufsabgabe auf
 Kernobstbrand;
 
 c.
 
-die Verordnung vom 21. August 199120 über die Steuer auf Spezialitätenbrand und Spirituosen aus Hackfrüchten;
+die Verordnung vom 21. August 199121 über die Steuer auf Spezialitätenbrand und Spirituosen aus Hackfrüchten;
 
 d.
 
-die Verordnung vom 21. August 199121 über die Alkoholmonopolgebühren;
+die Verordnung vom 21. August 199122 über die Alkoholmonopolgebühren;
 
 e.
 
-die Verordnung vom 21. August 199122 über eine besondere Monopolgebühr
+die Verordnung vom 21. August 199123 über eine besondere Monopolgebühr
 auf gewissen Branntweinen, Likören und Bittern in Flaschen sowie auf
 Alcopops;
 [AS 1962 319, 1974 1966, 1982 701, 1997 390]
@@ -1187,23 +1196,23 @@ Alkoholmonopol
 
 f.
 
-die Verordnung vom 1. April 197023 über die Erhebung von Monopolgebühren auf Weinspezialitäten, Süssweinen, Wermut und hochgrädigen Naturweinen;
+die Verordnung vom 1. April 197024 über die Erhebung von Monopolgebühren auf Weinspezialitäten, Süssweinen, Wermut und hochgrädigen Naturweinen;
 
 g.
 
-die Verordnung vom 12. November 198424 über eine reduzierte Monopolgebühr auf alkoholhaltigen Schokoladen und Patisseriewaren;
+die Verordnung vom 12. November 198425 über eine reduzierte Monopolgebühr auf alkoholhaltigen Schokoladen und Patisseriewaren;
 
 h.
 
-die Verordnung vom 20. Dezember 198525 über eine reduzierte Monopolgebühr auf im Inland konzentriertem Naturwein.
+die Verordnung vom 20. Dezember 198526 über eine reduzierte Monopolgebühr auf im Inland konzentriertem Naturwein.
 
 3. Abschnitt: Inkrafttreten
 Art. 64
 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
-23
 24
 25
+26
 
 20
 
@@ -1215,14 +1224,14 @@ Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
 Alkoholverordnung
 
-Anhang26
+Anhang27
 
 Übernahmepreis für Kernobstbrand
 Der Übernahmepreis der Eidgenössischen Alkoholverwaltung für Kernobstbrand
 beträgt je Liter 100 Prozent Alkohol franko Übernahmestelle:
 Franken
 
-26
+27
 
 a.
 
