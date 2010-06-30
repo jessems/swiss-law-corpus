@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordonnance du 16 juin 2006 relative aux émoluments perçus par l'Office fédéral de l'agriculture (OEmol-OFAG)"
 short: "OEmol-OFAG"
 lang: "fr"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20060801-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,25 +17,40 @@ par l’Office fédéral de l’agriculture
 910.11
 
 (OEmol-OFAG)
-du 16 juin 2006 (Etat le 4 juillet 2006)
+du 16 juin 2006 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
 de l’administration1,
 arrête:
-Art. 1
+Art. 12
 
 Champ d’application
 
-La présente ordonnance régit les émoluments perçus par l’Office fédéral de l’agriculture, y compris les stations fédérales de recherches agronomiques (office), pour
-les prestations fournies et les décisions rendues en vertu de la loi du 29 avril 1998
-sur l’agriculture2 et de ses dispositions d’exécution.
-Art. 2
+1 La
+
+présente ordonnance régit les émoluments perçus par l’Office fédéral de
+l’agriculture (OFAG), y compris les stations fédérales de recherches agronomiques,
+pour les prestations fournies et les décisions rendues en vertu de la loi du 29 avril
+1998 sur l’agriculture3 et de ses dispositions d’exécution, et pour les prestations de
+services statistiques visées par la loi du 9 octobre 1992 sur la statistique fédérale4.
+
+2 Au surplus, elle régit les émoluments perçus par les organes d’exécution auxquels
+
+l’OFAG a confié des tâches d’exécution.
+Art. 25
 
 Applicabilité de l’ordonnance générale sur les émoluments
 
-L’ordonnance générale du 8 septembre 2004 sur les émoluments3 s’applique, sauf
-disposition particulière de la présente ordonnance.
+1 L’ordonnance
+
+générale du 8 septembre 2004 sur les émoluments (OGEmol)6
+s’applique, sauf disposition particulière de la présente ordonnance.
+
+2 Les art. 2, al. 2, et 6 à 14 OGEmol s’appliquent par analogie à la perception
+
+d’émoluments par les organes d’exécution auxquels l’OFAG a confié des tâches
+d’exécution.
 Art. 3
 
 Dérogations au champ d’application
@@ -43,78 +58,103 @@ Dérogations au champ d’application
 1 Les tarifs des émoluments pour l’attribution et la gestion des importations de
 
 produits agricoles avec permis général d’importation (PGI) sont fixés à l’annexe 7
-de l’ordonnance du 7 décembre 1998 sur les importations agricoles4.
-2 Les émoluments pour les contrôles effectués en rapport avec l’établissement d’un
-
-passeport phytosanitaire de remplacement ou d’un certificat phytosanitaire pour
-l’exportation et les contrôles phytosanitaires à la frontière sont régis par l’art. 48 de
-l’ordonnance du 28 février 2001 sur la protection des végétaux5.
-3 La présente ordonnance n’est pas applicable aux prestations fournies à des tiers qui
-
-entendent se servir des résultats à des fins commerciales. Ces prestations font l’objet
-d’une rétribution convenue selon le principe de la couverture totale des coûts et aux
-conditions du marché.
+de l’ordonnance du 7 décembre 1998 sur les importations agricoles7.
 
 RO 2006 2689
 1
 RS 172.010
 2
-RS 910.1
+Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2315).
 3
-RS 172.041.1
+RS 910.1
 4
-RS 916.01
+RS 431.01
 5
-RS 916.20
+Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2315).
+6
+RS 172.041.1
+7
+RS 916.01
 
 1
 
 910.11
-Art. 4
 
 Agriculture
 
+2 Les émoluments pour les contrôles effectués en rapport avec l’établissement d’un
+
+passeport phytosanitaire de remplacement ou d’un certificat phytosanitaire pour
+l’exportation et les contrôles phytosanitaires à la frontière sont régis par l’art. 48 de
+l’ordonnance du 28 février 2001 sur la protection des végétaux8.
+3 ... 9
+
+Art. 3a10
+
+Renonciation aux émoluments
+
+L’Office fédéral de la statistique ne paie pas d’émolument pour l’acquisition de
+prestations de services statistiques de l’OFAG.
+Art. 411
+
 Calcul des émoluments
 
-1 Les émoluments sont calculés d’après les tarifs mentionnés à l’annexe.
-2 Si l’annexe n’indique pas de tarif ou qu’elle fixe une fourchette tarifaire des émo-
+1 Les émoluments sont calculés conformément aux tarifs des annexes 1 et 2.
+2 Si les annexes n’indiquent pas de tarif ou qu’elles fixent une fourchette tarifaire au
+lieu d’un forfait, les émoluments sont calculés en fonction du temps consacré, le cas
+échéant dans les limites de la fourchette tarifaire. Le tarif horaire est de 90 à
+200 francs selon les connaissances requises de la part du personnel exécutant.
+3 Lorsqu’une décision ou une prestation pour laquelle un tarif est fixé dans les an-
 
-luments au lieu d’un forfait, les émoluments sont calculés en fonction du temps
-consacré, le cas échéant dans les limites de la fourchette tarifaire. Le tarif horaire est
-de 90 à 200 francs selon les connaissances requises de la part du personnel exécutant.
-3 Lorsqu’une décision ou une prestation pour laquelle un tarif est fixé à l’annexe
-
-occasionne un travail d’une ampleur inhabituelle, les émoluments sont calculés selon
-l’al. 2.
+nexes occasionne un travail d’une ampleur inhabituelle, les émoluments sont calculés selon l’al. 2.
 Art. 5
 
 Supplément
 
 L’office peut percevoir des suppléments allant jusqu’à 50 % pour les prestations et
 les décisions sollicitées d’urgence ou en dehors des heures normales de travail.
+Art. 5a12
+
+Acquisition de données laitières et d’évaluations
+
+Les émoluments fixés à l’annexe 2 doivent être payés à l’avance.
 Art. 6
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 18 octobre 2000 sur les émoluments perçus par l’Office fédéral de
-l’agriculture6 est abrogée.
+l’agriculture13 est abrogée.
 Art. 7
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2006.
-
-6
+8
+9
+10
+11
+12
+13
 
 2
 
+RS 916.20
+Abrogé par le ch. I de l'O du 12 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2315).
+Introduit par le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2315).
+Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2315).
+Introduit par le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2315).
 [RO 2000 2698, 2001 1191 art. 51 ch. 5, 2003 152 ch. II 5319, 2005 3035 art. 69 ch. 1]
 
 910.11
 
 Emoluments perçus par l'Office fédéral de l'agriculture
 
-Annexe
+Annexe 1
 (art. 4, al. 1)
 
 Emoluments perçus pour des prestations et décisions
@@ -123,7 +163,7 @@ Francs
 
 1
 
-Ordonnance du 22 septembre 1997 sur l’agriculture biologique7:
+Ordonnance du 22 septembre 1997 sur l’agriculture biologique14:
 
 1.1
 
@@ -152,7 +192,7 @@ Examen d’une demande de prolongation d’autorisation
 
 Etablissement d’un justificatif visé à l’art. 16b, al. 2, let. b, de
 l’ordonnance du DFE du 22 septembre 1997 sur l’agriculture
-biologique8
+biologique15
 
 50
 
@@ -160,7 +200,7 @@ biologique8
 
 2
 
-Ordonnance du 7 décembre 1998 sur les zones agricoles9:
+Ordonnance du 7 décembre 1998 sur les zones agricoles16:
 
 2.1
 
@@ -185,7 +225,7 @@ des limites de zones (art. 6); plusieurs requérants
 
 Ordonnance de l’OFAG du 7 décembre 1998 concernant
 le contrôle des moûts de raisin, jus de raisin et vins destinés
-à l’exportation10:
+à l’exportation17:
 
 3.1
 
@@ -210,10 +250,10 @@ b. cendre seule, gravimétrie
 150
 80
 
-7
-8
-9
-10
+14
+15
+16
+17
 
 RS 910.18
 RS 910.181
@@ -230,7 +270,7 @@ Francs
 
 4
 
-Ordonnance du 7 décembre 1998 sur les semences11:
+Ordonnance du 7 décembre 1998 sur les semences18:
 
 4.1
 
@@ -258,7 +298,7 @@ b. espèces de trèfles et de graminées
 5
 
 Ordonnance du DFE du 7 décembre 1998 sur les semences et
-plants12:
+plants19:
 
 5.1
 
@@ -298,7 +338,7 @@ Contrôle cultural, par échantillon
 
 6
 
-Ordonnance du 18 mai 2005 sur les produits phytosanitaires13:
+Ordonnance du 18 mai 2005 sur les produits phytosanitaires20:
 
 6.1
 
@@ -324,9 +364,9 @@ des documents visés à l’annexe 3 doit être produite
 
 6.3
 
-11
-12
-13
+18
+19
+20
 
 4
 
@@ -369,7 +409,7 @@ Etablissement d’une permission de vente (art. 30)
 
 7
 
-Ordonnance du 10 janvier 2001 sur les engrais14:
+Ordonnance du 10 janvier 2001 sur les engrais21:
 
 7.1
 
@@ -409,7 +449,7 @@ Cr, Cu, Hg, Mo, Ni, Pb, Zn
 8
 
 Ordonnance du 26 mai 1999 sur la production et la mise dans
-le commerce des aliments pour animaux15:
+le commerce des aliments pour animaux22:
 
 8.1
 
@@ -445,8 +485,8 @@ l’assentiment du premier titulaire (art. 9)
 8.5
 8.6
 
-14
-15
+21
+22
 
 Contrôle d’un aliment pour animaux (art. 25) si le produit est
 conforme; sinon, l’émolument est calculé selon l’art. 4, al. 2
@@ -460,6 +500,129 @@ RS 916.307
 
 910.11
 
+Agriculture
+
+Annexe 223
+(art. 4, al. 1, et art. 5a)
+
+Emoluments pour l’acquisition de données laitières
+et d’évaluations
+Francs
+y compris 7,6 % de TVA
+
+1
+1.1
+
+1.2
+
+1.3
+
+23
+24
+
 6
+
+Données laitières des exploitations individuelles
+Données portant sur la production laitière des exploitations
+a. Livraisons mensuelles et adresse
+(nom; prénom; rue; no; NPA; lieu)
+b. Données disponibles en complément de a:
+– canton d’appartenance;
+– exploitation à l’année ou d’estivage;
+– région selon le cadastre de la production
+(montagne ou plaine);
+– nombre de vaches laitières;
+– mode de production (bio ou traditionnel)
+c. Données disponibles en complément de a ou de a et b:
+– commune d’appartenance;
+– zone selon le cadastre de la production;
+– nombre d’UGB;
+– surface agricole utile (SAU)
+d. Eventuellement, données supplémentaires disponibles
+sur demande
+Données des exploitations portant sur la mise en valeur
+du lait
+e. Quantités transformées mensuellement, par produit et
+par utilisateur, y compris les données suivantes:
+– commune d’appartenance;
+– canton d’appartenance;
+– exploitation à l’année ou d’estivage;
+– vente directe ou non;
+– mise en valeur de lait bio ou non;
+– mise en valeur de lait produit sans ensilage ou non
+Aucun émolument n’est prélevé
+a. de personnes soumises à annonce qui acquièrent les
+données annoncées par elles;
+b. pour l’acquisition de données laitières selon les annexes 1
+et 2 de l’ordonnance du 30 octobre 2002 sur les interprofessions et les organisations de producteurs24.
+
+0.20 par producteur
+de lait
+Données laitières
+des exploitations
+individuelles (a et b)
+0.25 par producteur
+de lait
+Données laitières des
+exploitations individuelles (a et c) 0.25;
+(a, b et c) 0.30 par
+producteur de lait
+au maximum 0.30 par
+producteur de lait
+0.50 par produit
+transformé selon la
+liste des produits
+TSM et par utilisateur
+de lait; au maximum
+5 par utilisateur de
+lait
+
+Introduite par le ch. II al. 1 de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2315).
+RS 919.117.72
+
+Emoluments perçus par l'Office fédéral de l'agriculture
+
+910.11
+
+Francs
+y compris 7,6 % de TVA
+
+2
+
+3
+
+Evaluations standard
+Abonnement annuel pour l’accès à la plateforme d’évaluation
+de l’OFAG, pour pouvoir télécharger les évaluations standard
+des domaines suivants:
+– Structures des exploitations laitières en Suisse
+– Mise en valeur
+– Marché
+– Dépenses de la Confédération
+Evaluations individuelles sur demande et acquisitions
+d’évaluations standard individuelles
+– Evaluation individuelle sur la base des données laitières
+disponibles (pas de données d’exploitation)
+– Acquisition d’évaluations standard pour lesquelles la
+personne intéressée n’a pas souscrit d’abonnement
+
+Abonnement pour
+1 personne physique:
+300 par année;
+abonnement pour
+1 entreprise (2–5
+personnes physiques):
+600 par année
+
+Selon le temps
+consacré tarif horaire
+de 100
+
+7
+
+910.11
+
+8
 
 Agriculture
