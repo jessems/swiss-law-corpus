@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.13"
 title: "Reglement über den Vollzug der Haft im Bereich des Ausländerrechts"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/22888/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/22890/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5210"
 format: "pdf"
 ---
@@ -27,22 +27,23 @@ I. Dispositions générales
 Art. 1
 Objet
 Le présent règlement détermine le lieu et le régime de la détention
-applicable, à titre de mesure de contrainte en matière de droit des
-étrangers, pour la durée de la préparation de la décision sur le droit de
-séjour ou en vue du refoulement.
+applicable, à titre de mesures de contrainte en matière de droit des
+étrangers, pour la rétention, la détention pour insoumission, la détention en
+phase préparatoire ou en vue du renvoi.
+Art. 1a
+Autorité de placement
+Le Service de la population et des migrants est l’autorité de placement
+dans le domaine des mesures de contrainte du droit des étrangers. Toute
+décision de transfert de personnes incarcérées dans le secteur des mesures
+de contrainte, à l’exclusion des mesures à caractère disciplinaire, doit
+impérativement lui être soumise au préalable. Demeurent réservées les
+situations d’urgence.
 Art. 2
 
 Droits et devoirs des détenus
 a) Droits
 1 Les détenus ont droit à un traitement correct et respectueux de leur
 personne.
-2 Leurs droits ne sont limités que dans la mesure imposée par le but de la
-détention, la bonne marche de l’établissement et les exigences de la vie en
-communauté.
-3 Les restrictions doivent être proportionnelles au but poursuivi.
-Art. 3
-b) Devoirs
-1 Les détenus doivent observer les dispositions du présent règlement.
 
 1
 
@@ -50,9 +51,15 @@ Détention en matière de droit des étrangers – R
 
 114.22.13
 
-2 Ils
+2 Leurs droits ne sont limités que dans la mesure imposée par le but de la
 
-doivent se conformer aux ordres généraux ou particuliers et sont
+détention, la bonne marche de l’établissement et les exigences de la vie en
+communauté.
+3 Les restrictions doivent être proportionnelles au but poursuivi.
+Art. 3
+b) Devoirs
+1 Les détenus doivent observer les dispositions du présent règlement.
+2 Ils doivent se conformer aux ordres généraux ou particuliers et sont
 soumis au régime disciplinaire prévu par le présent règlement.
 3 Ils sont responsables du dommage causé à l’Etat lorsqu’ils provoquent,
 intentionnellement ou par négligence grave, des dégâts ou des mesures
@@ -69,29 +76,34 @@ II. Lieu d’exécution de la détention
 Art. 5
 Etablissement
 1 La détention est exécutée dans un secteur fermé de la Prison centrale (ciaprès : l’établissement).
-2 Si l’état de la procédure le permet ou si la durée de la détention a dépassé
-deux mois, la personne détenue est, dans la mesure du possible, transférée
-dans un établissement hors canton, prévu spécialement pour l’exécution de
-la détention en matière de droit des étrangers.
+2 En fonction de l’état de la procédure, du nombre de places de détention
+disponibles dans l’établissement et du comportement de la personne
+détenue, un transfert peut être ordonné par le Service de la population et
+des migrants dans un établissement hors canton prévu spécialement pour
+l’exécution de la détention en matière de droit des étrangers.
 Art. 6
+
 Séparation d’autres catégories de détenus
+
 1 Les détenus sont placés dans un secteur distinct de ceux qui sont destinés
+
 à la détention préventive ou à l’exécution des peines.
 2 Le principe de la séparation d’autres catégories de détenus s’applique
 également, en règle générale, aux promenades, aux loisirs, aux repas et au
 travail.
-III. Régime de détention
-1. Accueil des détenus
-Art. 7
-Communications
-Le Service de la population et des migrants et le Tribunal cantonal
-communiquent au chef du Service leurs décisions concernant la détention
+
 2
 
 Détention en matière de droit des étrangers – R
 
 114.22.13
 
+III. Régime de détention
+1. Accueil des détenus
+Art. 7
+Communications
+Le Service de la population et des migrants et le Tribunal cantonal
+communiquent au chef du Service leurs décisions concernant la détention
 et les éventuelles particularités du régime de détention applicables au
 détenu.
 Art. 8
@@ -121,26 +133,25 @@ a) le droit du détenu à demander l’assistance d’un avocat d’office ;
 b) le droit du détenu d’avertir la personne de son choix ainsi que son
 mandataire ;
 c) le droit du détenu à faire appel à un aumônier de prison.
-
 Art. 10
 Contrôle d’entrée et effets personnels
 1 A son arrivée, chaque détenu fait l’objet d’un contrôle concernant ses
 effets et comprenant, en règle générale, une fouille ; l’article 23 al. 2 et 3
 est applicable.
-2 Le détenu dispose en principe de ses affaires personnelles. Le surveillantchef ou l’un de ses remplaçants séquestre les objets dangereux et les
-substances interdites, les objets qui peuvent servir à une évasion et ceux
-qui sont de nature à perturber l’ordre intérieur.
-3 Les médicaments en la possession du détenu lui sont retirés ; ils sont
-administrés sur ordre médical.
-
 3
 
 Détention en matière de droit des étrangers – R
 
 114.22.13
 
-4 L’argent est déposé contre quittance. Le détenu peut en disposer. Sur
+2 Le détenu dispose en principe de ses affaires personnelles. Le surveillant-
 
+chef ou l’un de ses remplaçants séquestre les objets dangereux et les
+substances interdites, les objets qui peuvent servir à une évasion et ceux
+qui sont de nature à perturber l’ordre intérieur.
+3 Les médicaments en la possession du détenu lui sont retirés ; ils sont
+administrés sur ordre médical.
+4 L’argent est déposé contre quittance. Le détenu peut en disposer. Sur
 demande, il est informé de la situation de son compte.
 Art. 11
 
@@ -154,14 +165,31 @@ mise en liberté.
 3 Le chef du Service peut ordonner la confiscation des objets séquestrés
 ainsi que leur destruction. Le cas échéant, les autorités compétentes sont
 avisées.
+Art. 11a Bagages de départ
+1 Lors du départ, le personnel de l’établissement se charge, avec le détenu
+concerné, du tri et de la préparation des bagages en fonction des directives
+des compagnies aériennes. Si nécessaire, des valises ou sacs de sport
+seront mis à la disposition du détenu.
+2 La quantité maximale de bagages que le détenu pourra emporter lors de
+son départ de Suisse lui est communiquée. En cas de besoin, le détenu
+contactera une personne de son choix afin de se faire amener les bagages
+auprès de l’établissement. Le détenu est informé que le surplus de bagages
+qui ne sera pas emporté lors du départ ou repris par la personne de contact
+sera remis à une œuvre caritative ou détruit.
 2. Service intérieur et travail
-
 Art. 12
 Cellule
 1 Les détenus peuvent être placés dans des cellules communes.
 2 Chaque détenu est responsable de l’ordre et de la propreté dans sa cellule.
 Il est responsable des dégâts causés au mobilier et aux installations,
 conformément à l’article 3 al. 3 du présent règlement.
+
+4
+
+Détention en matière de droit des étrangers – R
+
+114.22.13
+
 Art. 13
 Habillement
 1 Les détenus portent leurs propres habits ; les règles de l’hygiène doivent
@@ -182,12 +210,6 @@ la mesure du possible, des travaux et des occupations.
 compatibles avec la bonne marche de l’établissement.
 3 A l’exception du service intérieur, les détenus ne peuvent être astreints au
 travail.
-4
-
-Détention en matière de droit des étrangers – R
-
-114.22.13
-
 Art. 16
 b) Pécule et rémunération
 1 Pour le travail qui leur a été fourni par l’établissement, les détenus
@@ -208,6 +230,12 @@ Repas
 Art. 19
 Alimentation particulière
 Une nourriture particulière est servie, sur demande, notamment :
+5
+
+Détention en matière de droit des étrangers – R
+
+114.22.13
+
 a) aux détenus ayant besoin, sur ordonnance médicale, d’un régime
 alimentaire spécial ;
 b) aux détenus qui, selon leurs convictions religieuses, observent
@@ -224,16 +252,12 @@ effets analogues sont interdites.
 2 Les médicaments prescrits par le médecin sont administrés sous contrôle.
 3 Les dispositions du présent règlement concernant la séquestration et la
 confiscation demeurent réservées.
-
-5
-
-Détention en matière de droit des étrangers – R
-
-114.22.13
-
 Art. 22
+
 Hygiène
+
 1 Chaque détenu est tenu de respecter les règles de l’hygiène et de faire
+
 chaque jour sa toilette, notamment le matin au lever.
 2 Il doit utiliser au moins une fois par semaine les douches mises à sa
 disposition.
@@ -253,6 +277,12 @@ Art. 24
 Mesures spéciales
 1 Des mesures spéciales peuvent être prises par le chef du Service, le
 surveillant-chef ou l’un de ses remplaçants à l’encontre de détenus qui
+6
+
+Détention en matière de droit des étrangers – R
+
+114.22.13
+
 présentent un risque élevé d’évasion ou que l’on soupçonne de vouloir
 commettre des lésions corporelles, se blesser intentionnellement ou
 endommager des objets.
@@ -267,22 +297,15 @@ Promenade
 plein air d’une heure au moins.
 2 Les détenus présentant un risque d’évasion font leur promenade
 individuellement.
-
-6
-
-Détention en matière de droit des étrangers – R
-
-114.22.13
-
 Art. 26
 
 Service médical
 a) En général
 1 Les détenus malades ou blessés ont droit à une assistance médicale
 adaptée aux circonstances.
-2 Le médecin de l’établissement (ci-après : le médecin) intervient à la
-demande du détenu ; si les circonstances l’exigent, le médecin est appelé
-d’office.
+2 Le médecin de l’établissement (ci-après : le médecin) ou l’infirmière de
+prison interviennent à la demande du détenu ; si les circonstances
+l’exigent, le médecin est appelé d’office.
 3 Les détenus qui désirent une consultation médicale s’annoncent au
 personnel de service ; celui-ci contacte l’infirmière de prison. Dans les cas
 urgents, le médecin et le chef du Service sont avisés immédiatement.
@@ -290,16 +313,25 @@ Art. 27
 
 b) Cas particuliers
 
-1 Le médecin peut faire appel à des spécialistes.
-2
+1 Le service de santé de l’établissement est compétent pour prendre les
 
-Les détenus qui doivent être hospitalisés en raison de souffrances
-physiques ou psychiques sont transférés, sur ordre du médecin et avec
-l’accord du Service de la population et des migrants, dans un établissement
-hospitalier. En cas d’urgence, le chef du Service peut ordonner lui-même
-l’hospitalisation ; le Service de la population et des migrants en est
-informé.
-3 Des soins dentaires ne sont dispensés qu’en cas d’urgence.
+mesures médicales adéquates que requiert chaque situation. Ledit service
+est seul compétent pour déterminer si la poursuite de la détention
+administrative s’avère inappropriée en raison de l’état de santé – physique
+ou psychique – d’un détenu. Le médecin peut faire appel à des spécialistes.
+Des soins dentaires ne sont dispensés qu’en cas d’urgence.
+2 Si, en raison de l’état de santé d’un détenu, un transfert urgent à
+destination d’un établissement hospitalier s’avère indispensable, la
+direction de l’établissement – à la suite de l’avis du médecin – ordonne les
+mesures nécessaires. Le Service de la population et des migrants en est
+7
+
+Détention en matière de droit des étrangers – R
+
+114.22.13
+
+informé au plus tard le premier jour ouvrable suivant. Le transfert suspend
+la détention administrative.
 Art. 28
 c) Frais
 Les frais médicaux et pharmaceutiques sont supportés par l’Etat lorsque les
@@ -313,13 +345,6 @@ Assistance sociale
 problèmes relatifs à la situation personnelle, matérielle et familiale ainsi
 que, le cas échéant, de régler les relations des détenus avec les autorités et
 avec les tiers.
-
-7
-
-Détention en matière de droit des étrangers – R
-
-114.22.13
-
 Art. 30
 
 Encadrement spirituel
@@ -339,6 +364,13 @@ c) Restrictions
 Les visites des aumôniers et des représentants religieux et le droit
 d’assister aux services religieux peuvent être limités ou suspendus pour des
 raisons de sécurité et d’ordre.
+
+8
+
+Détention en matière de droit des étrangers – R
+
+114.22.13
+
 5. Loisirs
 Art. 33
 Loisirs en commun
@@ -347,12 +379,10 @@ temps ensemble. Toutefois, ils peuvent être consignés en cellule si des
 raisons de sécurité le commandent.
 Art. 34
 Lecture
-Les détenus peuvent emprunter des ouvrages à la bibliothèque de
+1 Les détenus peuvent emprunter des ouvrages à la bibliothèque de
 l’établissement.
 2 Ils peuvent, à leurs frais, commander des livres et s’abonner à des
 journaux ou à des revues.
-1
-
 Art. 35
 
 Appareils
@@ -363,13 +393,6 @@ et de radio mis à leur disposition par l’établissement. La détention
 d’appareils personnels de télévision et de radio n’est pas autorisée.
 2 La détention et l’utilisation d’autres appareils et instruments sont réglés
 de cas en cas par le surveillant-chef ou l’un de ses remplaçants.
-
-8
-
-Détention en matière de droit des étrangers – R
-
-114.22.13
-
 Art. 36
 Travaux d’agrément
 1 Les détenus peuvent, à leurs frais, exécuter des travaux artistiques, du
@@ -384,6 +407,13 @@ Art. 38
 Restrictions
 Les loisirs peuvent être restreints ou supprimés pour des raisons d’ordre ou
 de sécurité.
+
+9
+
+Détention en matière de droit des étrangers – R
+
+114.22.13
+
 6. Relations avec l’extérieur
 Art. 39
 Principes
@@ -409,13 +439,6 @@ Art. 41
 Autorités et défenseurs
 La correspondance et les communications téléphoniques avec les autorités
 suisses et les défenseurs ne sont pas contrôlées.
-
-9
-
-Détention en matière de droit des étrangers – R
-
-114.22.13
-
 Art. 42
 
 Visites
@@ -433,7 +456,14 @@ l’établissement ; sur demande, il doivent justifier de leur identité et
 indiquer le motif de leur visite.
 3 La remise d’objets lors des visites ne peut se faire qu’avec l’autorisation
 du personnel de l’établissement.
+10
+
+Détention en matière de droit des étrangers – R
+
+114.22.13
+
 4 En présence d’indices concrets faisant craindre un risque de délits liés à
+
 la drogue ou d’autres risques pour la sécurité, les visites ont lieu dans une
 cabine munie d’une vitre de séparation.
 5 Pour des raisons de sécurité, la visite peut être soumise à la condition que
@@ -452,13 +482,6 @@ Art. 46
 Argent
 Les visiteurs peuvent remettre au personnel de l’argent liquide pour les
 détenus. L’argent est remis contre quittance.
-
-10
-
-Détention en matière de droit des étrangers – R
-
-114.22.13
-
 7. Dispositions disciplinaires
 Art. 47
 Infractions
@@ -476,6 +499,12 @@ d) la perturbation du déroulement du travail ;
 e) les contacts interdits avec des personnes extérieures à l’établissement
 ou avec d’autres détenus ;
 f) tout acte qui constitue une infraction pénale.
+11
+
+Détention en matière de droit des étrangers – R
+
+114.22.13
+
 Art. 48
 Sanctions disciplinaires
 1 Les sanctions disciplinaires sont :
@@ -493,13 +522,6 @@ et spirituelle, à la correspondance ainsi que, dès le troisième jour, à la
 promenade.
 4 Les sanctions disciplinaires peuvent être cumulées.
 5 La responsabilité civile et pénale est réservée.
-
-11
-
-Détention en matière de droit des étrangers – R
-
-114.22.13
-
 Art. 49
 Compétence et procédure
 1 Les sanctions disciplinaires sont prononcées par le chef du Service.
@@ -517,6 +539,13 @@ avant ou pendant l’enquête, toutes les mesures de sûreté nécessaires afin 
 garantir le bon déroulement de l’enquête (consignement du détenu en
 cellule, mesures de contrainte, …) ; il en avise au plus tôt le chef du
 Service.
+
+12
+
+Détention en matière de droit des étrangers – R
+
+114.22.13
+
 8. Protection juridique
 Art. 50
 Entretien
@@ -524,31 +553,24 @@ Le détenu a le droit de s’entretenir avec le surveillant-chef ou le chef du
 Service.
 Art. 51
 Plaintes
-détenu a le droit de formuler des plaintes contre les membres du
+1 Le détenu a le droit de formuler des plaintes contre les membres du
 personnel des prisons et contre le chef du Service. La plainte doit être
 déposée dans les dix jours qui suivent le comportement incriminé.
 2 Les plaintes à l’encontre du personnel sont adressées au chef du Service,
 oralement ou par écrit ; la plainte orale est consignée dans un procèsverbal, signé par le détenu.
 3 Les plaintes contre le chef du Service sont déposées sous pli fermé auprès
 de celui-ci, à l’attention de la Direction de la sécurité et de la justice.
-1 Le
-
 Art. 52
 Recours
 1 Les décisions du chef du Service peuvent faire l’objet d’un recours
 auprès de la Direction de la sécurité et de la justice.
 2 Pour le surplus, le code de procédure et de juridiction administrative est
 applicable.
-12
-
-Détention en matière de droit des étrangers – R
-
-114.22.13
-
 Art. 53
 Contrôle lors de transferts
-Les transferts dans un autre établissement sont soumis au contrôle du
-président de la Cour du Tribunal cantonal en charge du droit des étrangers.
+Le Service de la population et des migrants informe le président de la Cour
+du Tribunal cantonal en charge du droit des étrangers des transferts de
+détenus effectués dans un autre établissement.
 IV. Dispositions finales
 Art. 54
 Modifications
@@ -558,10 +580,17 @@ Modifications
 2 Le règlement du 6 juillet 1993 de la Prison centrale (RSF 341.2.21) est
 modifié comme il suit :
 ...
+
+13
+
+Détention en matière de droit des étrangers – R
+
+114.22.13
+
 Art. 55
 Entrée en vigueur et publication
 1 Le présent règlement entre en vigueur le 1er mai 1997.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 imprimé en livrets.
 
-13
+14
