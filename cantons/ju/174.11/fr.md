@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "174.11"
 title: "Ordonnance concernant l'adjudication des marchés publics"
 lang: "fr"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/45669/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/45673/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8525"
 format: "pdf"
 ---
@@ -76,14 +76,13 @@ majoritairement dominés par l'un des pouvoirs adjudicateurs énumérés
 sous lettres a à d, pour autant qu'ils exécutent, en Suisse, des tâches dans
 les secteurs EETT;
 g) les autres adjudicateurs selon les traités internationaux en vigueur.
-2
-
 Sont en outre soumis aux règles régissant l’adjudication des marchés
 publics, les marchés dont le coût total est subventionné à plus de 50 % par
 des fonds publics.
-3
+2
 
-La Banque cantonale jurassienne n’est pas assujettie à la législation sur les
+3 La Banque cantonale jurassienne n’est pas assujettie à la législation sur les
+
 marchés publics.
 Exceptions
 
@@ -104,9 +103,8 @@ défense générale et l'armée.
 2
 
 174.11
-2
+2 L'adjudicateur n'est pas tenu d'adjuger un marché selon les règles régissant
 
-L'adjudicateur n'est pas tenu d'adjuger un marché selon les règles régissant
 l’adjudication des marchés publics :
 a) lorsque celui-ci risque de mettre en danger l'ordre et la sécurité publics;
 b) lorsque la protection de la santé et de la vie de personnes, d'animaux ou
@@ -120,10 +118,9 @@ procédures
 Art. 6 1 Les marchés publics peuvent être adjugés selon la procédure
 ouverte, la procédure sélective, la procédure sur invitation ou la procédure de
 gré à gré.
-2
-
 L’adjudicateur peut également recourir à l’une des formes de concours
 prévues aux articles 72 et suivants.
+2
 
 Choix de la
 procédure
@@ -137,9 +134,8 @@ marché
 
 Art. 8 1 La valeur du marché englobe toute forme de rémunération. La taxe
 sur la valeur ajoutée (TVA) n’est pas prise en compte.
-2
+2 Les règles régissant l’adjudication des marchés publics ne doivent pas être
 
-Les règles régissant l’adjudication des marchés publics ne doivent pas être
 contournées en divisant le marché.
 Exceptions
 
@@ -198,16 +194,14 @@ b) la valeur et la nature du marché;
 c) le pays d'origine de la prestation;
 d) la disposition de l'alinéa 1 en vertu de laquelle le marché a été adjugé de
 gré à gré.
-
 Définitions
 a) Procédure
 ouverte
 
 Art. 10 1 En procédure ouverte, l’adjudicateur lance un appel d’offres public
 pour le marché prévu. Chaque soumissionnaire peut présenter une offre.
-2
+2 Les offres sont évaluées en fonction de critères d’aptitude, puis en fonction
 
-Les offres sont évaluées en fonction de critères d’aptitude, puis en fonction
 de critères d’adjudication.
 
 4
@@ -220,20 +214,19 @@ sélective
 Art. 11 1 En procédure sélective, l’adjudicateur lance un appel d’offres public
 pour le marché prévu. Chaque candidat peut présenter une demande de
 participation.
-2
-
 L’adjudicateur décide, en fonction de critères d’aptitude, quels sont les
 candidats qui peuvent présenter une offre. Cette décision est communiquée à
 l’ensemble des candidats. Elle est sommairement motivée et indique la voie
 de recours.
-3
+2
 
-L’adjudicateur peut limiter le nombre de soumissionnaires s’il n’est pas
+3 L’adjudicateur
+
+peut limiter le nombre de soumissionnaires s’il n’est pas
 compatible avec un déroulement rationnel de la procédure d’adjudication. Une
 concurrence réelle doit cependant être garantie.
-4
+4 Si l’adjudicateur entend limiter le nombre de soumissionnaires, il est tenu de
 
-Si l’adjudicateur entend limiter le nombre de soumissionnaires, il est tenu de
 l’annoncer dans l’appel d’offres ou dans les documents d’appel d’offres. Il doit
 parallèlement chiffrer cette limite et fixer les critères de sélection ainsi que leur
 pondération respective.
@@ -243,12 +236,10 @@ invitation
 Art. 12 1 En procédure sur invitation, l’adjudicateur choisit les
 soumissionnaires qu’il entend inviter à lui remettre une offre, sans procéder
 préalablement à un appel d’offres public.
-2
+2 Dans la mesure du possible, il demande au minimum trois offres.
 
 d) Procédure de
 gré à gré
-
-Dans la mesure du possible, il demande au minimum trois offres.
 
 Art. 13 En procédure de gré à gré, l’adjudicateur adjuge le marché
 directement à un soumissionnaire, sans procéder à un appel d’offres public.
@@ -273,13 +264,11 @@ civil est déterminante.
 
 174.11
 
-2
+2 Les marchés de construction qui n’atteignent pas séparément la valeur de
 
-Les marchés de construction qui n’atteignent pas séparément la valeur de
 deux millions de francs et qui, additionnés, ne dépassent pas 20 % de la
 valeur totale de l’ouvrage, sont passés selon les dispositions applicables aux
 marchés publics non soumis aux traités internationaux (clause "de minimis").
-
 b) Marchés de
 fournitures et de
 services
@@ -292,14 +281,12 @@ a) soit selon la valeur totale effective des marchés répétitifs passés au co
 des douze derniers mois;
 b) soit selon la valeur estimée des marchés répétitifs au cours de l’exercice
 ou dans les douze mois qui suivent le premier marché.
-2
+2 Si
 
-Si un marché contient des options sur des marchés ultérieurs, la valeur
+un marché contient des options sur des marchés ultérieurs, la valeur
 globale est déterminante.
+3 Pour les marchés de fournitures et de services sous forme de crédit-bail ou
 
-3
-
-Pour les marchés de fournitures et de services sous forme de crédit-bail ou
 leasing, location ou location-vente, de même que pour les marchés qui ne
 prévoient pas expressément un prix total, la valeur du marché se calcule
 comme suit :
@@ -318,7 +305,6 @@ Art. 17 1 Les marchés soumis aux accords internationaux peuvent, au choix,
 
 Dans les cas prévus à l'article 9 ci-dessus, ils peuvent être passés,
 indépendamment de leur valeur, selon la procédure de gré à gré.
-
 Cercle des
 soumissionnaires
 
@@ -347,14 +333,12 @@ Art. 20 1 Les marchés de construction de gros œuvre doivent être distingués
 des marchés de construction de second œuvre. Par gros œuvre, on entend
 tous les travaux nécessaires à la structure porteuse d’une construction. Les
 autres travaux relèvent du second œuvre.
-2
+2 Si la réalisation d’un ouvrage implique l’adjudication de plusieurs marchés
 
-Si la réalisation d’un ouvrage implique l’adjudication de plusieurs marchés
 de construction, la valeur de chaque marché est déterminante pour le choix
 de la procédure.
-3
+3 Cette valeur est définie par l’ensemble des prestations comprises dans le
 
-Cette valeur est définie par l’ensemble des prestations comprises dans le
 code des frais de constructions (CFC) jusqu’à trois chiffres.
 b) Marchés de
 fournitures et de
@@ -381,9 +365,8 @@ Art. 23 1 Les petits marchés, au sens de l’annexe 2, sont passés selon la
 procédure sur invitation ou la procédure de gré à gré. Dans les cas
 particuliers prévus à l'article 9 ci-dessus, ils peuvent être passés,
 indépendamment de leur valeur, selon la procédure de gré à gré.
-2
+2 Lorsqu’un marché est susceptible, en fonction de sa valeur, d’être passé
 
-Lorsqu’un marché est susceptible, en fonction de sa valeur, d’être passé
 selon la procédure de gré à gré, l’adjudicateur peut choisir, en lieu et place, la
 procédure sur invitation, la procédure ouverte ou la procédure sélective. Le
 cas échéant, il est tenu de respecter les règles correspondant au type de
@@ -393,9 +376,8 @@ procédure choisi.
 
 174.11
 
-3
+3 Lorsqu’un marché est susceptible, en fonction de sa valeur, d’être passé
 
-Lorsqu’un marché est susceptible, en fonction de sa valeur, d’être passé
 selon la procédure sur invitation, l’adjudicateur peut choisir, en lieu et place,
 la procédure ouverte ou la procédure sélective. Le cas échéant, il est tenu de
 respecter les règles correspondant au type de procédure choisi.
@@ -414,12 +396,10 @@ Art. 25 1 En procédure ouverte ou sélective, l’appel d’offres paraît dans
 Journal officiel. Il est également publié dans le Système d’information sur les
 marchés publics en Suisse (site Internet : www.simap.ch). Seule la publication
 dans le Journal officiel fait foi.
-2
+2 En procédure sur invitation et de gré à gré, l’invitation à soumissionner se
 
-En procédure sur invitation et de gré à gré, l’invitation à soumissionner se
 fait par communication directe. La procédure de gré à gré n’est soumise à
 aucune prescription de forme.
-
 Marchés groupés
 
 Art. 26 Les marchés bien définis dans le temps peuvent faire l’objet d’une
@@ -462,9 +442,7 @@ d'appel d'offres
 
 Art. 28 1 Les documents d’appel d’offres doivent être adaptés aux exigences
 du marché.
-2
-
-Ces documents indiquent au moins :
+2 Ces documents indiquent au moins :
 
 a) le nom et l'adresse de l'adjudicateur;
 b) l'objet et l'importance du marché;
@@ -485,16 +463,14 @@ i) la méthode de notation du prix et les autres critères d’adjudication par
 ordre d’importance en fonction de leur pondération respective;
 j) les conditions de paiement;
 k) les voies de droit.
-3
+3 Les documents d'appel d'offres désignent en outre les entités qui fournissent
 
-Les documents d'appel d'offres désignent en outre les entités qui fournissent
 des renseignements sur les dispositions de protection du travail, les
 conditions de travail applicables sur le lieu d'exécution des travaux, les
 contrats collectifs de travail, les contrats de travail et les conditions de travail
 ordinaires, ou en leur absence, les prescriptions usuelles de la branche.
-4
+4 L’adjudicateur communique les documents d’appel d’offres à toute personne
 
-L’adjudicateur communique les documents d’appel d’offres à toute personne
 intéressée qui en fait la demande.
 
 9
@@ -509,9 +485,9 @@ spécifications techniques, il veille à ce qu'elles décrivent les propriétés
 d’emploi du produit plutôt que sa conception et qu'elles soient définies sur la
 base de normes internationales et, en leur absence, des normes techniques
 appliquées en Suisse.
-2
+2 Il
 
-Il ne devra pas être exigé ou mentionné de marques de fabrique ou de
+ne devra pas être exigé ou mentionné de marques de fabrique ou de
 commerce, de brevets, de modèles ou de types particuliers, ni d'origines ou
 de producteurs de produits ou de services déterminés, à moins qu'il n'existe
 pas d'autre moyen suffisamment précis ou intelligible de décrire les conditions
@@ -521,14 +497,11 @@ dans la documentation relative à l'appel d'offres.
 
 Si un soumissionnaire s'écarte de ces normes, il doit démontrer
 l'équivalence du produit qu'il propose.
+4 L'adjudicateur s'abstient de solliciter ou d'accepter, d'une manière qui aurait
 
-4
-
-L'adjudicateur s'abstient de solliciter ou d'accepter, d'une manière qui aurait
 pour effet d'empêcher la concurrence, les avis pouvant être utilisés pour
 l'établissement des spécifications relatives à un marché déterminé, de la part
 d'une société qui pourrait avoir un intérêt commercial dans le marché.
-
 Renseignements
 
 Art. 30 1 L’adjudicateur répond dans les plus brefs délais aux questions liées
@@ -538,7 +511,6 @@ supplémentaires fournis ne favorisent pas le soumissionnaire ou le candidat.
 
 Les renseignements importants fournis à un soumissionnaire ou à un
 candidat doivent simultanément être communiqués aux autres.
-
 Délais
 a) Principe
 
@@ -546,12 +518,10 @@ Art. 31 1 Les délais sont fixés de manière à éviter toute discrimination, e
 tenant compte de la complexité du marché, de l’importance des marchés de
 sous-traitance ainsi que du temps nécessaire pour transmettre les offres ou
 les demandes de participation.
-2
+2 La prolongation éventuelle d’un délai vaut pour tous les soumissionnaires ou
 
-La prolongation éventuelle d’un délai vaut pour tous les soumissionnaires ou
 tous les candidats. Le cas échéant, ils doivent être informés à temps et
 simultanément.
-
 b) Marchés
 soumis aux
 accords
@@ -569,9 +539,7 @@ b) 25 jours depuis l’appel d’offres, pour une demande de participation à un
 procédure sélective;
 c) 40 jours depuis l’invitation à présenter une offre, pour la remise d’une offre
 en cas de procédure sélective.
-2
-
-Ces délais peuvent être réduits dans les cas suivants :
+2 Ces délais peuvent être réduits dans les cas suivants :
 
 a) lorsqu'une annonce particulière est intervenue au préalable dans un délai
 de 40 jours jusqu'à un maximum de 12 mois, laquelle contient les
@@ -597,24 +565,21 @@ b) 15 jours depuis l'appel d'offres, pour une demande de participation à une
 procédure sélective;
 c) 20 jours depuis l’invitation à présenter une offre, pour la remise d'une offre
 en cas de procédure sélective.
-2
+2 En procédure sur invitation ou de gré à gré, les délais ne peuvent en principe
 
-En procédure sur invitation ou de gré à gré, les délais ne peuvent en principe
 être inférieurs à 10 jours dès l’invitation à présenter une offre.
 Conditions de
 participation
 
 Art. 34 1 Tout soumissionnaire ou tout candidat doit remplir les conditions de
 participation fixées par la loi (art. 21, al. 2, LMP).
-2
+2 Indépendamment du type de procédure, l’adjudicateur peut préalablement
 
-Indépendamment du type de procédure, l’adjudicateur peut préalablement
 demander aux soumissionnaires ou aux candidats un engagement stipulant
 que toutes les conditions de participation sont satisfaites et que les preuves
 requises lui seront transmises sur simple requête.
-3
+3 En règle générale, dans une procédure au cours de laquelle un engagement
 
-En règle générale, dans une procédure au cours de laquelle un engagement
 a été demandé conformément à l’alinéa 2, seuls les soumissionnaires qui ont
 des chances objectives d’obtenir l’adjudication du marché sont appelés à
 fournir les preuves requises.
@@ -635,7 +600,6 @@ l’aptitude des soumissionnaires ou des candidats.
 Ces critères concernent en particulier les capacités professionnelles,
 financières, économiques, techniques et organisationnelles. Ils répondent en
 tous les cas aux exigences minimales fixées par la loi (art. 21, al. 3, LMP).
-
 b) Exceptions
 
 Art. 36 En procédure sur invitation ou de gré à gré, l’adjudicateur peut
@@ -660,16 +624,13 @@ Envoi
 
 Art. 39 1 L’offre ou la demande de participation est faite par écrit et rédigée
 dans la langue de la procédure; elle est présentée sous pli fermé.
-2
+2 L’offre ou la demande de participation doit porter la signature originale ou
 
-L’offre ou la demande de participation doit porter la signature originale ou
 authentifiée de son auteur et parvenir complète au lieu et dans le délai fixés
 par l’appel d’offres.
-3
+3 A l’échéance de ce délai, l’offre ou la demande de participation ne peut plus
 
-A l’échéance de ce délai, l’offre ou la demande de participation ne peut plus
 être modifiée.
-
 Communauté de
 soumissionnaires
 ou de candidats
@@ -683,11 +644,11 @@ ou restreinte dans l’appel d’offres ou dans les documents d’appel d’offr
 12
 
 174.11
-2
-
 Lorsque la bonne exécution d’un marché le requiert, l’adjudicateur peut
 exiger que les communautés de soumissionnaires aient un statut juridique
 précis avant l’adjudication.
+2
+
 Sous-traitants,
 entreprises
 générales
@@ -708,9 +669,8 @@ Variantes
 Art. 42 1 Les soumissionnaires sont libres de présenter une ou plusieurs
 variantes parallèlement à leur offre, à moins que cette faculté n’ait été exclue
 ou restreinte dans l’appel d’offres ou dans les documents d’appel d’offres.
-2
+2 Dans l’hypothèse où sa présentation est autorisée, une variante n’est prise
 
-Dans l’hypothèse où sa présentation est autorisée, une variante n’est prise
 en considération que si :
 a) elle respecte les exigences impératives fixées dans les documents d’appel
 d’offres;
@@ -740,65 +700,47 @@ offres
 
 Art. 45 1 Les offres remises dans le délai sont ouvertes conjointement par
 deux représentants de l’adjudicateur.
-2
-
-En règle générale, l’ouverture des offres n’est pas publique.
+2 En règle générale, l’ouverture des offres n’est pas publique.
 
 13
 
 174.11
-3
+3 Elle fait l’objet, en tous les cas, d’un procès-verbal contenant au moins les
 
-Elle fait l’objet, en tous les cas, d’un procès-verbal contenant au moins les
 noms des deux représentants de l’adjudicateur, les noms des
 soumissionnaires, les dates de réception ainsi que les prix des offres,
 respectivement des éventuelles variantes et offres partielles.
+4 Le procès-verbal d’ouverture des offres doit être porté à la connaissance des
 
-4
-
-Le procès-verbal d’ouverture des offres doit être porté à la connaissance des
 soumissionnaires au plus tard au moment de l’adjudication.
-
 Examen des
 offres
 
-Explications
-
 Art. 46 1 Les offres sont examinées sur le plan technique et arithmétique
 selon des critères uniformes. Des tiers peuvent être nommés comme experts.
-2
+2 Les erreurs évidentes de calcul et d'écriture sont corrigées.
+3 Un tableau comparatif objectif des offres est ensuite établi.
 
-Les erreurs évidentes de calcul et d'écriture sont corrigées.
+Explications
 
-3
-
-Un tableau comparatif objectif des offres est ensuite établi.
-
-1
+1 L’adjudicateur peut demander aux soumissionnaires des
 Art. 47
-L’adjudicateur peut demander aux soumissionnaires des
 explications relatives à leur aptitude et à leur offre.
-2
+2 Les explications orales sont transcrites par l’adjudicateur.
 
 Durée de validité
 
 Art. 48 1 Le soumissionnaire est lié par son offre pendant toute la durée fixée
 dans l’appel d’offres ou dans les documents d’appel d’offres.
-2
+2 Sauf indication contraire, la durée de validité d’une offre est de 90 jours.
 
 Confidentialité
 
-Les explications orales sont transcrites par l’adjudicateur.
-
-Sauf indication contraire, la durée de validité d’une offre est de 90 jours.
-
 Art. 49 1 Les documents fournis par les soumissionnaires, en particulier les
 secrets d’affaires et de fabrication, sont traités de façon confidentielle.
-2
+2 L’adjudicateur ne peut faire usage ou transmettre ces documents à un tiers
 
-L’adjudicateur ne peut faire usage ou transmettre ces documents à un tiers
 qu’avec l’accord des soumissionnaires concernés.
-
 Interdiction des
 négociations
 
@@ -837,14 +779,12 @@ interdire l’exercice de sa profession par une décision administrative ou
 judiciaire;
 l) n’a pas respecté les engagements pris dans des procédures d’adjudication
 pendant les trois ans précédents.
-2
+2 Une offre ne remplit pas les exigences essentielles de forme notamment si
 
-Une offre ne remplit pas les exigences essentielles de forme notamment si
 elle n’est pas remise dans le délai, si elle est incomplète ou si elle n’est pas
 ou pas valablement signée.
-3
+3 Les conditions de travail sont celles fixées dans les conventions collectives
 
-Les conditions de travail sont celles fixées dans les conventions collectives
 et les contrats types de travail; en leur absence, ce sont les prescriptions
 usuelles de la branche professionnelle qui s’appliquent. Toutes les
 prescriptions en vigueur en Suisse sont réputées équivalentes.
@@ -856,9 +796,8 @@ Art. 52 1 Dans l’hypothèse où l’adjudicateur reçoit une offre anormalemen
 plus basse que les autres, il doit s’assurer que le soumissionnaire concerné
 respecte toutes les conditions de l’appel d’offres et qu’il est en mesure de
 fournir la prestation demandée.
-2
+2 L’adjudicateur peut requérir toutes les précisions qu’il juge opportunes. Ces
 
-L’adjudicateur peut requérir toutes les précisions qu’il juge opportunes. Ces
 précisions portent notamment sur le respect des dispositions concernant la
 protection des travailleurs et les conditions de travail.
 Décision
@@ -866,11 +805,10 @@ d'exclusion
 d'une offre
 
 Art. 53 1 L’exclusion d’une offre fait l’objet d’une décision.
-2
-
 Cette décision est communiquée par l’adjudicateur au soumissionnaire
 concerné au plus tard au moment de l’adjudication. Elle est sommairement
 motivée et indique la voie de recours.
+2
 
 15
 
@@ -882,17 +820,14 @@ Principe
 Art. 54 1 L’adjudicateur évalue les offres au regard de leur prix et d’autres
 critères d’adjudication. Il adjuge le marché au soumissionnaire ayant présenté
 l’offre économiquement la plus avantageuse.
-2
+2 Lorsque deux soumissionnaires ou plus obtiennent un résultat équivalent et
 
-Lorsque deux soumissionnaires ou plus obtiennent un résultat équivalent et
 parviennent ainsi en tête du classement au terme de l’évaluation multicritère
 des offres, l’adjudicateur peut décider librement lequel d’entre eux obtiendra
 l’adjudication du marché.
-3
+3 Par exception, l’adjudication de biens largement standardisés peut intervenir
 
-Par exception, l’adjudication de biens largement standardisés peut intervenir
 exclusivement selon le critère du prix le plus bas.
-
 Critères
 d'adjudication
 
@@ -903,19 +838,16 @@ d’exploitation, le service après-vente, l’infrastructure nécessaire, la
 contribution à la composante sociale et à la composante environnementale du
 développement durable. D’autres critères peuvent être fixés s’ils sont justifiés
 par la nature et l’importance du marché.
-2
+2 L’engagement du soumissionnaire en faveur de la formation professionnelle
 
-L’engagement du soumissionnaire en faveur de la formation professionnelle
 ou la collaboration, par voie de sous-traitance, avec de jeunes professionnels
 de la branche concernée peuvent constituer des critères complémentaires
 permettant de départager deux offres équivalentes.
-3
+3 Tous les critères que l’adjudicateur souhaite prendre en considération pour
 
-Tous les critères que l’adjudicateur souhaite prendre en considération pour
 déterminer l’offre économiquement la plus avantageuse doivent être définis et
 pondérés de manière cohérente dans l’appel d’offres ou dans les documents
 d’appel d’offres.
-
 Division du
 marché
 
@@ -945,22 +877,22 @@ offres recevables et qu’un écart important de prix les sépare;
 d) toutes les offres remises dépassent le montant du crédit prévu ou octroyé
 pour la réalisation du marché;
 e) une modification importante du projet a été nécessaire.
-2
-
 Les décisions d’interruption et de répétition de la procédure sont
 communiquées sans délai par l’adjudicateur à tous les soumissionnaires.
 Elles sont sommairement motivées et indiquent la voie de recours.
+2
+
 Décision
 d'adjudication
 
 Art. 58 1 La décision d’adjudication du marché, sommairement motivée, est
 communiquée par notification individuelle à tous les soumissionnaires.
-2
-
 Elle indique notamment le nom de l’adjudicataire, le montant de
 l’adjudication, les notes obtenues par l’adjudicataire et le destinataire de la
 décision, respectivement le classement de ce dernier, ainsi que la voie de
 recours.
+2
+
 3
 
 Pour les marchés soumis aux accords internationaux, la décision
@@ -982,9 +914,8 @@ Art. 59 1 Aucun contrat ne peut être conclu avant l’expiration du délai de
 recours contre la décision d’adjudication ou, en cas de recours, avant le rejet,
 par le président de la Chambre administrative, d’une demande d’octroi de
 l’effet suspensif déposée conjointement à un recours.
-2
+2 Si une procédure de recours est pendante sans que l’effet suspensif ait été
 
-Si une procédure de recours est pendante sans que l’effet suspensif ait été
 prononcé, l’adjudicateur peut passer contrat avec l’adjudicataire. Il en informe
 sans délai la Chambre administrative.
 
@@ -998,11 +929,9 @@ Recours
 Art. 60 1 Les décisions de l’adjudicateur peuvent faire l’objet d’un recours à la
 Chambre administrative du Tribunal cantonal. La procédure d’opposition est
 exclue.
-2
+2 Sous réserve des prescriptions particulières de la présente ordonnance, la
 
-Sous réserve des prescriptions particulières de la présente ordonnance, la
-procédure de recours est régie par le Code de procédure administrative3).
-
+procédure de recours est régie par le Code de procédure administrative 3).
 Décisions
 sujettes à
 recours
@@ -1023,25 +952,21 @@ e) l’interruption et la répétition de la procédure;
 f) l’adjudication;
 g) la révocation de l’adjudication.
 
-2
+2 Il n'y a pas de féries judiciaires.
 
 Motifs de recours
-
-Il n'y a pas de féries judiciaires.
 
 Art. 63 1 Le recours peut être formé pour :
 a) violation du droit, y compris l’excès ou l’abus du pouvoir d’appréciation;
 b) constatation inexacte ou incomplète des faits pertinents.
-2
+2 Le grief d’inopportunité ne peut pas être invoqué.
 
 Effet suspensif
 
-Le grief d’inopportunité ne peut pas être invoqué.
-
 Art. 64 1 Le recours n’a pas d’effet suspensif.
-2
+2 Le
 
-Le président de la Chambre administrative peut accorder, d’office ou sur
+président de la Chambre administrative peut accorder, d’office ou sur
 demande, l’effet suspensif au recours, pour autant que celui-ci paraisse
 suffisamment fondé et qu’aucun intérêt public ou privé prépondérant ne s’y
 oppose.
@@ -1056,9 +981,9 @@ recours
 Art. 65 1 Si le contrat n’est pas encore conclu, la Chambre administrative
 peut soit statuer sur le fond, soit renvoyer la cause à l’adjudicateur dont elle
 annule la décision, au besoin avec des instructions impératives.
-2
+2 Si
 
-Si le contrat est déjà conclu et que le recours est jugé bien fondé, la
+le contrat est déjà conclu et que le recours est jugé bien fondé, la
 Chambre administrative constate le caractère illicite de la décision.
 Dommagesintérêts
 
@@ -1073,20 +998,18 @@ l'exécution du
 marché
 
 Art. 67 1 L’adjudicateur surveille l’exécution du marché adjugé.
-2
-
 Il s’assure que l’adjudicataire respecte les conditions de l’adjudication,
 notamment en ce qui concerne le respect des dispositions concernant la
 protection des travailleurs, les conditions de travail et l’égalité de traitement
 entre femmes et hommes.
-3
+2
 
-Les autorités chargées d'appliquer le droit du travail contrôlent le respect
+3 Les autorités chargées d'appliquer le droit du travail contrôlent le respect
+
 des dispositions relatives à la protection des travailleurs. L'adjudicateur peut
 les consulter avant et après l'adjudication du marché.
-4
+4 L'adjudicateur peut effectuer ou faire effectuer des contrôles en matière de
 
-L'adjudicateur peut effectuer ou faire effectuer des contrôles en matière de
 conditions de travail. Il peut confier cette tâche à une autorité de surveillance
 ou à une autre instance compétente, notamment à un organe paritaire institué
 par une convention collective de travail.
@@ -1101,10 +1024,9 @@ renseignements
 Art. 68 1 L’adjudicataire est tenu de collaborer avec l’adjudicateur ou l’organe
 de contrôle désigné par ce dernier en mettant ses dossiers à disposition et en
 fournissant sur demande tous renseignements utiles.
-2
-
 Il doit en outre lui garantir l’accès à ses établissements, installations ou
 autres locaux affectés à l’exécution du marché adjugé.
+2
 
 19
 
@@ -1118,10 +1040,9 @@ a) l’adjudicataire ne respecte pas les conditions de l’adjudication lors de
 l’exécution du contrat;
 b) un des motifs d’exclusion énumérés à l’article 51 est découvert après
 l’adjudication.
-2
-
 La décision de révocation de l’adjudication est communiquée à
 l’adjudicataire. Elle est sommairement motivée et indique la voie de recours.
+2
 
 SECTION 10 : Statistiques et archivage
 Statistiques
@@ -1136,9 +1057,7 @@ Archivage
 Art. 71 1 Les adjudicateurs conservent les dossiers relatifs aux marchés
 publics durant trois ans au moins à compter de la fin de la procédure
 d’adjudication.
-2
-
-Ces dossiers comprennent :
+2 Ces dossiers comprennent :
 
 a) l’appel d’offres;
 b) les documents d’appel d’offres;
@@ -1160,9 +1079,9 @@ technique.
 
 174.11
 
-2
+2 La
 
-La procédure de concours doit être définie dans les limites fixées par la
+procédure de concours doit être définie dans les limites fixées par la
 présente ordonnance. Pour le surplus, l’adjudicateur peut se référer aux
 normes adoptées par les organisations professionnelles concernées,
 notamment le règlement des concours d’architecture et d’ingénierie
@@ -1172,9 +1091,7 @@ concours
 
 Art. 73 1 Les concours se répartissent en concours d’études et concours
 portant sur les études et la réalisation.
-2
-
-Les concours d’étude comprennent :
+2 Les concours d’étude comprennent :
 
 a) les concours d’idées, qui permettent d’obtenir des propositions de
 solutions pour des tâches décrites et délimitées de manière générale et
@@ -1182,9 +1099,8 @@ dont la réalisation ne peut être envisagée immédiatement;
 b) les concours de projets, qui permettent d’obtenir des propositions de
 solutions pour des tâches clairement définies dont la réalisation est
 envisagée et d’identifier des partenaires qualifiés pour les concrétiser.
-3
+3 Les concours portant sur les études et la réalisation visent à susciter des
 
-Les concours portant sur les études et la réalisation visent à susciter des
 propositions en vue de la réalisation de tâches clairement définies et à
 permettre l’adjudication des activités liées à ces tâches.
 Procédures
@@ -1193,9 +1109,8 @@ applicables
 Art. 74 1 Lorsqu’ils ont pour objet un marché public soumis à un accord
 international, les concours sont organisés selon les règles de la procédure
 ouverte ou sélective.
-2
+2 Dans les autres cas, ils sont organisés, en fonction des seuils mentionnés en
 
-Dans les autres cas, ils sont organisés, en fonction des seuils mentionnés en
 annexe 2, selon la procédure ouverte, la procédure sélective ou la procédure
 sur invitation.
 Valeur du
@@ -1214,15 +1129,13 @@ marché à adjuger.
 
 174.11
 
-2
+2 L'adjudicateur fixe une somme raisonnable pour le total des prix. Ce faisant,
 
-L'adjudicateur fixe une somme raisonnable pour le total des prix. Ce faisant,
 il tient compte du montant des prix et des mentions figurant dans les normes
 adoptées par les organisations professionnelles concernées, du genre de
 concours, des prestations exigées des participants, du nombre de participants
 escompté, d'éventuelles indemnités fixes destinées aux participants ainsi que
 d'un marché d'étude supplémentaire ou d'une adjudication en perspective.
-
 Travaux
 préparatoires
 
@@ -1233,19 +1146,15 @@ b) l’élaboration du programme de concours;
 c) l’appel d’offres ou l’invitation à participer au concours;
 d) le choix des membres du jury;
 e) la sélection des participants au concours.
-2
+2 Ces spécialistes peuvent faire partie du jury pour autant qu’ils n’aient pas été
 
-Ces spécialistes peuvent faire partie du jury pour autant qu’ils n’aient pas été
 chargés de l’éventuel examen préalable (art. 79).
-
 Programme du
 concours
 
 Art. 77 1 L’adjudicateur formule le programme du concours de manière à
 permettre aux intéressés d’y participer en toute connaissance de cause.
-2
-
-Ce programme définit notamment :
+2 Ce programme définit notamment :
 
 a) le genre de concours, son objet et les spécialités à traiter;
 b) la procédure choisie;
@@ -1261,15 +1170,12 @@ Garantie de
 l'anonymat
 
 Art. 78 1 Les concours doivent se dérouler dans l’anonymat.
-2
+2 L’adjudicateur se porte garant de l’anonymat des propositions remises par
 
-L’adjudicateur se porte garant de l’anonymat des propositions remises par
 les participants jusqu’à ce que le jury les ait évaluées et classées, ait attribué
 les prix et prononcé une recommandation pour la suite des opérations.
+3 La proposition remise par un participant qui a enfreint la règle de l’anonymat
 
-3
-
-La proposition remise par un participant qui a enfreint la règle de l’anonymat
 doit être exclue.
 22
 
@@ -1280,9 +1186,8 @@ préalable
 
 Art. 79 1 L’adjudicateur peut procéder ou faire procéder à un examen des
 propositions remises par les participants avant de les soumettre au jury.
-2
+2 Cet examen préalable porte sur le respect des prescriptions du programme
 
-Cet examen préalable porte sur le respect des prescriptions du programme
 du concours. Son résultat est consigné, sans jugement de valeur, dans un
 procès-verbal qui est porté à la connaissance de l'adjudicateur et du jury.
 Jury
@@ -1292,26 +1197,22 @@ Art. 80 1 Le jury se compose :
 a) de professionnels qualifiés dans les domaines sur lesquels porte le
 concours;
 b) d’autres membres désignés librement par l’adjudicateur.
-2
+2 La majorité des membres du jury doit être formée de professionnels et la
 
-La majorité des membres du jury doit être formée de professionnels et la
 moitié au moins de ceux-ci doit être indépendante de l’adjudicateur.
-3
+3 Les membres du jury doivent s’abstenir de toute participation au concours,
 
-Les membres du jury doivent s’abstenir de toute participation au concours,
 directe ou indirecte. Les motifs de récusation prévus par l’article 39 du Code
 de procédure administrative3) sont applicables par analogie.
 b) Tâches
 
 Art. 81 1 Le jury approuve le programme du concours.
-2
+2 Il juge les propositions remises par les participants, décide du classement
 
-Il juge les propositions remises par les participants, décide du classement
 ainsi que de l’attribution des prix et émet une recommandation pour la suite
 des opérations.
-3
+3 Il peut attribuer des mentions si le montant maximal et les conditions de ces
 
-Il peut attribuer des mentions si le montant maximal et les conditions de ces
 mentions figurent dans le programme du concours.
 Classement et
 prix
@@ -1319,14 +1220,12 @@ prix
 Art. 82 1 Le jury classe les propositions des participants qui correspondent
 aux dispositions du programme du concours et répartit les prix. Un premier
 prix est toujours attribué. Des prix ex æquo ne sont pas autorisés.
-2
+2 Des propositions remarquables, qui ont été écartées de la répartition des
 
-Des propositions remarquables, qui ont été écartées de la répartition des
 prix pour avoir contrevenu aux dispositions du programme du concours,
 peuvent faire l’objet de mentions.
-3
+3 Le jury peut intégrer dans son classement les propositions qui ont fait l'objet
 
-Le jury peut intégrer dans son classement les propositions qui ont fait l'objet
 de mentions pour autant qu’il en décide ainsi à l’unanimité et que cette
 possibilité soit mentionnée dans le programme du concours.
 
@@ -1338,18 +1237,15 @@ Recommandation du jury
 
 Art. 83 1 L’adjudicateur est en principe tenu de suivre la recommandation du
 jury.
-2
+2 Il peut toutefois se libérer de cette obligation moyennant le versement d’une
 
-Il peut toutefois se libérer de cette obligation moyennant le versement d’une
 indemnité (art. 85, al. 2, lettre a).
-
 Droits d'auteur
 
 Art. 84 1 Dans toutes les procédures de concours, les participants conservent
 leurs droits d’auteur sur les propositions qu’ils ont remises.
-2
+2 Les documents relatifs aux propositions récompensées par un prix ou une
 
-Les documents relatifs aux propositions récompensées par un prix ou une
 mention deviennent propriété de l’adjudicateur.
 Prétentions
 découlant du
@@ -1362,23 +1258,18 @@ b) d’un concours de projets peut, en principe, prétendre à l’adjudication 
 mandat tel qu’il est formulé dans le programme du concours;
 c) d’un concours portant sur les études et la réalisation peut, en principe,
 prétendre à l’adjudication du marché.
-2
+2 Une indemnité égale au tiers de la somme globale des prix et mentions doit
 
-Une indemnité égale au tiers de la somme globale des prix et mentions doit
 être versée :
 a) au lauréat, lorsque l’adjudicateur, contrairement aux recommandations du
 jury, adjuge le mandat de poursuite des études ou le marché à un tiers;
 b) à l'auteur d'une proposition, lorsque l’adjudicateur utilise cette dernière
 sans adjuger le mandat de poursuite des études à son auteur.
+3 Si les deux situations se produisent, les indemnités prévues à l’alinéa 2 sont
 
-3
-
-Si les deux situations se produisent, les indemnités prévues à l’alinéa 2 sont
 cumulées.
+4 Si l’adjudicateur renonce définitivement, après le verdict du jury, à réaliser le
 
-4
-
-Si l’adjudicateur renonce définitivement, après le verdict du jury, à réaliser le
 projet, le droit à l’indemnité au sens de l’alinéa 2 s’éteint. Si l’adjudicateur
 revient sur sa décision avant dix ans, le droit en question peut à nouveau être
 revendiqué.
@@ -1387,9 +1278,7 @@ Publication
 Art. 86 1 L’adjudicateur communique par écrit la décision du jury à tous les
 participants et publie les résultats du concours de manière appropriée dans la
 presse.
-2
-
-Il présente les projets au public dès la publication de la décision.
+2 Il présente les projets au public dès la publication de la décision.
 
 24
 
@@ -1421,14 +1310,6 @@ REPUBLIQUE ET CANTON DU JURA
 La présidente : Elisabeth Baume-Schneider
 Le chancelier : Sigismond Jacquod
 
-1)
-2)
-3)
-
-RSJU 174.1
-RSJU 174.01
-RSJU 175.1
-
 25
 
 174.11
@@ -1438,6 +1319,9 @@ Annexe 1
 Valeurs-seuils selon les dispositions des traités
 internationaux
 a) Accord relatif aux marchés publics (OMC)
+Valeurs-seuils en CHF4)
+(valeurs-seuils en DTS)
+
 Adjudicateurs
 
 Cantons
@@ -1448,8 +1332,6 @@ de l’eau, de l’énergie, des
 transports et des
 télécommunications
 
-Valeurs-seuils en CHF
-(valeurs-seuils en DTS)
 marchés de construction
 (valeur totale)
 
@@ -1457,31 +1339,32 @@ marchés de fournitures
 
 marchés de services
 
-9'575'000
+8'700'000
 (5'000'000)
 
-383'000
+350'000
 (200'000)
 
-383'000
+350'000
 (200'000)
 
-9'575'000
+8'700'000
 (5'000'000)
 
-766'000
+700'000
 (400'000)
 
-766'000
+700'000
 (400'000)
 
 b) En vertu de l’accord entre la Communauté européenne et la
 Confédération, les adjudicateurs suivants sont également soumis
 aux dispositions des traités internationaux
-Valeurs-seuils en CHF
+Valeurs-seuils en CHF4)
 (valeurs-seuils en Euro)
 
 Adjudicateurs
+
 marchés de construction
 (valeur totale)
 
@@ -1491,13 +1374,13 @@ marchés de services
 
 Communes
 
-9'575'000
+8'700'000
 (6'000'000)
 
-383'000
+350'000
 (240'000)
 
-383'000
+350'000
 (240'000)
 
 Entreprises privées
@@ -1508,13 +1391,13 @@ l’énergie et des transports (y
 compris les téléphériques et
 les remonte-pentes)
 
-9'575'000
+8'700'000
 (6'000'000)
 
-766'000
+700'000
 (480'000)
 
-766'000
+700'000
 (480'000)
 
 Entreprises publiques ou
@@ -1631,8 +1514,7 @@ les prestations mises en soumission
 3.
 
 Diplômes,
-certificats
-et
+certificats et
 documents
 attestant
 les
@@ -1683,3 +1565,22 @@ fournies dans le cadre de projets similaires, notamment en matière de
 formation, d’efficacité et de pratique
 
 28
+
+174.11
+
+1)
+2)
+3)
+4)
+
+RSJU 174.1
+RSJU 174.01
+RSJU 175.1
+Les valeurs-seuils ont été adaptées selon décision de l'autorité intercantonale pour les
+marchés publics (AiMp), en vigueur depuis le 1er juillet 2010
+
+29
+
+174.11
+
+30
