@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.2"
 title: "Gesetz über die Jugendheime und die Pflegekinderfürsorge"
 lang: "de"
-version: "2005-01-01"
-source: "https://zh.odat.ch/cc/852.2-047.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/852.2-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22793"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,15 +20,15 @@ Gesetz über die Jugendheime und die Pflegekinderfürsorge
 
 ###### § 1
 
-Jugendheime im Sinne des Gesetzes sind Heime, die dazu bestimmt sind, mehr als fünf Kinder, Jugendliche und junge Erwachsene bis zum vollendeten 22. Altersjahr zur Erziehung und Betreuung aufzunehmen.[^2]
+<sup>1</sup> Jugendheime im Sinne des Gesetzes sind Heime, die dazu bestimmt sind, mehr als fünf Kinder, Jugendliche und junge Erwachsene bis zum vollendeten 22. Altersjahr zur Erziehung und Betreuung aufzunehmen.[^2]
 
-Dieses Gesetz ist nicht anwendbar auf Heime und Anstalten, die der staatlichen Aufsicht nach der Gesetzgebung über das Gesundheitswesen und die Sozialhilfe unterstehen.
+<sup>2</sup> Dieses Gesetz ist nicht anwendbar auf Heime und Anstalten, die der staatlichen Aufsicht nach der Gesetzgebung über das Gesundheitswesen und die Sozialhilfe unterstehen.
 
 ###### § 2
 
-Schulen und Kindergärten von Jugendheimen unterstehen der Schulgesetzgebung.
+<sup>1</sup> Schulen und Kindergärten von Jugendheimen unterstehen der Schulgesetzgebung.
 
-Einrichtungen für die Erlernung gewerblicher und kaufmännischer Berufe unterstehen den Vorschriften über die berufliche Ausbildung.
+<sup>2</sup> Einrichtungen für die Erlernung gewerblicher und kaufmännischer Berufe unterstehen den Vorschriften über die berufliche Ausbildung.
 
 ###### § 3
 
@@ -42,59 +42,63 @@ Wer ein Jugendheim eröffnen will, hat der zuständigen Direktion des Regierungs
 
 ###### § 5
 
-Die Jugendheime haben Gewähr für zweckmässige Unterkunft, Pflege und Erziehung der ihnen anvertrauten Klienten zu bieten.[^2]
+<sup>1</sup> Die Jugendheime haben Gewähr für zweckmässige Unterkunft, Pflege und Erziehung der ihnen anvertrauten Klienten zu bieten.[^2]
 
-Die Organe des Staates wachen über die Erfüllung dieser Voraussetzungen.
+<sup>2</sup> Die Organe des Staates wachen über die Erfüllung dieser Voraussetzungen.
 
 ###### § 6
 
-Gibt die vorgesehene Eröffnung oder die Führung eines Jugendheimes in erzieherischer, sittlicher oder hygienischer Hinsicht Anlass zu Beanstandungen und kann durch Beratung und Ermahnung nicht Abhilfe geschaffen werden, so trifft die zuständige Direktion des Regierungsrates die erforderlichen Anordnungen.
+<sup>1</sup> Gibt die vorgesehene Eröffnung oder die Führung eines Jugendheimes in erzieherischer, sittlicher oder hygienischer Hinsicht Anlass zu Beanstandungen und kann durch Beratung und Ermahnung nicht Abhilfe geschaffen werden, so trifft die zuständige Direktion des Regierungsrates die erforderlichen Anordnungen.
 
-Bei Vorliegen schwerer Missstände, die nicht anders behoben werden können, verfügt die zuständige Direktion des Regierungsrates die Schliessung des Jugendheimes.
+<sup>2</sup> Bei Vorliegen schwerer Missstände, die nicht anders behoben werden können, verfügt die zuständige Direktion des Regierungsrates die Schliessung des Jugendheimes.
 
 ## C. Staatsbeiträge
 
 ###### § 7
 
-Der Staat leistet den Gemeinden nach ihrer finanziellen Leistungsfähigkeit für die anerkannten, von ihnen geführten Jugendheime Kostenanteile bis zur Hälfte der beitragsberechtigten Ausgaben.[^3]
+<sup>1</sup> Der Staat leistet den Gemeinden nach ihrer finanziellen Leistungsfähigkeit für die anerkannten, von ihnen geführten Jugendheime Kostenanteile bis zur Hälfte der beitragsberechtigten Ausgaben.[^3]
 
-Der Staat leistet anerkannten privaten Trägern für ihre geführten Jugendheime Kostenanteile bis zur vollen Höhe der beitragsberechtigten Ausgaben.[^4]
+<sup>2</sup> Der Staat leistet anerkannten privaten Trägern für ihre geführten Jugendheime Kostenanteile bis zur vollen Höhe der beitragsberechtigten Ausgaben.[^4]
 
-Der Regierungsrat kann für die Beiträge Pauschalen und Höchstansätze festsetzen und bestimmen, dass Beiträge unter einem Mindestbetrag nicht ausgerichtet werden.[^5]
+<sup>3</sup> Die für das Bildungswesen zuständige Direktion kann Pauschalen und Höchstansätze festsetzen und bestimmen, dass Beiträge unter einem Mindestbetrag nicht ausgerichtet werden.[^5]
 
-Mit der Gewährung von Beiträgen können Auflagen verbunden werden, insbesondere über bauliche Gestaltung, Betriebsführung, Zahl und Art des Personals, Höhe des Kostgeldes und Aufnahme von Vertretern des Staates in die Aufsichtsorgane der Jugendheime.
+<sup>4</sup> Mit der Gewährung von Beiträgen können Auflagen verbunden werden, insbesondere über bauliche Gestaltung, Betriebsführung, Zahl und Art des Personals, Höhe des Kostgeldes und Aufnahme von Vertretern des Staates in die Aufsichtsorgane der Jugendheime.
 
 ###### § 8
 
-Beiträge werden gewährt an die Ausgaben für
+<sup>1</sup> Beiträge werden gewährt an die Ausgaben für
 
-- a) die Errichtung, Erweiterung oder Erneuerung von Gebäuden und die Anschaffung beweglicher Einrichtungen,
-- b) die Besoldungen der Leiter der Jugendheime und ihrer Mitarbeiter in Erziehung und Berufsbildung sowie die Arbeitgeberleistungen an Einrichtungen der Alters-, Invaliditäts- und Hinterlassenenfürsorge,
-- c) die Ausbildung und Weiterbildung von Leitern und Erziehern. Der Staat kann an andere Ausgaben von Jugendheimen besonderer Art oder an das Kostgeld zürcherischer Minderjähriger in solchen Heimen ausnahmsweise Subventionen bis zur vollen Höhe der beitragsberechtigten Ausgaben gewähren.<sup>/</sup> Die Gewährung von Beiträgen an Schulen und Kindergärten von Jugendheimen richtet sich nach den gesetzlichen Bestimmungen über die Leistungen des Staates für das Volksschulwesen[^6].
+- a. die Errichtung, Erweiterung oder Erneuerung von Gebäuden und die Anschaffung beweglicher Einrichtungen,
+- b. die Besoldungen der Leiter der Jugendheime und ihrer Mitarbeiter in Erziehung und Berufsbildung sowie die Arbeitgeberleistungen an Einrichtungen der Alters-, Invaliditäts- und Hinterlassenenfürsorge,
+- c. die Ausbildung und Weiterbildung von Leitern und Erziehern.
+
+<sup>2</sup> Der Staat kann an andere Ausgaben von Jugendheimen besonderer Art oder an das Kostgeld zürcherischer Minderjähriger in solchen Heimen ausnahmsweise Subventionen bis zur vollen Höhe der beitragsberechtigten Ausgaben gewähren.<sup>/</sup>
+
+<sup>3</sup> Die Gewährung von Beiträgen an Schulen und Kindergärten von Jugendheimen richtet sich nach den gesetzlichen Bestimmungen über die Leistungen des Staates für das Volksschulwesen[^6].
 
 ###### § 9[^7]
 
 ###### § 9a
 
-Der Regierungsrat kann mit andern Kantonen Vereinbarungen treffen über die Beteiligung an den Kosten von Kinder- und Jugendheimen.[^5]
+<sup>1</sup> Der Regierungsrat kann mit andern Kantonen Vereinbarungen treffen über die Beteiligung an den Kosten von Kinder- und Jugendheimen.[^8]
 
-Die Vereinbarungen beziehen sich auf die von Kantonen geführten oder unterstützten Kinder- und Jugendheime sowie auf die durch Behörden und Institutionen des Staates, der Bezirke und der Gemeinden auf Grund eidgenössischer und kantonaler Gesetze über Jugendhilfe, Sozialversicherung und Strafrecht in ausserkantonalen Heimen untergebrachten Kinder und Jugendlichen.
+<sup>2</sup> Die Vereinbarungen beziehen sich auf die von Kantonen geführten oder unterstützten Kinder- und Jugendheime sowie auf die durch Behörden und Institutionen des Staates, der Bezirke und der Gemeinden aufgrund eidgenössischer und kantonaler Gesetze über Jugendhilfe, Sozialversicherung und Strafrecht in ausserkantonalen Heimen untergebrachten Kinder und Jugendlichen.
 
 ###### § 9b
 
-Beiträge, die gestützt auf solche Vereinbarungen für zürcherische Kinder und Jugendliche an andere Kantone oder ausserkantonale Heime ausbezahlt werden müssen, übernimmt der Staat.[^5]
+<sup>1</sup> Beiträge, die gestützt auf solche Vereinbarungen für zürcherische Kinder und Jugendliche an andere Kantone oder ausserkantonale Heime ausbezahlt werden müssen, übernimmt der Staat.[^8]
 
-Sie gelten nicht als öffentliche Unterstützung.
+<sup>2</sup> Sie gelten nicht als öffentliche Unterstützung.
 
 # II. Pflegekinderfürsorge
 
 ###### § 10
 
-Pflegekinder im Sinne dieses Gesetzes sind alle Kinder bis zum zurückgelegten 15. Altersjahr, deren Pflege und Erziehung auf längere Zeit andern Personen als den Eltern anvertraut und die nicht in einem Jugendheim untergebracht sind.
+<sup>1</sup> Pflegekinder im Sinne dieses Gesetzes sind alle Kinder bis zum zurückgelegten 15. Altersjahr, deren Pflege und Erziehung auf längere Zeit andern Personen als den Eltern anvertraut und die nicht in einem Jugendheim untergebracht sind.
 
-Zur Aufnahme eines Pflegekindes ist eine Bewilligung der zuständigen Gemeindebehörde erforderlich. Die Bewilligung wird erteilt, wenn für zweckmässige Unterkunft, Pflege und Erziehung des Kindes Gewähr geboten ist. Sie wird entzogen, wenn diese Voraussetzungen nicht mehr gegeben sind.
+<sup>2</sup> Zur Aufnahme eines Pflegekindes ist eine Bewilligung der zuständigen Gemeindebehörde erforderlich. Die Bewilligung wird erteilt, wenn für zweckmässige Unterkunft, Pflege und Erziehung des Kindes Gewähr geboten ist. Sie wird entzogen, wenn diese Voraussetzungen nicht mehr gegeben sind.
 
-Der Staat beaufsichtigt mit Hilfe der Gemeinden die Unterbringung der Pflegekinder.
+<sup>3</sup> Der Staat beaufsichtigt mit Hilfe der Gemeinden die Unterbringung der Pflegekinder.
 
 # III. Schlussbestimmungen
 
@@ -104,13 +108,13 @@ Der Staat beaufsichtigt mit Hilfe der Gemeinden die Unterbringung der Pflegekind
 
 Die nachstehenden Gesetze werden wie folgt abgeändert:
 
-. . .[^8]
+. . .[^9]
 
 ## B. Vollzugsbestimmungen
 
 ###### § 12
 
-Der Regierungsrat erlässt die Ausführungsbestimmungen[^9].
+Der Regierungsrat erlässt die Ausführungsbestimmungen[^10].
 
 ###### § 13
 
@@ -120,8 +124,9 @@ Dieses Gesetz tritt nach Annahme durch die Stimmberechtigten am Tag nach der amt
 [^2]: Fassung gemäss G vom 1. Dezember 1996 (OS 54, 36). In Kraft seit 1. Januar 1996 (OS 54, 91).
 [^3]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
 [^4]: Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (51, 77). In Kraft seit 1. Januar 1991 (51, 350).
-[^5]: Fassung gemäss G vom 15. März 2004 (OS 59, 501). In Kraft seit 1. Januar 2005 (OS 59, 503).
-[^6]: 412.32.
+[^5]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^6]: Aufgehoben seit 31. Dezember 2007 (OS 61, 220).
 [^7]: Aufgehoben durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^8]: Text siehe OS 41, 189 ff.
-[^9]: 852.21.
+[^8]: Fassung gemäss G vom 15. März 2004 (OS 59, 501). In Kraft seit 1. Januar 2005 (OS 59, 503).
+[^9]: Text siehe OS 41, 189 ff.
+[^10]: LS 852.21.
