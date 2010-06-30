@@ -1,28 +1,26 @@
 ---
 jurisdiction: "ZH"
 number: "553.1"
-title: "Verordnung über das Lotteriewesen, die Glücksspiele und die gewerbsmässigen Wetten"
+title: "Kantonale Lotterieverordnung"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/120618/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/120621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21834"
 format: "pdf"
 ---
 
-Kantonale Lotterieverordnung
+Kantonale Lotterieverordnung (KLV)
 
 553.1
 
-Verordnung
-über das Lotteriewesen, die Glücksspiele
-und die gewerbsmässigen Wetten
-(Kantonale Lotterieverordnung)
+Kantonale Lotterieverordnung (KLV)10
 (vom 18. Juni 1932)1
 I. Lotterie und Spiel
 § 1. 1 Die nach dem Bundesgesetz betreffend die Lotterien und
 die gewerbsmässigen Wetten vom 8. Juni 19232 erlaubten Lotterien
-und Wetten sowie die in Art. 13 des Bundesgesetzes über die Spielbanken vom 5. Oktober 19293 der kantonalen Regelung vorbehaltenen
-Glücksspiele sind den Bestimmungen dieser Verordnung unterstellt.
+und Wetten sowie die nach dem Bundesgesetz über Glücksspiele und
+Spielbanken vom 18. Dezember 19983 der kantonalen Regelung vorbehaltenen Glücksspiele sind den Bestimmungen dieser Verordnung
+unterstellt.10
 2 Für Lotterien von kantonalen und eidgenössischen Veranstaltungen
 allgemeinen Charakters (Ausstellungen usw.) bleiben abweichende
 Verfügungen vorbehalten.
@@ -31,9 +29,8 @@ umfasst er auch die Verlosungen und Glücksspiele.
 § 2. 1 Die Sicherheitsdirektion9 kann die Bewilligung erteilen zur
 Veranstaltung und Durchführung von:
 a. Lotterien, deren Ertrag gemeinnützigen und wohltätigen Unternehmen im Kanton zufällt (Art. 3 des Bundesgesetzes betreffend
-die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 19232);
-6
-b. Verlosungen und Glücksspielen, die der Unterhaltung eines Vereins dienen, sofern die Gewinne nicht in Geldbeträgen bestehen
+die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 19232),
+b.6 Verlosungen und Glücksspielen, die der Unterhaltung eines Vereins dienen, sofern die Gewinne nicht in Geldbeträgen bestehen
 und die Ausgabe der Lose, die Losziehung und die Ausrichtung der
 Gewinne am Unterhaltungsanlass selber erfolgen (Art. 2 des zitierten Bundesgesetzes2).
 2 Lottospiele können als selbstständige Unterhaltungsanlässe bewilligt werden.7
@@ -42,26 +39,26 @@ Gewinne am Unterhaltungsanlass selber erfolgen (Art. 2 des zitierten Bundesgeset
 – die in geschlossener Gesellschaft durchgeführt werden.6
 4 Der Ertrag einer Veranstaltung nach Abs. 1 lit. b fällt an den die
 Veranstaltung durchführenden Verein.6
+§ 3. Keine Bewilligung zur Veranstaltung von Lotterien wird
+erteilt:
+a. an Veranstalter, die ihren Sitz nicht im Kanton Zürich haben,
+b. an Einzelpersonen sowie an Erwerbsunternehmungen,
 
-1. 7. 06 - 53
+1. 7. 10 - 69
 
 1
 
 553.1
 
-Kantonale Lotterieverordnung
+Kantonale Lotterieverordnung (KLV)
 
-§ 3. Keine Bewilligung zur Veranstaltung von Lotterien wird
-erteilt:
-a. an Veranstalter, die ihren Sitz nicht im Kanton Zürich haben;
-b. an Einzelpersonen sowie an Erwerbsunternehmungen;
-c. an Personenverbindungen, die sich zum Zwecke einer Lotterieveranstaltung zusammengefunden haben;
+c. an Personenverbindungen, die sich zum Zwecke einer Lotterieveranstaltung zusammengefunden haben,
 d. an Personenverbindungen, die den Interessen des Staates oder der
-öffentlichen Wohlfahrt zuwiderlaufende Zwecke verfolgen;
-e. zur Finanzierung von Festen und ähnlichen Veranstaltungen;
-f. für Lotterien zur Erfüllung öffentlichrechtlicher gesetzlicher Verpflichtungen;
+öffentlichen Wohlfahrt zuwiderlaufende Zwecke verfolgen,
+e. zur Finanzierung von Festen und ähnlichen Veranstaltungen,
+f. für Lotterien zur Erfüllung öffentlichrechtlicher gesetzlicher Verpflichtungen,
 g. für Lotterien für Institutionen, die Staats- oder Gemeindebeiträge
-erhalten, mit Ausnahme der Ausstellungen;
+erhalten, mit Ausnahme der Ausstellungen,
 h. für Lotterien, die ausserhalb des Kantons ausgespielt werden. Vorbehalten bleibt die Zulassung des Losvertriebes von Lotterien
 nach § 1 Abs. 2, jedoch für höchstens 10% des Gesamtwertes der
 Lose, sowie im gleichen Umfang die Zulassung des Losvertriebes
@@ -78,26 +75,27 @@ Ziehungsergebnis und die Frist, innert welcher die Gewinne verfallen,
 bekannt zu machen sind, innert welcher Frist der Gesuchsteller an sie
 die Abrechnung und den Durchführungsbericht zu erstatten hat und
 welche Gebühren vom Gesuchsteller zu entrichten sind. Der Durchführungsbericht hat auch über die nicht bezogenen Gewinne und die
-Gewinner von Beträgen über Fr. 1000 Auskunft zu geben. Die
-Sicherheitsdirektion9 trifft die nötigen Anordnungen für den öffentlichen Aufruf der nicht bezogenen Gewinne.
-
-2
-
-Kantonale Lotterieverordnung
-
-553.1
-
+Gewinner von Beträgen über Fr. 1000 Auskunft zu geben. Die Sicherheitsdirektion9 trifft die nötigen Anordnungen für den öffentlichen
+Aufruf der nicht bezogenen Gewinne.
 § 6. 1 Der Gesamtwert aller Treffer hat bei einer Lotterie nach § 2
 Abs. 1 lit. a 50%, bei einer Veranstaltung nach § 2 Abs. 1 lit. b oder § 2
 Abs. 2 60% des gesamten Nennwerts aller Lose zu betragen.7
 2 Die als Gewinne dienenden Waren dürfen nicht über den durchschnittlichen Detailverkaufspreis gewertet werden.
+
+2
+
+Kantonale Lotterieverordnung (KLV)
+
+553.1
+
 3 Soweit der Reinertrag einer Lotterie nach § 1 Abs. 2 nicht zur
 Deckung eines Defizites der betreffenden Veranstaltung nötig ist, wird
 er einem gemeinnützigen oder wohltätigen Zweck zugeführt, den im
 Einzelfall die Sicherheitsdirektion9 in der Bewilligungsverfügung bestimmt.
-§ 7. Bei Lotterien gemäss § 1 Abs. 2 und § 2 lit. a hat der Gesuchsteller für die richtige Durchführung eine Kaution zu hinterlegen; ihre
-Höhe setzt die Sicherheitsdirektion9 fest. Diese kann auch die Bewilligung von Gesuchen um Verlosungen und Glücksspiele gemäss § 2 lit. b
-von der Leistung einer Kaution abhängig machen.
+
+§ 7. Bei Lotterien gemäss § 1 Abs. 2 und § 2 lit. a hat der Gesuchsteller für die richtige Durchführung eine Kaution zu hinterlegen;
+ihre Höhe setzt die Sicherheitsdirektion9 fest. Diese kann auch die Bewilligung von Gesuchen um Verlosungen und Glücksspiele gemäss § 2
+lit. b von der Leistung einer Kaution abhängig machen.
 § 8. Die vom Gesuchsteller bezeichneten verantwortlichen Vertreter des Lotterieunternehmens müssen im Kanton niedergelassen
 sein. Sie tragen die zivil- und strafrechtliche Verantwortung für die
 Durchführung, besonders auch für die Ausrichtung der Gewinne an
@@ -111,24 +109,22 @@ Anlässe ist Sache des Gemeinderates.
 § 12. Wird durch die Art des Losvertriebes einer bewilligten Lotterie das Publikum belästigt, ergeben sich Zweifel an der ernsthaften
 Durchführung des Unternehmens oder werden die Auflagen und
 Anordnungen der Behörden missachtet, so ist die Bewilligung zurückzuziehen und die Liquidation des Unternehmens von der Sicherheitsdirektion9 anzuordnen.
-
-1. 7. 06 - 53
-
-3
-
-553.1
-
-Kantonale Lotterieverordnung
-
 § 13. Ob und wie weit lotterieähnliche Veranstaltungen unter die
 Bestimmungen dieser Verordnung fallen, entscheidet im Einzelfall die
 Sicherheitsdirektion9.
 § 14.8
 § 15.8
+1. 7. 10 - 69
+
+3
+
+553.1
+
+Kantonale Lotterieverordnung (KLV)
 
 II. Wetten
-§ 16.7 Für das Vermitteln und Eingehen von Wetten bei Pferderennen, Bootsrennen, Fussballwettkämpfen und ähnlichen Veranstaltungen kann an die veranstaltenden Gesellschaften und Vereine,
-sofern sie für einwandfreien Betrieb Gewähr bieten und sich nicht gewerbsmässig mit der Durchführung solcher Rennen befassen, von der
+§ 16.7 Für das Vermitteln und Eingehen von Wetten bei Pferderennen, Bootsrennen, Fussballwettkämpfen und ähnlichen Veranstaltungen kann an die veranstaltenden Gesellschaften und Vereine, sofern
+sie für einwandfreien Betrieb Gewähr bieten und sich nicht gewerbsmässig mit der Durchführung solcher Rennen befassen, von der
 Sicherheitsdirektion9 eine Bewilligung erteilt werden.
 § 17. Gesuche um Bewilligung der Vermittlung und Eingehung
 von Wetten sind schriftlich an die Sicherheitsdirektion9 zu richten. Sie
@@ -149,17 +145,16 @@ nötigen Massnahmen an.
 § 20. Neben der Bestrafung hat die Nichtbefolgung der Anweisungen der Behörden und Amtsstellen sowie Missbrauch der erteilten
 Bewilligung den sofortigen Widerruf der letzteren und die Liquidation
 des Unternehmens zur Folge.
-
-4
-
-Kantonale Lotterieverordnung
-
-553.1
-
 § 21. Die Gemeindepolizeibehörde hat für die Überwachung der
 Durchführung das Nötige anzuordnen.
 § 21 a. Ausgenommen von diesen Vorschriften sind die von der
 Interkantonalen Landeslotterie durchgeführten Pferdewetten.
+
+4
+
+Kantonale Lotterieverordnung (KLV)
+
+553.1
 
 III. Straf- und Übergangsbestimmungen
 § 22. Übertretungen der Vorschriften des Bundes und des Kantons über Lotterien, Spiele und Wetten werden durch die Statthalterämter geahndet, soweit nicht die Gerichte zuständig sind.
@@ -183,18 +178,7 @@ SR 935.51.
 4 28. Juni 1932.
 5 Erster Satz aufgehoben durch RRB vom 7. Mai 1986 (OS 49, 614). In Kraft
 seit 1. Juni 1986.
-2
-
-1. 7. 06 - 53
-
-5
-
-553.1
-6
-
-Kantonale Lotterieverordnung
-
-Eingefügt durch RRB vom 2. Februar 2000 (OS 56, 73). In Kraft seit 1. April
+6 Eingefügt durch RRB vom 2. Februar 2000 (OS 56, 73). In Kraft seit 1. April
 2000.
 7 Fassung gemäss RRB vom 2. Februar 2000 (OS 56, 73). In Kraft seit 1. April
 2000.
@@ -202,5 +186,10 @@ Eingefügt durch RRB vom 2. Februar 2000 (OS 56, 73). In Kraft seit 1. April
 1. April 2000.
 9 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
+10 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 375; ABl 2010, 1242). In Kraft
+seit 1. Juli 2010.
+2
 
-6
+1. 7. 10 - 69
+
+5
