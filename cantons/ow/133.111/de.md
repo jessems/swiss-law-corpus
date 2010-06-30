@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/65668/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/65671/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "pdf"
 ---
@@ -128,12 +128,12 @@ e. Gesundheitsamt:13
 5. Spitalversorgung,
 6. Pflege- und Betagtenheime,
 7. Schwangerschaftsberatung und Prävention/Sexualpädagogik,
+8. Kranken- und Unfallversicherung,
 
 AB über die Aufgaben und Gliederung der Departemente
 
 133.111
 
-8. Kranken- und Unfallversicherung,
 9. Bewilligungen für Berufe der Gesundheitspflege,
 10. Bestattungen,
 11. Tierschutz,
@@ -359,41 +359,41 @@ a. Departementssekretariat:
 1. höhere Fachschulen, Fachhochschulen, Hochschulen, Lehrerinnenund Lehrerbildung,
 2. Ausbildungsbeiträge (Stipendien und Darlehen),
 3. kirchliche Angelegenheiten;
-b. Kulturabteilung:
-1. Kulturförderung, Kulturpflege, Denkmalpflege, Archäologie, Kulturgüterschutz,48
-2. Kantonsbibliothek,
-3. Medienfragen;
-c. Sportabteilung:
-1. Jugend und Sport, Schulsport, Vereinssport,
-2. Sport-Toto-Beiträge;
-d. Amt für Volks- und Mittelschulen:
+b. Amt für Volks- und Mittelschulen:
 1. Kindergarten, Volksschule, Sonderschulen,
 2. Schulaufsicht,
 3. Lehrmittel, Lehrerinnen- und Lehrerweiterbildung,
 4. Privatschulen und Privatunterricht (Aufsicht),
 5. Schulpsychologischer Dienst, Psychomotoriktherapie,
 6. Logopädischer Dienst,
+7. Lehrerinnen- und Lehrerberatung,
+8. Kantonsschule, Mittelschulen;48
+c. Amt für Berufsbildung:
+1. Lehraufsicht,
+2. berufliche Grundausbildung, Berufsmaturität,
+3. berufsorientierte und allgemeine Weiterbildung,
+4. Berufs- und Weiterbildungsberatung;49
+d. Amt für Kultur und Sport:
+1. Kulturförderung, Kulturpflege, Denkmalpflege, Archäologie, Kulturgüterschutz,
 
 AB über die Aufgaben und Gliederung der Departemente
 
 133.111
 
-7. Lehrerinnen- und Lehrerberatung,
-8. Kantonsschule, Mittelschulen;
-e. Amt für Berufsbildung:
-1. Lehraufsicht,
-2. berufliche Grundausbildung, Berufsmaturität,
-3. berufsorientierte und allgemeine Weiterbildung,
-4. Berufs- und Weiterbildungsberatung.
-Art. 649
+2. Kantonsbibliothek,
+3. Medienfragen,
+4. Jugend und Sport, Schulsport, Vereinssport,
+5. Sport-Toto-Beiträge.50
+e. ...51
+Art. 652
 
 Bau- und Raumentwicklungsdepartement
 
 Dem Bau- und Raumentwicklungsdepartement (BRD) sind folgende
 Aufgabenbereiche zugeteilt:
-a. Departementssekretariat:50
+a. Departementssekretariat:53
 1. departementaler Rechtsdienst,
-2. ...51
+2. ...54
 b. Hoch und Tiefbauamt:
 1. Liegenschaftsverwaltung mit:
 – Miete, Pacht, Erwerb und Verkauf von Liegenschaften,
@@ -411,7 +411,7 @@ Ausstattung),
 – Landerwerb,
 6. Strassenbeiträge (aus Treibstoffzollanteilen und Verkehrsabgaben),
 7. Radwege, Fuss- und Wanderwege;
-c. Amt für Wald und Landschaft52:
+c. Amt für Wald und Landschaft55:
 1. Waldentwicklung,
 2. Waldnutzung und Waldpflege,
 3. Strukturverbesserungen,
@@ -430,18 +430,18 @@ Lawinenverbau),
 (eingeschlossen Aufsicht über Stauanlagen, Gewässerraum und
 Gewässerrevitalisierung);
 11. Forstpolizei, Walderhaltung.
-12. ...53
-13. ...54
-14. ...55
+12. ...56
+13. ...57
+14. ...58
+15. ...59
+16. ...60
 
 AB über die Aufgaben und Gliederung der Departemente
 
 133.111
 
-15. ...56
-16. ...57
-17. ...58
-d. Amt für Raumentwicklung und Verkehr:59
+17. ...61
+d. Amt für Raumentwicklung und Verkehr:62
 1. Bau- und Planungsrecht (eingeschlossen Genehmigung von Bau- und
 Erschliessungsreglementen),
 2. Richtplanung, Nutzungs-, Quartier- und Spezialplanungen,
@@ -469,7 +469,7 @@ Art. 8
 Aufhebung bisherigen Rechts
 
 Die Ausführungsbestimmungen über die Aufgaben und Gliederung der
-Departemente vom 15. September 199860 werden aufgehoben.
+Departemente vom 15. September 199863 werden aufgehoben.
 Art. 9
 
 Inkrafttreten
@@ -487,6 +487,8 @@ Diese Ausführungsbestimmungen treten auf den 1. Juli 2002 in Kraft.
 8
 9
 10
+11
+12
 
 ABl 2002, 859; geändert durch Nachtrag vom 16. Juni 2003, in Kraft rückwirkend seit
 1. Juni 2003 (ABl 2003, 719), Nachtrag vom 16. Dezember 2003, in Kraft seit 1. Januar
@@ -500,9 +502,10 @@ Feuerwehrgesetz vom 2. Dezember 2008, in Kraft seit 1. Januar 2009 (ABl 2008,
 internationale Kindesentführung und die Haager Übereinkommen zum Schutz von
 Kindern und Erwachsenen vom 1. Juli 2009, in Kraft seit 1. Juli 2009 (ABl 2009, 1080),
 Nachtrag vom 11. August 2009, in Kraft rückwirkend seit 1. Juli 2009 (ABl 2009, 1379),
-Nachtrag vom 20. Oktober 2009, in Kraft seit 1. Dezember 2009 (ABl 2009, 1814), und
-die Ausführungsbestimmungen zum Bundesgesetz über das Passivrauchen vom
-9. Februar 2010, in Kraft seit 1. Mai 2010 (ABl 2010, 304)
+Nachtrag vom 20. Oktober 2009, in Kraft seit 1. Dezember 2009 (ABl 2009, 1814), die
+Ausführungsbestimmungen zum Bundesgesetz über das Passivrauchen vom
+9. Februar 2010, in Kraft seit 1. Mai 2010 (ABl 2010, 304), und Nachtrag vom
+9. Februar 2010, in Kraft seit 1. Juli 2010 (ABl 2010, 303)
 GDB 133.11
 Geändert durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 10. Juni 2008
@@ -512,11 +515,11 @@ Abs. 2 eingefügt durch Nachtrag vom 12. August 2008
 Eingefügt durch Nachtrag vom 21. September 2004
 Eingefügt durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 10. Juni 2008
+Eingefügt durch Nachtrag vom 21. September 2004
+Geändert durch Nachtrag vom 10. Juni 2008
 
 AB über die Aufgaben und Gliederung der Departemente
 
-11
-12
 13
 14
 15
@@ -565,11 +568,12 @@ AB über die Aufgaben und Gliederung der Departemente
 58
 59
 60
+61
+62
+63
 
 133.111
 
-Eingefügt durch Nachtrag vom 21. September 2004
-Geändert durch Nachtrag vom 10. Juni 2008
 Bst. e eingefügt durch Nachtrag vom 10. Juni 2008
 Fassung von Abs. 2 gemäss Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 10. Juni 2008
@@ -606,7 +610,10 @@ Geändert durch Nachtrag vom 10. Juni 2008
 Eingefügt durch Nachtrag vom 10. Juni 2008
 Aufgehoben durch Nachtrag vom 10. Juni 2008
 Aufgehoben durch Nachtrag vom 10. Juni 2008
-Geändert durch Nachtrag vom 10. Juni 2008
+Fassung von Bst. b gemäss Nachtrag vom 9. Februar 2010
+Fassung von Bst. c gemäss Nachtrag vom 9. Februar 2010
+Fassung von Bst. d gemäss Nachtrag vom 9. Februar 2010
+Bst. e aufgehoben durch Nachtrag vom 9. Februar 2010
 Fassung gemäss Nachtrag vom 21. September 2004
 Fassung von Bst. a gemäss Nachtrag vom 18. Oktober 2005
 Aufgehoben durch Nachtrag vom 20. Oktober 2009
