@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.2"
 title: "Gesetz über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/107510/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/107528/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20348"
 format: "pdf"
 ---
@@ -22,8 +22,9 @@ Interkantonale Vereinbarung
 1 Der Kanton Bern ist Unterzeichnerkanton der im Anhang I wiedergegebenen bereinigten interkantonalen
 
 Vereinbarung vom 25. November 1994 über das öffentliche Beschaffungswesen (IVöB).
-2 Die im Anhang II wiedergegebenen Änderungen der IVöB vom 15. März 2001 werden genehmigt.
+2 Die im Anhang II [Siehe BAG 02-92 S. 17 ff.] wiedergegebenen Änderungen der IVöB vom 15. März 2001
 
+werden genehmigt.
 Art. 2
 Geltungsbereich
 1 Diesem Gesetz unterstehen
@@ -77,6 +78,7 @@ Dienstleistungsaufträgen.
 
 Art. 4
 2. Einladungsverfahren
+
 1 Aufträge werden im Einladungsverfahren vergeben, wenn deren geschätzter Wert ohne Mehrwertsteuer
 
 100 000 Franken erreicht.
@@ -260,7 +262,6 @@ der Widerruf des Zuschlags.
 
 Art. 12
 2. Rechtsmittel bei kantonalen Aufträgen
-
 1 Gegen Verfügungen kantonaler Auftraggeberinnen oder Auftraggeber nach Artikel 2 Absatz 1 Buchstabe
 
 a und der von ihnen mehrheitlich beherrschten oder konzessionierten Auftraggeberinnen oder
@@ -467,6 +468,7 @@ mindestens nach den Bestimmungen des von Staatsverträgen nicht erfassten Bereic
 (Bagatellklausel). [Fassung vom 15. 3. 2001]
 Art. 8 [Fassung vom 15. 3. 2001]
 Auftraggeberin und Auftraggeber
+
 1 Im Staatsvertragsbereich unterstehen dieser Vereinbarung:
 
 a
@@ -571,7 +573,6 @@ c
 dadurch bestehende Schutzrechte des geistigen Eigentums verletzt würden.
 
 4. Abschnitt: Verfahren [Titel Fassung vom 15. 3. 2001]
-
 Art. 11
 Allgemeine Grundsätze
 Bei der Vergabe von Aufträgen werden folgende Grundsätze eingehalten:
@@ -652,6 +653,7 @@ Schwellenwerte ansetzen. Daraus dürfen keine Gegenrechtsvorbehalte abgeleitet w
 Art. 13
 Kantonale Ausführungsbestimmungen
 Die Ausführungsbestimmungen gewährleisten:
+
 a
 
 die notwendigen Veröffentlichungen sowie die Publikation der Schwellenwerte; [Fassung vom 15.
@@ -754,10 +756,10 @@ b
 unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhaltes.
 
 2 Unangemessenheit kann nicht geltend gemacht werden.
+
 3 Fehlen kantonale Ausführungsbestimmungen, so können die Bestimmungen dieser Vereinbarung direkt
 
 geltend gemacht werden.
-
 Art. 17
 Aufschiebende Wirkung
 1 Die Beschwerde hat keine aufschiebende Wirkung.
@@ -815,22 +817,21 @@ nicht übernommen haben, gilt weiterhin die unveränderte Vereinbarung vom 25. N
 
 Art. 22
 Übergangsrecht
+
 1 Die Vereinbarung gilt für die Vergabe von Aufträgen, die nach dem Inkrafttreten der Vereinbarung
 
 ausgeschrieben oder vergeben wurden.
-
 2 Im Fall eines Austrittes gilt die Vereinbarung für die Vergabe von Aufträgen, die vor dem Ende des
 
 Kalenderjahres, auf das der Austritt wirksam wird, ausgeschrieben werden.
-Anhang 1 [Fassung vom 15. 3. 2001]
+Anhang 1 [Fassung vom 15. 6. 2010]
 Schwellenwerte im Staatsvertragsbereich
 a) Government Procurement Agreement GPA (WTO-Übereinkommen über das öffentliche
 Beschaffungswesen)
 Auftragsgeberin oder
 Auftraggeber
 
-Auftragswert CHF
-(Auftragswert SZR)
+Auftragswert CHF (Auftragswert SZR)
 Bauarbeiten
 (Gesamtwert)
 
@@ -838,11 +839,11 @@ Lieferungen
 
 Dienstleistungen
 
-9 575 000
+8 700 000
 
-383 000
+350 000
 
-383 000
+350 000
 
 (5 000 000)
 
@@ -851,15 +852,15 @@ Dienstleistungen
 (200 000)
 
 Behörden und
-9 575 000
+8 700 000
 öffentliche Unternehmen
 in den Sektoren Wasser,
 Energie, Verkehr und
 Telekommunikation
 
-766 000
+700 000
 
-766 000
+700 000
 
 (5 000 000)
 
@@ -877,8 +878,7 @@ dem Staatsvertragsbereich unterstellt:
 Auftragsgeberin oder
 Auftraggeber
 
-Auftragswert CHF
-(Auftragswert EURO)
+Auftragswert CHF (Auftragswert EURO)
 Bauarbeiten
 (Gesamtwert)
 
@@ -886,11 +886,11 @@ Lieferungen
 
 Dienstleistungen
 
-9 575 000
+8 700 000
 
-383 000
+350 000
 
-383 000
+350 000
 
 (6 000 000)
 
@@ -898,7 +898,7 @@ Dienstleistungen
 
 (240 000)
 
-Private Unternehmen mit 9 575 000
+Private Unternehmen mit 8 700 000
 ausschliesslichen oder
 besonderen Rechten in
 den Sektoren Wasser,
@@ -906,9 +906,9 @@ Energie und Verkehr
 (inkl. Drahtseilbahnen
 und Skiliftanlagen)
 
-766 000
+700 000
 
-766 000
+700 000
 
 (6 000 000)
 
@@ -968,8 +968,7 @@ Dienstleistungen
 (Auftragswert
 CHF)
 
-Bauarbeiten
-(Auftragswert CHF)
+Bauarbeiten (Auftragswert CHF)
 Baunebengewerbe
 
 Bauhauptgewerbe
@@ -1010,3 +1009,5 @@ BAG 02–92, in Kraft am 1. 1. 2003
 Änderungen
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+15.6.2010 G
+BAG 10–64, in Kraft am 1. 7. 2010
