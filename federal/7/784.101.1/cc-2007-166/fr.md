@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordonnance du 9 mars 2007 sur les services de télécommunication (OST)"
 short: "OST"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20100101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les services de télécommunication
 784.101.1
 
 (OST)
-du 9 mars 2007 (Etat le 1er janvier 2010)
+du 9 mars 2007 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 2 et 3, 11, al. 3, 12a, al. 1 et 2, 12b, 12c, al. 4, 12d, al. 2, 13a, al. 3,
@@ -102,8 +102,7 @@ cadre d’une concession de radiocommunication valable pendant moins d’un
 mois;
 
 c.2 les fournisseurs dont les services de télécommunication se limitent à la diffusion de programmes sur des lignes au sens des art. 2, let. g, et 59 à 62 de la
-loi fédérale du 24 mars 2006 sur la radio et la télévision (LRTV)3, pour
-autant qu’ils aient moins de 5000 clients.
+loi fédérale du 24 mars 2006 sur la radio et la télévision (LRTV)3, pour autant qu’ils aient moins de 5000 clients.
 2 L’Office fédéral de la communication (OFCOM) peut exempter de l’obligation
 
 d’annoncer les fournisseurs de services de télécommunication de faible importance
@@ -125,32 +124,30 @@ Adresse de correspondance en Suisse
 
 Les fournisseurs de services de télécommunication obligés de s’annoncer dont le
 siège se trouve à l’étranger doivent indiquer une adresse de correspondance en
-Suisse à laquelle des communications, des citations et des décisions peuvent
-notamment leur être valablement notifiées.
-
-2
-3
-4
-
-2
-
-Introduite par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5821).
-RS 784.40
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5821).
-
-Services de télécommunication
-
+Suisse à laquelle des communications, des citations et des décisions peuvent notamment leur être valablement notifiées.
 Art. 6
-
-784.101.1
 
 Droit de raccorder une installation terminale de télécommunication
 
 1 Le fournisseur de services de télécommunication ne peut refuser le raccordement
 
 d’une installation terminale de télécommunication aux interfaces appropriées pour
+2
+3
+4
+
+2
+
+Introduite par le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5821).
+RS 784.40
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5821).
+
+Services de télécommunication
+
+784.101.1
+
 des raisons techniques lorsqu’elle est conforme aux exigences figurant à l’art. 7 de
 l’ordonnance du 14 juin 2002 sur les installations de télécommunication (OIT)5.
 2 L’OFCOM
@@ -197,6 +194,9 @@ Places d’apprentissage
 services de télécommunication doivent fournir au moins 3 % des postes de travail
 sous la forme de places d’apprentissage. Les postes à temps partiel sont comptés
 selon le degré d’activité.
+2 Les fournisseurs peuvent remplir cette obligation en collaboration avec des tiers de
+
+la branche des télécommunications.
 
 5
 6
@@ -207,13 +207,9 @@ RS 784.102.1
 3
 
 784.101.1
+Art. 10
 
 Télécommunications
-
-2 Les fournisseurs peuvent remplir cette obligation en collaboration avec des tiers de
-
-la branche des télécommunications.
-Art. 10
 
 Transparence des prix
 
@@ -231,7 +227,7 @@ part de services déjà utilisée ou de la part encore à disposition.
 3 Les al. 1 et 2 ne s’appliquent ni aux appels vers les services à valeur ajoutée, ni aux
 
 communications vers l’étranger, ni à l’utilisation des réseaux de téléphonie mobile
-étrangers (itinérance internationale).7
+étrangers (itinérance internationale). 7
 Art. 10a8
 
 Tarifs d’itinérance internationale
@@ -270,22 +266,7 @@ transmission de données, y compris envoi de MMS.
 
 cette annonce. Ils informent leurs clients de cette possibilité au moment de la
 conclusion du contrat, puis au moins une fois par année.
-
-7
-8
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5821).
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5821). Les al. 2 et 3 entrent en vigueur le 1er juillet 2010.
-
-Services de télécommunication
-
 Art. 11
-
-784.101.1
 
 Inscription dans les annuaires
 
@@ -293,7 +274,20 @@ L’inscription d’un client dans les annuaires de services de télécommunicat
 compose au minimum:
 a.
 
+7
+8
+
+4
+
 de la ressource d’adressage par laquelle le client du service de télécommunication en question peut être contacté;
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5821).
+Introduit par le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5821). Les al. 2 et 3 entrent en vigueur le 1er juillet 2010.
+
+Services de télécommunication
+
+784.101.1
 
 b.
 
@@ -311,8 +305,7 @@ e.
 
 le cas échéant, du signe distinctif lui permettant de signaler qu’il ne souhaite
 pas recevoir de messages publicitaires de la part de tiers et que les données
-le concernant ne peuvent être communiquées à des fins de prospection
-publicitaire directe (art. 88, al. 1);
+le concernant ne peuvent être communiquées à des fins de prospection publicitaire directe (art. 88, al. 1);
 
 f.
 
@@ -359,6 +352,15 @@ b.
 
 si l’appel d’offres n’a suscité aucune candidature;
 
+c.
+
+si l’appel d’offres s’est déroulé dans des conditions non concurrentielles, notamment s’il n’y a eu qu’une seule candidature;
+
+d.
+
+si, au terme de l’appel d’offres, aucun candidat ne satisfait aux conditions
+d’octroi de la concession.
+
 RS 942.211
 
 5
@@ -366,16 +368,6 @@ RS 942.211
 784.101.1
 
 Télécommunications
-
-c.
-
-si l’appel d’offres s’est déroulé dans des conditions non concurrentielles,
-notamment s’il n’y a eu qu’une seule candidature;
-
-d.
-
-si, au terme de l’appel d’offres, aucun candidat ne satisfait aux conditions
-d’octroi de la concession.
 
 6 Le concessionnaire désigné en vertu de l’al. 5 peut faire valoir son droit à une
 
@@ -509,7 +501,7 @@ d’habitation ou commerciaux du client, et au choix de ce dernier, l’un des r
 
 10
 
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
 
 7
@@ -521,8 +513,7 @@ Télécommunications
 a.
 
 un point fixe de terminaison du réseau, y compris un canal vocal, un numéro
-de téléphone et une inscription dans l’annuaire du service téléphonique
-public, permettant la transmission de données par bande étroite;
+de téléphone et une inscription dans l’annuaire du service téléphonique public, permettant la transmission de données par bande étroite;
 
 b.
 
@@ -604,7 +595,7 @@ doit se trouver au moins un poste téléphonique payant public. Pour déterminer
 nombre d’emplacements obligatoires par commune, elle tient compte notamment de
 la population, de la surface et des spécificités des communes politiques. Elle doit
 garantir l’installation d’au moins un poste téléphonique payant public dans chaque
-commune politique, à moins que cette dernière y renonce.11
+commune politique, à moins que cette dernière y renonce. 11
 2 La ComCom désigne, sur proposition conjointe du concessionnaire du service
 
 universel et de l’autorité communale, le ou les emplacements exacts auxquels la
@@ -645,7 +636,7 @@ c.
 concernant le service de transmission de données et de communication de
 télécopies:
 1. qualité de transmission des données,
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
 
 9
@@ -754,11 +745,11 @@ l’art. 14.
 2 Le coût prévisionnel doit parvenir à l’OFCOM avant le 31 juillet de l’année précé-
 
 dant celle pour laquelle le budget est réalisé. Pendant les deux premières années de
-la concession, le coût prévisionnel doit ressortir directement de l’appel d’offres.12
+la concession, le coût prévisionnel doit ressortir directement de l’appel d’offres. 12
 3 Le coût effectif doit parvenir à l’OFCOM au plus tard deux mois après l’année
 
 écoulée. Le concessionnaire du service universel est tenu de livrer à l’OFCOM
-toutes les données nécessaires au contrôle du coût effectif.13
+toutes les données nécessaires au contrôle du coût effectif. 13
 4 La ComCom détermine la compensation financière sur la base du coût effectif. Les
 différences entre le coût prévisionnel et le coût effectif doivent être justifiées par des
 motifs valables pour faire l’objet d’une compensation.
@@ -771,7 +762,7 @@ durée.
 
 6 L’OFCOM peut demander un audit relatif aux données comptables et au calcul du
 
-coût.14
+coût. 14
 7 Si le concessionnaire n’a pas livré les informations requises douze mois après
 
 l’année écoulée, le droit à la compensation financière se périme.
@@ -779,11 +770,11 @@ l’année écoulée, le droit à la compensation financière se périme.
 13
 14
 
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
 
 11
@@ -894,8 +885,8 @@ l’accès au numéro 112.
 15
 16
 
-Anciennement avant l’art. 27.
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Anciennement avant l'art. 27.
+Introduit par le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
 
 13
@@ -943,20 +934,20 @@ Dispositions particulières sur les appels d’urgence
 ment correct des appels d’urgence n’est pas techniquement réalisable pour tous les
 emplacements, il ne doit être assuré que pour les appels provenant de l’emplacement
 principal indiqué dans le contrat. Il en va de même pour la localisation des appels
-d’urgence lorsque le numéro d’appel du client est transmis au sens de l’art. 26a.17
+d’urgence lorsque le numéro d’appel du client est transmis au sens de l’art. 26a. 17
 1bis Les fournisseurs s’assurent que les clients sont informés de ces restrictions et
 qu’ils confirment expressément en avoir pris connaissance. Ils leur signalent qu’ils
 doivent utiliser, autant que possible, un moyen de communication plus approprié
-pour les appels d’urgence.18
+pour les appels d’urgence. 18
 
 17
 18
 
 14
 
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
 
 Services de télécommunication
@@ -1002,28 +993,28 @@ son adresse complète;
 
 c.
 
-la ressource d’adressage par laquelle il peut être contacté.19
+la ressource d’adressage par laquelle il peut être contacté. 19
 
 2ter Ils informent de manière claire et circonstanciée leurs clients du fait que si ceux-
 
-ci consentent à être atteints dans le cadre d’un service d’établissement de communications, les données mentionnées à l’al. 2bis doivent être transmises à tout fournisseur d’un tel service qui le demande.20
+ci consentent à être atteints dans le cadre d’un service d’établissement de communications, les données mentionnées à l’al. 2bis doivent être transmises à tout fournisseur d’un tel service qui le demande. 20
 3 Aux fins de la réalisation de leurs obligations au sens des al. 1, 2 et 2bis, ils peuvent
-faire appel à des tiers dans le cadre d’une relation contractuelle.21
+faire appel à des tiers dans le cadre d’une relation contractuelle. 21
 4 Quiconque a obtenu les données d’annuaire visées aux al. 2 et 2bis doit respecter
-leur intégrité; il ne peut en aucun cas en modifier le contenu.22
+leur intégrité; il ne peut en aucun cas en modifier le contenu. 22
 
 19
 20
 21
 22
 
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
 
 15
@@ -1036,7 +1027,7 @@ Télécommunications
 
 traiter ces données que pour fournir un service d’établissement de communications.
 Ils ne peuvent notamment ni les publier, ni les utiliser à des fins de prospection
-publicitaire, ni les communiquer à des tiers.23
+publicitaire, ni les communiquer à des tiers. 23
 5 L’OFCOM édicte les prescriptions techniques et administratives.
 
 Art. 32
@@ -1088,16 +1079,16 @@ Lignes louées
 
 nales ne sont pas disponibles ou ne le sont qu’en partie malgré une demande suffisante,
 la ComCom peut obliger les fournisseurs de services de télécommunication à en fournir dans leur zone. Ce faisant, elle tient compte de l’infrastructure présente dans la
-zone en question et soumet à l’obligation le fournisseur le plus approprié.24
+zone en question et soumet à l’obligation le fournisseur le plus approprié. 24
 
 23
 24
 
 16
 
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
 
 Services de télécommunication
@@ -1444,7 +1435,7 @@ lors de chaque recharge pour leurs clients titulaires d’un raccordement avec p
 Télécommunications
 
 de conciliation connaît également des différends en matière de services à valeur
-ajoutée.28
+ajoutée. 28
 Art. 48
 
 Protection des données
@@ -1453,7 +1444,7 @@ Protection des données
 
 ties à un litige si cela est nécessaire à l’accomplissement de sa tâche et à l’obtention
 du paiement dû par les parties. Il peut conserver ces données au maximum pendant
-cinq ans après la fin d’une procédure de conciliation.29
+cinq ans après la fin d’une procédure de conciliation. 29
 2 Les personnes chargées d’accomplir une tâche pour l’organe de conciliation sont
 
 tenues au secret de fonction au sens de l’art. 320 du code pénal30. La ComCom est
@@ -1468,7 +1459,7 @@ tions de conciliation sur Internet, à l’exception du nom et d’autres indica
 propositions.
 5 Il est tenu de communiquer gratuitement à un nouveau délégataire ou à l’OFCOM
 
-les données personnelles qu’il détient au moment où il cesse ses activités de conciliation.31
+les données personnelles qu’il détient au moment où il cesse ses activités de conciliation. 31
 Art. 49
 
 Financement
@@ -1495,12 +1486,12 @@ parties au moyen d’une décision.
 
 22
 
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
 RS 311.0
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
 
 Services de télécommunication
@@ -1732,10 +1723,11 @@ met à disposition un espace supplémentaire sur le même emplacement.
 2 Lorsqu’il ne peut garantir la colocalisation de cette manière à des conditions sup-
 
 portables, le fournisseur occupant une position dominante sur le marché exploite les
-installations des autres fournisseurs aux mêmes conditions techniques et d’exploitation auxquelles il exploite ses propres installations, ou il tolère que les autres
-fournisseurs mettent en place et exploitent des installations dans des locaux ou des
-bâtiments limitrophes ou proches de ses emplacements et leur permet de relier ces
-installations à son réseau.
+installations des autres fournisseurs aux mêmes conditions techniques et
+d’exploitation auxquelles il exploite ses propres installations, ou il tolère que les
+autres fournisseurs mettent en place et exploitent des installations dans des locaux
+ou des bâtiments limitrophes ou proches de ses emplacements et leur permet de
+relier ces installations à son réseau.
 3 Les autres fournisseurs décident, dans le cadre des possibilités techniques, de la
 
 variante applicable selon l’al. 2.
@@ -1750,8 +1742,7 @@ Accès totalement dégroupé à la boucle locale
 
 1 Le fournisseur occupant une position dominante sur le marché publie dans son
 
-offre de base les conditions techniques et commerciales de l’accès totalement
-dégroupé à la boucle locale, en particulier:
+offre de base les conditions techniques et commerciales de l’accès totalement dégroupé à la boucle locale, en particulier:
 a.
 
 les modalités de l’utilisation de la boucle locale dégroupée ou d’une partie
@@ -1856,10 +1847,7 @@ offre de base les conditions techniques et commerciales des services d’interco
 a.
 
 la description de l’ensemble des points d’interconnexion standard et des
-conditions d’accès à ceux-ci aussi bien dans le cas où l’autre fournisseur
-entend assurer lui-même la liaison d’interconnexion que dans le cas où il
-souhaite en charger le fournisseur occupant une position dominante sur le
-marché;
+conditions d’accès à ceux-ci aussi bien dans le cas où l’autre fournisseur entend assurer lui-même la liaison d’interconnexion que dans le cas où il souhaite en charger le fournisseur occupant une position dominante sur le marché;
 27
 
 784.101.1
@@ -1890,7 +1878,7 @@ d.
 la liaison physique entre les installations de télécommunication de différents
 fournisseurs, nécessaire à la liaison des services.
 
-3 …32
+3 ... 32
 
 Art. 62
 
@@ -1948,7 +1936,7 @@ c.
 
 l’emplacement des chambres d’accès.
 
-Abrogé par le ch. I de l’O du 4 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 5821).
+Abrogé par le ch. I de l'O du 4 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 5821).
 
 Services de télécommunication
 
@@ -2071,9 +2059,9 @@ c.33 le formulaire de l’OFCOM, si la demande est motivée par la position domi
 position dominante.
 d.
 
-…34
+... 34
 
-2 …35
+2 ... 35
 3 L’OFCOM instruit la demande. S’il la juge incomplète ou pas claire, il impartit au
 requérant un court délai supplémentaire pour la régulariser. Il l’avise que si les
 défauts ne sont pas corrigés dans ce délai, il proposera à la ComCom de la déclarer
@@ -2098,10 +2086,10 @@ délai de quatre semaines.
 
 30
 
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
-Abrogée par le ch. I de l’O du 4 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 5821).
-Abrogé par le ch. I de l’O du 4 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 5821).
+Abrogée par le ch. I de l'O du 4 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 5821).
+Abrogé par le ch. I de l'O du 4 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 5821).
 
 Services de télécommunication
 
@@ -2175,8 +2163,7 @@ Télécommunications
 
 a.
 
-que la situation de la ligne ou du poste téléphonique payant public à ce
-moment-là corresponde à son souhait explicite;
+que la situation de la ligne ou du poste téléphonique payant public à ce moment-là corresponde à son souhait explicite;
 
 b.
 
@@ -2216,8 +2203,7 @@ où les fournisseurs de services de télécommunication posent leurs lignes dans
 périmètre de la route.
 2 Pour autant que cela soit acceptable pour les fournisseurs, les propriétaires visés à
 
-l’al. 1 peuvent exiger que leurs infrastructures libres soient utilisées contre un
-dédommagement équitable. Le dédommagement ne doit pas excéder les coûts
+l’al. 1 peuvent exiger que leurs infrastructures libres soient utilisées contre un dédommagement équitable. Le dédommagement ne doit pas excéder les coûts
 qu’aurait assumés le fournisseur pour la pose de ses propres lignes.
 3 Les accords contraires conclus entre les parties au sujet de l’utilisation de terrains
 
@@ -2260,8 +2246,7 @@ leur fournisseur de services de télécommunication qu’il leur communique, pon
 les données suivantes, à condition qu’elles soient utilisées pour la facturation:
 a.
 
-les ressources d’adressage complètes des raccordements appelés ou les
-numéros d’appel des raccordements appelants sans les quatre derniers chiffres;
+les ressources d’adressage complètes des raccordements appelés ou les numéros d’appel des raccordements appelants sans les quatre derniers chiffres;
 
 b.
 
@@ -2297,8 +2282,7 @@ messages;
 b.
 
 les ressources d’adressage ainsi que le nom et l’adresse des titulaires des
-raccordements ayant servi à établir les communications ou à envoyer la
-publicité de masse déloyale.
+raccordements ayant servi à établir les communications ou à envoyer la publicité de masse déloyale.
 
 2 Si les données ne peuvent être fournies rétroactivement et qu’il est vraisemblable
 
@@ -2525,8 +2509,7 @@ Désignation des fournisseurs
 
 1 En principe, l’organisme chargé de préparer les transmissions dans des situations
 
-extraordinaires commande, sur une base contractuelle, les prestations dont il a
-besoin auprès du fournisseur de services de télécommunication de son choix.
+extraordinaires commande, sur une base contractuelle, les prestations dont il a besoin auprès du fournisseur de services de télécommunication de son choix.
 2 Après avoir procédé à un appel d’offres public infructueux, il peut demander à
 
 l’OFCOM d’obliger un fournisseur de services de télécommunication à fournir les
@@ -2558,8 +2541,7 @@ des locaux;
 
 d.
 
-les frais encourus pour les réseaux exploités en permanence; lorsque ces
-réseaux sont utilisés à d’autres fins, les prix usuels s’appliquent;
+les frais encourus pour les réseaux exploités en permanence; lorsque ces réseaux sont utilisés à d’autres fins, les prix usuels s’appliquent;
 
 e.
 
@@ -2865,18 +2847,7 @@ Télécommunications
 
 Modification du droit en vigueur
 
-L’ordonnance du 11 décembre 1978 sur l’indication des prix43 est modifiée comme
-suit:
-Préambule
-…
-Art. 10, al. 1, let. q
-…
-Art. 11a, al. 1, 2, phrase introductive, 4 et 5
-…
-Art. 11b, al. 1, phrase introductive, let. d, et al. 2
-...
-Art. 13, al. 1bis, 1re phrase
-…
+...43
 
 Section 3
 
@@ -2909,6 +2880,5 @@ Art. 109
 
 42
 
-RS 942.211. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+La modification peut être consultée au RO 2007 945.
 RS 0.275.11

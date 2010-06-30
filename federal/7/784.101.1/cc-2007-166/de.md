@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV)"
 short: "FDV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20100101-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 784.101.1
 
 (FDV)
-vom 9. März 2007 (Stand am 1. Januar 2010)
+vom 9. März 2007 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absätze 2 und 3, 11 Absatz 3, 12a Absätze 1 und 2, 12b,
@@ -35,9 +35,7 @@ Benutzerin/Benutzer: Person, die Dienste einer Anbieterin von Fernmeldediensten 
 
 b.
 
-Kundin/Kunde: Person, die mit einer Anbieterin von Fernmeldediensten
-einen Vertrag über die Inanspruchnahme von deren Diensten geschlossen
-hat;
+Kundin/Kunde: Person, die mit einer Anbieterin von Fernmeldediensten einen Vertrag über die Inanspruchnahme von deren Diensten geschlossen hat;
 
 c.
 
@@ -98,8 +96,7 @@ c.2 Anbieterinnen, deren Fernmeldedienste sich auf die Verbreitung von Programme
 Kunden haben.
 2 Das Bundesamt für Kommunikation (BAKOM) kann Anbieterinnen von Fernmel-
 
-dediensten von geringer wirtschaftlicher und technischer Bedeutung, die ausschliesslich für wissenschaftliche Anwendungen bestimmt sind, von der Meldepflicht
-befreien.
+dediensten von geringer wirtschaftlicher und technischer Bedeutung, die ausschliesslich für wissenschaftliche Anwendungen bestimmt sind, von der Meldepflicht befreien.
 Art. 4
 
 Liste der gemeldeten Anbieterinnen
@@ -152,9 +149,7 @@ Einrichtung einzustellen, wenn die Gefahr besteht, dass die Einrichtung funktech
 Wirkung hat. Es kann auch andere geeignete Massnahmen treffen.
 3 Im Notfall kann eine Anbieterin eine Fernmeldeendeinrichtung unverzüglich vom
 
-Netz trennen, wenn dessen Schutz dies erfordert und der Benutzerin oder dem
-Benutzer umgehend und kostenfrei eine Alternative angeboten werden kann. Sie
-unterrichtet unverzüglich das BAKOM.
+Netz trennen, wenn dessen Schutz dies erfordert und der Benutzerin oder dem Benutzer umgehend und kostenfrei eine Alternative angeboten werden kann. Sie unterrichtet unverzüglich das BAKOM.
 Art. 7
 
 Schnittstellen von Fernmeldenetzen
@@ -227,21 +222,57 @@ Art. 10a8
 
 Tarife für das internationale Roaming
 
-1 Die Mobilfunkanbieterinnen teilen ihren Kundinnen und Kunden beim Vertrags-
+1 Die Mobilfunkanbieterinnen teilen ihren Kundinnen und Kunden beim Vertragsab-
 
-abschluss schriftlich und leicht verständlich mit, wie und wo diese die aktuell geltenden Tarife sowie die Tarifoptionen für Preisreduktionen abfragen können.
+schluss schriftlich und leicht verständlich mit, wie und wo diese die aktuell geltenden Tarife sowie die Tarifoptionen für Preisreduktionen abfragen können.
+2 Beim Wechsel auf ein ausländisches Mobilfunknetz informieren sie ihre Kundin-
+
+nen und Kunden ohne Verzögerung, unentgeltlich und leicht verständlich über die
+maximal anfallenden Kosten der folgenden internationalen Roamingdienste:
+a.
+
+Anrufe in die Schweiz;
+
+b.
+
+Ankommende Anrufe;
+
+c.
+
+Anrufe vor Ort;
+
+d.
+
+Versand von SMS;
+
+e.
+
+Datenübertragung, inkl. Versenden von MMS.
+
+3 Sie müssen ihren Kundinnen und Kunden ermöglichen, diese Benachrichtigung
+
+einfach und unentgeltlich zu deaktivieren und zu reaktivieren. Sie müssen ihre
+Kundinnen und Kunden bei Vertragsabschluss und danach mindestens einmal jährlich über diese Möglichkeit informieren.
+
+7
+8
+
+4
+
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5821).
+Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5821). Abs. 2 und 3 in Kraft sei 1. Juli 2010.
+
+Fernmeldedienste
+
 Art. 11
+
+784.101.1
 
 Verzeichniseinträge
 
 Der Eintrag einer Kundin oder eines Kunden in Verzeichnissen von Fernmeldediensten besteht mindestens aus:
-
-7
-8
-9
-
-4
-
 a.
 
 dem Adressierungselement, mit welchem die Kundin oder der Kunde des
@@ -270,16 +301,6 @@ f.
 bei einem Adressierungselement eines entgeltlichen Mehrwertdienstes: der
 Preisbekanntgabe nach Artikel 13 Absatz 1bis der Preisbekanntgabeverordnung vom 11. Dezember 19789 (PBV).
 
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5821).
-Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5821). Die Abs. 2 und 3 treten am 1. Juli 2010 in Kraft.
-SR 942.211
-
-Fernmeldedienste
-
-784.101.1
-
 3. Kapitel: Grundversorgung
 1. Abschnitt: Grundversorgungskonzession
 Art. 12
@@ -287,12 +308,10 @@ Art. 12
 Erteilung der Grundversorgungskonzession
 
 1 Die Grundversorgungskonzession wird als Kriterienwettbewerb ausgeschrieben.
-2 Die
+2 Die Bewerberin um eine Grundversorgungskonzession hat in ihrem Konzept zu-
 
-Bewerberin um eine Grundversorgungskonzession hat in ihrem Konzept
-zusätzlich die geschäftliche Planung für die ganze Dauer der Konzession unter
-Angabe der angenommenen Preise und der vorgesehenen Investitionen einzureichen.
-
+sätzlich die geschäftliche Planung für die ganze Dauer der Konzession unter Angabe
+der angenommenen Preise und der vorgesehenen Investitionen einzureichen.
 3 Die Grundversorgungskonzession wird derjenigen Bewerberin erteilt, welche die
 
 Entscheidungskriterien erfüllt und keine finanzielle Abgeltung verlangt. Wenn
@@ -310,6 +329,9 @@ qualitativen Bewertung und der benötigten Abgeltung aufweist.
 
 Eidgenössische Kommunikationskommission (ComCom) zieht eine oder
 mehrere Anbieterinnen von Fernmeldediensten zur Sicherstellung der Grundversorgung heran, wenn:
+
+9
+
 a.
 
 sich von vornherein zeigt, dass die Ausschreibung nicht unter Wettbewerbsbedingungen ablaufen kann;
@@ -317,6 +339,14 @@ sich von vornherein zeigt, dass die Ausschreibung nicht unter Wettbewerbsbedingu
 b.
 
 die Ausschreibung zu keinen Bewerbungen geführt hat;
+
+SR 942.211
+
+5
+
+784.101.1
+
+Fernmeldeverkehr
 
 c.
 
@@ -345,13 +375,7 @@ Kosten der Grundversorgung.
 gung. Die Nettogesamtkosten entsprechen der Differenz zwischen den Kosten des
 Unternehmens, das die Grundversorgung erbringt, und den Kosten, die es zu tragen
 hätte, wenn es die Grundversorgung nicht erbringen würde.
-
-5
-
-784.101.1
 Art. 14
-
-Fernmeldeverkehr
 
 Berechnung der Nettogesamtkosten
 
@@ -392,14 +416,18 @@ müssen transparent sein und aus zuverlässigen Quellen stammen. Zu diesem Zweck
 sind die Fachempfehlungen zur Rechnungslegung (FER), international anerkannte
 Accountingstandards (IAS) oder vergleichbare international anerkannte Rechnungslegungsvorschriften anzuwenden.
 
+6
+
+Fernmeldedienste
+
+784.101.1
+
 2. Abschnitt: Pflichten der Grundversorgungskonzessionärin
 Art. 15
 
 Dienste der Grundversorgung
 
 1 Die Dienste der Grundversorgung sind wie folgt definiert:
-
-6
 
 a.
 
@@ -421,18 +449,9 @@ Datenübertragungsdienst;
 
 e.
 
-Öffentliche Sprechstellen: die Bereitstellung einer ausreichenden Anzahl
-öffentlicher Sprechstellen rund um die Uhr für das Führen von ein- und
-abgehenden nationalen Telefongesprächen in Echtzeit, das Führen von
-abgehenden internationalen Telefongesprächen in Echtzeit und den Zugang
-zu den Notrufdiensten und Einträgen in den Kundenverzeichnissen aller
+Öffentliche Sprechstellen: die Bereitstellung einer ausreichenden Anzahl öffentlicher Sprechstellen rund um die Uhr für das Führen von ein- und abgehenden nationalen Telefongesprächen in Echtzeit, das Führen von abgehenden internationalen Telefongesprächen in Echtzeit und den Zugang zu den
+Notrufdiensten und Einträgen in den Kundenverzeichnissen aller Anbieterinnen von Diensten der Grundversorgung in der Schweiz in den drei Amtssprachen;
 
-Fernmeldedienste
-
-784.101.1
-
-Anbieterinnen von Diensten der Grundversorgung in der Schweiz in den drei
-Amtssprachen;
 f.
 
 Dienste für Hörbehinderte: Bereitstellen eines Transkriptionsdienstes für
@@ -462,6 +481,17 @@ zum Netzabschlusspunkt zu erbringen.
 
 Geschäftsräume der Kundin oder des Kunden einen der folgenden Anschlüsse nach
 deren oder dessen Wahl bereitzustellen:
+10
+
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5821).
+
+7
+
+784.101.1
+
+Fernmeldeverkehr
+
 a.
 
 einen festen Netzabschlusspunkt, zu dem ein Sprachkanal, eine Telefonnummer sowie ein Eintrag im Verzeichnis des öffentlichen Telefondienstes
@@ -478,24 +508,12 @@ einen festen Netzabschlusspunkt, zu dem ein Sprachkanal, eine Telefonnummer, ein
 ein Breitband-Internetzugang mit einer garantierten Übertragungsrate von
 600/100 kbit/s gehören; wenn der Anschluss aus technischen oder ökonomischen Gründen die Bereitstellung eines solchen Breitband-Internetzugangs
 nicht erlaubt und kein Alternativangebot zu vergleichbaren Bedingungen auf
-dem Markt verfügbar ist, kann der Leistungsumfang in Ausnahmefällen
-reduziert werden.
+dem Markt verfügbar ist, kann der Leistungsumfang in Ausnahmefällen reduziert werden.
 
 3 Das
 
 BAKOM bezeichnet die einzuhaltenden Spezifikationen für den Netzabschlusspunkt. Diese richten sich nach international harmonisierten Normen.
-
-10
-
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5821).
-
-7
-
-784.101.1
 Art. 17
-
-Fernmeldeverkehr
 
 Gebäudeeinführungspunkt
 
@@ -527,7 +545,14 @@ oder es kann der Leistungsumfang reduziert werden.
 2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommuni-
 
 kation (UVEK) regelt die Einzelheiten.
+
+8
+
+Fernmeldedienste
+
 Art. 19
+
+784.101.1
 
 Sperrung abgehender Verbindungen
 
@@ -547,17 +572,9 @@ Standortbestimmung der öffentlichen Sprechstellen
 
 1 Die ComCom legt periodisch die Anzahl von Standorten pro Gemeinde fest, an
 
-denen sich mindestens eine öffentliche Sprechstelle befinden muss. Bei der Festlegung der Anzahl obligatorischer Standorte pro Gemeinde trägt sie insbesondere
-der Einwohnerzahl, der Fläche und den spezifischen Besonderheiten der politischen
-Gemeinden Rechnung. Sie stellt sicher, dass in jeder politischen Gemeinde mindes-
-
-8
-
-Fernmeldedienste
-
-784.101.1
-
-tens eine öffentliche Sprechstelle vorhanden ist, es sei denn, die Gemeinde verzichte
+denen sich mindestens eine öffentliche Sprechstelle befinden muss. Bei der Festlegung der Anzahl obligatorischer Standorte pro Gemeinde trägt sie insbesondere der
+Einwohnerzahl, der Fläche und den spezifischen Besonderheiten der politischen
+Gemeinden Rechnung. Sie stellt sicher, dass in jeder politischen Gemeinde mindestens eine öffentliche Sprechstelle vorhanden ist, es sei denn, die Gemeinde verzichte
 darauf.11
 2 Die ComCom bezeichnet auf gemeinsamen Vorschlag der Grundversorgungskon-
 
@@ -573,6 +590,9 @@ Qualität der Grundversorgung
 1 Die Grundversorgungskonzessionärin beurteilt im Jahresdurchschnitt die Dienste,
 
 die sie anbietet (Art. 15 Abs. 1 und Art. 16), nach folgenden Qualitätskriterien:
+
+11
+
 a.
 
 betreffend die Anschlüsse:
@@ -589,6 +609,15 @@ betreffend den öffentlichen Telefondienst:
 3. Verbindungsaufbauzeit,
 4. Häufigkeit des erfolglosen Verbindungsaufbaus infolge von Netzüberlastung oder Netzfehlern,
 5. Abrechnungsgenauigkeit;
+
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5821).
+
+9
+
+784.101.1
+
+Fernmeldeverkehr
 
 c.
 
@@ -612,18 +641,6 @@ Qualität und berücksichtigt die technologische Entwicklung.
 3 Die Grundversorgungskonzessionärin muss der ComCom den Zutritt zu den Anla-
 
 gen gewähren, damit diese kontrollieren kann, ob die Zielwerte der Qualitätskriterien erreicht werden.
-
-11
-
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5821).
-
-9
-
-784.101.1
-
-Fernmeldeverkehr
-
 4 Die ComCom kann eine unabhängige Fachperson damit beauftragen zu kontrollie-
 
 ren, ob die Zielwerte der Qualitätskriterien erreicht werden. Die Ergebnisse dieser
@@ -637,20 +654,16 @@ Preisobergrenzen
 a.
 
 Anschluss (Art. 16):
-1. einmalig anfallende Taxe von 40 Franken für die Aufschaltung des
-Anschlusses,
+1. einmalig anfallende Taxe von 40 Franken für die Aufschaltung des Anschlusses,
 2. 23.45 Franken pro Monat für den in Artikel 16 Absatz 2 Buchstabe a
 genannten Anschluss,
-3. 40 Franken pro Monat für den in Artikel 16 Absatz 2 Buchstabe b
-genannten Anschluss,
-4. 69 Franken pro Monat für den in Artikel 16 Absatz 2 Buchstabe c
-genannten Anschluss;
+3. 40 Franken pro Monat für den in Artikel 16 Absatz 2 Buchstabe b genannten Anschluss,
+4. 69 Franken pro Monat für den in Artikel 16 Absatz 2 Buchstabe c genannten Anschluss;
 
 b.
 
 nationale Verbindungen zu Festnetzanschlüssen, verrechnet nach Anzahl
-Sekunden und aufgerundet auf die nächsten 10 Rappen: 7,5 Rappen pro
-Minute;
+Sekunden und aufgerundet auf die nächsten 10 Rappen: 7,5 Rappen pro Minute;
 
 c.
 
@@ -667,6 +680,13 @@ Inanspruchnahme des Transkriptionsdienstes (Art. 15 Abs. 1 Bst. f), verrechnet n
 2 Ist die Einführung eines nach der Verbindungsdauer berechneten Zuschlags für die
 
 Benützung einer öffentlichen Sprechstelle nicht mit vertretbarem Aufwand technisch
+
+10
+
+Fernmeldedienste
+
+784.101.1
+
 realisierbar, so kann ein einmaliger Zuschlag von 50 Rappen (inkl. Mehrwertsteuer)
 pro Anruf verlangt werden.
 3 Die Grundversorgungskonzessionärin meldet dem BAKOM alle Änderungen ihrer
@@ -687,12 +707,6 @@ wird.
 die Rechnung begründet angefochten oder betrifft sie nicht Dienste der
 Grundversorgung, die im Rahmen der Grundversorgungskonzession erbracht werden, so ist die Grundversorgungskonzessionärin nicht berechtigt, die Anschlüsse zu
 sperren oder den Vertrag vor der Lösung des Streitfalles zu kündigen.
-
-10
-
-Fernmeldedienste
-
-784.101.1
 
 3 Bei Zweifeln an der Zahlungsfähigkeit der Kundin oder des Kunden kann die
 
@@ -723,6 +737,21 @@ alle für die Kontrolle der effektiven Kosten notwendigen Daten bereitstellen.13
 Die Differenzen zwischen den voraussichtlichen und den effektiven Kosten müssen
 stichhaltig begründet werden, um Gegenstand eines Entschädigungsanspruchs sein
 zu können.
+
+12
+13
+
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5821).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5821).
+
+11
+
+784.101.1
+
+Fernmeldeverkehr
+
 5 Die Konzessionärin schiesst die jährliche finanzielle Abgeltung vor. Der Vor-
 
 schuss wird zu einem Satz verzinst, wie er für Bundesobligationen mit gleicher oder
@@ -742,32 +771,13 @@ Abgaben zur Finanzierung der Grundversorgung
 auf dem Landesgebiet angebotenen Fernmeldedienste abzüglich der Kosten der
 Fernmeldedienste, die sie von Drittanbietern im Grosshandel bezogen oder für Dritte
 in Rechnung gestellt hat.
-
-12
-13
-14
-
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5821).
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5821).
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5821).
-
-11
-
-784.101.1
-
-Fernmeldeverkehr
-
 2 Die Anbieterinnen von Fernmeldediensten stellen dem BAKOM die Angaben zum
 
 Umsatz des vorangegangenen Jahres bis spätestens am 30. April zu, erstmals im Jahr
 2009.
 3 Reicht eine Anbieterin die für die Berechnung der Abgabe erforderlichen Daten
 
-nicht ein, so legt das BAKOM diese auf Basis des mehrwertsteuerpflichtigen
-Gesamtumsatzes fest.
+nicht ein, so legt das BAKOM diese auf Basis des mehrwertsteuerpflichtigen Gesamtumsatzes fest.
 4 Das BAKOM kann ein externes Kontrollsystem vorsehen, um die von den Anbie-
 
 terinnen gelieferten Daten auf ihre Richtigkeit zu prüfen.
@@ -793,6 +803,18 @@ es technische und administrative Vorschriften erlassen.
 2 Es veröffentlicht periodisch einen Bericht über die Finanzierung der Grundversor-
 
 gung.
+
+14
+
+12
+
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5821).
+
+Fernmeldedienste
+
+784.101.1
+
 3 Die Kosten für die Verwaltung des Finanzierungsmechanismus werden durch die
 
 Abgaben zur Finanzierung der Grundversorgung gedeckt.
@@ -808,19 +830,6 @@ Art. 26a16
 Anbieterinnen von öffentlichem Telefondienst müssen
 sicherstellen, dass als Rufnummer des anrufenden Anschlusses mindestens eine
 Rufnummer gemäss schweizerischem Nummerierungsplan E.164 übermittelt wird.
-
-15
-16
-
-12
-
-Vormals: vor Art. 27
-Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5821).
-
-Fernmeldedienste
-
-784.101.1
 
 2 Sie müssen diejenige Rufnummer übermitteln, die der Kundin oder dem Kunden
 für den Dienst zugeteilt ist, in dessen Rahmen die Verbindung aufgebaut wird. Die
@@ -846,8 +855,7 @@ Zugang zu den Notrufdiensten
 
 1 Der Zugang zu den Notrufdiensten (Nummern 112, 117, 118, 143, 144 und 147)
 
-muss von jedem Telefonanschluss, einschliesslich öffentlicher Sprechstellen,
-gewährleistet sein. Der Zugang zu den Nummern 112, 117, 118, 144 und 147 muss
+muss von jedem Telefonanschluss, einschliesslich öffentlicher Sprechstellen, gewährleistet sein. Der Zugang zu den Nummern 112, 117, 118, 144 und 147 muss
 unentgeltlich und ohne Benutzung eines Zahlungsmittels (Münzen oder Karten)
 möglich sein. Für die Nummer 143 können eine Pauschalgebühr von 20 Rappen
 sowie der Zuschlag nach Artikel 22 Absatz 1 Buchstabe c erhoben werden.
@@ -855,7 +863,20 @@ sowie der Zuschlag nach Artikel 22 Absatz 1 Buchstabe c erhoben werden.
 
 die Internationale Fernmeldeunion Adressierungselemente zugewiesen hat, müssen
 nur den unentgeltlichen Zugang zur Nummer 112 gewährleisten.
+
+15
+16
+
+Vormals: vor Art. 27
+Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5821).
+
+13
+
+784.101.1
 Art. 28
+
+Fernmeldeverkehr
 
 Leitweglenkung der Notrufe
 
@@ -873,13 +894,6 @@ auch für Kundinnen und Kunden, die auf einen Eintrag im öffentlichen Verzeichn
 verzichtet haben. Auf Gesuch hin kann das BAKOM weitere ausschliesslich für
 Notrufdienste der Polizei, der Feuerwehr sowie der Sanitäts- und Rettungsdienste
 bestimmte Nummern bezeichnen, bei denen diese Standortidentifikation zu garantieren ist. Es publiziert die Liste dieser Nummern.
-
-13
-
-784.101.1
-
-Fernmeldeverkehr
-
 2 Die Grundversorgungskonzessionärin betreibt, in Zusammenarbeit mit den übrigen
 
 Anbieterinnen des öffentlichen Telefondienstes und zu Gunsten der Alarmzentralen,
@@ -903,31 +917,13 @@ Besondere Bestimmungen über Notrufe
 1 Solange bei der Sprachübermittlung über Internet-Protokoll die korrekte Leitweg-
 
 lenkung der Notrufe technisch nicht für jeden Standort möglich ist, muss diese nur
-bei Anrufen von dem im Abonnementsvertrag bezeichneten Hauptstandort aus
-gewährleistet sein. Dasselbe gilt für die Standortidentifikation der Notrufe, wenn die
+bei Anrufen von dem im Abonnementsvertrag bezeichneten Hauptstandort aus gewährleistet sein. Dasselbe gilt für die Standortidentifikation der Notrufe, wenn die
 Rufnummer der Kundin oder des Kunden im Sinne von Artikel 26a übermittelt
 wird.17
 1bis Die Anbieterinnen stellen sicher, dass die Kundinnen und Kunden über diese
 Einschränkungen informiert werden und deren Kenntnisnahme ausdrücklich bestätigen. Sie machen diese darauf aufmerksam, dass für Notrufe wenn immer möglich
 ein dazu geeigneteres Kommunikationsmittel verwendet werden soll.18
-2 Soweit es die gewählte Technik zulässt, dürfen in ausserordentlichen Lagen Not-
 
-rufe nicht unterbrochen werden durch die prioritäre Behandlung des zivilen Fernmeldeverkehrs von Kundinnen und Kunden, die in solchen Lagen wichtige Aufgaben zu erfüllen haben.
-3 Das BAKOM kann technische und administrative Vorschriften über die Leitweg-
-
-lenkung und die Standortidentifikation der Notrufe erlassen.
-Art. 31
-
-Erhebung und Bereitstellung von Verzeichnisdaten
-der Grundversorgung
-
-1 Die Anbieterinnen von Diensten der Grundversorgung sind für die Erhebung der
-
-Verzeichnisdaten bei ihren Kundinnen und Kunden verantwortlich und allein
-berechtigt, diese Daten auf deren Verlangen zu ändern. Sie sind nicht verpflichtet,
-die Daten auf ihre Richtigkeit zu prüfen, müssen aber sicherstellen, dass sie den
-Angaben der Kundinnen und Kunden entsprechen. Sie können es ablehnen, einen
-Eintrag in das Verzeichnis aufzunehmen, der offensichtlich unrichtig ist oder einem
 17
 18
 
@@ -942,7 +938,23 @@ Fernmeldedienste
 
 784.101.1
 
-rechtswidrigen Zweck dient, und sie können einen solchen Eintrag aus dem Verzeichnis entfernen.
+2 Soweit es die gewählte Technik zulässt, dürfen in ausserordentlichen Lagen Not-
+
+rufe nicht unterbrochen werden durch die prioritäre Behandlung des zivilen Fernmeldeverkehrs von Kundinnen und Kunden, die in solchen Lagen wichtige Aufgaben zu erfüllen haben.
+3 Das BAKOM kann technische und administrative Vorschriften über die Leitweg-
+
+lenkung und die Standortidentifikation der Notrufe erlassen.
+Art. 31
+
+Erhebung und Bereitstellung von Verzeichnisdaten
+der Grundversorgung
+
+1 Die Anbieterinnen von Diensten der Grundversorgung sind für die Erhebung der
+
+Verzeichnisdaten bei ihren Kundinnen und Kunden verantwortlich und allein berechtigt, diese Daten auf deren Verlangen zu ändern. Sie sind nicht verpflichtet, die
+Daten auf ihre Richtigkeit zu prüfen, müssen aber sicherstellen, dass sie den Angaben der Kundinnen und Kunden entsprechen. Sie können es ablehnen, einen Eintrag
+in das Verzeichnis aufzunehmen, der offensichtlich unrichtig ist oder einem rechtswidrigen Zweck dient, und sie können einen solchen Eintrag aus dem Verzeichnis
+entfernen.
 2 Sie sind verpflichtet, den Berechtigten nach Artikel 21 Absätze 2 und 3 FMG
 
 sowohl den Online-Zugang zu den Verzeichnisdaten ihrer Kundinnen und Kunden
@@ -976,6 +988,23 @@ solchen Dienstes, die dies verlangt, weitergegeben werden müssen.20
 3 Für die Erfüllung ihrer Verpflichtungen nach den Absätzen 1, 2 und 2bis können sie
 
 im Rahmen eines Vertragsverhältnisses Dritte beiziehen.21
+19
+20
+21
+
+Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5821).
+Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5821).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5821).
+
+15
+
+784.101.1
+
+Fernmeldeverkehr
+
 4 Wer Verzeichnisdaten nach Absatz 2 und 2bis erhalten hat, muss deren Integrität
 
 wahren; er darf ihren Inhalt keinesfalls verändern.22
@@ -985,37 +1014,14 @@ dürfen diese Daten nur zur Erbringung eines Dienstes zur Herstellung von Kommun
 Werbezwecken verwenden noch Dritten bekannt geben.23
 5 Das BAKOM erlässt die technischen und administrativen Vorschriften.
 
-19
-20
-21
-22
-23
-
-Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5821).
-Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5821).
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5821).
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5821).
-Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5821).
-
-15
-
-784.101.1
 Art. 32
-
-Fernmeldeverkehr
 
 Interoperabilität
 
 1 Wer einen Dienst der Grundversorgung nach Artikel 15 anbietet, muss die Kom-
 
-munikationsfähigkeit dieses Dienstes sicherstellen (Art. 21a Abs. 1 FMG). Die
-Anbieterin muss dabei direkt oder indirekt Interkonnektion gewähren. Sie beachtet
-die Bestimmungen über:
+munikationsfähigkeit dieses Dienstes sicherstellen (Art. 21a Abs. 1 FMG). Die Anbieterin muss dabei direkt oder indirekt Interkonnektion gewähren. Sie beachtet die
+Bestimmungen über:
 a.
 
 die Transparenz des Basisangebots (Art. 53 Abs. 1, 2 und 4);
@@ -1055,7 +1061,23 @@ Mietleitungen
 1 Sind den internationalen Normen entsprechende Mietleitungen in einem bestimm-
 
 ten Gebiet trotz entsprechender Nachfrage nicht oder nur teilweise verfügbar, so
-kann die ComCom Anbieterinnen von Fernmeldediensten verpflichten, solche Mietleitungen in ihrem Gebiet anzubieten. Sie richtet sich dabei nach der im Gebiet
+kann die ComCom Anbieterinnen von Fernmeldediensten verpflichten, solche Miet-
+
+22
+23
+
+16
+
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5821).
+Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5821).
+
+Fernmeldedienste
+
+784.101.1
+
+leitungen in ihrem Gebiet anzubieten. Sie richtet sich dabei nach der im Gebiet
 vorhandenen Infrastruktur und verpflichtet die geeignetste Anbieterin.24
 2 Ist ein bestimmtes Gebiet durch keine Anbieterin versorgt, so verpflichtet die
 
@@ -1070,16 +1092,6 @@ veröffentlichen.
 5 Das BAKOM legt die technischen Vorschriften über die Schnittstellen und die
 
 Qualität der Dienste fest.
-24
-
-16
-
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5821).
-
-Fernmeldedienste
-
-784.101.1
 
 5. Kapitel: Mehrwertdienste
 Art. 35
@@ -1114,7 +1126,20 @@ ausdrücklich als Mehrwertdienste gekennzeichnet werden.
 5 Mehrwertdienste mit erotischen oder pornografischen Inhalten müssen einer sepa-
 
 raten, für die Kundinnen und Kunden klar erkennbaren Kategorie angehören.
+
+24
+25
+
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5821).
+SR 784.104
+
+17
+
+784.101.1
 Art. 37
+
+Fernmeldeverkehr
 
 Anbieterinnen von Mehrwertdiensten
 
@@ -1125,19 +1150,7 @@ Nummern nach Artikel 36 Absätze 2 und 3, die für die Bereitstellung von Mehrwe
 
 einer Niederlassung in einem Vertragsstaat des Übereinkommens vom 16. September 198826 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher
 Entscheidungen in Zivil- und Handelssachen aus betreiben.
-
-25
-26
-
-SR 784.104
-SR 0.275.11
-
-17
-
-784.101.1
 Art. 38
-
-Fernmeldeverkehr
 
 Verrechnung von Mehrwertdiensten
 
@@ -1191,21 +1204,23 @@ Mehrwertdiensten dürfen Grund- oder Fixgebühren den Betrag von
 3 Bei Mehrwertdiensten, die auf einer Anmeldung der Kundin oder des Kunden
 
 beruhen und eine Mehrzahl von Einzelinformationen auslösen können, darf weder
-die Gebühr pro Einzelinformation noch die Summe der Gebühren der von der
-Anbieterin innerhalb einer Minute übermittelten Einzelinformationen den Betrag
-von 5 Franken übersteigen.
+26
+
+18
+
+SR 0.275.11
+
+Fernmeldedienste
+
+784.101.1
+
+die Gebühr pro Einzelinformation noch die Summe der Gebühren der von der Anbieterin innerhalb einer Minute übermittelten Einzelinformationen den Betrag von
+5 Franken übersteigen.
 4 Bei Mehrwertdiensten darf die Summe aller Gebühren (Grundgebühr, Fixgebühren
 
 und zeitabhängige Gebühren) pro Verbindung oder Anmeldung den Betrag von
 400 Franken nicht übersteigen.
-
-18
-
-Fernmeldedienste
-
 Art. 40
-
-784.101.1
 
 Sperrung des Zugangs zu Mehrwertdiensten
 
@@ -1254,6 +1269,12 @@ c.
 nach Artikel 35 Absatz 2 angebotene Mehrwertdienste mit erotischen oder
 pornografischen Inhalten.
 
+19
+
+784.101.1
+
+Fernmeldeverkehr
+
 6. Kapitel: Schlichtungsstelle
 Art. 42
 
@@ -1262,13 +1283,6 @@ Einrichtung
 1 Das BAKOM richtet eine Schlichtungsstelle ein oder beauftragt eine Dritte (Beauf-
 
 tragte), innert 15 Monaten ab Inkrafttreten dieser Bestimmungen eine solche einzurichten.
-
-19
-
-784.101.1
-
-Fernmeldeverkehr
-
 2 Es kann der Beauftragten die Schlichtungsaufgabe übertragen, wenn die Beauf-
 
 tragte:
@@ -1319,7 +1333,18 @@ Verfahrensreglement
 2 Die Beauftragte legt ihr Verfahrensreglement und ihr Gebührenreglement sowie
 
 Änderungen davon dem BAKOM zur Genehmigung vor.
+
+27
+
+20
+
+SR 172.056.11
+
+Fernmeldedienste
+
 Art. 45
+
+784.101.1
 
 Verfahrensgrundsätze
 
@@ -1330,23 +1355,12 @@ und Kunden sein.
 
 a.
 
-27
-
-20
-
 die einreichende Partei zuvor versucht hat, sich mit der anderen Streitpartei
 zu einigen;
 
-SR 172.056.11
-
-Fernmeldedienste
-
 b.
 
-784.101.1
-
-es zu den im Verfahrensreglement der Schlichtungsstelle festgelegten
-Bedingungen eingereicht wird;
+es zu den im Verfahrensreglement der Schlichtungsstelle festgelegten Bedingungen eingereicht wird;
 
 c.
 
@@ -1394,20 +1408,15 @@ sie darüber verfügen.
 den auf jeder Rechnung über die Existenz der Schlichtungsstelle. Für Kundinnen
 und Kunden mit einem Anschluss mit Vorbezahlung der Dienste tun sie dies bei
 jedem Laden des Benutzerkontos. Bei jeder Information ist darauf hinzuweisen, dass
-die Schlichtungsstelle auch für Streitigkeiten im Bereich der Mehrwertdienste
-zuständig ist.28
-
-28
-
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5821).
 
 21
 
 784.101.1
-Art. 48
 
 Fernmeldeverkehr
+
+die Schlichtungsstelle auch für Streitigkeiten im Bereich der Mehrwertdienste zuständig ist.28
+Art. 48
 
 Datenschutz
 
@@ -1449,15 +1458,8 @@ für jedes Verfahren, an dem sie beteiligt sind oder sein sollten. Die Schlichtu
 4 Die Schlichtungsstelle kann den Parteien die Verfahrensgebühren durch Verfügung
 
 auferlegen.
-Art. 50
 
-Aufsicht im Falle einer Übertragung
-
-1 Das BAKOM wacht darüber, dass die Beauftragte das in diesem Bereich anwend-
-
-bare Recht, insbesondere dieses Kapitel und den verwaltungsrechtlichen Vertrag
-einhält.
-
+28
 29
 30
 31
@@ -1466,14 +1468,24 @@ einhält.
 
 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5821).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5821).
 SR 311.0
 Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5821).
 
 Fernmeldedienste
 
+Art. 50
+
 784.101.1
 
+Aufsicht im Falle einer Übertragung
+
+1 Das BAKOM wacht darüber, dass die Beauftragte das in diesem Bereich anwend-
+
+bare Recht, insbesondere dieses Kapitel und den verwaltungsrechtlichen Vertrag
+einhält.
 2 Sind
 
 Anzeichen vorhanden, dass die Beauftragte ihren Verpflichtungen nicht
@@ -1530,21 +1542,22 @@ Nichtdiskriminierung
 
 ihren Einrichtungen und Diensten sowie zu den dazugehörigen Informationen auf
 nichtdiskriminierende Weise.
-2 Insbesondere
 
-darf keine andere Anbieterin schlechter gestellt werden als
-Geschäftseinheiten, Tochterfirmen oder andere Partnerinnen der marktbeherrschenden Anbieterin.
-
-3 Die marktbeherrschende Anbieterin darf nur die technischen Reserven vorsehen,
-
-die für den aktuellen Betrieb, Unterhalt und Ersatz ihrer eigenen Anlagen nötig sind.
-Auf Verlangen muss sie den anderen Anbieterinnen die Besichtigung ihrer Anlagen
 23
 
 784.101.1
 
 Fernmeldeverkehr
 
+2 Insbesondere
+
+darf keine andere Anbieterin schlechter gestellt werden als Geschäftseinheiten, Tochterfirmen oder andere Partnerinnen der marktbeherrschenden
+Anbieterin.
+
+3 Die marktbeherrschende Anbieterin darf nur die technischen Reserven vorsehen,
+
+die für den aktuellen Betrieb, Unterhalt und Ersatz ihrer eigenen Anlagen nötig sind.
+Auf Verlangen muss sie den anderen Anbieterinnen die Besichtigung ihrer Anlagen
 erlauben und gegebenenfalls schriftlich begründen, weshalb die Kapazitäten nicht
 ausreichen.
 4 Sie bearbeitet die Bestellungen anderer Anbieterinnen unverzüglich in der Reihen-
@@ -1586,22 +1599,21 @@ Kostenorientierte Preisgestaltung
 1 Die Festsetzung der Preise für Dienstleistungen im Zugangsbereich beruht auf
 
 folgenden Elementen:
+a.
 
 24
 
-a.
-
 den in einem kausalen Zusammenhang mit der Dienstleistung stehenden
 Kosten (relevante Kosten);
+
+Fernmeldedienste
+
+784.101.1
 
 b.
 
 den langfristigen Zusatzkosten der in Anspruch genommenen Netzkomponenten und denjenigen, die ausschliesslich durch Zugangsdienstleistungen
 hervorgerufen werden (long run incremental costs, LRIC);
-
-Fernmeldedienste
-
-784.101.1
 
 c.
 
@@ -1660,8 +1672,7 @@ und dort Anlagen zu installieren und zu betreiben.
 
 a.
 
-den Standort zu den gleichen Bedingungen insbesondere hinsichtlich
-Zutrittswegen, Zutrittszeiten und Begleitung zu betreten wie die marktbeherrschende Anbieterin;
+den Standort zu den gleichen Bedingungen insbesondere hinsichtlich Zutrittswegen, Zutrittszeiten und Begleitung zu betreten wie die marktbeherrschende Anbieterin;
 
 b.
 
@@ -1671,6 +1682,11 @@ c.
 
 am Standort ihre Anlagen über die gleichen Zuführungsarten mit ihren Netzen zu verbinden, wie es der marktbeherrschenden Anbieterin möglich ist, in
 jedem Fall aber über Richtfunk;
+25
+
+784.101.1
+
+Fernmeldeverkehr
 
 d.
 
@@ -1679,11 +1695,6 @@ am Standort ihre Anlagen mit denjenigen von dritten Anbieterinnen zu verbinden;
 e.
 
 Zugangsdienstleistungen für dritte Anbieterinnen zu beziehen.
-25
-
-784.101.1
-
-Fernmeldeverkehr
 
 3 Das Angebot besteht mindestens aus einer Standortnutzung ohne bauliche Abtren-
 
@@ -1746,6 +1757,13 @@ die Spezifikationen der Netzverträglichkeit.
 nik entsprechen, laufend auf Netzverträglichkeit. Sie stellt das verfügbare Spektrum
 im kupferbasierten Anschlussnetz unter Berücksichtigung eines störungsfreien
 Betriebs technologieneutral und nicht diskriminierend zur Verfügung.
+
+26
+
+Fernmeldedienste
+
+784.101.1
+
 3 Der Preis des vollständig entbündelten Zugangs zum Teilnehmeranschluss wird
 
 unabhängig von der Preisobergrenze für den Anschluss nach Artikel 22 Absatz 1
@@ -1753,13 +1771,7 @@ Buchstabe a bestimmt.
 4 Beim Zugang zum Teilabschnitt darf die marktbeherrschende Anbieterin in ihren
 
 Quartierverteilerkästen jene Platzreserven frei halten, die sie benötigt, um die in
-naher Zukunft zu erwartende Nachfrage ihrer Kunden nach den über die Quartier26
-
-Fernmeldedienste
-
-784.101.1
-
-verteilerkästen erbrachten Diensten zu befriedigen. Sie legt die erwartete Nachfrage
+naher Zukunft zu erwartende Nachfrage ihrer Kunden nach den über die Quartierverteilerkästen erbrachten Diensten zu befriedigen. Sie legt die erwartete Nachfrage
 und die Platzreserven auf Anfrage hin offen und begründet sie.
 Art. 59
 
@@ -1821,20 +1833,18 @@ um diejenigen Kosten erhöht wird, die sie durch die Verrechnung der Teilnehmera
 
 Kunden als Anbieterin für nationale und internationale Verbindungen vorbestimmte
 Anbieterin berechtigt.
+27
+
+784.101.1
 Art. 61
+
+Fernmeldeverkehr
 
 Interkonnektion
 
 1 Die marktbeherrschende Anbieterin veröffentlicht in ihrem Basisangebot die tech-
 
 nischen und kommerziellen Bedingungen für die Interkonnektionsdienste, insbesondere:
-
-27
-
-784.101.1
-
-Fernmeldeverkehr
-
 a.
 
 die Beschreibung aller Standard-Interkonnektionspunkte und die Zugangsbedingungen, sowohl für den Fall, dass die andere Anbieterin die Interkonnektionsverbindung selber herstellen will, als auch für den Fall, dass sie dies
@@ -1909,6 +1919,13 @@ terin insbesondere folgende Informationen:
 
 28
 
+Aufgehoben durch Ziff. I der V vom 4. Nov. 2009, mit Wirkung seit 1. Jan. 2010
+(AS 2009 5821).
+
+Fernmeldedienste
+
+784.101.1
+
 a.
 
 den Verlauf der Kabelkanalisationen, die bestimmte geografische Punkte
@@ -1921,13 +1938,6 @@ soweit bekannt, die genutzten und die noch verfügbaren Kapazitäten;
 c.
 
 die Standorte der Zugangsschächte.
-
-Aufgehoben durch Ziff. I der V vom 4. Nov. 2009, mit Wirkung seit 1. Jan. 2010
-(AS 2009 5821).
-
-Fernmeldedienste
-
-784.101.1
 
 3. Abschnitt: Zugangsvereinbarungen und Verfahren
 Art. 64
@@ -1984,7 +1994,12 @@ hat.
 4 Die Vertraulichkeit nach den Absätzen 1 und 2 gilt nicht gegenüber der ComCom
 und dem BAKOM.
 
+29
+
+784.101.1
 Art. 66
+
+Fernmeldeverkehr
 
 Notifikation der Verhandlungsaufnahme
 
@@ -1996,13 +2011,7 @@ mitteilen.
 
 Vertragsänderungen gilt die Vermutung, dass die Verhandlungen mit der
 entsprechenden Offertstellung begannen.
-
-29
-
-784.101.1
 Art. 67
-
-Fernmeldeverkehr
 
 Meldepflicht
 
@@ -2013,8 +2022,7 @@ zeichnung einzureichen. Dasselbe gilt für Änderungen und Kündigungen.
 
 dürfen für eine Einsichtnahme durch Dritte abgedeckt
 werden, wenn sie an anderer Stelle summarisch zusammengefasst sind. Das
-BAKOM kann zusätzliche Auskünfte verlangen, wenn die Zusammenfassung
-unvollständig ist.
+BAKOM kann zusätzliche Auskünfte verlangen, wenn die Zusammenfassung unvollständig ist.
 Art. 68
 
 Einsichtsrecht
@@ -2049,18 +2057,6 @@ d.
 …34
 
 2 …35
-3 Das BAKOM führt die Instruktion durch. Beurteilt es das Gesuch als unvollständig
-
-oder unklar, so räumt es der Gesuchstellerin eine kurze Nachfrist zur Verbesserung
-ein. Es weist sie darauf hin, dass es der ComCom beantragen wird, nicht auf das
-Gesuch einzutreten, falls die Mängel nicht innert dieser Frist behoben werden.
-Art. 71
-
-Vorsorgliche Massnahmen
-
-Nach Einreichung des Gesuchs kann die ComCom von Amtes wegen oder auf
-Begehren einer Partei vorsorgliche Massnahmen verfügen, um den Zugang während
-des Verfahrens sicherzustellen.
 
 33
 34
@@ -2077,9 +2073,21 @@ Aufgehoben durch Ziff. I der V vom 4. Nov. 2009, mit Wirkung seit 1. Jan. 2010
 
 Fernmeldedienste
 
-Art. 72
-
 784.101.1
+
+3 Das BAKOM führt die Instruktion durch. Beurteilt es das Gesuch als unvollständig
+
+oder unklar, so räumt es der Gesuchstellerin eine kurze Nachfrist zur Verbesserung
+ein. Es weist sie darauf hin, dass es der ComCom beantragen wird, nicht auf das
+Gesuch einzutreten, falls die Mängel nicht innert dieser Frist behoben werden.
+Art. 71
+
+Vorsorgliche Massnahmen
+
+Nach Einreichung des Gesuchs kann die ComCom von Amtes wegen oder auf
+Begehren einer Partei vorsorgliche Massnahmen verfügen, um den Zugang während
+des Verfahrens sicherzustellen.
+Art. 72
 
 Wettbewerbskommission
 
@@ -2119,6 +2127,13 @@ Boden im Gemeingebrauch mit der Auflage versehen, dass die Anbieterin von
 Fernmeldediensten ihr Bauvorhaben mit einem anderen Vorhaben zusammenlegt,
 sofern es innert drei Monaten realisiert und die vorübergehende Beeinträchtigung
 der widmungsgemässen Nutzung der betreffenden Grundstücke durch die Zusammenlegung wesentlich verringert wird.
+
+31
+
+784.101.1
+
+Fernmeldeverkehr
+
 2 Sie können von der Anbieterin verlangen, dass diese bei anderen Unternehmen
 
 Abklärungen über geplante Bauvorhaben auf und im Boden im Gemeingebrauch
@@ -2132,20 +2147,13 @@ Verlegung von Leitungen und öffentlichen Sprechstellen
 1 Die Eigentümerinnen und Eigentümer von Boden im Gemeingebrauch zeigen die
 
 Verlegung von Leitungen oder öffentlichen Sprechstellen der Anbieterin von Fernmeldediensten unter Angabe der Gründe schriftlich an. Die Anbieterin muss sich zur
-31
-
-784.101.1
-
-Fernmeldeverkehr
-
 Art und Weise der Verlegung, zu deren Kosten und zur Kostentragung äussern.
 Sofern keine Einigung über die Art und Weise der Verlegung zu Stande kommt,
 verfügt die Eigentümerin oder der Eigentümer die Verlegung unter Berücksichtigung der Angaben der Anbieterin.
-2 Die
+2 Die Kosten der Verlegung werden in der Regel von der Anbieterin getragen. Ei-
 
-Kosten der Verlegung werden in der Regel von der Anbieterin getragen.
-Eigentümerinnen und Eigentümer von Boden im Gemeingebrauch müssen sich
-jedoch angemessen daran beteiligen, sofern:
+gentümerinnen und Eigentümer von Boden im Gemeingebrauch müssen sich jedoch
+angemessen daran beteiligen, sofern:
 a.
 
 die aktuelle Lage der Leitung oder öffentlichen Sprechstelle ihrem ausdrücklichen Anliegen entspricht;
@@ -2190,6 +2198,12 @@ innerhalb des Perimeters der Strassenanlage ihre Leitungen verlegen.
 Eigentümer nach Absatz 1 verlangen, dass ihre freien Infrastrukturen gegen eine
 angemessene Entschädigung benützt werden. Die Entschädigung darf nicht höher
 sein als die geschätzten Kosten der Anbieterin für die Verlegung eigener Leitungen.
+32
+
+Fernmeldedienste
+
+784.101.1
+
 3 Abweichende Vereinbarungen zwischen den Beteiligten über die Inanspruchnahme
 
 von Grund und Boden bleiben vorbehalten.
@@ -2202,12 +2216,6 @@ Mitbenützung
 
 Als angemessenes Entgelt für die Mitbenützung von Anlagen anderer Anbieterinnen
 gilt der massgebende Anteil an den Vollkosten.
-
-32
-
-Fernmeldedienste
-
-784.101.1
 
 9. Kapitel: Fernmeldegeheimnis und Datenschutz
 Art. 80
@@ -2250,7 +2258,17 @@ Monats nach Belastung des Entgelts auf Verlangen mitgeteilt werden.
 oder nicht fristgemäss bezahlen, kann die Anbieterin von Fernmeldediensten der
 betroffenen Anbieterin von Mehrwertdiensten die vorhandenen und zur Geltendmachung der Forderung notwendigen Personendaten dieser Kundinnen oder Kunden
 mitteilen.
+
+36
+
+SR 780.1
+
+33
+
+784.101.1
 Art. 82
+
+Fernmeldeverkehr
 
 Mitteilung von Daten zur Ermittlung missbräuchlicher Anrufe
 und unlauterer Massenwerbung
@@ -2259,9 +2277,6 @@ und unlauterer Massenwerbung
 
 bräuchlich angerufen worden oder sie hätten unlautere Massenwerbung erhalten, so
 muss die Anbieterin von Fernmeldediensten ihnen folgende Daten, soweit vorhanden, mitteilen:
-
-36
-
 a.
 
 Datum, Zeit und Dauer der Verbindungen oder Datum und Zeit der Mitteilung;
@@ -2270,14 +2285,6 @@ b.
 
 die Adressierungselemente sowie Namen und Adresse derjenigen Kundinnen oder Kunden, von deren Anschlüssen aus die Verbindungen erfolgt sind
 oder die unlautere Massenwerbung versandt wurde.
-
-SR 780.1
-
-33
-
-784.101.1
-
-Fernmeldeverkehr
 
 2 Wenn die Daten nicht rückwirkend angegeben werden können und eine Fortset-
 
@@ -2313,7 +2320,18 @@ Widerhandlungen gegen Artikel 3 Buchstabe o des Bundesgesetzes vom
 19. Dezember 198637 gegen den unlauteren Wettbewerb (UWG) oder entsprechende
 ausländische Vorschriften kann die zuständige Bundesstelle für die Ausübung ihres
 Klagerechts und für die Gewährung der Amtshilfe nach UWG von den Anbieterinnen die erforderlichen Auskünfte einholen und Unterlagen verlangen.
+
+37
+
+34
+
+SR 241
+
+Fernmeldedienste
+
 Art. 84
+
+784.101.1
 
 Anzeige der Rufnummer der Anrufenden
 
@@ -2326,17 +2344,6 @@ oder als Dauerfunktion.
 2 Sie müssen ihre Kundinnen und Kunden beim Abschluss des Abonnementsver-
 
 trags ausdrücklich auf diese Möglichkeit hinweisen.
-
-37
-
-34
-
-SR 241
-
-Fernmeldedienste
-
-784.101.1
-
 3 In allen Fällen garantieren müssen sie die Anzeige der Rufnummer der Anrufenden
 
 für die Verbindungen, bei denen die Standortidentifikation nach den Artikeln 29
@@ -2380,6 +2387,12 @@ Verzeichnisse
 
 eindeutig kennzeichnen zu lassen, dass sie keine Werbemitteilungen von Dritten
 erhalten möchten und dass ihre Daten zu Zwecken der Direktwerbung nicht weitergegeben werden dürfen.
+35
+
+784.101.1
+
+Fernmeldeverkehr
+
 2 Die Anbieterin eines elektronischen Verzeichnisdienstes kann:
 
 a.
@@ -2388,14 +2401,7 @@ den Kundinnen und Kunden Mechanismen zur Informationssuche zur Verfügung stelle
 
 b.
 
-die Kundinnen und Kunden das gesamte Verzeichnis auf der Suche nach
-Informationen durchsehen lassen.
-
-35
-
-784.101.1
-
-Fernmeldeverkehr
+die Kundinnen und Kunden das gesamte Verzeichnis auf der Suche nach Informationen durchsehen lassen.
 
 3 Die Kopien von Online-Verzeichnissen müssen den internationalen Normen und
 
@@ -2445,10 +2451,6 @@ notwendigen Vorbereitungsmassnahmen treffen und sicherstellen, dass die notwendi
 
 sowie das Abhalten von Übungen erlauben, soweit der ordentliche Betrieb ihrer
 Dienste nicht beeinträchtigt wird.
-4 Auf Gesuch der Organe nach Artikel 91 bestimmt das BAKOM die Nummern, für
-
-die die Standortidentifikation zu garantieren ist. Für diese Nummern erhalten die
-Organe Zugang zum in Artikel 29 Absatz 2 beschriebenen Dienst.
 
 38
 
@@ -2458,9 +2460,13 @@ SR 235.1
 
 Fernmeldedienste
 
-Art. 91
-
 784.101.1
+
+4 Auf Gesuch der Organe nach Artikel 91 bestimmt das BAKOM die Nummern, für
+
+die die Standortidentifikation zu garantieren ist. Für diese Nummern erhalten die
+Organe Zugang zum in Artikel 29 Absatz 2 beschriebenen Dienst.
+Art. 91
 
 Berechtigte Organe
 
@@ -2525,9 +2531,6 @@ e.
 
 im Rahmen von Übungen:
 1. die ordentlichen Preise für die Benützung der öffentlichen Dienste,
-2. die Selbstkosten für Vorbereitung und Abbruch der benützten Fernmeldeanlagen,
-3. die Selbstkosten für die Benützung der Anlagen nach der tatsächlichen
-Dauer der Beanspruchung.
 SR 510.10
 
 37
@@ -2535,6 +2538,14 @@ SR 510.10
 784.101.1
 
 Fernmeldeverkehr
+
+2.
+
+die Selbstkosten für Vorbereitung und Abbruch der benützten Fernmeldeanlagen,
+die Selbstkosten für die Benützung der Anlagen nach der tatsächlichen
+Dauer der Beanspruchung.
+
+3.
 
 2 Wird eine Anbieterin zur Erbringung der notwendigen Leistungen verpflichtet, so
 
@@ -2575,6 +2586,12 @@ nach Artikel 94 Absätze 1 und 2 vor.
 2 Soweit die Priorisierung nach Artikel 94 nicht kommerziell genutzt wird, trägt der
 Bund die Kosten der Vorbereitungsmassnahmen.
 
+38
+
+Fernmeldedienste
+
+784.101.1
+
 3. Abschnitt: Sicherheit und Verfügbarkeit
 Art. 96
 1 Die
@@ -2587,12 +2604,6 @@ Netze, welche eine relevante Anzahl Kundinnen und Kunden betreffen, unverzüglic
 Handhabung der Sicherheit von Informationen und andere Massnahmen, die einen
 Beitrag zur Sicherheit und Verfügbarkeit von Fernmeldeinfrastrukturen und
 -diensten leisten. Es kann international harmonisierte technische Normen über die
-38
-
-Fernmeldedienste
-
-784.101.1
-
 Sicherheit und Verfügbarkeit von Fernmeldeinfrastrukturen und -diensten für verbindlich erklären.
 
 11. Kapitel: Amtliche Fernmeldestatistik
@@ -2623,6 +2634,9 @@ durch den Vollzug des Bundesrechts erlangten Daten heranziehen.
 2 Es erhebt mittels jährlichem Fragebogen über die Netze und Dienste der Anbiete-
 
 rinnen Daten, insbesondere über:
+
+40
+
 a.
 
 die Unternehmen selbst (insbesondere Name oder Firmenname, Adresse und
@@ -2635,7 +2649,14 @@ der Anschlüsse, Versorgungsgrad in Bezug auf die Bevölkerung und die
 Fläche, Anzahl ausgeführter Aufträge zur vorbestimmten freien Wahl der
 Dienstanbieterin);
 
+SR 431.011
+
+39
+
+784.101.1
 c.
+
+Fernmeldeverkehr
 
 die verschiedenen auf ihren Netzen angebotenen Arten von Diensten, ihre
 Merkmale und ihre Nutzung (insbesondere Preis, Anzahl der Kundinnen und
@@ -2647,9 +2668,6 @@ der an Dritte vermieteten Infrastruktur).
 3 Es erhebt mittels jährlichem Fragebogen über die finanzielle Lage der Anbieterin-
 
 nen Daten, insbesondere über:
-
-40
-
 a.
 
 die Unternehmen selbst (insbesondere Name oder Firmenname, Adresse und
@@ -2658,14 +2676,6 @@ andere Kontaktinformationen, Betätigungsfeld);
 b.
 
 den Betriebsertrag pro Dienstart;
-
-SR 431.011
-
-39
-
-784.101.1
-
-Fernmeldeverkehr
 
 c.
 
@@ -2707,6 +2717,9 @@ Verwendung der Daten
 Die zu Statistikzwecken erhobenen Personendaten können öffentlichen oder privaten
 Diensten und statistischen Diensten von internationalen Organisationen zur Verfügung gestellt werden, welche diese Daten zur Ausführung von statistischen Arbeiten
 benötigen, sofern:
+
+40
+
 a.
 
 sie anonymisiert werden, sobald der Bearbeitungszweck dies zulässt;
@@ -2716,6 +2729,10 @@ b.
 ihr Empfänger sich verpflichtet, die Daten nicht an Dritte weiterzugeben und
 sie nach Abschluss der Arbeiten an das BAKOM zurückzugeben oder zu
 vernichten;
+
+Fernmeldedienste
+
+784.101.1
 
 c.
 
@@ -2738,14 +2755,7 @@ Datenschutzmassnahmen des BAKOM
 Das BAKOM trifft die technischen und organisatorischen Massnahmen zum Schutz
 der erhobenen Daten vor missbräuchlicher Bearbeitung. Insbesondere vertraut es die
 statistischen Arbeiten einer unabhängigen Organisationseinheit an, die keine Verwaltungs- oder Kontrollfunktion ausübt.
-
-40
-
-Fernmeldedienste
-
 Art. 102
-
-784.101.1
 
 Amtsgeheimnis
 
@@ -2776,16 +2786,6 @@ Art. 104
 1 Anbieterinnen von internationalen Fernmeldediensten oder Anbieterinnen, deren
 
 Dienste schädliche Störungen verursachen könnten, gelten als anerkannte Betriebsunternehmen im Sinne von Artikel 19 der Konvention der Internationalen Fernmeldeunion vom 22. Dezember 199241 (ITU-Konvention).
-2 Andere Anbieterinnen von Fernmeldediensten sowie andere Organisationen und
-
-Institutionen mit Sitz oder Geschäftstätigkeit in der Schweiz können vom BAKOM
-als Mitglieder der Sektoren der Union (Art. 19 ITU-Konvention) anerkannt werden,
-wenn sie Gewähr bieten, dass sie die Anforderungen der Internationalen Fernmeldeunion erfüllen.
-
-13. Kapitel: Schlussbestimmungen
-1. Abschnitt: Vollzug
-Art. 105
-1 Das BAKOM erlässt die administrativen und technischen Vorschriften.
 
 41
 
@@ -2797,6 +2797,16 @@ SR 0.784.02
 
 Fernmeldeverkehr
 
+2 Andere Anbieterinnen von Fernmeldediensten sowie andere Organisationen und
+
+Institutionen mit Sitz oder Geschäftstätigkeit in der Schweiz können vom BAKOM
+als Mitglieder der Sektoren der Union (Art. 19 ITU-Konvention) anerkannt werden,
+wenn sie Gewähr bieten, dass sie die Anforderungen der Internationalen Fernmeldeunion erfüllen.
+
+13. Kapitel: Schlussbestimmungen
+1. Abschnitt: Vollzug
+Art. 105
+1 Das BAKOM erlässt die administrativen und technischen Vorschriften.
 2 Es kann internationale Vereinbarungen technischen oder administrativen Inhalts
 
 abschliessen, die in den Anwendungsbereich dieser Verordnung fallen.
@@ -2811,18 +2821,7 @@ Art. 107
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 11. Dezember 197843 über die Bekanntgabe von Preisen wird
-wie folgt geändert:
-Ingress
-…
-Art. 10 Abs. 1 Bst. q
-…
-Art. 11a Abs. 1, 2 Einleitungssatz, 4 und 5
-…
-Art. 11b Abs. 1 Einleitungssatz und Bst. d sowie Abs. 2
-…
-Art. 13 Abs. 1bis erster Satz
-…
+…43
 
 3. Abschnitt: Übergangsbestimmungen
 Art. 108
@@ -2841,7 +2840,7 @@ Absatz 2 bezeichnen.
 42
 
 [AS 2001 2759, 2002 158 271, 2003 544 4767, 2005 669 3555, 2006 3939]
-SR 942.211. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2007 945 konsultiert werden.
 SR 0.275.11
 
 Fernmeldedienste
