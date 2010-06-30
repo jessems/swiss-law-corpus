@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.165.1"
 title: "Vollzugsverordnung zur Taxordnung des Kantonsspitals Winterthur KSW"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/132348/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/132352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23578"
 format: "pdf"
 ---
@@ -30,8 +30,7 @@ stationäre Behandlung.
 2 Alle übrigen Behandlungen gelten als ambulante Behandlungen.
 § 2. Weitere Leistungen gemäss § 17 der Taxordnung KSW2 wer- Sonderleistungen
 den wie folgt verrechnet:
-1. Prothesen, soweit es sich nicht um Implantate
-Einstandspreis, zuzüglich
+1. Prothesen, soweit es sich nicht um Implantate Einstandspreis, zuzüglich
 handelt, Materialien und andere Instrumente
 Bewirtschaftungsoder Gegenstände, die dem Patienten mitzuschlag von bis zu 20%,
 gegeben werden
@@ -66,7 +65,7 @@ Fr. 60 bis Fr. 120
 pro Stunde, zuzüglich
 Sachkosten
 
-1. 4. 10 - 68
+1. 10. 10 - 70
 
 1
 
@@ -133,18 +132,17 @@ pro Stunde, zuzüglich
 Sachkosten
 g. Reinigung der persönlichen Wäsche
 nach Aufwand
-h. Leistungen der Verwaltung und des SozialFr. 60 bis Fr. 120
+h. Leistungen der Verwaltung und des Sozial- Fr. 60 bis Fr. 120
 dienstes wie Abklärung der Garantiepro Stunde, zuzüglich
-verhältnisse, Ermitteln von Nachbetreuungs- Sachkosten
-plätzen usw.
+verhältnisse, Ermitteln von NachSachkosten
+betreuungsplätzen usw.
 i. Instandstellung von Einrichtungen,
 Fr. 60 bis Fr. 120
 welche die Patientin oder der Patient
 pro Stunde, zuzüglich
 beschädigt hat
 Sachkosten
-j. Begleitung der Patientin oder des Patienten
-Fr. 60 bis Fr. 120
+j. Begleitung der Patientin oder des Patienten Fr. 60 bis Fr. 120
 an den Wohnort, zu Ämtern oder dergleichen pro Stunde
 
 2
@@ -162,15 +160,27 @@ pro Stunde, zuzüglich
 Sachkosten
 m. Sonstige Leistungen
 nach Aufwand
-10. a. Geburtsvorbereitung Grundkurs
+10.4 a. Geburtsvorbereitung Grundkurs
 b. Geburtsvorbereitung Aufbaukurs
-c. Geburtsvorbereitung im Wasser für Paare
-d. Wochenendkurs für Paare
-e. Rückbildungsgymnastik
-f. Babymassage
+c. Wochenendkurs für Paare
+d. Rückbildungsgymnastik
+e. Babymassage
+inkl. Massagebuch und Massageöl
+
+Fr. 320 pro Kurs
+Fr. 250 pro Kurs
+Fr. 420 pro Paar
+Fr. 140 pro Kurs
+Fr. 180 pro Kurs
+
 11. Alle weiteren Leistungen, für die keine Tarifpositionen in einem Tarifregelwerk vorhanden
 sind
-12. Übernachtungen/Verpflegung/Pflege
+
+Fr. 60 bis Fr. 500
+pro Stunde, zuzüglich
+Sachkosten
+
+12.4 Übernachtungen/Verpflegung/Pflege
 für Begleitpersonen:
 a. Übernachtung mit Bettenbenützung
 im Patientenzimmer
@@ -179,41 +189,24 @@ mit Betreuung durch Mutter
 c. Übernachtung eines Begleitkindes
 mit Betreuung/Pflege
 d. Familienzimmer garni:
-– Erwachsene und Kinder über 12 Jahren
-– Kinder unter 12 Jahren
+– Erwachsene
 e. Familienzimmer Halbpension:
-– Erwachsene und Kinder über 12 Jahren
-– Kinder unter 12 Jahren
+– Erwachsene
 f. Familienzimmer Vollpension:
-– Erwachsene und Kinder über 12 Jahren
-– Kinder unter 12 Jahren
+– Erwachsene
 g. Frühstück für Begleitperson
 h. Mittagessen für Begleitperson
 i. Abendessen für Begleitperson
 
-1. 4. 10 - 68
-
-Fr. 320 pro Kurs
-Fr. 250 pro Kurs
-Fr. 450 pro Paar
-einschliesslich Badeeintritt
-Fr. 420 pro Paar
-Fr. 140 pro Kurs
-Fr. 140 pro Kurs
-Fr. 60 bis Fr. 500
-pro Stunde, zuzüglich
-Sachkosten
+1. 10. 10 - 70
 
 Fr. 25 pro Nacht
 Fr. 20 pro Nacht
 Fr. 85 pro Nacht oder
 Fr. 270 pro Tag
-Fr. 55 pro Person und Tag
-Fr. 35 pro Person und Tag
-Fr. 75 pro Person und Tag
-Fr. 45 pro Person und Tag
-Fr. 90 pro Person und Tag
-Fr. 50 pro Person und Tag
+Fr. 100 pro Person und Tag
+Fr. 120 pro Person und Tag
+Fr. 135 pro Person und Tag
 Fr. 10
 Fr. 20
 Fr. 15
@@ -299,7 +292,7 @@ d. Implantatspauschale nach § 14 dieser Verordnung,
 e. Arzneimittel, Röntgenkontrastmittel und Radionuklide, sofern die
 Kosten über Fr. 1000 pro Abgabeeinheit liegen; massgebend ist der
 Publikumspreis.
-§ 11.3 Die Teilpauschale mit Fallbezug beträgt (in Fr. pro Fall):
+§ 11.4 Die Teilpauschale mit Fallbezug beträgt (in Fr. pro Fall):
 
 Medizin
 Chirurgie
@@ -321,32 +314,32 @@ Patientinnen
 und
 Patienten
 
-4 070
-4 725
-3 957
-2 589
+3 468
+5 123
+4 009
+3 207
 
-4 443
-5 160
-4 320
-2 826
+3 747
+5 621
+4 381
+3 541
 
-4 717
-5 480
-4 587
-2 999
+3 951
+5 987
+4 654
+3 785
 
 Teilpauschale
 mit Fallbezug
 
-§ 12.3 Die Teilpauschale mit Tagesbezug beträgt (in Fr. pro Tag): Teilpauschale
+§ 12.4 Die Teilpauschale mit Tagesbezug beträgt (in Fr. pro Tag): Teilpauschale
 
 Medizin
 Chirurgie
 Frauenklinik
 Kinderklinik
 
-1. 4. 10 - 68
+1. 10. 10 - 70
 
 Zürcherische
 Patientinnen
@@ -363,20 +356,20 @@ Patientinnen
 und
 Patienten
 
-397
-461
-469
-533
+477
+427
+471
+495
 
-434
-504
-512
-582
+527
+465
+514
+538
 
-461
-535
-543
-618
+564
+493
+545
+569
 
 5
 
@@ -550,7 +543,7 @@ Privatabteilung
 Teilpauschale mit Tagesbezug:
 Halbprivatabteilung
 Privatabteilung
-1. 4. 10 - 68
+1. 10. 10 - 70
 
 Zusatztaxe
 
@@ -639,6 +632,7 @@ OS 63, 465.
 LS 813.165.
 3 Fassung gemäss B vom 12. Dezember 2009 (OS 65, 36). In Kraft seit 1. Januar
 2010.
+4 Fassung gemäss B vom 15. Juni 2010 (OS 65, 514). In Kraft seit 1. Juli 2010.
 2
 
 8
