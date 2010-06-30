@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/29469/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/29471/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -69,8 +69,8 @@ La Direction de la sécurité et de la justice comprend les unités
 administratives subordonnées suivantes :
 a) le Secrétariat général (SG-DSJ) ;
 b) la Police cantonale (Pol) ;
-c) le Service des affaires militaires et de la protection de la population
-(SAMPP) ;
+c) le Service de la protection de la population et des affaires militaires
+(SPPAM) ;
 d) le Service de la population et des migrants (SPoMi) ;
 e) le Service de la police du commerce (SPoCo) ;
 f) le Service de la justice (SJ) ;
