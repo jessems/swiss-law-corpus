@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "741.11"
-title: "Verordnung über die Verkehrsabgaben für Motorfahrzeuge und Anhänger"
+title: "Verkehrsabgabenverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/128069/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/128071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22843"
 format: "pdf"
 ---
@@ -13,14 +13,11 @@ Verkehrsabgabenverordnung
 
 741.11
 
-Verordnung
-über die Verkehrsabgaben
-für Motorfahrzeuge und Anhänger
-(Verkehrsabgabenverordnung)
+Verkehrsabgabenverordnung11
 (vom 23. November 1983)1
 Der Regierungsrat,
-gestützt auf die §§ 3, 4, 5, 9 und 17 des Verkehrsabgabengesetzes vom
-11. September 19662,
+gestützt auf die §§ 3, 4, 9, 11 und 17 des Verkehrsabgabengesetzes vom
+11. September 19662,11
 beschliesst:
 I. Allgemeines
 § 1. 1 Für die in dieser Verordnung genannten Fahrzeugarten, Fahr- Begriffe
@@ -30,25 +27,27 @@ des Strassenverkehrsrechtes des Bundes massgebend.
 wenn das dafür besonders eingerichtete Fahrzeug ohne sie keinen
 vernünftigen Verwendungszweck hätte.
 3 Bei den überschweren Ausnahmefahrzeugen wird das Gesamtgewicht bis zum Höchstgewicht berücksichtigt, das zur Inverkehrsetzung der betreffenden Fahrzeugart ohne Sonderbewilligung festgesetzt ist.
-§ 2. 1 Verkehrsabgaben, die gemäss dieser Verordnung pauschal Pauschalerhoben werden, sind feste Jahresbeträge, die auch bei kürzerer abgabe,
-Inverkehrsetzung des Fahrzeuges je Kalenderjahr zu erheben und Kleinbeträge
-nicht unterteilbar sind.
+§ 2. 1 Verkehrsabgaben, die gemäss dieser Verordnung pauschal Pauschalerhoben werden, sind feste Jahresbeträge, die auch bei kürzerer In- abgabe,
+verkehrsetzung des Fahrzeuges je Kalenderjahr zu erheben und nicht Kleinbeträge
+unterteilbar sind.
 2 Eine Pauschalabgabe kann weder erlassen noch ermässigt werden.
 3 Forderungen bis Fr. 6 werden nicht in Rechnung gestellt; Guthaben bis Fr. 6 werden nicht zurückerstattet.4
 § 3.6 1 Es werden nur reflektierende Kontrollschilder abgegeben. Kontrollschilder
 2 Das Strassenverkehrsamt gibt bestimmte, aufgrund der abgelaufenen Reservationsfrist frei gewordene Kontrollschilder dem Meistbietenden ab.
+3 Kontrollschilder können abgetreten werden unter Personen, die
+in direkter Linie verwandt sind, unter Geschwistern, Ehegatten, eingetragenen Partnerinnen oder Partnern sowie unter Personen, die in
+faktischer Lebensgemeinschaft leben. Es gilt der ordentliche Gebührenansatz.9
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 1
 
 741.11
+Vollzug
 
 Verkehrsabgabenverordnung
 
-3 Kontrollschilder können abgetreten werden unter Personen, die
-in direkter Linie verwandt sind, unter Geschwistern, Ehegatten, eingetragenen Partnerinnen oder Partnern sowie unter Personen, die in
-faktischer Lebensgemeinschaft leben. Es gilt der ordentliche Gebührenansatz.9
+§ 3 a.10 Der Vollzug des Verkehrsabgabenrechts obliegt dem Strassenverkehrsamt. Abweichende Regelungen bleiben vorbehalten.
 
 II. Ergänzende Abgabentarife
 Besondere
@@ -151,7 +150,7 @@ Fr. 12.50
 Anhänger
 rädern sind abgabefrei.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 3
 
@@ -268,14 +267,15 @@ Fr. 93.70
 beträgt die Verkehrsabgabe für je 24 Stunden
 Fr. 6.20
 § 19.3
-§ 20. Für Fahrzeuge, die mit Wechselschildern in den Verkehr ge- Wechselschilder
-setzt werden, ist neben der Verkehrsabgabe für das Fahrzeug der höheren Abgabestufe oder -klasse eine Bewilligungsgebühr zu entrichten.
+§ 20. Für Fahrzeuge, die mit Wechselschildern in den Verkehr Wechselschilder
+gesetzt werden, ist neben der Verkehrsabgabe für das Fahrzeug der
+höheren Abgabestufe oder -klasse eine Bewilligungsgebühr zu entrichten.
 § 21. Beim Auftreten neuer technischer Entwicklungen im Bau Neue technische
 von Motorfahrzeugen und Anhängern kann die Sicherheitsdirektion8 Entwicklungen
 die Verkehrsabgaben durch vorläufige Anordnungen abweichend von
 dieser Verordnung festsetzen.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 5
 
@@ -297,8 +297,7 @@ der Fahrleistung im fahrplanmässigen öffentlichen Linienverkehr ermässigt.
 3 Bei voraussichtlich gleichbleibenden Verhältnissen wird für jedes
 einzelne Fahrzeug oder für den gesamten Betrieb des Halters eine pauschale Ermässigung festgesetzt, die jederzeit überprüft und, auch rückwirkend, geändert werden kann, wenn sie sich nicht mehr als gerechtfertigt erweist.
 4 Bei nicht überblickbaren Verhältnissen kann vorläufig die Entrichtung der vollen Verkehrsabgabe angeordnet und am Ende des
-Kalenderjahres, gestützt auf die eingereichten Unterlagen, ihre Ermässigung verfügt werden. Die zu viel bezahlten Abgabebeträge
-werden zurückerstattet.
+Kalenderjahres, gestützt auf die eingereichten Unterlagen, ihre Ermässigung verfügt werden. Die zu viel bezahlten Abgabebeträge werden zurückerstattet.
 
 Fahrzeuge
 gemeinnütziger
@@ -312,8 +311,8 @@ Betriebe
 a. Gewerbliche
 Betriebe
 
-§ 24. Für Fahrzeuge der gewerblichen Betriebe des Kantons und
-der Gemeinden (Flughafen, Kantonalbank, Wasserversorgungen,
+§ 24. Für Fahrzeuge der gewerblichen Betriebe des Kantons
+und der Gemeinden (Flughafen, Kantonalbank, Wasserversorgungen,
 Elektrizitäts- und Gaswerk, Schlachthäuser, Verkehrsbetriebe unter
 Vorbehalt der Bestimmungen für Fahrzeuge im öffentlichen Linienverkehr usw.) ist die volle Verkehrsabgabe zu entrichten.
 
@@ -368,7 +367,7 @@ und Ende des Kalenderjahres, bezahlt werden, wenn der Jahresbetrag
 unter Berücksichtigung von Zuschlägen und Ermässigungen Fr. 62.50
 übersteigt. Für jede Ratenzahlung ist ein Zuschlag von Fr. 8 zu entrichten.5
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 7
 
@@ -422,9 +421,10 @@ weitere Zeit erhoben wurden, werden zurückerstattet.
 
 b. International
 
-§ 37. 1 Für Fahrzeuge, deren Standort vom Ausland in den Kanton Zürich verlegt wird, ist die Verkehrsabgabe vom Bezug der
-Kontrollschilder an, spätestens jedoch vom Zeitpunkt an zu entrichten,
-in welchem der Halter bundesrechtlich zum Bezug des schweizerischen Fahrzeugausweises mit schweizerischen Kontrollschildern verpflichtet ist.
+§ 37. 1 Für Fahrzeuge, deren Standort vom Ausland in den Kanton Zürich verlegt wird, ist die Verkehrsabgabe vom Bezug der Kontrollschilder an, spätestens jedoch vom Zeitpunkt an zu entrichten, in
+welchem der Halter bundesrechtlich zum Bezug des schweizerischen
+Fahrzeugausweises mit schweizerischen Kontrollschildern verpflichtet
+ist.
 8
 
 Verkehrsabgabenverordnung
@@ -450,9 +450,9 @@ suchsformular an das Strassenverkehrsamt des Kantons Zürich weiter. Weiterleitu
 des Gesuchs
 
 VI. Schlussbestimmungen
-§ 40. Diese Verordnung tritt am 1. Januar 1984 in Kraft.
+§ 40. 1 Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 Inkrafttreten
-Auf den gleichen Zeitpunkt wird die Verordnung über die Verkehrsabgaben für Motorfahrzeuge und Anhänger vom 24. November
+2 Auf den gleichen Zeitpunkt wird die Verordnung über die Verkehrsabgaben für Motorfahrzeuge und Anhänger vom 24. November
 1966 aufgehoben.
 
 1
@@ -465,11 +465,12 @@ LS 741.1.
 1. Januar 1991.
 2
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 9
 
 741.11
+
 5
 
 Verkehrsabgabenverordnung
@@ -483,5 +484,9 @@ Fassung gemäss RRB vom 5. Dezember 1990 (OS 51, 322). In Kraft seit
 seit 1. Mai 2006.
 9 Fassung gemäss RRB vom 29. November 2006 (OS 61, 490; ABl 2006, 1696).
 In Kraft seit 1. Januar 2007.
+10 Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 377; ABl 2010, 1242). In Kraft
+seit 1. Juli 2010.
+11 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 377; ABl 2010, 1242). In Kraft
+seit 1. Juli 2010.
 
 10
