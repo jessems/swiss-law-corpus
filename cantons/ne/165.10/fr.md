@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "165.10"
 title: "Loi sur la profession d'avocat ou d'avocate"
 lang: "fr"
-version: "2008-04-15"
-source: "https://www.lexfind.ch/tolv/60888/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/60890/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11522"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur la profession d'avocat ou d'avocate (LAv)
 
 Etat au
-15 avril 2008
+er
+1 juillet 2010
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la libre circulation des avocats (loi sur les avocats, LLCA),
@@ -30,13 +31,15 @@ décrète:
 
 CHAPITRE PREMIER
 Dispositions générales
-Champ
+Objet et champ
 d'application
 
-Article premier La présente loi règle l'exercice de la profession d'avocat et
-d'avocate dans le cadre du monopole qu'elle institue dans les limites du droit
-fédéral et international.
+Article premier3) 1La présente loi règle la délivrance et le retrait du brevet
+d'avocat ou d'avocate.
+2
 
+Elle règle aussi l'exercice de la profession d'avocat et d'avocate dans le cadre
+du monopole qu'elle institue dans les limites du droit fédéral et international.
 Monopole
 
 Art. 2 1Les avocat-e-s titulaires d'un brevet cantonal inscrit-e-s à un registre
@@ -57,27 +60,38 @@ neuchâtelois
 Art. 3 L'avocat-e inscrit-e au rôle officiel du barreau neuchâtelois peut seul-e
 se prévaloir du titre d'avocat-e au barreau neuchâtelois.
 
+Titre d'avocat ou
+d'avocate
+
+Art. 3a4) Nul ne peut se prévaloir du titre d'avocat ou d'avocate sans être
+titulaire d'un brevet d'avocat ou d'avocate.
+
 Consultation
 
 Art. 4 Le Tribunal cantonal et les avocat-e-s au barreau neuchâtelois par
 leurs associations professionnelles se consultent et s'informent régulièrement.
 
+o
+
+FO 2002 N 47
+1)
+RS 935.61
+2)
+RSN 101
+3)
+Teneur selon L du 28 avril 2010 (FO 2010 N° 18)
+4)
+Introduit par L du 28 avril 2010 (FO 2010 N° 18)
+
+1
+
+165.10
 CHAPITRE 2
 Autorités d'application et de nomination
 Conseil d'Etat
 
 Art. 5 Le Conseil d'Etat est l'autorité compétente pour:
 a) arrêter les dispositions nécessaires à l'exécution de la présente loi;
-
-FO 2002 No 47
-1)
-RS 935.61
-2)
-RSN 101
-
-1
-
-165.10
 b) nommer l'autorité de surveillance des avocates et des avocats (ci-après:
 l'autorité de surveillance);
 c) nommer la commission d'examen des avocates et des avocats (ci-après: la
@@ -87,6 +101,7 @@ e) délivrer le brevet d'avocat ou d'avocate;
 f) arrêter les divers émoluments et débours de chancellerie résultant de
 l'application de la présente loi;
 g) fixer le tarif des frais de plaideurs et plaideuses.
+
 Autorité de
 surveillance
 
@@ -100,7 +115,7 @@ représentant-e de l'administration cantonale.
 Commission
 d'examen
 
-Art. 73) 1Le Conseil d'Etat nomme, au début de chaque période législative, le
+Art. 75) 1Le Conseil d'Etat nomme, au début de chaque période législative, le
 président ou la présidente de la commission d'examen et treize membres
 choisis parmi les magistrat-e-s de l'ordre judiciaire, les professeur-e-s de droit
 de l'Université de Neuchâtel et les avocat-e-s inscrit-e-s au rôle officiel du
@@ -138,6 +153,13 @@ professionnelles
 Art. 11 L'avocat-e est soumis-e aux règles professionnelles établies par la
 LLCA.
 
+5)
+
+2
+
+Teneur selon L du 20 février 2008 (FO 2008 N° 16)
+
+165.10
 Stagiaire
 
 Art. 12 1L'avocat-e inscrit-e à un registre cantonal des avocates et des
@@ -147,13 +169,6 @@ ou les autorités du canton par un avocat-stagiaire ou une avocate-stagiaire.
 
 Cette faculté s'étend à la signature des actes cantonaux de procédure.
 
-3)
-
-2
-
-Teneur selon L du 20 février 2008 (FO 2008 N° 16)
-
-165.10
 Responsabilité
 
 Art. 13 La responsabilité de l'avocat-e envers sa cliente ou son client relève
@@ -164,7 +179,7 @@ Stage
 Conditions
 d'admission
 
-Art. 144) Pour être admis au stage d'avocat-e, il faut:
+Art. 146) Pour être admis au stage d'avocat-e, il faut:
 a) avoir suivi des études de droit sanctionnées soit par une licence, un
 bachelor ou un master délivrés par une université suisse, soit par un
 diplôme équivalent délivré par une université de l’un des Etats qui ont
@@ -184,7 +199,7 @@ au moins.
 Autorisation de
 stage
 
-Art. 155) L'autorisation de stage est délivrée par le département qui prend
+Art. 157) L'autorisation de stage est délivrée par le département qui prend
 l’avis de l’organe désigné par l’Université de Neuchâtel pour juger de
 l’équivalence des diplômes étrangers mentionnés à l’article 14, lettre a.
 
@@ -207,6 +222,16 @@ Celle-ci peut réduire de six mois au plus la durée du stage pour qui a exercé
 durant une année au moins, une activité juridique utile à la formation de
 l'avocat-e, mais la durée du stage auprès d'un-e avocat-e inscrit-e au rôle
 officiel du barreau ne saurait être inférieure à dix-huit mois.
+
+6)
+7)
+
+Teneur selon L du 20 février 2008 (FO 2008 N° 16)
+Teneur selon L du 20 février 2008 (FO 2008 N° 16)
+
+3
+
+165.10
 Rémunération
 
 Art. 17
@@ -221,15 +246,6 @@ Le stage auprès de la magistrature de l'ordre judiciaire ou d'une administratio
 est rémunéré par l'Etat, le cas échéant par la commune concernée, selon un
 tarif fixé par le Conseil d'Etat ou le Conseil communal, après consultation de
 l'autorité de surveillance.
-4)
-5)
-
-Teneur selon L du 20 février 2008 (FO 2008 N° 16)
-Teneur selon L du 20 février 2008 (FO 2008 N° 16)
-
-3
-
-165.10
 Modalités
 
 Art. 18
@@ -267,7 +283,7 @@ Examen
 Admission à
 l'examen
 
-Art. 216) 1A l’issue du stage, le département admet à l’examen le candidat ou
+Art. 218) 1A l’issue du stage, le département admet à l’examen le candidat ou
 la candidate qui:
 a) présente les certificats et attestations exigés par le règlement;
 b) est titulaire soit d’une licence en droit ou d’un master en droit délivrés par
@@ -295,21 +311,31 @@ professeur-e de droit et deux avocat-e-s inscrit-e-s au rôle officiel du barrea
 En cas d'empêchement du président ou de la présidente, la commission lui
 désigne un-e suppléant-e parmi ses membres.
 
-CHAPITRE 6
-Brevet d'avocat ou d'avocate
-Délivrance du
-brevet
-
-Art. 23 1Le brevet d'avocat ou d'avocate est délivré par le Conseil d'Etat sur
-la base de l'attestation délivrée par la commission d'examen.
-
-6)
+8)
 
 4
 
 Teneur selon L du 20 février 2008 (FO 2008 N° 16)
 
 165.10
+CHAPITRE 6
+Brevet d'avocat ou d'avocate
+Conditions
+d'obtention du
+brevet
+
+Art. 22a9) Pour obtenir le brevet d'avocat ou d'avocate, il faut:
+
+Délivrance du
+brevet
+
+Art. 2310) 1Le Conseil d'Etat délivre le brevet d'avocat ou d'avocate après
+s'être assuré que les conditions d'obtention sont réunies.
+
+a) remplir les conditions personnelles de l'article 14, lettres c à e;
+b) présenter des garanties suffisantes de probité et de dignité;
+c) avoir réussi l'examen.
+
 2
 
 La délivrance du brevet est publiée dans la Feuille officielle par les soins de la
@@ -318,16 +344,35 @@ chancellerie d'Etat.
 
 L'autorité de surveillance inscrit l'avocat-e, titulaire du brevet neuchâtelois, sur
 la liste des avocates et des avocats.
+Retrait
+
+Art. 23a11) L'autorité de surveillance peut retirer le brevet d'avocat ou
+d'avocate si les conditions de sa délivrance ne sont plus réalisées, que
+l'avocate ou l'avocat soit inscrit ou non au rôle officiel du barreau neuchâtelois.
+
+Restitution
+
+Art. 23b12) 1L'autorité de surveillance peut, sur requête, restituer le brevet
+d'avocat ou d'avocate si les conditions de sa délivrance sont à nouveau
+réunies.
+2
+
+Elle peut exiger que la requérante ou le requérant fasse la preuve de ses
+connaissances juridiques ou de ses aptitudes professionnelles, au besoin en
+lui faisant subir un nouvel examen.
 
 CHAPITRE 7
 Epreuve ou entretien de vérification des compétences
 professionnelles des avocat-e-s des Etats membres de l'UE et de
 l'AELE en vue de leur inscription au registre cantonal des avocates
 et des avocats
-Epreuve d'aptitude Art. 24 1L'avocat-e qui remplit les conditions fixées à l'article 31, alinéa 1,
+Epreuve d'aptitude Art. 24
 a) requête
-lettres a et b, LLCA, adresse sa requête écrite au département, accompagnée
 
+1
+
+L'avocat-e qui remplit les conditions fixées à l'article 31, alinéa 1,
+lettres a et b, LLCA, adresse sa requête écrite au département, accompagnée
 des justificatifs nécessaires.
 2
 
@@ -339,6 +384,19 @@ Art. 25 La commission d'examen établit le contenu de l'épreuve
 conformément aux prescriptions de l'article 31, alinéa 3, LLCA, convoque le
 candidat ou la candidate et lui fait passer l'épreuve.
 
+9)
+
+Introduit par L du 28 avril 2010 (FO 2010 N° 18)
+Teneur selon L du 28 avril 2010 (FO 2010 N°18)
+11)
+Introduit par L du 28 avril 2010 (FO 2010 N°18)
+12)
+Introduit par L du 28 avril 2010 (FO 2010 N°18)
+10)
+
+5
+
+165.10
 Entretien de
 vérification des
 compétences
@@ -385,10 +443,6 @@ Publications
 Art. 29 1L'autorité de surveillance fait publier dans la Feuille officielle les
 inscriptions, les modifications et les radiations au rôle officiel du barreau et au
 tableau public des avocates et des avocats.
-
-5
-
-165.10
 2
 
 Elle informe l'autorité compétente de l'Etat de provenance des inscriptions
@@ -422,6 +476,9 @@ dispositions de la LLCA et de la présente loi.
 
 Elle agit d'office ou sur requête.
 
+6
+
+165.10
 Levée du secret
 professionnel
 
@@ -435,7 +492,7 @@ des faits qui lui ont été confiés (art. 13, al. 1, LLCA).
 Devoir d'informer
 des autorités
 
-Art. 337) Les autorités judiciaires et administratives communiquent sans
+Art. 3313) Les autorités judiciaires et administratives communiquent sans
 retard à l'autorité de surveillance l’absence d’une condition personnelle selon
 l’article 8 LLCA ou les faits susceptibles de constituer une violation des règles
 professionnelles.
@@ -461,14 +518,6 @@ police d'audience
 
 Art. 36 1L'avocat-e qui se comporte de manière inconvenante ou qui recourt à
 des procédés incorrects est rappelé-e à l'ordre par l'autorité saisie de la cause.
-
-7)
-
-6
-
-Teneur selon L du 20 février 2008 (FO 2008 N° 16)
-
-165.10
 2
 
 Si, en audience, malgré un tel rappel, l'avocat-e persiste dans son attitude,
@@ -508,6 +557,13 @@ prend les mesures nécessaires à la sauvegarde des intérêts des client-e-s.
 
 Elle peut prendre les mêmes mesures lorsqu'un-e avocat-e est empêché-e de
 façon durable d'exercer sa profession sans qu'elle-même, lui-même ou ses
+13)
+
+Teneur selon L du 20 février 2008 (FO 2008 N° 16)
+
+7
+
+165.10
 ayants droit ne soient à même de prendre les mesures commandées par les
 circonstances.
 3
@@ -545,10 +601,6 @@ l'appui.
 Le président ou la présidente transmet un double de la requête à l'autre partie
 et lui fixe un délai pour déposer sa réponse par écrit, avec pièces à l'appui, en
 deux exemplaires dont l'un est transmis au requérant ou à la requérante.
-
-7
-
-165.10
 b) audience
 
 Art. 43 L'autorité de surveillance cite les parties à une audience de
@@ -582,6 +634,9 @@ l'instance
 
 Art. 47 La requête en conciliation n'est pas introductive d'instance.
 
+8
+
+165.10
 CHAPITRE 12
 Procédure et voies de droit
 Procédure
@@ -596,97 +651,97 @@ Art. 49 Les décisions de la commission d'examen et du département peuvent
 faire l'objet d'un recours au Tribunal administratif, celles de l'autorité de
 surveillance à l'Autorité de recours des avocates, des avocats et du notariat.
 
+CHAPITRE 12A14)
+Disposition pénale
+Usurpation du titre
+d'avocat
+
+Art. 5015) 1Quiconque aura utilisé le titre d'avocat ou d'avocate sans être au
+bénéfice d'un brevet d'avocat ou d'avocate ou alors que ce brevet lui avait été
+retiré sera puni de l'amende jusqu'à 40.000 francs.
+2
+
+Si l'intérêt public l'exige, le juge ordonne la publication du jugement aux frais
+du condamné.
+
 CHAPITRE 13
 Dispositions transitoires et finales
-Dispositions
-transitoires
-a) inscription au
-rôle officiel
-
-Art. 50 1Les avocat-e-s, titulaires d'un brevet qui pratiquent en vertu de
-l'ancien droit, dans le cadre du monopole, la représentation en justice dans le
-canton de Neuchâtel où elles et ils ont leur adresse professionnelle, sont tenue-s de se faire inscrire au rôle officiel du barreau neuchâtelois dans un délai de
-trois mois à compter de l'entrée en vigueur de la présente loi.
-2
-
-Les avocat-e-s adressent à cet effet une requête au département,
-conformément aux modalités et instructions fixées par ce dernier.
-b) autorisations de Art. 51
+b) autorisations de Art. 5116)
 stage
-
-1
-
-Les autorisations de stage délivrées sous l'empire de l'ancien droit
-demeurent valables à l'entrée en vigueur de la présente loi.
-
-2
-
-Les dispositions du nouveau droit s'appliquent pour le surplus.
-
 c) autorité de
 surveillance et
 commission
 d'examen
 
-8
+Art. 5217)
 
-Art. 52 1L'autorité de surveillance et la commission d'examen en fonction sont
-dissoutes dès l'entrée en vigueur de la présente loi.
-
-165.10
-2
-
-Dès l'entrée en vigueur de la présente loi et pour la fin de la législature en
-cours, le Conseil d'Etat nomme l'autorité de surveillance et la commission
-d'examen qui reprennent tous les dossiers et affaires en suspens.
 Modification de
 lois
 a) loi sur la
 procédure et la
 juridiction
 administratives
+
+Art. 5318)
+
 b) loi
 d'organisation
 judiciaire
 
-Art. 53 La loi sur la procédure et la juridiction administratives (LPJA), du 27
-juin 19798), est modifiée comme suit:
-Art. 16, lettre b9)
-Art. 54 La loi sur l'organisation judiciaire (OJN), du 27 juin 197910), est
+Art. 54 La loi sur l'organisation judiciaire (OJN), du 27 juin 197919), est
 modifiée comme suit:
-Art. 17, al. 1, lettres h à j11)
+Art. 17, al. 1, lettres h à j20)
 
 c) loi sur le
 notariat
 
 Art. 55 L'expression "l'Autorité de recours du notariat" figurant à l'article 97,
-alinéa 1, de la loi sur le notariat, du 26 août 199612), est abrogée et remplacée
+alinéa 1, de la loi sur le notariat, du 26 août 199621), est abrogée et remplacée
 par "l'Autorité de recours des avocates, des avocats et du notariat".
-Le code de procédure civile, du 30 septembre 199113), est modifié
-comme suit:
 
+14)
+
+Introduit par L du 28 avril 2010 (FO 2010 N° 18)
+Teneur selon L du 28 avril 2010 (FO 2010 N° 18)
+16)
+Abrogé par L du 28 avril 2010 (FO 2010 N° 18)
+17)
+Abrogé par L du 28 avril 2010 (FO 2010 N° 18)
+18)
+Abrogé par L du 28 avril 2010 (FO 2010 N° 18)
+19)
+RSN 161.1
+20)
+Texte inséré dans ladite L
+21)
+RSN 166.10
+15)
+
+9
+
+165.10
 d) code de
-Art. 56
-procédure civile
+Art. 56 Le code de procédure civile, du 30 septembre 199122), est modifié
+procédure civile comme suit:
 
-Art. 4514)
-Art. 47, al. 115)
-Art. 144, al. 216)
-Art. 236, al. 2 et 317)
+Art. 4523)
+Art. 47, al. 124)
+Art. 144, al. 225)
+Art. 236, al. 2 et 326)
 e) code de
 procédure
 pénale
 
-Art. 57 Le code de procédure pénale, du 19 avril 194518), est modifié comme
+Art. 57 Le code de procédure pénale, du 19 avril 194527), est modifié comme
 suit:
-Art. 7d, al. 119)
-Art. 54, al. 120)
-Art. 147, chiffre 221)
-Art. 279, al. 222)
+Art. 7d, al. 128)
+Art. 54, al. 129)
+Art. 147, chiffre 230)
+Art. 279, al. 231)
 
 Abrogation
 
-Art. 58 La loi sur la profession d'avocat (LAv), du 26 mars 198623), est
+Art. 58 La loi sur la profession d'avocat (LAv), du 26 mars 198632), est
 abrogée.
 
 Publication et
@@ -698,43 +753,6 @@ Art. 59
 
 La présente loi est soumise au référendum facultatif.
 
-8)
-
-RSN 152.130
-Texte inséré dans ladite L
-10)
-RSN 161.1
-11)
-Texte inséré dans ladite L
-12)
-RSN 166.10
-13)
-RSN 251.1
-14)
-Texte inséré dans ledit code
-15)
-Texte inséré dans ledit code
-16)
-Texte inséré dans ledit code
-17)
-Texte inséré dans ledit code
-18)
-RSN 322.0
-19)
-Texte inséré dans ledit code
-20)
-Texte inséré dans ledit code
-21)
-Texte inséré dans ledit code
-22)
-Texte inséré dans ledit code
-23)
-RLN XI 414
-9)
-
-9
-
-165.10
 2
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la
@@ -742,6 +760,30 @@ présente loi qui entre en vigueur rétroactivement le 1er juin 2002.
 
 Loi promulguée par le Conseil d'Etat le 21 août 2002.
 L'entrée en vigueur est fixée avec effet rétroactif au 1er juin 2002.
+
+22)
+
+RSN 251.1
+Texte inséré dans ledit code
+24)
+Texte inséré dans ledit code
+25)
+Texte inséré dans ledit code
+26)
+Texte inséré dans ledit code
+27)
+RSN 322.0
+28)
+Texte inséré dans ledit code
+29)
+Texte inséré dans ledit code
+30)
+Texte inséré dans ledit code
+31)
+Texte inséré dans ledit code
+32)
+RLN XI 414
+23)
 
 10
 
@@ -754,45 +796,32 @@ CHAPITRE PREMIER
 
 Dispositions générales
 
-Champ d'application .............................................................................
-Monopole ..............................................................................................
-Avocat-e au barreau neuchâtelois ........................................................
-Consultation ..........................................................................................
+Objet et champ d'application ..............................................................
+Monopole ...........................................................................................
+Avocat-e au barreau neuchâtelois ......................................................
+Titre d'avocat ou d'avocate .................................................................
+Consultation .......................................................................................
 
 CHAPITRE 2
 
 Autorités d'application et de nomination
 
-Conseil d'Etat ........................................................................................
-Autorité de surveillance .........................................................................
-Commission d'examen .........................................................................
-Département .........................................................................................
+Conseil d'Etat .....................................................................................
+Autorité de surveillance .......................................................................
+Commission d'examen .......................................................................
+Département ......................................................................................
 
 CHAPITRE 3
-
-23
-
-Epreuve ou entretien de vérification des
-compétences professionnelle des avocat-es
-des Etats membres de l'UE et de l'AELE en vue
-de leur inscription au registre cantonal des
-avocates et des avocats
-
-Epreuve d'aptitude
-a) requête .............................................................................................
-b) épreuve ............................................................................................
-Entretien de vérification des compétences professionnelles
-a) requête .............................................................................................
-b) entretien ...........................................................................................
-
-CHAPITRE 8
 
 21
 22
 
 Brevet d'avocat ou d'avocate
 
-Délivrance du brevet .............................................................................
+Conditions d'obtention du brevet ........................................................
+Délivrance du brevet ..........................................................................
+Retrait ................................................................................................
+Restitution ..........................................................................................
 
 CHAPITRE 7
 
@@ -806,8 +835,8 @@ CHAPITRE 7
 
 Examen
 
-Admission à l'examen ...........................................................................
-Commission d'examen .........................................................................
+Admission à l'examen ........................................................................
+Commission d'examen .......................................................................
 
 CHAPITRE 6
 
@@ -819,13 +848,13 @@ CHAPITRE 6
 
 Stage
 
-Conditions d'admission .........................................................................
-Autorisation de stage ............................................................................
-Durée du stage .....................................................................................
-Rémunération .......................................................................................
-Modalités ..............................................................................................
-Formation .............................................................................................
-Discipline ..............................................................................................
+Conditions d'admission .......................................................................
+Autorisation de stage ..........................................................................
+Durée du stage ...................................................................................
+Rémunération .....................................................................................
+Modalités ............................................................................................
+Formation ...........................................................................................
+Discipline ............................................................................................
 
 CHAPITRE 5
 
@@ -837,43 +866,73 @@ CHAPITRE 5
 Exercice de la profession d'avocat ou
 d'avocate
 
-Fonction ................................................................................................
-Mandat ..................................................................................................
-Règles professionnelles ........................................................................
-Stagiaire ...............................................................................................
-Responsabilité ......................................................................................
+Fonction .............................................................................................
+Mandat ...............................................................................................
+Règles professionnelles .....................................................................
+Stagiaire .............................................................................................
+Responsabilité ....................................................................................
 
 CHAPITRE 4
 
 1
 2
 3
+3a
 4
+
+22a
+23
+23a
+23b
+
+Epreuve ou entretien de vérification des
+compétences professionnelle des avocat-es
+des Etats membres de l'UE et de l'AELE en vue
+de leur inscription au registre cantonal des
+avocates et des avocats
+
+Epreuve d'aptitude
+a) requête ..........................................................................................
+b) épreuve .........................................................................................
+Entretien de vérification des compétences professionnelles
+a) requête ..........................................................................................
 
 24
 25
 26
-27
-
-Registres officiels
-
-Registres officiels ..................................................................................
-
-28
 
 11
 
 165.10
-Publications ..........................................................................................
+b) entretien ........................................................................................
+
+CHAPITRE 8
+
+Registres officiels
+
+Registres officiels ...............................................................................
+Publications ........................................................................................
 
 CHAPITRE 9
 
-Inscription au rôle officiel du barreau
-neuchâtelois
+48
+49
+50
 
-Requête .................................................................................................
+Dispositions transitoires et finales
 
-CHAPITRE 10
+Abrogé ...............................................................................................
+Abrogé ...............................................................................................
+Modification de lois
+Abrogé ...............................................................................................
+b) loi d'organisation judiciaire .............................................................
+c) loi sur le notariat .............................................................................
+d) code de procédure civile ................................................................
+e) code de procédure pénale .............................................................
+Abrogation ..........................................................................................
+Publication et entrée en vigueur .........................................................
+
+12
 
 42
 43
@@ -881,35 +940,22 @@ CHAPITRE 10
 45
 46
 47
-48
-49
 
-Dispositions transitoires et finales
+Disposition pénale
 
-Dispositions transitoires
-a) inscription au rôle officiel ..................................................................
-b) autorisations de stage ......................................................................
-c) autorité de surveillance et commission d'examen ............................
-Modification de lois
-a) loi sur la procédure et la juridiction administratives .........................
-b) loi d'organisation judiciaire ...............................................................
-c) loi sur le notariat................................................................................
-d) code de procédure civile ..................................................................
-e) code de procédure pénale ...............................................................
-Abrogation ............................................................................................
-Publication et entrée en vigueur ...........................................................
+Usurpation du titre d'avocat ................................................................
 
-12
+CHAPITRE 13
 
 40
 41
 
 Procédure et voies de droit
 
-Procédure .............................................................................................
-Voies de droit.........................................................................................
+Procédure ..........................................................................................
+Voies de droit ......................................................................................
 
-CHAPITRE 13
+CHAPITRE 12A
 
 31
 32
@@ -923,15 +969,15 @@ CHAPITRE 13
 
 Honoraires
 
-Notion ...................................................................................................
-Contestations ........................................................................................
+Notion ................................................................................................
+Contestations .....................................................................................
 Conciliation facultative
-a) échange ...........................................................................................
-b) audience ..........................................................................................
-c) défaut ...............................................................................................
-d) conciliation .......................................................................................
-e) échec de la conciliation ....................................................................
-Introduction de l'instance ......................................................................
+a) échange .........................................................................................
+b) audience ........................................................................................
+c) défaut ............................................................................................
+d) conciliation .....................................................................................
+e) échec de la conciliation ..................................................................
+Introduction de l'instance ....................................................................
 
 CHAPITRE 12
 
@@ -939,21 +985,30 @@ CHAPITRE 12
 
 Surveillance des avocates et des avocats
 
-Autorité de surveillance ........................................................................
-Levée du secret professionnel ..............................................................
-Devoir d'informer des autorités .............................................................
-Procédure disciplinaire .........................................................................
-Communications ...................................................................................
-Rappel à l'ordre et police d'audience ....................................................
-Dénonciation .........................................................................................
-Procédure .............................................................................................
-Protection des client-e-s .......................................................................
+Autorité de surveillance ......................................................................
+Levée du secret professionnel ............................................................
+Devoir d'informer des autorités ...........................................................
+Procédure disciplinaire .......................................................................
+Communications ................................................................................
+Rappel à l'ordre et police d'audience ..................................................
+Dénonciation ......................................................................................
+Procédure ..........................................................................................
+Protection des client-e-s .....................................................................
 
 CHAPITRE 11
 
+28
 29
 
-50
+Inscription au rôle officiel du barreau
+neuchâtelois
+
+Requête ..............................................................................................
+
+CHAPITRE 10
+
+27
+
 51
 52
 53
