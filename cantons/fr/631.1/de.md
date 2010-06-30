@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/180766/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/180767/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "pdf"
 ---
@@ -3020,8 +3020,12 @@ Direkte Kantonssteuern – G
 
 5. KAPITEL
 Steuern der Holding- und Domizilgesellschaften
-Art. 127 Holdinggesellschaften
+Art. 127
+
+Holdinggesellschaften
+
 1 Kapitalgesellschaften und Genossenschaften, deren statutarischer Zweck
+
 zur Hauptsache in der dauernden Verwaltung von Beteiligungen besteht
 und die in der Schweiz keine Geschäftstätigkeit ausüben, entrichten, unter
 Vorbehalt von Absatz 3, auf dem Reingewinn keine Steuer, sofern die
@@ -3081,7 +3085,7 @@ liegt der Satz bei 0,09 ‰.
 6. KAPITEL
 Zeitliche Bemessung
 Art. 131 Steuerperiode
-1 Die Steuern vom Reingewinn und vom Eigenkapital werden für jede
+Steuern vom Reingewinn und vom Eigenkapital werden für jede
 Steuerperiode festgesetzt und erhoben.
 2 Als Steuerperiode gilt das Geschäftsjahr.
 3 In jedem Kalenderjahr, ausgenommen im Gründungsjahr, muss ein
@@ -3089,6 +3093,8 @@ Geschäftsabschluss mit Bilanz und Erfolgsrechnung erstellt werden.
 Ausserdem ist ein Geschäftsabschluss erforderlich bei Verlegung des
 Sitzes, der Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte
 in einen anderen Kanton sowie bei Abschluss der Liquidation.
+1 Die
+
 Art. 132 Bemessung des Reingewinns
 Der steuerbare Reingewinn bemisst sich nach dem Ergebnis der
 Steuerperiode.
@@ -3134,8 +3140,8 @@ Art. 137 b) Befugnisse
 Steuerveranlagungen und trifft die dazu erforderlichen Anordnungen.
 2 Sie erstellt und führt in Zusammenarbeit mit jeder Gemeinde das Register
 der steuerpflichtigen Personen. Die Gemeinde übermittelt ihr dazu die
-Daten, über die sie zur Einführung der Einwohnerkontrolle nach Artikel 7
-des Gesetzes vom 23. Mai 1987 über die Einwohnerkontrolle verfügt.
+Daten, über die sie zur Führung der Einwohnerkontrolle nach Artikel 4 des
+Gesetzes vom 23. Mai 1986 über die Einwohnerkontrolle verfügt.
 
 60
 
