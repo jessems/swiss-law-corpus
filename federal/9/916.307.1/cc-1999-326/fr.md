@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/326"
 title: "Ordonnance du DFE du 10 juin 1999 sur la production et la mise en circulation des aliments pour animaux, des additifs destinés à l'alimentation animale, des agents d'ensilage et des aliments diététiques pour animaux (Ordonnance sur le Livre des aliments pour animaux, OLAlA)"
 short: "OLAlA"
 lang: "fr"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/326/20100201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-326-20100201-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/326/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-326-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ sur la production et la mise en circulation des aliments pour animaux,
 des additifs destinés à l’alimentation animale, des agents d’ensilage et
 des aliments diététiques pour animaux
 (Ordonnance sur le Livre des aliments pour animaux, OLAlA)
-du 10 juin 1999 (Etat le 1er février 2010)
+du 10 juin 1999 (Etat le 1er juillet 2010)
 
 Le Département fédéral de l’économie,
 vu les art. 3, al. 1 et 2, 5, al. 3, 6, al. 3, 7, al. 2 et 4, 7a, al. 3, 12, al. 5, 13, al. 3 et 4,
@@ -1029,7 +1029,7 @@ le poids net; pour les prémélanges liquides, le poids net ou le volume net;
 g.
 
 la teneur totale en substances actives, pour les oligo-éléments la teneur en
-éléments respectifs, pour la vitamine E, la teneur en α-tocophérylacétate,
+éléments respectifs, pour la vitamine E, la teneur en -tocophérylacétate,
 pour les enzymes et leurs préparations: les unités de l’activité* par g ou par
 ml (l’indication supplémentaire de mg/kg ou de ml/l ainsi que le nom de la
 marque sont également autorisés), pour les micro-organismes et leurs préparations: le nombre d’UFC par g ou par ml (l’indication supplémentaire de
@@ -1067,7 +1067,7 @@ k.
 
 en plus, pour les vitamines, les provitamines et les substances à effet analogue: la date limite de garantie de la teneur ou la durée de conservation à partir de la date de fabrication;
 
-Unités de l’activité exprimée en μmol de substance libérée par minute et par gramme de
+Unités de l’activité exprimée en mol de substance libérée par minute et par gramme de
 préparation enzymatique
 Abrogée par le ch. I de l’O du DFE du 25 juin 2008, avec effet au 1er sept. 2008
 (RO 2008 3663).
@@ -1153,7 +1153,7 @@ Agriculture
 3.
 
 la teneur en substances actives; pour la vitamine E, la teneur en
-α-tocophérylacétate, pour les enzymes: les unités de l’activité∗ (ou mg)
+α-tocophérylacétate, pour les enzymes: les unités de l’activité (ou mg)
 par kg ou par l; pour les micro-organismes: le nombre d’UFC (ou mg)
 par kg ou par l,
 la date limite de garantie de la teneur ou la durée de conservation à partir de la date de fabrication;
@@ -1202,11 +1202,11 @@ avec», «avec agent(s) conservateur(s)», «coloré avec», «avec colorant(s)�
 antioxydant(s)», suivie des mots «additif(s) CE», à condition qu’un numéro de
 contrôle relatif à la désignation spécifique de l’aliment figure sur l’emballage et que,
 
-∗
+
 
 16
 
-Unités de l’activité exprimée en μmol de substance libérée par minute et par gramme de
+Unités de l’activité exprimée en mol de substance libérée par minute et par gramme de
 préparation enzymatique
 
 Livre des aliments pour animaux - OLAIA
@@ -1218,7 +1218,7 @@ sur demande, le fabricant communique le nom spécifique du ou des additifs utili
 
 être exprimées en mg/kg d’aliment, par rapport à la substance originale. Pour les
 vitamines, les provitamines et autres substances à effet analogue, l’indication en
-unités internationales (UI/kg) ou en μg/kg est également admise.
+unités internationales (UI/kg) ou en g/kg est également admise.
 7 Lorsque la teneur en additifs dans un aliment complémentaire dépasse la teneur
 
 maximale autorisée pour un aliment complet, la quantité maximale d’aliment complémentaire par animal et par jour doit être indiquée.
@@ -1519,8 +1519,8 @@ min. 70 %
 
 Remarque
 
-Nouvelle teneur selon le ch. III de l'O du DFE du 25 juin 2008. Mise à jour selon le ch. II de l'O du DFE du 1er mai 2009, en vigueur depuis le 1er juillet 2009
-(RO 2009 2853).
+Nouvelle teneur selon le ch. III de l'O du DFE du 25 juin 2008 (RO 2008 3663). Mise à jour selon le ch. II de l'O du DFE du 1er mai 2009 (RO 2009 2853) et le
+ch. I de l'O du DFE du 12 mai 2010, en vigueur depuis le 1er juillet 2010 (RO 2010 2511).
 
 2
 
@@ -8235,6 +8235,14 @@ de cannes à sucre
 
 Description
 
+Matières
+grasses brutes
+Cellulose brute
+Sucres totaux,
+exprimés en
+saccharose
+Acides polyéniques
+
 Eau
 Cendres brutes
 Protéine brute
@@ -8243,14 +8251,6 @@ grasses brutes
 Cellulose brute
 
 6
-
-Matières
-grasses brutes
-Cellulose brute
-Sucres totaux,
-exprimés en
-saccharose
-Acides polyéniques
 
 5
 
@@ -11170,9 +11170,13 @@ Remarque
 
 11
 
+11
+
 1
 
 11.48
+
+11.49
 
 90
 
@@ -11181,6 +11185,9 @@ Catégorie
 N°
 
 Agriculture
+
+L-pidolate de
+calcium
 
 Chlorure de
 phosphate trisodique
@@ -11191,10 +11198,13 @@ Dénomination
 
 Produit constitué de chlorure de
 phosphate trisodique techniquement pur, sans eau de cristallisation
+Sel de calcium
 
 4
 
 Description
+
+Calcium
 
 Phosphore
 Sodium
@@ -11208,9 +11218,15 @@ obligatoires
 Déclarations
 facultatives
 
+Eau
+Calcium
+
 Pureté
 
 7
+
+max. 4 %
+min. 13 %
 
 min. 95 %
 
@@ -11488,11 +11504,11 @@ stérilisé.
 
 max. 8 %
 
-Eau
+7
 
 Remarque
 
-7
+Eau
 
 Exigences concernant la composition (dans la MS)
 
@@ -11603,7 +11619,7 @@ facultatives
 Protéine brute
 
 Eau
-Protéine brute
+Cellulose brute
 
 Eau
 
@@ -12347,8 +12363,8 @@ Tous les aliments
 
 Autres dispositions
 
-Nouvelle teneur selon le ch. III de l'O du DFE du 25 juin 2008. Mise à jour selon le ch. II de l'O du DFE du 1er mai 2009 (RO 2009 2853) et le ch. I de l'O de
-l'OFAG du 12 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 381).
+Nouvelle teneur selon le ch. III de l'O du DFE du 25 juin 2008 (RO 2008 3663). Mise à jour selon le ch. II de l'O du DFE du 1er mai 2009 (RO 2009 2853), le
+ch. I de l'O de l'OFAG du 12 janv. 2010 (RO 2010 381) et le ch. I de l'O du DFE du 12 mai 2010, en vigueur depuis le 1er juillet 2010 (RO 2010 2511).
 
 2
 
@@ -12972,7 +12988,7 @@ Toutes
 
 Toutes
 
-C4H4O6KNa ⋅ 4H2O
+C4H4O6KNa  4H2O
 H3PO4
 
 Toutes
@@ -17370,31 +17386,24 @@ Autres dispositions
 
 916.307.1
 
-3
-
-3
-
-E 672
-
-E 670
-
-E 671
-
-130
-
 2
+
+3
 
 3
 
 1
 
+E 672
+
+E 670
+
+130
+
 Catégorie
 
 Numéro
-d’identifi
-cation
-
-a
+d’identification
 
 a
 
@@ -17405,8 +17414,6 @@ a
 Groupe
 fonctionnel
 
-Vitamine D3
-
 Vitamine D2
 
 Vitamine A
@@ -17414,8 +17421,6 @@ Vitamine A
 4
 
 Additif
-
-–
 
 –
 
@@ -17434,16 +17439,13 @@ maximal
 
 –
 
-–
 Bovins
+–
 Ovins
 Equidés
 Autres espèces animales –
 ou catégories d’animaux,
 à l’exception des volailles et des poissons
-Porcelets
-–
-Veaux
 
 Autres espèces animales
 ou catégories d’animaux
@@ -17471,17 +17473,11 @@ Catégorie 3: Additifs nutritionnels
 
 Agriculture
 
-Aliments d’allaitement seulement
-
 –
-
-2000 UI
-
-10000 UI
-
 –
 
 4000 UI
+2000 UI
 
 10000 UI
 
@@ -17508,11 +17504,6 @@ Teneur maximale par Autres dispositions
 kg d’aliment complet
 avec 12 % d’humidité
 
-Administration
-simultanée de
-vitamine D2
-interdite
-
 "
 
 Administration
@@ -17523,21 +17514,26 @@ interdite
 
 916.307.1
 
+3
+
+E 671
+
+3a670a
+
+131
+
 2
 
 3
 
 1
 
-3a670a
-
-131
-
 Catégorie
 
 Numéro
-d’identifi
-cation
+d’identification
+
+a
 
 a
 
@@ -17548,43 +17544,49 @@ fonctionnel
 
 25-hydroxycholécalciférol
 
+Vitamine D3
+
 4
 
 Additif
 
 Livre des aliments pour animaux - OLAIA
 
-0,080 mg
-0,100 mg
-0,050 mg
-
+5000 UI
+3000 UI
 2000 UI
 
 –
-
 –
-–
-–
-
-3000 UI
-
 –
 
 0,100 mg
-
-5000 UI
-
-–
-
-–
+0,080 mg
+0,100 mg
+0,050 mg
 
 4000 UI
 
 –
 
-8
+Bovins
+Ovins
+Equidés
+Poulets à l’engrais
+Dindons
+Autres volailles
+Poissons
+Autres espèces animales
+ou catégories d’animaux
+Poulets d’engraissement
+–
+–
+–
+–
 
-7
+10000 UI
+
+8
 
 1. Additif à incorporer aux aliments
 pour animaux via
@@ -17598,10 +17600,7 @@ complet
 (40 UI vit. D3 =
 0,001 mg):
 – ≤ 0,125 mg
-(ce qui équivaut à 5 000
-UI de vitamine
-D3) pour les
-poulets d’en-
+(ce qui équi-
 
 –
 
@@ -17610,6 +17609,8 @@ poulets d’en-
 –
 
 –
+
+Aliments d’allaitement seulement
 
 9
 
@@ -17617,19 +17618,15 @@ Teneur maximale par Autres dispositions
 kg d’aliment complet
 avec 12 % d’humidité
 
-Bovins
-Ovins
-Equidés
-Poulets à l’engrais
-Dindons
-Autres volailles
-Poissons
-Autres espèces animales
-ou catégories d’animaux
-Poulets d’engraissement
+–
+
+7
 
 Age
 maximal
+
+Porcelets
+Veaux
 
 6
 
@@ -17638,10 +17635,12 @@ catégorie d’animaux
 
 Composition de
 l’additif:
-Forme stabilisée de Autres volailles
-25-hydroxycholéDindes à l’engrais
+Autres volailles
+Forme stabilisée de
+25-hydroxycholé- Dindes à l’engrais
 calciférol
-Caractérisation de Porcs
+Porcs
+Caractérisation de
 la substance active:
 25-hydroxycholécalciférol,
 C27H44O2.H2O
@@ -17650,33 +17649,24 @@ Numéro CAS:
 Critères de pureté:
 25-hydroxycholécalciférol > 94 %,
 autres stérols
-apparentés < 1 %,
-chacun Érythrosine
-< 5 mg/kg
-Méthode d’analyse:
+
+–
 
 5
 
 Désignation chimique,
 description
 
-Autorisation
-provisoire
-accordée en
-vertu de
-l’art. 7, al. 4
-de l’ord. sur
-les aliments
-pour animaux,
-jusqu’au
-31 juillet 2010
-
 "
 
 "
 
 "
 
+Administration
+simultanée de
+vitamine D2
+interdite
 "
 
 916.307.1
@@ -17705,11 +17695,14 @@ fonctionnel
 Catégorie
 
 Numéro
-d’identifi
-cation
+d’identification
 
 Agriculture
 
+apparentés < 1 %
+chacun, érythrosine
+< 5 mg/kg
+Méthode d’analyse:
 Dosage du
 25-hydroxycholécalciférol: chromatographie liquide
 haute performance
@@ -17750,7 +17743,10 @@ maximal
 
 8
 
-graissement et
+vaut à 5 000
+UI de vitamine
+D3) pour les
+poulets d’engraissement et
 les dindons
 d’engraissement,
 – ≤ 0,080 mg
@@ -17839,8 +17835,8 @@ Fe(C3H5O3)2 · 3H2O
 Fe2O3
 FeSO4 · H2O
 FeSO4 · 7H2O
-Fe(x)1–3 · nH2O (x = Anion
-de tout acide aminé dérivé de
+Fe(x)1–3 · nH2O (x = anion de
+tout acide aminé dérivé de
 protéines de soja hydrolysées)
 PM inférieur à 1500
 Fe(x)1–3 · nH2O
@@ -17892,19 +17888,19 @@ Autres dispositions
 
 916.307.1
 
+2
+
 3
+
+3
+
+1
 
 E2
 
 E3
 
 134
-
-2
-
-3
-
-1
 
 Catégorie
 
@@ -18033,26 +18029,41 @@ Elément
 
 Livre des aliments pour animaux - OLAIA
 
-CuSO4 · 5H2O
-
-Cu(C5H10NO2S)2
-CuO
-CuSO4 · H2O
-
-CuCl2 · 2H2O
-
-CuCO3 · Cu(OH)2 · H2O
-
 Cu(CH1COO)2 · H2O
 
 6
 
 Désignation chimique
+7
 
+Teneur maximale de l’élément, en mg/kg d’aliment
+complet avec 12 % d’humidité
+
+Porcs*
+– porcelets jusqu’à 12
+semaines: 170 (total)
+CuCO3 · Cu(OH)2 · H2O
+– autres porcs 25 (total)
+Bovins**
+CuCl2 · 2H2O
+– aliments d’allaitement
+et autres aliments
+complets avant le déCu(C5H10NO2S)2
+but de la rumination
+CuO
+15 (total)
+CuSO4 · H2O
+– autres bovins
+35 (total)
+Ovins*** 15 (total)
+CuSO4 · 5H2O
+Poissons 25 (total)
 Cu(x)1–3 · nH2O
-(x = Anion de tout acide
-aminé dérivé de protéines de
-soja hydrolysées)
+Crustacés 50 (total)
+(x = anion de tout acide aminé
+Autres espèces 25 (total)
+dérivé de protéines de soja
+hydrolysées)
 PM inférieur à 1500
 Chélate cuivreux de glycine, Cu (x)1–3 · nH2O
 hydraté
@@ -18077,27 +18088,6 @@ aminés, hydraté
 
 Additif
 
-Porcs*
-– porcelets jusqu’à 12
-semaines: 170 (total)
-– autres porcs 25 (total)
-Bovins**
-– aliments d’allaitement
-et autres aliments
-complets avant le début de la rumination
-15 (total)
-– autres bovins
-35 (total)
-Ovins*** 15 (total)
-Poissons 25 (total)
-Crustacés 50 (total)
-Autres espèces 25 (total)
-
-7
-
-Teneur maximale de l’élément, en mg/kg d’aliment
-complet avec 12 % d’humidité
-
 Les déclarations suivantes
 sont à insérer dans
 l’étiquetage et les documents
@@ -18107,16 +18097,17 @@ porcs: déclaration du Cu
 obligatoire
 ** Pour les bovins après le
 début de la rumination:
-Lorsque la teneur en cuivre des aliments est inférieure à 20 mg/kg: «La
-teneur en cuivre de cet
-aliment peut causer des
-carences en cuivre chez
-les bovins pacagés dans
-des prés dont la teneur en
-molybdène ou en soufre
-est élevée.»
+lorsque la teneur en cuivre
+des aliments est inférieure
+à 20 mg/kg: «La teneur en
+cuivre de cet aliment peut
+causer des carences en
+cuivre chez les bovins
+pacagés dans des prés
+dont la teneur en molybdène ou en soufre est élevée.»
 *** Pour les ovins:
-Lorsque la teneur en cuivre des aliments
+lorsque la teneur en cuivre
+des aliments
 dépasse 10 mg/kg: «La
 teneur en cuivre de cet
 aliment peut causer
@@ -18184,8 +18175,8 @@ Elément
 
 MnSO4 · H2O
 Mn(x)1–3 · nH2O
-(x = Anion de tout acide
-aminé dérivé de protéines
+(x = anion de tout acide aminé
+dérivé de protéines
 de soja hydrolysées)
 PM inférieur à 1500
 Mn (x)1–3 · nH2O
@@ -18233,9 +18224,15 @@ Désignation chimique
 
 916.307.1
 
+2
+
 3
 
 3
+
+3
+
+1
 
 E6
 
@@ -18244,12 +18241,6 @@ E7
 E8
 
 137
-
-2
-
-3
-
-1
 
 Catégorie
 
@@ -18369,6 +18360,13 @@ Autres dispositions
 
 916.307.1
 
+3
+
+3
+
+3b8.10
+(E 8.1)
+
 3b8.11
 
 138
@@ -18420,8 +18418,8 @@ Spectrométrie d’absorption
 atomique (SAA) en four de
 graphite avec effet Zeeman ou
 SAA hybride
-Caractéristiques de l’additif:
 Toutes les espèces
+Caractéristiques de l’additif:
 Teneur en sélénium organique, 0,5 (au total)
 principalement sous forme de
 sélénométhionine (63 %),
@@ -18440,9 +18438,6 @@ Désignation chimique
 
 916.307.1
 
-Autorisation provisoire
-accordée en vertu de l’art. 7,
-al. 4 de l’ord. sur les aliments pour animaux, jusqu’au 31 juillet 2010
 1. Additif à incorporer aux
 aliments pour animaux
 sous forme de prémélange.
@@ -18466,20 +18461,13 @@ protection pendant la manipulation du produit
 Autres dispositions
 
 Des informations détaillées concernant les méthodes d’analyse sont disponibles sur le site du laboratoire communautaire de référence, à l’adresse
-www.irmm.jrc.be/html/crlfaa/
-
-3
-
-3b8.10
-(E 8.1)
-
-98
+http://www.irmm.jrc.be/crl-feed-additives/
 
 2
 
-3
-
 1
+
+98
 
 Catégorie
 
@@ -18521,8 +18509,8 @@ Livre des aliments pour animaux - OLAIA
 
 Selsaf
 Sélénométhionine produite
-par Saccharomyces cerevisiae CNCM I-3399 (levure
-séléniée inactivée)
+par Saccharomyces cerevisiae CNCM I-3399
+(levure séléniée inactivée)
 
 5
 
@@ -18532,8 +18520,8 @@ Additif
 Teneur maximale de l’élément, en mg/kg d’aliment
 complet avec 12 % d’humidité
 
-Caractéristiques de l’additif:
 Toutes les espèces
+Caractéristiques de l’additif:
 Teneur en sélénium organique, 0,5 (au total)
 principalement sous forme de
 sélénométhionine (63 %),
@@ -18555,11 +18543,6 @@ génération d’hydrures.
 
 Désignation chimique
 
-Autorisation provisoire
-accordée en vertu de l’art. 7,
-al. 4 de l’ord. sur les
-aliments pour animaux,
-jusqu’au 31 juillet 2010
 1. Additif à incorporer aux
 aliments pour animaux
 sous forme de prémélange.
@@ -23412,7 +23395,7 @@ Calcium
 Phosphore
 Sodium
 Potassium
-Magnésium ≥ 0,5 % Ruminants
+Magnésium  0,5 % Ruminants
 < 0,5 %
 
 "
@@ -23496,20 +23479,20 @@ Cendres brutes
 "
 "
 Calcium
-≥ 5 % Tous les animaux,
+ 5 % Tous les animaux,
 Animaux de compagnie
 à l’exception des
 animaux de compagnie
 <5%
 Tous les animaux
 Phosphore
-≥ 2 % Tous les animaux,
+ 2 % Tous les animaux,
 Animaux de compagnie
 à l’exception des
 animaux de compagnie
 <2%
 Tous les animaux
-Magnésium ≥ 0,5 % Ruminants
+Magnésium  0,5 % Ruminants
 Animaux autres que les
 ruminants
 < 0,5 %
@@ -23639,7 +23622,7 @@ Energie métabolisable veaux (EMV)
 EMV (MJ/kg) = (0,0242xMA + 0,0366xMG + 0,0209xCB + 0,0170xENA –
 0,00063xMDS*) * dE * 0,98
 * MDS = 0,98 ENA; à ne prendre en considération que pour les produits laitiers
-lorsque MDS ≥ 80 g/kg MS
+lorsque MDS  80 g/kg MS
 Dans les aliments d’allaitement:
 dE = 0,00095 MAMO + 0,00092 MGMO + 0,00099 ENAMO – 0,01
 MA = N*6,25
@@ -24366,14 +24349,12 @@ dépassement de ces seuils sont définies dans la colonne 4 de la présente anne
 130
 
 Nouvelle teneur selon le ch. II de l'O du DFE du 1er mai 2009 (RO 2009 2853). Mise à
-jour selon le ch. I de l'O de l'OFAG du 12 janv. 2010, en vigueur depuis le 1er fév. 2010
-(RO 2010 381).
-131 JO no L 140 du 30.5.2002, p. 10; modifiée en dernier lieu par la directive 2009/124/CE
-du Parlement européen et du Conseil du 25 septembre 2009, JO L 254 du 26.9.2009,
-p. 100.
-132 JO no L 140 du 30.5.2002, p. 10; modifiée en dernier lieu par la directive 2009/124/CE
-du Parlement européen et du Conseil du 25 septembre 2009, JO L 254 du 26.9.2009,
-p. 100.
+jour selon le ch. I des O de l'OFAG du 12 janv. 2010 (RO 2010 381) et du DFE du
+12 mai 2010, en vigueur depuis le 1er juillet 2010 (RO 2010 2511).
+131 JO L 140 du 30.5.2002, p. 10; modifiée en dernier lieu par la directive 2009/141/CE
+du Parlement européen et du Conseil du 23 nov. 2009, JO L 308 du 24.11.2009, p. 20.
+132 JO L 140 du 30.5.2002, p. 10; modifiée en dernier lieu par la directive 2009/141/CE
+du Parlement européen et du Conseil du 23 nov. 2009, JO L 308 du 24.11.2009, p. 20.
 
 219
 

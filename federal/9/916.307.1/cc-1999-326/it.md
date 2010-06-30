@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/326"
 title: "Ordinanza del DFE del 10 giugno 1999 concernente la produzione e la messa in commercio di alimenti per animali, additivi per l'alimentazione animale, coadiuvanti per l'insilamento e alimenti dietetici (Ordinanza sul libro dei prodotti destinati all'alimentazione degli animali, OLAlA)"
 short: "OLAlA"
 lang: "it"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/326/20100201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-326-20100201-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/326/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-326-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di alimenti per animali, additivi per l’alimentazione
 animale, coadiuvanti per l’insilamento e alimenti dietetici
 (Ordinanza sul libro dei prodotti destinati all’alimentazione
 degli animali, OLAlA)
-del 10 giugno 1999 (Stato 1° febbraio 2010)
+del 10 giugno 1999 (Stato 1° luglio 2010)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 3 capoversi 1 e 2, 5 capoverso 3, 6 capoverso 3, 7 capoversi 2 e 4,
@@ -1116,7 +1116,7 @@ secondo i codici internazionali di nomenclatura riconosciuti e il numero
 di deposito di ciascun ceppo,
 2. per gli enzimi e i microorganismi: in alternativa a quanto previsto nella
 cifra 1 è possibile indicare come designazione il nome del marchio,
-3. il tenore in principi attivi; per la vitamina E il tenore in alfatocoferilacetato, per gli enzimi: le unità di attività∗ (o mg) per chilogrammo o per
+3. il tenore in principi attivi; per la vitamina E il tenore in alfatocoferilacetato, per gli enzimi: le unità di attività (o mg) per chilogrammo o per
 litro; per i microorganismi: il numero di CFU (o mg) per chilogrammo
 o per litro,
 4. la data limite di garanzia del tenore o la durata di conservazione a
@@ -1137,7 +1137,7 @@ può essere indicata soltanto se i relativi tenori possono essere appurati con m
 analisi ufficialmente o scientificamente riconosciuti. In tal caso devono essere fornite le seguenti indicazioni:
 
 41
-∗
+
 
 16
 
@@ -1180,7 +1180,7 @@ dell’additivo l’imballaggio può recare l’indicazione «conservato con», 
 comunichi il nome specifico dell’additivo o degli additivi utilizzati.42
 6 I tenori in additivi devono essere indicati, se non prescritto altrimenti, in mg/kg di
 alimento, riferiti alla sostanza originale. Per le vitamine, le provitamine e altre
-sostanze con un effetto analogo è ammessa anche l’indicazione in unità internazionali (UI/kg) oppure in μg/kg.
+sostanze con un effetto analogo è ammessa anche l’indicazione in unità internazionali (UI/kg) oppure in g/kg.
 7 Se il tenore in additivi di un alimento complementare supera quello permesso per
 
 un alimento completo, deve venir indicata la quantità massima di alimento complementare che può essere somministrata per animale e per giorno.
@@ -1439,6 +1439,8 @@ RU 2008 3663
 
 22
 
+60
+
 Borlande
 essiccate di
 birreria
@@ -1483,7 +1485,8 @@ min. 70 %
 
 Osservazioni
 
-Nuovo testo giusta il n. III dell'O del DFE del 25 giu. 2008. Aggiornato dal n. II dell’O del DFE del 1° mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2853).
+Nuovo testo giusta il n. III dell’O del DFE del 25 giu. 2008 (RU 2008 3663). Aggiornato dal n. II dell’O del DFE del 1° mag. 2009 (RU 2009 2853) e dal n. I
+dell’O del DFE del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2511).
 Proteina grezza solubile in pepsina e in acido cloridrico, espressa in per cento di proteina grezza.
 
 2
@@ -1493,7 +1496,6 @@ Proteina grezza solubile in pepsina e in acido cloridrico, espressa in per cento
 1
 
 59
-60
 
 Categoria
 
@@ -3946,6 +3948,20 @@ Osservazioni
 
 1.72
 
+38
+
+2
+
+7
+
+1
+
+Categoria
+
+N.
+
+Agricoltura
+
 Amido liquido
 di frumento
 
@@ -3987,22 +4003,6 @@ pregelatinizzati e in parte idrolizzati
 4
 
 Descrizione
-
-38
-
-2. Semi e frutti oleosi, i loro prodotti e sottoprodotti
-
-2
-
-7
-
-1
-
-Categoria
-
-N.
-
-Agricoltura
 
 Acqua
 Ceneri
@@ -4205,31 +4205,9 @@ e sbucciati
 
 Descrizione
 
+2. Semi e frutti oleosi, i loro prodotti e sottoprodotti
+
 Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
-Acqua
-Ceneri grezze
-Proteine grezze
-Grassi grezzi
-Cellulosa grezza
-Acqua
-Ceneri grezze
-Proteine grezze
-Grassi grezzi
-Cellulosa grezza
-Acqua
-Ceneri grezze
-Proteine grezze
-Cellulosa grezza
-
-Acqua
-
-Acqua
-Ceneri grezze
-Proteine grezze
-Cellulosa grezza
-
-7
 
 max. 12 %
 max. 9 %
@@ -4248,13 +4226,37 @@ max. 12,5 %
 
 max. 12 %
 
+Acqua
+Acqua
+Ceneri grezze
+Proteine grezze
+Grassi grezzi
+Cellulosa grezza
+Acqua
+Ceneri grezze
+Proteine grezze
+Grassi grezzi
+Cellulosa grezza
+Acqua
+Ceneri grezze
+Proteine grezze
+Cellulosa grezza
+
 max. 12 %
 max. 7,5 %
 min. 22,5 %
 max. 17 %
 
+Acqua
+Ceneri grezze
+Proteine grezze
+Cellulosa grezza
+
+7
+
 Esigenze riguardanti la composizione
 (nella materia secca MS)
+
 8
 
 Osservazioni
@@ -5777,18 +5779,6 @@ Osservazioni
 
 2.55
 
-49
-
-2
-
-9
-
-1
-
-Categoria
-
-N.
-
 Semi di
 girasole
 Crusca di
@@ -5824,7 +5814,52 @@ gusci
 
 Descrizione
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+2
+
+15
+
+15
+
+1
+
+3.1
+
+3.2
+
+49
+
+Categoria
+
+N.
+
+Fagioli, tostati
+
+Favette
+
+3
+
+Denominazione
+
+Semi di Vicia faba L. ssp faba
+var. equina Pers. e var. minuta
+(Alef.) Mansf.
+Semi di Phaseolus oppure Vigna
+spp., in cui tramite un appropriato trattamento termico viene
+distrutta la lectina tossica
+
+4
+
+Descrizione
+
+6
+
+Indicazioni
+facoltative
+
+5
+
+Indicazioni
+obbligatorie
 
 6
 
@@ -5854,6 +5889,48 @@ grezza
 Indicazioni
 obbligatorie
 
+3. Leguminose da granella, i loro prodotti e sottoprodotti
+
+2
+
+9
+
+1
+
+Categoria
+
+N.
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+
+max. 12 %
+min. 14 %
+max. 18 %
+max. 9 %
+
+max. 12 %
+max. 9 %
+min. 30,5 %
+max. 27,5 %
+max. 12 %
+max. 11 %
+min. 28 %
+max. 30 %
+max. 10 %
+
+Acqua
+
+Acqua
+
+7
+
+max. 12 %
+
+max. 12 %
+
+Esigenze riguardanti la composizione
+(nella materia secca MS)
+
 Acqua
 Proteine grezze
 Cellulosa grezza
@@ -5871,34 +5948,18 @@ Acqua
 
 7
 
-max. 12 %
-min. 14 %
-max. 18 %
-max. 9 %
-
-max. 12 %
-max. 9 %
-min. 30,5 %
-max. 27,5 %
-max. 12 %
-max. 11 %
-min. 28 %
-max. 30 %
-max. 10 %
-
 Esigenze riguardanti la composizione
 (nella materia secca MS)
+
+8
+
+Osservazioni
+
 8
 
 Osservazioni
 
 916.307.1
-
-2
-
-15
-
-15
 
 15
 10
@@ -5910,11 +5971,10 @@ Osservazioni
 15
 9
 
-1
+15
+15
 
-3.1
-
-3.2
+15
 
 3.3
 3.3a
@@ -5926,27 +5986,19 @@ Osservazioni
 3.6
 3.7
 
+3.8
+3.9
+
+3.10
+
 50
-
-Categoria
-
-N.
 
 4
 
 Descrizione
 
-Semi di Vicia faba L. ssp faba
-var. equina Pers. e var. minuta
-(Alef.) Mansf.
-Fagioli, tostati Semi di Phaseolus oppure Vigna
-spp., in cui tramite un appropriato trattamento termico viene
-distrutta la lectina tossica
-Pisello
 Seme di Pisum spp.
-Proteina di
 Sottoprodotto della produzione
-pisello
 d’amido di pisello soprattutto
 composto da proteina
 Vagliatura
@@ -5970,16 +6022,33 @@ Farina di germi Sottoprodotto rimanente
 di guar
 dall’estrazione del muco vegetale
 dei semi di Cyamopsis tetragonoloba (L.) Taub.
+Ceci
+Semi di Cicer arietinum L.
+Lenticchie
+Semi di lenticchie Lens culinaris
+a.o. Medik.
+Latiro63
+Semi di Lathyrus sativus L.,
+hanno subito un adeguato trattamento termico
 
-Favette
+Pisello
+Proteina di
+pisello
 
 3
 
 Denominazione
-6
 
-Indicazioni
-facoltative
+Acqua
+
+Acqua
+Acqua
+
+Acqua
+Acqua
+
+Acqua
+Cellulosa grezza
 
 Proteine grezze Acqua
 Cellulosa
@@ -5988,43 +6057,16 @@ grezza
 grezze
 Grassi grezzi
 
-Proteine grezze Acqua
-Cellulosa
-Ceneri
-grezza
-grezze
-Grassi grezzi
-
-Proteine grezze
-
-5
-
-Indicazioni
-obbligatorie
-
-3. Leguminose da granella, i loro prodotti e sottoprodotti
-
-Agricoltura
-
-Acqua
-Acqua
-
-Acqua
-Cellulosa grezza
-
-Acqua
-Proteine grezze
-Cellulosa grezza
-
 Acqua
 Acqua
 Proteine grezze
-
-Acqua
-
-Acqua
 
 7
+
+max. 12 %
+
+max. 12 %
+max. 12 %
 
 max. 12 %
 max. 12 %
@@ -6040,79 +6082,31 @@ max. 12 %
 max. 12 %
 min. 78 %
 
-max. 12 %
-
-max. 12 %
-
 Esigenze riguardanti la composizione
 (nella materia secca MS)
-8
 
-Osservazioni
+Acqua
+Proteine grezze
+Cellulosa grezza
 
-916.307.1
-
-15
-15
-
-15
-
-15
-
-15
-
-15
-
-3.8
-3.9
-
-3.10
-
-3.11
-
-3.12
-
-3.13
-
-51
-
-Vicia monanthos
-
-Veccia
-
-Lupini
-
-Latiro63
-
-Ceci
-Lenticchie
-
-3
-
-Denominazione
-
-Semi di Cicer arietinum L.
-Semi di lenticchie Lens culinaris
-a.o. Medik.
-Semi di Lathyrus sativus L.,
-hanno subito un adeguato trattamento termico
-Semi di Lupinus spp. poveri di
-sostanze amare
-Semi di Vicia sativa L. var.
-sativa e altre varietà
-Semi di Vicia monanthos Desf.
-
-4
-
-Descrizione
-5
-
-Indicazioni
-obbligatorie
 6
 
 Indicazioni
 facoltative
+
+Proteine grezze Acqua
+Cellulosa
+Ceneri
+grezza
+grezze
+Grassi grezzi
+
+Proteine grezze
+
+5
+
+Indicazioni
+obbligatorie
 
 La denominazione deve essere completata con l’indicazione del tipo di trattamento termico applicato.
 
@@ -6126,17 +6120,71 @@ Categoria
 
 N.
 
+Agricoltura
+
+8
+
+Osservazioni
+
+916.307.1
+
+2
+
+15
+
+15
+
+15
+
+1
+
+3.11
+
+3.12
+
+3.13
+
+51
+
+Categoria
+
+N.
+
+Vicia monanthos
+
+Veccia
+
+Lupini
+
+3
+
+Denominazione
+
+Semi di Lupinus spp. poveri di
+sostanze amare
+Semi di Vicia sativa L. var.
+sativa e altre varietà
+Semi di Vicia monanthos Desf.
+
+4
+
+Descrizione
+
 Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
-Acqua
+5
+
+Indicazioni
+obbligatorie
+6
+
+Indicazioni
+facoltative
 
 Acqua
 
 Acqua
 
-Acqua
-
-Acqua
 Acqua
 
 7
@@ -6145,11 +6193,6 @@ max. 12 %
 
 max. 12 %
 
-max. 12 %
-
-max. 12 %
-
-max. 12 %
 max. 12 %
 
 Esigenze riguardanti la composizione
@@ -10339,6 +10382,8 @@ calcio
 
 Denominazione
 
+11. Alimenti prime minerali
+
 Prodotto costituito da cloruro di
 calcio tecnicamente puro, anche
 con acqua di cristallizzazione
@@ -10366,6 +10411,8 @@ lavato, gesso granulato
 
 Descrizione
 
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+
 Calcio
 Magnesio
 
@@ -10390,11 +10437,6 @@ Calcio
 
 Indicazioni
 obbligatorie
-
-11. Alimenti minerali per animali e materie prime minerali
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
 6
 
 Indicazioni
@@ -11172,13 +11214,19 @@ Osservazioni
 
 2
 
-19
+11
+
+1
+
+11.49
+
+2
 
 19
 
 19
 
-9
+19
 
 1
 
@@ -11188,8 +11236,6 @@ Osservazioni
 
 12.3
 
-12.3a
-
 87
 
 Categoria
@@ -11198,8 +11244,9 @@ N.
 
 12. Diversi
 
-Polline di fiori
-sterilizzato
+Categoria
+
+N.
 
 Scarti di
 biscotti ricchi
@@ -11216,26 +11263,35 @@ pasticceria
 3
 
 Denominazione
+
+L-pidolato di
+calcio
+
+3
+
+Denominazione
+
 5
 
 Dichiarazioni
 obbligatorie
+
+Calcio
+
+5
+
+Indicazioni
+obbligatorie
+
 6
 
 Dichiarazioni
 facoltative
 
-Il polline di fiori consiste nelle
-cellule germinali maschili delle
-antere di fanerogame raccolte da
-api. Queste sono inumidite con il
-nettare o la melata secreti dallo
-stomaco delle api e quindi
-arricchite con enzimi propri
-dell’organismo, trasportate tra le
-api a fini di nutrimento come
-palline di polline e raccolte con
-speciali spazzolini
+6
+
+Indicazioni
+facoltative
 
 Sottoprodotto della produzione di Proteine grezze –
 biscotti ricchi in grassi
@@ -11261,13 +11317,21 @@ fabbricazione di pane e dolci
 
 Descrizione
 
+Sali di calcio
+
+4
+
+Descrizione
+
 Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+
+max. 4 %
+min. 13 %
 
 Acqua
 Proteine grezze
 Cellulosa grezza
 Grassi grezzi
-Acqua
 
 Acqua
 Proteine grezze
@@ -11283,7 +11347,6 @@ max. 10 %
 min. 8 %
 max. 3 %
 min. 10 %
-max. 8 %
 
 max. 10 %
 min. 10 %
@@ -11294,10 +11357,17 @@ max. 10 %
 Esigenze riguardanti la composizione
 (nella materia secca MS)
 
-Il polline
-utilizzato a
-scopo foraggiero deve essere
-sterilizzato
+Acqua
+Calcio
+
+7
+
+Esigenze riguardanti la composizione
+(nella materia secca MS)
+
+8
+
+Osservazioni
 
 8
 
@@ -11305,8 +11375,6 @@ Osservazioni
 
 916.307.1
 
-2
-
 9
 
 12
@@ -11315,11 +11383,7 @@ Osservazioni
 
 12
 
-9
-
-9
-
-1
+12.3a
 
 12.4
 
@@ -11329,23 +11393,19 @@ Osservazioni
 
 12.7
 
-12.8
-
-12.9
-
 88
+
+2
+
+9
+
+1
 
 Categoria
 
 N.
 
 Agricoltura
-
-Sciroppo di
-glucosio
-
-Scarti di
-condimento
 
 Fruttosio
 
@@ -11360,9 +11420,55 @@ polvere
 Melassa di
 destrosio
 
+Polline di fiori
+sterilizzato
+
 3
 
 Denominazione
+
+Ottenuto tramite estrazione dalla
+frutta
+
+Pura corteccia di quercia, essiccata e macinata
+
+Prodotto proveniente
+dall’essiccazione e polverizzazione di sciroppo di glucosio
+
+Il polline di fiori consiste nelle
+cellule germinali maschili delle
+antere di fanerogame raccolte da
+api. Queste sono inumidite con il
+nettare o la melata secreti dallo
+stomaco delle api e quindi
+arricchite con enzimi propri
+dell’organismo, trasportate tra le
+api a fini di nutrimento come
+palline di polline e raccolte con
+speciali spazzolini
+Sottoprodotto proveniente dalla
+cristallizzazione del destrosio
+durante il processo di fabbricazione dello stesso
+
+4
+
+Descrizione
+
+Acqua
+Cellulosa
+grezza
+Fruttosio
+
+Glucosio
+
+Acqua
+Zucchero
+ridotto espresso in glucosio
+
+5
+
+Dichiarazioni
+obbligatorie
 
 Acqua
 
@@ -11373,6 +11479,103 @@ grezze
 
 Dichiarazioni
 facoltative
+
+max. 6 %
+max. 2 %
+
+max. 12 %
+max. 50 %
+
+Acqua
+Cellulosa grezza
+Acqua
+Ceneri grezze
+
+max. 1 %
+min. 93 %
+
+max. 40 %
+max. 4 %
+max. 60 %
+
+Acqua
+Ceneri grezze
+Zucchero ridotto
+espresso in glucosio
+Acqua
+Glucosio
+
+8
+
+Il polline
+utilizzato a
+scopo foraggiero deve essere
+sterilizzato
+
+max. 8 %
+
+Acqua
+
+Osservazioni
+
+7
+
+Esigenze riguardanti la composizione
+(nella materia secca MS)
+
+916.307.1
+
+2
+
+9
+
+9
+
+9
+
+7
+
+1
+
+12.8
+
+12.9
+
+12.9a
+
+12.10
+
+89
+
+Categoria
+
+N.
+
+Malto
+
+Miele
+
+Sciroppo di
+glucosio
+
+Scarti di
+condimento
+
+3
+
+Denominazione
+5
+
+Dichiarazioni
+obbligatorie
+6
+
+Dichiarazioni
+facoltative
+
+Prodotto, anche essiccato, ottenuto dalla germinazione di cereali e
+completamente privo da polvere
+di malto
 
 Sottoprodotto della produzione di Proteine grezze condimento
 Cellulosa
@@ -11386,156 +11589,6 @@ soluzione acquosa concentrata e
 Zucchero
 purificata
 ridotto espresso in glucosio
-
-Ottenuto tramite estrazione dalla
-frutta
-
-Acqua
-Cellulosa
-grezza
-Fruttosio
-
-Glucosio
-
-Prodotto proveniente
-dall’essiccazione e polverizzazione di sciroppo di glucosio
-
-Pura corteccia di quercia, essiccata e macinata
-
-Acqua
-Zucchero
-ridotto espresso in glucosio
-
-5
-
-Dichiarazioni
-obbligatorie
-
-Sottoprodotto proveniente dalla
-cristallizzazione del destrosio
-durante il processo di fabbricazione dello stesso
-
-4
-
-Descrizione
-
-Ceneri grezze
-Zucchero ridotto
-espresso in glucosio
-
-Acqua
-Ceneri grezze
-Acqua
-Ceneri grezze
-
-Acqua
-Cellulosa grezza
-
-Acqua
-Ceneri grezze
-Zucchero ridotto
-espresso in glucosio
-Acqua
-Glucosio
-
-7
-
-max. 0,7 %
-min. 14 %
-
-max. 6 %
-max. 2 %
-max. 12 %
-max. 5 %
-
-max. 12 %
-max. 50 %
-
-max. 1 %
-min. 93 %
-
-max. 40 %
-max. 4 %
-max. 60 %
-
-Esigenze riguardanti la composizione
-(nella materia secca MS)
-8
-
-Osservazioni
-
-916.307.1
-
-7
-
-9
-
-19
-
-11
-
-12.9a
-
-12.10
-
-12.10a
-
-12.11
-
-12.12
-
-89
-
-2
-
-9
-
-1
-
-Categoria
-
-N.
-
-Farina di
-quarzo
-(grit di quarzo)
-
-Pane
-grattugiato
-
-Lignocellulosa
-d’origine
-naturale
-
-Malto
-
-Miele
-
-3
-
-Denominazione
-5
-
-Dichiarazioni
-obbligatorie
-
-Prodotto, anche essiccato, ottenuto dalla germinazione di cereali e
-completamente privo da polvere
-di malto
-La lignocellulosa si forma in
-occasione del trattamento meccanico del legno e non è sottoposta
-ad alcun metodo supplementare
-d’estrazione chimica o di trattamento
-Prodotto composto principalmente da farine destinate alla fabbricazione di pane nonché da sale e
-lieviti
-Puro quarzo macinato, SiO2
-Acqua
-Ceneri grezze
-Sodio
-
-Cellulosa
-grezza
-
 Per miele si intende la sostanza
 Tenore totale
 dolce che le api domestiche
@@ -11555,28 +11608,25 @@ Descrizione
 
 Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
-6
-
-Dichiarazioni
-facoltative
-
-max. 10%
-min. 66 %
-
-min. 14 %
-
-Proteine grezze
+Acqua
 
 max. 13 %
 
 max. 23 %
 
+max. 0,7 %
+min. 14 %
+
+Ceneri grezze
+Zucchero ridotto
+espresso in glucosio
 Acqua
-Cellulosa grezza
+
+max. 12 %
+max. 5 %
 
 Acqua
-
-Acqua
+Ceneri grezze
 
 7
 
@@ -11601,28 +11651,26 @@ Osservazioni
 
 916.307.1
 
-19
+4
 
-12.16
+12.13
 
 90
 
-76
+La lignocellulosa si forma in
+occasione del trattamento meccanico del legno e non è sottoposta
+ad alcun metodo supplementare
+d’estrazione chimica o di trattamento
+Prodotto composto principalmente da farine destinate alla fabbricazione di pane nonché da sale e
+lieviti
+Puro quarzo macinato, SiO2
 
 4
 
-12.15
+Descrizione
 
 Zucchero allo stato solido proveniente dalla bietola o dalla canna
 da zucchero
-Prodotto formatosi durante la
-trasformazione degli acidi grassi
-in sali tramite l’impiego di
-idrossido di calcio, di sodio o di
-potassio
-Sottoprodotti risultanti dalla
-fabbricazione di cioccolata,
-dolciumi ed altri prodotti dolciari
 
 Resti di pasti e sbucciature, come
 pure miscugli di sbucciature e di
@@ -11630,73 +11678,42 @@ resti di pasti, senza i prodotti
 delle categorie 1, 2 e 3 conformemente all'OESA, trinciati,
 sterilizzati ed essiccati
 
-Sottoprodotto della deacidificazione di oli o grassi di origine
+Farina di
+quarzo
+(grit di quarzo)
+Acidi grassi da Sottoprodotto della deacidificaraffineria
+zione di oli o grassi di origine
 vegetale o animale tramite basi o
 distillazione
 
-4
-
-Descrizione
-6
-
-Dichiarazioni
-facoltative
-
-Acqua
-Grassi grezzi
-
-Acidi polienici
-Calcio (risp.
-Na oppure K)
-
-Saccarosio
-
-Ceneri
-grezze
-
-Acqua
-Impurità
-insolubili in
-etere di
-petrolio
-Acqua
-Acidi polieProteine grezze nici
-Grassi grezzi
-Cellulosa
-grezza
-Ceneri grezze
-
-Acidi polienici
-
-5
-
-Dichiarazioni
-obbligatorie
-
-Nella denominazione possono essere indicati i rispettivi sali contenuti.
-
-Scarti
-dell’industria
-dolciaria
+Pane
+grattugiato
 
 Saccarosio
 (zucchero da
 foraggio)
-Sali degli acidi
-grassi76
+
+11
+
+12.12
 
 12
 
-Acidi grassi da
-raffineria
+19
+
+12.11
+
+Lignocellulosa
+d’origine
+naturale
 
 3
 
 12.14
 
-4
+9
 
-12.13
+12.10a
 
 Resti di pasti e
 sbucciature
@@ -11714,6 +11731,46 @@ Categoria
 N.
 
 Agricoltura
+
+6
+
+Dichiarazioni
+facoltative
+
+Saccarosio
+
+Ceneri
+grezze
+
+Acqua
+Impurità
+insolubili in
+etere di
+petrolio
+Acidi polieAcqua
+Proteine grezze nici
+Grassi grezzi
+Cellulosa
+grezza
+Ceneri grezze
+
+Acidi polienici
+
+Acqua
+Ceneri grezze
+Sodio
+
+Cellulosa
+grezza
+
+5
+
+Dichiarazioni
+obbligatorie
+
+min. 14 %
+
+Proteine grezze
 
 Saccarosio
 
@@ -11733,6 +11790,12 @@ Acqua
 max. 1 %
 Impurità insolubili max. 2 %
 in etere di petrolio
+
+max. 10%
+min. 66 %
+
+Acqua
+Cellulosa grezza
 
 7
 
@@ -11754,19 +11817,13 @@ Osservazioni
 
 916.307.1
 
-2
-
 19
 
 –
 
 12
 
-–
-
-4
-
-1
+12.16
 
 12.17
 
@@ -11774,20 +11831,7 @@ Osservazioni
 
 12.19
 
-12.20
-
-12.21
-
 91
-
-Categoria
-
-N.
-
-Grasso cristallino
-
-Zuppa da
-foraggio
 
 Zucchero
 d’uva (destrosio)
@@ -11797,73 +11841,86 @@ svago
 
 Scarti
 dell’industria
+dolciaria
+Scarti
+dell’industria
 di pasticceria
+
+Sali degli acidi
+grassi76
 
 3
 
 Denominazione
+
+Prodotto proveniente dalla
+trasformazione degli amidi in
+zucchero, costituito da glucosio
+purificato e cristallizzato (con o
+senza acqua di cristallizzazione)
+
+Terra per lattonzoli (suinetti)
+costituita da torba, terra e terriccio di composta
+
+Prodotto formatosi durante la
+trasformazione degli acidi grassi
+in sali tramite l’impiego di
+idrossido di calcio, di sodio o di
+potassio
+Sottoprodotti risultanti dalla
+fabbricazione di cioccolata,
+dolciumi ed altri prodotti dolciari
+Sottoprodotto della produzione di
+paste
+
+4
+
+Descrizione
+6
+
+Dichiarazioni
+facoltative
+
+Proteine grezze Cellulosa
+grezza
+Grassi grezzi
+Acqua
+Ceneri grezze
+Ferro
+Glucosio
+Acqua
+
+Acqua
+Grassi grezzi
+
+Acidi polienici
+Calcio (risp.
+Na oppure K)
+
 5
 
 Dichiarazioni
 obbligatorie
 
-Grasso costituito da proporzioni
-variabili di grassi animali e
-vegetali, raffinato ed essiccato
-tramite nebulizzazione in una
-corrente di aria calda (spray)
+Nella denominazione possono essere indicati i rispettivi sali contenuti.
 
-Acqua
-Grassi grezzi
+19
 
-Sottoprodotto della produzione di Proteine grezze
-paste
-Cellulosa
-grezza
-Grassi grezzi
-Terra per lattonzoli (suinetti)
-Acqua
-costituita da torba, terra e terric- Ceneri grezze
-cio di composta
-Ferro
-Prodotto proveniente dalla
-Glucosio
-trasformazione degli amidi in
-zucchero, costituito da glucosio
-purificato e cristallizzato (con o
-senza acqua di cristallizzazione)
-Miscela tra zuppa di carne
-Acqua
-(n. 9.13), zuppa di scarti vegetali Ceneri grezze
-(n. 7.6) ed altri sottoprodotti
-Proteine grezze
-dell’industria alimentare
-Grassi grezzi
-Cellulosa
-grezza
+12.15
+
+76
+
+2
 
 4
 
-Descrizione
+1
+
+Categoria
+
+N.
 
 Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
-Cloruri
-espressi in
-NaCl
-Ceneri
-insolubili in
-acido cloridrico
-Acidi polienici
-
-Acqua
-
--
-
-6
-
-Dichiarazioni
-facoltative
 
 Acqua
 Glucosio
@@ -11888,26 +11945,27 @@ max. 1 %
 
 Esigenze riguardanti la composizione
 (nella materia secca MS)
-
-Può essere
-utilizzata
-soltanto come
-alimento
-liquido di suini
-
 8
 
 Osservazioni
 
 916.307.1
 
-2
+4
 
-1
+12.20
+
+12.21
 
 92
 
 12.22
+
+2
+
+–
+
+1
 
 Categoria
 
@@ -11918,43 +11976,85 @@ Agricoltura
 Carbone di
 legna
 
+Grasso cristallino
+
+Zuppa da
+foraggio
+
 3
 
 Denominazione
 
+Grasso costituito da proporzioni
+variabili di grassi animali e
+vegetali, raffinato ed essiccato
+tramite nebulizzazione in una
+corrente di aria calda (spray)
 Carbone attivo ottenuto da
 carbone di legna non trattata,
 macinata e scelta appositamente
 per questo scopo
 
+Miscela tra zuppa di carne
+(n. 9.13), zuppa di scarti vegetali
+(n. 7.6) ed altri sottoprodotti
+dell’industria alimentare
+
 4
 
 Descrizione
+
+Acqua
+Grassi grezzi
+
+Acqua
+Ceneri grezze
+Proteine grezze
+Grassi grezzi
+Cellulosa
+grezza
+
 5
 
 Dichiarazioni
 obbligatorie
+
+Cloruri
+espressi in
+NaCl
+Ceneri
+insolubili in
+acido cloridrico
+Acidi polienici
+
 6
 
 Dichiarazioni
 facoltative
-8
+
+Acqua
+
+7
+
+max. 8 %
+
+Esigenze riguardanti la composizione
+(nella materia secca MS)
 
 Preparazione
 speciale di tipo
 assorbente nel
 tubo digerente
 
-max. 8 %
+Può essere
+utilizzata
+soltanto come
+alimento
+liquido di suini
 
-Acqua
+8
 
 Osservazioni
-
-7
-
-Esigenze riguardanti la composizione
-(nella materia secca MS)
 
 916.307.1
 
@@ -12141,14 +12241,13 @@ rullati
 
 Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
+Procedimento
+
+Definizione
+
+Denominazione usuale/termine
+
 Spellatura77
-Spremitura
-
-Trattamento
-termico/Tostatura
-Triturazione
-
-77
 
 Rimozione della buccia esterna di grani, semi,
 frutti, noci o altro
@@ -12158,10 +12257,20 @@ prodotti vegetali tramite una pressa meccanica
 (pressa a vite o di altro tipo)
 Trattamento con l’ausilio di calore per cambiare i
 valori nutritivi o la struttura della materia
+
+spellato
+
+Spremitura
+
+Trattamento
+termico/Tostatura
+Triturazione
+
+77
+
 Sminuzzatura grossolana di cereali con rulli
 scanalati
 
-spellato
 Panelli (per le
 materie contenenti
 olio), polpa, vinacce
@@ -12266,8 +12375,8 @@ Tutti gli alimenti
 
 Altre disposizioni
 
-Nuovo testo giusta il n. III dell'O del DFE del 25 giu. 2008. Aggiornato dal n. II dell’O del DFE del 1° mag. 2009 (RU 2009 2853) e dal n. I dell'O dell'UFAG
-del 12 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 381).
+Nuovo testo giusta il n. III dell'O del DFE del 25 giu. 2008 (RU 2008 3663). Aggiornato dal n. II dell’O del DFE del 1° mag. 2009 (RU 2009 2853) e dal n. I
+dell'O dell'UFAG del 12 gen. 2010 (RU 2010 381) e dal n. I dell’O del DFE del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2511).
 
 1
 1
@@ -17649,7 +17758,13 @@ Altre disposizioni
 
 916.307.1
 
+2
+
 3
+
+3
+
+1
 
 E 672
 
@@ -17657,16 +17772,11 @@ E 670
 
 128
 
-2
-
-3
-
-1
-
 Categoria
 
-N.
-d’identificazione
+Numero
+d’identifi
+cazione
 
 a
 
@@ -17691,21 +17801,55 @@ Additivo
 
 5
 
-Denominazione chimica,
+Denominazione
+chimica,
 descrizione
+
+10000 UI
+
+4000 UI
+2000 UI
+
+–
+
+–
+–
 
 Bovini
 Ovini
 Equidi
-Altre specie o
-categorie animali,
-ad eccezione di
+Altre specie o categorie
+animali, ad eccezione di
 pollame e pesci
 
-Altre specie o
-categorie animali
+–
+
+25000 UI
+
+–
+–
+
+13500 UI
+
+8
+
+Tenore massimo per
+kg di alimento
+completo con
+un’umidità del 12 %
+
+–
+
+7
+
+Età
+massima
+
 Suinetti
 Vitelli
+
+Altre specie o categorie
+animali
 
 Polli da ingrasso
 Anatre da ingrasso
@@ -17717,42 +17861,10 @@ Vitelli da ingrasso
 
 6
 
-Specie animale o categoria
-di animali
+Specie animale o
+categoria di animali
 
-25000 UI
-–
-
-–
-–
-
-4000 UI
-2000 UI
-
-–
-–
-
-10000 UI
-
-13500 UI
-
-–
-
-8
-
-7
-
-Tenore massimo per
-kg di alimento
-completo con
-un’umidità del 12%
-
-–
-
-Età
-massima
-
-Gruppo funzionale a: vitamine, provitamine e sostanze ad effetto analogo, chimicamente ben definite
+Gruppo funzionale a: vitamine, provitamine e sostanze ad effetto analogo
 
 Categoria 3: additivi nutrizionali
 
@@ -17769,10 +17881,9 @@ Solo alimenti per
 allattamento
 Tutti gli alimenti
 
-Tutti gli alimenti
-ad eccezione degli
-alimenti per
-bestiame giovane
+Tutti gli alimenti ad
+eccezione degli
+alimenti per bestiame giovane
 
 9
 
@@ -17782,8 +17893,8 @@ Altre disposizioni
 
 La somministrazione
 simultanea di
-vitamina D3
-è vietata
+vitamina D3 è
+vietata
 "
 
 916.307.1
@@ -17804,8 +17915,9 @@ E 671
 
 Categoria
 
-N.
-d’identificazione
+Numero
+d’identifi
+cazione
 
 a
 
@@ -17826,38 +17938,51 @@ Additivo
 
 Composizione
 dell’additivo:
-Forma stabilizzata di
-25-idrossicolecalciferolo
-Caratterizzazione del
-principio attivo:
+forma stabilizzata
+di 25-idrossicolecalciferolo
+Caratterizzazione
+del principio attivo:
 25-idrossicolecalciferolo,
 C27H44O2.H2O
 numero CAS:
 63283-36-3
 Criteri di purezza:
-25-idrossicolecalci-
+25-idrossicole-
 
 –
 
 5
 
-Denominazione chimica,
+Denominazione
+chimica,
 descrizione
 
 Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
-5000 UI
 3000 UI
 2000 UI
 
 –
 –
-–
+
+Tacchini da ingrasso
+Suini
+
+Altro pollame
 
 0,100 mg
 0,080 mg
 0,100 mg
 0,050 mg
+
+5000 UI
+
+–
+
+–
+–
+–
+–
 
 4000 UI
 
@@ -17870,16 +17995,9 @@ Polli da ingrasso
 Tacchini
 Altro pollame
 Pesci
-Altre specie o
-categorie animali
+Altre specie o categorie
+animali
 Polli da ingrasso
-Altro pollame
-Tacchini da ingrassso
-Suini
-–
-–
-–
-–
 
 10000 UI
 
@@ -17888,7 +18006,7 @@ Suini
 Tenore massimo per
 kg di alimento
 completo con
-un’umidità del 12%
+un’umidità del 12 %
 
 –
 
@@ -17902,17 +18020,20 @@ Vitelli
 
 6
 
-Specie animale o categoria
-di animali
+Specie animale o
+categoria di animali
 
 1. L’additivo va
-aggiunto ad alimenti sotto forma
-di premiscela.
+aggiunto agli alimenti per animali
+sotto forma di
+premiscela.
 2. Tenore massimo
-della combinazione di
-25-idrossicolecalciferolo con vitamina D3 (colecalciferolo) per kg
-di alimento completo (40 UI vit.
-D3 = 0,001 mg):
+della combinazione di 25-idrossicolecalciferolo
+con vitamina D3
+(colecalciferolo)
+per kg di alimento
+completo
+(40 UI vit. D3 =
 
 –
 
@@ -17928,16 +18049,6 @@ allattamento
 9
 
 Altre disposizioni
-
-Omologazione
-provvisoria
-accordata in
-virtù dell’art. 7
-cpv. 4 dell’O
-sugli alimenti
-per animali,
-fino al
-31 luglio 2010
 
 "
 
@@ -17961,8 +18072,9 @@ vietata
 
 Categoria
 
-N.
-d’identificazione
+Numero
+d’identifi
+cazione
 
 Agricoltura
 
@@ -17978,31 +18090,35 @@ Additivo
 Determinazione
 della vitamina D3
 nell’alimento
-completo: metodo
-HPLC a fase inversa
-con rivelazione UV
-a 265 nm
-[EN 12821:2000]
+completo:
+metodo HPLC a
+fase inversa con
+rivelazione UV a
+265 nm [EN
+12821:2000]
 
-ferolo > 94 %, altri
-steroli correlati < 1 %
-ciascuno
-Eritrosina < 5 mg/kg
+calciferolo > 94 %,
+altri steroli correlati
+< 1 % ciascuno
+Eritrosina < 5
+mg/kg
 Metodo analitico:
 Determinazione del
-25-idrossicolecalciferolo: cromatografia
-liquida ad alte prestazioni insieme a uno
-spettrometro di massa
-(HPLC-MS)
+25-idrossicolecalciferolo: cromatografia liquida ad
+alte prestazioni
+insieme a uno
+spettrometro di
+massa (HPLC-MS)
 
 5
 
-Denominazione chimica,
+Denominazione
+chimica,
 descrizione
 6
 
-Specie animale o categoria
-di animali
+Specie animale o
+categoria di animali
 7
 
 Età
@@ -18012,8 +18128,9 @@ massima
 Tenore massimo per
 kg di alimento
 completo con
-un’umidità del 12%
+un’umidità del 12 %
 
+0,001 mg):
 – ≤ 0,125 mg
 (equivalente a
 5 000 UI di
@@ -18022,23 +18139,21 @@ per i polli da
 ingrasso e i
 tacchini da
 ingrasso,
-– ≤ 0,080 mg
-per l’altro pollame,
+– ≤ 0,080 mg per
+l’altro pollame,
 – ≤ 0,050 mg per
-i suini.
-
+i suini
 3. Non è consentito
 l’uso simultaneo
-di vitamina D2.
+di vitamina D2
 4. Il tenore di
 etossichina deve
 essere riportato
-sull’etichetta.
+sull’etichetta
 5. Ai fini della
 sicurezza: utilizzare dispositivi di
 protezione
-dell’apparato
-respiratorio.
+dell’apparato respiratorio
 
 9
 
@@ -18050,9 +18165,10 @@ Altre disposizioni
 
 4
 
-Tutte le sostanze del gruppo,
-ad eccezione della vitamina
-A e della vitamina D
+Tutte le sostanze
+del gruppo, ad eccezione
+della vitamina A e della
+vitamina D
 
 3
 
@@ -18069,11 +18185,13 @@ funzionale
 
 Categoria
 
-N.
-d’identificazione
+Numero
+d’identifi
+cazione
 5
 
-Denominazione chimica,
+Denominazione
+chimica,
 descrizione
 
 Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
@@ -18082,8 +18200,8 @@ Tutte
 
 6
 
-Specie animale o categoria
-di animali
+Specie animale o
+categoria di animali
 
 –
 
@@ -18099,7 +18217,7 @@ massima
 Tenore massimo per
 kg di alimento
 completo con
-un’umidità del 12%
+un’umidità del 12 %
 
 Tutti gli alimenti
 
@@ -18121,9 +18239,8 @@ E1
 
 Categoria
 
-N.
-d’identifi
-cazione
+Numero
+d’identificazione
 
 b
 
@@ -18138,25 +18255,22 @@ Ferro – Fe
 
 Elemento
 
-Chelato ferroso di idrato
-di glicina
+Chelato ferroso di idrato di
+glicina
 
 Carbonato ferroso (II)
 Cloruro ferroso (II),
 tetraidrato
 Cloruro ferrico (III),
 esaidrato
-Citrato ferroso (II),
-esaidrato
+Citrato ferroso (II), esaidrato
 Fumarato ferroso (II)
 Lattato ferroso (II), triidrato
 Ossido ferrico (III)
-Solfato ferroso (II),
-monoidrato
-Solfato ferroso (II),
-eptaidrato
+Solfato ferroso (II), monoidrato
+Solfato ferroso (II), eptaidrato
 Chelato ferroso
-d’amminoacidi, idrato
+d’aminoacidi, idrato
 
 5
 
@@ -18168,22 +18282,24 @@ Categoria 3: additivi nutrizionali
 
 Agricoltura
 
-–
-
-–
-
-Fe(x)1–3 · nH2O (x = anione
-di amminoacidi da proteine di
-soia, idrolizzato, peso molecolare inferiore a 1500)
 Fe(x)1–3 · nH2O
 (x = anione di glicina
 sintetica)
 
 –
-–
-–
+
 –
 
+Fe(x)1–3 · nH2O (x = anione
+di aminoacidi da proteine di
+soia, idrolizzato,
+peso molecolare inferiore a
+1500)
+
+–
+–
+–
+–
 –
 
 –
@@ -18211,17 +18327,17 @@ totale)
 7
 
 Tenore massimo per kg
-di alimento completo con
-un’umidità del 12 %
+d’alimento
+completo con un’umidità del
+12 %
 
 FeSO4 · 7H2O
 
+Fe3(C6H5O7)2 · 6H2O
 FeC4H2O4
 Fe(C3H5O3)2 · 3H2O
 Fe2O3
 FeSO4 · H2O
-
-Fe3(C6H5O7)2 · 6H2O
 
 FeCl3 · 6H2O
 
@@ -18236,9 +18352,13 @@ Denominazione chimica
 
 3
 
+3
+
 E2
 
 E3
+
+E4
 
 133
 
@@ -18250,9 +18370,10 @@ E3
 
 Categoria
 
-N.
-d’identifi
-cazione
+Numero
+d’identificazione
+
+b
 
 b
 
@@ -18263,10 +18384,31 @@ b
 Gruppo
 funzionale
 
+Rame – Cu
+
+Cobalto –
+Co
+
+Iodio – I
+
+4
+
+Elemento
+
+Acetato di rame (II),
+monoidrato
+Carbonato basico di rame
+(II), monoidrato
+Cloruro rameico (II),
+diidrato
+Metionato di rame (II)
+
+Iodato di calcio
+esaidrato
 Iodato di calcio anidro
 Ioduro di sodio
 Ioduro di potassio
-Acetato di cobalto (II),
+Acetato di cobalto(II),
 tetraidrato
 Carbonato basico di cobalto
 (II), monoidrato
@@ -18279,34 +18421,51 @@ monoidrato
 Nitrato di cobalto (II),
 esaidrato
 
-Iodio – I
-
-Cobalto –
-Co
-
-Iodato di calcio esaidrato
-
 5
 
 Additivo
 
-Iodio – I
-
-4
-
-Elemento
-
 Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 –
+
+Co(NO3)2 · 6H2O
+
+Cu(C5H10NO2S)2
+
+CuCl2 · 2H2O
+
+CuCO3 · Cu(OH)2 · H2O
+
+Le seguenti indicazioni
+devono comparire
+sull’etichetta e nella documentazione
+d’accompagnamento:
+* Alimenti composti per
+suini: obbligatoria la
+dichiarazione del Cu
+
 –
+
+CoSO4 · H2O
+
+Suini*
+– fino a 12 settimane:
+170 (in totale)
+– altri suini 25 (in
+totale)
+Bovini**
+– alimenti per allattamento e altri alimenti
+
 –
+
+CoSO4 · 7H2O
+
+Cu(CH1COO)2 · H2O
+
 –
 
 CoCl2 · 6H2O
-CoSO4 · 7H2O
-CoSO4 · H2O
-Co(NO3)2 · 6H2O
 
 –
 –
@@ -18324,17 +18483,18 @@ Altre disposizioni
 2 (in totale)
 
 Equidi: 4 (in totale);
+pesci: 20 (in totale);
 vacche da latte e galline
 ovaiole: 5 (in totale);
-pesci: 20 (in totale);
 altre specie o categorie
 animali: 10 (in totale)
 
 7
 
 Tenore massimo per kg
-di alimento completo con
-un’umidità del 12 %
+d’alimento
+completo con un’umidità del
+12 %
 
 2CoCO3 · 3Co(OH)2 · H2O
 
@@ -18357,15 +18517,14 @@ Denominazione chimica
 
 1
 
-E4
+E5
 
 134
 
 Categoria
 
-N.
-d’identifi
-cazione
+Numero
+d’identificazione
 
 Agricoltura
 
@@ -18376,175 +18535,8 @@ b
 Gruppo
 funzionale
 
-Rame – Cu
-
-4
-
-Elemento
-
-Acetato di rame (II),
-monoidrato
-Carbonato basico di rame
-(II), monoidrato
-Cloruro rameico (II),
-diidrato
-Metionato di rame (II)
-Ossido rameico (II)
-Solfato rameico (II),
-monoidrato
-Solfato rameico (II),
-pentaidrato
-Chelato rameico di idrato
-di glicina
-
-5
-
-Additivo
-
-Cu (x)1-3 . nH2O
-(x = anione di glicina
-sintetica)
-
-CuSO4 · 5H2O
-
-Cu(C5H10NO2S)2
-CuO
-CuSO4 · H2O
-
-CuCl2 · 2H2O
-
-CuCO3 · Cu(OH)2 · H2O
-
-Cu(CH1COO)2 · H2O
-
-6
-
-Denominazione chimica
-
-Suini *
-– fino a 12 settimane 170
-(in totale)
-– altri suini 25 (in totale)
-Bovini **
-– alimenti per allattamento e altri alimenti
-completi destinati
-all’alimentazione di
-bovini prima
-dell’inizio della ruminazione 15 (in totale)
-– altri bovini 35
-(in totale)
-Ovini *** 15 (in totale)
-Pesci 25 (in totale)
-Crostacei 50 (in totale)
-Altre specie o categorie
-animali 25 (in totale)
-
-7
-
-Tenore massimo per kg
-di alimento completo con
-un’umidità del 12 %
-
-Le seguenti indicazioni
-devono comparire
-sull’etichetta e nella
-documentazione
-d’accompagnamento:
-* Alimenti composti per
-suini:
-obbligatoria la dichiarazione del Cu
-** Per i bovini dopo
-l’inizio della ruminazione:
-laddove il tenore di
-rame negli alimenti sia
-inferiore a 20 mg/kg:
-«il tenore di rame in
-questo alimento può
-provocare carenza di
-rame in bovini che si
-nutrono in pascoli con
-tenori elevati di molibdeno o di zolfo»
-*** Per gli ovini:
-laddove il tenore di
-rame negli alimenti sia
-superiore a 10 mg/kg:
-«il tenore di rame in
-questo alimento può
-provocare intossicazioni in talune razze
-ovine»
-
-8
-
-Altre disposizioni
-
-916.307.1
-
-2
-
-3
-
-1
-
-E5
-
-135
-
-Categoria
-
-N.
-d’identifi
-cazione
-
-b
-
-3
-
-Gruppo
-funzionale
-
-5
-
-Additivo
-
-Chelato di manganese
-di idrato di glicina
-
-Manganese – Carbonato manganoso (II)
-Mn
-Cloruro manganoso (II),
-tetraidrato
-Fosfato acido di manganese
-(II), triidrato
-Ossido manganoso (II)
-Ossido manganico (III)
-Solfato manganoso (II),
-tetraidrato
-Solfato manganoso (II),
-monoidrato
-Chelato di manganese
-di amminoacidi, idrato
-
-4
-
-Elemento
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
-–
-–
-
-MnSO4 · H2O
-Mn(x)1–3 · nH2O
-(x = anione di qualsiasi
-amminoacido derivato da
-proteine di soia idrolizzate)
-Peso molecolare non superiore
-a 1500
-Mn(x)1–3 · nH2O
-(x = anione di glicina
-sintetica)
-
-–
+Chelato rameico di idrato di
+glicina
 
 –
 –
@@ -18555,48 +18547,101 @@ Mn2O3
 MnSO4 · 4H2O
 
 –
-
 –
+–
+
+Pesci 100 (in totale)
+Altre specie 150 (in
+totale)
 
 8
 
 Altre disposizioni
 
-–
-
-Pesci 100 (in totale)
-Altre specie 150
-(in totale)
+completi destinati
+** Per i bovini dopo l’inizio
+all’alimentazione di
+della ruminazione:
+bovini prima
+laddove il tenore di rame
+dell’inizio della ruminegli alimenti sia inferiore
+nazione 15 (in totale)
+a 20 mg/kg: «il tenore di
+– altri bovini
+rame in questo alimento
+35 (in totale)
+può provocare carenza di
+rame in bovini che si
+Ovini*** 15 (in totale)
+nutrono in pascoli con
+Pesci 25 (in totale)
+tenori elevati di molibdeno o di zolfo»
+Crostacei 50 (in totale)
+*** Per gli ovini:
+Altre specie 25 (in
+laddove il tenore di rame
+totale)
+negli alimenti
+sia superiore a 10 mg/kg:
+«il tenore di rame in questo alimento può provocare intossicazioni in talune
+razze ovine»
 
 7
 
 Tenore massimo per kg
-di alimento completo con
-un’umidità del 12 %
+d’alimento
+completo con un’umidità del
+12 %
 
 MnHPO4 · 3H2O
 
+MnCO3
 MnCl2 · 4H2O
 
-MnCO3
+Cu(x)1–3 · nH2O
+(x = anione di aminoacidi da
+proteine di soia, idrolizzato,
+peso molecolare inferiore a
+1500)
+Cu (x)1–3 · nH2O
+(x = anione di glicina sintetica)
+
+CuSO4 · 5H2O
 
 6
 
+CuO
+CuSO4 · H2O
+
+5
+
 Denominazione chimica
 
+Ossido rameico (II)
+Solfato rameico (II),
+monoidrato
+Solfato rameico (II),
+pentaidrato
+Chelato rameico di aminoacidi, idrato
+
+Additivo
+
+Manganese – Carbonato manganoso (II)
+Mn
+Cloruro manganoso (II),
+tetraidrato
+Fosfato acido di
+manganese (II), triidrato
+Ossido manganoso (II)
+Ossido manganoso (III)
+Solfato manganoso (II),
+tetraidrato
+
+4
+
+Elemento
+
 916.307.1
-
-3
-
-3
-
-E6
-
-E7
-
-E8
-
-136
 
 2
 
@@ -18604,17 +18649,14 @@ E8
 
 1
 
+E6
+
+135
+
 Categoria
 
-N.
-d’identifi
-cazione
-
-Agricoltura
-
-b
-
-b
+Numero
+d’identificazione
 
 b
 
@@ -18623,31 +18665,42 @@ b
 Gruppo
 funzionale
 
-Selenio – Se
-
-Molibdeno –
-Mo
-
 Zinco – Zn
 
 4
 
 Elemento
 
-0,5 (in totale)
+Solfato di zinco,
+monoidrato
+Chelato di zinco di aminoacidi, idrato
 
-Na2MoO4 · 2H2O
-Na2SeO3
-Na2SeO4
+Lattato di zinco, triidrato
+Acetato di zinco, diidrato
+Carbonato di zinco
+Cloruro di zinco,
+monoidrato
+Ossido di zinco
+Solfato di zinco, eptaidrato
 
-Molibdato di ammonio
+Chelato di manganese
+di idrato di glicina
 
-Chelato di zinco di idrato
-di glicina
+Zn(x)1–3 · nH2O
+(x = anione di aminoacidi da
+proteina di soia
+idrolizzato,
+peso molecolare inferiore a
 
-Molibdato di sodio
-Selenito di sodio
-Selenato di sodio
+ZnSO4 · H2O
+
+ZnO
+ZnSO4 · 7H2O
+
+Zn(C3H5O3)2 · 3H2O
+Zn(CH3 . COO)2 · 2H2O
+ZnCO3
+ZnCl2 · H2O
 
 Animali da compagnia
 250 (in totale)
@@ -18657,62 +18710,9 @@ Alimenti per allattamento
 Altre specie 150
 (in totale)
 
-7
-
-Tenore massimo per kg
-di alimento completo con
-un’umidità del 12 %
-
-ZnSO4 · 7H2O
-ZnSO4 · H2O
-Zn (x)1–3 · nH2O
-x = anione di qualsiasi amminoacido derivato da proteine di
-soia idrolizzate)
-Peso molecolare non superiore
-a 1500
-Zn (x)1–3 · nH2O
-(x = anione di glicina
-sintetica)
-(NH4)6Mo7O24 · 4H2O
-2,5 (in totale)
-
-ZnO
-
-Zn(C3H5O3)2 · 3H2O
-Zn(CH3 . COO)2 · 2H2O
-ZnCO3
-ZnCl2 · H2O
-
-6
-
-Denominazione chimica
-
-Solfato di zinco, eptaidrato
-Solfato di zinco, monoidrato
-Chelato di zinco di
-amminoacidi, idrato
-
-Lattato di zinco, triidrato
-Acetato di zinco, diidrato
-Carbonato di zinco
-Cloruro di zinco,
-monoidrato
-Ossido di zinco
-
-5
-
-Additivo
-
-–
-–
 –
 
 –
-
-–
-
-–
-
 Tenore di piombo
 max. 600 mg/kg
 –
@@ -18722,9 +18722,49 @@ max. 600 mg/kg
 –
 –
 
+–
+
+–
+
+Mn(x)1–3 · nH2O
+(x = anione di aminoacidi da
+proteine di soia,
+idrolizzato,
+peso molecolare inferiore a
+1500)
+Mn (x)1–3 · nH2O
+(x = anione di glicina
+sintetica)
+
 8
 
+–
+
+7
+
+6
+
 Altre disposizioni
+
+MnSO4 · H2O
+
+Tenore massimo per kg
+d’alimento
+completo con un’umidità del
+12 %
+
+5
+
+Denominazione chimica
+
+Solfato manganoso (II),
+monoidrato
+Chelato di manganese di
+aminoacidi, idrato
+
+Additivo
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
 
@@ -18732,12 +18772,24 @@ Altre disposizioni
 
 3
 
+3
+
+3
+
+E7
+
+E8
+
 3b8.10
 (E 8.1)
 
 3b8.11
 
-137
+136
+
+b
+
+b
 
 b
 
@@ -18748,96 +18800,81 @@ b
 Gruppo
 funzionale
 
-Selenio – Se
+Selenio - Se
 
-Selenio – Se
+Selenio - Se
+
+Selenio - Se
+
+Molibdeno Mo
 
 4
 
 Elemento
 
-Alcosel 2000
-Selenometionina prodotta
-da Saccharomyces cerevisiae NCYC R397 (lievito
-al selenio inattivato)
+6
 
-Forma organica di selenio
-prodotto da Saccharomyces
-cerevisiae CNCM I-3060
-(Lievito al selenio inattivato)
+1500)
+Zn (x)1–3 · nH2O
+(x = anione di glicina
+sintetica)
+(NH4)6Mo7O24 · 4H2O
+Na2MoO4 · 2H2O
+Na2SeO3
+Na2SeO4
 
-5
+Denominazione chimica
 
-Additivo
+0,5 (in totale)
+
+2,5 (in totale)
+
+7
+
+Tenore massimo per kg
+d’alimento
+completo con un’umidità del
+12 %
 
 Selenio in forma organica,
+0,5 (in totale)
 principalmente selenometionina (63 %) e componenti al
 selenio di basso peso molecolare (34–36 %) con un tenore
 di 2000–2400 mg di Se/kg
 (97–99 % di selenio organico)
 Metodo analitico100:
-Spettrometria di assorbimento
+spettrometria di assorbimento
 atomico con fornetto di grafite
 Zeeman (AAS) oppure AAS
 ibrido
+Tutte le specie
+Alcosel 2000
 Caratterizzazione
-dell’additivo:
-selenio in forma organica,
-principalmente selenometionina (63 %) con un tenore di
-2000–2400 mg di Se/kg
-(97–99 % di selenio organico)
-Metodo analitico:
-Spettrometria di assorbimento
-atomico con fornetto di grafite
-Zeeman (AAS) oppure AAS
-ibrido
-
-6
-
-Denominazione chimica
-
-Tutte le specie 0,50
-(in totale)
-
-Omologazione provvisoria
-accordata in virtù
-dell’art. 7 cpv. 4 dell’O
-sugli alimenti per animali,
-fino al 31 luglio 2010.
-1. L’additivo deve essere
-aggiunto ad alimenti
-composti sotto forma di
-premiscela.
-2. Per la sicurezza degli
-utenti durante la manipolazione: dispositivi
-di protezione dell’apparato respiratorio, guanti
-e occhiali di sicurezza.
-
-8
-
-L’additivo deve essere
-aggiunto ad alimenti
-composti sotto forma di
-premiscela.
-Per la sicurezza degli
-utenti durante la manipolazione: dispositivi di
-protezione dell’apparato
-respiratorio, guanti e
-occhiali di sicurezza
-
 0,5 (in totale)
+Selenometionina prodotta da dell’additivo:
+selenio in forma organica,
+Saccharomyces cerevisiae
+principalmente selenometio-
 
-Altre disposizioni
+Forma organica di selenio
+prodotto da Saccharomyces
+cerevisiae CNCM I-3060
+(lievito al selenio inattivato)
 
-916.307.1
+Molibdato di ammonio
+Molibdato di sodio
+Selenito di sodio
+Selenato di sodio
 
-7
+Chelato di zinco di idrato di
+glicina
 
-Tenore massimo per kg
-di alimento completo con
-un’umidità del 12 %
+5
 
-Informazioni dettagliate sui metodi analitici sono disponibili al seguente indirizzo del laboratorio comunitario di riferimento: www.irmm.jrc.be/html/crlfaa/
+Additivo
+
+Informazioni dettagliate sui metodi analitici sono disponibili al seguente indirizzo del laboratorio comunitario di riferimento:
+http://www.irmm.jrc.be/crl-feed-additives
 
 2
 
@@ -18847,11 +18884,33 @@ Informazioni dettagliate sui metodi analitici sono disponibili al seguente indir
 
 Categoria
 
-N.
-d’identifi
-cazione
+Numero
+d’identificazione
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+Agricoltura
+
+1. L’additivo va aggiunto
+agli alimenti per animali
+sotto forma di premiscela.
+
+L’additivo va aggiunto agli
+alimenti per animali composti sotto forma di premiscela.
+Per la sicurezza degli utenti
+durante la manipolazione:
+dispositivi di protezione
+dell’apparato respiratorio,
+guanti e occhiali di sicurezza.
+
+–
+–
+
+–
+
+8
+
+Altre disposizioni
+
+916.307.1
 
 2
 
@@ -18861,15 +18920,12 @@ Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 3b8.12
 
-138
+137
 
 Categoria
 
-N.
-d’identifi
-cazione
-
-Agricoltura
+Numero
+d’identificazione
 
 b
 
@@ -18878,7 +18934,7 @@ b
 Gruppo
 funzionale
 
-Selenio – Se
+Selenio - Se
 
 4
 
@@ -18890,31 +18946,47 @@ Saccharomyces cerevisiae
 CNCM I-3399 (lievito al
 selenio inattivato)
 
+NCYC R397 (lievito al
+selenio inattivato)
+
 5
 
 Additivo
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+
 7
 
 Tenore massimo per kg
-di alimento completo con
-un’umidità del 12 %
+d’alimento
+completo con un’umidità del
+12 %
 
 Caratterizzazione
-Tutte le specie 0,50
-dell’additivo:
-(in totale)
-Selenio in forma organica,
-principalmente selenometionina (63 %) con un tenore di
-2000–2400 mg di Se/kg
-(97–99 % di selenio organico)
-Caratterizzazione del principio
-attivo:
-Selenometionina prodotta da
+Tutte le specie
+dell’additivo: selenio in forma 0,5 (in totale)
+organica, principalmente
+selenometionina (63 %) con
+un tenore di 2000–
+2400 mg di Se/kg (97–99 % di
+selenio organico)
+Caratterizzazione
+del principio attivo:
+selenometionina prodotta da
 Saccharomyces cerevisiae
 CNCM I-3399 (lievito al
 selenio inattivato)
 Metodo analitico:
-Spettrometria di assorbimento
+spettrometria di assorbimento
+atomico con fornetto di grafite
+Zeeman (AAS) oppure AAS
+ibrido
+
+nina (63 %) con un tenore di
+2000–2400 mg di Se/kg
+(97–99 % di selenio organico)
+Metodo analitico:
+spettrometria di assorbimento
 atomico con fornetto di grafite
 Zeeman (AAS) oppure AAS
 ibrido
@@ -18923,20 +18995,18 @@ ibrido
 
 Denominazione chimica
 
-Omologazione provvisoria
-accordata in virtù
-dell’art. 7 cpv. 4 dell’O
-sugli alimenti per animali,
-fino al 31 luglio 2010.
-1. L’additivo deve essere
-aggiunto ad alimenti
-composti sotto forma di
-premiscela.
+1. L’additivo va aggiunto
+agli alimenti per animali
+sotto forma di premiscela.
 2. Per la sicurezza degli
-utenti durante la manipolazione: dispositivi
-di protezione
-dell’apparato respiratorio, guanti e occhiali di
-sicurezza.
+utenti durante la manipolazione: dispositivi di protezione dell’apparato
+respiratorio, guanti e
+occhiali di sicurezza.
+
+2. Per la sicurezza degli
+utenti durante la manipolazione: dispositivi di protezione dell’apparato
+respiratorio, guanti e
+occhiali di sicurezza.
 
 8
 
@@ -18958,7 +19028,7 @@ Altre disposizioni
 
 3.1.5
 
-139
+138
 
 2
 
@@ -19021,16 +19091,15 @@ Gruppo funzionale c: aminoacidi, loro sali e analoghi
 
 Categoria 3: additivi nutrizionali
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
-Acqua
-DLmetionina
-
-Acqua
-DLmetionina
+Agricoltura
 
 DL-metionina
 Sodio
+
+Acqua
+DLmetionina
+Acqua
+DLmetionina
 
 DL-metionina
 Zinco
@@ -19065,7 +19134,6 @@ DLmetionina
 
 Indicazioni
 obbligatorie
-
 9
 
 Osservazioni
@@ -19078,7 +19146,7 @@ Osservazioni
 
 3.1.7
 
-140
+139
 
 2
 
@@ -19089,8 +19157,6 @@ Osservazioni
 Categoria
 
 N.
-
-Agricoltura
 
 c
 
@@ -19127,27 +19193,14 @@ CH3-S-(CH2)2-CH(OH)COOH
 
 Descrizione
 
-Acqua
-Acido
-monomero
-
-Acqua
-Acido
-completo
-Acido
-monomero
-
-6
-
-Indicazioni
-obbligatorie
-7
-
-Indicazioni
-facoltative
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 Acido monomero
 Calcio
+
+Acqua
+Acido
+monomero
 
 min. 12 %
 
@@ -19185,22 +19238,38 @@ nell’alimento
 
 min. 85 %
 
+Osservazioni
+
 8
 
-Osservazioni
+7
+
+Esigenze riguardanti la composizione
+(nella sostanza originale)
 
 Acido
 completo
 Acido monomero
 
-Esigenze riguardanti la composizione
-(nella sostanza originale)
+6
+
+Indicazioni
+facoltative
+
+Acqua
+Acido
+completo
+Acido
+monomero
+
+Indicazioni
+obbligatorie
 
 916.307.1
 
 3.1.8
 
-141
+140
 
 c
 
@@ -19223,6 +19292,8 @@ Categoria
 
 N.
 
+Agricoltura
+
 Estere isopropilico
 dell’analogo
 idrossilato della
@@ -19239,8 +19310,6 @@ CH3-S(CH2)2-CH(OH)-COOCH-(CH3)2
 
 Descrizione
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
 6
 
 Indicazioni
@@ -19250,18 +19319,9 @@ obbligatorie
 Indicazioni
 facoltative
 
-Esteri monomeri101
-Tenore in
-acqua
-
-8
-
 max. 1 %
 
-min. 90 %
-
-Esigenze riguardanti la composizione
-(nella sostanza originale)
+9
 
 Indicazione da
 aggiungere
@@ -19285,9 +19345,18 @@ della metionina
 (HMBi) nel
 mangime
 
-9
+min. 90 %
+
+8
 
 Osservazioni
+
+Esteri monomeri101
+Tenore in
+acqua
+
+Esigenze riguardanti la composizione
+(nella sostanza originale)
 
 916.307.1
 
@@ -19311,13 +19380,11 @@ Osservazioni
 
 3.2.4
 
-142
+141
 
 Categoria
 
 N.
-
-Agricoltura
 
 c
 
@@ -19372,14 +19439,33 @@ NH2-(CH2)4-CH(NH2)COOH · HCI
 
 Descrizione
 
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+
+Acqua
+L-lisina
+
 Acqua
 L-lisina
 
-L-lisina
-
+Acqua
 L-lisina
 
 Acqua
+L-lisina
+
+6
+
+Indicazioni
+obbligatorie
+7
+
+Indicazioni
+facoltative
+
+L-lisina
+
+L-lisina
+
 L-lisina
 
 L-lisina
@@ -19396,24 +19482,6 @@ min. 98 %
 
 Esigenze riguardanti la composizione
 (nella sostanza originale)
-
-L-lisina
-
-7
-
-Indicazioni
-facoltative
-
-Acqua
-L-lisina
-
-Acqua
-L-lisina
-
-6
-
-Indicazioni
-obbligatorie
 9
 
 Osservazioni
@@ -19436,11 +19504,13 @@ Osservazioni
 
 3.4.1
 
-143
+142
 
 Categoria
 
 N.
+
+Agricoltura
 
 c
 
@@ -19486,16 +19556,12 @@ NH2
 
 Descrizione
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
-L-treonina
-
 L-triptofano
 
 Acqua
-L-treonina
-Acqua
 Ltriptofano
+
+L-lisina
 
 8
 
@@ -19508,12 +19574,15 @@ min. 40 %
 Esigenze riguardanti la composizione
 (nella sostanza originale)
 
-L-lisina
+L-treonina
 
 7
 
 Indicazioni
 facoltative
+
+Acqua
+L-treonina
 
 Acqua
 L-lisina
@@ -19536,7 +19605,7 @@ Osservazioni
 
 3.5.1
 
-144
+143
 
 Categoria
 
@@ -19563,14 +19632,14 @@ Gruppo funzionale d: urea e suoi derivati
 
 Categoria 3: additivi nutrizionali
 
-Agricoltura
-
 Urea, tecnicamente pura
 CO(NH2)2
 
 5
 
 Descrizione
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 Azoto
 
@@ -19627,11 +19696,13 @@ Osservazioni
 
 3.5.2
 
-145
+144
 
 Categoria
 
 N.
+
+Agricoltura
 
 d
 
@@ -19656,8 +19727,6 @@ Biureto tecnicamente puro
 5
 
 Descrizione
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 Azoto
 
@@ -19714,13 +19783,11 @@ Osservazioni
 
 3.5.3
 
-146
+145
 
 Categoria
 
 N.
-
-Agricoltura
 
 d
 
@@ -19743,6 +19810,8 @@ rumine funzionante
 4
 
 Additivo
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 Azoto
 Fosforo
@@ -19800,11 +19869,13 @@ composizione
 
 3.5.4
 
-147
+146
 
 Categoria
 
 N.
+
+Agricoltura
 
 d
 
@@ -19831,8 +19902,6 @@ Isobutilene diureico, tecnicamente puro
 5
 
 Descrizione
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 Azoto
 
@@ -19883,7 +19952,7 @@ Osservazioni
 
 916.307.1
 
-148
+147
 
 102
 
@@ -19903,7 +19972,7 @@ Gruppo funzionale a: promotori della digestione (enzimi e miscela di enzimi)
 
 Categoria 4: additivi zootecnici102
 
-Agricoltura
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
 
@@ -19922,7 +19991,7 @@ Lievito, estratto
 
 21.3
 
-149
+148
 
 Nella materia secca.
 
@@ -19959,7 +20028,7 @@ Descrizione
 Parte 2: Determinati prodotti
 1. Prodotti proteici derivanti da microorganismi
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+Agricoltura
 
 Acqua
 Proteine
@@ -19980,31 +20049,17 @@ Grassi grezzi
 Indicazioni
 obbligatorie
 
-max. 10 %
-
-7
-
-Dichiarazione sull’etichetta o
-dell’imballaggio del prodotto:
-– modo d’utilizzazione
-– menzione «non inalare»
-Dichiarazione sull’etichetta o
-dell’imballaggio di alimenti
-composti:
-– asso d’incorporazione del
-prodotto nell’alimento
-
-min. 68 %
-min. 50
-
-6
-
-Osservazioni
-
 Proteine
 grezze103
 Indice di
 riflessione
+
+6
+
+max. 10 %
+
+min. 68 %
+min. 50
 
 Esigenze riguardanti la
 composizione
@@ -20025,6 +20080,20 @@ grezza
 Indicazioni
 facoltative
 
+Dichiarazione sull’etichetta o
+dell’imballaggio del prodotto:
+– modo d’utilizzazione
+– menzione «non inalare»
+Dichiarazione sull’etichetta o
+dell’imballaggio di alimenti
+composti:
+– asso d’incorporazione del
+prodotto nell’alimento
+
+7
+
+Osservazioni
+
 916.307.1
 
 2
@@ -20043,15 +20112,13 @@ Lievito Torula
 
 21.4
 
-150
+149
 
 21.5
 
 Denominazione
 
 N.
-
-Agricoltura
 
 I lieviti Torula (Candida) derivano
 dall’azione di lieviti su diversi sottoprodotti contenenti zucchero, dopodiché vengono uccisi
@@ -20067,11 +20134,6 @@ Ceneri grezze
 Proteine
 grezze
 
-3
-
-Indicazioni
-obbligatorie
-
 Micelio in forma di sottoprodotto della
 produzione di penicillina con Penicillium chrysogenum ceppo ATCD
 48271 che è stato fermentato con
@@ -20080,7 +20142,14 @@ collinoides, L. plantarum, L. sake,
 Streptococcus lactis per inattivare la
 penicillina, quindi scaldato
 
+Indicazioni
+obbligatorie
+
+3
+
 Descrizione
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 Ceneri grezze
 Grassi grezzi
@@ -20134,7 +20203,7 @@ glutaminico)
 
 22.1
 
-151
+150
 
 Denominazione
 
@@ -20164,7 +20233,7 @@ facoltative
 
 2. Composti azotati non proteici ad eccezione dell’urea e suoi derivati
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+Agricoltura
 
 Proteine
 grezze
@@ -20207,7 +20276,7 @@ di L-lisina)
 
 22.2
 
-152
+151
 
 104
 
@@ -20218,8 +20287,6 @@ Nella materia secca.
 Denominazione
 
 N.
-
-Agricoltura
 
 Ceneri grezze
 Proteine
@@ -20249,6 +20316,9 @@ e i loro prodotti idrolisati con Crynebacterium melassecola
 3
 
 Descrizione
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+
 5
 
 Indicazioni
@@ -20300,7 +20370,7 @@ ammonio)
 
 22.4
 
-153
+152
 
 105
 
@@ -20312,18 +20382,42 @@ Denominazione
 
 N.
 
+Agricoltura
+
+Acetato
+min. 55 %
+ammonico
+
+max. 12 %
+min. 71 %
+
 Acqua
 Azoto
-
-Ceneri grezze
-Proteine
-grezze
 
 Prodotto composto da una soluzione
 acquosa di acetato di ammonio
 CH3COONH4
 
+6
+
+Acqua
+Proteine
+grezze105
+
+5
+
+Ceneri grezze
+Proteine
+grezze
+
+Esigenze riguardanti la
+composizione
+(nella sostanza originale)
+
 4
+
+Indicazioni
+facoltative
 
 3
 
@@ -20337,30 +20431,6 @@ melassa, amidacei e i loro prodotti
 idrolisati con Brevibacterium lactofermentum
 
 Descrizione
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
-5
-
-Indicazioni
-facoltative
-
-max. 12 %
-min. 71 %
-
-min. 55 %
-Acetato
-ammonico
-
-Acqua
-Proteine
-grezze105
-
-6
-
-Esigenze riguardanti la
-composizione
-(nella sostanza originale)
 
 Dichiarazione sull’etichetta o
 sull’imballaggio di alimenti
@@ -20400,7 +20470,7 @@ ammonio)
 
 22.6
 
-154
+153
 
 22.7
 
@@ -20408,49 +20478,19 @@ Denominazione
 
 N.
 
-Agricoltura
-
-Solfato di
-ammonio
+Acqua
+Proteine
+grezze
 
 Acqua
+Ceneri grezze
 Proteine
 grezze
 
 Soluzione acquosa di solfato di ammonio
 (NH4)2SO4
 
-6
-
-Proteine
-grezze
-
-5
-
-Acqua
-Ceneri grezze
-Proteine
-grezze
-"
-
-"
-
-min. 35 %
-
-7
-
-Osservazioni
-
-min. 44 %
-
-Esigenze riguardanti la
-composizione
-(nella sostanza originale)
-
 4
-
-Indicazioni
-facoltative
 
 Lattato di ammonio dalla fermentazione del siero del latte con Lactobacillus
 bulgaricus
@@ -20463,9 +20503,40 @@ obbligatorie
 
 Descrizione
 
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+
+5
+
+Indicazioni
+facoltative
+
+Solfato di
+ammonio
+
+Proteine
+grezze
+
+6
+
+min. 35 %
+
+min. 44 %
+
+Esigenze riguardanti la
+composizione
+(nella sostanza originale)
+
+"
+
+"
+
+7
+
+Osservazioni
+
 916.307.1
 
-155
+154
 
 denaturanti: sostanze che, se utilizzate per la fabbricazione di alimenti trasformati per animali, consentono di individuare l’origine delle
 materie prime per derrate alimentari o alimenti per animali.
@@ -20524,7 +20595,7 @@ a)
 Parte 3
 Nomenclatura dei gruppi di additivi
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+Agricoltura
 
 aromatizzanti: sostanze la cui aggiunta a un alimento per animali ne aumenta l’aroma o l’appetibilità.
 
@@ -20555,7 +20626,7 @@ c)
 
 d)
 
-156
+155
 
 promotori della digestione: sostanze che, se somministrate agli animali, aumentano la digeribilità della loro dieta agendo su determinate
 materie prime di alimenti per animali;
@@ -20581,14 +20652,14 @@ a)
 
 2. Della categoria «additivi organolettici» fanno parte i seguenti gruppi funzionali:
 
-Agricoltura
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 Allegato 3106
 (art. 14)
 
 916.307.1
 
-157
+156
 
 106
 107
@@ -20602,12 +20673,11 @@ un elenco degli usi previsti per gli alimenti per animali destinati a particolar
 
 Lista degli scopi nutrizionali speciali omologati (lista degli alimenti dietetici)
 
+Agricoltura
+
 Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
-
 Allegato 4108
 (art. 18 e 28)
 
@@ -20667,14 +20737,14 @@ forma di foraggio né somministrati agli animali:
 
 108
 
-158
-
 Nuovo testo giusta il n. II dell'O del DFE del 2 nov. 2006. Aggiornato dal n. II dell’O
 del DFE del 1° mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2853).
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+157
 
 916.307.1
+
+Agricoltura
 
 a.
 
@@ -20733,12 +20803,11 @@ l.
 
 canapa o sottoprodotti, qualunque sia la forma o il tipo.
 
-159
+158
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
-
 Allegato 5109
 (art. 5)
 
@@ -20772,16 +20841,16 @@ Presentazione delle analisi
 I.
 109
 
-160
-
 Microrganismo, terreno di coltura e processo di fabbricazione, caratteristiche
 del prodotto, presentazione e condizioni d’impiego, metodi di controllo.
 Nuovo testo giusta il n. II dell’O del DFE del 1° mag. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2853).
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+159
 
 916.307.1
+
+Agricoltura
 
 II.
 
@@ -20862,11 +20931,12 @@ aminoacidi totali e liberi e delle basi puriniche e pirimidiniche.
 3.2.3
 
 Composizione qualitativa e quantitativa dei lipidi totali: acidi grassi, sostanze insaponificabili, pigmenti liposolubili, fosfolipidi.
-161
+
+160
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
 
 3.2.4
 
@@ -20940,13 +21010,11 @@ Analisi sugli animali di laboratorio in confronto con proteine di riferimento.
 
 Analisi sulle specie bersaglio
 Le analisi indicate qui di seguito dovranno essere effettuate su ciascuna
-specie bersaglio, in confronto con un gruppo di animali di controllo alimen-
-
-162
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+specie bersaglio, in confronto con un gruppo di animali di controllo alimen161
 
 916.307.1
+
+Agricoltura
 
 tati, nelle medesime condizioni di equilibrio nutrizionale, con una razione
 tradizionale contenente quantità equivalenti di azoto proteico: per i ruminanti, quantità equivalenti di azoto totale.
@@ -21014,11 +21082,11 @@ Le analisi indicate nel presente capitolo sono destinate a valutare la sicurezza
 d’impiego del prodotto per le specie bersaglio, nonché i rischi, diretti e indiretti, che
 tale impiego potrebbe comportare per l’uomo e per l’ambiente. Gli studi tossicologi-
 
-163
+162
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
 
 ci richiesti a questo fine dipenderanno dalla natura del prodotto, dalle specie animali
 interessate e dal metabolismo del prodotto nell’animale di laboratorio.
@@ -21076,13 +21144,12 @@ azoto proteico. Gli effetti tossici osservati dovranno essere oggetto di studi
 attuati allo scopo di chiarirne le cause ed i meccanismi ed a verificare, in
 particolare, se essi non derivino da uno squilibrio nutrizionale o da un iperdosaggio del prodotto in esame.
 
-164
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
-2.3.1
+163
 
 916.307.1
+2.3.1
+
+Agricoltura
 
 Tossicità a breve termine (almeno 90 giorni)
 In linea generale, queste analisi dovranno essere effettuate su due specie
@@ -21124,12 +21191,13 @@ compresa la teratogenesi. Particolare attenzione dovrà essere accordata alla
 fecondità, alla fertilità ed all’osservazione delle figliate nel corso della loro
 evoluzione dopo la nascita. Potrà essere fornito qualsiasi metodo scientificamente giustificabile e atto a fornire i risultati misurabili (per esempio tossicità di <relais>).
 
-165
+164
 
-916.307.1
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+
 2.5
 
-Agricoltura
+916.307.1
 
 Condizioni sperimentali delle prove sugli animali di laboratorio
 Fornire una descrizione dettagliata delle prove effettuate precisando:
@@ -21181,11 +21249,12 @@ e prevenire i rischi potenziali derivanti dalla sua manipolazione, potranno esse
 richiesti dati concernenti i fenomeni di allergia, di irritazione della cute e della
 mucosa oculare, respiratoria e digestiva.
 
-166
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+165
 
 916.307.1
+
+Agricoltura
+
 Allegato 6110
 (art. 12)
 
@@ -21237,14 +21306,14 @@ direttamente e/o per escrezione da parte degli animali.
 
 In generale devono essere forniti studi per stabilire l’identità, le condizioni di impiego, le proprietà fisicochimiche, i metodi di determinazione e l’efficacia dell’ad110
 
+166
+
 Nuovo testo giusta il n. II dell’O del DFE del 1° mag. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2853).
 
-167
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
 
 ditivo, come pure il suo destino metabolico e i suoi residui, nonché gli effetti fisiologici e tossicologici sulle specie bersaglio. Quando l’additivo è destinato ad una
 categoria di animali che appartiene ad una specie determinata, gli studi sull’efficacia
@@ -21283,13 +21352,12 @@ dell’additivo negli animali bersaglio da cui vengono ricavati prodotti aliment
 nelle specie di laboratorio utilizzate per le prove di tossicità:
 a.
 
-168
-
 Garantire la disponibilità di dati sufficienti sulla tossicità dell’additivo progenitore e degli eventuali metabolici prodotti nella specie bersaglio cui il
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+167
 
 916.307.1
+
+Agricoltura
 
 consumatore potrebbe essere esposto. A tal fine è importante un confronto
 tra il destino metabolico dell’additivo nelle specie animali bersaglio e in
@@ -21361,11 +21429,12 @@ Abstracts Service Number).
 Formula di struttura, formula molecolare e peso molecolare.
 Se i principi attivi sono prodotti di fermentazione, indicare origine microbica
 (denominazione e sede della raccolta delle colture riconosciuta quale autorità
-169
+
+168
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
 
 internazionale di deposito possibilmente nell’Unione europea presso la quale
 il ceppo è depositato, numero di deposito del ceppo, nonché tutte le pertinenti caratteristiche morfologiche, fisiologiche, genetiche e molecolari
@@ -21432,11 +21501,11 @@ Devono essere individuati e motivati gli effetti attribuiti a ciascun additivo.
 Utilizzo tecnologico proposto nella produzione di alimenti per animali o, se
 del caso, nelle materie prime.
 
-170
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+169
 
 916.307.1
+
+Agricoltura
 
 2.4.3
 
@@ -21501,11 +21570,11 @@ Government Chemist, Teddington, UK, 1996.
 velocità di deplezione a livello MRL della concentrazione del residuo totale nel tessuto
 bersaglio.
 
-171
+170
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
 
 riferimento. Nel mettere a punto i metodi, occorre tener conto del fatto che i relativi limiti di quantificazione devono essere inferiori agli MRL. Deve essere
 inoltre considerato se essi siano idonei per le analisi ordinarie.
@@ -21545,12 +21614,11 @@ fini della valutazione statistica.
 Non viene raccomandato un unico modello; è prevista la flessibilità per
 lasciare spazio alla libertà scientifica nella progettazione ed esecuzione degli
 studi. Il modello sperimentale utilizzato deve essere motivato sulla base
-
-172
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+171
 
 916.307.1
+
+Agricoltura
 
 delle caratteristiche addotte per l’utilizzo dell’additivo e comportare
 un’adeguata potenza statistica.
@@ -21596,11 +21664,11 @@ parentesi dalla denominazione in latino o linneana), razza, età, sesso, procedu
 3.2.3.3 Numero dei gruppi sperimentali e dei gruppi di controllo, numero di animali
 in ciascun gruppo. Il numero degli animali coinvolti nelle sperimentazioni
 deve consentire l’analisi statistica. Dovrebbero essere indicati i metodi di
-173
+172
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
 
 valutazione statistica utilizzati. Devono essere fornite almeno tre sperimentazioni confrontabili indipendenti con livello di probabilità pari a p<0,05 per
 ciascuna categoria di animali interessata per dimostrare l’effetto indicato.
@@ -21644,13 +21712,13 @@ Se l’additivo è destinato a modificare alcune caratteristiche delle deiezioni
 animali (ad esempio azoto, fosforo, odore, volume), sono necessari studi che
 dimostrino tali proprietà.
 
-174
+173
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+916.307.1
 
 4.
 
-916.307.1
+Agricoltura
 
 Sezione IV:
 Studi relativi alla sicurezza d’impiego dell’additivo
@@ -21715,9 +21783,10 @@ dei principali escreti provenienti dall’additivo, al fine di definire l’ambi
 necessari per la valutazione del rischio di effetti sfavorevoli sull’ambiente o di
 persistenza nell’ambiente (cfr. paragrafo 4.5).
 
-175
+174
 
-916.307.1
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+
 4.1
 
 Studi sulle specie bersaglio
@@ -21726,7 +21795,7 @@ Studi sulle specie bersaglio
 
 Test di tolleranza nelle specie/categorie di animali bersaglio
 
-Agricoltura
+916.307.1
 
 L’obiettivo è quello di determinare un margine di sicurezza (cioè un margine
 tra il dosaggio massimo proposto negli alimenti per animali e il livello
@@ -21759,13 +21828,12 @@ digerente (ad esempio enterobacteriaceae, enterococchi e clostridia):
 – sul riassorbimento o sull’escrezione di microrganismi zoonotici pertinenti, ad esempio Salmonella spp, Campylobacter spp.
 4.1.2.5 Nel caso in cui il principio attivo presenti un’azione antimicrobica, dovrebbero essere forniti studi sul campo per il monitoraggio della resistenza batterica all’additivo.
 
-176
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
-4.1.3
+175
 
 916.307.1
+4.1.3
+
+Agricoltura
 
 Studi del metabolismo e dei residui
 
@@ -21802,13 +21870,13 @@ con traccianti isotopici o metodi alternativi pertinenti.
 – identificazione di quei residui (composto progenitore, metaboliti, prodotti di degradazione, residui legati113) che rappresentano oltre il 10 %
 113
 
+176
+
 I residui legati corrispondono a quella frazione di residuo nei tessuti che non può essere
 estratta mediante mezzi fisicochimici o biologici. Derivano dal legame covalente di un
 metabolita del composto con macromolecole cellulari.
 
-177
-
-916.307.1
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 –
 
@@ -21818,7 +21886,7 @@ metabolita del composto con macromolecole cellulari.
 
 4.2
 
-Agricoltura
+916.307.1
 
 del residuo totale (salvo qualora un metabolita secondario sembri rappresentare una preoccupazione d’ordine tossicologico) nei tessuti e nei
 prodotti commestibili (latte, uova) in condizioni di equilibrio metabolico, ovvero dopo la somministrazione di diverse dosi della sostanza
@@ -21865,13 +21933,12 @@ rendimento in una fase finale della lattazione);
 – 10 uova per ogni punto temporale, nel caso delle specie ovaiole;
 – 10 pesci per tempo di campionamento.
 
-178
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
-4.2.1
+177
 
 916.307.1
+4.2.1
+
+Agricoltura
 
 Tossicità acuta
 Studi della tossicità orale acuta dovrebbero essere condotti almeno in due
@@ -21920,11 +21987,11 @@ previsto il consumo da parte dell’uomo, sono sufficienti studi sulla specie
 bersaglio: al fine di ottenere la risposta alla dose, il principio attivo deve
 essere somministrato almeno a tre livelli oltre che al gruppo di controllo.
 
-179
+178
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
 
 La dose massima dovrebbe di norma produrre segni di effetti nocivi. Il
 dosaggio minimo non dovrebbe produrre alcun segno di tossicità.
@@ -21976,12 +22043,11 @@ Biodisponibilità dei residui
 La valutazione del rischio per i consumatori connesso a determinati residui
 contenuti nei prodotti di origine animale, ovvero legato ai residui legati, può
 tener conto di un ulteriore fattore di sicurezza basato sulla determinazione
-
-180
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+179
 
 916.307.1
+
+Agricoltura
 
 della loro biodisponibilità mediante l’utilizzo di idonei animali di laboratorio
 e appropriati metodi riconosciuti.
@@ -22007,9 +22073,11 @@ internazionale, possono risultare più opportuni gli effetti su ceppi batterici
 selezionati e sensibili dell’intestino umano.
 
 4.3
-4.3.1
 
 Valutazione della sicurezza per il consumatore umano
+
+4.3.1
+
 Proposta di una dose giornaliera accettabile (DGA) per l’additivo
 Laddove opportuno, dovrebbe essere proposta una DGA.
 La DGA (espressa come milligrammi di additivo o materiale ad esso connesso per persona al giorno) si ottiene dividendo il NOEL (dose senza
@@ -22027,11 +22095,12 @@ dell’effetto medesimo;
 – eventuali effetti noti dei componenti del residuo.
 Nel calcolo della DGA viene di solito utilizzato un fattore di sicurezza pari
 almeno a 100 (cioè un fattore 10 per tener conto della possibile variazione
-181
+
+180
 
 916.307.1
 
-Agricoltura
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 tra le specie ed un ulteriore fattore 10 per tener conto di possibili risposte
 diverse tra esseri umani). Qualora siano disponibili i dati sul principio attivo
@@ -22095,11 +22164,11 @@ Muscolo e pelle nelle proporzioni naturali.
 ** Per i maiali 50 g di grasso e pelle nelle proporzioni naturali.
 *** Grasso e pelle nelle proporzioni naturali.
 
-182
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+181
 
 916.307.1
+
+Agricoltura
 
 I singoli MRL nei diversi tessuti dovrebbero riflettere la cinetica della deplezione dei residui nei tessuti delle specie animali nei quali si intende utilizzare la sostanza in questione. Occorre un metodo analitico con un limite di
 quantificazione inferiore all’MRL (cfr. sezione II, punto 2.5.3).
@@ -22133,16 +22202,16 @@ per consentire un abbassamento dei livelli dei residui al di sotto degli MRL
 
 116
 
+182
+
 Calcolo proposto: [500 g di carne (composti da 300 g di muscolo, 100 g di fegato, 50 g di
 rene, 50 g di grasso) oppure 500 g di pollame (composti da 300 g di muscolo, 100 g di
 fegato, 10 g di rene, 90 g di grasso) oppure 300 g di pesce] + 1500 g di latte + 100 g di
 uova.
 
-183
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
 
 Per determinare un periodo di sospensione, può essere individuato un determinato tessuto commestibile sostitutivo di altri, al quale viene spesso dato il
 nome di tessuto bersaglio.
@@ -22180,13 +22249,12 @@ I dati sulla tossicità elaborati per soddisfare i requisiti di sicurezza (compr
 le prove di tossicità a dosi ripetute, mutagenicità, cancerogenicità e riproduzione) dovrebbero essere utilizzati per valutare altri aspetti della sicurezza
 dei lavoratori. Nel far ciò, occorre ricordare che le vie più probabili di esposizione sono rappresentate dalla contaminazione della cute e/o dall’inalazione dell’additivo.
 
-184
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
-4.4.2
+183
 
 916.307.1
+4.4.2
+
+Agricoltura
 
 Valutazione dell’esposizione
 Dovrebbero essere fornite informazioni su come l’utilizzo dell’additivo
@@ -22231,19 +22299,20 @@ La finalità della fase I della valutazione è quella di determinare la probabil
 di un effetto significativo dell’additivo o dei suoi metaboliti sull’ambiente,
 principalmente sulla base di dati già raccolti per altri scopi.
 
-185
-
-916.307.1
-Rischio ambientale derivante dagli additivi degli alimenti per animali
-Albero decisionale, fase I
-
-186
-
-Agricoltura
+184
 
 Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
+
+Rischio ambientale derivante dagli additivi degli alimenti per animali
+Albero decisionale, fase I
+
+185
+
+916.307.1
+
+Agricoltura
 
 Una dispensa dall’obbligo della fase II della valutazione può essere accordata sulla base di uno dei due criteri seguenti:
 a. la natura chimica e l’effetto biologico dell’additivo nonché il suo utilizzo indicano che il suo impatto sarà trascurabile: ciò nel caso in cui
@@ -22286,11 +22355,11 @@ Dovrebbero essere valutati il rischio di bioaccumulazione dell’additivo e dei
 suoi principali metabolici nonché la sua influenza sul margine di sicurezza
 previsto. La bioaccumulazione non viene ritenuta potenzialmente significativa qualora ad esempio il Kow (coefficiente di distribuzione) sia inferiore a
 
-187
+186
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
 
 3. Di norma occorreranno opportuni studi della fase II B se non sarà possibile determinare tali margini di sicurezza.
 4.5.2.1 Fase II A
@@ -22322,18 +22391,18 @@ b. Successivamente devono essere determinati i livelli responsabili di gravi eff
 dei comparti ambientali interessati (suolo, acqua). Tali prove dovrebbero essere condotte secondo le linee direttrici dell’OCSE117 oppure
 117
 
-188
-
 OECD Guidelines for Testing of Chemicals (Linee direttrici dell’OCSE per le prove di
 prodotti chimici).
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+187
+
+916.307.1
 
 c.
 
 d.
 
-916.307.1
+Agricoltura
 
 secondo analoghe linee direttrici già consolidate. Prove idonee per
 l’ambiente terrestre comprendono: tossicità per i lombrichi (concentrazione letale nel 50 % dei casi, CL50), fitotossicità (concentrazione efficace nel 50 % dei casi, CE50) nelle piante terrestri, effetti sui microrganismi del terreno (ad esempio CE50 per gli effetti sulla metanogenesi e
@@ -22367,13 +22436,13 @@ La valutazione dell’impatto sul comparto terrestre può comprendere:
 – uno studio degli effetti subletali sui lombrichi, ulteriori studi
 dell’impatto sulla microflora del terreno, prove di fitotossicità su una
 serie di specie vegetali economicamente importanti, studi sugli invertebrati presenti nei pascoli, inclusi gli insetti, e sugli uccelli selvatici;
-189
+188
 
-916.307.1
-
-Agricoltura
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 –
+
+916.307.1
 
 NB: Può non occorrere una distinta valutazione della tossicità sui
 mammiferi in quanto questo aspetto verrà probabilmente affrontato
@@ -22445,13 +22514,12 @@ Composizione qualitativa e quantitativa dei principi attivi e delle impurità e
 delle sostanze tossiche ad essi associate, conferma dell’assenza di organismi
 di produzione.
 
-190
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
-5.2.4
+189
 
 916.307.1
+5.2.4
+
+Agricoltura
 
 Proprietà pertinenti
 Proprietà fisiche delle sostanze chimicamente specificate: costante di dissociazione, pKa, proprietà elettrostatiche, punto di fusione, punto di ebollizione, densità, pressione di vapore, solubilità in acqua e in solventi organici,
@@ -22524,11 +22592,11 @@ Per gli additivi zootecnici diversi da quelli elencati al punto 5.5.1 dovrebbero
 di mangime, sul peso corporeo, sull’assimilazione degli alimenti, sulla qualità e sulla resa del prodotto, nonché su qualsiasi altro parametro che abbia
 un’influenza positiva sull’animale, sull’ambiente, sul produttore o sul consumatore.
 
-191
+190
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
 
 5.5.3
 
@@ -22620,11 +22688,11 @@ Stabilità dell’additivo
 
 Stabilità durante la preparazione delle premiscele e degli alimenti per animali
 
-192
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+191
 
 916.307.1
+
+Agricoltura
 
 3.3.
 
@@ -22708,12 +22776,13 @@ Deve essere confermato che la monografia ed il fascicolo sulla sicurezza
 siano stati adattati in modo da comprendere tutte le nuove informazioni concernenti l’additivo oppure quelle ora richieste a seguito delle modifiche previste dalle presenti linee direttrici.
 Devono essere fornite informazioni anche sulla situazione dell’autorizzazione in tutto il mondo e sul volume delle vendite.
 
-193
+192
 
-916.307.1
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+
 2.
 
-Agricoltura
+916.307.1
 
 Identità del principio attivo e dell’additivo
 Dovrebbero essere fornite prove che indichino che la composizione, la
@@ -22759,20 +22828,21 @@ incidenza di effetti noti) che abbiano interessato animali bersaglio, operatori 
 comprendere la natura dell’effetto, il numero dei soggetti/organismi
 colpiti, l’esito, le condizioni di utilizzo e una valutazione della causalità;
 
-194
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
-–
-–
-–
+193
 
 916.307.1
+
+Agricoltura
+
+–
 
 segnalazioni di interazioni e contaminazioni crociate precedentemente
 sconosciute;
 se del caso, dati relativi alla sorveglianza dei residui;
 qualsiasi altra informazione concernente la sicurezza dell’additivo.
+
+–
+–
 
 Dovrebbero essere chiaramente indicate le motivazioni per cui non vengano
 fornite ulteriori informazioni su uno qualsiasi di questi fattori.
@@ -22807,13 +22877,15 @@ ed esogeni Gram-positivi e Gram-negativi di interesse.
 rispetto ai dati di partenza, i batteri resistenti devono essere esaminati
 per valutare la resistenza crociata agli antibiotici utilizzati nel trattamento delle malattie infettive dell’uomo e degli animali. I più importanti sono gli antibiotici che appartengono allo stesso gruppo dell’additivo,
 ma nella sperimentazione dovrebbero essere compresi anche altri gruppi di antibiotici.
-195
 
-916.307.1
+194
 
-Agricoltura
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 –
+–
+
+916.307.1
 
 Dovrebbero essere presentate le prove che dimostrino che, alla luce
 delle conoscenze presenti, l’additivo resta sicuro per le specie bersaglio,
@@ -22821,13 +22893,12 @@ i consumatori, gli operatori e l’ambiente nelle condizioni approvate.
 Deve essere stabilito che il periodo di sospensione è conforme
 all’MRL.
 
-–
-
-196
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+195
 
 916.307.1
+
+Agricoltura
+
 Allegato 7118
 (art. 6 e 30)
 
@@ -22837,9 +22908,6 @@ Tolleranze nelle analisi ufficiali delle materie prime
 Se, nell’ambito delle analisi ufficiali delle materie prime si constata uno scarto,
 costituente un minor valore del prodotto, tra i risultati dell’analisi e i tenori dichiarati
 o richiesti, si applicano le seguenti tolleranze:
-
-118
-
 a.
 
 Proteine grezze, zuccheri totali, zuccheri riduttori, saccarosio, lattosio e glucosio (destrosio):
@@ -22882,12 +22950,15 @@ f.
 Carotene, vitamina A e xantofille:
 – 30 % del tenore dichiarato;
 
+118
+
+196
+
 Nuovo testo giusta il n. II dell’O del DFE del 1° mag. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2853).
 
-197
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
-916.307.1
 g.
 
 Metionina, lisina e basi d’azoto volatili:
@@ -22903,7 +22974,7 @@ i.
 Oligoelementi:
 – 20 % del tenore richiesto;
 
-Agricoltura
+916.307.1
 
 Parte 2
 Tolleranze nelle analisi ufficiali di alimenti composti per animali
@@ -22911,8 +22982,6 @@ da reddito
 Se, nell’ambito delle analisi ufficiali degli alimenti composti si constata uno scarto
 tra il risultato dell’analisi e il tenore dichiarato, si applicano le seguenti tolleranze:
 1.
-
-198
 
 Tenore accertato inferiore al tenore dichiarato:
 a. Proteine grezze:
@@ -22944,17 +23013,13 @@ e. Sodio, potassio e magnesio:
 (fino allo 0,7 %);
 – 0,1 unità per tenori dichiarati inferiori allo 0,7 %;
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
-f.
-
-g.
-h.
-i.
-
-2.
+197
 
 916.307.1
+
+Agricoltura
+
+f.
 
 Fosforo totale e calcio:
 – 1,2 unità per tenori dichiarati pari o superiori al 16 %;
@@ -22973,6 +23038,14 @@ Energia:
 (EMP), Netto energia latte (NEL), Netto energia carne (NEC),
 Energia digeribile cavalli (EDC), Energia metabolizzabile vitelli
 (EMV): 0,4 MJ/kg.
+
+g.
+h.
+i.
+
+2.
+
+198
 
 Tenore accertato superiore al tenore dichiarato:
 a. Acqua:
@@ -23001,11 +23074,9 @@ e. Energia:
 Energia digeribile cavalli (EDC), Energia metabolizzabile vitelli
 (EMV): 0,4 MJ/kg.
 
-199
-
 916.307.1
 
-Agricoltura
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 3.
 
@@ -23177,13 +23248,13 @@ R
 
 Componenti e simili
 
-200
+199
 
 916.307.1
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
 Determinazione di
+
+Agricoltura
 
 Tenore
 
@@ -23336,13 +23407,13 @@ Nelle analisi ufficiali volte a determinare le quote di organismi geneticamente 
 e negli alimenti dietetici si tollerano i seguenti scarti rispetto al limite di dichiarazione prescritto:
 –
 
+200
+
 50 % del tenore riscontrato, misurato con un metodo PCR quantitativo
 
-201
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
 
 Parte 3
 Tolleranze nelle analisi ufficiali di alimenti composti per animali da
@@ -23350,8 +23421,6 @@ compagnia
 Se, nell’ambito delle analisi ufficiali degli alimenti composti si constata uno scarto
 tra il risultato dell’analisi e il tenore dichiarato, si applicano le seguenti tolleranze:
 1.
-
-202
 
 Tenore accertato inferiore al tenore dichiarato:
 a. Proteine grezze:
@@ -23392,9 +23461,11 @@ g. Metionina, lisina, treonina:
 h. Cistina e triptofano:
 – 20 % del tenore dichiarato;
 
+201
+
 916.307.1
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+Agricoltura
 
 i.
 
@@ -23466,17 +23537,17 @@ superiore a 40 %
 Componenti e simili
 Acqua
 
+202
+
 E
 R
 E
 
-203
-
 916.307.1
 
-Determinazione di
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
-Agricoltura
+Determinazione di
 
 Tenore
 
@@ -23645,16 +23716,16 @@ R
 
 Sodio, potassio e magnesio
 
-204
+203
 
 916.307.1
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 Determinazione di
 
 Ceneri insolubili in acido
 cloridrico
+
+Agricoltura
 
 Tenore
 
@@ -23730,14 +23801,13 @@ Nelle analisi ufficiali volte a determinare le quote di organismi geneticamente 
 e negli alimenti dietetici si tollerano i seguenti scarti rispetto al limite di dichiarazione prescritto:
 –
 
+204
+
 50 % del tenore riscontrato, misurato con un metodo PCR quantitativo
 
-205
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
-
 Allegato 8119
 (art. 20 e 21)
 
@@ -23806,11 +23876,11 @@ Tutti i tipi di zucchero
 Nuovo testo giusta il n. II dell’O del DFE del 1° mag. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2853).
 
-206
+205
 
 916.307.1
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+Agricoltura
 
 Designazione della categoria
 
@@ -23892,6 +23962,8 @@ Amido
 Calcio
 Sodio
 
+206
+
 "
 "
 "
@@ -23910,15 +23982,13 @@ Per tutti gli animali
 "
 "
 
-207
-
 916.307.1
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 Alimenti per animali
 
 1
-
-Agricoltura
 
 Componenti analitici e
 relativi tenori
@@ -23997,7 +24067,7 @@ Calcio
 Fosforo
 Sodio
 Potassio
-Magnesio ≥ 0,5 % Per i ruminanti
+Magnesio  0,5 % Per i ruminanti
 < 0,5 %
 
 Altri alimenti
@@ -24007,8 +24077,6 @@ Proteine grezze
 
 Grassi grezzi
 Cellulosa grezza
-
-208
 
 Per tutti gli animali
 tranne gli animali da
@@ -24035,13 +24103,15 @@ cani e gatti
 "
 "
 
-916.307.1
+207
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+916.307.1
 
 Alimenti per animali
 
 1
+
+Agricoltura
 
 Componenti analitici e
 relativi tenori
@@ -24056,7 +24126,7 @@ Dichiarazioni facoltative
 
 Ceneri grezze
 Calcio
-≥5%
+5%
 
 "
 Per tutti gli animali
@@ -24070,12 +24140,14 @@ compagnia
 Fosforo
 
 <5%
-≥2%
+2%
 
 Magnesio
 
 <2%
-≥ 0,5 %
+ 0,5 %
+
+208
 
 Per tutti gli animali
 tranne gli animali da
@@ -24133,11 +24205,9 @@ Nel caso di alimenti composti contenenti idrossidi analoghi della metionina oppu
 calcio idrossidi analoghi della metionina, bisogna aggiungere la dichiarazione sul tenore
 in acidi monomeri.
 
-209
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
 
 Parte 3:
 Valore nutritivo degli alimenti composti per animali
@@ -24179,11 +24249,11 @@ PAISO (g/kg) = 560 + 0,00033xPG2SO – 5,8230xrPG – 0,00384xLG2SO –
 0,4886xFGSO
 Indicazione dei tenori in sostanza nutritiva in g/kg SO, dati di rPG in %.
 
-210
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+209
 
 916.307.1
+
+Agricoltura
 
 2. Suini
 Energia digeribile suini (EDS)
@@ -24222,20 +24292,20 @@ Energia digeribile cavalli (EDC)
 EDCSO (MJ/kg) = 13,24 + 0,0097xPGSO – 0,0126xFGSO + 0,0216xLGSO
 Indicazione delle sostanze nutritive grezze in g/kg SO
 
-211
+210
 
-916.307.1
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 5.
 
-Agricoltura
+916.307.1
 
 Vitelli da ingrasso
 
 Energia metabolizzabile vitelli (EMV)
 EMV (MJ/kg) = (0,0242xPG + 0,0366xLG + 0,0209xFG + 0,0170xELA –
 0,00063xMDS*) * dE * 0,98
-* MDS = 0,98 ELA; da considerare solo per prodotti lattieri nel caso MDS ≥ 80
+* MDS = 0,98 ELA; da considerare solo per prodotti lattieri nel caso MDS  80
 g/kg SS
 Nei succedanei del latte:
 dE = 0,00095 PGSO + 0,00092 LGSO + 0,00099 ELASO – 0,01
@@ -24264,11 +24334,11 @@ Indicazione delle sostanze nutritive grezze in g/kg di alimento.
 Il valore del tenore energetico in alimenti composti per animali viene espresso
 con una cifra decimale.
 
-212
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+211
 
 916.307.1
+
+Agricoltura
 
 Abbreviazioni
 A
@@ -24284,6 +24354,8 @@ rPG
 SO
 SS
 Zuc
+
+212
 
 =
 =
@@ -24313,12 +24385,9 @@ Sostanza organica (SS meno CG)
 Sostanza secca
 Zuccheri totali, calcolato come saccarosio
 
-213
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
-
 Allegato 9121
 (art. 29)
 
@@ -24391,16 +24460,16 @@ di alimenti in flusso.
 
 121
 
-214
-
 Nuovo testo giusta il n. II dell’O del DFE del 1° mag. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2853).
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+213
+
+916.307.1
 
 3.2.3
 
-916.307.1
+Agricoltura
 
 Divisore
 Per i prelievi elementari nonché per la preparazione dei campioni
@@ -24409,10 +24478,12 @@ dividere i campioni in parti approssimativamente uguali.
 
 4. Requisiti quantitativi
 4.A.
-4.A.1
 
 Per il controllo delle sostanze o dei prodotti regolarmente distribuiti
 nell’alimento.
+
+4.A.1
+
 Partita
 La dimensione della partita deve essere tale da consentire il prelievo di
 campioni in ogni sua parte.
@@ -24474,10 +24545,10 @@ partita]124, con un massimo di
 
 3
 
-Confezioni fino a 1 kg di contenuto
-
 122
 123
+
+Confezioni fino a 1 kg di contenuto
 
 Le frazioni di cifra sono da arrotondarsi per eccesso.
 Per le confezioni o i recipienti di contenuto non superiori a un chilogrammo o a un litro,
@@ -24486,11 +24557,9 @@ chilogrammo, il contenuto di una confezione o di un recipiente originale, di un 
 o di una mattonella, costituisce un campione elementare.
 124 Le frazioni di cifra sono da arrotondarsi per eccesso.
 
-215
+214
 
-916.307.1
-
-Agricoltura
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 4.A.2.3
 
@@ -24500,6 +24569,8 @@ Alimenti liquidi e semiliquidi
 
 Recipienti di contenuto superiore
 a 1 litro
+
+916.307.1
 
 Numero minimo di recipienti da
 campionare125
@@ -24597,13 +24668,13 @@ nonché per i formellati o le mattonelle di sali minerali di peso unitario non s
 chilogrammo, il contenuto di una confezione o di un recipiente originale, di un formellato
 o di una mattonella, costituisce un campione elementare.
 
-216
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
-
-4.A.3.4
+215
 
 916.307.1
+
+Agricoltura
+
+4.A.3.4
 
 Alimenti minerali formellati e mattonelle di sali minerali
 
@@ -24697,23 +24768,21 @@ Dimensioni della partita in tonnellate Numero minimo di campioni
 globali per partita
 fino a 10 tonnellate
 
-1
-
 128
+
+1
 
 Le modalità di cui al punto 4.A trovano applicazione nei controlli delle aflatossine, della
 segale cornuta, del ricino e della crotalaria negli alimenti singoli o complementari.
 129 Le frazioni di cifra sono da arrotondarsi per eccesso.
 
-217
+216
 
-916.307.1
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 4.B.3.2
 
 4.B.4
-
-Agricoltura
 
 da 10 a 40 tonnellate
 
@@ -24722,6 +24791,8 @@ da 10 a 40 tonnellate
 più di 40 tonnellate
 
 3
+
+916.307.1
 
 Alimenti confezionati
 Numero delle confezioni costituenti
@@ -24781,12 +24852,11 @@ messa in movimento della partita (carico o scarico).
 Alimenti confezionati
 Il numero di confezioni da campionare è stabilito al punto 4.A.2; prelevare dalle confezioni a mezzo sonda o pala una parte del loro contenuto.
 Eventualmente prelevare i campioni dopo aver interamente vuotato le
-
-218
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+217
 
 916.307.1
+
+Agricoltura
 
 confezioni. Su richiesta del produttore di alimenti, il numero delle
 confezioni campionate può essere ridotto. In questo caso la responsabilità dell’omogeneità del prodotto è del produttore.
@@ -24838,17 +24908,17 @@ Riunire i campioni elementari per costituire un solo campione globale.
 
 130
 
+218
+
 Nel caso degli alimenti confezionati, prelevare con una sonda o pala una parte del
 contenuto delle confezioni da campionare, eventualmente dopo averle vuotate
 separatamente.
 
-219
-
-916.307.1
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 5.3.B
 
-Agricoltura
+916.307.1
 
 destinati al controllo delle sostanze o dei prodotti indesiderabili che
 possono essere distribuiti in modo non uniforme negli alimenti come le
@@ -24895,14 +24965,14 @@ necessarie all’analisi stessa.
 
 131
 
-220
-
 Se necessario, schiacciare i grumi separatamente per ciascun campione globale
 (togliendoli eventualmente dalla massa e riunendo quindi il tutto).
 
+219
+
 916.307.1
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+Agricoltura
 
 Allegato 10132
 (art. 15 e 17)
@@ -24943,19 +25013,20 @@ all’allegato II della direttiva 2002/32/CE134. Le misure da adottare in caso d
 132
 
 Nuovo testo giusta il n. II dell’O del DFE del 1° mag. 2009 (RU 2009 2853). Aggiornato
-dal n. I dell'O dell'UFAG del 12 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 381).
-133 GU L 140 del 30.5.2002, pag. 10; modificata da ultimo dalla direttiva 2009/124/CE
-del Parlamento europeo e del Consiglio del 25 settembre 2009, GU L 254 del 26.9.2009,
-pag. 100.
-134 GU L 140 del 30.5.2002, pag. 10; modificata da ultimo dalla direttiva 2009/124/CE
-del Parlamento europeo e del Consiglio del 25 settembre 2009, GU L 254 del 26.9.2009,
-pag. 100.
+dal n. I dell'O dell'UFAG del 12 gen. 2010 (RU 2010 381) e dal n. I dell’O del DFE del
+12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2511).
+133 GU L 140 del 30.5.2002, pag. 10; modificata da ultimo dalla direttiva 2009/141/CE
+del Parlamento europeo e del Consiglio del 23 nov. 2009, GU L 308 del 24.11.2009,
+pag. 20.
+134 GU L 140 del 30.5.2002, pag. 10; modificata da ultimo dalla direttiva 2009/141/CE
+del Parlamento europeo e del Consiglio del 23 nov. 2009, GU L 308 del 24.11.2009,
+pag. 20.
 
-221
+220
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
 
 Allegato 11135
 (art. 27 e art. 20g dell’O del 26 mag. 1999 sugli alimenti per animali)
@@ -25010,14 +25081,14 @@ adatta per gli animali; le condutture dell’acqua devono essere inerti.
 tale da assicurare che le attrezzature, la sicurezza e la qualità degli alimenti per
 135
 
-222
-
 Nuovo testo giusta il n. II dell’O del DFE del 1° mag. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2853).
 
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+221
 
 916.307.1
+
+Agricoltura
 
 animali non ne risentano. Si deve assicurare il controllo delle impurità e delle polveri per prevenire invasioni di parassiti.
 8 Le finestre e le altre aperture devono essere predisposte, ove necessario, contro i
@@ -25062,11 +25133,11 @@ identificati. Tutte le sostanze che contengono livelli pericolosi di medicamenti
 uso veterinario o contaminanti o che presentano altri rischi devono essere smaltite in
 modo adeguato e non devono essere utilizzate quali alimenti per animali.
 
-223
+222
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
 
 7 Le aziende del settore degli alimenti per animali adottano misure adeguate per
 
@@ -25111,11 +25182,11 @@ mantenuti in ordine per assicurare buone condizioni d’immagazzinamento e solo 
 persone autorizzate dalle aziende del settore degli alimenti per animali vi hanno
 accesso.
 
-224
-
-Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
+223
 
 916.307.1
+
+Agricoltura
 
 3 Gli alimenti per animali devono essere immagazzinati e trasportati in modo tale da
 
@@ -25164,16 +25235,17 @@ di stabilire le responsabilità in caso di reclamo.
 
 b.
 
+224
+
 Documenti relativi alla tracciabilità, in particolare:
 i) per gli additivi di alimenti per animali:
 – natura e quantità degli additivi prodotti, rispettive date di produzione e, se del caso, numero della partita o della porzione specifica
 di produzione, in caso di produzione continua,
 – nome e indirizzo dello stabilimento cui gli additivi sono stati consegnati, natura e quantità degli additivi consegnati e, se del caso,
-225
+
+Libro dei prodotti destinati all’alimentazione degli animali. OLAlA
 
 916.307.1
-
-Agricoltura
 
 numero della partita o della porzione specifica di produzione, in
 caso di produzione continua;
@@ -25214,4 +25286,10 @@ prodotti immessi nel circuito di distribuzione. Esse devono definire con procedu
 scritte la destinazione dei prodotti ritirati che, prima di essere rimessi in commercio,
 devono essere sottoposti a un nuovo controllo di qualità.
 
+225
+
+916.307.1
+
 226
+
+Agricoltura
