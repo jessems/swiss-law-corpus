@@ -3,17 +3,17 @@ jurisdiction: "ZH"
 number: "614"
 title: "Finanzkontrollgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/121933/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/121935/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22023"
 format: "pdf"
 ---
 
-Finanzkontrollgesetz
+Finanzkontrollgesetz (FKG)
 
 614
 
-Finanzkontrollgesetz
+Finanzkontrollgesetz (FKG)11
 (vom 30. Oktober 2000)1, 2
 I. Stellung und Organisation der Finanzkontrolle
 § 1. 1 Die Finanzkontrolle ist das oberste Finanzaufsichtsorgan Stellung
@@ -22,7 +22,8 @@ a. den Kantonsrat bei der Ausübung der Oberaufsicht über Verwaltung und Rechts
 b. den Regierungsrat, seine Direktionen, die Staatskanzlei, die obersten kantonalen Gerichte und die selbstständigen öffentlichrechtlichen Anstalten bei der Ausübung der Dienstaufsicht über die
 Verwaltung.
 2 Die Finanzkontrolle ist administrativ der Geschäftsleitung des
-Kantonsrates zugeordnet.
+Kantonsrates zugeordnet. Gegen Anordnungen der Leiterin oder des
+Leiters der Finanzkontrolle in personalrechtlichen oder administrativen Belangen kann bei der Verwaltungskommission der Geschäftsleitung des Kantonsrates Rekurs erhoben werden.11
 3 Die Finanzkontrolle ist fachlich unabhängig und selbstständig. Sie
 ist in ihrer Prüfungstätigkeit Verfassung und Gesetz sowie allgemein
 anerkannten Grundsätzen der Revision verpflichtet. Sie legt jährlich
@@ -40,17 +41,17 @@ f. Organisationen und Personen, die kantonale Leistungen gestützt
 auf das Staatsbeitragsgesetz4 empfangen.
 2 Die Finanzaufsicht über die Gemeinden richtet sich nach dem
 Gemeindegesetz3.
-3 Die Finanzkontrolle übt die Finanzaufsicht auch dort aus, wo
-nach Gesetz oder Statuten eine eigene Revisionsstelle oder Kontrollstelle eingerichtet ist.
 
-1. 1. 09 - 63
+1. 7. 10 - 69
 
 1
 
 614
 
-Finanzkontrollgesetz
+Finanzkontrollgesetz (FKG)
 
+3 Die Finanzkontrolle übt die Finanzaufsicht auch dort aus, wo
+nach Gesetz oder Statuten eine eigene Revisionsstelle oder Kontrollstelle eingerichtet ist.
 4 Die Finanzkontrolle koordiniert ihre Tätigkeit mit anderen Organen, die Revisionsaufgaben wahrnehmen. Die Revisionstätigkeit bei
 Organisationen und Personen, die kantonale Leistungen gestützt auf
 das Staatsbeitragsgesetz4 empfangen, erfolgt in Absprache mit den für
@@ -90,21 +91,23 @@ Revisionsfragen ausgewiesene Fachperson gewählt.
 2 Der Kantonsrat wählt die Leiterin oder den Leiter auf Antrag des
 Regierungsrates auf eine Amtsdauer von vier Jahren. Wiederwahl ist
 möglich.
+
+2
+
+Finanzkontrollgesetz (FKG)
+
+614
+
 3 Der Kantonsrat kann die Leiterin oder den Leiter bei schwerwiegenden Amtspflichtverletzungen oder bei fachlichem Ungenügen
 auf Antrag des Begleitenden Ausschusses vor Ablauf der Amtsdauer
 abwählen. Für diesen Beschluss ist die Mehrheit der Mitglieder des
 Kantonsrates erforderlich.
 4 Der Lohn der Leiterin oder des Leiters entspricht dem Höchstbetrag der obersten Lohnklasse der kantonalen Angestellten.
-2
-
-Finanzkontrollgesetz
-
-614
 
 § 6. 1 Das Personalrecht des Kantons findet auf die Leiterin oder Personal
 den Leiter sowie das Personal der Finanzkontrolle Anwendung.
 Vorbehalten bleiben die Bestimmungen dieses Gesetzes und vom
-Kantonsrat erlassene abweichende Regelungen auf Grund der besonderen Stellung der Finanzkontrolle.
+Kantonsrat erlassene abweichende Regelungen aufgrund der besonderen Stellung der Finanzkontrolle.
 2 Die Leiterin oder der Leiter der Finanzkontrolle ist für die Einstellungen und Beförderungen des Personals der Finanzkontrolle im
 Rahmen des vom Kantonsrat genehmigten Budgets zuständig. Sie
 oder er hat im Übrigen die personalrechtliche Stellung einer Direktionsvorsteherin oder eines Direktionsvorstehers.8
@@ -124,14 +127,13 @@ sionsstelle mit der Prüfung der Rechnung der Finanzkontrolle.
 2 Er beauftragt die Revisionsstelle oder eine andere, fachlich geeignete Institution mit der periodischen Qualitäts- und Leistungsbeurteilung der Finanzkontrolle.
 § 12. Die Finanzkontrolle verkehrt direkt mit denjenigen Stellen, Geschäftsverkehr
 die ihrer Finanzaufsicht unterstehen.
-
-1. 1. 09 - 63
+1. 7. 10 - 69
 
 3
 
 614
 
-Finanzkontrollgesetz
+Finanzkontrollgesetz (FKG)
 
 II. Grundsätze
 Inhalt der
@@ -159,6 +161,10 @@ c. die Prüfung der internen Kontrollsysteme,
 d. die Vornahme von Systemprüfungen und Projektprüfungen,
 e. Prüfungen im Auftrage des Bundes,
 f. Prüfungen als Revisionsstelle bei Organisationen, soweit ein öffentliches Interesse besteht.
+2 Die Finanzkontrolle wird bei der Erarbeitung von Vorschriften
+über den Zahlungsdienst, die Haushalts- und Inventarführung und bei
+der Entwicklung und Abnahme von Systemen des Rechnungswesens
+beigezogen.
 
 Besondere
 Aufträge
@@ -177,11 +183,11 @@ Begleitende Ausschuss entscheidet endgültig.
 
 4
 
-Finanzkontrollgesetz
+Finanzkontrollgesetz (FKG)
 
 614
 
-IV. Berichterstattung und Beanstandungen
+V. Berichterstattung und Beanstandungen
 § 17. 1 Die Finanzkontrolle teilt der geprüften Stelle die Ergeb- Berichtnisse ihrer Prüfung schriftlich mit. Bei Feststellung wesentlicher Mängel erstattung
 wird auch die betroffene Direktion, die Staatskanzlei, die betroffene
 Justizverwaltung oder die operative Gesamtleitung der betroffenen
@@ -212,13 +218,13 @@ der geprüften Stelle eine Frist von 60 Tagen, um auf dem Dienstweg
 schriftlich dazu Stellung zu nehmen und Auskunft über die getroffenen
 oder eingeleiteten Massnahmen zu erteilen.
 
-1. 1. 09 - 63
+1. 7. 10 - 69
 
 5
 
 614
 
-Finanzkontrollgesetz
+Finanzkontrollgesetz (FKG)
 
 Unerledigte
 Beanstandungen
@@ -262,7 +268,7 @@ Regierungsrat jährlich einen Bericht über ihre Tätigkeit, in dem sie
 
 6
 
-Finanzkontrollgesetz
+Finanzkontrollgesetz (FKG)
 
 614
 
@@ -296,13 +302,13 @@ er auf Verlangen die notwendigen Unterlagen vor und erteilt die erforderlichen A
 § 27. Mängel von wesentlicher finanzieller Bedeutung sind auf Anzeigepflicht
 dem Dienstweg unverzüglich der Finanzkontrolle zu melden.
 
-1. 1. 09 - 63
+1. 7. 10 - 69
 
 7
 
 614
 
-Finanzkontrollgesetz
+Finanzkontrollgesetz (FKG)
 
 VI. Schlussbestimmungen
 Änderung bisherigen Rechts
@@ -337,6 +343,8 @@ In Kraft seit 1. Juli 2001 (OS 56, 500).
 317).
 10 Fassung gemäss G vom 30. Juni 2008 (OS 63, 543; ABl 2007, 2325). In Kraft
 seit 1. Januar 2009.
+11 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
 2
 
 8
