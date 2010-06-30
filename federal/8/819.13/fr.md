@@ -4,8 +4,8 @@ sr: "819.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/310"
 title: "Ordonnance du 23 juin 1999 sur la sécurité des ascenseurs (Ordonnance sur les ascenseurs)"
 lang: "fr"
-version: "2009-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/310/20091229/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-310-20091229-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/310/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-310-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,15 +15,13 @@ sur la sécurité des ascenseurs
 819.13
 
 (Ordonnance sur les ascenseurs)1
-du 23 juin 1999 (Etat le 29 décembre 2009)
+du 23 juin 1999 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
-vu l’art. 16, al. 2, de la loi fédérale du 19 mars 1976 sur la sécurité d’installations et
-d’appareils techniques2;
-vu la loi fédérale du 24 juin 1902 concernant les installations électriques à faible et
-à fort courant3 (LIE);
-vu la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce4
-(LETC),
+vu l’art. 4, al. 1, de la loi du 12 juin 2009 sur la sécurité des produits (LSPro)2,
+en application de la loi du 24 juin 1902 sur les installations électriques (LIE)3
+et de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce
+(LETC)4,5
 arrête:
 
 Section 1
@@ -77,11 +75,14 @@ RO 1999 1875
 1
 Nouvelle teneur selon le ch. I de l’O du 17 août 2005 (RO 2005 4265).
 2
-RS 819.1
+RS 930.11
 3
 RS 734.0
 4
 RS 946.51
+5
+Nouvelle teneur selon le ch. II 7 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
 
 1
 
@@ -101,7 +102,7 @@ aux trains à crémaillère;
 
 k.
 
-aux escaliers et trottoirs mécaniques.5
+aux escaliers et trottoirs mécaniques.6
 
 Art. 2
 
@@ -109,14 +110,14 @@ Définitions
 
 1 Au sens de la présente ordonnance, on entend par:
 
-a.6 ascenseur: un appareil de levage qui dessert des niveaux définis au moyen
+a.7 ascenseur: un appareil de levage qui dessert des niveaux définis au moyen
 d’un habitacle qui se déplace le long de guides rigides et dont l’inclinaison
 par rapport à l’horizontale est supérieure à 15°, destiné au transport:
 1. de personnes,
 2. de personnes et d’objets,
 3. d’objets uniquement si l’habitacle est accessible, c’est-à-dire si une personne peut y pénétrer sans difficulté, et s’il est équipé d’éléments de
 commande situés à l’intérieur de l’habitacle ou à la portée d’une personne se trouvant à l’intérieur de l’habitacle;
-abis.7 habitacle: la partie de l’ascenseur dans laquelle prennent place les personnes
+abis.8 habitacle: la partie de l’ascenseur dans laquelle prennent place les personnes
 et où sont placés les objets afin d’être levés ou descendus.
 b.
 
@@ -133,30 +134,30 @@ d.
 le fabricant des composants de sécurité: est la personne physique ou morale
 qui assume la responsabilité de la conception et de la fabrication des composants de sécurité et qui établit la déclaration de conformité;
 
-e.8 ascenseur modèle: un ascenseur représentatif dont le dossier technique montre, à l’aide de paramètres objectifs, comment les exigences essentielles de
+e.9 ascenseur modèle: un ascenseur représentatif dont le dossier technique montre, à l’aide de paramètres objectifs, comment les exigences essentielles de
 sécurité sont respectées dans les ascenseurs dérivés de l’ascenseur modèle et
 qui utilisent des composants de sécurité identiques.
 2 Les appareils de levage qui se déplacent selon une course parfaitement fixée dans
 
 l’espace, même s’ils ne se déplacent pas le long de guides rigides, sont considérés
-comme des ascenseurs entrant dans le champ d’application de la présente ordonnance.9
-5
+comme des ascenseurs entrant dans le champ d’application de la présente ordonnance.10
 6
 7
 8
 9
+10
 
 2
 
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 2 avril 2008 sur les machines, en
-vigueur depuis le 29 déc. 2009 (RS 819.14).
+vigueur depuis le 29 déc. 2009 (RO 2008 1785).
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 2 avril 2008 sur les machines, en
-vigueur depuis le 29 déc. 2009 (RS 819.14).
+vigueur depuis le 29 déc. 2009 (RO 2008 1785).
 Introduite par le ch. 2 de l’annexe 2 à l’O du 2 avril 2008 sur les machines, en vigueur
-depuis le 29 déc. 2009 (RS 819.14).
+depuis le 29 déc. 2009 (RO 2008 1785).
 Nouvelle teneur selon le ch. I de l’O du 17 août 2005 (RO 2005 4265).
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 2 avril 2008 sur les machines, en
-vigueur depuis le 29 déc. 2009 (RS 819.14).
+vigueur depuis le 29 déc. 2009 (RO 2008 1785).
 
 Sécurité des ascenseurs
 
@@ -174,10 +175,9 @@ Suisse. Un ascenseur est considéré comme transféré à l’utilisateur dès q
 
 nelles dans sa propre entreprise est assimilée à une mise sur le marché, si celle-ci n’a
 pas déjà eu lieu conformément à l’al. 1.
-3 Le transfert d’ascenseurs et de composants de sécurité à des fins d’essai, de traite-
+3 ... 11
 
-ment ultérieur ou d’exportation n’est pas considéré comme une mise sur le marché.
-Art. 3a10
+Art. 3a12
 
 Ascenseurs dérivés d’un ascenseur modèle
 
@@ -218,21 +218,26 @@ celui-ci.
 
 2 Les composants de sécurité ne peuvent être mis sur le marché que
 
-a.
+11
+12
 
-10
-
-s’ils satisfont aux exigences essentielles de sécurité et de santé énumérées à
-l’annexe 1 ou permettent aux ascenseurs sur lesquels ils seront installés de
-satisfaire à ces exigences essentielles; et,
+Abrogé par le ch. II 7 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des produits,
+avec effet au 1er juillet 2010 (RO 2010 2583).
 Introduit par le ch. I de l’O du 17 août 2005 (RO 2005 4265).
 
 3
 
 819.13
-b.
 
 Lutte contre les accidents
+
+a.
+
+s’ils satisfont aux exigences essentielles de sécurité et de santé énumérées à
+l’annexe 1 ou permettent aux ascenseurs sur lesquels ils seront installés de
+satisfaire à ces exigences essentielles; et,
+
+b.
 
 si les ascenseurs sur lesquels ils seront installés ne risquent pas de compromettre la sécurité et la santé des personnes et, le cas échéant, la sécurité des
 biens, lorsqu’ils sont installés et entretenus convenablement et utilisés
@@ -242,18 +247,11 @@ Art. 5
 
 Normes techniques
 
-1 Le Secrétariat d’Etat à l’économie (SECO)11 désigne les normes techniques pro-
+1 Le Secrétariat d’Etat à l’économie (SECO)13 désigne les normes techniques pro-
 
 pres à concrétiser les exigences essentielles de sécurité et de santé.
-2 Dans la mesure du possible, il désigne des normes harmonisées à l’échelon inter-
+2 à 4 ... 14
 
-national.
-3 Il peut charger des associations suisses de normalisation indépendantes d’élaborer
-
-de telles normes techniques.
-4 Les normes techniques sont publiées dans la Feuille fédérale avec mention de leur
-
-titre et indication de la référence où elles peuvent être obtenues12.
 Art. 6
 
 Déclaration de conformité
@@ -278,9 +276,9 @@ partir de la production du dernier exemplaire.
 la Confédération ou en anglais et doit comprendre les indications suivantes:
 a.
 
-11
+13
 
-12
+14
 
 4
 
@@ -289,16 +287,16 @@ pour les ascenseurs
 2. la description de l’ascenseur, la désignation du type ou de la série, le
 numéro de série et l’adresse où est monté l’ascenseur,
 3. l’année d’installation de l’ascenseur,
+4. les prescriptions et normes techniques ou autres spécifications appliquées,
+
 Nouvelle dénomination selon l’art. 22 al. 1 ch. 6 de l’O du 17 nov. 1999, en vigueur
 depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans
 tout le présent texte.
-La liste des titres et les textes des normes peuvent être obtenus auprès de l’Assocation
-suisse de normalisation (SNV), Burglistrasse 29, CH-8400 Winterthur; www.snv.ch
-(RO 2005 4265).
+Abrogés par le ch. II 7 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des produits,
+avec effet au 1er juillet 2010 (RO 2010 2583).
 
 Sécurité des ascenseurs
 
-4.
 5.
 6.
 7.
@@ -309,7 +307,6 @@ b.
 
 819.13
 
-les prescriptions et normes techniques ou autres spécifications appliquées,
 le cas échéant, le nom et l’adresse de l’organisme d’essai ou de vérification de la conformité selon l’art. 10, ayant effectué l’examen de type du
 modèle de l’ascenseur conformément à l’art. 9, al. 1, let. a et b,
 le cas échéant, le nom et l’adresse de l’organisme d’essai ou de vérification de la conformité selon l’art. 10, ayant effectué la vérification de
@@ -341,20 +338,10 @@ al. 3, let. c,
 5
 
 819.13
-Art. 7
 
 Lutte contre les accidents
 
-Respect des exigences
-
-1 Les ascenseurs et composants de sécurité produits conformément aux normes tech-
-
-niques visées à l’art. 5 sont présumés satisfaire aux exigences essentielles de sécurité
-et de santé.
-2 Si ces normes ne sont que partiellement ou pas du tout appliquées, la personne qui
-
-met sur le marché des ascenseurs ou des composants de sécurité doit pouvoir prouver qu’ils satisfont d’une autre façon aux exigences essentielles de sécurité et de
-santé.
+Art. 715
 Art. 8
 
 Dossier technique
@@ -380,9 +367,12 @@ Procédure d’évaluation de la conformité
 1 Avant sa mise sur le marché, un ascenseur doit avoir fait l’objet de l’une des pro-
 
 cédures suivantes:
-a.
+
+15
 
 6
+
+a.
 
 S’il a été conçu comme un ascenseur ayant été soumis à l’examen de type
 (module B) prévu à l’annexe 2, let. B, l’une des procédures suivantes
@@ -394,10 +384,6 @@ ascenseur:
 ou
 3. le système d’assurance-qualité conformément à l’annexe 10 (module D).
 
-Sécurité des ascenseurs
-
-819.13
-
 b.
 
 S’il a été conçu comme un ascenseur modèle ayant été soumis à l’examen de
@@ -407,6 +393,13 @@ s’applique à la construction, à l’installation et aux essais:
 2. le système d’assurance-qualité conformément à l’annexe 8 (module E),
 ou
 3. le système d’assurance-qualité conformément à l’annexe 10 (module D).
+
+Abrogé par le ch. II 7 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des produits,
+avec effet au 1er juillet 2010 (RO 2010 2583).
+
+Sécurité des ascenseurs
+
+819.13
 
 c.
 
@@ -425,7 +418,7 @@ Pour les autres cas, les procédures suivantes s’appliquent:
 (module G) par un organisme de vérification de la conformité selon
 l’art. 10, ou
 2. le système d’assurance-qualité conformément à l’annexe 9 (module H),
-complété d’un contrôle de la conception si celle-ci n’est pas entièrement conforme aux normes harmonisées.13
+complété d’un contrôle de la conception si celle-ci n’est pas entièrement conforme aux normes harmonisées.16
 
 2 Dans les cas visés à l’al. 1, let. a, b et c, la personne responsable de la conception
 
@@ -435,9 +428,6 @@ opérations puissent s’effectuer en toute sécurité.
 3 Avant la mise sur le marché des composants de sécurité, le fabricant d’un compo-
 
 sant de sécurité doit:
-
-13
-
 a.
 
 soit soumettre le modèle du composant de sécurité à un examen de type
@@ -455,14 +445,7 @@ c.
 soit mettre en œuvre un système d’assurance qualité complète conformément
 à l’annexe 5.
 
-Nouvelle teneur selon le ch. I de l’O du 17 août 2005 (RO 2005 4265).
-
-7
-
-819.13
 Art. 10
-
-Lutte contre les accidents
 
 Organismes d’essai et d’évaluation de la conformité
 
@@ -471,7 +454,19 @@ Organismes d’essai et d’évaluation de la conformité
 faire appel conformément à l’art. 9 doivent:
 a.
 
-être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et sur la désignation14;
+16
+17
+
+être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et sur la désignation17;
+
+Nouvelle teneur selon le ch. I de l’O du 17 août 2005 (RO 2005 4265).
+RS 946.512
+
+7
+
+819.13
+
+Lutte contre les accidents
 
 b.
 
@@ -484,20 +479,7 @@ c.
 2 Celui qui se réfère à un dossier émanant d’un organisme autre que ceux visés à
 
 l’al. 1 doit rendre crédible que les méthodes et compétences dudit organisme satisfont aux exigences suisses (art. 18, al. 2, LETC)
-Art. 11
-
-Notices
-
-1 Les notices d’instructions, d’utilisation et d’entretien que prescrivent les exigences
-
-essentielles de sécurité et de santé visées à l’annexe 1 doivent être rédigées dans les
-langues officielles de la Confédération parlées dans les régions du pays dans lesquelles on prévoit d’utiliser l’ascenseur ou le composant de sécurité.15
-2 Lorsque l’installation et la maintenance d’un ascenseur ou d’un composant de
-
-sécurité incombent exclusivement au personnel spécialisé du fabricant ou de son
-représentant établi en Suisse, la notice relative à ces travaux peut être rédigée dans la
-langue comprise par le personnel en question. Les renseignements nécessaires doivent être donnés aux organes d’exécution dans l’une des langues officielles de la
-Confédération ou en langue anglaise.
+Art. 1118
 
 Section 3
 Transformation et rénovation d’ascenseurs et de composants
@@ -515,36 +497,13 @@ rénovation.
 historique du point de vue patrimonial sont à conserver. Si des risques particuliers
 subsistent après les transformations ou les rénovations, les mesures appropriées doivent être prises de manière à garantir la sécurité et la santé des utilisateurs.
 
-14
-15
+Section 419
 
-8
-
-RS 946.512
-Nouvelle teneur selon le ch. I de l’O du 17 août 2005 (RO 2005 4265).
-
-Sécurité des ascenseurs
-
-Section 4
-
-819.13
-
-Exposition et démonstration
+...
 
 Art. 13
-Les ascenseurs et les composants de sécurité qui ne répondent pas aux exigences
-d’une mise sur le marché peuvent être exposés ou présentés:
-a.
 
-si un panneau indique clairement que la preuve de leur conformité aux exigences légales n’a pas été apportée et que pour cette raison ils ne peuvent
-pas encore être mis en circulation, et
-
-b.
-
-si les mesures nécessaires pour garantir la sécurité et la santé des personnes
-sont prises.
-
-Section 4a16 Obligation de déclarer
+Section 4a20 Obligation de déclarer
 Art. 13a
 
 Déclaration d’ascenseurs lors de leur mise en circulation
@@ -553,6 +512,23 @@ Déclaration d’ascenseurs lors de leur mise en circulation
 
 aux organes de contrôle désignés par le Département fédéral de l’économie (DFE)
 dans les 30 jours qui suivent la mise en circulation.
+
+18
+19
+20
+
+8
+
+Abrogé par le ch. II 7 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des produits,
+avec effet au 1er juillet 2010 (RO 2010 2583).
+Abrogée par le ch. II 7 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des produits,
+avec effet au 1er juillet 2010 (RO 2010 2583).
+Introduite par le ch. I de l’O du 17 août 2005 (RO 2005 4265).
+
+Sécurité des ascenseurs
+
+819.13
+
 2 Les déclarations doivent contenir au moins les informations suivantes:
 
 a.
@@ -586,140 +562,46 @@ d’effectuer des contrôles ultérieurs à la mise en circulation (organe d’e
 2 Le registre des ascenseurs contient les données nécessaires à l’accomplissement
 des tâches liées au contrôle ultérieur. Il contient au minimum les données prévues à
 l’art. 13a, al. 2.
-
-16
-
-Introduite par le ch. I de l’O du 17 août 2005 (RO 2005 4265).
-
-9
-
-819.13
-
-Lutte contre les accidents
-
 3 L’organe d’enregistrement transmet aux autres organes de contrôle compétents en
 
 matière d’ascenseurs au moins les données prévues à l’art. 13a, al. 2, pour les ascenseurs qui entrent dans leur domaine de compétence.
 
-Section 5
+Section 521
 
-Contrôle ultérieur
+Surveillance du marché
 
 Art. 14
 
 Principe
 
-1 Les organes d’exécution contrôlent, par sondages, l’application des prescriptions
+1 La surveillance du marché des ascenseurs et des composants de sécurité est fondée
 
-de sécurité auxquelles doivent répondre les ascenseurs et les composants de sécurité.
-Ils procèdent en outre à un contrôle s’il y a des raisons de penser qu’un ascenseur ou
-un composant de sécurité ne répond pas aux prescriptions.
-2 Les compétences se conforment à l’art. 11 de l’ordonnance du 12 juin 1995 sur la
+sur les art. 20 à 28 de l’ordonnance du 19 mai 2010 sur la sécurité des produits22.
+2 Dans la mesure où il est question de composants ou d’installations électriques, les
 
-sécurité d’installations et d’appareils techniques17 (OSIT). Dans la mesure où il est
-question de composants ou d’installations électriques, les compétences se conforment à celle de la législation dans le domaine électrique.
-3 Les organes d’exécution peuvent demander à l’Administration des douanes de leur
+compétences pour la surveillance du marché sont fondées sur la législation sur
+l’électricité.
+Art. 15 et 16
+Abrogés
 
-fournir, pendant un temps déterminé, des renseignements sur les importations
-d’ascenseurs et de composants de sécurité.
-Art. 15
-
-Compétences des organes d’exécution
-
-1 L’organe de contrôle18 est habilité, dans le cadre du contrôle ultérieur, à exiger les
-
-documents et informations nécessaires pour prouver la conformité des ascenseurs et
-des composants de sécurité, à prélever des échantillons et à faire procéder à des
-vérifications; il peut pénétrer dans les locaux de l’entreprise pendant les heures de
-travail habituelles.
-2 Si la personne responsable de la mise sur le marché néglige de fournir tout ou par-
-
-tie des pièces demandées dans le délai fixé par l’organe de contrôle, ce dernier peut
-ordonner une vérification. Le coût est pris en charge par la personne responsable de
-la mise sur le marché.
-3 L’organe de contrôle peut également ordonner une vérification lorsque
-
-a.
-
-il ne ressort pas assez clairement de la déclaration de conformité selon
-l’art. 6 que les ascenseurs et les composants de sécurité répondent aux exigences;
-
-b.
-
-un ascenseur ou un composant de sécurité pourrait ne pas correspondre au
-dossier présenté.
-
-4 S’il ressort de la vérification prévue à l’al. 3 montre que des ascenseurs ou des
-
-composants de sécurité ne répondent pas aux exigences, le coût en est pris en charge
-par la personne ayant fait la mise sur le marché.
-17
-18
-
-10
-
-RS 819.11
-Nouvelle expression selon le ch. I de l’O du 17 août 2005 (RO 2005 4265). Il a été tenu
-compte de cette modification dans tout le présent texte.
-
-Sécurité des ascenseurs
-
-819.13
-
-5 Avant d’ordonner la vérification, l’organe de contrôle donne au responsable de la
-
-mise sur le marché la possibilité de s’exprimer.
-Art. 16
-
-Mesures
-
-1 Si le contrôle ou la vérification révèle que des dispositions de la présente ordon-
-
-nance ont été violées, l’organe de contrôle ordonne les mesures appropriées.
-2 Si un ascenseur ou un composant de sécurité ne répond pas aux prescriptions,
-
-l’organe de contrôle renseigne le responsable de la mise sur le marché sur les résultats de la procédure de contrôle et l’invite à donner son avis. Après quoi, il rend une
-décision ordonnant les mesures de sécurité nécessaires et impartit un délai d’exécution approprié. S’ils présentent un danger grave, ils peuvent en outre ordonner
-l’arrêt de l’installation, prononcer l’interdiction ou la limitation de son utilisation, et
-publier les mesures prises.
-3 Pour de telles décisions, l’organe de contrôle prélève un émolument conformément
-
-à l’ordonnance du 30 avril 1999 relative aux émoluments perçus en matière
-d’installations et d’appareils techniques19 et impute les frais aux intéressés.
-4 Les organes d’exécution s’informent réciproquement ainsi que le SECO et annon-
-
-cent en particulier au SECO les ascenseurs et composants de sécurité qui ne répondent pas aux exigences de sécurité. S’ils prennent une décision au sens de l’al. 2, ils
-en remettent une copie au SECO.20
-5 Les organes d’exécution tels que des organisations spécialisées ou des institutions
-
-qui ne relèvent pas du droit public sont également régis par la loi fédérale du
-20 décembre 1968 sur la procédure administrative21.
-
-Section 6
-
-Surveillance et coordination
-
-Art. 17
-1 La surveillance de l’exécution de la loi incombe au SECO.
-2 Le SECO veille, d’entente avec la Commission, à coordonner l’activité des organes
-
-d’exécution et statue sur les questions de compétence.
-
-19
-20
 21
+22
 
-[RO 1999 1803, 2000 187, 2002 853. RO 2006 2681 art. 7]. Voir actuellement l’O du
-DFE du 16 juin 2006 (RS 819.117).
-Nouvelle teneur de la phrase selon le ch. II 2 de l’O du 27 mars 2002, en vigueur
-depuis le 1er mai 2002 (RO 2002 853).
-RS 172.021
+Nouvelle teneur selon le ch. II 7 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+RS 930.111
 
-11
+9
 
 819.13
+
+Section 623
 
 Lutte contre les accidents
+
+...
+
+Art. 17
 
 Section 7
 
@@ -736,7 +618,7 @@ vent être mis sur le marché jusqu’au 31 juillet 2001.
 
 avant le 31 juillet 2000, peuvent, dans le cadre de ce permis, être mis sur le marché
 selon les prescriptions du droit antérieur jusqu’au 31 juillet 2002.
-Art. 18a22
+Art. 18a24
 
 Dispositions transitoires suite à la modification du 17 août 2005
 
@@ -750,17 +632,20 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 1999.
 
-22
+23
+24
 
-12
+10
 
+Abrogée par le ch. II 7 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des produits,
+avec effet au 1er juillet 2010 (RO 2010 2583).
 Introduit par le ch. I de l’O du 17 août 2005 (RO 2005 4265).
 
 819.13
 
 Sécurité des ascenseurs
 
-Annexe 123
+Annexe 125
 (art. 4, al. 1, let. a, et 2, let. a)
 (Annexe 3, ch. 4 à 6, annexe 6, al. 1, let. a, annexe 11, ch. 2)
 
@@ -785,27 +670,25 @@ Généralités
 
 1.1
 
-Application des exigences essentielles de sécurité et de santé auxquelles
-doivent satisfaire les machines au sens de l’art. 2, al. 1, OSIT24
-Lorsque le risque correspondant existe et qu’il n’est pas traité dans la présente annexe, les exigences essentielles de santé et de sécurité visées à
-l’art 3 OSIT s’appliquent; cet article renvoie à l’annexe I de la directive
-98/37/CE du Parlement européen et du Conseil du 22 juin 1998 concernant
-le rapprochement des législations des États membres (directive 98/37/CE)25.
-En tout état de cause, l’exigence essentielle visée au point 1.1.2 de l’annexe
-I de la directive 98/37/CE s’applique.
+Lorsque le risque correspondant existe et qu’il n’est pas traité dans la présente annexe, les exigences essentielles de santé et de sécurité conformément
+à l’annexe I de la directive 2006/42/CE26 du Parlement européen et du
+Conseil relative aux machines s’appliquent. Les exigences essentielles
+conformément à l’annexe I ch. 1.1.2 de la directive relative aux machines
+s’appliquent en tout cas.
 
-23
-
-24
 25
 
-Mise à jour selon le ch. II de l’O du 17 août 2005 (RO 2005 4265) et le ch. 2 de
-l’annexe 2 à l’O du 2 avril 2008 sur les machines, en vigueur depuis le 29 déc. 2009
-(RS 819.14).
-RS 819.11
-JOCE L 207 du 23.7. 1998, p. 1; JOCE L 331 du 7.12. 1998, p. 1
+26
 
-13
+Mise à jour selon le ch. II de l’O du 17 août 2005 (RO 2005 4265), le ch. 2 de
+l’annexe 2 à l’O du 2 avril 2008 sur les machines (RO 2008 1785) et le ch. II 7 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des produits, en vigueur depuis le 1er juillet 2010
+(RO 2010 2583).
+Directive 2006/42/CE du Parlement européen et du Conseil du 17 mai 2006 relative aux
+machines et modifiant la directive 95/16/CE (refonte), JO L 157 du 9.6.2006, p. 24,
+rectifié par JO L 76 du 16.3.2007, p. 35; rectifié la dernière fois par le règlement (CE)
+no 596/2009, JO L 188 du 18.7.2009, p.14.
+
+11
 
 819.13
 
@@ -879,7 +762,7 @@ L’installateur de l’ascenseur doit prévoir que la machine et des dispositif
 associés d’un ascenseur ne sont pas accessibles, sauf pour la maintenance et
 les cas d’urgence.
 
-14
+12
 
 Sécurité des ascenseurs
 
@@ -947,7 +830,7 @@ normal:
 – l’ouverture d’une porte palière si la cabine n’est pas à l’arrêt et si elle
 n’est pas à un palier prévu à cet effet.
 
-15
+13
 
 819.13
 
@@ -1011,7 +894,7 @@ Lorsqu’elles sont motorisées, les portes palières, les portes de cabines ou
 l’ensemble de ces deux portes doivent être équipées d’un dispositif évitant
 les risques d’écrasement lors de leurs mouvements.
 
-16
+14
 
 Sécurité des ascenseurs
 
@@ -1079,21 +962,25 @@ Marquage
 
 5.1
 
-En plus des indications minimales requises pour toute machine, conformément au point 1.7.3 de l’annexe I à la directive 98/37/CE, auquel renvoie
-l’art. 3, al. 1, OSIT, chaque cabine doit comporter une plaque bien visible
-indiquant clairement la charge nominale en kilogrammes et le nombre
-maximal de personnes autorisées à y prendre place.
+En plus des indications minimales requises pour toute machine, conformément au point 1.7.3 de l’annexe I de la directive 2006/42/CE relative aux
+machines27, chaque cabine doit comporter une plaque bien visible indiquant
+clairement la charge nominale en kilogrammes et le nombre maximal de
+personnes autorisées à y prendre place.
+
+27
+
+Voir la note de bas de page sous ch. 1.1.
+
+15
+
+819.13
+
+Lutte contre les accidents
 
 5.2
 
 Si l’appareil est conçu pour que les personnes retenues dans la cabine puissent se libérer sans aide extérieure, les instructions à ce sujet doivent être
 claires et visibles dans la cabine.
-
-17
-
-819.13
-
-Lutte contre les accidents
 
 6
 
@@ -1122,13 +1009,13 @@ au point 4.4,
 – un cahier de suivi sur lequel peuvent être notées les réparations et, le cas
 échéant, les vérifications périodiques.
 
-18
+16
 
 819.13
 
 Sécurité des ascenseurs
 
-Annexe 226
+Annexe 228
 (art 8, al. 2, 9, al. 1, let. a et b, et 3, let. a et b)
 (annexe 3, ch. 4, let. a)
 
@@ -1160,7 +1047,7 @@ selon l’art. 10 peut, sur justification, demander d’autres exemplaires.
 
 3
 
-26
+28
 
 Le dossier technique doit permettre l’évaluation de la conformité et
 l’aptitude du composant de sécurité à permettre à l’ascenseur sur lequel il
@@ -1177,7 +1064,7 @@ les satisfaire (par exemple, norme harmonisée),
 
 Mise à jour selon le ch. II de l’O du 17 août 2005 (RO 2005 4265).
 
-19
+17
 
 819.13
 
@@ -1218,7 +1105,7 @@ d’apporter au composant de sécurité approuvé, y compris de nouvelles
 extensions ou variantes non précisées au dossier technique initial (point 3
 premier tiret). L’organisme d’évaluation de la conformité selon l’art. 10
 examine ces modifications et informe le demandeur si l’attestation d’examen
-de type reste valable27.
+de type reste valable29.
 
 7
 
@@ -1233,9 +1120,9 @@ qu’il a retirés.
 
 8
 
-27
+29
 
-20
+18
 
 L’attestation d’examen de type, les dossiers et la correspondance se rapportant aux procédures d’examen de type sont rédigés dans l’une des langues
 officielles de la Confédération ou en anglais.
@@ -1295,7 +1182,7 @@ l’ascenseur modèle soumis à examen (art. 2, al. 1, let. e, et 3a de la prés
 utilisés dans la fabrication de l’ascenseur,
 – éventuellement les résultats d’essais ou de calculs effectués ou soustraités par le fabricant,
 
-21
+19
 
 819.13
 
@@ -1336,7 +1223,7 @@ apportées ou qu’il envisage d’apporter à l’ascenseur approuvé, y compri
 nouvelles extensions ou variantes non précisées au dossier technique initial
 (voir point 3, premier tiret). L’organisme d’évaluation de la conformité selon
 l’art. 10 examine ces modifications et informe le demandeur si l’attestation
-d’examen de type reste valable28.
+d’examen de type reste valable30.
 
 7
 
@@ -1349,9 +1236,9 @@ communique aux autres organismes d’évaluation de la conformité selon
 l’art. 10 les informations utiles concernant les attestations d’examen de type
 qu’il a retirées.
 
-28
+30
 
-22
+20
 
 Si l’organisme d’évaluation de la conformité selon l’art. 10 l’estime nécessaire, il peut
 soit délivrer un complément à l’attestation initiale d’examen de type, soit demander
@@ -1373,7 +1260,7 @@ des attestations d’examen de type et de leurs compléments pendant dix ans à
 compter de la dernière date de fabrication de l’ascenseur conforme à
 l’ascenseur modèle.
 
-23
+21
 
 819.13
 
@@ -1422,7 +1309,7 @@ La charge nominale est celle qui est visée à l’annexe 1, point 5.
 A la suite de ces essais, l’organisme d’évaluation de la conformité selon
 l’art. 10 s’assurera qu’aucune déformation ou détérioration pouvant compromettre l’utilisation de l’ascenseur ne s’est produite.
 
-24
+22
 
 Sécurité des ascenseurs
 
@@ -1459,13 +1346,13 @@ L’attestation de contrôle final, les dossiers et la correspondance se rapport
 aux procédures de réception sont rédigés dans l’une des langues officielles
 de la Confédération ou en anglais.
 
-25
+23
 
 819.13
 
 Lutte contre les accidents
 
-Annexe 429
+Annexe 431
 (art. 9, al. 3, let. b)
 
 Assurance-qualité des produits «éléments de sécurité»
@@ -1510,9 +1397,9 @@ manière systématique et rationnelle sous la forme de mesures, de procédures
 et d’instructions écrites. Cette documentation sur le système d’assurance
 qualité permet une interprétation uniforme des programmes, plans, manuels
 et dossiers de qualité. Elle comprend, en particulier, une description adéquate:
-29
+31
 
-26
+24
 
 Mise à jour selon le ch. II de l’O du 17 août 2005 (RO 2005 4265).
 
@@ -1537,7 +1424,7 @@ personnel concerné, etc.
 
 3.3 L’organisme d’évaluation de la conformité selon l’art. 10 évalue le système
 d’assurance qualité pour déterminer s’il répond aux exigences visées au
-point 3.2. Il présume la conformité à ces exigences pour les systèmes d’assurance qualité qui mettent en oeuvre la norme harmonisée correspondante30.
+point 3.2. Il présume la conformité à ces exigences pour les systèmes d’assurance qualité qui mettent en oeuvre la norme harmonisée correspondante32.
 L’équipe d’auditeurs comprend au moins un membre ayant acquis, en tant
 qu’assesseur, l’expérience de la technologie des appareils de levage. La procédure d’évaluation comprend une visite dans les locaux du fabricant des
 composants de sécurité.
@@ -1559,12 +1446,12 @@ Surveillance sous la responsabilité de l’organisme d’évaluation de la conf
 sécurité remplit correctement les obligations qui résultent du système
 d’assurance qualité approuvé.
 
-30
+32
 
 Cette norme harmonisée (EN ISO 9003) sera complétée, si nécessaire, de façon à tenir
 compte de la spécificité des composants de sécurité.
 
-27
+25
 
 819.13
 
@@ -1587,7 +1474,7 @@ fonctionnement du système d’assurance qualité si nécessaire. Il fournit au
 fabricant des composants de sécurité un rapport de visite et, s’il y a eu essai,
 un rapport d’essai.
 
-28
+26
 
 5
 
@@ -1608,7 +1495,7 @@ informations pertinentes concernant les approbations de systèmes d’assurance 
 
 Sécurité des ascenseurs
 
-Annexe 531
+Annexe 533
 (art. 8, al. 2, et 9, al. 3, let. c)
 
 Assurance-qualité totale (module H)
@@ -1654,11 +1541,11 @@ qualité des composants de sécurité,
 – des spécifications techniques de conception, y compris les normes qui
 seront appliquées, et, lorsque les normes visées à l’art. 5 ne sont pas
 appliquées entièrement, des moyens qui seront utilisés pour que les
-31
+33
 
 Mise à jour selon le ch. II de l’O du 17 août 2005 (RO 2005 4265).
 
-29
+27
 
 819.13
 
@@ -1687,7 +1574,7 @@ matière de conception et de produit, ainsi que le fonctionnement efficace du sy
 3.3 L’organisme d’évaluation de la conformité selon l’art. 10 évalue le système
 d’assurance qualité pour déterminer s’il répond aux exigences visées au
 point 3.2. Il présume la conformité avec ces exigences pour les systèmes
-d’assurance qualité qui mettent en œuvre la norme harmonisée correspondante32.
+d’assurance qualité qui mettent en œuvre la norme harmonisée correspondante34.
 L’équipe d’auditeurs comprend au moins un membre ayant acquis, en tant
 qu’assesseur, l’expérience de la technologie des ascenseurs. La procédure
 d’évaluation comprend une visite dans les locaux du fabricant.
@@ -1704,9 +1591,9 @@ nécessaire.
 Il notifie sa décision au fabricant. La notification contient les conclusions du
 contrôle et la décision d’évaluation motivée.
 
-32
+34
 
-30
+28
 
 Cette norme harmonisée (EN ISO 9001) sera complétée, si nécessaire, de façon à tenir
 compte de la spécificité des composants de sécurité.
@@ -1753,11 +1640,11 @@ Lorsque ni le fabricant des composants de sécurité ni son représentant ne
 sont établis en Suisse, cette obligation de tenir la documentation technique à
 disposition incombe à la personne responsable de la mise sur le marché suisse des composants de sécurité.
 
-31
+29
 
 819.13
 
-32
+30
 
 Lutte contre les accidents
 
@@ -1775,7 +1662,7 @@ qualité complète sont rédigés dans l’une des langues officielles de la Con
 Sécurité des ascenseurs
 
 819.13
-Annexe 633
+Annexe 635
 (art. 9, al. 3, let. b)
 
 Vérification à l’unité (module G)
@@ -1816,7 +1703,7 @@ utilisés.
 
 4
 
-33
+35
 
 L’organisme d’évaluation de la conformité selon l’art. 10 examine le dossier
 technique et l’ascenseur et effectue les essais appropriés, définis dans la ou
@@ -1824,7 +1711,7 @@ les normes applicables visées à l’art. 5, ou des essais équivalents pour v�
 
 Mise à jour selon le ch. II de l’O du 17 août 2005 (RO 2005 4265).
 
-33
+31
 
 819.13
 
@@ -1840,7 +1727,7 @@ préconiser les moyens d’obtenir la conformité. Lorsque l’installateur de
 l’ascenseur demande à nouveau la vérification, il doit la demander au même
 organisme d’évaluation de la conformité selon l’art. 10.
 
-34
+32
 
 5
 
@@ -1857,7 +1744,7 @@ l’attestation de conformité pendant dix ans à compter de la mise sur le marc
 
 Sécurité des ascenseurs
 
-Annexe 734
+Annexe 736
 (art. 8, al. 2, et 9, al. 3, let. a)
 
 Conformité au type avec contrôle par sondage (module C)
@@ -1900,16 +1787,16 @@ Les éléments à prendre en compte pour le contrôle des composants de sécurit
 de la conformité selon l’art. 10 chargés de cette procédure en considérant les
 caractéristiques essentielles des composants de sécurité visés à l’annexe 11.
 
-34
+36
 
 Mise à jour selon le ch. II de l’O du 17 août 2005 (RO 2005 4265).
 
-35
+33
 
 819.13
 5
 
-36
+34
 
 Lutte contre les accidents
 
@@ -1921,7 +1808,7 @@ de la Confédération ou en anglais.
 
 Sécurité des ascenseurs
 
-Annexe 835
+Annexe 837
 (art. 8, al. 2, et 9, al. 1, let. a à c, ch. 2)
 
 Assurance-qualité des produits «ascenseurs» (module E)
@@ -1962,11 +1849,11 @@ b. de l’organigramme, des responsabilités des cadres et de leurs pouvoirs
 en matière de qualité des ascenseurs;
 c. des contrôles et des essais qui seront effectués avant la mise sur le marché dont, au minimum, les essais prévus à l’annexe 3, point 4 b;
 
-35
+37
 
 Mise à jour selon le ch. II de l’O du 17 août 2005 (RO 2005 4265).
 
-37
+35
 
 819.13
 
@@ -1983,7 +1870,7 @@ personnel concerné, etc.
 3.3 L’organisme d’évaluation de la conformité selon l’art. 10 évalue le système
 d’assurance qualité pour déterminer s’il répond aux exigences visées au
 point 3.2. Il présume la conformité avec ces exigences pour les systèmes
-d’assurance qualité qui mettent en oeuvre la norme harmonisée correspondante36.
+d’assurance qualité qui mettent en oeuvre la norme harmonisée correspondante38.
 L’équipe d’auditeurs comprend au moins un membre ayant acquis, en tant
 qu’assesseur, l’expérience de la technologie des ascenseurs. La procédure
 d’évaluation comprend une visite dans les locaux de l’installateur d’un ascenseur et une visite sur un chantier.
@@ -2010,9 +1897,9 @@ et d’essais et lui fournit toutes les informations nécessaires, et notamment:
 – la documentation sur le système d’assurance qualité,
 – la documentation technique,
 
-36
-
 38
+
+36
 
 Cette norme harmonisée (EN ISO 9003) sera complétée, si nécessaire, de façon à tenir
 compte de la spécificité des ascenseurs.
@@ -2051,13 +1938,13 @@ Chaque organisme d’évaluation de la conformité selon l’art. 10 communique
 aux autres organismes d’évaluation de la conformité selon l’art. 10 les
 informations pertinentes concernant les approbations de systèmes d’assurance qualité délivrées ou retirées.
 
-39
+37
 
 819.13
 
 Lutte contre les accidents
 
-Annexe 937
+Annexe 939
 (art. 8, al. 2, et 9, al. 1, let. c et d)
 
 Assurance-qualité totale (module H)
@@ -2102,9 +1989,9 @@ qualité des ascenseurs,
 seront appliquées et, lorsque les normes visées à l’art. 5 ne sont pas
 appliquées entièrement, des moyens qui seront utilisés pour que les exigences de la présente ordonnance qui s’appliquent aux ascenseurs
 soient respectées,
-37
+39
 
-40
+38
 
 Mise à jour selon le ch. II de l’O du 17 août 2005 (RO 2005 4265).
 
@@ -2144,7 +2031,7 @@ les limites de validité de ce certificat et les données nécessaires à l’id
 L’organisme d’évaluation de la conformité selon l’art. 10 évalue le système
 d’assurance qualité pour déterminer s’il répond aux exigences visées au
 point 3.2. Il présume la conformité avec ces exigences pour les systèmes
-d’assurance qualité qui mettent en œuvre la norme harmonisée correspondante38.
+d’assurance qualité qui mettent en œuvre la norme harmonisée correspondante40.
 L’équipe d’auditeurs comprend au moins un membre ayant acquis, en tant
 qu’assesseur, l’expérience de la technologie des ascenseurs. La procédure
 d’évaluation comprend une visite dans les locaux de l’installateur d’un
@@ -2155,12 +2042,12 @@ contient les conclusions du contrôle et la décision d’évaluation motivée.
 système d’assurance qualité tel qu’il est approuvé et à faire en sorte qu’il
 demeure adéquat et efficace.
 
-38
+40
 
 Cette norme harmonisée (EN ISO 9001) sera complétée, si nécessaire, de façon à tenir
 compte de la spécificité des ascenseurs.
 
-41
+39
 
 819.13
 
@@ -2199,7 +2086,7 @@ fonctionnement du système d’assurance qualité, si nécessaire. Il fournit un
 rapport de la visite à l’installateur d’un ascenseur et, s’il y a eu essai, un rapport d’essai.
 5
 
-42
+40
 
 L’installateur d’un ascenseur tient à la disposition des autorités pendant dix
 ans à compter de la date de mise sur le marché de l’ascenseur:
@@ -2229,13 +2116,13 @@ d’assurance qualité délivrées ou retirées.
 Les dossiers et la correspondance se rapportant aux procédures d’assurance
 qualité complète sont rédigés dans l’une des langues officielles de la Confédération ou en anglais.
 
-43
+41
 
 819.13
 
 Lutte contre les accidents
 
-Annexe 1039
+Annexe 1041
 (art. 8, al. 2, et 9, al. 1, let. a à c, ch. 3)
 
 Assurance-qualité de la production (module D)
@@ -2279,11 +2166,11 @@ cadres et de leurs pouvoirs en ce qui concerne la qualité des ascenseurs,
 – des procédés de fabrication, des techniques de contrôle et d’assurance
 qualité, des techniques et des actions systématiques qui seront appliqués,
 – des examens et des essais qui seront effectués avant, pendant et après
-l’installation40,
-39
-40
+l’installation42,
+41
+42
 
-44
+42
 
 Mise à jour selon le ch. II de l’O du 17 août 2005 (RO 2005 4265).
 Ces essais comprennent, au minimum, les essais prévus à l’annexe 3, point 4 b.
@@ -2304,7 +2191,7 @@ d’assurance qualité.
 
 3.3 L’organisme d’évaluation de la conformité selon l’art. 10 évalue le système
 d’assurance qualité pour déterminer s’il satisfait aux exigences visées au
-point 3.2. Il présume la conformité avec ces exigences des systèmes d’assurance qualité qui mettent en oeuvre la norme harmonisée correspondante41.
+point 3.2. Il présume la conformité avec ces exigences des systèmes d’assurance qualité qui mettent en oeuvre la norme harmonisée correspondante43.
 L’équipe d’auditeurs comprend au moins un membre ayant acquis, en tant
 qu’assesseur, l’expérience de la technologie des ascenseurs. La procédure
 d’évaluation comporte une visite d’inspection dans les installations de
@@ -2332,12 +2219,12 @@ les informations nécessaires, notamment:
 – les dossiers de qualité, tels que les rapports d’inspection et les données
 d’essais, les données d’étalonnage, les rapports sur la qualification du
 personnel concerné, etc.
-41
+43
 
 Cette norme harmonisée (EN ISO 9002) sera complétée, si nécessaire, de façon à tenir
 compte de la spécificité des ascenseurs.
 
-45
+43
 
 819.13
 
@@ -2352,7 +2239,7 @@ faire effectuer des essais pour vérifier le bon fonctionnement du système
 d’assurance qualité, si nécessaire. Il fournit à l’installateur un rapport de la
 visite et, s’il y a eu essai, un rapport d’essai.
 
-46
+44
 
 5
 
@@ -2416,10 +2303,10 @@ Dispositifs de sécurité sur vérins des circuits hydrauliques de puissance lor
 Dispositifs de sécurité électriques sous forme d’interrupteurs de sécurité
 comprenant des composants électroniques.
 
-47
+45
 
 819.13
 
-48
+46
 
 Lutte contre les accidents
