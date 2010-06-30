@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/363_375_420"
 title: "Ordonnance du 8 mai 1934 sur le contrôle du commerce des métaux précieux et des ouvrages en métaux précieux (Ordonnance sur le contrôle des métaux précieux, OCMP)"
 short: "OCMP"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/363_375_420/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-363_375_420-20080101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/363_375_420/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-363_375_420-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et des ouvrages en métaux précieux
 941.311
 
 (Ordonnance sur le contrôle des métaux précieux, OCMP)1
-du 8 mai 1934 (Etat le 1er janvier 2008)
+du 8 mai 1934 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 59 de la loi fédérale du 20 juin 1933 sur le contrôle du commerce des
@@ -50,13 +50,13 @@ n’a pas à statuer lui-même de par la loi;
 
 d.
 
-...5
+…5
 
 e.
 
-...6
+…6
 
-RO 50 375 et RS 10 146
+RO 50 375; RS 10 146
 1
 Nouvelle teneur selon le ch. I de l’O du 17 fév. 1993, en vigueur depuis le 1er avril 1993
 (RO 1993 984).
@@ -134,7 +134,7 @@ III. Bureau central de contrôle
 1. Organisation
 
 Le bureau central de contrôle est rattaché à la Direction générale des
-douanes. ...8
+douanes. …8
 Art. 4
 
 2. Attributions
@@ -172,23 +172,20 @@ f.
 
 de délivrer et de retirer les autorisations d’exercer aux essayeurs du commerce (art. 29 et 34);
 
-g.
-
-de délivrer et de retirer les patentes commerciales et les patentes de fondeur (art. 145. 151 et 166);
-
+g.12 de délivrer et de retirer les patentes de fondeur (art. 165, 166a
+et 166b);
 h.
 
 de surveiller l’essayage des produits de la fonte (art. 173 à
 178);
 
-i.12 d’enregistrer et de conserver les documents et la correspondance envoyés par les bureaux de contrôle, par les essayeurs
-du commerce et les détenteurs de patentes commerciales et de
-patentes de fondeur;
-k.13 de fournir les poinçons officiels et de détruire les poinçons devenus inutilisables (art. 113 et 114);
-l.14 de surveiller le marché intérieur (art. 15, al. 2);
-m.15 de statuer sur les recours dirigés contre les décisions prises par
+i.13 d’enregistrer et de conserver les documents et la correspondance envoyés par les bureaux de contrôle, par les essayeurs
+du commerce et les détenteurs de patentes de fondeur;
+k.14 de fournir les poinçons officiels et de détruire les poinçons devenus inutilisables (art. 113 et 114);
+l.15 de surveiller le marché intérieur (art. 15, al. 2);
+m.16 de statuer sur les recours dirigés contre les décisions prises par
 les bureaux de contrôle et les essayeurs du commerce;
-n.16 de tenir les comptes afférents aux droits et taxes revenant à la
+n.17 de tenir les comptes afférents aux droits et taxes revenant à la
 Caisse fédérale.
 
 9
@@ -199,6 +196,7 @@ Caisse fédérale.
 14
 15
 16
+17
 
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
@@ -206,8 +204,10 @@ Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1e
 (RO 1995 3113).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
+Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
@@ -223,7 +223,7 @@ Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1e
 
 Commerce
 
-Art. 517
+Art. 518
 Art. 6
 IV. Bureaux de
 contrôle
@@ -246,7 +246,7 @@ vernements cantonaux, ainsi que celui des associations économiques
 intéressées, en leur faisant connaître exactement les prestations financières qui pourront leur être demandées si le bureau est créé. Le département peut exiger des sûretés pour ces prestations.
 3 Le département règle l’organisation des bureaux fédéraux de con-
 
-trôle. Les fonctionnaires et les essayeurs-jurés18 ont qualité de fonctionnaires de l’administration des douanes et sont soumis aux prescriptions de service édictées par cette dernière.
+trôle. Les fonctionnaires et les essayeurs-jurés19 ont qualité de fonctionnaires de l’administration des douanes et sont soumis aux prescriptions de service édictées par cette dernière.
 Art. 7
 bb. Bureaux
 cantonaux de
@@ -270,8 +270,8 @@ une commission de surveillance. Dans chaque commission de surveillance un siège
 
 création a été approuvée par le département.
 
-17
 18
+19
 
 4
 
@@ -320,7 +320,7 @@ le département.
 
 contrôle doivent être approuvés par le département de même les prescriptions que les cantons, communes ou associations édictent sur les
 cautions à fournir par les agents des bureaux qu’ils ont constitués.
-Art. 919
+Art. 920
 c. Suppression
 de bureaux de
 contrôle
@@ -336,7 +336,7 @@ installations ou sa gestion ne satisfont plus aux prescriptions en vigueur, un d
 communes ou aux associations économiques intéressées pour remédier
 aux imperfections.
 
-19
+20
 
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
@@ -347,7 +347,7 @@ Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1e
 
 Commerce
 
-Art. 10 à 1320
+Art. 10 à 1321
 Art. 14
 2. Compétence:
 a. D’attribution
@@ -370,7 +370,7 @@ mesures d’ordre procède provisoirement aux constatations nécessaires
 et avise le bureau central en lui envoyant les actes. Il appartient à ce
 dernier de décider des mesures à prendre.
 
-Art. 1521
+Art. 1522
 b. Territoriale
 
 1 Le bureau central attribue un rayon d’activité déterminé aux bureaux
@@ -393,8 +393,8 @@ ont besoin. Le bureau central édictera à ce sujet les instructions nécessaire
 conservés sous clef; on veillera qu’ils soient utilisés seulement par les
 personnes habilitées à s’en servir.
 
-20
 21
+22
 
 6
 
@@ -436,7 +436,7 @@ livres
 inscrits au fur et à mesure qu’ils arrivent les ouvrages présentés au
 contrôle, leur traitement et leur renvoi. Chaque opération porte un
 numéro de contrôle.
-2 ...22
+2 …23
 3 Le bureau de contrôle tient un livre de caisse où il inscrit les recettes
 
 et les dépenses.
@@ -463,7 +463,7 @@ les ressources dont ils disposent pour garantir l’exécution du service.
 Le budget est soumis pour approbation au bureau central. Les observations de ce dernier sont portées à la connaissance du gouvernement
 cantonal intéressé, qui remédiera aux défectuosités relevées.
 
-22
+23
 
 Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
 
@@ -492,8 +492,8 @@ sède un diplôme fédéral d’essayeur-juré.
 
 qui remplit les conditions personnelles requises pour cette fonction et
 qui a subi avec succès l’examen fédéral.
-Art. 2123
-20 ans et jouir d’une bonne réputation. La bonne réputation est prouvée par la production d’un extrait du casier judiciaire central suisse.
+Art. 2124
+20 ans et jouir d’une bonne réputation. La bonne réputation est prouvée par la production d’un extrait du casier judiciaire suisse. 25
 2 Le candidat doit avoir suivi une formation adéquate dans un bureau
 
 fédéral ou cantonal de contrôle ou chez un essayeur du commerce. En
@@ -515,27 +515,30 @@ aa. Commission
 
 sion de trois membres. Celle-ci se compose d’un fonctionnaire dirigeant du bureau central comme président, d’un professeur de l’Ecole
 polytechnique fédérale et d’un essayeur juré. Les deux derniers membres sont nommés par le Conseil fédéral pour une période de trois
-ans24.
+ans26.
 2 La commission d’examen se réunit sur convocation de son président.
-3 ...25
+3 …27
 
-23
 24
 25
+26
+27
 
 8
 
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
-Actuellement «de quatre ans» (art. 14 al. 1 de l’O du 3 juin 1996 sur les commissions
-(RS 172.31).
+Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+Actuellement «de quatre ans» (art. 8g al. 1 de l’O du 25 nov. 1998 sur l’organisation du
+gouvernement et de l’administration (RS 172.010.1).
 Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
 
 Ordonnance sur le contrôle des métaux précieux
 
 941.311
 
-Art. 2326
+Art. 2328
 bb. Organisation
 de l’examen
 
@@ -565,7 +568,7 @@ diplôme
 
 central délivre le diplôme fédéral d’essayeur juré et assermente le
 candidat, lequel jure ou promet de remplir fidèlement ses fonctions.
-2 ...27
+2 …29
 
 Art. 26
 2. Devoirs
@@ -587,8 +590,8 @@ nature, doivent être tenues secrètes.
 toute infraction aux prescriptions de la loi qu’ils découvrent dans
 l’exercice de leur activité professionnelle.
 
-26
-27
+28
+29
 
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
@@ -600,27 +603,24 @@ Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
 
 Commerce
 
-Art. 2728
+Art. 2730
 Art. 28
 VI. Essayeurs du
 commerce
 1. Définition de
-l’activité29
+l’activité31
 
 1 Les essayeurs du commerce ont le droit de déterminer, pour le comp-
 
 te de tiers, le titre des matières pour la fonte et des produits de la
-fonte.30
-2 Il leur est permis de faire à la fois le commerce des matières pour la
+fonte.32
+2 Ils ne sont pas autorisés à contrôler et à poinçonner officiellement
 
-fonte et des produits de la fonte et de fabriquer industriellement des
-produits de la fonte en vertu d’une patente commerciale et d’une
-patente de fondeur (art. 24 et 30 de la loi). En revanche, les essayeurs
-du commerce ne sont pas autorisés à contrôler et à poinçonner officiellement des ouvrages en métaux précieux.
-3 L’acquisition d’une patente commerciale ou d’une patente de fondeur
+des ouvrages en métaux précieux. 33
+3 L’acquisition d’une patente de fondeur est régie par les prescriptions
 
-est régie par les prescriptions des art. 145 à 149, 165.31
-Art. 2932
+des art. 165 à 165c. 34
+Art. 2935
 2. Autorisation
 d’exercer
 
@@ -639,30 +639,37 @@ suisse du commerce.
 4 Le bureau central tient un registre des titulaires dont il publie pério-
 
 diquement le contenu.
-Art. 3033
+Art. 3036
 3. Poinçon
 d’essayeur
-
-28
-29
-30
-31
-32
-33
-
-10
 
 1 L’essayeur du commerce doit avoir un poinçon qu’il appose sur les
 
 produits de la fonte essayés par lui (art. 173 à 176).
+2 Le poinçon comprend le nom encadré, entier ou abrégé du titulaire et
+
+le mot «essayeur». L’essayeur du commerce, également titulaire d’une
+patente de fondeur selon l’art. 30, al. 1, de la loi, peut déposer un
+poinçon combiné d’essayeur-fondeur.
+30
+31
+32
+33
+34
+35
+36
+
+10
 
 Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
+Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
@@ -672,11 +679,6 @@ Ordonnance sur le contrôle des métaux précieux
 
 941.311
 
-2 Le poinçon comprend le nom encadré, entier ou abrégé du titulaire et
-
-le mot «essayeur». L’essayeur du commerce, également titulaire d’une
-patente de fondeur selon l’art. 30, al. 1, de la loi, peut déposer un
-poinçon combiné d’essayeur-fondeur.
 3 Les prescriptions concernant le dépôt d’un poinçon de maître, pré-
 
 vues au chapitre 4, sont applicables par analogie au dépôt du poinçon
@@ -699,11 +701,11 @@ sionnelle, découvre des infractions aux prescriptions de la loi doit les
 signaler immédiatement au bureau central. S’il soupçonne l’auteur
 d’avoir commis un autre acte illicite, il avisera l’autorité de police ou
 l’autorité judiciaire compétente.
-Art. 3234
+Art. 3237
 
-5. ...
+5. …
 
-Art. 3335
+Art. 3338
 6. Enregistrement
 
 1 Les essayeurs du commerce enregistrent les documents ainsi que les
@@ -722,13 +724,18 @@ tribunaux civils compétents.
 
 sa charge ou que son incapacité est établie, le bureau central peut lui
 retirer l’autorisation d’exercer. L’occasion doit être donnée à l’intéressé de se justifier; la justification sera présentée par écrit et accompagnée des preuves nécessaires. Le retrait de l’autorisation est notifié à
+l’intéressé par écrit, avec indication des motifs. …39. Lorsque la décision est devenue exécutoire, elle est publiée dans la Feuille officielle
+suisse du commerce.
 
-34
-35
+37
+38
+39
 
 Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
+Phrase abrogée par le ch. IV 82 de l’O du 22 août 2007 relative à la mise à jour formelle
+du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 11
 
@@ -736,14 +743,12 @@ Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1e
 
 Commerce
 
-l’intéressé par écrit, avec indication des motifs. ...36. Lorsque la décision est devenue exécutoire, elle est publiée dans la Feuille officielle
-suisse du commerce.
 3 Le bureau central inspecte les locaux commerciaux, la gestion, la
 
 tenue des registres, la comptabilité et les stocks des essayeurs du
-commerce.37
+commerce.40
 
-Chapitre II.38
+Chapitre II.41
 Dispositions sur les catégories d’ouvrages et le titre
 Art. 35
 Alliage et titre
@@ -763,6 +768,44 @@ elle-même une fois séparée du support sur lequel elle a été déposée.
 3 En ce qui concerne les ouvrages électroformés, le titre de l’objet,
 
 entièrement fondu, doit être au moins équivalent au titre insculpé.
+Art. 35a42
+Déchets
+
+40
+41
+42
+
+12
+
+Sont réputés déchets provenant de la mise en œuvre des métaux précieux ou de leurs alliages au sens de l’art. 1, al. 3, let. b, de la loi:
+a.
+
+les limailles, bûchilles, rognures, déchets de polissage,
+d’argentage, de dorage, de platinage, de palladiage; les cendres
+et les balayures; les pièces travaillées ou ébauchées hors
+d’usage; les déchets de lingots, plaques, fils et rondelles ainsi
+que les déchets provenant de la fabrication d’ouvrages plaqués;
+
+b.
+
+les déchets de métaux précieux provenant de la technique dentaire;
+
+c.
+
+les déchets et résidus de métaux précieux provenant de tous
+autres industries et métiers.
+
+Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
+(RO 1995 3113).
+Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
+(RO 1995 3113).
+Introduit par le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+
+Ordonnance sur le contrôle des métaux précieux
+
+941.311
+
 Art. 36
 Soudures
 
@@ -775,24 +818,6 @@ l’emploi de soudures de titre plus faible ou constituées d’autres matériau
 3 En ce qui concerne les soudures mentionnées à l’al. 2, une tolérance
 
 de 10 millièmes au plus est accordée sur le titre de l’ouvrage entièrement fondu.
-
-36
-37
-38
-
-12
-
-Phrase abrogée par le ch. IV 82 de l’O du 22 août 2007 relative à la mise à jour formelle
-du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-
-Ordonnance sur le contrôle des métaux précieux
-
-941.311
-
 Art. 37
 Ouvrages fourrés 1 Les ouvrages en métaux précieux et les parties en métaux précieux
 
@@ -827,8 +852,14 @@ Ouvrages mixtes
 
 Sont réputés ouvrages mixtes les ouvrages fabriqués à partir de métaux
 précieux différents, à un titre légal.
-Art. 41
 
+13
+
+941.311
+
+Commerce
+
+Art. 41
 Ouvrages
 multimétaux
 
@@ -842,14 +873,8 @@ composants
 L’utilisation de mécanismes ou de composants d’autres matières que
 celles de l’ouvrage en métal précieux peut être autorisée pour des
 motifs techniques. Le bureau central fixe les modalités.
-
-13
-
-941.311
-
-Commerce
-
 Art. 43
+
 Ouvrages
 plaqués
 
@@ -883,6 +908,8 @@ Perfectionnements de surface
 et combinaisons
 de couleurs
 
+14
+
 Le bureau central émet les prescriptions nécessaires concernant:
 a.
 
@@ -895,13 +922,13 @@ b.
 les combinaisons de couleurs des alliages métalliques utilisés
 dans les ouvrages mixtes et les ouvrages multimétaux.
 
-Chapitre III.39 Indication du titre, désignations et mentions
+Ordonnance sur le contrôle des métaux précieux
+
+941.311
+
+Chapitre III.43 Indication du titre, désignations et mentions
 Art. 45
 Exceptions
-
-39
-
-14
 
 1 Ne sont pas soumis aux prescriptions concernant le marquage:
 
@@ -920,13 +947,6 @@ les instruments de musique;
 d.
 
 les objets d’art destinés à des collections publiques.
-
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-
-Ordonnance sur le contrôle des métaux précieux
-
-941.311
 
 2 Les indications relatives à la qualité figurant sur les ouvrages men-
 
@@ -965,6 +985,18 @@ Ouvrages mixtes
 
 bles par leur couleur, l’indication du titre doit être apposée sur chaque
 métal précieux.
+
+43
+
+Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
+(RO 1995 3113).
+
+15
+
+941.311
+
+Commerce
+
 2 Si, pour des motifs techniques ou esthétiques, l’indication ne peut
 
 être apposée sur une partie, elle peut l’être sur une autre partie.
@@ -974,12 +1006,6 @@ seule l’indication de titre du métal le moins précieux peut être apposée.
 Les métaux précieux sont classés dans l’ordre de valeur progressif
 suivant: argent, palladium, or, platine.
 4 Le bureau central règle les détails.
-
-15
-
-941.311
-
-Commerce
 
 Art. 48
 Ouvrages
@@ -1003,58 +1029,72 @@ genre de métal ou le mot «métal».
 être apposée sur une partie, elle peut l’être sur une autre partie.
 3 Le bureau central règle les détails.
 
-Art. 49
+Art. 4944
 Ouvrages
 plaqués
 
-1 Les ouvrages plaqués peuvent porter l’une des indications suivantes:
+1 Les ouvrages plaqués peuvent être marqués de la façon suivante:
 
 a.
 
-une des lettres désignant le type de revêtement, à savoir:
+avec le mot «plaqué» accompagné de la mention du procédé de
+fabrication désigné par l’une des lettres suivantes:
 1. «L» pour le plaqué laminé,
-2. «P» pour tous les autres types de plaqué,
-3. «C» pour «coiffe or» sur les boîtes de montre et leurs parties complémentaires.
+2. «G» pour le plaqué galvanique; et
 
 b.
 
-les chiffres indiquant l’épaisseur du revêtement en micromètres et
+avec un poinçon de maître.
+
+2 Le marquage peut être complété par le nom du métal de recouvre-
+
+ment, l’indication de l’épaisseur en micromètres et le mot «microns»,
+en toutes lettres ou abrégé.
+3 Lorsque
+
+des nécessités techniques ou esthétiques empêchent le
+marquage d’une partie pour elle-même, le marquage peut être apposé
+sur l’autre partie.
+
+4 Les boîtes de montre plaquées or et leurs parties complémentaires
+
+peuvent aussi porter les indications suivantes:
+a.
+
+44
+
+16
+
+avec deux lettres désignant le type de revêtement, à savoir:
+1. «GR» pour le plaqué laminé,
+2. «GP» pour tous les autres types de plaqué,
+
+Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+
+Ordonnance sur le contrôle des métaux précieux
+
+3.
+
+941.311
+
+«GC» pour les «coiffes or»;
+
+b.
+
+avec les chiffres indiquant l’épaisseur du revêtement en
+micromètres; et
 
 c.
 
-un poinçon de maître.
+avec un poinçon de maître.
 
-2 Les ouvrages peuvent aussi porter les indications suivantes:
-
-a.
-
-le mot «plaqué», accompagné du procédé de fabrication désigné par l’une des lettres suivantes:
-1. «L» pour «laminé»,
-2. «G» pour «galvanique» et
-
-b.
-
-un poinçon de maître.
-
-3 Les désignations mentionnées à l’al. 2 peuvent être complétées par le
-
-nom du métal de recouvrement, l’indication de l’épaisseur en micromètres et le mot «microns», en toutes lettres ou abrégé.
-4 Le marquage peut être apposé sur une partie non plaquée si, pour des
-
-motifs techniques ou esthétiques, la désignation ne peut être apposée
-sur la partie plaquée.
 5 Le
 
 bureau central émet des prescriptions concernant l’admission
 d’autres désignations, dont celle des ouvrages partiellement plaqués.
-
-16
-
-Ordonnance sur le contrôle des métaux précieux
-
-941.311
-
 Art. 50
+
 1 Sont interdites pour les ouvrages plaqués et les similis les indications
 Désignations
 interdites sur les
@@ -1084,19 +1124,34 @@ table et couverts
 
 L’indication de la quantité d’argent déposée est admise pour les ustensiles de table et les couverts. Le bureau central émet les prescriptions
 nécessaires.
-Art. 52
+Art. 5245
 
 Fournitures et
 produits semiouvrés
 
-L’indication du titre et le poinçon de maître peuvent être apposés sur
-les composants (fournitures), ainsi que sur les ouvrages ou parties
-d’ouvrages non terminés (produits semi-ouvrés). Celui qui assemble
-ou termine l’ouvrage est responsable de la conformité de sa désignation et de sa composition.
-Art. 53 à 57
-...
+1 L’indication du titre et le poinçon de maître peuvent être apposés sur
 
-Chapitre IV.40 Poinçon du maître
+les composants (fournitures), ainsi que sur les produits semi-ouvrés.
+Celui qui assemble ou termine l’ouvrage est responsable de la conformité de sa désignation et de sa composition.
+2 Sont réputés semi-ouvrés les produits tels que les plaques, fils, tubes,
+
+profilés et pièces ébauchées, à un titre légal, destinés à la fabrication
+d’ouvrages.
+Art. 53 à 57
+…
+
+45
+
+Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+
+17
+
+941.311
+
+Commerce
+
+Chapitre IV.46 Poinçon du maître
 Art. 58
 Poinçon de
 maître
@@ -1111,17 +1166,6 @@ poinçon de maître.
 3 Les bureaux de contrôle peuvent apposer leur marque, reproduite au
 
 ch. 2 de l’annexe, en lieu et place du poinçon de maître:
-40
-
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-
-17
-
-941.311
-
-Commerce
-
 a.
 
 sur les ouvrages fabriqués par des particuliers non titulaires
@@ -1171,6 +1215,17 @@ poinçon de maître collectif.
 ment.
 3 Le règlement doit être approuvé par le bureau central.
 
+46
+
+18
+
+Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
+(RO 1995 3113).
+
+Ordonnance sur le contrôle des métaux précieux
+
+941.311
+
 Art. 61
 Forme du
 poinçon de
@@ -1191,15 +1246,9 @@ Art. 63
 
 Priorité
 
-18
-
 Le droit au poinçon de maître revient à celui qui, le premier, en a présenté la reproduction au bureau central.
-
-Ordonnance sur le contrôle des métaux précieux
-
-941.311
-
 Art. 64
+
 Motifs
 d’exclusion
 
@@ -1263,6 +1312,11 @@ les nom et prénom ou la raison sociale du requérant;
 b.
 
 le siège social et le domicile;
+19
+
+941.311
+
+Commerce
 
 c.
 
@@ -1287,12 +1341,6 @@ sociale, le numéro de contrôle personnel ainsi que le siège social et le domi
 c.
 
 la date et la signature du requérant ou de son représentant.
-
-19
-
-941.311
-
-Commerce
 
 3 Doivent être joints à la demande d’enregistrement:
 
@@ -1341,6 +1389,8 @@ un nouveau délai ou rejette la demande.
 Art. 69
 Enregistrement
 
+20
+
 1 Le bureau central enregistre le poinçon de maître lorsque:
 
 a.
@@ -1355,17 +1405,14 @@ c.
 
 la taxe d’enregistrement a été payée.
 
-2 Le bureau central délivre au titulaire du poinçon de maître une attes-
-
-tation d’enregistrement. Cette attestation sert de pièce de légitimation
-pour utiliser le poinçon de maître.
-
-20
-
 Ordonnance sur le contrôle des métaux précieux
 
 941.311
 
+2 Le bureau central délivre au titulaire du poinçon de maître une attes-
+
+tation d’enregistrement. Cette attestation sert de pièce de légitimation
+pour utiliser le poinçon de maître.
 Art. 70
 Prorogation de
 l’enregistrement
@@ -1440,15 +1487,14 @@ la date d’enregistrement;
 g.
 
 les modifications et radiations.
-
-3 Le registre des poinçons de maître est public.
-4 Les bureaux de contrôle tiennent une copie du registre.
-
 21
 
 941.311
 
 Commerce
+
+3 Le registre des poinçons de maître est public.
+4 Les bureaux de contrôle tiennent une copie du registre.
 
 Art. 74
 Conservation
@@ -1477,7 +1523,7 @@ indiquer les numéros des divers ayants droit.
 4 Les modifications et radiations sont également publiées.
 
 Art. 76 à 80
-...
+…
 
 Chapitre V. Contrôle et poinçonnement officiel
 Art. 81
@@ -1487,36 +1533,34 @@ I. But du contrôle
 
 les ouvrages multimétaux sont conformes au titre légal et aux autres
 exigences matérielles, et s’ils portent les désignations et mentions
-prescrites.41
+prescrites.47
 2 Si c’est le cas, le poinçon officiel est apposé sur les ouvrages.
 
 Art. 82
 II. Contrôle:
 1. Obligatoire
 
-41
-42
+47
 
 22
 
 1 Les boîtes de montre en métaux précieux ne doivent être mises dans
 
-le commerce qu’après avoir été contrôlées et poinçonnées officiellement.42 Cette prescription s’applique également aux boîtes de montre
-destinées à l’exportation et conformes à un titre légal exigé par la
-législation du pays de destination.
+le commerce qu’après avoir été contrôlées et poinçonnées officielle-
 
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le
-1er août 1995 (RO 1995 3113).
 
 Ordonnance sur le contrôle des métaux précieux
 
 941.311
 
+ment.48 Cette prescription s’applique également aux boîtes de montre
+destinées à l’exportation et conformes à un titre légal exigé par la
+législation du pays de destination.
 2 Les boîtes de montre sont réputées mises dans le commerce dès
 
-qu’elles ont quitté l’établissement où elles ont été fabriquées.43
+qu’elles ont quitté l’établissement où elles ont été fabriquées.49
 3 Le contrôle doit être requis par le fabricant de boîtes de montre au
 
 bureau de contrôle de son arrondissement, conformément à l’art. 13,
@@ -1528,14 +1572,14 @@ où le contrôle des boîtes est obligatoire. Demeurent réservées les disposit
 et les porte à la connaissance des intéressés par des instructions appropriées, qui sont complétées périodiquement. Ces instructions sont
 communiquées aux bureaux de douane qui sont compétents pour
 effectuer les vérifications à la sortie.
-Art. 8344
+Art. 8350
 2.Poinçonnement
 des ouvrages
 multimétaux
 
 Seuls les ouvrages multimétaux portant l’indication de titre et le poinçon de maître sur la partie en métal précieux peuvent être poinçonnés
 officiellement.
-Art. 8445
+Art. 8451
 
 III. Opérations
 1. Procédure
@@ -1556,13 +1600,15 @@ dans un état propre.
 férents, on les présentera au contrôle classés par genre et par titre.
 3 Les boîtes de montre doivent être présentées ouvertes au poinçon-
 
-nement officiel.46
+nement officiel.52
+48
+49
+50
+51
+52
 
-43
-44
-45
-46
-
+Nouvelle teneur de la phrase selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le
+1er août 1995 (RO 1995 3113).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
@@ -1582,14 +1628,14 @@ Commerce
 
 nement officiel. Si seules des parties d’ouvrages sont poinçonnées
 officiellement, le requérant assume, par sa signature, la responsabilité
-de la conformité des ouvrages terminés aux prescriptions légales.47
+de la conformité des ouvrages terminés aux prescriptions légales.53
 5 Dans la mesure du possible, les ouvrages doivent être présentés à un
 
 stade de fabrication permettant de limiter au minimum les risques de
 détérioration. Ils doivent être à un stade suffisamment avancé pour
-que, lors du finissage, ni les poinçons insculpés ni la marchandise ellemême ne puissent subir de modification.48
-Art. 8649
-Art. 8750
+que, lors du finissage, ni les poinçons insculpés ni la marchandise ellemême ne puissent subir de modification.54
+Art. 8655
+Art. 8756
 2. Contrôle
 formel
 
@@ -1602,19 +1648,19 @@ est conforme aux prescriptions.
 
 de poinçonnement, ou si leur marquage n’est pas conforme, le bureau
 de contrôle refuse le poinçonnement officiel.
-Art. 88 à 9051
-Art. 9152
+Art. 88 à 9057
+Art. 9158
 3. Contrôle
 matériel
 a. Contrôle du
 titre
 
-47
-48
-49
-50
-51
-52
+53
+54
+55
+56
+57
+58
 
 24
 
@@ -1636,20 +1682,20 @@ Ordonnance sur le contrôle des métaux précieux
 
 941.311
 
-Art. 9253
-Art. 9354
+Art. 9259
+Art. 9360
 b Prélèvement de
 matière
 
 Pour l’essai analytique des ouvrages, la matière nécessaire est prélevée
 en raclant ou en coupant la quantité nécessaire de métal. L’essai est
 effectué sur la matière propre, débarrassée de tout traitement de surface, soudure, résidus ou autres substances.
-Art. 9455
+Art. 9461
 Art. 95
 
 c. Restitution de
 la matière
-prélevée56
+prélevée62
 
 1 Les cornets, les boutons de retour et tous les autres déchets provenant
 
@@ -1660,7 +1706,7 @@ sation n’est due pour la diminution de poids.
 Art. 96
 d. Essais à la
 pierre de
-touche57
+touche63
 
 1 Les objets avec ornements fragiles, la joaillerie, les émaux ou les
 
@@ -1670,7 +1716,7 @@ essayés à la pierre de touche.
 2 Les boîtes de montre et autres ouvrages dont l’essai à la pierre de
 
 touche accuserait un résultat douteux sont soumis à l’essai analytique.
-Art. 9758
+Art. 9764
 e. Matière
 certifiée
 
@@ -1683,12 +1729,12 @@ cas de
 contestation
 1. Principe
 
-53
-54
-55
-56
-57
-58
+59
+60
+61
+62
+63
+64
 
 1 Si les ouvrages présentés au contrôle ne sont pas conformes au titre
 
@@ -1703,8 +1749,8 @@ Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1e
 (RO 1995 3113).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
-Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113). Nouvelle teneur selon l’art. 21
-de l’O du 17 août 2005 sur les taxes du contrôle des métaux précieux (RS 941.319).
+Nouvelle teneur selon l’art. 21 de l’O du 17 août 2005 sur les taxes du contrôle des métaux
+précieux (RO 2005 4317).
 
 25
 
@@ -1718,7 +1764,7 @@ porte sur le poinçon de maître.
 3 Si la contestation ne porte que sur certaines pièces des ouvrages
 
 remis, les autres pièces sont poinçonnées officiellement.
-Art. 9959
+Art. 9965
 2. Envoi au
 bureau central
 
@@ -1742,8 +1788,8 @@ remis (art. 17, al. 1, de la loi).
 
 2 La contre-expertise est opérée par les organes du bureau central ou
 
-par un autre bureau de contrôle, dans des cas exceptionnels.60
-Art. 10161
+par un autre bureau de contrôle, dans des cas exceptionnels.66
+Art. 10167
 
 b. Genre de la
 vérification
@@ -1764,12 +1810,12 @@ le bureau de contrôle à procéder au poinçonnement des ouvrages.
 2 Les ouvrages sont renvoyés au bureau de contrôle qui les poinçonne
 
 sans nouvelle vérification.
-3 ...62
+3 …68
 
-59
-60
-61
-62
+65
+66
+67
+68
 
 26
 
@@ -1811,7 +1857,7 @@ de sûreté
 1 En règle générale, les ouvrages dont le titre est contesté doivent être
 
 rendus inutilisables. Si la contestation ne porte que sur quelques parties de l’ouvrage, celles-ci sont seules rendues inutilisables.
-2 Les ouvrages rendus inutilisables sont restituées au requérant.63
+2 Les ouvrages rendus inutilisables sont restituées au requérant.69
 3 Demeurent réservées les dispositions sur la responsabilité des fonc-
 
 tionnaires et essayeurs-jurés en cas de destruction injustifiée d’un
@@ -1838,7 +1884,7 @@ bureau central inflige une amende d’ordre au requérant et l’invite à
 munir les ouvrages d’un poinçon de maître réglementaire. A cet effet,
 on rend au requérant les ouvrages non poinçonnés.
 
-63
+69
 
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
@@ -1849,7 +1895,7 @@ Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1e
 
 Commerce
 
-Art. 10764
+Art. 10770
 5. Frais
 
 1 Lorsque la contestation est fondée, le requérant doit acquitter les
@@ -1873,7 +1919,7 @@ aux dispositions ci-après.
 
 tion du poinçon, le bureau de contrôle demandera des instructions au
 bureau central.
-Art. 10965
+Art. 10971
 2. Poinçon
 officiel
 a. Genre
@@ -1884,15 +1930,15 @@ sont indiquées au ch. 1 de l’annexe.
 2 Les signes distinctifs des bureaux de contrôle sont indiqués au ch. 3
 
 de l’annexe.
-Art. 110 à 11266
+Art. 110 à 11272
 Art. 113
 b. Fourniture du
 poinçon
-officiel67
+officiel73
 
 1 Le poinçon officiel est fourni aux bureaux de contrôle par le bureau
 
-central. Il est remis au prix coûtant aux bureaux cantonaux.68
+central. Il est remis au prix coûtant aux bureaux cantonaux.74
 2 Les poinçons originaux et matrices servant à la confection des poin-
 
 çons sont conservés sous clef par le bureau central.
@@ -1900,11 +1946,11 @@ central. Il est remis au prix coûtant aux bureaux cantonaux.68
 
 poinçons remis à chaque bureau de contrôle.
 
-64
-65
-66
-67
-68
+70
+71
+72
+73
+74
 
 28
 
@@ -1922,7 +1968,7 @@ Ordonnance sur le contrôle des métaux précieux
 
 941.311
 
-Art. 11469
+Art. 11475
 c. Conservation
 dans les bureaux
 de contrôle et
@@ -1945,10 +1991,10 @@ contrôle
 
 des poinçons auprès des bureaux de contrôle. Il s’assure également
 comment les poinçons sont conservés et utilisés.
-2 ...70
+2 …76
 
-Art. 11671
-Art. 11772
+Art. 11677
+Art. 11778
 3. Apposition
 des poinçons sur
 les ouvrages
@@ -1963,7 +2009,7 @@ officiel doit être apposé.
 3 Si le marquage d’une boîte de montre est apposé à l’intérieur, une
 
 indication de titre au moins doit être visible à l’extérieur.
-Art. 117a73
+Art. 117a79
 4. Contrat
 
 1 Un contrat écrit peut être conclu avec le fabricant, contrat autorisant
@@ -1973,11 +2019,11 @@ ce dernier à apposer lui-même ou à faire apposer par son propre personnel le 
 
 de contrôle.
 
-69
-70
-71
-72
-73
+75
+76
+77
+78
+79
 
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
@@ -1986,7 +2032,7 @@ Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
 Introduit par l’art. 21 de l’O du 17 août 2005 sur les taxes du contrôle des métaux précieux
-(RS 941.319).
+(RO 2005 4317).
 
 29
 
@@ -1994,15 +2040,15 @@ Introduit par l’art. 21 de l’O du 17 août 2005 sur les taxes du contrôle d
 
 Commerce
 
-Art. 11874
+Art. 11880
 VI. Procédure de
 restitution des
 ouvrages
 
 Après le poinçonnement, le bureau de contrôle restitue les ouvrages au
 requérant contre paiement des droits et des frais.
-Art. 119 et 12075
-Art. 12176
+Art. 119 et 12081
+Art. 12182
 
 VII. Renouvellement du poinçonnement:
 1. Lorsque certaines parties des
@@ -2040,9 +2086,9 @@ poinçonnées, on procède au poinçonnement sans les essayer à nouveau. A déf
 3 Les prescriptions des art. 84 à 120 sont applicables par analogie.
 4 Pour le nouveau poinçonnement sans essai, il n’est perçu aucun droit.
 
-74
-75
-76
+80
+81
+82
 
 30
 
@@ -2056,17 +2102,17 @@ Ordonnance sur le contrôle des métaux précieux
 
 941.311
 
-Art. 12377
+Art. 12383
 VIII. Conservation des
 documents
 
 Le bureau de contrôle conserve pendant 5 ans tous les documents
 relatifs au contrôle et au poinçonnement officiel. Ils sont identifiés par
 le numéro du registre des opérations.
-Art. 124 et 12578
+Art. 124 et 12584
 
 Chapitre VI. Importation, exportation et transit
-Art. 12679
+Art. 12685
 I. Importation
 1. Ouvrages
 admis
@@ -2085,32 +2131,32 @@ commerce en Suisse avant d’avoir été soumises au contrôle et au
 poinçonnement officiel.
 3 Demeurent réservés les accords internationaux suivants:
 
-77
-78
-79
-80
-81
-82
 83
+84
+85
+86
+87
+88
+89
 
 a.
 
-convention du 15 novembre 197280 sur le contrôle et le poinçonnement des ouvrages en métaux précieux;
+convention du 15 novembre 197286 sur le contrôle et le poinçonnement des ouvrages en métaux précieux;
 
 b.
 
-convention du 14 février 197281 entre la Confédération suisse
+convention du 14 février 197287 entre la Confédération suisse
 et la République d’Autriche sur la reconnaissance réciproque
 des poinçons officiels apposés sur les boîtes de montres en métaux précieux;
 
 c.
 
-échange de lettres du 30 octobre 193582 entre la Suisse et
+échange de lettres du 30 octobre 193588 entre la Suisse et
 l’Espagne concernant le poinçonnement des métaux précieux;
 
 d.
 
-convention du 2 juin 198783 entre le Conseil fédéral suisse et le
+convention du 2 juin 198789 entre le Conseil fédéral suisse et le
 Gouvernement de la République française relative à la reconnaissance réciproque des poinçons officiels apposés sur les ouvrages en métaux précieux;
 
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
@@ -2131,11 +2177,11 @@ Commerce
 
 e.
 
-convention du 15 janvier 197084 entre la Confédération suisse
+convention du 15 janvier 197090 entre la Confédération suisse
 et la République italienne relative à la reconnaissance réciproque des poinçons apposés sur les ouvrages en métaux précieux.
 
-Art. 12785
-Art. 12886
+Art. 12791
+Art. 12892
 2. Exceptions
 
 Même s’ils ne sont pas conformes aux dispositions de la loi, les ouvrages suivants sont admis à l’importation:
@@ -2155,7 +2201,7 @@ d.
 
 cadeaux, souvenirs, etc., adressés à des particuliers par des particuliers ou envoyés à la demande de particuliers;
 
-e.87 objets importés dans le trafic touristique et réservés à l’usage
+e.93 objets importés dans le trafic touristique et réservés à l’usage
 exclusif de l’importateur ou destinés à être offerts;
 f.
 
@@ -2166,14 +2212,14 @@ g.
 les cadeaux d’ancienneté envoyés par des entreprises à leurs
 collaborateurs.
 
-Art. 12988
+Art. 12994
 3. Procédure
 a. Offices de
 dédouanement
 
 La Direction générale des douanes décide par quels bureaux de douane
 peuvent être importés les ouvrages soumis à la loi.
-Art. 13089
+Art. 13095
 
 b. Déclaration
 d’importation
@@ -2186,12 +2232,12 @@ tation et annoncés au bureau de contrôle compétent.
 officiel doivent être présentées au bureau de contrôle compétent,
 accompagnées d’une demande de poinçonnement.
 
-84
-85
-86
-87
-88
-89
+90
+91
+92
+93
+94
+95
 
 32
 
@@ -2200,7 +2246,7 @@ Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
 Nouvelle teneur selon le ch. 62 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
@@ -2210,7 +2256,7 @@ Ordonnance sur le contrôle des métaux précieux
 
 941.311
 
-Art. 13190
+Art. 13196
 c. Dédouanement
 
 1 Les bureaux de contrôle peuvent, lors du contrôle des ouvrages à
@@ -2225,8 +2271,8 @@ qu’il y ait infraction, ils sont renvoyés contre paiement des frais occasionn
 4 Les ouvrages qui répondent aux prescriptions légales sont transmis
 
 sans retard et sans frais au destinataire.
-Art. 132 et 13391
-Art. 13492
+Art. 132 et 13397
+Art. 13498
 4. Importation
 temporaire
 
@@ -2234,7 +2280,7 @@ Les échantillons de marchandises importés temporairement au sens de
 l’art. 20, al. 5, de la loi ne sont pas soumis aux prescriptions légales.
 Un dépôt de garantie peut être exigé pour en assurer la réexportation
 ou la mise en règle.
-Art. 13593
+Art. 13599
 
 II. Exportation
 1. Marquage des
@@ -2248,30 +2294,29 @@ que la composition des ouvrages corresponde à ces désignations.
 
 poinçon officiel (poinçon de garantie) indiqué au ch. 1 de
 l’annexe atteste que les indications de titre sont conformes aux prescriptions du pays de destination (art. 21, al. 3, de la loi).
-Art. 13694
+Art. 136100
 
 2. Procédure
 a. Bureaux de
 douane
 
-90
-91
-92
-93
-94
-
 La Direction générale des douanes décide par quels bureaux de douane
 les ouvrages soumis à la loi peuvent être exportés.
 
+96
+
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
+97
 Abrogés par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
+98
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
+99
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
-Nouvelle teneur selon le ch. 62 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+100 Nouvelle teneur selon le ch. 62 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 33
 
@@ -2279,12 +2324,12 @@ en vigueur depuis le 1er mai 2007 (RS 631.01).
 
 Commerce
 
-Art. 13795
+Art. 137101
 b. Déclaration
 d’exportation
 
 Les ouvrages soumis à la loi doivent être déclarés lors de leur exportation et annoncés au bureau de contrôle compétent.
-Art. 13896
+Art. 138102
 
 c. Exportation de 1 Les boîtes de montre qui, conformément à l’art. 82, al. 4, sont expéboîtes de montre
 non poinçonnées diées temporairement à l’étranger pour y être contrôlées et poin-
@@ -2293,7 +2338,7 @@ non poinçonnées diées temporairement à l’étranger pour y être contrôlé
 
 2 Un dépôt de garantie peut être exigé pour assurer leur réimportation.
 
-Art. 13997
+Art. 139103
 d. Dédouanement
 
 L’art. 131 est applicable au contrôle à l’exportation des ouvrages
@@ -2307,13 +2352,13 @@ légales
 concernant
 l’importation
 
-1 ...98
+1 …104
 2 Les ouvrages importés de l’étranger qui n’ont pas été introduits dans
 
 la circulation intérieure libre et qui sont restés sous surveillance douanière, mais qui seront réexpédiés non taxés à l’étranger avec des titres
 de transport suisses, ne peuvent être admis à l’exportation que si les
 conditions requises pour l’importation (art. 126 à 128) sont remplies
-(art. 22, al. 2, de la loi).99
+(art. 22, al. 2, de la loi).105
 3 Pour déterminer si ces conditions sont remplies, les art. 129 à 132
 
 seront appliqués par analogie.
@@ -2325,513 +2370,50 @@ entreposés
 
 l’entreposage, être munis, en vue de l’exportation, des indications de
 titre, poinçons de maître et mentions, prescrits aux art. 6 à 9 de la loi,
-ou être soumis au contrôle et au poinçonnement officiel.100
+ou être soumis au contrôle et au poinçonnement officiel.106
 
 2 Les dispositions des art. 129 à 132 sont applicables par analogie.
 
-95
-
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-96
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-97
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-98
-Abrogé par le ch. I de l’O du 17 fév. 1993 (RO 1993 984).
-99
-Nouvelle teneur selon le ch. 62 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
-100 Nouvelle teneur selon le ch. 62 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+101
+102
+103
+104
+105
+106
 
 34
+
+Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
+(RO 1995 3113).
+Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
+(RO 1995 3113).
+Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
+(RO 1995 3113).
+Abrogé par le ch. I de l’O du 17 fév. 1993 (RO 1993 984).
+Nouvelle teneur selon le ch. 62 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. 62 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 Ordonnance sur le contrôle des métaux précieux
 
 941.311
 
 Art. 141bis
-...
-
-Chapitre VII.
-Commerce des matières pour la fonte et des produits
-de la fonte
-Art. 142101
-I. Commerce
-soumis à la
-patente
-1. Notions
-
-1 Est réputé commerce à des fins industrielles, au sens de l’art. 24 de la
-
-loi, la continuité des opérations d’achat et de revente des matières pour
-la fonte et des produits de la fonte. Le fait que cette activité ne représente pas l’unique ou principale occupation ou ressource de son auteur
-est sans conséquence.
-2 Le courtage, l’échange et l’affinage pour des tiers sont assimilés à
-
-l’achat et à la revente au sens de l’art. 24 de la loi.
-Art. 143102
-2. Exceptions
-
-1 La
-
-patente commerciale n’est pas obligatoire pour les opérations
-suivantes:
-a.
-
-l’achat, par un fabricant ou un artisan, de lingots de travail ou
-de pièces ébauchées pour usages techniques (semi-ouvrés), en
-métaux précieux ou en alliages de métaux précieux à un titre
-légal, nécessaires à leurs fabrications;
-
-b.
-
-la vente, par un fabricant ou un artisan, des déchets de ses propres fabrications.
-
-2 La patente commerciale n’est pas nécessaire non plus en cas d’achat
-
-d’ouvrages usagés à des particuliers qui n’en font pas le commerce.
-Demeurent réservées les prescriptions cantonales concernant le commerce d’objets usagés.
-
-101
-
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-102 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-
-35
-
-941.311
-
-Commerce
-
-Art. 144103
-3. Définitions
-a. Déchets
-
-Sont réputés déchets provenant de la mise en œuvre des métaux précieux ou de leurs alliages au sens de l’art. 1, al. 3, let. b, de la loi:
-a.
-
-les limailles, bûchilles, rognures, déchets de polissage, d’argentage, de dorage, de platinage, de palladiage; les cendres et
-les balayures; les pièces travaillées ou ébauchées hors d’usage;
-les déchets de lingots, plaques, fils, rondelles, etc.; les déchets
-provenant de la fabrication d’ouvrages plaqués;
-
-b.
-
-les déchets de métaux précieux provenant de la technique dentaire;
-
-c.
-
-les déchets et résidus de métaux précieux provenant de tous
-autres industries et métiers.
-
-Art. 144a104
-b. Métaux
-précieux
-bancaires
-
-1 Sont réputés métaux précieux bancaires au sens de l’art. 24, al. 2, de
-
-la loi:
-a.
-
-les lingots et les grenailles d’or au titre minimal de 995 millièmes;
-
-b.
-
-les lingots et les grenailles d’argent au titre minimal de
-999 millièmes;
-
-c.
-
-les lingots et les mousses de platine et de palladium au titre minimal de 999,5 millièmes.
-
-2 La forme, la dimension, le poids et le marquage des lingots doivent
-
-correspondre aux usages du marché international des métaux précieux.
-Les lingots doivent porter au moins une indication de titre et le poinçon d’un essayeur-fondeur reconnu.
-3 Les grenailles d’or et d’argent, ainsi que les mousses de platine et de
-
-palladium, doivent être contenues dans un emballage plombé par un
-essayeur-fondeur reconnu.
-4 Le bureau central publie la liste des essayeurs-fondeurs reconnus.
-
-Art. 144b105
-c. Produits
-semi-ouvrés
-
-103
-
-Sont réputés semi-ouvrés les produits tels que les plaques, fils, tubes,
-profilés et pièces ébauchées, à un titre légal, destinés à la fabrication
-d’ouvrages.
-
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-104 Introduit par le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-105 Introduit par le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-
-36
-
-Ordonnance sur le contrôle des métaux précieux
-
-941.311
-
-Art. 145106
-II. Patente
-commerciale
-1. Demande
-
-La patente commerciale doit être demandée par écrit au bureau central.
-Art. 146107
-
-2. Condition
-personnelle
-
-La bonne réputation, selon l’art. 25, al. 2 et 3, de la loi, est attestée par
-la production d’un extrait du casier judiciaire central suisse.
-Art. 147108
-Art. 148109
-
-3. Documents
-justificatifs
-
-1 Les demandes émanant de particuliers doivent être accompagnées:
-
-a.
-
-d’une attestation de domicile délivrée par l’autorité communale;
-
-b.
-
-d’un extrait du casier judiciaire central suisse;
-
-c.
-
-d’un extrait de l’inscription au registre suisse du commerce.
-
-2 Les demandes émanant de sociétés commerciales ou coopératives,
-
-ainsi que de sociétés étrangères doivent être accompagnées:
-a.
-
-d’un extrait de l’inscription au registre suisse du commerce;
-
-b.
-
-d’un extrait du casier judiciaire central suisse des dirigeants et
-des personnes appelées à traiter des opérations commerciales
-relatives aux matières pour la fonte et aux produits de la fonte.
-
-3 Dans des cas fondés, le bureau central peut renoncer à exiger du
-
-requérant la production d’un extrait du casier judiciaire central suisse.
-Art. 149110
-4. Décision
-
-1 Le bureau central s’assure que les conditions requises pour l’octroi
-
-d’une patente commerciale sont satisfaites. Il peut charger les bureaux
-de contrôle des investigations nécessaires.
-2 Si les conditions sont remplies, le bureau central délivre la patente
-commerciale.
-
-106
-107
-108
-109
-110
-
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-
-37
-
-941.311
-
-Commerce
-
-Art. 150111
-5. Renouvellement
-
-Pour le renouvellement de la patente commerciale, le bureau central
-peut exiger les mêmes attestations et documents justificatifs que ceux
-requis pour l’octroi de la patente.
-Art. 151
-
-6. Retrait112
-
-1 S’il n’est plus satisfait aux conditions prévues à l’art. 25 de la loi
-
-pour l’octroi d’une patente commerciale ou si le titulaire a enfreint
-plusieurs fois les engagements qu’il doit assumer en vertu des art. 154
-à 160, le bureau central lui retire la patente.113
-2 Les bureaux de contrôle sont tenus de communiquer immédiatement
-
-au bureau central les faits de ce genre et de lui faire tenir en même
-temps les preuves (documents, témoignages, etc.).
-3 Le bureau central porte, par écrit, à la connaissance du titulaire, les
-
-motifs de retrait et lui impartit un délai approprié pour faire connaître
-son avis par écrit.
-4 Lorsque cet avis lui est parvenu, le bureau central ordonne les mesu-
-
-res d’enquête nécessaires et rend sa décision; celle-ci est communiquée
-par écrit au titulaire.
-Art. 152
-7. Dispositions
-communes
-a. Publication114
-
-1 L’octroi et le retrait de la patente sont publiés dans la Feuille offi-
-
-cielle suisse du commerce (art. 26, al. 3, de la loi).
-2 La publication indiquera exactement la personne du titulaire de la
-
-patente et, lorsqu’il s’agit de sociétés commerciales ou coopératives,
-les organes dirigeants et les locaux commerciaux.
-Art. 153115
-
-111
-112
-113
-114
-115
-
-38
-
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
-
-Ordonnance sur le contrôle des métaux précieux
-
-941.311
-
-Art. 154
-III. Exercice de
-la profession
-patentée
-1. Obligations
-d’ordre général
-
-1 Dans l’exercice de son activité commerciale, le titulaire de la patente
-
-doit se conformer strictement aux dispositions de la loi et des prescriptions d’exécution, ainsi qu’aux instructions spéciales du bureau central, et éviter tout ce qui pourrait inciter des tiers à commettre une
-infraction.
-2 Il est tenu de faire ressortir sur ses enseignes commerciales, en-têtes
-
-de lettres et annonces, qu’il est titulaire d’une patente commerciale. En
-revanche, il ne lui est pas permis de rédiger les annonces et réclames
-visant l’achat de matières pour la fonte et de produits de la fonte de
-manière à laisser supposer que la marchandise serait achetée au nom
-ou pour le compte de la Confédération ou d’une autorité.
-Art. 155
-2. Acceptation
-de matières pour
-la fonte et de
-produits de la
-fonte
-a. Prescriptions
-générales
-
-1 Le titulaire d’une patente commerciale ne doit accepter des matières
-
-pour la fonte et des produits de la fonte que de personnes en mesure
-d’établir leur qualité de propriétaire légitime.
-2 L’identité de celui qui présente la marchandise doit être vérifiée au
-
-moyen d’un document probant, tel qu’un passeport ou une carte
-d’identité.116
-3 En cas de doute quant à la provenance de la marchandise ou si les
-
-offres émanent d’inconnus, le titulaire de la patente est tenu à un
-devoir de clarification particulier pour établir l’origine des matières
-pour la fonte et des produits de la fonte.117
-4 Concernant l’obligation pour le titulaire d’une patente commerciale
-
-de dénoncer les infractions aux lois pénales cantonales, les prescriptions de droit cantonal sont applicables. Les infractions aux dispositions de droit fédéral seront dénoncées au bureau central au bureau de
-contrôle intéressé ou au bureau de douane le plus proche.
-5 Si l’on soupçonne celui qui offre des matières pour la fonte et des
-
-produits de la fonte de les avoir acquis illicitement, on avisera immédiatement les autorités de police compétentes en leur demandant leurs
-instructions.
-
-116
-
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-117 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-
-39
-
-941.311
-
-Commerce
-
-Art. 156118
-1 Le titulaire de la patente prend, dans son entreprise, toutes les mesub. Mesures organisationnelles
-et documentation res organisationnelles nécessaires afin d’empêcher le commerce de
-
-matières pour la fonte et de produits de la fonte de provenance illicite.
-Il veille à la mise en place de mesures de contrôle et de surveillance
-interne ainsi qu’à la formation adéquate du personnel.
-
-2 Lorsqu’un devoir de clarification particulier de la provenance de la
-
-marchandise s’impose en vertu de l’art. 155, al. 3, le titulaire de la
-patente commerciale doit conserver la marchandise en l’état, sans
-traitement ni fonte, jusqu’à ce que l’affaire soit élucidée.
-3 Les documents relatifs au commerce de matières pour la fonte et de
-
-produits de la fonte doivent être conservés pendant 10 ans.
-Art. 157
-c. Acquisition de
-produits de la
-fonte
-
-1 Il n’est permis d’acquérir des produits de la fonte que s’ils portent le
-
-poinçon d’essayeur d’un bureau de contrôle, d’un essayeur du commerce ou le poinçon du titulaire d’une patente de fondeur ou d’une
-autorisation individuelle de fondeur.119
-2 Pour les lingots et produits de la fonte étrangers, il suffit d’en prou-
-
-ver la provenance étrangère.
-3 De tels lingots et produits de la fonte doivent être marqués, avant leur
-
-revente en Suisse, au poinçon d’un bureau de contrôle ou d’un essayeur du commerce.
-Art. 158120
-d. Revente de
-matières pour
-la fonte
-
-Sur le marché intérieur, les titulaires d’une patente commerciale ne
-peuvent revendre des matières pour la fonte qu’à d’autres titulaires
-d’une patente commerciale.
-Art. 159
-
-e. Interdiction de
-colportage
-
-118
-
-1 Est réputé colportage interdit au sens de l’art. 28 de la loi le fait de
-chercher à acheter ou à vendre des matières pour la fonte et des produits de la fonte à des particuliers et de leur faire des offres dans ce
-sens. De telles offres ne doivent pas non plus être faites par le titulaire
-d’une patente cantonale de colportage qui, d’autre part, met en vente
-ou achète d’autres marchandises.
-
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-119 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-120 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-
-40
-
-Ordonnance sur le contrôle des métaux précieux
-
-941.311
-
-2 Toutefois le titulaire d’une patente commerciale qui cherche à ache-
-
-ter des matières pour la fonte est autorisé à visiter les exploitations
-industrielles produisant couramment des déchets de métaux précieux.
-Il n’a pas besoin, pour cela, d’une patente cantonale de colportage.
-Art. 160121
-IV. Comptabilité
-
-1 Le titulaire de la patente commerciale doit tenir une comptabilité de
-
-ses achats de matières pour la fonte et de produits de la fonte.
-2 Doivent apparaître dans la comptabilité au moins:
-
-a.
-
-le nom et l’adresse du client;
-
-b.
-
-les preuves d’identité prévues à l’art. 155, al. 2;
-
-c.
-
-la date de réception de la marchandise;
-
-d.
-
-la description précise, le cas échéant la composition de la marchandise et le marquage des produits de la fonte;
-
-e.
-
-le poids de la marchandise lors de la réception;
-
-f.
-
-le cas échéant, le poids après la fonte ou tout autre traitement;
-
-g.
-
-la liquidation de la transaction.
-
-3 Les dispositions de l’art. 33 sont également applicables aux essayeurs
-
-du commerce qui sont titulaires de la patente commerciale.
-4 Les prescriptions ci-dessus ne dispensent pas le titulaire d’une pa-
-
-tente commerciale de tenir une comptabilité commerciale conformément aux dispositions du code des obligations.
-Art. 161122
-V. Surveillance
-
-1 Le bureau central tient un registre des titulaires de patentes com-
-
-merciales et en publie le contenu périodiquement.
-2 Le bureau central surveille les entreprises des titulaires de patentes
-
-commerciales. Il peut déléguer cette tâche aux bureaux de contrôle.
-3 Les organes de contrôle ont le droit de consulter les livres compta-
-
-bles et autres documents et de contrôler les stocks.
-Art. 162 et 163123
-
-121
-
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-122 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-123 Abrogés par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
-
-41
-
-941.311
-
-Commerce
+…
+
+Chapitre VII. …
+Art. 142 à 144107
+Art. 144a et 144b108
+Art. 145 et 146109
+Art. 147110
+Art. 148 à 152111
+Art. 153112
+Art. 154 à 161113
+Art. 162 et 163114
 
 Chapitre VIII. Fabrication de produits de la fonte
-Art. 164124
+Art. 164115
 I. Définition du
 caractère
 industriel
@@ -2842,84 +2424,322 @@ de la revente ou pour le compte de tiers.
 2 N’est pas réputée industrielle la fabrication de produits de la fonte
 
 destinés à être employés dans l’entreprise même.
-Art. 165125
-II. Patente de
-fondeur
-1. Octroi et
-documents
-justificatifs
 
-1 La patente de fondeur doit être demandée par écrit au bureau central.
-2 Les documents justificatifs requis sont les mêmes que ceux mention-
+107
+108
+109
+110
+111
+112
+113
+114
+115
 
-nés à l’art. 148. En outre, le requérant doit présenter au bureau central
-une attestation des autorités communales ou cantonales compétentes
-certifiant la conformité des installations techniques et des locaux
-servant à la fonte des métaux précieux aux exigences en matière de
-protection de l’environnement et de lutte contre l’incendie.
-3 L’octroi de la patente de fondeur est régi par les art. 146, 149 et 152.
-
-Art. 166126
-2. Renouvellement et retrait
-
-Les art. 150 à 152 sont applicables au renouvellement et au retrait de la
-patente de fondeur.
-Art. 167127
-
-3. Rapport entre
-la patente de
-fondeur et la
-patente
-commerciale
-
-1 Le titulaire d’une patente de fondeur qui achète des matières pour la
-
-fonte à des fins industrielles doit posséder également une patente
-commerciale.
-2 Le retrait de l’une des patentes entraîne toujours celui de l’autre.
-
-Art. 168
-4. Obligations
-du titulaire
-
-124
-
-1 Celui qui possède la patente de fondeur et la patente commerciale
-
-doit remplir les obligations prévues aux art. 154 à 159.
-
+Abrogés par le ch. I de l’O du 26 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2219).
+Introduits par le ch. I de l’O du 19 juin 1995 (RO 1995 3113). Abrogés par le ch. I de l’O
+du 26 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2219).
+Abrogés par le ch. I de l’O du 26 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2219).
+Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
+Abrogés par le ch. I de l’O du 26 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2219).
+Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
+Abrogés par le ch. I de l’O du 26 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2219).
+Abrogés par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
-125 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-126 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-127 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
 
-42
+35
+
+941.311
+
+Commerce
+
+Art. 165116
+II. Patente de
+fondeur
+1. Demande
+
+La patente de fondeur doit être demandée par écrit au bureau central.
+Art. 165a117
+
+2. Condition
+personnelle
+
+La bonne réputation, selon l’art. 25, al. 2 et 3, de la loi, est attestée par
+la production d’un extrait du casier judiciaire suisse.
+
+3. Documents
+justificatifs
+
+1 Les demandes émanant de particuliers doivent être accompagnées:
+
+Art. 165b118
+a.
+
+d’une attestation de domicile délivrée par l’autorité communale;
+
+b.
+
+d’un extrait de l’inscription au registre suisse du commerce;
+
+c.
+
+d’un extrait du casier judiciaire suisse; et
+
+d.
+
+d’une attestation des autorités communales ou cantonales
+compétentes certifiant la conformité des installations techniques et des locaux servant à la fonte des métaux précieux aux
+exigences en matière de protection de l’environnement et de
+lutte contre l’incendie.
+
+2 Les demandes émanant de sociétés commerciales ou coopératives,
+
+ainsi que de sociétés étrangères doivent être accompagnées:
+a.
+
+d’un extrait de l’inscription au registre suisse du commerce;
+
+b.
+
+d’un extrait du casier judiciaire suisse des dirigeants et des
+personnes appelées à traiter des opérations commerciales relatives aux matières pour la fonte et aux produits de la fonte; et
+
+c.
+
+d’une attestation des autorités communales ou cantonales
+compétentes certifiant la conformité des installations techniques et des locaux servant à la fonte des métaux précieux aux
+exigences en matière de protection de l’environnement et de
+lutte contre l’incendie.
+
+Art. 165c119
+4. Décision
+
+1 Le bureau central s’assure que les conditions requises pour l’octroi
+
+d’une patente de fondeur sont satisfaites. Il peut charger les bureaux de
+contrôle des investigations nécessaires.
+116
+
+Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+117 Introduit par le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+118 Introduit par le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+119 Introduit par le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+
+36
 
 Ordonnance sur le contrôle des métaux précieux
 
 941.311
 
-2 S’il effectue uniquement des opérations de fonte pour le compte de
+2 Si les conditions sont remplies, le bureau central délivre la patente de
 
-tiers en vertu de sa patente de fondeur, il doit, avant d’exécuter chaque
-opération, inviter le commettant à lui prouver sa qualité de propriétaire
-légitime des matières pour la fonte. Les art. 155 et 156 sont applicables
-par analogie.
-3 Le titulaire de la patente de fondeur doit tenir une comptabilité con-
+fondeur.
+Art. 166120
+2. Renouvellement
 
-formément à l’art. 160.
-Art. 168a128
-4a. Surveillance
+Pour le renouvellement de la patente, le bureau central peut exiger les
+mêmes attestations et documents justificatifs que ceux requis pour
+l’octroi de la patente.
+Art. 166a121
 
-Les dispositions prévues à l’art. 161 sont applicables.
-Art. 169129
+6. Retrait
 
-5. Poinçon de
-fondeur
+1 S’il n’est plus satisfait aux conditions prévues à l’art. 25 de la loi
+
+pour l’octroi d’une patente de fondeur ou si le titulaire a enfreint
+plusieurs fois les engagements qu’il doit assumer en vertu des art. 168
+à 168c, le bureau central lui retire la patente.
+2 Les bureaux de contrôle sont tenus de communiquer immédiatement
+
+au bureau central les faits de ce genre et de lui faire tenir en même
+temps les preuves, telles que documents et témoignages.
+3 Le bureau central porte, par écrit, à la connaissance du titulaire, les
+
+motifs de retrait et lui impartit un délai approprié pour faire connaître
+son avis par écrit.
+4 Lorsque cet avis lui est parvenu, le bureau central ordonne les mesu-
+
+res d’enquête nécessaires et rend sa décision. La décision est communiquée par écrit au titulaire.
+Art. 166b122
+7. Publication
+
+Lors de la publication de l’octroi et du retrait de la patente de fondeur
+dans la Feuille officielle suisse du commerce doivent être indiqués
+exactement la personne du titulaire de la patente et, lorsqu’il s’agit de
+sociétés commerciales ou coopératives, les organes dirigeants et les
+locaux commerciaux.
+
+120
+
+Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+121 Introduit par le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+122 Introduit par le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+
+37
+
+941.311
+
+Commerce
+
+Art. 167123
+Art. 168124
+IV. Exercice de
+la profession
+patentée.
+1. Obligations
+du titulaire
+
+1 Dans l’exercice de son activité commerciale, le titulaire de la patente
+
+de fondeur doit se conformer strictement aux dispositions de la loi et
+aux prescriptions d’exécution, ainsi qu’aux instructions spéciales du
+bureau central, et éviter tout ce qui pourrait inciter des tiers à commettre une infraction.
+2 Il est tenu de faire ressortir sur ses enseignes commerciales, ses
+
+en-têtes de lettres, ses annonces et son site Internet, qu’il est titulaire
+d’une patente de fondeur.
+Art. 168a125
+2. Acceptation
+de matières pour
+la fonte
+
+1 Le titulaire d’une patente de fondeur ne doit accepter des matières
+
+pour la fonte et des produits de la fonte que de personnes en mesure
+d’établir leur qualité de propriétaire légitime.
+2 L’identité du client doit être vérifiée au moyen d’un document pro-
+
+bant, tel qu’un passeport ou une carte d’identité.
+3 En cas de doute quant à la provenance de la marchandise ou si les
+
+offres émanent d’inconnus, le titulaire de la patente est tenu de clarifier
+minutieusement la provenance des matières pour la fonte et des produits de la fonte.
+4 En ce qui concerne l’obligation, pour le titulaire d’une patente de
+
+fondeur, de dénoncer les infractions aux lois pénales cantonales, les
+prescriptions cantonales sont applicables. Les infractions aux dispositions de droit fédéral doivent être dénoncées au bureau central, au
+bureau de contrôle intéressé ou au bureau de douane le plus proche. En
+outre, les dispositions de la loi du 10 octobre 1997 sur le blanchiment
+d’argent126 sont applicables.
+5 S’il y a lieu de soupçonner que les marchandises offertes ont été
+
+acquises illicitement, il convient d’aviser immédiatement les autorités
+de police compétentes et de leur demander des instructions.
+
+123
+
+Abrogé par le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+124 Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+125 Introduit par le ch. I de l’O du 19 juin 1995 (RO 1995 3113). Nouvelle teneur selon le
+ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010 (RO 2010 2219).
+126 RS 955.0
+
+38
+
+Ordonnance sur le contrôle des métaux précieux
+
+941.311
+
+Art. 168b127
+3. Mesures
+organisationnelles
+
+1 Le titulaire de la patente prend, dans son entreprise, toutes les mesu-
+
+res organisationnelles nécessaires afin d’empêcher la fonte de matières
+pour la fonte de provenance illicite. Il veille à la mise en place de
+mesures de contrôle et de surveillance interne ainsi qu’à la formation
+adéquate du personnel.
+2 Lorsque le titulaire de la patente est tenu de clarifier minutieusement
+
+la provenance de la marchandise, conformément à l’art. 168a, al. 3, il
+doit conserver la marchandise en l’état, sans traitement ni fonte, jusqu’à ce que l’affaire soit élucidée.
+3 Les documents relatifs au commerce de matières pour la fonte et de
+
+produits de la fonte doivent être conservés pendant dix ans.
+Art. 168c128
+V. Comptabilité
+
+1 Le titulaire de la patente de fondeur doit tenir une comptabilité de ses
+
+achats de matières pour la fonte et de produits de la fonte.
+2 Doivent apparaître dans la comptabilité au moins:
+
+a.
+
+le nom et l’adresse du client;
+
+b.
+
+les preuves d’identité prévues à l’art. 168a, al. 2;
+
+c.
+
+la date de réception de la marchandise;
+
+d.
+
+la description précise et, le cas échéant, la composition de la
+marchandise ainsi que, pour les produits de la fonte, leur désignation;
+
+e.
+
+le poids de la marchandise lors de la réception;
+
+f.
+
+le poids de la marchandise après la fonte; et
+
+g.
+
+la liquidation de la transaction.
+
+3 Les dispositions de l’art. 33 sont également applicables aux essayeurs
+
+du commerce qui sont titulaires de la patente de fondeur.
+4 Les prescriptions ci-dessus ne dispensent pas le titulaire d’une paten-
+
+te de fondeur de tenir une comptabilité commerciale conformément
+aux dispositions du code des obligations129.
+
+127
+
+Introduit par le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+128 Introduit par le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+129 RS 220
+
+39
+
+941.311
+
+Commerce
+
+Art. 168d130
+VI. Surveillance
+
+1 Le bureau central tient un registre des titulaires de la patente de
+
+fondeur et en publie le contenu périodiquement.
+2 Il surveille les entreprises des titulaires de la patente de fondeur. Il
+
+peut déléguer cette tâche aux bureaux de contrôle.
+3 Les organes de contrôle ont le droit de consulter les livres compta-
+
+bles et autres documents et de contrôler les stocks.
+Art. 169131
+VII. Poinçon
+de fondeur132
 
 1 Le poinçon de fondeur est constitué du nom encadré, en toutes lettres
 
@@ -2936,12 +2756,12 @@ demande d’enregistrement d’un poinçon de fondeur doit être
 présentée au bureau central en même temps que la demande d’octroi
 de la patente de fondeur. Le requérant peut demander l’enregistrement
 de plusieurs poinçons de fondeur.
-Art. 170130
+Art. 170133
 
-Art. 171131
-6. Autorisation
-individuelle de
-fondeur
+Art. 171134
+VIII. Autorisation individuelle
+de fondeur
+1. Autorisation135
 
 1 Les fabricants qui fondent leurs déchets de fabrication en vue de la
 
@@ -2952,26 +2772,35 @@ Ils ne sont pas autorisés à fondre pour des tiers.
 titulaires d’une autorisation individuelle de fondeur doivent être munis
 du poinçon individuel de fondeur.
 
-128
+130
+131
+132
+133
+134
+135
 
-Introduit par le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-129 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-130 Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
-131 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
+40
 
-43
+Introduit par le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
+(RO 1995 3113).
+Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
+Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
+(RO 1995 3113).
+Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+
+Ordonnance sur le contrôle des métaux précieux
 
 941.311
 
-Commerce
-
-Art. 172132
-7. Poinçon
-individuel
-de fondeur
+Art. 172136
+2. Poinçon
+individuel de
+fondeur137
 
 1 Le
 
@@ -2991,15 +2820,15 @@ sont applicables par analogie.
 pour les titulaires d’un poinçon de maître, elle est limitée à la durée de
 validité dudit poinçon.
 Art. 173
-III. Essayage
+IX. Essayage
 des produits
 de la fonte
-1. Conditions
+1. Conditions138
 
 1 Les produits de la fonte destinés à être revendus doivent être essayés.
 
 Cette opération est attestée par l’apposition du poinçon d’un bureau de
-contrôle (ch. 4 de l’annexe) ou d’un essayeur du commerce.133
+contrôle (ch. 4 de l’annexe) ou d’un essayeur du commerce.139
 2 L’apposition de l’indication de titre par le fondeur lui-même n’est
 
 admise que si celui-ci possède également une patente d’essayeur du
@@ -3012,29 +2841,37 @@ Art. 174
 (art. 32, al. 2, de la loi).
 2 Pour la manière de procéder à cette opération, les art. 91, 93 et 95
 
-sont applicables par analogie.134
+sont applicables par analogie.140
 3 Le titre est indiqué en millièmes et en fraction de millième.
 4 Le titre est insculpé sur chaque produit de la fonte si sa grandeur le
 
 permet. Il est garanti par le poinçon du bureau de contrôle ou de
 l’essayeur du commerce.
 
-132
+136
+137
+138
+139
+140
 
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
-133 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
+Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
-134 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
+Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
 
-44
-
-Ordonnance sur le contrôle des métaux précieux
+41
 
 941.311
 
-Art. 175135
+Commerce
+
+Art. 175141
 1 Les produits de la fonte présentés à l’essai à un bureau de contrôle ou
 3. Opérations
 a. Vérification de à un essayeur du commerce doivent être inscrits dans le registre des
@@ -3064,9 +2901,9 @@ et restitution
 qu’après enquête le bureau central déclare la contestation réglée, il est
 procédé à la détermination du titre.
 2 L’essayage et le marquage se font conformément à l’art. 174.
-3 ...136
+3 …142
 
-Art. 177137
+Art. 177143
 c. Contreexpertise
 
 1 Si
@@ -3085,19 +2922,19 @@ fonte est inexact, le bureau central renvoie la marchandise à celui qui a
 procédé au premier essai, en l’invitant à modifier l’indication de titre
 en conséquence.
 
-135
+141
 
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
-136 Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
-137 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
+142 Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
+143 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
 
-45
+42
+
+Ordonnance sur le contrôle des métaux précieux
 
 941.311
-
-Commerce
 
 4 Si le titre insculpé est reconnu exact, avis en est donné à celui qui a
 
@@ -3106,7 +2943,7 @@ taxes.
 5 Lorsque l’indication de titre a dû être rectifiée, celui qui a procédé au
 
 premier essai supporte les frais de la contre-expertise.
-Art. 178138
+Art. 178144
 4. Reconnaissance des
 déterminations
 de titre
@@ -3115,10 +2952,34 @@ effectuées
 
 1 Les déterminations de titre effectuées à l’étranger sur des produits de
 
-la fonte ne sont reconnues en Suisse que si elles émanent d’un essayeur-fondeur reconnu.
-2 Le bureau central publie la liste des essayeurs-fondeurs étrangers
+la fonte ne sont reconnues en Suisse que si elles émanent d’un
+essayeur-fondeur reconnu ou si les produits de la fonte sont réputés
+métaux précieux bancaires.
+2 Sont réputés métaux précieux bancaires:
 
-reconnus.
+a.
+
+les lingots et les grenailles d’or au titre minimal de 995 millièmes;
+
+b.
+
+les lingots et les grenailles d’argent au titre minimal de 999
+millièmes, et
+
+c.
+
+les lingots et les mousses de platine et de palladium au titre
+minimal de 999,5 millièmes.
+
+3 La forme, la dimension, le poids et le marquage des lingots doivent
+
+correspondre aux usages du marché international des métaux précieux.
+Les lingots doivent porter au moins une indication de titre et le poinçon d’un essayeur-fondeur reconnu.
+4 Les grenailles d’or et d’argent, ainsi que les mousses de platine et de
+
+palladium, doivent être contenues dans un emballage plombé par un
+essayeur-fondeur reconnu.
+5 Le bureau central publie la liste des essayeurs-fondeurs reconnus.
 
 Chapitre IX. Procédure pénale
 Art. 179
@@ -3126,16 +2987,29 @@ I. Dénonciation
 des délits:
 1. Par les
 titulaires d’une
-patente commerciale ou les
-fondeurs et les
-essayeurs du
-commerce
+patente de
+fondeur et les essayeurs du
+commerce145
 
-1 Les titulaires d’une patente commerciale ou d’une patente de fon-
+1 Les titulaires d’une patente de fondeur, ainsi que les essayeurs du
 
-deur, ainsi que les essayeurs du commerce, sont tenus de dénoncer au
-bureau de contrôle le plus proche toute infraction aux dispositions de
-la loi dont ils ont connaissance.
+commerce, sont tenus de dénoncer au bureau de contrôle le plus proche toute infraction aux dispositions de la loi dont ils ont connaissance.146
+
+144
+
+Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+145 Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+146 Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+
+43
+
+941.311
+
+Commerce
+
 2 La dénonciation sera accompagnée d’un exposé des faits aussi exact
 
 que possible et, le cas échéant, de l’indication des preuves. Des formules imprimées sont mises à la disposition des dénonciateurs.
@@ -3148,29 +3022,16 @@ Art. 180
 1 Les bureaux de contrôle sont tenus de dénoncer au bureau central
 2. Par les bureaux de contrôle
 et les bureaux de toute infraction aux dispositions de la loi dont ils ont connaissance.
-douane139
+douane147
 L’art. 179 est applicable par analogie.
-2 Les dénonciations émanant de titulaires d’une patente commerciale
+2 Les dénonciations émanant de titulaires d’une patente de fondeur,
 
-ou d’une patente de fondeur, ainsi que celles des essayeurs du commerce, sont vérifiées et autant que possible complétées par le bureau
-de contrôle, puis transmises au bureau central.
-
-138
-
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
-(RO 1995 3113).
-139 Nouvelle teneur selon le ch. 62 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
-
-46
-
-Ordonnance sur le contrôle des métaux précieux
-
-941.311
-
+ainsi que celles des essayeurs du commerce, sont vérifiées et autant
+que possible complétées par le bureau de contrôle, puis transmises au
+bureau central. 148
 3 L’obligation de dénoncer les infractions, mentionnée à l’al. 1 s’ap-
 
-plique également aux bureaux de douane.140
+plique également aux bureaux de douane.149
 Art. 181
 II. Constatation
 des délits et
@@ -3184,37 +3045,43 @@ bureau central porte plainte auprès de l’autorité pénale compétente.
 2 Le bureau central procède de la même manière lorsque des contra-
 
 ventions aux lois pénales lui sont signalées.
-Art. 182141
+Art. 182150
 
 Chapitre X. Recours
 Art. 183
 I. Conditions
 
-1 ...142
+1 …151
 2 Il n’est pas admis de recours contre les bureaux de contrôle et les
 
 essayeurs du commerce qui possèdent également une patente de fondeur, à l’égard d’actes ayant trait à des opérations de fonte effectuées
-pour le compte de tiers; les actes des titulaires d’une patente commerciale ou d’une patente de fondeur ne peuvent pas non plus être
-l’objet d’un recours. Dans ces cas, les litiges seront jugés par les tribunaux civils compétents, conformément aux règles de la procédure
-civile.
-Art. 184 et 185143
+147
+148
+149
+150
+151
 
-140
+44
 
+Nouvelle teneur selon le ch. 62 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
-141 Abrogé par l’O du 25 nov. 1974 (RO 1974 1984).
-142 Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
-143 Abrogés par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
+Abrogé par l’O du 25 nov. 1974 (RO 1974 1984).
+Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
 
-47
+Ordonnance sur le contrôle des métaux précieux
 
 941.311
 
-Commerce
+pour le compte de tiers; les actes des titulaires d’une patente de fondeur ne peuvent pas non plus être l’objet d’un recours. Dans ces cas,
+les litiges seront jugés par les tribunaux civils compétents, conformément aux règles de la procédure civile. 152
+Art. 184 et 185153
 
-Chapitre XI. Taxes144
-Art. 186145
+Chapitre XI. Taxes154
+Art. 186155
 1 Le bureau central et les bureaux de contrôle prélèvent des taxes pour
 
 Taxes
@@ -3225,11 +3092,11 @@ leurs prestations de services et leurs décisions.
 tions de titre qu’ils effectuent.
 3 Les taxes sont fixées dans l’ordonnance du 17 août 2005 sur les taxes
 
-du contrôle des métaux précieux146. 147
+du contrôle des métaux précieux156. 157
 4 Les taxes encaissées par les bureaux cantonaux de contrôle et par les
 
 essayeurs du commerce leur sont acquises.
-Art. 187 à 189148
+Art. 187 à 189158
 Art. 190
 II. Entrée en
 vigueur et clause
@@ -3239,84 +3106,86 @@ abrogatoire
 2 A partir de cette date sont abrogées toutes les prescriptions con-
 
 traires, notamment les arrêtés et règlements ci-après énumérés:
-Règlement d’exécution du 15 novembre 1892149 concernant le contrôle et la garantie du titre des ouvrages d’or et d’argent.
-Arrêté du Conseil fédéral du 25 novembre 1892150 sur l’organisation et
-les attributions du Bureau fédéral des matières d’or et d’argent.
-Arrêté du Conseil fédéral du 8 juin 1896151 concernant le poinçonnement des boîtes de montres destinées à la Russie.
-Arrêté du Conseil fédéral du 23 octobre 1906152 concernant le contrôle
-des boîtes de montres d’or destinées à l’Autriche-Hongrie.
-Arrêté du Conseil fédéral du 10 février 1914153 concernant le contrôle
-des ouvrages en platine.
-Arrêté du Conseil fédéral du 8 septembre 1916154 concernant l’exécution de l’art. 1 de la loi fédérale sur le contrôle et la garantie du titre
-des ouvrages d’or et d’argent.
-144
-145
-146
-147
-148
-149
-150
-151
+Règlement d’exécution du 15 novembre 1892159 concernant le contrôle et la garantie du titre des ouvrages d’or et d’argent.
+
 152
 153
 154
+155
+156
+157
+158
+159
 
-48
-
+Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2219).
+Abrogés par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
 RS 941.319
 Nouvelle teneur selon l’art. 21 de l’O du 17 août 2005 sur les taxes du contrôle des métaux
-précieux (RS 941.319).
+précieux (RO 2005 4317).
 Abrogés par le ch. I de l’O du 19 juin 1995 (RO 1995 3113).
 [RO 13 156, 15 473, 24 11 191]
-[RO 13 181]
-[RO 15 473]
-[RO 22 583]
-[RO 30 58]
-[RO 32 335]
 
-Ordonnance sur le contrôle des métaux précieux
+45
 
 941.311
 
-Arrêté du Conseil fédéral du 2 février 1917155 concernant le contrôle
+Commerce
+
+Arrêté du Conseil fédéral du 25 novembre 1892160 sur l’organisation et
+les attributions du Bureau fédéral des matières d’or et d’argent.
+Arrêté du Conseil fédéral du 8 juin 1896161 concernant le poinçonnement des boîtes de montres destinées à la Russie.
+Arrêté du Conseil fédéral du 23 octobre 1906162 concernant le contrôle
+des boîtes de montres d’or destinées à l’Autriche-Hongrie.
+Arrêté du Conseil fédéral du 10 février 1914163 concernant le contrôle
+des ouvrages en platine.
+Arrêté du Conseil fédéral du 8 septembre 1916164 concernant l’exécution de l’art. 1 de la loi fédérale sur le contrôle et la garantie du titre
+des ouvrages d’or et d’argent.
+Arrêté du Conseil fédéral du 2 février 1917165 concernant le contrôle
 obligatoire des ouvrages en platine.
-Arrêté du Conseil fédéral du 16 juin 1917156 concernant le contrôle des
+Arrêté du Conseil fédéral du 16 juin 1917166 concernant le contrôle des
 ouvrages d’or, d’argent et de platine importés.
-Arrêté du Conseil fédéral du 2 juillet 1918157 concernant les taxes
+Arrêté du Conseil fédéral du 2 juillet 1918167 concernant les taxes
 d’essais et de contrôle des ouvrages d’or, d’argent et de platine.
-Arrêté du Conseil fédéral du 31 mars 1924158 concernant le poinçonnement facultatif des boîtes de montres d’or au-dessous des titres
+Arrêté du Conseil fédéral du 31 mars 1924168 concernant le poinçonnement facultatif des boîtes de montres d’or au-dessous des titres
 légaux.
-Arrêté du Conseil fédéral du 15 février 1929159 concernant les taxes
+Arrêté du Conseil fédéral du 15 février 1929169 concernant les taxes
 pour le poinçonnement à l’importation des ouvrages d’or, d’argent et
 de platine de fabrication étrangère.
-Arrêté du Conseil fédéral du 2 juillet 1929160 sur les ouvrages en plaqué ou doublé-or.
-Arrêté du Conseil fédéral du 29 novembre 1932161 sur les boîtes de
+Arrêté du Conseil fédéral du 2 juillet 1929170 sur les ouvrages en plaqué ou doublé-or.
+Arrêté du Conseil fédéral du 29 novembre 1932171 sur les boîtes de
 montres en plaqué ou doublé-or.
 Règlement d’exécution de la loi fédérale sur le commerce des déchets
-d’or et d’argent, du 29 octobre 1886162.
-Arrêté du Conseil fédéral du 13 mars 1916163 concernant le commerce
+d’or et d’argent, du 29 octobre 1886172.
+Arrêté du Conseil fédéral du 13 mars 1916173 concernant le commerce
 des déchets d’or, d’argent et de platine.
 
-Disposition finale de la modification du 19 juin 1995164
-Les ouvrages en métaux précieux qui correspondent aux nouvelles
-prescriptions mais portent un ancien poinçon officiel peuvent être mis
-dans le commerce tels quels.
-
-155
-156
-157
-158
-159
 160
 161
 162
 163
 164
+165
+166
+167
+168
+169
+170
+171
+172
+173
 
+46
+
+[RO 13 181]
+[RO 15 473]
+[RO 22 583]
+[RO 30 58]
+[RO 32 335]
 [RO 33 37]
 [RO 33 386]
 [RO 34 729]
@@ -3326,27 +3195,39 @@ dans le commerce tels quels.
 [RO 48 732]
 [RO 9 247 37 19]
 [RO 32 85]
+
+Ordonnance sur le contrôle des métaux précieux
+
+941.311
+
+Disposition finale de la modification du 19 juin 1995174
+Les ouvrages en métaux précieux qui correspondent aux nouvelles
+prescriptions mais portent un ancien poinçon officiel peuvent être mis
+dans le commerce tels quels.
+
+174
+
 RO 1995 3113
 
-49
+47
 
 941.311
 
 Commerce
 
-Annexe I165
+Annexe I175
 
-165
+175
 
-50
+48
 
 Abrogée par l’art. 22 de l’O du 4 nov. 1981 sur les taxes du contrôle des métaux précieux
-[RO 1981 1806].
+(RO 1981 1806).
 
 Ordonnance sur le contrôle des métaux précieux
 
 941.311
-Annexe II166
+Annexe II176
 
 Poinçon officiel (poinçon de garantie), marque des bureaux de contrôle, signes distinctifs des bureaux de contrôle, poinçons d’essayeur
 des bureaux de contrôle:
@@ -3370,12 +3251,12 @@ Note:
 Le poinçon officiel (tête de saint-bernard) porte le signe distinctif du
 bureau de contrôle. Ce signe se trouve à l’endroit marqué d’une croix.
 
-166
+176
 
 Nouvelle teneur selon le ch. II de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3113).
 
-51
+49
 
 941.311
 
@@ -3407,10 +3288,10 @@ Romanshorn
 Schaffhouse
 Zurich et Zurich-Aéroport
 
-52
+50
 
 B
-
+
 T
 G
 C
@@ -3432,10 +3313,10 @@ de contrôle
 (art. 173)
 Exemples:
 
-53
+51
 
 941.311
 
-54
+52
 
 Commerce
