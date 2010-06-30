@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.5"
 title: "Verordnung über die kantonalen Polizeigefängnisse"
 lang: "de"
-version: "2006-05-01"
-source: "https://zh.odat.ch/cc/551.5-053.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/551.5-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21749"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -93,7 +93,7 @@ Die Oberaufsicht über die Polizeigefängnisse wird von der Sicherheitsdirektion
 
 ###### § 12 Aufnahme der Gefangenen
 
-Die Aufnahme in die Polizeigefängnisse erfolgt auf Grund einer der nachfolgend genannten schriftlichen Unterlagen:
+Die Aufnahme in die Polizeigefängnisse erfolgt aufgrund einer der nachfolgend genannten schriftlichen Unterlagen:
 
 - a. Polizeilicher Verhaftsrapport oder Transportbefehl einer zuständigen Polizeistelle,
 - b. Verhaftsbefehl der gemäss eidgenössischem oder zürcherischem Recht zur Ausstellung ermächtigten Behörden oder Beamten,
@@ -120,7 +120,7 @@ Der Gefängnisdienst teilt jedem Gefangenen eine Zelle zu und erteilt ihm die n�
 
 ###### § 15 Entlassung der Gefangenen, Versetzung
 
-<sup>1</sup> Die Entlassung oder Versetzung eines Gefangenen erfolgt auf Grund einer schriftlichen Verfügung der hiezu im Einzelfall zuständigen Stelle.
+<sup>1</sup> Die Entlassung oder Versetzung eines Gefangenen erfolgt aufgrund einer schriftlichen Verfügung der hiezu im Einzelfall zuständigen Stelle.
 
 <sup>2</sup> Der Gefangene hat auf Anordnung des Gefängnispersonals die Zellenordnung zu erstellen.
 
@@ -246,7 +246,7 @@ Die Gefangenen erhalten täglich Gelegenheit zu einem mindestens einstündigen A
 
 <sup>2</sup> Zahnärztliche Behandlungen erfolgen nur, soweit sie unaufschiebbar sind.
 
-<sup>3</sup> Untersuchungs- und Behandlungskosten werden vom Gefangenen bzw. von der für ihn zahlungspflichtigen Stelle bezogen. Ist dies nicht möglich, gehen die Kosten zu Lasten des Staates.
+<sup>3</sup> Untersuchungs- und Behandlungskosten werden vom Gefangenen bzw. von der für ihn zahlungspflichtigen Stelle bezogen. Ist dies nicht möglich, gehen die Kosten zulasten des Staates.
 
 <sup>4</sup> Die Folgen von Unfällen in den Gefängnissen werden im Rahmen der gesetzlichen Haftpflicht des Staates und eines besonderen Unfallversicherungsvertrages übernommen.
 
@@ -364,14 +364,9 @@ Bei Untersuchungs-, Straf- und Sicherheitsgefangenen richten sich die Disziplina
 
 <sup>4</sup> Der Arrest wird für alle Gefangenenkategorien gemäss dem Disziplinarentscheid der zuständigen Stelle ausschliesslich in einem der Polizeigefängnisse vollzogen.
 
-## 10. Rekurse
+## 10.[^12]
 
-###### § 49[^2] Rekurse
-
-Nach den Bestimmungen des Verwaltungsrechtspflegegesetzes kann unter Angabe der Gründe schriftlich Rekurs eingereicht werden:
-
-- a. gegen Anordnungen des Gefängnisdienstes beim Chef der kantonalen Sicherheitspolizei,
-- b. gegen Anordnungen des Chefs der kantonalen Sicherheitspolizei und Weisungen des kantonalen Polizeikommandos bei der Sicherheitsdirektion[^5].
+###### § 49[^12]
 
 # III. Besondere Bestimmungen
 
@@ -398,3 +393,4 @@ Diese Verordnung tritt am 1. Juli 1975 in Kraft. Die Hausordnung für das Gefän
 [^9]: LS 321.
 [^10]: Eingefügt durch RRB vom 16. April 1997 (OS 54, 106). In Kraft seit 1. Juni 1997.
 [^11]: LS 331.1.
+[^12]: Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 374; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
