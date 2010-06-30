@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680"
 title: "Ordinanza del 9 settembre 1981 riguardante l'inventario degli insediamenti svizzeri da proteggere (OISOS)"
 short: "OISOS"
 lang: "it"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680/20100501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1680_1680_1680-20100501-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1680_1680_1680-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ da proteggere1
 451.12
 
 (OISOS)
-del 9 settembre 1981 (Stato 1° maggio 2010)
+del 9 settembre 1981 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 5 della legge federale del 1° luglio 19662 sulla protezione della natura
@@ -36,15 +36,18 @@ Il Dipartimento federale dell’interno è autorizzato a decidere, uditi i Canto
 nuove descrizioni di oggetti modificati dell’OIAMP. Il Consiglio federale è competente per l’iscrizione o la cancellazione d’oggetti.
 Art. 4
 L’OIAMP non concerne gli inventari degli abitati allestiti in virtù del diritto cantonale.
-Art. 5
-La presente ordinanza entra in vigore il 1° ottobre 1981.
-
+Art. 4a3
+I Cantoni tengono conto dell’OIAMP nell’allestimento dei loro piani direttori conformemente agli articoli 6–12 della legge del 22 giugno 19794 sulla pianificazione
+del territorio.
 RU 1981 1680
 1
 Nuovo testo giusta il n. I dell’O del 25 giu. 1997, in vigore dal 1° ago. 1997
 (RU 1997 1628).
 2
 RS 451
+3
+Introdotto dal n. 3 dell’all. all’O del 14 apr. 2010 riguardante l’inventario federale delle
+vie di comunicazione storiche della Svizzera, in vigore dal 1° lug. 2010 (RU 2010 1593).
 
 1
 
@@ -52,15 +55,26 @@ RS 451
 
 Protezione della natura e del paesaggio
 
-Appendice3
+Art. 5
+La presente ordinanza entra in vigore il 1° ottobre 1981.
+
+4
+
+2
+
+RS 700
+
+451.12
+
+Inventario federale degli abitati meritevoli di protezione
+
+Appendice5
 (art. 1)
 
 Insediamenti svizzeri da proteggere di importanza nazionale
 Kanton Zürich:
 
-3
-
-2
+5
 
 Andelfingen als Dorf
 Bauma als verstädtertes Dorf
@@ -106,9 +120,11 @@ del 25 giu. 1997 (RU 1997 1628), del 19 apr. 2000 (RU 2000 1383), del 2 nov. 200
 (RU 2005 5023), del 25 feb. 2009(RU 2009 1015) e del 31 mar. 2010, in vigore dal
 1° mag. 2009 (RU 2010 1477).
 
-Inventario federale degli abitati meritevoli di protezione
+3
 
 451.12
+
+Protezione della natura e del paesaggio
 
 Marthalen als Dorf
 Maschwanden als Dorf
@@ -157,11 +173,11 @@ Bönigen als Dorf
 Brienz als verstädtertes Dorf
 Brienzwiler als Dorf
 Brünigen (Meiringen) als Weiler
-3
+4
+
+Inventario federale degli abitati meritevoli di protezione
 
 451.12
-
-Protezione della natura e del paesaggio
 
 Därstetten Kirche/Moos als Spezialfall
 Diemtigen als Dorf
@@ -193,8 +209,6 @@ Wiler (Sigriswil) als Weiler
 Wimmis als Dorf
 (Kantonsteil Mittelland)
 
-4
-
 Aarwangen, Schloss/Schürhof (Aarwangen)
 als Spezialfall
 Aeckenmatt (Wahlern) als Weiler
@@ -213,10 +227,11 @@ Burgdorf als Stadt
 Bütikofen (Kirchberg) als Weiler
 Chlyrot (Untersteckholz) als Weiler
 Deisswil bei Münchenbuchsee als Weiler
-
-Inventario federale degli abitati meritevoli di protezione
+5
 
 451.12
+
+Protezione della natura e del paesaggio
 
 Dürrenroth als Dorf
 Elisried (Wahlern) als Weiler
@@ -265,11 +280,11 @@ Oberbütschel (Rüeggisberg) als Weiler
 Oberdettigen (Wohlen) als Weiler
 Oberdiessbach als verstädtertes Dorf
 Oberösch als Weiler
-5
+6
+
+Inventario federale degli abitati meritevoli di protezione
 
 451.12
-
-Protezione della natura e del paesaggio
 
 Ochlenberg als Weiler
 Ranflüh (Rüderswil/Lützelflüh) als Dorf
@@ -306,8 +321,6 @@ Worbletal (Bolligen, Ittigen, Ostermundigen,
 Stettlen) als Spezialfall
 (Kantonsteil Seeland)
 
-6
-
 Aarberg als Kleinstadt
 Biel als Stadt
 Bipschal (Ligerz) als Weiler
@@ -321,10 +334,11 @@ Gals als Dorf
 Gottstatt (Orpund) als Spezialfall
 Ins als Dorf
 Jolimontgut (Gals) als Spezialfall
-
-Inventario federale degli abitati meritevoli di protezione
+7
 
 451.12
+
+Protezione della natura e del paesaggio
 
 Leuzigen als Dorf
 Ligerz als Dorf
@@ -376,11 +390,12 @@ Altishofen als Dorf
 Beromünster als Kleinstadt/Flecken
 Blatten (Malters) als Weiler
 Buttisholz als Dorf
-7
+
+8
+
+Inventario federale degli abitati meritevoli di protezione
 
 451.12
-
-Protezione della natura e del paesaggio
 
 Dierikon als Weiler
 Dottenberg (Adligenswil) als Weiler
@@ -432,12 +447,11 @@ Biberegg als Spezialfall
 Brunnen (Ingenbohl) als verstädtertes Dorf
 Ecce Homo (Sattel) als Weiler
 Einsiedeln als Kleinstadt
-
-8
-
-Inventario federale degli abitati meritevoli di protezione
+9
 
 451.12
+
+Protezione della natura e del paesaggio
 
 Etzelpass/St. Meinrad (Einsiedeln) als Spezialfall
 Gersau als Dorf
@@ -493,11 +507,12 @@ Cham als verstädtertes Dorf
 Frauental, Kloster (Cham) als Spezialfall
 Gubel, Kloster (Menzingen) als Spezialfall
 Hofsiedlungslandschaft Schwand (Menzingen,
-9
+
+10
+
+Inventario federale degli abitati meritevoli di protezione
 
 451.12
-
-Protezione della natura e del paesaggio
 
 Neuheim) als Spezialfall
 Lorzenweid, Fabrikanlage (Cham) als Spezialfall
@@ -552,11 +567,11 @@ particulier
 Bulle considéré en tant que petite ville
 Châtel-Saint-Denis considéré en tant que petite ville
 Corbières considéré en tant que cas particulier
-10
-
-Inventario federale degli abitati meritevoli di protezione
+11
 
 451.12
+
+Protezione della natura e del paesaggio
 
 Cressier considéré en tant que village
 Estavannens considéré en tant que village
@@ -597,6 +612,8 @@ Villarvolard considéré en tant que village
 Vuippens considéré en tant que cas particulier
 Kanton Solothurn:
 
+12
+
 Aetingen als Dorf
 Balm bei Messen als Dorf
 Balsthal als Kleinstadt/Flecken
@@ -606,11 +623,10 @@ Goetheanum (Dornach) als Spezialfall
 Gossliwil als Dorf
 Grenchen als verstädtertes Dorf
 Hessigkofen als Dorf
-11
+
+Inventario federale degli abitati meritevoli di protezione
 
 451.12
-
-Protezione della natura e del paesaggio
 
 Hochwald als Dorf
 Höngen (Laupersdorf) als Weiler
@@ -662,12 +678,11 @@ Gelterkinden als verstädtertes Dorf
 Itingen als Dorf
 Kilchberg als Dorf
 Lausen als Spezialfall
-
-12
-
-Inventario federale degli abitati meritevoli di protezione
+13
 
 451.12
+
+Protezione della natura e del paesaggio
 
 Liestal als Kleinstadt
 Maisprach als Dorf
@@ -722,11 +737,12 @@ Schwellbrunn als Dorf
 Tobel (Lutzenberg) als Weiler
 Trogen als Dorf
 Urnäsch als Dorf
-13
+
+14
+
+Inventario federale degli abitati meritevoli di protezione
 
 451.12
-
-Protezione della natura e del paesaggio
 
 Kanton Appenzell
 Innerrhoden:
@@ -783,11 +799,11 @@ Weisstannen (Mels) als Dorf
 Werdenberg (Grabs, Buchs) als Spezialfall
 Zwingensteinhueb (Berg) als Weiler
 
-14
-
-Inventario federale degli abitati meritevoli di protezione
+15
 
 451.12
+
+Protezione della natura e del paesaggio
 
 (Bezirke Alttoggenburg,
 Neutoggenburg,
@@ -851,11 +867,12 @@ Felsberg als Dorf
 Fläsch als Dorf
 Fürstenau als Kleinstadt
 Haldenstein als Dorf
-15
+
+16
+
+Inventario federale degli abitati meritevoli di protezione
 
 451.12
-
-Protezione della natura e del paesaggio
 
 Jenins als Dorf
 Lohn als Dorf
@@ -910,11 +927,11 @@ Coltura (Stampa) come villaggio
 Promontogno (Bondo) come villaggio
 Soglio come villaggio
 
-16
-
-Inventario federale degli abitati meritevoli di protezione
+17
 
 451.12
+
+Protezione della natura e del paesaggio
 
 Stampa come villaggio
 Vicosoprano come villaggio
@@ -963,16 +980,17 @@ Seewis im Prättigau als Dorf
 Strassberg (Langwies) als Weiler
 (Kantonsteil Surselva)
 
+18
+
 Brün (Valendas) als Weiler
 Castrisch als Dorf
 Cavardiras (Disentis) als Weiler
 Curaglia (Medel) als Dorf
 Disla (Disentis) als Weiler
-17
+
+Inventario federale degli abitati meritevoli di protezione
 
 451.12
-
-Protezione della natura e del paesaggio
 
 Duvin als Dorf
 Flims-Waldhaus als Spezialfall
@@ -991,8 +1009,6 @@ Villa als Dorf
 Vrin als Dorf
 Waltensburg als Dorf
 Kanton Aargau:
-
-18
 
 Aarau als Stadt
 Aarburg als Kleinstadt
@@ -1024,10 +1040,11 @@ Königsfelden (Windisch) als Spezialfall
 Laufenburg als Kleinstadt
 Lengnau als Spezialfall
 Lenzburg als Kleinstadt
-
-Inventario federale degli abitati meritevoli di protezione
+19
 
 451.12
+
+Protezione della natura e del paesaggio
 
 Linn als Dorf
 Mandach als Dorf
@@ -1063,6 +1080,8 @@ Zofingen als Kleinstadt
 Zurzach als Kleinstadt
 Kanton Thurgau:
 
+20
+
 Altenchlingen (Engwang) als Spezialfall
 Altnau als Dorf
 Alt-Paradies (Unterschlatt) als Spezialfall
@@ -1077,11 +1096,10 @@ Bürglen als Kleinstadt/Flecken
 Chratzeren (Frasnacht) als Weiler
 Dickihof (Unterschlatt) als Weiler
 Diessenhofen als Kleinstadt
-19
+
+Inventario federale degli abitati meritevoli di protezione
 
 451.12
-
-Protezione della natura e del paesaggio
 
 Engwang als Weiler
 Erlen-Eppishusen als verstädtertes Dorf
@@ -1130,11 +1148,11 @@ Sommeri als Dorf
 St. Katharinental (Willisdorf) als Spezialfall
 Steckborn als Kleinstadt/Flecken
 Steinebrunn (Egnach) als Dorf
-20
-
-Inventario federale degli abitati meritevoli di protezione
+21
 
 451.12
+
+Protezione della natura e del paesaggio
 
 Stettfurt als Dorf
 Tobel als Spezialfall
@@ -1147,6 +1165,8 @@ Wilen bei Neunforn (Neunforn) als Dorf
 Zihlschlacht als Dorf
 Repubblica e Cantone del
 Ticino:
+
+22
 
 Airolo come borgo
 Altanca (Quinto) come villaggio
@@ -1185,11 +1205,10 @@ Brusgnano-Freggio (Osco) come villaggio
 Brusino Arsizio come villaggio
 Cabbio come villaggio
 Calonico come villaggio
-21
+
+Inventario federale degli abitati meritevoli di protezione
 
 451.12
-
-Protezione della natura e del paesaggio
 
 Calpiogna come villaggio
 Campo Vallemaggia come villaggio
@@ -1238,11 +1257,11 @@ Magadino-Rivabella (Magadino) come villaggio
 Melano come villaggio
 Mendrisio come borgo
 Meride come villaggio
-22
-
-Inventario federale degli abitati meritevoli di protezione
+23
 
 451.12
+
+Protezione della natura e del paesaggio
 
 Moghegno come villaggio
 Moleno come villaggio
@@ -1291,11 +1310,11 @@ Sobrio-Ronzano (Sobrio) come villaggio
 Someo come villaggio
 Sonogno come villaggio
 Sonvico come villaggio
-23
+24
+
+Inventario federale degli abitati meritevoli di protezione
 
 451.12
-
-Protezione della natura e del paesaggio
 
 Sornico (Prato-Sornico) come villaggio
 Stabio come borgo/cittadina
@@ -1310,8 +1329,6 @@ Villa (Bedretto) come villaggio
 Villa (Coldrerio) come villaggio
 Canton de Vaud:
 (Parties est et ouest)
-
-24
 
 Aigle considéré en tant que petite ville
 Aran (Villette) considéré en tant que village
@@ -1348,10 +1365,11 @@ Huémoz (Ollon) considéré en tant que village
 Le Pont (L’ Abbaye) considéré en tant que village
 Les Posses (Bex) considéré en tant que village
 Leysin considéré en tant que village urbanisé
-
-Inventario federale degli abitati meritevoli di protezione
+25
 
 451.12
+
+Protezione della natura e del paesaggio
 
 Le Lieu considéré en tant que village
 Luins considéré en tant que hameau
@@ -1397,17 +1415,16 @@ Villeneuve considéré en tant que petite ville
 Vinzel considéré en tant que hameau
 Yvorne/Vers Morey considéré en tant que village
 
-25
+26
 
-451.12
+Inventario federale degli abitati meritevoli di protezione
+
 (Districts d’Avenches,
 de Cossonay, de Lausanne,
 de Morges, de Moudon,
 de Payerne)
 
-26
-
-Protezione della natura e del paesaggio
+451.12
 
 Avenches en tant que petite ville
 Chaux, La (Cossonay) en tant que village
@@ -1455,13 +1472,16 @@ Vufflens-le-Château en tant que cas particulier
 Vullierens en tant que village
 Yens en tant que village
 
-Inventario federale degli abitati meritevoli di protezione
+27
 
+451.12
 (Districts d’Echallens
 de Grandson, d’Orbe,
 d’Yverdon)
 
-451.12
+28
+
+Protezione della natura e del paesaggio
 
 Agiez en tant que village
 Arnex-sur-Orbe en tant que village
@@ -1508,15 +1528,12 @@ Vaugondry en tant que hameau
 Vaulion en tant que village urbanisé
 Yverdon-les-Bains en tant que ville
 
-27
+Inventario federale degli abitati meritevoli di protezione
 
-451.12
 Kanton Wallis/
 Canton du Valais:
 
-28
-
-Protezione della natura e del paesaggio
+451.12
 
 Albinen als Dorf
 Ammere/Gadme/Wiler (Blitzingen) als Weiler
@@ -1565,10 +1582,11 @@ Grengiols als Dorf
 Grimentz als Dorf
 Haudères, Les (Evolène) considéré en tant que
 village
-
-Inventario federale degli abitati meritevoli di protezione
+29
 
 451.12
+
+Protezione della natura e del paesaggio
 
 Hérémence considéré en tant que village
 Isérables considéré en tant que village
@@ -1617,11 +1635,11 @@ Simplon-Dorf (Simplon) als Dorf
 Simplon-Pass (Simplon) als Spezialfall
 Sion considéré en tant que ville
 Stalden als Dorf
-29
+30
+
+Inventario federale degli abitati meritevoli di protezione
 
 451.12
-
-Protezione della natura e del paesaggio
 
 Törbel als Dorf
 Trétien, Le (Salvan) considéré en tant que hameau
@@ -1641,8 +1659,6 @@ Wasen (Bitsch) als Weiler
 Weissenried (Blatten) als Weiler
 République et Canton
 de Neuchâtel:
-
-30
 
 Areuse (Boudry, Colombier) en tant que cas
 particulier
@@ -1674,10 +1690,11 @@ particulier
 Môtiers considéré en tant que village
 Neuchâtel considéré en tant que ville
 Préfargier (Marin-Epagnier) en tant que cas
-
-Inventario federale degli abitati meritevoli di protezione
+31
 
 451.12
+
+Protezione della natura e del paesaggio
 
 particulier
 Sagne, La en tant que village
@@ -1727,11 +1744,11 @@ Coeuve considéré en tant que village
 Corban considéré en tant que village
 Courcelon (Courroux) considéré en tant que hameau
 Delémont considéré en tant que petite ville
-31
+32
+
+Inventario federale degli abitati meritevoli di protezione
 
 451.12
-
-Protezione della natura e del paesaggio
 
 Fahy considéré en tant que village
 Les Forges (Undervelier) considéré en tant que cas
@@ -1753,4 +1770,10 @@ Rocourt considéré en tant que village
 Saint-Ursanne considéré en tant que petite ville
 Soulce considéré en tant que village
 
-32
+33
+
+451.12
+
+34
+
+Protezione della natura e del paesaggio
