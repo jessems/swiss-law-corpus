@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.11"
 title: "Reglement über den Zivilschutz"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/22433/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/22435/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5116"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ Vu l’ordonnance fédérale du 5 décembre 2003 sur la protection civile
 (OPCi) ;
 Vu l’ordonnance fédérale du 5 décembre 2003 sur les interventions de la
 protection civile au profit de la collectivité (OIPCC) ;
-Vu l’ordonnance fédérale du 9 décembre 2003 concernant les fonctions, les
-grades et la solde de la protection civile (OFGS) ;
+Vu l’ordonnance fédérale du 9 décembre 2003 concernant les fonctions,
+les grades et la solde de la protection civile (OFGS) ;
 Vu l’ordonnance fédérale du 5 décembre 2003 sur l’alerte, la transmission
 de l’alarme à la population et la diffusion de consignes de comportement
 (OAL) ;
@@ -50,8 +50,8 @@ Art. 2
 Direction de la sécurité et de la justice (art. 4 LPCi)
 1 La Direction de la sécurité et de la justice (ci-après : la Direction) est
 l’autorité cantonale compétente en matière de protection civile. Elle exerce
-ses tâches et compétences par le Service des affaires militaires et de la
-protection de la population (ci-après : le Service), conformément aux
+ses tâches et compétences par le Service de la protection de la population
+et des affaires militaires (ci-après : le Service), conformément aux
 dispositions du présent règlement.
 2 Elle nomme les commandants des compagnies d’intervention, les
 commandants remplaçants et les officiers de l’état-major de ces
@@ -65,16 +65,18 @@ incombant à l’Etat en matière de constructions du service sanitaire (cf. art
 38 al. 2).
 Art. 4
 Collaboration intercommunale (art. 3 LPCi)
-1 La liste des groupements de communes et la liste des communes
+La liste des groupements de communes et la liste des communes
 dispensées de collaborer figurent en annexe du présent règlement.
 2 La collaboration entre des communes fribourgeoises et des communes
 d’autres cantons est réglée par convention intercantonale passée par le
 Conseil d’Etat.
+1
+
 CHAPITRE 2
 Formations de protection civile
 Art. 5
 Corps locaux (art. 6 et 7 LPCi)
-1 Les corps locaux de protection civile (ci-après : les corps locaux) se
+Les corps locaux de protection civile (ci-après : les corps locaux) se
 composent de 29 à 59 astreints, en fonction du nombre d’abris à gérer et du
 nombre d’ouvrages de protection.
 2 Ils comprennent des pionniers, des préposés à l’assistance, des préposés
@@ -83,6 +85,7 @@ du matériel et de la subsistance.
 3 Le Service tient la liste des corps locaux et des personnes astreintes
 incorporées dans ceux-ci. Il approuve la nomination des commandants et
 des cadres.
+1
 
 2
 
@@ -109,8 +112,11 @@ par la Direction.
 4 Le siège et l’organisation territoriale des compagnies d’intervention sont
 fixés en annexe du présent règlement.
 Art. 7
+
 Grades (art. 1 OFGS)
+
 1 Le chef cantonal de la protection civile a le grade de colonel et son
+
 remplaçant, celui de lieutenant-colonel. Le personnel d’instruction a le
 grade de major.
 2 Les commandants des compagnies d’intervention ont le grade de major et
@@ -121,12 +127,14 @@ CHAPITRE 3
 Commissions de protection civile régionales
 Art. 8
 Convocation (art. 9 LPCi)
-1 Les commissions de protection civile régionales (ci-après : les
+Les commissions de protection civile régionales (ci-après : les
 commissions régionales) sont convoquées par écrit par les commandants
 des compagnies d’intervention au moins une fois par année, en automne.
 2 Sauf si l’un de leurs membres s’y oppose, elles peuvent décider par voie
 de circulation des préavis pour la nomination des commandants et des
 cadres des compagnies d’intervention.
+1
+
 3
 
 Protection civile – R
@@ -165,12 +173,14 @@ une journée d’information. Il prononce la libération des volontaires sur
 requête écrite de ceux-ci.
 Art. 12
 Exemption, libération anticipée et exclusion (art. 11 LPCi)
-1 Le Service décide de l’exemption, de la libération anticipée et de
+Le Service décide de l’exemption, de la libération anticipée et de
 l’exclusion de la protection civile. Il décide de la réintégration dans la
 protection civile.
 2 Les demandes de libération anticipée doivent être adressées au Service.
 Elles doivent être présentées sous forme écrite et être, le cas échéant,
 accompagnées du livret de service. Le préavis de l’Etablissement cantonal
+1
+
 4
 
 Protection civile – R
@@ -198,8 +208,11 @@ applicables par analogie.
 3 En cas d’ajournement d’un service d’instruction, le Service fixe le cours
 de rattrapage, en principe accompli la même année.
 Art. 14
+
 b) Pour des raisons de santé
+
 1 L’appréciation médicale de l’aptitude à faire un service de protection
+
 civile des personnes astreintes est de la compétence :
 a) du médecin-conseil si la requête est présentée avant le cours ; la
 requête est adressée au Service ;
@@ -238,8 +251,11 @@ contrôle de corps des personnes astreintes.
 CHAPITRE 5
 Instruction
 Art. 16
+
 Généralités (art. 13 al. 1 LPCi)
+
 1 Le Service assure l’instruction des personnes incorporées. Il dispose à cet
+
 effet du personnel instructeur nécessaire, des commandants des formations
 de protection civile et d’un centre d’instruction cantonal.
 2 L’instruction des cadres et des spécialistes peut être organisée en
@@ -249,8 +265,11 @@ cadres et des cours de perfectionnement pour les cadres. Les commandants
 des formations de protection civile sont responsables des cours de
 répétition.
 Art. 17
+
 Durée des cours (art. 13 al. 2 LPCi)
+
 1 La durée des cours de répétition et des cours de cadres préparatoires aux
+
 cours de répétition est fixée à deux à cinq jours selon les besoins de
 l’instruction.
 2 La durée des cours de perfectionnement pour cadres et spécialistes est de
@@ -281,7 +300,7 @@ convocation individuel.
 pas reçu de convocation en informent immédiatement le Service.
 Art. 19
 Programme et rapport de cours (art. 13 al. 1 LPCi)
-1 Les commandants des formations soumettent au Service, pour
+Les commandants des formations soumettent au Service, pour
 approbation, le programme de détail et le budget du cours ainsi que les
 demandes de matériel supplémentaire au plus tard six semaines avant le
 début du cours.
@@ -289,14 +308,18 @@ début du cours.
 a) la liste des participants avec les jours de service accomplis ;
 b) les propositions pour les services d’avancement ;
 c) la comptabilité du cours.
+1
+
 Art. 20
 Frais des cours
-1 Le Service avance, aux formations concernées, les frais des services
+Le Service avance, aux formations concernées, les frais des services
 d’instruction à raison de 26 fr. 20 par homme et par jour.
 2 L’indemnité couvre notamment la solde ainsi que les frais de subsistance,
 du matériel d’emploi et d’utilisation des véhicules.
 3 Après le cours, le fourrier responsable du cours fait parvenir au Service
 un décompte des frais.
+1
+
 CHAPITRE 6
 Engagement
 Art. 21
@@ -321,13 +344,15 @@ prévus par la législation sur la protection de la population. La compétence
 des organes de la Confédération demeure réservée.
 Art. 22
 b) Sirènes (art. 17 OAL)
-1 Les communes sont tenues de procéder à l’installation des sirènes
+Les communes sont tenues de procéder à l’installation des sirènes
 d’alarme et veillent à l’entretien de celles-ci, conformément aux
 dispositions du droit fédéral et aux directives du Service.
 2 En cas de carence, le Service peut faire procéder à l’installation.
 3 Des essais d’alarme générale sont effectués conformément aux
 prescriptions fédérales. Le Service en avise la population par la voie de la
 Feuille officielle et de la presse.
+1
+
 Art. 23
 
 Intervention des formations (art. 14 LPCi)
@@ -340,12 +365,18 @@ prévisible de l’intervention ainsi que les effectifs qu’il est prévu d’e
 fournissent au Service un rapport d’intervention comprenant notamment la
 liste des participants et le nombre de jours accomplis.
 Art. 24
+
 b) Frais
+
 1 Les frais des interventions sont à la charge de la collectivité qui met sur
+
 pied la formation de protection civile.
-2 Par frais, on entend la solde des personnes astreintes, les frais de
+Par frais, on entend la solde des personnes astreintes, les frais de
 subsistance, les frais d’hébergement, les frais de matériel d’emploi et les
 frais d’utilisation des véhicules.
+
+2
+
 Art. 25
 
 Travaux pratiques au profit de la collectivité (art. 2 et 7
@@ -382,8 +413,11 @@ a) un programme de la manifestation ou des travaux requis, avec, le cas
 échéant, les statuts de l’association constituée ;
 b) le budget de la manifestation ou des travaux.
 Art. 27
+
 b) Autorités compétentes et détermination
+
 1 Les demandes de travaux pratiques sont transmises par les communes aux
+
 commissions régionales, avec, le cas échéant, le préavis des communes si
 elles émanent de personnes privées. Les commissions régionales
 transmettent les demandes au Service, avec leur préavis.
@@ -393,12 +427,15 @@ frais.
 3 Lorsque les travaux concernent plusieurs corps locaux, le Service
 détermine le corps local chargé de la coordination et de la conduite.
 Art. 28
+
 c) Frais
+
 1 Les frais des travaux pratiques effectués au profit des communes sont
+
 répartis entre l’Etat et toutes les communes, conformément aux principes
 fixés à l’article 23 al. 2 et 4 LPCi.
-2 Les frais des travaux pratiques réalisés à la demande de personnes privées
-sont à la charge de celles-ci.
+2 Les frais des travaux pratiques réalisés à la demande de personnes
+privées sont à la charge de celles-ci.
 3 Ces frais comprennent la solde des personnes astreintes, les frais de
 subsistance, les frais d’hébergement, les frais de matériel d’emploi et les
 9
@@ -426,19 +463,25 @@ jusqu’en 2010.
 3 L’abri privé ou privé commun couvre en principe les besoins de quinze
 places au moins.
 Art. 30
+
 b) Libération de l’obligation de construire (art. 18 OPCi)
+
 1 Le Service est compétent pour la libération de l’obligation de construire
+
 un abri privé ou public dans les cas prévus par la législation fédérale.
 2 La demande motivée est présentée avant la mise à l’enquête publique.
+
 Art. 31
 c) Gestion des places protégées (art. 47 al. 2 LPPCi)
-1 Aucun abri n’est construit dès que le besoin en places protégées est
+Aucun abri n’est construit dès que le besoin en places protégées est
 considéré comme couvert conformément aux normes fédérales. Dans ce
 cas, les propriétaires restent soumis à l’obligation de payer une
 contribution de remplacement.
 2 Toutefois, les places protégées doivent dans tous les cas être réalisées
 dans les nouveaux bâtiments lorsque le nombre de places est égal ou
 supérieur à trente.
+1
+
 Art. 32
 
 Abris privés communs (art. 16 LPCi)
@@ -456,11 +499,8 @@ l’avis du Service.
 2 Le nombre de places protégées obligatoires est déterminé conformément
 au droit fédéral.
 Art. 33
-
 b) Contributions de rachat
-
 1 Le Conseil d’Etat fixe annuellement, sur la proposition du Service, le
-
 montant des contributions de rachat.
 2 Lorsqu’un propriétaire construit un abri privé commun, la commune lui
 rétrocède les contributions de rachat afférentes à l’objet, selon un calcul
@@ -490,8 +530,11 @@ communs. Le Service peut collaborer à ces contrôles.
 constructions concernant la procédure de permis de construire sont
 réservées.
 Art. 35 Contrôles périodiques (art. 15 al. 3 LPCi)
-1 Les communes effectuent tous les cinq ans les contrôles de l’état de
+Les communes effectuent tous les cinq ans les contrôles de l’état de
 préparation et de l’entretien des abris privés, des abris privés communs,
+
+1
+
 11
 
 Protection civile – R
@@ -509,8 +552,11 @@ cadre des services d’instruction.
 4 Le contrôle fait l’objet d’un rapport destiné au Service, à la commune et
 au propriétaire.
 Art. 36
+
 Mesures en cas de carences (art. 20 LPCi)
+
 1 En cas de carence d’un propriétaire, le Service impartit à l’intéressé un
+
 délai convenable pour s’exécuter. Si ce délai n’est pas observé, il ordonne
 les mesures suivantes :
 a) le versement rétroactif d’une contribution de remplacement pour
@@ -528,8 +574,11 @@ Le Service est compétent pour approuver la désaffectation des abris et pour
 prendre les mesures en cas de désaffectation effectuée sans autorisation.
 2. Constructions du service sanitaire
 Art. 38
+
 Obligation de construire et entretien (art. 19 LPCi)
+
 1 Le Conseil d’Etat arrête le plan cantonal des constructions du service
+
 sanitaire (centres sanitaires protégés et unités d’hôpital protégées),
 comprenant notamment l’implantation, la réalisation et la gestion de ces
 constructions.
@@ -548,20 +597,26 @@ peut, par voie de convention, déléguer cette tâche à une autre instance.
 3 Les tâches confiées par le droit fédéral aux institutions dont relèvent les
 constructions du service sanitaire sont réservées.
 Art. 39
+
 Contrôles périodiques (art. 19 LPCi)
+
 1 Le Service est chargé du contrôle périodique des constructions du service
+
 sanitaire ainsi que du matériel qui équipe ces constructions. Il peut requérir
 à cet effet la collaboration des corps locaux.
 2 Il peut être chargé par l’autorité fédérale compétente du contrôle final des
 nouvelles constructions et des installations modernisées.
 3. Entretien du matériel et des installations des communes
 Art. 40
+
 Entretien
+
 1 Par entretien du matériel et des installations des communes, on entend les
+
 mesures propres à conserver et à rétablir le parfait état de fonctionnement
 du matériel de sauvetage des communes, du matériel équipant les abris
-publics et les installations de commandement ainsi que le parfait état de ces
-installations.
+publics et les installations de commandement ainsi que le parfait état de
+ces installations.
 2 L’entretien comprend les travaux de maintenance, les réparations et les
 contrôles.
 3 Le remplacement du matériel ou de parties importantes d’installations,
@@ -600,28 +655,46 @@ du matériel et des installations. Les rapports sont visés par les
 commandants des formations concernées.
 Art. 44
 Contrôle du matériel de sauvetage
-1 Le Service procède, en principe tous les cinq ans, à un contrôle du
+Le Service procède, en principe tous les cinq ans, à un contrôle du
 matériel de sauvetage.
 2 Les formations de protection civile restent toutefois responsables du
 contrôle périodique de leur matériel.
+1
+
 Art. 45
+
 Autre utilisation
+
 1 L’utilisation du matériel des constructions et des installations à des fins
+
 étrangères à la protection civile nécessite l’assentiment du Service.
-2 La mise à la disposition d'organisations partenaires du matériel de
+La mise à la disposition d'organisations partenaires du matériel de
 sauvetage (cf. art. 21 al. 3 LPCi) fait l’objet d’un protocole de remise de
 matériel.
+
+2
+
 CHAPITRE 8
 Financement
 Art. 46
+
 Définitions (art. 23 al. 2 let. b et d LPCi)
+
 1 Par frais d’instruction, au sens de l’article 23 al. 2 let. b LPCi, on entend :
-a) la rémunération du personnel instructeur du Service ;
-b) les frais de subsistance ;
-c) la solde des personnes astreintes ;
-d) la participation aux coûts d’exploitation du centre d’instruction ;
-e) les frais du médecin de cours ;
-f) les frais de nettoyage des vêtements ;
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+la rémunération du personnel instructeur du Service ;
+les frais de subsistance ;
+la solde des personnes astreintes ;
+la participation aux coûts d’exploitation du centre d’instruction ;
+les frais du médecin de cours ;
+les frais de nettoyage des vêtements ;
 
 14
 
@@ -644,8 +717,11 @@ Répartitions des frais entre les communes (art. 23 al. 4 LPCi)
 La part des frais incombant aux communes est débitée sur les comptes
 courants de celles-ci ouverts auprès de l’Administration des finances.
 Art. 48
+
 Contributions de remplacement (art. 27 LPCi)
+
 1 Le Conseil d’Etat fixe annuellement, sur la proposition du Service, le
+
 montant des contributions de remplacement.
 2 Les communes distinguent, dans leur comptabilité, les contributions de
 remplacement des contributions de rachat prévues à l’article 33.
@@ -662,6 +738,7 @@ CHAPITRE 9
 Poursuite pénale (art. 30 LPCi)
 Art. 50
 1 Le Service est chargé de l’enquête pénale préalable. Il entend la personne
+
 incriminée et procède à toutes les opérations d’enquête nécessaires ; un
 procès-verbal d’audition est dressé.
 
@@ -695,14 +772,20 @@ prévu à l’article 15 al. 2, les communes peuvent être appelées à
 communiquer au Service, sous une forme appropriée, les changements
 d’adresse des personnes astreintes.
 Art. 52
+
 b) Volontaires
+
 1 Les personnes qui avaient le statut de volontaires selon l’ancien droit
+
 conservent ce statut à l’entrée en vigueur de la loi du 23 mars 2004 sur la
 protection civile.
 2 La libération prévue à l’article 11 al. 3 est réservée.
 Art. 53
+
 c) Exemptés
+
 1 Les membres des autorités et le personnel d’organisations partenaires qui
+
 ont été exemptés conformément à l’ancien droit sont considérés comme
 exemptés ou comme libérés de façon anticipée selon le nouveau droit à
 l’entrée en vigueur de la loi du 23 mars 2004 sur la protection civile.
