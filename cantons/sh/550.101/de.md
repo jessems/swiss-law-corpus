@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "550.101"
 title: "Brandschutzverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/73762/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/73764/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14599"
 format: "pdf"
 ---
@@ -67,8 +67,7 @@ Gemeinden 11)
 Betriebe
 
 Richtlinien von
-Fachinstanzen
-11)
+Fachinstanzen 11)
 
 2
 
@@ -106,8 +105,6 @@ Das zuständige Departement kann ergänzende technische Weisungen erlassen.
 
 Schaffhauser Rechtsbuch 1997
 
-550.101
-
 Brandschutzverordnung
 
 B.
@@ -117,6 +114,8 @@ Vorbeugender Brandschutz
 I.
 
 Brandschutzanordnungen
+
+550.101
 
 § 4
 1
@@ -140,7 +139,6 @@ Zur Überprüfung und Festlegung der Einbaubestimmungen zieht
 die Gemeinde die Kantonale Feuerpolizei bei, bevor sie den Einbau
 technischer Brandschutzanlagen (Brandmelde-, Sprinkler-, Entrauchungsanlagen usw.) verfügt. 12)
 § 5
-1
 Die Erstellung, der Ersatz oder die Änderung von wärmetechni- Wärmetechnische
 schen Anlagen ist bewilligungs- und meldepflichtig.
 Anlagen
@@ -150,6 +148,7 @@ Bauinspektorat weiter.
 3
 Der Gesuchsteller hat Angaben zu geben insbesondere über
 Stand- und Aufstellungsort, Installationsart und -typ, Brennstoff sowie Leistung der Anlage.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -219,9 +218,9 @@ Anpassungen vor.
 
 Schaffhauser Rechtsbuch 1997
 
-550.101
-
 Brandschutzverordnung
+
+550.101
 
 3
 Sind die Mängel nach Ablauf der Frist nicht behoben, verfügt die
@@ -329,9 +328,9 @@ Nationalstrasse sicher und unterstützt die Feuerwehren im Kanton
 mit den notwendigen Einsatzmitteln. Die Organisation und die Mittel zur Sicherstellung einer ausreichenden Einsatzbereitschaft und
 zur Erfüllung der Leistungsaufträge werden vom Feuerwehrinspektorat festgelegt. Für die kantonalen Hilfeleistungen werden die MitSchaffhauser Rechtsbuch 1997
 
-550.101
-
 Brandschutzverordnung
+
+550.101
 
 tel durch das Feuerwehrinspektorat gemäss den zusätzlichen Aufgaben festgelegt.
 2
@@ -547,9 +546,9 @@ Kerngruppe Einsatzleitung können bei Grossereignissen mit
 
 Schaffhauser Rechtsbuch 1997
 
-550.101
-
 Brandschutzverordnung
+
+550.101
 
 Stabsaufgaben oder an Stelle des örtlichen Einsatzleiters mit der
 11)
@@ -660,9 +659,9 @@ Grundausrüstung zu beschaffen. Diese umfasst Rettungs- und
 
 Schaffhauser Rechtsbuch 1997
 
-550.101
-
 Brandschutzverordnung
+
+550.101
 
 Brandbekämpfungsmaterial für den Ersteinsatz sowie allenfalls zusätzliche, auf die Risiken und Gefahren abgestimmte Ergänzungsausrüstungen.
 2
@@ -772,9 +771,9 @@ sich nach den Brandrisiken in den einzelnen Siedlungsgebieten.
 
 Schaffhauser Rechtsbuch 1997
 
-550.101
-
 Brandschutzverordnung
+
+550.101
 
 § 41
 Grundsätzlich ist die Löschwasserversorgung für Objekte ausser- Löschwasserhalb des Siedlungsgebietes durch Anschluss an eine netzabhängi- versorgung
@@ -881,9 +880,9 @@ Alarmübermittlung zur Einsatzzentrale der Schaffhauser Polizei;
 
 Schaffhauser Rechtsbuch 1997
 
-550.101
-
 Brandschutzverordnung
+
+550.101
 
 c) Gasmeldeanlagen mit automatischer Alarmübermittlung zur
 Einsatzzentrale der Schaffhauser Polizei;
@@ -983,9 +982,9 @@ wenn alle Unterlagen vollständig vorliegen.
 Bei Ersatzbeschaffungen vor Ablauf der Amortisationszeit werden
 die Beiträge anteilsmässig gekürzt. Ersatzbeschaffungen nach AbSchaffhauser Rechtsbuch 1997
 
-550.101
-
 Brandschutzverordnung
+
+550.101
 
 lauf der Amortisationszeit werden subventioniert, wenn sie einem
 Bedürfnis entsprechen. Erlöse aus ersetzten Fahrzeugen, Geräten
@@ -1027,7 +1026,7 @@ Beiträge um 50 % gekürzt.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010
+1/2011
 
 19
 
@@ -1074,16 +1073,19 @@ Vorschriften und Normen für die Löschwasserversorgung entsprechen, nach Vorlie
 … 13)
 4
 Die Kantonale Feuerpolizei prüft die Gesuche in Zusammenarbeit
-mit dem Kantonalen Tiefbauamt und dem Kantonalen Amt für Lebensmittelkontrolle und Umweltschutz (ALU) auf die Notwendigkeit,
-Zweckmässigkeit, Wirtschaftlichkeit und, ob die Anlagen den kanSchaffhauser Rechtsbuch 1997
-
-550.101
+mit dem Kantonalen Tiefbauamt und dem Interkantonalen Labor 14)
+auf die Notwendigkeit, Zweckmässigkeit, Wirtschaftlichkeit und, ob
+die Anlagen den kantonalen und regionalen Planungen sowie den
+Schaffhauser Rechtsbuch 1997
 
 Brandschutzverordnung
 
-tonalen und regionalen Planungen sowie den geltenden Vorschriften entsprechen. Vor der Zusicherung des Beitrages kann eine Analyse durch Experten in Bezug auf Machbarkeit und Kosten angeordnet werden. Vor der Zusicherung des Beitrages kann die Kantonale Feuerpolizei die nötigen Abklärungen und Ergänzungen verlangen. Mit der Beitragszusicherung wird die voraussichtliche Höhe
-des Beitrages bekannt gegeben und die Ausführungsfrist festge5)
-setzt.
+550.101
+
+geltenden Vorschriften entsprechen. Vor der Zusicherung des Beitrages kann eine Analyse durch Experten in Bezug auf Machbarkeit
+und Kosten angeordnet werden. Vor der Zusicherung des Beitrages kann die Kantonale Feuerpolizei die nötigen Abklärungen und
+Ergänzungen verlangen. Mit der Beitragszusicherung wird die voraussichtliche Höhe des Beitrages bekannt gegeben und die Aus5)
+führungsfrist festgesetzt.
 5
 Wird das Projekt, für das Beiträge zugesichert worden sind, technisch geändert oder werden die Baukosten gegenüber dem Kostenvoranschlag überschritten, muss die Kantonale Feuerpolizei innert fünf Werktagen schriftlich informiert werden.
 § 55
@@ -1099,7 +1101,8 @@ b) Ausführungspläne;
 c) Bauabrechnung mit Originalbelegen und Ausscheidung des
 Löschwasseranteils.
 3
-Die Auszahlung darf den zugesicherten Beitrag nicht überschreiten. 12)
+Die Auszahlung darf den zugesicherten Beitrag nicht überschrei12)
+ten.
 
 F.
 
@@ -1116,7 +1119,7 @@ Die Gebäude werden in folgende Bau- und Betriebsklassen eingeteilt: Zur Bauklas
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010
+1/2011
 
 21
 
@@ -1188,9 +1191,9 @@ Der Brandschutzfonds wird durch die Gebäudeversicherung verwaltet. Er ist zum Z
 
 Schaffhauser Rechtsbuch 1997
 
-550.101
-
 Brandschutzverordnung
+
+550.101
 
 § 59
 1
@@ -1274,16 +1277,16 @@ In-Kraft-Treten
 24
 
 § 62
+1
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 2
 Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
-1
 
 Schaffhauser Rechtsbuch 1997
 
-550.101
-
 Brandschutzverordnung
+
+550.101
 
 Fussnoten:
 1)
@@ -1297,6 +1300,7 @@ Fussnoten:
 11)
 12)
 13)
+14)
 
 SHR 700.100.
 SHR 550.100.
@@ -1317,10 +1321,12 @@ Eingefügt durch RRB vom 15. Dezember 2009, in Kraft getreten am
 1. Januar 2010 (Amtsblatt 2009, S. 1907).
 Aufgehoben durch RRB vom 15. Dezember 2009, in Kraft getreten
 am 1. Januar 2010 (Amtsblatt 2009, S. 1907).
+Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
+2010 (Amtsblatt 2010, S. 726).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010
+1/2011
 
 25
 
@@ -1377,9 +1383,9 @@ b) Prüfbestimmungen, Ausgabe 2004.
 
 Schaffhauser Rechtsbuch 1997
 
-550.101
-
 Brandschutzverordnung
+
+550.101
 
 Bezugsquelle:
 Vereinigung Kantonaler Feuerversicherungen VKF, Bundesgasse
