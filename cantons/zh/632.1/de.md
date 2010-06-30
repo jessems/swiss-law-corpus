@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "632.1"
 title: "Erbschafts- und Schenkungssteuergesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/120361/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/120370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21785"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Erbschafts- und Schenkungssteuergesetz (ESchG)
 
 632.1
 
-Erbschafts- und Schenkungssteuergesetz (ESchG)11
+Erbschafts- und Schenkungssteuergesetz (ESchG)12
 (vom 28. September 1986)1
 1. Abschnitt: Steuerpflicht
 A. Allgemeine Bestimmungen
@@ -35,10 +35,10 @@ Besteuerung zugewiesen wird.
 
 B. Objektive Steuerpflicht
 § 3. 1 Der Erbschaftssteuer unterliegen alle Vermögensübergänge I. Gegenstand
-(Erbanfälle und Zuwendungen) kraft gesetzlichen Erbrechts oder auf der Steuer
-1. ErbschaftsGrund einer Verfügung von Todes wegen.
+(Erbanfälle und Zuwendungen) kraft gesetzlichen Erbrechts oder auf- der Steuer
+1. Erbschaftsgrund einer Verfügung von Todes wegen.
 steuer
-2 Zu den steuerbaren Vermögensübergängen gehören insbesondere solche auf Grund von Erbeinsetzung, Vermächtnis, Erbvertrag,
+2 Zu den steuerbaren Vermögensübergängen gehören insbesondere solche aufgrund von Erbeinsetzung, Vermächtnis, Erbvertrag,
 Schenkung auf den Todesfall und Errichtung einer Stiftung auf den
 Todesfall.
 3 Zuwendungen von Versicherungsbeträgen, die mit oder nach
@@ -46,7 +46,7 @@ dem Tode des Erblassers fällig werden, unterliegen der Erbschaftssteuer, soweit
 § 4. 1 Der Schenkungssteuer unterliegen Zuwendungen unter 2. SchenkungsLebenden, mit denen der Empfänger aus dem Vermögen eines andern steuer
 ohne entsprechende Gegenleistung bereichert wird.
 
-1. 1. 10 - 67
+1. 7. 10 - 69
 
 1
 
@@ -115,38 +115,41 @@ Erbschafts- und Schenkungssteuergesetz (ESchG)
 632.1
 
 D. Ausnahmen von der Steuerpflicht
-§ 10.12, 13 1 Von der Steuerpflicht sind befreit:
+§ 10.13, 14 1 Von der Steuerpflicht sind befreit:
 I. Subjektive
-a. der Bund und seine Anstalten nach Massgabe des Bundesrechts, Steuerbefreiungen
-b. der Kanton sowie seine Gebietskörperschaften und Anstalten,
-1. Körperc. die von der Verfassung2 anerkannten kirchlichen Körperschaften schaften und
+der Bund und seine Anstalten nach Massgabe des Bundesrechts, Steuerbefreiungen
+der Kanton sowie seine Gebietskörperschaften und Anstalten,
+1. Körperdie von der Verfassung2 anerkannten kirchlichen Körperschaften schaften und
 mit
 sowie die von der Verfassung2 anerkannten jüdischen Gemeinden, Anstalten
 besonderen
 Zwecken
 d. die Gemeinden sowie ihre Zweckverbände und Anstalten,
-e. Einrichtungen der beruflichen Vorsorge von Unternehmen mit Sitz
-oder Betriebsstätte in der Schweiz und von ihnen nahe stehenden
-Unternehmen, die gestützt auf § 61 lit. e des Steuergesetzes3 von
-der Steuerpflicht befreit sind,
-f. andere juristische Personen mit Sitz im Kanton, die gestützt auf
-§ 61 lit. f–i des Steuergesetzes3 von der Steuerpflicht im Kanton
-befreit sind.
+e.15 Einrichtungen der beruflichen Vorsorge von Unternehmen mit
+Sitz oder Betriebsstätte in der Schweiz und von ihnen nahestehenden Unternehmen, die gestützt auf § 61 lit. e des Steuergesetzes vom 8. Juni 1997 (StG)4 von der Steuerpflicht befreit sind,
+15
+f.
+andere juristische Personen mit Sitz im Kanton, die gestützt auf
+§ 61 lit. f–i StG4 von der Steuerpflicht im Kanton befreit sind.
 2 Ausserkantonale juristische Personen gemäss Abs. 1 lit. b–f sind
 steuerfrei, wenn Gegenrecht gehalten wird.
 3 Der Regierungsrat kann Gegenrechtsvereinbarungen abschliessen.
-§ 11.11 Der Ehegatte, der eingetragene Partner und die Nach- 2. Ehegatte, einkommen des Erblassers oder Schenkers sind von der Steuerpflicht getragene Partnerin oder einbefreit.
+a.
+b.
+c.
+
+§ 11.12 Der Ehegatte, der eingetragene Partner und die Nach- 2. Ehegatte, einkommen des Erblassers oder Schenkers sind von der Steuerpflicht getragene Partnerin oder einbefreit.
 getragener
 Partner und
 Nachkommen
 
 § 12. Steuerfrei sind:
 II. Objektive
-Steuera.8
+Steuera.9
 befreiungen
-8
+9
 b.
-c.7 übliche Gelegenheitsgeschenke, die den Wert von je Fr. 5000 nicht
+c.8 übliche Gelegenheitsgeschenke, die den Wert von je Fr. 5000 nicht
 übersteigen,
 d. die Beherbergung von Verwandten im Haushalt des Schenkers.
 
@@ -155,7 +158,7 @@ A. Bewertung des Steuerobjekts
 § 13. 1 Die Steuer wird vom Verkehrswert des übergegangenen I. Grundsatz
 Vermögens im Zeitpunkt der Entstehung des Steueranspruchs berechnet.
 
-1. 1. 10 - 67
+1. 7. 10 - 69
 
 3
 
@@ -177,14 +180,14 @@ Nutzniessung darf drei Viertel des Verkehrswertes der Vermögenssubstanz nicht �
 2 Ist ein Anfall oder eine Zuwendung mit einer Nutzniessung oder
 einer Verpflichtung zu einer periodischen Leistung belastet, so wird
 der Kapitalwert der Belastung abgezogen.
-3 . . .8
+3 . . .9
 
 2. Land- und
 forstwirtschaftliche Grundstücke
 
 § 15. Land- und forstwirtschaftliche Grundstücke werden zum
 Ertragswert bewertet.
-§ 16.8
+§ 16.9
 
 3. Grundstücke,
 die einem
@@ -196,7 +199,7 @@ III. Nachveranlagung
 ganz oder teilweise veräussert oder fallen innert dieser Frist die
 Voraussetzungen der Vorzugsbewertung dahin, so wird die Steuer
 nachträglich vom damaligen Verkehrswert, höchstens jedoch vom
-erzielten Erlös berechnet.7
+erzielten Erlös berechnet.8
 2 Steuerpflichtig ist der Veräusserer oder der Eigentümer des
 Grundstücks.
 
@@ -237,14 +240,14 @@ Erbschaftsklagen abgezogen.
 Anteils in Abzug zu bringen.
 
 C. Steuerberechnung
-§ 21.7 1 Von den steuerbaren Vermögensübergängen werden bei I. Steuerfreie
+§ 21.8 1 Von den steuerbaren Vermögensübergängen werden bei I. Steuerfreie
 Beträge
 der Steuerberechnung abgezogen:
 a. Fr. 200 000 für den Elternteil des Erblassers oder Schenkers,
 b. Fr. 15 000 für den Bruder, die Schwester oder den Grosselternteil
 des Erblassers oder Schenkers,
 c. Fr. 15 000 für den Verlobten des Erblassers oder Schenkers,
-d.11 Fr. 15 000 für das Stiefkind, das Kind des eingetragenen Partners,
+d.12 Fr. 15 000 für das Stiefkind, das Kind des eingetragenen Partners,
 das Patenkind oder das Pflegekind des Erblassers oder Schenkers
 sowie für Hausangestellte mit mehr als zehn Dienstjahren, sofern
 kein Abzug im Sinne von lit. a–c erfolgt,
@@ -253,7 +256,7 @@ oder der während mindestens fünf Jahren mit dem Erblasser oder
 Schenker im gleichen Haushalt zusammengelebt hat, sofern kein
 weiterer Abzug im Sinn von lit. a–d geltend gemacht wird.
 
-1. 1. 10 - 67
+1. 7. 10 - 69
 
 5
 
@@ -265,8 +268,7 @@ Erbschafts- und Schenkungssteuergesetz (ESchG)
 
 Ausserdem werden abgezogen:
 a.
-b.7 Fr. 30 000 für alle übrigen erwerbsunfähigen oder beschränkt
-erwerbsfähigen unterstützungsbedürftigen Personen.
+b.8 Fr. 30 000 für alle übrigen erwerbsunfähigen oder beschränkt erwerbsfähigen unterstützungsbedürftigen Personen.
 3 Mehrere Vermögensübergänge an den gleichen Empfänger durch
 den nämlichen Erblasser oder Schenker werden zusammengerechnet,
 und es wird der Steuerfreibetrag insgesamt nur einmal gewährt unter
@@ -274,12 +276,12 @@ Anrechnung auf die erste oder die ersten Zuwendungen.
 4 Ist ein Empfänger nur für einen Teil des Vermögensübergangs im
 Kanton steuerpflichtig, ist für die Festsetzung des steuerfreien Betrags
 die gesamte Zuwendung massgebend.
-8
+9
 
 II. Steuersätze
 1. Grundtarif
 
-§ 22. 1 Die einfache Steuer beträgt:7
+§ 22. 1 Die einfache Steuer beträgt:8
 für die ersten steuerpflichtigen
 Fr. 30 000 2%
 für die folgenden steuerpflichtigen
@@ -292,14 +294,14 @@ für die folgenden steuerpflichtigen
 Fr. 480 000 6%
 für die folgenden steuerpflichtigen
 Fr. 660 000 7%
-2 Für steuerpflichtige Beträge über Fr. 1 500 000 beträgt die einfache Steuer sechs Prozent des Gesamtbetrages.7
+2 Für steuerpflichtige Beträge über Fr. 1 500 000 beträgt die einfache Steuer sechs Prozent des Gesamtbetrages.8
 3 Für Vermögensübergänge an ausserkantonale juristische Personen im Sinne von § 10 Abs. 1 lit. b–f, für die nicht Gegenrecht gehalten
-wird, wird eine Steuer von 12% berechnet.12, 13
+wird, wird eine Steuer von 12% berechnet.13, 14
 
 2. Zuschläge
 
 § 23. 1 Von der nach § 22 Abs. 1 berechneten Steuer schulden:
-a.7 Eltern
+a.8 Eltern
 den einfachen Betrag,
 b. Grosseltern und Stiefkinder
 den doppelten Betrag,
@@ -315,7 +317,7 @@ Personen und Nichtverwandte
 den sechsfachen Betrag.
 2 Nacherben entrichten die Steuer nach dem Verwandtschaftsverhältnis zum ersten Erblasser.
 3 Die Betragsfaktoren für Stiefverwandte nach Abs. 1 lit. b und d
-gelten sinngemäss für Partnerschaftsverwandte.10
+gelten sinngemäss für Partnerschaftsverwandte.11
 
 3. Berechnungsregeln
 
@@ -338,7 +340,7 @@ um die entsprechenden Steuerbeträge.
 
 § 25. Die durch Adoption begründete Verwandtschaft ist der auf III. Adoptivverwandtschaft
 Abstammung beruhenden gleichgestellt.
-§ 25 a.6 1 Die nach den vorstehenden Bestimmungen berechnete IV. Ermässigung
+§ 25 a.7 1 Die nach den vorstehenden Bestimmungen berechnete IV. Ermässigung
 bei UnterSteuer ermässigt sich um 80 Prozent, soweit den Empfängern
 nehmensa. Geschäftsvermögen von Unternehmungen mit Sitz in der Schweiz nachfolge
 zugewendet oder diesen bei der Erbteilung zugeschieden wird, das 1. Grundsatz
@@ -350,7 +352,7 @@ mit Sitz in der Schweiz, die einen Geschäftsbetrieb führt, zugewendet oder die
 werden. Im Übrigen ist für die Beurteilung, ob Geschäftsvermögen
 vorliegt, auf das Einkommenssteuerrecht abzustellen.
 3 Eine Beteiligung im Sinn von Abs. 1 lit. b liegt vor, wenn sie mindestens 51 Prozent des einbezahlten Grund-, Stamm- oder Einlagekapitals ausmacht oder die Beteiligten nach den Stimmrechtsverhältnissen über mindestens 51 Prozent des Kapitals bestimmen.
-§ 25 b.6 1 Der Betrag, um den die Steuer ermässigt wurde, wird 2. Nachveranlagung
+§ 25 b.7 1 Der Betrag, um den die Steuer ermässigt wurde, wird 2. Nachveranlagung
 vollumfänglich nachveranlagt, wenn innert 10 Jahren
 a. die selbstständige Erwerbstätigkeit aufgegeben wird,
 b. die unselbstständige Erwerbstätigkeit im Sinn von § 25 a Abs. 1
@@ -360,7 +362,7 @@ c. die Beteiligung im Sinn von § 25 a Abs. 3 sich auf weniger als
 d. der Sitz der Unternehmung, Kapitalgesellschaft oder Genossenschaft im Sinn von § 25 a Abs. 1 lit. a und b an einen Ort ausserhalb
 der Schweiz verlegt wird.
 
-1. 1. 10 - 67
+1. 7. 10 - 69
 
 7
 
@@ -390,9 +392,9 @@ verpflichtet.
 
 II. Veranlagung
 
-§ 27. 1 Die Vorbereitung der Veranlagung obliegt dem kantonalen Steueramt.
-2 Die Finanzdirektion setzt die Erbschafts- und Schenkungssteuern
-fest.
+§ 27. Die Erbschafts- und Schenkungssteuern werden von der
+Finanzdirektion veranlagt.15
+2 . . .16
 
 B. Allgemeine Verfahrensgrundsätze
 I. Amtsgeheimnis
@@ -404,7 +406,7 @@ Verhandlungen in den Behörden Stillschweigen zu bewahren und
 Dritten keine Einsicht in Steuerakten zu gewähren.
 2 Die Finanzdirektion ist befugt, Verwaltungsbehörden und Gerichten Steuerakten zu öffnen oder Mitglieder, Beamte und Angestellte
 der Steuerbehörden und amtlich bestellte Sachverständige zur Auskunft gegenüber Verwaltungsbehörden und Gerichten zu ermächtigen, soweit die Bekanntgabe im öffentlichen Interesse geboten ist.
-3 Die Verletzung des Amtsgeheimnisses wird nach den Bestimmungen des Schweizerischen Strafgesetzbuches5 bestraft.
+3 Die Verletzung des Amtsgeheimnisses wird nach den Bestimmungen des Schweizerischen Strafgesetzbuches6 bestraft.
 
 8
 
@@ -447,7 +449,7 @@ von der Verfügung durch einen sie betreffenden Auszug Kenntnis.
 zuwirken.
 1. Allgemeines
 
-1. 1. 10 - 67
+1. 7. 10 - 69
 
 9
 
@@ -465,9 +467,9 @@ unaufgefordert eine Steuererklärung einzureichen.
 2 Dieselbe Pflicht haben Personen, denen eine Steuerermässigung
 im Sinn von § 25 a gewährt wurde, innert drei Monaten nach Eintritt
 der Voraussetzungen für eine Nachveranlagung im Sinn von § 25 b zu
-erfüllen.6
+erfüllen.7
 3 Hat der Steuerpflichtige die Steuererklärung nicht oder verspätet
-eingereicht, kann ein Ausgleichszins erhoben werden.7
+eingereicht, kann ein Ausgleichszins erhoben werden.8
 
 C. Inventarisation
 I. Erbschaftssteuerinventar
@@ -489,7 +491,7 @@ II. Verweisung
 auf die Bestimmungen des
 Steuergesetzes
 
-§ 37. Die Bestimmungen des Steuergesetzes3 und der zugehörigen Ausführungsvorschriften4 über das Inventar gelten sinngemäss.
+§ 37. Die Bestimmungen des Steuergesetzes4 und der zugehörigen Ausführungsvorschriften5 über das Inventar gelten sinngemäss.
 
 4. Abschnitt: Veranlagungs- und Rechtsmittelverfahren
 A. Veranlagung
@@ -497,8 +499,8 @@ I. Grundlagen
 
 § 38. 1 Das Erbschaftssteuerinventar oder die Steuererklärung
 des Beschenkten bilden Grundlage für die Berechnung der Erbschaftsund Schenkungssteuer.
-2 Das kantonale Steueramt überprüft das Inventar und nimmt die
-sich daraus ergebenden Berichtigungen vor.
+2 Die Finanzdirektion überprüft das Inventar und nimmt die sich
+daraus ergebenden Berichtigungen vor.15
 
 10
 
@@ -536,7 +538,7 @@ Ungunsten ändern.
 § 42. Hat der Steuerpflichtige schuldhaft durch Verletzung von II. Kosten
 Verfahrenspflichten oder verspätete Geltendmachung von Verfahrensrechten ein Einspracheverfahren veranlasst, werden ihm die Kosten dieses Verfahrens auferlegt.
 
-1. 1. 10 - 67
+1. 7. 10 - 69
 
 11
 
@@ -544,32 +546,23 @@ Verfahrenspflichten oder verspätete Geltendmachung von Verfahrensrechten ein Ei
 
 Erbschafts- und Schenkungssteuergesetz (ESchG)
 
-C. Rekurs
+C. Rekurs- und Beschwerdeverfahren15
 I. Verfahren
 
-§ 43. 1 Gegen den Einspracheentscheid kann der Steuerpflichtige
-innert 30 Tagen nach Zustellung beim Verwaltungsgericht Rekurs
-erheben.
-2 Mit dem Rekurs können alle Mängel des angefochtenen Entscheides und des vorangegangenen Verfahrens gerügt werden.
-3 Die Rekursschrift muss einen Antrag und eine Begründung enthalten. Genügt sie diesen Erfordernissen nicht, wird dem Rekurrenten
-eine kurze, nicht erstreckbare Nachfrist zur Behebung des Mangels
-angesetzt unter der Androhung, dass sonst auf den Rekurs nicht eingetreten wird. Die Beweismittel sollen der Rekursschrift beigelegt
-oder, soweit dies nicht möglich ist, genau bezeichnet werden.
-4 Die Bestimmungen des Steuergesetzes über Verfahren und Entscheid im Verfahren vor Rekurskommission gelten sinngemäss.
-
-II. Kosten
-
-§ 44. 1 Die Kosten des Rekursverfahrens werden der unterliegenden Partei auferlegt. Bei teilweiser Gutheissung des Rekurses werden
-sie anteilmässig verlegt.
-2 Dem obsiegenden Rekurrenten können die Kosten ganz oder teilweise auferlegt werden, wenn er schuldhaft durch Verletzung von Verfahrenspflichten oder verspätete Geltendmachung von Verfahrensrechten dazu beigetragen hat, dass im früheren Verfahren zu seinen
-Ungunsten entschieden wurde.
+§ 43.15 1 Gegen den Einspracheentscheid kann der Steuerpflichtige Rekurs bei der Rekurskommission erheben.
+2 Gegen den Rekursentscheid können der Steuerpflichtige und die
+Finanzdirektion Beschwerde beim Verwaltungsgericht erheben.
+3 Die Bestimmungen des Steuergesetzes über das Rekurs- und
+Beschwerdeverfahren bei Einschätzungen für die Staatssteuer (§§ 147–
+153 StG4) gelten sinngemäss.
+§ 44.16
 
 5. Abschnitt: Änderung rechtskräftiger Entscheide
 A. Revision und Berichtigung
 I. Revision
 1. Revisionsgründe
 
-§ 45. 1 Ein rechtskräftiger Entscheid kann auf Antrag zu Gunsten
+§ 45. 1 Ein rechtskräftiger Entscheid kann auf Antrag zugunsten
 des Steuerpflichtigen revidiert werden,
 a. wenn durch Strafurteil festgestellt ist, dass der Entscheid durch ein
 Verbrechen oder Vergehen beeinflusst wurde,
@@ -578,6 +571,23 @@ c. wenn die entscheidende Behörde erhebliche Tatsachen oder
 Beweismittel, die ihr bekannt waren oder hätten bekannt sein
 müssen, ausser Acht gelassen oder in anderer Weise wesentliche
 Verfahrensgrundsätze verletzt hat.
+2 Die Revision nach Abs. 1 lit. b und c ist ausgeschlossen, wenn der
+Steuerpflichtige das, was er als Revisionsgrund vorbringt, bei der ihm
+zumutbaren Sorgfalt schon im ordentlichen Verfahren hätte geltend
+machen können.
+
+2. Revisionsfrist
+
+§ 46. Das Revisionsbegehren ist vom Steuerpflichtigen innert
+drei Monaten nach Entdeckung des Revisionsgrundes, spätestens aber
+innert zehn Jahren nach Zustellung des Entscheides zu stellen.
+
+3. Revisionsverfahren
+
+§ 47. 1 Das Revisionsbegehren ist schriftlich der Behörde einzureichen, die den Entscheid getroffen hat.
+2 Das Revisionsbegehren muss enthalten:
+a. die genaue Bezeichnung der einzelnen Revisionsgründe,
+b. einen Antrag, in welchem Umfang der frühere Entscheid aufzuheben und wie neu zu entscheiden sei.
 
 12
 
@@ -585,22 +595,10 @@ Erbschafts- und Schenkungssteuergesetz (ESchG)
 
 632.1
 
-2 Die Revision nach Abs. 1 lit. b und c ist ausgeschlossen, wenn der
-Steuerpflichtige das, was er als Revisionsgrund vorbringt, bei der ihm
-zumutbaren Sorgfalt schon im ordentlichen Verfahren hätte geltend
-machen können.
-
-§ 46. Das Revisionsbegehren ist vom Steuerpflichtigen innert 2. Revisionsfrist
-drei Monaten nach Entdeckung des Revisionsgrundes, spätestens aber
-innert zehn Jahren nach Zustellung des Entscheides zu stellen.
-§ 47. 1 Das Revisionsbegehren ist schriftlich der Behörde ein- 3. Revisionsverfahren
-zureichen, die den Entscheid getroffen hat.
-2 Das Revisionsbegehren muss enthalten:
-a. die genaue Bezeichnung der einzelnen Revisionsgründe,
-b. einen Antrag, in welchem Umfang der frühere Entscheid aufzuheben und wie neu zu entscheiden sei.
 3 Die Beweismittel für die Revisionsgründe sowie für die Behauptung, dass seit Entdeckung der Revisionsgründe noch nicht drei
 Monate verflossen sind, sollen dem Revisionsbegehren beigelegt oder,
 soweit dies nicht möglich ist, genau bezeichnet werden.
+
 § 48. Erachtet die Behörde das Revisionsbegehren als begründet, 4. Entscheid
 hebt sie ihren früheren Entscheid auf und entscheidet von neuem.
 § 49. Die Bestimmungen des Rekursverfahrens über die Verfah- 5. Kosten
@@ -615,36 +613,38 @@ gleichen Rechtsmittel wie gegen den früheren Entscheid ergriffen
 werden.
 
 B. Nachsteuer
-§ 52. 1 Ergibt sich auf Grund von Tatsachen oder Beweismitteln, I. Vorauswelche der Steuerbehörde nicht bekannt waren, dass eine rechts- setzungen und
+§ 52. 1 Ergibt sich aufgrund von Tatsachen oder Beweismitteln, I. Vorauswelche der Steuerbehörde nicht bekannt waren, dass eine rechts- setzungen und
 kräftige Veranlagung unvollständig oder zu Unrecht unterblieben ist, Verwirkung
 so wird die zu wenig veranlagte Steuer mit Einschluss des Zinses als
 Nachsteuer erhoben.
+2 Nachsteueransprüche verwirken zehn Jahre nach Ablauf des
+Kalenderjahres, in welchem der Steueranspruch entstanden ist.
+§ 53. Die Finanzdirektion setzt die Nachsteuer fest. Die Bestim- II. Nachsteuerverfahren
+mungen über das Veranlagungsverfahren gelten sinngemäss.
+§ 54.15 Gegen den Einspracheentscheid der Finanzdirektion kann III. Rechtsmittel
+Rekurs beim Verwaltungsgericht erhoben werden. § 162 Abs. 3 StG4
+gilt sinngemäss.
 
-1. 1. 10 - 67
+6. Abschnitt: Steuerbezug
+§ 55.
+
+1. 7. 10 - 69
+
+1
+
+Die Steuern werden durch die Finanzdirektion bezogen.
 
 13
+
+I. Behörde
 
 632.1
 
 Erbschafts- und Schenkungssteuergesetz (ESchG)
 
-2 Nachsteueransprüche verwirken zehn Jahre nach Ablauf des
-Kalenderjahres, in welchem der Steueranspruch entstanden ist.
-
-II. Nachsteuerverfahren
-
-§ 53. Die Finanzdirektion setzt die Nachsteuer fest. Die Bestimmungen über das Veranlagungsverfahren gelten sinngemäss.
-
-III. Rechtsmittel
-
-§ 54. Gegen die Festsetzung der Nachsteuer kann Rekurs beim
-Verwaltungsgericht erhoben werden. Die §§ 43 und 44 gelten sinngemäss.
-
-6. Abschnitt: Steuerbezug
-I. Behörde
-
-§ 55. 1 Die Steuern werden durch die Finanzdirektion bezogen.
-2 Die Finanzdirektion erlässt die für den Steuerbezug erforderlichen Bestimmungen.
+2 Die Bestimmungen des Steuergesetzes4 über Steuerbezug und
+Steuererlass für die Staatssteuern gelten sinngemäss unter Vorbehalt
+der nachfolgenden Bestimmungen auch für die Erbschafts- und Schenkungssteuer.15
 
 II. Zahlungspflicht
 
@@ -675,19 +675,26 @@ V. Fälligkeit
 2 Für fällige Steuerforderungen besteht eine Zahlungsfrist von
 einem Monat.
 
+VI. Vergütungsund Verzugszinsen
+
+§ 60. 1 Für vorzeitig bezahlte Steuern können Vergütungszinsen
+ausgerichtet werden.
+2 Für Steuern, die bis zum Ablauf der Zahlungsfrist nicht entrichtet
+werden, sind ohne Mahnung Verzugszinsen geschuldet. Die Zahlungsfrist wird durch Einreichung von Rechtsmitteln und von Stundungsoder Erlassgesuchen nicht unterbrochen.
+3 Die Finanzdirektion setzt die Zinssätze fest.
+
+VII. Zahlungserleichterungen
+
+§ 61.15 1 Liegen besondere Verhältnisse vor, können fällige Steuerbeträge vorübergehend gestundet oder Ratenzahlungen bewilligt werden.
+
 14
 
 Erbschafts- und Schenkungssteuergesetz (ESchG)
 
 632.1
 
-§ 60. 1 Für vorzeitig bezahlte Steuern können Vergütungszinsen VI. Vergütungsund Verzugsausgerichtet werden.
-zinsen
-2 Für Steuern, die bis zum Ablauf der Zahlungsfrist nicht entrichtet
-werden, sind ohne Mahnung Verzugszinsen geschuldet. Die Zahlungsfrist wird durch Einreichung von Rechtsmitteln und von Stundungsoder Erlassgesuchen nicht unterbrochen.
-3 Die Finanzdirektion setzt die Zinssätze fest.
-§ 61. Liegen besondere Verhältnisse vor, kann die Finanzdirek- VII. Zahlungstion fällige Steuerbeträge vorübergehend stunden oder Ratenzahlun- erleichterungen
-gen bewilligen.
+2 Gegen den Entscheid über eine Zahlungserleichterung kann Einsprache, gegen den Einspracheentscheid Rekurs bei der Finanzdirektion, gegen den Rekursentscheid Beschwerde beim Verwaltungsgericht erhoben werden. § 178 Abs. 2 StG4 gilt sinngemäss.
+
 § 62. Bedeutet die Bezahlung der Steuern für den Steuerschuld- VIII. Erlass
 ner infolge besonderer Verhältnisse eine grosse Härte, kann die
 Finanzdirektion die Steuerschuld ganz oder teilweise erlassen.
@@ -700,19 +707,24 @@ Schweiz nicht betrieben werden kann.
 Ablauf des Jahres ein, in dem die Steuern rechtskräftig festgesetzt
 worden sind. Vorbehalten bleiben die Wirkungen des Verlustscheins.
 § 64. 1 Gegen Sicherstellungsverfügungen der Inventarbehörde X. Rekurs
-im Sinne von § 58 kann der Steuerpflichtige innert 30 Tagen nach
-Zustellung Rekurs bei der Finanzdirektion erheben. Deren Entscheid
-ist endgültig.
-2 Gegen Sicherstellungsverfügungen der Finanzdirektion im Sinne
-von § 58 sowie gegen Entscheide über Steuererlass kann der Steuerpflichtige innert 30 Tagen nach Zustellung Rekurs beim Regierungsrat
-erheben.
+oder der Finanzdirektion im Sinne von § 58 kann der Steuerpflichtige
+innert 30 Tagen nach Zustellung Rekurs beim Verwaltungsgericht
+erheben.15
+2 Gegen Entscheide über einen Steuererlass kann der Steuerpflichtige innert 30 Tagen nach Zustellung Rekurs bei der Finanzdirektion
+erheben. Der Rekursentscheid kann mit Beschwerde beim Verwaltungsgericht angefochten werden.15
 3 Die Rekursschrift muss einen Antrag und eine Begründung enthalten. Genügt sie diesen Anforderungen nicht, wird dem Rekurrenten eine kurze, nicht erstreckbare Nachfrist zur Behebung des Mangels
 angesetzt unter der Androhung, dass sonst auf den Rekurs nicht eingetreten wird. Die Beweismittel sollen der Rekursschrift beigelegt
 oder, soweit dies nicht möglich ist, genau bezeichnet werden.
 4 Der Rekurs hat keine aufschiebende Wirkung, soweit nicht die
 Rekursinstanz etwas anderes verfügt.
 
-1. 1. 10 - 67
+7. Abschnitt: Strafbestimmungen
+A. Steuerwiderhandlung
+§ 65. 1 Wer den Bestimmungen dieses Gesetzes über die Verfah- I. Busse
+renspflichten schuldhaft zuwiderhandelt, wer dazu anstiftet oder dabei
+vorsätzlich Hilfe leistet, wird mit Busse von Fr. 10 bis Fr. 2000, in
+schweren Fällen und bei Rückfall mit Busse bis Fr. 10 000 bestraft.
+1. 7. 10 - 69
 
 15
 
@@ -720,13 +732,6 @@ Rekursinstanz etwas anderes verfügt.
 
 Erbschafts- und Schenkungssteuergesetz (ESchG)
 
-7. Abschnitt: Strafbestimmungen
-A. Steuerwiderhandlung
-I. Busse
-
-§ 65. 1 Wer den Bestimmungen dieses Gesetzes über die Verfahrenspflichten schuldhaft zuwiderhandelt, wer dazu anstiftet oder dabei
-vorsätzlich Hilfe leistet, wird mit Busse von Fr. 10 bis Fr. 2000, in
-schweren Fällen und bei Rückfall mit Busse bis Fr. 10 000 bestraft.
 2 Wird die Widerhandlung durch Organe einer juristischen Person
 begangen, so haftet diese solidarisch für die verhängte Busse.
 
@@ -743,9 +748,9 @@ III. Verfahren
 
 § 67. 1 Die Busse wird durch die Finanzdirektion festgesetzt und
 bezogen.
-2 Vor Ausfällung der Busse ist dem Fehlbaren Gelegenheit zu
-geben, sich zur vorgesehenen Bestrafung zu äussern.
-3 Gegen die Festsetzung der Busse kann Rekurs beim Verwaltungsgericht erhoben werden. Die §§ 43 und 44 gelten sinngemäss.
+2 Die Bestimmungen des Steuergesetzes über das Strafverfahren
+und den Bezug von Bussen (§§ 243–260 StG4) gelten sinngemäss.15
+3 . . .16
 
 B. Steuerhinterziehung
 I. Strafsteuer
@@ -759,25 +764,30 @@ leistet oder als Vertreter des Steuerpflichtigen oder als Testamentsvollstrecker
 solchen mitwirkt, wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit einer Busse bis zu Fr. 10 000, in schweren Fällen oder
 bei Rückfall bis zu Fr. 50 000 bestraft.
 
+II. Hinterziehungsversuch
+
+§ 69. Wer versucht, eine Steuerhinterziehung zu begehen, wird
+mit einer Busse bestraft, die zwei Drittel der Strafsteuer gemäss § 68
+beträgt.
+
+III. Verjährung
+
+§ 70. Die Strafverfolgung wegen vollendeter Steuerhinterziehung
+verjährt nicht, solange die hinterzogene Steuer nicht verjährt ist, diejenige wegen versuchter Steuerhinterziehung zwei Jahre nach dem
+rechtskräftigen Abschluss des Verfahrens, in welchem die versuchte
+Steuerhinterziehung begangen wurde.
+
 16
 
 Erbschafts- und Schenkungssteuergesetz (ESchG)
 
 632.1
 
-§ 69. Wer versucht, eine Steuerhinterziehung zu begehen, wird II. Hintermit einer Busse bestraft, die zwei Drittel der Strafsteuer gemäss § 68 ziehungsversuch
-beträgt.
-§ 70. Die Strafverfolgung wegen vollendeter Steuerhinterziehung III. Verjährung
-verjährt nicht, solange die hinterzogene Steuer nicht verjährt ist, diejenige wegen versuchter Steuerhinterziehung zwei Jahre nach dem
-rechtskräftigen Abschluss des Verfahrens, in welchem die versuchte
-Steuerhinterziehung begangen wurde.
 § 71. 1 Strafsteuer und Bussen werden von der Finanzdirektion IV. Verfahren
 festgesetzt und bezogen.
-2 Vor Ausfällung der Busse ist dem Fehlbaren Gelegenheit zu
-geben, sich zur vorgesehenen Bestrafung zu äussern.
-3 Gegen die Festsetzung der Strafsteuer und der Busse kann
-Rekurs beim Verwaltungsgericht erhoben werden. Die §§ 43 und 44
-gelten sinngemäss.
+2 Die Bestimmungen des Steuergesetzes über das Strafverfahren
+und den Bezug von Bussen (§§ 243–260 StG4) gelten sinngemäss.15
+3 . . .16
 
 C. Juristische Personen und Erbenhaftung
 § 72. Werden mit Wirkung für eine juristische Person Verfahrens- I. Juristische
@@ -796,33 +806,23 @@ worden, so entfällt die Haftung des Erben.
 D. Steuerbetrug
 § 74. 1 Wer zum Zweck der Steuerhinterziehung gefälschte, ver- I. Tatbestand
 fälschte oder inhaltlich unwahre Urkunden zur Täuschung gebraucht,
-wird unabhängig von der Festsetzung einer Strafsteuer mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.9
+wird unabhängig von der Festsetzung einer Strafsteuer mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.10
+2 Wird der Steuerbetrug durch Organe einer juristischen Person
+begangen, so haftet diese solidarisch für die verhängte Busse.
+§ 75. 1 Das Verfahren richtet sich nach der Strafprozessordnung3.15 II. Verfahren;
+2 Die Strafverfolgung wegen Steuerbetrugs verjährt zehn Jahre nach Verjährung
+Entstehung des Steueranspruchs gemäss § 7, auf den sie sich bezieht.
+§ 76. Besteht nach den Feststellungen einer Steuerbehörde der III. Anzeigebegründete Verdacht, dass ein Steuerbetrug begangen worden ist, so pflicht
+erstattet die Finanzdirektion Strafanzeige und vertritt den Staat im
+Strafverfahren.
 
-1. 1. 10 - 67
+1. 7. 10 - 69
 
 17
 
 632.1
 
 Erbschafts- und Schenkungssteuergesetz (ESchG)
-
-2 Wird der Steuerbetrug durch Organe einer juristischen Person
-begangen, so haftet diese solidarisch für die verhängte Busse.
-
-II. Anwendbare
-Bestimmungen
-
-§ 75. 1 Die für Verbrechen und Vergehen massgebenden allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches5 sind
-mit Ausnahme von Art. 48 Ziffer 1 Abs. 2 anwendbar.
-2 Die Strafverfolgung wegen Steuerbetrugs verjährt zehn Jahre nach
-Entstehung des Steueranspruchs gemäss § 7, auf den sie sich bezieht.
-
-III. Anzeigepflicht
-
-§ 76. Besteht nach den Feststellungen einer Steuerbehörde der
-begründete Verdacht, dass ein Steuerbetrug begangen worden ist, so
-erstattet die Finanzdirektion Strafanzeige und vertritt den Staat im
-Strafverfahren.
 
 8. Abschnitt: Schlussbestimmungen
 I. Aufhebung
@@ -847,41 +847,49 @@ laufen beginnen.
 die Steuerwiderhandlung, die Steuerhinterziehung oder der Steuerbetrug nach Inkrafttreten begangen wurde, auch wenn der Todesfall
 vor Inkrafttreten eingetreten ist oder die Schenkung vor diesem Zeitpunkt vollzogen wurde.
 
+III. Inkrafttreten
+
+§ 79. Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+1
+
+OS 49, 810. Inkrafttreten: 1. Januar 1987 (OS 49, 827).
+LS 101.
+3 LS 321.
+4 LS 631.1.
+5 LS 631.11.
+6 SR 311.
+7 Eingefügt durch G vom 23. August 1999 (OS 56, 48). In Kraft seit 1. Januar
+2000 (OS 56, 57).
+8 Fassung gemäss G vom 23. August 1999 (OS 56, 48). In Kraft seit 1. Januar
+2000 (OS 56, 57).
+9 Aufgehoben durch G vom 23. August 1999 (OS 56, 48). In Kraft seit 1. Januar
+2000 (OS 56, 57).
+2
+
 18
 
 Erbschafts- und Schenkungssteuergesetz (ESchG)
 
 632.1
 
-§ 79. Dieses Gesetz untersteht der Volksabstimmung. Der Regie- III. Inkrafttreten
-rungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+10
 
-1
-
-OS 49, 810. Inkrafttreten: 1. Januar 1987 (OS 49, 827).
-LS 101.
-3 LS 631.1.
-4 LS 631.11.
-5 SR 311.
-6 Eingefügt durch G vom 23. August 1999 (OS 56, 48). In Kraft seit 1. Januar
-2000 (OS 56, 57).
-7 Fassung gemäss G vom 23. August 1999 (OS 56, 48). In Kraft seit 1. Januar
-2000 (OS 56, 57).
-8 Aufgehoben durch G vom 23. August 1999 (OS 56, 48). In Kraft seit 1. Januar
-2000 (OS 56, 57).
-9 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
+Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
 des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-10 Eingefügt durch G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
+11 Eingefügt durch G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
 Kraft seit 1. Januar 2008.
-11 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
+12 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
 Kraft seit 1. Januar 2008.
-12 Fassung gemäss G über die anerkannten jüdischen Gemeinden vom 9. Juli
+13 Fassung gemäss G über die anerkannten jüdischen Gemeinden vom 9. Juli
 2007 (OS 62, 476; ABl 2006, 634). In Kraft seit 1. Januar 2008.
-13 Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573).
+14 Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573).
 In Kraft seit 1. Januar 2010 (OS 63, 152).
-2
-
-1. 1. 10 - 67
+15 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
+16 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
+1. 7. 10 - 69
 
 19
