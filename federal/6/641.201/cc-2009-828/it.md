@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Ordinanza del 27 novembre 2009 concernente l'imposta sul valore aggiunto (Ordinanza sull'IVA, OIVA)"
 short: "OIVA"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-828-20100101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-828-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’imposta sul valore aggiunto
 641.201
 
 (Ordinanza sull’IVA, OIVA)
-del 27 novembre 2009 (Stato 1° gennaio 2010)
+del 27 novembre 2009 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 vista la legge del 12 giugno 20091 sull’IVA (LIVA),
@@ -1052,10 +1052,11 @@ a.
 monete d’oro coniate dagli Stati designate nelle voci di tariffa doganale13
 7118.9010 e 9705.0000;
 
-b.
+b.14 oro bancario ai sensi dell’articolo 178 capoversi 2 lettera a e 3 dell’ordinanza dell’8 maggio 193415 sul controllo dei metalli preziosi;
 
-oro bancario ai sensi dell’articolo 144a capoversi 1 lettera a e 2
-dell’ordinanza dell’8 maggio 193414 sul controllo dei metalli preziosi;
+13
+14
+15
 
 c.
 
@@ -1070,14 +1071,9 @@ e.
 
 oro in forma di cascami e rottami.
 
-2 È considerata oro ai sensi del capoverso 1 lettere d ed e anche qualsiasi lega conte-
-
-nente, in peso, 2 per cento o più di oro o, in presenza di platino, contenente più oro
-che platino.
-13
-14
-
 RS 632.10 All.
+Nuovo testo giusta il n. I dell'O del 18 giu. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2833).
 RS 941.311
 
 15
@@ -1085,6 +1081,11 @@ RS 941.311
 641.201
 
 Imposte
+
+2 È considerata oro ai sensi del capoverso 1 lettere d ed e anche qualsiasi lega conte-
+
+nente, in peso, 2 per cento o più di oro o, in presenza di platino, contenente più oro
+che platino.
 
 Capitolo 3: Base di calcolo e aliquote d’imposta
 Sezione 1: Base di calcolo
@@ -1135,11 +1136,6 @@ base dell’importo determinante per le imposte dirette.
 3 Le prestazioni che non devono essere dichiarate nel certificato di salario sono
 
 considerate effettuate a titolo gratuito; per tali prestazioni si presume vi sia un motivo imprenditoriale.
-4 Se nell’ambito delle imposte dirette sono ammessi, per la determinazione delle
-
-componenti salariali, valori forfettari utili anche ai fini del calcolo dell’imposta sul
-valore aggiunto, tali valori possono essere applicati anche all’imposta sul valore
-aggiunto.
 
 16
 
@@ -1147,6 +1143,11 @@ Ordinanza sull’IVA
 
 641.201
 
+4 Se nell’ambito delle imposte dirette sono ammessi, per la determinazione delle
+
+componenti salariali, valori forfettari utili anche ai fini del calcolo dell’imposta sul
+valore aggiunto, tali valori possono essere applicati anche all’imposta sul valore
+aggiunto.
 5 Ai fini dell’applicazione dei capoversi 2–4 è irrilevante che si tratti di persone
 
 strettamente vincolate secondo l’articolo 3 lettera h LIVA.
@@ -1171,23 +1172,23 @@ gli acquirenti contribuenti hanno dedotto interamente a titolo d’imposta prece
 sulle forniture di acqua.
 
 Sezione 2: Aliquote d’imposta
-Art. 4915
+Art. 4916
 
 Medicinali
 (art. 25 cpv. 2 lett. a n. 8 LIVA)
 
 Sono considerati medicinali:
 
-15
 16
 17
 18
+19
 
 a.
 
 i medicamenti pronti per l’uso e le premiscele per foraggi medicinali a uso
 veterinario omologati secondo l’articolo 9 capoverso 1 della legge del
-15 dicembre 200016 sugli agenti terapeutici (LATer), come pure i relativi
+15 dicembre 200017 sugli agenti terapeutici (LATer), come pure i relativi
 prodotti galenici finiti;
 
 b.
@@ -1201,8 +1202,8 @@ i medicamenti pronti per l’uso che ai sensi dell’articolo 9 capoverso 4 LATe
 
 d.
 
-i medicamenti pronti per l’uso non omologati ai sensi dell’articolo 36 capoversi 1–3 dell’ordinanza del 17 ottobre 200117 sull’autorizzazione dei medicamenti come pure ai sensi dell’articolo 7 dell’ordinanza del 18 agosto
-200418 sui medicamenti veterinari
+i medicamenti pronti per l’uso non omologati ai sensi dell’articolo 36 capoversi 1–3 dell’ordinanza del 17 ottobre 200118 sull’autorizzazione dei medicamenti come pure ai sensi dell’articolo 7 dell’ordinanza del 18 agosto
+200419 sui medicamenti veterinari
 
 Nuovo testo giusta il n. I dell'O del 18 giu. 2010, in vigore dal 1° gen. 2010
 (RU 2010 2833).
@@ -1462,8 +1463,8 @@ Bene usato
 (art. 28 cpv. 3 LIVA)
 
 1 Per bene ai sensi dell’articolo 28 capoverso 3 LIVA (bene usato) s’intende un bene
-mobile usato e accertabile che è riutilizzabile nello stato attuale o dopo la sua riparazione e le cui componenti non sono alienate separatamente.19
-2 Non sono considerati beni usati i metalli preziosi delle voci di tariffa doganale20
+mobile usato e accertabile che è riutilizzabile nello stato attuale o dopo la sua riparazione e le cui componenti non sono alienate separatamente.20
+2 Non sono considerati beni usati i metalli preziosi delle voci di tariffa doganale21
 
 7106–7112 e le pietre preziose delle voci di tariffa 7102–7105.
 Art. 63
@@ -1482,8 +1483,8 @@ fornitura successiva a un altro acquirente in territorio svizzero non esclude la
 
 a.
 
-19
 20
+21
 
 al momento dell’acquisto del bene usato è stata applicata la procedura di notifica di cui all’articolo 38 LIVA;
 Nuovo testo giusta il n. I dell'O del 18 giu. 2010, in vigore dal 1° gen. 2010
@@ -1708,7 +1709,7 @@ Ordinanza sull’IVA
 considerare, nel primo periodo fiscale dell’utilizzazione, la perdita di valore per tutto
 il periodo fiscale. Nell’ultimo periodo fiscale non ancora concluso non si può per
 contro operare alcun ammortamento, tranne nel caso in cui la modifica dell’utilizzazione intervenga l’ultimo giorno del periodo fiscale.
-Art. 7421
+Art. 7422
 
 Ristrutturazioni considerevoli di edifici
 (art. 32 LIVA)
@@ -1739,13 +1740,13 @@ Capitolo 6: Determinazione e nascita del credito fiscale
 Sezione 1: Chiusura d’esercizio
 (art. 34 cpv. 3 LIVA)
 
-Art. 7622
+Art. 7623
 1 Per ogni anno civile, ad eccezione dell’anno di fondazione, occorre allestire una
 chiusura d’esercizio.
 2 La modifica della data di chiusura va previamente comunicata dell’AFC.
 
-21
 22
+23
 
 Nuovo testo giusta il n. I dell'O del 18 giu. 2010, in vigore dal 1° gen. 2010
 (RU 2010 2833).
@@ -2134,7 +2135,7 @@ proprio o acquistato gravato dall’imposta;
 
 b.
 
-prestazioni a beneficiari di cui all’articolo 2 della legge del 22 giugno 200723
+prestazioni a beneficiari di cui all’articolo 2 della legge del 22 giugno 200724
 sullo Stato ospite (LSO), sempre che il luogo della prestazione sia situato in
 territorio svizzero e, in caso di forniture, il bene sia stato fabbricato in proprio o acquistato gravato dall’imposta.
 
@@ -2156,7 +2157,7 @@ I contribuenti che applicano il metodo delle aliquote saldo e acquistano prestaz
 di imprese con sede all’estero secondo gli articoli 45–49 LIVA devono versare
 semestralmente l’imposta sull’acquisto all’aliquota legale corrispondente.
 
-23
+24
 
 RS 192.12
 
@@ -2282,13 +2283,13 @@ scuole private e gli internati, gli ospedali privati, i centri medici, i centri 
 cura, le residenze per anziani, le imprese attive nel sociale come i laboratori per
 disabili, le residenze e le scuole speciali, i gestori di impianti sportivi e centri culturali sussidiati da collettività pubbliche, le assicurazioni cantonali di edifici, le cooperative idriche, le imprese di trasporto pubblico, le corporazioni forestali di diritto
 privato sussidiate da collettività pubbliche, gli organizzatori di manifestazioni non
-ricorrenti nei settori della cultura e dello sport, le associazioni secondo gli articoli 60–79 del Codice civile24 (CC) e le fondazioni ai sensi degli articoli 80–89bis CC.
+ricorrenti nei settori della cultura e dello sport, le associazioni secondo gli articoli 60–79 del Codice civile25 (CC) e le fondazioni ai sensi degli articoli 80–89bis CC.
 2 Non
 
 sono previsti importi limite per l’applicazione del metodo delle aliquote
 forfetarie.
 
-24
+25
 
 RS 210
 
@@ -2482,7 +2483,7 @@ Ordinanza sull’IVA
 
 capoverso 2 LIVA a persone che non sono assoggettate all’imposta secondo
 l’articolo 10 LIVA non sottostà all’imposta sull’acquisto, bensì all’imposta sulle
-prestazioni eseguite sul territorio svizzero.25
+prestazioni eseguite sul territorio svizzero.26
 Art. 110
 
 Fine dell’uso o del godimento con susseguente fornitura del bene in
@@ -2491,7 +2492,7 @@ territorio svizzero
 
 Se un bene lasciato in uso o in godimento è stato immesso in libera pratica doganale
 e al termine di questo uso o godimento non è imposto immediatamente secondo il
-regime d’esportazione (art. 61 della legge del 18 marzo 200526 sulle dogane, LD),
+regime d’esportazione (art. 61 della legge del 18 marzo 200527 sulle dogane, LD),
 ma è fornito a un terzo in territorio svizzero, quest’ultimo è tenuto a versare
 l’imposta sull’acquisto.
 Art. 111
@@ -2525,8 +2526,8 @@ connessi, a prescindere dal negozio giuridico all’origine dell’importazione.
 beni, sempre che siano consegnati o lasciati al committente in virtù di un negozio
 giuridico indipendente:
 
-25
 26
+27
 
 a.
 
@@ -2587,14 +2588,14 @@ Esenzione dall’imposta sull’importazione
 
 Sono esenti dall’imposta sull’importazione:
 
-27
+28
 
 38
 
 a.
 
 i beni destinati a capi di Stato, nonché a servizi diplomatici, consolari e internazionali e loro membri, esenti da dazio secondo l’articolo 6
-dell’ordinanza del 1° novembre 200627 sulle dogane (OD);
+dell’ordinanza del 1° novembre 200628 sulle dogane (OD);
 
 b.
 
@@ -2658,7 +2659,7 @@ Importo della garanzia in caso di credito fiscale sorto condizionatamente e di a
 1 L’importo della garanzia ammonta, in caso di crediti fiscali sorti condizionata-
 
 mente o qualora siano accordate agevolazioni di pagamento secondo l’articolo 76
-capoverso 1 LD28:
+capoverso 1 LD29:
 a.
 
 al 100 per cento nel caso di merci di gran consumo destinate al deposito;
@@ -2678,7 +2679,7 @@ Adeguamento successivo delle controprestazioni
 1 La notifica di un adeguamento successivo delle controprestazioni deve contenere le
 seguenti informazioni:
 
-28
+29
 
 a.
 
@@ -2831,12 +2832,12 @@ Disponibilità e riproduzione
 
 La disponibilità dei dati e delle informazioni conservati per via elettronica o in
 maniera analoga rilevanti per la determinazione o la riscossione dell’imposta è retta
-dalle disposizioni della sezione 3 dell’ordinanza del 24 aprile 200229 sui libri di
+dalle disposizioni della sezione 3 dell’ordinanza del 24 aprile 200230 sui libri di
 commercio. Il contribuente deve garantire che questi dati e informazioni possano
 essere resi leggibili in modo comprensibile in ogni momento durante il termine
 legale di conservazione. Egli deve mettere a disposizione i mezzi necessari a questo
 scopo.
-29
+30
 
 RS 221.431
 
@@ -2856,7 +2857,7 @@ che questa lo abbia autorizzato esplicitamente.
 2 In caso di utilizzazione di reti accessibili al pubblico, i dati e le informazioni elet-
 
 tronici che sottostanno all’articolo 74 LIVA devono essere trasmessi in forma crittata.
-3 Per il rimanente si applica l’ordinanza del 17 ottobre 200730 concernente la comunicazione per via elettronica nell’ambito di un procedimento amministrativo.
+3 Per il rimanente si applica l’ordinanza del 17 ottobre 200731 concernente la comunicazione per via elettronica nell’ambito di un procedimento amministrativo.
 
 Art. 125
 
@@ -2877,8 +2878,8 @@ Metodo di rendiconto effettivo
 1 Il contribuente che applica il metodo di rendiconto effettivo deve indicare in modo
 adeguato i valori seguenti nel rendiconto con l’AFC:
 
-30
 31
+32
 
 42
 
@@ -2888,7 +2889,7 @@ il totale delle controprestazioni soggiacenti all’imposta sulle prestazioni es
 1. prestazioni imposte, suddivise secondo le aliquote d’imposta,
 2. prestazioni per l’imposizione delle quali si è optato secondo l’articolo 22 LIVA,
 3. prestazioni esenti dall’imposta in virtù dell’articolo 23 LIVA,
-4. prestazioni a beneficiari ai sensi dell’articolo 2 LSO31, che in virtù
+4. prestazioni a beneficiari ai sensi dell’articolo 2 LSO32, che in virtù
 dell’articolo 143 della presente ordinanza sono esenti dall’imposta sul
 valore aggiunto,
 5. prestazioni alle quali è stata applicata la procedura di notifica secondo
@@ -2958,13 +2959,13 @@ forfetarie
 deve indicare in modo adeguato i valori seguenti nel rendiconto con l’AFC:
 a.
 
-32
+33
 
 il totale delle controprestazioni soggiacenti all’imposta sulle prestazioni eseguite sul territorio svizzero, che comprende in particolare le controprestazioni per:
 1. prestazioni imposte, suddivise secondo le aliquote saldo o le aliquote
 forfetarie,
 2. prestazioni esenti dall’imposta in virtù dell’articolo 23 LIVA,
-3. prestazioni a beneficiari ai sensi dell’articolo 2 LSO32, che in virtù
+3. prestazioni a beneficiari ai sensi dell’articolo 2 LSO33, che in virtù
 dell’articolo 143 della presente ordinanza sono esenti dall’imposta sul
 valore aggiunto,
 RS 192.12
@@ -3114,14 +3115,14 @@ la concordanza tra le imposte precedenti registrate nei relativi conti o in altr
 4 La richiesta di documenti supplementari secondo i capoversi 1–3 non costituisce
 
 una richiesta di documenti completi ai sensi dell’articolo 78 capoverso 2 LIVA.
-Art. 12933
+Art. 12934
 
 Correzione
 (art. 72 LIVA)
 
 La correzione di lacune constatate in rendiconti precedenti deve avvenire separatamente dall’allestimento dei rendiconti ordinari.
 
-33
+34
 
 Nuovo testo giusta il n. I dell'O del 18 giu. 2010, in vigore dal 1° gen. 2010
 (RU 2010 2833).
@@ -3256,10 +3257,10 @@ dal furto.
 
 Imposte
 
-2 La sicurezza dei dati è retta dall’ordinanza del 14 giugno 199334 relativa alla legge
+2 La sicurezza dei dati è retta dall’ordinanza del 14 giugno 199335 relativa alla legge
 
 federale sulla protezione dei dati, dalla sezione 3 del primo capitolo dell’ordinanza
-del 26 settembre 200335 sull’informatica nell’Amministrazione federale e dalle raccomandazioni dell’Organo strategia informatica della Confederazione.
+del 26 settembre 200336 sull’informatica nell’Amministrazione federale e dalle raccomandazioni dell’Organo strategia informatica della Confederazione.
 3 Nell’ambito di sua competenza, l’AFC adotta le misure organizzative e tecniche
 
 atte a garantire la sicurezza dei dati.
@@ -3286,7 +3287,7 @@ l’adempimento dei compiti legali.
 2 L’AFC può trasmettere dati, a fini statistici, alle autorità federali e cantonali non-
 
 ché ad altre persone interessate, sempre che tali dati siano resi anonimi e non contengano indicazioni che permettono di risalire alle persone interessate. È fatto salvo
-l’articolo 10 capoversi 4 e 5 della legge del 9 ottobre 199236 sulla statistica federale.
+l’articolo 10 capoversi 4 e 5 della legge del 9 ottobre 199237 sulla statistica federale.
 3 I dati che non sono stati resi anonimi possono essere utilizzati per controlli interni
 
 e per la pianificazione interna.
@@ -3307,9 +3308,9 @@ Durata di conservazione, cancellazione e archiviazione dei dati
 1 L’AFC cancella i dati e le informazioni al più tardi allo scadere dei termini fissati
 nell’articolo 70 capoversi 2 e 3 o 105 LIVA. Fanno eccezione i dati di cui l’AFC
 necessita periodicamente per la riscossione dell’imposta sul valore aggiunto.
-34
 35
 36
+37
 
 48
 
@@ -3323,7 +3324,7 @@ Ordinanza sull’IVA
 
 2 I dati destinati alla cancellazione sono offerti all’Archivio federale conformemente
 
-alla legge federale del 26 giugno 199837 sull’archiviazione. È fatto salvo il segreto
+alla legge federale del 26 giugno 199838 sull’archiviazione. È fatto salvo il segreto
 fiscale.
 Art. 139
 
@@ -3348,7 +3349,7 @@ Procedura di ricorso
 (art. 81 LIVA)
 
 L’AFC ha diritto di interporre ricorso presso il Tribunale federale secondo l’articolo
-89 capoverso 2 lettera a della legge del 17 giugno 200538 sul Tribunale federale.
+89 capoverso 2 lettera a della legge del 17 giugno 200539 sul Tribunale federale.
 Art. 142
 
 Spese d’esecuzione
@@ -3357,8 +3358,8 @@ Spese d’esecuzione
 Se l’esecuzione è ritirata conformemente all’articolo 86 capoverso 9 LIVA, le spese
 d’esecuzione sostenute sono a carico del contribuente.
 
-37
 38
+39
 
 RS 152.1
 RS 173.110
@@ -3384,7 +3385,7 @@ li e le persone beneficiarie.
 
 a.
 
-i beneficiari di cui all’articolo 2 capoverso 1 LSO39 che beneficiano
+i beneficiari di cui all’articolo 2 capoverso 1 LSO40 che beneficiano
 dell’esenzione dalle imposte indirette in virtù del diritto internazionale, di un
 accordo concluso con il Consiglio federale che prevede l’esenzione dalle
 imposte indirette o di una decisione del Dipartimento federale degli affari esteri (DFAE) presa conformemente all’articolo 26 capoverso 3 LSO;
@@ -3397,7 +3398,7 @@ costitutivo, di un protocollo sui privilegi e le immunità o da altri accordi in
 
 3 Sono considerate persone beneficiarie:
 
-39
+40
 
 50
 
@@ -3492,10 +3493,10 @@ forniture di acqua in condotte, di gas ed elettricità da parte di aziende di er
 4 Le condizioni giusta i capoversi 1–3 che danno diritto all’esenzione fiscale non si
 applicano agli acquisti di carburante per i quali il beneficiario istituzionale o la
 persona beneficiaria ha diritto all’esenzione dell’imposta sugli oli minerali in virtù
-degli articoli 26–28 dell’ordinanza del 20 novembre 199640 sull’imposizione degli
-oli minerali, degli articoli 30 e 31 dell’ordinanza del 23 agosto 198941 concernente i
-40
+degli articoli 26–28 dell’ordinanza del 20 novembre 199641 sull’imposizione degli
+oli minerali, degli articoli 30 e 31 dell’ordinanza del 23 agosto 198942 concernente i
 41
+42
 
 RS 641.611
 RS 631.144.0
@@ -3506,7 +3507,7 @@ RS 631.144.0
 
 Imposte
 
-privilegi doganali delle missioni diplomatiche a Berna e dei posti consolari in Svizzera, così come degli articoli 28 e 29 dell’ordinanza del 13 novembre 198542 concernente i privilegi doganali delle organizzazioni internazionali, degli Stati nelle loro
+privilegi doganali delle missioni diplomatiche a Berna e dei posti consolari in Svizzera, così come degli articoli 28 e 29 dell’ordinanza del 13 novembre 198543 concernente i privilegi doganali delle organizzazioni internazionali, degli Stati nelle loro
 relazioni con tali organizzazioni e delle missioni speciali di Stati esteri. In questo
 caso il fornitore di prestazioni deve poter comprovare che l’AFD non ha riscosso
 l’imposta sugli oli minerali oppure che l’ha rimborsata.
@@ -3548,7 +3549,7 @@ L’imposta sulle forniture e sull’importazione di beni, nonché sulle prestaz
 servizi volte ad offrire prestazioni esonerate dalle imposte a beneficiari istituzionali
 e a persone beneficiarie, può essere dedotta a titolo d’imposta precedente.
 
-42
+43
 
 52
 
@@ -3570,9 +3571,9 @@ capoverso 1 lettera a, l’importo corrispondente all’imposta. Se non viene ve
 quest’importo è dovuto dal contribuente nella misura in cui gli sia imputabile una
 colpa. In caso di ottenimento di prestazioni di servizi da imprese con sede all’estero,
 i beneficiari istituzionali e le persone beneficiarie sono tenuti a versare successivamente l’imposta.
-2 Sono fatte salve le disposizioni delle Convenzioni di Vienna del 18 aprile 196143
+2 Sono fatte salve le disposizioni delle Convenzioni di Vienna del 18 aprile 196144
 
-sulle relazioni diplomatiche e del 24 aprile 196344 sulle relazioni consolari nonché
+sulle relazioni diplomatiche e del 24 aprile 196345 sulle relazioni consolari nonché
 degli accordi di sede.
 Art. 150
 
@@ -3602,8 +3603,8 @@ Aventi diritto
 tere a e c LIVA chi importa beni o richiede prestazioni a titolo oneroso in territorio
 svizzero e:
 
-43
 44
+45
 
 a.
 
@@ -3737,7 +3738,7 @@ Statuto
 (art. 109 LIVA)
 
 L’organo consultivo è una commissione extraparlamentare ai sensi dell’articolo 57a
-della legge del 21 marzo 199745 sull’organizzazione del Governo e dell’Amministrazione.
+della legge del 21 marzo 199746 sull’organizzazione del Governo e dell’Amministrazione.
 Art. 158
 
 Composizione
@@ -3753,7 +3754,7 @@ fiscali e dei consumatori.
 sul valore aggiunto dell’AFC. Questi può invitare altri rappresentanti dell’Amministrazione federale o di branche interessate a prendere parte alle sedute dell’organo
 consultivo.
 
-45
+46
 
 RS 172.010
 
@@ -3821,7 +3822,7 @@ Ordinanza sull’IVA
 Titolo nono: Disposizioni finali
 Capitolo 1: Abrogazione e modifica del diritto vigente
 Art. 163
-L’ordinanza del 29 marzo 200046 relativa alla legge federale concernente l’imposta
+L’ordinanza del 29 marzo 200047 relativa alla legge federale concernente l’imposta
 sul valore aggiunto è abrogata.
 
 Capitolo 2: Disposizioni transitorie
@@ -3839,14 +3840,14 @@ Sgravio fiscale successivo
 (art. 32 LIVA)
 
 Le disposizioni concernenti lo sgravio fiscale successivo non sono applicabili:
-a.47 ai flussi di mezzi finanziari non considerati controprestazioni (art. 18 cpv. 2
+a.48 ai flussi di mezzi finanziari non considerati controprestazioni (art. 18 cpv. 2
 LIVA) che con l’entrata in vigore del nuovo diritto non comportano più una
 riduzione della deduzione dell’imposta precedente secondo l’articolo 33 capoverso 1 LIVA;
 b.
 
 alle prestazioni proprie imposte nell’ambito del consumo proprio per lavori
 su costruzioni secondo l’articolo 9 capoverso 2 della legge del 2 settembre
-199948 sull’IVA.
+199949 sull’IVA.
 
 Art. 166
 
@@ -3865,9 +3866,9 @@ l’entrata in vigore della LIVA decorrono nuovamente i termini di cui
 all’articolo 98 capoverso 2 della presente ordinanza per il passaggio dal metodo di
 rendiconto effettivo al metodo delle aliquote forfetarie e viceversa.
 
-46
 47
 48
+49
 
 [RU 2000 1347, 2001 3294 ch. II 4, 2004 5387, 2006 2353 4705 n. II 45, 2007 1469 all. 4
 n. 24 6657 all. n. 9].
