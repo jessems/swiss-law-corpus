@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.111"
 title: "Arrêté d'approbation du plan hospitalier"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/45362/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/45365/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8457"
 format: "pdf"
 ---
@@ -88,6 +88,33 @@ Le secrétaire : Jean-Claude Montavon
 
 810.111
 
+Arrêté
+portant modification du plan hospitalier
+du 24 mars 2010
+
+Le Parlement de la République et Canton du Jura,
+vu l'article 26 de la Constitution cantonale1),
+vu l'article 34 de la loi sanitaire du 14 décembre 19902),
+vu l'article 11 de la loi du 22 juin 1994 sur les hôpitaux3),
+vu le message du Gouvernement au Parlement du 8 décembre 2009
+concernant une modification du plan hospitalier,
+arrête :
+
+Article premier Est approuvée la modification suivante du plan hospitalier
+du 26 juin 2002 :
+…8)
+Art. 2 Le Gouvernement fixe l'entrée en vigueur9) du présent arrêté.
+Delémont, le 24 mars 2010
+
+AU NOM DU PARLEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Michel Juillard
+Le secrétaire : Jean-Baptiste Maître
+
+4
+
+810.111
+
 1)
 2)
 3)
@@ -97,6 +124,9 @@ Le secrétaire : Jean-Claude Montavon
 6)
 
 7)
+8)
+
+9)
 
 RSJU 101
 RSJU 810.01
@@ -107,5 +137,12 @@ mais elles se trouvent dans le JO n° 43 du 30 novembre 2005, p. 625
 Les modifications ne sont pas publiées dans le Recueil systématique du droit jurassien,
 mais elles se trouvent dans le JO n° 8 du 25 février 2009, p. 129
 1er septembre 2009
+La modification n'est pas publiée dans le Recueil systématique du droit jurassien, mais
+elle se trouve dans le JO n° 13 du 31 mars 2010, p. 215
+1er juillet 2010
 
-4
+5
+
+810.111
+
+6
