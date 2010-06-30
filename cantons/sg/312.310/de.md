@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.310"
 title: "Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK)"
 lang: "de"
-version: "2009-05-14"
-source: "https://www.lexfind.ch/tolv/83482/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/83484/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16907"
 format: "pdf"
 ---
@@ -24,16 +24,21 @@ der Vorstand der Schweizerischen Konferenz der kantonalen
 Gesundheitsdirektorinnen und -direktoren (GDK):
 
 Geltungsbereich
-Art. 1.
-1 Die vorliegende Verordnung regelt die Gebühren für Tätigkeiten und
-Entscheide des Zentralsekretariats sowie der Rekurskommission3 im
-Zusammenhang mit der interkantonalen Prüfung in Osteopathie, der
-Anerkennung ausländischer Ausbildungsabschlüsse sowie in Vollzug des
-Personenfreizügigkeitsabkommens CH-EU4 für die Registrierung von
+Art. 1.3
+1 Die vorliegende Verordnung regelt die Ge bühren für die Registrierung von
 Inhaberinnen und Inhabern in- und ausländischer Ausbildungsabschlüsse und
 für die Erteilung von Auskünften aus dem Register.
+2 Die vorliegende Verordnung regelt ausserdem die Gebühren für Tätigkeiten
+und Entscheide der interkantonalen Prüfungskommission in Osteopathie und
+der Rekurskommission4 im Zusammenhang mit dem Vollzug des
+Personenfreizügigkeitsabkommens CH-EU5, insbesondere mit der
+Anerkennung ausländischer Ausbildungsabschlüsse gemäss der
+Anerkennungsverordnung Ausland.
+3 Ferner regelt sie die Gebühren, die die Rekurskommission für Entscheide
+über Beschwerden gegen die Entscheide der interkantonalen
+Prüfungskommission erheben kann.
 Gebührenansätze
-Art. 2.
+Art. 2.6
 1 Die Gebühren betragen:
 Fr.
 
@@ -57,33 +62,30 @@ werden, jedoch höchstens auf
 Ausbildungsabschluss, die ihren Beruf im
 Ausland ausüben wollen
 6. Schriftliche Auskunftserteilung mit erheblichem 100.- bis 300.Aufwand
-2 Die Gebühren nach Ziff. 2 (für Auskünfte an ausländische Stellen), 3a und 5
-
-sind im Voraus zu entrichten.
+2 Die Gebühren gemäss Ziff. 1, 2, 3a und 5 sind im Voraus zu entrichten.
 3 Bei Beschwerdeverfahren nach Ziff. 4 kann ein Kostenvorschuss in
+
 angemessener Höhe verlangt werden.
 
 Gebührenerlass
-Art. 3.
-1 Die entscheidende Behörde kann Gebühren ganz oder teilweise erlassen,
+Art. 3.7
+1
+Die entscheidende Behörde kann Gebühren ganz oder teilweise erlassen,
 wenn im Einzelfall die Auferlegung der Gebühr zu einer Härte führen würde
 oder andere besondere Gründe dies rechtfertigen.
 In-Kraft-Treten
 Art. 4.
 1 Diese Verordnung ist gleichzeitig mit der revidierten interkantonalen
+
 Vereinbarung über die Anerkennung von Ausbildungsabschlüssen in Kraft
 getreten. Die Änderung tritt mit der Annahme durch den Vorstand in Kraft.
-Bern, 14. Mai 2009
-
-Im Namen der Schweizerischen Konferenz der kantonalen
-Gesundheitsdirektorinnen und -direktoren:
-Der Präsident:
-Pierre-Yves Maillard
-Der Zentralsekretär
-Franz Wyss
 
 1 Im Amtsblatt veröffentlicht am 20. Juli 2009, ABl 2009, 2154 f.; in
-Vollzug ab 14. Mai2009.
+Vollzug ab 14. Mai2009. Geändert durch Nachtrag vom 1. Juli 2010, nGS 4567.
 2 sGS 230.31.
-3 Art. 10 Abs. 2 IKV.
-4 SR 0.142.112.681.
+3 Fassung gemäss Nachtrag.
+4 Art.10 Abs.2 IKV.
+5 SR 0.142.112.681.
+6 Fassung gemäss Nachtrag.
+7 Fassung gemäss Nachtrag; französische Version an deutsche Fassung
+angepasst.
