@@ -3,144 +3,93 @@ jurisdiction: "VD"
 number: "450.21.1"
 title: "ARRÊTÉ sur l'exploitation et la conservation du Château de Chillon"
 lang: "fr"
-version: "2003-06-17"
-source: "https://www.lexfind.ch/tolv/107867/fr"
+version: "2010-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/450.21.1?id=a3194e3b-498b-4e74-bd33-c8715c91aeab"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20382"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 28.05.2003, entrée en vigueur le 17.06.2003 - Etat au 01.04.2004 (en vigueur)
-
 ARRÊTÉ
+
 sur l'exploitation et la conservation du Château de Chillon
+
 (AChillon)
 
-450.21.1
-
-du 28 mai 2003
+du 30 juin 2010
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu le préavis du Départements des institutions et des relations extérieures
+vu l'article 58 de la loi du 10 décembre 1969 sur la protection de la nature, des monuments et des sites[^1]
+
+vu l'article 28 de la loi du 19 septembre 1978 sur les activités culturelles[^2]
+
 vu le préavis du Département des infrastructures
+
+vu le préavis du Département de la formation, de la jeunesse et de la culture
+
 arrête
 
-Art. 1
-1
+###### Art. 1
 
-L'exploitation et la conservation du Château de Chillon sont confiées à la fondation du Château de Chillon (ci-après : la
-fondation), fondation de droit privé, au sens des articles 80 et suivants du Code civil suisseA.
-2
+<sup>1</sup> L'exploitation et la conservation du Château de Chillon sont confiées à la Fondation du Château de Chillon (ci-après : la Fondation), Fondation de droit privé, au sens des articles 80 et suivants du Code civil suisse[^3].
 
-L'exploitation des commerces situés sur le site du Château est également confiée à la fondation, qui peut la déléguer à un
-ou à des tiers, avec l'accord du département chargé des relations avec la fondation.
-3
+<sup>2</sup> L'exploitation des commerces situés sur le site du Château est également confiée à la Fondation, qui peut la déléguer à un ou à des tiers, avec l'accord du département en charge du patrimoine immobilier de l'Etat (ci-après : le département)[^4].
 
-La fondation dispose d'un droit d'usage sur le Château de Chillon, ainsi que sur les autres biens mobiliers ou immobiliers
-qui en dépendent. Elle n'est pas autorisée à acquérir des immeubles.
-Art. 2
-1
+<sup>3</sup> La Fondation dispose d'un droit d'usage sur le Château de Chillon, ainsi que sur les autres biens mobiliers ou immobiliers qui en dépendent. Elle n'est pas autorisée à acquérir des immeubles ou à constituer des droits réels, sous réserve de l'autorisation expresse du Conseil d'Etat.
 
-Les statuts de la fondation et leurs modifications ultérieures sont soumis à l'approbation du Conseil d'Etat.
+###### Art. 2
 
-2
+<sup>1</sup> Les statuts de la Fondation et leurs modifications ultérieures sont soumis à l'approbation du Conseil d'Etat.
 
-Les membres du Conseil de fondation sont nommés tous les quatre ans par le Conseil d'Etat.
+<sup>2</sup> Les membres du Conseil de Fondation sont nommés tous les cinq ans par le Conseil d'Etat. Ce dernier précise, lors de chaque désignation, si le membre du Conseil de Fondation nommé représente ou non l'Etat de Vaud.
 
-3
+<sup>3</sup> Celui-ci désigne en outre l'organe de révision des comptes de la Fondation.
 
-Celui-ci désigne en outre l'organe de révision des comptes de la fondation.
+###### Art. 3
 
-Art. 3
-1
+<sup>1</sup> L'activité de la Fondation doit être conforme aux objectifs généraux fixés dans une convention de subventionnement conclue entre la Fondation et le Conseil d'Etat.
 
-L'activité de la fondation doit être conforme aux objectifs généraux fixés dans une convention de subventionnement
-conclue entre la fondation et le Conseil d'Etat.
-2
+<sup>2</sup> Cette convention est renouvelée en principe chaque année.
 
-Cette convention est renouvelée en principe chaque année.
+###### Art. 4
 
-Art. 4
-1
+<sup>1</sup> Le département est responsable des contacts avec la Fondation. Il requiert l'avis du département en charge de la culture[^4] pour ce qui concerne les aspects culturels de l'exploitation du Château de Chillon.
 
-Le Département des infrastructures est chargé des relations avec la fondation. Il requiert l'avis du Département des
-institutions et des relations extérieures pour ce qui concerne les aspects culturels de l'exploitation du Château.
-2
+<sup>2</sup> Les collaborateurs de l'Etat qui participent à la fixation des objectifs ou au contrôle de leur réalisation ne peuvent pas faire partie de l'un des organes de la Fondation.
 
-Les collaborateurs de l'Etat qui participent à la fixation des objectifs ou au contrôle de leur réalisation ne peuvent pas faire
-partie de l'un des organes de la fondation.
-Art. 5
-1
+###### Art. 5
 
-Les excédents d'exploitation réalisés par la fondation doivent être affectés en totalité à la conservation du Château qui,
-pour le reste, est entièrement à la charge de l'Etat.
-Art. 6
-1
+<sup>1</sup> Les bénéfices d'exploitation réalisés par la Fondation doivent être affectés prioritairement à la conservation et subsidiairement à l'exploitation du Château de Chillon. La part des frais de conservation et d'exploitation non couverts par les bénéfices est entièrement à la charge de l'Etat.
 
-La conservation du Château, ainsi que tous les aspects de l'exploitation pouvant avoir une répercussion sur le monument
-sont confiés à un organe particulier de la fondation, présidé par un représentant du Service des bâtiments, monuments et
-archéologie.
-Art. 7
-1
+###### Art. 6
 
-La fondation est tenue de présenter un rapport semestriel de son activité au Département des infrastructures. Celui-ci peut
-espacer la périodicité des rapports.
-2
+<sup>1</sup> Le Conseil de Fondation et la direction bénéficient, pour la conservation du Château et les aspects de l'exploitation pouvant avoir une répercussion sur le bâtiment, de l'appui d'une commission technique, présidée par un représentant du Service immeubles, patrimoine et logistique.
 
-Une fois validés par l'organe de contrôle externe, les comptes de la fondation sont soumis à l'approbation du Département
-des infrastructures.
-Art. 8
-1
+<sup>2</sup> La Commission technique est désignée par le Conseil de Fondation. Elle est composée de 5 à 7 membres dont le Conservateur cantonal des monuments et des sites ou son représentant, d'un expert fédéral proposé par l'Office Fédéral de la Culture (OFC) et d'un architecte indépendant.
 
-Les membres de l'Association pour le Château de Chillon bénéficient du libre accès aux parties du Château qui sont
-ouvertes au public. L'association peut en outre bénéficier des locaux du Château pour son assemblée générale.
+<sup>3</sup> Le Conseil de Fondation définit la mission de la Commission technique, notamment par un plan d'action à long terme (projets et prévisions financières) réactualisé chaque année. La Fondation fixe le cadre financier annuel qu'elle attribue à la Commission technique pour l'exécution des projets prévus.
 
-450.21.1
-2
+###### Art. 7
 
-A. exploitation et conservation du Château de Chillon
+<sup>1</sup> La Fondation est tenue de présenter un rapport semestriel de son activité au département. Celui-ci peut espacer la périodicité des rapports.
 
-Elle peut également en bénéficier à d'autres occasions, sur décision de la fondation.
+<sup>2</sup> Une fois validés par l'organe de révision et approuvés par le Conseil de Fondation, les comptes de la Fondation sont transmis pour information au département.
 
-Art. 9
-1
+###### Art. 8
 
-Le présent arrêté abroge celui du 8 avril 2002 sur l'exploitation et la conservation du Château de Chillon.
+<sup>1</sup> Les membres de l'association "Les Amis du Château de Chillon" bénéficient du libre accès aux parties du Château qui sont ouvertes au public. L'association peut en outre bénéficier des locaux du Château pour son assemblée générale.
 
-Art. 10
-1
+<sup>2</sup> Elle peut également en bénéficier à d'autres occasions, sur décision de la Fondation.
 
-Le Département des infrastructures est chargé de l'exécution du présent arrêté qui entre en vigueur le 17 juin 2003.
+###### Art. 9
 
-450.21.1
+<sup>1</sup> Le présent arrêté abroge celui du 28 mai 2003 sur l'exploitation et la conservation du Château de Chillon.
 
-Tableau des modifications ( AChillon )
+###### Art. 10
 
-en vigueur
-Etat au 01.04.2004
+<sup>1</sup> Le Département des infrastructures est chargé de l'exécution du présent arrêté qui entre en vigueur le 1er juillet 2010.
 
-Arrêté sur l'exploitation et la conservation du Château de
-Chillon (AChillon)
-du 28.05.2003
-
-(RA/FAO 2003 400)
-
-ev le 17.06.2003
-
-(RA/FAO 2003 400)
-
-450.21.1
-
-Tableau des commentaires (AChillon)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Arrêté sur l'exploitation et la conservation du Château de Chillon (AChillon)
-du 28.05.2003
-Art. 1
-
-lien vers article
-
-Comm. A :
+[^1]: Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
+[^2]: Loi du 19.09.1978 sur les activités culturelles (BLV 446.11)
+[^3]: Code civil suisse du 10 décembre 1907, RS 210
+[^4]: Voir l'organigramme de l'Etat de Vaud
