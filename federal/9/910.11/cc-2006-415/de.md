@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Verordnung vom 16. Juni 2006 über Gebühren des Bundesamtes für Landwirtschaft (GebV-BLW)"
 short: "GebV-BLW"
 lang: "de"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20060801-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,24 +16,35 @@ Verordnung
 910.11
 
 (GebV-BLW)
-vom 16. Juni 2006 (Stand am 4. Juli 2006)
+vom 16. Juni 2006 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
 vom 21. März 19971,
 verordnet:
-Art. 1
+Art. 12
 
 Geltungsbereich
 
-Diese Verordnung regelt die Erhebung von Gebühren durch das Bundesamt für
-Landwirtschaft, einschliesslich seiner Forschungsanstalten (Bundesamt) für Dienstleistungen und Verfügungen im Bereich des Landwirtschaftsgesetzes vom 29. April
-19982 und seiner Ausführungserlasse.
-Art. 2
+1 Diese Verordnung regelt die Erhebung von Gebühren durch das Bundesamt für
+
+Landwirtschaft (BLW) einschliesslich seiner Forschungsanstalten für Dienstleistungen und Verfügungen im Bereich des Landwirtschaftsgesetzes vom 29. April 19983
+und seiner Ausführungserlasse sowie für statistische Dienstleistungen nach dem
+Bundesstatistikgesetz vom 9. Oktober 19924, die das BLW erbringt.
+2 Sie regelt zudem die Erhebung von Gebühren durch Vollzugsorgane, denen vom
+
+BLW Vollzugsaufgaben übertragen wurden.
+Art. 25
 
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20043.
+1 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
+
+mungen der Allgemeinen Gebührenverordnung vom 8. September 20046.
+2 Für die Gebührenerhebung durch Vollzugsorgane, denen vom BLW Vollzugsauf-
+
+gaben übertragen wurden, gelten die Artikel 2 Absatz 2 sowie 6–14 der Allgemeinen
+Gebührenverordnung vom 8. September 2004 sinngemäss.
 Art. 3
 
 Ausnahmen vom Geltungsbereich
@@ -41,46 +52,56 @@ Ausnahmen vom Geltungsbereich
 1 Für die Zuteilung und Verwaltung von Einfuhren landwirtschaftlicher Erzeugnisse
 
 mit Generaleinfuhrbewilligung (GEB) gelten die Gebührensätze nach Anhang 7 der
-Agrareinfuhrverordnung vom 7. Dezember 19984.
-2 Für Kontrollen im Zusammenhang mit der Ausstellung eines Austauschpflanzen-
-
-passes oder eines Pflanzenschutzzeugnisses für die Ausfuhr sowie für Pflanzenschutzkontrollen an der Grenze gilt Artikel 48 der Pflanzenschutzverordnung vom
-28. Februar 20015.
-3 Diese Verordnung gilt nicht für Dienstleistungen für Dritte, welche die Ergebnisse
-
-der Dienstleistungen gewerblich nutzen wollen. Für solche Dienstleistungen wird
-ein Entgelt auf der Grundlage des Vollkostendeckungsprinzips und nach den Bedingungen des Markts vereinbart.
+Agrareinfuhrverordnung vom 7. Dezember 19987.
 
 AS 2006 2689
 1
 SR 172.010
 2
-SR 910.1
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2315).
 3
-SR 172.041.1
+SR 910.1
 4
-SR 916.01
+SR 431.01
 5
-SR 916.20
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2315).
+6
+SR 172.041.1
+7
+SR 916.01
 
 1
 
 910.11
-Art. 4
 
 Landwirtschaft
 
+2 Für Kontrollen im Zusammenhang mit der Ausstellung eines Austauschpflanzen-
+
+passes oder eines Pflanzenschutzzeugnisses für die Ausfuhr sowie für Pflanzenschutzkontrollen an der Grenze gilt Artikel 48 der Pflanzenschutzverordnung vom
+28. Februar 20018.
+3 …9
+
+Art. 3a10
+
+Verzicht auf Gebührenerhebung
+
+Für den Bezug von statistischen Dienstleistungen des BLW durch das Bundesamt
+für Statistik werden keine Gebühren erhoben.
+Art. 411
+
 Gebührenbemessung
 
-1 Für die Gebührenbemessung gelten die Ansätze im Anhang.
-2 Ist im Anhang kein Ansatz oder statt einer Pauschale ein Gebührenrahmen fest-
+1 Für die Bemessung der Gebühren gelten die Ansätze nach den Anhängen 1 und 2.
+2 Ist in den Anhängen kein Ansatz oder statt einer Pauschale ein Gebührenrahmen
+festgelegt, so werden die Gebühren, gegebenenfalls innerhalb des Rahmens, nach
+Zeitaufwand berechnet. Der Stundenansatz beträgt je nach erforderlicher Sachkenntnis des ausführenden Personals 90–200 Franken.
+3 Verursacht
 
-gelegt, so werden die Gebühren, gegebenenfalls innerhalb des Rahmens, nach Zeitaufwand berechnet. Der Stundenansatz beträgt je nach erforderlicher Sachkenntnis
-des ausführenden Personals 90–200 Franken.
-3 Verursacht eine Verfügung oder Dienstleistung, für die im Anhang ein Ansatz
-
-festgelegt ist, einen aussergewöhnlich hohen Aufwand, so werden die Gebühren
-nach Absatz 2 bemessen.
+eine Verfügung oder Dienstleistung, für die in den Anhängen ein
+Ansatz festgelegt ist, einen aussergewöhnlich hohen Aufwand, so werden die Gebühren nach Absatz 2 bemessen.
 Art. 5
 
 Gebührenzuschlag
@@ -88,29 +109,56 @@ Gebührenzuschlag
 Für Dienstleistungen und Verfügungen, die auf Ersuchen dringlich oder ausserhalb
 der normalen Arbeitszeit verrichtet werden, kann das Bundesamt Zuschläge bis zu
 50 Prozent erheben.
+Art. 5a12
+
+Bezug von Milchdaten und Auswertungen
+
+Die Gebühren nach Anhang 2 sind im Voraus zu entrichten.
 Art. 6
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Oktober 20006 über Gebühren des Bundesamtes für Landwirtschaft wird aufgehoben.
+Die Verordnung vom 18. Oktober 200013 über Gebühren des Bundesamtes für
+Landwirtschaft wird aufgehoben.
+
+8
+9
+10
+11
+12
+13
+
+2
+
+SR 916.20
+Aufgehoben durch Ziff. I der V vom 12. Mai 2010, mit Wirkung seit 1. Juli 2010
+(AS 2010 2315).
+Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2315).
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2315).
+Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2315).
+[AS 2000 2698, 2001 1191 Art. 51 Ziff. 5, 2003 152 Ziff. II 5319,
+2005 3035 Art. 69 Ziff. 1]
+
+Gebühren des Bundesamtes für Landwirtschaft
+
 Art. 7
+
+910.11
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2006 in Kraft.
 
-6
-
-2
-
-AS 2000 2698, 2001 1191 Art. 51 Ziff. 5, 2003 152 Ziff. II 5319,
-2005 3035 Art. 69 Ziff. 1]
+3
 
 910.11
 
-Gebühren des Bundesamtes für Landwirtschaft
+Landwirtschaft
 
-Anhang
+Anhang 1
 (Art. 4 Abs. 1)
 
 Gebühren für Dienstleistungen und Verfügungen
@@ -119,7 +167,7 @@ Franken
 
 1
 
-Bio-Verordnung vom 22. September 19977:
+Bio-Verordnung vom 22. September 199714:
 
 1.1
 
@@ -149,14 +197,14 @@ Prüfung zur Verlängerung von erteilten Bewilligungen
 
 Ausstellen eines Nachweises gemäss Artikel 16b Absatz 2
 Buchstabe b der Verordnung des EVD vom
-22. September 19978 über die biologische Landwirtschaft
+22. September 199715 über die biologische Landwirtschaft
 
 50
 
 2
 
 Landwirtschaftliche Zonen-Verordnung vom
-7. Dezember 19989:
+7. Dezember 199816:
 
 2.1
 
@@ -179,7 +227,7 @@ der Zonengrenzen (Art. 6); mehrere Gesuchsteller
 2.3
 3
 
-Verordnung des BLW vom 7. Dezember 199810
+Verordnung des BLW vom 7. Dezember 199817
 über die Kontrolle von Traubenmosten, Traubensäften
 und Weinen für die Ausfuhr:
 
@@ -206,27 +254,27 @@ b. Asche allein, Gravimetrie
 150
 80
 
-7
-8
-9
-10
+14
+15
+16
+17
+
+4
 
 SR 910.18
 SR 910.181
 SR 912.1
 SR 916.145.211
 
-3
+Gebühren des Bundesamtes für Landwirtschaft
 
 910.11
-
-Landwirtschaft
 
 Franken
 
 4
 
-Saatgutverordnung vom 7. Dezember 199811:
+Saatgutverordnung vom 7. Dezember 199818:
 
 4.1
 
@@ -254,7 +302,7 @@ b. Klee- und Gräserarten
 5
 
 Saat- und Pflanzgut-Verordnung des EVD vom
-7. Dezember 199812:
+7. Dezember 199819:
 
 5.1
 
@@ -293,7 +341,7 @@ Nachkontrollanbau pro Probe
 
 6
 
-Pflanzenschutzmittelverordnung vom 18. Mai 200513:
+Pflanzenschutzmittelverordnung vom 18. Mai 200520:
 
 6.1
 
@@ -316,19 +364,19 @@ Anhang 3 eingereicht werden muss
 
 6.3
 
-11
-12
-13
-
-4
+18
+19
+20
 
 SR 916.151
 SR 916.151.1
 SR 916.161
 
-Gebühren des Bundesamtes für Landwirtschaft
+5
 
 910.11
+
+Landwirtschaft
 
 Franken
 
@@ -363,7 +411,7 @@ Erteilung einer Verkaufserlaubnis (Art. 30)
 
 7
 
-Dünger-Verordnung vom 10. Januar 200114:
+Dünger-Verordnung vom 10. Januar 200121:
 
 7.1
 
@@ -400,7 +448,7 @@ Cr, Cu, Hg, Mo, Ni, Pb, Zn
 
 8
 
-Futtermittel-Verordnung vom 26. Mai 199915:
+Futtermittel-Verordnung vom 26. Mai 199922:
 
 8.1
 
@@ -443,18 +491,128 @@ berechnet
 8.3
 8.4
 
-14
-15
+21
+22
 
-70
+6
 
 SR 916.171
 SR 916.307
 
-5
+70
 
 910.11
 
-6
+Gebühren des Bundesamtes für Landwirtschaft
+
+Anhang 223
+(Art. 4 Abs. 1 und Art. 5a)
+
+Gebühren für den Bezug von Milchdaten und Auswertungen
+Franken
+inkl. MWST (7,6 %)
+
+1
+1.1
+
+1.2
+
+1.3
+
+2
+
+23
+24
+
+Einzelbetriebliche Milchdaten
+Einzelbetriebliche Daten über die Milchproduktion
+a. Monatliche Einlieferung und Adresse
+(Name; Vorname; Strasse; Nr.; PLZ; Ort)
+b. Zusätzlich zu Bst. a. verfügbare Daten:
+– Kantonszugehörigkeit
+– Ganzjahres-/Sömmerungsbetrieb
+– Einteilung Produktionskataster nach Gebiet (Berg/Tal)
+– Anzahl Milchkühe
+– Produktionsrichtung (bio/konv.)
+c. Zusätzlich zu Bst. a. oder zu Bst. a. und b. verfügbare
+Daten:
+– Gemeindezugehörigkeit
+– Einteilung Produktionskataster nach Zonen
+– Anzahl GVE
+– Landwirtschaftliche Nutzfläche (LN)
+d. Eventuell zusätzlich verfügbare einzelbetriebliche Daten
+auf Anfrage
+Einzelbetriebliche Daten über die Milchverwertung
+e. Monatliche Verwertungsmengen pro Produkt und pro
+Milchverwerter/in inklusive folgende Daten:
+– Gemeindezugehörigkeit
+– Kantonszugehörigkeit
+– Ganzjahres-/Sömmerungsbetrieb
+– Direktvermarkter/in ja/nein
+– Verwertung von Bio-Milch ja/nein
+– Verwertung von silofreier Milch ja/nein
+Keine Gebühren werden erhoben
+a. von Meldepflichtigen, die selber gemeldete Milchdaten
+beziehen
+b. beim Bezug von Milchdaten nach den Anhängen 1 und 2
+der Verordnung vom 30. Oktober 200224 über die Branchen- und Produzentenorganisationen
+Standardauswertungen
+Jahresabonnement für den Zugang zur Auswertungsplattform
+des BLW, um Standardauswertungen der folgenden Bereiche
+abrufen zu können:
+– Strukturen Milchwirtschaftsbetriebe Schweiz
+– Verwertung
+– Markt
+– Ausgaben des Bundes
+
+0.20 je Milchproduzent/in
+Einzelbetriebliche
+Milchdaten (Bst. a
+und b) 0.25 je Milchproduzent/in
+Einzelbetriebliche
+Milchdaten (Bst. a
+und c) 0.25; (Bst. a, b
+und c)
+0.30 je Milchproduzent/in
+maximal 0.30 je
+Milchproduzent/in
+0.50 je Verarbeitungsprodukt nach
+Produktliste TSM
+und je Milchverwerter/in, höchstens
+jedoch 5 je Milchverwerter/in
+
+Abonnement für
+1 natürliche Person
+300 pro Jahr;
+Firmenabonnement
+(2–5 natürliche
+Personen) 600 pro
+Jahr
+
+Eingefügt durch Ziff. II Abs. 1 der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2315).
+SR 919.117.72
+
+7
+
+910.11
 
 Landwirtschaft
+
+Franken
+inkl. MWST (7,6 %)
+
+3
+
+8
+
+Individuelle Auswertungen auf Anfrage und Bezug
+von einzelnen Standardauswertungen
+– Individuelle Auswertung (keine einzelbetrieblichen Daten)
+auf der Basis der vorhandenen Milchdaten
+– Bezug von einzelnen Standardauswertungen, für welche
+die interessierte Person kein Abonnement gelöst hat
+
+Nach Aufwand: zu
+einem Stundensatz
+von 100

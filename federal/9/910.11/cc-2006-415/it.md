@@ -4,8 +4,8 @@ sr: "910.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordinanza del 16 giugno 2006 concernente le tasse dell'Ufficio federale dell'agricoltura (Ordinanza sulle tasse UFAG)"
 lang: "it"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20060801-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,25 +13,37 @@ format: "pdf"
 Ordinanza
 concernente le tasse dell’Ufficio federale dell’agricoltura
 (Ordinanza sulle tasse UFAG)
-del 16 giugno 2006 (Stato 4 luglio 2006)
+del 16 giugno 2006 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46a della legge federale del 21 marzo 19971 sull’organizzazione
 del Governo e dell’Amministrazione (LOGA),
 ordina:
-Art. 1
+Art. 12
 
 Campo d’applicazione
 
-La presente ordinanza disciplina la riscossione delle tasse da parte dell’Ufficio
-federale dell’agricoltura, comprese le stazioni federali di ricerca (Ufficio federale),
-per prestazioni e decisioni nell’ambito della legge federale del 29 aprile 19982
-sull’agricoltura e delle relative disposizioni d’esecuzione.
-Art. 2
+1 La presente ordinanza disciplina la riscossione delle tasse da parte dell’Ufficio
+
+federale dell’agricoltura (UFAG), comprese le sue stazioni federali di ricerca per
+prestazioni e decisioni nell’ambito della legge federale del 29 aprile 19983
+sull’agricoltura e delle relative disposizioni d’esecuzione, nonché per prestazioni di
+carattere statistico di cui alla legge del 9 ottobre 19924 sulla statistica federale che
+l’UFAG fornisce.
+2 Essa disciplina altresì la riscossione di tasse da parte di organi d’esecuzione, a cui
+
+l’UFAG ha affidato compiti d’esecuzione.
+Art. 25
 
 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 20043 sugli emolumenti.
+1 Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposi-
+
+zioni dell’ordinanza generale dell’8 settembre 20046 sugli emolumenti.
+2 Per la riscossione di emolumenti da parte di organi d’esecuzione, a cui l’UFAG ha
+
+affidato compiti d’esecuzione, si applicano per analogia gli articoli 2 capoverso 2 e
+6–14 dell’ordinanza generale dell’8 settembre 2004 sugli emolumenti.
 Art. 3
 
 Deroghe al campo d’applicazione
@@ -39,47 +51,56 @@ Deroghe al campo d’applicazione
 1 Le aliquote delle tasse per l’attribuzione e l’amministrazione di importazioni di
 
 prodotti agricoli per mezzo di un permesso generale di importazione (PGI) sono
-disciplinate nell’allegato 7 dell’ordinanza del 7 dicembre 19984 concernente l’importazione di prodotti agricoli.
-2 Le tasse per i controlli legati al rilascio di un passaporto delle piante sostitutivo o
-
-di un certificato fitosanitario per l’esportazione e per i controlli fitosanitari alla
-frontiera sono disciplinate dall’articolo 48 dell’ordinanza del 28 febbraio 20015 sulla
-protezione dei vegetali.
-3 La presente ordinanza non è applicabile alle prestazioni a favore di terzi che inten-
-
-dono utilizzarne i risultati a scopi commerciali. Per siffatte prestazioni è convenuta
-una retribuzione fondata sul principio della copertura totale dei costi e adeguata alle
-condizioni del mercato.
-
+disciplinate nell’allegato 7 dell’ordinanza del 7 dicembre 19987 concernente l’importazione di prodotti agricoli.
 RU 2006 2689
 1
 RS 172.010
 2
-RS 910.1
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2315).
 3
-RS 172.041.1
+RS 910.1
 4
-RS 916.01
+RS 431.01
 5
-RS 916.20
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2315).
+6
+RS 172.041.1
+7
+RS 916.01
 
 1
 
 910.11
-Art. 4
 
 Agricoltura
 
+2 Le tasse per i controlli legati al rilascio di un passaporto delle piante sostitutivo o
+
+di un certificato fitosanitario per l’esportazione e per i controlli fitosanitari alla
+frontiera sono disciplinate dall’articolo 48 dell’ordinanza del 28 febbraio 20018 sulla
+protezione dei vegetali.
+3 ...9
+
+Art. 3a10
+
+Rinuncia alla riscossione di emolumenti
+
+Per l’acquisizione di prestazioni di carattere statistico dell’UFAG, all’Ufficio federale di statistica non è applicato alcun emolumento.
+Art. 411
+
 Calcolo della tassa
 
-1 La tassa è calcolata in base alle tariffe di cui all’allegato.
-2 Se l’allegato non indica alcun importo o anziché un importo forfetario fissa un
+1 Le tasse sono calcolate in base alle tariffe di cui agli allegati 1 e 2.
+2 Se gli allegati non indicano alcun importo o invece di un importo forfetario fissano
 
-quadro tariffario, le tasse sono calcolate in funzione del dispendio di tempo nei limiti
-di siffatto quadro. La tariffa oraria oscilla tra 90 e 200 franchi a seconda delle conoscenze specialistiche richieste al personale responsabile.
-3 Se una decisione o una prestazione per cui nell’allegato è fissato un importo si
+un quadro tariffario, le tasse sono calcolate in funzione del dispendio di tempo nei
+limiti di siffatto quadro. La tariffa oraria oscilla tra 90 e 200 franchi a seconda delle
+conoscenze specialistiche richieste al personale responsabile.
+3 Se una decisione o una prestazione per la quale negli allegati è fissato un importo
 
-rivela di eccezionale entità, la tassa è calcolata secondo il capoverso 2.
+si rivela eccezionalmente elevata, la tassa è calcolata secondo il capoverso 2.
 Art. 5
 
 Supplemento
@@ -87,28 +108,45 @@ Supplemento
 Per prestazioni e decisioni che su richiesta sono rese d’urgenza o al di fuori del
 normale orario di lavoro, l’Ufficio federale può riscuotere un supplemento fino a
 concorrenza del 50 per cento della tassa.
+Art. 5a12
+
+Acquisizione di dati sul latte e valutazioni
+
+Le tasse di cui all’allegato 2 vanno versate anticipatamente.
 Art. 6
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 18 ottobre 20006 concernente le tasse dell’Ufficio federale dell’agricoltura è abrogata.
+L’ordinanza del 18 ottobre 200013 concernente le tasse dell’Ufficio federale
+dell’agricoltura è abrogata.
 Art. 7
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2006.
 
-6
+8
+9
+10
+11
+12
+13
 
 2
 
+RS 916.20
+Abrogato dal n. I dell'O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2315).
+Introdotto dal n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2315).
+Introdott0 dal n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
 [RU 2000 2698, 2001 1191 art. 51 n. 5, 2003 152 n. II 5319, 2005 3035 art. 69 n. 1]
 
 910.11
 
 Ordinanza sulle tasse UFAG
 
-Allegato
+Allegato 1
 (art. 4 cpv. 1)
 
 Tasse per particolari prestazioni e decisioni in applicazione
@@ -117,7 +155,7 @@ Franchi
 
 1
 
-Ordinanza del 22 settembre 19977 sull’agricoltura biologica:
+Ordinanza del 22 settembre 199714 sull’agricoltura biologica:
 
 1.1
 
@@ -146,14 +184,14 @@ Esame per la proroga di autorizzazioni concesse
 1.4
 
 Rilascio di una prova giusta l’articolo 16b capoverso 2 lettera b
-dell’ordinanza del DFE del 22 settembre 19978 sull’agricoltura
-biologica
+dell’ordinanza del DFE del 22 settembre 199715
+sull’agricoltura biologica
 
 50
 
 2
 
-Ordinanza del 7 dicembre 19989 sulle zone agricole:
+Ordinanza del 7 dicembre 199816 sulle zone agricole:
 
 2.1
 
@@ -178,7 +216,7 @@ dei limiti delle zone (art. 6); più richiedenti
 
 3
 
-Ordinanza dell’UFAG del 7 dicembre 199810 concernente il
+Ordinanza dell’UFAG del 7 dicembre 199817 concernente il
 controllo dei mosti d’uva, dei succhi d’uva e dei vini destinati
 all’esportazione:
 
@@ -204,10 +242,10 @@ b. cenere sola, gravimetria.
 3.2
 3.3
 
-7
-8
-9
-10
+14
+15
+16
+17
 
 RS 910.18
 RS 910.181
@@ -224,7 +262,7 @@ Franchi
 
 4
 
-Ordinanza del 7 dicembre 199811 sulle sementi:
+Ordinanza del 7 dicembre 199818 sulle sementi:
 
 4.1
 
@@ -251,7 +289,7 @@ b. specie di trifogli e di graminacee.
 
 5
 
-Ordinanza del DFE del 7 dicembre 199812 sulle sementi
+Ordinanza del DFE del 7 dicembre 199819 sulle sementi
 e i tuberi-seme:
 
 5.1
@@ -292,7 +330,7 @@ Controllo colturale, per campione
 
 6
 
-Ordinanza del 18 maggio 200513 sui prodotti fitosanitari:
+Ordinanza del 18 maggio 200520 sui prodotti fitosanitari:
 
 6.1
 
@@ -317,9 +355,9 @@ dei documenti secondo l’allegato 3
 
 6.3
 
-11
-12
-13
+18
+19
+20
 
 4
 
@@ -365,7 +403,7 @@ Concessione di un permesso di vendita (art. 30)
 
 7
 
-Ordinanza del 10 gennaio 200114 sui concimi:
+Ordinanza del 10 gennaio 200121 sui concimi:
 
 7.1
 
@@ -406,7 +444,7 @@ Cr, Cu, Hg, Mo, Ni, Pb, Zn
 
 8
 
-Ordinanza del 26 maggio 199915 sugli alimenti per animali:
+Ordinanza del 26 maggio 199922 sugli alimenti per animali:
 
 8.1
 
@@ -448,8 +486,8 @@ secondo l’articolo 4 capoverso 2
 8.5
 8.6
 
-14
-15
+21
+22
 
 RS 916.171
 RS 916.307
@@ -458,6 +496,130 @@ RS 916.307
 
 910.11
 
+Agricoltura
+
+Allegato 223
+(art. 4 cpv. 1 e 5a)
+
+Tasse per l’acquisizione di dati sul latte e valutazioni:
+Franchi incl. IVA (7,6%)
+
+1
+1.1
+
+1.2
+
+1.3
+
+2
+
+23
+24
+
 6
+
+Dati sul latte di singole aziende
+Dati di singole aziende sulla produzione lattiera
+a. Forniture mensili e indirizzo
+(cognome, nome, via, n., NPA, luogo)
+b. Dati disponibili oltre a quelli di cui alla lett. a:
+– cantone d’appartenenza;
+– azienda annuale / d’estivazione;
+– classificazione nel catasto della produzione;
+– per regione (montagna / pianura);
+– numero di vacche da latte;
+– indirizzo di produzione (bio / conv.)
+c. Dati disponibili oltre a quelli di cui alla lett. a o alle
+lett. a–b:
+– comune d’appartenenza;
+– classificazione nel catasto della produzione per zone;
+– numero di UBG;
+– superficie agricola utile (SAU)
+d. Ev. altri dati di singole aziende disponibili su
+richiesta
+Dati di singole aziende sulla valorizzazione del latte
+e. Quantitativi di valorizzazione mensile per prodotto e
+per valorizzatore incl. i seguenti dati:
+– comune d’appartenenza;
+– cantone d’appartenenza;
+– azienda annuale / d’estivazione;
+– vendita diretta sì / no;
+– valorizzazione di latte biologico sì / no;
+– valorizzazione di latte prodotto da animali cui
+non vengono somministrati insilati sì / no
+Non sono riscosse tasse
+a. da aziende soggette all’obbligo di comunicare i dati che
+esse stesse acquisiscono dati sul latte;
+b. per l’acquisizione di dati sul latte di cui agli allegati 1 e 2
+dell’ordinanza del 30 ottobre 200224 sulle organizzazioni
+di categoria e sulle organizzazioni di produttori.
+
+Al massimo 0.30 per
+produttore di latte
+
+Valutazioni standard
+Abbonamento annuale per l’accesso alla piattaforma di
+valutazione dell’UFAG per poter accedere a valutazioni
+standard dei seguenti ambiti:
+– Strutture delle aziende lattiere svizzere
+– Valorizzazione
+– Mercato
+– Uscite della Confederazione
+
+Abbonamento
+per 1 persona fisica
+300 all’anno; abbonamento aziendale
+(2–5 persone fisiche)
+600 all’anno
+
+0.20 per produttore di
+latte
+Dati sul latte di
+singole aziende
+(lett. a, b) 0.25 per
+produttore di latte
+
+Dati sul latte di
+singole aziende
+(lett. a, c) 0.25;
+(lett. a, b, c) 0.30 per
+produttore di latte
+
+0.50 per prodotto
+trasformato in base
+alla lista dei prodotti
+della TSM e per
+valorizzatore del
+latte, al massimo
+però 5 per valorizzatore del latte
+
+Introdotto dal n. II cpv. 1 dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2315).
+RS 919.117.72
+
+Ordinanza sulle tasse UFAG
+
+910.11
+
+Franchi incl. IVA (7,6%)
+
+3
+
+Valutazioni individuali su richiesta e acquisizione di
+singole valutazioni standard
+– Valutazione individuale (nessun dato di singola azienda)
+sulla scorta dei dati sul latte disponibili
+– Acquisizione di singole valutazioni standard per le quali la
+persona interessata non ha sottoscritto un abbonamento.
+
+In base al dispendio:
+a una tariffa oraria
+di 100
+
+7
+
+910.11
+
+8
 
 Agricoltura
