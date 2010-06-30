@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.31"
 title: "Zusatzleistungsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/831.31-062.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/831.31-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22508"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -179,7 +179,7 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 
 <sup>1</sup> Die Berechnung der Beihilfe für Ehepaare und Paare in eingetragener Partnerschaft richtet sich nach §§ 13 ff. ZLG[^2].
 
-<sup>2</sup> Bei Ehepaaren und Paaren in eingetragener Partnerschaft mit einem Ergänzungsleistungsanspruch nach Art. 1 oder Art. 1 a ELV[^3] und Recht auf Beihilfe hat jede Person Anspruch auf Beihilfe für Alleinstehende.
+<sup>2</sup> Bei Ehepaaren und Paaren in eingetragener Partnerschaft mit einem Ergänzungsleistungsanspruch nach Art. 1 oder Art. 1a ELV[^3] und Recht auf Beihilfe hat jede Person Anspruch auf Beihilfe für Alleinstehende.
 
 ###### § 19 Haushalte mit mehreren Personen
 
@@ -209,7 +209,7 @@ Die Rückerstattung von Zuschüssen richtet sich nach den Bestimmungen für die 
 
 <sup>1</sup> Die Gemeinden melden dem Kantonalen Sozialamt auf den von ihm festgesetzten Zeitpunkt die zur Beitragsberechnung erforderlichen Angaben.
 
-<sup>2</sup> Das Kantonale Sozialamt setzt die Kostenanteile gemäss § 34 Abs. 2 ZLG[^2] fest und richtet sie aus.
+<sup>2</sup> Das Kantonale Sozialamt setzt die Kostenanteile gemäss §§ 33 Abs. 2 und 34 Abs. 2 ZLG[^2] fest und richtet sie aus.[^14]
 
 # F. Schlussbestimmung
 
@@ -230,3 +230,4 @@ Diese Verordnung tritt rückwirkend auf den 1. Januar 2008 in Kraft.
 [^11]: SR 832.102.
 [^12]: SR 831.135.1.
 [^13]: SR 831.26.
+[^14]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 385; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
