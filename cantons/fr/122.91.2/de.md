@@ -3,17 +3,16 @@ jurisdiction: "FR"
 number: "122.91.2"
 title: "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2003-01-28"
-source: "https://www.lexfind.ch/tolv/22516/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/22526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5135"
 format: "pdf"
 ---
 
 122.91.2
-Interkantonale Vereinbarung
-vom 25. November 1994
-
-über das öffentliche Beschaffungswesen 1)
+Interkantonale Vereinbarung über das öffentliche
+Beschaffungswesen 1)
+vom 25.11.1994 (Fassung in Kraft getreten am 01.07.2010)
 1) Angenommen
 
 durch
@@ -29,8 +28,11 @@ und die Konferenz der
 1. ABSCHNITT
 Allgemeine Bestimmungen
 Art. 1
+
 Zweck
+
 1 Diese Vereinbarung bezweckt die Öffnung des Marktes der öffentlichen
+
 Beschaffungen der Kantone, Gemeinden und anderer Träger kantonaler
 oder kommunaler Aufgaben. Sie bezieht dabei auch Dritte ein, soweit diese
 durch internationale Verträge verpflichtet werden.
@@ -46,6 +48,7 @@ des
 öffentlichen
 Beschaffungswesens ins kantonale Recht umsetzen.
 3 Ihre Ziele sind insbesondere:
+
 a) Förderung des wirksamen Wettbewerbs unter den Anbieterinnen und
 Anbietern;
 b) Gewährleistung der Gleichbehandlung aller Anbieterinnen und Anbieter
@@ -53,24 +56,23 @@ sowie einer unparteiischen Vergabe;
 c) Sicherstellung der Transparenz der Vergabeverfahren;
 d) wirtschaftliche Verwendung öffentlicher Mittel.
 Art. 2
+
 Vorbehalt anderer Vereinbarungen
+
 Die beteiligten Kantone behalten sich das Recht vor:
 a) unter sich bilaterale oder multilaterale Vereinbarungen zur Erweiterung
 des Anwendungsbereiches dieser Vereinbarung zu schliessen oder ihre
 Zusammenarbeit auf anderem Weg weiter zu entwickeln;
-
+b) Vereinbarungen mit den Grenzregionen und Nachbarstaaten zu
+schliessen.
 1
 
 Öffentliches Beschaffungswesen – Interkantonale Vereinbarung
 
 122.91.2
 
-b) Vereinbarungen mit den Grenzregionen und Nachbarstaaten zu
-schliessen.
 Art. 3
-
 Durchführung
-
 Die
 zuständigen
 Behörden
@@ -84,12 +86,13 @@ Art. 4
 
 Interkantonales Organ
 
-1
-
 Die Mitglieder der an der Vereinbarung beteiligten Kantone in der
 Schweizerischen Bau-, Planungs- und Umweltschutzdirektoren-Konferenz
 bilden das Interkantonale Organ.
+1
+
 2 Das Interkantonale Organ ist zuständig für:
+
 a) Änderung der Vereinbarung, unter Vorbehalt der Zustimmung der
 beteiligten Kantone;
 b) Erlass von Vergaberichtlinien;
@@ -113,17 +116,18 @@ Geschäftsreglemente.
 der Anwesenden, sofern mindestens die Hälfte der beteiligten Kantone
 vertreten ist. Jeder beteiligte Kanton hat eine Stimme, die von einem
 Mitglied der Kantonsregierung wahrgenommen wird.
+
 2
 
 Öffentliches Beschaffungswesen – Interkantonale Vereinbarung
 
 122.91.2
 
-4
-
 Das Interkantonale Organ arbeitet mit den Konferenzen der
 Vorsteherinnen und Vorsteher der betroffenen kantonalen Direktionen und
 mit dem Bund zusammen.
+
+4
 
 Art. 5
 
@@ -136,21 +140,19 @@ Art. 5bis
 
 Abgrenzung
 
-1
-
 Es wird zwischen einem Staatsvertragsbereich und einem von
 Staatsverträgen nicht erfassten Bereich unterschieden.
-2 Im Staatsvertragsbereich werden die Verpflichtungen aus den
+2 Im Staatsvertragsbereich
+werden die Verpflichtungen aus den
 internationalen Verträgen ins kantonale Recht umgesetzt.
 3 Im
 von Staatsverträgen nicht erfassten Bereich werden die
 innerstaatlichen Bestimmungen der Kantone harmonisiert.
+1
+
 Art. 6
-
 Auftragsarten
-
 1 Im Staatsvertragsbereich findet diese Vereinbarung Anwendung auf die in
-
 den Staatsverträgen definierten Aufträge, insbesondere auf:
 a) Bauaufträge über die Durchführung von Hoch- und Tiefbauarbeiten;
 b) Lieferaufträge über die Beschaffung beweglicher Güter, namentlich
@@ -158,12 +160,12 @@ durch Kauf, Leasing, Miete, Pacht oder Mietkauf;
 c) Dienstleistungsaufträge.
 2 ...
 3 Im von Staatsverträgen nicht erfassten Bereich findet diese Vereinbarung
+
 Anwendung auf alle Arten von öffentlichen Aufträgen.
+
 Art. 7
 
 Schwellenwerte
-
-1
 
 Die Schwellenwerte im Staatsvertragsbereich sind im Anhang 1
 aufgeführt.
@@ -173,6 +175,8 @@ im Anhang 2 aufgeführt.
 berücksichtigt.
 2 Werden für die Realisierung eines Bauwerkes mehrere Bauaufträge
 vergeben, so ist im Staatsvertragsbereich der Gesamtwert der Hoch- und
+1
+
 3
 
 Öffentliches Beschaffungswesen – Interkantonale Vereinbarung
@@ -206,7 +210,12 @@ den Sektoren Wasser-, Energie- und Verkehrsversorgung sowie
 Telekommunikation. Sie unterstehen dieser Vereinbarung nur für
 Aufträge, die sie zur Durchführung ihrer in der Schweiz ausgeübten
 Tätigkeit in diesen Bereichen vergeben;
-d) weitere Auftraggeberinnen und Auftraggeber gemäss den
+d) weitere
+Auftraggeberinnen
+und
+Auftraggeber
+gemäss
+den
 entsprechenden Staatsverträgen.
 2 Im von Staatsverträgen nicht erfassten Bereich unterstehen dieser
 Vereinbarung überdies:
@@ -230,12 +239,10 @@ des Auftraggebers oder am Ort des Schwergewichtes der Tätigkeit.
 
 Öffentliches Beschaffungswesen – Interkantonale Vereinbarung
 
-Art. 9
-
 122.91.2
 
+Art. 9
 Anbieterin und Anbieter; Gegenrecht
-
 Diese Vereinbarung ist anwendbar auf Angebote von Anbieterinnen und
 Anbietern, die ihren Sitz oder Wohnsitz haben:
 a) in einem beteiligten Kanton;
@@ -270,7 +277,9 @@ würden.
 4. ABSCHNITT
 Verfahren
 Art. 11
+
 Allgemeine Grundsätze
+
 Bei der Vergabe von Aufträgen werden folgende Grundsätze eingehalten:
 a) Nichtdiskriminierung und Gleichbehandlung der Anbieterinnen und
 Anbieter;
@@ -278,27 +287,23 @@ Anbieter;
 
 Öffentliches Beschaffungswesen – Interkantonale Vereinbarung
 
-b)
-c)
-d)
-e)
+122.91.2
 
-wirksamer Wettbewerb;
-Verzicht auf Abgebotsrunden;
-Beachtung der Ausstandsregeln;
-Beachtung
+b) wirksamer Wettbewerb;
+c) Verzicht auf Abgebotsrunden;
+d) Beachtung der Ausstandsregeln;
+e) Beachtung
 der
 Arbeitsschutzbestimmungen
 Arbeitsbedingungen;
-f) Gleichbehandlung von Frau und Mann;
-g) Vertraulichkeit von Informationen.
-Art. 12
-
-122.91.2
 
 und
 
 der
+
+f) Gleichbehandlung von Frau und Mann;
+g) Vertraulichkeit von Informationen.
+Art. 12
 
 Verfahrensarten
 
@@ -339,9 +344,7 @@ Vereinbarung verstossen.
 122.91.2
 
 Art. 12bis Wahl des Verfahrens
-1 Aufträge
-
-im Staatsvertragsbereich können wahlweise im offenen oder
+1 Aufträge im Staatsvertragsbereich können wahlweise im offenen oder
 selektiven Verfahren vergeben werden. In besonderen Fällen gemäss den
 internationalen Verträgen können sie im freihändigen Verfahren vergeben
 werden.
@@ -375,19 +378,22 @@ f) geeignete Zuschlagskriterien, die den Zuschlag an das wirtschaftlich
 günstigste Angebot gewährleisten;
 g) den Zuschlag durch Verfügung;
 h) die Mitteilung und kurze Begründung des Zuschlages;
-i) die Beschränkung von Abbruch und Wiederholung des
+i) die Beschränkung von Abbruch und Wiederholung
 Vergabeverfahrens auf wichtige Gründe;
+
+des
+
 j) die Archivierung.
 Art. 14
 
 Vertragsschluss
 
-1
-
 Der Vertrag mit der Anbieterin oder dem Anbieter darf nach dem
 Zuschlag nach Ablauf der Beschwerdefrist abgeschlossen werden, es sei
 denn, die Beschwerdeinstanz habe der Beschwerde aufschiebende Wirkung
 erteilt.
+1
+
 7
 
 Öffentliches Beschaffungswesen – Interkantonale Vereinbarung
@@ -410,6 +416,7 @@ Beschwerderecht und Frist
 Beschwerde an eine unabhängige kantonale Instanz zulässig. Diese
 entscheidet endgültig.
 1bis Als durch Beschwerde selbständig anfechtbare Verfügungen gelten:
+
 a) die Ausschreibung des Auftrags;
 b) der Entscheid über Aufnahme einer Anbieterin oder eines Anbieters in
 eine ständige Liste gemäss Artikel 13 Bst. e;
@@ -422,17 +429,23 @@ Vergabeverfahrens.
 Eröffnung der Verfügungen einzureichen.
 2bis Es gelten keine Gerichtsferien.
 3 Fehlen kantonale Ausführungsbestimmungen, ist das Bundesgericht für
+
 Beschwerden, welche die Anwendung dieser Vereinbarung betreffen,
 zuständig.
+
 Art. 16
+
 Beschwerdegründe
+
 1 Mit der Beschwerde können gerügt werden:
+
 a) Rechtsverletzungen, einschliesslich Überschreitung oder Missbrauch
 des Ermessens;
 b) unrichtige oder unvollständige Feststellung des rechtserheblichen
 Sachverhaltes.
 2 Unangemessenheit kann nicht geltend gemacht werden.
 3 Fehlen kantonale Ausführungsbestimmungen, können die Bestimmungen
+
 dieser Vereinbarung direkt geltend gemacht werden.
 
 8
@@ -477,8 +490,11 @@ rechtswidrig ist.
 6. ABSCHNITT
 Überwachung
 Art. 19
+
 Kontrolle und Sanktionen
+
 1 Die Kantone überwachen die Einhaltung der Vergabebestimmungen vor
+
 und nach dem Zuschlag durch die Auftraggeberinnen oder Auftraggeber
 und die Anbieterinnen und Anbieter.
 2
@@ -494,13 +510,17 @@ Vergabebestimmungen vor.
 7. ABSCHNITT
 Schlussbestimmungen
 Art. 20
+
 Beitritt und Austritt
-1 Jeder Kanton kann der Vereinbarung beitreten, indem er seine
+
+Jeder Kanton kann der Vereinbarung beitreten, indem er seine
 Beitrittserklärung dem Interkantonalen Organ übergibt, das sie dem Bund
 mitteilt.
 2 Der Austritt kann auf das Ende eines Kalenderjahres erfolgen. Er ist
 6 Monate im voraus dem Interkantonalen Organ anzuzeigen, das den
 Austritt dem Bund mitteilt.
+1
+
 Art. 21
 
 Inkrafttreten
@@ -511,9 +531,12 @@ Veröffentlichung in der Amtlichen Sammlung der Bundesgesetze und für
 weitere Mitglieder mit der Veröffentlichung ihres Beitrittes im gleichen
 Organ in Kraft.
 2 Gleiches gilt für Ergänzungen und Änderungen der Vereinbarung.
-3 Im Verhältnis zu den Kantonen, welche die vorliegend geänderten
+
+Im Verhältnis zu den Kantonen, welche die vorliegend geänderten
 Bestimmungen vom 15. März 2001 nicht übernommen haben, gilt weiterhin
 die unveränderte Vereinbarung vom 25. November 1994.
+3
+
 Art. 22
 Übergangsrecht
 1 Die Vereinbarung gilt für die Vergabe von Aufträgen, die nach dem
@@ -532,23 +555,21 @@ Inkrafttreten für den Kanton Freiburg: 28.1.2003
 
 10
 
-Öffentliches Beschaffungswesen – Interkantonale Vereinbarung
-
 122.91.2
 
-Anhang 1
+Öffentliches Beschaffungswesen – Interkantonale Vereinbarung
+
+ANHANG 1
 Schwellenwerte im Staatsvertragsbereich
 a) Government Procurement Agreement GPA
-(WTO-Übereinkommen über das öffentliche Beschaffungswesen)
-Auftraggeberin oder
-Auftraggeber
-
+(WTO-Übereinkommen über das öffentliche
+Beschaffungswesen):
+Auftraggeberin
+oder Auftraggeber
 Kantone
-Behörden und
-öffentliche
-Unternehmen in den
-Sektoren Wasser,
-Energie, Verkehr und
+Behörden und öffentliche
+Unternehmen in den Sektoren
+Wasser, Energie, Verkehr und
 Telekommunikation
 
 Auftragswert CHF
@@ -560,37 +581,33 @@ Lieferungen
 
 Dienstleistungen
 
-9 575 000
-(5 000 000)
-9 575 000
-(5 000 000)
-
-383 000
-(200 000)
-766 000
-(400 000)
-
-383 000
-(200 000)
-766 000
-(400 000)
+8 700 000
+350 000 350 000
+(5 000 000) (200 000) (200 000)
+8 700 000
+700 000 700 000
+(5 000 000) (400 000) (400 000)
 
 b) Gemäss Bilateralem Abkommen zwischen der Europäischen
 Gemeinschaft und der Schweizerischen Eidgenossenschaft sind
 auch folgende Auftraggeberinnen und Auftraggeber dem
 Staatsvertragsbereich unterstellt:
-Auftraggeberin oder
-Auftraggeber
-
+Auftraggeberin
+oder Auftraggeber
 Gemeinden
-Private Unternehmen
-mit ausschliesslichen
-oder besonderen
-Rechten in den
-Sektoren Wasser,
-Energie und Verkehr
-(inkl. Drahtseilbahnen und
-Skiliftanlagen)
+Private Unternehmen mit
+ausschliesslichen oder
+besonderen Rechten in den
+Sektoren Wasser, Energie und
+Verkehr (inkl. Drahtseilbahnen
+und Skiliftanlagen)
+Öffentliche sowie aufgrund
+eines besonderen oder
+ausschliesslichen Rechts tätige
+private Unternehmen im
+Bereich des Schienenverkehrs
+und im Bereich der Gas- und
+Wärmeversorgung
 
 Auftragswert CHF
 (Auftragswert EURO)
@@ -601,57 +618,45 @@ Lieferungen
 
 Dienstleistungen
 
-9 575 000
-(6 000 000)
-9 575 000
-(6 000 000)
+8 700 000
+350 000 350 000
+(6 000 000) (240 000) (240 000)
+8 700 000
+700 000 700 000
+(6 000 000) (480 000) (480 000)
 
-383 000
-(240 000)
-766 000
-(480 000)
-
-383 000
-(240 000)
-766 000
-(480 000)
+8 000 000
+640 000 640 000
+(5 000 000) (400 000) (400 000)
 
 11
 
 122.91.2
 
 Öffentliches Beschaffungswesen – Interkantonale Vereinbarung
-
-Auftraggeberin oder
-Auftraggeber
-
 Auftragswert CHF
 (Auftragswert EURO)
 
-Öffentliche sowie
-aufgrund eines
-besonderen oder
-ausschliesslichen
-Rechts tätige private
-Unternehmen im
-Bereich der
-Telekommunikation
+Auftraggeberin
+oder Auftraggeber
 
 Bauarbeiten
 (Gesamtwert)
+
+Öffentliche sowie aufgrund
+eines besonderen oder
+ausschliesslichen Rechts tätige
+private Unternehmen im
+Bereich der
+Telekommunikation
 
 Lieferungen
 
 Dienstleistungen
 
 8 000 000
-(5 000 000)
-
-960 000
-(600 000)
-
-960 000
-(600 000)
+960 000 960 000
+(5 000 000) (600 000) (600 000)
 
 Anhang 2
 Schwellenwerte und Verfahren im von Staatsverträgen
@@ -705,143 +710,277 @@ unter
 ab
 500 000
 
-Annex 4
-Die folgenden Dienstleistungen, die in der sektoriellen Klassifizierungsliste
-(MTN.GNS/W/120) erwähnt sind, sind unterstellt.
-
 12
 
 Öffentliches Beschaffungswesen – Interkantonale Vereinbarung
 
 122.91.2
 
-CPC-Referenz-Nr.
-(Zentrale Produkteklassifikation)
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+25.11.1994
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+19.07.2002
+17.07.2015
 
-Instandhaltung und Reparatur
-Landverkehr, einschl. Geldtransport und
-Kurierdienste, ohne Postverkehr
-Fracht- und Personenbeförderung im Flugverkehr,
-ohne Postverkehr
-Postbeförderung im Landverkehr sowie
-Luftpostbeförderung (ohne Eisenbahnverkehr)
-Fernmeldewesen
-Finanzielle Dienstleistungen
-a) Versicherungsdienstleistungen
-b) Bankendienstleistungen und
-Wertpapiergeschäfte **
+Berührtes Element
+Erlass
+Art.1
+Abschnitts 2
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Art. 5bis
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Abschnitts 4
+Art. 12
+Art. 12bis
+Art. 13
+Art. 15
+Art. 21
+Anhang 1
+Anhang 2
+Art.1
+Anhang 1
 
-6112, 6122, 633,
-886
-712 (ausser 71235),
-7512, 87304
-73 (ausser 7321)
-71235,7321
-752 * (ausser 7524,
-7525, 7526)
-ex 81
-812, 814
+Änderungstyp
+Grunderlass
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 
-Datenverarbeitung und verbundene Tätigkeiten
-84
-Buchführung, -haltung und -prüfung
-862
-Markt- und Meinungsforschung
-864
-Unternehmensberatung und verbundene
-865, 866 ***
-Tätigkeiten
-Architektur, technische Beratung und Planung;
-integrierte technische Leistungen; Stadt- und
-Landschaftsplanung; zugehörige wissenschaftliche
-und technische Beratung; technische Versuche und
-Analysen
-Werbung
-871
-Gebäudereinigung und Hausverwaltung
-874, 82201–82206
-Verlegen und Drucken gegen Vergütung oder auf 88442
-vertraglicher Grundlage
-Abfall- und Abwasserbeseitigung; sanitäre und
-94
-ähnliche Dienstleistungen
-* Ohne Fernsprechdienstleistungen, Telex, beweglichen Telefondienst,
-Funkrufdienst und Satellitenkommunikation.
+Inkrafttreten
+21.05.1996
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+01.07.2010
+
+Quelle (ASF seit 2002)
+BL/AGS 1995 f 425 / d 428
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+AGS 2001 d 528
+AGS 2001 d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+2002/29
+2015_077
+
+Beschluss
+25.11.1994
+15.03.2001
+19.07.2002
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+
+Inkrafttreten
+21.05.1996
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+
+Quelle (ASF seit 2002)
+BL/AGS 1995 f 425 / d 428
+BL/AGS 2001 f 520/ d 528
+2002/29
+BL/AGS 2001 f 520/ d 528
+AGS 2001 d 528
+AGS 2001 d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art.1
+Art.1
+Abschnitts 2
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Art. 5bis
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Abschnitts 4
+Art. 12
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 13
 
 Öffentliches Beschaffungswesen – Interkantonale Vereinbarung
+Berührtes Element
+Art. 12bis
+Art. 13
+Art. 15
+Art. 21
+Anhang 1
+Anhang 1
+Anhang 2
+
+Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+
+Beschluss
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+15.03.2001
+17.07.2015
+15.03.2001
+
+Inkrafttreten
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+28.01.2003
+01.07.2010
+28.01.2003
 
 122.91.2
 
-** Ohne Verträge über finanzielle Dienstleistungen im Zusammenhang mit
-Ausgabe, Verkauf, Ankauf oder Übertragung von Wertpapieren oder
-anderen Finanzinstrumenten sowie Dienstleistungen der Zentralbanken.
-
-*** Ohne Schiedsgerichts- und Schlichtungsleistungen.
-Anmerkungen zum Annex 4
-Dieses Übereinkommen ist nicht anwendbar auf:
-1. Dienstleistungsaufträge, die an eine Stelle vergeben werden, die
-ihrerseits Auftraggeber im Sinne von Annex 1, 2 oder 3 ist, aufgrund
-eines ausschliesslichen Rechts desselben, das ihr durch veröffentlichte
-Rechts- und Verwaltungsvorschriften übertragen wurde;
-2. Dienstleistungsaufträge, die ein Auftraggeber an ein mit ihm
-verbundenes Unternehmen vergibt oder die ein gemeinsames
-Unternehmen, das zur Ausübung seiner Tätigkeit nach Annex 3
-mehrere Auftraggeber gebildet hat, an einen dieser Auftraggeber oder
-an ein Unternehmen vergibt, das mit einem dieser Auftraggeber
-verbunden ist, sofern mindestens 80 % des in den letzten 3 Jahren
-erzielten durchschnittlichen Umsatzes des Unternehmens im
-Dienstleistungssektor aus der Erbringung dieser Dienstleistungen für
-die mit ihm verbundenen Unternehmen stammen. Werden die gleichen
-oder gleichartige Dienstleistungen von mehr als einem mit dem
-Auftraggeber verbundenen Unternehmen erbracht, ist der
-Gesamtumsatz zu berücksichtigen, der sich für diese Unternehmen aus
-der Erbringung von Dienstleistungen ergibt;
-3. Verträge mit beliebigen Finanzmodalitäten über Erwerb oder Miete von
-oder Rechte an Grundstücken oder vorhandenen Gebäuden oder
-anderem unbeweglichem Vermögen;
-4. Arbeitsverträge;
-5. Kauf, Entwicklung, Produktion oder Koproduktion von Programmen
-durch Rundfunk- oder Fernsehanstalten sowie die Ausstrahlung von
-Sendungen.
-
-Annex 5
-Baudienstleistungen *
-* Entspricht der im Vorentwurf zum Bundesgesetz über das öffentliche
-Beschaffungswesen verwendeten Terminologie des Bauauftrages (Fussnote,
-die in der im GATT hinterlegten Offerte nicht figuriert).
+Quelle (ASF seit 2002)
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+BL/AGS 2001 f 520/ d 528
+2015_077
+BL/AGS 2001 f 520/ d 528
 
 14
-
-Öffentliches Beschaffungswesen – Interkantonale Vereinbarung
-
-122.91.2
-
-1. Definition
-Bei einem Vertrag über Baudienstleistungen handelt es sich um einen
-Vertrag mit dem Ziel, mit welchen Mitteln auch immer, Hoch- oder
-Tiefbauarbeiten im Sinne von Ziffer 51 der zentralen
-Produkteklassifikation (CPC) zu verwirklichen.
-2. Liste von Ziffer 51 (CPC) betreffend die Baudienstleistungen
-Vorbereitung des Baugeländes und der Baustellen
-Bauarbeiten für Hochbauten
-Bauarbeiten für Tiefbauten
-Montage und Bau von Fertigbauten
-Arbeiten spezialisierter Bauunternehmen
-Einrichtungsarbeiten von Installationen
-Ausbauarbeiten und Endfertigung von Bauten
-Andere Dienstleistungen
-
-511
-512
-513
-514
-515
-516
-517
-518
-
-3. Schwellenwert: 5 000 000 SZR
-
-15
