@@ -4,8 +4,8 @@ sr: "172.081"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3632_3632_3632"
 title: "Ordonnance du 19 juin 1995 sur la traduction au sein de l'administration générale de la Confédération"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3632_3632_3632/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3632_3632_3632-20090101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3632_3632_3632/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3632_3632_3632-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ générale de la Confédération
 
 172.081
 
-du 19 juin 1995 (Etat le 1er janvier 2009)
+du 19 juin 1995 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 36 et 61, al. 1, de la loi du 19 septembre 1978 sur l’organisation de
@@ -233,16 +233,7 @@ traduction. Ces derniers fournissent une aide dans la mesure de leurs possibilit
 3 La section italienne des SLC est seule responsable de la publication des textes en
 
 langue italienne dans la Feuille fédérale et dans le Recueil officiel des lois fédérales.
-Art. 11
-
-Traduction en romanche
-
-1 Le Conseil fédéral émet des directives réglant les tâches de traduction en romanche
-
-qui incombent à la Confédération.
-2 La Chancellerie d’Etat du canton des Grisons collabore à la traduction en roman-
-
-che de textes et d’actes importants du droit fédéral.
+Art. 112
 Art. 12
 
 Révision des traductions
@@ -252,9 +243,9 @@ Révision des traductions
 tement ou confiées sur mandat de celui-ci à des traducteurs extérieurs.
 2 Les SLC révisent en règle générale les traductions des textes publiés en vertu de la
 
-loi du 21 mars 1986 sur les publications officielles2.
+loi du 21 mars 1986 sur les publications officielles3.
 
-Section 43
+Section 44
 
 Traduction en anglais
 
@@ -270,23 +261,26 @@ produits à l’extérieur de la Chancellerie fédérale.
 
 2
 3
+4
 
 4
 
+Abrogé par par le ch. II 2 de l'annexe à l'O du 4 juin 2010 sur les langues, avec effet au
+1er juillet 2010 (RO 2010 2653).
 [RO 1987 600. RO 2004 4929 art. 20]. Voir actuellement la loi du 18 juin 2004
 (RS 170.512).
 Introduite par le ch. 3 de l’annexe à l’O du 29 oct. 2008 sur l’organisation de la
-Chancellerie fédérale, en vigueur depuis le 1er janv. 2009 (RS 172.210.10).
+Chancellerie fédérale, en vigueur depuis le 1er janv. 2009 (RO 2008 5153).
 
 Traduction au sein de l’administration générale de la Confédération
 
 Section 5
 
-Terminologie4
+Terminologie5
 
 Art. 13
 
-…5
+…6
 
 172.081
 
@@ -297,7 +291,7 @@ l’administration fédérale TERMDAT.
 
 terminologiques.
 
-Section 66
+Section 67
 
 Coordination
 
@@ -333,9 +327,9 @@ cellerie fédérale et des départements, de l’Office fédéral du personnel e
 fédéral de l’informatique.
 3 Il est chargé notamment:
 
-4
 5
 6
+7
 
 a.
 
@@ -352,9 +346,9 @@ c.
 d’œuvrer pour qu’ils bénéficient de conditions de travail appropriées;
 
 Introduit par le ch. 3 de l’annexe à l’O du 29 oct. 2008 sur l’organisation de la
-Chancellerie fédérale, en vigueur depuis le 1er janv. 2009 (RS 172.210.10).
+Chancellerie fédérale, en vigueur depuis le 1er janv. 2009 (RO 2008 5153).
 Abrogé par le ch. 3 de l’annexe à l’O du 29 oct. 2008 sur l’organisation de la Chancellerie
-fédérale, avec effet au 1er janv. 2009 (RS 172.210.10).
+fédérale, avec effet au 1er janv. 2009 (RO 2008 5153).
 Anciennement Section 4.
 
 5
@@ -377,7 +371,7 @@ de favoriser l’échange de connaissances et d’informations entre traducteurs
 tions qui relèvent de l’activité du groupe de travail, la Chancellerie fédérale entend
 ce dernier.
 
-Section 77
+Section 78
 
 Dispositions finales
 
@@ -385,7 +379,7 @@ Art. 16
 
 Abrogation du droit en vigueur
 
-L’arrêté du Conseil fédéral du 15 janvier 19758 sur le service de traduction dans
+L’arrêté du Conseil fédéral du 15 janvier 19759 sur le service de traduction dans
 l’administration générale de la Confédération est abrogé.
 Art. 17
 
@@ -393,8 +387,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1995.
 
-7
 8
+9
 
 6
 
