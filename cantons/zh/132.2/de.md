@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "132.2"
 title: "Staatsbeitragsgesetz"
 lang: "de"
-version: "2009-08-17"
-source: "https://zh.odat.ch/cc/132.2-066.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/132.2-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22798"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -160,9 +160,7 @@ Der Regierungsrat kann, wenn die Beitragsvoraussetzungen nicht mehr erfüllt sin
 
 <sup>2</sup> Die Verjährung beginnt mit der Fälligkeit des Anspruchs oder der Entstehung des Rückforderungsanspruchs.
 
-###### § 16[^2] Rechtsmittel
-
-Entscheide über die Gewährung von Kostenanteilen sowie über den Widerruf und die Rückforderung von Staatsbeiträgen unterliegen der Beschwerde an das Verwaltungsgericht gemäss Verwaltungsrechtspflegegesetz[^9].
+###### § 16[^9]
 
 ###### § 17 Strafbestimmung
 
@@ -211,7 +209,8 @@ Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zei
 [^6]: Vgl. § 4 Abs. 3 der Staatsbeitragsverordnung vom 19. Dezember 1990 (LS 132.21).
 [^7]: Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153). In Kraft seit 17. August 2009 (OS 64, 389).
 [^8]: Eingefügt durch Finanzkontrollgesetz vom 30. Oktober 2000 (OS 56, 465). In Kraft seit 1. Juli 2001 (OS 56, 500).
-[^9]: LS 175.2.
+[^9]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^10]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 [^11]: Text siehe OS 51, 81.
 [^12]: In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^13]: LS 175.2.
