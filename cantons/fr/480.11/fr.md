@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "480.11"
 title: "Reglement über die kulturellen Angelegenheiten"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/27742/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/27743/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5946"
 format: "pdf"
 ---
@@ -39,6 +39,7 @@ ludothèques ou salles de spectacles d’importance régionale.
 Art. 3
 Création
 L’Etat exerce un rôle prioritaire en matière d’aide à la création.
+
 1
 
 Affaires culturelles – R
@@ -226,7 +227,12 @@ l’article 14 ;
 b) de subventionner des manifestations ou animations culturelles,
 conformément à l’article 16 al. 2 ;
 c) de contribuer au financement de manifestations culturelles qui revêtent
-un caractère extraordinaire ou qui sont organisées par l’Etat.
+un caractère extraordinaire ou qui sont organisées par l’Etat ;
+d) de contribuer en particulier à l’acquisition, à la rénovation ou au
+remplacement d’installations de salles de spectacles d’importance
+régionale sises à l’extérieur des communes de l’association Coriolis
+Infrastructures, dans les limites des contributions allouées par les
+maisons de jeu.
 Art. 16
 
 Ressources
@@ -245,11 +251,24 @@ Fonctionnement
 La Direction décide de l’utilisation du Fonds. L’attribution d’un montant
 supérieur à 50 000 francs relève du Conseil d’Etat.
 Art. 18
+
 Gestion
-Le Fonds est administré par une commission de gestion de cinq membres
+
+1 Le Fonds est administré par une commission de gestion de cinq membres
+
 nommés par le Conseil d’Etat. Le conseiller d’Etat-Directeur ou la
 conseillère d’Etat-Directrice et le trésorier d’Etat ou la trésorière d’Etat en
 font partie d’office.
+2 Le conseiller d’Etat-Directeur ou la conseillère d’Etat-Directrice en
+charge de la sécurité et de la justice est associé-e aux décisions relatives
+aux aides financées au moyen de la contribution des maisons de jeu.
+
+6
+
+Affaires culturelles – R
+
+480.11
+
 5. Commission des affaires culturelles
 Art. 19
 Composition
@@ -258,19 +277,9 @@ Commission), telle qu’elle est prévue à l’article 15 al. 2 LAC, respecte l
 diversité des identités culturelles régionales, favorisant ainsi la
 concertation et la coopération entre régions.
 Art. 20
-
 Fonctionnement
-
 1 Le secrétariat de la Commission est assuré par le Service.
-
-6
-
-Affaires culturelles – R
-
-480.11
-
 2 La Commission se réunit au moins deux fois par an et aussi souvent que
-
 son président ou sa présidente l’estime nécessaire. Elle doit être convoquée
 si trois de ses membres en font la demande.
 3 Elle ne peut prendre de décisions que si la majorité de ses membres est
@@ -300,10 +309,15 @@ Candidatures
 
 leur domicile légal depuis au moins trois ans dans le canton de Fribourg.
 
+7
+
+Affaires culturelles – R
+
+480.11
+
 2 La mise au concours de la bourse ainsi que les conditions et le délai de
 
 dépôt des dossiers sont annoncés dans la presse locale.
-
 Art. 23
 Genre d’œuvres
 1 La bourse est accordée à un projet de création littéraire dans l’un des
@@ -311,20 +325,15 @@ genres suivants : roman, conte, nouvelle, recueil de poésie, pièce de
 théâtre, livret d’opéra, scénario de film.
 2 Le choix du sujet est libre. La création ainsi que le projet doivent être
 écrits en français ou en allemand.
-
-7
-
-Affaires culturelles – R
-
-480.11
-
 Art. 24
 Désignation du ou de la bénéficiaire
-1 Le choix du ou de la bénéficiaire relève de la Direction, sur la
+Le choix du ou de la bénéficiaire relève de la Direction, sur la
 proposition de la Commission.
 2 La Direction peut exceptionnellement procéder par appel direct ou
 renoncer à attribuer une bourse d’encouragement. Elle peut également
 consulter des experts ou expertes.
+1
+
 Art. 25
 
 Edition de l’œuvre
@@ -332,7 +341,6 @@ Edition de l’œuvre
 1 La Direction peut accorder une aide à l’édition pour la création littéraire
 
 qui a été réalisée grâce à l’octroi d’une bourse d’encouragement.
-
 2 Il n’existe toutefois aucun droit à l’octroi d’une aide à l’édition.
 
 7. Prix culturel de l’Etat de Fribourg
@@ -355,13 +363,6 @@ Art. 27
 Fréquence et montant
 
 1 Le Prix est décerné en principe tous les deux ans.
-2 Il consiste en l’attribution d’un montant de 20 000 francs au maximum.
-
-Art. 28
-Autres contributions
-En plus du Prix, la Direction peut, sur la proposition de la Commission,
-contribuer au financement d’une publication ou d’une manifestation
-artistique consacrée au lauréat ou à la lauréate.
 
 8
 
@@ -369,10 +370,20 @@ Affaires culturelles – R
 
 480.11
 
+2 Il consiste en l’attribution d’un montant de 20 000 francs au maximum.
+
+Art. 28
+Autres contributions
+En plus du Prix, la Direction peut, sur la proposition de la Commission,
+contribuer au financement d’une publication ou d’une manifestation
+artistique consacrée au lauréat ou à la lauréate.
 8. Animation artistique des bâtiments
 Art. 29
+
 Principes
+
 1 Lorsque l’Etat fait construire un bâtiment ou fait procéder à des travaux
+
 de rénovation dont le montant est supérieur à 1 million de francs dans l’un
 de ses immeubles, il réserve au plus 1 % du coût des travaux à l’animation
 artistique.
@@ -401,17 +412,6 @@ plus des personnes mentionnées à l’article 30 al. 1, le jury est complété 
 trois professionnels du domaine des arts visuels.
 2 Les frais du concours sont compris dans le crédit réservé à l’animation
 artistique.
-Art. 32
-
-c) Décision
-
-1 La Direction décide du choix de l’animation artistique en adoptant ou
-
-non la recommandation du groupe de référence ou du jury.
-
-2 La décision relative au choix d’une animation artistique dont le coût est
-
-supérieur à 20 000 francs relève du Conseil d’Etat.
 
 9
 
@@ -419,6 +419,12 @@ Affaires culturelles – R
 
 480.11
 
+Art. 32
+c) Décision
+1 La Direction décide du choix de l’animation artistique en adoptant ou
+non la recommandation du groupe de référence ou du jury.
+2 La décision relative au choix d’une animation artistique dont le coût est
+supérieur à 20 000 francs relève du Conseil d’Etat.
 Art. 33
 
 Rôle des communes
@@ -444,7 +450,6 @@ b) Procédure
 1 La demande doit être adressée à la Direction, accompagnée d’un projet et
 
 d’un devis.
-
 2 L’article 31 est applicable par analogie.
 
 CHAPITRE III
@@ -456,5 +461,10 @@ culturelles (RELAC) (RSF 480.11) est abrogé.
 Art. 36
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 2008.
-
 10
+
+Affaires culturelles – R
+
+480.11
+
+11
