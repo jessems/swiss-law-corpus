@@ -3,18 +3,18 @@ jurisdiction: "ZH"
 number: "161"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/126658/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/126667/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22647"
 format: "pdf"
 ---
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
 Gesetz
-über die politischen Rechte
+über die politischen Rechte (GPR)23
 (vom 1. September 2003)1, 2
 Der Kantonsrat,
 nach Einsichtnahme in den Antrag des Regierungsrates vom 28. August
@@ -54,13 +54,13 @@ im betreffenden Gemeinwesen politischen Wohnsitz hat,
 von der Ausübung der politischen Rechte auf Bundesebene nicht
 ausgeschlossen ist.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 1
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 2 Der politische Wohnsitz bestimmt sich nach den Bestimmungen
 des Bundesgesetzes über die politischen Rechte10.
@@ -115,7 +115,7 @@ Stimmregister
 
 2
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -152,13 +152,13 @@ wahrgenommen werden.
 § 13.18 Bei der Wahl des Kantonsrates unterstützen die Kreis- Kreiswahlvorsteherschaft
 wahlvorsteherschaften die wahlleitende Behörde.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 3
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 Gemeindewahlbüro
 a. Im
@@ -212,7 +212,7 @@ von Aufgaben
 der Wahlleitung ganz oder teilweise einer politischen Gemeinde übertragen, die in ihrem Gebiet liegt oder in deren Gebiet sie liegen.21
 4
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -246,13 +246,13 @@ Verfügung gestellt. Sie sind verpflichtet, es bei allen Urnenwahlen und
 -abstimmungen auf der Ebene des Kantons und der Bezirke zu
 verwenden.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 5
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 3 Die Gemeinden sind berechtigt, das Programm auch für kommunale Wahlen und Abstimmungen einzusetzen. Kostenlos steht es ihnen
 zur Verfügung:21
@@ -289,7 +289,7 @@ die Aufgabenerfüllung sichergestellt ist. Für die Mitglieder des Grossen Gemei
 
 6
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -326,13 +326,13 @@ d. die Leiterin oder den Leiter der Finanzkontrolle gegenüber jedem
 Amt und jeder andern Anstellung auf der Ebene des Kantons oder
 eines Bezirks.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 7
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 3 Für Ersatzleute und Stellvertretungen gilt dieser Unvereinbarkeitsgrund nicht, ausgenommen für die Stellvertreterin oder den Stellvertreter der Ombudsperson.
 
@@ -376,7 +376,7 @@ Amt sie sich entschieden hat.
 
 8
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -411,13 +411,13 @@ dauer sechs Jahre, für die Mitglieder der übrigen Organe vier Jahre.18
 mit der Konstituierung des neu gewählten Organs, bei Organen mit
 einem Mitglied mit dem Amtsantritt.
 3 Die Amtsdauer endet mit dem Beginn der Amtsdauer des erneuerten Organs.
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 9
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 Konstituierung
 und Amtsantritt
@@ -470,7 +470,7 @@ wenn es die dienstlichen Verhältnisse zulassen.
 
 10
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -510,13 +510,13 @@ Gemeindeversammlung vorsieht:
 2. Gesundheitsbehörde (Mitglieder),
 3. Gemeindeammänner und Betreibungsbeamte,
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 11
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 c. durch die Gemeindeversammlung, sofern die Gemeindeordnung
 keine Urnenwahl vorsieht:
@@ -562,7 +562,7 @@ Wahlkreise
 
 12
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -603,13 +603,13 @@ ihr eingereicht werden können.
 2 Die Gemeindeordnung kann für kommunale Wahlen eine kürzere Frist vorsehen.
 3 Die Wahlvorschläge können eingesehen werden.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 13
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 b. Inhalt
 
@@ -659,7 +659,7 @@ b. die zunächst Vorgeschlagenen mit den definitiv Vorgeschlagenen
 2 Für die nicht besetzten Stellen wird ein Wahlgang mit einem leeren Wahlzettel durchgeführt.
 14
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -695,13 +695,13 @@ einen Sonntag zwischen dem Weihnachts- und dem Berchtoldstag.
 2 Die Wahl- und Abstimmungstage werden, soweit möglich, mit
 jenen des Bundes zusammengelegt.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 15
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 3
 
@@ -749,7 +749,7 @@ zustimmen.
 
 16
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -781,13 +781,13 @@ Abstimmungsempfehlung des Parlaments und die Abstimmungsempfehlung des Exekutivo
 2 In Gemeinden ohne Grossen Gemeinderat werden neben den
 Angaben gemäss Abs. 1 lit. a und c die wesentlichen Vor- und Nachteile der Vorlage sowie die Anträge des Gemeinderates und der Rechnungsprüfungskommission in den Beleuchtenden Bericht aufgenommen.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 17
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 3 Der Beleuchtende Bericht wird in der Regel von der Exekutive
 verfasst. Das Parlament kann dies seiner Geschäftsleitung übertragen
@@ -838,7 +838,7 @@ wird ein weitergehender Nachweis der Identität verlangt. Im Zweifelsfall entsch
 
 18
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -877,13 +877,13 @@ d.21 unter den massgebenden Stimmen bei Abstimmungen:
 e. unter den massgebenden Stimmen bei Wahlen: die Zahl der Stimmen, die jede kandidierende Person erhalten hat.
 21
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 19
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 b. Ungültige
 Wahl- und
@@ -930,7 +930,7 @@ Behörde zugestellt.
 
 20
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -968,13 +968,13 @@ Protokoll festgehalten, das von der Präsidentin oder dem Präsidenten
 und von der Sekretärin oder dem Sekretär der wahlleitenden Behörde
 unterzeichnet wird.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 21
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 F. Abschluss der Wahl oder Abstimmung
 Mitteilung
@@ -1021,7 +1021,7 @@ des 4. Abschnitts dieses Gesetzes.
 
 22
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -1079,13 +1079,13 @@ kreise und dort höchstens zweimal genannt sein.
 a. Inhalt
 2 Die vorgeschlagene Person muss schriftlich bestätigen, die Kandidatur anzunehmen.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 23
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 3 Jeder Wahlvorschlag muss eine Bezeichnung tragen, die nicht
 irreführend sein darf und die sich von der Bezeichnung der anderen
@@ -1132,7 +1132,7 @@ Angabe der Listennummern.
 
 24
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -1171,7 +1171,7 @@ Zahl der Zusatzstimmen jeder Liste,
 c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste
 (Parteistimmen).
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 25
 
@@ -1179,7 +1179,7 @@ c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste
 Sitzverteilung
 a. Zuständigkeit
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 § 101.21 1 Die Sitzverteilung erfolgt durch die Direktion.
 2 Ergeben sich bei der Oberzuteilung oder der Unterzuteilung
@@ -1210,8 +1210,8 @@ bezeichnet die Zahl der Sitze der betreffenden Listengruppe.
 3 Die Direktion legt den Kantons-Wahlschlüssel so fest, dass 180
 Sitze vergeben werden, wenn gemäss Abs. 2 vorgegangen wird.
 
-d. Unterzuteilung auf die
-Listen
+d. Unterzuteilung
+auf die Listen
 
 § 104.15 1 Die Parteistimmenzahl einer Liste wird durch den
 Wahlkreis-Divisor und den Listengruppen-Divisor geteilt und zur
@@ -1220,30 +1220,29 @@ Zahl der Sitze dieser Liste.
 2 Die Direktion legt für jeden Wahlkreis einen Wahlkreis-Divisor
 und für jede Listengruppe einen Listengruppen-Divisor so fest, dass
 bei einem Vorgehen nach Abs. 1
-a. jeder Wahlkreis die ihm vom Kantonsrat zugewiesene Zahl von
+a. jeder Wahlkreis die ihm vom Kantonsrat* zugewiesene Zahl von
 Sitzen erhält,
 b. jede Listengruppe die ihr gemäss Oberzuteilung zustehende Zahl
 von Sitzen erhält.
 
-e. Sitzverteilung
-innerhalb
-der Listen15
+*
 
-§ 105. 1 Die einer Liste zugewiesenen Sitze werden nach
-Massgabe der Kandidatenstimmen auf die kandidierenden Personen
-verteilt. Bei gleicher Stimmenzahl erhält die auf der Liste zuerst genannte Person den Sitz.
+Heute: Direktion der Justiz und des Innern, § 88 Abs. 3.
 
 26
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
+§ 105. 1 Die einer Liste zugewiesenen Sitze werden nach Mass- e. Sitzverteilung
+gabe der Kandidatenstimmen auf die kandidierenden Personen ver- innerhalb 15
+teilt. Bei gleicher Stimmenzahl erhält die auf der Liste zuerst genannte der Listen
+Person den Sitz.
 2 Die nicht gewählten Personen sind Ersatzleute in der Reihenfolge
 der erzielten Kandidatenstimmen.
 3 Werden einer Liste mehr Sitze zugeteilt, als sie kandidierende
 Personen enthält, gelten die Regeln über die Bezeichnung einer Ersatzperson und über die Nachwahl.
-
 § 106.21 Die Direktion teilt den Gewählten die Wahl mit und ver- Abschluss
 öffentlicht die Wahlergebnisse (§ 81).
 a. Mitteilung
@@ -1273,14 +1272,13 @@ ihrer Vereidigung.
 § 110. 1 Für die Wahl der Zürcher Mitglieder des Nationalrates Nationalrat
 sind die Wahlvorschläge bis spätestens am elften Donnerstag vor dem
 Wahltag (73. Tag) der Direktion einzureichen.
-
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 27
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 2 Die Listennummern werden gemäss § 92 verteilt, wobei bei der
 Vertretung der Listen im Rat und bei der Vertretungsstärke nur die
@@ -1336,7 +1334,7 @@ Bestätigungswahl
 der Amtsdauer, welche Pfarrerinnen und Pfarrer sie den Stimmberechtigten zur Bestätigung vorschlagen will.21
 28
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -1352,7 +1350,7 @@ hingewiesen.
 Urne an, wenn
 Urne
 a. sie beschlossen hat, den Stimmberechtigten die Nichtbestätigung
-von Pfarrerinnen und Pfarrern zu beantragen;
+von Pfarrerinnen und Pfarrern zu beantragen,
 b. Stimmberechtigte ein Begehren gemäss § 117 Abs. 3 gestellt haben,
 oder
 c. die Kirchenordnung zwingend die Bestätigungswahl an der Urne
@@ -1377,14 +1375,14 @@ und Form
 allen Teilen konkret formulierter Beschlussentwurf in seiner endgültigen, vollziehbaren Form.
 3 Eine Initiative in der Form der allgemeinen Anregung umschreibt
 das Begehren, ohne den Konkretisierungsgrad gemäss Abs. 2 zu erreichen.
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 29
 
 161
 Gültigkeit
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 § 121. 1 Die Gültigkeit von Initiativen richtet sich nach Art. 28
 Abs. 1 KV5.21
@@ -1433,7 +1431,7 @@ Initiative sowie die Namen der Mitglieder des Initiativkomitees im
 Amtsblatt.
 30
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -1470,13 +1468,13 @@ Bereinigung des Initiativtextes beschliessen, sofern die Mehrheit der
 Mitglieder des Initiativkomitees den Änderungen zustimmt.
 2 Der bereinigte Text wird dem Initiativkomitee zugestellt und veröffentlicht.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 31
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 B. Behandlung von Volksinitiativen in der Form
 des ausgearbeiteten Entwurfs20
@@ -1514,7 +1512,7 @@ Fällen.
 
 32
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -1554,13 +1552,13 @@ dem Referendum.
 und einen Gegenvorschlag, findet eine Volksabstimmung über die beiden Vorlagen statt. Im Beleuchtenden Bericht wird ausgeführt, dass
 der Kantonsrat den Gegenvorschlag vorziehe.
 4 Der Kantonsrat beschliesst innert der in der Verordnung bezeichneten Frist.
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 33
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 Volksabstimmung
 
@@ -1608,7 +1606,7 @@ zurückziehen.
 
 34
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -1647,13 +1645,13 @@ Entscheid des
 a. bei Initiativen in der Form des ausgearbeiteten Entwurfs: Zustim- Kantonsrates
 mung oder Ablehnung der Initiative,
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 35
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 b. bei Initiativen in der Form der allgemeinen Anregung: Ablehnung
 der Initiative oder Zustimmung oder Ablehnung der vom Regierungsrat beantragten Umsetzungsvorlage.
@@ -1699,7 +1697,7 @@ Vertreter.
 
 36
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
@@ -1738,13 +1736,13 @@ zusammengezählt.
 3 Für die Gültigkeit eines Referendums mit Gegenvorschlag gelten
 im Übrigen die Bestimmungen über Volksinitiativen sinngemäss.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 37
 
 161
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 d. Stellungnahme
 
@@ -1790,62 +1788,18 @@ Anwendbares
 Recht
 
 § 146. 1 Der Schutz der politischen Rechte des kantonalen und
-kommunalen Rechts richtet sich nach den nachfolgenden Bestimmungen, ergänzend nach dem Verwaltungsrechtspflegegesetz7.
+kommunalen Rechts richtet sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 19597.23
 2 Der Schutz der politischen Rechte des Bundes richtet sich nach
 Bundesrecht.
 38
 
-Gesetz über die politischen Rechte
+Gesetz über die politischen Rechte (GPR)
 
 161
 
-§ 147. 1 Mit Stimmrechtsrekurs kann die Verletzung der politi- Stimmrechtsschen Rechte oder von Vorschriften über ihre Ausübung gerügt werden. rekurs
-2 Anfechtbar sind alle Handlungen und Unterlassungen von staat- a. Rekursgründe, Anfechlichen Organen.
-tungsobjekt
-§ 148. Zum Rekurs berechtigt sind
-b. Legitimation
-a. die Stimmberechtigten des betreffenden Wahl- oder Abstimmungskreises und die Kandidierenden,
-b. Organisationen zur Wahrung ihrer eigenen Interessen oder, im
-Rahmen ihrer Zweckbestimmung, der Rechte ihrer Mitglieder,
-c. betroffene Gemeindebehörden.
-§ 149.18 1 Bei Wahlen und Abstimmungen in der Gemeinde bezie- c. Rechtsmittelhungsweise der Kirchgemeinde ist der Bezirksrat beziehungsweise die zug
-nach der Kirchenordnung zuständige Stelle erste Rekursinstanz.
-2 Bei Wahlen und Abstimmungen im Bezirk und im Kanton entscheidet
-a. der Kantonsrat gestützt auf einen Bericht und Antrag des Regierungsrates, wenn es um die Wahl des Kantonsrates geht,
-b. der Regierungsrat in den übrigen Fällen.
-§ 150. 1 Die Rekursfrist beträgt fünf Tage.
-d. Frist
-2 Der Fristenlauf beginnt am Tag nach der schriftlichen Mitteilung
-der Anordnung, ohne solche am Tag nach ihrer amtlichen Veröffentlichung und ohne solche am Tag nach der Kenntnisnahme der angefochtenen Handlung oder Unterlassung.
-3 Der Fristenlauf beginnt in jedem Fall spätestens am Tag nach der
-Veröffentlichung des Ergebnisses einer Wahl oder Abstimmung.
-§ 151. 1 Die Rekursinstanz trifft die erforderlichen Anordnungen. e. Anordnungen
-2 Bezieht sich der Rekurs auf eine Wahl oder Abstimmung und der Rekursinstanz
-wird er vor dem Wahl- oder Abstimmungstag eingereicht, kommt ihm
-aufschiebende Wirkung nur dann zu, wenn dies von der Rekursinstanz
-auf Antrag oder von Amtes wegen so angeordnet wird.
-3 Die Rekursinstanz kann Nachzählungen vornehmen oder vornehmen lassen.
-4 Die Wiederholung einer Wahl oder Abstimmung wird nur dann
-angeordnet, wenn Gründe dafür bestehen, dass die Unregelmässigkeit
-den Ausgang der Wahl oder Abstimmung mit einer gewissen Wahrscheinlichkeit beeinflusst hat.
-
-1. 4. 10 - 68
-
-39
-
-161
-
-Gesetz über die politischen Rechte
-
-f. Kosten
-
-§ 152. 1 Es werden keine Verfahrenskosten erhoben. Ausgenommen sind rechtsmissbräuchlich erhobene Rekurse.
-2 Die Entschädigung richtet sich nach den Vorschriften des Verwaltungsrechtspflegegesetzes7.
-
-Strafbestimmungen
-
+§§ 147–152.24
 § 153. Mit Busse bis zu 500 Franken wird bestraft,
-a. wer unbefugt eine Wahlurne oder ein verschlossenes Stimmkuvert
+Strafa. wer unbefugt eine Wahlurne oder ein verschlossenes Stimmkuvert bestimmungen
 öffnet,
 b. wer als Mitglied oder Hilfsperson des Wahlbüros vorsätzlich seine
 Pflichten verletzt,
@@ -1854,16 +1808,12 @@ d. wer den Anordnungen der verantwortlichen Organe des Wahlbüros zwecks Wahrung
 Abstimmungslokalitäten keine Folge leistet.
 
 VI. Teil: Übergangs- und Schlussbestimmungen
-Übergangsrecht
-
 § 154. 1 Dieses Gesetz gilt auch für hängige Verfahren.
+Übergangsrecht
 2 Soweit ein Organ oder eine Verwaltungsstelle mit einer Angelegenheit bereits befasst ist, bleibt ihre Zuständigkeit bestehen.
-
-Anpassung von
-Bezeichnungen
-
-§ 155. In folgenden Gesetzen wird der Ausdruck «Wahlgesetz»
-oder «Gesetz über die Wahlen und Abstimmungen» durch den Ausdruck «Gesetz über die politischen Rechte» ersetzt:
+§ 155. In folgenden Gesetzen wird der Ausdruck «Wahlgesetz» Anpassung von
+oder «Gesetz über die Wahlen und Abstimmungen» durch den Aus- Bezeichnungen
+druck «Gesetz über die politischen Rechte» ersetzt:
 a. Gemeindegesetz: §§ 41 Abs. 4, 60 Abs. 1,
 b. Verwaltungsrechtspflegegesetz: § 34 Abs. 4,
 c. Gesetz über die evangelisch-reformierte Landeskirche: §§ 15 Abs. 2
@@ -1873,21 +1823,20 @@ e. Gerichtsverfassungsgesetz: § 1,
 f. Gesetz über das Sozialversicherungsgericht: § 5 b Abs. 4,
 g. Planungs- und Baugesetz: § 334 Abs. 4,
 h. Gesetz über die Zürcher Kantonalbank: § 14 Abs. 3.
+§ 156. Mit Inkrafttreten dieses Gesetzes werden das Wahlgesetz Aufhebung bisvom 4. September 1983 und das Initiativgesetz vom 1. Juni 1969 auf- herigen Rechts
+gehoben.
 
-Aufhebung bisherigen Rechts
+1. 7. 10 - 69
 
-§ 156. Mit Inkrafttreten dieses Gesetzes werden das Wahlgesetz
-vom 4. September 1983 und das Initiativgesetz vom 1. Juni 1969 aufgehoben.
-
-40
-
-Gesetz über die politischen Rechte
+39
 
 161
-
-§ 157. Die nachfolgenden Erlasse werden wie folgt geändert:
 Anpassung
 anderer Erlasse
+
+Gesetz über die politischen Rechte (GPR)
+
+§ 157. Die nachfolgenden Erlasse werden wie folgt geändert:
 a. Das Gemeindegesetz vom 6. Juni 1926: . . .13
 b. Das Kantonsratsgesetz vom 5. April 1981: . . .13
 c. Das Gesetz betreffend die Organisation und Geschäftsordnung des
@@ -1922,15 +1871,13 @@ In Kraft seit 1. Januar 2005 (OS 59, 194). Vom Bund genehmigt am 5. Dezember 200
 2005 (OS 59, 194).
 2
 
-1. 4. 10 - 68
+40
 
-41
+Gesetz über die politischen Rechte (GPR)
 
 161
 
 16
-
-Gesetz über die politischen Rechte
 
 Fassung gemäss G vom 25. Oktober 2004 (OS 60, 68). In Kraft seit 1. April
 2005 (OS 60, 70).
@@ -1946,5 +1893,10 @@ Kraft seit 1. Januar 2010.
 Kraft seit 1. Januar 2010.
 22 Aufgehoben durch G vom 14. September 2009 (OS 64, 693; ABl 2008, 2069).
 In Kraft seit 1. Januar 2010.
+23 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
+24 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
+1. 7. 10 - 69
 
-42
+41
