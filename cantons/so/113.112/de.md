@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "113.112"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/80564/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/80568/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16302"
 format: "pdf"
 ---
@@ -12,75 +12,91 @@ format: "pdf"
 113.112
 Verordnung über die politischen Rechte
 (VpR)
-RRB vom 28. Oktober 1996 (Stand 1. August 2004)
+Vom 28. Oktober 1996 (Stand 1. Juli 2010)
 
 Der Regierungsrat des Kantons Solothurn
-1
-gestützt auf Artikel 79 Absatz 2 der Kantonsverfassung vom 8. Juni 1986 )
+gestützt auf Artikel 79 Absatz 2 der Kantonsverfassung vom 8. Juni 19861).
 beschliesst:
 
-Stimmfähigkeit und Stimmberechtigung
-§ 1.
+1. Stimmfähigkeit und Stimmberechtigung
+§ 1
 
 Erwerb der Stimmfähigkeit am Wahl- oder Abstimmungstag
 G§3
+1
 Brieflich oder vorzeitig abgegebene Stimmen werden nur gezählt, wenn
 die Stimmenden am Wahl- oder Abstimmungstag im Stimmregister eingetragen sind.
-§ 2.
+§ 2
 
 Ausschluss
 G§4
+1
 Der Ausschluss von der Stimmfähigkeit beginnt mit der Rechtskraft des
 Urteils.
-§ 3.
+§ 3
 
 Stimmberechtigung
 G§5
+1
 Wer zufällig und vorübergehend oder offensichtlich nur zu Wahl- und
 Stimmzwecken an einem Ort verweilt, ist nicht stimmberechtigt.
-§ 4.
+§ 4
 
 Sonderfälle
 G§5
 1
 Stimmberechtigung und Stimmrechtsdomizil werden nicht begründet
 durch:
-a) die Verbüssung einer Strafe in einer Strafanstalt;
-b) den Aufenthalt in einer Arbeits- oder Erziehungsanstalt;
-c) den Aufenthalt in einem Alters- oder Pflegeheim.
+a)
+die Verbüssung einer Strafe in einer Strafanstalt;
+b)
+den Aufenthalt in einer Arbeits- oder Erziehungsanstalt;
+c)
+den Aufenthalt in einem Alters- oder Pflegeheim.
 2
 Einen politischen Wohnsitz, der nicht dem zivilrechtlichen entspricht,
 können insbesondere haben:
-a) Bevormundete;
-b) Wochenaufenthalter, namentlich Studenten und Studentinnen;
+a)
+Bevormundete;
+b)
+Wochenaufenthalter, namentlich Studenten und Studentinnen;
+c)
+Verheiratete, die sich mit dem Einverständnis des Ehepartners oder
+der Ehepartnerin, auf richterliche Anordnung hin oder aufgrund unmittelbarer gesetzlicher Befugnis mit der Absicht dauernden Verbleibens ausserhalb des gemeinsamen Haushaltes aufhalten.
+1)
 
-________________
-1
+BGS 111.1
 
-)
-
-BGS 111.1.
+GS 93, 1205
 
 1
 
 113.112
-c) Verheiratete, die sich mit dem Einverständnis des Ehepartners oder der
-Ehepartnerin, auf richterliche Anordnung hin oder aufgrund unmittelbarer gesetzlicher Befugnis mit der Absicht dauernden Verbleibens ausserhalb des gemeinsamen Haushaltes aufhalten.
-
-Die Wählbarkeit
-§ 5.
+2. Die Wählbarkeit
+§ 5
 
 Wählbarkeitsvoraussetzungen
 G § 7 Abs. 2
+1
 Die besonderen Wählbarkeitsvoraussetzungen (Diplome, Fähigkeitszeugnisse) sind in der Gesetzgebung bzw. in den Gemeinde- oder Zweckverbandsreglementen festzulegen.
 
-Das Stimmregister
-§ 6.
+3. Das Stimmregister
+§ 6*
 
-Anlage
+Form
 G§9
-Das Stimmregister wird in Buch- oder Karteiform oder elektronisch geführt. Die Zahl der Stimmberechtigten ist im Register festzuhalten.
-§ 7.
+1
+Die Gemeinden führen das Stimmregister elektronisch.
+2
+Das Stimmregister für die Auslandschweizer und -schweizerinnen wird in
+einer zentralen Datenbank des Kantons geführt.
+3
+Der minimale Inhalt des Stimmregisters richtet sich nach dem Registerharmonisierungsgesetz des Bundes (Art. 6 RHG in Verbindung mit § 5 RegV).
+4
+Vor jedem Urnengang protokolliert der Stimmregisterführer oder die
+Stimmregisterführerin die Anzahl der Stimmberechtigten sowie die Anzahl
+der stimmberechtigten In- und Auslandschweizer und -schweizerinnen aufgeschlüsselt nach Männer und Frauen.
+§ 7
 
 Nachführung
 G§9
@@ -97,8 +113,8 @@ die das Schweizerbürgerrecht besitzen, das 18. Altersjahr vollenden oder
 wenn in der Gemeinde wohnende Ausländer und Ausländerinnen das
 Schweizerbürgerrecht erwerben.
 4
-Diese Meldungen haben auch an die Stimmregisterführer oder -führerinnen der Bürger- oder Kirchgemeinden zu erfolgen, wenn es sich um
-Ortsbürger oder -bürgerinnen beziehungsweise um Konfessionsangehörige handelt.
+Diese Meldungen haben auch an die Stimmregisterführer oder -führerinnen der Bürger- oder Kirchgemeinden zu erfolgen, wenn es sich um Ortsbürger oder -bürgerinnen beziehungsweise um Konfessionsangehörige
+handelt.
 5
 Die Gerichte haben Entmündigungen wegen Geisteskrankheit oder Geistesschwäche (Art. 369 ZGB) oder deren Aufhebungen nach Eintritt der
 Rechtskraft den Stimmregisterführern oder -führerinnen der zuständigen
@@ -110,142 +126,167 @@ Stimmrecht ausgeschlossen ist und aus der Gemeinde wegzieht, der zuständigen au
 2
 
 113.112
-§ 8.
+§ 8
 
 Berichtigung
 G§9
-Änderungen im Stimmregister sind als solche zu kennzeichnen und speziell
-zu vermerken.
-§ 9.
+1
+Änderungen im Stimmregister sind als solche zu kennzeichnen und speziell zu vermerken.
+§ 9
 
 Abklärung der Stimmberechtigung
 G § 10
 1
 Niemand darf in zwei gleichartigen Gemeinden zugleich im Stimmregister eingetragen sein.
 2
-Der Stimmregisterführer oder die Stimmregisterführerin hat die Stimmberechtigung nötigenfalls bei den Behörden der Heimatgemeinden, bei
-weiteren Wohngemeinden oder Behörden (Gerichte, Vormundschaftsbehörden usw.) abzuklären.
-§ 10.
+Der Stimmregisterführer oder die Stimmregisterführerin hat die Stimmberechtigung nötigenfalls bei den Behörden der Heimatgemeinden, bei weiteren Wohngemeinden oder Behörden (Gerichte, Vormundschaftsbehörden usw.) abzuklären.
+§ 10
 
 Rechtliches Gehör
 G § 10
-Einer Person, der die Aufnahme in das Stimmregister verweigert oder
-gegen deren Aufnahme in das Stimmregister Beschwerde geführt wird, ist
+1
+Einer Person, der die Aufnahme in das Stimmregister verweigert oder gegen deren Aufnahme in das Stimmregister Beschwerde geführt wird, ist
 das rechtliche Gehör zu gewähren.
-§ 11.
+§ 11
 
 Ausweise über die Stimmberechtigung
 G §§ 10 und 14
 1
 Als Ausweise nach § 10 des Gesetzes gelten:
-a) für den Beweis der Stimmfähigkeit oder des Ausschlusses von der
+a)
+für den Beweis der Stimmfähigkeit oder des Ausschlusses von der
 Stimmfähigkeit die Bescheinigungen der zuständigen Behörden;
-b) für den Beweis der Stimmberechtigung am Orte:
-1. in der Einwohnergemeinde: der Schriftenempfangsschein oder
-Wohnsitzausweis;
-2. in der Bürgergemeinde: ein Ausweis über das Bürgerrecht und über
-die erfolgte Anmeldung;
-3. in der Kirchgemeinde: der unter litera a genannte Ausweis und ein
-Ausweis über die Konfessionsangehörigkeit.
+b)
+für den Beweis der Stimmberechtigung am Orte:
+1.
+in der Einwohnergemeinde: der Schriftenempfangsschein
+oder Wohnsitzausweis;
+2.
+in der Bürgergemeinde: ein Ausweis über das Bürgerrecht und
+über die erfolgte Anmeldung;
+3.
+in der Kirchgemeinde: der unter litera a genannte Ausweis
+und ein Ausweis über die Konfessionsangehörigkeit.
 2
 Als Ausweis nach § 14 Absatz 2 des Gesetzes kann der Stimmrechtsausweis der bisherigen Wohngemeinde, auf welchem der Wegzug und die
-Nichtausübung des Wahl- und Stimmrechts amtlich bescheinigt wurde,
-vorgewiesen werden.
+Nichtausübung des Wahl- und Stimmrechts amtlich bescheinigt wurde, vorgewiesen werden.
 
-Die Wahlbüros
-§ 12.
+4. Die Wahlbüros
+§ 12
 
 Aufgaben
 G § 16
+1
 Den Wahlbüros stehen die gleichen Aufgaben zu bei Urnengängen von
 Zweckverbänden, welchen die Gemeinde angehört.
-§ 13.
 
-Einberufung
-G § 18
-Wer als Mitglied eines Wahlbüros bei der Ausübung seines Amtes verhindert ist, hat sich rechtzeitig vor Beginn des Urnenganges beim Präsidenten
 3
 
 113.112
+§ 13
+
+Einberufung
+G § 18
+1
+Wer als Mitglied eines Wahlbüros bei der Ausübung seines Amtes verhindert ist, hat sich rechtzeitig vor Beginn des Urnenganges beim Präsidenten
 oder bei der Präsidentin zu entschuldigen. Dieser oder diese hat Ersatzmitglieder beizuziehen.
 
-Das Wahllokal
-§ 14.
+5. Das Wahllokal
+§ 14
 
 Anforderungen
 G § 24
+1
 Das Wahllokal und der Arbeitsraum der Gemeindezentralwahlbüros soll
 sich in einem öffentlichen Gebäude (z. B. Schul- oder Gemeindehaus) befinden.
-§ 15.
+§ 15
 
-Gleichzeitige Benützung desselben Wahllokals durch verschiedene
-Wahlbüros G § 24
+Gleichzeitige Benützung desselben Wahllokals durch verschiedene Wahlbüros G § 24
+1
 Werden in der Einwohner- und in der Bürgergemeinde oder in einer
 Kirchgemeinde desselben Ortes Wahlen oder Abstimmungen gleichzeitig
 durchgeführt, ist die gemeinsame Benützung des Wahllokals oder der
 Wahlzelle gestattet. Die verschiedenen Wahlbüros sind jedoch deutlich zu
 kennzeichnen und in einer räumlichen Distanz voneinander einzurichten.
 
-Die Stimmrechtsausweise
-§ 16. Verlust G §§ 27 und 28
+6. Die Stimmrechtsausweise
+§ 16
+Verlust G §§ 27 und 28
+1
 Verlorene Stimmrechtsausweise werden gegen Gebühr ersetzt und verlieren ihre Gültigkeit. Der Ersatzausweis ist als solcher zu bezeichnen.
 
-Die Ansetzung der Wahl- und
+7. Die Ansetzung der Wahl- und
 Abstimmungstage und die Einberufung der
 Stimmberechtigten
-§ 17.
+§ 17
 
 Wahl des Vizepräsidenten oder der Vizepräsidentin
 G § 30
+1
 Der Gemeindevizepräsident oder die Gemeindevizepräsidentin darf nicht
 am selben Tag gewählt werden wie der Gemeinderat.
-§ 18.
+§ 18
 
-Publikation des Wahl- und Abstimmungstages und der Einberufung
-der Stimmberechtigten G § 32
+Publikation des Wahl- und Abstimmungstages und der Einberufung der Stimmberechtigten G § 32
+1
 Die Publikation des Wahl- und Abstimmungstages und der Einberufung
 der Stimmberechtigten erfolgt:
-a) durch den Regierungsrat im Amtsblatt;
-b) durch den Vorsteher oder die Vorsteherin des Oberamtes in Publikationsorganen, die sämtlichen Haushalten unentgeltlich zugestellt werden (Bezirksanzeiger), im Falle von Amtei- und Bezirksbeamtenwahlen
-zusätzlich auch im Amtsblatt.
+a)
+durch den Regierungsrat im Amtsblatt;
 
 4
 
 113.112
-c) durch den Gemeinderat wahlweise:
-in Publikationsorganen, die sämtlichen Haushalten zugestellt werden
-(Bezirksanzeiger);
-oder mit schriftlicher Einladung, die durch die Post an alle Stimmberechtigten zugestellt wird.
+b)
 
-Die Bereinigung und Veröffentlichung der
+c)
+
+durch den Vorsteher oder die Vorsteherin des Oberamtes in Publikationsorganen, die sämtlichen Haushalten unentgeltlich zugestellt
+werden (Bezirksanzeiger), im Falle von Amtei- und Bezirksbeamtenwahlen zusätzlich auch im Amtsblatt.
+durch den Gemeinderat wahlweise:
+1.
+in Publikationsorganen, die sämtlichen Haushalten zugestellt
+werden (Bezirksanzeiger);
+2.
+oder mit schriftlicher Einladung, die durch die Post an alle
+Stimmberechtigten zugestellt wird.
+
+8. Die Bereinigung und Veröffentlichung der
 Wahlvorschläge
-§ 19.
+§ 19
 
 Öffentliche Auflage beim Proporzwahlverfahren
 G § 47
 1
 Bei der Staatskanzlei, den Oberämtern und in den Gemeinden, welche
-hauptamtliches Personal besitzen, können die aufgelegten Wahlvorschläge während der ordentlichen Bürozeit eingesehen werden.
+hauptamtliches Personal besitzen, können die aufgelegten Wahlvorschläge
+während der ordentlichen Bürozeit eingesehen werden.
 2
 In den übrigen Gemeinden erfolgt die Auflage täglich während mindestens 2 Stunden. Ort und Zeit der Auflage sind entweder in der Gemeindeordnung festzulegen oder vor jeder Wahl öffentlich bekanntzugeben.
-§ 20.
+§ 20
 
 Besondere Abklärung durch die Eingabestelle
 G § 49
+1
 Enthält ein Wahlvorschlag Namen von Personen, die in einer anderen
 Amtei Wohnsitz haben, so hat die Eingabestelle beim zuständigen Oberamt abzuklären, ob die betreffenden Personen dort nicht bereits auf einem Wahlvorschlag aufgeführt sind.
-§ 21.
+§ 21
 
 Publikation der Listen und der Kandidatennamen
 G §§ 51 und 53
+1
 Die Listen und Kandidatennamen sind unverzüglich nach der Bereinigung
 wie folgt zu publizieren:
-a) bei den Nationalratswahlen: von der Staatskanzlei im Amtsblatt;
-b) bei den Kantonsratswahlen: von der Staatskanzlei im Amtsblatt;
-c) bei kantonalen Majorzwahlen im ersten und zweiten Wahlgang: von
-der Staatskanzlei im Amtsblatt;
-d) bei kommunalen Wahlen: von der Gemeindeverwaltung im Publikationsorgan der Gemeinde oder mit öffentlichem Anschlag.
-§ 22.
+a)
+bei den Nationalratswahlen: von der Staatskanzlei im Amtsblatt;
+b)
+bei den Kantonsratswahlen: von der Staatskanzlei im Amtsblatt;
+c)
+bei kantonalen Majorzwahlen im ersten und zweiten Wahlgang:
+von der Staatskanzlei im Amtsblatt;
+d)
+bei kommunalen Wahlen: von der Gemeindeverwaltung im Publikationsorgan der Gemeinde oder mit öffentlichem Anschlag.
+§ 22
 
 Mehrere Listen gleichen Namens
 G § 52
@@ -256,78 +297,67 @@ müssen.
 Soweit sich das unterscheidende Merkmal bei Unterlistenverbindungen
 nicht auf die regionale Abgrenzung der Listen bezieht, bezeichnet die
 Gruppierung einen Wahlvorschlag als Stammliste. Dieser werden die Zusatzstimmen auf ungenügend bezeichneten Wahlzetteln zugerechnet.
-
 5
 
 113.112
-Die Wahlzettel
-1
+9. Die Wahlzettel
+§ 23*
 
+Wahlzettel
+G § 54 ff.
 1
-
-§ 23. ) Der Wahlzettel enthält die Bezeichnung der Wahl und so viele
-leere Linien als Stellen zu besetzen sind.
+Der Wahlzettel enthält die Bezeichnung der Wahl und so viele leere Linien als Stellen zu besetzen sind.
 2
-Das Informationsblatt enthält die Kandidatenamen in alphabetischer
-Reihenfolge, die Bezeichnung der Partei oder Gruppe, welcher der Kandidat oder die Kandidatin angehört und gegebenenfalls den Vermerk 'bisher'.
+Das Informationsblatt enthält die Kandidatenamen in alphabetischer Reihenfolge, die Bezeichnung der Partei oder Gruppe, welcher der Kandidat
+oder die Kandidatin angehört und gegebenenfalls den Vermerk 'bisher'.
 
-Die Zustellkuverts
-§ 24.
+10. Die Zustellkuverts
+§ 24
 
 Bezug
 G § 59
-Die Gemeinden beziehen bei der Staatskanzlei mit rechtzeitiger Bestellung
-und gegen Entgelt Zustellkuverts.
+1
+Die Gemeinden beziehen bei der Staatskanzlei mit rechtzeitiger Bestellung und gegen Entgelt Zustellkuverts.
 
-Die Zustellung des Wahl- und Stimmaterials an
-die Stimmberechtigten
-§ 25.
+11. Die Zustellung des Wahl- und Stimmaterials
+an die Stimmberechtigten
+§ 25
 
 Amtliches Wahl- und Stimmaterial
 G § 60 ff.
 1
 Parteien und Stimmberechtigte können das amtliche Wahl- und Stimmmaterial für eidgenössische und kantonale Wahlen sowie für Amtei- und
-Bezirksbeamtenwahlen gegen Bezahlung direkt von der Staatskanzlei
-beziehen.
+Bezirksbeamtenwahlen gegen Bezahlung direkt von der Staatskanzlei beziehen.
 2
-Die Staatskanzlei liefert das amtliche Wahl- und Stimmaterial in der Regel nur in grösserer Anzahl. Sie kann einen Kostenvorschuss verlangen.
-2
+Die Staatskanzlei liefert das amtliche Wahl- und Stimmaterial in der Regel
+nur in grösserer Anzahl. Sie kann einen Kostenvorschuss verlangen.
+§ 26*
 
-§ 26. ) Wahlpropagandamaterial
+Wahlpropagandamaterial
 1. Form G § 63
+1
 Die Wahlpropagandaschrift darf höchstens das Format A5 aufweisen und
 50 Gramm wiegen. Sie ist in so vielen Exemplaren bei den Gemeindekanzleien einzureichen, als Stimmberechtigte zu bedienen sind.
-§ 27.
+§ 27
 
 2. Eingabefrist
 G § 65
-Die Eingabefrist gilt nur dann als eingehalten, wenn das Wahlpropagandamaterial fristgerecht bei der Gemeindekanzlei eingetroffen ist. Rechtzeitige Postübergabe genügt nicht.
-
-________________
 1
-
-)
-)
-
-2
+Die Eingabefrist gilt nur dann als eingehalten, wenn das Wahlpropagandamaterial fristgerecht bei der Gemeindekanzlei eingetroffen ist. Rechtzeitige Postübergabe genügt nicht.
 
 6
 
-§ 23 Fassung vom 6. April 2004.
-§ 26 Fassung vom 6. April 2004.
-
 113.112
-§ 28.
+§ 28
 
 Verantwortung für die rechtzeitige Zustellung
 G § 66
-Der Gemeindepräsident oder die -präsidentin ist verantwortlich dafür, dass
-das amtliche Wahl- und Stimmaterial und das der Gemeinde fristgemäss
-zum Versand übermittelte Wahlpropagandamaterial rechtzeitig zugestellt
-wird.
+1
+Der Gemeindepräsident oder die -präsidentin ist verantwortlich dafür,
+dass das amtliche Wahl- und Stimmaterial und das der Gemeinde fristgemäss zum Versand übermittelte Wahlpropagandamaterial rechtzeitig zugestellt wird.
 
-Stille Wahlen
-§ 29.
+12. Stille Wahlen
+§ 29
 
 Besondere Vorschläge für Ersatzmitglieder bei den Proporzwahlen
 G § 67
@@ -340,121 +370,145 @@ Im Unterlassungsfall sind die Parteien von der Eingabestelle anzuhalten,
 Ergänzungswahlvorschläge einzureichen.
 3
 Die Kandidaten oder Kandidatinnen für die Ersatzmitgliedschaft sind in
-der Reihenfolge anzuführen, in der sie nachrücken und im Ersatzfall amten sollen.
+der Reihenfolge anzuführen, in der sie nachrücken und im Ersatzfall amten
+sollen.
 4
 Kommt die stille Wahl nicht zustande, so nehmen die für die Ersatzmitgliedschaft bezeichneten Personen die Stellung ordentlicher Kandidaten
 und Kandidatinnen ein.
-§ 30.
+§ 30
 
 Publikation
 G §§ 68 und 71
-Die Feststellung zustandegekommener stiller Wahlen, die Bezeichnung der
-Listen und die Namen der Gewählten sind nach § 21 zu publizieren.
+1
+Die Feststellung zustandegekommener stiller Wahlen, die Bezeichnung
+der Listen und die Namen der Gewählten sind nach § 21 zu publizieren.
 
-Die briefliche Stimmabgabe
-§ 31.
+13. Die briefliche Stimmabgabe
+§ 31
 
 Ordentliches Verfahren, Anforderung des Wahl- oder Stimmaterials
 G § 72
+1
 Das Wahl- und Stimmaterial wird unentgeltlich abgegeben oder zugestellt.
-§ 32.
+§ 32
 
 Nicht unterschriebene Stimmrechtsausweise
 G § 84
-Zustellkuverts mit nicht unterschriebenem Stimmrechtsausweis werden als
-«nicht gestimmt» oder «nicht gewählt» gewertet.
-§ 33.
+1
+Zustellkuverts mit nicht unterschriebenem Stimmrechtsausweis werden
+als «nicht gestimmt» oder «nicht gewählt» gewertet.
+
+7
+
+113.112
+§ 33
 
 Kranke und Invalide
 G § 85
 1
 Kranke oder Invalide, die nicht in der Lage sind, die Vorbereitungen für
-die briefliche Stimmabgabe selbst zu treffen, haben eine stimmfähige
-Vertrauensperson damit zu beauftragen. Die Vertrauensperson hat nach
-ihrer Anweisung und in ihrer Gegenwart den von ihnen bezeichneten und
-von ihnen gewünschten Wahl- oder Stimmzettel auszufüllen.
-7
-
-113.112
+die briefliche Stimmabgabe selbst zu treffen, haben eine stimmfähige Vertrauensperson damit zu beauftragen. Die Vertrauensperson hat nach ihrer
+Anweisung und in ihrer Gegenwart den von ihnen bezeichneten und von
+ihnen gewünschten Wahl- oder Stimmzettel auszufüllen.
 2
-
 Falls der Stimmrechtsausweis nicht eigenhändig unterschrieben werden
 kann, hat die Vertrauensperson ihren Namen, ihre Wohnadresse und ihre
 eigenhändige Unterschrift beizufügen.
 
-Die persönliche Stimmabgabe
-§ 34.
+14. Die persönliche Stimmabgabe
+§ 34
 
 Abstimmungszeit
 1. Grundsatz G § 86
 1
 Der Urnengang darf nicht vor dem festgesetzten Zeitpunkt beginnen.
 2
-Die Wahllokale sind pünktlich zur festgesetzten Zeit zu schliessen; die
-anwesenden Stimmberechtigten können ihr Stimmrecht noch ausüben.
-§ 35.
+Die Wahllokale sind pünktlich zur festgesetzten Zeit zu schliessen; die anwesenden Stimmberechtigten können ihr Stimmrecht noch ausüben.
+§ 35
 
 2. Vorzeitige Wahl- und Stimmabgabe
 G § 87
+1
 Bei vorzeitiger Stimmabgabe ist der Zugang zur Urne oder zur Abgabestelle mindestens während einer Stunde pro Tag zu ermöglichen.
-§ 36.
+§ 36
 
 Vorbereitungen des Wahlbüros zur Wahl- und Stimmabgabe
 1. Leere Urnen G § 88
-Vor der ersten Urnenöffnung hat das Wahlbüro festzustellen, dass die
-Urnen leer sind.
-§ 37.
+1
+Vor der ersten Urnenöffnung hat das Wahlbüro festzustellen, dass die Urnen leer sind.
+§ 37
 
 2. Aufgelegte Wahl- und Stimmzettel
 G § 88
+1
 Das Wahlbüro hat periodisch die aufgelegten Wahl- und Stimmzettel zu
 kontrollieren und allenfalls zu ergänzen.
-§ 38.
+§ 38
 
 3. Versiegelung und Verwahrung der Urnen
 G § 89
 1
 Die Urnen sind vor versammeltem Wahlbüro zu versiegeln oder zu plombieren und wieder zu öffnen. Das Petschaft oder die Plombierzange, der
-Schlüssel des Lokals und der Kastenschlüssel sind von mindestens zwei,
-verschiedenen Parteien angehörenden Wahlbüromitgliedern, aufzubewahren.
+Schlüssel des Lokals und der Kastenschlüssel sind von mindestens zwei, verschiedenen Parteien angehörenden Wahlbüromitgliedern, aufzubewahren.
 2
 Bevor die versiegelte oder plombierte Urne geöffnet wird, hat das Wahlbüro zu prüfen, ob die Versiegelung oder Plombierung unversehrt ist.
-§ 39.
+§ 39
 
 Stimmabgabe
 G § 9O
+1
 Das Wahlbüro kann Stimmende, die sich in missbräuchlicher Art unnötig
 lang in der Wahlzelle, im Stimmlokal oder in dessen Zugängen aufhalten,
 zum Verlassen der Lokalitäten anhalten.
-
 8
 
+14bis Die elektronische Stimmabgabe*
+
 113.112
-Die Feststellung der Ergebnisse durch die
+
+§ 39bis* Stimmabgabe
+G § 91bis
+1
+Die Stimmabgabe der Auslandschweizer und -schweizerinnen kann nach
+Massgabe des Bundesrechts auf elektronischem Weg erfolgen.
+2
+Die Stimmabgabe ist ungültig, wenn sie
+a)
+nicht in der vorgesehenen Form und Verschlüsselung verschickt wird;
+b)
+nicht bis zu dem von der Staatskanzlei veröffentlichten Zeitpunkt in
+der elektronischen Urne eintrifft;
+c)
+nicht korrekt entschlüsselt und gelesen werden kann;
+d)
+missbräuchlich erfolgt ist.
+3
+Im Weiteren gelten die Bestimmungen der Gesetzgebung über die politischen Rechte.
+
+15. Die Feststellung der Ergebnisse durch die
 Gemeindewahlbüros
-§ 40.
+§ 40
 
 Auszählen in einem vom Wahllokal getrennten Raum
 G § 92
-Die an den Vortagen abgegebenen Wahl- und Stimmzettel sind von mindestens zwei Wahlbüromitgliedern auszuzählen, die unterschiedlichen
-Parteien angehören.
-§ 41.
+1
+Die an den Vortagen abgegebenen Wahl- und Stimmzettel sind von mindestens zwei Wahlbüromitgliedern auszuzählen, die unterschiedlichen Parteien angehören.
+§ 41
 
 Überprüfung der ungültigen Wahl- und Stimmzettel
 G § 94
+1
 Das Wahlbüro entscheidet, unter Vorbehalt des Beschwerderechts, über
 die Ungültigkeit der Wahl- und Stimmzettel.
-§ 42.
+§ 42
 
 Mehr Namen als Mandate
 G § 97
 1
-Bei Wahlzetteln mit überzähligen Namen sind die gültigen Kandidatennamen so zu ermitteln, dass die Namen von oben nach unten gezählt
-werden, bis die Anzahl der Mandate erreicht ist.
+Bei Wahlzetteln mit überzähligen Namen sind die gültigen Kandidatennamen so zu ermitteln, dass die Namen von oben nach unten gezählt werden, bis die Anzahl der Mandate erreicht ist.
 2
-Ist mehr als eine Kolonne vorhanden, so wird mit der Zählung auf der
-linken Seite begonnen und die Zählung auf der rechten Seite fortgesetzt.
-§ 43.
+Ist mehr als eine Kolonne vorhanden, so wird mit der Zählung auf der linken Seite begonnen und die Zählung auf der rechten Seite fortgesetzt.
+§ 43
 
 Wahl- und Abstimmungsprotokolle
 1. Pflicht zur Erstellung G § 98
@@ -465,59 +519,77 @@ vom Oberamt und für kommunale Urnengänge von der Gemeinde vorbereitet.
 2
 Die Wahl- und Abstimmungsprotokolle sind von sämtlichen Mitgliedern
 des Wahlbüros, jene der Bezirke und Amteien vom Vorsteher des Oberamtes im Namen des regionalen Wahlbüros zu unterzeichnen.
-3
-Entscheide des Wahlbüros über die Gültigkeit von Wahl- und Stimmzetteln, über die Stimmabgabe bei fehlendem Stimmregistereintrag und bei
-Zuzug sind in den Wahl- und Abstimmungsprotokollen zu vermerken.
-§ 44.
 
-2. Inhalt
-a) bei Wahlen G § 98
-Die Wahlbüros halten im Wahlprotokoll fest:
-a) die Zahl der Stimmberechtigten und der Stimmenden;
-b) die Zahl der gültigen, ungültigen und leeren Stimmzettel;
-c) die Zahl der Stimmen, welche die Kandidaten und Kandidatinnen jeder
-Liste erhalten haben (Kandidatenstimmen);
-d) die Zahl der Zusatzstimmen jeder Liste;
-e) die Summe der Kandidaten- und der Zusatzstimmen jeder Liste (Parteistimmen);
-f) für die verbundenen Listen die Gesamtzahl der auf die Listengruppe
-entfallenden Stimmen;
-g) die Zahl der leeren Stimmen.
 9
 
 113.112
-§ 45.
+Entscheide des Wahlbüros über die Gültigkeit von Wahl- und Stimmzetteln, über die Stimmabgabe bei fehlendem Stimmregistereintrag und bei
+Zuzug sind in den Wahl- und Abstimmungsprotokollen zu vermerken.
+3
+
+§ 44
+
+2. Inhalt
+a) bei Wahlen G § 98
+1
+Die Wahlbüros halten im Wahlprotokoll fest:
+a)
+die Zahl der Stimmberechtigten und der Stimmenden;
+b)
+die Zahl der gültigen, ungültigen und leeren Stimmzettel;
+c)
+die Zahl der Stimmen, welche die Kandidaten und Kandidatinnen jeder Liste erhalten haben (Kandidatenstimmen);
+d)
+die Zahl der Zusatzstimmen jeder Liste;
+e)
+die Summe der Kandidaten- und der Zusatzstimmen jeder Liste (Parteistimmen);
+f)
+für die verbundenen Listen die Gesamtzahl der auf die Listengruppe
+entfallenden Stimmen;
+g)
+die Zahl der leeren Stimmen.
+§ 45
 
 b) bei Abstimmungen
 G § 98
+1
 Die Wahlbüros halten im Abstimmungsprotokoll fest:
-a) die Zahl der Stimmberechtigten und der Stimmenden;
-b) die Zahl der leeren, ungültigen und gültigen Stimmen;
-c) die Ja- und Neinstimmen.
-§ 46.
+a)
+die Zahl der Stimmberechtigten und der Stimmenden;
+b)
+die Zahl der leeren, ungültigen und gültigen Stimmen;
+c)
+die Ja- und Neinstimmen.
+§ 46
 
 Wahl- und Stimmzettelpakete
 G § 98
-Ist das Protokoll erstellt, hat das versammelte Wahlbüro die gültigen,
-ungültigen und leeren Wahl- und Stimmzettel und die Stimmrechtsauswei1
-se ) gesondert zu verpacken und zu versiegeln. Die Pakete sind mit der
-Wahl oder Abstimmung, dem Datum und dem Inhalt zu bezeichnen.
+1
+Ist das Protokoll erstellt, hat das versammelte Wahlbüro die gültigen, ungültigen und leeren Wahl- und Stimmzettel und die Stimmrechtsausweise
+gesondert zu verpacken und zu versiegeln. Die Pakete sind mit der Wahl
+oder Abstimmung, dem Datum und dem Inhalt zu bezeichnen.*
 
-Die Meldung der Ergebnisse eidgenössischer
-und kantonaler Wahlen und Abstimmungen
-§ 47.
+16. Die Meldung der Ergebnisse
+eidgenössischer und kantonaler Wahlen und
+Abstimmungen
+§ 47
 
 Meldung der Ergebnisse
 G § 105
 1
-Bei den eidgenössischen und kantonalen Wahlen und Abstimmungen
-haben die Gemeindewahlbüros beziehungsweise Gemeindezentralwahlbüros die festgestellten Gemeindeergebnisse sofort den Oberämtern zu
-melden.
+Bei den eidgenössischen und kantonalen Wahlen und Abstimmungen haben die Gemeindewahlbüros beziehungsweise Gemeindezentralwahlbüros
+die festgestellten Gemeindeergebnisse sofort den Oberämtern zu melden.
 2
 Die Oberämter stellen darauf die Bezirksresultate fest und melden diese
 sofort der Staatskanzlei.
 
-Die Auswertung der Ergebnisse
-§ 48.
+10
+
+17. Die Auswertung der Ergebnisse
+
+113.112
+
+§ 48
 
 Losziehung
 G §§ 108, 111, 113, 114
@@ -525,22 +597,11 @@ G §§ 108, 111, 113, 114
 Das zur Auswertung der Wahlergebnisse zuständige Wahlbüro nimmt die
 Auslosung vor.
 2
-Über die Losziehung ist ein Protokoll aufzunehmen. Das Resultat der
-Losziehung ist im Protokoll zu erzeigen.
+Über die Losziehung ist ein Protokoll aufzunehmen. Das Resultat der Losziehung ist im Protokoll zu erzeigen.
 
-________________
-1
-
-)
-
-10
-
-Fassung vom 6. April 2004.
-
-113.112
-Die Publikation der Ergebnisse, der Validierung
-und Erwahrung
-§ 49.
+18. Die Publikation der Ergebnisse, der
+Validierung und Erwahrung
+§ 49
 
 Ergebnisse der Wahlen und Validierung
 G § 121
@@ -551,65 +612,134 @@ oder die Vorsteherin des Oberamtes sind im Amtsblatt zu publizieren.
 2
 Die Ergebnisse der Wahlen auf kommunaler Ebene und die Validierung
 durch den Gemeinderat bzw. durch das Gemeindeparlament sind im Publikationsorgan der Gemeinde oder durch öffentlichen Anschlag zu publizieren.
-§ 50.
+§ 50
 
 Abstimmungsergebnisse und deren Erwahrung
 G § 121
-Die Abstimmungsergebnisse auf kantonaler und regionaler Ebene und die
-Feststellung des Regierungsrates über die Annahme oder Ablehnung einer
-Vorlage sind im Amtsblatt zu publizieren; die Abstimmungsergebnisse auf
-kommunaler Ebene und die Feststellung des Gemeindepräsidiums sind im
-Publikationsorgan der Gemeinde oder durch öffentlichen Anschlag zu
-publizieren.
+1
+Die Abstimmungsergebnisse auf kantonaler und regionaler Ebene und
+die Feststellung des Regierungsrates über die Annahme oder Ablehnung
+einer Vorlage sind im Amtsblatt zu publizieren; die Abstimmungsergebnisse auf kommunaler Ebene und die Feststellung des Gemeindepräsidiums
+sind im Publikationsorgan der Gemeinde oder durch öffentlichen Anschlag
+zu publizieren.
 
-Die Aufbewahrung der Wahl- und
+19. Die Aufbewahrung der Wahl- und
 Stimmzettelpakete
-§ 51.
+§ 51
 
 Verwehrung des Petschafts
 G § 122
+1
 Das bei der Versiegelung verwendete Petschaft ist von einer Person zu
 verwahren, welcher die Wahl- und Stimmzettelpakete nicht zugänglich
 sind. Diese Person soll nicht derselben Partei angehören wie jene, welche
 Zugang zu den Wahl- und Stimmzettelpaketen hat.
 
-Stimmrechtsbescheinigung
-§ 52.
+11
+
+113.112
+20. Stimmrechtsbescheinigung
+§ 52
 
 Formel
 G § 134
 1
-Die Bescheinigung wird mit folgender Formel ausgestellt: Die unterzeichnete Amtsperson bescheinigt, dass die ... (Anzahl) Unterzeichnenden
-dieser Liste (bzw. der Listen Nr. 1 bis ...) ihr Stimmrechtsdomizil in der
-Gemeinde haben und in kantonalen Angelegenheiten stimmberechtigt
-sind.
+Die Bescheinigung wird mit folgender Formel ausgestellt: Die unterzeichnete Amtsperson bescheinigt, dass die ... (Anzahl) Unterzeichnenden dieser
+Liste (bzw. der Listen Nr. 1 bis ...) ihr Stimmrechtsdomizil in der Gemeinde
+haben und in kantonalen Angelegenheiten stimmberechtigt sind.
 2
 Bei der Verweigerung der Bescheinigung ist der Grund zu vermerken.
 
-11
-
-113.112
-Schlussbestimmung
-§ 53. Inkrafttreten
+21. Schlussbestimmung
+§ 53
+Inkrafttreten
 1
-Diese Verordnung tritt am 1. Januar 1997 in Kraft. ) Vorbehalten bleibt das
+Diese Verordnung tritt am 1. Januar 1997 in Kraft. Vorbehalten bleibt das
 Einspruchsrecht des Kantonsrates.
 Die Einspruchsfrist ist am 19. Dezember 1996 unbenutzt abgelaufen.
-2
-Von der Bundeskanzlei genehmigt am 12. November 1996. )
+Von der Bundeskanzlei genehmigt am 12. November 1996.1)
 
-________________
-1
-
-)
-
-2
-
-)
+1)
 
 12
 
-Inkrafttreten der Änderungen vom:
-- 6. April 2004 am 1. August 2004.
-Bundesgenehmigung der Änderungen vom:
-- 6. April 2004 am 5. Juli 2004.
+Bundesgenehmigung der Änderungen vom 6. April 2004 am 5. Juli 2004; vom 2.
+März 2010 am 12. März 2010.
+
+113.112
+Änderungstabelle - Nach Beschluss
+Beschluss
+06.04.2004
+06.04.2004
+06.04.2004
+02.03.2010
+02.03.2010
+02.03.2010
+
+Inkrafttreten
+01.08.2004
+01.08.2004
+01.08.2004
+01.07.2010
+01.07.2010
+01.07.2010
+
+Element
+§ 23
+§ 26
+§ 46 Abs. 1
+§6
+Titel 14bis
+§ 39bis
+
+Änderung
+totalrevidiert
+totalrevidiert
+geändert
+totalrevidiert
+eingefügt
+eingefügt
+
+GS Fundstelle
+-
+
+13
+
+113.112
+Änderungstabelle - Nach Artikel
+Element
+§6
+§ 23
+§ 26
+Titel 14bis
+§ 39bis
+§ 46 Abs. 1
+
+14
+
+Beschluss
+02.03.2010
+06.04.2004
+06.04.2004
+02.03.2010
+02.03.2010
+06.04.2004
+
+Inkrafttreten
+01.07.2010
+01.08.2004
+01.08.2004
+01.07.2010
+01.07.2010
+01.08.2004
+
+Änderung
+totalrevidiert
+totalrevidiert
+totalrevidiert
+eingefügt
+eingefügt
+geändert
+
+GS Fundstelle
+-
