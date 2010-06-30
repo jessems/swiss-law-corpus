@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordinanza del 9 marzo 2007 sui servizi di telecomunicazione (OST)"
 short: "OST"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20100101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui servizi di telecomunicazione
 784.101.1
 
 (OST)
-del 9 marzo 2007 (Stato 1° gennaio 2010)
+del 9 marzo 2007 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoversi 2 e 3, 11 capoverso 3, 12a capoversi 1 e 2, 12b, 12c
@@ -138,9 +138,9 @@ a tale impianto, qualora vi sia il pericolo che quest’ultimo provochi interfer
 
 2
 
-Introdotta dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
+Introdotta dal n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
 RS 784.40
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
 RS 784.101.2
 
@@ -286,9 +286,9 @@ e.
 eventualmente il simbolo grazie al quale il cliente può segnalare che non
 desidera ricevere messaggi pubblicitari e che i dati che lo concernono non
 possono essere comunicati ai fini della pubblicità diretta (art. 88 cpv. 1);
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
-Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
+Introdotto dal n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
 I cpv. 2 e 3 entrano in vigore il 1° lug. 2010.
 
 Servizi di telecomunicazione
@@ -349,14 +349,6 @@ un’indennità finanziaria.
 7 La nuova concessione per il servizio universale è rilasciata al più tardi sei mesi
 prima dello scadere della concessione in vigore.
 
-Art. 13
-
-Indennità finanziaria
-
-1 L’indennità finanziaria serve esclusivamente a coprire i costi non coperti del servi-
-
-zio universale.
-
 9
 
 RS 942.211
@@ -364,9 +356,15 @@ RS 942.211
 5
 
 784.101.1
+Art. 13
 
 Telecomunicazioni
 
+Indennità finanziaria
+
+1 L’indennità finanziaria serve esclusivamente a coprire i costi non coperti del servi-
+
+zio universale.
 2 I costi non coperti corrispondono al costo totale netto del servizio universale. Il
 
 costo totale netto equivale alla differenza tra le spese sostenute dall’azienda che
@@ -439,16 +437,16 @@ d.
 
 servizio di trasmissione dati;
 
-e.
-
-telefoni pubblici: messa a disposizione, 24 ore su 24, di un numero sufficiente di telefoni pubblici che consentano di effettuare e ricevere, in tempo reale,
-chiamate telefoniche nazionali, di effettuare, in tempo reale, chiamate telefoniche internazionali, e di accedere ai servizi d’emergenza e alle iscrizioni
-
 Servizi di telecomunicazione
 
 784.101.1
 
+e.
+
+telefoni pubblici: messa a disposizione, 24 ore su 24, di un numero sufficiente di telefoni pubblici che consentano di effettuare e ricevere, in tempo reale,
+chiamate telefoniche nazionali, di effettuare, in tempo reale, chiamate telefoniche internazionali, e di accedere ai servizi d’emergenza e alle iscrizioni
 degli elenchi dei clienti di tutti i fornitori di prestazioni del servizio universale in Svizzera, nelle tre lingue ufficiali;
+
 f.
 
 servizio per audiolesi: messa a disposizione, 24 ore su 24, di un servizio di
@@ -476,6 +474,9 @@ collegamento fino al punto terminale di rete.
 
 servizio universale è tenuto a fornire uno dei seguenti collegamenti, scelti dal cliente
 stesso:
+
+10
+
 a.
 
 un punto terminale di rete fisso che permette la trasmissione di dati su banda
@@ -496,21 +497,19 @@ permette di fornire una connessione a Internet a banda larga di questo tipo
 oppure se il mercato non offre un’alternativa a condizioni paragonabili, la
 portata delle prestazioni può eccezionalmente essere ridotta.
 
-3 L’UFCOM determina i dati tecnici applicabili al punto terminale di rete. Essi si
-
-fondano sulle norme internazionali armonizzate.
-
-10
-
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
 
 7
 
 784.101.1
-Art. 17
 
 Telecomunicazioni
+
+3 L’UFCOM determina i dati tecnici applicabili al punto terminale di rete. Essi si
+
+fondano sulle norme internazionali armonizzate.
+Art. 17
 
 Punto d’entrata nell’edificio
 
@@ -565,20 +564,15 @@ Ubicazione dei telefoni pubblici
 cui deve essere installato almeno un telefono pubblico. Per determinare il numero di
 luoghi obbligatori per comune, tiene conto in particolare del numero di abitanti,
 della superficie e delle particolarità dei comuni politici. Garantisce l’installazione di
-almeno un telefono pubblico per comune politico, sempre che quest’ultimo non vi
-rinunci.11
-
-11
 
 8
-
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5821).
 
 Servizi di telecomunicazione
 
 784.101.1
 
+almeno un telefono pubblico per comune politico, sempre che quest’ultimo non vi
+rinunci.11
 2 La ComCom designa, su proposta congiunta del concessionario del servizio uni-
 
 versale e dell’autorità comunale, i luoghi esatti cui il comune ha diritto.
@@ -632,6 +626,17 @@ concessionario del servizio universale è tenuto a garantire alla ComCom
 l’accesso agli impianti affinché essa possa controllare che i valori di riferimento per
 i criteri qualitativi siano stati effettivamente raggiunti.
 
+11
+
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5821).
+
+9
+
+784.101.1
+
+Telecomunicazioni
+
 4 Per controllare che i criteri qualitativi abbiano raggiunto i valori di riferimento, la
 ComCom può avvalersi della collaborazione di un perito indipendente. I risultati di
 questa perizia possono essere resi pubblici.
@@ -643,12 +648,6 @@ Limiti massimi dei prezzi
 1 Dal 1° gennaio 2008 i prezzi dovranno essere contenuti entro i seguenti limiti
 
 massimi (IVA esclusa):
-9
-
-784.101.1
-
-Telecomunicazioni
-
 a.
 
 collegamento (art. 16):
@@ -688,13 +687,19 @@ Fatture non pagate e cauzione
 
 servizio universale, il concessionario è tenuto a inviargli un richiamo indicando le
 misure cui il cliente si espone.
-2 In caso di contestazione fondata della fattura o se la fattura non riguarda presta-
+2 In caso di contestazione fondata della fattura o se la fattura non riguarda prestazio-
 
-zioni del servizio universale, il concessionario non è autorizzato a bloccare il collegamento o a rescindere il contratto prima che la controversia sia stata composta.
+ni del servizio universale, il concessionario non è autorizzato a bloccare il collegamento o a rescindere il contratto prima che la controversia sia stata composta.
 3 Se la solvibilità del cliente è dubbia, il concessionario del servizio universale può
 
 esigere una cauzione, remunerata al tasso d’interesse applicato ai conti di risparmio.
 L’importo della cauzione non può tuttavia eccedere la copertura del rischio verosimilmente corso dal concessionario.
+
+10
+
+Servizi di telecomunicazione
+
+784.101.1
 
 Sezione 3: Finanziamento del servizio universale
 Art. 24
@@ -704,13 +709,6 @@ Calcolo dell’indennità finanziaria
 1 Il costo totale netto è calcolato annualmente in base ai principi di cui all’arti-
 
 colo 14.
-
-10
-
-Servizi di telecomunicazione
-
-784.101.1
-
 2 Il costo previsionale deve essere presentato all’UFCOM entro il 31 luglio dell’anno
 
 che precede quello per il quale viene compilato il bilancio preventivo. Per i primi
@@ -749,23 +747,16 @@ totale determinante per l’imposizione della tassa sul valore aggiunto.
 4 L’UFCOM può prevedere un sistema di controllo esterno allo scopo di verificare
 
 l’esattezza dei dati presentati dai fornitori di servizi di telecomunicazione.
-5 Se le somme dovute da un fornitore di servizi di telecomunicazione moroso non
-
-sono versate entro un anno a partire dal termine fissato nella messa in mora, sono
-stornate sul costo totale netto dell’esercizio seguente. L’obbligo di pagamento non si
-estingue al momento in cui le somme in questione sono stornate. Le somme infine
-pagate vengono versate all’organo che gestisce il meccanismo di finanziamento e
-sono dedotte dal costo totale netto dell’esercizio che segue il pagamento.
 
 12
 13
 14
 
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
 
 11
@@ -774,6 +765,12 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
 
 Telecomunicazioni
 
+5 Se le somme dovute da un fornitore di servizi di telecomunicazione moroso non
+sono versate entro un anno a partire dal termine fissato nella messa in mora, sono
+stornate sul costo totale netto dell’esercizio seguente. L’obbligo di pagamento non si
+estingue al momento in cui le somme in questione sono stornate. Le somme infine
+pagate vengono versate all’organo che gestisce il meccanismo di finanziamento e
+sono dedotte dal costo totale netto dell’esercizio che segue il pagamento.
 6 I fornitori di servizi di telecomunicazione la cui cifra d’affari determinante (cpv. 1)
 
 è inferiore a 5 milioni di franchi all’anno sono esonerati dal pagamento della tassa.
@@ -819,9 +816,6 @@ impedire la trasmissione di tali numeri.
 
 se si basano sui dati indicati dal cliente chiamante o sulle informazioni del fornitore
 del collegamento e se quest’ultimo ha verificato i dati forniti dal cliente.
-5 I numeri telefonici dei gruppi 0900, 0901 e 0906 non possono essere trasmessi
-
-quali numeri chiamanti.
 
 15
 16
@@ -829,13 +823,16 @@ quali numeri chiamanti.
 12
 
 Originario avanti art. 27.
-Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
+Introdotto dal n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
 
 Servizi di telecomunicazione
 
-Art. 27
-
 784.101.1
+
+5 I numeri telefonici dei gruppi 0900, 0901 e 0906 non possono essere trasmessi
+
+quali numeri chiamanti.
+Art. 27
 
 Accesso ai servizi di chiamata d’emergenza
 
@@ -887,14 +884,13 @@ Disposizioni particolari sulle chiamate d’emergenza
 
 zioni la trasmissione vocale mediante il protocollo Internet, questo servizio va
 garantito solo per le chiamate d’emergenza provenienti dall’ubicazione principale
-indicata nel contratto d’abbonamento. Lo stesso vale per la localizzazione delle
-
 13
 
 784.101.1
 
 Telecomunicazioni
 
+indicata nel contratto d’abbonamento. Lo stesso vale per la localizzazione delle
 chiamate d’emergenza, qualora il numero telefonico del cliente sia indicato ai sensi
 dell’articolo 26a.17
 1bis I fornitori si assicurano che i clienti siano a conoscenza di queste restrizioni e
@@ -905,8 +901,10 @@ chiamate d’emergenza devono impiegare, per quanto possibile, un mezzo di comun
 dinarie non possono essere interrotte dall’istradamento prioritario del traffico civile
 delle telecomunicazioni di clienti che, in tali situazioni, sono chiamati ad assumere
 compiti importanti.
-3 L’UFCOM può emanare prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza.
+3 L’UFCOM
 
+può emanare prescrizioni tecniche e amministrative relative
+all’istradamento e alla localizzazione delle chiamate d’emergenza.
 Art. 31
 
 Raccolta e messa a disposizione di dati contenuti nell’elenco
@@ -951,11 +949,11 @@ richiede.20
 
 14
 
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
-Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
-Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
-Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
+Introdotto dal n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
+Introdotto dal n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
+Introdotto dal n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
 
 Servizi di telecomunicazione
 
@@ -1023,11 +1021,11 @@ solo in parte, la ComCom può obbligare i fornitori di servizi di telecomunicazi
 22
 23
 
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
-Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
+Introdotto dal n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
 
 15
 
@@ -1087,9 +1085,9 @@ solo con i numeri brevi di cui agli articoli 15a – 15f ORAT.
 
 16
 
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
 RS 784.104
 
@@ -1230,7 +1228,7 @@ b.
 
 numeri brevi per servizi SMS e MMS a carattere erotico o pornografico;
 
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
 
 Servizi di telecomunicazione
@@ -1430,12 +1428,12 @@ dalle parti.
 32
 33
 
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
 RS 311.0
-Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
+Introdotto dal n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
 
 21
 
@@ -1502,16 +1500,15 @@ impianti e servizi e alle relative informazioni.
 
 alle unità aziendali, filiali e agli altri partner del fornitore che detiene una posizione
 dominante sul mercato.
+3 Il fornitore che detiene una posizione dominante sul mercato può costituire solo le
 
-22
+riserve tecniche necessarie alla gestione, alla manutenzione corrente e alla sostitu22
 
 Servizi di telecomunicazione
 
 784.101.1
 
-3 Il fornitore che detiene una posizione dominante sul mercato può costituire solo le
-
-riserve tecniche necessarie alla gestione, alla manutenzione corrente e alla sostituzione dei suoi impianti. Se gli altri fornitori lo richiedono, deve consentire loro di
+zione dei suoi impianti. Se gli altri fornitori lo richiedono, deve consentire loro di
 visitare i suoi impianti e, se del caso, deve giustificare per iscritto l’insufficienza di
 capacità.
 4 Esso tratta sollecitamente le ordinazioni degli altri fornitori nell’ordine di arrivo.
@@ -1564,12 +1561,6 @@ i costi supplementari a lungo termine delle componenti di rete utilizzati e
 quelli che derivano esclusivamente dalla fornitura di una prestazione di
 accesso (long run incremental costs, LRIC);
 
-23
-
-784.101.1
-
-Telecomunicazioni
-
 c.
 
 un supplemento costante (constant mark up), basato su una quota proporzionale dei costi congiunti e dei costi comuni rilevanti (joint and common
@@ -1578,6 +1569,12 @@ costs);
 d.
 
 un reddito del capitale, usuale nel settore, per gli investimenti effettuati.
+
+23
+
+784.101.1
+
+Telecomunicazioni
 
 2 I costi corrispondono alle spese e agli investimenti di un fornitore efficace. Il
 
@@ -1650,6 +1647,7 @@ edile.
 4 In caso di mancanza di spazio, le superfici di collocazione non utilizzate per alme-
 
 no tre mesi devono essere immediatamente liberate.
+
 24
 
 Servizi di telecomunicazione
@@ -1709,10 +1707,10 @@ privo di interferenze.
 3 Il prezzo dell’accesso completamente disaggregato alla rete locale è fissato indi-
 
 pendentemente dal limite massimo del prezzo per il collegamento previsto all’articolo 22 capoverso 1 lettera a.
-4 In caso di accesso a una parte della rete locale, il fornitore che detiene una posi-
+4 In caso di accesso a una parte della rete locale, il fornitore che detiene una posizio-
 
-zione dominante sul mercato può riservare nei suoi ripartitori di quartiere il posto di
-cui ha bisogno per soddisfare la domanda dei propri clienti, prevista in un prossimo
+ne dominante sul mercato può riservare nei suoi ripartitori di quartiere il posto di cui
+ha bisogno per soddisfare la domanda dei propri clienti, prevista in un prossimo
 futuro, in materia di servizi forniti mediante tali ripartitori. Su richiesta fornisce le
 informazioni sulla domanda e sulle riserve previste e le relative giustificazioni.
 
@@ -1786,7 +1784,8 @@ Interconnessione
 
 1 Il fornitore che detiene una posizione dominante sul mercato pubblica nella sua
 
-offerta di base le condizioni tecniche e commerciali concernenti i servizi d’interconnessione, in particolare:
+offerta di base le condizioni tecniche e commerciali concernenti i servizi
+d’interconnessione, in particolare:
 
 26
 
@@ -1824,7 +1823,7 @@ d.
 connessione fisica tra gli impianti di telecomunicazione di diversi fornitori
 indispensabile alla connessione dei servizi.
 
-3 …34
+3 ...34
 
 Art. 62
 
@@ -1880,7 +1879,7 @@ c.
 
 le ubicazioni delle camere di accesso.
 
-Abrogato dal n. I dell’O del 4 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 5821).
+Abrogato dal n. I dell'O del 4 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 5821).
 
 27
 
@@ -2002,9 +2001,9 @@ c.35 il formulario dell’UFCOM, se la domanda è motivata dalla posizione domin
 posizione dominante;
 d.
 
-…36
+...36
 
-2 …37
+2 ... 37
 3 L’UFCOM è incaricato dell’istruzione. Se ritiene che la richiesta presentata sia
 
 incompleta o poco chiara, concede al richiedente un breve termine supplementare
@@ -2028,10 +2027,10 @@ settimane.
 36
 37
 
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
-Abrogata dal n. I dell’O del 4 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 5821).
-Abrogato dal n. I dell’O del 4 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 5821).
+Abrogata dal n. I dell'O del 4 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 5821).
+Abrogato dal n. I dell'O del 4 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 5821).
 
 29
 
@@ -2290,7 +2289,11 @@ sopprimere l’indicazione del numero sull’apparecchio chiamante.
 2 Al momento di concludere il contratto di abbonamento, i fornitori di servizi di
 
 telecomunicazione devono indicare esplicitamente ai loro clienti tale possibilità.
+Art. 86
 
+Deviazione automatica delle chiamate
+
+Se tecnicamente possibile a costi ragionevoli, i fornitori di servizi di telecomunicazione devono offrire ai loro clienti, in modo semplice e gratuito, la possibilità di
 39
 
 RS 241
@@ -2298,13 +2301,9 @@ RS 241
 33
 
 784.101.1
-Art. 86
 
 Telecomunicazioni
 
-Deviazione automatica delle chiamate
-
-Se tecnicamente possibile a costi ragionevoli, i fornitori di servizi di telecomunicazione devono offrire ai loro clienti, in modo semplice e gratuito, la possibilità di
 sopprimere la deviazione automatica delle chiamate da parte di terzi verso il loro
 apparecchio.
 Art. 87
@@ -2352,16 +2351,6 @@ Legislazione sulla protezione dei dati
 Per quanto la presente ordinanza non disponga altrimenti, è applicabile la legge
 federale del 19 giugno 199240 sulla protezione dei dati.
 
-40
-
-34
-
-RS 235.1
-
-Servizi di telecomunicazione
-
-784.101.1
-
 Capitolo 10: Interessi nazionali preponderanti
 Sezione 1: Prestazioni in situazioni straordinarie
 Art. 90
@@ -2373,8 +2362,14 @@ Prestazioni
 organi incaricati di affrontare situazioni straordinarie, indicati all’articolo 91, le
 seguenti prestazioni:
 a.
+40
+
+34
 
 prestazioni del servizio universale;
+RS 235.1
+
+Servizi di telecomunicazione
 
 b.
 
@@ -2387,6 +2382,8 @@ messa a disposizione di linee affittate;
 d.
 
 servizi di radiochiamata (pager).
+
+784.101.1
 
 2I
 
@@ -2428,17 +2425,6 @@ Designazione dei fornitori
 1 In linea di principio, l’organo incaricato di preparare le trasmissioni in situazioni
 
 straordinarie ordina le prestazioni necessarie presso un fornitore di servizi di telecomunicazione di sua scelta, sulla base di un contratto.
-
-41
-
-RS 510.10
-
-35
-
-784.101.1
-
-Telecomunicazioni
-
 2 Se la pubblica gara è stata infruttuosa, può chiedere all’UFCOM di obbligare un
 
 fornitore a mettere a disposizione i servizi necessari.
@@ -2454,6 +2440,16 @@ Indennità
 
 zioni è stipulata in un contratto con gli organi incaricati di preparare le trasmissioni
 in situazioni straordinarie. Sono presi in considerazione i seguenti elementi di costo:
+41
+
+RS 510.10
+
+35
+
+784.101.1
+
+Telecomunicazioni
+
 a.
 
 le tariffe ordinarie per l’utilizzazione dei servizi pubblici;
@@ -2502,12 +2498,6 @@ situazioni straordinarie, sono chiamati ad assumere compiti importanti. Purché 
 metodo di trattamento prioritario delle comunicazioni lo consenta, in situazioni
 straordinarie la Centrale nazionale d’allarme può far limitare il traffico delle telecomunicazioni, conformemente al capoverso 1, per 36 ore al massimo. Ne informa
 senza indugio l’UFCOM.
-36
-
-Servizi di telecomunicazione
-
-784.101.1
-
 3 Se constata un sovraccarico della sua rete, un fornitore di servizi di telecomunica-
 
 zione può limitare, in parte e per 36 ore al massimo, il traffico delle telecomunicazioni. Ne informa senza indugio l’UFCOM.
@@ -2521,6 +2511,13 @@ Provvedimenti preparatori
 1 Gli organi per il coordinamento della telematica designati dal Consiglio federale
 
 preparano i provvedimenti di cui all’articolo 94 capoversi 1 e 2.
+
+36
+
+Servizi di telecomunicazione
+
+784.101.1
+
 2 Nella misura in cui il trattamento prioritario di cui all’articolo 94 non viene utiliz-
 
 zato a fini commerciali, la Confederazione si assume i costi dei provvedimenti
@@ -2552,17 +2549,7 @@ nell’ambito del capoverso 1.
 3 Collabora e coordina questi lavori con l’Ufficio federale di statistica conforme-
 
 mente all’ordinanza del 30 giugno 199342 sull’organizzazione della statistica federale.
-
-42
-
-RS 431.011
-
-37
-
-784.101.1
 Art. 98
-
-Telecomunicazioni
 
 Dati raccolti dall’UFCOM
 
@@ -2576,8 +2563,18 @@ a quelli raccolti da altre autorità in applicazione del diritto federale.
 dati riguardanti in particolare:
 a.
 
+42
+
 le aziende stesse (segnatamente nome o ragione sociale, indirizzo e altre
 coordinate, campo d’attività);
+
+RS 431.011
+
+37
+
+784.101.1
+
+Telecomunicazioni
 
 b.
 
@@ -2639,13 +2636,7 @@ telecomunicazioni.
 2 In particolare, sono tenuti a compilare i questionari elaborati dall’UFCOM in modo
 
 esaustivo, veritiero ed entro il termine fissato.
-38
-
-Servizi di telecomunicazione
-
 Art. 100
-
-784.101.1
 
 Utilizzazione dei dati
 
@@ -2653,6 +2644,9 @@ I dati personali raccolti a scopi statistici possono essere messi a disposizione
 servizi pubblici o privati oppure di servizi statistici di organizzazioni internazionali
 che ne hanno bisogno per effettuare lavori nel settore della statistica, a condizione
 che:
+
+38
+
 a.
 
 siano resi anonimi non appena lo scopo del trattamento lo permette;
@@ -2661,6 +2655,10 @@ b.
 
 il loro destinatario s’impegni a non comunicarli a terzi e a restituirli
 all’UFCOM oppure a distruggerli una volta conclusi i lavori;
+
+Servizi di telecomunicazione
+
+784.101.1
 
 c.
 
@@ -2707,12 +2705,6 @@ dalla persona in questione oppure che essa vi abbia consentito.
 
 fonte. L’UFCOM può prevedere eccezioni.
 
-39
-
-784.101.1
-
-Telecomunicazioni
-
 Capitolo 12:
 Partecipazione alle attività dell’Unione internazionale
 delle telecomunicazioni
@@ -2724,6 +2716,16 @@ secondo l’articolo 19 della Convenzione del 22 dicembre 199243 dell’Unione i
 2 L’UFCOM può riconoscere la qualità di «membro dei Settori» (art. 19 della Con-
 
 venzione dell’UIT) agli altri fornitori di servizi di telecomunicazione nonché a
+43
+
+RS 0.784.02
+
+39
+
+784.101.1
+
+Telecomunicazioni
+
 organizzazioni o enti che hanno la loro sede o la loro attività commerciale in Svizzera, se questi garantiscono di rispettare le esigenze dell’Unione internazionale delle
 telecomunicazioni.
 
@@ -2747,30 +2749,7 @@ Modifica del diritto vigente
 
 L’ordinanza dell’11 dicembre 197845 sull’indicazione dei prezzi è modificata come
 segue:
-Ingresso
-…
-Art. 10 cpv. 1 lett. q
-…
-43
-44
-45
-
-40
-
-RS 0.784.02
-[RU 2001 2759 3170, 2002 158 271, 2003 544 4767, 2005 669 3555, 2006 3939]
-RS 942.211. Le modifiche qui appresso sono inserite nell’'O menzionata.
-
-Servizi di telecomunicazione
-
-784.101.1
-
-Art. 11a cpv. 1, 2 frase introduttiva, 4 e 5
-…
-Art. 11b cpv. 1 frase introduttiva, lett. d e cpv. 2
-…
-Art. 13 cpv. 1bis primo periodo
-…
+...46
 
 Sezione 3: Disposizioni transitorie
 Art. 108
@@ -2779,8 +2758,24 @@ Sede o stabile organizzazione in Svizzera
 
 I fornitori di servizi a valore aggiunto che, all’entrata in vigore della presente ordinanza, hanno la loro sede all’estero, devono fissare entro sei mesi una sede o una
 stabile organizzazione in uno Stato contraente della Convenzione del 16 settembre
-198846 concernente la competenza giurisdizionale e l’esecuzione delle decisioni in
+198847 concernente la competenza giurisdizionale e l’esecuzione delle decisioni in
 materia civile e commerciale, conformemente all’articolo 37 capoverso 2.
+
+44
+45
+46
+47
+
+40
+
+[RU 2001 2759 3170, 2002 158 271, 2003 544 4767, 2005 669 3555, 2006 3939]
+RS 942.211
+Le modifiche possono essere consultate alla RU 2007 945.
+RS 0.275.11
+
+Servizi di telecomunicazione
+
+784.101.1
 
 Sezione 4: Entrata in vigore
 Art. 109
@@ -2789,10 +2784,6 @@ Art. 109
 
 vigore il 1° gennaio 2008.
 3 L’articolo 9 entra in vigore il 1° ottobre 2008.
-
-46
-
-RS 0.275.11
 
 41
 
