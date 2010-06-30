@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.121.1"
 title: "Vollzugsverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/76406/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/76407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15287"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 413.121.1
 Vollzugsverordnung zum
 Volksschulgesetz
-RRB vom 5. Mai 1970 (Stand 1. Juni 2009)
+RRB vom 5. Mai 1970 (Stand 1. Juli 2010)
 
 Der Regierungsrat des Kantons Solothurn
 1
@@ -64,9 +64,8 @@ ________________
 
 BGS 413.411.
 § 1 Buchstabe a Fassung vom 4. April 2006.
-§ 2 aufgehoben durch § 20 Ziffer 4. Schuljahrverordnung vom 27. Oktober
-1987.
-GS 90, 994;
+§ 2 aufgehoben durch § 20 Ziffer 4. Schuljahrverordnung vom 27. Oktober 1987
+(GS 90, 994).
 § 3 Fassung vom 4. April 2006.
 
 1
@@ -274,7 +273,7 @@ ________________
 
 nonies
 
-§§ 14 - 14
+§§ 14-14
 aufgehoben am 4. April 2006.
 decies
 § 14
@@ -327,17 +326,16 @@ sexies. 6
 § 19
 . ) Pflichtpensum der Kindergärtnerin
 1
-Das Wochenpensum der Kindergärtnerin umfasst wenigstens 19 ¼ Stunden. Zum Pflichtpensum gehört zusätzlich eine Präsenzzeit von jeweils 15
-Minuten zu Beginn jedes Unterrichtshalbtages.
+7
+... )
 2
-Zählt die Kindergartenabteilung 7-15 Kinder, so umfasst das Pensum
-wenigstens 9 Stunden 40 Minuten, zusätzlich eine Präsenzzeit von jeweils
-15 Minuten zu Beginn jedes Unterrichtshalbtages.
+8
+... )
 3
 Die Grösse des Pensums wird der Kindergärtnerin vor Beginn des neuen
 Schuljahres, und zwar spätestens am 20. März, nachdem die Kinder für den
 Kindergarten eingeschrieben worden sind, mitgeteilt.
-septies 7
+septies 9
 
 § 19
 . ) Altersgemischte Abteilungen und minimale Unterrichtsdauer
@@ -350,8 +348,9 @@ zweitletzten vorschulpflichtigen Jahres bestehen.
 3
 Der Unterricht im Kindergarten dauert für alle Kinder pro Unterrichtshalbtag zwei bis zweieinhalb Stunden (120 - 150 Minuten). Werden an
 Kindergärten Blockzeiten geführt, kann die kantonale Aufsichtsbehörde
-8
+10
 Abweichungen bewilligen. )
+
 ________________
 1
 
@@ -367,6 +366,10 @@ ________________
 7
 )
 8
+)
+9
+)
+10
 )
 2
 3
@@ -385,6 +388,12 @@ Sachüberschrift Fassung vom 4. April 2006.
 sexies
 § 19
 Fassung vom 2. Mai 2000.
+sexies
+§ 19
+Absatz 1 aufgehoben am 8. März 2010.
+sexies
+§ 19
+Absatz 2 aufgehoben am 8. März 2010.
 septies
 § 19
 Fassung vom 16. Dezember 1997.
@@ -431,10 +440,10 @@ ________________
 
 6
 
-neue Departementsbezeichnung ab 1. August 2000.
+Neue Departementsbezeichnung ab 1. August 2000.
 bis
 ter
-§§ 20 - 20 aufgehoben am 4. April 2006.
+§§ 20 -20 aufgehoben am 4. April 2006.
 quater
 § 20
 Fassung vom 4. April 2006.
@@ -1134,73 +1143,7 @@ und Todesfall in der Familie.
 ... )
 2
 
-§ 69. ) Reduktion des Unterrichtspensums ohne Gehaltskürzung G § 62
-Abs. 2
-1
-Eine Reduktion des Unterrichtspensums kann erfolgen:
-a) aus gesundheitlichen Gründen;
-b) für die Schaffung von Lehrmitteln;
-c) für besondere pädagogische und kulturelle Aufgaben im Auftrag des
-Regierungsrates.
-2
-In besonderen Fällen kann das Amt für Volksschule und Kindergarten
-3
-einen Lehrer von der Erteilung des Turnunterrichtes dispensieren. )
-§ 70.
-
-Voraussehbarer Unterrichtsausfall
-1. Allgemein G § 63
-Voraussehbarer Unterrichtsausfall, der durch eine nicht mit der Schule
-zusammenhängende Beanspruchung des Lehrers oder aus privaten Gründen entsteht, ist wenn möglich vor- oder nachzuholen. Der Entscheid
-darüber steht der den Urlaub gewährenden Behörde zu. Die dadurch
-bedingte Stundenplanänderung ist dem Schulvorsteher oder dem Präsidenten der Schulkommission sowie den Eltern zu melden.
-
-§ 71. 2. Frist zur Einreichung von Urlaubsgesuchen
-1
-Gesuche um länger dauernden Urlaub sind dem Departement für Bildung
-4
-und Kultur ) möglichst frühzeitig unter Kenntnisgabe an die Aufsichtsbehörde einzureichen.
-2
-Im einzelnen gelten für die Einreichung von Gesuchen dieser Art folgende Fristen:
-a) Lehrer, welche zum Militär- oder Zivilschutzdienst aufgeboten werden,
-5
-haben dem Departement für Bildung und Kultur ) sofort nach Empfang
-des Aufgebotes Mitteilung zu machen; Inhalt dieser Mitteilung bildet
-die aufbietende Stelle, das Datum der Einrückung, die Art des Dienstes,
-ihre Einteilung und ihren Grad sowie das Datum der Entlassung, sofern
-dieses nicht feststeht, die voraussichtliche Dauer des Dienstes.
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-2
-3
-
-18
-
-§ 68 Absatz 3 aufgehoben am 27. März 2001.
-Sachüberschrift § 69 Fassung vom 27. März 2001.
-§ 69 Absatz 2 Fassung vom 28. September 1993; GS 92, 951.
-neue Departementsbezeichnung ab 1. August 2000.
-neue Departementsbezeichnung ab 1. August 2000.
-
-413.121.1
-1
-
-b) ... )
-c) Lehrer, welche aus anderen Gründen Urlaub wünschen, haben ihr
-Gesuch in der Regel 6 Wochen vor Urlaubsbeginn einzureichen.
-2
-
-§ 72. ) 3. Urlaub bei Geburt
-Der Urlaub bei Geburt richtet sich nach der Gesetzgebung über das
-Staatspersonal.
+§§ 69. - 72. ... )
 3
 
 § 73. ) Verfahren zum Entzug der Lehrerberechtigung G § 64
@@ -1231,19 +1174,6 @@ ter 5
 § 73 . ) Rechte und Pflichten der Lehrer und Kindergärtnerinnen
 Rechte und Pflichten der Lehrer und Kindergärtnerinnen zur Weiterbildung, insbesondere Umfang, Planung und Ausrichtung der persönlichen
 Weiterbildung sowie die Kostenbeteiligung der Lehrer und Kindergärtnerinnen richten sich nach den Bestimmungen des GAV.
-quater 6
-
-§ 73
-. ) Kostenverteilung
-Die Kosten der Weiterbildung der Lehrer und der Kindergärtnerinnen
-sind vom Kanton, von den Einwohnergemeinden als Arbeitgeberinnen und
-den Lehrern und Kindergärtnerinnen aufzubringen.
-2
-Die Kostenbeteiligung der Lehrer und Kindergärtnerinnen richtet sich
-nach den Bestimmungen des GAV. Soweit der GAV die anteilsmässige
-Auferlegung der Kosten auf den Lehrer bzw. die Kindergärtnerin unter
-Berücksichtigung des Interessengrades vorsieht, legt die kantonale Aufsichtsbehörde den Kostenanteil des Lehrers bzw. der Kindergärtnerin fest.
-1
 
 ________________
 1
@@ -1255,27 +1185,34 @@ ________________
 )
 5
 )
-6
-)
 2
 3
 
-§ 71 Absatz 2 Buchstabe b aufgehoben am 22. Dezember 1998.
-§ 72 Fassung vom 27. März 2001.
+18
+
+§ 68 Absatz 3 aufgehoben am 27. März 2001.
+§§ 69-72 aufgehoben am 8. März 2010.
 § 73 Fassung vom 4. April 2006.
 bis
 § 73 eingefügt am 12. Dezember 2005.
 ter
 § 73 eingefügt am 12. Dezember 2005.
-quater
-§ 73
-eingefügt am 12. Dezember 2005.
-
-19
 
 413.121.1
-3
+quater 1
 
+§ 73
+. ) Kostenverteilung
+1
+Die Kosten der Weiterbildung der Lehrer und der Kindergärtnerinnen
+sind vom Kanton, von den Einwohnergemeinden als Arbeitgeberinnen und
+den Lehrern und Kindergärtnerinnen aufzubringen.
+2
+Die Kostenbeteiligung der Lehrer und Kindergärtnerinnen richtet sich
+nach den Bestimmungen des GAV. Soweit der GAV die anteilsmässige
+Auferlegung der Kosten auf den Lehrer bzw. die Kindergärtnerin unter
+Berücksichtigung des Interessengrades vorsieht, legt die kantonale Aufsichtsbehörde den Kostenanteil des Lehrers bzw. der Kindergärtnerin fest.
+3
 Kanton und Schulgemeinden bzw. Schulträger leisten je einen hälftigen
 Beitrag der nach Abzug der Kostenbeteiligung der Lehrer und Kindergärtnerinnen verbleibenden jährlichen Weiterbildungskosten. Die Absätze 4
 und 5 werden vorbehalten.
@@ -1286,20 +1223,20 @@ Kanton getragen.
 5
 Der Kanton leistet Beiträge nur an die vom Departement für Bildung und
 Kultur anerkannten Veranstaltungen.
-quinquies 1
+quinquies 2
 
 § 73
 . ) Weiterbildungsplanung, Personalführung
 Der Schulleiter begleitet und überprüft die Planung, Ausrichtung und
 Dokumentation der persönlichen Weiterbildung der Lehrer und Kindergärtnerinnen im Rahmen der Personalführung.
-sexies 2
+sexies 3
 
 § 73 . ) Leistungsauftrag
 Das kantonale Weiterbildungsangebot für die Lehrer und Kindergärtnerinnen wird durch den Leistungsauftrag an die Pädagogische Fachhochschule festgelegt.
-3
+4
 
 §§ 74. - 79. ... )
-4
+5
 
 §§ 80. - 83. ... )
 
@@ -1312,12 +1249,15 @@ ________________
 )
 4
 )
+5
+)
 2
 
-20
+quater
 
+§ 73
+eingefügt am 12. Dezember 2005.
 quinquies
-
 § 73
 eingefügt am 12. Dezember 2005.
 sexies
@@ -1325,6 +1265,8 @@ sexies
 eingefügt am 12. Dezember 2005.
 §§ 74-79 aufgehoben am 4. April 2006.
 §§ 80-83 aufgehoben am 22. Dezember 1998.
+
+19
 
 413.121.1
 VI. Teil
@@ -1398,6 +1340,8 @@ ________________
 5
 6
 
+20
+
 § 84 Fassung vom 4. April 2006.
 § 85 Fassung vom 4. April 2006.
 § 86 Absatz 2 und 3 aufgehoben durch § 93 VRG vom 15. November 1970;
@@ -1406,8 +1350,6 @@ GS 85, 244.
 § 90 Fassung vom 4. April 2006.
 §§ 91-94 aufgehoben am 3. September 1985; GS 90, 117.
 § 95 aufgehoben am 4. Juli 2000.
-
-21
 
 413.121.1
 VII. Teil
@@ -1475,16 +1417,16 @@ ________________
 2
 3
 
-22
-
-neue Departementsbezeichnung ab 1. August 2000.
+Neue Departementsbezeichnung ab 1. August 2000.
 § 97 Fassung vom 22. Dezember 1998.
-neue Departementsbezeichnung ab 1. August 2000.
+Neue Departementsbezeichnung ab 1. August 2000.
 bis
 § 97 aufgehoben am 22. Dezember 1998.
-neue Departementsbezeichnung ab 1. August 2000.
+Neue Departementsbezeichnung ab 1. August 2000.
 BGS 413.311.51.
 § 98 Absatz 2 Buchstabe f angefügt am 18. Dezember 2007.
+
+21
 
 413.121.1
 § 99. Genehmigung durch den Kantonsrat
@@ -1499,6 +1441,8 @@ ________________
 1
 
 )
+
+22
 
 Inkrafttreten der Änderungen vom:
 - 10. März 1972 am 15. April 1972;
@@ -1546,6 +1490,5 @@ und 97 auf den 1. Januar 1999.
 - 6. Juni 2006 am 1. Januar 2007;
 - 18. Dezember 2007 (§ 56) am 1. Januar 2008;
 - 18. Dezember 2007 am 1. Januar 2009;
-- 31. März 2009 am 1. Juni 2009.
-
-23
+- 31. März 2009 am 1. Juni 2009;
+- 8. März 2010 am 1. Juli 2010.
