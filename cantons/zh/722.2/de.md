@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "722.2"
 title: "Einführungsgesetz zum Nationalstrassengesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/128086/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/128089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22845"
 format: "pdf"
 ---
@@ -40,11 +40,11 @@ Städte Zürich und Winterthur diesen Städten übertragen.
 3 Die Wahrung von Gemeindeinteressen obliegt dem Gemeinderat.
 § 4. 1 Über die Zulässigkeit baulicher Massnahmen innerhalb der Bauliche
 Projektierungszonen und der Baulinien für Nationalstrassen entschei- Massnahmen
-det, unter Vorbehalt der Genehmigung von Baubewilligungen durch
-das Eidgenössische Departement des Innern, die Direktion der öffentlichen Bauten. Die Beschwerde an das Verwaltungsgericht gegen Rekursentscheide des Regierungsrates ist ausgeschlossen.
-2 Die polizeiliche Prüfung der Projekte auf Grund des eidgenössischen, kantonalen und des Gemeinderechtes durch die zuständigen
+det nach Anhörung des Bundesamtes die zuständige Direktion.18
+2 Die polizeiliche Prüfung der Projekte aufgrund des eidgenössischen, kantonalen und des Gemeinderechtes durch die zuständigen
 Behörden bleibt vorbehalten.
-1. 1. 08 - 59
+
+1. 7. 10 - 69
 
 1
 
@@ -54,9 +54,8 @@ Einführungsgesetz zum Nationalstrassengesetz (EG NSG)
 
 Landerwerb
 
-§ 5. Der Regierungsrat entscheidet endgültig, ob das für den Bau
-der Nationalstrassen erforderliche Land, das nicht freihändig erworben
-werden kann, durch ein Landumlegungsverfahren oder durch Enteignung zu beschaffen ist.
+§ 5.18 Der Regierungsrat entscheidet, ob das für den Bau der
+Nationalstrassen erforderliche Land durch ein Landumlegungsverfahren zu beschaffen ist.
 
 Umlegungen
 von Kulturland
@@ -85,37 +84,47 @@ Vorschriften werden durch Verordnung festgelegt.
 Vorzeitige
 Inbesitznahme
 
-§ 8. Wird das für den Strassenbau erforderliche Land in einem
-Landumlegungsverfahren im Sinne von § 6 oder § 7 ausgeschieden, so
-beschliesst der Regierungsrat endgültig über die vorzeitige Inbesitznahme. Ist die Entschädigung für die vorzeitige Inbesitznahme streitig,
-so hat der Staat das Schätzungsverfahren gemäss dem Gesetz betreffend
-die Abtretung von Privatrechten6 einzuleiten.
+§ 8.18 Wird das für den Strassenbau erforderliche Land in einem
+Landumlegungsverfahren im Sinne von § 6 oder § 7 ausgeschieden,
+beschliesst der Regierungsrat über die vorzeitige Inbesitznahme. Ist
+die Entschädigung für die vorzeitige Inbesitznahme streitig, so hat der
+Staat das Schätzungsverfahren gemäss dem Gesetz betreffend die
+Abtretung von Privatrechten6 einzuleiten.
+§ 9.19
 
-Kleine Landumlegungen
+Stellung
+des Staates
+in Umlegungsverfahren
 
-§ 9. 1 Erfolgt der Landerwerb freihändig oder im Enteignungsverfahren, so kann der Regierungsrat, wo die Verhältnisse es rechtfertigen, im Bereiche der Nationalstrassen einzelne Grenzbereinigungen,
-den Abtausch von Parzellen und ähnliche Massnahmen zur Verbesserung der Grundstückverhältnisse anordnen.
-2 Für das Verfahren sind die Bestimmungen des Planungs- und
-Baugesetzes2 und der Quartierplanverordnung über die Grenzbereinigung sinngemäss anwendbar. Vorbehalten bleiben die durch Verordnung festzulegenden Änderungen, die sich aus der besonderen Zweckbestimmung der Landumlegungen beim Bau von Nationalstrassen
-ergeben.
+§ 10. Der Staat hat in Landumlegungsverfahren gemäss den §§ 6, 7
+und 9 die Stellung eines Beteiligten, auch wenn er nur Land anzutreten
+hat.
+
+Vorsorglicher
+Landerwerb
+
+§ 11. Der Regierungsrat ist befugt, im Bereiche der künftigen
+Nationalstrassen vorsorglich Grundstücke für den Strassenbau oder
+zum Zwecke des Abtausches freihändig zu erwerben.
+§ 12.
+
+Baupflicht und
+Bauausführung
+
 2
+
+1
+
+Der Bau der Nationalstrassen ist Sache des Staates.
 
 Einführungsgesetz zum Nationalstrassengesetz (EG NSG)
 
 722.2
 
-§ 10. Der Staat hat in Landumlegungsverfahren gemäss den §§ 6, 7 Stellung
-und 9 die Stellung eines Beteiligten, auch wenn er nur Land anzutreten des Staates
-in Umlegungshat.
-verfahren
-§ 11. Der Regierungsrat ist befugt, im Bereiche der künftigen Vorsorglicher
-Nationalstrassen vorsorglich Grundstücke für den Strassenbau oder Landerwerb
-zum Zwecke des Abtausches freihändig zu erwerben.
-§ 12. 1 Der Bau der Nationalstrassen ist Sache des Staates.
-Baupflicht und
-2 Der Regierungsrat kann den Bau der im Gebiete der Städte Bauausführung
+2 Der Regierungsrat kann den Bau der im Gebiete der Städte
 Zürich und Winterthur liegenden Teilstrecken diesen Städten übertragen; er trifft die erforderlichen Anordnungen zur Wahrung der
 Interessen des Gesamtwerkes.
+
 § 13. Zur Erteilung der Rechte für den Bau, die Erweiterung und Nebenanlagen
 den Betrieb der Nebenanlagen ist der Regierungsrat unter Vorbehalt
 der bundesrechtlichen Vorschriften10 zuständig.
@@ -139,24 +148,22 @@ beitrag
 2 . . .15
 § 16.17
 
-1. 1. 08 - 59
+V. Zufahrtsstrassen zu den Nationalstrassen
+§ 17. 1 Der Regierungsrat bezeichnet nach Anhören der interes- Bezeichnung;
+Rechtsstellung
+sierten Gemeinden die Zufahrtsstrassen zu den Nationalstrassen.
+2 . . .13
+
+1. 7. 10 - 69
 
 3
 
 722.2
-
-Einführungsgesetz zum Nationalstrassengesetz (EG NSG)
-
-V. Zufahrtsstrassen zu den Nationalstrassen
-Bezeichnung;
-Rechtsstellung
-
-§ 17. 1 Der Regierungsrat bezeichnet nach Anhören der interessierten Gemeinden die Zufahrtsstrassen zu den Nationalstrassen.
-2 . . .13
-
 Bau und
 Verbesserung;
 Kostentragung
+
+Einführungsgesetz zum Nationalstrassengesetz (EG NSG)
 
 § 18. 1 An die Kosten des Neu- oder Ausbaues der Zufahrtsstrassen zu den Nationalstrassen leisten die angeschlossenen Gemeinden
 nach Massgabe ihres Interesses und ihrer finanziellen Leistungsfähigkeit einen Beitrag von 10 bis 35% Prozent der gesamten Aufwendungen für die Strassenzüge. In besonderen Fällen kann der Mindestansatz unterschritten werden. Die Festsetzung der Beiträge ist Sache
@@ -173,8 +180,8 @@ in einer Projektierungszone oder innerhalb der Baulinien bewilligungspflichtige 
 wer vorsätzlich durch unrichtige Angaben, Verschweigen erheblicher Tatsachen oder Vorlegen falscher Pläne die Bewilligung zur Ausführung derartiger baulicher Massnahmen erschleicht,
 wird mit Busse bis zu 5000 Franken bestraft.
 
-Verantwortlichkeit
-für Geschäftsbetriebe
+Verantwortlichkeit für
+Geschäftsbetriebe
 
 § 20. 1 Wird die Übertretung im Geschäftsbetrieb einer juristischen Person, einer Kollektiv- oder Kommanditgesellschaft oder einer
 Einzelfirma begangen, finden die Strafbestimmungen auf die Personen
@@ -189,17 +196,19 @@ Bauteile zu beseitigen, die erforderlichen Änderungen vorzunehmen
 oder die zur Beseitigung von Übelständen nötigen Vorkehrungen zu
 treffen, wird durch die Bestrafung nicht aufgehoben.
 
+VII. Schlussbestimmungen
+Vollzug
+
+§ 22. 1 Der Regierungsrat erlässt auf dem Verordnungsweg die
+ergänzenden Vorschriften5 und trifft die Anordnungen für den Vollzug
+des Bundesgesetzes über die Nationalstrassen9 und des Einführungsgesetzes.
+2 Die Verordnung5 ist vom Kantonsrat zu genehmigen.
 4
 
 Einführungsgesetz zum Nationalstrassengesetz (EG NSG)
 
 722.2
 
-VII. Schlussbestimmungen
-§ 22. 1 Der Regierungsrat erlässt auf dem Verordnungsweg die Vollzug
-ergänzenden Vorschriften5 und trifft die Anordnungen für den Vollzug
-des Bundesgesetzes über die Nationalstrassen9 und des Einführungsgesetzes.
-2 Die Verordnung5 ist vom Kantonsrat zu genehmigen.
 § 23. Das Gesetz tritt nach Annahme durch die Stimmberechtig- Inkrafttreten
 ten und nach der Genehmigung durch den Bundesrat12 auf den vom
 Regierungsrat zu bestimmenden Zeitpunkt in Kraft11.
@@ -228,8 +237,12 @@ seit 1. Januar 1983 (OS 48, 618).
 seit 1. Januar 2008.
 17 Aufgehoben durch G vom 1. Oktober 2007 (OS 62, 568; ABl 2007, 851). In
 Kraft seit 1. Januar 2008.
+18 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
+19 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
 2
 
-1. 1. 08 - 59
+1. 7. 10 - 69
 
 5
