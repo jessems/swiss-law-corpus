@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.10"
 title: "Fachhochschulgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/131827/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/131831/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23460"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ der Wissenmöglichen Folgen der wissenschaftlichen Arbeit unter ethischen schaft
 Gesichtspunkten und im Hinblick auf ihre möglichen Auswirkungen
 auf Mensch und Umwelt.
 3 Die Hochschulen treffen entsprechende Vorkehrungen.
-1. 10. 07 - 58
+1. 7. 10 - 69
 
 1
 
@@ -80,8 +80,7 @@ Kantonsrat
 
 § 7.9 1 Der Kantonsrat übt die Oberaufsicht über die Hochschulen aus.
 2 Der Kantonsrat
-a. beschliesst die Errichtung, Zusammenlegung oder Schliessung
-staatlicher Hochschulen,
+a. beschliesst die Errichtung, Zusammenlegung oder Schliessung staatlicher Hochschulen,
 b. legt die Hauptstandorte der Hochschulen fest,
 c. beschliesst die Globalbudgets der Hochschulen und die weiteren
 Staatsleistungen,
@@ -137,7 +136,7 @@ f. genehmigt die Hochschul- und Departementsordnungen,
 g. genehmigt die Organisationsordnungen von Instituten sowie deren
 Gründung oder Auflösung,
 
-1. 10. 07 - 58
+1. 7. 10 - 69
 
 3
 
@@ -174,8 +173,7 @@ die Assistierenden und die wissenschaftlichen Mitarbeitenden,
 das administrative und technische Personal.
 2 Der Regierungsrat kann weitere Personalkategorien bilden.
 3 Zum Hochschulpersonal gehören auch die mit entsprechenden
-Aufgaben betrauten Mitarbeitenden, die privatrechtlich angestellt
-sind.
+Aufgaben betrauten Mitarbeitenden, die privatrechtlich angestellt sind.
 a.
 b.
 c.
@@ -216,7 +214,7 @@ B. Studierende
 § 17.9 1 Studienanwärterinnen und -anwärter werden zum Stu- Zulassung
 dium zugelassen, wenn sie die Zulassungsvoraussetzungen des Bundesrechts und des kantonalen Rechts erfüllen.
 
-1. 10. 07 - 58
+1. 7. 10 - 69
 
 5
 
@@ -275,8 +273,8 @@ Fachhochschulgesetz (FaHG)
 
 414.10
 
-§ 22.9 1 Die Verordnung regelt die Rechte und Pflichten der Rechtsstellung
-Studierenden sowie der Auditorinnen und Auditoren.
+§ 22.9 1 Die Verordnung regelt die Rechte und Pflichten der Stu- Rechtsstellung
+dierenden sowie der Auditorinnen und Auditoren.
 2 § 16 gilt auch für die Studierenden, falls die Erfindung, das
 Design, das Computerprogramm oder ein anderes urheberrechtlich
 geschütztes Werk im Rahmen des Studiums an einer Hochschule entstanden ist.
@@ -313,7 +311,7 @@ kann Beiräte schaffen,
 sorgt für die Qualitätssicherung,
 beantragt dem Fachhochschulrat das Globalbudget und den Entwicklungs- und Finanzplan,
 
-1. 10. 07 - 58
+1. 7. 10 - 69
 
 7
 
@@ -373,9 +371,9 @@ Fachhochschulgesetz (FaHG)
 414.10
 
 § 29.9 1 Die finanzielle Unterstützung der Hochschulen durch Drittmittel
-Dritte und die Erbringung von Dienstleistungen zu Gunsten Dritter und Dienstdürfen die Freiheit und Verantwortung von Lehre und Forschung nicht leistungen
+Dritte und die Erbringung von Dienstleistungen zugunsten Dritter und Dienstdürfen die Freiheit und Verantwortung von Lehre und Forschung nicht leistungen
 gefährden.
-2 Die Verordnung regelt die Grundsätze für den Einsatz von Drittmitteln und für die Erbringung von Dienstleistungen zu Gunsten Dritter.
+2 Die Verordnung regelt die Grundsätze für den Einsatz von Drittmitteln und für die Erbringung von Dienstleistungen zugunsten Dritter.
 § 30.10 1 Der Regierungsrat legt folgende Gebühren fest:
 Gebühren
 a. Ordentliche
@@ -419,7 +417,7 @@ Gebühren für die Benutzung sozialer, kultureller und sportlicher
 Einrichtungen,
 weitere Benützungsgebühren.
 
-1. 10. 07 - 58
+1. 7. 10 - 69
 
 9
 
@@ -464,18 +462,19 @@ anwendbar erklärt werden.
 5. Teil: Rechtsschutz und Titelschutz
 Rechtsmittel
 
-§ 36.9 1 Anordnungen des Fachhochschulrates sind nach Massgabe des Verwaltungsrechtspflegegesetzes4 anfechtbar.
-2 Anordnungen staatlicher Hochschulen können mit Rekurs bei
-der Rekurskommission der Zürcher Hochschulen angefochten werden. Die Verordnung bezeichnet die Entscheide nichtstaatlicher Schulen, die dem Rekurs an die Rekurskommission unterliegen.
+§ 36.9 1 Anordnungen des Fachhochschulrates können gemäss Verwaltungsrechtspflegegesetz vom 24. Mai 19594 mit Beschwerde beim
+Verwaltungsgericht angefochten werden.11
+
 10
 
 Fachhochschulgesetz (FaHG)
 
 414.10
 
+2 Anordnungen staatlicher Hochschulen können mit Rekurs bei
+der Rekurskommission der Zürcher Hochschulen angefochten werden. Die Verordnung bezeichnet die Entscheide nichtstaatlicher Schulen, die dem Rekurs an die Rekurskommission unterliegen.
 3 Verfügungen über das Ergebnis von Prüfungen und Promotionen
-werden auf Rechtsverletzungen einschliesslich Verletzung von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist
-ausgeschlossen.
+werden auf Rechtsverletzungen einschliesslich Verletzung von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 4 Entscheide der Rekurskommission unterliegen nach Massgabe
 des Verwaltungsrechtspflegegesetzes4 der Beschwerde an das Verwaltungsgericht.
 
@@ -504,20 +503,25 @@ e. Hochschule für Musik und Theater Zürich.
 2 Der Regierungsrat ist ermächtigt, die Hochschulen gemäss Abs. 1
 lit. a, b und d mit der Zürcher Hochschule Winterthur unter dem
 Namen Zürcher Hochschule für Angewandte Wissenschaften zusammenzuführen.
-3 Der Regierungsrat ist ermächtigt, die Hochschule für Musik und
-Theater Zürich mit der Hochschule für Gestaltung und Kunst unter
-dem Namen Zürcher Hochschule der Künste zusammenzuführen.
-§ 40.10 Das Fachhochschulgesetz vom 27. September 1998 wird Aufhebung bisherigen Rechts
-aufgehoben.
 
-1. 10. 07 - 58
+1. 7. 10 - 69
 
 11
 
 414.10
-Änderung bisherigen Rechts
 
 Fachhochschulgesetz (FaHG)
+
+3 Der Regierungsrat ist ermächtigt, die Hochschule für Musik und
+Theater Zürich mit der Hochschule für Gestaltung und Kunst unter
+dem Namen Zürcher Hochschule der Künste zusammenzuführen.
+
+Aufhebung bisherigen Rechts
+
+§ 40.10 Das Fachhochschulgesetz vom 27. September 1998 wird
+aufgehoben.
+
+Änderung bisherigen Rechts
 
 § 41.9 Die nachfolgenden Gesetze werden wie folgt geändert:
 a. Das Gesetz über die Pädagogische Hochschule (PHG) vom
@@ -537,6 +541,8 @@ ABl 2006, 268.
 8 Text siehe OS 62, 189.
 9 In Kraft seit 1. August 2007 (OS 62, 271).
 10 In Kraft seit 1. Januar 2008 (OS 62, 271).
+11 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
 2
 
 12
