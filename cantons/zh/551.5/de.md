@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.5"
 title: "Verordnung über die kantonalen Polizeigefängnisse"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/120117/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/120119/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21749"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ der Direktion der Justiz und des Innern9 sowie der Sicherheitsdirektion11 zusamm
 § 3. 1 Der Gefängnisdienst hat die ihm von den zuständigen Stellen Verwahrung der
 zugewiesenen Personen aufzunehmen. Männer und Frauen, Jugend- Gefangenen
 liche und Erwachsene sind stets getrennt unterzubringen.
-1. 7. 06 - 53
+1. 7. 10 - 69
 
 1
 
@@ -104,14 +104,15 @@ Sicherheitsdirektion11 ausgeübt.
 
 II. Hausordnung
 1. Eintritt und Entlassung der Gefangenen
-§ 12. Die Aufnahme in die Polizeigefängnisse erfolgt auf Grund Aufnahme der
+§ 12. Die Aufnahme in die Polizeigefängnisse erfolgt aufgrund Aufnahme der
 Gefangenen
 einer der nachfolgend genannten schriftlichen Unterlagen:
 a. Polizeilicher Verhaftsrapport oder Transportbefehl einer zuständigen Polizeistelle,
 b. Verhaftsbefehl der gemäss eidgenössischem oder zürcherischem
 Recht zur Ausstellung ermächtigten Behörden oder Beamten,
 c. Anordnung der für den Straf- oder strafrechtlichen Massnahmenvollzug zuständigen Behörden oder Beamten,
-d. Anordnung der für die administrative Festnahme zuständigen Behörden oder der gesetzlich ermächtigten Personen.
+d. Anordnung der für die administrative Festnahme zuständigen
+Behörden oder der gesetzlich ermächtigten Personen.
 § 13. 1 Der Gefangene hat bei seinem Eintritt alle Gegenstände Kontrolle der
 Gefangenen
 vorzulegen, welche er auf sich trägt.
@@ -126,7 +127,7 @@ den Verhaftsgrund Auskunft gibt.
 5 Die Belegung der einzelnen Zellen ist laufend in einem Verzeichnis festzuhalten.
 6 Die Personalien sind auf ihre Richtigkeit zu überprüfen.
 
-1. 7. 06 - 53
+1. 7. 10 - 69
 
 3
 
@@ -145,7 +146,7 @@ Gefangenen,
 Versetzung
 
 § 15. 1 Die Entlassung oder Versetzung eines Gefangenen erfolgt
-auf Grund einer schriftlichen Verfügung der hiezu im Einzelfall zuständigen Stelle.
+aufgrund einer schriftlichen Verfügung der hiezu im Einzelfall zuständigen Stelle.
 2 Der Gefangene hat auf Anordnung des Gefängnispersonals die
 Zellenordnung zu erstellen.
 3 Bei akuter Erkrankung ordnet das Gefängnispersonal das Nötige
@@ -218,7 +219,7 @@ Gefängnisdienst in besonderen Zellen untergebracht.
 Gründen einer besonderen Überwachung bedürfen, sind nach Möglichkeit in einer Zelle mit Fernsehüberwachung unterzubringen. Der
 Betroffene ist über diese Überwachung zu informieren.
 
-1. 7. 06 - 53
+1. 7. 10 - 69
 
 5
 
@@ -269,6 +270,7 @@ Sofern der Verpflegungsbetrieb der Kantonspolizei nicht in der Lage
 ist, diese Kost zu liefern, wird sie von einem Gastwirtschafts- oder
 Spitalbetrieb bezogen. Die Kosten sind vom Gefangenen zu tragen.
 Bei nachweisbarer Mittellosigkeit trägt sie der Staat.
+
 6
 
 Verordnung über die kantonalen Polizeigefängnisse
@@ -300,8 +302,8 @@ sich nach Bedarf zu rasieren. Das Rasierzeug wird vom Gefängnispersonal zur Ver
 Bedarf schneiden zu lassen.
 3 Die Gefangenen dürfen pro Woche einmal warm duschen. Sie
 müssen sich innerhalb von zwei Wochen einer Dusche unterziehen.
-§ 33.8 Die Gefangenen erhalten täglich Gelegenheit zu einem Aufenthalt im
-Freien
+§ 33.8 Die Gefangenen erhalten täglich Gelegenheit zu einem Aufenthalt
+im Freien
 mindestens einstündigen Aufenthalt im Freien.
 § 34. 1 Für Gefangene, die ärztlicher Untersuchung oder Behand- Ärztliche und
 lung bedürfen, zieht der Gefängnisdienst den Arzt zu. Liegen ernst- zahnärztliche
@@ -310,7 +312,7 @@ kantonale Polizeikommandant auf Verlangen des Gefangenen einen
 anderen Arzt. Der Gefangene hat sich den ärztlichen Anordnungen zu
 unterziehen.
 2 Zahnärztliche Behandlungen erfolgen nur, soweit sie unaufschiebbar sind.
-1. 7. 06 - 53
+1. 7. 10 - 69
 
 7
 
@@ -319,7 +321,7 @@ unterziehen.
 Verordnung über die kantonalen Polizeigefängnisse
 
 3 Untersuchungs- und Behandlungskosten werden vom Gefangenen bzw. von der für ihn zahlungspflichtigen Stelle bezogen. Ist dies
-nicht möglich, gehen die Kosten zu Lasten des Staates.
+nicht möglich, gehen die Kosten zulasten des Staates.
 4 Die Folgen von Unfällen in den Gefängnissen werden im Rahmen
 der gesetzlichen Haftpflicht des Staates und eines besonderen Unfallversicherungsvertrages übernommen.
 5 Bei Bedarf kann der kantonale Polizeikommandant die ärztliche
@@ -335,7 +337,8 @@ den Besuch eines Mitarbeiters des Sozialdienstes der Direktion der
 Justiz und des Innern9 zur Hilfe bei persönlichen Schwierigkeiten im
 Zusammenhang mit dem Gefängnisaufenthalt oder der Vorbereitung
 der Entlassung verlangen.
-3 Erfordern die Bemühungen des Seelsorgers oder des Sozialdienstes Kontakt mit Drittpersonen, ist vorgängig die Bewilligung der zuständigen Stelle einzuholen. Für Gaben gilt § 31.
+3 Erfordern die Bemühungen des Seelsorgers oder des Sozialdienstes Kontakt mit Drittpersonen, ist vorgängig die Bewilligung der
+zuständigen Stelle einzuholen. Für Gaben gilt § 31.
 
 Bücher,
 Zeitungen
@@ -380,11 +383,9 @@ werden, soweit es sich nicht um Besprechungen mit dem Verteidiger,
 Seelsorger, Vormund oder Vertretern von Behörden und bei Ausländern dem konsularischen Vertreter seines Heimatstaates handelt.
 § 39.8 1 Besuche sind in der Regel nur von Montag bis Samstag Abwicklung
 von 08.00–10.45 Uhr und 11.45–16.30 Uhr zulässig. Besucher dürfen des Besuchs
-dem Gefangenen nichts direkt übergeben oder von ihm direkt entgegennehmen. Vorbehältlich von Art. 46 Ziffer 3 StGB4 und § 18
-StPO2 werden die Besuche beaufsichtigt. Die Kleider der Besucher
-und die mitgebrachten Effekten können vorgängig kontrolliert und
-durchsucht werden. In begründeten Fällen kann der Gefängnisdienst
-Besuche ausserhalb der festgesetzten Besuchszeiten bewilligen.
+dem Gefangenen nichts direkt übergeben oder von ihm direkt entgegennehmen. Vorbehältlich von Art. 46 Ziffer 3 StGB4 und § 18 StPO2
+werden die Besuche beaufsichtigt. Die Kleider der Besucher und die
+mitgebrachten Effekten können vorgängig kontrolliert und durchsucht werden. In begründeten Fällen kann der Gefängnisdienst Besuche ausserhalb der festgesetzten Besuchszeiten bewilligen.
 2 Besuche bei Personen in Vorbereitungs- und Ausschaffungshaft
 erfolgen unbeaufsichtigt, sofern nicht Sicherheitsgründe im Einzelfall
 eine Beaufsichtigung erfordern.
@@ -396,10 +397,11 @@ sein Umfang eine genügende Kontrolle erheblich erschwert.
 den grundsätzlich über die für den Gefangenen zuständige Stelle gelei- der Briefe
 tet. Verzichtet diese auf die Kontrolle, kann sie durch den Gefängnisdienst vorgenommen werden, wenn Grösse oder Beschaffenheit der
 Sendung ein Sicherheitsrisiko darstellen.6
-2 Beschwerden gegen das Gefängnispersonal oder gegen die für
-den Gefangenen zuständige Stelle werden unkontrolliert an die zuständige Aufsichtsinstanz weitergeleitet.
+2 Beschwerden gegen das Gefängnispersonal oder gegen die für den
+Gefangenen zuständige Stelle werden unkontrolliert an die zuständige
+Aufsichtsinstanz weitergeleitet.
 
-1. 7. 06 - 53
+1. 7. 10 - 69
 
 9
 
@@ -420,7 +422,9 @@ Abs. 3 Satz 1 und Abs. 4 keine Anwendung.7
 9. Disziplin und Disziplinarmassnahmen
 Disziplin
 
-§ 42. Die Gefangenen haben sich korrekt zu benehmen. Sie haben sich den Vorschriften dieser Verordnung, den Weisungen des kantonalen Polizeikommandos und den Anordnungen des Gefängnispersonals zu unterziehen.
+§ 42. Die Gefangenen haben sich korrekt zu benehmen. Sie haben
+sich den Vorschriften dieser Verordnung, den Weisungen des kantonalen Polizeikommandos und den Anordnungen des Gefängnispersonals
+zu unterziehen.
 
 Disziplinarmassnahmen
 
@@ -482,7 +486,7 @@ Gefangene alle drei Tage, erstmals am fünften Tag, Gelegenheit zum
 Einzelspaziergang.
 3 Bei Arreststrafen von mehr als fünf Tagen Dauer wird der Gefangene spätestens am fünften Tag vom Arzt, wenn er vorher in psychiatrischer Behandlung stand, vom Psychiater besucht.
 
-1. 7. 06 - 53
+1. 7. 10 - 69
 
 11
 
@@ -493,14 +497,8 @@ Verordnung über die kantonalen Polizeigefängnisse
 4 Der Arrest wird für alle Gefangenenkategorien gemäss dem Disziplinarentscheid der zuständigen Stelle ausschliesslich in einem der
 Polizeigefängnisse vollzogen.
 
-10. Rekurse
-Rekurse
-
-§ 49.6 Nach den Bestimmungen des Verwaltungsrechtspflegegesetzes kann unter Angabe der Gründe schriftlich Rekurs eingereicht
-werden:
-a. gegen Anordnungen des Gefängnisdienstes beim Chef der kantonalen Sicherheitspolizei,
-b. gegen Anordnungen des Chefs der kantonalen Sicherheitspolizei
-und Weisungen des kantonalen Polizeikommandos bei der Sicherheitsdirektion11.
+10.12
+§ 49.12
 
 III. Besondere Bestimmungen
 Polizeiverhaft in
@@ -527,6 +525,10 @@ Inkrafttreten
 OS 45, 514 und GS IV, 142.
 LS 321.
 3 LS 331.1.
+4 SR 311.0.
+5 Aufgehoben durch RRB vom 5. April 1995 (OS 53, 148). In Kraft seit 1. Mai
+1995.
+6 Fassung gemäss RRB vom 5. April 1995 (OS 53, 148). In Kraft seit 1. Mai 1995.
 2
 
 12
@@ -535,13 +537,9 @@ Verordnung über die kantonalen Polizeigefängnisse
 
 551.5
 
-4
+7
 
-SR 311.0.
-Aufgehoben durch RRB vom 5. April 1995 (OS 53, 148). In Kraft seit 1. Mai
-1995.
-6 Fassung gemäss RRB vom 5. April 1995 (OS 53, 148). In Kraft seit 1. Mai 1995.
-7 Eingefügt durch RRB vom 16. April 1997 (OS 54, 106). In Kraft seit 1. Juni
+Eingefügt durch RRB vom 16. April 1997 (OS 54, 106). In Kraft seit 1. Juni
 1997.
 8 Fassung gemäss RRB vom 16. April 1997 (OS 54, 106). In Kraft seit 1. Juni
 1997.
@@ -551,8 +549,8 @@ Aufgehoben durch RRB vom 5. April 1995 (OS 53, 148). In Kraft seit 1. Mai
 1. Januar 2005.
 11 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
-5
-
-1. 7. 06 - 53
+12 Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 374; ABl 2010, 1242). In
+Kraft seit 1. Juli 2010.
+1. 7. 10 - 69
 
 13
