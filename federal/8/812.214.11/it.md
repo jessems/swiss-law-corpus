@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee"
 lang: "it"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20100401-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e il riconoscimento di altre farmacopee1
 
 812.214.11
 
-del 9 novembre 2001 (Stato 1° gennaio 2010)
+del 9 novembre 2001 (Stato 1° luglio 2010)
 
 L’Istituto svizzero per gli agenti terapeutici (Istituto),
 visto l’articolo 52 capoverso 1 della legge del 15 dicembre 20002 sugli agenti
@@ -37,7 +37,8 @@ Pharmacopoea Europaea, 6a edizione (Ph. Eur. 6), del marzo 20067, il
 supplemento 6.1 alla Pharmacopoea Europaea del marzo 20077, il supplemento 6.2 alla Pharmacopoea Europaea del marzo 20077, il supplemento
 6.3 alla Pharmacopoea Europaea del marzo 20077, il supplemento 6.4 alla
 Pharmacopoea Europaea del marzo 20087, il supplemento 6.5 alla Pharmacopoea Europaea del marzo 20087, il supplemento 6.6 alla Pharmacopoea
-Europaea del marzo 20087 e il supplemento 6.7 alla Pharmacopoea Europaea del marzo 20097;
+Europaea del marzo 20087, il supplemento 6.7 alla Pharmacopoea Europaea del marzo 20097 e il supplemento 6.8 alla Pharmacopoea Europaea del
+giugno 20097;
 
 RU 2001 3008
 1
@@ -53,8 +54,8 @@ RS 812.216
 Nuovo testo giusta il n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari
 e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 6
-Nuovo testo giusta il n. I dell’O dell’Istituto dell'11 dic. 2009, in vigore dal 1° apr. 2010
-(RU 2009 7091).
+Nuovo testo giusta il n. I dell’O del Consiglio d’Istituto del 12 mar. 2010, in vigore dal
+1° lug. 2010 (RU 2010 1313).
 7
 Edita in versione originale dal Consiglio d’Europa. L’edizione originale francese può
 essere ottenuta presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna, alle
@@ -71,7 +72,7 @@ b.
 Sostanze terapeutiche
 
 Pharmacopoea Helvetica, 10a edizione (Ph. Helv. 10), del maggio 20068, il
-supplemento 10.1 alla Pharmacopoea Helvetica del giugno 20078 e il supplemento 10.2 alla Pharmacopoea Helvetica del settembre 20088.
+supplemento 10.1 alla Pharmacopoea Helvetica del giugno 20078, il supplemento 10.2 alla Pharmacopoea Helvetica del settembre 20088 e il supplemento 10.3 alla Pharmacopoea Helvetica del marzo 20108.
 
 Art. 1a9
 
