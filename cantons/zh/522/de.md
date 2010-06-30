@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "522"
 title: "Zivilschutzgesetz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/123760/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/123764/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22261"
 format: "pdf"
 ---
@@ -31,8 +31,7 @@ c. die Kostenteilung zwischen Kanton und Gemeinden.
 § 2. 1 Der Kanton vollzieht das BZG3 und überwacht die Auf- Kanton
 gabenerfüllung durch die Gemeinden. Der Regierungsrat erlässt die a. Grundsatz
 erforderlichen Vollzugsbestimmungen.
-2 Er bezeichnet die für den Zivilschutz zuständige Stelle des
-Kantons.
+2 Er bezeichnet die für den Zivilschutz zuständige Stelle des Kantons.
 § 3. 1 Der Kanton bildet und betreibt eine kantonale Zivilschutz- b. Kantonale
 Zivilschutzorganisation und regelt deren Einsatz.
 organisation
@@ -48,7 +47,7 @@ der Bevölkerung
 § 5. Die Gemeinde bildet eine Zivilschutzorganisation und regelt Gemeinde
 deren Einsatz.
 
-1. 10. 07 - 58
+1. 7. 10 - 69
 
 1
 
@@ -112,7 +111,7 @@ Wiederholungskursen.
 3 Die Gemeinden können Schutzdienstpflichtige für Einsätze aufbieten:
 a. bei Katastrophen und in Notlagen,
 b. für Instandstellungsarbeiten,
-c. für Einsätze zu Gunsten der Gemeinschaft.
+c. für Einsätze zugunsten der Gemeinschaft.
 § 11. Die für den Zivilschutz zuständige Stelle des Kantons ermit- Zuteilung der
 telt in Zusammenarbeit mit den Gemeinden den jährlichen Rekrutie- Schutzdienstrungsbedarf nach Grundfunktionen. Sie teilt die rekrutierten Schutz- pflichtigen
 dienstpflichtigen den Zivilschutzorganisationen zu.
@@ -136,7 +135,7 @@ elektronisch bearbeiten und speichern.
 administrativen Belange der kommunalen Zivilschutzorganisationen
 verantwortlich ist.
 
-1. 10. 07 - 58
+1. 7. 10 - 69
 
 3
 
@@ -223,12 +222,12 @@ Kostentragung
 2 Der Kanton kann sich an den von den Gemeinden zu tragenden für Einsätze
 Kosten beteiligen.
 3 Kanton und Gemeinden können für Instandstellungsarbeiten und
-Einsätze zu Gunsten der Gemeinschaft die Kosten dem Veranstalter
+Einsätze zugunsten der Gemeinschaft die Kosten dem Veranstalter
 bzw. dem Nutzniesser ganz oder teilweise auferlegen.
 § 22. Der Kanton kann für Dienstleistungen und Kontrollen im Gebühren
 Bereich des baulichen Zivilschutzes Gebühren erheben.
 
-1. 10. 07 - 58
+1. 7. 10 - 69
 
 5
 
@@ -236,11 +235,12 @@ Bereich des baulichen Zivilschutzes Gebühren erheben.
 
 Zivilschutzgesetz (ZSG)
 
-G. Schadenersatzansprüche und Strafverfolgung
-Schadenersatzansprüche
+G. Schadenersatz- und Rückgriffsansprüche; Strafverfolgung4
+Schadenersatz
+und Rückgriff
 
-§ 23. Der Regierungsrat behandelt Schadenersatzansprüche im
-Sinne von Art. 60 ff. und Art. 66 f. BZG3.
+§ 23.4 Der Regierungsrat behandelt Schadenersatzansprüche und
+Rückgriffsforderungen im Sinne von Art. 67 Abs. 1 BZG3.
 
 Strafverfolgung
 
@@ -260,6 +260,8 @@ aufgehoben.
 OS 62, 219. Inkrafttreten: 1. August 2007.
 ABl 2006, 652.
 3 SR 520.1.
+4 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
 2
 
 6
