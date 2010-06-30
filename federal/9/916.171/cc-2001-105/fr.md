@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/105"
 title: "Ordonnance du 10 janvier 2001 sur la mise en circulation des engrais (Ordonnance sur les engrais, OEng)"
 short: "OEng"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-105-20081001-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-105-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la mise en circulation des engrais
 916.171
 
 (Ordonnance sur les engrais, OEng)
-du 10 janvier 2001 (Etat le 1er octobre 2008)
+du 10 janvier 2001 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 148a, al. 3, 158, al. 2, 159a, 160, al. 1 à 5, 161, 164 et 177 de la loi du
@@ -126,8 +126,7 @@ risque pour l’environnement et, partant, pour l’être humain, lorsqu’il es
 c.
 
 il est garanti que, s’il en est fait usage conformément aux prescriptions, les
-denrées alimentaires et les objets usuels fabriqués à partir de produits de
-base traités avec ces matières satisfont aux exigences de la législation sur les
+denrées alimentaires et les objets usuels fabriqués à partir de produits de base traités avec ces matières satisfont aux exigences de la législation sur les
 denrées alimentaires;
 
 d.13 il ne contient que des substances qui, dans la mesure où elles relèvent de
@@ -580,7 +579,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1e
 (RO 2007 6295).
 RS 814.911
 Nouvelle teneur selon le ch. 12 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6295).
 
@@ -656,7 +655,7 @@ Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 
 (RO 2007 6295).
 RS 814.911
 Nouvelle teneur selon le ch. 12 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 
 9
 
@@ -805,7 +804,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1e
 (RO 2007 6295).
 RS 814.911
 Nouvelle teneur selon le ch. 12 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 
 11
 
@@ -869,7 +868,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1e
 (RO 2007 6295).
 RS 814.911
 Nouvelle teneur selon le ch. 12 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 
 916.171
 
@@ -1071,6 +1070,48 @@ f.
 
 le mode d’emploi.
 
+2bis Le nom et l’adresse de l’entreprise responsable de la mise en circulation ou de
+
+l’importation peuvent être remplacés par le nom et l’adresse du responsable de la
+mise sur le marché dans l’EEE selon l’art. 10, ch. 2.2, de la directive 1999/45/CE60
+s’il s’agit d’engrais minéraux, d’engrais à oligo-éléments nutritifs ou d’amendements minéraux et que ceux-ci:
+
+58
+59
+60
+
+a.
+
+correspondent à un type d’engrais de la liste des engrais;
+
+b.
+
+sont importés depuis un Etat membre de l’EEE;
+
+Anciennement avant l’art. 24. Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en
+vigueur depuis le 1er janv. 2008 (RO 2007 6295).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6295).
+Directive 1999/45/CE du Parlement européen et du Conseil du 31 mai 1999 concernant le
+rapprochement des dispositions législatives, réglementaires et administratives des Etats
+membres relatives à la classification, à l’emballage et à l’étiquetage des préparations
+dangereuses, JO L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par la
+directive 2006/8/CE, JO L 19 du 24.1.2006, p. 12.
+
+15
+
+916.171
+
+Agriculture
+
+c.
+
+sont destinés à des utilisateurs professionnels, et
+
+d.
+
+ont été communiqués conformément aux art. 61 à 69 OChim61.62
+
 3 Pour autant que les recommandations suisses de fumure sont disponibles, un mode
 
 d’emploi n’est pas nécessaire pour les produits et types d’engrais en question remis
@@ -1084,21 +1125,7 @@ matière d’étiquetage prévues à l’al. 2, let. d, sont remplies lors de la
 6 Le département règle les indications spécifiques supplémentaires concernant les
 
 différents types d’engrais.
-
-58
-59
-
-Anciennement avant l’art. 24. Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en
-vigueur depuis le 1er janv. 2008 (RO 2007 6295).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6295).
-
-15
-
-916.171
-Art. 2460
-
-Agriculture
+Art. 2463
 
 Etiquetage des produits issus de la fermentation et du compostage
 
@@ -1131,6 +1158,14 @@ considérée comme le bulletin de livraison.
 3 Si des engrais de ferme, qui n’ont pas été traités par méthanisation, sont remis en
 
 sacs, une inscription sera apposée sur le sac qui contiendra les données suivantes:
+
+61
+62
+
+63
+
+16
+
 a.
 
 les indications énumérées à l’art. 23;
@@ -1150,8 +1185,17 @@ la teneur en matière sèche et en matière organique;
 e.
 
 la teneur en azote total, en phosphore et en potassium.
+RS 813.11
+Introduit par le ch. 3 de l'annexe à l'O du 19 mai 2010 sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, en vigueur depuis le
+1er juillet 2010 (RO 2010 2631).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6295).
 
-Art. 24a61
+916.171
+
+Engrais
+
+Art. 24a64
 
 Mode d’emploi
 
@@ -1169,14 +1213,6 @@ b.
 des indications sur l’entreposage, la neutralisation et l’élimination.
 
 Le mode d’emploi ne doit pas contenir d’indications ou de remarques qui:
-
-60
-61
-
-62
-
-16
-
 a.
 
 entraînent une utilisation non appropriée susceptible de menacer la fertilité
@@ -1185,19 +1221,7 @@ du sol, de détériorer l’état des eaux et de l’air ou de porter atteinte �
 b.
 
 enfreignent les restrictions et interdictions d’utilisation selon l’annexe 2.6 de
-l’ORRChim62.
-
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6295).
-Introduit par le ch. II 18 de l’O du 18 mai 2005 sur l’abrogation et la modification du
-droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis
-le 1er août 2005 (RO 2005 2695). Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007,
-en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
-RS 814.81
-
-916.171
-
-Engrais
+l’ORRChim65.
 
 3 Lors de la remise de compost ou de digestats, le mode d’emploi doit respecter la
 quantité autorisée pour des besoins moyens, conformément à l’ORRChim.
@@ -1208,7 +1232,7 @@ considération les recommandations de fumure applicables aux acheteurs concerné
 engrais de ferme à un utilisateur final (notamment par contrats de prise en charge),
 les données de base pour la fumure élaborées par les stations fédérales de recherches
 agronomiques sont considérées comme le mode d’emploi.
-Art. 24b63
+Art. 24b66
 
 Tâches des détenteurs d’installations de compostage et
 de méthanisation
@@ -1237,6 +1261,26 @@ les autres indications du bulletin de livraison.
 
 dix ans. Sur demande, ils doivent le mettre à la disposition de l’office, des autorités
 cantonales et des tiers désignés par l’office.
+
+64
+
+65
+66
+
+Introduit par le ch. II 18 de l’O du 18 mai 2005 sur l’abrogation et la modification du
+droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis
+le 1er août 2005 (RO 2005 2695). Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007,
+en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
+RS 814.81
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6295).
+
+17
+
+916.171
+
+Agriculture
+
 4 Au lieu de tenir un registre au sens des al. 1 à 3, la remise de compost et de diges-
 
 tats peut être saisie de manière électronique par une application web permettant de
@@ -1249,29 +1293,14 @@ requises pour leur épandage.
 6 Si des engrais de ferme sont remis par une exploitation agricole pratiquant la garde
 
 d’animaux ou la méthanisation, les dispositions correspondantes de l’ordonnance du
-28 octobre 1998 sur la protection des eaux64 sont applicables.
+28 octobre 1998 sur la protection des eaux67 sont applicables.
 7 Les détenteurs d’installations doivent, conformément aux instructions de l’office,
 
 faire effectuer les analyses nécessaires pour assurer que les exigences mentionnées à
-l’art. 21a ainsi qu’à l’annexe 2.6, ch. 2.2.1 de l’ORRChim65 sont satisfaites. Ils
+l’art. 21a ainsi qu’à l’annexe 2.6, ch. 2.2.1 de l’ORRChim68 sont satisfaites. Ils
 veillent à ce que les résultats des analyses soient mis sans délai à la disposition de
 l’office et des autorités cantonales.
-
-63
-64
-65
-
-Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6295).
-RS 814.201
-RS 814.81
-
-17
-
-916.171
-Art. 2566
-
-Agriculture
+Art. 2569
 
 Déclaration des engrais génétiquement modifiés
 
@@ -1284,7 +1313,7 @@ X génétiquement modifié».
 accord avec les autres offices participant à la procédure d’homologation,
 l’office peut accorder exceptionnellement des dérogations à l’obligation de déclaration pour des engrais contenant, indépendamment de la volonté du fabricant ou de
 l’importateur, des traces d’organismes génétiquement modifiés autorisés, à raison de
-moins de 0,1 % masse. 67
+moins de 0,1 % masse. 70
 
 Art. 26
 
@@ -1296,19 +1325,42 @@ citaires que s’ils sont homologués. La publicité ne doit pas contenir d’in
 fallacieuses.
 2 Toute publicité (prospectus, annonces, etc.) doit indiquer clairement:
 
+67
+68
+69
+
+70
+71
+
+18
+
 a.
 
 la dénomination commerciale ou le nom de la ligne de produits;
 
 b.
 
-une indication spécifiant qu’il s’agit d’engrais.68
+une indication spécifiant qu’il s’agit d’engrais.71
+
+RS 814.201
+RS 814.81
+Nouvelle teneur selon le ch. I 7 de l’O du 19 nov. 2003 sur les modifications
+d’ordonnances dues à la loi sur le génie génétique, en vigueur depuis le 1er janv. 2004
+(RO 2003 4793).
+Nouvelle teneur selon le ch. 12 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6295).
+
+916.171
+
+Engrais
 
 Chapitre 6
 
 Information et statistique de commercialisation
 
-Art. 2769
+Art. 2772
 
 Information du public
 
@@ -1321,31 +1373,7 @@ Statistique de commercialisation
 Les entreprises et les personnes qui fabriquent ou mettent en circulation des engrais
 sont tenues de fournir sur demande à l’office des renseignements sur les produits et
 les quantités commercialisés. La statistique de commercialisation est régie par les
-dispositions de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux70.
-
-66
-
-67
-68
-69
-70
-
-18
-
-Nouvelle teneur selon le ch. I 7 de l’O du 19 nov. 2003 sur les modifications
-d’ordonnances dues à la loi sur le génie génétique, en vigueur depuis le 1er janv. 2004
-(RO 2003 4793).
-Nouvelle teneur selon le ch. 12 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6295).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6295).
-RS 431.012.1
-
-916.171
-
-Engrais
+dispositions de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux73.
 
 Chapitre 7
 
@@ -1361,7 +1389,7 @@ des prescriptions qui en découlent relèvent de l’office; il lui incombe en p
 d’autoriser les engrais et de contrôler l’annonce obligatoire.
 2 Les cantons vérifient que les engrais mis en circulation sont conformes aux prescriptions de la présente ordonnance et que les interdictions d’utilisation fondées sur
 celle-ci sont respectées. L’office exécute ces tâches à titre subsidiaire et coordonne
-les tâches d’exécution des cantons.71
+les tâches d’exécution des cantons.74
 3 Les organes chargés de l’exécution peuvent prélever, faire prélever ou exiger des
 
 échantillons et les analyser ou les faire analyser.
@@ -1373,51 +1401,42 @@ versé d’indemnité aux entreprises ni aux personnes qui produisent, fabriquen
 chaque année – aux frais de l’entreprise ou de la personne qui produit, fabrique, importe, réemballe, transforme ou met en circulation les engrais – un échantillon par
 produit ou, si le comportement de l’entreprise ou de la personne le justifie, plusieurs
 échantillons du produit.
+
+72
+73
+74
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6295).
+RS 431.012.1
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4923).
+
+19
+
+916.171
 Art. 30
+
+Agriculture
 
 Collaboration entre autorités
 
 1 L’office consulte les services fédéraux dont les domaines de compétence sont tou-
 
 chés. Cette collaboration est régie par les art. 62a et 62b de la loi fédérale du
-21 mars 1997 sur l’organisation du gouvernement et de l’administration72.73
+21 mars 1997 sur l’organisation du gouvernement et de l’administration75.76
 2 S’agissant des engrais qui consistent en des organismes génétiquement modifiés ou
 
 pathogènes ou qui contiennent de tels organismes, l’office dirige et coordonne la
-procédure, en tenant compte de l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement74.75
+procédure, en tenant compte de l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement77.78
 3 L’office ainsi que l’organe de réception des notifications et les organes d’évalua-
 
-tion au sens de l’OChim76 se mettent mutuellement à disposition, dans la mesure où
+tion au sens de l’OChim79 se mettent mutuellement à disposition, dans la mesure où
 cela est nécessaire à l’accomplissement de leurs tâches, les données qu’ils ont recueillies dans le cadre de la présente ordonnance, de l’ordonnance sur les produits
 chimiques ou d’autres actes législatifs régissant la protection de l’être humain ou de
-71
-72
-73
-
-74
-75
-76
-
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4923).
-RS 172.010
-Nouvelle teneur selon le ch. II 18 de l’O du 18 mai 2005 sur l’abrogation et la
-modification du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur
-depuis le 1er août 2005 (RO 2005 2695).
-RS 814.911
-Nouvelle teneur selon le ch. 12 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
-RS 813.11
-
-19
-
-916.171
-
-Agriculture
-
 l’environnement contre des substances, des préparations et des objets. Pour ce faire,
-des systèmes automatisés d’appel de données peuvent être mis en place. 77
-Art. 30a78
+des systèmes automatisés d’appel de données peuvent être mis en place. 80
+Art. 30a81
 
 Compétences de l’office
 
@@ -1438,11 +1457,49 @@ reconnaître et conseiller les laboratoires qui analysent les engrais;
 d.
 
 fournir la documentation nécessaire aux conseils techniques au sens de
-l’art. 21 ORRChim79 concernant l’utilisation des engrais.
+l’art. 21 ORRChim82 concernant l’utilisation des engrais.
 
 2 Il peut autoriser, pour une durée limitée, la remise de compost ou de digestats qui
 
-dépassent de 50 % au plus les valeurs limites fixées à l’annexe 2.6, ch. 2.2.1, ORRChim:80
+dépassent de 50 % au plus les valeurs limites fixées à l’annexe 2.6, ch. 2.2.1, ORRChim:83
+
+75
+76
+
+77
+78
+79
+80
+
+81
+
+82
+83
+
+20
+
+RS 172.010
+Nouvelle teneur selon le ch. II 18 de l’O du 18 mai 2005 sur l’abrogation et la
+modification du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur
+depuis le 1er août 2005 (RO 2005 2695).
+RS 814.911
+Nouvelle teneur selon le ch. 12 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+RS 813.11
+Introduit par le ch. II 18 de l’O du 18 mai 2005 sur l’abrogation et la modification du
+droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le 1er août
+2005 (RO 2005 2695).
+Introduit par le ch. II 18 de l’O du 18 mai 2005 sur l’abrogation et la modification du
+droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le 1er août
+2005 (RO 2005 2695).
+RS 814.81
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6295).
+
+916.171
+
+Engrais
+
 a.
 
 si le dépassement des valeurs limites est exceptionnel ou dure au maximum
@@ -1458,7 +1515,7 @@ d’apport de l’installation concernée.
 
 de digestats pouvant être remise est restreinte de manière à ce que la charge en
 polluants par hectare ne soit pas supérieure à ce qu’elle serait si les valeurs limites
-fixées à l’annexe 2.6, ch. 2.2.1, al. 1, ORRChim étaient respectées.81
+fixées à l’annexe 2.6, ch. 2.2.1, al. 1, ORRChim étaient respectées.84
 4 L’office et les laboratoires reconnus au sens de l’al. 1, let. c, peuvent prélever à
 
 tout moment des échantillons auprès des fabricants d’engrais, notamment dans les
@@ -1470,32 +1527,6 @@ Tâches des organes douaniers
 1 Les organes douaniers informent l’office sur l’importation d’engrais.
 2 Les organes douaniers peuvent confisquer ou refouler à la frontière les engrais désignés par l’office dont la mise en circulation n’est pas autorisée en Suisse ainsi que
 les engrais importés par des personnes n’ayant pas l’autorisation requise.
-77
-
-78
-
-79
-80
-81
-
-20
-
-Introduit par le ch. II 18 de l’O du 18 mai 2005 sur l’abrogation et la modification du
-droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le 1er août
-2005 (RO 2005 2695).
-Introduit par le ch. II 18 de l’O du 18 mai 2005 sur l’abrogation et la modification du
-droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le 1er août
-2005 (RO 2005 2695).
-RS 814.81
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6295).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6295).
-
-916.171
-
-Engrais
-
 3 Les décisions prises en vertu de l’al. 2 peuvent faire l’objet d’une opposition dans
 
 les dix jours à compter de leur notification.
@@ -1512,7 +1543,24 @@ tillons et aux analyses.
 2 Il fixe les écarts admissibles entre la valeur mesurée et la teneur déclarée en subs-
 
 tances déterminant ou diminuant la valeur des engrais (tolérances). Font exception
-les valeurs limites fixées à l’annexe 2.6, ch. 2.2 et 5.1, al. 1, let. a, ORRChim82.83
+les valeurs limites fixées à l’annexe 2.6, ch. 2.2 et 5.1, al. 1, let. a, ORRChim85.86
+
+84
+85
+86
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6295).
+RS 814.81
+Nouvelle teneur selon le ch. II 18 de l’O du 18 mai 2005 sur l’abrogation et la
+modification du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur
+depuis le 1er août 2005 (RO 2005 2695).
+
+21
+
+916.171
+
+Agriculture
 
 Chapitre 8
 
@@ -1523,13 +1571,13 @@ Art. 33
 Abrogation du droit en vigueur
 
 L’ordonnance du 26 janvier 1994 sur la mise dans le commerce des engrais et des
-produits assimilés aux engrais84 est abrogée.
+produits assimilés aux engrais87 est abrogée.
 Art. 34
 
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée dans l’annexe.
-Art. 3585
+Art. 3588
 
 Dispositions transitoires concernant la modification
 du 14 novembre 2007
@@ -1547,141 +1595,32 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2001.
 
-82
-83
+87
+88
 
-84
-85
+22
 
-RS 814.81
-Nouvelle teneur selon le ch. II 18 de l’O du 18 mai 2005 sur l’abrogation et la
-modification du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur
-depuis le 1er août 2005 (RO 2005 2695).
 [RO 1994 700, 1999 303 ch. I 14 2748 annexe 5 ch. 5]
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6295).
 
-21
+Engrais
 
 916.171
-
-Agriculture
-
 Annexe
 (art. 34)
 
 Modification du droit en vigueur
-Les actes législatifs ci-dessous sont modifiés comme suit:
+...89
 
-1. Ordonnance du 19 septembre 1983 sur les toxiques86
-Remplacement d’une expression
-A l’art. 17a, al. 1, let. a, b, c, et al. 2, ainsi qu’aux art. 17c et 17d, l’expression
-«matière auxiliaire de l’agriculture» est remplacée par «produit phytosanitaire».
-Art. 1a, al. 1
-...
-Titre précédant l’art. 17a
-...
-Art. 17a, titre médian et al. 1, phrase introductive
-...
-Titre précédant l’art. 17e
-...
-Art. 17e
-...
-Art. 17f
-...
-Art. 38a, al. 3, let. b et c
-...
-Art. 38b, al. 1
-...
-86
+89
 
-22
-
-[RO 1983 1387 1516, 1986 1254 art. 70 ch. 1, 1987 1026, 1992 1175, 1997 697 ch. II 2,
-1999 56 1362 2036, 2001 522 annexe ch. 1 3294 ch. II 5, 2002 1406 1517, 2003 5421 ch.
-II 1. RO 2005 2695 ch. I 3]
-
-Engrais
-
-916.171
-
-Art. 38c
-...
-Art. 48c, al. 1
-...
-Art. 74, al. 2, 2e phrase
-...
-
-2. Ordonnance du 9 juin 1986 sur les substances87
-Remplacement d’expressions
-Aux art. 21, al. 1, let. c, 59, let. a, et 60, al. 1 et 3, let. a, l’expression «engrais et
-produits assimilés aux engrais» est remplacée par «engrais».
-Dans les art. 20, al. 1, let. a, 21, al. 1bis et 4, 59, let. a, et 64, al. 3, let. b,
-l’expression «ordonnance du 26 janvier 1994 sur les engrais» est remplacée par
-«ordonnance du 10 janvier 2001 sur les engrais».
-Annexe 4.5
-Remplacement d’une expression
-Dans l’intitulé ainsi qu’aux ch. 21, 25, al. 1, let. c à f, et al. 5, 31, al. 1, et 33, al. 1, 3
-et 4, l’expression «engrais et produits assimilés aux engrais» est remplacée par «engrais».
-Ch. 1, al. 2, let. a, b, phrase introductive, et d à g, ainsi qu’al. 3 à 5
-...
-3 ancien al. 4.
-4 ancien al. 5.
-5 ancien al. 6.
-
-Ch. 25, al. 1, let. a et g
-...
-
-87
-
-[RO 1986 1254, 1988 911, 1989 270 1214 2420, 1991 1981 2106, 1992 1749, 1994 678,
-1995 1491 art. 440 ch. 2 4425 annexe 1 ch. II 14 5505, 1997 697, 1998 2009 2863
-annexe 5 ch. 3, 1999 39 1362 2045 annexe 2 ch. 3, 2000 703 ch. II 9 1949 art. 22 al. 2,
-2001 522 annexe ch. 2 1758 3294 ch. II 6, 2003 940 1345 5421 ch. II 2, 2004 3209
-4037 ch I 7. RO 2005 2695 ch. I 1]
+Les modifications peuvent être consultées au RO 2001 522.
 
 23
 
 916.171
 
-Agriculture
-
-Ch. 3a
-...
-
-3. Ordonnance du 28 octobre 1998 sur la protection des eaux88
-Annexe 4
-Remplacement d’une expression
-Aux ch. 212, phrase introductive et let. a, 221, al. 2, et 222, al. 2, l’expression «engrais et produits assimilés aux engrais» est remplacée par «engrais».
-
-4. Ordonnance du 25 août 1999 sur la dissémination dans
-l’environnement89
-Remplacement d’une expression
-A l’art. 13, al. 2, let. f, l’expression «ordonnance du 26 janvier 1994 sur les engrais»
-est remplacée par «ordonnance du 10 janvier 2001 sur les engrais».
-
-5. Ordonnance du 22 septembre 1997 sur l’agriculture biologique et
-la désignation des produits végétaux et des denrées alimentaires
-biologiques90
-Remplacement d’une expression
-A l’art. 12, al. 2, l’expression «engrais et produits assimilés aux engrais» est remplacée par «engrais».
-
-6. Ordonnance du 30 novembre 1992 sur les forêts91
-Remplacement d’une expression
-A l’art. 27, al. 1, l’expression «engrais et produits assimilés aux engrais» est remplacée par «engrais».
-
-88
-89
-
-90
-91
-
 24
 
-RS 814.201. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-[RO 1999 2748, 2001 1191 art. 51 ch. 2 3294 ch. II 9, 2003 4793 ch. I 2, 2004 4801
-art. 14, 2005 973 ch. II 2603 art. 8 ch. 1 2695 ch. II 14 3035 art. 69 ch. 2,
-2006 4705 ch. II 81. RO 2008 4377 art. 60].
-RS 910.18. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 921.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Agriculture
