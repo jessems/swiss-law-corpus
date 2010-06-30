@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "732.1"
 title: "Gesetz betreffend die Elektrizitätswerke des Kantons Zürich"
 lang: "de"
-version: "2007-05-20"
-source: "https://www.lexfind.ch/tolv/130757/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/130761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23240"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ betreffend die Elektrizitätswerke des Kantons Zürich
 (EKZ-Gesetz)
 (vom 19. Juni 1983)1
 § 1. Die Elektrizitätswerke des Kantons Zürich (EKZ) sind eine Rechtsform
-selbständige Anstalt des kantonalen öffentlichen Rechts mit Sitz in
+selbstständige Anstalt des kantonalen öffentlichen Rechts mit Sitz in
 Zürich.
 § 2. Die EKZ versorgen den Kanton wirtschaftlich, sicher und Zweck
 umweltgerecht mit elektrischer Energie; ausgenommen ist das Gebiet
@@ -41,14 +41,13 @@ decken, solange diese in der Lage sind, zu annehmbaren Bedingungen
 zu liefern.
 2 Vorbehalten bleibt der Strombezug aus eigenen Anlagen und aus
 Werken Dritter gemäss § 7.
-§ 7. 1 Erzeugung, Übertragung und Verwendung elektrischer Verhältnis
-Energie durch Private auf ihren Grundstücken zum Eigenbedarf ist zu Dritten
-gestattet. Organisationen des öffentlichen Rechts dürfen selbst
-erzeugte elektrische Energie nur für den Bedarf des betreffenden
-Werks verwenden.
+§ 7. 1 Erzeugung, Übertragung und Verwendung elektrischer Ener- Verhältnis
+gie durch Private auf ihren Grundstücken zum Eigenbedarf ist gestat- zu Dritten
+tet. Organisationen des öffentlichen Rechts dürfen selbst erzeugte
+elektrische Energie nur für den Bedarf des betreffenden Werks verwenden.
 2 Die Wiederverkäufer sind berechtigt, die elektrische Energie in
 ihrem Absatzgebiet selbst zu verteilen.
-1. 10. 07 - 58
+1. 7. 10 - 69
 
 1
 
@@ -69,21 +68,26 @@ die Eigenart von Industrie, Gewerbe, Landwirtschaft, Haushalt und
 Wiederverkäufern nach Möglichkeit berücksichtigt.
 3 Die Bezügergruppen tragen nach Art und Wertigkeit ihres Energiebezugs angemessen an die Aufwendungen der EKZ bei.
 
+Rechtsschutz
+
+§ 8 a.6 1 Gegen Anordnungen der Direktion der EKZ kann Rekurs
+beim Verwaltungsrat erhoben werden.
+2 Anordnungen des Verwaltungsrates können mit Beschwerde
+beim Verwaltungsgericht angefochten werden.
+
 Oberaufsicht
 
 § 9. 1 Die EKZ stehen unter der Oberaufsicht des Kantonsrates.
 Sie unterbreiten ihm jährlich Geschäftsbericht und Rechnung zur
 Genehmigung.
-2 Die zuständige Kommission des Kantonsrates prüft, ob die
-Jahresrechnung und die allgemeine Geschäftspolitik der EKZ den
-gesetzlichen Bestimmungen entsprechen, und stellt dem Kantonsrat
-Antrag über die Genehmigung der Jahresrechnung und des Geschäftsberichts.5
+2 Die zuständige Kommission des Kantonsrates prüft, ob die Jahresrechnung und die allgemeine Geschäftspolitik der EKZ den gesetzlichen Bestimmungen entsprechen, und stellt dem Kantonsrat Antrag
+über die Genehmigung der Jahresrechnung und des Geschäftsberichts.5
 
 Organisation
 
 § 10. 1 Die Organe der EKZ sind:
-a. der Verwaltungsrat;
-b. der Leitende Ausschuss;
+a. der Verwaltungsrat,
+b. der Leitende Ausschuss,
 c. die Direktion.
 2 Der Verwaltungsrat besteht aus 15 Mitgliedern. Zwei werden
 vom Regierungsrat aus seiner Mitte und 13 vom Kantonsrat gewählt.
@@ -97,18 +101,16 @@ Beteiligungen
 
 § 11. Die EKZ können sich zur Erfüllung ihrer Aufgaben an andern Unternehmungen beteiligen.
 
-Haftung
-
-§ 12. Die Mitglieder des Verwaltungsrates und des Leitenden
-Ausschusses haften den EKZ und dem Staat für den Schaden, den sie
-durch vorsätzliche oder fahrlässige Verletzung ihrer Pflichten verursacht haben. Ansprüche aus dieser Haftung sind durch den Kantonsrat
-beim Verwaltungsgericht geltend zu machen.
 2
 
 EKZ-Gesetz
 
 732.1
 
+§ 12. Die Mitglieder des Verwaltungsrates und des Leitenden Haftung
+Ausschusses haften den EKZ und dem Staat für den Schaden, den sie
+durch vorsätzliche oder fahrlässige Verletzung ihrer Pflichten verursacht haben. Ansprüche aus dieser Haftung sind durch den Kantonsrat
+beim Verwaltungsgericht geltend zu machen.
 § 13. 1 Die EKZ sind von allen Staats- und Gemeindesteuern Steuerfreiheit
 befreit.
 2 Sie sind von den Grundsteuern befreit, sofern die Grundstücke
@@ -132,8 +134,10 @@ LS 175.2.
 4 Text siehe OS 48, 753.
 5 Fassung gemäss G vom 16. April 2007 (OS 62, 261; ABl 2007, 161). In Kraft
 seit 20. Mai 2007.
+6 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
 2
 
-1. 10. 07 - 58
+1. 7. 10 - 69
 
 3
