@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "130.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/66816/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/66818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12992"
 format: "pdf"
 ---
@@ -36,29 +36,60 @@ b. selbständige und unselbständige öffentlich-rechtliche Anstalten, sofern
 keine besonderen gesetzlichen Vorschriften3 bestehen;
 c. Private, soweit ihnen Staatsaufgaben übertragen sind.
 3
-
-Dieses Gesetz wird auf die Gerichte und andern Justizbehörden
-angewendet, soweit sie nicht richterlich handeln und die Gesetzgebung über
-die Gerichtsorganisation4 keine abweichenden Vorschriften enthält.
+Dieses Gesetz wird auf die Gerichte und andern Justizbehörden angewendet, soweit sie nicht richterlich handeln und die Gesetzgebung über die Gerichtsorganisation4 keine abweichenden Vorschriften enthält.
 4
 
-Die Vorschriften über das Verwaltungsverfahren, ausgenommen die
-Verfahrenskosten, gelten auch für die Gemeinden und andern öffentlichrechtlichen Körperschaften.5
+Die Vorschriften über das Verwaltungsverfahren, ausgenommen die Verfahrenskosten, gelten auch für die Gemeinden und andern öffentlichrechtlichen Körperschaften.5
+1
+
+2
+3
+
+4
+
+LB XXIV, 320; geändert durch Nachtrag zur Kantonsverfassung vom 29. November
+1998, in Kraft seit 29. November 1998 (LB XXV, 150), Nachtrag zur Kantonsverfassung
+(Staatsleitungsreform zur Verkleinerung des Regierungsrates auf fünf Mitglieder) vom
+2. Dezember 2001, in Kraft seit 1. Juli 2002 (ABl 2001, Anhang: Abstimmungsvorlage
+vom 2. Dezember 2001, S. 72), Nachtrag zum Gesetz über die Ausübung der politischen Rechte (Abstimmungsgesetz) vom 23. Oktober 2003, in Kraft seit 1. Januar
+2004 (ABl 2003, 1230), das Allgemeine Gebührengesetz vom 21. April 2005, in Kraft
+seit 1. Juli 2005 (ABl 2005, 553), Nachtrag vom 1. Dezember 2005, in Kraft seit
+1. Januar 2006 (ABl 2005, 1520), das Gesetz über den Kantonsrat (Kantonsratsgesetz)
+vom 21. April 2005, in Kraft seit 30. Juni 2006 (ABl 2005, 516), das Gesetz über die
+Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März
+2007, in Kraft seit 1. August 2007 (ABl 2007, 420), das Gesetz über die Umsetzung der
+Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (ABl 2007, 1114), das Gesetz über den Datenschutz (Datenschutzgesetz) vom 25. Januar 2008, in Kraft seit
+1. November 2008 (ABl 2008, 146 und 1847), die Ausführungsbestimmungen über die
+Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009
+(ABl 2008, 1987), und den Nachtrag zum Kantonsratsgesetz vom 26. Juni 2009, in
+Kraft seit 1. Juli 2009 (ABl 2009, 1078), das Gesetz über die Justizreform vom 21. Mai
+2010, in Kraft seit 1. Januar 2011, z.T. 1. Juli 2010 (ABl 2010, 1030 und 1327)
+GDB 101
+Gesetz über die Obwaldner Kantonalbank (Kantonalbankgesetz) vom 27. Januar 2006
+(GDB 661.1); Gesetz über das Elektrizitätswerk Obwalden vom 22. September 2004
+(GDB 663.1); Gesundheitsgesetz vom 20. Oktober 1991 (GDB 810.1) und Spitalverordnung vom 24. Oktober 1991 (GDB 830.11); Einführungsgesetz zum Bundesgesetz
+über die Alters- und Hinterlassenenversicherung vom 25. Januar 2002 (GDB 853.1);
+Verordnung zum Bundesgesetz über die Invalidenversicherung vom 19. November
+1993 (GDB 853.31)
+Gesetz über die Gerichtsorganisation vom 22. September 1996 (GDB 134.1)
+
+Staatsverwaltungsgesetz
+
 Art. 2
+
+130.1
 
 Leistungsauftrag und Arbeitsweise
 
 1
 
 Die Staatsverwaltung erfüllt die Aufgaben im öffentlichen Interesse nach
-den Grundsätzen der Gesetzmässigkeit, der Zweckmässigkeit, der
-Verhältnismässigkeit und der Wirtschaftlichkeit.
+den Grundsätzen der Gesetzmässigkeit, der Zweckmässigkeit, der Verhältnismässigkeit und der Wirtschaftlichkeit.
 2
-
-Ihre Organe (Behörden, Departemente und Amtsstellen) arbeiten bei
-gemeinsamen Aufgaben zusammen und wenden moderne Führungs- und
+Ihre Organe (Behörden, Departemente und Amtsstellen) arbeiten bei gemeinsamen Aufgaben zusammen und wenden moderne Führungs- und
 Organisationsinstrumente an. Sie handeln im Rahmen ihrer Zuständigkeit
 selbständig.
+
 Art. 3
 
 Information
@@ -74,12 +105,7 @@ Grundsatz
 
 Die Staatsverwaltung unterstützt den Kantonsrat bei der Ausübung seiner
 Befugnisse.
-
-Staatsverwaltungsgesetz
-
 Art. 5
-
-130.1
 
 Regierungsrat
 
@@ -92,9 +118,7 @@ Departemente und Amtsstellen
 
 1
 
-Der Regierungsrat lässt durch die Departemente und Amtsstellen
-Sekretariats- und im Einzelfall Sachbearbeiterdienste für die vorberatenden
-Kommissionen leisten.
+Der Regierungsrat lässt durch die Departemente und Amtsstellen Sekretariats- und im Einzelfall Sachbearbeiterdienste für die vorberatenden Kommissionen leisten.
 2
 
 ...6
@@ -111,14 +135,30 @@ Stabsstellen
 
 Das Kantonsratsgesetz bestimmt die Aufgaben der Staatskanzlei und des
 Ratssekretariats.8
+
 2
 
-Die Finanzkontrolle steht als fachlich unabhängiges Fachorgan der
-Finanzaufsicht der Geschäfts- und Rechnungsprüfungskommission des
-Kantonsrates zur Verfügung. Die Finanzhaushaltsverordnung bestimmt die
-Aufgaben im einzelnen.
+Die Finanzkontrolle steht als fachlich unabhängiges Fachorgan der Finanzaufsicht der Geschäfts- und Rechnungsprüfungskommission des Kantonsrates zur Verfügung. Die Finanzhaushaltsverordnung bestimmt die Aufgaben
+im einzelnen.
 3.9
 Art. 8 bis Art. 1410
+5
+6
+7
+8
+9
+10
+
+Geändert durch Anhang zum Datenschutzgesetz (Ziff. 1.) (ABl 2008, 152) sowie Berichtigung (ABl 2008, 1847)
+Aufgehoben durch Art. 66 Bst. a des Kantonsratsgesetzes vom 21. April 2005
+Aufgehoben durch Art. 66 Bst. a des Kantonsratsgesetzes vom 21. April 2005
+Geändert durch Nachtrag zum Kantonsratsgesetz vom 26. Juni 2009
+Aufgehoben durch Anhang zum Datenschutzgesetz (Ziff. 1.)
+Aufgehoben durch Anhang zum Datenschutzgesetz (Ziff. 1.)
+
+Staatsverwaltungsgesetz
+
+130.1
 
 II. Zuständigkeit und Organisation von Regierungsrat und Verwaltung
 1. Regierungsrat
@@ -137,12 +177,10 @@ Der Landammann leitet den Regierungsrat.
 2
 
 Der Landammann:
-a. sorgt dafür, dass der Regierungsrat seine Aufgaben rechtzeitig,
-zweckmässig und koordiniert an die Hand nimmt und abschliesst;
+a. sorgt dafür, dass der Regierungsrat seine Aufgaben rechtzeitig, zweckmässig und koordiniert an die Hand nimmt und abschliesst;
 b. bereitet die Verhandlungen des Regierungsrates vor und schlichtet in
 strittigen Fragen;
-c. wacht darüber, dass die Aufsicht des Regierungsrates über die
-Kantonsverwaltung zweckmässig organisiert und ausgeübt wird;
+c. wacht darüber, dass die Aufsicht des Regierungsrates über die Kantonsverwaltung zweckmässig organisiert und ausgeübt wird;
 d. kann jederzeit Abklärungen über bestimmte Angelegenheiten anordnen
 und schlägt gegebenenfalls dem Regierungsrat geeignete Massnahmen
 vor.
@@ -155,11 +193,7 @@ einzelne Mitglieder übertragen wird.
 
 Die Stellvertretung obliegt dem Landstatthalter.
 
-Staatsverwaltungsgesetz
-
 Art. 17
-
-130.1
 
 Vorsorgliche Massnahmen, Präsidialverfügungen
 
@@ -168,48 +202,37 @@ Vorsorgliche Massnahmen, Präsidialverfügungen
 In dringlichen Fällen ordnet der Landammann vorsorgliche Massnahmen
 an.
 2
+Ist die Einberufung einer Sitzung oder die Durchführung eines ausserordentlichen Verfahrens nicht möglich, so entscheidet der Landammann durch
+Präsidialverfügung. Die Präsidialverfügung ist nachträglich dem Regierungsrat zur Genehmigung zu unterbreiten.
 
-Ist die Einberufung einer Sitzung oder die Durchführung eines
-ausserordentlichen Verfahrens nicht möglich, so entscheidet der
-Landammann durch Präsidialverfügung. Die Präsidialverfügung ist
-nachträglich dem Regierungsrat zur Genehmigung zu unterbreiten.
 Art. 18
 
 Departementsvorsteherin und Departementsvorsteher
 
-Jedes Mitglied des
-Staatsverwaltung.
+Jedes Mitglied des Regierungsrates führt ein Departement der Staatsverwaltung.
 Art. 19
-
-Regierungsrates
-
-führt
-
-ein
-
-Departement
-
-der
+1
 
 Befugnisse
-
-1
 
 Der Regierungsrat übt seine verfassungsmässigen Befugnisse (Art. 76 KV)
 namentlich aus, indem er:
 a. die Staatstätigkeit leitet, plant und koordiniert;
-b. sicherstellt, dass die Staatsaufgaben zielgerichtet, rechtmässig,
-wirkungsvoll und dienstleistungsgerecht erfüllt werden;
+b. sicherstellt, dass die Staatsaufgaben zielgerichtet, rechtmässig, wirkungsvoll und dienstleistungsgerecht erfüllt werden;
 c. die Notwendigkeit und Wirtschaftlichkeit der Aufgabenerfüllung laufend
 überprüft;
 d. die Organisation der Staatsverwaltung bestimmt, soweit sie nicht durch
 die Gesetzgebung festgelegt ist;
-e. die ihm zugewiesenen Wahlen und Anstellungen vornimmt und den
-Departementen im Rahmen der vom Kantonsrat bewilligten Stellen das
-Personal zuteilt;
+e. die ihm zugewiesenen Wahlen und Anstellungen vornimmt und den Departementen im Rahmen der vom Kantonsrat bewilligten Stellen das Personal zuteilt;
 f. die Vertretung des Staates in zwischenstaatlichen und nichtstaatlichen
 Einrichtungen bezeichnet.
+
+Staatsverwaltungsgesetz
+
+130.1
+
 2
+
 Der Regierungsrat nimmt die Anstellung der Departementssekretärinnen
 und -sekretäre sowie der Amtsleiterinnen und -leiter selbst vor und bestimmt
 die Wahl- und Anstellungsbefugnisse der Departemente.
@@ -217,44 +240,33 @@ die Wahl- und Anstellungsbefugnisse der Departemente.
 
 Der Regierungsrat kann für bestimmte Organisationseinheiten Leistungsaufträge erteilen und den dafür erforderlichen Grad der Eigenständigkeit
 bestimmen. Er kann die Erfüllung öffentlicher Aufgaben Dritten übertragen
-oder hiefür eine privatrechtliche Trägerschaft gründen, wenn eine
-wirtschaftliche und wirksame Aufgabenerfüllung gewährleistet ist und die
-öffentlichen Interessen gewahrt sind.11
+oder hiefür eine privatrechtliche Trägerschaft gründen, wenn eine wirtschaftliche und wirksame Aufgabenerfüllung gewährleistet ist und die öffentlichen
+Interessen gewahrt sind.11
 
 4
 
 Der Regierungsrat sorgt für eine geeignete Verwaltungssteuerung, um die
-Notwendigkeit, Wirtschaftlichkeit und Wirksamkeit der staatlichen
-Aufgabenerfüllung sowie die Arbeitsweise der zuständigen Amtsstellen
-laufend zu überprüfen.
+Notwendigkeit, Wirtschaftlichkeit und Wirksamkeit der staatlichen Aufgabenerfüllung sowie die Arbeitsweise der zuständigen Amtsstellen laufend zu
+überprüfen.
 Art. 20
 
 Zusammenwirken mit Bund und Kantonen
 
 1
-Der Regierungsrat vertritt den Kanton gegenüber dem Bund, unter
-Vorbehalt der verfassungsmässigen Befugnisse des Kantonsrates (Art. 70
-Ziff. 12 KV).
+Der Regierungsrat vertritt den Kanton gegenüber dem Bund, unter Vorbehalt der verfassungsmässigen Befugnisse des Kantonsrates (Art. 70 Ziff. 12
+KV).
 2
 
-Der Regierungsrat wirkt mit andern Kantonen zusammen. Er kann
-insbesondere im Rahmen seiner Rechtsetzungs- und Verwaltungsbefugnisse mit ihnen Vereinbarungen abschliessen.
+Der Regierungsrat wirkt mit andern Kantonen zusammen. Er kann insbesondere im Rahmen seiner Rechtsetzungs- und Verwaltungsbefugnisse mit
+ihnen Vereinbarungen abschliessen.
 3
 
-Die Departemente und Amtsstellen verkehren im Rahmen ihrer
-Zuständigkeit unmittelbar mit den Bundesstellen und den Stellen anderer
-Kantone.
-
-Staatsverwaltungsgesetz
-
+Die Departemente und Amtsstellen verkehren im Rahmen ihrer Zuständigkeit unmittelbar mit den Bundesstellen und den Stellen anderer Kantone.
 Art. 21
-
-130.1
 
 Staatskanzlei
 
-Die Staatskanzlei ist allgemeine Stabsstelle des Regierungsrates und
-diesem administrativ unterstellt.
+Die Staatskanzlei ist allgemeine Stabsstelle des Regierungsrates und diesem administrativ unterstellt.
 2. Departemente
 Art. 22
 
@@ -262,9 +274,9 @@ Gliederung
 
 1
 
-Die Departemente werden in Ämter, Abteilungen und Dienststellen
-gegliedert. In diesem Gesetz werden Ämter, Abteilungen und Dienststellen
-unter dem Begriff Amtsstellen zusammengefasst.
+Die Departemente werden in Ämter, Abteilungen und Dienststellen gegliedert. In diesem Gesetz werden Ämter, Abteilungen und Dienststellen unter
+dem Begriff Amtsstellen zusammengefasst.
+
 2
 
 Den Departementen können allgemeine Stabs- und Dienstleistungsstellen
@@ -289,26 +301,29 @@ Zuständigkeit und Stellvertretung
 
 1
 
-Für das Departement handelt die Departementsvorsteherin oder der
-Departementsvorsteher.
+Für das Departement handelt die Departementsvorsteherin oder der Departementsvorsteher.
+11
+
+Geändert durch Nachtrag zur Kantonsverfassung vom 2. Dezember 2001
+
+Staatsverwaltungsgesetz
+
+130.1
+
 2
 
 Der Regierungsrat bezeichnet ein stellvertretendes Departement, wenn das
 zuständige Departement befangen oder Vorinstanz ist.
 3
 
-Ist die Departementsvorsteherin oder der Departementsvorsteher im
-Ausstand oder verhindert, so tritt an deren Stelle die Departementsvorsteherin oder der Departementsvorsteher des stellvertretenden
-Departementes.
+Ist die Departementsvorsteherin oder der Departementsvorsteher im Ausstand oder verhindert, so tritt an deren Stelle die Departementsvorsteherin
+oder der Departementsvorsteher des stellvertretenden Departementes.
 Art. 25
 
 Organisationsverordnung
 
 Der Kantonsrat regelt die Geschäftsordnung des Regierungsrates sowie die
-Organisation der Staatsverwaltung durch Verordnung. Er kann den
-Regierungsrat ermächtigen, die nähere Organisation der Departemente
-festzulegen sowie die nähere Organisation der Amtsstellen an das
-zuständige Departement weiter zu übertragen.
+Organisation der Staatsverwaltung durch Verordnung. Er kann den Regierungsrat ermächtigen, die nähere Organisation der Departemente festzulegen sowie die nähere Organisation der Amtsstellen an das zuständige Departement weiter zu übertragen.
 3. Finanzhaushalt
 Art. 26
 
@@ -320,18 +335,13 @@ Der Finanzhaushalt des Kantons wird nach den anerkannten Grundsätzen
 der Rechnungsführung öffentlicher Haushalte geführt.
 2
 
-Die Rechnungslegung des Kantons soll mit den Rechnungen anderer
-Gemeinwesen vergleichbar sein.
+Die Rechnungslegung des Kantons soll mit den Rechnungen anderer Gemeinwesen vergleichbar sein.
 Art. 26a12
 1
 
 Haushaltsgleichgewicht
 
 Die Laufende Rechnung ist mittelfristig auszugleichen.
-
-Staatsverwaltungsgesetz
-
-130.1
 
 2
 
@@ -341,105 +351,80 @@ ausserordentlichen Ereignissen.
 3
 
 Zur Sicherung des Haushaltsgleichgewichts bedarf eine Mehrausgabe oder
-Saldoverschlechterung
-gegenüber
-dem
-Voranschlagsentwurf
-des
-Regierungsrats der Zustimmung der Mehrheit der Mitglieder des
-Kantonsrats.
+Saldoverschlechterung gegenüber dem Voranschlagsentwurf des Regierungsrats der Zustimmung der Mehrheit der Mitglieder des Kantonsrats.
 Art. 27
 
 Ausgaben
 
 1
-Jede Ausgabe bedarf
-Voranschlagskredites.
 
-einer
-
-gesetzlichen
-
-Grundlage
-
-sowie
-
-eines
-
+Jede Ausgabe bedarf einer gesetzlichen Grundlage sowie eines Voranschlagskredites.
 2
+
 Besteht für eine Ausgabe kein Voranschlagskredit oder reicht dieser nicht
 aus, so ist ein Nachtragskredit einzuholen. Die Verordnung bestimmt die
 Voraussetzungen für die ausnahmsweise Kreditüberschreitung, insbesondere bei zwingenden und dringlichen Ausgaben.
 3
 
-Bei allen finanzwirksamen Vorlagen an den Kantonsrat weist der
-Regierungsrat auf deren wirtschaftlichen und finanziellen Folgen hin. Er
-schlägt die Art der Finanzierung vor.13
+Bei allen finanzwirksamen Vorlagen an den Kantonsrat weist der Regierungsrat auf deren wirtschaftlichen und finanziellen Folgen hin. Er schlägt
+die Art der Finanzierung vor.13
 4
+
 Beschlüsse des Kantonsrats über frei bestimmbare, für den gleichen
 Zweck bestimmte einmalige Ausgaben von mehr als zehn Millionen Franken
 und jährlich wiederkehrende Ausgaben von mehr als zwei Millionen Franken
 bedürfen einer Dreifünftelmehrheit der anwesenden Mitglieder. Dies gilt auch
-bei
-Gesetzesund
-Verordnungserlassen
-sowie
-interkantonalen
-Vereinbarungen, die Ausgaben in dieser Höhe zur Folge haben.14
+bei Gesetzes- und Verordnungserlassen sowie interkantonalen Vereinbarungen, die Ausgaben in dieser Höhe zur Folge haben.14
+
+12
+13
+14
+
+Eingefügt durch Nachtrag vom 1. Dezember 2005
+Eingefügt durch Nachtrag vom 1. Dezember 2005
+Eingefügt durch Nachtrag vom 1. Dezember 2005
+
+Staatsverwaltungsgesetz
 
 Art. 27a15
+
+130.1
 
 Programmvereinbarungen mit dem Bund
 
 1
+
 Der Regierungsrat ist im Rahmen des Staatsvoranschlagskredits für den
-Abschluss
-von
-Programmvereinbarungen
-gemäss
-Art. 20a
-des
-Subventionsgesetzes16 zuständig.
+Abschluss von Programmvereinbarungen gemäss Art. 20a des Subventionsgesetzes16 zuständig.
 2
-
-Hat die Erfüllung der Vereinbarung für den Kanton Kosten zur Folge,
-welche die Ausgabenbefugnis des Regierungsrats übersteigen, so ist dafür
-die Bewilligung eines entsprechenden Rahmenkredits durch den Kantonsrat
-einzuholen. Der Regierungsrat beschliesst die Kredite für die einzelnen
-Vorhaben nach Massgabe des Staatsvoranschlagskredits.
+Hat die Erfüllung der Vereinbarung für den Kanton Kosten zur Folge, welche die Ausgabenbefugnis des Regierungsrats übersteigen, so ist dafür die
+Bewilligung eines entsprechenden Rahmenkredits durch den Kantonsrat
+einzuholen. Der Regierungsrat beschliesst die Kredite für die einzelnen Vorhaben nach Massgabe des Staatsvoranschlagskredits.
 3
+Der Regierungsrat regelt die Einzelheiten, insbesondere auch übergangsrechtliche Bestimmungen, in Ausführungsbestimmungen. Er kann darin die
+Befugnis zum Abschluss von Programmvereinbarungen einem Departement
+übertragen.
 
-Der Regierungsrat regelt die Einzelheiten, insbesondere auch
-übergangsrechtliche Bestimmungen, in Ausführungsbestimmungen. Er kann
-darin die Befugnis zum Abschluss von Programmvereinbarungen einem
-Departement übertragen.
 Art. 28
-1
 
 Gebundene und freie Ausgaben
+
+1
 
 Eine Ausgabe gilt als gebunden, wenn sie:
 a. durch einen Rechtssatz oder ein Gerichtsurteil grundsätzlich und dem
 Umfang nach vorgeschrieben wird;
-b. zur Erfüllung einer gesetzlich geordneten Verwaltungsaufgabe
-erforderlich ist;
+b. zur Erfüllung einer gesetzlich geordneten Verwaltungsaufgabe erforderlich ist;
 c. sich aus der Erfüllung eines von der zuständigen Behörde genehmigten
 Vertrages zwingend ergibt;
-d. für die Werterhaltung und den zeitgemässen Unterhalt und Umbau
-bestehender Bausubstanz und deren Ausstattung erforderlich ist;
+d. für die Werterhaltung und den zeitgemässen Unterhalt und Umbau bestehender Bausubstanz und deren Ausstattung erforderlich ist;
 e. für Mietzinskosten für Räumlichkeiten, die der staatlichen Aufgabenerfüllung dienen, erforderlich ist;
 f. zum Ersatz bestehender, nicht mehr den Anforderungen genügender
 technischer Einrichtungen, Apparate und Anlagen erforderlich ist.
-
-Staatsverwaltungsgesetz
-
-130.1
-
 2
 
 Im übrigen gilt eine Ausgabe als frei bestimmbar, wenn:
-a. der zuständigen Behörde bezüglich der Höhe, dem Zeitpunkt der
-Vornahme oder anderer wesentlicher Modalitäten eine verhältnismässig
+a. der zuständigen Behörde bezüglich der Höhe, dem Zeitpunkt der Vornahme oder anderer wesentlicher Modalitäten eine verhältnismässig
 grosse Handlungsfreiheit zusteht;
 b. ein Gesetz die Ausgabe als frei bestimmbar qualifiziert.
 3
@@ -449,54 +434,48 @@ kann der Kantonsrat abschliessend im Rahmen des Staatsvoranschlages
 beschliessen.
 Art. 29
 
-Delegation von Ausgabenbefugnissen und besondere
-Rechnungen
+Delegation von Ausgabenbefugnissen und besondere Rechnungen
 
 1
-Der Regierungsrat kann die ihm durch Verfassung oder Gesetz
-übertragenen Ausgabenbefugnisse teilweise an die Departemente und die
-Staatskanzlei sowie andere Amtsstellen delegieren und sie im übertragenen
-Bereich für das Finanz- und Rechnungswesen verantwortlich erklären.
+
+Der Regierungsrat kann die ihm durch Verfassung oder Gesetz übertragenen Ausgabenbefugnisse teilweise an die Departemente und die Staatskanzlei sowie andere Amtsstellen delegieren und sie im übertragenen Bereich für das Finanz- und Rechnungswesen verantwortlich erklären.
 2
 
 Für Anstalten ohne Rechtspersönlichkeit, Betriebe und Amtsstellen, die
-nach unternehmerischen Grundsätzen geführt werden oder aus andern
-besonderen Gründen über eine grössere finanzielle Autonomie verfügen
-müssen, kann der Regierungsrat die Führung einer besonderen Rechnung
-bewilligen und deren Kostendeckungsgrad vorgeben.
+nach unternehmerischen Grundsätzen geführt werden oder aus andern besonderen Gründen über eine grössere finanzielle Autonomie verfügen müssen, kann der Regierungsrat die Führung einer besonderen Rechnung bewilligen und deren Kostendeckungsgrad vorgeben.
+
+15
+16
+
+Eingefügt durch das Gesetz über die Umsetzung der NFA (Ziff. III. 1.)
+SR 616.1 (BBl 2005, 6305, 6311)
+
+Staatsverwaltungsgesetz
+
+130.1
+
 3
 
 Die besonderen Rechnungen sind als Teil des Voranschlags und der
 Staatsrechnung besonders auszuweisen. Bei den besonderen Rechnungen
 ist nur dann ein Nachtragskredit einzuholen, wenn der Saldo von Aufwand
-und Ertrag der Laufenden Rechnung voraussichtlich den Saldo der
-vorhandenen Voranschlagskredite überschreiten wird.
+und Ertrag der Laufenden Rechnung voraussichtlich den Saldo der vorhandenen Voranschlagskredite überschreiten wird.
 Art. 30
 
 Finanzkontrolle
 
 1
 
-Die Finanzkontrolle ist fachlich
-Regierungsrates für die Finanzaufsicht.
-
-unabhängiges
-
-Fachorgan
-
-des
+Die Finanzkontrolle ist fachlich unabhängiges Fachorgan des Regierungsrates für die Finanzaufsicht.
 
 2
+Die Finanzkontrolle verkehrt im Rahmen ihrer Kontroll- und Prüfungstätigkeit unmittelbar mit den Departementen und Amtsstellen der Staatsverwaltung.
 
-Die Finanzkontrolle verkehrt im Rahmen ihrer Kontroll- und Prüfungstätigkeit unmittelbar mit den Departementen und Amtsstellen der
-Staatsverwaltung.
 Art. 31
 
 Finanzhaushaltsverordnung
 
-Der Kantonsrat regelt den Finanzhaushalt, die Grundsätze der
-Rechnungsführung, der Finanzplanung und Finanzkontrolle im einzelnen
-durch Verordnung.
+Der Kantonsrat regelt den Finanzhaushalt, die Grundsätze der Rechnungsführung, der Finanzplanung und Finanzkontrolle im einzelnen durch Verordnung.
 
 III. Staatsdienst
 1. Allgemeine Bestimmungen
@@ -507,12 +486,7 @@ Wählbarkeitsvoraussetzungen
 Für die Wahl in eine kantonale Verwaltungsbehörde muss der für das
 Stimmrecht (Art. 46 Abs. 1 KV) erforderliche Wohnsitz spätestens mit dem
 Amtsantritt gegeben sein. In kantonale Kommissionen können ausnahmsweise auch Fachleute berufen werden, welche die Stimmrechtsvoraussetzung im Kanton nicht erfüllen.
-
-Staatsverwaltungsgesetz
-
 Art. 33
-
-130.1
 
 Amts- und Dienstpflichten
 
@@ -539,8 +513,22 @@ Art. 34
 
 Art. 3520
 
+17
+18
+19
+20
+
+Aufgehoben durch Nachtrag zur Kantonsverfassung vom 29. November 1998
+Aufgehoben durch Nachtrag zum Abstimmungsgesetz vom 23. Oktober 2003
+Aufgehoben durch Nachtrag zur Kantonsverfassung vom 29. November 1998
+Aufgehoben durch Art. 66 Bst. c des Kantonsratsgesetzes vom 21. April 2005
+
+Staatsverwaltungsgesetz
+
 Art. 36
 1
+
+130.1
 
 Amtsgeheimnis
 
@@ -551,6 +539,7 @@ Wer im Staatsdienst steht, unterliegt dem Amtsgeheimnis.
 Geheimzuhalten sind Angelegenheiten, die ihrer Natur nach oder nach
 besonderer Vorschrift geheim sind.
 3
+
 Das Amtsgeheimnis besteht nach der Auflösung des Dienstverhältnisses
 weiter.
 4
@@ -558,7 +547,6 @@ weiter.
 Die Departementsvorsteherin oder der Departementsvorsteher kann die
 Bekanntgabe von Angelegenheiten, die dem Amtsgeheimnis unterliegen,
 bewilligen oder anordnen.
-
 Art. 37
 
 Verbot der Geschenkannahme
@@ -572,9 +560,7 @@ Passives Wahlrecht von Angestellten
 1
 
 Als hauptamtliches Dienst- oder Arbeitsverhältnis, bei welchem das passive
-Wahlrecht gemäss Art. 50 KV eingeschränkt ist, gilt ein Dienst- oder
-Arbeitsverhältnis von mindestens 60 Prozent oder mehr der
-Normalarbeitszeit.
+Wahlrecht gemäss Art. 50 KV eingeschränkt ist, gilt ein Dienst- oder Arbeitsverhältnis von mindestens 60 Prozent oder mehr der Normalarbeitszeit.
 2
 
 Wer in einem Dienst- oder Arbeitsverhältnis mit dem Kanton steht, bedarf
@@ -584,19 +570,11 @@ des Regierungsrates.
 3
 
 Die Bewilligung kann verweigert werden, wenn die Erfüllung der kantonalen
-Dienstpflichten in zeitlicher oder sachlicher Hinsicht beeinträchtigt wird,
-namentlich bei:
-a. Angestellten, die bei Aufsichtsfunktionen des Kantons gegenüber
-Gemeindebehörden mitwirken oder
-b. Angestellten, die beim Kanton in einem gleichen oder ähnlichen
-Sachbereich tätig sind.
-
-Staatsverwaltungsgesetz
-
+Dienstpflichten in zeitlicher oder sachlicher Hinsicht beeinträchtigt wird, namentlich bei:
+a. Angestellten, die bei Aufsichtsfunktionen des Kantons gegenüber Gemeindebehörden mitwirken oder
+b. Angestellten, die beim Kanton in einem gleichen oder ähnlichen Sachbereich tätig sind.
 Art. 39
 1
-
-130.1
 
 Arbeitsbedingungen
 
@@ -618,26 +596,29 @@ Der Kanton pflegt als Arbeitgeber die Sozialpartnerschaft.
 
 2
 
-Der Regierungsrat informiert die Vertretungen des Personals und hört
-diese an, bevor er Vorschriften erlässt oder ändert, welche die
-Rechtsstellung des Personals betreffen.
+Der Regierungsrat informiert die Vertretungen des Personals und hört diese an, bevor er Vorschriften erlässt oder ändert, welche die Rechtsstellung
+des Personals betreffen.
 3
 
 Der Regierungsrat wählt eine Personalkommission. Der Kantonsrat regelt
 Zusammensetzung und Aufgaben durch Verordnung.
 Art. 41
+1
 
 Stellenplan
 
-1
-
 Über die Schaffung oder Aufhebung von Personalstellen wird mit dem
-Staatsvoranschlag, mit einer Sachvorlage oder durch Nachtragskredit
-entschieden.
+Staatsvoranschlag, mit einer Sachvorlage oder durch Nachtragskredit entschieden.
+
+Staatsverwaltungsgesetz
+
+130.1
+
 2
+
 Der Regierungsrat ist ermächtigt, zum Abbau eines Arbeitsüberhanges
-oder für die Erledigung besonderer Aufgaben zeitlich befristete
-Aushilfsstellen zu bewilligen.
+oder für die Erledigung besonderer Aufgaben zeitlich befristete Aushilfsstellen zu bewilligen.
+
 3
 
 Der Regierungsrat bestimmt den für die Stellenbewertung massgebenden
@@ -673,11 +654,6 @@ Sie dürfen den Verwaltungsorganen wirtschaftlicher oder gemeinnütziger
 Unternehmungen und Organisationen nur angehören, wenn es im Interesse
 des Kantons nötig ist. Der Regierungsrat informiert über diese Tätigkeiten im
 Geschäftsbericht.
-
-Staatsverwaltungsgesetz
-
-130.1
-
 b. Staatspersonal
 Art. 45
 
@@ -685,18 +661,14 @@ Art und Begründung des Dienstverhältnisses
 
 1
 
-Das Dienstverhältnis des Staatspersonals wird im Rahmen der
-gesetzlichen Vorschriften durch öffentlich-rechtlichen Vertrag begründet.
+Das Dienstverhältnis des Staatspersonals wird im Rahmen der gesetzlichen Vorschriften durch öffentlich-rechtlichen Vertrag begründet.
 2
+
 Bei Wahl durch das Volk oder den Kantonsrat schliesst der Regierungsrat
 mit den Bewerberinnen und Bewerbern vorsorglich einen öffentlichrechtlichen Dienstvertrag mit dem entsprechenden Wahlvorbehalt ab.
 3
 
-In besonderen Fällen kann ein zivilrechtlicher Arbeitsvertrag
-abgeschlossen werden, namentlich bei Aushilfspersonal, Lehr- oder
-Praktikumsverhältnissen oder bei befristeten Arbeitsverhältnissen. Soweit
-dieser keine abweichende Bestimmungen enthält, finden die Vorschriften
-des Obligationenrechts Anwendung.
+In besonderen Fällen kann ein zivilrechtlicher Arbeitsvertrag abgeschlossen werden, namentlich bei Aushilfspersonal, Lehr- oder Praktikumsverhältnissen oder bei befristeten Arbeitsverhältnissen. Soweit dieser keine abweichende Bestimmungen enthält, finden die Vorschriften des Obligationenrechts Anwendung.
 Art. 46
 1
 
@@ -708,7 +680,19 @@ Die ersten drei Monate gelten als Probezeit.
 
 Die Probezeit kann vertraglich bis auf längstens sechs Monate festgesetzt
 oder verlängert werden.
+21
+22
+23
+
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (A. Gesetze: Ziff. 1.a.)
+Fassung gemäss Nachtrag zur Kantonsverfassung vom 2. Dezember 2001
+Fassung gemäss Nachtrag zur Kantonsverfassung vom 2. Dezember 2001
+
+Staatsverwaltungsgesetz
+
 Art. 47
+
+130.1
 
 Beendigung des Dienstverhältnisses
 
@@ -728,8 +712,7 @@ Kündigung
 1
 
 Während der Probezeit kann das Dienstverhältnis seitens des Kantons
-oder der Angestellten gekündigt werden, unter Einhaltung einer
-Kündigungsfrist von:
+oder der Angestellten gekündigt werden, unter Einhaltung einer Kündigungsfrist von:
 a. sieben Tagen während der ersten drei Monate,
 b. 20 Tagen ab dem vierten Monat.
 2
@@ -748,37 +731,26 @@ andere Partei dies verlangt.
 Die Bestimmungen des Schweizerischen Obligationenrechts24 über den
 Schutz bei missbräuchlicher Kündigung und bei Kündigung zur Unzeit gelten
 sinngemäss.
-
-Staatsverwaltungsgesetz
-
 Art. 49
-
-130.1
 
 Auflösung
 
 1
-
-Bei Vorliegen wichtiger Gründe, die eine Fortsetzung des Dienstverhältnisses nach Treu und Glauben unzumutbar machen, kann das
-Dienstverhältnis beidseitig fristlos aufgelöst werden.
+Bei Vorliegen wichtiger Gründe, die eine Fortsetzung des Dienstverhältnisses nach Treu und Glauben unzumutbar machen, kann das Dienstverhältnis
+beidseitig fristlos aufgelöst werden.
 2
 
-Im gegenseitigen Einvernehmen kann das Dienstverhältnis jederzeit
-schriftlich aufgelöst werden. Allfällige Entschädigungen an die Angestellten
-dürfen höchstens der Entschädigung bei ungerechtfertigter Beendigung des
-Dienstverhältnisses entsprechen.
-
+Im gegenseitigen Einvernehmen kann das Dienstverhältnis jederzeit schriftlich aufgelöst werden. Allfällige Entschädigungen an die Angestellten dürfen
+höchstens der Entschädigung bei ungerechtfertigter Beendigung des Dienstverhältnisses entsprechen.
 Art. 50
 
 Erreichen der Altersgrenze oder
 dauernde Arbeitsunfähigkeit
 
 1
-
 Das Dienstverhältnis endet mit dem Ende des Monats, in welchem die
 AHV-Altersgrenze erreicht wird.
 2
-
 Das Dienstverhältnis kann in begründeten Fällen bis zwei Jahre über die
 AHV-Altersgrenze hinaus fortgesetzt werden, sofern dies im Interesse des
 Kantons liegt.
@@ -786,7 +758,16 @@ Kantons liegt.
 
 Bei dauernder voller Arbeitsunfähigkeit endet das Dienstverhältnis mit dem
 Anspruch auf eine volle Invalidenrente.
+
+24
+
+Art. 336 bis 336d OR (SR 220)
+
+Staatsverwaltungsgesetz
+
 Art. 51
+
+130.1
 
 Vorzeitige Pensionierung
 a. vorzeitiger Altersrücktritt
@@ -795,19 +776,16 @@ a. vorzeitiger Altersrücktritt
 
 Angestellte können sich drei Jahre vor Erreichen der Altersgrenze vorzeitig
 pensionieren lassen.
-2
 
+2
 Sie haben für die Dauer der vorzeitigen Pensionierung einen Anspruch auf
-eine Überbrückungsrente im Umfang von 90 Prozent der maximalen
-einfachen AHV-Altersrente. Bei Teilzeitbeschäftigung vermindert sich die
-Überbrückungsrente anteilmässig.
+eine Überbrückungsrente im Umfang von 90 Prozent der maximalen einfachen AHV-Altersrente. Bei Teilzeitbeschäftigung vermindert sich die Überbrückungsrente anteilmässig.
 3
 
-Während der Dauer der vorzeitigen Pensionierung wird die
-Überbrückungsrente gekürzt, sofern das Gesamteinkommen aufgrund von
-Ansprüchen an Sozialversicherungen und haftpflichtige Dritte oder aus
-einem Ersatzerwerb zusammen mit der Überbrückungsrente mehr als
-90 Prozent des früheren Einkommens beträgt.
+Während der Dauer der vorzeitigen Pensionierung wird die Überbrückungsrente gekürzt, sofern das Gesamteinkommen aufgrund von Ansprüchen an
+Sozialversicherungen und haftpflichtige Dritte oder aus einem Ersatzerwerb
+zusammen mit der Überbrückungsrente mehr als 90 Prozent des früheren
+Einkommens beträgt.
 Art. 52
 
 b. Versetzung in den Ruhestand
@@ -815,53 +793,37 @@ b. Versetzung in den Ruhestand
 1
 
 Wenn sachliche Gründe es erfordern, können Angestellte ausnahmsweise
-ab dem 60. Altersjahr unter Einhaltung der Kündigungsfrist in den
-Ruhestand versetzt werden.
+ab dem 60. Altersjahr unter Einhaltung der Kündigungsfrist in den Ruhestand versetzt werden.
 2
-Die dadurch entstehende Schmälerung der Vorsorgeleistungen kann
-zusätzlich zur Überbrückungsrente durch eine Einlage des Kantons in die
-Personalversicherungskasse ganz oder teilweise ausgeglichen werden.
-3
 
-Während der Dauer des vorzeitigen Ruhestandes werden die
-Vorsorgeleistungen nach dieser Bestimmung gekürzt, sofern das
-Gesamteinkommen aufgrund von Ansprüchen an Sozialversicherungen und
-haftpflichtige Dritte oder aus einem Ersatzerwerb zusammen mit den
-Vorsorgeleistungen mehr als 90 Prozent des früheren Einkommens beträgt.
+Die dadurch entstehende Schmälerung der Vorsorgeleistungen kann zusätzlich zur Überbrückungsrente durch eine Einlage des Kantons in die Personalversicherungskasse ganz oder teilweise ausgeglichen werden.
+3
+Während der Dauer des vorzeitigen Ruhestandes werden die Vorsorgeleistungen nach dieser Bestimmung gekürzt, sofern das Gesamteinkommen
+aufgrund von Ansprüchen an Sozialversicherungen und haftpflichtige Dritte
+oder aus einem Ersatzerwerb zusammen mit den Vorsorgeleistungen mehr
+als 90 Prozent des früheren Einkommens beträgt.
+
 Art. 53
+
+Folgen einer ungerechtfertigten Beendigung des Dienstverhältnisses
+
 1
-
-Folgen einer ungerechtfertigten Beendigung des
-Dienstverhältnisses
-
 Erweist sich die Beendigung eines Dienstverhältnisses im gerichtlichen
-Anfechtungsverfahren als ungerechtfertigt, so begründet dies einen
-Anspruch auf Entschädigung, sofern nicht ein neues Dienstverhältnis
-eingegangen wird. Ein Anspruch auf Fortführung des bisherigen oder
-Eingehung eines neuen Dienstverhältnisses besteht nicht.
-
-Staatsverwaltungsgesetz
-
-130.1
-
+Anfechtungsverfahren als ungerechtfertigt, so begründet dies einen Anspruch auf Entschädigung, sofern nicht ein neues Dienstverhältnis eingegangen wird. Ein Anspruch auf Fortführung des bisherigen oder Eingehung
+eines neuen Dienstverhältnisses besteht nicht.
 2
 
-Die Höhe der Entschädigung bemisst sich nach den besonderen
-Umständen; sie beträgt höchstens sechs Monatsgehälter.
+Die Höhe der Entschädigung bemisst sich nach den besonderen Umständen; sie beträgt höchstens sechs Monatsgehälter.
 3
-
-Bei ungerechtfertigter Versetzung in den Ruhestand entfallen
-Überbrückungsrenten oder Einlagen nach Art. 52 Abs. 2 dieses Gesetzes im
-Umfang der Entschädigung nach Absatz 2.
+Bei ungerechtfertigter Versetzung in den Ruhestand entfallen Überbrückungsrenten oder Einlagen nach Art. 52 Abs. 2 dieses Gesetzes im Umfang
+der Entschädigung nach Absatz 2.
 4
 
 Bei ungerechtfertigter fristloser Entlassung besteht überdies Anspruch auf
 Ersatz dessen, was Angestellte verdient hätten, wenn das Dienstverhältnis
-unter Einhaltung der Kündigungsfrist oder durch Ablauf der bestimmten
-Vertragszeit beendigt worden wäre. Die Angestellten müssen sich dabei
-anrechnen lassen, was sie infolge Beendigung des Dienstverhältnisses
-erspart haben und was sie durch anderweitige Arbeit verdient oder zu
-verdienen absichtlich unterlassen haben.
+unter Einhaltung der Kündigungsfrist oder durch Ablauf der bestimmten Vertragszeit beendigt worden wäre. Die Angestellten müssen sich dabei anrechnen lassen, was sie infolge Beendigung des Dienstverhältnisses erspart
+haben und was sie durch anderweitige Arbeit verdient oder zu verdienen
+absichtlich unterlassen haben.
 Art. 54
 
 Wohnsitz
@@ -870,28 +832,27 @@ Wohnsitz
 
 Angestellte haben im Kanton Wohnsitz zu nehmen. Sie können durch die
 Anstellungsbehörde von der Wohnsitzpflicht befreit werden, es sei denn, die
-Art des Dienstes oder besondere Beziehungen der Angestellten zur
-Bevölkerung erfordere die Wohnsitznahme im Kanton.
+Art des Dienstes oder besondere Beziehungen der Angestellten zur Bevölkerung erfordere die Wohnsitznahme im Kanton.
 2
+Erfordern es die dienstlichen Bedürfnisse, so kann der Ort der Wohnsitznahme vorgeschrieben oder eine Dienstwohnung zugewiesen werden.
 
-Erfordern es die dienstlichen Bedürfnisse, so kann der Ort der
-Wohnsitznahme vorgeschrieben oder eine Dienstwohnung zugewiesen
-werden.
+Staatsverwaltungsgesetz
+
 Art. 55
+
+130.1
 
 Aufgabenzuteilung
 
 Die Anstellungsbehörde kann Angestellten zusätzliche oder neue Aufgaben
-zuweisen, wenn die dienstlichen Bedürfnisse es erfordern und die
-Übernahme zumutbar erscheint.
+zuweisen, wenn die dienstlichen Bedürfnisse es erfordern und die Übernahme zumutbar erscheint.
 Art. 56
 
 Personalverordnung
 
-Der Kantonsrat regelt die Rechte und Pflichten der Angestellten im
-einzelnen, insbesondere die Teilzeitarbeit, die Nebenbeschäftigungen, den
-Lohn und die Sozialleistungen, Ferien und Urlaub und die berufliche
-Förderung durch Verordnung.
+Der Kantonsrat regelt die Rechte und Pflichten der Angestellten im einzelnen, insbesondere die Teilzeitarbeit, die Nebenbeschäftigungen, den Lohn
+und die Sozialleistungen, Ferien und Urlaub und die berufliche Förderung
+durch Verordnung.
 3. Kommissionstätigkeit
 Art. 57
 
@@ -899,18 +860,14 @@ Mitgliedschaft und Dienstverhältnis
 
 1
 
-Die Mitgliedschaft in einer nebenamtlichen Behörde oder in einer
-Kommission begründet in der Regel kein Dienstverhältnis.
+Die Mitgliedschaft in einer nebenamtlichen Behörde oder in einer Kommission begründet in der Regel kein Dienstverhältnis.
 2
 
-Der Regierungsrat kann mit einzelnen Kommissionsmitgliedern zur
-Erfüllung besonderer Aufgaben über den Rahmen der allgemeinen
-Kommissionstätigkeit hinaus ein Dienstverhältnis oder ein Auftragsverhältnis
-begründen.
+Der Regierungsrat kann mit einzelnen Kommissionsmitgliedern zur Erfüllung besonderer Aufgaben über den Rahmen der allgemeinen Kommissionstätigkeit hinaus ein Dienstverhältnis oder ein Auftragsverhältnis begründen.
 3
-
 Das Dienstverhältnis untersteht, soweit im Einzelfall nicht etwas anderes
 bestimmt wird, den Vorschriften über den Staatsdienst.
+
 Art. 58
 
 Behördenverordnung
@@ -918,11 +875,6 @@ Behördenverordnung
 Der Kantonsrat regelt die Entschädigung der nebenamtlichen Behörden und
 Kommissionen sowie das Dienstverhältnis von Kommissionsmitgliedern im
 einzelnen durch Verordnung.
-
-Staatsverwaltungsgesetz
-
-130.1
-
 4. Vorsorge
 Art. 59
 
@@ -937,8 +889,7 @@ b. Berufs- und Nichtberufsunfälle;
 c. die Folgen von längerdauernden Krankheiten in Form einer Krankentaggeldversicherung mit Wirkung ab Erlöschen der Lohnfortzahlungspflicht.
 2
 
-Der Kanton kann für die berufliche Vorsorge eine selbständige oder
-unselbständige öffentlich-rechtliche Anstalt errichten oder sich einer privaten
+Der Kanton kann für die berufliche Vorsorge eine selbständige oder unselbständige öffentlich-rechtliche Anstalt errichten oder sich einer privaten
 Versicherungseinrichtung anschliessen.
 3
 
@@ -946,12 +897,16 @@ Der Kantonsrat regelt durch Verordnung:
 a. die berufliche Vorsorge im einzelnen, insbesondere die Arbeitgeber- und
 Arbeitnehmerbeiträge der in einem Dienstverhältnis stehenden Mitglieder
 der Behörden sowie der Angestellten,
-b. die Beiträge der in einem Dienstverhältnis stehenden Mitglieder der
-Behörden sowie der Angestellten an die Nichtberufsunfallversicherung,
+b. die Beiträge der in einem Dienstverhältnis stehenden Mitglieder der Behörden sowie der Angestellten an die Nichtberufsunfallversicherung,
 c. die Lohnfortzahlung, die Krankentaggeldversicherung und die Beteiligung
 der in einem Dienstverhältnis stehenden Mitglieder der Behörden sowie
 der Angestellten an der Krankentaggeldversicherung.
+
+Staatsverwaltungsgesetz
+
 Art. 60
+
+130.1
 
 Abgangsentschädigung
 a. Behördemitglieder
@@ -959,15 +914,12 @@ a. Behördemitglieder
 1
 Die vom Volk oder vom Kantonsrat gewählten voll- und hauptamtlichen
 Behördemitglieder sowie nebenamtliche Behördemitglieder, für welche die
-im Amt bezogene Entschädigung einen wesentlichen Einkommensbestandteil bildet, haben Anspruch auf eine Abgangsentschädigung, sofern
-sie sich vor dem Übertritt in den Ruhestand und vor Ablauf der
-Amtszeitbeschränkung für eine Wiederwahl zur Verfügung stellen,
-unverschuldeterweise aber nicht wiedergewählt werden.
+im Amt bezogene Entschädigung einen wesentlichen Einkommensbestandteil bildet, haben Anspruch auf eine Abgangsentschädigung, sofern sie sich
+vor dem Übertritt in den Ruhestand und vor Ablauf der Amtszeitbeschränkung für eine Wiederwahl zur Verfügung stellen, unverschuldeterweise aber
+nicht wiedergewählt werden.
 2
 
-Die Abgangsentschädigung beträgt je nach geleisteten Amtsjahren
-höchstens sechs Monatslöhne. Im Umfang der Ansprüche aus beruflicher
-Vorsorge entfällt die Abgangsentschädigung.
+Die Abgangsentschädigung beträgt je nach geleisteten Amtsjahren höchstens sechs Monatslöhne. Im Umfang der Ansprüche aus beruflicher Vorsorge entfällt die Abgangsentschädigung.
 Art. 61
 
 b. Angestellte
@@ -976,24 +928,18 @@ b. Angestellte
 
 Werden Angestellte ohne persönliches Verschulden entlassen, so besteht
 Anspruch auf eine Abgangsentschädigung, sofern das 50. Altersjahr und
-20 Dienstjahre erfüllt sind. Die Abgangsentschädigung kann auch ohne
-Bezug auf Alter und Dienstjahre gewährt werden, wenn eine Stelle
-aufgehoben werden muss und dies für die Angestellten eine besondere
-Härte bedeutet.
+20 Dienstjahre erfüllt sind. Die Abgangsentschädigung kann auch ohne Bezug auf Alter und Dienstjahre gewährt werden, wenn eine Stelle aufgehoben
+werden muss und dies für die Angestellten eine besondere Härte bedeutet.
 2
 
 Die Abgangsentschädigung wird vom Regierungsrat festgelegt und beträgt
-je nach geleisteten Amtsjahren höchstens sechs Monatslöhne. Der
-Kantonsrat regelt die Abstufung durch Verordnung.
+je nach geleisteten Amtsjahren höchstens sechs Monatslöhne. Der Kantonsrat regelt die Abstufung durch Verordnung.
 3
+
 Ein Anspruch auf die Abgangsentschädigung entfällt in dem Umfang, als
 ein Anspruch auf Entschädigung aus ungerechtfertigter Beendigung des
 Dienstverhältnisses oder aus beruflicher Vorsorge besteht, oder wenn das
 Dienstverhältnis einvernehmlich aufgelöst wird.
-
-Staatsverwaltungsgesetz
-
-130.1
 
 IV. Verwaltungsverfahren und Verwaltungsbeschwerdeverfahren
 1. Gemeinsame Bestimmungen
@@ -1007,9 +953,7 @@ wenn ein Ausstandsgrund gemäss den einschlägigen Bestimmungen des
 Gesetzes über die Gerichtsorganisation25 vorliegt.
 2
 
-Für Personen, die eine Verfügung vorzubereiten haben, gelten die
-Ausschlussgründe gemäss den Bestimmungen des Gesetzes über die
-Gerichtsorganisation26.
+Für Personen, die eine Verfügung vorzubereiten haben, gelten die Ausschlussgründe gemäss den Bestimmungen des Gesetzes über die Gerichtsorganisation26.
 Art. 63
 
 Feststellung des Sachverhalts
@@ -1022,9 +966,19 @@ Die Beteiligten sind zur Mitwirkung verpflichtet.
 
 Die Feststellung des Sachverhaltes kann insbesondere erfolgen durch
 Befragung der Beteiligten und von Auskunftspersonen, Einvernahme von
-Zeugen, durch Beizug von amtlichen Berichten, Urkunden und
-Sachverständigen sowie durch Augenschein.
+Zeugen, durch Beizug von amtlichen Berichten, Urkunden und Sachverständigen sowie durch Augenschein.
+
+25
+26
+
+GDB 134.1
+GDB 134.1
+
+Staatsverwaltungsgesetz
+
 Art. 64
+
+130.1
 
 Fristen
 
@@ -1033,24 +987,32 @@ sowie die Wiederherstellung gelten die Bestimmungen des Gesetzes über
 die Gerichtsorganisation27 sinngemäss.
 Art. 6528
 
+Elektronischer Rechtsverkehr
+
+1
+
+Der Regierungsrat kann in Ausführungsbestimmungen festlegen, unter
+welchen Voraussetzungen im Verwaltungs- und Verwaltungsbeschwerdeverfahren der Schriftverkehr auf elektronischem Weg erfolgen kann. Soweit es
+die Gemeinden betrifft, sind diese vorher anzuhören.
+2
+
+Er kann Bestimmungen über die Zustellung von Verfügungen und den
+Fristenlauf beim elektronischen Rechtsverkehr und die elektronische Aktenführung und -archivierung erlassen.
 Art. 66
 
 Vollstreckung
 
-Ist eine Verfügung auf Vornahme einer Handlung, auf Duldung oder
-Unterlassung gerichtet, so kann die Vollstreckung auf Kosten des Pflichtigen
-auf dem Weg der Ersatzvornahme oder durch amtlichen Zwang, notfalls mit
-Hilfe der Polizei erfolgen.
+Ist eine Verfügun
+g auf Vornahme einer Handlung, auf Duldung oder Unterlassung gerichtet,
+so kann die Vollstreckung auf Kosten des Pflichtigen auf dem Weg der Ersatzvornahme oder durch amtlichen Zwang, notfalls mit Hilfe der Polizei
+erfolgen.
 2. Verwaltungsbeschwerdeverfahren
 Art. 67
 
 Weiterziehbarkeit und Berechtigung
 
 1
-
-Sofern die Gesetzgebung nicht etwas anderes bestimmt, kann gegen
-Verfügungen der Amtsstellen beim Departement, gegen Verfügungen und
-Entscheide des Departementes oder von Kommissionen beim Regierungsrat
+Sofern die Gesetzgebung nicht etwas anderes bestimmt, kann gegen Verfügungen der Amtsstellen beim Departement, gegen Verfügungen und Entscheide des Departementes oder von Kommissionen beim Regierungsrat
 innert 20 Tagen Beschwerde erhoben werden.
 2
 
@@ -1061,22 +1023,15 @@ anfechtbar.30
 
 Zur Beschwerde ist berechtigt:
 a. wer durch die angefochtene Verfügung berührt ist und ein schutzwürdiges Interesse an deren Aufhebung oder Änderung hat;
-b. jede andere Person, Organisation oder Behörde, die durch die
-Gesetzgebung dazu ermächtigt ist.
-
-Staatsverwaltungsgesetz
-
+b. jede andere Person, Organisation oder Behörde, die durch die Gesetzgebung dazu ermächtigt ist.
 Art. 68
-
-130.1
 
 Aufschiebende Wirkung und vorsorgliche Massnahmen
 
 1
 
-Die Beschwerde hat aufschiebende Wirkung, sofern diese nicht durch
-besondere Vorschrift oder durch die verfügende Behörde aus wichtigen
-Gründen entzogen wird.
+Die Beschwerde hat aufschiebende Wirkung, sofern diese nicht durch besondere Vorschrift oder durch die verfügende Behörde aus wichtigen Gründen entzogen wird.
+
 2
 
 Die Beschwerdeinstanz kann eine gegenteilige Verfügung treffen.
@@ -1084,29 +1039,39 @@ Die Beschwerdeinstanz kann eine gegenteilige Verfügung treffen.
 3
 
 Nach Einreichung einer Beschwerde kann die Beschwerdeinstanz von
-Amtes wegen oder auf Begehren einer Partei andere vorsorgliche
-Massnahmen ergreifen, um einen tatsächlichen oder rechtlichen Zustand
-einstweilen unverändert zu erhalten.
+Amtes wegen oder auf Begehren einer Partei andere vorsorgliche Massnahmen ergreifen, um einen tatsächlichen oder rechtlichen Zustand einstweilen unverändert zu erhalten.
+27
+28
+29
+30
+
+GDB 134.1
+Eingefügt durch das Gesetz über die Justizreform (Ziff. II.,1.), in Kraft seit 1. Juli 2010
+GDB 134.1
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (A. Gesetze: Ziff. 1.b.)
+
+Staatsverwaltungsgesetz
+
+130.1
+
 4
 
 In dringenden Fällen ist die Präsidentin oder der Präsident bzw. das mit der
-Instruktion der Beschwerde betraute Mitglied der Beschwerdeinstanz
-ermächtigt, die aufschiebende Wirkung zu entziehen, zu erteilen oder eine
+Instruktion der Beschwerde betraute Mitglied der Beschwerdeinstanz ermächtigt, die aufschiebende Wirkung zu entziehen, zu erteilen oder eine
 andere vorsorgliche Massnahme zu ergreifen.
-
 Art. 69
 
 Überprüfungsbefugnis
 
 1
-Die Beschwerdeinstanz hat die volle Überprüfungsbefugnis, bei
-Beschwerden gegen Beschlüsse von Gemeindeversammlungen und
-Gemeinderäten aber nur, soweit dies die Gesetzgebung vorsieht.
-2
 
-Die Beschwerdeinstanz kann zugunsten des Beschwerdeführers über
-dessen Rechtsbegehren hinausgehen; zuungunsten der beschwerdeführenden Partei darf die angefochtene Verfügung nur wegen
-Rechtsverletzung, nicht aber wegen Unangemessenheit geändert werden.
+Die Beschwerdeinstanz hat die volle Überprüfungsbefugnis, bei Beschwerden gegen Beschlüsse von Gemeindeversammlungen und Gemeinderäten
+aber nur, soweit dies die Gesetzgebung vorsieht.
+2
+Die Beschwerdeinstanz kann zugunsten des Beschwerdeführers über dessen Rechtsbegehren hinausgehen; zuungunsten der beschwerdeführenden
+Partei darf die angefochtene Verfügung nur wegen Rechtsverletzung, nicht
+aber wegen Unangemessenheit geändert werden.
+
 3. Ergänzendes Recht
 Art. 70
 
@@ -1128,8 +1093,7 @@ Beiträge an die berufliche Vorsorge durch Verordnung.
 2
 
 Der Kantonsrat trifft durch Verordnung für die im Amt stehenden Mitglieder
-des Regierungsrates bezüglich der Vorsorgeversicherung nach Art. 59
-dieses Gesetzes eine Übergangsregelung.
+des Regierungsrates bezüglich der Vorsorgeversicherung nach Art. 59 dieses Gesetzes eine Übergangsregelung.
 Art. 72
 
 Änderung bisherigen Rechts
@@ -1145,21 +1109,27 @@ b. Schulgesetz
 
 Das Schulgesetz vom 28. Mai 197834 wird wie folgt geändert:
 a. Art. 28 Überschrift: Dienstverhältnis
+b. Art. 28 Abs. 2, 3 und 5
+2
+Hauptlehrer und Lehrbeauftragte werden durch Vertrag in einem öffentlich-rechtlichen Dienstverhältnis angestellt. Das Dienstverhältnis richtet
+sich nach dem kantonalen Personalrecht, soweit aufgrund dieses Gesetzes keine ergänzenden berufsbezogenen Bestimmungen erlassen werden.
+31
+32
+33
+34
+
+LB XIX, 21
+GDB 641.4
+GDB 134.1
+LB XVI, 121
 
 Staatsverwaltungsgesetz
 
+3
+
 130.1
 
-b. Art. 28 Abs. 2, 3 und 5
-2
-Hauptlehrer und Lehrbeauftragte werden durch Vertrag in einem
-öffentlich-rechtlichen Dienstverhältnis angestellt. Das Dienstverhältnis
-richtet sich nach dem kantonalen Personalrecht, soweit aufgrund dieses
-Gesetzes keine ergänzenden berufsbezogenen Bestimmungen erlassen
-werden.
-3
 Stellvertreter werden privatrechtlich angestellt.
-5
 Dienstverhältnisse müssen dem Erziehungsdepartement zur Kenntnis
 gebracht werden.
 c. Art. 28a Abs. 2
@@ -1168,15 +1138,12 @@ Als Hauptlehrer kann angestellt werden, wer mindestens ein halbes
 Pensum unterrichtet.
 d. Art. 28b Abs. 4
 4
-Lehrbeauftragte, die mindestens ein halbes Pensum unterrichten,
-können für höchstens vier Jahre angestellt werden. Danach ist, sofern
-die Voraussetzungen hiefür erfüllt sind, ein neues Dienstverhältnis als
-Hauptlehrer einzugehen oder es hat die Auflösung des Dienstverhältnisses zu erfolgen. Über Ausnahmen entscheidet im Volksschulbereich der Erziehungsrat und bei der Kantons- und Berufsschule die
-zuständige Aufsichtskommission.
+Lehrbeauftragte, die mindestens ein halbes Pensum unterrichten, können für höchstens vier Jahre angestellt werden. Danach ist, sofern die
+Voraussetzungen hiefür erfüllt sind, ein neues Dienstverhältnis als Hauptlehrer einzugehen oder es hat die Auflösung des Dienstverhältnisses zu
+erfolgen. Über Ausnahmen entscheidet im Volksschulbereich der Erziehungsrat und bei der Kantons- und Berufsschule die zuständige Aufsichtskommission.
 e. Art. 30 Abs. 1 und 2
 1
-Die Lehrer sind vom Beginn des Dienstverhältnisses an bei der
-Personalversicherungskasse Obwalden zu versichern.
+Die Lehrer sind vom Beginn des Dienstverhältnisses an bei der Personalversicherungskasse Obwalden zu versichern.
 2
 Über Ausnahmen in Härtefällen entscheidet der Regierungsrat nach
 Anhören der Anstellungsbehörde.
@@ -1189,64 +1156,50 @@ g. Art. 34 Auflösung des Dienstverhältnisses
 1
 Das öffentlich-rechtliche Dienstverhältnis kann von der Anstellungsbehörde oder von der Lehrperson unter Einhaltung einer Kündigungsfrist
 von sechs Monaten bei den Hauptlehrern und von drei Monaten bei den
-übrigen Dienstnehmern auf das Ende eines Schuljahres (31. Juli)
-beendet werden. Bei Vorliegen besonderer Umstände kann im
-Dienstvertrag eine andere Kündigungsfrist oder ein anderer
-Kündigungstermin vorgesehen werden.
+übrigen Dienstnehmern auf das Ende eines Schuljahres (31. Juli) beendet werden. Bei Vorliegen besonderer Umstände kann im Dienstvertrag
+eine andere Kündigungsfrist oder ein anderer Kündigungstermin vorgesehen werden.
 2
 Auf begründetes Gesuch hin kann die Anstellungsbehörde bei der
-Volksschule auf Antrag des Schulrates und bei der Kantons- sowie
-Berufsschule der zuständigen Aufsichtskommission einen frühern Austritt
+Volksschule auf Antrag des Schulrates und bei der Kantons- sowie Berufsschule der zuständigen Aufsichtskommission einen frühern Austritt
 bewilligen.
 3
 Aus wichtigen Gründen kann das Dienstverhältnis jederzeit fristlos
 aufgelöst werden.
 4
-Der Entzug der Lehrbewilligung hat die fristlose Auflösung des
-Dienstverhältnisses zur Folge.
+Der Entzug der Lehrbewilligung hat die fristlose Auflösung des Dienstverhältnisses zur Folge.
 h. Art. 36 Ergänzende Verordnungsvorschriften
-Der Kantonsrat regelt die weitern Rechte und Pflichten aus dem
-Dienstverhältnis durch Verordnung, insbesondere Unterrichtszeit und
-Ferien, Probezeit, Stellenantritt, Zusammenarbeit mit den Behörden,
-Schuldiensten und Eltern, Stellvertretung sowie Teilzeit- und
-Nebenbeschäftigungen.
+Der Kantonsrat regelt die weitern Rechte und Pflichten aus dem Dienstverhältnis durch Verordnung, insbesondere Unterrichtszeit und Ferien,
+Probezeit, Stellenantritt, Zusammenarbeit mit den Behörden, Schuldiensten und Eltern, Stellvertretung sowie Teilzeit- und Nebenbeschäftigungen.
 i. Art. 45 Abs. 1
 1
-Soweit der Kanton eigene Berufsschulen führt, richtet sich das
-Dienstverhältnis der Lehrer nach dem kantonalen Personalrecht.
-Vorbehalten bleiben besondere, vom Regierungsrat zu erlassende
-berufsbedingte Vorschriften.
+Soweit der Kanton eigene Berufsschulen führt, richtet sich das Dienstverhältnis der Lehrer nach dem kantonalen Personalrecht. Vorbehalten
+bleiben besondere, vom Regierungsrat zu erlassende berufsbedingte
+Vorschriften.
+k. Art. 48 Abs. 1
+1
+Das Dienstverhältnis der Lehrkräfte an der Kantonsschule Sarnen richtet sich nach dem kantonalen Personalrecht. Vorbehalten bleiben besondere, vom Regierungsrat zu erlassende berufsbedingte Vorschriften.
+l. Art. 68 Bst. d
+Dem Einwohnergemeinderat obliegen, soweit die Einwohnergemeinde
+selbst Schulträgerin ist:
+5
 
 Staatsverwaltungsgesetz
 
 130.1
 
-k. Art. 48 Abs. 1
-1
-Das Dienstverhältnis der Lehrkräfte an der Kantonsschule Sarnen
-richtet sich nach dem kantonalen Personalrecht. Vorbehalten bleiben
-besondere, vom Regierungsrat zu erlassende berufsbedingte
-Vorschriften.
-l. Art. 68 Bst. d
-Dem Einwohnergemeinderat obliegen, soweit die Einwohnergemeinde
-selbst Schulträgerin ist:
 d. auf Antrag des Schulrates die Anstellung der Hauptlehrer und der
 Lehrbeauftragten des Kindergartens und der Volksschule;
 m. Art. 70 Bst. d
-Dem Schulrat obliegen, soweit die Einwohnergemeinde selbst
-Schulträgerin ist:
-d. die Antragstellung für die Anstellung der Hauptlehrer und der
-Lehrbeauftragten des Kindergartens und der Volksschule;
+Dem Schulrat obliegen, soweit die Einwohnergemeinde selbst Schulträgerin ist:
+d. die Antragstellung für die Anstellung der Hauptlehrer und der Lehrbeauftragten des Kindergartens und der Volksschule;
 n. Art. 72 Abs. 1 Bst. c, e, f und g und Abs. 2
 1
 Dem Regierungsrat obliegen:
 c. die Anstellung der Schulinspektoren;
 e. die Anstellung der Lehrer an den kantonalen Schulen;
 f. die Anstellung der Mitarbeiter der Schuldienste;
-g. die Wahl des Erziehungsrates, der Aufsichtskommissionen der
-kantonalen Schulen, der Maturitätsprüfungskommission und der
-übrigen kantonalen Kommissionen im Bereich der kantonalen
-Schulen.
+g. die Wahl des Erziehungsrates, der Aufsichtskommissionen der kantonalen Schulen, der Maturitätsprüfungskommission und der übrigen
+kantonalen Kommissionen im Bereich der kantonalen Schulen.
 2
 Der Regierungsrat kann einzelne Wahl- und Anstellungsbefugnisse an
 die zuständige Aufsichtskommission oder das Erziehungsdepartement
@@ -1254,8 +1207,7 @@ die zuständige Aufsichtskommission oder das Erziehungsdepartement
 o. Art. 73 Abs. 2 Bst. b und h
 2
 Dem Erziehungsdepartement obliegen insbesondere:
-b. die Kenntnisnahme von den Dienstverhältnissen der Lehrer der
-Kindergärten und der Volksschule;
+b. die Kenntnisnahme von den Dienstverhältnissen der Lehrer der Kindergärten und der Volksschule;
 h. die Vornahme der ihm zustehenden Anstellungen.
 p. Art. 74 Abs. 3 Bst. k
 3
@@ -1275,11 +1227,13 @@ a. Art. 7 Bst. d
 Der Kantonsrat ist insbesondere zuständig für:
 d. die Wahl der Spitalkommission und ihres Präsidenten;
 b. Art. 8 Bst. c
-Dem Regierungsrat obliegt die Aufsicht über den Vollzug des
-Gesundheitsgesetzes, insbesondere:
+Dem Regierungsrat obliegt die Aufsicht über den Vollzug des Gesundheitsgesetzes, insbesondere:
 c. die Wahl des Kantonsarztes, des Kantonstierarztes, des Kantonsapothekers, des Spitalverwalters sowie des ärztlichen Leiters, der
-Chefärzte, der leitenden Ärzte, des Leiters Pflegedienst und des
-Personalleiters des Kantonsspitals;
+Chefärzte, der leitenden Ärzte, des Leiters Pflegedienst und des Personalleiters des Kantonsspitals;
+
+35
+
+GDB 810.1
 
 Staatsverwaltungsgesetz
 
@@ -1294,8 +1248,7 @@ wird wie folgt geändert:
 2
 
 Notare sind:
-c. die vom Regierungsrat auf Antrag des Einwohnergemeinderates
-gewählten Gemeindenotare.
+c. die vom Regierungsrat auf Antrag des Einwohnergemeinderates gewählten Gemeindenotare.
 Art. 76
 
 e. Tierseuchengesetz
@@ -1307,20 +1260,15 @@ Der Kantonstierarzt wird vom Regierungsrat gewählt.
 b. Art. 25 Abs. 3
 3
 Die Tierseuchenkasse untersteht der Aufsicht einer Kommission von
-neun Mitgliedern, welche vom Regierungsrat gewählt wird. Jede
-Einwohnergemeinde soll in der Kommission durch ein Mitglied vertreten
-sein. Der Kantonstierarzt und allenfalls der Bieneninspektor sind zu den
-Kommissionssitzungen mit beratender Stimme beizuziehen.
+neun Mitgliedern, welche vom Regierungsrat gewählt wird. Jede Einwohnergemeinde soll in der Kommission durch ein Mitglied vertreten sein.
+Der Kantonstierarzt und allenfalls der Bieneninspektor sind zu den Kommissionssitzungen mit beratender Stimme beizuziehen.
 Art. 77
 
 f. Haftungsgesetz
 
 Das Haftungsgesetz vom 24. September 198938 wird wie folgt geändert:
 a. Art. 1
-Dieses Gesetz regelt die Haftung für Schaden, den Organe des
-Gemeinwesens (Kanton, Gemeinden und andere öffentlich-rechtliche
-Körperschaften und Anstalten) in Ausübung hoheitlicher Tätigkeit
-verursachen.
+Dieses Gesetz regelt die Haftung für Schaden, den Organe des Gemeinwesens (Kanton, Gemeinden und andere öffentlich-rechtliche Körperschaften und Anstalten) in Ausübung hoheitlicher Tätigkeit verursachen.
 b. Art. 2 Organe
 a. des Gemeinwesens
 Als Organe gelten:
@@ -1332,27 +1280,35 @@ Art. 2 Abs. 2 wird aufgehoben.
 c. Art. 3 Abs. 2
 2
 Wenn Privaten die Erfüllung einer hoheitlichen Aufgabe übertragen
-wurde, haftet das Gemeinwesen. Vorbehalten bleiben besondere
-gesetzliche Bestimmungen sowie der Rückgriff auf die schadenverursachenden Auftragnehmer.
+wurde, haftet das Gemeinwesen. Vorbehalten bleiben besondere gesetzliche Bestimmungen sowie der Rückgriff auf die schadenverursachenden
+Auftragnehmer.
 d. Art. 6 Abs. 1
 1
 Das Gemeinwesen haftet für den Schaden, den seine Organe Dritten in
 Ausübung hoheitlicher Tätigkeit widerrechtlich zufügen.
 e. Art. 7 Haftung aus rechtmässiger Tätigkeit
-Für Schaden, den Organe des Gemeinwesens Dritten rechtmässig
-zufügen, haftet das Gemeinwesen, wenn einzelne davon schwer
-betroffen sind und ihnen nicht zugemutet werden kann, den Schaden
-selber zu tragen.
+Für Schaden, den Organe des Gemeinwesens Dritten rechtmässig zufügen, haftet das Gemeinwesen, wenn einzelne davon schwer betroffen
+sind und ihnen nicht zugemutet werden kann, den Schaden selber zu
+tragen.
 Art. 7 Abs. 2 wird aufgehoben.
 f. Art. 8 Abs. 2
-2
-Für Schaden aus falscher Auskunft haftet das Gemeinwesen nur bei
-Vorsatz oder grober Fahrlässigkeit der handelnden Person.
+
+36
+37
+38
+
+GDB 210.3
+LB XII, 173, und XVIII, 162
+GDB 130.3
 
 Staatsverwaltungsgesetz
 
 130.1
 
+2
+
+Für Schaden aus falscher Auskunft haftet das Gemeinwesen nur bei
+Vorsatz oder grober Fahrlässigkeit der handelnden Person.
 g. Art. 9 Abs. 1
 1
 Hat eine im Dienst mehrerer Gemeinwesen stehende Person Schaden
@@ -1367,8 +1323,7 @@ g. Einführungsgesetz Zivilgesetzbuch
 Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 30. April 191139 wird wie folgt geändert:
 Art. 60 Beschwerde
 Die Entscheidungen der Vormundschaftsbehörde sind den Beteiligten
-schriftlich zuzustellen und es kann dagegen innert zehn (420) Tagen
-Beschwerde an den Regierungsrat erhoben werden.
+schriftlich zuzustellen und es kann dagegen innert zehn (420) Tagen Beschwerde an den Regierungsrat erhoben werden.
 Art. 79
 
 h. Wasserbaupolizeigesetz
@@ -1378,9 +1333,8 @@ Gewässerkorrektionen vom 9. April 187740 wird wie folgt geändert:
 2
 
 Gegen Verfügungen des Gemeinderates, welche seiner Aufsichtsgewalt
-und Aufsichtspflicht entsprungen sind, ist zwar innert 20 Tagen nach
-erhaltener Anzeige die Ausübung des Beschwerderechtes gestattet,
-dasselbe hat aber keine aufschiebende Wirkung.
+und Aufsichtspflicht entsprungen sind, ist zwar innert 20 Tagen nach erhaltener Anzeige die Ausübung des Beschwerderechtes gestattet, dasselbe hat
+aber keine aufschiebende Wirkung.
 Art. 80
 
 Aufhebung bisherigen Rechts
@@ -1392,74 +1346,13 @@ Festsetzung der Entschädigungen der nebenamtlichen Behörden vom
 b. das Besoldungsgesetz vom 25. April 192042,
 c. das Gesetz über die Abänderung des Besoldungsgesetzes vom 24. Mai
 195943,
-d. der Kantonsratsbeschluss über die Interpretation von Art. 50 der
-Kantonsverfassung (passives Wahlrecht der hauptamtlichen kantonalen
-Beamten und Angestellten) vom 16. Dezember 199344.
+d. der Kantonsratsbeschluss über die Interpretation von Art. 50 der Kantonsverfassung (passives Wahlrecht der hauptamtlichen kantonalen Beamten und Angestellten) vom 16. Dezember 199344.
 Art. 81
 
 Inkrafttreten
 
 Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.45
 
-1
-
-LB XXIV, 320; geändert durch Nachtrag zur Kantonsverfassung vom 29. November
-1998, in Kraft seit 29. November 1998 (LB XXV, 150), Nachtrag zur Kantonsverfassung
-(Staatsleitungsreform zur Verkleinerung des Regierungsrates auf fünf Mitglieder) vom
-2. Dezember 2001, in Kraft seit 1. Juli 2002 (ABl 2001, Anhang: Abstimmungsvorlage
-vom 2. Dezember 2001, S. 72), Nachtrag zum Gesetz über die Ausübung der
-politischen Rechte (Abstimmungsgesetz) vom 23. Oktober 2003, in Kraft seit 1. Januar
-2004 (ABl 2003, 1230), das Allgemeine Gebührengesetz vom 21. April 2005, in Kraft
-seit 1. Juli 2005 (ABl 2005, 553), Nachtrag vom 1. Dezember 2005, in Kraft seit
-1. Januar 2006 (ABl 2005, 1520), das Gesetz über den Kantonsrat (Kantonsratsgesetz)
-vom 21. April 2005, in Kraft seit 30. Juni 2006 (ABl 2005, 516), das Gesetz über die
-Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März
-2007, in Kraft seit 1. August 2007 (ABl 2007, 420), das Gesetz über die Umsetzung der
-Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und
-Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (ABl 2007, 1114), das
-Gesetz über den Datenschutz (Datenschutzgesetz) vom 25. Januar 2008, in Kraft seit
-1. November 2008 (ABl 2008, 146 und 1847), die Ausführungsbestimmungen über die
-
-Staatsverwaltungsgesetz
-
-2
-3
-
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
 39
 40
 41
@@ -1468,63 +1361,6 @@ Staatsverwaltungsgesetz
 44
 45
 
-130.1
-
-Umsetzung
-der
-Rechtsweggarantie
-sowie
-der
-Bundesrechtspflege
-(Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit
-1. Januar 2009 (ABl 2008, 1987), und den Nachtrag zum Kantonsratsgesetz vom
-26. Juni 2009, in Kraft seit 1. Juli 2009 (ABl 2009, 1078)
-GDB 101
-Gesetz über die Obwaldner Kantonalbank (Kantonalbankgesetz) vom 27. Januar 2006
-(GDB 661.1); Gesetz über das Elektrizitätswerk Obwalden vom 22. September 2004
-(GDB 663.1); Gesundheitsgesetz vom 20. Oktober 1991 (GDB 810.1) und
-Spitalverordnung vom 24. Oktober 1991 (GDB 830.11); Einführungsgesetz zum
-Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 25. Januar 2002
-(GDB 853.1); Verordnung zum Bundesgesetz über die Invalidenversicherung vom
-19. November 1993 (GDB 853.31)
-Gesetz über die Gerichtsorganisation vom 22. September 1996 (GDB 134.1)
-Geändert durch Anhang zum Datenschutzgesetz (Ziff. 1.) (ABl 2008, 152) sowie
-Berichtigung (ABl 2008, 1847)
-Aufgehoben durch Art. 66 Bst. a des Kantonsratsgesetzes vom 21. April 2005
-Aufgehoben durch Art. 66 Bst. a des Kantonsratsgesetzes vom 21. April 2005
-Geändert durch Nachtrag zum Kantonsratsgesetz vom 26. Juni 2009
-Aufgehoben durch Anhang zum Datenschutzgesetz (Ziff. 1.)
-Aufgehoben durch Anhang zum Datenschutzgesetz (Ziff. 1.)
-Geändert durch Nachtrag zur Kantonsverfassung vom 2. Dezember 2001
-Eingefügt durch Nachtrag vom 1. Dezember 2005
-Eingefügt durch Nachtrag vom 1. Dezember 2005
-Eingefügt durch Nachtrag vom 1. Dezember 2005
-Eingefügt durch das Gesetz über die Umsetzung der NFA (Ziff. III. 1.)
-SR 616.1 (BBl 2005, 6305, 6311)
-Aufgehoben durch Nachtrag zur Kantonsverfassung vom 29. November 1998
-Aufgehoben durch Nachtrag zum Abstimmungsgesetz vom 23. Oktober 2003
-Aufgehoben durch Nachtrag zur Kantonsverfassung vom 29. November 1998
-Aufgehoben durch Art. 66 Bst. c des Kantonsratsgesetzes vom 21. April 2005
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (A. Gesetze: Ziff. 1.a.)
-Fassung gemäss Nachtrag zur Kantonsverfassung vom 2. Dezember 2001
-Fassung gemäss Nachtrag zur Kantonsverfassung vom 2. Dezember 2001
-Art. 336 bis 336d OR (SR 220)
-GDB 134.1
-GDB 134.1
-GDB 134.1
-Aufgehoben durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. I.1.)
-GDB 134.1
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (A. Gesetze: Ziff. 1.b.)
-LB XIX, 21
-GDB 641.4
-GDB 134.1
-LB XVI, 121
-GDB 810.1
-GDB 210.3
-LB XII, 173, und XVIII, 162
-GDB 130.3
 GDB 210.1
 LB II, 259
 LB XII, 332
