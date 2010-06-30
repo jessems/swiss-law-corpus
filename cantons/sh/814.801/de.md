@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "814.801"
 title: "Kantonale Chemikalienverordnung"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/73370/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/73372/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14509"
 format: "pdf"
 ---
@@ -16,7 +16,8 @@ vom 22. April 2008
 
 Der Regierungsrat des Kantons Schaffhausen,
 in Ausführung des Bundesgesetzes vom 15. Dezember 2000 über
-den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz; ChemG) 1), der Verordnung vom 18. Mai 2005 über den
+den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemika1)
+liengesetz; ChemG) , der Verordnung vom 18. Mai 2005 über den
 Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV) 2), der Verordnung vom 18. Mai 2005 über
 das Inverkehrbringen von und den Umgang mit Biozidprodukten
 (Biozidprodukteverordnung, VBP) 3), des Bundesgesetzes vom 7.
@@ -50,7 +51,7 @@ Wirkung ihrer Strahlung (Art. 3 USG).
 Amtsblatt 2008, S. 539
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 1
 
@@ -97,25 +98,25 @@ Zuständigkeiten
 
 §5
 1
-Der Vollzug der in § 1 aufgeführten Erlasse ist grundsätzlich Aufgabe des Kantons. Zuständig ist das Amt für Lebensmittelkontrolle
-und Umweltschutz (ALU), sofern diese Verordnung oder andere Erlasse des kantonalen Rechts nichts Abweichendes festlegen.
+Der Vollzug der in § 1 aufgeführten Erlasse ist grundsätzlich Aufgabe des Kantons. Zuständig ist das Interkantonale Labor 14), sofern diese Verordnung oder andere Erlasse des kantonalen Rechts
+nichts Abweichendes festlegen.
 2
 Die Gemeinden
-a) sorgen in Zusammenarbeit mit dem ALU für die Sammlung von
-Chemikalien aus Haushalten und Kleingewerbe und führen sie
-einer geeigneten Behandlung zu (Art. 37 Abs. 2 EG USG),
+a) sorgen in Zusammenarbeit mit dem Interkantonalen Labor 14) für
+die Sammlung von Chemikalien aus Haushalten und Kleingewerbe und führen sie einer geeigneten Behandlung zu (Art. 37
+Abs. 2 EG USG),
 b) sind für Kontrollen gemäss § 11 Abs. 3 zuständig.
 §6
-1
 Der Vollzug dieser Verordnung untersteht der Aufsicht des Departements des Innern.
 2
 Das Departement des Innern kann Weisungen für den umweltschonenden Umgang mit Chemikalien in den verschiedenen Verwaltungsbereichen erlassen.
+1
 
 Schaffhauser Rechtsbuch 1997
 
-814.801
-
 Kantonale Chemikalienverordnung
+
+814.801
 
 §7
 1
@@ -139,10 +140,9 @@ Es erteilt Bewilligungen für die Anwendung von Pflanzenschutzmitteln im Wald na
 Es ist zuständig für die Information und Beratung im Bereich der
 Waldwirtschaft.
 §9
-Arbeitsinspektorat und ALU informieren sich gegenseitig über ArbeitsWahrnehmungen, welche die Arbeitssicherheit oder den Gesund- inspektorat
-heitsschutz betreffen (§ 12 Abs. 1 lit. j).
+Arbeitsinspektorat und Interkantonales Labor 14) informieren sich Arbeitsgegenseitig über Wahrnehmungen, welche die Arbeitssicherheit inspektorat
+oder den Gesundheitsschutz betreffen (§ 12 Abs. 1 lit. j).
 § 10
-1
 Das Landwirtschaftsamt kontrolliert die Anwendung von Pflanzen- Landwirtschaftsschutzmitteln sowie Düngern und Zusätzen nach Anhang 2.5 und amt
 Anhang 2.6 ChemRRV, sofern keine andere Fachstelle zuständig
 ist.
@@ -152,6 +152,8 @@ verpflichtet die Inhaberinnen und Inhaber bestehender Betriebe, innert einer Fri
 3
 Es ist zuständig für die Information und Beratung im Bereich der
 Landwirtschaft (Art. 20 ChemRRV).
+1
+
 § 11
 1
 Das Tiefbauamt erstellt Routenverzeichnisse, die bestimmen, auf Tiefbauamt
@@ -161,7 +163,7 @@ verwendet werden dürfen und wie sie auszubringen sind (Anhang
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 3
 
@@ -177,13 +179,14 @@ Es kann diese Aufgaben den Gemeinden in ihrem Einverständnis
 ganz oder teilweise übertragen.
 
 Vollzugsaufgaben des
-ALU
+Interkantonalen
+Labors 14)
 
 4
 
 § 12
 1
-Das ALU
+Das Interkantonale Labor 14)
 a) informiert und berät Private und Gemeinden über Fragen im
 Zusammenhang mit dem umweltgerechten Umgang mit Chemikalien, sofern keine andere Fachstelle zuständig ist (Art. 28
 Abs. 3 ChemG).
@@ -213,9 +216,9 @@ Es kann ausführende Anordnungen über den Vollzug, namentlich
 
 Schaffhauser Rechtsbuch 1997
 
-814.801
-
 Kantonale Chemikalienverordnung
+
+814.801
 
 Es kann geeignete Private oder öffentlich-rechtliche Körperschaften im Bereich der Chemikaliengesetzgebung mit Kontroll- und
 Überwachungsaufgaben beauftragen.
@@ -237,10 +240,9 @@ Die Verordnung über den Verkehr mit Heilmitteln vom 7. Februar Änderung
 Rechts
 ändert:
 § 16 Abs. 2
+2
 Die Bewilligung wird erteilt, wenn die Voraussetzungen des
 Heilmittelgesetzes und der Arzneimittelverordnung erfüllt sind.
-2
-
 § 32 Abs. 1
 1
 Die Drogerien sind befugt:
@@ -253,13 +255,13 @@ Die Kantonale Waldverordnung vom 25. November 1997 (SHR
 921.101) wird wie folgt geändert:
 
 § 12
+1
 Die Verwendung umweltgefährdender Stoffe richtet sich
 nach den Bestimmungen der ChemRRV.
-1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 5
 
@@ -276,25 +278,41 @@ Inkrafttreten
 § 15
 1
 Diese Verordnung tritt am 1. Mai 2008 in Kraft.
-13)
 2
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+Sie ist im Amtsblatt zu veröffentlichen 13) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
-1) SR 813.1.
-2) SR 813.11.
-3) SR 813.12.
-4) SR 814.01.
-5) SR 814.81.
-6) SR 916.161.
-7) SR 916.171.
-8) SHR 725.100.
-9) SHR 814.100.
-10) SR 812.21.
-11) SR 814.20.
-12) SR 814.201.
-13) Amtsblatt 2008, S. 539.
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+14)
 
 6
+
+SR 813.1.
+SR 813.11.
+SR 813.12.
+SR 814.01.
+SR 814.81.
+SR 916.161.
+SR 916.171.
+SHR 725.100.
+SHR 814.100.
+SR 812.21.
+SR 814.20.
+SR 814.201.
+Amtsblatt 2008, S. 539.
+Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
+2010 (Amtsblatt 2010, S. 726).
 
 Schaffhauser Rechtsbuch 1997
