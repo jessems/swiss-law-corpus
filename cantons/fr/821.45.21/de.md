@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.45.21"
 title: "Verordnung über die Impfung gegen den Gebärmutterhalskrebs (Humanes Papillomavirus)"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/30375/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/30376/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6317"
 format: "pdf"
 ---
@@ -32,16 +32,14 @@ Tarifvereinbarung zwischen der Schweizerischen Konferenz der
 kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) und
 santésuisse über die HPV-Impfung enthalten.
 Der Preis und die Bedingungen für die Impfstoffbeschaffung durch die
-Kantone werden in einem Rahmenvertrag zwischen der GDK und der
-Sanofi Pasteur MSD AG sowie in einem kantonalen Vertrag zwischen der
-Sanofi Pasteur MSD AG und dem Kanton Freiburg festgesetzt.
+Kantone werden in Rahmenverträgen zwischen der GDK und der Sanofi
+Pasteur MSD AG einerseits und der GlaxoSmithKline AG andererseits
+sowie in kantonalen Lieferverträgen zwischen dem Kanton Freiburg und
+der Sanofi Pasteur MSD AG einerseits und der GlaxoSmithKline AG
+andererseits festgesetzt.
 Auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
-Art. 1
-Zweck
-Diese Verordnung bezweckt die einfache, praktische und wirtschaftliche
-Regelung der Organisation und der Vergütung der HPV-Impfungen (gegen
 
 1
 
@@ -49,6 +47,10 @@ Impfung gegen den Gebärmutterhalskrebs – V
 
 821.45.21
 
+Art. 1
+Zweck
+Diese Verordnung bezweckt die einfache, praktische und wirtschaftliche
+Regelung der Organisation und der Vergütung der HPV-Impfungen (gegen
 Gebärmutterhalskrebs) zu Lasten der OKPV, die im Rahmen des
 kantonalen Impfprogramms vorgenommen werden.
 Art. 2
@@ -80,38 +82,52 @@ veröffentlicht es in geeigneter Weise, namentlich auf seiner Website.
 3 Die Ärztin oder der Arzt kann die Beteiligung am Impfprogramm auf das
 Ende jeden Monats einstellen; das Ende der Beteiligung muss dem
 Kantonsarztamt drei Monate im Voraus schriftlich gemeldet werden.
+Allfällige Impfstoffbestände, die im Rahmen des kantonalen
+Impfprogramms angeschafft worden sind und am Ende der Teilnahme der
+Ärztin oder des Arztes am Programm noch übrig bleiben, werden der
+Ärztin oder dem Arzt vom Impfstofflieferanten zum programmexternen
+Preis verrechnet und können von der Ärztin oder vom Arzt ausserhalb des
+kantonalen Impfprogramms eingesetzt werden.
 1
 
-Art. 4
-
-Bedingungen der Impfstoffbeschaffung
-
-1 Die Impfstoffe werden von der Ärztin oder dem Arzt direkt bei dem oder
-
-den vom Kanton zugelassenen Lieferanten bestellt. Hierfür dürfen
-ausschliesslich die offiziellen Bestellformulare verwendet werden, die das
-Kantonsarztamt zur Verfügung stellt.
-2 Die Bestellung muss mindestens sechs Dosen umfassen. Allfällige
-Mehrkosten, die der Lieferant für kleinere Bestellungen verrechnet (zum
-Beispiel Verwaltungs- oder Lieferkosten für kleine Mengen), gehen zu
 2
 
 Impfung gegen den Gebärmutterhalskrebs – V
 
 821.45.21
 
-Lasten der Ärztin oder des Arztes. Diese Kosten zieht das Kantonsarztamt
-von der Bezahlung der Ärztin oder des Arztes ab.
+Art. 4
+Bedingungen der Impfstoffbeschaffung
+1 Die Impfstoffe werden von der Ärztin oder dem Arzt direkt bei dem oder
+den vom Kanton zugelassenen Lieferanten bestellt. Hierfür dürfen
+ausschliesslich die offiziellen Bestellformulare verwendet werden, die das
+Kantonsarztamt zur Verfügung stellt.
+2 Bei Bestellungen von drei Dosen und mehr erfolgt die Lieferung frei
+Haus. Allfällige Mehrkosten, die der Lieferant für kleinere Bestellungen
+verrechnet (zum Beispiel Verwaltungs- oder Lieferkosten für kleine
+Mengen), gehen zu Lasten der Ärztin oder des Arztes. Diese Kosten zieht
+das Kantonsarztamt von der Bezahlung der Ärztin oder des Arztes ab.
 3 Eine obere Bestellungslimite gibt es nicht. Die Anzahl bestellter
 Impfstoffe muss aber dem von der Ärztin oder vom Arzt gezählten Bedarf
 entsprechen.
 4 Die von der Ärztin oder vom Arzt bestellten Impfdosen werden vom
 Lieferanten direkt dem Kanton in Rechnung gestellt.
 5 Die Ärztin oder der Arzt nennt dem Lieferanten den Ort und das Datum
-für die Lieferung. Sie oder er ist ab Empfang der Ware für diese
-verantwortlich und stellt die Kühlkette, die ordnungsgemässe Lagerung
-und Handhabung der Impfstoffe sowie die Kontrolle des Verfallsdatums
-sicher.
+für die Lieferung. Beim Empfang der Ware hat sie oder er zu prüfen, ob
+die gelieferte Ware vollständig und in einwandfreiem Zustand ist.
+Unregelmässigkeiten müssen dem Impfstofflieferanten umgehend
+mitgeteilt werden. Die Ärztin oder der Arzt ist vom Empfang der Ware an
+für diese verantwortlich und stellt die Kühlkette, die ordnungsgemässe
+Lagerung und Handhabung der Impfstoffe sowie die Kontrolle des
+Verfallsdatums sicher.
+6 Der Impfstofflieferant garantiert ab dem Zeitpunkt der Lieferung eine
+Haltbarkeit der Impfstoffe von mindestens sechs Monaten. Ist die
+Haltbarkeit kürzer, so kann die Ärztin oder der Arzt die betreffenden, noch
+nicht verwendeten Dosen während 30 Tagen nach dem Verfallsdatum zu
+Lasten des Impfstofflieferanten umtauschen.
+7 Aus Qualitätsgründen nehmen Impfstofflieferanten ordnungsgemäss
+gelieferte Impfdosen nicht zurück und tauschen diese auch nicht um. Dies
+gilt jedoch nicht für Fälle nach Absatz 6.
 Art. 5
 
 Bezahlung der Ärztinnen und Ärzte
@@ -122,7 +138,15 @@ Impfort (Schule oder Schularztpraxis) zum Pauschaltarif von 8.50 Franken
 vergütet.
 2 Impfakte ausserhalb des Rahmens schulärztlicher Impfungen werden zum
 Pauschaltarif von 17.50 Franken je Impfakt vergütet.
+
+3
+
+Impfung gegen den Gebärmutterhalskrebs – V
+
+821.45.21
+
 3 Die Vergütung deckt sämtliche ärztliche Leistungen in Verbindung mit
+
 dem HPV-Impfakt. Dazu gehören namentlich die Kontrolle der
 Gegenindikationen für den Impfstoff durch die Ärztin oder den Arzt sowie
 die vorgängige Kontrolle der Impfbüchlein im Hinblick auf die Bestellung
@@ -145,18 +169,10 @@ Pflichten der Ärztinnen und Ärzte
 1 Die Impfstoffe sind ausschliesslich für Mädchen und junge Frauen zu
 
 verwenden, die gemäss Artikel 2 Abs. 1 für das kantonale HPVImpfprogramm in Frage kommen.
-3
-
-Impfung gegen den Gebärmutterhalskrebs – V
-
-821.45.21
-
 2 Das Kantonsarztamt kontrolliert systematisch die erfolgten Impfungen.
-
 Zu diesem Zweck stellt es den Ärztinnen und Ärzten eine Kontrolltabelle
 zur Verfügung. Die Ärztin oder der Arzt sendet die ausgefüllte Tabelle
-jeweils am 31. März, 30. Juni, 30. September und 31. Dezember an das
-Kantonsarztamt zurück.
+jeweils am Monatsende an das Kantonsarztamt zurück.
 3 Die Tabelle enthält die folgenden Daten des geimpften Mädchens oder
 der geimpften jungen Frau:
 a) Name und Vorname;
@@ -164,6 +180,18 @@ b) Geburtsdatum;
 c) Wohngemeinde;
 d) Wohnkanton;
 e) Impfstatus (1., 2. oder 3. Dosis).
+4 Das Kantonsarztamt kann im Hinblick auf eine Verbesserung der
+Effizienz des Impfprogramms Zusatzinformationen einfordern und
+Weisungen erlassen. Die Ärztin oder der Arzt ist zu einer engen
+Zusammenarbeit mit dem Kantonsarztamt und zur Einhaltung seiner
+Weisungen verpflichtet.
+
+4
+
+Impfung gegen den Gebärmutterhalskrebs – V
+
+821.45.21
+
 Art. 7
 Kontrolle
 Bei Unregelmässigkeiten, insbesondere wenn Impfstoffe, die im Rahmen
@@ -172,19 +200,17 @@ Personen verwendet werden, ergreift das Kantonsarztamt die nötigen
 Massnahmen. Es kann namentlich die betreffende Ärztin oder den
 betreffenden Arzt einstweilig oder endgültig aus dem kantonalen
 Programm ausschliessen. Die Kosten in Verbindung mit dem Vollzug der
-Massnahmen gehen zu Lasten der Ärztin oder des Arztes.
+Massnahmen gehen zu Lasten der betroffenen Ärztin oder des betroffenen
+Arztes.
 Art. 8
 Durchführung
 Die Direktion für Gesundheit und Soziales wird mit der Durchführung
 dieser Verordnung betraut. Zu diesem Zweck ist sie befugt, im Namen des
-Kantons Freiburg den Rahmenvereinbarungen zwischen GDK und
-santésuisse beziehungsweise GDK und Sanofi Pasteur MSD AG sowie der
-kantonalen Vereinbarung mit der Sanofi Pasteur MSD AG beizutreten. Sie
-ist auch zuständig für die Unterzeichnung künftiger Vereinbarungen über
-das kantonale HPV-Impfprogramm und allfälliger Änderungen dieser
-Vereinbarungen.
+Kantons Freiburg den Rahmenverträgen zwischen der GDK und den
+Impfstofflieferanten sowie den kantonalen Lieferverträgen mit den
+Impfstofflieferanten beizutreten.
 Art. 9
 Inkrafttreten
 Diese Verordnung wird rückwirkend auf den 1. Juli 2008 in Kraft gesetzt.
 
-4
+5
