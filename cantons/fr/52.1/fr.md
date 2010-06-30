@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.1"
 title: "Gesetz über den Zivilschutz"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/20594/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/20595/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4716"
 format: "pdf"
 ---
@@ -39,8 +39,11 @@ Les communes exercent, dans le domaine de la protection civile, toutes les
 tâches et compétences qui leur sont attribuées par la législation fédérale sur
 la protection civile et par la présente loi.
 Art. 3
+
 b) Collaboration intercommunale
+
 1 Les communes collaborent entre elles dans les formes prévues par la
+
 législation sur les communes (entente communale ou association de
 communes). L’entente communale peut prévoir que les attributions des
 
@@ -55,8 +58,11 @@ de conseillers communaux de chaque commune.
 2 Le Conseil d’Etat peut dispenser une commune de l’obligation de
 collaborer si elle peut assumer seule les tâches qui lui incombent.
 Art. 4
+
 Tâches de l’Etat
+
 1 L’Etat exerce, en la matière, toutes les tâches et compétences qui sont
+
 dévolues au canton par la législation fédérale et qui ne sont pas attribuées
 aux communes.
 2 Le Conseil d’Etat détermine les autorités compétentes.
@@ -120,15 +126,18 @@ c) elles effectuent les travaux de remise en état ;
 d) elles exécutent les mesures en matière de protection des biens culturels.
 2 A la demande des communes, elles appuient les corps locaux.
 Art. 9
+
 Commissions régionales
+
 1 Une commission de protection civile est instituée dans chaque région.
+
 Elle exerce les tâches suivantes :
 a) elle préavise la nomination du commandant et des cadres de la
 compagnie d’intervention ;
 b) elle établit annuellement la planification des services d’instruction des
 corps locaux et de la compagnie d’intervention, en tenant compte du
-programme d’instruction fixé par l’autorité cantonale compétente et des
-demandes de travaux pratiques présentées par les communes.
+programme d’instruction fixé par l’autorité cantonale compétente et
+des demandes de travaux pratiques présentées par les communes.
 2 La commission est composée du commandant de la compagnie
 d’intervention, qui la préside, et des commandants des corps locaux.
 3 Le Conseil d’Etat règle le mode de procéder de la commission.
@@ -162,8 +171,11 @@ anticipée et de l’exclusion du service de la protection civile.
 
 de servir.
 Art. 12
+
 c) Gestion
+
 1 L’autorité cantonale compétente convoque les personnes astreintes pour
+
 les services d’instruction, pour les engagements et pour les interventions
 en faveur de la collectivité. Est réservée la compétence des communes
 prévue à l’article 14 al. 1 let. a.
@@ -174,10 +186,14 @@ civile au moyen d’un système de traitement électronique des données.
 CHAPITRE 3
 Instruction et engagement
 Art. 13
+
 Instruction
+
 1 L’Etat assure l’instruction des personnes astreintes à la protection civile,
+
 conformément aux dispositions de la législation fédérale.
 2 La durée de l’instruction de base est de deux semaines. Le Conseil d’Etat
+
 fixe la durée des cours de répétition, des cours de cadres et des cours de
 perfectionnement pour cadres et spécialistes.
 
@@ -193,8 +209,11 @@ L’autorité cantonale compétente fixe le programme d’instruction et
 approuve la planification des services d’instruction établie par les
 commissions régionales.
 Art. 14
+
 Engagement
+
 1 Les corps locaux sont mis sur pied :
+
 a) par les communes pour les interventions exigées par un état de
 nécessité ; dans ce cas, elles procèdent elles-mêmes à la convocation
 des personnes astreintes ;
@@ -210,20 +229,25 @@ catastrophe sont réservées.
 CHAPITRE 4
 Ouvrages de protection et matériel
 Art. 15
+
 En général
+
 1 L’obligation de construire, d’équiper et d’entretenir les abris privés, les
+
 abris publics et les constructions protégées (postes de commandement,
 postes d’attente, centres sanitaires protégés, unités d’hôpital protégées) est
 régie par la législation fédérale.
 2 Le Conseil d’Etat fixe le délai de réalisation des abris publics et des
 constructions protégées.
-3 Les communes contrôlent périodiquement les abris privés, les abris privés
-communs, les abris publics et les installations de commandement.
+3 Les communes contrôlent périodiquement les abris privés, les abris
+privés communs, les abris publics et les installations de commandement.
 Art. 16
 Abris privés communs
-1 Les communes peuvent, dans leur réglementation en matière de
+Les communes peuvent, dans leur réglementation en matière de
 construction ou dans chaque cas d’espèce, ordonner la réunion d’abris
 privés en abris privés communs.
+
+1
 
 5
 
@@ -247,12 +271,18 @@ Art. 17
 Abris publics
 Les communes construisent, équipent et entretiennent les abris publics.
 Art. 18
+
 Installations de commandement
+
 1 Les communes ont l’obligation de disposer, pour leur corps local, d’un
+
 poste de commandement et d’un poste d’attente.
-2 Les communes qui font partie d’un groupement de communes et qui
+Les communes qui font partie d’un groupement de communes et qui
 n’ont pas sur leur territoire les installations visées à l’alinéa 1 doivent
 aménager un local de conduite de protection civile.
+
+2
+
 Art. 19
 Constructions du service sanitaire
 L’Etat assure la réalisation, l’équipement, l’entretien et la modernisation
@@ -262,15 +292,19 @@ Mesures en cas de carence
 L’Etat prend les mesures d’exécution nécessaires en cas de carence des
 propriétaires d’ouvrages de protection.
 Art. 21
+
 Matériel de sauvetage
+
 1 Le matériel de sauvetage des compagnies d’intervention et le matériel de
+
 réserve sont acquis, entreposés et entretenus par l’Etat.
-2 Le matériel de sauvetage des corps locaux est acquis, entreposé et
+Le matériel de sauvetage des corps locaux est acquis, entreposé et
 entretenu par les communes.
 3 Si les besoins des formations de protection civile le permettent, le
 matériel de sauvetage peut être mis à la disposition des organisations
 partenaires de la protection de la population par les commandants des
 formations concernées.
+2
 
 6
 
@@ -307,9 +341,9 @@ b) 50 % selon l’indice de capacité financière pondéré par la population
 dite légale, arrêtés par l’Etat.
 1) Actuellement :
 
-Service des affaires militaires et de la protection de la
+Service de la protection de la population et des affaires
 
-population.
+militaires.
 
 Art. 24
 Abris publics
@@ -334,13 +368,15 @@ communes.
 commandement est sujette à indemnisation.
 Art. 26
 Matériel de sauvetage
-1 Les frais d’acquisition du matériel de sauvetage des compagnies
+Les frais d’acquisition du matériel de sauvetage des compagnies
 d’intervention et du matériel de réserve sont à la charge de l’Etat.
 2 Les frais d’acquisition du matériel de sauvetage des corps locaux sont à
 la charge des communes.
+1
+
 Art. 27
 Contributions de remplacement
-1 L’obligation, pour les propriétaires d’immeubles qui ne réalisent pas
+L’obligation, pour les propriétaires d’immeubles qui ne réalisent pas
 d’abris privés, de payer des contributions de remplacement est régie par la
 législation fédérale.
 2 Les communes encaissent et comptabilisent les contributions de
@@ -349,17 +385,20 @@ aux prescriptions de la législation fédérale ; leurs décisions sont soumises
 l’approbation de l’autorité cantonale compétente.
 3 L’autorité cantonale compétente fixe annuellement le montant des
 contributions de remplacement.
+1
+
 CHAPITRE 6
 Voies de droit et poursuite pénale
 Art. 28
 Prétentions non pécuniaires
-1 Les décisions prises en application de la présente loi sont sujettes à
+Les décisions prises en application de la présente loi sont sujettes à
 recours conformément au code de procédure et de juridiction
 administrative.
 2 Toutefois, pour les décisions de convocation, d’exemption, de libération
 anticipée, d’exclusion, d’ajournement de service et de congé, le délai de
 recours est de dix jours et le recours n’a pas d’effet suspensif. La Direction
 en charge de la protection civile 1) statue définitivement au niveau cantonal.
+1
 
 8
 
@@ -382,14 +421,10 @@ rendue par l’organe exécutif de la collectivité concernée.
 2 La décision est sujette à recours directement auprès de l’autorité fédérale
 compétente.
 Art. 30
-
 Poursuite pénale
-
 1 La poursuite et le jugement des infractions prévues par le droit fédéral
-
 ont lieu conformément au code de procédure pénale.
 2 Toutefois, les cas d’infractions sont dénoncés à l’autorité administrative
-
 compétente qui procède à une enquête préalable. A l’issue de l’enquête
 préalable, l’autorité cantonale compétente transmet le dossier à l’Office
 des juges d’instruction ou, dans les cas prévus par le droit fédéral, inflige à
