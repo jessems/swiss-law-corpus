@@ -3,23 +3,18 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/12821/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/12823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "pdf"
 ---
-
-> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-1
 
 Erlasstitel
 
 Dienstordnung
 der Finanz- und Kirchendirektion
 
-Dienstordnung
-der Finanz- und Kirchendirektion
+1
 
 SGS-Nr.
 
@@ -28,6 +23,9 @@ SGS-Nr.
 GS-Nr.
 
 33.0996
+
+Dienstordnung
+der Finanz- und Kirchendirektion
 
 Erlass-Datum
 
@@ -40,14 +38,14 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Juli 2009
+1. Juli 2010
 
 142.11
 
 Vom 21. Dezember 1999
 
 GS 33.0996
-
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 6 des Dekrets
 vom 6. Juni 19831 zum Verwaltungsorganisationsgesetz, beschliesst:
 A.
@@ -84,7 +82,7 @@ GS 28.448, SGS 140.1
 Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
 Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
 
-83 - 1.9.2009
+85 - 1.9.2010
 
 2
 
@@ -144,24 +142,26 @@ Ergänzung vom 2. Juni 2009 (GS 36.1140), in Kraft seit 1. Juli 2009.
 
 142.11
 2. Beratung und Unterstützung des Regierungsrates und der Fachdirektionen.
+o.1 Bewilligungen und Aufsicht im Bereich des Lotteriewesens (Gross- und
+Kleinlotterien)
 
 §2
 Gliederung
 1
 Die Direktion umfasst folgende Dienststellen:
-a.1 Generalsekretariat
+a.2 Generalsekretariat
 b. Finanzverwaltung,
 c. Steuerverwaltung,
 d. Personalamt,
-e. ...2
+e. ...3
 f. Statistisches Amt,
-g. Kantonales Sozialamt.3
-2 4
+g. Kantonales Sozialamt.4
+2 5
 
 Die Direktion umfasst folgende Fachstellen:
 a. Die Fachstelle für Gleichstellung von Frau und Mann,
-b. ...5
-3 6
+b. ...6
+3 7
 
 Der Direktion ist administrativ die Finanzkontrolle zugeordnet.
 Der Direktion sind zugeordnet:
@@ -170,11 +170,10 @@ b. die Basellandschaftliche Pensionskasse,
 c. die Basellandschaftliche Gebäudeversicherung,
 d. die Basellandschaftliche Kantonalbank.
 
-4 7
+4 8
 
 §3
 Führung
-1
 Die Direktionsvorsteherin oder der Direktionsvorsteher führt die Direktion mit
 Hilfe von Leistungsaufträgen.
 2
@@ -185,8 +184,8 @@ Leiterinnen und Leiter der Einheiten erlassen und den Aufgabenkreis der Einheite
 bedürfen der Genehmigung der Direktion.
 4
 Die Stellvertretung der Direktionsvorsteherin oder des Direktionsvorstehers in
-Verwaltungsbelangen wird von der Generalsekretärin oder dem Generalsekretär8
-wahrgenommen.
+1
+
 1
 2
 3
@@ -196,6 +195,7 @@ wahrgenommen.
 7
 8
 
+Ergänzung vom 15. Juni 2010 (GS 37.152), in Kraft seit 1. Juli 2010.
 Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
 Aufgehoben am 20. August 2002 (GS 34.587), mit Wirkung ab 1. Oktober 2002.
 Fassung vom 25. September 2001 (GS 34.271), in Kraft seit 1. Januar 2002.
@@ -203,9 +203,8 @@ Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006
 Aufgehoben am 23. September 2008 (GS 36.781), rückwirkend ab 1. Juli 2008.
 Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
 Ergänzung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
-Fassung vom 30. Oktober 2001 (GS 34.313), in Kraft seit 1. Januar 2002.
 
-83 - 1.9.2009
+85 - 1.9.2010
 
 4
 
@@ -214,6 +213,16 @@ Fassung vom 30. Oktober 2001 (GS 34.313), in Kraft seit 1. Januar 2002.
 5
 
 142.11
+
+Verwaltungsbelangen wird von der Generalsekretärin oder dem Generalsekretär1
+wahrgenommen.
+
+e.
+
+Anstellungsverträge aller im Bereich der geschützten Arbeitsplätze 5 angestellten Mitarbeiterinnen und Mitarbeiter durch die Generalsekretärin oder
+den Generalsekretär6 und durch die Dienststellenleiterin oder den Dienststellenleiter des Personalamtes,
+Lehrverträge und Praktikumsverträge durch die Leiterin oder den Leiter der
+Personalentwicklung.
 
 §4
 Verfügungskompetenz
@@ -223,114 +232,114 @@ zu erlassen sind.
 2
 Sie bzw. er kann in bestimmten Aufgabenbereichen die Verfügungskompetenz
 an Einheiten delegieren. Die Delegation bedarf der Genehmigung der Direktion.
+1
 
+§5
+Einnahmen- und Ausgabenkompetenz
+1
+Die Budgetverantwortlichen sind zuständig, die für ihren Bereich in der Finanzoder Betriebsbuchhaltung eingestellten Einnahmen und Ausgaben zu tätigen;
+vorbehalten bleibt Absatz 2.
+2
+Verträge, die Ausgaben von mehr als 50'000 Fr. beinhalten, bedürfen der
+schriftlichen Genehmigung der Direktionsvorsteherin oder des Direktionsvorstehers. Sie bzw. er kann den Genehmigungsvorbehalt ausdehnen oder einschränken.
+§6
+Unterzeichnung von Anstellungsverträgen
+1
+Die Anstellungsverträge der Mitarbeiterinnen und Mitarbeiter der Direktion sind
+seitens des Kantons durch folgende Personen zu unterschreiben:
+a. Anstellungsverträge der Mitarbeiterinnen und Mitarbeitern der ersten Führungsstufe durch die Direktionsvorsteherin oder den Direktionsvorsteher,
+b. Anstellungsverträge der Mitarbeiterinnen und Mitarbeitern der zweiten Führungsstufe durch die Direktionsvorsteherin oder den Direktionsvorsteher und
+durch die Dienststellenleiterin oder den Dienststellenleiter,
+c. Anstellungsverträge der Mitarbeiterinnen und Mitarbeitern des Generalsekretariats 2 durch die Direktionsvorsteherin oder den Direktionsvorsteher und
+durch die Generalsekretärin oder den Generalsekretär3 ,
+d. Anstellungsverträge der übrigen Mitarbeiterinnen und Mitarbeitern durch die
+Generalsekretärin oder den Generalsekretär4 und durch die Dienststellenleiterin oder den Dienststellenleiter oder eine von ihr bzw. ihm bestimmte
+Person der zweiten Führungsstufe der Dienststelle,
+
+1
+2
+3
+4
+
+Fassung vom 30. Oktober 2001 (GS 34.313), in Kraft seit 1. Januar 2002.
+Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
+Fassung vom 30. Oktober 2001 (GS 34.313), in Kraft seit 1. Januar 2002.
+Fassung vom 30. Oktober 2001 (GS 34.313), in Kraft seit 1. Januar 2002.
+
+f.
+
+2
+Zur ersten Führungsstufe gehören diejenigen Mitarbeiterinnen und Mitarbeiter
 mit Führungsaufgaben, die direkt der Direktionsvorsteherin oder dem Direktionsvorsteher unterstellt sind. Zur zweiten Führungsstufe gehören diejenigen, die
 direkt einer Person der ersten Führungsstufe unterstellt sind.
 3
 Anstellungsverträge werden in der Regel zuerst durch die Mitarbeiterin oder den
 Mitarbeiter unterzeichnet.
 
-§5
-Einnahmen- und Ausgabenkompetenz
-Die Budgetverantwortlichen sind zuständig, die für ihren Bereich in der Finanzoder Betriebsbuchhaltung eingestellten Einnahmen und Ausgaben zu tätigen;
-vorbehalten bleibt Absatz 2.
-2
-Verträge, die Ausgaben von mehr als 50'000 Fr. beinhalten, bedürfen der
-schriftlichen Genehmigung der Direktionsvorsteherin oder des Direktionsvorstehers. Sie bzw. er kann den Genehmigungsvorbehalt ausdehnen oder einschränken.
-
 B.
-
-1
 
 Organisation der Dienststellen
 
-1
-
-§6
-Unterzeichnung von Anstellungsverträgen
-Die Anstellungsverträge der Mitarbeiterinnen und Mitarbeiter der Direktion sind
-seitens des Kantons durch folgende Personen zu unterschreiben:
-a. Anstellungsverträge der Mitarbeiterinnen und Mitarbeitern der ersten Führungsstufe durch die Direktionsvorsteherin oder den Direktionsvorsteher,
-b. Anstellungsverträge der Mitarbeiterinnen und Mitarbeitern der zweiten Führungsstufe durch die Direktionsvorsteherin oder den Direktionsvorsteher und
-durch die Dienststellenleiterin oder den Dienststellenleiter,
-c. Anstellungsverträge der Mitarbeiterinnen und Mitarbeitern des Generalsekretariats1 durch die Direktionsvorsteherin oder den Direktionsvorsteher und
-durch die Generalsekretärin oder den Generalsekretär2 ,
-d. Anstellungsverträge der übrigen Mitarbeiterinnen und Mitarbeitern durch die
-Generalsekretärin oder den Generalsekretär3 und durch die Dienststellenleiterin oder den Dienststellenleiter oder eine von ihr bzw. ihm bestimmte
-Person der zweiten Führungsstufe der Dienststelle,
-e. Anstellungsverträge aller im Bereich der geschützten Arbeitsplätze 4 angestellten Mitarbeiterinnen und Mitarbeiter durch die Generalsekretärin oder
-den Generalsekretär5 und durch die Dienststellenleiterin oder den Dienststellenleiter des Personalamtes,
-f. Lehrverträge und Praktikumsverträge durch die Leiterin oder den Leiter der
-Personalentwicklung.
-
-1
-
-2
-
-1
-2
-3
-4
-5
-
-Zur ersten Führungsstufe gehören diejenigen Mitarbeiterinnen und Mitarbeiter
-Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
-Fassung vom 30. Oktober 2001 (GS 34.313), in Kraft seit 1. Januar 2002.
-Fassung vom 30. Oktober 2001 (GS 34.313), in Kraft seit 1. Januar 2002.
-Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
-Fassung vom 30. Oktober 2001 (GS 34.313), in Kraft seit 1. Januar 2002.
-
 §7
-Generalsekretariat1
+Generalsekretariat3
 1
-Das Generalsekretariat ist in folgende Einheiten gegeliedert:2
+Das Generalsekretariat ist in folgende Einheiten gegeliedert:4
 a. Personaldienst der Direktion,
 b. Informatikplanung und -koordination (IPK),
-c. ...3
+c. ...5
 d. Steuererlass,
 e. Stabsstelle Gemeinden.
-f.4 Zentrale Informatikdienste.
-g.5 Finanz- und Volkswirtschaft
+f.6 Zentrale Informatikdienste.
+g.7 Finanz- und Volkswirtschaft
 2
 
-Dem Generalsekretariat6 ist administrativ die Fachstelle für Gleichstellung von
+Dem Generalsekretariat8 ist administrativ die Fachstelle für Gleichstellung von
 Frau und Mann unterstellt. Die Aufgaben der Fachstelle richten sich nach der
-Verordnung vom 22. November 1988 7 über das Büro für die Gleichstellung von
+Verordnung vom 22. November 1988 9 über das Büro für die Gleichstellung von
 Frau und Mann.
-
-§ 88
+§ 810
 Finanzverwaltung
-1
 Die Finanzverwaltung ist wie folgt gegliedert:
-a. Zentrales Finanz- und Rechnungswesen,
-b. Finanzplanung und Controlling.
-2
-Die Finanzverwaltung übt die Funktionen der Koordinationsstelle Beteiligungen
-aus.9
 
-§9
-1 10
-
-Steuerverwaltung
-Die Steuerverwaltung ist wie folgt gegliedert:
+1
 
 1 Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
-2 Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
-3 Aufgehoben am 23. September 2008 (GS 36.781), rückwirkend ab 1. Juli 2008.
-4 Ergänzung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
-5 Ergänzung vom 23. September 2008 (GS 36.781), rückwirkend in Kraft seit 1. Juli 2008.
-6 Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
-7 GS 29.748, SGS 142.53
-8 Fassung vom 23. September 2008 (GS 36.781), rückwirkend in Kraft seit 1. Juli 2008.
-9 Ergänzung vom 2. Juni 2009 (GS 36.1140), in Kraft seit 1. Juli 2009.
-10 Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
+2 Fassung vom 30. Oktober 2001 (GS 34.313), in Kraft seit 1. Januar 2002.
+3 Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
+4 Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
+5 Aufgehoben am 23. September 2008 (GS 36.781), rückwirkend ab 1. Juli 2008.
+6 Ergänzung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
+7 Ergänzung vom 23. September 2008 (GS 36.781), rückwirkend in Kraft seit 1. Juli 2008.
+8 Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
+9 GS 29.748, SGS 142.53
+10 Fassung vom 23. September 2008 (GS 36.781), rückwirkend in Kraft seit 1. Juli 2008.
 
-83 - 1.9.2009
+85 - 1.9.2010
 
 6
 
 142.11
 
+7
+
+Die Finanzverwaltung übt die Funktionen der Koordinationsstelle Beteiligungen
+aus.1
+
+a.
+b.
+c.
+d.
+e.
+f.1
+
+a. Zentrales Finanz- und Rechnungswesen,
+b. Finanzplanung und Controlling.
+2
+
+§9
+Steuerverwaltung
+1 2
+Die Steuerverwaltung ist wie folgt gegliedert:
 a. Natürliche Personen 1:
 1. Selbständigerwerbende I,
 2. Selbständigerwerbende II,
@@ -351,12 +360,23 @@ h. Steuerbezug:
 3. Buchhaltung,
 4. Inkasso,
 i. Quellensteuer
+2
 
-7
+Der Steuerverwaltung ist als Stabsstelle ein Rechtsdienst zugeordnet.
+Die Steuerverwaltung führt für das Kantonale Sozialamt die Bewirtschaftung der
+Verlustscheine durch. Dieses stellt jener alle dafür notwendigen Unterlagen zur
+Verfügung.3
 
 142.11
+Personalentwicklung und Lehrlingswesen
+Lohnwesen, Anwendung und Controlling
+Personalrecht
+Administration: Insertionen und Kurswesen
+Geschützte Arbeitsplätze und Rechnungswesen
+Lohnbüro
 
-§ 12 1
+§ 112
+§ 12 3
 Statistisches Amt
 Das Statistische Amt ist wie folgt gegliedert:
 a. Statistik:
@@ -368,7 +388,7 @@ b. Gemeindefinanzen:
 1. Passation von Voranschlägen und Rechnungen,
 2. Berechnung und Durchführung des Finanzausgleichs,
 3. Vollzug des Ausgleichsfonds.
-§ 13 2
+§ 13 4
 Kantonales Sozialamt
 Das Kantonale Sozialamt ist in folgende Abteilungen gegliedert:
 a. Unterstützungen;
@@ -377,66 +397,63 @@ c. Koordination Asyl;
 d. Rechtsdienst;
 e. Finanz- und Rechnungswesen.
 
-2
-
-Der Steuerverwaltung ist als Stabsstelle ein Rechtsdienst zugeordnet.
-Die Steuerverwaltung führt für das Kantonale Sozialamt die Bewirtschaftung der
-Verlustscheine durch. Dieses stellt jener alle dafür notwendigen Unterlagen zur
-Verfügung.1
+3
 
 C.
 
-§ 10 2
-Personalamt
-Das Personalamt ist wie folgt gegliedert:3
-a. Personalentwicklung und Lehrlingswesen
-b. Lohnwesen, Anwendung und Controlling
-c. Personalrecht
-d. Administration: Insertionen und Kurswesen
-e. Geschützte Arbeitsplätze und Rechnungswesen
-f.4 Lohnbüro
-
-§ 15
-Aufhebung bisherigen Rechts
-Die Dienstordnung vom 23. Oktober 1984 5 der Finanz- und Kirchendirektion wird
-aufgehoben.
-
-3
-
 Schlussbestimmungen
+
+4
+
+§ 10
+Personalamt
+Das Personalamt ist wie folgt gegliedert:5
+
+1
+2
+3
+4
+5
+
+Ergänzung vom 2. Juni 2009 (GS 36.1140), in Kraft seit 1. Juli 2009.
+Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
+Ergänzung vom 26. September 2006 (GS 35.999), in Kraft seit 1. November 2006.
+Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
+Ergänzung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
 
 § 14
 Änderung bisherigen Rechts
-Die Verordnung vom 17. Januar 1989 3 über die verfahrensleitenden Instanzen im
-Beschwerdeverfahren wird wie folgt geändert: ...4
+Die Verordnung vom 17. Januar 1989 5 über die verfahrensleitenden Instanzen im
 
+1
+2
+3
+4
+5
+
+Ergänzung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
+Aufgehoben am 20. August 2002 (GS 34.587), mit Wirkung ab 1. Oktober 2002.
+Fassung vom 17. Juni 2008 (GS 36.693), in Kraft seit 1. September 2008.
+Fassung vom 25. September 2001 (GS 34.271), in Kraft seit 1. Januar 2002.
+GS 30.6, SGS 175.15
+
+85 - 1.9.2010
+
+8
+
+142.11
+
+Beschwerdeverfahren wird wie folgt geändert: ...1
+§ 15
+Aufhebung bisherigen Rechts
+Die Dienstordnung vom 23. Oktober 1984 2 der Finanz- und Kirchendirektion wird
+aufgehoben.
 § 16
 Inkrafttreten
 Dieses Dienstordnung tritt am 1. Januar 2000 in Kraft.
 
-§ 115
 1
 2
-3
-4
-5
 
-Ergänzung vom 26. September 2006 (GS 35.999), in Kraft seit 1. November 2006.
-Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
-Ergänzung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
-Ergänzung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
-Aufgehoben am 20. August 2002 (GS 34.587), mit Wirkung ab 1. Oktober 2002.
-
-1
-2
-3
-4
-5
-
-Fassung vom 17. Juni 2008 (GS 36.693), in Kraft seit 1. September 2008.
-Fassung vom 25. September 2001 (GS 34.271), in Kraft seit 1. Januar 2002.
-GS 30.6, SGS 175.15
 GS 33.1001
 GS 28.718, SGS 142.11
-
-83 - 1.9.2009
