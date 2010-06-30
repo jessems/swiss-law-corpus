@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/119658/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/119662/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ gesetzes5 unterstellten Heime sind von den Referenten jährlich mindestens einma
 2 Die Sicherheitsdirektion11 meldet dem Bezirksrat die Heime, die
 seiner Aufsicht unterstehen.
 
-1. 7. 09 - 65
+1. 7. 10 - 69
 
 1
 
@@ -67,40 +67,39 @@ Bericht über seine Aufsichtstätigkeit und stellt ihr die Jahresberichte
 der Fürsorgebehörden sowie die Berichte der Referenten zu.
 2 Die Sicherheitsdirektion11 erlässt Weisungen für die Berichterstattung.
 
-III. Sicherheitsdirektion11
+III. Kantonales Sozialamt17
+Allgemeiner
+Vollzug
+
+§ 7 a.16 Soweit der Vollzug des Sozialhilfegesetzes dem Kanton
+obliegt, wird er vom Kantonalen Sozialamt wahrgenommen. Abweichende Regelungen bleiben vorbehalten.
+
 Verkehr
 mit ausserkantonalen
 Amtsstellen
 
-§ 8. Die Sicherheitsdirektion11 ist zuständig für den Verkehr mit
-den andern Kantonen, dem Bund und dem Ausland. Sie erteilt den
-Fürsorgebehörden die nötigen Weisungen und stellt ihnen die Anzeige- und Abrechnungsformulare zur Verfügung.
+§ 8. Das Kantonale Sozialamt17 ist zuständig für den Verkehr mit
+den andern Kantonen, dem Bund und dem Ausland. Es erteilt den Fürsorgebehörden die nötigen Weisungen und stellt ihnen die Anzeigeund Abrechnungsformulare zur Verfügung.
 
 Betriebsbewilligungen
 für private
 Heime
 
-§ 9. 1 Die Sicherheitsdirektion11 erteilt Bewilligungen für den Betrieb privater Heime im Sinne von § 9 lit. c des Sozialhilfegesetzes5,
+§ 9. 1 Das Kantonale Sozialamt17 erteilt Bewilligungen für den
+Betrieb privater Heime im Sinne von § 9 lit. c des Sozialhilfegesetzes5,
 wenn
 a. Leitung und Personal zur Führung des Heimes geeignet sind,
 b. Unterbringung und Betreuung der Benützer dem Heimzweck
 entsprechen.
-2 Die Sicherheitsdirektion11 bestimmt, welche Unterlagen dem
+2 Das Kantonale Sozialamt17 bestimmt, welche Unterlagen dem
 Bewilligungsgesuch beizulegen sind.
 3 Die Bewilligung kann mit Auflagen und Bedingungen verbunden
 werden.
 4 Fallen Voraussetzungen, die für die Erteilung der Bewilligung
 wesentlich gewesen sind, dahin oder werden Auflagen oder Bedingungen nicht erfüllt, kann die Bewilligung entzogen werden.
 5 Keiner Betriebsbewilligung bedürfen Heime, die der Aufnahme
-von weniger als fünf Personen dienen oder die auf Grund anderer
+von weniger als fünf Personen dienen oder die aufgrund anderer
 Bestimmungen einer öffentlichen Heimaufsicht unterstehen.
-
-B. Persönliche Hilfe
-Berechtigung
-
-§ 10. 1 Persönliche Hilfe steht allen Hilfesuchenden zu, die in
-einer persönlichen Notlage Beratung und Betreuung brauchen.
-2 Eine persönliche Notlage liegt vor, wenn sich jemand im praktischen Leben oder im seelisch-geistigen Bereich nicht zurechtfindet.
 
 2
 
@@ -108,6 +107,10 @@ Verordnung zum Sozialhilfegesetz (SHV)
 
 851.11
 
+B. Persönliche Hilfe
+§ 10. 1 Persönliche Hilfe steht allen Hilfesuchenden zu, die in Berechtigung
+einer persönlichen Notlage Beratung und Betreuung brauchen.
+2 Eine persönliche Notlage liegt vor, wenn sich jemand im praktischen Leben oder im seelisch-geistigen Bereich nicht zurechtfindet.
 § 11. Zur persönlichen Hilfe gehören insbesondere die Beratung, Arten der Hilfe
 die Vermittlung von spezialisierten Institutionen, von ärztlicher,
 pflegerischer und psychologischer Behandlung, von Heim- und Klinikplätzen, von Erholungs- und Kuraufenthalten, von Lehr- und Arbeitsstellen, die Durchführung von Lohnverwaltungen, Haushaltanleitungen oder die Vermittlung wirtschaftlicher Hilfe.
@@ -125,18 +128,13 @@ damit einverstanden ist.
 § 14. 1 Führt die Fürsorgebehörde nicht selbst die Beratungs- und Organisation
 Betreuungsstelle, ist sie besorgt, dass andere Institutionen die persönliche Hilfe gewähren. Deren Aufgaben müssen schriftlich vereinbart
 werden.
-2 Die Fürsorgebehörde teilt dem Bezirksrat und der Sicherheitsdirektion11 mit, wie die persönliche Hilfe in der Gemeinde organisiert ist.
+2 Die Fürsorgebehörde teilt dem Bezirksrat und der Sicherheitsdirektion11 mit, wie die persönliche Hilfe in der Gemeinde organisiert
+ist.
 § 15. Personen, die Hilfesuchende beraten und betreuen, müssen Personelle
-auf Grund ihrer Ausbildung oder der bisherigen Tätigkeit dafür geeig- Anforderungen
+aufgrund ihrer Ausbildung oder der bisherigen Tätigkeit dafür geeig- Anforderungen
 net sein.
 
-C. Wirtschaftliche Hilfe
-I. Art und Umfang
-§ 16.12 1 Wirtschaftliche Hilfe wird gewährt, wenn die eigenen Eigene Mittel
-Mittel des Hilfesuchenden für seinen Lebensunterhalt und den seiner des Hilfesuchenden
-Familienangehörigen nicht ausreichen.
-
-1. 7. 09 - 65
+1. 7. 10 - 69
 
 3
 
@@ -144,6 +142,14 @@ Familienangehörigen nicht ausreichen.
 
 Verordnung zum Sozialhilfegesetz (SHV)
 
+C. Wirtschaftliche Hilfe
+I. Art und Umfang
+Eigene Mittel
+des Hilfesuchenden
+
+§ 16.12 1 Wirtschaftliche Hilfe wird gewährt, wenn die eigenen
+Mittel des Hilfesuchenden für seinen Lebensunterhalt und den seiner
+Familienangehörigen nicht ausreichen.
 2 Zu den eigenen Mitteln gehören alle Einkünfte und das Vermögen
 a. der hilfesuchenden Person,
 b. des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners dieser Person, sofern sie nicht getrennt leben.
@@ -174,13 +180,6 @@ Hilfe
 Dritte geleistet oder Gutscheine und Naturalien abgegeben werden.
 Eine Diskriminierung des Hilfesuchenden ist möglichst zu vermeiden.
 
-2. Gutsprache
-a. Zweck
-
-§ 19. 1 Mit der Gutsprache verpflichtet sich die zuständige
-Behörde, die Kosten notwendiger Leistungen zu übernehmen, soweit
-dafür keine Kostendeckung besteht.
-
 * Bezugsquelle: Schweizerische Konferenz für Sozialhilfe, Monbijoustrasse 22,
 Postfach, 3000 Bern 14. Einsicht in die Richtlinien unter www.skos.ch.
 
@@ -190,6 +189,9 @@ Verordnung zum Sozialhilfegesetz (SHV)
 
 851.11
 
+§ 19. 1 Mit der Gutsprache verpflichtet sich die zuständige Behörde, 2. Gutsprache
+die Kosten notwendiger Leistungen zu übernehmen, soweit dafür keine a. Zweck
+Kostendeckung besteht.
 2 Subsidiäre Gutsprache wird erteilt, wenn zu erwarten ist, dass die
 Kosten anderweitig gedeckt werden können. Der Gesuchsteller ist in
 diesem Fall weiterhin verpflichtet, sich um eine Kostendeckung zu
@@ -198,7 +200,6 @@ bemühen.
 besteht kein Anspruch auf Kostenübernahme. Vorbehalten bleiben
 besondere Vereinbarungen zwischen der zuständigen Fürsorgestelle
 und den Leistungserbringern.9
-
 § 20. 1 Die Gesuche um Kostengutsprache sind im Voraus an die b. Gesuche im
 Allgemeinen
 Fürsorgebehörde der Wohn- oder Aufenthaltsgemeinde zu richten.
@@ -213,7 +214,7 @@ Tagen nach Beginn der ambulanten Behandlung oder nach Eintritt
 in das Spital,
 b. bei Personen mit Wohnsitz im Kanton: innert dreier Monate nach
 Beginn der ambulanten Behandlung oder nach Eintritt in das Spital.
-2 Gesuche gemäss Abs. 1 lit. a sind an die Sicherheitsdirektion11,
+2 Gesuche gemäss Abs. 1 lit. a sind an das Kantonale Sozialamt17,
 solche gemäss Abs. 1 lit. b an die Fürsorgebehörde der Wohn- oder
 Aufenthaltsgemeinde zu richten. Im Gesuch ist der Anlass für die
 Behandlung näher darzulegen.
@@ -230,7 +231,7 @@ c. Verwaltung der Einkünfte durch eine geeignete Person oder Stelle,
 d. Bestimmungen über die Verwendung der wirtschaftlichen Hilfe,
 die Aufnahme einer zumutbaren Arbeit oder ähnliche Verhaltensmassregeln, die nach den Umständen angebracht erscheinen.
 
-1. 7. 09 - 65
+1. 7. 10 - 69
 
 5
 
@@ -319,7 +320,7 @@ die Wohngemeinde innert 30 Tagen seit der Beschlussfassung über die
 Hilfeleistung an. In begründeten Fällen und soweit dies die Bestimmungen über den interkantonalen Kostenersatz zulassen, läuft die
 Frist längstens ein Jahr. Für später gemeldete Unterstützungsfälle besteht kein Anspruch auf Kostenersatz.9
 
-1. 7. 09 - 65
+1. 7. 10 - 69
 
 7
 
@@ -329,16 +330,16 @@ Verordnung zum Sozialhilfegesetz (SHV)
 
 3 Nimmt die Wohngemeinde ihre Hilfeleistung nach einem Unterbruch von weniger als einem Jahr wieder auf, ist keine neue Anzeige
 erforderlich.
-4 Vom Kanton zu übernehmende Kosten sind der Sicherheitsdirektion11 halbjährlich in Rechnung zu stellen. Die Sicherheitsdirektion11 kann dafür ein vereinfachtes Verfahren vorsehen. Für
-andere Kostenträger sind quartalsweise Rechnungen erforderlich.
-Innert 30 Tagen nach Ablauf der jeweiligen Rechnungsperiode ist der
-zuständigen Behörde Rechnung zu stellen.9
+4 Vom Kanton zu übernehmende Kosten sind dem Kantonalen
+Sozialamt17 halbjährlich in Rechnung zu stellen. Das Kantonale Sozialamt17 kann dafür ein vereinfachtes Verfahren vorsehen. Für andere
+Kostenträger sind quartalsweise Rechnungen erforderlich. Innert 30
+Tagen nach Ablauf der jeweiligen Rechnungsperiode ist der zuständigen Behörde Rechnung zu stellen.9
 
 b. Einsprache
 nach Bundesrecht
 
-§ 35. 1 Erachtet eine Gemeinde die Voraussetzungen zur Einsprache im Sinne von Art. 33 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger6 für gegeben, teilt sie dies der
-Sicherheitsdirektion11 innert zehn Tagen seit Empfang der Anzeige,
+§ 35. 1 Erachtet eine Gemeinde die Voraussetzungen zur Einsprache im Sinne von Art. 33 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger6 für gegeben, teilt sie dies dem
+Kantonalen Sozialamt17 innert zehn Tagen seit Empfang der Anzeige,
 der Abrechnung oder des Begehrens auf Richtigstellung unter Angabe
 der Gründe schriftlich mit.
 2 Das gleiche gilt sinngemäss für Abweisungsbeschluss und
@@ -347,20 +348,19 @@ Beschwerde nach Art. 34 des Bundesgesetzes6.
 c. Ersatzpflicht
 des Staates
 
-§ 36. 1 Die Sicherheitsdirektion11 entscheidet über die Anerkennung der staatlichen Kostenersatzpflicht.
-2 Sie kann die Kosten von Hilfeleistungen direkt vergüten, wenn
-die Wohngemeinde des Hilfesuchenden nicht feststeht oder er über
-keinen Wohnsitz verfügt und die Hilfe ohne Mitwirkung der Aufenthaltsgemeinde geleistet worden ist.9
+§ 36. 1 Das Kantonale Sozialamt17 entscheidet über die Anerkennung der staatlichen Kostenersatzpflicht.
+2 Es kann die Kosten von Hilfeleistungen direkt vergüten, wenn die
+Wohngemeinde des Hilfesuchenden nicht feststeht oder er über keinen Wohnsitz verfügt und die Hilfe ohne Mitwirkung der Aufenthaltsgemeinde geleistet worden ist.9
 
 Staatsbeiträge
 a. Zuständigkeit
 
-§ 37.8 Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden werden durch die Sicherheitsdirektion11 festgesetzt und ausgerichtet.
+§ 37.8 Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden werden durch das Kantonale Sozialamt17 festgesetzt und ausgerichtet.
 
 b. Anrechenbare Kosten
 
 § 38. 1 Die beitragsberechtigten Aufwendungen der Gemeinden
-werden auf Grund der abgeschlossenen Gutsrechnung ermittelt.
+werden aufgrund der abgeschlossenen Gutsrechnung ermittelt.
 2 Anrechenbar sind die nach Abzug der Einnahmen verbleibenden
 Kosten der wirtschaftlichen Hilfe. Abgezogen werden insbesondere
 die von andern Gemeinwesen zu ersetzenden Kosten, die Leistungen
@@ -375,9 +375,8 @@ Verordnung zum Sozialhilfegesetz (SHV)
 
 851.11
 
-§ 39.8 Die Kostenanteile werden auf Grund des Finanzkraft- c. Bemessung
-indexes bemessen, welcher für das dem Rechnungsjahr folgende Jahr
-gilt:
+§ 39.8 Die Kostenanteile werden aufgrund des Finanzkraftindexes c. Bemessung
+bemessen, welcher für das dem Rechnungsjahr folgende Jahr gilt:
 Finanzkraftindex
 
 Kostenanteil %
@@ -389,9 +388,10 @@ bis 103
 107 und mehr
 5
 Staatsbeiträge unter Fr. 1000 werden nicht ausgerichtet.
-§ 40. Beitragsgesuche sind der Sicherheitsdirektion11 innert sechs d. BeitragsMonaten nach Ablauf des Rechnungsjahres einzureichen. Sie müssen gesuch
-die erforderlichen Angaben und Unterlagen enthalten, deren Umfang
-die Sicherheitsdirektion11 bestimmt. Diese kann Einblick in die Rechnungsführung der gesuchstellenden Fürsorgebehörde nehmen.
+§ 40. Beitragsgesuche sind dem Kantonalen Sozialamt17 innert d. Beitragssechs Monaten nach Ablauf des Rechnungsjahres einzureichen. Sie gesuch
+müssen die erforderlichen Angaben und Unterlagen enthalten, deren
+Umfang das Kantonale Sozialamt17 bestimmt. Es kann Einblick in die
+Rechnungsführung der gesuchstellenden Fürsorgebehörde nehmen.
 
 E. Schlussbestimmungen
 § 41. Bestehende private Heime, die nach neuem Recht einer BetriebsBetriebsbewilligung bedürfen, haben innert sechs Monaten seit In- bewilligungen
@@ -408,10 +408,10 @@ keiten
 5
 Entscheid der Sicherheitsdirektion gemäss § 9 lit. e des Gesetzes
 vorläufig hilfepflichtig.
-§ 43. 1 Die Rückerstattung von Unterstützungen, die auf Grund Bisherige
-des Gesetzes über die Armenfürsorge7 ausgerichtet worden sind, Untererfolgt nach neuem Recht, sofern das bisherige Recht für den Betrof- stützungen;
+§ 43. 1 Die Rückerstattung von Unterstützungen, die aufgrund des Bisherige
+Gesetzes über die Armenfürsorge7 ausgerichtet worden sind, erfolgt Unternach neuem Recht, sofern das bisherige Recht für den Betroffenen stützungen;
 anwendbares
-fenen nicht günstiger ist.
+nicht günstiger ist.
 Recht
 2 Dasselbe gilt im Rekursverfahren für die Beurteilung von Art
 und Mass der Unterstützungen, die noch nach bisherigem Recht festgelegt worden sind.
@@ -423,7 +423,7 @@ Rechts
 b. die Verordnung über die Armenfürsorge für Kantonsfremde und
 für auswärtige Kantonsbürger vom 1. November 1928,
 
-1. 7. 09 - 65
+1. 7. 10 - 69
 
 9
 
@@ -448,7 +448,7 @@ Anfang April bis Ende September 2005 gilt.
 
 OS 48, 255.
 LS 131.1.
-3 Heute: Gesetz über die Bezirksverwaltung vom 10. März 1985 (LS 173.1).
+3 LS 173.1; heute: Bezirksverwaltungsgesetz (BezVG) vom 10. März 1985.
 4 LS 175.2.
 5 LS 851.1.
 6 SR 851.1.
@@ -462,12 +462,26 @@ LS 131.1.
 seit 1. Mai 2006.
 12 Fassung gemäss RRB vom 29. November 2006 (OS 61, 499; ABl 2006, 1696).
 In Kraft seit 1. Januar 2007.
-13 Eingefügt durch RRB vom 16. Juli 2008 (OS 63, 423; ABl 2008, 1339). In Kraft
+2
+
+10
+
+Verordnung zum Sozialhilfegesetz (SHV)
+
+851.11
+
+13
+
+Eingefügt durch RRB vom 16. Juli 2008 (OS 63, 423; ABl 2008, 1339). In Kraft
 seit 1. September 2008.
 14 Fassung gemäss RRB vom 16. Juli 2008 (OS 63, 423; ABl 2008, 1339). In Kraft
 seit 1. September 2008.
 15 Fassung gemäss RRB vom 18. März 2009 (OS 64, 123; ABl 2009, 509). In Kraft
 seit 1. Mai 2009.
-2
+16 Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 387; ABl 2010, 1242). In Kraft
+seit 1. Juli 2010.
+17 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 387; ABl 2010, 1242). In Kraft
+seit 1. Juli 2010.
+1. 7. 10 - 69
 
-10
+11
