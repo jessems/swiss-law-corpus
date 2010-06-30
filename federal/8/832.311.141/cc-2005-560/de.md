@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/560"
 title: "Verordnung vom 29. Juni 2005 über die Sicherheit und den Gesundheitsschutz der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten (Bauarbeitenverordnung, BauAV)"
 short: "BauAV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/560/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-560-20090101-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/560/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-560-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Sicherheit und den Gesundheitsschutz
 der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten
 (Bauarbeitenverordnung, BauAV)
-vom 29. Juni 2005 (Stand am 1. Januar 2009)
+vom 29. Juni 2005 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 83 Absatz 1 des Unfallversicherungsgesetzes
@@ -28,12 +28,10 @@ Art. 1
 
 Gegenstand und anderes geltendes Recht
 
-1 Diese
+1 Diese Verordnung legt fest, welche Massnahmen für die Sicherheit und den Ge-
 
-Verordnung legt fest, welche Massnahmen für die Sicherheit und den
-Gesundheitsschutz der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten
-getroffen werden müssen.
-
+sundheitsschutz der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten getroffen
+werden müssen.
 2 Neben dieser Verordnung gelten insbesondere die Verordnung vom 19. Dezember
 
 19833 über die Unfallverhütung (VUV) und die Verordnung 3 vom 18. August
@@ -73,8 +71,7 @@ Verhütung von Betriebsunfällen und Berufskrankheiten
 
 c.
 
-mittlere Absturzhöhe: die halbe Summe der maximalen und minimalen
-Absturzhöhe;
+mittlere Absturzhöhe: die halbe Summe der maximalen und minimalen Absturzhöhe;
 
 d.
 
@@ -97,12 +94,10 @@ Art. 3
 
 Planung von Bauarbeiten
 
-1 Bauarbeiten
+1 Bauarbeiten müssen so geplant werden, dass das Risiko von Berufsunfällen, Be-
 
-müssen so geplant werden, dass das Risiko von Berufsunfällen,
-Berufskrankheiten oder Gesundheitsbeeinträchtigungen möglichst klein ist und die
+rufskrankheiten oder Gesundheitsbeeinträchtigungen möglichst klein ist und die
 notwendigen Sicherheitsmassnahmen, namentlich bei der Verwendung von Arbeitsmitteln, eingehalten werden können.5
-
 1bis Besteht der Verdacht, dass besonders gesundheitsgefährdende Stoffe wie Asbest
 oder polychlorierte Biphenyle (PCB) auftreten können, so muss der Arbeitgeber die
 Gefahren eingehend ermitteln und die damit verbundenen Risiken bewerten. Darauf
@@ -138,8 +133,7 @@ Bauarbeitenverordnung
 
 4 Überträgt der Arbeitgeber die Umsetzung des Werkvertrags einem anderen Arbeit-
 
-geber, so muss er sicherstellen, dass dieser die im Werkvertrag enthaltenen
-Sicherheits- und Gesundheitsschutzmassnahmen realisiert.
+geber, so muss er sicherstellen, dass dieser die im Werkvertrag enthaltenen Sicherheits- und Gesundheitsschutzmassnahmen realisiert.
 5 Der Arbeitgeber, der Bauarbeiten ausführt, hat dafür zu sorgen, dass geeignete
 
 Materialien, Installationen und Geräte in genügender Menge und rechtzeitig zur
@@ -222,7 +216,8 @@ Verhütung von Betriebsunfällen und Berufskrankheiten
 
 2 Den Arbeitnehmerinnen und Arbeitnehmern sind die Notrufnummern der Ret-
 
-tungsdienste wie Arzt oder Aerztin, Spital, Ambulanz, Polizei, Feuerwehr, Helikopter der nächsten Umgebung in geeigneter Form bekannt zu geben.
+tungsdienste wie Arzt oder Ärztin, Spital, Ambulanz, Polizei, Feuerwehr, Helikopter
+der nächsten Umgebung in geeigneter Form bekannt zu geben.
 
 2. Abschnitt: Arbeitsplätze und Verkehrswege
 Art. 8
@@ -304,8 +299,7 @@ Verkehrswege über beschränkt oder nicht durchbruchsichere Flächen sind
 
 d.
 
-Bei Gleitgefahr müssen die Verkehrswege durch geeignete Massnahmen
-gesichert werden.
+Bei Gleitgefahr müssen die Verkehrswege durch geeignete Massnahmen gesichert werden.
 
 e.
 
@@ -427,11 +421,10 @@ Niveauunterschiede von Böden und Bodenöffnungen
 1 Im Gebäudeinnern sind bei Böden Niveauunterschiede von mehr als 50 cm mit
 
 einem Geländerholm abzuschranken.
-2 Bodenöffnungen,
+2 Bodenöffnungen, in die man hineintreten kann, sind mit einem Seitenschutz ab-
 
-in die man hineintreten kann, sind mit einem Seitenschutz
-abzuschranken oder mit einer durchbruchsicheren und unverrückbaren Abdeckung
-zu versehen.
+zuschranken oder mit einer durchbruchsicheren und unverrückbaren Abdeckung zu
+versehen.
 Art. 18
 
 Gerüste
@@ -446,9 +439,9 @@ Andere Absturzsicherungen
 
 Artikel 18 technisch nicht möglich oder zu gefährlich ist, sind Fanggerüste, Schutznetze oder Seilsicherungen zu verwenden oder gleichwertige Schutzmassnahmen zu
 treffen.
-2 Die Absturzhöhe bei Abstürzen in ein Schutznetz darf nicht mehr als 6 m, dieje-
+2 Die Absturzhöhe bei Abstürzen in ein Schutznetz darf nicht mehr als 6 m, die-
 
-nige bei Abstürzen in ein Fanggerüst nicht mehr als 3 m betragen.
+jenige bei Abstürzen in ein Fanggerüst nicht mehr als 3 m betragen.
 
 5. Abschnitt: Bestehende Anlagen sowie Werkleitungen
 Art. 20
@@ -462,11 +455,10 @@ vorhanden sind, durch die Personen gefährdet werden können, namentlich elektri
 
 schriftlich festzulegen, welche Sicherheitsmassnahmen erforderlich sind und wer sie
 durchzuführen hat.
-3 Werden
+3 Werden solche Anlagen erst nach Arbeitsaufnahme entdeckt, so müssen die Arbei-
 
-solche Anlagen erst nach Arbeitsaufnahme entdeckt, so müssen die
-Arbeiten sofort eingestellt werden und dürfen erst wieder aufgenommen werden,
-wenn die erforderlichen Massnahmen getroffen worden sind.
+ten sofort eingestellt werden und dürfen erst wieder aufgenommen werden, wenn die
+erforderlichen Massnahmen getroffen worden sind.
 Art. 21
 
 Werkleitungen
@@ -557,8 +549,7 @@ Art. 25
 Lärm
 
 Kann die Lärmbelastung durch technische oder organisatorische Massnahmen nicht
-unter den Grenzwert nach den Richtlinien über Grenzwerte für physikalische Einwirkungen nach Artikel 50 Absatz 3 VUV9 gesenkt werden, so sind geeignete
-Gehörschutzmittel zu tragen.
+unter den Grenzwert nach den Richtlinien über Grenzwerte für physikalische Einwirkungen nach Artikel 50 Absatz 3 VUV9 gesenkt werden, so sind geeignete Gehörschutzmittel zu tragen.
 Art. 26
 
 Aussergewöhnliche Gefährdungen
@@ -654,11 +645,9 @@ Dachfangwand
 1 Für Arbeiten auf bestehenden Dächern kann an Stelle eines Spenglerganges eine
 
 Dachfangwand verwendet werden.
-2 Die
+2 Die Dachfangwand ist eine Schutzeinrichtung auf geneigten Dachflächen, die ver-
 
-Dachfangwand ist eine Schutzeinrichtung auf geneigten Dachflächen, die
-verhindert, dass abrutschende Personen über den Dachrand abstürzen können.
-
+hindert, dass abrutschende Personen über den Dachrand abstürzen können.
 3 Sie wird direkt an der Traufe errichtet, hat diese um mindestens 80 cm zu über-
 
 ragen, muss eine Bauhöhe von mindestens 100 cm aufweisen und ist in der tragenden Unterkonstruktion zu verankern.
@@ -688,8 +677,7 @@ Bei Dachneigungen bis 25° und Absturzhöhen von mehr als 5 m sind Massnahmen zu
 b.
 
 Bei Dachneigungen zwischen 25° und 60° und Absturzhöhen von mehr als
-3 m sind Massnahmen zur Absturzsicherung nach Artikel 19 zu treffen.
-Beträgt die Dachneigung mehr als 40°, so sind zusätzlich Dachleitern zu verwenden.
+3 m sind Massnahmen zur Absturzsicherung nach Artikel 19 zu treffen. Beträgt die Dachneigung mehr als 40°, so sind zusätzlich Dachleitern zu verwenden.
 
 c.
 
@@ -784,8 +772,8 @@ Trag- und Widerstandsfähigkeit
 
 1 Es dürfen nur Gerüste und Gerüstbestandteile verwendet werden, die den Anforde-
 
-rungen an das Inverkehrbringen nach dem Bundesgesetz vom 19. März 197610 über
-die Sicherheit von technischen Einrichtungen und Geräten (STEG) entsprechen.
+rungen an das Inverkehrbringen nach dem Bundesgesetz vom 12. Juni 200910 über
+die Produktesicherheit entsprechen.11
 2 Sie müssen alle einwirkenden Kräfte, auch während des Auf-, Um- und Abbaus,
 
 aufnehmen können, namentlich:
@@ -816,12 +804,13 @@ spezielle Kräfte, die während des Auf-, Um- und Abbaus auftreten.
 3 Der Arbeitgeber hat auf Verlangen nachzuweisen, dass die Anforderungen nach
 
 Absatz 2 erfüllt sind. Er kann für den Nachweis den Ersteller des Gerüstes beiziehen.
-
 10
+11
 
 12
 
-SR 819.1
+SR 930.11
+Fassung gemäss Anhang 4 Ziff. II 10 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
 
 Bauarbeitenverordnung
 
@@ -969,11 +958,9 @@ Art. 47
 
 Gerüstgang am Dachrand (Spenglergang)
 
-1 Der
+1 Der Spenglergang ist ein Gerüstgang, der das sichere Arbeiten am Dachrand er-
 
-Spenglergang ist ein Gerüstgang, der das sichere Arbeiten am Dachrand
-ermöglicht und in der Regel auskragend am Gerüst montiert ist.
-
+möglicht und in der Regel auskragend am Gerüst montiert ist.
 2 Bei Absturzhöhen ab der Traufe oder ab dem Flachdachrand von mehr als 3 m ist
 
 maximal 1 m unterhalb derselben ein Gerüstgang (Spenglergang) zu erstellen.
@@ -1352,9 +1339,8 @@ Bauarbeitenverordnung
 
 8 Gegen
 
-das Überfahren von Graben-, Gruben- und Schachträndern sowie
-Böschungskanten sind im Bereich von Fahrbahnen und Kippstellen die erforderlichen Massnahmen zu treffen, namentlich durch Geschwindigkeitsbegrenzungen,
-geeignete Verkehrsführung mit Signalisationen, Abschrankungen und Radabweisern.
+das Überfahren von Graben-, Gruben- und Schachträndern sowie Böschungskanten sind im Bereich von Fahrbahnen und Kippstellen die erforderlichen
+Massnahmen zu treffen, namentlich durch Geschwindigkeitsbegrenzungen, geeignete Verkehrsführung mit Signalisationen, Abschrankungen und Radabweisern.
 Art. 56
 
 Böschungen
@@ -1385,8 +1371,7 @@ die Böschung voraussichtlich durch Fahrzeuge, Baumaschinen oder Materialdepots 
 
 d.
 
-Hangwasser zutritt oder der Böschungsfuss sich im Grundwasserbereich
-befindet.
+Hangwasser zutritt oder der Böschungsfuss sich im Grundwasserbereich befindet.
 
 Art. 57
 
@@ -1404,26 +1389,23 @@ berücksichtigen.
 3 Die Spriessarbeiten sind so auszuführen, dass benachbarte unverspriesste Wand-
 
 teile keine Personen gefährden.
-4 Der
+4 Der unterste Teil der Grabenwände kann je nach Material bis 80 cm hoch un-
 
-unterste Teil der Grabenwände kann je nach Material bis 80 cm hoch
-unverspriesst bleiben.
-
+verspriesst bleiben.
 5 Die Spriesselemente dürfen in standfestem Material Zwischenräume von höchstens
 
 20 cm aufweisen.
 6 Hohlräume hinter Spriesswänden sind sofort satt auszufüllen.
 7 Die Spriessungen müssen mindestens 15 cm über den Grabenrand vorstehen.
+8 Beim Ein- und Ausbau der Spriessungen sowie beim Wiedereinfüllen der Gräben
 
+darf sich niemand im ungesicherten Bereich aufhalten.
 19
 
 832.311.141
 
 Verhütung von Betriebsunfällen und Berufskrankheiten
 
-8 Beim Ein- und Ausbau der Spriessungen sowie beim Wiedereinfüllen der Gräben
-
-darf sich niemand im ungesicherten Bereich aufhalten.
 9 Gräben, die unterhalb von Böschungen senkrecht ausgehoben werden, sind auf der
 
 gesamten vertikalen Aushubtiefe zu verspriessen; ausgenommen sind Gräben in Fels
@@ -1452,18 +1434,12 @@ teile, Findlinge, lose Steine, Bäume und Sträucher sind zu sichern.
 6. Kapitel: Rückbau- oder Abbrucharbeiten
 Art. 60
 
-Allgemeines11
+Allgemeines12
 
-1 Bevor
+1 Bevor mit den Arbeiten begonnen werden darf, müssen die Sicherheits- und Ge-
 
-mit den Arbeiten begonnen werden darf, müssen die Sicherheits- und
-Gesundheitsrisiken abgeklärt werden.
-
+sundheitsrisiken abgeklärt werden.
 2 Die erforderlichen Massnahmen müssen getroffen werden, um zu verhindern, dass:
-
-11
-
-20
 
 a.
 
@@ -1491,14 +1467,7 @@ oder durch den plötzlichen Bruch von Zugseilen gefährdet werden.
 
 f.
 
-Arbeitnehmerinnen und Arbeitnehmer durch Brände oder Explosionen
-gefährdet werden.
-
-Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
-
-Bauarbeitenverordnung
-
-832.311.141
+Arbeitnehmerinnen und Arbeitnehmer durch Brände oder Explosionen gefährdet werden.
 
 3 Das
 
@@ -1506,10 +1475,20 @@ Betreten von Gefahrenzonen ist durch Schutzwände, Absperrungen oder
 Warnposten zu verhindern. Es ist namentlich der Gefahr eines Seilbruches und von
 Materialwurf Rechnung zu tragen.
 
+12
+
+20
+
+Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
+
+Bauarbeitenverordnung
+
+832.311.141
+
 4 Die Arbeiten dürfen nur unter ständiger fachkundiger Aufsicht durchgeführt wer-
 
 den.
-Art. 60a12
+Art. 60a13
 
 Meldepflicht von Sanierungsarbeiten an asbesthaltigen
 Baumaterialien
@@ -1534,7 +1513,7 @@ Abbruch- und Ausbrucharbeiten an Gebäuden und Gebäudeteilen mit:
 2 Die SUVA bestimmt Frist und Form der Meldungen nach Konsultation der interes-
 
 sierten Organisationen.
-Art. 60b13
+Art. 60b14
 
 Anerkannte Asbestsanierungsunternehmen
 
@@ -1545,20 +1524,15 @@ freigesetzt werden können, dürfen nur von anerkannten Asbestsanierungsunterneh
 
 2 Die SUVA anerkennt Asbestsanierungsunternehmen, wenn diese:
 
-12
-13
-14
-
 a.
 
-Spezialistinnen und Spezialisten für Asbestsanierungen nach Artikel 60c
-beschäftigen und sicherstellen, dass während der Asbestsanierung eine solche Spezialistin oder ein solcher Spezialist anwesend ist und die Arbeiten
-überwacht;
+Spezialistinnen und Spezialisten für Asbestsanierungen nach Artikel 60c beschäftigen und sicherstellen, dass während der Asbestsanierung eine solche
+Spezialistin oder ein solcher Spezialist anwesend ist und die Arbeiten überwacht;
 
 b.
 
 Arbeitnehmerinnen und Arbeitnehmer beschäftigen, die für diese Arbeiten
-nach Artikel 8 Absatz 1 VUV14 ausgebildet und bei der SUVA gemäss dem
+nach Artikel 8 Absatz 1 VUV15 ausgebildet und bei der SUVA gemäss dem
 4. Titel der VUV (arbeitsmedizinische Vorsorge) gemeldet sind;
 
 c.
@@ -1571,6 +1545,14 @@ d.
 für die Einhaltung des anwendbaren Rechts, namentlich dieser Verordnung,
 Gewähr bieten.
 
+3 Sind die Voraussetzungen für die Anerkennung nicht mehr erfüllt, so kann die
+
+SUVA die Anerkennung entziehen.
+
+13
+14
+15
+
 Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
 Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
 SR 832.30
@@ -1578,13 +1560,9 @@ SR 832.30
 21
 
 832.311.141
+Art. 60c16
 
 Verhütung von Betriebsunfällen und Berufskrankheiten
-
-3 Sind die Voraussetzungen für die Anerkennung nicht mehr erfüllt, so kann die
-
-SUVA die Anerkennung entziehen.
-Art. 60c15
 
 Eignung von Spezialistinnen und Spezialisten für Asbestsanierungen
 
@@ -1599,8 +1577,7 @@ Methode der staubarmen Entfernung von schwach gebundenem Asbest;
 
 c.
 
-sachgerechte Verwendung der persönlichen Schutzausrüstungen und der
-anderen Arbeitsmittel;
+sachgerechte Verwendung der persönlichen Schutzausrüstungen und der anderen Arbeitsmittel;
 
 d.
 
@@ -1622,7 +1599,7 @@ Meldepflicht
 1
 
 Die Arbeitgeber sind verpflichtet, alle Untertagarbeiten vor deren Ausführung der
-SUVA zu melden.16
+SUVA zu melden.17
 
 2 Von dieser Meldepflicht ausgenommen sind die Kontroll- und Unterhaltsarbeiten
 
@@ -1643,8 +1620,8 @@ Netzunabhängige Stromversorgung
 
 Eine netzunabhängige Stromversorgung muss sichergestellt werden für:
 
-15
 16
+17
 
 22
 
@@ -1660,11 +1637,6 @@ c.
 
 Kommunikationseinrichtungen;
 
-Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
-Fassung gemäss Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
-
-Bauarbeitenverordnung
-
 d.
 
 Kompressoren bei Arbeiten unter Überdruck;
@@ -1676,6 +1648,10 @@ Lüfter bei Erdgasgefährdung;
 f.
 
 Beleuchtungen.
+Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
+Fassung gemäss Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
+
+Bauarbeitenverordnung
 
 Art. 64
 
@@ -1730,16 +1706,17 @@ Transport
 
 dass niemand gefährdet wird, namentlich nicht durch den Betrieb, das Fördergut
 oder durch die Installationen.
+2 Fahrzeuge wie Transportfahrzeuge und Baumaschinen müssen so ausgerüstet und
+
+beladen sein, dass die Person, die das Fahrzeug führt, jederzeit den Gefahrenbereich
+ihres Fahrzeuges in Fahrtrichtung einsehen und überwachen kann.
+
 23
 
 832.311.141
 
 Verhütung von Betriebsunfällen und Berufskrankheiten
 
-2 Fahrzeuge wie Transportfahrzeuge und Baumaschinen müssen so ausgerüstet und
-
-beladen sein, dass die Person, die das Fahrzeug führt, jederzeit den Gefahrenbereich
-ihres Fahrzeuges in Fahrtrichtung einsehen und überwachen kann.
 3 Technische Installationen wie Lüftung, Frischluftzufuhr und Lager von Gefahrstof-
 
 fen, die bei Beschädigung zur Gefährdung von Personen führen können, sind zu
@@ -1793,17 +1770,17 @@ Meldepflicht für den Abbau von Gestein
 1 Die Arbeitgeber sind verpflichtet, den Abbau im Freien von Gestein von über
 
 5000 m3 pro Abbaustelle vor der Ausführung der SUVA zu melden.
+2 Die SUVA bestimmt nach Anhören der interessierten Organisationen die Form der
+
+Meldung und die Meldefrist.
 
 24
 
 Bauarbeitenverordnung
 
-832.311.141
-
-2 Die SUVA bestimmt nach Anhören der interessierten Organisationen die Form der
-
-Meldung und die Meldefrist.
 Art. 75
+
+832.311.141
 
 Abbauplan
 
@@ -1864,15 +1841,17 @@ werden.
 2 Drohen Materialmassen oder Gesteinspakete abzustürzen und kann die Gefahr
 
 nicht sofort beseitigt werden, so ist der Fallbereich unverzüglich abzusperren.
+3 Die Fahrerkabinen oder die Bedienungsstände von Maschinen und Geräten sind
+
+mit einer Schutzvorrichtung auszurüsten, damit die Arbeitnehmerinnen und Arbeit-
+
 25
 
 832.311.141
 
 Verhütung von Betriebsunfällen und Berufskrankheiten
 
-3 Die Fahrerkabinen oder die Bedienungsstände von Maschinen und Geräten sind
-
-mit einer Schutzvorrichtung auszurüsten, damit die Arbeitnehmerinnen und Arbeitnehmer, welche die Maschinen und Geräte bedienen, vor niedergehenden Steinen
+nehmer, welche die Maschinen und Geräte bedienen, vor niedergehenden Steinen
 und Materialien geschützt sind.
 4 Durchgänge und Verkehrswege, die durch Steinschlag gefährdet sind, sind mit
 
@@ -1944,11 +1923,10 @@ für den Einsatz über eine Strecke von mehr als 20 m seilgeführte Rollenwagen 
 
 c.
 
-die Flucht und Rettung der Arbeitnehmerinnen und Arbeitnehmer durch
-besondere Massnahmen wie Rettungsgurt mit montiertem Rettungsseil oder
+die Flucht und Rettung der Arbeitnehmerinnen und Arbeitnehmer durch besondere Massnahmen wie Rettungsgurt mit montiertem Rettungsseil oder
 Kommunikationsmittel sichergestellt sind.
 
-10a. Kapitel:17 Rechtsschutz
+10a. Kapitel:18 Rechtsschutz
 Art. 83a
 Gegen Verfügungen der SUVA nach Artikel 60b kann Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege erhoben werden.
 
@@ -1958,30 +1936,30 @@ Art. 84
 Vollzug
 
 Der Vollzug dieser Verordnung richtet sich nach den Vollzugsbestimmungen des
-UVG und insbesondere der VUV18. Das danach zuständige Vollzugsorgan koordiniert seine Tätigkeiten mit den Vollzugsbehörden des ArG.
+UVG und insbesondere der VUV19. Das danach zuständige Vollzugsorgan koordiniert seine Tätigkeiten mit den Vollzugsbehörden des ArG.
 Art. 85
 
 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
 
-17
 18
 19
 20
 21
+22
 
 a.
 
-Verordnung vom 29. März 200019 über die Sicherheit und den Gesundheitsschutz der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten;
+Verordnung vom 29. März 200020 über die Sicherheit und den Gesundheitsschutz der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten;
 
 b.
 
-Verordnung vom 13. September 196320 über die Unfallverhütung beim Graben- und Schachtbau sowie ähnliche Arbeiten;
+Verordnung vom 13. September 196321 über die Unfallverhütung beim Graben- und Schachtbau sowie ähnliche Arbeiten;
 
 c.
 
-Verordnung vom 15. Oktober 198521 über die Meldepflicht bei Tunnel- und
+Verordnung vom 15. Oktober 198522 über die Meldepflicht bei Tunnel- und
 Stollenbau sowie bei Felsabtragungen im Freien;
 
 Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
@@ -1998,25 +1976,25 @@ Verhütung von Betriebsunfällen und Berufskrankheiten
 
 d.
 
-Verordnung vom 27. Mai 194922 über die Verhütung von Unfällen bei
+Verordnung vom 27. Mai 194923 über die Verhütung von Unfällen bei
 Hochbauarbeiten unter Verwendung von Hängegerüsten mit beweglicher
-Plattform für Verputz-, Malerarbeiten usw;
+Plattform für Verputz-, Malerarbeiten usw.;
 
 e.
 
 Verfügung I des Eidgenössischen Volkswirtschaftsdepartmentes vom
-8. September 194823 über die technischen Massnahmen zur Verhütung und
+8. September 194824 über die technischen Massnahmen zur Verhütung und
 Bekämpfung der Quarzstaublunge;
 
 f.
 
-Verordnung vom 6. Mai 195224 über die Verhütung von Unfällen bei der
+Verordnung vom 6. Mai 195225 über die Verhütung von Unfällen bei der
 Gewinnung und Aufbereitung von Gestein, Mineralien, Kies, Sand, Lehm,
 Torf und ähnlichen Materialien über Tag;
 
 g.
 
-Verordnung vom 12. Mai 197125 über die Unfallverhütungsmassnahmen bei
+Verordnung vom 12. Mai 197126 über die Unfallverhütungsmassnahmen bei
 landwirtschaftlichen Neu- und Umbauten.
 
 Art. 86
@@ -2025,10 +2003,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-22
 23
 24
 25
+26
 
 28
 
