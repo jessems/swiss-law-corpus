@@ -3,16 +3,16 @@ jurisdiction: "ZH"
 number: "740.1"
 title: "Gesetz über den öffentlichen Personenverkehr"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/740.1-067.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/740.1-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22043"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gesetz über den öffentlichen Personenverkehr
+Gesetz über den öffentlichen Personenverkehr (PVG)[^1]
 
-(vom 6. März 1988)[^1]
+(vom 6. März 1988)[^2]
 
 # I. Allgemeines
 
@@ -22,9 +22,9 @@ Das Gesetz bezweckt, das Kantonsgebiet durch einen leistungsfähigen öffentlich
 
 ###### § 2 Förderungsmassnahmen
 
-<sup>1</sup> Der Staat kann sich an Transportunternehmungen des öffentlichen Verkehrs beteiligen, ihnen Investitions- und Betriebsbeiträge ausrichten und Darlehen gewähren, soweit nicht der Bund zu Leistungen verpflichtet ist. Er kann zeitlich befristete zinslose Darlehen zur Vorfinanzierung von Aufgaben Dritter gewähren.
+<sup>1</sup> Der Kanton[^1] kann sich an Transportunternehmungen des öffentlichen Verkehrs beteiligen, ihnen Investitions- und Betriebsbeiträge ausrichten und Darlehen gewähren, soweit nicht der Bund zu Leistungen verpflichtet ist. Er kann zeitlich befristete zinslose Darlehen zur Vorfinanzierung von Aufgaben Dritter gewähren.
 
-<sup>2</sup> Der Staat richtet unter den Betrieben des öffentlichen Verkehrs im Kanton einen Verkehrsverbund ein.
+<sup>2</sup> Der Kanton[^1] richtet unter den Betrieben des öffentlichen Verkehrs im Kanton einen Verkehrsverbund ein.
 
 # II. Investitionen
 
@@ -34,39 +34,39 @@ Die zur Erfüllung des Transportauftrags notwendigen Investitionen für den öff
 
 ###### § 4 Staatsbeiträge
 
-Der Staat gewährt Beiträge an Investitionen für feste Anlagen, welche in Übereinstimmung mit der Angebotsplanung des Verkehrsverbundes das Verkehrssystem oder den Betrieb erweitern oder verändern.
+Der Kanton[^1] gewährt Beiträge an Investitionen für feste Anlagen, welche in Übereinstimmung mit der Angebotsplanung des Verkehrsverbundes das Verkehrssystem oder den Betrieb erweitern oder verändern.
 
 ###### § 5 Parkierungsanlagen
 
-<sup>1</sup> Der Staat kann die in den regionalen Verkehrsplänen festgelegten Parkierungsanlagen sowie Veloabstellplätze von regionaler Bedeutung erstellen, sofern sie den Benützern der öffentlichen Verkehrsmittel vorbehalten sind. Die Gemeinden sind rechtzeitig anzuhören. Dritte können sich an Bau und Betrieb beteiligen.
+<sup>1</sup> Der Kanton[^1] kann die in den regionalen Verkehrsplänen festgelegten Parkierungsanlagen sowie Veloabstellplätze von regionaler Bedeutung erstellen, sofern sie den Benützern der öffentlichen Verkehrsmittel vorbehalten sind. Die Gemeinden sind rechtzeitig anzuhören. Dritte können sich an Bau und Betrieb beteiligen.
 
-<sup>2</sup> Werden die Anlagen von Gemeinden oder Transportunternehmen erstellt, kann der Staat Beiträge gewähren.
+<sup>2</sup> Werden die Anlagen von Gemeinden oder Transportunternehmen erstellt, kann der Kanton[^1] Beiträge gewähren.
 
 ###### § 6 Aufgaben der Gemeinden
 
 <sup>1</sup> Die Gemeinden sorgen für eine gute Erreichbarkeit der Bahnhöfe und Haltestellen für Fussgänger und für den Zubringerverkehr sowie für diejenigen Publikumsanlagen, welche über den Normalausbau hinausgehen.
 
-<sup>2</sup> An Vorhaben, die für Nachbargemeinden von einem bedeutenden Interesse sind, haben sich diese finanziell zu beteiligen. Können sich die interessierten Gemeinden nicht über den Kostenverteilschlüssel einigen, wird er vom Regierungsrat verbindlich festgesetzt. An solche Anlagen kann der Staat Beiträge gewähren.
+<sup>2</sup> An Vorhaben, die für Nachbargemeinden von einem bedeutenden Interesse sind, haben sich diese finanziell zu beteiligen. Können sich die interessierten Gemeinden nicht über den Kostenverteilschlüssel einigen, wird er vom Regierungsrat verbindlich festgesetzt. An solche Anlagen kann der Kanton[^1] Beiträge gewähren.
 
-###### § 7 Finanzreferendum
+###### § 7[^1] Finanzreferendum
 
-Die Aufwendungen des Staates gemäss §§ 4–6 unterliegen den Bestimmungen der Staatsverfassung über das Finanzreferendum.
+Die Aufwendungen des Kantons gemäss §§ 4–6 unterstehen den Bestimmungen der Kantonsverfassung vom 27. Februar 2005[^3] über das fakultative Referendum (Art. 33 Abs. 1 lit. d).
 
 # III. Beitragsleistungen nach den Bestimmungen des Bundesrechtes
 
 ###### § 8 Staatsbeiträge gemäss Eisenbahngesetz
 
-Der Staat übernimmt den nach den Bestimmungen des Eisenbahngesetzes auf ihn entfallenden Anteil an der Hilfe des Bundes an öffentliche Transportunternehmungen, soweit nicht der Betriebsaufwand vom Verkehrsverbund ersetzt wird.
+Der Kanton[^1] übernimmt den nach den Bestimmungen des Eisenbahngesetzes auf ihn entfallenden Anteil an der Hilfe des Bundes an öffentliche Transportunternehmungen, soweit nicht der Betriebsaufwand vom Verkehrsverbund ersetzt wird.
 
-###### § 9 Zuständigkeit
+###### § 9[^1] Zuständigkeit
 
-Über die Beteiligung des Staates an Betriebsfehlbeträgen beschliesst der Regierungsrat. Die Beteiligung des Staates an Investitionen des Bundes unterliegt den Bestimmungen der Staatsverfassung über das Finanzreferendum.
+Über die Abgeltung des Kantons nach Art. 49 ff. des Eisenbahngesetzes vom 20. Dezember 1957[^4] beschliesst der Verkehrsrat. Die Beteiligung des Kantons an Investitionen des Bundes untersteht den Bestimmungen der Kantonsverfassung über das fakultative Referendum (Art. 33 Abs. 1 lit. d).
 
 # IV. Verkehrsverbund des Kantons Zürich
 
 ###### § 10 Rechtsform
 
-<sup>1</sup> Der Verkehrsverbund des Kantons ist eine unselbständige Anstalt des kantonalen öffentlichen Rechts.
+<sup>1</sup> Der Verkehrsverbund des Kantons ist eine unselbstständige Anstalt des kantonalen öffentlichen Rechts.
 
 <sup>2</sup> Er ist partei- und prozessfähig.
 
@@ -88,9 +88,9 @@ Das Verbundgebiet erstreckt sich über das Gebiet des Kantons Zürich. Es kann �
 
 <sup>1</sup> Der Verkehrsrat umfasst neun Mitglieder. Er setzt sich zusammen aus einem Mitglied des Regierungsrates als Präsident und einem weiteren Vertreter des Kantons, je einem Vertreter des Bundes, der Schweizerischen Bundesbahnen, der Stadt Zürich, der Stadt Winterthur und drei Vertretern der übrigen Gemeinden des Kantons. Der Direktor des Verkehrsverbundes nimmt an den Sitzungen mit beratender Stimme teil.
 
-<sup>2</sup> Der Bund und die Schweizerischen Bundesbahnen ordnen ihre Vertreter ab. Nach seiner Erneuerungswahl wählt der Regierungsrat die Vertreter des Kantons und auf Vorschlag der Gemeinden deren Vertreter.[^2]
+<sup>2</sup> Der Bund und die Schweizerischen Bundesbahnen ordnen ihre Vertreter ab. Nach seiner Erneuerungswahl wählt der Regierungsrat die Vertreter des Kantons und auf Vorschlag der Gemeinden deren Vertreter.[^5]
 
-<sup>3</sup> Die Sitzungen des Verkehrsrates sind nicht öffentlich.[^3]
+<sup>3</sup> Die Sitzungen des Verkehrsrates sind nicht öffentlich.[^6]
 
 ###### § 15 2. Direktion
 
@@ -122,9 +122,9 @@ Der Verkehrsrat erlässt ein Reglement über die Organisation des Verkehrsverbun
 
 <sup>1</sup> Der Verkehrsrat legt das Verbundangebot in einem besonderen Fahrplanverfahren unter Mitwirkung der Gemeinden, der regionalen Verkehrskonferenzen und der Transportunternehmungen fest. Gleichzeitig setzt er die Kostenanteile der Gemeinden gemäss dem Kostenverteilschlüssel fest.
 
-<sup>2</sup> Den regionalen Verkehrskonferenzen obliegt die Koordination der Gemeindeanträge. Die Verkehrskonferenzen werden, nach Anhören der Gemeinden, vom Verkehrsrat nach Verkehrsräumen gebildet. Sie besitzen ein selbständiges Antragsrecht.
+<sup>2</sup> Den regionalen Verkehrskonferenzen obliegt die Koordination der Gemeindeanträge. Die Verkehrskonferenzen werden, nach Anhören der Gemeinden, vom Verkehrsrat nach Verkehrsräumen gebildet. Sie besitzen ein selbstständiges Antragsrecht.
 
-<sup>3</sup> Im Rahmen der regionalen Verkehrskonferenzen entscheiden die betroffenen Gemeinden selbständig über die Ausgestaltung der Grundversorgung. Vorbehalten bleiben Entscheide des Verkehrsrates im Interesse einer übergeordneten Koordination.
+<sup>3</sup> Im Rahmen der regionalen Verkehrskonferenzen entscheiden die betroffenen Gemeinden selbstständig über die Ausgestaltung der Grundversorgung. Vorbehalten bleiben Entscheide des Verkehrsrates im Interesse einer übergeordneten Koordination.
 
 <sup>4</sup> Die Verordnung regelt die Einzelheiten.
 
@@ -156,10 +156,10 @@ Der Verkehrsverbund kann Parkierungsanlagen betreiben, sofern sie den Benützern
 
 Die Einnahmen des Verkehrsverbundes sind insbesondere:
 
-- a. Erträge aus dem Verbundtarif;
-- b. Leistungen des Bundes;
-- c. Entschädigungen von Dritten für Angebotserweiterungen;
-- d. Leistungen des Kantons und der Gemeinden zum Ausgleich der Kostenunterdeckung;
+- a. Erträge aus dem Verbundtarif,
+- b. Leistungen des Bundes,
+- c. Entschädigungen von Dritten für Angebotserweiterungen,
+- d. Leistungen des Kantons und der Gemeinden zum Ausgleich der Kostenunterdeckung,
 - e. Leistungen Dritter aus besonderen Vereinbarungen.
 
 ###### § 25 2. Ausgaben
@@ -172,7 +172,7 @@ Die Einnahmen des Verkehrsverbundes sind insbesondere:
 
 <sup>1</sup> Der Verkehrsverbund erfüllt seine Aufgaben innerhalb des Rahmenkredites, der vom Kantonsrat für eine Fahrplanperiode von mindestens zwei Jahren festgelegt wird.
 
-<sup>2</sup> Eine Kostenunterdeckung des Verkehrsverbundes wird je zur Hälfte vom Staat und von den Gemeinden getragen.
+<sup>2</sup> Eine Kostenunterdeckung des Verkehrsverbundes wird je zur Hälfte vom Kanton[^1] und von den Gemeinden getragen.
 
 ###### § 27 4. Gemeindebeiträge im Besonderen
 
@@ -186,11 +186,13 @@ Mit dem Rahmenkredit beschliesst der Kantonsrat Grundsätze über die Tarifordnu
 
 ###### § 29 6. Rechtsschutz
 
-Den Gemeinden steht das Rekursrecht an den Regierungsrat zu in Streitigkeiten über
+<sup>1</sup> Den Gemeinden steht das Rekursrecht an den Regierungsrat zu in Streitigkeiten über
 
 - a. die Ausgestaltung der Grundversorgung;
 - b. die Festlegung des übrigen Verbundangebotes;
 - c. die Kostenanteile der Gemeinden.
+
+<sup>2</sup> Einem Rekurs gemäss Abs. 1 lit. a oder b ist die aufschiebende Wirkung entzogen. Die Rekursinstanz kann auf Gesuch hin eine gegenteilige Anordnung treffen, sofern sich dies weder auf die Ausgestaltung der Grundversorgung noch auf die Festlegung des übrigen Verbundangebots anderer Gemeinden nachteilig auswirkt.[^7]
 
 # V. Verkehrsfonds
 
@@ -226,10 +228,10 @@ Der Regierungsrat legt dem Kantonsrat innert zwei Jahren nach Annahme von Art. 2
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Gesetz über den Bau und den Unterhalt der öffentlichen Strassen (Strassengesetz) vom 17. September 1981: . . .[^4]
-- b. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^4]
-- c. Das Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981: . . .[^4]
-- d. Das Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 1959: . . .[^4]
+- a. Das Gesetz über den Bau und den Unterhalt der öffentlichen Strassen (Strassengesetz) vom 17. September 1981: . . .[^8]
+- b. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^8]
+- c. Das Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981: . . .[^8]
+- d. Das Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 1959: . . .[^8]
 
 ###### § 36 5. Aufhebung bisherigen Rechts
 
@@ -244,10 +246,14 @@ Die nachstehenden Gesetze werden aufgehoben:
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^5].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^9].
 
-[^1]: OS 50, 393.
-[^2]: Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
-[^3]: Eingefügt durch G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
-[^4]: Text siehe OS 50, 399.
-[^5]: Teilinkraftsetzung am 1. Mai 1988 (OS 50, 401). §§ 8, 9, 17 Abs. 2 und 3, 24, 25, 26, 36 lit. b und c in Kraft seit 27. Mai 1990 (OS 50, 401).
+[^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^2]: OS 50, 393.
+[^3]: LS 101.
+[^4]: SR 742.101.
+[^5]: Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^6]: Eingefügt durch G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
+[^7]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^8]: Text siehe OS 50, 399.
+[^9]: Teilinkraftsetzung am 1. Mai 1988 (OS 50, 401). §§ 8, 9, 17 Abs. 2 und 3, 24, 25, 26, 36 lit. b und c in Kraft seit 27. Mai 1990 (OS 50, 401).
