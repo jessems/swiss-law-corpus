@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/263"
 title: "Ordonnance du 2 avril 2008 sur la sécurité des machines (Ordonnance sur les machines, OMach)"
 short: "OMach"
 lang: "fr"
-version: "2009-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20091229/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-263-20091229-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-263-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,43 +16,38 @@ sur la sécurité des machines
 819.14
 
 (Ordonnance sur les machines, OMach)
-du 2 avril 2008 (Etat le 29 décembre 2009)
+du 2 avril 2008 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
-vu les art. 4 et 16, al. 2, de la loi fédérale du 19 mars 1976 sur la sécurité
-d’installations et d’appareils techniques (LSIT)1;
-vu l’art. 83, al. 1, de la loi fédérale du 20 mars 1981 sur l’assurance-accidents
-(LAA)2;
-en application de la loi fédérale du 24 juin 1902 sur les installations électriques
-(LIE)3 et
-de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce
-(LETC)4,
+en application de l’art. 4 de la loi du 12 juin 2009 sur la sécurité des produits
+(LSPro)1,
+vu l’art. 83, al. 1, de la loi du 20 mars 1981 sur l’assurance-accidents (LAA)2,
+en application de la loi du 24 juin 1902 sur les installations électriques (LIE)3
+et de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce
+(LETC)4,5
 arrête:
 Art. 1
 
 Objet, champ d’application, définitions et droit applicable
 
-1 La présente ordonnance règle la mise en circulation et le contrôle ultérieur (surveil-
+1 La présente ordonnance règle la mise en circulation et la surveillance du marché
 
-lance du marché) des machines, telles que les entend la directive relative aux
-machines5.
+des machines, telles que les entend la directive relative aux machines 2006/ 42/CE6
+(la directive relative aux machines). 7
 2 Le champ d’application de la présente ordonnance est celui circonscrit par l’art. 1
 
-de la directive relative aux machines. L’art. 3 de cette directive s’applique par analogie. Les actes législatifs suisses énumérés à l’annexe 1, ch. 2, s’appliquent à la
-place des actes de la CE auxquels l’art. 1, al. 2, let. e et k, de la directive relative aux
-machines renvoie.
+de la directive 2006/42/CE relative aux machines8. L’art. 3 de cette directive
+s’applique par analogie. Les actes législatifs suisses énumérés à l’annexe 1, ch. 2,
+s’appliquent à la place des actes de la CE auxquels l’art. 1, al. 2, let. e et k, de la
+directive relative aux machines renvoie.
 3 Les notions employées dans la présente ordonnance ont le sens défini à l’art. 2 de
 
-la directive relative aux machines; les correspondances indiquées à l’annexe 1, ch. 1,
-de la présente ordonnance sont réservées.
-4 Lorsque la présente ordonnance ne contient pas de dispositions spécifiques, ce sont
-
-les dispositions de l’ordonnance du 12 juin 1995 sur la sécurité d’installations et
-d’appareils techniques (OSIT)6 qui s’appliquent aux machines.
+la directive 2006/42/CE relative aux machines; les correspondances indiquées à
+l’annexe 1, ch. 1, de la présente ordonnance sont réservées.
 
 RO 2008 1785
 1
-RS 819.1
+RS 930.11
 2
 RS 832.20
 3
@@ -60,13 +55,20 @@ RS 734.0
 4
 RS 946.51
 5
+Nouvelle teneur selon le ch. II 8 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+6
 Directive 2006/42/CE du Parlement européen et du Conseil du 17 mai 2006 relative aux
 machines et modifiant la directive 95/16/CE (refonte), JO L 157 du 9.6.2006, p. 24,
-rectifié par le JO L 76 du 16.3.2007, p. 35.
-Le texte de cette directive peut être obtenu à l’Office fédéral des constructions et
-de la logistique (OFCL), Vente des publications fédérales, 3003 Berne.
-6
-RS 819.11
+rectifié par JO L 76 du 16.3.2007, p. 35; rectifié la dernière fois par le règlement (CE)
+no 596/2009, JO L 188 du 18.7.2009, p.14.
+7
+Nouvelle teneur selon le ch. II 8 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+8
+Nouvelle expression selon le ch. II 8 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583). Il a été tenu compte de
+cette modification dans tout le présent texte.
 
 1
 
@@ -74,6 +76,10 @@ RS 819.11
 
 Lutte contre les accidents
 
+4 Lorsque la présente ordonnance ne contient pas de dispositions spécifiques, ce sont
+
+les dispositions de l’ordonnance du 19 mai 2010 sur la sécurité des produits
+(OSPro)9 qui s’appliquent. 10
 Art. 2
 
 Conditions de la mise en circulation
@@ -89,21 +95,21 @@ installées et entretenues correctement et utilisées conformément à leur dest
 b.
 
 si elles satisfont aux exigences énoncées dans les dispositions suivantes de la
-directive relative aux machines: l’art. 5, al. 1, let. a à e, ainsi qu’al. 2 et 3, et
-les art. 12 et 13.
+directive 2006/42/CE relative aux machines11: l’art. 5, al. 1, let. a à e, ainsi
+qu’al. 2 et 3, et les art. 12 et 13.
 
 2 La mise en service de machines vaut mise en circulation lorsqu’il n’y a pas eu de
 mise en circulation préalable.
 3 La présentation de machines lors de foires, d’expositions ou d’événements de ce
 
-genre est régie par l’art. 6, al. 3, de la directive relative aux machines.
+genre est régie par l’art. 6, al. 3, de la directive 2006/42/CE relative aux machines.
 Art. 3
 
 Normes techniques
 
 Le Secrétariat d’Etat à l’économie (SECO) désigne les normes techniques propres à
 concrétiser les exigences essentielles de santé et de sécurité énoncées dans
-l’annexe I de la directive relative aux machines.
+l’annexe I de la directive 2006/42/CE relative aux machines12.
 Art. 4
 
 Organismes d’évaluation de la conformité
@@ -112,7 +118,7 @@ Organismes d’évaluation de la conformité
 
 a.
 
-être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation7;
+être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation13;
 
 b.
 
@@ -128,30 +134,38 @@ qualité est suspendu ou annulé ou soumis à des restrictions, ou encore si une
 intervention de l’autorité compétente peut se révéler nécessaire, l’organisme
 d’évaluation de la conformité en informe l’autorité fédérale compétente dans le
 domaine concerné.
-Art. 5
 
-Contrôle ultérieur (surveillance du marché)
-
-1 Le contrôle ultérieur (surveillance du marché) est régi par les art. 11 à 13a OSIT 8.
-2 Les organes de contrôle compétents mettent en œuvre en Suisse les mesures prises
-
-par la Commission européenne sur la base de l’art. 8 ou de l’art. 9 de la directive
-relative aux machines. Les interdictions de mise en circulation de machines, ses
-limitations et les retraits de machines sont publiés dans la Feuille fédérale.
-
-7
-8
+9
+10
+11
+12
+13
 
 2
 
+RS 930.111
+Nouvelle teneur selon le ch. II 8 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+Voir la note de bas de page sous art. 1, al. 1.
+Voir la note de bas de page sous art. 1, al. 1.
 RS 946.512
-RS 819.11
 
 Ordonnance sur les machines
 
-Art. 6
+Art. 5
 
 819.14
+
+Surveillance du marché14
+
+1 La surveillance du marché est régi par les art. 20 à 28 OSPro 15.16
+2 Les organes de contrôle compétents mettent en œuvre en Suisse les mesures prises
+
+par la Commission européenne sur la base de l’art. 8 ou de l’art. 9 de la directive
+2006/42/CE relative aux machines17. Les interdictions de mise en circulation de
+machines, ses limitations et les retraits de machines sont publiés dans la Feuille
+fédérale.
+Art. 6
 
 Modification du droit en vigueur
 
@@ -169,20 +183,32 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 29 décembre 2009.
 
+14
+15
+16
+17
+
+Nouvelle teneur selon le ch. II 8 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+RS 930.111
+Nouvelle teneur selon le ch. II 8 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+Voir la note de bas de page sous art. 1, al. 1.
+
 3
 
 819.14
 
 Lutte contre les accidents
 
-Annexe 1
+Annexe 118
 (art. 1, al. 3)
 
 Correspondances terminologiques et correspondances
 d’actes législatifs
-1. L’interprétation correcte de la directive 2006/42/CE9 relative aux machines, à
+1. L’interprétation correcte de la directive 2006/42/CE relative aux machines19, à
 laquelle la présente ordonnance renvoie, doit se faire sur la base des correspondances suivantes:
-Expression de la directive CE
+Expression de la directive 2006/42/CE relative aux machines
 
 Expression suisse
 
@@ -208,7 +234,7 @@ suisse
 
 Surveillance du marché
 
-contrôle ultérieur
+surveillance du marché
 
 Organisme notifié
 
@@ -230,18 +256,21 @@ Procédure d’examen CE de type
 
 procédure d’examen de type
 
-9
+18
+19
 
 4
 
-JO L 157 du 9.6.2006, p. 24, rectifié par le JO L 76 du 16.3.2007, p. 35.
+Mise à jour selon le ch. II 8 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité
+des produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+Voir la note de bas de page sous art. 1, al. 1.
 
 Ordonnance sur les machines
 
 819.14
 
 2. Actes législatifs suisses correspondant aux directives CE citées dans la directive
-relative aux machines
+2006/42/CE relative aux machines20
 Directive 2003/37/CE: Directive 2003/37/CE du
 Parlement européen et du Conseil du 26 mai 2003
 concernant la réception par type des tracteurs
@@ -300,6 +329,10 @@ sur les matériels électriques à
 basse tension (OMBT;
 RS 734.26)
 
+20
+
+Voir la note de bas de page sous art. 1, al. 1.
+
 5
 
 819.14
@@ -311,68 +344,10 @@ Annexe 2
 
 Modification du droit en vigueur
 Les ordonnances ci-après sont modifiées comme suit:
+…21
 
-1. Ordonnance du 12 juin 1995 sur la sécurité d’installations et
-d’appareils techniques10
-Art. 2, titre
-…
-1 Abrogé
-
-Art. 2, al. 1
-Abrogé
-Art. 3, al. 1
-Abrogé
-Art. 4, al. 1
-…
-Art. 5, al. 1
-…
-Art. 7, al. 2
-Abrogé
-Art. 8, al. 2
-…
-Art. 9, al. 1
-…
-
-10
+21
 
 6
 
-RS 819.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Ordonnance sur les machines
-
-819.14
-
-Titre précédant l’art. 11
-…
-Annexe 1, let. A, annexe 2, let. B, et annexe 3, let. A
-Abrogées
-
-2. Ordonnance du 23 juin 1999 sur la sécurité des ascenseurs11
-Art. 1, al. 2
-…
-Art. 2, al. 1, let. a et abis, et 2
-…
-Annexe 1, ch. 1.2
-…
-
-3. Ordonnance du 20 novembre 2002 relative aux équipements sous
-pression12
-Art. 1, al. 3, let. g, ch. 4 et 6
-…
-
-11
-12
-
-RS 819.13. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 819.121. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-
-7
-
-819.14
-
-8
-
-Lutte contre les accidents
+Les modifications peuvent être consultées au RO 2008 1785.
