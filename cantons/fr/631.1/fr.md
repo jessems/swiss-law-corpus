@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/180766/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/180767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "pdf"
 ---
@@ -2955,8 +2955,8 @@ Art. 137 b) Attributions
 uniforme et prend, dans ce but, les dispositions nécessaires.
 2 Il établit et tient à jour le registre des contribuables de chaque commune
 avec sa collaboration. A cet effet, la commune lui communique les
-données dont elle dispose pour la gestion du contrôle de l’habitant selon
-l’article 7 de la loi du 23 mai 1986 sur le contrôle des habitants.
+données dont elle dispose pour la gestion du contrôle de l'habitant selon
+l'article 4 de la loi du 23 mai 1986 sur le contrôle des habitants.
 CHAPITRE 2
 Principes généraux de procédure
 SECTION 1
