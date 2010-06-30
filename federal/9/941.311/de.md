@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/363_375_420"
 title: "Verordnung vom 8. Mai 1934 über die Kontrolle des Verkehrs mit Edelmetallen und Edelmetallwaren (Edelmetallkontrollverordnung, EMKV)"
 short: "EMKV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/363_375_420/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-50-363_375_420-20080101-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/363_375_420/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-50-363_375_420-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Edelmetallwaren
 941.311
 
 (Edelmetallkontrollverordnung, EMKV)1
-vom 8. Mai 1934 (Stand am 1. Januar 2008)
+vom 8. Mai 1934 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 59 des Bundesgesetzes vom 20. Juni 19332 über die Kontrolle
@@ -34,9 +34,7 @@ Ihm liegt insbesondere ob:
 a.
 
 Ernennung der Beamten des Eidgenössischen Zentralamtes für
-Edelmetallkontrolle (im folgenden Zentralamt genannt)
-gemäss Artikel 4 der Beamtenordnung I vom 24. Oktober
-19303;
+Edelmetallkontrolle (im folgenden Zentralamt genannt) gemäss Artikel 4 der Beamtenordnung I vom 24. Oktober 19303;
 
 b.
 
@@ -49,11 +47,11 @@ verfügen hat;
 
 d.
 
-...5
+…5
 
 e.
 
-...6
+…6
 
 AS 50 363 und BS 10 147
 1
@@ -99,8 +97,7 @@ Berichterstattung an den Bundesrat;
 d.
 
 Beschlussfassung über die Errichtung eidgenössischer Kontrollämter und Bestimmung der Beitragsleistung der beteiligten
-Wirtschaftskreise an die Kosten ihrer Errichtung und ihres
-Betriebes (Art. 6);
+Wirtschaftskreise an die Kosten ihrer Errichtung und ihres Betriebes (Art. 6);
 
 e.
 
@@ -129,10 +126,15 @@ Art. 3
 III. Zentralamt
 1. Organisation
 
-Das Zentralamt ist der Oberzolldirektion angegliedert. ...8
+Das Zentralamt ist der Oberzolldirektion angegliedert. …8
 Art. 4
 
 2. Obliegenheiten
+
+Das Zentralamt besorgt alle Geschäfte, welche die Überwachung des
+Verkehrs mit Edelmetallen und Edelmetallwaren mit sich bringt.
+Insbesondere obliegen ihm:9
+a.
 
 7
 8
@@ -140,18 +142,8 @@ Art. 4
 
 2
 
-Das Zentralamt besorgt alle Geschäfte, welche die Überwachung des
-Verkehrs mit Edelmetallen und Edelmetallwaren mit sich bringt. Insbesondere obliegen ihm:9
-a.
-
 Antragstellung und Berichterstattung an das Eidgenössische
-Finanzdepartement sowie Ausführung der Weisungen des
-Departementes;
-
-b.
-
-Überwachung der Geschäftsführung der Kontrollämter und der
-beeidigten Handelsprüfer (Art. 18, 19, 33 und 34); Genehmigung der Voranschläge und Jahresrechnungen der Kontrollämter (Art. 19 Abs. 3;
+Finanzdepartement sowie Ausführung der Weisungen des Departementes;
 
 [BS 1 610; AS 1948 367, 1949 I 133 832, II 1730. AS 1952 659 Art. 76 Abs. 2].
 Siehe heute: das Bundespersonalgesetz vom 24. März 2000 (SR 172.220.1).
@@ -163,34 +155,29 @@ Edelmetallkontrollverordnung
 
 941.311
 
-c.10 Registrierung der Verantwortlichkeitsmarken (Art. 69–75);
-d.11 Überwachung der amtlichen Prüfung und Punzierung der Edelmetallwaren und der Mehrmetallwaren (Art. 81–123);
-e.12 Anordnung und Überwachung der Diplomprüfung für beeidigte Edelmetallprüfer sowie Ausstellung und Entzug der
+b.10 Überwachung der Geschäftsführung der Kontrollämter und der
+beeidigten Handelsprüfer (Art. 18, 19, 33 und 34); Genehmigung der Voranschläge und Jahresrechnungen der Kontrollämter (Art. 19 Abs. 3);
+c.11 Registrierung der Verantwortlichkeitsmarken (Art. 69–75);
+d.12 Überwachung der amtlichen Prüfung und Punzierung der Edelmetallwaren und der Mehrmetallwaren (Art. 81–123);
+e.13 Anordnung und Überwachung der Diplomprüfung für beeidigte Edelmetallprüfer sowie Ausstellung und Entzug der
 Diplome (Art. 22 und 25);
 f.
 
 Ausstellung und Entzug der Berufsausübungsbewilligungen
 für Handelsprüfer (Art. 29 und 34);
 
-g.
-
-Erteilung und Entzug der Handelsbewilligungen und Schmelzbewilligungen (Art. 145, 151 und 166);
-
+g.14 Erteilung und Entzug der Schmelzbewilligungen (Art. 165,
+166a und 166b);
 h.
 
 Überwachung der Feingehaltsbestimmungen von Schmelzprodukten (Art. 173–178);
 
-i.13 Registrierung und Aufbewahrung der durch die Kontrollämter,
-die beeidigten Handelsprüfer und die Inhaber der Handels- und
-Schmelzbewilligung eingesandten Dokumente und des übrigen
-Schriftverkehrs;
-k.14 Beschaffung der neuen und Vernichtung der unbrauchbar
-gewordenen amtlichen Stempel15 (Art. 113 und 114);
-l.16 Überwachung des Inlandmarktes (Art. 15 Abs. 2);
-m.17 Entscheid von Beschwerden gegen Verfügungen von Kontrollämtern und Handelsprüfern;
-n.18 Rechnungsführung über die in die Bundeskasse fallenden
-Gebühren.
-
+i.15 Registrierung und Aufbewahrung der durch die Kontrollämter,
+die beeidigten Handelsprüfer und die Inhaber der Schmelzbewilligung eingesandten Dokumente und des übrigen Schriftverkehrs;
+k.16 Beschaffung der neuen und Vernichtung der unbrauchbar gewordenen amtlichen Stempel17 (Art. 113 und 114);
+l.18 Überwachung des Inlandmarktes (Art. 15 Abs. 2);
+m.19 Entscheid von Beschwerden gegen Verfügungen von Kontrollämtern und Handelsprüfern;
+n.20 Rechnungsführung über die in die Bundeskasse fallenden Gebühren.
 10
 11
 12
@@ -200,15 +187,18 @@ Gebühren.
 16
 17
 18
+19
+20
 
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
 Die Ausdrücke «Punze» und «Stempel» bedeuten dasselbe.
@@ -225,7 +215,7 @@ Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 
 Handel
 
-Art. 519
+Art. 521
 Art. 6
 IV. Kontrollämter
 1. Organisation
@@ -249,7 +239,7 @@ verlangen.
 3 Das
 
 Departement bestimmt die Organisation der eidgenössischen
-Kontrollämter. Die Beamten und beeidigter Edelmetallprüfer20 sind
+Kontrollämter. Die Beamten und beeidigter Edelmetallprüfer22 sind
 Beamte der Zollverwaltung und unterstehen deren Dienstvorschriften.
 Art. 7
 bb. Kantonale
@@ -257,23 +247,21 @@ Kontrollämter
 
 1 Kantonale Kontrollämter sind solche, die durch einen Kanton oder
 
-durch die von diesem hierzu ermächtigten Gemeinden oder Wirtschaftsverbände errichtet werden. Ermächtigt der Kanton eine
-Gemeinde oder einen Wirtschaftsverband zur Errichtung eines Kontrollamtes, so hat er die Pflicht zur Überwachung der allgemeinen
+durch die von diesem hierzu ermächtigten Gemeinden oder Wirtschaftsverbände errichtet werden. Ermächtigt der Kanton eine Gemeinde oder einen Wirtschaftsverband zur Errichtung eines Kontrollamtes, so hat er die Pflicht zur Überwachung der allgemeinen
 Geschäftsführung. Für die Überwachung der technischen Tätigkeit des
 Kontrollamtes und für die Erteilung technischer Weisungen betreffend
 die Ausführung des Gesetzes und seiner Verordnungen ist nur das
 Zentralamt zuständig.
 2 Vor Errichtung eines Kontrollamtes ist durch die Vermittlung der
 
-Kantonsregierung dem Eidgenössischen Finanzdepartement der Entwurf des Organisationsstatuts des Amtes vorzulegen. Wird das Kontrollamt nicht durch den Kanton selbst errichtet, so ist über die
-Beschaffung der erforderlichen Betriebsmittel Aufschluss zu geben.
-Für jedes Kontrollamt bestellt der Kanton eine Aufsichtskommission.
-In jeder Aufsichtskommission ist ein Sitz einem Vertreter des Zentralamtes einzuräumen.
+Kantonsregierung dem Eidgenössischen Finanzdepartement der Entwurf des Organisationsstatuts des Amtes vorzulegen. Wird das Kontrollamt nicht durch den Kanton selbst errichtet, so ist über die Beschaffung der erforderlichen Betriebsmittel Aufschluss zu geben. Für
+jedes Kontrollamt bestellt der Kanton eine Aufsichtskommission. In
+jeder Aufsichtskommission ist ein Sitz einem Vertreter des Zentralamtes einzuräumen.
 3 Das Kontrollamt darf seinen Betrieb erst aufnehmen, wenn seine Er-
 
 richtung vom Eidgenössischen Finanzdepartement genehmigt ist.
-19
-20
+21
+22
 
 4
 
@@ -297,8 +285,8 @@ Kontrollämter
 
 1 Die Zahl und die Amtsstellung der Beamten der eidgenössischen
 
-Kontrollämter wird durch das Eidgenössische Finanzdepartement
-bestimmt. Es bezeichnet insbesondere nach Antrag der Oberzolldirektion den leitenden Beamten und ernennt die amtlichen beeidigten Edelmetallprüfer.
+Kontrollämter wird durch das Eidgenössische Finanzdepartement bestimmt. Es bezeichnet insbesondere nach Antrag der Oberzolldirektion
+den leitenden Beamten und ernennt die amtlichen beeidigten Edelmetallprüfer.
 2 Bei kantonalen Kontrollämtern muss die erforderliche Anzahl von
 
 Beamten vorhanden sein, damit die Funktionen des Amtes ohne Verzögerung durchgeführt werden können. Das Zentralamt bestimmt die
@@ -314,24 +302,21 @@ Vorschriften der Kantone, der Gemeinden oder der Verbände. Sie bedarf der Geneh
 trollämter unterliegt der Genehmigung durch das Eidgenössische
 Finanzdepartement, desgleichen die Vorschriften, die von den Kantonen, Gemeinden oder Verbänden über die von den Organen der von
 ihnen errichteten Kontrollämter zu leistenden Amtskautionen aufgestellt werden.
-Art. 921
+Art. 923
 c. Aufhebung
 von Kontrollämtern
 
-1 Die
+1 Die zuständige Kantonsregierung bzw. die interessierten Wirtschafts-
 
-zuständige Kantonsregierung bzw. die interessierten Wirtschaftsverbände sind von der Absicht, ein Kontrollamt aufzuheben, zu
-unterrichten. Handelt es sich um ein kantonales Kontrollamt, so ist
-eine angemessene Frist zur Liquidierung zu setzen.
-
+verbände sind von der Absicht, ein Kontrollamt aufzuheben, zu unterrichten. Handelt es sich um ein kantonales Kontrollamt, so ist eine
+angemessene Frist zur Liquidierung zu setzen.
 2 Soll ein kantonales Kontrollamt aufgehoben werden, weil die Ein-
 
 richtungen und die Geschäftsführung den bestehenden Vorschriften
-nicht mehr entsprechen, so ist dem Kanton bzw. den beteiligten
-Gemeinden oder Wirtschaftsverbänden vorher eine angemessene Frist
-zur Behebung der Mängel einzuräumen.
+nicht mehr entsprechen, so ist dem Kanton bzw. den beteiligten Gemeinden oder Wirtschaftsverbänden vorher eine angemessene Frist zur
+Behebung der Mängel einzuräumen.
 
-21
+23
 
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
@@ -342,7 +327,7 @@ Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 
 Handel
 
-Art. 10–1322
+Art. 10–1324
 Art. 14
 2. Obliegenheiten
 a. Inhalt
@@ -368,7 +353,7 @@ nungsverletzung wahr, so hat es die nötigen vorläufigen Feststellungen
 zu machen und hierauf das Zentralamt unter Einsendung der Akten zu
 benachrichtigen. Dieses bestimmt, welche weitern Massnahmen zu
 treffen sind.
-Art. 1523
+Art. 1525
 b. Bestimmung
 der Zuständigkeit
 
@@ -393,8 +378,8 @@ Das Zentralamt erlässt hierüber die erforderlichen Weisungen.
 
 unter Verschluss aufzubewahren und es ist dafür zu sorgen, dass sie
 nur von den hiezu befugten Personen verwendet werden.
-22
-23
+24
+25
 
 6
 
@@ -434,7 +419,7 @@ und Bücher
 Eingang der ihm zur Behandlung übergebenen Waren, die Behandlung
 und die Rücksendung der Waren einzutragen ist. Jedes Geschäft wird
 mit einer Kontrollnummer versehen.
-2 ...24
+2 …26
 3 Über seine Einnahmen und Ausgaben hat das Kontrollamt ein Kassa-
 
 buch zu führen.
@@ -461,7 +446,7 @@ Formular (in drei Exemplaren) einen Voranschlag der für das kommende Kalenderja
 unterbreiten. Aussetzungen des Zentralamtes werden der zuständigen
 kantonalen Behörde zur Kenntnis gebracht, welche für die Behebung
 der gerügten Mängel zu sorgen hat.
-24
+26
 
 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
 
@@ -476,7 +461,7 @@ V. Amtliche
 beeidigte
 Edelmetallprüfer
 1. Diplom für
-Edelmetallprüfer25
+Edelmetallprüfer27
 a. Inhalt
 
 1 Als amtliche beeidigte Edelmetallprüfer dürfen bei einem Kontrollamt nur Inhaber des eidgenössischen Diplom für Edelmetallprüfer
@@ -484,8 +469,8 @@ angestellt werden.
 2 Das Diplom für Edelmetallprüfer wird beim Vorhandensein der per-
 
 sönlichen Voraussetzungen nach mit Erfolg abgelegter eidgenössischer
-Diplomprüfung für Edelmetallprüfer26 durch das Zentralamt ausgestellt.
-Art. 2127
+Diplomprüfung für Edelmetallprüfer28 durch das Zentralamt ausgestellt.
+Art. 2129
 
 1 Bewerber
 b. Persönliche
@@ -494,7 +479,7 @@ Voraussetzungen
 für das eidgenössische Edelmetallprüferdiplom müssen
 mindestens 20 Jahre alt sein und über einen guten Leumund verfügen.
 Der gute Leumund ist durch einen Auszug aus dem Schweizerischen
-Zentralstrafregister zu belegen.
+Strafregister zu belegen.30
 
 2 Der
 
@@ -517,10 +502,10 @@ Art. 22
 c. Prüfung
 aa. Prüfungskommission
 
-25
-26
 27
 28
+29
+30
 
 8
 
@@ -529,8 +514,7 @@ aa. Prüfungskommission
 eine Kommission von drei Mitgliedern abgenommen. Diese besteht
 aus einem leitenden Beamten des Zentralamtes als Präsidenten, aus
 einem Professor der Eidgenössischen Technischen Hochschule und
-einem amtlichen beeidigten Edelmetallprüfer. Die beiden letztgenannten Mitglieder werden vom Bundesrat auf eine Amtsdauer von drei
-Jahren28 ernannt.
+einem amtlichen beeidigten Edelmetallprüfer. Die beiden letztgenann-
 
 Ausdruck gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113). Diese Änd. ist im ganzen Erlass berücksichtigt.
@@ -538,19 +522,20 @@ Ausdruck gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
-Heute: von vier Jahren (Art. 14 Abs. 1 der Kommissionenverordnung vom 3. Juni 1996
-(SR 172.31).
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
 
 Edelmetallkontrollverordnung
 
 941.311
 
+ten Mitglieder werden vom Bundesrat auf eine Amtsdauer von drei
+Jahren31 ernannt.
 2 Die Prüfungskommission versammelt sich auf Einladung ihres Prä-
 
 sidenten.
-3 ...29
+3 …32
 
-Art. 2330
+Art. 2333
 bb. Durchführung der
 Prüfungen
 
@@ -582,10 +567,9 @@ und Diplomierung
 
 auf die Empfehlung der Prüfungskommission stellt das
 Zentralamt das eidgenössische Diplom für Edelmetallprüfer aus und
-beeidigt den Kandidaten, welcher den Eid oder das Gelübde auf
-getreue Erfüllung seiner Amtspflichten ablegt.
+beeidigt den Kandidaten, welcher den Eid oder das Gelübde auf getreue Erfüllung seiner Amtspflichten ablegt.
 
-2 ...31
+2 …34
 
 Art. 26
 2. Berufspflichten
@@ -597,14 +581,13 @@ Ausführungsvorschriften und der besondern Dienstvorschriften auszuüben.
 2 Insbesondere dürfen sie Feingehaltsbestimmungen von Schmelzpro-
 
 dukten nur vornehmen, wenn im Einzelfall die hiefür geltenden Voraussetzungen erfüllt sind.
-3 Sie sind zur Verschwiegenheit über alle Wahrnehmungen verpflich-
-
-tet, die sie in ihrer dienstlichen Tätigkeit machen oder die ihrer Natur
-nach geheimzuhalten sind.
-29
-30
 31
+32
+33
+34
 
+Heute: Amtsdauer von vier Jahren (Art. 8g Abs. 1 der Regierungs- und
+Verwaltungsorganisationsverordnung vom 25. Nov. 1998 (SR 172.010.1).
 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
@@ -616,26 +599,27 @@ Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
 
 Handel
 
+3 Sie sind zur Verschwiegenheit über alle Wahrnehmungen verpflich-
+
+tet, die sie in ihrer dienstlichen Tätigkeit machen oder die ihrer Natur
+nach geheimzuhalten sind.
 4 Widerhandlungen gegen die Vorschriften des Gesetzes, die sie bei
 
 Ausübung ihrer Tätigkeit wahrnehmen, haben sie unverzüglich dem
 Leiter des Kontrollamtes anzuzeigen.
-Art. 2732
+Art. 2735
 Art. 28
 1 Die Handelsprüfer sind befugt, im Auftrag Dritter FeingehaltsVI. Handelsprüfer
 bestimmungen von Schmelzgut und Schmelzprodukten vorzuneh1. Umschreibung
-der Tätigkeit33
-men.34
-2 Die
+der Tätigkeit36
+men.37
+2 Es ist ihnen untersagt, amtliche Prüfungen und Punzierungen von
 
-gleichzeitige Ausübung des Handels mit Schmelzgut und
-Schmelzprodukten und die gewerbsmässige Herstellung von Schmelzprodukten gestützt auf eine Handelsbewilligung bzw. Schmelzbewilligung (Art. 24 bzw. 30 des Gesetzes) ist ihnen gestattet. Dagegen dürfen sie amtliche Prüfungen und Punzierungen von Edelmetallwaren
-nicht vornehmen.
+Edelmetallwaren vorzunehmen.38
+3 Für den Erwerb einer Schmelzbewilligung sind die Vorschriften der
 
-3 Für den Erwerb einer Handelsbewilligung oder einer Schmelzbewil-
-
-ligung sind die Vorschriften der Artikel 145–149 und 165 anwendbar.35
-Art. 2936
+Artikel 165–165c anwendbar.39
+Art. 2940
 2. Berufsausübungsbewilligung
 
 1 Zur Berufsausübung als Handelsprüfer bedarf es einer Berufsaus-
@@ -647,20 +631,19 @@ mindestens einen beeidigten Edelmetallprüfer beschäftigt.
 Berufsausübungsbewilligung als Handelsprüfer ist schriftlich
 beim Zentralamt zu beantragen.
 
-3 Sind
+3 Sind die Voraussetzungen erfüllt, so erteilt das Zentralamt die Be-
 
-die Voraussetzungen erfüllt, so erteilt das Zentralamt die
-Berufsausübungsbewilligung und macht dies im Schweizerischen Handelsamtsblatt bekannt.
-
+rufsausübungsbewilligung und macht dies im Schweizerischen Handelsamtsblatt bekannt.
 4 Das Zentralamt führt ein Register der Bewilligungsinhaber und ver-
 
 öffentlicht dessen Inhalt periodisch.
 
-32
-33
-34
 35
 36
+37
+38
+39
+40
 
 10
 
@@ -669,8 +652,8 @@ Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
 
@@ -688,10 +671,10 @@ ihm geprüften Schmelzprodukten aufdrückt (Art. 173–176).
 
 oder abgekürzten Namen des Inhabers und dem Wort «Prüfer». Ist der
 Handelsprüfer gleichzeitig Inhaber einer Schmelzbewilligung (Art. 30
-Abs. 1 des Gesetzes), so kann er ein kombiniertes Prüfer-Schmelzerzeichen hinterlegen.37
+Abs. 1 des Gesetzes), so kann er ein kombiniertes Prüfer-Schmelzerzeichen hinterlegen.41
 3 Für die Hinterlegung eines Prüfer- oder Prüfer-Schmelzerzeichens
 
-gelten sinngemäss die Vorschriften für die Hinterlegung einer Verantwortlichkeitsmarke nach dem 4. Abschnitt.38
+gelten sinngemäss die Vorschriften für die Hinterlegung einer Verantwortlichkeitsmarke nach dem 4. Abschnitt.42
 4 Das bewilligte Stempelzeichen wird zugleich mit der Publikation der
 
 Berufsausübungsbewilligung im Schweizerischen Handelsamtsblatt
@@ -708,11 +691,10 @@ speziellen Weisungen des Zentralamtes zu halten.
 delsprüfer bei Ausübung seiner beruflichen Tätigkeit wahrnimmt, hat
 er unverzüglich dem Zentralamt zur Kenntnis zu bringen. Liegt der
 Verdacht einer andern strafbaren Handlung vor, so hat er der zuständigen Polizei- oder Gerichtsbehörde Anzeige zu machen.
-Art. 3239
+Art. 3243
+5. …
 
-5. ...
-
-Art. 3340
+Art. 3344
 6. Registrierung
 
 1 Die Handelsprüfer haben die Dokumente sowie die ihre Feingehalts-
@@ -723,10 +705,10 @@ registrieren.
 
 Ort aufbewahrt werden.
 
-37
-38
-39
-40
+41
+42
+43
+44
 
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
@@ -756,15 +738,15 @@ den zuständigen Zivilgerichten geltend zu machen.
 Verpflichtungen sowie wegen nachgewiesener Unfähigkeit kann das
 Zentralamt eine von ihm gewährte Berufsausübungsbewilligung entziehen. Es hat hierbei zunächst dem betreffenden Handelsprüfer Gelegenheit zur Vernehmlassung zu geben; diese ist schriftlich und mit den
 nötigen Beweismitteln einzureichen. Die Entziehung ist schriftlich und
-unter Angabe der Gründe mitzuteilen. ...41 Eine rechtskräftig gewordene Entziehung der Berufsausübungsbewilligung ist im Schweizerischen Handelsamtsblatt bekanntzumachen.
+unter Angabe der Gründe mitzuteilen. …45 Eine rechtskräftig gewordene Entziehung der Berufsausübungsbewilligung ist im Schweizerischen Handelsamtsblatt bekanntzumachen.
 3 Die
 
 Geschäftslokalitäten, die Berufsausübung, die Register- und
-Buchführung sowie die Warenlager der Handelsprüfer sind vom Zentralamt zu inspizieren.42
+Buchführung sowie die Warenlager der Handelsprüfer sind vom Zentralamt zu inspizieren.46
 
-Zweiter Abschnitt:43
-Bestimmungen über die Warenkategorien und
-den Feingehalt
+Zweiter Abschnitt:47
+Begriffe und Bestimmungen über die Warenkategorien
+und den Feingehalt48
 Art. 35
 Legierung und
 Feingehalt
@@ -787,10 +769,10 @@ ist, dass sie, vom Substrat getrennt, selbsttragend ist.
 
 des eingeschmolzenen Gegenstandes mindestens den eingeschlagenen
 Feingehalt erreichen.
-
-41
-42
-43
+45
+46
+47
+48
 
 12
 
@@ -800,15 +782,38 @@ Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
 
 Edelmetallkontrollverordnung
 
 941.311
 
-Art. 36
-Lote
+Art. 35a49
+Abfälle
 
+Als Abfälle aus der Bearbeitung von Edelmetallen oder ihrer Legierungen im Sinne von Artikel 1 Absatz 3 Buchstabe b des Gesetzes
+gelten:
+a.
+
+Feilspäne, Drehspäne, Abschnitte, Polier-, Versilberungs-,
+Vergoldungs-, Verplatinierungs- und Verpalladierungsabfälle,
+Aschen, Kehricht, ausser Gebrauch gesetzte unbearbeitete und
+vorgearbeitete Stücke, Abfälle von Barren, von Platten, von
+Draht und von Rondellen sowie Abfälle aus der Plaquéfabrikation;
+
+b.
+
+die aus der Zahntechnik herrührenden Edelmetallabfälle;
+
+c.
+
+Edelmetallabfälle und -rückstände aus allen anderen Industrien
+und Gewerben.
+
+Art. 36
 1 Lote müssen grundsätzlich aus dem gleichen Metall und aus einer
+
+Lote
 
 Legierung des gleichen Feingehalts wie die Ware bestehen.
 2 Das Zentralamt kann, sofern dies aus technischen Gründen erforder-
@@ -833,16 +838,26 @@ Edelmetall der Hauptmasse unterscheiden.
 Art. 38
 Uhrgehäuse
 
+49
+
 Als Uhrgehäuse im Sinne des Gesetzes gelten alle Umschliessungen
 von Uhrwerken. Das Zentralamt entscheidet, ob und welche Arten von
 Umschliessungen von Uhrwerken als Uhrgehäuse im Sinne des Gesetzes zu betrachten sind.
 
+Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+
+13
+
+941.311
+
+Handel
+
+Art. 39
 Münzen,
 Medaillen
 
 1 Als Münze gilt ein Metallstück, das als Zahlungsmittel durch den
 
-Art. 39
 Inhaber der Münzhoheit oder in seinem Auftrag ausgegeben wurde
 und dessen Gewicht, Feingehalt und Nominalwert durch ein Gesetz
 festgehalten sind.
@@ -858,14 +873,8 @@ Zusammengesetzte Waren
 
 Als zusammengesetzte Waren gelten Waren, die aus verschiedenen
 Edelmetallen mit einem gesetzlichen Feingehalt hergestellt wurden.
-
-13
-
-941.311
-
-Handel
-
 Art. 41
+
 Mehrmetallwaren
 
 Das Zentralamt regelt die technischen Einzelheiten über die Anforderungen von Mehrmetallwaren.
@@ -877,12 +886,12 @@ weitere Bestandteile
 Edelmetallwaren dürfen Mechaniken und weitere Bestandteile aus
 anderen Materialen aufweisen, soweit dies aus technischen Gründen
 erforderlich ist. Das Zentralamt legt die Einzelheiten fest.
-Art. 43
 
 Plaquéwaren
 
 1 Bei Plaquéwaren muss die Edelmetallschicht mindestens auf dem-
 
+Art. 43
 jenigen Teil der Oberfläche, der für das Aussehen oder die Funktion
 der Ware wesentlich ist, durch ein mechanisches, galvanisches, chemisches oder physikalisches Verfahren angebracht sein.
 2 Die in Anhang 1 des Gesetzes vorgeschriebene Edelmetallschicht-
@@ -897,6 +906,13 @@ Weise mit Uhrgehäusen und Ergänzungsteilen, insbesondere Uhrbändern, verbunde
 4 Die Minustoleranz bezüglich der Dicke der Edelmetallschicht beträgt
 
 20 Prozent.
+
+14
+
+Edelmetallkontrollverordnung
+
+941.311
+
 5 Der mittlere Feingehalt des Edelmetallüberzuges darf den Minimal-
 
 feingehalt nach Anhang 1 des Gesetzes nicht unterschreiten.
@@ -906,8 +922,6 @@ fest.
 Art. 44
 Oberflächenveredlungen und
 Farbkombinationen
-
-14
 
 Das Zentralamt erlässt die nötigen Vorschriften über:
 a.
@@ -919,11 +933,7 @@ b.
 
 die Farbkombinationen von Metalllegierungen bei zusammengesetzten Waren und Mehrmetallwaren.
 
-Edelmetallkontrollverordnung
-
-941.311
-
-Dritter Abschnitt:44
+Dritter Abschnitt:50
 Angabe des Feingehalts, Bezeichnungen und Vermerke
 Art. 45
 Ausnahmen
@@ -967,20 +977,7 @@ Edelmetalls zusammengesetzt, so muss die Feingehaltsangabe dem
 niedrigsten verwendeten Feingehalt entsprechen. Ausgenommen sind
 Medaillen und Kleinbarren, welche auf einem Träger aus einer niedrigeren Legierung montiert sind; in diesem Fall wird jeder Teil seinem
 Feingehalt entsprechend bezeichnet.
-4 Zusätzliche Bezeichnungen, insbesondere die Karatangabe für Gold-
-
-legierungen oder die Bezeichnung «Sterling» für Silberwaren im
-Feingehalt von 0,925, sind zulässig, sofern sie der tatsächlichen
-Zusammensetzung der Waren entsprechen.
-5 Feingehaltsangaben auf Platin- und Palladiumwaren müssen mit der
-
-vollständigen oder abgekürzten Bezeichnung des entsprechenden
-Edelmetalls, wie «Pt» oder «Pd», ergänzt werden.
-6 Vollständig vergoldete oder goldplattierte Silberwaren müssen als
-
-Silber bezeichnet werden.
-
-44
+50
 
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
@@ -991,6 +988,17 @@ Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 
 Handel
 
+4 Zusätzliche Bezeichnungen, insbesondere die Karatangabe für Gold-
+
+legierungen oder die Bezeichnung «Sterling» für Silberwaren im
+Feingehalt von 0,925, sind zulässig, sofern sie der tatsächlichen Zusammensetzung der Waren entsprechen.
+5 Feingehaltsangaben auf Platin- und Palladiumwaren müssen mit der
+
+vollständigen oder abgekürzten Bezeichnung des entsprechenden
+Edelmetalls, wie «Pt» oder «Pd», ergänzt werden.
+6 Vollständig vergoldete oder goldplattierte Silberwaren müssen als
+
+Silber bezeichnet werden.
 Art. 47
 Zusammengesetzte Waren
 
@@ -1033,35 +1041,20 @@ einen Teils nicht möglich, so kann die Bezeichnung auf dem andern
 Teil angebracht werden.
 3 Das Zentralamt regelt die Einzelheiten.
 
-Art. 49
+Art. 4951
 Plaquéwaren
+
+51
 
 16
 
 1 Plaquéwaren können wie folgt bezeichnet werden:
 
-a.
-
-mit einem Buchstaben, der die Art des Überzugs bezeichnet,
-wobei folgende Buchstaben verwendet werden:
-1. «L» für die Walzplattierung,
-2. «P» für alle anderen Arten von Plaqué,
-3. «C» für «coiffe or» auf Uhrgehäusen und Ergänzungsteilen;
-
-b.
-
-mit Ziffern, welche die Dicke des Überzugs in Mikrometern
-angeben; und
-
-c.
-
-mit einer Verantwortlichkeitsmarke.
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
 
 Edelmetallkontrollverordnung
 
 941.311
-
-2 Die Waren können auch wie folgt bezeichnet werden:
 
 a.
 
@@ -1073,13 +1066,32 @@ b.
 
 mit einer Verantwortlichkeitsmarke.
 
-3 Die Bezeichnung nach Absatz 2 kann durch den Namen des Über-
+2 Die Bezeichnung kann durch den Namen des Überzugmetalls, der
 
-zugmetalls, der Angabe der Schichtdicke in Mikrometern und dem
-ausgeschriebenen oder abgekürzten Wort «Mikron» ergänzt werden.
-4 Die
+Angabe der Schichtdicke in Mikrometern und dem ausgeschriebenen
+oder abgekürzten Wort «Mikron» ergänzt werden.
+3 Die
 
 Bezeichnungen dürfen auf einem nicht plattierten Teil angebracht werden, wenn sie sich aus technischen oder ästhetischen Gründen nicht auf dem plattierten Teil anbringen lassen.
+
+4 Goldplattierte Uhrgehäuse und Ergänzungsteile können zudem wie
+
+folgt bezeichnet werden:
+a.
+
+mit zwei Buchstaben, die die Art des Überzugs bezeichnen,
+wobei folgende Buchstaben verwendet werden:
+1. «GR» für die Walzplattierung,
+2. «GP» für alle anderen Arten von Plaqué,
+3. «GC» für «coiffe or»;
+
+b.
+
+mit Ziffern, die die Dicke des Überzugs in Mikrometern angeben; und
+
+c.
+
+mit einer Verantwortlichkeitsmarke.
 
 5 Das Zentralamt erlässt Vorschriften bezüglich der Zulassung anderer
 
@@ -1108,26 +1120,7 @@ Bezeichnungen in Verbindung mit dem Namen von Edelmetallen oder andere Angaben, 
 wirklichen Wert oder die wirkliche Zusammensetzung der
 Ware geeignet sind.
 
-2 Für Ersatzwaren sind zudem Angaben über die Schichtdicke verbo-
-
-ten.
-Art. 51
-Tafelgeräte und
--bestecke
-
-Die Bezeichnung von Tafelgeräten und -bestecken mit der Angabe der
-abgeschiedenen Silbermenge ist gestattet. Das Zentralamt erlässt die
-entsprechenden Vorschriften.
-Art. 52
-
-Fournituren und
-Halbfabrikate
-
-Lose Bestandteile (Fournituren) sowie nicht fertiggestellte Waren oder
-Warenteile (Halbfabrikate) können mit der Feingehaltsangabe und
-einer Verantwortlichkeitsmarke versehen werden. Derjenige, welcher
-die Produkte zusammensetzt oder fertigstellt, ist dafür verantwortlich,
-dass Bezeichnung und Zusammensetzung der Waren übereinstimmen.
+2 Für Ersatzwaren sind zudem Angaben über die Schichtdicke verboten.
 
 17
 
@@ -1135,11 +1128,34 @@ dass Bezeichnung und Zusammensetzung der Waren übereinstimmen.
 
 Handel
 
+Art. 51
+Tafelgeräte und
+-bestecke
+
+Die Bezeichnung von Tafelgeräten und -bestecken mit der Angabe der
+abgeschiedenen Silbermenge ist gestattet. Das Zentralamt erlässt die
+entsprechenden Vorschriften.
+Art. 5252
+
+Fournituren und
+Halbfabrikate
+
+1 Lose Bestandteile (Fournituren) sowie Halbfabrikate können mit der
+
+Feingehaltsangabe und einer Verantwortlichkeitsmarke versehen
+werden. Wer die Produkte zusammensetzt oder fertigstellt, ist dafür
+verantwortlich, dass Bezeichnung und Zusammensetzung der Waren
+übereinstimmen.
+2 Halbfabrikate
+
+sind zur Warenherstellung bestimmte Produkte wie
+Platten, Drähte, Rohre, Profile und vorgearbeitete Stücke in einem
+gesetzlichen Feingehalt.
 Art. 53–57
-...
+…
 
 Vierter Abschnitt: Verantwortlichkeitsmarke
-Art. 5845
+Art. 5853
 Verantwortlichkeit
 
 1 Mit dem Anbringen oder Anbringenlassen der Verantwortlichkeits-
@@ -1166,7 +1182,20 @@ Betreibungsämter unterbreitet wurden.
 4 Diese Marke kann auch für die Instandstellung von Waren verwendet
 
 werden, die anlässlich der Überwachung des Inlandmarktes beanstandet wurden.
-Art. 5946
+52
+53
+
+18
+
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3113).
+
+Edelmetallkontrollverordnung
+
+941.311
+
+Art. 5954
 Unterscheidbarkeit
 
 1 Das Markenbild muss sich von den bereits eingetragenen Verant-
@@ -1191,22 +1220,7 @@ in der bildlichen Darstellung.
 2 Der Unterschied muss bei einer 2,5 fachen Vergrösserung erkennbar
 
 sein.
-
-45
-46
-
-18
-
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
-(AS 1993 984).
-
-Edelmetallkontrollverordnung
-
-941.311
-
-Art. 6047
+Art. 6055
 KollektivVerantwortlichkeitsmarke
 
 1 Für Uhrengehäuse können mehrere Fabrikanten eine Kollektiv-Ver-
@@ -1217,7 +1231,7 @@ antwortlichkeitsmarke verwenden.
 in einem Reglement festhalten.
 3 Das Reglement muss vom Zentralamt genehmigt werden.
 
-Art. 6148
+Art. 6156
 Form der
 KollektivVerantwortlichkeitsmarke
 
@@ -1227,27 +1241,44 @@ ten Zeichen.
 2 Jeder Fabrikant führt eine persönliche Kontrollnummer.
 3 Im Markenbild muss das Zeichen die Nummer umschliessen.
 
-Art. 6249
+Art. 6257
 Entstehung
 des Rechts
 an der Marke
 
 Das Recht an der Marke entsteht mit der Eintragung im Register.
-Art. 6350
+Art. 6358
 
 Priorität
 
+54
+55
+56
+57
+58
+
 Das Recht an der Marke steht demjenigen zu, der die Wiedergabe der
 Verantwortlichkeitsmarke zuerst beim Zentralamt eingereicht hat.
-Art. 6451
 
+Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
+(AS 1993 984).
+Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
+(AS 1993 984).
+Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
+(AS 1993 984).
+Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
+(AS 1993 984).
+Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
+(AS 1993 984).
+
+19
+
+941.311
+
+Handel
+
+Art. 6459
 Ausschlussgründe
-
-47
-48
-49
-50
-51
 
 Als Verantwortlichkeitsmarken können nicht eingetragen werden:
 a.
@@ -1271,29 +1302,12 @@ e.
 
 irreführende Zeichen;
 
-Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
-(AS 1993 984).
-Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
-(AS 1993 984).
-Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
-(AS 1993 984).
-Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
-(AS 1993 984).
-Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
-(AS 1993 984).
-
-19
-
-941.311
-
-Handel
-
 f.
 
 amtliche schweizerische, ausländische oder internationale
 Kontroll- oder Garantiepunzen.
 
-Art. 6552
+Art. 6560
 Anmeldung
 
 1 Für die Anmeldung der Marke zur Eintragung müssen beim Zentral-
@@ -1310,7 +1324,7 @@ die Wiedergabe der Marke.
 2 Für die Anmeldung muss das dafür vorgesehene amtliche Formular
 
 verwendet werden.
-Art. 6653
+Art. 6661
 Eintragungsgesuch
 
 1 Das Eintragungsgesuch für Einzelmarken umfasst:
@@ -1337,7 +1351,24 @@ umfasst:
 
 a.
 
+59
+60
+61
+
+20
+
 das Reglement;
+
+Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
+(AS 1993 984).
+Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
+(AS 1993 984).
+Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
+(AS 1993 984).
+
+Edelmetallkontrollverordnung
+
+941.311
 
 b.
 
@@ -1351,11 +1382,6 @@ Vertreters.
 
 3 Dem Eintragungsgesuch ist beizulegen:
 
-52
-53
-
-20
-
 a.
 
 ein Auszug aus dem Handelsregister, der nicht älter als ein
@@ -1367,16 +1393,7 @@ b.
 
 eine Vollmacht, falls sich der Gesuchsteller vertreten lässt.
 
-Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
-(AS 1993 984).
-Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
-(AS 1993 984).
-
-Edelmetallkontrollverordnung
-
-941.311
-
-Art. 6754
+Art. 6762
 Wiedergabe
 der Marke
 
@@ -1392,7 +1409,7 @@ b.
 
 ein Metallplättchen mit mehreren Einschlägen der Marke.
 
-Art. 6855
+Art. 6863
 Prüfung der
 Anmeldung
 
@@ -1405,12 +1422,17 @@ zur Behebung des Mangels ein.
 3 Wird der Mangel nicht fristgerecht behoben, so setzt das Zentralamt
 
 eine weitere Frist an oder weist die Anmeldung ab.
-Art. 6956
+Art. 6964
 Eintragung
 
 1 Das Zentralamt trägt die Verantwortlichkeitsmarke im Register ein,
 
 wenn:
+
+62
+63
+64
+
 a.
 
 keine Ausschlussgründe vorliegen;
@@ -1423,28 +1445,6 @@ c.
 
 die Eintragungsgebühr bezahlt ist.
 
-2 Das Zentralamt stellt dem Markeninhaber eine Eintragungsbeschei-
-
-nigung aus. Sie dient als Ausweis, die Verantwortlichkeitsmarke zu
-benutzen.
-Art. 7057
-Verlängerung
-der Eintragung
-
-1 Die Eintragung kann vor Ablauf der Gültigkeitsdauer gegen Bezah-
-
-lung einer Gebühr um 20 Jahre verlängert werden.
-2 Das Zentralamt erinnert den Markeninhaber oder seinen Vertreter im
-
-Voraus schriftlich daran, das die Gültigkeitsdauer abläuft.
-
-54
-55
-56
-57
-
-Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
-(AS 1993 984).
 Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
 (AS 1993 984).
 Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
@@ -1458,7 +1458,21 @@ Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
 
 Handel
 
-Art. 7158
+2 Das Zentralamt stellt dem Markeninhaber eine Eintragungsbeschei-
+
+nigung aus. Sie dient als Ausweis, die Verantwortlichkeitsmarke zu
+benutzen.
+Art. 7065
+Verlängerung
+der Eintragung
+
+1 Die Eintragung kann vor Ablauf der Gültigkeitsdauer gegen Bezah-
+
+lung einer Gebühr um 20 Jahre verlängert werden.
+2 Das Zentralamt erinnert den Markeninhaber oder seinen Vertreter im
+
+Voraus schriftlich daran, das die Gültigkeitsdauer abläuft.
+Art. 7166
 Meldepflicht
 und Einleitung
 einer Untersuchung von
@@ -1472,7 +1486,7 @@ betreffen, dem Zentralamt melden.
 ist, so setzt es dem Markeninhaber eine Frist zur Anmeldung der
 Änderung. Verstreicht die Frist unbenutzt, so führt das Zentralamt die
 nötigen Erhebungen von Amtes wegen durch.
-Art. 7259
+Art. 7267
 Änderungen und
 Löschungen
 
@@ -1484,17 +1498,23 @@ im Register ein.
 nahme, bevor es aufgrund von Erhebungen von Amtes wegen Registereintragungen ändert.
 3 Für Änderungen im Register wird eine Gebühr erhoben.
 
-Art. 7360
+Art. 7368
 Register der
 Verantwortlichkeitsmarken
+
+65
+66
+67
+68
+
+22
 
 1 Das Zentralamt führt ein Register der Verantwortlichkeitsmarken.
 2 Das Register enthält folgende Angaben:
 
 a.
 
-den Namen und Vornamen oder die Firma sowie den
-Geschäfts- und Wohnsitz des Markeninhabers;
+den Namen und Vornamen oder die Firma sowie den Geschäfts- und Wohnsitz des Markeninhabers;
 
 b.
 
@@ -1503,6 +1523,17 @@ die Art des Geschäftsbetriebes;
 c.
 
 die Kontrollnummer;
+
+Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
+(AS 1993 984).
+Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
+(AS 1993 984).
+Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
+(AS 1993 984).
+Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
+(AS 1993 984).
+
+Edelmetallkontrollverordnung
 
 d.
 
@@ -1520,27 +1551,12 @@ g.
 
 Änderungen und Löschungen.
 
+941.311
+
 3 Das Register der Verantwortlichkeitsmarken ist öffentlich.
 4 Die Kontrollämter führen eine Kopie des Registers.
 
-58
-59
-60
-
-22
-
-Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
-(AS 1993 984).
-Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
-(AS 1993 984).
-Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
-(AS 1993 984).
-
-Edelmetallkontrollverordnung
-
-941.311
-
-Art. 7461
+Art. 7469
 Aktenaufbewahrung
 
 1 Das Zentralamt führt ein Aktenheft mit sämtlichen die Marke betref-
@@ -1552,7 +1568,7 @@ fünf Jahren auf.
 3 Es bewahrt die Akten von Gesuchen, die nicht zu einer Eintragung
 
 führten, während fünf Jahren auf.
-Art. 7562
+Art. 7570
 Veröffentlichung 1 Jede registrierte Verantwortlichkeitsmarke wird im Schweizerischen
 
 Handelsamtsblatt veröffentlicht.
@@ -1567,7 +1583,23 @@ Nummern der einzelnen Berechtigten veröffentlicht.
 
 4 Veröffentlicht werden auch Änderungen und Löschungen.
 
-Art. 76–8063
+Art. 76–8071
+
+69
+70
+71
+
+Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
+(AS 1993 984).
+Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
+(AS 1993 984).
+Aufgehoben durch Ziff. I der V vom 17. Febr. 1993 (AS 1993 984).
+
+23
+
+941.311
+
+Handel
 
 Fünfter Abschnitt: Amtliche Prüfung und Stempelung
 Art. 81
@@ -1578,44 +1610,24 @@ Prüfung
 1 Durch die amtliche Prüfung wird festgestellt, ob die Edelmetall- und
 
 die Mehrmetallwaren den gesetzlichen Feingehalt aufweisen und den
-anderen materiellen Erfordernissen entsprechen und ob sie die vorgeschriebenen Bezeichnungen und Vermerke tragen.64
+anderen materiellen Erfordernissen entsprechen und ob sie die vorgeschriebenen Bezeichnungen und Vermerke tragen.72
 2 Sind die gesetzlichen Vorschriften erfüllt, so wird dies durch Auf-
 
 druck des amtlichen Stempels beurkundet.
-
-61
-62
-63
-64
-
-Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
-(AS 1993 984).
-Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993
-(AS 1993 984).
-Aufgehoben durch Ziff. I der V vom 17. Febr. 1993 (AS 1993 984).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-
-23
-
-941.311
-
-Handel
-
 Art. 82
 II. Veranlassung 1 Uhrgehäuse aus Edelmetall dürfen nicht in Verkehr gebracht werden,
 der amtlichen
-bevor sie amtlich geprüft und gestempelt worden sind.65 Diese VorPrüfung
-1. Obligatorische schrift findet auch Anwendung auf Uhrgehäuse, die zur Ausfuhr
+bevor sie amtlich geprüft und gestempelt worden sind.73 Diese VorPrüfung
+1. Obligatorische schrift findet auch Anwendung auf Uhrgehäuse, die zur Ausfuhr be-
 
-bestimmt sind und einen von der Gesetzgebung des Bestimmungslandes geforderten Feingehalt aufweisen.
+stimmt sind und einen von der Gesetzgebung des Bestimmungslandes
+geforderten Feingehalt aufweisen.
 2 Uhrgehäuse gelten als in Verkehr gesetzt, sobald sie die Fabrik des
 
 Gehäusefabrikanten verlassen haben.
 3 Die amtliche Prüfung ist vom Gehäusefabrikanten gemäss Artikel 13
 
-Absatz 1 des Gesetzes beim Kontrollamt seines Geschäftskreises
-nachzusuchen.
+Absatz 1 des Gesetzes beim Kontrollamt seines Geschäftskreises nachzusuchen.
 4 Für Uhrgehäuse in rohem oder fertigem Zustand, die direkt nach
 
 Staaten versandt werden, welche die obligatorische Prüfung der Uhrgehäuse vorschreiben, kann von der amtlichen Stempelung Umgang
@@ -1623,44 +1635,28 @@ genommen werden. Vorbehalten bleiben die Vorschriften des Artikels 138. Das Zent
 Bestimmungen die Fälle fest, in denen die genannte Voraussetzung
 zutrifft und bringt sie durch zweckdienliche Aufstellung von Wegleitungen mit periodischen Nachträgen den Interessenten zur Kenntnis.
 Diese Wegleitungen werden den zur Ausfuhrabfertigung zuständigen
-Zollstellen mitgeteilt.66
-Art. 8367
+Zollstellen mitgeteilt.74
+Art. 8375
 2. Stempelung
 von Mehrmetallwaren
+
+72
+73
+74
+75
+
+24
 
 Nur diejenigen Mehrmetallwaren, welche auf den Edelmetallteilen
 eine Feingehaltsangabe und eine Verantwortlichkeitsmarke tragen,
 können amtlich gestempelt werden.
-Art. 8468
 
-III. Prüfungsverfahren
-1. Einleitung
-a. Gesuch
-
-Das Gesuch zur amtlichen Stempelung enthält ein genaues Verzeichnis
-der eingereichten Waren.
-Art. 85
-
-b. Beifügung
-der Ware
-
-65
-66
-67
-68
-
-24
-
-1 Dem Gesuch sind die zu prüfenden Waren in sauberem Zustand bei-
-
-zugeben.
-
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3113).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
 Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
+1. Mai 2007 (AS 2007 1469).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
 
@@ -1668,22 +1664,37 @@ Edelmetallkontrollverordnung
 
 941.311
 
+Art. 8476
+III. Prüfungsverfahren
+1. Einleitung
+a. Gesuch
+
+Das Gesuch zur amtlichen Stempelung enthält ein genaues Verzeichnis
+der eingereichten Waren.
+
+Art. 85
+b. Beifügung
+der Ware
+
+1 Dem Gesuch sind die zu prüfenden Waren in sauberem Zustand bei-
+
+zugeben.
 2 Umfasst die Sendung verschiedenartige Waren, so sind diese nach
 
 Arten und nach Feingehalten geordnet zur Kontrolle zu stellen.
-3 Uhrgehäuse sind geöffnet zur amtlichen Stempelung vorzulegen.69
+3 Uhrgehäuse sind geöffnet zur amtlichen Stempelung vorzulegen.77
 4 Die Waren müssen vollständig zur amtlichen Stempelung vorgewie-
 
-sen werden. Werden nur Teile einer Ware amtlich gestempelt, so
-übernimmt der Gesuchsteller mit seiner Unterschrift die Verantwortung dafür, dass die fertigen Gegenstände den gesetzlichen Vorschriften entsprechen.70
+sen werden. Werden nur Teile einer Ware amtlich gestempelt, so übernimmt der Gesuchsteller mit seiner Unterschrift die Verantwortung
+dafür, dass die fertigen Gegenstände den gesetzlichen Vorschriften
+entsprechen.78
 5 Die Waren sind möglichst in einem Fabrikationsstadium vorzuwei-
 
-sen, in dem die Risiken einer Beschädigung auf ein Minimum
-beschränkt sind. Sie müssen in der Fertigung so weit fortgeschritten
-sein, dass beim Fertigstellen die aufgedrückten Stempel sowie die
-Ware selbst keine Veränderungen erfahren können.71
-Art. 8672
-Art. 8773
+sen, in dem die Risiken einer Beschädigung auf ein Minimum beschränkt sind. Sie müssen in der Fertigung so weit fortgeschritten sein,
+dass beim Fertigstellen die aufgedrückten Stempel sowie die Ware
+selbst keine Veränderungen erfahren können.79
+Art. 8680
+Art. 8781
 2. Formelle
 Prüfung
 
@@ -1695,22 +1706,15 @@ auf dem Gesuch übereinstimmen und ob ihre Bezeichnung den Vorschriften entspric
 
 sind sie nicht richtig bezeichnet, so verweigert das Kontrollamt die
 amtliche Stempelung.
-Art. 88 – 9074
-Art. 9175
-3. Materielle
-Prüfung
+76
+77
+78
+79
+80
+81
 
-69
-70
-71
-72
-73
-74
-75
-
-1 Die Prüfung des Feingehaltes erstreckt sich auf alle Teile der Ware.
-2 Das Zentralamt legt fest, welche Probeverfahren anzuwenden sind.
-
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3113).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
@@ -1720,31 +1724,37 @@ Eingefügt durch Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
-Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
 
 25
 
 941.311
 
+Handel
+
+Art. 88–9082
+Art. 9183
+3. Materielle
+Prüfung
+
+1 Die Prüfung des Feingehaltes erstreckt sich auf alle Teile der Ware.
+
 a. Prüfung des
 Feingehalts
 
-Handel
+Art. 9284
 
-Art. 9276
-Art. 9377
+2 Das Zentralamt legt fest, welche Probeverfahren anzuwenden sind.
 
+Art. 9385
 b. Art der
 Probenahme
 
 Für die analytische Probe wird von den Waren die benötigte Materialmenge entweder durch Wegschaben oder durch Wegschneiden entnommen. Die Probe wird am gereinigten Material, ohne Oberflächenveredelung, Lote, Rückstände oder andere Substanzen, vorgenommen.
-Art. 9478
+Art. 9486
 Art. 95
 
 c. Rückgabe des
-Probematerials79
+Probematerials87
 
 1 Die Probierröllchen (cornets), die im Tiegel zurückgebliebenen Kör-
 
@@ -1753,7 +1763,7 @@ ner (boutons de retour) und alle übrigen Abfälle, die sich beim Probieren erge
 
 ser Vornahme der Proben nicht geschuldet.
 Art. 96
-d. Strichproben80 1 Gegenstände
+d. Strichproben88 1 Gegenstände
 
 mit zerbrechlichen Ornamenten, mit Juwelierarbeit,
 Email oder Dekorationen, bei denen die Entnahme einer genügenden
@@ -1763,39 +1773,41 @@ ist, können durch die Strichprobe geprüft werden.
 2 Uhrgehäuse und andere Edelmetallwaren, bei denen die Strichprobe
 
 ein zweifelhaftes Resultat ergibt, werden der analytischen Probe unterworfen.
-Art. 9781
-e. Zertifiziertes
-Material
 
-76
-77
-78
-79
-80
-81
+82
+83
+84
+85
+86
+87
+88
 
 26
 
-Mit dem Hersteller kann eine schriftliche Vereinbarung abgeschlossen
-werden über die Konformitätsbewertung von zertifiziertem Material.
-
 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
+Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
-Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113). Fassung gemäss
-Art. 21 der V vom 17. Aug. 2005 über die Gebühren für die Edelmetallkontrolle
-(SR 941.319).
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3113).
 
 Edelmetallkontrollverordnung
 
 941.311
 
+Art. 9789
+e. Zertifiziertes
+Material
+
+Mit dem Hersteller kann eine schriftliche Vereinbarung abgeschlossen
+werden über die Konformitätsbewertung von zertifiziertem Material.
 Art. 98
+
 IV. Beanstandungsverfahren
 1. Grundsatz
 
@@ -1811,7 +1823,7 @@ gegeben.
 3 Werden nur einzelne Stücke der eingesandten Waren beanstandet, so
 
 wird für den Rest die amtliche Stempelung vorgenommen.
-Art. 9982
+Art. 9990
 2. Einsendung an 1 Das
 das Zentralamt
 
@@ -1834,30 +1846,21 @@ einer Oberexpertise
 durch eine Oberexpertise an (Art. 17 Abs. 1 des Gesetzes).
 2 Die Oberexpertise wird durch die Organe des Zentralamtes oder in
 
-Ausnahmefällen durch ein anderes Kontrollamt ausgeführt.83
-Art. 10184
+Ausnahmefällen durch ein anderes Kontrollamt ausgeführt.91
+Art. 10192
 
 b. Art der Überprüfung
 
+89
+90
+91
+92
+
 1 Für die Gegenexpertise sind die Artikel 93 und 95 anwendbar.
-
-c. Ordnungsmässiger Befund
-der Ware
-
-1 Wird durch die Oberexpertise festgestellt, dass die Ware den gesetz-
-
 2 Das Zentralamt legt fest, welche Probeverfahren anzuwenden sind.
 
-Art. 102
-
-82
-83
-84
-
-lich vorgeschriebenen Feingehalt aufweist, bzw. die auf der Ware
-stehende Bezeichnung mit dem gesetzlichen Feingehalt der Ware
-übereinstimmt, so ordnet das Zentralamt die Vornahme der Stempelung an.
-
+Fassung gemäss Art. 21 der V vom 17. Aug. 2005 über die Gebühren für die
+Edelmetallkontrolle (AS 2005 4317).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
@@ -1871,10 +1874,19 @@ Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 
 Handel
 
+Art. 102
+c. Ordnungsmässiger Befund
+der Ware
+
+1 Wird durch die Oberexpertise festgestellt, dass die Ware den gesetz-
+
+lich vorgeschriebenen Feingehalt aufweist, bzw. die auf der Ware
+stehende Bezeichnung mit dem gesetzlichen Feingehalt der Ware
+übereinstimmt, so ordnet das Zentralamt die Vornahme der Stempelung an.
 2 Die Ware wird dem Kontrollamt zurückgesandt, das ohne weitere
 
 Überprüfung die Stempelung vorzunehmen hat.
-3 ...85
+3 …93
 
 Art. 103
 d. Feststellung
@@ -1905,14 +1917,27 @@ bb. Sicherungsmassnahmen
 
 1 In der Regel sind die beanstandeten Waren unbrauchbar zu machen.
 
-Werden nur einzelne Teile beanstandet, so werden nur diese
-unbrauchbar gemacht.
+Werden nur einzelne Teile beanstandet, so werden nur diese unbrauchbar gemacht.
 2 Die unbrauchbar gemachten Gegenstände werden dem Gesuchsteller
 
-zurückgegeben.86
+zurückgegeben.94
 3 Vorbehalten bleiben die Bestimmungen über die Verantwortlichkeit
 
 der Beamten und beeidigten Edelmetallprüfer für den Fall einer ungerechtfertigten Zerstörung von Waren.
+
+93
+94
+
+28
+
+Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3113).
+
+Edelmetallkontrollverordnung
+
+941.311
+
 Art. 106
 4. Vorgehen des
 Zentralamtes bei
@@ -1926,27 +1951,12 @@ tralamt eine Untersuchung vor.
 
 Artikels 47 des Gesetzes vor, so wird die Ware beschlagnahmt und
 Strafanzeige erstattet.
-
-85
-86
-
-28
-
-Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-
-Edelmetallkontrollverordnung
-
-941.311
-
 3 Ist trotz begründeter Beanstandung der Verantwortlichkeitsmarke ein
 
 Vergehen nicht anzunehmen, so verhängt das Zentralamt eine Ordnungsbusse über den Gesuchsteller und fordert diesen auf, für die
-Anbringung einer ordnungsmässigen Verantwortlichkeitsmarke
-besorgt zu sein. Zu diesem Zwecke wird die Ware dem Gesuchsteller
+Anbringung einer ordnungsmässigen Verantwortlichkeitsmarke besorgt zu sein. Zu diesem Zwecke wird die Ware dem Gesuchsteller
 ungestempelt zurückgegeben.
-Art. 10787
+Art. 10795
 5. Kosten
 
 1 Bei begründeter Beanstandung hat der Gesuchsteller die Prüfungs-
@@ -1972,7 +1982,7 @@ nach Massgabe der nachfolgenden Bestimmungen.
 
 pelzeichen Schwierigkeiten, so hat das Kontrollamt die Weisungen des
 Zentralamtes einzuholen.
-Art. 10988
+Art. 10996
 2. Stempel
 a. Art
 
@@ -1983,8 +1993,8 @@ ten sich nach Ziffer 1 des Anhanges.
 
 Ziffer 3 des Anhanges.
 
-87
-88
+95
+96
 
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
@@ -1997,15 +2007,15 @@ Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 
 Handel
 
-Art. 110–11289
+Art. 110–11297
 Art. 113
 b. Abgabe der
 amtlichen
-Punce90
+Punce98
 
 1 Die amtlichen Stempel werden durch das Zentralamt beschafft und
 
-an die Kontrollämter abgegeben. Die kantonalen Kontrollämter bezahlen den Selbstkostenpreis.91
+an die Kontrollämter abgegeben. Die kantonalen Kontrollämter bezahlen den Selbstkostenpreis.99
 2 Die
 
 zur Anfertigung der Stempel dienenden Originalstempel und
@@ -2014,7 +2024,7 @@ Matrizen werden vom Zentralamt unter Verschluss aufbewahrt.
 3 Das Zentralamt führt eine Fabrikationskontrolle und eine Kontrolle
 
 über die jedem Kontrollamt abgegebenen Stempel.
-Art. 11492
+Art. 114100
 c. Aufbewahrung 1 Die Kontrollämter bewahren die Stempel an einem sicheren Ort und
 der Stempel bei
 unter Verschluss auf.
@@ -2034,21 +2044,21 @@ Kontrollämtern
 fenheit der Stempel bei den Kontrollämtern untersuchen zu lassen.
 Hierbei ist auch die Art und Weise der Verwahrung und Benutzung
 der Stempel zu überprüfen.
-2 ...93
+2 …101
 
-Art. 11694
-Art. 11795
+Art. 116102
+Art. 117103
 3. Anbringung
 der Stempelzeichen auf den
 Gegenständen
 
-89
-90
-91
-92
-93
-94
-95
+97
+98
+99
+100
+101
+102
+103
 
 30
 
@@ -2082,7 +2092,7 @@ muss.
 3 Sind bei einem Uhrgehäuse alle Bezeichnungen auf der Innenseite
 
 angebracht, so muss wenigstens eine Feingehaltsangabe auf der Aussenseite sichtbar sein.
-Art. 117a96
+Art. 117a104
 4. Vereinbarung
 
 1 Mit dem Hersteller kann eine schriftliche Vereinbarung abgeschlos-
@@ -2090,14 +2100,14 @@ Art. 117a96
 sen werden, wonach dieser die Stempel in seinem Domizil mit eigener
 Infrastruktur selbst oder durch eigenes Personal anbringen kann.
 2 Die Stempelung erfolgt unter Aufsicht des Kontrollamtes.
-Art. 11897
+Art. 118105
 VI. Rückerstattungsverfahren
 der Ware
 
 Nach der Stempelung gibt das Kontrollamt dem Gesuchsteller die
 Ware gegen Bezahlung der Gebühren und Kosten zurück.
-Art. 119–12098
-Art. 12199
+Art. 119–120106
+Art. 121107
 
 VII. Erneuerung
 der Stempelung
@@ -2106,9 +2116,9 @@ einzelner Teile
 der gestempelten
 Ware
 
-1 Werden einzelne Teile der Ware, auf denen Stempel des Kontrollam-
+1 Werden einzelne Teile der Ware, auf denen Stempel des Kontroll-
 
-tes angebracht wurden, nachträglich ersetzt, so muss dafür um eine
+amtes angebracht wurden, nachträglich ersetzt, so muss dafür um eine
 neue Prüfung und Stempelung nachgesucht werden.
 2 Die ersetzten Stücke sind dem Kontrollamt zur Entfernung der Stem-
 
@@ -2123,17 +2133,14 @@ und Mehrmetallwaren und über das Vorgehen beim nachträglichen
 Vorweisen von Ergänzungsteilen oder fertigen Waren zur amtlichen
 Stempelung.
 
-96
-97
-98
-99
+104
 
 Eingefügt durch Art. 21 der V vom 17. Aug. 2005 über die Gebühren für die
-Edelmetallkontrolle (SR 941.319).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+Edelmetallkontrolle (AS 2005 4317).
+105 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
-Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+106 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
+107 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
 
 31
@@ -2157,51 +2164,47 @@ die ursprüngliche Stempelung vorgenommen hat.
 früher gestempelten nachgewiesen, so wird die neue Stempelung ohne
 nochmalige Prüfung der Ware vorgenommen. Fehlt dieser Nachweis,
 so ist die Ware erneut zu prüfen.
-3 Die
+3 Die Vorschriften in den Artikeln 84–120 finden entsprechende An-
 
-Vorschriften in den Artikeln 84–120 finden entsprechende
-Anwendung.
-
+wendung.
 4 Für die neue Stempelung ohne Prüfung der Ware wird keine Gebühr
 
 berechnet.
-Art. 123100
+Art. 123108
 VIII. Aufbewahrung der Unterlagen
 
 Das Kontrollamt bewahrt alle mit der amtlichen Prüfung und Stempelung zusammenhängenden Unterlagen während fünf Jahren auf. Sie
 werden mit der Kontrollnummer des betreffenden Geschäfts versehen.
-Art. 124-125101
+Art. 124-125109
 
 Sechster Abschnitt: Einfuhr, Ausfuhr und Durchfuhr
-Art. 126102
+Art. 126110
 I. Einfuhr
 1. Zulässigkeit
 
-1 Im Ausland hergestellte Edelmetallwaren, Mehrmetallwaren, Plaqu-
+1 Im Ausland hergestellte Edelmetallwaren, Mehrmetallwaren, Plaqué-
 
-éwaren und Ersatzwaren dürfen im Inland nur in Verkehr gebracht
+waren und Ersatzwaren dürfen im Inland nur in Verkehr gebracht
 werden, wenn sie den Bestimmungen des Gesetzes entsprechen.
-2 Uhrgehäuse
+2 Uhrgehäuse aus Edelmetallen sowie fertige Uhren mit solchen Ge-
 
-aus Edelmetallen sowie fertige Uhren mit solchen
-Gehäusen dürfen im Inland nicht in Verkehr gebracht werden, bevor
-sie amtlich geprüft und gestempelt worden sind.
-
+häusen dürfen im Inland nicht in Verkehr gebracht werden, bevor sie
+amtlich geprüft und gestempelt worden sind.
 3 Vorbehalten bleiben folgende Staatsverträge:
 
 a.
 
-100
+108
 
-Übereinkommen vom 15. November 1972103 betreffend die
+Übereinkommen vom 15. November 1972111 betreffend die
 Prüfung und Bezeichnung von Edelmetallgegenständen;
 
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
-101 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
-102 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+109 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
+110 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
-103 SR 0.941.31
+111 SR 0.941.31
 
 32
 
@@ -2211,27 +2214,26 @@ Edelmetallkontrollverordnung
 
 b.
 
-Abkommen vom 14. Februar 1972104 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über
+Abkommen vom 14. Februar 1972112 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über
 die gegenseitige Anerkennung der amtlichen Punzen auf Uhrgehäusen aus Edelmetall;
 
 c.
 
-Briefwechsel vom 30. Oktober 1935105 zwischen der Schweiz
+Briefwechsel vom 30. Oktober 1935113 zwischen der Schweiz
 und Spanien betreffend die Punzierung der Edelmetalle;
 
 d.
 
-Abkommen vom 2. Juni 1987106 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen
-Republik über die gegenseitige Anerkennung der amtlichen
-Stempel auf Edelmetallwaren;
+Abkommen vom 2. Juni 1987114 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die gegenseitige Anerkennung der amtlichen Stempel
+auf Edelmetallwaren;
 
 e.
 
-Abkommen vom 15. Januar 1970107 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über
+Abkommen vom 15. Januar 1970115 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über
 die gegenseitige Anerkennung der Stempel auf Edelmetallwaren.
 
-Art. 127108
-Art. 128109
+Art. 127116
+Art. 128117
 2. Ausnahmen
 
 Selbst wenn sie nicht den Bestimmungen des Gesetzes entsprechen,
@@ -2253,7 +2255,7 @@ d.
 Geschenke, Andenken, usw., von Privaten an Private adressiert
 oder im Auftrag von Privaten versandt;
 
-e.110 im Reiseverkehr eingeführte Waren, ausschliesslich für den
+e.118 im Reiseverkehr eingeführte Waren, ausschliesslich für den
 persönlichen Bedarf des Einführenden oder für Geschenkzwecke bestimmt;
 f.
 
@@ -2263,12 +2265,12 @@ g.
 
 Treuegeschenke von Firmen an ihre Mitarbeiter.
 
-104
-105
-106
-107
-108
-109
+112
+113
+114
+115
+116
+117
 
 SR 0.941.316.3
 SR 0.941.333.2
@@ -2277,8 +2279,8 @@ SR 0.941.345.4
 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
-110 Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+118 Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
 
 33
 
@@ -2286,13 +2288,13 @@ Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 
 Handel
 
-Art. 129111
+Art. 129119
 3. Verfahren
 a. Abfertigungsstellen
 
 Die Oberzolldirektion bestimmt, über welche Zollstellen die dem
 Gesetz unterstellten Waren eingeführt werden dürfen.
-Art. 130112
+Art. 130120
 
 b. Einfuhrdeklaration
 
@@ -2303,7 +2305,7 @@ riert und dem zuständigen Kontrollamt gemeldet werden.
 
 und Uhren, die der amtlichen Stempelung bedürfen,
 müssen dem zuständigen Kontrollamt, begleitet von einem Stempelungsgesuch, vorgelegt werden.
-Art. 131113
+Art. 131121
 
 c. Abfertigung
 
@@ -2321,22 +2323,21 @@ angefallenen Kosten zurückgewiesen.
 4 Die den Vorschriften entsprechenden Waren werden unverzüglich
 
 und kostenlos zur Weiterleitung an den Empfänger freigegeben.
-Art. 132-133114
-Art. 134115
+Art. 132-133122
+Art. 134123
 4. Vorübergehende Einfuhr
 
-111
-112
-113
-114
-115
+119
+120
+121
+122
+123
 
 34
 
 Vorübergehend eingeführte Warenmuster im Sinne von Artikel 20
 Absatz 5 des Gesetzes müssen den gesetzlichen Vorschriften nicht
-entsprechen. Um die Wiederausfuhr oder die Inordnungstellung
-sicherzustellen, kann die Hinterlegung einer Garantie verlangt werden.
+entsprechen. Um die Wiederausfuhr oder die Inordnungstellung sicherzustellen, kann die Hinterlegung einer Garantie verlangt werden.
 
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
@@ -2352,7 +2353,7 @@ Edelmetallkontrollverordnung
 
 941.311
 
-Art. 135116
+Art. 135124
 II. Ausfuhr
 1. Bezeichnung
 der Ware
@@ -2366,19 +2367,19 @@ wenn ihre Zusammensetzung diesen Bezeichnungen tatsächlich entspricht.
 Bestimmungslandes entsprechen (Art. 21 Abs. 3 des Gesetzes), wird
 der amtliche Stempel (Garantiestempel) nach Ziffer 1 des Anhanges
 verwendet.
-Art. 136117
+Art. 136125
 2. Verfahren
 a. Zollstellen
 
 Die Oberzolldirektion bestimmt, über welche Zollstellen die dem
 Gesetz unterstellten Waren ausgeführt werden dürfen.
-Art. 137118
+Art. 137126
 
 b. Ausfuhrdeklaration
 
 Die dem Gesetz unterstellten Waren müssen bei der Ausfuhr deklariert
 und dem zuständigen Kontrollamt gemeldet werden.
-Art. 138119
+Art. 138127
 
 c. Ausfuhr
 ungestempelter
@@ -2391,14 +2392,14 @@ Freipass abzufertigen.
 2 Um die Wiedereinfuhr sicherzustellen, kann die Hinterlegung einer
 
 Garantie verlangt werden.
-Art. 139120
+Art. 139128
 c. Abfertigung
 
-116
-117
-118
-119
-120
+124
+125
+126
+127
+128
 
 Für die Ausfuhrkontrolle der dem Gesetz unterstellten Waren gilt
 Artikel 131.
@@ -2406,7 +2407,7 @@ Artikel 131.
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
 Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
@@ -2427,7 +2428,7 @@ Bestimmungen
 betreffend die
 Einfuhr
 
-1 ...121
+1 …129
 2 Aus dem Ausland eingeführte Waren, die nicht in den freien schwei-
 
 zerischen Verkehr gelangen und unter Zollüberwachung geblieben
@@ -2435,7 +2436,7 @@ sind, jedoch mit schweizerischen Transportpapieren nicht veranlagt
 nach dem Ausland weitergesandt werden sollen, dürfen zur Ausfuhr
 nur freigegeben werden, sofern die für eine Einfuhr in die Schweiz
 geltenden Voraussetzungen (Art. 126–128) erfüllt sind (Art. 22 Abs. 2
-des Gesetzes).122
+des Gesetzes).130
 3 Für
 
 die Feststellung ihres Vorhandenseins ist das in den Artikeln 129–132 vorgesehene Verfahren entsprechend anzuwenden.
@@ -2448,494 +2449,49 @@ von Lagerwaren
 
 oder ein Zollfreilager eingelagert, so kann während der Einlagerung
 die Anbringung der für eine Ausfuhr erforderlichen Feingehaltsbezeichnungen, Verantwortlichkeitsmarken und Vermerke gemäss den
-Artikeln 6–9 des Gesetzes vorgenommen bzw. eine amtliche Überprüfung und Stempelung veranlasst werden.123
+Artikeln 6–9 des Gesetzes vorgenommen bzw. eine amtliche Überprüfung und Stempelung veranlasst werden.131
 2 Die
 
-Vorschriften in den Artikeln 129–132 sind entsprechend
-anwendbar.
+Vorschriften in den Artikeln 129–132 sind entsprechend anwendbar.
 
-Siebenter Abschnitt:
-Handel mit Schmelzgut und mit Schmelzprodukten
-Art. 142124
-I. Bewilligungspflichtiger
-Handel
-1. Begriffe
+Siebenter Abschnitt: …
+Art. 142–144132
+Art. 144a und 144b133
+Art. 145 und 146134
 
-1 Gewerbsmässigkeit im Sinne von Artikel 24 des Gesetzes liegt vor
-
-beim fortgesetzten Ankauf und Wiederverkauf von Schmelzgut und
-Schmelzprodukten. Dabei ist unerheblich, ob diese Betätigung die
-einzige oder hauptsächlichste Beschäftigung oder Erwerbsquelle des
-Ausübenden darstellt.
-2 Die Vermittlung, der Tausch und das Affinieren für Dritte sind dem
-
-Ankauf und Wiederverkauf im Sinne von Artikel 24 des Gesetzes
-gleichgestellt.
-
-121
-122
-
-Aufgehoben durch Ziff. I der V vom 17. Febr. 1993 (AS 1993 984).
-Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-123 Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-124 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-
-36
-
-Edelmetallkontrollverordnung
-
-941.311
-
-Art. 143125
-2. Ausnahmen
-
-1 Eine Handelsbewilligung ist nicht erforderlich:
-
-a.
-
-für den Ankauf von Arbeitsbarren oder von zur technischen
-Verarbeitung vorgearbeitetem Metall (Halbfabrikate) aus Edelmetall oder Edelmetalllegierungen in einem gesetzlichen
-Feingehalt durch einen diese Ware verarbeitenden Handwerker
-oder Fabrikanten;
-
-b.
-
-für den Verkauf der aus dieser Verarbeitung stammenden
-Abfälle.
-
-2 Für den Ankauf gebrauchter Edelmetallwaren, die von Privatperso-
-
-nen stammen, die damit keinen Handel treiben, ist ebenfalls keine
-Handelsbewilligung nötig. Vorbehalten bleiben kantonale Bestimmungen hinsichtlich des Handels mit gebrauchten Gegenständen.
-Art. 144126
-3. Definitionen
-a. Abfälle
-
-Als Abfälle aus der Bearbeitung von Edelmetallen oder ihrer Legierungen im Sinne von Artikel 1 Absatz 3 Buchstabe b des Gesetzes
-gelten:
-a.
-
-Feilspäne, Drehspäne, Abschnitte, Polier-, Versilberungs-,
-Vergoldungs-, Verplatinierungs- und Verpalladierungsabfälle,
-Aschen, Kehricht, ausser Gebrauch gesetzte unbearbeitete und
-vorgearbeitete Stücke, Abfälle von Barren, von Platten, von
-Draht, Rondellen usw., Abfälle aus der Plaquéfabrikation;
-
-b.
-
-die aus der Zahntechnik herrührenden Edelmetallabfälle;
-
-c.
-
-Edelmetallabfälle und -rückstände aus allen anderen Industrien
-und Gewerben.
-
-Art. 144a127
-b. Bankedelmetalle
-
-1 Als Bankedelmetalle im Sinne von Artikel 24 Absatz 2 des Gesetzes
-
-gelten:
-a.
-
-Barren und Granalien aus Gold im Minimalfeingehalt von
-995 Tausendsteln;
-
-b.
-
-Barren und Granalien aus Silber im Minimalfeingehalt von
-999 Tausendsteln;
-
-c.
-
-Barren und Schwämme aus Platin und Palladium im Minimalfeingehalt von 999,5 Tausendsteln.
-
-125
-
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-126 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-127 Eingefügt durch Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-
-37
-
-941.311
-
-Handel
-
-2 Die Barren müssen hinsichtlich Form, Grösse, Gewicht und Bezeich-
-
-nungen den Gepflogenheiten des internationalen Edelmetallmarktes
-entsprechen. Sie müssen mindestens eine Feingehaltsangabe und das
-Stempelzeichen eines anerkannten Prüfers-Schmelzers tragen.
-3 Für Gold- und Silbergranalien und Platin- und Palladiumschwämme
-
-ist eine Verpackung erforderlich, die von einem anerkannten PrüferSchmelzer verplombt ist.
-4 Das
-
-Zentralamt veröffentlicht die Liste der anerkannten PrüferSchmelzer.
-Art. 144b128
-
-c. Halbfabrikate
-
-Halbfabrikate sind zur Warenherstellung bestimmte Produkte wie
-Platten, Drähte, Rohre, Profile und vorgearbeitete Stücke in einem
-gesetzlichen Feingehalt.
-Art. 145129
-
-II. Handelsbewilligung
-1. Antrag
-
-Die Handelsbewilligung ist schriftlich beim Zentralamt zu beantragen.
-Art. 146130
-
-2. persönliche
-Voraussetzung
-
-Der gute Leumund nach Artikel 25 Absätze 2 und 3 des Gesetzes ist
-durch einen Auszug aus dem Schweizerischen Zentralstrafregister zu
-belegen.
-Art. 147131
-Art. 148132
-
-3. Belege
-
-128
 129
 130
 131
 132
-
-38
-
-1 Einzelpersonen fügen ihrem Gesuch bei:
-
-a.
-
-eine Wohnsitzbescheinigung, ausgestellt durch die kommunale
-Behörde;
-
-b.
-
-einen Auszug aus dem Schweizerischen Zentralstrafregister;
-
-c.
-
-einen Auszug der Eintragung im Schweizerischen Handelsregister.
-
-Eingefügt durch Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-
-Edelmetallkontrollverordnung
-
-941.311
-
-2 Handelsgesellschaften und Genossenschaften sowie die schweizeri-
-
-schen Zweigniederlassungen ausländischer Gesellschaften fügen ihrem
-Gesuch bei:
-a.
-
-einen Auszug der Eintragung im Schweizerischen Handelsregister;
-
-b.
-
-einen Auszug aus dem Schweizerischen Zentralstrafregister für
-die leitenden Personen und die Personen, welche die Geschäfte
-mit dem Schmelzgut und den Schmelzprodukten besorgen.
-
-3 In begründeten Fällen kann das Zentralamt den Gesuchsteller von der
-
-Pflicht der Vorweisung eines Auszugs aus dem Schweizerischen
-Zentralstrafregister befreien.
-Art. 149133
-4. Entscheidung
-über das Gesuch
-
-1 Das Zentralamt vergewissert sich, dass die Voraussetzungen für die
-
-Ausstellung einer Handelsbewilligung erfüllt sind. Es kann Kontrollämter mit entsprechenden Erhebungen beauftragen.
-2 Sind die Voraussetzungen erfüllt, so stellt das Zentralamt die Han-
-
-delsbewilligung aus.
-Art. 150134
-5. Erneuerung
-der Bewilligung
-
-Für die Erneuerung der Bewilligung kann das Zentralamt dieselben
-Nachweise und Belege verlangen wie für die Erteilung.
-Art. 151
-
-6. Entzug der
-Bewilligung135
-
-1 Fällt eine der in Artikel 25 des Gesetzes genannten Voraussetzungen
-
-für die Erteilung einer Handelsbewilligung dahin oder hat der Inhaber
-die ihm nach den Artikeln 154–160 obliegenden Verpflichtungen wiederholt verletzt, so entzieht ihm das Zentralamt die Handelsbewilligung.136
-2 Die Kontrollämter sind verpflichtet, derartige Tatsachen unverzüg-
-
-lich dem Zentralamt mitzuteilen, unter Beilegung allfälliger Beweismittel (Urkunden, Angaben von Zeugen u. dgl.).
-3 Das Zentralamt gibt dem Inhaber der Bewilligung von den Entzie-
-
-hungsgründen schriftlich Kenntnis und setzt ihm eine angemessene
-Frist zur Einreichung einer schriftlichen Vernehmlassung.
 133
+134
 
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-134 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-135 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-136 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
+36
 
-39
-
-941.311
-
-Handel
-
-4 Nach
-
-deren Eingang ordnet es die erforderlichen Untersuchungsmassnahmen an und trifft hierauf seinen Entscheid, den es dem Inhaber der Bewilligung schriftlich mitteilt.
-Art. 152
-
-7. Gemeinsame
-Bestimmungen
-a. Publikation137
-
-1 Die
-
-Erteilung und der Entzug einer Handelsbewilligung sind im
-Schweizerischen Handelsamtsblatt bekanntzugeben (Art. 26 Abs. 3
-des Gesetzes).
-
-2 Die Bekanntmachung hat die Person des Bewilligungsinhabers sowie
-
-bei Handelsgesellschaften und Genossenschaften die leitenden Organe
-und die Geschäftslokalitäten genau anzugeben.
-Art. 153138
-Art. 154
-III. Ausübung
-der Bewilligung
-1. Allgemeine
-Verpflichtungen
-
-1 Der Inhaber einer Handelsbewilligung hat bei der Ausübung seiner
-
-geschäftlichen Tätigkeit die Vorschriften des Gesetzes, die zugehörigen Ausführungsbestimmungen sowie die speziellen Weisungen des
-Zentralamtes strengstens zu befolgen und alles zu vermeiden, was
-einer Widerhandlung durch dritte Personen Vorschub leisten könnte.
-2 Er ist verpflichtet, auf Firmenschildern und Briefköpfen sowie in
-
-Zeitungsinseraten auf die Tatsache der erhaltenen Handelsbewilligung
-hinzuweisen. Dagegen dürfen Inserate und Reklamen für den Ankauf
-von Schmelzgut und Schmelzprodukten nicht in einer Weise abgefasst
-werden, dass dadurch der Anschein erweckt werden könnte, es handle
-sich um den Ankauf im Namen oder Auftrag des Bundes oder einer
-Behörde.
-Art. 155
-2. Annahme
-von Schmelzgut
-und Schmelzprodukten
-a. Allgemeine
-Vorschriften
-
-137
-
-1 Der Inhaber einer Handelsbewilligung darf Schmelzgut und Schmelz-
-
-produkte nur von solchen Personen entgegennehmen, die sich über
-deren rechtmässigen Erwerb ausweisen können.
-2 Es
-
-muss die Identität des Kunden anhand eines beweiskräftigen
-Dokumentes wie Pass oder Identitätskarte überprüfen.139
-
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-138 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
-139 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-
-40
+Aufgehoben durch Ziff. I der V vom 17. Febr. 1993 (AS 1993 984).
+Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010
+(AS 2010 2219).
+Eingefügt durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113). Aufgehoben durch
+Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2219).
+Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010
+(AS 2010 2219).
 
 Edelmetallkontrollverordnung
 
 941.311
 
-3 Bestehen über die Herkunft der Ware Zweifel oder stammen die
-
-Angebote von Unbekannten, so ist der Inhaber der Handelsbewilligung
-verpflichtet, die Herkunft des Schmelzgutes und der Schmelzprodukte
-besonders sorgfältig abzuklären.140
-4 Hinsichtlich der Verpflichtung des Inhabers einer Handelsbewilli-
-
-gung, von ihm wahrgenommene Widerhandlungen gegen kantonale
-Strafgesetze zur Anzeige zu bringen, machen die kantonalrechtlichen
-Vorschriften Regel. Wahrgenommene Widerhandlungen gegen bundesrechtliche Bestimmungen sind dem Zentralamt oder dem zuständigen Kontrollamt oder der nächstgelegenen Zollstelle anzuzeigen.141
-5 Liegt der Verdacht vor, dass die angebotenen Waren auf unrecht-
-
-mässige Weise erworben wurden, so sind unverzüglich die zuständigen Polizeibehörden zu benachrichtigen und deren Weisungen einzuholen.
-Art. 156142
-b. Organisatorische Massnahmen
-
-1 Der Inhaber der Bewilligung trifft in seinem Betrieb die erforderli-
-
-chen organisatorischen Massnahmen, um den Handel mit Schmelzgut
-und Schmelzprodukten unrechtmässiger Herkunft zu verhindern. Er
-wacht darüber, dass Kontrollen durchgeführt werden, und sorgt für
-eine angemessene interne Überwachung und eine zweckmässige
-Ausbildung des Personals.
-2 Besteht in Anwendung von Artikel 155 Absatz 3 die Pflicht, die
-
-Herkunft der Ware näher abzuklären, so ist die Ware durch den Bewilligungsinhaber bis zur Klärung des Falles in unverändertem Zustand
-aufzubewahren.
-3 Die
-
-Dokumente über den Geschäftsverkehr mit Schmelzgut und
-Schmelzprodukten müssen während zehn Jahren aufbewahrt werden.
-Art. 157
-
-c. Erwerb von
-Schmelzprodukten
-
-1 Schmelzprodukte dürfen nur erworben werden, wenn sie das Kenn-
-
-zeichen eines Kontrollamtes, eines beeidigten Handelsprüfers, des
-Inhabers einer Schmelzbewilligung oder einer individuellen Schmelzbewilligung tragen.143
-2 Für ausländische Barren und Schmelzprodukte genügt der Nachweis
-
-der ausländischen Herkunft.
-140
-
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-141 Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-142 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-143 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-
-41
-
-941.311
-
-Handel
-
-3 Solche Barren und Schmelzprodukte müssen vor der Wiederveräus-
-
-serung in der Schweiz mit dem Stempelzeichen eines Kontrollamtes
-oder eines Handelsprüfers versehen werden.
-Art. 158144
-d. Wiederveräusserung von
-Schmelzgut
-
-Im Inland darf Schmelzgut von Inhabern einer Handelsbewilligung nur
-an andere Inhaber einer Handelsbewilligung weiterveräussert werden.
-Art. 159
-
-e. Verbotener
-Hausierhandel
-
-1 Als verbotener Hausierhandel im Sinne des Artikels 28 des Gesetzes
-
-gilt jede Aufsuchung von Privatpersonen zum Zweck der Stellung
-eines Kaufs- oder Verkaufsangebotes für Schmelzgut oder Schmelzprodukte. Solche Angebote dürfen auch nicht durch den Inhaber eines
-kantonalen Hausierpatentes gemacht werden, welcher daneben andere
-Waren feilbietet oder aufkauft.
-2 Den Inhabern von Handelsbewilligungen ist jedoch gestattet, zum
-
-Erwerb von Schmelzgut solche gewerbliche Betriebe aufzusuchen, in
-denen regelmässig Edelmetallabfälle entstehen. Ein kantonales Hausierpatent ist hiefür nicht notwendig.
-Art. 160145
-IV. Buchführung
-
-1 Der Inhaber einer Handelsbewilligung muss über seine Ankäufe von
-
-Schmelzgut und Schmelzprodukten Buch führen.
-2 Die Buchführung muss mindestens folgende Angaben enthalten:
-
-a.
-
-Name und Adresse des Kunden;
-
-b.
-
-die in Artikel 155 Absatz 2 vorgeschriebenen Identifikationsnachweise;
-
-c.
-
-das Datum der Warenannahme;
-
-d.
-
-die genaue Beschreibung der Ware, allenfalls deren Zusammensetzung, sowie für Schmelzprodukte deren Bezeichnung;
-
-e.
-
-das Gewicht bei der Warenannahme;
-
-f.
-
-gegebenenfalls das Gewicht nach der Schmelzung oder einer
-anderen Behandlung;
-
-g.
-
-Erledigung des Geschäftes.
-
-3 Die Bestimmungen von Artikel 33 sind ebenfalls für Handelsprüfer
-
-anwendbar, die Inhaber der Handelsbewilligung sind.
-144
-
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-145 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-
-42
-
-Edelmetallkontrollverordnung
-
-941.311
-
-4 Die Verpflichtung zur kaufmännischen Buchführung nach den Vor-
-
-schriften des Obligationenrechts146 wird durch die vorstehenden
-Bestimmungen nicht berührt.
-Art. 161147
-V. Aufsicht
-
-1 Das Zentralamt führt ein Register der Inhaber von Handelsbewilli-
-
-gungen und veröffentlicht dessen Inhalt periodisch.
-2 Das Zentralamt überwacht die Betriebe der Inhaber von Handels-
-
-bewilligungen. Es kann diese Aufgabe Kontrollämtern übertragen.
-3 Den Kontrollorganen ist Einsicht in die Geschäftsdokumente, die
-
-Handelsbuchhaltung und die Warenlager zu gewähren.
-Art. 162–163148
+Art. 147135
+Art. 148–152136
+Art. 153137
+Art. 154–161138
+Art. 162–163139
 
 Achter Abschnitt: Herstellung von Schmelzprodukten
-Art. 164149
+Art. 164140
 I. Umschreibung
 der Gewerbsmässigkeit
 
@@ -2945,85 +2501,301 @@ Zweck des Wiederverkaufs oder im Auftrag Dritter gegen Entgelt.
 2 Nicht gewerbsmässig ist die Herstellung zum Zweck der Verwen-
 
 dung im eigenen Betrieb.
-Art. 165150
+Art. 165141
 II. Schmelzbewilligung
-1. Erteilung und
-Belege
+1. Antrag
 
-1 Die Schmelzbewilligung ist schriftlich beim Zentralamt zu beantra-
+Die Schmelzbewilligung ist schriftlich beim Zentralamt zu beantragen.
 
-gen.
-2 Dem
+Art. 165a142
+2. Persönliche
+Voraussetzung
 
-Gesuch um Schmelzbewilligung sind die Dokumente nach
-Artikel 148 beizufügen. Zusätzlich hat der Antragsteller dem Zentralamt eine Bestätigung der zuständigen kommunalen oder kantonalen
-Behörden vorzulegen, aus der hervorgeht, dass die der Edelmetallschmelzung dienenden Einrichtungen und Lokalitäten den Umweltund Brandschutzauflagen entsprechen.
+Der gute Leumund nach Artikel 25 Absätze 2 und 3 des Gesetzes ist
+durch einen Auszug aus dem Schweizerischen Strafregister zu belegen.
+Art. 165b143
 
-3 Für die Erteilung gelten die Artikel 146, 149 und 152.
+3. Belege
 
-146
-147
+1 Einzelpersonen fügen ihrem Gesuch bei:
 
-SR 220
+a.
+135
+136
+137
+138
+139
+140
+141
+142
+143
+
+eine Wohnsitzbescheinigung, ausgestellt durch die kommunale
+Behörde;
+
+Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
+Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010
+(AS 2010 2219).
+Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
+Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010
+(AS 2010 2219).
+Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
-148 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
-149 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-150 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
 
-43
+37
 
 941.311
 
 Handel
 
-Art. 166151
-2. Erneuerung
-und Entzug
+b.
 
-Für Erneuerung und Entzug der Schmelzbewilligung gelten die Artikel
-150–152.
-Art. 167152
+einen Auszug der Eintragung im Schweizerischen Handelsregister;
 
-3. Verhältnis der
-Schmelzbewilligung zur
-Handelsbewilligung
+c.
 
-1 Erwirbt
+einen Auszug aus dem Schweizerischen Strafregister; und
 
-der Inhaber einer Schmelzbewilligung gewerbsmässig
-Schmelzgut, so hat er neben der Schmelzbewilligung auch eine Handelsbewilligung zu erwerben.
+d.
 
-2 Der Entzug der einen Bewilligung hat stets auch den Entzug der
+eine Bestätigung der zuständigen kommunalen oder kantonalen Behörden, aus der hervorgeht, dass die der Edelmetallschmelzung dienenden Einrichtungen und Lokalitäten den
+Umwelt- und Brandschutzauflagen entsprechen.
 
-andern zur Folge.
-Art. 168
-4. Pflichten des
-Bewilligungsinhabers
+2 Handelsgesellschaften
 
-1 Sofern der Inhaber der Schmelzbewilligung zugleich eine Handels-
+und Genossenschaften sowie die schweizerischen Zweigniederlassungen ausländischer Gesellschaften fügen
+ihrem Gesuch bei:
+a.
 
-bewilligung besitzt, hat er die in den Artikeln 154–159 vorgesehenen
-Verpflichtungen zu erfüllen.
-2 Nimmt er gestützt auf seine Schmelzbewilligung lediglich Schmel-
+einen Auszug der Eintragung im Schweizerischen Handelsregister;
 
-zungen für Rechnung Dritter vor, so hat er sich vor Ausführung des
-Auftrages den rechtmässigen Erwerb des Schmelzgutes durch den
-Auftraggeber nachweisen zu lassen. Die Artikel 155 und 156 sind entsprechend anwendbar.
-3 Der
+b.
 
-Inhaber der Schmelzbewilligung ist zur Buchführung nach
-Massgabe des Artikels 160 verpflichtet.
-Art. 168a153
+einen Auszug aus dem Schweizerischen Strafregister für die
+leitenden Personen und die Personen, welche die Geschäfte mit
+dem Schmelzgut und den Schmelzprodukten besorgen; und
 
-4a. Aufsicht
+c.
 
-Die Vorschriften in Artikel 161 sind entsprechend anwendbar.
-Art. 169154
+eine Bestätigung der zuständigen kommunalen oder kantonalen Behörden, aus der hervorgeht, dass die der Edelmetallschmelzung dienenden Einrichtungen und Lokalitäten den
+Umwelt- und Brandschutzauflagen entsprechen.
 
-5. Schmelzerzeichen
+Art. 165c144
+4. Entscheidung
+über das Gesuch
+
+1 Das Zentralamt vergewissert sich, dass die Voraussetzungen für die
+
+Ausstellung einer Schmelzbewilligung erfüllt sind. Es kann Kontrollämter mit entsprechenden Erhebungen beauftragen.
+2 Sind
+
+die Voraussetzungen erfüllt, so stellt das Zentralamt die
+Schmelzbewilligung aus.
+Art. 166145
+
+5. Erneuerung
+der Bewilligung
+
+Für die Erneuerung der Bewilligung kann das Zentralamt dieselben
+Nachweise und Belege verlangen wie für die Erteilung.
+Art. 166a146
+
+6. Entzug der
+Bewilligung
+
+144
+145
+146
+
+38
+
+1 Fällt eine der in Artikel 25 des Gesetzes genannten Voraussetzungen
+
+für die Erteilung einer Schmelzbewilligung dahin oder hat der Inhaber
+die ihm nach den Artikeln 168–168c obliegenden Verpflichtungen
+wiederholt verletzt, so entzieht ihm das Zentralamt die Schmelzbewilligung.
+
+Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+
+Edelmetallkontrollverordnung
+
+941.311
+
+2 Die Kontrollämter sind verpflichtet, derartige Tatsachen unverzüg-
+
+lich dem Zentralamt mitzuteilen, unter Beilegung allfälliger Beweismittel wie Urkunden und Angaben von Zeugen.
+3 Das Zentralamt gibt dem Inhaber der Bewilligung von den Entzie-
+
+hungsgründen schriftlich Kenntnis und setzt ihm eine angemessene
+Frist zur Einreichung einer schriftlichen Vernehmlassung.
+4 Nach dem Eingang der Vernehmlassung ordnet es die erforderlichen
+
+Untersuchungsmassnahmen an und trifft hierauf seinen Entscheid. Es
+teilt dem Inhaber der Bewilligung den Entscheid schriftlich mit.
+Art. 166b147
+7. Publikation
+
+Bei der Bekanntmachung der Erteilung und des Entzugs einer
+Schmelzbewilligung im Schweizerischen Handelsamtsblatt müssen die
+Person des Bewilligungsinhabers sowie bei Handelsgesellschaften und
+Genossenschaften die leitenden Organe und die Geschäftslokalitäten
+genau angegeben werden.
+Art. 167148
+Art. 168149
+
+IV. Ausübung
+der Bewilligung
+1. Allgemeine
+Pflichten
+
+1 Der Inhaber einer Schmelzbewilligung hat bei der Ausübung seiner
+
+geschäftlichen Tätigkeit die Vorschriften des Gesetzes, die zugehörigen Ausführungsbestimmungen sowie die speziellen Weisungen des
+Zentralamtes strengstens zu befolgen und alles zu vermeiden, was
+einer Widerhandlung durch Dritte Vorschub leisten könnte.
+2 Er ist verpflichtet, auf Firmenschildern, Briefköpfen, in Zeitungs-
+
+inseraten sowie auf dem Internet auf die Tatsache der erhaltenen
+Schmelzbewilligung hinzuweisen.
+Art. 168a150
+2. Annahme von
+Schmelzgut
+
+1 Der
+
+Inhaber einer Schmelzbewilligung darf Schmelzgut nur von
+Personen entgegennehmen, die sich über deren rechtmässigen Erwerb
+ausweisen können.
+
+2 Es
+
+muss die Identität des Kunden anhand eines beweiskräftigen
+Dokumentes wie Pass oder Identitätskarte überprüfen.
+
+147
+148
+
+Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010
+(AS 2010 2219).
+149 Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+150 Eingefügt durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113). Fassung gemäss
+Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+
+39
+
+941.311
+
+Handel
+
+3 Bestehen über die Herkunft der Ware Zweifel oder stammen die
+
+Angebote von Unbekannten, so ist der Inhaber der Schmelzbewilligung verpflichtet, die Herkunft des Schmelzgutes besonders sorgfältig
+abzuklären.
+4 Hinsichtlich der Verpflichtung des Inhabers einer Schmelzbewilli-
+
+gung, von ihm wahrgenommene Widerhandlungen gegen kantonale
+Strafgesetze zur Anzeige zu bringen, gelten die kantonalen Vorschriften. Wahrgenommene Widerhandlungen gegen bundesrechtliche
+Bestimmungen sind dem Zentralamt, dem zuständigen Kontrollamt
+oder der nächstgelegenen Zollstelle anzuzeigen. Im Übrigen finden die
+Bestimmungen des Geldwäschereigesetzes vom 10. Oktober 1997151
+Anwendung.
+5 Liegt der Verdacht vor, dass die angebotenen Waren auf unrechtmäs-
+
+sige Weise erworben wurden, so sind unverzüglich die zuständigen
+Polizeibehörden zu benachrichtigen und deren Weisungen einzuholen.
+Art. 168b152
+3. Organisatorische Massnahmen
+
+1 Der Inhaber der Bewilligung trifft in seinem Betrieb die erforder-
+
+lichen organisatorischen Massnahmen, um das Schmelzen von
+Schmelzgut unrechtmässiger Herkunft zu verhindern. Er wacht darüber, dass Kontrollen durchgeführt werden, und sorgt für eine angemessene interne Überwachung und eine zweckmässige Ausbildung des
+Personals.
+2 Besteht in Anwendung von Artikel 168a Absatz 3 die Pflicht, die
+Herkunft der Ware näher abzuklären, so ist die Ware durch den Bewilligungsinhaber bis zur Klärung des Falles in unverändertem Zustand
+aufzubewahren.
+3 Die
+
+Dokumente über den Geschäftsverkehr mit Schmelzgut und
+Schmelzprodukten müssen während zehn Jahren aufbewahrt werden.
+Art. 168c153
+
+V. Buchführung
+
+1 Der Inhaber einer Schmelzbewilligung muss über seine Ankäufe von
+
+Schmelzgut und Schmelzprodukten Buch führen.
+2 Die Buchführung muss mindestens folgende Angaben enthalten:
+
+151
+152
+153
+
+40
+
+a.
+
+Name und Adresse des Kunden;
+
+b.
+
+die in Artikel 168a Absatz 2 vorgeschriebenen Identifikationsnachweise;
+
+c.
+
+das Datum der Warenannahme;
+
+SR 955.0
+Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+
+Edelmetallkontrollverordnung
+
+d.
+
+941.311
+
+die genaue Beschreibung der Ware, allenfalls deren Zusammensetzung, sowie für Schmelzprodukte deren Bezeichnung;
+
+e.
+
+das Gewicht bei der Warenannahme;
+
+f.
+
+das Gewicht nach der Schmelzung;
+
+g.
+
+die Erledigung des Geschäftes.
+
+3 Die Bestimmungen von Artikel 33 sind ebenfalls für Handelsprüfer
+
+anwendbar, die Inhaber der Schmelzbewilligung sind.
+4 Die Verpflichtung zur kaufmännischen Buchführung nach den Vor-
+
+schriften des Obligationenrechts154 wird durch die vorstehenden Bestimmungen nicht berührt.
+Art. 168d155
+VI. Aufsicht
+
+1 Das Zentralamt führt ein Register der Inhaber von Schmelzbewilli-
+
+gungen und veröffentlicht dessen Inhalt periodisch.
+2 Das Zentralamt überwacht die Betriebe der Inhaber von Schmelz-
+
+bewilligungen. Es kann diese Aufgabe Kontrollämtern übertragen.
+3 Den Kontrollorganen ist Einsicht in die Geschäftsdokumente, die
+
+Handelsbuchhaltung und die Warenlager zu gewähren.
+Art. 169156
+VII. Schmelzerzeichen157
 
 1 Das Schmelzerzeichen besteht aus dem umrahmten ausgeschriebenen
 
@@ -3035,32 +2807,31 @@ kann er ein kombiniertes Prüfer-Schmelzerzeichen beantragen.
 Vorschriften für die Hinterlegung einer Verantwortlichkeitsmarke
 nach dem 4. Abschnitt. Das Schmelzerzeichen ist gleich lang gültig
 wie die Schmelzbewilligung.
-151
+3 Das Registrierungsgesuch für ein Schmelzerzeichen ist gleichzeitig
 
+mit dem Gesuch für die Schmelzbewilligung einzureichen. Der Gesuchsteller kann die Registrierung mehrerer Schmelzerzeichen beantragen.
+Art. 170158
+
+154
+155
+156
+
+SR 220
+Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3113).
-152 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-153 Eingefügt durch Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-154 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
+157 Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+158 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
 
-44
-
-Edelmetallkontrollverordnung
+41
 
 941.311
 
-3 Das Registrierungsgesuch für ein Schmelzerzeichen ist gleichzeitig
+Handel
 
-mit dem Gesuch für die Schmelzbewilligung einzureichen. Der
-Gesuchsteller kann die Registrierung mehrerer Schmelzerzeichen
-beantragen.
-Art. 170155
-Art. 171156
-6. Individuelle
-Schmelzbewilligung
+Art. 171159
+VIII. Individuelle Schmelzbewilligung
+1. Bewilligung160
 
 1 Hersteller, welche ihre Fabrikationsabfälle für den Verkauf selber
 
@@ -3070,9 +2841,9 @@ sein. Sie dürfen keine Schmelzungen für Dritte ausführen.
 
 Inhabern einer individuellen Schmelzbewilligung stammen, müssen
 mit dem individuellen Schmelzerzeichen gestempelt sein.
-Art. 172157
-7. Individuelles
-Schmelzerzeichen
+Art. 172161
+2. Individuelles
+Schmelzerzeichen162
 
 1 Das individuelle Schmelzerzeichen darf das Wort «Schmelzer» nicht
 
@@ -3090,47 +2861,53 @@ sinngemäss die Vorschriften für die Hinterlegung einer Verantwortlichkeitsmark
 
 ber einer Verantwortlichkeitsmarke ist seine Gültigkeit auf die Gültigkeitsdauer der entsprechenden Verantwortlichkeitsmarke beschränkt.
 Art. 173
-III. Feingehaltsbestimmung
-von Schmelzprodukten
+IX. Feingehaltsbestimmung
+von Schmelzprodukten163
 1. Erfordernis
 
 1 Schmelzprodukte, die zur Weiterveräusserung bestimmt sind, müssen
 
 auf ihren Feingehalt geprüft sein und als Beweis hiefür den Stempel
 eines Kontrollamtes (Ziffer 4 des Anhanges) oder eines beeidigten
-Handelsprüfers tragen.158
-
-155
-156
-
-Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-157 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-158 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-
-45
-
-941.311
-
-Handel
-
+Handelsprüfers tragen.164
 2 Eine Anbringung der Feingehaltsbestimmung durch den Inhaber der
 
 Schmelzbewilligung selbst ist nur gestattet, wenn dieser zugleich eine
 Berufsausübungsbewilligung als Handelsprüfer hat.
+
+159
+160
+161
+162
+163
+164
+
+42
+
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3113).
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3113).
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3113).
+
+Edelmetallkontrollverordnung
+
+941.311
+
 Art. 174
 2. Art und Weise
 der Prüfung
 
 1 Die Prüfung hat den wirklichen Feingehalt des Schmelzproduktes
 
-festzustellen (Art. 32 Abs. 2 des Gesetzes.
+festzustellen (Art. 32 Abs. 2 des Gesetzes).165
 2 Für die Art und Weise ihrer Vornahme gelten die Artikel 91, 93 und
 
-95, die entsprechend anwendbar sind.159
+95, die entsprechend anwendbar sind.166
 3 Der festgestellte Feingehalt ist in Tausendsteln und Bruchteilen von
 
 Tausendsteln anzugeben.
@@ -3139,7 +2916,7 @@ Tausendsteln anzugeben.
 sofern die Dimensionen des Stückes dies zulassen. Dasselbe ist zudem
 mit dem Stempelzeichen des Kontrollamtes oder des Handelsprüfers
 zu versehen.
-Art. 175160
+Art. 175167
 3. Prüfungsverfahren
 a. Untersuchung
 der Herkunft
@@ -3164,29 +2941,30 @@ b. Prüfung des
 Feingehalts und
 Rückgabe
 
-159
-
 1 Gibt die Herkunft der Ware zu einer Beanstandung nicht Anlass,
 
 oder hat das Zentralamt nach gewalteter Untersuchung die Beanstandung als erledigt erklärt, so wird die Prüfung des Feingehaltes vorgenommen.
-
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-160 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-
-46
-
-Edelmetallkontrollverordnung
-
-941.311
-
 2 Die Prüfung und Stempelung geschieht nach Massgabe des Arti-
 
 kels 174.
-3 ...161
+3 …168
+165
+166
 
-Art. 177162
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3113).
+167 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3113).
+168 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
+
+43
+
+941.311
+
+Handel
+
+Art. 177169
 c. Oberexpertise
 
 1 Ist der Inhaber des Schmelzproduktes mit der aufgeprägten Fein-
@@ -3207,7 +2985,7 @@ Gebühren zurück.
 5 Musste die Feingehaltsbezeichnung berichtigt werden, so trägt die
 
 Stelle, die sie vorgenommen hat, die Kosten der Oberexpertise.
-Art. 178163
+Art. 178170
 4. Anerkennung
 ausländischer
 Feingehaltsbestimmungen
@@ -3215,10 +2993,48 @@ Feingehaltsbestimmungen
 1 Im Ausland vorgenommene Feingehaltsbestimmungen von Schmelz-
 
 produkten werden in der Schweiz nur dann anerkannt, wenn sie von
-einem anerkannten Prüfer-Schmelzer stammen.
-2 Das Zentralamt veröffentlicht die Liste der anerkannten, ausländi-
+einem anerkannten Prüfer-Schmelzer stammen oder wenn die
+Schmelzprodukte als Bankedelmetalle gelten.
+2 Als Bankedelmetalle gelten:
 
-schen Prüfer-Schmelzer.
+a.
+
+Barren und Granalien aus Gold im Minimalfeingehalt von
+995 Tausendsteln; und
+
+b.
+
+Barren und Granalien aus Silber im Minimalfeingehalt von
+999 Tausendsteln;
+
+c.
+
+Barren und Schwämme aus Platin und Palladium im Minimalfeingehalt von 999,5 Tausendsteln.
+
+3 Die Barren müssen hinsichtlich Form, Grösse, Gewicht und Bezeich-
+
+nungen den Gepflogenheiten des internationalen Edelmetallmarktes
+entsprechen. Sie müssen mindestens eine Feingehaltsangabe und das
+Stempelzeichen eines anerkannten Prüfers-Schmelzers tragen.
+4 Für Gold- und Silbergranalien sowie Platin- und Palladiumschwäm-
+
+me ist eine Verpackung erforderlich, die von einem anerkannten
+Prüfer-Schmelzer verplombt ist.
+5 Das
+
+Zentralamt veröffentlicht die Liste der anerkannten PrüferSchmelzer.
+
+169
+
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3113).
+170 Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+
+44
+
+Edelmetallkontrollverordnung
+
+941.311
 
 Neunter Abschnitt: Strafverfahren
 Art. 179
@@ -3226,33 +3042,17 @@ I. Erstattung
 von Anzeigen
 bei Vergehen
 1. Durch Inhaber
-von Handelsund Schmelzbewilligungen
-sowie Handelsprüfer
+von Schmelzbewilligungen
+sowie Handelsprüfer171
 
-1 Inhaber von Handels- oder Schmelzbewilligungen sowie beeidigte
+1 Inhaber von Schmelzbewilligungen sowie beeidigte Handelsprüfer
 
-Handelsprüfer sind verpflichtet, jede von ihnen wahrgenommene
-Widerhandlung gegen Vorschriften des Gesetzes beim nächstgelegenen Kontrollamt zur Anzeige zu bringen.
+sind verpflichtet, jede von ihnen wahrgenommene Widerhandlung
+gegen Vorschriften des Gesetzes beim nächstgelegenen Kontrollamt
+zur Anzeige zu bringen.172
 2 Sie haben ihrer Anzeige eine möglichst genaue Angabe der Tatsa-
 
-chen beizufügen und auf allfällig vorhandene Beweismittel hinzuwei-
-
-161
-162
-
-Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-163 Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-
-47
-
-941.311
-
-Handel
-
-sen. Zur Erstattung der Anzeige werden ihnen gedruckte Formulare
+chen beizufügen und auf allfällig vorhandene Beweismittel hinzuweisen. Zur Erstattung der Anzeige werden ihnen gedruckte Formulare
 eingehändigt.
 3 Übertretungen
 
@@ -3263,19 +3063,21 @@ Art. 180
 2. Durch
 Kontrollämter
 und
-Zollstellen164
+Zollstellen173
 
 1 Die Kontrollämter sind verpflichtet, jede von ihnen wahrgenommene
 
 Widerhandlung gegen Vorschriften des Gesetzes beim Zentralamt zur
 Anzeige zu bringen. Artikel 179 ist entsprechend anwendbar.
-2 Die von Inhabern einer Handels- oder Schmelzbewilligung und von
+2 Die
 
-beeidigten Handelsprüfern eingereichten Anzeigen werden durch das
-Kontrollamt überprüft, tunlichst ergänzt und dem Zentralamt übermittelt.
+von Inhabern einer Schmelzbewilligung und von beeidigten
+Handelsprüfern eingereichten Anzeigen werden durch das Kontrollamt
+überprüft, tunlichst ergänzt und dem Zentralamt übermittelt.174
+
 3 Die Verpflichtung, Widerhandlungen im Sinne von Absatz 1 anzu-
 
-zeigen, gilt auch für die Zollstellen.165
+zeigen, gilt auch für die Zollstellen.175
 Art. 181
 II. Feststellung
 und Untersuchung von
@@ -3289,39 +3091,43 @@ Anzeige bei der zuständigen Strafverfolgungsbehörde.
 2 In gleicher Weise hat das Zentralamt vorzugehen, wenn ihm Über-
 
 tretungen der Strafgesetze zur Kenntnis gelangen.
-Art. 182166
+
+171
+172
+173
+
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+174 Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+175 Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+
+45
+
+941.311
+
+Handel
+
+Art. 182176
 
 Zehnter Abschnitt: Beschwerden
 Art. 183
 I. Voraussetzungen
 
-1 ...167
+1 …177
 2 Eine Beschwerde ist nicht zulässig gegen Kontrollämter und Han-
 
 delsprüfer, die zugleich Schmelzbewilligungen besitzen, soweit Handlungen in Frage stehen, die sich auf die Vornahme von Schmelzungen
-auf fremde Rechnung beziehen; ebensowenig gegen Handlungen von
-164
+auf fremde Rechnung beziehen, ebenso wenig gegen Handlungen von
+Inhabern einer Schmelzbewilligung. Streitigkeiten sind in diesen
+Fällen von den zuständigen Zivilgerichten im Wege des Zivilprozesses
+auszutragen.178
+Art. 184–185179
 
-Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-165 Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-166 Aufgehoben durch V vom 25. Nov. 1974 (AS 1974 1984).
-167 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
-
-48
-
-Edelmetallkontrollverordnung
-
-941.311
-
-Inhabern einer Handels- oder Schmelzbewilligung. Streitigkeiten sind
-in diesen Fällen von den zuständigen Zivilgerichten im Wege des
-Zivilprozesses auszutragen.
-Art. 184–185168
-
-Elfter Abschnitt: Gebühren169
-Art. 186170
+Elfter Abschnitt: Gebühren180
+Art. 186181
 Gebühren
 
 1 Das Zentralamt und die Kontrollämter erheben für ihre Dienstleis-
@@ -3333,11 +3139,41 @@ Handelsprüfer erheben für die Vornahme von Feingehaltsbestimmungen Gebühren.
 
 3 Die Gebühren richten sich nach der Verordnung vom 17. August
 
-2005171 über die Gebühren für die Edelmetallkontrolle.172
+2005182 über die Gebühren für die Edelmetallkontrolle.183
 4 Die kantonalen Kontrollämter und die Handelsprüfer vereinnahmen
 
 die durch sie bezogenen Gebühren in ihre Kasse.
-Art. 187–189173
+Art. 187–189184
+
+176
+177
+178
+179
+180
+181
+182
+183
+184
+
+46
+
+Aufgehoben durch V vom 25. Nov. 1974 (AS 1974 1984).
+Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
+Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3113).
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3113).
+SR 941.319
+Fassung gemäss Art. 21 der V vom 17. Aug. 2005 über die Gebühren für die
+Edelmetallkontrolle (AS 2005 4317).
+Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
+
+Edelmetallkontrollverordnung
+
+941.311
+
 Art. 190
 II. Inkrafttreten
 und Aufhebung
@@ -3349,76 +3185,39 @@ Bestimmungen
 
 Erlasse aufgehoben, namentlich die nachgenannten Beschlüsse und
 Reglemente:
-Vollziehungsverordnung vom 15. November 1892174 betreffend Kontrollierung und Garantie des Feingehaltes der Gold- und Silberwaren;
-Bundesratsbeschluss vom 25. November 1892175 betreffend die Organisation und die Befugnisse des eidgenössischen Amtes für Gold- und
+Vollziehungsverordnung vom 15. November 1892185 betreffend Kontrollierung und Garantie des Feingehaltes der Gold- und Silberwaren;
+Bundesratsbeschluss vom 25. November 1892186 betreffend die Organisation und die Befugnisse des eidgenössischen Amtes für Gold- und
 Silberwaren;
-
-168
-169
-170
-171
-172
-173
-174
-175
-
-Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-SR 941.319
-Fassung gemäss Art. 21 der V vom 17. Aug. 2005 über die Gebühren für die
-Edelmetallkontrolle (SR 941.319).
-Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113).
-[AS 13 146, 15 462, 24 11 184]
-[AS 13 174]
-
-49
-
-941.311
-
-Handel
-
-Bundesratsbeschluss vom 8. Juni 1896176 betreffend die Stempelung
+Bundesratsbeschluss vom 8. Juni 1896187 betreffend die Stempelung
 der nach Russland bestimmten Uhrgehäuse;
-Bundesratsbeschluss vom 23. Oktober 1906177 betreffend Kontrollierung der nach Österreich-Ungarn bestimmten goldenen Uhrgehäuse im
+Bundesratsbeschluss vom 23. Oktober 1906188 betreffend Kontrollierung der nach Österreich-Ungarn bestimmten goldenen Uhrgehäuse im
 Feingehalte von 14 Karat;
-Bundesratsbeschluss vom 10. Februar 1914178 betreffend Kontrollierung der Platinwaren;
-Bundesratsbeschluss vom 8. September 1916179 betreffend Ausführung von Artikel 1 des Bundesgesetzes über Kontrollierung und
-Garantie des Feingehalts der Gold- und Silberwaren;
-Bundesratsbeschluss vom 2. Februar 1917180 betreffend die obligatorische Kontrollierung der Platinwaren;
-Bundesratsbeschluss vom 16. Juni 1917181 betreffend die Kontrollierung der zur Einfuhr gelangenden Gold-, Silber- und Platinwaren;
-Bundesratsbeschluss vom 2. Juli 1918182 betreffend die Gebühren für
+Bundesratsbeschluss vom 10. Februar 1914189 betreffend Kontrollierung der Platinwaren;
+Bundesratsbeschluss vom 8. September 1916190 betreffend Ausführung von Artikel 1 des Bundesgesetzes über Kontrollierung und Garantie des Feingehalts der Gold- und Silberwaren;
+Bundesratsbeschluss vom 2. Februar 1917191 betreffend die obligatorische Kontrollierung der Platinwaren;
+Bundesratsbeschluss vom 16. Juni 1917192 betreffend die Kontrollierung der zur Einfuhr gelangenden Gold-, Silber- und Platinwaren;
+Bundesratsbeschluss vom 2. Juli 1918193 betreffend die Gebühren für
 Proben und Kontrollierung der Gold-, Silber- und Platinwaren;
-Bundesratsbeschluss vom 31. März 1924183 betreffend die fakultative
+Bundesratsbeschluss vom 31. März 1924194 betreffend die fakultative
 amtliche Stempelung von Golduhrgehäusen unter den gesetzlichen
 Feingehalten;
-Bundesratsbeschluss vom 15. Februar 1929184 betreffend die Gebühren für die Stempelung der zur Einfuhr gelangenden Gold-, Silber- und
+Bundesratsbeschluss vom 15. Februar 1929195 betreffend die Gebühren für die Stempelung der zur Einfuhr gelangenden Gold-, Silber- und
 Platinwaren ausländischer Fabrikation;
-Bundesratsbeschluss vom 2. Juli 1929185 über die goldplattierten oder
-Doublé-Waren;
-Bundesratsbeschluss vom 29. November 1932186 über die goldplattierten oder Doublé-Uhrgehäuse;
-Vollziehungsverordnung vom 29. Oktober 1886187 zum Bundesgesetz
-vom 17. Juni 1886 betreffend den Handel mit Gold- und Silberabfällen;
-Bundesratsbeschluss vom 13. März 1916188 betreffend den Handel mit
-Gold-, Silber- und Platinabfällen.
-176
-177
-178
-179
-180
-181
-182
-183
-184
+
 185
 186
 187
 188
+189
+190
+191
+192
+193
+194
+195
 
-50
-
+[AS 13 146, 15 462, 24 11 184]
+[AS 13 174]
 [AS 15 462]
 [AS 22 639]
 [AS 30 56]
@@ -3428,64 +3227,73 @@ Gold-, Silber- und Platinabfällen.
 [AS 34 713]
 [AS 40 101]
 [AS 45 38]
+
+47
+
+941.311
+
+Handel
+
+Bundesratsbeschluss vom 2. Juli 1929196 über die goldplattierten oder
+Doublé-Waren;
+Bundesratsbeschluss vom 29. November 1932197 über die goldplattierten oder Doublé-Uhrgehäuse;
+Vollziehungsverordnung vom 29. Oktober 1886198 zum Bundesgesetz
+vom 17. Juni 1886 betreffend den Handel mit Gold- und Silberabfällen;
+Bundesratsbeschluss vom 13. März 1916199 betreffend den Handel mit
+Gold-, Silber- und Platinabfällen.
+
+Schlussbestimmung vom 19. Juni 1995200
+Edelmetallwaren, welche den neuen Vorschriften entsprechen, aber
+noch mit einem alten amtlichen Stempel versehen sind, dürfen weiterhin in Verkehr gebracht werden.
+
+196
+197
+198
+199
+200
+
+48
+
 [AS 45 321]
 [AS 48 712]
 [AS 9 291, 37 19]
 [AS 32 85]
+AS 1995 3113
+
+941.311
+
+Edelmetallkontrollverordnung
+
+Anhang I201
+
+201
+
+Aufgehoben durch Art. 22 der V vom 4. Nov. 1981 über die Gebühren für die
+Edelmetallkontrolle (AS 1981 1806).
+
+49
+
+941.311
+
+Handel
+
+Anhang II202
+
+202
+
+50
+
+Fassung gemäss Ziff. II der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3113).
 
 Edelmetallkontrollverordnung
 
 941.311
-
-Schlussbestimmung vom 19. Juni 1995189
-Edelmetallwaren, welche den neuen Vorschriften entsprechen, aber
-noch mit einem alten amtlichen Stempel versehen sind, dürfen weiterhin in Verkehr gebracht werden.
-
-189
-
-AS 1995 3113
 
 51
 
 941.311
 
-Handel
-
-Anhang I190
-
-190
-
 52
-
-Aufgehoben durch Art. 22 der V vom 4. Nov. 1981 über die Gebühren für die
-Edelmetallkontrolle [AS 1981 1806].
-
-Edelmetallkontrollverordnung
-
-941.311
-Anhang II191
-
-191
-
-Fassung gemäss Ziff. II der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3113).
-
-53
-
-941.311
-
-54
-
-Handel
-
-Edelmetallkontrollverordnung
-
-941.311
-
-55
-
-941.311
-
-56
 
 Handel
