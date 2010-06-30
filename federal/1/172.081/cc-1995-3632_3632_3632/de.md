@@ -4,8 +4,8 @@ sr: "172.081"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3632_3632_3632"
 title: "Verordnung vom 19. Juni 1995 über das Übersetzungswesen in der allgemeinen Bundesverwaltung"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3632_3632_3632/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3632_3632_3632-20090101-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3632_3632_3632/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3632_3632_3632-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesverwaltung
 
 172.081
 
-vom 19. Juni 1995 (Stand am 1. Januar 2009)
+vom 19. Juni 1995 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 36 und 61 Absatz 1 des Verwaltungsorganisationsgesetzes
@@ -127,13 +127,11 @@ Art. 6
 Zuständigkeit der Chefübersetzerinnen und Chefübersetzer
 sowie der Gruppenleiterinnen und Gruppenleiter
 
-1 Die
+1 Die Chefübersetzerinnen und Chefübersetzer koordinieren die Zuteilung der um-
 
-Chefübersetzerinnen und Chefübersetzer koordinieren die Zuteilung der
-umfangreicheren Arbeiten durch die Ämter sowie die Organisation der Ferien und
-der Überstunden. Sie können den vorgesetzten Behörden Personalmassnahmen vorschlagen und werden bei der Rekrutierung neuer Übersetzerinnen und Übersetzer
+fangreicheren Arbeiten durch die Ämter sowie die Organisation der Ferien und der
+Überstunden. Sie können den vorgesetzten Behörden Personalmassnahmen vorschlagen und werden bei der Rekrutierung neuer Übersetzerinnen und Übersetzer
 beigezogen.
-
 2 Alle Übersetzerinnen und Übersetzer des Departements sind fachlich der Chef-
 
 übersetzerin oder dem Chefübersetzer ihrer Sprache zugeordnet.
@@ -237,14 +235,7 @@ Rahmen ihrer Möglichkeiten.
 3 Die italienische Sektion der ZSD trägt die alleinige Verantwortung für die italieni-
 
 sche Fassung der Texte, die in der Amtlichen Sammlung und im Bundesblatt veröffentlicht werden.
-Art. 11
-
-Übersetzung ins Rätoromanische
-
-1 Der Bundesrat erlässt Richtlinien für die Übersetzung ins Rätoromanische.
-2 Die Übersetzung von wichtigen Texten und Erlassen des Bundesrechts ins Räto-
-
-romanische erfolgt in Zusammenarbeit mit der Standeskanzlei des Kantons Graubünden.
+Art. 112
 Art. 12
 
 Revision von Übersetzungen
@@ -256,36 +247,40 @@ Revision der Übersetzungen, die in ihrem Departement oder auf dessen Veranlassu
 
 2 Die ZSD revidieren in der Regel die Übersetzungen von Texten, die aufgrund des
 
-Publikationsgesetzes vom 21. März 19862 veröffentlicht werden.
+Publikationsgesetzes vom 21. März 19863 veröffentlicht werden.
+
+4. Abschnitt:4 Übersetzungen ins Englische
+Art. 12a
+1 Die Bundeskanzlei übersetzt Texte von besonderer Tragweite oder internationalem
+
+Interesse, namentlich ausgewählte Erlasse des Landesrechts, ins Englische.
 
 2
+3
+4
 
 4
 
+Aufgehoben durch Anhang Ziff. II 2 der Sprachenverordnung vom 4. Juni 2010, mit
+Wirkung seit 1. Juli 2010 (AS 2010 2653).
 [AS 1987 600. AS 2004 4929 Art. 20]. Siehe heute das BG vom 18. Juni 2004
 (SR 170.512).
+Eingefügt durch Anhang Ziff. 3 der Organisationsverordnung vom 29. Okt. 2008
+für die Bundeskanzlei, in Kraft seit 1. Jan. 2009 (AS 2008 5153).
 
 Übersetzungswesen in der allgemeinen Bundesverwaltung
 
 172.081
 
-4. Abschnitt:3 Übersetzungen ins Englische
-Art. 12a
-
-Terminologie
-
-1 Die Bundeskanzlei übersetzt Texte von besonderer Tragweite oder internationalem
-
-Interesse, namentlich ausgewählte Erlasse des Landesrechts, ins Englische.
 2 Sie
 
 koordiniert und überprüft die Englisch-Übersetzungen wichtiger amtlicher
 Texte, die ausserhalb der Bundeskanzlei hergestellt werden.
 
-5. Abschnitt: Terminologie4
+5. Abschnitt: Terminologie5
 Art. 13
 
-…5
+…6
 
 1 Die Sektion Terminologie der ZSD koordiniert und organisiert die Terminologie-
 
@@ -295,7 +290,7 @@ TERMDAT.
 
 logieprojekten mit.
 
-6. Abschnitt:6 Koordination
+6. Abschnitt:7 Koordination
 Art. 14
 
 Bundeskanzlei
@@ -322,25 +317,6 @@ Interdepartementale Arbeitsgruppe
 1 Die Bundeskanzlei setzt eine interdepartementale Arbeitsgruppe ein, die sie bei der
 
 Koordination des Übersetzungswesens unterstützt (Arbeitsgruppe Übersetzungswesen).
-3
-4
-5
-6
-
-Eingefügt durch Anhang Ziff. 3 der Organisationsverordnung vom 29. Okt. 2008
-für die Bundeskanzlei, in Kraft seit 1. Jan. 2009 (SR 172.210.10).
-Eingefügt durch Anhang Ziff. 3 der Organisationsverordnung vom 29. Okt. 2008
-für die Bundeskanzlei, in Kraft seit 1. Jan. 2009 (SR 172.210.10).
-Aufgehoben durch Anhang Ziff. 3 der Organisationsverordnung vom 29. Okt. 2008
-für die Bundeskanzlei, mit Wirkung seit 1. Jan. 2009 (SR 172.210.10).
-Ursprünglich 4. Abschn.
-
-5
-
-172.081
-
-Übersetzungen
-
 2 Die Arbeitsgruppe setzt sich zusammen aus Vertreterinnen und Vertretern der
 
 Sprachdienste der Bundeskanzlei und der Departemente sowie des Eidgenössischen
@@ -349,7 +325,22 @@ Personalamtes und des Bundesamtes für Informatik.
 
 a.
 
+5
+6
+7
+
 Sie erarbeitet Grundsätze zur Ausgestaltung der Pflichtenhefte von Übersetzerinnen und Übersetzern sowie von Personen, die regelmässig mit Übersetzungsarbeiten betraut werden.
+Eingefügt durch Anhang Ziff. 3 der Organisationsverordnung vom 29. Okt. 2008
+für die Bundeskanzlei, in Kraft seit 1. Jan. 2009 (AS 2008 5153).
+Aufgehoben durch Anhang Ziff. 3 der Organisationsverordnung vom 29. Okt. 2008
+für die Bundeskanzlei, mit Wirkung seit 1. Jan. 2009 (AS 2008 5153).
+Ursprünglich 4. Abschn.
+
+5
+
+172.081
+
+Übersetzungen
 
 b.
 
@@ -374,12 +365,12 @@ Sie sorgt für den Erfahrungs- und Informationsaustausch unter den Übersetzerin
 
 entscheidet oder Antrag stellt, hört sie die Arbeitsgruppe an.
 
-7. Abschnitt:7 Schlussbestimmungen
+7. Abschnitt:8 Schlussbestimmungen
 Art. 16
 
 Aufhebung bisherigen Rechts
 
-Der Bundesratsbeschluss vom 15. Januar 19758 über das Übersetzungswesen in der
+Der Bundesratsbeschluss vom 15. Januar 19759 über das Übersetzungswesen in der
 allgemeinen Bundesverwaltung wird aufgehoben.
 Art. 17
 
@@ -387,8 +378,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
-7
 8
+9
 
 6
 
