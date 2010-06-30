@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/565"
 title: "Legge federale dell' 8 ottobre 1999 concernente i prodotti da costruzione (Legge sui prodotti da costruzione, LProdC)"
 short: "LProd"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/565/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-565-20080801-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/565/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-565-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente i prodotti da costruzione
 933.0
 
 (Legge sui prodotti da costruzione, LProdC)
-dell’8 ottobre 1999 (Stato 1° agosto 2008)
+dell’8 ottobre 1999 (Stato 1° luglio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 94 capoverso 2, 95, 97 e 101 della Costituzione federale1;
@@ -29,17 +29,9 @@ Art. 1
 Oggetto e campo d’applicazione
 
 1 La presente legge disciplina la messa in commercio di prodotti da costruzione.
-2 Non è applicabile qualora:
+2 Non si applica se altri atti legislativi federali disciplinano esaustivamente la messa
 
-a.
-
-un prodotto da costruzione rientri nel campo d’applicazione della legge federale del 19 marzo 19763 sulla sicurezza delle installazioni e degli apparecchi
-tecnici;
-
-b.
-
-altri atti legislativi federali disciplinino esaustivamente la messa in commercio o l’impiego di determinati prodotti da costruzione.
-
+in commercio o l’impiego di determinati prodotti da costruzione.3
 Art. 2
 
 Definizioni
@@ -60,20 +52,6 @@ c.
 mettere in commercio: trasferire o consegnare a titolo oneroso o gratuito un
 prodotto da costruzione.
 
-RU 2000 3104
-1
-RS 101
-2
-FF 1998 4305
-3
-RS 819.1
-
-1
-
-933.0
-
-Industria
-
 Sezione 2: Condizioni per la messa in commercio
 Art. 3
 
@@ -82,9 +60,25 @@ Principi
 1 I prodotti da costruzione possono essere messi in commercio se soddisfano le con-
 
 dizioni previste da altri atti legislativi federali e se sono idonei.
-2 I prodotti da costruzione sono idonei se le opere per le quali sono adeguatamente
 
+RU 2000 3104
+1
+RS 101
+2
+FF 1998 4305
+3
+Nuovo testo giusta l'art. 20 cpv. 2 n. 3 della LF del 12 giu. 2009 sulla sicurezza dei
+prodotti, in vigore dal 1° lug. 2010 (RU 2010 2573; FF 2008 6513).
+
+1
+
+933.0
+
+Industria
+
+2 I prodotti da costruzione sono idonei se le opere per le quali sono adeguatamente
 impiegati soddisfano i seguenti requisiti essenziali di:
+
 a.
 
 resistenza meccanica e stabilità;
@@ -148,16 +142,12 @@ Benestare tecnico
 
 fabbricante riguardo all’adempimento dei requisiti essenziali concernenti le opere
 per le quali il prodotto è impiegato.
-
-2
-
-Prodotti da costruzione
-
-933.0
-
 2 Un organo competente secondo l’articolo 9 può rilasciare un benestare tecnico per
 
 un prodotto da costruzione se:
+
+2
+
 a.
 
 per tale prodotto non esiste né una norma tecnica né un mandato per l’elaborazione di una siffatta norma e, secondo quanto accertato dall’ufficio federale competente, è impossibile o non è ancora possibile elaborarne una;
@@ -165,6 +155,10 @@ per tale prodotto non esiste né una norma tecnica né un mandato per l’elabor
 b.
 
 tale prodotto si discosta notevolmente da una norma tecnica.
+
+Prodotti da costruzione
+
+933.0
 
 3 In casi particolari, un benestare tecnico può essere rilasciato anche per prodotti
 
@@ -213,6 +207,13 @@ Casi speciali
 
 nica che prevede una prova della conformità fondata su un controllo interno della
 produzione da parte del fabbricante e su un primo collaudo del prodotto da costruzione da parte del fabbricante o di un organo di collaudo riconosciuto, tale prova
+deve in ogni caso essere fornita in base a un primo collaudo da parte di un organo di
+collaudo accreditato o riconosciuto ai sensi dell’articolo 8.
+2 I prodotti da costruzione che rivestono soltanto un’importanza secondaria sotto il
+
+profilo della salute e della sicurezza possono essere messi in commercio, sempre che
+esista una dichiarazione del fabbricante circa la conformità con le norme riconosciute della tecnica e siano adempiute le condizioni previste da altri atti legislativi
+federali. L’ufficio federale competente designa tali prodotti d’intesa con gli altri
 
 4
 
@@ -224,13 +225,6 @@ RS 946.51
 
 Industria
 
-deve in ogni caso essere fornita in base a un primo collaudo da parte di un organo di
-collaudo accreditato o riconosciuto ai sensi dell’articolo 8.
-2 I prodotti da costruzione che rivestono soltanto un’importanza secondaria sotto il
-
-profilo della salute e della sicurezza possono essere messi in commercio, sempre che
-esista una dichiarazione del fabbricante circa la conformità con le norme riconosciute della tecnica e siano adempiute le condizioni previste da altri atti legislativi
-federali. L’ufficio federale competente designa tali prodotti d’intesa con gli altri
 uffici federali interessati e sentita la Commissione dei prodotti da costruzione secondo l’articolo 10.
 3 I prodotti da costruzione che non sono fabbricati in serie possono essere messi in
 
@@ -276,6 +270,14 @@ benestare tecnici. Conferisce inoltre tale facoltà, in particolare per taluni a
 2 Gli organi competenti per il benestare devono essere accreditati in Svizzera.
 3 Il Consiglio federale può prescrivere ulteriori condizioni.
 
+Sezione 4: Commissione dei prodotti da costruzione
+Art. 10
+1 Il Consiglio federale istituisce una Commissione dei prodotti da costruzione; ne
+
+disciplina i compiti e l’organizzazione.
+2 La Commissione consiglia le autorità e gli organi competenti per l’esecuzione della
+
+presente legge e adempie gli altri compiti ad essa conferiti dal Consiglio federale.
 5
 
 4
@@ -286,29 +288,21 @@ Prodotti da costruzione
 
 933.0
 
-Sezione 4: Commissione dei prodotti da costruzione
-Art. 10
-1 Il Consiglio federale istituisce una Commissione dei prodotti da costruzione; ne
-
-disciplina i compiti e l’organizzazione.
-2 La Commissione consiglia le autorità e gli organi competenti per l’esecuzione della
-
-presente legge e adempie gli altri compiti ad essa conferiti dal Consiglio federale.
-
-Sezione 5: Controllo a posteriori (sorveglianza del mercato)
-Art. 11
+Sezione 5: Sorveglianza del mercato6
+Art. 117
 
 Organi di controllo
 
-Il Consiglio federale designa gli organi di controllo. Può assegnare compiti di controllo ai Cantoni nonché a organizzazioni professionali di diritto pubblico o privato.
+Il Consiglio federale designa gli organi di controllo responsabili della sorveglianza
+del mercato. Può assegnare compiti di controllo ai Cantoni nonché a organizzazioni
+professionali di diritto pubblico o privato.
 Art. 12
 
 Obbligo di collaborare e di serbare il segreto
 
 1 Chi fabbrica o mette in commercio prodotti da costruzione non può ostacolare gli
 
-organi di controllo nel controllo a posteriori ed è tenuto a fornire gratuitamente le
-informazioni necessarie.
+organi di controllo nella loro attività di sorveglianza del mercato ed è tenuto a fornire gratuitamente le informazioni necessarie.8
 2 Gli organi di controllo sono tenuti alla tutela del segreto, sempre che non consta-
 
 tino fatti che possono pregiudicare la sicurezza delle opere.
@@ -319,7 +313,7 @@ Protezione dei dati
 1 Gli organi di controllo hanno il diritto di trattare dati personali, inclusi i dati con-
 
 cernenti perseguimenti e sanzioni amministrativi e penali ai sensi dell’articolo 18
-della legge federale del 19 giugno 19926 sulla protezione dei dati.
+della legge federale del 19 giugno 19929 sulla protezione dei dati.
 2 Possono custodire tali dati sotto forma elettronica e, sempre che necessario per
 
 un’esecuzione uniforme, scambiarseli a vicenda.
@@ -335,23 +329,34 @@ Emolumenti
 obiezioni.
 3 Il Consiglio federale fissa gli emolumenti in modo da coprire i costi.
 
-6
-
-RS 235.1
-
-5
-
-933.0
 Art. 15
-
-Industria
 
 Rimedi giuridici
 
 1 La procedura di ricorso è retta dalle disposizioni generali della procedura ammini-
 
 strativa federale.
-2 ...7
+
+6
+7
+8
+9
+
+Nuovo testo giusta il n. 4 dell'all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
+Nuovo testo giusta il n. 4 dell'all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
+Nuovo testo giusta il n. 4 dell'all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
+RS 235.1
+
+5
+
+933.0
+
+Industria
+
+2 ...10
 
 Art. 16
 
@@ -380,8 +385,8 @@ viola il segreto a cui è tenuto,
 2 Se l’autore ha agito per negligenza, la pena è la multa.
 3 Il perseguimento penale spetta ai Cantoni. Sono applicabili gli articoli 6 e 7 della
 
-legge del 22 marzo 19748 sul diritto penale amministrativo.
-4 Per il resto sono applicabili gli articoli 23-29 LOTC9.
+legge del 22 marzo 197411 sul diritto penale amministrativo.
+4 Per il resto sono applicabili gli articoli 23–29 LOTC12.
 
 Sezione 7: Disposizioni finali
 Art. 17
@@ -396,17 +401,17 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Entrata in vigore: 1° gennaio 200110
+Entrata in vigore: 1° gennaio 200113
 
-7
-8
-9
 10
+11
+12
+13
 
 6
 
 Abrogato dal n. II 52 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 RS 313.0
 RS 946.51
-DCF del 27 nov. 2000 (RU 2000 3110).
+DCF del 27 nov. 2000
