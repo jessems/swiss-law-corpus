@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "817.402"
 title: "Kantonale Weinverordnung"
 lang: "de"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/70948/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/70950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14051"
 format: "pdf"
 ---
@@ -96,11 +96,11 @@ stellvertretend durch die Rebbaugenossenschaften nach den Weisungen des Landwirt
 
 Schaffhauser Rechtsbuch 1997
 
-817.402
-
 Kantonale Weinverordnung
 
 II.
+
+817.402
 
 Klassierung von Wein mit kontrollierter
 Ursprungsbezeichnung als AOC,
@@ -193,9 +193,9 @@ oder Ergänzungen beim Volkswirtschaftsdepartement beantragen.
 
 Schaffhauser Rechtsbuch 1997
 
-817.402
-
 Kantonale Weinverordnung
+
+817.402
 
 § 14
 Für AOC-Weine gilt grundsätzlich der jährlich von der kantonalen MindestzuckerRebbaukommission festgelegte Mindestzuckergehalt. Dieser muss gehalt
@@ -290,9 +290,9 @@ höchstzulässige Ertrag überschritten, verfügt das Landwirtschaftsamt die Ein
 
 Schaffhauser Rechtsbuch 1997
 
-817.402
-
 Kantonale Weinverordnung
+
+817.402
 
 § 22
 1
@@ -307,11 +307,11 @@ Wird der höchstzulässige Ertrag um mehr als 5 % überschritten,
 so wird das gesamte Kontingent für diese Sorte und Gemeinde deklassiert.
 § 23
 1
-Die kantonale Rebbaukommission beantragt in Zusammenarbeit Kennzeichmit dem Landwirtschaftsamt und dem Amt für Lebensmittelkontrolle nungen,
-und
-und Umweltschutz beim Volkswirtschaftsdepartement die Geneh- Reblagen
-Rebsortenmigung:
-verzeichnis
+Die kantonale Rebbaukommission beantragt in Zusammenarbeit Kennzeich2)
+mit dem Landwirtschaftsamt und dem Interkantonalen Labor beim nungen,
+Reblagen und
+Volkswirtschaftsdepartement die Genehmigung:
+Rebsortenverzeichnis
 a) des Reblagenverzeichnisses;
 b) des Rebsortenverzeichnisses;
 c) des Verzeichnisses der für die Produktion von AOC-Weinen zulässigen Anbaumethoden;
@@ -333,9 +333,10 @@ Die kantonale Rebbaukommission kann dem Regierungsrat weitere Definitionen beant
 Das Volkswirtschaftsdepartement ernennt auf Vorschlag der AOCWeinbaubranche eine Kommission (AOC-Kommission) von fünf Kommission,
 Aufgaben
 Mitgliedern, in der Produzentinnen bzw. Produzenten, Weinkellereien und Konsumentinnen bzw. Konsumenten vertreten sind. Sie
+kann je nach Bedarf vorübergehend für spezielle Abklärungen oder
 Schaffhauser Rechtsbuch 1997
 
-1/2010
+1/2011
 
 7
 
@@ -343,7 +344,6 @@ Schaffhauser Rechtsbuch 1997
 
 Kantonale Weinverordnung
 
-kann je nach Bedarf vorübergehend für spezielle Abklärungen oder
 Überprüfungen weitere Experten zuziehen. In einem speziellen
 Reglement werden die Einzelheiten über die Organisation, die Aufgaben und die Finanzierung geregelt.
 2
@@ -383,22 +383,20 @@ Die AOC-Kommission leitet den beanstandeten Wein der bezeichneten oder, falls ke
 4
 Das Ergebnis der Überprüfung durch eine der vorgängig erwähnten Stellen stellt den Einspracheentscheid dar und ist endgültig.
 § 27
-Das Amt für Lebensmittelkontrolle und Umweltschutz ist zuständig
-für die Buch- und Kellerkontrolle in den Betrieben gemäss Art. 36
-der Verordnung über den Rebbau und die Einfuhr von Wein sowie
-die Kontrolle des zulässigen Verschnitts sowie die Zuckerung von
-Weinen.
+Das Interkantonale Labor 2) ist zuständig für die Buch- und Kellerkontrolle in den Betrieben gemäss Art. 36 der Verordnung über den
+Rebbau und die Einfuhr von Wein sowie die Kontrolle des zulässigen Verschnitts sowie die Zuckerung von Weinen.
 § 28
 Widerhandlungen werden nach Massgabe der Strafbestimmungen
 des Bundesgesetzes betreffend den Verkehr mit Lebensmitteln und
+Gebrauchsgegenständen vom 9. Oktober 1992 sowie nach Mass-
 
 Schaffhauser Rechtsbuch 1997
 
-817.402
-
 Kantonale Weinverordnung
 
-Gebrauchsgegenständen vom 9. Oktober 1992 sowie nach Massgabe der Bestimmungen des Bundesgesetzes über die Landwirtschaft vom 29. April 1998 geahndet.
+817.402
+
+gabe der Bestimmungen des Bundesgesetzes über die Landwirtschaft vom 29. April 1998 geahndet.
 
 VI.
 
@@ -424,10 +422,12 @@ Wein darf noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumen
 
 Fussnoten:
 1) Amtsblatt 2009, S. 1631.
+2) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
+2010 (Amtsblatt 2010, S. 726).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010
+1/2011
 
 9
 
