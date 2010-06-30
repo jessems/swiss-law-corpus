@@ -1,20 +1,21 @@
 ---
 jurisdiction: "GR"
 number: "421.300"
-title: "Verordnung über den Bau und die Einrichtung von Schul- und Schulsportanlagen"
+title: "Verordnung über die Subventionierung von Schul- und Schulsportanlagen"
 lang: "rm"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/47570/rm"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/47575/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8943"
 format: "pdf"
 ---
 
 421.300
-Ordinaziun davart la construcziun e l'indriz da
+
+Ordinaziun davart il subvenziunament da
 stabiliments da scola e da sport da scola (ordinaziun
 davart la construcziun da scolas)
-sa basond sin l'art. 53 al. 4 da la lescha da scola 1)
-relaschada da la regenza ils 18 da december 2001
+sa basond sin l'art. 53 al. 6 da la lescha da scola 1)
+relaschada da la regenza ils 29 da zercladur 2010
 
 I.
 
@@ -23,47 +24,37 @@ Disposiziuns generalas
 Art. 1
 1
 Questa ordinaziun vegn applitgada per edifizis e per stabiliments che han Champ
-d'applicaziun
-il dretg da survegnir contribuziuns tenor la lescha da scola 2).
+il dretg da survegnir contribuziuns tenor la lescha da scola 2) e tenor la d'applicaziun
+lescha da scolina 3).
 2
 Per edifizis e per stabiliments che han il dretg da survegnir contribuziuns
-tenor la lescha davart la furmaziun professiunala 3) e tenor la lescha da
-scolina 4), vala questa ordinaziun confurm al senn.
+tenor la lescha davart la furmaziun professiunala e davart purschidas da
+furmaziun cuntinuanta (LFurm) 4) vala questa ordinaziun confurm al senn.
 Art. 2
-Per surdar incumbensas da construcziun, furniziun e prestaziuns da Acquisiziuns
-publicas
-servetsch sto vegnir observada la lescha da submissiun.
-
-II.
-
-Planisaziun e projectaziun
+Il departament cumpetent è il departament da construcziun, traffic e Cumpetenza
+selvicultura (DCTS).
+2
+L'uffizi da construcziun auta (UCA) procura per l'execuziun da questa
+ordinaziun. El garantescha la coordinaziun entaifer l'administraziun e po –
+per examinar e per rectifitgar dumondas inoltradas en spezial en quai che
+pertutga il basegn per la scola – consultar ils posts spezialisads
+cumpetents dal chantun.
+3
+En il sectur da la furmaziun professiunala è l'execuziun chaussa da
+l'uffizi per la furmaziun professiunala (UCFP).
+1
 
 Art. 3
-1
-Avant la projectaziun sto vegnir cumprovà il basegn per il project da Cumprova dal
-basegn
-construcziun tras l'instituziun ch'è responsabla per la scola.
-2
-Per giuditgar la cumprova dal basegn ston vegnir inoltrads al
-departament ils documents basegnaivels.
-Art. 4
-1
-Inoltraziuns da
-Las inoltraziuns dals projects vegnan fatgas per regla en trais fasas.
-projects
-2
-Dumondas per l'approvaziun d'in program da spazi d'in project
-preliminar e d'in project da construcziun ston vegnir inoltradas en trais
-exemplars al departament che consultescha ils uffizis chantunals
-cumpetents per l'examinaziun e per la repassada da las inoltraziuns da
-project.
+Per surdar incaricas da construcziun, da furniziun e da prestaziuns da Acquisiziuns
+servetschs ston vegnir observadas las disposiziuns da la legislaziun da publicas
+submissiun.
 
 1) DG 421.000
 2) DG 421.000
-3) DG 430.000
-4) DG 420.500
+3) DG 420.500
+4) DG 430.000
 
-1-7-2008
+1-7-2010
 
 1
 
@@ -71,232 +62,265 @@ project.
 
 Ordinaziun davart la construcziun da scolas
 
-Fasa I
-program da spazi
+II.
+Fasas
 
+Cumprova dal
+basegn,
+renconuschientsc
+ha dal basegn
+
+Inoltraziun e tractament da dumondas
+
+Art. 4
+Per regla è la procedura dividida en las duas fasas "cumprova dal
+basegn/renconuschientscha dal basegn" e "program da spazi/contribuziuns
+garantidas".
 Art. 5
-Il program da spazi ch'è vegnì fatg sin fundament da cumprova dal basegn
-dovra l'approvaziun dal departament che procura per la coordinaziun a
-l'intern da l'administraziun.
-
-Fasa II
-project preliminar
-
-Fasa III
-project da
-construcziun
+1
+Avant che fixar il program da spazi sto l'instituziun ch'è responsabla per
+la scola cumprovar il basegn dal project da construcziun ed inoltrar al
+UCA ils suandants documents en dus exemplars:
+a) descripziun dal basegn e dal project da construcziun;
+b) indicaziuns davart l'infrastructura da scola existenta;
+c) dumbers da scolaras e da scolars e lur svilup ils proxims 10 onns;
+d) descripziun da la meglieraziun che po vegnir cuntanschida per la
+scola;
+e) cumprova, ch'i n'existan naginas alternativas en la regiun.
+2
+La regenza renconuscha il basegn, sche las suandantas premissas èn
+ademplidas en moda cumulativa:
+a) ils deficits architectonics che influenzeschan l'instrucziun che vegn
+dada tenor il plan d'instrucziun èn cumprovads;
+b) il basegn sin fundament dals dumbers da scolaras e da scolars sco er
+d'utilisadras e d'utilisaders è cumprovà per almain 10 onns;
+c) la cuvrida dal basegn tras in'utilisaziun cooperativa da l'infrastructura
+ch'exista en la regiun è exclusa.
+3
+La renconuschientscha dal basegn scroda, sch'ils documents ch'èn
+necessaris per renconuscher il program da spazi tenor l'artitgel 6 na
+vegnan betg inoltrads entaifer 1 onn.
 
 Art. 6
-1
-Il project preliminar sto vegnir inoltrà en trais exemplars al departament
-cun tut ils documents necessaris per il giudicat.
-2
-La regenza prenda per princip posiziun vers il project preliminar, decida
-davart il dretg da survegnir contribuziuns, communitgescha la perspectiva
-per survegnir contribuziuns e dà recumandaziuns e directivas per elavurar
-vinavant il project preliminar.
-Art. 7
-1
-Il project da construcziun repassà sto vegnir inoltrà en trais exemplars al
-departament.
-2
-La regenza approva il project da construcziun e fixescha ils custs cun
-dretg da survegnir contribuziuns ed il pajament da la contribuziun en
-pertschients.
-
-III.
-Dretg da
-survegnir
+Program da spazi,
+Sa basond sin il basegn ch'è vegnì renconuschì da la regenza ha
 contribuziuns
+l'instituziun ch'è responsabla per la scola d'inoltrar al UCA ils suandants
+garantidas
+documents en dus exemplars:
+a) program da spazi: localitads cun indicaziun da la surfatscha utilisada,
+structurà tenor secturs d'utilisaziun, sco er ina preschentaziun
+sinoptica dal stadi actual e dal stadi giavischà e da la differenza che
+resulta da quai;
+b) ils plans dal stabiliment da scola existent. Studis da plan e da
+realisabladad per declerar il program da spazi ed il project da
+construcziun en cas da projects che han l'intent da midar e da
+engrondir il stabiliment da scola;
+c) ina stimaziun approximativa dals custs a maun d'ina metoda da
+calculaziun adattada che correspunda al stadi da la planisaziun.
+1
 
 2
 
-Il pajament da la contribuziun
-
-Art. 8
-1
-Il dretg da survegnir contribuziuns tenor las tariffas fixadas da la regenza
-han:
-1. las localitads, las installaziuns ed ils indrizs necessaris per
-l'instrucziun tenor plan d'instrucziun sco er ina reserva da spazi
-commensurada;
-2. per regla in'abitaziun per il pedel, premess ch'il basegn è cumprovà;
-3. localitads obligatoricas da protecziun;
-4. localitads che servan er ad auters intents co a quels da scola, en
-relaziun dal diever tras la scola;
-5. midadas architectonicas da localitads da scola existentas, premess
-ch'ina meglieraziun essenziala da las relaziuns da scola insuffizientas
-vegn fatga tras quai;
-6. las lavurs d'avertura e da conturns entaifer il bain immobigliar
-necessari, uschenavant ch'ellas èn necessarias per la scola;
-7. il mobigliar movibel necessari per la scola en las localitads cun dretg
-da survegnir subvenziuns che vegn cumprà en connex cun la
-construcziun;
-8. mesiras commensuradas per la construcziun confurma als basegns
-dals impedids.
-
-1-7-2008
+1-7-2010
 
 Ordinaziun davart la construcziun da scolas
 
 421.300
 
-Localitads e parts d'installaziuns che na correspundan betg a las
-directivas da questa ordinaziun pon vegnir subvenziunadas tar midadas da
-construcziun e sanaziuns d'edifizis e stabiliments existents, sch'ils basegns
-da la scola vegnan tras quai tuttina ademplids.
+La regenza approvescha il program da spazi e garantescha la
+contribuziun chantunala correspundenta.
+3
+Las contribuziuns garantidas scrodan, sch'i na vegn betg cumenzà cun la
+construcziun entaifer 3 onns.
 2
 
-Art. 9
-Nagin dretg da survegnir contribuziuns n'han spezialmain:
-1. ils custs per l'acquisiziun e per l'avertura dal bain immobigliar;
-2. ils custs da construcziun accessorics;
-3. lavurs da mantegniment vi dad edifizis e stabiliments;
-4. provisoris.
+III.
 
-Nagin dretg da
-survegnir
+Dretg da survegnir contribuziuns e pajament da la
 contribuziuns
 
-Art. 10
-Edifizis, indrizs e stabiliments vegnan subvenziunads mo en realisaziun Exigenzas
-simpla e cumpetenta, ils custs dals edifizis vegnan subvenziunads mo fin
-tar ina tscherta unitad da custs pauschala definida da la regenza.
-Art. 11
+Art. 7
 1
-Las contribuziuns da construcziun per stabiliments da scola e da sport da Tariffa da
-scola vegnan graduadas tenor la forza finanziala da las vischnancas sco contribuziun
-suonda:
+Dretg da
+Il dretg da survegnir contribuziuns han:
+survegnir
+a) las localitads, ils stabiliments ed ils indrizs che vegnan duvrads da la contribuziuns
+scola populara per l'instrucziun confurm al plan d'instrucziun sco er
+ina reserva da spazi adequata;
+b) localitads che servan er ad auters intents che a quels da la scola, en la
+relaziun, co ch'ellas vegnan duvradas da la scola;
+c) midadas architectonicas da localitads da scola existentas, premess
+ch'ina meglieraziun essenziala da las relaziuns da scola insuffizientas
+vegnia cuntanschida tras quai;
+d) las lavurs d'avertura e da conturn entaifer il bain immobigliar
+respectiv, uschenavant ch'ellas èn necessarias per la scola;
+e) il mobigliar da las localitads cun dretg da survegnir subvenziuns ch'è
+necessari per la scola e che vegn cumprà en connex cun la
+construcziun;
+f) mesiras architectonicas a favur dals basegns da persunas cun
+impediments che vegnan realisadas en connex cun la construcziun.
+2
+Localitads e parts dal stabiliment che na correspundan betg a las
+directivas tar questa ordinaziun pon vegnir subvenziunadas, sche edifizis e
+stabiliments existents vegnan midads architectonicamain uschia ch'i vegn
+cuntanschì ina meglieraziun per la scola.
+Art. 8
+Nagin dretg da
+Nagin dretg da survegnir contribuziuns n'han spezialmain:
+survegnir
+a) ils custs per acquistar e per avrir il bain immobigliar;
+contribuziuns
+b) ils custs da construcziun accessorics;
+c) lavurs da mantegniment vi d'edifizis e vi da stabiliments;
+d) provisoris;
+e) sanaziuns per mantegnair la valur e sanaziuns energeticas;
+f) novs edifizis cumpensatorics che daventan necessaris, perquai che las
+lavurs da mantegniment per ils stabiliments da scola existents n'èn
+betg stadas suffizientas;
+g) l'abitaziun da la pedella u dal pedel;
+h) localitads obligatoricas da protecziun.
+
+1-7-2010
+
+3
+
+421.300
+
+Custs imputabels
+
+Tariffa e
+pajament da las
+contribuziuns
+
+Ordinaziun davart la construcziun da scolas
+
+Art. 9
+1
+Ils custs imputabels vegnan per regla calculads or da la surfatscha
+utilisada imputabla ed or da la tariffa da custs per m2 surfatscha utilisada.
+2
+Las surfatschas utilisadas imputablas (SU tenor SIA 416/DIN 277)
+vegnan calculadas sin basa dal program da spazi approvà.
+3
+La tariffa da custs per m2 surfatscha utilisada vegn fixada da la regenza,
+e quai per regla en furma d'ina pauschala.
+Art. 10
+1
+Las contribuziuns per stabiliments da scola e da sport da scola vegnan
+graduadas tenor la forza finanziala da las vischnancas. Ellas importan en
+pertschients dals custs imputabels:
 gruppa da forza finanziala 1
-10 %
-dals custs imputabels
+10
+%
 gruppa da forza finanziala 2
-17,5 %
-dals custs imputabels
+17,5
+%
 gruppa da forza finanziala 3
-25 %
-dals custs imputabels
+25
+%
 gruppa da forza finanziala 4
-32,5 %
-dals custs imputabels
+32,5
+%
 gruppa da forza finanziala 5
-40 %
-dals custs imputabels
+40
+%
 2
 En cas ch'i vegnan construids stabiliments da scola e da sport da scola
 tras pliras vischnancas cun differenta forza finanziala vegn applitgada ina
-tariffa maschadada, e quai resguardond il dumber d'abitants ed il dumber
-dals uffants obligads d'ir a scola.
+tariffa maschadada, e quai resguardond il dumber d'abitantas e d'abitants
+sco er il dumber dals uffants ch'èn obligads d'ir a scola.
 3
-Sch'il stabiliment da scola e da sport da scola serva a pliras vischnancas,
-po vegnir concedì ultra da quai in supplement da centralisaziun.
-4
-Stabiliments per uffants vegnan subvenziunads en las vischnancas che
-appartegnan a la gruppa da forza finanziala 4 u 5 cun 40 pertschient dals
-custs imputabels.
-Art. 12
-1
-La distribuziun da contribuziuns chantunalas vegn refusada, sch'i vegn Refusa,
-u
-cumenzà cun las lavurs da construcziun senza che la procedura scursanida
-restituziun da
-d'approvaziun dal project e la garanzia da subvenziuns da la regenza (fasa contribuziuns
-III) sajan avant maun.
-2
-Contribuziuns pon vegnir refusadas, scursanidas u pretendidas enavos,
-sche la lescha da submissiun na vegn betg respectada.
-1-7-2008
+Fixond il pajament da la contribuziun na vegnan contribuziuns e
+donaziuns da terzas persunas betg deducidas.
 
-3
+IV.
+Realisaziun da la
+construcziun
+
+Midadas da
+project
+
+Pajament da las
+contribuziuns
+
+4
+
+Realisaziun da la construcziun e pajament
+
+Art. 11
+Edifizis, indrizs e stabiliments vegnan mo subvenziunads en ina
+concepziun simpla e professiunala.
+Art. 12
+Midadas essenzialas dal project da construcziun sco er midadas che pon
+avair per consequenza che las contribuziuns stuessan vegnir adattadas ston
+vegnir communitgadas immediatamain al UCA. Per in'adattaziun da las
+contribuziuns garantidas sto vegnir inoltrada ina dumonda
+correspundenta.
+Art. 13
+1
+Per che las contribuziuns possian vegnir pajadas, ston vegnir inoltrads al
+UCA il rendaquint da construcziun, il program da spazi ed ils plans da
+revisiun en dus exemplars.
+2
+Pajaments parzials vegnan pajads sin fundament dal progress da la
+construcziun sin dumonda da l'instituziun ch'è responsabla per la scola.
+1-7-2010
+
+Ordinaziun davart la construcziun da scolas
 
 421.300
 
-Ordinaziun davart la construcziun da scolas
-
-IV.
-Midadas dal
-project
-
-Quint final da
-construcziun
-
-Pajaments da la
-contribuziun
-
-Restituziuns,
-resguard da las
-contribuziuns da
-terzas persunas
-
-Execuziun da las lavurs e quint final
-
-Art. 13
-Midadas essenzialas vi dal project da construcziun approvà sco er
-midadas che pon avair per consequenza in'adattaziun da la contribuziun
-ston vegnir communitgadas al departament. Per in'adattaziun da la
-garanzia da la contribuziun sto vegnir inoltrada ina dumonda
-correspundenta.
-Art. 14
-Per il quint final da las contribuziuns ston vegnir inoltradas a l'uffizi da
-construcziun auta il quint final da la construcziun ed ils plans da revisiun.
-Art. 15
-1
-Pajaments parzials vegnan pajads or sin fundament dal progress da la
-construcziun sin dumonda da las instituziuns responsablas.
-2
-Suenter la finiziun da la construcziun e suenter ch'il quint final da
-construcziun è avant maun, examinescha l'uffizi da construcziun auta,
-sche tar la realisaziun dal project èn vegnidas observadas tut las resalvas,
-cundiziuns e la basa legala e calculescha la contribuziun chantunala da
-construcziun.
 3
+Cur che la construcziun è terminada e cur ch'il rendaquint da
+construcziun sco er ils plans da revisiun èn vegnids inoltrads, vegn pajà il
+pajament final.
+4
 Il pajament da contribuziuns parzialas e finalas vegn fatg en il rom dals
 meds finanzials mess a disposiziun en il preventiv dal chantun.
-Art. 16
-1 1)
-Edifizis, stabiliments ed indrizs subvenziunads han adina da star a
-disposiziun a la scola illimitadamain ed en in stadi irreproschabel. En cas
-d'ina utilisaziun per in auter intent che quel previs sto la contribuziun
-chantunala vegnir restituida proporziunalmain. Sin dumonda po la regenza
-desister d'ina restituziun en cas excepziunals. Per eruir la contribuziun che
-sto vegnir restituida vegni sa basà sin in'amortisaziun annuala lineara da 5
-pertschient da la contribuziun chantunala concedida.
+
+Art. 14
+Il pajament da contribuziuns chantunalas vegn refusà, sche las lavurs da Refusa, reducziun
+restituziun da
+construcziun èn vegnidas cumenzadas senza che la renconuschientscha ucontribuziuns
+dal basegn e senza che la garanzia da survegnir ina contribuziun sajan
+stadas avant maun.
 2
-Per cas che las cundiziuns da subvenziun na vegnan sapientivamain betg
-observadas e las autoritads da subvenziun n'èn betg vegnidas orientadas
-correctamain, po la garanzia d'ina contribuziun vegnir retratga e las
-contribuziuns gia pajadas pon vegnir pretendidas enavos.
+Edifizis, stabiliments ed indrizs subvenziunads han adina da star a
+disposiziun a la scola illimitadamain ed en in stadi irreproschabel. Sch'els
+vegnan utilisads per in auter intent, sto la contribuziun chantunala vegnir
+restituida proporziunalmain. Sin dumonda po la regenza desister d'ina
+restituziun en cas excepziunals. Per eruir l'import che sto vegnir restituì
+vegni sa basà sin in'amortisaziun annuala lineara da 5 pertschient da la
+contribuziun chantunala concedida.
 3
-Per eruir ils custs imputabels na vegnan las contribuziuns e las donaziuns
-da terzas persunas betg deducidas. Sche las contribuziuns e las donaziuns
-da terzas persunas surpassan ils custs totals per il project da construcziun
-che ha il dretg da survegnir contribuziuns, vegn scursanida la contribuziun
-chantunala per quella part che surpassa ils custs totals.
-1) versiun tenor CR dals 6 d'avrigl 2004; entra en vigur il 1. d'avrigl 2004
-
-4
-
-1-7-2008
-
-Ordinaziun davart la construcziun da scolas
+En cas che las cundiziuns da subvenziun e la legislaziun da submissiun
+na vegnan betg observadas sco er en cas ch'ina dumonda nungista è
+vegnida inoltrada intenziunadamain, pon las contribuziuns vegnir
+reducidas dal tuttafatg u per part ubain vegnir pretendidas enavos.
+1
 
 V.
 
-421.300
-
 Disposiziuns finalas
 
+Art. 15
+La regenza relascha las directivas tar questa ordinaziun che preciseschan Directivas
+las pretensiuns per pudair pajar contribuziuns.
+Art. 16
+Dumondas ch'èn vegnidas inoltradas avant l'entrada en vigur da questa Disposiziun
+transitorica
+ordinaziun vegnan giuditgadas tenor il dretg nov.
 Art. 17
-La regenza relascha directivas tar questa ordinaziun, en las qualas vegnan Directivas
-fixadas las pretensiuns per contribuziuns a stabiliments da scolina, da
-scola e da sport da scola.
-Art. 18
-Questa ordinaziun entra en vigur il 1. da schaner 2002 e remplazza Entrada en vigur
-l'ordinaziun davart la construcziun e l'indriz da stabiliments da scola e da
-sport da scola dals 14 da fanadur 1992 1).
+Questa ordinaziun remplazza l'ordinaziun davart la construcziun e l'indriz Aboliziun dal
+vertent,
+da stabiliments da scola e da sport da scola sco er da scolinas dals 18 da dretg
+entrada en vigur
+1)
+december 2001 ed entra en vigur il 1. da fanadur 2010.
 
-1) CUL 1992, 2670; CUL 1993, 2889; CUL 1998, 4052 e 4183
+1) CUL 2001, FUC 2001 4223
 
-1-7-2008
+1-7-2010
 
 5

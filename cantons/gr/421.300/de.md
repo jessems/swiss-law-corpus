@@ -1,255 +1,249 @@
 ---
 jurisdiction: "GR"
 number: "421.300"
-title: "Verordnung über den Bau und die Einrichtung von Schul- und Schulsportanlagen"
+title: "Verordnung über die Subventionierung von Schul- und Schulsportanlagen"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/47570/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/47575/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8943"
 format: "pdf"
 ---
 
 421.300
 
-Verordnung über den Bau und die Einrichtung von
-Schul- und Schulsportanlagen
-(Schulbauverordnung)
-Gestützt auf Art. 53 Abs. 4 des Schulgesetzes 1)
-von der Regierung erlassen am 18. Dezember 2001
+Verordnung über die Subventionierung von Schulund Schulsportanlagen (Schulbauverordnung)
+Gestützt auf Art. 53 Abs. 6 des Schulgesetzes 1)
+von der Regierung erlassen am 29. Juni 2010
 
 I.
 
 Allgemeine Bestimmungen
 
 Art. 1
-1
-Diese Verordnung findet Anwendung auf Bauten und Anlagen, welche Geltungsbereich
-gemäss Schulgesetz 2) beitragsberechtigt sind.
-2
-Für Bauten und Anlagen, welche gemäss Berufsbildungsgesetz 3) und
-Kindergartengesetz 4) beitragsberechtigt sind, gilt diese Verordnung sinngemäss.
+1 Diese Verordnung findet Anwendung auf Bauten und Anlagen, welche Geltungsbereich
+gemäss Schulgesetz 2) und Kindergartengesetz 3) beitragsberechtigt sind.
+2 Für Bauten und Anlagen, welche gemäss BwBG 4) beitragsberechtigt
+sind, gilt diese Verordnung sinngemäss.
 Art. 2
+1 Zuständiges Departement ist das Bau-, Verkehrs- und Forstdepartement Zuständigkeit
+(BVFD).
+2 Das Hochbauamt (HBA) ist für den Vollzug dieser Verordnung besorgt.
+Es sichert die verwaltungsinterne Koordination und kann zur Prüfung und
+Bereinigung der Gesuchseingaben insbesondere in Bezug auf den schulischen Bedarf die zuständigen kantonalen Fachstellen beiziehen.
+3 Im Berufsbildungsbereich obliegt der Vollzug dem Amt für Berufsbildung (AfB).
+Art. 3
 Für die Vergabe von Bau-, Lieferungs- und Dienstleistungsaufträgen sind Öffentliche
 Beschaffungen
 die Bestimmungen der Submissionsgesetzgebung einzuhalten.
 
 II.
 
-Planung und Projektierung
+Gesuchseingaben und -behandlung
 
-Art. 3
-1
-Vor der Projektierung ist das Bedürfnis für das Bauvorhaben durch den Bedürfnisnachweis
-Schulträger nachzuweisen.
-2
-Zur Beurteilung des Bedürfnisnachweises sind dem Departement die erforderlichen Unterlagen einzureichen.
 Art. 4
-1
-Projekteingaben
-Die Projekteingaben erfolgen in der Regel in drei Phasen.
-2
-Gesuche um Genehmigung von Raumprogramm, Vorprojekt und Bauprojekt sind dreifach dem Departement einzureichen, welches zur Prüfung
+Das Verfahren gliedert sich in der Regel in die zwei Phasen "Bedarfsnach- Phasen
+weis/Bedarfsanerkennung" und "Raumprogramm/Beitragszusicherung".
 
 1) BR 421.000
-2) BR 421.000
-3) BR 430.000
-4) BR 420.500
 
-1.7.2004
+2) BR 421.000
+3) BR 420.500
+4) BR 430.000
 
 1
 
 421.300
 
+Bedarfsnachweis,
+Bedarfsanerkennung
+
+Raumprogramm,
+Beitragszusicherung
+
+2
+
 Schulbauverordnung
-und Bereinigung der Projekteingaben die zuständigen kantonalen Fachstellen beizieht.
-
-Phase I
-Raumprogramm
-
-Phase II
-Vorprojekt
-
-Phase III
-Bauprojekt
-
 Art. 5
-Das aufgrund des Bedürfnisnachweises erstellte Raumprogramm bedarf
-der Genehmigung durch das Departement, welches für die verwaltungsinterne Koordination besorgt ist.
+Vor der Festlegung des Raumprogramms hat der Schulträger den Bedarf
+für das Bauvorhaben nachzuweisen und dem HBA zweifach folgende Unterlagen einzureichen:
+a) Beschreibung des Bedarfs und des Bauvorhabens;
+b) Angaben zur bestehenden Schulinfrastruktur;
+c) Schülerzahlen und deren Entwicklung in den nächsten zehn Jahren;
+d) Beschreibung der erzielbaren schulischen Verbesserung;
+e) Nachweis, dass keine Alternativen in der Region bestehen.
+2 Die Regierung anerkennt den Bedarf, wenn folgende Voraussetzungen
+kumulativ erfüllt sind:
+a) bauliche Defizite in Bezug auf den lehrplanmässigen Unterricht sind
+nachgewiesen;
+b) Bedarf aufgrund von Schüler- und Nutzerzahlen für mindestens zehn
+Jahre ist nachgewiesen;
+c) Bedarfsdeckung durch kooperative Nutzung von bestehender Infrastruktur in der Region ist ausgeschlossen.
+3 Die Anerkennung des Bedarfes wird hinfällig, wenn nicht innerhalb von
+einem Jahr die nötigen Unterlagen für die Anerkennung des Raumprogramms gemäss Artikel 6 eingereicht werden.
+1
+
 Art. 6
-1
-Das Vorprojekt ist dem Departement mit allen für die Beurteilung notwendigen Unterlagen dreifach einzureichen.
+Gestützt auf den von der Regierung anerkannten Bedarf hat der Schulträger dem HBA zweifach folgende Unterlagen einzureichen:
+a) Raumprogramm: Räume mit Angabe der Nutzfläche, gegliedert nach
+Nutzungsbereichen, sowie synoptische Darstellung von "Ist-Soll-Zustand" und der daraus resultierenden "Differenz";
+b) Pläne der bestehenden Schulanlage. Plan- oder Machbarkeitsstudien
+bei Umbau- und Erweiterungsbauvorhaben zur Erläuterung des
+Raumprogramms und des Bauvorhabens;
+c) Approximative Kostenschätzung anhand einer geeigneten, dem Planungsstand entsprechenden Berechnungsmethode.
 2
-Die Regierung nimmt zum Vorprojekt grundsätzlich Stellung, entscheidet
-über die Beitragsberechtigung, stellt die Beitragsleistung in Aussicht und
-erteilt Empfehlungen oder Weisungen für die Weiterbearbeitung des Vorprojektes.
-Art. 7
+Die Regierung genehmigt das Raumprogramm und sichert den entsprechenden Kantonsbeitrag zu.
+3 Die Beitragszusicherung entfällt, wenn nicht innerhalb von drei Jahren
+mit dem Bau begonnen wird.
 1
-Das bereinigte Bauprojekt ist dem Departement dreifach einzureichen.
-2
-Die Regierung genehmigt das Bauprojekt und legt die beitragsberechtigten Kosten und die Beitragsleistung in Prozenten fest.
+
+Schulbauverordnung
 
 III.
-Beitragsberechtigt
-
-2
-
-Beitragsleistung
-
-Art. 8
-1
-Beitragsberechtigt nach den von der Regierung festgelegten Ansätzen
-sind:
-1. die von der Volksschule für den lehrplanmässigen Unterricht benötigten Räume, Anlagen und Einrichtungen sowie eine angemessene
-Raumreserve;
-2. in der Regel eine Abwartwohnung, sofern der Bedarf ausgewiesen ist;
-3. Pflichtschutzräume;
-4. Räume, die auch anderen Zwecken als jenen der Schule dienen, im
-Verhältnis der Benützung durch die Schule;
-5. Umbauten bestehender Schulräume, sofern dadurch eine wesentliche
-Verbesserung ungenügender schulischer Verhältnisse erfolgt;
-6. die Erschliessungs- und Umgebungsarbeiten innerhalb des erforderlichen Grundstückes, soweit sie für die Schule notwendig sind;
-7. das von der Schule benötigte Mobiliar in den subventionsberechtigten
-Räumen, das im Zusammenhang mit dem Bau angeschafft wird;
-8. angemessene Massnahmen für behindertengerechtes Bauen.
-2
-Räume und Anlageteile, welche den Richtlinien zu dieser Verordnung
-nicht entsprechen, können subventioniert werden bei Umbauten und Sa-
-
-1.7.2004
-
-Schulbauverordnung
 
 421.300
 
-nierungen bestehender Gebäude und Anlagen, wenn dadurch die schulischen Bedürfnisse trotzdem erfüllt werden.
-Art. 9
+Beitragsberechtigung und Beitragsleistung
+
+Art. 7
+1 Beitragsberechtigt sind:
+Beitragsberechtigung
+a) die von der Volksschule für den lehrplanmässigen Unterricht benötigten Räume, Anlagen und Einrichtungen sowie eine angemessene
+Raumreserve;
+b) Räume, die auch anderen Zwecken als jenen der Schule dienen, im
+Verhältnis der Benützung durch die Schule;
+c) Umbauten bestehender Schulräume, sofern dadurch eine wesentliche
+Verbesserung ungenügender schulischer Verhältnisse erfolgt;
+d) die Erschliessungs- und Umgebungsarbeiten innerhalb des erforderlichen Grundstückes, soweit sie für die Schule notwendig sind;
+e) das von der Schule benötigte Mobiliar in den subventionsberechtigten Räumen, das im Zusammenhang mit dem Bau angeschafft
+wird;
+f) Massnahmen für behindertengerechtes Bauen, die im Zusammenhang
+mit dem Bau realisiert werden.
+2
+Räume und Anlageteile, welchen den Richtlinien zu dieser Verordnung
+nicht entsprechen, können subventioniert werden bei Umbauten bestehender Gebäude und Anlagen, wenn dadurch eine schulische Verbesserung
+erreicht wird.
+Art. 8
 Nicht beitragsberechtigt sind insbesondere:
-1. Kosten für den Erwerb und für die Erschliessung des Grundstückes;
-2. Baunebenkosten;
-3. Unterhaltsarbeiten an Gebäuden und Anlagen;
-4. Provisorien.
-
-Nicht beitragsberechtigt
-
-Art. 10
-Gebäude, Einrichtungen und Anlagen werden nur in einfacher und fach- Anforderungen
-gemässer Ausführung subventioniert, die Gebäudekosten nur bis zu einer
-von der Regierung bestimmten pauschalen Kosteneinheit.
-Art. 11
+Keine Beitragsberechtigung
+a) Kosten für den Erwerb und für die Erschliessung des Grundstückes;
+b) Baunebenkosten;
+c) Unterhaltsarbeiten an Gebäuden und Anlagen;
+d) Provisorien;
+e) werterhaltende und energetische Sanierungen;
+f) Ersatzneubauten, die aufgrund unzureichender Unterhaltsmassnahmen von bestehenden Schulanlagen erforderlich werden;
+g) Abwartswohnung;
+h) Pflichtschutzräume.
+Art. 9
+Die anrechenbaren Kosten ermitteln sich in der Regel aus der anrechen- Anrechenbare
+Kosten
+baren Nutzfläche und dem Kostenansatz pro m2 Nutzfläche.
+2 Die anrechenbaren Nutzflächen (NF nach SIA 416/DIN 277) werden
+aufgrund des genehmigten Raumprogramms ermittelt.
 1
-Die Baubeiträge für Schul- und Schulsportanlagen werden nach der Fi- Beitragssatz
-nanzkraft der Gemeinden wie folgt abgestuft:
+
+Der Kostenansatz pro m2 Nutzfläche wird von der Regierung bestimmt
+und in der Regel als Pauschale festgelegt.
+
+3
+
+3
+
+421.300
+
+Beitragssatz und
+Beitragsleistung
+
+Schulbauverordnung
+Art. 10
+Die Beiträge für Schul- und Schulsportanlagen werden nach der Finanzkraft der Gemeinden abgestuft. Sie betragen in Prozenten der anrechenbaren Kosten:
 Finanzkraftgruppe 1
 10
 %
-der anrechenbaren Kosten
 Finanzkraftgruppe 2
-17,5 %
-der anrechenbaren Kosten
+17.5
+%
 Finanzkraftgruppe 3
 25
 %
-der anrechenbaren Kosten
 Finanzkraftgruppe 4
-32,5 %
-der anrechenbaren Kosten
+32.5
+%
 Finanzkraftgruppe 5
 40
 %
-der anrechenbaren Kosten
-2
-Bei der Errichtung von Schul- und Schulsportanlagen durch mehrere Gemeinden mit verschiedener Finanzkraft gelangt ein Mischsatz unter Berücksichtigung der Bevölkerungszahl und der Anzahl schulpflichtiger Kinder zur Anwendung.
+2 Bei der Errichtung von Schul- und Schulsportanlagen durch mehrere Gemeinden mit verschiedener Finanzkraft gelangt ein Mischsatz unter
+Berücksichtigung der Bevölkerungszahl und der Anzahl schulpflichtiger
+Kinder zur Anwendung.
 3
-Dient die Schul- und Schulsportanlage mehreren Gemeinden, kann überdies ein Zentralisierungszuschlag gewährt werden.
-4
-Kindergartenanlagen werden in Gemeinden, welche der Finanzkraftgruppe 4 oder 5 angehören, mit 40 Prozent der anrechenbaren Kosten subventioniert.
-Art. 12
+Bei der Festlegung der Beitragsleistung werden Beiträge und Zuwendungen Dritter nicht in Abzug gebracht.
 1
-Die Ausrichtung kantonaler Beiträge wird verweigert, wenn die Bauar- Verweigerung,
-oder
-beiten ohne das Vorliegen der Projektgenehmigung und Subventionszusi- Kürzung
+
+IV.
+Bauausführung
+
+Projektänderungen
+
+Beitragszahlung
+
+Verweigerung,
+Kürzung oder
 Rückforderung
-cherung der Regierung (Phase III) begonnen werden.
 von Beiträgen
-2
-Beiträge können verweigert, gekürzt oder zurückgefordert werden, wenn
-die Submissiongesetzgebung nicht eingehalten wird.
 
-1.7.2004
+4
 
-3
+Bauausführung und Auszahlung
 
-421.300
+Art. 11
+Gebäude, Einrichtungen und Anlagen werden nur in einfacher und fachgemässer Ausführung subventioniert.
+Art. 12
+Wesentliche Änderungen am Bauvorhaben sowie Änderungen, welche
+eine Anpassung der Beitragsleistung zur Folge haben können, sind dem
+HBA unverzüglich mitzuteilen. Für eine Anpassung der Beitragszusicherung ist ein entsprechendes Gesuch einzureichen.
+Art. 13
+Zur Beitragszahlung sind dem HBA die Bauabrechnung, das Raumprogramm und die Revisionspläne zweifach einzureichen.
+2 Teilzahlungen werden aufgrund des Baufortschrittes auf Gesuch der
+Schulträgerschaft geleistet.
+3 Nach Bauvollendung und Einreichung der Bauabrechnung sowie der
+Revisionspläne wird die Schlusszahlung ausgerichtet.
+4
+Die Ausrichtung der Teil- und Schlusszahlungsbeträge erfolgt im Rahmen der im Budget des Kantons bereitgestellten Mittel.
+1
+
+Art. 14
+Die Ausrichtung kantonaler Beiträge wird verweigert, wenn die Bauarbeiten ohne das Vorliegen der Bedarfsanerkennung und der Beitragszusicherung begonnen werden.
+1
 
 Schulbauverordnung
 
-IV.
-Projektänderungen
+421.300
 
-Bauabrechnung
-
-Beitragszahlungen
-
-Erstattungen,
-Berücksichtigung
-Beiträge Dritter
-
-Bauausführung und Abrechnung
-
-Art. 13
-Wesentliche Änderungen am genehmigten Bauprojekt sowie Änderungen,
-welche eine Anpassung der Beitragsleistung zur Folge haben können, sind
-dem Departement unverzüglich mitzuteilen. Für eine Anpassung der Beitragszusicherung ist ein entsprechendes Gesuch einzureichen.
-Art. 14
-Zur Beitragsabrechnung sind dem Hochbauamt die Bauabrechnung und
-die Revisionspläne einzureichen.
-Art. 15
-1
-Teilzahlungen werden aufgrund des Baufortschrittes auf Gesuch der Trägerschaft ausbezahlt.
-2
-Nach Bauvollendung und Vorliegen der Bauabrechnung prüft das Hochbauamt, ob bei der Projektverwirklichung alle Auflagen, Bedingungen und
-Gesetzesgrundlagen eingehalten wurden und rechnet den kantonalen Baubeitrag ab.
-3
-Die Ausrichtung der Teil- und Schlusszahlungsbeträge erfolgt im Rahmen der im Voranschlag des Kantons bereitgestellten Mittel.
-Art. 16
-1)Subventionierte Bauten, Anlagen und Einrichtungen haben der Schule
+Subventionierte Bauten, Anlagen und Einrichtungen haben der Schule
 jederzeit unbeschränkt und in einwandfreiem Zustand zur Verfügung zu
 stehen. Bei Zweckentfremdung ist der Kantonsbeitrag anteilmässig zu erstatten. Die Regierung kann in Ausnahmefällen auf Gesuch hin von einer
 Rückforderung absehen. Bei der Ermittlung des zu erstattenden Betrages
-wird eine jährliche lineare Abschreibung von 5 Prozent des gewährten
+wird eine jährliche lineare Abschreibung von fünf Prozent des gewährten
 Kantonsbeitrags zugrunde gelegt.
+3 Bei Nichteinhalten der Subventionsbedingungen und der Submissionsgesetzgebung sowie vorsätzlich unrichtigen Gesuchseingaben können Beiträge ganz oder teilweise gekürzt oder zurückgefordert werden.
 2
-Bei Nichteinhalten der Subventionsbedingungen und vorsätzlich unrichtiger Orientierung der Subventionsbehörde können die Beitragszusicherung zurückgezogen und ausbezahlte Beiträge zurückgefordert werden.
-3
-Bei der Ermittlung der anrechenbaren Kosten werden Beiträge und Zuwendungen Dritter nicht in Abzug gebracht. Sofern Beiträge und Zuwendungen Dritter die Gesamtaufwendungen für das beitragsberechtigte Bauvorhaben übersteigen, wird der Kantonsbeitrag um den die Gesamtkosten
-übersteigenden Teil gekürzt.
-1
-
-1) Fassung gemäss RB vom 6. April 2004; tritt am 1. April 2004 in Kraft
-
-4
-
-1.7.2004
-
-Schulbauverordnung
 
 V.
 
-421.300
-
 Schlussbestimmungen
 
+Art. 15
+Die Regierung erlässt Richtlinien zu dieser Verordnung, welche die Richtlinien
+Anforderungen an die Beitragsleistungen präzisieren.
+Art. 16
+Gesuche, die vor Inkrafttreten dieser Verordnung eingereicht wurden, Übergangsbestimmung
+richten sich nach neuem Recht.
 Art. 17
-Die Regierung erlässt Richtlinien zu dieser Verordnung, in welcher die Richtlinien
-Anforderungen für Beitragsleistungen an Kindergarten-, Schul- und
-Schulsportanlagen festgelegt werden.
-Art. 18
-Diese Verordnung tritt auf den 1. Januar 2002 in Kraft und ersetzt die Ver- In-Kraft-Treten
-ordnung über den Bau und die Einrichtung von Schul- und Schulsportanlagen vom 14. Juli 1992 1).
+Diese Verordnung ersetzt die Verordnung über den Bau und die Einrich- Aufhebung
+tung von Schul- und Schulsportanlagen vom 18. Dezember 2001 1) und bisherigen
+Rechts,
+tritt auf den 1. Juli 2010 in Kraft.
+Inkrafttreten
 
-1) AGS 1992, 2670; AGS 1993, 2889; AGS 1998, 4052 und 4183
-
-1.7.2004
+1) AGS 2001, KA 2001_4223
 
 5

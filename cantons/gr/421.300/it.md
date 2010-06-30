@@ -1,21 +1,21 @@
 ---
 jurisdiction: "GR"
 number: "421.300"
-title: "Verordnung über den Bau und die Einrichtung von Schul- und Schulsportanlagen"
+title: "Verordnung über die Subventionierung von Schul- und Schulsportanlagen"
 lang: "it"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/47570/it"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/47575/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8943"
 format: "pdf"
 ---
 
 421.300
 
-Ordinanza sulla costruzione e l'attrezzatura di
-edifici e impianti ad uso scolastico e per lo sport
-nelle scuole (Ordinanza sulle costruzioni scolastiche)
-emanata dal Governo il 18 dicembre 2002
-visto l'art. 53 cpv. 4 della legge scolastica 1)
+Ordinanza sul sovvenzionamento di edifici e
+impianti sportivi scolastici (Ordinanza sulle
+costruzioni scolastiche)
+emanata dal Governo il 29 giugno 2010
+visto l'art. 53 cpv. 6 della legge scolastica 1)
 
 I.
 
@@ -23,240 +23,276 @@ Disposizioni generali
 
 Art. 1
 1
-La presente ordinanza viene applicata per edifici e impianti che giusta la Campo di validità
-legge scolastica 2) hanno diritto a sussidi.
+La presente ordinanza si applica per edifici e impianti aventi diritto a Campo
+sussidi conformemente alla legge scolastica 2) e alla legge sulle scuole d'applicazione
+dell'infanzia 3).
 2
-Per edifici e impianti che giusta la legge sulla formazione
-professionale 3) e la legge sulle scuole dell'infanzia 4) hanno diritto a
-sussidi fa stato per analogia la presente ordinanza.
+La presente ordinanza vale per analogia per edifici e impianti aventi
+diritto a sussidi conformemente alla LFPFC 4).
 Art. 2
+1
+Il Dipartimento competente è il Dipartimento costruzioni, trasporti e Competenza
+foreste (DCTF).
+2
+L'Ufficio edile (UE) provvede all'esecuzione della presente ordinanza.
+Esso assicura il coordinamento all'interno dell'Amministrazione e può
+coinvolgere i servizi cantonali competenti per l'esame e la rettifica delle
+domande inoltrate, segnatamente in relazione al fabbisogno scolastico.
+3
+Nel settore della formazione professionale, l'esecuzione compete all'Ufficio della formazione professionale (UCFP).
+Art. 3
 Per l'aggiudicazione di commesse di costruzione, fornitura e servizi de- Appalti pubblici
 vono essere osservate le disposizioni della legislazione sugli appalti pubblici.
 
-II.
-
-Pianificazione e progettazione
-
-Art. 3
-1
-Prima della i responsabili della scuola devono comprovare la necessità Comprova della
-necessità
-del progetto edilizio.
-2
-Per la valutazione della comprova circa la necessità devono essere inoltrati al Dipartimento i documenti necessari.
-Art. 4
-1
-Inoltro dei
-I progetti vengono inoltrati di regola in tre fasi.
-progetti
-2
-Le domande d'approvazione di programma degli spazi, progetto preliminare e progetto edilizio devono essere presentate in triplice copia al
 1) CSC 421.000
 2) CSC 421.000
-3) CSC 430.000
-4) CSC 420.500
+3) CSC 420.500
+4) CSC 430.000
+
+1.7.2010
 
 1
 
 421.300
 
 Ordinanza sulle costruzioni scolastiche
-Dipartimento, il quale chiamerà a consulto gli uffici cantonali competenti
-per l'esame e la revisione dei progetti.
 
-Fase I /
+II.
+Fasi
+
+Dimostrazione
+della necessità,
+riconoscimento
+della necessità
+
 Programma degli
-spazi
+spazi, garanzia di
+sussidio
 
-Fase II /
-Progetto
-preliminare
+2
 
-Fase III /
-Progetto di
-costruzione
+Presentazione ed evasione delle domande
 
+Art. 4
+Di norma la procedura si articola nelle due fasi "dimostrazione della
+necessità/riconoscimento della necessità" e "programma degli
+spazi/garanzia di sussidio".
 Art. 5
-Per il programma degli spazi allestito in base alla comprova della necessità occorre l'approvazione del Dipartimento, il quale si occupa del
-coordinamento amministrativo interno.
+1
+Prima di stabilire il programma degli spazi, l'ente scolastico deve dimostrare la necessità del progetto di costruzione e presentare all'UE la
+seguente documentazione in duplice copia:
+a) descrizione della necessità e del progetto di costruzione;
+b) indicazioni sull'infrastruttura scolastica esistente;
+c) numero di scolari e relativa evoluzione nei prossimi dieci anni;
+d) descrizione dei miglioramenti scolastici conseguibili;
+e) dimostrazione dell'assenza di alternative nella regione.
+2
+Il Governo riconosce la necessità, se i seguenti presupposti sono
+cumulativamente soddisfatti:
+a) sono dimostrati deficit edilizi in relazione all'insegnamento secondo
+il programma didattico;
+b) la necessità è dimostrata per almeno dieci anni, sulla base del numero
+di scolari e di utenti;
+c) è esclusa una copertura del bisogno attraverso un utilizzo cooperativo
+di infrastrutture esistenti nella regione.
+3
+Il riconoscimento della necessità viene meno se la documentazione
+necessaria per il riconoscimento del programma degli spazi conformemente all'articolo 6 non viene presentata entro un anno.
 Art. 6
 1
-Il progetto preliminare deve essere inoltrato in triplice copia al
-Dipartimento, unitamente a tutti i documenti necessari.
+Sulla base della necessità riconosciuta dal Governo, l'ente scolastico
+deve presentare in duplice copia all'UE la documentazione seguente:
+a) programma degli spazi: spazi con indicazione della superficie utile,
+articolati per aree di utilizzazione, nonché rappresentazione sinottica
+dello "stato reale/ideale" e della "differenza" che ne risulta;
+b) piani dell'edificio scolastico esistente. Studi di progetto o di fattibilità
+in caso di progetti di trasformazione e ampliamento, per illustrare il
+programma degli spazi e il progetto di costruzione;
+c) stima approssimativa dei costi sulla base di un metodo di calcolo
+appropriato e conforme allo stato di pianificazione.
 2
-Il Governo prende sostanzialmente posizione sul progetto preliminare,
-decide in merito al diritto di percepire sussidi, prevede la prestazione contributiva e rilascia raccomandazioni o istruzioni per l'ulteriore elaborazione del progetto preliminare.
-Art. 7
-1
-Il progetto di costruzione riveduto deve essere inoltrato in triplice copia
-al Dipartimento.
-2
-Il Governo approva il progetto di costruzione e determina le percentuali
-dei costi aventi diritto a sussidio e delle prestazioni contributive.
+Il Governo approva il programma degli spazi e garantisce il relativo
+sussidio cantonale.
+3
+La garanzia di sussidio decade se i lavori di costruzione non vengono
+iniziati entro tre anni.
+
+1.7.2010
+
+Ordinanza sulle costruzioni scolastiche
 
 III.
-Diritto a sussidio
-
-2
-
-Sussidi
-
-Art. 8
-1
-Sono sussidiabili secondo le aliquote fissate dal Governo:
-1. i locali, gli impianti e le attrezzature necessari all'insegnamento prescritto dal programma per le scuole popolari nonché un'adeguata riserva di locali,
-2. di regola un appartamento per il bidello, per quanto comprovato il bisogno,
-3. i locali protetti obbligatori,
-4. i locali che servono anche a scopi estranei alla scuola, in ragione
-dell'uso che ne farà la scuola,
-5. le modifiche di locali esistenti se servono a migliorare sostanzialmente situazioni scolastiche insoddisfacenti,
-6. i lavori d'infrastruttura e dei dintorni entro il fondo necessario se indispensabile per la scuola,
-7. il mobilio necessario alla scuola nei locali aventi diritto a sussidio,
-che viene acquistato in relazione alla costruzione,
-8. le misure adeguate per edifici conformi alle esigenze degli handicappati.
-
-Ordinanza sulle costruzioni scolastiche
 
 421.300
 
+Diritto a sussidio e sussidio
+
+Art. 7
+1
+Diritto a sussidio
+Hanno diritto a sussidio:
+a) gli spazi, gli impianti e le attrezzature necessari all'insegnamento
+secondo il programma didattico per le scuole popolari, nonché
+un'adeguata riserva di spazio;
+b) gli spazi che servono anche a scopi estranei a quelli della scuola, in
+misura dell'utilizzo da parte della scuola;
+c) le modifiche di spazi esistenti, se servono a migliorare sostanzialmente situazioni scolastiche insoddisfacenti;
+d) i lavori di urbanizzazione e i lavori esterni nel perimetro del fondo
+necessario, se indispensabili per la scuola;
+e) il mobilio necessario alla scuola negli spazi aventi diritto a sussidio
+acquistato in relazione alla costruzione;
+f) misure per una costruzione conforme alle esigenze dei portatori di
+handicap realizzate in relazione alla costruzione.
 2
-Locali e parti di impianto che non corrispondono alle direttive riferite a
-questa ordinanza, possono essere sovvenzionati nell’ambito di trasformazioni e risanamenti di edifici ed impianti esistenti, se con ciò vengono
-ugualmente soddisfatte le esigenze scolastiche.
-
-Art. 9
-Non sono sussidiabili in particolare:
-1. i costi per l'acquisto e l'urbanizzazione del fondo;
-2. i costi accessori di costruzione;
-3. i lavori di manutenzione a edifici e impianti;
-4. provvisori.
-
-Non avente diritto
+Spazi e parti di impianto che non corrispondono alle direttive relative
+alla presente ordinanza, possono essere sovvenzionati nell'ambito di trasformazioni e risanamenti di edifici e impianti esistenti, se ciò porta a un
+miglioramento della scuola.
+Art. 8
+Assenza di diritto
+Non hanno diritto a sussidio in particolare:
 a sussidio
+a) i costi per l'acquisto e l'urbanizzazione del fondo;
+b) i costi accessori di costruzione;
+c) i lavori di manutenzione a edifici e impianti;
+d) gli spazi provvisori;
+e) i risanamenti volti a conservare il valore e i risanamenti energetici;
+f) le nuove costruzioni sostitutive resesi necessarie a seguito di
+un'insufficiente manutenzione di edifici scolastici esistenti;
+g) l'abitazione per il bidello;
+h) i rifugi obbligatori.
+Art. 9
+1
+I costi computabili si calcolano di norma in ragione della superficie utile Costi computabili
+computabile e dell'aliquota di costo per m2 di superficie utile.
+2
+Le superfici utili (SU secondo norma SIA 416/DIN 277) computabili
+vengono calcolate sulla base del programma degli spazi approvato.
+3
+L'aliquota di costo per m2 di superficie utile viene determinata dal
+Governo e di norma stabilita quale forfetaria.
+
+1.7.2010
+
+3
+
+421.300
+
+Aliquota e
+sussidio
+
+Ordinanza sulle costruzioni scolastiche
 
 Art. 10
-Edifici, attrezzature ed impianti vengono sovvenzionati solo se eseguiti in Requisiti
-maniera semplice e a regola d’arte, le spese per l’edificio solo fino ad
-un’unità di spesa forfettaria fissata dal Governo.
-Art. 11
 1
-I sussidi edilizi per impianti scolastici e per lo sport nelle scuole vengono Aliquota di
-classificati a seconda della capacità finanziaria dei comuni nel modo sussidio
-seguente:
-capacità finanziaria 1
+I sussidi per edifici e impianti sportivi scolastici vengono graduati
+secondo la capacità finanziaria dei comuni. In percento dei costi computabili, essi ammontano a:
+gruppo di capacità finanziaria 1
 10
 %
-dei costi computabili
-capacità finanziaria 2
-17,5 %
-dei costi computabili
-capacità finanziaria 3
+gruppo di capacità finanziaria 2
+17.5
+%
+gruppo di capacità finanziaria 3
 25
 %
-dei costi computabili
-capacità finanziaria 4
-32,5 %
-dei costi computabili
-capacità finanziaria 5
+gruppo di capacità finanziaria 4
+32.5
+%
+gruppo di capacità finanziaria 5
 40
 %
-dei costi computabili
 2
-Nel caso che più comuni con una capacità finanziaria diversa erigano
-una scuola o un impianto per lo sport nella scuola, viene applicato un
-tasso misto, tenendo conto del numero degli abitanti e dei bambini sottoposti all’obbligo scolastico.
+Nel caso in cui più comuni con una capacità finanziaria diversa costruiscano un edificio o un impianto sportivo scolastico, viene applicata un'aliquota mista, in considerazione del numero di abitanti e di bambini
+soggetti all'obbligo scolastico.
 3
-Se un'infrastruttura scolastica o per lo sport nella scuola serve a più
-comuni, può essere inoltre concesso un supplemento di centralizzazione.
-4
-Nei comuni che fanno parte del gruppo di capacità finanziaria 4 o 5, le
-scuole dell’infanzia vengono sovvenzionate con il 40 percento dei costi
-computabili.
-Art. 12
-1
-Il versamento di sussidi cantonali viene negato, se i lavori di costruzione Rifiuto, riduzione
-rimborso di
-vengono iniziati senza l'approvazione del progetto e la garanzia di sussi- osussidi
-diamento del Governo (fase III).
-2
-Dei sussidi possono essere rifiutati, ridotti o ne può essere chiesto il rimborso, se non viene rispettata la legislazione sugli appalti pubblici.
-
-3
-
-421.300
-
-Ordinanza sulle costruzioni scolastiche
+Al momento di determinare il sussidio, non vengono dedotti contribuiti e
+donazioni da parte di terzi.
 
 IV.
+Esecuzione dei
+lavori
+
 Modifiche del
 progetto
 
-Conteggio
-edilizio
-
-Versamento dei
-sussidi
-
-Rimborsi,
-considerazione
-dei sussidi di terzi
-
-Esecuzione dei lavori e conteggio
-
-Art. 13
-Sostanziali modifiche del progetto di costruzione approvato nonché modifiche che potrebbero comportare un adeguamento della prestazione contributiva, devono essere comunicate senza indugio al Dipartimento. Per un
-adeguamento della garanzia di sussidio deve essere presentata una relativa
-domanda.
-Art. 14
-Per il computo del sussidio devono essere inoltrati all'Ufficio edile il conteggio delle spese di costruzione ed i piani di revisione.
-Art. 15
-1
-In base al progredire dei lavori di costruzione vengono versati pagamenti
-parziali su richiesta dell'ente committente.
-2
-Una volta ultimati i lavori e allestito il conteggio edilizio l'ufficio edile
-verifica se nella realizzazione del progetto sono stati rispettati tutti gli
-oneri, le condizioni e le basi legali e calcola il sussidio edilizio cantonale.
-3
-Il versamento degli importi parziali e finali avviene nel quadro dei mezzi
-a disposizione nel preventivo del Cantone.
-Art. 16
-1)Le costruzioni, attrezzature e gli impianti sussidiati devono sempre essere a disposizione della scuola illimitatamente e in perfetto stato. In caso
-di destinazione ad altro scopo il sussidio cantonale deve essere rimborsato
-pro rata. Su richiesta, il Governo può eccezionalmente prescindere da un
-rimborso. All'atto di accertare l'importo da rimborsare, ci si basa su un
-ammortamento lineare annuo del 5 percento del sussidio cantonale
-concesso.
-2
-Se non vengono osservate le condizioni di sussidiamento o si danno intenzionalmente informazioni inesatte all'autorità competente, può venire
-revocata la promessa di sussidio e preteso il rimborso dei sussidi già versati.
-3
-All’atto di accertare i costi computabili, sussidi e sovvenzioni da parte di
-terzi non vengono dedotti. Qualora sussidi e sovvenzioni da parte di terzi
-superino le spese complessive per il progetto di costruzione, il sussidio
-cantonale viene ridotto della parte che supera le spese complessive.
-1
-
-1) Testo giusta DG del 6 apr. 2004; entra in vigore il 1° apr. 2004
+Versamento del
+sussidio
 
 4
 
-Ordinanza sulle costruzioni scolastiche
+Esecuzione dei lavori e versamento
 
-V.
+Art. 11
+Vengono sovvenzionati unicamente edifici, attrezzature e impianti realizzati in modo semplice e a regola d'arte.
+Art. 12
+Modifiche sostanziali del progetto di costruzione, nonché modifiche che
+potrebbero comportare un adeguamento dei sussidi, devono essere
+comunicate senza indugio all'UE. Per un adeguamento della garanzia di
+sussidio deve essere presentata una relativa domanda.
+Art. 13
+1
+Per il versamento del sussidio vanno inoltrati in duplice copia all'UE il
+conteggio finale dei costi di costruzione, il programma degli spazi e i
+piani di revisione.
+2
+Su richiesta dell'ente scolastico, vengono versati acconti in base al
+progredire dei lavori di costruzione.
+3
+Dopo il completamento dei lavori e la presentazione del conteggio finale
+dei costi di costruzione, nonché dei piani di revisione viene effettuato il
+pagamento a saldo.
+4
+Il versamento degli acconti e dell'importo a saldo avviene nel limite dei
+mezzi messi a disposizione nel preventivo del Cantone.
+
+1.7.2010
+
+Ordinanza sulle costruzioni scolastiche
 
 421.300
 
+Art. 14
+1
+Il versamento di sussidi cantonali viene negato, se i lavori di costruzione Negazione,
+o
+vengono iniziati in assenza del riconoscimento della necessità e della riduzione
+rimborso di
+garanzia di sussidio.
+sussidi
+2
+Le costruzioni, gli impianti le attrezzature sovvenzionati devono sempre
+essere a disposizione della scuola, senza limitazioni e in perfetto stato. In
+caso di destinazione ad altro scopo il sussidio cantonale deve essere
+rimborsato proporzionalmente. In casi eccezionali, su richiesta il Governo
+può prescindere da un rimborso. Al momento di accertare l'importo da
+rimborsare, ci si basa su un ammortamento lineare annuo del cinque percento del sussidio cantonale concesso.
+3
+In caso di inosservanza delle condizioni di sovvenzionamento e della
+legislazione in materia di appalti pubblici, nonché in caso di presentazione
+intenzionale di domande inesatte i sussidi possono essere negati o ridotti
+oppure può esserne richiesto il rimborso integrale o parziale.
+
+V.
+
 Disposizioni finali
 
+Art. 15
+Il Governo emana direttive relative alla presente ordinanza che precisano i Direttive
+requisiti posti ai sussidi.
+Art. 16
+Le domande presentate prima dell'entrata in vigore della presente ordi- Disposizione
+transitoria
+nanza si conformano al nuovo diritto.
 Art. 17
-Il Governo emana direttive concernenti la presente ordinanza, in cui ven- Direttive
-gono stabiliti i requisiti per prestazioni contributive a scuole dell’infanzia,
-impianti scolastici e per lo sport nelle scuole.
-Art. 18
-La presente ordinanza entra in vigore il 1° gennaio 2002 e sostituisce l'or- Entrata in vigore
-dinanza sulla costruzione e l'attrezzatura di edifici e impianti ad uso scolastico e per lo sport nelle scuole del 14 luglio 1992 1).
+La presente ordinanza sostituisce l'ordinanza sulla costruzione e l'attrezza- Abrogazione del
+previgente,
+tura di edifici e impianti ad uso scolastico e per lo sport nelle scuole del diritto
+entrata in vigore
+1) ed entra in vigore il 1° luglio 2010.
+18 dicembre 2001
 
-1) AGS 1992, 2670; AGS 1993, 2889; AGS 1998, 4052 e 4183
+1) AGS 2001, FUC 2001_4223
+
+1.7.2010
 
 5
