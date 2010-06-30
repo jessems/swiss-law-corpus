@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "351"
 title: "Gewaltschutzgesetz"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/131615/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/131616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23422"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ den Sachverhalt fest und ordnet umgehend die zum Schutz der gefähr- Anordnung;
 Geltung
 deten Personen notwendigen Massnahmen an.
 
-1. 4. 07 - 56
+1. 7. 10 - 69
 
 1
 
@@ -132,10 +132,10 @@ nicht verzögern.
 der Schutzmassnahmen ab oder heisst das Gesuch um Verlängerung Entscheid
 der Massnahmen gut, wenn der Fortbestand der Gefährdung glaubhaft
 ist. Es kann eine andere Schutzmassnahme gemäss § 3 Abs. 2 anordnen.
-2 Es entscheidet endgültig. Bei Gesuchen um Verlängerung, Änderung oder Aufhebung von Schutzmassnahmen entscheidet es vorläufig, wenn die Gesuchsgegnerin oder der Gesuchsgegner nicht angehört
-worden ist.
+2 Bei Gesuchen um Verlängerung, Änderung oder Aufhebung von
+Schutzmassnahmen entscheidet das Gericht vorläufig, wenn die Gesuchsgegnerin oder der Gesuchsgegner nicht angehört worden ist.9
 
-1. 4. 07 - 56
+1. 7. 10 - 69
 
 3
 
@@ -157,6 +157,13 @@ Tagen, um gegen den Entscheid Einsprache zu erheben. Die Fristansetzung erfolgt 
 vorläufigen Entscheid sein Bewenden habe.
 2 Die Einsprache ist schriftlich begründet zu erheben. Ihr kommt
 keine aufschiebende Wirkung zu.
+
+Beschwerde ans
+Verwaltungsgericht
+
+§ 11 a.8 1 Gegen Entscheide des zuständigen Gerichts kann innert
+fünf Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
+2 Dem Lauf der Beschwerdefrist und der Einreichung der Beschwerde kommt keine aufschiebende Wirkung zu.
 
 Kosten
 
@@ -184,16 +191,17 @@ Verlängerung
 stellt die Polizei innert 24 Stunden ab Beginn des Gewahrsams dem
 zuständigen Gericht gemäss § 8 Abs. 2 einen begründeten Antrag auf
 Verlängerung.
-2 Das Gericht hört die gefährdende Person an und entscheidet innert
-zwei Arbeitstagen ab Antragseingang. Die Verlängerung erfolgt für
-längstens vier Tage. Die §§ 60 ff. StPO4 sind sinngemäss anzuwenden.
-3 Der Entscheid des Gerichts ist endgültig.
 
 4
 
 Gewaltschutzgesetz (GSG)
 
 351
+
+2 Das Gericht hört die gefährdende Person an und entscheidet innert
+zwei Arbeitstagen ab Antragseingang. Die Verlängerung erfolgt für
+längstens vier Tage. Die §§ 60 ff. StPO4 sind sinngemäss anzuwenden.
+3 Der Entscheid ist mit Beschwerde beim Verwaltungsgericht anfechtbar. § 11 a gilt sinngemäss.9
 
 E. Flankierende Massnahmen
 § 15. 1 Leben Unmündige im Haushalt der gefährdeten oder Informationsgefährdenden Person, so teilt die Polizei die angeordneten Schutz- und Mitteilungspflichten
@@ -217,7 +225,7 @@ der mit häuslicher Gewalt befassten Behörden und Beratungsstellen. Weiterbildu
 Fragen der häuslichen Gewalt.
 3 Er unterstützt die Tätigkeit entsprechender Organisationen, insbesondere für vorbeugende Massnahmen zur Verminderung der Gewalt.
 
-1. 4. 07 - 56
+1. 7. 10 - 69
 
 5
 
@@ -231,7 +239,7 @@ geltenden
 Rechts
 
 § 19. Das Gerichtsverfassungsgesetz vom 13. Juni 19763 wird wie
-folgt geändert: . . .6
+folgt geändert: . . .7
 
 1
 
@@ -240,7 +248,12 @@ ABl 2005, 762.
 3 LS 211.1.
 4 LS 321.
 5 SR 311.0.
-6 Text siehe OS 61, 445.
+6 SR 312.
+7 Text siehe OS 61, 445.
+8 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
+9 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
 2
 
 6
