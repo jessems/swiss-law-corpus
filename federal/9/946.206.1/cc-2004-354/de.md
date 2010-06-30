@@ -4,8 +4,8 @@ sr: "946.206.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/354"
 title: "Verordnung vom 18. Mai 2004 über die Einziehung eingefrorener irakischer Gelder und wirtschaftlicher Ressourcen und deren Überweisung an den Development Fund for Iraq"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/354/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-354-20070701-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/354/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-354-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Einziehung eingefrorener irakischer Gelder
 und wirtschaftlicher Ressourcen und deren Überweisung
 an den Development Fund for Iraq
-vom 18. Mai 2004 (Stand am 1. Juli 2007)
+vom 18. Mai 2004 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -77,10 +77,12 @@ Inkrafttreten und Geltungsdauer
 
 1 Diese Verordnung tritt am 1. Juli 2004 in Kraft und gilt bis zum 30. Juni 2007.
 2 Die Geltungsdauer der Verordnung wird bis zum 30. Juni 2010 verlängert.4
+3 Die Geltungsdauer der Verordnung wird bis zum 30. Juni 2013 verlängert.5
 
 3
 
 4
+5
 
 2
 
@@ -89,3 +91,5 @@ Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
 in Kraft seit 1. Jan. 2007 (AS 2006 4705).
 Eingefügt durch Ziff. I der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
 (AS 2007 2789).
+Eingefügt durch Ziff. I der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2805).
