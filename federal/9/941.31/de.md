@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Bundesgesetz vom 20. Juni 1933 über die Kontrolle des Verkehrs mit Edelmetallen und Edelmetallwaren (Edelmetallkontrollgesetz, EMKG)"
 short: "EMKG"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20080701-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Edelmetallwaren
 941.31
 
 (Edelmetallkontrollgesetz, EMKG)1
-vom 20. Juni 1933 (Stand am 1. Juli 2008)
+vom 20. Juni 1933 (Stand am 1. Juli 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 2, 31sexies und 34ter Buchstabe g
@@ -49,26 +49,20 @@ c.
 
 zur Rückgewinnung von Edelmetallen verwendbares edelmetallhaltiges Material.
 
-4 Edelmetallwaren sind Waren, die ganz aus Edelmetallen mit einem
-
-gesetzlichen Feingehalt bestehen, sowie Waren aus Edelmetallen mit
-einem gesetzlichen Feingehalt in Verbindung mit nichtmetallischem
-Material. Ausgenommen sind Münzen aus Edelmetallen.
-
-AS 50 345 und BS 10 130
+BS 10 130
 1
 Fassung gemäss Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992,
-in Kraft seit 1. April 1993 (SR 232.11).
+in Kraft seit 1. April 1993 (AS 1993 274; BBl 1991 I 1).
 2
 [BS 1 3; AS 1981 1244]
 3
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 4
 BBl 1931 I 888
 5
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 
 1
 
@@ -76,37 +70,35 @@ Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
 
 Handel
 
-5 Mehrmetallwaren
+4 Edelmetallwaren sind Waren, die ganz aus Edelmetallen mit einem
 
-sind Waren, die aus Edelmetallen mit einem
-gesetzlichen Feingehalt und unedlen Metallen zusammengesetzt sind.
+gesetzlichen Feingehalt bestehen, sowie Waren aus Edelmetallen mit
+einem gesetzlichen Feingehalt in Verbindung mit nichtmetallischem
+Material. Ausgenommen sind Münzen aus Edelmetallen.
+5 Mehrmetallwaren sind Waren, die aus Edelmetallen mit einem ge-
+
+setzlichen Feingehalt und unedlen Metallen zusammengesetzt sind.
 Art. 26
-
 Plaquéwaren.
 Ersatzwaren
 
 1 Als Plaquéwaren gelten Waren, bei denen eine Schicht aus Edel-
 
 metall mit einer Unterlage aus anderem Material fest verbunden ist.
-2 Die
+2 Die Mindestanforderungen an die Edelmetallschichten sind in An-
 
-Mindestanforderungen an die Edelmetallschichten sind in
-Anhang 1 geregelt. Der Bundesrat legt die Fehlergrenzen fest und
-kann die Bestimmungen des Anhangs der internationalen Entwicklung
-anpassen.
-
+hang 1 geregelt. Der Bundesrat legt die Fehlergrenzen fest und kann
+die Bestimmungen des Anhangs der internationalen Entwicklung anpassen.
 3 Als Ersatzwaren gelten:
 
 a.
 
-Waren aus Edelmetallen, welche die gesetzlichen Mindestfeingehalte nicht erreichen oder den übrigen materiellen
-Anforderungen an Edelmetallwaren nicht genügen;
+Waren aus Edelmetallen, welche die gesetzlichen Mindestfeingehalte nicht erreichen oder den übrigen materiellen Anforderungen an Edelmetallwaren nicht genügen;
 
 b.
 
 Waren, die den Mehrmetall- oder Plaquéwaren entsprechen,
-aber nicht als solche bezeichnet sind oder den materiellen
-Anforderungen an diese Warenkategorien nicht genügen.
+aber nicht als solche bezeichnet sind oder den materiellen Anforderungen an diese Warenkategorien nicht genügen.
 
 Zweiter Abschnitt: Feingehalt
 Art. 3
@@ -129,14 +121,14 @@ Art. 49
 2
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1995 3102; BBl 1993 II 1033).
 
-Verkehr mit Edelmetallen und Edelmetallwaren – BG
+Verkehr mit Edelmetallen und Edelmetallwaren. BG
 
 941.31
 
@@ -164,7 +156,7 @@ gehalts in Verkehr gebracht werden.
 2 Alle Teile einer Edelmetallware müssen mindestens den angegebe-
 
 nen Feingehalt aufweisen. Das Zentralamt für Edelmetallkontrolle
-(Zentralamt kann aus technischen Gründen Ausnahmen vorsehen.
+(Zentralamt) kann aus technischen Gründen Ausnahmen vorsehen.
 3 Waren
 
 aus Platin oder Palladium müssen neben der Feingehaltsangabe einen Hinweis auf die Art des verwendeten Edelmetalls tragen.
@@ -185,13 +177,13 @@ die Art des verwendeten Metalls kenntlich gemacht sein.
 13
 
 Ausdruck gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033). Diese Änd. ist im ganzen Erlass berücksichtigt.
+(AS 1995 3102; BBl 1993 II 1033). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Eingefügt durch Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 
 3
 
@@ -258,13 +250,13 @@ legen.
 4
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Eingefügt durch Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Eingefügt durch Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 
-Verkehr mit Edelmetallen und Edelmetallwaren – BG
+Verkehr mit Edelmetallen und Edelmetallwaren. BG
 
 941.31
 
@@ -322,13 +314,13 @@ alle Forderungen aus diesem Gesetz.
 20
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Fassung gemäss Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992,
-in Kraft seit 1. April 1993 (SR 232.11).
+in Kraft seit 1. April 1993 (AS 1993 274; BBl 1991 I 1).
 Ausdruck gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033). Diese Änd. ist im ganzen Erlass berücksichtigt.
+(AS 1995 3102; BBl 1993 II 1033). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 5
 
@@ -382,15 +374,15 @@ b. Gegenstand
 Die amtliche Prüfung erstreckt sich auf die Richtigkeit und die Zulässigkeit der auf den Waren angebrachten Bezeichnungen.
 
 Eingefügt durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992,
-in Kraft seit 1. April 1993 (SR 232.11).
+in Kraft seit 1. April 1993 (AS 1993 274; BBl 1991 I 1).
 Fassung gemäss Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992,
-in Kraft seit 1. April 1993 (SR 232.11).
+in Kraft seit 1. April 1993 (AS 1993 274; BBl 1991 I 1).
 Aufgehoben durch Anhang Ziff. 135 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 
-Verkehr mit Edelmetallen und Edelmetallwaren – BG
+Verkehr mit Edelmetallen und Edelmetallwaren. BG
 
 941.31
 
@@ -449,9 +441,9 @@ Bestreitungsfalle stellt das Zentralamt die Forderungen fest. …26
 26
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Satz aufgehoben durch Anhang Ziff. 135 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 7
 
@@ -506,13 +498,13 @@ werden, wenn der Herkunftsstaat Gegenrecht hält.
 8
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Fassung gemäss Anhang Ziff. 19 des Zollgesetzes vom 18. März 2005, in Kraft seit
-1. Mai 2007 (SR 631.0).
+1. Mai 2007 (AS 2007 1411; BBl 2004 567).
 [BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang
 Ziff. 7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371
 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6,
@@ -520,7 +512,7 @@ Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6,
 AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005
 (SR 631.0).
 
-Verkehr mit Edelmetallen und Edelmetallwaren – BG
+Verkehr mit Edelmetallen und Edelmetallwaren. BG
 
 941.31
 
@@ -569,14 +561,14 @@ zum Schutz des geistigen Eigentums vorliegt, so teilt es dies dem
 Geschädigten mit. Die Waren können zurückbehalten werden.
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Fassung gemäss Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992,
-in Kraft seit 1. April 1993 (SR 232.11).
+in Kraft seit 1. April 1993 (AS 1993 274; BBl 1991 I 1).
 Fassung gemäss Anhang Ziff. 19 des Zollgesetzes vom 18. März 2005, in Kraft seit
-1. Mai 2007 (SR 631.0).
+1. Mai 2007 (AS 2007 1411; BBl 2004 567).
 Eingefügt durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992
-(SR 232.11). Fassung gemäss Anhang Ziff. 6 des BG vom 22. Juni 2007, in Kraft seit
-1. Juli 2008 (AS 2008 2551 2567; BBl 2006 1).
+(AS 1993 274; BBl 1991 I 1). Fassung gemäss Anhang Ziff. 6 des BG vom 22. Juni 2007,
+in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 
 9
 
@@ -610,8 +602,7 @@ schaften und Genossenschaften des Obligationenrechts40 sowie vergleichbaren ausl
 2 Einzelpersonen müssen im schweizerischen Handelsregister einge-
 
 tragen sein und ihren Wohnsitz in der Schweiz haben. Sie müssen
-einen guten Ruf geniessen und Gewähr für eine einwandfreie
-Geschäftstätigkeit bieten.
+einen guten Ruf geniessen und Gewähr für eine einwandfreie Geschäftstätigkeit bieten.
 3 Die Handelsgesellschaften und Genossenschaften sowie die schwei-
 
 zerischen Zweigniederlassungen ausländischer Gesellschaften müssen
@@ -631,21 +622,21 @@ Gewähr für eine einwandfreie Geschäftstätigkeit bieten.
 10
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
-Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
-(AS 2008 2265 2268; BBl 2007 315).
+Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008 (AS 2008 2265;
+BBl 2007 315).
 Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
-Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
-(AS 2008 2265 2268; BBl 2007 315).
+Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008 (AS 2008 2265;
+BBl 2007 315).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 SR 220
 Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
-Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
-(AS 2008 2265 2268; BBl 2007 315).
+Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008 (AS 2008 2265;
+BBl 2007 315).
 
-Verkehr mit Edelmetallen und Edelmetallwaren – BG
+Verkehr mit Edelmetallen und Edelmetallwaren. BG
 
 941.31
 
@@ -679,12 +670,9 @@ Art. 2846
 
 Art. 2947
 Art. 3048
+Herstellung von
+Schmelzprodukten
 a. …
-
-Art. 31
-b. Pflichten
-des Inhabers.
-Stempelzeichen
 
 42
 
@@ -698,29 +686,24 @@ Stempelzeichen
 47
 48
 
-1 Jedes Schmelzprodukt muss das Stempelzeichen des Inhabers der
-
-Bewilligung tragen. Der Druckstock des Stempelzeichens ist beim
-Zentralamt zu hinterlegen und darf ohne Bewilligung dieser Amtsstelle
-
 Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
-Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
-(AS 2008 2265 2268; BBl 2007 315).
+Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008 (AS 2008 2265;
+BBl 2007 315).
 Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
-Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
-(AS 2008 2265 2268; BBl 2007 315).
+Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008 (AS 2008 2265;
+BBl 2007 315).
 Aufgehoben durch Anhang Ziff. 135 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Aufgehoben durch Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
 Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008
-(AS 2008 2265 2268; BBl 2007 315).
+(AS 2008 2265; BBl 2007 315).
 Aufgehoben durch Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
 Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008
-(AS 2008 2265 2268; BBl 2007 315).
+(AS 2008 2265; BBl 2007 315).
 Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1995 3102; BBl 1993 II 1033).
 Aufgehoben durch Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
 Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008
-(AS 2008 2265 2268; BBl 2007 315).
+(AS 2008 2265; BBl 2007 315).
 
 11
 
@@ -728,6 +711,15 @@ Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008
 
 Handel
 
+Art. 31
+b. Pflichten
+des Inhabers.
+Stempelzeichen
+
+1 Jedes Schmelzprodukt muss das Stempelzeichen des Inhabers der
+
+Bewilligung tragen. Der Druckstock des Stempelzeichens ist beim
+Zentralamt zu hinterlegen und darf ohne Bewilligung dieser Amtsstelle
 nicht verändert werden. Die Hinterlegung ist im Schweizerischen
 Handelsamtsblatt zu veröffentlichen.
 2 Der Bundesrat setzt die Verpflichtungen des Inhabers der Schmelz-
@@ -782,10 +774,10 @@ Amtshandlungen. Der Artikel 18 Absatz 2 findet sinngemäss Anwendung.
 12
 
 Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
-Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
-(AS 2008 2265 2268; BBl 2007 315).
+Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008 (AS 2008 2265;
+BBl 2007 315).
 
-Verkehr mit Edelmetallen und Edelmetallwaren – BG
+Verkehr mit Edelmetallen und Edelmetallwaren. BG
 
 941.31
 
@@ -794,13 +786,11 @@ Art. 35
 Zentralamt
 a. Zuteilung
 
-1 Zur
+1 Zur Durchführung dieses Gesetzes wird dem Eidgenössischen Fi-
 
-Durchführung dieses Gesetzes wird dem Eidgenössischen
-Finanzdepartement50 das Zentralamt beigegeben. Es kann einer bereits
+nanzdepartement50 das Zentralamt beigegeben. Es kann einer bereits
 bestehenden Verwaltungsabteilung des Departements angegliedert
 werden.
-
 2 Der Bundesrat regelt die Organisation des Zentralamtes.
 
 Art. 36
@@ -819,6 +809,12 @@ Kontrollämter
 a. Errichtung,
 Aufhebung
 
+50
+
+51
+
+52
+
 1 Die Kontrollämter für Edelmetallwaren werden durch die Kantone
 
 oder durch die von diesen dazu ermächtigten Gemeinden oder wirtschaftlichen Verbände errichtet. Die Errichtung bedarf der Genehmigung des Eidgenössischen Finanzdepartements. Dieses kann auch die
@@ -828,23 +824,15 @@ oder ein Bedürfnis für den Weiterbestand nicht mehr besteht. Die
 Behörden oder Verbände, denen die Genehmigung zur Errichtung
 eines Kontrollamtes erteilt wurde, tragen die Kosten für die Errichtung
 und den Betrieb. Ihnen fallen die vom Kontrollamt bezogenen Gebühren zu.
-2 Das Departement kann im Einverständnis mit der zuständigen Kan-
-
-tonsregierung eidgenössische Kontrollämter errichten, sofern die wirtschaftlichen Interessen des Landes dies erfordern. In diesem Falle
-50
-
-51
-
-52
 
 Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
 Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der
 Departemente und Ämter. Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung des zweiten Satzes gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die
 Aufhebung und die Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
-(AS 2008 2265 2268; BBl 2007 315).
+(AS 2008 2265; BBl 2007 315).
 Ausdruck gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033). Diese Änd. ist im ganzen Erlass berücksichtigt.
+(AS 1995 3102; BBl 1993 II 1033). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 13
 
@@ -852,6 +840,9 @@ Ausdruck gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
 
 Handel
 
+2 Das Departement kann im Einverständnis mit der zuständigen Kan-
+
+tonsregierung eidgenössische Kontrollämter errichten, sofern die wirtschaftlichen Interessen des Landes dies erfordern. In diesem Falle
 können die beteiligten Wirtschaftskreise zur Beitragsleistung an die
 Kosten der Errichtung und eines allfälligen Betriebsdefizites der Kontrollämter herangezogen werden. Diese Kontrollämter sind unmittelbar
 dem Zentralamt unterstellt. Die von ihnen bezogenen Gebühren fallen
@@ -893,25 +884,19 @@ beeidigte
 Edelmetallprüfer
 a. Diplom
 
-53
-
 14
 
 1 Die Beamten der Kontrollämter, denen die Prüfung der zur amtlichen
 
 Stempelung bestimmten Edelmetallwaren und Mehrmetallwaren und
 die Feingehaltsbestimmung von Schmelzprodukten obliegt, müssen
-ein eidgenössisches Diplom als beeidigter Edelmetallprüfer besitzen.53
-Es wird nach erfolgreich bestandener Diplomprüfung durch das Zen-
 
-Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
-
-Verkehr mit Edelmetallen und Edelmetallwaren – BG
+Verkehr mit Edelmetallen und Edelmetallwaren. BG
 
 941.31
 
-tralamt ausgestellt. Der diplomierte beeidigte Edelmetallprüfer leistet
+ein eidgenössisches Diplom als beeidigter Edelmetallprüfer besitzen.53
+Es wird nach erfolgreich bestandener Diplomprüfung durch das Zentralamt ausgestellt. Der diplomierte beeidigte Edelmetallprüfer leistet
 vor dem Zentralamte den Eid oder das Gelübde auf getreue Erfüllung
 seiner Amtspflichten.
 2 Die Voraussetzungen zur Erwerbung des eidgenössischen Diploms
@@ -920,16 +905,14 @@ werden durch den Bundesrat bestimmt.
 Art. 40
 b. Verpflichtungen. Verantwortlichkeit
 
-1 Die
+1 Die beeidigten Edelmetallprüfer haben die Vorschriften dieses Ge-
 
-beeidigten Edelmetallprüfer haben die Vorschriften dieses
-Gesetzes, die Ausführungsbestimmungen sowie die Weisungen des
+setzes, die Ausführungsbestimmungen sowie die Weisungen des
 Zentralamtes zu befolgen und alles zu vermeiden, was einer Widerhandlung durch dritte Personen Vorschub leisten könnte. Sie dürfen
 namentlich Feingehaltsbestimmungen von Schmelzprodukten nur
 vornehmen, wenn im Einzelfalle die gesetzlichen Voraussetzungen
 hierfür erfüllt sind, und haben alle von ihnen wahrgenommenen Vergehen und Ordnungsverletzungen gegen dieses Gesetz unverzüglich
 anzuzeigen. Der Artikel 38 Absatz 3 findet sinngemäss Anwendung.
-
 2 Das
 
 Zentralamt beaufsichtigt die Tätigkeit der beeidigten Edelmetallprüfer. Bei schweren Verstössen gegen die dem Inhaber eines
@@ -944,6 +927,7 @@ Handelsprüfer
 a. Berufsbewilligung.
 Obliegenheiten
 
+53
 54
 55
 
@@ -955,11 +939,13 @@ Gelübde auf getreue Erfüllung ihrer Berufspflichten. Sie sind befugt,
 die Feingehaltsbestimmung von Schmelzprodukten vorzunehmen und
 beziehen dafür als Entgelt die in der Vollziehungsverordnung vorgesehenen Gebühren. Die amtliche Prüfung und Punzierung von Edelmetallwaren ist ihnen untersagt.
 
+Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
+(AS 1995 3102; BBl 1993 II 1033).
 Satz aufgehoben durch Anhang Ziff. 135 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Fassung des dritten Satzes gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die
 Aufhebung und die Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
-(AS 2008 2265 2268; BBl 2007 315).
+(AS 2008 2265; BBl 2007 315).
 
 15
 
@@ -995,15 +981,6 @@ Art. 44
 1. Widerhandlungen59
 a. Täuschung60
 
-56
-57
-58
-
-59
-60
-
-16
-
 1 Wer unter einer zur Täuschung geeigneten oder durch dieses Gesetz
 
 verbotenen Bezeichnung Waren, die den vorgeschriebenen Feingehalt
@@ -1013,19 +990,28 @@ Ersatzwaren zur Punzierung vorweist oder zum Zwecke der Veräusserung anfertigt,
 wer Edelmetallwaren oder Mehrmetallwaren mit einer Stempelung
 versieht, die auf einen höheren Feingehalt als den wirklich vorhandenen schliessen lässt,
 
+56
+57
+58
+
+59
+60
+
+16
+
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Aufgehoben durch Anhang Ziff. 135 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
 von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 
-Verkehr mit Edelmetallen und Edelmetallwaren – BG
+Verkehr mit Edelmetallen und Edelmetallwaren. BG
 
 941.31
 
@@ -1083,16 +1069,16 @@ Punzen
 66
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 SR 311.0
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+(AS 1995 3102; BBl 1993 II 1033).
 
 17
 
@@ -1151,15 +1137,15 @@ beim Amte eingehenden Ware eine Wiedergabe anfertigen oder anfertigen lassen, we
 
 Fassung des dritten Satzes gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die
 Aufhebung und die Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
-(AS 2008 2265 2268; BBl 2007 315).
+(AS 2008 2265; BBl 2007 315).
 Ausdruck gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033). Diese Änd. ist im ganzen Erlass berücksichtigt.
+(AS 1995 3102; BBl 1993 II 1033). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Beträge gestrichen durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992
-(SR 232.11).
+(AS 1993 274; BBl 1991 I 1).
 Beträge gestrichen durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992
-(SR 232.11).
+(AS 1993 274; BBl 1991 I 1).
 
-Verkehr mit Edelmetallen und Edelmetallwaren – BG
+Verkehr mit Edelmetallen und Edelmetallwaren. BG
 
 941.31
 
@@ -1214,7 +1200,7 @@ Anwendung.76
 
 SR 312.4
 Fassung gemäss Anhang Ziff. 5 des BG vom 19. März 2004 über die Teilung
-eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (SR 312.4).
+eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
 [AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 Abs. 1 Ziff. 6; BS 3 303 Art. 342
 Abs. 2 Ziff. 3, 4 766 Art. 61, 7 754 Art. 69 Ziff. 4 867 Art. 48. SR 3 203 Art. 398 Abs. 2
 Bst. a]. Heute: die allgemeinen Bestimmungen des StGB (Art. 334 StGB – SR 311.0).
@@ -1222,7 +1208,7 @@ Aufgehoben (Art. 260 ff. und 342 Abs. 1 BStP – SR 312.0). Siehe heute die Art.
 und 345 StGB (SR 311.0) und 264 BStP (SR 312.0).
 SR 312.0
 Fassung des Satzes gemäss Anhang Ziff. 14 des Bundesgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110).
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
 
 19
 
@@ -1245,7 +1231,7 @@ Recht und Strafverfolgungsbehörde
 
 1 Die allgemeinen Bestimmungen des Verwaltungsstrafrechtsgesetzes
 
-vom 22. März 197479 (Art. 2–13 sind anwendbar.
+vom 22. März 197479 (Art. 2–13) sind anwendbar.
 2 Die Widerhandlungen im Sinne von Artikel 55 werden nach den
 
 Verfahrensvorschriften des Verwaltungsstrafrechtsgesetzes vom
@@ -1279,14 +1265,16 @@ Erlasse
 
 in Widerspruch stehenden frühern Erlasse aufgehoben.
 
-Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975
+(AS 1974 1857; BBl 1971 I 993).
+Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975
+(AS 1974 1857; BBl 1971 I 993).
 SR 313.0
 Aufgehoben durch Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
-Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008
-(AS 2008 2265 2268; BBl 2007 315).
+Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008 (AS 2008 2265;
+BBl 2007 315).
 
-Verkehr mit Edelmetallen und Edelmetallwaren – BG
+Verkehr mit Edelmetallen und Edelmetallwaren. BG
 
 941.31
 
@@ -1323,7 +1311,7 @@ Inkrafttreten dieser Änderung in Verkehr gebracht werden.
 [AS 5 363, 10 45]
 [AS 10 45]
 [AS 9 266]
-BRB vom 8. Mai 1934 (AS 50 362).
+BRB vom 8. Mai 1934 (AS 50 345)
 AS 1995 3102
 
 21
@@ -1342,11 +1330,11 @@ für Plaquéwaren
 – Auflagen aus Silber: 10 Mikrometer
 – für Uhrgehäuse und Ergänzungsteile mit einer Goldschicht der Qualität
 «Coiffe or»: 200 Mikrometer
-2. Feingehalt:
+2. Feingehalt
 – Gold:
-– gewalzt: 417 Tausendstel
-– elektrolytisches oder anderes Verfahren: 585 Tausendstel
-– «Coiffe or»: 585 Tausendstel
+
+585 Tausendstel
+
 – Platin:
 
 850 Tausendstel
@@ -1363,8 +1351,8 @@ für Plaquéwaren
 
 22
 
-Eingefügt durch das BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+Eingefügt durch das BG vom 17. Juni 1994 (AS 1995 3102; BBl 1993 II 1033). Bereinigt
+gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2217).
 
 Verkehr mit Edelmetallen und Edelmetallwaren – BG
 
@@ -1434,8 +1422,8 @@ Minimum
 
 87
 
-Eingefügt durch das BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+Eingefügt durch das BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102;
+BBl 1993 II 1033).
 
 23
 
