@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/14"
 title: "Ordonnance du 21 décembre 2006 sur les installations à câbles transportant des personnes (Ordonnance sur les installations à câbles, OICa)"
 short: "OICa"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-14-20100101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-14-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les installations à câbles transportant des personnes
 (Ordonnance sur les installations à câbles, OICa)
-du 21 décembre 2006 (Etat le 1er janvier 2010)
+du 21 décembre 2006 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 26 de la loi fédérale du 23 juin 2006 sur les installations à câbles
@@ -1249,15 +1249,15 @@ Art. 61
 
 Installations à câbles
 
-Contrôle a posteriori (surveillance du marché)
+Surveillance du marché20
 
-1 L’autorité de surveillance peut vérifier chez les fabricants et les distributeurs si les
+1 L’autorité de surveillance peut contrôler les éléments de construction et les sous-
 
-exigences liées aux éléments de construction importants pour la sécurité et aux soussystèmes sont respectées.
-2 Lorsqu’elle constate que ces exigences ne sont pas observées, elle prend les mesu-
+systèmes importants pour la sécurité mis sur le marché et, au besoin, prélever des
+échantillons. 21
+2 Les compétences de l’autorité de surveillance sont régies par l’art. 10, al. 2 à 5, de
 
-res qui s’imposent. Si le maintien de la sécurité l’exige, l’autorité peut interdire toute
-nouvelle commercialisation ou décider du retrait, de la confiscation ou du rappel.
+la loi du 12 juin 2009 sur la sécurité des produits22.23
 3 Les autorités de surveillance s’informent réciproquement sans tarder et informent
 
 le SECO.
@@ -1267,7 +1267,7 @@ Section 2
 Emoluments
 
 Art. 62
-Les émoluments sont régis par l’ordonnance du 25 novembre 1998 sur les émoluments de l’OFT20, ainsi que par les dispositions cantonales correspondantes.
+Les émoluments sont régis par l’ordonnance du 25 novembre 1998 sur les émoluments de l’OFT24, ainsi que par les dispositions cantonales correspondantes.
 
 Chapitre 5
 Organismes d’évaluation de la conformité, procédure d’évaluation
@@ -1281,10 +1281,23 @@ Exigences
 1 Pour le domaine considéré, les organismes d’évaluation de la conformité sont
 
 tenus:
+
+20
+
+21
+
+22
+23
+
+24
+25
+
+18
+
 a.
 
 d’être accrédités selon l’ordonnance du 17 juin 1996 sur l’accréditation et la
-désignation21 et de justifier d’une assurance d’au moins 5 millions de francs
+désignation25 et de justifier d’une assurance d’au moins 5 millions de francs
 contre les effets de la responsabilité civile, ou
 
 b.
@@ -1292,17 +1305,16 @@ b.
 d’être reconnus par la Suisse dans le cadre d’un accord international et de
 justifier d’une assurance valable en Suisse contre les effets de la responsabilité civile.
 
-2 Quiconque se réfère aux documents d’un autre organisme que ceux mentionnés à
-
-l’al. 1, doit rendre crédible que les procédures appliquées et la qualification de
-l’organisme répondent aux exigences suisses (art. 18, al. 2, de la LF du 6 oct. 1995
-sur les entraves techniques au commerce).
-
-20
-21
-
-18
-
+Nouvelle teneur selon le ch. I 5 de l'O du 11 juin 2010 portant adaptation d’ordonnances
+sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
+1er juillet 2010 (RO 2010 2749).
+Nouvelle teneur selon le ch. I 5 de l'O du 11 juin 2010 portant adaptation d’ordonnances
+sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
+1er juillet 2010 (RO 2010 2749).
+RS 930.11
+Nouvelle teneur selon le ch. I 5 de l'O du 11 juin 2010 portant adaptation d’ordonnances
+sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
+1er juillet 2010 (RO 2010 2749).
 RS 742.102
 RS 946.512
 
@@ -1310,12 +1322,17 @@ RS 946.512
 
 Ordonnance
 
+2 Quiconque se réfère aux documents d’un autre organisme que ceux mentionnés à
+
+l’al. 1, doit rendre crédible que les procédures appliquées et la qualification de
+l’organisme répondent aux exigences suisses (art. 18, al. 2, de la LF du 6 oct. 1995
+sur les entraves techniques au commerce).
 Art. 64
 
 Droits et obligations
 
 Les organismes d’évaluation de la conformité ont les droits et les obligations prévus
-dans les annexes V et VII de la directive CE sur les installations à câbles22.
+dans les annexes V et VII de la directive CE sur les installations à câbles26.
 
 Section 2
 
@@ -1327,7 +1344,7 @@ Constituants de sécurité
 
 L’évaluation de la conformité des constituants de sécurité doit, selon le choix du
 fabricant, être effectuée selon l’une des procédures suivantes conformément à
-l’annexe V de la directive CE sur les installations à câbles23:
+l’annexe V de la directive CE sur les installations à câbles27:
 a.
 
 selon la procédure de l’examen de type (module B) en liaison avec l’assurance qualité de production (module D) ou la vérification sur produits (module F);
@@ -1345,7 +1362,7 @@ Art. 66
 Sous-systèmes
 
 L’évaluation de la conformité des sous-systèmes est régie par l’annexe VII de la
-directive CE sur les installations à câbles24.
+directive CE sur les installations à câbles28.
 
 Section 3
 
@@ -1362,18 +1379,10 @@ complexité et l’importance du projet sur le plan de la sécurité.
 2 Les experts doivent avoir réalisé ou examiné eux-mêmes des installations ou des
 
 sous-systèmes comparables.
-Art. 68
 
-Indépendance
-
-1 Les experts ne doivent pas être intervenus dans l’affaire en cause dans le cadre
-
-d’autres fonctions.
-2 Ils doivent être indépendants du mandant sur le plan de l’organisation.
-
-22
-23
-24
+26
+27
+28
 
 JO L 106 du 3.5.2000, p. 21 à 48
 JO L 106 du 3.5.2000, p. 21 à 48
@@ -1382,10 +1391,18 @@ JO L 106 du 3.5.2000, p. 21 à 48
 19
 
 743.011
-
-Chapitre 6
+Art. 68
 
 Installations à câbles
+
+Indépendance
+
+1 Les experts ne doivent pas être intervenus dans l’affaire en cause dans le cadre
+
+d’autres fonctions.
+2 Ils doivent être indépendants du mandant sur le plan de l’organisation.
+
+Chapitre 6
 
 Dispositions pénales
 
@@ -1419,45 +1436,37 @@ Art. 70
 Abrogation du droit en vigueur
 
 Sont abrogées:
+
+29
+30
+31
+32
+33
+
+20
+
 a.
 
-l’ordonnance du 10 mars 1986 sur la construction et l’exploitation de téléphériques et funiculaires à concession fédérale25;
+l’ordonnance du 10 mars 1986 sur la construction et l’exploitation de téléphériques et funiculaires à concession fédérale29;
 
 b.
 
-l’ordonnance du 8 novembre 1978 sur l’octroi de concession aux téléphériques26;
+l’ordonnance du 8 novembre 1978 sur l’octroi de concession aux téléphériques30;
 
 c.
 
 l’ordonnance du 22 mars 1972 sur les téléphériques servant au transport de
-personnes sans concession fédérale et sur les téléskis27;
+personnes sans concession fédérale et sur les téléskis31;
 
 d.
 
-l’ordonnance du 24 octobre 1961 sur les téléphériques subventionnés servant, sans concession fédérale, au transport de personnes28.
+l’ordonnance du 24 octobre 1961 sur les téléphériques subventionnés servant, sans concession fédérale, au transport de personnes32.
 
 e.
 
 l’ordonnance du 15 février 1957 sur la prévention des accidents lors de la
 construction et de l’exploitation de téléphériques et de funiculaires transportant des voyageurs sur des chantiers et dans des entreprises artisanales et
-industrielles29.
-
-Art. 71
-
-Modification d’autres ordonnances
-
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...30
-
-25
-26
-27
-28
-29
-30
-
-20
-
+industrielles33.
 [RO 1986 632, 1991 1476 art. 34 ch. 4, 1994 1233 art. 145, 1997 1008 annexe ch. 6,
 1999 754 annexe ch. 5, 2000 2103 annexe ch. II 3 2538 2777, 2005 4957]
 [RO 1978 1806, 1987 1052 art. 52 let. e, 1989 342, 1996 146 ch. I 7, 1997 2779 ch. II 50,
@@ -1465,11 +1474,17 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [RO 1972 672, 1974 1973, 1991 370 annexe ch. 5, 1999 704 ch. II 27]
 [RO 1961 937, 1972 2709]
 [RO 1957 146, 2002 3933]
-Les modifications peuvent être consultées au RO 2007 39.
 
 743.011
 
 Ordonnance
+
+Art. 71
+
+Modification d’autres ordonnances
+
+Les ordonnances mentionnées ci-après sont modifiées comme suit:
+...34
 
 Section 2
 
@@ -1496,24 +1511,24 @@ l’annexe 2 des ordonnances suivantes restent applicables pour les installation
 existantes:
 a.
 
-ordonnance du 11 avril 1986 sur les téléphériques à mouvement continu31;
+ordonnance du 11 avril 1986 sur les téléphériques à mouvement continu35;
 
 b.
 
-ordonnance du 12 janvier 1987 sur les télésièges32;
+ordonnance du 12 janvier 1987 sur les télésièges36;
 
 c.
 
-ordonnance du 18 février 1988 sur les téléphériques à mouvement de va-etvient33;
+ordonnance du 18 février 1988 sur les téléphériques à mouvement de va-etvient37;
 
 d.
 
-ordonnance du 17 juin 1991 sur les funiculaires34.
+ordonnance du 17 juin 1991 sur les funiculaires38.
 
 2 Les dispositions cantonales s’appliquent aux installations au bénéfice d’une autori-
 
 sation cantonale.
-Art. 7435
+Art. 7439
 
 Conformité des constituants de sécurité et des sous-systèmes
 
@@ -1521,21 +1536,17 @@ La conformité des constituants de sécurité et des sous-systèmes pourra aussi
 attestée par les rapports des experts d’ici à l’entrée en vigueur, mais au plus tard
 jusqu’au 31 décembre 2010, d’un chapitre sur les installations à câbles à intégrer
 dans l’annexe 1 du traité du 21 juin 1999 entre la Confédération suisse et la
-Communauté européenne relatif à la reconnaissance mutuelle en matière d’évaluations de la conformité36.
+Communauté européenne relatif à la reconnaissance mutuelle en matière d’évaluations de la conformité40.
 
-Section 3
-
-Entrée en vigueur
-
-Art. 75
-La présente ordonnance entre en vigueur le 1er janvier 2007.
-31
-32
-33
 34
 35
 36
+37
+38
+39
+40
 
+Les modifications peuvent être consultées au RO 2007 39.
 RS 743.121.1
 RS 743.121.2
 RS 743.121.3.
@@ -1548,8 +1559,20 @@ RS 0.946.526.81
 
 743.011
 
+Section 3
+
 Installations à câbles
 
+Entrée en vigueur
+
+Art. 75
+La présente ordonnance entre en vigueur le 1er janvier 2007.
+
+22
+
+Ordonnance
+
+743.011
 Annexe 1
 (art. 11)
 
@@ -1559,9 +1582,6 @@ d’approbation des plans
 
 fournir à l’autorité qui délivre l’autorisation les documents suivants permettant
 d’évaluer la sécurité:
-
-22
-
 1.
 
 Situation et conception globale, ainsi qu’aménagement de l’installation, avec
@@ -1612,12 +1632,12 @@ Expertises sur les influences de l’environnement, notamment les conditions
 du sol, du vent et de la neige, le danger de givre, la situation en matière
 d’avalanches, de chutes de pierres, de glissements de terrain, d’éboulis et
 d’incendies;
-
-Ordonnance
-
-9.
+23
 
 743.011
+9.
+
+Installations à câbles
 
 Organisation de la construction et établissement des responsabilités concernant la construction de l’installation, notamment qui est responsable vis-àvis de l’entreprise de transport à câbles et pour quelles parties de l’installation en tant que planificateur, constructeur ou expert;
 
@@ -1630,6 +1650,9 @@ experts, ainsi que l’existence de leur assurance responsabilité civile;
 
 transport à câbles doit présenter à l’autorité d’approbation les documents suivants,
 nécessaires pour évaluer la sécurité:
+
+24
+
 1.
 
 Plan des forces des stations et des pylônes;
@@ -1638,11 +1661,9 @@ Plan des forces des stations et des pylônes;
 
 Base du projet.
 
-23
-
 743.011
 
-Installations à câbles
+Ordonnance
 
 Annexe 2
 (art. 16, let. a)
@@ -1652,9 +1673,6 @@ l’autorisation dans le cadre de la procédure d’approbation
 des plans
 L’autorité d’approbation procède, en fonction des risques et à l’aide de sondages,
 aux contrôles suivants dans le cadre de la procédure d’approbation des plans concernant la sécurité:
-
-24
-
 1.
 
 Sur la base des documents présentés, elle contrôle, sous l’angle de la sécurité, l’emplacement des éléments suivants de l’installation:
@@ -1686,9 +1704,12 @@ e. si les experts disposent des connaissances techniques et d’une expérience 
 f. les propositions des cantons quant à leur pertinence pour la sécurité,
 g. le rapport de sécurité.
 
-Ordonnance
+25
 
 743.011
+
+Installations à câbles
+
 Annexe 3
 (art. 26)
 
@@ -1743,10 +1764,4 @@ pour les travaux périodiques de maintenance, de contrôle et de surveillance;
 13. les rapports d’experts (art. 29);
 14. la preuve que l’installation est construite selon les prescriptions (art. 30).
 
-25
-
-743.011
-
 26
-
-Installations à câbles
