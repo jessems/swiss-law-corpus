@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Ordonnance du 10 novembre 2004 réglant la communication des décisions pénales prises par les autorités cantonales"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20100101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ prises par les autorités cantonales
 312.3
 
 (Ordonnance sur la communication)
-du 10 novembre 2004 (Etat le 1er janvier 2010)
+du 10 novembre 2004 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 265, al. 1, de la loi fédérale du 15 juin 1934 sur la procédure pénale (PPF)1,
@@ -146,7 +146,7 @@ loi du 5 octobre 2001 sur les designs (RS 232.12): communication à
 l’Institut fédéral de la propriété intellectuelle;
 
 Nouvelle teneur selon le ch. II 12 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
-renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 RS 171.10
 RS 170.32
 Actuellement «LF du 16 déc. 2005 sur les étrangers (RS 142.20)».
@@ -222,8 +222,10 @@ l’Office fédéral de métrologie11;
 27. loi du 20 juin 1933 sur le contrôle des métaux précieux (RS 941.31): communication à l’Administration fédérale des douanes;
 28. loi du 25 mars 1977 sur les explosifs (RS 941.41): communication à l’Office
 fédéral de la police;
+28bis.12 loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce
+(RS 946.51): communication au Secrétariat d’Etat à l’économie;
 29. loi du 8 novembre 1934 sur les banques (RS 952.0): communication à
-l’Autorité fédérale de surveillance des marchés financiers12;
+l’Autorité fédérale de surveillance des marchés financiers13;
 30. loi du 24 mars 1995 sur les bourses (RS 954.1): communication à l’Autorité
 fédérale de surveillance des marchés financiers.
 Art. 4
@@ -242,12 +244,17 @@ La présente ordonnance entre en vigueur le 1er janvier 2005.
 11
 12
 
+13
+
 4
 
 Introduit par le ch. II 4 de l’annexe à l’O du 22 août 2007 sur la surveillance de
-la révision (RS 221.302.3).
+la révision (RO 2007 3989).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Introduit par le ch. 1 de l'annexe à l'O du 19 mai 2010 sur la mise sur le marché de
+produits fabriqués selon des prescriptions étrangères, en vigueur depuis le
+1er juillet 2010 (RO 2010 2631).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
 de cette modification dans tout le présent texte.
@@ -256,7 +263,7 @@ de cette modification dans tout le présent texte.
 
 Ordonnance sur la communication
 
-Annexe13
+Annexe14
 
 Vue d’ensemble des dispositions du droit fédéral énonçant
 l’obligation de communiquer les décisions
@@ -318,10 +325,10 @@ art. 90, al. 2, LAVS (RS 831.10);
 15. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité, art. 70 en relation
 avec l’art. 90, al. 2, LAVS (RS 831.20);
 
-13
+14
 
 Mise à jour selon le ch. II 4 de l’annexe à l’O du 22 août 2007 sur la surveillance de la
-révision (RS 221.302.3).
+révision (RO 2007 3989).
 
 5
 
@@ -330,7 +337,7 @@ révision (RS 221.302.3).
 Procédure pénale fédérale
 
 16. Loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, art. 16, al. 3, en relation avec
-l’art. 90, al. 2, LAVS [RO 1965 541]14;
+l’art. 90, al. 2, LAVS [RO 1965 541]15;
 17. Loi du 25 septembre 1952 sur les allocations pour perte de gain, art. 25 en
 relation avec l’art. 90, al. 2, LAVS (RS 834.1);
 18. Loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture,
@@ -342,13 +349,13 @@ al. 1 (RS 935.51);
 21bis. loi fédérale du 16 décembre 2005 sur la surveillance de la révision, art. 24
 (RS 221.302);
 22. Loi fédérale du 26 septembre 1958 sur la garantie contre les risques à
-l’exportation, art. 16, al. 5 [RO 1959 409]15;
-23. Loi du 10 octobre 1997 sur le blanchiment d’argent, art. 29, al. 216 (RS
+l’exportation, art. 16, al. 5 [RO 1959 409]16;
+23. Loi du 10 octobre 1997 sur le blanchiment d’argent, art. 29, al. 217 (RS
 955.0).
 
-14
 15
 16
+17
 
 6
 

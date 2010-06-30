@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Ordinanza del 10 novembre 2004 concernente la comunicazione di decisioni penali cantonali"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20100101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ penali cantonali
 312.3
 
 (Ordinanza sulla comunicazione)
-del 10 novembre 2004 (Stato 1° gennaio 2010)
+del 10 novembre 2004 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 265 capoverso 1 della legge federale del 15 giugno 19341 sulla
@@ -77,7 +77,7 @@ RS 312.0
 2
 RS 311.0
 3
-Ora: art. 182.
+Ora: art. 182
 
 1
 
@@ -147,7 +147,7 @@ legge del 5 ottobre 2001 sul design (RS 232.12): comunicazione all’Istituto
 federale della proprietà intellettuale;
 
 Nuovo testo giusta il n. II 12 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 RS 171.10
 RS 170.32
 Vedi ora la LF del 16 dic. 2005 sugli stranieri (RS 142.20).
@@ -200,9 +200,9 @@ federale dell’ambiente;
 
 9
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto
+conto in tutto il presente testo.
 Vedi ora la LF del 16 dic. 2005 (RS 455).
 
 3
@@ -221,8 +221,10 @@ all’Autorità federale di sorveglianza dei revisori;
 27. legge del 20 giugno 1933 sul controllo dei metalli preziosi (RS 941.31):
 comunicazione all’Amministrazione federale delle dogane;
 28. legge del 25 marzo 1977 sugli esplosivi (RS 941.41): comunicazione all’Ufficio federale di polizia;
+28bis. 12 legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio
+(RS 946.51): comunicazione al Segretariato di Stato dell’economia.
 29. legge dell’8 novembre 1934 sulle banche (RS 952.0): comunicazione
-all’Autorità di vigilanza dei mercati finanziari12;
+all’Autorità di vigilanza dei mercati finanziari13;
 30. legge del 24 marzo 1995 sulle borse (RS 954.1): comunicazione all’Autorità
 di vigilanza dei mercati finanziari.
 Art. 4
@@ -240,21 +242,24 @@ La presente ordinanza entra in vigore il 1° gennaio 2005.
 10
 11
 12
+13
 
 4
 
-Introdotta dal n. II 4 dell’all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
+Introdotta dal n. II 4 dell’all. all’O del 22 ago. 2007 sui revisori (RU 2007 3989).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Introdotto dal n. 1 dell'all. all'O del 19 mag. 2010 sull’immissione in commercio di prodotti
+conformi a prescrizioni tecniche estere, in vigore dal 1° lug. 2010 (RU 2010 2631).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
+stato tenuto conto in tutto il presente testo.
 
 312.3
 
 Ordinanza sulla comunicazione
 
-Allegato13
+Allegato14
 
 Compendio delle norme federali che prevedono esse stesse
 l’obbligo di comunicazione
@@ -314,9 +319,9 @@ i superstiti, articolo 90 capoverso 2 LAVS (RS 831.10);
 15. Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità, articolo
 70 (RS 831.20), in combinazione con l’articolo 90 capoverso 2 LAVS;
 
-13
+14
 
-Aggiornato dal n. II 4 dell’all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
+Aggiornato dal n. II 4 dell’all. all’O del 22 ago. 2007 sui revisori (RU 2007 3989).
 
 5
 
@@ -325,7 +330,7 @@ Aggiornato dal n. II 4 dell’all. all’O del 22 ago. 2007 sui revisori (RS 221
 Procedura penale federale
 
 16. Legge federale del 19 marzo 1965 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità, articolo 16 capoverso 3
-[RU 1965 535]14, in combinazione con l’articolo 90 capoverso 2 LAVS;
+[RU 1965 535]15, in combinazione con l’articolo 90 capoverso 2 LAVS;
 17. Legge del 25 settembre 1952 sulle indennità di perdita di guadagno, articolo 25 (RS 834.1), in combinazione con l’articolo 90 capoverso 2 LAVS;
 18. Legge federale del 20 giugno 1952 sugli assegni familiari nell’agricoltura,
 articolo 23 (RS 836.1), in combinazione con l’articolo 90 capoverso 2 LAVS;
@@ -336,13 +341,13 @@ articolo 23 (RS 836.1), in combinazione con l’articolo 90 capoverso 2 LAVS;
 professionalmente organizzate, articolo 52 capoverso 1 (RS 935.51);
 21bis. Legge del 16 dicembre 2005 sui revisori, articolo 24 (RS 221.302);
 22. Legge federale del 26 settembre 1958 concernente la garanzia dei rischi delle
-esportazioni, articolo 16 capoverso 5 [RU 1959 385]15;
-23. Legge del 10 ottobre 1997 sul riciclaggio di denaro, articolo 29 capoverso 216
+esportazioni, articolo 16 capoverso 5 [RU 1959 385]16;
+23. Legge del 10 ottobre 1997 sul riciclaggio di denaro, articolo 29 capoverso 217
 (RS 955.0).
 
-14
 15
 16
+17
 
 6
 
