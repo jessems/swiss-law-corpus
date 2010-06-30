@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "900.6"
 title: "Dekret über den kantonalen Plan zur Stützung der Wirtschaft und zur Krisenbewältigung im Kanton Freiburg"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/30607/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/30611/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6349"
 format: "pdf"
 ---
@@ -323,14 +323,22 @@ die ihre Ausbildung seit weniger als zwölf Monaten abgeschlossen haben,
 können während sechs Monaten kantonale Einarbeitungszuschüsse
 erhalten.
 Art. 4
+1
+
 Die Zuschüsse werden nur gewährt, wenn der Arbeitsvertrag über
-mindestens ein Jahr läuft und zwischen dem 1. Juli 2009 und dem 31.
-Dezember 2009 beginnt.
+mindestens ein Jahr läuft und zwischen dem 1. Juli 2010 und dem 31.
+Dezember 2011 beginnt.
+2 Keine Zuschüsse werden Betrieben gewährt, die ähnliche Zuschüsse
+gestützt auf die Bundesgesetzgebung erhalten.
 Art. 5
 1 Die Einarbeitungszuschüsse betragen maximal 1000 Franken pro Monat
+
 und pro Vertrag.
-2 Diese Zuschüsse werden bis zu einem jährlichen Gesamtbetrag von
-800 000 Franken durch den kantonalen Beschäftigungsfonds übernommen.
+Diese Zuschüsse werden bis zu einem Gesamtbetrag von 1 800 000
+Franken durch den kantonalen Beschäftigungsfonds übernommen.
+
+2
+
 Art. 6
 Der Staatsrat regelt die Bedingungen und das Verfahren für die
 Zuschussgewährung.
@@ -361,9 +369,10 @@ Verdienstes nach AVIG oder des Lohns im Rahmen einer beruflichen
 Eingliederungsmassnahme beträgt.
 Art. 9
 1 Die Beiträge an die Prämien werden spätestens bis im Juli 2011 durch
+
 Mittel in der Höhe von maximal 300 000 Franken übernommen, davon
-werden 250 000 Franken aus dem Konjunkturfonds und 50 000 Franken
-aus dem ordentlichen Budget des Amts für den Arbeitsmarkt bezogen.
+werden 250 000 Franken aus dem Konjunkturfonds und 50 000 Franken aus
+dem ordentlichen Budget des Amts für den Arbeitsmarkt bezogen.
 2 Diese Massnahme wird aufgehoben, wenn in der Zwischenzeit eine
 andere gesetzliche Bestimmung über einen vergleichbaren Beitrag
 angenommen wird.
@@ -381,6 +390,7 @@ Arbeitsausfalls ganz oder teilweise übernommen werden, wenn die
 Kurzarbeit um mindestens drei weitere Monate verlängert wird.
 Art. 12
 Für folgende Weiterbildungsangebote werden die Kosten übernommen:
+
 6
 
 Plan zur Stützung der Wirtschaft und zur Krisenbewältigung – D
@@ -394,15 +404,21 @@ angeboten werden und die für alle Mitarbeitenden des Betriebs
 offenstehen.
 Art. 13
 1 Die Kostenübernahme der Weiterbildung beträgt höchstens 1500 Franken
+
 je Mitarbeiterin oder Mitarbeiter und wird nur einmal gewährt.
-2 Sie beträgt insgesamt höchstens 3 500 000 Franken und kann bis
+Sie beträgt insgesamt höchstens 3 500 000 Franken und kann bis
 spätestens im Jahr 2013 gewährt werden.
+
+2
+
 Art. 14
-Der Staatsrat regelt die Bedingungen und das Verfahren für die
-Gewährung dieser Beiträge.
+Der Staatsrat regelt die Bedingungen und das Verfahren für die Gewährung
+dieser Beiträge.
 ABSCHNITT 4
 Struktur für das «Seed Capital»
 Art. 15
+1
+
 Der Staat Freiburg schafft eine Struktur, an der er sich mit einem
 einmaligen Beitrag von 2 Millionen Franken beteiligt. Der Zweck dieser
 Struktur besteht darin, Unternehmen oder zukünftige Unternehmen in
@@ -414,9 +430,9 @@ weitern ähnlichen Beiträgen finanziert werden.
 3 Diese Unternehmensfinanzierung wird als «Seed Capital» entrichtet, also
 in Form von direkten Beteiligungen und verzinslichen oder zinslosen
 Darlehen von höchstens 200 000 Franken.
+Art. 16
 1
 
-Art. 16
 Der Staatsrat regelt die Bedingungen und das Verfahren für die
 Gewährung dieser Finanzhilfe.
 2 Über die Aktivitäten dieser Struktur und die von ihr finanzierten
@@ -426,7 +442,8 @@ ein
 ständiges,
 regelmässig
 aufdatiertes
-1
+Unternehmensinventar geführt; dem Staatsrat wird jährlich darüber
+berichtet.
 
 7
 
@@ -434,8 +451,6 @@ Plan zur Stützung der Wirtschaft und zur Krisenbewältigung – D
 
 900.6
 
-Unternehmensinventar geführt; dem Staatsrat wird jährlich darüber
-berichtet.
 ABSCHNITT 5
 Innovationsfonds
 Art. 17
@@ -468,13 +483,19 @@ der Wirtschaft eröffnet. Diese Kredite sind neue Ausgaben im Sinne des
 Gesetzes über den Finanzhaushalt.
 2 Ein Teil der Kredite wird in Ergänzung zu dem vom Grossen Rat
 beschlossenen Staatsvorschlag 2009 bewilligt.
+3 Die Kredite werden wie folgt gewährt:
+Kostenstelle
+
+Kredit
+Fr.
+
+Nachweis
+
 8
 
 Plan zur Stützung der Wirtschaft und zur Krisenbewältigung – D
 
 900.6
-
-3 Die Kredite werden wie folgt gewährt:
 
 Kostenstelle
 
@@ -531,10 +552,12 @@ eines
 4. KAPITEL
 Schlussbestimmungen
 Art. 20
-1 Der Staatsrat setzt das Inkrafttreten dieses Dekrets fest, das bis 31.
+1
+
+Der Staatsrat setzt das Inkrafttreten dieses Dekrets fest, das bis 31.
 Dezember 2013 gilt. 1)
-2 Die Verpflichtungskredite nach Artikel 19 dieses Dekrets unterstehen
-dem fakultativen Finanzreferendum.
+2 Die Verpflichtungskredite nach Artikel 19 dieses Dekrets unterstehen dem
+fakultativen Finanzreferendum.
 1) Datum des Inkrafttretens: 1. August 2009 (StRB 28.7.2009).
 
 9
