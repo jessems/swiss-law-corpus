@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/177.111-068.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/177.111-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -201,7 +201,7 @@ Die obersten kantonalen Gerichte regeln die Zuständigkeiten zur Festsetzung, Ä
 
 <sup>1</sup> Der Kanton stellt ein Beratungsangebot zur Verfügung, um Angestellten, die von einer Restrukturierung oder einem Stellenabbau betroffen sind, baldmöglichst eine neue Stelle zu vermitteln.
 
-<sup>2</sup> Für weitergehende Unterstützungsmassnahmen wie Aus- oder Weiterbildungen, Hilfeleistungen für fremdsprachige Angestellte oder psychologische Beratungen kann der Kanton Beiträge bis zu höchstens vier Monatslöhnen leisten.
+<sup>2</sup> Für weiter gehende Unterstützungsmassnahmen wie Aus- oder Weiterbildungen, Hilfeleistungen für fremdsprachige Angestellte oder psychologische Beratungen kann der Kanton Beiträge bis zu höchstens vier Monatslöhnen leisten.
 
 <sup>3</sup> Soweit die Kosten für Massnahmen nach Abs. 2 über Fr. 5000 liegen, werden sie zur Hälfte von der Abfindung abgezogen. In Härtefällen kann von dieser Regelung abgewichen werden.
 
@@ -832,7 +832,7 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 | Ereignis | Urlaub |
 |---|---|
 | a. Arzt- und Zahnarztkonsultationen | die notwendige Zeit |
-| b. Stellensuche in gekündigter Stellung | die notwendige Zeit, höchstens 5 Arbeitstage, weitergehende Zeitaufwendungen sind zu kompensieren |
+| b. Stellensuche in gekündigter Stellung | die notwendige Zeit, höchstens 5 Arbeitstage, weiter gehende Zeitaufwendungen sind zu kompensieren |
 | c. Wohnungs- und Zimmerwechsel | 1 Arbeitstag |
 | d. An- und Abmeldung bei Behörden | die notwendige Zeit |
 
@@ -1081,7 +1081,7 @@ Bei Berufsunfällen von Angestellten und Mitgliedern von Behörden im Nebenamt, 
 
 <sup>2</sup> Für die Bemessung ist der volle Lohn, unabhängig von einer vorausgegangenen Kürzung, massgebend. Es besteht kein Anspruch auf Ausrichtung eines Dienstaltersgeschenkes.
 
-<sup>3</sup> Weitergehende Leistungen für Hinterbliebene von Angestellten, die nicht der Versicherungskasse für das Staatspersonal[^6] angehört haben, sowie in andern Sonderfällen werden im Einzelfall von der Direktion im Einvernehmen mit dem Personalamt und vom zuständigen obersten kantonalen Gericht festgesetzt.
+<sup>3</sup> Weiter gehende Leistungen für Hinterbliebene von Angestellten, die nicht der Versicherungskasse für das Staatspersonal[^6] angehört haben, sowie in andern Sonderfällen werden im Einzelfall von der Direktion im Einvernehmen mit dem Personalamt und vom zuständigen obersten kantonalen Gericht festgesetzt.
 
 ## F. Militär-, Schutz- und Zivildienst
 
@@ -1252,7 +1252,7 @@ Die Direktionen oder die von ihnen hiezu ermächtigten Ämter können, soweit be
 
 <sup>3</sup> Neujahrstag, Berchtoldstag, Karfreitag, Ostermontag, 1. Mai, Auffahrtstag, Pfingstmontag, 1. August, Weihnachtstag und Stephanstag sind einem Sonntag gleichgestellt.
 
-<sup>4</sup> Bei regelmässiger Schicht-, Nacht-, Samstags- und Sonntagsarbeit wird die Vergütung gemäss Abs. 1 während Ferien und Mutterschaftsurlaub, bei Krankheit, Unfall sowie bei andern unverschuldeten und unfreiwilligen Arbeitsverhinderungen zusammen mit dem Lohn weiterausgerichtet.
+<sup>4</sup> Bei regelmässiger Schicht-, Nacht-, Samstags- und Sonntagsarbeit wird die Vergütung gemäss Abs. 1 während Ferien und Mutterschaftsurlaub, bei Krankheit, Unfall sowie bei andern unverschuldeten und unfreiwilligen Arbeitsverhinderungen zusammen mit dem Lohn weiter ausgerichtet.
 
 ###### § 133 Pikettdienst
 
@@ -1570,13 +1570,11 @@ Betriebsmitarbeiter/in
 
 Tierpflegergehilfe/-gehilfin
 
-# Klasse 5
+# Klasse 5[^27]
 
 Betriebsangestellte/r
 
 Büroangestellte/r
-
-Datatypist/in
 
 Facharbeiter/in
 
@@ -1599,8 +1597,6 @@ Tierpflegergehilfe/-gehilfin
 Betriebsangestellte/r
 
 Büroangestellte/r
-
-Datatypist/in
 
 Facharbeiter/in
 
@@ -1627,10 +1623,6 @@ Waldarbeiter/in
 # Klasse 7[^27]
 
 Betriebsangestellte/r
-
-Bibliotheksangestellte/r
-
-Datatypist/in
 
 Facharbeiter/in
 
@@ -1667,8 +1659,6 @@ Weibel/in
 # Klasse 8[^27]
 
 Betriebsangestellte/r
-
-Bibliotheksangestellte/r
 
 Chauffeur/Chauffeuse
 
@@ -1710,11 +1700,13 @@ Weibel/in
 
 # Klasse 9[^27]
 
-Bibliotheksangestellte/r
-
 Chauffeur/Chauffeuse
 
-Chefdatatypist/in
+Dokumentalist/in
+
+Fachfrau/-mann Gesundheit
+
+Fachfrau/-mann Information und Dokumentation
 
 Gärtner/in
 
@@ -1723,6 +1715,8 @@ Handwerker/in
 Hauswart/in
 
 Hauswirtschaftliche/r Angestellte/r
+
+Informatiker/in
 
 Koch/Köchin
 
@@ -1735,8 +1729,6 @@ Magaziner/in
 Medizinisch-Technische/r Angestellte/r
 
 Notariatssekretär/in
-
-Operator/in
 
 Pflegeassistent/in
 
@@ -1752,9 +1744,7 @@ Technische/r Assistent/in
 
 Verwaltungssekretär/in
 
-Waldarbeiter/in
-
-Wasserbauarbeiter/in
+Waldarbeiter/in Wasserbauarbeiter/in
 
 Weibel/in
 
@@ -1764,9 +1754,13 @@ Bibliothekar/in
 
 Chauffeur/Chauffeuse
 
-Chefdatatypist/in
+Dokumentalist/in
 
 Equipenchef/in
+
+Fachfrau/-mann Gesundheit
+
+Fachfrau/-mann Information und Dokumentation
 
 Forstwart/in
 
@@ -1777,6 +1771,8 @@ Handwerker/in
 Hauswart/in
 
 Hauswirtschaftliche/r Equipenchef/in
+
+Informatiker/in
 
 Koch/Köchin
 
@@ -1789,8 +1785,6 @@ Magazinchef/in
 Medizinisch-Technische/r Assistent/in
 
 Notariatssekretär/in
-
-Operator/in
 
 Pflegeassistent/in
 
@@ -1818,7 +1812,13 @@ Bibliothekar/in
 
 Chauffeur/Chauffeuse mbA
 
+Dokumentalist/in
+
 Equipenchef/in
+
+Fachfrau/-mann Gesundheit mbA
+
+Fachfrau/-mann Information und Dokumentation
 
 Forstwart/in
 
@@ -1829,6 +1829,8 @@ Handwerker/in
 Hauswart/in
 
 Hauswirtschaftliche/r Equipenchef/in
+
+Informatiker/in
 
 Koch/Köchin
 
@@ -1842,11 +1844,9 @@ Medizinisch-Technische/r Assistent/in
 
 Notariatssekretär/in
 
-Operator/in
+Personalassistent/in
 
 Portier mbA
-
-Programmierer/in
 
 Strassenwärter/in mbA
 
@@ -1868,7 +1868,13 @@ Bibliothekar/in
 
 Chauffeur/Chauffeuse mbA
 
+Dokumentalist/in
+
 Equipenchef/in
+
+Fachfrau/-mann Gesundheit mbA
+
+Fachfrau/-mann Information und Dokumentation
 
 Forstwart/in mbA
 
@@ -1877,6 +1883,8 @@ Gärtner/in
 Hausmeister/in
 
 Hauswirtschaftliche/r Equipenchef/in
+
+Informatiker/in
 
 Koch/Köchin
 
@@ -1896,19 +1904,11 @@ Medizinisch-Technische/r Assistent/in
 
 Notariatssekretär/in
 
-Operator/in
+Personalassistent/in
 
 Portier mbA
 
-Programmierer/in
-
 Rechnungsführer/in
-
-Rettungssanitäter/in
-
-Soldat der Berufsfeuerwehr
-
-Soldat der Flughafensicherheitspolizei
 
 Spezialhandwerker/in
 
@@ -1934,15 +1934,13 @@ Bibliothekar/in mbA
 
 Chauffeur/Chauffeuse mbA
 
-Chefoperator/in
+Diplomierte/r Pflegefachfrau/-mann Diplomniveau I
 
-Diplomierte/r Krankenschwester/-pfleger Diplomniveau I
+Dokumentalist/in mbA
+
+Fachfrau/-mann Gesundheit mbA
 
 Forstwart/in mbA
-
-Gefreiter der Berufsfeuerwehr
-
-Gefreiter der Flughafensicherheitspolizei
 
 Gruppenchef/in
 
@@ -1951,6 +1949,8 @@ Handwerkermeister/in
 Hausmeister/in
 
 Hauswirtschaftliche/r Betriebsleiter/in
+
+Informatiker/in mbA
 
 Koch/Köchin mbA
 
@@ -1972,7 +1972,9 @@ Notariatssekretär/in mbA
 
 Obergärtner/in
 
-Programmierer/in
+Personalassistent/in
+
+Personalfachverantwortliche/r
 
 Rechnungsführer/in
 
@@ -1981,8 +1983,6 @@ Rettungssanitäter/in
 Spezialhandwerker/in
 
 Techniker/in
-
-Technische/r Operationsassistent/in
 
 Therapeut/in
 
@@ -1994,15 +1994,25 @@ Vorarbeiter/in
 
 # Klasse 14[^27]
 
+Aktivierungsfachfrau/-mann HF
+
+Arbeitsagoge/-agogin
+
 Aufseher/in mbA
+
+Bewegungs- und Tanztherapeut/in HF
 
 Bibliothekar/in mbA
 
-Chefoperator/in
+Biomedizinische/r Analytiker/in HF
 
-Diplomierte/r Krankenschwester/-pfleger Diplomniveau I mbA
+Diplomierte/r Pflegefachfrau/-mann Diplomniveau I mbA
 
-Diplomierte/r Krankenschwester/-pfleger Diplomniveau II
+Dokumentalist/in mbA
+
+Fachfrau/-mann für medizinisch-technische Radiologie HF
+
+Fachfrau/-mann Operationstechnik HF
 
 Förster/in
 
@@ -2018,13 +2028,11 @@ Hauswirtschaftliche/r Betriebsleiter/in
 
 Hebamme
 
+Informatiker/in mbA
+
 Instruktor/in des Zivilschutzes
 
 Koch/Köchin mbA
-
-Korporal der Berufsfeuerwehr
-
-Korporal der Flughafensicherheitspolizei
 
 Laborant/in mbA
 
@@ -2042,23 +2050,23 @@ Notariatssekretär/in mbA
 
 Obergärtner/in
 
-Polizeisoldat des Polizeikorps
+Orthoptist/in HF
 
-Programmierer/in
+Personalfachverantwortliche/r
+
+Pflegefachfrau/-mann HF
+
+Polizeisoldat des Polizeikorps
 
 Rechnungsführer/in
 
 Revisionsassistent/in
 
-Sozialarbeiter/in
-
-Sozialpädagoge/-pädagogin
+Sozialpädagoge/-pädagogin HF
 
 Spezialhandwerker/in
 
 Techniker/in
-
-Technische/r Operationsassistent/in mbA
 
 Therapeut/in
 
@@ -2072,17 +2080,27 @@ Vorarbeiter/in
 
 # Klasse 15[^27]
 
+Aktivierungsfachfrau/-mann HF
+
+Arbeitsagoge/-agogin
+
 Aufseher/in mbA
+
+Ausbildner/in
 
 Betriebsleiter/in
 
+Bewegungs- und Tanztherapeut/in HF
+
 Bibliothekar/in mbA
 
-Chefoperator/in
+Biomedizinische/r Analytiker/in HF
 
-Diplomierte/r Krankenschwester/-pfleger Diplomniveau II mit Zusatzausbildung
+Dokumentalist/in mbA
 
-Diplomierte/r Krankenschwester/-pfleger Diplomniveau II mbA
+Fachfrau/-mann für medizinisch-technische Radiologie HF
+
+Fachfrau/-mann Operationstechnik HF
 
 Fischereiaufseher/in
 
@@ -2097,6 +2115,8 @@ Hauswirtschaftliche/r Betriebsleiter/in
 Hebamme
 
 Hebamme mbA
+
+Informatiker/in mbA
 
 Instruktor/in des Zivilschutzes
 
@@ -2126,45 +2146,71 @@ Obergärtner/in
 
 Oberpfleger/in am Tierspital
 
+Orthoptist/in HF
+
+Personalberater/in RAV
+
+Personalfachverantwortliche/r
+
+Pflegefachfrau/-mann HF
+
 Programmierer/in mbA
 
 Rechnungssekretär/in
 
 Revisionsassistent/in
 
-Sozialarbeiter/in
-
-Sozialpädagoge/-pädagogin
+Sozialpädagoge/-pädagogin HF
 
 Techniker/in
 
-Technische/r Operationsassistent/in mbA
-
 Therapeut/in mbA
-
-Unterrichtsassistent/in
 
 Verwaltungsassistent/in
 
 Verwaltungssekretär/in mbA
 
-Wachtmeister der Berufsfeuerwehr
+# Klasse 16[^27][^28]
 
-Wachtmeister der Flughafensicherheitspolizei
+Adjunkt/in
 
-# Klasse 16[^27]
+Aktivierungsfachfrau/-mann HF mbA
+
+Architekt/in
+
+Ausbildner/in
 
 Berufsberater/in
 
-Chefoperator/in
+Bewegungs- und Tanztherapeut/in HF mbA
 
-Diplomierte/r Krankenschwester/-pfleger Diplomniveau II mit Zusatzausbildung mbA
+Biomedizinische/r Analytiker/in HF mbA
+
+Controller/in
+
+Ergotherapeut/in FH
+
+Ernährungsberater/in FH
+
+Fachfrau/-mann für medizinisch-technische Radiologie HF mbA
+
+Fachfrau/-mann Operationstechnik HF mbA
 
 Hauswirtschaftliche/r Betriebsleiter/in mbA
 
 Hebamme mbA
 
+Hebamme/Geburtshelfer FH
+
+Informatikspezialist/in
+
+Informations- und Dokumentationsspezialist/in
+
+Ingenieur/in
+
 Instruktor/in des Zivilschutzes
+
+Juristische/r Sekretär/in
 
 Küchenchef/in
 
@@ -2175,8 +2221,6 @@ Landwirtschaftliche/r Betriebsleiter/in
 Leitende/r Bibliothekar/in
 
 Leitende/r Medizinisch-Technische Assistent/in
-
-Leitender Therapeut/in
 
 Leiter/in Gebärabteilung
 
@@ -2194,9 +2238,23 @@ Oberaufseher/in
 
 Oberpfleger/in am Tierspital
 
-Pflegeexperte/-in Höfa II mit beratender Funktion
+Organisator/in
 
-Programmierer/in mbA
+Orthoptist/in HF mbA
+
+Personalberater/in RAV
+
+Personalfachverantwortliche/r
+
+Pflegefachfrau/-mann HF mbA
+
+Pflegefachfrau/-mann HF mit Zusatzausbildung
+
+Pflegefachfrau/-mann FH
+
+Pflegeexperte/-in
+
+Physiotherapeut/in FH
 
 Psychologe/-login
 
@@ -2204,19 +2262,21 @@ Rechnungssekretär/in
 
 Revisionsassistent/in
 
+Revisor/in
+
 Sektorleiter/in
 
 Sozialarbeiter/in
 
-Sozialpädagoge/-pädagogin
+Sozialpädagoge/-pädagogin FH
 
-Stationsleiter/in
+Sozialpädagoge/-pädagogin HF mbA
+
+Steuerkommissär/in
 
 Techniker/in
 
 Therapeut/in mbA
-
-Unterrichtsassistent/in
 
 Verwaltungsassistent/in
 
@@ -2224,15 +2284,15 @@ Verwaltungssekretär/in mbA
 
 Wachtmeister des Polizeikorps
 
-Wachtmeister mbA der Flughafensicherheitspolizei
-
 Werkstattchef/in
 
-Zugführer/in der Berufsfeuerwehr
+Wissenschaftliche/r Mitarbeiter/in
 
 # Klasse 17[^27]
 
 Adjunkt/in
+
+Aktivierungsfachfrau/-mann HF mbA
 
 Architekt/in
 
@@ -2240,15 +2300,23 @@ Assistent/in
 
 Berufsberater/in
 
+Bewegungs- und Tanztherapeut/in HF mbA
+
 Controller/in
 
-Feldweibel der Flughafensicherheitspolizei
+Ergotherapeut/in FH mbA
+
+Ernährungsberater/in FH mbA
 
 Gefängnisverwalter/in
 
 Hauswirtschaftliche/r Betriebsleiter/in mbA
 
-Informatiker/in
+Hebamme/Geburtshelfer FH mbA
+
+Informatikspezialist/in
+
+Informations- und Dokumentationsspezialist/in
 
 Ingenieur/in
 
@@ -2264,15 +2332,19 @@ Küchenchef/in
 
 Leitende/r Bibliothekar/in
 
-Leitende/r Medizinisch-Technische/r Assistent/in
+Leiter/in Abteilung/Bereich Pflege
 
-Leitender Pfleger/Leitende Schwester
-
-Leitende/r Therapeut/in
+Leiter/in Biomedizinische Analytik
 
 Leiter/in Gebärabteilung
 
 Leiter/in Labor
+
+Leiter/in medizinisch-technische Radiologie
+
+Leiter/in Operationstechnik
+
+Leiter/in Therapie
 
 Logopäde/-pädin
 
@@ -2282,9 +2354,17 @@ Oberaufseher/in
 
 Organisator/in
 
-Pflegeexperte/-in Höfa II mit beratender Funktion
+Orthoptist/in HF mbA
 
-Programmier/in mbA
+Personalfachverantwortliche/r
+
+Pflegeexperte/-in
+
+Pflegefachfrau/-mann FH mbA
+
+Pflegefachfrau/-mann mit Zusatzausbildung mbA
+
+Physiotherapeut/in FH mbA
 
 Psychologe/-login
 
@@ -2294,11 +2374,11 @@ Revisor/in
 
 Sektorleiter/in
 
-Stationsleiter/in
+Sozialarbeiter/in
 
-Stellvertreter/in des/der Pikettchefs/-chefin der Berufsfeuerwehr
+Sozialpädagoge/-pädagogin FH mbA
 
-Stellvertreter/in des/der Sanitätschefs/-chefin
+Sozialpädagoge/-pädagogin HF mbA
 
 Steuerkommissär/in
 
@@ -2322,9 +2402,7 @@ Architekt/in
 
 Assistent/in
 
-Assistenzarzt/-ärztin
-
-Berufsberater/in für Mittelschüler und Studenten
+Ausbildungsleiter/in
 
 Berufsberater/in
 
@@ -2332,15 +2410,19 @@ Chefinstruktor/in des Zivilschutzes
 
 Controller/in
 
-Feldweibel des Polizeikorps
+Ergotherapeut/in FH mbA
 
-Feldweibel mbA der Flughafensicherheitspolizei
+Ernährungsberater/in FH mbA
+
+Feldweibel des Polizeikorps
 
 Gefängnisverwalter/in
 
 Hauswirtschaftliche/r Betriebsleiter/in mbA
 
-Informatiker/in
+Informatikspezialist/in
+
+Informations- und Dokumentationsspezialist/in
 
 Ingenieur/in
 
@@ -2352,19 +2434,21 @@ Juristische/r Sekretär/in an einem Bezirksgericht
 
 Küchenchef/in
 
-Lehrer/in für Spitalberufe
-
 Leitende/r Bibliothekar/in
 
-Leitende/r Medizinisch-Technische/r Assistent/in
+Leiter/in Abteilung/Bereich Pflege
 
-Leitende/r Pfleger/Schwester
-
-Leitende/r Therapeut/in
+Leiter/in Biomedizinische Analytik
 
 Leiter/in Gebärabteilung
 
 Leiter/in Labor
+
+Leiter/in medizinisch-technische Radiologie
+
+Leiter/in Operationstechnik
+
+Leiter/in Therapie
 
 Logopäde/-pädin
 
@@ -2374,9 +2458,11 @@ Notar/-Stellvertreter/in
 
 Organisator/in
 
-Pflegeexperte/-in Höfa II mit beratender Funktion
+Personalbereichsleiter/in
 
-Pikettchef/in der Berufsfeuerwehr
+Pflegeexperte/-in
+
+Physiotherapeut/in FH mbA
 
 Psychologe/-login
 
@@ -2388,7 +2474,9 @@ Sanitätschef/in
 
 Sektorleiter/in
 
-Stationsleiter/in
+Sozialarbeiter/in mbA
+
+Sozialpädagoge/-pädagogin FH mbA
 
 Steuerkommissär/in
 
@@ -2404,13 +2492,13 @@ Abteilungschef/in
 
 Adjunkt/in
 
-Adjutant der Flughafensicherheitspolizei
-
 Architekt/in
 
 Assistenzarzt/-ärztin
 
-Berufsberater/in für Mittelschulen und Studenten
+Ausbildungsleiter/in
+
+Berufsberater/in mbA
 
 Chef/in des Rechnungswesens
 
@@ -2422,7 +2510,9 @@ Feldweibel mbA des Polizeikorps
 
 Gefängnisverwalter/in
 
-Informatiker/in
+Informatikspezialist/in
+
+Informations- und Dokumentationsspezialist/in
 
 Ingenieur/in
 
@@ -2430,21 +2520,23 @@ Inspektor/in
 
 Juristische/r Sekretär/in
 
-Juristische/r Sekretär/in an einem obersten kantonalen Gericht
-
 Juristische/r Sekretär/in an einem Bezirksgericht
 
-Lehrer/in für Spitalberufe
+Juristische/r Sekretär/in an einem obersten kantonalen Gericht
 
-Leitende/r Medizinisch-Technische/r Assistent/in
+Leiter/in Abteilung/Bereich Pflege
 
-Leitende/r Pfleger/Schwester
-
-Leitende/r Therapeut/in
+Leiter/in Biomedizinische Analytik
 
 Leiter/in Gebärabteilung
 
 Leiter/in Labor
+
+Leiter/in medizinisch-technische Radiologie
+
+Leiter/in Operationstechnik
+
+Leiter/in Therapie
 
 Logopäde/-pädin
 
@@ -2452,17 +2544,21 @@ Notar/-Stellvertreter/in
 
 Oberassistent/in
 
-Oberpfleger/Oberschwester
-
 Organisator/in
+
+Personalbereichsleiter/in
+
+Pflegewissenschafter/in
+
+Physiowissenschafter/in
 
 Psychologe/-login
 
 Revisor/in
 
-Schulleiter/in
-
 Sektorleiter/in
+
+Sozialarbeiter/in mbA
 
 Steuerkommissär/in
 
@@ -2480,7 +2576,9 @@ Adjunkt/in
 
 Architekt/in
 
-Berufsberater/in für Mittelschüler und Studenten
+Assistenzarzt/-ärztin
+
+Berufsberater/in mbA
 
 Bezirksgerichtsschreiber/in
 
@@ -2492,9 +2590,11 @@ Controller/in
 
 Habilitierte/r Oberassistent/in
 
-Informatiker/in
-
 Informatik-Controller/in
+
+Informatikspezialist/in
+
+Informations- und Dokumentationsspezialist/in
 
 Ingenieur/in
 
@@ -2502,23 +2602,31 @@ Juristische/r Sekretär/in
 
 Juristische/r Sekretär/in an einem obersten kantonalen Gericht
 
-Leitende/r Medizinisch-Technische/r Assistent/in
+Leiter/in Abteilung/Bereich Pflege
 
-Leitende/r Therapeut/in
-
-Leiter/in Labor
+Leiter/in biomedizinische Analytik
 
 Leiter/in des Pflegedienstes
 
-Notar/-Stellvertreter/in
+Leiter/in Gebärabteilung
 
-Oberarzt/-ärztin
+Leiter/in Labor
+
+Leiter/in medizinisch-technische Radiologie
+
+Leiter/in Therapie
+
+Notar/-Stellvertreter/in
 
 Oberassistent/in
 
-Oberpfleger/Oberschwester
-
 Organisator/in
+
+Personalbereichsleiter/in
+
+Pflegewissenschafter/in
+
+Physiowissenschafter/in
 
 Psychologe/-login
 
@@ -2526,7 +2634,7 @@ Revisor/in
 
 Schulleiter/in
 
-Stellvertreter/in des/der Kommandanten/Kommandantin der Berufsfeuerwehr
+Spitalarzt/-ärztin
 
 Steuerkommissär/in
 
@@ -2542,6 +2650,8 @@ Adjunkt/in mbA
 
 Architekt/in mbA
 
+Assistenzarzt/-ärztin
+
 Bezirksgerichtsschreiber/in
 
 Bezirksratsschreiber/in
@@ -2552,7 +2662,9 @@ Controller/in mbA
 
 Habilitierte/r Oberassistent/in
 
-Informatiker/in mbA
+Informatikspezialist/in mbA
+
+Informations- und Dokumentationsspezialist/in mbA
 
 Ingenieur/in mbA
 
@@ -2560,15 +2672,21 @@ Juristische/r Sekretär/in mbA
 
 Juristische/r Sekretär/in mbA an einem obersten kantonalen Gericht
 
-Leitende/r Therapeut/in
-
-Kommandant/in der Berufsfeuerwehr
-
-Kreiskommandant/in
-
 Leitende/r Psychologe/-login
 
+Leiter/in Abteilung/Bereich Pflege
+
+Leiter/in Biomedizinische Analytik
+
 Leiter/in des Pflegedienstes
+
+Leiter/in Fachentwicklung Pflege
+
+Leiter/in Fachentwicklung Physiotherapie
+
+Leiter/in medizinisch-technische Radiologie
+
+Leiter/in Therapie
 
 Leutnant des Polizeikorps
 
@@ -2578,9 +2696,11 @@ Oberarzt/-ärztin
 
 Oberassistent/in
 
-Oberpfleger/Oberschwester
+Personalbereichsleiter/in
 
 Revisor/in mbA
+
+Spitalarzt/-ärztin
 
 Steuerkommissär/in mbA
 
@@ -2590,7 +2710,7 @@ Wissenschaftliche/r Bibliothekar/in mbA
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 22
+# Klasse 22[^27]
 
 Abteilungschef/in
 
@@ -2608,7 +2728,9 @@ Controller/in mbA
 
 Habilitierte/r Oberassistent/in
 
-Informatiker/in mbA
+Informatikspezialist/in mbA
+
+Informations- und Dokumentationsspezialist/in mbA
 
 Ingenieur/in mbA
 
@@ -2634,6 +2756,8 @@ Oberleutnant des Polizeikorps
 
 Revisor/in mbA
 
+Spitalarzt/-ärztin
+
 Stellvertreter/in des/der Betreibungsinspektors/-inspektorin
 
 Steuerkommissär/in mbA
@@ -2644,7 +2768,7 @@ Wissenschaftliche/r Bibliothekar/in mbA
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 23
+# Klasse 23[^27]
 
 Abteilungschef/in
 
@@ -2658,7 +2782,9 @@ Chef/in des Rechnungswesens
 
 Controller/in mbA
 
-Informatiker/in mbA
+Informatikspezialist/in mbA
+
+Informations- und Dokumentationsspezialist/in mbA
 
 Ingenieur/in mbA
 
@@ -2678,13 +2804,17 @@ Notar/in
 
 Oberarzt/-ärztin
 
+Revisor/in mbA
+
 Statthalter/in
+
+Steuerkommissär/in mbA
 
 Wissenschaftliche/r Abteilungsleiter/in
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 24[^28]
+# Klasse 24[^27]
 
 Amtschef/in
 
@@ -2710,19 +2840,17 @@ Jugendanwalt/-anwältin
 
 Kanzleivorstand
 
-Kirchenratsschreiber
-
-Leitende/r Arzt/Ärztin
-
 Leiter/in des Pflegedienstes
 
 Notar/in
+
+Oberarzt/-ärztin
 
 Staatsanwalt/-anwältin
 
 Statthalter/in
 
-# Klasse 25[^28]
+# Klasse 25[^27]
 
 Amtschef/in
 
@@ -2742,15 +2870,19 @@ Leitende/r Arzt/Ärztin
 
 Notariatsinspektor/in
 
+Oberarzt/-ärztin
+
 Staatsanwalt/-anwältin
 
 Staatsarchivar/in
+
+Statthalter/in
 
 Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 26[^28]
+# Klasse 26[^29]
 
 Amtschef/in
 
@@ -2774,7 +2906,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 27[^28]
+# Klasse 27[^29]
 
 Amtschef/in
 
@@ -2808,21 +2940,15 @@ Präsident/in des Bezirksgerichts Zürich
 
 Verwaltungsdirektor/in
 
-# Klasse 29[^28]
+# Klasse 29[^27]
 
 Chef/in des Steueramtes
-
-Direktor/in der Flughafendirektion
 
 Kommandant/in (Oberst) des Polizeikorps
 
 Leitende/r Oberstaatsanwalt/-anwältin
 
-Präsident/in des Kirchenrates
-
 Staatsschreiber/in
-
-Verwaltungsdirektor/in des Universitätsspitals
 
 # Anhang 2:[^5]
 
@@ -2924,9 +3050,11 @@ Verwaltungsdirektor/in des Universitätsspitals
 [^24]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
 [^25]: Fassung gemäss RRB vom 11. Dezember 2002 (OS 57, 352). In Kraft seit 1. Januar 2003.
 [^26]: Text siehe OS 55, 296.
-[^27]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
-[^28]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
-[^29]: Aufgehoben; OS 48, 389.
-[^30]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
-[^31]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
-[^32]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
+[^27]: Fassung gemäss RRB vom 2. Dezember 2009 (OS 65, 1; ABl 2009, 2421). In Kraft seit 1. Juli 2010.
+[^28]: Fassung gemäss Berichtigung vom 12. März 2010 (OS 65, 155). In Kraft seit 1. Juli 2010.
+[^29]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
+[^30]: Aufgehoben; OS 48, 389.
+[^31]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
+[^32]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
+[^33]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
+[^34]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
