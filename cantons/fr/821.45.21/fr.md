@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.45.21"
 title: "Verordnung über die Impfung gegen den Gebärmutterhalskrebs (Humanes Papillomavirus)"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/30375/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/30376/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6317"
 format: "pdf"
 ---
@@ -30,9 +30,10 @@ l’assurance obligatoire des soins (AOS) sont fixées par la convention
 tarifaire relative à la vaccination HPV, passée entre la Conférence suisse
 des directrices et directeurs cantonaux de la santé (CDS) et santésuisse.
 Le prix et les conditions pour l’approvisionnement des cantons en vaccins
-sont fixés par un contrat cadre passé entre Sanofi Pasteur MSD SA et la
-CDS ainsi que par un contrat cantonal entre Sanofi Pasteur MSD SA et le
-canton de Fribourg.
+sont fixés par des contrats cadres passés entre la CDS et Sanofi Pasteur
+MSD SA, d’une part, et GlaxoSmithKline SA, d’autre part, ainsi que par
+des contrats cantonaux de livraison entre le canton de Fribourg et Sanofi
+Pasteur MSD SA, d’une part, et GlaxoSmithKline SA, d’autre part.
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête :
@@ -42,7 +43,6 @@ La présente ordonnance a pour but de régler de manière simple, pratique et
 économique l’organisation et la prise en charge par l'AOS des vaccinations
 contre le HPV (cancer du col de l’utérus) effectuées dans le cadre du
 programme cantonal de vaccination.
-
 1
 
 Vaccination contre le cancer du col de l'utérus – O
@@ -78,18 +78,19 @@ médecins praticiens.
 manière adéquate, notamment sur son site Internet.
 3 Les médecins qui veulent mettre fin à leur participation au programme de
 vaccination le font par annonce écrite adressée au Service du médecin
-cantonal, pour la fin d'un mois, avec préavis de trois mois.
+cantonal, pour la fin d'un mois, avec préavis de trois mois. D’éventuels
+stocks de vaccins achetés dans le cadre du programme cantonal de
+vaccination subsistant à la fin de la participation au programme du ou de la
+médecin lui seront facturés au prix hors programme par le fournisseur du
+vaccin et pourront être utilisés par le ou la médecin en dehors du
+programme cantonal de vaccination.
 Art. 4
 Conditions d’approvisionnement
 Les médecins commandent les vaccins directement auprès du ou des
 fournisseurs admis par le canton, uniquement à l’aide des formules de
 commande officielles mises à leur disposition par le Service du médecin
 cantonal.
-2 La commande doit être de six doses au minimum. D’éventuels coûts
-supplémentaires facturés par le fournisseur pour des commandes
-inférieures (p. ex. frais administratifs ou de livraison pour petites
-quantités) sont à la charge du ou de la médecin et seront déduits par le
-Service du médecin cantonal de la rémunération du ou de la médecin.
+
 1
 
 2
@@ -98,16 +99,32 @@ Vaccination contre le cancer du col de l'utérus – O
 
 821.45.21
 
-3 Il n’y a pas de limite supérieure pour la commande. Toutefois, le nombre
+2 La livraison se fait franco-domicile pour les commandes de trois doses et
 
+plus. D’éventuels coûts supplémentaires facturés par le fournisseur pour
+des commandes inférieures (p. ex. frais administratifs ou de livraison pour
+petites quantités) sont à la charge du ou de la médecin et seront déduits par
+le Service du médecin cantonal de la rémunération du ou de la médecin.
+3 Il n’y a pas de limite supérieure pour la commande. Toutefois, le nombre
 de vaccins commandés doit correspondre aux besoins recensés par le ou la
 médecin.
 4 Les doses de vaccin commandées par le ou la médecin sont directement
 facturées au canton par le fournisseur.
 5 Le ou la médecin indique au fournisseur le lieu et la date de livraison. Il
-ou elle est responsable de la marchandise dès la réception et assure la
-chaîne du froid, le stockage et la manutention des vaccins en bonne et due
-forme ainsi que le suivi des dates de péremption.
+ou elle doit vérifier que les produits livrés sont complets et en condition
+irréprochable dès leur réception. Les irrégularités doivent être signalées
+immédiatement au fournisseur du vaccin. Le ou la médecin est responsable
+de la marchandise dès sa réception et assure la chaîne du froid, le stockage
+et la manutention des vaccins en bonne et due forme ainsi que le suivi des
+dates de péremption.
+6 Le fournisseur du vaccin garantit que les doses ont une durée de
+conservation d’au moins six mois à la livraison. Si la durée de
+conservation est inférieure, le ou la médecin peut, durant les trente jours
+suivant la date de péremption et à la charge du fournisseur du vaccin,
+échanger les doses concernées pas encore écoulées.
+7 Pour des questions de qualité, les fournisseurs de vaccins ne reprennent
+ni n’échangent les doses de vaccins livrées en bonne et due forme, à
+l’exception du cas mentionné à l’alinéa 6.
 Art. 5
 
 Rémunération des médecins
@@ -126,6 +143,12 @@ vaccins nécessaires pour les séances de vaccinations et l’inscription dans l
 carnet de vaccinations.
 4 Les médecins scolaires participant aux séances d’information des élèves
 et de leurs parents ont droit à une rémunération au tarif forfaitaire de 190
+3
+
+Vaccination contre le cancer du col de l'utérus – O
+
+821.45.21
+
 francs par présentation (y compris la préparation), indépendamment du
 nombre de personnes y assistant. L’audience d’une telle présentation
 devrait idéalement grouper les élèves d’une même année scolaire au sein
@@ -143,43 +166,42 @@ femmes qui y ont droit selon l'article 2 al. 1.
 2 Le Service du médecin cantonal procède au contrôle systématique des
 
 vaccinations effectuées. A cette fin, il met à la disposition des médecins un
-tableau de contrôle que ceux-ci lui renvoient, dûment complété, au 31
-mars, au 30 juin, au 30 septembre et au 31 décembre.
-
-3
-
-Vaccination contre le cancer du col de l'utérus – O
-
-821.45.21
-
+tableau de contrôle que ceux-ci lui renvoient, dûment complété, à la fin de
+chaque mois.
 3 Le tableau contient les données suivantes de la fille ou jeune femme
-
 vaccinée :
 a) nom et prénom ;
 b) date de naissance ;
 c) commune de domicile ;
 d) canton de domicile ;
 e) statut de la vaccination (1re, 2e ou 3e dose).
+4 Le Service du médecin cantonal peut demander des informations
+complémentaires et édicter des directives en vue d’améliorer l’efficience
+du programme de vaccination. Le ou la médecin est tenu-e de collaborer
+étroitement avec ce Service et de suivre ses directives.
 Art. 7
 Contrôle
 En cas d’irrégularités, concernant notamment l’utilisation de vaccins
 commandés dans le cadre du programme cantonal pour des personnes qui
 n'y ont pas droit, le Service du médecin cantonal prend les mesures qui
 s’imposent. Il peut notamment suspendre ou exclure du programme
-cantonal le ou la médecin concerné-e, les frais liés à l’exécution des
-mesures étant à la charge de la personne suspendue ou exclue.
+cantonal le ou la médecin concerné-e. Les frais liés à l’exécution des
+mesures sont à la charge du ou de la médecin concerné-e..
 Art. 8
 Mise en œuvre
 La Direction de la santé et des affaires sociales est chargée de la mise en
 œuvre de la présente ordonnance. A cette fin, elle est compétente pour
-adhérer, au nom du canton de Fribourg, aux conventions cadres passées
-entre la CDS et santésuisse et entre la CDS et Sanofi Pasteur MSD SA
-ainsi qu’à la convention cantonale avec Sanofi Pasteur MSD SA. Elle est
-également compétente pour signer les futures conventions concernant le
-programme cantonal de vaccination contre le HPV et les éventuelles
-modifications de ces conventions.
+4
+
+Vaccination contre le cancer du col de l'utérus – O
+
+821.45.21
+
+adhérer, au nom du canton de Fribourg, aux contrats cadres passés entre la
+CDS et les fournisseurs de vaccins ainsi qu’aux contrats cantonaux de
+livraison avec les fournisseurs de vaccins.
 Art. 9
 Entrée en vigueur
 Cette ordonnance entre en vigueur avec effet rétroactif au 1er juillet 2008.
 
-4
+5
