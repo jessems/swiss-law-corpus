@@ -3,18 +3,19 @@ jurisdiction: "ZH"
 number: "861.1"
 title: "Gesetz über die Feuerpolizei und das Feuerwehrwesen"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/125054/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/125056/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22426"
 format: "pdf"
 ---
 
-Gesetz über die Feuerpolizei und das Feuerwehrwesen
+Gesetz über die Feuerpolizei und das Feuerwehrwesen (FFG)
 
 861.1
 
 Gesetz
 über die Feuerpolizei und das Feuerwehrwesen
+(FFG)18
 (vom 24. September 1978)1
 I. Feuerpolizei
 § 1. 1 Die Feuerpolizei verhütet durch geeignete Massnahmen die Aufgaben der
@@ -44,13 +45,13 @@ Feuerpolizei
 sicherungsanstalt ausgeübt.
 Organisation
 
-1. 7. 09 - 65
+1. 7. 10 - 69
 
 1
 
 861.1
 
-Gesetz über die Feuerpolizei und das Feuerwehrwesen
+Gesetz über die Feuerpolizei und das Feuerwehrwesen (FFG)
 
 Aufgaben
 a. Überwachung
@@ -113,7 +114,7 @@ Privater
 
 2
 
-Gesetz über die Feuerpolizei und das Feuerwehrwesen
+Gesetz über die Feuerpolizei und das Feuerwehrwesen (FFG)
 
 861.1
 
@@ -129,13 +130,8 @@ schutz, soweit sie sich nicht aus andern Gesetzen und deren Ausführungsbestimmu
 2 Die Kantonale Feuerpolizei kann Ausführungsbestimmungen zu
 den Feuerpolizeivorschriften erlassen und dabei Richtlinien anerkannter Fachverbände ganz oder teilweise verbindlich erklären. Sie sorgt
 für geeignete Publikation.
-§ 15.14 1 Gegen feuerpolizeiliche Anordnungen der Gemeinden Rechtsschutz
-und der Kantonalen Feuerpolizei kann an die Baurekurskommission
-rekurriert werden. § 57 Abs. 3 des Gemeindegesetzes2 findet keine
-Anwendung. Die Kantonale Feuerpolizei wird im Rekursverfahren
-angehört.
-2 Rekursentscheide der Baurekurskommission unterliegen nach
-dem Verwaltungsrechtspflegegesetz3 der Beschwerde an das Verwaltungsgericht.
+§ 15.19 Gegen Anordnungen, die in Anwendung der Bestimmun- Rechtsschutz
+gen des Abschnitts «I. Feuerpolizei» ergangen sind, kann bei den Baurekurskommissionen Rekurs erhoben werden. Die Gebäudeversicherungsanstalt wird im Rekursverfahren angehört.
 
 II. Feuerwehrwesen
 § 16.16
@@ -152,13 +148,13 @@ durch die direkt Betroffenen nicht bewältigt werden können,
 c. B-Ereignis
 Ereignis mit tatsächlicher oder vermeintlicher Freisetzung von gentechnisch veränderten oder pathogenen Organismen, dessen Auswirkungen durch die direkt Betroffenen nicht bewältigt werden können,
 
-1. 7. 09 - 65
+1. 7. 10 - 69
 
 3
 
 861.1
 
-Gesetz über die Feuerpolizei und das Feuerwehrwesen
+Gesetz über die Feuerpolizei und das Feuerwehrwesen (FFG)
 
 d. C-Ereignis
 Ereignis mit tatsächlicher oder vermeintlicher Freisetzung von
@@ -205,7 +201,7 @@ Sonder- oder Grossereignissen bestimmen.
 
 4
 
-Gesetz über die Feuerpolizei und das Feuerwehrwesen
+Gesetz über die Feuerpolizei und das Feuerwehrwesen (FFG)
 
 861.1
 
@@ -239,13 +235,13 @@ durchführen.16
 4 Sie trifft die erforderlichen Anordnungen, wenn in einer Gemeinde
 oder in einem Betrieb die Einsatzbereitschaft gemäss Leistungsvorgaben der Gebäudeversicherungsanstalt nicht gewährleistet ist.16
 
-1. 7. 09 - 65
+1. 7. 10 - 69
 
 5
 
 861.1
 
-Gesetz über die Feuerpolizei und das Feuerwehrwesen
+Gesetz über die Feuerpolizei und das Feuerwehrwesen (FFG)
 
 Feuerwehrdienst
 a. Grundsatz
@@ -291,7 +287,7 @@ Rettungen einschliesslich eines angemessenen Anteils für die Einsatzvorbereitun
 verrechnenden Kosten.
 6
 
-Gesetz über die Feuerpolizei und das Feuerwehrwesen
+Gesetz über die Feuerpolizei und das Feuerwehrwesen (FFG)
 
 861.1
 
@@ -320,13 +316,13 @@ Erneuerung und den Unterhalt von Hydranten gewähren, soweit diese
 dem Feuerlöschwesen dienen.
 4 Die Subventionen richten sich nach der Finanzlage der Gebäudeversicherungsanstalt. Der Regierungsrat regelt die Einzelheiten.
 
-1. 7. 09 - 65
+1. 7. 10 - 69
 
 7
 
 861.1
 
-Gesetz über die Feuerpolizei und das Feuerwehrwesen
+Gesetz über die Feuerpolizei und das Feuerwehrwesen (FFG)
 
 Zentraler
 Materialeinkauf
@@ -378,9 +374,18 @@ Gemeindegesetzes2 findet keine Anwendung.
 Rekurskommission der Gebäudeversicherung Rekurs erhoben werden. Gegen Entscheide der Rekurskommission kann Beschwerde an
 das Verwaltungsgericht nach §§ 41–71 VRG3 erhoben werden.
 
+Löschbeiträge
+der Mobiliarversicherungen
+
+§ 37 a.17 1 Die Gebäudeversicherungsanstalt erhebt von jedem
+Unternehmen, das im Kanton Mobiliar gegen Feuer versichert, einen
+jährlichen Beitrag an ihre Ausgaben für Feuerpolizei und Feuerwehrwesen. Der Regierungsrat bestimmt den Beitragssatz in Promille der
+versicherten Mobiliarwerte.
+2 Die Mobiliarversicherungen teilen ihren Versicherungsbestand
+im Kanton jährlich der Gebäudeversicherungsanstalt mit.
 8
 
-Gesetz über die Feuerpolizei und das Feuerwehrwesen
+Gesetz über die Feuerpolizei und das Feuerwehrwesen (FFG)
 
 861.1
 
@@ -419,7 +424,7 @@ seit 1. Januar 1991 (OS 51, 350).
 1. Januar 1998 (OS 54, 460).
 2
 
-1. 7. 09 - 65
+1. 7. 10 - 69
 
 9
 
@@ -427,7 +432,7 @@ seit 1. Januar 1991 (OS 51, 350).
 
 13
 
-Gesetz über die Feuerpolizei und das Feuerwehrwesen
+Gesetz über die Feuerpolizei und das Feuerwehrwesen (FFG)
 
 Eingefügt durch Gesetz über die Gebäudeversicherung vom 7. Februar 1999
 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
@@ -439,5 +444,11 @@ In Kraft seit 1. Juni 2009.
 16 Fassung gemäss Gesetz über die Anpassung des Feuerwehrwesens an das
 Konzept Feuerwehr 2010 vom 1. Dezember 2008 (OS 64, 181; ABl 2008, 383).
 In Kraft seit 1. Juni 2009.
+17 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
+18 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
+19 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010 (OS 65, 463).
 
 10
