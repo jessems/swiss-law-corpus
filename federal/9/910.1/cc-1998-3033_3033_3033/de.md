@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Bundesgesetz vom 29. April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG)"
 short: "LwG"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20100101-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 910.1
 
 (Landwirtschaftsgesetz, LwG)
-vom 29. April 1998 (Stand am 1. Januar 2010)
+vom 29. April 1998 (Stand am 1. Juli 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis, 31octies, 32 und 64bis der Bundesverfassung1,2
@@ -81,16 +81,16 @@ Er regelt den Pflanzenschutz und die Verwendung von Produktionsmitteln5.
 
 AS 1998 3033
 1
-[BS 1 3; AS 1980 380, 1996 2502]. Den genannten Bestimmungen entsprechen heute die
-Art. 45, 46 Abs. 1, 102–104, 120, 123 und 147 der BV vom 18. April 1999 (SR 101).
+[BS 1 3; AS 1980 380, 1996 2502]. Den genannten Bestimmungen entsprechen heute
+die Art. 45, 46 Abs. 1, 102–104, 120, 123 und 147 der BV vom 18. April 1999 (SR 101).
 2
 Fassung gemäss Anhang Ziff. 8 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
-1. Jan. 2004 (SR 814.91).
+1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 3
 BBl 1996 IV 1
 4
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 1
 
@@ -167,12 +167,12 @@ Bundesrat befristete Massnahmen zur Verbesserung der Einkommenssituation.
 2
 
 Ausdruck gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234). Diese Änd. ist im ganzen Erlass
+(AS 2003 4217; BBl 2002 4721 7234). Diese Änd. ist im ganzen Erlass
 berücksichtigt.
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 910.1
 
@@ -229,9 +229,9 @@ Abnehmer geeinigt haben.
 9
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 3
 
@@ -294,13 +294,13 @@ nach Artikel 8 Qualitätsvorschriften erlassen, wenn dies für den Export von Pr
 4
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Zweiter Satz eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 910.1
 
@@ -368,9 +368,9 @@ oder der interessierten Organisationen voraus.
 15
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 5
 
@@ -446,15 +446,15 @@ dadurch nicht beeinträchtigt werden.20
 6
 
 Eingefügt durch Anhang Ziff. 8 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
-1. Jan. 2004 (SR 814.91).
+1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Fassung gemäss Anhang Ziff. 8 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
-1. Jan. 2004 (SR 814.91).
+1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 910.1
 
@@ -526,10 +526,10 @@ bevor der Name der eingetragenen Ursprungsbezeichnung oder geografischen Angabe 
 oder Verfall vorliegen.23
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 SR 232.11
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 7
 
@@ -593,11 +593,11 @@ Absatzmöglichkeiten für gleichartige inländische Erzeugnisse zu berücksichti
 8
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Okt. 2006
-(AS 2006 3861 3862; BBl 2004 7069 7083).
+(AS 2006 3861; BBl 2004 7069 7083).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 910.1
 
@@ -664,15 +664,15 @@ kann das Departement den Zollansatz tiefer ansetzen, als in Absatz 5 vorgesehen 
 31
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. III des BG vom 24. März 2000 über die Aufhebung des
 Getreidegesetzes, in Kraft seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
 Fassung des zweiten Satzes gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit
-1. Jan. 2008 (AS 2007 6095 6107; BBl 2006 6337).
+1. Jan. 2008 (AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 9
 
@@ -754,7 +754,7 @@ eine Ersatzabgabe festlegen, wenn:
 
 SR 632.10
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 910.1
 
@@ -823,7 +823,7 @@ Art. 26
 SR 632.10
 SR 946.201
 Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2010
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 11
 
@@ -875,13 +875,13 @@ in der Landwirtschaft bestimmt sind.
 12
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Eingefügt durch Anhang Ziff. 8 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
-1. Jan. 2004 (SR 814.91).
+1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 910.1
 
@@ -940,13 +940,13 @@ Gewähr dafür besteht, dass die festgelegte Menge in der Verantwortung der
 Branchenorganisation verwertet und vermarktet wird;
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-Aufgehoben durch Ziff. I des BG vom 20. Juni 2003 (AS 2003 4217 4232;
+(AS 2003 4217; BBl 2002 4721 7234).
+Aufgehoben durch Ziff. I des BG vom 20. Juni 2003 (AS 2003 4217;
 BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 13
 
@@ -1018,10 +1018,10 @@ eine Stelle mit der Verwaltung dieser Menge und der Verteilung der Sonderkonting
 
 Eingefügt durch Ziff. I des BG vom 13. Dez. 2002 (AS 2002 4290; BBl 2002 4721).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 13. Dez. 2002 (AS 2002 4290; BBl 2002 4721).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft bis 31. Dez. 2003
 (AS 2002 4290; BBl 2002 4721 4734).
 SR 632.111.72
@@ -1098,9 +1098,9 @@ um höchstens zwei Jahre hinausschieben.
 50
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 15
 
@@ -1158,19 +1158,19 @@ anpassen.57
 16
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 910.1
 
@@ -1232,12 +1232,12 @@ Nr. 7 (Milchprodukte in Milchäquivalent) eingeführt werden darf.
 62
 
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Gültig bis zum 31. Dez. 2008 (siehe Art. 188 Abs. 3 hiernach).
 Gültig bis zum 31. Dez. 2008 (siehe Art. 188 Abs. 3 hiernach).
 Gültig bis zum 31. Dez. 2008 (siehe Art. 188 Abs. 3 hiernach).
 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 17
 
@@ -1303,9 +1303,9 @@ Bundes sowie für die Geflügelzuchtschule in Zollikofen und die Mast- und
 Schlachtleistungsprüfungsanstalt in Sempach;
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Mai 2006
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 910.1
 
@@ -1374,9 +1374,9 @@ tragen.
 66
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004.
-Abs. 1 und 2 treten am 1. Okt. 2004 in Kraft (AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004. Abs. 1
+und 2 treten am 1. Okt. 2004 in Kraft (AS 2003 4217; BBl 2002 4721 7234).
 
 19
 
@@ -1438,13 +1438,13 @@ Verwertung im Inland mit Beiträgen unterstützen.
 20
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 910.1
 
@@ -1496,15 +1496,15 @@ Organisation getragen. Die Bestimmungen von Artikel 9 Absatz 2 gelten sinngemäs
 75
 
 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2001
-(AS 2000 2232 2233; BBl 1999 6128).
+(AS 2000 2232; BBl 1999 6128).
 
 21
 
@@ -1567,13 +1567,13 @@ pflanzungen fest. Er kann Ausnahmen vorsehen.
 22
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2009
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2009
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 910.1
 
@@ -1639,9 +1639,9 @@ von anderen Weinen mit geografischen Angaben gelten die Artikel 16 Absätze 6,
 81
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 23
 
@@ -1698,15 +1698,15 @@ tenden bäuerlichen Betrieben unter der Voraussetzung des ökologischen Leistung
 24
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 Bundesgesetz
 
@@ -1774,19 +1774,19 @@ die Einzelheiten und bestimmt die Ausnahmen;
 93
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 25
 
@@ -1844,13 +1844,13 @@ Der Bund richtet als Entgelt für die gemeinwirtschaftlichen Leistungen Flächen
 26
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Siehe auch Art. 187b Abs. 8.
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 SR 631.0
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 910.1
 
@@ -1911,11 +1911,11 @@ der Produktionserschwernisse.
 99
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 100 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 101 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 27
 
@@ -1980,10 +1980,10 @@ auch die Abgeltungen nach Artikel 62a des Gewässerschutzgesetzes vom 24. Januar
 102
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 103 SR 451
 104 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 28
 
@@ -2055,15 +2055,15 @@ die Massnahmen voraussichtlich in absehbarer Zeit selbsttragend sind.
 
 SR 814.20
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 29
 
@@ -2127,13 +2127,13 @@ gewährt werden, sofern die Verschuldung nach der Gewährung des Darlehens tragb
 SR 451
 SR 814.20
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 114 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 115 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 116 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 30
 
@@ -2197,15 +2197,15 @@ ausstehende Teil des Darlehens zurückzuzahlen.
 121
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 31
 
@@ -2275,9 +2275,9 @@ voraus. Der Bundesrat kann weitere Voraussetzungen sowie Auflagen festlegen.
 122
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 123 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 32
 
@@ -2357,11 +2357,11 @@ nach Artikel 70 Absatz 2 erfüllen.
 124
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 125 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 126 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 33
 
@@ -2425,11 +2425,11 @@ Aufsicht des Kantons.
 127
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 128 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 129 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 34
 
@@ -2493,13 +2493,13 @@ erzeugter Produkte selbst erstellt werden.
 130
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 131 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 132 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 133 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 35
 
@@ -2569,11 +2569,11 @@ ist.136
 134
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 135 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 136 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 36
 
@@ -2633,11 +2633,12 @@ ist.
 137
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
-138 Eingefügt durch Ziff. II 29 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+(AS 2007 6095; BBl 2006 6337).
+138 Eingefügt durch Ziff. II 29 des BG vom 6. Okt. 2006 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft
+seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 139 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 37
 
@@ -2763,9 +2764,9 @@ das Darlehen gewährt, ersetzt werden.142
 141
 
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 142 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 39
 
@@ -2830,16 +2831,16 @@ in Berggebieten eingesetzt werden.
 40
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 SR 220
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 SR 843
 SR 844
 
@@ -2890,17 +2891,17 @@ vermarkten und dadurch deren Wertschöpfung erhöhen; die Betriebe müssen minde
 156
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 41
 
@@ -3037,9 +3038,9 @@ mit Erträgen aus dem Grundangebot verbilligt werden.158
 157
 
 Fassung gemäss Anhang Ziff. II 5 des Berufsbildungsgesetzes vom 13. Dez. 2002,
-in Kraft seit 1. Jan. 2004 (SR 412.10).
+in Kraft seit 1. Jan. 2004 (AS 2003 4557; BBl 2000 5686).
 158 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 43
 
@@ -3093,12 +3094,13 @@ Leistungen in der Beratung aus.
 159
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 160 Aufgehoben durch Anhang Ziff. II 5 des Berufsbildungsgesetzes vom 13. Dez. 2002,
-mit Wirkung seit 1. Jan. 2004 (SR 412.10).
-161 Vorheriger Abschnitt 4 von Kap. 2. Fassung gemäss Anhang Ziff. II 5 des Berufsbildungsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004 (SR 412.10).
+mit Wirkung seit 1. Jan. 2004 (AS 2003 4557; BBl 2000 5686).
+161 Vorheriger Abschnitt 4 von Kap. 2. Fassung gemäss Anhang Ziff. II 5 des Berufsbildungsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 4557;
+BBl 2000 5686).
 162 Fassung gemäss Ziff. II 8 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 44
 
@@ -3157,12 +3159,12 @@ die Erhaltung wertvoller Landsorten.
 163
 
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 164 Aufgehoben durch Ziff. II 29 des BG vom 6. Okt. 2006 über die Neugestaltung des
 Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung
-seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 165 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 45
 
@@ -3249,9 +3251,9 @@ Nutztieren sowie den Besamungsdienst der Bewilligungspflicht unterstellen.
 
 Aufgehoben durch Ziff. II 29 des BG vom 6. Okt. 2006 über die Neugestaltung des
 Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung
-seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 167 Zweiter Satz aufgehoben durch Ziff. II 29 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen,
-mit Wirkung seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 46
 
@@ -3310,15 +3312,15 @@ men sowie durch das Inverkehrbringen von ungeeigneten Produktionsmitteln.
 172
 
 Eingefügt durch Anhang Ziff. 8 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
-1. Jan. 2004 (SR 814.91).
+1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 47
 
@@ -3383,7 +3385,7 @@ durchgeführt werden.
 173
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 174 Ursprünglich: 1. Kap.
 
 48
@@ -3530,9 +3532,9 @@ entschädigt.
 175
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 176 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 50
 
@@ -3575,10 +3577,12 @@ und Gebrauchsgegenstände ergeben, welche die Anforderungen der Lebensmittelgese
 
 Art. 159a179
 
-Vorschriften über die Verwendung
+Vorschriften über Einfuhr, Inverkehrbringen und Verwendung
 
-Der Bundesrat kann Vorschriften über die Verwendung von Produktionsmitteln
-erlassen. Er kann insbesondere die Verwendung von Produktionsmitteln beschränken oder verbieten.
+Der Bundesrat kann Vorschriften über die Einfuhr, das Inverkehrbringen und die
+Verwendung von Produktionsmitteln erlassen. Er kann insbesondere die Einfuhr, das
+Inverkehrbringen und die Verwendung von Produktionsmitteln beschränken oder
+verbieten.
 Art. 160
 
 Zulassungspflicht
@@ -3600,12 +3604,13 @@ Produzenten und Produzentinnen von Futtermitteln und pflanzlichem Vermehrungsmat
 177
 
 Ursprünglich Kap. 2. Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit
-1. Jan. 2004 (AS 2003 4217 4232; BBl 2002 4721 7234).
+1. Jan. 2004 (AS 2003 4217; BBl 2002 4721 7234).
 178 Ausdruck gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234). Diese Änd. ist im ganzen Erlass
+(AS 2003 4217; BBl 2002 4721 7234). Diese Änd. ist im ganzen Erlass
 berücksichtigt.
-179 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+179 Eingefügt durch Ziff. I des BG vom 20. Juni 2003 (AS 2003 4217; BBl 2002 4721 7234).
+Fassung gemäss Anhang Ziff. 3 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
+(AS 2010 2617; BBl 2008 7275).
 
 51
 
@@ -3655,11 +3660,11 @@ Produktionsmittel.
 180
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 181 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 182 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 183 SR 0.916.026.81
 
 52
@@ -3781,12 +3786,12 @@ oder die gestützt darauf erlassenen Verfügungen können folgende Verwaltungsma
 184
 
 Fassung gemäss Anhang Ziff. 125 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-185 Eingefügt durch Anhang Ziff. II 4 des Chemikaliengesetzes vom 15. Dez. 2000
-(SR 813.1). Fassung gemäss Anhang Ziff. 125 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+185 Eingefügt durch Anhang Ziff. II 4 des Chemikaliengesetzes vom 15. Dez. 2000 (AS 2004
+4763; BBl 2000 687). Fassung gemäss Anhang Ziff. 125 des Verwaltungsgerichtsgesetzes
+vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 186 Fassung des Satzes gemäss Anhang Ziff. 125 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 54
 
@@ -3866,13 +3871,13 @@ erfüllt oder werden Auflagen oder Bedingungen nicht eingehalten, so werden Beit
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003 (AS 2003 4217; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 188 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 189 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 190 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 55
 
@@ -3921,11 +3926,11 @@ heitsstrafe bis zu fünf Jahren oder Geldstrafe.
 191
 
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 192 SR 251
 193 SR 0.916.026.81
 194 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 56
 
@@ -3940,7 +3945,7 @@ Art. 173
 1 Sofern die Tat nicht nach einer anderen Bestimmung mit höherer Strafe bedroht ist,
 
 wird mit Busse bis zu 40 000 Franken bestraft, wer vorsätzlich:195
-a.196 den nach den Artikeln 14 Absatz 1 Buchstaben a−c und e sowie 15 erlassenen oder anerkannten Kennzeichnungsvorschriften zuwiderhandelt;
+a.196 den nach den Artikeln 14 Absatz 1 Buchstaben ac und e sowie 15 erlassenen oder anerkannten Kennzeichnungsvorschriften zuwiderhandelt;
 b.
 
 den nach Artikel 18 Absatz 1 erlassenen Vorschriften über die Deklaration
@@ -3988,19 +3993,19 @@ den nach den Artikeln 151, 152 oder 153 zum Schutze der Nutzpflanzen
 erlassenen Vorschriften zuwiderhandelt;
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 57
 
@@ -4018,6 +4023,8 @@ kbis.204 ohne bei der zuständigen Stelle zugelassen oder registriert zu sein, P
 anbietet oder anpreist;
 kter.205 den nach Artikel 161 erlassenen Vorschriften über die Kennzeichnung und
 Verpackung von Produktionsmitteln zuwiderhandelt;
+kquater.206 verbotene Produktionsmittel einführt, lagert, befördert, in Verkehr
+bringt, anbietet oder anpreist (Art. 159a);
 l.
 
 pflanzliches Vermehrungsmaterial einer Sorte einführt, verwendet oder in
@@ -4038,7 +4045,7 @@ wird mit Busse bis zu 5000 Franken bestraft, wer vorsätzlich:
 
 a.
 
-…206
+…207
 
 b.
 
@@ -4049,12 +4056,7 @@ erklärt worden ist.
 5 In besonders leichten Fällen kann auf Strafverfolgung und Bestrafung verzichtet
 
 werden.
-Art. 174
 
-Personengemeinschaften und juristische Personen
-
-Wird die strafbare Handlung von einer juristischen Person oder einer Personengemeinschaft begangen, so gelten die Artikel 6 und 7 des Bundesgesetzes über das
-Verwaltungsstrafrecht vom 22. März 1974207.
 202
 203
 204
@@ -4065,21 +4067,28 @@ Verwaltungsstrafrecht vom 22. März 1974207.
 58
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
+Eingefügt durch Anhang Ziff. 3 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
+(AS 2010 2617; BBl 2008 7275).
 Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
-SR 313.0
+(AS 2007 6095; BBl 2006 6337).
 
 910.1
 
 Bundesgesetz
 
+Art. 174
+
+Personengemeinschaften und juristische Personen
+
+Wird die strafbare Handlung von einer juristischen Person oder einer Personengemeinschaft begangen, so gelten die Artikel 6 und 7 des Bundesgesetzes über das
+Verwaltungsstrafrecht vom 22. März 1974208.
 Art. 175
 
 Strafverfolgung
@@ -4088,12 +4097,12 @@ Strafverfolgung
 2 Wer die Vorschriften über die Ein-, Aus- oder Durchfuhr verletzt, wird nach der
 
 Zollgesetzgebung verfolgt und bestraft. In besonders leichten Fällen der Widerhandlung im Bereich der Bewirtschaftung der Einfuhrkontingente für landwirtschaftliche
-Erzeugnisse kann von einem Strafverfahren abgesehen werden.208
+Erzeugnisse kann von einem Strafverfahren abgesehen werden.209
 Art. 176
 
 Ausschluss der Artikel 37–39 des Subventionsgesetzes
 
-Die Artikel 37–39 des Subventionsgesetzes vom 5. Oktober 1990209 über Vergehen,
+Die Artikel 37–39 des Subventionsgesetzes vom 5. Oktober 1990210 über Vergehen,
 Erschleichung eines Vorteils und Strafverfolgung sind nicht anwendbar.
 
 9. Titel: Schlussbestimmungen
@@ -4110,7 +4119,7 @@ Gesetz die Zuständigkeit nicht anders regelt.
 2 Er kann den Erlass von Vorschriften vorwiegend technischer oder administrativer
 
 Natur auf das Departement oder seine Dienststellen sowie auf nachgeordnete Bundesämter übertragen.
-Art. 177a210
+Art. 177a211
 
 Internationale Vereinbarungen
 
@@ -4126,24 +4135,26 @@ a.
 die Anerkennung von Prüf-, Konformitätsbewertungs-, Akkreditierungs-,
 Anmeldungs- und Zulassungsstellen im Agrarbereich;
 
-b.
-
-die Anerkennung von Prüfberichten, Konformitätsbewertungen und Zulassungen im Bereich des Pflanzenschutzes und der Produktionsmittel sowie
-der Produktionsmethoden;
-
 208
+209
 
+SR 313.0
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-209 SR 616.1
-210 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
+210 SR 616.1
+211 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
 
 59
 
 910.1
 
 Landwirtschaft
+
+b.
+
+die Anerkennung von Prüfberichten, Konformitätsbewertungen und Zulassungen im Bereich des Pflanzenschutzes und der Produktionsmittel sowie
+der Produktionsmethoden;
 
 c.
 
@@ -4206,10 +4217,6 @@ Die ihnen übertragenen Aufgaben und Befugnisse sind von der zuständigen Behör
 zu umschreiben. Über ihre Geschäfts- und Rechnungsführung haben sie dieser
 Behörde Rechenschaft abzulegen. Die parlamentarische Kontrolle in Bund und
 Kantonen bleibt vorbehalten.
-3 Der Bundesrat und die Kantone können die mitwirkenden Firmen und Organisa-
-
-tionen ermächtigen, für ihre Tätigkeit angemessene Gebühren zu erheben. Deren
-Tarife bedürfen der Genehmigung durch das Departement.
 
 60
 
@@ -4217,6 +4224,10 @@ Tarife bedürfen der Genehmigung durch das Departement.
 
 Bundesgesetz
 
+3 Der Bundesrat und die Kantone können die mitwirkenden Firmen und Organisa-
+
+tionen ermächtigen, für ihre Tätigkeit angemessene Gebühren zu erheben. Deren
+Tarife bedürfen der Genehmigung durch das Departement.
 Art. 181
 
 Kontrolle
@@ -4224,25 +4235,25 @@ Kontrolle
 1 Soweit es der Vollzug dieses Gesetzes, der Ausführungsbestimmungen oder der
 
 gestützt darauf erlassenen Verfügungen erfordert, ordnen die Vollzugsorgane die
-erforderlichen Kontrollmassnahmen und Erhebungen an.211
+erforderlichen Kontrollmassnahmen und Erhebungen an.212
 1bis Der Bundesrat kann Vorschriften erlassen, damit beim Vollzug dieses Gesetzes
 und von weiteren die Landwirtschaft betreffenden Gesetzen eine einheitliche,
 gemeinsame und aufeinander abgestimmte Kontrolltätigkeit und der notwendige
-Informationsaustausch unter den zuständigen Kontrollorganen gewährleistet ist.212
+Informationsaustausch unter den zuständigen Kontrollorganen gewährleistet ist.213
 2 Personen, Firmen oder Organisationen, die durch ihr rechtswidriges Verhalten
 Kontrollen veranlassen, erschweren oder verhindern, sind zur Deckung der daraus
 entstehenden Kosten verpflichtet.
 3 Der Bundesrat kann einzelne Kontrollmassnahmen und Erhebungen den Kantonen
 
 übertragen.
-Art. 182213
+Art. 182214
 
 Verfolgung von Zuwiderhandlungen
 
 1 Der Bundesrat koordiniert den Vollzug des Lebensmittelgesetzes vom 9. Oktober
 
-1992214, des Zollgesetzes vom 18. März 2005215 und des vorliegenden Gesetzes; er
-kann ausserdem die Eidgenössische Steuerverwaltung zur Auskunft verpflichten.216
+1992215, des Zollgesetzes vom 18. März 2005216 und des vorliegenden Gesetzes; er
+kann ausserdem die Eidgenössische Steuerverwaltung zur Auskunft verpflichten.217
 2 Der Bundesrat setzt eine Zentralstelle zur Ermittlung von Zuwiderhandlungen ein
 
 in den Bereichen:
@@ -4265,26 +4276,23 @@ Auskunftspflicht
 Soweit es der Vollzug dieses Gesetzes, der Ausführungsbestimmungen oder der
 gestützt darauf erlassenen Verfügungen erfordert, sind den zuständigen Organen insbesondere die verlangten Auskünfte zu erteilen sowie Belege vorzuweisen und zur
 Prüfung vorübergehend auszuhändigen; im weitern sind der Zutritt zum Betrieb und
-zu Geschäfts- und Lagerräumen sowie Einsicht in Bücher und Korrespondenzen zu
-gewähren und Probeentnahmen zu dulden.
-
-211
 212
 213
 214
 215
 216
+217
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 SR 817.0
 SR 631.0
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
 
 61
 
@@ -4292,6 +4300,8 @@ Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
 
 Landwirtschaft
 
+zu Geschäfts- und Lagerräumen sowie Einsicht in Bücher und Korrespondenzen zu
+gewähren und Probeentnahmen zu dulden.
 Art. 184
 
 Amtshilfe unter Behörden
@@ -4343,22 +4353,17 @@ Zwecken bearbeiten.
 
 5 Der Bund kann die Daten durch ein vernetztes, automatisiertes und zentral verwal-
 
-tetes System erheben und durch ein Abrufverfahren den zuständigen Vollzugsorganen sowie weiteren Personen zugänglich machen.217
+tetes System erheben und durch ein Abrufverfahren den zuständigen Vollzugsorganen sowie weiteren Personen zugänglich machen.218
 6 Er kann Daten über administrative Untersuchungen und Sanktionen sowie straf-
 
-rechtliche Verfolgungen bearbeiten und diese bei Bedarf zu Kontroll- und Ermittlungszwecken durch ein Abrufverfahren den zuständigen Vollzugsorganen zugänglich machen.218
-Art. 186
+rechtliche Verfolgungen bearbeiten und diese bei Bedarf zu Kontroll- und Ermittlungszwecken durch ein Abrufverfahren den zuständigen Vollzugsorganen zugänglich machen.219
 
-Beratende Kommission
-
-Der Bundesrat bestellt eine ständige beratende Kommission von höchstens 15 Mitgliedern, die ihn bei der Anwendung dieses Gesetzes berät.
-
-217
+218
 
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
-218 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
+(AS 2007 6095; BBl 2006 6337).
+219 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6095; BBl 2006 6337).
 
 62
 
@@ -4366,10 +4371,16 @@ Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
 
 Bundesgesetz
 
+Art. 186
+
+Beratende Kommission
+
+Der Bundesrat bestellt eine ständige beratende Kommission von höchstens 15 Mitgliedern, die ihn bei der Anwendung dieses Gesetzes berät.
+
 2. Kapitel: Übergangsbestimmungen
 Art. 187
 
-Übergangsbestimmungen zum Landwirtschaftsgesetz219
+Übergangsbestimmungen zum Landwirtschaftsgesetz220
 
 1 Die aufgehobenen Bestimmungen bleiben auf alle während ihrer Geltungsdauer
 
@@ -4407,16 +4418,16 @@ noch bis spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes abgeschlosse
 von Absatz 2 durch Verordnung von den Bestimmungen des 2. Titels abweichen.
 6 Während der Übergangsperiode nach Artikel 1 Buchstabe f des GATT-Überein-
 
-kommens vom 15. April 1994220 über die Landwirtschaft werden die Mittel, die
+kommens vom 15. April 1994221 über die Landwirtschaft werden die Mittel, die
 infolge der schweizerischen GATT-Verpflichtungen im Bereich der internen Stützung abzubauen sind, bei der Anwendung der Landwirtschaftsgesetzgebung auf die
 Finanzierung GATT-rechtlich nicht abzubauender Massnahmen verlagert. Dabei
 sind die allgemeine Wirtschaftslage sowie die gesellschaftlichen und finanziellen
 Rahmenbedingungen zu berücksichtigen.
 
-219
+220
 
 Eingefügt durch Ziff. III des BG vom 24. März 2000 über die Aufhebung des Getreidegesetzes, in Kraft seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
-220 SR 0.632.20 Anhang 1A.3
+221 SR 0.632.20 Anhang 1A.3
 
 63
 
@@ -4425,14 +4436,14 @@ Eingefügt durch Ziff. III des BG vom 24. März 2000 über die Aufhebung des Get
 Landwirtschaft
 
 7 Die Artikel 5 Absatz 2 Buchstabe b, 10 Absatz 3, 10e, 15 Absatz 2 Buchstabe c
-und 112a des Landwirtschaftsgesetzes vom 3. Oktober 1951221 bleiben für die
+und 112a des Landwirtschaftsgesetzes vom 3. Oktober 1951222 bleiben für die
 Höheren Technischen Lehranstalten bis zur Anerkennung als Fachhochschulen
-durch den Bund in Kraft222.
+durch den Bund in Kraft223.
 8 Die Bestimmung betreffend die Anbauprämien für Futtergetreide in Artikel 20 des
 
-Bundesbeschlusses vom 21. Juni 1991223 über die befristete Änderung des Landwirtschaftsgesetzes bleibt bis zur Aufhebung des Getreidegesetzes vom 20. März
-1959224 in Kraft.
-9 Artikel 10 des Viehabsatzgesetzes vom 15. Juni 1962225 über den Absatz inländischer Schafwolle bleibt während einer Übergangsfrist von fünf Jahren in Kraft; die
+Bundesbeschlusses vom 21. Juni 1991224 über die befristete Änderung des Landwirtschaftsgesetzes bleibt bis zur Aufhebung des Getreidegesetzes vom 20. März
+1959225 in Kraft.
+9 Artikel 10 des Viehabsatzgesetzes vom 15. Juni 1962226 über den Absatz inländischer Schafwolle bleibt während einer Übergangsfrist von fünf Jahren in Kraft; die
 Unterstützung wird schrittweise abgebaut.
 10 Die Voraussetzung eines ökologischen Leistungsnachweises nach Artikel 70
 Absatz 2 tritt spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes in Kraft.
@@ -4440,21 +4451,21 @@ Absatz 2 tritt spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes in Kra
 12 Die Summe der Bundesbeiträge für die Ausfuhr (Art. 26), für den Sektor Milch
 (Art. 38, 39 und 40), für den Sektor Schlachtvieh und Fleisch (Art. 50) sowie für den
 Sektor Pflanzenbau (Art. 54, 56, 57, 58 und 59) ist in den fünf Jahren nach Inkrafttreten dieses Gesetzes um einen Drittel gegenüber den Ausgaben für das Jahr 1998
-abzubauen.226
+abzubauen.227
 13 Die Auswirkungen der Massnahmen für die Absatzförderung (Art. 12), für die
 Ausfuhr (Art. 26), für den Sektor Milch (Art. 38, 39 und 40), für den Sektor
 Schlachtvieh und Fleisch (Art. 50) sowie für den Sektor Pflanzenbau (Art. 54, 56,
 57, 58 und 59) werden fünf Jahre nach Inkrafttreten dieses Gesetzes überprüft.
 
-221
-
 222
+
 223
 224
-
 225
 
 226
+
+227
 
 64
 
@@ -4465,7 +4476,7 @@ Ziff. II 51 857 Anhang Ziff. 25 2611, 1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs
 1993 1410 Art. 92 Ziff. 4 1571 2080 Anhang Ziff. 11, 1994 28, 1995 1469 Art. 59 Ziff. 3
 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2, 1997 1187 1190, 1998 1822 Art. 15.
 AS 1998 3033 Anhang Bst. c]
-Siehe auch die Änd. vom 17. Dez. 2004 des BG vom 6 Okt. 1995 über die Fachhochschulen, in Kraft seit 5. Okt. 2005 (SR 414.71).
+Siehe auch die Änd. vom 17. Dez. 2004 des BG vom 6 Okt. 1995 über die Fachhochschulen, in Kraft seit 5. Okt. 2005 (AS 2005 4635; BBl 2004 145).
 AS 1991 2611, 1996 2783
 [AS 1959 995, 1965 457, 1968 85 861, 1974 1674 1857 Anhang Ziff. 19, 1976 1484,
 1977 2249 Ziff. I 10.11, 1978 391 Ziff. II 6, 1981 1499, 1985 660 Ziff. I 71,
@@ -4476,7 +4487,7 @@ Ziff. I Abs. 1]. Dieses Gesetz trat am 1. Juli 2001 ausser Kraft.
 1992 288 Anhang Ziff. 52, 1993 325 Ziff. 13, 1998 3033 Anhang Bst. i. AS 1998 3033
 Anhang Bst. i]
 Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2001
-(AS 2000 2232 2233; BBl 1999 6128).
+(AS 2000 2232; BBl 1999 6128).
 
 910.1
 
@@ -4484,7 +4495,7 @@ Bundesgesetz
 
 14 Der Bundesrat erlässt Vorschriften über die Rücknahme der Beleihung der
 gemeinsamen Organisation nach Artikel 1 Absatz 2 der Käsemarktordnung vom
-27. Juni 1969227. Die vom Bundesrat bezeichneten Departemente und Ämter sind
+27. Juni 1969228. Die vom Bundesrat bezeichneten Departemente und Ämter sind
 befugt, der gemeinsamen Organisation Weisungen über die Verwertung von Aktiven
 und die Erfüllung von Verbindlichkeiten zu erteilen; Leistungen des Bundes setzen
 die Einhaltung solcher Weisungen voraus. Die Wahl der von der gemeinsamen
@@ -4494,13 +4505,13 @@ Organisation entstehenden Kosten trägt der Bund. Der Bundesrat sorgt dafür, da
 den Trägern der gemeinsamen Organisation keine Leistungen aus der Liquidation
 zufliessen; er entscheidet auch, inwieweit das Aktienkapital zurückbezahlt wird.
 15 Artikel 55 tritt erst mit der Aufhebung des Getreidegesetzes vom 20. März
-1959228 in Kraft.
+1959229 in Kraft.
 
-Art. 187a229
+Art. 187a230
 
 Übergangsbestimmungen zur Aufhebung des Getreidegesetzes
 
-1 und 2 …230
+1 und 2 …231
 3 Die Pflicht zur Sicherheitsleistung bleibt bis zur Schlussabrechnung mit der Mühle
 
 bestehen.
@@ -4512,7 +4523,7 @@ sind. Es trifft die mit der Aufhebung zusammenhängenden Entscheide.
 
 Kontingentierung des Backmehlausstosses erhoben wurden, zur Information und
 Aufklärung über das Brot als gesundes und wichtiges Grundnahrungsmittel.
-Art. 187b231
+Art. 187b232
 
 Übergangsbestimmungen zur Änderung vom 20. Juni 2003
 
@@ -4528,20 +4539,20 @@ Schlachtnebenprodukten von Tieren der Pferde- und Ziegengattung, bei Schweinefle
 3 Die Zollkontingentsanteile bei Fleisch und Schlachtnebenprodukten von Tieren der
 Rindergattung ohne zugeschnittene Rindsbinden und von Tieren der Schafgattung
 werden in den Kontingentsjahren 2005 und 2006 zu 10 Prozent nach der Zahl der ab
-227
 228
 229
 230
 231
+232
 
 [AS 1969 1046, 1991 857 Anhang Ziff. 32, 1993 901 Anhang Ziff. 28, 1998 3033
 Anhang Bst. n]
 Dieses Gesetz trat am 1. Juli 2001 ausser Kraft.
 Eingefügt durch Ziff. III des BG vom 24. März 2000 über die Aufhebung des Getreidegesetzes, in Kraft seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
 Aufgehoben durch Ziff. II 49 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
+(AS 2003 4217; BBl 2002 4721 7234).
 
 65
 
@@ -4558,7 +4569,7 @@ versteigert werden.
 gentsjahr 2005 versteigert.
 5 Artikel 138 tritt erst mit dem Inkrafttreten des neuen Berufsbildungsgesetzes vom
 
-13. Dezember 2002232 in Kraft.
+13. Dezember 2002233 in Kraft.
 6 Artikel 139 bleibt bis zum Inkrafttreten des neuen Berufsbildungsgesetzes vom
 
 13. Dezember 2002 in Kraft.
@@ -4566,9 +4577,9 @@ gentsjahr 2005 versteigert.
 
 gestaltung der Milchmarktordnung und der flankierenden Massnahmen nach dem
 Ausstieg aus der Milchkontingentierung.
-8 …233
+8 …234
 
-Art. 187c234
+Art. 187c235
 
 Übergangsbestimmung zur Änderung vom 22. Juni 2007
 
@@ -4581,24 +4592,24 @@ verarbeitet und gekennzeichnet werden. Sie können an die Konsumenten und Konsum
 Art. 188
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
-3 Die Artikel 40–42 gelten bis zum 31. Dezember 2008.235
+3 Die Artikel 40–42 gelten bis zum 31. Dezember 2008.236
 
-Datum des Inkrafttretens:236 1. Jan. 1999
+Datum des Inkrafttretens:237 1. Jan. 1999
 Art. 28–45 und Anhang Bst. l–n: 1. Mai 1999
 Art. 160 Abs. 7 und Anhang Ziff. 7: 1. Aug. 1999
 
-232
 233
+234
 
 SR 412.10
 Eingefügt durch Ziff. I 15 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
 2003 (AS 2004 1633; BBl 2003 5615). Aufgehoben durch Ziff. I des BG vom
 22. Juni 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6095 6107; BBl 2006 6337).
-234 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
-235 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
-236 BRB vom 7. Dez. 1998 (AS 1998 3082)
+235 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6095; BBl 2006 6337).
+236 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6095; BBl 2006 6337).
+237 BRB vom 7. Dez. 1998
 
 66
 
@@ -4611,56 +4622,56 @@ Aufhebung und Änderung bisherigen Rechts
 Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 
-237
 238
 239
-
 240
+
 241
 242
 243
 244
 245
+246
 
 a.
 
-der Bundesbeschluss vom 20. Juni 1939237 über die Zusicherung eines Bundesbeitrages an die Kantone Schwyz und Glarus für die Erstellung der Pragelstrasse zwischen Hinterthal und Vorauen;
+der Bundesbeschluss vom 20. Juni 1939238 über die Zusicherung eines Bundesbeitrages an die Kantone Schwyz und Glarus für die Erstellung der Pragelstrasse zwischen Hinterthal und Vorauen;
 
 b.
 
-der Bundesbeschluss vom 25. September 1941238 über die Zusicherung eines
+der Bundesbeschluss vom 25. September 1941239 über die Zusicherung eines
 Bundesbeitrages an den Kanton St. Gallen für die Melioration der Rheinebene;
 
 c.
 
-das Landwirtschaftsgesetz vom 3. Oktober 1951239; vorbehalten bleibt Artikel 187 Absatz 7 des vorliegenden Gesetzes;
+das Landwirtschaftsgesetz vom 3. Oktober 1951240; vorbehalten bleibt Artikel 187 Absatz 7 des vorliegenden Gesetzes;
 
 d.
 
-das Bundesgesetz vom 14. Dezember 1979240 über Bewirtschaftungsbeiträge
+das Bundesgesetz vom 14. Dezember 1979241 über Bewirtschaftungsbeiträge
 an die Landwirtschaft mit erschwerten Produktionsbedingungen;
 
 e.
 
-der Bundesbeschluss vom 28. März 1952241 über die Bundesbeiträge an die
+der Bundesbeschluss vom 28. März 1952242 über die Bundesbeiträge an die
 durch Naturereignisse bedingten Meliorationen;
 
 f.
 
-das Bundesgesetz vom 23. März 1962242 über Investitionskredite und
+das Bundesgesetz vom 23. März 1962243 über Investitionskredite und
 Betriebshilfe in der Landwirtschaft;
 
 g.
 
-der Zuckerbeschluss vom 23. Juni 1989243;
+der Zuckerbeschluss vom 23. Juni 1989244;
 
 h.
 
-der Bundesbeschluss vom 19. Juni 1992244 über den Rebbau;
+der Bundesbeschluss vom 19. Juni 1992245 über den Rebbau;
 
 i.
 
-das Viehabsatzgesetz vom 15. Juni 1962245; vorbehalten bleibt Artikel 187
+das Viehabsatzgesetz vom 15. Juni 1962246; vorbehalten bleibt Artikel 187
 Absatz 9 des vorliegenden Gesetzes;
 
 [BS 4 1056]
@@ -4688,38 +4699,29 @@ Landwirtschaft
 
 k.
 
-das Bundesgesetz vom 28. Juni 1974246 über Kostenbeiträge an Viehhalter
+das Bundesgesetz vom 28. Juni 1974247 über Kostenbeiträge an Viehhalter
 im Berggebiet und in der voralpinen Hügelzone;
 
 l.
 
-der Milchbeschluss vom 29. September 1953247;
+der Milchbeschluss vom 29. September 1953248;
 
-m. der Milchwirtschaftsbeschluss vom 16. Dezember 1988248;
+m. der Milchwirtschaftsbeschluss vom 16. Dezember 1988249;
 n.
 
-die Käsemarktordnung vom 27. Juni 1969249;
+die Käsemarktordnung vom 27. Juni 1969250;
 
 o.
 
-das Bundesgesetz vom 21. Dezember 1960250 über geschützte Warenpreise
+das Bundesgesetz vom 21. Dezember 1960251 über geschützte Warenpreise
 und die Preisausgleichskasse Eier und Eiprodukte.
 
 Änderung bisherigen Rechts
-1. Das Verwaltungsverfahrensgesetz vom 20. Dezember 1968251
-wird wie folgt geändert:
-Art. 71d Bst. h
-…
+…252
 
-2. Das Bundesrechtspflegegesetz vom 16. Dezember 1943252
-wird wie folgt geändert:
-Art. 100 Abs. 1 Bst. m Ziff. 2
-…
-
-246
 247
-
 248
+
 249
 250
 251
@@ -4736,73 +4738,4 @@ Anhang Ziff. 29, 1979 1414, 1989 504 Art. 33 Bst. c, 1992 288 Anhang Ziff. 54,
 1994 1634 Ziff. I 4, 1995 2077]
 [AS 1969 1046; 1991 857 Anhang Ziff. 32, 1993 901 Anhang Ziff. 28,]
 [AS 1961 263, 1987 2324, 1993 901 Anhang Ziff. 30, 1995 2097]
-SR 172.021. Die hiernach aufgeführte Änd. ist eingefügt im genannten Gesetz.
-[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
-767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
-1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
-Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
-Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
-1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
-Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
-1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3, 1999 1118
-Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355
-Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863
-Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7
-3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719
-Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
-
-Bundesgesetz
-
-910.1
-
-3. Das Zolltarifgesetz vom 9. Oktober 1986253 wird wie folgt geändert:
-Art. 4 Abs. 3 Bst. c
-…
-Art. 10 Abs. 3 und 4
-…
-
-4. Das Alkoholgesetz vom 21. Juni 1932254 wird wie folgt geändert:
-Art. 24–24quater
-Aufgehoben
-
-5. Das Lebensmittelgesetz vom 9. Oktober 1992255
-wird wie folgt geändert:
-Art. 9 Bst. a
-…
-
-6. Das Gewässerschutzgesetz vom 24. Januar 1991256
-wird wie folgt geändert:
-Art. 62a
-…
-Art. 67 zweiter Satz
-…
-
-253
-254
-255
-256
-
-SR 632.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Gesetz.
-SR 680
-SR 817.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Gesetz.
-SR 814.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten Gesetz.
-
-69
-
-910.1
-
-Landwirtschaft
-
-7. Das Giftgesetz vom 21. März 1969257 wird wie folgt geändert:
-Art. 3a
-…
-Art. 32, Ziff. 1, neues Lemma zwischen Lemma 2 und 3
-…
-
-257
-
-70
-
-[AS 1972 430, 1977 2249 Ziff. I 541, 1982 1676 Anhang Ziff. 10, 1984 1122 Art. 66
-Ziff. 4, 1985 660 Ziff. I 41, 1991 362 Ziff. II 403, 1997 1155 Anhang Ziff. 4, 1998 3033
-Anhang Ziff. 7. AS 2004 4763 Anhang Ziff. I]
+Die Änd. können unter AS 1998 3033 konsultiert werden.
