@@ -4,664 +4,335 @@ sr: "832.312.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/27"
 title: "Ordinanza del 27 settembre 1999 concernente la sicurezza nell'uso delle gru (Ordinanza sulle gru)"
 lang: "it"
-version: "2007-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/27/20071001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-27-20071001-it-pdf-a.pdf"
-format: "pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/27/20100701/it/xml/fedlex-data-admin-ch-eli-cc-2000-27-20100701-it-xml-2.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente la sicurezza nell’uso delle gru
-
 832.312.15
+
+Ordinanza<br>concernente la sicurezza nell’uso delle gru
 
 (Ordinanza sulle gru)
-del 27 settembre 1999 (Stato 1° ottobre 2007)
+
+del 27 settembre 1999 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
-visto l’articolo 83 capoverso 1 della legge federale del 20 marzo 19811
-sull’assicurazione contro gli infortuni (LAINF),
+
+visto l’articolo 83 capoverso 1 della legge federale del 20 marzo 1981[^1] sull’assicurazione contro gli infortuni (LAINF),
+
 ordina:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Oggetto
+###### Art. 1 Oggetto
 
-1 La presente ordinanza stabilisce quali misure vadano prese per garantire la sicu-
+<sup>1</sup> La presente ordinanza stabilisce quali misure vadano prese per garantire la sicurezza dei lavoratori nell’uso delle gru.[^2]
 
-rezza dei lavoratori nell’uso delle gru.2
-2 In assenza di disposizioni speciali nella presente ordinanza, si applica l’ordinanza
+<sup>2</sup> In assenza di disposizioni speciali nella presente ordinanza, si applica l’ordinanza del 19 dicembre 1983[^3] sulla prevenzione degli infortuni (OPI).
 
-del 19 dicembre 19833 sulla prevenzione degli infortuni (OPI).
-Art. 24
+###### Art. 2[^4] Gru
 
-Gru
+<sup>1</sup>
 
-1 Sono considerate gru ai sensi della presente ordinanza apparecchi di sollevamento
+Sono considerate gru ai sensi della presente ordinanza apparecchi di sollevamento dalle caratteristiche seguenti:
 
-dalle caratteristiche seguenti:
-a.
+- a. la portata del gancio è di almeno 1000 kg o il momento di carico è di almeno 40 000 Nm;
+- b. il dispositivo di sollevamento è a motore;
+- c. il gancio può essere spostato liberamente su almeno un asse in senso orizzontale.
 
-la portata del gancio è di almeno 1000 kg o il momento di carico è di almeno
-40 000 Nm;
+<sup>2</sup>
 
-b.
+Le gru sono suddivise nelle seguenti categorie:
 
-il dispositivo di sollevamento è a motore;
+- a. autogru, gru mobili, gru cingolate, gru rimorchio, gru su binari e sollevatori telescopici muniti di argano, nonché gru di carico montate su camion con un momento di carico di almeno 400 000 Nm o una lunghezza di braccio superiore ai 22 m;
+- b. gru a torre quali gru a rotazione in alto, gru a rotazione in basso e automontanti;
+- c. altre gru quali gru a portale, gru a ponte, gru a braccio, gru a rotazione totale, gru su binari e sollevatori telescopici privi di argano, nonché gru di carico montate su camion con un momento di carico di al massimo 400 000 Nm e una lunghezza di braccio inferiore ai 22 m.
 
-c.
+<sup>3</sup>
 
-il gancio può essere spostato liberamente su almeno un asse in senso orizzontale.
+Non sono considerati gru:
 
-2 Le gru sono suddivise nelle seguenti categorie:
+- a. gli apparecchi destinati al sollevamento di persone;
+- b. le macchine edili provviste di un gancio di sospensione e concepite ed equipaggiate per effettuare movimenti di terra.
 
-a.
+###### Art. 3 Libretto della gru e dichiarazione di conformità[^5]
 
-autogru, gru mobili, gru cingolate, gru rimorchio, gru su binari e sollevatori
-telescopici muniti di argano, nonché gru di carico montate su camion con un
-momento di carico di almeno 400 000 Nm o una lunghezza di braccio superiore ai 22 m;
+<sup>1</sup> Per ogni gru deve essere tenuto un libretto. Le gru immesse in commercio dopo il 31 dicembre 1996 devono inoltre essere munite di una dichiarazione di conformità del produttore ai sensi dell’articolo 9 dell’ordinanza del 19 maggio 2010[^6] sulla sicurezza dei prodotti. Tali documenti devono essere conservati in modo da poter essere visionati su richiesta dall’organo d’esecuzione competente ai sensi degli articoli 47–51 OPI[^7] (organo d’esecuzione).[^8]
 
-b.
+<sup>2</sup>
 
-gru a torre quali gru a rotazione in alto, gru a rotazione in basso e automontanti;
+Il libretto della gru deve contenere almeno le informazioni seguenti:
 
-RU 2000 166
-1
-RS 832.20
-2
-Nuovo testo giusta il n. I dell’O del 5 set. 2007 (RU 2007 4445).
-3
-RS 832.30
-4
-Nuovo testo giusta il n. I dell’O del 5 set. 2007 (RU 2007 4445).
+- a. il nome e l’indirizzo del produttore;
+- b. la denominazione della serie o del tipo;
+- c. il numero di serie;
+- d. l’anno di costruzione;
+- e. i dati tecnici essenziali, in particolare le dimensioni, i pesi, la capacità di carico e le possibili configurazioni (stati d’impiego).
 
-1
+<sup>3</sup>
 
-832.312.15
-c.
+Nel libretto della gru devono essere riportati in ordine cronologico e con data, nome e firma in calce:[^9]
 
-Prevenzione degli infortuni professionali
+- a. i risultati dei controlli secondo l’articolo 15;
+- b. i lavori di manutenzione e di modifica;
+- c.[^10] le ubicazioni e le relative configurazioni (stati d’impiego), tranne che per le autogru di cui all’articolo 2 capoverso 2 lettera a e le gru di carico montate su camion, le gru su binari e i sollevatori telescopici di cui all’articolo 2 capoverso 2 lettera c;
+- d. gli eventi inusuali riguardanti la sicurezza della gru;
+- e. il proprietario della gru.
 
-altre gru quali gru a portale, gru a ponte, gru a braccio, gru a rotazione totale,
-gru su binari e sollevatori telescopici privi di argano, nonché gru di carico
-montate su camion con un momento di carico di al massimo 400 000 Nm e
-una lunghezza di braccio inferiore ai 22 m.
+# Capitolo 2: Uso delle gru
 
-3 Non sono considerati gru:
+###### Art. 4 Principi
 
-a.
+<sup>1</sup> Le gru possono essere utilizzate soltanto se sono in perfetto stato di funzionamento. Devono essere trasportate, montate, mantenute in efficienza e smontate in modo da non mettere in pericolo persone. Le indicazioni del produttore devono essere osservate.
 
-gli apparecchi destinati al sollevamento di persone;
+<sup>2</sup> Soltanto persone in possesso di una formazione specifica possono montare e smontare le gru o eseguirvi lavori di manutenzione.
 
-b.
+<sup>3</sup> Prima di azionare gru in prossimità di cavi elettrici scoperti o di impianti ferroviari devono essere concordate misure di protezione supplementari con i proprietari delle condutture o con le società ferroviarie. Se è impossibile giungere a un accordo, deve essere informato l’organo di esecuzione.
 
-le macchine edili provviste di un gancio di sospensione e concepite ed equipaggiate per effettuare movimenti di terra.
+<sup>4</sup> In presenza di ostacoli che limitino il raggio d’azione delle gru si devono prendere misure di protezione atte a evitare collisioni.
 
-Art. 3
+<sup>5</sup> Il trasporto di persone con gru non espressamente destinate a tale scopo dal produttore è vietato. Qualora circostanze particolari rendano necessario un simile trasporto, deve previamente essere richiesta un’autorizzazione di deroga dell’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI) ai sensi dell’articolo 69 OPI[^11].
 
-Libretto della gru e dichiarazione di conformità5
+###### Art. 5 Personale addetto alla manovra: requisiti
 
-1 Per ogni gru deve essere tenuto un libretto. Le gru messe in funzione dopo il
+<sup>1</sup>
 
-31 dicembre 1996 devono inoltre essere munite di una dichiarazione di conformità
-del produttore ai sensi dell’articolo 7 dell’ordinanza del 12 giugno 19956 sulla
-sicurezza delle installazioni e degli apparecchi tecnici. Tali documenti devono essere
-conservati in modo da poter essere visionati su richiesta dall’organo d’esecuzione
-(organo d’esecuzione) competente ai sensi degli articoli 47–51 OPI7.8
-2 Il libretto della gru deve contenere almeno le informazioni seguenti:
+I lavori di sollevamento mediante gru possono essere eseguiti soltanto da persone:
 
-a.
+- a. le cui condizioni psicofisiche garantiscono un uso sicuro della gru;
+- b. che sono in grado di farsi capire sul posto di lavoro;
+- c. che sono state istruite sull’uso della gru che manovrano.
 
-il nome e l’indirizzo del produttore;
+<sup>2</sup>
 
-b.
+I lavori di sollevamento mediante autogru e gru a torre possono essere eseguiti soltanto da persone che dispongono di una delle patenti seguenti:
 
-la denominazione della serie o del tipo;
+- a. patente di gruista;
+- b. patente di allievo gruista per il periodo di selezione, se l’allievo è accompagnato da una persona titolare da almeno tre anni di una patente di gruista, o da un superiore con la necessaria esperienza professionale;
+- c. patente di allievo gruista per il periodo di esercitazione, se l’allievo è sorvegliato da una persona titolare da almeno tre anni di una patente di gruista, o da un superiore con la necessaria esperienza professionale.[^12]
 
-c.
+<sup>3</sup> Non è necessaria alcuna patente per i lavori di sollevamento eseguiti durante corsi di base ed esami.[^13]
 
-il numero di serie;
+###### Art. 6 Lavori di sollevamento
 
-d.
+<sup>1</sup> Il carico deve essere assicurato per il sollevamento, agganciato (assicurato al gancio della gru) e posato, a sollevamento avvenuto, in modo che non possa rovesciarsi, precipitare o scivolare creando situazioni di pericolo.
 
-l’anno di costruzione;
+<sup>2</sup> I dispositivi di sollevamento e gli accessori di imbracatura devono essere adatti al tipo di trasporto e in perfetto stato di funzionamento.
 
-e.
+<sup>3</sup> Le persone incaricate di agganciare i carichi devono essere istruite su tale lavoro.
 
-i dati tecnici essenziali, in particolare le dimensioni, i pesi, la capacità di
-carico e le possibili configurazioni (stati d’impiego).
+###### Art. 7 Gru di un’altra impresa
 
-3 Nel registro della gru devono essere riportati in ordine cronologico e con data,
+Chi utilizza una gru messagli a disposizione da un’altra impresa è responsabile del rispetto delle disposizioni della presente ordinanza, sempreché le imprese interessate non abbiano convenuto altrimenti per scritto.
 
-nome e firma in calce:
-a.
+# Capitolo 3: Patenti di gruista e relativa formazione
 
-i risultati dei controlli secondo l’articolo 15;
+## Sezione 1: Patenti di gruista
 
-b.
-
-i lavori di manutenzione e di modifica;
-
-c.9 le ubicazioni e le relative configurazioni (stati d’impiego), tranne che per le
-autogru di cui all’articolo 2 capoverso 2 lettera a e le gru di carico montate
-su camion, le gru su binari e i sollevatori telescopici di cui all’articolo 2
-capoverso 2 lettera c;
-
-5
-6
-7
-8
-9
-
-2
-
-d.
-
-gli eventi inusuali riguardanti la sicurezza della gru;
-
-e.
-
-il proprietario della gru.
-
-Nuovo testo giusta il n. I dell’O del 5 set. 2007 (RU 2007 4445).
-RS 819.11
-RS 832.30
-Nuovo testo giusta il n. I dell’O del 5 set. 2007 (RU 2007 4445).
-Nuovo testo giusta il n. I dell’O del 5 set. 2007 (RU 2007 4445).
-
-832.312.15
-
-O sulle gru
-
-Capitolo 2: Uso delle gru
-Art. 4
-
-Principi
-
-1 Le gru possono essere utilizzate soltanto se sono in perfetto stato di funziona-
-
-mento. Devono essere trasportate, montate, mantenute in efficienza e smontate in
-modo da non mettere in pericolo persone. Le indicazioni del produttore devono
-essere osservate.
-2 Soltanto persone in possesso di una formazione specifica possono montare e smon-
-
-tare le gru o eseguirvi lavori di manutenzione.
-3 Prima di azionare gru in prossimità di cavi elettrici scoperti o di impianti ferroviari
-
-devono essere concordate misure di protezione supplementari con i proprietari delle
-condutture o con le società ferroviarie. Se è impossibile giungere a un accordo, deve
-essere informato l’organo di esecuzione.
-4 In presenza di ostacoli che limitino il raggio d’azione delle gru si devono prendere
-misure di protezione atte a evitare collisioni.
-5 Il trasporto di persone con gru non espressamente destinate a tale scopo dal pro-
-
-duttore è vietato. Qualora circostanze particolari rendano necessario un simile trasporto, deve previamente essere richiesta un’autorizzazione di deroga dell’Istituto
-nazionale svizzero di assicurazione contro gli infortuni (INSAI) ai sensi dell’articolo
-69 OPI10.
-Art. 5
-
-Personale addetto alla manovra: requisiti
-
-1 I lavori di sollevamento mediante gru possono essere eseguiti soltanto da persone:
-
-a.
-
-le cui condizioni psicofisiche garantiscono un uso sicuro della gru;
-
-b.
-
-che sono in grado di farsi capire sul posto di lavoro;
-
-c.
-
-che sono state istruite sull’uso della gru che manovrano.
-
-2 I lavori di sollevamento mediante autogru e gru a torre possono essere eseguiti
-
-soltanto da persone che dispongono di una delle patenti seguenti:
-a.
-
-patente di gruista;
-
-b.
-
-patente di allievo gruista per il periodo di selezione, se l’allievo è accompagnato da una persona titolare da almeno tre anni di una patente di gruista,
-o da un superiore con la necessaria esperienza professionale;
-
-c.
-
-patente di allievo gruista per il periodo di esercitazione, se l’allievo è sorvegliato da una persona titolare da almeno tre anni di una patente di gruista, o
-da un superiore con la necessaria esperienza professionale.11
-
-3 Non è necessaria alcuna patente per i lavori di sollevamento eseguiti durante corsi
-
-di base ed esami.12
-10
-11
-12
-
-RS 832.30
-Nuovo testo giusta il n. I dell’O del 5 set. 2007 (RU 2007 4445).
-Introdotto dal n. I dell’O del 5 set. 2007 (RU 2007 4445).
-
-3
-
-832.312.15
-Art. 6
-
-Prevenzione degli infortuni professionali
-
-Lavori di sollevamento
-
-1 Il carico deve essere assicurato per il sollevamento, agganciato (assicurato al gan-
-
-cio della gru) e posato, a sollevamento avvenuto, in modo che non possa rovesciarsi,
-precipitare o scivolare creando situazioni di pericolo.
-2 I dispositivi di sollevamento e gli accessori di imbracatura devono essere adatti al
-
-tipo di trasporto e in perfetto stato di funzionamento.
-3 Le persone incaricate di agganciare i carichi devono essere istruite su tale lavoro.
-
-Art. 7
-
-Gru di un’altra impresa
-
-Chi utilizza una gru messagli a disposizione da un’altra impresa è responsabile del
-rispetto delle disposizioni della presente ordinanza, sempreché le imprese interessate
-non abbiano convenuto altrimenti per scritto.
-
-Capitolo 3: Patenti di gruista e relativa formazione
-Sezione 1: Patenti di gruista
-Art. 8
-
-Categorie
+###### Art. 8 Categorie
 
 Le patenti di gruista sono rilasciate per le categorie seguenti:
-a.
 
-categoria A: autogru;
+- a. categoria A: autogru;
+- b. categoria B: gru a torre.
 
-b.
+###### Art. 9[^14] Rilascio della patente di allievo gruista
 
-categoria B: gru a torre.
+<sup>1</sup>
 
-Art. 913
+La patente di allievo gruista è rilasciata a persone che:
 
-Rilascio della patente di allievo gruista
+- a. hanno compiuto 17 anni;
+- b. godono di una salute psicofisica che consente loro di manovrare la gru in tutta sicurezza e sono in grado di farsi comprendere sul posto di lavoro; per i giovani di meno di 18 anni è richiesta una visita d’entrata ai sensi dell’articolo 72 OPI[^15].
 
-1 La patente di allievo gruista è rilasciata a persone che:
+<sup>2</sup> Le persone che sono prese in considerazione per seguire una formazione di gruista e la cui attitudine all’incarico va presa in esame ricevono una patente di allievo gruista per il periodo di selezione. Tale patente è rilasciata su domanda una sola volta ed è limitata a due mesi.
 
-a.
+<sup>3</sup> Le persone che hanno concluso con successo il corso di base di cui all’articolo 12 capoverso 1 e che intendono prepararsi agli esami ricevono la patente di allievo gruista per il periodo di esercitazione. Tale patente è rilasciata su domanda una volta sola ed è limitata a dieci mesi. Se l’esame non è superato, la patente di allievo gruista può essere prolungata al massimo due volte per sei mesi a partire dalla data dell’esame.
 
-hanno compiuto 17 anni;
+<sup>4</sup> La patente di allievo gruista per il periodo di esercitazione può inoltre essere prolungata adeguatamente, su domanda scritta e motivata, in caso di malattia, infortunio, gravidanza, servizio militare, servizio civile o servizio di protezione civile.
 
-b.
-
-godono di una salute psicofisica che consente loro di manovrare la gru in
-tutta sicurezza e sono in grado di farsi comprendere sul posto di lavoro; per i
-giovani di meno di 18 anni è richiesta una visita d’entrata ai sensi
-dell’articolo 72 OPI14.
-
-2 Le persone che sono prese in considerazione per seguire una formazione di gruista
-
-e la cui attitudine all’incarico va presa in esame ricevono una patente di allievo
-gruista per il periodo di selezione. Tale patente è rilasciata su domanda una sola
-volta ed è limitata a due mesi.
-3 Le persone che hanno concluso con successo il corso di base di cui all’articolo 12
-
-capoverso 1 e che intendono prepararsi agli esami ricevono la patente di allievo
-gruista per il periodo di esercitazione. Tale patente è rilasciata su domanda una volta
-sola ed è limitata a 10 mesi. Se l’esame non è superato, la patente di allievo gruista
-
-13
-14
-
-4
-
-Nuovo testo giusta il n. I dell’O del 5 set. 2007 (RU 2007 4445).
-RS 832.30
-
-832.312.15
-
-O sulle gru
-
-può essere prolungata al massimo due volte per sei mesi a partire dalla data
-dell’esame.
-4 La patente di allievo gruista per il periodo di esercitazione può inoltre essere pro-
-
-lungata adeguatamente, su domanda scritta e motivata, in caso di malattia, infortunio, gravidanza, servizio militare, servizio civile o servizio di protezione civile.
-Art. 10
-
-Rilascio della patente di gruista
+###### Art. 10 Rilascio della patente di gruista
 
 La patente di gruista della categoria A o B viene rilasciata a persone che:
-a.
 
-hanno compiuto i 18 anni;
+- a. hanno compiuto i 18 anni;
+- b. godono di una salute psicofisica che consente loro di manovrare la gru in tutta sicurezza;
+- c.[^16] hanno assolto con successo la formazione di gruista di cui all’articolo 12 oppure una formazione equivalente.
 
-b.
+###### Art. 11 Competenza per il rilascio e il ritiro delle patenti
 
-godono di una salute psicofisica che consente loro di manovrare la gru in tutta sicurezza;
+<sup>1</sup> Le patenti di gruista e di allievo gruista sono rilasciate dall’INSAI.
 
-c.15 hanno assolto con successo la formazione di gruista di cui all’articolo 12
-oppure una formazione equivalente.
-Art. 11
+<sup>2</sup>
 
-Competenza per il rilascio e il ritiro delle patenti
+L’INSAI provvede al ritiro della patente se:
 
-1 Le patenti di gruista e di allievo gruista sono rilasciate dall’INSAI.
-2 L’INSAI provvede al ritiro della patente se:
+- a. le condizioni per il rilascio non sono più soddisfatte;
+- b. il titolare della patente ha infranto, intenzionalmente o per negligenza, le prescrizioni in materia di prevenzione degli infortuni.
 
-a.
+## Sezione 2: Formazione dei gruisti
 
-le condizioni per il rilascio non sono più soddisfatte;
+###### Art. 12[^17] In generale
 
-b.
+<sup>1</sup> La formazione necessaria per ottenere una patente di gruista comprende un corso di base e un esame.
 
-il titolare della patente ha infranto, intenzionalmente o per negligenza, le
-prescrizioni in materia di prevenzione degli infortuni.
+<sup>2</sup> Chi è titolare di una patente di gruista di una categoria può accedere all’esame per ottenere una patente di un’altra categoria senza frequentare nuovamente il corso di base.
 
-Sezione 2: Formazione dei gruisti
-Art. 1216
+###### Art. 13[^18] Corsi di base ed esami
 
-In generale
+<sup>1</sup>
 
-1 La formazione necessaria per ottenere una patente di gruista comprende un corso di
+I corsi di base e gli esami vertono sui seguenti temi:
 
-base e un esame.
-2 Chi è titolare di una patente di gruista di una categoria può accedere all’esame per
+- a. per la categoria di gru A: montaggio di autogru sul luogo di lavoro e loro utilizzazione;
+- b. per la categoria di gru B: utilizzazione di gru a torre;
+- c. fissaggio del carico (teoria e pratica);
+- d. norme di sicurezza sul lavoro e di protezione della salute da rispettare nell’utilizzazione di gru;
+- e. diritti e obblighi dei gruisti;
+- f. controllo e manutenzione delle gru da parte del gruista.
 
-ottenere una patente di un’altra categoria senza frequentare nuovamente il corso di
-base.
-Art. 1317
+<sup>2</sup> L’esame può essere ripetuto due volte.
 
-Corsi di base ed esami
+###### Art. 14[^19] Riconoscimento di corsi di base ed esami
 
-1 I corsi di base e gli esami vertono sui seguenti temi:
+<sup>1</sup> I centri di formazione che garantiscono di essere in grado di rispettare durevolmente i requisiti di cui all’articolo 13 possono far riconoscere i loro corsi di base e i loro esami dall’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI).
 
-15
-16
-17
+<sup>2</sup>
 
-a.
+Inoltrano all’INSAI una domanda scritta, formulata in una delle lingue ufficiali svizzere, nella quale figurano le informazioni seguenti:
 
-per la categoria di gru A: montaggio di autogru sul luogo di lavoro e loro utilizzazione;
+- a. quali sono i segmenti di formazione offerti e per quali categorie di gru;
+- b. il programma didattico e il regolamento dei corsi di base;
+- c. le materie di esame e il regolamento degli esami;
+- d. le qualifiche dei formatori;
+- e. le qualifiche degli esperti d’esame;
+- f. l’organizzazione e il finanziamento dei corsi di base e degli esami.
 
-b.
+<sup>3</sup> Se constata che le condizioni non sono più soddisfatte, l’INSAI può revocare il riconoscimento.
 
-per la categoria di gru B: utilizzazione di gru a torre;
+<sup>4</sup> L’INSAI tiene una lista, pubblicamente accessibile, dei corsi di base e degli esami riconosciuti.
 
-Nuovo testo giusta il n. I dell’O del 5 set. 2007 (RU 2007 4445).
-Nuovo testo giusta il n. I dell’O del 5 set. 2007 (RU 2007 4445).
-Nuovo testo giusta il n. I dell’O del 5 set. 2007 (RU 2007 4445).
+# Capitolo 4: Controllo
 
-5
+## Sezione 1: Controlli delle gru
 
-832.312.15
+###### Art. 15
 
-Prevenzione degli infortuni professionali
+<sup>1</sup> Il datore di lavoro deve far controllare regolarmente e secondo le regole tecniche riconosciute se le gru sono in perfetto stato di funzionamento o sincerarsi che tali controlli siano stati eseguiti.
 
-c.
+<sup>2</sup> I controlli devono essere eseguiti da persone appositamente formate.
 
-fissaggio del carico (teoria e pratica);
+<sup>3</sup> Il controllo di autogru e gru a torre deve essere affidato a esperti del settore gruistico ai sensi dell’articolo 16 capoverso 1.
 
-d.
+<sup>4</sup> La commissione di coordinamento emana direttive concernenti la frequenza, l’estensione e la procedura dei controlli.
 
-norme di sicurezza sul lavoro e di protezione della salute da rispettare
-nell’utilizzazione di gru;
+## Sezione 2: Esperti del settore gruistico
 
-e.
+###### Art. 16 Riconoscimento
 
-diritti e obblighi dei gruisti;
+<sup>1</sup>
 
-f.
+L’INSAI riconosce come esperti del settore gruistico (esperti) le persone che:
 
-controllo e manutenzione delle gru da parte del gruista.
+- a. sono titolari di un attestato professionale federale per periti in manutenzione o di un attestato equivalente;
+- b. possono dimostrare di possedere un’esperienza professionale di almeno cinque anni nei settori del montaggio, dello smontaggio e della manutenzione di autogru o gru a torre; e
+- c. hanno esperienza in elettrotecnica e nella tecnica di comando usuale nel settore gruistico.
 
-2 L’esame può essere ripetuto due volte.
+<sup>2</sup> Gli esperti devono aggiornarsi adeguatamente nelle materie necessarie alla loro attività peritale, in particolare nei settori della manutenzione e della tecnica in materia di gru.
 
-Art. 1418
+<sup>3</sup>
 
-Riconoscimento di corsi di base ed esami
+L’INSAI può revocare il riconoscimento se:
 
-1 I centri di formazione che garantiscono di essere in grado di rispettare durevol-
+- a. le condizioni cui è subordinato lo stesso non sono più soddisfatte;
+- b. l’esperto non osserva le disposizioni della presente ordinanza, segnatamente nell’esercizio della sua attività peritale.
 
-mente i requisiti di cui all’articolo 13 possono far riconoscere i loro corsi di base e i
-loro esami dall’Istituto nazionale svizzero di assicurazione contro gli infortuni
-(INSAI).
-2 Inoltrano all’INSAI una domanda scritta, formulata in una delle lingue ufficiali
+<sup>4</sup> L’INSAI tiene un elenco pubblico degli esperti autorizzati.
 
-svizzere, nella quale figurano le informazioni seguenti:
-a.
+###### Art. 17 Statuto nei confronti dell’azienda
 
-quali sono i segmenti di formazione offerti e per quali categorie di gru;
+<sup>1</sup> Il datore di lavoro deve creare le condizioni necessarie all’adempimento dei compiti degli esperti. Questi devono informare il datore di lavoro circa la loro attività.
 
-b.
+<sup>2</sup> Agli esperti deve essere concessa l’indipendenza necessaria all’adempimento dei loro compiti. L’espletamento di tali compiti non deve arrecare loro alcun pregiudizio.
 
-il programma didattico e il regolamento dei corsi di base;
+###### Art. 18 Statuto nei confronti dell’INSAI
 
-c.
+<sup>1</sup> Qualora l’INSAI ne faccia richiesta, gli esperti devono fornirgli informazioni sulla loro attività di controllo e mettergli a disposizione i loro documenti. L’INSAI ne informa il datore di lavoro.
 
-le materie di esame e il regolamento degli esami;
+<sup>2</sup> L’INSAI consiglia e sostiene gli esperti.
 
-d.
+<sup>3</sup> Se la vita e la salute dei lavoratori sono minacciate da un pericolo grave e imminente e il datore di lavoro si rifiuta di adottare i provvedimenti necessari, gli esperti devono informarne senza indugio l’INSAI.
 
-le qualifiche dei formatori;
+###### Art. 18a[^20] Direttive della commissione di coordinamento
 
-e.
+Per l’applicazione della presente ordinanza, la commissione di coordinamento di cui all’articolo 85 capoverso 2 LAINF emana le direttive ai sensi dell’articolo 52*a* OPI[^21].
 
-le qualifiche degli esperti d’esame;
+# Capitolo 5: Rimedi giuridici
 
-f.
+###### Art. 19[^22]
 
-l’organizzazione e il finanziamento dei corsi di base e degli esami.
+Le decisioni dell’INSAI di cui agli articoli 11, 14 e 16 possono essere impugnate mediante ricorso secondo le disposizioni generali concernenti l’organizzazione giudiziaria.
 
-3 Se constata che le condizioni non sono più soddisfatte, l’INSAI può revocare il
+# Capitolo 6: Disposizioni finali
 
-riconoscimento.
-4 L’INSAI tiene una lista, pubblicamente accessibile, dei corsi di base e degli esami
+###### Art. 20 Disposizioni transitorie per i gruisti
 
-riconosciuti.
+<sup>1</sup> Chi ha acquisito un’esperienza professionale quale gruista prima dell’entrata in vigore della presente ordinanza può ottenere la patente di allievo gruista senza frequentare il corso di base di cui all’articolo 13 capoverso 1. Chi può dimostrare di possedere un’esperienza professionale di oltre cinque anni ottiene una patente di allievo gruista valida sino al 31 dicembre 2004. L’esame di gruista può essere sostenuto soltanto dopo aver frequentato il corso di base nella categoria scelta.
 
-Capitolo 4: Controllo
-Sezione 1: Controlli delle gru
-Art. 15
-1 Il datore di lavoro deve far controllare regolarmente e secondo le regole tecniche
+<sup>2</sup> Chi ha ottenuto una patente di gruista riconosciuta da un’autorità comunale o cantonale o un attestato equivalente prima del 1° luglio 2000 può chiedere all’INSAI una patente di gruista della categoria A o B. È fatto salvo l’articolo 10 lettera b.[^23]
 
-riconosciute se le gru sono in perfetto stato di funzionamento o sincerarsi che tali
-controlli siano stati eseguiti.
-2 I controlli devono essere eseguiti da persone appositamente formate.
-3 Il controllo di autogru e gru a torre deve essere affidato a esperti del settore grui-
+###### Art. 21 Disposizioni transitorie per gli esperti
 
-stico ai sensi dell’articolo 16 capoverso 1.
+<sup>1</sup> Chi ha acquisito, prima dell’entrata in vigore della presente ordinanza, un’esperienza professionale di almeno 25 anni nei settori del montaggio, dello smontaggio e della manutenzione di autogru o gru a torre e un’esperienza in elettrotecnica e nella tecnica di comando usuale nel settore gruistico, è su domanda riconosciuto dall’INSAI come esperto.
 
-18
+<sup>2</sup> Chi ha acquisito, prima dell’entrata in vigore della presente ordinanza, un’esperienza professionale di almeno dieci anni nei settori del montaggio, dello smontaggio e della manutenzione di autogru o gru a torre, una formazione professionale di carattere tecnico e un’esperienza in elettrotecnica e nella tecnica di comando usuale nel settore gruistico, è su domanda riconosciuto dall’INSAI come esperto sino al 30 giugno 2003 senza dover seguire una formazione complementare.
 
-6
+###### Art. 21a[^24] Disposizione transitoria alla modifica del 5 settembre 2007
 
-Nuovo testo giusta il n. I dell’O del 5 set. 2007 (RU 2007 4445).
+Per le gru cingolate, le gru rimorchio, le gru su binari e i sollevatori telescopici muniti di argano, nonché le gru di carico montate su camion con un momento di carico di almeno 400 000 Nm o una lunghezza di braccio superiore a 22 m, a partire dal 1° gennaio 2010 si applicano i requisiti di cui agli articoli 5 capoverso 2 e 15 capoverso 3.
 
-832.312.15
+###### Art. 22 Diritto previgente: abrogazione
 
-O sulle gru
+L’ordinanza del 22 giugno 1951[^25] concernente le misure da prendere per prevenire gli infortuni nell’uso di gru e di apparecchi di sollevamento è abrogata.
 
-4 La
+###### Art. 23 Modifica del diritto vigente
 
-commissione di coordinamento emana direttive concernenti la frequenza,
-l’estensione e la procedura dei controlli.
+L’ordinanza del 13 settembre 1963[^26] concernente la prevenzione degli infortuni nell’esecuzione di scavi, pozzi e lavori del genere è modificata come segue:
 
-Sezione 2: Esperti del settore gruistico
-Art. 16
-
-Riconoscimento
-
-1 L’INSAI riconosce come esperti del settore gruistico (esperti) le persone che:
-
-a.
-
-sono titolari di un attestato professionale federale per periti in manutenzione
-o di un attestato equivalente;
-
-b.
-
-possono dimostrare di possedere un’esperienza professionale di almeno cinque anni nei settori del montaggio, dello smontaggio e della manutenzione di
-autogru o gru a torre; e
-
-c.
-
-hanno esperienza in elettrotecnica e nella tecnica di comando usuale nel settore gruistico.
-
-2 Gli esperti devono aggiornarsi adeguatamente nelle materie necessarie alla loro
-
-attività peritale, in particolare nei settori della manutenzione e della tecnica in materia di gru.
-3 L’INSAI può revocare il riconoscimento se:
-
-a.
-
-le condizioni cui è subordinato lo stesso non sono più soddisfatte;
-
-b.
-
-l’esperto non osserva le disposizioni della presente ordinanza, segnatamente
-nell’esercizio della sua attività peritale.
-
-4 L’INSAI tiene un elenco pubblico degli esperti autorizzati.
-
-Art. 17
-
-Statuto nei confronti dell’azienda
-
-1 Il datore di lavoro deve creare le condizioni necessarie all’adempimento dei com-
-
-piti degli esperti. Questi devono informare il datore di lavoro circa la loro attività.
-2 Agli esperti deve essere concessa l’indipendenza necessaria all’adempimento dei
-
-loro compiti. L’espletamento di tali compiti non deve arrecare loro alcun pregiudizio.
-Art. 18
-
-Statuto nei confronti dell’INSAI
-
-1 Qualora l’INSAI ne faccia richiesta, gli esperti devono fornirgli informazioni sulla
-
-loro attività di controllo e mettergli a disposizione i loro documenti. L’INSAI ne
-informa il datore di lavoro.
-2 L’INSAI consiglia e sostiene gli esperti.
-3 Se la vita e la salute dei lavoratori sono minacciate da un pericolo grave e immi-
-
-nente e il datore di lavoro si rifiuta di adottare i provvedimenti necessari, gli esperti
-devono informarne senza indugio l’INSAI.
-
-7
-
-832.312.15
-Art. 18a19
-
-Prevenzione degli infortuni professionali
-
-Direttive della commissione di coordinamento
-
-Per l’applicazione della presente ordinanza, la commissione di coordinamento di cui
-all’articolo 85 capoverso 2 LAINF emana le direttive ai sensi dell’articolo 52a
-OPI20.
-
-Capitolo 5: Rimedi giuridici
-Art. 1921
-Le decisioni dell’INSAI di cui agli articoli 11, 14 e 16 possono essere impugnate
-mediante ricorso secondo le disposizioni generali concernenti l’organizzazione
-giudiziaria.
-
-Capitolo 6: Disposizioni finali
-Art. 20
-
-Disposizioni transitorie per i gruisti
-
-1 Chi ha acquisito un’esperienza professionale quale gruista prima dell’entrata in
-
-vigore della presente ordinanza può ottenere la patente di allievo gruista senza frequentare il corso di base di cui all’articolo 13 capoverso 1. Chi può dimostrare di
-possedere un’esperienza professionale di oltre 5 anni ottiene una patente di allievo
-gruista valida sino al 31 dicembre 2004. L’esame di gruista può essere sostenuto
-soltanto dopo aver frequentato il corso di base nella categoria scelta.
-2 Chi ha ottenuto una patente di gruista riconosciuta da un’autorità comunale o
-
-cantonale o un attestato equivalente prima del 1° luglio 2000 può chiedere all’INSAI
-una patente di gruista della categoria A o B. È fatto salvo l’articolo 10 lettera b.22
-Art. 21
-
-Disposizioni transitorie per gli esperti
-
-1 Chi ha acquisito, prima dell’entrata in vigore della presente ordinanza, un’esperi-
-
-enza professionale di almeno 25 anni nei settori del montaggio, dello smontaggio e
-della manutenzione di autogru o gru a torre e un’esperienza in elettrotecnica e nella
-tecnica di comando usuale nel settore gruistico, è su domanda riconosciuto
-dall’INSAI come esperto.
-2 Chi ha acquisito, prima dell’entrata in vigore della presente ordinanza, un’esperi-
-
-enza professionale di almeno 10 anni nei settori del montaggio, dello smontaggio e
-della manutenzione di autogru o gru a torre, una formazione professionale di carattere tecnico e un’esperienza in elettrotecnica e nella tecnica di comando usuale nel
-19
-20
-21
-
-22
-
-8
-
-Introdotto dal n. I dell’O del 5 set. 2007 (RU 2007 4445).
-RS 832.30
-Nuovo testo giusta il n. II 98 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-Nuovo testo giusta il n. I dell’O del 5 set. 2007 (RU 2007 4445).
-
-832.312.15
-
-O sulle gru
-
-settore gruistico, è su domanda riconosciuto dall’INSAI come esperto sino al
-30 giugno 2003 senza dover seguire una formazione complementare.
-Art. 21a23
-
-Disposizione transitoria alla modifica del 5 settembre 2007
-
-Per le gru cingolate, le gru rimorchio, le gru su binari e i sollevatori telescopici
-muniti di argano, nonché le gru di carico montate su camion con un momento di
-carico di almeno 400 000 Nm o una lunghezza di braccio superiore a 22 m, a partire
-dal 1° gennaio 2010 si applicano i requisiti di cui agli articoli 5 capoverso 2 e 15
-capoverso 3.
-Art. 22
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 22 giugno 195124 concernente le misure da prendere per prevenire
-gli infortuni nell’uso di gru e di apparecchi di sollevamento è abrogata.
-Art. 23
-
-Modifica del diritto vigente
-
-L’ordinanza del 13 settembre 196325 concernente la prevenzione degli infortuni
-nell’esecuzione di scavi, pozzi e lavori del genere è modificata come segue:
 Art. 3 cpv. 1
+
 Abrogato
-Art. 24
 
-Entrata in vigore
+###### Art. 24 Entrata in vigore
 
-1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2000.
-2 L’articolo 5 capoverso 2 entra in vigore il 1° gennaio 2001.
+<sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2000.
 
-23
-24
-25
+<sup>2</sup> L’articolo 5 capoverso 2 entra in vigore il 1° gennaio 2001.
 
-Introdotto dal n. I dell’O del 5 set. 2007 (RU 2007 4445).
-[RU 1951 641 1188]
-[RU 1963 787, 2000 166 art. 23, 2002 3923. RU 2005 4289 art. 85 lett. b]
-
-9
-
-832.312.15
-
-10
-
-Prevenzione degli infortuni professionali
+[^1]: RS 832.20
+[^2]: Nuovo testo giusta il n. I dell’O del 5 set. 2007, in vigore dal 1° ott. 2007 (RU 2007 4445).
+[^3]: RS 832.30
+[^4]: Nuovo testo giusta il n. I dell’O del 5 set. 2007, in vigore dal 1° ott. 2007 (RU 2007 4445).
+[^5]: Nuovo testo giusta il n. I dell’O del 5 set. 2007, in vigore dal 1° ott. 2007 (RU 2007 4445).
+[^6]: RS 930.111
+[^7]: RS 832.30
+[^8]: Nuovo testo giusta il n. II 11 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010, in vigore dal 1° lug. 2010 (RU 2010 2583).
+[^9]: Nuovo testo giusta il n. I dell’O del 5 set. 2007, in vigore dal 1° ott. 2007 (RU 2007 4445).
+[^10]: Nuovo testo giusta il n. I dell’O del 5 set. 2007, in vigore dal 1° ott. 2007 (RU 2007 4445).
+[^11]: RS 832.30
+[^12]: Nuovo testo giusta il n. I dell’O del 5 set. 2007, in vigore dal 1° ott. 2007 (RU 2007 4445).
+[^13]: Introdotto dal n. I dell’O del 5 set. 2007, in vigore dal 1° ott. 2007 (RU 2007 4445).
+[^14]: Nuovo testo giusta il n. I dell’O del 5 set. 2007, in vigore dal 1° ott. 2007 (RU 2007 4445).
+[^15]: RS 832.30
+[^16]: Nuovo testo giusta il n. I dell’O del 5 set. 2007, in vigore dal 1° ott. 2007 (RU 2007 4445).
+[^17]: Nuovo testo giusta il n. I dell’O del 5 set. 2007, in vigore dal 1° ott. 2007 (RU 2007 4445).
+[^18]: Nuovo testo giusta il n. I dell’O del 5 set. 2007, in vigore dal 1° ott. 2007 (RU 2007 4445).
+[^19]: Nuovo testo giusta il n. I dell’O del 5 set. 2007, in vigore dal 1° ott. 2007 (RU 2007 4445).
+[^20]: Introdotto dal n. I dell’O del 5 set. 2007, in vigore dal 1° ott. 2007 (RU 2007 4445).
+[^21]: RS 832.30
+[^22]: Nuovo testo giusta il n. II 98 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^23]: Nuovo testo giusta il n. I dell’O del 5 set. 2007, in vigore dal 1° ott. 2007 (RU 2007 4445).
+[^24]: Introdotto dal n. I dell’O del 5 set. 2007, in vigore dal 1° ott. 2007 (RU 2007 4445).
+[^25]: [RU 1951 641 1188]
+[^26]: [RU 1963 787, 2000 166 art. 23, 2002 3923. RU 2005 4289 art. 85 lett. b]
