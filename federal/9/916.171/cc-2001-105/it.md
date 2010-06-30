@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/105"
 title: "Ordinanza del 10 gennaio 2001 sulla messa in commercio di concimi (Ordinanza sui concimi, OCon)"
 short: "OCon"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-105-20081001-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-105-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla messa in commercio di concimi
 916.171
 
 (Ordinanza sui concimi, OCon)
-del 10 gennaio (Stato 1° ottobre 2008)
+del 10 gennaio (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 148a capoverso 3, 158 capoverso 2, 159a, 160 capoversi 1–5, 161,
@@ -582,7 +582,7 @@ Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 200
 (RU 2007 6295).
 RS 814.911
 Nuovo testo giusta il n. 12 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6295).
 
@@ -657,7 +657,7 @@ dati; o
 Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 RS 814.911
 Nuovo testo giusta il n. 12 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 
 9
 
@@ -811,7 +811,7 @@ Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 200
 (RU 2007 6295).
 RS 814.911
 Nuovo testo giusta il n. 12 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 
 11
 
@@ -874,7 +874,7 @@ Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 200
 (RU 2007 6295).
 RS 814.911
 Nuovo testo giusta il n. 12 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 
 916.171
 
@@ -1066,6 +1066,47 @@ f.
 
 le istruzioni per l’uso.
 
+2bis Il
+
+nome e l’indirizzo della ditta responsabile per la messa in commercio o
+l’importazione possono essere sostituiti dal nome e dall’indirizzo della persona
+responsabile dell’immissione sul mercato nello SEE secondo l’articolo 10 paragrafo 2.2 della direttiva 1999/45/CE60 se si tratta di concimi minerali, concimi con
+microelementi o ammendanti minerali del suolo che:
+
+58
+59
+60
+
+a.
+
+corrispondono a un tipo di concime della lista dei concimi;
+
+b.
+
+sono importati da uno Stato membro dello SEE;
+
+Originario avanti art. 24. Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore
+dal 1° gen. 2008 (RU 2007 6295).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+Direttiva 1999/45/CE del Parlamento europeo e del Consiglio del 31 mag. 1999 concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative
+degli Stati membri relative alla classificazione, all’imballaggio e all’etichettatura dei preparati pericolosi, GU L 200 del 30.7.1999, pag. 1, modificata l’ultima volta dalla direttiva
+2006/8/CE, GU L 19 del 24.1.2006, pag. 12.
+
+15
+
+916.171
+
+Agricoltura
+
+c.
+
+sono destinati a utilizzatori a titolo professionale; e
+
+d.
+
+sono stati comunicati secondo gli articoli 61–69 OPChim61.62
+
 3 Qualora
 
 vi siano raccomandazioni svizzere in materia di concimazione, per i
@@ -1082,21 +1123,7 @@ della messa in commercio.
 6 Il Dipartimento disciplina le indicazioni supplementari specifiche per i singoli tipi
 
 di concime.
-
-58
-59
-
-Originario avanti art. 24. Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore
-dal 1° gen. 2008 (RU 2007 6295).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-
-15
-
-916.171
-Art. 2460
-
-Agricoltura
+Art. 2463
 
 Etichettatura di prodotti della fermentazione e del compostaggio
 
@@ -1128,6 +1155,12 @@ funge da bollettino di consegna.
 3 Se il concime aziendale non trattato con fermentazione viene fornito in sacchi, sul
 sacco occorre apporre un’etichetta sulla quale figurino almeno:
 
+61
+62
+63
+
+16
+
 a.
 
 le indicazioni di cui all’articolo 23;
@@ -1148,7 +1181,17 @@ e.
 
 il tenore di azoto totale, fosforo e potassio.
 
-Art. 24a61
+RS 813.11
+Introdotto n. 3 dell'all. all'O del 19 mag. 2010 sull’immissione in commercio di prodotti
+conformi a prescrizioni tecniche estere, in vigore dal 1° lug. 2010 (RU 2010 2631).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+
+916.171
+
+Concimi
+
+Art. 24a64
 
 Istruzioni per l’uso
 
@@ -1165,13 +1208,6 @@ indicazioni sullo stoccaggio, la neutralizzazione e l’eliminazione.
 
 2 Le istruzioni per l’uso non possono contenere indicazioni o avvertenze che:
 
-60
-61
-
-62
-
-16
-
 a.
 
 inducono un’utilizzazione scorretta che compromette la fertilità del suolo,
@@ -1180,19 +1216,7 @@ pregiudica lo stato delle acque e dell’aria o nuoce alla qualità delle piante
 b.
 
 sono in contraddizione con le limitazioni e i divieti d’utilizzazione secondo
-l’allegato 2.6 ORRPChim62.
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-Introdotto dal n. II 18 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
-dal 1° ago. 2005 (RU 2005 2695). Nuovo testo giusta il n. I dell’O del 14 nov. 2007,
-in vigore dal 1° gen. 2008 (RU 2007 6295).
-RS 814.81
-
-916.171
-
-Concimi
+l’allegato 2.6 ORRPChim65.
 
 3 Nel caso di forniture di composta o digestato, le istruzioni per l’uso devono ri-
 
@@ -1207,7 +1231,7 @@ acquirente.
 direttamente al consumatore finale, segnatamente mediante contratti di fornitura,
 quali istruzioni per l’uso si applicano le «Basi per la concimazione» elaborate dalle
 stazioni federali di ricerche agrarie.
-Art. 24b63
+Art. 24b66
 
 Compiti dei detentori di impianti di compostaggio e
 di fermentazione
@@ -1238,6 +1262,24 @@ le altre indicazioni del bollettino di consegna.
 
 da, devono metterli a disposizione dell’Ufficio federale, dell’autorità cantonale e di
 terzi designati dall’’Ufficio federale.
+64
+
+65
+66
+
+Introdotto dal n. II 18 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695). Nuovo testo giusta il n. I dell’O del 14 nov. 2007,
+in vigore dal 1° gen. 2008 (RU 2007 6295).
+RS 814.81
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
+
+17
+
+916.171
+
+Agricoltura
+
 4 Invece che in un registro conformemente ai capoversi 1–3 la fornitura di composta
 
 e digestato può essere registrata elettronicamente attraverso l’applicazione web volta
@@ -1249,28 +1291,16 @@ li impiegano sui propri campi o su campi in affitto soltanto se tali acquirenti 
 dimostrare di possedere le conoscenze specifiche necessarie alla loro utilizzazione.
 6 Se un’azienda agricola con allevamento di animali e/o impianto di fermentazione
 
-fornisce concime aziendale, si applicano le corrispondenti disposizioni dell’ordinanza del 28 ottobre 199864 sulla protezione delle acque.
+fornisce concime aziendale, si applicano le corrispondenti
+dell’ordinanza del 28 ottobre 199867 sulla protezione delle acque.
+
+disposizioni
+
 7 I detentori di impianti devono far eseguire le analisi necessarie, conformemente
 
-alle istruzioni dell’Ufficio federale, per accertare che i requisiti di cui all’articolo 21a e all’allegato 2.6 numero 2.2.1 ORRPChim65 siano adempiuti. Essi provve-
-
-63
-64
-65
-
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-RS 814.201
-RS 814.81
-
-17
-
-916.171
-
-Agricoltura
-
-dono affinché i risultati delle analisi vengano trasmessi immediatamente all’Ufficio
+alle istruzioni dell’Ufficio federale, per accertare che i requisiti di cui all’articolo 21a e all’allegato 2.6 numero 2.2.1 ORRPChim68 siano adempiuti. Essi provvedono affinché i risultati delle analisi vengano trasmessi immediatamente all’Ufficio
 federale e all’autorità cantonale.
-Art. 2566
+Art. 2569
 
 Caratterizzazione dei concimi geneticamente modificati
 
@@ -1282,7 +1312,7 @@ modificato».
 
 tracce involontarie di organismi geneticamente modificati autorizzati, l’Ufficio
 federale, d’intesa con gli altri uffici coinvolti nella procedura di omologazione, può
-stabilire in casi particolari deroghe all’obbligo di etichettatura.67
+stabilire in casi particolari deroghe all’obbligo di etichettatura.70
 Art. 26
 
 Pubblicità
@@ -1292,16 +1322,39 @@ Pubblicità
 se omologato. La pubblicità non deve contenere indicazioni fuorvianti.
 2 Ogni pubblicità (prospetti, annunci, ecc.) indica chiaramente:
 
+67
+68
+69
+
+70
+71
+
+18
+
 a.
 
 il nome commerciale o il nome della linea di prodotti;
 
 b.
 
-che si tratta di concimi.68
+che si tratta di concimi.71
+
+RS 814.201
+RS 814.81
+Nuovo testo giusta il n. I 7 dell’O del 19 nov. 2003 concernente la modifica di
+ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
+(RU 2003 4793).
+Nuovo testo giusta il n. 12 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+
+916.171
+
+Concimi
 
 Capitolo 6: Informazione e statistiche di vendita
-Art. 2769
+Art. 2772
 
 Informazione dell’opinione pubblica
 
@@ -1312,32 +1365,8 @@ Art. 28
 Statistiche di vendita
 
 Ditte e persone che producono e/o mettono in commercio concimi sono tenute a fornire all’Ufficio federale, su richiesta, dati concernenti i prodotti da loro messi in
-commercio e le relative quantità. Le statistiche di vendita sottostanno alle disposizioni dell’ordinanza del 30 giugno 199370 sull’esecuzione di rilevazioni statistiche
+commercio e le relative quantità. Le statistiche di vendita sottostanno alle disposizioni dell’ordinanza del 30 giugno 199373 sull’esecuzione di rilevazioni statistiche
 federali.
-
-66
-
-67
-68
-69
-70
-
-18
-
-Nuovo testo giusta il n. I 7 dell’O del 19 nov. 2003 concernente la modifica di
-ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
-(RU 2003 4793).
-Nuovo testo giusta il n. 12 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-RS 431.012.1
-
-916.171
-
-Concimi
 
 Capitolo 7: Esecuzione e controllo
 Art. 29
@@ -1351,7 +1380,7 @@ zioni che ne derivano compete all’Ufficio federale; in particolare gli compete
 
 zioni della presente ordinanza e se i divieti di utilizzazione fondati su quest’ultima
 sono rispettati. L’Ufficio federale assume tale compito a titolo sussidiario e coordina
-i compiti di esecuzione dei Cantoni.71
+i compiti di esecuzione dei Cantoni.74
 3 Gli organi di esecuzione possono prelevare, far prelevare o esigere campioni non-
 
 ché analizzarli o farli analizzare.
@@ -1364,7 +1393,22 @@ un campione o, se il comportamento della ditta o della persona lo giustifica, pi
 campioni per prodotto a spese della ditta o della persona che produce, fabbrica,
 importa, fornisce in nuovo imballaggio, trasforma o mette in commercio i concimi.
 
+72
+73
+74
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+RS 431.012.1
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4923).
+
+19
+
+916.171
 Art. 30
+
+Agricoltura
 
 Collaborazione tra le autorità
 
@@ -1372,47 +1416,20 @@ Collaborazione tra le autorità
 
 di omologare un concime, l’Ufficio federale consulta i servizi federali
 interessati. La loro partecipazione è retta dagli articoli 62a e 62b della legge del
-21 marzo 199772 sull’organizzazione del Governo e dell’Amministrazione.73
+21 marzo 199775 sull’organizzazione del Governo e dell’Amministrazione.76
 
 2 Trattandosi dell’omologazione di concimi composti da organismi geneticamente
 
 modificati o patogeni o che contengono questo tipo di organismi, l’Ufficio federale
-dirige e coordina la procedura tenendo conto dell’ordinanza del 10 settembre 200874
-sull’emissione deliberata nell’ambiente.75
+dirige e coordina la procedura tenendo conto dell’ordinanza del 10 settembre 200877
+sull’emissione deliberata nell’ambiente.78
 3 L’Ufficio
 
 federale, l’organo di notifica e i servizi di valutazione ai sensi
-dell’OPChim76 mettono a reciproca disposizione i dati rilevati nel quadro della
-presente ordinanza, dell’OPChim o di altri atti normativi che disciplinano la protezione dell’uomo o dell’ambiente da sostanze, preparati e oggetti, nella misura neces-
-
-71
-72
-73
-
-74
-75
-76
-
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4923).
-RS 172.010
-Nuovo testo giusta il n. II 18 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
-dal 1° ago. 2005 (RU 2005 2695).
-RS 814.911
-Nuovo testo giusta il n. 12 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
-RS 813.11
-
-19
-
-916.171
-
-Agricoltura
-
-saria all’adempimento dei loro compiti. A tal fine possono istituire procedure di
-richiamo automatizzate.77
-Art. 30a78
+dell’OPChim79 mettono a reciproca disposizione i dati rilevati nel quadro della
+presente ordinanza, dell’OPChim o di altri atti normativi che disciplinano la protezione dell’uomo o dell’ambiente da sostanze, preparati e oggetti, nella misura necessaria all’adempimento dei loro compiti. A tal fine possono istituire procedure di
+richiamo automatizzate.80
+Art. 30a81
 
 Competenze dell’Ufficio federale
 
@@ -1434,11 +1451,47 @@ consulenza;
 
 d.
 
-mettere a disposizione degli uffici di consulenza tecnica secondo l’articolo 21 dell’ORRPChim79 la documentazione sull’impiego di concimi.
+mettere a disposizione degli uffici di consulenza tecnica secondo l’articolo 21 dell’ORRPChim82 la documentazione sull’impiego di concimi.
 
 2 Per un periodo limitato, l’Ufficio federale può autorizzare la fornitura di composta
 
-o digestato che non supera di oltre il 50 per cento i valori limite di cui all’allegato 2.6 numero 2.2.1 capoverso 1 ORRPChim se:80
+o digestato che non supera di oltre il 50 per cento i valori limite di cui all’allegato 2.6 numero 2.2.1 capoverso 1 ORRPChim se:83
+
+75
+76
+
+77
+78
+79
+80
+
+81
+
+82
+83
+
+20
+
+RS 172.010
+Nuovo testo giusta il n. II 18 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
+RS 814.911
+Nuovo testo giusta il n. 12 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+RS 813.11
+Introdotto dal n. II 18 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
+1° ago. 2005 (RU 2005 2695).
+Introdotto dal n. II 18 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
+1° ago. 2005 (RU 2005 2695).
+RS 814.81
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+
+916.171
+
+Concimi
+
 a.
 
 i valori limite vengono superati in via del tutto eccezionale o per un periodo
@@ -1452,36 +1505,11 @@ l’autorità cantonale ne fa domanda e provvede alle necessarie misure di risan
 
 quantità fornita in modo tale che il carico di inquinanti per ettaro della composta o
 del digestato non sia superiore al carico che si avrebbe rispettando i valori limite di
-cui all’allegato 2.6 numero 2.2.1 capoverso 1 ORRPChim.81
+cui all’allegato 2.6 numero 2.2.1 capoverso 1 ORRPChim.84
 4 L’Ufficio federale e i laboratori di analisi riconosciuti ai sensi del capoverso 1
 
 lettera c possono in ogni momento prelevare campioni presso i produttori di concimi, segnatamente negli impianti di compostaggio e di fermentazione, nonché sul
 luogo del loro impiego come fertilizzanti.
-
-77
-
-78
-
-79
-80
-81
-
-20
-
-Introdotto dal n. II 18 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
-1° ago. 2005 (RU 2005 2695).
-Introdotto dal n. II 18 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
-1° ago. 2005 (RU 2005 2695).
-RS 814.81
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-
-916.171
-
-Concimi
-
 Art. 31
 
 Compiti degli organi doganali
@@ -1509,20 +1537,37 @@ analisi.
 2 Il Dipartimento fissa gli scarti ammessi fra il valore misurato e il tenore dichiarato
 
 di sostanze che determinano o diminuiscono il valore del concime (limiti di tolleranza). Sono eccettuati i valori limite di cui all’allegato 2.6 numero 2.2 nonché 5.1
-capoverso 1 lettera a ORRPChim82.83
+capoverso 1 lettera a ORRPChim85.86
+
+84
+85
+86
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+RS 814.81
+Nuovo testo giusta il n. II 18 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
+
+21
+
+916.171
+
+Agricoltura
 
 Capitolo 8: Disposizioni finali
 Art. 33
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 26 gennaio 199484 sui concimi è abrogata.
+L’ordinanza del 26 gennaio 199487 sui concimi è abrogata.
 Art. 34
 
 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
-Art. 3585
+Art. 3588
 
 Disposizioni transitorie relative alla modifica del 14 novembre 2007
 
@@ -1532,33 +1577,20 @@ gratuitamente secondo il diritto previgente fino al 31 dicembre 2010.
 2 Le autorizzazioni concesse prima dell’entrata in vigore della modifica del 14 no-
 
 vembre 2007 mantengono la loro validità fino al 31 dicembre 2017.
-
-82
-83
-
-84
-85
-
-RS 814.81
-Nuovo testo giusta il n. II 18 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
-dal 1° ago. 2005 (RU 2005 2695).
-[RU 1994 700, 1999 303 n. I 14 2748 all. 5 n. 5]
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-
-21
-
-916.171
 Art. 36
-
-Agricoltura
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2001.
 
+87
+88
+
 22
+
+[RU 1994 700, 1999 303 n. I 14 2748 all. 5 n. 5]
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
 
 Concimi
 
@@ -1568,112 +1600,16 @@ Allegato
 
 Diritto vigente: modifica
 I seguenti atti normativi sono modificati come segue:
-1. Ordinanza del 19 settembre 1983 86 sui veleni
-Sostituzione di un’espressione
-Negli articoli 17a capoversi 1 lettere a, b, c e 2, 17 c e 17d le espressioni «...» e «...»
-sono sostituite con le espressioni «...» rispettivamente «...».
-Art. 1a cpv. 1
-...
-Titolo prima dell’art. 17a
-...
-Art. 17a titolo e cpv. 1 periodo introduttivo
-...
-Titolo prima dell’art. 17e
-...
-Art. 17e
-...
-Art. 17f
-...
-Art. 38a cpv. 3 lett. b, c
-...
-Art. 38b cpv. 1
-...
+…89
 
-86
+89
 
-[RU 1983 1387, 1986 1254 art. 70 n. 1,1992 1175, 1997 697 II 2, 1999 56 1362 2036,
-2001 522 all. n. 1 3294 II 5, 2002 1406 1517, 2003 5421. RU 2005 2695 I 3].
+La modifica può essere consultata alla RU 2001 522.
 
 23
 
 916.171
 
-Agricoltura
-
-Art. 38c
-...
-Art. 48c cpv. 1
-...
-Art. 74 cpv. 2 secondo periodo
-...
-2. Ordinanza del 9 giugno 1986 87 sulle sostanze
-Sostituzione di espressioni
-Negli articoli 21 capoverso 1 lettera c, 59 lettera a e 60 capoversi 1 e 3 lettera a le
-espressioni del tipo «...» sono sostituite con il termine unico «...».
-Negli articoli 20 capoverso 1 lettera a, 21 capoversi 1bis e 4, 59 lettera a e 64 capoverso 3 lettera b l’espressione «...» è sostituita con l’espressione «...».
-Allegato 4.5
-Sostituzione di espressioni
-Nel titolo e nei numeri 21, 25 capoversi 1 lettere c–f e 5, 31 capoverso 1 e 33 capoversi 1, 3 e 4 le espressioni del tipo «...» sono sostituite con il termine unico «...».
-Numero 1 capoverso 2 lettere a, b, periodo introduttivo e d-g nonché 3–5
-...
-3 Ex capoverso 4
-4 Ex capoverso 5
-5 Ex capoverso 6
-
-Numero 25 capoverso 1 lettere a e g
-...
-Numero 3a
-...
-
-87
-
 24
-
-[RU 1986 1254, 1988 911, 1989 270 1214 2420, 1991 1981 2653, 1992 364 1749, 1994
-678, 1995 1491 art. 440 n. 2 4425 all. 1 n. II 14 5505, 1997 697, 1998 2009 2863 all. 5 n.
-3, 1999 39 1362 2045 all. 2 n. 3, 2000 703 II 9 1949 art. 22 cpv. 2, 2001 522 all. n. 2
-1758 3294 II 6, 2003 940 1345 5421 II 2, 2004 3209 4037 I 7. RU 2005 2695 I 1].
-
-916.171
-
-Concimi
-
-3. Ordinanza del 28 ottobre 1998 88 sulla protezione delle acque
-Allegato 4
-Sostituzione di espressioni
-Nei numeri 212 periodo introduttivo e lettera a, 221 capoverso 2 e 222 capoverso 2
-le espressioni del tipo «...» sono sostituite con il termine unico «...».
-4. Ordinanza del 25 agosto 1999 89 sull’immissione deliberata nell’ambiente
-Sostituzione di un’espressione
-Nell’articolo 13 capoverso 2 lettera f
-l’espressione «...».
-
-l’espressione «...» è sostituita con
-
-5. Ordinanza del 22 settembre 1997 90 sull’agricoltura biologica
-Sostituzione di un’espressione
-Nell’articolo 12 capoverso 2 l’espressione «...» è sostituita con il termine «...».
-6. Ordinanza del 30 novembre 1992 91 sulle foreste
-Sostituzione di un’espressione
-Nell’articolo 27 capoverso 1 l’espressione «...» è sostituita con il termine «...».
-
-88
-89
-
-90
-91
-
-RS 814.201. Le modifiche qui appresso sono inserite nell’O menzionata.
-[RU 1999 2748, 2001 1191 art. 51 n. 2 3294 n. II 9, 2003 4793 n. I 2, 2004 4801 art. 14,
-2005 973 n. II 2603 art. 8 n. 1 2695 n. II 14 3035 art. 69 n. 2, 2006 4705 n. II 81. RU
-2008 4377 art. 60]
-RS 910.18. La modifica qui appresso è inserita nell’O menzionata.
-RS 921.01. La modifica qui appresso è inserita nell’O menzionata.
-
-25
-
-916.171
-
-26
 
 Agricoltura
