@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/18"
 title: "Ordinanza del 27 novembre 2000 sui prodotti da costruzione (OProdC)"
 short: "OProdC"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/18/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-18-20070101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/18/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-18-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui prodotti da costruzione
 933.01
 
 (OProdC)
-del 27 novembre 2000 (Stato 7 novembre 2006)
+del 27 novembre 2000 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 17 della legge sui prodotti da costruzione dell’8 ottobre 19991
@@ -54,6 +54,10 @@ e.8
 
 ordinanza del 28 ottobre 19989 sulla protezione delle acque;
 
+f.
+
+ordinanza del 19 ottobre 199410 concernente il campo e il grado di protezione delle costruzioni di protezione civile.
+
 RU 2001 100
 1
 RS 933.0
@@ -62,9 +66,8 @@ RS 946.51
 3
 Direttiva 89/106/CEE del Consiglio del 21.12.1988 relativa al ravvicinamento delle
 disposizioni regolamentari e amministrative degli Stati membri concernenti i prodotti da
-costruzione; GUCE n. L 40 del 12.2.1989, p. 12, modificata dalla direttiva 93/68 CEE del
-Consiglio del 22.7.1993 (GUCE n. L 220 del 30.8.1993, p. 1, http://www.europa.
-eu.int/eur-lex/it).
+costruzione; GUCE n. L 40 del 12.2.1989, pag. 12, modificata dalla direttiva 93/68 CEE
+del Consiglio del 22.7.1993 (GUCE n. L 220 del 30.8.1993, pag. 1.
 4
 RS 822.113
 5
@@ -82,14 +85,9 @@ RS 814.201
 1
 
 933.01
+Art. 2
 
 Industria
-
-ordinanza del 19 ottobre 199410 concernente il campo e il grado di protezione delle costruzioni di protezione civile.
-
-f.
-
-Art. 2
 
 Procedura di valutazione della conformità
 (art. 6 LProdC)
@@ -127,10 +125,6 @@ dichiarazione di conformità, il fabbricante può riassumerle in un’unica dich
 3 La dichiarazione di conformità è redatta in una lingua ufficiale svizzera o in inglese.
 4 Essa contiene le seguenti indicazioni:
 
-10
-
-2
-
 a.
 
 nome e indirizzo del fabbricante o del suo rappresentante domiciliato in
@@ -158,6 +152,14 @@ f.
 nome e funzione della persona che firma la dichiarazione di conformità per
 il fabbricante o per il suo rappresentante domiciliato in Svizzera.
 
+5 Chi mette in commercio prodotti da costruzione conserva la dichiarazione di con-
+
+formità durante dieci anni a decorrere dalla fabbricazione del prodotto da costru-
+
+10
+
+2
+
 [RU 1994 2676. RU 2003 5147 art. 42 lett. e]. Vedi ora l’O del 5 dic. 2003 sulla
 protezione civile (RS 520.11).
 
@@ -165,9 +167,7 @@ Prodotti da costruzione
 
 933.01
 
-5 Chi mette in commercio prodotti da costruzione conserva la dichiarazione di con-
-
-formità durante dieci anni a decorrere dalla fabbricazione del prodotto da costruzione. Per le produzioni in serie il termine decorre dalla fabbricazione dell’ultimo
+zione. Per le produzioni in serie il termine decorre dalla fabbricazione dell’ultimo
 esemplare.
 Art. 4
 
@@ -325,7 +325,7 @@ Revoca del benestare
 
 risulta che esso non è idoneo.
 
-Sezione 2: Controllo a posteriori (Sorveglianza del mercato)
+Sezione 2: Sorveglianza del mercato11
 Art. 12
 
 Organi di controllo
@@ -340,10 +340,10 @@ far capo ad organi privati e pubblici.
 2 L’Ufficio federale può esigere che per un determinato periodo di tempo l’Ammi-
 
 nistrazione federale delle dogane gli notifichi l’importazione di prodotti da costruzione precisamente designati.
-3 Gli organi federali che in virtù di altri atti legislativi federali pure controllano pro-
+3 Gli organi federali che in virtù di altri atti legislativi federali pure controllano
+prodotti da costruzione, coordinano con l’Ufficio federale le loro attività nel settore
+della sorveglianza dei prodotti da costruzione.12
 
-dotti da costruzione, coordinano con l’Ufficio federale le loro attività nel settore del
-controllo a posteriori di prodotti da costruzione.
 Art. 13
 
 Esecuzione del controllo
@@ -365,7 +365,24 @@ separatamente i costi delle prestazioni fornite da terzi.
 3 Il LPMR riscuote emolumenti secondo le prescrizioni ad esso applicabili. Tali pre-
 
 scrizioni sono applicabili per analogia agli organi privati competenti per il benestare.
+
+11
+
+12
+
+Nuovo testo giusta il n. 4 dell'all. all'O del 19 mag. 2010 sull’immissione in
+commercio di prodotti conformi a prescrizioni tecniche estere, in vigore dal
+1° lug. 2010 (RU 2010 2631).
+Nuovo testo giusta il n. 4 dell'all. all'O del 19 mag. 2010 sull’immissione in
+commercio di prodotti conformi a prescrizioni tecniche estere, in vigore dal
+1° lug. 2010 (RU 2010 2631).
+
+5
+
+933.01
 Art. 15
+
+Industria
 
 Esigibilità e prescrizione
 
@@ -373,12 +390,6 @@ Esigibilità e prescrizione
 
 mento è di 30 giorni.
 2 Il credito dell’emolumento si prescrive in cinque anni dalla sua esigibilità.
-
-5
-
-933.01
-
-Industria
 
 Sezione 4: Esecuzione
 Art. 16
@@ -449,8 +460,7 @@ Controllo della produzione all’interno dell’azienda.
 
 3.
 
-Eventualmente collaudo di campionari prelevati nell’azienda secondo un
-piano di collaudo prestabilito.
+Eventualmente collaudo di campionari prelevati nell’azienda secondo un piano di collaudo prestabilito.
 
 Compiti dell’organo di certificazione
 4.
@@ -468,7 +478,10 @@ Compiti del fabbricante
 Controllo della produzione all’interno dell’azienda.
 
 Compiti dell’organo di collaudo
-2. Primo collaudo del prodotto da costruzione.
+2.
+
+Primo collaudo del prodotto da costruzione.
+
 Spiegazioni
 Primo collaudo significa che prima di essere immesso nel ciclo di produzione il
 prodotto è esaminato per valutarne la conformità alla specificazione tecnica.

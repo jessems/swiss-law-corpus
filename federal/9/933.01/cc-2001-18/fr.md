@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/18"
 title: "Ordonnance du 27 novembre 2000 sur les produits de construction (OPCo)"
 short: "OPCo"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/18/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-18-20070101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/18/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-18-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les produits de construction
 933.01
 
 (OPCo)
-du 27 novembre 2000 (Etat le 7 novembre 2006)
+du 27 novembre 2000 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 17 de la loi fédérale du 8 octobre 1999 sur les produits de construction
@@ -63,7 +63,7 @@ Directive 89/106/CEE du Conseil du 21 déc. 1988, relative au rapprochement des
 dispositions législatives réglementaires et administratives des Etats membres concernant
 les produits de construction; JOCE no 40 du 12.2.1989, page 12, modifiée par la directive
 93/68/CEE du Conseil du 22.7.1993 (JOCE no 220 du 30.8.1993, page 1,
-http://www.europa.eu.int/eur-lex/fr).
+http://www.eur-lex.europa.eu).
 4
 RS 822.113
 5
@@ -257,7 +257,7 @@ Industrie de la construction
 Organismes d’agrément
 (art. 9 LPCo)
 
-Le Laboratoire fédéral d’essai des matériaux et de recherches (LFEM) est
+Le Laboratoire fédéral d’essai des matériaux et de recherche (LFEM) est
 l’organisme d’agrément officiel. Le Conseil fédéral peut désigner par décision des
 organismes d’agrément privés.
 Art. 7
@@ -327,7 +327,7 @@ montre qu’il n’est pas adapté à l’usage prévu.
 Section 2
 Art. 12
 
-Contrôle ultérieur (surveillance du marché)
+Surveillance du marché11
 Organes de contrôle
 (art. 11 LPCo)
 
@@ -339,10 +339,12 @@ s’assurer le concours d’organismes privés ou publics.
 
 déterminée des informations sur l’importation de produits de construction désignés
 avec précision.
-3 Les services fédéraux qui contrôlent également les produits de construction sur la
+3 Les
 
-base d’autres actes législatifs coordonnent leurs activités avec l’office pour le
-contrôle ultérieur des produits de construction.
+services fédéraux qui contrôlent des produits de construction sur la base
+d’autres actes législatifs coordonnent leurs activités avec l’office dans le domaine de
+la surveillance du marché des produits de construction. 12
+
 Art. 13
 
 Exécution du contrôle
@@ -366,7 +368,24 @@ des frais. Il facture séparément le coût des prestations fournies par des tie
 3 Le LFEM prélève des émoluments selon les prescriptions auxquelles il est soumis.
 
 Ces prescriptions s’appliquent également aux organismes d’agrément privés.
+
+11
+
+12
+
+Nouvelle teneur selon le ch. 4 de l'annexe à l'O du 19 mai 2010 sur la mise sur le marché
+de produits fabriqués selon des prescriptions étrangères, en vigueur depuis le
+1er juillet 2010 (RO 2010 2631).
+Nouvelle teneur selon le ch. 4 de l'annexe à l'O du 19 mai 2010 sur la mise sur le marché
+de produits fabriqués selon des prescriptions étrangères, en vigueur depuis le
+1er juillet 2010 (RO 2010 2631).
+
+5
+
+933.01
 Art. 15
+
+Industrie de la construction
 
 Exigibilité et prescription
 
@@ -376,12 +395,6 @@ de trente jours.
 2 Le délai de prescription des émoluments s’élève à cinq ans à compter de la date de
 
 leur exigibilité.
-
-5
-
-933.01
-
-Industrie de la construction
 
 Section 4
 

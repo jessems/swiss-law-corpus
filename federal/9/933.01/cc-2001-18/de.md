@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/18"
 title: "Verordnung vom 27. November 2000 über Bauprodukte (Bauprodukteverordnung, BauPV)"
 short: "BauPV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/18/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-18-20070101-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/18/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-18-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 933.01
 
 (Bauprodukteverordnung, BauPV)
-vom 27. November 2000 (Stand am 7. November 2006)
+vom 27. November 2000 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 17 des Bauproduktegesetzes vom 8. Oktober 19991 (BauPG)
@@ -38,8 +38,7 @@ Verordnung 3 vom 18. August 1993 4 zum Arbeitsgesetz (Gesundheitsvorsorge, ArGV 
 
 b.
 
-Verordnung 4 vom 18. August 1993 5 zum Arbeitsgesetz (Industrielle
-Betriebe, Plangenehmigung und Betriebsbewilligung, ArGV 4);
+Verordnung 4 vom 18. August 1993 5 zum Arbeitsgesetz (Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung, ArGV 4);
 
 c.
 
@@ -59,10 +58,10 @@ SR 933.0
 2
 SR 946.51
 3
-Richtlinie 89/106/EWG des Rates vom 21. 12. 1988 zur Angleichung der Rechts- und
-Verwaltungsvorschriften der Mitgliedstaaten über Bauprodukte. ABl. Nr. L 40 vom
-12.2.1989, S. 12; geändert durch die Richtlinie 93/68/EWG des Rates vom 22.7.1993
-(ABl. Nr. L 220 vom 30.8.1993, S. 1, http://www.europa.eu.int/eur-lex/de).
+Richtlinie 89/106/EWG des Rates vom 21.12.1988 zur Angleichung der Rechts- und
+Verwaltungsvorschriften der Mitgliedstaaten über Bauprodukte, ABl. Nr. L 40 vom
+12.2.1989, S. 12; geändert durch die Richtlinie 93/68/EWG des Rates vom 22.7.1993,
+ABl. Nr. L 220 vom 30.8.1993, S. 1.
 4
 SR 822.113
 5
@@ -129,10 +128,6 @@ verlangen, so kann der Hersteller diese in einer einzigen Erklärung zusammenfas
 Englisch abgefasst sein:
 4 Sie muss folgende Angaben enthalten:
 
-10
-
-2
-
 a.
 
 Name und Adresse des Herstellers oder seines in der Schweiz niedergelassenen Vertreters;
@@ -158,18 +153,22 @@ f.
 Name und Funktion der Person, welche die Konformitätserklärung für den
 Hersteller oder seinen in der Schweiz niedergelassenen Vertreter unterzeichnet.
 
+5 Der Inverkehrbringer muss die Konformitätserklärung vom Zeitpunkt der Herstel-
+
+lung des Bauprodukts an während zehn Jahren aufbewahren. Bei Serienanfertigungen
+beginnt die Frist mit der Herstellung des letzten Exemplars zu laufen.
+10
+
+2
+
 [AS 1994 2676. AS 2003 5147 Art. 42 Bst. e]. Siehe heute: Zivilschutzverordnung vom
 5. Dez. 2003 (SR 520.11).
 
 Bauprodukteverordnung
 
-933.01
-
-5 Der Inverkehrbringer muss die Konformitätserklärung vom Zeitpunkt der Herstel-
-
-lung des Bauprodukts an während zehn Jahren aufbewahren. Bei Serienanfertigungen
-beginnt die Frist mit der Herstellung des letzten Exemplars zu laufen.
 Art. 4
+
+933.01
 
 Konformitätsbescheinigung
 
@@ -208,8 +207,7 @@ gegebenenfalls Angaben zu Bedingungen und zur Gültigkeitsdauer der Konformität
 
 g.
 
-Name und Funktion der Person, welche die Konformitätsbescheinigung
-unterzeichnet.
+Name und Funktion der Person, welche die Konformitätsbescheinigung unterzeichnet.
 
 4 Der Inverkehrbringer muss auf Verlangen eines Kontrollorganes nach Artikel 12 die
 
@@ -239,14 +237,15 @@ b.
 eine Darlegung der Massnahmen zur Gewährleistung der Konformität des
 Bauprodukts mit den technischen Spezifikationen;
 
+c.
+
+die für das jeweilige Konformitätsbewertungsverfahren notwendige Dokumentation.
+
 3
 
 933.01
-c.
 
 Baugewerbe
-
-die für das jeweilige Konformitätsbewertungsverfahren notwendige Dokumentation.
 
 Art. 6
 
@@ -303,21 +302,20 @@ Entscheidung über den Antrag
 
 Die Zulassungsstelle erteilt eine technische Zulassung für Bauprodukte, wenn deren
 Brauchbarkeit im Sinne von Artikel 3 Absatz 2 BauPG nachgewiesen ist.
-
-4
-
-Bauprodukteverordnung
-
 Art. 10
-
-933.01
 
 Befristung und Verlängerung der Zulassung
 
 1 Die technische Zulassung wird in der Regel für fünf Jahre erteilt.
 2 Sie kann auf schriftlichen Antrag hin mehrmals verlängert werden.
 
+4
+
+Bauprodukteverordnung
+
 Art. 11
+
+933.01
 
 Widerruf der Zulassung
 
@@ -326,15 +324,15 @@ Widerruf der Zulassung
 
 produktes zeigt, dass es nicht brauchbar ist.
 
-2. Abschnitt: Nachträgliche Kontrolle (Marktüberwachung)
+2. Abschnitt: Marktüberwachung11
 Art. 12
 
 Kontrollorgane
 (Art. 11 BauPG)
 
-1 Die Kontrolle der Einhaltung des
+1 Die
 
-BauPG und der Ausführungsbestimmungen
+Kontrolle der Einhaltung des BauPG und der Ausführungsbestimmungen
 obliegt dem Bundesamt für Bauten und Logistik (Bundesamt). Es kann private und
 öffentliche Stellen beiziehen.
 
@@ -343,8 +341,8 @@ obliegt dem Bundesamt für Bauten und Logistik (Bundesamt). Es kann private und
 Dauer Meldungen über die Einfuhr genau bezeichneter Bauprodukte verlangen.
 3 Bundesstellen, welche gestützt auf andere Bundeserlasse ebenfalls Bauprodukte
 
-kontrollieren, koordinieren ihre Tätigkeiten im Bereich der nachträglichen Kontrolle
-von Bauprodukten mit dem Bundesamt
+kontrollieren, koordinieren ihre Tätigkeiten im Bereich der Marktüberwachung
+betreffend Bauprodukte mit dem Bundesamt.12
 Art. 13
 
 Durchführung der Kontrolle
@@ -366,6 +364,14 @@ tungen, welche Dritte erbringen, gesondert in Rechnung.
 3 Die EMPA erhebt Gebühren nach den für sie geltenden Vorschriften. Diese Vor-
 
 schriften gelten auch für private Zulassungsstellen.
+
+11
+12
+
+Fassung gemäss Anhang Ziff. 4 der V vom 19. Mai 2010 über das Inverkehrbringen von
+Produkten nach ausländischen Vorschriften, in Kraft seit 1. Juli 2010 (AS 2010 2631).
+Fassung gemäss Anhang Ziff. 4 der V vom 19. Mai 2010 über das Inverkehrbringen von
+Produkten nach ausländischen Vorschriften, in Kraft seit 1. Juli 2010 (AS 2010 2631).
 
 5
 
@@ -395,12 +401,11 @@ Kommission für Bauprodukte
 1 Der Bundesrat ernennt die Präsidentin oder den Präsidenten und die Kommis-
 
 sionsmitglieder.
-2 Die
+2 Die Kommission setzt sich aus höchstens 19 Mitgliedern zusammen, welche na-
 
-Kommission setzt sich aus höchstens 19 Mitgliedern zusammen, welche
-namentlich die Interessen der Bauwirtschaft, der Bauherren sowie der Konsumentinnen und Konsumenten repräsentieren. Der Bundesrat achtet darauf, dass keine
-einzelne Interessengruppe dominiert.
-
+mentlich die Interessen der Bauwirtschaft, der Bauherren sowie der Konsumentinnen
+und Konsumenten repräsentieren. Der Bundesrat achtet darauf, dass keine einzelne
+Interessengruppe dominiert.
 3 Die Kommission erlässt ein Geschäftsreglement; dieses bedarf der Genehmigung
 
 durch das Departement.
