@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Ordonnance du 19 décembre 1983 sur la prévention des accidents et des maladies professionnelles (Ordonnance sur la prévention des accidents, OPA)"
 short: "OPA"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20090101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et des maladies professionnelles
 832.30
 
 (Ordonnance sur la prévention des accidents, OPA)
-du 19 décembre 1983 (Etat le 1er janvier 2009)
+du 19 décembre 1983 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -399,7 +399,7 @@ Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1
 Introduit par le ch. I de l’O du 1er juin 1993 (RO 1993 1895).
 Voir aussi la disp. fin. mod. 1er juin 1993, à la fin du présent texte.
 Nouvelle teneur selon l’annexe 5 à l’O du 25 nov. 1996 sur les qualifications des
-spécialistes de la sécurité au travail, en vigueur depuis le 1er janv. 1997 (RS 822.116).
+spécialistes de la sécurité au travail, en vigueur depuis le 1er janv. 1997 (RO 1996 3121).
 
 832.30
 
@@ -457,10 +457,10 @@ de recours que l’employeur.
 29
 
 Nouvelle teneur selon l’annexe 5 à l’O du 25 nov. 1996 sur les qualifications des
-spécialistes de la sécurité au travail, en vigueur depuis le 1er janv. 1997 (RS 822.116).
+spécialistes de la sécurité au travail, en vigueur depuis le 1er janv. 1997 (RO 1996 3121).
 RS 822.116
 Introduit par l’annexe 5 à l’O du 25 nov. 1996 sur la qualification des spécialistes de la
-sécurité au travail, en vigueur depuis le 1er janv. 1997 (RS 822.116).
+sécurité au travail, en vigueur depuis le 1er janv. 1997 (RO 1996 3121).
 La désignation de l’unité administrative a été adaptée en application l’art. 16 al. 3 de l’O
 du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
 cette modification dans tout le présent texte.
@@ -711,7 +711,7 @@ ainsi que les emplacements analogues seront munis de garde-corps ou de balustrad
 39
 
 Nouvelle teneur selon l’art. 55 de l’O du 29 mars 2000 sur les travaux de construction,
-en vigueur depuis le 1er juillet 2000 [RO 2000 1403].
+en vigueur depuis le 1er juillet 2000 (RO 2000 1403).
 Nouvelle teneur selon le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er nov. 2006
 (RO 2006 4185).
 Nouvelle teneur selon le ch. II de l'O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008
@@ -767,10 +767,9 @@ travailleurs.
 emploie des équipements de travail qui répondent aux exigences des prescriptions
 relatives à la mise en circulation.
 3 Les équipements de travail pour lesquels il n’existe aucune réglementation sur la
-mise en circulation doivent au moins répondre aux exigences fixées aux art. 25 à 32
+mise sur le marché doivent au moins répondre aux exigences fixées aux art. 25 à 32
 et 34, al. 2. Il en va de même pour les équipements de travail qui ont été utilisés pour
-la première fois avant le 31 décembre 1996 (art. 18, al. 1, de l’O du 12 juin 1995 sur
-la sécurité d’installations et d’appareils techniques42).
+la première fois avant le 31 décembre 1996.42
 
 40
 41
@@ -782,7 +781,8 @@ Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1
 (RO 2001 1393).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
-RS 819.11
+Nouvelle teneur selon le ch. II 9 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
 
 832.30
 
@@ -1151,9 +1151,9 @@ Art. 4360
 Travaux effectués sur des équipements de travail
 
 Les opérations exécutées en conditions de service particulières comme l’ajustage ou
-le changement de processus de fabrication, la mise au point ou le réglage, l’apprentissage (la programmation), la recherche ou l’élimination des défauts, le nettoyage et
-les travaux d’entretien, ne doivent être effectuées que sur des équipements de travail
-dont les dangers ont préalablement été écartés.
+le changement de processus de fabrication, la mise au point ou le réglage,
+l’apprentissage (la programmation), la recherche ou l’élimination des défauts, le
+nettoyage et les travaux d’entretien, ne doivent être effectuées que sur des équipements de travail dont les dangers ont préalablement été écartés.
 
 58
 59
@@ -1245,8 +1245,7 @@ Organes fédéraux d’exécution de la LTr
 
 d’exécution de celle-ci collaborent à la surveillance de l’application des prescriptions sur la prévention des accidents dans le domaine qui ressortit à la CNA65 en
 vertu de l’art. 49. La commission de coordination règle, sur proposition commune du
-SECO et de la CNA, les détails de cette collaboration, notamment en ce qui
-concerne la compétence de prendre des décisions.66
+SECO et de la CNA, les détails de cette collaboration, notamment en ce qui concerne la compétence de prendre des décisions.66
 2 Les organes fédéraux d’exécution de la LTr veillent à ce que les organes cantonaux
 
 appliquent les prescriptions sur la sécurité au travail de manière uniforme et à ce que
@@ -1316,7 +1315,7 @@ imprimeries;
 Nouvelle expression selon le ch. I de l’O du 1er juin 1993 (RO 1993 1835).
 Nouvelle teneur de la phrase selon l’annexe 5 à l’O du 25 nov. 1996 sur les qualifications
 des spécialistes de la sécurité au travail, en vigueur depuis le 1er janv. 1997
-(RS 822.116).
+(RO 1996 3121).
 Nouvelle teneur selon le ch. II 2 de l’O du 24 avril 2002, en vigueur depuis le
 1er juin 2002 (RO 2002 1347).
 
@@ -1441,7 +1440,7 @@ Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 Introduit par l’art. 17 al. 2 de l’O du 15 juin 2007 relative à l’utilisation des équipements
-sous pression (RS 832.312.12).
+sous pression (RO 2007 2943).
 
 832.30
 
@@ -2169,7 +2168,7 @@ seront réduites ou refusées conformément à l’art. 21, al. 1, LPGA.
 
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
-Abrogé par l’art. 140 al. 2 de l’O du 22 juin 1994 sur la radioprotection (RS 814.501).
+Abrogé par l’art. 140 al. 2 de l’O du 22 juin 1994 sur la radioprotection (RO 1994 1947).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
@@ -2421,8 +2420,8 @@ e.
 les frais occasionnés aux assureurs par l’exécution de mandats spéciaux de la
 commission de coordination;
 
-f.128 les frais occasionnés aux organes d’exécution par la mise en oeuvre de la loi
-fédérale du 19 mars 1976 sur la sécurité d’installations et d’appareils techniques129 dans le domaine de la sécurité au travail.
+f.128 les frais des organes d’exécution pour la mise en œuvre de la loi du 12 juin
+2009 sur la sécurité des produits129 dans le domaine de la sécurité au travail.
 Art. 92
 
 Affectation du supplément de prime
@@ -2432,9 +2431,10 @@ chaque année, jusqu’à la fin juillet de l’année suivante, elle le soumet 
 
 128
 
-Introduite par le ch. II 1 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 853).
-129 RS 819.1
+Introduite par le ch. II 1 de l’O du 27 mars 2002 (RO 2002 853). Nouvelle teneur selon le
+ch. II 9 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des produits, en vigueur depuis
+le 1er juillet 2010 (RO 2010 2583).
+129 RS 930.11
 
 37
 
@@ -2542,15 +2542,14 @@ c.133 réunir des données statistiques spéciales destinées au bpa, aux fins d
 
 prime.
 
-…134
-Art. 101135
+…
+Art. 101134
 
 130
 131
 132
 133
 134
-135
 
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
@@ -2560,7 +2559,6 @@ Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1
 (RO 2001 1393).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
-Titres abrogés par le ch. I de l’O du 22 nov. 2000 (RO 2000 2917).
 Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2917).
 
 39
@@ -2573,7 +2571,7 @@ Titre 6
 
 …
 
-Art. 102 et 103136
+Art. 102 et 103135
 
 Titre 7
 
@@ -2592,22 +2590,22 @@ Abrogation de dispositions en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance du 23 décembre 1960137 relative à la prévention des maladies
+l’ordonnance du 23 décembre 1960136 relative à la prévention des maladies
 professionnelles;
 
 b.
 
-l’ordonnance du 8 mai 1968138 sur la coordination de l’exécution de la loi
+l’ordonnance du 8 mai 1968137 sur la coordination de l’exécution de la loi
 sur l’assurance en cas de maladie et d’accidents et de la loi sur le travail dans
 le domaine de la prévention des accidents et des maladies professionnelles;
 
 c.
 
-l’ordonnance du Département fédéral de l’intérieur du 9 février 1970139 relative à l’exécution des mesures de prévention des accidents dans l’agriculture;
+l’ordonnance du Département fédéral de l’intérieur du 9 février 1970138 relative à l’exécution des mesures de prévention des accidents dans l’agriculture;
 
 d.
 
-l’ordonnance du Département fédéral de l’intérieur du 14 janvier 1965140
+l’ordonnance du Département fédéral de l’intérieur du 14 janvier 1965139
 concernant la composition de la Commission technique prévue à l’art. 22 de
 l’ordonnance II sur l’assurance-accidents, du 3 décembre 1917, et les
 indemnités à verser à ses membres.
@@ -2616,11 +2614,15 @@ Art. 106
 
 Modifications de dispositions existantes
 
-1. L’ordonnance du 14 novembre 1979141 réglant la communication des décisions
-pénales prises par les autorités cantonales est modifiée comme il suit:
-Art. 4, ch. 19bis
-…
+…140
+Art. 107
 
+Maintien en vigueur de dispositions existantes
+
+Demeurent provisoirement en vigueur:
+a.
+
+135
 136
 137
 138
@@ -2630,95 +2632,57 @@ Art. 4, ch. 19bis
 
 40
 
+l’ordonnance III du 26 mars 1969141 concernant l’exécution de la loi fédérale
+sur le travail dans l’industrie, l’artisanat et le commerce. (Hygiène et prévention des accidents dans les entreprises industrielles), en ce qui concerne la
+
 Abrogés par le ch. I de l’O du 11 sept. 2002 (RO 2002 3921).
 [RO 1960 1720, 1962 96]
 [RO 1968 641]
 [RO 1970 287]
 [RO 1965 85]
-[RO 1979 1953, 1980 1031, 1981 572 art. 72 ch. 1. RO 1984 1350 art. 6 al. 1]
+Les modifications peuvent être consultées au RO 1983 1968.
+[RO 1969 569. RO 1993 2553 art. 41 al. 1]
 
 832.30
 
 Ordonnance
 
-2. L’ordonnance du 26 janvier 1972142 relative à la loi sur la durée du travail est
-modifiée comme il suit:
-Art. 24, al. 1, let. a et b
-…
-Art. 107
-
-Maintien en vigueur de dispositions existantes
-
-Demeurent provisoirement en vigueur:
-
-142
-143
-144
-145
-
-146
-147
-148
-149
-
-a.
-
-l’ordonnance III du 26 mars 1969143 concernant l’exécution de la loi fédérale
-sur le travail dans l’industrie, l’artisanat et le commerce. (Hygiène et prévention des accidents dans les entreprises industrielles), en ce qui concerne la
 procédure d’approbation des plans et d’autorisation d’exploiter ainsi que
 l’hygiène;
-
 b.
 
-les ordonnances concernant la prévention des accidents et des maladies professionnelles144 qui ont été édictées en application de la loi fédérale du
-13 juin 1911145 sur l’assurance en cas de maladie et d’accidents;
+les ordonnances concernant la prévention des accidents et des maladies professionnelles142 qui ont été édictées en application de la loi fédérale du
+13 juin 1911143 sur l’assurance en cas de maladie et d’accidents;
 
 c.
 
-l’ordonnance du 12 mai 1971146 sur les mesures de prévention des accidents
+l’ordonnance du 12 mai 1971144 sur les mesures de prévention des accidents
 à prendre en cas de construction ou de transformation de bâtiments ruraux;
 
 d.
 
-l’ordonnance du Département fédéral de l’intérieur du 26 décembre 1960147
+l’ordonnance du Département fédéral de l’intérieur du 26 décembre 1960145
 concernant les mesures techniques pour la prévention des maladies professionnelles provoquées par des substances chimiques;
 
 e.
 
 l’ordonnance I du Département fédéral de l’économie du 8 septembre
-1948148 concernant les mesures techniques de protection et de lutte contre la
+1948146 concernant les mesures techniques de protection et de lutte contre la
 silicose;
 
 f.
 
-l’ordonnance II du Département fédéral de l’économie du 10 octobre 1951149
+l’ordonnance II du Département fédéral de l’économie du 10 octobre 1951147
 concernant les mesures techniques de protection et de lutte contre la silicose.
 
-RS 822.211. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
-[RO 1969 569. RO 1993 2553 art. 41 al. 1]
-RS 832.311.12, 832.311.16, 832.312.13, 832.312.17/.314.12
-[RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2 ,
-1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114,
-1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511.
-RO 1995 1328 annexe ch. 1]
-[RO 1971 749. RO 2005 4289 art. 85 let. g]
-RS 832.321.11
-[RO 1948 967. RO 2005 4289 art. 85 let. e]
-RS 832.323.112
-
-41
-
-832.30
 Art. 108
-
-Prévention des accidents et des maladies professionnels
 
 Dispositions transitoires
 
 1 Les directives d’ordre technique et administratif édictées avant l’entrée en vigueur
 
 de la présente ordonnance ainsi que les décisions passées en force concernant la
-soumission d’entreprises aux prescriptions sur les mesures d’ordre médical de l’ordonnance du 23 décembre 1960150 relative à la prévention des maladies professionnelles conservent leur validité. Il en est de même des décisions d’aptitude ou d’inaptitude.
+soumission d’entreprises aux prescriptions sur les mesures d’ordre médical de l’ordonnance du 23 décembre 1960148 relative à la prévention des maladies professionnelles conservent leur validité. Il en est de même des décisions d’aptitude ou d’inaptitude.
 2 Les bâtiments et autres constructions existants ainsi que les installations et appa-
 
 reils techniques existants qui ne répondent pas aux exigences de la présente ordonnance ne peuvent continuer d’être utilisés que si la sécurité des travailleurs est
@@ -2729,21 +2693,45 @@ plus tard.
 changement d’occupation) vaut également lorsque le travailleur a exercé, avant
 l’entrée en vigueur de la présente ordonnance, l’activité donnant lieu à une décision
 d’inaptitude ou d’aptitude conditionnelle.
+
+142
+143
+
+144
+145
+146
+147
+148
+
+RS 832.311.12, 832.311.16, 832.312.13, 832.312.17/.314.12
+[RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2 ,
+1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114,
+1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511.
+RO 1995 1328 annexe ch. 1]
+[RO 1971 749. RO 2005 4289 art. 85 let. g]
+RS 832.321.11
+[RO 1948 967. RO 2005 4289 art. 85 let. e]
+RS 832.323.112
+[RO 1960 1720, 1962 96]
+
+41
+
+832.30
 Art. 109
+
+Prévention des accidents et des maladies professionnels
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1984.
 
-Disposition finale de la modification du 1er juin 1993151
+Disposition finale de la modification du 1er juin 1993149
 La commission de coordination informe le département, dans le délai d’un an à
 compter de l’entrée en vigueur de la présente modification, de l’état d’avancement
 des travaux d’élaboration des directives prévues à l’art. 11b.
 
-150
-151
+149
 
 42
 
-[RO 1960 1720, 1962 96]
 RO 1993 1895

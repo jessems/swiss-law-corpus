@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Ordinanza del 19 dicembre 1983 sulla prevenzione degli infortuni e delle malattie professionali (Ordinanza sulla prevenzione degli infortuni, OPI)"
 short: "OPI"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20090101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e delle malattie professionali
 832.30
 
 (Ordinanza sulla prevenzione degli infortuni, OPI)
-del 19 dicembre 1983 (Stato 1° gennaio 2009)
+del 19 dicembre 1983 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale del
@@ -138,7 +138,7 @@ Abrogata dal n. II dell’O del 6 nov. 2002 (RU 2002 4228).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
 [RU 1976 1573 1961, 1979 256, 1981 537, 1983 1964, 1984 876, 1987 652 art. 21 n. 4,
-1988 1561, RU 1991 1459 art. 22 n. 2. RU 1994 1947 art. 140 cpv. 1 n. 1]
+1988 1561, 1991 1459 art. 22 n. 2. RU 1994 1947 art. 140 cpv. 1 n. 1]
 RS 746.1
 Abrogata dal n. II dell’O del 6 nov. 2002 (RU 2002 4228).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
@@ -401,9 +401,9 @@ protezione della salute del lavoratore e della sua sicurezza sono garantite.
 6
 
 Introdotta dal n. I dell’O del 1° giu. 1993 (RU 1993 1895).
-Vedi anche le disp. fin. della modificazione del 1° giu. 1993 alla fine del presente testo.
+Vedi anche le disp. fin. della modifica del 1° giu. 1993 alla fine del presente testo.
 Nuovo testo giusta l’all. 5 all’O del 25 nov. 1996 sulla qualifica degli specialisti della
-sicurezza del lavoro, in vigore dal 1° gen. 1997 (RS 822.116).
+sicurezza del lavoro, in vigore dal 1° gen. 1997 (RU 1996 3121).
 
 832.30
 
@@ -461,16 +461,16 @@ le31 e la Segreteria di Stato dell’economia (SECO)32.
 32
 
 Nuovo testo giusta l’all. 5 all’O del 25 nov. 1996 sulla qualifica degli specialisti della
-sicurezza del lavoro, in vigore dal 1° gen. 1997 (RS 822.116).
+sicurezza del lavoro, in vigore dal 1° gen. 1997 (RU 1996 3121).
 RS 822.116
 Introdotto dall’all. 5 all’O del 25 nov. 1996 sulla qualifica degli specialisti della sicurezza
-del lavoro, in vigore dal 1° gen. 1997 (RS 822.116).
+del lavoro, in vigore dal 1° gen. 1997 (RU 1996 3121).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 Di detta modifica è stato tenuto conto in tutto il presente testo.
-Nuova denominazione giusta l’art. 22 cpv. 1 n. 15 dell’O del 17 nov. 1999, in vigore dal
-1° lug. 1999 (RU 2000 187). Di detta modific è stato tenuto conto in tutto il presente
-testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
+stato tenuto conto in tutto il presente testo.
 
 7
 
@@ -719,7 +719,7 @@ devono essere muniti di parapetti o di ringhiere.
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
 Nuovo testo giusta l’art. 55 dell’O del 29 mar. 2000 sui lavori di costruzione, in vigore dal
-1° lug. 2000 [RU 2000 1403].
+1° lug. 2000 (RU 2000 1403).
 Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° nov. 2006
 (RU 2006 4185).
 Nuovo testo giusta il n. II dell’O del 29 ott. 2008, in vigore dal 1° dic. 2008
@@ -767,12 +767,11 @@ debita cura, non mettano in pericolo la vita e la salute dei lavoratori.
 
 di lavoro impieghi attrezzature di lavoro conformi alle relative disposizioni per la
 messa in circolazione.
-3 Le attrezzature di lavoro per le quali non esistono disposizioni per la messa in cir-
+3 Le attrezzature di lavoro per le quali non esistono disposizioni per la messa in
 
-colazione devono per lo meno soddisfare alle esigenze degli articoli 25–32 e 34
+circolazione devono per lo meno soddisfare le esigenze degli articoli 25–32 e 34
 capoverso 2. Lo stesso vale per le attrezzature di lavoro che sono state impiegate per
-la prima volta prima del 31 dicembre 1996 (art. 18 cpv. 1 dell’O del 12 giu. 199547
-sulla sicurezza delle installazioni e degli apparecchi tecnici).
+la prima volta prima del 31 dicembre 1996.47
 Art. 2548
 
 Portata
@@ -791,7 +790,8 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 200
 (RU 2001 1393).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
-RS 819.11
+Nuovo testo giusta il n. II 9 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
 
@@ -1237,7 +1237,7 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 200
 (RU 2001 1393).
 Termini sostituiti dal n. I dell’O del 1° giu. 1993 (RU 1993 1895).
 Nuovo testo del per. giusta l’all. 5 all’O del 25 nov. 1996 sulla qualifica degli specialisti
-della sicurezza del lavoro, in vigore dal 1° gen. 1997 (RS 822.116).
+della sicurezza del lavoro, in vigore dal 1° gen. 1997 (RU 1996 3121).
 
 19
 
@@ -1449,7 +1449,7 @@ compiti che un organo cantonale non è in grado di svolgere per mancanza di
 personale o di mezzi materiali o tecnici, fino al momento in cui quest’ultimo
 può provvedervi.
 Introdotto dall’art. 17 cpv. 2 dell’O del 15 giu. 2007 sull’utilizzo di attrezzature a
-pressione (RS 832.312.12).
+pressione (RU 2007 2943).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
@@ -2055,7 +2055,6 @@ condizioni impostegli per proteggere la salute.
 
 deve iniziare il lavoro pericoloso o deve attendere la scadenza del termine stabilito.115 Se è già assegnato a un lavoro di siffatto genere, deve abbandonarlo nel termine stabilito dall’INSAI.
 4 Il datore di lavoro è solidalmente responsabile dell’esecuzione della decisione.
-
 111
 112
 113
@@ -2066,7 +2065,8 @@ deve iniziare il lavoro pericoloso o deve attendere la scadenza del termine stab
 
 Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
-Abrogato dall’art. 140 cpv. 2 dell’O del 22 giu. 1994 sulla radioprotezione (RS 814.510).
+Abrogato dall’art. 140 cpv. 2 dell’O del 22 giu. 1994 sulla radioprotezione
+(RU 1994 1947).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
 Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
@@ -2304,23 +2304,26 @@ e.
 
 le spese degli assicuratori per l’esecuzione di mandati speciali della commissione di coordinamento;
 
-f.132 le spese degli organi d’esecuzione per l’applicazione della legge del
-19 marzo 1976133 sulla sicurezza delle installazioni e degli apparecchi tecnici nell’ambito della sicurezza sul lavoro.
+f.132 le spese degli organi d’esecuzione per l’applicazione della legge federale del
+12 giugno 2009133 sulla sicurezza dei prodotti nell’ambito della sicurezza sul
+lavoro.
 Art. 92
 
 Destinazione del premio supplementare
 
 Per la destinazione del premio supplementare, l’INSAI tiene una contabilità separata
-che trasmette, ogni anno entro la fine luglio dell’anno successivo, corredata di rapporto, per approvazione al Consiglio federale e per informazione alla commissione
-di coordinamento. Una volta approvato, il rapporto è accessibile al pubblico.
+che trasmette, ogni anno entro la fine luglio dell’anno successivo, corredata di rap-
+
 130
 
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
 131 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
-132 Introdotta dal n. II1 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 853).
-133 RS 819.1
+132 Introdotta dal n. II1 dell’O del 27 mar. 2002 (RU 2002 853). Nuovo testo giusta il n. II 9
+dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010
+(RU 2010 2583).
+133 RS 930.11
 
 36
 
@@ -2328,6 +2331,8 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 200
 
 O
 
+porto, per approvazione al Consiglio federale e per informazione alla commissione
+di coordinamento. Una volta approvato, il rapporto è accessibile al pubblico.
 Art. 93
 
 Preventivo
@@ -2376,11 +2381,6 @@ indennizzati conformemente all’ordinamento delle indennità (art. 54).
 3 La commissione di coordinamento può procedere da sé alla revisione dei conteggi
 
 degli organi esecutivi oppure farli esaminare da un organo di revisione.
-Art. 97
-
-Esenzione dal premio supplementare
-
-Le economie domestiche private sono esentate dall’obbligo di pagare il premio supplementare per la prevenzione degli infortuni e delle malattie professionali.
 
 134
 
@@ -2394,6 +2394,12 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 200
 832.30
 
 Prevenzione degli infortuni e delle malattie professionali
+
+Art. 97
+
+Esenzione dal premio supplementare
+
+Le economie domestiche private sono esentate dall’obbligo di pagare il premio supplementare per la prevenzione degli infortuni e delle malattie professionali.
 
 Capitolo 2: Prevenzione degli infortuni non professionali
 Art. 98
@@ -2433,35 +2439,28 @@ c.139 riunire i dati statistici speciali destinati all’upi alfine di prevenire
 
 premio supplementare.
 
-…140
-Art. 101141
-
 136
-137
-138
-139
-140
-141
+
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+137 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+138 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+139 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
 
 38
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
-(RU 2001 1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
-(RU 2001 1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
-(RU 2001 1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
-(RU 2001 1393).
-Tit. abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2913).
-Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2913).
 
 832.30
 
 O
 
-…
-Art. 102 a 103142
+Titolo quinto. …
+Art. 101140
+
+Titolo sesto: …
+Art. 102 e 103141
 
 Titolo settimo: Disposizioni finali
 Art. 104
@@ -2477,22 +2476,22 @@ Diritto previgente: abrogazioni
 Sono abrogate:
 a.
 
-l’ordinanza del 23 dicembre 1960143 concernente la prevenzione delle malattie professionali;
+l’ordinanza del 23 dicembre 1960142 concernente la prevenzione delle malattie professionali;
 
 b.
 
-l’ordinanza dell’8 maggio 1968144 sul coordinamento dell’esecuzione della
+l’ordinanza dell’8 maggio 1968143 sul coordinamento dell’esecuzione della
 legge sull’assicurazione in caso di malattia e di infortunio e della legge sul
 lavoro nel campo della prevenzione degli infortuni e delle malattie professionali;
 
 c.
 
-l’ordinanza del Dipartimento federale dell’interno del 9 febbraio 1970145
+l’ordinanza del Dipartimento federale dell’interno del 9 febbraio 1970144
 concernente l’esecuzione di misure preventive contro gli infortuni nell’agricoltura;
 
 d.
 
-l’ordinanza del Dipartimento federale dell’interno del 14 gennaio 1965146
+l’ordinanza del Dipartimento federale dell’interno del 14 gennaio 1965145
 concernente composizione e diarie della Commissione tecnica prevista
 all’articolo 22 dell’O II sull’assicurazione contro gli infortuni e le indennità
 da versare ai suoi membri.
@@ -2501,24 +2500,22 @@ Art. 106
 
 Diritto previgente: modifiche
 
-1. L’ordinanza del 14 novembre 1979147 che disciplina la trasmissione
-di decisioni penali prese dalle autorità cantonali è modificata come segue:
-Art. 4 numero 19bis
-…
-
+...146
+140
+141
 142
 143
 144
 145
 146
-147
 
+Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2913).
 Abrogati dal n. I dell’O dell’11 set. 2002 (RU 2002 3921).
 [RU 1960 1720]
 [RU 1968 641]
 [RU 1970 287]
 [RU 1965 85]
-[RU 1979 1953, 1980 1031, 1981 572 art. 72 n. 1. RU 1984 1350 art. 6 cpv. 1]
+Le modifiche possono essere consultate alla RU 1983 1968.
 
 39
 
@@ -2526,41 +2523,37 @@ Abrogati dal n. I dell’O dell’11 set. 2002 (RU 2002 3921).
 
 Prevenzione degli infortuni e delle malattie professionali
 
-2. L’ordinanza d’esecuzione della legge sul lavoro (OLDL), del 26 gennaio 1972148,
-è modificata come segue:
-Art. 24 cpv. 1 lett. a e b
-…
 Art. 107
 
 Disposizioni mantenute in vigore
 
 Permangono provvisoriamente in vigore:
-a.149 l’ordinanza III del 26 marzo 1969150 per l’esecuzione della legge sul lavoro
+a.147 l’ordinanza III del 26 marzo 1969148 per l’esecuzione della legge sul lavoro
 (Igiene e prevenzione degli infortuni nelle aziende industriali), per quanto
 concerne la procedura d’approvazione dei piani, la procedura d’autorizzazione d’esercizio e l’igiene;
 b.
 
-le ordinanze concernenti la prevenzione degli infortuni e delle malattie professionali151 che sono state emanate in applicazione della legge federale del
-13 giugno 1911152 sull’assicurazione contro le malattie e gli infortuni;
+le ordinanze concernenti la prevenzione degli infortuni e delle malattie professionali149 che sono state emanate in applicazione della legge federale del
+13 giugno 1911150 sull’assicurazione contro le malattie e gli infortuni;
 
 c.
 
-l’ordinanza del 12 maggio 1971153 concernente le misure di prevenzione
+l’ordinanza del 12 maggio 1971151 concernente le misure di prevenzione
 degli infortuni relative alla costruzione e trasformazione di edifici rurali;
 
 d.
 
-l’ordinanza del Dipartimento federale dell’interno del 26 dicembre 1960154
+l’ordinanza del Dipartimento federale dell’interno del 26 dicembre 1960152
 sulle misure tecniche per la prevenzione delle malattie professionali, cagionate da sostanze chimiche;
 
 e.
 
-l’ordinanza I del Dipartimento federale dell’economia pubblica dell’8 settembre 1948155 concernente le misure intese a prevenire e a combattere la
+l’ordinanza I del Dipartimento federale dell’economia pubblica dell’8 settembre 1948153 concernente le misure intese a prevenire e a combattere la
 silicosi;
 
 f.
 
-l’ordinanza II del Dipartimento federale dell’economia pubblica del 10 ottobre 1951156 intese a prevenire e a combattere la silicosi (misure da prendere
+l’ordinanza II del Dipartimento federale dell’economia pubblica del 10 ottobre 1951154 intese a prevenire e a combattere la silicosi (misure da prendere
 nelle fonderie di ferro, di acciaio e di metalli non ferruginosi).
 
 Art. 108
@@ -2571,27 +2564,30 @@ Disposizioni transitorie
 
 in vigore della presente ordinanza come anche le decisioni cresciute in giudicato
 relative all’assoggettamento di imprese alle prescrizioni su misure d’ordine medico
-dell’ordinanza del 23 dicembre 1960157 concernente la prevenzione delle malattie
+dell’ordinanza del 23 dicembre 1960155 concernente la prevenzione delle malattie
 professionali. Ciò vale anche per le decisioni d’idoneità.
+2 Gli edifici e le altre costruzioni esistenti come anche le istallazioni e gli apparecchi
+tecnici esistenti non rispondenti alle esigenze della presente ordinanza devono essere
+adeguati alle nuove prescrizioni entro il 31 dicembre 1987. Essi non possono tuttavia
+essere utilizzati se costituiscono un pericolo imminente per la sicurezza dei lavoratori.
+
+147
 148
 149
 150
+
 151
 152
-
 153
 154
 155
-156
-157
 
 40
 
-RS 822.211. Le modifiche qui appresso sono inserite nell’O menzionata.
 RU 1984 514
 [RU 1969 569, 1970 556. RU 1993 2553 art. 41 cpv. 1]
 RS 832.311.12, 832.311.16, 832.312.13, 832.312.17/.314.12
-[CS 8 273;1959 876, 1964 981, 1968 65, 1971 n. II art. 6 n. 2, 1977 2249 n. I 611,
+[CS 8 273; 1959 876, 1964 981, 1968 65, 1971 n. II art. 6 n. 2, 1977 2249 n. I 611,
 1978 1836 all. n. 4, 1982 196 1676 all. n. 1 2184 art. 114, 1990 1091, 1991 362 n. II 412,
 1992 288 all. n. 37, 1995 511. RU 1995 1328 all. n. 1].
 [RU 1971 749. RU 2005 4289 art. 84 lett. g]
@@ -2604,10 +2600,6 @@ RS 832.323.112
 
 O
 
-2 Gli edifici e le altre costruzioni esistenti come anche le istallazioni e gli apparecchi
-tecnici esistenti non rispondenti alle esigenze della presente ordinanza devono essere
-adeguati alle nuove prescrizioni entro il 31 dicembre 1987. Essi non possono tuttavia
-essere utilizzati se costituiscono un pericolo imminente per la sicurezza dei lavoratori.
 3 Il termine biennale previsto all’articolo 86 capoverso 1 lettera b (diritto a un asse-
 
 gno di transizione per cambiamento d’occupazione) vale parimente quando il lavoratore ha esercitato l’attività che ha cagionato una decisione di idoneità o di idoneità
@@ -2618,11 +2610,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1984.
 
-Disposizione finale della modifica del 1° giugno 1993158
+Disposizione finale della modifica del 1° giugno 1993156
 La commissione di coordinamento informa il Dipartimento federale dell’Interno,
 entro un anno a partire dall’entrata in vigore di questa modificazione, dell’elaborazione delle direttive ai sensi dell’articolo 11b.
 
-158
+156
 
 RU 1993 1895
 
