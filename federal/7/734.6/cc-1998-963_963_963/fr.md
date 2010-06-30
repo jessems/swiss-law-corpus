@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/963_963_963"
 title: "Ordonnance du 2 mars 1998 sur les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles (OSPEX)"
 short: "OSPEX"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/963_963_963/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-963_963_963-20080101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/963_963_963/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-963_963_963-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,15 @@ sur les appareils et les systèmes de protection destinés
 734.6
 
 (OSPEX)
-du 2 mars 1998 (Etat le 1er janvier 2008)
+du 2 mars 1998 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
-vu les art. 3 et 55, ch. 3, de la loi du 24 juin 19021 sur l’électricité (LIE);
-vu l’art. 16, al. 2, de la loi du 19 mars 19762 sur la sécurité d’installations
-et d’appareils techniques (LSIT);
-en application de la loi fédérale du 6 octobre 19953 sur les entraves techniques
-au commerce (LETC),
+vu les art. 3 et 55, ch. 3, de la loi du 24 juin 1902 sur les installations
+électriques (LIE)1,
+et en application de la loi fédérale du 12 juin 2009 sur la sécurité
+des produits (LSPro)2,
+et de la loi fédérale du 6 octobre 1995 sur les entraves techniques au
+commerce (LETC)3,4
 arrête:
 
 Section 1
@@ -40,8 +41,8 @@ Champ d’application
 ainsi qu’aux dispositifs accessoires destinés à être utilisés en atmosphères explosibles.
 2 Elle ne s’applique pas aux articles indiqués à l’art. 1, ch. 4 de la directive CE 94/9
 
-du 23 mars 19944 concernant le rapprochement des législations des Etats membres
-pour les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles (directive).
+du 23 mars 19945 concernant le rapprochement des législations des Etats membres
+pour les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles (directive) 6.
 Art. 2
 
 Définitions
@@ -51,21 +52,25 @@ a.
 
 appareils: les machines, les matériels, les dispositifs fixes ou mobiles, les
 organes de commande, l’instrumentation et les systèmes de détection et de
-prévention qui, seuls ou combinés, sont destinés à la production, au transport, au stockage, à la mesure, à la régulation ou à la conversion d’énergie et
-à la transformation de matériaux et qui, par les sources potentielles d’inflammation qui leur sont propres, risquent de provoquer le déclenchement d’une
-explosion;
 
 RO 1998 963
 1
 RS 734.0
 2
-RS 819.1
+RS 930.11
 3
 RS 946.51
 4
+Nouvelle teneur selon le ch. II 2 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+5
 JOCE no L 100 du 19.4.1994, p. 1, corrigé par JOCE no L 257 du 10.10.96, p. 44. Le texte
-de la directive s’obtient au Centre suisse d’information pour règles techniques (switec),
-Mühlebachstrasse 54, 8008 Zurich.
+de la directive s’obtient auprès du Centre suisse d’information pour les règles techniques
+(switec), Bürglistrasse 29, 8400 Winterthour (tél.: 052 224 54 54, Internet: www.snv.ch),
+6
+JOCE no L 100 du 19.4.1994, p. 1, corrigé par JOCE no L 257 du 10.10.96, p. 44. Le texte
+de la directive s’obtient auprès du Centre suisse d’information pour les règles techniques
+(switec), Bürglistrasse 29, 8400 Winterthour (tél.: 052 224 54 54, Internet: www.snv.ch),
 
 1
 
@@ -73,11 +78,12 @@ Mühlebachstrasse 54, 8008 Zurich.
 
 Energie
 
+prévention qui, seuls ou combinés, sont destinés à la production, au transport, au stockage, à la mesure, à la régulation ou à la conversion d’énergie et
+à la transformation de matériaux et qui, par les sources potentielles d’inflammation qui leur sont propres, risquent de provoquer le déclenchement d’une
+explosion;
 b.
 
-systèmes de protection: les dispositifs autres que les composants des appareils définis ci-dessus, dont la fonction est d’arrêter immédiatement les
-explosions naissantes ou de limiter la zone affectée et qui sont mis sur le
-marché comme systèmes à fonction autonome;
+systèmes de protection: les dispositifs autres que les composants des appareils définis ci-dessus, dont la fonction est d’arrêter immédiatement les explosions naissantes ou de limiter la zone affectée et qui sont mis sur le marché comme systèmes à fonction autonome;
 
 c.
 
@@ -116,9 +122,8 @@ non, d’appareils, de systèmes de protection et de dispositifs accessoires des
 2 La mise en service d’appareils, de systèmes de protection et de dispositifs accessoi-
 
 res à des fins professionnelles dans l’entreprise est assimilée à une mise sur le marché, si celle-ci n’a pas déjà eu lieu conformément à l’al. 1.
-3 Le transfert à des fins de test de fonctionnement ou de sécurité, de traitement ulté-
+3 ... 7
 
-rieur ou d’exportation n’est pas considéré comme une mise sur le marché.
 Art. 4
 
 Sécurité
@@ -127,7 +132,12 @@ Les appareils, systèmes de protection et dispositifs accessoires installés et 
 de façon appropriée ne doivent mettre en danger ni les personnes ni les choses en cas
 d’utilisation conforme.
 
+7
+
 2
+
+Abrogé par le ch. I 2 de l'O du 11 juin 2010 portant adaptation d’ordonnances sectorielles
+dans le domaine de la sécurité des produits, avec effet au 1er juillet 2010 (RO 2010 2749).
 
 Appareils et systèmes de protection utilisés en atmosphères explosibles
 
@@ -155,7 +165,7 @@ affaires économiques extérieures, les normes techniques appropriées pour conc
 préparer des normes techniques.
 4 Les normes techniques désignées sont publiées dans la Feuille fédérale avec titres
 
-et références5.
+et références8.
 Art. 7
 
 Déclaration de conformité
@@ -173,7 +183,7 @@ suffit.
 
 de conformité comprend notamment les indications suivantes:
 
-5
+8
 
 a.
 
@@ -182,8 +192,7 @@ Suisse;
 
 b.
 
-une description de l’appareil, du système de protection ou du dispositif
-accessoire;
+une description de l’appareil, du système de protection ou du dispositif accessoire;
 
 c.
 
@@ -280,9 +289,9 @@ interne de fabrication» (annexe 7) et les pièces nécessaires seront confiées
 organe selon l’article 11 pour y être conservées.
 4 Pour les appareils de catégorie 3, on conduira la procédure «Contrôle interne de
 fabrication» (annexe 7).
-5 En lieu et place des procédures selon les al. 1 à 4, on peut dans tous les cas
+5 En lieu et place des procédures selon les al. 1 à 4, on peut dans tous les cas condui-
 
-conduire la procédure «Vérification à l’unité» (annexe 8).
+re la procédure «Vérification à l’unité» (annexe 8).
 6 Si des dispositifs accessoires doivent être mis dans le commerce en même temps
 
 qu’un appareil, les procédures prescrites aux al. 1 à 5 seront menées conjointement
@@ -292,8 +301,7 @@ pour l’appareil et les dispositifs accessoires.
 logie aux composants.
 8 Pour les aspects de sécurité selon l’annexe II, ch. 1.2.7 de la directive, on peut dans
 
-tous les cas conduire aussi la procédure «Contrôle interne de fabrication»
-(annexe 7).
+tous les cas conduire aussi la procédure «Contrôle interne de fabrication» (annexe 7).
 9 Lorsque cela se justifie, l’organe d’exécution peut autoriser la mise sur le marché
 
 ou la mise en service d’appareils, de systèmes de protection et de dispositifs accessoires sans que les procédures prévues ici aient été conduites.
@@ -306,7 +314,7 @@ Organes d’essai et d’attestation de conformité
 attestations selon l’art. 10 doivent:
 a.
 
-être accrédités conformément à l’ordonnance du 17 juin 19966 sur l’accréditation et sur la désignation;
+être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et sur la désignation9;
 
 b.
 
@@ -320,7 +328,7 @@ c.
 
 doit montrer de façon crédible que les méthodes et compétences dudit organe respectent les exigences suisses (art. 18, al. 2, LETC).
 
-6
+9
 
 RS 946.512
 
@@ -354,7 +362,7 @@ Les appareils, systèmes de protection et dispositifs accessoires ne satisfaisan
 aux exigences de la mise sur le marché peuvent être exposés ou présentés si les conditions ci-après sont remplies:
 a.
 
-il est clairement indiqué que lesdits matériels ne bénéficient pas d’une attestation selon laquelle ils satisferaient aux exigences légales, et qu’il ne peuvent donc être mis sur le marché; et
+il est clairement indiqué que lesdits matériels ne bénéficient pas d’une attestation selon laquelle ils satisferaient aux exigences légales, et qu’ils ne peuvent donc être mis sur le marché; et
 
 b.
 
@@ -363,7 +371,7 @@ prises.
 
 Section 5
 
-Contrôle supplémentaire
+Surveillance du marché10
 
 Art. 14
 
@@ -376,28 +384,27 @@ ordonnance. A cet effet, il procède à des pointages et examine les indices fon
 selon lesquels un produit ne correspondrait pas aux prescriptions.
 2 Sont des organes d’exécution:
 
-7
+a.
+
+10
 
 6
-
-a.
 
 l’organe d’exécution selon l’art. 21 LIE pour les appareils, les systèmes de
 protection et les dispositifs accessoires à allumage électrique ainsi que pour
 les installations électriques placées dans des zones à l’atmosphère explosible;
 
-b.
-
-les organes d’exécution au sens de l’art. 11 de l’ordonnance du 12 juin 19957
-sur la sécurité d’installations et d’appareils techniques (OSIT) pour les autres
-appareils, systèmes de protection et dispositifs accessoires.
-
-RS 819.11
+Nouvelle teneur selon le ch. I 2 de l'O du 11 juin 2010 portant adaptation d’ordonnances
+sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
+1er juillet 2010 (RO 2010 2749).
 
 Appareils et systèmes de protection utilisés en atmosphères explosibles
 
 734.6
 
+b.11 les organes d’exécution au sens de l’art. 20 de l’ordonnance du 19 mai 2010
+sur la sécurité des produits (OSPro)12 pour les autres appareils, systèmes de
+protection et dispositifs accessoires.
 3 Les organes d’exécution peuvent demander à l’Administration des douanes de leur
 
 fournir, pendant un temps déterminé, des renseignements sur les importations
@@ -406,10 +413,12 @@ Art. 15
 
 Compétences des organes d’exécution
 
-1 L’organe d’exécution est habilité, dans le cadre du contrôle supplémentaire, à exi-
+1 L’organe d’exécution est habilité, dans le cadre de la surveillance du marché, à
 
-ger les documents et informations nécessaires pour prouver la conformité des appareils, des systèmes de protection et des dispositifs accessoires, à prélever des échantillons et à faire procéder à des vérifications; il peut pénétrer dans les locaux de
-l’entreprise pendant les heures de travail habituelles.
+exiger les documents et informations nécessaires pour prouver la conformité des
+appareils, des systèmes de protection et des dispositifs accessoires, à prélever des
+échantillons et à faire procéder à des vérifications; il peut pénétrer dans les locaux de
+l’entreprise pendant les heures de travail habituelles. 13
 2 Si la personne responsable de la mise sur le marché néglige de fournir tout ou par-
 
 tie des pièces demandées dans le délai fixé par l’organe d’exécution, ce dernier peut
@@ -420,8 +429,7 @@ la mise sur le marché.
 a.
 
 il ne ressort pas assez clairement de la déclaration de conformité selon
-l’art. 7 que les appareils, systèmes de protection et dispositifs accessoires
-répondent aux exigences;
+l’art. 7 que les appareils, systèmes de protection et dispositifs accessoires répondent aux exigences;
 
 b.
 
@@ -442,31 +450,42 @@ Mesures
 
 1 Si le contrôle ou la vérification révèle que des dispositions de la présente ordon-
 
-nance ont été violées, l’organe d’exécution ordonne les mesures appropriées.
-2 L’organe d’exécution peut, si les impératifs de sécurité l’exigent, interdire toute
+nance ont été violées, l’organe d’exécution ordonne des mesures conformément à
+l’art. 10, al. 2 à 5, LSPro. 14
+11
+12
+13
 
-autre mise sur le marché et/ou ordonner le rappel, la saisie ou la confiscation en
-interdisant ou restreignant la poursuite de l’exploitation, et publier les mesures
-prises.
+14
+
+Nouvelle teneur selon le ch. II 2 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+RS 930.111
+Nouvelle teneur selon le ch. I 2 de l'O du 11 juin 2010 portant adaptation d’ordonnances
+sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
+1er juillet 2010 (RO 2010 2749).
+Nouvelle teneur selon le ch. I 2 de l'O du 11 juin 2010 portant adaptation d’ordonnances
+sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
+1er juillet 2010 (RO 2010 2749).
+
+7
+
+734.6
+
+Energie
+
+2 ... 15
 3 Pour de telles décisions, l’organe d’exécution prélève un émolument conformé-
 
 ment aux dispositions applicables et impute les frais aux intéressés.
 4 L’organe d’exécution est compétent pour accorder l’entraide administrative inter-
 
 nationale au titre de l’art. 22 LETC.
-
-7
-
-734.6
 Art. 17
-
-Energie
 
 Coordination
 
-1 La Commission des installations et appareils techniques (commission) conseille les
-
-organes d’exécution dans la coordination de leurs activités de contrôle. Ses compétences ressortent de l’art. 9 LSIT.
+1 ... 16
 2 Les organes d’exécution s’informent réciproquement et ils informent la commis-
 
 sion sur les résultats de leurs contrôles et annoncent en particulier les insuffisances
@@ -476,10 +495,10 @@ Section 6
 
 Voie de recours
 
-Art. 188
+Art. 1817
 Les recours contre les décisions des organes d’exécution visés à l’art. 14, al. 2, sont
-régis, dans les cas de la let. a, par l’art. 23 LIE, et dans le cas de la let. b par l’art. 12
-LSIT.
+régis, dans les cas de la let. a, par l’art. 23 LIE, et dans le cas de la let. b, par l’art. 15
+LSPro.
 
 Section 7
 
@@ -489,13 +508,34 @@ Art. 19
 
 Dispositions transitoires
 
-1 ...9
+1 ...18
 2 Si des appareils, des systèmes de protection ou des dispositifs accessoires sont
 
 vérifiés selon les normes techniques de la génération A ou B, leur mise sur le marché
 requiert l’approbation préalable de l’Inspection fédérale des installations à courant
 fort. L’approbation est donnée si les procès-verbaux d’essai d’un organe selon
 l’article 11 établissent la conformité des appareils, systèmes de protection ou dispositifs accessoires aux exigences fondamentales.
+
+15
+16
+17
+18
+
+8
+
+Abrogé par le ch. I 2 de l'O du 11 juin 2010 portant adaptation d’ordonnances sectorielles
+dans le domaine de la sécurité des produits, avec effet au 1er juillet 2010 (RO 2010 2749).
+Abrogé par le ch. II 2 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des produits, avec
+effet au 1er juillet 2010 (RO 2010 2583).
+Nouvelle teneur selon le ch. II 2 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+Abrogé par le ch. IV 26 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+
+Appareils et systèmes de protection utilisés en atmosphères explosibles
+
+734.6
+
 3 Si des appareils, des systèmes de protection ou des dispositifs accessoires sont
 
 vérifiés selon les normes techniques d’une génération récente (génération C ou
@@ -509,18 +549,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 1998.
 
-8
 9
 
-8
-
-Nouvelle teneur selon le ch. I 7 de l’O du 2 fév. 2000 (RO 2000 762).
-Abrogé par le ch. IV 26 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-
-Appareils et systèmes de protection utilisés en atmosphères explosibles
-
 734.6
+
+Energie
+
 Annexe 1
 (art. 2)
 
@@ -546,8 +580,7 @@ ou que
 
 –
 
-en cas d’apparition de deux défauts indépendants, le niveau de sécurité
-requis reste assuré.
+en cas d’apparition de deux défauts indépendants, le niveau de sécurité requis reste assuré.
 
 Ces appareils doivent satisfaire aux exigences supplémentaires visées à l’annexe II,
 chiffre 2.0.1.
@@ -570,14 +603,14 @@ changeantes.
 Ces appareils doivent satisfaire aux exigences supplémentaires fixées à l’annexe II,
 ch. 2.0.2.
 
-9
+10
 
-734.6
+Appareils et systèmes de protection utilisés en atmosphères explosibles
 
 2
 2.1
 
-Energie
+734.6
 
 Groupe d’appareils II
 Catégorie 1
@@ -596,8 +629,7 @@ ou que
 
 –
 
-en cas d’apparition de deux défauts indépendants, le niveau de sécurité
-requis reste assuré.
+en cas d’apparition de deux défauts indépendants, le niveau de sécurité requis reste assuré.
 
 Les appareils de cette catégorie doivent satisfaire aux exigences supplémentaires
 visées à l’annexe II, ch. 2.1.
@@ -623,11 +655,11 @@ Catégorie 3
 La catégorie 3 comprend les appareils conçus pour fonctionner conformément aux
 paramètres opérationnels établis par le fabricant et assurer un niveau normal de protection.
 
-10
-
-Appareils et systèmes de protection utilisés en atmosphères explosibles
+11
 
 734.6
+
+Energie
 
 Les appareils de cette catégorie sont destinés à un environnement où il ne faut pas
 s’attendre à une atmosphère explosive due à des gaz, des vapeurs, des brouillards ou
@@ -637,12 +669,11 @@ fonctionnement normal.
 Ces appareils doivent satisfaire aux exigences supplémentaires visées à l’annexe II,
 ch. 2.3.
 
-11
+12
+
+Appareils et systèmes de protection utilisés en atmosphères explosibles
 
 734.6
-
-Energie
-
 Annexe 2
 (art. 9)
 
@@ -657,8 +688,7 @@ conformité constate et atteste qu’un exemplaire représentatif de la producti
 La demande d’examen de type est introduite par le fabricant (ou son représentant fixé en Suisse) auprès d’un organe d’attestation de son choix.
 La demande comporte:
 – le nom et l’adresse du fabricant, ainsi que le nom et l’adresse du représentant si la demande est introduite par celui-ci;
-– une déclaration écrite spécifiant que la même demande n’a pas été
-introduite auprès d’un autre organe d’attestation;
+– une déclaration écrite spécifiant que la même demande n’a pas été introduite auprès d’un autre organe d’attestation;
 – la documentation technique décrite au ch. 3.
 Le demandeur met à la disposition de l’organe d’attestation un exemplaire
 représentatif de la production concernée, ci-après dénommé «type».
@@ -693,11 +723,11 @@ avec celui-ci et relève les éléments conçus selon les dispositions applicabl
 des normes mentionnées à l’art. 6, ainsi que ceux dont la conception ne
 s’appuie pas sur ces dispositions;
 
-12
-
-Appareils et systèmes de protection utilisés en atmosphères explosibles
+13
 
 734.6
+
+Energie
 
 4.2
 
@@ -719,13 +749,11 @@ s’entend avec le demandeur sur l’endroit où les contrôles et les essais n�
 5
 
 Lorsque le type satisfait aux dispositions de la directive, l’organe d’attestation délivre une attestation d’examen de type. L’attestation comporte le
-nom et l’adresse du fabricant, les conclusions du contrôle et les données
-nécessaires à l’identification du type approuvé.
+nom et l’adresse du fabricant, les conclusions du contrôle et les données nécessaires à l’identification du type approuvé.
 
 5.1
 
-Une liste des parties significatives de la documentation technique est
-annexée à l’attestation et une copie conservée par l’organe d’attestation.
+Une liste des parties significatives de la documentation technique est annexée à l’attestation et une copie conservée par l’organe d’attestation.
 
 5.2
 
@@ -761,12 +789,11 @@ Lorsque ni le fabricant, ni son représentant ne sont établis en Suisse,
 l’obligation de tenir à disposition le dossier technique incombe à la personne
 responsable de la mise du produit sur le marché.
 
-13
+14
+
+Appareils et systèmes de protection utilisés en atmosphères explosibles
 
 734.6
-
-Energie
-
 Annexe 3
 (art. 9)
 
@@ -806,29 +833,25 @@ dans l’attestation d’examen de type et aux exigences de la directive qui leu
 sont applicables.
 Tous les éléments, exigences et dispositions adoptés par le fabricant doivent
 être réunis de manière systématique et ordonnés dans une documentation
-sous la forme de mesures, de procédures et d’instructions écrites. Cette
-documentation relative au système de qualité doit permettre une interprétation uniforme des programmes, des plans, des manuels et des dossiers
-de qualité.
+sous la forme de mesures, de procédures et d’instructions écrites. Cette documentation relative au système de qualité doit permettre une interprétation
+uniforme des programmes, des plans, des manuels et des dossiers de qualité.
 Cette documentation comprend en particulier une description adéquate:
-– des objectifs de qualité, de l’organigramme, des responsabilités des
-cadres et de leurs pouvoirs en ce qui concerne la qualité des appareils;
+– des objectifs de qualité, de l’organigramme, des responsabilités des cadres et de leurs pouvoirs en ce qui concerne la qualité des appareils;
 – des procédés de fabrication, des techniques de contrôle et de l’assurance
 de la qualité et des techniques et actions systématiques qui seront appliqués;
 – des examens et des essais qui seront effectués avant, pendant et après la
 fabrication, avec indication de la fréquence à laquelle ils auront lieu;
-
-14
-
-Appareils et systèmes de protection utilisés en atmosphères explosibles
-
-–
-–
+– des dossiers de qualité tels que les rapports d’inspection et les données
+d’essais et d’étalonnage, les rapports sur la qualification du personnel
+concerné, etc.;
+15
 
 734.6
 
-des dossiers de qualité tels que les rapports d’inspection et les données
-d’essais et d’étalonnage, les rapports sur la qualification du personnel
-concerné, etc.;
+Energie
+
+–
+
 des moyens de surveillance permettant de contrôler l’obtention de la
 qualité requise des appareils et le fonctionnement efficace du système
 de qualité.
@@ -879,32 +902,37 @@ que le fabricant maintient et applique le système de qualité; il fournit un ra
 
 4.4
 
-En outre, l’organe d’attestation peut effectuer des visites inopinées au fabricant. A l’occasion de telles visites, il peut effectuer ou faire effectuer des
-essais pour vérifier le bon fonctionnement du système de qualité si nécessaire; il fournit au fabricant un rapport de visite et, s’il y a eu essai, un rapport d’essai.
-
-15
-
-734.6
-
-Energie
+En outre, l’organe d’attestation peut effectuer des visites inopinées au fabricant. A l’occasion de telles visites, il peut effectuer ou faire effectuer des essais pour vérifier le bon fonctionnement du système de qualité si nécessaire;
+il fournit au fabricant un rapport de visite et, s’il y a eu essai, un rapport
+d’essai.
 
 5
 
 Le fabricant tient à la disposition des autorités nationales, pendant une durée
 d’au moins dix ans à compter de la dernière date de fabrication de l’appareil:
 – la documentation visée au ch. 3.1, deuxième tiret;
-– les adaptations visées au ch. 3.4, deuxième alinéa;
-– les décisions et rapports de l’organe d’attestation visés au ch. 3.4, dernier alinéa et aux ch. 4.3 et 4.4.
-
-6
-
-Chaque organe d’attestation communique aux autres les informations pertinentes concernant les approbations de systèmes de qualité délivrées et retirées.
 
 16
 
 Appareils et systèmes de protection utilisés en atmosphères explosibles
 
+–
+–
+6
+
 734.6
+
+les adaptations visées au ch. 3.4, deuxième alinéa;
+les décisions et rapports de l’organe d’attestation visés au ch. 3.4, dernier alinéa et aux ch. 4.3 et 4.4.
+
+Chaque organe d’attestation communique aux autres les informations pertinentes concernant les approbations de systèmes de qualité délivrées et retirées.
+
+17
+
+734.6
+
+Energie
+
 Annexe 4
 (art. 9)
 
@@ -921,8 +949,7 @@ de la directive.
 
 Le fabricant prend toutes les mesures nécessaires pour que le procédé de
 fabrication assure la conformité des appareils au type décrit dans l’attestation
-d’examen de type et aux exigences de la directive qui s’y appliquent. Le
-fabricant ou son représentant fixé en Suisse établit une déclaration de conformité.
+d’examen de type et aux exigences de la directive qui s’y appliquent. Le fabricant ou son représentant fixé en Suisse établit une déclaration de conformité.
 
 3
 
@@ -952,12 +979,11 @@ relative aux essais effectués.
 Le fabricant ou son représentant est en mesure de présenter sur demande les
 attestations de conformité de l’organe d’attestation.
 
-17
+18
+
+Appareils et systèmes de protection utilisés en atmosphères explosibles
 
 734.6
-
-Energie
-
 Annexe 5
 (art. 9)
 
@@ -965,16 +991,14 @@ Procédure «Conformité au type»
 1
 
 La «conformité au type» est la partie de la procédure par laquelle le fabricant
-ou son représentant fixé en Suisse assure et déclare que les appareils concernés sont conformes au type décrit dans l’attestation d’examen de type et
-satisfont aux exigences de la directive qui leur sont applicables. Le fabricant
+ou son représentant fixé en Suisse assure et déclare que les appareils concernés sont conformes au type décrit dans l’attestation d’examen de type et satisfont aux exigences de la directive qui leur sont applicables. Le fabricant
 ou son représentant fixé en Suisse établit une déclaration écrite de conformité.
 
 2
 
 Le fabricant prend toutes les mesures nécessaires pour que le procédé de
 fabrication assure la conformité des appareils fabriqués au type décrit dans
-l’attestation d’examen de type et aux exigences correspondantes de la
-directive.
+l’attestation d’examen de type et aux exigences correspondantes de la directive.
 
 3
 
@@ -986,14 +1010,14 @@ Pour chaque appareil fabriqué, le fabricant effectue ou fait effectuer pour son
 compte les essais concernant les aspects techniques de protection contre
 l’explosion. Les essais sont effectués sous la responsabilité d’un organisme
 désigné choisi par le fabricant.
-Le fabricant appose, sous la responsabilité de l’organisme désigné, le
-numéro d’identification de ce dernier au cours du processus de fabrication.
+Le fabricant appose, sous la responsabilité de l’organisme désigné, le numéro d’identification de ce dernier au cours du processus de fabrication.
 
-18
-
-Appareils et systèmes de protection utilisés en atmosphères explosibles
+19
 
 734.6
+
+Energie
+
 Annexe 6
 (art. 9)
 
@@ -1029,25 +1053,23 @@ l’attestation d’examen de type.
 
 Dans le cadre du système de qualité, chaque appareil est examiné et des
 essais appropriés, définis dans la ou les normes applicables visées à l’art. 6,
-ou des essais équivalents sont effectués pour vérifier sa conformité aux exigences correspondantes de la directive. Tous les éléments, exigences et dispositions adoptés par le fabricant doivent figurer dans une documentation
-tenue de manière systématique et rationnelle sous la forme de mesures, de
+ou des essais équivalents sont effectués pour vérifier sa conformité aux exigences correspondantes de la directive. Tous les éléments, exigences et dispositions adoptés par le fabricant doivent figurer dans une documentation tenue de manière systématique et rationnelle sous la forme de mesures, de
 procédures et d’instructions écrites. Cette documentation sur le système de
 qualité permet une interprétation uniforme des programmes, plans, manuels
 et dossiers de qualité.
 Cette documentation comprend en particulier une description adéquate:
-– des objectifs de qualité, de l’organigramme, des responsabilités des
-cadres et de leurs pouvoirs en matière de qualité des produits;
+– des objectifs de qualité, de l’organigramme, des responsabilités des cadres et de leurs pouvoirs en matière de qualité des produits;
 – des contrôles et des essais qui seront effectués après la fabrication;
 – des moyens de vérifier le fonctionnement efficace du système de qualité;
 – des dossiers de qualité, tels que les rapports d’inspection et les données
 d’essais, les données d’étalonnage, les rapports sur la qualification du
 personnel concerné, etc.
 
-19
+20
+
+Appareils et systèmes de protection utilisés en atmosphères explosibles
 
 734.6
-
-Energie
 
 3.3
 
@@ -1095,8 +1117,7 @@ le fabricant maintient et applique le système de qualité et lui fournit un rap
 
 4.4
 
-En outre, l’organisme désigné peut effectuer des visites inopinées au fabricant. A l’occasion de telles visites, l’organisme désigné peut effectuer ou
-faire effectuer des essais pour vérifier le bon fonctionnement du système de
+En outre, l’organisme désigné peut effectuer des visites inopinées au fabricant. A l’occasion de telles visites, l’organisme désigné peut effectuer ou faire effectuer des essais pour vérifier le bon fonctionnement du système de
 qualité si nécessaire; il fournit au fabricant un rapport de visite et, s’il y a eu
 essai, un rapport d’essai.
 
@@ -1107,14 +1128,16 @@ d’au moins dix ans à compter de la dernière date de fabrication de l’appar
 – la documentation visée au ch. 3.1, troisième tiret;
 – les adaptations visées au ch. 3.4, deuxième alinéa;
 
-20
+21
 
-Appareils et systèmes de protection utilisés en atmosphères explosibles
+734.6
+
+Energie
 
 –
 6
 
-734.6
+22
 
 les décisions et rapports de l’organisme désigné visés au ch. 3.4, dernier
 alinéa et aux ch. 4.3 et 4.4.
@@ -1123,12 +1146,9 @@ Chaque organisme désigné communique aux autres organismes désignés les
 informations pertinentes concernant les approbations de système de qualité
 délivrées et retirées.
 
-21
+Appareils et systèmes de protection utilisés en atmosphères explosibles
 
 734.6
-
-Energie
-
 Annexe 7
 (art. 9)
 
@@ -1161,8 +1181,7 @@ le fonctionnement de l’appareil. Elle contient:
 composants, sous-ensembles, circuits, etc.;
 – les descriptions et explications nécessaires à la compréhension des dessins et des schémas susmentionnés et du fonctionnement des appareils;
 – une liste des normes qui ont été appliquées, entièrement ou en partie, et
-une description des solutions adoptées pour satisfaire aux aspects de
-sécurité de la présente directive lorsque des normes n’ont pas été appliquées;
+une description des solutions adoptées pour satisfaire aux aspects de sécurité de la présente directive lorsque des normes n’ont pas été appliquées;
 – les résultats des calculs de conception, des contrôles effectués, etc.;
 – les rapports d’essais.
 
@@ -1177,11 +1196,12 @@ Le fabricant prend toutes les mesures nécessaires pour que le procédé de
 fabrication assure la conformité des appareils manufacturés à la documentation technique visée au point 2 et aux exigences de la directive qui leur
 sont applicables.
 
-22
-
-Appareils et systèmes de protection utilisés en atmosphères explosibles
+23
 
 734.6
+
+Energie
+
 Annexe 8
 (art. 9)
 
@@ -1196,8 +1216,7 @@ de conformité.
 2
 
 L’organe d’attestation de conformité examine l’appareil ou le système de
-protection et effectue les essais appropriés définis dans la ou les normes
-applicables visées à l’art. 6, ou des essais équivalents pour vérifier sa conformité aux exigences de la directive applicables.
+protection et effectue les essais appropriés définis dans la ou les normes applicables visées à l’art. 6, ou des essais équivalents pour vérifier sa conformité aux exigences de la directive applicables.
 L’organe d’attestation appose ou fait apposer son numéro d’identification
 sur l’appareil ou le système de protection approuvé et établit une attestation
 de conformité relative aux essais effectués.
@@ -1219,10 +1238,4 @@ protection;
 etc.;
 – les rapports d’essais.
 
-23
-
-734.6
-
 24
-
-Energie
