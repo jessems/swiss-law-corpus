@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20100101-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,8 @@ Bundesgesetz
 
 172.056.1
 
-vom 16. Dezember 1994 (Stand am 1. Januar 2010)
+(BöB)
+vom 16. Dezember 1994 (Stand am 1. Juli 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,
@@ -117,8 +118,7 @@ Ausnahmen
 
 a.
 
-Aufträge an Behinderteninstitutionen, Wohltätigkeitseinrichtungen und
-Strafanstalten;
+Aufträge an Behinderteninstitutionen, Wohltätigkeitseinrichtungen und Strafanstalten;
 
 b.
 
@@ -140,11 +140,11 @@ e.
 die Beschaffung von Waffen, Munition oder Kriegsmaterial und die Erstellung von Bauten der Kampf- und Führungsinfrastruktur von Gesamtverteidigung und Armee.
 
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
-in Kraft seit 1. Jan. 1998 (SR 783.1).
+in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
 Eingefügt durch Art. 25 Ziff. 1 des BG vom 22. Juni 2007 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.2).
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2007 5635; BBl 2006 8831).
 Eingefügt durch Art. 27 des Museums- und Sammlungsgesetzes vom 12. Juni 2009, in
-Kraft seit 1. Jan. 2010 (SR 432.30; AS 2009 6427).
+Kraft seit 1. Jan. 2010 (AS 2009 5113 6427; BBl 2007 6829).
 
 Öffentliches Beschaffungswesen. BG
 
@@ -215,21 +215,22 @@ Umfang des Auftrags
 1 Dieses Gesetz ist nur anwendbar, wenn der geschätzte Wert des zu vergebenden
 
 öffentlichen Auftrages folgenden Schwellenwert ohne Mehrwertsteuer erreicht:7
-a.
+
 7
 
-263 000 Franken bei Lieferungen;
-
-Für das erste Semester des Jahres 2010 betragen die Schwellenwerte 248 950 Fr. bei
-Lieferungen und Dienstleistungen, 9,575 Millionen Fr. bei Bauwerken und 766 000 Fr.
-bei Lieferungen und Dienstleistungen nach Bst. d (Art. 1 der V des EVD vom
-11. Dez. 2009 – SR 172.056.12).
+Für das zweite Semester des Jahres 2010 und das Jahr 2011 betragen die Schwellenwerte:
+230 000 Franken für Lieferungen und Dienstleistungen, 8,7 Millionen Franken für Bauwerke und 700 000 Fr. bei Lieferungen und Dienstleistungen nach Bst. d (Art. 1 der V des
+EVD vom 11. Juni 2010 – AS 2010 2647).
 
 3
 
 172.056.1
 
 Weisungen an die Verwaltung
+
+a.
+
+263 000 Franken bei Lieferungen;
 
 b.
 
@@ -239,12 +240,10 @@ c.
 
 10,07 Millionen Franken bei Bauwerken;
 
-d.8
-
-806 000 Franken bei Lieferungen und Dienstleistungen im Auftrag einer
-Auftraggeberin nach Artikel 2 Absatz 2 oder für Aufträge, welche die Automobildienste der Schweizerischen Post zur Durchführung ihrer in der
+d.8 806 000 Franken bei Lieferungen und Dienstleistungen im Auftrag einer
+Auftraggeberin nach Artikel 2 Absatz 2 oder für Aufträge, welche die
+Automobildienste der Schweizerischen Post zur Durchführung ihrer in der
 Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben.
-
 2 Das Eidgenössische Volkswirtschaftsdepartement (EVD) passt die Schwellenwerte
 
 im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) periodisch
@@ -256,13 +255,14 @@ Auftragswert
 1 Ein Auftrag darf nicht in der Absicht aufgeteilt werden, die Anwendbarkeit dieses
 
 Gesetzes zu umgehen.
-2 Vergibt die Auftraggeberin für die Realisierung eines Bauwerkes mehrere Bauauf-
+2 Vergibt die Auftraggeberin für die Realisierung eines Bauwerkes mehrere Bau-
 
-träge, so ist deren Gesamtwert massgebend. Der Bundesrat legt den Wert der einzelnen Bauaufträge fest, die auf jeden Fall den Bestimmungen dieses Gesetzes unterstehen. Er bestimmt, welchen prozentualen Anteil sie am Gesamtbauwerk ausmachen müssen (Bagatellklausel).
-3 Vergibt die Auftraggeberin mehrere gleichartige Liefer- oder Dienstleistungsauf-
+aufträge, so ist deren Gesamtwert massgebend. Der Bundesrat legt den Wert der
+einzelnen Bauaufträge fest, die auf jeden Fall den Bestimmungen dieses Gesetzes
+unterstehen. Er bestimmt, welchen prozentualen Anteil sie am Gesamtbauwerk ausmachen müssen (Bagatellklausel).
+3 Vergibt
 
-träge oder teilt sie einen Liefer- oder Dienstleistungsauftrag in mehrere gleichartige
-Einzelaufträge (Lose), so berechnet sich der Auftragswert aufgrund:
+die Auftraggeberin mehrere gleichartige Liefer- oder Dienstleistungsaufträge oder teilt sie einen Liefer- oder Dienstleistungsauftrag in mehrere gleichartige Einzelaufträge (Lose), so berechnet sich der Auftragswert aufgrund:
 a.
 
 des tatsächlichen Wertes der während der vergangenen zwölf Monate vergebenen wiederkehrenden Aufträge; oder
@@ -291,7 +291,7 @@ a.
 Die Auftraggeberin achtet in allen Phasen des Verfahrens auf die Gleichbehandlung der inländischen und der ausländischen Anbieter und Anbieterinnen.
 
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
-in Kraft seit 1. Jan. 1998 (SR 783.1).
+in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
 
 Öffentliches Beschaffungswesen. BG
 
@@ -326,8 +326,7 @@ Eignungskriterien
 
 1 Die Auftraggeberin kann die Anbieter und Anbieterinnen auffordern, einen Nach-
 
-weis ihrer finanziellen, wirtschaftlichen und technischen Leistungsfähigkeit zu
-erbringen. Sie stellt dazu Eignungskriterien auf.
+weis ihrer finanziellen, wirtschaftlichen und technischen Leistungsfähigkeit zu erbringen. Sie stellt dazu Eignungskriterien auf.
 2 Sie gibt die Eignungskriterien und die erforderlichen Nachweise in der Ausschrei-
 
 bung oder in den Ausschreibungsunterlagen bekannt.
@@ -496,14 +495,11 @@ Zuschlagskriterien
 wirtschaftlich günstigste Angebot erhält den Zuschlag. Es wird ermittelt,
 indem verschiedene Kriterien berücksichtigt werden, insbesondere Termin, Qualität,
 Preis, Wirtschaftlichkeit, Betriebskosten, Kundendienst, Zweckmässigkeit der Leistung, Ästhetik, Umweltverträglichkeit, technischer Wert.
-2 Die Zuschlagskriterien sind in den Ausschreibungsunterlagen in der Reihenfolge
-
-ihrer Bedeutung aufzuführen.
 
 9
 
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
-in Kraft seit 1. Jan. 1998 (SR 783.1).
+in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
 
 7
 
@@ -511,6 +507,9 @@ in Kraft seit 1. Jan. 1998 (SR 783.1).
 
 Weisungen an die Verwaltung
 
+2 Die Zuschlagskriterien sind in den Ausschreibungsunterlagen in der Reihenfolge
+
+ihrer Bedeutung aufzuführen.
 3 Der Zuschlag für weitgehend standardisierte Güter kann auch ausschliesslich nach
 
 dem Kriterium des niedrigsten Preises erfolgen.
@@ -574,21 +573,22 @@ Veröffentlichungen
 
 organ.
 2 Ausschreibung und Zuschlag sind immer zu veröffentlichen.
-3 Bei Bauaufträgen und damit verbundenen Lieferungen sowie Dienstleistungen im
 
-Zusammenhang mit Bauvorhaben sind die Ausschreibung und der Zuschlag wenigstens in der Amtssprache des Standortes der Baute zu veröffentlichen, bei allen
-übrigen Lieferungen und Dienstleistungen in wenigstens zwei Amtssprachen.
 10
 
 8
 
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 Öffentliches Beschaffungswesen. BG
 
 172.056.1
 
+3 Bei Bauaufträgen und damit verbundenen Lieferungen sowie Dienstleistungen im
+
+Zusammenhang mit Bauvorhaben sind die Ausschreibung und der Zuschlag wenigstens in der Amtssprache des Standortes der Baute zu veröffentlichen, bei allen
+übrigen Lieferungen und Dienstleistungen in wenigstens zwei Amtssprachen.
 4 Wird ein geplanter Auftrag nicht in französischer Sprache ausgeschrieben, so muss
 
 der Ausschreibung zusätzlich eine Zusammenfassung in französischer, englischer
@@ -640,6 +640,18 @@ Als durch Beschwerde selbständig anfechtbare Verfügungen gelten:
 12
 13
 
+SR 172.021
+Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+
+9
+
+172.056.1
+
+Weisungen an die Verwaltung
+
 a.
 
 Zuschlag oder Abbruch des Vergabeverfahrens;
@@ -652,18 +664,6 @@ c.
 
 der Entscheid über die Auswahl der Teilnehmer und Teilnehmerinnen im
 selektiven Verfahren;
-
-SR 172.021
-Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-
-9
-
-172.056.1
-
-Weisungen an die Verwaltung
 
 d.
 
@@ -714,14 +714,6 @@ deren Rechtswidrigkeit im Verfahren nach Artikel 32 Absatz 2 oder Artikel 33 fes
 oder der Anbieterin im Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren erwachsen sind.
 3 Im Übrigen ist das Verantwortlichkeitsgesetz vom 14. März 195816 anwendbar.
 
-Art. 35
-
-Schadenersatzbegehren und Frist
-
-1 Der Anbieter oder die Anbieterin reicht das Schadenersatzbegehren bei der Auf-
-
-traggeberin ein. Der Bundesrat bezeichnet die für den Entscheid zuständige Stelle.
-
 14
 15
 16
@@ -729,15 +721,22 @@ traggeberin ein. Der Bundesrat bezeichnet die für den Entscheid zuständige Ste
 10
 
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 SR 170.32
 
 Öffentliches Beschaffungswesen. BG
 
+Art. 35
+
 172.056.1
 
+Schadenersatzbegehren und Frist
+
+1 Der Anbieter oder die Anbieterin reicht das Schadenersatzbegehren bei der Auf-
+
+traggeberin ein. Der Bundesrat bezeichnet die für den Entscheid zuständige Stelle.
 2 Gegen
 
 deren Verfügung ist die Beschwerde an das Bundesverwaltungsgericht
@@ -752,9 +751,7 @@ Art. 36
 
 Änderung bisherigen Rechts
 
-Das Bundesrechtspflegegesetz vom 16. Dezember 194318 wird wie folgt geändert:
-Art. 100 Bst. x
-…
+…18
 Art. 37
 
 Übergangsbestimmungen
@@ -774,26 +771,12 @@ Datum des Inkrafttretens: 1. Januar 199619
 
 17
 18
-
 19
 
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
-767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
-1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
-Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
-Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
-1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
-Anhang Ziff. 4, 1996 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155
-Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2,
-1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I
-1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029
-Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1,
-2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
-2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7.
-AS 2006 1205 Art. 131 Abs. 1]
-BRB vom 11. Dez. 1995 (AS 1996 517)
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+Die Änderung kann unter AS 1996 508 konsultiert werden.
+BRB vom 11. Dez. 1995
 
 11
 
