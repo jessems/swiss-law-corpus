@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "it"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/49892/it"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/49895/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ a) per promozioni interne o candidature interne idonee;
 1) CSC 110.100
 2) CSC 170.400
 
-1.1.2010
+1.7.2010
 
 1
 
@@ -132,7 +132,7 @@ Se viene concordato uno scioglimento immediato del rapporto di lavoro
 senza motivo per una disdetta immediata, ai sensi di una transazione può
 essere stabilita un'indennità di uscita. Quest'ultima non può di regola
 
-1.1.2010
+1.7.2010
 
 Ordinanza sul personale
 
@@ -187,7 +187,7 @@ Governo ai dipartimenti e ai servizi, CSC 170.340; entrata in vigore il
 5) Testo giusta art. 1 n. 1 dell'ordinanza sulla delega di competenze del Governo ai
 dipartimenti e ai servizi, CSC 170.340; entrato in vigore il 1° gennaio 2009
 6) CSC 170.400
-1.1.2010
+1.7.2010
 
 3
 
@@ -254,7 +254,7 @@ mensile viene versato pro rata fino a prima del prossimo giorno di lavoro
 possibile.
 3
 Quale importo giornaliero viene considerata la trentesima parte dello stipendio mensile.
-1.1.2010
+1.7.2010
 
 Ordinanza sul personale
 
@@ -266,18 +266,26 @@ a) per ogni giorno di lavoro la 21a parte dello stipendio mensile;
 b) per ogni ora di lavoro la 8,4a parte della paga giornaliera.
 4
 
-Art. 12
-Per la valutazione del posto ai sensi dell'articolo 21 capoverso 2 LCPers 1) Valutazione del
-posto di lavoro
-rientrano:
-a) tra i requisiti di base le conoscenze in base alla formazione e le nozioni complementari, nonché l'esperienza generale;
-b) tra i requisiti intellettuali le capacità intellettuali e di espressione;
-c) tra i requisiti caratteriali il senso di responsabilità, l'indipendenza, la
-capacità dirigenziale e di lavorare in gruppo, nonché la capacità di
-immedesimazione;
-d) tra i requisiti fisici la capacità di lavoro e l'abilità;
-e) tra il carico di lavoro la sollecitazione intellettuale, psichica e fisica;
-f) tra le condizioni di lavoro gli influssi ambientali.
+Art. 12 1)
+Per la valutazione del posto ai sensi dell'articolo 21 capoverso 2 Attribuzione
+oggettiva alle
+LCPers 2) vengono considerati:
+classi di funzione
+a) i requisiti specialistici;
+b) i requisiti comunicativi;
+c) i requisiti dirigenziali;
+d) il grado di difficoltà dei compiti;
+e) l'entità della responsabilità;
+f) il margine di manovra;
+g) le sollecitazioni psichiche;
+h) gli influssi ambientali.
+2
+Dalla valutazione delle singole funzioni secondo i criteri di cui al capoverso 1 risulta un valore determinato su base analitica e sistematica che
+determina l'attribuzione oggettiva dei posti alle classi di funzione.
+3
+Per l'attribuzione alle classi di funzione è competente l'autorità di assunzione d'intesa con l'Ufficio del personale.
+1
+
 Art. 13
 1
 Le domande di verifica dell'attribuzione di posti ad altre classi di stipen- Attribuzioni a
@@ -289,7 +297,8 @@ fine di aprile, indicandone i motivi e allegando il nuovo mansionario.
 dello stipendio
 2
 Dopo aver sentito l'UPO, l'autorità di assunzione ai sensi dell'articolo 63
-LCPers 2) decide in merito ad attribuzioni a classi di stipendio superiori e
+3) decide in merito ad attribuzioni a classi di stipendio superiori e
+LCPers
 inferiori.
 3
 La nuova attribuzione vale di regola a partire dall'inizio dell'anno civile
@@ -300,24 +309,37 @@ influenza da parte del collaboratore, l'importo dello stipendio precedente è
 di regola garantito per almeno cinque anni. Se la nuova attribuzione è
 meno di due classi inferiore, l'importo dello stipendio precedente viene
 garantito a tempo indeterminato.
-5
-Nei casi menzionati al capoverso 4 le indennità di rincaro e gli aumenti
-dello stipendio reale non vengono versati fino al momento in cui lo stipendio raggiunge l'importo garantito in base alla nuova attribuzione.
-Art. 14
-1
-Se l'attribuzione dei compiti deroga ai requisiti giusta la valutazione del Modello di
-posto di lavoro, dopo aver sentito l'UPO il servizio può classificare un valutazione
-soggettiva
-1) CSC 170.400
-2) CSC 170.400
 
-1.1.2010
+1) Testo giusta DG del 22 giugno 2010; entrato in vigore il 1° luglio 2010
+2) CSC 170.400
+3) CSC 170.400
+
+1.7.2010
 
 5
 
 170.410
 
 Ordinanza sul personale
+Nei casi menzionati al capoverso 4 le indennità di rincaro e gli aumenti
+dello stipendio reale non vengono versati fino al momento in cui lo stipendio raggiunge l'importo garantito in base alla nuova attribuzione.
+6 1)
+Se la garanzia dei compiti aziendali richiede una supplenza regolare e
+prolungata del superiore diretto con pieno potere decisionale, dopo aver
+sentito l'Ufficio del personale, l'autorità di assunzione può per questa ragione concedere una classe di stipendio.
+5
+
+Modello di
+valutazione
+soggettiva
+
+Stipendio minimo
+
+Stipendio iniziale
+
+Art. 14
+Se l'attribuzione dei compiti deroga ai requisiti giusta la valutazione del
+posto di lavoro, dopo aver sentito l'UPO il servizio può classificare un
 collaboratore secondo il modello di valutazione soggettiva al di sopra o al
 di sotto della classe di funzione. L'attribuzione ad un classe superiore non
 può superare una classe di stipendio.
@@ -331,14 +353,7 @@ possono essere prese in considerazione per la compensazione.
 3
 Il Dipartimento decide una perequazione dei costi tra i servizi dopo aver
 sentito l'UPO.
-
-Stipendio minimo
-
-Stipendio iniziale
-
-Retribuzione
-degli apprendisti
-e dei praticanti
+1
 
 Art. 15
 Lo stipendio minimo in caso di impiego a tempo pieno ammonta a 3 000
@@ -351,31 +366,36 @@ Per la determinazione dello stipendio dei nuovi collaboratori vengono
 considerate la formazione, le esperienze professionali e di vita, nonché le
 conoscenze e le competenze particolari nell'educazione, nell'assistenza e
 nell'organizzazione. Il confronto interno, la pratica nel settore e le condizioni sul mercato di lavoro sono criteri supplementari.
-2 1)
+2 2)
 La durata di attività precedenti dopo la formazione necessaria per il
 posto viene di regola computata:
 a) fino al 15 percento del minimo della classe di stipendio con un'esperienza professionale fino a 10 anni;
-b) fino al 30 percento del minimo della classe di stipendio con un'esperienza professionale tra 11 e 20 anni;
-c) fino al 38 percento del minimo della classe di stipendio con un'esperienza professionale superiore a 20 anni.
-Art. 17
-1
-L'UPO fissa gli stipendi degli apprendisti e dei praticanti.
-2
-Dopo aver sentito l'UPO il Dipartimento stabilisce la retribuzione degli
-aspiranti di polizia durante la formazione.
 
-1) L'art. 16 cpv. 2 entra in vigore il 1° gennaio 2008; vedi art. 70 cpv. 2
+1) Introduzione giusta DG del 22 giugno 2010; entrata in vigore il 1° luglio 2010
+2) L'art. 16 cpv. 2 entra in vigore il 1° gennaio 2008; vedi art. 70 cpv. 2
 
 6
 
-1.1.2010
+1.7.2010
 
 Ordinanza sul personale
+b)
+c)
 
 170.410
 
-Art. 18
+fino al 30 percento del minimo della classe di stipendio con un'esperienza professionale tra 11 e 20 anni;
+fino al 38 percento del minimo della classe di stipendio con un'esperienza professionale superiore a 20 anni.
+
+Art. 17
 1
+Retribuzione
+L'UPO fissa gli stipendi degli apprendisti e dei praticanti.
+degli apprendisti
+2
+Dopo aver sentito l'UPO il Dipartimento stabilisce la retribuzione degli e dei praticanti
+aspiranti di polizia durante la formazione.
+Art. 18
 Se il rapporto di lavoro non dura tutto l'anno, la tredicesima mensilità Tredicesima
 viene versata pro rata. In caso di decesso la tredicesima mensilità viene mensilità
 calcolata fino al mese incluso in cui è avvenuto il decesso.
@@ -385,6 +405,8 @@ sospendere il pagamento della 13a mensilità. Le domande per la preparazione del
 3
 Agli apprendisti e ai praticanti la tredicesima viene versata alle stesse
 condizioni valide per gli altri collaboratori.
+1
+
 Art. 19
 1
 L'indennità di funzione ai sensi dell'articolo 26 capoverso 1 LCPers 2) Indennità di
@@ -402,16 +424,6 @@ a) al coniuge;
 b) al partner registrato;
 c) ai parenti in linea diretta oppure a fratelli o a sorelle regolarmente sostenuti;
 d) ai figli affiliati o ai genitori affilianti regolarmente sostenuti;
-e) ad altre persone che sulla base di disposizioni legislative o di decisioni giudiziarie sono state comprovatamente sostenute in modo
-regolare dal collaboratore deceduto.
-
-2.
-
-INDENNITÀ SOCIALI
-
-Art. 21
-Il diritto agli assegni per i figli deve essere fatto valere per iscritto presso Assegni per i figli
-l'UPO. La cessazione del diritto deve essere comunicata tempestivamente.
 
 1) Testo giusta art. 1 n. 1 dell'ordinanza sulla delega di competenze del Governo ai
 
@@ -419,11 +431,17 @@ dipartimenti e ai servizi, CSC 170.340, entrato in vigore il 1° gennaio 2009
 2) CSC 170.400
 3) CSC 180.400
 
-1.1.2010
+1.7.2010
 
 7
 
 170.410
+
+Ordinanza sul personale
+e)
+
+2.
+Assegni per i figli
 
 Indennità sociale
 speciale
@@ -438,8 +456,14 @@ personale
 
 8
 
-Ordinanza sul personale
+ad altre persone che sulla base di disposizioni legislative o di decisioni giudiziarie sono state comprovatamente sostenute in modo
+regolare dal collaboratore deceduto.
 
+INDENNITÀ SOCIALI
+
+Art. 21
+Il diritto agli assegni per i figli deve essere fatto valere per iscritto presso
+l'UPO. La cessazione del diritto deve essere comunicata tempestivamente.
 Art. 22
 1
 L'indennità sociale speciale viene versata:
@@ -469,6 +493,13 @@ Art. 24
 1
 La decisione su mutui con e senza interessi dal fondo di previdenza per il
 personale fino a 5 000 franchi spetta all'UPO, la decisione su quelli superiori a 5 000 franchi spetta al Dipartimento delle finanze e dei comuni.
+
+1.7.2010
+
+Ordinanza sul personale
+
+170.410
+
 2
 Il Dipartimento delle finanze e dei comuni stabilisce le condizioni relative agli interessi.
 3
@@ -478,13 +509,7 @@ In casi eccezionali possono essere concessi contributi a fondo perso.
 Fino a 2 000 franchi decide l'UPO, oltre 2 000 franchi il Dipartimento
 delle finanze e dei comuni.
 
-1.1.2010
-
-Ordinanza sul personale
-
 3.
-
-170.410
 
 SPESE
 
@@ -527,36 +552,36 @@ tra i pasti regolari
 Le consumazioni tra i pasti regolari possono essere messe in conto, se
 l'assenza:
 a) dura più di undici ore e viene consumato un solo pasto principale;
-b) dura sette ore e non viene consumato alcun pasto principale.
-3
-Il giorno del rientro fa stato la durata dell'assenza dopo le 07.00.
-Art. 28
-1
-Per trasferte di servizio e a chi si presenta per un posto a concorso ven- 4. Spese di
-per mezzi
-gono rimborsate le spese ferroviarie di prima classe e le spese effettive di viaggio
-di trasporto
-altri mezzi di trasporto pubblico.
-pubblico
-
-1.1.2010
+1.7.2010
 
 9
 
 170.410
 
 Ordinanza sul personale
-Gli abbonamenti ferroviari devono essere acquistati a carico del
-Cantone, se ciò risulta economico.
+b) dura sette ore e non viene consumato alcun pasto principale.
 3
-L'utilizzo degli abbonamenti generali trasferibili si conforma alle direttive dell'UPO.
-2
+Il giorno del rientro fa stato la durata dell'assenza dopo le 07.00.
+
+4. Spese di
+viaggio per mezzi
+di trasporto
+pubblico
 
 5. Uso di veicoli
 a motore privati
 per trasferte di
 servizio
 
+Art. 28
+1
+Per trasferte di servizio e a chi si presenta per un posto a concorso vengono rimborsate le spese ferroviarie di prima classe e le spese effettive di
+altri mezzi di trasporto pubblico.
+2
+Gli abbonamenti ferroviari devono essere acquistati a carico del
+Cantone, se ciò risulta economico.
+3
+L'utilizzo degli abbonamenti generali trasferibili si conforma alle direttive dell'UPO.
 Art. 29
 1
 I servizi designano i collaboratori che devono usare i propri mezzi
@@ -592,10 +617,6 @@ aerei e di taxi
 
 1
 
-8. Regolamentazioni speciali
-
-1
-
 10
 
 Art. 31
@@ -607,19 +628,21 @@ con pezze giustificative.
 3
 Le spese per il taxi vengono rimborsate qualora circostanze particolari
 richiedano l'utilizzo di questo mezzo di trasporto.
-Art. 32
-Se il luogo del vitto o dell'alloggio non possono essere scelti liberamente
-oppure se le relative indennità sono insufficienti, le spese comprovate possono:
-a) essere fatte valere fino a un importo supplementare massimo del
-20 percento degli importi stabiliti all'articolo 26;
-b) essere autorizzate interamente dal servizio.
 
-1.1.2010
+1.7.2010
 
 Ordinanza sul personale
 
 170.410
 
+Art. 32
+1
+Se il luogo del vitto o dell'alloggio non possono essere scelti liberamente 8. Regolamentaoppure se le relative indennità sono insufficienti, le spese comprovate pos- zioni speciali
+sono:
+a) essere fatte valere fino a un importo supplementare massimo del
+20 percento degli importi stabiliti all'articolo 26;
+b) essere autorizzate interamente dal servizio.
+2
 I capi servizio o i loro supplenti possono mettere in conto al Cantone le
 spese straordinarie per l'invito di interlocutori esterni per affari importanti.
 Tali conti spese devono essere documentati e presentati a parte, nonché
@@ -628,8 +651,6 @@ vistati dal Dipartimento.
 In casi particolari, dopo aver sentito l'UPO il Dipartimento può disporre
 regolamentazioni speciali. Ciò vale ad esempio per periodi di assenza prolungata dal luogo di lavoro per motivi di servizio, se dei giorni liberi cadono in un periodo di assenza oppure per spese elevate a causa di attività
 di controllo.
-2
-
 Art. 33
 Il Dipartimento decide sui necessari impianti telefonici in locali di servi- Comunicazione e
 informatica per
@@ -662,13 +683,22 @@ In casi di rigore, dopo aver sentito l'UPO il Dipartimento può accordare
 indennità più elevate.
 4
 Le spese messe in conto al Cantone devono essere documentate.
+
+1.7.2010
+
+11
+
+170.410
+
+Indennità per
+locali di servizio
+privati
+
+Ordinanza sul personale
+
 Art. 35
 1
-Se per l'adempimento di compiti di servizio vengono messi a disposi- Indennità per
-di servizio
-zione locali privati, viene indennizzata la relativa quota dell'affitto com- locali
-privati
-prese le spese accessorie.
+Se per l'adempimento di compiti di servizio vengono messi a disposizione locali privati, viene indennizzata la relativa quota dell'affitto comprese le spese accessorie.
 2
 L'indennità per locali di proprietà del collaboratore usati a scopo di
 servizio si conforma alla situazione del mercato locale.
@@ -676,13 +706,6 @@ servizio si conforma alla situazione del mercato locale.
 L'UPO fissa l'indennità su proposta del servizio.
 4
 Queste disposizioni non valgono per insegnanti di scuole cantonali.
-1.1.2010
-
-11
-
-170.410
-
-Ordinanza sul personale
 
 4.
 
@@ -694,10 +717,6 @@ protezione civile
 Indennità per
 perdita di
 guadagno
-
-Obbligo di comunicare le assenze
-per malattia,
-certificato medico
 
 12
 
@@ -736,30 +755,31 @@ Spetta ai collaboratori chiedere il rimborso dell'indennità per perdita di
 guadagno nei casi citati al capoverso 1.
 1
 
+1.7.2010
+
+Ordinanza sul personale
+
+170.410
+
 Art. 38
-Le assenze per malattia devono essere comunicate immediatamente al
-servizio. Ciò vale anche per i casi di malattia durante le vacanze, se il collaboratore vuole recuperare i giorni di vacanza interessati secondo l'articolo 47.
+1
+Le assenze per malattia devono essere comunicate immediatamente al Obbligo di comule assenze
+servizio. Ciò vale anche per i casi di malattia durante le vacanze, se il col- nicare
+per malattia,
+laboratore vuole recuperare i giorni di vacanza interessati secondo l'arti- certificato medico
+colo 47.
 2
 Le assenze per malattia che superano i cinque giorni lavorativi devono
 essere comprovate con un certificato medico. Quest'ultimo deve contenere
 il grado e la presumibile durata dell'inabilità al lavoro. In casi motivati il
 servizio può pretendere l'esibizione di un certificato medico prima che
 siano trascorsi cinque giorni lavorativi.
-1
-
-1.1.2010
-
-Ordinanza sul personale
-
-170.410
-
+3
 II certificato medico deve essere consegnato al servizio a destinazione
 dell'UPO.
 4
 Dopo aver sentito l'UPO il Dipartimento può ordinare in ogni momento
 una visita da parte del medico di fiducia.
-3
-
 Art. 39
 1
 Durante l'inabilità al lavoro in seguito a malattia viene versato l'intero Versamento dello
@@ -797,30 +817,28 @@ percepito nei dodici mesi precedenti l'inabilità al lavoro.
 volume d'impiego
 variabile
 
-Art. 42
-1
-I premi per l'assicurazione contro gli infortuni professionali sono a Premi, prestazioni
-e
-carico del Cantone. I premi per l'assicurazione contro gli infortuni non assicurative
-inabilità al lavoro
-professionali sono a carico dei collaboratori. Per gli assicurati SUVA il imputabile al
-Cantone si assume la quota del premio che supera il premio delle persone collaboratore
-con assicurazione LAINF privata 1).
-2
-Se ai collaboratori risulta un vantaggio finanziario dal versamento dello
-stipendio in seguito a malattia o infortunio e da eventuali prestazioni assicurative, lo stipendio deve essere ridotto in proporzione.
-1) L'art. 42 cpv. 1 terza frase entra in vigore il 1° gennaio 2008; vedi art. 70 cpv. 2
-
-1.1.2010
+1.7.2010
 
 13
 
 170.410
 
 Ordinanza sul personale
-Se l'infortunio è da attribuire a una colpa grave del collaboratore, il Dipartimento decide una riduzione dello stipendio su proposta dell'UPO.
 
+Art. 42
+Premi, prestazioni 1 I premi per l'assicurazione contro gli infortuni professionali sono a
+assicurative e
+inabilità al lavoro carico del Cantone. I premi per l'assicurazione contro gli infortuni non
+professionali sono a carico dei collaboratori. Per gli assicurati SUVA il
+imputabile al
+collaboratore
+Cantone si assume la quota del premio che supera il premio delle persone
+con assicurazione LAINF privata 1).
+2
+Se ai collaboratori risulta un vantaggio finanziario dal versamento dello
+stipendio in seguito a malattia o infortunio e da eventuali prestazioni assicurative, lo stipendio deve essere ridotto in proporzione.
 3
+Se l'infortunio è da attribuire a una colpa grave del collaboratore, il Dipartimento decide una riduzione dello stipendio su proposta dell'UPO.
 
 Congedo durante
 la gravidanza e
@@ -832,7 +850,7 @@ contributi
 
 Art. 43
 La collaboratrice deve comunicare tempestivamente al servizio, all'attenzione dell'UPO, il congedo di gravidanza e maternità pagato di cui intende
-far uso giusta l'articolo 38 LCPers 1), presentando un certificato medico
+far uso giusta l'articolo 38 LCPers 2), presentando un certificato medico
 attestante la presumibile data del parto.
 2
 Se il parto non coincide con la data prevista, in caso di parto anticipato il
@@ -856,6 +874,18 @@ dopo il parto per la fine del congedo maternità.
 Art. 44
 I contributi alla Cassa pensioni vengono ripartiti tra i collaboratori e il
 Cantone come segue:
+
+1) L'art. 42 cpv. 1 terza frase entra in vigore il 1° gennaio 2008; vedi art. 70 cpv. 2
+2) CSC 170.400
+
+14
+
+1.7.2010
+
+170.410
+
+Ordinanza sul personale
+
 Età LPP
 (uomo/donna)
 
@@ -932,16 +962,6 @@ percento
 
 15,00
 
-1) CSC 170.400
-
-14
-
-1.1.2010
-
-Ordinanza sul personale
-
-170.410
-
 Art. 44a 1)
 Per i capi servizio e le persone il cui stipendio assicurato secondo le Ampliamento del
 di
@@ -965,7 +985,6 @@ a) al momento dell'uscita ha compiuto il 50° anno d'età e
 b) ha lavorato almeno 20 anni presso il Cantone e
 c) non dispone di un'assicurazione pensioni o non è assicurato in modo
 sufficiente secondo il capoverso 4.
-
 1) Introduzione giusta DG dell'11 agosto 2009; posta in vigore retroattivamente al
 
 1° gennaio 2009
@@ -974,7 +993,7 @@ sufficiente secondo il capoverso 4.
 1° gennaio 2009
 3) CSC 170.400
 
-1.1.2010
+1.7.2010
 
 15
 
@@ -1404,7 +1423,7 @@ a) 20 giorni lavorativi all'8,33 percento;
 b) 25 giorni lavorativi al 10,64 percento;
 c) 30 giorni lavorativi al 13,04 percento.
 
-1.1.2010
+1.7.2010
 
 Ordinanza sul personale
 
@@ -1466,7 +1485,7 @@ Il Dipartimento decide il riporto di un numero superiore di giorni di vacanza do
 
 1) CSC 170.400
 
-1.1.2010
+1.7.2010
 
 17
 
@@ -1545,7 +1564,7 @@ lasciano il servizio dopo cinque anni di servizio.
 
 18
 
-1.1.2010
+1.7.2010
 
 Ordinanza sul personale
 
@@ -1593,7 +1612,7 @@ c) tre giorni al massimo per cambiamento di domicilio ordinato per motivi di ser
 
 1) CSC 170.400
 
-1.1.2010
+1.7.2010
 
 19
 
@@ -1647,7 +1666,7 @@ salvaguardia della salute e visite da parte del medico di fiducia.
 
 20
 
-1.1.2010
+1.7.2010
 
 Ordinanza sul personale
 
@@ -1712,7 +1731,7 @@ attività accessorie
 Governo ai dipartimenti e ai servizi, CSC 170.340, entrata in vigore il
 1° gennaio 2009
 2) CSC 170.400
-1.1.2010
+1.7.2010
 
 21
 
@@ -1761,7 +1780,7 @@ e perfezionamento professionale ed emana le necessarie direttive.
 
 22
 
-1.1.2010
+1.7.2010
 
 Ordinanza sul personale
 
@@ -1814,7 +1833,7 @@ incluse indennità di funzione, indennità sociali speciali, tredicesima men- ri
 silità e contributi a istituzioni sociali) per unità di formazione o di perfezionamento professionale superano gli 8 000 franchi, il collaboratore è tenuto a rimborsare, alle condizioni sottostanti, la parte che supera questo
 importo.
 
-1.1.2010
+1.7.2010
 
 23
 
@@ -1879,7 +1898,7 @@ Art. 69
 Per la determinazione della retribuzione individuale per il 2007 fanno
 stato le disposizioni esecutive dell'ordinanza sul rapporto di lavoro dei
 
-1.1.2010
+1.7.2010
 
 Ordinanza sul personale
 
@@ -1899,6 +1918,6 @@ L'articolo 16 capoversi 2 e 3 e l'articolo 42 capoverso 1 terza frase entrano in
 
 1) Posta in vigore per il 1° gen. 2007 con DG del 12 dic. 2006
 
-1.1.2010
+1.7.2010
 
 25
