@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1924_1924_1924"
 title: "Disposizioni d'esecuzione del 15 dicembre 1983 dell'ordinanza sulle ferrovie (DE-Oferr)"
 short: "DE-Oferr"
 lang: "it"
-version: "2006-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1924_1924_1924/20060702/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1924_1924_1924-20060702-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1924_1924_1924/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1924_1924_1924-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,18 +15,18 @@ dell’ordinanza sulle ferrovie
 
 742.141.11
 
-6a revisione1
-(DE-Oferr)
-del 22 maggio 2006 (Stato 20 giugno 2006)
+(DE-Oferr)1
+del 15 dicembre 1983 (Stato 1° luglio 2010)
 
-RU 2006 2357
+RU 1983 1924
 1
-La sesta revisione delle disposizioni d’esecuzione dell’ordinanza del 23 nov. 1983 sulle
-ferrovie (RS 742.141.1), emanata dal DATEC e in vigore dal 2 lug. 2006 non é pubblicata
-nella RU né nella RS. Ne può essere richiesta copia (in lingua tedesca o francese) Ufficio
-federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali,
-3003 Berna. Le DE-Oferr sono anche disponibile sul sito internet
-http://www.bav.admin.ch del Ufficio federale dei trasporti (UFT).
+Le disposizioni d’esecuzione dell’O del 23 nov. 1983 sulle ferrovie (RS 742.141.1),
+comprese le revisioni parziali emanate dal DATEC (vedi RU 1994 318, 1997 1638, 2001
+1975, 2002 3890, 2003 4037, 2004 4633, 2006 2357, 2010 1271), non sono pubblicate né
+nella RU né nella RS. I fogli modificati recano l’annotazione «Ausgabe: 01.07.2010» o
+«Édition: 01.07.2010». Ne può essere richiesta copia (in lingua tedesca o francese)
+all’UFCL, Distribuzione pubblicazioni, 3003 Berna. Le DE-Oferr sono disponibili anche
+sul sito Internet http://www.bav.admin.ch dell’Ufficio federale dei trasporti (UFT).
 
 1
 

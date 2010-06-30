@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1924_1924_1924"
 title: "Ausführungsbestimmungen vom 15. Dezember 1983 zur Eisenbahnverordnung (AB-EBV)"
 short: "AB-EBV"
 lang: "de"
-version: "2006-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1924_1924_1924/20060702/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1924_1924_1924-20060702-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1924_1924_1924/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1924_1924_1924-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,18 +15,18 @@ zur Eisenbahnverordnung
 
 742.141.11
 
-6. Revision1
-(AB-EBV)
-vom 22 Mai 2006 (Stand am 20. Juni 2006)
+(AB-EBV)1
+vom 15. Dezember 1983 (Stand am 1. Juli 2010)
 
-AS 2006 2357
+AS 1983 1924
 1
-Die vom UVEK erlassene und auf den 2. Juli 2006 in Kraft gesetzte sechste Revision der
-Ausführungsbestimmungen zur Eisenbahnverordnung vom 23. Nov. 1983 (SR 742.141.1)
-wird weder in der AS noch in der SR veröffentlicht. Separatabzüge sind beim Bundesamt
-für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern erhältlich. Die
-Texte sind auch auf der Internetseite http://www.bav.admin.ch des Bundesamts für
-Verkehr (BAV) verfügbar.
+Die Ausführungsbestimmungen zur Eisenbahnverordnung vom 23. Nov. 1983
+(SR 742.141.1), einschliesslich der vom UVEK erlassenen Teilrevisionen (siehe:
+AS 1983 1924, 1994 318, 1997 1638, 2001 1975, 2002 3890, 2003 4037, 2004 4633,
+2006 2357, 2010 1271) werden weder in der AS noch in der SR veröffentlicht. Die zuletzt
+geänderten Blätter der Ausführungsbestimmungen enthalten den Vermerk «Ausgabe:
+01.07.2010». Separatabzüge sind beim Bundesamt für Bauten und Logistik (BBL), Vertrieb Publikationen, 3003 Bern erhältlich. Die Texte sind auch auf der Internetseite
+http://www.bav.admin.ch des Bundesamts für Verkehr (BAV) verfügbar.
 
 1
 
