@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.61"
 title: "Convention collective de travail du secteur des parcs et jardins, des pépinières et de l'arboriculture du canton de Genève"
 lang: "fr"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/179173/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/179174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31775"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ Chapitre 1
 Conditions de travail
 
 Art. 1 – Durée du travail
-–Janvier et février
+– Janvier et février
 
 37 heures ½ par semaine
 
@@ -121,149 +121,124 @@ Lorsqu’une entreprise n’a pas la possibilité d’occuper des travailleurs p
 Commission professionnelle paritaire, de lui trouver un autre emploi. Si tel est le cas et si le cas de maladie en cours ou de l’accident est couvert par l’assurance, la protection contre
 le licenciement prévue à l’alinéa ci-dessus devient caduque.
 
-Chapitre 3
-
-Salaires et indemnités
-
-Art. 8 (2) – Salaires (tarifs minima)
-Les salaires réels de toutes les catégories professionnelles sont augmentés de 2% dès le 1 er janvier 2009.
-Lesdits salaires sont arrondis aux 5 centimes supérieurs concernant les salaires horaires, et aux 5 francs supérieurs concernant les salaires mensuels. (3)
-
-a)
+Chapitre 3 Salaires et indemnités
+Art. 8 (4) – Salaires (tarifs minima)
+Les salaires minimaux sont fixés comme suit dès le 1 er juillet 2010 :
+Salaires horaires Salaires mensuels
+a) Chef d’équipe :
 
 b)
 
 c)
 
-d)
-
-Salaires horaires
-
-Salaires mensuels
-
-2009
-
-2009
-
 1re année de pratique
 
-27,80 F
+28,08 F
 
-5 120 F
+5 171 F
 
 2e année de pratique
 
-28,40 F
+28,68 F
 
-5 230 F
+5 282 F
 
 3e année de pratique
 
-28,75 F
+29,04 F
 
-5 300 F
+5 353 F
 
+Jardinier avec CFC ou diplôme équivalent :
 1re année de pratique après l’apprentissage
 
-24,50 F
+24,75 F
 
-4 510 F
+4 555 F
 
 2e année de pratique après l’apprentissage
 
-25,75 F
+26,01 F
 
-4 745 F
+4 792 F
 
 3e année de pratique après l’apprentissage
 
-26,75 F
+27,02 F
 
-4 930 F
+4 979 F
 
 4e année de pratique après l’apprentissage
 
-27,00 F
+27,27 F
 
-4 970 F
+5 020 F
 
+Aide-jardinier :
 1re année de pratique
 
-23,40 F
+23,63 F
 
-4 310 F
+4 353 F
 
 dès le 4 e mois
 
-23,65 F
+23,89 F
 
-4 350 F
+4 394 F
 
 2e année de pratique
 
-23,85 F
+24,09 F
 
-4 390 F
+4 434 F
 
 3e année de pratique
 
-24,10 F
+24,34 F
 
-4 440 F
+4 484 F
 
 4e année de pratique
 
-24,85 F
+25,10 F
 
-4 570 F
+4 616 F
 
-Chef d’équipe :
+d) Nouvelles catégories professionnelles pour autant qu’il s’agisse de l’activité prépondérante :
 
-Jardinier avec CFC ou diplôme équivalent :
-
-Aide-jardinier :
-
-Nouvelles catégories professionnelles pour autant qu’il s’agisse de l’activité
-prépondérante :
-Salaires horaires
-
-Salaires mensuels
-
-2009
-
-2009
+e)
 
 Chauffeur poids lourd
 
-29,00 F
+29,29 F
 
-5 340 F
+5 393 F
 
 Machiniste avec permis petites machines
 
-28,30 F
+28,58 F
 
-5 210 F
+5 262 F
 
 Paysagiste avec CFC de maçon
 
-30,10 F
+30,40 F
 
-5 540 F
+5 595 F
 
-e) Apprentis Salaires mensuels
-2009
+Apprentis
 1re année
 
-1 260 F
+1 273 F
 
 2e année
 
-1 585 F
+1 601 F
 
 3e année
 
-1 930 F
+1 949 F
 
 Art. 9 – Paie
 L’entreprise, qui décompte les salaires mensuellement, doit sur demande verser aux travailleurs un acompte au milieu du mois, s’élevant au maximum à 80 % du salaire, pour les
@@ -281,7 +256,6 @@ b) pour les travaux du dimanche et des jours fériés
 
 Le nombre d’heures supplémentaires doit figurer sur les bulletins de salaire.
 Art. 11 – Allocation de fin d’année
-
 1. En fin d’année, ou au départ du travailleur, les entreprises verseront à tous les travailleurs rémunérés à l’heure un montant correspondant à 8,33% du salaire brut total réalisé au
 cours de l’année.
 2. Les travailleurs rémunérés au mois recevront un montant correspondant au salaire brut mensuel moyen réalisé au cours de l’année.
@@ -305,6 +279,7 @@ Art. 12 – Travaux spéciaux
 
 2. Pour la pose d’émulsion à chaud ou à froid, l’employeur fournit l’équipement adéquat.
 Art. 13 – Indemnités de repas, transport et subsistance
+
 1. Dans la zone urbaine, (zones 11-12 des TPG, selon le plan ci-joint), l’employé mangeant sur le chantier ou à l’établissement, ou dans les environs immédiats, reçoit une indemnité
 de repas de 11 F par jour.
 2. Au-delà de cette zone, le travailleur reçoit une indemnité globale de déplacement et de repas de 21 F (10,50 F par demi-journée).
@@ -424,6 +399,7 @@ salaire pendant une durée d’au moins 730 jours pendant une période de 900 jo
 19.2 – Indemnité journalière
 L’indemnité journalière est garantie dès le 2 e jour de l’incapacité de travail sur la base du salaire effectivement perdu, soit 80%. Le 1 er jour de maladie est à la charge du travailleur.
 19.3 – Prime
+
 La prime est fixée en pourcentage du salaire brut. Elle est supportée à raison des deux tiers par l’employeur et le tiers restant est retenu aux travailleurs.
 19.4 – Droit au salaire
 Sous réserve des cas de travailleurs non assurables , moyennant le versement de la prime, l’employeur est libéré de toute obligation, conformément à l’article 324a CO.
@@ -444,6 +420,10 @@ Le travailleur doit annoncer immédiatement tout accident au chef de l’entrepr
 Le travailleur, victime d’un accident, est tenu de demander ou d’accepter tout de suite les premiers soins nécessaires.
 Art. 21 – AVS / AI / AC / APG
 Les travailleurs sont assujettis à l’assurance-vieillesse et survivants, à l’assurance-invalidité et à l’assurance-chômage, conformément aux dispositions légales en vigueur.
+Art. 21 bis(4) – Retraite anticipée
+Les parties ont adhéré à la retraite anticipée du second œuvre (RESOR) qui fait l’objet de la convention collective pour la retraite anticipée dans le second œuvre romand (CCRA),
+laquelle fait partie intégrante de la présente convention.
+La retraite anticipée RESOR entrera en vigueur dès la déclaration de force obligatoire de la CCRA au secteur du paysagisme et de la pépinière, mais au plus tôt au 1 er juillet 2010.
 Art. 22 – Caisse de prévoyance
 Les employeurs et travailleurs sont soumis à la loi professionnelle LPP conformément aux dispositions légales en vigueur.
 Art. 23 – Prévention des accidents
@@ -486,7 +466,6 @@ professionnel, il est institué une contribution professionnelle dont le montant
 – pour le travailleur : 0,7% du salaire brut, selon décompte AVS, retenu à chaque paie par l’employeur;
 – pour les travailleurs liés à la présente convention, une contribution supplémentaire de 0,3% est prélevée au titre de la formation et du perfectionnement professionnels;
 – pour l’employeur : 0,5% du salaire brut de l’ensemble des travailleurs, selon décompte AVS.
-
 Cette contribution est ensuite versée par l’employeur au fonds paritaire géré par la Commission paritaire professionnelle, conformément à un règlement ad hoc signé par les parties
 contractantes.
 Les caisses de compensation professionnelles garantissent la répartition trimestrielle des fonds recueillis, entre la Commission paritaire professionnelle et chaque syndicat reconnu,
@@ -497,21 +476,20 @@ Chapitre 7
 
 Obligations des employeurs et des travailleurs
 
-Art. 27 – Travail au noir
-27.1 – Principe
-Les employeurs et les travailleurss’engagent, sur la base de la convention collective de travail ,à renoncer à faire exécuter ou à exécuter un quelconque travail pour un tiers, rémunéré
-ou non, en dehors des heures de travail ou pendant les vacances, ainsi que tout travail non déclaré aux assurances sociales.
+Art. 27(4) – Travail au noir
+27.1 – Principes
+Pendant la durée du contrat, le travailleur ne doit pas accomplir un quelconque travail rémunéré ou non pour un tiers en dehors des heures de travail, pendant les vacances, ainsi que
+tout travail non déclaré aux assurances sociales.
+L’employeur ne doit pas faire exécuter sciemment ou favoriser « le travail au noir » rémunéré ou non.
 27.2 – Résiliation du contrat
-Toute infraction à l’article 28.1, constitue un juste motif de résiliation immédiate du contrat de travail au sens de l’article 337 CO.
+
+Toute infraction à l’article 27.1 constitue un juste motif de résiliation immédiate du contrat de travail au sens de l'article 337 CO.
 27.3 – Peines conventionnelles
-En cas de violation de l’interdiction de travail au noir, les employeurs ou les travailleurs fautifs seront convoqués devant la Commission paritaire. Les sanctions sont prévues selon
-l’article 33.
+En cas d’infraction à l’interdiction de « travail au noir », de la part de l’employeur et/ou du travailleur, la Commission paritaire peut infliger une peine conventionnelle.
 27.4 – Recouvrement
-Les amendes seront versées à la Commission paritaire professionnelle.
+Les amendes sont versées à la Commission paritaire professionnelle.
 27.5 – Contrôles
-La Commission paritaire professionnelle esthabilitée à effectuer les contrôles nécessaires ou à mandater des tiers pour effectuer ces contrôles.
-27.6 – Employeurs
-Les employeurs pris en flagrant délit de travail et de rémunération au noir subiront les mêmes amendes que les travailleurs, par personne occupée.
+La Commission paritaire professionnelle est habilitée à effectuer les contrôles nécessaires ou à mandater des tiers pour effectuer ces contrôles.
 Art. 28 – Interdiction de concurrence
 Les travailleurs s’engagent à ne pas faire de concurrence par du travail au noir à leurs employeurs.
 Art. 29 – Représentation des travailleurs
@@ -586,10 +564,12 @@ vigueur
 23.04.2008
 25.02.2009
 29.04.2009
+21.04.2010
 
 01.06.2008
 01.05.2009
 01.06.2009
+01.07.2010
 
 a. ad 1, 16 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -597,3 +577,4 @@ Modifications :
 1. n.t. : 8
 2. n.t. : 8
 3. n. : avenant au chap. 3
+4. n. : 21 bis; n.t. : 8, 27
