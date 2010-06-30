@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/565"
 title: "Loi fédérale du 8 octobre 1999 sur les produits de construction (LPCo)"
 short: "LPCo"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/565/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-565-20080801-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/565/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-565-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les produits de construction
 933.0
 
 (LPCo)
-du 8 octobre 1999 (Etat le 1er août 2008)
+du 8 octobre 1999 (Etat le 1er juillet 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 94, al. 2, 95, 97 et 101, de la Constitution1,
@@ -32,18 +32,9 @@ Art. 1
 Objet et champ d’application
 
 1 La présente loi règle la mise sur le marché des produits de construction.
-2 Elle ne s’applique pas:
+2 Elle ne s’applique pas aux produits dont la mise sur le marché ou l’utilisation est
 
-a.
-
-aux produits de construction qui tombent sous le coup de la loi fédérale du
-19 mars 1976 sur la sécurité d’installations et d’appareils techniques3;
-
-b.
-
-aux produits dont la mise sur le marché ou l’utilisation est réglée de manière
-exhaustive par d’autres dispositions fédérales.
-
+réglée de manière exhaustive par d’autres dispositions fédérales.3
 Art. 2
 
 Définitions
@@ -51,8 +42,7 @@ Définitions
 Dans la présente loi, on entend par:
 a.
 
-produit de construction: un produit fabriqué en vue d’être incorporé de
-façon durable dans des constructions, qu’il s’agisse de bâtiments ou
+produit de construction: un produit fabriqué en vue d’être incorporé de façon durable dans des constructions, qu’il s’agisse de bâtiments ou
 d’ouvrages de génie civil;
 
 b.
@@ -63,20 +53,6 @@ c.
 
 mise sur le marché: le transfert ou la remise d’un produit, à titre onéreux ou
 non.
-
-RO 2000 3104
-1
-RS 101
-2
-FF 1998 4757
-3
-RS 819.1
-
-1
-
-933.0
-
-Industrie de la construction
 
 Section 2
 
@@ -90,6 +66,21 @@ Principes
 
 conditions prévues par les autres dispositions fédérales et s’ils sont adaptés à l’usage
 prévu.
+RO 2000 3104
+1
+RS 101
+2
+FF 1998 4757
+3
+Nouvelle teneur selon l'art. 20 al. 2 ch. 3 de la loi du 12 juin 2009 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2573; FF 2008 6771).
+
+1
+
+933.0
+
+Industrie de la construction
+
 2 Les produits de construction sont adaptés à l’usage prévu lorsque les ouvrages
 
 auxquels ils sont destinés répondent, lorsque les produits sont utilisés de manière
@@ -151,14 +142,7 @@ plan international n’est applicable ou en cours d’élaboration.
 4 Le titre et la source des normes techniques désignées sont publiés dans la Feuille
 
 fédérale.
-
-2
-
-Produits de construction
-
 Art. 5
-
-933.0
 
 Agrément technique
 
@@ -169,11 +153,17 @@ lesquels ce produit est incorporé.
 2 Un organisme d’agrément (art. 9) peut délivrer un agrément technique pour un
 
 produit de construction lorsque:
+
+2
+
+Produits de construction
+
+933.0
+
 a.
 
-pour un produit, il n’existe ni norme technique ni mandat d’élaborer une
-telle norme et que l’office fédéral compétent a constaté qu’il n’est pas, ou
-pas encore, possible d’en élaborer une;
+pour un produit, il n’existe ni norme technique ni mandat d’élaborer une telle norme et que l’office fédéral compétent a constaté qu’il n’est pas, ou pas
+encore, possible d’en élaborer une;
 
 b.
 
@@ -217,6 +207,15 @@ conformément à l’art. 8.
 4 La preuve de la conformité n’est pas nécessaire pour les produits visés à l’art. 3,
 
 al. 5.
+Art. 7
+
+Cas spéciaux
+
+1 Si un produit de construction déroge de manière significative à une spécification
+
+technique prévoyant à la fois une déclaration de conformité établie sur la base d’un
+contrôle de la production opéré par le fabricant et un premier examen du produit
+opéré soit par le fabricant soit par un laboratoire reconnu, la déclaration de conformité doit en tout état de cause être établie sur la base d’un premier examen du produit effectué par un laboratoire accrédité ou reconnu selon l’art. 8.
 
 4
 
@@ -228,15 +227,6 @@ RS 946.51
 
 Industrie de la construction
 
-Art. 7
-
-Cas spéciaux
-
-1 Si un produit de construction déroge de manière significative à une spécification
-
-technique prévoyant à la fois une déclaration de conformité établie sur la base d’un
-contrôle de la production opéré par le fabricant et un premier examen du produit
-opéré soit par le fabricant soit par un laboratoire reconnu, la déclaration de conformité doit en tout état de cause être établie sur la base d’un premier examen du produit effectué par un laboratoire accrédité ou reconnu selon l’art. 8.
 2 Les produits de construction qui jouent un rôle mineur en matière de santé et de
 
 sécurité peuvent être mis sur le marché lorsque le fabricant fournit une déclaration
@@ -285,6 +275,8 @@ Organismes d’agrément
 
 ques. Il délègue en outre cette compétence à des organismes privés appropriés,
 notamment pour certains domaines spécialisés.
+2 Les organismes d’agrément doivent être accrédités en Suisse.
+3 Le Conseil fédéral peut fixer d’autres exigences.
 
 5
 
@@ -294,12 +286,9 @@ RS 946.51
 
 Produits de construction
 
-933.0
-
-2 Les organismes d’agrément doivent être accrédités en Suisse.
-3 Le Conseil fédéral peut fixer d’autres exigences.
-
 Section 4
+
+933.0
 
 Commission des produits de construction
 
@@ -313,23 +302,22 @@ loi et exécute les tâches qui lui sont confiées par le Conseil fédéral.
 
 Section 5
 
-Contrôle ultérieur (surveillance du marché)
+Surveillance du marché6
 
-Art. 11
+Art. 117
 
 Organes de contrôle
 
-Le Conseil fédéral désigne les organes de contrôle. Il peut confier des tâches de
-contrôle aux cantons ainsi qu’à des organisations professionnelles de droit public ou
-de droit privé.
+Le Conseil fédéral désigne les organes de contrôle responsables de la surveillance du
+marché. Il peut confier des tâches de contrôle aux cantons ainsi qu’à des organisations professionnelles de droit public ou de droit privé.
 Art. 12
 
 Obligation de fournir des renseignements et de garder le secret
 
 1 Les responsables de la fabrication et de la mise sur le marché de produits de cons-
 
-truction ne doivent pas entraver les contrôles ultérieurs effectués par les organes de
-contrôles et sont tenus de leur fournir gratuitement les renseignements nécessaires.
+truction ne doivent pas entraver la surveillance du marché assurée par les organes de
+contrôle et sont tenus de leur fournir gratuitement les renseignements nécessaires.8
 2 Les organes de contrôle sont tenus de garder le secret à moins qu’ils ne constatent
 
 des faits qui mettent en danger la sécurité des ouvrages de construction.
@@ -340,13 +328,22 @@ Protection des données
 1 Les organes de contrôle sont habilités à traiter des données personnelles, y compris
 
 les données relatives aux poursuites et aux sanctions administratives et pénales au
-sens de l’art. 18 de la loi fédérale du 19 juin 1992 sur la protection des données6.
+sens de l’art. 18 de la loi fédérale du 19 juin 1992 sur la protection des données9.
 2 Ils sont habilités à stocker ces données sur support informatique et à se les com-
 
 muniquer lorsque cela est nécessaire pour uniformiser l’exécution de la présente loi.
 
 6
+7
+8
+9
 
+Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
 RS 235.1
 
 5
@@ -376,7 +373,7 @@ Voies de droit
 1 La procédure est régie par les dispositions générales de la procédure administrative
 
 fédérale.
-2 ...7
+2 ...10
 
 Art. 16
 
@@ -404,8 +401,8 @@ viole l’obligation de garder le secret.
 2 L’auteur qui agit par négligence est passible de l’amende.
 3 La poursuite pénale incombe aux cantons. Les art. 6 et 7 de la loi fédérale du
 
-22 mars 1974 sur le droit pénal administratif8 sont applicables.
-4 Par ailleurs, les art. 23 à 29 LETC9 sont applicables.
+22 mars 1974 sur le droit pénal administratif11 sont applicables.
+4 Par ailleurs, les art. 23 à 29 LETC12 sont applicables.
 
 Section 7
 
@@ -417,14 +414,14 @@ Dispositions d’exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution.
 
-7
-8
-9
+10
+11
+12
 
 6
 
 Abrogé par le ch. II 52 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 RS 313.0
 RS 946.51
 
@@ -439,11 +436,11 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200110
+Date de l’entrée en vigueur: 1er janvier 200113
 
-10
+13
 
-ACF du 27 nov. 2000 (RO 2000 3110)
+ACF du 27 nov. 2000
 
 7
 

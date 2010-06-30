@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/565"
 title: "Bundesgesetz vom 8. Oktober 1999 über Bauprodukte (Bauproduktegesetz, BauPG)"
 short: "BauPG"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/565/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-565-20080801-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/565/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-565-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 933.0
 
 (Bauproduktegesetz, BauPG)
-vom 8. Oktober 1999 (Stand am 1. August 2008)
+vom 8. Oktober 1999 (Stand am 1. Juli 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 94 Absatz 2, 95, 97 und 101 der Bundesverfassung1,
@@ -29,18 +29,9 @@ Art. 1
 Gegenstand und Geltungsbereich
 
 1 Dieses Gesetz regelt das Inverkehrbringen von Bauprodukten.
-2 Es gilt nicht, soweit:
+2 Es gilt nicht, soweit andere Bundeserlasse das Inverkehrbringen oder die Verwen-
 
-a.
-
-ein Bauprodukt unter den Geltungsbereich des Bundesgesetzes vom
-19. März 19763 über die Sicherheit von technischen Einrichtungen und
-Geräten fällt;
-
-b.
-
-andere Bundeserlasse das Inverkehrbringen oder die Verwendung bestimmter Bauprodukte abschliessend regeln.
-
+dung bestimmter Bauprodukte abschliessend regeln.3
 Art. 2
 
 Begriffe
@@ -61,20 +52,6 @@ c.
 Inverkehrbringen: die entgeltliche oder unentgeltliche Übertragung oder
 Überlassung eines Bauproduktes.
 
-AS 2000 3104
-1
-SR 101
-2
-BBl 1998 5433
-3
-SR 819.1
-
-1
-
-933.0
-
-Baugewerbe
-
 2. Abschnitt: Voraussetzungen für das Inverkehrbringen
 Art. 3
 
@@ -83,6 +60,21 @@ Grundsätze
 1 Bauprodukte dürfen in Verkehr gebracht werden, wenn sie die Voraussetzungen
 
 nach anderen Bundeserlassen erfüllen und brauchbar sind.
+
+AS 2000 3104
+1
+SR 101
+2
+BBl 1998 5433
+3
+Fassung gemäss Art. 20 Abs. 2 Ziff. 3 des BG vom 12. Juni 2009 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2573; BBl 2008 7407).
+
+1
+
+933.0
+
+Baugewerbe
+
 2 Brauchbar sind Bauprodukte, wenn die Bauwerke, für welche sie zweckentspre-
 
 chend verwendet werden, die wesentlichen Anforderungen erfüllen hinsichtlich:
@@ -148,22 +140,22 @@ Technische Zulassung
 1 Die technische Zulassung ist die Feststellung der Brauchbarkeit des Produktes
 
 eines bestimmten Herstellers hinsichtlich der Erfüllung der wesentlichen Anforderungen an Bauwerke, für die das Produkt verwendet wird.
-2
-
-Bauproduktegesetz
-
-933.0
-
 2 Eine Zulassungsstelle nach Artikel 9 kann für ein Bauprodukt eine technische
 
 Zulassung ausstellen, wenn:
 a.
 
+2
+
 für dieses Bauprodukt eine technische Norm weder vorliegt noch in Auftrag
 gegeben worden ist und nach Feststellung des zuständigen Bundesamtes
 nicht oder noch nicht ausgearbeitet werden kann;
 
+Bauproduktegesetz
+
 b.
+
+933.0
 
 dieses Bauprodukt wesentlich von einer technischen Norm abweicht.
 
@@ -212,6 +204,12 @@ Sonderfälle
 
 Konformitätsnachweis auf Grund einer werkeigenen Produktionskontrolle des Herstellers und einer Erstprüfung des Bauprodukts entweder durch den Hersteller oder
 durch eine anerkannte Prüfstelle vorsieht, so muss der Nachweis in jedem Fall auf
+Grund einer Erstprüfung durch eine nach Artikel 8 akkreditierte oder anerkannte
+Prüfstelle erbracht werden.
+2 Bauprodukte, die in Bezug auf Gesundheit und Sicherheit eine untergeordnete Rolle
+
+spielen, können in Verkehr gebracht werden, sofern eine Erklärung des Herstellers
+über die Konformität mit den anerkannten Regeln der Technik vorliegt und die Voraussetzungen anderer Bundeserlasse erfüllt sind. Das zuständige Bundesamt bezeich-
 
 4
 
@@ -223,17 +221,13 @@ SR 946.51
 
 Baugewerbe
 
-Grund einer Erstprüfung durch eine nach Artikel 8 akkreditierte oder anerkannte
-Prüfstelle erbracht werden.
-2 Bauprodukte, die in Bezug auf Gesundheit und Sicherheit eine untergeordnete Rolle
-
-spielen, können in Verkehr gebracht werden, sofern eine Erklärung des Herstellers
-über die Konformität mit den anerkannten Regeln der Technik vorliegt und die Voraussetzungen anderer Bundeserlasse erfüllt sind. Das zuständige Bundesamt bezeichnet im Einvernehmen mit den mitbetroffenen Bundesämtern und nach Anhörung der
+net im Einvernehmen mit den mitbetroffenen Bundesämtern und nach Anhörung der
 Kommission für Bauprodukte nach Artikel 10 die entsprechenden Produkte.
 3 Bauprodukte, die nicht in Serie hergestellt werden, dürfen, sofern die technischen
 
-Spezifikationen nichts anderes bestimmen und die Voraussetzungen anderer Bundeserlasse erfüllt sind, in Verkehr gebracht werden, wenn eine Konformitätserklärung des Herstellers vorliegt, die auf einer werkeigenen Produktionskontrolle und
-einer Erstprüfung des Produkts durch den Hersteller beruht.
+Spezifikationen nichts anderes bestimmen und die Voraussetzungen anderer Bundeserlasse erfüllt sind, in Verkehr gebracht werden, wenn eine Konformitätserklärung
+des Herstellers vorliegt, die auf einer werkeigenen Produktionskontrolle und einer
+Erstprüfung des Produkts durch den Hersteller beruht.
 
 3. Abschnitt: Prüf-, Konformitätsbewertungs- und Zulassungsstellen
 Art. 8
@@ -273,6 +267,15 @@ sungen auszustellen. Er bezeichnet, insbesondere für bestimmte Fachgebiete, üb
 2 Die Zulassungsstellen müssen in der Schweiz akkreditiert sein.
 3 Der Bundesrat kann weitere Anforderungen vorschreiben.
 
+4. Abschnitt: Kommission für Bauprodukte
+Art. 10
+1 Der Bundesrat bestellt eine Kommission für Bauprodukte und legt deren Organi-
+
+sation und Aufgaben fest.
+2 Die Kommission berät die für den Vollzug dieses Gesetzes zuständigen Behörden
+
+und Organe und nimmt die übrigen ihr vom Bundesrat übertragenen Aufgaben wahr.
+
 5
 
 4
@@ -283,29 +286,20 @@ Bauproduktegesetz
 
 933.0
 
-4. Abschnitt: Kommission für Bauprodukte
-Art. 10
-1 Der Bundesrat bestellt eine Kommission für Bauprodukte und legt deren Organi-
-
-sation und Aufgaben fest.
-2 Die Kommission berät die für den Vollzug dieses Gesetzes zuständigen Behörden
-
-und Organe und nimmt die übrigen ihr vom Bundesrat übertragenen Aufgaben wahr.
-
-5. Abschnitt: Nachträgliche Kontrolle (Marktüberwachung)
-Art. 11
+5. Abschnitt: Marktüberwachung6
+Art. 117
 
 Kontrollorgane
 
-Der Bundesrat bezeichnet die Kontrollorgane. Er kann die Kantone sowie öffentlichrechtliche und privatrechtliche Fachorganisationen mit Kontrollaufgaben betrauen.
+Der Bundesrat bezeichnet die für die Marktüberwachung zuständigen Kontrollorgane. Er kann die Kantone sowie öffentlich-rechtliche und privatrechtliche Fachorganisationen mit Kontrollaufgaben betrauen.
 Art. 12
 
 Mitwirkungs- und Schweigepflicht
 
-1 Wer Bauprodukte herstellt oder in Verkehr bringt, darf die Kontrollorgane bei ihrer
+1 Wer Bauprodukte herstellt oder in Verkehr bringt, darf die Kontrollorgane bei
 
-nachträglichen Kontrolle nicht behindern und ist verpflichtet, die erforderlichen
-Auskünfte unentgeltlich zu erteilen.
+der Marktüberwachung nicht behindern und ist verpflichtet, die erforderlichen
+Auskünfte unentgeltlich zu erteilen.8
 2 Die Kontrollorgane unterstehen der Schweigepflicht, soweit sie nicht Tatsachen
 
 feststellen, welche die Sicherheit von Bauwerken gefährden.
@@ -317,7 +311,7 @@ Datenschutz
 
 Kontrollorgane sind berechtigt, Personendaten einschliesslich Daten über
 administrative und strafrechtliche Verfolgungen und Sanktionen im Sinne von
-Artikel 18 des Bundesgesetzes vom 19. Juni 19926 über den Datenschutz zu bearbeiten.
+Artikel 18 des Bundesgesetzes vom 19. Juni 19929 über den Datenschutz zu bearbeiten.
 
 2 Sie können diese Daten elektronisch aufbewahren und, soweit für den einheitlichen
 
@@ -335,7 +329,16 @@ führen.
 3 Der Bundesrat legt kostendeckende Gebühren fest.
 
 6
+7
+8
+9
 
+Fassung gemäss Anhang Ziff. 4 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2009
+(AS 2010 2617; BBl 2008 7275).
+Fassung gemäss Anhang Ziff. 4 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2009
+(AS 2010 2617; BBl 2008 7275).
+Fassung gemäss Anhang Ziff. 4 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2009
+(AS 2010 2617; BBl 2008 7275).
 SR 235.1
 
 5
@@ -350,7 +353,7 @@ Rechtspflege
 1 Das Verfahren richtet sich nach den allgemeinen Bestimmungen über die Bundes-
 
 verwaltungsrechtspflege.
-2 ...7
+2 …10
 
 Art. 16
 
@@ -378,8 +381,8 @@ die Schweigepflicht verletzt.
 2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse.
 3 Die Strafverfolgung ist Sache der Kantone. Die Artikel 6 und 7 des Verwaltungs-
 
-strafrechtsgesetzes vom 22. März 19748 sind anwendbar.
-4 Im Übrigen gelten die Artikel 23–29 THG9.
+strafrechtsgesetzes vom 22. März 197411 sind anwendbar.
+4 Im Übrigen gelten die Artikel 23–29 THG12.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 17
@@ -394,17 +397,17 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200110
+Datum des Inkrafttretens: 1. Januar 200113
 
-7
-8
-9
 10
+11
+12
+13
 
 6
 
 Aufgehoben durch Ziff. II 52 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 SR 313.0
 SR 946.51
-BRB vom 27. Nov. 2000 (AS 2000 3110)
+BRB vom 27. Nov. 2000
