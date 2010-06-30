@@ -3,16 +3,16 @@ jurisdiction: "ZH"
 number: "861.1"
 title: "Gesetz über die Feuerpolizei und das Feuerwehrwesen"
 lang: "de"
-version: "2009-06-01"
-source: "https://zh.odat.ch/cc/861.1-065.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/861.1-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22426"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gesetz über die Feuerpolizei und das Feuerwehrwesen
+Gesetz über die Feuerpolizei und das Feuerwehrwesen (FFG)[^1]
 
-(vom 24. September 1978)[^1]
+(vom 24. September 1978)[^2]
 
 # I. Feuerpolizei
 
@@ -54,11 +54,11 @@ Die Kantonale Feuerpolizei wird durch die Gebäudeversicherungsanstalt ausgeübt
 
 <sup>3</sup> Wenn in einer Gemeinde der Brandschutz nicht gewährleistet ist, trifft sie die erforderlichen Anordnungen, nötigenfalls durch Benützungsbeschränkung oder Ersatzvornahme.
 
-<sup>4</sup> Für Bauten und Anlagen mit erhöhtem Brandrisiko führt die Kantonale Feuerpolizei periodisch oder im Einzelfall Kontrollen durch und sorgt für die Behebung allfälliger Mängel.[^2]
+<sup>4</sup> Für Bauten und Anlagen mit erhöhtem Brandrisiko führt die Kantonale Feuerpolizei periodisch oder im Einzelfall Kontrollen durch und sorgt für die Behebung allfälliger Mängel.[^3]
 
 ###### § 7 b. Erteilung von baurechtlichen Bewilligungen
 
-<sup>1</sup> Der Regierungsrat bestimmt durch Verordnung[^3] die Gebäudekategorien, bei denen die Kantonale Feuerpolizei nach Vorprüfung durch die Gemeindefeuerpolizei die Brandschutzmassnahmen im Baubewilligungsverfahren festzusetzen hat und bei welchen die Kantonale Feuerpolizei Kontrollen durchführt.[^4]
+<sup>1</sup> Der Regierungsrat bestimmt durch Verordnung[^4] die Gebäudekategorien, bei denen die Kantonale Feuerpolizei nach Vorprüfung durch die Gemeindefeuerpolizei die Brandschutzmassnahmen im Baubewilligungsverfahren festzusetzen hat und bei welchen die Kantonale Feuerpolizei Kontrollen durchführt.[^5]
 
 <sup>2</sup> Diese Brandschutzmassnahmen bilden Bestandteil der Baubewilligung. Die Gemeindefeuerpolizei kontrolliert deren Einhaltung, sofern die Kantonale Feuerpolizei sich die Kontrolle nicht vorbehält.
 
@@ -74,7 +74,7 @@ Die Kantonale Feuerpolizei kann die Zulassung neuer Baustoffe, Bauelemente, Baut
 
 Die Kantonale Feuerpolizei berät Gemeinden und Private in Angelegenheiten des Brandschutzes, wirkt bei der Ausbildung der Gemeindefeuerpolizei mit und fördert die Brandschutzaufklärung der Bevölkerung.
 
-###### § 11[^4] Übertragung von Aufgaben an Dritte
+###### § 11[^5] Übertragung von Aufgaben an Dritte
 
 Die Kantonale Feuerpolizei kann die Durchführung bestimmter Kontrollaufgaben andern staatlichen Stellen, Gemeinden sowie privaten Fachpersonen übertragen.
 
@@ -84,7 +84,7 @@ Die Kantonale Feuerpolizei kann die Durchführung bestimmter Kontrollaufgaben an
 
 <sup>2</sup> Die Vorkehren richten sich nach der Brand- und Explosionsgefahr.
 
-###### § 13[^5] Subventionen
+###### § 13[^6] Subventionen
 
 <sup>1</sup> Die Gebäudeversicherungsanstalt kann den Eigentümern von versicherten Gebäuden Subventionen an die Kosten von freiwillig erstellten Brandmelde- und Löschanlagen gewähren.
 
@@ -98,11 +98,9 @@ Die Kantonale Feuerpolizei kann die Durchführung bestimmter Kontrollaufgaben an
 
 <sup>2</sup> Die Kantonale Feuerpolizei kann Ausführungsbestimmungen zu den Feuerpolizeivorschriften erlassen und dabei Richtlinien anerkannter Fachverbände ganz oder teilweise verbindlich erklären. Sie sorgt für geeignete Publikation.
 
-###### § 15[^4] Rechtsschutz
+###### § 15[^7] Rechtsschutz
 
-<sup>1</sup> Gegen feuerpolizeiliche Anordnungen der Gemeinden und der Kantonalen Feuerpolizei kann an die Baurekurskommission rekurriert werden. § 57 Abs. 3 des Gemeindegesetzes[^6] findet keine Anwendung. Die Kantonale Feuerpolizei wird im Rekursverfahren angehört.
-
-<sup>2</sup> Rekursentscheide der Baurekurskommission unterliegen nach dem Verwaltungsrechtspflegegesetz[^7] der Beschwerde an das Verwaltungsgericht.
+Gegen Anordnungen, die in Anwendung der Bestimmungen des Abschnitts «I. Feuerpolizei» ergangen sind, kann bei den Baurekurskommissionen Rekurs erhoben werden. Die Gebäudeversicherungsanstalt wird im Rekursverfahren angehört.
 
 # II. Feuerwehrwesen
 
@@ -170,11 +168,11 @@ Die Gemeinden und Betriebe organisieren sich so, dass die Einsatzbereitschaft ge
 
 <sup>2</sup> Der Statthalter inspiziert unter Beizug von Feuerwehrexperten mindestens alle drei Jahre die Orts-, Stützpunkt-, Berufs- und Betriebsfeuerwehren sowie die Betriebslöschzüge.
 
-###### § 24[^4] Kantonale Feuerwehr
+###### § 24[^5] Kantonale Feuerwehr
 
 Die Kantonale Feuerwehr wird durch die Gebäudeversicherungsanstalt ausgeübt.
 
-###### § 24a[^2] Kantonale Aufsicht
+###### § 24a[^3] Kantonale Aufsicht
 
 <sup>1</sup> Der Regierungsrat ist die oberste Aufsichtsinstanz über das Feuerwehrwesen.
 
@@ -254,7 +252,7 @@ Die Gemeinden und die Gebäudeversicherungsanstalt nehmen die ihnen durch dieses
 
 Die Gebäudeversicherungsanstalt kann einen zentralen Einkauf von Feuerwehrmaterial und -fahrzeugen für die Feuerwehren betreiben. Sie kann auch damit zusammenhängende Leistungen anbieten und weitere Abnehmer beliefern.
 
-###### § 32[^4] Übertragung von Aufgaben an Dritte
+###### § 32[^5] Übertragung von Aufgaben an Dritte
 
 Die Kantonale Feuerwehr kann die Durchführung bestimmter Kontrollaufgaben privaten Fachpersonen übertragen.
 
@@ -282,9 +280,15 @@ Wer sich auf dem Schadenplatz oder in dessen unmittelbarer Nähe befindet, kann 
 
 ###### § 37[^8] Rechtsschutz
 
-<sup>1</sup> Gegen Anordnungen der Feuerwehrorgane der Gemeinden kann an das Statthalteramt rekurriert werden. § 57 Abs. 3 des Gemeindegesetzes[^6] findet keine Anwendung.
+<sup>1</sup> Gegen Anordnungen der Feuerwehrorgane der Gemeinden kann an das Statthalteramt rekurriert werden. § 57 Abs. 3 des Gemeindegesetzes[^13] findet keine Anwendung.
 
-<sup>2</sup> Gegen Anordnungen der Kantonalen Feuerwehr kann bei der Rekurskommission der Gebäudeversicherung Rekurs erhoben werden. Gegen Entscheide der Rekurskommission kann Beschwerde an das Verwaltungsgericht nach §§ 41–71 VRG[^7] erhoben werden.
+<sup>2</sup> Gegen Anordnungen der Kantonalen Feuerwehr kann bei der Rekurskommission der Gebäudeversicherung Rekurs erhoben werden. Gegen Entscheide der Rekurskommission kann Beschwerde an das Verwaltungsgericht nach §§ 41–71 VRG[^14] erhoben werden.
+
+###### § 37a[^15] Löschbeiträge der Mobiliarversicherungen
+
+<sup>1</sup> Die Gebäudeversicherungsanstalt erhebt von jedem Unternehmen, das im Kanton Mobiliar gegen Feuer versichert, einen jährlichen Beitrag an ihre Ausgaben für Feuerpolizei und Feuerwehrwesen. Der Regierungsrat bestimmt den Beitragssatz in Promille der versicherten Mobiliarwerte.
+
+<sup>2</sup> Die Mobiliarversicherungen teilen ihren Versicherungsbestand im Kanton jährlich der Gebäudeversicherungsanstalt mit.
 
 # III. Straf- und Schlussbestimmungen
 
@@ -305,25 +309,28 @@ Wer sich auf dem Schadenplatz oder in dessen unmittelbarer Nähe befindet, kann 
 
 ###### § 40 Änderung bisherigen Rechts
 
-Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt geändert: . . .[^13]
+Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt geändert: . . .[^16]
 
 ###### § 41 Inkrafttreten
 
-Dieses Gesetz tritt nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^14].
+Dieses Gesetz tritt nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^17].
 
-[^1]: OS 46, 935 und GS VI, 573.
-[^2]: Eingefügt durch Gesetz über die Gebäudeversicherung vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
-[^3]: LS 861.12.
-[^4]: Fassung gemäss Gesetz über die Gebäudeversicherung vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
-[^5]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^6]: LS 131.1.
-[^7]: LS 175.2.
+[^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^2]: OS 46, 935 und GS VI, 573.
+[^3]: Eingefügt durch Gesetz über die Gebäudeversicherung vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
+[^4]: LS 861.12.
+[^5]: Fassung gemäss Gesetz über die Gebäudeversicherung vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
+[^6]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^7]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010 (OS 65, 463).
 [^8]: Fassung gemäss Gesetz über die Anpassung des Feuerwehrwesens an das Konzept Feuerwehr 2010 vom 1. Dezember 2008 (OS 64, 181; ABl 2008, 383). In Kraft seit 1. Juni 2009.
 [^9]: Eingefügt durch Gesetz über die Anpassung des Feuerwehrwesens an das Konzept Feuerwehr 2010 vom 1. Dezember 2008 (OS 64, 181; ABl 2008, 383). In Kraft seit 1. Juni 2009.
 [^10]: LS 520.
 [^11]: Fassung gemäss G vom 2. Juni 1991 (OS 51, 704). In Kraft seit 1. Juli 1991 (OS 51, 706).
 [^12]: LS 861.2.
-[^13]: Text siehe OS 46, 942.
-[^14]: In Kraft seit 1. Januar 1980.
-[^15]: Aufgehoben durch G vom 2. Juni 1991 (OS 51, 704). In Kraft seit 1. Juli 1991 (OS 51, 706).
-[^16]: Fassung gemäss G vom 28. September 1997 (OS 54, 374). In Kraft seit 1. Januar 1998 (OS 54, 460).
+[^13]: LS 131.1.
+[^14]: LS 175.2.
+[^15]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^16]: Text siehe OS 46, 942.
+[^17]: In Kraft seit 1. Januar 1980.
+[^18]: Aufgehoben durch G vom 2. Juni 1991 (OS 51, 704). In Kraft seit 1. Juli 1991 (OS 51, 706).
+[^19]: Fassung gemäss G vom 28. September 1997 (OS 54, 374). In Kraft seit 1. Januar 1998 (OS 54, 460).
