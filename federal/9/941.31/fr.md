@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Loi fédérale du 20 juin 1933 sur le contrôle du commerce des métaux précieux et des ouvrages en métaux précieux (Loi sur le contrôle des métaux précieux, LCMP)"
 short: "LCMP"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20080701-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ précieux et des ouvrages en métaux précieux
 941.31
 
 (Loi sur le contrôle des métaux précieux, LCMP)1
-du 20 juin 1933 (Etat le 1er juillet 2008)
+du 20 juin 1933 (Etat le 1er juillet 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 2, 31sexies et 34ter, let. g, de la constitution2,3
@@ -68,18 +68,18 @@ métalliques. Font exception les monnaies en métaux précieux.
 ouvrages multimétaux, on entend les ouvrages constitués de
 métaux précieux à un titre légal et de métaux communs.
 
-RO 50 357 et RS 10 129
+RS 10 129
 1
 Nouvelle teneur selon l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des
-marques, en vigueur depuis le 1er avril 1993 (RS 232.11).
+marques, en vigueur depuis le 1er avril 1993 (RO 1993 274; FF 1991 I 1).
 2
 [RS 1 3; RO 1981 1244]
 3
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 4
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 
 1
 
@@ -140,15 +140,15 @@ titre
 Le Conseil fédéral9 spécifiera dans quelle mesure et à quelles conditions une tolérance de titre peut être accordée.
 
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Abrogé par le ch. I de la LF du 17 juin 1994 (RO 1995 3102; FF 1993 II 997).
 Nouvelle désignation selon le ch. II de la LF du 17 juin 1994, en vigueur depuis le
-1er août 1995 (RO 1995 3102 3110; FF 1993 II 997). Il a été tenu compte de cette
-modification dans toute la présente loi.
+1er août 1995 (RO 1995 3102; FF 1993 II 997). Il a été tenu compte de cette modification
+dans toute la présente loi.
 
 Métaux précieux – LF
 
@@ -211,13 +211,13 @@ désignation
 tels, pour autant qu’ils portent la désignation voulue et qu’ils satisfassent aux exigences matérielles.
 
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Introduit par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 
 3
 
@@ -286,11 +286,11 @@ de fabrique comme poinçon de maître. Les art. 10 à 12 sont applicables à ces
 4
 
 Introduit par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Introduit par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 
 Métaux précieux – LF
 
@@ -347,11 +347,11 @@ d’une taxe.19
 19
 
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Nouvelle teneur selon l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des
-marques, en vigueur depuis le 1er avril 1993 (RS 232.11).
+marques, en vigueur depuis le 1er avril 1993 (RO 1993 274; FF 1991 I 1).
 Introduit par l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des marques,
-en vigueur depuis le 1er avril 1993 (RS 232.11).
+en vigueur depuis le 1er avril 1993 RO 1993 274; FF 1991 I 1).
 
 5
 
@@ -413,13 +413,13 @@ Le contrôle doit être demandé par écrit au bureau de contrôle compétent. N
 poinçonnement officiel.
 
 Nouvelle teneur selon l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des
-marques, en vigueur depuis le 1er avril 1993 (RS 232.11).
+marques, en vigueur depuis le 1er avril 1993 (RO 1993 274; FF 1991 I 1).
 Abrogé par le ch. 135 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 
 Métaux précieux – LF
 
@@ -475,14 +475,15 @@ peuvent être mis dans le commerce en Suisse que s’ils satisfont aux
 prescriptions de cette loi. L’obligation du contrôle officiel des boîtes
 de montre mentionnées à l’art. 13, al. 1, s’applique également aux
 montres finies importées dans de telles boîtes.25
-
 24
+
 25
 
 Nouvelle teneur de la phrase selon le ch. 135 de l’annexe à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197;
+FF 2001 4000).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 
 7
 
@@ -541,18 +542,18 @@ Etats qui en prescrivent le contrôle obligatoire.
 8
 
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Nouvelle teneur selon le ch. 19 de l’annexe à la loi du 18 mars 2005 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.0).
+en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
 [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
 1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2
 ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1
 art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131 al. 1].
 Voir actuellement la loi du 18 mars 2005 (RS 631.0).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 
 Métaux précieux – LF
 
@@ -598,14 +599,14 @@ interdiction frappe également la prise de commandes par les voyageurs
 au détail.
 
 Nouvelle teneur selon l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des
-marques, en vigueur depuis le 1er avril 1993 (RS 232.11).
+marques, en vigueur depuis le 1er avril 1993 (RO 1993 274; FF 1991 I 1).
 Nouvelle teneur selon le ch. 19 de l’annexe à la loi du 18 mars 2005 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.0).
+en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
 Introduit par l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des marques,
-(RS 232.11). Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 22 juin 2007, en
-vigueur depuis le 1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+(RO 1993 274; FF 1991 I 1). Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 22 juin
+2007, en vigueur depuis le 1er juillet 2008 (RO 2008 2551; FF 2006 1).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
 
 9
@@ -671,19 +672,19 @@ d’office, à titre définitif ou temporaire, par l’autorité qui l’a octro
 
 Nouvelle teneur selon le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la
 simplification de procédures d’autorisation, en vigueur depuis le 1er juin 2008
-(RO 2008 2265 2268; FF 2007 311).
+(RO 2008 2265; FF 2007 311).
 Nouvelle teneur selon le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la
 simplification de procédures d’autorisation, en vigueur depuis le 1er juin 2008
-(RO 2008 2265 2268; FF 2007 311).
+(RO 2008 2265; FF 2007 311).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 RS 220
 Nouvelle teneur selon le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la
 simplification de procédures d’autorisation, en vigueur depuis le 1er juin 2008
-(RO 2008 2265 2268; FF 2007 311).
+(RO 2008 2265; FF 2007 311).
 Nouvelle teneur selon le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la
 simplification de procédures d’autorisation, en vigueur depuis le 1er juin 2008
-(RO 2008 2265 2268; FF 2007 311).
+(RO 2008 2265; FF 2007 311).
 
 Métaux précieux – LF
 
@@ -744,14 +745,14 @@ formément à l’art. 31. Les objets non marqués sont séquestrés; avis en
 est donné à celui qui a requis l’essai. En même temps, le cas est soumis au bureau central, qui invite le requérant à établir la provenance
 
 Abrogé par le ch. 135 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Abrogé par le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la simplification de
-procédures d’autorisation, avec effet au 1er juin 2008 (RO 2008 2265 2268; FF 2007 311).
+procédures d’autorisation, avec effet au 1er juin 2008 (RO 2008 2265; FF 2007 311).
 Abrogé par le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la simplification de
-procédures d’autorisation, avec effet au 1er juin 2008 (RO 2008 2265 2268; FF 2007 311).
+procédures d’autorisation, avec effet au 1er juin 2008 (RO 2008 2265; FF 2007 311).
 Abrogé par le ch. I de la LF du 17 juin 1994 (RO 1995 3102; FF 1993 II 997).
 Abrogé par le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la simplification de
-procédures d’autorisation, avec effet au 1er juin 2008 (RO 2008 2265 2268; FF 2007 311).
+procédures d’autorisation, avec effet au 1er juin 2008 (RO 2008 2265; FF 2007 311).
 
 11
 
@@ -814,12 +815,12 @@ gestion des bureaux de contrôle, ainsi que celle des essayeurs du
 
 Nouvelle teneur selon le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la
 simplification de procédures d’autorisation, en vigueur depuis le 1er juin 2008
-(RO 2008 2265 2268; FF 2007 311).
+(RO 2008 2265; FF 2007 311).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).Il a été tenu compte de
 cette modification dans tout le présent texte.
 Nouvelle teneur de la phrase selon le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et
 la simplification de procédures d’autorisation, en vigueur depuis le 1er juin 2008
-(RO 2008 2265 2268; FF 2007 311).
+(RO 2008 2265; FF 2007 311).
 
 Métaux précieux – LF
 
@@ -942,12 +943,12 @@ les essayeurs du commerce peuvent acquérir une patente de fondeur.52
 Les essayeurs du commerce jurent ou promettent devant le bureau
 
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Phrase abrogée par le ch. 135 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur de la phrase selon le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et
 la simplification de procédures d’autorisation, en vigueur depuis le 1er juin 2008
-(RO 2008 2265 2268; FF 2007 311).
+(RO 2008 2265; FF 2007 311).
 
 Métaux précieux – LF
 
@@ -998,9 +999,9 @@ n’ayant pas le titre prescrit, ou comme ouvrages multimétaux, ouvrages plaqu�
 la présente loi,
 
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Abrogés par le ch. 135 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon
 la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la
 LF du 13 déc. 2002 (RO 2006 3459).
@@ -1062,14 +1063,14 @@ francs.
 16
 
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 RS 311.0
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 
 Métaux précieux – LF
 
@@ -1129,12 +1130,12 @@ sera puni d’une amende …63.
 63
 
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).
 Nouvelle teneur selon le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la
 simplification de procédures d’autorisation, en vigueur depuis le 1er juin 2008
-(RO 2008 2265 2268; FF 2007 311).
+(RO 2008 2265; FF 2007 311).
 Montants abrogés par l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des marques
-(RS 232.11).
+(RO 1993 274; FF 1991 I 1).
 
 17
 
@@ -1187,6 +1188,7 @@ fédéral
 64
 65
 66
+
 67
 
 18
@@ -1195,10 +1197,11 @@ Sauf disposition contraire de la présente loi, les dispositions générales
 du code pénal fédéral du 4 février 185367 sont applicables.
 
 Montants abrogés par l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des marques
-(RS 232.11).
+(RO 1993 274; FF 1991 I 1).
 RS 312.4
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 19 mars 2004 sur le partage des
-valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
+valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503;
+FF 2002 423).
 [RO III 335, VI 300 art. 5, 19 244, 28 113 art. 227 al. 1 ch. 6; RS 3 295 art. 342 al. 2
 ch. 3, 4 798 art. 61, 7 752 art. 69 ch. 4 872 art. 48. RS 3 193 art. 398 al. 2 let. a].
 Actuellement «les dispositions générales du CP» (art. 334 CP – RS 311.0).
@@ -1265,11 +1268,11 @@ Abrogés (art. 260 et s. et 342 al. 1 PP – RS 312.0). Voir actuellement les ar
 345 CP (RS 311.0) et l’art. 264 PP (RS 312.0).
 RS 312.0
 Nouvelle teneur de la phrase selon le ch. 14 de l’annexe à la loi du 17 juin 2005 sur le
-Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
+Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 Nouvelle teneur selon le ch. 20 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
+(RO 1974 1857; FF 1971 I 1017).
 Nouvelle teneur selon le ch. 20 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
+(RO 1974 1857; FF 1971 I 1017).
 RS 313.0
 
 19
@@ -1323,16 +1326,17 @@ de cette modification.
 20
 
 Abrogé par le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la simplification de
-procédures d’autorisation, avec effet au 1er juin 2008 (RO 2008 2265 2268; FF 2007 311).
+procédures d’autorisation, avec effet au 1er juin 2008 (RO 2008 2265; FF 2007 311).
 [RO 5 332, 10 45]
 [RO 10 45]
 [RO 9 222]
-ACF du 8 mai 1934 (RO 50 374)
+ACF du 8 mai 1934
 RO 1995 3102
+
+941.31
 
 Métaux précieux – LF
 
-941.31
 Annexe 180
 (art. 2, al. 2)
 
@@ -1345,9 +1349,9 @@ plaqués. Exigences minimales
 d’or de la qualité «coiffe or»: 200 micromètres.
 2. Titre
 – Or:
-– plaqué laminé: 417 millième
-– plaqué par procédé électrolytique ou autre: 585 millièmes
-– coiffe or: 585 millièmes
+
+585 millièmes
+
 – Platine:
 
 850 millièmes
@@ -1358,12 +1362,12 @@ d’or de la qualité «coiffe or»: 200 micromètres.
 
 – Argent:
 
-800 millièmes.
+800 millièmes
 
 80
 
-Introduite par la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+Introduite par la LF du 17 juin 1994 (RO 1995 3102; FF 1993 II 997). Mise à jour selon le
+ch. I de l'O du 26 mai 2010, en vigueur depuis le 1er juillet 2010 (RO 2010 2217).
 
 21
 
@@ -1439,4 +1443,4 @@ minimum
 22
 
 Introduite par la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+(RO 1995 3102; FF 1993 II 997).

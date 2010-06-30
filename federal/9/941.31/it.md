@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Legge federale del 20 giugno 1933 sul controllo del commercio in metalli preziosi e in lavori di metalli preziosi (Legge sul controllo dei metalli preziosi, LCMP)"
 short: "LCMP"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20080701-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e in lavori di metalli preziosi
 941.31
 
 (Legge sul controllo dei metalli preziosi, LCMP)1
-del 20 giugno 1933 (Stato 1° luglio 2008)
+del 20 giugno 1933 (Stato 1° luglio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 2, 31sexies e 34ter lettera g
@@ -60,16 +60,16 @@ le monete di metalli preziosi.
 
 RU 50 401 e CS 10 130
 1
-Nuovo testo giusta l’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e
-delle indicazioni di provenienza, in vigore dal 1° apr. 1993 (RS 232.11).
+Nuovo testo giusta l’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi
+e delle indicazioni di provenienza, in vigore dal 1° apr. 1993 (RU 1993 274; FF 1991 I 1).
 2
 [CS 1 3; RU 1981 1244]
 3
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+(RU 1995 3102; FF 1993 II 929).
 4
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+(RU 1995 3102; FF 1993 II 929).
 
 1
 
@@ -131,17 +131,16 @@ Il Consiglio federale9 stabilirà in che misura e a quali condizioni si
 potrà scostarsi dal titolo.
 
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+(RU 1995 3102; FF 1993 II 929).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+(RU 1995 3102; FF 1993 II 929).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+(RU 1995 3102; FF 1993 II 929).
 Abrogato dal n. I della LF del 17 giu. 1994 (RU 1995 3102; FF 1993 929).
-Nuova espressione giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929). Di tale modificazione è tenuto conto in tutto il
-presente testo.
+Nuova espr. giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102; FF 1993 II 929). Di tale modifica è tenuto conto in tutto il presente testo.
 
-Metalli preziosi – LF
+Metalli preziosi. LF
 
 941.31
 
@@ -207,13 +206,13 @@ devono escludere qualsiasi dubbio quanto alla natura del prodotto.
 13
 
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+(RU 1995 3102; FF 1993 II 929).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-Introdotto dal n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+(RU 1995 3102; FF 1993 II 929).
+Introdotto dal n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102;
+FF 1993 II 929).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+(RU 1995 3102; FF 1993 II 929).
 
 3
 
@@ -270,10 +269,9 @@ gli articoli 10 a 12.
 3 Se si tratta di associazioni di fabbricanti, per le casse d’orologi può
 
 essere usato un marchio d’artefice collettivo munito di un numero progressivo.17
-4È
+4 È vietato mettere su di un lavoro l’indicazione del titolo senza im-
 
-vietato mettere su di un lavoro l’indicazione del titolo senza
-imprimervi in pari tempo il marchio d’artefice.
+primervi in pari tempo il marchio d’artefice.
 
 14
 15
@@ -282,16 +280,16 @@ imprimervi in pari tempo il marchio d’artefice.
 
 4
 
-Introdotto dal n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-Introdotto dal n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+Introdotto dal n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102;
+FF 1993 II 929).
+Introdotto dal n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102;
+FF 1993 II 929).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+(RU 1995 3102; FF 1993 II 929).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+(RU 1995 3102; FF 1993 II 929).
 
-Metalli preziosi – LF
+Metalli preziosi. LF
 
 941.31
 
@@ -343,11 +341,11 @@ sarà ordinata dall’Ufficio centrale che ne avvertirà con lettera racco18
 20
 
 Nuovo testo giusta l’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e
-delle indicazioni di provenienza, in vigore dal 1° apr. 1993 (RS 232.11).
+delle indicazioni di provenienza, in vigore dal 1° apr. 1993 (RU 1993 274; FF 1991 I 1).
 Introdotto dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e delle
-indicazioni di provenienza, in vigore dal 1° apr. 1993 (RS 232.11).
+indicazioni di provenienza, in vigore dal 1° apr. 1993 (RU 1993 274; FF 1991 I 1).
 Nuovo testo giusta l’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e
-delle indicazioni di provenienza, in vigore dal 1° apr. 1993 (RS 232.11).
+delle indicazioni di provenienza, in vigore dal 1° apr. 1993 (RU 1993 274; FF 1991 I 1).
 
 5
 
@@ -393,34 +391,35 @@ eseguito il controllo.
 Art. 16
 d. Procedura
 
+Il controllo ufficiale va domandato per iscritto all’ufficio competente.
+Devono essere ammessi al controllo soltanto quei lavori che portano
+l’indicazione del titolo legale e il marchio d’artefice. Il controllo ufficiale sarà attestato dalla marchiatura ufficiale.
+
+e. Contestazioni
+
+1 Se dal controllo risulta che il lavoro presentato non ha il titolo mini-
+
+Art. 17
+mo prescritto dalla legge o che il suo titolo reale è diverso da quello
+indicato sull’oggetto, la marchiatura ufficiale sarà rifiutata, avvertendone in pari tempo l’Ufficio centrale, che ordina una controperizia.
+
 21
 22
 23
 
 6
 
-Il controllo ufficiale va domandato per iscritto all’ufficio competente.
-Devono essere ammessi al controllo soltanto quei lavori che portano
-l’indicazione del titolo legale e il marchio d’artefice. Il controllo ufficiale sarà attestato dalla marchiatura ufficiale.
-
 Abrogato dal n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+(RU 1995 3102; FF 1993 II 929).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+(RU 1995 3102; FF 1993 II 929).
 
-Metalli preziosi – LF
+Metalli preziosi. LF
 
 941.31
 
-Art. 17
-e. Contestazioni
-
-1 Se dal controllo risulta che il lavoro presentato non ha il titolo mini-
-
-mo prescritto dalla legge o che il suo titolo reale è diverso da quello
-indicato sull’oggetto, la marchiatura ufficiale sarà rifiutata, avvertendone in pari tempo l’Ufficio centrale, che ordina una controperizia.
 2 Secondo il risultato di questa controperizia l’Ufficio centrale ordina
 
 la marchiatura ufficiale oppure il sequestro; in quest’ultimo caso esso
@@ -461,14 +460,23 @@ all’estero, possono essere introdotti nel commercio interno soltanto se
 sono conformi alle disposizioni della presente legge. Il requisito del
 controllo ufficiale stabilito per le casse d’orologio di cui all’articolo 13
 capoverso 1 è esteso agli orologi finiti, importati dall’estero con siffatte casse.25
+2 Il Consiglio federale può prevedere deroghe per lavori speciali.26
+3I
+
+lavori sottoposti alla presente legge, quando sono importati in
+Svizzera possono subire un controllo completo o per campionatura. Se
+durante il controllo è constatato un reato, il lavoro deve essere sequestrato e messo a disposizione dell’Ufficio centrale per il procedimento
 
 24
 25
+26
 
 Nuovo testo del per. giusta il n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+(RU 1995 3102; FF 1993 II 929).
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102; FF 1993 II 929).
 
 7
 
@@ -476,15 +484,8 @@ Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 199
 
 Commercio
 
-2 Il Consiglio federale può prevedere deroghe per lavori speciali.26
-3I
-
-lavori sottoposti alla presente legge, quando sono importati in
-Svizzera possono subire un controllo completo o per campionatura. Se
-durante il controllo è constatato un reato, il lavoro deve essere sequestrato e messo a disposizione dell’Ufficio centrale per il procedimento
 penale. Se non corrisponde alle prescrizioni legali senza che vi sia
 reato, il lavoro è respinto oltre il confine.27
-
 4 Le casse d’orologio e gli orologi soggetti al controllo ufficiale obbli-
 
 gatorio sono trasmessi all’ufficio di controllo competente dall’ufficio
@@ -513,34 +514,6 @@ prescrizioni vigenti nel Paese di destinazione.
 
 gio che comprovatamente sono esportate direttamente in Stati che ne
 prescrivono il controllo obbligatorio.
-
-26
-27
-28
-29
-
-30
-
-8
-
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-Nuovo testo giusta il n. 19 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.0).
-[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7,
-1980 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2,
-1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763
-all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del
-18 mar. 2005 sulle dogane (RS 631.0)
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-
-Metalli preziosi – LF
-
-941.31
-
 Art. 22
 Transito
 
@@ -550,6 +523,34 @@ L’articolo 20 capoverso 3 è applicabile per analogia.31
 2 Queste ultime sono invece applicabili ai lavori che, pure non essendo
 
 introdotti nel commercio interno ed essendo rimasti sotto il controllo
+
+27
+28
+29
+
+30
+31
+
+8
+
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102; FF 1993 II 929).
+Nuovo testo giusta il n. 19 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7,
+1980 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2,
+1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763
+all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del
+18 mar. 2005 sulle dogane (RS 631.0).
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102; FF 1993 II 929).
+Nuovo testo giusta l’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e
+delle indicazioni di provenienza, in vigore dal 1° apr. 1993 (RU 1993 274; FF 1991 I 1).
+
+Metalli preziosi. LF
+
+941.31
+
 della dogana, vengono rispediti all’estero, non sdoganati, con documenti di trasporto svizzeri.
 3 Per l’uscita di merci da depositi doganali o da depositi franchi doga-
 
@@ -572,30 +573,8 @@ Divieto del
 commercio
 ambulante
 
-31
-32
-33
-
-34
-
 È vietato il commercio ambulante di lavori sottoposti alla presente
 legge. Lo stesso dicasi della ricerca d’ordinazioni da parte dei viaggiatori di commercio al minuto.
-
-Nuovo testo giusta l’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e
-delle indicazioni di provenienza, in vigore dal 1° apr. 1993 (RS 232.11).
-Nuovo testo giusta il n. 19 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.0).
-Introdotto dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e delle
-indicazioni di provenienza (RS 232.11). Nuovo testo giusta il n. 6 dell'all. alla LF del
-22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551 2567; FF 2006 1).
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-
-9
-
-941.31
-
-Commercio
 
 Capo quarto: Fabbricazione di prodotti della fusione35
 Art. 2436
@@ -605,7 +584,35 @@ fusione
 1. Patente di
 fonditore
 
+32
+33
+
+34
+35
+
+36
+
 Solo il titolare di una patente di fonditore può fabbricare industrialmente prodotti della fusione.
+
+Nuovo testo giusta il n. 19 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
+Introdotto dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e delle
+indicazioni di provenienza (RU 1993 274; FF 1991 I 1). Nuovo testo giusta il n. 6 dell'all.
+alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102; FF 1993 II 929).
+Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265; FF 2007 309).
+Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265; FF 2007 309).
+
+9
+
+941.31
+
+Commercio
 
 Art. 2537
 a. Condizioni
@@ -630,17 +637,16 @@ Revoca
 
 1 La patente di fonditore è rilasciata, a richiesta, dall’Ufficio centrale
 
-per la durata di quattro anni. Alla scadenza di questo termine, la
-patente può essere rinnovata purché sussistano le condizioni richieste
-dalla legge.40
+per la durata di quattro anni. Alla scadenza di questo termine, la patente può essere rinnovata purché sussistano le condizioni richieste dalla
+legge.40
 2 Se nel frattempo il titolare della patente ha cessato di soddisfare a
 queste condizioni o ha mancato ripetutamente agli obblighi assunti,
 l’autorità che ha rilasciato la patente dovrà revocarla d’ufficio a titolo
 definitivo o temporaneo.
+3 Il rilascio e la revoca di una patente di fonditore sono pubblicati nel
 
-35
-
-36
+Foglio ufficiale svizzero di commercio.41
+4 …42
 
 37
 38
@@ -648,32 +654,30 @@ definitivo o temporaneo.
 
 40
 
+41
+
+42
+
 10
 
-Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
-semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
-(RU 2008 2265 2268; FF 2007 309).
-Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
-semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
-(RU 2008 2265 2268; FF 2007 309).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+(RU 1995 3102; FF 1993 II 929).
 RS 220
 Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
 semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
-(RU 2008 2265 2268; FF 2007 309).
+(RU 2008 2265; FF 2007 309).
 Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
 semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
-(RU 2008 2265 2268; FF 2007 309).
+(RU 2008 2265; FF 2007 309).
+Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265; FF 2007 309).
+Abrogato dal n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
-Metalli preziosi – LF
+Metalli preziosi. LF
 
 941.31
-
-3 Il rilascio e la revoca di una patente di fonditore sono pubblicati nel
-
-Foglio ufficiale svizzero di commercio.41
-4 …42
 
 Art. 2743
 Art. 2844
@@ -706,9 +710,23 @@ dei prodotti
 della fusione
 a. Competenza
 e oggetto
-41
 
-42
+1 Solo gli uffici di controllo e i saggiatori del commercio sono compe-
+
+b. Procedura
+
+1 Il saggiatore verifica anzitutto se il prodotto porta la marca di cui
+
+tenti a determinare il titolo dei prodotti della fusione.
+2 Quest’operazione ha per iscopo di accertare il titolo reale del pro-
+
+dotto.
+Art. 33
+all’articolo 31. Il prodotto che ne è privo dev’essere sequestrato, dandone avviso a chi ha chiesto il controllo. In pari tempo, il caso
+dev’essere sottoposto all’Ufficio centrale che dal canto suo esige dal
+richiedente la prova della provenienza del rispettivo prodotto. Se non
+si riesce a fornire questa prova o se vi sono indizi tali da far conchiu-
+
 43
 
 44
@@ -716,24 +734,15 @@ e oggetto
 45
 46
 
-1 Solo gli uffici di controllo e i saggiatori del commercio sono compe-
-
-tenti a determinare il titolo dei prodotti della fusione.
-
-Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
-semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
-(RU 2008 2265 2268; FF 2007 309).
-Abrogato dal n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
 Abrogato dal n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione
-delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265 2268;
+delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265;
 FF 2007 309).
 Abrogato dal n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione
-delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265 2268;
+delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265;
 FF 2007 309).
 Abrogato dal n. I della LF del 17 giu. 1994 (RU 1995 3102; FF 1993 929).
 Abrogato dal n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione
-delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265 2268;
+delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265;
 FF 2007 309).
 
 11
@@ -742,18 +751,7 @@ FF 2007 309).
 
 Commercio
 
-2 Quest’operazione ha per iscopo di accertare il titolo reale del pro-
-
-dotto.
-Art. 33
-b. Procedura
-
-1 Il saggiatore verifica anzitutto se il prodotto porta la marca di cui
-
-all’articolo 31. Il prodotto che ne è privo dev’essere sequestrato, dandone avviso a chi ha chiesto il controllo. In pari tempo, il caso
-dev’essere sottoposto all’Ufficio centrale che dal canto suo esige dal
-richiedente la prova della provenienza del rispettivo prodotto. Se non
-si riesce a fornire questa prova o se vi sono indizi tali da far conchiudere che sia stato commesso un reato, l’Ufficio centrale sporge denunzia penale.
+dere che sia stato commesso un reato, l’Ufficio centrale sporge denunzia penale.
 2 Se il prodotto della fusione porta la marca richiesta dalla legge, esso
 viene saggiato. Esso è poi munito del marchio dell’ufficio di controllo
 o del saggiatore del commercio. In pari tempo, vi si apporrà l’indicazione del titolo reale.
@@ -783,24 +781,6 @@ federale delle finanze48 un Ufficio centrale. Esso potrà essere incorporato a u
 2 Il Consiglio federale determinerà l’organizzazione dell’Ufficio cen-
 
 trale.
-
-47
-
-48
-
-12
-
-Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
-semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
-(RU 2008 2265 2268; FF 2007 309).
-Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
-delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
-(non pubblicato). Di tale modificazione è tenuto conto in tutto il presente testo.
-
-Metalli preziosi – LF
-
-941.31
-
 Art. 36
 b. Attribuzioni
 
@@ -812,6 +792,28 @@ lavori di metalli preziosi.
 zione e marchiatura ufficiale dei lavori di metalli preziosi. Spetta pure
 ad esso rilasciare le patenti di fonditore nonché vigilare sulla determinazione del titolo dei prodotti della fusione.49 Esso invigila la gestione
 degli uffici di controllo e dei saggiatori del commercio. Rilascia i
+47
+
+48
+
+49
+
+12
+
+Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265; FF 2007 309).
+Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
+delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
+(non pubblicato). Di tale modifica è tenuto conto in tutto il presente testo.
+Nuovo testo del per. giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265; FF 2007 309).
+
+Metalli preziosi. LF
+
+941.31
+
 diplomi pei saggiatori giurati e i certificati d’abilitazione professionale
 pei saggiatori del commercio.
 Art. 37
@@ -847,18 +849,6 @@ il titolo dei prodotti della fusione. La loro attività potrà essere limitata
 ad una determinata zona regionale (circondario). Il controllo dei lavori
 di metalli preziosi e dei prodotti della fusione, fabbricati in questa
 zona, sono di loro competenza. In circostanze speciali l’Ufficio centrale può consentire eccezioni. Agli uffici di controllo non è lecito commerciare in materie da fondere o in prodotti della fusione e neppure
-49
-
-Nuovo testo del per. giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
-semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
-(RU 2008 2265 2268; FF 2007 309).
-
-13
-
-941.31
-
-Commercio
-
 eseguire fusioni per conto di terzi. In circostanze speciali, il Dipartimento federale delle finanze può autorizzare siffatte fusioni.
 2 Gli uffici di controllo devono aiutare l’Ufficio centrale a vigilare
 
@@ -872,6 +862,12 @@ loro funzioni o che per la loro natura debbano essere tenute segrete.
 4 La Confederazione risponde, per gli uffici federali di controllo, dei
 
 danni che risultassero dall’esecuzione difettosa del loro servizio e che
+13
+
+941.31
+
+Commercio
+
 gli agenti colpevoli non fossero in grado di riparare. La stessa responsabilità per gli altri uffici spetta ai Cantoni.
 Art. 39
 Saggiatori del
@@ -901,20 +897,6 @@ applicabile per analogia.
 
 tore commetta gravi mancanze ai doveri della sua carica o si dimostri
 inetto, l’Ufficio centrale può ritirargli il diploma. …51
-50
-51
-
-14
-
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-Per. abrogato dal n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, con effetto dal 1° gen. 2007 (RS 173.32).
-
-Metalli preziosi – LF
-
-941.31
-
 3I
 
 saggiatori rispondono di ogni danno derivante da loro colpa o
@@ -928,23 +910,41 @@ esercitarne la
 professione.
 Mansioni
 
+50
+51
+52
+
+14
+
 Per esercitare la professione di saggiatore del commercio occorre il
 permesso dell’Ufficio centrale. Questo permesso non sarà accordato se
 non a chi possieda il diploma federale di saggiatore, abbia domicilio in
 Isvizzera e goda di buona riputazione. Ai saggiatori del commercio è
 lecito ottenere in pari tempo la patente di fonditore.52 I saggiatori del
+
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102; FF 1993 II 929).
+Per. abrogato dal n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+Nuovo testo del per. giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265; FF 2007 309).
+
+Metalli preziosi. LF
+
+941.31
+
 commercio prestano giuramento o promessa all’Ufficio centrale di
 adempiere fedelmente i doveri della loro professione. Essi possono
 determinare il titolo dei prodotti della fusione riscotendo in compenso
 le tasse previste dal Consiglio federale. Non sono invece autorizzati a
 eseguire verificazioni e marchiature ufficiali di lavori di metalli preziosi.
-
+Art. 42
 b. Obblighi.
 Responsabilità
 
 1 I saggiatori del commercio devono tenere un registro delle determi-
 
-Art. 42
 nazioni di titolo eseguite e delle tasse per ciò riscosse. L’Ufficio centrale, come pure le autorità di polizia, possono consultare, a scopo
 d’inchieste ufficiali, i registri tenuti ed esigere schiarimenti circa le
 registrazioni fatte. Le disposizioni sul modo di tenere i registri saranno
@@ -960,29 +960,14 @@ Art. 4353
 possono essere impugnate con ricorso all’Ufficio centrale.
 2 e 3 …54
 
-52
-
-53
-54
-
-Nuovo testo del per. giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
-semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
-(RU 2008 2265 2268; FF 2007 309).
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-Abrogati dal n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-
-15
-
-941.31
-
-Commercio
-
 Capo settimo: Disposizioni penali55
 Art. 44
 1. Reati
 a. Frode
+
+53
+54
+55
 
 1 Chiunque, usando una denominazione atta a trarre in inganno o vie-
 
@@ -990,6 +975,21 @@ tata dalla legge, presenta alla marchiatura ufficiale o fabbrica, fa fabbricare 
 come lavori di metalli preziosi oggetti che non possiedono il titolo
 prescritto o come lavori plurimetallici, lavori placcati o imitazioni,
 oggetti non conformi alle disposizioni della presente legge,
+
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102; FF 1993 II 929).
+Abrogati dal n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale, nel testo della LF del
+13. dic. 2002 (RU 2006 3459).
+
+15
+
+941.31
+
+Commercio
+
 chiunque appone su lavori di metalli preziosi o su lavori plurimetallici
 un marchio indicante un titolo superiore a quello reale,
 è punito, se ha agito intenzionalmente, con la detenzione o con la
@@ -1018,30 +1018,6 @@ multa fino a 100 000 franchi.
 chi.
 3 Non è applicabile l’articolo 246 del Codice penale59.
 
-55
-
-56
-57
-58
-59
-
-16
-
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-RS 311.0
-
-Metalli preziosi – LF
-
-941.31
-
 Art. 4660
 c. Uso illecito
 di marchi
@@ -1053,6 +1029,29 @@ con la multa fino a 100 000 franchi.
 2 Se ha agito per negligenza, è punito con la multa fino a 50 000 fran-
 
 chi.
+
+56
+57
+58
+59
+60
+
+16
+
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102; FF 1993 II 929).
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102; FF 1993 II 929).
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102; FF 1993 II 929).
+RS 311.0
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102; FF 1993 II 929).
+
+Metalli preziosi. LF
+
+941.31
+
 Art. 4761
 d. Infrazione
 delle
@@ -1087,29 +1086,11 @@ e. Commercio
 senza patente o
 permesso
 
-60
-61
-62
-
 Chiunque, senza possedere una patente di fonditore o un permesso
 d’esercitare la professione di saggiatore del commercio, compie operazioni per le quali è necessario uno dei detti documenti, è punito con
 la multa.
-
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
-semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
-(RU 2008 2265 2268; FF 2007 309).
-
-17
-
-941.31
-
-Commercio
-
 Art. 49
+
 f. Reati contro
 il divieto
 del commercio
@@ -1118,17 +1099,36 @@ contro le norme
 sull’acquisto
 diretto
 
+61
+62
+
+63
+
 Chiunque contravviene al divieto del commercio ambulante previsto
 negli articoli 23 e 28;
 chiunque viola le disposizioni sull’acquisto diretto di materie da fondere,
+è punito con la multa …63.
 
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102; FF 1993 II 929).
+Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265; FF 2007 309).
+Ammontare abrogato dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei
+marchi e delle indicazioni di provenienza (RU 1993 274; FF 1991 I 1).
+
+17
+
+941.31
+
+Commercio
+
+Art. 50
 g. Riproduzione
 illecita di lavori
 
 1 I funzionari dell’Ufficio centrale o di un ufficio di controllo che
 
-è punito con la multa …63.
-Art. 50
 riproducono o fanno riprodurre un lavoro presentato all’Ufficio sono
 puniti con la multa …64.
 2 Resta riservato l’articolo 40 capoverso 2.
@@ -1157,26 +1157,6 @@ reato devono essere confiscati.
 giudice può ordinare la confisca dei lavori che hanno servito a commettere il reato. Questi saranno distrutti. L’eventuale ricavo della
 vendita del metallo è devoluto alla Confederazione, fatta salva
 l’applicazione della legge federale del 19 marzo 200465 sulla ripartizione dei valori patrimoniali confiscati.66
-
-63
-64
-65
-66
-
-18
-
-Ammontare abrogato dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei
-marchi e delle indicazioni di provenienza (RS 232.11).
-Ammontare abrogato dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei
-marchi e delle indicazioni di provenienza (RS 232.11).
-RS 312.4
-Nuovo testo giusta il n. 5 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
-patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
-
-Metalli preziosi – LF
-
-941.31
-
 Art. 53
 4. Applicazione
 del Codice
@@ -1193,6 +1173,31 @@ penale
 3 L’Ufficio centrale e gli uffici di controllo devono denunziare i reati
 
 da loro accertati all’autorità competente a perseguirli. Sono del resto
+
+64
+65
+66
+67
+
+68
+
+18
+
+Ammontare abrogato dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei
+marchi e delle indicazioni di provenienza (RU 1993 274; FF 1991 I 1).
+RS 312.4
+Nuovo testo giusta il n. 5 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
+patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
+[RU III 355, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6; CS 3 286 art. 342 cpv. 2
+n. 3, 4 777 art. 61, 7 698 art. 69 n. 4, 7 813 art. 48. RU 54 799 art. 398 cpv. 2 lett. a].
+Ora: le disposizioni generali del CP (art. 334 CP – RS 311.0).
+Abrogati (art. 260 e segg., 342 cpv. 1 PP – RS 312.0). Vedi ora gli art. 340, 342 e 345 CP
+(RS 311.0) e l’art. 264 PP (RS 312.0).
+
+Metalli preziosi. LF
+
+941.31
+
 applicabili gli articoli 247–267 della legge federale del 15 giugno
 193469 sulla procedura penale.70
 Art. 5571
@@ -1221,33 +1226,6 @@ denunciare all’Ufficio centrale qualsiasi inosservanza di prescrizioni
 d’ordine da loro accertata. Il medesimo obbligo incombe ai saggiatori
 del controllo e ai saggiatori del commercio.
 
-67
-
-68
-69
-70
-71
-72
-73
-
-[RU III 355, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6; CS 3 286 art. 342 cpv. 2
-n. 3, 4 777 art. 61, 7 698 art. 69 n. 4, 7 813 art. 48. RU 54 799 art. 398 cpv. 2 lett. a].
-Ora: le disposizioni generali del CP (art. 334 CP – RS 311.0).
-Abrogati (art. 260 e segg., 342 cpv. 1 PP – RS 312.0). Vedi ora gli art. 340, 342 e 345 CP
-(RS 311.0) e l’art. 264 PP (RS 312.0).
-RS 312.0
-Nuovo testo del per. giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale federale,
-in vigore dal 1° gen. 2007 (RS 173.110).
-Nuovo testo giusta il n. 20 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
-Nuovo testo giusta il n. 20 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
-RS 313.0
-
-19
-
-941.31
-
-Commercio
-
 Capo ottavo: Disposizioni finali e transitorie
 Art. 57
 Disposizioni
@@ -1262,6 +1240,31 @@ Quest’ultimo autorizza il detentore a mettere i lavori in commercio
 ancora durante tre anni. Le norme più precise a questo proposito
 saranno stabilite dal Consiglio federale.
 2 …74
+
+69
+70
+71
+72
+73
+74
+
+RS 312.0
+Nuovo testo del per. giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale federale,
+in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+Nuovo testo giusta il n. 20 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+Nuovo testo giusta il n. 20 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+RS 313.0
+Abrogato dal n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione
+delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265;
+FF 2007 309).
+
+19
+
+941.31
+
+Commercio
 
 Art. 58
 Abrogazione
@@ -1289,27 +1292,6 @@ legge.
 
 Data dell’entrata in vigore: 1° luglio 193478
 
-74
-
-75
-76
-77
-78
-
-20
-
-Abrogato dal n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione
-delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265 2268;
-FF 2007 309).
-[RU 5 363, 10 45]
-[RU 10 45]
-[RU 9 266]
-DCF dell’8 mag. 1934 (RU 50 419)
-
-Metalli preziosi – LF
-
-941.31
-
 Disposizione finale della modifica del 17 giugno 199479
 Gli oggetti fabbricati prima dell’entrata in vigore della modificazione
 del 17 giugno 1994, conformi alle precedenti prescrizioni ma non alle
@@ -1317,52 +1299,60 @@ nuove, possono essere messi in commercio a titolo professionale per
 un periodo massimo di un anno a decorrere dall’entrata in vigore della
 presente modificazione.
 
+75
+76
+77
+78
 79
 
+20
+
+[RU 5 363, 10 45]
+[RU 10 45]
+[RU 9 266]
+DCF dell’8 mag. 1934
 RU 1995 3102
+
+Metalli preziosi. LF
+
+941.31
+Allegato 180
+(art. 2 cpv. 2)
+
+Requisiti minimi per i lavori placcati
+1. Spessore
+– rivestimenti d’oro, platino e palladio: 5 micron
+– rivestimenti d’argento: 10 micron
+– per le casse d’orologio e le loro parti complementari con un rivestimento d’oro
+della qualità «coiffe or»: 200 micron
+2. Titolo
+– oro:
+
+585 millesimi
+
+– platino:
+
+850 millesimi
+
+– palladio:
+
+500 millesimi
+
+– argento:
+
+800 millesimi
+
+80
+
+Introdotto dalla LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102;
+FF 1993 II 929). Aggiornato dal n. I dell'O del 26 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2217).
 
 21
 
 941.31
 
 Commercio
-
-Allegato 180
-(art. 2 cpv. 2)
-
-Requisiti minimi per i lavori placcati
-1. Spessore
-– rivestimenti d’oro, platino e palladio 5 micron;:
-– rivestimenti d’argento: 10 micron;
-– per le casse d’orologio e le loro parti complementari con un rivestimento d’oro
-della qualità «coiffe or»: 200 micron
-2. Titolo
-– oro:
-– placcato laminato: 417 millesimi
-– placcato con procedimento elettrolitico o con altro procedimento: 585 millesimi
-– coiffe or: 585 millesimi
-platino:
-
-850 millesimi
-
-palladio:
-
-500 millesimi
-
-argento:
-
-800 millesimi
-
-80
-
-22
-
-Introdotto dalla LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-
-941.31
-
-Metalli preziosi – LF
 
 Allegato 281
 (art. 3 cpv. 2)
@@ -1429,13 +1419,7 @@ minimo
 
 81
 
-Introdotto dalla LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+22
 
-23
-
-941.31
-
-24
-
-Commercio
+Introdotto dalla LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102;
+FF 1993 II 929).
