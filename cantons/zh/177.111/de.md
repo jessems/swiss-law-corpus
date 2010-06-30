@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/119816/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/119820/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ A. Stellenplan
 § 3.
 enthält:
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 1
 
@@ -136,7 +136,7 @@ die Eignung der Stelle für Teilzeitbeschäftigung und für den beruflichen Wied
 a. wenn die Stelle durch Beförderung oder Versetzung innerhalb der
 Verwaltung oder der Rechtspflege oder auf dem Wege der Berufung besetzt wird,
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 3
 
@@ -221,7 +221,7 @@ verkürzt werden.
 3 Kein sachlich zureichender Grund liegt insbesondere vor, wenn
 die Kündigung ausschliesslich als Folge einer Neubesetzung der Anstellungs- oder Aufsichtsbehörde erfolgt.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 5
 
@@ -286,7 +286,7 @@ um Angestellten, die von einer Restrukturierung oder einem Stellenabbau betroffe
 
 Vollzugsverordnung zum Personalgesetz
 
-2 Für weitergehende Unterstützungsmassnahmen wie Aus- oder
+2 Für weiter gehende Unterstützungsmassnahmen wie Aus- oder
 Weiterbildungen, Hilfeleistungen für fremdsprachige Angestellte oder
 psychologische Beratungen kann der Kanton Beiträge bis zu höchstens
 vier Monatslöhnen leisten.
@@ -370,7 +370,7 @@ für das übrige Personal.
 Arbeitsverhältnisses ausbezahlt, sofern nicht an Stelle einer Abfindung
 eine Verlängerung des Anstellungsverhältnisses vereinbart wurde.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 7
 
@@ -453,7 +453,7 @@ mente, die sich mit Angestellten und deren Arbeitsverhältnis befassen. Grundsä
 a. Personalakten
 2 Zu den Personalakten gehören insbesondere
 a. der Personalbogen und andere Akten mit Personalien und Angaben über persönliche Verhältnisse,
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 9
 
@@ -532,7 +532,7 @@ gemäss Archivgesetz6 und Archivverordnung7.
 2 Bei Beendigung des Arbeitsverhältnisses werden aus dem Personaldossier alle Unterlagen entfernt, die nicht mehr aufgrund gesetzlicher Aufbewahrungspflichten, für die Erteilung von Referenzauskünften oder im Zusammenhang mit Ansprüchen des oder der
 Angestellten aus dem Arbeitsverhältnis notwendig oder geeignet sind.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 11
 
@@ -612,7 +612,7 @@ A. Allgemeine Bestimmungen
 1: Administrative Funktionen,
 2: Technische und handwerkliche Funktionen,
 3: Funktionen der Justiz (ohne Rechtspflege) und der Polizei,
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 13
 
@@ -706,7 +706,7 @@ muss vom Amt, Gericht oder Notariat schriftlich bewilligt werden.
 verhältnisses im Verlaufe eines Monats wird der Lohn nach den zum des Ein- und
 Lohn berechtigenden Tagen einschliesslich der Sonntage berechnet. Austritts
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 15
 
@@ -803,7 +803,7 @@ Monate vor Fälligkeit erklären, ob die Auszahlung gewünscht wird.
 C. 13. Monatslohn
 § 50. Der 13. Monatslohn wird jeweils im Dezember ausgerichtet. Auszahlung
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 17
 
@@ -899,7 +899,7 @@ kommen durch Lohnkürzung oder durch Anrechnung der Taggelder Unfall
 unter die Mindesthöhe gemäss dem massgebenden Bundesrecht und
 dem kantonalen Einführungsrecht fällt.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 19
 
@@ -996,7 +996,7 @@ an die Mittagsverpflegung, insbesondere an Lunch-Checks und die
 Vergünstigungen in Personalrestaurants.
 4 Wenn es im dienstlichen Interesse liegt, können Angestellte Drittpersonen einladen. Es werden die Gesamtkosten vergütet.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 21
 
@@ -1101,7 +1101,7 @@ Vom Beginn des Kalenderjahres an, in dem sie das
 60. Altersjahr vollenden
 6 Wochen
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 23
 
@@ -1196,7 +1196,7 @@ der eigenen Partnerschaft
 
 3 Arbeitstage
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 25
 
@@ -1318,7 +1318,7 @@ b. Stellensuche in gekündigter Stellung
 
 die notwendige Zeit,
 höchstens 5 Arbeitstage,
-weitergehende Zeitaufwendungen sind zu
+weiter gehende Zeitaufwendungen sind zu
 kompensieren
 
 c. Wohnungs- und Zimmerwechsel
@@ -1352,7 +1352,7 @@ Sinne von Abs. 1 und 2 beschäftigt sind, berücksichtigen, soweit möglich, bei
 kursen werden pro Kalenderjahr höchstens 20 Arbeitstage Urlaub Tätigkeiten
 gewährt. Den Instruktorinnen und Instruktoren sowie für Einsätze in
 Ernstfällen wird die notwendige Zeit gewährt.
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 27
 
@@ -1449,7 +1449,7 @@ den Mutterschaftsurlaub angerechnet.
 Gesuch der Angestellten unter Wahrung des Urlaubsanspruches reduziert werden, soweit die dienstlichen Verhältnisse es zulassen.
 4 Der Mutter kann zusätzlich unbezahlter Urlaub gewährt werden.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 29
 
@@ -1541,7 +1541,7 @@ Dienstaussetzung; die Abklärung erfolgt innerhalb der ersten zwei
 Monate Abwesenheit,
 b. bei Feststellung einer möglicherweise länger dauernden Leistungseinbusse am Arbeitsplatz, die auf Krankheit oder Unfall zurückgeführt werden kann.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 31
 
@@ -1630,7 +1630,7 @@ e. die Durchführung einer vertrauensärztlichen Untersuchung verweigert oder ve
 Personalamt oder das zuständige oberste kantonale Gericht den Lohn
 fest.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 33
 
@@ -1718,7 +1718,7 @@ Beendigung.30
 vorausgegangenen Kürzung, massgebend. Es besteht kein Anspruch
 auf Ausrichtung eines Dienstaltersgeschenkes.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 35
 
@@ -1726,7 +1726,7 @@ auf Ausrichtung eines Dienstaltersgeschenkes.
 
 Vollzugsverordnung zum Personalgesetz
 
-3 Weitergehende Leistungen für Hinterbliebene von Angestellten,
+3 Weiter gehende Leistungen für Hinterbliebene von Angestellten,
 die nicht der Versicherungskasse für das Staatspersonal4 angehört haben, sowie in andern Sonderfällen werden im Einzelfall von der Direktion im Einvernehmen mit dem Personalamt und vom zuständigen
 obersten kantonalen Gericht festgesetzt.
 
@@ -1809,7 +1809,7 @@ festgesetzt.
 Sonntage fallen, werden nicht nachgewährt. Die gleiche Regelung gilt
 sinngemäss für Ämter, in denen am Samstag oder Sonntag voll oder
 teilweise gearbeitet wird.
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 37
 
@@ -1904,7 +1904,7 @@ werden.
 Gründen möglich, gilt Arbeitsleistung gemäss Abs. 1 und 2 nicht als
 Überzeit.
 4 Als Überzeit gilt in jedem Fall die durch die Vorgesetzten angeordnete Beanspruchung an dienstfreien Tagen.
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 39
 
@@ -1990,12 +1990,12 @@ Zeitgutschrift von 20% zur Kompensation.
 Auffahrtstag, Pfingstmontag, 1. August, Weihnachtstag und Stephanstag sind einem Sonntag gleichgestellt.
 4 Bei regelmässiger Schicht-, Nacht-, Samstags- und Sonntagsarbeit
 wird die Vergütung gemäss Abs. 1 während Ferien und Mutterschaftsurlaub, bei Krankheit, Unfall sowie bei andern unverschuldeten und
-unfreiwilligen Arbeitsverhinderungen zusammen mit dem Lohn weiterausgerichtet.
+unfreiwilligen Arbeitsverhinderungen zusammen mit dem Lohn weiter ausgerichtet.
 § 133. 1 Die Direktionen, die obersten kantonalen Gerichte, die Pikettdienst
 dazu ermächtigten Ämter, Gerichte und das Notariatsinspektorat können bei besondern dienstlichen Verhältnissen für Angestellte Pikettdienst anordnen.
 2 Pikettdienst ist entweder Präsenzzeit am Arbeitsort oder Bereitschaft ausserhalb desselben.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 41
 
@@ -2082,7 +2082,7 @@ Arbeitszeugnis
 Arbeitszeugnissen können insbesondere die Personaldienste beauftragt werden.
 4 Für das Personal der Rechtspflege bestimmen die obersten kantonalen Gerichte die Zuständigkeiten.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 43
 
@@ -2163,7 +2163,7 @@ dung im Eigentum des Kantons. Bei Computerprogrammen liegt das rechte
 Computerausschliessliche Verwendungsrecht beim Kanton. Die Direktion kann programmen
 den Angestellten die Auswertung oder das Verwendungsrecht überlassen.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 45
 
@@ -2243,7 +2243,7 @@ k. erledigt weitere ihm zugewiesene Aufgaben im Personalbereich.
 Direktionen erheben dazu Kennzahlen.
 2 Das Personalamt wertet die Kennzahlen zuhanden des Regierungsrates aus, erstattet diesem regelmässig Bericht und schlägt Massnahmen vor.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 47
 
@@ -2333,7 +2333,7 @@ des Hochbauamtes unterstellt. Das Hausdienstpersonal für alle Gebäude und Räu
 zuständigen Direktionen beziehungsweise Organen der Rechtspflege
 bezeichneten Vorgesetzten der betreffenden Dienststelle unterstellt.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 49
 
@@ -2425,7 +2425,7 @@ Bezirksverwaltung, einschliesslich Universität und Fachhochschulen, der Dienstj
 den Gerichten und Notariaten vor dem Inkrafttreten dieser Verordnung Bestand hatten, werden ungeachtet des Beschäftigungsgrades für
 die Berechnung der Dienstjahre mit berücksichtigt.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 51
 
@@ -2513,8 +2513,12 @@ Kraft seit 1. Januar 2009.
 In Kraft seit 1. Januar 2009.
 32 Fassung gemäss RRB vom 17. Juni 2009 (OS 65, 103; ABl 2010, 106). In Kraft
 seit 1. Januar 2010.
+33 Fassung gemäss RRB vom 2. Dezember 2009 (OS 65, 1; ABl 2009, 2421). In
+Kraft seit 1. Juli 2010.
+34 Fassung gemäss Berichtigung vom 12. März 2010 (OS 65, 155). In Kraft seit
+1. Juli 2010.
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 53
 
@@ -2532,10 +2536,9 @@ Betriebsmitarbeiter/in
 Klasse 4
 Betriebsmitarbeiter/in
 Tierpflegergehilfe/-gehilfin
-Klasse 5
+Klasse 533
 Betriebsangestellte/r
 Büroangestellte/r
-Datatypist/in
 Facharbeiter/in
 Hauswirtschaftliche/r Angestellte/r
 Hilfskoch/-köchin
@@ -2544,10 +2547,9 @@ Magaziner/in
 Portier
 Technische/r Angestellte/r
 Tierpflegergehilfe/-gehilfin
-Klasse 612
+Klasse 633
 Betriebsangestellte/r
 Büroangestellte/r
-Datatypist/in
 Facharbeiter/in
 Hauswirtschaftliche/r Angestellte/r
 Hilfskoch/-köchin
@@ -2559,16 +2561,15 @@ Sicherheitsangestellte/r
 Technische/r Angestellte/r
 Tierpflegergehilfe/-gehilfin
 Waldarbeiter/in
+
 54
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-Klasse 712
+Klasse 733
 Betriebsangestellte/r
-Bibliotheksangestellte/r
-Datatypist/in
 Facharbeiter/in
 Gerichtsangestellte/r
 Hauswirtschaftliche/r Angestellte/r
@@ -2585,9 +2586,8 @@ Tierpflegergehilfe/-gehilfin
 Verwaltungsangestellte/r
 Waldarbeiter/in
 Weibel/in
-Klasse 812
+Klasse 833
 Betriebsangestellte/r
-Bibliotheksangestellte/r
 Chauffeur/Chauffeuse
 Datatypist/in
 Facharbeiter/in
@@ -2608,7 +2608,7 @@ Verwaltungsangestellte/r
 Waldarbeiter/in
 Weibel/in
 
-1. 4. 10 - 68
+1. 7. 10 - 69
 
 55
 
@@ -2616,21 +2616,22 @@ Weibel/in
 
 Vollzugsverordnung zum Personalgesetz
 
-Klasse 912
-Bibliotheksangestellte/r
+Klasse 933
 Chauffeur/Chauffeuse
-Chefdatatypist/in
+Dokumentalist/in
+Fachfrau/-mann Gesundheit
+Fachfrau/-mann Information und Dokumentation
 Gärtner/in
 Handwerker/in
 Hauswart/in
 Hauswirtschaftliche/r Angestellte/r
+Informatiker/in
 Koch/Köchin
 Laborant/in
 Landwirtschaftliche/r Angestellte/r
 Magaziner/in
 Medizinisch-Technische/r Angestellte/r
 Notariatssekretär/in
-Operator/in
 Pflegeassistent/in
 Pflegehelfer/in
 Portier mbA
@@ -2641,30 +2642,32 @@ Verwaltungssekretär/in
 Waldarbeiter/in
 Wasserbauarbeiter/in
 Weibel/in
-Klasse 1012
+Klasse 1033
 Bibliothekar/in
 Chauffeur/Chauffeuse
-Chefdatatypist/in
+Dokumentalist/in
 Equipenchef/in
+Fachfrau/-mann Gesundheit
+Fachfrau/-mann Information und Dokumentation
 Forstwart/in
 Gärtner/in
 Handwerker/in
 Hauswart/in
 Hauswirtschaftliche/r Equipenchef/in
+Informatiker/in
 Koch/Köchin
 Laborant/in
 Landwirtschaftliche/r Angestellte/r
 Magazinchef/in
-Medizinisch-Technische/r Assistent/in
-Notariatssekretär/in
-Operator/in
-Pflegeassistent/in
 56
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
+Medizinisch-Technische/r Assistent/in
+Notariatssekretär/in
+Pflegeassistent/in
 Portier mbA
 Sicherheitsangestellte/r
 Strassenwärter/in
@@ -2674,40 +2677,35 @@ Tierpfleger/in
 Verwaltungssekretär/in
 Wasserbauarbeiter/in
 Weibel/in
-Klasse 1112
+Klasse 1133
 Bibliothekar/in
 Chauffeur/Chauffeuse mbA
+Dokumentalist/in
 Equipenchef/in
+Fachfrau/-mann Gesundheit mbA
+Fachfrau/-mann Information und Dokumentation
 Forstwart/in
 Gärtner/in
 Handwerker/in
 Hauswart/in
 Hauswirtschaftliche/r Equipenchef/in
+Informatiker/in
 Koch/Köchin
 Laborant/in
 Landwirtschaftliche/r Angestellte/r mbA
 Magazinchef/in
 Medizinisch-Technische/r Assistent/in
 Notariatssekretär/in
-Operator/in
+Personalassistent/in
 Portier mbA
-Programmierer/in
 Strassenwärter/in mbA
 Technische/r Assistent/in
 Therapieassistent/in
 Tierpfleger/in
 Verwaltungssekretär/in
 Weibel/in
-Klasse 1212
-Aufseher/in
-Bibliothekar/in
-Chauffeur/Chauffeuse mbA
-Equipenchef/in
-Forstwart/in mbA
-Gärtner/in
-Hausmeister/in
-Hauswirtschaftliche/r Equipenchef/in
-1. 4. 10 - 68
+
+1. 7. 10 - 69
 
 57
 
@@ -2715,6 +2713,19 @@ Hauswirtschaftliche/r Equipenchef/in
 
 Vollzugsverordnung zum Personalgesetz
 
+Klasse 1233
+Aufseher/in
+Bibliothekar/in
+Chauffeur/Chauffeuse mbA
+Dokumentalist/in
+Equipenchef/in
+Fachfrau/-mann Gesundheit mbA
+Fachfrau/-mann Information und Dokumentation
+Forstwart/in mbA
+Gärtner/in
+Hausmeister/in
+Hauswirtschaftliche/r Equipenchef/in
+Informatiker/in
 Koch/Köchin
 Koch/Köchin mbA
 Krankenpfleger/in FA SRK
@@ -2724,13 +2735,9 @@ Landwirtschaftliche/r Angestellte/r mbA
 Magazinchef/in
 Medizinisch-Technische/r Assistent/in
 Notariatssekretär/in
-Operator/in
+Personalassistent/in
 Portier mbA
-Programmierer/in
 Rechnungsführer/in
-Rettungssanitäter/in
-Soldat der Berufsfeuerwehr
-Soldat der Flughafensicherheitspolizei
 Spezialhandwerker/in
 Strassenwärter/in mbA
 Technische/r Assistent/in
@@ -2738,52 +2745,57 @@ Tierpfleger/in
 Verwaltungssekretär/in
 Vorarbeiter/in
 Weibel/in
-Klasse 1312
+Klasse 1333
 Aspirant des Polizeikorps
 Aufseher/in
 Bibliothekar/in mbA
 Chauffeur/Chauffeuse mbA
-Chefoperator/in
-Diplomierte/r Krankenschwester/-pfleger Diplomniveau I
+Diplomierte/r Pflegefachfrau/-mann Diplomniveau I
+Dokumentalist/in mbA
+Fachfrau/-mann Gesundheit mbA
 Forstwart/in mbA
-Gefreiter der Berufsfeuerwehr
-Gefreiter der Flughafensicherheitspolizei
 Gruppenchef/in
 Handwerkermeister/in
-Hausmeister/in
-Hauswirtschaftliche/r Betriebsleiter/in
-Koch/Köchin mbA
-Krankenpfleger/in FA SRK mbA
-Laborant/in
-Laborant/in mbA
-Landwirtschaftliche/r Angestellte/r mbA
-Magazinchef/in
 58
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
+Hausmeister/in
+Hauswirtschaftliche/r Betriebsleiter/in
+Informatiker/in mbA
+Koch/Köchin mbA
+Krankenpfleger/in FA SRK mbA
+Laborant/in
+Laborant/in mbA
+Landwirtschaftliche/r Angestellte/r mbA
+Magazinchef/in
 Medizinisch-Technische/r Assistent/in
 Medizinisch-Technische/r Assistent/in mbA
 Notariatssekretär/in mbA
 Obergärtner/in
-Programmierer/in
+Personalassistent/in
+Personalfachverantwortliche/r
 Rechnungsführer/in
 Rettungssanitäter/in
 Spezialhandwerker/in
 Techniker/in
-Technische/r Operationsassistent/in
 Therapeut/in
 Verwaltungsassistent/in
 Verwaltungssekretär/in mbA
 Vorarbeiter/in
-Klasse 1412
+Klasse 1433
+Aktivierungsfachfrau/-mann HF
+Arbeitsagoge/-agogin
 Aufseher/in mbA
+Bewegungs- und Tanztherapeut/in HF
 Bibliothekar/in mbA
-Chefoperator/in
-Diplomierte/r Krankenschwester/-pfleger Diplomniveau I mbA
-Diplomierte/r Krankenschwester/-pfleger Diplomniveau II
+Biomedizinische/r Analytiker/in HF
+Diplomierte/r Pflegefachfrau/-mann Diplomniveau I mbA
+Dokumentalist/in mbA
+Fachfrau/-mann für medizinisch-technische Radiologie HF
+Fachfrau/-mann Operationstechnik HF
 Förster/in
 Gefreiter des Polizeikorps
 Gruppenchef/in
@@ -2791,10 +2803,17 @@ Handwerkermeister/in
 Hausmeister/in
 Hauswirtschaftliche/r Betriebsleiter/in
 Hebamme
+Informatiker/in mbA
 Instruktor/in des Zivilschutzes
+1. 7. 10 - 69
+
+59
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz
+
 Koch/Köchin mbA
-Korporal der Berufsfeuerwehr
-Korporal der Flughafensicherheitspolizei
 Laborant/in mbA
 Landwirtschaftliche/r Betriebsleiter/in
 Leitende/r Medizinisch-Technische/r Assistent/in
@@ -2803,36 +2822,32 @@ Materialverwalter/in
 Medizinisch-Technische/r Assistent/in mbA
 Notariatssekretär/in mbA
 Obergärtner/in
+Orthoptist/in HF
+Personalfachverantwortliche/r
+Pflegefachfrau/-mann HF
 Polizeisoldat des Polizeikorps
-Programmierer/in
 Rechnungsführer/in
 Revisionsassistent/in
-1. 4. 10 - 68
-
-59
-
-177.111
-
-Vollzugsverordnung zum Personalgesetz
-
-Sozialarbeiter/in
-Sozialpädagoge/-pädagogin
+Sozialpädagoge/-pädagogin HF
 Spezialhandwerker/in
 Techniker/in
-Technische/r Operationsassistent/in mbA
 Therapeut/in
 Therapeut/in mbA
 Verwaltungsassistent/in
 Verwaltungssekretär/in mbA
 Vorarbeiter/in
-Klasse 1512
+Klasse 1533
+Aktivierungsfachfrau/-mann HF
+Arbeitsagoge/-agogin
 Aufseher/in mbA
+Ausbildner/in
 Betriebsleiter/in
+Bewegungs- und Tanztherapeut/in HF
 Bibliothekar/in mbA
-Chefoperator/in
-Diplomierte/r Krankenschwester/-pfleger Diplomniveau II
-mit Zusatzausbildung
-Diplomierte/r Krankenschwester/-pfleger Diplomniveau II mbA
+Biomedizinische/r Analytiker/in HF
+Dokumentalist/in mbA
+Fachfrau/-mann für medizinisch-technische Radiologie HF
+Fachfrau/-mann Operationstechnik HF
 Fischereiaufseher/in
 Förster/in
 Gruppenchef/in
@@ -2840,6 +2855,13 @@ Handwerkermeister/in
 Hauswirtschaftliche/r Betriebsleiter/in
 Hebamme
 Hebamme mbA
+Informatiker/in mbA
+60
+
+Vollzugsverordnung zum Personalgesetz
+
+177.111
+
 Instruktor/in des Zivilschutzes
 Koch/Köchin mbA
 Korporal des Polizeikorps
@@ -2854,39 +2876,52 @@ Notariatsassistent/in
 Oberaufseher/in
 Obergärtner/in
 Oberpfleger/in am Tierspital
+Orthoptist/in HF
+Personalberater/in RAV
+Personalfachverantwortliche/r
+Pflegefachfrau/-mann HF
 Programmierer/in mbA
 Rechnungssekretär/in
 Revisionsassistent/in
-Sozialarbeiter/in
-60
+Sozialpädagoge/-pädagogin HF
+Techniker/in
+Therapeut/in mbA
+Verwaltungsassistent/in
+Verwaltungssekretär/in mbA
+Klasse 1633, 34
+Adjunkt/in
+Aktivierungsfachfrau/-mann HF mbA
+Architekt/in
+Ausbildner/in
+Berufsberater/in
+Bewegungs- und Tanztherapeut/in HF mbA
+Biomedizinische/r Analytiker/in HF mbA
+Controller/in
+Ergotherapeut/in FH
+Ernährungsberater/in FH
+Fachfrau/-mann für medizinisch-technische Radiologie HF mbA
+Fachfrau/-mann Operationstechnik HF mbA
+Hauswirtschaftliche/r Betriebsleiter/in mbA
+Hebamme mbA
+Hebamme/Geburtshelfer FH
+Informatikspezialist/in
+1. 7. 10 - 69
 
-Vollzugsverordnung zum Personalgesetz
+61
 
 177.111
 
-Sozialpädagoge/-pädagogin
-Techniker/in
-Technische/r Operationsassistent/in mbA
-Therapeut/in mbA
-Unterrichtsassistent/in
-Verwaltungsassistent/in
-Verwaltungssekretär/in mbA
-Wachtmeister der Berufsfeuerwehr
-Wachtmeister der Flughafensicherheitspolizei
-Klasse 1612
-Berufsberater/in
-Chefoperator/in
-Diplomierte/r Krankenschwester/-pfleger Diplomniveau II
-mit Zusatzausbildung mbA
-Hauswirtschaftliche/r Betriebsleiter/in mbA
-Hebamme mbA
+Vollzugsverordnung zum Personalgesetz
+
+Informations- und Dokumentationsspezialist/in
+Ingenieur/in
 Instruktor/in des Zivilschutzes
+Juristische/r Sekretär/in
 Küchenchef/in
 Laborant/in mbA
 Landwirtschaftliche/r Betriebsleiter/in
 Leitende/r Bibliothekar/in
 Leitende/r Medizinisch-Technische Assistent/in
-Leitender Therapeut/in
 Leiter/in Gebärabteilung
 Leiter/in Labor
 Materialverwalter/in
@@ -2895,42 +2930,53 @@ Notariatsassistent/in
 Notariatssekretär/in mbA
 Oberaufseher/in
 Oberpfleger/in am Tierspital
-Pflegeexperte/-in Höfa II mit beratender Funktion
-Programmierer/in mbA
+Organisator/in
+Orthoptist/in HF mbA
+Personalberater/in RAV
+Personalfachverantwortliche/r
+Pflegefachfrau/-mann HF mbA
+Pflegefachfrau/-mann HF mit Zusatzausbildung
+Pflegefachfrau/-mann FH
+Pflegeexperte/-in
+Physiotherapeut/in FH
 Psychologe/-login
 Rechnungssekretär/in
 Revisionsassistent/in
+Revisor/in
 Sektorleiter/in
 Sozialarbeiter/in
-Sozialpädagoge/-pädagogin
-Stationsleiter/in
+Sozialpädagoge/-pädagogin FH
+Sozialpädagoge/-pädagogin HF mbA
+Steuerkommissär/in
 Techniker/in
 Therapeut/in mbA
-Unterrichtsassistent/in
-1. 4. 10 - 68
-
-61
-
-177.111
-
-Vollzugsverordnung zum Personalgesetz
-
 Verwaltungsassistent/in
 Verwaltungssekretär/in mbA
 Wachtmeister des Polizeikorps
-Wachtmeister mbA der Flughafensicherheitspolizei
 Werkstattchef/in
-Zugführer/in der Berufsfeuerwehr
-Klasse 1712
+Wissenschaftliche/r Mitarbeiter/in
+
+62
+
+Vollzugsverordnung zum Personalgesetz
+
+177.111
+
+Klasse 1733
 Adjunkt/in
+Aktivierungsfachfrau/-mann HF mbA
 Architekt/in
 Assistent/in
 Berufsberater/in
+Bewegungs- und Tanztherapeut/in HF mbA
 Controller/in
-Feldweibel der Flughafensicherheitspolizei
+Ergotherapeut/in FH mbA
+Ernährungsberater/in FH mbA
 Gefängnisverwalter/in
 Hauswirtschaftliche/r Betriebsleiter/in mbA
-Informatiker/in
+Hebamme/Geburtshelfer FH mbA
+Informatikspezialist/in
+Informations- und Dokumentationsspezialist/in
 Ingenieur/in
 Inspektor/in
 Instruktor/in des Zivilschutzes
@@ -2938,76 +2984,29 @@ Juristische/r Sekretär/in
 Juristische/r Sekretär/in an einem Bezirksgericht
 Küchenchef/in
 Leitende/r Bibliothekar/in
-Leitende/r Medizinisch-Technische/r Assistent/in
-Leitender Pfleger/Leitende Schwester
-Leitende/r Therapeut/in
+Leiter/in Abteilung/Bereich Pflege
+Leiter/in Biomedizinische Analytik
 Leiter/in Gebärabteilung
 Leiter/in Labor
+Leiter/in medizinisch-technische Radiologie
+Leiter/in Operationstechnik
+Leiter/in Therapie
 Logopäde/-pädin
 Notariatsassistent/in
 Oberaufseher/in
 Organisator/in
-Pflegeexperte/-in Höfa II mit beratender Funktion
-Programmier/in mbA
+Orthoptist/in HF mbA
+Personalfachverantwortliche/r
+Pflegeexperte/-in
+Pflegefachfrau/-mann FH mbA
+Pflegefachfrau/-mann mit Zusatzausbildung mbA
+Physiotherapeut/in FH mbA
 Psychologe/-login
 Rechnungssekretär/in
 Revisor/in
 Sektorleiter/in
-Stationsleiter/in
-Stellvertreter/in des/der Pikettchefs/-chefin der Berufsfeuerwehr
-Stellvertreter/in des/der Sanitätschefs/-chefin
-Steuerkommissär/in
-Therapeut/in mbA
-62
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
-Wachtmeister mbA des Polizeikorps
-Werkstattchef/in
-Wissenschaftliche/r Bibliothekar/in
-Wissenschaftliche/r Mitarbeiter/in
-Klasse 1812
-Abteilungschef/in
-Adjunkt/in
-Architekt/in
-Assistent/in
-Assistenzarzt/-ärztin
-Berufsberater/in für Mittelschüler und Studenten
-Berufsberater/in
-Chefinstruktor/in des Zivilschutzes
-Controller/in
-Feldweibel des Polizeikorps
-Feldweibel mbA der Flughafensicherheitspolizei
-Gefängnisverwalter/in
-Hauswirtschaftliche/r Betriebsleiter/in mbA
-Informatiker/in
-Ingenieur/in
-Inspektor/in
-Juristische/r Sekretär/in
-Juristische/r Sekretär/in an einem Bezirksgericht
-Küchenchef/in
-Lehrer/in für Spitalberufe
-Leitende/r Bibliothekar/in
-Leitende/r Medizinisch-Technische/r Assistent/in
-Leitende/r Pfleger/Schwester
-Leitende/r Therapeut/in
-Leiter/in Gebärabteilung
-Leiter/in Labor
-Logopäde/-pädin
-Notariatsassistent/in
-Notar/-Stellvertreter/in
-Organisator/in
-Pflegeexperte/-in Höfa II mit beratender Funktion
-Pikettchef/in der Berufsfeuerwehr
-Psychologe/-login
-Rechnungssekretär/in
-Revisor/in
-Sanitätschef/in
-Sektorleiter/in
-Stationsleiter/in
-1. 4. 10 - 68
+Sozialarbeiter/in
+1. 7. 10 - 69
 
 63
 
@@ -3015,96 +3014,99 @@ Stationsleiter/in
 
 Vollzugsverordnung zum Personalgesetz
 
+Sozialpädagoge/-pädagogin FH mbA
+Sozialpädagoge/-pädagogin HF mbA
 Steuerkommissär/in
+Therapeut/in mbA
+Wachtmeister mbA des Polizeikorps
 Werkstattchef/in
 Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mitarbeiter/in
-Klasse 1912
+Klasse 1833
 Abteilungschef/in
 Adjunkt/in
-Adjutant der Flughafensicherheitspolizei
 Architekt/in
-Assistenzarzt/-ärztin
-Berufsberater/in für Mittelschulen und Studenten
-Chef/in des Rechnungswesens
+Assistent/in
+Ausbildungsleiter/in
+Berufsberater/in
 Chefinstruktor/in des Zivilschutzes
 Controller/in
-Feldweibel mbA des Polizeikorps
+Ergotherapeut/in FH mbA
+Ernährungsberater/in FH mbA
+Feldweibel des Polizeikorps
 Gefängnisverwalter/in
-Informatiker/in
+Hauswirtschaftliche/r Betriebsleiter/in mbA
+Informatikspezialist/in
+Informations- und Dokumentationsspezialist/in
 Ingenieur/in
 Inspektor/in
 Juristische/r Sekretär/in
-Juristische/r Sekretär/in an einem obersten kantonalen Gericht
 Juristische/r Sekretär/in an einem Bezirksgericht
-Lehrer/in für Spitalberufe
-Leitende/r Medizinisch-Technische/r Assistent/in
-Leitende/r Pfleger/Schwester
-Leitende/r Therapeut/in
+Küchenchef/in
+Leitende/r Bibliothekar/in
+Leiter/in Abteilung/Bereich Pflege
+Leiter/in Biomedizinische Analytik
 Leiter/in Gebärabteilung
 Leiter/in Labor
+Leiter/in medizinisch-technische Radiologie
+Leiter/in Operationstechnik
+Leiter/in Therapie
 Logopäde/-pädin
+Notariatsassistent/in
 Notar/-Stellvertreter/in
-Oberassistent/in
-Oberpfleger/Oberschwester
 Organisator/in
-Psychologe/-login
-Revisor/in
-Schulleiter/in
-Sektorleiter/in
-Steuerkommissär/in
-Wissenschaftliche/r Bibliothekar/in
-Wissenschaftliche/r Mitarbeiter/in
-
+Personalbereichsleiter/in
+Pflegeexperte/-in
 64
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-Klasse 2012
-Abteilungschef/in
-Adjutant des Polizeikorps
-Adjunkt/in
-Architekt/in
-Berufsberater/in für Mittelschüler und Studenten
-Bezirksgerichtsschreiber/in
-Bezirksratsschreiber/in
-Chef/in des Rechnungswesens
-Controller/in
-Habilitierte/r Oberassistent/in
-Informatiker/in
-Informatik-Controller/in
-Ingenieur/in
-Juristische/r Sekretär/in
-Juristische/r Sekretär/in an einem obersten kantonalen Gericht
-Leitende/r Medizinisch-Technische/r Assistent/in
-Leitende/r Therapeut/in
-Leiter/in Labor
-Leiter/in des Pflegedienstes
-Notar/-Stellvertreter/in
-Oberarzt/-ärztin
-Oberassistent/in
-Oberpfleger/Oberschwester
-Organisator/in
+Physiotherapeut/in FH mbA
 Psychologe/-login
+Rechnungssekretär/in
 Revisor/in
-Schulleiter/in
-Stellvertreter/in des/der Kommandanten/Kommandantin der Berufsfeuerwehr
+Sanitätschef/in
+Sektorleiter/in
+Sozialarbeiter/in mbA
+Sozialpädagoge/-pädagogin FH mbA
 Steuerkommissär/in
+Werkstattchef/in
 Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mitarbeiter/in
-Klasse 2112
+Klasse 1933
 Abteilungschef/in
-Adjunkt/in mbA
-Architekt/in mbA
-Bezirksgerichtsschreiber/in
-Bezirksratsschreiber/in
+Adjunkt/in
+Architekt/in
+Assistenzarzt/-ärztin
+Ausbildungsleiter/in
+Berufsberater/in mbA
 Chef/in des Rechnungswesens
-Controller/in mbA
-Habilitierte/r Oberassistent/in
-
-1. 4. 10 - 68
+Chefinstruktor/in des Zivilschutzes
+Controller/in
+Feldweibel mbA des Polizeikorps
+Gefängnisverwalter/in
+Informatikspezialist/in
+Informations- und Dokumentationsspezialist/in
+Ingenieur/in
+Inspektor/in
+Juristische/r Sekretär/in
+Juristische/r Sekretär/in an einem Bezirksgericht
+Juristische/r Sekretär/in an einem obersten kantonalen Gericht
+Leiter/in Abteilung/Bereich Pflege
+Leiter/in Biomedizinische Analytik
+Leiter/in Gebärabteilung
+Leiter/in Labor
+Leiter/in medizinisch-technische Radiologie
+Leiter/in Operationstechnik
+Leiter/in Therapie
+Logopäde/-pädin
+Notar/-Stellvertreter/in
+Oberassistent/in
+Organisator/in
+Personalbereichsleiter/in
+1. 7. 10 - 69
 
 65
 
@@ -3112,35 +3114,112 @@ Habilitierte/r Oberassistent/in
 
 Vollzugsverordnung zum Personalgesetz
 
-Informatiker/in mbA
+Pflegewissenschafter/in
+Physiowissenschafter/in
+Psychologe/-login
+Revisor/in
+Sektorleiter/in
+Sozialarbeiter/in mbA
+Steuerkommissär/in
+Wissenschaftliche/r Bibliothekar/in
+Wissenschaftliche/r Mitarbeiter/in
+Klasse 2033
+Abteilungschef/in
+Adjutant des Polizeikorps
+Adjunkt/in
+Architekt/in
+Assistenzarzt/-ärztin
+Berufsberater/in mbA
+Bezirksgerichtsschreiber/in
+Bezirksratsschreiber/in
+Chef/in des Rechnungswesens
+Controller/in
+Habilitierte/r Oberassistent/in
+Informatik-Controller/in
+Informatikspezialist/in
+Informations- und Dokumentationsspezialist/in
+Ingenieur/in
+Juristische/r Sekretär/in
+Juristische/r Sekretär/in an einem obersten kantonalen Gericht
+Leiter/in Abteilung/Bereich Pflege
+Leiter/in biomedizinische Analytik
+Leiter/in des Pflegedienstes
+Leiter/in Gebärabteilung
+Leiter/in Labor
+Leiter/in medizinisch-technische Radiologie
+Leiter/in Therapie
+Notar/-Stellvertreter/in
+Oberassistent/in
+Organisator/in
+Personalbereichsleiter/in
+Pflegewissenschafter/in
+Physiowissenschafter/in
+Psychologe/-login
+Revisor/in
+Schulleiter/in
+66
+
+Vollzugsverordnung zum Personalgesetz
+
+177.111
+
+Spitalarzt/-ärztin
+Steuerkommissär/in
+Wissenschaftliche/r Bibliothekar/in
+Wissenschaftliche/r Mitarbeiter/in
+Klasse 2133
+Abteilungschef/in
+Adjunkt/in mbA
+Architekt/in mbA
+Assistenzarzt/-ärztin
+Bezirksgerichtsschreiber/in
+Bezirksratsschreiber/in
+Chef/in des Rechnungswesens
+Controller/in mbA
+Habilitierte/r Oberassistent/in
+Informatikspezialist/in mbA
+Informations- und Dokumentationsspezialist/in mbA
 Ingenieur/in mbA
 Juristische/r Sekretär/in mbA
 Juristische/r Sekretär/in mbA an einem obersten kantonalen Gericht
-Leitende/r Therapeut/in
-Kommandant/in der Berufsfeuerwehr
-Kreiskommandant/in
 Leitende/r Psychologe/-login
+Leiter/in Abteilung/Bereich Pflege
+Leiter/in Biomedizinische Analytik
 Leiter/in des Pflegedienstes
+Leiter/in Fachentwicklung Pflege
+Leiter/in Fachentwicklung Physiotherapie
+Leiter/in medizinisch-technische Radiologie
+Leiter/in Therapie
 Leutnant des Polizeikorps
 Notar/in-Stellvertreter/in
 Oberarzt/-ärztin
 Oberassistent/in
-Oberpfleger/Oberschwester
+Personalbereichsleiter/in
 Revisor/in mbA
+Spitalarzt/-ärztin
 Steuerkommissär/in mbA
 Wissenschaftliche/r Abteilungsleiter/in
 Wissenschaftliche/r Bibliothekar/in mbA
 Wissenschaftliche/r Mitarbeiter/in mbA
-Klasse 22
+Klasse 2233
 Abteilungschef/in
 Adjunkt/in mbA
 Architekt/in mbA
+1. 7. 10 - 69
+
+67
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz
+
 Bezirksgerichtsschreiber/in
 Chef/in des Rechnungswesens
 Chef/in Zentrale Dienste/Logistik
 Controller/in mbA
 Habilitierte/r Oberassistent/in
-Informatiker/in mbA
+Informatikspezialist/in mbA
+Informations- und Dokumentationsspezialist/in mbA
 Ingenieur/in mbA
 Jugendsekretär/in
 Juristische/r Sekretär/in mbA
@@ -3153,25 +3232,21 @@ Notar/in-Stellvertreter/in
 Oberarzt/-ärztin
 Oberleutnant des Polizeikorps
 Revisor/in mbA
+Spitalarzt/-ärztin
 Stellvertreter/in des/der Betreibungsinspektors/-inspektorin
 Steuerkommissär/in mbA
-66
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
 Wissenschaftliche/r Abteilungsleiter/in
 Wissenschaftliche/r Bibliothekar/in mbA
 Wissenschaftliche/r Mitarbeiter/in mbA
-Klasse 23
+Klasse 2333
 Abteilungschef/in
 Adjunkt/in mbA
 Architekt/in mbA
 Betreibungsinspektor/in
 Chef/in des Rechnungswesens
 Controller/in mbA
-Informatiker/in mbA
+Informatikspezialist/in mbA
+Informations- und Dokumentationsspezialist/in mbA
 Ingenieur/in mbA
 Jugendanwalt/-anwältin
 Jugendsekretär/in
@@ -3181,10 +3256,18 @@ Leitende/r Psychologe/-login
 Leiter/in des Pflegedienstes
 Notar/in
 Oberarzt/-ärztin
+68
+
+Vollzugsverordnung zum Personalgesetz
+
+177.111
+
+Revisor/in mbA
 Statthalter/in
+Steuerkommissär/in mbA
 Wissenschaftliche/r Abteilungsleiter/in
 Wissenschaftliche/r Mitarbeiter/in mbA
-Klasse 2419
+Klasse 2433
 Amtschef/in
 Bezirksrichter/in
 Chef/in Fach- und Rechtsdienst
@@ -3197,21 +3280,12 @@ Hauptabteilungschef/in
 Hauptmann des Polizeikorps
 Jugendanwalt/-anwältin
 Kanzleivorstand
-Kirchenratsschreiber
-Leitende/r Arzt/Ärztin
 Leiter/in des Pflegedienstes
 Notar/in
+Oberarzt/-ärztin
 Staatsanwalt/-anwältin
 Statthalter/in
-1. 4. 10 - 68
-
-67
-
-177.111
-
-Vollzugsverordnung zum Personalgesetz
-
-Klasse 2519
+Klasse 2533
 Amtschef/in
 Bezirksrichter/in
 Chefrevisor/in
@@ -3221,10 +3295,21 @@ Jugendanwalt/-anwältin
 Kanzleichef/in der Baurekurskommissionen
 Leitende/r Arzt/Ärztin
 Notariatsinspektor/in
+Oberarzt/-ärztin
 Staatsanwalt/-anwältin
 Staatsarchivar/in
+Statthalter/in
 Stellvertreter/in des/der Generalsekretärs/-sekretärin
 Verwaltungsdirektor/in
+
+1. 7. 10 - 69
+
+69
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz
+
 Klasse 2619
 Amtschef/in
 Bezirksrichter/in
@@ -3251,27 +3336,18 @@ Klasse 28
 Amtschef/in
 Chefarzt/-ärztin
 Generalsekretär/in
-68
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
 Oberstleutnant des Polizeikorps
 Präsident/in des Bezirksgerichts Zürich
 Verwaltungsdirektor/in
-Klasse 2919
+Klasse 2933
 Chef/in des Steueramtes
-Direktor/in der Flughafendirektion
 Kommandant/in (Oberst) des Polizeikorps
 Leitende/r Oberstaatsanwalt/-anwältin
-Präsident/in des Kirchenrates
 Staatsschreiber/in
-Verwaltungsdirektor/in des Universitätsspitals
 
-1. 4. 10 - 68
+70
 
-69
+1. 7. 10 - 69
 
 Lohnstufe 29
 Lohnstufe 28
@@ -3746,11 +3822,11 @@ Anhang 2:32
 64 983 68 649 72 707
 62 683 66 215 70 128
 
+Vollzugsverordnung zum Personalgesetz
+
 177.111
 
-70
-
-Vollzugsverordnung zum Personalgesetz
+71
 
 Lohnstufe 29
 Lohnstufe 28
@@ -3848,10 +3924,8 @@ Lohnklasse
 
 Beträge der Lohnklassen
 
-Vollzugsverordnung zum Personalgesetz
-
-1. 4. 10 - 68
-
 177.111
 
-71
+72
+
+Vollzugsverordnung zum Personalgesetz
