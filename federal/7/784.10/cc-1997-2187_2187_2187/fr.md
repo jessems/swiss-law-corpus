@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187"
 title: "Loi du 30 avril 1997 sur les télécommunications (LTC)"
 short: "LTC"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20080801-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur les télécommunications
 784.10
 
 (LTC)
-du 30 avril 1997 (Etat le 1er août 2008)
+du 30 avril 1997 (Etat le 1er juillet 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 36 de la constitution1,2
@@ -57,12 +57,12 @@ du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 6 oct. 2000 sur la surveillance de la
 correspondance par poste et télécommunication, en vigueur depuis le 1er janv. 2002
-(RS 780.1).
+(RO 2001 3096; FF 1998 3689).
 3
 FF 1996 III 1361
 4
 Introduite par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 
 1
 
@@ -89,8 +89,7 @@ représentations de tout autre type destinés aux êtres humains, aux autres
 
 b.
 
-service de télécommunication: la transmission d’informations pour le
-compte de tiers au moyen de techniques de télécommunication;
+service de télécommunication: la transmission d’informations pour le compte de tiers au moyen de techniques de télécommunication;
 
 c.
 
@@ -122,14 +121,14 @@ de télécommunication et qui ouvre l’accès aux services de tiers;
 2
 
 Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 24 mars 2006 sur la radio et la
-télévision, en vigueur depuis le 1er avril 2007 (RS 784.40).
+télévision, en vigueur depuis le 1er avril 2007 (RO 2007 737; FF 2003 1425).
 RS 784.40
 Introduite par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduite par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 
 784.10
 
@@ -179,14 +178,14 @@ de télécommunication.
 14
 
 Introduite par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduite par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduite par le ch. II 2 de l’annexe à la LF du 24 mars 2006 sur la radio et la télévision,
-en vigueur depuis le 1er avril 2007 (RS 784.40).
+en vigueur depuis le 1er avril 2007 (RO 2007 737; FF 2003 1425).
 RS 784.40
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 
 3
 
@@ -272,14 +271,14 @@ accès aux canalisations de câbles, dans la mesure où ces dernières ont une
 capacité suffisante.
 
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon l’art. 106 ch. 2 de l’annexe à la LF du 24 mars 2006 sur la radio et
-la télévision, en vigueur depuis le 1er avril 2007 (RS 784.40).
+la télévision, en vigueur depuis le 1er avril 2007 (RO 2007 737; FF 2003 1425).
 RS 784.40
 Abrogés par le ch. I de la loi du 24 mars 2006, avec effet au 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon l’art. 106 ch. 2 de l’annexe à la LF du 24 mars 2006 sur la radio et
-la télévision, en vigueur depuis le 1er avril 2007 (RS 784.40).
+la télévision, en vigueur depuis le 1er avril 2007 (RO 2007 737; FF 2003 1425).
 
 784.10
 
@@ -339,11 +338,11 @@ miques ou en raison de considérations tenant à la qualité ou à la sécurité
 22
 
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 
 5
 
@@ -404,11 +403,11 @@ ajoutée supporte les frais de la procédure, déduction faite de cet émolument
 6
 
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 
 784.10
 
@@ -475,13 +474,13 @@ données sensibles et les profils de la personnalité acquis au cours de procéd
 29
 
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 
 7
 
@@ -548,9 +547,9 @@ public. La procédure se déroule selon les principes de l’objectivité, de la
 8
 
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 
 784.10
 
@@ -610,17 +609,17 @@ c.37
 des postes téléphoniques payants publics en nombre suffisant;
 
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 
 9
 
@@ -685,14 +684,14 @@ Art. 1842
 10
 
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Abrogée par le ch. 5 de l’annexe à la loi du 13 déc. 2002 sur l’égalité pour les handicapés,
-avec effet au 1er janv. 2004 (RS 151.3).
+avec effet au 1er janv. 2004 (RO 2003 4487; FF 2001 1605).
 Introduit par le ch. 5 de l’annexe à la loi du 13 déc. 2002 sur l’égalité pour les handicapés,
-en vigueur depuis le 1er janv. 2004 (RS 151.3).
+en vigueur depuis le 1er janv. 2004 (RO 2003 4487; FF 2001 1605).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 Abrogé par le ch. I de la loi du 24 mars 2006, avec effet au 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 
 784.10
 
@@ -751,17 +750,17 @@ qui recense leurs abonnés.
 48
 
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 
 11
 
@@ -827,9 +826,9 @@ mis en œuvre pour utiliser les fréquences sont de faible importance.
 12
 
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 
 784.10
 
@@ -895,12 +894,12 @@ c.
 
 la consultation des pièces (art. 26 à 28 PA);
 Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 24 mars 2006 sur la radio et la
-télévision, en vigueur depuis le 1er avril 2007 (RS 784.40).
+télévision, en vigueur depuis le 1er avril 2007 (RO 2007 737; FF 2003 1425).
 RS 784.40
 Introduit par le ch. II 2 de l’annexe à la LF du 24 mars 2006 sur la radio et la télévision,
-en vigueur depuis le 1er avril 2007 (RS 784.40).
+en vigueur depuis le 1er avril 2007 (RO 2007 737; FF 2003 1425).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 RS 172.021
 
 13
@@ -971,19 +970,19 @@ préserver des intérêts publics importants.
 14
 
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 
 784.10
 
@@ -1043,9 +1042,9 @@ enregistrement doit être immédiatement détruit.
 64
 
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 24 mars 2006 sur la radio et la
-télévision, en vigueur depuis le 1er avril 2007 (RS 784.40).
+télévision, en vigueur depuis le 1er avril 2007 (RO 2007 737; FF 2003 1425).
 
 15
 
@@ -1107,9 +1106,9 @@ dédommagement.
 16
 
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 
 784.10
 
@@ -1173,10 +1172,10 @@ dans cet état. Le Conseil fédéral peut définir des exceptions.69
 69
 
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 RS 946.51
 Phrase introduite par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 
 17
 
@@ -1216,10 +1215,10 @@ Perturbations
 radiodiffusion, l’office peut contraindre l’exploitant à la modifier à ses propres frais
 ou à en suspendre l’exploitation, même si elle répond aux prescriptions relatives à
 l’offre, à la mise sur le marché, à la mise en service, à la mise en place et à l’exploitation qui lui sont applicables.
-1bis Si plusieurs installations de télécommunication d’un même modèle perturbent
-les télécommunications ou la radiodiffusion, l’office peut provisoirement en limiter
-ou en interdire l’offre et la mise sur le marché, même si ce modèle répond aux
-prescriptions relatives à l’offre et à la mise sur le marché.71
+1bis L’office peut limiter ou interdire l’offre et la mise sur le marché d’installations
+de radiocommunication qui perturbent ou peuvent perturber les utilisations du spectre des fréquences nécessitant une protection accrue. Il peut prendre ces mesures
+même si ces installations répondent aux prescriptions relatives à l’offre et à la mise
+sur le marché.71
 1ter Le Conseil fédéral définit les conditions dans lesquelles la police et les autorités
 
 d’exécution des peines peuvent, afin de garantir la sécurité publique, mettre en
@@ -1228,19 +1227,20 @@ d’autres intérêts publics ou aux intérêts de tiers.72
 2 Pour déterminer l’origine des perturbations des télécommunications et de la radio-
 
 diffusion, l’office a accès à toutes les installations de télécommunication.
-
 70
 71
+
 72
 
 18
 
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
+Introduit par le ch. I de la loi du 24 mars 2006 (RO 2007 921; FF 2003 7245).
+Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
-Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 
 784.10
 
@@ -1297,15 +1297,15 @@ a.
 le locataire ou le fermier renonce d’emblée à utiliser un nouveau raccordement;
 
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Introduit par le ch. II 2 de l’annexe à la LF du 24 mars 2006 sur la radio et la télévision,
-en vigueur depuis le 1er avril 2007 (RS 784.40).
+en vigueur depuis le 1er avril 2007 (RO 2007 737; FF 2003 1425).
 
 19
 
@@ -1361,11 +1361,11 @@ câbles d’un fournisseur de services de télécommunication est responsable du
 
 RS 711
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 
 784.10
 
@@ -1434,9 +1434,9 @@ redevance de concession correspond au montant offert, déduction faite des émol
 84
 
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 24 mars 2006 sur la radio et la
-télévision, en vigueur depuis le 1er avril 2007 (RS 784.40).
+télévision, en vigueur depuis le 1er avril 2007 (RO 2007 737; FF 2003 1425).
 RS 784.40
 
 21
@@ -1523,7 +1523,7 @@ directement ou indirectement.
 22
 
 Nouvelle teneur selon l’art. 106 ch. 2 de l’annexe à la LF du 24 mars 2006 sur la radio et
-la télévision, en vigueur depuis le 1er avril 2007 (RS 784.40).
+la télévision, en vigueur depuis le 1er avril 2007 (RO 2007 737; FF 2003 1425).
 
 784.10
 
@@ -1581,13 +1581,13 @@ raccordement appelant.89
 89
 
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 Abrogé par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 
 23
 
@@ -1655,12 +1655,12 @@ de protection et de sauvetage ainsi que des états-majors civils de conduite. Il
 24
 
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 RS 241
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 
 784.10
 
@@ -1669,9 +1669,9 @@ Loi
 mente l’indemnisation en tenant équitablement compte de l’intérêt qui en résulte
 pour le fournisseur.
 2 Si une situation extraordinaire l’exige, le Conseil fédéral peut réquisitionner le personnel nécessaire. Concernant les installations de télécommunication, les dispositions sur la réquisition sont réservées.
-3 L’art. 91 de la loi fédérale du 3 février 1995 sur l’armée et l’administration mili-
+3 L’art. 91 de la loi fédérale du 3 février 1995 sur l’armée et l’administration militai-
 
-taire94 concernant le pouvoir de disposition du général est réservé.
+re94 concernant le pouvoir de disposition du général est réservé.
 Art. 48
 
 Restriction des télécommunications
@@ -1721,9 +1721,9 @@ puni d’une peine privative de liberté de trois ans au plus ou d’une peine p
 
 RS 510.10
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+(RO 2007 921; FF 2003 7245).
+Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 
 25
 
@@ -1793,14 +1793,14 @@ Les art. 14 à 18 de la loi fédérale du 22 mars 1974 sur le droit pénal admin
 sont applicables.
 97
 
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 98
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 99
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 100 RS 313.0
 
 26
@@ -1866,7 +1866,7 @@ celles-ci.
 
 RS 313.0
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 
 27
 
@@ -1937,13 +1937,13 @@ s’imposent.105
 103
 
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 104 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 105 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 106 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 
 28
 
@@ -1997,16 +1997,16 @@ Art. 65
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 21 juin 1991110 sur les télécommunications est abrogée.
+La loi fédérale du 21 juin 1991 sur les télécommunications110 est abrogée.
 
 107
 
 Nouvelle teneur selon le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril
-2007 (RO 2007 921 940; FF 2003 7245).
+2007 (RO 2007 921; FF 2003 7245).
 108 Abrogé par le ch. 86 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 109 Abrogé par le ch. 86 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 110 [RO 1992 581, 1993 901 annexe ch. 18]
 
 29
@@ -2043,28 +2043,26 @@ Art. 70
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 3 ... 114
 
-Date de l’entrée en vigueur: 1er janvier 1998115
-Art. 56, 57, 64, 67 et 68: 20 octobre 1997116
+Date de l’entrée en vigueur:115 1er janvier 1998
+Art. 56, 57, 64, 67 et 68: 20 octobre 1997
 
 111
 112
 113
 114
 115
-116
 
 30
 
 Abrogés par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 Introduit par le ch. I de la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007
-(RO 2007 921 940; FF 2003 7245).
+(RO 2007 921; FF 2003 7245).
 Abrogé par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 Abrogé par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-ACF du 6 oct. 1997 (RO 1997 2206)
-ACF du 6 oct. 1997 (RO 1997 2206)
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+ACF du 6 oct. 1997
 
 784.10
 
@@ -2073,163 +2071,16 @@ Loi
 Annexe
 
 Modification du droit en vigueur
-1.117
-2. Code pénal118
-Art. 150bis
-...
-Art. 179quinquies
-...
-Art. 179septies
-...
-Art. 321ter
-...
+...116
 
-3. Loi fédérale du 24 juin 1902 concernant les installations électriques à
-faible et à fort courant119
-Art. 5 à 12
-Abrogés
+116
 
-4. Loi fédérale du 21 juin 1991 sur la radio et la télévision120
-Art. 1
-...
-
-117
-118
-119
-120
-
-Sans objet
-RS 311.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
-RS 734.0
-[RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
-annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3,
-2006 1039 art. 2. RO 2007 737 annexe ch. I].
+Les modifications peuvent être consultées au RO 1997 2187.
 
 31
 
 784.10
-Art. 2
-...
-Art. 5, al. 3
-...
-Art. 6, titre médian, al. 3, let. a et c, et al. 4
-...
-Art. 8, al. 1, 2 et 4
-...
-Art. 9
-...
-Art. 10, al. 3
-...
-Art. 11, al. 1, let. c, h, i et k
-...
-Art. 12, al. 1, 2e phrase
-...
-Art. 17, al. 1
-...
-Art. 18, al. 1, 2e phrase
-...
-Titre précédant l’art. 20a
-...
-Art. 20a
-...
 
 32
-
-Télécommunications
-
-Loi
-
-784.10
-
-Art. 20b
-...
-Art. 24
-Abrogé
-Art. 25, titre médian, al. 1 et 3
-...
-Art. 28, titre médian, al. 1, 1re phrase, al. 2, 1re phrase, al. 3,
-2e phrase, et al. 4
-...
-Art. 31, al. 1, let. a, al. 3, 2e phrase, et al. 4
-...
-Section 3 (art. 32)
-Abrogée
-Art. 33, titre médian et art. 34
-Abrogés
-Art. 36, al. 1, let. b
-...
-Art. 37 et 38
-Abrogés
-Titre précédant l’art. 39
-...
-Art. 39
-...
-Art. 40
-...
-
-33
-
-784.10
-Art. 41, al. 3, let. b
-Ne concerne que le texte allemand
-Art. 42
-...
-Titre précédant l’art. 43
-...
-Art. 43
-...
-Art. 44
-...
-Art. 45, al. 2
-...
-Art. 46
-Abrogé
-Art. 47, titre médian, al. 1, phrase introductive, let. b et c et al. 2
-...
-Art. 48, titre médian et al. 1, 1re phrase
-...
-Art. 49
-Abrogé
-Titre précédant l’art. 50
-...
-Art. 50, al. 3, 1re phrase
-...
-
-34
-
-Télécommunications
-
-Loi
-
-784.10
-
-Art. 51
-...
-Art. 54, 1re phrase
-...
-Art. 55
-...
-Art. 56, al. 1, 1re phrase, et al. 5
-...
-Art. 58, al. 2
-...
-Art. 63, al. 1, phrase introductive
-...
-Art. 65, al. 1
-...
-Art. 70, al. 1 et 2
-...
-Art. 72, titre médian, al. 1, phrase introductive
-...
-Art. 74, al. 2 et 2bis
-...
-Art. 76, al. 5 et 6
-...
-
-35
-
-784.10
-
-36
 
 Télécommunications
