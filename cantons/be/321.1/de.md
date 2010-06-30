@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "321.1"
 title: "Gesetz über das Strafverfahren"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/119887/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/119891/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21711"
 format: "pdf"
 ---
@@ -2196,13 +2196,10 @@ Mitteilungspflicht der übrigen Behörden und Beamten
 
 die Untersuchungsbehörde verpflichtet, wenn ihnen in ihrer amtlichen Stellung konkrete Verdachtsgründe
 für ein von Amtes wegen zu verfolgendes Verbrechen bekannt werden.
-2 Die Mitteilungspflicht entfällt, wenn
+2 Die Mitteilungspflicht entfällt, wenn den Pflichtigen im Strafverfahren ein Zeugnisverweigerungsrecht aus
 
-1. den Pflichtigen im Strafverfahren ein Zeugnisverweigerungsrecht aus familiären Gründen (Art.
-113) oder ein Auskunftsverweigerungsrecht gemäss Artikel 114 zustände;
-2. die Pflichtigen bei der Beratung von Opfern oder der Behandlung von Gesuchen um
-Entschädigung und Genugtuung gemäss Opferhilfegesetz von den Verdachtsgründen über ein
-von Amtes wegen zu verfolgendes Verbrechen Kenntnis erhalten.
+familiären Gründen (Art. 113) oder ein Auskunftsverweigerungsrecht gemäss Art. 114 zustände. [Fassung
+vom 2. 9. 2009]
 3 In Spezialgesetzen vorgesehene Befreiungen von der Mitteilungspflicht sowie weitergehende
 
 Mitteilungspflichten für Amtspersonen und Private bleiben vorbehalten. [Fassung vom 16. 6. 1997]
@@ -2233,6 +2230,7 @@ Kantonspolizei [Fassung vom 11. 3. 2007] .
 2 Sind kriminalistische Kenntnisse erforderlich, ist die Kriminalpolizei beizuziehen; deren Befugnisse
 
 richten sich nach der Polizeigesetzgebung.
+
 3 Die Untersuchungsbehörde kann die Durchführung eines polizeilichen Ermittlungsverfahrens und die
 
 Vornahme bestimmter Ermittlungshandlungen anordnen.
@@ -2288,11 +2286,11 @@ Kantonspolizei [Fassung vom 11. 3. 2007] ab Kaderstufe 3 die Vorführung anordne
 2003]
 
 Art. 210
-
 Polizeiliche Durchsuchung
 1 Die polizeiliche Durchsuchung von Personen und beweglichen Sachen unter Einschluss von
 
 Fahrzeugen ist zulässig,
+
 1. soweit dies zur Feststellung der Identität einer Person oder zum Schutz von Angehörigen der
 Kantonspolizei oder Dritten erforderlich ist; [Fassung vom 11. 3. 2007]
 2. wenn angenommen werden muss, dass eine Person Gegenstände verheimlicht, die aus einer
@@ -2352,7 +2350,6 @@ von zwölf Monaten nicht übersteigen.
 die Genehmigung nicht erteilt, fällt der Einsatz dahin; allfällig bereits erzielte Ergebnisse dürfen nicht
 verwertet werden.
 Art. 215
-
 b Verhalten
 1 Den V-Leuten ist es untersagt, den Tatentschluss hervorzurufen oder die Entscheidungsfreiheit der
 
@@ -2416,9 +2413,9 @@ sind der Untersuchungsbehörde zuzustellen.
 
 dieser verfasst worden sind.
 1.3 Ordnungsbussen
-
 Art. 221
 Grundsatz
+
 1 In den durch die Gesetzgebung des Bundes und des Kantons vorgesehenen Fällen sind die
 
 Polizeiorgane des Kantons und der Gemeinden [Fassung vom 11. 3. 2007] befugt, selber eine Busse zu
@@ -2473,10 +2470,10 @@ ist die Strafantrag stellende Person von der Pflicht zur Leistung der Sicherheit
 Rekurs an die Anklagekammer weiterziehen.
 Art. 227 [Fassung vom 20. 11. 2002]
 Erledigung ohne Eröffnung
-
 a Nichteintreten auf Anzeigen
 Kommt die Untersuchungsbehörde, allenfalls nach Abklärungen gemäss Artikel 199 Absatz 3, zum
 Schluss, die zur Anzeige gebrachte Handlung sei nicht mit Strafe bedroht, die gesetzlichen
+
 Voraussetzungen der Strafverfolgung seien nicht gegeben, die Anzeige sei offensichtlich unbegründet
 oder es handle sich um einen Fall nach Artikel 4, beantragt sie der Staatsanwaltschaft, auf die Anzeige sei
 nicht einzutreten. Der Antrag ist kurz zu begründen.
@@ -2521,10 +2518,10 @@ Die Staatsanwaltschaft kann die Untersuchungsbehörde anweisen,
 Art. 233
 Vorgehen nach Eröffnung der Strafverfolgung
 Nach Eröffnung der gerichtlichen Strafverfolgung geht die Untersuchungsbehörde wie folgt vor:
-
 1. In den Fällen, die in die Zuständigkeit des Kreisgerichts oder des Wirtschaftsstrafgerichts
 gehören, und ausnahmsweise auch in einzelrichterlichen Fällen leitet sie eine Voruntersuchung
 ein.
+
 2. In den Fällen, in welchen die Ausfällung eines Strafmandates möglich ist, leitet sie das
 Strafmandatsverfahren ein.
 3. Die übrigen Fälle überweist sie mit Zustimmung der Staatsanwaltschaft an das Einzelgericht; die
@@ -2577,11 +2574,11 @@ Strafverfolgung Aufträge zur Abklärung einzelner Sachverhalte erteilen.
 
 die Kantonspolizei [Fassung vom 11. 3. 2007] mit der Befragung von angeschuldigten Personen und andern
 Beteiligten beauftragen.
-
 3 Für derartige Befragungen gilt Artikel 208 sinngemäss, und es ist eine zweite Person für die
 
 Protokollführung beizuziehen. Für die Parteien und ihre Rechtsbeistände gelten die Teilnahmerechte
 gemäss Artikel 245.
+
 Art. 239
 Ausdehnung der Strafverfolgung
 1 Liegen die Voraussetzungen der Strafverfolgung vor, dehnt die Untersuchungsbehörde das Verfahren
@@ -2635,7 +2632,6 @@ Untersuchungshandlungen beantragen.
 2 Die Rechtsbeistände sind befugt, die Untersuchungsakten einzusehen. Das gleiche Recht steht
 
 grundsätzlich auch den Parteien zu, die nicht durch eine Anwältin oder einen Anwalt verbeiständet sind.
-
 Diesfalls entscheidet die Untersuchungsbehörde, ob die Einsichtnahme unter Aufsicht zu erfolgen hat.
 3 Die Einsichtnahme darf nur verweigert werden, wenn Verdunkelungsgefahr besteht.
 
@@ -2695,9 +2691,9 @@ Untersuchungshandlungen durchgeführt worden, ist erneut nach Absatz 1 vorzugehe
 
 3. Aufhebung der Strafverfolgung und Überweisung an das urteilende Gericht
 3.1 Gemeinsame Bestimmungen
-
 Art. 250
 Antrag der Untersuchungsbehörde
+
 1 Nach Schluss der Voruntersuchung legt die Untersuchungsbehörde die Akten mit einem schriftlichen
 
 Antrag der Staatsanwaltschaft vor.
@@ -2752,8 +2748,8 @@ angeschuldigten Person sprechen.
 Staatsanwaltschaft, die am Aufhebungsbeschluss beteiligt gewesen sind.
 3.3 Überweisung an das urteilende Gericht
 Art. 257
-
 Inhalt des Überweisungsbeschlusses
+
 1 Der Überweisungsbeschluss bezeichnet
 
 1. die angeschuldigte Person,
@@ -2807,8 +2803,8 @@ Artikel 117 EG ZGB erkannt werden.
 Art. 263
 Ausschluss des Strafmandatsverfahrens
 Das Strafmandatsverfahren ist ausgeschlossen, wenn
-
 1. in der Anzeige zivilrechtliche Ansprüche geltend gemacht oder vorbehalten werden;
+
 2. der Widerruf einer bedingten Strafe oder des bedingten Teils einer Strafe gemäss Artikel 46
 Absatz 1 StGB in Betracht fällt. [Fassung vom 14. 12. 2004]
 Art. 264
@@ -2864,8 +2860,8 @@ Einspruch der Staatsanwaltschaft
 Die unwidersprochen gebliebenen Strafmandate sind mit Ausnahme derjenigen für blosse Übertretungen
 innert zehn Tagen nach Ablauf der Einspruchsfrist der Staatsanwaltschaft vorzulegen. Diese ist befugt,
 innert zehn Tagen nach Erhalt der Akten Einspruch zu erheben.
-
 Art. 268
+
 Rechtskraft des Strafmandats
 1 Erfolgt kein Einspruch, ist das Strafmandat einem rechtskräftigen Urteil gleichgestellt.
 2 Das gleiche gilt, wenn der Einspruch zurückgezogen wird. Der Rückzug ist bis zum Schluss des
@@ -2920,9 +2916,9 @@ c Ansetzen der Hauptverhandlung
 Das Gericht setzt den Zeitpunkt der Hauptverhandlung fest, wenn
 1. ihm ein Fall nach durchgeführter Voruntersuchung zur Beurteilung überwiesen wird;
 2. das Verfahren gemäss den Artikeln 271 und 272 nicht zur Erledigung des Falles geführt hat;
-
 3. ihm dies nach Einspruch gegen ein Strafmandat zweckmässiger erscheint als die Durchführung
 einer ersten Einvernahme.
+
 Art. 274
 Durch das Präsidium des Kreisgerichts und des Wirtschaftsstrafgerichts
 1 In den dem Kreisgericht oder dem Wirtschaftsstrafgericht zur Beurteilung überwiesenen Fällen bestimmt
@@ -2978,11 +2974,11 @@ durch die Anklagekammer erstreckt werden; andernfalls ist die angeschuldigte Per
 entlassen.
 Art. 279
 e Vorsorgliche Beweisaufnahme
-
 1 Ist die Erhebung eines Beweises in der Hauptverhandlung voraussichtlich nicht möglich, kann die
 
 Verfahrensleitung vorgängig eine Beweisaufnahme durchführen oder eine solche durch ein Mitglied des
 Gerichts oder auf dem Weg der Rechtshilfe vornehmen lassen.
+
 2 Die Parteien haben Anspruch darauf, an der Beweisaufnahme teilzunehmen.
 
 Art. 280
@@ -3043,6 +3039,7 @@ Erscheinen der Parteien; Dispensation
 Gesuch hin von der Verfahrensleitung oder vom Gericht von der Teilnahme an der Hauptverhandlung oder
 einzelnen Teilen davon aus wichtigen Gründen befreit werden; Vertretung durch einen Rechtsbeistand ist
 in einem solchen Fall zulässig.
+
 Art. 285
 Ausbleiben der Parteien
 1 Bleibt eine zum Erscheinen verpflichtete Partei aus und kann sie nicht unverzüglich vorgeführt werden,
@@ -3098,10 +3095,10 @@ unter Folge des Verzichts auf dieses Parteirecht im Unterlassungsfall. [Fassung 
 ein zweiter Vortrag gestattet werden. Aus Gründen der Zweckmässigkeit ist es zulässig, den Entscheid
 erst zusammen mit dem Endurteil zu treffen.
 Art. 290
-
 Appellation gegen Vor- oder Zwischenentscheid
 a Grundsatz
 Hat der Entscheid über eine Vor- oder Zwischenfrage das Verfahren vor dem betreffenden Gericht zum
+
 Abschluss gebracht, kann er durch Appellation angefochten werden.
 Art. 291
 b Bei Ausschluss der Privatklägerschaft
@@ -3165,6 +3162,7 @@ Gelegenheit, zusätzliche Fragen zu stellen. Sie entscheidet endgültig über de
 Hauptverhandlung durch die Verfahrensleitung oder eine Abordnung des Gerichts ausserhalb des
 Gerichtsraumes oder ausnahmsweise auf dem Weg der Rechtshilfe durchgeführt werden. Die Parteien
 haben Anspruch auf Teilnahme.
+
 Art. 297
 c Augenschein
 Ein Augenschein kann vom gesamten Gericht oder ausnahmsweise von einer Abordnung von mindestens
@@ -3227,9 +3225,9 @@ nur mit Zustimmung der anwesenden Parteien.
 oder Teilnahme vor, kann das Gericht die Sache zur Ergänzung an die Untersuchungsbehörde
 zurückweisen oder sie aufgrund der vorliegenden Überweisung beurteilen. In diesem Fall ist für die
 neuentdeckten strafbaren Handlungen ein besonderes Verfahren einzuleiten.
-
 Art. 301
 Trennung, Vereinigung, Einstellung
+
 Bezüglich Trennung, Vereinigung und Einstellung von Strafverfahren gelten die Artikel 240 bis 242
 sinngemäss.
 Art. 302
@@ -3281,11 +3279,11 @@ nicht gebunden.
 3 Ist gegen ein Strafmandat Einspruch erhoben worden, ist das Gericht in der Bemessung der Strafe frei.
 
 Art. 309
-
 Inhalt des Urteils
 1 Das Endurteil in der Hauptsache lautet auf Freispruch oder Schuldigerklärung mit oder ohne
 
 Rechtsfolge.
+
 2 Liegen im Zeitpunkt der Beurteilung die Voraussetzungen der Strafverfolgung nicht vor oder wird von
 
 der Strafverfolgung in Anwendung von Artikel 4 abgesehen, ist im Urteil darauf zu erkennen, dass dem
@@ -3355,6 +3353,7 @@ Protokollführer; die Verfahrensleitung überprüft die Einhaltung der Frist.
 
 Anspruch auf eine Ausfertigung. Eine solche ist ihnen unaufgefordert zuzustellen, wenn gegen ein Urteil
 ein Rechtsmittel ergriffen worden ist.
+
 Art. 315
 Entfallen der schriftlichen Begründung
 1 Die schriftliche Begründung entfällt bei Urteilen des Einzelgerichts, wenn keine der Parteien gegen das
@@ -3410,10 +3409,10 @@ sinngemäss.
 Art. 320
 b Verteidigung
 Hinsichtlich notwendiger und amtlicher Verteidigung gelten die Artikel 50 und 51 sinngemäss.
-
 Art. 321
 c Begründung
 1 Im schriftlichen Verfahren ergangene Entscheide sind mit einer Begründung zu versehen.
+
 2 Bei mündlicher Begründung im Anschluss an eine Verhandlung sind die Artikel 314 und 315
 
 sinngemäss anwendbar.
@@ -3478,10 +3477,10 @@ geschehen, wenn der Rekursentscheid sie persönlich betreffen könnte.
 4 Die Akten sind anschliessend ohne Verzug der Anklagekammer einzusenden.
 
 Art. 325
-
 Aufschiebende Wirkung
 Das Einreichen des Rekurses hat nur aufschiebende Wirkung, wenn das Präsidium der Anklagekammer
 sie anordnet.
+
 Art. 326
 Entscheid
 1 Die Anklagekammer stellt die Akten in den Fällen von Artikel 322 Ziffer 1 zur Antragstellung der
@@ -3533,11 +3532,11 @@ Das Einreichen der Beschwerde hat nur aufschiebende Wirkung, wenn das Präsidium
 Anklagekammer sie anordnet. Nötigenfalls kann es vorsorgliche Massnahmen zum Schutz bedrohter
 Rechte treffen.
 Art. 333
-
 Entscheid der Anklagekammer
 1 Hält die Anklagekammer die Beschwerde für begründet, trifft sie die erforderlichen Anordnungen. Artikel
 
 27 Absatz 1 ist sinngemäss anwendbar.
+
 2 Wenn nötig, veranlasst die Anklagekammer ein Verfahren gemäss Artikel 45 oder 20 des Gesetzes vom
 
 5. November 1992 über das öffentliche Dienstrecht [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG
@@ -3588,9 +3587,9 @@ Umfang und Beschränkung
 2 Eine Beschränkung ist zulässig auf
 
 1. den Schuldpunkt, bei mehreren strafbaren Handlungen auf einzelne davon,
-
 2. die Bemessung der Strafe, [Fassung vom 14. 12. 2004]
 3. ... [Aufgehoben am 14. 12. 2004]
+
 4. die Anordnung von Massnahmen gemäss den Artikeln 56 bis 73 StGB, [Fassung vom 14. 12.
 2004]
 
@@ -3642,10 +3641,10 @@ Grundsatz
 Soweit nachstehend nichts anderes angeordnet wird, gelten die Bestimmungen über das Hauptverfahren
 für das Rechtsmittelverfahren sinngemäss.
 Art. 344
-
 Anordnungen der Verfahrensleitung
 Die Verfahrensleitung bestimmt zwei Berichterstatterinnen oder Berichterstatter und sorgt für den
 Aktenumlauf. Sie ist befugt,
+
 1. die Zeitdauer für Parteivorträge in einer mündlichen Verhandlung festzusetzen;
 2. das Verfahren von Amtes wegen oder auf Antrag einer Partei auf die Frage der Aufhebung des
 erstinstanzlichen Urteils (Art. 360) zu beschränken.
@@ -3703,9 +3702,9 @@ insbesondere in umfangreichen Fällen, eine schriftliche Begründung der Appella
 2 Geht innert der Frist keine Antwort ein oder wird die angeforderte Begründung nicht eingereicht, erklärt
 
 die Appellationsinstanz die Appellation als dahingefallen.
-
 Art. 350
 Beweisergänzungen
+
 Die Appellationsinstanz stützt sich grundsätzlich auf die Beweisaufnahme der Vorinstanz. Sie kann von
 Amtes wegen oder auf Antrag der Parteien Beweisergänzungen anordnen.
 Art. 351
@@ -3756,9 +3755,9 @@ appelliert haben, die Wahl
 5 Schriftliche Parteivorträge sind den anderen Parteien in geeigneter Weise zur Kenntnis zu bringen; sie
 
 gelten als erster Vortrag.
-
 Art. 355
 b Folgen der Nichtteilnahme
+
 1 Macht die appellierende Person von keiner der in Artikel 354 vorgesehenen Möglichkeiten Gebrauch,
 
 wird die Appellation als dahingefallen erklärt.
@@ -3817,7 +3816,6 @@ und welche Akten allenfalls aus dem Aktenheft zu entfernen sind.
 
 zurückgewiesen wird. Für das neue Urteil gilt Artikel 358 entsprechend.
 Art. 361
-
 d Mitteilung des Urteilsdispositivs und der Begründung
 1 Das Urteilsdispositiv und die Begründung sind den Parteien in jedem Fall in schriftlicher Form
 
@@ -3878,8 +3876,8 @@ Häufung der Rechtsmittel
 Das Wiedereinsetzungsgesuch schliesst die Erklärung der Appellation gegen das Abwesenheitsurteil nicht
 aus, sofern die entsprechende Frist noch läuft. Auf die Appellation wird jedoch nur bei Abweisung des
 Wiedereinsetzungsgesuches eingetreten.
-
 5. Revision
+
 Art. 368
 Revisionsgründe
 1 Gegen alle rechtskräftigen Endurteile kann die Revision des Verfahrens beantragt werden, wenn
@@ -3935,8 +3933,8 @@ Erscheint das Gesuch nicht von vornherein aussichtslos, kann die Verfahrensleitu
 Person aus besondern Gründen, namentlich bei schwieriger Sach- oder Rechtslage, einen amtlichen
 Rechtsbeistand beiordnen.
 Art. 373
-
 Verfahren
+
 a Allgemeines
 Die Verfahrensleitung bestimmt zwei Berichterstatterinnen oder Berichterstatter und sorgt für den
 Aktenumlauf.
@@ -3989,9 +3987,9 @@ d Endgültigkeit
 Der Entscheid des Kassationshofes über das Revisionsgesuch ist endgültig.
 Art. 381
 Neues Verfahren
-
 a Beweismassnahmen
 Im wiederaufgenommenen Verfahren sind Beweise insoweit zu erheben, als die Akten des früheren
+
 Verfahrens und die im Revisionsverfahren aufgenommenen Beweise für die Beurteilung nicht ausreichen.
 Art. 382
 b Verurteilung
@@ -4049,10 +4047,10 @@ werden.
 271 Abs. 1), sind die entstandenen Mehrkosten der einsprechenden Person aufzuerlegen.
 Art. 387
 Solidarische Haftung von Drittpersonen
-
 Eine juristische Person oder ein Geschäftsherr kann in Anwendung der zivilrechtlichen
 Haftungsgrundsätze (Art. 55 ZGB [SR 210] und Art. 55 OR [SR 220]) solidarisch mit der angeschuldigten
 Person zur Kostentragung verpflichtet werden. Den Betroffenen ist vorgängig Gelegenheit zur
+
 Stellungnahme zu geben.
 Art. 388
 Zivilklage
@@ -4103,7 +4101,6 @@ denn, die Änderung des Entscheides sei unbedeutend oder erfolge nur aufgrund vo
 die sich erst nach dem vorinstanzlichen Entscheid ergeben haben. Bei Rechtsmitteln der
 Staatsanwaltschaft sind die Kosten der Gegenpartei oder dem Kanton aufzuerlegen.
 Art. 393
-
 b Besondere Fälle
 1 Hebt die Appellationsinstanz das erstinstanzliche Urteil auf (Art. 360), trägt der Kanton die Kosten des
 
@@ -4165,6 +4162,7 @@ Ausrichtung einer Entschädigung an die angeschuldigte Person und deren Bemessun
 2 Bei Schuldigerklärung ohne Rechtsfolge (Art. 309 Abs. 1) wird in der Regel keine Entschädigung
 
 ausgesprochen, ausgenommen bei Härtefällen.
+
 Art. 400
 Umfang
 Die Entschädigung umfasst grundsätzlich
@@ -4217,8 +4215,8 @@ Voraussetzungen, die sich erst nach dem vorinstanzlichen Entscheid ergeben haben
 Zahlungsunfähigkeit nicht eintreibbar, kann der zugesprochene Betrag als Entschädigung beim Kanton
 geltend gemacht werden.
 Art. 405
-
 b Rechtsmittel der Staatsanwaltschaft
+
 Wird ein Rechtsmittel der Staatsanwaltschaft zurückgezogen, wird darauf nicht eingetreten oder führt es
 zu keiner wesentlichen Änderung des erstinstanzlichen Urteils, kann der Gegenpartei auf ihr Begehren
 eine angemessene Entschädigung für ihr Mitwirken am Rechtsmittelverfahren ausgerichtet werden.
@@ -4271,7 +4269,6 @@ Art. 410 [Fassung vom 14. 12. 2004]
 
 Stelle der Polizei- und Militärdirektion die Entscheid- und Beschlussformel innert zehn Tagen seit Eintritt
 der Rechtskraft mit.
-
 2 Die urteilende Instanz stellt der zuständigen Einweisungs- und Vollzugsbehörde die Strafakten auf
 
 Aufforderungen hin zur Verfügung. Der Leitung der Vollzugseinrichtung werden auf Verlangen die Akten
@@ -4345,6 +4342,7 @@ Gebühren, Verfahrenskosten und verfallenen Sicherheiten. [Fassung vom 14. 12. 2
 4 Werden die andern zu leistenden Beträge auf Aufforderung hin nicht bezahlt, sind sie auf dem Weg des
 
 Schuldbetreibungsverfahrens durch die zuständige Staatskasse zu vollstrecken. Die Einforderung
+
 unterbleibt bei Zahlungsunfähigkeit der pflichtigen Person unter dem Vorbehalt, dass diese später zu
 genügendem Vermögen kommt.
 Art. 430
@@ -4578,3 +4576,5 @@ Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
 Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
 5.9.2007 G
 BAG 08–22, in Kraft am 1. 4. 2008
+2.9.2009 EG
+zum Bundesgesetz über die Hilfe an Opfer von Straftaten, BAG 10–43 (Art. 16), in Kraft am 1. 7. 2010
