@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "134.1"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/66922/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/66925/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13013"
 format: "pdf"
 ---
@@ -32,11 +32,16 @@ dem Präsidium (Präsidentin oder Präsident) und neun Mitgliedern.
 
 Es tagt in Fünferbesetzung.
 
+3
+
+Das Obergericht regelt in einem Reglement die Besetzung.3
+
 Art. 2
 
 Obergerichtskommission
 
 1
+
 Die Obergerichtskommission besteht aus dem Präsidium des Obergerichts
 sowie vier weiteren Mitgliedern, die das Obergericht aus seiner Mitte wählt.
 2
@@ -49,8 +54,9 @@ Kantonsgericht
 
 1
 
-Das Kantonsgericht besteht aus zwei Präsidien (Präsidentinnen oder
-Präsidenten) und neun Mitgliedern.
+Das Kantonsgericht besteht aus mehreren Präsidien (den Präsidentinnen
+oder den Präsidenten) und neun Mitgliedern.4
+
 2
 
 Es tagt in Dreierbesetzung.
@@ -59,17 +65,72 @@ Es tagt in Dreierbesetzung.
 
 Die Präsidentinnen oder Präsidenten amten nicht gleichzeitig in gleicher
 Sache.
+
+1
+
+2
+3
+4
+
+LB XXIV, 76; geändert durch Nachtrag vom 15. Oktober 1999, vom Eidgenössischen
+Justiz- und Polizeidepartement genehmigt am 10. November 1999, in Kraft seit
+1. Januar 2000 (LB XXV, 336), das Gesetz über die Ausübung des Anwaltsberufes
+vom 24. Mai 2002, in Kraft seit 1. Juli 2002 (ABl 2002, 655), Nachtrag vom 24. Mai
+2002, in Kraft seit 1. Juli 2002 (ABl 2002, 668), Nachtrag vom 28. November 2002, in
+Kraft seit 1. Januar 2003 (ABl 2002, 1492), das Allgemeine Gebührengesetz vom
+21. April 2005, in Kraft seit 1. Juli 2005 (ABl 2005, 553), Nachtrag zum Steuergesetz
+vom 14. Oktober 2005, in Kraft seit 1. Januar 2006 (ABl 2005, Anhang:
+Abstimmungsvorlage vom 11. Dezember 2005, S. 12), das Einführungsgesetz zur
+Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum
+AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249;
+ABl 2006, 1896), das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
+(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
+420), das Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in Kraft
+seit 1. Januar 2008 (ABl 2007, 1755), und die Ausführungsbestimmungen über die
+Umsetzung
+der
+Rechtsweggarantie
+sowie
+der
+Bundesrechtspflege
+(Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit
+1. Januar 2009 (ABl 2008, 1987), das Gesetz über die Justizreform vom 21. Mai 2010,
+in Kraft seit 1. Januar 2011, z.T. 1. Juli 2010 (ABl 1032 und 1327)
+GDB 101
+Eingefügt durch das Gesetz über die Justizreform (Ziff. I., 5.), in Kraft seit 1. Juli 2010
+Geändert durch das Gesetz über die Justizreform (Ziff. I., 5.), in Kraft seit 1. Juli 2010
+
+Gesetz über die Gerichtsorganisation
+
 Art. 4
+
+134.1
 
 Kantonsgerichtspräsidium
 
+1
+
 Der Kantonsrat regelt den Aufgabenbereich der Kantonsgerichtspräsidien
 durch Verordnung.
+2
+
+Das Obergericht wählt jeweils für zwei Jahre eines der Gerichtspräsidien
+als geschäftsleitendes Kantonsgerichtspräsidium.5
+3 6
+4
+
+Die Gerichtspräsidien regeln die Verteilung der Geschäfte und weitere
+organisatorische Fragen durch Reglement. Sie vertreten sich gegenseitig.
+Im Verhinderungsfall können sie auch durch die Vizepräsidentin oder den
+Vizepräsidenten oder durch ein anderes Mitglied des Gerichts vertreten
+werden.7
+5
+
+Das Obergericht genehmigt das Reglement der Gerichtspräsidien.8
+
 Art. 5
 
 Einigungsamt
-
-1
 
 Das Einigungsamt vermittelt bei Kollektivstreitigkeiten zwischen
 Arbeitnehmern und Arbeitgebern sowie bei Streitigkeiten gemäss
@@ -80,17 +141,12 @@ Es besteht aus:
 a. dem Kantonsgerichtspräsidium;
 b. zwei Mitgliedern, welche die Arbeitgeberseite vertreten;
 c. zwei Mitgliedern, welche die Arbeitnehmerseite vertreten.
-3
 
+3
 Es tritt mit dem Kantonsgerichtspräsidium und je einem Mitglied von
 Arbeitgeber- und Arbeitnehmerseite zusammen. Für die Behandlung von
 Streitigkeiten gemäss Bundesgesetz über die Gleichstellung von Frau und
 Mann tagt es mit Angehörigen beider Geschlechter.
-
-Gesetz über die Gerichtsorganisation
-
-134.1
-
 4
 
 Die Mitglieder werden durch den Regierungsrat gewählt; dieser bestellt ein
@@ -123,10 +179,25 @@ allen andern Fällen erfolgt vorerst ein Einigungsversuch vor dem Präsidium
 oder Vizepräsidium. Kommt dabei keine Einigung zustande, so führt die
 Schlichtungsbehörde in Dreierbesetzung einen Einigungsversuch durch,
 soweit die Parteien nicht darauf verzichten.
+
 5
+6
+7
+8
+
+Eingefügt durch das Gesetz über die Justizreform (Ziff. I., 5.), in Kraft seit 1. Juli 2010
+Noch nicht in Kraft
+Eingefügt durch das Gesetz über die Justizreform (Ziff. I., 5.), in Kraft seit 1. Juli 2010
+Eingefügt durch das Gesetz über die Justizreform (Ziff. I., 5.), in Kraft seit 1. Juli 2010
+
+Gesetz über die Gerichtsorganisation
+
+134.1
+
+5
+
 Das Verfahren und das Sekretariat werden durch den Regierungsrat
 geregelt.
-
 Art. 7
 
 Friedensrichteramt
@@ -144,7 +215,6 @@ Art. 9
 Jugendgericht
 
 1
-
 Das Jugendgericht besteht aus dem Präsidium (Präsidentin oder
 Präsident) und vier Mitgliedern.
 2
@@ -163,22 +233,24 @@ Präsident) und neun Mitgliedern.
 
 Es tagt, wenn der Regierungsrat oder die kantonale Steuerrekurskommission als Vorinstanz entschieden hat, sowie in verwaltungsgerichtlichen Klageverfahren in Fünferbesetzung, in den übrigen Fällen in
 Dreierbesetzung.
+3
+
+Das Verwaltungsgericht regelt in einem Reglement die Besetzung.9
+
 Art. 11
 
 Gerichts- und Verhöramtsschreiber
 
 1
+
 Den Gerichten stehen Gerichtsschreiber zur Verfügung. Sie haben
 beratende Stimme und können Antrag stellen.
+
 2
 
 Dem Verhöramt stehen Verhöramtsschreiber zur Verfügung.
 
-Gesetz über die Gerichtsorganisation
-
 Art. 12
-
-134.1
 
 Ausgestaltung der Präsidien und ihrer Dienstverhältnisse
 
@@ -190,7 +262,7 @@ Gerichtspräsidien durch Verordnung.
 
 Er regelt das Dienstverhältnis und die Besoldung der Gerichtspräsidien im
 einzelnen durch Verordnung.
-Art. 12a3
+Art. 12a10
 
 Amtseid und Amtsgelübde
 
@@ -200,6 +272,17 @@ Auf den Beginn der verfassungsmässigen Amtsdauer leisten die gewählten
 Präsidien und Mitglieder des Obergerichts, des Verwaltungsgerichts, des
 Kantonsgerichts und des Jugendgerichts vor dem Kantonsratspräsidium den
 Eid oder das Gelübde.
+
+9
+10
+
+Eingefügt durch das Gesetz über die Justizreform (Ziff. I., 5.), in Kraft seit 1. Juli 2010
+Eingefügt durch Nachtrag vom 15. Oktober 1999
+
+Gesetz über die Gerichtsorganisation
+
+134.1
+
 2
 
 Die Eides- oder Gelübdeformel lautet: «Ich schwöre oder ich gelobe, das
@@ -226,6 +309,7 @@ Zur gültigen Beratung und Beschlussfassung müssen die Gerichtsbehörden vollst
 Das Präsidium beruft die Mitglieder ein. Nötigenfalls ergänzt sich das
 Gericht aus Mitgliedern anderer Gerichte.
 3
+
 Das Obergerichtspräsidium kann für friedensrichterliche, staatsanwaltschaftliche, verhörrichterliche oder jugendanwaltschaftliche Aufgaben
 ausserordentliche Stellvertretungen ernennen. Im gleichen Rahmen kann
 der Regierungsrat nach Anhören des Obergerichtspräsidiums mit andern
@@ -235,18 +319,19 @@ werden.
 4
 
 Aus wichtigen Gründen und sofern die Stellvertretung nach Art. 3 der
-Verordnung über die Aufgabenbereiche der Kantonsgerichtspräsidien4 nicht
+Verordnung über die Aufgabenbereiche der Kantonsgerichtspräsidien11 nicht
 möglich ist, kann der Kantonsrat für das Kantonsgericht für einen
 bestimmten Zeitraum oder für bestimmte Fälle ausserordentliche Präsidien
 ernennen. Die gleiche Befugnis hat der Kantonsrat hinsichtlich des
 Obergerichts, des Verwaltungsgerichts und des Jugendgerichts. Für solche
 ausserordentliche Präsidien kann von der Wohnsitzpflicht abgesehen
-werden.5
+werden.12
 Art. 14
-1
 
 Ausstand
 a. Ausschlussgründe
+
+1
 
 Präsidien und Mitglieder der Gerichtsbehörden sowie Gerichts- und
 Verhöramtsschreiber dürfen ihr Amt nicht ausüben:
@@ -255,29 +340,37 @@ Lebensgemeinschaft, Verwandte in gerader Linie sowie bis und mit dem
 dritten Grade der Seitenlinie, Adoptiv- oder Stiefeltern oder -kinder oder
 Verschwägerte bis und mit dem dritten Grade ein unmittelbares Interesse
 am Ausgang des Verfahrens haben; der durch eine Ehe, eingetragene
-
-Gesetz über die Gerichtsorganisation
-
-134.1
-
 Partnerschaft
 oder
 faktische
 Lebensgemeinschaft
 begründete
-Ausschlussgrund bleibt nach deren Auflösung bestehen;6
+Ausschlussgrund bleibt nach deren Auflösung bestehen;13
 b. in Sachen von Personen, für welche sie als Vormund, Beirat oder
 Beistand tätig sind oder tätig waren;
 c. wenn sie Organ oder Mitglied der Geschäftsführung einer juristischen
 Person oder einer Gesellschaft sind, welche daran ein unmittelbares
 Interesse hat;
+
+11
+12
+13
+
+GDB 134.12
+Eingefügt durch Nachtrag vom 24. Mai 2002
+Geändert durch EG zum Partnerschaftsgesetz vom 25. Oktober 2007 (Anhang,
+Ziff. II. 2.)
+
+Gesetz über die Gerichtsorganisation
+
+134.1
+
 d. in Sachen, in denen sie als Berater oder Vertreter einer Partei, in einer
 amtlichen Stellung oder in Sachverständigen- oder Zeugenfunktion
 handeln oder gehandelt haben. Die vorausgegangene Amtstätigkeit des
 Gerichtspräsidiums stellt jedoch keinen Ausschlussgrund für die
 Behandlung der Hauptsache dar.
 2
-
 Die gleichen Ausschlussgründe gelten für Dolmetscher und Sachverständige; sie können jedoch ihre Funktion durch alle Instanzen ausüben.
 3
 
@@ -311,6 +404,7 @@ Art. 17
 d. Ausstandsbegehren der Parteien
 
 1
+
 Das Ausstandsbegehren ist von einer Partei innert zehn Tagen, nachdem
 sie vom Ausstandsgrund Kenntnis erhalten hat, der zuständigen Behörde zu
 stellen.
@@ -328,23 +422,22 @@ a. im Verfahren vor dem Friedensrichteramt oder dem Kantonsgerichtspräsidium du
 b. im Verfahren vor dem Kollegialgericht durch das urteilende Gericht,
 c. im Strafuntersuchungs- und im Anklageverfahren durch das Obergerichtspräsidium,
 d. im Jugendstrafverfahren durch das Jugendgericht.
+C. Unabhängigkeit, Gerichtsverwaltung und Aufsicht
+Art. 19
+1
+
+Stellung und Aufsicht
+
+Das Obergericht übt die Aufsicht über alle Gerichtsbehörden aus, soweit
+nicht die Obergerichtskommission als Aufsichtsbehörde bezeichnet ist.
 
 Gesetz über die Gerichtsorganisation
 
 134.1
 
-C. Unabhängigkeit, Gerichtsverwaltung und Aufsicht
-Art. 19
-
-Stellung und Aufsicht
-
-1
-
-Das Obergericht übt die Aufsicht über alle Gerichtsbehörden aus, soweit
-nicht die Obergerichtskommission als Aufsichtsbehörde bezeichnet ist.
 Verhöramt, Staatsanwaltschaft und Jugendanwaltschaft sind administrativ
 dem Regierungsrat unterstellt. Sie entscheiden unabhängig im Rahmen ihrer
-Strafbefugnisse.7
+Strafbefugnisse.14
 2
 
 In der Rechtsprechung sind die untern Gerichtsinstanzen von den obern
@@ -365,6 +458,7 @@ Gerichtsverwaltung
 a. Allgemeines
 
 1
+
 Das Obergericht vertritt die Gerichte im Verkehr mit andern Behörden. Es
 erarbeitet zuhanden des Kantonsrates den Finanzplan, den Voranschlag
 und die Rechnung der Gerichte sowie den Rechenschaftsbericht. Das
@@ -383,7 +477,7 @@ sowie den Finanzplan der Gerichte an den Regierungsrat weiter.
 Die Dienstleistungen der Staatsverwaltung, insbesondere der Finanzverwaltung, des Informatikleistungszentrums Obwalden – Nidwalden (ILZ),
 des Personalamtes und des Hoch- und Tiefbauamtes, stehen den Gerichten
 im Rahmen des Staatsvoranschlags und gegen interne Verrechnung zur
-Verfügung.8
+Verfügung.15
 Art. 22
 
 b. Personalentscheide
@@ -399,35 +493,49 @@ Personalrechtliche Entscheide des Kantonsgerichtspräsidiums und des
 Obergerichtspräsidiums können innert 30 Tagen beim Verwaltungsgericht,
 personalrechtliche Entscheide des Verwaltungsgerichtspräsidiums beim
 Obergericht angefochten werden.
-Art. 239
+Art. 2316
+
+14
+15
+16
+
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 1. a.)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
+Aufgehoben durch Art. 27 Bst. b des Gesetzes über die Ausübung des Anwaltsberufes
+vom 24. Mai 2002
 
 Gesetz über die Gerichtsorganisation
 
 134.1
 
 D. Allgemeine Grundsätze
-Art. 24
+Art. 2417
 
 Öffentlichkeit
 
 1
 
 Die Prozessordnungen regeln die Öffentlichkeit der Gerichtsverhandlungen
-und der Urteilsverkündung im einzelnen; sie können den Verzicht auf die
-Öffentlichkeit durch die Parteien vorsehen.
+und der Urteilsverkündung im einzelnen.
 2
 
-Das Obergericht kann Richtlinien über den Verkehr mit den Medien
-erlassen.
+Die Urteilsberatungen finden nicht öffentlich statt.
+
+3
+
+Das Obergericht kann Richtlinien über die Information der Öffentlichkeit
+und insbesondere über den Verkehr mit den Medien erlassen.
 Art. 25
 
 Prozessdisziplin
 
 1
+
 Wer im mündlichen oder schriftlichen Geschäftsverkehr den durch die gute
 Sitte gebotenen Anstand verletzt oder den Geschäftsgang stört, kann von
 der jeweils zuständigen Behörde mit einem Verweis oder mit einer
 Ordnungsbusse bis Fr. 500.– bestraft werden.
+
 2
 
 Bei böswilliger oder mutwilliger Prozessführung kann die Partei mit einer
@@ -452,7 +560,6 @@ sachdienlichen Unterlagen dem für die Rechtssache zuständigen
 Gerichtspräsidium bzw. dem Verhöramt einzureichen. Dieses entscheidet
 über das Gesuch innert Monatsfrist.
 3
-
 Die unentgeltliche Rechtspflege befreit die Partei von der Pflicht zur
 Vorschuss- und Sicherheitsleistung und zur Bezahlung der Prozess- oder
 Verfahrenskosten. Sie gewährt überdies Anspruch auf einen unentgeltlichen
@@ -460,7 +567,6 @@ Rechtsbeistand, sofern die Partei für die gehörige Führung des Prozesses
 eines Rechtsbeistandes bedarf. Die unentgeltliche Rechtspflege kann auch
 nur teilweise erteilt werden.
 4
-
 Die Bewilligung der unentgeltlichen Rechtspflege wirkt zurück auf den
 Zeitpunkt der Gesuchseinreichung, sofern nicht besondere Umstände eine
 andere Regelung rechtfertigen.
@@ -478,6 +584,32 @@ nach Ablauf von zehn Jahren seit Rechtskraft des Urteils.
 
 Der Kantonsrat regelt die Einzelheiten in den Prozessordnungen.
 
+17
+
+Fassung gemäss dem Gesetz über die Justizreform (Ziff. I., 5.), in Kraft seit
+1. Juli 2010
+
+Gesetz über die Gerichtsorganisation
+
+Art. 26a18
+
+134.1
+
+Elektronischer Rechtsverkehr
+
+1
+
+Das Obergericht kann in einem Reglement festlegen, unter welchen
+Voraussetzungen der prozessuale Schriftverkehr auf elektronischem Weg
+erfolgen soll.
+2
+Es kann Bestimmungen über die Zustellung von Urteilen und Entscheiden
+und den Fristenlauf beim elektronischen Rechtsverkehr und die
+elektronische Aktenführung erlassen.
+3
+
+Die elektronische Aktenarchivierung richtet sich nach Art. 27 dieses
+Gesetzes.
 Art. 27
 
 Archivierung und Akteneinsicht
@@ -491,11 +623,6 @@ Gerichtsakten.
 Gerichtsakten von langfristiger oder dauernder Bedeutung werden von den
 Gerichten periodisch, in der Regel spätestens nach 50 Jahren, geordnet und
 mit einem Verzeichnis versehen dem Staatsarchiv abgeliefert. Ohne
-
-Gesetz über die Gerichtsorganisation
-
-134.1
-
 Zustimmung des Staatsarchivs dürfen keine Gerichtsakten vernichtet
 werden.
 3
@@ -505,9 +632,9 @@ und die Bewilligung des zuständigen Gerichtes voraus. Der Einsichtnahme
 dürfen keine wichtigen privaten oder öffentlichen Interessen entgegenstehen. Für die Bewilligung zur Einsichtnahme in Akten, die älter als
 70 Jahre sind, ist das Staatsarchiv zuständig.
 4
-
 Im übrigen finden die Bestimmungen über das Staatsarchiv sinngemäss
 Anwendung.
+
 E. Fristen
 Art. 28
 
@@ -523,14 +650,14 @@ Ist der letzte Tag einer Frist ein Samstag, Sonntag oder für den ganzen
 Kanton geltender Feiertag, so endigt sie am nächstfolgenden Werktag. Der
 2. Januar, Ostermontag, Pfingstmontag, 26. Dezember sowie der 1. August
 werden bezüglich des Fristenlaufs den für den ganzen Kanton geltenden
-Feiertagen gleichgestellt.10
+Feiertagen gleichgestellt.19
 3
-
 Eine Frist ist nur dann eingehalten, wenn die Handlung innerhalb derselben
 vorgenommen wird. Schriftliche Eingaben müssen spätestens am letzten
 Tag der Frist an die Stelle, bei der sie einzureichen sind, gelangt oder der
 schweizerischen Post übergeben sein. Die Frist ist auch dann eingehalten,
 wenn die Eingabe innert der Frist irrtümlich einer unzuständigen Gerichtsoder Verwaltungsbehörde im Kanton eingereicht worden ist.
+
 Art. 29
 
 Erstreckung
@@ -539,6 +666,18 @@ Erstreckung
 Die in diesem Gesetz und den Prozessordnungen vorgeschriebenen
 Fristen können nur erstreckt werden, soweit eine Erstreckung ausdrücklich
 vorgesehen ist.
+
+18
+19
+
+Fassung gemäss dem Gesetz über die Justizreform (Ziff. I., 5.) in Kraft seit
+1. Juli 2010
+Geändert durch Nachtrag vom 15. Oktober 1999
+
+Gesetz über die Gerichtsorganisation
+
+134.1
+
 2
 
 Richterlich bestimmte Fristen können aus zureichenden Gründen erstreckt
@@ -555,6 +694,7 @@ a. vom 7. Tag vor Ostern bis und mit dem 7. Tag nach Ostern,
 b. vom 15. Juli bis und mit dem 15. August,
 c. vom 18. Dezember bis und mit dem 1. Januar.
 2
+
 Während diesen Zeiten finden ohne ausdrückliche Zustimmung der
 Parteien keine Gerichtssitzungen statt. Friedensrichterverhandlungen
 können durchgeführt werden.
@@ -569,13 +709,9 @@ Art. 31
 Wiederherstellung gegen Versäumnis
 
 1
+
 Wiederherstellung gegen die Folgen der Versäumung einer Frist kann nur
 dann bewilligt werden, wenn die gesuchstellende Person oder ihre
-
-Gesetz über die Gerichtsorganisation
-
-134.1
-
 Vertretung durch ein unverschuldetes Hindernis abgehalten worden ist,
 innert der Frist zu handeln, und binnen zehn Tagen nach Wegfall des
 Hindernisses unter Nachweis desselben die Wiederherstellung verlangt.
@@ -588,7 +724,7 @@ schriftlichen Verfahrens.
 Der Kantonsrat regelt die Einzelheiten in den Prozessordnungen.
 
 F. Gebühren und Entschädigungen
-Art. 3211
+Art. 3220
 
 Gebühren und Entschädigungen in Gerichtsverfahren
 
@@ -614,6 +750,15 @@ Vermittlungsverfahren vor dem Friedensrichteramt zu verlangen.
 Ein Vermittlungsversuch findet nicht statt:
 a. bei Zuständigkeit des Kantonsgerichtspräsidiums, ausgenommen in den
 Fällen gemäss Art. 34 Abs. 1 Bst. b dieses Gesetzes;
+
+20
+
+Fassung gemäss Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. I.2.)
+
+Gesetz über die Gerichtsorganisation
+
+134.1
+
 b. in arbeitsrechtlichen Streitigkeiten, sofern die klagende Partei nicht die
 Durchführung des Vermittlungsverfahrens verlangt;
 c. wenn eine Klage als Interventionsklage zu einem bereits beim
@@ -628,8 +773,9 @@ f. in den Verfahren, die direkt bei der Obergerichtskommission oder bei
 einem Schiedsgericht hängig zu machen sind;
 g. in den Fällen, die bei der Grundbuchbereinigungskommission oder der
 Schätzungskommission in Enteignungssachen hängig zu machen sind;
-h. bei Scheidungen und Trennungen auf gemeinsames Begehren.12
+h. bei Scheidungen und Trennungen auf gemeinsames Begehren.21
 3
+
 Das Friedensrichteramt beurteilt nach erfolglosem Vermittlungsversuch alle
 Zivilstreitigkeiten endgültig, deren Streitwert ohne Zins und Kosten Fr. 500.–
 nicht übersteigt.
@@ -638,16 +784,12 @@ nicht übersteigt.
 Es ist zuständig zur Erledigung weiterer ihm durch die Gesetzgebung
 zugewiesener Aufgaben.
 Art. 34
-1
 
 Kantonsgerichtspräsidium
 
+1
+
 Das Kantonsgerichtspräsidium ist zuständig:
-
-Gesetz über die Gerichtsorganisation
-
-134.1
-
 a. für den Erlass von Entscheiden, die ihm nach den Einführungserlassen
 zum Zivilgesetzbuch und zum Obligationenrecht sowie nach der
 Zivilprozessordnung zugewiesen sind;
@@ -666,24 +808,41 @@ Aufgaben;
 h. zur Erledigung von Rechtshilfegesuchen in Zivilsachen und auf dem
 Gebiet des Schuldbetreibungs- und Konkursrechts;
 i. für die Durchführung von Vermittlungsversuchen bei Ehescheidungen
-und Ehetrennungen auf Klage;13
+und Ehetrennungen auf Klage;22
 j. zur Erledigung von Scheidungen und Trennungen auf gemeinsames
-Begehren mit umfassender Einigung.14
+Begehren mit umfassender Einigung.23
 2
 Das Kantonsgerichtspräsidium entscheidet im summarischen Verfahren
 über Begehren gemäss Art. 2a der Ausführungsbestimmungen zum
-Eherecht15. 16
+Eherecht24. 25
+
+21
+22
+23
+24
+25
+
+Eingefügt durch Nachtrag vom 15. Oktober 1999
+Geändert durch Nachtrag vom 15. Oktober 1999
+Eingefügt durch Nachtrag vom 15. Oktober 1999
+GDB 211.311
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
+
+Gesetz über die Gerichtsorganisation
+
+134.1
+
 3
 
 Es kann die Erledigung von Rechtshilfegesuchen, die Erhebung von
 Beweisen, den Versuch der gütlichen Beilegung des Prozesses sowie die
 Durchführung der Anhörung der Parteien in Scheidungen und Trennungen
 auf gemeinsames Begehren an den Gerichtsschreiber oder die
-Gerichtsschreiberin delegieren.17
-4
+Gerichtsschreiberin delegieren.26
 
+4
 Es kann die Durchführung von Vermittlungsversuchen bei Ehescheidungsund Ehetrennungsklagen (Abs. 1 Bst. i dieses Gesetzes) an die
-Gerichtsschreiberin oder den Gerichtsschreiber delegieren.18
+Gerichtsschreiberin oder den Gerichtsschreiber delegieren.27
 5
 
 In folgenden Fällen der Scheidungen und Trennungen auf gemeinsames
@@ -693,7 +852,7 @@ a. wenn die Parteien nachträglich die gerichtliche Beurteilung von
 Scheidungs- oder Trennungsfolgen beantragen;
 b. wenn infolge Fehlens der Voraussetzungen einer Scheidung oder
 Trennung auf gemeinsames Begehren eine Frist zur Scheidung bzw.
-Trennung auf Klage angesetzt werden muss.19
+Trennung auf Klage angesetzt werden muss.28
 Art. 35
 
 Kantonsgericht
@@ -707,16 +866,11 @@ kann;
 b. als einzige Instanz die Zivilstreitigkeiten, für die das Bundesrecht eine
 einzige kantonale Instanz vorschreibt.
 2
-
 In Ehescheidungs- und Ehetrennungssachen, in welchen die Parteien im
 Verlaufe des Verfahrens eine umfassende Vereinbarung getroffen haben,
-entscheidet das Kantonsgerichtspräsidium.20
-
-Gesetz über die Gerichtsorganisation
+entscheidet das Kantonsgerichtspräsidium.29
 
 Art. 36
-
-134.1
 
 Obergerichtskommission
 
@@ -732,15 +886,30 @@ c. zur Beurteilung von Streitigkeiten über das Gegendarstellungsrecht;
 d. zur Erledigung weiterer ihr durch die Gesetzgebung zugewiesener
 Aufgaben.
 2
-Die Voraussetzungen für die Kassation werden durch die Zivilprozessordnung geregelt.
 
+Die Voraussetzungen für die Kassation werden durch die Zivilprozessordnung geregelt.
 Art. 37
 
 Obergericht
 
 Das Obergericht beurteilt als Appellationsinstanz die weitergezogenen
 Urteile des Kantonsgerichts gemäss Art. 35 Bst. a dieses Gesetzes.
+
+26
+27
+28
+29
+
+Eingefügt durch Nachtrag vom 15. Oktober 1999
+Eingefügt durch Nachtrag vom 15. Oktober 1999
+Abs. 5 eingefügt durch Nachtrag vom 15. Oktober 1999
+Eingefügt durch Nachtrag vom 15. Oktober 1999
+
+Gesetz über die Gerichtsorganisation
+
 Art. 38
+
+134.1
 
 Schiedsgerichte
 
@@ -783,12 +952,7 @@ Ehrverletzungen
 Bei Strafverfahren wegen Ehrverletzung ist ein Vermittlungsversuch vor dem
 Friedensrichteramt durchzuführen. Im übrigen richtet sich das Verfahren
 nach der Strafprozessordnung.
-
-Gesetz über die Gerichtsorganisation
-
 Art. 43
-
-134.1
 
 Bussenerhebung durch Polizei- und Kontrollorgane
 
@@ -810,7 +974,12 @@ Strafuntersuchungen.
 
 Soweit es für den Untersuchungszweck notwendig ist, kann es beim
 Polizeikommando Polizeiorgane zur Mitwirkung anfordern.
+
+Gesetz über die Gerichtsorganisation
+
 Art. 45
+
+134.1
 
 b. Strafbefehl, Überweisung und Einstellung
 
@@ -827,14 +996,13 @@ Das Verhöramt kann Bussen, bei Unternehmen bis Fr. 500 000.–,
 Geldstrafen von nicht mehr als 180 Tagessätzen, gemeinnützige Arbeit von
 nicht mehr als 720 Stunden, Freiheitsstrafen von weniger als sechs Monaten
 und Massnahmen nach Art. 59 bis Art. 61 sowie Art. 63 und 64 sowie
-andere Massnahmen nach Art. 67 ff. des Schweizerischen Strafgesetzbuches21 verhängen.22
+andere Massnahmen nach Art. 67 ff. des Schweizerischen Strafgesetzbuches30 verhängen.31
 3
 
 Die Einsprache wird dem Antrag auf Überweisung gleichgestellt, sofern das
 Verhöramt nicht von Amtes wegen oder auf Antrag einen zweiten Strafbefehl
 ausstellt.
 4
-
 Sind gegen mehrere an einem Delikt Beteiligte Strafbefehle ausgestellt
 worden, so wird bei fristgerechter Einsprache durch eine beteiligte Person
 oder die Staatsanwaltschaft den übrigen eine Nachfrist zur Einsprache
@@ -865,10 +1033,10 @@ der
 Rechtshilfebegehren
 
 3
-
 Es übt die Aufsicht aus über die Haftlokalitäten sowie die Behandlung der
 Untersuchungsgefangenen und erteilt dem Aufsichtspersonal die nötigen
 Weisungen.
+
 Art. 47
 
 Verhöramtsschreiber
@@ -876,16 +1044,11 @@ Verhöramtsschreiber
 Das Verhöramt kann in leichten Fällen die Durchführung von Einvernahmen
 sowie die Erledigung von Rechtshilfegesuchen an Verhöramtsschreiber
 übertragen.
-
-Gesetz über die Gerichtsorganisation
-Art. 4823
-
-134.1
+Art. 4832
 
 Staatsanwaltschaft
 
 1
-
 Im Untersuchungsverfahren ist die Staatsanwaltschaft zuständig für die
 Erhebung von Einsprachen gegen Strafbefehle, die Genehmigung von
 Verfahrenseinstellungen und die Anklageerhebung in den an sie
@@ -903,6 +1066,18 @@ Kantonsgerichtspräsidium
 Das Kantonsgerichtspräsidium entscheidet über die von der
 Staatsanwaltschaft erhobenen Anklagen, welche nur Übertretungen
 betreffen.
+30
+31
+32
+
+SR 311.0
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 1. b.)
+Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 1. c.)
+
+Gesetz über die Gerichtsorganisation
+
+134.1
+
 2
 
 Es ist zuständig zur Abnahme der Friedensbürgschaft gemäss Strafgesetzbuch.
@@ -942,21 +1117,18 @@ Kostentragung und Entschädigungsbegehren, die im Zusammenhang mit
 Einstellungsverfügungen oder Freisprüchen gefällt werden, ferner gegen
 nachträgliche richterliche Verfügungen.
 2
+
 Die Voraussetzungen für Revision, Kassation und Beschwerde werden
 durch die Strafprozessordnung bestimmt.
 3
+
 Als Aufsichtsbehörde für das Untersuchungsverfahren ist die
 Obergerichtskommission befugt, von Amtes wegen die Einhaltung der
 Bestimmungen dieses Gesetzes durch die Untersuchungsorgane zu
 überwachen und ihnen nötigenfalls Weisungen zu erteilen.
-
 C. Untersuchungs- und Gerichtsbehörden im Jugendstrafverfahren
-Art. 5424
-
-Gesetz über die Gerichtsorganisation
-Art. 5525
-
-134.1
+Art. 5433
+Art. 5534
 
 Jugendanwaltschaft
 a. Untersuchung gegen Jugendliche
@@ -965,9 +1137,20 @@ In Verfahren gegen Jugendliche führt die Jugendanwaltschaft die
 Untersuchung. Die Bestimmungen über die Aufgaben und Zuständigkeiten
 des Verhöramtes im Untersuchungsverfahren gelten sinngemäss auch für
 die Jugendanwaltschaft.
+
+33
+34
+
+Aufgehoben durch Nachtrag vom 28. November 2002
+Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 1. d.)
+
+Gesetz über die Gerichtsorganisation
+
 Art. 56
 
-b. Strafbefehl, Anklage und übrige Aufgaben26
+134.1
+
+b. Strafbefehl, Anklage und übrige Aufgaben35
 
 1
 
@@ -982,13 +1165,12 @@ erhoben wird.
 Die Jugendanwaltschaft vertritt die Anklage vor den Gerichten. Sie
 entscheidet über die Ergreifung von Rechtsmitteln gegen Strafurteile.
 3
-
 Verfahrenseinstellungen bedürfen der Genehmigung durch die Staatsanwaltschaft.
 4
-
 Die Jugendanwaltschaft
 Untersuchungsfälle.
-Art. 5727
+
+Art. 5736
 
 führt
 
@@ -1006,7 +1188,7 @@ c. Beizug des Sozialdienstes
 
 Die Jugendanwaltschaft kann sich durch den Sozialdienst der Gemeinden
 beraten lassen.
-Art. 5828
+Art. 5837
 
 Jugendgericht
 
@@ -1039,6 +1221,14 @@ nachträgliche richterliche Verfügungen.
 
 Die Voraussetzungen für Revision, Kassation und Beschwerde werden
 durch die Strafprozessordnung bestimmt.
+
+35
+36
+37
+
+Geändert durch Nachtrag vom 28. November 2002
+Fassung gemäss Nachtrag vom 28. November 2002
+Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 1. e.)
 
 Gesetz über die Gerichtsorganisation
 
@@ -1083,7 +1273,7 @@ b. Versicherungsklagen
 Das Verwaltungsgericht beurteilt als einzige Instanz, soweit nicht aufgrund
 der Gesetzgebung zuerst eine andere Instanz anzurufen ist, Klagen
 aufgrund der Bundesgesetzgebung über das Sozialversicherungsrecht.
-Art. 6429
+Art. 6438
 
 c. Verwaltungsgerichtsbeschwerde
 
@@ -1103,15 +1293,20 @@ d. Entscheide mit vorwiegend politischem Charakter, insbesondere:
 grundeigentümerverbindlichen Plänen,
 2. Entscheide betreffend Begnadigungsgesuche,
 3. Entscheide betreffend Beiträge, auf die kein Rechtsanspruch besteht,
-4. Entscheide betreffend die Erteilung, Verweigerung oder Übertragung
-von Konzessionen, auf die kein Rechtsanspruch besteht;
-e. Erlasse und Genehmigungen von Erlassen;
+
+38
+
+Fassung gemäss AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 3.a.)
 
 Gesetz über die Gerichtsorganisation
 
 134.1
 
-f. Akte der Regierung im Sinne von Art. 88 Abs. 2 Satz 2 des Bundesgerichtsgesetzes30.
+4. Entscheide betreffend die Erteilung, Verweigerung oder Übertragung
+von Konzessionen, auf die kein Rechtsanspruch besteht;
+e. Erlasse und Genehmigungen von Erlassen;
+f. Akte der Regierung im Sinne von Art. 88 Abs. 2 Satz 2 des Bundesgerichtsgesetzes39.
 3
 
 Wegen Rechtsverweigerung, Rechtsverzögerung und gegen selbstständig
@@ -1129,7 +1324,7 @@ schutzwürdiges Interesse an deren Aufhebung oder Änderung hat,
 b. die zuständige Behörde der Gemeinde zur Wahrung öffentlicher
 Interessen in Gemeindeangelegenheiten,
 c. jede andere Person, Organisation oder Behörde, welche die kantonale
-oder eidgenössische Gesetzgebung zur Beschwerde ermächtigt.31
+oder eidgenössische Gesetzgebung zur Beschwerde ermächtigt.40
 Art. 66
 
 b. Beschwerdegründe
@@ -1147,7 +1342,7 @@ bei Abgabeveranlagungen nach Ermessen;
 Gesetzgebung oder Staatsvertragsrecht diese Rüge vorsieht oder als
 zulässig erklärt;
 4. von sozialversicherungsrechtlichen Streitigkeiten oder wenn es die
-Gesetzgebung vorsieht.32
+Gesetzgebung vorsieht.41
 Art. 67
 
 c. Neue Vorbringen
@@ -1159,15 +1354,31 @@ Beurteilung der Verwaltungsgerichtsbeschwerde die tatsächlichen und
 rechtlichen Verhältnisse im Zeitpunkt des angefochtenen Entscheides
 massgebend.
 2
+
 Neue Anträge oder die Ausdehnung der im vorinstanzlichen Verfahren
 gestellten Anträge sind unzulässig.
 3
+
 Das Vorbringen neuer Tatsachen ist in Steuerstrafverfahren unbeschränkt
 zulässig, in den andern Verfahren, soweit der angefochtene Entscheid dazu
 Anlass gibt. Neue Beweismittel sind immer zulässig.
 
+39
+40
+41
+
+SR 173.110
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 3.b.)
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 3.c.)
+
+Gesetz über die Gerichtsorganisation
+
+134.1
+
 C. Andere Instanzen
-Art. 67a33
+Art. 67a42
 
 Schiedsgericht in Versicherungsstreitigkeiten
 
@@ -1175,12 +1386,7 @@ In Verfahren über Versicherungsstreitigkeiten, für die das Bundesrecht die
 schiedsgerichtliche Behandlung vorschreibt, hat das Präsidium des
 Verwaltungsgerichts den Vorsitz. Es führt nötigenfalls vorgängig das
 Vermittlungsverfahren durch.
-
-Gesetz über die Gerichtsorganisation
-
 Art. 68
-
-134.1
 
 Opferhilfegesetz
 a. Entschädigung und Genugtuung
@@ -1193,7 +1399,7 @@ b. Rechtsmittel
 
 Entscheide des Verhöramtes betreffend Genugtuung und Entschädigung
 können mit Beschwerde bei der Obergerichtskommission angefochten
-werden. Die Vorschriften der Strafprozessordnung34 über das Beschwerdeverfahren sind sinngemäss anwendbar, soweit das Opferhilfegesetz nicht
+werden. Die Vorschriften der Strafprozessordnung43 über das Beschwerdeverfahren sind sinngemäss anwendbar, soweit das Opferhilfegesetz nicht
 etwas anderes vorschreibt.
 Art. 70
 
@@ -1209,24 +1415,27 @@ b. Rechtsmittel
 
 Die Obergerichtskommission beurteilt Beschwerden gegen Verfügungen der
 Abteilung Migration und des Kantonsgerichtspräsidiums im Bereich der
-Zwangsmassnahmen im Ausländerrecht.35
+Zwangsmassnahmen im Ausländerrecht.44
 Art. 72
 
 Administrativmassnahmen im Strassenverkehr
 a. Erste Instanz
 
 1
+
 Als erstinstanzliche Verwaltungsbehörde für Administrativmassnahmen im
 Strassenverkehr ist das Verhöramt zuständig.
+
 2
 
 Es sorgt in Zusammenarbeit mit dem Verkehrssicherheitszentrum
-Obwalden/Nidwalden (VSZ) für die Nachschulung von fehlbaren Lenkern36.37
+Obwalden/Nidwalden (VSZ) für die Nachschulung von fehlbaren Lenkern45.46
 Art. 73
 
 b. Rechtsmittel
 
 1
+
 Erstinstanzliche
 Verfügungen
 können
@@ -1239,6 +1448,23 @@ Einsprache im Strafpunkt erhoben wird.
 
 Wird sowohl der Strafentscheid als auch die Administrativmassnahme
 angefochten, so richtet sich die Zuständigkeit für die Administrativmassnahme nach dem Strafverfahren.
+42
+43
+44
+45
+46
+
+Eingefügt durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
+Art. 134 ff., GDB 320.11
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
+Art. 40 der Verordnung über die Zulassung von Personen und Fahrzeugen zum
+Strassenverkehr (VZV), SR 741.51
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
+
+Gesetz über die Gerichtsorganisation
+
+134.1
+
 3
 
 Gegen die Entscheide des Kantonsgerichtspräsidiums oder Kantonsgerichts im Administrativmassnahmeverfahren kann bei der Obergerichtskommission Beschwerde geführt werden, soweit die oder der Angeklagte
@@ -1250,17 +1476,12 @@ Art. 74
 c. Verfahren
 
 1
-
 Das Verfahren richtet sich sinngemäss nach der Strafprozessordnung. Es
 gelten insbesondere die gleichen Rechtsmittelfristen wie im Strafverfahren.
 2
 
 Die Verfügung des Verhöramtes gilt vor der zweiten Instanz als Anklage.
 Diese wird durch die Staatsanwaltschaft vertreten.
-
-Gesetz über die Gerichtsorganisation
-
-134.1
 
 V. Zwangsvollstreckung und Freiheitsentzug
 A. Vollstreckung nach Schuldbetreibungs- und Konkursrecht
@@ -1277,7 +1498,7 @@ b. für die Verrichtungen des Konkursgerichtes nach Art. 162, 166 bis 173a,
 c. als Arrestrichterin oder Arrestrichter nach Art. 272, 274 und 278;
 d. für streitige Fälle bei heimlich oder gewaltsam aus der Retention der
 Vermieterin oder des Vermieters oder der Verpächterin oder des
-Verpächters fortgeschafften Gegenständen nach Art. 284;38
+Verpächters fortgeschafften Gegenständen nach Art. 284;47
 e. für die Feststellung neuen Vermögens gemäss Art. 265a;
 f. als Nachlassrichterin oder Nachlassrichter nach Art. 293 ff. und 338 ff.;
 g. zur Eröffnung der konkursamtlichen Liquidation einer ausgeschlagenen
@@ -1299,7 +1520,7 @@ zuständig.
 
 Sie entscheidet im Rekursverfahren über Rechtsöffnungsentscheide sowie
 jene Entscheide des Kantonsgerichtspräsidiums, die nach Art. 174, 185,
-265a Abs. 4 und 278 SchKG ausdrücklich als weiterziehbar erklärt sind.39
+265a Abs. 4 und 278 SchKG ausdrücklich als weiterziehbar erklärt sind.48
 Art. 77
 
 Übrige Zuständigkeit
@@ -1307,7 +1528,18 @@ Art. 77
 Alle im SchKG erwähnten gerichtlichen Klagen und Begehren, welche nicht
 ausdrücklich dem Kantonsgerichtspräsidium oder der Obergerichtskommission zugewiesen sind, werden von der nach Streitwert zuständigen
 zivilrichterlichen Instanz beurteilt.
+
+47
+48
+
+Geändert durch Nachtrag vom 15. Oktober 1999
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
+
+Gesetz über die Gerichtsorganisation
+
 Art. 78
+
+134.1
 
 Verfahren
 
@@ -1324,11 +1556,6 @@ Gerichtliche Vergleiche, Schiedsgerichtsurteile sowie die rechtskräftigen
 Entscheide der Verwaltungsbehörden des Kantons, der Gemeinden, der
 Korporationen, Teilsamen und Alpgenossenschaften, Wuhr- und Flurgenossenschaften sowie der Urkundspersonen über Steuern, Gebühren,
 Beiträge, Bussen und Verfahrenskosten.
-
-Gesetz über die Gerichtsorganisation
-
-134.1
-
 B. Vollstreckung der übrigen Zivilsachen
 Art. 80
 
@@ -1352,8 +1579,8 @@ Zuständige Behörden
 
 1
 
-Die Vollstreckung von Strafen und Massnahmen obliegt dem Sicherheitsund Justizdepartement40. Der Kantonsrat regelt das Nähere durch
-Verordnung.41
+Die Vollstreckung von Strafen und Massnahmen obliegt dem Sicherheitsund Justizdepartement49. Der Kantonsrat regelt das Nähere durch
+Verordnung.50
 2
 
 Für den Bereich des Jugendstrafrechts kann der Kantonsrat die
@@ -1366,6 +1593,17 @@ Kantonsrat
 Der Kantonsrat regelt die Durchführung des Freiheitsentzugs durch
 Verordnung.
 
+49
+50
+
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
+Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
+
+Gesetz über die Gerichtsorganisation
+
+134.1
+
 VI. Übergangs- und Schlussbestimmungen
 Art. 84
 
@@ -1376,19 +1614,17 @@ Art. 84
 Dieses Gesetz findet auch Anwendung auf alle Verfahren, die im Zeitpunkt
 seines Inkrafttretens hängig sind.
 2
-
 Prozesshandlungen, die nach bisherigem Recht erfolgt sind, behalten ihre
 Wirkung.
 3
-
 Bei der Berechnung der Amtsdauer im Hinblick auf die Amtszeitbeschränkung der Mitglieder der Gerichte zählen nur die Jahre als
 ordentliche Mitglieder.
 4
+
 Soweit in diesem Gesetz auf das Bundesgesetz über Schuldbetreibung
 und Konkurs verwiesen wird, beziehen sich die Verweisungen auf die ab
 1. Januar 1997 geltende Fassung.
-
-Art. 84a42
+Art. 84a51
 
 Übergangsbestimmungen zur Anpassung
 vom 25. November 2008
@@ -1402,22 +1638,20 @@ nach bisherigem Recht fort.
 
 Im Übrigen ist auf hängige Verfahren das neue Recht anwendbar.
 
-Gesetz über die Gerichtsorganisation
-
 Art. 85
-
-134.1
 
 Änderung bisherigen Rechts
 
 1
 
-Art. 79 Abs. 3 zweiter Satz des Schulgesetzes vom 28. Mai 197843 wird wie
+Art. 79 Abs. 3 zweiter Satz des Schulgesetzes vom 28. Mai 197852 wird wie
 folgt geändert:
 «Zuständigkeit und Verfahren richten sich nach der Gesetzgebung über die
 Gerichtsorganisation.»
+
 2
-Das Gesetz über die Zwangsenteignung vom 9. April 187744 wird wie folgt
+
+Das Gesetz über die Zwangsenteignung vom 9. April 187753 wird wie folgt
 geändert:
 a. Art. 13 Abs. 3
 Sofern von einer Partei nicht innert 14 Tagen nach Mitteilung des
@@ -1440,6 +1674,20 @@ Unternehmers die sofortige Einweisung in den Besitz aussprechen,
 soweit nach dem Übergang der Rechte auf den Bauunternehmer die
 Grösse der Entschädigung sich mit Sicherheit ermitteln lässt.
 e. Art. 18 Abs. 2
+
+51
+52
+53
+
+Eingefügt durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 3.d.)
+GDB 410.1
+GDB 760.1
+
+Gesetz über die Gerichtsorganisation
+
+134.1
+
 Der Unternehmer hat aber in diesem Falle auf Verlangen des
 Expropriaten eine nach Begutachtung der Schätzungskommission,
 beziehungsweise anderer Sachverständiger durch das Verwaltungsgerichtspräsidium zu bestimmende Kaution zu leisten und die
@@ -1452,147 +1700,29 @@ g. Art. 22 Abs. 2
 Von oben berührtem prozessualischem Stadium an sind die weitern
 Kosten nach den Regeln des Klageverfahrens vor Verwaltungsgericht zu
 verlegen.
-
 Art. 86
 
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-a. das Gerichtsorganisationsgesetz vom 4. März 197345,
+a. das Gerichtsorganisationsgesetz vom 4. März 197354,
 b. Art. 1 bis 4 des Gesetzes betreffend die Einführung des Schweizerischen
-Zivilgesetzbuches vom 30. April 191146,
+Zivilgesetzbuches vom 30. April 191155,
 c. Art. 15 des Gesetzes über Familienzulagen für Arbeitnehmer vom 9. Mai
-195447.
+195456.
 Art. 87
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.48 Art. 75 bis
-79 dieses Gesetzes bedürfen der Genehmigung des Bundes.49
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.57 Art. 75 bis
+79 dieses Gesetzes bedürfen der Genehmigung des Bundes.58
 
-Gesetz über die Gerichtsorganisation
+54
+55
+56
+57
+58
 
-1
-
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-
-134.1
-
-LB XXIV, 76; geändert durch Nachtrag vom 15. Oktober 1999, vom Eidgenössischen
-Justiz- und Polizeidepartement genehmigt am 10. November 1999, in Kraft seit
-1. Januar 2000 (LB XXV, 336), das Gesetz über die Ausübung des Anwaltsberufes
-vom 24. Mai 2002, in Kraft seit 1. Juli 2002 (ABl 2002, 655), Nachtrag vom 24. Mai
-2002, in Kraft seit 1. Juli 2002 (ABl 2002, 668), Nachtrag vom 28. November 2002, in
-Kraft seit 1. Januar 2003 (ABl 2002, 1492), das Allgemeine Gebührengesetz vom
-21. April 2005, in Kraft seit 1. Juli 2005 (ABl 2005, 553), Nachtrag zum Steuergesetz
-vom 14. Oktober 2005, in Kraft seit 1. Januar 2006 (ABl 2005, Anhang:
-Abstimmungsvorlage vom 11. Dezember 2005, S. 12), das Einführungsgesetz zur
-Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum
-AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249;
-ABl 2006, 1896), das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
-(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
-420), das Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in Kraft
-seit 1. Januar 2008 (ABl 2007, 1755), und die Ausführungsbestimmungen über die
-Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar
-2009 (ABl 2008, 1987)
-GDB 101
-Eingefügt durch Nachtrag vom 15. Oktober 1999
-GDB 134.12
-Eingefügt durch Nachtrag vom 24. Mai 2002
-Geändert durch EG zum Partnerschaftsgesetz vom 25. Oktober 2007 (Anhang,
-Ziff. II. 2.)
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 1. a.)
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
-Aufgehoben durch Art. 27 Bst. b des Gesetzes über die Ausübung des Anwaltsberufes
-vom 24. Mai 2002
-Geändert durch Nachtrag vom 15. Oktober 1999
-Fassung gemäss Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. I.2.)
-Eingefügt durch Nachtrag vom 15. Oktober 1999
-Geändert durch Nachtrag vom 15. Oktober 1999
-Eingefügt durch Nachtrag vom 15. Oktober 1999
-GDB 211.311
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
-Eingefügt durch Nachtrag vom 15. Oktober 1999
-Eingefügt durch Nachtrag vom 15. Oktober 1999
-Abs. 5 eingefügt durch Nachtrag vom 15. Oktober 1999
-Eingefügt durch Nachtrag vom 15. Oktober 1999
-SR 311.0
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 1. b.)
-Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 1. c.)
-Aufgehoben durch Nachtrag vom 28. November 2002
-Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 1. d.)
-Geändert durch Nachtrag vom 28. November 2002
-Fassung gemäss Nachtrag vom 28. November 2002
-Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 1. e.)
-Fassung gemäss AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (A. Gesetze: Ziff. 3.a.)
-SR 173.110
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (A. Gesetze: Ziff. 3.b.)
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (A. Gesetze: Ziff. 3.c.)
-Eingefügt durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
-Art. 134 ff., GDB 320.11
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
-Art. 40 der Verordnung über die Zulassung von Personen und Fahrzeugen zum
-Strassenverkehr (VZV), SR 741.51
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
-Geändert durch Nachtrag vom 15. Oktober 1999
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
-Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
-Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
-Eingefügt durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (A. Gesetze: Ziff. 3.d.)
-GDB 410.1
-GDB 760.1
 LB XIII, 61, XVIII, 164, und XX, 306
 GDB 210.1
 GDB 857.1
