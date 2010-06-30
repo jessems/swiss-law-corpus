@@ -4,8 +4,8 @@ sr: "943.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/509"
 title: "Ordinanza del 4 settembre 2002 sul commercio ambulante (OCAmb)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20040101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,15 @@ sul commercio ambulante
 
 943.11
 
-del 4 settembre 2002 (Stato 10 febbraio 2004)
+del 4 settembre 2002 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 23 marzo 20011 sul commercio ambulante
 (legge federale);
-vista la legge federale del 19 marzo 19762 sulla sicurezza delle installazioni e degli
-apparecchi tecnici;
-vista la legge federale del 6 ottobre 19953 sugli ostacoli tecnici al commercio,
+in applicazione della legge federale del 12 giugno 20092 sulla sicurezza dei
+prodotti;
+in applicazione della legge federale del 6 ottobre 19953 sugli ostacoli tecnici
+al commercio,4
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -65,9 +66,12 @@ RU 2002 3355
 1
 RS 943.1
 2
-RS 819.1
+RS 930.11
 3
 RS 946.51
+4
+Nuovo testo giusta il n. II 13 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei
+prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
 
 1
 
@@ -75,7 +79,7 @@ RS 946.51
 
 Commercio
 
-f.4
+f.5
 
 registro di controllo: registro valutato e allestito da un organo indipendente
 di valutazione della conformità, svizzero o estero, contenente tutti i dati
@@ -133,14 +137,14 @@ d’autorizzazione
 Le domande d’autorizzazione devono essere presentate:
 a.
 
-4
+5
 
 2
 
 nel Cantone in cui il commerciante ambulante o l’impresa per cui lavora è
 iscritto nel registro di commercio;
 
-Nuovo testo giusta il n. I dell'O del 21 gen. 2004 (RU 2004 753).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2004 (RU 2004 753).
 
 Commercio ambulante - O
 
@@ -165,9 +169,10 @@ Domanda di rilascio o di rinnovo dell’autorizzazione
 domanda deve essere presentata su modulo ufficiale all’autorità cantonale
 competente oppure all’impresa o all’associazione di categoria autorizzate ai sensi
 della sezione 3.
-2 Le domande all’autorità cantonale competente devono essere presentate almeno
+2 Le domande all’autorità cantonale competente devono essere presentate almeno 20
 
-venti giorni prima dell’inizio previsto dell’attività, o della scadenza dell’autorizzazione. Nei casi di rigore l’autorità cantonale può concedere un termine più breve.
+giorni prima dell’inizio previsto dell’attività, o della scadenza dell’autorizzazione.
+Nei casi di rigore l’autorità cantonale può concedere un termine più breve.
 Art. 7
 
 Documenti da allegare alla domanda
@@ -193,7 +198,7 @@ dell’ultimo mese;
 d.
 
 l’attestato di domicilio deve essere stato rilasciato nel corso degli ultimi
-dodici mesi.
+12 mesi.
 
 2 La domanda deve essere corredata di due fotografie formato passaporto recenti del
 
@@ -210,23 +215,27 @@ Esame della domanda
 
 competente oppure l’impresa o l’associazione di categoria ai sensi della sezione 3
 può respingerla affinché sia rettificata o completata.
-2 L’autorità
+2 L’autorità cantonale competente chiede un preavviso alla Segreteria di Stato dell’e-
 
-cantonale competente chiede un preavviso al Segretariato di Stato
-dell’economia (Seco) se, sulla base dell’esame dell’estratto del casellario giudiziale,
+conomia (SECO)6 se, sulla base dell’esame dell’estratto del casellario giudiziale,
 entra in linea di conto un rifiuto dell’autorizzazione in virtù dell’articolo 4 capoverso
-1 della legge federale. A tal fine l’autorità cantonale trasmette senza indugio al Seco
-la domanda di autorizzazione e l’estratto del casellario giudiziale, comunicando la
-data in cui il richiedente intende iniziare l’attività.
+6
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
+tenuto conto in tutto il presente testo.
+
 3
 
 943.11
 
 Commercio
 
-3 Prima di dare il suo preavviso, il Seco può consultare presso le autorità giudiziarie
+1 della legge federale. A tal fine l’autorità cantonale trasmette senza indugio alla
+SECO la domanda di autorizzazione e l’estratto del casellario giudiziale, comunicando la data in cui il richiedente intende iniziare l’attività.
+3 Prima di dare il suo preavviso, la SECO può consultare presso le autorità giudizia-
 
-competenti i documenti penali del richiedente. Dopo di che comunica immediatamente il suo preavviso motivato all’autorità cantonale.
+rie competenti i documenti penali del richiedente. Dopo di che comunica immediatamente il suo preavviso motivato all’autorità cantonale.
 Art. 9
 
 Rilascio e rinnovo dell’autorizzazione
@@ -258,7 +267,7 @@ Contenuto e forma della tessera di legittimazione
 l’impresa o le imprese rappresentate, l’autorità che ha rilasciato la tessera e la durata
 di validità della stessa.
 2 La carta di legittimazione indica che è fatta salva la legislazione degli stranieri.
-3 Il Seco è competente per l’uniformità della tessera di legittimazione.
+3 La SECO è competente per l’uniformità della tessera di legittimazione.
 
 Art. 12
 
@@ -339,7 +348,7 @@ rinnovano la tessera di legittimazione.
 
 della legge federale, le imprese o le associazioni di categoria abilitate trasmettono il
 modulo di domanda e l’estratto del casellario giudiziale della persona interessata
-all’autorità cantonale competente. Quest’ultima li inoltra al Seco.
+all’autorità cantonale competente. Quest’ultima li inoltra alla SECO.
 3 Esse
 
 rilasciano le tessere di legittimazione conformemente ai requisiti di cui
@@ -377,8 +386,8 @@ allegano la tessera revocata.
 2 Se sussistono dubbi circa l’adempimento delle condizioni di cui all’articolo 10
 
 capoverso 1 della legge federale, esse ne informano tempestivamente l’autorità
-cantonale competente. Questa effettua, se del caso in collaborazione con il Seco, gli
-accertamenti corrispondenti e, se le condizioni di cui all’articolo 10 capoverso 1
+cantonale competente. Questa effettua, se del caso in collaborazione con la SECO,
+gli accertamenti corrispondenti e, se le condizioni di cui all’articolo 10 capoverso 1
 della legge federale sono adempiute, ordina alle imprese e alle associazioni di categoria abilitate di revocare la tessera di legittimazione.
 Art. 17
 
@@ -495,21 +504,21 @@ f.
 
 tettoie di altezza inferiore a cinque metri.
 
-Art. 22
-
-Requisiti dell’organismo d’ispezione
-
-1 L’organismo d’ispezione deve:
-
 7
 
 943.11
 
 Commercio
 
+Art. 22
+
+Requisiti dell’organismo d’ispezione
+
+1 L’organismo d’ispezione deve:
+
 a.
 
-essere accreditato dal Servizio d’accreditamento svizzero (SAS) conformemente all’ordinanza del 17 giugno 19965 sull’accreditamento e sulla designazione;
+essere accreditato dal Servizio d’accreditamento svizzero (SAS) conformemente all’ordinanza del 17 giugno 19967 sull’accreditamento e sulla designazione;
 
 b.
 
@@ -519,7 +528,7 @@ c.
 
 essere abilitato o riconosciuto ad altro titolo dal diritto federale.
 
-2 Il Seco riconosce, d’intesa con il SAS, un organismo d’ispezione estero il quale
+2 La SECO riconosce, d’intesa con il SAS, un organismo d’ispezione estero il quale
 
 non adempie nessuna delle condizioni di cui al capoverso 1, se può essere reso
 verosimile che:
@@ -538,15 +547,21 @@ Compiti dell’organismo d’ispezione
 
 1 L’organismo d’ispezione controlla la sicurezza degli impianti secondo le regole
 
-tecniche riconosciute, in particolare secondo le norme tecniche designate dal Seco;
-quest’ultimo designa, per quanto possibile norme armonizzate a livello internazionale. Le norme tecniche designate sono pubblicate nel Foglio federale con il titolo e
-l’indicazione della fonte.
+tecniche riconosciute, in particolare secondo le norme tecniche designate dalla
+SECO; quest’ultima designa, per quanto possibile norme armonizzate a livello
+internazionale. Le norme tecniche designate sono pubblicate nel Foglio federale con
+il titolo e l’indicazione della fonte.
 2 Il controllo della sicurezza avviene mediante un controllo a vista e sulla base del
 
 registro di controllo, o, in assenza di questo, sulla base del registro d’ispezione.
 3 L’organismo d’ispezione iscrive nel registro di controllo o nel registro d’ispezione
 
 i dati seguenti:
+
+7
+
+8
+
 a.
 
 designazione dell’impianto;
@@ -577,7 +592,13 @@ g.
 
 disposizioni accessorie quali oneri o eccezioni.
 
+RS 946.512
+
+Commercio ambulante - O
+
 Art. 24
+
+943.11
 
 Attestato di assicurazione responsabilità civile sufficiente
 
@@ -586,17 +607,7 @@ Attestato di assicurazione responsabilità civile sufficiente
 con un assicuratore autorizzato a esercitare in Svizzera, un’assicurazione la quale:
 a.
 
-5
-
-8
-
 copre a sufficienza la sua responsabilità civile;
-
-RS 946.512
-
-Commercio ambulante - O
-
-943.11
 
 b.
 
@@ -649,9 +660,6 @@ delle autorizzazioni.
 
 condizioni amministrative che essi devono osservare nell’esercizio della loro professione.
 4 Le persone incaricate dell’esecuzione della presente ordinanza comunicano all’autorità cantonale competente tutti i fatti che possono motivare la revoca dell’autorizzazione o dell’abilitazione.
-5 Il Seco sorveglia l’esecuzione della legge federale e della presente ordinanza. È
-autorizzato a emanare istruzioni e circolari destinate ai Cantoni e a esigere dagli
-stessi informazioni e documenti, ai fini di un’esecuzione uniforme. Fattura ai Cantoni il materiale ad essi fornito per la consegna della tessera di legittimazione.
 
 9
 
@@ -659,6 +667,10 @@ stessi informazioni e documenti, ai fini di un’esecuzione uniforme. Fattura ai
 
 Commercio
 
+5 La SECO sorveglia l’esecuzione della legge federale e della presente ordinanza. È
+
+autorizzata a emanare istruzioni e circolari destinate ai Cantoni e a esigere dagli
+stessi informazioni e documenti, ai fini di un’esecuzione uniforme. Fattura ai Cantoni il materiale ad essi fornito per la consegna della tessera di legittimazione.
 Art. 27
 
 Estratti del casellario giudiziale dei commercianti ambulanti
@@ -705,24 +717,22 @@ all’ammontare della tassa.
 
 Sezione 6: Protezione dei dati
 Art. 29
-1 Il Seco, le autorità cantonali competenti e le imprese e associazioni di categoria
+1 La SECO, le autorità cantonali competenti e le imprese e associazioni di categoria
 
 abilitate sono responsabili della sicurezza dei dati personali da essi trattati. Essi
 adottano, nel proprio ambito, le misure organizzative e tecniche atte a garantire la
 sicurezza dei dati personali.
-2 I dati personali devono essere distrutti al più tardi 10 anni dopo il loro rilevamento.
-
-Sono salve le disposizioni della legge federale del 26 giugno 19986 sull’archiviazione o delle leggi cantonali in materia di archiviazione.
-
-6
 
 10
-
-RS 152.1
 
 Commercio ambulante - O
 
 943.11
+
+2 I dati personali devono essere distrutti al più tardi dieci anni dopo il loro rileva-
+
+mento. Sono salve le disposizioni della legge federale del 26 giugno 19988
+sull’archiviazione o delle leggi cantonali in materia di archiviazione.
 
 Sezione 7: Disposizioni finali
 Art. 30
@@ -732,17 +742,19 @@ grossisti
 
 1 Le imprese iscritte nel registro di commercio svizzero che desiderano, per i propri
 viaggiatori grossisti, una tessera internazionale di legittimazione industriale ai sensi
-della Convenzione internazionale del 3 novembre 19237 per la semplificazione delle
-formalità doganali possono ottenerla presentando una domanda scritta al Seco.
+della Convenzione internazionale del 3 novembre 19239 per la semplificazione delle
+formalità doganali possono ottenerla presentando una domanda scritta alla SECO.
 2 Sono considerati viaggiatori grossisti le persone che si procurano ordinazioni di
 
 merci da commercianti, imprese o amministrazioni pubbliche o private che rivenderanno le merci o le utilizzeranno nell’esercizio della propria attività.
 3 La domanda deve essere corredata di un estratto del registro di commercio, dei dati
 
-personali del viaggiatore grossista e di una sua foto. Il Seco rilascia la tessera conformemente alle disposizioni della Convenzione.
-4 La tassa da versare al Seco per il rilascio della tessera internazionale di legittima-
+personali del viaggiatore grossista e di una sua foto. La SECO rilascia la tessera
+conformemente alle disposizioni della Convenzione.
+4 La tassa da versare alla SECO per il rilascio della tessera internazionale di legitti-
 
-zione industriale ammonta a 60 franchi. La tassa per il rinnovo ammonta a 30 franchi.
+mazione industriale ammonta a 60 franchi. La tassa per il rinnovo ammonta a 30
+franchi.
 Art. 31
 
 Disposizioni transitorie
@@ -762,20 +774,32 @@ per gli impianti di baracconisti: entro il 31 dicembre 2004;
 
 b.
 
-per gli impianti degli impresari circensi: entro il 31 dicembre 2005.8
+per gli impianti degli impresari circensi: entro il 31 dicembre 2005.10
 
 2bis Fino al momento della prima presentazione dell’attestato di cui all’articolo 21, la
 
-prova della sicurezza è retta dalle disposizioni cantonali vigenti.9
+prova della sicurezza è retta dalle disposizioni cantonali vigenti.11
 3 Per gli impianti che non dispongono di un registro di controllo o di un registro
 
 d’ispezione conforme alle condizioni di cui all’articolo 23 capoverso 3, deve essere
-allestito da un organismo d’ispezione (art. 22) un registro d’ispezione, entro i termini seguenti:
 
-7
 8
 9
+10
+11
 
+RS 152.1
+RS 0.631.121.1
+Nuovo testo giusta il n. I dell’O del 21 gen. 2004 (RU 2004 753).
+Introdotto dal n. I dell’O del 21 gen. 2004 (RU 2004 753).
+
+11
+
+943.11
+
+Commercio
+
+allestito da un organismo d’ispezione (art. 22) un registro d’ispezione, entro i termini seguenti:
 a.
 
 per gli impianti delle categorie 1 e 2 di cui all’allegato 2: entro il 31 dicembre 2005;
@@ -785,31 +809,22 @@ b.
 per gli impianti della categoria 3 di cui all’allegato 2: entro il 31 dicembre
 2007;
 
-RS 0.631.121.1
-Nuovo testo giusta il n. I dell'O del 21 gen. 2004 (RU 2004 753).
-Introdotto dal n. I dell'O del 21 gen. 2004 (RU 2004 753).
-
-11
-
-943.11
 c.
 
-Commercio
-
 per gli impianti della categoria 4 di cui all’allegato 2: entro il 31 dicembre
-2010.10
+2010.12
 
 4 Fino all’allestimento del registro d’ispezione di cui al capoverso 3, la sicurezza
 
 degli impianti è esaminata annualmente da un organismo d’ispezione unicamente
 sulla base di un controllo a vista. L’attestato di sicurezza è rilasciato in un documento contenente i dati menzionati nell’articolo 23 capoverso 3.
-5 Gli impianti dei baracconisti e i tendoni da circo messi per la prima volta in circolazione in Svizzera devono disporre dal 1° gennaio 2005 di un registro di controllo.11
+5 Gli impianti dei baracconisti e i tendoni da circo messi per la prima volta in circolazione in Svizzera devono disporre dal 1° gennaio 2005 di un registro di controllo.13
 
 Art. 32
 
 Abrogazione del diritto previgente
 
-Il regolamento d’esecuzione del 5 giugno 193112 della legge federale sui viaggiatori
+Il regolamento d’esecuzione del 5 giugno 193114 della legge federale sui viaggiatori
 di commercio è abrogato.
 Art. 33
 
@@ -817,14 +832,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
-10
-11
 12
+13
+14
 
 12
 
-Nuovo testo giusta il n. I dell'O del 21 gen. 2004 (RU 2004 753).
-Introdotto dal n. I dell'O del 21 gen. 2004 (RU 2004 753).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2004 (RU 2004 753).
+Introdotto dal n. I dell’O del 21 gen. 2004 (RU 2004 753).
 [CS 10 221; RU 1956 1240 Art. 2, 1982 701 n. II, 1997 1311, 2000 187 Art. 22 cpv. 1
 n. 26].
 
@@ -846,7 +861,7 @@ apparecchiature mediche la cui utilizzazione comporta rischi per la salute;
 b.
 
 dispositivi medico-diagnostici in vitro ai sensi dell’ordinanza del 17 ottobre
-200113 relativa ai dispositivi medici;
+200115 relativa ai dispositivi medici;
 
 c.
 
@@ -863,54 +878,56 @@ fermentate sul mercato.
 2. La vendita delle merci seguenti da parte di commercianti ambulanti
 è limitata o esclusa in virtù di altre disposizioni del diritto federale:
 
-13
-14
 15
 16
 17
 18
+19
+
+20
 
 a.
 
 lavori di metalli preziosi, plurimetalli, lavori placcati e imitazioni in virtù
-dell’articolo 23 della legge del 20 giugno 193314 sul controllo dei metalli
+dell’articolo 23 della legge del 20 giugno 193316 sul controllo dei metalli
 preziosi;
 
 b.
 
 biglietti di lotterie in virtù degli articoli 9 e 40 della legge federale
-dell’8 giugno 192315 concernente le lotterie e le scommesse professionalmente organizzate;
+dell’8 giugno 192317 concernente le lotterie e le scommesse professionalmente organizzate;
 
 c.
 
-esplosivi e pezzi pirotecnici in virtù della legge del 25 marzo 197716 sugli
+esplosivi e pezzi pirotecnici in virtù della legge del 25 marzo 197718 sugli
 esplosivi;
 
 d.
 
-veleni in virtù dell’articolo 13 capoverso 1 della legge del 21 marzo 196917
+veleni in virtù dell’articolo 13 capoverso 1 della legge del 21 marzo 196919
 sui veleni;
 
 e.
 
 medicamenti delle categorie di consegna A, B, C e D in virtù dell’articolo 23
-della legge del 15 dicembre 200018 sugli agenti terapeutici;
-
+della legge del 15 dicembre 200020 sugli agenti terapeutici;
 RS 812.213
 RS 941.31
 RS 935.51
 RS 941.41
-RS 813.0
+[RU 1972 360, 1977 2249 n. I 541, 1982 1676 all. n. 10, 1984 1122 art. 66 n. 4, 1985 660
+n. I 41, 1991 362 n. II 403, 1997 1155 all. n. 4, 1998 3033 all. n. 7. RU 2004 4763 all. n.
+I]. Il divieto di vendita non esiste più.
 RS 812.21
 
 13
 
 943.11
 
-19
-20
 21
 22
+23
+24
 
 14
 
@@ -919,17 +936,18 @@ Commercio
 f.
 
 uova da consumo in virtù dell’articolo 5 dell’ordinanza del 7 dicembre
-199819 sulle uova; carne e uova da consumo in virtù dell’articolo 2 dell’ordinanza del 3 novembre 199920 sulle dichiarazioni agricole e all’occorrenza
+199821 sulle uova; carne e uova da consumo in virtù dell’articolo 2 dell’ordinanza del 3 novembre 199922 sulle dichiarazioni agricole e all’occorrenza
 altri prodotti agricoli soggetti all’obbligo di dichiarazione in virtù
-dell’articolo 11 della legge del 29 aprile 199821 sull’agricoltura;
+dell’articolo 11 della legge del 29 aprile 199823 sull’agricoltura;
 
 g.
 
 animali delle specie equina, bovina, ovina, caprina e suina, nonché volatili e
-conigli in virtù dell’articolo 21 della legge del 1° luglio 196622 sulle epizoozie.
+conigli in virtù dell’articolo 21 della legge del 1° luglio 196624 sulle epizoozie.
 
-RS 916.371
-RS 916.51
+[RU 1999 126, 2001 2513, 2002 2841. RU 2003 4947 art. 11]. Vedi ora: l’art. 4 dell’O
+del 26 nov. 2003 (RS 916.371).
+[RU 1999 2854. RU 2003 4957 art. 15]. Vedi ora: l’O del 26 nov. 2003 (RS 916.51).
 RS 910.1
 RS 916.40
 
@@ -937,7 +955,7 @@ RS 916.40
 
 Commercio ambulante - O
 
-Allegato 223
+Allegato 225
 (art. 21)
 
 Periodicità del rinnovo dell’attestato di sicurezza
@@ -966,11 +984,11 @@ Piste di scooter, gallerie degli spettri (treni fantasma),
 giostre per bambini, piste di corsa, piccole giostre, scivoli,
 impianti semplici.
 
-23
+25
 
 4 anni
 
-Nuovo testo giusta il n. II dell'O del 21 gen. 2004 (RU 2004 753).
+Nuovo testo giusta il n. II dell’O del 21 gen. 2004 (RU 2004 753).
 
 15
 
@@ -978,7 +996,7 @@ Nuovo testo giusta il n. II dell'O del 21 gen. 2004 (RU 2004 753).
 
 Commercio
 
-Allegato 324
+Allegato 326
 (art. 24 cpv. 2)
 
 Lista delle coperture richieste per l’assicurazione
@@ -1031,10 +1049,10 @@ Piste di scooter, gallerie degli spettri (treni fantasma),
 giostre per bambini, piste di corsa, piccole giostre, scivoli,
 impianti semplici
 
-24
+26
 
 16
 
-Nuovo testo giusta il n. II dell'O del 21 gen. 2004 (RU 2004 753).
+Nuovo testo giusta il n. II dell’O del 21 gen. 2004 (RU 2004 753).
 
 2
