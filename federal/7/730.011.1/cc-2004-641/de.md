@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/641"
 title: "Verordnung des UVEK vom 8. September 2004 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)"
 short: "VEE-PW"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/641/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-641-20080701-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/641/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-641-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Personenwagen
 730.011.1
 
 (VEE-PW)
-vom 8. September 2004 (Stand am 1. Juli 2008)
+vom 8. September 2004 (Stand am 1. Juli 2010)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
@@ -28,7 +28,7 @@ Art. 1
 Der biogene Anteil am Treibstoffgemisch Erdgas beträgt 10 Prozent.
 Art. 22
 Die durchschnittlichen CO2-Emissionen aller angebotenen Neuwagen-Modelle
-betragen 204 g/km.
+betragen 188 g/km.
 Art. 33
 Die Energieeffizienz-Kategorie muss wie folgt angegeben werden:
 Kategorie
@@ -43,22 +43,23 @@ E
 F
 G
 
-< 26.22
-> 26.22 bis < 28.95
-> 28.95 bis < 31.68
-> 31.68 bis < 34.41
-> 34.41 bis < 37.14
-> 37.14 bis < 39.87
-> 39.87
+< 24.72
+> 24.72 bis < 27.20
+> 27.20 bis < 29.68
+> 29.68 bis < 32.16
+> 32.16 bis < 34.64
+> 34.64 bis < 37.13
+> 37.13
 
 AS 2004 4269
 1
 SR 730.01
 2
-Fassung gemäss Ziff. I der V des UVEK vom 12. Juni 2006 (AS 2006 2435).
+Fassung gemäss Ziff. I der V des UVEK vom 29. Jan. 2010, in Kraft seit 1. Juli 2010
+(AS 2010 585).
 3
-Fassung gemäss Ziff. I der V des UVEK vom 31. Jan. 2008, in Kraft seit 1. Juli 2008
-(AS 2008 1721).
+Fassung gemäss Ziff. I der V des UVEK vom 29. Jan. 2010, in Kraft seit 1. Juli 2010
+(AS 2010 585).
 
 1
 

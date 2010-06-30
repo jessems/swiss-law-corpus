@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/641"
 title: "Ordinanza del DATEC dell' 8 settembre 2004 concernente le indicazioni dell'etichetta Energia per le nuove automobili (OEEA)"
 short: "OEEA"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/641/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-641-20080701-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/641/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-641-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per le nuove automobili
 730.011.1
 
 (OEEA)
-dell’8 settembre 2004 (Stato 1° luglio 2008)
+dell’8 settembre 2004 (Stato 1° luglio 2010)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni,
@@ -29,7 +29,7 @@ La quota di biocarburante contenuta nella miscela di gas naturale corrisponde al
 10 per cento.
 Art. 22
 Le emissioni medie di CO2 di tutti i modelli di nuove automobili ammontano a
-204 g/km.
+188 g/km.
 Art. 33
 La categoria di efficienza energetica deve essere indicata come segue:
 Categoria
@@ -44,22 +44,23 @@ E
 F
 G
 
-< 26.22
-> 26.22 fino a < 28.95
-> 28.95 fino a < 31.68
-> 31.68 fino a < 34.41
-> 34.41 fino a < 37.14
-> 37.14 fino a < 39.87
-> 39.87
+< 24.72
+> 24.72 fino a < 27.20
+> 27.20 fino a < 29.68
+> 29.68 fino a < 32.16
+> 32.16 fino a < 34.64
+> 34.64 fino a < 37.13
+> 37.13
 
 RU 2004 4269
 1
 RS 730.01
 2
-Nuovo testo giusta il n. I dell’O del DATEC del 12 giu. 2006 (RU 2006 2435).
+Nuovo testo giusta il n. I dell’O del DATEC del 29 gen. 2010, in vigore dal 1° lug. 2010
+(RU 2010 585).
 3
-Nuovo testo giusta il n. I dell’O del DATEC del 31 gen. 2008, in vigore dal 1° lug. 2008
-(RU 2008 1721).
+Nuovo testo giusta il n. I dell’O del DATEC del 29 gen. 2010, in vigore dal 1° lug. 2010
+(RU 2010 585).
 
 1
 
