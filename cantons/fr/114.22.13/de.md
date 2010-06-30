@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.13"
 title: "Reglement über den Vollzug der Haft im Bereich des Ausländerrechts"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/22888/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/22890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5210"
 format: "pdf"
 ---
@@ -25,24 +25,27 @@ beschliesst:
 I. Allgemeine Bestimmungen
 Art. 1
 Gegenstand
-Dieses Reglement bestimmt den Ort und die Bedingungen der Haft, die als
-Zwangsmassnahme im Ausländerrecht während der Vorbereitung des
-Entscheids über die Aufenthaltsberechtigung oder im Hinblick auf die
-Ausschaffung angeordnet wird.
+Dieses Reglement bestimmt den Ort und die Bedingungen der Haft, die im
+Rahmen der Zwangsmassnahmen im Ausländerrecht als kurzfristige
+Festhaltung,
+Durchsetzungshaft,
+Vorbereitungshaft
+oder
+Ausschaffungshaft angeordnet wird.
+Art. 1a
+Einweisungsbehörde
+Das Amt für Bevölkerung und Migration ist die Einweisungsbehörde im
+Bereich der Zwangsmassnahmen im Ausländerrecht. Alle Entscheide über
+die Verlegung einer in der Abteilung für Zwangsmassnahmen inhaftierten
+Person müssen, mit Ausnahme der Disziplinarmassnahmen, vorgängig
+diesem Amt unterbreitet werden. Vorbehalten bleiben dringliche
+Massnahmen.
 Art. 2
 
 Rechte und Pflichten der Inhaftierten
 a) Rechte
 1 Die Inhaftierten haben Anspruch auf eine korrekte und menschenwürdige
 Behandlung.
-2 Ihre Rechte dürfen nur soweit beschränkt werden, als es der
-Vollzugszweck, die Anstaltsordnung und das gemeinschaftliche
-Zusammenleben erfordern.
-3 Beschränkungen müssen in einem angemessenen Verhältnis zum
-verfolgten Zweck stehen.
-Art. 3
-b) Pflichten
-1 Die Inhaftierten müssen die Bestimmungen dieses Reglements befolgen.
 
 1
 
@@ -50,8 +53,17 @@ Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
-2 Sie müssen den allgemeinen und den besonderen Anordnungen Folge
+2
 
+Ihre Rechte dürfen nur soweit beschränkt werden, als es der
+Vollzugszweck, die Anstaltsordnung und das gemeinschaftliche
+Zusammenleben erfordern.
+3 Beschränkungen müssen in einem angemessenen Verhältnis zum
+verfolgten Zweck stehen.
+Art. 3
+b) Pflichten
+1 Die Inhaftierten müssen die Bestimmungen dieses Reglements befolgen.
+2 Sie müssen den allgemeinen und den besonderen Anordnungen Folge
 leisten und sind der in diesem Reglement vorgesehenen
 Disziplinarordnung unterstellt.
 3 Wenn sie absichtlich oder grobfahrlässig Schäden oder Massnahmen
@@ -75,21 +87,14 @@ Anstalt
 1 Die Haft wird in einer geschlossenen Abteilung des Zentralgefängnisses
 
 (die Anstalt) vollzogen.
-der Stand des Verfahrens es erlaubt oder die Haftdauer zwei
-Monate überschritten hat, so wird die inhaftierte Person nach Möglichkeit
-in eine ausserhalb des Kantons gelegene, speziell für den Vollzug der Haft
-im Bereich des Ausländerrechts vorgesehene Anstalt überführt.
+Das Amt für Bevölkerung und Migration kann aufgrund des
+Verfahrensstands, der Anzahl der in der Anstalt verfügbaren Haftplätze
+oder des Verhaltens der inhaftierten Person deren Verlegung in eine
+ausserhalb des Kantons gelegene, speziell für den Vollzug der
+Zwangsmassnahmen im Ausländerrecht vorgesehene Einrichtung
+verfügen.
 
-2 Wenn
-
-Art. 6
-Trennung von anderen Kategorien von Inhaftierten
-Die Inhaftierten dürfen nicht in den Abteilungen für die
-Untersuchungshaft und den Strafvollzug untergebracht werden.
-2 Der Grundsatz der Trennung von anderen Kategorien von Inhaftierten gilt
-im allgemeinen ebenfalls für die Spaziergänge, die Freizeitbeschäftigung,
-die Mahlzeiten und die Arbeit.
-1
+2
 
 2
 
@@ -97,6 +102,14 @@ Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
+Art. 6
+Trennung von anderen Kategorien von Inhaftierten
+1 Die
+Inhaftierten dürfen nicht in den Abteilungen für die
+Untersuchungshaft und den Strafvollzug untergebracht werden.
+2 Der Grundsatz der Trennung von anderen Kategorien von Inhaftierten gilt
+im allgemeinen ebenfalls für die Spaziergänge, die Freizeitbeschäftigung,
+die Mahlzeiten und die Arbeit.
 III. Haftbedingungen
 1. Aufnahme der Inhaftierten
 Art. 7
@@ -126,6 +139,13 @@ geläufigen Sprache abgefasst.
 3 Das Merkblatt enthält namentlich folgende Hinweise:
 a) das Recht des Inhaftierten auf Verbeiständung durch einen amtlichen
 Verteidiger;
+
+3
+
+Vollzug der Haft im Bereich des Ausländerrechts – R
+
+114.22.13
+
 b) das Recht des Inhaftierten auf Benachrichtigung der Person seiner
 Wahl sowie seines Bevollmächtigten;
 c) das Recht des Inhaftierten auf Beizug eines Anstaltsseelsorgers.
@@ -134,14 +154,7 @@ Eintrittskontrolle und persönliche Effekten
 1 Beim Eintritt wird jeder Inhaftierte einer Kontrolle seiner Effekten
 unterzogen, die in der Regel eine Durchsuchung des Inhaftierten umfasst;
 der Artikel 23 Abs. 2 und 3 ist anwendbar.
-3
-
-Vollzug der Haft im Bereich des Ausländerrechts – R
-
-114.22.13
-
 2 Der Inhaftierte darf grundsätzlich über seine persönlichen Effekten frei
-
 verfügen. Der Oberaufseher oder einer seiner Stellvertreter beschlagnahmt
 die gefährlichen Gegenstände und die verbotenen Stoffe, die Gegenstände,
 die zu einem Ausbruch aus der Anstalt dienen könnten, und solche, die
@@ -150,7 +163,6 @@ geeignet sind, die Ordnung im Innern zu beeinträchtigen.
 ärztliche Anordnung verabreicht.
 4 Geld ist gegen Quittung zu hinterlegen. Der Inhaftierte kann darüber frei
 verfügen. Auf Verlangen wird ihm sein Kontostand mitgeteilt.
-
 Art. 11
 Inventar und Rückgabe
 1 Über die abgenommenen Effekten wird ein Inventar erstellt. Dieses muss
@@ -161,16 +173,33 @@ erfolgt gegen Quittung bei der Entlassung.
 3 Der Amtsvorsteher kann die Einziehung der beschlagnahmten
 Gegenstände sowie deren Vernichtung anordnen. In diesem Fall werden
 die zuständigen Behörden benachrichtigt.
+Art. 11a Gepäck für die Ausreise
+Vor der Ausreise sorgt das Personal der Anstalt zusammen mit der
+inhaftierten Person für die Zuordnung und Vorbereitung des Gepäcks
+gemäss den Vorschriften der Fluggesellschaften. Nötigenfalls werden der
+inhaftierten Person Koffer oder Sporttaschen zur Verfügung gestellt.
+2 Die inhaftierte Person wird darüber informiert, wie viele Gepäckstücke
+sie bei der Ausreise aus der Schweiz höchstens mitnehmen darf. Sie kann
+eine Kontaktperson nach ihrer Wahl benachrichtigen, die ihr die
+Gepäckstücke in die Anstalt bringt. Sie wird im Übrigen darauf
+hingewiesen, dass Gepäckstücke, die weder bei der Ausreise
+1
+
+4
+
+Vollzug der Haft im Bereich des Ausländerrechts – R
+
+114.22.13
+
+mitgenommen noch von der Kontaktperson übernommen werden,
+entweder einer wohltätigen Institution übergeben oder vernichtet werden.
 2. Innendienst und Arbeit
 Art. 12
-
 Zelle
-
 1 Die Inhaftierten können in Gemeinschaftszellen untergebracht werden.
 2 Jeder Inhaftierte ist für Ordnung und Sauberkeit in der Zelle
 verantwortlich. Für Schäden, die er am Mobiliar oder an der Einrichtung
 verursacht, haftet er gemäss Artikel 3 Abs. 3 dieses Reglements.
-
 Art. 13
 Kleidung
 1 Die gefangenen Personen tragen ihre eigenen Kleider; die Hygieneregeln
@@ -181,13 +210,6 @@ Art. 14
 Ruhe
 Den Inhaftierten ist es untersagt, die Erholung und die Ruhe in der Anstalt
 zu stören.
-
-4
-
-Vollzug der Haft im Bereich des Ausländerrechts – R
-
-114.22.13
-
 Art. 15
 
 Beschäftigungen
@@ -206,18 +228,22 @@ Konferenz der für den Straf- und Massnahmenvollzug zuständigen
 kantonalen Behörden gelten sinngemäss.
 2 Für die anderen Arbeiten haben die Inhaftierten Anspruch auf den
 gesamten Lohn.
+
+5
+
+Vollzug der Haft im Bereich des Ausländerrechts – R
+
+114.22.13
+
 Art. 17
 Taschengeld
 Während seines Aufenthaltes in der Anstalt erhält der Inhaftierte, der keine
 bezahlte Arbeit verrichtet, zur Deckung seiner Nebenauslagen pro Tag
 einen vom Amtsvorsteher festgesetzten Betrag gutgeschrieben.
 Art. 18
-
 Mahlzeiten
-
 1 Die Inhaftierten erhalten drei Mahlzeiten pro Tag.
 2 Sie dürfen keine Mahlzeiten von aussen beziehen.
-
 Art. 19
 Besondere Verpflegung
 Anspruch auf eine besondere Nahrung haben auf Verlangen insbesondere:
@@ -229,13 +255,6 @@ Art. 20
 Privateinkäufe
 Für Einkäufe im Kiosk und für auswärtige Einkäufe gelten die
 Anordnungen des Amtsvorstehers.
-
-5
-
-Vollzug der Haft im Bereich des Ausländerrechts – R
-
-114.22.13
-
 Art. 21
 Medikamente, Alkohol, Betäubungsmittel
 1 Der Genuss und der Besitz von nicht verordneten Medikamenten,
@@ -254,7 +273,15 @@ Art. 23
 Kontrollen, Durchsuchungen
 1 Die Durchsuchung der Inhaftierten sowie ihrer persönlichen Effekten und
 ihrer Zellen ist erlaubt.
+
+6
+
+Vollzug der Haft im Bereich des Ausländerrechts – R
+
+114.22.13
+
 2 Die Leibesvisitationen müssen von einer Person gleichen Geschlechts in
+
 einem separaten Raum vorgenommen werden.
 3 Besteht der Verdacht, dass unerlaubte Gegenstände oder Stoffe in die
 Anstalt gebracht worden sind, so können die Inhaftierten einer
@@ -277,12 +304,6 @@ b) die Verlegung in eine andere Zelle oder in eine andere Anstalt.
 3 Diese Massnahmen werden so lange als nötig angewendet.
 1
 
-6
-
-Vollzug der Haft im Bereich des Ausländerrechts – R
-
-114.22.13
-
 3. Gesundheitsfürsorge
 Art. 25
 Freie Bewegung
@@ -296,10 +317,18 @@ Art. 26
 a) Im Allgemeinen
 1 Kranke und verletzte Inhaftierte haben Anspruch auf eine den Umständen
 angemessene ärztliche Hilfe.
-2 Auf Verlangen des Inhaftierten wird der Anstaltsarzt (der Arzt)
-beigezogen; wenn die Umstände es erfordern, so erfolgt der Beizug des
-Arztes von Amtes wegen.
+2 Auf Verlangen der inhaftierten Person wird der Anstaltsarzt (der Arzt)
+oder die Gefängniskrankenschwester beigezogen; wenn die Umstände es
+erfordern, erfolgt der Beizug des Arztes von Amtes wegen.
+
+7
+
+Vollzug der Haft im Bereich des Ausländerrechts – R
+
+114.22.13
+
 3 Der Inhaftierte, der eine ärztliche Konsultation wünscht, meldet dies dem
+
 Dienst
 tuenden
 Personal;
@@ -310,42 +339,48 @@ Gefängniskrankenschwester. In dringenden Fällen werden der Arzt und die
 Anstaltsdirektion unverzüglich benachrichtigt.
 Art. 27
 b) Besondere Fälle
-1 Der Arzt kann Spezialisten hinzuziehen.
-2 Inhaftierte, die wegen eines physischen oder psychischen Leidens
-hospitalisiert werden müssen, werden auf Anordnung des Arztes und mit
-Zustimmung des Amtes für Bevölkerung und Migration in ein Spital
-eingewiesen. In dringenden Fällen kann der Amtsvorsteher selber die
-Spitaleinweisung anordnen. Das Amt für Bevölkerung und Migration wird
-darüber in Kenntnis gesetzt.
-3 Eine zahnärztliche Versorgung erfolgt nur in dringenden Fällen.
+1 Der Gesundheitsdienst der Anstalt trifft die sachgerechten und
+zweckmässigen medizinischen Massnahmen. Für die Feststellung der
+Hafterstehungsfähigkeit aus Gründen der physischen oder psychischen
+Gesundheit der inhaftierten Person ist alleine der Gesundheitsdienst
+zuständig. Der Arzt kann Spezialisten beiziehen. Eine zahnärztliche
+Versorgung erfolgt nur in dringenden Fällen.
+2 Ist aufgrund des Gesundheitszustands der inhaftierten Person eine
+dringende Verlegung in ein Spital unabdingbar, so ordnet die
+Anstaltsleitung nach Anhörung des Arztes die notwendigen Massnahmen
+an. Das Amt für Bevölkerung und Migration wird spätestens am folgenden
+Arbeitstag darüber in Kenntnis gesetzt. Die Administrativhaft wird für die
+Dauer der Verlegung unterbrochen.
 Art. 28
 c) Kosten
 Die Arztkosten und die Kosten für Medikamente werden vom Staat
 übernommen, wenn die persönlichen Mittel des Inhaftierten hierfür nicht
 ausreichen oder wenn die Kosten weder durch eine Versicherung gedeckt
 noch von einer Institution getragen werden.
-
-7
-
-Vollzug der Haft im Bereich des Ausländerrechts – R
-
-114.22.13
-
 4. Sozialfürsorge und Seelsorgedienst
 Art. 29
 Sozialfürsorge
-1 Das Amt für Bewährungshilfe ist mit der Sozialfürsorge für die
+Das Amt für Bewährungshilfe ist mit der Sozialfürsorge für die
 Inhaftierten beauftragt.
 2 Seine Aufgaben bestehen insbesondere darin, die Inhaftierten, die
 persönliche, wirtschaftliche und familiäre Probleme haben, zu unterstützen
 sowie gegebenenfalls die Beziehungen der Inhaftierten mit den Behörden
 und mit Dritten zu regeln.
+1
+
 Art. 30
 
 Seelsorge
 a) Anstaltsseelsorge
 1 Die gefangenen Personen können die Betreuung durch einen
 Anstaltsseelsorger oder, wenn sie einer Religionsgemeinschaft angehören,
+
+8
+
+Vollzug der Haft im Bereich des Ausländerrechts – R
+
+114.22.13
+
 die keinen Anstaltsseelsorger stellt, durch einen anerkannten Vertreter
 dieser Gemeinschaft verlangen.
 2
@@ -378,13 +413,6 @@ Art. 34
 Lektüre
 
 1 Die Inhaftierten können in der Anstaltsbibliothek Bücher ausleihen.
-
-8
-
-Vollzug der Haft im Bereich des Ausländerrechts – R
-
-114.22.13
-
 2
 
 Sie dürfen auf ihre Kosten Bücher bestellen und Zeitungen oder
@@ -400,12 +428,15 @@ vom Oberaufseher oder einem seiner Stellvertreter von Fall zu Fall
 geregelt.
 1
 
+9
+
+Vollzug der Haft im Bereich des Ausländerrechts – R
+
+114.22.13
+
 Art. 36
-
 Freizeitarbeiten
-
 1 Die Inhaftierten dürfen in ihrer Zelle oder in eigens dafür vorgesehenen
-
 Räumen auf ihre Kosten Arbeiten künstlerischer Art, Bastel- oder andere
 Freizeitarbeiten verrichten.
 2 Die zulässigen Werkzeuge und Materialien werden von Fall zu Fall
@@ -442,15 +473,7 @@ Einschränkungen
 oder Sicherheitsgründen eingeschränkt oder aufgehoben werden. Wird ein
 Paket nicht an den Inhaftierten weitergeleitet, so wird der Absender
 informiert, dass er darüber verfügen kann.
-9
-
-Vollzug der Haft im Bereich des Ausländerrechts – R
-
-114.22.13
-
-2
-
-Der Amtsvorsteher kann die Überwachung der Telefongespräche
+2 Der Amtsvorsteher kann die Überwachung der Telefongespräche
 anordnen, wenn ein ernsthafter Verdacht des Missbrauchs, einer
 Fluchtgefahr oder einer Gefährdung der Sicherheit der Anstalt besteht.
 3 Aus Sicherheitsgründen kann der Inhalt von Umschlägen und von
@@ -459,6 +482,13 @@ Art. 41
 Behörden und Verteidiger
 Der Briefverkehr und die Telefongespräche mit den Schweizer Behörden
 und den Verteidigern werden nicht kontrolliert.
+
+10
+
+Vollzug der Haft im Bereich des Ausländerrechts – R
+
+114.22.13
+
 Art. 42
 
 Besuche
@@ -489,16 +519,12 @@ Art. 44
 Pakete
 In Paketen enthaltene Gegenstände werden dem Inhaftierten nur
 ausgehändigt, wenn ihr Besitz gestattet ist.
-
-10
-
-Vollzug der Haft im Bereich des Ausländerrechts – R
-
-114.22.13
-
 Art. 45
+
 Telefon
+
 1 Der Inhaftierte hat Zugang zum Telefon. Die entsprechenden Modalitäten
+
 werden vom Amtsvorsteher festgesetzt.
 2 Die Kosten für die Benützung des Telefons zu persönlichen Zwecken
 muss der Inhaftierte tragen.
@@ -506,6 +532,13 @@ Art. 46
 Geld
 Besuchern ist es gestattet, dem Personal für den Inhaftierten Bargeld zu
 überreichen. Die Geldübergabe erfolgt gegen Quittung.
+
+11
+
+Vollzug der Haft im Bereich des Ausländerrechts – R
+
+114.22.13
+
 7. Disziplinarbestimmungen
 Art. 47
 Widerhandlungen
@@ -532,12 +565,6 @@ c) Busse bis zu 1000 Franken;
 d) scharfer Zellenarrest von bis zu 15 Tagen.
 2 Als Beschränkungen können namentlich auferlegt werden: die
 Einkaufssperre, das Verbot oder die Einschränkung der Beziehungen zur
-11
-
-Vollzug der Haft im Bereich des Ausländerrechts – R
-
-114.22.13
-
 Aussenwelt, ausgenommen zu den Behörden und Verteidigern, sowie der
 Entzug der Arbeit, der Freizeitbeschäftigung, der Rauchwaren und des
 Fernsehers. Die Beschränkungen müssen der Schwere der Widerhandlung
@@ -547,6 +574,13 @@ Versorgung, die Sozialfürsorge, den Seelsorgedienst, den Briefverkehr
 sowie, ab dem dritten Tag, auf die Bewegung im Freien.
 4 Die Disziplinarstrafen können kumuliert werden.
 5 Die zivil- und strafrechtliche Verantwortlichkeit bleibt vorbehalten.
+
+12
+
+Vollzug der Haft im Bereich des Ausländerrechts – R
+
+114.22.13
+
 Art. 49
 Zuständigkeit und Verfahren
 1 Zuständig zur Verhängung von Disziplinarstrafen ist der Amtsvorsteher.
@@ -575,37 +609,40 @@ Der Inhaftierte hat das Recht, sich über das Verhalten des
 Gefängnispersonals oder des Amtsvorstehers zu beschweren. Die
 Beschwerde muss innert zehn Tagen nach dem beanstandeten Verhalten
 eingereicht werden.
-
-1
-
-12
-
-Vollzug der Haft im Bereich des Ausländerrechts – R
-
-114.22.13
-
-2 Beschwerden
-
-gegen das Personal sind mündlich oder schriftlich beim
+2 Beschwerden gegen das Personal sind mündlich oder schriftlich beim
 Amtsvorsteher einzureichen; über die mündliche Beschwerde wird ein
 Protokoll aufgenommen, das vom Inhaftierten unterschrieben werden
 muss.
 3 Beschwerden gegen den Amtsvorsteher sind diesem in verschlossenem
 Umschlag zu Handen der Sicherheits- und Justizdirektion einzureichen.
+1
+
 Art. 52
 Beschwerde
 1 Entscheide des Amtsvorstehers können mit Beschwerde bei der
 Sicherheits- und Justizdirektion angefochten werden.
+
+13
+
+Vollzug der Haft im Bereich des Ausländerrechts – R
+
+114.22.13
+
 2 Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
+
 Art. 53
 Kontrolle bei Überführungen
-Die Überführungen in eine andere Anstalt unterstehen der Kontrolle durch
-den Präsidenten des für das Ausländerrecht zuständigen Hofes des
+Wird eine inhaftierte Person in eine andere Anstalt überführt, so informiert
+das Amt für Bevölkerung und Migration den Präsidenten oder die
+Präsidentin des für das Ausländerrecht zuständigen Hofes des
 Kantonsgerichts.
 IV. Schlussbestimmungen
 Art. 54
+
 Änderung bisherigen Rechts
+
 1 Das Reglement vom 4. Juli 1995 für die Bezirksgefängnisse (BGR) (SGF
+
 341.2.11) wird wie folgt geändert:
 ...
 2 Das Reglement des Zentralgefängnisses vom 6. Juli 1993 (SGF 341.2.21)
@@ -617,4 +654,4 @@ Inkrafttreten und Veröffentlichung
 2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
 aufgenommen und im Sonderdruck herausgegeben.
 
-13
+14
