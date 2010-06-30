@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Ordonnance du 11 décembre 1978 sur l'indication des prix (OIP)"
 short: "OIP"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20100101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’indication des prix
 942.211
 
 (OIP)1
-du 11 décembre 1978 (Etat le 1er janvier 2010)
+du 11 décembre 1978 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 16, 17 et 20 de la loi fédérale du 19 décembre 1986 contre la concurrence
@@ -69,7 +69,7 @@ RS 784.10
 4
 RS 941.20
 5
-Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RS 784.101.1).
+Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RO 2007 945).
 
 1
 
@@ -369,9 +369,9 @@ Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov.
 Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
 Introduite par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Nouvelle teneur selon le
-ch. II de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5821).
+ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5821).
 Introduite par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Nouvelle teneur selon le
-ch. II de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5821).
+ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5821).
 Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
 Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
@@ -394,7 +394,7 @@ Mode d’indication
 1 Les prix affichés, listes de prix, catalogues, etc. doivent être faciles à consulter et
 
 aisément lisibles.
-1bis ...24
+1bis …24
 2 L’indication doit mettre en évidence le genre et l’unité des prestations de services
 
 ou les tarifs auxquels les prix se rapportent.
@@ -417,7 +417,8 @@ ou le prix par minute dépasse deux francs, ne peut être facturée au consommat
 sans qu’il ait été préalablement informé clairement et gratuitement de son prix, au
 moins dans la langue de l’offre. Les taxes fixes en cours de communication et les
 frais de mise en attente sur les numéros 090x ou les numéros courts doivent être
-indiqués quel que soit leur montant.26
+indiqués quel que soit leur montant; il doit aussi être fait mention que le prix indiqué
+pour les numéros 090x vaut pour les appels à partir du réseau fixe.26
 2 Pour la durée de l’annonce tarifaire, les frais qui peuvent être facturés au consom-
 
 mateur sont:27
@@ -434,7 +435,6 @@ mobile.
 
 peuvent être appliqués qu’à l’échéance d’un délai de cinq secondes après la fin de
 l’annonce tarifaire.
-
 23
 24
 25
@@ -449,8 +449,9 @@ Introduit par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Abrogé par le 
 du 21 janv. 2004, avec effet au 1er juin 2004 (RO 2004 827).
 Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2004
 (RO 2004 827).
-Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RS 784.101.1).
-Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RS 784.101.1).
+Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er juillet 2010
+(RO 2009 5821).
+Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RO 2007 945).
 
 Indication des prix
 
@@ -493,6 +494,10 @@ du nombre maximum d’unités d’informations par minute.
 
 sance des informations visées à l’al. 1 et qu’il a expressément confirmé sur son
 installation terminale mobile qu’il acceptait l’offre.33
+3 Suite à l’acceptation de l’offre au sens de l’al. 2, le consommateur doit être informé
+
+gratuitement, lors de chaque unité d’informations, de la manière de procéder pour
+désactiver le service. Il doit pouvoir renoncer gratuitement à cette information.34
 Art. 12
 
 Pourboires
@@ -500,13 +505,7 @@ Pourboires
 1 Le pourboire doit être inclus dans le prix ou désigné clairement et indiqué en chif-
 
 fres.
-2 Sont autorisées les mentions «pourboire compris» ou les formulations similaires.
 
-En revanche, les mentions «pourboire non compris» ou les formulations similaires
-sans indication de chiffres, sont interdites.
-3 Il est interdit de demander des pourboires en sus du prix indiqué ou du pourboire
-
-exprimé en chiffres.
 28
 29
 30
@@ -514,17 +513,21 @@ exprimé en chiffres.
 32
 33
 
-Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RS 784.101.1).
-Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RS 784.101.1).
+34
+
+Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RO 2007 945).
+Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RO 2007 945).
 Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2004
 (RO 2004 827).
-Nouvelle teneur selon le ch. II de l'O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
 Introduite par l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication
-(RS 784.101.1).
+(RO 2007 945).
 Introduit par l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication
-(RS 784.101.1). Nouvelle teneur selon le ch. II de l'O du 4 nov. 2009, en vigueur depuis le
+(RO 2007 945). Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 5821).
+Introduit par le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er juillet 2010
+(RO 2009 5821).
 
 7
 
@@ -532,26 +535,46 @@ Introduit par l’art. 107 de l’O du 9 mars 2007 sur les services de télécom
 
 Commerce
 
+2 Sont autorisées les mentions «pourboire compris» ou les formulations similaires.
+
+En revanche, les mentions «pourboire non compris» ou les formulations similaires
+sans indication de chiffres, sont interdites.
+3 Il est interdit de demander des pourboires en sus du prix indiqué ou du pourboire
+
+exprimé en chiffres.
+
 Chapitre 4
 
 Publicité
 
 Art. 13
 
-Indication des prix dans la publicité
+Indication des prix dans la publicité en général35
 
 1 Lorsque, dans la publicité, des prix sont mentionnés ou des échelons de prix ou des
 
 limites de prix sont donnés en chiffres, il y a lieu d’indiquer les prix à payer effectivement.
-1bis Lorsqu’une publicité mentionne le numéro de téléphone d’une prestation de
-service payante au sens de l’art. 10, al. 1, let. q, ou d’autres séquences de signes ou
-de lettres s’y rapportant, elle doit également indiquer au consommateur la taxe de
-base et le prix à payer par minute.34 Si un autre mode de tarification est appliqué, il
-doit être annoncé clairement. L’information sur les prix, au sens du présent alinéa,
-doit être publiée en caractères d’imprimerie d’une taille au moins égale à ceux utilisés dans la publicité pour indiquer le numéro du service à valeur ajoutée. 35
+1bis … 36
 2 Les producteurs, les importateurs et les grossistes peuvent donner des prix indi-
 
-catifs.36
+catifs.37
+Art. 13a38
+
+Indication des prix dans la publicité pour les services
+à valeur ajoutée dans le secteur des télécommunications
+
+1 Lorsqu’une publicité mentionne le numéro de téléphone d’une prestation de service
+
+payante au sens de l’art. 10, al. 1, let. q, ou d’autres séquences de signes ou de lettres
+s’y rapportant, elle doit également indiquer au consommateur la taxe de base et le
+prix à payer par minute.
+2 Si un autre mode de tarification est appliqué, il doit être annoncé clairement.
+3 La publicité pour un numéro 090x doit indiquer clairement que le prix vaut pour les
+
+appels à partir du réseau fixe.
+4 L’information sur les prix, au sens du présent article, doit être publiée en caractères
+
+d’imprimerie d’une taille au moins égale à ceux utilisés dans la publicité pour indiquer le numéro du service à valeur ajoutée.
 Art. 14
 
 Spécification
@@ -560,24 +583,7 @@ Spécification
 
 l’unité de vente ou le genre et l’unité des prestations de services et les tarifs auxquels
 le prix se rapporte.
-2 Les marchandises doivent être désignées selon la marque, le type, la qualité et les
 
-caractéristiques.37
-3 L’indication des prix doit correspondre à l’illustration ou au texte se rapportant à la
-
-marchandise désignée.
-4 Les
-
-prescriptions plus sévères s’appliquant à la spécification, que contiennent
-d’autres actes législatifs sont réservées.
-Art. 1538
-
-Indication fallacieuse de prix
-
-Les dispositions concernant l’indication fallacieuse de prix (art. 16 à 18) s’appliquent
-aussi à la publicité.
-
-34
 35
 36
 37
@@ -585,27 +591,43 @@ aussi à la publicité.
 
 8
 
-Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RS 784.101.1).
-Introduit par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Nouvelle teneur selon le
-ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2004 (RO 2004 827).
+Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er juillet 2010
+(RO 2009 5821).
+Introduit par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Abrogé par le ch. II de l’O
+du 4 nov. 2009, avec effet au 1er juillet 2010 (RO 2009 5821).
 Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
-Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 1637).
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
-(RO 1988 241).
+Introduit par le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er juillet 2010
+(RO 2009 5821).
 
 Indication des prix
+
+942.211
+
+2 Les marchandises doivent être désignées selon la marque, le type, la qualité et les
+
+caractéristiques.39
+3 L’indication des prix doit correspondre à l’illustration ou au texte se rapportant à la
+
+marchandise désignée.
+4 Les
+
+prescriptions plus sévères s’appliquant à la spécification, que contiennent
+d’autres actes législatifs sont réservées.
+Art. 1540
+
+Indication fallacieuse de prix
+
+Les dispositions concernant l’indication fallacieuse de prix (art. 16 à 18) s’appliquent
+aussi à la publicité.
 
 Chapitre 5
 
 Indication fallacieuse de prix
 
-Art. 1639
+Art. 1641
 
 Indication d’autres prix
-
-942.211
 
 1 Le vendeur peut indiquer un prix comparatif en sus du prix à payer effectivement:
 
@@ -640,7 +662,24 @@ sables peuvent être donnés comme prix comparatifs pendant le jour suivant.
 5 Il n’est licite de donner des prix de catalogue, des prix indicatifs, etc. à titre de prix
 
 comparatifs que si les conditions mentionnées à l’al. 1, let. c, sont remplies.
+
+39
+40
+41
+
+Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+(RO 1999 1637).
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
+(RO 1988 241).
+Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+(RO 1999 1637).
+
+9
+
+942.211
 Art. 17
+
+Commerce
 
 Mention de réductions de prix
 
@@ -652,22 +691,9 @@ rés par des campagnes de reprise ou d’échange ainsi que de cadeaux, etc., es
 sente ordonnance, s’applique à de telles mentions. Sont exceptées les indications
 concernant plusieurs produits de même nature, des produits différents, des groupes
 de produits ou des assortiments, à condition que le taux de réduction soit le même.
-3 L’al. 2 s’applique par analogie aux prestations de services.40
+3 L’al. 2 s’applique par analogie aux prestations de services.42
 
-39
-40
-
-Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 1637).
-Introduit par le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
-(RO 1988 241).
-
-9
-
-942.211
-Art. 1841
-
-Commerce
+Art. 1843
 
 Producteurs, importateurs et grossistes
 
@@ -679,7 +705,7 @@ aux producteurs, aux importateurs et aux grossistes.
 mateurs des prix ou des prix indicatifs ou mettre à leur disposition des listes ou
 catalogues de prix à condition que les prix en question soient effectivement pratiqués
 dans le secteur du marché entrant en considération, et ce, pour une part prépondérante des marchandises ou des prestations de services.
-Art. 1942
+Art. 1944
 
 Chapitre 6
 
@@ -693,9 +719,25 @@ Chapitre 7
 
 Dispositions pénales
 
-Art. 2143
+Art. 2145
 Les infractions à la présente ordonnance seront poursuivies conformément aux dispositions de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale et de
 la loi fédérale du 9 juin 1977 sur la métrologie.
+42
+43
+44
+45
+
+10
+
+Introduit par le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
+(RO 1988 241).
+Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+(RO 1999 1637).
+Abrogé par le ch. I de l’O du 23 août 1995 (RO 1995 4186).
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
+(RO 1988 241).
+
+Indication des prix
 
 Chapitre 8
 
@@ -705,34 +747,20 @@ Art. 22
 
 Exécution
 
+942.211
+
 1 Les offices cantonaux compétents veillent à l’application correcte de la présente
 
 ordonnance et dénoncent les infractions aux autorités compétentes.
 2 La procédure est régie par le droit cantonal.
 
-41
-42
-43
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 1637).
-Abrogé par le ch. I de l’O du 23 août 1995 (RO 1995 4186).
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
-(RO 1988 241).
-
-Indication des prix
-
 Art. 23
-
-942.211
 
 Haute surveillance exercée par la Confédération
 
 1 La Confédération exerce la haute surveillance par l’intermédiaire du Département
 
-fédéral de l’économie44.
+fédéral de l’économie46.
 2 Le Département fédéral de l’économie peut établir des instructions à l’intention des
 
 cantons, leur adresser des circulaires, leur demander des informations et des documents et dénoncer les infractions aux autorités cantonales compétentes.
@@ -743,37 +771,27 @@ Art. 24
 
 Modification du droit en vigueur
 
-1. L’ordonnance générale du 11 avril 196145 sur les marchandises à prix protégés
-est modifiée comme il suit:
-Art. 4
-...
-2. L’arrêté du Conseil fédéral du 24 juillet 195146 concernant le transfert sur
-l’impôt sur le chiffre d’affaires est modifié comme il suit:
-Titre
-...
-Art. 1
-...
+1. et 2.
+…47
 Art. 25
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1979.
 
-Dispositions transitoires de la modification du 21 janvier 200447
-Jusqu’à l’entrée en vigueur de l’art. 4, al. 1,48 les contributions anticipées d’élimination qui ne sont pas incluses dans le prix de détail doivent, tant en magasin et en
+Dispositions transitoires de la modification du 21 janvier 200448
+Jusqu’à l’entrée en vigueur de l’art. 4, al. 1,49 les contributions anticipées d’élimination qui ne sont pas incluses dans le prix de détail doivent, tant en magasin et en
 vitrine que dans la publicité, être indiquées séparément et de manière aisément
 lisible.
 
-44
-45
 46
 47
 48
+49
 
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
-[RO 1961 275. RO 1999 295 art. 8 let. a.]
-[RO 1951 706]
+Les modifications peuvent être consultées au RO 1978 2081.
 RO 2004 827
 Le 1er juin 2005.
 
