@@ -1,20 +1,20 @@
 ---
 jurisdiction: "ZH"
 number: "551.111"
-title: "Dienstreglement für das Polizeikorps des Kantons Zürich"
+title: "Dienstreglement für das kantonale Polizeikorps"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/123489/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/123493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22224"
 format: "pdf"
 ---
 
-Dienstreglement für das Kantonspolizeikorps
+Dienstreglement für das kantonale Polizeikorps
 
 551.111
 
 Dienstreglement
-für das Polizeikorps des Kantons Zürich
+für das kantonale Polizeikorps16
 (vom 8. März 1951)1
 I. Grundlagen
 § 1. Die Kantonspolizei ist Kriminalpolizei. Zudem hat sie die
@@ -40,22 +40,22 @@ der Ehre und dem Ansehen des Korps zum Nachteil gereichen könnte.
 sonstige Vergünstigungen für sich oder für andere anzunehmen oder
 sich versprechen zu lassen.
 
-1. 7. 06 - 53
+1. 7. 10 - 69
 
 1
 
 551.111
 
-Dienstreglement für das Kantonspolizeikorps
+Dienstreglement für das kantonale Polizeikorps
 
 2 Wird ein Geschenk angeboten, so ist der Anbietende an das
 Polizeikommando zu verweisen. Die Zuteilung von Belohnungen und
 von Geschenken für Dienstleistungen geschieht durch das Polizeikommando.
 
 § 10. 1 Den Korpsangehörigen ist die Ausübung einer bezahlten
-oder zeitraubenden Nebenbeschäftigung untersagt. Der Regierungsrat oder die Sicherheitsdirektion18 können zeitlich begrenzte Ausnahmen bewilligen. Erteilte Bewilligungen können jederzeit entzogen
+oder zeitraubenden Nebenbeschäftigung untersagt. Der Regierungsrat oder die Sicherheitsdirektion15 können zeitlich begrenzte Ausnahmen bewilligen. Erteilte Bewilligungen können jederzeit entzogen
 werden, wenn die Ausübung der Nebengeschäfte den Dienst beeinträchtigt.
-2 . . .15
+2 . . .12
 § 11. 1 Über dienstliche Angelegenheiten sind die Korpsangehörigen zur Verschwiegenheit verpflichtet. Die Pflicht zur Amtsverschwiegenheit bleibt auch nach Auflösung des Dienstverhältnisses bestehen.
 2 Leumundsberichte dürfen nur auf Ersuchen einer zuständigen
 Behörde erstellt werden.
@@ -63,8 +63,8 @@ Behörde erstellt werden.
 II. Organisation und Aufgabe
 1. Aussendienst
 a. Der Dienst der Stationierten
-§ 12. Der Stationierte besorgt den Polizeidienst in seinem Polizeikreis. Er hat sich mit allen Obliegenheiten zu befassen, die sowohl
-nach den gesetzlichen Bestimmungen als auch ihrer Natur nach in das
+§ 12. Der Stationierte besorgt den Polizeidienst in seinem Polizeikreis. Er hat sich mit allen Obliegenheiten zu befassen, die sowohl nach
+den gesetzlichen Bestimmungen als auch ihrer Natur nach in das
 Gebiet der polizeilichen Tätigkeit fallen. Dazu gehören: Verhütung
 strafbarer Handlungen, Feststellung, Verfolgung und Verzeigung begangener Gesetzesübertretungen, Personen- und Sachfahndung, Ausführung von Aufträgen zuständiger Amtsstellen.
 § 13. 1 Die Stationierten begehen, soweit sie nicht durch andere
@@ -77,12 +77,12 @@ Ortskenntnisse zu verschaffen.
 
 2
 
-Dienstreglement für das Kantonspolizeikorps
+Dienstreglement für das kantonale Polizeikorps
 
 551.111
 
-2 Sie haben mit den Fürsorgestellen ihres Stationskreises in ständiger Fühlung zu stehen. Dem Jugendschutz ist besondere Beachtung zu
-schenken.
+2 Sie haben mit den Fürsorgestellen ihres Stationskreises in ständiger Fühlung zu stehen. Dem Jugendschutz ist besondere Beachtung
+zu schenken.
 
 § 15. Wirtschaftsbetriebe, die Gäste beherbergen, sind regelmässig durch Einsichtnahme in die Fremdenbücher und Meldezettel zu
 kontrollieren. Verdächtige Gäste sind einer Kontrolle zu unterziehen.
@@ -98,23 +98,24 @@ werden.
 2 Werden Ausgeschriebene und Gesuchte in einer anderen Station
 ermittelt, so ist dem betreffenden Stationierten unverzüglich Kenntnis
 zu geben.
-§ 20. Werden unberechtigte Amtshandlungen anderer Polizeiorgane oder Behörden im Stationskreis festgestellt (zum Beispiel Verstösse gegen Art. 355 und 356 StGB8), so ist dem Polizeikommando
-unverzüglich Meldung zu erstatten.
+§ 20.16 Werden unberechtigte Amtshandlungen anderer Polizeiorgane oder Behörden im Stationskreis festgestellt, ist dem Polizeikommando unverzüglich Meldung zu erstatten.
 § 21. Der direkte Verkehr mit ausländischen und ausserkantonalen Amtsstellen ist untersagt.
 
 b. Der Spezialdienst
-§ 22. 1 Die Hauptaufgabe der dem Spezialdienst zugeteilten
-Mannschaft besteht in der Bekämpfung des reisenden und gewerbsmässigen Verbrechertums. Die Angehörigen des Spezialdienstes erhalten ihre Aufträge vom Polizeikommando sowie von Strafverfolgungsund Gerichtsbehörden.
+§ 22. 1 Die Hauptaufgabe der dem Spezialdienst zugeteilten Mannschaft besteht in der Bekämpfung des reisenden und gewerbsmässigen
+Verbrechertums. Die Angehörigen des Spezialdienstes erhalten ihre
+Aufträge vom Polizeikommando sowie von Strafverfolgungs- und
+Gerichtsbehörden.
 2 Dem Spezialdienst ist je eine Gruppe für Leumundsberichte und
 Einbürgerungsgesuche angeschlossen.
 
-1. 7. 06 - 53
+1. 7. 10 - 69
 
 3
 
 551.111
 
-Dienstreglement für das Kantonspolizeikorps
+Dienstreglement für das kantonale Polizeikorps
 
 c. Der Nachrichtendienst
 § 23. Der Nachrichtendienst befasst sich mit allen Handlungen,
@@ -141,12 +142,13 @@ anderes mehr.
 
 4
 
-Dienstreglement für das Kantonspolizeikorps
+Dienstreglement für das kantonale Polizeikorps
 
 551.111
 
 § 27. Dem Fotodienst sind folgende Aufgaben übertragen: fotografische und zeichnerische Tatbestandsaufnahme, Personenfotografie,
-Durchführung kriminaltechnischer Untersuchungen im Einvernehmen mit dem Erkennungsdienst, fototechnische Aufnahmen.
+Durchführung kriminaltechnischer Untersuchungen im Einvernehmen
+mit dem Erkennungsdienst, fototechnische Aufnahmen.
 
 c. Meldedienst
 § 28. Der Meldedienst sammelt und verbreitet polizeiliche Nachrichten. Zu diesem Zwecke stehen ihm hauptsächlich zur Verfügung:
@@ -156,7 +158,8 @@ d. Fahndungsdienst
 § 29. 1 Der Fahndungsdienst nimmt Fahndungsersuchen entgegen
 und ordnet die notwendigen Massnahmen an.
 2 In der Fahndungsregistratur werden vorgemerkt: Personen, die
-wegen strafbarer Handlungen verfolgt werden, ausgewiesene, vermisste sowie von Verwaltungsbehörden gesuchte Personen.
+wegen strafbarer Handlungen verfolgt werden, ausgewiesene, vermisste
+sowie von Verwaltungsbehörden gesuchte Personen.
 3 Im Fahndungsbüro werden die in- und ausländischen Fahndungsblätter verarbeitet.
 
 e. Anzeigebüro
@@ -170,13 +173,13 @@ sowie eine Kontrolle der im Kanton Zürich verhafteten Personen.
 3. Wachtdienst
 § 32. Die Wachtmannschaft ist eingeteilt in Tag-, Nacht-, Transport- und Pikettwache. Sie versieht den Wachtdienst in der Polizeikaserne, in den Polizeiposten und in den kantonalen Verwaltungsgebäuden. Im Weiteren führt sie die ihr zugeteilten Aufträge aus.
 
-1. 7. 06 - 53
+1. 7. 10 - 69
 
 5
 
 551.111
 
-Dienstreglement für das Kantonspolizeikorps
+Dienstreglement für das kantonale Polizeikorps
 
 § 33. Die Wacht- und Postenchefs sind für rechtzeitigen Dienstantritt der Mannschaft sowie deren vorgeschriebene Ausrüstung und
 Bewaffnung, die richtige Ausführung des Dienstes und die rechtzeitige
@@ -192,7 +195,8 @@ c. die eingetragenen Arrestationsrapporte mit den weiteren Akten
 ohne Aufschub an die Geschäftskontrolle weiterzuleiten,
 d. die angeordneten Transporte und Vorführungen unverzüglich vollziehen zu lassen,
 e. täglich dem Polizeikommando einen Verhaftsrapport abzuliefern
-und über die ihnen während der Nacht gemeldeten Vorfälle Bericht zu erstatten.
+und über die ihnen während der Nacht gemeldeten Vorfälle Bericht
+zu erstatten.
 § 36. Die Wacht- und Postenchefs haben täglich Wachtrapporte
 zu erstellen und wichtige Vorkommnisse zu melden.
 § 37. 1 Die Wachtmannschaft darf das Wachtlokal nur mit Erlaubnis der Wacht- und Postenchefs verlassen.
@@ -207,9 +211,10 @@ sein.
 nicht verlassen. Sitzen und Rauchen sind verboten.
 § 41. Die Mannschaft der abgelösten Wache hat bis zum nächsten
 Dienstantritt ihre Ausrüstung in Ordnung zu bringen und das Dienstverrichtungsbuch nachzuführen.
+
 6
 
-Dienstreglement für das Kantonspolizeikorps
+Dienstreglement für das kantonale Polizeikorps
 
 551.111
 
@@ -239,18 +244,18 @@ transportiert, ebenso Personen, deren Zustand (Jugend, Alter, Gebrechlichkeit, K
 angeführten Amtsstelle abzuliefern und dafür eine Bescheinigung zu
 verlangen. Sofern kein anderer Befehl vorliegt, sind Transporte in
 Zivilkleidung auszuführen.
-3 In der Regel erfolgt der Transport in der dritten Wagenklasse12.
+3 In der Regel erfolgt der Transport in der dritten Wagenklasse11.
 Beim Transport in der Zelle des Gepäckwagens hat sich der Begleiter
 in diesem aufzuhalten. Er ist für die sichere Unterbringung der zu
 transportierenden Person verantwortlich.
 
-1. 7. 06 - 53
+1. 7. 10 - 69
 
 7
 
 551.111
 
-Dienstreglement für das Kantonspolizeikorps
+Dienstreglement für das kantonale Polizeikorps
 
 § 48. Es ist nach Tunlichkeit zu vermeiden, mit der zu transportierenden Person über die Untersuchung zu sprechen. Es ist untersagt,
 unberufene Personen mit dem Arrestanten in Verbindung treten zu
@@ -267,20 +272,21 @@ begründete Aussicht für deren Einbringung besteht.
 Polizeiposten und das Polizeikommando zu verständigen.
 
 5. Abkommandierungen
-§ 52. Über die Zuteilung von Korpsangehörigen an Strafuntersuchungs- und Verwaltungsbehörden befindet die Sicherheitsdirektion18.
+§ 52.16 Über die Zuteilung von Korpsangehörigen an andere
+Strafverfolgungsbehörden und an Verwaltungsbehörden befindet das
+Polizeikommando.
 
 III. Ausbildung
 § 53. 1 Die Polizeirekruten werden in der Rekrutenschule von 12
 bis 14 Monaten Dauer für den Polizeidienst vorbereitet. Das Ausbildungsprogramm umfasst theoretische und militärische Ausbildung,
 körperliche Erziehung und praktischen Polizeidienst.
-2 Eine erste Prüfung über die geistigen und körperlichen Fähigkeiten wird nach Ablauf von sechs Monaten abgenommen; eine
-Schlussprüfung beendigt die Rekrutenschule.
+2 Eine erste Prüfung über die geistigen und körperlichen Fähigkeiten wird nach Ablauf von sechs Monaten abgenommen; eine Schlussprüfung beendigt die Rekrutenschule.
 3 Die Prüfungsresultate und die Führung im Allgemeinen sind
 massgebend für die Aufnahme in das Polizeikorps.
 
 8
 
-Dienstreglement für das Kantonspolizeikorps
+Dienstreglement für das kantonale Polizeikorps
 
 551.111
 
@@ -307,25 +313,25 @@ werden kann.
 3. ein Angehöriger des Spezialdienstes,
 4. erforderlichenfalls ein Diensthundeführer mit Spurenhund.
 Die Untersuchungsbehörde ist zu verständigen.
-§ 59.17 Bei Verbrechen gegen Leib und Leben und bei aussergewöhnlichen Todesfällen ist auf Weisung des Staatsanwaltes oder des
+§ 59.14 Bei Verbrechen gegen Leib und Leben und bei aussergewöhnlichen Todesfällen ist auf Weisung des Staatsanwaltes oder des
 Polizeioffiziers der Bezirksarzt oder ein Vertreter des Institutes für
 Rechtsmedizin der Universität Zürich beizuziehen.
 
-1. 7. 06 - 53
+1. 7. 10 - 69
 
 9
 
 551.111
 
-Dienstreglement für das Kantonspolizeikorps
+Dienstreglement für das kantonale Polizeikorps
 
 § 60. 1 Sind die Mitwirkung des Erkennungsdienstes oder die
 Anordnung aussergewöhnlicher Fahndungsmassnahmen angezeigt, so
 hat dies der Stationierte sofort dem Polizeikommando zu melden.
 2 Bei schweren Verbrechen hat das Polizeikommando sofort die
-Sicherheitsdirektion18 und die Oberstaatsanwaltschaft zu benachrichtigen. Bei Ereignissen von besonderer Bedeutung (Naturkatastrophen,
+Sicherheitsdirektion15 und die Oberstaatsanwaltschaft zu benachrichtigen. Bei Ereignissen von besonderer Bedeutung (Naturkatastrophen,
 schwere Eisenbahnunglücke usw.) sind ausserdem die Mitglieder des
-Regierungsrates zu orientieren.17
+Regierungsrates zu orientieren.14
 § 61. Die Ausübung der Kriminalpolizei in den Städten Zürich
 und Winterthur erfolgt nach den vom Kantonsrat genehmigten Vereinbarungen zwischen dem Regierungsrat und den Stadträten von Zürich
 und Winterthur6.
@@ -336,7 +342,7 @@ Vorbehalten bleiben Untersuchungen, welche in Anwendung des Bundesgesetzes über
 § 63. Die persönliche Freiheit ist gewährleistet. Niemand darf
 verhaftet werden ausser in den vom Gesetz bezeichneten Fällen und
 unter den vom Gesetz vorgeschriebenen Formen.
-§ 64.17 In der Regel darf eine Verhaftung nur auf Grund eines von
+§ 64.14 In der Regel darf eine Verhaftung nur aufgrund eines von
 einer zuständigen Behörde (Untersuchungsbehörde, Offiziere der Kantonspolizei und der Stadtpolizei Zürich, Gerichte, Vollzugsbehörde)
 erlassenen Haftbefehls vorgenommen werden.
 § 65. Ohne Haftbefehl sind zu verhaften:
@@ -348,7 +354,7 @@ dringend verdächtigt sind, sofern die Verhaftung wegen Verdunkelungs- oder Fluc
 
 10
 
-Dienstreglement für das Kantonspolizeikorps
+Dienstreglement für das kantonale Polizeikorps
 
 551.111
 
@@ -371,9 +377,7 @@ korrekt zu behandeln und vor Angriffen Dritter zu schützen. Ebenso
 ist darauf zu achten, dass sich Verhaftete kein Leid antun.
 2 Misshandlungen und Erwiderung von Beschimpfungen sind verboten.
 § 70. Von jeder Verhaftung ist der zuständigen Behörde sofort
-Mitteilung zu machen. Bestehen Zweifel an der körperlichen oder
-geistigen Gesundheit des Verhafteten, so ist darüber Meldung zu
-erstatten.
+Mitteilung zu machen. Bestehen Zweifel an der körperlichen oder geistigen Gesundheit des Verhafteten, so ist darüber Meldung zu erstatten.
 § 71. Verhaftungen ausserhalb des Kantons dürfen vorbehältlich
 der gesetzlich zulässigen Nacheile nur mit Bewilligung der zuständigen
 auswärtigen Amtsstelle vorgenommen werden.
@@ -384,13 +388,14 @@ Wahrung der vorgeschriebenen Form vorgenommen werden.
 Untersuchungsbehörde zu verständigen, damit diese selbst das Erforderliche anordnen kann.
 3 Ist Gefahr im Verzug, so ist die Polizei berechtigt, selbst eine
 Hausdurchsuchung vorzunehmen.
-1. 7. 06 - 53
+
+1. 7. 10 - 69
 
 11
 
 551.111
 
-Dienstreglement für das Kantonspolizeikorps
+Dienstreglement für das kantonale Polizeikorps
 
 4 Hausdurchsuchungen zum Zwecke der Feststellung oder der Verhinderung einer Übertretung dürfen gegen den Willen der Bewohner
 nur ausnahmsweise vorgenommen werden. Sofern nicht Gefahr im
@@ -422,7 +427,7 @@ vorgenommen werden.
 
 12
 
-Dienstreglement für das Kantonspolizeikorps
+Dienstreglement für das kantonale Polizeikorps
 
 551.111
 
@@ -438,7 +443,7 @@ bedroht oder gefährlich angegriffen werden,
 a. wenn Personen, welche ein schweres Verbrechen oder ein
 schweres Vergehen begangen haben oder eines solchen dringend verdächtigt sind, sich der Festnahme oder einer bereits
 vollzogenen Verhaftung durch Flucht zu entziehen versuchen,
-b. wenn sie auf Grund erhaltener Informationen oder auf Grund
+b. wenn sie aufgrund erhaltener Informationen oder aufgrund
 persönlicher Feststellungen annehmen darf oder muss, dass
 Personen für andere eine unmittelbar drohende Gefahr an Leib
 und Leben darstellen und sich diese der Festnahme oder einer
@@ -455,13 +460,13 @@ die Wirkung eines Warnrufes vereiteln.
 nötigen Beistand zu leisten.
 2 In jedem Fall von Waffengebrauch ist dem Vorgesetzten unverzüglich Meldung zu erstatten.
 
-1. 7. 06 - 53
+1. 7. 10 - 69
 
 13
 
 551.111
 
-Dienstreglement für das Kantonspolizeikorps
+Dienstreglement für das kantonale Polizeikorps
 
 VI. Rapport- und Kontrollwesen
 § 84. 1 Der Stationierte hat folgende Registraturen und Dienstbücher zu führen:
@@ -483,8 +488,7 @@ halten. Die Rapporterstattung erfolgt im Übrigen nach besonderen
 Dienstvorschriften.
 § 86. 1 Die Korpsangehörigen erstellen auf das Monatsende einen
 Monatsrapport, aus welchem sämtliche Dienstleistungen (Verhaftungen, Ausforschungen, Transporte, Verzeigungen, Anzeigen und Aufträge) ersichtlich sind.
-2 Der Feldweibel und die Bezirkschefs erstellen anhand der
-Monatsrapporte die Generalrapporte.
+2 Der Feldweibel und die Bezirkschefs erstellen anhand der Monatsrapporte die Generalrapporte.
 § 87. 1 Die Bezirkschefs sind verpflichtet, in den Landbezirken
 vierteljährlich und in den Bezirken Zürich und Winterthur halbjährlich je eine Inspektion bei der stationierten Mannschaft durchzuführen. Über die Erfüllung der Dienstpflicht, das ausserdienstliche Verhalten, den Zustand der Bewaffnung, Ausrüstung und Bekleidung der
 Mannschaft ist schriftlich an das Polizeikommando zu berichten.
@@ -493,51 +497,20 @@ Weisungen des Polizeikommandos.
 
 14
 
-Dienstreglement für das Kantonspolizeikorps
+Dienstreglement für das kantonale Polizeikorps
 
 551.111
 
 VII. Ferien, Urlaub und Krankheit
 § 88. Die Ferien sind auf das ganze Jahr so zu verteilen, dass sich
 die Korpsangehörigen gegenseitig vertreten können und der Dienstbetrieb keine Einbusse erleidet.
-§ 89. Die Sicherheitsdirektion18 bestimmt die Anzahl der Ruhetage.
-§ 90.14 1 Heiratet ein Korpsangehöriger, so sind ihm ohne Anrechnung auf die ordentlichen Ruhetage zwei Freitage zu gewähren.
-2 Zur Teilnahme an der Bestattung eines nahen Verwandten werden dem Korpsangehörigen je nach der Entfernung des Bestattungsortes ein bis zwei Freitage gewährt ohne Anrechnung auf die ordentlichen Ruhetage.
+§§ 89 und 90.17
 § 91. Die Stationierten haben ihre Urlaubsgesuche dem Bezirkschef, die übrigen Korpsangehörigen dem Polizeikommando einzureichen.
 § 92. Für die Meldepflicht bei Krankheit und Unfall gilt das Reglement des Regierungsrates über die Kostentragung bei Krankheit und
 Unfall der Angehörigen des Polizeikorps5.
+§§ 93–96.17
 
-VIII. Disziplinarwesen
-§ 93. Als Disziplinarfehler gelten Übertretungen der im Gesetz
-betreffend das Kantonspolizeikorps3, in der Verordnung zu diesem
-Gesetz4, im Dienstreglement und in allgemeinen Weisungen enthaltenen Vorschriften sowie Zuwiderhandlungen gegen Befehle der Vorgesetzten.
-§ 94. Disziplinarstrafen sind:
-1. mündlicher oder schriftlicher Verweis mit oder ohne Eintrag in der
-Strafkontrolle,
-2. für Kasernierte Konsignierung bis zu sechs Tagen bei Widerhandlungen gegen die Kasernenordnung,
-3. Ordnungsbusse,
-4. Androhung der Entlassung,
-5. strafweise Versetzung in das provisorische Anstellungsverhältnis
-mit Kündigungsfrist von 14 Tagen,
-6. disziplinarische Entlassung.
-1. 7. 06 - 53
-
-15
-
-551.111
-
-Dienstreglement für das Kantonspolizeikorps
-
-§ 95. 1 Die Disziplinargewalt steht der Sicherheitsdirektion18,
-gegenüber den Offizieren dem Regierungsrat zu; in den Fällen von
-§ 94 Ziffern 1 bis 4 spricht gegenüber Unteroffizieren, Gefreiten, Soldaten und Rekruten das Polizeikommando, gegenüber Offizieren die
-Sicherheitsdirektion18 die Strafen aus.
-2 Den Betroffenen ist Vorhalt zu machen und Gelegenheit zur
-Rechtfertigung zu geben.
-§ 96. Gegen Disziplinarentscheide ist das Rechtsmittel des Rekurses zulässig. Der Rekurs ist innert 30 Tagen16 von der Eröffnung des
-Disziplinarentscheides an schriftlich und begründet bei der vorgesetzten Behörde einzureichen.11
-
-IX. Schlussbestimmung
+VIII. Schlussbestimmung16
 § 97. Dieses Reglement hebt das Dienstreglement vom 15. März
 1911 auf. Es tritt am 1. April 1951 in Kraft.
 
@@ -553,30 +526,30 @@ LS 321.
 8 SR 311.0.
 9 SR 312.0.
 10 SR 354.1.
-11 Gegen vorzeitige Entlassung, Einstellung im Amte und Versetzung in das provisorische Dienstverhältnis ist gemäss § 74 des Verwaltungsrechtspflegegesetzes
-vom 24. Mai 1959 (LS 175.2) der Rekurs an das Verwaltungsgericht zulässig.
-12 Heute zweite Wagenklasse.
-13 Heute Institut für Rechtsmedizin.
-14 Vgl. RRB Nr. 102 vom 8. Januar 1986. In Kraft seit 1. Januar 1986.
-15 Aufgehoben durch RRB vom 24. Januar 1996 (OS 53, 326). In Kraft seit
+11 Heute zweite Wagenklasse.
+12 Aufgehoben durch RRB vom 24. Januar 1996 (OS 53, 326). In Kraft seit
 24. Januar 1996.
 2
 
-16
+1. 7. 10 - 69
 
-Dienstreglement für das Kantonspolizeikorps
+15
 
 551.111
 
-16
+13
 
-Fassung gemäss RRB vom 22. April 1998 (OS 54, 553).
-Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 470). In Kraft seit
+Dienstreglement für das kantonale Polizeikorps
+
+Fassung gemäss RRB vom 22. April 1998 (OS 54, 553). In Kraft seit 1. Januar
+1998.
+14 Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 470). In Kraft seit
 1. Januar 2005.
-18 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
+15 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
-17
+16 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 373; ABl 2010, 1242). In Kraft
+seit 1. Juli 2010.
+17 Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 373; ABl 2010, 1242). In
+Kraft seit 1. Juli 2010.
 
-1. 7. 06 - 53
-
-17
+16
