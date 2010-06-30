@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/746"
 title: "Ordinanza del 17 novembre 2004 sulle raccolte del diritto federale e sul Foglio federale (Ordinanza sulle pubblicazioni ufficiali, OPubl)"
 short: "OPubl"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/746/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-746-20090101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/746/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-746-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e sul Foglio federale
 170.512.1
 
 (Ordinanza sulle pubblicazioni ufficiali, OPubl)
-del 17 novembre 2004 (Stato 1° gennaio 2009)
+del 17 novembre 2004 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 vista la legge del 18 giugno 20041 sulle pubblicazioni ufficiali (LPubl),
@@ -174,6 +174,51 @@ trattati internazionali che non sono pubblicati secondo l’articolo 6 LPubl.
 
 dipartimento competente in materia.
 
+Sezione 3a:4 Pubblicazione ordinaria
+Art. 8a
+
+Momento della pubblicazione
+
+1 Il termine di cui all’articolo 7 capoverso 1 LPubl non comprende né il giorno della
+
+pubblicazione nella RU né quello dell’entrata in vigore.
+2 Se l’atto normativo in questione e i suoi effetti sono di grande portata o è necessario
+
+adottare disposizioni d’esecuzione, il servizio competente in materia provvede
+affinché la pubblicazione abbia luogo con sufficiente anticipo.
+Art. 8b
+
+Inosservanza del termine
+
+1 I testi pubblicati prima o il giorno stesso della loro entrata in vigore in violazione del
+
+termine di cui all’articolo 7 capoverso 1 LPubl creano obblighi giuridicamente
+vincolanti al più presto il giorno successivo a quello della pubblicazione nella RU.
+2 Se occorre derogare al termine di cui all’articolo 7 capoverso 1 LPubl, il servizio
+
+competente in materia espone le ragioni alla base della deroga e del piano di pubblicazione:
+
+3
+4
+
+a.
+
+per gli atti normativi che vanno sottoposti al Consiglio federale: nella proposta che li correda;
+
+b.
+
+per gli altri atti normativi: comunicandole per scritto alla Cancelleria federale
+al più tardi alla firma dell’atto normativo.
+
+RS 171.10
+Introdotta dal n. I dell'O del 4 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2645).
+
+3
+
+170.512.1
+
+Pubblicazioni ufficiali
+
 Sezione 4
 
 Pubblicazione mediante rimando
@@ -212,22 +257,15 @@ l’indirizzo Internet dove il testo può essere consultato.
 5 Se il testo al quale si rimanda nella RU è modificato, rettificato o adeguato in altra
 
 maniera, anche questi adeguamenti sono indicati mediante rimando.
-
-3
-
-RS 171.10
-
-3
-
-170.512.1
 Art. 10
-
-Pubblicazioni ufficiali
 
 Doveri del servizio competente in materia
 
 In caso di pubblicazione mediante rimando ai sensi dell’articolo 5 LPubl, il servizio
 competente in materia deve:
+
+4
+
 a.
 
 provvedere affinché i testi ai quali si rimanda siano disponibili dalla data della
@@ -252,6 +290,10 @@ e.
 fornire alla Cancelleria federale i testi ai quali si rimanda, in forma elettronica
 e pronti per la stampa al fine di predisporre, in via eccezionale, tirature
 separate (art. 39).
+
+170.512.1
+
+Ordinanza
 
 Sezione 5: Pubblicazione straordinaria
 Art. 11
@@ -303,13 +345,6 @@ Procedura
 1 L’autorità competente ordina esplicitamente la pubblicazione straordinaria indi-
 
 cando in particolare la data dell’entrata in vigore dell’atto normativo.
-
-4
-
-170.512.1
-
-Ordinanza
-
 2 La Cancelleria federale trasmette ai servizi designati dai Cantoni, in forma elettro-
 
 nica, gli atti normativi dell’Assemblea federale e del Consiglio federale che devono
@@ -331,6 +366,12 @@ ai servizi cui compete l’esecuzione dell’atto normativo.
 normativo divulgato mediante pubblicazione straordinaria deve essere
 pubblicato nella RU non appena possibile.
 
+5
+
+170.512.1
+
+Pubblicazioni ufficiali
+
 Capitolo 2: Raccolta sistematica del diritto federale
 Art. 14
 
@@ -347,7 +388,7 @@ Non pubblicazione della tariffa delle dogane
 
 1 Si può rinunciare in tutto o in parte ad inserire nella RS la tariffa delle dogane
 
-(allegato alla L del 9 ott. 19864 sulla tariffa delle dogane) e gli altri atti normativi
+(allegato alla L del 9 ott. 19865 sulla tariffa delle dogane) e gli altri atti normativi
 comprendenti per l’essenziale parti della tariffa doganale.
 2 Nella RS si menziona l’omessa pubblicazione indicando in particolare che il testo
 
@@ -368,23 +409,27 @@ versione pubblicata nella RU non comportava errori.
 
 amministrative contenute in atti normativi che sono modificate in seguito a una
 decisione di natura organizzativa presa dal Consiglio federale, da un dipartimento o
-da un ufficio in virtù dell’articolo 43 della legge del 21 marzo 19975 sull’organizzazione del Governo e dell’Amministrazione. I dipartimenti segnalano le nuove designazioni alla Cancelleria federale.
-4
-5
-
-RS 632.10
-RS 172.010
-
-5
-
-170.512.1
-Art. 16a6
-
-Pubblicazioni ufficiali
+da un ufficio in virtù dell’articolo 43 della legge del 21 marzo 19976 sull’organizzazione del Governo e dell’Amministrazione. I dipartimenti segnalano le nuove designazioni alla Cancelleria federale.
+Art. 16a7
 
 Pubblicazioni in lingua inglese
 
 I testi del diritto interno della RS di particolare importanza o di interesse internazionale sono pubblicati in linea in lingua inglese in modo centralizzato.
+
+5
+6
+7
+
+6
+
+RS 632.10
+RS 172.010
+Introdotto dal n. 1 dell'all. all'O del 29 ott. 2008 sull’organizzazione della Cancelleria
+federale, in vigore dal 1° gen. 2009 (RU 2008 5153).
+
+170.512.1
+
+Ordinanza
 
 Capitolo 3: Foglio federale
 Sezione 1: Contenuti
@@ -418,12 +463,24 @@ c.
 
 delle convenzioni amministrative importanti.
 
-Art. 19
+Art. 198
 
-Messaggi non pubblicati nel Foglio federale
+Pubblicazione mediante rimando
 
-Conformemente all’articolo 13 capoverso 3 LPubl, i messaggi sul bilancio di previsione e sulle relative aggiunte, nonché il messaggio sul conto di Stato della Confederazione Svizzera sono pubblicati nel Foglio federale soltanto con il titolo e l’ente
-presso cui possono essere ottenuti.
+Sono pubblicati nel Foglio federale conformemente all’articolo 13 capoverso 3 LPubl
+segnatamente:
+a.
+
+il messaggio sul bilancio di previsione della Confederazione e le relative
+aggiunte;
+
+b.
+
+il messaggio sul conto di Stato della Confederazione;
+
+c.
+
+il rapporto di gestione del Consiglio federale.
 
 Sezione 2: Menzioni
 Art. 20
@@ -433,22 +490,21 @@ Menzione delle leggi federali urgenti adottate
 1 Le leggi federali urgenti adottate sono pubblicate nel Foglio federale soltanto con il
 
 titolo, il rimando alla RU e l’eventuale indicazione del termine di referendum.
-
-6
-
-6
-
-Introdotto dal n. 1 dell'all. all'O del 29 ott. 2008 sull’organizzazione della Cancelleria
-federale, in vigore dal 1° gen. 2009 (RS 172.210.10).
-
-170.512.1
-
-Ordinanza
-
 2 La menzione nel Foglio federale appare contemporaneamente alla pubblicazione del
 
 testo di legge nella RU.
+
+8
+
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2645).
+
+7
+
+170.512.1
 Art. 21
+
+Pubblicazioni ufficiali
 
 Menzione degli atti normativi dell’Assemblea federale pubblicati solo
 ulteriormente
@@ -510,11 +566,11 @@ settoriali conclusi con la CE.
 
 quali rimanda il diritto federale.
 
-7
+8
 
 170.512.1
 
-Pubblicazioni ufficiali
+Ordinanza
 
 Capitolo 5: Disposizioni comuni
 Sezione 1: Lingue ufficiali
@@ -549,7 +605,7 @@ zione in linea.
 dati.
 3 La versione elettronica della RS permette di consultare il diritto in vigore a una data
 
-determinata.7
+determinata.9
 
 Sezione 3: Misure per assicurare la pubblicazione tempestiva
 Art. 30
@@ -564,16 +620,16 @@ LPubl.
 servizio della Cancelleria federale incaricato della loro pubblicazione, in forma
 elettronica, nella versione aggiornata e nelle lingue ufficiali richieste.
 
-7
-
-8
+9
 
 Introdotto dal n. 1 dell'all. all'O del 29 ott. 2008 sull’organizzazione della Cancelleria
-federale, in vigore dal 1° gen. 2009 (RS 172.210.10).
+federale, in vigore dal 1° gen. 2009 (RU 2008 5153).
+
+9
 
 170.512.1
 
-Ordinanza
+Pubblicazioni ufficiali
 
 3 I trattati internazionali e le risoluzioni internazionali devono inoltre essere forniti
 
@@ -582,7 +638,7 @@ federale degli affari esteri prima della loro entrata in vigore, nella lingua or
 forma elettronica, nelle lingue ufficiali richieste.
 4 Qualora non fosse possibile la pubblicazione tempestiva di messaggi e rapporti ai
 
-sensi dell’articolo 149 della legge del 13 dicembre 20028 sul Parlamento, il servizio
+sensi dell’articolo 149 della legge del 13 dicembre 200210 sul Parlamento, il servizio
 competente in materia è responsabile della loro consegna ai Servizi del Parlamento.
 Art. 31
 
@@ -593,7 +649,7 @@ Testi del diritto interno
 devono essere disponibili:
 a.
 
-al momento della consultazione degli uffici (art. 4 dell’O del 25 nov. 19989
+al momento della consultazione degli uffici (art. 4 dell’O del 25 nov. 199811
 sull’organizzazione del Governo e dell’Amministrazione, OLOGA), in
 tedesco e in francese: i disegni degli atti normativi a proposito dei quali è stata
 condotta una consultazione o è elaborato un messaggio;
@@ -612,42 +668,44 @@ il giorno della decisione del Consiglio federale: la versione italiana dei testi
 
 devono essere disponibili nelle lingue ufficiali tre settimane prima della loro entrata in
 vigore.
-Art. 32
+Art. 3212
 
 Trattati e risoluzioni internazionali
 
-1 I servizi competenti in materia provvedono affinché, nella misura del possibile, una
-
-versione autentica dei trattati e delle risoluzioni internazionali sia redatta in una lingua
-ufficiale.
-2 Per assicurare la pubblicazione tempestiva, devono essere disponibili nelle lingue
-
+Per assicurare la pubblicazione tempestiva, devono essere disponibili nelle lingue
 ufficiali:
 
-8
-9
+10
+11
+12
+13
+
 10
 
 a.
 
-all’avvio della procedura di corapporto (art. 5 OLOGA10), in vista dell’approvazione del trattato o della risoluzione in questione: i testi dei trattati e
-delle risoluzioni internazionali che il Consiglio federale ha la competenza di
-concludere autonomamente o che devono essere applicati provvisoriamente;
+all’avvio della procedura di corapporto (art. 5 OLOGA 13 ), in vista
+dell’approvazione del trattato o della risoluzione in questione: i testi dei
+trattati e delle risoluzioni internazionali che il Consiglio federale ha la competenza di concludere autonomamente;
 
 b.
+
+prima della data dell’applicazione provvisoria: i testi dei trattati e delle risoluzioni internazionali che devono essere applicati provvisoriamente;
+
+c.
 
 all’avvio della procedura di corapporto (art. 5 OLOGA), in vista dell’approvazione del messaggio: i testi dei trattati e delle risoluzioni internazionali a
 proposito dei quali deve essere elaborato un messaggio.
 
 RS 171.10
 RS 172.010.1
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2645).
 RS 172.010.1
-
-9
 
 170.512.1
 
-Pubblicazioni ufficiali
+Ordinanza
 
 Sezione 4: Disposizioni sulla data della pubblicazione
 Art. 33
@@ -695,18 +753,18 @@ Ottenimento di dati a fini di sfruttamento
 
 nel Foglio federale può, contro il versamento di un emolumento, richiederne la
 consegna in forma elettronica elaborata e strutturata alla Cancelleria federale. La
-riscossione di emolumenti è retta dall’ordinanza del 23 novembre 2005 11 sugli
-11
-
-10
+riscossione di emolumenti è retta dall’ordinanza del 23 novembre 2005 14 sugli
+14
 
 RS 172.041.11
 
+11
+
 170.512.1
 
-Ordinanza
+Pubblicazioni ufficiali
 
-emolumenti per le pubblicazioni.12 Non vi è diritto a una strutturazione dei dati a fini
+emolumenti per le pubblicazioni.15 Non vi è diritto a una strutturazione dei dati a fini
 specifici.
 2 Lo scaricamento in linea di dati a fini di sfruttamento è gratuito.
 
@@ -769,6 +827,8 @@ Tirature separate
 funzione dei bisogni prevedibili, la Cancelleria federale predispone tirature
 separate:
 
+15
+
 12
 
 a.
@@ -781,13 +841,11 @@ dei testi giuridici che, in casi urgenti, sono pubblicati in un primo momento
 nella RU;
 
 Nuovo testo del per. giusta il cpv. 2 dell’art.dell’O del 23 nov. 2005 sugli emolumenti per le
-pubblicazioni, in vigore dal 1° gen. 2006 (RS 172.041.11).
-
-11
+pubblicazioni, in vigore dal 1° gen. 2006 (RU 2005 5433).
 
 170.512.1
 
-Pubblicazioni ufficiali
+Ordinanza
 
 c.
 
@@ -812,7 +870,7 @@ Art. 41
 
 Emolumenti
 
-L’ordinanza del 21 dicembre 199413 sulle tasse dell’UCFSM è applicabile ai canoni
+L’ordinanza del 21 dicembre 199416 sulle tasse dell’UCFSM è applicabile ai canoni
 d’abbonamento per l’edizione stampata della RU, della RS e del Foglio federale,
 nonché alla vendita di tirature separate.
 Art. 42
@@ -852,9 +910,8 @@ i Comuni che ne fanno richiesta.
 
 dati, di regola in un esemplare:
 
-13
-
-12
+16
+17
 
 a.
 
@@ -862,8 +919,7 @@ i membri dell’Assemblea federale che ne fanno richiesta, i membri del Consigli
 
 b.
 
-i membri delle commissioni federali di ricorso, qualora ne necessitino per il
-loro lavoro;
+...17
 
 c.
 
@@ -872,10 +928,13 @@ con la Cancelleria federale;
 
 [RU 1995 153. RU 2005 5433 art. 8 al. 1 lett. a]. Vedi ora l’O del 23 nov. 2005 sugli
 emolumenti per le pubblicazioni (RS 172.041.11).
+Abrogata dal n. I dell'O del 4 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2645).
+
+13
 
 170.512.1
 
-Ordinanza
+Pubblicazioni ufficiali
 
 d.
 
@@ -929,25 +988,22 @@ Art. 44
 Abrogazione e modifica del diritto vigente
 
 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
-Art. 45
-
-Disposizione transitoria
-
-Durante la legislatura 2003–2007, il rapporto del Consiglio federale sulla sua gestione
-(Rapporto di gestione) è pubblicato mediante rimando ai sensi dell’articolo 13
-capoverso 3 LPubl.
+Art. 4518
 Art. 46
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 
-13
+18
+
+14
+
+Abrogato dal n. I dell'O del 4 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2645).
+
+Ordinanza
 
 170.512.1
-
-Pubblicazioni ufficiali
-
 Allegato
 (art. 44)
 
@@ -956,36 +1012,29 @@ I
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 15 giugno 199814 sulle pubblicazioni ufficiali;
+ordinanza del 15 giugno 199819 sulle pubblicazioni ufficiali;
 
 2.
 
-ordinanza dell’8 aprile 199815 concernente la pubblicazione elettronica di dati
+ordinanza dell’8 aprile 199820 concernente la pubblicazione elettronica di dati
 giuridici.
 
 II
 Le seguenti ordinanze sono modificate come segue:
+...21
 
-1. Ordinanza del 7 giugno 193716 sul registro di commercio
-Art. 119
-…
-
-2. Ordinanza del 3 dicembre 195417 sulle tasse in materia di registro
-di commercio
-Art. 15 cpv. 1 n. 6 e 7 nonché cpv. 3
-…
-
-14
-15
-16
-
-17
-
-14
+19
+20
+21
 
 [RU 1998 1526, 2000 1294]
 [RU 1998 1492]
-[RU 53 573, 1970 733, 1971 1844, 1982 558, 1989 2380, 1992 1213, 1996 2243 n. I 36,
-1997 2230, 2004 433 allegato n. 4 2669 4937 allegato n. II 1, 2005 4557, 2006 4705
-n. II 22 5787 allegato 3 n. II 1. RU 2007 4851 allegato n. I]
-RS 221.411.1. La modificazione qui appresso é stata inserita nell’O menzionata.
+Le modifiche possono essere consultate alla RU 2004 4937.
+
+15
+
+170.512.1
+
+16
+
+Pubblicazioni ufficiali
