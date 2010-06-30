@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "311.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Strafgesetzbuches"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/119963/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/119970/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21722"
 format: "pdf"
 ---
@@ -231,7 +231,7 @@ Strafurteils durch das Ausland an das Bundesamt für Polizeiwesen (Art. 100 IRSG
 [Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 3 und 4.]
 5 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die
 
-Verwaltungsrechtspflege (VRPG) [BSG 155.21] [Fassung vom 10. 4. 2008] . [Die Absätze 4 und 5 entsprechen
+Verwaltungsrechtspflege [BSG 155.21] (VRPG) [Fassung vom 10. 4. 2008] . [Die Absätze 4 und 5 entsprechen
 den bisherigen Absätzen 3 und 4.]
 
 Art. 25 [Fassung vom 14. 12. 2004]
@@ -331,30 +331,15 @@ Abänderungen
 Das Gesetz vom 20. Mai 1928 über das Strafverfahren [Aufgehoben durch G vom 15. 3. 1995 über das
 Strafverfahren; BSG 321.1] wird wie folgt abgeändert und ergänzt:
 Titel IV: Opferhilfe [Titel Fassung vom 26. 6. 2003]
-Art. 30 [Eingefügt am 15. 3. 1995]
-Zuständigkeit
-1 Die Gesundheits- und Fürsorgedirektion vollzieht die Opferhilfe nach den Bestimmungen des
-
-Bundesgesetzes über die Hilfe an Opfer von Straftaten. Sie sorgt für die erforderlichen
-Beratungsangebote, entscheidet über die Übernahme von Beratungskosten und setzt die Höhe der
-Entschädigung und Genugtuung fest. [Fassung vom 26. 6. 2003]
-2 Sie ist befugt, die gerichtlichen Akten einzusehen.
-3 Verfügungen der Gesundheits- und Fürsorgedirektion [Fassung vom 26. 6. 2003] können mit Beschwerde
-
-beim Verwaltungsgericht angefochten werden.
-4 Im übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
-5 Wird eine Entschädigung oder Genugtuung geleistet, macht die Gesundheits- und Fürsorgedirektion
-
-[Fassung vom 26. 6. 2003] die Ansprüche des Kantons gegenüber dem Täter geltend. Die Ansprüche
-werden wie Zivilansprüche des Opfers vom Strafgericht nach den Vorschriften von Artikel 9 des
-Bundesgesetzes über die Hilfe an Opfer von Straftaten [SR 312.5] beurteilt.
-
+Art. 30
+... [Aufgehoben am 2. 9. 2009]
 Titel IVa: Ausländerrecht [Eingefügt am 25 .6. 1996]
 Art. 31 [Eingefügt am 25. 6. 1996]
 1 Das Haftgericht ist kantonal letztinstanzlich [Fassung vom 29. 10. 2008] zuständig für die Überprüfung der
 
 Rechtmässigkeit und Angemessenheit der Vorbereitungs- und Ausschaffungshaft nach Artikel 13c Absatz
 2 des Bundesgesetzes vom 26. März 1931 über Aufenthalt und Niederlassung der Ausländer [SR 142.20]
+
 (ANAG) und für den Entscheid über Haftentlassungsgesuche nach Artikel 13c Absatz 4 ANAG.
 2 Der Regierungsrat erlässt die nötigen Vorschriften über Niederlassung und Aufenthalt ausserkantonaler
 
@@ -388,7 +373,6 @@ insbesondere:
 Kanton Bern;
 3. der Beschluss des Grossen Rates vom 13. März 1868 betreffend Auslegung des Artikels 168 des
 Strafgesetzbuches;
-
 4. die Erklärung des Grossen Rates vom 30. November 1874 betreffend den Artikel 164 des
 Strafgesetzbuches;
 5. die Erklärung des Grossen Rates vom 30. November 1874 betreffend die Ersetzung der
@@ -408,6 +392,7 @@ Schuldbetreibung und Konkurs; BSG 281.1] für den Kanton Bern vom 18. Oktober 18
 Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs [SR 281.1]
 10. das Gesetz vom 4. Dezember 1921 betreffend die Erhöhung der Wertgrenzen im Strafrecht und
 Abänderung von Artikel 523 des Strafverfahrens;
+
 11. der Emolumententarif vom 14. Juni 1813;
 12. die Verordnung vom 21. Dezember 1816 über den Aufenthalt, die Verehelichung und die übrigen
 polizeilichen Verhältnisse der Fremden;
@@ -441,7 +426,6 @@ Anhang
 3.6.1940 G
 GS V/618, in Kraft am 1. 1. 1942
 Änderungen
-
 10.2.1952 G
 über den Ausbau der Rechtspflege, GS 1952/59, in Kraft am 1. 8. 1952
 7.2.1954 G
@@ -455,6 +439,7 @@ GS V/618, in Kraft am 1. 1. 1942
 7.6.1970 G
 über Grundsätze des verwaltungsinternen Verfahrens sowie die Delegation von Verwaltungsbefugnissen
 des Regierungsrates, GS 1970/214 (Art. 27), BSG 152.02, in Kraft am 1. 1. 1971
+
 24.9.1972 G
 über die Jugendrechtspflege und betreffend die Änderung des Gesetzes über die Organisation der
 Gerichtsbehörden, GS 1972/349 (Art. 82), BSG 322.1, in Kraft am 1. 1. 1974
@@ -493,7 +478,6 @@ BAG 03–112, in Kraft am 1. 1. 2004
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 IV.
 Übergangsbestimmungen zur Änderung des EG StGB
-
 Das Gericht, welches das rechtskräftige Urteil gefällt hat, nimmt innerhalb von zwölf Monaten seit dem
 Inkrafttreten des neuen Rechts die Überprüfung der nach altem Recht angeordneten Verwahrungen vor
 (VI Ziff. 2 Abs. 2 der Übergangsbestimmungen zur Änderung vom 13.12.2002 des Schweizerischen
@@ -506,5 +490,8 @@ BAG 06–130, in Kraft am 1. 1. 2007
 Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+2.9.2009 EG
+
+zum Bundesgesetz über die Hilfe an Opfer von Straftaten, BAG 10–43 (Art. 16), in Kraft am 1. 7. 2010
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
