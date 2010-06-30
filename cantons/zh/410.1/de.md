@@ -3,17 +3,17 @@ jurisdiction: "ZH"
 number: "410.1"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2007-12-31"
-source: "https://www.lexfind.ch/tolv/123217/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/123220/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22181"
 format: "pdf"
 ---
 
-Bildungsgesetz
+Bildungsgesetz (BiG)
 
 410.1
 
-Bildungsgesetz
+Bildungsgesetz (BiG)15
 (vom 1. Juli 2002)1
 1. Teil: Grundlagen
 § 1.11 1 Dieses Gesetz regelt Ziele, Grundsätze und Gliederung Gegenstand,
@@ -42,13 +42,13 @@ Verwaltungsdaten der staatlichen und nichtstaatlichen Bildungseinrichtungen, die
 § 7.11 Die für das Bildungswesen zuständige Direktion setzt den Schuljahr
 Schuljahresbeginn für die Volksschule sowie die Berufs- und Mittelschulen fest. Sie legt die Weihnachtsferien im Kanton einheitlich fest.
 
-1. 1. 08 - 59
+1. 7. 10 - 69
 
 1
 
 410.1
 
-Bildungsgesetz
+Bildungsgesetz (BiG)
 
 2. Teil: Gliederung des Bildungswesens
 Bildungsstufen
@@ -92,7 +92,7 @@ evaluiert.
 
 2
 
-Bildungsgesetz
+Bildungsgesetz (BiG)
 
 410.1
 
@@ -127,13 +127,13 @@ als Stipendien ausgerichtet.
 4 Bei der Bemessung der Rückforderung wird die finanzielle Leistungsfähigkeit der Darlehensnehmerin oder des Darlehensnehmers
 berücksichtigt.
 
-1. 1. 08 - 59
+1. 7. 10 - 69
 
 3
 
 410.1
 
-Bildungsgesetz
+Bildungsgesetz (BiG)
 
 Beitragsberechtigte
 Personen
@@ -177,7 +177,7 @@ sorgt für eine umfassende Information der Öffentlichkeit und erstattet
 
 4
 
-Bildungsgesetz
+Bildungsgesetz (BiG)
 
 410.1
 
@@ -210,14 +210,16 @@ der für das Bildungswesen zuständigen Direktion.
 2 Sie berät wesentliche Fragen des zürcherischen Bildungswesens
 und stellt Anträge an die Behörden. Sie nominiert die Vertretungen im
 Bildungsrat sowie in den bildungsrätlichen Kommissionen.
+3 Anordnungen der Schulsynode und der Lehrpersonenkonferenzen der Volksschule, der Mittelschulen und der Berufsschulen können
+mit Rekurs bei der für das Bildungswesen zuständigen Direktion angefochten werden.14
 
-1. 1. 08 - 59
+1. 7. 10 - 69
 
 5
 
 410.1
 
-Bildungsgesetz
+Bildungsgesetz (BiG)
 
 8. Teil: Schlussbestimmungen
 Aufhebung
@@ -262,6 +264,10 @@ Text siehe OS 58, 3.
 11 In Kraft seit 1. Oktober 2004 (OS 59, 290).
 12 In Kraft seit 31. Dezember 2007 (OS 61, 220).
 13 SR 431.01.
+14 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
+15 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
 2
 
 6
