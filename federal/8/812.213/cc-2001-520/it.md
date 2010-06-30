@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/520"
 title: "Ordinanza del 17 ottobre 2001 relativa ai dispositivi medici (ODmed)"
 short: "ODmed"
 lang: "it"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/520/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-520-20100401-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/520/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-520-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa ai dispositivi medici
 812.213
 
 (ODmed)
-del 17 ottobre 2001 (Stato 1° aprile 2010)
+del 17 ottobre 2001 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 4 capoverso 2, 45 capoverso 3, 46 capoverso 2,
@@ -25,8 +25,7 @@ del 15 dicembre 20001 sugli agenti terapeutici (LATer);
 visto l’articolo 21 numero 2 della legge del 24 giugno 19022 sugli impianti elettrici;
 visto l’articolo 9 capoverso 1 lettera b della legge federale del 9 giugno 19773 sulla
 metrologia;
-visto l’articolo 4 della legge federale del 19 marzo 19764 sulla sicurezza
-delle installazioni e degli apparecchi tecnici;
+visto l’articolo 4 capoverso 1 della legge federale del 12 giugno 20094 sulla sicurezza dei prodotti;
 visto l’articolo 37 della legge federale del 22 marzo 19915 sulla radioprotezione;
 in applicazione della legge federale del 6 ottobre 19956 sugli ostacoli tecnici al
 commercio,7
@@ -64,14 +63,14 @@ RS 734.0
 3
 RS 941.20
 4
-RS 819.1
+RS 930.11
 5
 RS 814.50
 6
 RS 946.51
 7
-Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
-(RU 2010 1215).
+Nuovo testo giusta il n. I 7 dell'O dell'11 giu. 2010 che adegua le ordinanze settoriali
+in materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
 
 1
 
@@ -208,16 +207,13 @@ c.
 agli organi, tessuti o cellule di origine animale, sempre che non si fabbrichi
 un dispositivo utilizzando tessuto animale devitalizzato o prodotti devitalizzati derivati da tessuti animali.
 
-Introdotto dal n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
-(RU 2010 1215).
+Introdotto dal n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1215).
 Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1215).
 GU L 311 del 28.11.2001, pag. 67; modificata da ultimo dalla direttiva 2009/53/CE,
 GU L 168 del 30.6.2009, pag. 33.
-I testi delle direttive e ordinanze menzionate nella presente ordinanza possono essere
-ottenuti presso il Centro svizzero d’informazioni sulle norme tecniche, Bürglistrasse 29,
-8400 Winterthur oppure essere consultati su Internet all’indirizzo
-http://eur-lex.europa.eu/RECH_menu.do?
+I testi delle direttive e ordinanze menzionate nella presente ordinanza possono essere ottenuti presso il Centro svizzero d’informazioni sulle norme tecniche, (switec),
+Bürglistrasse 29, 8400 Winterthur; Telefon 052 224 54 54; www.snv.ch
 Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1215).
 
@@ -389,6 +385,8 @@ Classificazione
 
 immissione in commercio nelle classi I, IIa, IIb e III, in funzione dei possibili rischi
 che si possono presentare in occasione delle utilizzazioni previste. Per la classificazione è determinante l’allegato IX della direttiva 93/42/CEE39.40 41
+2 Per quanto riguarda i dispositivi medici importati da uno Stato contraente, può
+essere ripresa una classificazione già eseguita secondo il capoverso 1.
 
 29
 
@@ -410,8 +408,7 @@ che si possono presentare in occasione delle utilizzazioni previste. Per la clas
 Le norme tecniche sono ottenibili presso l’Associazione svizzera di normalizzazione
 (SNV) e, per le apparecchiature elettriche, presso l’Associazione svizzera degli
 elettrotecnici (ASE), Luppmenstrasse 1, 8320 Fehraltorf.
-Le specifiche tecniche comuni sono ottenibili presso il Centro svizzero d’informazioni
-sulle norme tecniche, Bürglistrasse 29, 8400 Winterthur.
+Le specifiche tecniche comuni sono ottenibili presso switec.
 RS 812.211
 Nuova espr. giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1215).
@@ -433,12 +430,9 @@ Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
 
 Dispositivi medici
 
-812.213
-
-2 Per quanto riguarda i dispositivi medici importati da uno Stato contraente, può
-essere ripresa una classificazione già eseguita secondo il capoverso 1.
-
 Art. 6
+
+812.213
 
 Obbligo di notifica per l’immissione in commercio di dispositivi
 medici
@@ -489,14 +483,20 @@ della direttiva 98/79/CE. Per i dispositivi medici di cui all’elenco A di dett
 occorre inoltre allegare alla notifica, oltre ai documenti indicati nel capoverso 2
 lettera c, la conferma dell’accreditamento, l’autorizzazione o il riconoscimento, se:
 
-a.
-
 42
 43
 44
+45
+
+a.
 
 l’azienda fabbricante è un laboratorio di riferimento designato a livello
 nazionale o un laboratorio con qualificazione equivalente; e
+
+b.
+
+per il dispositivo medico in questione non esistono specifiche tecniche
+comuni.45
 
 Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1215).
@@ -504,16 +504,13 @@ GU L 331 del 7.12.1998, pag. 1; modificata da ultimo dal regolamento (CE)
 n. 596/2009, GU L 188 del 18.7.2009, pag. 14.
 Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1215).
+Introdotto dal n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1215).
 
 7
 
 812.213
-b.
 
 Sostanze terapeutiche
-
-per il dispositivo medico in questione non esistono specifiche tecniche
-comuni.45
 
 3 Chi immette in commercio in Svizzera dispositivi medici secondo l’articolo 2
 
@@ -562,15 +559,6 @@ un dispositivo su misura o di un dispositivo medico fabbricato all’interno
 dell’azienda;
 b.
 
-45
-46
-47
-48
-49
-50
-
-8
-
 sia garantito che gli utilizzatori dispongano dei necessari presupposti specialistici e linguistici e siano d’accordo con tale limitazione linguistica;
 
 c.
@@ -581,7 +569,20 @@ d.
 
 l’applicazione efficace e mirata alle prestazioni non sia a rischio.
 
-Introdotto dal n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1215).
+4 Agli utilizzatori che ne fanno domanda vengono fornite informazioni supplemen-
+
+tari in una lingua ufficiale.
+5 Nella pubblicità di un prodotto che non può o non può ancora essere immesso in
+
+commercio come dispositivo medico ma che può essere scambiato per tale deve
+46
+47
+48
+49
+50
+
+8
+
 GU L 169 del 12.7.1993, pag. 1; modificata da ultimo dalla direttiva 2007/47/CE,
 GU L 247 del 21.9.2007, pag. 21.
 GU L 189 del 20.7.1990, pag. 17; modificata da ultimo dalla direttiva 2007/47/CE,
@@ -597,12 +598,6 @@ Dispositivi medici
 
 812.213
 
-4 Agli utilizzatori che ne fanno domanda vengono fornite informazioni supplemen-
-
-tari in una lingua ufficiale.
-5 Nella pubblicità di un prodotto che non può o non può ancora essere immesso in
-
-commercio come dispositivo medico ma che può essere scambiato per tale deve
 essere indicato, in modo chiaramente visibile e facilmente leggibile, che il prodotto
 non è un dispositivo medico e che non è adatto a scopi medici.
 Art. 851
@@ -661,6 +656,7 @@ ben leggibile e indelebile.
 6 L’Istituto può pubblicare i numeri di identificazione o i dati di cui al capoverso 4
 
 che li sostituiscono.
+
 51
 52
 
@@ -824,14 +820,29 @@ Sostanze terapeutiche
 informazioni sui certificati rilasciati, modificati e completati e mettono a disposizione ulteriori informazioni rilevanti.
 
 Sezione 5: Sorveglianza sui dispositivi medici
-Art. 14
+Art. 1460
 
 Controlli autonomi
 
 1 La persona responsabile della prima immissione in commercio di un prodotto in
 
-Svizzera o in uno Stato contraente gestisce un sistema di osservazione dei prodotti.60
-In esso rientrano, per ogni prodotto:
+Svizzera o in uno Stato contraente deve adottare misure idonee che, per la durata
+indicata di utilizzazione di un prodotto, permettano di:
+a.
+
+individuare i pericoli che possono derivare dall’utilizzazione del prodotto;
+
+b.
+
+prevenire eventuali pericoli;
+
+c.
+
+tracciare il prodotto.
+
+2 A tal fine gestisce un sistema di osservazione dei prodotti in cui rientrano, per ogni
+
+prodotto:
 a.
 
 contestazioni;
@@ -846,16 +857,20 @@ articoli nella stampa specializzata;
 
 d.
 
-risultati d’esame elaborati dal produttore;
+propri risultati d’esame;
 
 e.
 
 misure correttive.
 
-2 Ogni persona che immette successivamente in commercio il prodotto raccoglie le
+3 Deve esaminare con la debita cura le contestazioni concernenti la sicurezza del
 
-contestazioni e le esperienze rilevanti in merito all’applicazione e all’efficacia e le
-fornisce per il sistema di osservazione dei prodotti.
+prodotto e, se necessario, eseguire campionature e adottare misure correttive adeguate.
+4 Ogni persona che immette successivamente in commercio il prodotto deve contri-
+
+buire al rispetto dei requisiti di sicurezza e collaborare alla sorveglianza sulla sicurezza dei prodotti immessi in commercio. A tal fine raccoglie le contestazioni e le
+esperienze rilevanti in merito all’applicazione e all’efficacia e le fornisce per il
+sistema di osservazione dei prodotti.
 Art. 1561
 
 Notifica di eventi gravi
@@ -865,6 +880,21 @@ Notifica di eventi gravi
 della prima immissione in commercio del dispositivo medico deve notificarli
 all’Istituto. Se viene a conoscenza di eventi gravi avvenuti in uno Stato contraente,
 deve indirizzare la notifica alle autorità competenti dello Stato contraente interessato.
+
+60
+61
+
+12
+
+Nuovo testo giusta il n. I 7 dell'O dell'11 giu. 2010 che adegua le ordinanze settoriali
+in materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
+Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
+(RU 2010 1215).
+
+Dispositivi medici
+
+812.213
+
 2 Chi,
 
 quale specialista, accerta un evento grave nell’applicazione di dispositivi
@@ -872,11 +902,6 @@ medici deve notificarlo all’Istituto. La notifica può essere fatta da un’as
 professionale.
 
 3 La notifica deve essere allestita:
-
-60
-61
-
-12
 
 a.
 
@@ -894,14 +919,6 @@ c.
 
 in tutti gli altri casi: senza indugio, ma in ogni caso entro 30 giorni civili
 dalla constatazione.
-
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004 (RU 2004 4037).
-Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
-(RU 2010 1215).
-
-Dispositivi medici
-
-812.213
 
 4 Gli ospedali istituiscono un sistema interno di notifica conformemente ai principi
 
@@ -935,27 +952,10 @@ di precauzioni per l’uso.
 
 medico notifica senza indugio il richiamo di un dispositivo o le altre misure di
 sicurezza per il dispositivo in commercio, purché il dispositivo sia stato fabbricato o
-immesso in commercio in Svizzera. Se il dispositivo è stato fabbricato o immesso in
-commercio in uno Stato contraente, deve indirizzare la notifica anche alle autorità
-competenti dello Stato contraente interessato.
-3 Entro un termine ragionevole, la persona responsabile della prima immissione in
-
-commercio del dispositivo medico deve presentare all’Istituto un rapporto finale
-sulle misure adottate e sui relativi effetti.
-Art. 15d65
-
-Obbligo di diffondere richiami e altre misure di sicurezza
-
-La persona responsabile della successiva immissione in commercio del dispositivo
-medico è tenuta a trasmettere in modo adeguato le informazioni sui richiami o sulle
-altre misure di sicurezza per i dispositivi in commercio agli utenti ed eventualmente
-ai pazienti.
 62
 63
 64
-65
 
-Introdotto dal n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1215).
 Introdotto dal n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1215).
 Introdotto dal n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1215).
 Introdotto dal n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1215).
@@ -963,9 +963,40 @@ Introdotto dal n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010 (RU 201
 13
 
 812.213
-Art. 15e66
 
 Sostanze terapeutiche
+
+immesso in commercio in Svizzera. Se il dispositivo è stato fabbricato o immesso in
+commercio in uno Stato contraente, deve indirizzare la notifica anche alle autorità
+competenti dello Stato contraente interessato.
+2bis La notifica comprende in particolare:
+
+a.
+
+tutte le informazioni che consentono un’identificazione del prodotto;
+
+b.
+
+una descrizione completa del pericolo che può derivare da tale prodotto;
+
+c.
+
+tutte le informazioni disponibili su coloro da cui è stato ricevuto il prodotto
+e, salvo consegna diretta agli utenti, su coloro a cui esso è stato consegnato.65
+
+3 Entro un termine ragionevole, la persona responsabile della prima immissione in
+
+commercio del dispositivo medico deve presentare all’Istituto un rapporto finale
+sulle misure adottate e sui relativi effetti.
+Art. 15d66
+
+Obbligo di diffondere richiami e altre misure di sicurezza
+
+La persona responsabile della successiva immissione in commercio del dispositivo
+medico è tenuta a trasmettere in modo adeguato le informazioni sui richiami o sulle
+altre misure di sicurezza per i dispositivi in commercio agli utenti ed eventualmente
+ai pazienti.
+Art. 15e67
 
 Raccolta e valutazione delle notifiche
 
@@ -989,6 +1020,22 @@ Obbligo di prescrizione
 
 delle persone anche se utilizzati a regola d’arte o che contengono medicamenti
 soggetti a prescrizione medica possono essere dispensati solo su prescrizione medica.
+
+65
+66
+67
+
+14
+
+Introdotto dal n. I 7 dell'O dell'11 giu. 2010 che adegua le ordinanze settoriali
+in materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
+Introdotto dal n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1215).
+Introdotto dal n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1215).
+
+Dispositivi medici
+
+812.213
+
 2 L’Istituto
 
 elenca mediante ordinanza i gruppi di prodotti che possono essere
@@ -1009,9 +1056,9 @@ possono essere dispensati unicamente se il punto di vendita può assicurare la c
 
 gnosi di malattie trasmissibili dell’uomo è vietata. L’Istituto può autorizzare eccezioni nell’interesse della salute pubblica.
 4 La dispensazione di dispositivi medico-diagnostici in vitro fabbricati all’interno
-dell’azienda è vietata.67
+dell’azienda è vietata.68
 
-Art. 1868
+Art. 1869
 
 Applicazione
 
@@ -1019,20 +1066,6 @@ Applicazione
 
 mettere in pericolo la salute delle persone se non sono utilizzati a regola d’arte, sono
 elencati nell’allegato 6.
-66
-67
-68
-
-14
-
-Introdotto dal n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1215).
-Introdotto dal n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1215).
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004 (RU 2004 4037).
-
-Dispositivi medici
-
-812.213
-
 2 I gruppi di dispositivi menzionati nell’allegato 6 possono essere utilizzati soltanto
 
 alle condizioni specifiche e d’esercizio ivi menzionate.
@@ -1041,7 +1074,7 @@ alle condizioni specifiche e d’esercizio ivi menzionate.
 completarlo con gruppi di dispositivi destinati all’applicazione da parte di specialisti
 e che possono mettere in pericolo la salute delle persone se non sono utilizzati a
 regola d’arte.
-Art. 1969
+Art. 1970
 
 Ricondizionamento
 
@@ -1056,6 +1089,22 @@ preparare un dispositivo medico usato o nuovo per la sua utilizzazione prevista,
 particolare le attività quali pulizia, disinfezione e sterilizzazione.
 
 3 I dati delle procedure e di convalida della sterilizzazione devono essere registrati.
+
+68
+69
+70
+
+Introdotto dal n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1215).
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
+(RU 2010 1215).
+
+15
+
+812.213
+
+Sostanze terapeutiche
+
 4 Chi ricondiziona dispositivi medici per terzi deve comprovare di aver seguito la
 
 procedura di valutazione della conformità di cui all’allegato 3 per il ricondizionamento e la sterilizzazione di dispositivi medici.
@@ -1090,24 +1139,9 @@ b.
 i dispositivi medici calibrabili con funzioni di misurazione.
 
 4 Per i dispositivi medici con funzioni di misurazione possono essere previsti metodi
+di controllo conformemente all’ordinanza del 17 dicembre 198471 sulle verificazioni.
 
-di controllo conformemente all’ordinanza del 17 dicembre 198470 sulle verificazioni.
-
-69
-70
-
-Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
-(RU 2010 1215).
-[RU 1985 56, 1996 987 art. 20 cpv. 2, 1997 2761 n. II lett. b, 1999 133 n. III 1.
-RU 2006 1453 art. 36].Vedi ora l’O del 15 feb. 2006 sugli strumenti di misurazione
-(RS 941.210).
-
-15
-
-812.213
-Art. 20a71
-
-Sostanze terapeutiche
+Art. 20a72
 
 Modifica
 
@@ -1130,9 +1164,24 @@ sono vietate.
 
 a.
 
+71
+
+72
+
+16
+
 possono essere dispensati soltanto su prescrizione medica;
 
+[RU 1985 56, 1996 987 art. 20 cpv. 2, 1997 2761 n. II lett. b, 1999 133 n. III 1.
+RU 2006 1453 art. 36].Vedi ora l’O del 15 feb. 2006 sugli strumenti di misurazione
+(RS 941.210).
+Introdotto dal n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1215).
+
+Dispositivi medici
+
 b.
+
+812.213
 
 sono immessi in commercio esclusivamente per l’applicazione da parte di
 specialisti.
@@ -1152,10 +1201,6 @@ chiede un attestato concernente la commerciabilità.
 particolari.
 4 Un certificato è revocato se:
 
-71
-
-16
-
 a.
 
 è stato rilasciato sulla base di documenti falsi;
@@ -1170,12 +1215,6 @@ c.
 i dispositivi costituiscono un pericolo per la salute degli utilizzatori, dei
 pazienti o di terzi.
 
-Introdotto dal n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1215).
-
-Dispositivi medici
-
-812.213
-
 Sezione 7: Controlli nel quadro della sorveglianza sul mercato
 Art. 23
 
@@ -1188,7 +1227,7 @@ all’immissione in commercio, la sorveglianza sui dispositivi e l’impiego deg
 soddisfino le prescrizioni della presente ordinanza. Il controllo successivo riguarda
 anche dispositivi medici immessi in commercio negli Stati contraenti da persone con
 sede in Svizzera, nonché le procedure relative all’immissione in commercio e la
-sorveglianza sui dispositivi.72
+sorveglianza sui dispositivi.73
 2 I controlli successivi sono eseguiti in forma di prove per campionatura o in seguito
 
 a eventi gravi.
@@ -1200,6 +1239,16 @@ Organi
 
 parziali di questi controlli è fatta salva la competenza di altri organi federali o istituzioni.
 2 I Cantoni sono competenti per i controlli successivi:
+
+73
+
+Nuovo testo giusta il n. I 5 dell’O del 18 ago. 2004 (RU 2004 4037).
+
+17
+
+812.213
+
+Sostanze terapeutiche
 
 a.
 
@@ -1213,7 +1262,7 @@ trattamento;
 c.
 
 della manutenzione e del ricondizionamento di dispositivi medici presso gli
-specialisti che li applicano, eccetto gli ospedali.73
+specialisti che li applicano, eccetto gli ospedali.74
 
 Art. 25
 
@@ -1240,20 +1289,6 @@ merito alle notificazioni inoltrate secondo l’articolo 6.
 2 In seno all’organo di coordinamento sono rappresentate le autorità che svolgono
 compiti esecutivi nell’ambito dei dispositivi medici. L’Istituto assume la presidenza
 e gestisce la segreteria dell’organo di coordinamento.
-
-72
-73
-
-Nuovo testo giusta il n. I 5 dell’O del 18 ago. 2004 (RU 2004 4037).
-Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
-(RU 2010 1215).
-
-17
-
-812.213
-
-Sostanze terapeutiche
-
 3 Le altre autorità che svolgono compiti esecutivi informano l’Istituto in merito alle
 loro attività legate al controllo successivo dei dispositivi medici.
 
@@ -1275,10 +1310,28 @@ c.
 
 far eseguire esami;
 
-d.74 accedere ai locali commerciali e alle installazioni delle persone tenute a fornire informazioni e visitare gli stessi durante l’orario normale di lavoro;
-e.75 consultare i documenti ed esigere che questi o altre informazioni siano
+d.75 accedere ai locali commerciali e alle installazioni delle persone tenute a fornire informazioni e visitare gli stessi durante l’orario normale di lavoro;
+e.76 consultare i documenti ed esigere che questi o altre informazioni siano
 redatti in una lingua ufficiale o in inglese.
-Art. 26a76
+
+74
+75
+76
+
+18
+
+Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
+(RU 2010 1215).
+Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
+(RU 2010 1215).
+Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
+(RU 2010 1215).
+
+Dispositivi medici
+
+Art. 26a77
+
+812.213
 
 Trattamento di dati personali
 
@@ -1287,8 +1340,16 @@ Trattamento di dati personali
 cui necessitano per adempiere tutti i compiti loro attribuiti dalla presente ordinanza.
 Essi possono trattare anche dati concernenti lo stato di salute rilevati in relazione con
 la sorveglianza del mercato da parte delle autorità (art. 58 e 59 LATer).
-2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199277 sulla protezione dei dati.
+2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199278 sulla protezione dei dati.
 
+Art. 26b79
+
+Obbligo di collaborazione e di informazione
+
+Se necessario, la persona responsabile della prima immissione in commercio di un
+prodotto in Svizzera o in uno Stato contraente e ogni persona che immette successivamente in commercio il prodotto sono tenute a collaborare all’esecuzione. Devono
+in particolare fornire gratuitamente agli organi d’esecuzione tutte le informazioni
+necessarie e consegnare gli attestati e i documenti necessari.
 Art. 27
 
 Misure di carattere amministrativo
@@ -1300,25 +1361,29 @@ risultato della procedura di controllo e gli offre la possibilità di esprimersi
 L’autorità può ordinare misure. Essa accorda un termine appropriato per la loro esecuzione.
 2 Se esiste un sospetto fondato che un dispositivo medico, pur rispettando le prescrizioni della legge, rappresenta un pericolo immediato e grave per la sicurezza e la
 salute del paziente, dell’utilizzatore o di terzi, gli organi d’esecuzione competenti
-per il caso in questione adottano immediatamente misure intese a ritirare il dispositivo dal mercato, proibirne l’immissione in commercio o provvedere al suo sequestro. L’Istituto avvia in seguito le misure necessarie.
+per il caso in questione adottano senza indugio misure intese a ritirare il dispositivo
+dal mercato, proibirne l’immissione in commercio o provvedere al suo sequestro.
+L’Istituto avvia in seguito le misure necessarie secondo l’articolo 66 LATer. Per
+quanto necessario per proteggere la popolazione, le misure sono adottate sotto forma
+di una decisione di portata generale.80
 
-74
-75
-76
 77
+78
+79
+80
 
-18
-
-Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
-(RU 2010 1215).
-Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
-(RU 2010 1215).
 Introdotto dal n. I 5 dell’O del 18 ago. 2004 (RU 2004 4037).
 RS 235.1
+Nuovo testo giusta il n. I 7 dell'O dell'11 giu. 2010 che adegua le ordinanze settoriali
+in materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
+Nuovo testo giusta il n. I 7 dell'O dell'11 giu. 2010 che adegua le ordinanze settoriali
+in materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
 
-Dispositivi medici
+19
 
 812.213
+
+Sostanze terapeutiche
 
 Sezione 8: Disposizioni finali
 Art. 28
@@ -1328,13 +1393,13 @@ Diritto previgente: abrogazione
 Sono abrogati i seguenti atti legislativi:
 a.
 
-l’ordinanza del 24 gennaio 199678 relativa ai dispositivi medici;
+l’ordinanza del 24 gennaio 199681 relativa ai dispositivi medici;
 
 b.
 
-l’ordinanza del 24 febbraio 199379 concernente le diagnosi in vitro.
+l’ordinanza del 24 febbraio 199382 concernente le diagnosi in vitro.
 
-Art. 2980
+Art. 2983
 
 Disposizioni transitorie della modifica del 24 marzo 2010
 
@@ -1351,20 +1416,20 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-78
-79
-80
+81
+82
+83
+
+20
 
 [RU 1996 987 1868, 1998 1496]
 [RU 1993 967, 1996 2348]
 Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1215).
 
-19
-
 812.213
 
-Sostanze terapeutiche
+Dispositivi medici
 
 Allegato 1
 (art. 8 cpv. 1)
@@ -1379,15 +1444,15 @@ tale organo.
 
 MD nnnnn
 
-20
+21
 
 812.213
 
-Dispositivi medici
+Sostanze terapeutiche
 
-Allegato 281
+Allegato 284
 (art. 8 cpv. 1)
-Il seguente contrassegno di conformità è definito nelle direttive 93/42/CEE82 allegato XII, 98/79/CE83 allegato X e 90/385/CEE84 allegato 9. L’immagine ha carattere
+Il seguente contrassegno di conformità è definito nelle direttive 93/42/CEE85 allegato XII, 98/79/CE86 allegato X e 90/385/CEE87 allegato 9. L’immagine ha carattere
 informativo.
 
 Se occorre fare ricorso a un organo incaricato della valutazione della conformità,
@@ -1396,10 +1461,12 @@ tale organo.
 
 nnnn
 
-81
-82
-83
 84
+85
+86
+87
+
+22
 
 Nuovo testo giusta il n. III cpv. 2 dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1215).
@@ -1410,13 +1477,11 @@ n. 596/2009, GU L 188 del 18.7.2009, pag. 14.
 GU L 189 del 20.7.1990, pag. 17; modificata da ultimo dalla direttiva 2007/47/CE,
 GU L 247 del 21.9.2007, pag. 21.
 
-21
-
 812.213
 
-Sostanze terapeutiche
+Dispositivi medici
 
-Allegato 385
+Allegato 388
 (art. 10 cpv. 1)
 
 Le procedure relative alla valutazione della conformità
@@ -1427,16 +1492,16 @@ applicabili si trovano per:
 a.
 
 i dispositivi medici impiantabili attivi, negli allegati 2–5 della direttiva
-90/385/CEE86;
+90/385/CEE89;
 
 b.
 
-i dispositivi medici classici, negli allegati II–X della direttiva 93/42/CEE87;
+i dispositivi medici classici, negli allegati II–X della direttiva 93/42/CEE90;
 
 c.
 
 i dispositivi medico-diagnostici in vitro, negli allegati II–VIII della direttiva
-98/79/CE88.
+98/79/CE91.
 
 2. Occorre fare ricorso a un organo incaricato della valutazione della conformità
 per:
@@ -1462,12 +1527,10 @@ funzione di misurazione.
 
 3. Non occorre fare ricorso a un organo incaricato della valutazione della conformità per:
 
-85
-86
-87
 88
-
-22
+89
+90
+91
 
 a.
 
@@ -1489,11 +1552,12 @@ GU L 247 del 21.9.2007, pag. 21.
 GU L 331 del 7.12.1998, pag. 1; modificata da ultimo dal regolamento (CE)
 n. 596/2009, GU L 188 del 18.7.2009, pag. 14.
 
-Dispositivi medici
-
-2.
+23
 
 812.213
+2.
+
+Sostanze terapeutiche
 
 per i dispositivi in questione non esistono specifiche tecniche comuni;
 
@@ -1552,14 +1616,16 @@ La valutazione della conformità deve essere eseguita, a scelta, conformemente a
 delle seguenti procedure secondo la direttiva 93/42 CEE:
 a.
 
+24
+
 la procedura relativa al sistema completo di garanzia di qualità (dichiarazione di conformità CE secondo l’allegato II di detta direttiva); in tal caso
 non trova applicazione la sezione IV dell’allegato II;
-23
 
-812.213
+Dispositivi medici
+
 b.
 
-Sostanze terapeutiche
+812.213
 
 la procedura di dichiarazione di certificazione CE secondo l’allegato III di
 detta direttiva, unitamente:
@@ -1609,11 +1675,11 @@ medici di tutte le classi destinati all’indagine clinica:
 La valutazione della conformità deve seguire la procedura definita nell’allegato VIII
 della direttiva 93/42/CEE oppure, per i dispositivi medici impiantabili attivi, l’allegato 6 della direttiva 90/385/CEE.
 
-24
-
-Dispositivi medici
+25
 
 812.213
+
+Sostanze terapeutiche
 
 11. Valutazione della conformità per tutti i dispositivi medico-diagnostici in vitro,
 ad eccezione di quelli che figurano nell’allegato II della direttiva 98/79/CE, di quelli
@@ -1662,15 +1728,16 @@ La valutazione della conformità deve essere eseguita, a scelta, conformemente a
 delle seguenti procedure secondo la direttiva 98/79/CE:
 a.
 
+26
+
 la procedura relativa al sistema completo di garanzia di qualità (valutazione
 della conformità CE secondo l’allegato IV di detta direttiva);
 
-25
+Dispositivi medici
 
-812.213
 b.
 
-Sostanze terapeutiche
+812.213
 
 la procedura di dichiarazione di certificazione CE secondo l’allegato V di
 detta direttiva, unitamente alla procedura relativa alla garanzia di qualità della produzione secondo l’allegato VII.
@@ -1697,7 +1764,7 @@ dichiarazione secondo la quale i dispositivi sono conformi ai requisiti fondamen
 L’azienda fabbricante deve disporre di un adeguato sistema di garanzia della qualità
 secondo le norme riconosciute a livello nazionale o internazionale (ad es. Buona
 Prassi in laboratori di microbiologia e sierologia secondo l’ordinanza del 26 giugno
-199689 concernente i laboratori di microbiologia e sierologia, norma europea EN
+199692 concernente i laboratori di microbiologia e sierologia, norma europea EN
 ISO/CEI 17025 2000 [Requisiti generali per la competenza dei laboratori di prova e
 di taratura] oppure EA-04/10: 2002 [Accreditation for Microbiological Laboratories]).
 La documentazione concernente il dispositivo deve dimostrare che esso è conforme
@@ -1722,21 +1789,22 @@ per i dispositivi in questione non esistono specifiche tecniche comuni.
 parte di terzi:
 a.
 
-89
-
-26
+92
 
 per il dispositivo ricondizionato deve essere allestita una dichiarazione con i
 seguenti dati:
 1. identificazione del dispositivo,
 RS 818.123.1
 
-Dispositivi medici
+27
 
+812.213
 2.
 3.
 
-812.213
+28
+
+Sostanze terapeutiche
 
 nome e indirizzo dell’azienda che effettua il ricondizionamento,
 dichiarazione secondo la quale il dispositivo è stato ricondizionato conformemente alle istruzioni della persona responsabile della prima
@@ -1755,16 +1823,14 @@ c.
 la documentazione del ricondizionamento deve dimostrare che il dispositivo
 è stato ricondizionato secondo la lettera a numero 3.
 
-27
-
 812.213
 
-Sostanze terapeutiche
+Dispositivi medici
 
-Allegato 490
+Allegato 493
 
 Corrispondenza terminologica tra le direttive comunitarie
-90/385/CEE91, 93/42/CEE92 e 98/79/CE93 e l’ODmed
+90/385/CEE94, 93/42/CEE95 e 98/79/CE96 e l’ODmed
 Ai fini di una corretta interpretazione degli allegati delle direttive CE cui si fa riferimento nella presente ordinanza si definiscono le seguenti corrispondenze terminologiche tra i diversi testi:
 Termine CE
 
@@ -1775,9 +1841,9 @@ Organismo notificato
 Organo incaricato della valutazione della
 conformità
 
-Direttiva 80/181/CEE94
+Direttiva 80/181/CEE97
 
-Ordinanza del 23 novembre 199495 sulle
+Ordinanza del 23 novembre 199498 sulle
 unità
 
 Dichiarazione CE di conformità
@@ -1816,14 +1882,12 @@ Attestato di certificazione CE
 
 Attestato di omologazione
 
-90
-91
-92
 93
 94
 95
-
-28
+96
+97
+98
 
 Nuovo testo giusta il n. III cpv. 2 dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1215).
@@ -1836,25 +1900,26 @@ GU L 188 del 18.7.2009, pag. 14.
 GU L 39 del 15.02.1980, pag. 4.
 RS 941.202
 
-812.213
-
-Dispositivi medici
-
-Allegato 596
-...
-
-96
-
-Abrogato dal n. III cpv. 3 dell'O del 24 mar. 2010, con effetto dal 1° apr. 2010
-(RU 2010 1215).
-
 29
 
 812.213
 
 Sostanze terapeutiche
 
-Allegato 697
+Allegato 599
+...
+
+99
+
+30
+
+Abrogato dal n. III cpv. 3 dell'O del 24 mar. 2010, con effetto dal 1° apr. 2010
+(RU 2010 1215).
+
+Dispositivi medici
+
+812.213
+Allegato 6100
 (art. 18)
 
 1. Gruppi di dispositivi
@@ -1866,19 +1931,13 @@ dispositivi per iniezione destinati a rimanere nel corpo umano per più di
 
 b.
 
-laser della classe 4 conformemente alla norma EN 60825-1:199498 e modifiche A1:2002 e A2:2001 (laser altamente energetico);
+laser della classe 4 conformemente alla norma EN 60825-1:1994101 e modifiche A1:2002 e A2:2001 (laser altamente energetico);
 
 c.
 
 le sorgenti di luce pulsata non coerente ad alta intensità, come ad es. le lampade flash.
 
 2. Requisiti per la formazione
-
-97
-98
-
-30
-
 a.
 
 i dispositivi a lunga permanenza possono essere utilizzati da infermieri
@@ -1898,7 +1957,16 @@ i pazienti trattati con laser altamente energetico o sorgenti di luce pulsata
 non coerente ad alta intensità devono essere assistiti dal medico prima e
 dopo il trattamento.
 
+100
+
 Introdotto dal n. II cpv. 2 dell’O del 18 ago. 2004 (RU 2004 4037). Aggiornato dal n. III
 cpv. 1 dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1215).
-Questa norma può essere ottenuta presso il Centro svizzero d’informazione sulle regole
-tecniche, Bürglistr. 29, 8400 Winterthur.
+101 Questa norma può essere ottenuta presso switec.
+
+31
+
+812.213
+
+32
+
+Sostanze terapeutiche
