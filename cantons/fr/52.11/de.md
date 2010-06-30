@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.11"
 title: "Reglement über den Zivilschutz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/22433/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/22435/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5116"
 format: "pdf"
 ---
@@ -39,8 +39,11 @@ legt deren Zuständigkeiten fest.
 3 Die Bestimmungen des Beschlusses vom 31. Oktober 1988 über die
 Organisation für den Katastrophenfall (ORKAF) bleiben vorbehalten.
 Art. 2
+
 Sicherheits- und Justizdirektion (Art. 4 ZSG)
+
 1 Die Sicherheits- und Justizdirektion (die Direktion) ist die zuständige
+
 kantonale Behörde im Bereich des Zivilschutzes. Für die Erfüllung ihrer
 1
 
@@ -49,8 +52,8 @@ Zivilschutz – R
 52.11
 
 Aufgaben und für die Wahrnehmung ihrer Kompetenzen gemäss den
-Bestimmungen dieses Reglements verfügt sie über das Amt für Militär und
-Bevölkerungsschutz (das Amt).
+Bestimmungen dieses Reglements verfügt sie über das Amt für
+Bevölkerungsschutz und Militär (das Amt).
 2
 Sie ernennt die Kommandanten der Einsatzkompanien, die
 stellvertretenden Kommandanten sowie die Stabsoffiziere dieser
@@ -76,7 +79,7 @@ interkantonale Vereinbarung geregelt.
 Formationen des Zivilschutzes
 Art. 5
 Lokale Zivilschutzkorps (Art. 6 und 7 ZSG)
-1 Die lokalen Zivilschutzkorps setzen sich je nach Anzahl der zu
+Die lokalen Zivilschutzkorps setzen sich je nach Anzahl der zu
 verwaltenden Schutzräume und Schutzbauten aus 29 bis 59
 Schutzdienstpflichtigen zusammen.
 2 Sie setzen sich aus Pionieren, Chef-Betreuern, Chef-Anlagewarten und
@@ -85,6 +88,7 @@ Verpflegung zuständig sind, zusammen.
 3 Das Amt führt die Liste der lokalen Zivilschutzkorps und der ihnen
 zugeteilten schutzdienstpflichtigen Personen. Es erteilt seine Zustimmung
 zur Ernennung der Kommandanten und der Mitglieder des Kaders.
+1
 
 2
 
@@ -113,7 +117,7 @@ die nicht von der Direktion ernannt werden.
 Anhang zu diesem Reglement geregelt.
 Art. 7
 Grade (Art. 1 FGSV)
-1 Der Chef des kantonalen Zivilschutzes bekleidet den Grad eines
+Der Chef des kantonalen Zivilschutzes bekleidet den Grad eines
 Obersten, sein Stellvertreter den Grad eines Oberstleutnants. Das
 Ausbildungspersonal bekleidet den Grad eines Majors.
 2 Die Kommandanten der Einsatzkompanien bekleiden den Grad eines
@@ -121,13 +125,17 @@ Majors, die Kommandanten des lokalen Zivilschutzkorps den Grad eines
 Hauptmanns.
 3 Die Direktion bestimmt die Bedingungen für die Beförderungen zu den
 Graden des Oberleutnants, Wachtmeisters oder Gefreiten.
+1
+
 3. KAPITEL
 Regionale Zivilschutzkommissionen
 Art. 8
 Einberufung (Art. 9 ZSG)
-1 Die regionalen Zivilschutzkommissionen (Regionalkommissionen)
+Die regionalen Zivilschutzkommissionen (Regionalkommissionen)
 werden mindestens einmal jährlich, und zwar im Herbst, von den
 Kommandanten der Einsatzkompanien schriftlich einberufen.
+
+1
 
 3
 
@@ -141,9 +149,10 @@ Spricht sich kein Mitglied dagegen aus, so können die
 Regionalkommissionen ihre Stellungnahmen zu den Ernennungen der
 Kommandanten und der Kader der Einsatzkompanien auf dem Zirkularweg
 fassen.
+
 Art. 9
 Arbeitsweise (Art. 9 ZSG)
-1 Die Regionalkommissionen ernennen eines ihrer Mitglieder zu ihrem
+Die Regionalkommissionen ernennen eines ihrer Mitglieder zu ihrem
 Vizepräsidenten und legen, unter Vorbehalt der folgenden Bestimmungen,
 die weiteren Regeln zu ihrer internen Organisation und ihrer Arbeitsweise
 fest.
@@ -155,6 +164,8 @@ erforderlich.
 4
 Das Sekretariat der Regionalkommissionen wird von der
 Einsatzkompanie geführt.
+1
+
 Art. 10
 Konsultativorgan (Art. 9 ZSG)
 Die Regionalkommissionen können vom Amt zu jeder Frage, die den
@@ -163,8 +174,11 @@ Zuständigkeitsbereichs Vorschläge formulieren.
 4. KAPITEL
 Schutzdienstpflichtige Personen
 Art. 11
+
 Einteilung (Art. 10 ZSG)
+
 1 Das Amt meldet den Kommandanten der Rekrutierungszentren jährlich
+
 die Anzahl der benötigten Schutzdienstpflichtigen nach Grundfunktionen
 sowie den ungefähren Zeitpunkt und den Ort der Grundausbildung.
 2 Schutzdienstpflichtige Personen, die älter als 30 Jahre sind oder die bis
@@ -217,7 +231,6 @@ sinngemäss.
 Nachholkurs an, der in der Regel im gleichen Jahr besucht werden muss.
 Art. 14
 b) Gesundheitliche Gründe
-1
 Die
 ärztliche
 Beurteilung
@@ -231,6 +244,7 @@ b) den Kursarzt, wenn das Gesuch während des Kurses eingereicht wird.
 2 Kranke Personen, die sich fortbewegen können, müssen sich bei
 Dienstbeginn melden.
 3 Das Amt bestimmt den Vertrauensarzt und die Kursärzte.
+1
 
 5
 
@@ -260,8 +274,11 @@ Kontrolle über die Schutzdienstpflichtigen mit.
 5. KAPITEL
 Ausbildung
 Art. 16
+
 Allgemeines (Art. 13 Abs. 1 ZSG)
+
 1 Das Amt sorgt für die Ausbildung der eingeteilten Personen. Zu diesem
+
 Zweck verfügt es über das notwendige Ausbildungspersonal sowie über
 die Kommandanten der Zivilschutzformationen und über ein kantonales
 Ausbildungszentrum.
@@ -271,8 +288,11 @@ anderen Kantonen erfolgen.
 Weiterbildungskurse für Kader verantwortlich. Die Kommandanten der
 Zivilschutzformationen sind für die Wiederholungskurse zuständig.
 Art. 17
+
 Kursdauer (Art. 13 Abs. 2 ZSG)
+
 1 Die Dauer der Wiederholungskurse und der vorbereitenden Kaderkurse
+
 wird je nach den Bedürfnissen des Ausbildungsprogramms auf 2 bis 5
 Tage festgesetzt.
 2 Die Weiterbildungskurse für Kader und Spezialisten dauern 5 Tage.
@@ -303,8 +323,11 @@ Schutzdienstpflichtige, die zehn Tage vor Beginn des
 Wiederholungskurses noch kein Aufgebot erhalten haben, informieren
 unverzüglich das Amt.
 Art. 19
+
 Kursprogramm und Kursbericht (Art. 13 Abs. 1 ZSG)
+
 1 Die Kommandanten der Zivilschutformationen unterbreiten dem Amt das
+
 detaillierte Programm und das Kursbudget sowie Gesuche für zusätzliches
 Material mindestens sechs Wochen vor Kursbeginn zur Genehmigung.
 2 Sie stellen dem Amt nach Ende des Kurses namentlich Folgendes zu:
@@ -313,12 +336,13 @@ b) die Vorschläge für die Beförderungsdienste;
 c) die Kursbuchhaltung.
 Art. 20
 Kurskosten
-1 Das Amt bezahlt den betreffenden Formationen die Kosten für die
+Das Amt bezahlt den betreffenden Formationen die Kosten für die
 Ausbildungsdienste von 26.20 Franken pro Mann und Tag im Voraus.
 2 Die Entschädigung deckt namentlich den Sold sowie die Kosten für
 Verpflegung, Verbrauchsmaterial und die Benützung von Fahrzeugen.
 3 Nach dem Kurs lässt der verantwortliche Fourier dem Amt eine
 Kostenabrechnung zukommen.
+1
 
 7
 
@@ -348,8 +372,11 @@ Verbreitung von Verhaltensanweisungen werden von den Organen
 ausgeführt, die in der Gesetzgebung über den Bevölkerungsschutz dafür
 vorgesehen sind. Die Zuständigkeit der Bundesorgane bleibt vorbehalten.
 Art. 22
+
 b) Sirenen (Art. 17 AV)
+
 1 Die Gemeinden sind gemäss den Bestimmungen des Bundesrechts und
+
 den Richtlinien des Amtes dazu verpflichtet, Alarmsirenen zu installieren
 und für deren Wartung zu sorgen.
 2 Kommen die Gemeinden ihren Pflichten nicht nach, so kann das Amt die
@@ -369,8 +396,11 @@ Zahl der einzusetzenden Schutzdienstpflichtigen an.
 dem Amt einen Einsatzbericht mit der Teilnehmerliste und der Anzahl der
 geleisteten Diensttage.
 Art. 24
+
 b) Kosten
+
 1 Die Einsatzkosten werden von der Körperschaft übernommen, welche die
+
 Zivilschutzformation aufbietet.
 8
 
@@ -391,9 +421,9 @@ aa) von Gemeinden
 Gemeinden, die den Einsatz lokaler Zivilschutzkorps für praktische
 Arbeiten zu ihren Gunsten beantragen, müssen dies grundsätzlich vor dem
 30. September des Vorjahres der zuständigen Behörde mitteilen.
+
 Art. 26
 bb) von Privatpersonen
-1
 Gesuche von Privatpersonen für praktische Arbeiten müssen
 grundsätzlich vor dem 30. September des Vorjahres schriftlich bei der
 Gemeinde eingereicht werden, in der der Einsatz vorgesehen ist.
@@ -408,6 +438,8 @@ c) dass die Arbeiten nicht in erster Linie gewinnorientiert sind.
 a) ein Programm der Veranstaltung oder der beantragten Arbeiten,
 gegebenenfalls mit den Statuten der Vereinigung;
 b) das Budget der Veranstaltung oder der Arbeiten.
+1
+
 Art. 27
 b) Zuständige Behörden und Stellungnahme
 Die Gemeinden übergeben die Gesuche für praktische Arbeiten den
@@ -431,8 +463,11 @@ Zivilschutz – R
 Amt das Zivilschutzkorps, das mit der Koordination und der Führung
 beauftragt wird.
 Art. 28
+
 c) Kosten
+
 1 Die Kosten der zu Gunsten von Gemeinden geleisteten Arbeiten werden
+
 gemäss den in Artikel 23 Abs. 2 und 4 ZSG festgelegten Grundsätzen
 zwischen dem Staat und allen Gemeinden aufgeteilt.
 2 Die Privatpersonen tragen die Kosten der von ihnen verlangten Arbeiten.
@@ -458,12 +493,11 @@ werden.
 mindestens die Bedürfnisse von 15 Schutzplätzen ab.
 Art. 30
 b) Befreiung von der Baupflicht (Art. 18 ZSV)
-Das Amt ist für die Befreiung von der Pflicht, einen privaten oder
+1 Das Amt ist für die Befreiung von der Pflicht, einen privaten oder
 öffentlichen Schutzraum in den von der Bundesgesetzgebung
 vorgesehenen Fällen zu erstellen, zuständig.
 2 Das begründete Gesuch muss vor der öffentlichen Planauflage
 eingereicht werden.
-1
 
 10
 
@@ -492,7 +526,7 @@ Sie holt die Stellungnahme des Amtes ein.
 bestimmt.
 Art. 33
 b) Einkaufsbeiträge
-1 Der Staatsrat legt jährlich auf Antrag des Amtes die Höhe der
+Der Staatsrat legt jährlich auf Antrag des Amtes die Höhe der
 Einkaufsbeiträge fest.
 2 Wenn ein Eigentümer einen gemeinsamen privaten Schutzraum erstellt,
 erstattet die Gemeinde die betreffenden Einkaufsbeiträge gemäss einer
@@ -502,15 +536,18 @@ fehlende öffentliche Schutzplätze darin zu integrieren, so geht das Amt für
 die Berechnung der Kosten der Schutzplätze gleich vor.
 4 Die Zinsen aus der Anlage der Einkaufsbeiträge dürfen nur für den
 Bedarf des Zivilschutzes verwendet werden.
+1
+
 Art. 34
 Genehmigung und Schlusskontrollen (Art. 15 Abs. 1 ZSG)
-1 Von allen öffentlichen Schutzräumen oder Kommandoeinrichtungen
+Von allen öffentlichen Schutzräumen oder Kommandoeinrichtungen
 muss dem Amt vor der öffentlichen Planauflage ein Vorprojekt zur
 Genehmigung unterbreitet werden. Das Amt bestimmt, welche Unterlagen
 zum Vorprojekt eingereicht werden müssen.
 2 Der Eigentümer oder der Bauherr muss spätestens zwei Jahre nach dem
 Baubeginn die Erstellung eines privaten Schutzraumes, eines gemeinsamen
 privaten oder öffentlichen Schutzraumes oder eines Schutzraumes für
+1
 
 11
 
@@ -531,6 +568,7 @@ Kontrollen mitwirken.
 Bauten zum Baubewilligungsverfahren bleiben vorbehalten.
 Art. 35 Periodische Kontrollen (Art. 15 Abs. 3 ZSG)
 1 Die Gemeinden führen alle fünf Jahre Kontrollen der Betriebsbereitschaft
+
 und des Unterhaltzustandes der privaten Schutzräume, der gemeinsamen
 privaten Schutzräume, der öffentlichen Schutzräume, der Schutzräume für
 Kulturgüter und des Materials, mit dem diese Bauten ausgerüstet sind,
@@ -544,8 +582,11 @@ Aufgaben im Rahmen der Ausbildungsdienste ausführen.
 4 Über die Kontrolle wird für das Amt, die Gemeinde und den Eigentümer
 ein Bericht erstellt.
 Art. 36
+
 Ersatzvornahme (Art. 20 ZSG)
+
 1 Kommt ein Eigentümer seinen Pflichten nicht nach, räumt das Amt dem
+
 Betroffenen eine angemessene Frist zur Erfüllung ein. Wird diese Frist
 nicht eingehalten, ordnet es folgende Massnahmen an:
 a) die rückwirkende Entrichtung eines Ersatzbeitrages für jeden nicht
@@ -582,22 +623,26 @@ diese Aufgabe durch Vertrag einer anderen Instanz übertragen.
 Sanitätsdienstes übertragen werden, bleiben vorbehalten.
 Art. 39
 Periodische Kontrollen (Art. 19 ZSG)
-1 Das Amt ist mit der periodischen Kontrolle der Bauten des
+Das Amt ist mit der periodischen Kontrolle der Bauten des
 Sanitätsdienstes sowie des Materials, mit dem diese Bauten ausgerüstet
 sind, beauftragt. Es kann zu diesem Zweck die Unterstützung der lokalen
 Zivilschutzkorps anfordern.
 2 Es kann von der zuständigen Bundesbehörde mit der Schlusskontrolle der
 neuen Bauten und der erneuerten Anlagen beauftragt werden.
+1
+
 3. Unterhalt von Material und Anlagen der Gemeinden
 Art. 40
 Unterhalt
-1 Unter dem Unterhalt von Material und von Anlagen der Gemeinden
+Unter dem Unterhalt von Material und von Anlagen der Gemeinden
 versteht man die geeigneten Massnahmen zur Erhaltung und zur
 Wiederherstellung des betriebssicheren und einwandfreien Zustands des
 Rettungsmaterials der Gemeinden, des Materials der öffentlichen
 Schutzräume und der Kommandoeinrichtungen und der entsprechenden
 Anlagen.
 2 Der Unterhalt umfasst Wartungsarbeiten, Reparaturen und Kontrollen.
+1
+
 13
 
 Zivilschutz – R
@@ -610,10 +655,14 @@ Wenn Material oder wichtige Einrichtungsbestandteile, insbesondere
 infolge Abnützung oder schlechten Funktionierens, ersetzt werden, muss
 dem Amt ein ausführlicher Bericht zugestellt werden.
 Art. 41
+
 Reparaturen
+
 1 Kleinere Reparaturen werden von den lokalen Zivilschutzkorps oder von
+
 den Einsatzkompanien durchgeführt.
 2 Wenn die Formationen nicht in der Lage sind, diese Reparaturen selbst
+
 auszuführen, lassen sie einen Kostenvoranschlag durch ein spezialisiertes
 Unternehmen erstellen.
 3 Kostenvoranschläge von über 1000 Franken müssen dem Amt
@@ -629,11 +678,13 @@ und das Material der Anlagen ein Inventar. Das Material muss
 zweckmässig gelagert werden.
 Art. 43
 Materialwart
-1 Die Zivilschutzformationen verfügen je über mindestens einen
+Die Zivilschutzformationen verfügen je über mindestens einen
 Materialwart.
 2 Sie stellen dem Amt jährlich im Januar einen Bericht über den Zustand
 des Materials und der Anlagen zu. Die Berichte sind vorher von den
 Kommandanten der betreffenden Formationen zu genehmigen.
+1
+
 Art. 44
 
 Kontrolle des Rettungsmaterials
@@ -643,8 +694,11 @@ Kontrolle des Rettungsmaterials
 
 Materials selbst verantwortlich.
 Art. 45
+
 Andere Benützung
+
 1 Das Material der Bauten und Anlagen darf nur mit der Zustimmung des
+
 Amtes für zivilschutzfremde Zwecke verwendet werden.
 
 14
@@ -687,8 +741,10 @@ Der Kostenanteil zu Lasten einer Gemeinde wird dem Konto dieser
 Gemeinde bei der Finanzverwaltung belastet.
 Art. 48
 Ersatzbeiträge (Art. 27 ZSG)
-1 Der Staatsrat legt jährlich auf Antrag des Amtes die Höhe der
+Der Staatsrat legt jährlich auf Antrag des Amtes die Höhe der
 Ersatzbeiträge fest.
+
+1
 
 15
 
@@ -700,6 +756,7 @@ Zivilschutz – R
 
 von den Einkaufsbeiträgen nach Artikel 33.
 3 Die Zinsen aus der Anlage der Ersatzbeiträge dürfen nur für den Bedarf
+
 des Zivilschutzes verwendet werden.
 Art. 49
 
@@ -712,6 +769,7 @@ geschützten Bauten werden an das Amt überwiesen.
 Strafverfolgung (Art. 30 ZSG)
 Art. 50
 1 Die Ermittlungen im Rahmen eines Strafverfahrens werden vom Amt
+
 durchgeführt. Es hört die beschuldigte Person an, nimmt alle notwendigen
 Untersuchungshandlungen vor und erstellt ein Einvernahmeprotokoll.
 2 Das Amt kann in leichten Fällen Verwarnungen aussprechen. Für diese
@@ -743,13 +801,16 @@ Zivilschutz – R
 
 Art. 52
 b) Freiwillige
-1 Die Personen, die nach bisherigem Recht den Freiwilligenstatus besassen,
-behalten diesen Status beim Inkrafttreten des Gesetzes vom 23. März 2004
-über den Zivilschutz.
+1 Die Personen, die nach bisherigem Recht den Freiwilligenstatus
+besassen, behalten diesen Status beim Inkrafttreten des Gesetzes vom 23.
+März 2004 über den Zivilschutz.
 2 Die Befreiung nach Artikel 11 Abs. 3 bleibt vorbehalten.
 Art. 53
+
 c) Vom Dienst befreite Personen
+
 1 Die Behördenmitglieder und das Personal von Partnerorganisationen, die
+
 nach bisherigem Recht vom Dienst befreit worden sind, gelten ab
 Inkrafttreten des Gesetzes vom 23. März 2004 über den Zivilschutz gemäss
 neuem Recht als befreit oder als vorzeitig entlassen.
@@ -757,7 +818,6 @@ neuem Recht als befreit oder als vorzeitig entlassen.
 wurden, gelten von Amtes wegen nach neuem Recht als befreit.
 Art. 54
 d) Für den Alarm zuständige Organe
-1
 Bis zum Inkrafttreten der massgeblichen Bestimmungen der
 Spezialgesetzgebung zum Bevölkerungsschutz nach Artikel 21 Abs. 3
 gelten die folgenden Bestimmungen.
@@ -775,6 +835,8 @@ Verhaltensanweisungen: die Kantonspolizei
 3 Die Kantonspolizei ist dafür zuständig, die Nationale Alarmzentrale
 (NAZ) zu ersuchen, die Gemeinden im Sinne von Artikel 6 Abs. 1 Bst. a
 AV mit der Alarmauslösung zu beauftragen.
+1
+
 Art. 55
 Aufhebung bisherigen Rechts
 Es werden aufgehoben:
