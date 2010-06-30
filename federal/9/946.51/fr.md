@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725"
 title: "Loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)"
 short: "LETC"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1725_1725_1725-20070101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1725_1725_1725-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les entraves techniques au commerce
 946.51
 
 (LETC)
-du 6 octobre 1995 (Etat le 1er janvier 2007)
+du 6 octobre 1995 (Etat le 1er juillet 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu la compétence de la Confédération en matière de politique extérieure,
@@ -66,27 +66,31 @@ RS 0.632.20 annexe 1A.6
 FF 1995 II 489
 6
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
-1er juin 2002 (RO 2002 883 884; FF 2001 4729).
+1er juin 2002 (RO 2002 883; FF 2001 4729).
 
 1
 
 946.51
-c.
-
-Art. 2
 
 Commerce extérieur
 
+bbis.7les dispositions régissant la mise sur le marché de produits fabriqués
+conformément à des prescriptions techniques étrangères;
+c.
+
 les droits et les devoirs d’ordre général des personnes concernées et les dispositions pénales d’application générale.
+
+Art. 2
+
 Champ d’application
 
 1 La présente loi s’applique à tous les domaines dans lesquels la Confédération
 
 édicte des prescriptions techniques.
-2 Elle s’applique dans la mesure où d’autres lois fédérales, arrêtés fédéraux de portée
+2 Elle est applicable sauf si d’autres lois fédérales ou traités internationaux contien-
 
-générale ou traités internationaux ne contiennent pas de dispositions allant au-delà
-de la présente loi ou y dérogeant.
+nent des dispositions allant au-delà de la présente loi ou y dérogeant. La mise sur le
+marché de produits fabriqués conformément à des prescriptions techniques étrangères est régie par la présente loi. 8
 3 Les art. 3 et 19 s’appliquent dans la mesure où il n’y est pas dérogé par d’autres
 
 dispositions du droit fédéral.
@@ -95,6 +99,9 @@ Art. 3
 Définitions
 
 Au sens de la présente loi, on entend par:
+
+7
+8
 
 2
 
@@ -110,13 +117,22 @@ conformité, des enregistrements ou des homologations;
 
 b.
 
-prescriptions techniques: les règles de droit fixant des exigences dont la réalisation constitue une condition de l’offre, de la mise sur le marché, de la
-mise en service, de l’utilisation ou de l’élimination d’un produit et qui portent notamment sur:
+prescriptions techniques: les règles de droit fixant des exigences dont la réalisation constitue une condition de l’offre, de la mise sur le marché, de la mise en service, de l’utilisation ou de l’élimination d’un produit et qui portent
+notamment sur:
 1. la composition, les caractéristiques, l’emballage, l’étiquetage ou le signe de conformité des produits,
 2. la production, le transport ou l’entreposage des produits,
 3. les essais, l’évaluation de la conformité, l’enregistrement, l’homologation ou la procédure d’obtention du signe de conformité;
 
+Introduite par le ch. I de la LF du 12 juin 2009, en vigueur depuis le 1er juillet 2010
+(RO 2010 2617; FF 2008 6643).
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+
+Entraves techniques
+
 c.
+
+946.51
 
 normes techniques: les règles, les lignes directrices ou les caractéristiques
 sans force obligatoire établies par des organismes de normalisation et qui se
@@ -124,11 +140,13 @@ rapportent notamment à la production, à la composition, aux caractéristiques,
 à l’emballage ou à l’étiquetage d’un produit, aux essais ou à l’évaluation de
 la conformité;
 
-d.
-
-mise sur le marché: le transfert ou la remise d’un produit, à titre onéreux ou
-non;
-
+d.9 mise sur le marché: la remise d’un produit, à titre onéreux ou gratuit, que le
+produit soit neuf, d’occasion, reconditionné ou profondément modifié; sont
+assimilés à une mise sur le marché:
+1. l’usage en propre d’un produit à des fins commerciales ou professionnelles,
+2. l’utilisation d’un produit dans le cadre d’une prestation de services,
+3. la mise à la disposition de tiers d’un produit,
+4. l’offre d’un produit;
 e.
 
 mise en service: la première utilisation d’un produit par l’utilisateur final;
@@ -137,10 +155,6 @@ f.
 
 essai: l’opération qui consiste à déterminer certaines caractéristiques d’un
 produit selon un mode spécifié;
-
-Entraves techniques
-
-946.51
 
 g.
 
@@ -170,6 +184,9 @@ l’Etat, qui démontre la conformité du produit;
 
 m. enregistrement: le dépôt, auprès de l’autorité compétente, de la documentation nécessaire pour l’offre, la mise sur le marché, la mise en service ou
 l’utilisation d’un produit;
+
+9
+
 n.
 
 homologation: l’autorisation d’offrir, de mettre sur le marché, de mettre en
@@ -180,11 +197,22 @@ o.
 accréditation: la reconnaissance formelle de la compétence d’un organisme
 pour procéder à des essais ou à des évaluations de la conformité;
 
-p.
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
 
-contrôle ultérieur: les actes d’autorité des organes de contrôle, visant à ce
-que les produits offerts, mis sur le marché ou mis en service répondent aux
-prescriptions techniques.
+3
+
+946.51
+
+Commerce extérieur
+
+p.10 surveillance du marché: les actes d’autorité des organes d’exécution visant à
+ce que les produits offerts, mis sur le marché ou mis en service soient
+conformes aux prescriptions techniques;
+q.11 information sur le produit: les indications et les marquages prescrits par la
+loi qui se rapportent à un produit, notamment les étiquettes, les inscriptions
+sur les emballages, les notices explicatives, les modes d’emploi, les manuels
+d’utilisation et les fiches de données de sécurité.
 
 Chapitre 2
 
@@ -209,27 +237,34 @@ b.
 
 nécessitent des charges administratives et d’exécution aussi faibles que possible.
 
-3 Des dérogations au principe de l’al. 1 ne sont admissibles que dans la mesure:
+3 Il ne peut être dérogé au principe de l’al. 1 qu’aux conditions suivantes:
 
 a.
 
-où elles sont rendues nécessaires par des intérêts publics prépondérants, et
+des intérêts publics prépondérants l’exigent;
 
 b.
 
-où elles ne constituent ni un moyen de discrimination arbitraire, ni une restriction déguisée aux échanges.
+la dérogation ne constitue ni un moyen de discrimination arbitraire, ni une
+restriction déguisée aux échanges;
+
+c.
+
+le principe de proportionnalité est respecté. 12
 
 4 Constituent des intérêts au sens de l’al. 3, let. a:
+
+10
+11
+12
+
+4
 
 a.
 
 la protection de la morale, de l’ordre et de la sécurité publics;
-3
 
-946.51
 b.
-
-Commerce extérieur
 
 la protection de la vie et de la santé de l’être humain, des animaux et des végétaux;
 
@@ -240,6 +275,17 @@ la protection du milieu naturel;
 d.
 
 la protection de la sécurité au lieu de travail;
+
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+Introduite par le ch. I de la LF du 12 juin 2009, en vigueur depuis le 1er juillet 2010
+(RO 2010 2617; FF 2008 6643).
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+
+Entraves techniques
+
+946.51
 
 e.
 
@@ -253,10 +299,90 @@ g.
 
 la protection de la propriété.
 
+5 Les prescriptions techniques sur les exigences relatives aux produits sont élaborées
+
+selon les principes suivants:
+a.
+
+les prescriptions techniques ne fixent que les exigences essentielles; elles
+précisent en particulier les buts à atteindre;
+
+b.
+
+l’office compétent désigne, en accord avec le Secrétariat d’Etat à l’économie
+(SECO), les normes techniques permettant de mettre en œuvre les exigences
+essentielles; dans la mesure du possible, il désigne des normes internationales harmonisées; les références des normes techniques sont publiées dans la
+Feuille fédérale avec leur titre et leur référence;
+
+c.
+
+un produit fabriqué conformément aux normes désignées est présumé satisfaire aux exigences essentielles. 13
+
+6 L’homologation d’un produit ne peut être rendue obligatoire que si elle est indis-
+
+pensable à la sauvegarde d’intérêts publics prépondérants cités à l’al. 4. 14
+Art. 4a15
+
+Elaboration des prescriptions techniques applicables
+à l’information sur le produit
+
+1 Les prescriptions techniques applicables à l’information sur le produit sont élabo-
+
+rées selon les principes suivants:
+a.
+
+les informations sur le produit doivent être rédigées dans au moins une
+langue officielle de la Suisse; l’utilisation de symboles est autorisée si elle
+permet de garantir une information suffisante;
+
+b.
+
+la rédaction dans plus d’une langue officielle de la Suisse ou tout au moins
+dans la langue ou les langues officielles du lieu où le produit est mis sur le
+marché peut être requise pour les mises en garde et les précautions d’emploi,
+y compris les instructions qui touchent à la sécurité des personnes.
+
+2 L’information sur le produit peut, dans certains cas, être rédigée dans une autre
+
+langue à titre exceptionnel si l’information est suffisante et ne peut pas induire en
+erreur.
+
+13
+14
+15
+
+Introduit par le ch. I de la LF du 12 juin 2009, en vigueur depuis le 1er juillet 2010
+(RO 2010 2617; FF 2008 6643).
+Introduit par le ch. I de la LF du 12 juin 2009, en vigueur depuis le 1er juillet 2010
+(RO 2010 2617; FF 2008 6643).
+Introduit par le ch. I de la LF du 12 juin 2009, en vigueur depuis le 1er juillet 2010
+(RO 2010 2617; FF 2008 6643).
+
+5
+
+946.51
+
+Commerce extérieur
+
+3 La mention du siège ou du domicile d’une personne responsable peut être exigée
+
+pour les produits importés suivants:
+a.
+
+les produits soumis à homologation;
+
+b.
+
+les substances soumises à notification et les substances ou préparations soumises à l’obligation de communiquer en vertu de la législation sur les produits chimiques;
+
+c.
+
+les produits soumis à un impôt à la consommation spécial.
+
 Art. 5
 
-Elaboration des prescriptions techniques quant aux aspects
-procéduraux
+Elaboration des prescriptions techniques applicables aux aspects
+procéduraux de la mise sur le marché des produits16
 
 1 A moins que l’art. 4 n’y déroge impérativement:
 
@@ -274,17 +400,41 @@ générale relever du droit privé.
 
 2 Lorsque pour des produits déterminés, différents essais, évaluations de la conformité, enregistrements ou homologations sont exigés ou que plusieurs autorités sont
 compétentes, la coordination des procédures et des compétences doit être assurée.
+3 Des procédures simplifiées, notamment concernant l’expertise, et des émoluments
 
-Art. 67
+réduits doivent être prévus pour les produits soumis à homologation qui ont déjà été
+homologués à l’étranger en vertu de prescriptions équivalentes.17
+Art. 5a 18
+
+Elaboration des prescriptions techniques applicables
+à l’installation, à la mise en service et à l’utilisation
+
+Les prescriptions techniques applicables à l’installation, à la mise en service, et à
+l’utilisation d’un produit ne doivent pas contenir d’exigences contraires à celles de
+sa mise sur le marché ni requérir d’en modifier la structure.
+
+16
+17
+18
+
+6
+
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+Introduit par le ch. I de la LF du 12 juin 2009, en vigueur depuis le 1er juillet 2010
+(RO 2010 2617; FF 2008 6643).
+Introduit par le ch. I de la LF du 12 juin 2009, en vigueur depuis le 1er juillet 2010
+(RO 2010 2617; FF 2008 6643).
+
+Entraves techniques
+
+Art. 619
+
+946.51
 
 Transmission d’informations et consultation internationales
 
 Sont transmis dans le cadre d’accords internationaux:
-
-7
-
-4
-
 a.
 
 les projets de prescriptions techniques et de prescriptions concernant les services, pour information et consultation;
@@ -292,13 +442,6 @@ les projets de prescriptions techniques et de prescriptions concernant les servi
 b.
 
 les textes des prescriptions visées à la let. a qui ont été adoptés.
-
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
-1er juin 2002 (RO 2002 883 884; FF 2001 4729).
-
-Entraves techniques
-
-946.51
 
 Chapitre 3 Compétences et tâches du Conseil fédéral
 Section 1
@@ -338,6 +481,18 @@ Art. 10
 établit un système suisse d’accréditation des organismes qui procèdent à des essais
 ou à des évaluations de la conformité des produits ou qui exercent des activités
 analogues à l’égard de personnes, de services ou en matière de procédures.
+
+19
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
+1er juin 2002 (RO 2002 883; FF 2001 4729).
+
+7
+
+946.51
+
+Commerce extérieur
+
 2 En particulier:
 
 a.
@@ -353,29 +508,56 @@ c.
 il arrête le statut juridique des organismes accrédités et les effets juridiques
 de leur activité.
 
+3 En prévision de l’élaboration de directives et de recommandations visant à assurer
+
+la coordination de l’exécution dans le domaine de l’accréditation et de l’évaluation
+de la conformité sur le plan international, le Conseil fédéral ou l’autorité par lui
+désignée peut:
+a.
+
+décider que la Suisse participe, par une contribution financière ou autre, aux
+mandats donnés aux organisations internationales d’accréditation et aux
+organisations qui coopèrent avec elles;
+
+b.
+
+charger l’autorité habilitée à octroyer l’accréditation de défendre les intérêts
+suisses au sein des organisations internationales d’accréditation. 20
+
 Section 3
 
 Normalisation
 
 Art. 11
-Si des prescriptions techniques renvoient à des normes techniques ou qu’un tel renvoi est prévu, le Conseil fédéral ou l’autorité qu’il désigne peut, en vue de l’élaboration de ces normes:
-5
-
-946.51
-
-Commerce extérieur
-
-a.
-
-décider que la Suisse participera, par une contribution financière ou autre, à
-des mandats confiés à des organismes internationaux de normalisation;
-
+Si des prescriptions renvoient à des normes techniques ou qu’un tel renvoi est prévu,
+le Conseil fédéral ou l’autorité par lui désignée peut, en prévision de l’élaboration de
+ces normes: 21
+a.22 décider que la Suisse participe, par une contribution financière ou autre, à
+des mandats donnés à des organisations internationales de normalisation ou à
+des organisations prenant part au processus d’élaboration des normes;
 b.
+
+20
+21
+22
+
+8
 
 charger des organismes nationaux de normalisation de défendre les intérêts
 suisses au sein des organes directeurs d’organismes internationaux de normalisation et prévoir une rémunération à ce titre.
 
+Introduit par le ch. I de la LF du 12 juin 2009, en vigueur depuis le 1er juillet 2010
+(RO 2010 2617; FF 2008 6643).
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+
+Entraves techniques
+
 Section 4
+
+946.51
 
 Prescriptions techniques d’un Etat étranger
 
@@ -404,12 +586,9 @@ Art. 14
 
 Conclusion
 
-1 Dans le but d’empêcher la création d’entraves techniques au commerce, de les
+1 Dans le but d’empêcher la création d’entraves techniques au commerce, le Conseil
 
-réduire ou de les éliminer, le Conseil fédéral peut conclure des accords internationaux portant notamment sur:
-
-6
-
+fédéral peut conclure des accords internationaux portant notamment sur: 23
 a.
 
 la reconnaissance des organismes d’essais, d’évaluation de la conformité,
@@ -427,25 +606,32 @@ d.
 
 la reconnaissance des systèmes d’accréditation et des organismes accrédités;
 
-e.
-
-l’octroi de mandats de normalisation à des organismes internationaux de normalisation, dans la mesure où des prescriptions techniques renvoient à des
-normes techniques déterminées ou qu’un tel renvoi est prévu;
-
-Entraves techniques
-
+e.24 l’octroi de mandats à des organisations d’accréditation ou de normalisation
+internationales selon les art. 10, al. 3, let a, et 11, let. a;
 f.
 
-946.51
+23
+24
 
 l’information et la consultation pour ce qui est de l’élaboration, de
 l’adoption, de la modification et de l’application de prescriptions ou de normes techniques.
 
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+
+9
+
+946.51
+
+Commerce extérieur
+
 2 Le Conseil fédéral peut également conclure des accords internationaux portant sur
 
 l’information et la consultation relatives à l’élaboration, l’adoption, la modification
-et l’application de prescriptions ou de normes concernant les services.8
-3 Les al. 1, let. f, et 2 s’appliquent également aux prescriptions des cantons.9
+et l’application de prescriptions ou de normes concernant les services.25
+3 Les al. 1, let. f, et 2 s’appliquent également aux prescriptions des cantons.26
 
 Art. 15
 
@@ -458,7 +644,7 @@ internationaux portant sur les domaines visés à l’art. 14.
 
 la consultation pour ce qui est de l’élaboration, de l’adoption et de la modification de
 prescriptions ou de normes techniques, ainsi que de prescriptions ou de normes
-concernant les services et prévoir une rémunération à ce titre.10
+concernant les services et prévoir une rémunération à ce titre.27
 
 Section 7
 
@@ -469,9 +655,175 @@ Art. 16
 
 d’autres dispositions dans le domaine des prescriptions techniques peuvent percevoir
 des émoluments.
-2 Le Conseil fédéral arrête les dispositions sur les émoluments. Il peut déléguer cette
+2 Le Conseil fédéral arrête les dispositions sur les émoluments. ... 28.
 
-compétence au département pour un type particulier de produits.
+25
+26
+27
+28
+
+10
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
+1er juin 2002 (RO 2002 883; FF 2001 4729).
+Introduit par le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 883; FF 2001 4729).
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
+1er juin 2002 (RO 2002 883; FF 2001 4729).
+Phrase abrogée par le ch. I de la LF du 12 juin 2009, avec effet au 1er juillet 2010
+(RO 2010 2617; FF 2008 6643).
+
+Entraves techniques
+
+946.51
+
+Chapitre 3a 29
+Mise sur le marché de produits fabriqués conformément
+à des prescriptions techniques étrangères
+Section 1
+Dispositions générales
+Art. 16a
+
+Principe
+
+1 Les produits peuvent être mis sur le marché aux conditions suivantes:
+
+a.
+
+ils satisfont aux prescriptions techniques de la Communauté européenne
+(CE) et, lorsque le droit de la CE n’est pas harmonisé ou ne fait l’objet que
+d’une harmonisation incomplète, aux prescriptions techniques d’un Etat
+membre de la CE ou de l’Espace économique européen (EEE);
+
+b.
+
+ils sont légalement sur le marché de l’Etat membre de la CE ou de l’EEE
+visé à la let. a.
+
+2 Sont exceptés:
+
+a.
+
+les produits soumis à homologation;
+
+b.
+
+les substances soumises à notification en vertu de la législation sur les produits chimiques;
+
+c.
+
+les produits qui requièrent une autorisation d’importation préalable;
+
+d.
+
+les produits frappés d’une interdiction d’importer;
+
+e.
+
+les produits pour lesquels le Conseil fédéral arrête une exception conformément à l’art. 4, al. 3 et 4.
+
+3 Si la CE ou un Etat membre de la CE ou de l’EEE entrave la mise sur le marché de
+produits suisses satisfaisant aux prescriptions techniques du pays de destination, le
+Conseil fédéral peut ordonner que l’al. 1 ne s’applique pas aux produits ou à certains
+produits de ce partenaire commercial.
+
+Art. 16b
+
+Mesures d’accompagnement visant à empêcher la discrimination
+des producteurs suisses
+
+Les producteurs suisses qui produisent uniquement pour le marché domestique
+peuvent mettre leurs produits sur le marché conformément aux prescriptions techniques visées à l’art. 16a, al. 1, let. a.
+
+29
+
+Introduit par le ch. I de la LF du 12 juin 2009, en vigueur depuis le 1er juillet 2010
+(RO 2010 2617; FF 2008 6643).
+
+11
+
+946.51
+
+Commerce extérieur
+
+Section 2
+
+Denrées alimentaires
+
+Art. 16c
+
+Régime d’autorisation
+
+La mise sur le marché de denrées alimentaires qui satisfont aux conditions prévues à
+l’art. 16a, al. 1, et qui ne satisfont pas aux prescriptions techniques suisses est soumise à l’autorisation de l’Office fédéral de la santé publique (OFSP).
+Art. 16d
+
+Conditions d’octroi et forme de l’autorisation
+
+1 L’autorisation est octroyée aux conditions suivantes:
+
+a.
+
+le requérant:
+1. prouve que la denrée alimentaire satisfait aux prescriptions techniques
+visées à l’art. 16a, al. 1, let. a,
+2. établit de manière crédible que la denrée alimentaire est légalement sur
+le marché d’un Etat membre de la CE ou de l’EEE;
+
+b.
+
+aucun des intérêts publics prépondérants cités à l’art. 4, al. 4, let. a à e, n’est
+menacé.
+
+2 L’autorisation est octroyée sous la forme d’une décision de portée générale et
+
+s’applique également aux denrées alimentaires similaires.
+3 Le requérant doit désigner une adresse de notification en Suisse.
+4 L’OFSP rend sa décision dans un délai de deux mois à compter du dépôt de la
+
+demande.
+
+Section 3
+
+Information sur le produit
+
+Art. 16e
+1 L’information sur les produits mis sur le marché conformément au présent chapitre
+
+est régie par:
+
+30
+
+12
+
+a.
+
+les prescriptions techniques applicables à leur fabrication;
+
+b.
+
+l’obligation prévue par la loi du 9 octobre 1992 sur les denrées alimentaires30 d’indiquer le pays de production des denrées alimentaires et des matières premières;
+
+c.
+
+l’art. 4a.
+
+RS 817.0
+
+Entraves techniques
+
+946.51
+
+2 En
+
+dérogation à l’art. 4a, al. 1, let. b, les mises en garde et les précautions
+d’emploi, y compris les instructions qui touchent à la sécurité des personnes peuvent
+n’être rédigées que dans la langue ou les langues officielles du lieu où le produit est
+mis sur le marché.
+
+3 L’information sur le produit et sa présentation ne doivent pas donner l’impression
+
+que le produit satisfait aux prescriptions techniques suisses.
 
 Chapitre 4
 Section 1
@@ -486,24 +838,6 @@ Principe
 1 Si une preuve de conformité est exigée, elle doit pouvoir être apportée par la per-
 
 sonne qui offre, met sur le marché ou met en service le produit.
-
-8
-9
-10
-
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
-1er juin 2002 (RO 2002 883 884; FF 2001 4729).
-Introduit par le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 883 884; FF 2001 4729).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
-1er juin 2002 (RO 2002 883 884; FF 2001 4729).
-
-7
-
-946.51
-
-Commerce extérieur
-
 2 Celui qui offre, met sur le marché ou met en service un produit est toutefois dis-
 
 pensé d’établir la conformité, si:
@@ -515,8 +849,14 @@ sans modifications;
 b.
 
 celui qui met un produit fabriqué en série sur le marché établit l’identité de
-la série et est en droit de présumer que des produits de la même série ont déjà été légalement mis sur le marché.
+la série et est en droit de présumer que des produits de la même série ont déjà été légalement mis sur le marché;
 
+c.31 un importateur peut établir de manière crédible que les produits qu’il met sur
+le marché sont identiques à des produits qui se trouvent déjà légalement sur
+le marché suisse et proviennent du même producteur.
+3 La preuve doit être rédigée dans une des langues officielles de la Suisse ou en
+
+anglais. 32
 Art. 18
 
 Preuve de l’essai et de l’évaluation de la conformité
@@ -525,15 +865,29 @@ Preuve de l’essai et de l’évaluation de la conformité
 
 tion de conformité a valeur probante lorsqu’il émane d’un organisme qui est, pour le
 domaine en question:
+
+31
+32
+
 a.
 
 accrédité en Suisse;
 
 b.
 
-reconnu par la Suisse dans le cadre d’un accord international, ou
+reconnu par la Suisse dans le cadre d’un accord international; ou
 
+Introduite par le ch. I de la LF du 12 juin 2009, en vigueur depuis le 1er juillet 2010
+(RO 2010 2617; FF 2008 6643).
+Introduit par le ch. I de la LF du 12 juin 2009, en vigueur depuis le 1er juillet 2010
+(RO 2010 2617; FF 2008 6643).
+
+13
+
+946.51
 c.
+
+Commerce extérieur
 
 habilité ou reconnu à un autre titre par le droit suisse.
 
@@ -549,102 +903,213 @@ b.
 
 que l’organisme étranger dispose de qualifications équivalentes à celles exigées en Suisse.
 
-3 L’Office fédéral des affaires économiques extérieures11 peut, en accord avec
+3 L’Office fédéral des affaires économiques extérieures33 peut, en accord avec
 l’office fédéral compétent, ordonner que les rapports d’essai ou les attestations de
 conformité n’ont pas valeur probante au sens de l’al. 2 lorsque des organismes
 suisses qualifiés, leurs rapports d’essai ou leurs attestations de conformité ne sont
 pas reconnus dans l’Etat de l’organisme étranger. Il prend en compte, dans sa décision, les intérêts économiques suisses, notamment en ce qui concerne le commerce
 extérieur.
 
-11
+Section 234
 
-8
-
-Actuellement «Secrétariat d’Etat à l’économie (SECO)» (art. 5 de l’O du 14 juin 1999
-sur l’organisation du Département fédéral de l’économie – RS 172.216.1)
-(voir RO 2000 187 art. 16).
-
-Entraves techniques
-
-Section 2
-
-Contrôle ultérieur (surveillance du marché)
+Surveillance du marché
 
 Art. 19
 
-Compétences de l’organe de contrôle
+Compétences des organes d’exécution
 
-946.51
+1 Les organes d’exécution chargés par la loi de la surveillance du marché peuvent
 
-1 L’organisme chargé par la loi du contrôle ultérieur peut exiger les preuves et les
+exiger les preuves et les informations nécessaires, prélever ou réclamer des échantillons, faire procéder à des essais et, pendant les heures de travail habituelles, pénétrer
+dans les locaux d’exploitation ou les locaux commerciaux des personnes soumises à
+l’obligation de renseigner, les inspecter et consulter les documents pertinents.
+2 Les organes d’exécution peuvent prendre des mesures provisionnelles si des soup-
 
-informations nécessaires, prélever des échantillons, faire procéder à des essais et,
-pendant les heures de travail habituelles, pénétrer dans les locaux commerciaux de
-personnes soumises à l’obligation de renseigner, et les inspecter.
-2 Il est habilité à prendre les mesures nécessaires:
+çons sérieux donnent à penser qu’un danger grave et immédiat menace un intérêt
+public prépondérant au sens de l’art. 4, al. 4, let. a à e.
+3 Lorsque la protection d’intérêts publics prépondérants au sens de l’art. 4, al. 4,
+
+let. a à e, le requiert, les organes d’exécution sont habilités à prendre les mesures
+appropriées dans les cas suivants:
+
+33
+
+34
+
+14
 
 a.
 
-si les preuves, les informations ou les échantillons exigés ne sont pas fournis
+les preuves, les informations ou les échantillons exigés ne sont pas fournis
 dans un délai convenable;
 
 b.
 
-si un produit ne répond pas aux prescriptions techniques, ou
+un produit ne satisfait pas aux prescriptions techniques.
+
+Actuellement «Secrétariat d’Etat à l’économie (SECO)» (art. 5 de l’O du 14 juin 1999
+sur l’organisation du Département fédéral de l’économie – RS 172.216.1)
+(voir RO 2000 187 art. 16).
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+
+Entraves techniques
+
+946.51
+
+4 Les organes d’exécution peuvent notamment:
+
+a.
+
+interdire qu’un produit continue à être mis sur le marché;
+
+b.
+
+prescrire que les risques liés à un produit fassent l’objet d’une mise en garde
+ou ordonner, et si nécessaire mettre en œuvre, son rappel ou son retrait;
 
 c.
 
-s’il existe des soupçons sérieux qu’un produit répondant aux prescriptions
-techniques applicables constitue un danger grave et immédiat pour un intérêt
-public au sens de l’art. 4, al. 4.
+interdire l’exportation d’un produit dont la mise sur le marché a été interdite
+en vertu de la let. a;
 
-3 Dans les cas graves, l’office fédéral compétent peut interdire toute nouvelle offre,
+d.
 
-mise sur le marché ou mise en service ou ordonner le retrait de produits déjà sur le
-marché ou en service.
+saisir, détruire ou rendre inutilisable un produit qui présente un danger grave
+et immédiat.
+
+5 Les organes d’exécution ne peuvent pas ordonner de mesures qui requièrent a
+
+posteriori de modifier la structure d’un produit légalement mis sur le marché.
+6 Les organes d’exécution informent la population du danger que présente un produit
+
+lorsque le responsable de la mise sur le marché ne prend pas de mesures efficaces en
+temps utile. Ils rendent accessibles à la population les informations dont ils disposent
+concernant les risques liés à ce produit et les mesures prises.
+7 Si la protection d’intérêts publics prépondérants au sens de l’art. 4, al. 4, let. a à e,
+
+l’exige, les mesures prévues à l’al. 4 sont prises sous la forme d’une décision de
+portée générale. Elles sont publiées après leur entrée en force.
+8 La loi fédérale du 20 décembre 1968 sur la procédure administrative35 est appli-
+
+cable.
+Art. 19a
+
+Obligation de collaborer et d’informer
+
+Toute personne responsable de la mise sur le marché d’un produit et, le cas échéant,
+les autres personnes concernées sont tenues de collaborer dans la mesure nécessaire
+à l’exécution de la présente loi. Elles doivent notamment fournir gratuitement toutes
+les informations requises aux organes d’exécution de même que les preuves et les
+documents nécessaires.
 Art. 20
 
-Exécution des contrôles
+Surveillance des produits fabriqués conformément
+à des prescriptions techniques étrangères
 
-1 Les mesures prises par les organismes chargés du contrôle ultérieur doivent tenir
+1 Aux fins de la surveillance d’un produit mis sur le marché selon l’art. 16a, al. 1, la
 
-compte de la nature du danger que comportent les produits concernés, et elles ne
-doivent pas entraver inutilement leur commercialisation ou leur utilisation.
-2 Les mesures prises au sens de l’art. 19, al. 2, let. c, doivent être communiquées à
+personne concernée doit:
 
-l’office fédéral compétent et confirmées par celui-ci dans le mois qui suit, faute de
-quoi elles deviennent caduques. Si l’office fédéral confirme les mesures, il prépare
-immédiatement l’adaptation des prescriptions techniques en question.
+35
 
-Section 3
+a.
 
-Entraide administrative
+apporter la preuve que le produit satisfait aux prescriptions techniques visées
+à l’art. 16a, al. 1, let. a;
 
-Art. 21
+b.
 
-Entraide administrative en Suisse
+établir de manière crédible qu’il est légalement sur le marché de l’Etat membre de la CE ou de l’EEE concerné.
 
-Les organes compétents de la Confédération et des cantons peuvent se transmettre
-les renseignements et les documents nécessaires à l’application de prescriptions
-techniques.
-Art. 22
+RS 172.021
 
-Entraide administrative internationale
-
-1 Tout office fédéral chargé d’appliquer des prescriptions techniques ou d’en sur-
-
-veiller l’application peut demander des renseignements et des documents aux autorités étrangères compétentes à cet égard.
-
-9
+15
 
 946.51
 
 Commerce extérieur
 
-2 Il peut transmettre à des autorités étrangères chargées d’appliquer des prescriptions
-techniques des renseignements et des documents qui ne sont pas d’accès public, s’il
-est établi:
+2 A des fins de surveillance du marché, la personne qui met un produit sur le marché
 
+selon l’art. 16b doit apporter la preuve prévue à l’al. 1, let. a.
+3 L’organe
+
+d’exécution compétent est habilité à prendre les mesures prévues à
+l’art. 19, al. 1 et 2. Il peut exiger que les prescriptions étrangères mentionnées ainsi
+que l’éventuelle déclaration ou attestation de conformité soient présentées dans une
+des langues officielles de la Suisse ou en anglais.
+
+4 Si le contrôle révèle que les preuves requises aux al. 1 ou 2 ne sont pas apportées
+ou que le produit présente un risque pour des intérêts publics prépondérants au sens
+de l’art. 4, al. 4, let. a à e, l’organe de contrôle prend des mesures appropriées
+conformément à l’art. 19.
+5 Lorsqu’un organe d’exécution cantonal a vérifié un produit, il peut demander à
+
+l’organe d’exécution fédéral de rendre une décision de portée générale conformément à l’art. 19, al. 7.
+6 Si le contrôle prévu à l’al. 3 porte sur une denrée alimentaire et que la protection de
+
+la population exige la révocation d’une autorisation octroyée, l’organe d’exécution
+cantonal en fait la demande à l’OFSP.
+Art. 20a
+
+Voies de droit
+
+1 Les voies de droit sont régies par les dispositions générales de la procédure fédé-
+
+rale.
+2 Les décisions des organes d’exécution peuvent faire l’objet d’un recours devant le
+
+Tribunal administratif fédéral.
+3 La Commission de la concurrence peut recourir contre les décisions de portée
+
+générale prévues aux art. 19, al. 7, et 20.
+Art. 20b
+
+Protection des données
+
+1 Les organes d’exécution sont habilités à traiter des données personnelles, y com-
+
+pris les informations concernant les poursuites et les sanctions administratives et
+pénales. Ils sont soumis aux dispositions relatives à la collecte de données personnelles selon l’art. 18 de la loi fédérale du 19 juin 1992 sur la protection des données36.
+2 Les organes d’exécution peuvent conserver ces données sous forme électronique et
+
+les échanger lorsqu’une exécution uniforme de la présente loi l’exige.
+
+36
+
+16
+
+RS 235.1
+
+Entraves techniques
+
+Section 3
+
+Assistance administrative37
+
+Art. 2138
+
+Assistance administrative en Suisse
+
+946.51
+
+Les autorités fédérale et cantonales compétentes se transmettent les renseignements
+et les documents nécessaires à l’exécution de la présente loi ou à l’application de
+prescriptions techniques.
+Art. 22
+
+Assistance administrative internationale39
+
+1 L’autorité
+
+chargée d’appliquer des prescriptions techniques ou d’en surveiller
+l’application peut demander des renseignements et des documents aux autorités et
+institutions étrangères ou internationales compétentes en la matière. 40
+
+2 Elle peut transmettre à des autorités ou institutions étrangères ou internationales
+
+chargées d’appliquer des prescriptions techniques des renseignements et des documents qui ne sont pas d’accès public, s’il est établi: 41
 a.
 
 que l’autorité étrangère requérante est liée par le secret de fonction;
@@ -667,20 +1132,38 @@ danger.
 
 3 Les dispositions sur l’entraide en matière pénale sont réservées.
 
+37
+38
+39
+40
+41
+
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+
+17
+
+946.51
+
+Commerce extérieur
+
 Chapitre 5
 
 Dispositions pénales
 
-Art. 2312
+Art. 2342
 
 Faux
 
 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, pour tromper autrui dans les relations d’affaires:
-
-12
-
-10
-
 a.
 
 contrefait ou falsifie des attestations d’accréditation, d’essais, d’évaluation
@@ -699,25 +1182,23 @@ abuse de la signature ou de la marque d’une telle personne ou d’un tel organ
 
 d.
 
-contrefait ou falsifie le rapport ou l’expertise d’une personne ou d’un organisme devant se prononcer sur des éléments déterminants pour l’offre, la
-mise sur le marché ou la mise en service de produits;
+contrefait ou falsifie le rapport ou l’expertise d’une personne ou d’un organisme devant se prononcer sur des éléments déterminants pour l’offre, la mise sur le marché ou la mise en service de produits;
 
 e.
 
 abuse de la signature ou de la marque d’une telle personne ou d’un tel organisme pour établir une fausse expertise ou un faux rapport.
 
-Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-
-Entraves techniques
-
-Art. 2413
-
-946.51
+Art. 2443
 
 Constatation fausse
 
 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, pour tromper autrui dans les relations d’affaires:
+
+42
+43
+
+18
+
 a.
 
 certifie, en tant qu’organe d’un organisme d’accréditation, un rapport inexact
@@ -735,7 +1216,16 @@ c.
 sur des éléments constituant une condition de l’accréditation, de l’attestation
 de conformité ou de l’homologation.
 
-Art. 2514
+Nouvelle teneur selon l'art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
+en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+Nouvelle teneur selon l'art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
+en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+
+Entraves techniques
+
+Art. 2544
+
+946.51
 
 Obtention frauduleuse d’une constatation fausse
 
@@ -755,43 +1245,45 @@ une attestation inexacte de conformité d’un produit ou, en induisant en erreu
 une personne ou un organisme devant se prononcer sur les éléments conditionnant ces attestations, l’amène à établir une expertise ou un rapport
 inexact.
 
-Art. 2615
+Art. 2645
 
 Utilisation d’attestations fausses ou inexactes
 
 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, pour tromper autrui dans les relations d’affaires:
 a.
 
-13
-14
-15
-
 utilise ou laisse utiliser des attestations d’accréditation, d’essais, de conformité ou d’homologation fausses ou inexactes faites par un tiers;
 
-Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-
-11
-
-946.51
 b.
-
-Commerce extérieur
 
 fait valoir frauduleusement une attestation d’accréditation, d’essais, de
 conformité et d’homologation de toute autre manière que celles prévues à la
 let. a et aux art. 23 à 25.
 
-Art. 27
+Art. 2746
 
 Titres étrangers
 
-Les dispositions des art. 23 à 26 sont aussi applicables aux titres étrangers.
-Art. 2816
+Les art. 23 à 26 et 28 s’appliquent aussi aux titres étrangers.
+
+44
+45
+46
+
+Nouvelle teneur selon l'art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
+en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+Nouvelle teneur selon l'art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
+en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+
+19
+
+946.51
+
+Commerce extérieur
+
+Art. 2847
 
 Etablissement non autorisé de déclarations de conformité, apposition
 et utilisation non autorisées de signes de conformité
@@ -805,15 +1297,62 @@ d’une déclaration de conformité;
 
 b.
 
-appose le signe de conformité sur des produits ne répondant pas aux prescriptions techniques, ou met sur le marché des produits portant un tel signe.
+appose le signe de conformité sur des produits ne répondant pas aux prescriptions techniques, ou met sur le marché des produits portant un tel signe;
 
-Art. 2917
+c.48 établit des déclarations de conformité à des prescriptions techniques étrangères pour un produit non conforme aux prescriptions techniques de l’Etat
+en question.
+Art. 28a 49
+
+Absence de la demande d’autorisation prévue
+à l’art. 16c
+
+Est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire
+quiconque, intentionnellement:
+a.
+
+sans avoir reçu l’autorisation prévue à l’art. 16c met sur le marché suisse des
+denrées alimentaires qui ne satisfont pas aux prescriptions techniques suisses;
+
+b.
+
+ne respecte pas les conditions et charges attachées à l’autorisation prévue à
+l’art. 16c;
+
+c.
+
+obtient frauduleusement une autorisation prévue à l’art. 16c par de fausses
+indications difficiles à vérifier par l’autorité compétente.
+
+Art. 2950
 
 Avantages patrimoniaux acquis de façon illicite
 
 Les avantages patrimoniaux résultant d’actes illicites prévus aux art. 23 à 28 peuvent
-être confisqués conformément aux art. 69 et suivants du code pénal18.
+être confisqués conformément aux art. 69 et suivants du code pénal51.
+
+47
+48
+49
+50
+51
+
+20
+
+Nouvelle teneur selon l'art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
+en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+Introduite par le ch. I de la LF du 12 juin 2009, en vigueur depuis le 1er juillet 2010
+(RO 2010 2617; FF 2008 6643).
+Introduit par le ch. I de la LF du 12 juin 2009, en vigueur depuis le 1er juillet 2010
+(RO 2010 2617; FF 2008 6643).
+Nouvelle teneur selon l'art. 334 du code pénal, dans la teneur de la LF du 13 déc. 2002,
+en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+RS 311.0
+
+Entraves techniques
+
 Art. 30
+
+946.51
 
 Poursuite pénale
 
@@ -823,42 +1362,40 @@ Chapitre 6
 
 Dispositions finales
 
-Art. 31
+Art. 3152
 
 Dispositions d’exécution
 
-Le Conseil fédéral arrête les dispositions d’exécution.
+1 Le Conseil fédéral arrête les dispositions d’exécution.
+2 Les autorités fédérales compétentes tiennent la liste:
 
-16
-17
-18
+a.
 
-12
+des catégories de produits et des produits qui n’ont pas d’accès au marché
+suisse au sens des art. 16a, al. 2, et 20;
 
-Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l'art. 334 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-RS 311.0
+b.
 
-Entraves techniques
+des décisions de portée générale arrêtées selon l’art. 16d, al. 2, et entrées en
+force.
 
 Art. 32
-
-946.51
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 199619
+Date de l’entrée en vigueur: 1er juillet 199653
 
-19
+52
+53
 
-ACF du 17 juin 1996 (RO 1996 1735)
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le
+1er juillet 2010 (RO 2010 2617; FF 2008 6643).
+ACF du 17 juin 1996
 
-13
+21
 
 946.51
 
@@ -867,34 +1404,10 @@ Commerce extérieur
 Annexe
 
 Modification du droit en vigueur
-1. Loi du 23 mars 1962 sur les rapports entre les conseils20
-Art. 43, al. 3, let. f
-...
+...54
 
-2. Loi fédérale du 7 octobre 1983 sur la protection de l’environnement21
-Art. 40
-...
-Art. 41, al. 122
-...
-Art. 47, al. 1
-...
+54
 
-3. Loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les
-objets usuels23
-Art. 3, al. 4
-...
-Art. 20, al. 1
-...
-
-20
-21
 22
-23
 
-14
-
-[RO 1962 811, 1984 768, 1985 452, 1987 600 art. 16 ch. 3, 1989 257, 1990 1642,
-1992 2344, 2000 273. RO 2003 3543 annexe ch. I 3]
-RS 814.01. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
-Cet art. a actuellement une nouvelle teneur.
-RS 817.0. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
+Les modifications peuvent être consultées au RO 1996 1725.
