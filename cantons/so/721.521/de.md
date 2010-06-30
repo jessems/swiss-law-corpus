@@ -3,26 +3,27 @@ jurisdiction: "SO"
 number: "721.521"
 title: "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2004-04-27"
-source: "https://www.lexfind.ch/tolv/80408/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/223447/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16257"
 format: "pdf"
 ---
 
 721.521
 Interkantonale Vereinbarung über das
-öffentliche Beschaffungswesen (IVöB)
-vom 15. März 2001
+öffentliche Beschaffungswesen
+(IVöB 2001)
+Die IVöB 2001 gilt nur noch im Verhältnis zu denjenigen Kantonen, die der
+IVöB 2001, nicht aber der IVöB vom 15. November 20191) beigetreten sind.
+vom 15. März 2001 (Stand 01.07.2010)
 
 Gemäss Beschluss des Interkantonalen Organs (InöB) und mit Zustimmung
 der Mitglieder der Schweizerischen Bau-, Planungs- und Umweltschutzdirektoren-Konferenz (BPUK) vom 15. März 2001
 Erster Abschnitt
 
 1. Allgemeine Bestimmungen
-1
-
 Art. 1.
-Zweck )
+Zweck2)
 1
 Diese Vereinbarung bezweckt die Öffnung des Marktes der öffentlichen
 Beschaffungen der Kantone, Gemeinden und anderer Träger kantonaler
@@ -37,45 +38,38 @@ Recht umsetzen.
 Ihre Ziele sind insbesondere:
 a) Förderung des wirksamen Wettbewerbs unter den Anbieterinnen und
 Anbietern;
-b) Gewährleistung der Gleichbehandlung aller Anbieterinnen und Anbieter sowie einer unparteiischen Vergabe;
-c) Sicherstellung der Transparenz der Vergabeverfahren;
-d) wirtschaftliche Verwendung öffentlicher Mittel.
-2
-
-Art. 2.
-Vorbehalt anderer Vereinbarungen )
-Die beteiligten Kantone behalten sich das Recht vor:
-a) unter sich bilaterale oder multilaterale Vereinbarungen zur Erweiterung des Anwendungsbereiches dieser Vereinbarung zu schliessen oder
-ihre Zusammenarbeit auf anderem Weg weiterzuentwickeln;
-b) Vereinbarungen mit den Grenzregionen und Nachbarstaaten zu schliessen.
+b) Gewährleistung der Gleichbehandlung aller Anbieterinnen und Anbieter sowie einer
+c) unparteiischen Vergabe;
+d) Sicherstellung der Transparenz der Vergabeverfahren;
+e) wirtschaftliche Verwendung öffentlicher Mittel.
 
 ________________
+
+)
+)
+
 1
-
-)
-)
-
 2
 
-Fassung gemäss Beschluss des InöB vom 15. März 2001.
+BGS 721.532.
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
 
 1
 
 721.521
-1
-
+Art. 2.
+Vorbehalt anderer Vereinbarungen1)
+Die beteiligten Kantone behalten sich das Recht vor:
+a) unter sich bilaterale oder multilaterale Vereinbarungen zur Erweiterung des Anwendungsbereiches dieser Vereinbarung zu schliessen oder
+ihre Zusammenarbeit auf anderem Weg weiterzuentwickeln;
+b) Vereinbarungen mit den Grenzregionen und Nachbarstaaten zu
+schliessen.
 Art. 3.
-Durchführung )
+Durchführung2)
 Die zuständigen Behörden jedes Kantons erlassen Ausführungsbestimmungen, die der Vereinbarung entsprechen müssen.
-2
-
-... )
-3
-
+...3)
 Art. 4.
-Interkantonales Organ )
-1
+Interkantonales Organ4)
 Die Mitglieder der an der Vereinbarung beteiligten Kantone in der
 Schweizerischen Bau-, Planungs- und Umweltschutzdirektoren-Konferenz
 bilden das Interkantonale Organ für das öffentliche Beschaffungswesen
@@ -86,8 +80,7 @@ a) Änderung der Vereinbarung unter Vorbehalt der Zustimmung der
 beteiligten Kantone;
 b) Erlass von Vergaberichtlinien;
 c) Anpassung der in den Anhängen aufgeführten Schwellenwerte;
-bis
-c )Entgegennahme und Weiterleitung eines Gesuches um Befreiung von
+cbis) Entgegennahme und Weiterleitung eines Gesuches um Befreiung von
 Auftraggeberinnen und Auftraggebern von der Unterstellung unter
 diese Vereinbarung, sofern andere Unternehmen die Möglichkeit haben, diese Dienstleistungen in demselben geographischen Gebiet unter
 im Wesentlichen gleichen Bedingungen anzubieten (Ausklinkklausel);
@@ -103,45 +96,41 @@ Das Interkantonale Organ trifft seine Entscheide mit Dreiviertelmehrheit
 der Anwesenden, sofern mindestens die Hälfte der beteiligten Kantone
 vertreten ist. Jeder beteiligte Kanton hat eine Stimme, die von einem
 Mitglied der Kantonsregierung wahrgenommen wird.
-4
-Das Interkantonale Organ arbeitet mit den Konferenzen der Vorsteherinnen und Vorsteher der betroffenen kantonalen Direktionen und mit
-dem Bund zusammen.
-4
-
-Art. 5. ... )
-
-________________
 1
 
+________________
+
+)
 )
 )
 
+1
 2
-
 3
 
 )
-)
 
 4
 
 2
 
+Fassung gemäss Beschluss des InöB vom 15. März 2001.
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
 Titel "Zweiter Abschnitt" aufgehoben mit Beschluss des InöB vom 15. März
 2001.
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
-Art. 5 aufgehoben durch Beschluss des InöB vom 15. März 2001.
 
 721.521
+Das Interkantonale Organ arbeitet mit den Konferenzen der Vorsteherinnen und Vorsteher der betroffenen kantonalen Direktionen und mit
+dem Bund zusammen.
+
+4
+
+Art. 5. ...1)
 Dritter Abschnitt
 
 Anwendungsbereich
-bis
-
-1
-
-Art. 5 . Abgrenzung )
+Art. 5bis. Abgrenzung2)
 1
 Es wird zwischen einem Staatsvertragsbereich und einem von Staatsverträgen nicht erfassten Bereich unterschieden.
 2
@@ -149,10 +138,8 @@ Im Staatsvertragsbereich werden die Verpflichtungen aus den internationalen Vert
 3
 Im von Staatsverträgen nicht erfassten Bereich werden innerstaatliche
 Bestimmungen der Kantone harmonisiert.
-2
-
 Art. 6.
-Auftragsarten )
+Auftragsarten3)
 1
 Im Staatsvertragsbereich findet diese Vereinbarung Anwendung auf die
 in den Staatsverträgen definierten Aufträge, insbesondere:
@@ -163,10 +150,8 @@ c) Dienstleistungsaufträge.
 2
 Im von Staatsverträgen nicht erfassten Bereich findet diese Vereinbarung
 Anwendung auf alle Arten von öffentlichen Aufträgen.
-3
-
 Art. 7.
-Schwellenwerte )
+Schwellenwerte4)
 1
 Die Schwellenwerte im Staatsvertragsbereich sind im Anhang 1 aufgeführt.
 1bis
@@ -174,31 +159,22 @@ Die Schwellenwerte im von Staatsverträgen nicht erfassten Bereich sind
 im Anhang 2 aufgeführt.
 1ter
 Die Mehrwertsteuer wird bei der Schätzung des Auftragswertes nicht
-berücksichtigt.
+berücksichtigt
 2
 Werden für die Realisierung eines Bauwerkes mehrere Bauaufträge vergeben, ist im Staatsvertragsbereich der Gesamtwert der Hoch- und Tiefbauarbeiten massgebend. Bauaufträge im Staatsvertragsbereich, die je
 einzeln den Wert von zwei Millionen Franken nicht erreichen und zusammengerechnet 20 Prozent des Wertes des gesamten Bauwerkes nicht überschreiten, müssen mindestens nach den Bestimmungen des von Staatsverträgen nicht erfassten Bereiches vergeben werden (Bagatellklausel).
-4
-
-Art. 8.
-Auftraggeberin und Auftraggeber )
-1
-Im Staatsvertragsbereich unterstehen dieser Vereinbarung:
-a) Kantone, Gemeinden sowie Einrichtungen des öffentlichen Rechts auf
-kantonaler oder kommunaler Ebene, mit Ausnahme ihrer kommerziellen oder industriellen Tätigkeiten;
-b) ...
 ________________
-1
 
 )
 )
 )
 4
 )
+1
 2
 3
 
-Fassung gemäss Beschluss des InöB vom 15. März 2001.
+Art. 5 aufgehoben durch Beschluss des InöB vom 15. März 2001.
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
@@ -206,6 +182,13 @@ Fassung gemäss Beschluss des InöB vom 15. März 2001.
 3
 
 721.521
+Art. 8.
+Auftraggeberin und Auftraggeber1)
+1
+Im Staatsvertragsbereich unterstehen dieser Vereinbarung:
+a) Kantone, Gemeinden sowie Einrichtungen des öffentlichen Rechts auf
+kantonaler oder kommunaler Ebene, mit Ausnahme ihrer kommerziellen oder industriellen Tätigkeiten;
+b) ...
 c) Behörden sowie öffentliche und private Unternehmen, die mit ausschliesslichen oder besonderen Rechten ausgestattet sind, jeweils in
 den Sektoren Wasser-, Energie- und Verkehrsversorgung sowie Telekommunikation. Sie unterstehen dieser Vereinbarung nur für Aufträge, die sie zur Durchführung ihrer in der Schweiz ausgeübten Tätigkeit
 in diesen Bereichen vergeben;
@@ -217,7 +200,8 @@ derer kommerziellen oder industriellen Tätigkeiten;
 b) Objekte und Leistungen, die zu mehr als 50% der Gesamtkosten mit
 öffentlichen Geldern subventioniert werden.
 3
-Vergaben, an denen mehrere Auftraggeberinnen und Auftraggeber gemäss Absatz 1 und 2 beteiligt sind, unterstehen dem Recht am Sitz der
+Vergaben, an denen mehrere Auftraggeberinnen und Auftraggeber
+gemäss Absatz 1 und 2 beteiligt sind, unterstehen dem Recht am Sitz der
 Hauptauftraggeberin oder des Hauptauftraggebers. Vergaben durch eine
 gemeinsame Trägerschaft unterstehen dem Recht am Sitz der Trägerschaft. Hat diese keinen Sitz, gilt das Recht am Ort des Schwergewichts der
 Tätigkeit oder der Arbeitsausführung. Abweichende Vereinbarungen
@@ -225,42 +209,41 @@ bleiben vorbehalten.
 4
 Vergaben einer Auftraggeberin oder eines Auftraggebers gemäss Absatz
 1 und 2, deren Ausführung nicht im Rechtsgebiet ihres Sitzes erfolgt, unterstehen dem Recht am Ort des Sitzes der Auftraggeberin oder des Auftraggebers oder am Ort des Schwergewichts der Tätigkeit.
-1
-
 Art. 9.
-Anbieterin und Anbieter; Gegenrecht )
+Anbieterin und Anbieter; Gegenrecht2)
 Diese Vereinbarung ist anwendbar auf Angebote von Anbieterinnen und
 Anbietern, die ihren Sitz oder Wohnsitz haben:
 a) in einem beteiligten Kanton;
 b) in einem Staat, der durch einen Staatsvertrag zum öffentlichen Beschaffungswesen verpflichtet ist.
 c) ...
-2
-
 Art. 10.
-Ausnahmen )
+Ausnahmen3)
 1 Die Vereinbarung findet keine Anwendung auf:
 a) Aufträge an Behinderteninstitutionen, Wohltätigkeitseinrichtungen
 und Strafanstalten;
 b) Aufträge, die im Rahmen von Agrar- und Ernährungshilfsprogrammen
 erteilt werden;
-c) Aufträge, die aufgrund eines Staatsvertrages über ein gemeinsam zu
-verwirklichendes und zu tragendes Objekt vergeben werden;
-d) Aufträge, die aufgrund eines besonderen Verfahrens einer internationalen Organisation vergeben werden;
-e) Aufträge für die Beschaffung von Waffen, Munition oder Kriegsmaterial und für die Erstellung von Bauten der Kampf- und Führungsinfrastruktur von Gesamtverteidigung und Armee.
 ________________
+
+)
+)
+)
+
 1
-
-)
-)
-
 2
+3
 
 4
 
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
+Fassung gemäss Beschluss des InöB vom 15. März 2001.
 
 721.521
+c) Aufträge, die aufgrund eines Staatsvertrages über ein gemeinsam zu
+verwirklichendes und zu tragendes Objekt vergeben werden;
+d) Aufträge, die aufgrund eines besonderen Verfahrens einer internationalen Organisation vergeben werden;
+e) Aufträge für die Beschaffung von Waffen, Munition oder Kriegsmaterial und für die Erstellung von Bauten der Kampf- und Führungsinfrastruktur von Gesamtverteidigung und Armee.
 2
 Die Auftraggeberin und der Auftraggeber brauchen einen Auftrag nicht
 nach den Bestimmungen dieser Vereinbarung zu vergeben, wenn:
@@ -269,7 +252,6 @@ b) der Schutz von Gesundheit und Leben von Mensch, Tier und Pflanzen
 dies erfordert; oder
 c) dadurch bestehende Schutzrechte des geistigen Eigentums verletzt
 würden.
-
 Vierter Abschnitt
 
 Verfahren
@@ -284,10 +266,8 @@ d) Beachtung der Ausstandsregeln;
 e) Beachtung der Arbeitsschutzbestimmungen und der Arbeitsbedingungen für Arbeitnehmerinnen und Arbeitnehmer;
 f) Gleichbehandlung von Frau und Mann;
 g) Vertraulichkeit von Informationen.
-1
-
 Art. 12.
-Verfahrensarten )
+Verfahrensarten1)
 1
 Es werden folgenden Verfahrensarten unterschieden:
 a) das offene Verfahren, bei dem die Auftraggeberin oder der Auftraggeber den geplanten Auftrag öffentlich ausschreibt und alle Anbieterinnen und Anbieter ein Angebot einreichen können;
@@ -295,22 +275,27 @@ b) das selektive Verfahren, bei dem die Auftraggeberin oder der Auftraggeber den
 Alle Anbieterinnen und Anbieter können einen Antrag auf Teilnahme
 einreichen. Die Auftraggeberin oder der Auftraggeber bestimmt aufgrund von Eignungskriterien die Anbieterinnen und Anbieter, die ein
 Angebot einreichen dürfen. Die Auftraggeberin oder der Auftraggeber
-kann in der Ausschreibung die Zahl der zur Angebotsabgabe eingeladenen Anbieterinnen und Anbieter beschränken, wenn sonst die Auftragsvergabe nicht effizient abgewickelt werden kann. Dabei muss ein
-wirksamer Wettbewerb gewährleistet sein;
-bis
-b )das Einladungsverfahren, bei dem die Auftraggeberin oder der Auftraggeber bestimmt, welche Anbieterinnen oder Anbieter ohne Ausschreibung direkt zur Angebotsabgabe eingeladen werden. Die Auftraggeberin oder der Auftraggeber muss wenn möglich mindestens
-drei Angebote einholen;
-________________
-1
+kann in der Ausschreibung die Zahl der zur Angebotsabgabe eingeladenen Anbieterinnen und Anbieter beschränken, wenn sonst die Auf________________
 
 )
+
+1
 
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
 
 5
 
 721.521
-c) das freihändige Verfahren, bei dem die Auftraggeberin oder der Auftraggeber einen Auftrag ohne Ausschreibung direkt vergibt.
+tragsvergabe nicht effizient abgewickelt werden kann. Dabei muss ein
+wirksamer Wettbewerb gewährleistet sein;
+bbis)
+das Einladungsverfahren, bei dem die Auftraggeberin oder der
+Auftraggeber bestimmt, welche Anbieterinnen oder Anbieter ohne
+Ausschreibung direkt zur Angebotsabgabe eingeladen werden. Die
+Auftraggeberin oder der Auftraggeber muss wenn möglich mindestens
+drei Angebote einholen;
+c) das freihändige Verfahren, bei dem die Auftraggeberin oder der
+Auftraggeber einen Auftrag ohne Ausschreibung direkt vergibt.
 2
 
 ...
@@ -321,11 +306,7 @@ Einzelfall. Die Auftraggeberin oder der Auftraggeber kann dabei ganz
 oder teilweise auf einschlägige Bestimmungen von Fachverbänden verweisen, soweit solche Bestimmungen nicht gegen die Grundsätze dieser Vereinbarung verstossen.
 3
 
-bis
-
-1
-
-Art. 12 . Wahl der Verfahren )
+Art. 12bis. Wahl der Verfahren1)
 1
 Aufträge im Staatsvertragsbereich können wahlweise im offenen oder
 selektiven Verfahren vergeben werden. In besonderen Fällen gemäss den
@@ -337,10 +318,8 @@ den Schwellenwerten im Anhang 2 überdies im Einladungs- oder im freihändigen V
 3
 Die Kantone können im von Staatsverträgen nicht erfassten Bereich für
 die Verfahren tiefere Schwellenwerte ansetzen. Daraus dürfen keine Gegenrechtsvorbehalte abgeleitet werden.
-2
-
 Art. 13.
-Kantonale Ausführungsbestimmungen )
+Kantonale Ausführungsbestimmungen2)
 Die Ausführungsbestimmungen gewährleisten:
 a) die notwendigen Veröffentlichungen sowie die Publikation der
 Schwellenwerte;
@@ -354,15 +333,12 @@ und Anbieter, die in ständigen Listen der beteiligten Kantone eingetragen sind;
 f) die geeigneten Zuschlagskriterien, die den Zuschlag an das wirtschaftlich günstigste Angebot gewährleisten;
 g) den Zuschlag durch Verfügung;
 h) die Mitteilung und kurze Begründung des Zuschlages;
-i) die Beschränkung von Abbruch und Wiederholung des Vergabeverfahrens auf wichtige Gründe;
-j) die Archivierung.
-
 ________________
+
+)
+)
+
 1
-
-)
-)
-
 2
 
 6
@@ -371,10 +347,14 @@ Fassung gemäss Beschluss des InöB vom 15. März 2001.
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
 
 721.521
-1
+i)
+j)
+
+die Beschränkung von Abbruch und Wiederholung des Vergabeverfahrens auf wichtige Gründe;
+die Archivierung.
 
 Art. 14.
-Vertragsschluss )
+Vertragsschluss1)
 1
 Der Vertrag mit der Anbieterin oder dem Anbieter darf nach dem Zuschlag nach Ablauf der Beschwerdefrist abgeschlossen werden, es sei
 denn, die Beschwerdeinstanz habe der Beschwerde aufschiebende Wirkung erteilt.
@@ -385,10 +365,8 @@ Vertragsschluss umgehend der Beschwerdeinstanz mit.
 Fünfter Abschnitt
 
 Rechtsschutz
-2
-
 Art. 15.
-Beschwerderecht und Frist )
+Beschwerderecht und Frist2)
 1
 Gegen Verfügungen der Auftraggeberin oder des Auftraggebers ist die
 Beschwerde an eine unabhängige kantonale Instanz zulässig. Diese entscheidet endgültig.
@@ -411,7 +389,6 @@ Beschwerden, welche die Anwendung dieser Vereinbarung betreffen,
 zuständig.
 Art. 16.
 Beschwerdegründe
-1
 Mit der Beschwerde können gerügt werden:
 a) Rechtsverletzungen, einschliesslich Überschreitung oder Missbrauch
 des Ermessens;
@@ -419,16 +396,14 @@ b) unrichtige oder unvollständige Feststellung des rechtserheblichen
 Sachverhaltes.
 2
 Unangemessenheit kann nicht geltend gemacht werden.
-3
-Fehlen kantonale Ausführungsbestimmungen, können die Bestimmungen
-dieser Vereinbarung direkt geltend gemacht werden.
-
-________________
 1
 
+________________
+
 )
 )
 
+1
 2
 
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
@@ -437,6 +412,10 @@ Fassung gemäss Beschluss des InöB vom 15. März 2001.
 7
 
 721.521
+3
+Fehlen kantonale Ausführungsbestimmungen, können die Bestimmungen
+dieser Vereinbarung direkt geltend gemacht werden.
+
 Art. 17.
 Aufschiebende Wirkung
 1
@@ -455,13 +434,14 @@ den Schaden zu ersetzen, der aus der aufschiebenden Wirkung entstanden
 ist, wenn sie absichtlich oder grob fahrlässig gehandelt haben.
 Art. 18.
 Entscheid
-1
 Ist der Vertrag noch nicht abgeschlossen, kann die Beschwerdeinstanz die
 Aufhebung der Verfügung beschliessen und in der Sache selbst entscheiden oder sie an die Auftraggeberin oder den Auftraggeber mit oder ohne
 verbindliche Anordnungen zurückweisen.
 2
 Ist der Vertrag bereits abgeschlossen und erweist sich die Beschwerde als
 begründet, stellt die Beschwerdeinstanz fest, dass die Verfügung rechtswidrig ist.
+1
+
 Sechster Abschnitt
 
 Überwachung
@@ -487,60 +467,66 @@ Jeder Kanton kann der Vereinbarung beitreten, indem er seine Beitrittserklärung
 2
 Der Austritt kann auf das Ende eines Kalenderjahres erfolgen. Er ist sechs
 Monate im voraus dem Interkantonalen Organ anzuzeigen, das den Austritt dem Bund mitteilt.
-1
-
 Art. 21.
-Inkrafttreten )
-1
+Inkrafttreten1)
 Die Vereinbarung tritt, sobald ihr zwei Kantone beigetreten sind, durch
 Veröffentlichung in der amtlichen Sammlung der Bundesgesetze und für
 weitere Mitglieder mit der Veröffentlichung ihres Beitrittes im gleichen
 Organ in Kraft.
 2
-Gleiches gilt für Ergänzungen und Änderungen der Vereinbarung.
+Gleiches gilt für Ergänzungen und Änderungen der Vereinbarung.2)
 3
 Im Verhältnis zu den Kantonen, welche die vorliegend geänderten Bestimmungen vom 15. März 2001 nicht übernommen haben, gilt weiterhin
 die unveränderte Vereinbarung vom 25. November 1994.
+1
+
 Art. 22.
 Übergangsrecht
-1
 Die Vereinbarung gilt für die Vergabe von Aufträgen, die nach dem Inkrafttreten der Vereinbarung ausgeschrieben oder vergeben wurden.
 2
 Im Fall eines Austrittes gilt die Vereinbarung für die Vergabe von Aufträgen, die vor dem Ende des Kalenderjahres, auf das der Austritt wirksam
 wird, ausgeschrieben werden.
+1
 
-2
-
-Anhänge: )
+Anhänge:3)
 1. Schwellenwerte im Staatsvertragsbereich
 2. Schwellenwerte und Verfahren im von Staatsverträgen nicht erfassten
 Bereich
 
 ________________
+
+)
+)
+
 1
-
-)
-)
-
 2
 
+)
+
+3
+
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
-Fassung gemäss Beschluss des InöB vom 15. März 2001.
+Inkrafttreten der Änderungen vom:
+- März 2010 am 1. Juli 2010.
+Fassung gemäss Zirkulationsbeschluss des InöB vom März 2010 (Mit Schreiben
+vom 15. Juni 2010 wurde die Anpassung der Schwellenwerte per 1. Juli 2010
+mitgeteilt).
 
 9
 
 721.521
 Anhang 1
 Schwellenwerte im Staatsvertragsbereich
-a) Government Procurement Agreement GPA (WTO-Übereinkommen über
+a)
+
+Government Procurement Agreement GPA (WTO-Übereinkommen über
 das öffentliche Beschaffungswesen)
 Auftraggeberin
 
 Auftragswert CHF
+(Auftragswert SZR)
 
 Auftraggeber
-
-(Auftragswert SZR)
 Bauarbeiten
 
 Lieferungen
@@ -550,33 +536,35 @@ Kantone
 Behörden und öffentliche Unternehmen in den Sektoren Wasser,
 Energie, Verkehr und Telekommunikation
 
+b)
+
 Dienstleistungen
 
-9'575’000
+8'700’000
 
-383’000
+350’000
 
-383’000
-
-(5'000’000)
-
-(200’000)
-
-(200’000)
-
-9'575’000
-
-766’000
-
-766’000
+350’000
 
 (5'000’000)
 
-(400’000)
+(200'000)
 
-(400’000)
+(200'000)
 
-b) Gemäss Bilateralem Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft sind auch folgende
+8'700’000
+
+700’000
+
+700’000
+
+(5'000’000)
+
+(400'000)
+
+(400'000)
+
+Gemäss Bilateralem Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft sind auch folgende
 Auftraggeberinnen und Auftraggeber dem Staatsvertragsbereich unterstellt:
 Auftraggeberin
 
@@ -594,39 +582,39 @@ Gemeinden/Bezirke
 
 Dienstleistungen
 
-9'575’000
+8'700’000
 
-383’000
+350’000
 
-383’000
+350’000
 
 (6'000’000)
 
-(240’000)
+(240'000)
 
-(240’000)
+(240'000)
 
 Private Unternehmen mit ausschliesslichen oder besonderen
 Rechten in den Sektoren Wasser,
-Energie und Verkehr (inkl. Drahtseilbahnen und Skiliftanlagen)
+Energie und Verkehr
 
-9'575’000
+8'700’000
 
-766’000
+700’000
 
-766’000
+700’000
 
 (6'000’000)
 
-(480’000)
+(480'000)
 
-(480’000)
+(480'000)
 
 Öffentliche sowie aufgrund eines
 besonderen oder ausschliesslichen
 Rechts tätige private Unternehmen
 im Bereich des Schienenverkehrs
-und im Bereich der Gas- und Wärmeversorgung
+und der Gas- und Wärmeversorgung
 
 8'000’000
 
@@ -634,16 +622,16 @@ und im Bereich der Gas- und Wärmeversorgung
 
 640’000
 
-(5’000’000)
+(5'000'000)
 
-(400’000)
+(400'000)
 
-(400’000)
+(400'000)
 
 Öffentliche sowie aufgrund eines
 besonderen oder ausschliesslichen
 Rechts tätige private Unternehmen
-im Bereich der Telekommunikation
+im Bereich der Telekommunikation1)
 
 8'000’000
 
@@ -651,22 +639,31 @@ im Bereich der Telekommunikation
 
 960’000
 
-(5’000’000)
+(5'000'000)
 
-(600’000)
+(600'000)
 
-(600’000)
+(600'000)
+
+________________
+
+)
+
+1
 
 10
+
+Dieser Bereich ist ausgeklinkt (VO des UVEK über die Nichtunterstellung unter
+das öffentliche Beschaffungsrecht, insbesondere Anhang - SR 172.056.111).
 
 721.521
 Anhang 2
 Schwellenwerte und Verfahren im von Staatsverträgen nicht erfassten Bereich
-Verfahren-
+Verfahrens
 
 Lieferungen
 
-sarten
+arten
 
 (Auftragswert CHF)
 
