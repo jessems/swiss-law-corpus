@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "900.64"
 title: "Ausführungsreglement zum kantonalen Plan zur Stützung der Wirtschaft und zur Krisenbewältigung im Kanton Freiburg (berufliche Eingliederung von Jugendlichen nach der Ausbildung)"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/30645/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/30648/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6357"
 format: "pdf"
 ---
@@ -25,8 +25,11 @@ Sur la proposition de la Direction de l’économie et de l’emploi,
 
 Arrête :
 Art. 1
+
 Entreprises bénéficiaires
+
 1 Les entreprises visées par le décret doivent avoir leur siège principal ou
+
 une succursale dans le canton.
 2 Les allocations sont versées pour les nouveaux emplois créés dans le
 canton uniquement.
@@ -34,33 +37,35 @@ canton uniquement.
 déposer une ou plusieurs demandes d’allocation au sens du présent
 règlement.
 Art. 2
+
 Nouvel employé
-La personne occupant le nouvel emploi créé par l’entreprise requérante
-doit remplir les conditions cumulatives suivantes :
+
+La personne occupant le nouvel emploi créé par l’entreprise requérante doit
+remplir les conditions cumulatives suivantes :
 a) avoir achevé sa formation professionnelle ou ses études par l’obtention
 d’un titre ou d’un certificat depuis moins de douze mois ;
 b) être âgée de 30 ans révolus au plus, au moment du dépôt de la requête.
+Art. 3
+
+Contrat de travail
+
+Le contrat de travail passé entre l’entreprise et le nouvel employé doit être
+conforme à la convention collective de travail, au contrat-type de travail ou
+aux règles usuelles dans la branche considérée.
 
 1
 
 Insertion professionnelle des jeunes ayant terminé leur formation – R
 
-900.64
-
-Art. 3
-Contrat de travail
-Le contrat de travail passé entre l’entreprise et le nouvel employé doit être
-conforme à la convention collective de travail, au contrat-type de travail ou
-aux règles usuelles dans la branche considérée.
 Art. 4
 
-Calcul des allocations
+900.64
 
-1 Les allocations sont calculées sur la base du salaire brut mensuel convenu
+Montant des allocations
 
-dans le contrat de travail.
-2 Elles s’élèvent à un maximum de 1000 francs par mois et par contrat.
-
+Les allocations s’élèvent à 1000 francs par mois et par contrat. Ce montant
+est réduit proportionnellement au taux d’occupation en cas d’emploi à
+temps partiel.
 Art. 5
 
 Procédure
@@ -77,46 +82,56 @@ Caisse publique de chômage du canton de Fribourg (ci-après : la Caisse
 publique), en vue du versement.
 
 Art. 6
+
 Obligation de renseigner
+
 Les entreprises requérantes et les autorités administratives de l’Etat
 fournissent tous les renseignements et documents que les autorités
 d’exécution requièrent auprès d’elles, dans le cadre de l’application du
 présent règlement.
 Art. 7
+
 Versement
+
 Le versement des allocations intervient à raison de 50 % au début de la
 mesure et de 50 % à la fin de la période de six mois prévue par le décret,
 après vérification des fiches de salaires.
 Art. 8
+
 Contrôle
+
 Le Service rend compte des versements effectués et de l’adéquation de la
 mesure à la Direction de l’économie et de l’emploi (ci-après : la Direction)
 lorsque les versements des allocations cantonales d’initiation sont tous
 effectués.
+Art. 9
+
+Financement de la mesure et remboursement des frais
+
+1 Le Fonds cantonal de l’emploi finance le versement des allocations et la
+
+couverture des frais résultant de la mise en place et de la gestion de la
+mesure, jusqu’à concurrence de 1 800 000 francs.
+2 Les frais administratifs et de personnel du Service et de la Caisse publique
+sont remboursés au maximum jusqu’à concurrence de 12 % de la somme
+fixée dans le décret.
 
 2
 
 Insertion professionnelle des jeunes ayant terminé leur formation – R
 
+Art. 10
+
 900.64
 
-Art. 9
-Financement de la mesure et remboursement des frais
-1 Le Fonds cantonal de l’emploi finance le versement des allocations et la
-couverture des frais résultant de la mise en place et de la gestion de la
-mesure, jusqu’à concurrence de 800 000 francs, soit le montant fixé dans
-le décret.
-2 Les frais administratifs et de personnel du Service et de la Caisse
-publique sont remboursés au maximum jusqu’à concurrence de 12 % de la
-somme fixée dans le décret.
-Art. 10
 Contrôle des engagements
+
+1
+
 Le Service et la Caisse publique assurent un contrôle permanent des
 engagements financiers pris.
 2 Ils rapportent périodiquement ces engagements ainsi que les paiements
 effectués à la Direction et à l’Administration des finances.
-1
-
 Art. 11
 
 Suspension du droit et restitution
