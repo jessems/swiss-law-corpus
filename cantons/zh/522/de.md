@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "522"
 title: "Zivilschutzgesetz"
 lang: "de"
-version: "2007-08-01"
-source: "https://zh.odat.ch/cc/522-058.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/522-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22261"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -105,7 +105,7 @@ Die Gemeinde bildet eine Zivilschutzorganisation und regelt deren Einsatz.
 
 - a. bei Katastrophen und in Notlagen,
 - b. für Instandstellungsarbeiten,
-- c. für Einsätze zu Gunsten der Gemeinschaft.
+- c. für Einsätze zugunsten der Gemeinschaft.
 
 ###### § 11 Zuteilung der Schutzdienstpflichtigen
 
@@ -207,17 +207,17 @@ Der Kanton legt Art und Umfang der Mindestausrüstung der Zivilschutzorganisatio
 
 <sup>2</sup> Der Kanton kann sich an den von den Gemeinden zu tragenden Kosten beteiligen.
 
-<sup>3</sup> Kanton und Gemeinden können für Instandstellungsarbeiten und Einsätze zu Gunsten der Gemeinschaft die Kosten dem Veranstalter bzw. dem Nutzniesser ganz oder teilweise auferlegen.
+<sup>3</sup> Kanton und Gemeinden können für Instandstellungsarbeiten und Einsätze zugunsten der Gemeinschaft die Kosten dem Veranstalter bzw. dem Nutzniesser ganz oder teilweise auferlegen.
 
 ###### § 22 Gebühren
 
 Der Kanton kann für Dienstleistungen und Kontrollen im Bereich des baulichen Zivilschutzes Gebühren erheben.
 
-# G. Schadenersatzansprüche und Strafverfolgung
+# G. Schadenersatz- und Rückgriffsansprüche; Strafverfolgung[^4]
 
-###### § 23 Schadenersatzansprüche
+###### § 23[^4] Schadenersatz und Rückgriff
 
-Der Regierungsrat behandelt Schadenersatzansprüche im Sinne von Art. 60 ff. und Art. 66 f. BZG[^3].
+Der Regierungsrat behandelt Schadenersatzansprüche und Rückgriffsforderungen im Sinne von Art. 67 Abs. 1 BZG[^3].
 
 ###### § 24 Strafverfolgung
 
@@ -236,3 +236,4 @@ Das Gesetz über den Zivilschutz vom 16. März 1986 wird aufgehoben.
 [^1]: OS 62, 219. Inkrafttreten: 1. August 2007.
 [^2]: ABl 2006, 652.
 [^3]: SR 520.1.
+[^4]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
