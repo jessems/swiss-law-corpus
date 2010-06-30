@@ -4,8 +4,8 @@ sr: "819.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/7"
 title: "Ordonnance du 20 novembre 2002 sur la sécurité des équipements sous pression (Ordonnance relative aux équipements sous pression)"
 lang: "fr"
-version: "2009-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/7/20091229/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-7-20091229-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/7/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-7-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,17 +15,17 @@ sur la sécurité des équipements sous pression
 819.121
 
 (Ordonnance relative aux équipements sous pression)
-du 20 novembre 2002 (Etat le 29 décembre 2009)
+du 20 novembre 2002 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
-vu les art. 4 et 16, al. 2, de la loi fédérale du 19 mars 1976 sur la sécurité
-d’installations et d’appareils techniques (LSIT)1,
+vu les art. 4 al. 1 et 16 de la loi fédérale du 12 juin 2009 sur la sécurité des
+produits (LSPro)1,
 vu l’art. 83, al. 1, de la loi fédérale du 20 mars 1981 sur l’assurance-accidents
 (LAA)2,
 en application de la loi fédérale du 24 juin 1902 sur les installations électriques
 (LIE)3,
 et de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce
-(LETC)4,
+(LETC)4, 5
 arrête:
 
 Section 1
@@ -36,9 +36,9 @@ Art. 1
 
 Objet et champ d’application
 
-1 La présente ordonnance régit la mise en circulation et le contrôle ultérieur de
+1 La présente ordonnance régit la mise en circulation et la surveillance du marché
 
-conformité aux prescriptions des équipements sous pression et ensembles suivants:
+des équipements sous pression et ensembles suivants: 6
 a.
 
 récipients et tuyauteries;
@@ -56,27 +56,33 @@ les ensembles prévus pour la production de vapeur et d’eau surchauffée à
 une température supérieure à 110 °C comportant au moins un équipement
 sous pression soumis à l’action de la flamme ou à un apport calorifique présentant un danger de surchauffe;
 
-d.
-
-les ensembles prévus pour la production d’eau chaude à une température
-égale ou inférieure à 110 °C, alimentés manuellement par combustible
-solide, avec un PS × V supérieur à 50 bars × litres;
-
 RO 2003 38
 1
-RS 819.1
+RS 930.11
 2
 RS 832.20
 3
 RS 734.0
 4
 RS 946.51
+5
+Nouvelle teneur selon le ch. II 5 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+6
+Nouvelle teneur selon le ch. II 5 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
 
 1
 
 819.121
 
 Lutte contre les accidents
+
+d.
+
+les ensembles prévus pour la production d’eau chaude à une température
+égale ou inférieure à 110 °C, alimentés manuellement par combustible
+solide, avec un PS  V supérieur à 50 bars  litres;
 
 e.
 
@@ -98,10 +104,7 @@ supérieure de 0,5 bar à la pression atmosphérique normale (1013 mbars).
 pression à monter sur des équipements sous pression ou sur des ensembles.
 3 Sont exclus du champ d’application de la présente ordonnance:
 
-5
-6
 7
-
 8
 9
 
@@ -133,23 +136,21 @@ accessoires spécifiques;
 e.
 
 les équipements auxquels s’applique l’un des textes suivants:
-1. convention du 7 décembre 1944 relative à l’aviation civile internationale5,
-2. loi fédérale du 13 décembre 1996 sur le matériel de guerre6,
+1. convention du 7 décembre 1944 relative à l’aviation civile internationale7,
+2. loi fédérale du 13 décembre 1996 sur le matériel de guerre8,
 3. ordonnance du 17 avril 1985 relative au transport des marchandises
-dangereuses par route7,
-4. ordonnance du 3 décembre 1996 relative au transport des marchandises
-dangereuses par chemin de fer8,
-5. ordonnance du 10 janvier 1973 sur le transport de marchandises dangereuses par mer9,
+dangereuses par route9,
+
 RS 0.748.0
 RS 514.51
 [RO 1985 620 , 1989 2482, 1994 3006 art. 36 ch. 3, 1995 4425 annexe 1 ch. II 11 4866,
 1997 422 ch. II, 1998 1796 art. 1 ch. 18 et art. 6, 1999 751 ch. II, 2002 419 1183.
 RO 2002 4212 art. 29 al. 1]. Voir actuellement l’O du 29 nov. 2002 (RS 741.621).
-RS 742.401.6
-[RO 1973 121. RO 2007 4477 ch. I 88]
 
 Equipements sous pression
 
+4.
+5.
 6.
 7.
 
@@ -165,31 +166,37 @@ Equipements sous pression
 19
 20
 21
+22
+
+23
 
 819.121
 
-ordonnance du 26 juin 1995 sur les générateurs d’aérosols10,
-ordonnance du 20 novembre 2002 sur la sécurité des récipients à pression simples11;
+ordonnance du 3 décembre 1996 relative au transport des marchandises
+dangereuses par chemin de fer10,
+ordonnance du 10 janvier 1973 sur le transport de marchandises dangereuses par mer11,
+ordonnance du 26 juin 1995 sur les générateurs d’aérosols12,
+ordonnance du 20 novembre 2002 sur la sécurité des récipients à pression simples13;
 
 f.
 
 les équipements destinés au fonctionnement des véhicules définis, auxquels
 s’appliquent:
-1. loi fédérale du 19 décembre 1958 sur la circulation routière12,
+1. loi fédérale du 19 décembre 1958 sur la circulation routière14,
 2. ordonnance du 27 octobre 1976 réglant l’admission des personnes et
-des véhicules à la circulation routière13;
+des véhicules à la circulation routière15;
 
 g.
 
 les équipements qui relèveraient au plus de la catégorie I en application de
 l’art. 9 et qui sont visés par l’un des textes suivants:
-1. ordonnance du 9 avril 1997 sur les matériels électriques à basse tension14,
-2. ordonnance du 2 mars 1998 sur les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles15,
-3. ordonnance du 17 octobre 2001 sur les dispositifs médicaux16,
-4.17 art. 2, al. 2, de l’ordonnance du 12 juin 1995 sur la sécurité
-d’installations et d’appareils techniques (OSIT)18,
-5. ordonnance du 23 juin 1999 sur la sécurité des ascenseurs19,
-6.20 ordonnance du 2 avril 2008 sur les machines (OMach)21;
+1. ordonnance du 9 avril 1997 sur les matériels électriques à basse tension16,
+2. ordonnance du 2 mars 1998 sur les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles17,
+3. ordonnance du 17 octobre 2001 sur les dispositifs médicaux18,
+4.19 art. 12, al. 1 et 2 de l’ordonnance du 19 mai 2010 sur la sécurité des
+produits (OSPro)20,
+5. ordonnance du 23 juin 1999 sur la sécurité des ascenseurs21,
+6.22 ordonnance du 2 avril 2008 sur les machines23;
 
 h.
 
@@ -201,14 +208,8 @@ i.
 les équipements de contrôle de puits de forage utilisés dans l’industrie de
 prospection et d’exploitation pétrolière, gazière ou géothermique ainsi que
 dans le stockage souterrain, et prévus pour contenir ou contrôler la pression
-du puits; en font partie la tête de puits (arbre de Noël), les obturateurs de
-sécurité (BOP), les tuyauteries et collecteurs, ainsi que leurs équipements
-situés en amont;
-
-j.
-
-les équipements comportant des carters ou des mécanismes dont le dimensionnement, le choix des matériaux et les règles de construction reposent
-essentiellement sur des critères de résistance, de rigidité et de stabilité à
+RS 742.401.6
+[RO 1973 121. RO 2007 4477 ch. I 88]
 [RO 1995 3434, 2002 836, 2005 3389. RO 2005 6507 art. 19.] Voir actuellement l’O du
 23 nov. 2005 (RS 817.023.61).
 RS 819.122
@@ -217,12 +218,13 @@ RS 741.51
 RS 734.26
 RS 734.6
 RS 812.213
-Nouvelle teneur selon le ch. 3 de l’annexe 2 à l’O du 2 avril 2008 sur les machines,
-en vigueur depuis le 29 déc. 2009 (RS 819.14).
-RS 819.11
+Nouvelle teneur selon le ch. II 5 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+RS 930.111
 RS 819.13
-Introduit par le ch. 3 de l’annexe 2 à l’O du 2 avril 2008 sur les machines, en vigueur
-depuis le 29 déc. 2009 (RS 819.14).
+Introduit par le ch. 3 de l’annexe 2 à l’O du 2 avril 2008 sur les machines
+(RO 2008 1785). Nouvelle teneur selon le ch. II 5 de l'annexe 4 à l'O du 19 mai 2010
+sur la sécurité des produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
 RS 819.14
 
 3
@@ -231,11 +233,19 @@ RS 819.14
 
 Lutte contre les accidents
 
+du puits; en font partie la tête de puits (arbre de Noël), les obturateurs de
+sécurité (BOP), les tuyauteries et collecteurs, ainsi que leurs équipements
+situés en amont;
+j.
+
+les équipements comportant des carters ou des mécanismes dont le dimensionnement, le choix des matériaux et les règles de construction reposent
+essentiellement sur des critères de résistance, de rigidité et de stabilité à
 l’égard des sollicitations statiques et dynamiques en service ou sur d’autres
 caractéristiques liées à leur fonctionnement et pour lesquels la pression ne
 constitue pas un facteur significatif au niveau de la conception; En font partie en particulier:
 1. les moteurs, y compris les turbines et les moteurs à combustion interne,
 2. les machines à vapeur, les turbines à gaz ou à vapeur, les turbogénérateurs, les compresseurs, les pompes et les servocommandes;
+
 k.
 
 les hauts-fourneaux, y compris leurs systèmes de refroidissement, leurs
@@ -249,6 +259,9 @@ l.
 les enveloppes des équipements électriques à haute tension tels que les appareillages de commutation , de commande et de régulation, les transformateurs et les machines tournantes;
 
 m. les enveloppes sous pression entourant les éléments de réseaux de transmission, tels que les câbles électriques et les câbles téléphoniques;
+
+4
+
 n.
 
 les bateaux, fusées, aéronefs ou unités mobiles sur mer , ainsi que les équipements destinés expressément à être installés à bord de ces engins ou à les
@@ -271,7 +284,7 @@ les bouteilles ou les canettes de boissons gazeuses destinées aux consommateurs
 r.
 
 les récipients destinés au transport et à la distribution de boissons avec un
-PS × V n’excédant pas 500 bars × litres et une pression maximale admissible
+PS  V n’excédant pas 500 bars  litres et une pression maximale admissible
 n’excédant pas 7 bars;
 
 s.
@@ -282,24 +295,23 @@ t.
 
 les récipients pour liquides, qui sont ouverts vers l’atmosphère, et dans lesquels la pression ne résulte que de la hauteur statique du liquide.
 
+Equipements sous pression
+
 Art. 2
+
+819.121
 
 Définitions
 
 On entend par:
-a.
 
-4
+24
+25
+
+a.
 
 Equipements sous pression: les récipients, tuyauteries, accessoires de sécurité et accessoires sous pression, ainsi que tous les éléments attachés aux parties sous pression, tels que brides, piquages, raccords, supports, pattes de
 levage;
-
-Equipements sous pression
-
-22
-23
-
-819.121
 
 b.
 
@@ -318,12 +330,12 @@ d.
 
 accessoires de sécurité: dispositifs destinés à la protection des équipements
 sous pression en cas de dépassement des limites admissibles; en font partie:
-1. les dispositifs pour la limitation directe de la pression, tels que les soupapes de sûreté, les dispositifs à disques de rupture, les tiges de flambage, les dispositifs de sécurité pilotés (CSPRS22),
+1. les dispositifs pour la limitation directe de la pression, tels que les soupapes de sûreté, les dispositifs à disques de rupture, les tiges de flambage, les dispositifs de sécurité pilotés (CSPRS24),
 2. les dispositifs de limitation qui mettent en œuvre des moyens
 d’intervention ou entraînent la coupure et le verrouillage, tels que les
 commutateurs actionnés par la pression, la température ou le niveau du
 fluide, et les dispositifs de mesure, de contrôle et de régulation jouant
-un rôle en matière de sécurité (SRMCR23);
+un rôle en matière de sécurité (SRMCR25);
 
 e.
 
@@ -350,6 +362,15 @@ l’équipement est conçu, spécifiée par le fabricant pour:
 3. si les emplacement visés aux ch. 1 et 2 ne sont pas appropriés, tout
 autre emplacement approprié;
 
+Controlled Safety Pressure Relief Systems
+Safety Related Measurement Control and Regulation
+
+5
+
+819.121
+
+Lutte contre les accidents
+
 i.
 
 température minimale/maximale admissible (TS): les températures minimale
@@ -360,15 +381,6 @@ j.
 volume (V): le volume interne de chaque compartiment, y compris le volume
 des raccordements jusqu’au premier assemblage et à l’exclusion du volume
 des éléments internes permanents;
-
-Controlled Safety Pressure Relief Systems
-Safety Related Measurement Control and Regulation
-
-5
-
-819.121
-
-Lutte contre les accidents
 
 k.
 
@@ -389,16 +401,14 @@ Art. 3
 
 Mise en circulation
 
-1 On entend par mise en circulation le transfert, à titre onéreux ou gratuit, ou la ces-
+1 On entend par mise en circulation le transfert, à titre onéreux ou gratuit, ou la
 
-sion de nouveaux équipements sous pression et ensembles. La cession ou le transfert
-équivaut à une première mise à disposition de l’utilisateur.
+cession d’équipements sous pression et ensembles. La cession ou le transfert équivaut à une première mise à disposition de l’utilisateur. 26
 2 La mise en circulation équivaut à la mise en service d’équipements sous pression à
 
 des fins commerciales dans sa propre entreprise, à condition qu’aucune mise sur le
 marché n’ait eu lieu précédemment.
-3 Ne sont pas considérés comme mise en circulation la cession ou le transfert
-d’équipements sous pression pour des tests, une transformation ou l’exportation.
+3 ... 27
 
 Art. 4
 
@@ -410,6 +420,12 @@ groupe 1 et les fluides du groupe 2.
 2 Les fluides du groupe 1 sont des fluides qui, conformément à l’annexe 6, doivent
 
 être classifiés comme suit:
+
+26
+27
+
+6
+
 a.
 
 explosifs;
@@ -426,6 +442,15 @@ d.
 
 facilement inflammables;
 
+Nouvelle teneur selon le ch. II 5 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+Abrogé par le ch. II 5 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des produits, avec
+effet au 1er juillet 2010 (RO 2010 2583).
+
+819.121
+
+Equipements sous pression
+
 e.
 
 inflammables (lorsque la température maximale admissible est à une température supérieure au point d’éclair);
@@ -439,12 +464,6 @@ g.
 toxiques.
 
 3 Le groupe 2 comprend tous les fluides qui ne relèvent pas du groupe 1.
-
-6
-
-Equipements sous pression
-
-819.121
 
 Section 2
 
@@ -474,41 +493,47 @@ supérieure de 0,5 bar à la pression atmosphérique
 normale (1013 mbars), dans les limites suivantes:
 1. pour les fluides du groupe 1, lorsque le
 volume est supérieur à 1 litre et le produit
-PS × V est supérieur à 25 bars × litres,
+PS  V est supérieur à 25 bars  litres,
 ainsi que lorsque la pression PS est
 supérieure à 200 bars,
 2. pour les fluides du groupe 2, lorsque le
 volume est supérieur à 1 litre et le produit
-PS × V est supérieur à 50 bars × litres,
+PS  V est supérieur à 50 bars  litres,
 ainsi que lorsque la pression PS est
 supérieure à 1000 bars;
-les récipients prévus pour des liquides dont la
-pression de vapeur, à la température maximale
-admissible, est inférieure ou égale à 0,5 bar
-au-dessus de la pression atmosphérique normale
-(1013 mbars), dans les limites suivantes:
-1. pour les fluides du groupe 1, lorsque le
-volume est supérieur à 1 litre et le produit
-PS × V est supérieur à 200 bars × litres,
-ainsi que lorsque la pression PS est
-supérieure à 500 bars,
-2. pour les fluides du groupe 2, lorsque la
-pression PS est supérieure à 10 bars et le
-produit PS × V est supérieur à
-10 000 bars × litres, ainsi que lorsque la
-pression PS est supérieure à 1000 bars;
 
 Annexe 2, Tableau 1
 
 Annexe 2, Tableau 2
 
-Annexe 2, Tableau 3
-
-Annexe 2, Tableau 4
+les récipients prévus pour des liquides dont la
+pression de vapeur, à la température maximale
+admissible, est inférieure ou égale à 0,5 bar
+au-dessus de la pression atmosphérique normale
+(1013 mbars), dans les limites suivantes:
 
 7
 
 819.121
+
+1.
+
+2.
+
+pour les fluides du groupe 1, lorsque le
+volume est supérieur à 1 litre et le produit
+PS  V est supérieur à 200 bars  litres,
+ainsi que lorsque la pression PS est
+supérieure à 500 bars,
+pour les fluides du groupe 2, lorsque la
+pression PS est supérieure à 10 bars et le
+produit PS  V est supérieur à
+10 000 bars  litres, ainsi que lorsque la
+pression PS est supérieure à 1000 bars;
+
+Annexe 2, Tableau 3
+
+Annexe 2, Tableau 4
 
 c.
 
@@ -532,9 +557,11 @@ normale (1013 mbars) dans les limites suivantes:
 est supérieure à 25,
 2. pour les fluides du groupe 2, lorsque la DN
 est supérieure à 32 et que le produit
-PS × DN est supérieur à 1000 bars;
+PS  DN est supérieur à 1000 bars;
 
 e.
+
+f.
 
 8
 
@@ -547,20 +574,11 @@ au-dessus de la pression atmosphérique normale
 (1013 mbars), dans les limites suivantes:
 1. pour les fluides du groupe 1, lorsque la DN
 est supérieure à 25 et que le produit
-PS × DN est supérieur à 2000 bars,
+PS  DN est supérieur à 2000 bars,
 2. pour les fluides du groupe 2, lorsque le PS
 est supérieur à 10 bars et la DN est
-supérieure à 200 et le produit PS × DN est
+supérieure à 200 et le produit PS  DN est
 supérieur à 5000 bars;
-
-Annexe 2, Tableau 6
-Annexe 2, Tableau 7
-
-Annexe 2, Tableau 8
-Annexe 2, Tableau 9
-
-f.
-
 Les ensembles prévus pour la production de
 vapeur et d’eau surchauffée à une température
 supérieure à 110°C comportant au moins un
@@ -568,13 +586,11 @@ supérieure à 110°C comportant au moins un
 flamme ou à un apport calorifique présentant un
 danger de surchauffe selon let. c;
 
-Procédure globale
-d’évaluation de la
-conformité selon art. 10
+Annexe 2, Tableau 6
+Annexe 2, Tableau 7
 
-g.
-
-ensembles visée à l’art. 1, al. 1, let. e;
+Annexe 2, Tableau 8
+Annexe 2, Tableau 9
 
 Procédure globale
 d’évaluation de la
@@ -583,6 +599,14 @@ conformité selon art. 10
 Equipements sous pression
 
 819.121
+
+g.
+
+ensembles visée à l’art. 1, al. 1, let. e;
+
+Procédure globale
+d’évaluation de la
+conformité selon art. 10
 
 h.
 
@@ -611,7 +635,7 @@ catégorie III.
 
 3 Par dérogation à l’al. 2, les ensembles prévus pour la production d’eau chaude à
 
-une température égale ou inférieure à 110 ºC, alimentés manuellement par combustible solide, avec un PS × V supérieur à 50 bars × litres, ne peuvent être mis en circulation que s’ils satisfont aux exigences essentielles visées aux ch. 2.10, 2.11, 3.4,
+une température égale ou inférieure à 110 ºC, alimentés manuellement par combustible solide, avec un PS  V supérieur à 50 bars  litres, ne peuvent être mis en circulation que s’ils satisfont aux exigences essentielles visées aux ch. 2.10, 2.11, 3.4,
 5.1.2, let. a et d, de l’annexe 1. Ils font l’objet soit d’un examen de la conception
 (module B1) afin de contrôler leur conformité aux exigences susmentionnées, soit
 d’un système d’assurance complète de la qualité (module H).
@@ -627,7 +651,7 @@ raccords, supports et pattes de levage.
 6 Les équipements sous pression et ensembles autres que ceux visés aux al. 2 et 3 ne
 
 peuvent être mis en circulation que s’ils sont conçus et fabriqués conformément aux
-règles de l’art reconnues à l’art. 3 LSIT.
+règles de l’art reconnues. 28
 Art. 6
 
 Normes techniques
@@ -635,24 +659,21 @@ Normes techniques
 1 Le Secrétariat d’Etat à l’économie (SECO) spécifie les normes techniques appro-
 
 priées pour satisfaire aux exigences essentielles de sécurité.
-2 Il spécifie, dans la mesure du possible, des normes harmonisées au plan inter-
+2 à 4 ... 29
+28
+29
 
-national.
-3 Il
-
-peut charger des organismes normatifs suisses indépendants d’élaborer des
-normes techniques.
+Nouvelle teneur selon le ch. II 5 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+Abrogés par le ch. II 5 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des produits,
+avec effet au 1er juillet 2010 (RO 2010 2583).
 
 9
 
 819.121
+Art. 7
 
 Lutte contre les accidents
-
-4 Les normes techniques spécifiées sont publiées dans la Feuille fédérale avec leur
-
-titre et leur référence24.
-Art. 7
 
 Respect des exigences
 
@@ -665,25 +686,9 @@ l’art. 6.
 ne satisfont pas aux normes de l’art. 6 doit être en mesure de prouver qu’ils remplissent d’une autre manière les exigences essentielles en matière de sécurité.
 3 Quiconque met en circulation des équipements sous pression et des ensembles qui
 
-ne satisfont pas aux exigences essentielles en matière de sécurité doit être en mesure
-de prouver qu’ils ont été fabriqués conformément aux règles de l’art reconnues à
-l’art. 3 LSIT.
-Art. 8
-
-Expositions et démonstrations
-
-Les équipements sous pression et les ensembles qui ne satisfont pas aux exigences
-essentielles peuvent être présentés lors d’expositions ou de démonstrations pour
-autant:
-a.
-
-qu’un panneau indique clairement leur non-conformité et le fait qu’ils ne
-peuvent de ce fait être mis légalement en circulation et
-
-b.
-
-que les mesures nécessaires ont été prises afin d’assurer la sécurité et la
-santé des personnes ainsi que la sécurité des biens.
+n’ont pas à satisfaire aux exigences essentielles en matière de sécurité doit être en
+mesure de prouver qu’ils ont été fabriqués conformément aux règles de l’art reconnues. 30
+Art. 831
 
 Section 3
 
@@ -702,7 +707,8 @@ d’évaluation de la conformité parmi celles décrites à l’annexe 3.
 2 Le fabricant peut choisir l’une des procédures suivantes en fonction de la catégorie
 dans laquelle est classé l’équipement ou l’ensemble dans les tableaux de l’annexe 2:
 
-24
+30
+31
 
 10
 
@@ -717,12 +723,6 @@ catégorie II:
 2. module D1, ou
 3. module E1;
 
-La liste des titres des normes ainsi que leurs textes peuvent être obtenus auprès du Centre
-suisse s’information pour les règles techniques (switec), Bürglistrasse 29,
-8400 Winterthur.
-
-Equipements sous pression
-
 c.
 
 catégorie III:
@@ -736,11 +736,23 @@ d.
 
 catégorie IV:
 1. modules B + D,
-2. modules B + F,
-3. module G, ou
-4. module H1.
+
+Nouvelle teneur selon le ch. II 5 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+Abrogé par le ch. II 5 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des produits, avec
+effet au 1er juillet 2010 (RO 2010 2583).
+
+Equipements sous pression
+
+2.
+3.
+4.
 
 819.121
+
+modules B + F,
+module G, ou
+module H1.
 
 3 Le fabricant peut également choisir d’appliquer une des procédures prévues pour
 
@@ -786,15 +798,9 @@ pour de tels équipements, l’organisme chargé de l’évaluation de la confor
 de stockage afin de réaliser ou de faire réaliser la vérification finale visée au
 ch. 3.2.2 de l’annexe 1; l’organisme chargé de l’évaluation effectue au
 moins deux visites durant la première année de fabrication; la fréquence des
-
-11
-
-819.121
-
-Lutte contre les accidents
-
 visites ultérieures est fixée par l’organisme de vérification sur la base des
 critères exposés au ch. 4.4 de l’annexe 1 pour les modules correspondants;
+
 b.
 
 en cas de production à l’unité d’équipements de la catégorie III visés à
@@ -806,7 +812,13 @@ visée au ch. 3.2.2 de l’annexe 1 pour chaque unité.
 
 de programme de production, pour que l’organisme puisse accomplir les tâches
 visées à l’al. 1.
+
+11
+
+819.121
 Art. 12
+
+Lutte contre les accidents
 
 Dérogations aux fins d’essais
 
@@ -822,6 +834,7 @@ sous pression et les ensembles répondent à toutes les prescriptions applicable
 mise en circulation, notamment celles concernant les exigences essentielles de sécurité, et qu’ils ont subi avec succès les procédures requises d’évaluation de la conformité.
 2 La déclaration de conformité doit contenir les indications mentionnées dans
 l’annexe 5.
+3 Elle doit être rédigée dans l’une des langues officielles de la Suisse ou en anglais.32
 
 Art. 14
 
@@ -858,18 +871,24 @@ technique visée à l’art. 6.
 
 cants de matériaux ou d’équipements sous pression, par un organisme d’évaluation
 de la conformité spécifiquement désigné pour cette tâche.
-12
-
-Equipements sous pression
-
-819.121
-
 3 L’organisme d’évaluation définit les examens et essais appropriés permettant de
 
 certifier la conformité des types de matériaux aux exigences correspondantes; il les
 effectue ou les fait effectuer; dans le cas de matériaux reconnus d’usage sûr avant
 l’entrée en vigueur de la présente ordonnance, l’organisme d’évaluation tient compte
 des données existantes pour certifier cette conformité.
+
+32
+
+12
+
+Introduit par le ch. II 5 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des produits, en
+vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+
+Equipements sous pression
+
+819.121
+
 4 Avant de délivrer une approbation des matériaux, l’organisme d’évaluation de la
 
 conformité informe le SECO en lui communiquant les éléments pertinents.
@@ -897,7 +916,7 @@ domaine:
 a.
 
 être accrédités conformément à l’ordonnance du 17 juin 1996 sur
-l’accréditation et la désignation25;
+l’accréditation et la désignation33;
 
 b.
 
@@ -934,7 +953,12 @@ Dossier technique
 1 Afin de justifier que les exigences essentielles en matière de sécurité sont satis-
 
 faites, le fabricant ou le responsable de la mise en circulation d’un équipement sous
-25
+pression ou d’un ensemble doit, pendant les dix ans qui suivent la fabrication ou la
+mise sur le marché en Suisse, pouvoir fournir à bref délai une documentation technique détaillée.
+2 Dans le cadre d’une fabrication en série, le délai de dix ans court à compter de la
+
+fabrication du dernier exemplaire.
+33
 
 RS 946.512
 
@@ -944,64 +968,22 @@ RS 946.512
 
 Lutte contre les accidents
 
-pression ou d’un ensemble doit, pendant les dix ans qui suivent la fabrication ou la
-mise sur le marché en Suisse, pouvoir fournir à bref délai une documentation technique détaillée.
-2 Dans le cadre d’une fabrication en série, le délai de dix ans court à compter de la
-
-fabrication du dernier exemplaire.
-Art. 19
-
-Langue de rédaction de la documentation et de communication des
-renseignements
-
-Les documents et la correspondance relatifs à l’évaluation de la conformité, à la
-déclaration de conformité et à la documentation technique sont rédigés dans l’une
-des langues officielles ou en anglais. Il en va de même des renseignements fournis
-oralement par le fabricant sur la documentation.
-Art. 20
-
-Notices
-
-Les notices d’instructions, d’utilisation et de maintenance et les brochures
-d’information des équipements sous pression et des ensembles doivent être rédigés
-dans les langues officielles des régions suisses où ces équipements sous pression et
-ensembles sont utilisés.
+Art. 19 et 2034
 Art. 21
 
 Marquage
 
 Les équipements sous pression et les ensembles doivent porter des marques permettant d’identifier le fabricant et l’importateur ou le responsable de la mise en circulation.
 
-Section 5
+Section 535
 
-Contrôle ultérieur
+Surveillance du marché
 
 Art. 22
-
-Compétence et participation d’autres autorités et organisations
-
-1 La compétence et la participation d’autres autorités et organisations en matière de
-
-contrôle ultérieur sont fondées sur les art. 11 et 12 OSIT26.
-2 Si des composants ou des installations électriques sont concernés, la compétence
-
-relève alors de la loi sur les installations électriques.
+La surveillance du marché des équipements sous pression et ensembles est fondée
+sur les art. 20 à 28 OSPro36.
 Art. 23
-
-Tâches, compétences et mesures prises par les organes de contrôle
-
-Les art. 13 et 13a OSIT27 régissent les tâches, les compétences et les mesures prises
-par les organes de contrôle.
-
-26
-27
-
-14
-
-RS 819.11
-RS 819.11
-
-Equipements sous pression
+Abrogé
 
 Section 6
 
@@ -1011,34 +993,47 @@ Art. 24
 
 Disposition transitoire
 
-819.121
-
 1 Les générateurs de vapeur et récipients de vapeur conformes à l’ordonnance du
 
 9 avril 1925 concernant l’installation et l’exploitation des générateurs de vapeur et
-des récipients de vapeur28 ainsi que les récipients sous pression conformes à
-l’ordonnance du 19 mars 1938 concernant l’installation et l’exploitation des récipients sous pression29 qui répondent au droit antérieur peuvent être mis en circulation jusqu’au 30 juin 2005.
+des récipients de vapeur37 ainsi que les récipients sous pression conformes à
+l’ordonnance du 19 mars 1938 concernant l’installation et l’exploitation des récipients sous pression38 qui répondent au droit antérieur peuvent être mis en circulation jusqu’au 30 juin 2005.
 2 Pour l’installation et l’exploitation des équipement sous pression mis en circulation
 
 aux termes de cette ordonnance, les dispositions de l’ordonnance concernant
 l’installation et l’exploitation des générateurs de vapeur et des récipients de vapeur
 et de l’ordonnance concernant l’installation et l’exploitation des récipients sous
 pression sont applicables.
-Art. 25
 
-Entrée en vigueur
+34
+35
+36
+37
 
-La présente ordonnance entre en vigueur le 1er janvier 2003.
+38
 
-28
+14
 
-29
-
+Abrogés par le ch. II 5 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des produits,
+avec effet au 1er juillet 2010 (RO 2010 2583).
+Nouvelle teneur selon le ch. II 5 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+RS 930.111
 [RS 8 383; RO 1974 1381, 1999 704, 2006 2437. RO 2007 2943 art. 17 al. 1 let. a]. Voir
 actuellement l’O du 15 juin 2007 relative à l’utilisation des équipements sous pression
 (RS 832.312.12).
 [RS 8 402; RO 2006 2437. RO 2007 2943 art. 17 al. 1 let. b]. Voir actuellement l’O du
 15 juin 2007 relative à l’utilisation des équipements sous pression (RS 832.312.12).
+
+Equipements sous pression
+
+Art. 25
+
+819.121
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2003.
 
 15
 
@@ -1153,8 +1148,8 @@ a. en règle générale, une méthode de calcul telle que décrite au ch. 2.2.3 
 complétée si nécessaire par une méthode expérimentale de conception
 telle que décrite au ch. 2.2.4; ou
 b. une méthode expérimentale de conception sans calcul, telle que décrite
-au ch. 2.2.4, lorsque le produit de la pression maximale admissible PS ×
-V est inférieur à 6000 bars × litres ou le produit PS × DN inférieur à
+au ch. 2.2.4, lorsque le produit de la pression maximale admissible PS 
+V est inférieur à 6000 bars  litres ou le produit PS  DN inférieur à
 3000 bars.
 
 2.2.3
@@ -2297,11 +2292,9 @@ x
 =
 
 V
-
-0
-
 50
 
+0
 20
 
 =
@@ -4170,9 +4163,9 @@ Fluides du groupe 1
 Les fluides du groupe 1 sont des substances ou préparations qui, conformément aux
 définitions au sens de l’art. 2, al. 2, let. a à g, de la Directive 67/548/CEE du Conseil, du 27 juin 1967, concernant le rapprochement des dispositions législatives,
 réglementaires et administratives relatives à la classification, l’emballage et
-l’étiquetage des substances dangereuses30:
+l’étiquetage des substances dangereuses39:
 
-30
+39
 
 a.
 
