@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/29469/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/29471/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ Sicherheits- und Justizdirektion (SJD)
 unterstellt:
 a) das Generalsekretariat (GS-SJD);
 b) die Kantonspolizei (Pol);
-c) das Amt für Militär und Bevölkerungsschutz (MBSA);
+c) das Amt für Bevölkerungsschutz und Militär (BSMA);
 d) das Amt für Bevölkerung und Migration (BMA);
 e) das Amt für Gewerbepolizei (GePoA);
 f) das Amt für Justiz (AJ);
