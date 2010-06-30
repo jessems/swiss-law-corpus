@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Ordinanza del 29 ottobre 2003 sullo sport militare"
 short: "OATFS"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20070101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle attività della truppa fuori del servizio
 512.38
 
 (OATFS)
-del 29 ottobre 2003 (Stato 5 dicembre 2006)
+del 29 ottobre 2003 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 62 capoverso 3 e 150 capoverso 1 della legge militare
@@ -90,17 +90,31 @@ Organizzazione
 2 La gara di tiro dell’esercito si svolge nell’ambito della Festa federale di tiro.
 3 L’Aggruppamento Difesa designa i comandanti.
 
-Art. 5
-
 Partecipazione
+
+Art. 52
 
 1 Possono partecipare i militari, gli ex militari e i membri del Corpo delle guardie di
 
-confine. Nel bando possono essere stabiliti contingenti per i singoli gruppi di partecipanti.
-2 La partecipazione non dà diritto al soldo e non è computata sul totale obbligatorio
+confine.
+2 Nel bando possono essere stabiliti contingenti per i singoli gruppi di partecipanti.
 
-di giorni di servizio d’istruzione. Sono eccettuati i militari che partecipano a una
-gara durante un servizio d’istruzione.
+Art. 5a3
+
+Diritto al soldo e computo sul totale obbligatorio di giorni di servizio
+d’istruzione
+
+Danno diritto al soldo e sono computate sul totale obbligatorio di giorni di servizio
+d’istruzione:
+a.
+
+la partecipazione ai campionati dell’esercito;
+
+b.
+
+la partecipazione di militari alla gara di tiro dell’esercito durante un servizio
+d’istruzione.
+
 Art. 6
 
 Spese d’organizzazione
@@ -120,22 +134,30 @@ mento.
 3 L’Aggruppamento Difesa designa il capo della delegazione e nomina i delegati
 
 svizzeri nonché i rappresentanti nei differenti comitati e nelle commissioni.
-4 La partecipazione alle attività del CISM dà diritto al soldo ed è computata come
 
+2
+3
+
+2
+
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2667).
+Introdotto dal n. I dell'O del 4 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2667).
+
+Attività della truppa fuori del servizio
+
+512.38
+
+4 La partecipazione alle attività del CISM dà diritto al soldo ed è computata come
 servizio d’istruzione delle formazioni sul totale obbligatorio di giorni di servizio
 d’istruzione se i giorni di servizio sono compiuti sulla base di una chiamata militare.
+
 Art. 8
 
 Organizzazione di gare del CISM in Svizzera
 
 Per l’organizzazione di gare del CISM in Svizzera sono determinanti le disposizioni
 di gara del CISM.
-
-2
-
-Attività della truppa fuori del servizio
-
-512.38
 
 Sezione 3: Gare internazionali dell’esercito
 Art. 9
@@ -193,6 +215,13 @@ Partecipazione a campionati di eserciti stranieri
 1 L’Aggruppamento Difesa decide, nell’ambito dei crediti concessi, in merito alla
 
 partecipazione di delegazioni dell’esercito a campionati di eserciti stranieri.
+
+3
+
+512.38
+
+Istruzione
+
 2 La partecipazione autorizzata a campionati di eserciti stranieri dà diritto al soldo e
 
 non è computata sul totale obbligatorio di giorni di servizio d’istruzione.
@@ -205,12 +234,6 @@ Organizzazione
 1 L’Aggruppamento Difesa può organizzare corsi volontari di sport militare estivi e
 
 invernali. Le date dei corsi sono pubblicate annualmente nella tabella dei corsi.
-3
-
-512.38
-
-Istruzione
-
 2 Tali corsi servono al miglioramento della condizione generale e a trasmettere
 
 conoscenze tecniche sportive attuali. L’istruzione avviene in forma pratica e teorica.
@@ -257,18 +280,18 @@ istruzione militare.
 2 Se vi sono posti liberi, possono partecipare anche ex militari, previo versamento di
 
 un contributo alle spese.
+4
+
+Attività della truppa fuori del servizio
+
+512.38
+
 3 La partecipazione dà diritto al soldo, ma è computata sul totale obbligatorio di
 
 giorni di servizio d’istruzione soltanto nel caso dei partecipanti attivi come capiclasse o che esercitano una funzione di quadro nello stato maggiore del corso.
 4 Annualmente è consentito partecipare a un corso d’alpinismo estivo e a uno inver-
 
 nale, ma al massimo a due corsi volontari ai sensi degli articoli 15 e 17.
-
-4
-
-Attività della truppa fuori del servizio
-
-512.38
 
 Sezione 6: Gare militari alle feste cantonali di tiro
 Art. 19
@@ -314,6 +337,12 @@ giorni.
 scuole interi, i militari interessati ricevono la sussistenza dalla cucina della propria
 truppa.
 
+5
+
+512.38
+
+Istruzione
+
 Sezione 8:
 Materiale dell’esercito, assicurazione militare e contro gli infortuni
 Art. 24
@@ -326,13 +355,6 @@ per l’organizzazione di corsi e gare.
 2 L’Aggruppamento Difesa decide in merito alla consegna di materiale per grandi
 
 manifestazioni internazionali di sport militare.
-
-5
-
-512.38
-
-Istruzione
-
 Art. 25
 
 Materiale privato
@@ -347,7 +369,7 @@ Assicurazione militare
 
 I militari e gli ex militari che partecipano o collaborano alle attività fuori del servizio
 secondo la presente ordinanza sono assicurati nell’ambito della legge federale del
-19 giugno 19922 sull’assicurazione militare.
+19 giugno 19924 sull’assicurazione militare.
 Art. 27
 
 Assicurazione contro gli infortuni
@@ -357,23 +379,31 @@ conclude un’assicurazione contro gli infortuni per le persone non assicurate p
 l’assicurazione militare che sono autorizzate a partecipare ad attività fuori del servizio secondo la presente ordinanza.
 
 Capitolo 3: Disposizioni finali
-Art. 283
+Art. 285
 Art. 29
 
 Esecuzione
 
 L’Aggruppamento Difesa è incaricato dell’esecuzione della presente ordinanza ed
 emana le istruzioni necessarie. Esso disciplina segnatamente i dettagli concernenti:
+a.
 
-2
-3
+4
+5
 
 6
 
-a.
-
 l’attività dei quadri e dei concorrenti nei corsi d’allenamento e nelle gare
 delle differenti discipline del CISM;
+
+RS 833.1
+Abrogato dal n. II 38 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
+con effetto dal 1° gen. 2007 (RU 2006 4705).
+
+Attività della truppa fuori del servizio
+
+512.38
 
 b.
 
@@ -394,27 +424,18 @@ e.
 la durata massima dei servizi del personale per l’organizzazione dei corsi e
 delle gare.
 
-RS 833.1
-Abrogato dal n. II 38 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
-con effetto dal 1° gen. 2007 (RU 2006 4705).
-
-Attività della truppa fuori del servizio
-
 Art. 30
-
-512.38
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 28 febbraio 19964 sull’attività della truppa fuori del servizio è abrogata.
+L’ordinanza del 28 febbraio 19966 sull’attività della truppa fuori del servizio è abrogata.
 Art. 31
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1º gennaio 2004.
 
-4
+6
 
 [RU 1996 1026, 1999 1295]
 
