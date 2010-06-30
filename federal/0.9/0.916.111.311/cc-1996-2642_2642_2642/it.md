@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accordo internazionale sui cereali del 1995"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20090701-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Traduzione1
 
 Accordo internazionale sui cereali
 del 1995
-(Stato 1° luglio 2009)
+(Stato 1° luglio 2010)
 
 Preambolo
 I firmatari del presente Accordo,
@@ -888,8 +888,9 @@ poteri e esercita le funzioni necessarie a tale scopo.
 
 Prorogata fino al 30 giu. 2007 dalla Dec. del Consiglio internazionale dei cereali dei
 13/14 giu. 2005 (RU 2005 2597), fino al 30 giu. 2009 dalla Dec. del Consiglio
-internazionale dei cereali dell'11 giu. 2007 (RU 2007 3349), e fino al 30 giu. 2011 dalla
-Dec. del Consiglio internazionale dei cereali dell'8 giu. 2009 (RU 2009 5385).
+internazionale dei cereali dell'11 giu. 2007 (RU 2007 3349), fino al 30 giu. 2011 dalla
+Dec. del Consiglio internazionale dei cereali dell'8 giu. 2009 (RU 2009 5385) e fino al 30
+giu. 2011 dalla Dec. del Comitato dell’aiuto alimentare del 4 giu. 2010 (RU 2010 3171).
 
 17
 
@@ -2183,21 +2184,22 @@ b)
 Il comitato potrà prorogare la presente convenzione oltre il 30 giugno 200215
 per periodi successivi non superiori a due anni ciascuno, a condizione che la
 convenzione sul commercio dei cereali del 1995 o una nuova convenzione
-sul commercio dei cereali sostitutiva di quest’ultima resti in vigore sino alla
-fine del periodo di proroga.
 
 RU 1996 2643
 Prorogata fino al 30 giu. 2007 dalla Dec. del Consiglio internazionale dei cereali dei
 13/14 giu. 2005 (RU 2005 2597), fino al 30 giu. 2008 dalla Dec. del Consiglio
 internazionale dei cereali dell'11 giu. 2007 (RU 2007 3349), fino al 30 giu. 2009
-dalla Dec. del Comitato dell’aiuto alimentare del 6 giu. 2008 (RU 2008 3763) e fino
+dalla Dec. del Comitato dell’aiuto alimentare del 6 giu. 2008 (RU 2008 3763), fino
 al 30 giu. 2010 dalla Dec. del Comitato dell’aiuto alimentare del 5 giu. 2009
-(RU 2009 5385).
+(RU 2009 5385) e fino al 30 giu. 2011 dalla Dec. del Comitato dell’aiuto alimentare del
+4 giu. 2010 (RU 2010 3171).
 
 Acc. internazionale sui cereali
 
 0.916.111.311
 
+sul commercio dei cereali sostitutiva di quest’ultima resti in vigore sino alla
+fine del periodo di proroga.
 c)
 
 Se la presente convenzione verrà prorogata in virtù del presente articolo, gli
@@ -2245,14 +2247,7 @@ Accordo internazionale sui cereali
 La presente convenzione sostituisce la convenzione sull’aiuto alimentare del 1995,
 successivamente prorogata, e rappresenta uno degli elementi costitutivi dell’accordo
 internazionale sui cereali del 199516.
-Art. XXVII
 
-Testi facenti fede
-
-I testi della presente convenzione in lingua inglese, francese, russa e spagnola fanno
-ugualmente fede.
-Fatto a Londra, il 13 aprile 1999.
-(Seguono le firme)
 16
 
 RU 1996 2642
@@ -2260,17 +2255,27 @@ RU 1996 2642
 37
 
 0.916.111.311
+Art. XXVII
 
 Produzione, importazione, esportazione e smercio
 
+Testi facenti fede
+
+I testi della presente convenzione in lingua inglese, francese, russa e spagnola fanno
+ugualmente fede.
+Fatto a Londra, il 13 aprile 1999.
+(Seguono le firme)
+
+38
+
+Acc. internazionale sui cereali
+
+0.916.111.311
 Allegato A
 
 Trasporto ed altri costi operativi
 I seguenti costi di trasporto e altri costi operativi inerenti ai contributi di aiuto alimentare sono presi in considerazione a norma degli articoli II, lettera a), punto vii),
 III, X e XIV della presente convenzione:
-
-38
-
 a)
 
 costi di trasporto:
@@ -2302,9 +2307,12 @@ di trasporto,
 – censimento dei beneficiari,
 – servizi tecnici nel Paese beneficiario.
 
-Acc. internazionale sui cereali
+39
 
 0.916.111.311
+
+Produzione, importazione, esportazione e smercio
+
 Allegato B
 
 Beneficiari dell’aiuto alimentare
@@ -2313,6 +2321,9 @@ comitato di assistenza allo sviluppo (Development Assistance Committe - DAC)
 dell’OCSE a decorrere dal 1° gennaio 1997, nonché i Paesi che figurano nell’elenco
 dell’OMC dei Paesi in via di sviluppo importatori netti di prodotti alimentari a
 decorrere dal 1° marzo 1999.
+
+40
+
 a)
 
 Paesi meno sviluppati
@@ -2348,11 +2359,9 @@ Paesi in via di sviluppo importatori netti di prodotti alimentari (elenco
 dell’OMC) (non compresi sopra)
 Barbados, Maurizio, Saint Lucia, Trinidad e Tobago.
 
-39
-
 0.916.111.311
 
-Produzione, importazione, esportazione e smercio
+Acc. internazionale sui cereali
 
 Campo d’applicazione della Convenzione il 1° marzo 200217
 Conformemente all’articolo XXIV lettera (b) della Convenzione, una Conferenza di
@@ -2372,8 +2381,6 @@ Irlanda
 
 17
 
-40
-
 Italia
 Lussemburgo
 Norvegia
@@ -2386,3 +2393,11 @@ Svizzera
 
 Il campo d’applicazione dettagliato sarà pubblicato quando la Conv. sarà entrata
 definitivamente in vigore.
+
+41
+
+0.916.111.311
+
+42
+
+Produzione, importazione, esportazione e smercio
