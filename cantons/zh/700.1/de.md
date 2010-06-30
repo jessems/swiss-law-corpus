@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2009-07-01"
-source: "https://zh.odat.ch/cc/700.1-065.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/700.1-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23183"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -94,8 +94,8 @@ Der Staat untersucht zusammen mit dem Bund und den regionalen Planungsverbänden
 
 Dem Staat obliegen ausser den ihm vorbehaltenen Planungen
 
-- a. die Beschaffung, Untersuchung und Weitergabe der Grundlagen;
-- b. die Abstimmung überregional und überkantonal wirksamer Planungen und der Verkehr mit den Planungsbehörden des Bundes und anderer Kantone;
+- a. die Beschaffung, Untersuchung und Weitergabe der Grundlagen,
+- b. die Abstimmung überregional und überkantonal wirksamer Planungen und der Verkehr mit den Planungsbehörden des Bundes und anderer Kantone,
 - c. die verlangte Mithilfe bei nachgeordneten Planungen.
 
 ###### § 12[^3] C. Regional-planung – I. Planungsverbände
@@ -138,18 +138,18 @@ Dem Staat obliegen ausser den ihm vorbehaltenen Planungen
 
 <sup>2</sup> Insbesondere ist anzustreben, dass[^3]
 
-- a. die natürlichen Grundlagen des menschlichen Lebens, wie Boden, Wasser, Luft und Energie, sparsam beansprucht und vor Beeinträchtigungen geschützt werden;
-- b. die überbaubaren Gebiete haushälterisch, ökologisch und ökonomisch ausgewogen genutzt werden;
-- c. die Qualität der Siedlungen verbessert wird;
-- d. neben den Städten Zürich und Winterthur weitere gut erschlossene und mit übergeordneten öffentlichen und privaten Diensten ausgestattete Schwerpunkte der Besiedlung entstehen können;
-- e. die Siedlungsgebiete gegen nachteilige Umwelteinflüsse abgeschirmt, vorhandene Belastungen abgebaut und eine soziale Durchmischung ermöglicht werden;
-- f. die Siedlungsgebiete mit genügend erreichbaren öffentlichen und privaten Diensten für Versorgung, Fürsorge, Kultur, Bildung und Naherholung ausgestattet werden können;
-- g. die für eine ausgewogene wirtschaftliche und siedlungspolitische Entwicklung des Kantons erforderlichen Flächen für Wohnen und Arbeiten sichergestellt werden;
-- h. der Landwirtschaft genügende Flächen geeigneten Kulturlandes erhalten bleiben;
-- i. See- und Flussufer freigehalten und öffentlicher Zugang und Begehung erleichtert werden;
-- k. vielfältige, unter sich zusammenhängende Lebensräume erhalten und geschaffen werden;
-- l. schutzwürdige Landschaften sowie andere Objekte des Natur- und Heimatschutzes vor Zerstörung oder Beeinträchtigung bewahrt werden;
-- m. die für die Erholung der Bevölkerung nötigen Gebiete dauernd zur Verfügung stehen;
+- a. die natürlichen Grundlagen des menschlichen Lebens, wie Boden, Wasser, Luft und Energie, sparsam beansprucht und vor Beeinträchtigungen geschützt werden,
+- b. die überbaubaren Gebiete haushälterisch, ökologisch und ökonomisch ausgewogen genutzt werden,
+- c. die Qualität der Siedlungen verbessert wird,
+- d. neben den Städten Zürich und Winterthur weitere gut erschlossene und mit übergeordneten öffentlichen und privaten Diensten ausgestattete Schwerpunkte der Besiedlung entstehen können,
+- e. die Siedlungsgebiete gegen nachteilige Umwelteinflüsse abgeschirmt, vorhandene Belastungen abgebaut und eine soziale Durchmischung ermöglicht werden,
+- f. die Siedlungsgebiete mit genügend erreichbaren öffentlichen und privaten Diensten für Versorgung, Fürsorge, Kultur, Bildung und Naherholung ausgestattet werden können,
+- g. die für eine ausgewogene wirtschaftliche und siedlungspolitische Entwicklung des Kantons erforderlichen Flächen für Wohnen und Arbeiten sichergestellt werden,
+- h. der Landwirtschaft genügende Flächen geeigneten Kulturlandes erhalten bleiben,
+- i. See- und Flussufer freigehalten und öffentlicher Zugang und Begehung erleichtert werden,
+- k. vielfältige, unter sich zusammenhängende Lebensräume erhalten und geschaffen werden,
+- l. schutzwürdige Landschaften sowie andere Objekte des Natur- und Heimatschutzes vor Zerstörung oder Beeinträchtigung bewahrt werden,
+- m. die für die Erholung der Bevölkerung nötigen Gebiete dauernd zur Verfügung stehen,
 - n. die Siedlungsgebiete durch leistungsfähige öffentliche Verkehrsmittel und Strassen erschlossen werden.
 
 ###### § 19[^3] Wirkung
@@ -164,9 +164,9 @@ Dem Staat obliegen ausser den ihm vorbehaltenen Planungen
 
 <sup>1</sup> Der kantonale Richtplan besteht aus folgenden aufeinander abgestimmten Teilrichtplänen:
 
-- a. Siedlungs- und Landschaftsplan;
-- b. Verkehrsplan;
-- c. Versorgungsplan;
+- a. Siedlungs- und Landschaftsplan,
+- b. Verkehrsplan,
+- c. Versorgungsplan,
 - d. Plan der öffentlichen Bauten und Anlagen.
 
 <sup>2</sup> Die Richtpläne bestehen in der Regel aus einem Plan und einem Bericht, der Erläuterungen zu den Festlegungen und Angaben über ihre wirtschaftlichen, sozialen und ökologischen Auswirkungen und über ihre Durchführung in technischer, finanzieller und zeitlicher Hinsicht enthält.
@@ -191,12 +191,12 @@ Dem Staat obliegen ausser den ihm vorbehaltenen Planungen
 
 <sup>1</sup> Im Landschaftsplan sind, soweit von kantonaler Bedeutung, zu bezeichnen:[^3]
 
-- a. das Landwirtschaftsgebiet mit jenen Flächen, die sich für die landwirtschaftliche Nutzung eignen oder die im Gesamtinteresse landwirtschaftlich genutzt werden sollen; als landwirtschaftliche Nutzung gelten auch der Reb-, der Obst- und der Gartenbau;
-- b. das Forstgebiet mit den der Forstgesetzgebung unterstehenden Wäldern und den zur Aufforstung bestimmten Flächen;
-- c. das Erholungsgebiet mit jenen Flächen, die der Erholung der Bevölkerung dienen und bei denen dieser Zweck gegenüber andern Nutzungen überwiegt;
-- d. [^3] die Natur- und Landschaftsschutzgebiete sowie weitere Objekte, die aus Gründen des Natur- und Heimatschutzes erhalten oder wiederhergestellt werden sollen und nicht vom Siedlungsplan erfasst sind;
-- e. das Trenngebiet mit jenen Flächen, die zur Gliederung und Trennung des Siedlungsgebiets unüberbaut bleiben sollen;
-- f. die Gebiete für Materialgewinnung und für Materialablagerung;
+- a. das Landwirtschaftsgebiet mit jenen Flächen, die sich für die landwirtschaftliche Nutzung eignen oder die im Gesamtinteresse landwirtschaftlich genutzt werden sollen; als landwirtschaftliche Nutzung gelten auch der Reb-, der Obst- und der Gartenbau,
+- b. das Forstgebiet mit den der Forstgesetzgebung unterstehenden Wäldern und den zur Aufforstung bestimmten Flächen,
+- c. das Erholungsgebiet mit jenen Flächen, die der Erholung der Bevölkerung dienen und bei denen dieser Zweck gegenüber andern Nutzungen überwiegt,
+- d. [^3] die Natur- und Landschaftsschutzgebiete sowie weitere Objekte, die aus Gründen des Natur- und Heimatschutzes erhalten oder wiederhergestellt werden sollen und nicht vom Siedlungsplan erfasst sind,
+- e. das Trenngebiet mit jenen Flächen, die zur Gliederung und Trennung des Siedlungsgebiets unüberbaut bleiben sollen,
+- f. die Gebiete für Materialgewinnung und für Materialablagerung,
 - g. das übrige Gebiet mit den Flächen, die keinem andern Gebiet zugeteilt sind.
 
 <sup>2</sup> Die bezeichneten Gebiete können sich überschneiden; ein solcher Sachverhalt ist darzustellen.
@@ -205,20 +205,20 @@ Dem Staat obliegen ausser den ihm vorbehaltenen Planungen
 
 Der Verkehrsplan gibt Aufschluss über bestehende und geplante Anlagen und Flächen für
 
-- a. Nationalstrassen und Staatsstrassen von kantonaler Bedeutung;
-- b. Bahnlinien und Anlagen für den Güterumschlag sowie andere öffentliche Transportmittel, Luftseilbahnen, Skilifte und dergleichen;
-- c. schiffbare Wasserwege und regelmässig bediente Schifffahrtslinien;
-- d. den Luftverkehr samt Luftstrassen im Nahbereich und Flugsicherungseinrichtungen;
+- a. Nationalstrassen und Staatsstrassen von kantonaler Bedeutung,
+- b. Bahnlinien und Anlagen für den Güterumschlag sowie andere öffentliche Transportmittel, Luftseilbahnen, Skilifte und dergleichen,
+- c. schiffbare Wasserwege und regelmässig bediente Schifffahrtslinien,
+- d. den Luftverkehr samt Luftstrassen im Nahbereich und Flugsicherungseinrichtungen,
 - e. die Fahrzeugparkierung von kantonaler Bedeutung.
 
 ###### § 25 III. Versorgungsplan
 
 <sup>1</sup> Der Versorgungsplan enthält die bestehenden und vorgesehenen Anlagen und Flächen von kantonaler Bedeutung für[^3]
 
-- a. die Versorgung mit Wasser, insbesondere für die Wassergewinnung, -speicherung, -aufbereitung und -anreicherung;
-- b. [^3] die Versorgung mit Energie und Rohstoffen jeder Art;
-- c. Fernmelde- und Nachrichtenübermittlungsdienste;
-- d. die Ableitung und Reinigung von Abwässern;
+- a. die Versorgung mit Wasser, insbesondere für die Wassergewinnung, -speicherung, -aufbereitung und -anreicherung,
+- b. [^3] die Versorgung mit Energie und Rohstoffen jeder Art,
+- c. Fernmelde- und Nachrichtenübermittlungsdienste,
+- d. die Ableitung und Reinigung von Abwässern,
 - e. die Beseitigung, Aufbereitung und Wiederverwertung von Abfällen und Schadstoffen.
 
 <sup>2</sup> Ferner sind die zugehörigen Beförderungs-, Verteil-, Übertragungs- und Verbindungsleitungen sowie die Gebiete, die zum Schutz von Versorgungsanlagen freizuhalten sind, aufzunehmen.
@@ -227,11 +227,11 @@ Der Verkehrsplan gibt Aufschluss über bestehende und geplante Anlagen und Fläc
 
 Der Plan der öffentlichen Bauten und Anlagen enthält die für die Raumplanung wichtigen Bauten und Anlagen im öffentlichen Interesse von kantonaler Bedeutung, insbesondere für[^3]
 
-- a. die öffentliche Verwaltung und die Justiz;
-- b. die Erziehung und Bildung;
-- c. die Kultur und die gemeinschaftliche Begegnung;
-- d. die Kultuspflege und das Bestattungswesen;
-- e. das Gesundheitswesen;
+- a. die öffentliche Verwaltung und die Justiz,
+- b. die Erziehung und Bildung,
+- c. die Kultur und die gemeinschaftliche Begegnung,
+- d. die Kultuspflege und das Bestattungswesen,
+- e. das Gesundheitswesen,
 - f. die Erholung und den Sport. §§ 27−29.23
 
 ### C. Der regionale Richtplan[^3]
@@ -246,9 +246,9 @@ Der Plan der öffentlichen Bauten und Anlagen enthält die für die Raumplanung 
 
 <sup>4</sup> Der Verkehrsplan enthält namentlich
 
-- a. die Strassen und Parkierungsanlagen von regionaler Bedeutung;
-- b. die Tram- und Buslinien mit den zugehörigen Anlagen;
-- c. Bahnlinien sowie Anschlussgleise und Anlagen für den Güterumschlag;
+- a. die Strassen und Parkierungsanlagen von regionaler Bedeutung,
+- b. die Tram- und Buslinien mit den zugehörigen Anlagen,
+- c. Bahnlinien sowie Anschlussgleise und Anlagen für den Güterumschlag,
 - d. Rad-, Fuss-, Reit- und Wanderwege unter Einbezug historischer Verkehrswege.
 
 ### D. Der kommunale Richtplan[^3]
@@ -387,11 +387,11 @@ Der Staat kann von Gemeinden, die aus der Freihaltezone besondern Nutzen ziehen,
 
 <sup>2</sup> Als solche Zonen können bestimmt werden:[^3]
 
-- a. Kernzonen;
-- b. Quartiererhaltungszonen;
-- c. Zentrumszonen;
-- d. Wohnzonen;
-- e. Industrie- und Gewerbezonen;
+- a. Kernzonen,
+- b. Quartiererhaltungszonen,
+- c. Zentrumszonen,
+- d. Wohnzonen,
+- e. Industrie- und Gewerbezonen,
 - f. Zonen für öffentliche Bauten.
 
 <sup>3</sup> Besteht ein wesentliches öffentliches Interesse, beispielsweise des Ortsbild- und Landschaftsschutzes, des Aussichtsschutzes, des Immissionsschutzes oder ein solches an einer differenzierten baulichen Verdichtung, kann mit der Zonenzuweisung festgelegt werden, dass für bestimmte Teilbereiche ein Gestaltungsplan aufgestellt werden muss.[^10]
@@ -402,11 +402,11 @@ Der Staat kann von Gemeinden, die aus der Freihaltezone besondern Nutzen ziehen,
 
 <sup>2</sup> Soweit für die einzelnen Zonenarten nichts Abweichendes bestimmt ist, sind Regelungen gestattet über:[^3]
 
-- a. Ausnützungs-, Baumassen-, Überbauungs- und Freiflächenziffern sowie Bestimmungen über eine Mindestausnützung;
-- b. Abstände, Gebäudelänge, Gebäudebreite, Gebäudehöhe und Firsthöhe;
-- c. die Geschosszahl;
-- d. die Dachgestaltung;
-- e. Anordnungen zur Erleichterung der Nutzung von Sonnenenergie;
+- a. Ausnützungs-, Baumassen-, Überbauungs- und Freiflächenziffern sowie Bestimmungen über eine Mindestausnützung,
+- b. Abstände, Gebäudelänge, Gebäudebreite, Gebäudehöhe und Firsthöhe,
+- c. die Geschosszahl,
+- d. die Dachgestaltung,
+- e. Anordnungen zur Erleichterung der Nutzung von Sonnenenergie,
 - f. die offene und die geschlossene Bauweise mit der Gesamtlänge und der zustimmungsfreien Bautiefe beim Grenzbau.
 
 <sup>3</sup> Für Gebäude oder Gebäudeteile, die nicht für den dauernden Aufenthalt von Menschen bestimmt sind und deren grösste Höhe 4 m, bei Schrägdächern 5 m, nicht übersteigt, kann von den kantonalen Mindestabständen abgewichen und der Grenzbau erleichtert werden.[^10]
@@ -577,7 +577,7 @@ Die Bau- und Zonenordnung kann in den Bauzonen allgemein, zonen- oder gebietswei
 
 <sup>2</sup> Mit der baurechtlichen Bewilligung sind Nebenbestimmungen zu verbinden, die sichern, dass während des Bestands der bewilligten Überbauung
 
-- a. das Areal weder stärker ausgenützt noch wesentlich anders als nach den bewilligten Plänen überbaut wird;
+- a. das Areal weder stärker ausgenützt noch wesentlich anders als nach den bewilligten Plänen überbaut wird,
 - b. die Freiflächen und sonstigen Umgebungsanlagen sowie die Ausstattungen und Ausrüstungen dem plangemässen Zweck erhalten bleiben.
 
 ###### § 74[^9]
@@ -1032,7 +1032,7 @@ Das für öffentliche Verkehrs- und Versorgungsanlagen sowie für Quartierstrass
 
 <sup>2</sup> Geldausgleich ist ferner für Werteinbussen zu leisten, die entstehen
 
-- a. durch die Neuzuteilung, Beseitigung oder Anpassung von Gebäuden samt Nebenanlagen ohne entsprechende Rechtspflicht des bisherigen Eigentümers;
+- a. durch die Neuzuteilung, Beseitigung oder Anpassung von Gebäuden samt Nebenanlagen ohne entsprechende Rechtspflicht des bisherigen Eigentümers,
 - b. durch die Aufhebung, Änderung oder Begründung von Rechten.
 
 <sup>3</sup> Für die Bemessung der Entschädigungen sind grundsätzlich die Verhältnisse massgebend, die bei der Festsetzung des Quartierplans bestehen.
@@ -1103,9 +1103,9 @@ Innert sechs Monaten nach Ablauf der Frist zur schriftlichen Stellungnahme ist d
 
 <sup>1</sup> Innert der Auflagefrist können Begehren gestellt werden
 
-- a. zu den Grundlagen der Erschliessungen sowie zu gemeinschaftlichen Ausstattungen und Ausrüstungen;
-- b. auf Entlassung aus dem Verfahren;
-- c. um eine andere Neuzuteilung;
+- a. zu den Grundlagen der Erschliessungen sowie zu gemeinschaftlichen Ausstattungen und Ausrüstungen,
+- b. auf Entlassung aus dem Verfahren,
+- c. um eine andere Neuzuteilung,
 - d. auf Zurückweisung von Ersatzland eines Gemeinwesens ausserhalb des Quartierplangebiets.
 
 <sup>2</sup> Später sind solche Begehren nur noch zulässig, wenn der Nachweis erbracht wird, dass sie auch bei Anwendung der erforderlichen Sorgfalt nicht fristgerecht hätten vorgebracht werden können.
@@ -1459,9 +1459,9 @@ Die Grundeigentümer des erfassten Gebiets haben je nach den Umständen Anspruch
 
 Der Schutz erfolgt durch:
 
-- a. Massnahmen des Planungsrechts;
-- b. Verordnung, insbesondere bei Schutzmassnahmen, die ein grösseres Gebiet erfassen;
-- c. Verfügung;
+- a. Massnahmen des Planungsrechts,
+- b. Verordnung, insbesondere bei Schutzmassnahmen, die ein grösseres Gebiet erfassen,
+- c. Verfügung,
 - d. Vertrag.
 
 ###### § 206[^5]
@@ -1544,9 +1544,9 @@ Kraft öffentlichen Rechts erworbene Schutzobjekte können vom Erwerber an Perso
 
 <sup>2</sup> Der Staat kann Subventionen gewähren
 
-- a. an Private und Institutionen bis zur vollen Höhe der beitragsberechtigten Ausgaben für Massnahmen zur Schaffung, Erhaltung, Erschliessung, Gestaltung oder Pflege von Objekten des Natur- und Heimatschutzes sowie von Erholungsgebieten;
-- b. an Gemeinden nach ihrer finanziellen Leistungsfähigkeit bis zur Hälfte der beitragsberechtigten Ausgaben für Massnahmen im Interesse von Objekten des Natur- und Heimatschutzes sowie von Erholungsgebieten;
-- c. an Gemeinden nach ihrer finanziellen Leistungsfähigkeit und Körperschaften, denen aus Selbstbindung gemäss § 204 PBG erhebliche Kosten erwachsen, bis zur Hälfte der beitragsberechtigten Ausgaben;
+- a. an Private und Institutionen bis zur vollen Höhe der beitragsberechtigten Ausgaben für Massnahmen zur Schaffung, Erhaltung, Erschliessung, Gestaltung oder Pflege von Objekten des Natur- und Heimatschutzes sowie von Erholungsgebieten,
+- b. an Gemeinden nach ihrer finanziellen Leistungsfähigkeit bis zur Hälfte der beitragsberechtigten Ausgaben für Massnahmen im Interesse von Objekten des Natur- und Heimatschutzes sowie von Erholungsgebieten,
+- c. an Gemeinden nach ihrer finanziellen Leistungsfähigkeit und Körperschaften, denen aus Selbstbindung gemäss § 204 PBG erhebliche Kosten erwachsen, bis zur Hälfte der beitragsberechtigten Ausgaben,
 - d. ohne Bindung an ein bestimmtes Objekt an Organisationen des Natur- und Heimatschutzes im Rahmen des Voranschlagskredits.
 
 <sup>3</sup> In besonderen Fällen kann der Regierungsrat Gemeinden zusätzlich Subventionen bis zu 30% der beitragsberechtigten Ausgaben gewähren.
@@ -1581,15 +1581,15 @@ Für Bauten und Anlagen, die in ungewöhnlicher Weise benutzt werden, besonders 
 
 Wo ein öffentliches Interesse entgegenstehende private Interessen überwiegt, können die Eigentümer benachbarter Grundstücke auch ausserhalb planungsrechtlicher Vorkehren durch Verfügung des Gemeinderats oder, wo unmittelbare staatliche Interessen bestehen, der Baudirektion gegenseitig für berechtigt und verpflichtet erklärt werden,
 
-- a. bestimmte Bauten, Anlagen, Ausstattungen und Ausrüstungen gemeinsam zu erstellen, zu betreiben und zu unterhalten sowie hiefür nötigenfalls Vorleistungen zu erbringen;
+- a. bestimmte Bauten, Anlagen, Ausstattungen und Ausrüstungen gemeinsam zu erstellen, zu betreiben und zu unterhalten sowie hiefür nötigenfalls Vorleistungen zu erbringen,
 - b. an bestehende derartige Werke gegen angemessene Entschädigung anzuschliessen.
 
 ###### § 223 II. Rechtsverhältnisse – 1. Vereinbarung
 
 <sup>1</sup> Liegt ein hinreichendes öffentliches Interesse an einem Gemeinschaftswerk vor, setzt der Gemeinderat oder die Baudirektion den Eigentümern eine angemessene Frist für den Abschluss einer Vereinbarung an, die mindestens ordnen muss:
 
-- a. die Rechtsverhältnisse am Gemeinschaftswerk;
-- b. den notwendigen Geldausgleich sowie die Verteilung der Bau-, Betriebs- und Unterhaltskosten;
+- a. die Rechtsverhältnisse am Gemeinschaftswerk,
+- b. den notwendigen Geldausgleich sowie die Verteilung der Bau-, Betriebs- und Unterhaltskosten,
 - c. den Zeitpunkt des Vollzugs der Rechtsverhältnisse und des Baus, beides allenfalls in Etappen.
 
 <sup>2</sup> Die Vereinbarung bedarf der Genehmigung durch den Gemeinderat oder durch die Baudirektion und ist als öffentlichrechtliche Eigentumsbeschränkung im Grundbuch anzumerken.
@@ -1734,8 +1734,8 @@ Planungsrechtliche Festlegungen, deren Fehlen einem Bauvorhaben entgegengehalten
 
 <sup>1</sup> Abstellplätze sind im gebotenen Ausmass zu schaffen
 
-- a. bei Neuerstellung von Bauten und Anlagen;
-- b. bei allgemeinen baulichen Änderungen, die einen erheblichen Teil der Baute oder Anlage erfassen oder durch die eine wesentlich andere Nutzung als bisher ermöglicht wird;
+- a. bei Neuerstellung von Bauten und Anlagen,
+- b. bei allgemeinen baulichen Änderungen, die einen erheblichen Teil der Baute oder Anlage erfassen oder durch die eine wesentlich andere Nutzung als bisher ermöglicht wird,
 - c. bei Nutzungsänderungen, die voraussichtlich wesentlich andere Verkehrsbedürfnisse schaffen.
 
 <sup>2</sup> Bei bestehenden Bauten und Anlagen kann ohne Zusammenhang mit Änderungen die Schaffung oder Aufhebung von Abstellplätzen verlangt werden, wenn der bisherige Zustand regelmässig Verkehrsstörungen oder andere Übelstände bewirkt oder wenn die Beschäftigtenparkplätze die festgesetzte Gesamtzahl erheblich überschreiten. Die Verpflichtung muss nach den Umständen technisch und wirtschaftlich zumutbar sein.
@@ -1754,7 +1754,7 @@ Planungsrechtliche Festlegungen, deren Fehlen einem Bauvorhaben entgegengehalten
 
 <sup>2</sup> Die Schaffung öffentlicher oder privater Gemeinschaftsanlagen und die Beteiligung hieran können vom Gemeinderat gebietsweise oder von der örtlichen Baubehörde im baurechtlichen Bewilligungsverfahren verfügt und näher geordnet werden,
 
-- a. wenn ein öffentliches Interesse, insbesondere des Verkehrs sowie des Schutzes von Wohngebieten, Natur- und Heimatschutzobjekten und Gewässern, der Schaffung von Abstellplätzen auf den einzelnen Grundstücken entgegensteht;
+- a. wenn ein öffentliches Interesse, insbesondere des Verkehrs sowie des Schutzes von Wohngebieten, Natur- und Heimatschutzobjekten und Gewässern, der Schaffung von Abstellplätzen auf den einzelnen Grundstücken entgegensteht,
 - b. wenn dem Baupflichtigen die Realerfüllung wegen der örtlichen Verhältnisse nicht möglich oder nicht zumutbar ist.
 
 <sup>3</sup> Derartige Verfügungen schliessen das Verbot ein, auf den betreffenden Grundstücken Abstellplätze zu schaffen, die nicht dem Güterumschlag, einem näher zu bestimmenden besondern Eigenbedarf oder der Parkierung zweirädriger Fahrzeuge dienen.
@@ -1809,7 +1809,7 @@ Planungsrechtliche Festlegungen, deren Fehlen einem Bauvorhaben entgegengehalten
 
 Die zulässige Ausnützung wird festgelegt:
 
-- a. durch Ausnützungs-, Überbauungs-, Freiflächen- und Baumassenziffern;
+- a. durch Ausnützungs-, Überbauungs-, Freiflächen- und Baumassenziffern,
 - b. durch die Bestimmungen über die Abstände, über die Geschosszahl sowie über den Grenzbau, das Zusammenbauen, die Gebäudelänge und die Gebäudebreite.
 
 ###### § 252 Bauweise
@@ -2002,7 +2002,7 @@ Wo die Bau- und Zonenordnung nichts anderes bestimmt, dürfen Gebäude, die nich
 
 <sup>1</sup> Der First eines Schrägdaches muss innerhalb von Ebenen liegen, die
 
-- a. unter 45° an die Schnittlinie zwischen der Dachfläche und der zugehörigen Fassade angelegt werden;
+- a. unter 45° an die Schnittlinie zwischen der Dachfläche und der zugehörigen Fassade angelegt werden,
 - b. höchstens aber bis zu einer oberen Ebene ansteigen, die unter Vorbehalt abweichender Regelungen in der Bau- und Zonenordnung in 7 m Höhe parallel zur Verbindung zwischen den massgeblichen Schnittlinien verläuft.
 
 <sup>2</sup> Ist eine Dachneigung steiler als 45°, ist die Gebäudehöhe auf die Ebene zu projizieren, die das Dach unter 45° berührt.
@@ -2075,7 +2075,7 @@ Der erlaubte Grenzbau setzt voraus,
 
 Wo nichts anderes bestimmt ist, dürfen Dachaufbauten, ausgenommen Kamine, Anlagen zur Nutzung von Sonnenenergie und kleinere technisch bedingte Aufbauten, insgesamt nicht breiter als ein Drittel der betreffenden Fassadenlänge sein, sofern sie
 
-- a. bei Schrägdächern über die tatsächliche Dachebene hinausragen;
+- a. bei Schrägdächern über die tatsächliche Dachebene hinausragen,
 - b. bei Flachdächern die für ein entsprechendes Schrägdach zulässigen Ebenen durchstossen.
 
 ###### § 293 Untergeschosse
@@ -2184,18 +2184,18 @@ Küchen dürfen ohne Abtrennung mit Wohnräumen verbunden sein, wenn sie den Erf
 
 <sup>1</sup> Eine baurechtliche Bewilligung ist nötig für:
 
-- a. die Erstellung neuer oder die bauliche Veränderung bestehender Gebäude und gleichgestellter Bauwerke;
-- b. Nutzungsänderungen bei Räumlichkeiten und Flächen, denen baurechtliche Bedeutung zukommt;
-- c. [^3] den Abbruch von Gebäuden in Kernzonen;
-- d. [^3] Anlagen, Ausstattungen und Ausrüstungen;
-- e. die Unterteilung von Grundstücken nach Erteilung einer baurechtlichen Bewilligung oder nach erfolgter Überbauung, ausgenommen bei Zwangsabtretung;
-- f. wesentliche Geländeänderungen, auch soweit sie der Gewinnung oder Ablagerung von Materialien dienen;
-- g. Änderungen der Bewirtschaftung oder Gestaltung von Grundstücken in der Freihaltezone, ausgenommen Felderbewirtschaftung und Gartenbau;
-- h. Mauern und Einfriedigungen;
-- i. Fahrzeugabstellplätze, Werk- und Lagerplätze;
-- k. Seilbahnen und andere Transportanlagen, soweit sie nicht dem Bundesrecht unterstehen;
-- l. Aussenantennen;
-- m. Reklameanlagen;
+- a. die Erstellung neuer oder die bauliche Veränderung bestehender Gebäude und gleichgestellter Bauwerke,
+- b. Nutzungsänderungen bei Räumlichkeiten und Flächen, denen baurechtliche Bedeutung zukommt,
+- c. [^3] den Abbruch von Gebäuden in Kernzonen,
+- d. [^3] Anlagen, Ausstattungen und Ausrüstungen,
+- e. die Unterteilung von Grundstücken nach Erteilung einer baurechtlichen Bewilligung oder nach erfolgter Überbauung, ausgenommen bei Zwangsabtretung,
+- f. wesentliche Geländeänderungen, auch soweit sie der Gewinnung oder Ablagerung von Materialien dienen,
+- g. Änderungen der Bewirtschaftung oder Gestaltung von Grundstücken in der Freihaltezone, ausgenommen Felderbewirtschaftung und Gartenbau,
+- h. Mauern und Einfriedigungen,
+- i. Fahrzeugabstellplätze, Werk- und Lagerplätze,
+- k. Seilbahnen und andere Transportanlagen, soweit sie nicht dem Bundesrecht unterstehen,
+- l. Aussenantennen,
+- m. Reklameanlagen,
 - n. [^10] das Fällen von Bäumen aus den in der Bau- und Zonenordnung bezeichneten Baumbeständen.
 
 <sup>2</sup> Die Festsetzung und Genehmigung von Projekten für Verkehrsanlagen und Gewässer, die Genehmigung von Meliorationsprojekten und die Erteilung von wasserrechtlichen Konzessionen schliessen die baurechtliche Bewilligung ein. Dies gilt auch für die mit dem Projekt verbundenen notwendigen Anpassungen an privatem Grundeigentum. Die zuständige Direktion kann Vorhaben, die einer meliorationsrechtlichen Genehmigung oder einer wasserrechtlichen Konzession bedürfen, der örtlichen Baubehörde zum baurechtlichen Entscheid überweisen.[^2]
@@ -2338,9 +2338,9 @@ Mit der Ausführung eines Vorhabens darf ohne schriftliche Erlaubnis der zustän
 
 <sup>2</sup> Mit dem Befehl ist je nach dem Stand der Arbeiten und den sonstigen Umständen die Androhung zu verbinden, dass bei Säumnis
 
-- a. die Fertigstellung durch Ersatzvornahme erfolge;
-- b. die Bauarbeiten soweit durch die Gemeinde gefördert würden, als es die Sicherheit von Personen und Sachen oder der Natur- und Heimatschutz erfordern;
-- c. die bereits erstellten Bauteile eingeebnet und das Gelände in ordentlichen Stand gebracht werde;
+- a. die Fertigstellung durch Ersatzvornahme erfolge,
+- b. die Bauarbeiten soweit durch die Gemeinde gefördert würden, als es die Sicherheit von Personen und Sachen oder der Natur- und Heimatschutz erfordern,
+- c. die bereits erstellten Bauteile eingeebnet und das Gelände in ordentlichen Stand gebracht werde,
 - d. [^10] bei Arealüberbauungen die Bewilligung nach zwei Jahren dahinfalle.
 
 <sup>3</sup> Die Kosten derartiger Massnahmen trägt der Grundeigentümer.
@@ -2353,60 +2353,64 @@ Mit der Ausführung eines Vorhabens darf ohne schriftliche Erlaubnis der zustän
 
 <sup>2</sup> An Stelle der Baurekurskommission ist der Regierungsrat Rekursinstanz, sofern angefochten sind:
 
-- a. staatliche Anordnungen für Objekte des Natur- und Heimatschutzes;
-- b. Anordnungen im Zusammenhang mit Sanierungen, die von staatlichen Behörden in Anwendung von Umweltschutz- oder Gewässerschutzrecht eingeleitet werden;
+- a. staatliche Anordnungen für Objekte des Natur- und Heimatschutzes,
+- b. Anordnungen im Zusammenhang mit Sanierungen, die von staatlichen Behörden in Anwendung von Umweltschutz- oder Gewässerschutzrecht eingeleitet werden,
 - c. Anordnungen von Direktionen in Anwendung dieses Gesetzes sowie des Umweltschutz-, Gewässerschutz-, Wasserwirtschafts-, Forst-, Energie- und Strassenrechts, die nicht mit einer Bewilligung der örtlichen Baubehörde verbunden sind.
 
 <sup>3</sup> Die zuständige Direktion des Regierungsrates ist die Rekursinstanz für Anordnungen ihrer Ämter im Sinne von Abs. 2 lit. c.
 
 <sup>4</sup> Vor der Behandlung von Beschwerden gegen Entscheide über Bau- und Zonenordnungen, Sonderbauvorschriften, Gestaltungspläne oder Erschliessungspläne veranlasst das Verwaltungsgericht die Baudirektion, für den Genehmigungsentscheid zu sorgen.
 
+<sup>5</sup> Die Baurekurskommissionen sind ausserdem zuständig für landwirtschaftliche Streitigkeiten gemäss den §§ 68 ff. des Landwirtschaftsgesetzes[^11].[^25]
+
 ###### § 330 II. Abweichungen – 1. Baurekurskommission als einzige Instanz
 
 Die Baurekurskommission entscheidet als einzige Instanz Streitigkeiten über
 
-- a. die Bewertungsmethode im Quartierplanverfahren;
-- b. die Stundung von Leistungen eines Privaten, die beim Vollzug eines Quartierplans fällig werden;
+- a. die Bewertungsmethode im Quartierplanverfahren,
+- b. die Stundung von Leistungen eines Privaten, die beim Vollzug eines Quartierplans fällig werden,
 - c. das Recht zur Inanspruchnahme von Nachbargrundstücken.
 
 ###### § 331 2. Baudirektion als einzige Instanz
 
 Die Baudirektion entscheidet als einzige Instanz Streitigkeiten über
 
-- a. die Vergebung der Arbeiten und Lieferungen für den Bau von Erschliessungsanlagen, Ausstattungen und Ausrüstungen, welche im Quartierplanverfahren festgesetzt wurden;
-- b. die Inanspruchnahme privater Grundstücke, Bauten und Anlagen für im öffentlichen Interesse liegende nicht staatliche Einrichtungen von geringfügiger Einwirkung auf die Grundstücknutzung;
+- a. die Vergebung der Arbeiten und Lieferungen für den Bau von Erschliessungsanlagen, Ausstattungen und Ausrüstungen, welche im Quartierplanverfahren festgesetzt wurden,
+- b. die Inanspruchnahme privater Grundstücke, Bauten und Anlagen für im öffentlichen Interesse liegende nicht staatliche Einrichtungen von geringfügiger Einwirkung auf die Grundstücknutzung,
 - c. [^22] die Einleitung von Quartierplanverfahren.
 
 ###### § 332 3. Regierungsrat als einzige Instanz
 
 Der Regierungsrat entscheidet als einzige Instanz Streitigkeiten über
 
-- a. die Pflicht der Baudirektion zur Festsetzung von Planungszonen;
-- b. die Pflicht der Baudirektion zur Festsetzung von Bau- und Niveaulinien für andere als kommunale Anlagen;
+- a. die Pflicht der Baudirektion zur Festsetzung von Planungszonen,
+- b. die Pflicht der Baudirektion zur Festsetzung von Bau- und Niveaulinien für andere als kommunale Anlagen,
 - c. die Inanspruchnahme privater Grundstücke, Bauten und Anlagen für im öffentlichen Interesse liegende staatliche Einrichtungen von geringfügiger Einwirkung auf die Grundstücknutzung.
 
 ###### § 333 B. Baurekurskommissionen – I. Zahl und örtliche Zuständigkeit
 
 <sup>1</sup> Der Kanton wird in folgende vier Baurekurskreise aufgeteilt:[^3]
 
-- I. Kreis: Bezirke Zürich, Dielsdorf und Dietikon;
-- II. Kreis: Bezirke Affoltern, Horgen und Meilen;
-- III. Kreis: Bezirke Hinwil, Uster und Pfäffikon;
+- I. Kreis: Bezirke Zürich, Dielsdorf und Dietikon,
+- II. Kreis: Bezirke Affoltern, Horgen und Meilen,
+- III. Kreis: Bezirke Hinwil, Uster und Pfäffikon,
 - IV. Kreis: Bezirke Winterthur, Andelfingen und Bülach.
 
 <sup>2</sup> Für jeden Baurekurskreis ist eine Baurekurskommission örtlich zuständig.
 
+<sup>3</sup> Zudem besteht eine Abteilung für landwirtschaftliche Streitigkeiten.[^25]
+
 ###### § 334 II. Zusammensetzung und Wahl
 
-<sup>1</sup> Die Baurekurskommissionen bestehen aus je vier Mitgliedern sowie aus insgesamt sechs in allen Kommissionen einsetzbaren Ersatzmitgliedern.[^25]
+<sup>1</sup> Die Baurekurskommissionen bestehen aus je vier Mitgliedern sowie aus insgesamt zwölf in allen Kommissionen einsetzbaren Ersatzmitgliedern.[^26]
 
-<sup>2</sup> Der Kantonsrat wählt die Mitglieder, die Präsidenten und die Ersatzmitglieder auf eine Amtsdauer von vier Jahren.[^25]
+<sup>2</sup> Der Kantonsrat wählt die Präsidenten, die weiteren Mitglieder und die Ersatzmitglieder der Baurekurskommissionen sowie die Mitglieder der Abteilung für landwirtschaftliche Streitigkeiten auf eine Amtsdauer von vier Jahren. Bei der Wahl der Mitglieder der Abteilung für landwirtschaftliche Streitigkeiten achtet er auf eine gleichmässige Vertretung der Regionen des Kantons.[^26]
 
 <sup>3</sup> Der Regierungsrat kann vollamtliche Stellen schaffen.
 
-<sup>4</sup> Für das Verfahren und die Wählbarkeit gilt das Gesetz über die politischen Rechte[^26][^27], für den Ausstand das Gerichtsverfassungsgesetz[^28].
+<sup>4</sup> Für das Verfahren und die Wählbarkeit gilt das Gesetz über die politischen Rechte[^27][^28], für den Ausstand das Gerichtsverfassungsgesetz[^29].
 
-###### § 335[^25] III. Besetzung
+###### § 335[^30] III. Besetzung
 
 <sup>1</sup> Die Baurekurskommissionen treffen ihren Entscheid in Dreierbesetzung.
 
@@ -2418,13 +2422,13 @@ Der Regierungsrat entscheidet als einzige Instanz Streitigkeiten über
 
 <sup>2</sup> Erachtet die Baurekurskommission im Zusammenhang mit hängigen Rekursverfahren aufsichtsrechtliche Massnahmen als angezeigt, gibt sie der zuständigen Direktion[^4] davon Kenntnis.
 
-###### § 337 V. Kanzlei-wesen
+###### § 337 V. Kanzleiwesen
 
 <sup>1</sup> Die Kanzleigeschäfte der Baurekurskommissionen werden durch eine zentrale Kanzlei geführt.
 
 <sup>2</sup> Der Sitz der Baurekurskommissionen befindet sich am Ort der zentralen Kanzlei.
 
-<sup>3</sup> Das juristische und administrative Personal wird vom Regierungsrat oder von der von diesem bezeichneten nachgeordneten Instanz angestellt.[^29]
+<sup>3</sup> Das juristische und administrative Personal wird vom Regierungsrat oder von der von diesem bezeichneten nachgeordneten Instanz angestellt.[^31]
 
 ###### § 338 VI. Geschäftsgang und Aufsicht
 
@@ -2432,7 +2436,7 @@ Der Regierungsrat ordnet und überwacht den Geschäftsgang der Baurekurskommissi
 
 ###### § 338a C. Rekurs- und Beschwerdelegitimation
 
-<sup>1</sup> Zum Rekurs und zur Beschwerde ist berechtigt, wer durch die angefochtene Anordnung berührt ist und ein schutzwürdiges Interesse an ihrer Aufhebung oder Änderung hat. Dasselbe gilt für die Anfechtung von Erlassen.[^30]
+<sup>1</sup> Zum Rekurs und zur Beschwerde ist berechtigt, wer durch die angefochtene Anordnung berührt ist und ein schutzwürdiges Interesse an ihrer Aufhebung oder Änderung hat. Dasselbe gilt für die Anfechtung von Erlassen.[^32]
 
 <sup>2</sup> Zum Rekurs und zur Beschwerde gegen Anordnungen und Erlasse, soweit sie sich auf den III. Titel oder § 238 Abs. 2 stützen, sowie gegen Bewilligungen für Bauten und Anlagen ausserhalb der Bauzonen sind auch gesamtkantonal tätige Vereinigungen berechtigt, die sich seit wenigstens zehn Jahren im Kanton statutengemäss dem Natur- und Heimatschutz oder verwandten, rein ideellen Zielen widmen. Die nämliche Befugnis steht diesen Vereinigungen zu gegen die Festsetzung von überkommunalen Gestaltungsplänen ausserhalb der Bauzonen.[^3]
 
@@ -2442,7 +2446,7 @@ Der Regierungsrat ordnet und überwacht den Geschäftsgang der Baurekurskommissi
 
 <sup>2</sup> Über den Umfang der aufschiebenden Wirkung entscheidet auf Gesuch einer Partei oder von Amtes wegen der Präsident der Rekurs- oder Beschwerdeinstanz endgültig.
 
-###### § 339a[^31] E. Behandlungsfristen
+###### § 339a[^33] E. Behandlungsfristen
 
 <sup>1</sup> Die kantonalen Behörden entscheiden über ein Rechtsmittel innert sechs Monaten nach dessen Eingang.
 
@@ -2452,7 +2456,7 @@ Der Regierungsrat ordnet und überwacht den Geschäftsgang der Baurekurskommissi
 
 ###### § 340 Strafen
 
-<sup>1</sup> Wer gegen dieses Gesetz oder ausführende Verfügungen vorsätzlich verstösst, wird unter Vorbehalt des gemeinen Strafrechts[^32] mit Busse bis zu Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe bestraft.[^33]
+<sup>1</sup> Wer gegen dieses Gesetz oder ausführende Verfügungen vorsätzlich verstösst, wird unter Vorbehalt des gemeinen Strafrechts[^34] mit Busse bis zu Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe bestraft.[^35]
 
 <sup>2</sup> Handelt der Täter fahrlässig, ist die Strafe Busse bis zu Fr. 5000.
 
@@ -2514,7 +2518,7 @@ Das Baugesetz für Ortschaften mit städtischen Verhältnissen vom 23. April 189
 
 ###### § 349 2. Änderungen
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^34]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^36]
 
 ###### § 350[^5] B. Ausnahmen
 
@@ -2554,19 +2558,19 @@ Nach den bisherigen Vorschriften nicht bewilligungsbedürftige Vorhaben unterlie
 
 <sup>1</sup> Bestehende Bauten und Anlagen, die Bauvorschriften widersprechen, dürfen umgebaut, erweitert und anderen Nutzungen zugeführt werden, sofern sie sich für eine zonengemässe Nutzung nicht eignen, wenn keine überwiegenden öffentlichen oder nachbarlichen Interessen entgegenstehen. Für neue oder weiter gehende Abweichungen von Vorschriften bleiben die erforderlichen Ausnahmebewilligungen vorbehalten.[^3]
 
-<sup>2</sup> <sup>. . .23</sup>
+<sup>2</sup> . . .[^5]
 
 <sup>3</sup> <sup>. . .34</sup>
 
 <sup>4</sup> Die baurechtliche Bewilligung kann verlangen, dass Verbesserungen gegenüber dem bestehenden Zustand vorgenommen werden, die im öffentlichen Interesse liegen und nach den Umständen zumutbar sind.
 
-<sup>5</sup> Bauvorschriften, die eine zweckmässige Anpassung bestehender Bauten und Anlagen an Vorschriften im überwiegenden öffentlichen Interesse nicht zulassen, können durch Verordnung entsprechend gemildert werden. Nachbarn dürfen nicht unzumutbar benachteiligt werden. Solange keine Verordnung darüber besteht, sind Anpassungen im Einzelfall zulässig.[^35]
+<sup>5</sup> Bauvorschriften, die eine zweckmässige Anpassung bestehender Bauten und Anlagen an Vorschriften im überwiegenden öffentlichen Interesse nicht zulassen, können durch Verordnung entsprechend gemildert werden. Nachbarn dürfen nicht unzumutbar benachteiligt werden. Solange keine Verordnung darüber besteht, sind Anpassungen im Einzelfall zulässig.[^37]
 
 ###### § 358 II. Von Amtes wegen
 
 Verbesserungen können unabhängig von Änderungsbegehren des Grundeigentümers angeordnet werden, wenn dadurch erhebliche polizeiliche Missstände beseitigt werden.
 
-###### § 358a[^36] E. Bauten und Anlagen ausserhalb der Bauzonen
+###### § 358a[^38] E. Bauten und Anlagen ausserhalb der Bauzonen
 
 <sup>1</sup> Ausserhalb der Bauzonen dürfen Bauten und Anlagen nach Massgabe des Bundesrechts errichtet, geändert, erweitert oder wieder aufgebaut werden.
 
@@ -2581,19 +2585,19 @@ Verbesserungen können unabhängig von Änderungsbegehren des Grundeigentümers 
 
 <sup>1</sup> Der Regierungsrat erlässt die erforderlichen Verordnungen, insbesondere über
 
-- a. die einheitliche Darstellung der Richt- und Nutzungsplanungen;
-- b. die Staatsbeiträge an nachgeordnete Planungen;
-- c. die Einzelheiten der Quartierplangestaltung und des Quartierplanverfahrens;
-- d. die nähere Umschreibung der Begriffe und Inhalte der baurechtlichen Institute sowie über die Mess- und Berechnungsweisen;
-- e. die Verschärfung oder Milderung der Bauvorschriften für besondere Bauten und Anlagen;
-- f. die Ausführung von Bauarbeiten;
-- g. die Inanspruchnahme öffentlichen staatlichen Grundes für private Zwecke;
-- h. die technischen und übrigen Anforderungen an Bauten, Anlagen, Ausstattungen und Ausrüstungen sowie die erforderliche Zahl von Fahrzeugabstellplätzen;
-- i. die Anforderungen an die Verkehrssicherheit und die Sicherheit von Strassenkörpern;
-- k. den Abstand von Mauern, Einfriedigungen und Pflanzungen von Strassen;
-- l. das baurechtliche Verfahren;
-- m. den Geschäftsgang der Baurekurskommissionen;
-- n. die kommunalen Erholungsflächen;
+- a. die einheitliche Darstellung der Richt- und Nutzungsplanungen,
+- b. die Staatsbeiträge an nachgeordnete Planungen,
+- c. die Einzelheiten der Quartierplangestaltung und des Quartierplanverfahrens,
+- d. die nähere Umschreibung der Begriffe und Inhalte der baurechtlichen Institute sowie über die Mess- und Berechnungsweisen,
+- e. die Verschärfung oder Milderung der Bauvorschriften für besondere Bauten und Anlagen,
+- f. die Ausführung von Bauarbeiten,
+- g. die Inanspruchnahme öffentlichen staatlichen Grundes für private Zwecke,
+- h. die technischen und übrigen Anforderungen an Bauten, Anlagen, Ausstattungen und Ausrüstungen sowie die erforderliche Zahl von Fahrzeugabstellplätzen,
+- i. die Anforderungen an die Verkehrssicherheit und die Sicherheit von Strassenkörpern,
+- k. den Abstand von Mauern, Einfriedigungen und Pflanzungen von Strassen,
+- l. das baurechtliche Verfahren,
+- m. den Geschäftsgang der Baurekurskommissionen,
+- n. die kommunalen Erholungsflächen,
 - o. den Natur- und Heimatschutz.
 
 <sup>2</sup> Die Bestimmungen über die in lit. d, e, k, n und o genannten Sachverhalte bedürfen der Genehmigung durch den Kantonsrat.
@@ -2610,7 +2614,7 @@ Verbesserungen können unabhängig von Änderungsbegehren des Grundeigentümers 
 
 ###### § 361 Inkraftsetzung
 
-Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft. Dabei ist der Regierungsrat befugt, die Bestimmungen des Gesetzes örtlich und sachlich stufenweise in Kraft zu setzen[^37].
+Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft. Dabei ist der Regierungsrat befugt, die Bestimmungen des Gesetzes örtlich und sachlich stufenweise in Kraft zu setzen[^39].
 
 ## Übergangsbestimmungen G vom 1. September 1991 (OS 51, 817)
 
@@ -2697,18 +2701,20 @@ Gebäude, die nicht für den dauernden Aufenthalt von Menschen bestimmt sind und
 [^22]: Eingefügt durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
 [^23]: LS 271.
 [^24]: Fassung gemäss Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (OG RR) vom 6. Juni 2005 (OS 60, 334; ABl 2004, 41). In Kraft seit 1. Januar 2006 (OS 60, 344).
-[^25]: Fassung gemäss G vom 28. September 1997 (OS 54, 372). In Kraft seit 1. Januar 1998 (OS 54, 417).
-[^26]: LS 161.
-[^27]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^28]: LS 211.1.
-[^29]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^30]: Eingefügt durch G vom 20. Mai 1984 (OS 49, 113). In Kraft seit 1. Januar 1985 (OS 49, 193).
-[^31]: Eingefügt durch G vom 27. Oktober 2008 (OS 64, 161; ABl 2008, 486). In Kraft seit 1. Juli 2009.
-[^32]: SR 311.0.
-[^33]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^34]: Text siehe OS 45, 643 ff. und OS 51, 848.
-[^35]: Eingefügt durch Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit 1. Januar 1984 (OS 48, 844).
-[^36]: Eingefügt durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
-[^37]: Vgl. auch OS 46, 41 und 833.
-[^38]: LS 131.1.
-[^39]: Aufgehoben durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
+[^25]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^26]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^27]: LS 161.
+[^28]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^29]: LS 211.1.
+[^30]: Fassung gemäss G vom 28. September 1997 (OS 54, 372). In Kraft seit 1. Januar 1998 (OS 54, 417).
+[^31]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^32]: Eingefügt durch G vom 20. Mai 1984 (OS 49, 113). In Kraft seit 1. Januar 1985 (OS 49, 193).
+[^33]: Eingefügt durch G vom 27. Oktober 2008 (OS 64, 161; ABl 2008, 486). In Kraft seit 1. Juli 2009.
+[^34]: SR 311.0.
+[^35]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^36]: Text siehe OS 45, 643 ff. und OS 51, 848.
+[^37]: Eingefügt durch Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit 1. Januar 1984 (OS 48, 844).
+[^38]: Eingefügt durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
+[^39]: Vgl. auch OS 46, 41 und 833.
+[^40]: LS 131.1.
+[^41]: Aufgehoben durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
