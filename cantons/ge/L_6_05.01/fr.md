@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.01"
 title: "Règlement sur la passation des marchés publics"
 lang: "fr"
-version: "2010-03-11"
-source: "https://www.lexfind.ch/tolv/173385/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/173387/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31235"
 format: "pdf"
 ---
@@ -441,144 +441,172 @@ Art. 62 Dispositions transitoires
 Le présent règlement ne s'applique pas aux procédures en cours au moment de son entrée en vigueur. Les procédures sont en cours dès la publication de l'avis d'appel d'offres ou dès
 l'envoi de l'invitation à soumissionner.
 
-ANNEXE 1a
-Seuils en CHF (DTS) selon les dispositions de l’Accord OMC sur les marchés publics (AMP)
-
-Autorités adjudicatrices
-
-Marchés de Marchés de
-fournitures services
+ANNEXE 1a(3)
+Seuils en F (DTS) selon les dispositions de l’Accord OMC sur les marchés publics (AMP)
 
 Marchés de
 construction
 (valeur totale de l'ouvrage)
 
-Cantons
-
-383 000
-(200 000)
-
-383 000
-(200 000)
-
-9 575 000
-(5 000 000)
-
-Autorités/entreprises publiques dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications
-
-766 000
-(400 000)
-
-766 000
-(400 000)
-
-9 575 000
-(5 000 000)
-
-ANNEXE 1b
-Seuils en CHF (Euro) selon les dispositions de l'Accord bilatéral entre la Communauté européenne et la Confédération sur certains aspects relatifs aux marchés publics
-
-Marchés Marchés
-de
-de
-fournitures services
+Marchés de
+fournitures
 
 Marchés de
-construction
-(valeur totale de
-l'ouvrage)
+services
 
-Communes
+Cantons
 
-383 000 383 000
-(240 000) (240 000)
+8 700 000 F
+(5 000 000 DTS)
 
-9 575 000
-(6 000 000)
+350 000 F
+(200 000 DTS)
 
-Entreprises privées ayant des droits spéciaux ou exclusifs dans les secteurs de l’eau, de l’énergie et du transport (y compris les
-téléphériques et les remonte-pentes)
+350 000 F
+(200 000 DTS)
 
-766 000 766 000
-(480 000) (480 000)
+Autorités et entreprises publiques dans les secteurs de l’eau, de
+l’énergie, des transports et des télécommunications
 
-9 575 000
-(6 000 000)
+8 700 000 F
+(5 000 000 DTS)
 
-Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport ferroviaire et dans le secteur
-énergétique (approvisionnement en gaz et en chaleur)
+700 000 F
+(400 000 DTS)
 
-640 000 640 000
-(400 000) (400 000)
-
-8 000 000
-(5 000 000)
-
-Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications
-
-960 000 960 000
-(600 000) (600 000)
-
-8 000 000
-(5 000 000)
+700 000 F
+(400 000 DTS)
 
 Autorités adjudicatrices
 
+ANNEXE 1b(3)
+Seuils en F (Euros) selon les dispositions de l'Accord bilatéral entre la Communauté européenne et la Confédération
+sur certains aspects relatifs aux marchés publics
+Marchés de
+construction
+(valeur totale de l'ouvrage)
+
+Marchés de
+fournitures
+
+Marchés de
+services
+
+Communes
+
+8 700 000 F
+(6 000 000 €)
+
+350 000 F
+(240 000 €)
+
+350 000 F
+(240 000 €)
+
+Entreprises privées ayant des droits spéciaux ou exclusifs dans les
+secteurs de l’eau, de l’énergie et du transport
+
+8 700 000 F
+(6 000 000 €)
+
+700 000 F
+(480 000 €)
+
+700 000 F
+(480 000 €)
+
+Entreprises publiques ou privées ayant des droits spéciaux ou
+exclusifs dans le secteur du transport ferroviaire et dans le secteur
+énergétique (approvisionnement en gaz et en chaleur)
+
+8 000 000 F
+(5 000 000 €)
+
+640 000 F
+(400 000 €)
+
+640 000 F
+(400 000 €)
+
+Entreprises publiques ou privées ayant des droits spéciaux ou
+exclusifs dans le secteur des télécommunications*
+
+8 000 000 F
+(5 000 000 €)
+
+960 000 F
+(600 000 €)
+
+960 000 F
+(600 000 €)
+
+Autorités adjudicatrices
+
+*Ce secteur est exempté (ordonnance du DETEC sur l’exemption du droit des marchés publics, spécialement annexe – RS 172.056.111).
+
 ANNEXE 2
-Seuils en CHF pour des procédures applicables aux marchés non soumis aux traités internationaux
+Seuils en F pour des procédures applicables aux marchés non soumis aux traités internationaux
 Marchés de construction
 Types de
 procédure
 
-Marchés de Marchés de
+Marchés de
+fournitures
+
+Marchés de
+services
+
+Second
+œuvre
+
 Gros œuvre
-Second œuvre
-fournitures services
 et génie civil
 
 Procédure de gré à gré
 
 jusqu’à
-100 000
+100 000 F
 
 jusqu’à
-150 000
+150 000 F
 
 jusqu’à
-150 000
+150 000 F
 
 jusqu’à
-300 000
+300 000 F
 
 Procédure sur invitation
 
 jusqu’à
-250 000
+250 000 F
 
 jusqu’à
-250 000
+250 000 F
 
 jusqu’à
-250 000
+250 000 F
 
 jusqu’à
-500 000
+500 000 F
 
-Procédure ouverteProcédure sélective
-
-dès
-250 000
+Procédure ouverte
+Procédure sélective
 
 dès
-250 000
+250 000 F
 
 dès
-250 000
+250 000 F
 
 dès
-500 000
+250 000 F
+
+dès
+500 000 F
 
 ANNEXE 3
+
 Liste des marchés de construction soumis aux traités internationaux
 Classification centrale des produits (CPC)
 n° de référence
@@ -610,90 +638,118 @@ n° de référence
 
 517
 
-8. Location et crédit-bail portant sur des équipements de construction ou de démolition, travaux du personnel compris
+8. Location et crédit-bail portant sur des équipements de construction ou de démolition, travaux du
+personnel compris
 
 518
 
 ANNEXE 4
+
 Liste des marchés de services soumis aux traités internationaux
-Classification centrale
-des produits (CPC)
+Classification centrale des produits (CPC)
 n° de référence
 1.
-2.
-3.
-4.
 
 Entretien au sens large (entretien, inspection, réparations)
-Transports terrestres, y compris les transports d'argent et les services de courrier, à l'exclusion du trafic postal et du transport ferroviaire
-Transport aérien : transport de voyageurs et de marchandises, à l'exclusion des transports de courrier
 
 6112, 6122, 633, 886
-712 (sauf 71235), 7512,
-87304
+
+2.
+
+Transports terrestres, y compris les transports d'argent et les services de courrier, à l'exclusion du
+trafic postal et du transport ferroviaire
+
+712 (sauf 71235), 7512, 87304
+
+3.
+
+Transport aérien : transport de voyageurs et de marchandises, à l'exclusion des transports de
+courrier
+
 73 (sauf 7321)
 
+4.
+
 Transport de courrier par voie terrestre ou par avion (à l'exclusion du transport ferroviaire)
+
 71235, 7321
 
-5. Télécommunications (à l'exclusion des services de téléphonie vocale, de télex, de radiotéléphonie, de radiomessagerie et de télécommunication par
-satellite)
+5.
 
-752 (sauf 7524, 7525,
-7526)
+Télécommunications (à l'exclusion des services de téléphonie vocale, de télex, de radiotéléphonie,
+de radiomessagerie et de télécommunication par satellite)
 
-6. Services en matière d'assurance et services bancaires, à l'exclusion des services financiers relatifs à l'émission, à la vente, à l'achat ou au transfert de
-titres ou d'autres instruments financiers, ainsi que des services fournis par des banques centrales
+752 (sauf 7524, 7525, 7526)
+
+6.
+
+Services en matière d'assurance et services bancaires, à l'exclusion des services financiers relatifs à
+l'émission, à la vente, à l'achat ou au transfert de titres ou d'autres instruments financiers, ainsi que
+des services fournis par des banques centrales
 
 811, 812, 814
 
 7.
-8.
-9.
-10.
-11.
 
 Services informatiques et services connexes
-Services comptables, d'audit et de tenue de livres
-Etudes de marché et sondages
-Conseil en gestion et services connexes
-Architecture, aménagement urbain et architecture paysagère
 
 84
+
+8.
+
+Services comptables, d'audit et de tenue de livres
+
 862
+
+9.
+
+Etudes de marché et sondages
+
 864
+
+10. Conseil en gestion et services connexes
+
 865, 866*
-867
 
-12. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais techniques et analyses
-concernant des projets de construction
-13.
-
-Travaux d'étude (adjudication de marchés identiques à plusieurs soumissionnaires en vue d'obtenir différentes propositions de solutions)
+11. Architecture, aménagement urbain et architecture paysagère
 
 867
+
+12. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère
+scientifique et technique, essais techniques et analyses concernant des projets de construction
+
 867
 
-14. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais et analyses techniques pour
-autant qu'ils ne concernent pas des projets de construction
+13. Travaux d'étude (adjudication de marchés identiques à plusieurs soumissionnaires en vue d'obtenir
+différentes propositions de solutions)
+
 867
-15.
 
-Publicité, information et relations publiques
+14. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère
+scientifique et technique, essais et analyses techniques pour autant qu'ils ne concernent pas des
+projets de construction
 
-16. Nettoyage de bâtiments et gestion de propriétés
-17.
-18.
+867
 
-Edition et impression
-Services d'enlèvement des ordures et d'élimination des eaux usées; services d'assainissement et services analogues
-*à l'exclusion des services d'arbitrage et de conciliation
+15. Publicité, information et relations publiques
 
 871
+
+16. Nettoyage de bâtiments et gestion de propriétés
+
 874, 82201
 à 82206
+
+17. Edition et impression
+
 88442
+
+18. Services d'enlèvement des ordures et d'élimination des eaux usées; services d'assainissement et
+services analogues
+
 94
+
+*à l'exclusion des services d'arbitrage et de conciliation
 
 RSG
 
@@ -713,10 +769,13 @@ Entrée en vigueur
 
 02.04.2008
 03.03.2010
+11.06.2010
 
 10.04.2008
 11.03.2010
+01.07.2010
 
 Modifications :
 1. n. : 42/1f
 2. n.t. : 42/1f
+3. n.t. : annexe 1a, annexe 1b
