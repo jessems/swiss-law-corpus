@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/669"
 title: "Ordonnance du 12 novembre 2003 sur les aménagements visant à assurer l'accès des personnes handicapées aux transports publics (OTHand)"
 short: "OThand"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/669/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-669-20040101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/669/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-669-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des personnes handicapées aux transports publics
 151.34
 
 (OTHand)
-du 12 novembre 2003 (Etat le 22 décembre 2003)
+du 12 novembre 2003 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 15 et 23 de la loi du 13 décembre 2002 sur l’égalité pour les handicapés
@@ -147,7 +147,8 @@ fonctionnel direct avec les transports publics doivent, en toute sécurité, êt
 l’espace réservé aux passagers.
 3 Les courses et les arrêts accessibles aux personnes en chaise roulante doivent, si
 
-possible, être indiqués de manière appropriée dans les documents concernant le réseau et dans les horaires.
+possible, être indiqués de manière appropriée dans les documents concernant le
+réseau et dans les horaires.
 
 2
 
@@ -168,7 +169,7 @@ Accès à l’aide de moyens auxiliaires
 
 pour les chaises roulantes à propulsion manuelle ou électrique d’une longueur de
 120 cm au maximum, d’une largeur de 70 cm au maximum et d’un poids global de
-300 kg au maximum.
+300 kg au maximum, ainsi que pour les déambulateurs.3
 2 En règle générale, les moyens de transports publics doivent aussi être accessibles
 
 aux voyageurs qui utilisent des chaises roulantes avec moteur électrique débrayable,
@@ -183,9 +184,10 @@ Zones de séjour
 1 Les entreprises de transports publics tiennent dûment compte des risques d’exploi-
 
 tation auxquels sont particulièrement exposées les personnes handicapées lorsqu’elles se trouvent dans des équipements et des véhicules.
-2 Les éléments du mobilier des arrêts doivent être facilement reconnaissables. Les
+2 Les éléments du mobilier et les portes des arrêts doivent être facilement reconnais-
 
-abris et les salles d’attente doivent être aménagés de manière à être facilement reconnaissables et accessibles aux personnes handicapées.
+sables. Les abris et les salles d’attente doivent être aménagés de manière à être
+facilement reconnaissables et accessibles aux personnes handicapées. 4
 Art. 7
 
 Eléments de commande et toilettes
@@ -196,8 +198,8 @@ portes et les systèmes de demande d’arrêt doivent être aménagés de maniè
 accessibles aux personnes handicapées. Ils doivent être standardisés.
 2 Les toilettes doivent être aménagées de manière à être utilisables par les personnes
 
-handicapées de la vue et être accessibles, en nombre suffisant, aux personnes en
-chaise roulante.
+limitées dans leur mobilité du fait de l’âge et par les personnes malvoyantes. Elles
+doivent être accessibles, en nombre suffisant, aux personnes en chaise roulante. 5
 Art. 8
 
 Dispositions d’exécution
@@ -205,6 +207,17 @@ Dispositions d’exécution
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication édicte des dispositions sur les exigences techniques imposées pour
 l’aménagement des gares, des arrêts, des aérodromes, des systèmes de communication, des systèmes d’émission de billets et des véhicules.
+
+3
+4
+5
+
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er juillet 2010
+(RO 2009 5931).
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er juillet 2010
+(RO 2009 5931).
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er juillet 2010
+(RO 2009 5931).
 
 3
 
@@ -237,12 +250,12 @@ l’entrée en vigueur de la présente ordonnance (art. 23 LHand).
 sont prises avant la date jugée judicieuse du point de vue de l’économie d’entreprise.
 L’Office fédéral des transports (office) décide du caractère anticipé des mesures. Ce
 faisant, il tient compte des taux d’amortissement visés à l’art. 11 de l’ordonnance du
-DETEC du 18 décembre 1995 concernant la comptabilité des entreprises concessionnaires3.
+DETEC du 18 décembre 1995 concernant la comptabilité des entreprises concessionnaires6.
 Art. 10
 
 Clé de financement
 
-La répartition financière entre la Confédération et les cantons est régie par les principes fixés dans la loi du 20 décembre 1957 sur les chemins de fer4.
+La répartition financière entre la Confédération et les cantons est régie par les principes fixés dans la loi du 20 décembre 1957 sur les chemins de fer7.
 Art. 11
 
 Trafic régional et offres commandées
@@ -251,15 +264,15 @@ Trafic régional et offres commandées
 
 les aides financières de la Confédération et des cantons seront régies par la clé de
 répartition pour les indemnités visée à l’art. 3, al. 4, de l’ordonnance du 18 décembre
-1995 sur les parts cantonales dans les indemnités et les aides financières pour le trafic régional5.
+1995 sur les parts cantonales dans les indemnités et les aides financières pour le trafic régional8.
 2 En règle générale, les aides financières ne sont accordées que pour les offres de
 
 transport commandées par la Confédération de concert avec les cantons ou par la
 seule Confédération. L’office statue sur les exceptions après accord avec l’Administration fédérale des finances.
 
-3
-4
-5
+6
+7
+8
 
 4
 
@@ -284,9 +297,10 @@ Echelonnement
 
 financières ne sont accordées que pour les mesures de réalisation du réseau primaire
 (art. 13 à 16).
-2 Les lacunes actuelles des chaînes de transport doivent être comblées dans la se-
+2 Les
 
-conde moitié du délai d’adaptation de 20 ans fixé à l’art. 22, al. 1, LHand.
+lacunes actuelles des chaînes de transport doivent être comblées dans la
+seconde moitié du délai d’adaptation de 20 ans fixé à l’art. 22, al. 1, LHand.
 Art. 13
 
 Réseau primaire
@@ -401,7 +415,8 @@ Programme de réalisation
 
 présentent à l’office un programme de réalisation indiquant comment les exigences
 techniques peuvent être remplies dans le délai d’adaptation accordé. Les parties du
-réseau primaire qui présentent de l’importance pour les entreprises doivent faire partie du programme de réalisation.
+réseau primaire qui présentent de l’importance pour les entreprises doivent faire
+partie du programme de réalisation.
 2 Le programme de réalisation doit présenter, parmi les mesures destinées è rendre
 
 l’offre accessible aux personnes handicapées:
@@ -549,7 +564,7 @@ Versement et restitution
 des crédits disponibles.
 2 Pour le reste, le versement et la restitution des aides financières fédérales sont régis
 
-par les dispositions de la loi du 5 octobre 1990 sur les subventions6.
+par les dispositions de la loi du 5 octobre 1990 sur les subventions9.
 Art. 25
 
 Conditions et charges
@@ -559,7 +574,7 @@ Conditions et charges
 tions.
 2 Il veille à ce que les charges soient exécutées et les conditions remplies.
 
-6
+9
 
 8
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/669"
 title: "Verordnung vom 12. November 2003 über die behindertengerechte Gestaltung des öffentlichen Verkehrs (VböV)"
 short: "VböV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/669/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-669-20040101-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/669/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-669-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des öffentlichen Verkehrs
 151.34
 
 (VböV)
-vom 12. November 2003 (Stand am 22. Dezember 2003)
+vom 12. November 2003 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 und 23 des Behindertengleichstellungsgesetzes
@@ -151,8 +151,8 @@ Zugang mit Hilfsmitteln
 
 1 Der Zugang zu Einrichtungen und Fahrzeugen des öffentlichen Verkehrs muss für
 
-Hand- und Elektrorollstühle mit einer Länge von bis zu 120 cm, einer Breite von bis
-zu 70 cm und einem Gesamtgewicht von bis zu 300 kg gewährleistet sein.
+Hand- und Elektro-Rollstühle mit einer Länge von bis zu 120 cm, einer Breite von
+
 2
 
 2
@@ -163,6 +163,8 @@ Behindertengerechte Gestaltung des öffentlichen Verkehrs
 
 151.34
 
+bis zu 70 cm und einem Gesamtgewicht von bis zu 300 kg sowie für Rollatoren
+gewährleistet sein.3
 2 Die Benützung der öffentlichen Verkehrsmittel soll in der Regel auch für Rollstüh-
 
 le mit kuppelbaren elektrischen Antriebsgeräten, für Behinderten-Elektroscooter und
@@ -179,10 +181,10 @@ Aufenthalt
 Unternehmen des öffentlichen Verkehrs tragen den Risiken des Betriebs,
 denen Behinderte beim Aufenthalt in den Einrichtungen und Fahrzeugen in besonderem Ausmass ausgesetzt sind, angemessen Rechnung.
 
-2 Möblierungselemente an Haltepunkten müssen leicht erkennbar sein. Witterungs-
+2 Möblierungselemente und Türen an Haltepunkten müssen leicht erkennbar sein.
 
-unterstände und Warteräume sind für Behinderte leicht zugänglich und erkennbar
-auszugestalten.
+Witterungsunterstände und Warteräume sind für Behinderte leicht zugänglich und
+erkennbar auszugestalten.4
 Art. 7
 
 Bedienungselemente und Toiletten
@@ -191,16 +193,33 @@ Bedienungselemente und Toiletten
 
 und die Halteanforderungssysteme müssen behindertengerecht gestaltet sein. Die
 Bedienungselemente sollen standardisiert sein.
-2 Toiletten
+2 Toiletten müssen so gestaltet sein, dass sie von altersbedingt eingeschränkten und
 
-müssen sehbehindertengerecht gestaltet und in ausreichender Anzahl
-rollstuhlgängig sein.
+von sehbehinderten Personen benützt werden können. Sie müssen in ausreichender
+Anzahl rollstuhlgängig sein.5
 Art. 8
 
 Ausführungsbestimmungen
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation erlässt Bestimmungen über die technischen Anforderungen an die Gestaltung der
 Bahnhöfe, der Haltestellen, der Flugplätze, der Kommunkationssysteme, der Billettausgabe sowie der Fahrzeuge.
+
+3
+4
+5
+
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
+(AS 2009 5931).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
+(AS 2009 5931).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
+(AS 2009 5931).
+
+3
+
+151.34
+
+Grundrechte
 
 3. Kapitel: Finanzhilfen
 1. Abschnitt: Finanzierungsgrundsätze
@@ -221,21 +240,15 @@ nung gewährt (Art. 23 BehiG).
 
 werden, der aus betriebswirtschaftlicher Sicht sinnvoll wäre. Das Bundesamt für
 Verkehr (Bundesamt) entscheidet über die Vorzeitigkeit einer Massnahme. Dabei
-3
-
-151.34
-
-Grundrechte
-
 berücksichtigt es die Abschreibungssätze nach Artikel 11 der Verordnung des
-UVEK vom 18. Dezember 19953 über das Rechnungswesen der konzessionierten
+UVEK vom 18. Dezember 19956 über das Rechnungswesen der konzessionierten
 Unternehmen.
 Art. 10
 
 Finanzierungsschlüssel
 
 Die finanzielle Aufteilung zwischen Bund und Kantonen richtet sich nach den
-Grundsätzen des Eisenbahngesetzes vom 20. Dezember 19574.
+Grundsätzen des Eisenbahngesetzes vom 20. Dezember 19577.
 Art. 11
 
 Regionalverkehr und bestellte Angebote
@@ -243,7 +256,7 @@ Regionalverkehr und bestellte Angebote
 1 Werden Fahrzeuge des Regionalverkehrs umgerüstet oder neu beschafft, so richten
 
 sich die Finanzhilfen des Bundes und der Kantone nach dem Verteilschlüssel für die
-Abgeltungen gemäss Artikel 3 Absatz 4 der Verordnung vom 18. Dezember 19955
+Abgeltungen gemäss Artikel 3 Absatz 4 der Verordnung vom 18. Dezember 19958
 über die Anteile der Kantone an die Abgeltungen und Finanzhilfen im Regionalverkehr.
 2 Finanzhilfen werden in der Regel nur für vom Bund allein oder gemeinsam mit
 
@@ -258,6 +271,21 @@ Etappierung
 1 Finanzhilfen werden in den ersten 10 Jahren nach Inkrafttreten des BehiG nur für
 
 Massnahmen zur Realisierung des Grobnetzes (Art. 13–16) gewährt.
+
+6
+7
+8
+
+4
+
+SR 742.221
+SR 742.101
+SR 742.101.2
+
+Behindertengerechte Gestaltung des öffentlichen Verkehrs
+
+151.34
+
 2 In
 
 den zweiten zehn Jahren der 20-jährigen Anpassungsfrist nach Artikel 22
@@ -268,13 +296,6 @@ Art. 13
 Grobnetz
 
 Zum Grobnetz gehören Angebote mit:
-
-3
-4
-5
-
-4
-
 a.
 
 Linien, deren Züge auf allen Kursen durch Zugpersonal begleitet sind;
@@ -289,15 +310,7 @@ c.
 Bus-, Tram-, Schifffahrts- und Seilbahnlinien des Regionalverkehrs, soweit
 die Voraussetzungen nach Artikel 16 erfüllt sind.
 
-SR 742.221
-SR 742.101
-SR 742.101.2
-
-Behindertengerechte Gestaltung des öffentlichen Verkehrs
-
 Art. 14
-
-151.34
 
 Angebote mit begleiteten Zügen
 
@@ -324,9 +337,9 @@ c.
 
 anderem nachgewiesenem Bedürfnis.
 
-2 Abweichungen von diesen Anforderungen sind aus betrieblichen oder wirtschaftli-
+2 Abweichungen von diesen Anforderungen sind aus betrieblichen oder wirtschaft-
 
-chen Gründen zulässig, wenn ein Angebot besteht, das einen zumutbaren Umweg
+lichen Gründen zulässig, wenn ein Angebot besteht, das einen zumutbaren Umweg
 bedingt, oder wenn schwierige räumliche Verhältnisse eine behindertengerechte
 Anpassung eines Haltepunktes nicht erlauben.
 3 Bei Taktintervallen von 30 Minuten und mehr muss jeder Kurs für Behinderte
@@ -344,6 +357,13 @@ des Regionalverkehrs
 1 Die Benützung von Bussen, Trams, Schiffen und Seilbahnen des Regionalverkehrs
 
 muss für Behinderte grundsätzlich gewährleistet sein.
+
+5
+
+151.34
+
+Grundrechte
+
 2 Bei Taktintervallen von 30 Minuten und mehr muss jeder Kurs für Behinderte
 
 zugänglich sein. Bei kürzeren Taktintervallen muss jeder zweite Kurs zugänglich
@@ -371,12 +391,6 @@ Haltepunktes der gleichen Linie befinden.
 4 Die Beförderung darf nicht von einer Voranmeldung abhängig gemacht werden,
 
 wenn diese Pflicht nicht auch für die übrigen Reisenden gilt.
-
-5
-
-151.34
-
-Grundrechte
 
 3. Abschnitt: Verfahren
 Art. 17
@@ -415,7 +429,14 @@ ausserhalb des üblichen Investitionsrhythmus in den zweiten 10 Jahren der
 
 Inkrafttreten dieser Verordnung eingereicht werden. In begründeten Fällen kann das
 Bundesamt diese Frist verlängern.
+
+6
+
+Behindertengerechte Gestaltung des öffentlichen Verkehrs
+
 Art. 18
+
+151.34
 
 Umsetzungskonzept
 
@@ -432,8 +453,6 @@ Gesuch
 1 Der Gesuchsteller reicht das Beitragsgesuch dem Bundesamt im Doppel ein.
 2 Das Gesuch muss enthalten:
 
-6
-
 a.
 
 bei der vorzeitigen Anpassung von öffentlich zugänglichen Einrichtungen
@@ -443,11 +462,7 @@ b.
 
 bei vorzeitiger Umrüstung oder Neuanschaffung von Fahrzeugen die üblichen Offertunterlagen;
 
-Behindertengerechte Gestaltung des öffentlichen Verkehrs
-
 c.
-
-151.34
 
 eine Auflistung der auf die Projekte anwendbaren Normen gemäss den entsprechenden Ausführungsbestimmungen mit der Angabe, inwiefern diese
 Normen erfüllt werden.
@@ -490,7 +505,12 @@ Fahrzeugen.
 
 3 Das Bundesamt bestimmt im Einzelfall die anrechenbaren Kosten.
 
+7
+
+151.34
 Art. 22
+
+Grundrechte
 
 A-fonds-perdu-Beiträge und Darlehen
 
@@ -512,11 +532,6 @@ Zusicherungen
 Bundesamt prüft die Beitragsgesuche anhand einheitlicher Kriterien. Bei
 einem positiven Ergebnis kann es Finanzhilfen im Rahmen der verfügbaren Kredite
 zusichern.
-7
-
-151.34
-
-Grundrechte
 
 2 Das Bundesamt führt eine Übersicht über die zugesicherten Beiträge und Darlehen.
 
@@ -531,7 +546,7 @@ Rahmen der verfügbaren Mittel.
 2 Im
 
 Übrigen richten sich Auszahlung und Rückforderung der Finanzhilfen des
-Bundes nach den Bestimmungen des Subventionsgesetzes vom 5. Oktober 19906.
+Bundes nach den Bestimmungen des Subventionsgesetzes vom 5. Oktober 19909.
 
 Art. 25
 
@@ -546,7 +561,7 @@ gungen festlegen.
 Art. 26
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-6
+9
 
 8
 

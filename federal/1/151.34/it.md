@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/669"
 title: "Ordinanza del 12 novembre 2003 concernente la concezione di una rete di trasporti pubblici conforme alle esigenze dei disabili (OTDis)"
 short: "OTDis"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/669/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-669-20040101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/669/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-669-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente la concezione di una rete di trasporti pubblici
 conforme alle esigenze dei disabili
 (OTDis)
-del 12 novembre 2003 (Stato 22 dicembre 2003)
+del 12 novembre 2003 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 e 23 della legge del 13 dicembre 20021 sui disabili (LDis),
@@ -116,11 +116,9 @@ Principi
 1 I disabili in grado di utilizzare gli spazi pubblici in modo autonomo dovrebbero
 
 poter accedere autonomamente anche alle prestazioni dei trasporti pubblici.
-2 Se
+2 Se l’autonomia non può essere garantita con misure tecniche, le imprese dei tra-
 
-l’autonomia non può essere garantita con misure tecniche, le imprese dei
-trasporti pubblici impiegano personale che fornisce la necessaria assistenza.
-
+sporti pubblici impiegano personale che fornisce la necessaria assistenza.
 3 Le imprese dei trasporti pubblici rinunciano per quanto possibile ad un obbligo di
 
 preavviso applicabile unicamente ai disabili.
@@ -144,15 +142,17 @@ Accesso con mezzi ausiliari
 
 1 L’accesso alle infrastrutture e ai veicoli dei trasporti pubblici dev’essere garantito
 
-alle sedie a rotelle con o senza motore elettrico, di una lunghezza massima di
+alle sedie a rotelle con o senza motore elettrico di una lunghezza massima di
 120 cm, una larghezza massima di 70 cm e un peso complessivo non superiore a
-300 kg.
-
+300 kg nonché ai deambulatori.3
 2
+3
 
 2
 
 RS 742.101
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° lug. 2010
+(RU 2009 5931).
 
 Concezione di una rete di trasporti pubblici conforme alle esigenze dei disabili
 
@@ -171,10 +171,9 @@ Spazi di sosta
 1 Le imprese dei trasporti pubblici tengono opportunamente conto dei rischi d’eser-
 
 cizio ai quali i disabili sono particolarmente esposti durante la loro sosta nelle infrastrutture e nei veicoli.
-2 Gli elementi dell’arredo nelle fermate devono essere facilmente riconoscibili. Le
+2 Gli elementi dell’arredo e le porte nelle fermate devono essere facilmente ricono-
 
-pensiline e le sale d’aspetto devono essere facilmente accessibili e individuabili da
-parte dei disabili.
+scibili. Le pensiline e le sale d’aspetto devono essere facilmente accessibili e individuabili da parte dei disabili.4
 Art. 7
 
 Comandi e servizi igienici
@@ -183,9 +182,10 @@ Comandi e servizi igienici
 
 i sistemi di richiesta di fermata devono essere concepiti in modo conforme alle
 esigenze dei disabili. I comandi dovrebbero essere standardizzati.
-2 I servizi igienici devono essere conformi alle esigenze degli ipovedenti ed essere
+2 I servizi igienici devono essere conformi alle esigenze delle persone con limita-
 
-accessibili, in numero sufficiente, ai disabili su sedia a rotelle.
+zioni dovute all’età e degli ipovedenti. Devono inoltre essere accessibili, in numero
+sufficiente, ai disabili su sedia a rotelle.5
 Art. 8
 
 Disposizioni d’esecuzione
@@ -207,34 +207,40 @@ zate anticipatamente.
 
 relative alla concezione di una rete di trasporti pubblici conforme alle esigenze dei
 disabili.
-3 Gli aiuti finanziari sono concessi solo in un periodo di 20 anni dopo l’entrata in
-vigore della presente ordinanza (art. 23 LDis).
-4 Per misure realizzate anticipatamente si intendono le misure adottate prima del
+4
+5
 
-momento considerato opportuno dal punto di vista economico-aziendale. L’Ufficio
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° lug. 2010
+(RU 2009 5931).
+Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° lug. 2010
+(RU 2009 5931).
+
 3
 
 151.34
 
 Diritti fondamentali
 
-federale dei trasporti (Ufficio federale) decide se una misura è da considerarsi
-realizzata anticipatamente. A tal fine, considera i tassi d’ammortamento di cui
-all’articolo 11 dell’ordinanza del DATEC del 18 dicembre 19953 sulla contabilità
-delle imprese concessionarie.
+3 Gli aiuti finanziari sono concessi solo in un periodo di 20 anni dopo l’entrata in
+vigore della presente ordinanza (art. 23 LDis).
+4 Per misure realizzate anticipatamente si intendono le misure adottate prima del
+
+momento considerato opportuno dal punto di vista economico-aziendale. L’Ufficio
+federale dei trasporti (Ufficio federale) decide se una misura è da considerarsi realizzata anticipatamente. A tal fine, considera i tassi d’ammortamento di cui all’articolo 11 dell’ordinanza del DATEC del 18 dicembre 19956 sulla contabilità delle
+imprese concessionarie.
 Art. 10
 
 Chiave di finanziamento
 
 La ripartizione dei costi tra la Confederazione e i Cantoni si conforma ai principi
-della legge federale del 20 dicembre 19574 sulle ferrovie.
+della legge federale del 20 dicembre 19577 sulle ferrovie.
 Art. 11
 
 Traffico regionale e offerte di trasporto oggetto di un’ordinazione
 
 1 Nel caso di modifiche o di acquisti di veicoli del traffico regionale, gli aiuti finan-
 
-ziari della Confederazione e dei Cantoni sono ripartiti in base alla chiave di ripartizione di cui all’articolo 3 capoverso 4 dell’ordinanza del 18 dicembre 19955 sulle
+ziari della Confederazione e dei Cantoni sono ripartiti in base alla chiave di ripartizione di cui all’articolo 3 capoverso 4 dell’ordinanza del 18 dicembre 19958 sulle
 quote cantonali di partecipazione alle indennità e agli aiuti finanziari destinati al
 traffico regionale.
 2 Di regola, gli aiuti finanziari sono concessi solo per le offerte di trasporto oggetto
@@ -253,20 +259,27 @@ Realizzazione a tappe
 ziari solo per le misure volte a realizzare la rete primaria (art. 13–16).
 2 Le lacune esistenti nella rete di trasporto pubblico dovrebbero essere colmate nella
 
-seconda metà del termine di 20 anni per l’adeguamento dei trasporti pubblici
-conformemente all’articolo 22 capoverso 1 LDis.
+seconda metà del termine di 20 anni per l’adeguamento dei trasporti pubblici conformemente all’articolo 22 capoverso 1 LDis.
+
+6
+7
+8
+
+4
+
+RS 742.221
+RS 742.101
+RS 742.101.2
+
+Concezione di una rete di trasporti pubblici conforme alle esigenze dei disabili
+
 Art. 13
+
+151.34
 
 Rete primaria
 
 Nella rete primaria rientrano offerte con:
-
-3
-4
-5
-
-4
-
 a.
 
 linee i cui treni sono scortati su tutte le corse;
@@ -281,15 +294,7 @@ c.
 linee di autobus, tram, navigazione, teleferiche e funicolari del traffico
 regionale, per quanto adempiano le condizioni dell’articolo 16.
 
-RS 742.221
-RS 742.101
-RS 742.101.2
-
-Concezione di una rete di trasporti pubblici conforme alle esigenze dei disabili
-
 Art. 14
-
-151.34
 
 Offerte di trasporto con personale di scorta
 
@@ -339,6 +344,13 @@ teleferiche e alle funicolari del traffico regionale.
 
 bile ai viaggiatori disabili. In caso di intervalli più brevi, una corsa su due dev’essere
 accessibile ai disabili.
+
+5
+
+151.34
+
+Diritti fondamentali
+
 3 Per motivi aziendali o economici è possibile rinunciare a un adeguamento confor-
 
 me alle esigenze dei disabili nel caso di:
@@ -362,12 +374,6 @@ accessibile ai disabili.
 4 Non è lecito subordinare il trasporto a preavviso, se questo obbligo non si applica
 
 anche agli altri viaggiatori.
-
-5
-
-151.34
-
-Diritti fondamentali
 
 Sezione 3: Procedura
 Art. 17
@@ -416,7 +422,13 @@ zione sulla base dei programmi d’attuazione (art. 23 cpv. 3 LDis).
 2 Le imprese dei trasporti pubblici possono chiedere aiuti finanziari per misure che
 
 costituiscono una parte essenziale del progetto d’attuazione.
+6
+
+Concezione di una rete di trasporti pubblici conforme alle esigenze dei disabili
+
 Art. 19
+
+151.34
 
 Domanda
 
@@ -424,8 +436,6 @@ Domanda
 
 plare.
 2 La domanda include:
-
-6
 
 a.
 
@@ -437,11 +447,7 @@ b.
 nel caso di trasformazione o di acquisto anticipato di veicoli, la consueta
 documentazione relativa all’offerta;
 
-Concezione di una rete di trasporti pubblici conforme alle esigenze dei disabili
-
 c.
-
-151.34
 
 una lista delle norme applicabili ai progetti secondo le pertinenti disposizioni
 d’esecuzione, che indichi in che misura le norme sono rispettate.
@@ -477,8 +483,7 @@ i costi del capitale e le indennità versate alle autorità e alle commissioni;
 
 b.
 
-i costi operativi supplementari dovuti ai periodi di immobilizzazione dei
-veicoli al momento della trasformazione.
+i costi operativi supplementari dovuti ai periodi di immobilizzazione dei veicoli al momento della trasformazione.
 
 3 L’Ufficio federale stabilisce nei singoli casi i costi imputabili.
 
@@ -494,7 +499,12 @@ prevista o considerata opportuna dal punto di vista economico.
 2 Possono essere accordati contributi a fondo perso per l’adeguamento di veicoli.
 3 L’Ufficio federale stabilisce nei singoli casi la modalità di concessione dei fondi.
 
+7
+
+151.34
 Art. 23
+
+Diritti fondamentali
 
 Assegnazione
 
@@ -505,13 +515,7 @@ crediti disponibili.
 2 L’Ufficio federale tiene un riepilogo dei contributi e dei mutui assegnati. Il riepilo-
 
 go indica il totale degli impegni assunti in base alle relative decisioni di finanziamento della Confederazione e dei Cantoni.
-
-7
-
-151.34
 Art. 24
-
-Diritti fondamentali
 
 Versamento e restituzione
 
@@ -520,7 +524,7 @@ Versamento e restituzione
 i limiti dei fondi disponibili.
 2 Per il resto, il versamento e la restituzione degli aiuti finanziari della Confedera-
 
-zione sono retti dalle disposizioni della legge del 5 ottobre 19906 sui sussidi.
+zione sono retti dalle disposizioni della legge del 5 ottobre 19909 sui sussidi.
 Art. 25
 
 Condizioni e oneri
@@ -534,7 +538,7 @@ Capitolo 4: Entrata in vigore
 Art. 26
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-6
+9
 
 8
 
