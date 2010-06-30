@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "817.100"
 title: "Gesetz über die Einführung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/74567/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/74570/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14774"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ vom 17. Dezember 2007
 
 Der Kantonsrat Schaffhausen,
 in Ausführung des Bundesgesetzes vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz,
-LMG) 1), sowie Art. 50 und 79 Abs. 4 der Verfassung des Kantons
+1)
+LMG) , sowie Art. 50 und 79 Abs. 4 der Verfassung des Kantons
 2)
 Schaffhausen vom 17. Juni 2002 (KV) ,
 beschliesst als Gesetz:
@@ -44,14 +45,14 @@ Hochrhein in das schweizerische Zollgebiet vom 23. November
 3)
 1964 .
 Art. 2
+1
 Die Vollzugsorgane erheben für ihre Verwaltungstätigkeit Gebüh- Gebühren
 ren, soweit das eidgenössische Lebensmittelrecht dies zulässt.
-1
 
 Amtsblatt 2007, S. 1919
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 1
 
@@ -92,7 +93,7 @@ Art. 4
 1
 Soweit dieses Gesetz oder andere Erlasse des kantonalen
 Rechts nichts Abweichendes festlegen, wird die Lebensmittelkontrolle (einschliesslich Trinkwasserkontrolle) vollzogen:
-a) vom Amt für Lebensmittelkontrolle und Umweltschutz (ALU);
+a) vom Interkantonalen Labor 8);
 b) von der Kantonstierärztin oder vom Kantonstierarzt (Veterinäramt).
 2
 In den jeweiligen Zuständigkeitsbereich fallen namentlich folgende Aufgaben:
@@ -109,26 +110,26 @@ Einrichtungen.
 
 Schaffhauser Rechtsbuch 1997
 
-817.100
-
 Einführungsgesetz zum Lebensmittelgesetz
+
+817.100
 
 Art. 6
 Die Gemeinden können für die Durchführung der Pilzkontrolle örtli- Zuständigkeit
 che Pilzkontrolleurinnen und –kontrolleure bestellen. Diese sind der Gemeinden
-dem ALU zu melden.
+8)
+dem Interkantonalen Labor zu melden.
 Art. 7
 Bei der Erfüllung ihrer Vollzugsaufgaben kommen den Vollzugsor- Untersuchungsganen sinngemäss die Befugnisse der gerichtlichen Polizei im Sin- handlungen
 ne der Strafprozessordnung für den Kanton Schaffhausen vom 15.
-4)
-Dezember 1986 zu. Namentlich erforschen sie strafbare Handlungen im Bereich der Lebensmittelgesetzgebung, sammeln die
+Dezember 1986 4) zu. Namentlich erforschen sie strafbare Handlungen im Bereich der Lebensmittelgesetzgebung, sammeln die
 Beweismittel und überliefern der Widerhandlung verdächtige Personen dem Richter. Sofern erforderlich, können sie die Mitwirkung
 der Polizei beanspruchen.
 Art. 8
 1
-Das ALU kann Ergebnisse von Trink- und Grundwasseruntersu- Veröffentlichung
+Das Interkantonale Labor 8) kann Ergebnisse von Trink- und Veröffentlichung
 von
-chungen in geeigneter Form veröffentlichen.
+Grundwasseruntersuchungen in geeigneter Form veröffentlichen.
 Ergebnissen
 2
 Die Wasserversorgerinnen und -versorger informieren die Was- von Trink- und
@@ -154,7 +155,7 @@ a) bei Rekursen gegen Verfügungen über Massnahmen im Rahmen der Lebensmittelko
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 3
 
@@ -189,14 +190,25 @@ Der Regierungsrat bestimmt das Inkrafttreten 6).
 Dieses Gesetz ist im Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
-1) SR 817.0.
-2) SHR 101.
-3) SR 0.631.112.136.
-4) SHR 320.100.
-5) SHR 172.200.
-6) In Kraft getreten am 1. Mai 2008 (Amtsblatt 2008, S. 551).
-7) Amtsblatt 2007, S. 1919.
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
 
 4
+
+SR 817.0.
+SHR 101.
+SR 0.631.112.136.
+SHR 320.100.
+SHR 172.200.
+In Kraft getreten am 1. Mai 2008 (Amtsblatt 2008, S. 551).
+Amtsblatt 2007, S. 1919.
+Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
+2010 (Amtsblatt 2010, S. 726).
 
 Schaffhauser Rechtsbuch 1997
