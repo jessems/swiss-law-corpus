@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725"
 title: "Legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio (LOTC)"
 short: "LOTC"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1725_1725_1725-20070101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1725_1725_1725-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli ostacoli tecnici al commercio
 946.51
 
 (LOTC)
-del 6 ottobre 1995 (Stato 1° gennaio 2007)
+del 6 ottobre 1995 (Stato 1° luglio 2010)
 
 Ingresso
 vista la competenza della Confederazione in materia di affari esteri e visti gli
@@ -50,42 +50,45 @@ b.
 
 competenze e compiti del Consiglio federale;
 
-c.
-
-diritti e doveri generali delle persone interessate e disposizioni penali d’applicazione generale.
-
+bbis.7prescrizioni per l’immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere;
 RU 1996 1725
 1
-[CS 1 3]. A queste disposizioni corrispondono ora gli articoli 54, 95 e 101 della Cost.
-federale del 18 apr. 1999 (RS 101).
+[CS 1 3]. A queste disp. corrispondono ora gli articoli 54, 95 e 101 della Cost. federale del
+18 apr. 1999 (RS 101).
 2
-RS 0.632.31; FF 2001 4499
+RS 0.632.31
 3
 RS 0.632.401
 4
-RS 0.632.20. Allegato 1A.6
+RS 0.632.20 All. 1A.6
 5
 FF 1995 II 393
 6
 Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° giu. 2002
-(RU 2002 883 884; FF 2001 4435).
+(RU 2002 883; FF 2001 4435).
+7
+Introdotta dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617;
+FF 2008 6385).
 
 1
 
 946.51
-Art. 2
+c.
 
-Commercio con l'estero
+Commercio con l’estero
+
+diritti e doveri generali delle persone interessate e disposizioni penali d’applicazione generale.
+
+Art. 2
 
 Campo d’applicazione
 
 1 La presente legge si applica a tutti i settori nei quali la Confederazione emana pre-
 
 scrizioni tecniche.
-2 Essa si applica se altre leggi federali, decreti federali d’obbligatorietà generale o
+2 Essa si applica se altre leggi federali o trattati internazionali non contengono dispo-
 
-trattati internazionali non contengono disposizioni che vanno oltre la presente legge
-o che vi derogano.
+sizioni che vanno oltre la presente legge o che vi derogano. L’immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere è disciplinata dalla presente legge.8
 3 Gli articoli 3 e 19 sono applicabili nella misura in cui altre prescrizioni della Con-
 
 federazione non dispongano diversamente.
@@ -94,9 +97,6 @@ Art. 3
 Definizioni
 
 Ai sensi della presente legge s’intende con:
-
-2
-
 a.
 
 ostacoli tecnici al commercio: gli ostacoli allo scambio internazionale di
@@ -122,10 +122,32 @@ norme tecniche: le regole, linee direttrici o caratteristiche giuridicamente
 non vincolanti stabilite da organismi di normazione che si riferiscono segnatamente alla produzione, alla composizione, alle caratteristiche, all’imballaggio o all’etichettatura dei prodotti o all’esame o alla valutazione della
 conformità;
 
-d.
+d.9 immissione in commercio: la consegna a titolo oneroso o gratuito di un prodotto, indipendentemente se quest’ultimo è nuovo, usato, ricondizionato o
+sostanzialmente modificato; sono equiparati all’immissione in commercio:
+8
+9
 
-immissione in commercio: il trasferimento o la consegna a titolo oneroso o
-gratuito di un prodotto;
+2
+
+Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
+Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
+
+Ostacoli tecnici al commercio
+
+1.
+2.
+3.
+4.
+
+946.51
+
+l’uso interno di un prodotto a scopo commerciale o professionale,
+l’impiego o l’applicazione di un prodotto nell’ambito della prestazione
+di un servizio,
+la messa a disposizione di un prodotto per l’uso da parte di terzi,
+l’offerta di un prodotto;
 
 e.
 
@@ -145,10 +167,6 @@ h.
 
 valutazione della conformità: l’esame sistematico inteso a stabilire in che
 misura un prodotto o le condizioni di produzione, di trasporto o di immagazzinamento soddisfano prescrizioni o norme tecniche;
-
-Ostacoli tecnici al commercio
-
-946.51
 
 i.
 
@@ -177,9 +195,25 @@ o.
 
 accreditamento: il riconoscimento formale della competenza di un organismo per effettuare determinati esami o talune valutazioni della conformità;
 
-p.
+p.10 sorveglianza del mercato: l’attività statale di organi di esecuzione intesa a
+garantire che i prodotti offerti, immessi in commercio o messi in servizio
+siano conformi alle prescrizioni tecniche;
+q.11 informazione sul prodotto: le indicazioni e le marcature prescritte dalla legge, riferite a un prodotto, segnatamente l’etichettatura, le scritte sugli imballaggi, i fogli illustrativi, le istruzioni per l’uso, i manuali per gli utenti e le
+schede di dati di sicurezza.
 
-controllo a posteriori: l’attività statale di organi di controllo intesa a garantire che i prodotti offerti, immessi in commercio o messi in servizio soddisfano le prescrizioni tecniche.
+10
+11
+
+Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
+Introdotta dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617;
+FF 2008 6385).
+
+3
+
+946.51
+
+Commercio con l’estero
 
 Capitolo 2: Adozione di prescrizioni tecniche
 Art. 4
@@ -205,12 +239,13 @@ richiedere oneri amministrativi e d’esecuzione il più possibile contenuti.
 
 a.
 
-siano rese necessarie da interessi pubblici preponderanti; e
+siano rese necessarie da interessi pubblici preponderanti;
 
 b.
 
-non costituiscano né un mezzo di discriminazione arbitraria né una restrizione dissimulata degli scambi.
+non costituiscano né un mezzo di discriminazione arbitraria né una restrizione dissimulata degli scambi; e
 
+c.12 siano conformi al principio di proporzionalità.
 4 Costituiscono interessi ai sensi del capoverso 3 lettera a la protezione:
 
 a.
@@ -229,12 +264,6 @@ d.
 
 della sicurezza sul posto di lavoro;
 
-3
-
-946.51
-
-Commercio con l'estero
-
 e.
 
 dei consumatori e della lealtà nelle transazioni commerciali;
@@ -247,20 +276,116 @@ g.
 
 della proprietà.
 
+5 Le prescrizioni tecniche sulle esigenze relative ai prodotti sono elaborate secondo i
+
+principi seguenti:
+
+12
+13
+
+4
+
+a.
+
+le prescrizioni tecniche si limitano a stabilire le esigenze fondamentali; in
+particolare definiscono gli obiettivi da raggiungere;
+
+b.
+
+l’ufficio federale competente designa, d’intesa con la Segreteria di Stato
+dell’economia (SECO), le norme tecniche idonee a concretizzare le esigenze
+fondamentali; per quanto possibile, designa norme armonizzate a livello
+internazionale; le norme tecniche designate sono pubblicate nel Foglio federale con il titolo e l’indicazione della fonte o dell’ente presso cui possono
+essere ottenute;
+
+c.
+
+se un prodotto è fabbricato conformemente alle norme designate, si presume
+che soddisfi le esigenze fondamentali.13
+Introdotta dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617;
+FF 2008 6385).
+Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617;
+FF 2008 6385).
+
+Ostacoli tecnici al commercio
+
+946.51
+
+6 L’omologazione di un prodotto prima della sua immissione in commercio può
+
+essere prevista soltanto se è indispensabile per la tutela di un interesse pubblico
+preponderante di cui al capoverso 4.14
+Art. 4a15
+
+Elaborazione delle prescrizioni tecniche concernenti l’informazione
+sul prodotto
+
+1 Le prescrizioni tecniche concernenti l’informazione sul prodotto sono elaborate
+
+secondo i principi seguenti:
+a.
+
+l’informazione sul prodotto è redatta in almeno una lingua ufficiale svizzera;
+l’utilizzazione di simboli è permessa se garantisce un’informazione sufficiente;
+
+b.
+
+per le avvertenze e i consigli di prudenza sotto forma di testo, incluse le
+istruzioni determinanti per la sicurezza delle persone, può essere richiesta la
+redazione in più di una lingua ufficiale svizzera o perlomeno nella lingua
+ufficiale o nelle lingue ufficiali del luogo in cui il prodotto è immesso in
+commercio.
+
+2 Per determinati prodotti, l’informazione sul prodotto può eccezionalmente essere
+
+redatta in un’altra lingua, a condizione che tale informazione risulti sufficiente e
+inequivocabile.
+3 Per i seguenti prodotti importati può essere richiesta l’indicazione di una persona
+responsabile con sede o domicilio in Svizzera:
+
+a.
+
+prodotti soggetti a omologazione;
+
+b.
+
+sostanze soggette all’obbligo di notifica o sostanze e preparati soggetti
+all’obbligo di annuncio secondo la legislazione in materia di prodotti chimici;
+
+c.
+
+prodotti soggetti a un’imposta speciale di consumo.
+
 Art. 5
 
-Elaborazione delle prescrizioni tecniche per quanto riguarda
-le procedure
+Elaborazione delle prescrizioni tecniche sulle procedure
+per l’immissione in commercio16
 
 1 Per quanto l’articolo 4 non esiga una deroga, di regola:
 
 a.
 
+14
+15
+16
+
 sono previsti a scelta vari tipi di procedure per la valutazione della conformità; secondo almeno uno di questi tipi, la persona che fabbrica o immette in
 commercio il prodotto deve avere la possibilità di effettuare essa stessa la
 valutazione della conformità;
 
+Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617;
+FF 2008 6385).
+Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617;
+FF 2008 6385).
+Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
+
+5
+
+946.51
 b.
+
+Commercio con l’estero
 
 gli esami e le valutazioni della conformità svolti da terzi sono previsti come
 attività di diritto privato, se costituiscono una condizione per l’offerta, l’immissione in commercio, la messa in servizio, l’impiego o lo smaltimento dei
@@ -269,7 +394,19 @@ prodotti;
 2 Se per determinati prodotti sono richiesti diversi esami, valutazioni della confor-
 
 mità, registrazioni o omologazioni oppure sono competenti varie autorità, il coordinamento delle procedure e delle competenze deve essere garantito.
-Art. 67
+3 Per i prodotti soggetti a omologazione già omologati all’estero secondo prescri-
+
+zioni equivalenti, vanno previste semplificazioni, segnatamente per quanto riguarda
+la perizia, e applicati emolumenti ridotti.17
+Art. 5a18
+
+Elaborazione delle prescrizioni tecniche sull’istallazione,
+la messa in servizio e l’impiego
+
+Le prescrizioni tecniche sull’istallazione, la messa in servizio e l’impiego di un
+prodotto non possono prevedere esigenze in contrasto con le esigenze per l’immissione in commercio del prodotto o che richiedano una modifica strutturale dello
+stesso.
+Art. 619
 
 Informazione e consultazione a livello internazionale
 
@@ -293,12 +430,18 @@ Procedure
 
 Il Consiglio federale può stabilire le procedure d’esame, di valutazione della conformità, di registrazione e di omologazione.
 
-7
+17
+18
+19
 
-4
+6
 
-Nuovo testo giusta il n. I del 14 dicembre 2001, in vigore dal 1° giugno 2002
-(RU 2002 883 884; FF 2001 4435).
+Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617;
+FF 2008 6385).
+Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617;
+FF 2008 6385).
+Nuovo testo giusta il n. I del 14 dic. 2001, in vigore dal 1° giugno 2002 (RU 2002 883;
+FF 2001 4435).
 
 Ostacoli tecnici al commercio
 
@@ -343,25 +486,42 @@ c.
 definisce lo statuto giuridico degli organismi accreditati e gli effetti giuridici
 della loro attività.
 
-Sezione 3: Normazione
-Art. 11
-In vista dell’elaborazione di norme tecniche alle quali si rinvia o si prevede di rinviare in prescrizioni tecniche, il Consiglio federale o l’autorità da esso designata
-può:
+3 In
+
+vista dell’elaborazione di direttive e raccomandazioni intese a garantire
+un’applicazione coordinata a livello internazionale nel settore dell’accreditamento e
+della valutazione della conformità, il Consiglio federale o l’autorità da esso designata può:
+
+20
+
 a.
 
-decidere che la Svizzera partecipi finanziariamente o in altro modo a mandati affidati a organismi internazionali di normazione;
+decidere che la Svizzera partecipi finanziariamente o in altro modo ai mandati affidati a organismi internazionali di accreditamento e alle organizzazioni che collaborano con essi;
 
+b.
+
+incaricare l’autorità competente per il rilascio dell’accreditamento di difendere gli interessi svizzeri in seno agli organismi internazionali di accreditamento.20
+
+Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617;
+FF 2008 6385).
+
+7
+
+946.51
+
+Commercio con l’estero
+
+Sezione 3: Normazione
+Art. 11
+Se prescrizioni rinviano a norme tecniche o se è previsto un tale rinvio, il Consiglio
+federale o un’autorità da esso designata può, in vista dell’elaborazione di norme
+tecniche:21
+a.22 decidere che la Svizzera partecipi finanziariamente o in altro modo a mandati affidati a organismi internazionali di normazione o ad altre organizzazioni partecipanti al processo di elaborazione delle norme;
 b.
 
 incaricare organizzazioni nazionali di normazione di difendere gli interessi
 svizzeri nei comitati direttivi di organismi internazionali di normazione e
 prevedere un’indennità per tale incarico.
-
-5
-
-946.51
-
-Commercio con l'estero
 
 Sezione 4: Prescrizioni tecniche di altri Stati
 Art. 12
@@ -384,6 +544,21 @@ Conclusione
 1 Con l’intento di impedire la formazione di ostacoli tecnici al commercio, di ridurli
 
 o di rimuoverli, il Consiglio federale può concludere accordi internazionali riguardanti segnatamente:
+
+21
+22
+
+8
+
+Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
+Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
+
+Ostacoli tecnici al commercio
+
+946.51
+
 a.
 
 il riconoscimento degli organismi d’esame, di valutazione della conformità,
@@ -401,10 +576,9 @@ d.
 
 il riconoscimento dei sistemi d’accreditamento e degli organismi accreditati;
 
-e.
-
-il rilascio di mandati di normazione a organizzazioni internazionali di normazione, qualora prescrizioni tecniche rinviino o prevedano il rinvio a determinate norme tecniche;
-
+e.23 il rilascio di mandati a organismi internazionali di normazione e a organismi
+internazionali di accreditamento secondo gli articoli 10 capoverso 3 lettera a
+e 11 lettera a;
 f.
 
 l’informazione e la consultazione relative all’elaborazione, l’adozione, la
@@ -412,22 +586,10 @@ modificazione o l’applicazione di prescrizioni o norme tecniche.
 
 2 Il Consiglio federale può parimenti concludere accordi internazionali riguardanti
 
-l’informazione e la consultazione relative all’elaborazione, l’adozione, la modificazione e l’applicazione di prescrizioni o di norme concernenti i servizi.8
-
-8
-
-6
-
-Nuovo testo giusta il n. I del 14 dicembre 2001, in vigore dal 1° giugno 2002
-(RU 2002 883 884; FF 2001 4435).
-
-Ostacoli tecnici al commercio
-
-946.51
-
+l’informazione e la consultazione relative all’elaborazione, l’adozione, la modificazione e l’applicazione di prescrizioni o di norme concernenti i servizi.24
 3 Il capoverso 1 lettera f e il capoverso 2 si applicano anche alle prescrizioni dei
 
-Cantoni.9
+Cantoni.25
 Art. 15
 
 Esecuzione
@@ -439,15 +601,175 @@ di internazionali riguardanti i settori di cui all’articolo 14.
 
 zione relative all’elaborazione, all’adozione e alla modificazione di prescrizioni o di
 norme tecniche, nonché di prescrizioni o di norme concernenti i servizi e prevedere
-un’indennità per tali compiti.10
+un’indennità per tali compiti.26
 
 Sezione 7: Emolumenti
 Art. 16
 1 Gli organismi incaricati di compiti d’esecuzione in virtù della presente legge o di
 altre disposizioni nel settore delle prescrizioni tecniche possono riscuotere emolumenti.
-2 Il Consiglio federale emana le prescrizioni sugli emolumenti. Può delegare questa
+2 ...27
+23
+24
+25
+26
+27
 
-competenza per determinati settori al dipartimento competente.
+Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
+Nuovo testo giusta il n. I del 14 dicembre 2001, in vigore dal 1° giugno 2002
+(RU 2002 883; FF 2001 4435).
+Introdotto dal n. I del 14 dic. 2001, in vigore dal 1° giu. 2002 (RU 2002 883;
+FF 2001 4435).
+Nuovo testo giusta il n. I del 14 dic. 2001, in vigore dal 1° giu. 2002 (RU 2002 883;
+FF 2001 4435).
+Abrogato dal n. I della LF del 12 giu. 2009, con effetto dal 1° lug. 2010 (RU 2010 2617;
+FF 2008 6385).
+
+9
+
+946.51
+
+Commercio con l’estero
+
+Capitolo 3a:28
+Immissione in commercio di prodotti fabbricati conformemente
+a prescrizioni tecniche estere
+Sezione 1: Disposizioni generali
+Art. 16a
+
+Principio
+
+1 I prodotti possono essere immessi in commercio se:
+
+a.
+
+sono conformi alle prescrizioni tecniche della Comunità europea (CE) oppure, nel caso in cui il diritto della CE non sia armonizzato o lo sia solo in
+modo incompleto, sono conformi alle prescrizioni tecniche di uno Stato
+membro della CE o dello Spazio economico europeo (SEE); e
+
+b.
+
+sono stati legalmente immessi in commercio nello Stato di cui alla lettera a,
+membro della CE o dello SEE.
+
+2 Il capoverso 1 non si applica a:
+
+a.
+
+prodotti soggetti a omologazione;
+
+b.
+
+sostanze soggette all’obbligo di notifica secondo la legislazione in materia di
+prodotti chimici;
+
+c.
+
+prodotti soggetti ad autorizzazione preliminare d’importazione;
+
+d.
+
+prodotti soggetti a un divieto d’importazione;
+
+e.
+
+prodotti per i quali il Consiglio federale decide una deroga secondo l’articolo 4 capoversi 3 e 4.
+
+3 Se la CE o uno Stato membro della CE o dello SEE ostacola l’immissione in
+
+commercio di prodotti svizzeri non conformi alle prescrizioni tecniche del Paese di
+destinazione, il Consiglio federale può ordinare l’inapplicabilità del capoverso 1 a
+tutti o a determinati prodotti di questo partner commerciale.
+Art. 16b
+
+Misure volte a impedire la discriminazione di produttori svizzeri
+
+I produttori in Svizzera che producono unicamente per il mercato interno possono
+immettere in commercio i loro prodotti conformemente alle prescrizioni tecniche di
+cui all’articolo 16a capoverso 1 lettera a.
+
+28
+
+10
+
+Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617;
+FF 2008 6385).
+
+Ostacoli tecnici al commercio
+
+946.51
+
+Sezione 2: Derrate alimentari
+Art. 16c
+
+Obbligo di autorizzazione
+
+Per l’immissione in commercio di derrate alimentari alle quali si applica l’articolo 16a capoverso 1 e non conformi alle prescrizioni tecniche svizzere è necessaria
+l’autorizzazione dell’Ufficio federale della sanità pubblica (UFSP).
+Art. 16d
+
+Condizioni e forma dell’autorizzazione
+
+1 L’UFSP rilascia l’autorizzazione se:
+
+a.
+
+il richiedente:
+1. prova che la derrata alimentare è conforme alle prescrizioni tecniche di
+cui all’articolo 16a capoverso 1 lettera a, e
+2. rende verosimile che la derrata alimentare è legalmente immessa in
+commercio in uno Stato membro della CE o dello SEE; e
+
+b.
+
+non è minacciato un interesse pubblico preponderante di cui all’articolo 4
+capoverso 4 lettere a–e.
+
+2 L’autorizzazione è rilasciata sotto forma di decisione di portata generale ed è
+
+valida per le derrate alimentari dello stesso genere.
+3 Il richiedente deve indicare un recapito in Svizzera.
+4 L’UFSP decide nei due mesi successivi alla presentazione della domanda.
+
+Sezione 3: Informazione sul prodotto
+Art. 16e29
+1 Per i prodotti immessi in commercio in virtù del presente capitolo, l’informazione
+
+sul prodotto è disciplinata:
+a.
+
+dalle prescrizioni tecniche in base alle quali il prodotto è stato fabbricato;
+
+b.
+
+trattandosi di derrate alimentari e materie prime, dall’obbligo di indicare il
+Paese produttore secondo la legge del 9 ottobre 199230 sulle derrate alimentari;
+
+c.
+
+dall’articolo 4a.
+
+2 In deroga all’articolo 4a capoverso 1 lettera b, è sufficiente che l’informazione sul
+
+prodotto, inclusi le avvertenze e i consigli di prudenza come anche le istruzioni
+determinanti per la sicurezza delle persone, siano redatti nella lingua ufficiale o nelle
+lingue ufficiali del luogo in cui il prodotto è immesso in commercio.
+3 L’informazione
+
+sul prodotto e la presentazione dello stesso non devono dare
+l’impressione che il prodotto sia conforme alle prescrizioni tecniche svizzere.
+
+29
+30
+
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+RS 817.0
+
+11
+
+946.51
+
+Commercio con l’estero
 
 Capitolo 4: Diritti e doveri delle persone interessate
 Sezione 1: Prova della conformità
@@ -461,10 +783,6 @@ che offre, immette in commercio o mette in servizio il prodotto.
 2 Chi offre, immette in commercio o mette in servizio un prodotto è tuttavia liberato
 
 dall’onere della prova se:
-
-9
-10
-
 a.
 
 la prova può essere fornita da chi ha immesso il prodotto in commercio precedentemente, se il prodotto non ha subito modifiche;
@@ -473,19 +791,14 @@ b.
 
 chi immette in commercio un prodotto fabbricato in serie riesce a provare
 l’identità della serie e può presumere che prodotti della stessa serie siano già
-stati legalmente immessi in commercio.
+stati legalmente immessi in commercio;
 
-Introdotto dal n. I del 14 dic. 2001, in vigore dal 1° giu. 2002 (RU 2002 883 884;
-FF 2001 4435).
-Nuovo testo giusta il n. I del 14 dic. 2001, in vigore dal 1° giu. 2002 (RU 2002 883 884;
-FF 2001 4435).
+c.31 un importatore può rendere verosimile che immette in commercio gli stessi
+prodotti dello stesso produttore che sono già stati legalmente immessi sul
+mercato svizzero.
+3 La prova va redatta in una lingua ufficiale svizzera o in inglese. 32
 
-7
-
-946.51
 Art. 18
-
-Commercio con l'estero
 
 Validità dell’esame e della valutazione della conformità
 
@@ -509,6 +822,12 @@ autorizzato o riconosciuto in altro modo dal diritto svizzero.
 
 che non è riconosciuto in virtù del capoverso 1 ha valore di prova se può essere
 accertato con verosimiglianza che:
+
+31
+32
+
+12
+
 a.
 
 le procedure d’esame o di valutazione della conformità che sono state applicate soddisfano le esigenze svizzere; e che
@@ -518,84 +837,208 @@ b.
 l’organismo estero dispone di qualifiche equivalenti a quelle richieste in
 Svizzera.
 
-3 L’Ufficio federale dell’economia esterna11, d’intesa con l’ufficio federale compe-
+Introdotta dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617;
+FF 2008 6385).
+Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617;
+FF 2008 6385).
+
+Ostacoli tecnici al commercio
+
+946.51
+
+3 L’Ufficio federale dell’economia esterna33, d’intesa con l’ufficio federale compe-
 
 tente per il settore interessato, può ordinare che i rapporti d’esame o i certificati di
 conformità non abbiano valore di prova ai sensi del capoverso 2 se organismi svizzeri qualificati, i loro rapporti d’esame o i loro certificati di conformità non sono
 riconosciuti nello Stato dell’organismo estero. Nella loro decisione, essi prendono in
 considerazione gli interessi svizzeri in materia di economia e di commercio estero.
 
-Sezione 2: Controllo a posteriori (sorveglianza del mercato)
+Sezione 2:34 Sorveglianza del mercato
 Art. 19
 
-Competenze degli organi di controllo
+Competenze degli organi di esecuzione
 
-1 Gli organi incaricati del controllo a posteriori in base alle corrispondenti disposi-
+1 Gli organi di esecuzione incaricati della sorveglianza del mercato in base alle
 
-zioni di legge possono esigere le prove e le informazioni necessarie, prelevare campioni, far effettuare esami e, durante le ore di lavoro abituali, penetrare per un’ispezione nei locali commerciali di persone soggette all’obbligo d’informare.
-2 Gli organismi competenti sono autorizzati a prendere le misure necessarie se:
+corrispondenti disposizioni di legge possono esigere le prove e le informazioni
+necessarie, prelevare oppure richiedere campioni, far effettuare esami e, durante le
+ore di lavoro abituali, penetrare per un’ispezione nei locali commerciali di persone
+soggette all’obbligo di informazione e consultare la documentazione necessaria.
+2 Gli organi di esecuzione possono disporre misure cautelari se esiste un sospetto
 
-11
+fondato che vi sia un pericolo immediato e grave per un interesse pubblico preponderante di cui all’articolo 4 capoverso 4 lettere a–e.
+3 Se necessario per la tutela di un interesse pubblico preponderante di cui all’artico-
 
-8
-
+lo 4 capoverso 4 lettere a–e, gli organi di esecuzione possono disporre misure adeguate nei casi in cui:
 a.
 
-le prove, le informazioni o i campioni richiesti non sono forniti entro un termine adeguato;
+le prove, le informazioni o i campioni richiesti non sono forniti entro un termine adeguato; o
 
 b.
 
-un prodotto non è conforme alle prescrizioni tecniche applicabili; o
+un prodotto non è conforme alle prescrizioni tecniche applicabili.
+
+4 In particolare, gli organi di esecuzione possono:
+
+a.
+
+proibire l’ulteriore immissione in commercio di un prodotto;
+
+b.
+
+disporre avvertenze sui pericoli derivanti da un prodotto, ordinarne e se
+necessario organizzarne il richiamo o il ritiro;
 
 c.
 
-esiste un fondato sospetto che un prodotto corrispondente alle prescrizioni
-tecniche costituisca un pericolo grave e immediato per un interesse pubblico
-ai sensi dell’articolo 4 capoverso 4.
+vietare l’esportazione di un prodotto la cui immissione in commercio è proibita conformemente alla lettera a;
+
+d.
+
+confiscare e distruggere oppure rendere inutilizzabile un prodotto da cui
+deriva un pericolo grave e immediato.
+
+5 Gli organi di esecuzione non possono ordinare misure che richiedono a posteriori
+
+una modifica strutturale di un prodotto legalmente immesso in commercio.
+6 Gli organi di esecuzione informano la popolazione della pericolosità di un prodotto
+se chi lo immette in commercio non adotta misure efficaci o non le adotta per tempo.
+33
+
+34
 
 Oggi: «Segreteria di Stato dell’economia (SECO)» (art. 5 dell’O del 14 giu. 1999
 sull’organizzazione del Dipartimento federale dell’economia, RS 172.216.1,
 RU 2000 187 art. 16).
+Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
 
-Ostacoli tecnici al commercio
+13
 
 946.51
 
-3 In casi gravi, l’ufficio federale competente può vietare ogni ulteriore offerta, im-
+Commercio con l’estero
 
-missione in commercio o messa in servizio o ordinare il ritiro di prodotti immessi in
-commercio o messi in servizio.
+Rendono accessibili al pubblico le informazioni di cui dispongono sulla pericolosità
+di determinati prodotti e sulle misure adottate.
+7 Per quanto necessario alla tutela di un interesse pubblico preponderante di cui
+
+all’articolo 4 capoverso 4 lettere a–e, le misure di cui al capoverso 4 sono adottate
+sotto forma di una decisione di portata generale. Le misure sono pubblicate dopo il
+passaggio in giudicato di tale decisione.
+8 Si applica la legge federale del 20 dicembre 196835 sulla procedura amministrativa.
+
+Art. 19a
+
+Obbligo di collaborazione e di informazione
+
+Se necessario, chi immette un prodotto in commercio e le eventuali altre persone
+interessate sono tenuti a collaborare all’esecuzione. Devono in particolare fornire
+gratuitamente agli organi di esecuzione tutte le informazioni necessarie e consegnare
+le prove e la documentazione necessarie.
 Art. 20
 
-Esecuzione del controllo
+Sorveglianza dei prodotti fabbricati conformemente a prescrizioni
+tecniche estere
 
-1 Le misure prese dagli organi competenti per il controllo a posteriori devono essere
+1 Ai
 
-proporzionate al pericolo costituito dai prodotti interessati e non devono ostacolare
-inutilmente la loro commercializzazione o la loro utilizzazione.
-2 Le misure prese giusta l’articolo 19 capoverso 2 lettera c devono essere comunicate
+fini della sorveglianza di un prodotto immesso in commercio in virtù
+dell’articolo 16a capoverso 1:
+a.
 
-all’ufficio federale competente ed essere confermate da quest’ultimo entro il mese
-seguente, altrimenti decadono. Se l’ufficio federale conferma tali misure, esso prepara immediatamente l’adeguamento delle prescrizioni tecniche in questione.
+va fornita la prova che il prodotto è conforme alle prescrizioni tecniche
+secondo l’articolo 16a capoverso 1 lettera a; e
+
+b.
+
+va reso verosimile che il prodotto è legalmente immesso in commercio in
+uno Stato membro della CE o dello SEE.
+
+2 Ai
+
+fini della sorveglianza di un prodotto immesso in commercio in virtù
+dell’articolo 16b, va fornita la prova di cui al capoverso 1 lettera a.
+
+3 L’organo di esecuzione ha le competenze di cui all’articolo 19 capoversi 1 e 2. Può
+
+esigere che le prescrizioni tecniche estere indicate e l’eventuale dichiarazione di
+conformità o certificato di conformità siano presentati in una lingua ufficiale svizzera o in inglese.
+4 Se dal controllo risulta che non sono state fornite le prove di cui ai capoversi 1 o 2
+oppure che il prodotto presenta un rischio per un interesse pubblico preponderante di
+cui all’articolo 4 capoverso 4 lettere a–e, l’organo di esecuzione adotta le misure
+adeguate conformemente all’articolo 19.
+5 L’organo
+
+cantonale di esecuzione che ha eseguito il controllo può chiedere
+all’organo di esecuzione competente della Confederazione di emanare una decisione
+di portata generale secondo l’articolo 19 capoverso 7.
+
+6 Se il controllo di cui al capoverso 3 concerne una derrata alimentare e la protezione
+
+della popolazione rende necessario revocare un’autorizzazione, l’organo cantonale
+di esecuzione ne fa domanda all’UFSP.
+
+35
+
+14
+
+RS 172.021
+
+Ostacoli tecnici al commercio
+
+Art. 20a
+
+946.51
+
+Rimedi giuridici
+
+1 La tutela giurisdizionale è retta dalle disposizioni generali sull’amministrazione
+
+della giustizia federale.
+2 Le decisioni degli organi di esecuzione possono essere impugnate con ricorso al
+
+Tribunale amministrativo federale.
+3 La Commissione della concorrenza è legittimata a ricorrere contro le decisioni di
+
+portata generale di cui agli articoli 19 capoverso 7 e 20.
+Art. 20b
+
+Protezione dei dati
+
+1 Gli organi di esecuzione sono autorizzati a trattare dati personali, compresi quelli
+
+concernenti procedimenti e sanzioni amministrativi o penali. A tal fine si applicano
+le disposizioni concernenti la raccolta di dati personali di cui all’articolo 18 della
+legge federale del 19 giugno 199236 sulla protezione dei dati.
+2 Gli organi di esecuzione possono conservare tali dati in forma elettronica e, per
+
+quanto necessario per un’esecuzione uniforme della presente legge, scambiarseli.
 
 Sezione 3: Assistenza amministrativa
-Art. 21
+Art. 2137
 
 Assistenza amministrativa in Svizzera
 
-Gli organi competenti della Confederazione e dei Cantoni possono scambiarsi informazioni e documenti qualora ciò sia necessario per l’applicazione di prescrizioni
-tecniche.
+Le autorità competenti della Confederazione e dei Cantoni si scambiano informazioni e documenti, qualora ciò sia necessario per l’esecuzione della presente legge o
+per l’applicazione di prescrizioni tecniche.
 Art. 22
 
 Assistenza amministrativa internazionale
 
-1 L’ufficio federale incaricato di applicare prescrizioni tecniche o di sorvegliarne
+1 L’autorità incaricata di applicare prescrizioni tecniche o di sorvegliarne l’applica-
 
-l’applicazione può chiedere informazioni e documenti alle autorità estere incaricate
-di applicare prescrizioni tecniche.
-2 Può trasmettere alle autorità estere incaricate di applicare prescrizioni tecniche
+zione può chiedere informazioni e documenti alle autorità estere come pure alle
+istituzioni estere o internazionali incaricate di applicare prescrizioni tecniche.38
+2 Può trasmettere alle autorità estere oppure alle istituzioni estere o internazionali
 
-informazioni e documenti non accessibili al pubblico se è garantito che:
+incaricate di applicare prescrizioni tecniche informazioni e documenti non accessibili al pubblico se è garantito che: 39
+
+36
+37
+38
+39
+
 a.
 
 le autorità estere richiedenti sono vincolate dal segreto d’ufficio;
@@ -604,6 +1047,20 @@ b.
 
 le autorità estere interessate utilizzano le informazioni ricevute esclusivamente nell’ambito di una procedura amministrativa relativa all’applicazione
 di prescrizioni tecniche e non le comunicano a terzi;
+
+RS 235.1
+Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
+Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
+Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
+
+15
+
+946.51
+
+Commercio con l’estero
 
 c.
 
@@ -617,19 +1074,13 @@ serio pericolo per la vita o la salute di uomini, animali o piante.
 
 3 Sono fatte salve le disposizioni sull’assistenza giudiziaria in materia penale.
 
-9
-
-946.51
-
-Commercio con l'estero
-
 Capitolo 5: Disposizioni penali
 Art. 23
 
 Falsificazioni
 
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque a
-scopo d’inganno, nelle relazioni giuridiche:12
+scopo d’inganno, nelle relazioni giuridiche:40
 a.
 
 contraffà o falsifica certificati d’accreditamento, d’esame, di valutazione della conformità o d’omologazione o abusa della firma o del marchio
@@ -660,7 +1111,13 @@ Art. 24
 False attestazioni
 
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque a
-scopo d’inganno, nelle relazioni giuridiche:13
+scopo d’inganno, nelle relazioni giuridiche:41
+
+40
+41
+
+16
+
 a.
 
 quale organo di un organismo d’accreditamento, attesta un rapporto inesatto
@@ -670,7 +1127,16 @@ b.
 
 quale organismo d’esame, di valutazione della conformità o d’omologazione, attesta un rapporto inesatto sul rispetto delle condizioni per l’immissione in commercio o la messa in servizio di prodotti;
 
+Nuovo testo giusta l’art. 333 del Codice penale, nel testo della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1787).
+Nuovo testo giusta l’art. 333 del Codice penale, nel testo della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1787).
+
+Ostacoli tecnici al commercio
+
 c.
+
+946.51
 
 quale persona incaricata di esprimersi su elementi che costituiscono le condizioni per l’accreditamento, il certificato di conformità o l’omologazione,
 consegna un rapporto inesatto.
@@ -680,25 +1146,7 @@ Art. 25
 Conseguimento fraudolento di una falsa attestazione
 
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque,
-usando inganno:14
-
-12
-13
-14
-
-10
-
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
-2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
-2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
-2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-
-Ostacoli tecnici al commercio
-
-946.51
-
+usando inganno:42
 a.
 
 induce l’organo di un organismo d’accreditamento a redigere un certificato
@@ -716,7 +1164,7 @@ Art. 26
 Uso di certificati falsi o inesatti
 
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque a
-scopo d’inganno, nelle relazioni giuridiche:15
+scopo d’inganno, nelle relazioni giuridiche:43
 a.
 
 fa uso o tollera che altri facciano uso di certificati d’accreditamento,
@@ -728,18 +1176,39 @@ fa valere in modo fraudolento un certificato d’accreditamento, d’esame, di
 conformità e d’omologazione in altro modo rispetto a quanto previsto nella
 lettera a e negli articoli 23 a 25.
 
-Art. 27
+Art. 2744
 
 Documenti esteri
 
-Gli articoli 23 a 26 sono parimenti applicabili ai documenti esteri.
+Gli articoli 23–26 e 28 sono parimenti applicabili ai documenti esteri.
 Art. 28
 
 Rilascio illegittimo di dichiarazioni di conformità, apposizione
 e uso non autorizzato di marchi di conformità
 
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque a
-scopo d’inganno, nelle relazioni giuridiche:16
+scopo d’inganno, nelle relazioni giuridiche:45
+
+42
+43
+44
+45
+
+Nuovo testo giusta l’art. 333 del Codice penale, nel testo della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1787).
+Nuovo testo giusta l’art. 333 del Codice penale, nel testo della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1787).
+Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
+Nuovo testo giusta l’art. 333 del Codice penale, nel testo della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1787).
+
+17
+
+946.51
+
+Commercio con l’estero
+
 a.
 
 rilascia dichiarazioni di conformità per prodotti non conformi alle prescrizioni tecniche o immette in commercio simili prodotti accompagnati da una
@@ -748,101 +1217,105 @@ dichiarazione di conformità;
 b.
 
 appone il marchio di conformità a prodotti non conformi alle prescrizioni
-tecniche o immette in commercio simili prodotti con tale marchio.
+tecniche o immette in commercio simili prodotti con tale marchio;
+
+c.46 rilascia dichiarazioni attestanti la conformità con prescrizioni tecniche estere
+per prodotti non conformi alle prescrizioni tecniche dello Stato in questione.
+Art. 28a47
+
+Mancata richiesta dell’autorizzazione di cui all’articolo 16c
+
+È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiunque
+intenzionalmente:
+a.
+
+senza l’autorizzazione di cui all’articolo 16c immette in commercio in Svizzera derrate alimentari non conformi alle prescrizioni tecniche svizzere;
+
+b.
+
+contravviene alle condizioni o agli oneri stabiliti nell’autorizzazione di cui
+all’articolo 16c;
+
+c.
+
+fornendo indicazioni inesatte e difficili da verificare per l’autorità competente, ottiene in modo fraudolento un’autorizzazione di cui all’articolo 16c.
 
 Art. 29
 
 Vantaggi pecuniari illeciti
 
 I vantaggi pecuniari derivanti da atti illeciti previsti negli articoli 23 a 28 possono
-essere confiscati giusta gli articoli 69 e seguenti del Codice penale17.18
-15
-16
-17
-18
-
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
-2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
-2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-RS 311.0
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
-2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-
-11
-
-946.51
+essere confiscati giusta gli articoli 69 e seguenti del Codice penale48.49
 Art. 30
-
-Commercio con l'estero
 
 Perseguimento penale
 
 Il perseguimento penale spetta ai Cantoni.
 
 Capitolo 6: Disposizioni finali
-Art. 31
+Art. 3150
 
-Prescrizioni d’esecuzione
+Esecuzione
 
-Il Consiglio federale emana le prescrizioni d’esecuzione.
+1 Il Consiglio federale emana le prescrizioni d’esecuzione.
+2 Le autorità competenti della Confederazione tengono elenchi:
+
+a.
+
+46
+47
+48
+49
+50
+
+18
+
+delle categorie di prodotti e dei prodotti che non hanno accesso al mercato
+svizzero secondo gli articoli 16a capoverso 2 e 20;
+Introdotta dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617;
+FF 2008 6385).
+Introdotta dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617;
+FF 2008 6385).
+RS 311.0
+Nuovo testo giusta l’art. 333 del Codice penale, nel testo della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1787).
+Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
+
+Ostacoli tecnici al commercio
+
+b.
+
 Art. 32
 
+946.51
+
+delle decisioni di portata generale di cui all’articolo 16d capoverso 2 passate
+in giudicato.
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 199619
+Data dell’entrata in vigore: 1° luglio 199651
+
+51
+
+DCF del 17 giu. 1996
 
 19
 
-12
-
-DCF del 17 giu. 1996 (RU 1996 1735).
-
-Ostacoli tecnici al commercio
-
 946.51
+
+Commercio con l’estero
+
 Allegato
 
 Modifiche del diritto vigente
-1. Legge del 23 marzo 196220 sui rapporti fra i Consigli
-Art. 43 cpv. 3 lett. f
-...
+…52
 
-2. Legge del 7 ottobre 198321 sulla protezione dell’ambiente
-Art. 40
-...
-Art. 41 cpv. 1
-...
-Art. 47 cpv. 1
-...
-
-3. Legge del 9 ottobre 199222 sulle derrate alimentari
-Art. 3 cpv. 4
-...
-Art. 20 cpv. 1
-...
+52
 
 20
 
-21
-22
-
-[RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1, 1978 570
-688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
-art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344, 1994 360
-2147, 1995 4840, 1996 2868, 1997 753 760 art. 1 2022 all. n. 4, 1998 646 1418 2847
-all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1, 2002 3371 all. n. 1, 2003 2119.
-RU 2003 3543 all. n. I 3].
-RS 814.01. Le modifiche qui appresso sono inserite nella L menzionata.
-RS 817.0. Le modifiche qui appresso sono inserite nella L menzionata.
-
-13
-
-946.51
-
-14
-
-Commercio con l'estero
+Le modifiche possono essere consultate alla RU 1996 1725.
