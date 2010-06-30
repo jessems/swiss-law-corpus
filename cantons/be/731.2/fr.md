@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.2"
 title: "Gesetz über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/107510/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/107528/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20348"
 format: "pdf"
 ---
@@ -22,8 +22,9 @@ Accord intercantonal
 1 Le canton de Berne est cosignataire de l'accord intercantonal modifié du 25 novembre 1994 sur les
 
 marchés publics (AIMP), qui figure à l'annexe I.
-2 Les modifications de l'AIMP du 15 mars 2001 figurant à l'annexe II sont approuvées.
+2 Les modifications de l'AIMP du 15 mars 2001 figurant à l'annexe II [cf. ROB 02–92, p 17ss] sont
 
+approuvées.
 Art. 2
 Champ d'application
 1 Sont soumis à la présente loi
@@ -79,7 +80,6 @@ Art. 4
 1 Les marchés sont passés selon la procédure sur invitation si leur valeur estimée atteint, sans la taxe sur
 
 la valeur ajoutée, 100 000 francs.
-
 2 En procédure sur invitation, les adjudicateurs ou les adjudicatrices désignent les candidats ou les
 
 candidates qu'ils souhaitent inviter à soumissionner directement, sans publication. Il convient de requérir
@@ -485,6 +485,7 @@ applicable au lieu du siège de l'adjudicateur principal. Les marchés lancés p
 sont soumis au droit applicable au lieu du siège de cette organisation. Si celle-ci n'a pas de siège, le droit
 applicable est celui du lieu où l'activité principale est déployée ou au lieu d'exécution. Une convention
 contraire est réservée.
+
 4 Les marchés d'un adjudicateur visé aux alinéas 1 et 2, dont l'exécution n'a pas lieu au siège de
 
 l'adjudicateur, sont soumis au droit du lieu du siège de l'adjudicateur ou du lieu de l'activité principale.
@@ -775,27 +776,31 @@ son entrée en vigueur.
 
 d'offres ou l'invitation à déposer une demande de participation sont publiés avant la fin de l'année civile
 pour laquelle la dénonciation est applicable.
-Annexe 1 [Teneur du 15. 3. 2001]
+Annexe 1 [Teneur du 15. 6. 2010]
 Valeurs-seuils selon les dispositions des traités internationaux
 a) Accord relatif aux marchés publics (OMC)
 Adjudicateurs
 
 Cantons
+Autorités/entreprises
+publiques dans les secteurs
+de l'eau, de l'énergie, des
+transports et des
+télécommunications
 
-Valeurs-seuils en Fr.
-(valeur-seuils en DTS)
-marchés de construction
+Valeurs-seuils en CHF (valeur-seuils en DTS)
+Marchés de construction
 (valeur totale)
 
-marchés de fournitures
+Marchés de fournitures
 
-marchés de services
+Marchés de services
 
-9 575 000
+8 700 000
 
-383 000
+350 000
 
-383 000
+350 000
 
 (5 000 000)
 
@@ -803,17 +808,11 @@ marchés de services
 
 (200 000)
 
-Autorités/entreprises
-publiques dans les secteurs
-de l'eau, de l'énergie, des
-transports et des
-télécommunications
+8 700 000
 
-9 575 000
+700 000
 
-766 000
-
-766 000
+700 000
 
 (5 000 000)
 
@@ -825,22 +824,21 @@ b) En vertu de l'accord entre la Communauté européenne et la Confédération, 
 sont également soumis aux dispositions des traités internationaux
 Adjudicateurs
 
-Valeurs-seuils en Fr.
-(valeur-seuils en Euro)
-marchés de construction
-(valeur totale)
-
-marchés de fournitures
-
-marchés de services
-
 Communes
 
-9 575 000
+Valeurs-seuils en CHF (valeur-seuils en Euro)
+Marchés de construction
+(valeur totale)
 
-383 000
+Marchés de fournitures
 
-383 000
+Marchés de services
+
+8 700 000
+
+350 000
+
+350 000
 
 (6 000 000)
 
@@ -849,26 +847,26 @@ Communes
 (240 000)
 
 Entreprises privées ayant
-9 575 000
+8 700 000
 des droits spéciaux ou
+(6 000 000)
 exclusifs dans les secteurs
 de l'eau, de l'énergie et du
 transport (y compris les
 téléphériques et les remontepentes)
 
-766 000
+700 000
 
-(6 000 000)
-
-(480 000)
+700 000
 
 (480 000)
 
-766 000
+(480 000)
 
 Entreprises publiques ou
 8 000 000
 privées ayant des droits
+(5 000 000)
 spéciaux ou exclusifs dans le
 secteur du transport
 ferroviaire et dans le secteur
@@ -878,30 +876,29 @@ et en chaleur)
 
 640 000
 
-(5 000 000)
+640 000
 
 (400 000)
 
 (400 000)
 
 Entreprises publiques ou
+
+960 000
+
+960 000
+
 8 000 000
+
 privées ayant des droits
+(5 000 000)
 spéciaux ou exclusifs dans le
 secteur des
 télécommunications
 
-960 000
-
-(5 000 000)
-
 (600 000)
 
 (600 000)
-
-640 000
-
-960 000
 
 Annexe 2 [Teneur du 15. 3. 2001]
 Valeurs-seuils et procédures applicables aux marchés non soumis aux traités internationaux
@@ -910,13 +907,13 @@ Champ d'application
 Fournitures (valeurs- Services (valeursseuils en Fr.)
 seuils en Fr.)
 
-Construction
-(valeurs-seuils en Fr.)
 Second uvre
 
 Gros uvre
 
-Procédure de gré à gré jusqu'à 100 000
+Procédure de gré à gré
+
+jusqu'à 100 000
 
 jusqu'à 150 000
 
@@ -943,6 +940,8 @@ dès 500 000
 
 dès 250 000
 
+Construction (valeurs-seuils en Fr.)
+
 Appendice
 11.6.2002 L
 ROB 02–92; en vigueur dès le 1. 1. 2003
@@ -950,5 +949,7 @@ Modifications
 9.2.2004 L
 ROB 04–56; en vigueur dès le 23. 8. 2004
 29.10.2008 O
-ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+15.6.2010 L
+ROB 10–64; en vigueur dès le 1. 7. 2010
