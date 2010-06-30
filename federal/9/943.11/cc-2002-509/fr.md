@@ -4,8 +4,8 @@ sr: "943.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/509"
 title: "Ordonnance du 4 septembre 2002 sur le commerce itinérant (OCi)"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20040101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ sur le commerce itinérant
 
 943.11
 
-du 4 septembre 2002 (Etat le 10 février 2004)
+du 4 septembre 2002 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
-vu la loi fédérale du 23 mars 2001 sur le commerce itinérant1 (loi),
-vu la loi fédérale du 19 mars 1976 sur la sécurité d’installations et d’appareils
-techniques2,
-vu la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce3,
+vu la loi fédérale du 23 mars 2001 sur le commerce itinérant (loi)1,
+en application de la loi du 12 juin 2009 sur la sécurité des produits2,
+et de la loi fédérale du 6 octobre 1995 sur les entraves techniques au
+commerce (LETC)3,4
 arrête:
 
 Section 1
@@ -66,9 +66,12 @@ RO 2002 3355
 1
 RS 943.1
 2
-RS 819.1
+RS 930.11
 3
 RS 946.51
+4
+Nouvelle teneur selon le ch. II 13 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
 
 1
 
@@ -76,10 +79,9 @@ RS 946.51
 
 Commerce
 
-f.4
+f.5
 
-registre de consignation le livret évalué ou établi par un organisme indépendant d’évaluation de la conformité, suisse ou étranger, dans lequel sont
-recueillies toutes les informations nécessaires relatives à l’historique et au
+registre de consignation le livret évalué ou établi par un organisme indépendant d’évaluation de la conformité, suisse ou étranger, dans lequel sont recueillies toutes les informations nécessaires relatives à l’historique et au
 fonctionnement d’une installation, tels les plans de construction, les attestations de fabrication, les calculs, les documents techniques, la procédure de
 réception par un organisme d’inspection et l’autorisation valable;
 
@@ -138,13 +140,13 @@ Canton compétent pour le dépôt de la demande
 Les demandes d’autorisation doivent être déposées:
 a.
 
-4
+5
 
 2
 
 dans le canton où le commerçant itinérant ou l’entreprise pour laquelle il travaille est inscrit au registre du commerce;
 
-Nouvelle teneur selon le ch. I de l'O du 21 janv. 2004 (RO 2004 753).
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004 (RO 2004 753).
 
 Commerce itinérant - O
 
@@ -213,7 +215,7 @@ cantonale compétente ou l’entreprise ou l’association économique au sens d
 2 L’autorité
 
 cantonale compétente demande un préavis au Secrétariat d’Etat à
-l’économie (seco) lorsqu’elle estime qu’il y a lieu de refuser l’autorisation en vertu
+l’économie (SECO) lorsqu’elle estime qu’il y a lieu de refuser l’autorisation en vertu
 de l’art. 4, al. 1, de la loi sur la base de l’examen de l’extrait du casier judiciaire. Elle
 lui transmet sans retard la demande du requérant ainsi que l’extrait du casier judiciaire et lui indique la date à laquelle le requérant souhaite commencer son activité.
 
@@ -223,7 +225,7 @@ lui transmet sans retard la demande du requérant ainsi que l’extrait du casie
 
 Commerce
 
-3 Avant de rendre son préavis, le seco peut consulter le dossier du requérant auprès
+3 Avant de rendre son préavis, le SECO peut consulter le dossier du requérant auprès
 
 des autorités judiciaires compétentes. Il communique immédiatement son préavis
 motivé à l’autorité cantonale.
@@ -256,7 +258,7 @@ Contenu et forme de la carte de légitimation
 entreprises qu’ils représentent, l’organe qui la leur a délivrée ainsi que sa durée de
 validité.
 2 La carte de légitimation mentionne que le droit des étrangers est réservé.
-3 Le seco est compétent pour l’uniformité de la carte de légitimation.
+3 Le SECO est compétent pour l’uniformité de la carte de légitimation.
 
 Art. 12
 
@@ -335,7 +337,7 @@ renouvellent la carte de légitimation.
 
 la carte de légitimation conformément à l’art. 4, al. 1, de la loi, elles transmettent à
 l’autorité cantonale compétente le formulaire de demande et l’extrait du casier judiciaire de la personne concernée. L’autorité cantonale compétente les transmet au
-seco.
+SECO.
 3 Elles établissent les cartes de légitimation conformément aux exigences définies à
 
 l’art. 11.
@@ -368,9 +370,10 @@ les associations économiques habilitées
 
 Commerce
 
-l’art. 10, al. 1, de la loi sont remplies. Elles communiquent le retrait à l’autorité cantonale compétente en en indiquant les motifs. Elles y joignent la carte retirée.
+l’art. 10, al. 1, de la loi sont remplies. Elles communiquent le retrait à l’autorité
+cantonale compétente en en indiquant les motifs. Elles y joignent la carte retirée.
 2 Si elles doutent que les conditions de l’art. 10, al. 1, de la loi soient remplies, elles
-en informent immédiatement l’autorité cantonale compétente. Celle-ci prend les mesures appropriées, au besoin avec l’aide du seco, et, si les conditions de l’art. 10,
+en informent immédiatement l’autorité cantonale compétente. Celle-ci prend les mesures appropriées, au besoin avec l’aide du SECO, et, si les conditions de l’art. 10,
 al. 1, de la loi sont remplies, elle ordonne aux entreprises et aux associations économiques habilitées de retirer la carte de légitimation.
 
 Art. 17
@@ -500,7 +503,7 @@ Exigences auxquelles doit satisfaire l’organisme d’inspection
 a.
 
 être accrédité par le Service d’accréditation suisse (SAS) conformément à
-l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation5;
+l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation6;
 
 b.
 
@@ -510,12 +513,12 @@ c.
 
 être habilité ou reconnu à un autre titre par le droit fédéral.
 
-2 Le seco, en accord avec le SAS, reconnaît un organisme d’inspection étranger qui
+2 Le SECO, en accord avec le SAS, reconnaît un organisme d’inspection étranger
 
-ne remplit aucune des conditions de l’al. 1 s’il peut être établi de manière vraisemblable que:
+qui ne remplit aucune des conditions de l’al. 1 s’il peut être établi de manière vraisemblable que:
 a.
 
-5
+6
 
 les procédures d’examen appliquées satisfont aux exigences suisses, et que
 
@@ -538,9 +541,8 @@ Tâches de l’organisme d’inspection
 1 L’organisme d’inspection examine la sécurité des installations conformément aux
 
 règles de la technique reconnues, notamment selon les normes techniques désignées
-par le seco; le seco désigne dans la mesure du possible des normes internationales
-harmonisées. Les normes techniques désignées sont publiées dans la Feuille fédérale
-avec la mention de leur titre et de leur référence.
+par le SECO; le SECO désigne dans la mesure du possible des normes internationales harmonisées. Les normes techniques désignées sont publiées dans la Feuille
+fédérale avec la mention de leur titre et de leur référence.
 2 Le contrôle de la sécurité est visuel et s’appuie sur le registre de consignation ou, à
 
 défaut, sur le registre d’inspection.
@@ -651,10 +653,10 @@ administratives à observer pour l’exercice de leur activité.
 
 l’autorité cantonale compétente toute information susceptible d’entraîner un retrait
 de l’autorisation ou de l’habilitation.
-5 Le seco surveille l’exécution de la loi et de la présente ordonnance. Il est habilité à
+5 Le SECO surveille l’exécution de la loi et de la présente ordonnance. Il est habilité
 
-prendre des directives à l’égard des cantons pour assurer une exécution uniforme et à
-exiger d’eux des informations et des documents. Il met à la charge des cantons le
+à prendre des directives à l’égard des cantons pour assurer une exécution uniforme et
+à exiger d’eux des informations et des documents. Il met à la charge des cantons le
 matériel qui leur est livré pour pouvoir remettre la carte de légitimation.
 Art. 27
 
@@ -715,12 +717,12 @@ Section 6
 Protection des données
 
 Art. 29
-1 Le seco, les autorités cantonales compétentes ainsi que les entreprises et les asso-
+1 Le SECO, les autorités cantonales compétentes ainsi que les entreprises et les asso-
 
 ciations économiques habilitées sont responsables de la sécurité des données personnelles qu’ils traitent. Ils prennent, chacun dans leur secteur, les mesures organisationnelles et techniques propres à assurer la sécurité des données.
 2 Les données doivent être détruites au plus tard dix ans après leur enregistrement.
 
-Les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage6 et des lois cantonales sur l’archivage sont réservées.
+Les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage7 et des lois cantonales sur l’archivage sont réservées.
 
 Section 7
 
@@ -735,9 +737,10 @@ commerce en gros
 
 voyageurs de commerce en gros, une carte internationale de légitimation industrielle
 au sens de la Convention internationale du 3 novembre 1923 pour la simplification
-des formalités douanières7 peuvent l’obtenir en adressant une demande écrite au seco.
-6
+des formalités douanières8 peuvent l’obtenir en adressant une demande écrite au
+SECO.
 7
+8
 
 10
 
@@ -755,9 +758,9 @@ ou d’administrations revendant les marchandises offertes ou les utilisant dans
 l’exercice de leur activité.
 3 La demande doit être accompagnée d’un extrait du registre du commerce, du si-
 
-gnalement du voyageur de commerce en gros et de sa photo. Le seco établit la carte
-de légitimation conformément aux exigences de la convention susmentionnée.
-4 Le seco perçoit un émolument de 60 francs pour l’établissement de la carte inter-
+gnalement du voyageur de commerce en gros et de sa photo. Le SECO établit la
+carte de légitimation conformément aux exigences de la convention susmentionnée.
+4 Le SECO perçoit un émolument de 60 francs pour l’établissement de la carte inter-
 
 nationale de légitimation industrielle. L’émolument à payer pour le renouvellement
 de la carte s’élève à 30 francs.
@@ -777,9 +780,9 @@ pour les installations foraines: d’ici au 31 décembre 2004;
 
 b.
 
-pour les installations de cirque: d’ici au 31 décembre 2005.8
+pour les installations de cirque: d’ici au 31 décembre 2005.9
 
-2bis Jusqu’au moment du premier dépôt de ce document au sens de l’art. 21, l’attestation de sécurité est régie par les dispositions cantonales en vigueur.9
+2bis Jusqu’au moment du premier dépôt de ce document au sens de l’art. 21, l’attestation de sécurité est régie par les dispositions cantonales en vigueur.10
 3 Pour les installations qui ne disposent pas d’un registre de consignation ou d’un
 
 registre d’inspection remplissant les conditions de l’art. 23, al. 3, un registre
@@ -798,20 +801,20 @@ pour les installations classées dans la catégorie 3 de l’annexe 2: d’ici a
 c.
 
 pour les installations classées dans la catégorie 4 de l’annexe 2: d’ici au
-31 décembre 2010.10
+31 décembre 2010.11
 
 4 Jusqu’à l’établissement du registre d’inspection conformément à l’al. 3, la sécurité
 
 des installations est examinée annuellement par un organisme d’inspection sur la
 seule base d’un contrôle visuel. L’attestation de sécurité est établie dans un document qui doit contenir les indications énumérées à l’art. 23 , al. 3.
 
-8
 9
 10
+11
 
-Nouvelle teneur selon le ch. I de l'O du 21 janv. 2004 (RO 2004 753).
-Introduit par le ch. I de l'O du 21 janv. 2004 (RO 2004 753).
-Nouvelle teneur selon le ch. I de l'O du 21 janv. 2004 (RO 2004 753).
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004 (RO 2004 753).
+Introduit par le ch. I de l’O du 21 janv. 2004 (RO 2004 753).
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004 (RO 2004 753).
 
 11
 
@@ -821,25 +824,25 @@ Commerce
 
 5 Les installations foraines et les tentes de cirque mises nouvellement en circulation
 
-en Suisse doivent disposer à partir du 1er janvier 2005 d’un registre de consignation.11
+en Suisse doivent disposer à partir du 1er janvier 2005 d’un registre de consignation.12
 Art. 32
 
 Abrogation du droit en vigueur
 
 Le règlement d’exécution du 5 juin 1931 de la loi fédérale du 4 octobre 1930 sur les
-voyageurs de commerce12 est abrogé.
+voyageurs de commerce13 est abrogé.
 Art. 33
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-11
 12
+13
 
 12
 
-Introduit par le ch. I de l'O du 21 janv. 2004 (RO 2004 753).
+Introduit par le ch. I de l’O du 21 janv. 2004 (RO 2004 753).
 [RS 10 219; RO 1956 1230 art. 2, 1982 701 ch. II, 1997 1311, 2000 187 art. 22 al. 1
 ch. 26]
 
@@ -861,7 +864,7 @@ appareils médicaux dont l’utilisation constitue un risque pour la santé;
 b.
 
 dispositifs médicaux de diagnostic in vitro au sens de l’ordonnance du
-17 octobre 2001 sur les dispositifs médicaux13;
+17 octobre 2001 sur les dispositifs médicaux14;
 
 c.
 
@@ -877,51 +880,54 @@ fermentées dans un marché.
 2. Le commerce itinérant des marchandises suivantes est restreint ou
 interdit conformément à des dispositions spéciales du droit fédéral:
 
-13
 14
 15
 16
 17
 18
 
+19
+
 a.
 
-ouvrages en métaux précieux, ouvrages multimétaux, ouvrages plaqués et similis selon l’art. 23 de la loi du 20 juin 1933 sur le contrôle des métaux précieux14;
+ouvrages en métaux précieux, ouvrages multimétaux, ouvrages plaqués et similis selon l’art. 23 de la loi du 20 juin 1933 sur le contrôle des métaux précieux15;
 
 b.
 
 billets de loterie selon les art. 9 et 40 de la loi du 8 juin 1923 sur les loteries
-et les paris professionnels15;
+et les paris professionnels16;
 
 c.
 
 explosifs et engins pyrotechniques selon l’art. 15 de la loi du 25 mars 1977
-sur les explosifs16;
+sur les explosifs17;
 
 d.
 
-toxiques selon l’art. 13, al. 1, de la loi du 21 mars 1969 sur les toxiques17;
+toxiques selon l’art. 13, al. 1, de la loi du 21 mars 1969 sur les toxiques18;
 
 e.
 
 médicaments des catégories de remise A, B, C, D selon l’art. 23 de la loi du
-15 décembre 2000 sur les produits thérapeutiques18;
+15 décembre 2000 sur les produits thérapeutiques19;
 
 RS 812.213
 RS 941.31
 RS 935.51
 RS 941.41
-RS 813.0
+[RO 1972 435, 1977 2249 Ziff. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4,
+1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7.
+RO 2004 4763 annexe ch. I]. Cette interdiction de vente n’existe plus.
 RS 812.21
 
 13
 
 943.11
 
-19
 20
 21
 22
+23
 
 14
 
@@ -930,16 +936,18 @@ Commerce
 f.
 
 œufs de consommation selon l’art. 5 de l’ordonnance du 7 décembre 1998
-sur les œufs19, viande et œufs de consommation selon l’art. 2 de l’ordonnance agricole du 3 novembre 1999 sur la déclaration20 et autres produits
+sur les œufs20, viande et œufs de consommation selon l’art. 2 de l’ordonnance agricole du 3 novembre 1999 sur la déclaration21 et autres produits
 agricoles soumis à l’obligation de déclaration selon l’art. 18 de la loi du
-29 avril 1998 sur l’agriculture21;
+29 avril 1998 sur l’agriculture22;
 
 g.
 
-animaux des espèces équine, bovine, ovine, caprine et porcine, volaille et lapins selon l’art. 21 de la loi du 1er juillet 1966 sur les épizooties22.
+animaux des espèces équine, bovine, ovine, caprine et porcine, volaille et lapins selon l’art. 21 de la loi du 1er juillet 1966 sur les épizooties23.
 
-RS 916.371
-RS 916.51
+[RO 1999 126, 2001 2513, 2002 2841. RO 2003 4947 art. 11]. Voir actuellement «l’art. 4
+de l’O du 26 nov. 2003» (RS 916.371).
+[RO 1999 2854. RO 2003 4957 art. 15]. Voir actuellement «de l’O du 26 nov. 2003»
+(RS 916.51).
 RS 910.1
 RS 916.40
 
@@ -947,7 +955,7 @@ RS 916.40
 
 Commerce itinérant - O
 
-Annexe 223
+Annexe 224
 (art. 21)
 
 Périodicité du renouvellement de l’attestation de sécurité
@@ -977,11 +985,11 @@ Autos-tamponneuses, train fantôme, carrousel pour enfants,
 piste de course, petit carrousel, toboggan,
 autres installations simples
 
-23
+24
 
 4 ans
 
-Nouvelle teneur selon le ch. II de l'O du 21 janv. 2004 (RO 2004 753).
+Nouvelle teneur selon le ch. II de l’O du 21 janv. 2004 (RO 2004 753).
 
 15
 
@@ -989,7 +997,7 @@ Nouvelle teneur selon le ch. II de l'O du 21 janv. 2004 (RO 2004 753).
 
 Commerce
 
-Annexe 324
+Annexe 325
 (art. 24, al. 2)
 
 Liste des montants de couverture des assurances responsabilité
@@ -1032,10 +1040,10 @@ autos-tamponneuses, train fantôme, carrousel pour enfants,
 piste de course, petit carrousel, toboggan,
 autres installations simples
 
-24
+25
 
 16
 
-Nouvelle teneur selon le ch. II de l'O du 21 janv. 2004 (RO 2004 753).
+Nouvelle teneur selon le ch. II de l’O du 21 janv. 2004 (RO 2004 753).
 
 2
