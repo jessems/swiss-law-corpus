@@ -4,8 +4,8 @@ sr: "172.081"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3632_3632_3632"
 title: "Ordinanza del 19 giugno 1995 sulla traduzione nell'amministrazione generale della Confederazione"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3632_3632_3632/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3632_3632_3632-20090101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3632_3632_3632/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3632_3632_3632-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Confederazione
 
 172.081
 
-del 19 giugno 1995 (Stato 1° gennaio 2009)
+del 19 giugno 1995 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 36 e 61 capoverso 1 della legge del 19 settembre 19781
@@ -61,8 +61,8 @@ RU 1995 3632
 1
 [RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510,
-1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 1 1486
-1498 all. n. 1, 1997 2187 all. n. 2. RU 1997 2022 art. 63]. Vedi ora la LF del 21 mar. 1997
+1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 1 1486 1498
+all. n. 1, 1997 2187 all. n. 2. RU 1997 2022 art. 63]. Vedi ora la LF del 21 mar. 1997
 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010).
 
 1
@@ -224,16 +224,7 @@ linguistici dipartimentali prestano quest’aiuto nei limiti delle loro possibil
 3 La sezione italiana dei SLC è inoltre unica responsabile della versione italiana dei
 
 testi pubblicati nel FF e nella RU.
-Art. 11
-
-Traduzioni in romancio
-
-1 Il Consiglio federale emana direttive per l’organizzazione dell’attività traduttiva
-
-della Confederazione in romancio.
-2 La traduzione in romancio di testi ed atti normativi federali importanti avviene in
-
-collaborazione con la cancelleria di Stato del Cantone dei Grigioni.
+Art. 112
 Art. 12
 
 Revisione delle traduzioni
@@ -243,9 +234,9 @@ Revisione delle traduzioni
 tuate nel loro dipartimento o affidate per conto di quest’ultimo a traduttori esterni.
 2 I SLC rivedono di norma le traduzioni dei testi pubblicati giusta la legge del
 
-21 marzo 19862 sulle pubblicazioni ufficiali.
+21 marzo 19863 sulle pubblicazioni ufficiali.
 
-Sezione 4:3 Traduzioni in inglese
+Sezione 4:4 Traduzioni in inglese
 Art. 12a
 1 La Cancelleria federale traduce in inglese testi di particolare importanza o di inte-
 
@@ -256,21 +247,24 @@ importanti prodotte al di fuori della Cancelleria federale.
 
 2
 3
+4
 
 4
 
+Abrogato dal n. II 2 dell’all. all’O sulle lingue del 4 giu. 2010, con effetto dal 1° lug. 2010
+(RU 2010 2653).
 [RU 1987 600. RU 2004 4929 art. 20]. Vedi ora la LF del 18 giu 2004 (RS 170.512).
-Introdotta dal n. 3 dell’all. all’O del 29 ott. 2008 sull’organizzazione della
-Cancelleria federale, in vigore dal 1° gen. 2009 (RS 172.210.10).
+Introdotta dal n. 3 dell’all. all’O del 29 ott. 2008 sull’organizzazione della Cancelleria
+federale, in vigore dal 1° gen. 2009 (RU 2008 5153).
 
 Traduzione nell'amministrazione generale della Confederazione
 
 172.081
 
-Sezione 5: Terminologia4
+Sezione 5: Terminologia5
 Art. 13
 
-…5
+…6
 
 1 La Sezione terminologia dei SLC coordina e organizza i lavori di terminologia
 
@@ -279,7 +273,7 @@ nell’amministrazione federale. Gestisce TERMDAT, banca dati terminologica dell
 
 logici.
 
-Sezione 6:6 Coordinamento
+Sezione 6:7 Coordinamento
 Art. 14
 
 Cancelleria federale
@@ -313,10 +307,9 @@ dei dipartimenti, nonché di rappresentanti dell’Ufficio federale del personal
 dell’Ufficio federale dell’informatica.
 3 È incaricato in particolare di:
 
-4
-
 5
 6
+7
 
 a.
 
@@ -332,10 +325,9 @@ c.
 adoperarsi affinché i traduttori abbiano condizioni di lavoro adeguate;
 
 Introdotto dal n. 3 dell’all. all’O del 29 ott. 2008 sull’organizzazione della Cancelleria
-federale, in vigore dal 1° gen. 2009
-(RS 172.210.10).
+federale, in vigore dal 1° gen. 2009 (RU 2008 5153).
 Abrogata dal n. 3 dell’all. all’O del 29 ott. 2008 sull’organizzazione della Cancelleria
-federale, con effetto dal 1° gen. 2009 (RS 172.210.10).
+federale, con effetto dal 1° gen. 2009 (RU 2008 5153).
 Originaria Sez. 4.
 
 5
@@ -357,22 +349,22 @@ favorire lo scambio di esperienze e di informazioni fra i traduttori.
 
 fare proposte concernenti questioni che devono essere trattate dallo stesso.
 
-Sezione 7:7 Disposizioni finali
+Sezione 7:8 Disposizioni finali
 Art. 16
 
 Diritto previgente: abrogazione
 
-Il decreto del Consiglio federale del 15 gennaio 19758 sul servizio di traduzione nell’amministrazione generale della Confederazione è abrogato.
+Il decreto del Consiglio federale del 15 gennaio 19759 sul servizio di traduzione nell’amministrazione generale della Confederazione è abrogato.
 Art. 17
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1995.
 
-7
 8
+9
 
 6
 
 Originaria Sez. 5.
-Non pubblicato nella RU (FF 1975 I 373 1980 II 297)
+Non pubblicato nella RU (FF 1975 I 373, 1980 II 297)
