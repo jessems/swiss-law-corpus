@@ -3,17 +3,17 @@ jurisdiction: "ZH"
 number: "551.11"
 title: "Kantonspolizeiverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/123957/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/123960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22289"
 format: "pdf"
 ---
 
-Kantonspolizeiverordnung
+Kantonspolizeiverordnung (KapoV)
 
 551.11
 
-Kantonspolizeiverordnung
+Kantonspolizeiverordnung (KapoV)7
 (vom 28. April 1999)1
 Der Regierungsrat,
 gestützt auf § 35 Abs. 1 lit. d des Polizeiorganisationsgesetzes vom
@@ -32,21 +32,21 @@ b. das Personal der Verwaltung.
 
 Aufgabenträger
 
-§ 3.6 1 Das Polizeikorps besteht aus höchstens 42 Offizierinnen Bestand des
-und Offizieren sowie 2205 Unteroffizierinnen und Unteroffizieren, Polizeikorps
-Gefreiten, Soldatinnen und Soldaten sowie Aspirantinnen und Aspiranten.
+§ 3.6 Das Polizeikorps besteht aus höchstens 42 Offizierinnen und Bestand des
+Offizieren sowie 2205 Unteroffizierinnen und Unteroffizieren, Gefrei- Polizeikorps
+ten, Soldatinnen und Soldaten sowie Aspirantinnen und Aspiranten.
 § 4. 1 Die Kantonspolizei ist der Sicherheitsdirektion6 unterstellt. Organisation
 2 Die Organisation der Kantonspolizei richtet sich unter Berücksichtigung betriebswirtschaftlicher Gesichtspunkte nach den polizeitaktischen Erfordernissen.
 3 Die Kommandantin oder der Kommandant und die ihr oder ihm
 direkt unterstellten Offizierinnen und Offiziere bilden das Polizeikommando.
 
-1. 1. 09 - 63
+1. 7. 10 - 69
 
 1
 
 551.11
 
-Kantonspolizeiverordnung
+Kantonspolizeiverordnung (KapoV)
 
 Kompetenzen
 und
@@ -69,8 +69,7 @@ Ernennung
 
 § 7.6 Die Korpsangehörigen werden vom Polizeikommando nach
 Massgabe dienstlicher und persönlicher Notwendigkeit versetzt oder
-ernannt. Die auf Polizeistationen eingesetzten Korpsangehörigen
-wechseln ihren Arbeitsort in der Regel alle acht Jahre.
+ernannt. Die auf Polizeistationen eingesetzten Korpsangehörigen wechseln ihren Arbeitsort in der Regel alle acht Jahre.
 
 II. Personalrechtliche Bestimmungen
 A. Aufnahme, Ausbildung, Entlassung
@@ -90,12 +89,12 @@ für den Dienst im Polizeikorps erfüllt.
 
 Anstellung
 
-§ 9. Die Anstellung als Aspirantin oder Aspirant erfolgt auf
-Antrag des Polizeikommandos durch die Sicherheitsdirektion6.
+§ 9.7 Die Anstellung als Aspirantin oder Aspirant erfolgt durch
+das Polizeikommando.
 
 2
 
-Kantonspolizeiverordnung
+Kantonspolizeiverordnung (KapoV)
 
 551.11
 
@@ -104,9 +103,9 @@ absolvieren die Polizeischule. Aspirantinnen oder Aspiranten anderer
 Polizeikorps können zur Schule zugelassen und bei der Kantonspolizei
 ausgebildet werden, sofern sie das Auswahlverfahren der Kantonspolizei oder ein vergleichbares Verfahren abgeschlossen haben.
 2 Die Sicherheitsdirektion legt die Richtlinien für die Grundausbildung und die weitere Ausbildung fest.
-§ 11.6 Wer die Polizeischule und die eidgenössische Fachprüfung Aufnahme in
+§ 11.7 Wer die Polizeischule oder die eidgenössische Fachprüfung Aufnahme in
 als Polizistin oder Polizist erfolgreich absolviert hat, wird durch Ver- das Polizeikorps
-fügung der Sicherheitsdirektion unter Vorbehalt der Leistung des
+fügung des Polizeikommandos unter Vorbehalt der Leistung des
 Gelübdes als Polizistin oder Polizist in das Polizeikorps aufgenommen.
 § 12. 1 Ehemalige Korpsangehörige sowie genügend ausgebildete Wiederaktive und ehemalige Angehörige anderer Polizeikorps können unter aufnahme,
 sinngemässer Anwendung der Aufnahmebedingungen nach §§ 8 und Übernahme
@@ -128,13 +127,13 @@ B. Einreihung, Beförderung, Zulagen, Vergütungen
 § 14.6 Der Regierungsrat legt den Einreihungsplan für die Ange- Einreihungsplan
 hörigen des Polizeikorps nach den Grundsätzen des allgemeinen Personalrechts fest.
 
-1. 1. 09 - 63
+1. 7. 10 - 69
 
 3
 
 551.11
 
-Kantonspolizeiverordnung
+Kantonspolizeiverordnung (KapoV)
 
 Stellenwertstufenplan
 
@@ -178,14 +177,14 @@ Aspiranten für das Polizeikorps können durch die Dienstzulage abgegolten werde
 Motorfahrzeuge,
 Polizeihunde
 
-§ 21.6 Der Staat leistet Korpsangehörigen an die Auslagen für
-ihre privaten Motorfahrzeuge, die sie jederzeit zu dienstlichen
-Zwecken zur Verfügung stellen, angemessene Beiträge. Er leistet einen
-Beitrag für Polizeihunde der Angehörigen der Polizeikorps.
+§ 21.6 Der Staat leistet Korpsangehörigen an die Auslagen für ihre
+privaten Motorfahrzeuge, die sie jederzeit zu dienstlichen Zwecken
+zur Verfügung stellen, angemessene Beiträge. Er leistet einen Beitrag
+für Polizeihunde der Angehörigen der Polizeikorps.
 
 4
 
-Kantonspolizeiverordnung
+Kantonspolizeiverordnung (KapoV)
 
 551.11
 
@@ -198,10 +197,10 @@ ordentlichen Aufgabenbereichs kann pauschal durch Ruhetage abgegolten werden.
 Aspiranten für das Polizeikorps bei kommandierten und ausserordentlichen Einsätzen leisten, wird nach den Bestimmungen des allgemeinen Personalrechts ausgeglichen.6
 
 D. Besondere Bestimmungen
-§ 24. Den Angehörigen der Kantonspolizei wird die nötige Dienstkleidung,
-Dienstkleidung auf Staatskosten abgegeben. Die Abgabe der Waffen persönliche
+§ 24. Den Angehörigen der Kantonspolizei wird die nötige Dienst- Dienstkleidung,
+kleidung auf Staatskosten abgegeben. Die Abgabe der Waffen und der persönliche
 Ausrüstung
-und der übrigen Ausrüstung erfolgt leihweise.
+übrigen Ausrüstung erfolgt leihweise.
 § 25. Der Regierungsrat erlässt ein Dienstreglement über die DienstGrundsätze der Polizeiorganisation und der Ausübung des Polizei- reglement
 dienstes4.
 
@@ -219,13 +218,13 @@ bisherigen
 Rechts
 betreffend das Kantonspolizeikorps vom 8. Mai 1974 aufgehoben.
 
-1. 1. 09 - 63
+1. 7. 10 - 69
 
 5
 
 551.11
 
-Kantonspolizeiverordnung
+Kantonspolizeiverordnung (KapoV)
 
 Übergangsrecht zur Änderung vom 5. November 2008 (OS 63, 595)
 1 Korpsangehörige, die bis zum 31. Dezember 2008 der FlughafenSicherheitspolizei angehörten, behalten beim Übertritt in das Polizeikorps ihren Dienstgrad sowie ihre Einreihung in der Stellenwertstufe
@@ -243,6 +242,8 @@ LS 177.10.
 5 Vom Kantonsrat am 8. November 1999 genehmigt.
 6 Fassung gemäss RRB vom 5. November 2008 (OS 63, 595; ABl 2008, 1958). In
 Kraft seit 1. Januar 2009.
+7 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 372; ABl 2010, 1242). In Kraft
+seit 1. Juli 2010.
 2
 
 6
