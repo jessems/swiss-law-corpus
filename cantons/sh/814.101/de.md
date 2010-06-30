@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "814.101"
 title: "Verordnung zum Einführungsgesetz zum Umweltschutzgesetz"
 lang: "de"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/71956/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/71957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14243"
 format: "pdf"
 ---
@@ -106,9 +106,9 @@ c) die Gemeinden, soweit sie davon betroffen sind;
 
 Schaffhauser Rechtsbuch 1997
 
-814.101
-
 Kantonale Umweltschutzverordnung, USGV
+
+814.101
 
 d) in Anwendung von Art. 10c Abs. 2 USG das Bundesamt für
 Umwelt (BAFU) nach Kenntnisnahme der kantonalen Stellungnahmen.
@@ -214,9 +214,9 @@ und 20 UVPV im Rahmen dieser Auflage gewährt.
 
 Schaffhauser Rechtsbuch 1997
 
-814.101
-
 Kantonale Umweltschutzverordnung, USGV
+
+814.101
 
 2
 Soweit das kantonale Recht die Veröffentlichung des Gesuchs
@@ -266,7 +266,7 @@ vor und stellt der zuständigen Behörde unter Beilage der eingegangenen Stellun
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 5
 
@@ -320,17 +320,18 @@ Katastrophenschutz
 § 17
 1
 Für die Beurteilung des Kurzberichtes und die Risikobeurteilung
-gemäss Art. 6 und 7 StFV holt das Amt für Lebensmittelkontrolle
-und Umweltschutz (ALU) bei den anderen betroffenen Fachstellen
-Stellungnahmen ein.
+27)
+gemäss Art. 6 und 7 StFV holt das Interkantonale Labor bei den
+anderen betroffenen Fachstellen Stellungnahmen ein.
 2
-Das ALU veranlasst Massnahmen zur Verhinderung nicht tragbarer Risiken und zur Einhaltung des Standes der Technik.
+Das Interkantonale Labor 27) veranlasst Massnahmen zur Verhinderung nicht tragbarer Risiken und zur Einhaltung des Standes der
+Technik.
 
 Schaffhauser Rechtsbuch 1997
 
-814.101
-
 Kantonale Umweltschutzverordnung, USGV
+
+814.101
 
 III. Lufthygiene und nichtionisierende Strahlung
 1.
@@ -351,10 +352,11 @@ des Innern
 
 § 19
 Zuständigkeit
-Das ALU
-des ALU
-a) überwacht die Luftbelastung im Kanton gemäss Art. 27 LRV
-und sorgt für die regionale Zusammenarbeit im Bereich der
+Das Interkantonale Labor 27)
+des
+a) überwacht die Luftbelastung im Kanton gemäss Art. 27 LRV Interkantonalen
+27)
+und sorgt für die regionale Zusammenarbeit im Bereich der Labors
 Lufthygiene;
 b) ermittelt und kontrolliert Emissionen und Immissionen und sorgt
 für die Einhaltung der Vorschriften der LRV über Anlagen sowie
@@ -371,17 +373,17 @@ anlagen
 zuständigen Behörden im Einvernehmen mit dem Departement des
 Innern angeordnet.
 § 21
-1
 Der Vollzug der NISV bei Mobilfunkantennen obliegt den Ge- Zuständigkeit
 bei Mobilfunkmeinden.
 antennen
 2
 Mobilfunkantennen gelten nicht als gewerbliche oder industrielle
 Bauten und Anlagen im Sinne von Art. 10 Abs. 2 EG USG.
+1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 7
 
@@ -427,22 +429,23 @@ Inhaberinnen und Inhaber bestehender Anlagen haben der Vollzugsbehörde auf Verl
 Kamine, Abgasleitungen und Abluftkanäle sind bei neuen stationären Anlagen und zur Behebung übermässiger Immissionen gemäss Art. 6 LRV sowie nach den Empfehlungen des BUWAL (heute BAFU) über die Mindesthöhe von Kaminen über Dach vom 15.
 Dezember 1989 zu erstellen.
 2
-Das ALU erteilt Ausnahmebewilligungen aus technischen Gründen.
+Das Interkantonale Labor 27) erteilt Ausnahmebewilligungen aus
+technischen Gründen.
 3
 Als stationäre Anlagen gemäss Art. 2 LRV gelten namentlich auch
 Cheminées und Cheminéeöfen in Innenräumen.
 § 25 24)
-Das ALU erteilt die Bewilligungen für die Verwendung von nicht in
-Anhang 5 LRV aufgeführten Brennstoffen.
+27)
+erteilt die Bewilligungen für die VerDas Interkantonale Labor
+wendung von nicht in Anhang 5 LRV aufgeführten Brennstoffen.
 
 Schaffhauser Rechtsbuch 1997
 
+Kantonale Umweltschutzverordnung, USGV
+
 814.101
 
-Kantonale Umweltschutzverordnung, USGV
-24)
-
-§ 26
+§ 26 24)
 1
 Natürliche Wald-, Feld- und Gartenabfälle dürfen ausserhalb von Verbrennen
 von
@@ -456,7 +459,7 @@ Verbrennen von Wald-, Feld- und Gartenabfällen ausserhalb von
 Anlagen für bestimmte Gebiete oder Zeiten einschränken oder verbieten, wenn übermässige Immissionen zu erwarten sind (Art. 26b
 Abs. 2 und 3 LRV).
 3
-Das ALU erlässt dazu Richtlinien.
+Das Interkantonale Labor 27) erlässt dazu Richtlinien.
 § 27
 1
 Feuer zu besonderen Anlässen wie anlässlich der Bundesfeier Feuer zu
@@ -483,29 +486,31 @@ Feuerungskontrolleur mit eidgenössischem Fachausweis" und branchenunab- kontrol
 hängig sein.
 2
 Die Feuerungskontrolleurinnen und Feuerungskontrolleure sind
-dem ALU zu melden.
+dem Interkantonalen Labor 27) zu melden.
 § 29
-1
 Die Feuerungskontrolleurin oder der Feuerungskontrolleur führt Durchführung
 der Kontrollen
 Abgasmessungen und Beurteilungen selbständig durch.
-und Bericht2
-Die Gemeinden erstatten dem ALU jährlich Bericht über die erstattung
-durchgeführten Kontrollen, deren Ergebnisse und die getroffenen
-Anordnungen.
+und Bericht27)
+2
+Die Gemeinden erstatten dem Interkantonalen Labor
+jährlich erstattung
+Bericht über die durchgeführten Kontrollen, deren Ergebnisse und
+die getroffenen Anordnungen.
+1
+
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 9
 
 814.101
 
 Kantonale Umweltschutzverordnung, USGV
-
+Das Interkantonale Labor 27) kann Nachkontrollen durchführen und
+die notwendigen Verfügungen erlassen.
 3
-Das ALU kann Nachkontrollen durchführen und die notwendigen
-Verfügungen erlassen.
 
 Gebühren
 
@@ -521,21 +526,21 @@ Neutralisationsgeräte 24)
 1
 Bei allen Messungen und Kontrollen gemäss Art. 13 LRV wird zur
 Abgeltung des administrativen Aufwandes der Feuerungskontrolle
-im ganzen Kanton eine einheitliche Gebühr mittels Vignette erhoben. Die festen Ansätze werden in einer Weisung des ALU festgelegt. 24)
+im ganzen Kanton eine einheitliche Gebühr mittels Vignette erhoben. Die festen Ansätze werden in einer Weisung des Interkantonalen Labors 27) festgelegt. 24)
 2
-Das ALU regelt in der Weisung zudem den administrativen Ablauf
-der Gebührenerhebung.
+Das Interkantonale Labor 27) regelt in der Weisung zudem den
+administrativen Ablauf der Gebührenerhebung.
 § 31
 1
 Die Gemeinden sind dafür besorgt, dass nur Feuerungsanlagen
 gemäss Art. 20 Abs. 1 LRV eingebaut werden.
 2
-Das ALU kann in Zusammenarbeit mit der kantonalen Feuerpolizei Ausnahmen gemäss Art. 20 Abs. 3 LRV zulassen und kontrolliert diese.
+Das Interkantonale Labor 27) kann in Zusammenarbeit mit der kantonalen Feuerpolizei Ausnahmen gemäss Art. 20 Abs. 3 LRV zulassen und kontrolliert diese.
 § 32
 Feuerungen gemäss Anhang 3 Ziff. 22 lit. a LRV, die weniger als
 100 Stunden pro Jahr betrieben werden, sind der zuständigen Vollzugsbehörde zu melden und mit einem Betriebsstundenzähler auszurüsten.
 § 33 24)
-Neutralisationsgeräte sind nach den Angaben der vom ALU anerkannten Herstellerinnen und Hersteller zu warten.
+Neutralisationsgeräte sind nach den Angaben der vom Interkantonalen Labor 27) anerkannten Herstellerinnen und Hersteller zu warten.
 
 IV. Bekämpfung von Lärm und Luftbelastung
 1.
@@ -550,17 +555,13 @@ Geräten und Maschinen und beim Baulärm
 
 § 34
 Zuständig für den Vollzug der Lärmschutzvorschriften bei Motorund Wasserfahrzeugen im Rahmen der bundesrechtlichen Spezialgesetzgebung (Art. 3 LSV) ist das Strassenverkehrs- und Schifffahrtsamt.
-
 Schaffhauser Rechtsbuch 1997
-
-814.101
 
 Kantonale Umweltschutzverordnung, USGV
 
-§ 35
+814.101
 
-26)
-
+§ 35 26)
 § 36
 Zuständig für die Begrenzung und die Kontrolle des Baulärms sind Baulärm
 die Gemeinden (Art. 6 LSV).
@@ -597,25 +598,25 @@ Schallschutzund Gemeinden nach Art. 65 ff. Strassengesetz.
 massnahmen
 b)
 
+Andere ortsfeste Anlagen
+
 an bestehenden
 Gebäuden
-
-Andere ortsfeste Anlagen
 
 § 40
 1
 Vollzugsbehörde im Sinne von Art. 7-12 LSV für Anlagen von In- Zuständigkeit
 dustrie, Gewerbe und Landwirtschaft sowie für Schiessanlagen ist
-das ALU.
+das Interkantonale Labor 27).
 2
 Zuständig für die Anordnung von Schallschutzmassnahmen (Art.
 10 und 15 LSV) im Bereich von Anlagen des Bundes und für deren
 Abstimmung auf jene der Bundesbehörden ist:
 a) für Eisenbahnanlagen: das kantonale Tiefbauamt;
-b) für Anlagen der Landesverteidigung: das ALU;
+
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 11
 
@@ -623,13 +624,14 @@ Schaffhauser Rechtsbuch 1997
 
 Kantonale Umweltschutzverordnung, USGV
 
+b) für Anlagen der Landesverteidigung: das Interkantonale La27)
+bor ;
 c) für Anlagen der Luftfahrt: das Baudepartement.
 
 Emissionsbegrenzungen
 im Baubewilligungsoder Plangenehmigungsverfahren
 
 § 41
-1
 Die für die Erteilung der Baubewilligung oder Plangenehmigung
 zuständige Behörde holt den Bericht der Vollzugsbehörde über
 Emissionsbegrenzungen oder zu gewährende Erleichterungen ein.
@@ -640,6 +642,7 @@ werden.
 3
 Sehen die Erleichterungen bei öffentlichen oder konzessionierten
 ortsfesten Anlagen Schallschutzmassnahmen an bestehenden Gebäuden im Sinne von Art. 10 LSV vor, wird der Entscheid den Eigentümerinnen oder Eigentümern dieser Gebäude eröffnet.
+1
 
 3.
 
@@ -669,19 +672,18 @@ Finanzierung
 12
 
 § 44 24)
+1
 Gesuche um Bundesbeiträge für Sanierungen und Schallschutzmassnahmen gemäss Art. 21 LSV sind von der Gemeinde dem
 Baudepartement einzureichen.
 2
 Die nicht vom Bund übernommenen Kosten werden zwischen
 dem Kanton und der Gemeinde nach Massgabe von Art. 65 ff.
 Strassengesetz aufgeteilt, sofern sie nicht den Grundeigentümerinnen und Grundeigentümern der lärmbelasteten Gebäude überbunden werden können.
-1
-
 Schaffhauser Rechtsbuch 1997
 
-814.101
-
 Kantonale Umweltschutzverordnung, USGV
+
+814.101
 
 § 45
 Vollzugsbehörden im Sinne von Art. 13-20 LSV sind die in § 40 Zuständigkeit
@@ -725,7 +727,7 @@ Nach Abschluss der Bauarbeiten kontrolliert die Baupolizeibehörde der Gemeinde 
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 13
 
@@ -769,7 +771,9 @@ V. Abfälle
 1.
 
 Zuständigkeit
-des ALU
+des
+Interkantonalen
+Labors 27)
 
 14
 
@@ -777,25 +781,25 @@ Zuständigkeit
 
 § 52
 1
-Das ALU vollzieht die Vorschriften des eidgenössischen Abfallrechts, soweit der Vollzug einer kantonalen Behörde zugewiesen
-ist und diese Verordnung nichts Abweichendes festlegt.
+Das Interkantonale Labor 27) vollzieht die Vorschriften des eidgenössischen Abfallrechts, soweit der Vollzug einer kantonalen Behörde zugewiesen ist und diese Verordnung nichts Abweichendes
+festlegt.
 2
-Das ALU
+Das Interkantonale Labor 27)
 a) sorgt für die interkantonale Zusammenarbeit (Art. 31a Abs. 1
 USG);
 b) erteilt Betriebsbewilligungen für Abfallanlagen (Art. 30h USG);
 c) erstellt das jährliche Abfallverzeichnis gemäss Art. 15 TVA;
 d) führt ein Deponieverzeichnis gemäss Art. 23 TVA;
 e) erstellt die Grundlage für die Abfallplanung (§ 58);
-
 Schaffhauser Rechtsbuch 1997
-
-814.101
 
 Kantonale Umweltschutzverordnung, USGV
 
+814.101
+
 3
-Private mit erheblichem Abfallaufkommen, Gemeinden sowie private und öffentliche Betreiberinnen oder Betreiber von Abfallanlagen liefern nach den Anweisungen des ALU die erforderlichen Angaben für das Abfallverzeichnis.
+Private mit erheblichem Abfallaufkommen, Gemeinden sowie private und öffentliche Betreiberinnen oder Betreiber von Abfallanlagen liefern nach den Anweisungen des Interkantonalen Labors 27)
+die erforderlichen Angaben für das Abfallverzeichnis.
 
 § 53
 1
@@ -818,7 +822,8 @@ Die Vollzugsbehörden von Kanton und Gemeinden informieren Information und
 und beraten Private und Behörden gemäss Art. 4 TVA sowie nach Beratung
 den Vorgaben der Abfallplanung des Kantons Schaffhausen.
 2
-Auf kantonaler Ebene sorgt das ALU für die Orientierung von Öffentlichkeit, Industrie und Gewerbe.
+Auf kantonaler Ebene sorgt das Interkantonale Labor 27) für die
+Orientierung von Öffentlichkeit, Industrie und Gewerbe.
 
 2.
 
@@ -829,24 +834,30 @@ Abfälle
 1
 Soweit Kleinmengen von Sonderabfällen aus Haushalt und Ge- Sonderabfälle
 werbe nicht vom Handel zurückgenommen werden, sind sie von
-den Gemeinden in Zusammenarbeit mit dem ALU getrennt zu
-sammeln und der Behandlung zuzuführen (Art. 8 TVA).
+den Gemeinden in Zusammenarbeit mit dem Interkantonalen La27)
+bor getrennt zu sammeln und der Behandlung zuzuführen (Art. 8
+TVA).
 2
 Die Kosten hierfür werden von den Gemeinden auf die Abfallgebühren überwälzt (Art. 22 Abs. 4 EG USG und § 53 Abs. 4).
-§ 56
-1
-Bauabfälle sind nach dem Mehrmuldenkonzept des Schweizeri- Bauabfälle
-schen Baumeisterverbandes zu trennen; Bausperrgut ist zu sortieren.
+
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 15
 
 814.101
 
+Bauabfälle
+
+Industrie- und
+Gewerbeabfälle
+
 Kantonale Umweltschutzverordnung, USGV
 
+§ 56
+1
+Bauabfälle sind nach dem Mehrmuldenkonzept des Schweizerischen Baumeisterverbandes zu trennen; Bausperrgut ist zu sortieren.
 2
 Die zuständige Abbruch- bzw. Baubewilligungsbehörde kann in
 besonderen Fällen zusätzliche Anordnungen treffen (Art. 9 Abs. 2
@@ -855,10 +866,6 @@ TVA).
 Wiederverwertbare Bauabfälle sind dem Recycling zuzuführen,
 wenn dies nach dem Stand der Technik möglich und wirtschaftlich
 tragbar ist.
-
-Industrie- und
-Gewerbeabfälle
-
 § 57 24)
 1
 Das Departement des Innern kann von Betrieben, Anlagen- und
@@ -887,7 +894,8 @@ Behörden der Nachbargebiete eine Abfallplanung nach Art. 31
 USG und Art. 16 TVA und koordiniert diese mit der kantonalen
 Richtplanung.
 2
-Das ALU erstellt hiefür die Grundlage (§ 52 Abs. 2 lit. e).
+Das Interkantonale Labor 27) erstellt hiefür die Grundlage (§ 52
+Abs. 2 lit. e).
 § 59
 1
 Der Regierungsrat bestimmt im Rahmen der Abfallplanung die
@@ -898,14 +906,14 @@ kantonalen Richtplan.
 Der Regierungsrat sorgt dafür, dass die Abfälle in den ihnen zugeordneten Abfallanlagen behandelt werden (Art. 18 Abs. 2 TVA).
 3
 Für die vorgesehenen Abfallanlagen erlässt das Baudepartement
-– soweit erforderlich – in Zusammenarbeit mit der Anlagenbetreiberin oder dem Anlagenbetreiber die nötigen Nutzungsvorschriften
-gemäss Art. 5 des Baugesetzes.
+– soweit erforderlich – in Zusammenarbeit mit der AnlagenbetreibeSchaffhauser Rechtsbuch 1997
 
-Schaffhauser Rechtsbuch 1997
+Kantonale Umweltschutzverordnung, USGV
 
 814.101
 
-Kantonale Umweltschutzverordnung, USGV
+rin oder dem Anlagenbetreiber die nötigen Nutzungsvorschriften
+gemäss Art. 5 des Baugesetzes.
 
 4.
 
@@ -914,12 +922,13 @@ kontrollpflichtigen Abfällen
 
 § 60
 1
-Das ALU vollzieht die Vorschriften über den Verkehr mit Sonder- Zuständigkeit
-abfällen und anderen kontrollpflichtigen Abfällen, sofern der Vollzug des ALU
-einer kantonalen Behörde zugewiesen ist und diese Verordnung
-nichts Abweichendes festlegt.
+Das Interkantonale Labor 27) vollzieht die Vorschriften über den Zuständigkeit
+Verkehr mit Sonderabfällen und anderen kontrollpflichtigen Abfäl- des
+Interkantonalen
+len, sofern der Vollzug einer kantonalen Behörde zugewiesen ist Labors 27)
+und diese Verordnung nichts Abweichendes festlegt.
 2
-Das ALU
+Das Interkantonale Labor 27)
 a) erteilt Bewilligungen für Entsorgungsunternehmen, die Sonderabfälle oder andere kontrollpflichtige Abfälle entgegennehmen
 (Art. 8 Abs. 1 VeVA);
 b) kontrolliert die Einhaltung der Melde- und Begleitscheinpflichten
@@ -941,17 +950,12 @@ VI. Bodenbelastungen / Bodenschutz
 Zuständigkeiten
 Der Regierungsrat trifft Massnahmen nach Art. 8 VBBo.
 2
-Das ALU 24)
+Das Interkantonale Labor 27)
 a) vollzieht die Vorschriften des eidgenössischen Bodenschutzrechts, sofern diese Verordnung nichts Abweichendes regelt;
-b) beobachtet, überwacht und beurteilt die chemische, biologische
-und physikalische Belastung des Bodens gemäss Art. 4 und 5
-VBBo, sofern nicht das Landwirtschaftsamt zuständig ist;
-c) trifft die erforderlichen Massnahmen gemäss Art. 9 und 10
-VBBo;
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 17
 
@@ -959,6 +963,11 @@ Schaffhauser Rechtsbuch 1997
 
 Kantonale Umweltschutzverordnung, USGV
 
+b) beobachtet, überwacht und beurteilt die chemische, biologische
+und physikalische Belastung des Bodens gemäss Art. 4 und 5
+VBBo, sofern nicht das Landwirtschaftsamt zuständig ist;
+c) trifft die erforderlichen Massnahmen gemäss Art. 9 und 10
+VBBo;
 d) informiert die zuständigen Behörden des Bundes und anderer
 Kantone über die Ergebnisse seiner Überwachungstätigkeit
 (Art. 4 Abs. 3 VBBo);
@@ -970,8 +979,8 @@ Massnahmen (Abs. 1) vor.
 Dem Landwirtschaftsamt obliegen in der Landwirtschaftszone folgende Aufgaben:
 a) es beobachtet, überwacht und beurteilt die physikalische Belastung des Bodens gemäss Art. 4 und 5 VBBo;
 b) es kontrolliert die Massnahmen zur Vermeidung von Bodenverdichtungen und -erosion gemäss Art. 6 VBBo;
-c) es kontrolliert in Zusammenarbeit mit dem ALU den Umgang
-mit ausgehobenem Boden gemäss Art. 7 VBBo;
+c) es kontrolliert in Zusammenarbeit mit dem Interkantonalen Labor 27) den Umgang mit ausgehobenem Boden gemäss Art. 7
+VBBo;
 d) es ist zuständig für die Information und Beratung im Bereich der
 physikalischen Bodenbelastung.
 
@@ -1000,27 +1009,29 @@ Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 Umweltschutzrechts vom 19. Dezember 2000;
 - Vollziehungsverordnung zur eidgenössischen Verordnung über
 die Umweltverträglichkeitsprüfung vom 15. Januar 1991;
-- Verordnung über den Vollzug des eidgenössischen Abfallrechts
-vom 10. August 1993;
-- Vollziehungsverordnung zur eidgenössischen Luftreinhalte-Verordnung vom 19. Dezember 2000;
-- Vollziehungsverordnung zur eidgenössischen Lärmschutz-Verordnung vom 2. Oktober 1990.
 Schaffhauser Rechtsbuch 1997
+
+Kantonale Umweltschutzverordnung, USGV
+
+-
 
 814.101
 
-Kantonale Umweltschutzverordnung, USGV
+Verordnung über den Vollzug des eidgenössischen Abfallrechts
+vom 10. August 1993;
+Vollziehungsverordnung zur eidgenössischen Luftreinhalte-Verordnung vom 19. Dezember 2000;
+Vollziehungsverordnung zur eidgenössischen Lärmschutz-Verordnung vom 2. Oktober 1990.
 
 § 64
 1
 Inkrafttreten
 Diese Verordnung tritt am 1. Mai 2008 in Kraft.
-23)
 2
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+Sie ist im Amtsblatt zu veröffentlichen 23) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 19
 
@@ -1092,14 +1103,14 @@ Baubewilligung/Baudepartement 20)
 
 Schaffhauser Rechtsbuch 1997
 
-814.101
-
 Kantonale Umweltschutzverordnung, USGV
+
+814.101
 
 neuerbaren Energieträgern
 - mehr als 20 MWth bei
 kombinierten Energieträgern (fossil und erneuerbar)
-25)
+21.2a 25)
 
 Vergärungsanlagen mit einer Behandlungskapazität
 von mehr als 5'000 t Substrat (Frischsubstanz) pro
@@ -1124,8 +1135,6 @@ Erdwärme (einschliesslich
 der Wärme von Grundwasser) mit mehr als 5 MWth
 
 Baubewilligung/ Baudpartement 20)
-
-21.2a
 
 21.5
 22
@@ -1235,8 +1244,7 @@ Baubewilligung/Baudepartement 20)
 
 40.5
 40.6
-24)
-40.7
+40.7 24)
 
 5 26)
 50.5 26)
@@ -1250,8 +1258,6 @@ Freizeit
 22
 
 Schaffhauser Rechtsbuch 1997
-
-814.101
 
 Kantonale Umweltschutzverordnung, USGV
 
@@ -1308,6 +1314,8 @@ Anlagen mit einer Produktionskapazität von mehr als
 100 t pro Jahr zur Synthese
 von Pflanzenschutzmittel-,
 Biozid- und Arzneimittelwirkstoffen
+
+814.101
 
 Baubewilligung/Baudepar20)
 tement
@@ -1416,8 +1424,6 @@ wie oben
 
 Schaffhauser Rechtsbuch 1997
 
-814.101
-
 Kantonale Umweltschutzverordnung, USGV
 
 80.6
@@ -1440,36 +1446,57 @@ Sendereinrichtungen) mit
 
 wie oben
 
+814.101
+
 Fussnoten:
-1) SR 814.01.
-2) SR 814.011.
-3) SR 814.012.
-4) SR 814.12.
-5) SR 814.318.142.1.
-6) SR 814.41.
-7) SR 814.600.
-8) SR 814.610.
-9) SR 814.620.
-10) SR 814.680.
-11) SR 814.710.
-12) SHR 700.100.
-13) SHR 725.100.
-14) SHR 810.100.
-15) SHR 814.100.
-16) SR 700.
-17) SHR 172.200.
-18) SHR 210.100.
-19) Gemäss Anhang zur UVPV.
-20) Die Zuständigkeit des Baudepartements ergibt sich je nach
-Anlageart aus Art. 57 Abs. 1 des Baugesetzes (SHR
-700.100) und § 22 der Verordnung zum Baugesetz (SHR
-700.101).
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+14)
+15)
+16)
+17)
+18)
+19)
+20)
+
+SR 814.01.
+SR 814.011.
+SR 814.012.
+SR 814.12.
+SR 814.318.142.1.
+SR 814.41.
+SR 814.600.
+SR 814.610.
+SR 814.620.
+SR 814.680.
+SR 814.710.
+SHR 700.100.
+SHR 725.100.
+SHR 810.100.
+SHR 814.100.
+SR 700.
+SHR 172.200.
+SHR 210.100.
+Gemäss Anhang zur UVPV.
+Die Zuständigkeit des Baudepartements ergibt sich je nach Anlageart aus Art. 57 Abs. 1 des Baugesetzes (SHR 700.100) und § 22 der
+Verordnung zum Baugesetz (SHR 700.101).
 21) Die erste Stufe wird in der UVPV geregelt.
 22) SHR 814.200.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 25
 
@@ -1478,10 +1505,14 @@ Schaffhauser Rechtsbuch 1997
 Kantonale Umweltschutzverordnung, USGV
 
 23) Amtsblatt 2008, S. 553.
-24) Fassung gemäss RRB vom 18. November 2008, in Kraft getreten am 1. Dezember 2008 (Amtsblatt 2008, S. 1713).
-25) Eingefügt durch RRB vom 18. November 2008, in Kraft getreten am 1. Dezember 2008 (Amtsblatt 2008, S. 1713).
-26) Aufgehoben durch RRB vom 18. November 2008, in Kraft
-getreten am 1. Dezember 2008 (Amtsblatt 2008, S. 1713).
+24) Fassung gemäss RRB vom 18. November 2008, in Kraft getreten am
+1. Dezember 2008 (Amtsblatt 2008, S. 1713).
+25) Eingefügt durch RRB vom 18. November 2008, in Kraft getreten am
+1. Dezember 2008 (Amtsblatt 2008, S. 1713).
+26) Aufgehoben durch RRB vom 18. November 2008, in Kraft getreten
+am 1. Dezember 2008 (Amtsblatt 2008, S. 1713)
+27) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
+2010 (Amtsblatt 2010, S. 726).
 
 Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie
 und Kommunikation UVEK genehmigt am 23. Januar 2009.
