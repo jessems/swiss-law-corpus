@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.4"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2008-10-01"
-source: "https://zh.odat.ch/cc/170.4-062.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/170.4-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23437"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -200,7 +200,7 @@ Die betroffene Person kann vom öffentlichen Organ verlangen, dass es
 
 ###### § 22[^3] Sperren von Personendaten
 
-<sup>1</sup> Die betroffene Person kann die Bekanntgabe ihrer Personendaten an Private sperren lassen, wenn das öffentliche Organ auf Grund einer spezialgesetzlichen Bestimmung Personendaten voraussetzungslos bekannt geben kann.
+<sup>1</sup> Die betroffene Person kann die Bekanntgabe ihrer Personendaten an Private sperren lassen, wenn das öffentliche Organ aufgrund einer spezialgesetzlichen Bestimmung Personendaten voraussetzungslos bekannt geben kann.
 
 <sup>2</sup> Das öffentliche Organ gibt Personendaten trotz Sperrung bekannt, wenn die gesuchstellende Person nachweist, dass die Sperrung sie an der Verfolgung eigener Rechte gegenüber der betroffenen Person hindert.
 
@@ -334,6 +334,14 @@ Die oder der Beauftragte sowie die Mitarbeitenden sind in Bezug auf Informatione
 
 Die oder der Beauftragte berichtet dem Wahlorgan periodisch über Umfang und Schwerpunkte der Tätigkeiten, über wichtige Feststellungen und Beurteilungen sowie über die Wirkung des Gesetzes. Der Bericht wird veröffentlicht.
 
+###### § 39a[^8] Rechtsschutz
+
+<sup>1</sup> Gegen Anordnungen der oder des Beauftragten in personalrechtlichen oder administrativen Belangen kann bei der Verwaltungskommission der Geschäftsleitung des Kantonsrates Rekurs erhoben werden.
+
+<sup>2</sup> Die Schweigepflicht gemäss § 38 gilt auch für die Rechtsmittelinstanzen.
+
+<sup>3</sup> Im Übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^7].
+
 # VIII. Strafbestimmungen
 
 ###### § 40[^3] Vertragswidriges Bearbeiten von Personendaten
@@ -352,13 +360,13 @@ Informationsbestände mit besonderen Personendaten, die bei Inkrafttreten dieses
 
 <sup>1</sup> In den folgenden Gesetzen wird der Ausdruck «Datenschutzgesetz» oder «Gesetz über den Schutz der Personendaten» ersetzt durch den Ausdruck «Gesetz über die Information und den Datenschutz»:
 
-- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^8]: § 3 Abs. 1 und 2,
-- b. Steuergesetz[^9]: § 122 Abs. 2.
+- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^9]: § 3 Abs. 1 und 2,
+- b. Steuergesetz[^10]: § 122 Abs. 2.
 
 <sup>2</sup> In den folgenden Gesetzen wird der Ausdruck «besonders schützenswerte Personendaten» oder «besonders schützenswerte Daten» ersetzt durch den Ausdruck «besondere Personendaten»:
 
-- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^8]: § 3 Abs. 1,
-- b. Finanzkontrollgesetz[^10]: § 25 Abs. 2.
+- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^9]: § 3 Abs. 1,
+- b. Finanzkontrollgesetz[^11]: § 25 Abs. 2.
 
 ###### § 43[^3] Aufhebung bisherigen Rechts
 
@@ -368,14 +376,14 @@ Mit Inkrafttreten dieses Gesetzes wird das Datenschutzgesetz vom 6. Juni 1993 au
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 
-- a. Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni 1926[^11]: . . .[^12]
-- b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981[^13]: . . .[^12]
-- c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungs-rechtspflegegesetz) vom 24. Mai 1959[^7]: . . .[^12]
-- d. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personal-gesetz) vom 27. September 1998[^14]: . . .[^12]
-- e. Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993[^15]: . . .[^12]
-- f. Archivgesetz vom 24. September 1995[^16]: . . .[^12]
-- g. Gesetz über den öffentlichen Personenverkehr vom 6. März 1988[^17]: . . .[^12]
-- h. Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 2006[^6]: . . .[^12]
+- a. Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni 1926[^12]: . . .[^13]
+- b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981[^14]: . . .[^13]
+- c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungs-rechtspflegegesetz) vom 24. Mai 1959[^7]: . . .[^13]
+- d. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personal-gesetz) vom 27. September 1998[^15]: . . .[^13]
+- e. Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993[^16]: . . .[^13]
+- f. Archivgesetz vom 24. September 1995[^17]: . . .[^13]
+- g. Gesetz über den öffentlichen Personenverkehr vom 6. März 1988[^18]: . . .[^13]
+- h. Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 2006[^6]: . . .[^13]
 
 [^1]: OS 62, 121.
 [^2]: ABl 2005, 1283.
@@ -384,13 +392,14 @@ Die nachfolgenden Gesetze werden wie folgt geändert:
 [^5]: Fassung gemäss § 44 lit. h des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 135; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
 [^6]: LS 611.
 [^7]: LS 175.2.
-[^8]: LS 172.71.
-[^9]: LS 631.1.
-[^10]: LS 614.
-[^11]: LS 131.1.
-[^12]: Text siehe OS 62, 121.
-[^13]: LS 171.1.
-[^14]: LS 177.10.
-[^15]: LS 177.201.
-[^16]: LS 432.11.
-[^17]: LS 740.1.
+[^8]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^9]: LS 172.71.
+[^10]: LS 631.1.
+[^11]: LS 614.
+[^12]: LS 131.1.
+[^13]: Text siehe OS 62, 121.
+[^14]: LS 171.1.
+[^15]: LS 177.10.
+[^16]: LS 177.201.
+[^17]: LS 432.11.
+[^18]: LS 740.1.
