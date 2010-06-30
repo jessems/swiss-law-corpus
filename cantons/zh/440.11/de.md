@@ -3,117 +3,88 @@ jurisdiction: "ZH"
 number: "440.11"
 title: "Kulturförderungsverordnung"
 lang: "de"
-version: "2001-12-01"
-source: "https://zh.odat.ch/cc/440.11-035.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/440.11-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23076"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Kulturförderungsverordnung[^1]
+Kulturförderungsverordnung (KFV)
 
-(vom 22. April 1971)[^2]
+(vom 26. Mai 2010)[^1]
 
 Der Regierungsrat,
 
-gestützt auf § 5 des Gesetzes über die Förderung des kulturellen Lebens vom 1. Februar 1970[^3],
+gestützt auf § 5 des Kulturförderungsgesetzes vom 1. Februar 1970 (KFG)[^2],
 
-verordnet:
+beschliesst:
 
-###### § 1[^1] Ziele der Kulturförderung
+###### § 1 Ziele der Kulturförderung
 
-Die kantonale Kulturförderung bezweckt ein vielfältiges kulturelles Leben.
+<sup>1</sup> Die kantonale Kulturförderung bezweckt ein vielfältiges kulturelles Leben und wahrt die Unabhängigkeit des kulturellen Schaffens.
 
-Sie wahrt die Unabhängigkeit des kulturellen Schaffens und ergänzt die private Kulturförderung.
+<sup>2</sup> Es werden in erster Linie Institutionen, Veranstaltungen, Werke und kulturell Schaffende gefördert, die zum Kanton in einer engen Beziehung stehen.
 
-Es werden vor allem Institutionen, Veranstaltungen, Werke und kulturell Schaffende, die zum Kanton Zürich in einer engeren Beziehung stehen, unterstützt, gefördert und ausgezeichnet.
+###### § 2 Regierungsrat
 
-###### § 2[^1] Kulturförderungskommission
+<sup>1</sup> Der Regierungsrat beschliesst ein Leitbild für die Kulturförderung. Er legt dort insbesondere die qualitativen und kulturpolitischen Kriterien der Kulturförderung in den Grundzügen fest.
 
-Der Regierungsrat wählt eine Kulturförderungskommission.
+<sup>2</sup> Er verleiht Auszeichnungen gemäss § 4 KFG[^2].
 
-Sie berät die Direktion der Justiz und des Innern und den Regierungsrat über die für kulturelle Zwecke einzusetzenden Mittel und unterbreitet Vorschläge über neue Gebiete und Formen kantonaler Kulturförderung.
+###### § 3 Fachstelle Kultur
 
-###### § 3[^4] Zusammensetzung
+<sup>1</sup> Die Direktion der Justiz und des Innern (Direktion) führt eine Fachstelle Kultur. Sie ist Anlaufstelle für kulturelle Fragen des Kantons. Ihr obliegt die Umsetzung des Kulturförderungsgesetzes[^2].
 
-Die Kulturförderungskommission besteht aus 14 Mitgliedern. Sie wird vom Direktor der Justiz und des Innern[^1] präsidiert; der Leiter der Fachstelle Kultur[^1] der Direktion der Justiz und des Innern[^1]
+<sup>2</sup> Die Fachstelle erfüllt insbesondere folgende Aufgaben:
 
-nimmt an ihren Sitzungen mit beratender Stimme teil.
+- a. Beratung der Direktion in kulturellen Angelegenheiten,
+- b. Vertretung des Kantons in kulturellen Gremien,
+- c. Vorbereitung von Richtlinien der Direktion über die Kulturförderung auf der Grundlage des Kulturförderungsleitbildes des Regierungsrates,
+- d. Gewährung von Beiträgen und Ankäufe von Werken im Rahmen der Direktionskompetenz,
+- e. Führung des Sekretariates der Kulturförderungskommission und ihrer Fachgruppen.
 
-###### § 4 Amtsdauer
+###### § 4 Kulturförderungskommission – a. Bestand
 
-Die Mitglieder der Kulturförderungskommission werden vom Regierungsrat auf eine Amtsdauer von vier Jahren ernannt; sie sind zweimal wieder wählbar.
+<sup>1</sup> Die Kulturförderungskommission wird von der Vorsteherin oder dem Vorsteher der Direktion präsidiert.
 
-###### § 5 Gesamtkommission
+<sup>2</sup> Der Regierungsrat wählt auf Antrag der Direktion die weiteren, höchstens 20 Mitglieder der Kommission.
 
-Die Gesamtkommission tritt auf Einladung des Präsidenten oder auf Verlangen von mindestens fünf Mitgliedern zusammen.
+<sup>3</sup> Die Amtsdauer beträgt vier Jahre. Wiederwahl ist einmal möglich.
 
-Sie wird zur Beratung in grundsätzlichen Fragen, zur Beantragung der Verleihung bedeutender Auszeichnungen und zur Vorbereitung des Voranschlages bezüglich der Kulturförderungskredite einberufen.
+###### § 5 b. Sitzungen
 
-###### § 5a[^5] Leitbild
+<sup>1</sup> Die Kulturförderungskommission tritt auf Einladung der Präsidentin oder des Präsidenten oder auf Verlangen der Hälfte der Mitglieder zusammen.
 
-Die Kulturförderungskommission erlässt ein Leitbild für die Kulturförderung, das dem Regierungsrat zur Genehmigung zu unterbreiten ist.
+<sup>2</sup> Die Leiterin oder der Leiter der Fachstelle Kultur nimmt an den Sitzungen mit beratender Stimme teil.
 
-###### § 6[^4] Arbeitsgruppen
+###### § 6 c. Aufgaben
 
-Die Kulturförderungskommission gliedert sich in die ständigen Arbeitsgruppen:
+<sup>1</sup> Die Kulturförderungskommission berät den Regierungsrat in grundsätzlichen kulturellen Fragen und bei der Verleihung von Auszeichnungen.
 
-| für bildende Kunst | (5 Mitglieder) |
-|---|---|
-| für Literatur | (5 Mitglieder) |
-| für Musik, Theater und Tanz | (3 Mitglieder) |
+<sup>2</sup> Die Kommissionsmitglieder können der Fachstelle Kultur Vorschläge über neue Bereiche und Formen kantonaler Kulturförderung unterbreiten.
 
-Die Arbeitsgruppen konstituieren sich selbst und treten nach Bedarf zusammen. Die Vertreter der Direktion der Justiz und des Innern[^1] werden zu den Sitzungen der Arbeitsgruppen eingeladen.
+###### § 7 d. Fachgruppen
 
-###### § 7[^6] Tätigkeit der Arbeitsgruppen
+<sup>1</sup> Die Direktion bildet aus dem Kreis der Mitglieder der Kulturförderungskommission ständige Fachgruppen. Zur Behandlung einzelner Geschäfte kann die Fachstelle Kultur weitere Fachgruppen bilden.
 
-Die Arbeitsgruppen prüfen die ihnen von der Direktion der Justiz und des Innern[^1] vorgelegten Gesuche und Projekte und unterbreiten eigene Vorschläge.
+<sup>2</sup> Die Fachstelle lädt die Fachgruppen zu Sitzungen ein und nimmt daran mit beratender Stimme teil.
 
-###### § 8 Arbeitsgruppe für bildende Kunst
+<sup>3</sup> Die Fachgruppen geben zu Gesuchen und Geschäften, die ihnen von der Fachstelle zugewiesen werden, Empfehlungen ab.
 
-Die Arbeitsgruppe für bildende Kunst berät den Regierungsrat insbesondere bezüglich des Ankaufes von Werken der bildenden Kunst, der Erteilung von Aufträgen, der Veranstaltung von Wettbewerben (ausser für den künstlerischen Schmuck von Neubauten) und der Zusprechung von Studienbeiträgen an bildende Künstler.
+###### § 8 Weitere Sachverständige
 
-Die Baudirektion führt ein Verzeichnis der dem Staat gehörenden Kunstwerke und ist für deren Erhaltung verantwortlich.
+Die Fachstelle Kultur kann zur Beratung und Unterstützung weitere Sachverständige beiziehen.
 
-###### § 9 Arbeitsgruppe für Literatur
+###### § 9 Beitragsverfahren
 
-Die Arbeitsgruppe für Literatur berät den Regierungsrat insbesondere bezüglich der Förderung und Auszeichnung literarisch Schaffender.
+<sup>1</sup> Die Fachstelle erlässt Weisungen über die Form und den Inhalt von Beitragsgesuchen.
 
-###### § 10 Weitere Sachverständige
+<sup>2</sup> Sie veröffentlicht die Termine, bis zu denen Gesuche bei ihr eingereicht werden müssen. Auf verspätet eingereichte Gesuche tritt sie nicht ein.
 
-Der Regierungsrat kann zur Beratung in einzelnen Geschäften weitere Sachverständige oder fachkundige Kommissionen ad hoc beiziehen.
+###### § 10 Inkrafttreten
 
-Die Tätigkeit der Kommissionen für Jugend- und Volksbibliotheken, für Natur- und Heimatschutz und für Denkmalpflege erfolgt nach besonderen Bestimmungen.
+Diese Verordnung tritt am 1. Juli 2010 in Kraft.
 
-###### § 11 Entschädigung
-
-Die Mitglieder der Kulturförderungskommission und die Sachverständigen werden für ihre Tätigkeit gemäss den Vorschriften des Regierungsrates entschädigt.
-
-###### § 11a[^1] Entscheidungskompetenz
-
-Der Regierungsrat entscheidet über die kulturellen Auszeichnungen und ist für die Verwendung der mit dem Voranschlag für die Kulturförderung bewilligten Kredite zuständig.
-
-Die Direktion der Justiz und des Innern kann im Rahmen ihrer allgemeinen Finanzkompetenz Beiträge gewähren und Werke der bildenden Kunst ankaufen.
-
-Vorbehalten bleibt die Zuständigkeitsregelung des Reglements für die Ausrichtung von Beiträgen an Zürcher Filmschaffende.
-
-###### § 11b[^5] Verzeichnis
-
-Die Direktion der Justiz und des Innern führt ein Verzeichnis über Personen, die ab 1997 Förderung oder Unterstützung aus Kulturförderungsmitteln beansprucht oder eine Auszeichnung erhalten haben.
-
-Erfasst werden Name, Jahrgang und Adresse der Betroffenen, bei juristischen Personen das geschäftsführende Organ, die Bezeichnung des Projekts mit Zuordnung zu den hauptsächlich betroffenen Kunstsparten, die Erledigung des Gesuchs und der Betrag der Unterstützung. Die Daten werden zehn Jahre nach der letzten Datenerfassung oder -mutation gelöscht.
-
-Zur Erfüllung der Zielsetzungen der Kulturförderung können die Daten an öffentliche oder gemeinnützige private Kulturförderungsstellen bekannt gegeben werden.
-
-###### § 12 Inkrafttreten, Aufhebung bisherigen Rechts
-
-Diese Verordnung tritt auf den 1. Juli 1971 in Kraft.
-
-Das Regulativ über die Verwendung des Staatskredits zur Unterstützung der bildenden Künste vom 14. Dezember 1944 wird auf den gleichen Zeitpunkt aufgehoben.
-
-[^1]: Fassung gemäss RRB vom 31. Oktober 2001 (OS 56, 814). In Kraft seit 1. Dezember 2001.
-[^2]: OS 44, 141 und GS III, 546.
-[^3]: 440.1.
-[^4]: Fassung gemäss RRB vom 23. August 1995 (OS 53, 248). In Kraft seit 1. September 1995.
-[^5]: Eingefügt durch RRB vom 31. Oktober 2001 (OS 56, 814). In Kraft seit 1. Dezember 2001.
-[^6]: Fassung gemäss RRB vom 14. Juni 1995 (OS 53, 202). In Kraft seit 1. Juli 1995.
+[^1]: OS 65, 339; Begründung siehe ABl 2010, 1187.
+[^2]: LS 440.1.
