@@ -1,22 +1,22 @@
 ---
 jurisdiction: "ZH"
 number: "747.11"
-title: "Verordnung über die Schifffahrt auf zürcherischen Gewässern"
+title: "Schifffahrtsverordnung"
 lang: "de"
-version: "2006-05-15"
-source: "https://zh.odat.ch/cc/747.11-054.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/747.11-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21752"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Schifffahrt auf zürcherischen Gewässern
+Schifffahrtsverordnung[^1]
 
-(vom 7. Mai 1980)[^1]
+(vom 7. Mai 1980)[^2]
 
 Der Regierungsrat,
 
-gestützt auf das Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt[^2] und das Gesetz über die Raumplanung und das öffentliche Baurecht[^3],
+gestützt auf das Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt[^3] und das Gesetz über die Raumplanung und das öffentliche Baurecht[^4],
 
 beschliesst:
 
@@ -26,76 +26,72 @@ beschliesst:
 
 Diese Verordnung regelt die Schifffahrt auf den zürcherischen Gewässern, soweit nicht internationale Vereinbarungen und darauf beruhende Vorschriften (Rhein), Bundesrecht und interkantonale Vorschriften (Zürichsee) unmittelbar Anwendung finden.
 
-###### § 2 Sicherheitheitsdirektion
+###### § 2[^5]
 
-<sup>1</sup> Soweit nichts anderes bestimmt ist, obliegt der Vollzug des Schifffahrtsrechtes der Sicherheitsdirektion[^4].
+###### § 3[^1] Strassenverkehrsamt
 
-<sup>2</sup> Ihr obliegt insbesondere:
+<sup>1</sup> Soweit nichts anderes bestimmt ist, obliegt der Vollzug des Schifffahrtsrechtes dem Strassenverkehrsamt.
 
-- a. der Entzug von Ausweisen für Schiffsführer und Besatzung sowie die Verwarnung in leichten Fällen,
-- b. [^5] die Bewilligung von Versuchsfahrten und von nautischen Veranstaltungen, wobei sie die Ufergemeinde, die Baudirektion[^6] und die öffentlichen Schifffahrtsunternehmen, deren Kurslinien im Bereich der Veranstaltung liegen, anhört.
-
-###### § 3 Kantonale Schifffahrtskontrolle
-
-Der kantonalen Schifffahrtskontrolle obliegt insbesondere:
+<sup>2</sup> Ihm obliegt insbesondere:
 
 - a. die Durchführung der Führerprüfungen sowie die Erteilung der Ausweise für Schiffsführer und Besatzungen,
-- b. die Durchführung der Schiffsprüfungen, die sie in den Standortgemeinden der Schiffe vornehmen kann, sowie die Erteilung der Schiffsausweise und Kennzeichen,
-- c. der Entzug von Schiffsausweisen,
-- d. die Bewilligung von Personentransporten mit Güterschiffen,
-- e. die Bewilligung von Transporten mit Schiffen oder Verbänden, welche die Verkehrsvorschriften nicht einhalten können, sowie von schwimmenden Anlagen und von Schiffen oder Schwimmkörpern ohne Schiffsausweis,
-- f. die Bewilligung von besondern Sichtzeichen für Schiffe, die vor Wellenschlag geschützt werden müssen,
-- g. die Festsetzung des Bestandes der Besatzung auf Güterschiffen, schwimmenden Geräten, Schleppern und Schubbooten,
-- h. die Führung des Schiffsregisters.
+- b. die Durchführung der Schiffsprüfungen, die es in den Standortgemeinden der Schiffe vornehmen kann, sowie die Erteilung der Schiffsausweise und Kennzeichen,
+- c. der Entzug von Ausweisen für Schiffsführer und Besatzung sowie die Verwarnungen in leichten Fällen,
+- d. der Entzug von Schiffsausweisen,
+- e. die Bewilligung von Personentransporten mit Güterschiffen,
+- f. die Bewilligung von Transporten mit Schiffen oder Verbänden, welche die Verkehrsvorschriften nicht einhalten können, von schwimmenden Anlagen und von Schiffen oder Schiffskörpern ohne Schiffsausweis, sowie von Versuchsfahrten,
+- g. die Bewilligung von besonderen Sichtzeichen für Schiffe, die vor Wellenschlag geschützt werden müssen,
+- h. die Festsetzung des Bestandes der Besatzung auf Güterschiffen, schwimmenden Geräten, Schleppern und Schubbooten,
+- i. die Führung des Schiffsregisters.
 
 ###### § 4 Ufergemeinden
 
-<sup>1</sup> Den Ufergemeinden obliegt es, nach Massgabe von Art. 6 des Bundesgesetzes über die Binnenschifffahrt[^7] festgefahrene, gesunkene oder betriebsuntaugliche Schiffe und andere Gegenstände, welche die Schifffahrt behindern oder gefährden, zu entfernen. Sie können dazu die kantonale Seepolizei anfordern.
+<sup>1</sup> Den Ufergemeinden obliegt es, nach Massgabe von Art. 6 des Bundesgesetzes über die Binnenschifffahrt[^6] festgefahrene, gesunkene oder betriebsuntaugliche Schiffe und andere Gegenstände, welche die Schifffahrt behindern oder gefährden, zu entfernen. Sie können dazu die Kantonspolizei[^1] anfordern.
 
 <sup>2</sup> Im Übrigen obliegt ihnen der Vollzug der Schifffahrtsvorschriften in polizeilicher Hinsicht, soweit diese Aufgaben nicht vom Kanton wahrgenommen werden.
 
-###### § 5 Zusätzliche Aufgaben der Stadt Zürich
+###### § 5[^1] Kantonspolizei und Stadt Zürich
 
-<sup>1</sup> Der Stadt Zürich obliegt zudem:
+<sup>1</sup> Die Bewilligung für nautische Veranstaltungen wird erteilt durch
 
-- a. [^8]
-- b. [^5] die Bewilligung von nautischen Veranstaltungen auf ihrem Gebiet, wobei sie die öffentlichen Schifffahrtsunternehmen, deren Kurslinien im Bereich der Veranstaltung liegen, anhört.
+- a. die Stadt Zürich auf ihrem Gebiet, wobei sie die öffentlichen Schifffahrtsunternehmen, deren Kurslinien im Bereich der Veranstaltung liegen, anhört,
+- b. die Kantonspolizei auf dem übrigen Kantonsgebiet, wobei sie die Ufergemeinde, das Amt für Landschaft und Natur (ALN), das Amt für Abfall, Wasser, Energie und Luft (AWEL) und die öffentlichen Schifffahrtsunternehmen, deren Kurslinien im Bereich der Veranstaltung liegen, anhört.
 
-<sup>2</sup> Sie bezieht für ihre Amtshandlungen Gebühren nach dieser Verordnung.
+<sup>2</sup> Die Kantonspolizei und die Stadt Zürich beziehen für ihre Amtshandlungen Gebühren nach dieser Verordnung.
 
 # II. Praktische Seglerprüfung
 
 ###### § 6 Fachkommission
 
-<sup>1</sup> Die Sicherheitsdirektion[^4] kann die Durchführung der praktischen Prüfung zur Erteilung des Schiffsführerausweises der Kategorie D einer Fachkommission übertragen.
+<sup>1</sup> Die Sicherheitsdirektion[^7] kann die Durchführung der praktischen Prüfung zur Erteilung des Schiffsführerausweises der Kategorie D einer Fachkommission übertragen.
 
 <sup>2</sup> Deren Prüfungsberichte werden für die Erteilung der Führerausweise anerkannt.
 
-<sup>3</sup> Die Sicherheitsdirektion[^4] ernennt die Mitglieder und den Vorsitzenden der Fachkommission. Sie müssen fachkundig und vertrauenswürdig sein, das 20. Altersjahr zurückgelegt haben und den Führerausweis der Kategorie D besitzen.
+<sup>3</sup> Die Sicherheitsdirektion[^7] ernennt die Mitglieder und den Vorsitzenden der Fachkommission. Sie müssen fachkundig und vertrauenswürdig sein, das 20. Altersjahr zurückgelegt haben und den Führerausweis der Kategorie D besitzen.
 
 ###### § 7 Aufsicht
 
-<sup>1</sup> Die Fachkommission steht unter der Aufsicht der Schifffahrtskontrolle.
+<sup>1</sup> Die Fachkommission steht unter der Aufsicht des Strassenverkehrsamtes[^1].
 
-<sup>2</sup> Bestehen Zweifel über die ordnungsgemässe Prüfungsabnahme, kann die Schifffahrtskontrolle dem Prüfungsbericht die Anerkennung versagen und die praktische Führerprüfung selber durchführen.
+<sup>2</sup> Bestehen Zweifel über die ordnungsgemässe Prüfungsabnahme, kann das Strassenverkehrsamt[^1] dem Prüfungsbericht die Anerkennung versagen und die praktische Führerprüfung selber durchführen.
 
 # III. Besondere örtliche Anordnungen, Signalisation und Beleuchtung
 
 ###### § 8 Besondere örtliche Anordnungen – a. Grundsatz
 
-Der Erlass besonderer örtlicher Anordnungen im Sinne von § 4 Abs. 1 lit. a des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt[^2] ist Sache der Sicherheitsdirektion[^4].
+Der Erlass besonderer örtlicher Anordnungen im Sinne von § 4 Abs. 1 lit. a des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt[^3] ist Sache der Kantonspolizei[^1].
 
 ###### § 9 b. Ausnahmen
 
-<sup>1</sup> In besonderen Fällen, namentlich zur sofortigen Behebung unvorhergesehen eingetretener Gefahren für den Schiffsverkehr und die Umwelt, können Organe der kantonalen Schifffahrtskontrolle, der kantonalen Seepolizei, der Ufergemeinden und des Seerettungsdienstes an Ort und Stelle die erforderlichen Massnahmen treffen.
+<sup>1</sup> In besonderen Fällen, namentlich zur sofortigen Behebung unvorhergesehen eingetretener Gefahren für den Schiffsverkehr und die Umwelt, können Organe des Strassenverkehrsamtes[^1], der Kantonspolizei[^1], der Ufergemeinden und des Seerettungsdienstes an Ort und Stelle die erforderlichen Massnahmen treffen.
 
-<sup>2</sup> Derartige Anordnungen müssen, wenn sie länger als acht Tage beibehalten werden sollen, von der Sicherheitsdirektion[^4] genehmigt werden.
+<sup>2</sup> Derartige Anordnungen müssen, wenn sie länger als acht Tage beibehalten werden sollen, von der Sicherheitsdirektion[^7] genehmigt werden.
 
 ###### § 10 c. Sperrgebiete
 
 <sup>1</sup> Für die vorübergehende oder periodische Sperrung begrenzter Seeflächen ist die Ufergemeinde zuständig, soweit damit der Bereich öffentlicher Badeanlagen und Badeplätze abgegrenzt wird. Vorbehalten bleibt die vorgängige Erteilung einer wasserrechtlichen Konzession.
 
-<sup>2</sup> In allen übrigen Fällen obliegt die Anordnung von Sperrgebieten der Sicherheitsdirektion[^4]. Sie hört vor ihrem Entscheid die Ufergemeinde an.
+<sup>2</sup> In allen übrigen Fällen obliegt die Anordnung von Sperrgebieten der Kantonspolizei[^1]. Sie hört vor ihrem Entscheid die Ufergemeinde an.
 
 ###### § 11 d. Vollzug
 
@@ -107,21 +103,21 @@ Der Erlass besonderer örtlicher Anordnungen im Sinne von § 4 Abs. 1 lit. a des
 
 ###### § 12 Hinweissignale und andere Anzeigen
 
-Die Bezeichnung der Untiefen, welche die Schifffahrt behindern, und das Anbringen weiterer für die Schifffahrt erforderlicher Signale und Anzeigen sind Sache der Sicherheitsdirektion[^4], soweit dies nicht gemäss § 1 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt[^2]
+Die Bezeichnung der Untiefen, welche die Schifffahrt behindern, und das Anbringen weiterer für die Schifffahrt erforderlicher Signale und Anzeigen sind Sache der Kantonspolizei[^1], soweit dies nicht gemäss § 1 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt[^3]
 
 den Ufergemeinden, den öffentlichen Schifffahrtsunternehmen oder anderen Interessierten obliegt.
 
-###### § 13 Beleuchtung
+###### § 13[^1] Beleuchtung
 
-Die Sicherheitsdirektion[^4] bestimmt die Stellen und Signale, die nachts durch Lichter zu kennzeichnen oder zu beleuchten sind. Sie hört vor ihrem Entscheid die Baudirektion, die Ufergemeinde und die öffentlichen Schifffahrtsunternehmen an.
+Die Kantonspolizei bestimmt die Stellen und Signale, die nachts durch Lichter zu kennzeichnen oder zu beleuchten sind. Sie hört vor ihrem Entscheid die Ufergemeinde und die öffentlichen Schifffahrtsunternehmen an.
 
 # IV. Sturmwarnung und Seerettung
 
 ###### § 14 Anwendbares Recht und Zuständigkeit
 
-<sup>1</sup> Für Sturmwarnung und Seerettung auf dem Greifensee und dem Pfäffikersee finden die interkantonalen Vorschriften für den Zürichsee[^9] sinngemäss Anwendung.
+<sup>1</sup> Für Sturmwarnung und Seerettung auf dem Greifensee und dem Pfäffikersee finden die interkantonalen Vorschriften für den Zürichsee[^8] sinngemäss Anwendung.
 
-<sup>2</sup> Die kantonale Seepolizei organisiert den öffentlichen Sturmwarndienst für den Zürichsee, den Greifensee und den Pfäffikersee.
+<sup>2</sup> Die Kantonspolizei[^1] organisiert den öffentlichen Sturmwarndienst für den Zürichsee, den Greifensee und den Pfäffikersee.
 
 <sup>3</sup> Für den Seerettungsdienst der Ufergemeinden des Zürichsees, des Greifensees und des Pfäffikersees gelten zusätzlich die §§ 15–20.
 
@@ -135,7 +131,7 @@ Der Bestand der Mannschaft hat in jedem Seerettungsdienst mindestens sechs Mann 
 
 ###### § 17 c. Übungen und Kurse
 
-<sup>1</sup> Jedes Jahr sind mindestens vier Übungen durchzuführen, wovon eine Hauptübung. Die kantonale Seepolizei hat auf Ersuchen geeignete Fachleute zur Instruktion abzuordnen.
+<sup>1</sup> Jedes Jahr sind mindestens vier Übungen durchzuführen, wovon eine Hauptübung. Die Kantonspolizei[^1] hat auf Ersuchen geeignete Fachleute zur Instruktion abzuordnen.
 
 <sup>2</sup> Der Mannschaft soll ferner die Teilnahme an Lebensrettungskursen ermöglicht werden.
 
@@ -149,9 +145,9 @@ Jede Ufergemeinde bezeichnet eine Kontrollstelle, welche mindestens einmal jähr
 
 ###### § 20 f. Übrige Gemeinden
 
-Für die Gemeinden an den übrigen Gewässern, die nicht zur Führung eines Seerettungsdienstes verpflichtet sind, bleibt § 74 des Gemeindegesetzes[^10] vorbehalten.
+Für die Gemeinden an den übrigen Gewässern, die nicht zur Führung eines Seerettungsdienstes verpflichtet sind, bleibt § 74 des Gemeindegesetzes[^9] vorbehalten.
 
-§§ 21–25.[^11]
+§§ 21–25.[^10]
 
 # V. Seegfrörni
 
@@ -161,13 +157,13 @@ Für die Gemeinden an den übrigen Gewässern, die nicht zur Führung eines Seer
 
 <sup>2</sup> Sie können insbesondere das Begehen und Befahren der Eisfläche oder der Ufervegetation einschränken oder verbieten und Veranstaltungen oder Verrichtungen, die den Verkehr auf der Eisfläche oder die Tragfähigkeit des Eises gefährden, untersagen.
 
-<sup>3</sup> Die kantonale Seepolizei berät die Ufergemeinden, koordiniert deren Massnahmen und entscheidet, wenn keine Übereinstimmung zu erzielen ist oder eine nicht örtlich begrenzte Gefahr besteht.
+<sup>3</sup> Die Kantonspolizei[^1] berät die Ufergemeinden, koordiniert deren Massnahmen und entscheidet, wenn keine Übereinstimmung zu erzielen ist oder eine nicht örtlich begrenzte Gefahr besteht.
 
 ###### § 27 Verkehr mit Motorfahrzeugen
 
 <sup>1</sup> Das Befahren der Eisfläche und der Ufervegetation mit Fahrzeugen und Geräten mit Maschinenantrieb ist verboten. Davon ausgenommen sind Fahrzeuge der Polizei, Rettungs- und Reinigungsdienste.
 
-<sup>2</sup> Die kantonale Seepolizei kann Ausnahmen für Transporte bewilligen, für die ein dringendes Bedürfnis besteht und die mit Fahrzeugen und Geräten ohne Maschinenantrieb nicht durchgeführt werden können, sofern die Sicherheit gewährleistet ist.
+<sup>2</sup> Die Kantonspolizei[^1] kann Ausnahmen für Transporte bewilligen, für die ein dringendes Bedürfnis besteht und die mit Fahrzeugen und Geräten ohne Maschinenantrieb nicht durchgeführt werden können, sofern die Sicherheit gewährleistet ist.
 
 # VI. Beschränkungen der Schifffahrt auf den öffentlichen Gewässern mit Ausnahme des Zürichsees und des Rheins
 
@@ -183,15 +179,19 @@ Für die Gemeinden an den übrigen Gewässern, die nicht zur Führung eines Seer
 
 Das Fahren mit Wasserski oder ähnlichen Geräten ist verboten.
 
-###### § 30 Weitere Beschränkungen – a. Auf fliessenden Gewässern
+###### § 30[^1] Weitere Beschränkungen – a. Auf fliessenden Gewässern
 
 <sup>1</sup> Zur Schonung der Ufervegetation, der Fisch- und Vogelbrut sowie der Ufer muss mit Schiffen auf den fliessenden Gewässern nach Möglichkeit in der Mitte zwischen den Ufern gefahren werden. Ist das Fahren in Ufernähe unumgänglich, ist schädigender Wellenschlag zu vermeiden.
 
-<sup>2</sup> Das Fahren mit Schiffen mit Maschinenantrieb sowie deren Stationieren bedürfen auf den fliessenden Gewässern mit Ausnahme der Limmat oberhalb der Münsterbrücke in Zürich einer Bewilligung der Baudirektion[^6].[^5]
+<sup>2</sup> Das Fahren mit Schiffen mit Maschinenantrieb bedarf auf den fliessenden Gewässern mit Ausnahme der Limmat oberhalb der Münsterbrücke in Zürich einer Bewilligung des ALN.
 
-###### § 31 b. Auf stehenden Gewässern
+<sup>3</sup> Das Stationieren von Schiffen richtet sich nach der Stationierungsverordnung vom 14. Oktober 1992[^11].
 
-Das Fahren mit Schiffen und Schwimmkörpern jeder Art sowie deren Stationieren bedürfen auf den stehenden Gewässern mit Ausnahme des Greifensees, des Pfäffikersees und des Türlersees einer Bewilligung der Baudirektion.
+###### § 31[^1] b. Auf stehenden Gewässern
+
+<sup>1</sup> Wer stehende Gewässer, ausgenommen den Greifensee, den Pfäffikersee und den Türlersee, mit Schiffen oder Schwimmkörpern befahren will, bedarf einer Bewilligung des ALN.
+
+<sup>2</sup> Wer auf solchen Gewässern Schwimmkörper stationieren will, bedarf einer Bewilligung des AWEL. Das Stationieren von Schiffen richtet sich nach der Stationierungsverordnung vom 14. Oktober 1992[^11].
 
 ###### § 32 Vorbehalt für Schutzgebiete
 
@@ -210,25 +210,23 @@ Für die Gewässer in den Schutzgebieten[^12] bleiben die Sondervorschriften des
 
 <sup>2</sup> Desgleichen ist jedes Stationieren solcher Schiffe und Schwimmkörper auf diesen Gewässern untersagt.
 
-###### § 34 Schiffe mit Maschinenantrieb
+###### § 34[^1] Schiffe mit Maschinenantrieb
 
-Das Fahren mit Schiffen mit Maschinenantrieb sowie deren Stationieren bedürfen einer Bewilligung der Baudirektion.
+Das Fahren mit Schiffen mit Maschinenantrieb bedarf der Bewilligung des ALN. Das Stationieren von Schiffen richtet sich nach der Stationierungsverordnung vom 14. Oktober 1992[^11].
 
 ###### § 35 Wassern
 
-Schiffe und Schwimmkörper jeder Art dürfen nur im Bereich der Hafenanlagen und an den von der Baudirektion bezeichneten weitern Stellen ins Wasser oder an Land gebracht werden.
+Schiffe und Schwimmkörper jeder Art dürfen nur im Bereich der Hafenanlagen und an den vom ALN[^1] bezeichneten weitern Stellen ins Wasser oder an Land gebracht werden.
 
 ###### § 36 Stationieren
 
-Das Verankern und das Stationieren von Schiffen und Schwimmkörpern jeder Art sind, soweit sie nicht durch andere Vorschriften vollständig untersagt sind, nur an den von der Baudirektion bewilligten Orten gestattet.
+Das Verankern und das Stationieren von Schiffen und Schwimmkörpern jeder Art sind, soweit sie nicht durch andere Vorschriften vollständig untersagt sind, nur an den vom AWEL[^1] bewilligten Orten gestattet.
 
-###### § 37 Nautische Veranstaltungen
+###### § 37[^5]
 
-Nautische Veranstaltungen dürfen nur mit Bewilligung der Baudirektion durchgeführt werden.
+###### § 38[^1] Ausnahmen
 
-###### § 38 Ausnahmen
-
-Wenn besondere Verhältnisse, namentlich öffentliche Interessen, es rechtfertigen, kann die Baudirektion unter sichernden Bedingungen und Auflagen Ausnahmen von den Vorschriften dieses Abschnittes bewilligen.
+Wenn besondere Verhältnisse, namentlich öffentliche Interessen es rechtfertigen, kann die für die Bewilligung zuständige Stelle unter sichernden Bedingungen und Auflagen Ausnahmen von den Vorschriften dieses Abschnittes bewilligen.
 
 # VII. Gebühren
 
@@ -245,12 +243,12 @@ Wenn besondere Verhältnisse, namentlich öffentliche Interessen, es rechtfertig
 | Praktische Prüfungen je nach Kategorie | Fr. 100 bis Fr. 500 |
 | c. Schiffsprüfungen |  |
 | Schiffe ohne Maschinenantrieb | Fr. 30 bis Fr. 50 |
-| Schiffe mit Maschinenantrieb |  |
-| je nach Länge und Leistung | Fr. 50 bis Fr. 250 |
+| Schiffe mit Maschinenantrieb je nach Länge und Leistung | Fr. 50 bis Fr. 250 |
 | Segelschiffe ohne Maschinenantrieb je nach Länge | Fr. 30 bis Fr. 120 |
 | Segelschiffe mit Maschinenantrieb je nach Länge | Fr. 50 bis Fr. 180 |
 | Güterschiffe und schwimmende Geräte | Fr. 70 bis Fr. 250 |
-| Zuschlag für die erstmalige Zulassung nicht typengeprüfter Schiffe | Fr. 30 bis Fr. 140 |
+| Zuschlag für die erstmalige Zulassung |  |
+| nicht typengeprüfter Schiffe | Fr. 30 bis Fr. 140 |
 | Nachkontrollen oder Teilprüfungen | Fr. 20 bis Fr. 140 |
 
 <sup>2</sup> Wer einem Aufgebot zur Schiffsführer- oder Schiffsprüfung auf den festgesetzten Termin nicht Folge leisten kann und dies der aufbietenden Amtsstelle nicht eine Woche zuvor mitteilt, hat die volle Gebühr zu entrichten.
@@ -261,7 +259,7 @@ Für die Prüfung von Schiffen in der Werft oder an Land wird neben der ordentli
 
 ###### § 41[^13] Andere Amtshandlungen
 
-Für weitere Amtshandlungen auf Grund der eidgenössischen, interkantonalen und kantonalen Schifffahrtsvorschriften können Gebühren bis Fr. 1500 erhoben werden.
+Für weitere Amtshandlungen aufgrund der eidgenössischen, interkantonalen und kantonalen Schifffahrtsvorschriften können Gebühren bis Fr. 1500 erhoben werden.
 
 ###### § 42 Ermässigung
 
@@ -275,16 +273,16 @@ Für weitere Amtshandlungen auf Grund der eidgenössischen, interkantonalen und 
 
 Auf Schiffe, auf denen die Schleppangelfischerei ausgeübt wird, ist Art. 53 Abs. 1 lit. a der eidgenössischen Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978[^14] nicht anwendbar.
 
-###### § 44[^5] Ausländische Schiffe
+###### § 44[^15] Ausländische Schiffe
 
-Die Bewilligung zur Inbetriebnahme von Schiffen mit ausländischem Standort auf zürcherischen Gewässern mit Ausnahme des Rheins wird durch die kantonale Schifffahrtskontrolle erteilt.
+Die Bewilligung zur Inbetriebnahme von Schiffen mit ausländischem Standort auf zürcherischen Gewässern mit Ausnahme des Rheins wird durch das Strassenverkehrsamt[^1] erteilt.
 
 ###### § 45 Übertretungen
 
 Zur Untersuchung und Beurteilung von Übertretungen der eidgenössischen, interkantonalen und kantonalen Vorschriften über die Schifffahrt auf zürcherischen Gewässern sind zuständig:
 
-- a. für das Gebiet der Stadt Zürich das Polizeirichteramt im Rahmen seiner Strafbefugnis,
-- b. in allen übrigen Fällen die Statthalterämter unter Vorbehalt von § 335 der Strafprozessordnung[^15].
+- a. für das Gebiet der Stadt Zürich das Stadtrichteramt[^1] im Rahmen seiner Strafbefugnis,
+- b. in allen übrigen Fällen die Statthalterämter unter Vorbehalt von § 335 der Strafprozessordnung[^16].
 
 # IX. Schlussbestimmungen
 
@@ -292,10 +290,10 @@ Zur Untersuchung und Beurteilung von Übertretungen der eidgenössischen, interk
 
 Die nachstehenden Verordnungen werden aufgehoben:
 
-- a. die Vollziehungsverordnung zur Interkantonalen Vereinbarung über die Schifffahrt auf dem Zürichsee und dem Walensee vom 22. Dezember 1966;
+- a. die Vollziehungsverordnung zur Interkantonalen Vereinbarung über die Schifffahrt auf dem Zürichsee und dem Walensee vom 22. Dezember 1966,
 - b. die Verordnung über die Schifffahrt auf dem Greifensee, dem Pfäffikersee, den Kleinseen und den fliessenden Gewässern vom 7. Dezember 1967.
 
-###### § 47[^16] Änderung bisherigen Rechts
+###### § 47[^17] Änderung bisherigen Rechts
 
 Die Verordnung über die Schifffahrt auf dem Rhein vom 10. Juni 1971 wird wie folgt geändert: . . .
 
@@ -305,19 +303,22 @@ Die Verordnung über die Schifffahrt auf dem Rhein vom 10. Juni 1971 wird wie fo
 
 <sup>2</sup> Die §§ 21 bis 25 (Vorschriften über die Kostenbeiträge) treten am 1. Januar 1981 in Kraft.
 
-[^1]: OS 47, 401 und GS V, 638.
-[^2]: LS 747.1.
-[^3]: LS 700.1.
-[^4]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^5]: Fassung gemäss RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April 2001.
-[^6]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
-[^7]: SR 747.201.
-[^8]: Aufgehoben durch RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April 2001.
-[^9]: LS 747.2.
-[^10]: LS 131.1.
-[^11]: Aufgehoben durch RRB vom 5. März 1997 (OS 54, 87). In Kraft seit 1. April 1997.
+[^1]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 381; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^2]: OS 47, 401 und GS V, 638.
+[^3]: LS 747.1.
+[^4]: LS 700.1.
+[^5]: Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 381; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^6]: SR 747.201.
+[^7]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
+[^8]: LS 747.2.
+[^9]: LS 131.1.
+[^10]: Aufgehoben durch RRB vom 5. März 1997 (OS 54, 87). In Kraft seit 1. April 1997.
+[^11]: LS 747.4.
 [^12]: In Schutzgebieten, die auf kantonalen Verordnungen beruhen, befinden sich zurzeit folgende Gewässer: Der Greifensee, der Türlersee, der Hüttnersee, der Pfäffikersee, die Katzenseen, das Neeracherried, die Altläufe der Limmat im Naturschutzreservat Dietikon, der Lützelsee, der Seeweidsee und das Uetzikerried, die Weiher im Eigental, die Altläufe der Glatt. Weitere Kleinseen und Weiher sind durch Gemeindebeschlüsse unter Schutz gestellt.
 [^13]: Fassung gemäss RRB vom 18. Dezember 2002 (OS 57, 399). In Kraft seit 1. April 2003.
 [^14]: SR 747.201.1.
-[^15]: LS 321.
-[^16]: Gegenstandslos durch Aufhebung der Rheinschifffahrtsverordnung auf 18. September 1991 (OS 51, 804).
+[^15]: Fassung gemäss RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April 2001.
+[^16]: LS 321.
+[^17]: Gegenstandslos durch Aufhebung der Rheinschifffahrtsverordnung auf 18. September 1991 (OS 51, 804).
+[^18]: Aufgehoben durch RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April 2001.
+[^19]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
