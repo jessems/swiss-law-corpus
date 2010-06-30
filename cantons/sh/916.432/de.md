@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "916.432"
 title: "Verordnung über die Entsorgung von tierischen Nebenprodukten aus dem Kanton Schaffhausen"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/73832/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/73834/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14615"
 format: "pdf"
 ---
@@ -31,7 +31,8 @@ Das Baudepartement erteilt die Plangenehmigung im Rahmen
 des Baubewilligungsverfahrens für den Bau- oder Umbau von Anlagen nach Art. 3 Abs. 5 VTNP vorbehältlich Art. 25 Abs. 2 VTNP
 sowie für den Bau- und Umbau von Sammelstellen nach Art. 10
 Abs. 2 VTNP im Einvernehmen mit dem Kantonstierarzt oder der
-Kantonstierärztin (Veterinäramt) und mit dem Amt für Lebensmittelkontrolle und Umweltschutz (ALU).
+Kantonstierärztin (Veterinäramt) und mit dem Interkantonalen La4)
+bor .
 3
 Die übrigen durch die VTNP vorgeschriebenen Bewilligungen
 werden durch das Veterinäramt erteilt.
@@ -48,7 +49,7 @@ tierischen Nebenprodukte.
 Amtsblatt 2005, S. 841.
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+1/2011
 
 1
 
@@ -90,8 +91,8 @@ vorzulegen.
 2
 Das Departement des Innern kann nötigenfalls Schlacht- oder Lebensmittelbetriebe schliessen, wenn die vorschriftsgemässe Entsorgung der tierischen Nebenprodukte nicht gewährleistet ist.
 § 5
-Das Veterinäramt sorgt im Einvernehmen mit dem ALU dafür, dass
-Plätze für das allfällige Vergraben von Tierkörpern in ausserordentlichen Fällen vorgesehen werden.
+Das Veterinäramt sorgt im Einvernehmen mit dem Interkantonalen
+Labor 4) dafür, dass Plätze für das allfällige Vergraben von Tierkörpern in ausserordentlichen Fällen vorgesehen werden.
 § 6
 Die Verordnung zum Bundesgesetz über die Bekämpfung von
 Tierseuchen (Kantonale Tierseuchenverordnung) vom 23. Januar
@@ -109,9 +110,9 @@ gemäss den Bestimmungen der Verordnung über die Ent2
 
 Schaffhauser Rechtsbuch 1997
 
-916.432
-
 V über Entsorgung von tierischen Nebenprodukten
+
+916.432
 
 sorgung von tierischen Nebenprodukten (VTNP) vom 23.
 Juni 2004.
@@ -146,12 +147,27 @@ Diese Verordnung tritt am 1. Juli 2005 in Kraft.
 Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
-1) SR 916.441.22.
-2) SHR 810.100.
-3) Amtsblatt 2005, S. 841.
+1)
+2)
+3)
+4)
+
+SR 916.441.22.
+SHR 810.100.
+Amtsblatt 2005, S. 841.
+Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
+2010 (Amtsblatt 2010, S. 726).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+1/2011
 
 3
+
+916.432
+
+4
+
+V über Entsorgung von tierischen Nebenprodukten
+
+Schaffhauser Rechtsbuch 1997
