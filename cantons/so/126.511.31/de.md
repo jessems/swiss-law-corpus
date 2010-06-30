@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.511.31"
 title: "Verordnung über die Sitzungsgelder und die Sitzungspauschalen"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/79608/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/79609/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16058"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 126.511.31
 Verordnung über die Sitzungsgelder und
 die Sitzungspauschalen
-RRB vom 23. September 2002 (Stand 1. April 2009)
+RRB vom 23. September 2002 (Stand 1. Juli 2010)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt § 451 Absatz 3 des Gesetzes über das Staatspersonal vom 27. September 1992 )
@@ -27,7 +27,8 @@ c) der nebenamtlichen Sekretäre oder Sekretärinnen, der nebenamtlichen
 Aktuare oder Aktuarinnen von Gerichten sowie deren Stellvertretungen
 durch Sitzungsgelder und/oder Sitzungspauschalen.
 2
-Sie gilt nicht für die Fachhochschule Solothurn in Olten.
+2
+... )
 1
 
 § 2.
@@ -45,7 +46,6 @@ Die Sitzungsgelder betragen:
 160 Franken.
 § 3.
 Kriterien zur Einteilung in die Entschädigungskategorien
-1
 Die Kommissionen und Gerichte werden aufgrund folgender Kriterien
 einer Entschädigungskategorie nach § 2 zugeteilt:
 a) üblicher Arbeitsaufwand für die Sitzungsvorbereitung;
@@ -54,20 +54,27 @@ b) Verantwortung, welche sich aus den Anforderungen und den Belastungen für die
 Die Einteilung der Kommissionen und der Gerichte in die Entschädigungskategorien 2-5 ergibt sich aus Anhang 1. Soweit eine Kommission
 oder ein Gericht im Anhang 1 nicht aufgeführt ist, werden ihre Mitglieder
 nach der Kategorie 1 entschädigt.
-3
-Neuzuweisungen in die Entschädigungskategorien 2-5 (Ergänzung von
-Anhang 1) beschliesst der Regierungsrat auf Vorschlag des Personalamtes
-und auf Antrag des Finanzdepartementes.
+1
+
 ________________
 1
 
 )
+)
+
+2
 
 BGS 126.1.
+§ 1 Absatz 2 aufgehoben am 8. März 2010.
 
 1
 
 126.511.31
+3
+
+Neuzuweisungen in die Entschädigungskategorien 2-5 (Ergänzung von
+Anhang 1) beschliesst der Regierungsrat auf Vorschlag des Personalamtes
+und auf Antrag des Finanzdepartementes.
 § 4.
 Doppeltes Sitzungsgeld
 1
@@ -93,18 +100,14 @@ angehören.
 Beizug von Sachverständigen
 Die Kommissionen können im Rahmen der bewilligten Voranschlagskredite mit Bewilligung des zuständigen Departementes Sachverständige beiziehen. Das Personalamt setzt die Entschädigung fest, soweit sie sich nicht
 aus Vereinbarungen ergibt.
-§ 8.
-Reise- und andere Spesen
 1
-Die Reiseentschädigung richtet sich nach der Verordnung
-über die Ent1
-schädigung für Dienstfahrten vom 11. November 1986 ).
-2
-Die Entschädigung für die auswärtige Verpflegung richtet sich nach der
-Verordnung über die Vergütung der Auslagen 2 auf Dienstreisen und bei
-anderen Amtstätigkeiten vom 4. Dezember 1979 ).
+
+§ 8. ) Reise- und andere Spesen
+Die Reiseentschädigung und die Entschädigung für auswärtige Verpfle2
+gung richten sich nach dem Gesamtarbeitsvertrag vom 25. Oktober 2004 ).
 § 9.
 Sitzungspauschalen
+1
 Für die Ausarbeitung von Berichten und für andere besondere Bemühungen, welche durch das Sitzungsgeld nicht abgegolten sind, werden Sitzungspauschalen ausgerichtet. Die jeweiligen Pauschalen sind in Anhang 2
 aufgeführt.
 2
@@ -115,8 +118,6 @@ und soweit dazu nicht der Präsident oder die Präsidentin eines Gerichtes
 im Einzelfall zuständig ist.
 3
 Neue Sitzungspauschalen (Ergänzung von Anhang 2) beschliesst der Regierungsrat auf Vorschlag des Personalamtes und auf Antrag des Finanzdepartementes.
-1
-
 ________________
 1
 
@@ -127,8 +128,8 @@ ________________
 
 2
 
-BGS 126.511.323.
-BGS 126.511.322.
+§ 8 Fassung vom 8. März 2010.
+BGS 126.3.
 
 126.511.31
 § 10. Anstände aus der Anwendung der Verordnung
@@ -154,10 +155,8 @@ und des Stellvertreters
 des Sekretärs des Kantonalen Steuergerichts
 4
 vom 12. April 1988 );
-d) Verordnung über die Entschädigung der Mitglieder und des
-Sekretärs
-5
-der Finanz-ausgleichsrekurskommission vom 12. April 1988 );
+d) Verordnung über die Entschädigung der Mitglieder und 5des Sekretärs
+der Finanzausgleichsrekurskommission vom 12. April 1988 );
 e) Verordnung über die Entschädigung der Ersatzrichter des Obergerichts, der Richter und Ersatzrichter des Kassationsgerichts, der Laienrichter des Kriminalgerichts und der Ersatzrichter
 des Kantonalen Ver6
 sicherungsgerichts vom 12. April 1988 );
@@ -505,9 +504,18 @@ BGS 126.511.31.
 7
 
 126.511.31
-m) Verordnung über das bäuerliche Haushaltlehrwesen vom 25.
+m) Verordnung über
 1
-April 1988 )
+25. April 1988 )
+
+das
+
+bäuerliche
+
+Haushaltlehrwesen
+
+vom
+
 § 4 Absatz 1 lautet neu:
 1
 Die Entschädigung der Kommissionsmitglieder richtet sich nach der
@@ -564,14 +572,15 @@ GS 96, 179 (BGS 523.11).
 BGS 126.511.31.
 GS 87, 582 (BGS 431.117).
 BGS 126.511.31.
-Inkfrafttreten der Änderungen vom:
+Inkrafttreten der Änderungen vom:
 - 21. Oktober 2003 (Anhang) am 1. Januar 2004;
 - 12. Juli 2005 (Anhänge) am 1. August 2005; die Änderungen betreffend 'Bildungswesen im Bereich der Gesundheitsberufe' sowie 'Schulkommission des
 Bildungszentrums für Gesundheitsberufe' und 'Kantonale Ethikkommission'
 am 1. Januar 2006, jene betreffend 'Finanzausgleich' und 'Finanzausgleichskommission' sowie 'Stiftungsräte der 4 Spitäler' am 1. August 2006;
 - 30. August 2005 am 1. Januar 2006;
 - 22. April 2008 am 1. Juli 2008;
-- 27. Januar 2009 am 1. April 2009.
+- 27. Januar 2009 am 1. April 2009;
+- 8. März 2010 am 1. Juli 2010.
 
 126.511.31
 Anhang 1
@@ -726,7 +735,7 @@ Schiedsgericht in der Kranken und Unfallversicherung aufgehoben am
 27. Januar 2009.
 'Koordinationskommission Bildung (inkl. deren Ausschüsse)' aufgehoben am
 12. Juli 2005.
-eingefügt am 12. Juli 2005.
+Eingefügt am 12. Juli 2005.
 Kategorie 3 aufgehoben am 12. Juli 2005.
 
 126.511.31
@@ -783,7 +792,7 @@ ________________
 2
 3
 
-Stiftungsräge der 4 Spitaler aufgehoben am 12. Juli 2005.
+Stiftungsräte der 4 Spitäler aufgehoben am 12. Juli 2005.
 Ethikkommission aufgehoben am 12. Juli 2005.
 'Kantonale Einbürgergungskommission' aufgehoben am 12. Juli 2005.
 Zeile 5 angefügt am 12. Juli 2005.
@@ -972,7 +981,7 @@ ________________
 
 14
 
-angefügt am 27. Januar 2009.
+Angefügt am 27. Januar 2009.
 Abschnitt 'Prüfungskommission für Verwaltungsbeamte der Amtsgerichte'
 aufgehoben am 22. April 2008 JPV.
 Abschnitt 'Einbürgerungskommission' aufgehoben am 21. Oktober 2003.
