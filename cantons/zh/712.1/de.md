@@ -1,18 +1,18 @@
 ---
 jurisdiction: "ZH"
 number: "712.1"
-title: "Gesetz über die Abfallwirtschaft"
+title: "Abfallgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/712.1-055.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/712.1-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21950"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gesetz über die Abfallwirtschaft (Abfallgesetz)
+Abfallgesetz (AbfG)[^1]
 
-(vom 25. September 1994)[^1]
+(vom 25. September 1994)[^2]
 
 # I. Allgemeine Bestimmungen
 
@@ -28,7 +28,7 @@ Gesetz über die Abfallwirtschaft (Abfallgesetz)
 
 <sup>1</sup> Abfälle sind soweit als möglich zu vermeiden.
 
-<sup>2</sup> Unvermeidliche Abfälle werden umweltgerecht verwertet, soweit dies technisch möglich, wirtschaftlich tragbar und im Interesse der Umwelt sinnvoll ist. Verwertbare Abfälle werden in der Regel getrennt gesammelt, dafür geeignete Abfälle vergärt oder dezentral kompostiert. Nicht verwertbare Abfälle werden nach dem Stand der Technik so behandelt, dass möglichst endlagerungsfähige Stoffe verbleiben.[^2]
+<sup>2</sup> Unvermeidliche Abfälle werden umweltgerecht verwertet, soweit dies technisch möglich, wirtschaftlich tragbar und im Interesse der Umwelt sinnvoll ist. Verwertbare Abfälle werden in der Regel getrennt gesammelt, dafür geeignete Abfälle vergärt oder dezentral kompostiert. Nicht verwertbare Abfälle werden nach dem Stand der Technik so behandelt, dass möglichst endlagerungsfähige Stoffe verbleiben.[^3]
 
 <sup>3</sup> Anlagen, die der Abfallbehandlung dienen, werden nach dem Stand der Technik sowie nach der wirtschaftlichen Tragbarkeit erstellt, angepasst und betrieben.
 
@@ -44,35 +44,25 @@ Kanton und Gemeinden beachten bei der Erfüllung ihrer Aufgaben, wie der Erstell
 
 <sup>3</sup> Bewilligungen samt Nebenbestimmungen können am Grundbuch angemerkt werden.
 
-###### § 5 Aufgaben und Zuständigkeiten des Regierungsrates
+###### § 5[^4]
 
-<sup>1</sup> Dem Regierungsrat obliegt die Oberaufsicht über die Abfallwirtschaft. Soweit dieses Gesetz oder das übrige kantonale Recht nichts Besonderes bestimmt, ist der Regierungsrat die zuständige Behörde.
+###### § 6[^1] Aufgaben der Direktion
 
-<sup>2</sup> Er kann insbesondere über die Vermeidung, Verminderung und Verwertung von Abfällen, über die Ablieferungs- und Rücknahmepflicht und über die Zuweisung bestimmter Abfälle zu bestimmten Abfallanlagen Vereinbarungen abschliessen.
+Die zuständige Direktion des Regierungsrates (Direktion) erfüllt folgende Aufgaben:
 
-<sup>3</sup> Soweit Zuständigkeiten in diesem Gesetz nicht geregelt sind, kann der Regierungsrat sie durch Verordnung[^3] festlegen.
+- a. Sie trifft die zum Vollzug der eidgenössischen und kantonalen Vorschriften erforderlichen Massnahmen und Anordnungen, soweit dazu nicht andere Organe zuständig erklärt werden, und erteilt die in diesem Gesetz vorgesehenen Bewilligungen.
+- b. Sie fördert und koordiniert die Zusammenarbeit der am Vollzug dieses Gesetzes beteiligten Behörden und Privaten.
+- c. Sie erlässt die zum Vollzug erforderlichen technischen und organisatorischen Weisungen und Richtlinien.
+- d. Sie beaufsichtigt die Gemeinden und die Privaten im Bereich der Abfallwirtschaft, soweit nicht andere Direktionen zuständig sind, und überwacht die ihnen gemäss den eidgenössischen und kantonalen Vorschriften über die Abfallwirtschaft auferlegten Verpflichtungen.
+- e. Sie kann insbesondere über die Vermeidung, Verminderung und Verwertung von Abfällen, über die Ablieferungs- und Rücknahmepflicht und über die Zuweisung bestimmter Abfälle zu bestimmten Abfallanlagen Vereinbarungen abschliessen.
+- f. Sie erfüllt die Aufgaben der Kantonalen Fachstelle für die Abfallwirtschaft.
+- g. Sie berät und informiert Gemeinden und Private in Fragen der Abfallwirtschaft.
 
-<sup>4</sup> Der Regierungsrat beschliesst über die Verwendung der staatlichen Fondsmittel nach diesem Gesetz.
-
-<sup>5</sup> Die Verordnungen[^3] zu diesem Gesetz bedürfen der Genehmigung durch den Kantonsrat.
-
-###### § 6 Aufgaben und Zuständigkeiten der Baudirektion
-
-<sup>1</sup> Die Baudirektion trifft die zum Vollzug der eidgenössischen und kantonalen Vorschriften erforderlichen Massnahmen und Anordnungen, soweit dazu nicht andere Organe zuständig erklärt werden, und erteilt die in diesem Gesetz vorgesehenen Bewilligungen. Sie fördert und koordiniert die Zusammenarbeit der am Vollzug dieses Gesetzes beteiligten Behörden und Privaten. Sie erlässt die zum Vollzug erforderlichen technischen und organisatorischen Weisungen und Richtlinien.
-
-<sup>2</sup> Die Aufsicht über die Gemeinden im Bereich der Abfallwirtschaft obliegt der Baudirektion, soweit nicht andere Direktionen des Regierungsrates zuständig sind.
-
-###### § 7 Aufgaben und Zuständigkeiten des Amtes für Gewässerschutz und Wasserbau
-
-<sup>1</sup> Kantonale Fachstelle für die Abfallwirtschaft ist das Amt für Gewässerschutz und Wasserbau[^4].
-
-<sup>2</sup> Das Amt überwacht die Erfüllung der den Gemeinden und den Privaten gemäss den eidgenössischen und kantonalen Vorschriften über die Abfallwirtschaft auferlegten Verpflichtungen. Es berät und informiert Gemeinden und Private in Fragen der Abfallwirtschaft.
-
-<sup>3</sup> In dringenden Fällen trifft das Amt vorsorgliche Massnahmen.
+###### § 7[^4]
 
 ###### § 8 Erhebung von Daten der Abfallwirtschaft
 
-<sup>1</sup> Das Amt für Gewässerschutz und Wasserbau[^4] beschafft zusammen mit den Gemeinden die für den Vollzug dieses Gesetzes notwendigen Daten, wie Angaben über Stoffflüsse, Abfallmengen, Abfallarten und Abfallherkunft.
+<sup>1</sup> Die Direktion[^1] beschafft zusammen mit den Gemeinden die für den Vollzug dieses Gesetzes notwendigen Daten, wie Angaben über Stoffflüsse, Abfallmengen, Abfallarten und Abfallherkunft.
 
 <sup>2</sup> Unternehmungen, die Abfälle verursachen, Abfälle sammeln und Abfallanlagen betreiben, können verpflichtet werden, die nötigen Daten zur Verfügung zu stellen.
 
@@ -126,15 +116,15 @@ Als ausgedient gelten Gegenstände wie Fahrzeuge, Fernseher, Kochherde, Kühlsch
 
 Siedlungsabfälle werden, sofern sie nicht separat gesammelt werden, dem öffentlichen Sammelwesen übergeben und in öffentlichen Anlagen behandelt.
 
-## 3. Bauabfälle[^2]
+## 3. Bauabfälle[^3]
 
 ###### § 16a[^5] Entsorgung
 
 <sup>1</sup> Die Gemeinden können eine weitergehende Trennung der Abfälle auf der einzelnen Baustelle verlangen.
 
-<sup>2</sup> Wird Aushubmaterial aus nicht sanierungsbedürftigen belasteten Standorten entsorgt, kann die Baudirektion von den Inhabern den Nachweis verlangen, dass dadurch die Umwelt gegenüber dem Ausgangszustand insgesamt nicht höher belastet wird.
+<sup>2</sup> Wird Aushubmaterial aus nicht sanierungsbedürftigen belasteten Standorten entsorgt, kann die Direktion[^1] von den Inhabern den Nachweis verlangen, dass dadurch die Umwelt gegenüber dem Ausgangszustand insgesamt nicht höher belastet wird.
 
-<sup>3</sup> Die Bewilligung, Bauabfälle in Deponien abzulagern, wird von der Baudirektion erteilt, wenn nachgewiesen wird, dass eine andere Entsorgung nicht möglich oder nicht zumutbar ist.
+<sup>3</sup> Die Bewilligung, Bauabfälle in Deponien abzulagern, wird von der Direktion[^1] erteilt, wenn nachgewiesen wird, dass eine andere Entsorgung nicht möglich oder nicht zumutbar ist.
 
 ## 4. Übrige Abfälle[^5]
 
@@ -148,7 +138,7 @@ Siedlungsabfälle werden, sofern sie nicht separat gesammelt werden, dem öffent
 
 <sup>4</sup> ...[^6]
 
-## 5. Weitere Behandlungsvorschriften[^2]
+## 5. Weitere Behandlungsvorschriften[^3]
 
 ###### § 18 Rücknahmepflicht
 
@@ -166,13 +156,13 @@ Der Regierungsrat regelt die Einzelheiten der Rücknahme- und der Ablieferungspf
 
 ###### § 21 Art der Behandlung
 
-<sup>1</sup> Der Regierungsrat kann durch Verordnung[^3] die Art der Behandlung und des Transports von bestimmten Abfällen verbindlich festlegen.
+<sup>1</sup> Der Regierungsrat kann durch Verordnung[^7] die Art der Behandlung und des Transports von bestimmten Abfällen verbindlich festlegen.
 
 <sup>2</sup> Er verpflichtet die Gemeinden und die Privaten zur getrennten Sammlung bestimmter Abfälle und ist besorgt dafür, dass deren umweltgerechte Verwertung sichergestellt wird.
 
 ###### § 22 Bahntransport
 
-Inhaber oder Betreiber von Abfallanlagen können durch die Baudirektion verpflichtet werden, einen Bahntransport einzurichten und zu betreiben, sofern dadurch die Umwelt deutlich weniger belastet wird als durch andere Transportmittel und die Massnahme für den Betroffenen zumutbar ist.
+Inhaber oder Betreiber von Abfallanlagen können durch die Direktion[^1] verpflichtet werden, einen Bahntransport einzurichten und zu betreiben, sofern dadurch die Umwelt deutlich weniger belastet wird als durch andere Transportmittel und die Massnahme für den Betroffenen zumutbar ist.
 
 # III. Aufgaben von Kanton und Gemeinden
 
@@ -192,7 +182,7 @@ Inhaber oder Betreiber von Abfallanlagen können durch die Baudirektion verpflic
 
 <sup>2</sup> Der Regierungsrat legt nach Anhörung der Gemeinden das Einzugsgebiet von Deponien und von Anlagen zur Behandlung von Siedlungsabfällen fest. Er kann auch für andere Abfallanlagen das Einzugsgebiet oder den Verwertungsbereich für Abfälle festsetzen.
 
-<sup>3</sup> Die Baudirektion ordnet nötigenfalls im Einzelfall an, welche Abfälle einer bestimmten Anlage zuzuführen sind. Sie kann zudem im Einzelfall anordnen, dass einer Abfallanlage auch Abfälle aus einem anderen Einzugsgebiet zuzuführen sind, insbesondere wenn dessen Anlage überlastet oder ausgefallen ist.
+<sup>3</sup> Die Direktion[^1] ordnet nötigenfalls im Einzelfall an, welche Abfälle einer bestimmten Anlage zuzuführen sind. Sie kann zudem im Einzelfall anordnen, dass einer Abfallanlage auch Abfälle aus einem anderen Einzugsgebiet zuzuführen sind, insbesondere wenn dessen Anlage überlastet oder ausgefallen ist.
 
 ###### § 25 Kantonale Anlagen
 
@@ -202,11 +192,11 @@ Inhaber oder Betreiber von Abfallanlagen können durch die Baudirektion verpflic
 
 <sup>3</sup> Für Kleinmengen von Sonderabfällen aus dem Gewerbe und den Haushaltungen kann der Staat die Kosten für die Entsorgung ganz oder teilweise übernehmen. Er deckt seine Kosten mit der Erhebung einer Abgabe gemäss § 36.
 
-###### § 26 Förderung
+###### § 26[^1] Förderung
 
-<sup>1</sup> Der Regierungsrat kann Massnahmen der Gemeinden und Dritter im Interesse der umweltgerechten Abfallwirtschaft fördern.
+<sup>1</sup> Der Kanton kann Massnahmen der Gemeinden und Dritter im Interesse der umweltgerechten Abfallwirtschaft fördern.
 
-<sup>2</sup> Sofern ein gewichtiges öffentliches Interesse und bei Privaten eine wirtschaftliche Notwendigkeit bestehen, kann der Regierungsrat an solche Massnahmen und an Abfallanlagen Subventionen bis zu 75% gewähren. Diese können insbesondere auch in Form von zinsgünstigen Darlehen, Risikogarantien und Bürgschaften gewährt werden.
+<sup>2</sup> Sofern ein gewichtiges öffentliches Interesse und bei Privaten eine wirtschaftliche Notwendigkeit bestehen, kann der Kanton an solche Massnahmen und an Abfallanlagen Subventionen bis zu 75% gewähren. Diese können insbesondere auch in Form von zinsgünstigen Darlehen, Risikogarantien und Bürgschaften gewährt werden.
 
 ## 2. Deponien
 
@@ -224,7 +214,7 @@ Inhaber oder Betreiber von Abfallanlagen können durch die Baudirektion verpflic
 
 <sup>1</sup> Zur Deckung der Kosten der Nachsorge und zur Bildung einer angemessenen Reserve für unvorhergesehene Massnahmen erhebt der Staat von den Deponiebetreibern eine nach Deponiekategorie abgestufte Abgabe nach Gewicht des abgelagerten Materials. Die Abgaben fliessen in einen Fonds, aus dem die Kosten der Nachsorge gemäss § 27 gedeckt werden.
 
-<sup>2</sup> Der Regierungsrat regelt die Einzelheiten der Übernahme der Nachsorge sowie der Deponieabgaben durch Verordnung[^3].
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten der Übernahme der Nachsorge sowie der Deponieabgaben durch Verordnung[^7].
 
 ###### § 29 Übernahmeanspruch und Heimschlagsrecht
 
@@ -232,27 +222,29 @@ Inhaber oder Betreiber von Abfallanlagen können durch die Baudirektion verpflic
 
 <sup>2</sup> Führen Massnahmen des Staates zu einer unzumutbaren Eigentumsbeschränkung, steht der Grundeigentümerin oder dem Grundeigentümer das Heimschlagsrecht zu.
 
-<sup>3</sup> Streitigkeiten entscheidet auf verwaltungsrechtliche Klage das Verwaltungsgericht. Kommt über die Entschädigung keine Einigung zu Stande, leitet der Staat das Schätzungsverfahren nach dem Gesetz betreffend die Abtretung von Privatrechten[^7] ein.
+<sup>3</sup> Streitigkeiten entscheidet auf verwaltungsrechtliche Klage das Verwaltungsgericht. Kommt über die Entschädigung keine Einigung zu Stande, leitet der Staat das Schätzungsverfahren nach dem Gesetz betreffend die Abtretung von Privatrechten[^8] ein.
 
-## 3. Belastete Standorte[^2]
+## 3. Belastete Standorte[^3]
 
-###### § 30[^2] Vollzug
+###### § 30[^3] Vollzug
 
-<sup>1</sup> Der Vollzug der Bestimmungen über belastete Standorte obliegt der Baudirektion.
+<sup>1</sup> Der Vollzug der Bestimmungen über belastete Standorte obliegt der Direktion[^1].
 
-<sup>2</sup> Sie führt den Kataster der belasteten Standorte gemäss Bundesrecht, in den jedermann Einblick nehmen kann. Die Gemeinden erhalten einen ihr Gebiet betreffenden Auszug. §§ 31–33.13
+<sup>2</sup> Sie führt den Kataster der belasteten Standorte gemäss Bundesrecht, in den jedermann Einblick nehmen kann. Die Gemeinden erhalten einen ihr Gebiet betreffenden Auszug.
+
+§§ 31–33.[^6]
 
 ###### § 34 Altlastenfonds
 
-<sup>1</sup> Für die Altlastensanierung durch den Staat wird ein Fonds geschaffen, der durch pauschale Abgaben gespeist wird, die von den Abgebern von Sonderabfällen gemäss Verordnung über den Verkehr mit Sonderabfällen[^8] vom Kanton erhoben werden. Die Fondsgelder werden vom Staat für jene Sanierungsmassnahmen verwendet, die er selbst durchzuführen oder deren Kosten er zu tragen hat.
+<sup>1</sup> Für die Altlastensanierung durch den Staat wird ein Fonds geschaffen, der durch pauschale Abgaben gespeist wird, die von den Abgebern von Sonderabfällen gemäss Verordnung über den Verkehr mit Sonderabfällen[^9] vom Kanton erhoben werden. Die Fondsgelder werden vom Staat für jene Sanierungsmassnahmen verwendet, die er selbst durchzuführen oder deren Kosten er zu tragen hat.
 
-<sup>2</sup> Der Regierungsrat bestimmt die Höhe der Abgaben nach Massgabe der bestehenden und zu erwartenden Verpflichtungen zuzüglich einer Pauschale für unvorhersehbare Massnahmen sowie die weiteren Einzelheiten durch Verordnung[^3].
+<sup>2</sup> Der Regierungsrat bestimmt die Höhe der Abgaben nach Massgabe der bestehenden und zu erwartenden Verpflichtungen zuzüglich einer Pauschale für unvorhersehbare Massnahmen sowie die weiteren Einzelheiten durch Verordnung[^7].
 
 ## 4. Vollzug durch die Gemeinden
 
 ###### § 35 Aufgaben der Gemeinden
 
-<sup>1</sup> Die Gemeinden sorgen für Erstellung und Betrieb von Anlagen für die Behandlung von Siedlungsabfällen. Sie regeln das Sammelwesen, einschliesslich der getrennten Sammlung bestimmter Abfälle, und die Behandlung der Siedlungsabfälle sowie die Gebühren in einer Abfallverordnung, die der Genehmigung durch die Baudirektion bedarf.
+<sup>1</sup> Die Gemeinden sorgen für Erstellung und Betrieb von Anlagen für die Behandlung von Siedlungsabfällen. Sie regeln das Sammelwesen, einschliesslich der getrennten Sammlung bestimmter Abfälle, und die Behandlung der Siedlungsabfälle sowie die Gebühren in einer Abfallverordnung, die der Genehmigung durch die Direktion[^1] bedarf.
 
 <sup>2</sup> Sie sorgen für die kontinuierliche Information der Bevölkerung sowie der Betriebe und bezeichnen eine verantwortliche Stelle für die Abfallwirtschaft.
 
@@ -260,7 +252,7 @@ Inhaber oder Betreiber von Abfallanlagen können durch die Baudirektion verpflic
 
 <sup>4</sup> Die Gemeinden sorgen für den Vollzug des Ablagerungs- und Verbrennungsverbots.
 
-<sup>5</sup> Solange auf Grund der Gesetzgebung oder von Vereinbarungen keine Rücknahmeverpflichtungen bestehen, sorgen die Gemeinden für einen Sammeldienst für ausgediente Geräte und Möbel und ihre Bestandteile sowie für Erzeugnisse aus Metall oder Kunststoff aus den Haushalten.
+<sup>5</sup> Solange aufgrund der Gesetzgebung oder von Vereinbarungen keine Rücknahmeverpflichtungen bestehen, sorgen die Gemeinden für einen Sammeldienst für ausgediente Geräte und Möbel und ihre Bestandteile sowie für Erzeugnisse aus Metall oder Kunststoff aus den Haushalten.
 
 <sup>6</sup> Zur Lösung ihrer Aufgaben können sich die Gemeinden zu Zweckverbänden zusammenschliessen, sich andern Organisationen anschliessen oder ihre Aufgaben an Private übertragen.
 
@@ -268,7 +260,7 @@ Inhaber oder Betreiber von Abfallanlagen können durch die Baudirektion verpflic
 
 <sup>1</sup> Die Gemeinden leisten dem Staat eine jährliche Abgabe je Einwohnerin und Einwohner in einen Fonds, mit welchem die staatlichen Aufwendungen für die Entsorgung von Kleinmengen von Sonderabfällen gedeckt werden.
 
-<sup>2</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung[^3].
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung[^7].
 
 ###### § 37 Abfallrechnung und Gebühren
 
@@ -280,15 +272,13 @@ Inhaber oder Betreiber von Abfallanlagen können durch die Baudirektion verpflic
 
 <sup>4</sup> Zweckverbände, welche eine Deponie betreiben, können erst aufgelöst werden, wenn sie ihre Abschluss- und Nachsorgeaufgaben erfüllt haben. Austretende Gemeinden haften für die Kosten wie eine Verbandsgemeinde.
 
-# IV. Rechtsschutz und Strafbestimmungen
+# IV. Strafbestimmungen[^1]
 
-###### § 38 Rechtsschutz
-
-Streitigkeiten über die Anwendung von § 17 Abs. 4 entscheiden die Baurekurskommissionen als erste Instanz. Im Übrigen richtet sich der Rechtsschutz nach dem Gemeindegesetz[^9] und dem Verwaltungsrechtspflegegesetz[^10].
+###### § 38[^4]
 
 ###### § 39 Strafbestimmungen
 
-<sup>1</sup> Mit Busse bis Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe, wird bestraft, wer[^11]
+<sup>1</sup> Mit Busse bis Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe, wird bestraft, wer[^10]
 
 - a. Kontrollen der Behörden erschwert oder verunmöglicht,
 - b. Verordnungen und Einzelverfügungen, die gestützt auf dieses Gesetz erlassen wurden, nicht befolgt,
@@ -298,15 +288,15 @@ Streitigkeiten über die Anwendung von § 17 Abs. 4 entscheiden die Baurekurskom
 - f. Abfälle ausserhalb von bewilligten Anlagen stehen lässt oder ablagert,
 - g. Abfälle nicht pflanzlicher Art ausserhalb von bewilligten Anlagen verbrennt.
 
-<sup>2</sup> Entscheide in Strafsachen in Anwendung des Bundesgesetzes über den Umweltschutz[^12] sowie dieses Gesetzes sind der Baudirektion mitzuteilen.
+<sup>2</sup> Entscheide in Strafsachen in Anwendung des Bundesgesetzes über den Umweltschutz[^11] sowie dieses Gesetzes sind der Direktion[^1] mitzuteilen.
 
 <sup>3</sup> Die Untersuchung und Beurteilung von Widerhandlungen obliegt den Statthalterämtern.
 
-# V. Übergangs- und Schlussbestimmungen[^2]
+# V. Übergangs- und Schlussbestimmungen[^3]
 
 ###### § 39a[^6] Kataster der belasteten Standorte, Einführung
 
-<sup>1</sup> Die Baudirektion erstellt schrittweise den Kataster der belasteten Standorte nach Massgabe der vorhandenen Mittel sowie der Bundesvorschriften. Die Inhaber der im Kataster der Altlasten und Verdachtsflächen aufgeführten Parzellen können von der Baudirektion jederzeit eine Verfügung über die Eintragung im Kataster der belasteten Standorte verlangen, sofern sie ein aktuelles Interesse glaubhaft machen können.
+<sup>1</sup> Die Direktion[^1] erstellt schrittweise den Kataster der belasteten Standorte nach Massgabe der vorhandenen Mittel sowie der Bundesvorschriften. Die Inhaber der im Kataster der Altlasten und Verdachtsflächen aufgeführten Parzellen können von der Direktion[^1] jederzeit eine Verfügung über die Eintragung im Kataster der belasteten Standorte verlangen, sofern sie ein aktuelles Interesse glaubhaft machen können.
 
 <sup>2</sup> Standorte bleiben im Kataster der Altlasten und Verdachtsflächen nach bisherigem Recht, bis über ihren Eintrag im Kataster der belasteten Standorte entschieden ist.
 
@@ -316,25 +306,24 @@ Das Gesetz über die Beseitigung von ausgedienten Fahrzeugen und von Schrott vom
 
 ###### § 41
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^13]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^12]
 
 # VI. Inkrafttreten
 
 ###### § 42 Inkrafttreten
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^14] nach der Genehmigung durch den Bund.
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^13] nach der Genehmigung durch den Bund.
 
-[^1]: OS 52, 950.
-[^2]: Fassung gemäss G vom 26. August 2002 (OS 57, 347). In Kraft seit 1. Mai 2004 (OS 59, 66).
-[^3]: LS 712.11, LS 712.12.
-[^4]: Heute Amt für Abfall, Wasser, Energie und Luft.
+[^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^2]: OS 52, 950.
+[^3]: Fassung gemäss G vom 26. August 2002 (OS 57, 347). In Kraft seit 1. Mai 2004 (OS 59, 66).
+[^4]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^5]: Eingefügt durch G vom 26. August 2002 (OS 57, 347). In Kraft seit 1. Mai 2004 (OS 59, 66).
 [^6]: Aufgehoben durch G vom 26. August 2002 (OS 57, 347). In Kraft seit 1. Mai 2004 (OS 59, 66).
-[^7]: LS 781.
-[^8]: SR 814.014; LS 712.444.
-[^9]: LS 131.1.
-[^10]: LS 175.2.
-[^11]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^12]: SR 814.01.
-[^13]: Text siehe OS 52, 950.
-[^14]: §§ 1–3; 5–17; 22–26; 30–33; 35–42 in Kraft seit 1. Januar 1996 (OS 53, 46). §§ 4; 18–21; 27–29 in Kraft seit 1. Januar 2001 (OS 56, 350).
+[^7]: LS 712.11, LS 712.12.
+[^8]: LS 781.
+[^9]: SR 814.014; LS 712.444.
+[^10]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^11]: SR 814.01.
+[^12]: Text siehe OS 52, 950.
+[^13]: §§ 1–3; 5–17; 22–26; 30–33; 35–42 in Kraft seit 1. Januar 1996 (OS 53, 46). §§ 4; 18–21; 27–29 in Kraft seit 1. Januar 2001 (OS 56, 350).
