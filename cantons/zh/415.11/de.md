@@ -1,16 +1,16 @@
 ---
 jurisdiction: "ZH"
 number: "415.11"
-title: "Gesetz über die Universität Zürich"
+title: "Universitätsgesetz"
 lang: "de"
-version: "2007-08-01"
-source: "https://zh.odat.ch/cc/415.11-058.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/415.11-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22064"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gesetz über die Universität Zürich (Universitätsgesetz, UniG)[^1]
+Universitätsgesetz (UniG)[^1]
 
 (vom 15. März 1998)[^2]
 
@@ -76,7 +76,7 @@ Die Universität trifft Vorkehrungen zur Sicherung der Qualität von Forschung, 
 
 <sup>1</sup> Die Universität pflegt die Kommunikation mit der Öffentlichkeit und orientiert über ihre Tätigkeit sowie über ihre Anliegen und Bedürfnisse.
 
-<sup>2</sup> Die Universität kann zu Gunsten der Öffentlichkeit besondere wissenschaftliche und kulturelle Leistungen erbringen.
+<sup>2</sup> Die Universität kann zugunsten der Öffentlichkeit besondere wissenschaftliche und kulturelle Leistungen erbringen.
 
 # 2. Teil: Die Angehörigen der Universität
 
@@ -150,8 +150,8 @@ Das administrative und technische Personal setzt sich aus den Personen zusammen,
 
 <sup>2</sup> Die Anordnung von Zulassungsbeschränkungen setzt voraus, dass
 
-- 1. die Universität geeignete Massnahmen zur Vermeidung der Beschränkungen ergriffen hat;
-- 2. die finanziellen Mittel des Kantons eine Verbesserung der Aufnahmefähigkeit der Universität nicht zulassen;
+- 1. die Universität geeignete Massnahmen zur Vermeidung der Beschränkungen ergriffen hat,
+- 2. die finanziellen Mittel des Kantons eine Verbesserung der Aufnahmefähigkeit der Universität nicht zulassen,
 - 3. die Koordination mit anderen Hochschulträgern gewährleistet ist.
 
 <sup>3</sup> Die Zulassungsbeschränkungen sind für jedes Studienjahr neu anzuordnen.
@@ -240,8 +240,8 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 <sup>2</sup> Ihm obliegen:
 
-- 1. Beschluss über das Globalbudget sowie Bewilligung der weiteren Staatsleistungen;
-- 2. [^8] Genehmigung des Rechenschaftsberichts;
+- 1. Beschluss über das Globalbudget sowie Bewilligung der weiteren Staatsleistungen,
+- 2. [^8] Genehmigung des Rechenschaftsberichts,
 - 3. Genehmigung der Vereinbarungen über Hochschulbeiträge und weiterer Konkordate.
 
 ###### § 26 Regierungsrat
@@ -250,15 +250,15 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 <sup>2</sup> Er hat zuhanden des Kantonsrates folgende Aufgaben:
 
-- 1. Verabschiedung des Globalbudgets sowie Antragstellung zu den weiteren Staatsleistungen;
-- 2. [^8] Verabschiedung des Rechenschaftsberichts;
+- 1. Verabschiedung des Globalbudgets sowie Antragstellung zu den weiteren Staatsleistungen,
+- 2. [^8] Verabschiedung des Rechenschaftsberichts,
 - 3. Abschluss der Vereinbarungen über Hochschulbeiträge und weiterer Konkordate.
 
-<sup>3</sup> Er ist abschliessend zuständig für:
+<sup>3</sup> Er ist in eigener Kompetenz zuständig für:[^1]
 
-- 1. Erlass der Verordnung über die Zusammenarbeit im Gesundheitsbereich;
-- 2. Genehmigung der Personalverordnung und des Finanzreglements;
-- 3. Wahl des Universitätsrates;
+- 1. Erlass der Verordnung über die Zusammenarbeit im Gesundheitsbereich,
+- 2. Genehmigung der Personalverordnung und des Finanzreglements,
+- 3. Wahl des Universitätsrates,
 - 4. Anordnung von Zulassungsbeschränkungen.
 
 ###### § 27[^9]
@@ -288,33 +288,33 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 <sup>2</sup> Dem Universitätsrat obliegen zuhanden des Regierungsrates die folgenden Aufgaben:
 
-- 1. Antragstellung zum Globalbudget sowie zu den weiteren Staatsleistungen;
-- 2. Antragstellung auf Genehmigung der Personalverordnung und des Finanzreglements;
-- 3. Antragstellung betreffend Zulassungsbeschränkungen;
+- 1. Antragstellung zum Globalbudget sowie zu den weiteren Staatsleistungen,
+- 2. Antragstellung auf Genehmigung der Personalverordnung und des Finanzreglements,
+- 3. Antragstellung betreffend Zulassungsbeschränkungen,
 - 4. Verabschiedung des Rechenschaftsberichts.
 
 <sup>3</sup> Für die Antragstellung gilt das Organisationsrecht des Regierungsrates.
 
 <sup>4</sup> Der Universitätsrat übt die unmittelbare Aufsicht über die Universität aus.
 
-<sup>5</sup> Er ist abschliessend zuständig für:
+<sup>5</sup> Er ist in eigener Kompetenz zuständig für:[^1]
 
-- 1. Erlass der Universitätsordnung und weiterer Verordnungen im gesamtuniversitären Bereich;
-- 2. Genehmigung des Leitbilds der Universität;
-- 3. Verabschiedung des Entwicklungs- und Finanzplans;
-- 4. Verabschiedung der Evaluationsplanung der Universität;
-- 5. Erlass der Prüfungs-, Promotions- und Habilitationsordnungen der Fakultäten;
-- 6. Genehmigung der Institutsordnungen;
-- 7. Wahl und Entlassung der Rektorin oder des Rektors sowie der Prorektorinnen und Prorektoren;
-- 8. Genehmigung der Anstellung der Verwaltungsdirektorin oder des Verwaltungsdirektors;
-- 9. Ernennung, Beförderung und Entlassung der Professorinnen und Professoren sowie der Leiterin oder des Leiters der Evaluationsstelle;
-- 10. Schaffung, Umwandlung und Aufhebung von Fakultäten, Instituten und weiteren Organisationseinheiten der Universität;
-- 11. Genehmigung von Kompetenzzentren;
-- 12. Schaffung, Umwandlung und Aufhebung von Lehrstühlen;
-- 13. Wahl der Rekurskommission für die Universität;
+- 1. Erlass der Universitätsordnung und weiterer Verordnungen im gesamtuniversitären Bereich,
+- 2. Genehmigung des Leitbilds der Universität,
+- 3. Verabschiedung des Entwicklungs- und Finanzplans,
+- 4. Verabschiedung der Evaluationsplanung der Universität,
+- 5. Erlass der Prüfungs-, Promotions- und Habilitationsordnungen der Fakultäten,
+- 6. Genehmigung der Institutsordnungen,
+- 7. Wahl und Entlassung der Rektorin oder des Rektors sowie der Prorektorinnen und Prorektoren,
+- 8. Genehmigung der Anstellung der Verwaltungsdirektorin oder des Verwaltungsdirektors,
+- 9. Ernennung, Beförderung und Entlassung der Professorinnen und Professoren sowie der Leiterin oder des Leiters der Evaluationsstelle,
+- 10. Schaffung, Umwandlung und Aufhebung von Fakultäten, Instituten und weiteren Organisationseinheiten der Universität,
+- 11. Genehmigung von Kompetenzzentren,
+- 12. Schaffung, Umwandlung und Aufhebung von Lehrstühlen,
+- 13. Wahl der Rekurskommission für die Universität,
 - 14. Festlegung der Kontrakte.
 
-<sup>6</sup> Vorbehalten bleibt für die Medizinische Fakultät betreffend Ziffern 10, 12 und 14 die Regelung gemäss § 6.
+<sup>6</sup> Vorbehalten bleibt für die Medizinische Fakultät betreffend Ziff. 10, 12 und 14 die Regelung gemäss § 6.
 
 ## B. Senat, Universitätsleitung, Erweiterte Universitätsleitung
 
@@ -330,19 +330,19 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 <sup>1</sup> Die Universitätsleitung setzt sich zusammen aus:
 
-- 1. der Rektorin oder dem Rektor;
-- 2. den Prorektorinnen und Prorektoren;
+- 1. der Rektorin oder dem Rektor,
+- 2. den Prorektorinnen und Prorektoren,
 - 3. der Verwaltungsdirektorin oder dem Verwaltungsdirektor.
 
 <sup>2</sup> Die Universitätsleitung ist das operative Leitungsorgan der Universität für den gesamtuniversitären Bereich.
 
 <sup>3</sup> Sie hat insbesondere die folgenden Aufgaben:
 
-- 1. Koordination von Forschung, Lehre und Dienstleistungen;
-- 2. Beschlussfassung über die Organisation, soweit die Universitätsgesetzgebung keine anderen Zuständigkeiten vorsieht;
-- 3. Führung des Finanzhaushalts;
-- 4. Erlass der Institutsordnungen unter Vorbehalt der Genehmigung durch den Universitätsrat;
-- 5. Führung der Berufungsverhandlungen und Antragstellung auf Ernennung und Beförderung von Professorinnen und Professoren zuhanden des Universitätsrates;
+- 1. Koordination von Forschung, Lehre und Dienstleistungen,
+- 2. Beschlussfassung über die Organisation, soweit die Universitätsgesetzgebung keine anderen Zuständigkeiten vorsieht,
+- 3. Führung des Finanzhaushalts,
+- 4. Erlass der Institutsordnungen unter Vorbehalt der Genehmigung durch den Universitätsrat,
+- 5. Führung der Berufungsverhandlungen und Antragstellung auf Ernennung und Beförderung von Professorinnen und Professoren zuhanden des Universitätsrates,
 - 6. [^8] Erstellung des Rechenschaftsberichts zuhanden des Universitätsrates.
 
 <sup>4</sup> Sie ist für alle universitären Angelegenheiten zuständig, die keinem anderen Organ übertragen sind.
@@ -353,8 +353,8 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 <sup>1</sup> Die Erweiterte Universitätsleitung setzt sich zusammen aus:
 
-- 1. der Universitätsleitung;
-- 2. den Dekaninnen und Dekanen der Fakultäten;
+- 1. der Universitätsleitung,
+- 2. den Dekaninnen und Dekanen der Fakultäten,
 - 3. den Delegierten der Stände.
 
 <sup>2</sup> An den Sitzungen der Erweiterten Universitätsleitung nehmen die Delegierten des administrativen und technischen Personals sowie die Präsidentin oder der Präsident der Gleichstellungskommission mit beratender Stimme teil.
@@ -363,12 +363,12 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 <sup>4</sup> Sie hat insbesondere die folgenden Aufgaben:
 
-- 1. Verabschiedung des Leitbilds der Universität unter Vorbehalt der Genehmigung durch den Universitätsrat;
-- 2. Verabschiedung des Entwicklungs- und Finanzplans zuhanden des Universitätsrates;
-- 3. Verabschiedung der Prüfungs- und Promotionsordnungen der Fakultäten zuhanden des Universitätsrates;
-- 4. Erlass des Reglements für die Wahl der Delegierten der Stände in Organe der Universität;
-- 5. Genehmigung der Organisationsreglemente der Fakultäten;
-- 6. Erteilung der venia legendi sowie Verleihung von akademischen Titeln;
+- 1. Verabschiedung des Leitbilds der Universität unter Vorbehalt der Genehmigung durch den Universitätsrat,
+- 2. Verabschiedung des Entwicklungs- und Finanzplans zuhanden des Universitätsrates,
+- 3. Verabschiedung der Prüfungs- und Promotionsordnungen der Fakultäten zuhanden des Universitätsrates,
+- 4. Erlass des Reglements für die Wahl der Delegierten der Stände in Organe der Universität,
+- 5. Genehmigung der Organisationsreglemente der Fakultäten,
+- 6. Erteilung der venia legendi sowie Verleihung von akademischen Titeln,
 - 7. Wahl der ständigen Kommissionen der Universität.
 
 ## C. Fakultäts- und Institutsorgane
@@ -389,13 +389,13 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 <sup>4</sup> Sie hat insbesondere folgende Aufgaben:
 
-- 1. Antragstellung auf Erlass der Prüfungs- und Promotionsordnungen zuhanden der Erweiterten Universitätsleitung;
-- 2. Verabschiedung des Organisationsreglements[^13] der Fakultät unter Vorbehalt der Genehmigung durch die Erweiterte Universitätsleitung;
-- 3. Wahl der Dekanin oder des Dekans;
-- 4. Antragstellung auf Erteilung der venia legendi sowie Verleihung von akademischen Titeln zuhanden der Erweiterten Universitätsleitung;
+- 1. Antragstellung auf Erlass der Prüfungs- und Promotionsordnungen zuhanden der Erweiterten Universitätsleitung,
+- 2. Verabschiedung des Organisationsreglements[^13] der Fakultät unter Vorbehalt der Genehmigung durch die Erweiterte Universitätsleitung,
+- 3. Wahl der Dekanin oder des Dekans,
+- 4. Antragstellung auf Erteilung der venia legendi sowie Verleihung von akademischen Titeln zuhanden der Erweiterten Universitätsleitung,
 - 5. Verleihung des Doktortitels und anderer akademischer Grade.
 
-<sup>5</sup> Das Organisationsreglement[^13] regelt die Organisation der Fakultät und die Vertretung der Stände und des administrativen und technischen Personals.
+<sup>5</sup> Das Organisationsreglement4 regelt die Organisation der Fakultät und die Vertretung der Stände und des administrativen und technischen Personals.
 
 ###### § 34a[^14] Fakultätskommission
 
@@ -437,9 +437,9 @@ Die Universität erstellt einen Entwicklungs- und Finanzplan mit den Zielen und 
 
 ###### § 40 Drittmittel und Dienstleistungen
 
-<sup>1</sup> Die finanzielle Unterstützung der Universität durch Dritte sowie die Erbringung von Dienstleistungen zu Gunsten Dritter dürfen die Freiheit von Forschung und Lehre nicht beeinträchtigen.
+<sup>1</sup> Die finanzielle Unterstützung der Universität durch Dritte sowie die Erbringung von Dienstleistungen zugunsten Dritter dürfen die Freiheit von Forschung und Lehre nicht beeinträchtigen.
 
-<sup>2</sup> Das Finanzreglement regelt die Grundsätze für den Einsatz von Drittmitteln und für die Erbringung von Dienstleistungen zu Gunsten Dritter.
+<sup>2</sup> Das Finanzreglement regelt die Grundsätze für den Einsatz von Drittmitteln und für die Erbringung von Dienstleistungen zugunsten Dritter.
 
 <sup>3</sup> Dienstleistungen sind in der Regel mindestens kostendeckend in Rechnung zu stellen.
 
@@ -493,17 +493,17 @@ Die Universität führt eine Kostenrechnung.
 
 # 7. Teil: Rechtspflege und Titelschutz
 
-###### § 46[^15] Rechtspflege
+###### § 46 Rechtspflege
 
-<sup>1</sup> Entscheide des Universitätsrates sind nach Massgabe des Verwaltungsrechtspflegegesetzes[^16] weiterziehbar.
+<sup>1</sup> Anordnungen des Universitätsrates können gemäss Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^15] mit Beschwerde beim Verwaltungsgericht angefochten werden.[^1]
 
-<sup>2</sup> Entscheide der übrigen Organe der Universität unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^16] dem Rekurs an eine vom Universitätsrat gewählte Rekurskommission. Vorbehalten bleiben die Bestimmungen der eidgenössischen Medizinalgesetzgebung.
+<sup>2</sup> Anordnungen der übrigen Organe der Universität können mit Rekurs bei der Rekurskommission der Zürcher Hochschulen angefochten werden. Vorbehalten bleiben die Bestimmungen der eidgenössischen Medizinalgesetzgebung.[^1]
 
 <sup>3</sup> Der Universitätsrat regelt Zusammensetzung und Verfahren der Rekurskommission.
 
 <sup>4</sup> Angefochtene Verfügungen über das Ergebnis von Prüfungen und Promotionen werden auf Rechtsverletzungen und Verletzungen von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 
-<sup>5</sup> Die Entscheide der Rekurskommission sind nach Massgabe des Verwaltungsrechtspflegegesetzes[^16] an das Verwaltungsgericht weiterziehbar.
+<sup>5</sup> Die Entscheide der Rekurskommission sind nach Massgabe des Verwaltungsrechtspflegegesetzes[^15] an das Verwaltungsgericht weiterziehbar.
 
 ###### § 47 Titelschutz
 
@@ -529,15 +529,15 @@ Die von der Universität in der Stadt Zürich belegten Gebäude und Liegenschaft
 
 ###### § 51 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes werden die §§ 124 bis 164 des Unterrichtsgesetzes vom 23. Dezember 1859[^17] aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes werden die §§ 124 bis 164 des Unterrichtsgesetzes vom 23. Dezember 1859[^16] aufgehoben.
 
 ###### § 52 Änderung bisherigen Rechts
 
-Die nachfolgenden Gesetze werden wie folgt geändert: . . .[^18]
+Die nachfolgenden Gesetze werden wie folgt geändert: . . .[^17]
 
 ###### § 53
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^19].
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^18].
 
 # Übergangsbestimmung zur Änderung vom 2. April 2007
 
@@ -545,7 +545,7 @@ Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zei
 
 Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006 gelten die Vorschriften des Finanzhaushaltsgesetzes vom 2. September 1979 und die Ausführungserlasse des Regierungsrates zu diesem Gesetz.
 
-[^1]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
+[^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 54, 502.
 [^3]: Eingefügt durch Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
 [^4]: Aufgehoben durch G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. September 2003 (OS 58, 192).
@@ -559,8 +559,9 @@ Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. 
 [^12]: Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Januar 2006 (OS 60, 447).
 [^13]: LS 415.111.1.
 [^14]: Eingefügt durch G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Januar 2006 (OS 60, 447).
-[^15]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
-[^16]: LS 175.2.
-[^17]: LS 410.1.
-[^18]: Text siehe OS 54, 502.
-[^19]: In Kraft seit 1. Oktober 1998 (OS 54, 672).
+[^15]: LS 175.2.
+[^16]: LS 410.1.
+[^17]: Text siehe OS 54, 502.
+[^18]: In Kraft seit 1. Oktober 1998 (OS 54, 672).
+[^19]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
+[^20]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
