@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "132.2"
 title: "Staatsbeitragsgesetz"
 lang: "de"
-version: "2009-08-17"
-source: "https://www.lexfind.ch/tolv/127792/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/127795/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22798"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Privater für die Dauer von längstens acht Jahren.
 II. Bemessung
 § 5. 1 Gesuche werden nach dem im Zeitpunkt der Zusicherung Allgemeines
 geltenden Recht behandelt.
-1. 10. 09 - 66
+1. 7. 10 - 69
 
 1
 
@@ -132,7 +132,7 @@ gungen und Auflagen erfüllt sind und die Berechnungsgrundlagen vorliegen.
 a. die Bedingungen und Auflagen nicht, nicht mehr oder nicht vollständig erfüllt sind,
 b. nicht sämtliche Berechnungsgrundlagen vorliegen,
 
-1. 10. 09 - 66
+1. 7. 10 - 69
 
 3
 
@@ -195,10 +195,9 @@ Staatsbeitragsgesetz
 
 132.2
 
-§ 16.10 Entscheide über die Gewährung von Kostenanteilen sowie Rechtsmittel
-über den Widerruf und die Rückforderung von Staatsbeiträgen unterliegen der Beschwerde an das Verwaltungsgericht gemäss Verwaltungsrechtspflegegesetz3.
+§ 16.13
 § 17. 1 Mit Busse bis zu Fr. 20 000 wird bestraft,
-Strafbestima. wer zur Erlangung eines Staatsbeitrags über erhebliche Tatsachen mung
+Strafa. wer zur Erlangung eines Staatsbeitrags über erhebliche Tatsachen bestimmung
 unrichtige und unvollständige Angaben macht,
 b. wer eine Amtsstelle über erhebliche Tatsachen im Zusammenhang
 mit der Leistung eines Staatsbeitrags in Unkenntnis lässt.
@@ -220,25 +219,28 @@ VI. Schlussbestimmungen
 Bestimmungen dieses Gesetzes anwendbar.
 2 Der Regierungsrat beschliesst innert zwei Jahren, vom Inkrafttreten dieses Gesetzes an gerechnet, über die Beitragsberechtigung
 Privater gemäss § 4.
-
-1. 10. 09 - 66
-
-5
-
-132.2
-Inkrafttreten
-
-Staatsbeitragsgesetz
-
-§ 20. Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens6.
+§ 20. Dieses Gesetz untersteht der Volksabstimmung. Der Regie- Inkrafttreten
+rungsrat bestimmt den Zeitpunkt des Inkrafttretens6.
 
 1
 
 OS 51, 77.
 LS 131.1.
 3 LS 175.2.
-4 Text siehe OS 51, 81.
-5 Vgl. § 4 Abs. 3 der Staatsbeitragsverordnung vom 19. Dezember 1990 (LS
+2
+
+1. 7. 10 - 69
+
+5
+
+132.2
+
+4
+
+Staatsbeitragsgesetz
+
+Text siehe OS 51, 81.
+Vgl. § 4 Abs. 3 der Staatsbeitragsverordnung vom 19. Dezember 1990 (LS
 132.21).
 6 In Kraft seit 1. Januar 1991 (OS 51, 350).
 7 Eingefügt durch Verwaltungsreformrahmengesetz vom 1. Dezember 1996
@@ -251,6 +253,8 @@ Kraft seit 1. Juli 2001 (OS 56, 500).
 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 12 Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153).
 In Kraft seit 17. August 2009 (OS 64, 389).
-2
+13 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
+5
 
 6
