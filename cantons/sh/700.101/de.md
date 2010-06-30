@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "700.101"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/73875/de"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/73876/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14622"
 format: "pdf"
 ---
@@ -24,23 +24,19 @@ verordnet:
 A. Richtplanung
 § 1
 1
-Der Richtplanentwurf ist in allen Gemeinden während 60 Tagen I.
-öffentlich aufzulegen. Das Baudepartement macht die Planauflage
+Der Richtplanentwurf ist in allen Gemeinden während 60 Tagen I. Mitwirkung
+Bevölöffentlich aufzulegen. Das Baudepartement macht die Planauflage der
+kerung
 sowie die inhaltlichen Schwerpunkte des Entwurfs öffentlich bekannt.
 2
 Während der Auflagefrist kann sich jedermann beim Baudepartement zum Richtplanentwurf äussern.
 § 2
 1
-Das Baudepartement fasst die Ergebnisse der Anhörung gemäss II.
+Das Baudepartement fasst die Ergebnisse der Anhörung gemäss II. Bereinigung
 Art. 4 Abs. 2 BauG sowie die Einwendungen und Stellungnahmen
 der Bevölkerung in einem öffentlich zugänglichen Bericht zusammen.
 2
 Der Regierungsrat entscheidet über die eingegangenen Einwendungen und erlässt den bereinigten Richtplanentwurf.
-
-Mitwirkung
-der Bevölkerung
-
-Bereinigung
 
 Amtsblatt 1998, S. 1811.
 Schaffhauser Rechtsbuch 1997
@@ -61,13 +57,9 @@ Raumplanung ist das Planungs- und Naturschutzamt des Baudepartementes.
 B. Erschliessung
 1.
 
-I.
+I. Grundsatz
 
-Grundsatz
-
-II.
-
-Zeitliche
+II. Zeitliche
 Verzögerungen
 
 Grundsätze
@@ -106,9 +98,10 @@ Strassennetz der Groberschliessung; nicht unter diesen Begriff fallen die von de
 
 Schaffhauser Rechtsbuch 1997
 
+Verordnung zum Baugesetz (BauV)
+
 700.101
 
-Verordnung zum Baugesetz (BauV)
 2
 Jede Zufahrt ist mindestens als Notzufahrt auszugestalten, die
 den Notfalleinsatz öffentlicher Dienste jederzeit gewährleistet. Die
@@ -153,7 +146,7 @@ Anlagen ausserhalb der Bauzonen,
 d) bei gemeinschaftlichen Parkierungslösungen,
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 3
 
@@ -166,44 +159,38 @@ f) in Fussgängerzonen.
 
 Verkehrsberuhigung
 
-IV. Wasserversorgung
-1. Grundsatz
-
 § 7ter 4)
 1
 Zufahrten können in der Weise erstellt werden, dass Verkehrsführung und bauliche Gestaltung die Fahrzeuglenker zu zurückhaltender Fahrweise zwingen.
 2
 Das Strassenverkehrsrecht und die Anforderungen an die Notzufahrt bleiben vorbehalten.
+
+IV. Wasserversorgung
+1. Grundsatz
+
 § 8
 Die Voraussetzung der Versorgung mit Trink- und Löschwasser ist
 erfüllt, wenn das Grundstück an die Wasserversorgung der Gemeinde angeschlossen werden kann und die Zuleitung des Wassers mit 4 bar Druck sichergestellt ist.
 
-Andere
+2. Andere
 Trinkwasserversorgung
 
 § 9
 Die Baubewilligungsbehörde kann eine von § 8 abweichende
-Trinkwasserversorgung gestatten, wenn die Bauherrschaft mit einem auf ihre Kosten erstellten Gutachten des Kantonalen Laboratoriums nachweist, dass das in Aussicht genommene ausreichend
+Trinkwasserversorgung gestatten, wenn die Bauherrschaft mit einem auf ihre Kosten erstellten Gutachten des Interkantonalen Labors 6) nachweist, dass das in Aussicht genommene ausreichend
 vorhandene Trinkwasser hygienisch einwandfrei ist.
 
-3.
-
-Anderer
+3. Anderer
 Brandschutz
+
+V. Energieversorgung
+
+4
 
 § 10
 Die Baubewilligungsbehörde kann einen von § 8 abweichenden
 Brandschutz gestatten, wenn die Bauherrschaft nachweist, dass die
 vorgesehenen Löschvorrichtungen den Anforderungen der Verordnung über den Brandschutz (Brandschutzverordnung) entsprechen.
-
-V.
-
-Energieversorgung
-
-2.
-
-4
-
 § 11
 1
 Die Voraussetzung der Versorgung mit Energie ist erfüllt, wenn
@@ -216,9 +203,9 @@ Energieverbrauch genügt.
 
 Schaffhauser Rechtsbuch 1997
 
-700.101
-
 Verordnung zum Baugesetz (BauV)
+
+700.101
 
 § 12
 Die Voraussetzung der einwandfreien Abwasserbeseitigung ist er- VI. Abwasserbeseitigung
@@ -226,12 +213,9 @@ füllt, wenn das Grundstück über eine bestehende Kanalisation der
 1. Grundsatz
 Gemeinde an die Abwasserreinigungsanlage angeschlossen werden kann.
 § 13
-Bei Bauten und Anlagen ausserhalb des Bereichs öffentlicher Ka- 2.
-nalisation ordnet das Baudepartement nach Anhörung des Kantonalen Laboratoriums in der Baubewilligung die dem Stand der
+Bei Bauten und Anlagen ausserhalb des Bereichs öffentlicher Ka- 2. Sonderfälle
+nalisation ordnet das Baudepartement nach Anhörung des Interkantonalen Labors 6) in der Baubewilligung die dem Stand der
 Technik entsprechenden Massnahmen zur Beseitigung des Abwassers an.
-
-Sonderfälle
-
 § 14
 Die Voraussetzung der einwandfreien Abfallbeseitigung ist erfüllt, VII. Abfallbeseitigung
 wenn das Grundstück an den Abfallsammeldienst der Gemeinde
@@ -247,10 +231,9 @@ Aufgaben der Gemeinden
 
 § 15
 1
-Die Richtpläne der Gemeinden (Art. 28 BauG) legen die Er- I.
-schliessung der Baugebiete gemäss Zonenplan durch Strassen
+Die Richtpläne der Gemeinden (Art. 28 BauG) legen die Er- I. Erschliesschliessung der Baugebiete gemäss Zonenplan durch Strassen sungsplanung
 sowie Wasser-, Abwasser- und Energieleitungen fest.
-1.
+1. Richtpläne
 2
 Im Richtplan ist aufzuzeigen, welche Gebiete in welchem Zeitpunkt erschlossen werden sollen. Dabei sind namentlich die bauliche Entwicklung und ihre Auswirkungen auf die Gemeinde, die
 Möglichkeit der Erschliessung durch öffentliche Verkehrsmittel, die
@@ -263,25 +246,18 @@ bringen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
-
-Erschliessungsplanung
-Richtpläne
+1/2011
 
 5
 
 700.101
 
-2.
-
-Übersicht
+2. Übersicht
 über den
 Stand der
 Erschliessung
 
-II.
-
-Erschliessung ausserhalb der
+II. Erschliessung ausserhalb der
 Bauzonen
 
 Verordnung zum Baugesetz (BauV)
@@ -333,32 +309,28 @@ welche die vorzeitige Erschliessung finanziert haben.
 
 Schaffhauser Rechtsbuch 1997
 
-700.101
-
 Verordnung zum Baugesetz (BauV)
+
+700.101
 
 C. Schutz der Gesundheit
 § 19
-Räume, die in den Erdboden hinabreichen, dürfen nicht als Wohn- I.
-und Schlafräume genutzt werden, wenn nicht wenigstens eine Seite
+Räume, die in den Erdboden hinabreichen, dürfen nicht als Wohn- I. Räume im
+und Schlafräume genutzt werden, wenn nicht wenigstens eine Seite Erdboden
 vollständig frei liegt.
 § 20
-Zum Aufenthalt von Menschen bestimmte Räume müssen den An- II.
-forderungen des Gesundheitsschutzes entsprechen, namentlich in
+Zum Aufenthalt von Menschen bestimmte Räume müssen den An- II. Wohn- und
+forderungen des Gesundheitsschutzes entsprechen, namentlich in Arbeitsräume
 Bezug auf Raum-, Wohnungs- und Fenstergrössen, Besonnung,
 Belichtung, Belüftung, Trockenheit, Wärmedämmung und Schallschutz.
-
-Räume im
-Erdboden
-
-Wohn- und
-Arbeitsräume
 
 D. Übertragung von Bewilligungskompetenzen
 § 21
 1
-Der Gemeinderat ist zuständig für die Bewilligung von Rebhütten I.
-und anderen Kleinbauten ausserhalb der Bauzonen und ausserhalb
+Der Gemeinderat ist zuständig für die Bewilligung von Rebhütten I. Rebhütten
+andere
+und anderen Kleinbauten ausserhalb der Bauzonen und ausserhalb und
+Kleinbauten
 des Waldes wie erdverlegte Leitungen, Kleinantennenanlagen und
 dergleichen.
 2
@@ -371,24 +343,17 @@ Der Gemeinderat hat die Baubewilligung mit entsprechenden Bedingungen und Auflag
 Zweck dienen, ohne Entschädigungsanspruch zu entfernen sind.
 § 22 5)
 1
-Das Planungs- und Naturschutzamt ist zuständig für die Erteilung II.
-von Ausnahmebewilligungen sowie von Bewilligungen gemäss Art.
+Das Planungs- und Naturschutzamt ist zuständig für die Erteilung II. Bauvorhaben
+Art.
+von Ausnahmebewilligungen sowie von Bewilligungen gemäss Art. gemäss
+57 BauG
 57 Abs. 1 BauG.
-1.
+1. Umfang der
+Übertragung
 
 Schaffhauser Rechtsbuch 1997
 
 1/2009
-
-Rebhütten
-und andere
-Kleinbaute
-n
-
-Bauvorhaben gemäss Art.
-57 BauG
-Umfang der
-Übertragung
 
 7
 
@@ -400,17 +365,11 @@ Das Planungs- und Naturschutzamt bzw. die nach Art. 66 Abs. 1
 BauG zuständige Behörde entscheidet, ob ein Bauvorhaben der
 Umweltverträglichkeitsprüfung unterliegt.
 
-2.
+2. Gesuch
 
-Gesuch
+3. Antrag
 
-3.
-
-Antrag
-
-4.
-
-Veröffentlichung des
+4. Veröffentlichung des
 Beschlusses
 
 8
@@ -444,11 +403,12 @@ Beschlüsse des Regierungsrates über die Erweiterung der Baubewilligungskompete
 
 Schaffhauser Rechtsbuch 1997
 
+Verordnung zum Baugesetz (BauV)
+
 700.101
 
-Verordnung zum Baugesetz (BauV)
 § 26
-Der Gemeinderat erstattet dem Baudepartement jährlich Bericht 5.
+Der Gemeinderat erstattet dem Baudepartement jährlich Bericht 5. Aufsicht
 über die von ihm erteilten Bewilligungen für Bauvorhaben gemäss
 Art. 57 Abs. 1 lit. c - f BauG.
 2
@@ -462,21 +422,17 @@ Bewilligungskompetenz.
 1
 
 § 27
-Die übertragene Bewilligungskompetenz kann unter Einhaltung ei- 6.
-ner einjährigen Anzeigefrist frühestens nach Ablauf von fünf Jahren
-an das Baudepartement zurückgegeben werden.
-
-Aufsicht
-
-Rückgabe
-der Bewilligungskompetenz
+Die übertragene Bewilligungskompetenz kann unter Einhaltung ei- 6. Rückgabe der
+ner einjährigen Anzeigefrist frühestens nach Ablauf von fünf Jahren Bewilligungskoman das Baudepartement zurückgegeben werden.
+petenz
 
 E. Schlussbestimmungen
 § 28
 1
-I.
+I. Aufhebung
 Die folgenden Erlasse werden aufgehoben:
-a) die Verordnung betreffend die Erschliessung von Grundstücken
+bisherigen
+a) die Verordnung betreffend die Erschliessung von Grundstücken Rechts
 für die Überbauung (Erschliessungsverordnung) vom 6. April
 1971;
 b) die Verordnung zum Bundesgesetz über die Raumplanung vom
@@ -490,7 +446,7 @@ e) der Beschluss des Regierungsrates über die Zuständigkeit für
 die Bewilligung von Bauvorhaben gemäss Art. 61 Abs. 1 des
 Baugesetzes vom 15. November 1983.
 § 29
-II.
+II. Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 2
 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
@@ -498,14 +454,7 @@ Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlun
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
-
-Aufhebung
-bisherigen
-Rechts
-
-Inkrafttrete
-n
+1/2011
 
 9
 
@@ -521,6 +470,8 @@ März 2008 (Amtsblatt 2008, S. 245).
 März 2008 (Amtsblatt 2008, S. 245).
 5) Fassung gemäss RRB vom 2. September 2008, in Kraft getreten am
 1. Oktober 2008 (Amtsblatt 2008, S. 1249).
+6) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
+2010 (Amtsblatt 2010, S. 726).
 
 10
 
