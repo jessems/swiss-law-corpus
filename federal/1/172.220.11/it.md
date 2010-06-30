@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordinanza quadro del 20 dicembre 2000 relativa alla legge sul personale federale (Ordinanza quadro LPers)"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20100101-it-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20100701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ relativa alla legge sul personale federale
 172.220.11
 
 (Ordinanza quadro LPers)
-del 20 dicembre 2000 (Stato 1° gennaio 2010)
+del 20 dicembre 2000 (Stato 1° luglio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 32e capoverso 3 e 37 della legge del 24 marzo 20001 sul personale
@@ -52,15 +52,15 @@ RU 2001 912
 RS 172.220.1
 2
 Nuovo testo giusta il n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico
-della cassa di previdenza della Confederazione (RS 172.220.141).
+della cassa di previdenza della Confederazione (RU 2007 2235).
 3
 Data dell’entrata in vigore per le FFS: 1° gen. 2001 (art. 1 cpv. 1 dell’O del 20 dic. 2000 –
 RU 2001 917), l’Amministrazione federale, le unità amministrative decentralizzate,
 le commissioni federali di ricorso e d’arbitraggio, il Tribunale federale, i Servizi del
 Parlamento e la Posta: 1° gen. 2002 (art. 1 cpv. 1 dell’O del 3 lug. 2001 – RU 2001 2197
-e del 21 nov. 2001 – RS 172.220.116).
+e del 21 nov. 2001 – RU 2001 3292).
 4
-Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4289).
 
 1
@@ -122,15 +122,15 @@ sione della Cassa.
 
 2
 
-Introdotto dal n. 2 dell’all. all’O del 14 set. 2005 sull’IUFFP (RS 412.106.1). Nuovo testo
+Introdotto dal n. 2 dell’all. all’O del 14 set. 2005 sull’IUFFP (RU 2005 4607). Nuovo testo
 giusta il n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della cassa di
-previdenza della Confederazione (RS 172.220.141).
+previdenza della Confederazione (RU 2007 2235).
 Introdotto dal n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
-cassa di previdenza della Confederazione (RS 172.220.141).
+cassa di previdenza della Confederazione (RU 2007 2235).
 Introdotto dal n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
-cassa di previdenza della Confederazione (RS 172.220.141).
+cassa di previdenza della Confederazione (RU 2007 2235).
 Introdotto dal n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
-cassa di previdenza della Confederazione (RS 172.220.141). Nuovo testo giusta il n. I
+cassa di previdenza della Confederazione (RU 2007 2235). Nuovo testo giusta il n. I
 dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4289).
 Introdotto dal n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4289).
 
@@ -207,7 +207,6 @@ campo del personale.
 3 Il Dipartimento federale delle finanze (DFF) può domandare altri dati significativi di
 
 politica del personale.
-4 Fanno rapporto:
 
 10
 
@@ -218,6 +217,8 @@ Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2
 172.220.11
 
 Personale federale
+
+4 Fanno rapporto:
 
 a.
 
@@ -268,30 +269,50 @@ in materia sociale e di diritto del lavoro per il personale sottoposto al CO. Ne
 esclusi i quadri superiori. Il Consiglio dei PF disciplina gli standard minimi nelle sue
 disposizioni di esecuzione conformemente all’articolo 2 capoversi 2 e 3. Il rendiconto
 è disciplinato nell’articolo 4.
-3bis La Posta e le FFS possono assumere secondo l’articolo 6 capoversi 5 e 6 LPers
-quadri fino al secondo livello gerarchico o persone chiamate a soddisfare requisiti
-speciali. La Posta e le FFS stabiliscono in un regolamento le condizioni di assunzione
-di tali impiegati tenendo conto della situazione sul mercato del lavoro e nell’Amministrazione federale. Le associazioni del personale devono essere consultate prima
-di emanare il regolamento.13
-4 Il rendiconto concernente i quadri superiori impiegati dalla Confederazione e dalle
-sue imprese secondo il CO è trasmesso per il tramite del DFF/DATEC al Consiglio
-federale all’attenzione della Delegazione delle finanze delle Camere federali.
+3bis La Posta e le FFS possono sottoporre in particolare il personale seguente al Codice
+delle obbligazioni:
+
 11
 12
-13
 
 4
 
+a.
+
+i quadri superiori;
+
+b.
+
+i quadri di livello alto;
+
+c.
+
+i quadri di livello medio, per quanto giustificato dall’incidenza sul risultato
+finanziario, dalla responsabilità gestionale e dalla responsabilità specialistica;
+
 Nuovo testo giusta il n. 2 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del
-personale del Tribunale penale federale, in vigore dal 1° nov. 2003 (RS 172.220.117).
+personale del Tribunale penale federale, in vigore dal 1° nov. 2003 (RU 2003 3669).
 RS 220
-Introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 240).
 
 Ordinanza quadro
 
-Art. 6
+d.
 
 172.220.11
+
+le persone che devono soddisfare requisiti speciali, segnatamente nel campo
+dell’informatica e in settori chiave.13
+
+3ter La Posta e le FFS disciplinano le condizioni di assunzione di tale personale
+
+tenendo conto del mercato del lavoro. Coinvolgono le associazioni del personale che
+rappresentano gli impiegati di cui al capoverso 3bis lettere b, c e d nell’elaborazione
+delle condizioni di assunzione di tali categorie di personale.14
+4 Il rendiconto concernente i quadri superiori impiegati dalla Confederazione e dalle
+sue imprese secondo il CO è trasmesso per il tramite del DFF/DATEC al Consiglio
+federale all’attenzione della Delegazione delle finanze delle Camere federali.
+
+Art. 6
 
 Rapporti di lavoro di durata determinata
 (art. 9 cpv. 2 LPers)
@@ -335,13 +356,33 @@ Art. 8
 Tempo di lavoro e vacanze
 (art. 17 LPers)
 
-1 Il tempo di lavoro massimo è retto dalla legge dell’8 ottobre 197114 sulla durata del
+1 Il tempo di lavoro massimo è retto dalla legge dell’8 ottobre 197115 sulla durata del
 
-lavoro e dagli articoli 9 e seguenti della legge del 13 marzo 196415 sul lavoro nonché
-dagli articoli 22 e seguenti della relativa ordinanza 1 del 10 maggio 200016.
-2 La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del CO17.
+lavoro e dagli articoli 9 e seguenti della legge del 13 marzo 196416 sul lavoro nonché
+dagli articoli 22 e seguenti della relativa ordinanza 1 del 10 maggio 200017.
 
-Art. 918
+13
+14
+15
+16
+17
+
+Introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 240). Nuovo testo giusta il n. I dell’O
+del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2209).
+Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2209).
+RS 822.21
+RS 822.11
+RS 822.111
+
+5
+
+172.220.11
+
+Personale federale
+
+2 La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del CO18.
+
+Art. 919
 
 Congedo di maternità
 (art. 17 cpv. 2 LPers)
@@ -349,13 +390,6 @@ Congedo di maternità
 1 Alla nascita del figlio, l’impiegata beneficia di un congedo pagato o parzialmente
 
 pagato di:
-
-14
-15
-16
-17
-18
-
 a.
 
 almeno 98 giorni se il giorno del parto non ha ancora terminato il suo primo
@@ -365,29 +399,16 @@ b.
 
 almeno quattro mesi se ha al suo attivo più di un anno di servizio.
 
-RS 822.21
-RS 822.11
-RS 822.111
-RS 220
-Nuovo testo giusta il n. I 1 dell’O del 10 giu. 2005 concernente l’introduzione
-dell’indennità di maternità nella legislazione sul personale federale (RU 2005 2479).
+2 Sono fatte salve le disposizioni della legge federale del 25 settembre 195220 sulle
 
-5
-
-172.220.11
-
-Personale federale
-
-2 Sono fatte salve le disposizioni della legge federale del 25 settembre 195219 sulle
 indennità di perdita di guadagno o delle leggi cantonali.
-
-Art. 1020
+Art. 1021
 
 Assegni familiari e prestazioni integrative
 
 1 Il datore di lavoro versa all’impiegato l’assegno familiare previsto dalla legge del
 
-24 marzo 200621 sugli assegni familiari (LAFam).
+24 marzo 200622 sugli assegni familiari (LAFam).
 2 Se l’assegno familiare è inferiore agli importi di cui al capoverso 3, il datore di
 
 lavoro versa all’impiegato prestazioni integrative conformemente alle disposizioni
@@ -419,13 +440,18 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
+18
 19
 20
 21
+22
 
 6
 
+RS 220
+Nuovo testo giusta il n. I 1 dell’O del 10 giu. 2005 concernente l’introduzione
+dell’indennità di maternità nella legislazione sul personale federale (RU 2005 2479).
 RS 834.1
 Nuovo testo giusta il n. 1 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore
-dal 1° gen. 2009 (RS 836.21).
+dal 1° gen. 2009 (RU 2008 145).
 RS 836.2

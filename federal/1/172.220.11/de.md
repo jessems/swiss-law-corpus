@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20100101-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ zum Bundespersonalgesetz
 172.220.11
 
 (Rahmenverordnung BPG)
-vom 20. Dezember 2000 (Stand am 1. Januar 2010)
+vom 20. Dezember 2000 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 32e Absatz 3 und 37 des Bundespersonalgesetzes vom
@@ -54,13 +54,13 @@ AS 2001 912
 SR 172.220.1
 2
 Fassung gemäss Anhang Ziff. 3 der V vom 2. Mai 2007 über das paritätische Organ des
-Vorsorgewerks Bund (SR 172.220.141).
+Vorsorgewerks Bund (AS 2007 2235).
 3
 Datum des Inkrafttretens für die SBB: 1. Jan. 2001 (Art. 1 Abs. 1 der V vom
 20. Dez. 2000 – AS 2001 917), für die Bundesverwaltung, die dezentralisierten
 Verwaltungseinheiten, die eidgenössischen Rekurs- und Schiedskommissionen,
 das Bundesgericht und die Parlamentsdienste sowie die Post: 1. Jan. 2002 (Art. 1 Abs. 1
-der V vom 3. Juli 2001 – AS 2001 2197 – und vom 21. Nov. 2001 – SR 172.220.116).
+der V vom 3. Juli 2001 – AS 2001 2197 – und vom 21. Nov. 2001 – AS 2001 3292).
 4
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft sei 1. Jan. 2010
 (AS 2009 4289).
@@ -75,7 +75,7 @@ Bundespersonal
 
 ETH-Rat regelt die Zusammensetzung und das Wahlverfahren sowie die
 Organisation des paritätischen Organs für das Vorsorgewerk des ETH-Bereichs. Bei
-gemeinschaftlichen Vorsorgewerken legen die Arbeitgeber ihre Regelungen gemeinsam fest. 5
+gemeinschaftlichen Vorsorgewerken legen die Arbeitgeber ihre Regelungen gemeinsam fest.5
 
 5 Zu Mitgliedern des paritätischen Organs dürfen nur fachkundige und zur Wahr-
 
@@ -121,14 +121,14 @@ Kassenkommission festgelegt.
 2
 
 Eingefügt durch Anhang Ziff. 2 der EHB-Verordnung vom 14. Sept. 2005
-(SR 412.106.1). Fassung gemäss Anhang Ziff. 3 der V vom 2. Mai 2007 über das
-paritätische Organ des Vorsorgewerks Bund (SR 172.220.141).
+(AS 2005 4607). Fassung gemäss Anhang Ziff. 3 der V vom 2. Mai 2007 über das
+paritätische Organ des Vorsorgewerks Bund (AS 2007 2235).
 Eingefügt durch Anhang Ziff. 3 der V vom 2. Mai 2007 über das paritätische Organ des
-Vorsorgewerks Bund (SR 172.220.141).
+Vorsorgewerks Bund (AS 2007 2235).
 Eingefügt durch Anhang Ziff. 3 der V vom 2. Mai 2007 über das paritätische Organ des
-Vorsorgewerks Bund (SR 172.220.141).
+Vorsorgewerks Bund (AS 2007 2235).
 Eingefügt durch Anhang Ziff. 3 der V vom 2. Mai 2007 über das paritätische Organ des
-Vorsorgewerks Bund (SR 172.220.141). Fassung gemäss Ziff. I der V vom
+Vorsorgewerks Bund (AS 2007 2235). Fassung gemäss Ziff. I der V vom
 19. Aug. 2009, in Kraft sei 1. Jan. 2010 (AS 2009 4289).
 Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft sei 1. Jan. 2010
 (AS 2009 4289).
@@ -227,8 +227,7 @@ der ETH-Rat dem Eidgenössischen Departement des Innern (EDI);
 
 c.
 
-die Einheiten der zentralen und der dezentralen Bundesverwaltung dem
-Departement, dem sie zugeordnet sind, beziehungsweise der Bundeskanzlei;
+die Einheiten der zentralen und der dezentralen Bundesverwaltung dem Departement, dem sie zugeordnet sind, beziehungsweise der Bundeskanzlei;
 
 d.
 
@@ -262,26 +261,42 @@ das dem Obligationenrecht unterstehende Personal mit den Personalverbänden.
 Ausgenommen ist das oberste Kader. Der ETH-Rat regelt diese Mindeststandards in
 seinen Ausführungsbestimmungen nach Artikel 2 Absätze 2 und 3. Das Reporting
 richtet sich nach Artikel 4.
-3bis Post und SBB können Kaderangehörige bis zur zweiten Hierarchieebene oder
-Personen, an die spezielle Anforderungen gestellt werden, nach Artikel 6 Absätze 5
-und 6 BPG anstellen. Sie regeln die Anstellungsbedingungen dieser Angestellten
-unter Berücksichtigung der Verhältnisse auf dem Arbeitsmarkt und in der Bundesverwaltung in einem Reglement. Die Personalverbände sind vor Erlass des Reglements anzuhören.13
+3bis Post und SBB können insbesondere das folgende Personal dem Obligationenrecht unterstellen:
+
+a.
 
 11
 12
-13
 
 4
 
+oberstes Kader;
+
 Fassung gemäss Anhang Ziff. 2 der V vom 26. Sept. 2003 über die Arbeitsverhältnisse
-des Personals, in Kraft seit 1. Nov. 2003 (SR 172.220.117).
+des Personals, in Kraft seit 1. Nov. 2003 (AS 2003 3669).
 SR 220
-Eingefügt durch Ziff. I der V vom 18. Dez. 2002 (AS 2003 240).
 
 Rahmenverordnung
 
 172.220.11
 
+b.
+
+oberes Kader;
+
+c.
+
+mittleres Kader, soweit dies vom Einfluss auf den finanziellen Erfolg sowie
+von der Führungs- und Fachverantwortung her gerechtfertigt ist;
+
+d.
+
+Personen, an die spezielle Anforderungen gestellt werden, namentlich in der
+Informatik und in Schlüsselbereichen.13
+
+3ter Sie regeln die Anstellungsbedingungen dieses Personals unter Berücksichtigung
+
+des Arbeitsmarktes. Sie beteiligen die Personalverbände, die Angestellte nach Absatz 3bis Buchstabe b, c oder d vertreten, an der Erarbeitung der Anstellungsbedingungen dieser Personalkategorien.14
 4 Das Reporting über das nach dem Obligationenrecht angestellte oberste Kader des
 
 Bundes und seiner Unternehmungen wird dem Bundesrat zuhanden der Finanzdelegation der eidgenössischen Räte über das EFD/UVEK zugestellt.
@@ -317,6 +332,9 @@ Berufslehre beträgt mindestens 38 000 Franken brutto im Jahr.
 
 2 Die Arbeitgeber können diesen Betrag wie folgt kürzen:
 
+13
+14
+
 a.
 
 um höchstens 20 Prozent für die unter 18-jährigen Angestellten;
@@ -325,7 +343,17 @@ b.
 
 um höchstens 50 Prozent für die Angestellten während ihrer im Bundesdienst absolvierten Ausbildung.
 
+Eingefügt durch Ziff. I der V vom 18. Dez. 2002 (AS 2003 240). Fassung gemäss Ziff. I
+der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2209).
+Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2209).
+
+5
+
+172.220.11
 Art. 8
+
+Bundespersonal
 
 Arbeitszeit und Ferien
 (Art. 17 BPG)
@@ -333,29 +361,13 @@ Arbeitszeit und Ferien
 1 Die
 
 Höchstarbeitszeit richtet sich nach dem Arbeitszeitgesetz vom 8. Oktober
-197114 beziehungsweise nach den Artikeln 9 ff. des Arbeitsgesetzes vom 13. März
-196415 und den Artikeln 22 ff. der Verordnung 1 vom 10. Mai 200016 zum Arbeitsgesetz.
+197115 beziehungsweise nach den Artikeln 9 ff. des Arbeitsgesetzes vom 13. März
+196416 und den Artikeln 22 ff. der Verordnung 1 vom 10. Mai 200017 zum Arbeitsgesetz.
 
 2 Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obliga-
 
-tionenrechts17.
-
-14
-15
-16
-17
-
-SR 822.21
-SR 822.11
-SR 822.111
-SR 220
-
-5
-
-172.220.11
-Art. 918
-
-Bundespersonal
+tionenrechts18.
+Art. 919
 
 Mutterschaftsurlaub
 (Art. 17 Abs. 2 BPG)
@@ -374,15 +386,15 @@ mindestens 4 Monaten bei mehr als einem Dienstjahr.
 
 2 Vorbehalten bleiben die Bestimmungen des Erwerbsersatzgesetzes vom 25. Sep-
 
-tember 195219 oder kantonaler Gesetze.
-Art. 1020
+tember 195220 oder kantonaler Gesetze.
+Art. 1021
 
 Familienzulagen und ergänzende Leistungen
 
 1 Der
 
 Arbeitgeber richtet der angestellten Person die Familienzulage nach dem
-Familienzulagengesetz vom 24. März 200621 (FamZG) aus.
+Familienzulagengesetz vom 24. März 200622 (FamZG) aus.
 
 2 Ist die Familienzulage tiefer als der massgebende Betrag nach Absatz 3, so richtet
 
@@ -393,7 +405,33 @@ sinngemäss anwendbar.
 mindestens:
 a.
 
+15
+16
+17
+18
+19
+20
+21
+22
+
+6
+
 3800 Franken für das erste zulagenberechtigte Kind;
+
+SR 822.21
+SR 822.11
+SR 822.111
+SR 220
+Fassung gemäss Ziff. I 1 der V vom 10. Juni 2005 über die Einführung der
+Mutterschaftsentschädigung im Bundespersonalrecht (AS 2005 2479).
+SR 834.1
+Fassung gemäss Anhang Ziff. 1 der Familienzulagenverordnung vom 31. Okt. 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 145).
+SR 836.2
+
+Rahmenverordnung
+
+172.220.11
 
 b.
 
@@ -414,16 +452,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-18
-19
-20
-21
+7
 
-6
+172.220.11
 
-Fassung gemäss Ziff. I 1 der V vom 10. Juni 2005 über die Einführung der
-Mutterschaftsentschädigung im Bundespersonalrecht (AS 2005 2479).
-SR 834.1
-Fassung gemäss Anhang Ziff. 1 der Familienzulagenverordnung vom 31. Okt. 2007,
-in Kraft seit 1. Jan. 2009 (SR 836.21).
-SR 836.2
+8
+
+Bundespersonal
