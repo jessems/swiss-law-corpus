@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Ordonnance du 29 octobre 2003 concernant le sport militaire"
 short: "OAHST"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20070101-fr-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20100701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la troupe
 512.38
 
 (OAHST)
-du 29 octobre 2003 (Etat le 5 décembre 2006)
+du 29 octobre 2003 (Etat le 1er juillet 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 62, al. 3, et 150, al. 1, de la loi du 3 février 1995 sur l’armée1,
@@ -101,18 +101,30 @@ l’armée.
 2 Le concours de tir de l’armée a lieu dans le cadre de la Fête fédérale de tir.
 3 Le Groupement Défense désigne les commandants.
 
-Art. 5
+Art. 52
 
-Participants
+Participation
 
-1 Peuvent participer aux concours, les militaires, les anciens militaires et les mem-
+1 Peuvent participer aux concours: les militaires, les anciens militaires et les mem-
 
-bres du Corps des gardes-frontière. Lors de la publication, des contingents peuvent
-être attribués à chaque groupe de participants.
-2 La participation n’est pas soldée et n’est pas prise en compte comme service obli-
+bres du Corps des gardes-frontière.
+2 Lors de la publication, des contingents peuvent être attribués à chaque groupe de
 
-gatoire. Fait exception la participation de militaires à un concours pendant un service
-d’instruction.
+participants.
+Art. 5a3
+
+Solde et imputation aux services d’instruction obligatoires
+
+Seront soldés et imputés aux services d’instruction obligatoire:
+a.
+
+la participation aux championnats d’armée;
+
+b.
+
+la participation de militaires en service d’instruction à un concours militaire
+de tir.
+
 Art. 6
 
 Frais d’organisation
@@ -134,6 +146,20 @@ CISM.
 3 Le Groupement Défense désigne le chef de délégation et nomme les délégués suis-
 
 ses ainsi que les représentants dans les différents comités et commissions.
+2
+3
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du 4 juin 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2667).
+Introduit par le ch. I de l'O du 4 juin 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2667).
+
+Activité hors du service de la troupe
+
+512.38
+
 4 La
 
 participation aux activités du CISM est soldée et imputée comme service
@@ -144,10 +170,6 @@ Organisation de concours du CISM en Suisse
 
 L’organisation de concours du CISM en Suisse doit se faire conformément aux dispositions de ce dernier relatives aux concours.
 
-2
-
-Activité hors du service de la troupe
-
 Section 3
 
 Concours internationaux de l’armée
@@ -155,8 +177,6 @@ Concours internationaux de l’armée
 Art. 9
 
 Grandes manifestations internationales de sport militaire
-
-512.38
 
 Sont reconnues comme grandes manifestations internationales de sport militaire:
 a.
@@ -210,15 +230,15 @@ Participation à des concours d’armées étrangères
 1 Le Groupement Défense décide, dans le cadre des crédits autorisés, de la partici-
 
 pation de délégations de l’armée à des concours d’armées étrangères.
-2 La participation autorisée à des concours d’armées étrangères est soldée mais n’est
-
-pas imputée sur la durée totale des jours de service à accomplir.
-
 3
 
 512.38
 
 Instruction
+
+2 La participation autorisée à des concours d’armées étrangères est soldée mais n’est
+
+pas imputée sur la durée totale des jours de service à accomplir.
 
 Section 4
 
@@ -281,16 +301,15 @@ adéquate.
 2 Lorsque des places sont disponibles, d’anciens militaires peuvent également être
 
 admis en participant aux frais.
-3 La participation est soldée; elle n’est toutefois imputée sur la durée totale des jours
-
-de service à accomplir que pour les participants qui sont actifs comme maître de
-classe ou qui exercent des fonctions de cadre dans l’état-major du cours.
 4
 
 Activité hors du service de la troupe
 
 512.38
 
+3 La participation est soldée; elle n’est toutefois imputée sur la durée totale des jours
+de service à accomplir que pour les participants qui sont actifs comme maître de
+classe ou qui exercent des fonctions de cadre dans l’état-major du cours.
 4 La participation à un cours alpin d’été et à un cours alpin d’hiver est autorisée,
 
 avec toutefois un maximum de deux cours facultatifs, au sens des art. 15 et 17, par
@@ -380,7 +399,7 @@ Art. 26
 Assurance militaire
 
 Quiconque en tant que militaire ou ancien militaire participe ou prend part aux activités hors du service au sens de la présente ordonnance est assuré dans les limites de
-la loi fédérale du 19 juin 1992 sur l’assurance militaire2.
+la loi fédérale du 19 juin 1992 sur l’assurance militaire4.
 Art. 27
 
 Assurance-accidents
@@ -394,7 +413,7 @@ Chapitre 3
 
 Dispositions finales
 
-Art. 283
+Art. 285
 Art. 29
 
 Exécution
@@ -402,8 +421,8 @@ Exécution
 Le Groupement Défense est chargé de l’exécution de la présente ordonnance et
 d’émettre les prescriptions nécessaires. Il fixe notamment les détails concernant:
 
-2
-3
+4
+5
 
 6
 
@@ -442,7 +461,7 @@ Art. 30
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 28 février 1996 sur les activités hors du service de la troupe4 est
+L’ordonnance du 28 février 1996 sur les activités hors du service de la troupe6 est
 abrogée.
 Art. 31
 
@@ -450,7 +469,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-4
+6
 
 [RO 1996 1026, 1999 1295]
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Verordnung vom 29. Oktober 2003 über den Militärsport"
 short: "VATT"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20070101-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Truppe
 512.38
 
 (VATT)
-vom 29. Oktober 2003 (Stand am 5. Dezember 2006)
+vom 29. Oktober 2003 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 62 Absatz 3 und 150 Absatz 1 des Militärgesetzes
@@ -94,18 +94,29 @@ Durchführung
 zenfestes statt.
 3 Die Gruppe Verteidigung bezeichnet die Kommandanten.
 
-Art. 5
+Art. 52
 
 Teilnahme
 
-1 Es können Angehörige der Armee, ehemalige Angehörige der Armee und Ange-
+1 Es können Angehörige der Armee, ehemalige Angehörige der Armee und Angehö-
 
-hörige des Grenzwachtkorps teilnehmen. Für die einzelnen Teilnehmergruppen
-können bei der Ausschreibung Kontingente bestimmt werden.
-2 Die Teilnahme ist unbesoldet und wird nicht an die Ausbildungsdienstpflicht ange-
+rige des Grenzwachtkorps teilnehmen.
+2 Für die einzelnen Teilnehmergruppen können bei der Ausschreibung Kontingente
 
-rechnet. Davon ausgenommen sind Angehörige der Armee, die während eines
-Ausbildungsdienstes an einem Wettkampf teilnehmen.
+bestimmt werden.
+Art. 5a3
+
+Besoldung und Anrechnung an die Ausbildungsdienstpflicht
+
+Besoldet und an die Ausbildungsdienstpflicht angerechnet wird:
+a.
+
+die Teilnahme an Armeemeisterschaften;
+
+b.
+
+die Teilnahme von Angehörigen der Armee am Armeewettkampf im Schiessen während eines Ausbildungsdienstes.
+
 Art. 6
 
 Organisationskosten
@@ -127,6 +138,19 @@ werden.
 
 3 Die Gruppe Verteidigung bezeichnet den Delegationschef und wählt die schweizerischen Delegierten sowie die Vertreterinnen und Vertreter in den verschiedenen
 Komitees und Kommissionen.
+
+2
+3
+
+2
+
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2667).
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2667).
+
+Ausserdienstliche Tätigkeit der Truppe
+
+512.38
+
 4 Die Teilnahme an CISM-Tätigkeiten ist besoldet und wird als Ausbildungsdienst
 
 der Formationen an die Ausbildungsdienstpflicht angerechnet, wenn die Diensttage
@@ -137,11 +161,6 @@ Durchführung von CISM-Wettkämpfen in der Schweiz
 
 Für die Durchführung von Wettkämpfen des CISM in der Schweiz sind dessen
 Wettkampfbestimmungen massgebend.
-2
-
-Ausserdienstliche Tätigkeit der Truppe
-
-512.38
 
 3. Abschnitt: Internationale Wettkampftätigkeit der Armee
 Art. 9
@@ -176,8 +195,7 @@ Teilnahme
 
 1 Die Teilnahme ist unbesoldet und wird nicht an die Ausbildungsdienstpflicht ange-
 
-rechnet. Davon ausgenommen sind Angehörige der Armee, die während eines
-Ausbildungsdienstes an einem Wettkampf teilnehmen.
+rechnet. Davon ausgenommen sind Angehörige der Armee, die während eines Ausbildungsdienstes an einem Wettkampf teilnehmen.
 2 Die Organisatoren können Gästekategorien für Angehörige ausländischer Armeen,
 
 ehemalige Angehörige der Armee, Grenzwachtkorps und Polizeikorps bilden.
@@ -200,6 +218,13 @@ Teilnahme an Meisterschaften ausländischer Armeen
 1 Die Gruppe Verteidigung entscheidet im Rahmen der bewilligten Kredite über die
 
 Teilnahme von Delegationen der Armee an Meisterschaften ausländischer Armeen.
+
+3
+
+512.38
+
+Ausbildung
+
 2 Die bewilligte Teilnahme an Meisterschaften ausländischer Armeen ist besoldet
 
 und wird nicht an die Ausbildungsdienstpflicht angerechnet.
@@ -212,12 +237,6 @@ Durchführung
 1 Die Gruppe Verteidigung kann freiwillige Sommer- und Wintermilitärsportkurse
 
 durchführen. Die Daten der Kurse werden jährlich im Kurstableau veröffentlicht.
-3
-
-512.38
-
-Ausbildung
-
 2 Diese Kurse dienen der Verbesserung der allgemeinen Kondition und der Vermitt-
 
 lung aktueller sporttechnischer Kenntnisse. Die Ausbildung hat in praktischer und
@@ -263,6 +282,13 @@ militärische Ausbildung verfügen.
 2 Wenn freie Plätze zur Verfügung stehen, können auch ehemalige Angehörige der
 
 Armee gegen Kostenbeteiligung teilnehmen.
+
+4
+
+Ausserdienstliche Tätigkeit der Truppe
+
+512.38
+
 3 Die Teilnahme ist besoldet; sie wird jedoch nur Teilnehmerinnen und Teilnehmern,
 
 die als Klassenlehrerinnen oder Klassenlehrer tätig sind oder im Kursstab eine
@@ -270,12 +296,6 @@ Kaderfunktion ausüben, an die Ausbildungsdienstpflicht angerechnet.
 4 Pro Jahr dürfen ein Sommer- und ein Wintergebirgskurs, höchstens jedoch zwei
 
 freiwillige Kurse nach den Artikeln 15 und 17 besucht werden.
-
-4
-
-Ausserdienstliche Tätigkeit der Truppe
-
-512.38
 
 6. Abschnitt: Militärwettkämpfe an kantonalen Schützenfesten
 Art. 19
@@ -323,7 +343,6 @@ verrechnet werden.
 
 eingesetzt, so sind die betreffenden Angehörigen der Armee von der truppeneigenen
 Küche zu verpflegen.
-
 5
 
 512.38
@@ -358,7 +377,7 @@ Militärversicherung
 
 Wer als Angehöriger der Armee oder als ehemaliger Angehöriger der Armee an den
 ausserdienstlichen Tätigkeiten nach dieser Verordnung teilnimmt oder mitwirkt, ist
-im Rahmen des Bundesgesetzes vom 19. Juni 19922 über die Militärversicherung
+im Rahmen des Bundesgesetzes vom 19. Juni 19924 über die Militärversicherung
 versichert.
 Art. 27
 
@@ -369,7 +388,7 @@ Finanzverwaltung eine Unfallversicherung ab für nicht militärversicherte Perso
 die an ausserdienstlichen Tätigkeiten nach dieser Verordnung teilnehmen dürfen.
 
 3. Kapitel: Schlussbestimmungen
-Art. 283
+Art. 285
 Art. 29
 
 Vollzug
@@ -377,17 +396,16 @@ Vollzug
 Die Gruppe Verteidigung vollzieht diese Verordnung und erlässt die nötigen Weisungen. Sie legt insbesondere die Einzelheiten fest über:
 a.
 
-2
-3
+4
+5
 
 6
 
 die Trainingskurs- und Wettkampftätigkeit von Kadern sowie Wettkämpferinnen und Wettkämpfern in den verschiedenen Disziplinen des CISM;
 
 SR 833.1
-Aufgehoben durch Ziff. II 38 der V vom 8. Nov. 2006 über die Anpassung von
-Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4705).
+Aufgehoben durch Ziff. II 38 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan.
+2007 (AS 2006 4705).
 
 Ausserdienstliche Tätigkeit der Truppe
 
@@ -417,7 +435,7 @@ Art. 30
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 28. Februar 19964 über die ausserdienstliche Tätigkeit der
+Die Verordnung vom 28. Februar 19966 über die ausserdienstliche Tätigkeit der
 Truppe wird aufgehoben.
 Art. 31
 
@@ -425,7 +443,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-4
+6
 
 [AS 1996 1026, 1999 1295]
 
