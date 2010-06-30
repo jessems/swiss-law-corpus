@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/738"
 title: "Verordnung vom 26. November 2003 über die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion (Landwirtschaftliche Deklarationsverordnung, LDV)"
 short: "LDV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20090101-de-pdf-a.pdf"
+version: "2010-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20100701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Deklaration für landwirtschaftliche
 Erzeugnisse aus in der Schweiz verbotener Produktion
 (Landwirtschaftliche Deklarationsverordnung, LDV)
-vom 26. November 2003 (Stand am 1. Januar 2009)
+vom 26. November 2003 (Stand am 1. Juli 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 18 Absatz 1 und 177 des Landwirtschaftsgesetzes
@@ -37,30 +37,11 @@ b.
 Eier von Haushühnern (Gallus domesticus) nach Artikel 68 der Verordnung
 des EDI vom 23. November 2005 über Lebensmittel tierischer Herkunft.3
 
-2 Sie gilt auch für folgende Zubereitungen und Fleischerzeugnisse, die aus landwirt-
+2 Sie gilt auch für Fleischzubereitungen nach Artikel 3 Absatz 3 und Fleischerzeug-
 
-schaftlichen Erzeugnissen nach Absatz 1 hergestellt wurden:
-a.
-
-Fleischzubereitungen;
-
-b.
-
-Rohpökel- und Kochpökelwaren;
-
-c.
-
-rohe Kochpökelwaren;
-
-d.
-
-Hackfleischwaren;
-
-e.
-
-Eierzubereitungen.
-
-3 Als Fleischzubereitungen gelten gebratenes, gegartes und gekochtes Fleisch.
+nisse nach Artikel 3 Absatz 4 der Verordnung des EDI vom 23. November 20054
+über Lebensmittel tierischer Herkunft, sofern der Fleischanteil mindestens 20 Massenprozent beträgt, sowie für Eierzubereitungen.5
+3 Sie gilt nicht für Brühwurst-, Rohwurst- und Kochwurstwaren.6
 4 Als
 
 Eierzubereitungen gelten Spiegeleier, gekochte Eier sowie gekochte und
@@ -74,6 +55,14 @@ SR 817.022.108
 3
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6441).
+4
+SR 817.022.108
+5
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2549).
+6
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2549).
 
 1
 
@@ -98,15 +87,15 @@ tungen wie Gaststätten, Krankenhäusern oder Gemeinschaftsverpflegungsbetrieben
 ist ebenfalls deklarationspflichtig.
 3 Als in der Schweiz verboten gilt:
 
-a.4 die Produktion von Fleisch nach Artikel 1 Absatz 1 Buchstabe a unter Verwendung von Hormonen nach Anhang 4 der Tierarzneimittelverordnung
-vom 18. August 20045 und von Antibiotika oder anderen antimikrobiellen
+a.7 die Produktion von Fleisch nach Artikel 1 Absatz 1 Buchstabe a unter Verwendung von Hormonen nach Anhang 4 der Tierarzneimittelverordnung
+vom 18. August 20048 und von Antibiotika oder anderen antimikrobiellen
 Stoffen nach Artikel 160 Absatz 8 des LwG zur Leistungsförderung;
-b.6 die Produktion von Eiern nach Artikel 1 Absatz 1 Buchstabe b, wenn die
+b.9 die Produktion von Eiern nach Artikel 1 Absatz 1 Buchstabe b, wenn die
 Anforderungen für die Haltung von Haushühnern nach Anhang 1 Tabelle 9
-der Tierschutzverordnung vom 23. April 20087 nicht erfüllt sind.
+der Tierschutzverordnung vom 23. April 200810 nicht erfüllt sind.
 4 Für den Nachweis, dass ein Erzeugnis oder eine Zubereitung nicht aus in der
 
-Schweiz verbotener Produktionsmethode stammt (Nachweis gleichwertiger Produktionsverbote), gelten die Anforderungen nach den Artikeln 6, 7a oder 8.8
+Schweiz verbotener Produktionsmethode stammt (Nachweis gleichwertiger Produktionsverbote), gelten die Anforderungen nach den Artikeln 6, 7a oder 8.11
 Art. 3
 
 Deklaration für Fleisch
@@ -120,11 +109,11 @@ Deklaration für Eier
 Eier und deren Zubereitungen sind mit dem Hinweis «aus in der Schweiz nicht
 zugelassener Käfighaltung» zu deklarieren.
 
-4
-5
-6
 7
 8
+9
+10
+11
 
 2
 
@@ -136,7 +125,7 @@ Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 SR 455.1
 Fassung gemäss Anhang 2 der V vom 27. Aug. 2008 über die Ein- und Durchfuhr
 von Tierprodukten aus Drittstaaten im Luftverkehr, in Kraft seit 1. Okt. 2008
-(SR 916.443.13).
+(AS 2008 4173).
 
 Deklarationsverordnung
 
@@ -148,7 +137,7 @@ Form der Deklaration
 
 1 Die Deklaration hat den Bestimmungen der Artikel 26–28 der Lebensmittel- und
 
-Gebrauchsgegenständeverordnung vom 23. November 20059 zu entsprechen.10
+Gebrauchsgegenständeverordnung vom 23. November 200512 zu entsprechen.13
 2 Bei
 
 vorverpackten landwirtschaftlichen Erzeugnissen, Fleischerzeugnissen und
@@ -173,7 +162,7 @@ a.
 das Erzeugnis oder die Zubereitung aus einem Land stammt, in dem nach
 der Länderliste nach Artikel 7 für den entsprechenden Rohstoff ein gleichwertiges gesetzliches Produktionsverbot gilt; und
 
-b.11 der Warenfluss mittels Warenlos gemäss den Artikeln 19–21 der Verordnung des EDI vom 23. November 200512 über die Kennzeichnung und Anpreisung von Lebensmitteln lückenlos rückverfolgbar ist.
+b.14 der Warenfluss mittels Warenlos gemäss den Artikeln 19–21 der Verordnung des EDI vom 23. November 200515 über die Kennzeichnung und Anpreisung von Lebensmitteln lückenlos rückverfolgbar ist.
 Art. 7
 
 Länderliste
@@ -188,10 +177,10 @@ alle notwendigen Unterlagen beizulegen.
 
 und zeigt die Art des Produktionsverbotes auf.
 
-9
-10
-11
 12
+13
+14
+15
 
 SR 817.02
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
@@ -210,7 +199,7 @@ Landwirtschaft
 
 behaltung in der Länderliste erfüllt. Sind diese nicht erfüllt, so ist das Land aus der
 Liste zu streichen.
-Art. 7a13
+Art. 7a16
 
 Nachweis gleichwertiger Produktionsverbote aufgrund staatlicher
 Programme für nicht mit Hormonen behandeltes Vieh
@@ -230,7 +219,7 @@ jede eingeführte Warensendung von einer von der Europäischen Gemeinschaft aner
 c.
 
 der Warenfluss mittels Warenlos nach den Artikeln 19–21 der Verordnung
-des EDI vom 23. November 200514 über die Kennzeichnung und Anpreisung von Lebensmitteln lückenlos rückverfolgbar ist.
+des EDI vom 23. November 200517 über die Kennzeichnung und Anpreisung von Lebensmitteln lückenlos rückverfolgbar ist.
 
 Art. 8
 
@@ -239,29 +228,29 @@ von Produktionsrichtlinien
 
 1 Der Nachweis gleichwertiger Produktionsverbote ist erbracht, wenn:
 
-a.15 die Importeurin beziehungsweise der Importeur eine rechtkräftige Verfügung nach Artikel 9 Absatz 3 hat, mit der ein gleichwertiges Produktionsverbot anerkennt wird;
+a.18 die Importeurin beziehungsweise der Importeur eine rechtkräftige Verfügung nach Artikel 9 Absatz 3 hat, mit der ein gleichwertiges Produktionsverbot anerkennt wird;
 b.
 
 jede eingeführte Warensendung mit einer Bescheinigung der Zertifizierungsstelle begleitet ist; und
 
-c.16 der Warenfluss mittels Warenlos gemäss den Artikeln 19–21 der Verordnung des EDI vom 23. November 200517 über die Kennzeichnung und Anpreisung von Lebensmitteln lückenlos rückverfolgbar ist.
+c.19 der Warenfluss mittels Warenlos gemäss den Artikeln 19–21 der Verordnung des EDI vom 23. November 200520 über die Kennzeichnung und Anpreisung von Lebensmitteln lückenlos rückverfolgbar ist.
 2 Die Bescheinigung der Zertifizierungsstelle muss insbesondere den Namen des
 
 Produktions-, Verarbeitungs- sowie Handelsbetriebes enthalten und das Einhalten
 des vom Bundesamt anerkannten gleichwertigen Produktionsverbotes bezeugen.
 
-13
-
-14
-15
 16
+
 17
+18
+19
+20
 
 4
 
 Eingefügt durch Anhang 2 der V vom 27. Aug. 2008 über die Ein- und Durchfuhr
 von Tierprodukten aus Drittstaaten im Luftverkehr, in Kraft seit 1. Okt. 2008
-(SR 916.443.13).
+(AS 2008 4173).
 SR 817.022.21
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6441).
@@ -314,7 +303,7 @@ Veröffentlichung
 
 1 Das Bundesamt erstellt periodisch eine Liste der Erzeugnisse, die auf Grund der
 
-Anerkennung der privatrechtlichen Produktionsrichtlinien als gleichwertig im Hinblick auf ein Produktionsverbot anerkannt sind.18
+Anerkennung der privatrechtlichen Produktionsrichtlinien als gleichwertig im Hinblick auf ein Produktionsverbot anerkannt sind.21
 2 Die Liste gibt insbesondere die Importeurin beziehungsweise den Importeur, das
 
 Erzeugnis, das Produktionsland des Rohstoffes und den Produktionsbetrieb an.
@@ -327,11 +316,11 @@ Zertifizierungsstellen
 Die Zertifizierungsstellen müssen für den betreffenden Fachbereich:
 a.
 
-18
-19
+21
+22
 
 in der Schweiz nach der Akkreditierungs- und Bezeichnungsverordnung
-vom 17. Juni 199619 akkreditiert sein;
+vom 17. Juni 199622 akkreditiert sein;
 
 Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4927).
@@ -380,7 +369,7 @@ muss ihnen bekannt sein;
 c.
 
 Gewähr bieten, dass die Bestimmungen gemäss dem Bundesgesetz über den
-Datenschutz vom 19. Juni 199220 sowie die diesbezüglich erlassene Verordnung zum Datenschutzgesetz vom 14. Juni 199321 eingehalten werden;
+Datenschutz vom 19. Juni 199223 sowie die diesbezüglich erlassene Verordnung zum Datenschutzgesetz vom 14. Juni 199324 eingehalten werden;
 
 d.
 
@@ -402,8 +391,8 @@ Vollzug
 Die kantonalen Lebensmittelkontrollbehörden vollziehen diese Verordnung nach der
 Lebensmittelgesetzgebung, soweit damit nicht das Bundesamt betraut ist.
 
-20
-21
+23
+24
 
 6
 
@@ -418,16 +407,16 @@ Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 3. November 199922 über die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion wird aufgehoben.
-Art. 1623
+Die Verordnung vom 3. November 199925 über die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion wird aufgehoben.
+Art. 1626
 Art. 17
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-22
-23
+25
+26
 
 [AS 1999 2854]
 Aufgehoben durch Ziff. IV 76 der V vom 22. Aug. 2007 zur formellen Bereinigung des
