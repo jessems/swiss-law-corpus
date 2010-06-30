@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.4.1"
 title: "Gesetz über die Besteuerung der Motorfahrzeuge und Anhänger"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/26568/fr"
+version: "2010-07-01"
+source: "https://www.lexfind.ch/tolv/26571/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5797"
 format: "pdf"
 ---
@@ -107,7 +107,6 @@ Imposition des véhicules – L
 4 Les minibus et les autocars sont imposés en fonction du nombre de places
 
 assises, siège du conducteur non compris.
-
 Art. 8
 Procédure
 1 La procédure de taxation et d’encaissement des impôts est déterminée par
@@ -158,10 +157,11 @@ trop se prescrit par cinq ans dès la fin de l’année au cours de laquelle est
 née la créance fiscale ou la créance en remboursement.
 Art. 13
 Changement de domicile
-1 Le préposé au contrôle des habitants communique d’office à l’Office de
-la circulation et de la navigation les nom, prénom, date de naissance,
-origine, adresse et date d’arrivée de tout nouvel habitant établi, détenteur
-d’un véhicule automobile.
+1 Le préposé au contrôle des habitants s'enquiert de la qualité de détenteur
+d'un véhicule automobile de tout nouvel habitant établi dans la commune.
+Il communique d'office à l'Office de la circulation et de la navigation les
+nom, prénom, date de naissance, origine, adresse et date d'arrivée des
+détenteurs de tels véhicules.
 2 La communication est faite dans un délai de quinze jours, sous une forme
 approuvée par l’Office de la circulation et de la navigation.
 3 L’obligation, pour le détenteur, de se présenter à l’Office de la circulation
@@ -418,6 +418,7 @@ assimilables
 
 12.–
 23.–
+
 7
 
 Imposition des véhicules – L
@@ -477,6 +478,7 @@ de sport :
 113.–
 158.–
 234.–
+
 8
 
 Imposition des véhicules – L
