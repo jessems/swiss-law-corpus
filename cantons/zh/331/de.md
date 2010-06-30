@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "331"
 title: "Straf- und Justizvollzugsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/331-063.html"
+version: "2010-07-01"
+source: "https://zh.odat.ch/cc/331-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22445"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -223,7 +223,7 @@ Der verurteilten Person zustehende Versicherungsleistungen für Behandlungen wer
 
 <sup>1</sup> Die Vollzugsanordnungen der Gerichte sind mit Rekurs gemäss Strafprozessordnung[^5] anfechtbar.
 
-<sup>2</sup> Die Anordnungen der Verwaltungsbehörden sind an die vorgesetzte Behörde weiterziehbar. Der Rekursentscheid ist endgültig, sofern nicht der Weiterzug an eine richterliche Behörde offen steht.
+<sup>2</sup> Anordnungen der Verwaltungsbehörden können gemäss dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^7] angefochten werden.[^8]
 
 ###### § 30 Aufsichtsbeschwerde
 
@@ -266,7 +266,7 @@ Wo das Bundesrecht den Vollzugsentscheid einer urteilenden Behörde verlangt, is
 
 <sup>1</sup> Entscheide im Vollzugsverfahren, die sich auf das Jugendstrafgesetz stützen, sind mit Rekurs gemäss Strafprozessordnung[^5] anfechtbar.
 
-<sup>2</sup> Andere Entscheide sind an die vorgesetzte Behörde weiterziehbar. Der Rekursentscheid ist endgültig, sofern nicht der Weiterzug an eine richterliche Behörde offen steht.
+<sup>2</sup> Andere Entscheide können gemäss dem Verwaltungsrechtspflegegesetz[^7] angefochten werden.[^8]
 
 <sup>3</sup> Gegen Entscheide der Jugendanwältin oder des Jugendanwaltes als urteilende Behörde ist die Einsprache nach § 384 Abs. 5 StPO[^5] zulässig.
 
@@ -276,7 +276,7 @@ Die Direktion entscheidet auf Antrag der Jugendanwaltschaft über den Beitrag vo
 
 ###### § 37 Massnahmevollzugskosten
 
-Die Direktion erhebt auf Grund der Abklärungen und des Antrages der Jugendanwaltschaft von Verurteilten und ihren Eltern angemessene Ersatzleistungen. Versicherungsleistungen und Schulbeiträge, auf welche Verurteilte einen Rechtsanspruch haben, werden zur Kostendeckung verwendet.
+Die Direktion erhebt aufgrund der Abklärungen und des Antrages der Jugendanwaltschaft von Verurteilten und ihren Eltern angemessene Ersatzleistungen. Versicherungsleistungen und Schulbeiträge, auf welche Verurteilte einen Rechtsanspruch haben, werden zur Kostendeckung verwendet.
 
 ###### § 38 Vollzugsverordnung
 
@@ -314,3 +314,5 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz über das kantonale Strafrecht
 [^4]: SR 311.1.
 [^5]: LS 321.
 [^6]: Heute § 23 des Gesetzes über die Information und den Datenschutz (IDG) vom 12. Februar 2007 (LS 170.4).
+[^7]: LS 175.2.
+[^8]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
