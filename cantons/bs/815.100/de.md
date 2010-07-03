@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.100"
 title: "Gesetz betreffend die Tagesbetreuung von Kindern"
 lang: "de"
-version: "2009-12-06"
-source: "https://www.lexfind.ch/tolv/11016/de"
+version: "2010-07-04"
+source: "https://www.lexfind.ch/tolv/11017/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2915"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02).
 2)
 
 1
-1. 1. 2010 83
+1. 10. 2010 85
 
 815.100
 
@@ -140,12 +140,21 @@ Elternbeiträgen maximal 75% der durchschnittlichen Tageskosten subventionierter
 Die ergänzenden Beiträge werden direkt der betreffenden Institution ausgerichtet.
 
 3
-1. 1. 2010 83
+1. 10. 2010 85
 
 815.100
 
 Kinderbetreuung
 
+Ergänzende Beiträge für Kinder in Spielgruppen
+§ 9a.5) Eltern kann für die Betreuung ihrer Kinder in einer Spielgruppe eine finanzielle Unterstützung in der Form von ergänzenden
+Beiträgen zugesprochen werden, wenn die Spielgruppe wöchentlich an
+mindestens zwei halben Tagen eine qualifizierte spezielle Förderung in
+Deutsch anbietet.
+2
+Die Höhe der ergänzenden Beiträge richtet sich nach den Einkommens- und Vermögensverhältnissen.
+3
+Die ergänzenden Beiträge werden direkt der betreffenden Spielgruppe ausgerichtet.
 Beiträge an die Betreuung in der Familie
 § 10. Betreuen Eltern, die aus finanziellen Gründen auf eine ausserhäusliche Erwerbstätigkeit angewiesen wären, ihre noch nicht schulpflichtigen Kinder selber, können ihnen auf Antrag hin Beiträge gewährt werden.
 2
@@ -161,7 +170,22 @@ und das Inkasso der Elternbeiträge zuständigen Stellen.
 3
 Die massgebliche wirtschaftliche Haushaltseinheit und die Berechnung des massgeblichen Einkommens richten sich nach dem Gesetz
 über die Harmonisierung und Koordination von bedarfsabhängigen
-Sozialleistungen vom 25. Juni 2008 (Harmonisierungsgesetz Sozialleistungen).5)
+Sozialleistungen vom 25. Juni 2008 (Harmonisierungsgesetz Sozialleistungen).6)
+
+5)
+
+6)
+
+4
+
+§ 9a eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 4. 7. 2010; Ratschlag
+Nr. 09.2064.01/10.0413.01, Kommissionsbericht 09.2064.02/10.413.02).
+§ 11 Abs. 3 beigefügt durch § 29 Ziff. 3 des Harmonisierungsgesetzes Sozialleistungen vom 25. 6. 2008 (wirksam seit 1. 1. 2009; SG 890.700; Ratschlag
+Nr. 07.1592.01, Kommissionsbericht Nr. 07.1592.02).
+
+Tagesbetreuung: G
+
+815.100
 
 III. Förderung auf andere Art
 Unterstützungsleistungen an Institutionen und Arbeitgeberinnen oder
@@ -178,17 +202,6 @@ bei der Vermittlung eines geeigneten Betreuungsangebotes behilflich.
 2
 Das zuständige Departement kann diese Aufgaben delegieren.
 
-5)
-
-4
-
-§ 11 Abs. 3 beigefügt durch § 29 Ziff. 3 des Harmonisierungsgesetzes Sozialleistungen vom 25. 6. 2008 (wirksam seit 1. 1. 2009; SG 890.700; Ratschlag
-Nr. 07.1592.01, Kommissionsbericht Nr. 07.1592.02).
-
-Tagesbetreuung: G
-
-815.100
-
 IV. Bewilligung und Aufsicht
 § 14. Die Betreuung von Kindern ausserhalb des Elternhauses unterliegt unter bestimmten Voraussetzungen der Bewilligung und Aufsicht
 des zuständigen Departements. Die Voraussetzungen werden in der
@@ -199,9 +212,22 @@ einer geeigneten Institution übertragen.
 
 V. Datenschutz
 Datenbearbeitung
-§ 15.6) Für die Bearbeitung der Daten, einschliesslich besonders
+§ 15.7) Für die Bearbeitung der Daten, einschliesslich besonders
 schützenswerter Personendaten, ist das Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen im
 Kanton Basel-Stadt vom 25. Juni 2008 (Harmonisierungsgesetz Sozialleistungen) massgebend.
+
+7)
+
+§ 15 in der Fassung von § 29 Ziff. 3 des Harmonisierungsgesetzes Sozialleistungen vom 25. 6. 2008 (wirksam seit 1. 1. 2009; SG 890.700; Ratschlag
+Nr. 07.1592.01, Kommissionsbericht Nr. 07.1592.02).
+
+5
+1. 10. 2010 85
+
+815.100
+
+Kinderbetreuung
+
 Schweigepflicht
 § 16. Personen, die mit dem Vollzug dieses Gesetzes betraut sind,
 dazu beigezogen werden oder als Verantwortliche oder Mitarbeitende
@@ -224,26 +250,14 @@ gemäss den Bestimmungen des Gemeindegesetzes und des Gesetzes
 betreffend die Organisation des Regierungsrates und der Verwaltung
 an den Regierungsrat rekurriert werden.
 
-6)
-
-§ 15 in der Fassung von § 29 Ziff. 3 des Harmonisierungsgesetzes Sozialleistungen vom 25. 6. 2008 (wirksam seit 1. 1. 2009; SG 890.700; Ratschlag
-Nr. 07.1592.01, Kommissionsbericht Nr. 07.1592.02).
-
-5
-1. 1. 2010 83
-
-815.100
-
-Kinderbetreuung
-
 VII. Übergangs- und Schlussbestimmungen
 Übergangsbestimmungen
 § 18. Aktuelle Subventionsverhältnisse können bis zu deren zeitlichem Ablauf bestehen bleiben.
 Inkrafttreten
 § 19. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
-Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.7)
+Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.8)
 
-7)
+8)
 
 6
 
