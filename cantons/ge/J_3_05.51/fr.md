@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.51"
 title: "Règlement instituant une commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/179691/fr"
+version: "2010-07-06"
+source: "https://www.lexfind.ch/tolv/179692/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31848"
 format: "pdf"
 ---
@@ -34,7 +34,8 @@ Il est institué une commission quadripartite consultative en matière de limita
 Art. 2 But
 La commission a pour but de réunir, aux fins de consultation, les représentants des principaux partenaires de la santé concernés par la limitation.
 Art. 3 Compétences
-1 La commission émet des préavis non contraignants, à l'intention du Conseil d'Etat, dans le cadre de la limitation des médecins spécialistes.
+1 La commission émet des préavis non contraignants, à l'intention du département des affaires régionales, de l'économie et de la santé, dans le cadre de la limitation des médecins
+spécialistes.(2)
 2 Elle préavise en particulier les demandes d'octroi d'autorisation de pratiquer à la charge de l'assurance-maladie obligatoire des médecins spécialistes, ainsi que les demandes
 d'exception à la limitation prévues à l'alinéa 1.
 Art. 4 Composition
@@ -86,8 +87,11 @@ vigueur
 01.01.2010
 
 10.03.2010
+23.06.2010
 
 01.06.2010
+06.07.2010
 
 Modifications :
 1. n.t. : 6 (note), 6/2
+2. n.t. : 3/1
