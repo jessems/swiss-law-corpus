@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178387/fr"
+version: "2010-07-06"
+source: "https://www.lexfind.ch/tolv/178388/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Art. 3 Compétences
 1 Dans le cadre de la législation fédérale, l’approbation de la planification sanitaire est attribuée au Grand Conseil.
 2 Relèvent de la compétence du Conseil d’Etat :
 a) l’établissement de la liste fixant les catégories d’hôpitaux et d’établissements médico-sociaux;
-b) l’admission des fournisseurs de prestations et la définition de leurs mandats de prestations;
+b) (22)
 c) l’approbation ou le refus d’approbation d’une convention tarifaire;
 d) la fixation du tarif après consultation des intéressés, en cas d’absence de convention tarifaire;
 e) la fixation d’un tarif-cadre;
@@ -447,11 +447,13 @@ Entrée en vigueur
 11.11.2008
 27.09.2009
 19.03.2010
+07.05.2010
 
 01.01.2009
 11.11.2008
 01.01.2010
 18.05.2010
+06.07.2010
 
 Modifications :
 1. n. : 23A; n.t. : 29/1; a. : 29/2-3
@@ -484,3 +486,4 @@ n.t. : 20/3, 23/6, 23/7, 37/c
 19. n.t. : rectification selon 7C/1, B 2 05 (20/1b, 22/6, 23A (note), 23A/1, 33/2)
 20. n.t. : 27/a
 21. n.t. : 40/1a, 46/1
+22. a. : 3/2b
