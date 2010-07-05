@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/174228/fr"
+version: "2010-07-06"
+source: "https://www.lexfind.ch/tolv/174229/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 
 Titre I Dispositions générales
-Art. 1 (15) Champ d’application
+Art. 1 (16) Champ d’application
 1 La présente loi s’applique :
 a) aux membres du personnel administratif, technique et manuel de l’administration cantonale, sous réserve des dispositions de l’article 120 de la constitution de la République et
 canton de Genève, du 24 mai 1847;
@@ -218,7 +218,9 @@ l’autorité compétente; il peut demander que le motif de la résiliation lui 
 Section 4 Retraite et invalidité
 Art. 25 Retraite
 1 Le membre du personnel prend d’office sa retraite à la fin du mois au cours duquel il atteint sa 65e année.
-2 Le contrat conclu pour une durée indéterminée prend fin automatiquement .
+2 Afin de conserver la collaboration d’un membre de son personnel difficilement remplaçable à brève échéance, et avec son accord, le Conseil d’Etat ou le conseil d’administration peut
+autoriser, dans des cas exceptionnels, la cessation des rapports de service au-delà de l’âge limite, mais pas au-delà de 67 ans.(15)
+3 Le contrat conclu pour une durée indéterminée prend fin automatiquement. (15)
 Art. 26(12) Invalidité
 1 Le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration peut mettre fin aux rapports de service lorsqu'un fonctionnaire n'est plus en mesure,
 pour des raisons de santé ou d'invalidité, de remplir les devoirs de sa fonction.
@@ -251,9 +253,9 @@ l'intéressé.(12)
 3 La suspension provisoire peut entraîner la suppression de toute prestation à la charge de l’Etat ou de l’établissement.
 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. Une décision de révocation avec
 effet immédiat peut cependant agir rétroactivement au jour de l'ouverture de l'enquête administrative.(9)
+
 Art. 29 Coordination avec d’autres procédures administrative, civile et pénale
 1 Lorsque les faits reprochés à un membre du personnelrelèvent également d’une autre autorité disciplinaire administrative, celle-ci est saisie préalablement.
-
 2 Lorsque les faits reprochés à un membre du personnel peuvent faire l’objet d’une sanction civile ou pénale, l’autorité disciplinaire administrative applique, dans les meilleurs délais, les
 dispositions des articles 16, 21 et 27, sans préjudice de la décision de l’autorité judiciaire civile ou pénale saisie.
 
@@ -346,7 +348,9 @@ n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 
 17.12.2009
 14. n.t. : 1
 18.03.2010
-15. n.t. :rectification selon 216A/3a, B 1 01 (1)
+15. n. : (d. : 25/2 >> 25/3) 25/2
+07.05.2010
+16. n.t. : rectification selon 216A/3a, B 1 01 (1)
 27.05.2010
 
 01.01.2000
@@ -367,4 +371,5 @@ Modifications :
 
 16.02.2010
 01.06.2010
+06.07.2010
 01.06.2010
