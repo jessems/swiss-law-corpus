@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2010-06-09"
-source: "https://www.lexfind.ch/tolv/174442/fr"
+version: "2010-07-06"
+source: "https://www.lexfind.ch/tolv/174443/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -240,7 +240,7 @@ L’enseignement religieux donné dans les locaux scolaires est facultatif. Il e
 département, qui veille à faciliter son organisation. Cet enseignement, de même que celui qui est destiné aux catéchumènes, ne doit pas empiéter sur les heures de l’enseignement
 ordinaire.
 Art. 19(21) Cours agricoles (47)
-Le département de l’intérieur et de la mobilité (120) peut organiser des cours agricoles.
+Le département de l’intérieur et de la mobilité (121) peut organiser des cours agricoles.
 Art. 20(47) Education routière
 1 L’éducation routière est obligatoire dans tous les degrés de l’enseignement primaire et secondaire.
 2 A cet effet, le département peut solliciter des collaborations diverses, notamment celles des autorités municipales, cantonales et fédérales, des associations d’usagers de la route et
@@ -253,7 +253,7 @@ b) le directeur de l’enseignement primaire ou son représentant;
 c) le directeur de l’enseignement secondaire ou son représentant;
 d) 4 membres du corps enseignant, soit un appartenant à l’enseignement enfantin, un à l’enseignement primaire, un au cycle d’orientation, et un à l’enseignement secondaire
 supérieur, chaque corps enseignant désignant son délégué;
-e) 4 représentants du département de la sécurité, de la police et de l’environnement (120);
+e) 4 représentants du département de la sécurité, de la police et de l’environnement (121);
 f) 1 représentant des autorités communales désigné par l’Association des communes genevoises;
 g) 2 spécialistes des problèmes de circulation désignés par le Conseil d’Etat;
 h) 3 représentants des associations de parents à raison de :
@@ -468,7 +468,7 @@ disponibles, des élèves auxquels ni une loi cantonale ou fédérale, ni une co
 montants des taxes d'écolage, ainsi que l'instance seule habilitée à autoriser ces admissions.(112)
 Art. 51(69) Fournitures
 1 Un émolument peut être perçu en contrepartie de la valeur des fournitures et du matériel scolaire mis à disposition des élèves des établissements de l’enseignement secondaire.
-2 Le montant des émoluments est fixé par le département (120) en fonction du prix des fournitures du matériel considéré.
+2 Le montant des émoluments est fixé par le département (121) en fonction du prix des fournitures du matériel considéré.
 3 Toutefois, les fournitures et le matériel scolaire, à l’exception du matériel destiné à des travaux spéciaux, sont mis à disposition gratuitement pour les élèves fréquentant les
 établissements du cycle d’orientation.(80)
 4 Il peut être demandé à l’inscription dans les établissements de l’enseignement secondaire un dépôt de garantie des fournitures et du matériel scolaire mis à disposition.
@@ -678,6 +678,9 @@ Le présent alinéa s'applique aux enseignantes en activité le 31 août 2002 et
 août 2002 ne bénéficient pas de cette disposition et conservent le droit à une pension de retraite complémentaire financée dans le cadre de la CIA.(99)
 4 Un fonctionnaire qui occupe dans l’enseignement ou ailleurs diverses fonctions à limites d’âge différentes doit abandonner la ou les fonctions où la limite est atteinte. (99)
 5 S’il perd de ce fait plus du quart de son traitement total, il reçoit jusqu’à sa retraite définitive une compensation lui assurant les trois quarts de son traitement antérieur total. (99)
+Art. 127A(120)
+Afin de conserver la collaboration d'un membre de son personnel difficilement remplaçable à brève échéance, et avec son accord, le Conseil d'Etat peut autoriser, dans des cas
+exceptionnels, la cessation des rapports de service au-delà de l'âge limite, mais pas au-delà de 67 ans.
 Art. 128 (109) Retraite d’office (40)
 1 Le Conseil d'Etat peut mettre d'office à la retraite un fonctionnaire qui, pour raisons de santé, n'est plus capable de donner convenablement son enseignement. Il peut déléguer cette
 compétence à la conseillère ou au conseiller d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat.
@@ -718,10 +721,10 @@ b) prononcées par la conseillère ou le conseiller d'Etat chargé du départeme
 c) prononcés par le Conseil d'Etat à l'encontre d'un membre du personnel enseignant nommé ou stabilisé :
 4° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le membre du personnel dispose des qualifications professionnelles et
 personnelles requises pour occuper le nouveau poste,
+
 5° la révocation, notamment en cas de violations incompatibles avec la mission éducative.
 2 Lorsqu'il prononce la révocation, le Conseil d'Etat peut stipuler que celle-ci déploie un effet immédiat si l'intérêt public le commande, en dérogation au délai de résiliation ordinaire de
 trois mois pour la fin d'un mois.
-
 Art. 130A(109) Procédure pour sanctions disciplinaires
 1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l'établissement des faits (art. 18 et suivants).
 2 Le Conseil d'Etat peut en tout temps ordonner l'ouverture d'une enquête administrative qu'il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses
@@ -797,9 +800,9 @@ d) un père de famille habitant la commune et désigné par le département;
 e) un membre du corps enseignant primaire.
 Art. 140
 Le Conseil d’Etat a toujours le droit de permuter sans indemnité un fonctionnaire d’une commune dans une autre. Il en avise préalablement les communes intéressées.
+
 Art. 141 (108)
 Art. 142
-
 Les instituteurs ne peuvent, sans l’autorisation du Conseil d’Etat, remplir les fonctions de secrétaire de commune ni exercer une industrie ou un commerce quelconque.
 
 Section 3 Direction des écoles
@@ -876,6 +879,7 @@ Toutes les dispositions contraires à la présente loi sont abrogées.
 Chapitre II Dispositions transitoires
 Art. 165 (84)
 Les candidats entrés aux études pédagogiques avant le 1 er septembre 1992 et qui obtiennent le brevet d’aptitude à l’enseignement sont alors chargés de diriger une classe.
+
 Art. 166 (112) Titres professionnels délivrés
 Les titres professionnels sont délivrés selon l'ancienne loi fédérale sur la formation professionnelle, du 19 avril 1978, et l'accord intercantonal sur la reconnaissance des diplômes de
 fins d'études, du 18 février 1993, jusqu'à l'entrée en vigueur dans les divers pôles des ordonnances fédérales sur la formation professionnelle prises en application de la loi fédérale sur
@@ -1209,5 +1213,9 @@ a. : 11/4, 49A, 56/3 ( d. : 56/4 >> 56/3), chap. IV du titre III, chap. V du tit
 119. n. : 122/5, 122/6, 134B, 154A;
 17.12.2009 16.02.2010
 n.t. : 122/3, 122/4, 134, 134A, 135, 153, 154, 156
-120. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e, 51/2)
+120. n. : 127A
+07.05.2010 06.07.2010
+
+121. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e, 51/2)
+
 18.05.2010 18.05.2010
