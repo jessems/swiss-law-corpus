@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177399/fr"
+version: "2010-07-06"
+source: "https://www.lexfind.ch/tolv/177400/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31598"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ Art. 5 Statut juridique
 2 Ils sont responsables des actes commis par leurs employés dans l’exercice de leur activité, même s’il s’agit d’un membre du personnel nommé ou employé par l’Etat de Genève. (8)
 La loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, s’applique.(11)
 3 Ils sont placés sous la surveillance et le contrôle du Conseil d’Etat, et plus spécialement du département auquel ressortit la santé publique (ci-après : département). Les compétences
-du département de l’instruction publique, de la culture et du sport (32) en matière d’enseignement et de recherche sont réservées.
+du département de l’instruction publique, de la culture et du sport (33) en matière d’enseignement et de recherche sont réservées.
 4 Les budgets, les comptes rendus, les tarifs d’hospitalisation et ceux des soins et des prestations médico-ambulatoires, la nomination et la révocation des employés principaux, les
 règlements internes et statut du personnel doivent être approuvés par le Conseil d’Etat.(8)
 5 Le Conseil d’Etat dresse la liste des employés principaux.
@@ -136,8 +136,10 @@ Art. 10A(30) Professions de la santé
 Les établissements publics médicaux appliquent les dispositions de la loi sur la santé lorsqu’ils engagent du personnel appartenant aux professions de la santé, du 7 avril 2006.
 Art. 11 Limite d’âge
 1 La limite d’âge des membres du personnel des établissements est fixée à 65 ans.
-2 Les médecins qui exercent également une fonction universitaire relèvent, pour cette partie de leurs activités, de l’Université de Genève et sont soumis aux dispositions de la loi sur
-l’université, du 13 juin 2008. (31)
+2 Afin de conserver la collaboration d'un membre de leur personnel difficilement remplaçable à brève échéance, et avec son accord, les conseils d'administration peuvent autoriser,
+dans des cas exceptionnels, la cessation des rapports de service au-delà de l'âge limite, mais pas au-delà de 67 ans.(32)
+3 Les médecins qui exercent également une fonction universitaire relèvent, pour cette partie de leurs activités, de l’Université de Genève et sont soumis aux dispositions de la loi sur
+l’université, du 13 juin 2008. (32)
 Art. 11A(3) Pratique privée
 Bénéficiaires(22)
 
@@ -165,7 +167,7 @@ Ressources
 
 2 Les ressources des établissements se composent :
 a) du produit de la facturation des frais relatifs aux services dispensés;
-b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique, de la culture et du sport (32);
+b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique, de la culture et du sport (33);
 c) des revenus du patrimoine;
 d) d’une subvention d’exploitation et d’une subvention d’investissement fixées chaque année par le Grand Conseil dans le cadre de la loi sur les dépenses et les recettes du
 canton de Genève.
@@ -177,6 +179,7 @@ La facturation et le recouvrement des frais relatifs aux prestations dispensées
 Chapitre VI Services sociaux
 Art. 14 Activités
 1 Les services sociaux des établissements collaborent avec l’administration et les services médicaux dans le cadre de leurs attributions.
+
 2 Ils coordonnent leurs activités avec celles d’autres services sociaux.
 
 Chapitre VII Admission des malades
@@ -258,9 +261,9 @@ n'envisage pas la création d'un poste professoral.
 préavis de 6 mois pour la fin d'un mois. La loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 14 décembre 1997, est applicable
 pour le surplus.
 6 Les prestations des médecins chefs de service exerçant simultanément une fonction universitaire sont soumises à une procédure d'appréciation hospitalo-universitaire définie
+
 conjointement par les Hôpitaux universitaires de Genève et par l'université.
 7 L'appréciation porte sur les aptitudes cliniques, pédagogiques, scientifiques, d'organisation et de gestion.
-
 8 L'université est consultée par les Hôpitaux universitaires de Genève avant toute résiliation de rapports de service d'un médecin chef de service exerçant simultanément une fonction
 universitaire.
 9 La cessation de l'activité professorale entraîne d'office celle de l'exercice des fonctions hospitalières correspondantes.
@@ -397,7 +400,8 @@ n.t. : 20/1a
 n.t. : 9/1, 9/9, 10A, 17;
 a. : chap. VIII, 17A-17E
 31. n.t. : 11/2, 21A bis/3
-32. n.t. : rectification selon 7C/1, B 2 05 (5/3, 12/2b)
+32. n. : (d. : 11/2 >> 11/3) 11/2
+33. n.t. : rectification selon 7C/1, B 2 05 (5/3, 12/2b)
 
 15.09.1988
 
@@ -442,24 +446,26 @@ a. : chap. VIII, 17A-17E
 
 05.10.2001
 25.10.2002
-18.03.200548
-15.12.200551
+18.03.2005
+15.12.2005
 
 01.03.2002
 01.01.2003
 14.05.2005
 14.02.2006
 
-28.02.200652
-07.04.200653
+28.02.2006
+07.04.2006
 
 28.02.2006
 01.09.2006
 
-13.06.200865
-18.05.201069
+13.06.2008
+07.05.2010
+18.05.2010
 
 17.03.2009
+06.07.2010
 18.05.2010
 
 a. loi publiée sous l’ancienne référence
