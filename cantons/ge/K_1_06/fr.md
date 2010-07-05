@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 06"
 title: "Loi sur le réseau de soins et le maintien à domicile"
 lang: "fr"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/179670/fr"
+version: "2010-07-06"
+source: "https://www.lexfind.ch/tolv/179671/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31845"
 format: "pdf"
 ---
@@ -182,7 +182,8 @@ Art. 27 Entrée en vigueur
 
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 Art. 28 Dispositions transitoires
-Le département chargé de la santé dispose d'un délai de 2 ans dès l'entrée en vigueur de la présente loi pour mettre en œuvre le dispositif d'accès aux soins.
+1 Le département chargé de la santé dispose d'un délai de 2 ans dès l'entrée en vigueur de la présente loi pour mettre en œuvre le dispositif d'accès aux soins.
+2 Il constitue un comité de pilotage composé des principaux partenaires du réseau de soins, lequel concourt à l'application de la loi. (1)
 
 RSG
 
@@ -192,10 +193,17 @@ K 1 06
 
 L sur le réseau de soins et le maintien à domicile
 
-Modification : néant
-
 Date d'adoption
-26.06.2008
 
 Entrée en vigueur
+
+26.06.2008
+
 01.02.2010
+
+06.05.2010
+
+06.07.2010
+
+Modification :
+1. n. : 28/2
