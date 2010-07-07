@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 15.03"
 title: "Règlement pour l’organisation du Conseil d’Etat de la République et canton de Genève"
 lang: "fr"
-version: "2005-08-30"
-source: "https://www.lexfind.ch/tolv/171789/fr"
+version: "2010-07-08"
+source: "https://www.lexfind.ch/tolv/171790/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31071"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 25 août 2005
 (Entrée en vigueur : 30 août 2005)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 101 à 129 de la constitution de la République et canton de Genève, du 24 mai 1847,
 vu notamment la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993,
 arrête :
@@ -127,31 +127,31 @@ ou d’absence du canton.
 Art. 21 Récusation
 1 Dans le cas où l’un des conseillers d’Etat ou le chancelier d’Etat est sujet à récusation, le conseil statue.
 2 Il est fait mention de cette circonstance au procès-verbal.
-Art. 22 Ordre du jour des séances
-1 L’ordre du jour des séances ordinaires du Conseil d’Etat, mentionnant le programme de la journée, s’inscrit dans la classification suivante :
-0 Thème du jour, soit tout sujet de nature politique ou d’intérêt général sur lequel le Conseil d’Etat entend avoir un échange et conduire une réflexion commune, sans pour autant
-que le débat soit nécessairement suivi d’une prise de décision.
-1 Affaires urgentes, soit tout sujet devant faire impérativement l’objet d’une décision immédiate dont le degré d’urgence est évalué par le président ou la présidente du Conseil
-d’Etat, sur requête du département rapporteur.
-2.1 Affaires administratives, soit toute décision portant sur un objet courant ou de nature répétitive.
-2.2 Affaires ordinaires, soit toute décision portant sur un objet pouvant présenter un intérêt de nature transversale et qui nécessite une information préalable des membres du
-conseil.
-3 Objets soumis à l’ordre du jour , soit tout objet à caractère normatif ou destiné à être porté à l’ordre du jour du Grand Conseil, à l’exception des projets de réponse aux
-interpellations urgentes écrites.
-4 Objets en suspens.
-5 Questions de politique générale , soit tout sujet de nature politique ou d’intérêt général, sur lequel le Conseil d’Etat entend avoir un échange préalable à la prise de décision.
-5.1 Politique générale – débats.
-5.2 Politique générale – informations.
-6 Grand Conseil, soit l’examen de l’ordre du jour des sessions du Grand Conseil.
-7 Affaires protocolaires, courriers, relations avec le Grand Conseil et procès-verbaux.
-7.1 Affaires protocolaires, soit examen des sollicitations et désignation des représentations du Conseil d’Etat.
-7.2 Courrier introduit en Conseil d’Etat , soit désignation des départements rapporteurs et co-rapporteurs.
-7.3 Relations Conseil d’Etat / Grand Conseil.
-7.3.1 Objets transmis au Conseil d’Etat par le Grand Conseil , soit désignation des départements rapporteurs et co-rapporteurs.
-7.3.2 Réponses aux interpellations urgentes écrites du Grand Conseil, soit examen et validation des projets soumis par les départements rapporteurs.
-7.4 Procès-verbaux des séances précédentes.
-2 En tout temps, un membre du conseil peut demander le renvoi ou le retrait d’un objet inscrit à l’ordre du jour d’une séance ordinaire.
-3 Les délais d’inscription à l’ordre du jour sont fixés par extrait de procès-verbal.
+Art. 22(1) Ordre du jour des séances
+1 L'ordre du jour des séances ordinaires du Conseil d'Etat, mentionnant le programme de la journée, s'inscrit dans la classification suivante :
+0 Thème du jour, soit tout sujet de nature politique ou d'intérêt général sur lequel le Conseil d'Etat entend conduire une réflexion commune ou nécessitant l'audition d'experts,
+sans que le débat soit suivi d'une prise de décision.
+1 Procès-verbal de la séance précédente, pour adoption.
+2 Affaires en suspens :
+2.1 Objets du Conseil d'Etat en suspens , pour examen.
+2.2 Courriers entrants en suspens , pour examen.
+3 Courriers entrants, pour validation des départements désignés rapporteurs et co-rapporteurs.
+4 Affaires urgentes, soit tout sujet devant faire impérativement l'objet d'une décision immédiate dont le degré d'urgence est évalué par le président ou la présidente du Conseil
+d'Etat, sur requête du département rapporteur.
+5 Affaires courantes et administratives, soit toute décision portant sur un objet courant, dont le contenu présente un intérêt de nature :
+– transversale ou politique et qui nécessite une information préalable des membres du Conseil d’Etat (affaire courante) ou
+– administrative et répétitive (affaire administrative).
+6 Textes législatifs et réglementaires du Conseil d'Etat, soit tout objet à caractère normatif émanant du Conseil d'Etat.
+7 Grand Conseil :
+7.1 Préparation et suivi des sessions , soit l'examen de l'ordre du jour et le suivi des sessions du Grand Conseil.
+7.2 Attribution des objets parlementaires reçus , soit la validation des départements désignés rapporteurs et co-rapporteurs.
+7.3 Réponses aux objets parlementaires et rapports divers, soit toute réponse du Conseil d'Etat à un objet parlementaire et tout rapport divers destinés à être portés à l'ordre
+du jour du Grand Conseil.
+8 Politiques générales, soit tout sujet de nature politique ou d'intérêt général, sur lequel le Conseil d'Etat entend avoir un échange préalable à la prise de décision.
+9 Affaires protocolaires, soit examen des sollicitations et désignation des représentations du Conseil d'Etat.
+10 Point de presse, soit l'approbation du contenu et des modalités de la communication gouvernementale en lien avec l'ordre du jour.
+2 En tout temps, un membre du Conseil d’Etat peut demander le renvoi ou le retrait d'un objet inscrit à l'ordre du jour d'une séance ordinaire.
+3 Les modalités de préparation des affaires portées à l'ordre du jour et les délais d'inscription sont fixés par extrait de procès-verbal.
 Art. 23 Ordre protocolaire
 Le président occupe le siège central. Le vice-président siège à sa droite. Le doyen de fonction siège à sa gauche. Les autres membres du conseil prennent place alternativement à
 droite et à gauche de la présidence par ordre d’ancienneté d’élection, le benjamin d’élection et éventuellement d’âge siégeant toujours à la dernière place à la gauche du président.
@@ -176,8 +176,8 @@ Art. 28 Procès-verbal
 1 Le chancelier d’Etat rédige le procès-verbal des séances du Conseil d’Etat.
 2 Ce procès-verbal doit contenir :
 a) les noms des conseillers d’Etat présents;
-b) l’énoncé de tous les objets introduits;
 
+b) l’énoncé de tous les objets introduits;
 c) l’énoncé de toutes les décisions prises, le résultat de tous les votes et, cas échéant, l’opposition formalisée d’un membre du conseil à l’égard d’une décision prise.
 3 Il ne contient d’autres développements qu’en vertu d’une décision spéciale.
 4 Pour le surplus, les débats du conseil ne sont pas verbalisés.
@@ -227,7 +227,7 @@ Art. 35 Séance d’installation du nouveau Conseil d’Etat
 
 Chapitre VIII Dispositions finales et transitoires
 Art. 36 Clause abrogatoire
-Le règlement pour le Conseil d’Etat de la République et canton de Genève, du 15 octobre 1929 , est abrogé.
+Le règlement pour le Conseil d’Etat de la République et canton de Genève, du 15 octobre 1929, est abrogé.
 Art. 37 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -239,10 +239,17 @@ B 1 15.03
 
 R pour l’organisation du Conseil d’Etat de la République et canton de Genève
 
-Modification : néant
-
 Date d'adoption
-25.08.2005
 
 Entrée en vigueur
+
+25.08.2005
+
 30.08.2005
+
+30.06.2010
+
+08.07.2010
+
+Modification :
+1. n.t. : 22
