@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.720"
 title: "Règlement d'exécution de la loi cantonale sur les marchés publics"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/55457/fr"
+version: "2010-07-08"
+source: "https://www.lexfind.ch/tolv/55459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10447"
 format: "pdf"
 ---
@@ -18,10 +18,12 @@ Règlement d'exécution
 de la loi cantonale sur les marchés publics (RELCMP)
 
 Etat au
-24 mai 2006
+8 juillet 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi cantonale sur les marchés publics (LCMP), du 23 mars 19991);
+1)
+
+vu la loi cantonale sur les marchés publics (LCMP), du 23 mars 1999 ;
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
 arrête:
@@ -56,13 +58,17 @@ soumis aux
 accords
 internationaux
 
-Art. 34) Les marchés publics soumis aux accords internationaux selon les
+Art. 3 Les marchés publics soumis aux accords internationaux selon les
 annexes 1a et 1b de l'Accord intercantonal sur les marchés publics (AIMP),
 des 25 novembre 1994 et 15 mars 2001, sont en principe adjugés selon la
 procédure ouverte ou sélective, lorsque leur valeur, sans la taxe sur la valeur
 ajoutée (TVA), est égale ou supérieure à:
 
-FO 1999 No 87
+4)
+
+o
+
+FO 1999 N 87
 1)
 RSN 601.72
 2)
@@ -70,7 +76,7 @@ Teneur selon A du 2 juillet 2004 (FO 2004 N° 52) et A du 24 mai 2006 (FO 2006 N
 3)
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 4)
-Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
+Teneur selon A du 2 juillet 2004 (FO 2004 N° 52) et A du 8 juillet 2010 (FO 2010 N° 28)
 
 1
 
@@ -79,7 +85,7 @@ Valeurs-seuils selon les dispositions des traités internationaux
 a) Accord relatif aux marchés publics (OMC)
 ADJUDICATEUR
 
-VALEURS-SEUILS EN CHF (Valeurs-seuils en DTS)
+VALEURS-SEUILS EN CHF
 marchés de
 construction
 (valeur totale)
@@ -92,14 +98,11 @@ services
 
 Cantons
 
-9.575.000
-(5.000.000)
+8.700.000
 
-383.000
-(200.000)
+350.000
 
-383.000
-(200.000)
+350.000
 
 Autorités/entreprises
 publiques dans les secteurs
@@ -107,14 +110,11 @@ de l'eau, de l'énergie, des
 transports et des
 télécommunications
 
-9.575.000
-(5.000.000)
+8.700.000
 
-766.000
-(400.000)
+700.000
 
-766.000
-(400.000)
+700.000
 
 b) En vertu de l'accord entre la Communauté européenne et la Confédération,
 les adjudicateurs suivants sont également soumis aux dispositions des
@@ -141,11 +141,14 @@ Entreprises publiques ou
 privées ayant des droits
 spéciaux ou exclusifs dans
 le secteur des
+5)
 télécommunications
+
+5)
 
 2
 
-VALEURS-SEUILS EN CHF (Valeurs-seuils en Euro)
+VALEURS-SEUILS EN CHF
 marchés de
 construction
 (valeur totale)
@@ -156,41 +159,32 @@ fournitures
 marchés de
 services
 
-9.575.000
-(6.000.000)
+8.700.000
 
-383.000
-(240.000)
+350.000
 
-383.000
-(240.000)
+350.000
 
-9.575.000
-(6.000.000)
+8.700.000
 
-766.000
-(480.000)
+700.000
 
-766.000
-(480.000)
+700.000
 
 8.000.000
-(5.000.000)
 
-650.000
-(400.000)
+640.000
 
-650.000
-(400.000)
+640.000
 
 8.000.000
-(5.000.000)
 
 960.000
-(600.000)
 
 960.000
-(600.000)
+
+Ce secteur est exempté (ordonnance du DETEC sur l'exemption du droit des marchés
+publics, spécialement annexe, RS 172.056.111)
 
 601.720
 b) marchés non
@@ -198,7 +192,9 @@ soumis aux
 accords
 internationaux
 
-Art. 3a5) Les marchés publics non soumis aux accords internationaux selon
+6)
+
+Art. 3a Les marchés publics non soumis aux accords internationaux selon
 l'annexe 2 de l'Accord intercantonal sur les marchés publics (AIMP), des 25
 novembre 1994 et 15 mars 2001, peuvent être adjugés selon la procédure
 ouverte ou sélective, d'invitation ou de gré à gré, lorsque leur valeur, sans la
@@ -208,6 +204,10 @@ Valeurs-seuils et procédures applicables aux marchés non soumis
 aux traités internationaux
 CHAMP
 D'APPLICATION
+
+FOURNITURES
+(valeurs-seuils en
+CHF)
 
 SERVICES
 (valeurs-seuils
@@ -254,40 +254,42 @@ dès 250.000
 
 dès 500.000
 
-Procédure
-ouverte / sélective
+Procédure ouverte
+/ sélective
 c) méthode de
 calcul de la
 valeur des
 marchés de
 construction
 
-FOURNITURES
-(valeurs-seuils en
-CHF)
-
-Art. 3b6) 1Par gros-œuvre, on entend tous les travaux nécessaires à la
+Art. 3b7) 1Par gros-œuvre, on entend tous les travaux nécessaires à la
 structure porteuse d'une construction; les autres travaux relèvent du secondœuvre.
+
+d) méthode de
+calcul de la
+valeur des
+marchés de
+fournitures et
+de services
+
+Art. 3c
+Si plusieurs marchés de fournitures ou de prestations de services
+identiques sont passés ou si un marché de fournitures ou de prestations de
+services est subdivisé en plusieurs marchés séparés de nature identique
+(lots), la valeur du marché est calculée:
+
 2
 
 Si la réalisation de l'ouvrage implique l'adjudication de plusieurs marchés de
 construction, leur valeur totale est déterminante, à l'exclusion des marchés de
 construction non soumis aux accords internationaux pour lesquels chaque
 marché est calculé selon sa propre valeur (CFC à trois chiffres).
+8)
 
-d) méthode de
-Art. 3c7) 1Si plusieurs marchés de fournitures ou de prestations de services
-calcul de la
-identiques sont passés ou si un marché de fournitures ou de prestations de
-valeur des
-services est subdivisé en plusieurs marchés séparés de nature identique (lots),
-marchés de
-fournitures et de la valeur du marché est calculée:
-services
+1
 
 a) soit selon la valeur totale effective des marchés répétitifs passés au cours
 des douze derniers mois;
-
 b) soit selon la valeur estimée des marchés répétitifs au cours de l'exercice ou
 dans les douze mois qui suivent le premier marché.
 2
@@ -301,12 +303,10 @@ Pour les marchés de fournitures et de prestations de services sous la forme
 de crédit-bail (leasing), location ou location-vente, de même que pour les
 marchés qui ne prévoient pas expressément un prix total, la valeur du marché
 est calculée comme suit:
-a) dans le cas de marchés de durée déterminée, la valeur totale pour toute la
-durée du contrat, si celle-ci est inférieure ou égale à douze mois, ou la
 
-5)
 6)
 7)
+8)
 
 Introduit par A du 2 juillet 2004 (FO 2004 N° 52)
 Introduit par A du 2 juillet 2004 (FO 2004 N° 52)
@@ -315,13 +315,21 @@ Introduit par A du 2 juillet 2004 (FO 2004 N° 52)
 3
 
 601.720
+a)
+dans le cas de marchés de durée déterminée, la valeur totale pour
+toute la durée du contrat, si celle-ci est inférieure ou égale à douze mois, ou la
 valeur totale, y compris la valeur résiduelle estimée, si leur durée dépasse
 douze mois;
 b) dans le cas de contrats de durée indéterminée, l'acompte mensuel multiplié
 par 48.
 e) exceptions
 
-Art. 48) 1Les marchés publics peuvent être adjugés directement, sans appel
+9)
+
+1
+
+Art. 4
+Les marchés publics peuvent être adjugés directement, sans appel
 d'offres, selon la procédure de gré à gré, indépendamment de leur valeur,
 lorsque l'une des conditions suivantes est remplie:
 a) aucune offre n'est présentée dans le cadre de la procédure ouverte ou
@@ -360,16 +368,17 @@ base;
 j) le pouvoir adjudicateur peut acquérir des biens à un prix nettement inférieur
 aux prix usuels à la faveur d'une offre avantageuse limitée dans le temps,
 notamment en cas de liquidation.
-k) le pouvoir adjudicateur déclare par avance son intention d'adjuger le
-marché au lauréat d'un concours de projet ou portant sur les études et la
-réalisation.
-8)
+
+9)
 
 4
 
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 
 601.720
+k) le pouvoir adjudicateur déclare par avance son intention d'adjuger le
+marché au lauréat d'un concours de projet ou portant sur les études et la
+réalisation.
 2
 
 Lorsqu'un marché public soumis aux accords internationaux est adjugé de gré
@@ -379,11 +388,11 @@ marché, ainsi que le cas d'adjudication de gré à gré retenu.
 Procédure de gré
 à gré
 
-Art. 4a9)
+Art. 4a10)
 
 Indépendance
 
-Art. 510) Ne sont pas considérés comme indépendants du
+Art. 511) Ne sont pas considérés comme indépendants du
 adjudicateur, notamment, les soumissionnaires ou les candidats:
 
 pouvoir
@@ -394,7 +403,7 @@ b) dont l'exploitation est subventionnée par le pouvoir adjudicateur.
 Conditions locales
 de travail
 
-Art. 611) 1Dans les marchés publics de construction, le soumissionnaire ou le
+Art. 612) 1Dans les marchés publics de construction, le soumissionnaire ou le
 candidat doit établir qu'il respecte les conditions locales de travail.
 2
 
@@ -427,35 +436,38 @@ CHAPITRE 2
 Organisation de concours
 En général
 
-Art. 812) 1Dans les limites fixées par la loi et le présent règlement, le pouvoir
+Art. 813) 1Dans les limites fixées par la loi et le présent règlement, le pouvoir
 adjudicateur définit la procédure de concours selon les cas.
 2
 
 Il se réfère aux règles appliquées par les organisations professionnelles
 contenues, notamment, dans le règlement des concours d'architecture et
 d'ingénierie SIA 142.
+
+10)
+
+Abrogé par A du 25 mai 2005 (FO 2005 N° 40)
+Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
+12)
+Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
+13)
+Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
+11)
+
+5
+
+601.720
 Genres de
 concours
 
-Art. 9 1Les concours se répartissent en concours d'études et concours
+1
+
+Art. 9 Les concours se répartissent en concours d'études et concours
 portant sur les études et la réalisation.
 2
 
 Les concours d'études comprennent:
 
-9)
-
-Abrogé par A du 25 mai 2005 (FO 2005 N° 40)
-Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
-11)
-Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
-12)
-Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
-10)
-
-5
-
-601.720
 a) les concours d'idées, qui permettent d'obtenir des propositions de solutions
 pour des tâches décrites et délimitées de manière générale;
 b) les concours de projets, qui permettent d'obtenir des propositions de
@@ -469,7 +481,12 @@ permettre l'adjudication des activités liées à ces tâches.
 Procédures
 applicables
 
-Art. 1013) 1Lorsqu'ils ont pour objet un marché public soumis à un accord
+14)
+
+1
+
+Art. 10
+Lorsqu'ils ont pour objet un marché public soumis à un accord
 international, les concours sont en principe organisés selon les règles de la
 procédure ouverte ou sélective, conformément à l'article 3.
 2
@@ -480,7 +497,9 @@ l'article 3a.
 Travaux
 préparatoires
 
-Art. 11 1Pour préparer le concours, le pouvoir adjudicateur peut recourir aux
+1
+
+Art. 11 Pour préparer le concours, le pouvoir adjudicateur peut recourir aux
 conseils de spécialistes externes, notamment en ce qui concerne:
 a) le choix de la procédure;
 b) l'élaboration du programme de concours;
@@ -517,8 +536,7 @@ d'inscriptions indique:
 a) le nom et l'adresse du pouvoir adjudicateur;
 b) les délais d'inscription et de présentation;
 c) l'entité auprès de laquelle les documents peuvent être obtenus et leur prix.
-
-13)
+14)
 
 6
 
@@ -530,17 +548,17 @@ Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 En procédure sélective, l'appel d'inscriptions indique également le nombre de
 participants admis à la procédure de concours proprement dite et les critères
 de sélection.
-Encouragement de Art. 14
-la relève
+Encouragement
+de la relève
 
-Dans le cas des concours de projets lancés selon la procédure
+Art. 14 Dans le cas des concours de projets lancés selon la procédure
 sélective, il peut être prévu dans l'appel d'offres qu'une partie des
 soumissionnaires invités à présenter un projet soient de jeunes professionnels
 de la branche.
 
 Anonymat
 
-Art. 1514) 1Exception faite des mandats d'étude parallèles, les projets doivent
+Art. 1515) 1Exception faite des mandats d'étude parallèles, les projets doivent
 être présentés de manière anonyme.
 2
 
@@ -577,11 +595,11 @@ moitié au moins de ceux-ci doit être indépendante du pouvoir adjudicateur.
 
 Les membres du jury doivent être indépendants des participants au concours.
 Les motifs de récusation prévus à l'article 11 de la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 197915), sont applicables par
+juridiction administratives (LPJA), du 27 juin 197916), sont applicables par
 analogie.
 b) tâches
 
-Art. 1816) 1Le jury approuve le programme du concours et juge les projets
+Art. 1817) 1Le jury approuve le programme du concours et juge les projets
 présentés.
 2
 
@@ -598,13 +616,13 @@ experts
 Art. 19 Le jury peut recourir à des experts pour l'examen de questions
 particulières.
 
-14)
+15)
 
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 RSN 152.130
-16)
+17)
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
-15)
+16)
 
 7
 
@@ -612,21 +630,25 @@ Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 d) classement et
 prix
 
-Art. 20 1Le jury établit un classement des projets conformes aux conditions
+1
+
+Art. 20 Le jury établit un classement des projets conformes aux conditions
 formelles.
 2
 
 Dans le cas des concours portant sur les études et la réalisation, il peut
-également classer des projets qui diffèrent du programme de concours sur des
-points essentiels pour autant qu'il en décide ainsi à l'unanimité et que cette
-possibilité soit prévue par le programme du concours.
+également classer des projets qui diffèrent du programme de concours sur
+des points essentiels pour autant qu'il en décide ainsi à l'unanimité et que
+cette possibilité soit prévue par le programme du concours.
 3
 
 Il ne peut attribuer des prix que pour des projets conformes au programme.
 
 Droits d'auteur
 
-Art. 21 1Dans tous les concours, les participants conservent leurs droits
+1
+
+Art. 21 Dans tous les concours, les participants conservent leurs droits
 d'auteur sur les projets qu'ils ont présentés.
 2
 
@@ -637,7 +659,12 @@ découlant du
 concours
 a) en général
 
-Art. 2217) 1Le concours d'idées préqualifie son lauréat pour une éventuelle
+18)
+
+1
+
+Art. 22
+Le concours d'idées préqualifie son lauréat pour une éventuelle
 étape ultérieure, mais ne lui confère aucun droit à l'adjudication d'un marché
 d'étude supplémentaire.
 2
@@ -675,12 +702,14 @@ Procédure d'adjudication
 Section 1: Appel d'offres
 Publications
 
-Art. 2518) Dans la procédure ouverte et la procédure sélective, l'appel d'offres
+19)
+
+Art. 25
+Dans la procédure ouverte et la procédure sélective, l'appel d'offres
 est publié au minimum dans la Feuille officielle et sur le site Internet des
 collectivités publiques suisses consacré aux marchés publics.
-
-17)
 18)
+19)
 
 8
 
@@ -691,7 +720,7 @@ Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 Présentation de
 l'offre
 
-Art. 2619) 1Le pouvoir adjudicateur peut demander, pour autant qu'il l'indique
+Art. 2620) 1Le pouvoir adjudicateur peut demander, pour autant qu'il l'indique
 dans l'appel d'offres ou dans le dossier de soumission, que le prix de l'offre lui
 parvienne sous enveloppe séparée.
 2
@@ -703,7 +732,7 @@ techniques requis sont satisfaits.
 
 A défaut, l'offre n'est pas prise en considération pour l'adjudication.
 
-Examen des offres Art. 26a20)
+Examen des offres Art. 26a21)
 
 1
 
@@ -711,7 +740,6 @@ Dans toutes les procédures de marchés publics, une offre peut
 être éliminée si, malgré une aptitude reconnue du soumissionnaire et bien que
 satisfaisant au cahier des charges, elle ne satisfait pas aux critères techniques
 requis.
-
 2
 
 Les critères techniques requis par le pouvoir adjudicateur ont notamment trait
@@ -736,8 +764,8 @@ Il ne devra pas être exigé ou mentionné de marques de fabrique ou de
 commerce, de brevets, de modèles ou de types particuliers, ni d'origines ou de
 producteurs de produits ou de services déterminés, à moins qu'il n'existe pas
 d'autre moyen suffisamment précis ou intelligible de décrire les conditions du
-marché et à la condition que des termes tels que "ou l'équivalent" figurent dans
-la documentation relative à l'appel d'offres.
+marché et à la condition que des termes tels que "ou l'équivalent" figurent
+dans la documentation relative à l'appel d'offres.
 3
 
 Si un soumissionnaire s'écarte de ces normes, il doit démontrer l'équivalence
@@ -757,23 +785,26 @@ tenant compte de la complexité du marché, de l’importance des marchés de
 sous-traitance, ainsi que du temps nécessaire pour transmettre les demandes
 ou les offres.
 
-Marchés soumis
-aux accords
-internationaux
-
-Art. 2921) 1Pour les marchés publics soumis aux accords internationaux, les
-délais ne peuvent être inférieurs à:
-19)
+20)
+21)
 
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 Introduit par A du 2 juillet 2004 (FO 2004 N° 52)
-21)
-Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
-20)
 
 9
 
 601.720
+Marchés soumis
+aux accords
+internationaux
+
+22)
+
+1
+
+Art. 29
+Pour les marchés publics soumis aux accords internationaux, les
+délais ne peuvent être inférieurs à:
 a) 40 jours depuis l’appel d’offres pour la remise d’une offre en cas de
 procédure ouverte;
 b) 25 jours depuis l’appel d’offres pour une demande de participation à une
@@ -813,7 +844,7 @@ soumis aux
 accords
 internationaux
 
-Art. 3022) 1En règle générale, pour les marchés publics non soumis aux
+Art. 3023) 1En règle générale, pour les marchés publics non soumis aux
 accords internationaux, les délais ne peuvent pas être inférieurs à 20 jours. Ils
 sont fixés de la manière suivante:
 a) 20 jours depuis l’appel d’offres, pour la remise d’une offre en cas de
@@ -828,13 +859,6 @@ offre en procédure sélective avec listes permanentes.
 Ces délais sont en principe prolongés lorsque le dossier de soumission n'est
 pas disponible dans les 5 jours suivant l'appel d'offres ou l'invitation à remettre
 une offre.
-Procédures
-d'invitation et de
-gré à gré
-
-Art. 3123) Dans les procédures d'invitation et de gré à gré, les délais ne
-peuvent être inférieurs à 10 jours dès l'invitation faite aux soumissionnaires à
-remettre une offre.
 
 22)
 23)
@@ -845,10 +869,21 @@ Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 
 601.720
+Procédures
+d'invitation et de
+gré à gré
+
+24)
+
+Art. 31
+Dans les procédures d'invitation et de gré à gré, les délais ne
+peuvent être inférieurs à 10 jours dès l'invitation faite aux soumissionnaires à
+remettre une offre.
+
 Section 3: Critères d'aptitude
 Définition
 
-Art. 3224) 1En procédure ouverte ou sélective, le pouvoir adjudicateur définit
+Art. 3225) 1En procédure ouverte ou sélective, le pouvoir adjudicateur définit
 au moins deux critères d'aptitude objectifs concernant notamment les
 capacités professionnelles, financières, économiques, techniques et
 organisationnelles.
@@ -858,7 +893,7 @@ En procédure d'invitation ou de gré à gré, le pouvoir adjudicateur peut
 renoncer à définir les critères d'aptitude.
 Contrôle
 
-Art. 32a25) 1Quelle que soit la procédure choisie, ouverte, sélective,
+Art. 32a26) 1Quelle que soit la procédure choisie, ouverte, sélective,
 d'invitation ou de gré à gré, le pouvoir adjudicateur s'assure que le
 soumissionnaire ou le candidat est apte à exécuter la prestation requise.
 2
@@ -869,7 +904,7 @@ découlant du droit de la protection de l'environnement.
 Moyens
 d'évaluation
 
-Art. 3326) 1Quelle que soit la procédure choisie, ouverte, sélective, d'invitation
+Art. 3327) 1Quelle que soit la procédure choisie, ouverte, sélective, d'invitation
 ou de gré à gré, le pouvoir adjudicateur peut, pour évaluer l'aptitude des
 soumissionnaires ou des candidats, leur demander préalablement un
 engagement sur l’honneur que tous les critères d’aptitude requis sont satisfaits
@@ -890,8 +925,10 @@ l’article 29 de la loi sont appelés à fournir tous les documents requis.
 Listes
 permanentes
 
-Art. 34 1Le Conseil d’Etat peut décider l’introduction de listes permanentes de
-soumissionnaires qualifiés.
+1
+
+Art. 34 Le Conseil d’Etat peut décider l’introduction de listes permanentes
+de soumissionnaires qualifiés.
 2
 
 Il arrête les dispositions d'exécution nécessaires.
@@ -899,27 +936,28 @@ Il arrête les dispositions d'exécution nécessaires.
 Section 4: Dossier de soumission
 Contenu
 
-Art. 3527) En plus des documents et informations prévus à l'article 18 de la loi,
+Art. 3528) En plus des documents et informations prévus à l'article 18 de la loi,
 le dossier de soumission désigne les entités qui fournissent des
 renseignements sur les dispositions de protection du travail et les conditions
 de travail ainsi que sur les critères environnementaux applicables sur le lieu
-d'exécution des travaux, des contrats collectifs de travail, des contrats de
-travail et les conditions de travail ordinaires, ou en leur absence, les
-prescriptions usuelles de la branche.
-
 24)
 
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
-Introduit par A du 2 juillet 2004 (FO 2004 N° 52)
-26)
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
+26)
+Introduit par A du 2 juillet 2004 (FO 2004 N° 52)
 27)
+Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
+28)
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 25)
 
 11
 
 601.720
+d'exécution des travaux, des contrats collectifs de travail, des contrats de
+travail et les conditions de travail ordinaires, ou en leur absence, les
+prescriptions usuelles de la branche.
 Consultation
 
 Art. 36 Le pouvoir adjudicateur indique aux soumissionnaires l'endroit où le
@@ -937,7 +975,12 @@ Il accorde au besoin un délai supplémentaire pour le dépôt de l'offre.
 Section 5: Adjudication
 Critères
 
-Art. 3828) 1Pour l'évaluation de l'offre économiquement la plus avantageuse,
+29)
+
+1
+
+Art. 38
+Pour l'évaluation de l'offre économiquement la plus avantageuse,
 le pouvoir adjudicateur applique les critères définis dans le dossier de
 soumission.
 2
@@ -948,7 +991,9 @@ soumissionnaire qui sera l'adjudicataire du marché.
 Motivation de la
 décision
 
-Art. 3929)
+30)
+
+Art. 39
 choix.
 
 1
@@ -998,15 +1043,9 @@ protection des travailleurs et les conditions de travail et de salaire.
 Les autorités chargées d'appliquer le droit du travail contrôlent le respect des
 dispositions relatives à la protection des travailleurs. Le pouvoir adjudicateur
 peut les consulter avant l'adjudication du marché.
-3
 
-Le pouvoir adjudicateur peut en tout temps effectuer ou faire effectuer des
-contrôles en matière de conditions de travail. Cette tâche peut être confiée à
-une autorité de surveillance ou une autre instance compétente, notamment un
-organe paritaire institué par une convention collective de travail.
-
-28)
 29)
+30)
 
 12
 
@@ -1014,6 +1053,12 @@ Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 
 601.720
+3
+
+Le pouvoir adjudicateur peut en tout temps effectuer ou faire effectuer des
+contrôles en matière de conditions de travail. Cette tâche peut être confiée à
+une autorité de surveillance ou une autre instance compétente, notamment un
+organe paritaire institué par une convention collective de travail.
 4
 
 Le pouvoir adjudicateur peut en tout temps effectuer ou faire effectuer des
@@ -1022,7 +1067,7 @@ tâche est confiée à l'office de la politique familiale et de l'égalité.
 Critère
 environnemental
 
-Art. 41a30) 1Le pouvoir adjudicateur stipule dans le contrat que le
+Art. 41a31) 1Le pouvoir adjudicateur stipule dans le contrat que le
 soumissionnaire choisi a l'obligation de respecter les dispositions découlant du
 droit de la protection de l'environnement applicable au lieu d'exécution du
 marché et d'astreindre par contrat ses sous-traitants à observer lesdites
@@ -1041,7 +1086,7 @@ Statistiques
 a) règles
 générales
 
-Art. 4231) 1Pour les marchés publics soumis aux accords internationaux, le
+Art. 4232) 1Pour les marchés publics soumis aux accords internationaux, le
 pouvoir adjudicateur est tenu d'établir des statistiques.
 2
 
@@ -1078,25 +1123,28 @@ communaux
 Art. 44 Les communes remettent au service économique les informations
 concernant leurs marchés publics.
 
+31)
+32)
+
+Introduit par A du 2 juillet 2004 (FO 2004 N° 52)
+Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
+
+13
+
+601.720
 Archivage
 
-Art. 44a32) 1Les pouvoirs adjudicateurs doivent conserver les dossiers relatifs
+33)
+
+1
+
+Art. 44a
+Les pouvoirs adjudicateurs doivent conserver les dossiers relatifs
 aux marchés publics durant trois ans au minimum, dès la fin de la procédure.
 2
 
 Les dossiers comprennent:
 
-30)
-
-Introduit par A du 2 juillet 2004 (FO 2004 N° 52)
-Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
-32)
-Introduit par A du 2 juillet 2004 (FO 2004 N° 52)
-31)
-
-13
-
-601.720
 a) l'appel d'offres;
 b) les documents d'appels d'offres;
 c) le procès-verbal d'ouverture des offres;
@@ -1112,16 +1160,21 @@ La loi sur les archives de l'Etat est au surplus réservée.
 CHAPITRE 5
 Dispositions finales
 Art. 45
-2
 
 1
 
 Le présent règlement entre immédiatement en vigueur.
 
+2
+
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+33)
+
 14
+
+Introduit par A du 2 juillet 2004 (FO 2004 N° 52)
 
 601.720
 ANNEXE (art. 33)
