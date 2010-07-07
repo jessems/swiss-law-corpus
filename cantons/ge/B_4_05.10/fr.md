@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/169766/fr"
+version: "2010-07-08"
+source: "https://www.lexfind.ch/tolv/169768/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 7 décembre 2009
 (Entrée en vigueur : 7 décembre 2009 à 20 heures)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 118 et 119 de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993;
 vu l’article 7C de la loi sur la forme, la publication et la promulgation des actes officiels, du 8 décembre 1956,
@@ -33,27 +33,29 @@ d) constructions et technologies de l’information;
 e) intérieur et mobilité;
 f) solidarité et emploi;
 g) affaires régionales, économie et santé.
-Art. 2 Chancellerie d’Etat (CHA)
+Art. 2 (3) Chancellerie d’Etat (CHA)
 1 La chancellerie d’Etat comprend :
 a) le secrétariat général, qui comprend :
-1° les ressources humaines et traducteurs-jurés,(1)
-2° les finances, administration et logistique, qui comprend :
-– le centre de documentation et publication,
-3° l’organisation et systèmes d’information, qui comprend :
-– le dépouillement centralisé et récapitulation des résultats des scrutins,
-4° le contrôle interne et la sécurité,
-5° le soutien au collège des secrétaires généraux,
-6° les attachés aux questions fédérales;
-b) la direction des affaires juridiques, qui comprend :
+1° le service administratif et ressources humaines,
+2° la direction du support et des opérations de vote, qui comprend :
+– le service des finances,
+– le service de la logistique,
+– le service organisation et systèmes d’information,
+– le service des votations et élections,
+– le dépouillement centralisé,
+3° le contrôle interne;
+b) le service communication et information, qui comprend :
+– le centre de documentation et publications;
+c) la direction des affaires juridiques, qui comprend :
 1° le service de la législation,
 2° la section des recours au Conseil d’Etat,
 3° le greffe de la Cour d’appel de la magistrature;
-c) le service administratif du Conseil d’Etat;
-d) le service du protocole;
-e) le service communication et information;
-f) le service des votations et élections.
-2 Est rattaché administrativement à la chancellerie :
-– le groupe de confiance.
+d) le service administratif du Conseil d’Etat;
+e) le service du protocole;
+f) les attachés aux questions fédérales.
+2 Sont rattachés administrativement à la chancellerie d’Etat :
+a) le groupe de confiance;
+b) le préposé à la protection des données et à la transparence.
 Art. 3 Finances (DF)
 1 Le département des finances comprend :
 a) le secrétariat général, qui comprend :
@@ -107,9 +109,9 @@ b) le secrétariat général, qui comprend :
 – le service de la restauration scolaire,
 6° le service de la recherche en éducation,
 7° le service cantonal de la culture,
+
 8° le service Le Point,
 9° le service de l'enseignement privé,
-
 10° la coordination du sport;
 c) la direction générale de l'office de la jeunesse, qui comprend :
 1° le service de protection des mineurs,
@@ -126,11 +128,8 @@ d) la direction générale de l’office médico-pédagogique
 – l’unité d’enseignement et de recherche;
 e) la direction générale de l'enseignement primaire, qui comprend :
 – les 90 établissements scolaires;
-f) la direction générale du cycle d'orientation (secondaire I) :
-1° qui comprend :
-– les 20 établissements scolaires,
-2° dont dépend :
-– l'institut de formation des maîtres et maîtresses de l'enseignement secondaire, qui dépend également de la direction générale de l'enseignement post-obligatoire;
+f) la direction générale du cycle d'orientation (secondaire I), qui comprend :
+– les 20 établissements scolaires; (2)
 g) la direction générale de l'enseignement post-obligatoire (secondaire II et tertiaire non HES), qui comprend :
 1° les 12 établissements du collège de Genève y compris le collège pour adultes,
 2° les 3 établissements de l'école de culture générale y compris l'école de culture générale pour adultes,
@@ -186,7 +185,7 @@ e) l'office cantonal de la population, qui comprend :
 3° la direction cantonale de l'état civil,
 4° le service cantonal des naturalisations;
 f) le service cantonal des objets trouvés;
-g) la direction générale de l'environnement, qui comprend :
+g) l’office de l’environnement, qui comprend : (3)
 1° le service d'étude de l'impact sur l'environnement,
 2° le service de géologie, sols et déchets,
 3° le service de protection de l'air,
@@ -224,18 +223,19 @@ a) le secrétariat général, qui comprend :
 – les ressources humaines,
 – la logistique,
 – l'organisation et les systèmes d'information,
-2° la planification et le contrôle interne;
-b) l'office des autorisations de construire, qui comprend :
-1° le service juridique,
-2° le service des autorisations de construire,
-3° le service d'inspection des chantiers,
-4° le service de la police du feu,
-5° le service de toxicologie de l'environnement bâti;
-c) l'office du logement, qui comprend :
-1° le service technique,
-2° le service immobilier,
-3° le service des locataires,
-4° le service information et logistique;
+2° la gestion des risques et le contrôle interne; (3)
+b) l’office des autorisations de construire, qui comprend :
+1° la direction technique, qui comprend :
+– le service de la police du feu,
+– le service d’inspection des chantiers,
+2° la direction administrative, qui comprend :
+– le service juridique,
+3° le service de toxicologie de l’environnement bâti,
+4° les services région; (3)
+c) l’office du logement, qui comprend :
+1° le service immobilier,
+2° le service des locataires,
+3° le service information et logistique; (3)
 d) l'office des bâtiments, qui comprend :
 1° la direction des investissements, du patrimoine et des actifs,
 2° la direction de la gestion et de l'exploitation,
@@ -248,20 +248,20 @@ e) l'office du patrimoine et des sites,
 2° dont dépend :
 – le fonds cantonal des monuments, de la nature et des sites;
 f) l'office du génie civil, qui comprend :
-1° la direction des routes,
-2° la direction des ouvrages d'art,
+1° la direction opérationnelle et des grands projets, (3)
+2° la direction des ponts et chaussées, (3)
 3° la direction de la voirie cantonale;
 g) la direction générale de l'aménagement du territoire, qui comprend :
-1° le service de la planification directrice cantonale et régionale,
-2° le service de la planification directrice localisée et mise en œuvre des grands projets,
-3° le service des plans d'affectation et requêtes;
+1° la direction de la planification directrice cantonale et régionale, (3)
+2° la direction de la planification directrice localisée et mise en œuvre des grands projets, (3)
+3° la direction des plans d’affectation et requêtes, (3)
+4° la direction du projet Praille – Acacias – Vernets (PAV); (3)
 h) le centre des technologies de l'information, qui comprend :
 1° la direction pôle client,
 2° la direction du centre de solutions,
 3° la direction des services,
 4° la direction des infrastructures;
-i) le registre foncier;
-j) la direction générale du projet Praille – Acacias – Vernets (PAV).
+i) le registre foncier.
 2 (1)
 3 Sont placées sous la surveillance du département :
 a) les fondations immobilières;
@@ -278,12 +278,7 @@ b) la direction générale de l'intérieur, qui comprend :
 1° le service de surveillance des communes,
 2° le service de l'information et de la communication,
 3° le service de la mensuration officielle,
-4° l’office de la sécurité civile, qui comprend :
-– le service de la protection civile,
-– le service de formation,
-– le service de logistique,
-– le service de l'inspection du feu,
-– le service de l'administration de la protection de la population;
+4° le service de la sécurité civile; (3)
 c) la direction générale de l'agriculture, qui comprend :
 1° le service de l'espace rural,
 2° le service de la production et du développement agricoles,
@@ -311,25 +306,23 @@ a) le secrétariat général, qui comprend :
 1° le contrôle interne,
 2° les finances,
 3° les ressources humaines,
-4° les systèmes d'information et d'organisation,
-5° la logistique,
-6° les affaires juridiques;
+4° les systèmes d’information, (3)
+5° la logistique;
 b) la direction générale de l'action sociale, qui comprend :
 1° le service des prestations complémentaires,
 2° le service de l'assurance-maladie,
 3° le service cantonal d'avances et de recouvrement des pensions alimentaires,
 4° le service des tutelles d'adultes;
 c) l'office cantonal de l'emploi, qui comprend :
-
 1° le service de l'office régional de placement,
+
 2° le service des mesures pour l'emploi,
-3° le service des mesures cantonales,
+3° le service des employeurs, (3)
 4° le service des emplois de solidarité,
 5° le service de la caisse cantonale genevoise de chômage;
 d) l'office cantonal de l'inspection et des relations du travail, qui comprend :
 1° le service de la main-d'œuvre étrangère,
-2° le service des relations du travail,
-3° le service santé et sécurité.
+2° le service de l’inspection du travail. (3)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) soit pour lui du secrétariat général :
 1° l'Aéroport international de Genève,
@@ -361,26 +354,20 @@ b) la direction générale des affaires économiques, qui comprend :
 2° le service du commerce,
 3° les registres du commerce et des régimes matrimoniaux,
 4° l’office cantonal de l’approvisionnement économique du pays;
-c) la direction générale des centres d'action sociale et de santé et du réseau de soins, qui comprend :
-1° le service de l'accès aux soins et de la coordination,
-2° le service de la surveillance des établissements;
-d) la direction générale de la santé, qui comprend :
+c) la direction générale de la santé, qui comprend :
 1° le service de la consommation et des affaires vétérinaires,
 2° le service du pharmacien cantonal,
-3° le service des droits de pratique,
-4° le service de la prévention et de la promotion de la santé,
-5° le service de l'épidémiologie et des maladies transmissibles.
+3° le service du médecin cantonal, (3)
+4° le service du réseau de soins. (3)
 2 Les organismes suivants sont placés sous la surveillance du département :
-a) soit pour lui de la direction générale des affaires économiques :
-1° la Fondation pour le tourisme,
-2° Genève Tourisme,
-3° la Fondation d'aide aux entreprises (FAE),
-4° la Fondation pour les terrains industriels de Genève (FTI),
-5° l'Office pour la promotion de l'industrie et des technologies (OPI);
-b) soit pour lui de la direction générale des centres d'action sociale et de santé et du réseau de soins :
-1° la Fondation des services d'aide et de soins à domicile (FSASD),
-2° les Hôpitaux universitaires de Genève (HUG),
-3° les cliniques genevoises de Joli-Mont et de Montana.
+a) la Fondation pour le tourisme;
+b) Genève Tourisme & Bureau des congrès;
+c) la Fondation d'aide aux entreprises (FAE);
+d) la Fondation pour les terrains industriels de Genève (FTI);
+e) l'Office pour la promotion de l'industrie et des technologies (OPI);
+f) la Fondation des services d'aide et de soins à domicile (FSASD);
+g) les Hôpitaux universitaires de Genève (HUG);
+h) les cliniques genevoises de Joli-Mont et de Montana. (3)
 3 Les organismes suivants sont rattachés administrativement au département,
 soit pour lui à la direction générale de la santé :
 a) la commission de surveillance des professions de la santé et des droits des patients;
@@ -396,22 +383,32 @@ RSG
 
 Intitulé
 
+Date d'adoption
+
 B 4 05.10
 
 R sur l’organisation de l’administration cantonale
 
-Date d'adoption
+07.12.2009
+
+07.12.2009
 
 Entrée en vigueur
-
-07.12.2009
-
-07.12.2009
 
 10.03.2010
 
 01.06.2010
 
+09.06.2010
+30.06.2010
+
+15.08.2010
+08.07.2010
+
 Modifications :
 1. n.t. : 2/1a 1°;
 a. : 3/2b, 4/3, 5/2b, 5/2c, 5/2i, 5/3, 5/4b, 6/2, 9/3b
+2. n.t. : 4/1f
+3. n. : 6/1g 4°;
+n.t. : 2, 5/1g phr. 1, 6/1a 2°, 6/1b, 6/1c, 6/1f 1°, 6/1f 2°, 6/1g 1°, 6/1g 2°, 6/1g 3°, 7/1b 4°, 8/1a 4°, 8/1c 3°, 8/1d 2°, 9/1c 3°, 9/1c 4°, 9/2;
+a. : 6/1j, 8/1a 6°, 8/1d 3°, 9/1c (d. : 9/1d >> 9/1c), 9/1c 5°
