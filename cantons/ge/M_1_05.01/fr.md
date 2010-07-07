@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 05.01"
 title: "Règlement d’application de la loi sur les améliorations foncières"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178444/fr"
+version: "2010-07-08"
+source: "https://www.lexfind.ch/tolv/178445/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31706"
 format: "pdf"
 ---
@@ -112,7 +112,7 @@ Art. 20 Consultation
 Dans le cadre de cette étude, la direction générale (4) consulte, si elle l’estime opportun :
 a) les services publics qu’elle considère comme ayant un intérêt au projet;
 b) les autorités exécutives des communes concernées par l’étude;
-c) le service fédéral des améliorations foncières.
+c) l'Office fédéral de l'agriculture. (6)
 Art. 21 Choix du technicien
 La direction générale (4) désigne comme technicien chargé de l’étude, un ingénieur en génie rural et géomètre ou tout autre ingénieur compétent en la matière.
 Art. 22 Requête au registre foncier
@@ -217,7 +217,7 @@ b) elle statue sur les autorisations préalables de bâtir, de transformer, de d
 c) elle estime tous les terrains compris dans le périmètre;
 d) après avoir entendu les vœux des propriétaires, elle établit à l’attention du comité, avec l’assistance du technicien, un projet du nouvel état de propriété;
 e) elle estime les valeurs passagères;
-f) elle fixe l’alignement des ceps, après consultation des organes prévus par la loi sur la viticulture, du 26 mai 1972;
+f) elle fixe l'alignement des ceps, après consultation des organes prévus par la loi sur la viticulture, du 17 mars 2000; (6)
 g) elle détermine une clé de répartition des frais selon les critères précisés dans le règlement et fixe la contribution de chaque propriétaire;
 h) elle assiste le comité, sur la demande de celui-ci, pour garantir le bon déroulement du syndicat;
 i) elle propose au comité la date de mise en culture.
@@ -256,6 +256,7 @@ motivent leur prise de position préalable.
 Art. 50 Synthèse
 La direction générale (4) réunit l’ensemble des remarques et en fait la synthèse.
 Art. 51 Prises de position favorables
+
 Procédure
 
 1 Aux services qui n’ont pas fait d’observations négatives, la direction générale (4) demande de prendre une position formelle si une disposition légale l’exige qui est jointe au dossier
@@ -341,10 +342,10 @@ c) l’attribution des soldes éventuels.
 
 Section 5(2) Emolument
 Art. 67A(2) Emolument
+
 Le département est autorisé à percevoir un émolument de 220 F, pour statuer sur un tableau de mutation relatif à un terrain qui a fait l’objet d’un remaniement parcellaire.
 
-Chapitre VIII Procédure de recours
-Section 1 Commission de classification
+Chapitre VIII(6) Procédure de réclamation auprès de la commission de classification
 Art. 68 Contenu de la réclamation
 1 Les réclamations sont formées par lettre recommandée et sont adressées au président de la commission.
 2 Elles contiennent un exposé succinct des faits, des motifs invoqués, ainsi que les conclusions. Les moyens de preuve sont, en règle générale, annexés ou mentionnés.
@@ -371,25 +372,7 @@ Art. 74 Décision
 1 Les décisions sont prises à la majorité des voix; en cas d’égalité, celle du président de la commission est prépondérante.
 2 Elles sont signées par le président de la commission et le secrétaire et notifiées par lettre recommandée aux intéressés.
 3 La décision comprend un exposé des faits, les motifs retenus et indique les voies de recours ainsi que le délai.
-
-Section 2 Commission centrale des améliorations foncières
-Art. 75 Convocation
-1 Le département est chargé de convoquer la première séance de la commission centrale des améliorations foncières après sa nomination par le Conseil d’Etat, aux fins de constituer
-son bureau.
-2 Le président de la commission communique au département la composition du bureau.
-Art. 76 Organisation
-1 La commission s’organise elle-même.
-2 Elle est présidée par un juriste.
-3 Elle siège valablement lorsque la majorité des membres sont présents et prend ses décisions à la majorité simple.
-4 Elle est convoquée par son président qui fixe la date, l’heure et le lieu de la séance.
-Art. 77 Représentant du département
-La commission peut convoquer un représentant du département, qui assiste à ses séances avec voix consultative.
-Art. 78 Vacance
-1 Si en raison de récusation ou d’autres empêchements, la commission n’atteint pas le quorum, le Conseil d’Etat désigne les remplaçants ad hoc.
-2 En cas de vacance, le Conseil d’Etat nomme les nouveaux membres ou membres suppléants.
-Art. 79 Procédure
-La commission centrale applique la procédure fixée par la loi sur la procédure administrative, du 12 septembre 1985, et le règlement sur les frais, émoluments et indemnités en
-procédure administrative, du 30 juillet 1986.
+[Art. 75, 76, 77, 78, 79] (6)
 
 Chapitre IX Dispositions finales et transitoires
 Art. 80 Clause abrogatoire
@@ -422,6 +405,9 @@ R d’application de la loi sur les améliorations foncières
 28 (note), 28/1, 30/1, 30/2, 43, 45, 46, 48, 49/1, 49/2, 50, 51/1, 52/1, 53/1, 59, 62/1, 66)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 18.05.2010
+6. n.t. : 20/c, 41/f, chap. VIII;
+30.06.2010
+a. : section 1 du chap. VIII, section 2 du chap. VIII, 75, 76, 77, 78, 79
 
 30.12.1989
 07.01.1995
@@ -431,3 +417,4 @@ R d’application de la loi sur les améliorations foncières
 Modifications :
 
 18.05.2010
+08.07.2010
