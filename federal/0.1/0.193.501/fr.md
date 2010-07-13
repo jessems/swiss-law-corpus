@@ -4,8 +4,8 @@ sr: "0.193.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010"
 title: "Statut de la Cour internationale de Justice, du 26 juin 1945"
 lang: "fr"
-version: "2007-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20071207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20071207-fr-pdf-a.pdf"
+version: "2010-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20100714/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20100714-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvé par l'Assemblée fédérale le 12 mars 19481
 Instrument d’adhésion déposé par la Suisse le 28 juillet 1948
 Entré en vigueur pour la Suisse le 28 juillet 1948
 
-(Etat le 7 décembre 2007)
+(Etat le 14 juillet 2010)
 
 Art. 1
 La Cour internationale de Justice instituée par la Charte des Nations Unies2 comme
@@ -60,8 +60,8 @@ Règlements des conflits internationaux
 la Cour permanente d’Arbitrage, les candidats seront présentés par des groupes
 nationaux, désignés à cet effet par leurs gouvernements, dans les mêmes conditions
 que celles stipulées pour les membres de la Cour permanente d’Arbitrage par
-l’art. 44 de la Convention de La Haye de 19073 sur le règlement pacifique des
-conflits
+l’art. 44 de la Convention de La Haye de 1907 sur le règlement pacifique des
+conflits3.
 3. En l’absence d’accord spécial, l’Assemblée générale, sur la recommandation du
 Conseil de Sécurité, réglera les conditions auxquelles peut participer à l’élection des
 membres de la Cour un Etat qui, tout en étant partie au présent Statut, n’est pas
@@ -83,7 +83,8 @@ l’étude du droit.
 Art. 7
 1. Le Secrétaire général dresse, par ordre alphabétique, une liste de toutes les personnes ainsi désignées; seules ces personnes sont éligibles, sauf le cas prévu à
 l’art. 12, par. 2.
-2. Le Secrétaire général communique cette liste à l’Assemblée générale et au Conseil de Sécurité.
+2. Le Secrétaire général communique cette liste à l’Assemblée générale et au
+Conseil de Sécurité.
 Art. 8
 L’Assemblée générale et le Conseil de Sécurité procèdent indépendamment l’un de
 l’autre à l’élection des membres de la Cour.
@@ -106,7 +107,8 @@ des principaux systèmes juridiques du monde.
 Art. 10
 1. Sont élus ceux qui ont réuni la majorité absolue des voix dans l’Assemblée générale et dans le Conseil de Sécurité.
 2. Le vote au Conseil de Sécurité, soit pour l’élection des juges, soit pour la nomination des membres de la commission visée à l’art. 12 ci-après, ne comportera
-aucune distinction entre membres permanents et membres non permanents du Conseil de Sécurité.
+aucune distinction entre membres permanents et membres non permanents du
+Conseil de Sécurité.
 3. Au cas où le double scrutin de l’Assemblée générale et du Conseil de Sécurité se
 porterait sur plus d’un ressortissant du même Etat, le plus âgé est seul élu.
 Art. 11
@@ -605,7 +607,7 @@ RS 0.120
 
 Règlements des conflits internationaux
 
-Champ d’application le 7 décembre 20078
+Champ d’application 14 juillet 20108
 Etats parties
 
 Participation dès le
@@ -614,7 +616,7 @@ Afghanistan
 Afrique du Sudf
 Albanie
 Algérie
-Allemagne
+Allemagne*
 Andorre
 Angola
 Antigua-et-Barbuda
@@ -646,8 +648,6 @@ Cameroun*
 Canada
 Cap-Vert
 Chili
-Chine
-Hong Kongb
 
 19 novembre 1946
 7 novembre 1945
@@ -696,10 +696,6 @@ Hong Kongb
 16 septembre 1975
 24 octobre
 1945
-25 octobre
-1971
-1er juillet
-1997
 
 8
 
@@ -710,6 +706,10 @@ dernière déclaration
 de reconnaissance
 obligatoire selon
 l’art. 36 du Statut
+
+1er mai
+
+2007
 
 22 mars
 19 mai
@@ -739,8 +739,11 @@ l’art. 36 du Statut
 10 mai
 1994
 
-Une version du champ d’application mise à jour est publiée sur le site web
-du DFAE (http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+RO 1970 1332, 1971 1816, 1974 985, 1975 449, 1976 2859, 1978 452, 1982 439, 1983
+1090 1679, 1984 977, 1985 1371, 1986 528, 1987 425, 1988 2015, 1990 561, 1991 900,
+1994 1149, 2005 993, 2008 89 et 2010 3453.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.193.501
 
@@ -750,6 +753,8 @@ Etats parties
 
 Participation dès le
 
+Chine
+Hong Kongb
 Macaoc
 Chypre*
 Colombieh
@@ -791,9 +796,9 @@ Guyana
 Haïti*
 Honduras*
 Hongrie*
-Inde*
-Indonésie
 
+25 octobre
+1er juillet
 20 décembre
 20 septembre
 5 novembre
@@ -835,8 +840,6 @@ Indonésie
 24 octobre
 17 décembre
 14 décembre
-30 octobre
-28 septembre
 
 Date du dépôt de la
 dernière déclaration
@@ -844,6 +847,8 @@ de reconnaissance
 obligatoire selon
 l’art. 36 du Statut
 
+1971
+1997
 1999
 1960
 1945
@@ -885,8 +890,6 @@ l’art. 36 du Statut
 1945
 1945
 1955
-1945
-1950
 
 3 septembre 2002
 
@@ -943,13 +946,10 @@ l’art. 36 du Statut
 4 octobre
 6 juin
 22 octobre
-15 septembre
 
 1921
 1989
 1992
-1974
-
 17
 
 0.193.501
@@ -960,6 +960,8 @@ Etats parties
 
 Participation dès le
 
+Inde*
+Indonésie
 Iran
 Iraq
 Irlande
@@ -1001,9 +1003,9 @@ Mongolie
 Monténégro*
 Mozambique
 Myanmar
-Namibie
-Nauru*
 
+30 octobre
+28 septembre
 24 octobre
 21 décembre
 14 décembre
@@ -1045,8 +1047,6 @@ Nauru*
 28 juin
 16 septembre
 19 avril
-23 avril
-29 janvier
 
 18
 
@@ -1056,6 +1056,8 @@ de reconnaissance
 obligatoire selon
 l’art. 36 du Statut
 
+1945
+1950
 1945
 1945
 1955
@@ -1097,8 +1099,8 @@ l’art. 36 du Statut
 2006
 1975
 1948
-1990
-1988
+
+15 septembre 1974
 
 9 juillet
 
@@ -1136,10 +1138,6 @@ l’art. 36 du Statut
 
 1999
 
-29 janvier
-
-1988
-
 0.193.501
 
 Statut de la Cour internationale de Justice
@@ -1148,6 +1146,8 @@ Etats parties
 
 Participation dès le
 
+Namibie
+Nauru*
 Népal
 Nicaragua*
 Niger
@@ -1189,9 +1189,9 @@ Sierra Leone
 Singapour
 Slovaquie*
 Slovéniea
-Somalie*
-Soudan*
 
+23 avril
+29 janvier
 14 décembre
 24 octobre
 20 septembre
@@ -1233,8 +1233,6 @@ Soudan*
 21 septembre
 19 janvier
 22 mai
-20 septembre
-12 novembre
 
 Date du dépôt de la
 dernière déclaration
@@ -1242,6 +1240,8 @@ de reconnaissance
 obligatoire selon
 l’art. 36 du Statut
 
+1990
+1988
 1955
 1945
 1960
@@ -1283,8 +1283,10 @@ l’art. 36 du Statut
 1965
 1993
 1992
-1960
-1956
+
+29 janvier
+
+1988
 
 24 avril
 
@@ -1333,11 +1335,6 @@ l’art. 36 du Statut
 
 2004
 
-11 avril
-2 janvier
-
-1963
-1958
 19
 
 0.193.501
@@ -1348,6 +1345,8 @@ Etats parties
 
 Participation dès le
 
+Somalie*
+Soudan*
 Sri Lanka
 Suède*
 Suisse*
@@ -1372,6 +1371,8 @@ Yémene
 Zambie
 Zimbabwe
 
+20 septembre
+12 novembre
 14 décembre
 19 novembre
 28 juillet
@@ -1413,6 +1414,8 @@ de reconnaissance
 obligatoire selon
 l’art. 36 du Statut
 
+1960
+1956
 1955
 1946
 1948
@@ -1437,6 +1440,12 @@ l’art. 36 du Statut
 1964
 1980
 
+11 avril
+2 janvier
+
+1963
+1958
+
 6 avril
 28 juillet
 31 août
@@ -1457,15 +1466,14 @@ l’art. 36 du Statut
 
 Réserves et déclarations ainsi que déclarations concernant l’art. 36 du Statut.
 Objections.
-Les réserves, déclarations et objections ainsi que les déclarations concernant l’art. 36
-du Statut, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes
-en français et en anglais pourront être consultés à l’adresse du site Internet des Nations
+Les réserves, déclarations et les objections ainsi que les déclarations concernant l’art. 36
+du Statut, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en
+français et en anglais pourront être consultés à l’adresse du site Internet des Nations
 Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
 Le 28 mai 1999 les Gouvernements de Bosnie-Herzégovine, de Croatie, de Slovénie et
 de Macédoine ont déposé une communication concernant la déclaration selon l’art. 36
-de la République fédéral de Yougoslavie (aujourd’hui Serbie-et-Monténégro)
-daté du 25 avril 1999.
+de la République fédéral de Yougoslavie (aujourd’hui Serbie) daté du 25 avril 1999.
 Du 20 juin 1997 au 30 juin 1997, le Statut était applicable à Hong Kong sur la base d’une
 déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
 Kong est devenue une Région administrative spéciale (RAS) de la République populaire
@@ -1484,18 +1492,6 @@ Statut de la Cour internationale de Justice
 Etats parties
 
 d
-
-e
-f
-g
-h
-
-i
-j
-
-k
-l
-m
 
 Participation dès le
 
@@ -1532,6 +1528,18 @@ au 5 juillet 2004.
 La déclaration de la Turquie (RO 1959 1031, 1970 1335), faite pour une durée limitée, est
 venue à expiration.
 
+e
+f
+g
+h
+
+i
+j
+
+k
+l
+m
+
 Réserves et déclarations, ainsi que les déclarations selon
 art. 36 du Statut
 Suisse
@@ -1542,14 +1550,6 @@ plein droit et sans convention spéciale, à l’égard de tout autre Etat accep
 même obligation, la juridiction de la Cour internationale de Justice sur tous les différends d’ordre juridique ayant pour objet:
 
 9
-
-RO 1948 1033
-
-21
-
-0.193.501
-
-Règlements des conflits internationaux
 
 a.
 
@@ -1562,8 +1562,14 @@ Tout point de droit international;
 c.
 
 La réalité de tout fait qui, s’il était établi, constituerait la violation d’un engagement international;
+RO 1948 1033
 
+21
+
+0.193.501
 d.
+
+Règlements des conflits internationaux
 
 La nature ou l’étendue de la réparation due pour la rupture d’un engagement
 international.
