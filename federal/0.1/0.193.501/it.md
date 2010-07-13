@@ -4,8 +4,8 @@ sr: "0.193.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010"
 title: "Statuto della Corte internazionale di Giustizia, del 26 giugno 1945"
 lang: "it"
-version: "2007-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20071207/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20071207-it-pdf-a.pdf"
+version: "2010-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20100714/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20100714-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Atto d’adesione depositato dalla Svizzera il 28 luglio 1948
 Approvato dall'AF il 12 marzo 19482
 Entrato in vigore per la Svizzera il 28 luglio 1948
 
-(Stato 7 dicembre 2007)
+(Stato 14 luglio 2010)
 
 Art. 1
 La Corte internazionale di Giustizia istituita dalla Carta delle Nazioni Unite3 come
@@ -623,7 +623,7 @@ RS 0.120
 
 Componimento di conflitti internazionali
 
-Campo d’applicazione il 7 dicembre 20079
+Campo d’applicazione il 14 luglio 20109
 Stati partecipanti
 
 Dal
@@ -775,8 +775,11 @@ dello Statuto
 1994
 1994
 
+RU 1970 1333, 1971 1816, 1974 985, 1975 449, 1976 2859, 1978 452, 1982 439, 1983
+1090 1679, 1984 977, 1985 1371, 1986 528, 1987 425, 1988 2015, 1990 561, 1991 900,
+1994 1149, 2005 993, 2008 89 e 2010 3453.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.193.501
 
@@ -816,7 +819,7 @@ Franciah
 Gabon
 Gambia*
 Georgia*
-Germania
+Germania*
 Ghana
 Giamaica
 Giappone*
@@ -958,9 +961,11 @@ dello Statuto
 
 22 giugno
 20 giugno
+1° maggio
 
 1966
 1995
+2008
 
 9 luglio
 2 settembre
@@ -1514,16 +1519,15 @@ dello Statuto
 1992
 1921
 
-Riserve e dichiarazioni, nonché dichiarazioni previste dall’art. 36.
+Riserve e dichiarazioni, nonché dichiarazioni previste dall’articolo 36.
+Obiezioni
 Le riserve, dichiarazioni e obiezioni, nonché le dichiarazioni previste dall’articolo 36
 dello Statuto non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi
 francese e inglese possono essere consultati sul sito internet dell’Organizzazione delle
-Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Nazioni Unite: http://treaties.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Il 28 mag. 1999 i Governi di Bosnia ed Erzegovina, Croazia, Slovenia e Macedonia hanno
 depositato una comunicazione concernente la dichiarazione prevista dall’articolo 36
-paragrafo 2 fatta dalla Repubblica federale di Jugoslavia (oggi Serbia e Montenegro) il
-25 apr. 1999.
+paragrafo 2 fatta dalla Repubblica federale di Jugoslavia (oggi Serbia) il 25 apr. 1999.
 Dal 20 giu. 1997 al 30 giu. 1997 lo Statuto era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
@@ -1537,20 +1541,6 @@ Statuto della Corte internazionale di Giustizia
 Stati partecipanti
 
 c
-
-d
-
-e
-f
-g
-
-h
-
-i
-j
-k
-l
-m
 
 Dal
 
@@ -1572,21 +1562,36 @@ Jugoslavia è diventata Serbia e Montenegro.
 democratica popolare dello Yemen che diventano Repubblica dello Yemen.
 Le dichiarazioni di Bolivia, Brasile, Guatemala (non pubblicate nella RU) e Thailandia
 (RU 1959 288), limitate nel tempo, sono giunte a scadenza.
-Il 5 dicembre 2001, il Governo columbiano ha notificato al Segretario generale delle
-Nazioni Unite l’abrogazione della sua dichiarazione del 30 ottobre 1937 (RU 1970 1337).
-L’abrogazione ha preso effetto il 5 dicembre 2001.
+Il 5 dic. 2001, il Governo columbiano ha notificato al Segretario generale delle Nazioni
+Unite l’abrogazione della sua dichiarazione del 30 ott. 1937 (RU 1970 1337).
+L’abrogazione ha preso effetto il 5 dic. 2001.
 Il 10 gen. 1974, il Governo francese ha notificato al Segretario generale delle Nazioni
-Unite l’abrogazione della sua dichiarazione del 20 mag. 1966 (RU 1970 1337). L’abrogazione ha preso effetto il 10 gen. 1974.
+Unite l’abrogazione della sua dichiarazione del 20 mag. 1966 (RU 1970 1337).
+L’abrogazione ha preso effetto il 10 gen. 1974.
 La dichiarazione d’Israele del 17 ott. 1956 (RU 1959 285, 1984 977) è stata ritirata il 19
 nov. 1985 con effetto dalla stessa data.
-Il Regno-Unito (RU 1970 1333) ha emendato la dichiarazione del 1° gennaio 1969 con
-effetto il 5 luglio 2004.
+Il Regno-Unito (RU 1970 1333) ha emendato la dichiarazione del 1° gen. 1969 con
+effetto il 5 lug. 2004.
 La dichiarazione degli Stati Uniti del 26 ago. 1946 (RU 1959 287, 1984 977) è stata
 ritirata il 7 ott. 1985 con effetto dal 7 apr. 1986.
 La dichiarazione dell’Unione Sudafricana del 12 set. 1955 (RU 1959 288) è stata revocata
 il 12 apr. 1967 con effetto immediato.
 La dichiarazione della Turchia (RU 1959 1019, 1970 1336), limitata nel tempo, è giunta a
 scadenza.
+
+d
+
+e
+f
+g
+
+h
+
+i
+j
+k
+l
+m
 
 Riserve e dichiarazioni, obiezioni e dichiarazioni previste
 dall’articolo 36
@@ -1597,7 +1602,11 @@ dichiara con la presente che la Confederazione riconosce come obbligatoria, di p
 diritto e senza convenzione speciale, in confronto di ogni altro Stato che accetti lo
 stesso obbligo, la giurisdizione della Corte internazionale di giustizia su tutte le
 divergenze di ordine giuridico aventi per oggetto:
+a.
+
 10
+
+l’interpretazione di un trattato;
 
 RU 1948 1007
 
@@ -1606,10 +1615,6 @@ RU 1948 1007
 0.193.501
 
 Componimento di conflitti internazionali
-
-a.
-
-l’interpretazione di un trattato;
 
 b.
 

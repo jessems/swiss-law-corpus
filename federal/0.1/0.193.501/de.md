@@ -4,8 +4,8 @@ sr: "0.193.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010"
 title: "Statut des Internationalen Gerichtshofs vom 26. Juni 1945"
 lang: "de"
-version: "2007-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20071207/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20071207-de-pdf-a.pdf"
+version: "2010-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20100714/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20100714-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 12. März 19482
 Schweizerische Beitrittsurkunde hinterlegt am 28. Juli 1948
 In Kraft getreten für die Schweiz am 28. Juli 1948
 
-(Stand am 7. Dezember 2007)
+(Stand am 14. Juli 2010)
 
 Art. 1
 Der durch die Satzung der Vereinten Nationen3 als richterliches Hauptorgan der
@@ -44,8 +44,7 @@ den nationalen Gruppen des Ständigen Schiedshofs aufgestellten Liste gewählt.
 
 AS 1948 1048; BBl 1947 II 510
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1948 1045
 3
@@ -309,16 +308,17 @@ internationalen Organisation oder eines auf Grund dieses Aktes abgeschlossenen
 internationalen Vertrages in einer dem Gerichtshof unterbreiteten Angelegenheit in
 Frage steht, so benachrichtigt der Gerichtsschreiber die betreffende Organisation
 hievon und übermittelt ihr die Protokolle des gesamten schriftlichen Verfahrens.
-Art. 35
-1. Der Gerichtshof steht den Staaten, die Teilnehmer an diesem Statut sind, offen.
-2. Die Bedingungen, unter denen er den übrigen Staaten offen steht, werden, unter
-Vorbehalt der besondern Bestimmungen der bestehenden Verträge, vom Sicherheits8
+
+8
 
 Statut des Internationalen Gerichtshofes
 
 0.193.501
 
-rat festgesetzt, und zwar so, dass unter keinen Umständen für die Parteien Ungleichheiten daraus entstehen dürfen.
+Art. 35
+1. Der Gerichtshof steht den Staaten, die Teilnehmer an diesem Statut sind, offen.
+2. Die Bedingungen, unter denen er den übrigen Staaten offen steht, werden, unter
+Vorbehalt der besondern Bestimmungen der bestehenden Verträge, vom Sicherheitsrat festgesetzt, und zwar so, dass unter keinen Umständen für die Parteien Ungleichheiten daraus entstehen dürfen.
 3. Tritt in einer Angelegenheit ein Staat als Partei auf, der nicht Mitglied der Vereinten Nationen ist, so setzt der Gerichtshof den von dieser Partei an die Kosten des
 Gerichtshofs zu entrichtenden Beitrag fest. Diese Bestimmung findet indessen nicht
 Anwendung, wenn jener Staat die Ausgaben des Gerichtshofs bestreiten hilft.
@@ -358,7 +358,6 @@ obligatorischen Gerichtsbarkeit des Internationalen Gerichtshofs für die Dauer 
 noch nicht abgelaufenen Frist und im Rahmen ihrer Bedingungen.
 6. Ist die Zuständigkeit des Gerichtshofs bestritten, so entscheidet der Gerichtshof
 über diese Frage.
-
 5
 6
 
@@ -474,7 +473,7 @@ Der Gerichtshof kann, sogar vor jeder Verhandlung, von den Agenten die Vorlegung
 jeder Art von Dokumenten und irgendwelche Auskunft verlangen. Im Falle der Verweigerung wird davon Vormerk genommen.
 Art. 50
 Der Gerichtshof kann jederzeit irgendeine Person, eine Körperschaft, ein Büro, eine
-Kommission oder ein anderes Organ, deren Wahl ihm freisteht, mit der Vornah nie
+Kommission oder ein anderes Organ, deren Wahl ihm freisteht, mit der Vornahme
 einer Untersuchung oder einer Expertise beauftragen.
 Art. 51
 Während der Verhandlungen werden den Zeugen und den Sachverständigen alle
@@ -501,8 +500,8 @@ erklärt der Präsident den Schluss der Verhandlungen.
 2. Der Gerichtshof zieht sich zur Beratung zurück.
 3. Die Beratungen des Gerichtshofs sind und bleiben geheim.
 Art. 55
-1. Die Beschlüsse des Gerichtshofs werden mit Stimmenmehrheit der anwesen
-den Richter gefasst.
+1. Die Beschlüsse des Gerichtshofs werden mit Stimmenmehrheit der anwesenden
+Richter gefasst.
 2. Bei Stimmengleichheit entscheidet die Stimme des Präsidenten oder desjenigen,
 der ihn ersetzt.
 Art. 56
@@ -627,7 +626,7 @@ SR 0.120
 
 Statut des Internationalen Gerichtshofes
 
-Geltungsbereich am 7. Dezember 20079
+Geltungsbereich am 14. Juli 20109
 Teilnehmerstaaten
 
 Teilnahme seit
@@ -666,10 +665,6 @@ Chile
 China
 Hongkongb
 Macauc
-Costa Rica* **
-Côte d’Ivoire
-Dänemark*
-Deutschland
 
 19. November 1946
 24. Oktober
@@ -718,11 +713,6 @@ Deutschland
 1. Juli
 1997
 20. Dezember 1999
-2. November 1945
-20. September 1960
-24. Oktober
-1945
-18. September 1973
 
 9
 
@@ -756,14 +746,11 @@ des Statuts
 
 1992
 
-20. Februar
-1973
-29. August
-2001
-10. Dezember 1956
-
+AS 1970 1336, 1971 1811, 1974 985, 1975 451, 1976 2859, 1978 452, 1982 439,
+1983 1090 1679, 1984 977, 1985 1371, 1986 528, 1987 425, 1988 2015, 1990 561,
+1991 900, 1994 1149, 2005 993, 2008 89 und 2010 3453.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 17
 
@@ -781,6 +768,10 @@ Anerkennung der
 obligatorischen Gerichtsbarkeit gemäss Artikel 36
 des Statuts
 
+Costa Rica* **
+Côte d’Ivoire
+Dänemark
+Deutschland*
 Dominica*
 Dominikanische Republik*
 Dschibuti*
@@ -819,11 +810,12 @@ Kambodscha*
 Kamerun*
 Kanada
 Kap Verde
-Kasachstan
-Katar
-Kenia*
-Kirgisistan
 
+2. November 1945
+20. September 1960
+24. Oktober
+1945
+18. September 1973
 18. Dezember 1978
 24. Oktober
 1945
@@ -874,13 +866,14 @@ Kirgisistan
 20. September 1960
 9. November 1945
 16. September 1975
-2. März
-1992
-21. September 1971
-16. Dezember 1963
-2. März
-1992
 
+20. Februar
+1973
+29. August
+2001
+10. Dezember 1956
+1. Mai
+2008
 24. März
 2006
 30. September 1924
@@ -926,10 +919,6 @@ Kirgisistan
 10. Mai
 1994
 
-19. April
-
-1965
-
 0.193.501
 
 Statut des Internationalen Gerichtshofes
@@ -938,6 +927,10 @@ Teilnehmerstaaten
 
 Teilnahme seit
 
+Kasachstan
+Katar
+Kenia*
+Kirgisistan
 Kolumbieni
 Komoren
 Kongo (Brazzaville)
@@ -975,12 +968,13 @@ Mongolei
 Montenegro*
 Mosambik
 Myanmar
-Namibia
-Nauru*
-Nepal
-Neuseeland*
-Nicaragua*
 
+2. März
+1992
+21. September 1971
+16. Dezember 1963
+2. März
+1992
 5. November 1945
 12. November 1975
 20. September 1960
@@ -1033,21 +1027,16 @@ Nicaragua*
 16. September 1975
 19. April
 1948
-23. April
-1990
-29. Januar
-1988
-14. Dezember 1955
-24. Oktober
-1945
-24. Oktober
-1945
 
 Datum der Hinterlegung der
 letzten Erklärung über die
 Anerkennung der
 obligatorischen Gerichtsbarkeit gemäss Artikel 36
 des Statuts
+
+19. April
+
+1965
 
 8. Februar
 
@@ -1078,13 +1067,6 @@ des Statuts
 
 1999
 
-29. Januar
-
-1993
-
-22. September 1977
-24. April
-1929
 19
 
 0.193.501
@@ -1095,12 +1077,11 @@ Teilnehmerstaaten
 
 Teilnahme seit
 
-Datum der Hinterlegung der
-letzten Erklärung über die
-Anerkennung der
-obligatorischen Gerichtsbarkeit gemäss Artikel 36
-des Statuts
-
+Namibia
+Nauru*
+Nepal
+Neuseeland*
+Nicaragua*
 Niederlande*
 Niger
 Nigeria*
@@ -1123,9 +1104,6 @@ Salomoninseln
 Sambia
 Samoa
 San Marino
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
 São Tomé und Príncipe
 Saudi-Arabien
 Schweden*
@@ -1141,9 +1119,16 @@ Sloweniena
 Somalia*
 Spanien*
 Sri Lanka
-Südafrikaj
-Sudan*
 
+23. April
+1990
+29. Januar
+1988
+14. Dezember 1955
+24. Oktober
+1945
+24. Oktober
+1945
 10. Dezember 1945
 20. September 1960
 7. Oktober
@@ -1175,9 +1160,6 @@ Sudan*
 15. Dezember 1976
 2. März
 1992
-23. September 1983
-18. September 1979
-16. September 1980
 16. September 1975
 24. Oktober
 1945
@@ -1198,20 +1180,29 @@ Sudan*
 20. September 1960
 14. Dezember 1955
 14. Dezember 1955
-7. November 1945
-12. November 1956
 
+20
+
+Datum der Hinterlegung der
+letzten Erklärung über die
+Anerkennung der
+obligatorischen Gerichtsbarkeit gemäss Artikel 36
+des Statuts
+
+29. Januar
+
+1993
+
+22. September 1977
+24. April
+1929
 1. August
-
 1956
-
 30. April
 24. Juni
 
 1998
 1996
-
-20
 
 19. Mai
 1971
@@ -1250,10 +1241,6 @@ Sudan*
 1963
 1990
 
-2. Januar
-
-1958
-
 0.193.501
 
 Statut des Internationalen Gerichtshofes
@@ -1262,12 +1249,11 @@ Teilnehmerstaaten
 
 Teilnahme seit
 
-Datum der Hinterlegung der
-letzten Erklärung über die
-Anerkennung der
-obligatorischen Gerichtsbarkeit gemäss Artikel 36
-des Statuts
-
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrikaj
+Sudan*
 Suriname*
 Swasiland*
 Syrien
@@ -1293,7 +1279,13 @@ Vereinigte Staatenl
 Vereinigtes Königreich* m
 Vietnam
 Zentralafrikanische Republik
+Zypern*
 
+23. September 1983
+18. September 1979
+16. September 1980
+7. November 1945
+12. November 1956
 4. Dezember 1975
 24. September 1968
 24. Oktober
@@ -1330,10 +1322,24 @@ Zentralafrikanische Republik
 1945
 20. September 1977
 20. September 1960
+20. September 1960
 
+*
+**
+
+a
+
+Datum der Hinterlegung der
+letzten Erklärung über die
+Anerkennung der
+obligatorischen Gerichtsbarkeit gemäss Artikel 36
+des Statuts
+
+2. Januar
 31. August
 26. Mai
 
+1958
 1987
 1969
 
@@ -1355,32 +1361,23 @@ Zentralafrikanische Republik
 
 2004
 
+3. September 2002
+
+Vorbehalte und Erklärungen, sowie Erklärungen gemäss Art. 36.
+Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen sowie die Erklärungen nach Artikel 36
+des Statuts werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die
+französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Am 28. Mai 1999 haben die Regierungen von Bosnien und Herzegowina, Kroatien,
+Slowenien und Mazedonien eine Mitteilung betreffend die Erklärung der Bundesrepublik
+Jugoslawien (heute: Serbien) betreffend Art. 36 Abs. 2 vom 25. April 1999 gemacht.
+
 21
 
 0.193.501
 
-Regelung internationaler Streitigkeiten
-
 Teilnehmerstaaten
-
-Teilnahme seit
-
-Datum der Hinterlegung der
-letzten Erklärung über die
-Anerkennung der
-obligatorischen Gerichtsbarkeit gemäss Artikel 36
-des Statuts
-
-Zypern*
-
-20. September 1960
-
-3. September 2002
-
-*
-**
-
-a
 
 b
 
@@ -1401,19 +1398,16 @@ k
 l
 m
 
-22
+Regelung internationaler Streitigkeiten
 
-Vorbehalte und Erklärungen, sowie Erklärungen gemäss Art. 36.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen sowie die Erklärungen nach Art. 36 des
-Statuts werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Am 28. Mai 1999 haben die Regierungen von Bosnien und Herzegowina, Kroatien,
-Slowenien und Mazedonien eine Mitteilung betreffend die Erklärung der Bundesrepublik
-Jugoslawien (heute: Serbien und Montenegro) betreffend Art. 36 Abs. 2 vom
-25. April 1999.
+Teilnahme seit
+
+Datum der Hinterlegung der
+letzten Erklärung über die
+Anerkennung der
+obligatorischen Gerichtsbarkeit gemäss Artikel 36
+des Statuts
+
 Vom 20. Juni 1997 bis zum 30. Juni 1997 war das Statut auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 20. Juni 1997 ist das Statut
@@ -1449,17 +1443,23 @@ Die Erklärung der Vereinigten Staaten von Amerika vom 26. Aug. 1946 (AS 1959 29
 Das Vereinigte Königreich hat die Erklärung vom 1. Januar 1969 (AS 1970 1336) mit
 Wirkung ab 5. Juli 2004 geändert.
 
-Statut des Internationalen Gerichtshofes
-
-0.193.501
-
 Erklärungen gemäss Artikel 36 des Statuts
 Schweiz
 Der Schweizerische Bundesrat, zu diesem Zwecke durch einen am 12. März 194810
 von der Bundesversammlung der Schweizerischen Eidgenossenschaft gefassten
 Bundesbeschluss, der am 17. Juni 1948 in Kraft getreten ist, gehörig ermächtigt,
 erklärt hiermit, dass die Schweizerische Eidgenossenschaft von Rechts wegen und
-ohne besonderes Abkommen gegenüber jedem in gleicher Weise sich verpflichtenden Staat die Gerichtsbarkeit des Internationalen Gerichtshofes in allen nachfolgenden Arten von Streitigkeiten rechtlicher Natur als obligatorisch anerkennt:
+ohne besonderes Abkommen gegenüber jedem in gleicher Weise sich verpflichten10
+
+22
+
+AS 1948 1045
+
+Statut des Internationalen Gerichtshofes
+
+0.193.501
+
+den Staat die Gerichtsbarkeit des Internationalen Gerichtshofes in allen nachfolgenden Arten von Streitigkeiten rechtlicher Natur als obligatorisch anerkennt:
 a.
 
 die Auslegung eines Staatsvertrags;
@@ -1480,10 +1480,6 @@ die Art oder der Umfang einer wegen Verletzung einer internationalen Verpflichtu
 Diese Erklärung, die auf Artikel 36 des Statuts des Internationalen Gerichtshofes
 beruht, ist vom Tage an gültig, an dem die Schweizerische Eidgenossenschaft Teilnehmerin dieses Statutes wird, und bleibt so lange in Kraft, als sie nicht durch eine
 ein Jahr im voraus erfolgte Kündigung aufgehoben wird.
-
-10
-
-AS 1948 1045
 
 23
 
