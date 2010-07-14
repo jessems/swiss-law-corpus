@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Ordinanza del DEFR del 7 dicembre 1998 concernente le agevolazioni doganali, i valori di resa e le ricette standard"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20100101-it-pdf-a.pdf"
+version: "2010-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20100715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20100715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFE
 concernente le agevolazioni doganali, i valori di resa e le
 ricette standard1
-del 7 dicembre 1998 (Stato 1° gennaio 2010)
+del 7 dicembre 1998 (Stato 15 luglio 2010)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 20 capoverso 6 della legge del 29 aprile 19982 sull’agricoltura;
@@ -24,11 +24,10 @@ Art. 1
 
 Agevolazioni doganali
 
-1 Per le merci menzionate nell’allegato 4a numero 2 all’ordinanza del 7 dicembre
+1 Per i semi oleosi menzionati nell’allegato 1, utilizzati per la fabbricazione di ali-
 
-1998 concernente l’importazione di prodotti agricoli provenienti dalle zone franche
-dell’Alta Savoia e dal Paese di Gex, l’aliquota di dazio ammonta al 94 per cento
-dell’aliquota normale.5
+menti per l’alimentazione umana, di alimenti per animali o di altri oli, l’aliquota di
+dazio è inferiore di 13 franchi per 100 kg all’aliquota normale per la parte determinante dei panelli e dei grumi oleosi.5
 2 Per i semi oleosi menzionati nell’allegato 1, utilizzati per la fabbricazione di ali-
 
 menti per l’alimentazione umana, di alimenti per animali o di altri oli, l’aliquota di
@@ -44,8 +43,8 @@ umana sono disciplinati nell’allegato 2.
 
 RU 1998 3234
 1
-Nuovo testo giusta il n. I dell’O del DFE del 25 giu. 2008, in vigore dal 1° lug. 2009
-(RU 2008 3827).
+Nuovo testo giusta il n. I dell’O del DFE del 22 giu. 2010, in vigore dal 15 lug. 2010
+(RU 2010 2857).
 2
 RS 910.1
 3
@@ -360,6 +359,8 @@ tramite pressatura
 altri:
 tramite estrazione
 tramite pressatura
+semi di colza:
+per la fabbricazione dell’olio:
 
 Panelli e grumi
 oleosi/estrazione
@@ -439,9 +440,8 @@ Base: raffinati
 2026
 2027
 3021
+3023
 
-semi di colza:
-per la fabbricazione dell’olio:
 per l’alimentazione di animali
 per la fabbricazione di oli commestibili:
 tramite estrazione
@@ -491,6 +491,7 @@ Semi di ricino:
 per la fabbricazione dell’olio:
 per l’alimentazione di animali
 per la fabbricazione di oli commestibili:
+tramite estrazione
 
 Panelli e grumi
 oleosi/estrazione
@@ -541,6 +542,10 @@ oleosi/estrazione
 80
 55
 
+45
+
+50
+
 5
 
 916.112.231
@@ -550,7 +555,6 @@ di tariffa
 
 Designazione della merce
 
-3023
 3024
 3026
 3027
@@ -580,12 +584,12 @@ Designazione della merce
 9925
 9926
 9993
+9994
 
 6
 
 Agricoltura
 
-tramite estrazione
 tramite pressatura
 altri:
 tramite estrazione
@@ -638,6 +642,7 @@ altri:
 per la fabbricazione dell’olio:
 per l’alimentazione di animali
 per la fabbricazione di oli commestibili:
+tramite estrazione
 
 Onere all’importazione
 Resa per 100 kg di merce grezza
@@ -648,10 +653,8 @@ Base: raffinati
 Panelli e grumi
 oleosi/estrazione
 
-45
 50
 
-50
 55
 50
 55
@@ -702,6 +705,10 @@ oleosi/estrazione
 65
 50
 
+50
+
+45
+
 916.112.231
 
 Agevolazioni doganali applicabili agli alimenti per animali
@@ -712,12 +719,10 @@ di tariffa
 
 Designazione della merce
 
-9994
 9995
 9996
 9997
 
-tramite estrazione
 tramite pressatura
 altri:
 tramite estrazione
@@ -732,10 +737,8 @@ Base: raffinati
 Panelli e grumi
 oleosi/estrazione
 
-50
 45
 
-45
 50
 45
 50
@@ -884,11 +887,11 @@ DFE del 17 mar. 2006 (RU 2006 1137) e dal n. II dell’O del DFE del 25 giu. 200
 in vigore dal 1° lug. 2009 (RU 2008 3827).
 In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante giusta
 l’art. 4 cpv. 1bis dell’O del 7 dic. 1998 sull’importazione di cereali e di alimenti per
-animali [RU 2002 4060] va pagata posticipatamente l’aliquota di dazio fuori del
+animali (RU 2002 4060) va pagata posticipatamente l’aliquota di dazio fuori del
 contingente per l’orzo della voce di tariffa 1003.0069.
 In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante giusta
 l’art. 4 cpv. 1bis dell’O del 7 dic. 1998 sull’importazione di cereali e di alimenti per
-animali [RU 2002 4060] va pagata posticipatamente l’aliquota di dazio fuori del
+animali (RU 2002 4060) va pagata posticipatamente l’aliquota di dazio fuori del
 contingente per l’avena della voce di tariffa 1004.0039.
 
 916.112.231
@@ -1082,7 +1085,7 @@ degli animali
 
 In caso di uno smercio minimo inferiore al 45 per cento, per la quantità mancante giusta
 l’art. 4 cpv. 1bis dell’O del 7 dic. 1998 sull’importazione di cereali e di alimenti per
-animali [RU 2002 4060] va pagata posticipatamente l’aliquota di dazio fuori del
+animali (RU 2002 4060) va pagata posticipatamente l’aliquota di dazio fuori del
 contingente per il granoturco della voce di tariffa 1005.9029.
 
 9
@@ -1396,8 +1399,8 @@ Totale
 
 100.00
 
-Introdotto dal n. II dell’O del DFE del 9 giu. 2006 (RU 2006 2523). Aggiornato dal n. I
-dell'O del DFE del 16 nov. 2009, in vigore dal 1° dic. 2009 (RU 2009 5881).
+Introdotto dal n. II dell’O del DFE del 9 giu. 2006 (RU 2006 2523, 2010 509). Aggiornato
+dal n. I dell'O del DFE del 16 nov. 2009, in vigore dal 1° dic. 2009 (RU 2009 5881.
 
 916.112.231
 
@@ -1436,7 +1439,7 @@ Premiscele
 2303.1011
 1109.0000
 2304.0010
-1102.9042
+1102.9062
 2309.9082
 
 41.0
