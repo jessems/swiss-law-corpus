@@ -4,8 +4,8 @@ sr: "0.748.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296"
 title: "Protocollo del 24 settembre 1968 concernente il testo autentico trilingue della Convenzione relativa all'aviazione civile internazionale (Chicago, 1944)"
 lang: "it"
-version: "2005-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296/20050217/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1301_1296_1296-20050217-it-pdf-a.pdf"
+version: "2010-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296/20100715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1301_1296_1296-20100715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conchiuso a Buenos Aires il 24 settembre 1968
 Strumento d’approvazione depositato dalla Svizzera il 22 gennaio 1969
 Entrato in vigore per la Svizzera il 22 gennaio 1969
 
-(Stato 5 aprile 2005)
+(Stato 15 luglio 2010)
 
 I Governi sottoscritti,
 Considerando che l’ultimo paragrafo della Convenzione relativa all’aviazione civile
@@ -38,7 +38,8 @@ emendamenti poiché ciascuno di questi entra in vigore, giusta l’articolo 94a)
 Convenzione soltanto per gli Stati che l’hanno ratificato;
 Hanno con venuto quanto segue:
 Art. I
-I testi nelle lingue francese e spagnola della Convenzione allegata al presente Protocollo costituiscono, congiuntamente al testo in inglese, il testo della Convenzione facente parimente fede nelle tre lingue, come esplicitamente previsto all’ultimo paragrafo della Convenzione.
+I testi nelle lingue francese e spagnola della Convenzione allegata al presente Protocollo costituiscono, congiuntamente al testo in inglese, il testo della Convenzione
+facente parimente fede nelle tre lingue, come esplicitamente previsto all’ultimo paragrafo della Convenzione.
 Art. II
 Se uno Stato partecipante al presente Protocollo ha ratificato o ratifica successivamente un emendamento alla Convenzione conformemente al suo articolo 94a), si
 considera che il testo nelle lingue francese, inglese e spagnola dell’emendamento si
@@ -126,7 +127,7 @@ Fatto a Buenos Aires il ventiquattro settembre millenovecentosessantotto.
 
 Aviazione civile internazionale
 
-Campo d'applicazione il 17 febbraio 2005
+Campo d’applicazione il 15 luglio 2010
 Il Protocollo è in vigore per gli Stati seguenti:
 Albania
 Andorra
@@ -163,10 +164,10 @@ Hong Kong
 Macao
 Cipro
 Colombia
-Comores
+Comore
 Corea (Sud)
-Costa d’Avorio
-Costarica
+Costa Rica
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
@@ -182,8 +183,8 @@ Francia
 Gabon
 Gambia
 Germania
-Giamaica
 Georgia
+Giamaica
 Gibuti
 Giordania
 Grecia
@@ -199,85 +200,95 @@ Kazakistan
 Kiribati
 Kirghizistan
 Kuwait
-Lettonia
 Lesotho
+Lettonia
 Libano
 Lituania
 Macedonia
 Madagascar
 Malawi
-Mali
 Maldive
-Mauritius
+Mali
 Mauritania
+Maurizio
 Messico
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Namibia
 Nauru
-Niger
 
+Niger
 Nigeria
 Norvegia
 Nuovo Zelanda
 Isole Cook
 Oman
-PapuasiaNuova Guinea
 Paesi Bassi
 Pakistan
 Panama
-Pèru
+Papua Nuova Guinea
+Paraguay
+Perù
 Polonia
 Portogallo
 Qatar
 Regno Unito
 Romania
-Rwanda
+Ruanda
 Russia
 Saint Kitts e Nevis
-Santa Lucia
-San Marino
-San Vincenzo e
+Saint Lucia
+Saint Vincent e
 Grenadine
-Isole Salomone
-Sao Tomé e Principe
-Serbia e Montenegro
-Seychelles
+Salomone, Isole
+San Marino
+São Tomé e Principe
+Seicelle
+Serbia
 Singapore
 Siria
 Slovacchia
 Slovenia
 Spagna
 Stati Uniti
-Sud Africa
+Sudafrica
 Suriname
 Svezia
 Svizzera
 Swaziland
 Tagikistan
 Tanzania
+Timor-Leste
 Togo
 Tonga
-Tunisia
-Turchia
-
-Aviazione civile internazionale
 
 0.748.01
 
+Aviazione civile internazionale
+
+Tunisia
+Turchia
 Turkmenistan
 Ucraina
 Ungheria
+
 Uruguay
 Uzbekistan
 Vanuatu
 Venezuela
 Vietnam
+
 Yemen
 Zambia
 Zimbabwe
+
+Completa quelli in RU 1973 1620, 1976 495, 1977 1300, 1978 191, 1981 1439, 1985 772,
+1987 1074, 1990 1567, 2005 1605 e 2010 3495.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 5
 
