@@ -4,8 +4,8 @@ sr: "0.748.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296"
 title: "Protokoll vom 24. September 1968 betreffend den authentischen dreisprachigen Wortlaut des Übereinkommens über die internationale Zivilluftfahrt (Chicago, 1944)"
 lang: "de"
-version: "2005-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296/20050217/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1301_1296_1296-20050217-de-pdf-a.pdf"
+version: "2010-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296/20100715/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1301_1296_1296-20100715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Buenos Aires am 24. September 1968
 Schweizerische Annahmeurkunde hinterlegt am 22. Januar 1969
 In Kraft getreten für die Schweiz am 22. Januar 1969
 
-(Stand am 5. April 2005)
+(Stand am 15. Juli 2010)
 
 Die unterzeichneten Regierungen,
 in der Erwägung, dass der letzte Absatz des Übereinkommens über die internationale Zivilluftfahrt2, nachstehend das «Übereinkommen» genannt, vertraglich festsetzt,
@@ -45,8 +45,8 @@ in den drei Sprachen verbindlich ist, so wie es ausdrücklich im letzten Absatz 
 
 AS 1971 1301
 1
-Der französische Originaltext findet sich in der französischen Ausgabe
-der Gesetzessammlung RO 1971 1296
+Der französische Originaltext findet sich unter derselben Nummer in der entsprechenden
+Ausgabe dieser Sammlung.
 2
 SR 0.748.0
 
@@ -100,7 +100,7 @@ bei der Internationalen Zivilluftfahrtorganisation eingetragen.
 
 2
 
-Internationale Zivilluftfahrt – Protokoll
+Internationale Zivilluftfahrt. Protokoll
 
 0.748.01
 
@@ -138,17 +138,17 @@ Geschehen zu Buenos Aires am vierundzwanzigsten September tausendneunhundertacht
 
 Luftfahrt
 
-Geltungsbereich am 17. Februar 2005
+Geltungsbereich am 15. Juli 2010
 Das Protokoll ist für die folgenden Staaten in Kraft getreten:
 Ägypten
 Albanien
 Andorra
 Angola
 Antigua und Barbuda
-Armenien
-Aserbaidschan
 Äquatorialguinea
 Argentinien
+Armenien
+Aserbaidschan
 Australien
 Bahamas
 Bahrain
@@ -160,7 +160,7 @@ Belize
 Bhutan
 Bosnien und
 Herzegowina
-Botswana
+Botsuana
 Brasilien
 Brunei
 Bulgarien
@@ -174,7 +174,7 @@ Côte d’Ivoire
 Dänemark
 Deutschland
 Dschibuti
-Ekuador
+Ecuador
 Eritrea
 Estland
 Fidschi
@@ -183,9 +183,10 @@ Frankreich
 Gabun
 Gambia
 Georgien
-Grenada
+
 4
 
+Grenada
 Griechenland
 Guatemala
 Indien
@@ -194,15 +195,15 @@ Iran
 Irland
 Israel
 Jamaika
-Jemen (Aden)
+Jemen
 Jordanien
 Kamerun
 Kanada
-Kapverden
+Kap Verde
 Kasachstan
 Katar
-Kiribati
 Kirgisistan
+Kiribati
 Kolumbien
 Komoren
 Korea (Süd-)
@@ -224,13 +225,14 @@ Mexiko
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Namibia
 Nauru
+
 Neuseeland
 (Cook-Inseln)
 Niederlande
-
 Niger
 Nigeria
 Norwegen
@@ -239,64 +241,68 @@ Oman
 Pakistan
 Panama
 Papua-Neuguinea
+Paraguay
 Peru
 Polen
 Portugal
 Ruanda
 Rumänien
 Russland
-Salomon-Inseln
+Salomoninseln
 Sambia
-Serbien und
-Montenegro
-Singapur
-Slowakei
-Slowenien
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und
-Grenadinen
 San Marino
 Sao Tomé und
 Principe
 Saudi-Arabien
 Schweden
 Schweiz
-Seschellen
+Serbien
+Seychellen
 Simbabwe
+Singapur
+Slowakei
+Slowenien
 Spanien
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und
+Grenadinen
 Südafrika
-Surinam
+Suriname
 Swasiland
 Syrien
 Tadschikistan
 Tansania
+
+Internationale Zivilluftfahrt. Protokoll
+
+Timor-Leste
 Togo
 Tonga
 Tschad
-
-Internationale Zivilluftfahrt – Protokoll
-
 Tschechische
 Republik
 Tunesien
+
 Türkei
 Turkmenistan
 Ukraine
-
 Ungarn
 Uruguay
 Usbekistan
 Vanuatu
-Venezuela
 
 0.748.01
+Venezuela
 Vereinigtes
 Königreich
 Vereinigte Staaten
-von Amerika
 Vietnam
 Zypern
+
+AS 1973 1620, 1976 495, 1977 1300, 1978 191, 1981 1439, 1985 772, 1987 1074,
+1990 1567, 2005 1605 und 2010 2395. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 5
 
