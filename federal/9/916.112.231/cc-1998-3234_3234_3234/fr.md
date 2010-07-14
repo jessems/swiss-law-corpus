@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Ordonnance du DEFR du 7 décembre 1998 sur les régimes douaniers préférentiels, les valeurs de rendement et les recettes standard"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20100101-fr-pdf-a.pdf"
+version: "2010-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20100715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20100715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,27 +13,21 @@ format: "pdf"
 Ordonnance du DFE
 sur les régimes douaniers préférentiels,
 les valeurs de rendement et les recettes standard1
-du 7 décembre 1998 (Etat le 1er janvier 2010)
+du 7 décembre 1998 (Etat le 15 juillet 2010)
 
 Le Département fédéral de l’économie,
 vu l’art. 20, al. 6, de la loi du 29 avril 1998 sur l’agriculture2,
 vu les art. 5b, al. 5, et 22b, al. 3 et 4, de l’ordonnance du 7 décembre 1998 sur
 les importations agricoles3,4
 arrête:
-Art. 1
+Art. 15
 
 Régime douanier préférentiel
 
-1 Pour
-
-les marchandises figurant dans l’annexe 4a, ch. 2, de l’ordonnance du
-7 décembre 1998 sur les importations agricoles, originaires des zones franches de la
-Haute-Savoie et du Pays de Gex, le droit de douane s’élève à 94 % du taux normal.5
-2 Pour les oléagineux figurant dans l’annexe 1 servant à la fabrication d’aliments
-
-pour l’homme, d’aliments pour les animaux ou d’autres huiles, le droit de douane
-est, par 100 kg, inférieur de 13 francs au taux normal pour la part déterminante de
-tourteaux de pression ou d’extraction.
+Pour les oléagineux figurant dans l’annexe 1 servant à la fabrication d’aliments pour
+l’homme, d’aliments pour les animaux ou d’autres huiles, le droit de douane est, par
+100 kg, inférieur de 13 francs au taux normal pour la part déterminante de tourteaux
+de pression ou d’extraction.
 Art. 26
 
 Valeurs de rendement
@@ -55,8 +49,8 @@ RS 916.01
 Nouvelle teneur selon le ch. I de l’O du DFE du 25 juin 2008, en vigueur depuis le
 1er juillet 2009 (RO 2008 3827).
 5
-Nouvelle teneur selon le ch. I de l’O du DFE du 16 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6261).
+Nouvelle teneur selon le ch. I de l’O du DFE du 22 juin 2010, en vigueur depuis le
+15 juillet 2010 (RO 2010 2857).
 6
 Nouvelle teneur selon le ch. I de l’O du DFE du 25 juin 2008, en vigueur depuis le
 1er juillet 2009 (RO 2008 3827).
@@ -888,11 +882,11 @@ Mise à jour selon le ch. II de l’O du DFE du 18 déc. 2002 (RO 2003 131), le 
 l’O du DFE du 17 mars 2006 (RO 2006 1137) et le ch. II de l'O du 25 juin 2008,
 en vigueur depuis le 1er juillet 2009 (RO 2008 3827).
 Si la quantité minimale selon l’art. 4, al. 1bis, de l’O du 7 déc. 1998 sur l’importation de
-céréales et de matières fourragères [RO 2002 4060] est inférieure à 15 %, le taux hors
+céréales et de matières fourragères (RO 2002 4060) est inférieure à 15 %, le taux hors
 contingent prévu pour l’orge au no 1003.0069 du tarif douanier devra être versé
 ultérieurement.
 Si la quantité minimale selon l’art. 4, al. 1bis, de l’O du 7 déc. 1998 sur l’importation de
-céréales et de matières fourragères [RO 2002 4060] est inférieure à 15 %, le taux hors
+céréales et de matières fourragères (RO 2002 4060) est inférieure à 15 %, le taux hors
 contingent prévu pour l’avoine no 1004.0039 du tarif douanier devra être versé
 ultérieurement.
 
@@ -1075,7 +1069,7 @@ rendement)
 1104.2923
 
 Si la quantité minimale selon l’art. 4, al. 1bis, de l’O du 7 déc. 1998 sur l’importation de
-céréales et de matières fourragères [RO 2002 4060] est inférieure à 45 %, le taux hors
+céréales et de matières fourragères (RO 2002 4060) est inférieure à 45 %, le taux hors
 contingent prévu pour le maïs au no 1005.9029 du tarif douanier devra être versé
 ultérieurement.
 
@@ -1391,9 +1385,9 @@ Total
 
 100.00
 
-Introduite par le ch. II de l’O du DFE du 9 juin 2006 (RO 2006 2523). Mise à jour
-selon le ch. I de l'O du DFE du 16 nov. 2009, en vigueur depuis le 1er déc. 2009
-(RO 2009 5881).
+Introduite par le ch. II de l’O du DFE du 9 juin 2006 (RO 2006 2523, 2010 509).
+Mise à jour selon le ch. I de l'O du DFE du 16 nov. 2009, en vigueur depuis le
+1er déc. 2009 (RO 2009 5881).
 
 Régime douanier préférentiel accordé aux aliments pour animaux
 et aux oléagineux
@@ -1434,7 +1428,7 @@ Prémélanges
 2303.1011
 1109.0000
 2304.0010
-1102.9042
+1102.9062
 2309.9082
 
 41.0

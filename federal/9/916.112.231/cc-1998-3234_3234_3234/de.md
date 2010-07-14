@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Verordnung des WBF vom 7. Dezember 1998 über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20100101-de-pdf-a.pdf"
+version: "2010-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20100715/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20100715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,24 +15,21 @@ Ausbeuteziffern und Standardrezepturen1
 
 916.112.231
 
-vom 7. Dezember 1998 (Stand am 1. Januar 2010)
+vom 7. Dezember 1998 (Stand am 15. Juli 2010)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 20 Absatz 6 des Landwirtschaftsgesetzes vom 29. April 19982
 und die Artikel 5b Absatz 5 und 22b Absätze 3 und 4 der Agrareinfuhrverordnung
 vom 7. Dezember 19983,4
 verordnet:
-Art. 1
+Art. 15
 
 Zollbegünstigungen
 
-1 Für Waren nach dem Anhang 4a Ziffer 2 der Agrareinfuhrverordnung vom 7. De-
-
-zember 1998 mit Ursprung in den Freizonen von Hochsavoyen und der Landschaft
-Gex beträgt der Zollansatz 94 Prozent des Normalzollansatzes.5
-2 Für die Ölsaaten im Anhang 1, die zur Speise-, Futter- oder anderen Ölherstellung
-
-verwendet werden, liegt der Zollansatz der für die anteilsmässige Berechnung massgebenden Ölschrote oder -kuchen 13 Franken je 100 kg unter dem Normalansatz.
+Für die Ölsaaten im Anhang 1, die zur Herstellung von Speiseöl, Futteröl oder
+anderem Öl verwendet werden, liegt der Zollansatz der für die anteilsmässige
+Berechnung massgebenden Ölschrote oder -kuchen 13 Franken je 100 kg unter dem
+Normalansatz.
 Art. 26
 
 Ausbeuteziffern
@@ -45,6 +42,13 @@ geregelt.
 2 Die Ausbeuteziffern von Verarbeitungsprodukten und von Getreide zur mensch-
 
 lichen Ernährung sind im Anhang 2 geregelt.
+Art. 2a7
+
+Standardrezepturen für zubereitete Tierfutter
+
+1 Für Waren der Tarifnummern8 2309.9011/9082/9089 wird der Zollansatz anteils-
+
+mässig nach der im Anhang 3 aufgeführten Standardrezeptur für zubereitete Tierfutter berechnet.
 
 AS 1998 3234
 1
@@ -58,24 +62,23 @@ SR 916.01
 Fassung gemäss Ziff. I der V des EVD vom 25. Juni 2008, in Kraft seit 1. Juli 2009
 (AS 2008 3827).
 5
-Fassung gemäss Ziff. I der V des EVD vom 16. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6261).
+Fassung gemäss Ziff. I der V des EVD vom 22. Juni 2010, in Kraft seit 15. Juli 2010
+(AS 2010 2857).
 6
 Fassung gemäss Ziff. I der V des EVD vom 25. Juni 2008, in Kraft seit 1. Juli 2009
 (AS 2008 3827).
+7
+Eingefügt durch Ziff. I der V des EVD vom 9. Juni 2006 (AS 2006 2523). Fassung gemäss Ziff. I der V des EVD vom 25. Juni 2008, in Kraft seit 1. Juli 2009 (AS 2008 3827).
+Siehe auch die UeB dieser Änd. am Schluss des Textes.
+8
+SR 632.10 Anhang
 
 1
 
 916.112.231
-Art. 2a7
 
 Landwirtschaft
 
-Standardrezepturen für zubereitete Tierfutter
-
-1 Für Waren der Tarifnummern8 2309.9011/9082/9089 wird der Zollansatz anteils-
-
-mässig nach der im Anhang 3 aufgeführten Standardrezeptur für zubereitete Tierfutter berechnet.
 2 Für Waren der Tarifnummer 2309.9081 wird der Zollansatz anteilsmässig nach der
 
 im Anhang 3 aufgeführten Standardrezeptur für zubereitete Tierfutter berechnet.
@@ -114,17 +117,11 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 Die nach Artikel 2a berechneten Zollansätze werden vom 1. Juli 2009 bis zum
 30. Juni 2011 um 1 Franken je 100 kg erhöht.
 
-7
-
-8
 9
 10
 
 2
 
-Eingefügt durch Ziff. I der V des EVD vom 9. Juni 2006 (AS 2006 2523). Fassung gemäss Ziff. I der V des EVD vom 25. Juni 2008, in Kraft seit 1. Juli 2009 (AS 2008 3827).
-Siehe auch die UeB dieser Änd. am Schluss des Textes.
-SR 632.10 Anhang
 Fassung gemäss Ziff. I der V des EVD vom 18. Dez. 2002 (AS 2003 131).
 AS 2008 3827
 
@@ -892,11 +889,11 @@ des EVD vom 17. März 2006 (AS 2006 1137) und Ziff. II der V des EVD vom
 25. Juni 2008, in Kraft seit 1. Juli 2009 (AS 2008 3827).
 Bei einem Mindestabsatz unter 15 Prozent ist für die fehlende Menge gemäss Art. 4
 Abs. 1bis der Einfuhrverordnung Getreide und Futtermittel vom 7. Dez. 1998
-[AS 2002 4060] der Ausserkontingentszollansatz für Gerste der Tarif-Nr. 1003.0069
+(AS 2002 4060) der Ausserkontingentszollansatz für Gerste der Tarif-Nr. 1003.0069
 nachzuzahlen.
 Bei einem Mindestabsatz unter 15 Prozent ist für die fehlende Menge gemäss Art. 4
 Abs. 1bis der Einfuhrverordnung Getreide und Futtermittel vom 7. Dez. 1998
-[AS 2002 4060] der Ausserkontingentszollansatz für Hafer der Tarif-Nr. 1004.0039
+(AS 2002 4060) der Ausserkontingentszollansatz für Hafer der Tarif-Nr. 1004.0039
 nachzuzahlen.
 
 916.112.231
@@ -1084,7 +1081,7 @@ zwecken (AusFutterzwecken beuteziffer)
 
 Bei einem Mindestabsatz unter 45 Prozent ist für die fehlende Menge gemäss Art. 4
 Abs. 1bis der Einfuhrverordnung Getreide und Futtermittel vom 7. Dez. 1998
-[AS 2002 4060] der Ausserkontingentszollansatz für Mais der Tarif-Nr. 1005.9029
+(AS 2002 4060) der Ausserkontingentszollansatz für Mais der Tarif-Nr. 1005.9029
 nachzuzahlen.
 
 9
@@ -1373,7 +1370,7 @@ Total
 
 100.00
 
-Eingefügt durch Ziff. II der V des EVD vom 9. Juni 2006 (AS 2006 2523).
+Eingefügt durch Ziff. II der V des EVD vom 9. Juni 2006 (AS 2006 2523, 2010 509).
 Bereinigt gemäss Ziff. I der V des EVD vom 16. Nov. 2009, in Kraft seit 1. Dez. 2009
 (AS 2009 5881).
 
@@ -1413,7 +1410,7 @@ Vormischungen
 2303.1011
 1109.0000
 2304.0010
-1102.9042
+1102.9062
 2309.9082
 
 41.0
