@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/352"
 title: "Ordinanza del DFI del 16 maggio 2007 sui controlli nell'ambito della convenzione sulla conservazione delle specie (Ordinanza sui controlli CITES)"
 lang: "it"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/352/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-352-20090601-it-pdf-a.pdf"
+version: "2010-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/352/20100715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-352-20100715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla conservazione delle specie
 453.1
 
 (Ordinanza sui controlli CITES)
-del 16 maggio 2007 (Stato 1° giugno 2009)
+del 16 maggio 2007 (Stato 15 luglio 2010)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 1 capoverso 2, 8 capoverso 2 lettera b e 30 capoverso 1
@@ -175,7 +175,14 @@ ex 0301.1000
 ex 0301.9200
 ex 0301.9910
 ex 0301.9980
+ex 0307.9100
 ex 9508.1000/9000
+
+5
+
+6
+
+4
 
 Designazione della merce
 
@@ -187,39 +194,31 @@ sireni)
 Tutti gli altri mammiferi non addomesticati, esclusi i furetti, i
 roditori non soggetti alle disposizioni CITES6 e i cincillà da
 allevamento
-Tutti i rettili escluse le tartarughe dalle orecchie rosse
+Tutti i rettili
 Tutti gli uccelli rapaci
-Tutti gli psittaciformi, esclusi cocorite, calopsitte e inseparabili
-a faccia rosa
+Tutti gli psittaciformi, esclusi cocorite, calopsitte, inseparabili a
+faccia rosa e il parrocchetto dal collare africano
 Tutti gli uccelli selvatici, esclusi i canarini
-Tutti gli anfibi escluse le rane commestibili, le rane Xenopus da
-laboratorio;
-tutti gli invertebrati menzionati negli allegati CITES
-(p.es. lo scorpione imperatore e determinati ragni Migale)
+Tutti gli anfibi, escluse le rane commestibili e le rane Xenopus
+da laboratorio;
+tutti gli invertebrati menzionati negli allegati CITES (p. es. lo
+scorpione imperatore e determinati ragni Migale, coralli duri,
+sanguisughe)
 Barbo dalle sette linee (Caecobarbus geertsi),
 pesci Osteoglossidae, pesce napoleone (Cheilinus undulatus)
 Anguille (Anguilla anguilla)
 Tutte le specie di storioni (Acipenseriformes) e Arapaima gigas
 Pesce napoleone (Cheilinus undulatus), squalo gigante (Cetorhinus maximus), pesce sega (Pristidae spp.), squalo balena
 (Rhincodon typus), squalo bianco (Carcharodon carcharias)
-Animali vivi per circhi e serragli; animali menzionati negli
-allegati CITES
+Coralli (Scleractinia, Antipatharia, Tubiporidae,
+Milleporidae, Stylasteridae, Corallium elatius, C.japonicum,
+C.konjoi, C.secundum)
+Animali selvatici vivi per circhi e serragli; animali menzionati
+negli allegati CITES
 
-b. Derrate alimentari di origine animale
-0208.3000; 0210.9100
-Carne di primati
-0208.4000; 0210.9200
-Carne di balene, delfini e marsovini (mammiferi della specie
-dei cetacei); lamantini e dugonghi (mammiferi della specie
-dei Sireni)
-
-5
-6
-
-4
-
-Aggiornato dal n. II dell’O del DFE del 2 giu. 2008 (RU 2008 2433) e dal n. I dell’O del
-DFE del 6 mag. 2009, in vigore dal 1° giu. 2009 (RU 2009 1831).
+Aggiornato dal n. II dell’O del DFE del 2 giu. 2008 (RU 2008 2433), dai n. I delle O del
+DFE del 6 mag. 2009 (RU 2009 1831) e del 18 giu. 2010, in vigore dal 15 lug. 2010
+(RU 2010 2955).
 RS 0.453
 
 453.1
@@ -230,70 +229,66 @@ Voce di tariffa
 
 Designazione della merce
 
+b. Derrate alimentari di origine animale
+0208.3000; 0210.9100
+Carne di primati
+0208.4000; 0210.9200
+Carne di balene, delfini e marsovini (mammiferi della specie
+dei cetacei); lamantini e dugonghi (mammiferi della specie
+dei Sireni)
 0208.5000; 0210.9300
-ex 0208.9090; 0210.9990
-ex 0302.6500; 0303.7500
-
 Carne di rettili
+ex 0208.9090; 0210.9990
 Carne di specie soggette alle disposizioni CITES
+ex 0302.6500; 0303.7500
 Carne di squalo gigante (Cetorhinus maximus), squalo balena
 (Rhincodon typus), squalo bianco (Carcharodon carcharias)
+ex 0302.6600; 0303.7600
 Carne di anguilla (Anguilla anguilla)
+ex 0302.6910; 0303.7910
 Carne di tutte le specie di storione (Acipenseriformes)
 e Arapaima gigas
+ex 0302.6980; 0303.7980
 Carne di pesce napoleone (Cheilinus undulatus) e pesce sega
 (Pristidae spp.)
-Carne di tutte le specie di storione (Acipenseriformes),
-Arapaima gigas e anguille (Anguilla anguilla)
-
-ex 0302.6600; 0303.7600
-ex 0302.6910; 0303.7910
-ex 0302.6980; 0303.7980
-ex 0304.1920; 0304.2920;
-0305.3010; 0305.4910;
+ex 0304.1920; 0304.2920; Carne di tutte le specie di storione (Acipenseriformes),
+0305.3010; 0305.4910; Arapaima gigas e anguille (Anguilla anguilla)
 0305.5910; 0305.6910
-ex 0304.1990; 0304.2990;
-0305.3090; 0305.4990;
+ex 0304.1990; 0304.2990; Carne di pesce napoleone (Cheilinus undulatus), squalo gigante
+0305.3090; 0305.4990; (Cetorhinus maximus), pesce sega (Pristidae spp.), squalo
 0305.5990; 0305.6990
-ex 0304.1990; 0304.2990;
-0304.9990, 0305.3090
-ex 0304.9990
-
-ex 0307.9100/9900
-
-ex 0407.0090
-ex 1602.9089
-ex 1604.3000
-ex 1605.9000
-ex 2104.1000
-ex 3304.3000; 3304.9900
-
-Carne di pesce napoleone (Cheilinus undulatus), squalo gigante
-(Cetorhinus maximus), pesce sega (Pristidae spp.), squalo
 balena (Rhincodon typus) e squalo bianco (Carcharodon
 carcharias)
-Carne di squalo bianco (Carcharodon carcharias), squalo
+ex 0304.1990; 0304.2990; Carne di squalo bianco (Carcharodon carcharias), squalo
+0304.9990, 0305.3090
 balena (Rhincodon typus), squalo gigante (Cetorhinus maximus)
 e pesce napoleone (Cheilinus undulatus)
+ex 0304.9990
 Carne di tutte le specie di storione (Acipenseriformes),
 Arapaima gigas, anguille (Anguilla anguilla), pesce napoleone
 (Cheilinus undulatus), squalo gigante (Cetorhinus maximus),
 pesce sega (Pristidae ssp.), squalo balena (Rhincodon typus)
 e squalo bianco (Carcharodon carcharias)
+ex 0307.9100/9900
 Strombi giganti (Queen conch, Strombus gigas), Tridacnidi
 (Tridacnidae); coralli azzurri, coralli neri, coralli duri, coralli
 rossi (Corallium elatius, C. japonicum, C. konjoi, C. secundum)
 e diverse altre specie di coralli
+ex 0407.0090
 Uova di uccelli selvatici
+ex 1602.9089
 Conserve di carne di strombi giganti (Queen Conch, Strombus
 gigas) e di coccodrillo (Crocodylia spp.)
+ex 1604.3000
 Caviale di tutte le specie di storioni (Acipenseriformes)
+ex 1605.9000
 Strombi giganti (Queen conch, Strombus gigas)
+ex 2104.1000
 Pinne di squalo bianco (Carcharodon carcharias), squalo
 balena (Rhincodon typus), squalo gigante (Cetorhinus maximus)
+ex 3304.3000; 3304.9900
 Estratto di caviale di tutte le specie di storioni
 (Acipenseriformes)
-
 c. Altri prodotti di origine animale
 ex 0505.9090
 Pelli ed altre parti di uccelli, gregge, escluse quelle di volatili
@@ -301,13 +296,6 @@ domestici e di struzzi africani
 ex 0507.1000
 Avorio, greggio o semplicemente preparato, esclusi le polveri e
 i cascami di avorio
-ex 0507.9000
-Scaglia di tartaruga, greggia o semplicemente preparata, esclusi
-i rifiuti di tartaruga; corna, palchi e becchi
-ex 0508.0099
-Coralli azzurri, coralli neri, coralli duri, coralli rossi (Corallium
-elatius, C. japonicum, C. konjoi, C. secundum) e diverse altre
-specie di coralli
 
 5
 
@@ -319,8 +307,13 @@ Voce di tariffa
 
 Designazione della merce
 
-ex 0510.0000
+ex 0507.9000
 
+Scaglia di tartaruga, greggia o semplicemente preparata, esclusi
+i rifiuti di tartaruga; corna, palchi e becchi
+Coralli azzurri, coralli neri, coralli duri, coralli rossi (Corallium
+elatius, C. japonicum, C. konjoi, C. secundum) e diverse altre
+specie di coralli
 Ambra grigia, zibetto, muschio, bile di orso, ghiandole di
 veleno del cobra dagli occhiali (Naja naja)
 Sanguisughe morte, sperma di animali protetti (p. es. sperma di
@@ -336,6 +329,8 @@ storione (Acipenseriformes)
 Pelli gregge e cuoio di bovini selvatici ed equini selvatici
 Pelli di pecari
 
+ex 0508.0099
+ex 0510.0000
 ex 0511.9980
 ex 1504.3010–3099
 ex 1521.9010–9020
@@ -357,40 +352,28 @@ ex 4202.1100, 2100,
 ex 4203.1000, 2900,
 3000, 4000
 ex 4301.6000–9000
+
 ex 4302.1900–3000
-
-ex 4303.1000
-
-ex 4303.9000
 
 6
 
 Pelli di rettili
 Pelli di elefanti, uccelli o anfibi
-Cuoio e pelli di altri animali selvatici, escluse quelle di cervo
-europeo e di cani
+Cuoio e pelli di altri animali selvatici, escluse quelle di capriolo, cervo nobile, alce e renna
 Pelli di elefanti, pecari, uccelli, rettili o anfibi
 Prodotti in pelle di elefanti, pecari, uccelli, rettili o anfibi
 Abbigliamento e accessori in pelle di elefanti, pecari, uccelli,
 rettili o anfibi
 Pelli da pellicceria gregge, eccetto quelle di agnello, capra,
 capretto, coniglio, visone, procione lavatore, nutria, topo
-muschiato, castoro, volpe rossa, volpe d’allevamento
+muschiato, castoro, volpe rossa e volpe d’allevamento (tra le
+altre di volpe polare)
 Pelli da pellicceria conciate o apprettate, anche riunite, eccetto
 quelle di pecora, agnello, capra, capretto, giovenca, vitello,
 cavallo, puledro, coniglio, visone, procione lavatore, nutria,
-topo muschiato, castoro, volpe rossa o volpe d’allevamento,
-nonché di specie di cervo europee
-Indumenti e accessori di abbigliamento realizzati con pelli da
-pellicceria eccetto quelle di pecora, agnello, capra, capretto,
-vitello, puledro, coniglio, visone, procione lavatore, nutria, topo
-muschiato, castoro, volpe rossa o volpe d’allevamento, nonché
-di specie di cervo europee
-Pelli da pellicceria (diverse da indumenti e accessori
-di abbigliamento) eccetto quelle di pecora, agnello, capra,
-capretto, vitello, puledro, coniglio, visone, procione lavatore,
-nutria, topo muschiato, castoro, volpe rossa o volpe
-d’allevamento, nonché di specie di cervo europee
+topo muschiato, castoro, volpe rossa o volpe d’allevamento (tra
+le altre di volpe polare) nonché di capriolo, cervo nobile, alce e
+renna
 
 453.1
 
@@ -399,6 +382,24 @@ O sui controlli CITES
 Voce di tariffa
 
 Designazione della merce
+
+ex 4303.1000
+
+Indumenti e accessori di abbigliamento realizzati con pelli da
+pellicceria eccetto quelle di pecora, agnello, capra, capretto,
+vitello, puledro, coniglio, visone, procione lavatore, nutria, topo
+muschiato, castoro, volpe rossa o volpe d’allevamento (tra le
+altre di volpe polare), nonché di capriolo, cervo nobile, alce e
+renna
+Pelli da pellicceria (diverse da indumenti e accessori di abbigliamento) eccetto quelle di pecora, agnello, capra, capretto,
+vitello, puledro, coniglio, visone, procione lavatore, nutria, topo
+muschiato, castoro, volpe rossa o volpe d’allevamento (tra le
+altre di volpe polare), nonché di capriolo, cervo nobile, alce e
+renna
+Peli di vigogna, di guanaco, di antilope Saiga o del Tibet
+(Shahtoosh)
+
+ex 4303.9000
 
 ex 5102.1900;
 5103.1000–2000;
@@ -424,54 +425,30 @@ ex 5102.1900;
 6205.9020; 6206.2010,
 2090; 6209.9020;
 6214. 2000
+Calzature/cappelli in pelle di elefanti, ippopotami, pecari,
 ex 6403.1900–9993;
-6405.1000; 6406.1000;
+6405.1000; 6406.1000; uccelli, rettili o anfibi; in pelli da pellicceria di animali protetti
 6504.0000;
 6506.9910–9990
 ex 6602.0000
-
-Peli di vigogna, di guanaco, di antilope Saiga o del Tibet
-(Shahtoosh)
-
-ex 6603.2000-9000
-ex 6701.0000
-ex 7101.1000
-ex 7113.1100–2000;
-7114.1110;
-7117.1100–9000
-ex 8211; 8212.1000;
-8214.1000; 8215
-ex 9003.1900–9000
-ex 9004.1000–9000
-ex 9101; 9102; 9103;
-9105.2100–9900
-ex 9113.1000, 2000
-
-Calzature/cappelli in pelle di elefanti, pecari, uccelli, rettili o
-anfibi
 Bastoni, bastoni-sedile, fruste o simili realizzati in avorio o in
 cuoio di rettili oppure con parti di questi
+ex 6603.2000-9000
 Parti, guarnizioni e accessori per gli oggetti di cui alla voce
 6602 realizzati in avorio o in cuoio di rettili oppure con parti di
 questi
+ex 6701.0000
 Pelli e altre parti di uccelli, eccetto quelle di volatili domestici e
 di struzzi africani
+ex 7101.1000
 Perle di strombi giganti (Queen conch, Strombus gigas)
+ex 7113.1100–2000;
 Minuterie e oggetti di gioielleria nonché loro parti contenenti
+7114.1110;
 coralli azzurri, coralli neri, coralli duri, coralli rossi (Corallium
+7117.1100–9000
 elatius, C. japonicum, C. konjoi, C. secundum) e diverse altre
 specie di coralli
-Coltelli e lame trancianti con parti in avorio o in scaglia di
-tartaruga
-Montature per occhiali o oggetti simili e loro parti, realizzati in
-scaglia di tartaruga o con parti di questa
-Occhiali e articoli simili in scaglia di tartaruga o con parti di
-questa
-Orologeria con parti in avorio, scaglia di tartaruga o cuoio di
-rettili
-Cinturini di orologio contenenti parti di coralli azzurri, coralli
-neri, coralli duri, coralli rossi (Corallium elatius, C. japonicum,
-C. konjoi, C. secundum) e diverse altre specie di coralli
 
 7
 
@@ -483,8 +460,20 @@ Voce di tariffa
 
 Designazione della merce
 
-ex 9113.9000
+ex 8211; 8212.1000;
+8214.1000; 8215
+ex 9003.1900–9000
 
+Coltelli e lame trancianti con parti in avorio, in corno di rinoceronte o in scaglia di tartaruga
+Montature per occhiali o oggetti simili e loro parti, realizzati in
+scaglia di tartaruga o con parti di questa
+Occhiali e articoli simili in scaglia di tartaruga o con parti di
+questa
+Orologeria con parti in avorio, scaglia di tartaruga o cuoio di
+rettili
+Cinturini di orologio contenenti parti di coralli azzurri, coralli
+neri, coralli duri, coralli rossi (Corallium elatius, C. japonicum,
+C. konjoi, C. secundum) e diverse altre specie di coralli
 Cinturini di orologio contenenti parti in pelle di elefanti, pecari,
 uccelli, rettili o anfibi, oppure con coralli azzurri, coralli neri,
 coralli duri, coralli rossi (Corallium elatius, C. japonicum,
@@ -497,6 +486,12 @@ soggette alle disposizioni CITES (p. es. di zebra)
 Carillon con parti in avorio o in scaglia di tartaruga
 Parti di tastiera con parti in avorio o in scaglia di tartaruga
 Armi con parti in avorio o in scaglia di tartaruga
+
+ex 9004.1000–9000
+ex 9101; 9102; 9103;
+9105.2100–9900
+ex 9113.1000, 2000
+ex 9113.9000
 
 ex
 ex
@@ -526,10 +521,6 @@ ex
 ex
 ex
 ex
-ex
-ex
-ex
-ex
 
 8
 
@@ -544,10 +535,9 @@ C. japonicum, C. konjoi, C. secundum) nonché diverse altre
 specie di coralli, lavorati, e articoli fabbricati con questi
 materiali
 9605.0000
-Astucci realizzati interamente o parzialmente in pelle
-di elefanti, pecari, uccelli, rettili o anfibi
-9606.2900–3000
+Astucci realizzati interamente o parzialmente in pelle di elefanti, ippopotami, pecari, uccelli, rettili o anfibi
 Bottoni in avorio o in scaglia di tartaruga
+9606.2900–3000
 9608.1010, 1090, 2000, Materiale di cartoleria con parti in avorio, scaglia di tartaruga,
 3100, 3910, 3990, 4090, pelle di rettili o penne di uccelli selvatici
 5090, 9190, 9900
@@ -562,22 +552,29 @@ parti realizzate parzialmente in avorio
 9615.1900
 Pettini, anche ornamentali, mollette per capelli e oggetti simili
 in scaglia di tartaruga o con parti di questa
-9701.9090
-Collage di penne di uccelli selvatici o di parti di specie soggette
-alle disposizioni CITES
-9703.0090
-Oggetti scultorei in avorio o in osso di balena oppure con parti
-di questi
-9705.0000
-Collezioni zoologiche o esemplari per le stesse appartenenti a
-specie soggette alle disposizioni CITES
-9706.0000
-Pezzi d’antiquariato realizzati con prodotti di specie soggette
-alle disposizioni CITES
 
 453.1
 
 O sui controlli CITES
+
+Voce di tariffa
+
+Designazione della merce
+
+ex 9701.9090
+
+Collage di penne di uccelli selvatici o di parti di specie soggette
+alle disposizioni CITES
+Oggetti scultorei in avorio o in osso di balena oppure con parti
+di questi
+Collezioni zoologiche o esemplari per le stesse appartenenti a
+specie soggette alle disposizioni CITES
+Pezzi d’antiquariato realizzati con prodotti di specie soggette
+alle disposizioni CITES
+
+ex 9703.0090
+ex 9705.0000
+ex 9706.0000
 
 B. Piante e prodotti di origine vegetale
 Voce di tariffa
@@ -631,16 +628,6 @@ ex 0714.9010–9090
 Radici e tuberi di orchidee (Salep) (Orchis spp., Orchidaceae
 spp.)
 
-Semi di piante ornamentali soggette alle disposizioni CITES
-ex 1209.3000
-segnatamente le specie di cui all’allegato I CITES,
-specialmente alcuni cactus (p. es. Ariocarpus spp.,
-Turbinicarpus spp., Uebelmannia spp.), palme
-(solo Chrysalidocarpus decipiens), alcune cicadi
-(p. es. Encephalartos spp., Ceratozamia spp., Stangeria spp.)
-ex 1209.9999
-araucaria o pino del Cile (Araucaria araucana)
-
 9
 
 453.1
@@ -651,6 +638,15 @@ Protezione della natura e del paesaggio
 
 Designazione della merce
 
+Semi di piante ornamentali soggette alle disposizioni CITES
+ex 1209.3000
+segnatamente le specie di cui all’allegato I CITES, specialmente alcuni cactus (p. es. Ariocarpus spp., Turbinicarpus spp.,
+Uebelmannia spp.), palme (solo Chrysalidocarpus decipiens),
+alcune cicadi (p. es. Encephalartos spp., Ceratozamia spp.,
+Stangeria spp.)
+le specie menzionate nell’allegato II, come palme (Beccariophoenix madagascariensis) e cicadi (Neodopsis decaryi)
+ex 1209.9999
+araucaria o pino del Cile (Araucaria araucana)
 c. Piante medicinali e aromatiche
 Radici e piante non lavorate utilizzate in medicina
 ex 1211.2000
@@ -684,31 +680,17 @@ Aloe vera = A. barbadensis)
 Succhi ed estratti vegetali
 ex 1302.1900
 
-Cere candelilla
-ex 1521.1091-1092
-Oli essenziali e resinoidi
-ex 3301.2930
+10
 
 Succo di aloe del Capo (Aloe ferox, Aloe spp.; non concerne
-Aloe vera = A. barbadensis), estratto di scorza di Prunus
-africana, estratto di tasso (sinonimi taxol o paclitaxel), specie
-asiatiche, loro sottospecie e ibridi (Taxus chinensis,
-T. cuspidata, T. fuana, T. x media, T. sumatrana; non concerne
-il tasso dell’Himalaya [Taxus wallichiana] e le specie europee e
-americane [Taxus baccata, T. brevifolia, T. canadensis,
-T. globosa, T. floridana]), estratto di legno di sandalo rosso
-(Pterocarpus santalinus)
-Euphorbia antisyphilitica
-Olio di legno di guaiaco, guaiaco (Guaiacum spp., Bulnesia
-sarmientoi)
-
-Profumi, prodotti per la cura del corpo e cosmetici
-ex 3301.2980
-Olio di legno di agar (Aquilaria spp. e Gyrinops spp.)
-3302.1000-9000
-3307.4100-4900
-
-10
+Aloe vera = A. barbadensis), Lignum vitae o Palo Santo
+(Bulnesia sarmientoi)
+estratto di scorza di Prunus africana, estratto di tasso (sinonimi
+taxol o paclitaxel), specie asiatiche, loro sottospecie e ibridi
+(Taxus chinensis, T. cuspidata, T. fuana, T. x media; T. sumatrana; non concerne il tasso dell’Himalaya [Taxus wallichiana]
+e le specie europee e americane [Taxus baccata, T. brevifolia,
+T. canadensis, T. globosa, T. floridana]), estratto di legno di
+sandalo rosso (Pterocarpus santalinus)
 
 453.1
 
@@ -716,8 +698,23 @@ O sui controlli CITES
 
 Voce di tariffa
 
+Cere candelilla
+ex 1521.1091/1092
+Oli essenziali e resinoidi
+ex 3301.2930
+
 Designazione della merce
 
+Euphorbia antisyphilitica (a eccezione dei prodotti imballati e
+pronti a essere spediti per la vendita al dettaglio)
+Olio di legno di guaiaco, guaiaco (Guaiacum spp., Bulnesia
+sarmientoi), palissandro (Aniba rosaeodora)
+
+Profumi, prodotti per la cura del corpo e cosmetici
+ex 3301.2980
+Olio di legno di agar (Aquilaria spp. e Gyrinops spp.)
+3302.1000-9000
+3307.4100-4900
 d. Legno e prodotti di legno
 Segatura e cascami di legno
 ex 4401.3000
@@ -725,51 +722,33 @@ ex 4401.3000
 Legno grezzo
 ex 4403.1010
 
-ex 4403.1090
-
-ex 4403.4900
-
 ex 4403.9910
 
-ex 4403.9992–9999
-
-Legno di agar (Aquilaria spp. e Gyrinops spp.), legno di
-guaiaco o Palo Santo (Guaiacum spp., Bulnesia sarmientoi),
-legno di sandalo rosso (Pterocarpus santalinus)
+Legno di agar (Aquilaria spp., Gyrinops spp.), legno di guaiaco
+o Lignum vitae o Palo Santo (Guaiacum spp., Bulnesia sarmientoi), legno di sandalo rosso (Pterocarpus santalinus)
 Prunus africana, afrormosia (Pericopsis elata), legno di agar
-(Aquilaria spp. e Gyrinops spp.), almendro (Dipteryx panamensis), tasso asiatico (Taxus sumatrana), Ayuque (Balmea stormiae), cedro spagnolo (Cedrela odorata originario del Guatemala, della Colombia o del Perù), Gavilan (Oreomunnea
+(Aquilaria spp. e Gyrinops spp.), almendro (Dipteryx panamensis), tasso asiatico (Taxus sumatrana), Ayuque (Balmea
+stormiae), cedro spagnolo (Cedrela odorata originario del
+Guatemala, della Colombia o del Perù), Gavilan (Oreomunnea
 pterocarpa), legno di guaiaco o Lignum vitae o Palo Santo
 (Guaiacum spp., Bulnesia sarmientoi), abete del Guatemala
-(Abies guatemalensis), Macacauba (Platymiscium pleiostachyum), mogano americano (Swietenia spp.), podocarpo (Podocarpus neriifolius), palissandri (diversi): cocobolo o Black
-Rosewood o Nicaraguan Rosewood o palissandro cocobolo
-(Dalbergia retusa originairio del Guatemala), palissandro
+(Abies guatemalensis), Macacauba (Platymiscium pleiostachyum), mogano americano (Swietenia spp.), podocarpo
+(Podocarpus neriifolius), palissandri (diversi): cocobolo o
+Black Rosewood o Nicaraguan Rosewood o palissandro cocobolo (Dalbergia retusa originario del Guatemala), palissandro
 Honduras o Honduras Rosewood (Dalbergia stevensonii
-originairio del Guatemala), palissandro di Rio o jacaranda
+originario del Guatemala), palissandro di Rio o jacaranda
 (Dalbergia nigra), pino di Parlatore (Podocarpus parlatorei),
-noce della Costa Rica (Caryocar costaricense), ramino (Gonystylus spp.), legno di sandalo rosso (Pterocarpus santalinus)
-Tetracentron sinense, araucaria o pino del Cile (Araucaria
-araucana), larice del Cile (Pilgerodendron uviferum), legno di
-pernambuco, pau-Brasil o Brazilwood (Caesalpinia echinata),
-legno di Alerce (Fitzroya cupressoides), Magnolia liliifera var.
-obovata
-Afrormosia (Pericopsis elata), cedro spagnolo (Cedrela
-odorata originario del Guatemala, della Colombia o del Perù),
-mogano americano (Swietenia spp.), ramino (Gonystylus spp.),
-palissandro di Rio o jacaranda (Dalbergia nigra), legno di
-sandalo rosso (Pterocarpus santalinus)
+noce della Costa Rica (Caryocar costaricense), ramino (Gonystylus spp.), palissandro (Aniba rosaeodora), legno di sandalo
+rosso
+(Pterocarpus santalinus)
 Prunus africana, legno di agar (Aquilaria spp. e Gyrinops spp.),
 almendro (Dipteryx panamensis), Ayuque (Balmea stormiae),
 legno di pernambuco, pau-Brasil o Brazilwood (Caesalpinia
 echinata), Gavilan (Oreomunnea pterocarpa), legno di guaiaco
 o Lignum vitae o Palo Santo (Guaiacum spp., Bulnesia sarmientoi), Macacauba (Platymiscium pleiostachyum), palissandri
 (diversi): cocobolo o Black Rosewood o Nicaraguan Rosewood
-o palissandro cocobolo (Dalbergia retusa originairio del
-Guatemala), palissandro Honduras o Honduras Rosewood
-(Dalbergia stevensonii originairio del Guatemala), noce della
-Costa Rica (Caryocar costaricense)
-Tetracentron sinense, araucaria (Araucaria araucana), legno di
-pernambuco, pau-Brasil o Brazilwood (Caesalpinia echinata),
-Magnolia liliifera var. obovata
+o palissandro cocobolo (Dalbergia retusa originario del Guatemala), palissandro Honduras o Honduras Rosewood (Dalbergia stevensonii originario del Guatemala), noce della Costa
+Rica (Caryocar costaricense), palissandro (Aniba rosaeodora)
 
 11
 
@@ -782,29 +761,35 @@ Protezione della natura e del paesaggio
 Designazione della merce
 
 Legno segato per il lungo di spessore superiore ai 6 mm
+ex 4407.2110-2190
+Mogano americano (Swietenia spp.)
 ex 4407.2910–2990
 Afrormosia (Pericopsis elata), cedro spagnolo (Cedrela
 odorata originario del Guatemala, della Colombia o del Perù),
 ramino (Gonystylus spp.), palissandro di Rio o jacaranda
 (Dalbergia nigra), legno di sandalo rosso (Pterocarpus
 santalinus)
-Prunus africana, legno di agar (Aquilaria spp. e Gyrinops spp.),
 ex 4407.9911, 9990
+Prunus africana, legno di agar (Aquilaria spp. e Gyrinops spp.),
 almendro (Dipteryx panamensis), Ayuque (Balmea stormiae),
 legno di pernambuco, pau-Brasil o Brazilwood (Caesalpinia
 echinata), Gavilan (Oreomunnea pterocarpa), legno di guaiaco
 o Lignum vitae o Palo Santo (Guaiacum spp., Bulnesia sarmientoi), Macacauba (Platymiscium pleiostachyum), palissandri
 (diversi): cocobolo o Black Rosewood o Nicaraguan Rosewood
-o palissandro cocobolo (Dalbergia retusa originairio del
-Guatemala), palissandro Honduras o Honduras Rosewood
-(Dalbergia stevensonii originairio del Guatemala), noce della
-Costa Rica (Caryocar costaricense), Magnolia liliifera var.
-obovata
-ex 4407.9919–9990
-Tetracentron sinense, legno di pernambuco, pau-Brasil o
-Brazilwood (Caesalpinia echinata), Magnolia liliifera var.
-obovata
+o palissandro cocobolo (Dalbergia retusa originario del Guatemala), palissandro Honduras o Honduras Rosewood (Dalbergia stevensonii originario del Guatemala), noce della Costa
+Rica (Caryocar costaricense), palissandro (Aniba rosaeodora),
+Magnolia liliifera var. obovata
 Fogli di impiallacciatura di spessore non superiore ai 6 mm
+ex 4408.1000
+Araucaria o pino del Cile (Araucaria araucana), tasso, specie
+asiatiche (Taxus chinensis, T. fuana, T. cuspidata, T. media,
+T. sumatrana; non concerne il tasso dell’Himalaya [Taxus
+wallichiana] e le specie europee e americane [Taxus baccata,
+T. brevifolia, T. canadensis, T. globosa, T. floridana]), larice
+del Cile (Pilgerodendron uviferum), abete del Guatemala (Abies
+guatemalensis), podocarpo (Podocarpus neriifolius), Legno di
+alerce (Fitzroya cupressoides), pino di Parlatore (Podocarpus
+parlatorei)
 ex 4408.3900
 Afrormosia (Pericopsis elata), cedro spagnolo (Cedrela
 odorata originario del Guatemala, della Colombia o del Perù),
@@ -813,20 +798,36 @@ jacaranda (Dalbergia nigra), ramino (Gonystylus spp.), legno di
 sandalo rosso (Pterocarpus santalinus)
 ex 4408.9000
 Prunus africana, legno di agar (Aquilaria spp. e Gyrinops spp.),
-Tetracentron sinense, almendro (Dipteryx panamensis),
-Ayuque (Balmea stormiae), legno di pernambuco, pau-Brasil o
-Brazilwood (Caesalpinia echinata), Gavilan (Oreomunnea
-pterocarpa), legno di guaiaco o Lignum vitae o Palo Santo
-(Guaiacum spp. Bulnesia sarmientoi), Macacauba (Platymiscium pleiostachyum), palissandri (diversi): cocobolo o Black
-Rosewood o Nicaraguan Rosewood o palissandro cocobolo
-(Dalbergia retusa originairio del Guatemala), palissandro
-Honduras o Honduras Rosewood (Dalbergia stevensonii
-originario del Guatemala), noce della Costa Rica (Caryocar
-costaricense), Magnolia liliifera var. obovata
+Tetracentron sinense, almendro (Dipteryx panamensis), legno
+di guaiaco o Lignum vitae o Palo Santo (Guaiacum spp.,
+Bulnesia sarmientoi), Ayuque (Balmea stormiae), legno di
+pernambuco, pau-Brasil o Brazilwood (Caesalpinia echinata),
+Gavilan (Oreomunnea pterocarpa), legno di guaiaco o Lignum
+vitae (Guaiacum spp.), Macacauba (Platymiscium pleiostachyum), palissandri (diversi): cocobolo o Black Rosewood o
+Nicaraguan Rosewood o palissandro cocobolo (Dalbergia
+retusa originario del Guatemala), palissandro Honduras o
+Honduras Rosewood (Dalbergia stevensonii originario del
+Guatemala), noce della Costa Rica (Caryocar costaricense),
+palissandro (Aniba rosaeodora), Magnolia liliifera var. obovata
+
+12
+
+453.1
+
+O sui controlli CITES
+
+Voce di tariffa
+
 Liste e tavolette per parquet
 ex 4409.1000
 
-12
+ex 4409.2900
+
+Compensato
+ex 4412.3100, 3200,
+9400, 9900
+
+Designazione della merce
 
 Araucaria o pino del Cile (Araucaria araucana), tasso, specie
 asiatiche (Taxus chinensis, T. fuana, T. cuspidata, T. media,
@@ -837,17 +838,6 @@ del Cile (Pilgerodendron uviferum), abete del Guatemala (Abies
 guatemalensis), podocarpo (Podocarpus neriifolius), legno di
 Alerce (Fitzroya cupressoides), pino di Parlatore (Podocarpus
 parlatorei)
-
-453.1
-
-O sui controlli CITES
-
-Voce di tariffa
-
-Designazione della merce
-
-ex 4409.2900
-
 Prunus africana, legno di agar (Aquilaria spp. e Gyrinops spp.),
 Tetracentron sinense, Ayuque (Balmea stormiae), cedro
 spagnolo (Cedrela odorata originario del Guatemala, della
@@ -857,11 +847,6 @@ mogano messicano o dell’Honduras (Swietenia humilis), noce
 della Costa Rica (Caryocar costaricense), ramino (Gonystylus
 spp.), palissandro di Rio o jacaranda (Dalbergia nigra),
 Magnolia liliifera var. obovata
-
-Compensato
-ex 4412.3100, 3200,
-9400, 9900
-
 Prunus africana, legno di agar (Aquilaria spp. e Gyrinops spp.),
 Tetracentron sinense, araucaria o pino del Cile (Araucaria
 araucana), tasso, specie asiatiche (Taxus chinensis, T. fuana,
@@ -873,12 +858,11 @@ del Perù), larice del Cile (Pilgerodendron uviferum), Gavilan
 (Oreomunnea pterocarpa), legno di guaiaco o Lignum vitae o
 Palo Santo (Guaiacum spp., Bulnesia sarmientoi), abete del
 Guatemala (Abies guatemalensis), Macacauba (Platymiscium
-pleiostachyum), mogano americano (Swietenia spp.), pino di
-Parlatore (Podocarpus parlatorei), legno di Alerce (Fitzroya
-cupressoides), noce della Costa Rica (Caryocar costaricense),
-podocarpo (Podocarpus neriifolius), ramino (Gonystylus spp.),
-palissandro di Rio o jacaranda (Dalbergia nigra), Magnolia
-liliifera var. obovata
+pleiostachyum), mogano americano (Swietenia spp.), podocarpo
+(Podocarpus neriifolius), pino di Parlatore (Podocarpus parlatorei), legno di Alerce (Fitzroya cupressoides), noce della Costa
+Rica (Caryocar costaricense), ramino (Gonystylus spp.),
+palissandro di Rio o jacaranda (Dalbergia nigra), palissandro
+(Aniba rosaeodora), Magnolia liliifera var. obovata
 
 13
 
