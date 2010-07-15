@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2010-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100702/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100702-it-pdf-a.pdf"
+version: "2010-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100716-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 2 luglio 2010)
+del 16 maggio 2007 (Stato 16 luglio 2010)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -240,18 +240,17 @@ conformemente alla direttiva 96/23/CE del Consiglio
 
 4
 
-Aggiornato dai n. I delle O del DFE del 19 dic. 2007 (RU 2008 83), del 10 mar. 2008
-(RU 2008 713), dai n. I delle O dell’UFV del 4 giu. 2008 (RU 2008 2639), del
-30 giu. 2008 (RU 2008 3171), del 6 ago. 2006 (RU 2008 3849), del 26 ago. 2008
-(RU 2008 4039), del 21 ott. 2008 (RU 2008 4795), del 13 gen. 2009 (RU 2009 161),
-del 23 feb. 2009 (RU 2009 875), del 6 mar. 2009 (RU 2009 1031), del 31 mar. 2009
-(RU 2009 1279), del 6 lug. 2009 (RU 2009 3533), del 7 ott. 2009 (RU 2009 5193),
-del 5 nov. 2009 (RU 2009 5659), del 18 nov. 2009 (RU 2009 6095), dell’11 dic. 2009
-(RU 2009 6851), del 10 dic. 2009 (RU 2009 6853), del 21 dic. 2009 (RU 2009 7095),
-del 16 feb. 2010 (RU 2010 671), del 30 mar. 2010 (RU 2010 1441) del 22 apr. 2010
-(RU 2010 1683), del 3 mag. 2010 (RU 2010 1875), del 15 giu. 2010 (RU 2010 2797
-2801), del 21 giu. 2010 (RU 2010 2859) e del 28 giu. 2010, in vigore dal 2 lug. 2010
-(RU 2010 2981).
+Aggiornato dai n. I delle O del DFE del 19 dic. 2007 (RU 2008 83), del 10 mar. 2008 (RU
+2008 713), dai n. I delle O dell’UFV del 4 giu. 2008 (RU 2008 2639), del 30 giu. 2008
+(RU 2008 3171), del 6 ago. 2006 (RU 2008 3849), del 26 ago. 2008 (RU 2008 4039), del
+21 ott. 2008 (RU 2008 4795), del 13 gen. 2009 (RU 2009 161), del 23 feb. 2009 (RU
+2009 875), del 6 mar. 2009 (RU 2009 1031), del 31 mar. 2009 (RU 2009 1279), del 6 lug.
+2009 (RU 2009 3533), del 7 ott. 2009 (RU 2009 5193), del 5 nov. 2009 (RU 2009 5659),
+del 18 nov. 2009 (RU 2009 6095), dell’11 dic. 2009 (RU 2009 6851), del 10 dic. 2009
+(RU 2009 6853), del 21 dic. 2009 (RU 2009 7095), del 16 feb. 2010 (RU 2010 671), del
+30 mar. 2010 (RU 2010 1441), del 3 mag. 2010 (RU 2010 1875), del 15 giu. 2010 (RU
+2010 2797 2801), del 21 giu. 2010 (RU 2010 2859), del 28 giu. 2010 (RU 2010 2981) e
+del 15 lug. 2010, in vigore dal 16 lug. 2010 (RU 2010 3321).
 
 916.443.106
 
@@ -1643,7 +1642,7 @@ Commissione, del 30 novembre 2009, che modifica la decisione 2008/866/CE per qua
 4. prodotti della pesca e
 dell’acquacoltura
 
-Decisione 2002/249/CEE della Commissione,
+Decisione 2002/249/CE della Commissione,
 del 27 marzo 2002, recante misure di protezione nei confronti
 di alcuni prodotti della pesca e dell’acquacoltura destinati
 al consumo umano e importati dal Myanmar
@@ -1661,12 +1660,12 @@ destinati al consumo umano
 Decisione 2008/630/CE della Commissione,
 del 24 luglio 2008, relativa a misure urgenti da applicare ai
 crostacei importati dal Bangladesh destinati al consumo umano
-(GU L 205 del 1.8.2008, pag. 49)
-Decisione 2009/727/CE della Commissione,
-del 30 settembre 2009, relativa a misure urgenti da applicare
-ai crostacei importati dall’India e destinati al consumo umano o
-all’alimentazione animale
-(GU L 258 del 1.10.2009, pag. 31)
+(GU L 205 dell’1.8.2008, pag. 49)
+Decisione 2010/387/UE della Commissione, del 12 luglio
+2010, che modifica la decisione 2008/630/CE relativa a misure
+urgenti da applicare ai crostacei importati dal Bangladesh
+destinati al consumo umano
+(GU L 178 del 13.7.2010, pag. 31)
 
 25
 
@@ -1679,10 +1678,14 @@ Agricoltura
 Testo normativo comunitario
 
 Decisione 2010/220/UE della Commissione,
-del 16 aprile 2010, relativa a misure d’emergenza che si
-applicano alle partite di prodotti della pesca d’allevamento
-importati dall’Indonesia e destinati al consumo umano
+del 16 aprile 2010, relativa a misure d’emergenza che si applicano alle partite di prodotti della pesca d’allevamento importati
+dall’Indonesia e destinati al consumo umano
 (GU L 97 del 17.4.2010, pag. 17)
+Decisione 2010/381/UE della Commissione, dell’8 luglio 2010,
+relativa a misure urgenti da applicare alle partite di prodotti
+dell’acquicoltura importati dall’India e destinati al consumo
+umano
+(GU L 174 del 9.7.2010, pag. 51)
 5. pesci vivi e prodotti
 dell’acquacoltura
 
@@ -2063,8 +2066,8 @@ metà da prodotti trasformati di origine animale, se:
 1. sono conservabili a temperatura ambiente oppure, al momento della
 fabbricazione, sono stati interamente cotti al punto giusto o sottoposti a
 un trattamento termico, di modo che non vi è più contenuto alcun tipo
-di prodotto crudo;
-2. sono contrassegnati univocamente come destinati al consumo umano; e
+di prodotto crudo,
+2. sono contrassegnati univocamente come destinati al consumo umano, e
 3. sono imballati in modo sicuro o sigillati in contenitori puliti.
 III. Possono essere importati in misura limitata:
 Prodotto

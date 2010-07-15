@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2010-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100702/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100702-fr-pdf-a.pdf"
+version: "2010-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100716-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 2 juillet 2010)
+du 16 mai 2007 (Etat le 16 juillet 2010)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -245,9 +245,9 @@ Mise à jour selon le ch. I des O du DFE du 19 déc. 2007 (RO 2008 83), du 10 ma
 du 6 juillet 2009 (RO 2009 3533), du 7 oct. 2009 (RO 2009 5193), du 5 nov. 2009
 (RO 2009 5659), du 18 nov. 2009 (RO 2009 6095), du 11 déc. 2009 (RO 2009 6851),
 du 10 déc. 2009 (RO 2009 6853), du 21 déc. 2009 (RO 2009 7095), du 16 fév. 2010
-(RO 2010 671), du 30 mars 2010 (RO 2010 1441), du 22 avril 2010 (RO 2010 1683), du
-3 mai 2010 (RO 2010 1875), du 15 juin 2010 (RO 2010 2797 2801), du 21 juin 2010
-(RO 2010 2859) et du 28 juin 2010, en vigueur depuis le 2 juillet 2010 (RO 2010 2981).
+(RO 2010 671), du 30 mars 2010 (RO 2010 1441), du 3 mai 2010 (RO 2010 1875), du 15
+juin 2010 (RO 2010 2797 2801), du 21 juin 2010 (RO 2010 2859), du 28 juin 2010 (RO
+2010 2981) et du 15 juillet 2010, en vigueur depuis le 16 juillet 2010 (RO 2010 3321).
 
 Ordonnance sur les contrôles OITE
 
@@ -1722,7 +1722,7 @@ relative à des mesures d’urgence applicables aux produits de
 la pêche importés d’Albanie et destinés à la consommation
 humaine
 (JO L 260 du 5.10.2007, p. 21)
-Règlement (CE) n° 601/2008 de la Commission du
+Règlement (CE) no 601/2008 de la Commission du
 25 juin 2008 relatif à des mesures de protection vis-à-vis de
 certains produits de la pêche importés du Gabon et destinés à
 la consommation humaine
@@ -1732,26 +1732,31 @@ relative à des mesures d’urgence applicables aux crustacés
 importés du Bangladesh et destinés à la consommation
 humaine
 (JO L 205 du 1.8.2008, p. 49)
-Décision 2009/727/CE de la Commission du
-30 septembre 2009 sur les mesures d’urgence applicables aux
-crustacés importés de l’Inde et destinés à la consommation
-humaine ou à l’alimentation animale
-(JO L 258 du 1.10.2009, p. 31)
+Décision 2010/387/UE de la Commission du 12 juillet 2010
+modifiant la décision 2008/630/CE relative à des mesures
+d’urgence applicables aux crustacés importés du Bangladesh et
+destinés à la consommation humaine
+(JO L 178 du 13.7.2010, p. 31)
 Décision 2010/220/UE de la Commission du 16 avril 2010 sur
 les mesures d’urgence applicables aux lots de produits de la
 pêche issus de l’aquaculture, importés d’Indonésie et destinés à
 la consommation humaine
 (JO L 97 du 17.4.2010, p. 17)
+Décision 2010/381/UE de la Commission du 8 juillet 2010
+relative à des mesures d’urgence applicables aux lots de
+produits de l’aquaculture importés d’Inde et destinés à la
+consommation humaine
 
 5. poissons vivants et produits d’aquaculture
 
+26
+
+(JO L 174 du 7.7.2010, p. 51)
 Règlement (CE) no 1252/2008 de la Commission du
 12 décembre 2008 dérogeant au règlement (CE) no 1251/2008
 et suspendant les importations dans la Communauté de lots de
 certains animaux d’aquaculture en provenance de Malaisie
 (JO L 337 du 16.12.2008, p. 76)
-
-26
 
 Ordonnance sur les contrôles OITE
 
