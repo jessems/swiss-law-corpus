@@ -4,8 +4,8 @@ sr: "0.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/648"
 title: "Protocole additionnel du 18 décembre 1997 à la Convention sur le transfèrement des personnes condamnées"
 lang: "fr"
-version: "2007-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20070227/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20070227-fr-pdf-a.pdf"
+version: "2010-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20100719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20100719-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 19 décembre 20031
 Instrument de ratification déposé par la Suisse le 18 juin 2004
 Entré en vigueur pour la Suisse le 1er octobre 2004
 
-(Etat le 27 février 2007)
+(Etat le 19 juillet 2010)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, et les autres Etats signataires
@@ -65,7 +65,8 @@ des pièces à l’appui de la requête ou dans l’attente de la décision rela
 concernant la requête. Toute demande dans ce sens est accompagnée des informations mentionnées dans le par. 3 de l’art. 4 de la Convention. L’arrestation à ce titre
 de la personne condamnée ne peut pas conduire à une aggravation de sa situation
 pénale.
-3. Le transfert de l’exécution ne nécessite pas le consentement de la personne condamnée.
+3. Le transfert de l’exécution ne nécessite pas le consentement de la personne
+condamnée.
 Art. 3
 
 Personnes condamnées frappées d’une mesure d’expulsion
@@ -73,10 +74,12 @@ ou de reconduite à la frontière
 
 1. Sur demande de l’Etat de condamnation, l’Etat d’exécution peut, sous réserve de
 l’application des dispositions de cet article, donner son accord au transfèrement
-d’une personne condamnée sans le consentement de cette dernière lorsque la condamnation prononcée à l’encontre de celle-ci, ou une décision administrative prise à
-la suite de cette condamnation, comportent une mesure d’expulsion ou de reconduite
-à la frontière ou toute autre mesure en vertu de laquelle cette personne, une fois mise
-en liberté, ne sera plus admise à séjourner sur le territoire de l’Etat de condamnation.
+d’une personne condamnée sans le consentement de cette dernière lorsque la
+condamnation prononcée à l’encontre de celle-ci, ou une décision administrative
+prise à la suite de cette condamnation, comportent une mesure d’expulsion ou de
+reconduite à la frontière ou toute autre mesure en vertu de laquelle cette personne,
+une fois mise en liberté, ne sera plus admise à séjourner sur le territoire de l’Etat de
+condamnation.
 2. L’Etat d’exécution ne donne son accord aux fins du par. 1 qu’après avoir pris en
 considération l’avis de la personne condamnée.
 3. Aux fins de l’application de cet article, l’Etat de condamnation fournit à l’Etat
@@ -87,9 +90,8 @@ une déclaration contenant l’avis de la personne condamnée en ce qui concerne
 
 b)
 
-une copie de la mesure d’expulsion ou de reconduite à la frontière ou de
-toute autre mesure en vertu de laquelle la personne condamnée, une fois
-mise en liberté, ne sera plus admise à séjourner sur le territoire de l’Etat de
+une copie de la mesure d’expulsion ou de reconduite à la frontière ou de toute autre mesure en vertu de laquelle la personne condamnée, une fois mise
+en liberté, ne sera plus admise à séjourner sur le territoire de l’Etat de
 condamnation.
 
 4. Toute personne qui a été transférée en application de cet article n’est ni poursuivie, ni jugée, ni détenue en vue de l’exécution d’une peine ou d’une mesure de sûreté, ni soumise à toute autre restriction de sa liberté individuelle, pour un fait quelconque antérieur au transfèrement, autre que celui ayant motivé la condamnation
@@ -215,16 +217,18 @@ aux autres Etats signataires de la Convention et à tout Etat invité à adhére
 Convention.
 (Suivent les signatures)
 
-Champ d'application le 27 février 20073
+Champ d'application le 19 juillet 20103
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Allemagne
 Autriche
 Belgique*
 Bulgarie
 Chypre
+Croatie
 Danemark*
 Estonie
 Finlande
@@ -246,14 +250,13 @@ Norvège
 Pays-Bas*
 Pologne
 République tchèque
-Roumanie*
-Saint-Marin
-Serbie
 
+17 avril
 7 décembre
 26 mai
 30 mars
 1er juin
+10 octobre
 10 septembre
 27 octobre
 3 avril
@@ -275,18 +278,17 @@ Serbie
 18 juin
 1er février
 2 octobre
-7 décembre
-25 juin
-30 septembre
 
 3
 
 Entrée en vigueur
 
+2007
 2000
 2005
 2004
 2001
+2008
 2001
 1999
 2001
@@ -308,26 +310,27 @@ Entrée en vigueur
 2002
 2000
 2002
-2001
-2004
-2002 A
 
+1er août
+2007
 1er avril
 2001
 1er septembre 2005
-2004
 1er juillet
+2004
 1er octobre 2001
+1er février
+2009
 1er janvier
 2002
-2000
 1er juin
+2000
 1er août
 2001
 1er mai
 2006
-2000
 1er août
+2000
 1er janvier
 2006
 1er septembre 2001
@@ -351,16 +354,12 @@ Entrée en vigueur
 1er octobre 2002
 1er juin
 2000
-2003
 1er février
-1er avril
-2002
-1er octobre 2004
-1er janvier
 2003
 
+RO 2004 4312, 2007 1375 et 2010 3457.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 5
 
@@ -373,10 +372,20 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Roumanie*
+Royaume-Uni
+Russie*
+Saint-Marin
+Serbie
 Suède
 Suisse
 Ukraine
 
+7 décembre
+17 juillet
+28 août
+25 juin
+30 septembre
 24 novembre
 18 juin
 1er juillet
@@ -387,10 +396,22 @@ Ukraine
 
 Entrée en vigueur
 
+2001
+2009
+2007
+2004
+2002 A
 2000
 2004
 2003
 
+1er avril
+2002
+1er novembre 2009
+1er décembre 2007
+1er octobre 2004
+1er janvier
+2003
 1er mars
 2001
 1er octobre 2004
