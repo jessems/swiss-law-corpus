@@ -4,8 +4,8 @@ sr: "0.351.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/429_429_429"
 title: "Convenzione internazionale del 17 dicembre 1979 contro la presa d'ostaggi"
 lang: "it"
-version: "2007-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20071004/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20071004-it-pdf-a.pdf"
+version: "2010-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20100719/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20100719-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 29 novembre 19842
 Istrumento di ratificazione depositato dalla Svizzera il 5 marzo 1985
 Entrata in vigore per la Svizzera il 4 aprile 1985
 
-(Stato 2 novembre 2007)
+(Stato 19 luglio 2010)
 
 Gli Stati contraenti la presente Convenzione,
 Avendo presenti gli scopi e i principi della Carta delle Nazioni Unite3 concernenti il
@@ -98,19 +98,18 @@ misure eventualmente necessarie per prevenire la perpetrazione di questi reati.
 Art. 5
 1. Ogni Stato contraente prende le misure necessarie per stabilire la propria competenza giurisdizionale in merito ai reati previsti all’articolo 1 quando questi sono
 perpetrati:
+a)
 
 2
-
-Presa d’ostaggi
-
-0.351.4
-
-a)
 
 sul suo territorio o a bordo di una nave o di un aeromobile immatricolato in
 detto Stato;
 
+Presa d’ostaggi
+
 b)
+
+0.351.4
 
 da qualsiasi suo cittadino oppure, se detto Stato lo ritiene opportuno, dagli
 apolidi che hanno la dimora abituale sul suo territorio;
@@ -171,19 +170,19 @@ a tutti gli altri Stati interessati.
 3. Ogni persona nei cui confronti vengono prese le misure previste al paragrafo 1
 del presente articolo ha il diritto:
 
+a)
+
+di comunicare senza indugio con il più vicino rappresentante competente
+dello Stato di cui ha la cittadinanza o che è in altro modo abilitato a stabilire
+
 3
 
 0.351.4
 
 Assistenza giudiziaria
 
-a)
-
-di comunicare senza indugio con il più vicino rappresentante competente
-dello Stato di cui ha la cittadinanza o che è in altro modo abilitato a stabilire
 questo contatto oppure, se si tratta di una persona apolide, dello Stato sul cui
 territorio essa ha la dimora abituale;
-
 b)
 
 di ricevere la visita di un rappresentante di detto Stato.
@@ -219,18 +218,18 @@ dello Stato sul cui territorio essa si trova.
 Art. 9
 1. Una domanda d’estradizione concernente il presunto autore del reato presentata
 in virtù della presente Convenzione verrà respinta se lo Stato richiesto ha validi motivi per ritenere:
+a)
+
 4
+
+che la domanda d’estradizione relativa a un reato previsto all’articolo 1 è stata presentata allo scopo di perseguire o punire una persona in considerazione
 
 Presa d’ostaggi
 
 0.351.4
 
-a)
-
-che la domanda d’estradizione relativa a un reato previsto all’articolo 1 è stata presentata allo scopo di perseguire o punire una persona in considerazione
 della sua razza, religione, nazionalità, origine etnica o delle sue opinioni
 politiche, oppure
-
 b)
 
 che la posizione di questa persona rischia di essere aggavata:
@@ -373,7 +372,7 @@ firmato la presente Convenzione, aperta alla firma a Nuova York il 18 dicembre
 
 Presa d’ostaggi
 
-Campo d’applicazione il 2 novembre 20079
+Campo d’applicazione il 19 luglio 20109
 Stati partecipanti
 
 Ratifica
@@ -418,7 +417,6 @@ Ciad
 Cile*
 Cina*
 Hong Kong* a
-Macaob
 
 24 settembre
 22 gennaio
@@ -457,7 +455,6 @@ Macaob
 12 novembre
 26 gennaio
 6 giugno
-3 dicembre
 
 9
 
@@ -500,7 +497,6 @@ Entrata in vigore
 1981
 1993 A
 1997
-1999
 
 24 ottobre
 21 febbraio
@@ -539,7 +535,6 @@ Entrata in vigore
 3 giugno
 25 febbraio
 1° luglio
-20 dicembre
 
 2003
 2002
@@ -578,10 +573,11 @@ Entrata in vigore
 1983
 1993
 1997
-1999
 
+RU 1985 436, 1986 325, 1987 771, 1989 129, 1990 879, 2004 3605, 2005 4763,
+2007 1381, 2008 659 e 2010 3983.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 9
 
@@ -596,6 +592,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Macaob
 Cipro
 Colombia*
 Comore
@@ -614,6 +611,7 @@ El Salvador*
 Emirati Arabi Uniti
 Estonia
 Etiopia*
+Figi
 Filippine
 Finlandia
 Francia*
@@ -629,6 +627,7 @@ Grecia
 Grenada
 Guatemala
 Guinea
+Guinea-Bissau
 Guinea equatoriale
 Guyana
 Haiti
@@ -637,10 +636,8 @@ India*
 Iran*
 Irlanda
 Islanda
-Isole Marshall
-Italia* **
-Kazakstan
 
+3 dicembre
 13 settembre
 14 aprile
 25 settembre
@@ -659,6 +656,7 @@ Kazakstan
 24 settembre
 8 marzo
 16 aprile
+15 maggio
 14 ottobre
 14 aprile
 9 giugno
@@ -674,6 +672,7 @@ Kazakstan
 10 dicembre
 11 marzo
 22 dicembre
+6 agosto
 7 febbraio
 12 settembre
 17 maggio
@@ -682,14 +681,12 @@ Kazakstan
 20 novembre
 30 giugno
 6 luglio
-27 gennaio
-20 marzo
-21 febbraio
 
 10
 
 Entrata in vigore
 
+1999
 1991 A
 2005 A
 2003 A
@@ -708,6 +705,7 @@ Entrata in vigore
 2003 A
 2002 A
 2003 A
+2008 A
 1980
 1983
 2000 A
@@ -720,9 +718,10 @@ Entrata in vigore
 2004 A
 1986 A
 1987
-1990
+1990 A
 1983
 2004 A
+2008 A
 2003 A
 2007 A
 1989
@@ -731,10 +730,8 @@ Entrata in vigore
 2006 A
 2005 A
 1981 A
-2003 A
-1986
-1996 A
 
+20 dicembre
 13 ottobre
 14 maggio
 25 ottobre
@@ -753,6 +750,7 @@ Entrata in vigore
 24 ottobre
 7 aprile
 16 maggio
+14 giugno
 3 giugno
 3 giugno
 9 luglio
@@ -768,6 +766,7 @@ Entrata in vigore
 9 gennaio
 3 giugno
 21 gennaio
+5 settembre
 9 marzo
 12 ottobre
 16 giugno
@@ -776,10 +775,8 @@ Entrata in vigore
 20 dicembre
 30 luglio
 3 giugno
-26 febbraio
-19 aprile
-22 marzo
 
+1999
 1991
 2005
 2003
@@ -798,6 +795,7 @@ Entrata in vigore
 2003
 2002
 2003
+2008
 1983
 1983
 2000
@@ -813,6 +811,7 @@ Entrata in vigore
 1991
 1983
 2005
+2008
 2003
 2007
 1989
@@ -821,9 +820,6 @@ Entrata in vigore
 2006
 2005
 1983
-2003
-1986
-1996
 
 0.351.4
 
@@ -836,6 +832,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Isole Marshall
+Italia* **
+Kazakstan
 Kenya*
 Kirghizistan
 Kiribati
@@ -870,17 +869,17 @@ Nauru
 Nepal
 Nicaragua
 Niger
+Niue
 Norvegia
 Nuova Zelanda
 Isole Cook
-Niue
 Oman
 Paesi Bassi*
 Antille olandesi
-Aruba
-Pakistan
-Palau
 
+27 gennaio
+20 marzo
+21 febbraio
 8 dicembre
 2 ottobre
 15 settembre
@@ -899,7 +898,7 @@ Palau
 17 marzo
 29 maggio
 8 febbraio
-11 dicembre
+11 novembre
 9 maggio
 13 marzo
 17 ottobre
@@ -915,19 +914,19 @@ Palau
 9 marzo
 24 settembre
 26 ottobre
+22 giugno
 2 luglio
-12 novembre
 12 novembre
 12 novembre
 22 luglio
 6 dicembre
 6 dicembre
-6 dicembre
-8 settembre
-14 novembre
 
 Entrata in vigore
 
+2003 A
+1986
+1996 A
 1981 A
 2003 A
 2005 A
@@ -962,17 +961,20 @@ Entrata in vigore
 1990 A
 2003 A
 2004 A
+2009 A
 1981
-1985
 1985
 1985
 1988 A
 1988
 1988
-1988
-2000 A
-2001 A
 
+26 febbraio
+2003
+19 aprile
+1986
+22 marzo
+1996
 3 giugno
 1983
 1° novembre 2003
@@ -1031,9 +1033,10 @@ Entrata in vigore
 24 ottobre
 2003
 25 novembre 2004
+22 luglio
+2009
 3 giugno
 1983
-12 dicembre 1985
 12 dicembre 1985
 12 dicembre 1985
 21 agosto
@@ -1042,11 +1045,6 @@ Entrata in vigore
 1989
 5 gennaio
 1989
-5 gennaio
-1989
-8 ottobre
-2000
-14 dicembre 2001
 11
 
 0.351.4
@@ -1060,6 +1058,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Aruba
+6 dicembre
+Pakistan
+8 settembre
+Palau
+14 novembre
 Panama
 19 agosto
 Papua Nuova Guinea
@@ -1074,8 +1078,8 @@ Portogallo
 6 luglio
 Regno Unito
 22 dicembre
-Territori sotto la sovranità territo22 dicembre
-riale del Regno Unito
+Territori sotto la sovranità territoriale del Regno Unito
+22 dicembre
 Romania
 17 maggio
 Ruanda
@@ -1140,16 +1144,13 @@ Ucraina*
 19 giugno
 Uganda
 5 novembre
-Ungheria
-2 settembre
-Uruguay
-4 marzo
-Uzbekistan
-19 gennaio
 12
 
 Entrata in vigore
 
+1988
+2000 A
+2001 A
 1982
 2003 A
 2004 A
@@ -1158,6 +1159,9 @@ Entrata in vigore
 1984
 1982
 
+5 gennaio
+8 ottobre
+14 dicembre
 3 giugno
 30 ottobre
 22 ottobre
@@ -1166,6 +1170,9 @@ Entrata in vigore
 5 agosto
 3 giugno
 
+1989
+2000
+2001
 1983
 2003
 2004
@@ -1207,9 +1214,6 @@ Entrata in vigore
 1999 A
 1987 A
 2003
-1987 A
-2003 A
-1998 A
 
 3 giugno
 16 giugno
@@ -1244,9 +1248,6 @@ Entrata in vigore
 25 luglio
 19 luglio
 5 dicembre
-2 ottobre
-3 aprile
-18 febbraio
 
 1983
 1990
@@ -1281,9 +1282,6 @@ Entrata in vigore
 1999
 1987
 2003
-1987
-2003
-1998
 
 0.351.4
 
@@ -1296,20 +1294,35 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ungheria
+Uruguay
+Uzbekistan
 Venezuela*
 Yemen
 
+2 settembre
+4 marzo
+19 gennaio
 13 dicembre
 14 luglio
 
 Entrata in vigore
 
+1987 A
+2003 A
+1998 A
 1988 A
 2000 A
 
+2 ottobre
+3 aprile
+18 febbraio
 12 gennaio
 13 agosto
 
+1987
+2003
+1998
 1989
 2000
 
@@ -1317,7 +1330,7 @@ Entrata in vigore
 ** Obiezioni.
 Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, eccetto quelle della
 Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la
+dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
 Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
 3003 Berna.
 a
@@ -1330,11 +1343,6 @@ Dal 28 giu. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una 
 Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
 dichiarazione cinese del 3 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20
 dic. 1999.
-c
-Questo Stato ha formulato un’obiezione riguardo a una dichiarazione interpretativa di un
-altro Stato partecipante.
-d
-Questo Stato ha ritirato tutte le proprie riserve e dichiarazioni (RU 1989 130).
 
 Dichiarazione
 Svizzera10
