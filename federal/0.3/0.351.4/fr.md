@@ -4,8 +4,8 @@ sr: "0.351.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/429_429_429"
 title: "Convention internationale du 17 décembre 1979 contre la prise d'otages"
 lang: "fr"
-version: "2007-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20071004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20071004-fr-pdf-a.pdf"
+version: "2010-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20100719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20100719-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 29 novembre 19841
 Instrument de ratification déposé par la Suisse le 5 mars 1985
 Entrée en vigueur pour la Suisse le 4 avril 1985
 
-(Etat le 2 novembre 2007)
+(Etat le 19
+
+juillet 2010)
 
 Les Etats parties à la présente Convention,
 Ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2
@@ -334,7 +336,7 @@ York le 18 décembre 1979.
 
 Entraide judiciaire
 
-Champ d’application le 2 novembre 20075
+Champ d’application le 19 juillet 20105
 Etats parties
 
 Ratification
@@ -381,7 +383,6 @@ Chili*
 Chine*
 Hong Kong* a
 Macaob
-Chypre
 
 24 septembre 2003 A
 23 septembre 2003 A
@@ -442,7 +443,6 @@ Chypre
 6 juin
 1997
 3 décembre 1999
-13 septembre 1991 A
 
 24 octobre
 23 octobre
@@ -481,7 +481,6 @@ Chypre
 25 février
 1er juillet
 20 décembre
-13 octobre
 
 5
 
@@ -524,10 +523,11 @@ Chypre
 1993
 1997
 1999
-1991
 
+RO 1985 436, 1986 325, 1987 771, 1989 129, 1990 879, 2004 3605, 2005 4763, 2007
+1381, 2008 659 et 2010 3983.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.351.4
 
@@ -540,6 +540,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Chypre
 Colombie*
 Comores
 Corée (Nord)*
@@ -559,6 +560,7 @@ Espagne
 Estonie
 Etats-Unis
 Ethiopie*
+Fidji
 Finlande
 France*
 Gabon
@@ -568,6 +570,7 @@ Grèce
 Grenade
 Guatemala
 Guinée
+Guinée-Bissau
 Guinée équatoriale
 Guyana
 Haïti
@@ -581,10 +584,8 @@ Islande
 Italie* **
 Jamaïque
 Japon
-Jordanie
-Kazakhstan
-Kenya*
 
+13 septembre
 14 avril
 25 septembre
 12 novembre
@@ -604,6 +605,7 @@ Kenya*
 8 mars
 7 décembre
 16 avril
+15 mai
 14 avril
 9 juin
 19 avril
@@ -613,6 +615,7 @@ Kenya*
 10 décembre
 11 mars
 22 décembre
+6 août
 7 février
 12 septembre
 17 mai
@@ -626,12 +629,10 @@ Kenya*
 20 mars
 9 août
 8 juin
-19 février
-21 février
-8 décembre
 
 Entrée en vigueur
 
+1991 A
 2005 A
 2003 A
 2001 A
@@ -651,15 +652,17 @@ Entrée en vigueur
 2002 A
 1984
 2003 A
+2008 A
 1983
 2000 A
 2005
 2004 A
 1987 A
 1987
-1990
+1990 A
 1983
 2004 A
+2008 A
 2003 A
 2007 A
 1989
@@ -673,10 +676,8 @@ Entrée en vigueur
 1986
 2005
 1987
-1986 A
-1996 A
-1981 A
 
+13 octobre
 14 mai
 25 octobre
 12 décembre
@@ -696,6 +697,7 @@ Entrée en vigueur
 7 avril
 6 janvier
 16 mai
+14 juin
 3 juin
 9 juillet
 19 mai
@@ -705,6 +707,7 @@ Entrée en vigueur
 9 janvier
 3 juin
 21 janvier
+5 septembre
 9 mars
 12 octobre
 16 juin
@@ -718,10 +721,8 @@ Entrée en vigueur
 19 avril
 8 septembre
 8 juillet
-21 mars
-22 mars
-3 juin
 
+1991
 2005
 2003
 2001
@@ -741,6 +742,7 @@ Entrée en vigueur
 2002
 1985
 2003
+2008
 1983
 2000
 2005
@@ -750,6 +752,7 @@ Entrée en vigueur
 1991
 1983
 2005
+2008
 2003
 2007
 1989
@@ -763,9 +766,6 @@ Entrée en vigueur
 1986
 2005
 1987
-1986
-1996
-1983
 9
 
 0.351.4
@@ -779,12 +779,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Jordanie
+Kazakhstan
+Kenya*
 Kirghizistan
 Kiribati
 Koweït*
 Laos*
 Lesotho
-Lettonie
+Lettonie**
 Liban*
 Libéria
 Libye
@@ -812,18 +815,18 @@ Nauru
 Népal
 Nicaragua
 Niger
+Nioué
 Norvège
 Nouvelle-Zélande
 Iles Cook
-Nioué
 Oman
 Ouganda
 Ouzbékistan
 Pakistan
-Palaos
-Panama
-Papouasie-Nouvelle-Guinée
 
+19 février
+21 février
+8 décembre
 2 octobre
 15 septembre
 6 février
@@ -841,7 +844,7 @@ Papouasie-Nouvelle-Guinée
 29 mai
 17 mars
 8 février
-11 décembre
+11 novembre
 9 mai
 17 octobre
 13 mars
@@ -857,22 +860,22 @@ Papouasie-Nouvelle-Guinée
 9 mars
 24 septembre
 26 octobre
+22 juin
 2 juillet
-12 novembre
 12 novembre
 12 novembre
 22 juillet
 5 novembre
 19 janvier
 8 septembre
-14 novembre
-19 août
-30 septembre
 
 10
 
 Entrée en vigueur
 
+1986 A
+1996 A
+1981 A
 2003 A
 2005 A
 1989 A
@@ -906,18 +909,21 @@ Entrée en vigueur
 1990 A
 2003 A
 2004 A
+2009 A
 1981
-1985
 1985
 1985
 1988 A
 2003
 1998 A
 2000 A
-2001 A
-1982
-2003 A
 
+21 mars
+1986
+22 mars
+1996
+3 juin
+1983
 1er novembre 2003
 15 octobre
 2005
@@ -974,9 +980,10 @@ Entrée en vigueur
 24 octobre
 2003
 25 novembre 2004
+22 juillet
+2009
 3 juin
 1983
-12 décembre 1985
 12 décembre 1985
 12 décembre 1985
 21 août
@@ -986,11 +993,6 @@ Entrée en vigueur
 1998
 8 octobre
 2000
-14 décembre 2001
-3 juin
-1983
-30 octobre
-2003
 
 0.351.4
 
@@ -1005,6 +1007,9 @@ succession (S)
 
 Entrée en vigueur
 
+Palaos
+Panama
+Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas*
 Antilles néerlandaises
@@ -1046,10 +1051,10 @@ Tonga
 Trinité-et-Tobago
 Tunisie*
 Turkménistan
-Turquie*
-Ukraine*
-Uruguay
 
+14 novembre
+19 août
+30 septembre
 22 septembre
 6 décembre
 6 décembre
@@ -1064,6 +1069,9 @@ Uruguay
 17 mai
 22 décembre
 
+2001 A
+1982
+2003 A
 2004 A
 1988
 1988
@@ -1078,6 +1086,9 @@ Uruguay
 1990 A
 1982
 
+14 décembre
+3 juin
+30 octobre
 22 octobre
 5 janvier
 5 janvier
@@ -1092,6 +1103,9 @@ Uruguay
 16 juin
 3 juin
 
+2001
+1983
+2003
 2004
 1989
 1989
@@ -1133,9 +1147,6 @@ Uruguay
 1er avril
 18 juin
 25 juin
-15 août
-19 juin
-4 mars
 
 1982
 1987 A
@@ -1164,9 +1175,6 @@ Uruguay
 1981 A
 1997 A
 1999 A
-1989 A
-1987 A
-2003 A
 
 3 juin
 11 juillet
@@ -1195,9 +1203,6 @@ Uruguay
 3 juin
 18 juillet
 25 juillet
-14 septembre
-19 juillet
-3 avril
 
 1983
 1987
@@ -1226,9 +1231,6 @@ Uruguay
 1983
 1997
 1999
-1989
-1987
-2003
 11
 
 0.351.4
@@ -1242,9 +1244,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Turquie*
+Ukraine*
+Uruguay
 Venezuela*
 Yémen
 
+15 août
+19 juin
+4 mars
 13 décembre
 14 juillet
 
@@ -1257,12 +1265,21 @@ b
 
 Entrée en vigueur
 
+1989 A
+1987 A
+2003 A
 1988 A
 2000 A
 
+14 septembre
+19 juillet
+3 avril
 12 janvier
 13 août
 
+1989
+1987
+2003
 1989
 2000
 
