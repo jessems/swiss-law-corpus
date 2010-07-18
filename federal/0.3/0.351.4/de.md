@@ -4,8 +4,8 @@ sr: "0.351.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/429_429_429"
 title: "Internationales Übereinkommen vom 17. Dezember 1979 gegen Geiselnahme"
 lang: "de"
-version: "2007-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20071004/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20071004-de-pdf-a.pdf"
+version: "2010-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20100719/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20100719-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 29. November 19842
 Schweizerische Ratifikationsurkunde hinterlegt am 5. März 1985
 In Kraft getreten für die Schweiz am 4. April 1985
 
-(Stand am 2. November 2007)
+(Stand am 19. Juli 2010)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anbetracht der Ziele und Grundsätze der Charta der Vereinten Nationen3 betreffend die Wahrung des Weltfriedens und der internationalen Sicherheit sowie die
@@ -356,7 +356,7 @@ Unterzeichnung aufgelegt wurde, unterschrieben.
 
 Geiselnahme
 
-Geltungsbereich am 2. November 20076
+Geltungsbereich am 19. Juli 20106
 Vertragsstaaten
 
 Ratifikation
@@ -404,7 +404,6 @@ Dänemark
 Deutschland
 Dominica*
 Dominikanische Republik
-Dschibuti
 
 24. September 2003 B
 2. Oktober
@@ -470,8 +469,6 @@ Dschibuti
 9. September 1986 B
 3. Oktober
 2007
-1. Juni
-2004 B
 
 24. Oktober
 2003
@@ -542,13 +539,12 @@ Dschibuti
 9. Oktober
 1986
 2. November 2007
-1. Juli
-2004
 
 6
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1985 436, 1986 325, 1987 771, 1989 129, 1990 879, 2004 3605, 2005 4763,
+2007 1381, 2008 659 und 2010 3983. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 9
 
@@ -565,9 +561,11 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Dschibuti
 Ecuador
 El Salvador*
 Estland
+Fidschi
 Finnland
 Frankreich*
 Gabun
@@ -577,6 +575,7 @@ Grenada
 Griechenland
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
@@ -606,16 +605,17 @@ Kuba*
 Kuwait*
 Laos*
 Lesotho
-Lettland
-Libanon*
-Liberia
 
+1. Juni
+2004 B
 2. Mai
 1988 B
 12. Februar
 1981
 8. März
 2002 B
+15. Mai
+2008 B
 14. April
 1983
 9. Juni
@@ -625,12 +625,14 @@ Liberia
 18. Februar
 2004 B
 10. November 1987 B
-10. Dezember 1990
+10. Dezember 1990 B
 18. Juni
 1987
 11. März
 1983
 22. Dezember 2004 B
+6. August
+2008 B
 12. September 2007 B
 17. Mai
 1989
@@ -677,17 +679,17 @@ Liberia
 22. August
 2002 B
 5. November 1980
-14. November 2002 B
-4. Dezember 1997 B
-5. März
-2003
 
+1. Juli
+2004
 1. Juni
 1988
 3. Juni
 1983
 7. April
 2002
+14. Juni
+2008
 3. Juni
 1983
 9. Juli
@@ -705,6 +707,7 @@ Liberia
 1983
 21. Januar
 2005
+5. September 2008
 12. Oktober
 2007
 16. Juni
@@ -757,11 +760,6 @@ Liberia
 21. September 2002
 3. Juni
 1983
-14. Dezember 2002
-3. Januar
-1998
-4. April
-2003
 
 10
 
@@ -778,6 +776,9 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Lettland**
+Libanon*
+Liberia
 Libyen
 Liechtenstein*
 Litauen
@@ -804,12 +805,12 @@ Nauru
 Nepal
 Neuseeland
 Cook-Inseln
-Niue
 Nicaragua
 Niederlande*
 Aruba
 Niederländische Antillen
 Niger
+Niue
 Norwegen
 Oman
 Österreich
@@ -818,11 +819,11 @@ Palau
 Panama
 Papua-Neuguinea
 Paraguay
-Peru
-Philippinen
-Polen
-Portugal
 
+14. November 2002 B
+4. Dezember 1997 B
+5. März
+2003
 25. September 2000 B
 28. November 1994 B
 2. Februar
@@ -836,7 +837,7 @@ Portugal
 2007 B
 8. Februar
 1990 B
-11. Dezember 2001 B
+11. November 2001 B
 9. Mai
 2007 B
 27. Januar
@@ -869,13 +870,14 @@ Portugal
 1990 B
 12. November 1985
 12. November 1985
-12. November 1985
 24. September 2003 B
 6. Dezember 1988
 6. Dezember 1988
 6. Dezember 1988
 26. Oktober
 2004 B
+22. Juni
+2009 B
 2. Juli
 1981
 22. Juli
@@ -888,15 +890,12 @@ Portugal
 1982
 30. September 2003 B
 22. September 2004 B
-6. Juli
-2001 B
-14. Oktober
-1980
-25. Mai
-2000 B
-6. Juli
-1984
 
+14. Dezember 2002
+3. Januar
+1998
+4. April
+2003
 25. Oktober
 2000
 28. Dezember 1994
@@ -941,7 +940,6 @@ Portugal
 1990
 12. Dezember 1985
 12. Dezember 1985
-12. Dezember 1985
 24. Oktober
 2003
 5. Januar
@@ -951,6 +949,8 @@ Portugal
 5. Januar
 1989
 25. November 2004
+22. Juli
+2009
 3. Juni
 1983
 21. August
@@ -965,14 +965,7 @@ Portugal
 2003
 22. Oktober
 2004
-5. August
-2001
-3. Juni
-1983
-24. Juni
-2000
-5. August
-1984
+
 11
 
 0.351.4
@@ -988,6 +981,10 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Peru
+Philippinen
+Polen
+Portugal
 Ruanda
 Rumänien
 Russland
@@ -1029,6 +1026,14 @@ Venezuela*
 Vereinigte Arabische Emirate
 Vereinigte Staaten
 
+6. Juli
+2001 B
+14. Oktober
+1980
+25. Mai
+2000 B
+6. Juli
+1984
 13. Mai
 2002 B
 17. Mai
@@ -1097,6 +1102,14 @@ Vereinigte Staaten
 24. September 2003 B
 7. Dezember 1984
 
+5. August
+2001
+3. Juni
+1983
+24. Juni
+2000
+5. August
+1984
 12. Juni
 2002
 16. Juni
@@ -1185,25 +1198,29 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-Inkrafttreten
-
 Vereinigtes Königreich
+22. Dezember 1982
 Gebiete unter territorialer
 Souveränität des Vereinigten
 Königreichs
-Zentralafrikanische Republik
-Zypern
-
 22. Dezember 1982
+Zentralafrikanische Republik
+9. Juli
+2007 B
+Zypern
+13. September 1991 B
+*
+**
+
+a
+
+b
+
+Inkrafttreten
 
 3. Juni
 
 1983
-
-22. Dezember 1982
-9. Juli
-2007 B
-13. September 1991 B
 
 3. Juni
 8. August
@@ -1213,21 +1230,13 @@ Zypern
 2007
 1991
 
-*
-**
-
-a
-
-b
-
-Vorbehalte und Erklärungen.
-Einwendungen.
+Vorbehalte und Erklärungen
+Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Vom 3. Juni 1983 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf
+der Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Vom 3. Juni 1983 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 10. Juni 1997 ist das
 Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 Vom 28. Juni 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
