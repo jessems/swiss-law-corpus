@@ -4,8 +4,8 @@ sr: "0.343"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/761_761_761"
 title: "Convenzione del 21 marzo 1983 sul trasferimento dei condannati"
 lang: "it"
-version: "2007-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20070223/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20070223-it-pdf-a.pdf"
+version: "2010-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20100719/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20100719-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,14 +20,13 @@ Approvata dall’Assemblea federale il 18 giugno 19872
 Istrumento di ratificazione depositato dalla Svizzera il 15 gennaio 1988
 Entrata in vigore per la Svizzera il 1° maggio 1988
 
-(Stato 23 febbraio 2007)
+(Stato 19 luglio 2010)
 
 Gli Stati membri del Consiglio d’Europa e gli altri Stati, firmatari della presente
 Convenzione,
 considerato che lo scopo del Consiglio d’Europa è di attuare un’unione più stretta tra
 i suoi membri;
-desiderosi di sviluppare una maggiore cooperazione internazionale in materia
-penale;
+desiderosi di sviluppare una maggiore cooperazione internazionale in materia penale;
 considerato che tale cooperazione deve essere nell’interesse di una buona amministrazione della giustizia e deve favorire il reinserimento sociale dei condannati;
 considerato che tali obiettivi implicano che gli stranieri privati della loro libertà in
 seguito ad un reato abbiano la possibilità di subire la condanna nel loro ambiente
@@ -59,11 +58,11 @@ d.
 stato trasferito per subirvi la propria condanna.
 
 RU 1988 761; FF 1986 III 601
+1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
 RU 1988 759
-1
 
 1
 
@@ -106,8 +105,7 @@ indeterminata;
 
 d.
 
-il condannato o, qualora uno dei due Stati lo ritenesse necessario a causa
-della sua età o del suo stato fisico o mentale, il suo rappresentante deve consentire al trasferimento;
+il condannato o, qualora uno dei due Stati lo ritenesse necessario a causa della sua età o del suo stato fisico o mentale, il suo rappresentante deve consentire al trasferimento;
 
 e.
 
@@ -132,7 +130,7 @@ le altre Parti.
 
 2
 
-Trasferimento dei condannati – Conv.
+Trasferimento dei condannati. Conv.
 
 Art. 4
 
@@ -142,8 +140,7 @@ Obbligo di fornire informazioni
 
 1. Ogni condannato al quale può essere applicata la presente Convenzione deve
 essere informato dallo Stato di condanna del tenore della presente Convenzione.
-2. Se il condannato ha espresso allo Stato di condanna il desiderio di essere trasferito
-in virtù della presente Convenzione, questo Stato deve informarne lo Stato
+2. Se il condannato ha espresso allo Stato di condanna il desiderio di essere trasferito in virtù della presente Convenzione, questo Stato deve informarne lo Stato
 d’esecuzione al più presto possibile dopo che la sentenza sia diventata definitiva.
 3. Le informazioni devono comprendere:
 a.
@@ -165,7 +162,8 @@ la natura, la durata e la data dell’inizio della condanna.
 4. Se il condannato ha espresso allo Stato d’esecuzione il desiderio di essere trasferito in virtù della presente Convenzione, lo Stato di condanna, su richiesta, comunica
 a tale Stato le informazioni di cui al paragrafo 3 qui sopra.
 5. Il condannato deve essere informato per scritto di ogni passo intrapreso dallo
-Stato di condanna o dallo Stato di esecuzione in applicazione dei paragrafi precedenti, come pure in ogni decisione presa da uno dei due Stati in merito ad una domanda di trasferimento.
+Stato di condanna o dallo Stato di esecuzione in applicazione dei paragrafi precedenti, come pure in ogni decisione presa da uno dei due Stati in merito ad una
+domanda di trasferimento.
 Art. 5
 
 Domande e risposte
@@ -191,10 +189,9 @@ questo Stato;
 
 b.
 
-una copia delle disposizioni legali dello Stato d’esecuzione, dalle quali
-risulti che gli atti o le omissioni che hanno provocato la condanna nello Stato
-di condanna costituiscono un reato per il diritto dello Stato di esecuzione, o
-ne costituirebbero uno qualora avvenissero sul suo territorio;
+una copia delle disposizioni legali dello Stato d’esecuzione, dalle quali risulti che gli atti o le omissioni che hanno provocato la condanna nello Stato di
+condanna costituiscono un reato per il diritto dello Stato di esecuzione, o ne
+costituirebbero uno qualora avvenissero sul suo territorio;
 
 c.
 
@@ -238,8 +235,8 @@ Consenso e verifica
 1. Lo Stato di condanna fa sì che chi deve consentire al trasferimento in virtù
 dell’articolo 3.1.d lo faccia volontariamente ed in piena consapevolezza delle conseguenze giuridiche che ne derivano. La procedura da seguire a tal riguardo è regolata
 dalla legge dello Stato di condanna.
-2. Lo Stato di condanna deve dare allo Stato d’esecuzione la possibilità di verificare,
-mediante un console o un altro funzionario designato in accordo con lo Stato d’esecuzione, che il consenso è stato dato alle condizioni previste nel paragrafo precedente.
+2. Lo Stato di condanna deve dare allo Stato d’esecuzione la possibilità di verificare, mediante un console o un altro funzionario designato in accordo con lo Stato
+d’esecuzione, che il consenso è stato dato alle condizioni previste nel paragrafo precedente.
 Art. 8
 
 Conseguenze del trasferimento per lo Stato di condanna
@@ -259,13 +256,14 @@ a.
 proseguire l’esecuzione della condanna immediatamente o sulla base di una
 decisione giudiziaria o amministrativa, alle condizioni enunciate nell’articolo 10; oppure
 
-Trasferimento dei condannati – Conv.
+Trasferimento dei condannati. Conv.
 
 b.
 
 0.343
 
-convertire la condanna, mediante un procedimento giudiziario o amministrativo, in una decisione di questo Stato, sostituendo così alla sanzione inflitta nello Stato di condanna una sanzione prevista dalla legislazione dello
+convertire la condanna, mediante un procedimento giudiziario o amministrativo, in una decisione di questo Stato, sostituendo così alla sanzione
+inflitta nello Stato di condanna una sanzione prevista dalla legislazione dello
 Stato di esecuzione per lo stesso reato, alle condizioni enunciate nell’articolo
 11.
 
@@ -285,14 +283,14 @@ Proseguimento dell’esecuzione
 
 1. In caso di proseguimento dell’esecuzione, lo Stato d’esecuzione è vincolato dalla
 natura giuridica e dalla durata della sanzione quali risultano dalla condanna.
-2. Tuttavia, qualora la natura o la durata di questa sanzione fossero incompatibili con
-la sua legislazione, o se la sua legislazione lo esigesse, lo Stato di esecuzione può,
-mediante una decisione giudiziaria o amministrativa, adattare questa sanzione alla
-pena o alla misura previste dalla propria legge per reati della stessa natura. Quanto
-alla sua natura, tale pena o misura corrisponde, per quanto possibile, a quella inflitta
-dalla condanna da eseguire. Essa non può aggravare, per sua natura o durata, la
-sanzione pronunciata nello Stato di condanna né eccedere il massimo previsto dalla
-legge dello Stato d’esecuzione.
+2. Tuttavia, qualora la natura o la durata di questa sanzione fossero incompatibili
+con la sua legislazione, o se la sua legislazione lo esigesse, lo Stato di esecuzione
+può, mediante una decisione giudiziaria o amministrativa, adattare questa sanzione
+alla pena o alla misura previste dalla propria legge per reati della stessa natura.
+Quanto alla sua natura, tale pena o misura corrisponde, per quanto possibile, a quella
+inflitta dalla condanna da eseguire. Essa non può aggravare, per sua natura o durata,
+la sanzione pronunciata nello Stato di condanna né eccedere il massimo previsto
+dalla legge dello Stato d’esecuzione.
 Art. 11
 
 Conversione della condanna
@@ -304,8 +302,7 @@ a.
 
 b.
 
-non può convertire una sanzione privativa della libertà in una sanzione
-pecuniaria;
+non può convertire una sanzione privativa della libertà in una sanzione pecuniaria;
 
 c.
 
@@ -353,8 +350,7 @@ quando ritiene terminata l’esecuzione della condanna;
 
 b.
 
-qualora il condannato evada prima che l’esecuzione della condanna sia
-terminata; oppure
+qualora il condannato evada prima che l’esecuzione della condanna sia terminata; oppure
 
 c.
 
@@ -384,17 +380,16 @@ menzionate nelle disposizioni dell’articolo 5.2 e 3.
 convenuto con un’altra Parte il trasferimento nel o dal suo territorio.
 6
 
-Trasferimento dei condannati – Conv.
+Trasferimento dei condannati. Conv.
 
 0.343
 
 5. La Parte a cui è chiesto il transito può tenere il condannato in stato di detenzione
 per il tempo strettamente necessario al transito attraverso il proprio territorio.
-6. La Parte a cui è chiesto il transito può essere invitata a garantire che il condannato
-non sarà né perseguito né detenuto, salva l’applicazione del precedente paragrafo, né
-sottoposto ad alcuna altra restrizione della sua libertà individuale sul territorio dello
-Stato di transito per fatti o condanne anteriori alla sua partenza dal territorio dello
-Stato di condanna.
+6. La Parte a cui è chiesto il transito può essere invitata a garantire che il condannato non sarà né perseguito né detenuto, salva l’applicazione del precedente paragrafo,
+né sottoposto ad alcuna altra restrizione della sua libertà individuale sul territorio
+dello Stato di transito per fatti o condanne anteriori alla sua partenza dal territorio
+dello Stato di condanna.
 7. Qualora si utilizzi la via aerea sopra il territorio di una Parte, e non vi siano previsti atterraggi, non è necessaria alcuna domanda di transito. Tuttavia, con una dichiarazione indirizzata al Segretario Generale del Consiglio d’Europa, ogni Stato può, al
 momento della firma o del deposito dello strumento di ratifica, di accettazione, di
 approvazione o di adesione, esigere che gli sia notificato qualsiasi transito sopra il
@@ -408,11 +403,9 @@ lingua della Parte a cui sono indirizzate o in una delle lingue ufficiali del Co
 d’Europa.
 2. Fatto salvo il paragrafo 3 qui di seguito, non è necessaria alcuna traduzione delle
 domande di trasferimento o degli atti a sostegno.
-3. Al momento della firma o del deposito dello strumento di ratifica, di accettazione,
-di approvazione o di adesione, ogni Stato può, con una dichiarazione indirizzata al
-Segretario Generale del Consiglio d’Europa, esigere che le domande di trasferimento
-e gli atti a sostegno siano corredati di una traduzione nella propria lingua o in una
-delle lingue ufficiali del Consiglio d’Europa, o in quella di queste lingue da esso
+3. Al momento della firma o del deposito dello strumento di ratifica, di accettazione, di approvazione o di adesione, ogni Stato può, con una dichiarazione indirizzata
+al Segretario Generale del Consiglio d’Europa, esigere che le domande di trasferimento e gli atti a sostegno siano corredati di una traduzione nella propria lingua o in
+una delle lingue ufficiali del Consiglio d’Europa, o in quella di queste lingue da esso
 designata. In tale occasione può dichiarare di essere disposto ad accettare traduzioni
 in qualsiasi altra lingua oltre alla lingua ufficiale o alle lingue ufficiali del Consiglio
 d’Europa.
@@ -437,8 +430,7 @@ Esecuzione
 
 2. La presente Convenzione entrerà in vigore il primo giorno del mese che segue la
 scadenza di un periodo di tre mesi dalla data in cui tre Stati membri del Consiglio
-d’Europa avranno espresso il loro consenso ad essere vincolati dalla presente
-Convenzione, conformemente alle disposizioni del paragrafo 1.
+d’Europa avranno espresso il loro consenso ad essere vincolati dalla presente Convenzione, conformemente alle disposizioni del paragrafo 1.
 3. Per ogni Stato firmatario che esprima successivamente il suo consenso ad essere
 vincolato dalla presente Convenzione, quest’ultima entrerà in vigore il primo giorno
 del mese che segue la scadenza di un periodo di tre mesi dalla data del deposito dello
@@ -449,12 +441,11 @@ Adesione degli Stati non membri
 
 1. Dopo l’entrata in vigore della presente Convenzione, il Comitato dei Ministri del
 Consiglio d’Europa potrà invitare, previa consultazione degli Stati contraenti, qualsiasi Stato non membro del Consiglio e non menzionato nell’articolo 18.1 ad aderire
-alla presente Convenzione, con una decisione presa alla maggioranza prevista
-nell’articolo 20.d dello Statuto del Consiglio d’Europa del 5 maggio 19493, ed
-all’unanimità dei rappresentanti degli Stati contraenti che hanno diritto di partecipare
-alle sedute del Comitato.
-2. Per ogni Stato aderente, la Convenzione entrerà in vigore il primo giorno del mese
-che segue la scadenza di un periodo di tre mesi dalla data del deposito dello strumento di adesione presso il Segretario Generale del Consiglio d’Europa.
+alla presente Convenzione, con una decisione presa alla maggioranza prevista nell’articolo 20.d dello Statuto del Consiglio d’Europa del 5 maggio 19493, ed all’unanimità dei rappresentanti degli Stati contraenti che hanno diritto di partecipare alle
+sedute del Comitato.
+2. Per ogni Stato aderente, la Convenzione entrerà in vigore il primo giorno del
+mese che segue la scadenza di un periodo di tre mesi dalla data del deposito dello
+strumento di adesione presso il Segretario Generale del Consiglio d’Europa.
 Art. 20
 
 Applicazione territoriale
@@ -468,7 +459,8 @@ questo territorio la Convenzione entrerà in vigore il primo giorno del mese che
 la scadenza di un periodo di tre mesi dalla data di ricezione della dichiarazione da
 parte del Segretario Generale.
 3. Ogni dichiarazione fatta in virtù dei due precedenti paragrafi potrà essere ritirata,
-per quanto riguarda qualsiasi territorio in essa designato, con una notificazione indirizzata al Segretario Generale. Il ritiro avrà effetto il primo giorno del mese che segue la scadenza di un periodo di tre mesi dalla data di ricezione della notificazione
+per quanto riguarda qualsiasi territorio in essa designato, con una notificazione indirizzata al Segretario Generale. Il ritiro avrà effetto il primo giorno del mese che
+segue la scadenza di un periodo di tre mesi dalla data di ricezione della notificazione
 da parte del Segretario Generale.
 Art. 21
 
@@ -483,7 +475,7 @@ sia prima sia dopo la sua entrata in vigore.
 
 RS 0.192.030
 
-Trasferimento dei condannati – Conv.
+Trasferimento dei condannati. Conv.
 
 Art. 22
 
@@ -562,9 +554,9 @@ Stato invitato ad aderirvi.
 
 0.343
 
-Trasferimento dei condannati – Conv.
+Trasferimento dei condannati. Conv.
 
-Campo d'applicazione il 23 aprile febbraio 20074
+Campo d'applicazione il 19 luglio 20104
 Stati partecipanti
 
 Ratifica
@@ -598,6 +590,7 @@ Georgia*
 Germania* **
 Giappone*
 Grecia*
+Honduras
 Irlanda*
 Islanda*
 Israele*
@@ -606,6 +599,8 @@ Lettonia*
 Liechtenstein*
 Lituania*
 Lussemburgo*
+Macedonia
+Malta*
 
 4 aprile
 13 luglio
@@ -635,6 +630,7 @@ Lussemburgo*
 31 ottobre
 17 febbraio
 17 dicembre
+9 marzo
 31 luglio
 6 agosto
 24 settembre
@@ -643,6 +639,8 @@ Lussemburgo*
 14 gennaio
 24 maggio
 9 ottobre
+28 luglio
+26 marzo
 
 4
 
@@ -676,6 +674,7 @@ Entrata in vigore
 1991
 2003 A
 1987
+2009 A
 1995
 1993
 1997 A
@@ -684,6 +683,8 @@ Entrata in vigore
 1998
 1996
 1987
+1999
+1991
 
 1° agosto
 2000
@@ -729,6 +730,8 @@ Entrata in vigore
 2003
 1° aprile
 1988
+1° luglio
+2009
 1° novembre 1995
 1° dicembre 1993
 1° gennaio 1998
@@ -739,9 +742,13 @@ Entrata in vigore
 1998
 1° settembre 1996
 1° febbraio 1988
+1° novembre 1999
+1° luglio
+1991
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+RU 1988 771 2074, 1990 1068, 1991 945, 2004 4305 e 2007 1373 e 2010 3457.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 11
 
@@ -754,60 +761,62 @@ Esecuzione
 Ratifica
 Adesione (A)
 
-Macedonia
-28 luglio
-26 marzo
-Malta*
 Maurizio*
 18 giugno
+Messico*
+13 luglio
 Moldova*
 12 maggio
 Montenegro
 6 giugno
-9 dicembre
 Norvegia*
+9 dicembre
 Paesi Bassi*
 30 settembre
-28 febbraio
 Antille olandesi*
+28 febbraio
 Aruba*
 28 febbraio
 Panama*
 5 luglio
-8 novembre
 Polonia*
+8 novembre
 Portogallo*
 28 giugno
 Regno Unito*
 30 aprile
-23 gennaio
 Akrotiri e Dhekelia*
+23 gennaio
 Anguilla*
 23 gennaio
 Bermuda*
 10 settembre
-23 gennaio
 Gibilterra*
-gruppo Pitcairn (Ducie, Oeno,
 23 gennaio
+gruppo Pitcairn (Ducie, Oeno,
 Henderson e Pitcairn)*
-19 agosto
+23 gennaio
 Isola di Man*
+19 agosto
 Isole Caimane*
 23 gennaio
 Isole Falkland*
 23 gennaio
-2 settembre
 Isole Vergini britanniche*
+2 settembre
 Montserrat*
 23 gennaio
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)*
+Sant’Elena e dipendenze
+(Ascension e Tristan da
+Cunha)*
 23 gennaio
-Territorio britannico dell'Oceano
-23 gennaio
+Territorio britannico dell’Oceano
 Indiano*
+23 gennaio
 Romania*
 23 agosto
+Russia*
+28 agosto
 San Marino*
 25 giugno
 Serbia
@@ -837,9 +846,8 @@ Ucraina
 
 Entrata in vigore
 
-1999
-1991
 2004 A
+2007 A
 2004
 2006 S
 1992
@@ -855,11 +863,9 @@ Entrata in vigore
 2002
 1987
 
-1° novembre 1999
-1° luglio
-1991
 1° ottobre
 2004
+1° novembre 2007
 1° settembre 2004
 6 giugno
 2006
@@ -914,6 +920,7 @@ Entrata in vigore
 
 1987
 1996
+2007
 2004
 2002 A
 1992
@@ -930,6 +937,7 @@ Entrata in vigore
 1° maggio
 1987
 1° dicembre 1996
+1° dicembre 2007
 1° ottobre
 2004
 1° agosto
@@ -952,7 +960,7 @@ Entrata in vigore
 
 0.343
 
-Trasferimento dei condannati – Conv.
+Trasferimento dei condannati. Conv.
 
 Stati partecipanti
 
@@ -979,10 +987,9 @@ Entrata in vigore
 Data di deposito dello strumento di ratificazione della Cecoslovacchia
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazione ed obietzioni, ad eccezione di quelle della Svizzera, non sono
-pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito Internet del
-Consiglio d’Europa: http://conventions.coe.int od ottenere presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni ed obiezioni, eccetto quelle della Svizzera, non sono pubblicate
+nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 *
 **
@@ -994,8 +1001,7 @@ La Svizzera esclude l’applicazione della procedura prevista dall’articolo 9 
 1 lettera b nei casi in cui essa è Stato d’esecuzione.
 b. Ad articolo 5 paragrafo 3
 La Svizzera dichiara che l’Ufficio federale di giustizia6 del Dipartimento federale di
-giustizia e polizia è l’autorità competente ai sensi dell’articolo 5 paragrafo 3 per
-trasmettere e ricevere:
+giustizia e polizia è l’autorità competente ai sensi dell’articolo 5 paragrafo 3 per trasmettere e ricevere:
 –
 
 informazioni, secondo l’articolo 4 paragrafi 2–4;
@@ -1020,18 +1026,15 @@ domande di transito e risposte, secondo l’articolo 16.
 c. Ad articolo 6 paragrafo 2 lettera a
 La Svizzera interpreta l’articolo 6 paragrafo 2 lettera a nel senso che la copia autenticata della sentenza dev’essere accompagnata da un attestato d’esecutorietà.
 d. Ad articolo 7 paragrafo 1
-La Svizzera considera irrevocabile il consenso al trasferimento a partire dal
-momento in cui l’Ufficio federale di giustizia, in virtù dell’accordo con gli Stati
-interessati, ha deciso il trasferimento.
-e. Ad articolo 17 paragrafo 3
-
+La Svizzera considera irrevocabile il consenso al trasferimento a partire dal momento in cui l’Ufficio federale di giustizia, in virtù dell’accordo con gli Stati interessati,
+ha deciso il trasferimento.
 5
 6
 
 Art. 1 cpv. 2 del DF del 18 giu. 1987 (RU 1988 759).
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Di detta modifica è stato tenuto conto in tutto il presente testo.
 
 13
 
@@ -1039,6 +1042,7 @@ modifica è stato tenuto conto in tutto il presente testo.
 
 Esecuzione
 
+e. Ad articolo 17 paragrafo 3
 La Svizzera esige che le domande di trasferimento e gli atti a sostegno siano accompagnati da una traduzione in lingua italiana, tedesca o francese, nella misura in cui
 non siano redatti in una di queste lingue.
 
