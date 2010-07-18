@@ -4,8 +4,8 @@ sr: "0.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/648"
 title: "Zusatzprotokoll vom 18. Dezember 1997 zum Übereinkommen über die Überstellung verurteilter Personen"
 lang: "de"
-version: "2007-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20070227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20070227-de-pdf-a.pdf"
+version: "2010-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20100719/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20100719-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 19. Dezember 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 18. Juni 2004
 In Kraft getreten für die Schweiz am 1. Oktober 2004
 
-(Stand am 27. Februar 2007)
+(Stand am 19. Juli 2010)
 
 Präambel
 Die Mitgliedstaaten des Europarats und die anderen Staaten, die dieses Protokoll
@@ -106,6 +106,7 @@ a)
 
 wenn der Urteilsstaat dies genehmigt; zu diesem Zweck ist ein Ersuchen zu
 stellen, dem alle zweckdienlichen Unterlagen und ein gerichtliches Protokoll
+über alle Erklärungen der verurteilten Person beizufügen sind. Die Geneh-
 
 Deutschland: «Massregel der Besserung und Sicherung», Österreich: «vorbeugenden
 Massnahme».
@@ -114,22 +115,18 @@ Massnahme».
 
 0.343.1
 
-über alle Erklärungen der verurteilten Person beizufügen sind. Die Genehmigung wird erteilt, wenn die strafbare Handlung, derentwegen darum
-ersucht wird, nach dem Recht des Urteilsstaats zur Auslieferung Anlass
-geben könnte oder die Auslieferung nur wegen des Strafmasses ausgeschlossen wäre;
+migung wird erteilt, wenn die strafbare Handlung, derentwegen darum ersucht wird, nach dem Recht des Urteilsstaats zur Auslieferung Anlass geben
+könnte oder die Auslieferung nur wegen des Strafmasses ausgeschlossen wäre;
 b)
 
-wenn die verurteilte Person, obwohl sie dazu die Möglichkeit hatte, das
-Hoheitsgebiet des Vollstreckungsstaats innerhalb von 45 Tagen nach ihrer
-endgültigen Freilassung nicht verlassen hat oder wenn sie nach Verlassen
-dieses Gebiets dorthin zurückgekehrt ist.
+wenn die verurteilte Person, obwohl sie dazu die Möglichkeit hatte, das Hoheitsgebiet des Vollstreckungsstaats innerhalb von 45 Tagen nach ihrer endgültigen Freilassung nicht verlassen hat oder wenn sie nach Verlassen dieses
+Gebiets dorthin zurückgekehrt ist.
 
 5. Unbeschadet des Absatzes 4 kann der Vollstreckungsstaat die nach seinem Recht
 erforderlichen Massnahmen einschliesslich eines Abwesenheitsverfahrens treffen,
 um die Verjährung zu unterbrechen.
-6. Jeder Vertragsstaat kann durch eine an den Generalsekretär des Europarats
-gerichtete Erklärung mitteilen, dass er die Vollstreckung von Sanktionen unter den
-in diesem Artikel beschriebenen Voraussetzungen nicht übernehmen wird.
+6. Jeder Vertragsstaat kann durch eine an den Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass er die Vollstreckung von Sanktionen unter den in
+diesem Artikel beschriebenen Voraussetzungen nicht übernehmen wird.
 Art. 4
 
 Unterzeichnung und Inkrafttreten
@@ -157,6 +154,7 @@ Räumlicher Geltungsbereich
 
 1. Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere
 Hoheitsgebiete bezeichnen, auf die dieses Protokoll anwendbar ist.
+
 3
 
 0.343.1
@@ -230,7 +228,7 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 Strafvollzug
 
-Geltungsbereich am 27. Februar 20075
+Geltungsbereich am 19. Juli 20105
 Vertragsstaaten
 
 Ratifikation
@@ -239,6 +237,7 @@ Beitritt (B)
 Belgien*
 Bulgarien
 Dänemark*
+Deutschland
 Estland
 Finnland
 Frankreich
@@ -246,6 +245,7 @@ Georgien
 Griechenland
 Irland*
 Island
+Kroatien
 Lettland
 Liechtenstein
 Litauen
@@ -259,6 +259,7 @@ Norwegen
 Österreich
 Polen
 Rumänien*
+Russland*
 San Marino
 Schweden
 Schweiz
@@ -266,11 +267,11 @@ Serbien
 Tschechische Republik
 Ukraine
 Ungarn
-Zypern
 
 26. Mai
 30. März
 10. September
+17. April
 27. Oktober
 3. April
 10. Januar
@@ -278,6 +279,7 @@ Zypern
 13. September
 13. Dezember
 25. Mai
+10. Oktober
 2. Juni
 13. Mai
 31. Januar
@@ -291,6 +293,7 @@ Zypern
 7. Dezember
 1. Februar
 7. Dezember
+28. August
 25. Juni
 24. November
 18. Juni
@@ -298,13 +301,17 @@ Zypern
 2. Oktober
 1. Juli
 4. Mai
-1. Juni
+
+5
+
+6
 
 Inkrafttreten
 
 2005
 2004
 2001
+2007
 1999
 2001
 2006
@@ -312,6 +319,7 @@ Inkrafttreten
 2005
 2006
 2000
+2008
 2005
 2003
 2001
@@ -325,6 +333,7 @@ Inkrafttreten
 2000
 2000
 2001
+2007
 2004
 2000
 2004
@@ -332,11 +341,11 @@ Inkrafttreten
 2002
 2003
 2001
-2001
 
 1. September
 1. Juli
 1. Januar
+1. August
 1. Juni
 1. August
 1. Mai
@@ -344,6 +353,7 @@ Inkrafttreten
 1. Januar
 1. April
 1. September
+1. Februar
 1. Oktober
 1. September
 1. Mai
@@ -357,6 +367,7 @@ Inkrafttreten
 1. April
 1. Juni
 1. April
+1. Dezember
 1. Oktober
 1. März
 1. Oktober
@@ -364,11 +375,11 @@ Inkrafttreten
 1. Februar
 1. November
 1. September
-1. Oktober
 
 2005
 2004
 2002
+2007
 2000
 2001
 2006
@@ -376,6 +387,7 @@ Inkrafttreten
 2006
 2007
 2000
+2009
 2005
 2003
 2001
@@ -389,6 +401,7 @@ Inkrafttreten
 2001
 2000
 2002
+2007
 2004
 2001
 2004
@@ -396,19 +409,47 @@ Inkrafttreten
 2003
 2003
 2001
-2001
+
+AS 2004 4312, 2007 1375 und 2010 3457. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+
+0.343.1
+
+Überstellung verurteilter Personen - Zusatzprot.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Vereinigtes Königreich
+Zypern
+
+17. Juli
+1. Juni
 
 *
 
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite des Europarates:
-http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Inkrafttreten
 
-5
+2009
+2001
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+1. November
+1. Oktober
 
-6
+2009
+2001
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite des Europarates:
+http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+7
+
+0.343.1
+
+8
+
+Strafvollzug
