@@ -4,8 +4,8 @@ sr: "0.353.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/302"
 title: "Convention internationale du 15 décembre 1997 pour la répression des attentats terroristes à l'explosif"
 lang: "fr"
-version: "2008-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20080923/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20080923-fr-pdf-a.pdf"
+version: "2010-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20100720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20100720-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 12 mars 20031
 Instrument de ratification déposé par la Suisse le 23 septembre 2003
 Entrée en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 23 septembre 2008)
+(Etat le 20
+
+juillet 2010)
 
 Les Etats parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2 concernant le maintien de la paix et de la sécurité internationales et le développement des
@@ -310,10 +312,11 @@ du présent article en conformité avec tout traité ou accord d’entraide judi
 peut exister entre eux. En l’absence d’un tel traité ou accord, les Etats parties
 s’accordent cette entraide en conformité avec leur législation interne.
 Art. 11
-Pour les besoins de l’extradition ou de l’entraide judiciaire entre Etats parties, aucune des infractions visées à l’art. 2 n’est considérée comme une infraction politique, comme une infraction connexe à une infraction politique ou comme une infraction inspirée par des mobiles politiques. En conséquence, une demande d’extradition
-ou d’entraide judiciaire fondée sur une telle infraction ne peut être refusée pour la
-seule raison qu’elle concerne une infraction politique, une infraction connexe à une
-infraction politique, ou une infraction inspirée par des mobiles politiques.
+Pour les besoins de l’extradition ou de l’entraide judiciaire entre Etats parties, aucune des infractions visées à l’art. 2 n’est considérée comme une infraction politique,
+comme une infraction connexe à une infraction politique ou comme une infraction
+inspirée par des mobiles politiques. En conséquence, une demande d’extradition ou
+d’entraide judiciaire fondée sur une telle infraction ne peut être refusée pour la seule
+raison qu’elle concerne une infraction politique, une infraction connexe à une infraction politique, ou une infraction inspirée par des mobiles politiques.
 Art. 12
 Aucune disposition de la présente Convention ne doit être interprétée comme impliquant une obligation d’extradition ou d’entraide judiciaire si l’Etat partie requis a
 des raisons sérieuses de croire que la demande d’extradition pour les infractions visées à l’art. 2 ou la demande d’entraide concernant de telles infractions a été présentée aux fins de poursuivre ou de punir une personne pour des considérations de
@@ -471,22 +474,16 @@ de l’Organisation des Nations Unies, qui en fera tenir copie certifiée confor
 les Etats.
 10
 
-Répression des attentats terroristes à l'explosif
-
 0.353.21
+
+Répression des attentats terroristes à l'explosif
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs gouvernements
 respectifs, ont signé la présente Convention, qui a été ouverte à la signature au Siège
 de l’Organisation des Nations Unies à New York, le 12 janvier 1998.
 (Suivent les signatures)
 
-11
-
-0.353.21
-
-Extradition
-
-Champ d’application le 23 septembre 20083
+Champ d’application le 20 juillet 20103
 Etats parties
 
 Ratification
@@ -498,6 +495,7 @@ Albanie
 Algérie*
 Allemagne* **
 Andorre
+Antigua-et-Barbuda
 Arabie Saoudite*
 Argentine
 Arménie
@@ -521,17 +519,6 @@ Bulgarie
 Burkina Faso
 Cambodge
 Cameroun
-Canada* **
-Cap-Vert
-Chili*
-Chine*
-Hong Kong
-Macao
-Chypre*
-Colombie*
-Comores
-Congo (Kinshasa)
-Corée (Sud)
 
 24 septembre
 1er mai
@@ -539,6 +526,7 @@ Corée (Sud)
 8 novembre
 23 avril
 23 septembre
+24 septembre
 31 octobre
 25 septembre
 16 mars
@@ -562,21 +550,8 @@ Corée (Sud)
 1er octobre
 31 juillet
 21 mars
-3 avril
-10 mai
-10 novembre
-13 novembre
-13 novembre
-13 novembre
-24 janvier
-14 septembre
-25 septembre
-27 juin
-17 février
 
 3
-
-12
 
 Entrée en vigueur
 
@@ -586,6 +561,7 @@ Entrée en vigueur
 2001
 2003
 2004 A
+2009 A
 2007 A
 2003
 2004 A
@@ -609,17 +585,6 @@ Entrée en vigueur
 2003 A
 2006 A
 2005 A
-2002
-2002 A
-2001 A
-2001 A
-2001
-2001
-2001
-2004 A
-2003
-2008 A
-2004
 
 24 octobre
 31 mai
@@ -627,6 +592,7 @@ Entrée en vigueur
 8 décembre
 23 mai
 23 octobre
+24 octobre
 30 novembre
 25 octobre
 15 avril
@@ -650,17 +616,6 @@ Entrée en vigueur
 31 octobre
 30 août
 20 avril
-3 mai
-9 juin
-10 décembre
-13 décembre
-13 décembre
-13 décembre
-23 mai
-14 octobre
-25 octobre
-27 juillet
-18 mars
 
 2003
 2003
@@ -668,6 +623,7 @@ Entrée en vigueur
 2001
 2003
 2004
+2009
 2007
 2003
 2004
@@ -691,30 +647,33 @@ Entrée en vigueur
 2003
 2006
 2005
-2002
-2002
-2001
-2001
-2001
-2001
-2001
-2004
-2003
-2008
-2004
 
+RO 2004 2531, 2005 2331, 2006 781, 2007 1389, 2008 2167 4603 et 2010 3459.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
+11
+
 0.353.21
 
-Répression des attentats terroristes à l'explosif
+Extradition
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Canada* **
+Cap-Vert
+Chili*
+Chine*
+Hong Kong
+Macao
+Chypre*
+Colombie*
+Comores
+Congo (Kinshasa)
+Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
@@ -739,8 +698,8 @@ Grèce
 Grenade
 Guatemala
 Guinée
-Guinée-Bissau
 Guinée équatoriale
+Guinée-Bissau
 Guyana
 Honduras
 Hongrie*
@@ -749,18 +708,18 @@ Inde* **
 Indonésie*
 Irlande**
 Islande*
-Israël* **
-Italie**
-Jamaïque
-Japon**
-Kazakhstan
-Kenya
-Kirghizistan
-Kiribati
-Koweït*
-Laos*
-Lesotho
 
+3 avril
+10 mai
+10 novembre
+13 novembre
+13 novembre
+13 novembre
+24 janvier
+14 septembre
+25 septembre
+27 juin
+17 février
 20 septembre
 13 mars
 2 juin
@@ -785,8 +744,8 @@ Lesotho
 13 décembre
 12 février
 7 septembre
-6 août
 7 février
+6 août
 12 septembre
 25 mars
 13 novembre
@@ -795,20 +754,22 @@ Lesotho
 29 juin
 30 juin
 15 avril
-10 février
-16 avril
-9 août
-16 novembre
-6 novembre
-16 novembre
-1er mai
-15 septembre
-19 avril
-22 août
-12 novembre
+
+12
 
 Entrée en vigueur
 
+2002
+2002 A
+2001 A
+2001 A
+2001
+2001
+2001
+2004 A
+2003
+2008 A
+2004
 2001
 2002
 2005 A
@@ -833,8 +794,8 @@ Entrée en vigueur
 2001 A
 2002 A
 2000 A
-2008 A
 2003 A
+2008 A
 2007 A
 2003 A
 2001
@@ -843,18 +804,18 @@ Entrée en vigueur
 2006 A
 2005
 2002
-2003
-2003
-2005 A
-2001
-2002 A
-2001 A
-2001 A
-2005 A
-2004 A
-2002 A
-2001 A
 
+3 mai
+9 juin
+10 décembre
+13 décembre
+13 décembre
+13 décembre
+23 mai
+14 octobre
+25 octobre
+27 juillet
+18 mars
 20 octobre
 12 avril
 2 juillet
@@ -879,8 +840,8 @@ Entrée en vigueur
 12 janvier
 14 mars
 23 mai
-5 septembre
 9 mars
+5 septembre
 12 octobre
 24 avril
 13 décembre
@@ -889,18 +850,18 @@ Entrée en vigueur
 29 juillet
 30 juillet
 15 mai
-12 mars
-16 mai
-8 septembre
-16 décembre
-6 décembre
-16 décembre
-31 mai
-15 octobre
-19 mai
-21 septembre
-12 décembre
 
+2002
+2002
+2001
+2001
+2001
+2001
+2001
+2004
+2003
+2008
+2004
 2001
 2002
 2005
@@ -925,8 +886,8 @@ Entrée en vigueur
 2002
 2002
 2001
-2008
 2003
+2008
 2007
 2003
 2001
@@ -935,28 +896,27 @@ Entrée en vigueur
 2006
 2005
 2002
-2003
-2003
-2005
-2001
-2002
-2001
-2001
-2005
-2004
-2002
-2001
-13
 
 0.353.21
 
-Extradition
+Répression des attentats terroristes à l'explosif
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Israël* **
+Italie**
+Jamaïque
+Japon**
+Kazakhstan
+Kenya
+Kirghizistan
+Kiribati
+Koweït*
+Laos*
+Lesotho
 Lettonie
 Libéria
 Libye
@@ -984,25 +944,25 @@ Myanmar*
 Nauru
 Nicaragua
 Niger
+Nioué
 Norvège
 Nouvelle-Zélande** b
 Ouganda
 Ouzbékistan
 Pakistan*
 Palaos
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas* ** c
-Aruba*
-Pérou
-Philippines
-Pologne**
-Portugal*
-Qatar*
-République centrafricaine
-République tchèque
 
+10 février
+16 avril
+9 août
+16 novembre
+6 novembre
+16 novembre
+1er mai
+15 septembre
+19 avril
+22 août
+12 novembre
 25 novembre
 5 mars
 22 septembre
@@ -1030,29 +990,27 @@ République tchèque
 2 août
 17 janvier
 26 octobre
+22 juin
 20 septembre
 4 novembre
 5 novembre
 30 novembre
 13 août
 14 novembre
-5 mars
-30 septembre
-22 septembre
-7 février
-8 février
-10 novembre
-7 janvier
-3 février
-10 novembre
-27 juin
-19 février
-6 septembre
-
-14
 
 Entrée en vigueur
 
+2003
+2003
+2005 A
+2001
+2002 A
+2001 A
+2001 A
+2005 A
+2004 A
+2002 A
+2001 A
 2002 A
 2003 A
 2000 A
@@ -1080,25 +1038,30 @@ Entrée en vigueur
 2005 A
 2003 A
 2004 A
+2009 A
 1999
 2002 A
 2003
 1998
 2002 A
 2001 A
-1999
-2003 A
-2004 A
-2002
-2005
-2001 A
-2004
-2004
-2001
-2008 A
-2008 A
-2000
 
+12 mars
+2003
+16 mai
+2003
+8 septembre 2005
+16 décembre 2001
+6 décembre 2002
+16 décembre 2001
+31 mai
+2001
+15 octobre
+2005
+19 mai
+2004
+21 septembre 2002
+12 décembre 2001
 25 décembre 2002
 4 avril
 2003
@@ -1144,6 +1107,8 @@ Entrée en vigueur
 16 février
 2003
 25 novembre 2004
+22 juillet
+2009
 23 mai
 2001
 4 décembre 2002
@@ -1152,38 +1117,31 @@ Entrée en vigueur
 2001
 12 septembre 2002
 14 décembre 2001
-23 mai
-2001
-30 octobre
-2003
-22 octobre
-2004
-9 mars
-2003
-8 février
-2005
-10 décembre 2001
-6 février
-2004
-4 mars
-2004
-10 décembre 2001
-27 juillet
-2008
-20 mars
-2008
-23 mai
-2001
+13
 
 0.353.21
 
-Répression des attentats terroristes à l'explosif
+Extradition
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas* ** c
+Antilles néerlandaises*
+Aruba*
+Pérou
+Philippines
+Pologne**
+Portugal*
+Qatar*
+République centrafricaine
+République dominicaine
+République tchèque
 Roumanie
 Royaume-Uni**
 Russie
@@ -1191,6 +1149,7 @@ Rwanda
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
+Salomon, Iles
 Sao Tomé-et-Principe
 Sénégal
 Serbie
@@ -1214,10 +1173,21 @@ Tunisie*
 Turkménistan
 Turquie*
 Ukraine*
-Uruguay*
-Venezuela*
-Yémen
 
+5 mars
+30 septembre
+22 septembre
+7 février
+22 mars
+8 février
+10 novembre
+7 janvier
+3 février
+10 novembre
+27 juin
+19 février
+21 octobre
+6 septembre
 29 juillet
 7 mars
 8 mai
@@ -1225,6 +1195,7 @@ Yémen
 16 novembre
 12 mars
 15 septembre
+24 septembre
 12 avril
 27 octobre
 31 juillet
@@ -1248,19 +1219,25 @@ Yémen
 25 juin
 30 mai
 26 mars
-10 novembre
-23 septembre
-23 avril
 
-*
-**
-
-a
-b
-c
+14
 
 Entrée en vigueur
 
+1999
+2003 A
+2004 A
+2002
+2010
+2005
+2001 A
+2004
+2004
+2001
+2008 A
+2008 A
+2008 A
+2000
 2004
 2001
 2001
@@ -1268,6 +1245,7 @@ Entrée en vigueur
 2001 A
 2002 A
 2005 A
+2009 A
 2006 A
 2003 A
 2003 A
@@ -1291,10 +1269,21 @@ Entrée en vigueur
 1999
 2002
 2002 A
-2001
-2003
-2001 A
 
+23 mai
+30 octobre
+22 octobre
+9 mars
+22 mars
+8 février
+10 décembre
+6 février
+4 mars
+10 décembre
+27 juillet
+20 mars
+20 novembre
+23 mai
 28 septembre
 23 mai
 7 juin
@@ -1302,6 +1291,7 @@ Entrée en vigueur
 16 décembre
 11 avril
 15 octobre
+24 octobre
 12 mai
 26 novembre
 30 août
@@ -1325,10 +1315,21 @@ Entrée en vigueur
 23 mai
 29 juin
 25 avril
-10 décembre
-23 octobre
-23 mai
 
+2001
+2003
+2004
+2003
+2010
+2005
+2001
+2004
+2004
+2001
+2008
+2008
+2008
+2001
 2004
 2001
 2001
@@ -1336,6 +1337,7 @@ Entrée en vigueur
 2001
 2002
 2005
+2009
 2006
 2003
 2003
@@ -1359,6 +1361,38 @@ Entrée en vigueur
 2001
 2002
 2002
+
+Répression des attentats terroristes à l'explosif
+
+0.353.21
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
+Uruguay*
+Venezuela*
+Yémen
+
+10 novembre 2001
+23 septembre 2003
+23 avril
+2001 A
+
+10 décembre
+23 octobre
+23 mai
+
+*
+**
+
+a
+b
+c
+
 2001
 2003
 2001
