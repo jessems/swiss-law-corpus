@@ -4,8 +4,8 @@ sr: "0.353.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/302"
 title: "Convenzione internazionale del 15 dicembre 1997 per la repressione degli attentati terroristici con esplosivo"
 lang: "it"
-version: "2008-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20080923/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20080923-it-pdf-a.pdf"
+version: "2010-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20100720/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20100720-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 12 marzo 20032
 Strumento di ratifica depositato dalla Svizzera il 23 settembre 2003
 Entrata in vigore per la Svizzera il 23 ottobre 2003
 
-(Stato 23 settembre 2008)
+(Stato 20 luglio 2010)
 
 Gli Stati Parte della presente Convenzione,
 avendo presenti gli obiettivi e i principi della Carta delle Nazioni Unite3 relativi al
@@ -507,16 +507,19 @@ York il 12 gennaio 1998.
 
 Repressione degli attentati terroristici con esplosivo
 
-Campo d’applicazione il 23 settembre 20084
+Campo d'applicazione il 20 luglio 20104
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Afghanistan
 Albania
 Algeria*
 Andorra
+Antigua e Barbuda
 Arabia Saudita*
 Argentina
 Armenia
@@ -548,16 +551,12 @@ Cina*
 Hong Kong
 Macao
 Cipro*
-Colombia*
-Comore
-Congo (Kinshasa)
-Corea (Sud)
-Costa Rica
 
 24 settembre
 22 gennaio
 8 novembre
 23 settembre
+24 settembre
 31 ottobre
 25 settembre
 16 marzo
@@ -589,11 +588,6 @@ Costa Rica
 13 novembre
 13 novembre
 24 gennaio
-14 settembre
-25 settembre
-27 giugno
-17 febbraio
-20 settembre
 
 4
 
@@ -603,6 +597,7 @@ Entrata in vigore
 2002 A
 2001
 2004 A
+2009 A
 2007 A
 2003
 2004 A
@@ -634,16 +629,12 @@ Entrata in vigore
 2001
 2001
 2001
-2004 A
-2003
-2008 A
-2004
-2001
 
 24 ottobre
 21 febbraio
 8 dicembre
 23 ottobre
+24 ottobre
 30 novembre
 25 ottobre
 15 aprile
@@ -675,16 +666,12 @@ Entrata in vigore
 13 dicembre
 13 dicembre
 23 maggio
-14 ottobre
-25 ottobre
-27 luglio
-18 marzo
-20 ottobre
 
 2003
 2002
 2001
 2004
+2009
 2007
 2003
 2004
@@ -716,14 +703,10 @@ Entrata in vigore
 2001
 2001
 2001
-2004
-2003
-2008
-2004
-2001
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+RU 2004 2531, 2005 2331, 2006 781, 2007 1389, 2008 2167 4603 e 2010 3459. Una
+versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 11
 
@@ -735,12 +718,20 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
-Côte d’Ivoire
+Colombia*
+Comore
+Congo (Kinshasa)
+Corea (Sud)
+Costa Rica
+Côte d'Ivoire
 Croazia
 Cuba*
 Danimarca* ** a
 Dominica
+Dominicana, Repubblica
 Egitto*
 El Salvador*
 Emirati Arabi Uniti*
@@ -771,22 +762,18 @@ Irlanda**
 Islanda*
 Isole Marshall
 Israele* **
-Italia**
-Kazakstan
-Kenya
-Kirghizistan
-Kiribati
-Kuwait*
-Laos*
-Lesotho
-Lettonia
-Liberia
 
+14 settembre
+25 settembre
+27 giugno
+17 febbraio
+20 settembre
 13 marzo
 2 giugno
 15 novembre
 31 agosto
 24 settembre
+21 ottobre
 9 agosto
 15 maggio
 23 settembre
@@ -817,26 +804,22 @@ Liberia
 15 aprile
 27 gennaio
 10 febbraio
-16 aprile
-6 novembre
-16 novembre
-1° maggio
-15 settembre
-19 aprile
-22 agosto
-12 novembre
-25 novembre
-5 marzo
 
 12
 
 Entrata in vigore
 
+2004 A
+2003
+2008 A
+2004
+2001
 2002
 2005 A
 2001 A
 2001
 2004 A
+2008 A
 2005
 2003 A
 2005 A
@@ -867,22 +850,18 @@ Entrata in vigore
 2002
 2003
 2003
-2003
-2002 A
-2001 A
-2001 A
-2005 A
-2004 A
-2002 A
-2001 A
-2002 A
-2003 A
 
+14 ottobre
+25 ottobre
+27 luglio
+18 marzo
+20 ottobre
 12 aprile
 2 luglio
 15 dicembre
 30 settembre
 24 ottobre
+20 novembre
 8 agosto
 14 giugno
 23 ottobre
@@ -913,22 +892,18 @@ Entrata in vigore
 15 maggio
 26 febbraio
 12 marzo
-16 maggio
-6 dicembre
-16 dicembre
-31 maggio
-15 ottobre
-19 maggio
-21 settembre
-12 dicembre
-25 dicembre
-4 aprile
 
+2004
+2003
+2008
+2004
+2001
 2002
 2005
 2001
 2001
 2004
+2008
 2005
 2003
 2005
@@ -959,16 +934,6 @@ Entrata in vigore
 2002
 2003
 2003
-2003
-2002
-2001
-2001
-2005
-2004
-2002
-2001
-2002
-2003
 
 0.353.21
 
@@ -978,9 +943,21 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Entrata in vigore
 
+Italia**
+Kazakstan
+Kenya
+Kirghizistan
+Kiribati
+Kuwait*
+Laos*
+Lesotho
+Lettonia
+Liberia
 Libia
 Liechtenstein
 Lituania
@@ -1006,27 +983,23 @@ Myanmar*
 Nauru
 Nicaragua
 Niger
+Niue
 Norvegia
 Nuova Zelanda** b
-Paesi Bassi* **c
+Paesi Bassic
+Antille olandesi*
 Aruba*
-Pakistan*
-Palau
-Panama
-Papua Nuova Guinea
-Paraguay
-Perù
-Polonia**
-Portogallo*
-Qatar*
-Regno Unito**
-Rep. Centrafricana
-Romania
-Ruanda
-Russia
-Saint Kitts e Nevis
-Saint Vincent e Grenadine
 
+16 aprile
+6 novembre
+16 novembre
+1° maggio
+15 settembre
+19 aprile
+22 agosto
+12 novembre
+25 novembre
+5 marzo
 22 settembre
 26 novembre
 17 marzo
@@ -1052,9 +1025,20 @@ Saint Vincent e Grenadine
 2 agosto
 17 gennaio
 26 ottobre
+22 giugno
 20 settembre
 4 novembre
 
+2003
+2002 A
+2001 A
+2001 A
+2005 A
+2004 A
+2002 A
+2001 A
+2002 A
+2003 A
 2000 A
 2002 A
 2004
@@ -1080,45 +1064,26 @@ Saint Vincent e Grenadine
 2005 A
 2003 A
 2004 A
+2009 A
 1999
 2002 A
 
+22 marzo
 8 febbraio
-13 agosto
-14 novembre
-5 marzo
-30 settembre
-22 settembre
-10 novembre
-3 febbraio
-10 novembre
-27 giugno
-7 marzo
-19 febbraio
-29 luglio
-13 maggio
-8 maggio
-16 novembre
-15 settembre
 
+2010
 2005
-2002 A
-2001 A
-1999
-2003 A
-2004 A
-2001 A
-2004
-2001
-2008 A
-2001
-2008 A
-2004
-2002 A
-2001
-2001 A
-2005 A
 
+16 maggio
+6 dicembre
+16 dicembre
+31 maggio
+15 ottobre
+19 maggio
+21 settembre
+12 dicembre
+25 dicembre
+4 aprile
 23 maggio
 26 dicembre
 16 aprile
@@ -1144,27 +1109,23 @@ Saint Vincent e Grenadine
 1° settembre
 16 febbraio
 25 novembre
+22 luglio
 23 maggio
 4 dicembre
 1° gennaio
+22 marzo
 8 febbraio
-12 settembre
-14 dicembre
-23 maggio
-30 ottobre
-22 ottobre
-10 dicembre
-4 marzo
-10 dicembre
-27 luglio
-23 maggio
-20 marzo
-28 settembre
-12 giugno
-7 giugno
-16 dicembre
-15 ottobre
 
+2003
+2002
+2001
+2001
+2005
+2004
+2002
+2001
+2002
+2003
 2001
 2002
 2004
@@ -1190,26 +1151,13 @@ Saint Vincent e Grenadine
 2005
 2003
 2004
+2009
 2001
 2002
 1999
+2010
 2005
-2002
-2001
-2001
-2003
-2004
-2001
-2004
-2001
-2008
-2001
-2008
-2004
-2002
-2001
-2001
-2005
+
 13
 
 0.353.21
@@ -1220,7 +1168,26 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Pakistan*
+Palau
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia**
+Portogallo*
+Qatar*
+Regno Unito**
+Rep. Centrafricana
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
+Saint Vincent e Grenadine
+Salomone, Isole
 San Marino
 São Tomé e Príncipe
 Seicelle
@@ -1245,16 +1212,24 @@ Togo
 Tonga
 Trinidad e Tobago
 Tunisia*
-Turchia*
-Turkmenistan
-Ucraina*
-Uganda
-Ungheria*
-Uruguay*
-Uzbekistan
-Venezuela*
-Yemen
 
+13 agosto
+14 novembre
+5 marzo
+30 settembre
+22 settembre
+10 novembre
+3 febbraio
+10 novembre
+27 giugno
+7 marzo
+19 febbraio
+29 luglio
+13 maggio
+8 maggio
+16 novembre
+15 settembre
+24 settembre
 12 marzo
 12 aprile
 22 agosto
@@ -1279,27 +1254,28 @@ Yemen
 9 dicembre
 2 aprile
 22 aprile
-30 maggio
-25 giugno
-26 marzo
-5 novembre
-13 novembre
-10 novembre
-30 novembre
-23 settembre
-23 aprile
-
-*
-**
-
-a
-b
-c
 
 14
 
 Entrata in vigore
 
+2002 A
+2001 A
+1999
+2003 A
+2004 A
+2001 A
+2004
+2001
+2008 A
+2001
+2008 A
+2004
+2002 A
+2001
+2001 A
+2005 A
+2009 A
 2002 A
 2006 A
 2003 A
@@ -1324,16 +1300,24 @@ Entrata in vigore
 2002 A
 2001 A
 2005 A
-2002
-1999
-2002 A
-2003
-2001
-2001
-1998
-2003
-2001 A
 
+12 settembre
+14 dicembre
+23 maggio
+30 ottobre
+22 ottobre
+10 dicembre
+4 marzo
+10 dicembre
+27 luglio
+23 maggio
+20 marzo
+28 settembre
+12 giugno
+7 giugno
+16 dicembre
+15 ottobre
+24 ottobre
 11 aprile
 12 maggio
 21 settembre
@@ -1358,16 +1342,24 @@ Entrata in vigore
 8 gennaio
 23 maggio
 22 maggio
-29 giugno
-23 maggio
-25 aprile
-5 dicembre
-13 dicembre
-10 dicembre
-23 maggio
-23 ottobre
-23 maggio
 
+2002
+2001
+2001
+2003
+2004
+2001
+2004
+2001
+2008
+2001
+2008
+2004
+2002
+2001
+2001
+2005
+2009
 2002
 2006
 2003
@@ -1392,6 +1384,67 @@ Entrata in vigore
 2003
 2001
 2005
+
+0.353.21
+
+Repressione degli attentati terroristici con esplosivo
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Turchia*
+Turkmenistan
+Ucraina*
+Uganda
+Ungheria*
+Uruguay*
+Uzbekistan
+Venezuela*
+Yemen
+
+30 maggio
+25 giugno
+26 marzo
+5 novembre
+13 novembre
+10 novembre
+30 novembre
+23 settembre
+23 aprile
+
+*
+**
+
+a
+b
+c
+
+Entrata in vigore
+
+2002
+1999
+2002 A
+2003
+2001
+2001
+1998
+2003
+2001 A
+
+29 giugno
+23 maggio
+25 aprile
+5 dicembre
+13 dicembre
+10 dicembre
+23 maggio
+23 ottobre
+23 maggio
+
 2002
 2001
 2002
@@ -1404,10 +1457,17 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo, in francese e
-inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. I testi originali si
+possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
+Sezione trattati internazionali, 3003 Berna.
 La Conv. non s’applica né alle isole Faröe, né alla Groenlandia.
 La Conv. non vale per Tokelau.
 Per il Regno in Europa.
+
+15
+
+0.353.21
+
+16
+
+Estradizione
