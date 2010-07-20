@@ -4,8 +4,8 @@ sr: "0.814.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/141"
 title: "Protocole du 24 juin 1998 à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif aux métaux lourds (avec annexes)"
 lang: "fr"
-version: "2005-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20050728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20050728-fr-pdf-a.pdf"
+version: "2010-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20100721/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20100721-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 19 septembre 20001
 Instrument de ratification déposé par la Suisse le 14 novembre 2000
 Entré en vigueur pour la Suisse le 29 décembre 2003
 
-(Etat le 25 octobre 2005)
+(Etat le 21 juillet 2010)
 
 Les Parties,
 déterminées à appliquer la Convention sur la pollution atmosphérique transfrontière
@@ -42,9 +42,8 @@ la pollution atmosphérique due aux émissions de métaux lourds,
 reconnaissant que les pays de la région de la Commission économique des Nations
 Unies pour l’Europe (CEE-ONU) connaissent des conditions économiques différentes et que dans certains pays l’économie est en transition,
 résolues à prendre des mesures pour anticiper, prévenir ou réduire au minimum les
-émissions de certains métaux lourds et de leurs composés, compte tenu de
-l’application de la démarche fondée sur le principe de précaution, telle qu’elle est
-définie au Principe 15 de la Déclaration de Rio sur l’environnement et le développement,
+émissions de certains métaux lourds et de leurs composés, compte tenu de l’application de la démarche fondée sur le principe de précaution, telle qu’elle est définie
+au Principe 15 de la Déclaration de Rio sur l’environnement et le développement,
 
 RO 2004 1191; FF 2000 2903
 1
@@ -56,7 +55,7 @@ RS 0.814.32
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 réaffirmant que les Etats, conformément à la Charte des Nations Unies3 et aux
 principes du droit international, ont le droit souverain d’exploiter leurs propres ressources selon leurs propres politiques en matière d’environnement et de développement et le devoir de faire en sorte que les activités exercées dans les limites de leur
@@ -64,7 +63,8 @@ juridiction ou sous leur contrôle ne causent pas de dommages à l’environneme
 dans d’autres Etats ou dans des régions ne relevant pas de la juridiction nationale,
 conscientes du fait que les mesures prises pour lutter contre les émissions de métaux
 lourds contribueraient également à la protection de l’environnement et de la santé en
-dehors de la région de la CEE-ONU, y compris dans l’Arctique et dans les eaux internationales,
+dehors de la région de la CEE-ONU, y compris dans l’Arctique et dans les eaux
+internationales,
 notant que la réduction des émissions de métaux lourds particuliers peut contribuer
 aussi à la réduction des émissions d’autres polluants,
 sachant que des mesures nouvelles et plus efficaces pourront être nécessaires pour
@@ -147,7 +147,7 @@ RS 0.814.322
 0.814.326
 Art. 3
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Obligations fondamentales
 
@@ -176,7 +176,8 @@ Les meilleures techniques disponibles, en prenant en considération l’annexe
 III, à l’égard de chaque source fixe existante entrant dans une catégorie de
 grandes sources fixes pour laquelle les meilleures techniques disponibles
 sont définies à l’annexe III. Toute Partie peut, sinon, appliquer des stratégies
-de réduction des émissions différentes qui aboutissent globalement à des réductions des émissions équivalentes;
+de réduction des émissions différentes qui aboutissent globalement à des
+réductions des émissions équivalentes;
 
 d)
 
@@ -195,8 +196,8 @@ lourds énumérés à l’annexe I, en utilisant au minimum les méthodes spéci
 l’Organe directeur de l’EMEP, si elle est située dans la zone géographique des activités de l’EMEP, ou en s’inspirant des méthodes mises au point dans le cadre du
 plan de travail de l’Organe exécutif, si elle est située en dehors de cette zone.
 6. Toute Partie qui, après avoir appliqué les par. 2 et 3 ci-dessus, ne parvient pas à
-se conformer aux dispositions du par. 1 ci-dessus pour l’un des métaux lourds énumérés à l’annexe I est exemptée des obligations qu’elle a contractées au titre du par.
-1 ci-dessus pour ce métal lourd.
+se conformer aux dispositions du par. 1 ci-dessus pour l’un des métaux lourds énumérés à l’annexe I est exemptée des obligations qu’elle a contractées au titre du
+par. 1 ci-dessus pour ce métal lourd.
 7. Toute Partie dont la superficie totale est supérieure à 6 millions de km2 est
 exemptée des obligations qu’elle a contractées au titre des al. b), c) et d) du par. 2 cidessus si elle peut démontrer que, huit ans au plus tard après la date d’entrée en
 vigueur du présent Protocole, elle aura réduit le total de ses émissions annuelles de
@@ -248,7 +249,9 @@ Stratégies, politiques, programmes et mesures
 2. Toute Partie peut, en outre:
 a)
 
-Appliquer des instruments économiques pour encourager l’adoption de méthodes de réduction des émissions de métaux lourds d’un bon rapport coûtefficacité;
+Appliquer des instruments économiques pour encourager l’adoption de
+méthodes de réduction des émissions de métaux lourds d’un bon rapport
+coût-efficacité;
 
 b)
 
@@ -276,7 +279,7 @@ Prendre des mesures pour éliminer progressivement certains procédés donnant l
 0.814.326
 g)
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Prendre des mesures pour concevoir et employer des procédés plus propres
 afin de prévenir et de combattre la pollution.
@@ -312,7 +315,8 @@ Les meilleures techniques et pratiques disponibles et les techniques antiémissi
 
 e)
 
-La collecte, le recyclage et, au besoin, l’élimination des produits et des déchets contenant un ou plusieurs métaux lourds;
+La collecte, le recyclage et, au besoin, l’élimination des produits et des
+déchets contenant un ou plusieurs métaux lourds;
 
 f)
 
@@ -329,11 +333,13 @@ qui tiennent compte également des facteurs économiques et technologiques;
 
 h)
 
-Les solutions de remplacement permettant de renoncer à l’utilisation de métaux lourds dans les produits énumérés aux annexes VI et VII;
+Les solutions de remplacement permettant de renoncer à l’utilisation de
+métaux lourds dans les produits énumérés aux annexes VI et VII;
 
 i)
 
-La collecte d’informations sur les concentrations de métaux lourds dans certains produits, le risque d’émissions de ces métaux durant les phases de fabrication, de transformation, de commercialisation, d’utilisation et d’élimination du produit, et les techniques applicables pour réduire ces émissions.
+La collecte d’informations sur les concentrations de métaux lourds dans certains produits, le risque d’émissions de ces métaux durant les phases de
+fabrication, de transformation, de commercialisation, d’utilisation et d’élimination du produit, et les techniques applicables pour réduire ces émissions.
 
 Art. 7
 
@@ -397,7 +403,7 @@ dispositions de l’annexe de cette décision et à tout amendement y relatif.
 0.814.326
 Art. 10
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Examens par les Parties aux sessions de l’organe exécutif
 
@@ -415,8 +421,9 @@ des progrès technologiques et de l’évolution de la situation économique;
 
 b)
 
-Il s’agira, dans le cadre de ces examens et compte tenu des activités de recherche-développement, de surveillance et de coopération entreprises dans le
-cadre du présent Protocole:
+Il s’agira, dans le cadre de ces examens et compte tenu des activités de
+recherche-développement, de surveillance et de coopération entreprises dans
+le cadre du présent Protocole:
 i) D’évaluer les progrès accomplis pour se rapprocher de l’objectif du présent Protocole;
 ii) D’évaluer si des réductions supplémentaires des émissions allant audelà des niveaux requis par le présent Protocole se justifient pour réduire davantage les effets nocifs sur la santé ou l’environnement; et
 iii) De tenir compte de la mesure dans laquelle une base satisfaisante existe
@@ -435,7 +442,8 @@ Art. 11
 Règlement des différends
 
 1. En cas de différend entre deux ou plus de deux Parties au sujet de l’interprétation
-ou de l’application du présent Protocole, les Parties concernées s’efforcent de le régler par voie de négociation ou par tout autre moyen pacifique de leur choix. Les
+ou de l’application du présent Protocole, les Parties concernées s’efforcent de le
+régler par voie de négociation ou par tout autre moyen pacifique de leur choix. Les
 parties au différend informent l’Organe exécutif de leur différend.
 2. Lorsqu’elle ratifie, accepte ou approuve le présent Protocole ou y adhère, ou à
 tout moment par la suite, une Partie qui n’est pas une organisation d’intégration économique régionale peut déclarer dans un instrument écrit soumis au Dépositaire que
@@ -466,9 +474,10 @@ procédures visées à l’al. b) ci-dessus.
 qu’elle expire conformément à ses propres termes ou jusqu’à l’expiration d’un délai
 de trois mois à compter de la date à laquelle une notification écrite de la révocation
 de cette déclaration a été déposée auprès du Dépositaire.
-4. Le dépôt d’une nouvelle déclaration, la notification de la révocation d’une déclaration ou l’expiration d’une déclaration n’affecte en rien la procédure engagée devant la Cour internationale de Justice ou le tribunal arbitral, à moins que les parties
-au différend n’en conviennent autrement.
-5. Sauf dans le cas où les parties à un différend ont accepté le même moyen de règlement prévu au par. 2, si, à l’expiration d’un délai de douze mois à compter de la
+4. Le dépôt d’une nouvelle déclaration, la notification de la révocation d’une déclaration ou l’expiration d’une déclaration n’affecte en rien la procédure engagée
+devant la Cour internationale de Justice ou le tribunal arbitral, à moins que les parties au différend n’en conviennent autrement.
+5. Sauf dans le cas où les parties à un différend ont accepté le même moyen de
+règlement prévu au par. 2, si, à l’expiration d’un délai de douze mois à compter de la
 date à laquelle une Partie a notifié à une autre Partie l’existence d’un différend entre
 elles, les Parties concernées ne sont pas parvenues à régler leur différend par les
 moyens visés au par. 1 ci-dessus, le différend, à la demande de l’une quelconque des
@@ -501,7 +510,7 @@ jour qui suit la date à laquelle deux tiers des Parties ont déposé leur instr
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 d’acceptation de ces amendements auprès du Dépositaire. Les amendements entrent
 en vigueur à l’égard de toute autre Partie le quatre-vingt-dixième jour qui suit la date
@@ -527,7 +536,8 @@ y relatif; et
 b)
 
 Les Parties évaluent la proposition conformément aux procédures définies
-dans la décision 1998/1 de l’Organe exécutif et dans tout amendement y relatif.
+dans la décision 1998/1 de l’Organe exécutif et dans tout amendement y
+relatif.
 
 7. Toute décision visant à modifier la décision 1998/1 de l’Organe exécutif est
 adoptée par consensus par les Parties réunies au sein de l’Organe exécutif et prend
@@ -543,9 +553,8 @@ souverains membres de la Commission, ayant compétence pour négocier, conclure
 et appliquer des accords internationaux dans les matières visées par le Protocole,
 sous réserve que les Etats et les organisations concernés soient Parties à la Convention, à Aarhus (Danemark) les 24 et 25 juin 1998, puis au Siège de l’Organisation
 des Nations Unies à New York jusqu’au 21 décembre 1998.
-2. Dans les matières qui relèvent de leur compétence, ces organisations
-d’intégration économique régionale exercent en propre les droits et s’acquittent en
-propre des responsabilités que le présent Protocole confère à leurs Etats membres.
+2. Dans les matières qui relèvent de leur compétence, ces organisations d’intégration économique régionale exercent en propre les droits et s’acquittent en propre
+des responsabilités que le présent Protocole confère à leurs Etats membres. En pareil
 
 10
 
@@ -554,8 +563,8 @@ aux métaux lourds - Prot.
 
 0.814.326
 
-En pareil cas, les Etats membres de ces organisations ne sont pas habilités à exercer
-ces droits individuellement.
+cas, les Etats membres de ces organisations ne sont pas habilités à exercer ces droits
+individuellement.
 Art. 15
 
 Ratification, acceptation, approbation et adhésion
@@ -568,8 +577,9 @@ Art. 16
 
 Dépositaire
 
-Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont déposés auprès du Secrétaire général de l’Organisation des Nations Unies, qui exerce
-les fonctions de Dépositaire.
+Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont
+déposés auprès du Secrétaire général de l’Organisation des Nations Unies, qui
+exerce les fonctions de Dépositaire.
 Art. 17
 
 Entrée en vigueur
@@ -602,7 +612,7 @@ Nations Unies.
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 En foi de quoi, les soussignés, à ce dûment autorisés, ont signé le présent Protocole.
 Fait à Aarhus (Danemark), le vingt-quatre juin mil neuf cent quatre-vingt-dix-huit.
@@ -642,7 +652,7 @@ adhésion.
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Annexe II
 
@@ -661,7 +671,8 @@ Description de la catégorie
 
 1
 
-Installations de combustion exigeant un apport thermique nominal net supérieur à 50 MW.
+Installations de combustion exigeant un apport thermique nominal net
+supérieur à 50 MW.
 
 2
 
@@ -684,9 +695,11 @@ Fonderies de métaux ferreux ayant une capacité de production supérieure
 
 5
 
-Installations de production de cuivre, de plomb et de zinc à partir de minerais, de concentrés ou de matières premières de récupération par des procédés métallurgiques, d’une capacité supérieure à 30 tonnes/jour de métal
-dans le cas d’installations de production primaire et à 15 tonnes/jour dans
-le cas d’installations de production secondaire ou de toute
+Installations de production de cuivre, de plomb et de zinc à partir de
+minerais, de concentrés ou de matières premières de récupération par des
+procédés métallurgiques, d’une capacité supérieure à 30 tonnes/jour de
+métal dans le cas d’installations de production primaire et à 15 tonnes/jour
+dans le cas d’installations de production secondaire ou de toute
 installation de production primaire de mercure.
 
 6
@@ -724,8 +737,9 @@ utilisant le procédé à cathode de mercure.
 10
 
 Installations d’incinération de déchets dangereux ou de déchets médicaux
-d’une capacité supérieure à 1 tonne/heure ou installations de co-incinération de déchets dangereux ou médicaux spécifiés conformément
-à la législation nationale.
+d’une capacité supérieure à 1 tonne/heure ou installations de
+co-incinération de déchets dangereux ou médicaux spécifiés
+conformément à la législation nationale.
 
 11
 
@@ -737,7 +751,7 @@ spécifiés conformément à la législation nationale.
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Annexe III
 
@@ -747,8 +761,9 @@ des catégories de sources énumérées à l’annexe II
 I. Introduction
 1. La présente annexe vise à donner aux Parties des indications pour déterminer les
 meilleures techniques disponibles applicables aux sources fixes afin de leur permettre de s’acquitter des obligations découlant du Protocole.
-2. On entend par «meilleures techniques disponibles» (MTD) le stade de développement le plus efficace et avancé des activités et de leurs modes d’exploitation, démontrant l’aptitude pratique de techniques particulières à constituer, en principe, la
-base des valeurs limites d’émission visant à éviter et, lorsque cela s’avère impossible, à réduire de manière générale les émissions et leur impact sur l’environnement
+2. On entend par «meilleures techniques disponibles» (MTD) le stade de développement le plus efficace et avancé des activités et de leurs modes d’exploitation,
+démontrant l’aptitude pratique de techniques particulières à constituer, en principe,
+la base des valeurs limites d’émission visant à éviter et, lorsque cela s’avère impossible, à réduire de manière générale les émissions et leur impact sur l’environnement
 dans son ensemble:
 –
 
@@ -843,7 +858,8 @@ notes techniques de la Communauté européenne sur les MTD, les recommandations
 de PARCOM concernant les MTD et les informations communiquées directement
 par des experts).
 4. L’expérience que l’on a des installations et des produits nouveaux qui font appel
-à des techniques peu polluantes, ainsi que de la mise à niveau des installations existantes, s’accroît sans cesse, de sorte que la présente annexe devra peut-être être modifiée et actualisée.
+à des techniques peu polluantes, ainsi que de la mise à niveau des installations existantes, s’accroît sans cesse, de sorte que la présente annexe devra peut-être être
+modifiée et actualisée.
 5. On trouvera ci-après la description d’un certain nombre de mesures dont le coût
 et l’efficience sont très variables. Le choix des mesures applicables dans chaque cas
 dépend de plusieurs facteurs, qui peuvent être limitatifs, dont la situation économique, l’infrastructure technologique, les dispositifs antiémissions déjà en place, la sécurité, la consommation d’énergie et le fait que la source est nouvelle ou existe déjà.
@@ -858,7 +874,7 @@ techniques nationales d’échantillonnage et de surveillance.
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 II. Options générales envisageables pour réduire les émissions de métaux lourds
 et de leurs composés
@@ -881,7 +897,8 @@ notamment de filtres, d’épurateurs-laveurs ou d’absorbeurs;
 c)
 
 Modification ou préparation des matières premières, des combustibles et/ou
-des autres produits de départ (utilisation de matières premières à faible teneur en métaux lourds, p. ex.);
+des autres produits de départ (utilisation de matières premières à faible
+teneur en métaux lourds, p. ex.);
 
 d)
 
@@ -896,8 +913,8 @@ l’utilisation et l’élimination de certains produits contenant du cadmium, d
 plomb et/ou du mercure.
 
 9. Il est nécessaire de contrôler la mise en œuvre des procédures antiémissions afin
-de veiller à ce que les mesures et les méthodes appropriées soient correctement appliquées et permettent une réduction effective des émissions. Ce contrôle consistera
-à:
+de veiller à ce que les mesures et les méthodes appropriées soient correctement
+appliquées et permettent une réduction effective des émissions. Ce contrôle consistera à:
 a)
 
 Dresser un inventaire des mesures de réduction définies plus haut qui ont
@@ -915,7 +932,9 @@ provenant des sources pertinentes par des techniques appropriées;
 
 d)
 
-Faire en sorte que les organismes de réglementation effectuent un audit périodique des mesures de réduction appliquées afin de veiller à leur bon fonctionnement dans la durée.
+Faire en sorte que les organismes de réglementation effectuent un audit
+périodique des mesures de réduction appliquées afin de veiller à leur bon
+fonctionnement dans la durée.
 
 10. Les mesures de réduction des émissions devraient être d’un bon rapport coûtefficacité. Le rapport coût-efficacité devrait être déterminé en fonction du montant
 total annuel des coûts unitaires de réduction (dépenses d’équipement et coûts
@@ -934,15 +953,20 @@ premières ou des combustibles, technologies de production peu polluantes, et me
 gazeux. Les techniques propres aux différents secteurs sont indiquées au chapitre IV.
 12. Les données relatives à l’efficacité, qui sont le fruit de l’expérience pratique,
 sont censées traduire les capacités des installations actuellement en service.
-L’efficacité globale des réductions de gaz de combustion et d’émissions fugaces dépend, dans une large mesure, de la performance des séparateurs de gaz et des dépoussiéreurs (des hottes aspirantes, par exemple). On a démontré des efficacités de
-captage et de collecte supérieures à 99 % et l’expérience a prouvé que, dans certains
-cas, des mesures de lutte pouvaient réduire d’au moins 90 % les émissions globales.
+L’efficacité globale des réductions de gaz de combustion et d’émissions fugaces
+dépend, dans une large mesure, de la performance des séparateurs de gaz et des
+dépoussiéreurs (des hottes aspirantes, par exemple). On a démontré des efficacités
+de captage et de collecte supérieures à 99 % et l’expérience a prouvé que, dans
+certains cas, des mesures de lutte pouvaient réduire d’au moins 90 % les émissions
+globales.
 13. Dans le cas des émissions de cadmium, de plomb et de mercure fixés sur des
 particules, les métaux peuvent être captés par des dépoussiéreurs. Le tableau 1 indique les concentrations caractéristiques de poussières après épuration des gaz au
-moyen de certaines techniques. La plupart de ces mesures ont été généralement appliquées dans différents secteurs. Le tableau 2 donne des informations concernant
-l’efficacité minimale théorique de certaines techniques de captage du mercure gazeux. L’application de ces mesures dépend de chaque procédé particulier; leur utilité
-est optimale lorsque les concentrations de mercure dans les gaz de combustion sont
-élevées.
+moyen de certaines techniques. La plupart de ces mesures ont été généralement
+appliquées dans différents secteurs. Le tableau 2 donne des informations concernant
+l’efficacité minimale théorique de certaines techniques de captage du mercure
+gaeux. L’application de ces mesures dépend de chaque procédé particulier; leur
+utilité est optimale lorsque les concentrations de mercure dans les gaz de combustion
+sont élevées.
 Performance des dispositifs de dépoussiérage exprimée
 en concentrations moyennes horaires de poussières
 Tableau 1
@@ -968,7 +992,7 @@ un pouvoir dépoussiérant inférieur.
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Performances minimales théoriques des séparateurs de mercure exprimées en
 concentrations moyennes horaires de mercure
@@ -1002,7 +1026,8 @@ de fumées industrielles.
 15. Les mesures de réduction des émissions peuvent être axées aussi bien sur les
 techniques de production que sur l’épuration des effluents gazeux. Ces deux applications ne sont pas indépendantes l’une de l’autre, le choix d’un procédé donné pouvant exclure certaines méthodes d’épuration des gaz.
 16. Le choix d’une technique donnée dépendra de paramètres tels que: la concentration des polluants et/ou les formes chimiques sous lesquelles ils sont présents
-dans le gaz brut, le débit volumique du gaz, la température du gaz ou d’autres facteurs, si bien que les domaines d’application peuvent très bien se chevaucher; en pareil cas, les conditions spécifiques dicteront le choix de la technique la plus appropriée.
+dans le gaz brut, le débit volumique du gaz, la température du gaz ou d’autres facteurs, si bien que les domaines d’application peuvent très bien se chevaucher; en
+pareil cas, les conditions spécifiques dicteront le choix de la technique la plus appropriée.
 17. On trouvera ci-après une description des mesures propres à réduire les émissions de gaz de cheminée dans différents secteurs. Les émissions fugaces doivent
 être prises en compte. Les moyens utilisés pour réduire les émissions de poussières
 occasionnées par le déchargement, la manipulation et le stockage des matières premières ou des sous-produits, qui certes ne relèvent pas du transport à longue distance, peuvent néanmoins avoir des retombées sur l’environnement local. On peut
@@ -1029,7 +1054,8 @@ les tableaux se rapportent aux émissions directes de gaz de cheminée.
 Combustion de combustibles fossiles dans les chaudières de centrales électriques et
 de chauffage et les chaudières industrielles (annexe II, catégorie 1)
 20. La combustion de charbon dans les chaudières de centrales et de chauffage et
-dans les chaudières industrielles est l’une des principales sources d’émissions anthropiques de mercure. La teneur du charbon en métaux lourds est en général très
+dans les chaudières industrielles est l’une des principales sources d’émissions
+anthropiques de mercure. La teneur du charbon en métaux lourds est en général très
 largement supérieure à celle du pétrole ou du gaz naturel.
 21. L’amélioration du rendement de conversion et les mesures d’économie
 d’énergie se traduiront par une diminution des émissions de métaux lourds du fait
@@ -1057,13 +1083,14 @@ chiffre le plus bas correspondant aux éléments les plus volatils. La réductio
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 teneur des fumées en mercure gazeux est favorisée par des températures de filtrage
 peu élevées.
 25. L’utilisation de techniques visant à réduire les émissions d’oxydes d’azote, de
 dioxyde de soufre et de particules provenant des gaz de combustion peut également
-permettre d’éliminer les métaux lourds. Un traitement approprié des eaux usées devrait permettre d’éviter tout impact intermilieux.
+permettre d’éliminer les métaux lourds. Un traitement approprié des eaux usées
+devrait permettre d’éviter tout impact intermilieux.
 26. Avec les techniques mentionnées ci-dessus, le taux d’élimination du mercure
 varie considérablement d’une installation à l’autre, comme le montre le tableau 3.
 Des recherches sont en cours pour mettre au point des techniques d’élimination du
@@ -1112,18 +1139,21 @@ chaque cas particulier
 Cd, Pb: > 90;
 Hg: 10–40
 
+Désulfuration des gaz
+de combustion (DGC)
+par voie humidea
+Filtres en tissu (FT)
+
+Cd, Pb : > 90;
+Hg: 10–90b
+
 Investissement
 spécifique:
 5–10 dollars E.U./m3
 de gaz résiduaire par
 heure
 (> 200 000 m3/h)
-..
-
-Désulfuration des gaz
-de combustion (DGC)
-par voie humidea
-Filtres en tissu (FT)
+…
 
 a
 
@@ -1131,8 +1161,6 @@ b
 
 22
 
-Cd, Pb : > 90;
-Hg: 10–90b
 Cd: > 95;
 Pb: > 99;
 Hg: 10–60
@@ -1184,21 +1212,23 @@ Filtres en tissu
 
 env. 50
 
-...
+…
 
 > 90
 > 99
 
-...
-...
+…
+…
 
 DPE + réacteur à chaux + fil- > 99
 tres en tissu
 Epurateurs_laveurs
 > 95
 
-...
+…
 
+Ateliers de
+boulettage
 Hauts fourneaux
 
 FT/DPE
@@ -1214,10 +1244,6 @@ humide
 
 > 99
 
-DPE: 0,24–1/Mg
-fonte
-...
-
 DPE par voie humide
 Dépoussiérage primaire:
 séparateur par voie
@@ -1227,9 +1253,6 @@ DPE par voie sèche/FT
 
 > 99
 > 99
-
-Ateliers de
-boulettage
 
 Convertisseur
 à oxygène
@@ -1243,20 +1266,22 @@ Courroies transporteuses fer- 80–99
 mées, confinement, humidification des matières premières
 et nettoyage des routes
 
-...
-
-...
+…
+DPE: 0,24–1/Mg
+fonte
+…
+…
 DPE par voie sèche:
 2,25/Mg acier
 FT: 0,26 /Mg
 acier
-...
+…
 
 23
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 28. L’utilisation de la meilleure technique disponible dans la sidérurgie primaire
 permet de ramener le total des émissions de poussières directement liées au procédé
@@ -1290,9 +1315,12 @@ Dans bien des cas, l’utilisation de filtres en tissu permet de ramener la tene
 émises sont alors normalement inférieures à 0,1 kg/Mg.
 32. Deux types de four sont utilisés pour la fusion de la ferraille: les fours Martin –
 qui vont être progressivement éliminés – et les fours à arc (FA).
-33. La concentration des métaux lourds considérés dans les poussières rejetées dépend de la composition des ferrailles et des types de métaux d’alliage entrant dans la
-fabrication de l’acier. D’après des mesures effectuées dans des fours à arc, les émissions de métaux lourds se présentent sous forme de vapeur à raison de 95 % pour le
-mercure et de 25 % pour le cadmium. Les mesures antiémissions les plus importantes sont présentées dans le tableau 5.
+33. La concentration des métaux lourds considérés dans les poussières rejetées
+dépend de la composition des ferrailles et des types de métaux d’alliage entrant dans
+la fabrication de l’acier. D’après des mesures effectuées dans des fours à arc, les
+émissions de métaux lourds se présentent sous forme de vapeur à raison de 95 %
+pour le mercure et de 25 % pour le cadmium. Les mesures antiémissions les plus
+importantes sont présentées dans le tableau 5.
 
 24
 
@@ -1324,7 +1352,7 @@ FT
 > 99
 > 99,5
 
-...
+…
 FT: 24 /Mg acier
 
 Fonderies (annexe II, catégorie 4)
@@ -1359,39 +1387,28 @@ FT
 > 99
 > 99,5
 
-...
+…
 FT: 24/Mg fonte
 
 Fours à induction FT + absorption par voie sè- > 99
 che + FT
 
-...
+…
 
 Cubilots à air
 froid
 
 > 98
 
-...
+…
 
-...
+…
 
-...
+…
 
 > 97
 
 8–12/Mg fonte
-
-> 99
-
-45/Mg fonte
-
-FT + dépoussiérage préalable > 99
-Désintégrateur/laveur
-> 97
-à Venturi
-
-23/Mg fonte
 
 Cubilots à air
 chaud
@@ -1404,11 +1421,22 @@ FT + dépoussiérage
 préalable
 FT + chimisorption
 
+> 99
+
+45/Mg fonte
+
+FT + dépoussiérage préalable > 99
+Désintégrateur/laveur
+> 97
+à Venturi
+
+23/Mg fonte
+
 25
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 35. L’industrie de la fonderie comprend une vaste gamme d’installations de production. Pour les petites installations existantes, les mesures indiquées ne correspondent pas toujours aux meilleures techniques disponibles si elles ne sont pas viables
 au plan économique.
@@ -1421,7 +1449,8 @@ matières premières utilisées et des procédés appliqués, pratiquement tous 
 de métaux lourds et de composés de métaux lourds peuvent être rejetés par ce secteur. Vu les métaux lourds considérés dans la présente annexe, la production de cuivre, de plomb et de zinc présente un intérêt tout particulier.
 37. Les minerais et les concentrés de mercure sont, dans un premier temps, traités
 par concassage et parfois par criblage. Les techniques d’enrichissement du minerai
-ne sont pas très répandues, même si le procédé de la flottation a été utilisé dans certaines installations traitant du minerai de faible teneur. Le minerai concassé est ensuite chauffé soit dans des cornues, s’il s’agit de petites opérations, soit dans des
+ne sont pas très répandues, même si le procédé de la flottation a été utilisé dans certaines installations traitant du minerai de faible teneur. Le minerai concassé est
+ensuite chauffé soit dans des cornues, s’il s’agit de petites opérations, soit dans des
 fours, dans le cas d’opérations importantes, et porté aux températures auxquelles
 s’opère la sublimation du sulfure de mercure. La vapeur de mercure qui en résulte
 est condensée dans un système de refroidissement et recueillie sous forme de mercure métallique. La suie qui se forme dans les condensateurs et les bassins de décantation devrait être enlevée, traitée avec de la chaux et remise dans la cornue ou le
@@ -1496,20 +1525,23 @@ l’utilisation de gueulards à double cloche et d’épurateurs-laveurs très p
 de systèmes efficaces d’évacuation et d’épuration des gaz provenant du laitier et des
 coulées de plomb, et à l’épuration poussée (<10 mg/m3) des effluents gazeux riches
 en monoxyde de carbone qui émanent des fours.
-45. Pour récupérer le zinc des résidus oxydés, ceux-ci sont traités dans un four «Imperial Smelting». Les résidus très pauvres et les poussières de cheminée (de la sidérurgie, par exemple) sont préalablement traités dans des fours rotatifs (fours Waelz)
-où est produit un oxyde à forte teneur en zinc. Les matériaux métalliques sont recyclés par fusion soit dans des fours à induction soit dans des fours à chaleur directe ou
-indirecte obtenue à partir de gaz naturel ou de combustibles liquides, ou encore dans
-des cornues verticales «New Jersey», dans lesquelles divers matériaux de récupération à base d’oxydes ou de métaux peuvent être recyclés. On peut également obtenir
-27
+45. Pour récupérer le zinc des résidus oxydés, ceux-ci sont traités dans un four
+«Imperial Smelting». Les résidus très pauvres et les poussières de cheminée (de la
+sidérurgie, par exemple) sont préalablement traités dans des fours rotatifs (fours
+Waelz) où est produit un oxyde à forte teneur en zinc. Les matériaux métalliques
+sont recyclés par fusion soit dans des fours à induction soit dans des fours à chaleur
+directe ou indirecte obtenue à partir de gaz naturel ou de combustibles liquides, ou
+encore dans des cornues verticales «New Jersey», dans lesquelles divers matériaux
+de récupération à base d’oxydes ou de métaux peuvent être recyclés. On peut égale27
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
-du zinc à partir des scories des fours à plomb par un procédé de réduction des scories.
-46. En règle générale, les procédés doivent comporter un dispositif efficace de récupération des poussières à la fois pour les gaz primaires et pour les émissions fugaces. Les mesures de réduction des émissions les plus importantes sont présentées
-dans les tableaux 7a) et 7b). L’utilisation de filtres en tissu a permis, dans certains
-cas, de ramener la concentration de poussières à moins de 5 mg/m3.
+ment obtenir du zinc à partir des scories des fours à plomb par un procédé de réduction des scories.
+46. En règle générale, les procédés doivent comporter un dispositif efficace de
+récupération des poussières à la fois pour les gaz primaires et pour les émissions
+fugaces. Les mesures de réduction des émissions les plus importantes sont présentées dans les tableaux 7a) et 7b). L’utilisation de filtres en tissu a permis, dans certains cas, de ramener la concentration de poussières à moins de 5 mg/m3.
 Sources des émissions, mesures antiémissions, taux de dépoussiérage et coûts
 pour le secteur de l’industrie primaire des métaux non ferreux
 Tableau 7a
@@ -1688,7 +1720,7 @@ moins d’énergie et offrent davantage de possibilités de réduction des émis
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 50. Pour récupérer la chaleur, on fait passer les gaz résiduels des fours rotatifs par le
 système de préchauffage et les sécheurs broyeurs (lorsqu’un tel matériel est installé)
@@ -1822,7 +1854,7 @@ DPE
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Industrie du chlore et de la soude caustique (annexe II, catégorie 9)
 59. Dans l’industrie du chlore et de la soude caustique, Cl2, les hydroxydes alcalins
@@ -1923,7 +1955,7 @@ plomb sont éliminées et les émissions de mercure peuvent être inférieures �
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 qui résultent de l’incinération. Des recherches sur les émissions de mercure provenant des décharges sont en cours dans plusieurs pays de la CEE.
 Sources des émissions, mesures antiémissions, taux d’efficacité et coûts pour
@@ -1967,15 +1999,16 @@ Filtrage sur lit de carbone
 
 Hg: > 99
 
-34
-
-10–20/Mg de déchets
-–
 15–30/Mg de déchets
 coûts d’exploitation:
 env. 2–3/Mg de déchets
 coûts d’exploitation:
 env. 50/Mg de déchets
+
+34
+
+10–20/Mg de déchets
+–
 
 Pollution atmosphérique transfrontière à longue distance relatif
 aux métaux lourds - Prot.
@@ -2004,7 +2037,7 @@ sources fixes particulières existantes conformément au délai d’amortissemen
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Annexe V
 
@@ -2049,7 +2082,8 @@ indicateurs de performance devrait avoir un caractère continu si le débit mass
 des particules émises est supérieur à 10 kg/h. En cas de surveillance des émissions,
 les concentrations de polluants atmosphériques dans les effluents canalisés doivent
 être mesurées de façon représentative. Si les matières particulaires sont surveillées
-de manière discontinue, les concentrations devraient être mesurées à intervalles réguliers, avec au moins trois relevés indépendants par vérification. Les méthodes de
+de manière discontinue, les concentrations devraient être mesurées à intervalles
+réguliers, avec au moins trois relevés indépendants par vérification. Les méthodes de
 36
 
 Pollution atmosphérique transfrontière à longue distance relatif
@@ -2058,9 +2092,11 @@ aux métaux lourds - Prot.
 0.814.326
 
 prélèvement et d’analyse d’échantillons de tous les polluants, ainsi que les méthodes
-de mesure de référence servant à étalonner les systèmes de mesure automatisés, devront être conformes aux normes fixées par le Comité européen de normalisation
+de mesure de référence servant à étalonner les systèmes de mesure automatisés,
+devront être conformes aux normes fixées par le Comité européen de normalisation
 (CEN) ou par l’Organisation internationale de normalisation (ISO). En attendant la
-mise au point des normes CEN ou ISO, il y aura lieu d’appliquer les normes nationales. Les normes nationales peuvent aussi être appliquées si elles donnent les mêmes résultats que les normes CEN ou ISO.
+mise au point des normes CEN ou ISO, il y aura lieu d’appliquer les normes nationales. Les normes nationales peuvent aussi être appliquées si elles donnent les
+mêmes résultats que les normes CEN ou ISO.
 5. En cas de surveillance continue, les valeurs limites sont respectées si aucune des
 valeurs de concentration moyenne des émissions calculées sur 24 heures ne dépasse
 la valeur limite ou si la valeur moyenne calculée sur 24 heures du paramètre surveillé ne dépasse pas la valeur corrélée de ce paramètre obtenue à l’occasion d’un
@@ -2098,7 +2134,7 @@ Fours à arc (annexe II, catégorie 3):
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Production de cuivre et de zinc, y compris dans les fours “Imperial Smelting“ (annexe II, catégories 5 et 6):
 13. Valeur limite pour les émissions de particules: 20 mg/m3.
@@ -2193,7 +2229,7 @@ manganèse.
 
 0.814.326
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Les limites ci-dessus peuvent être dépassées pour une application technologique
 nouvelle ou en cas d’utilisation d’une pile ou d’un accumulateur dans un produit
@@ -2227,13 +2263,15 @@ Le remplacement des produits contenant un ou plusieurs des métaux lourds
 b)
 
 La réduction au minimum de la concentration ou le remplacement, dans les
-produits, d’un ou de plusieurs des métaux lourds énumérés à l’annexe I, introduits intentionnellement;
+produits, d’un ou de plusieurs des métaux lourds énumérés à l’annexe I,
+introduits intentionnellement;
 
 c)
 
 La fourniture d’informations sur les produits, y compris leur étiquetage, pour
 faire en sorte que les utilisateurs soient informés de la présence dans ces
-produits d’un ou de plusieurs des métaux lourds énumérés à l’annexe I, introduits intentionnellement, et de la nécessité d’utiliser ces produits et de
+produits d’un ou de plusieurs des métaux lourds énumérés à l’annexe I,
+introduits intentionnellement, et de la nécessité d’utiliser ces produits et de
 manipuler les déchets avec précaution;
 
 d)
@@ -2263,13 +2301,14 @@ l’égard d’un ou de plusieurs des produits énumérés ci-après:
 
 42
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 a)
 
 Composants électriques contenant du mercure, c’est-à-dire les dispositifs
 comprenant un ou plusieurs interrupteurs/déclencheurs pour le transfert du
-courant électrique tels que les relais, thermostats, contacteurs de niveau, manocontacts et autres interrupteurs (les mesures prises comprennent l’interdiction de la plupart des composants électriques contenant du mercure; des
+courant électrique tels que les relais, thermostats, contacteurs de niveau,
+manocontacts et autres interrupteurs (les mesures prises comprennent l’interdiction de la plupart des composants électriques contenant du mercure; des
 programmes volontaires visant à remplacer certains interrupteurs contenant
 du mercure par des interrupteurs électroniques ou spéciaux; des programmes
 volontaires de recyclage pour les interrupteurs; et des programmes volontaires de recyclage pour les thermostats);
@@ -2311,16 +2350,18 @@ g)
 
 Piles et accumulateurs contenant du mercure autres que ceux visés à
 l’annexe VI (les mesures prises comprennent la diminution de la teneur en
-mercure grâce à des programmes tant volontaires que réglementaires, la perception de taxes et redevances environnementales et des programmes volontaires de recyclage).
-
-0.814.326
+mercure grâce à des programmes tant volontaires que réglementaires, la perception de taxes et redevances environnementales et des programmes
+volontaires de recyclage).
 
 Pollution atmosphérique transfrontière à longue distance relatif
 aux métaux lourds - Prot.
 
-Champ d’application le 28 juillet 2005
+0.814.326
+
+Champ d’application le 21 juillet 20106
 Etats parties
 
+Adhésion (A)
 Ratification
 
 Allemagne
@@ -2329,9 +2370,9 @@ Belgique
 Bulgarie
 Canada*
 Chypre
-Communauté européenne
-(CE/UE/CEE)
+Croatie
 Danemark
+Estonie*
 Etats-Unis
 Finlande*
 France
@@ -2343,7 +2384,7 @@ Luxembourg*
 Moldova
 Monaco*
 Norvège*
-Pays-Bas
+Pays-Bas* a
 République tchèque
 Roumanie*
 Royaume-Uni
@@ -2351,6 +2392,7 @@ Slovaquie*
 Slovénie
 Suède
 Suisse
+Union européenne (UE)
 
 30 septembre
 17 décembre
@@ -2358,30 +2400,9 @@ Suisse
 28 octobre
 18 décembre
 2 septembre
-
-2003
-2003
-2005
-2003
-1998
-2004
-
-29 décembre
-16 mars
 6 septembre
-26 janvier
-29 décembre
-1er décembre
-
-2003
-2004
-2005
-2004
-2003
-2004
-
-3 mai
 12 juillet
+24 mars
 10 janvier
 20 juin
 26 juillet
@@ -2401,9 +2422,25 @@ Suisse
 9 février
 19 janvier
 14 novembre
+3 mai
 
+*
+
+a
+
+6
+
+Entrée en vigueur
+
+2003
+2003
+2005
+2003
+1998
+2004
+2007
 2001
-2001
+2006 A
 2001
 2000
 2002
@@ -2423,9 +2460,17 @@ Suisse
 2004
 2000
 2000
+2001
 
 29 décembre
+16 mars
+6 septembre
+26 janvier
 29 décembre
+1er décembre
+5 décembre
+29 décembre
+22 juin
 29 décembre
 29 décembre
 29 décembre
@@ -2445,9 +2490,17 @@ Suisse
 9 mai
 29 décembre
 29 décembre
+29 décembre
 
 2003
+2004
+2005
+2004
 2003
+2004
+2007
+2003
+2006
 2003
 2003
 2003
@@ -2467,16 +2520,18 @@ Suisse
 2004
 2003
 2003
-
-*
-
-Entrée en vigueur
+2003
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
+
+RO 2004 1233 et 2005 4791.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 43
 
@@ -2484,4 +2539,4 @@ Section des traités internationaux, 3003 Berne.
 
 44
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
