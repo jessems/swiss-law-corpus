@@ -4,8 +4,8 @@ sr: "0.814.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/141"
 title: "Protokoll vom 24. Juni 1998 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend Schwermetalle"
 lang: "de"
-version: "2005-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20050728/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20050728-de-pdf-a.pdf"
+version: "2010-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20100721/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20100721-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. September 20002
 Schweizerische Ratifikationsurkunde hinterlegt am 14. November 2000
 In Kraft getreten für die Schweiz am 29. Dezember 2003
 
-(Stand am 25. Oktober 2005)
+(Stand am 21. Juli 2010)
 
 Die Vertragsparteien,
 entschlossen, das Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung3 durchzuführen;
@@ -36,13 +36,10 @@ im Bewusstsein, dass Schwermetalle natürliche Bestandteile der Erdrinde sind un
 dass viele Schwermetalle in bestimmten Formen und angemessenen Konzentrationen lebensnotwendig sind;
 unter Berücksichtigung vorhandener wissenschaftlicher und technischer Daten über
 die Emissionen, geochemischen Prozesse, den atmosphärischen Transport und die
-Auswirkungen von Schwermetallen auf die menschliche Gesundheit und die
-Umwelt sowie über Minderungsverfahren und –kosten;
+Auswirkungen von Schwermetallen auf die menschliche Gesundheit und die Umwelt sowie über Minderungsverfahren und –kosten;
 im Bewusstsein, dass es Techniken und Verfahren zur Reduzierung der durch die
 Schwermetallemissionen verursachten Luftverunreinigung gibt;
 im Bewusstsein, dass die wirtschaftlichen Bedingungen von Ländern im Zuständigkeitsbereich der Wirtschaftskommission der Vereinten Nationen für Europa (UNECE) unterschiedlich sind und sich die Wirtschaft in bestimmten Ländern im Übergang zur Marktwirtschaft befindet;
-entschlossen, Massnahmen zur Vorbeugung, Verhinderung oder Minimierung der
-Emissionen bestimmter Schwermetalle und ihrer entsprechenden Verbindungen
 
 AS 2004 1191; BBl 2000 3097
 1
@@ -59,6 +56,8 @@ SR 0.814.32
 
 Schutz des ökologischen Gleichgewichts
 
+entschlossen, Massnahmen zur Vorbeugung, Verhinderung oder Minimierung der
+Emissionen bestimmter Schwermetalle und ihrer entsprechenden Verbindungen
 unter Berücksichtigung des Vorsorgegrundsatzes gemäss Grundsatz 15 der Erklärung von Rio zu Umwelt und Entwicklung zu treffen;
 in Bekräftigung dessen, dass die Staaten nach der Charta der Vereinten Nationen4
 und den Grundsätzen des Völkerrechts das souveräne Recht haben, ihre eigenen
@@ -100,16 +99,16 @@ bedeutet «EMEP» das Programm über die Zusammenarbeit bei der Messung
 und Bewertung der weiträumigen Übertragung von Luft verunreinigenden
 Stoffen in Europa;
 
-3.
-
-bedeutet «Exekutivorgan» das gemäss Artikel 10 Absatz 1 des Übereinkommens gebildete Exekutivorgan für das Übereinkommen;
-
 SR 0.120
 SR 0.814.32
 
 Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
 
 0.814.326
+
+3.
+
+bedeutet «Exekutivorgan» das gemäss Artikel 10 Absatz 1 des Übereinkommens gebildete Exekutivorgan für das Übereinkommen;
 
 4.
 
@@ -144,12 +143,10 @@ bedeutet «ortsfeste Quelle» jedes feste Gebäude oder Bauwerk, jede feste
 Einrichtung, Anlage oder Ausrüstung, das bzw. die ein in Anhang I aufgeführtes Schwermetall direkt oder indirekt in die Atmosphäre freisetzt oder
 freisetzen kann;
 
-10. bedeutet «neue ortsfeste Quelle» jede ortsfeste Quelle, deren Bau oder
-wesentliche Modifikation nach Ablauf von zwei Jahren nach dem Inkrafttreten
+10. bedeutet «neue ortsfeste Quelle» jede ortsfeste Quelle, deren Bau oder wesentliche Modifikation nach Ablauf von zwei Jahren nach dem Inkrafttreten
 i) dieses Protokolls oder
 ii) einer Änderung von Anhang I oder II begonnen wurde, wobei die ortsfeste Quelle erst auf Grund dieser Änderung unter dieses Protokoll fällt.
-Es ist Angelegenheit der zuständigen nationalen Behörden, unter
-Berücksichtigung solcher Faktoren wie des Umweltnutzens einer Modifikation zu entscheiden, ob diese wesentlich ist;
+Es ist Angelegenheit der zuständigen nationalen Behörden, unter Berücksichtigung solcher Faktoren wie des Umweltnutzens einer Modifikation zu entscheiden, ob diese wesentlich ist;
 11. bedeutet «Kategorie grösserer ortsfester Quellen» jede Kategorie ortsfester
 Quellen, die in Anhang II aufgeführt ist und mindestens mit einem Prozent
 an den Gesamtemissionen eines in Anhang I aufgeführten Schwermetalls aus
@@ -162,7 +159,6 @@ Ziel
 Ziel dieses Protokolls ist die Begrenzung von anthropogenen Schwermetallemissionen, die weiträumig und über Ländergrenzen hinweg übertragen werden und
 bei denen die Wahrscheinlichkeit besteht, dass sie der Gesundheit des Menschen
 oder der Umwelt erheblichen Schaden zufügen, gemäss den folgenden Artikeln.
-
 6
 
 SR 0.814.322
@@ -188,8 +184,7 @@ Quellen, für die Anhang III beste verfügbare Techniken ausweist;
 
 b)
 
-die in Anhang V festgelegten Grenzwerte für jede neue ortsfeste Quelle
-innerhalb einer Kategorie grösserer ortsfester Quellen. Als Alternative kann
+die in Anhang V festgelegten Grenzwerte für jede neue ortsfeste Quelle innerhalb einer Kategorie grösserer ortsfester Quellen. Als Alternative kann
 eine Vertragspartei andere Strategien zur Emissionsminderung anwenden,
 die zu äquivalenten Gesamtemissionen führen;
 
@@ -202,16 +197,16 @@ Alternative kann eine Vertragspartei andere Strategien zur Emissionsminderung an
 d)
 
 die Grenzwerte, die in Anhang V für jede bestehende ortsfeste Quelle innerhalb einer Kategorie grösserer ortsfester Quellen festgelegt sind, sofern dies
-technisch und wirtschaftlich machbar ist. Als Alternative kann eine Vertragspartei andere Strategien zur Emissionsminderung anwenden, die zu äquivalenten Gesamtemissionsminderungen führen.
+technisch und wirtschaftlich machbar ist. Als Alternative kann eine Vertragspartei andere Strategien zur Emissionsminderung anwenden, die zu
+äquivalenten Gesamtemissionsminderungen führen.
 
 3. Jede Vertragspartei wendet gemäss den in Anhang VI festgelegten Bedingungen
 und Fristen Produktkontrollmassnahmen an.
 4. Jede Vertragspartei erwägt unter Berücksichtigung von Anhang VII die Anwendung zusätzlicher Produktmanagementmassnahmen.
-5. Jede Vertragspartei erstellt und unterhält Emissionsverzeichnisse für die in
-Anhang I aufgeführten Schwermetalle, wobei für die Vertragsparteien im geografischen Anwendungsbereich des EMEP als Minimum die vom Lenkungsorgan des
-EMEP festgelegten Methoden zur Anwendung kommen und für die Vertragsparteien
-ausserhalb des geografischen Anwendungsbereichs des EMEP als Richtschnur die
-im Arbeitsplan des Exekutivorgans entwickelten Methoden dienen.
+5. Jede Vertragspartei erstellt und unterhält Emissionsverzeichnisse für die in Anhang I aufgeführten Schwermetalle, wobei für die Vertragsparteien im geografischen
+Anwendungsbereich des EMEP als Minimum die vom Lenkungsorgan des EMEP
+festgelegten Methoden zur Anwendung kommen und für die Vertragsparteien ausserhalb des geografischen Anwendungsbereichs des EMEP als Richtschnur die im
+Arbeitsplan des Exekutivorgans entwickelten Methoden dienen.
 6. Eine Vertragspartei, die nach Anwendung von Absatz 2 und Absatz 3 den Anforderungen von Absatz 1 für ein in Anhang I aufgeführtes Schwermetall nicht entsprechen kann, wird für dieses Schwermetall von ihren Verpflichtungen in Absatz 1
 befreit.
 7. Eine Vertragspartei, deren Gesamtfläche 6 000 000 km2 überschreitet, wird von
@@ -244,8 +239,7 @@ den gewerblichen Austausch verfügbarer Technologie;
 
 b)
 
-direkte Kontakte und Zusammenarbeit der Industrie im wirtschaftlichen
-Bereich einschliesslich Joint Ventures;
+direkte Kontakte und Zusammenarbeit der Industrie im wirtschaftlichen Bereich einschliesslich Joint Ventures;
 
 c)
 
@@ -255,8 +249,7 @@ d)
 
 die Bereitstellung technischer Hilfe.
 
-2. Bei der Förderung der in Absatz 1 aufgeführten Tätigkeiten schaffen die Vertragsparteien günstige Bedingungen durch Erleichterung von Kontakten und
-Zusammenarbeit zwischen geeigneten Organisationen und Einzelpersonen im privatwirtschaftlichen und öffentlichen Sektor, die in der Lage sind, Technologien,
+2. Bei der Förderung der in Absatz 1 aufgeführten Tätigkeiten schaffen die Vertragsparteien günstige Bedingungen durch Erleichterung von Kontakten und Zusammenarbeit zwischen geeigneten Organisationen und Einzelpersonen im privatwirtschaftlichen und öffentlichen Sektor, die in der Lage sind, Technologien,
 Konstruktions- und Ingenieurleistungen, Ausrüstungen oder Finanzmittel bereitzustellen.
 Art. 5
 
@@ -309,6 +302,9 @@ Forschung, Entwicklung und Überwachung
 Die Vertragsparteien fördern mit Schwerpunkt auf die in Anhang I aufgeführten
 Schwermetalle Forschung, Entwicklung, Überwachung und Zusammenarbeit unter
 anderem in Bezug auf:
+
+6
+
 a)
 
 Emissionen, weiträumige Verfrachtung, Deposition und ihre Modellierung,
@@ -340,10 +336,10 @@ Bewertung alternativer Begrenzungsstrategien gestatten;
 
 g)
 
-ein von den Auswirkungen ausgehendes Konzept, das zweckdienliche
-Informationen einschliesslich der unter den Buchstaben a) bis f) gewonnenen Informationen über gemessene oder modellierte Umweltkonzentrationen, Übertragungspfade und Auswirkungen auf die menschliche Gesundheit
-und die Umwelt integriert, zum Zwecke der Formulierung künftiger Begrenzungsstrategien, die auch wirtschaftliche und technologische Faktoren
-berücksichtigen;
+ein von den Auswirkungen ausgehendes Konzept, das zweckdienliche Informationen einschliesslich der unter den Buchstaben a) bis f) gewonnenen
+Informationen über gemessene oder modellierte Umweltkonzentrationen,
+Übertragungspfade und Auswirkungen auf die menschliche Gesundheit und
+die Umwelt integriert, zum Zwecke der Formulierung künftiger Begrenzungsstrategien, die auch wirtschaftliche und technologische Faktoren berücksichtigen;
 
 h)
 
@@ -358,23 +354,19 @@ der Herstellung, Verarbeitung, des Vertriebs im Handel, der Verwendung
 und der Entsorgung des Produkts sowie über Verfahren zur Verringerung
 dieser Emissionen.
 
-Art. 7
-
-Berichterstattung
-
-1. In Übereinstimmung mit ihren Rechtsvorschriften über die Vertraulichkeit
-gewerblicher Informationen
-
-6
-
 Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
+
+Art. 7
 
 0.814.326
 
+Berichterstattung
+
+1. In Übereinstimmung mit ihren Rechtsvorschriften über die Vertraulichkeit gewerblicher Informationen
 a)
 
-übermittelt jede Vertragspartei dem Exekutivorgan über den Exekutivsekretär der Kommission in regelmässigen Abständen, die von den im Exekutivorgan zusammentretenden Vertragsparteien festgelegt werden, Informationen über Massnahmen, die sie zur Durchführung dieses Protokolls getroffen
-hat;
+übermittelt jede Vertragspartei dem Exekutivorgan über den Exekutivsekretär der Kommission in regelmässigen Abständen, die von den im Exekutivorgan zusammentretenden Vertragsparteien festgelegt werden, Informationen
+über Massnahmen, die sie zur Durchführung dieses Protokolls getroffen hat;
 
 b)
 
@@ -388,8 +380,7 @@ Schwermetalle und berichtet darüber unter Berücksichtigung der Leitlinien
 zu den Methoden und zur zeitlichen und räumlichen Auflösung des Lenkungsgremiums des EMEP und des Exekutivorgans.
 
 2. Form und Inhalt der gemäss Absatz 1 Buchstabe a vorzulegenden Informationen
-werden in einem Beschluss festgelegt, der von den Vertragsparteien auf einer
-Tagung des Exekutivorgans angenommen wird. Bei Ergänzungen bezüglich Format
+werden in einem Beschluss festgelegt, der von den Vertragsparteien auf einer Tagung des Exekutivorgans angenommen wird. Bei Ergänzungen bezüglich Format
 oder Inhalt der Informationen, die in die Berichte aufzunehmen sind, wird dieser
 Beschluss erforderlichenfalls überarbeitet.
 3. Rechtzeitig vor jeder Jahrestagung des Exekutivorgans legt das EMEP Informationen über den weiträumigen Transport und die Deposition von Schwermetallen vor.
@@ -407,7 +398,6 @@ Einhaltung des Protokolls
 Die Einhaltung der Verpflichtungen der Vertragsparteien im Rahmen dieses Protokolls wird regelmässig überprüft. Der durch den Beschluss 1997/2 des Exekutivorgans auf seiner fünfzehnten Tagung eingesetzte Durchführungsausschuss führt diese
 Überprüfungen durch und erstattet den im Exekutivorgan zusammentretenden Vertragsparteien gemäss dem Anhang zu diesem Beschluss, einschliesslich seiner
 Änderungen, Bericht.
-
 7
 
 0.814.326
@@ -670,9 +660,9 @@ Kategorien ortsfester Quellen
 I. Einleitung
 1. Nicht in diesem Anhang inbegriffen sind Anlagen oder Teile von Anlagen für die
 Erforschung, Entwicklung und Prüfung neuer Erzeugnisse und Verfahren.
-2. Die im Folgenden angegebenen Schwellenwerte beziehen sich im Allgemeinen
-auf Produktionskapazitäten oder -mengen. Führt ein Betreiber bei der gleichen
-Anlage oder am gleichen Standort verschiedene Tätigkeiten aus, die unter die gleiche Unterüberschrift fallen, so werden die Kapazitäten für diese Tätigkeiten addiert.
+Die im Folgenden angegebenen Schwellenwerte beziehen sich im Allgemeinen auf
+Produktionskapazitäten oder -mengen. Führt ein Betreiber bei der gleichen Anlage
+oder am gleichen Standort verschiedene Tätigkeiten aus, die unter die gleiche Unterüberschrift fallen, so werden die Kapazitäten für diese Tätigkeiten addiert.
 II. Verzeichnis der Kategorien
 Kategorie
 
@@ -773,7 +763,7 @@ Umwelt als Ganzes verhindert und, wo dies nicht praktikabel ist, generell reduzi
 werden:
 –
 
-Der Begriff “Techniken“ betrifft sowohl die eingesetzte Technologie als
+Der Begriff «Techniken» betrifft sowohl die eingesetzte Technologie als
 auch die Art und Weise, in der die Anlage geplant, gebaut, in Stand gehalten, betrieben und ausser Betrieb gesetzt wird;
 
 –
@@ -782,8 +772,7 @@ auch die Art und Weise, in der die Anlage geplant, gebaut, in Stand gehalten, be
 wurden, der ihre Realisierung in dem relevanten Sektor der Industrie unter
 wirtschaftlich und technisch tragfähigen Bedingungen bei Berücksichtigung
 der Kosten und Vorteile erlaubt, unabhängig davon, ob die Techniken innerhalb des Territoriums der fraglichen Vertragspartei angewendet werden oder
-von dort stammen, solange sie für den Betreiber auf vernünftigem Wege
-zugänglich sind;
+von dort stammen, solange sie für den Betreiber auf vernünftigem Wege zugänglich sind;
 
 –
 
@@ -810,25 +799,24 @@ gebildet und verwendet worden sind, sowie von Abfällen;
 
 –
 
-Vergleichbare Betriebsprozesse, -einrichtungen oder -methoden, die im
-industriellen Massstab erfolgreich erprobt worden sind;
+Vergleichbare Betriebsprozesse, -einrichtungen oder -methoden, die im industriellen Massstab erfolgreich erprobt worden sind;
 
 –
 
 Technologische Fortschritte und Veränderungen bei den wissenschaftlichen
 Kenntnissen und Erkenntnissen;
 
+Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
+
 –
 
 Art, Auswirkungen und Umfang der betreffenden Emissionen;
 
-Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
-
-0.814.326
-
 –
 
 Inbetriebnahmetermine für neue oder bestehende Anlagen;
+
+0.814.326
 
 –
 
@@ -870,7 +858,6 @@ Schwermetalls insbesondere im Falle von Quecksilber berücksichtigt.
 7. Die in mg/m3 ausgedrückten Emissionswerte beziehen sich auf Standardbedingungen (Volumen bei 273,15 K, 101,3 kPa, Trockengas) ohne Korrektur für den
 Sauerstoffgehalt – sofern nicht anders angegeben – und werden gemäss Entwurf des
 Europäischen Komitees für Normung (Comité européen de normalisation, CEN) und
-
 17
 
 0.814.326
@@ -949,11 +936,11 @@ Pb- und Hg-Emissionen sind Primärmassnahmen wie die Roh- und/oder Brennstoffsub
 wie die Begrenzung diffuser Emissionen und die Abgasreinigung. Sektorspezifische
 Techniken sind in Kapitel IV aufgeführt.
 12. Die Angaben zur Effizienz gründen sich auf Betriebserfahrungen und gelten als
-aussagekräftig hinsichtlich der Leistungsfähigkeit bestehender Anlagen. Die
-Gesamteffizienz zur Minderung der Emissionen aus Punktquellen und diffusen
-Quellen ist in starkem Masse von der Effizienz der Gasreinigungs- und Staubabscheidungssysteme (z. B. Absaughauben) abhängig. Es sind Auffang-/Abscheidegrade von über 99 % nachgewiesen worden. In bestimmten Fällen hat es sich
-gezeigt, dass die Gesamtemissionen durch Massnahmen zur Emissionsbegrenzung
-um 90 % und mehr verringert werden können.
+aussagekräftig hinsichtlich der Leistungsfähigkeit bestehender Anlagen. Die Gesamteffizienz zur Minderung der Emissionen aus Punktquellen und diffusen Quellen
+ist in starkem Masse von der Effizienz der Gasreinigungs- und Staubabscheidungssysteme (z. B. Absaughauben) abhängig. Es sind Auffang-/Abscheidegrade von über
+99 % nachgewiesen worden. In bestimmten Fällen hat es sich gezeigt, dass die
+Gesamtemissionen durch Massnahmen zur Emissionsbegrenzung um 90 % und
+mehr verringert werden können.
 13. Bei partikelgebundenen Emissionen von Cd, Pb und Hg können die Metalle
 mittels Entstaubungsanlagen aufgefangen werden. Typische Staubkonzentrationen
 nach der Abgasreinigung mit ausgewählten Verfahren sind in Tabelle 1 aufgeführt.
@@ -1023,8 +1010,7 @@ unabhängig voneinander; die Wahl eines speziellen Prozesses könnte die Anwendu
 von Parametern wie der Schadstoffkonzentration und/oder der -speziation im Rohgas, dem Gasvolumenstrom, der Gastemperatur usw. Daher können sich die Anwendungsgebiete überschneiden; in einem solchen Fall ist die am besten geeignete
 Technik nach fallspezifischen Gegebenheiten auszuwählen.
 17. Nachstehend werden geeignete Massnahmen zur Verringerung von Abgasemissionen in verschiedenen Sektoren beschrieben. Dabei sind diffuse Emissionen zu
-berücksichtigen. Die Staubemissionsbegrenzung im Zusammenhang mit dem
-Umschlag, dem innerbetrieblichen Transport und der Lagerung von Rohstoffen oder
+berücksichtigen. Die Staubemissionsbegrenzung im Zusammenhang mit dem Umschlag, dem innerbetrieblichen Transport und der Lagerung von Rohstoffen oder
 Nebenprodukten ist für die weiträumige Verbreitung zwar nicht von Belang, kann
 aber für die örtliche Umwelt eine Rolle spielen. Die Emissionen lassen sich verringern, indem diese Tätigkeiten in vollkommen eingehauste Gebäude verlagert werden, die mit Lüftungs- und Entstaubungseinrichtungen, Sprühanlagen oder anderen
 geeigneten Mitteln zur Emissionsbegrenzung ausgestattet sein können. Bei Lagerung
@@ -1040,7 +1026,7 @@ Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
 
 18. Die in den Tabellen aufgeführten Zahlen zu Investitionen und Kosten wurden
 von verschiedenen Quellen zusammengestellt und sind äusserst fallspezifisch. Sie
-sind in USD von 1990 (1 USD [1990] = 0,8 ECU [1990]) angegeben und werden
+sind in USD von 1990 (1 USD 1990 = 0,8 ECU 1990) angegeben und werden
 von Faktoren beeinflusst wie Anlagenkapazität, Abscheideeffizienz und Rohgaskonzentration, Technologieart und der Frage, ob eine Neuanlage oder eine Nachrüstung
 gewählt wird.
 IV. Sektoren
@@ -1063,18 +1049,18 @@ Rostfeuerung 20–40 %, Wirbelschichtfeuerung 15 %, Kesselfeuerung mit trockenem
 Schlackeabzug (Kohlenstaubfeuerung) 70–100 % Gesamtascheanfall. Es wurde
 festgestellt, dass der Schwermetallgehalt im Flugascheanteil mit geringer Partikelgrösse höher ist.
 23. Durch Aufbereitung, z. B. «Wäsche» oder «biologische Behandlung», von
-Kohle verringert sich der Schwermetallgehalt, der auf die anorganischen Bestandteile der Kohle zurückzuführen ist. Der Umfang, in dem die Schwermetalle bei dieser
-Technologie entfernt werden, variiert jedoch sehr stark.
+Kohle verringert sich der Schwermetallgehalt, der auf die anorganischen Bestandteile der Kohle zurückzuführen ist. Der Umfang, in dem die Schwermetalle bei
+dieser Technologie entfernt werden, variiert jedoch sehr stark.
 24. Mit elektrostatischen Abscheidern (ESA) oder Gewebefiltern (GF) kann ein
 Staubabscheidegrad von insgesamt mehr als 99,5 % erzielt werden, in vielen Fällen
 mit Staubkonzentrationen im Reingas von etwa 20 mg/m3. Mit Ausnahme von
-Quecksilber lassen sich Schwermetallemissionen um mindestens 90–99 % verringern, wobei der niedrigere Wert für die leichter flüchtigen Elemente zutrifft. Eine
-21
+Quecksilber lassen sich Schwermetallemissionen um mindestens 90–99 % verrin21
 
 0.814.326
 
 Schutz des ökologischen Gleichgewichts
 
+gern, wobei der niedrigere Wert für die leichter flüchtigen Elemente zutrifft. Eine
 niedrige Filtertemperatur trägt dazu bei, den Gehalt des Abgases an gasförmigem
 Quecksilber zu reduzieren.
 25. Durch den Einsatz von Techniken zur Verringerung der Emissionen von Stickstoffoxiden, Schwefeldioxid und Partikeln aus dem Abgas können auch Schwermetalle beseitigt werden. Mittels geeigneter Abwasserbehandlung sollten eventuelle
@@ -1120,8 +1106,7 @@ tionen
 5–10 USD/m3 Abgas je
 Stunde
 (> 200,000 m3/h)
-a
-Abgas-Nassentschwefelung Cd, Pb: > 90; –
+Abgas-Nassentschwefelunga Cd, Pb: > 90; –
 Hg: 10–90b
 Gewebefilter (GF)
 Cd: > 95;
@@ -1197,16 +1182,11 @@ GF / ESA
 ESA: 0,24 –1/Mg
 Roheisen
 
-Gichtgasreinigung Nasswäscher
-elektrostatische Nassabscheider
-
 > 99
 > 99
 
 –
 –
-
-Sauerstoffblaskonverter
 
 Primärentstaubung:
 Nassabscheider/ESA/GF
@@ -1225,6 +1205,10 @@ GF: 0,26/Mg
 Stahl
 
 Hochöfen
+
+Gichtgasreinigung Nasswäscher
+elektrostatische Nassabscheider
+Sauerstoffblaskonverter
 
 Diffuse
 Emissionen
@@ -1375,14 +1359,14 @@ GF + Chemisorption
 8–12/Mg Eisen
 45/Mg Eisen
 
+Heisswindkupolofen GF + Vorentstaubung
+Desintegrator/VenturiWäscher
+
 > 99
 > 97
 
 23/Mg Eisen
 –
-
-Heisswindkupolofen GF + Vorentstaubung
-Desintegrator/VenturiWäscher
 
 25
 
@@ -1584,8 +1568,8 @@ Staubabscheidegrad (%)
 
 Bleigewinnung
 
-Kurztrommelofen: Absaug99,9
-hauben für Abstichöffnungen
+99,9
+Kurztrommelofen: Absaughauben für Abstichöffnungen
 + GF; Rohrkondensator,
 Sauerstoff-Brennstoff-Brenner
 
@@ -1620,13 +1604,14 @@ Vorwärmsystem und die Mahltrockner (sofern vorhanden) geführt, bevor sie entst
 51. Mit den Abgasen werden weniger als 0,5% des in den Ofen gelangenden Bleis
 und Cadmiums freigesetzt. Der hohe Alkaligehalt und die Waschwirkung im Ofen
 begünstigen die Einbindung von Metallen im Klinker- bzw. Ofenstaub.
-52. Die Schwermetallemissionen in die Luft können beispielsweise dadurch verringert werden, dass ein Teil des abgeschiedenen Staubes nicht zum Rohmaterial
+
 29
 
 0.814.326
 
 Schutz des ökologischen Gleichgewichts
 
+52. Die Schwermetallemissionen in die Luft können beispielsweise dadurch verringert werden, dass ein Teil des abgeschiedenen Staubes nicht zum Rohmaterial
 zurückgeführt, sondern deponiert wird. Dabei müssen jedoch im Einzelfall einer
 solchen Massnahme die Folgen einer Abgabe von Schwermetallen über die Deponie
 in die Umwelt berücksichtigt werden. Eine weitere Möglichkeit ist eine Umleitung
@@ -1688,14 +1673,13 @@ gewöhnlich bei etwa 20–60 %.
 55. Staubemissionen stammen vor allem von der Gemengemischung, den Öfen,
 diffusen Undichtigkeiten an den Ofenöffnungen sowie dem Endbearbeiten und
 Blasen der Glaserzeugnisse. Sie sind hauptsächlich von der Art des verwendeten
-Brennstoffs, dem Ofentyp und der Art des hergestellten Glases abhängig. Mit Sauerstoff-Brennstoff-Brennern können Abgasvolumen und Flugstaub um 60 % reduziert
-
 30
 
 0.814.326
 
 Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
 
+Brennstoffs, dem Ofentyp und der Art des hergestellten Glases abhängig. Mit Sauerstoff-Brennstoff-Brennern können Abgasvolumen und Flugstaub um 60 % reduziert
 werden. Bei elektrischer Beheizung sind die Bleiemissionen deutlich niedriger als
 bei Öl- oder Gasfeuerung.
 56. Das Gemenge wird in Dauerwannen, Tageswannen oder Hafenöfen geschmolzen. Während des Schmelzvorgangs im periodischen Ofenbetrieb variieren die
@@ -1741,8 +1725,6 @@ Alkalilauge (die Gesamtenergiebilanz zeigt einen kleinen Vorteil der Membranzell
 Zellenbetrieb aus. Für Neuanlagen gilt sie daher als die bevorzugte Variante. Im
 Beschluss 90/3 der Kommission zur Verhütung der Meeresverschmutzung vom
 Lande aus (PARCOM) vom 14. Juni 1990 wird empfohlen, die bestehenden, mit
-Amalgamzellen arbeitenden Chloralkalianlagen so bald wie möglich abzulösen und
-bis 2010 vollständig abzuschaffen.
 
 31
 
@@ -1750,6 +1732,8 @@ bis 2010 vollständig abzuschaffen.
 
 Schutz des ökologischen Gleichgewichts
 
+Amalgamzellen arbeitenden Chloralkalianlagen so bald wie möglich abzulösen und
+bis 2010 vollständig abzuschaffen.
 60. Die konkreten Investitionen zum Austausch der Amalgamzellen durch den
 Membranprozess werden mit 700 bis 1000 USD/Mg Cl2 Leistung beziffert. Obwohl
 sich unter anderem durch höhere Gebühren der Versorgungsunternehmen wie auch
@@ -1763,8 +1747,7 @@ Produkte – insbesondere Wasserstoff – und Abwasser. Bezüglich der Emissione
 die Luft ist besonders das diffus aus den Zellen in den Zellenraum emittierte Hg zu
 berücksichtigen. Vorbeugende Massnahmen und Kontrollen besitzen einen hohen
 Stellenwert und sollten entsprechend der Bedeutung der jeweiligen Quelle bei einer
-bestimmten Anlage Priorität geniessen. In jedem Falle sind spezielle Begrenzungsmassnahmen bei der Rückgewinnung von Quecksilber aus den in den Verfahren
-anfallenden Schlämmen erforderlich.
+bestimmten Anlage Priorität geniessen. In jedem Falle sind spezielle Begrenzungsmassnahmen bei der Rückgewinnung von Quecksilber aus den in den Verfahren anfallenden Schlämmen erforderlich.
 62. Zur Verringerung der Emissionen aus bestehenden Anlagen für das Amalgamverfahren können folgende Massnahmen ergriffen werden:
 –
 
@@ -1784,8 +1767,7 @@ Reinigung der Zellenräume und Massnahmen, die seine Reinhaltung erleichtern; so
 Reinigung gefasster Gasströme (bestimmte belastete Luftströme und Wasserstoffgas).
 
 63. Durch diese Massnahmen können die Quecksilberemissionen auf Werte weit
-unter 2,0 g/Mg Cl2-Produktionskapazität (ausgedrückt als Jahresdurchschnitt)
-gesenkt werden. Es gibt Beispiele für Anlagen, die Emissionen weit unter
+unter 2,0 g/Mg Cl2-Produktionskapazität (ausgedrückt als Jahresdurchschnitt) gesenkt werden. Es gibt Beispiele für Anlagen, die Emissionen weit unter
 1,0 g/Mg Cl2-Produktionskapazität erreichen. Im Ergebnis des PARCOM-Beschlusses 90/3 wurde die Forderung erhoben, dass nach dem Amalgamverfahren arbeitende bestehende Chloralkalianlagen bei Emissionen, die unter das Übereinkommen zur
 Verhütung der Meeresverschmutzung vom Lande aus fallen, bis zum 31. Dezember
 1996 einen Stand von 2g Hg/Mg Cl2 erreichen müssen. Da Emissionen zu einem
@@ -1794,8 +1776,7 @@ Verbrennung von Siedlungsabfällen, Abfällen aus dem medizinischen Bereich und
 gefährlichen Abfällen (Anhang II, Kategorien 10 und 11)
 64. Bei der Verbrennung von Siedlungsabfällen sowie von medizinischen und
 gefährlichen Abfällen entstehen Emissionen von Cadmium, Blei und Quecksilber.
-Quecksilber, ein beträchtlicher Teil des Cadmiums und kleinere Anteile Blei verdampfen bei diesem Prozess. Zur Senkung der Emissionen sollten sowohl vor als
-auch nach der Verbrennung besondere Massnahmen ergriffen werden.
+Quecksilber, ein beträchtlicher Teil des Cadmiums und kleinere Anteile Blei ver-
 
 32
 
@@ -1803,6 +1784,8 @@ Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
 
 0.814.326
 
+dampfen bei diesem Prozess. Zur Senkung der Emissionen sollten sowohl vor als
+auch nach der Verbrennung besondere Massnahmen ergriffen werden.
 65. Als beste verfügbare Technologie zur Entstaubung gelten Gewebefilter kombiniert mit Trocken- oder Nassverfahren zur Verminderung flüchtiger Stoffe. Mit
 Nassabscheidern kombinierte elektrostatische Abscheider können ebenfalls für das
 Erreichen niedriger Staubemissionen ausgelegt werden, doch bieten sie vor allem im
@@ -1811,8 +1794,7 @@ Adsorption flüchtiger Schadstoffe.
 66. Bei der Anwendung von BAT zur Abgasreinigung wird die Staubkonzentration
 im Reingas auf einen Bereich von 10 bis 20 mg/m3 vermindert. In der Praxis werden
 noch niedrigere Konzentrationen erreicht, und in einigen Fällen sind Werte von
-unter 1 mg/m3 genannt worden. Die Quecksilberkonzentration kann auf einen
-Bereich von 0,05 bis 0,10 mg/m3 (bezogen auf 11 % O2) reduziert werden.
+unter 1 mg/m3 genannt worden. Die Quecksilberkonzentration kann auf einen Bereich von 0,05 bis 0,10 mg/m3 (bezogen auf 11 % O2) reduziert werden.
 67. Die wichtigsten Sekundärmassnahmen zur Emissionsminderung sind in Tabelle 10 aufgeführt. Es ist schwierig, allgemein gültige Daten bereitzustellen, da die
 relativen Kosten in USD/Tonne von einer besonders breiten Palette standortspezifischer Variablen, wie beispielsweise der Abfallzusammensetzung, abhängig sind.
 68. Schwermetalle sind in allen Teilen des Siedlungsabfallstroms (z. B. Produkte,
@@ -1886,8 +1868,7 @@ dieses Protokolls;
 
 b)
 
-bestehende ortsfeste Quellen: acht Jahre nach dem Zeitpunkt des Inkrafttretens dieses Protokolls. Im Bedarfsfall kann diese Frist für bestimmte ortsfeste Quellen entsprechend der im innerstaatlichen Recht vorgesehenen
-Abschreibungsfristen verlängert werden.
+bestehende ortsfeste Quellen: acht Jahre nach dem Zeitpunkt des Inkrafttretens dieses Protokolls. Im Bedarfsfall kann diese Frist für bestimmte ortsfeste Quellen entsprechend der im innerstaatlichen Recht vorgesehenen Abschreibungsfristen verlängert werden.
 
 35
 
@@ -1930,13 +1911,13 @@ Die Überwachung von Emissionen bzw. Betriebsindikatoren sollte kontinuierlich
 erfolgen, wenn der ausgestossene Massenfluss der Partikel grösser als 10 kg/h ist.
 Werden die Emissionen zur Überwachung herangezogen, müssen die Luftschadstoffkonzentrationen in Abgas führenden Kanälen auf repräsentative Weise gemessen werden. Bei diskontinuierlicher Überwachung der Partikelemissionen sollten die
 Konzentrationen in regelmässigen Abständen gemessen werden, mit mindestens drei
-unabhängigen Messungen je Überprüfung. Die Probenahme und Analyse aller
 36
 
 Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
 
 0.814.326
 
+unabhängigen Messungen je Überprüfung. Die Probenahme und Analyse aller
 Schadstoffe sowie Referenzmessungen zur Kalibrierung automatischer Messsysteme
 werden nach den vom Europäischen Komitee für Normung (Comité européen de
 normalisation, CEN) bzw. der Internationalen Organisation für Normung (ISO)
@@ -1945,12 +1926,10 @@ ISO-Normen vorliegen. Sie können auch zu Grunde gelegt werden, wenn sie Ergebni
 5. Bei kontinuierlicher Überwachung ist von einer Einhaltung der Grenzwerte
 auszugehen, wenn keine der auf der Grundlage des 24-Stunden-Mittels errechneten
 Emissionskonzentrationen den Grenzwert überschreitet oder wenn das 24-StundenMittel des überwachten Parameters nicht über dem korrelierten Wert des Parameters
-liegt, der bei ordnungsgemässem Betrieb und ordnungsgemässer Wartung der
-Abgasreinigungsanlage während einer Überprüfung aufgestellt wurde. Bei der
-diskontinuierlichen Emissionsüberwachung gelten die Bestimmungen als erfüllt,
-wenn der gemittelte Messwert je Überprüfung nicht den Grenzwert überschreitet.
-Eine Übereinstimmung mit jedem der Grenzwerte, ausgedrückt als Gesamtemissionen je Produktionseinheit oder jährliche Gesamtemissionen, liegt vor, wenn der
-ermittelte Wert – wie oben beschrieben – nicht überschritten wird.
+liegt, der bei ordnungsgemässem Betrieb und ordnungsgemässer Wartung der Abgasreinigungsanlage während einer Überprüfung aufgestellt wurde. Bei der diskontinuierlichen Emissionsüberwachung gelten die Bestimmungen als erfüllt, wenn der
+gemittelte Messwert je Überprüfung nicht den Grenzwert überschreitet. Eine Übereinstimmung mit jedem der Grenzwerte, ausgedrückt als Gesamtemissionen je
+Produktionseinheit oder jährliche Gesamtemissionen, liegt vor, wenn der ermittelte
+Wert – wie oben beschrieben – nicht überschritten wird.
 II. Spezifische Grenzwerte für ausgewählte grössere ortsfeste Quellen
 Verbrennung fossiler Brennstoffe (Anhang II, Kategorie 1):
 6. Grenzwerte beziehen sich auf 6% O2 in Abgas bei festen Brennstoffen und
@@ -1977,7 +1956,6 @@ Elektrolichtbogenöfen (Anhang II, Kategorie 3):
 Gewinnung von Kupfer und Zink, einschliesslich Imperial-Smelting-Öfen
 (Anhang II, Gruppen 5 und 6):
 13. Grenzwert für Partikelemissionen: 20 mg/m3.
-
 37
 
 0.814.326
@@ -2028,8 +2006,7 @@ b)
 c)
 
 Grenzwerte für quecksilberhaltige Emissionen, die bei der Verbrennung von
-medizinischen Abfällen entstehen, werden von den im Exekutivorgan
-zusammentretenden Vertragsparteien spätestens zwei Jahre nach dem Datum
+medizinischen Abfällen entstehen, werden von den im Exekutivorgan zusammentretenden Vertragsparteien spätestens zwei Jahre nach dem Datum
 des Inkrafttretens dieses Protokolls neu bewertet.
 
 Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
@@ -2038,12 +2015,9 @@ Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
 Anhang VI
 
 Produktkontrollmassnahmen
-1. Sofern in diesem Anhang nichts anderes festgelegt ist und spätestens bis zum
-Ablauf von sechs Monaten nach dem Zeitpunkt des Inkrafttretens dieses Protokolls
-darf der Bleigehalt von Ottokraftstoff, der für Strassenfahrzeuge verkauft wird,
-0,013 g/l nicht überschreiten. Vertragsparteien, die unverbleiten Ottokraftstoff mit
-einem Bleigehalt unter 0,013 g/l verkaufen, bemühen sich, diesen Wert zu halten
-oder zu senken.
+1. Sofern in diesem Anhang nichts anderes festgelegt ist und spätestens bis zum Ablauf von sechs Monaten nach dem Zeitpunkt des Inkrafttretens dieses Protokolls darf
+der Bleigehalt von Ottokraftstoff, der für Strassenfahrzeuge verkauft wird, 0,013 g/l
+nicht überschreiten. Vertragsparteien, die unverbleiten Ottokraftstoff mit einem Bleigehalt unter 0,013 g/l verkaufen, bemühen sich, diesen Wert zu halten oder zu senken.
 2. Jede Vertragspartei ist bestrebt zu gewährleisten, dass sich aus der Umstellung
 auf Kraftstoffe mit einem Bleigehalt gemäss Absatz 1 eine Verringerung der gefährlichen Auswirkungen auf die menschliche Gesundheit und die Umwelt insgesamt
 ergibt.
@@ -2054,8 +2028,8 @@ Grund seiner klimatischen Situation insgesamt keine Vorteile für Umwelt und
 Gesundheit mit sich bringen würde, so kann er den in dem genannten Absatz angegebenen Zeitraum auf maximal 10 Jahre verlängern und darf währenddessen Ottokraftstoff mit einem Bleigehalt von höchstens 0,15 g/l verkaufen. In einem solchen
 Fall gibt der Staat in einer zusammen mit seiner Ratifikations-, Annahme-, Genehmigungs- und Beitrittsurkunde zu hinterlegenden Erklärung an, dass er beabsichtigt,
 den Zeitraum zu verlängern, und legt dem Exekutivorgan schriftlich eine entsprechende Begründung vor.
-4. Eine Vertragspartei ist berechtigt, kleine Mengen, d. h. bis zu 0,5 % ihres
-Gesamtabsatzes an Ottokraftstoff, von verbleitem Ottokraftstoff mit einem Bleigehalt von höchstens 0,15 g/l für alte Strassenfahrzeuge zu verkaufen.
+4. Eine Vertragspartei ist berechtigt, kleine Mengen, d. h. bis zu 0,5 % ihres Gesamtabsatzes an Ottokraftstoff, von verbleitem Ottokraftstoff mit einem Bleigehalt
+von höchstens 0,15 g/l für alte Strassenfahrzeuge zu verkaufen.
 5. Jede Vertragspartei erreicht bis spätestens fünf Jahre bzw. zehn Jahre im Falle
 von Ländern im Übergang zur Marktwirtschaft, die in einer mit ihrer Ratifikations-,
 Annahme-, Genehmigungs- und Beitrittsurkunde zu hinterlegenden Erklärung ihre
@@ -2070,23 +2044,17 @@ b)
 
 0,025 Masseprozent Quecksilber in allen anderen Alkali-Mangan-Batterien.
 
+Diese Grenzwerte dürfen bei der Anwendung einer neuen Batterietechnologie oder
+bei Verwendung einer Batterie in einem neuen Produkt überschritten werden, wenn
+mittels angemessener Sicherheitsvorkehrungen gewährleistet ist, dass die entstehende Batterie oder das Produkt, aus dem eine Batterie nicht ohne weiteres entnommen
+werden kann, auf umweltgerechte Weise entsorgt wird. Ebenfalls von dieser Verpflichtung ausgenommen sind Alkali-Mangan-Knopfzellen und aus Knopfzellen
+zusammengesetzte Batterien.
 39
 
 0.814.326
 
 Schutz des ökologischen Gleichgewichts
 
-Diese Grenzwerte dürfen bei der Anwendung einer neuen Batterietechnologie oder
-bei Verwendung einer Batterie in einem neuen Produkt überschritten werden, wenn
-mittels angemessener Sicherheitsvorkehrungen gewährleistet ist, dass die entstehende Batterie oder das Produkt, aus dem eine Batterie nicht ohne weiteres entnommen
-werden kann, auf umweltgerechte Weise entsorgt wird. Ebenfalls von dieser Verpflichtung ausgenommen sind Alkali-Mangan-Knopfzellen und aus Knopfzellen
-zusammengesetzte Batterien.
-
-40
-
-Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
-
-0.814.326
 Anhang VII
 
 Produktmanagementmassnahmen
@@ -2136,23 +2104,18 @@ Quelle darstellen, so dass eine Aufnahme in Anhang VI gerechtfertigt wäre. Jede
 Vertragspartei ist aufgerufen, die verfügbaren Informationen zu prüfen, und, wo sie
 überzeugt ist, dass Vorsichtsmassnahmen geboten sind, Produktmanagementmassnahmen wie die in Absatz 2 angegebenen für eines oder mehrere der im Folgenden
 genannten Produkte zu ergreifen:
-a)
 
-quecksilberhaltige elektrische Bauteile, d. h. Bauelemente, die einen oder
-mehrere Kontakte/Sensoren zur Übertragung von elektrischem Strom
+40
 
-41
+Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
 
 0.814.326
 
-Schutz des ökologischen Gleichgewichts
+a)
 
-aufweisen, z. B. Relais, Thermostaten, Niveauwächter, Druckschalter und
-andere Schalter (Massnahmen sind unter anderem ein Verbot der meisten
-quecksilberhaltigen elektrischen Bauteile, freiwillige Programme zur Ablösung einiger Quecksilberschalter durch elektronische oder Spezialschalter,
-freiwillige Verwertungsprogramme für Schalter sowie freiwillige Verwertungsprogramme für Thermostaten);
-
-42
+quecksilberhaltige elektrische Bauteile, d. h. Bauelemente, die einen oder
+mehrere Kontakte/Sensoren zur Übertragung von elektrischem Strom aufweisen, z. B. Relais, Thermostaten, Niveauwächter, Druckschalter und andere Schalter (Massnahmen sind unter anderem ein Verbot der meisten quecksilberhaltigen elektrischen Bauteile, freiwillige Programme zur Ablösung
+einiger Quecksilberschalter durch elektronische oder Spezialschalter, freiwillige Verwertungsprogramme für Schalter sowie freiwillige Verwertungsprogramme für Thermostaten);
 
 b)
 
@@ -2167,8 +2130,7 @@ Verringerungen des Quecksilbergehalts je Lampe durch freiwillige und ordnungspol
 d)
 
 quecksilberhaltiges Dentalamalgam (Massnahmen sind unter anderem freiwillige Aktionen und ein Verbot der Verwendung von Dentalamalgam mit
-Ausnahmeregelungen sowie freiwillige Programme zur Förderung des Auffangens von Dentalamalgam in Zahnarztpraxen vor der Einleitung in
-Abwasserbehandlungsanlagen);
+Ausnahmeregelungen sowie freiwillige Programme zur Förderung des Auffangens von Dentalamalgam in Zahnarztpraxen vor der Einleitung in Abwasserbehandlungsanlagen);
 
 e)
 
@@ -2188,31 +2150,37 @@ quecksilberhaltige ausser den in Anhang VI aufgeführten Batterien (Massnahmen s
 freiwillige und ordnungspolitische Programme sowie Umweltabgaben und
 freiwillige Recyclingprogramme).
 
-Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
+41
 
 0.814.326
 
-Geltungsbereich am 28. Juli 2005
+Schutz des ökologischen Gleichgewichts
+
+Geltungsbereich am 21. Juli 20107
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
+
+Inkrafttreten
 
 Belgien
 Bulgarien
 Dänemark
 Deutschland
-Europäische Gemeinschaft
-(EG/EU/EWG)
+Estland*
+Europäische Union
 Finnland*
 Frankreich
 Kanada*
+Kroatien
 Lettland
 Liechtenstein*
 Litauen
 Luxemburg*
 Moldau
 Monaco*
-Niederlande
+Niederlande* a
 Norwegen*
 Österreich*
 Rumänien*
@@ -2227,134 +2195,104 @@ Vereinigtes Königreich
 Zypern
 
 8. Juni
+2005
 28. Oktober
+2003
 12. Juli
-30. September
-
-2005
-2003
 2001
-2003
-
-6. September
-26. Januar
-29. Dezember
-29. Dezember
-
-2005
-2004
-2003
-2003
-
+30. September 2003
+24. März
+2006 B
 3. Mai
+2001
 20. Juni
+2000
 26. Juli
-18. Dezember
+2002
+18. Dezember 1998
+6. September 2007
 9. Juni
-23. Dezember
+2005
+23. Dezember 2003
 28. Oktober
+2004
 1. Mai
+2000
 1. Oktober
-13. November
+2002
+13. November 2003 B
 23. Juni
-16. Dezember
-17. Dezember
-5. September
+2000
+16. Dezember 1999
+17. Dezember 2003
+5. September 2003
 19. Januar
-14. November
-30. Dezember
+2000
+14. November 2000
+30. Dezember 2002
 9. Februar
+2004
 6. August
+2002
 19. April
+2005
 10. Januar
+2001
 6. Juli
-2. September
+2005
+2. September 2004
 
-2001
-2000
-2002
-1998
-2005
-2003
-2004
-2000
-2002
-2003 B
-2000
-1999
-2003
-2003
-2000
-2000
-2002
-2004
-2002
-2005
-2001
-2005
-2004
-
-29. Dezember
-29. Dezember
-29. Dezember
-29. Dezember
-7. September
-22. März
+6. September 2005
 26. Januar
-29. Dezember
-29. Dezember
+2004
+29. Dezember 2003
+29. Dezember 2003
+22. Juni
+2006
+29. Dezember 2003
+29. Dezember 2003
+29. Dezember 2003
+29. Dezember 2003
+5. Dezember 2007
+7. September 2005
+22. März
+2004
+26. Januar
+2005
+29. Dezember 2003
+29. Dezember 2003
 11. Februar
-29. Dezember
-29. Dezember
+2004
+29. Dezember 2003
+29. Dezember 2003
 16. März
-29. Dezember
-29. Dezember
-29. Dezember
-29. Dezember
+2004
+29. Dezember 2003
+29. Dezember 2003
+29. Dezember 2003
+29. Dezember 2003
 9. Mai
-29. Dezember
+2004
+29. Dezember 2003
 18. Juli
-29. Dezember
+2005
+29. Dezember 2003
 4. Oktober
-1. Dezember
-
-2003
-2003
-2003
-2003
 2005
-2004
-2005
-2003
-2003
-2004
-2003
-2003
-2004
-2003
-2003
-2003
-2003
-2004
-2003
-2005
-2003
-2005
-2004
+1. Dezember 2004
 
 *
 
-In-Kraft-Treten
+a
+
+7
+
+42
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Für das Königreich in Europa.
 
-43
-
-0.814.326
-
-44
-
-Schutz des ökologischen Gleichgewichts
+AS 2004 1233, 2005 4791 und 2010 3501. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).

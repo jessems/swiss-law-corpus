@@ -4,8 +4,8 @@ sr: "0.814.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/141"
 title: "Protocollo del 24 giugno 1998 della Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo ai metalli pesanti (con annessi)"
 lang: "it"
-version: "2005-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20050728/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20050728-it-pdf-a.pdf"
+version: "2010-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20100721/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20100721-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 19 settembre 20002
 Strumento di ratifica depositato dalla Svizzera il 14 novembre 2000
 Entrato in vigore per la Svizzera il 29 dicembre 2003
 
-(Stato 25 ottobre 2005)
+(Stato 21 luglio 2010)
 
 Le Parti,
 determinate ad applicare la Convenzione sull’inquinamento atmosferico attraverso le
@@ -44,8 +44,7 @@ alcuni Paesi l’economia è in transizione;
 determinate a prendere provvedimenti per anticipare, prevenire o ridurre al minimo
 le emissioni di alcuni metalli pesanti e dei loro composti, tenendo conto dell’applicazione della procedura basata sul principio di precauzione, come definita nel
 Principio 15 della Dichiarazione di Rio sull’ambiente e lo sviluppo;
-ribadendo che gli Stati, in conformità allo Statuto delle Nazioni Unite4 ed ai principi
-del diritto internazionale, hanno il diritto sovrano di sfruttare le loro risorse secondo
+
 RU 2004 1191; FF 2000 2733
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -54,15 +53,15 @@ presente Raccolta.
 RU 2004 1189
 3
 RS 0.814.32
-4
-RS 0.120
 
 1
 
 0.814.326
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
+ribadendo che gli Stati, in conformità allo Statuto delle Nazioni Unite4 ed ai principi
+del diritto internazionale, hanno il diritto sovrano di sfruttare le loro risorse secondo
 le loro politiche in materia d’ambiente e di sviluppo, ed il dovere di fare in modo che
 le attività esercitate nei limiti della loro giurisdizione o sotto il loro controllo non
 causino danni all’ambiente in altri Stati o in regioni che non dipendono dalla giurisdizione nazionale;
@@ -96,19 +95,20 @@ per l’Europa.
 5. Per «Parti» salvo che il contesto si opponga a tale interpretazione, s’intendono le
 «Parti» al presente Protocollo.
 6. Per «zona geografica delle attività dell’EMEP» s’intende la zona definita al
-paragrafo 4 dell’articolo primo del Protocollo alla Convenzione del 1979 sull’inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo al finanziamento a lungo termine del Programma concertato di sorveglianza continua e di
-
+paragrafo 4 dell’articolo primo del Protocollo alla Convenzione del 1979 sull’inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo al finanzia4
 5
 
 2
 
+RS 0.120
 RS 0.814.32
 
 Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
+relativo ai metalli pesanti. Prot.
 
 0.814.326
 
+mento a lungo termine del Programma concertato di sorveglianza continua e di
 valutazione del trasporto a lunga distanza degli inquinanti atmosferici in Europa
 (EMEP), adottato a Ginevra il 28 settembre 19846.
 7. Per «metalli pesanti» s’intendono i metalli o, in alcuni casi, i metalloidi i quali
@@ -152,13 +152,8 @@ Obblighi fondamentali
 metallo pesante enumerato all’annesso I, rispetto al livello di emissioni nell’anno di
 riferimento stabilito in conformità al presente annesso, prendendo provvedimenti
 efficaci adattati alla sua particolare situazione.
-2. Ciascuna Parte applica, non oltre i termini specificati all’annesso IV:
-a)
 
 6
-
-le migliori tecnologie disponibili in considerazione dell’annesso III, per ciascuna fonte fissa che entra a far parte di una categoria di grandi fonti fisse,
-per la quale le migliori tecnologie disponibili sono definite all’annesso III;
 
 RS 0.814.322
 
@@ -166,7 +161,13 @@ RS 0.814.322
 
 0.814.326
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
+
+2. Ciascuna Parte applica, non oltre i termini specificati all’annesso IV:
+a)
+
+le migliori tecnologie disponibili in considerazione dell’annesso III, per ciascuna fonte fissa che entra a far parte di una categoria di grandi fonti fisse,
+per la quale le migliori tecnologie disponibili sono definite all’annesso III;
 
 b)
 
@@ -207,7 +208,15 @@ specificate all’annesso II, di almeno il 50 per cento rispetto al livello dell
 provenienti da tali categorie nel corso dell’anno di riferimento fissato in conformità
 all’annesso I. Ogni Parte che intende avvalersi di questo paragrafo deve precisarlo
 nel momento in cui firma il presente Protocollo o vi aderisce.
+
+4
+
+Inquinamento atmosferico attraverso le frontiere a lunga distanza,
+relativo ai metalli pesanti. Prot.
+
 Art. 4
+
+0.814.326
 
 Scambio d’informazioni e di tecnologia
 
@@ -216,13 +225,6 @@ scambio di tecnologie e di tecniche volte a ridurre le emissioni di metalli pesa
 modo particolare ma non a titolo esclusivo, gli scambi atti a favorire l’elaborazione
 di misure di gestione di prodotti e l’applicazione delle migliori tecniche disponibili,
 e prendendo cura di promuovere:
-4
-
-Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
-
-0.814.326
-
 a)
 
 lo scambio commerciale di tecnologie disponibili;
@@ -282,7 +284,13 @@ prendere provvedimenti in vista di progettare ed utilizzare procedimenti più
 puliti al fine di prevenire e combattere l’inquinamento.
 
 3. Le Parti possono prendere provvedimenti più rigorosi di quelli previsti dal presente Protocollo.
+
+5
+
+0.814.326
 Art. 6
+
+Protezione dell’equilibrio ecologico
 
 Ricerca, sviluppo e monitoraggio
 
@@ -295,11 +303,6 @@ le emissioni, il trasporto a lunga distanza ed i livelli dei depositi come pure
 la loro presentazione sotto forma di modello, i livelli esistenti negli ambienti
 biologici e non biologici, l’elaborazione di procedure per armonizzare i
 metodi pertinenti;
-5
-
-0.814.326
-
-Protezione dell'equilibrio ecologico
 
 b)
 
@@ -362,17 +365,17 @@ b)
 ogni Parte ubicata nella zona geografica delle attività dell’EMEP, informa
 l’EMEP per il tramite del Segretario esecutivo della Commissione, ad intervalli regolari fissati dall’Organo direttivo dell’EEP ed approvati dalle Parti
 in una sessione dell’Organo esecutivo, circa i livelli d’emissione dei metalli
+
+Inquinamento atmosferico attraverso le frontiere a lunga distanza,
+relativo ai metalli pesanti. Prot.
+
+0.814.326
+
 pesanti enumerati all’annesso I, utilizzando a tal fine, come minimo, i metodi e la risoluzione spaziale e temporale specificate dall’Organo direttivo
 dell’EMEP. Le Parti ubicate fuori dalla zona geografica delle attività
 dell’EMEP mettono a disposizione dell’Organo Esecutivo informazioni analoghe su richiesta. Inoltre ciascuna Parte, a seconda di come convenga, raccoglie e comunica informazioni pertinenti sulle sue emissioni di altri metalli
 pesanti, in considerazione delle indicazioni fornite dall’Organo direttivo
 dell’EMEP e dall’Organo esecutivo per quanto concerne i metodi e la risoluzione temporale e spaziale.
-
-Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
-
-0.814.326
-
 2. Le informazioni da trasmettere ai sensi del capoverso a) del paragrafo 1 di cui
 sopra, saranno conformi ad una decisione sulla presentazione ed il tenore delle
 comunicazioni, che le Parti adotteranno in una sessione dell’Organo esecutivo. I
@@ -405,6 +408,13 @@ dalle Parti, dall’EMEP e dagli organi sussidiari, nonché i rapporti del Comit
 applicazione di cui all’articolo 9 del presente Protocollo.
 2. Nelle sessioni dell’Organo esecutivo, le Parti verificano regolarmente l’avanzamento compiuto nell’esecuzione degli obblighi enunciati nel presente Protocollo.
 3. Nelle sessioni dell’Organo esecutivo, le Parti esaminano in che misura gli obblighi enunciati nel presente Protocollo sono sufficienti ed hanno l’efficienza richiesta:
+
+7
+
+0.814.326
+
+Protezione dell’equilibrio ecologico
+
 a)
 
 per tali verifiche si terrà conto delle migliori informazioni scientifiche
@@ -417,20 +427,12 @@ si tratterà, nell’ambito di questi esami ed in considerazione delle attività
 ricerca-sviluppo, di monitoraggio e di cooperazione intraprese nell’ambito
 del presente Protocollo:
 i) di valutare i progressi compiuti per ravvicinarsi all’obiettivo del presente Protocollo,
-
-7
-
-0.814.326
-
-Protezione dell'equilibrio ecologico
-
-ii)
-
-di valutare se, per ridurre maggiormente gli effetti nocivi per la salute o
+ii) di valutare se, per ridurre maggiormente gli effetti nocivi per la salute o
 l’ambiente, siano giustificate riduzioni supplementari delle emissioni
 oltre i livelli stabiliti dal presente Protocollo,
 iii) di considerare se esiste una base soddisfacente per l’applicazione di un
 approccio fondato sugli effetti;
+
 c)
 
 le modalità, i metodi ed il calendario di questi esami sono stabiliti dalle Parti
@@ -469,20 +471,20 @@ procedure di cui al capoverso b) qui sopra.
 vigore fino a quando non scada in conformità ai propri termini, o fino allo scadere di
 un termine di tre mesi a decorrere dalla data in cui una notifica scritta recante revoca
 di tale dichiarazione è stata presentata al Depositario.
+8
+
+Inquinamento atmosferico attraverso le frontiere a lunga distanza,
+relativo ai metalli pesanti. Prot.
+
+0.814.326
+
 4. Il deposito di una nuova dichiarazione, la notifica di revoca di una dichiarazione,
 oppure lo scadere di una dichiarazione non pregiudicano in alcun modo la procedura
 intentata dinanzi alla Corte internazionale di Giustizia o al tribunale arbitrale, a
 meno che le Parti alla controversia non stabiliscano diversamente di comune accordo.
 5. Salvo nel caso in cui le parti ad una controversia abbiano accettato lo stesso
 mezzo di soluzione di cui al paragrafo 2, se allo scadere di un termine di dodici mesi
-a decorrere dalla data in cui una Parte ha notificato all’altra l’esistenza di una con8
-
-Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
-
-0.814.326
-
-troversia fra di loro, le Parti interessate non hanno potuto risolvere la controversia
+a decorrere dalla data in cui una Parte ha notificato all’altra l’esistenza di una controversia fra di loro, le Parti interessate non hanno potuto risolvere la controversia
 con i mezzi previsti nel paragrafo 1 qui sopra, la controversia, dietro richiesta di una
 qualsiasi delle parti alla controversia, è sottoposta a conciliazione.
 6. Ai fini del paragrafo 5, è istituita una commissione di conciliazione. Essa è
@@ -515,19 +517,18 @@ ha informato tutte le Parti, ogni emendamento all’uno o all’altro di tali an
 in vigore per le Parti che non hanno presentato notifiche al Depositario in conformità
 con le norme del paragrafo 5 di seguito, a condizione che almeno sedici Parti non
 abbiano sottoposto tale notifica.
+9
+
+0.814.326
+
+Protezione dell’equilibrio ecologico
+
 5. Ogni Parte che non è in grado di approvare un emendamento all’annesso III o
 VII, ne notifica il Depositario per iscritto entro un termine di 90 giorni a decorrere
 dalla data in cui l’adozione dell’emendamento è stata comunicata. Il Depositario
 comunica senza indugio a tutte le Parti di aver ricevuto questa notifica. Una Parte
 può, in qualsiasi momento, sostituire con un’accettazione la sua precedente notifica;
 dopo il deposito di uno strumento di accettazione presso il Depositario, l’emendamento a questo annesso avrà effetto nei confronti della Parte.
-
-9
-
-0.814.326
-
-Protezione dell'equilibrio ecologico
-
 6. Se la proposta è volta a modificare l’annesso I, VI o VII aggiungendo al presente
 Protocollo un metallo pesante, una misura di regolamentazione di prodotti, o un
 prodotto o gruppo di prodotti:
@@ -548,12 +549,11 @@ Firma
 
 1. Il presente Protocollo è aperto alla firma degli Stati membri della Commissione,
 nonché degli Stati dotati di statuto consultivo presso la Commissione in forza del
-paragrafo 8 della risoluzione 36 (IV) del Consiglio economico e sociale del 28
-marzo 1947, e delle organizzazioni d’integrazione economica regionale costituite da
-Stati sovrani membri della Commissione aventi competenza a negoziare, concludere
-e applicare accordi internazionali nelle materie oggetto del Protocollo, a condizione
-che gli Stati e le organizzazioni interessate siano parti alla Convenzione, ad Aarhus
-(Danimarca), il 24 e 25 giugno 1998 e successivamente presso la sede dell’Organizzazione delle Nazioni Unite a New York fino al 21 dicembre 1998.
+paragrafo 8 della risoluzione 36 (IV) del Consiglio economico e sociale del
+28 marzo 1947, e delle organizzazioni d’integrazione economica regionale costituite
+da Stati sovrani membri della Commissione aventi competenza a negoziare, concludere e applicare accordi internazionali nelle materie oggetto del Protocollo, a condizione che gli Stati e le organizzazioni interessate siano parti alla Convenzione, ad
+Aarhus (Danimarca), il 24 e 25 giugno 1998 e successivamente presso la sede
+dell’Organizzazione delle Nazioni Unite a New York fino al 21 dicembre 1998.
 2. Nelle materie di loro competenza, queste organizzazioni d’integrazioni economica regionale esercitano a proprio titolo i diritti, ed adempiono in proprio le responsabilità conferite dal presente Protocollo ai loro Stati membri. In tal caso, gli Stati
 membri di dette organizzazioni non sono abilitati ad esercitare individualmente tali
 diritti.
@@ -566,20 +566,20 @@ Firmatari.
 2. Il presente Protocollo è aperto all’adesione degli Stati e delle organizzazioni che
 soddisfano ai requisiti enunciati al paragrafo 1 dell’articolo 14 a decorrere dal
 21 dicembre 1998.
-Art. 16
-
-Depositario
-
-Gli strumenti di ratifica, di accettazione, di approvazione o di adesione sono depositati presso il Segretario Generale dell’Organizzazione delle Nazioni Unite che esercita le funzioni di Depositario.
 
 10
 
 Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
+relativo ai metalli pesanti. Prot.
 
-Art. 17
+Art. 16
 
 0.814.326
+
+Depositario
+
+Gli strumenti di ratifica, di accettazione, di approvazione o di adesione sono depositati presso il Segretario Generale dell’Organizzazione delle Nazioni Unite che esercita le funzioni di Depositario.
+Art. 17
 
 Entrata in vigore
 
@@ -610,17 +610,16 @@ ugualmente autentici, sono depositati presso il Segretario Generale dell’Organ
 In fede di che, i sottoscritti a tal fine debitamente autorizzati, hanno firmato il presente Protocollo.
 Fatto a Aarhus (Danimarca), il ventiquattro giugno millenovecento novantotto.
 (Seguono le firme)
-
-11
-
-0.814.326
-
-Protezione dell'equilibrio ecologico
-
 Annesso 1
 
 Metalli pesanti di cui al paragrafo 1 dell’articolo 3
 e anno di riferimento per l’obbligo
+11
+
+0.814.326
+
+Protezione dell’equilibrio ecologico
+
 Metallo pesante
 
 Anno di riferimento
@@ -646,7 +645,7 @@ accettazione, approvazione o adesione
 12
 
 Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
+relativo ai metalli pesanti. Prot.
 
 0.814.326
 
@@ -710,7 +709,7 @@ fusione superiore a 20 tonnellate/giorno.
 
 0.814.326
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Categoria
 
@@ -735,7 +734,7 @@ secondo la legislazione nazionale.
 14
 
 Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
+relativo ai metalli pesanti. Prot.
 
 0.814.326
 
@@ -811,7 +810,7 @@ termini richiesti per realizzare la migliore tecnologia disponibile;
 
 0.814.326
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 –
 
@@ -861,7 +860,7 @@ tecnologie addizionali e la modifica dei procedimenti (anche del controllo delle
 16
 
 Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
+relativo ai metalli pesanti. Prot.
 
 0.814.326
 
@@ -923,14 +922,15 @@ III. Tecnologie anti-emissioni
 sono le seguenti: misure primarie, quali la sostituzione di materie prime o di combustibili, tecnologie produttive poco inquinanti, e misure secondarie quali la riduzione
 di emissioni fugaci e la depurazione degli effluenti gassosi. Le tecniche specifiche
 dei diversi settori sono indicate nel capitolo IV.
-12. I dati relativi all’efficacia, derivanti dall’esperienza pratica, indicano le capacità
-degli impianti attualmente in servizio. L’efficacia globale delle riduzioni di gas di
+
 17
 
 0.814.326
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
+12. I dati relativi all’efficacia, derivanti dall’esperienza pratica, indicano le capacità
+degli impianti attualmente in servizio. L’efficacia globale delle riduzioni di gas di
 combustione e di emissioni fugaci dipende in ampia misura dalla prestazione dei
 separatori di gas e dei separatori di polvere (cappe aspiranti ad es.). È stata dimostrata un’efficacia di cattura e di raccolta di oltre il 99 per cento e l’esperienza ha provato che in alcuni casi le misure di lotta potevano ridurre le emissioni globali come
 minimo del 90 per cento.
@@ -963,6 +963,13 @@ Nota:
 Se la pressione è media o bassa, i depuratori-lavatori ed i cicloni hanno una minore
 capacità di aspirare la polvere.
 
+18
+
+0.814.326
+
+Inquinamento atmosferico attraverso le frontiere a lunga distanza,
+relativo ai metalli pesanti. Prot.
+
 Prestazioni minime teoriche dei separatori di mercurio espresse
 in concentrazioni medie orarie di mercurio
 Tabella 2
@@ -978,8 +985,6 @@ Procedimento Metodo Odda Norzinc al cloruro di sodio
 Procedimento con solfuro di piombo
 Procedimento Bolkem (tio-solfato)
 
-18
-
 < 0,01
 < 0,2
 < 0,01
@@ -987,11 +992,6 @@ Procedimento Bolkem (tio-solfato)
 < 0,1
 < 0,05
 < 0,1
-
-Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
-
-0.814.326
 
 14. Occorre accertarsi che l’applicazione delle misure di lotta contro le emissioni
 non crei altri problemi ambientali. Un procedimento che ha un debole tasso di emissione nell’atmosfera, non deve essere utilizzato se d’altra parte aumenta l’impatto
@@ -1016,6 +1016,12 @@ chiusi su ogni lato, e se del caso muniti di sistemi di ventilazione, di separaz
 della polvere, di circuiti di aspersione o di altri dispositivi appropriati. In caso di
 stoccaggio a cielo aperto, la superficie delle materie deve essere protetta dall’effetto
 trascinante del vento. I siti di stoccaggio e le vie di accesso devono rimanere costantemente puliti.
+19
+
+0.814.326
+
+Protezione dell’equilibrio ecologico
+
 18. Le cifre relative agli investimenti ed ai costi indicati nelle tabelle sono stati
 attinti in varie fonti e corrispondono a casi particolari. Sono espresse in dollari US
 del 1990 (1 dollaro US [1990] = 0,8 écu [1990]) e dipendono da fattori come la
@@ -1026,13 +1032,6 @@ IV. Settori
 19. Il presente capitolo fornisce, sotto forma di una tabella per settore, le principali
 fonti di emissioni, le misure anti-emissioni basate sulle migliori tecnologie disponibili, il tasso di riduzione che offrono e i relativi costi, quando sono noti. Salvo indicazioni contrarie, i tassi di riduzione forniti nelle tabelle si riferiscono alle emissioni
 dirette di gas da ciminiera.
-
-19
-
-0.814.326
-
-Protezione dell'equilibrio ecologico
-
 Combustione di combustibili fossili nei generatori di centrali elettriche,
 nelle caldaie da riscaldamento e nei generatori industriali (annesso II, categoria 1)
 20. La combustione di carbone nei generatori e nelle caldaie da riscaldamento, e nei
@@ -1059,7 +1058,16 @@ mediante questa tecnologia è estremamente variabile.
 di separatori elettrici (DPE) o filtri di tessuto (FT) che abbassano la concentrazione
 delle polveri a circa 20mg/m3 nella maggior parte dei casi. Le emissioni di metalli
 pesanti, ad eccezione del mercurio, potranno essere ridotte come minimo dal 90 al
-99 per cento, il numero più basso corrispondente agli elementi più volatili. La riduzione del tenore di mercurio gassoso dei fumi è favorita da basse temperature di
+99 per cento, il numero più basso corrispondente agli elementi più volatili. La ridu-
+
+20
+
+Inquinamento atmosferico attraverso le frontiere a lunga distanza,
+relativo ai metalli pesanti. Prot.
+
+0.814.326
+
+zione del tenore di mercurio gassoso dei fumi è favorita da basse temperature di
 filtraggio.
 25. Anche le tecnologie volte a ridurre le emissioni di ossidi di azoto, di diossido di
 zolfo e di particelle provenienti da gas di combustione consentono di eliminare i
@@ -1070,14 +1078,6 @@ notevolmente da un impianto all’altro, come dimostrato dalla tabella 3. Sono i
 corso ricerche per elaborare altre tecnologie di eliminazione del mercurio, ma, in
 attesa che siano disponibili su scala industriale, non esiste attualmente una migliore
 tecnologia disponibile espressamente progettata per eliminare il mercurio.
-
-20
-
-Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
-
-0.814.326
-
 Misure anti-emissioni, tasso di riduzione e costi per il settore
 della combustione dei combustibili fossili.
 Tabella 3
@@ -1152,6 +1152,12 @@ polveri è notevole, favoriscono la formazione di Hg (II).
 Si tratta essenzialmente di riduzione di SO2. La riduzione delle emissioni di metalli
 pesanti è un vantaggio supplementare (Investimento specifico: 60–250 dollari US/kW).
 
+21
+
+0.814.326
+
+Protezione dell’equilibrio ecologico
+
 Siderurgia primaria (annesso II, categoria 2)
 27. La presente sezione tratta le emissioni provenienti da impianti di agglomeramento, officine di agglomeramento del carbone, alti forni e acciaierie che utilizzano
 convertitori basici ad ossigeno (CBO). Le emissioni di Cd, Pb ed Hg avvengono in
@@ -1161,12 +1167,6 @@ lega utilizzati in siderurgia. Le misure di riduzione delle emissioni più impor
 sono illustrate nella tabella 4. Devono essere utilizzati, per quanto possibile, filtri di
 tessuto. In mancanza si possono utilizzare separatori di polvere elettrici e/o potenti
 depuratori-lavatori.
-21
-
-0.814.326
-
-Protezione dell'equilibrio ecologico
-
 Fonti di emissioni, misure anti-emissioni, tasso di rimozione delle polveri
 e costi per il settore della siderurgia primaria.
 Tabella 4
@@ -1259,34 +1259,37 @@ delle strade
 
 –
 
-28. Utilizzando la migliore tecnologia disponibile nella siderurgia primaria, è possibile riportare il totale delle emissioni di polveri direttamente legate al procedimento,
+
+
+28.Utilizzando la migliore tecnologia disponibile nella siderurgia primaria, è possibile riportare il totale delle emissioni di polveri direttamente legate al procedimento,
 ai seguenti valori:
+
+22
+
+Inquinamento atmosferico attraverso le frontiere a lunga distanza,
+relativo ai metalli pesanti. Prot.
+
 Impianti di agglomeramento
 Officine di agglomeramento del carbone
 Alti forni
 Convertitori ad ossigeno
+
+0.814.326
 
 40–120 g/Mg
 40 g/Mg
 35–50 g/Mg
 35–70 g/Mg
 
-29. Mediante la depurazione dei gas per mezzo di filtri di tessuto, la quantità di
+29.Mediante la depurazione dei gas per mezzo di filtri di tessuto, la quantità di
 polveri è riportata a meno di 20 mg/m3, contro 50 mg/m3 con i separatori elettrici o i
 depuratori-lavatori (media oraria). Altre utilizzazioni di filtri di tessuto nella siderurgia primaria consentono di ottenere valori ancora inferiori.
-30. La riduzione e la fusione diretta sono in fase di sviluppo e potrebbero in futuro
+30.La riduzione e la fusione diretta sono in fase di sviluppo e potrebbero in futuro
 ridurre l’uso di impianti di agglomeramento e degli alti forni. L’applicazione di
 queste tecnologie dipende dalle proprietà del minerale greggio ed esige che il prodotto che ne risulta sia trattato in un forno ad arco munito di adeguati dispositivi di
 comando.
-22
-
-0.814.326
-
-Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
-
 Siderurgia secondaria (annesso II, categoria 3)
-31. È essenziale captare tutte le emissioni nel modo più efficace possibile, mediante
+31.È essenziale captare tutte le emissioni nel modo più efficace possibile, mediante
 l’installazione di nicchie o di cappe amovibili, o evacuando completamente il fabbricato. Le emissioni captate devono essere depurate. Per l’insieme dei procedimenti
 generatori di polveri applicati nella siderurgia secondaria, la rimozione delle polveri
 per mezzo di filtri di tessuto che consente di riportare il tenore di polvere a meno di
@@ -1296,13 +1299,20 @@ ridurre al minimo le emissioni fugaci, i quantitativi specifici di polveri emess
 tessuto consente di riportare il tenore di polveri dei gas depurati a meno di
 10 mg/m3. In questo caso, le quantità specifiche di polveri emesse sono di solito
 inferiori a 0,1 kg/mg.
-32. Due tipi di forni sono utilizzati per la fusione di ferraglia: i forni Martin – in
-fase di eliminazione graduale – ed i forni ad arco (FA).
-33. La concentrazione di metalli pesanti constatati nelle polveri rigettate, dipende
+32.Due tipi di forni sono utilizzati per la fusione di ferraglia: i forni Martin – in fase
+di eliminazione graduale – ed i forni ad arco (FA).
+33.La concentrazione di metalli pesanti constatati nelle polveri rigettate, dipende
 dalla composizione delle ferraglie e dai tipi di metalli di lega utilizzati per la lavorazione dell’acciaio. In base a misurazioni effettuate nei forni ad arco, le emissioni di
 metalli pesanti si presentano sotto forma di vapore, in ragione del 95 per cento per il
 mercurio e del 25 per cento per il cadmio. Le principali misure anti-emissioni sono
 illustrate nella tabella 5.
+
+23
+
+0.814.326
+
+Protezione dell’equilibrio ecologico
+
 Fonti di emissioni, misure anti-emissioni, tasso di rimozione delle polveri
 e costi per il settore della siderurgia secondaria
 Tabella 5
@@ -1337,13 +1347,6 @@ manipolazione, fusione, colata e sbarbatura di materie prime. Nella tabella 6 so
 illustrate le principali misure di riduzione delle emissioni, con l’indicazione dei
 possibili tassi di riduzione dei costi, quando questi ultimi sono noti. Tali misure
 consentono di ridurre le concentrazioni di polveri a 20 mg/m3 o meno.
-
-23
-
-0.814.326
-
-Protezione dell'equilibrio ecologico
-
 Fonti di emissioni, misure anti-emissioni, tasso di rimozione delle polveri
 e costi per il settore della siderurgia secondaria
 Tabella 6
@@ -1388,6 +1391,8 @@ Disintegratore/lavatore
 > 97
 Venturi
 
+24
+
 –
 FT: 24/Mg ghisa
 
@@ -1395,6 +1400,11 @@ FT: 24/Mg ghisa
 45/mg ghisa
 23/Mg ghisa
 –
+
+Inquinamento atmosferico attraverso le frontiere a lunga distanza,
+relativo ai metalli pesanti. Prot.
+
+0.814.326
 
 35. L’industria della fonderia comprende un’ampia tipologia d’impianti di produzione. Per i piccoli impianti esistenti, le misure indicate possono non corrispondere
 alle migliori tecnologie disponibili nella misura in cui non sono fattibili a livello
@@ -1415,14 +1425,6 @@ frantumato viene poi riscaldato sia in ampolle, se si tratta di piccole operazio
 in forni in caso di operazioni importanti e portato alle temperature alle quali avviene
 la sublimazione del solfuro di mercurio. Il vapore di mercurio che ne risulta è
 condensato in un sistema di raffreddamento e raccolto sotto forma di mercurio
-
-24
-
-Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
-
-0.814.326
-
 metallico. La fuliggine che si forma nei condensatori e nei bacini di decantazione
 dovrebbe essere rimossa, trattata con calce e rimessa nell’ampolla o nel forno.
 38. Vari metodi possono essere utilizzati per un ricupero ottimale del mercurio. È
@@ -1458,6 +1460,13 @@ a grana fine ed il controllo del contenuto in acqua del minerale greggio consent
 di limitare la formazione di polveri. Le polveri dovrebbero essere eliminate dai gas
 reattivi caldi prima che questi ultimi entrino nel dispositivo di condensamento del
 mercurio, per mezzo di cicloni e/o di separatori di polvere elettrici.
+
+25
+
+0.814.326
+
+Protezione dell’equilibrio ecologico
+
 39. Per produrre l’oro mediante fusione, è possibile avvalersi di strategie analoghe a
 quelle utilizzate per il mercurio. L’oro è anche prodotto con metodi diversi dalla
 fusione e che sono giudicati preferibili per i nuovi impianti.
@@ -1480,12 +1489,6 @@ meno, e consumano meno energia.
 e camion, che sono smontate prima di essere direttamente istradate verso il forno. La
 MTD dovrebbe comportare un’operazione di fusione in un forno rotativo basso o in
 forno verticale. Bruciatori combustibili ad ossigeno consentono di ridurre del 60 per
-25
-
-0.814.326
-
-Protezione dell'equilibrio ecologico
-
 cento il volume dei rifiuti gassosi e la produzione di polveri da ciminiera. La depurazione dei gas di combustione per mezzo di filtri di tessuto consente di raggiungere
 livelli di concentrazione delle polveri di 5 mg/m3.
 44. La produzione di zinco primario si effettua mediante elettrolisi (arrostimento –
@@ -1506,6 +1509,14 @@ prodotto dal gas naturale o dai combustibili liquidi, oppure in ampolle vertical
 «New Jersey» in cui possono essere riciclati i vari materiali di ricupero a base di
 ossidi o di metalli. Lo zinco può anche essere ottenuto dalle scorie di forni a piombo
 mediante un procedimento di riduzione delle scorie.
+
+26
+
+0.814.326
+
+Inquinamento atmosferico attraverso le frontiere a lunga distanza,
+relativo ai metalli pesanti. Prot.
+
 46. In linea di massima, i procedimenti devono comportare un efficace dispositivo
 di ricupero delle polveri sia per i gas primari che per le emissioni fugaci. Le principali misure di riduzione delle emissioni sono presentate nelle tabelle 7a) e 7b).
 L’utilizzazione di filtri di tessuto ha consentito in alcuni casi di ridurre la concentrazione di polveri a meno di 5 mg/m3.
@@ -1515,6 +1526,10 @@ Tabella 7a
 Fonte delle emissioni
 
 Misure anti-emissioni
+
+Tasso di rimozione
+delle polveri
+(percentuale)
 
 Emissioni fugaci
 
@@ -1534,12 +1549,6 @@ ad acido solforico a doppio
 contatto) + FT per gas
 residuali
 
-26
-
-Tasso di rimozione
-delle polveri
-(percentuale)
-
 –
 
 Costo totale della
@@ -1549,23 +1558,6 @@ operazione
 –
 
 7–10/Mg H2SO4
-
-0.814.326
-
-Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
-
-Fonte delle emissioni
-
-Misure anti-emissioni
-
-Tasso di rimozione
-delle polveri
-(percentuale)
-
-Costo totale della
-operazione
-(dollari US)
 
 Fusione classica Forno verticale: chiusura
 –
@@ -1615,13 +1607,31 @@ Outokumpu e Mitsubishi
 
 –
 
+27
+
+0.814.326
+
+Fonte delle emissioni
+
+Protezione dell’equilibrio ecologico
+
+Misure anti-emissioni
+
+Tasso di rimozione
+delle polveri
+(percentuale)
+
+Costo totale della
+operazione
+(dollari US)
+
 Fusione in bagno, ad es.
 convertitore rotativo a soffiatura dall’alto, procedimenti
 Ausmelt, Isasmelt, QSL e
 Noranda
 
-QSL:costi di
 Ausmelt:
+QSL:costi di
 Pb 77, Cd 97; gestione:
 QSL: Pb 92, 60/Mg Pb
 Cd 93
@@ -1662,12 +1672,6 @@ di zinco
 
 14/Mg Zn
 
-27
-
-0.814.326
-
-Protezione dell'equilibrio ecologico
-
 Industria del cemento (annesso II, categoria 7)
 47. I forni a cemento possono utilizzare olii reflui o pneumatici usati come combustibili di scorta. Per la combustione di residui possono applicarsi le prescrizioni
 relative alle emissioni di procedimenti d’incenerimento dei rifiuti; nel caso di rifiuti
@@ -1681,6 +1685,14 @@ nei rifiuti utilizzati come combustibili nei forni a cemento.
 ad umido; forno rotativo alto, a secco; forno rotativo con dispositivo di pre-riscaldamento a ciclone, forno rotativo con dispositivo di pre-riscaldamento ad arrostimento
 e forno verticale. I forni rotativi con un dispositivo di pre-riscaldamento a ciclone
 consumano meno energia e offrono più possibilità di riduzione delle emissioni.
+
+28
+
+0.814.326
+
+Inquinamento atmosferico attraverso le frontiere a lunga distanza,
+relativo ai metalli pesanti. Prot.
+
 50. Per ricuperare il calore, si fanno passare i gas residuali dei forni rotativi attraverso il sistema di riscaldamento preliminare e gli essiccatori frantumatori (quando
 tali attrezzature siano installate) prima di procedere alla rimozione delle polveri. Le
 polveri raccolte sono rinviate verso il circuito di alimentazione.
@@ -1701,16 +1713,9 @@ ad elevate punte di emissioni di metalli pesanti.
 ridurre le emissioni dirette di polveri a livello di frantumatori, frantoi ed essiccatori,
 si utilizzano soprattutto filtri di tessuto (FT), mentre i gas residuali del dispositivo di
 raffreddamento del clinker e del forno sono trattati con separatori di polvere elettrici
-(DPE). Con i DPE, le polveri possono essere ridotte a concentrazioni inferiori a 50
-mg/m3. Con i FT, il tenore di polvere del gas depurato può calare fino a 10 mg/m3.
-
-28
-
-0.814.326
-
-Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
-
+(DPE). Con i DPE, le polveri possono essere ridotte a concentrazioni inferiori a
+50 mg/m3. Con i FT, il tenore di polvere del gas depurato può calare fino a
+10 mg/m3.
 Fonti di emissioni, misure anti-emissioni, tasso di rimozione
 delle polveri e costi per il settore dell’industria del cemento
 Tabella 8
@@ -1753,6 +1758,12 @@ Hg: > 95
 
 –
 
+29
+
+0.814.326
+
+Protezione dell’equilibrio ecologico
+
 Industria del vetro (annesso II, categoria 8)
 54. Nell’industria del vetro, le emissioni di piombo sono lungi dall’essere trascurabili, date le svariate specie di vetro che contengono piombo (ad esempio il cristallo o
 i tubi catodici). Nel caso di vetro cavo sodo-calcico, le emissioni di piombo dipendono dalla qualità del vetro riciclato utilizzato. Il tenore di piombo delle polveri
@@ -1774,13 +1785,6 @@ una migliore gamma di materie prime (ripartizione granulometrica) e di vetri ric
 essere depurati in filtri di tessuto, ciò riduce le emissioni a meno di 10 mg/m3. Con i
 separatori di polvere elettrici, si possono ridurre a 30 mg/m3. I tassi corrispondenti di
 riduzione delle emissioni figurano alla tabella 9.
-
-29
-
-0.814.326
-
-Protezione dell'equilibrio ecologico
-
 Fonti di emissioni, misure anti-emissioni, tasso di rimozione delle polveri
 e costi per il settore dell’industria del vetro
 Tabella 9
@@ -1810,6 +1814,13 @@ DPE
 Industria del cloro e della soda caustica (annesso II, categoria 9)
 59. Nell’industria del cloro e della soda caustica, Cl2, gli idrossidi alcalini e l’idrogeno sono ottenuti mediante elettrolisi di una soluzione salina. Gli impianti esistenti
 utilizzano correntemente il procedimento a catodo di mercurio ed il procedimento a
+30
+
+Inquinamento atmosferico attraverso le frontiere a lunga distanza,
+relativo ai metalli pesanti. Prot.
+
+0.814.326
+
 diaframma che richiedono entrambi il ricorso a prassi corrette per evitare problemi
 ecologici. Il procedimento a membrana non comporta alcuna emissione diretta di
 mercurio. Inoltre consuma meno energia elettrolitica e maggior calore per la concentrazione d’idrossidi alcalini (il bilancio energetico globale conferisce un lieve vantaggio, dell’ordine da 10 a 15%, alla tecnologia membranosa) e si avvale di vasche
@@ -1833,13 +1844,6 @@ del locale ha una parte importante. Le misure di prevenzione e di sorveglianza s
 essenziali e dovrebbero vedersi riconoscere un rango prioritario legato all’importanza relativa di ciascuna fonte nell’ambito di un determinato impianto. In ogni
 caso, le misure di sorveglianza sono necessarie quando il mercurio è ricuperato nei
 fanghi risultanti da operazioni di lavorazione.
-30
-
-Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
-
-0.814.326
-
 62. Possono essere applicate le seguenti misure per ridurre le emissioni di mercurio
 provenienti da impianti esistenti:
 –
@@ -1864,6 +1868,12 @@ depurazione di una quantità limitata di flussi gassosi (taluni flussi d’aria 
 63. Tali misure consentono di riportare la concentrazione delle emissioni di mercurio a valori molto inferiori a 2,0/Mg di capacità di produzione di Cl2. A seguito della
 decisione 90/3 di PARCOM, gli impianti esistenti che utilizzano il procedimento a
 catodo di mercurio per la produzione di cloro e di soda hanno dovuto, prima del
+31
+
+0.814.326
+
+Protezione dell’equilibrio ecologico
+
 31 dicembre 1996, ridurre ad un livello di 2 g di hg/Mg di Cl2 le loro emissioni di
 sostanze di cui nella Convenzione per la prevenzione dell’inquinamento marino
 d’origine tellurica. Poiché le emissioni dipendono in gran parte dall’applicazione di
@@ -1885,15 +1895,7 @@ pratica si ottengono concentrazioni inferiori, ed in certi casi sono state segna
 concentrazioni inferiori ad 1 mg/m3. La concentrazione di mercurio può essere
 ridotta a valori compresi fra 0,05 e 0,10 mg/m3 (normalizzazioni a 11% di O2).
 67. Le misure secondarie di riduzione delle emissioni più importanti figurano nella
-tabella 10. È difficile fornire dati aventi una validità generale in quanto i costi relati-
-
-31
-
-0.814.326
-
-Protezione dell'equilibrio ecologico
-
-vi in dollari US/tonnellata dipendono da una estesa gamma di variabili specifiche di
+tabella 10. È difficile fornire dati aventi una validità generale in quanto i costi relativi in dollari US/tonnellata dipendono da una estesa gamma di variabili specifiche di
 ciascun sito, come la composizione dei rifiuti.
 68. I metalli pesanti sono presenti in tutte le frazioni di rifiuti urbani (ad es. prodotti,
 carta, materie organiche). Riducendo il volume di rifiuti che sono inceneriti, è quindi
@@ -1904,6 +1906,14 @@ autorizzano anche la messa in discarica dei rifiuti urbani. Nelle discariche fun
 mercurio sono a volte inferiori a quelle risultanti dall’incenerimento. In vari Paesi
 della CEE, sono in corso ricerche sulle emissioni di mercurio provenienti dalle
 discariche.
+
+32
+
+0.814.326
+
+Inquinamento atmosferico attraverso le frontiere a lunga distanza,
+relativo ai metalli pesanti. Prot.
+
 Fonti di emissioni, misure anti-emissioni, tasso di efficacia e costi per il settore
 dell’incenerimento dei rifiuti urbani, dei rifiuti sanitari e dei rifiuti pericolosi
 Tabella 10
@@ -1926,8 +1936,6 @@ Hg: > 85
 Filtraggio su letto
 di carbonio
 
-32
-
 Tasso di riduzione
 (percentuale)
 
@@ -1948,10 +1956,11 @@ Costi di utilizzo:
 circa 50/Mg
 di rifiuti
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
+33
 
 0.814.326
+
+Protezione dell’equilibrio ecologico
 
 Annesso IV
 
@@ -1960,6 +1969,9 @@ tecnologie disponibili per le nuove fonti fisse e le fonti fisse
 esistenti
 I termini per l’applicazione dei valori limite e delle migliori tecnologie disponibili
 sono i seguenti:
+
+34
+
 a)
 
 per le nuove fonti fisse: due anni dopo la data di entrata in vigore del presente Protocollo;
@@ -1971,11 +1983,10 @@ presente Protocollo. Se del caso, questo termine potrà essere prorogato per
 particolari fonti fisse esistenti in conformità al termine di ammortamento
 previsto al riguardo dalla legislazione nazionale.
 
-33
+Inquinamento atmosferico attraverso le frontiere a lunga distanza,
+relativo ai metalli pesanti. Prot.
 
 0.814.326
-
-Protezione dell'equilibrio ecologico
 
 Annesso V
 
@@ -1984,11 +1995,11 @@ provenienti da grandi fonti fisse
 I. Introduzione
 1. Due tipi di valore limite sono rilevanti ai fini della lotta contro le emissioni di
 metalli pesanti:
-−
+
 
 i valori applicabili ai metalli pesanti o a gruppi di particolari metalli pesanti;
 
-−
+
 
 i valori applicabili alle emissioni di particelle in generale.
 
@@ -2021,12 +2032,11 @@ effluenti canalizzati devono essere misurate in modo rappresentativo. Se le mate
 di particelle sono sorvegliate in modo discontinuo, le concentrazioni dovrebbero
 essere misurate ad intervalli regolari, con almeno tre rilevamenti indipendenti per
 ogni verifica. I metodi di prelievo e di analisi di campioni di tutti gli inquinanti,
-nonché i metodi per le misure di riferimento che servono a tarare i sistemi di misurazione automatizzati, devono essere conformi alle norme fissate dal Comitato euro34
-
-Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
+nonché i metodi per le misure di riferimento che servono a tarare i sistemi di misurazione automatizzati, devono essere conformi alle norme fissate dal Comitato euro35
 
 0.814.326
+
+Protezione dell’equilibrio ecologico
 
 peo di normalizzazione (CEN) o dall’Organizzazione internazionale di normalizzazione (ISO). In attesa dell’elaborazione di norme CEN o ISO, conviene applicare le
 norme nazionali, che possono comunque essere applicate quando danno gli stessi
@@ -2064,17 +2074,18 @@ Alti forni (annesso II, categoria 3):
 11. Valore limite per le emissioni di particelle: 50 mg/m3.
 Forni ad arco (annesso II, categoria 3):
 12. Valore limite per le emissioni di particelle: 20 mg/m3.
-Produzione di rame e di zinco, ivi compreso nei forni «Imperial Smelting» (annesso II, categorie 5 e 6):
+Produzione di rame e di zinco, ivi compreso nei forni «Imperial Smelting»
+(annesso II, categorie 5 e 6):
 13. Valore limite per le emissioni di particelle: 20 mg/m3.
+Produzione di piombo (annesso II, categorie 5 e 6):
+14. Valore limite per le emissioni di particelle: 10 mg/m3.
+36
 
-35
+Inquinamento atmosferico attraverso le frontiere a lunga distanza,
+relativo ai metalli pesanti. Prot.
 
 0.814.326
 
-Protezione dell'equilibrio ecologico
-
-Produzione di piombo (annesso II, categorie 5 e 6):
-14. Valore limite per le emissioni di particelle: 10 mg/m3.
 Industria del cemento (annesso II, categoria 7):
 15. Valore limite per le emissioni di particelle: 50 mg/m3.
 Industria del vetro (annesso II, categoria 8):
@@ -2102,9 +2113,6 @@ b)
 25 mg/m3 per l’incenerimento dei rifiuti urbani;
 
 23. Valore limite per le emissioni di mercurio:
-
-36
-
 a)
 
 0,05 mg/m3 per l’incenerimento dei rifiuti pericolosi;
@@ -2120,32 +2128,34 @@ dei rifiuti sanitari saranno valutati dalle Parti riunite nell’ambito dell’O
 esecutivo, non oltre due anni dopo la data di entrata in vigore del presente
 Protocollo.
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
+37
 
 0.814.326
+
+Protezione dell’equilibrio ecologico
 
 Annesso VI
 
 Misure di regolamentazione dei prodotti
-1. Salvo disposizioni contrarie del presente Annesso, al massimo sei mesi dopo la
+1.Salvo disposizioni contrarie del presente Annesso, al massimo sei mesi dopo la
 data di entrata in vigore del presente Protocollo, il tenore di piombo della benzina
 commercializzata destinata ai veicoli stradali non dovrà superare 0,013 g/l. Le Parti
 che commercializzano benzina senza piombo, contenente meno di 0,013 g/l di
 questo metallo dovranno fare in modo di mantenere questo tenore o diminuirlo.
-2. Ogni Parte dovrà provvedere affinché il passaggio a carburanti il cui tenore in
+2.Ogni Parte dovrà provvedere affinché il passaggio a carburanti il cui tenore in
 piombo è quello specificato nel paragrafo 1 di cui sopra, risulti in una riduzione
 globale degli effetti nocivi per la salute e l’ambiente.
-3. Qualora uno Stato constati che il fatto di limitare il tenore di piombo della benzina commercializzata in conformità al paragrafo 1 di cui sopra, gli arrecherebbe gravi
+3.Qualora uno Stato constati che il fatto di limitare il tenore di piombo della benzina
+commercializzata in conformità al paragrafo 1 di cui sopra, gli arrecherebbe gravi
 problemi socioeconomici o tecnici o non avrebbe effetti benefici globali per l’ambiente o la salute, a causa per esempio della sua situazione climatica, esso potrà
 prorogare il termine stabilito nel presente paragrafo fino a dieci anni al massimo; in
 questo periodo potrà commercializzare benzina al piombo il cui tenore di piombo
 non supera 0,15 g/l. In tal caso, lo Stato dovrà indicare in una dichiarazione depositata contemporaneamente al suo strumento di ratifica, di accettazione, di approvazione o di adesione, che intende prorogare il termine e spiegare per iscritto
 all’Organo esecutivo le ragioni di tale proroga.
-4. Le Parti sono autorizzate a commercializzare piccole quantità di benzina al
-piombo, il cui tenore di piombo non superi 0.15 g/l, rimanendo inteso che tali quantitativi destinati ai veicoli stradali di vecchia data, non devono costituire più dello
-0,5 per cento del totale delle loro vendite.
-5. Ciascuna Parte, al massimo cinque anni dopo l’entrata in vigore del presente
+4.Le Parti sono autorizzate a commercializzare piccole quantità di benzina al piombo, il cui tenore di piombo non superi 0.15 g/l, rimanendo inteso che tali quantitativi
+destinati ai veicoli stradali di vecchia data, non devono costituire più dello 0,5 per
+cento del totale delle loro vendite.
+5.Ciascuna Parte, al massimo cinque anni dopo l’entrata in vigore del presente
 Protocollo, o al massimo 10 anni dopo, per i Paesi in transizione a livello economico
 che avranno fatto sapere il loro intento di optare per un termine di 10 anni in una
 dichiarazione depositata contemporaneamente al loro strumento di ratifica, di accettazione, di approvazione o di adesione, deve aver raggiunto concentrazioni che non
@@ -2164,11 +2174,13 @@ ragionevoli misure di garanzia siano state adottate per fare in modo che la pila
 batteria messa a punto, o il prodotto ottenuto e dotato di una pila o batteria difficile
 da estrarre, sia eliminata in modo ecologicamente razionale. Le mini-pile alcaline al
 manganese ed altre mini-pile sono esonerate da questo obbligo.
-37
+
+38
+
+Inquinamento atmosferico attraverso le frontiere a lunga distanza,
+relativo ai metalli pesanti. Prot.
 
 0.814.326
-
-Protezione dell'equilibrio ecologico
 
 Annesso VII
 
@@ -2220,21 +2232,22 @@ gestione dei prodotti come quelle di cui al precedente paragrafo 2, per uno o pi
 prodotti enumerati in appresso:
 a)
 
-38
-
 componenti elettrici contenenti mercurio, vale a dire i dispositivi che comportano uno o più interruttori/dispositivi di scatto per il trasferimento di
 corrente elettrica come relè, termostati, contattori a livello, contatti manuali
 ed altri interruttori (le misure adottate includono l’interdizione della maggior
 parte dei componenti elettrici contenenti mercurio; programmi volontari per
-
-Inquinamento atmosferico attraverso le frontiere a lunga distanza,
-relativo ai metalli pesanti - Prot.
+39
 
 0.814.326
+
+Protezione dell’equilibrio ecologico
 
 sostituire alcuni interruttori contenenti mercurio con interruttori elettronici o
 speciali; programmi volontari di riciclaggio per gli interruttori; e programmi
 volontari di riciclaggio per i termostati);
+
+40
+
 b)
 
 dispositivi di misurazione contenenti mercurio, come termometri, manometri, barometri, misuratori di pressione, contatti manuali e trasmettitori di
@@ -2250,10 +2263,9 @@ riciclaggio);
 
 d)
 
-amalgami dentari contenenti mercurio (le misure adottate comprendono misure volontarie ed il divieto – con deroghe – di utilizzare amalgami dentari
-contenenti mercurio, nonché programmi volontari per incentivare il ricupero
-degli amalgami dentari da parte dei servizi di odontoiatria prima della loro
-eliminazione ed evacuazione verso impianti di trattamento dell’acqua);
+amalgami dentari contenenti mercurio (le misure adottate comprendono
+misure volontarie ed il divieto – con deroghe – di utilizzare amalgami dentari contenenti mercurio, nonché programmi volontari per incentivare il ricupero degli amalgami dentari da parte dei servizi di odontoiatria prima della
+loro eliminazione ed evacuazione verso impianti di trattamento dell’acqua);
 
 e)
 
@@ -2263,7 +2275,8 @@ mercurio come disinfettante);
 
 f)
 
-pitture contenenti mercurio (le misure adottate comprendono il divieto di tutte queste pitture, il divieto di questo pitture per uso interno o sui giocattoli
+pitture contenenti mercurio (le misure adottate comprendono il divieto di
+tutte queste pitture, il divieto di questo pitture per uso interno o sui giocattoli
 destinati ai bambini, ed il divieto di usare mercurio nelle pitture anticorrosive);
 
 g)
@@ -2271,13 +2284,12 @@ g)
 pile ed accumulatori contenenti mercurio diverse da quelle di cui all’annesso VI (le misure adottate comprendono la diminuzione del tenore di mercurio mediante programmi sia volontari che regolamentari, la riscossione di
 tasse e dazi ambientali, e programmi volontari di riciclaggio).
 
-39
+Inquinamento atmosferico attraverso le frontiere a lunga distanza,
+relativo ai metalli pesanti. Prot.
 
 0.814.326
 
-Protezione dell'equilibrio ecologico
-
-Campo d'applicazione il 28 luglio 2005
+Campo d'applicazione il 21 luglio 20107
 Stati partecipanti
 
 Ratifica
@@ -2287,9 +2299,11 @@ Austria*
 Belgio
 Bulgaria
 Canada*
+Ceca, Repubblica
 Cipro
-Comunità europea (CE/UE/CEE)
+Croazia
 Danimarca
+Estonia*
 Finlandia*
 Francia
 Germania
@@ -2300,9 +2314,8 @@ Lussemburgo*
 Moldova
 Monaco*
 Norvegia*
-Paesi Bassi
+Paesi Bassi* a
 Regno Unito
-Repubblica Ceca
 Romania*
 Slovacchia*
 Slovenia
@@ -2310,14 +2323,17 @@ Stati Uniti
 Svezia
 Svizzera
 Ungheria
+Unione Europea
 
 17 dicembre
 8 giugno
 28 ottobre
 18 dicembre
+6 agosto
 2 settembre
-3 maggio
+6 settembre
 12 luglio
+24 marzo
 20 giugno
 26 luglio
 30 settembre
@@ -2330,7 +2346,6 @@ Ungheria
 16 dicembre
 23 giugno
 6 luglio
-6 agosto
 5 settembre
 30 dicembre
 9 febbraio
@@ -2338,10 +2353,13 @@ Ungheria
 19 gennaio
 14 novembre
 19 aprile
+3 maggio
 
 *
 
-40
+a
+
+7
 
 Entrata in vigore
 
@@ -2349,9 +2367,11 @@ Entrata in vigore
 2005
 2003
 1998
+2002
 2004
+2007
 2001
-2001
+2006 A
 2000
 2002
 2003
@@ -2364,7 +2384,6 @@ Entrata in vigore
 1999
 2000
 2005
-2002
 2003
 2002
 2004
@@ -2372,14 +2391,17 @@ Entrata in vigore
 2000
 2000
 2005
+2001
 
 16 marzo
 6 settembre
 26 gennaio
 29 dicembre
+29 dicembre
 1° dicembre
+5 dicembre
 29 dicembre
-29 dicembre
+22 giugno
 29 dicembre
 29 dicembre
 29 dicembre
@@ -2394,43 +2416,58 @@ Entrata in vigore
 4 ottobre
 29 dicembre
 29 dicembre
-29 dicembre
 9 maggio
 29 dicembre
 29 dicembre
 29 dicembre
 18 luglio
+29 dicembre
+
+2004
+2005
+2004
+2003
+2003
+2004
+2007
+2003
+2006
+2003
+2003
+2003
+2005
+2004
+2005
+2003
+2003
+2004
+2003
+2003
+2005
+2003
+2003
+2004
+2003
+2003
+2003
+2005
+2003
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi
-possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Per il Regno in Europa.
 
-2004
-2005
-2004
-2003
-2004
-2003
-2003
-2003
-2003
-2003
-2005
-2004
-2005
-2003
-2003
-2004
-2003
-2003
-2005
-2003
-2003
-2003
-2004
-2003
-2003
-2003
-2005
+RU 2004 1230, 2005 4791 e 2010 3501.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+41
+
+0.814.326
+
+42
+
+Protezione dell’equilibrio ecologico
