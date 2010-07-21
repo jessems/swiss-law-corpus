@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Internationales Übereinkommen vom 13. April 2005 zur Bekämpfung nuklearterroristischer Handlungen"
 lang: "de"
-version: "2009-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20091006/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20091006-de-pdf-a.pdf"
+version: "2010-07-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20100722/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20100722-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20083
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 14. November 2008
 
-(Stand am 6. Oktober 2009)
+(Stand am 22. Juli 2010)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Ziele und Grundsätze der Charta4 der Vereinten Nationen5 betreffend
@@ -463,14 +463,15 @@ den im Recht des ersuchten Staates vorgesehenen Bedingungen.
 abhängig machen, erkennen unter sich die in Artikel 2 genannten Straftaten als
 auslieferungsfähige Straftaten vorbehaltlich der im Recht des ersuchten Staates
 vorgesehenen Bedingungen an.
-4. Die in Artikel 2 genannten Straftaten werden für die Zwecke der Auslieferung
-zwischen Vertragsstaaten nötigenfalls so behandelt, als seien sie nicht nur an dem
+
 9
 
 0.353.23
 
 Auslieferung
 
+4. Die in Artikel 2 genannten Straftaten werden für die Zwecke der Auslieferung
+zwischen Vertragsstaaten nötigenfalls so behandelt, als seien sie nicht nur an dem
 Ort, an dem sie sich ereignet haben, sondern auch in den Hoheitsgebieten der Staaten begangen worden, die nach Artikel 9 Absätze 1 und 2 ihre Gerichtsbarkeit begründet haben.
 5. Die Bestimmungen aller Auslieferungsverträge und sonstigen Übereinkünfte über
 Auslieferung zwischen den Vertragsstaaten gelten hinsichtlich der in Artikel 2
@@ -616,8 +617,7 @@ beschafft oder ist kein Staat bereit, sie nach Absatz 3 entgegenzunehmen, so ist
 vorbehaltlich des Absatzes 3 Buchstabe19 b nach Konsultationen zwischen den
 beteiligten Staaten und gegebenenfalls zuständigen internationalen Organisationen
 ein gesonderter Beschluss über ihre Entsorgung zu treffen.
-5. Für die Zwecke der Absätze 1, 2, 3 und 4 kann der Vertragsstaat, in dessen Besitz
-sich das radioaktive Material, die Vorrichtung oder die Kernanlage befindet, andere
+
 17
 18
 19
@@ -632,6 +632,8 @@ Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
 
 0.353.23
 
+5. Für die Zwecke der Absätze 1, 2, 3 und 4 kann der Vertragsstaat, in dessen Besitz
+sich das radioaktive Material, die Vorrichtung oder die Kernanlage befindet, andere
 Vertragsstaaten, insbesondere die beteiligten Vertragsstaaten, und die zuständigen
 internationalen Organisationen, insbesondere die Internationale AtomenergieOrganisation, um Hilfe und Zusammenarbeit ersuchen. Die Vertragsstaaten und die
 zuständigen internationalen Organisationen werden aufgefordert, grösstmögliche
@@ -738,7 +740,7 @@ A, D: hier und im ganzen Artikel «Verwahrer».
 
 Auslieferung
 
-Geltungsbereich am 6. Oktober 200921
+Geltungsbereich am 22. Juli 201021
 Vertragsstaaten
 
 Ratifikation
@@ -746,7 +748,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Antigua und Barbuda
 Aserbaidschan*
+Bahrain*
 Bangladesch*
 Belarus
 Belgien*
@@ -759,6 +763,7 @@ El Salvador*
 Fidschi
 Finnland
 Gabun
+Georgien*
 Guinea-Bissau
 Indien*
 Japan
@@ -776,18 +781,19 @@ Luxemburg
 Libyen
 Liechtenstein
 Malawi
+Mali
+Marokko*
 Mauretanien
 Mazedonien
 Mexiko
 Moldau*
 Mongolei
-Nicaragua
-Niger
-Österreich
-Panama
 
+1. Dezember 2009 B
 28. Januar
 2009
+4. Mai
+2010 B
 7. Juni
 2007 B
 13. März
@@ -809,6 +815,8 @@ Panama
 2009
 1. Oktober
 2007
+23. April
+2010 B
 6. August
 2008 B
 1. Dezember 2006
@@ -838,6 +846,9 @@ Panama
 25. September 2009
 7. Oktober
 2009 B
+5. November 2009 B
+31. März
+2010
 28. April
 2008 B
 19. März
@@ -848,25 +859,19 @@ Panama
 2008
 6. Oktober
 2006
-25. Februar
-2009
-2. Juli
-2008 B
-14. September 2006
-21. Juni
-2007
 
+31. Dezember 2009
 27. Februar
 2009
+3. Juni
+2010
 7. Juli
 2007
 7. Juli
 2007
 1. November 2009
-25. Oktober
-2009
-24. Oktober
-2008
+25. Oktober 2009
+24. Oktober 2008
 7. Juli
 2007
 9. März
@@ -879,8 +884,9 @@ Panama
 2008
 12. Februar
 2009
-31. Oktober
-2007
+31. Oktober 2007
+23. Mai
+2010
 5. September 2008
 7. Juli
 2007
@@ -890,8 +896,7 @@ Panama
 7. Juli
 2007
 1. November 2007
-26. Oktober
-2008
+26. Oktober 2008
 7. Juli
 2007
 7. Juli
@@ -907,9 +912,11 @@ Panama
 1. November 2008
 21. Januar
 2009
-25. Oktober
-2009
+25. Oktober 2009
 6. November 2009
+5. Dezember 2009
+30. April
+2010
 28. Mai
 2008
 7. Juli
@@ -920,21 +927,13 @@ Panama
 2008
 7. Juli
 2007
-27. März
-2009
-1. August
-2008
-7. Juli
-2007
-21. Juli
-2007
 
 21
 
 16
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2009 508 5667 und 2010 3525. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
 
@@ -947,8 +946,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Nicaragua
+Niederlandeb
+Niger
+Österreich
+Panama
 Paraguay
 Peru
+Polen
 Rumänien
 Russland*
 Salomoninseln
@@ -956,8 +961,10 @@ Saudi-Arabien*
 Schweiz
 Serbien
 Slowakei
+Slowenien
 Spanien
 Sri Lanka
+St. Vincent und die Grenadinen*
 Südafrika
 Tschechische Republik
 Turkmenistan
@@ -969,10 +976,21 @@ Vereinigtes Königreich
 Zentralafrikanische Republik
 Zypern
 
+25. Februar
+2009
+30. Juni
+2010
+2. Juli
+2008 B
+14. September 2006
+21. Juni
+2007
 29. Januar
 2009
 29. Mai
 2009
+8. April
+2010
 24. Januar
 2007
 29. Januar
@@ -984,9 +1002,12 @@ Zypern
 26. September 2006
 23. März
 2006
+17. Dezember 2009
 22. Februar
 2007
 27. September 2007
+8. Juli
+2010 B
 9. Mai
 2007
 25. Juli
@@ -1006,16 +1027,27 @@ Zypern
 28. Januar
 2008
 
+27. März
+2009
+30. Juli
+2010
+1. August
+2008
+7. Juli
+2007
+21. Juli
+2007
 28. Februar
 2009
 28. Juni
 2009
+8. Mai
+2010
 7. Juli
 2007
 7. Juli
 2007
-24. Oktober
-2009
+24. Oktober 2009
 6. Januar
 2008
 14. November 2008
@@ -1023,26 +1055,27 @@ Zypern
 2007
 7. Juli
 2007
+16. Januar
+2010
 7. Juli
 2007
-27. Oktober
-2007
+27. Oktober 2007
+7. August
+2010
 7. Juli
 2007
 7. Juli
 2007
 27. April
 2008
-25. Oktober
-2007
+25. Oktober 2007
 7. Juli
 2007
 29. Mai
 2008
 9. Februar
 2008
-24. Oktober
-2009
+24. Oktober 2009
 20. März
 2008
 27. Februar
@@ -1051,12 +1084,11 @@ Zypern
 *
 
 a
+b
 
 Vorbehalte und Erklärungen
-(Die * im oben erwähnten Geltungsbereich umfassen nicht die Erklärungen aller
-Vertragsparteien (siehe Artikel 7 Absatz 4) zur Bezeichnung der zuständigen Behörden
-und Verbindungsstellen, die für die Übermittlung und den Empfang der in Artikel 7
-genannten Informationen verantwortlich sind.
+(Die * im oben erwähnten Geltungsbereich umfassen nicht die Erklärungen aller Vertragsparteien (siehe Artikel 7 Absatz 4) zur Bezeichnung der zuständigen Behörden und
+Verbindungsstellen, die für die Übermittlung und den Empfang der in Artikel 7 genannten Informationen verantwortlich sind.
 Die * im oben erwähnten Geltungsbereich umfassen auch nicht die Erklärungen aller
 Vertragsparteien (siehe Artikel 9 Absatz 3), die in Übereinstimmung mit Artikel 9
 Absatz 2 zur Begründung der Gerichtsbarkeit eines Staates nach innerstaatlichem Recht
@@ -1066,13 +1098,7 @@ jener der Schweiz. Die französischen und englischen Texte können auf der Inter
 der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereinkommen ist nicht auf die Färöer Inseln und auf Grönland anwendbar.
-
-Erklärungen der Schweiz
-Gemäss Artikel 7 Absatz 4 des Internationalen Übereinkommens zur Bekämpfung
-nuklearterroristischer Handlungen erklärt die Schweiz, dass für die Übermittlung
-und den Empfang der in Artikel 7 genannten Informationen die Einsatzzentrale des
-Bundesamts für Polizei, Nussbaumstrasse 29, CH-3003 Bern, Tel. +41 31 322 44 50,
-Fax +41 31 322 53 04, zuständig ist.
+Für das Königreich in Europa.
 
 17
 
@@ -1080,6 +1106,12 @@ Fax +41 31 322 53 04, zuständig ist.
 
 Auslieferung
 
+Erklärungen der Schweiz
+Gemäss Artikel 7 Absatz 4 des Internationalen Übereinkommens zur Bekämpfung
+nuklearterroristischer Handlungen erklärt die Schweiz, dass für die Übermittlung
+und den Empfang der in Artikel 7 genannten Informationen die Einsatzzentrale des
+Bundesamts für Polizei, Nussbaumstrasse 29, CH-3003 Bern, Tel. +41 31 322 44 50,
+Fax +41 31 322 53 04, zuständig ist.
 Gemäss Artikel 9 Absatz 3 des Internationalen Übereinkommens zur Bekämpfung
 nuklearterroristischer Handlungen erklärt die Schweiz, dass sie ihre Gerichtsbarkeit
 über die in Artikel 2 genannten Straftaten für Fälle gemäss Artikel 9 Absatz 2 Buchstabe a, b, d und e begründet. Bei Fällen gemäss Artikel 9 Absatz 2 Buchstabe c des
