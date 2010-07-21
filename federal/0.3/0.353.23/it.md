@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Convenzione internazionale del 13 aprile 2005 per la repressione degli atti di terrorismo nucleare"
 lang: "it"
-version: "2009-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20091006/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20091006-it-pdf-a.pdf"
+version: "2010-07-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20100722/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20100722-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 giugno 20083
 Strumenti di ratificazione depositati dalla Svizzera il 15 ottobre 2008
 Entrata in vigore per la Svizzera il 14 novembre 2008
 
-(Stato 6 ottobre 2009)
+(Stato 22 luglio 2010)
 
 Gli Stati Parte alla presente Convenzione,
 avendo presenti gli obiettivi e i principi dello Statuto delle Nazioni Unite4 relativi al
@@ -669,39 +669,43 @@ la sede dell’Organizzazione delle Nazioni Unite a New York, il 14 settembre 20
 
 Repressione degli atti di terrorismo nucleare. Conv. internazionale
 
-Campo d'applicazione il 6 ottobre 20095
+Campo d'applicazione il 22 luglio 20105
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Antigua e Barbuda
 Arabia Saudita*
 Austria
 Azerbaigian*
+Bahrein*
 Bangladesh*
 Belarus
 Belgio*
 Brasile
 Burundi
+Ceca, Repubblica
 Cipro
-Comores
+Comore
 Croazia
 Cuba*
 Danimarcaa
+Dominicana, Repubblica
 El Salvador*
-Emirati arabi uniti*
+Emirati Arabi Uniti*
+Figi
 Finlandia
 Gabon
+Georgia*
 Germania*
 Giappone
 Guinea-Bissau
 India*
-Isole Figi
 Kazakstan
 Kenya
 Kirghizistan
 Kiribati
-Ungheria
 Lettonia
 Libano
 Libia
@@ -710,38 +714,38 @@ Lituania
 Lussemburgo
 Macedonia
 Malawi
-Mauritania
-Messico
-Moldova*
-Mongolia
 
+1° dicembre
 7 dicembre
 14 settembre
 28 gennaio
+4 maggio
 7 giugno
 13 marzo
 2 ottobre
 25 settembre
 24 settembre
+25 luglio
 28 gennaio
 12 marzo
 30 maggio
 17 giugno
 20 marzo
+11 giugno
 27 novembre
 10 gennaio
+15 maggio
 13 gennaio
 1° ottobre
+23 aprile
 8 febbraio
 3 agosto
 6 agosto
 1° dicembre
-15 maggio
 31 luglio
 13 aprile
 2 ottobre
 26 settembre
-12 aprile
 25 luglio
 13 novembre
 22 dicembre
@@ -750,42 +754,42 @@ Mongolia
 2 ottobre
 19 marzo
 7 ottobre
-28 aprile
-27 giugno
-18 aprile
-6 ottobre
 
 5
 
 Entrata in vigore
 
+2009 A
 2007
 2006
 2009
+2010 A
 2007 A
 2007
 2009
 2009
 2008
+2006
 2008
 2007 A
 2007
 2009 A
 2007
+2008 A
 2006
+2008 A
 2008 A
 2009
 2007
+2010 A
 2008
 2007
 2008 A
 2006
-2008 A
 2008
 2006
 2007
 2008
-2007
 2006
 2006
 2008
@@ -794,93 +798,82 @@ Entrata in vigore
 2008
 2007
 2009 A
-2008 A
-2006
-2008
-2006
 
+31 dicembre 2009
 6 gennaio
+2008
 7 luglio
+2007
 27 febbraio
+2009
+3 giugno
+2010
 7 luglio
+2007
 7 luglio
-1° novembre
+2007
+1° novembre 2009
 25 ottobre
+2009
 24 ottobre
+2008
+7 luglio
+2007
 27 febbraio
+2008
 7 luglio
+2007
 7 luglio
+2007
 17 luglio
+2009
 7 luglio
+2007
+11 luglio
+2008
 7 luglio
+2007
 9 febbraio
-12 febbraio
-31 ottobre
-9 marzo
-2 settembre
-5 settembre
-7 luglio
+2008
 14 giugno
+2008
+12 febbraio
+2009
+31 ottobre
+2007
+23 maggio
+2010
+9 marzo
+2008
+2 settembre 2007
+5 settembre 2008
+7 luglio
+2007
 30 agosto
+2008
 7 luglio
-1° novembre
+2007
+1° novembre 2007
 26 ottobre
+2008
 7 luglio
+2007
 7 luglio
-7 luglio
+2007
 21 gennaio
+2009
 25 ottobre
+2009
 18 agosto
-1° novembre
+2007
+1° novembre 2008
 7 luglio
-6 novembre
-28 maggio
-7 luglio
-18 maggio
-7 luglio
+2007
+6 novembre 2009
 
-2008
-2007
-2009
-2007
-2007
-2009
-2009
-2008
-2008
-2007
-2007
-2009
-2007
-2007
-2008
-2009
-2007
-2008
-2007
-2008
-2007
-2008
-2008
-2007
-2007
-2008
-2007
-2007
-2007
-2009
-2009
-2007
-2008
-2007
-2009
-2008
-2007
-2008
-2007
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 2009 507 5667 e 2010 3525.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 15
 
@@ -893,124 +886,172 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Mali
+Marocco*
+Mauritania
+Messico
+Moldova*
+Mongolia
 Nicaragua
 Niger
-Uzbekistan*
+Paesi Bassib
 Panama
 Paraguay
 Perù
+Polonia
 Regno Unito
-Repubblica ceca
 Repubblica centrafricana
-Repubblica dominicana
 Romania
 Russia*
+Saint Vincent e Grenadine*
 Salomone, Isole
 Serbia
 Slovacchia
+Slovenia
 Spagna
 Sri Lanka
 Sudafrica
 Svizzera
 Turkmenistan
 Ukraina
+Ungheria
+Uzbekistan*
 
+5 novembre
+31 marzo
+28 aprile
+27 giugno
+18 aprile
+6 ottobre
 25 febbraio
 2 luglio
-29 aprile
+30 giugno
 21 giugno
 29 gennaio
 29 maggio
+8 aprile
 24 settembre
-25 luglio
 19 febbraio
-11 giugno
 24 gennaio
 29 gennaio
+8 luglio
 24 settembre
 26 settembre
 23 marzo
+17 dicembre
 22 febbraio
 27 settembre
 9 maggio
 15 ottobre
 28 marzo
 25 settembre
+12 aprile
+29 aprile
 
 *
 
 a
+b
+
+16
 
 Entrata in vigore
 
-2009
+2009 A
+2010
 2008 A
-2008 A
-2007
-2009
-2009
-2009
 2006
+2008
+2006
+2009
 2008 A
+2010
+2007
+2009
+2009
+2010
+2009
 2008 A
 2007
 2007
+2010 A
 2009 A
 2006
 2006
+2009
 2007
 2007
 2007
 2008
 2008 A
 2007
+2007
+2008 A
 
+5 dicembre
+30 aprile
+28 maggio
+7 luglio
+18 maggio
+7 luglio
 27 marzo
 1° agosto
-29 maggio
+30 luglio
 21 luglio
 28 febbraio
 28 giugno
+8 maggio
 24 ottobre
-7 luglio
 20 marzo
-11 luglio
 7 luglio
 7 luglio
+7 agosto
 24 ottobre
 7 luglio
 7 luglio
+16 gennaio
 7 luglio
 27 ottobre
 7 luglio
 14 novembre
 27 aprile
 25 ottobre
+7 luglio
+29 maggio
 
 2009
+2010
 2008
+2007
 2008
 2007
 2009
+2008
+2010
+2007
 2009
 2009
-2007
+2010
+2009
 2008
-2008
 2007
 2007
+2010
 2009
 2007
 2007
+2010
 2007
 2007
 2007
 2008
 2008
 2007
+2007
+2008
 
 Riserve e dichiarazioni.
-(Gli * del campo d'applicazione non comprendono le dichiarazioni di tutti gli Stati parte
+(Gli * del campo di applicazione non comprendono le dichiarazioni di tutti gli Stati parte
 (v. art. 7 par. 4) concernenti il nome dei loro organi e i centri di collegamento competenti
 incaricati di comunicare e ricevere le informazioni di cui all’art. 7.
 Gli * del campo di applicazione non comprendono nemmeno le dichiarazioni di tutti gli
@@ -1018,8 +1059,14 @@ Stati parte (v. art. 9 par. 3) concernenti la competenza che ogni Stato parte ha
 sulla base della sua legislazione nazionale, conformemente all’art. 9 par. 2).
 Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
 nella RU. I testi in francese e in inglese possono essere consultati sul sito Internet delle
-Nazioni Unite: http://treaties.un.org/ od ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Nazioni Unite: http://treaties.un.org/ od ottenuti presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 La Conv. non si applica alle Isole Färöer e alla Groenlandia.
+Per il Regno in Europa.
+
+Repressione degli atti di terrorismo nucleare. Conv. internazionale
+
+0.353.23
 
 Dichiarazioni della Svizzera
 Conformemente all’articolo 7 paragrafo 4 della Convenzione internazionale per la
@@ -1029,12 +1076,6 @@ all’articolo 7 è la Centrale operativa dell’Ufficio federale di polizia, Nu
 Conformemente all’articolo 9 paragrafo 3 della Convenzione internazionale per la
 repressione degli atti di terrorismo nucleare, la Svizzera dichiara che stabilisce la
 propria competenza in ambito penale in merito ai reati di cui all’articolo 2 della
-16
-
-Repressione degli atti di terrorismo nucleare. Conv. internazionale
-
-0.353.23
-
 Convenzione, nei casi previsti alle lettere a, b, d ed e dell’articolo 9 paragrafo 2. Nel
 caso della lettera c dell’articolo 9 paragrafo 2, la competenza è stabilita se l’autore si
 trova in Svizzera o vi è estradato.
