@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Übereinkommen Nr. 144 vom 21. Juni 1976 über dreigliedrige Beratungen zur Förderung der Durchführung internationaler Arbeitsnormen"
 lang: "de"
-version: "2007-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20070905/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20070905-de-pdf-a.pdf"
+version: "2010-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20100723/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20100723-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 20002
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. Juni 2000
 In Kraft getreten für die Schweiz am 28. Juni 2001
 
-(Stand am 5. September 2007)
+(Stand am 23. Juli 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 Die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -206,12 +206,11 @@ gleicher Weise massgebend.
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 5. September 20077
+Geltungsbereich am 23. Juli 20107
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -252,8 +251,6 @@ El Salvador
 Estland
 Fidschi
 Finnland
-Frankreich
-Französisch Guyanab
 
 25. März
 1982
@@ -323,10 +320,6 @@ Französisch Guyanab
 1998
 2. Oktober
 1978
-8. Juni
-1982
-8. Juni
-1982
 
 25. März
 1983
@@ -396,17 +389,14 @@ Französisch Guyanab
 1999
 2. Oktober
 1979
-8. Juni
-1983
-8. Juni
-1983
 
 7
 
 6
 
+AS 2003 1625, 2005 4447, 2008 33 und 2010 3539.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.822.724.4
 
@@ -416,11 +406,12 @@ internationaler Arbeitsnormen
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Frankreich
+Französisch Guyanab
 Französisch Polynesienb
 Guadeloupeb
 Martiniqueb
@@ -438,6 +429,7 @@ Indonesien
 Irak
 Irland
 Island
+Israel
 Italien
 Jamaika
 Japan
@@ -445,6 +437,7 @@ Jemen
 Jordanien
 Kasachstan
 Kenia
+Kirgisistan
 Kolumbien
 Kongo (Brazzaville)
 Kongo (Kinshasa)
@@ -457,14 +450,14 @@ Litauen
 Madagaskar
 Malawi
 Malaysia
+Mali
 Mauritius
-Mexiko
-Moldau
-Mongolei
-Montenegro
-Mosambik
-Namibia
+Mazedonien
 
+8. Juni
+1982
+8. Juni
+1982
 9. Mai
 1986
 8. Juni
@@ -497,6 +490,8 @@ Namibia
 1979
 30. Juni
 1981
+21. Januar
+2010
 18. Oktober
 1979
 23. Oktober
@@ -510,6 +505,8 @@ Namibia
 13. Dezember 2000
 6. Juni
 1990
+12. Januar
+2007
 9. November 1999
 26. November 1999
 20. Juni
@@ -530,20 +527,16 @@ Namibia
 1986
 14. Juni
 2002
+23. Januar
+2008
 14. Juni
 1994
-28. Juni
-1978
-12. August
-1996
-10. August
-1998
-3. Juni
-2006 N
-23. Dezember 1996
-3. Januar
-1995
+8. Dezember 2005
 
+8. Juni
+1983
+8. Juni
+1983
 9. Mai
 1986
 8. Juni
@@ -576,6 +569,8 @@ Namibia
 1980
 30. Juni
 1982
+21. Januar
+2011
 18. Oktober
 1980
 23. Oktober
@@ -589,6 +584,8 @@ Namibia
 13. Dezember 2001
 6. Juni
 1991
+12. Januar
+2008
 9. November 2000
 26. November 2000
 20. Juni
@@ -609,19 +606,11 @@ Namibia
 1987
 14. Juni
 2003
+23. Januar
+2009
 14. Juni
 1995
-28. Juni
-1979
-12. August
-1997
-10. August
-1999
-3. Juni
-2006
-23. Dezember 1997
-3. Januar
-1996
+8. Dezember 2006
 7
 
 0.822.724.4
@@ -631,11 +620,16 @@ Arbeitnehmerschutz
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Mexiko
+Moldau
+Mongolei
+Montenegro
+Mosambik
+Namibia
 Nepal
 Neuseeland*
 Nicaragua
@@ -674,13 +668,18 @@ Trinidad und Tobago
 Tschad
 Tschechische Republik
 Türkei
-Uganda
-Ukraine
-Ungarn
-Uruguay
-Venezuela
-Vereinigte Staaten
 
+28. Juni
+1978
+12. August
+1996
+10. August
+1998
+3. Juni
+2006 N
+23. Dezember 1996
+3. Januar
+1995
 21. März
 1995
 5. Juni
@@ -750,19 +749,18 @@ Vereinigte Staaten
 2000
 12. Juli
 1993
-13. Januar
-1994
-16. Mai
-1994
-4. Januar
-1994
-22. Mai
-1987
-17. Juni
-1983
-15. Juni
-1988
 
+28. Juni
+1979
+12. August
+1997
+10. August
+1999
+3. Juni
+2006
+23. Dezember 1997
+3. Januar
+1996
 21. März
 1996
 5. Juni
@@ -832,18 +830,6 @@ Vereinigte Staaten
 2001
 12. Juli
 1994
-13. Januar
-1995
-16. Mai
-1995
-4. Januar
-1995
-22. Mai
-1988
-17. Juni
-1984
-15. Juni
-1989
 
 8
 
@@ -855,9 +841,14 @@ internationaler Arbeitsnormen
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Venezuela
+Vereinigte Staaten
 Amerikanische Jungferninselnb
 Amerikanisch-Samoab
 Commonwealth der Nördlichen
@@ -866,18 +857,43 @@ Guamb
 Pazifik-Inseln unter amerikanischer Verwaltungb
 Puerto Ricob
 Vereinigtes Königreich
+Vietnam
 Zentralafrikanische Republik
 Zypern
 
+13. Januar
+16. Mai
+4. Januar
+22. Mai
+17. Juni
+15. Juni
 28. Februar
 28. Februar
 
+1994
+1994
+1994
+1987
+1983
+1988
 1989
 1989
 
+13. Januar
+16. Mai
+4. Januar
+22. Mai
+17. Juni
+15. Juni
 15. Juni
 15. Juni
 
+1995
+1995
+1995
+1988
+1984
+1989
 1989
 1989
 
@@ -896,24 +912,28 @@ Zypern
 28. Februar
 28. Februar
 15. Februar
+9. Juni
 5. Juni
 28. Juni
 
 1989
 1989
 1977
+2008
 2006
 1977
 
 15. Juni
 15. Juni
 16. Mai
+9. Juni
 5. Juni
 28. Juni
 
 1989
 1989
 1978
+2009
 2007
 1978
 
@@ -931,20 +951,20 @@ Vorbehalte und Erklärungen
 Australien
 Australien erklärt, dass das Abkommen auf die Norfolkinsel nicht anwendbar ist.
 Dänemark
-Dänemark erklärt, dass das Abkommen auf die Färöerinsel und Grönland nicht
-anwendbar ist.
+Dänemark erklärt, dass das Abkommen auf die Färöer-Inseln und Grönland nicht anwendbar ist.
 Hongkong
 In Anwendung des Artikels 3 des Abkommens betreffend Hongkong die Besondere
 Verwaltungsregion (SAR): «während Arbeitgeber und Arbeitnehmer mit sechs Mitgliedern auf jeder Seite im Labour Advisory Board vertreten sind werden Fünf der
 Arbeitgebervertreter von ihren jeweiligen Verbänden frei benannt und Fünf der
 Arbeitnehmervertreter alle zwei Jahre von den Arbeitnehmergewerkschaften in geheimer Wahl bestimmt. Die restlichen Mitglieder werden vom Gouverneur unmittelbar benannt».
-Neuseeland
-Neuseeland erklärt, dass das Abkommen auf Tokelau nicht anwendbar ist.
 
 9
 
 0.822.724.4
 
-10
-
 Arbeitnehmerschutz
+
+Neuseeland
+Neuseeland erklärt, dass das Abkommen auf Tokelau nicht anwendbar ist.
+
+10

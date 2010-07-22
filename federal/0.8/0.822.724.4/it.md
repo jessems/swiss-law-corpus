@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Convenzione n. 144 del 21 giugno 1976 concernente le consultazioni tripartite destinate a promuovere l'attuazione di norme internazionali del lavoro"
 lang: "it"
-version: "2007-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20070905/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20070905-it-pdf-a.pdf"
+version: "2010-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20100723/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20100723-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 9 marzo 20002
 Ratificata dalla Svizzera con strumenti scambiati il 28 giugno 2000
 Entrata in vigore per la Svizzera il 28 giugno 2001
 
-(Stato 5 settembre 2007)
+(Stato 23 luglio 2010)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -41,6 +41,8 @@ dopo aver esaminato il quarto oggetto all’ordine del giorno della sessione, in
 internazionali del lavoro», e dopo aver deciso di adottare talune proposte concernenti
 le consultazioni tripartite destinate a promuovere l’attuazione delle norme internazionali del lavoro;
 dopo aver deciso che siffatte proposte dovrebbero assumere la forma di una Convenzione internazionale,
+adotta, questo ventunesimo giorno di giugno millenovecentosettantasei, la Convenzione seguente, denominata Convenzione sulle consultazioni tripartite destinate a
+promuovere l’attuazione di norme internazionali del lavoro, 1976.
 
 RU 2003 1620; FF 2000 277
 1
@@ -59,8 +61,6 @@ RS 0.822.719.9
 
 Tutela dei lavoratori
 
-adotta, questo ventunesimo giorno di giugno millenovecentosettantasei, la Convenzione seguente, denominata Convenzione sulle consultazioni tripartite destinate a
-promuovere l’attuazione di norme internazionali del lavoro, 1976.
 Art. 1
 Nella presente Convenzione, per «organizzazioni rappresentative» s’intendono le
 organizzazioni più rappresentative dei datori di lavoro e dei lavoratori, che godono del
@@ -87,18 +87,16 @@ accordi adeguati per il finanziamento di qualsiasi formazione necessaria delle p
 partecipanti alle procedure.
 Art. 5
 1. Le procedure di cui alla presente Convenzione devono prevedere consultazioni su:
-a)
+
+5
 
 2
+
+a)
 
 le risposte dei governi ai questionari sui punti iscritti all’ordine del giorno
 della Conferenza internazionale del lavoro e i commenti dei governi riguardo
 ai progetti di testi che devono essere discussi dalla Conferenza;
-
-Consultazioni tripartite destinate a promuovere l’attuazione di norme
-internazionali del lavoro
-
-0.822.724.4
 
 b)
 
@@ -106,6 +104,13 @@ le proposte da presentare all’autorità o alle autorità competenti in conness
 con la presentazione delle convenzioni e raccomandazioni, conformemente
 all’articolo 19 della Costituzione dell’Organizzazione internazionale del
 lavoro5;
+
+RS 0.820.1
+
+Consultazioni tripartite destinate a promuovere l’attuazione di norme
+internazionali del lavoro
+
+0.822.724.4
 
 c)
 
@@ -143,10 +148,11 @@ Art. 9
 scadenza di un periodo di dieci anni dopo la data della messa in vigore iniziale della
 Convenzione, mediante un atto comunicato al Direttore generale dell’Ufficio internazionale del lavoro e registrato dal medesimo. La denuncia ha effetto solo un anno
 dopo essere stata registrata.
-
-5
-
-RS 0.820.1
+2. Qualsiasi Membro che ha ratificato la presente Convenzione, il quale, entro il
+termine di un anno dopo la scadenza del periodo di dieci anni indicato nel presente
+articolo, è vincolato per un nuovo periodo decennale e, successivamente, potrà
+denunciare la presente Convenzione alla scadenza di ogni periodo di dieci anni, alle
+condizioni previste nel presente articolo.
 
 3
 
@@ -154,11 +160,6 @@ RS 0.820.1
 
 Tutela dei lavoratori
 
-2. Qualsiasi Membro che ha ratificato la presente Convenzione, il quale, entro il
-termine di un anno dopo la scadenza del periodo di dieci anni indicato nel presente
-articolo, è vincolato per un nuovo periodo decennale e, successivamente, potrà
-denunciare la presente Convenzione alla scadenza di ogni periodo di dieci anni, alle
-condizioni previste nel presente articolo.
 Art. 10
 1. Il Direttore generale dell’Ufficio internazionale del lavoro notificherà a tutti i
 Membri dell’Organizzazione internazionale del lavoro la registrazione di ogni ratifica
@@ -192,6 +193,7 @@ presente Convenzione cesserebbe d’essere aperta alla ratifica dei Membri.
 2. La presente Convenzione rimane comunque in vigore nella sua forma e nel suo
 tenore per i Membri che l’hanno ratificata e che non ratificano la Convenzione
 emendata.
+
 6
 
 4
@@ -213,7 +215,7 @@ I testi francese e inglese della presente Convenzione fanno parimenti fede.
 
 Tutela dei lavoratori
 
-Campo d’applicazione il 5 settembre 20077
+Campo d'applicazione il 23 luglio 20107
 Stati partecipanti
 
 Ratifica
@@ -235,7 +237,7 @@ Belarus
 Belgio
 Belize
 Benin
-Bosnia ed Erzegovina
+Bosnia e Erzegovina
 Botswana
 Brasile
 Bulgaria
@@ -253,12 +255,11 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Danimarca*
 Dominica
 Dominicana, Repubblica
 Ecuador
-Egitto
 
 30 giugno
 12 luglio
@@ -298,7 +299,6 @@ Egitto
 29 aprile
 15 giugno
 23 novembre
-25 marzo
 
 7
 
@@ -344,7 +344,6 @@ Entrata in vigore
 2002
 1999
 1979
-1982
 
 30 giugno
 12 luglio
@@ -384,7 +383,6 @@ Entrata in vigore
 29 aprile
 15 giugno
 23 novembre
-25 marzo
 
 2000
 1994
@@ -424,10 +422,10 @@ Entrata in vigore
 2003
 2000
 1980
-1983
 
+RU 2003 1625, 2005 4447, 2008 33 e 2010 3539.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/trattati).
 
 Consultazioni tripartite destinate a promuovere l’attuazione di norme
 internazionali del lavoro
@@ -438,6 +436,7 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Egitto
 El Salvador
 Estonia
 Figi
@@ -467,21 +466,21 @@ Indonesia
 Iraq
 Irlanda
 Islanda
+Israele
 Italia
 Kazakstan
 Kenya
+Kirghizistan
 Kuwait
 Lesotho
 Lettonia
 Liberia
 Lituania
+Macedonia
 Madagascar
 Malawi
-Malaysia
-Maurizio
-Messico
-Moldova
 
+25 marzo
 15 giugno
 22 marzo
 18 maggio
@@ -511,25 +510,25 @@ Moldova
 11 settembre
 22 giugno
 30 giugno
+21 gennaio
 18 ottobre
 13 dicembre
 6 giugno
+12 gennaio
 15 agosto
 27 gennaio
 25 luglio
 25 marzo
 26 settembre
+8 dicembre
 22 aprile
 1° ottobre
-14 giugno
-14 giugno
-28 giugno
-12 agosto
 
 0.822.724.4
 
 Entrata in vigore
 
+1982
 1995
 1994
 1998
@@ -559,21 +558,21 @@ Entrata in vigore
 1978
 1979
 1981
+2010
 1979
 2000
 1990
+2007
 2000
 1998
 1994
 2003
 1994
+2005
 1997
 1986
-2002
-1994
-1978
-1996
 
+25 marzo
 15 giugno
 22 marzo
 18 maggio
@@ -603,21 +602,21 @@ Entrata in vigore
 11 settembre
 22 giugno
 30 giugno
+21 gennaio
 18 ottobre
 13 dicembre
 6 giugno
+12 gennaio
 15 agosto
 27 gennaio
 25 luglio
 25 marzo
 26 settembre
+8 dicembre
 22 aprile
 1° ottobre
-14 giugno
-14 giugno
-28 giugno
-12 agosto
 
+1983
 1996
 1995
 1999
@@ -647,20 +646,19 @@ Entrata in vigore
 1979
 1980
 1982
+2011
 1980
 2001
 1991
+2008
 2001
 1999
 1995
 2004
 1995
+2006
 1998
 1987
-2003
-1995
-1979
-1997
 7
 
 0.822.724.4
@@ -673,6 +671,11 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Malaysia
+Mali
+Maurizio
+Messico
+Moldova
 Mongolia
 Montenegro
 Mozambico
@@ -689,7 +692,7 @@ Perù
 Polonia
 Portogallo
 Regno Unito
-Repubblica Centrafricana
+Rep. Centrafricana
 Romania
 Saint Kitts e Nevis
 San Marino
@@ -712,11 +715,12 @@ Samoa americaneb
 Territorio sotto tutela delle Isole
 del Pacificob
 Sudafrica
-Suriname
-Svezia
-Svizzera
-Swaziland
 
+14 giugno
+23 gennaio
+14 giugno
+28 giugno
+12 agosto
 10 agosto
 3 giugno
 23 dicembre
@@ -748,6 +752,11 @@ Swaziland
 17 marzo
 15 giugno
 
+2002
+2008
+1994
+1978
+1996
 1998
 2006 S
 1996
@@ -779,6 +788,11 @@ Swaziland
 1994
 1988
 
+14 giugno
+23 gennaio
+14 giugno
+28 giugno
+12 agosto
 10 agosto
 3 giugno
 23 dicembre
@@ -810,6 +824,11 @@ Swaziland
 17 marzo
 15 giugno
 
+2003
+2009
+1995
+1979
+1997
 1999
 2006
 1997
@@ -867,31 +886,15 @@ Swaziland
 
 28 febbraio
 18 febbraio
-16 novembre
-16 maggio
-28 giugno
-5 giugno
 
 1989
 2003
-1979
-1977
-2000
-1981
 
 15 giugno
 18 febbraio
-16 novembre
-16 maggio
-28 giugno
-5 giugno
 
 1989
 2004
-1980
-1978
-2001
-1982
 
 8
 
@@ -906,6 +909,10 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Suriname
+Svezia
+Svizzera
+Swaziland
 Tanzania
 Togo
 Trinidad e Tobago
@@ -915,10 +922,15 @@ Uganda
 Ungheria
 Uruguay
 Venezuela
+Vietnam
 Yemen
 Zambia
 Zimbabwe
 
+16 novembre
+16 maggio
+28 giugno
+5 giugno
 30 maggio
 8 novembre
 7 giugno
@@ -928,6 +940,7 @@ Zimbabwe
 4 gennaio
 22 maggio
 17 giugno
+9 giugno
 15 giugno
 4 dicembre
 14 dicembre
@@ -940,6 +953,10 @@ b
 
 Entrata in vigore
 
+1979
+1977
+2000
+1981
 1983
 1983
 1995
@@ -949,10 +966,15 @@ Entrata in vigore
 1994
 1987
 1983
+2008
 2000
 1978
 1989
 
+16 novembre
+16 maggio
+28 giugno
+5 giugno
 30 maggio
 8 novembre
 7 giugno
@@ -962,10 +984,15 @@ Entrata in vigore
 4 gennaio
 22 maggio
 17 giugno
+9 giugno
 15 giugno
 4 dicembre
 14 dicembre
 
+1980
+1978
+2001
+1982
 1984
 1984
 1996
@@ -975,6 +1002,7 @@ Entrata in vigore
 1995
 1988
 1984
+2009
 2001
 1979
 1990
@@ -996,13 +1024,14 @@ rimanenti sono scelti direttamente dal capo dell’Esecutivo».
 Danimarca
 La Danimarca dichiara che la convenzione non si applica alle Isole Färöer e alla
 Groenlandia.
-Nuova Zelanda
-La Nuova Zelanda dichiara che la convenzione non si applica alle Tokelau.
 
 9
 
 0.822.724.4
 
-10
-
 Tutela dei lavoratori
+
+Nuova Zelanda
+La Nuova Zelanda dichiara che la convenzione non si applica alle Tokelau.
+
+10
