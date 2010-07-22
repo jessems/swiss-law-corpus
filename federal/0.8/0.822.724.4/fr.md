@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Convention n<sup>o</sup> 144 du 21 juin 1976 concernant les consultations tripartites destinées à promouvoir la mise en uvre des normes internationales du travail"
 lang: "fr"
-version: "2007-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20070905/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20070905-fr-pdf-a.pdf"
+version: "2010-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20100723/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20100723-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,9 @@ Approuvée par l’Assemblée fédérale le 9 mars 20001
 Instrument de ratification déposé par la Suisse le 28 juin 2000
 Entrée en vigueur pour la Suisse le 28 juin 2001
 
-(Etat le 5 septembre 2007)
+(Etat le 23
+
+juillet 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -201,13 +203,7 @@ foi.
 
 (Suivent les signatures)
 
-5
-
-0.822.724.4
-
-Protection des travailleurs
-
-Champ d’application le 5 septembre 20076
+Champ d’application le 23 juillet 20106
 Etats parties
 
 Ratification
@@ -238,21 +234,6 @@ Bulgarie
 Burkina Faso
 Burundi
 Chili
-Chine
-Hong Kong* a
-Macaob
-Chypre
-Colombie
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Sud)
-Costa Rica
-Côte d’Ivoire
-Danemark*
-Djibouti
-Dominique
-Egypte
-El Salvador
 
 18 février
 30 juin
@@ -278,23 +259,6 @@ El Salvador
 25 juillet
 10 octobre
 29 juillet
-2 novembre
-6 juin
-20 décembre
-28 juin
-9 novembre
-26 novembre
-20 juin
-15 novembre
-29 juillet
-5 juin
-6 juin
-28 février
-29 avril
-25 mars
-15 juin
-
-6
 
 6
 
@@ -324,21 +288,6 @@ Entrée en vigueur
 2001
 1997
 1992
-1990
-1997
-1999
-1977
-1999
-1999
-2001
-1999
-1981
-1987
-1978
-2005
-2002
-1982
-1995
 
 18 février
 30 juin
@@ -364,21 +313,6 @@ Entrée en vigueur
 25 juillet
 10 octobre
 29 juillet
-2 novembre
-1er juillet
-20 décembre
-28 juin
-9 novembre
-26 novembre
-20 juin
-15 novembre
-29 juillet
-5 juin
-6 juin
-28 février
-29 avril
-25 mars
-15 juin
 
 2004
 2000
@@ -404,29 +338,16 @@ Entrée en vigueur
 2002
 1998
 1993
-1991
-1997
-1999
-1978
-2000
-2000
-2002
-2000
-1982
-1988
-1979
-2006
-2003
-1983
-1996
 
+RO 2003 1625, 2005 4447, 2008 33 et 2010 3539.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
-Consultations tripartites destinées à promouvoir la mise en oeuvre des normes
-internationales du travail
+5
 
 0.822.724.4
+
+Protection des travailleurs
 
 Etats parties
 
@@ -434,8 +355,21 @@ Ratification
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Chine
+Hong Kong* a
+Macaob
+Chypre
+Colombie
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Sud)
+Costa Rica
+Côte d’Ivoire
+Danemark*
+Djibouti
+Dominique
+Egypte
+El Salvador
 Equateur
 Espagne
 Estonie
@@ -465,36 +399,82 @@ Guatemala
 Guinée
 Guyana
 Hongrie
-Inde
-Indonésie
-Iraq
-Irlande
-Islande
-Italie
-Jamaïque
-Japon
-Jordanie
-Kazakhstan
-Kenya
-Koweït
-Lesotho
-Lettonie
 
+2 novembre
+6 juin
+20 décembre
+28 juin
+9 novembre
+26 novembre
+20 juin
+15 novembre
+29 juillet
+5 juin
+6 juin
+28 février
+29 avril
+25 mars
+15 juin
 23 novembre
 13 février
 22 mars
 15 juin
 
+1990
+1997
+1999
+1977
+1999
+1999
+2001
+1999
+1981
+1987
+1978
+2005
+2002
+1982
+1995
 1979
 1984
 1994
 1988
 
+2 novembre
+1er juillet
+20 décembre
+28 juin
+9 novembre
+26 novembre
+20 juin
+15 novembre
+29 juillet
+5 juin
+6 juin
+28 février
+29 avril
+25 mars
+15 juin
 23 novembre
 13 février
 22 mars
 15 juin
 
+1991
+1997
+1999
+1978
+2000
+2000
+2002
+2000
+1982
+1988
+1979
+2006
+2003
+1983
+1996
 1980
 1985
 1995
@@ -542,20 +522,6 @@ Lettonie
 16 octobre
 10 janvier
 4 janvier
-27 février
-17 octobre
-11 septembre
-22 juin
-30 juin
-18 octobre
-23 octobre
-14 juin
-5 août
-13 décembre
-6 juin
-15 août
-27 janvier
-25 juillet
 
 1989
 1998
@@ -574,20 +540,6 @@ Lettonie
 1989
 1995
 1983 S
-1994
-1978
-1990
-1978
-1979
-1981
-1979
-1996
-2002
-2003
-2000
-1990
-2000
-1998
 1994
 
 15 juin
@@ -608,20 +560,6 @@ Lettonie
 16 octobre
 10 janvier
 4 janvier
-27 février
-17 octobre
-11 septembre
-22 juin
-30 juin
-18 octobre
-23 octobre
-14 juin
-5 août
-13 décembre
-6 juin
-15 août
-27 janvier
-25 juillet
 
 1989
 1999
@@ -641,25 +579,13 @@ Lettonie
 1996
 1983
 1995
-1979
-1991
-1979
-1980
-1982
-1980
-1997
-2003
-2004
-2001
-1991
-2001
-1999
-1995
-7
 
-0.822.724.4
+6
 
-Protection des travailleurs
+Entrée en vigueur
+
+Consultations tripartites destinées à promouvoir la mise en oeuvre des normes
+internationales du travail
 
 Etats parties
 
@@ -667,11 +593,29 @@ Ratification
 Déclaration de
 succession (S)
 
+Inde
+Indonésie
+Iraq
+Irlande
+Islande
+Israël
+Italie
+Jamaïque
+Japon
+Jordanie
+Kazakhstan
+Kenya
+Kirghizistan
+Koweït
+Lesotho
+Lettonie
 Libéria
 Lituanie
+Macédoine
 Madagascar
 Malaisie
 Malawi
+Mali
 Maurice
 Mexique
 Moldova
@@ -692,31 +636,30 @@ Pérou
 Philippines
 Pologne
 Portugal
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
-Royaume-Uni
-Saint-Kitts-et-Nevis
-Saint-Marin
-Sao Tomé-et-Principe
-Sénégal
-Serbie-et-Monténégro
-Seychelles
-Sierra Leone
-Slovaquie
-Sri Lanka
-Suède
-Suisse
-Suriname
-Swaziland
-Syrie
 
+27 février
+17 octobre
+11 septembre
+22 juin
+30 juin
+21 janvier
+18 octobre
+23 octobre
+14 juin
+5 août
+13 décembre
+6 juin
+12 janvier
+15 août
+27 janvier
+25 juillet
 25 mars
 26 septembre
+8 décembre
 22 avril
 14 juin
 1er octobre
+23 janvier
 14 juin
 28 juin
 12 août
@@ -737,35 +680,34 @@ Syrie
 10 juin
 15 mars
 9 janvier
-5 juin
-15 juin
-9 octobre
-9 décembre
-15 février
-12 octobre
-23 mai
-17 juin
-19 novembre
-13 mai
-28 octobre
-21 janvier
-10 février
-17 mars
-16 mai
-28 juin
-16 novembre
-5 juin
-28 mai
 
-8
+0.822.724.4
 
 Entrée en vigueur
 
+1978
+1990
+1978
+1979
+1981
+2010
+1979
+1996
+2002
+2003
+2000
+1990
+2007
+2000
+1998
+1994
 2003
 1994
+2005
 1997
 2002
 1986
+2008
 1994
 1978
 1996
@@ -786,31 +728,30 @@ Entrée en vigueur
 1991
 1993
 1981
-2006
-1999
-2000
-1992
-1977
-2000
-1985
-1992
-2004
-2005
-2005
-1985
-1997
-1994
-1977
-2000
-1979
-1981
-1985
 
+27 février
+17 octobre
+11 septembre
+22 juin
+30 juin
+21 janvier
+18 octobre
+23 octobre
+14 juin
+5 août
+13 décembre
+6 juin
+12 janvier
+15 août
+27 janvier
+25 juillet
 25 mars
 26 septembre
+8 décembre
 22 avril
 14 juin
 1er octobre
+23 janvier
 14 juin
 28 juin
 12 août
@@ -831,31 +772,30 @@ Entrée en vigueur
 10 juin
 15 mars
 9 janvier
-5 juin
-15 juin
-9 octobre
-9 décembre
-16 mai
-12 octobre
-23 mai
-17 juin
-19 novembre
-13 mai
-28 octobre
-21 janvier
-10 février
-17 mars
-16 mai
-28 juin
-16 novembre
-5 juin
-28 mai
 
+1979
+1991
+1979
+1980
+1982
+2011
+1980
+1997
+2003
+2004
+2001
+1991
+2008
+2001
+1999
+1995
 2004
 1995
+2006
 1998
 2003
 1987
+2009
 1995
 1979
 1997
@@ -876,6 +816,162 @@ Entrée en vigueur
 1992
 1994
 1982
+7
+
+0.822.724.4
+
+Protection des travailleurs
+
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni
+Saint-Kitts-et-Nevis
+Saint-Marin
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Slovaquie
+Sri Lanka
+Suède
+Suisse
+Suriname
+Swaziland
+Syrie
+Tanzanie
+Tchad
+Togo
+Trinité-et-Tobago
+Turquie
+Ukraine
+Uruguay
+Venezuela
+Vietnam
+Yémen
+Zambie
+Zimbabwe
+
+5 juin
+15 juin
+9 octobre
+9 décembre
+15 février
+12 octobre
+23 mai
+17 juin
+19 novembre
+13 mai
+28 octobre
+21 janvier
+10 février
+17 mars
+16 mai
+28 juin
+16 novembre
+5 juin
+28 mai
+30 mai
+7 janvier
+8 novembre
+7 juin
+12 juillet
+16 mai
+22 mai
+17 juin
+9 juin
+15 juin
+4 décembre
+14 décembre
+
+*
+a
+b
+
+Entrée en vigueur
+
+2006
+1999
+2000
+1992
+1977
+2000
+1985
+1992
+2004
+2005
+2005
+1985
+1997
+1994
+1977
+2000
+1979
+1981
+1985
+1983
+1998
+1983
+1995
+1993
+1994
+1987
+1983
+2008
+2000
+1978
+1989
+
+5 juin
+15 juin
+9 octobre
+9 décembre
+16 mai
+12 octobre
+23 mai
+17 juin
+19 novembre
+13 mai
+28 octobre
+21 janvier
+10 février
+17 mars
+16 mai
+28 juin
+16 novembre
+5 juin
+28 mai
+30 mai
+7 janvier
+8 novembre
+7 juin
+12 juillet
+16 mai
+22 mai
+17 juin
+9 juin
+15 juin
+4 décembre
+14 décembre
+
+Réserves et déclarations, voir ci-après.
+Applicable avec modifications.
+Applicable sans modification.
+
+Réserves et déclarations
+Australie
+L’Australie déclare que la convention n’est pas applicable aux Iles Norfolk.
+
+8
+
 2007
 2000
 2001
@@ -895,72 +991,6 @@ Entrée en vigueur
 1980
 1982
 1986
-
-Consultations tripartites destinées à promouvoir la mise en oeuvre des normes
-internationales du travail
-
-Etats parties
-
-Ratification
-Déclaration de
-succession (S)
-
-Tanzanie
-Tchad
-Togo
-Trinité-et-Tobago
-Turquie
-Ukraine
-Uruguay
-Venezuela
-Yémen
-Zambie
-Zimbabwe
-
-30 mai
-7 janvier
-8 novembre
-7 juin
-12 juillet
-16 mai
-22 mai
-17 juin
-15 juin
-4 décembre
-14 décembre
-
-*
-a
-b
-
-0.822.724.4
-
-Entrée en vigueur
-
-1983
-1998
-1983
-1995
-1993
-1994
-1987
-1983
-2000
-1978
-1989
-
-30 mai
-7 janvier
-8 novembre
-7 juin
-12 juillet
-16 mai
-22 mai
-17 juin
-15 juin
-4 décembre
-14 décembre
-
 1984
 1999
 1984
@@ -969,17 +999,16 @@ Entrée en vigueur
 1995
 1988
 1984
+2009
 2001
 1979
 1990
 
-Réserves et déclarations, voir ci-après.
-Applicable avec modifications.
-Applicable sans modification.
+Consultations tripartites destinées à promouvoir la mise en oeuvre des normes
+internationales du travail
 
-Réserves et déclarations
-Australie
-L’Australie déclare que la convention n’est pas applicable aux Iles Norfolk.
+0.822.724.4
+
 Danemark
 Le Danemark déclare que la convention n’est pas applicable aux Iles Féroé et au
 Groenland.
