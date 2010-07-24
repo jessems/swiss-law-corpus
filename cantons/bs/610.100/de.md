@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.100"
 title: "Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/11713/de"
+version: "2010-07-25"
+source: "https://www.lexfind.ch/tolv/11714/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3007"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ zuständigen Organ gefassten Beschluss oder Entscheid beruht.
 Diese Verfassung ist aufgehoben. Massgebend ist jetzt die Verfassung des Kantons Basel-Stadt vom 23. 3. 2005 (SG 111.100).
 
 1
-1. 1. 2008 78
+1. 10. 2010 85
 
 610.100
 
@@ -54,7 +54,7 @@ Finanzordnung
 Haushaltführung2)
 § 4.2) Die Nettoschuldenquote des Kantons, definiert als Nettoschuld
 des Kantons relativ zum Bruttoinlandprodukt der Schweiz, darf nicht
-mehr als 7,5 Promille betragen.
+mehr als 6,5 Promille betragen.
 2
 Liegt die Nettoschuldenquote im Vorjahr über dem zulässigen Wert
 gemäss Abs. 1, darf die Budgetvorgabe für das Folgejahr für den Ordentlichen Nettoaufwand gegenüber der Budgetvorgabe für das laufende Jahr um höchstens die Novemberteuerung des laufenden Jahres
@@ -82,8 +82,9 @@ Für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Ano
 
 2
 
-§ 4 samt Titel in der Fassung des GRB vom 7. 12. 2005 (wirksam seit 9. 7. 2006;
-Ratschlag Nr. 03.0155.01 [9220], Kommissionsbericht Nr. 03.0155.02).
+§ 4: Titel und Abs. 2–4 in der Fassung des GRB vom 7. 12. 2005 (wirksam seit 9.
+7. 2006; Ratschlag Nr. 03.0155.01 [9220], Kommissionsbericht Nr. 03.0155.02);
+Abs. 1 in der Fassung des GRB vom 10. 6. 2010 (wirksam seit 25. 7. 2010, Geschäftsnummer 10.0544).
 
 Finanzhaushaltgesetz
 
@@ -129,7 +130,7 @@ Der Bilanzfehlbetrag besteht aus jenem Teil der Verpflichtungen, der
 die Vermögenswerte übersteigt.
 
 3
-1. 1. 2008 78
+1. 10. 2010 85
 
 610.100
 
@@ -222,7 +223,7 @@ der Kosten- und Leistungsabgrenzung vorgenommen werden, sind nur
 in der Kostenrechnung zu berücksichtigen.
 
 5
-1. 1. 2008 78
+1. 10. 2010 85
 
 610.100
 
@@ -314,7 +315,7 @@ Höhe der Ausgabe ohne Berücksichtigung der Drittleistungen nach
 den Gesamtausgaben.
 
 7
-1. 1. 2008 78
+1. 10. 2010 85
 
 610.100
 
@@ -396,7 +397,7 @@ Regierungsrates bis spätestens Ende April einen ausdrücklichen Kreditübertrag
 Bei über mehrere Jahre verteilten Krediten wird nur die letzte Jahresquote übertragen.
 
 9
-1. 1. 2008 78
+1. 10. 2010 85
 
 610.100
 
@@ -484,7 +485,7 @@ Spezialvorschriften bestehen.
 Nr. 06.2111.01).
 
 11
-1. 1. 2008 78
+1. 10. 2010 85
 
 610.100
 
@@ -565,7 +566,7 @@ mit einer Laufzeit von höchstens zwölf Monaten, insbesondere zur vorübergehen
 (wirksam seit 2. 11. 2003).
 
 13
-1. 1. 2008 78
+1. 10. 2010 85
 
 610.100
 
@@ -617,4 +618,4 @@ Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
 wird auf den 1. Januar 1998 wirksam.
 
 15
-1. 1. 2008 78
+1. 10. 2010 85
