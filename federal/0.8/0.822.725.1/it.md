@@ -4,8 +4,8 @@ sr: "0.822.725.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/334_334_334"
 title: "Convenzione n. 151 del 27 giugno 1978 concernente la protezione del diritto d'associazione e le procedure di determinazione delle condizioni d'impiego nella funzione pubblica"
 lang: "it"
-version: "2004-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20041230/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20041230-it-pdf-a.pdf"
+version: "2010-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20100726/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20100726-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 16 dicembre 19802
 Ratificata con strumenti depositati dalla Svizzera il 3 marzo 1981
 Entrata in vigore per la Svizzera il 3 marzo 1982
 
-(Stato 19 aprile 2005)
+(Stato 26 luglio 2010)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale
@@ -86,8 +86,7 @@ Art. 2
 Ai fini della presente convenzione, l’espressione «agente pubblico» designa qualsiasi persona alla quale s’applica questa convenzione giusta il suo articolo 1.
 Art. 3
 Ai fini della presente convenzione, l’espressione «organizzazione d’agenti pubblici»
-designa qualsiasi organizzazione, qualunque sia la sua composizione, volta a
-promuovere e difendere gli interessi degli agenti pubblici.
+designa qualsiasi organizzazione, qualunque sia la sua composizione, volta a promuovere e difendere gli interessi degli agenti pubblici.
 
 2
 
@@ -114,8 +113,7 @@ appartenenza a un’organizzazione d’agenti pubblici o della sua partecipazion
 Art. 5
 1. Le organizzazioni d’agenti pubblici devono fruire di una completa autonomia nei
 confronti delle autorità pubbliche.
-2. Le organizzazioni d’agenti pubblici devono beneficiare di una protezione adeguata contro qualsiasi atto d’ingerenza da parte delle autorità pubbliche nella loro
-formazione, funzionamento ed amministrazione.
+2. Le organizzazioni d’agenti pubblici devono beneficiare di una protezione adeguata contro qualsiasi atto d’ingerenza da parte delle autorità pubbliche nella loro formazione, funzionamento ed amministrazione.
 3. Sono segnatamente assimilati agli atti d’ingerenza, giusta il presente articolo, i
 provvedimenti tendenti a promuovere la creazione d’organizzazioni d’agenti pubblici dominate da un’autorità pubblica, o a sostenere organizzazioni d’agenti pubblici
 con mezzi finanziari o altri, nell’intento di porre tali organizzazioni sotto il controllo
@@ -169,8 +167,7 @@ Le ratificazioni formali della presente convenzione saranno comunicate al Dirett
 generale dell’Ufficio internazionale del Lavoro e da esso registrate.
 Art. 11
 1. La presente convenzione vincolerà solamente i Membri dell’Organizzazione
-internazionale del Lavoro la cui ratificazione sarà stata registrata dal Direttore
-generale.
+internazionale del Lavoro la cui ratificazione sarà stata registrata dal Direttore generale.
 4
 
 Protezione del diritto d’associazione e le procedure di determinazione
@@ -225,8 +222,7 @@ già sia entrata in vigore;
 
 b)
 
-a decorrere dalla data dell’entrata in vigore della nuova convenzione, la
-presente cesserebbe d’essere aperta alla ratificazione dei Membri.
+a decorrere dalla data dell’entrata in vigore della nuova convenzione, la presente cesserebbe d’essere aperta alla ratificazione dei Membri.
 
 2. La presente convenzione rimane in vigore, nella sua forma e tenore, per i Membri
 che l’avessero ratificata e che non ratificassero la convenzione sulla revisione.
@@ -240,23 +236,21 @@ delle condizioni d’impiego nella funzione pubblica
 
 0.822.725.1
 
-Campo d'applicazione il 30 dicembre 2004
+Campo d'applicazione il 26 luglio 20106
 Stati partecipanti
 
 Ratifica
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
 Albania
 Antigua e Barbuda
 Argentina
 Armenia
 Azerbaigian
+Belarus
 Belgio
 Belize
-Bielorussia
 Botswana
 Ciad
 Cile
@@ -266,7 +260,9 @@ Cipro
 Colombia
 Cuba
 Danimarca
+El Salvador
 Finlandia
+Gabon
 Georgia
 Ghana
 Grecia
@@ -282,23 +278,15 @@ Paesi Bassi
 Perù
 Polonia
 Portogallo
-Regno Unito
-Gibilterra
-Guernesey
-Isola di Man
-Sant'Elena
-San Marino
-Seicelle
-Spagna
 
 30 giugno
 16 settembre
 21 gennaio
 29 luglio
 11 marzo
+8 settembre
 21 maggio
 22 giugno
-8 settembre
 22 dicembre
 7 gennaio
 17 luglio
@@ -308,9 +296,9 @@ Spagna
 1987
 1994
 1993
+1997
 1991
 1999
-1997
 1997
 1998
 2000
@@ -320,9 +308,9 @@ Spagna
 21 gennaio
 29 luglio
 11 marzo
+8 settembre
 21 maggio
 22 giugno
-8 settembre
 22 dicembre
 7 gennaio
 17 luglio
@@ -332,9 +320,9 @@ Spagna
 1988
 1995
 1994
+1998
 1992
 2000
-1998
 1998
 1999
 2001
@@ -344,7 +332,9 @@ Spagna
 8 dicembre
 29 dicembre
 5 giugno
+6 settembre
 25 febbraio
+1° ottobre
 10 ottobre
 27 maggio
 29 luglio
@@ -360,21 +350,15 @@ Spagna
 27 ottobre
 26 luglio
 9 gennaio
-19 marzo
-11 agosto
-12 maggio
-18 febbraio
-11 agosto
-19 aprile
-23 novembre
-18 settembre
 
 1997
 1981
 2000
 1980
 1981
+2006
 1980
+2009
 2003
 1986
 1996
@@ -390,21 +374,15 @@ Spagna
 1980
 1982
 1981
-1980
-1980
-1981
-1997
-1980
-1988
-1999
-1984
 
 1° luglio
 6 luglio
 8 dicembre
 29 dicembre
 5 giugno
+6 settembre
 25 febbraio
+1° ottobre
 10 ottobre
 27 maggio
 29 luglio
@@ -420,21 +398,15 @@ Spagna
 27 ottobre
 26 luglio
 9 gennaio
-19 marzo
-11 agosto
-12 maggio
-18 febbraio
-11 agosto
-19 aprile
-23 novembre
-18 settembre
 
 1997
 1982
 2001
 1981
 1982
+2007
 1981
+2010
 2004
 1987
 1997
@@ -450,14 +422,15 @@ Spagna
 1981
 1983
 1982
-1981
-1980
-1981
-1997
-1980
-1989
-2000
-1985
+
+6
+
+Entrata in vigore
+
+RU 1982 340, 1983 620, 1985 305, 1986 1194, 1989 1423, 2005 1775 e 2010 3541.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 7
 
 0.822.725.1
@@ -470,6 +443,16 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Regno Unito
+Gibilterra
+Guernesey
+Isola di Man
+Sant'Elena
+San Marino
+São Tomé e Príncipe
+Seicelle
+Slovacchia
+Spagna
 Suriname
 Svezia
 Svizzera
@@ -478,6 +461,16 @@ Ungheria
 Uruguay
 Zambia
 
+19 marzo
+11 agosto
+12 maggio
+18 febbraio
+11 agosto
+19 aprile
+4 maggio
+23 novembre
+22 febbraio
+18 settembre
 29 settembre
 11 giugno
 3 marzo
@@ -492,6 +485,16 @@ a
 
 Entrata in vigore
 
+1980
+1980
+1981
+1997
+1980
+1988
+2005
+1999
+2010
+1984
 1981
 1979
 1981
@@ -500,6 +503,16 @@ Entrata in vigore
 1989
 1980
 
+19 marzo
+11 agosto
+12 maggio
+18 febbraio
+11 agosto
+19 aprile
+4 maggio
+23 novembre
+22 febbraio
+18 settembre
 29 settembre
 25 febbraio
 3 marzo
@@ -508,6 +521,16 @@ Entrata in vigore
 19 giugno
 19 agosto
 
+1981
+1980
+1981
+1997
+1980
+1989
+2006
+2000
+2011
+1985
 1982
 1981
 1982
@@ -516,7 +539,8 @@ Entrata in vigore
 1990
 1981
 
-Dal 3 feb. 1981 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una
-Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 6 giu. 1997 la Conv. è applicabile dal 1° lug. 1997 anche alla RAS
-Hong Kong.
+Dal 3 feb. 1981 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 6 giu. 1997 la Conv. è applicabile dal 1° lug. 1997
+anche alla RAS Hong Kong.
