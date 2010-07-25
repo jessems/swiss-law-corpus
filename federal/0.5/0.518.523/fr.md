@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocole additionnel du 8 décembre 2005 aux Conventions de Genève du 12 août 1949 relatif à l'adoption d'un signe distinctif additionnel (Protocole III) (avec annexe)"
 lang: "fr"
-version: "2009-09-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20090917/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20090917-fr-pdf-a.pdf"
+version: "2010-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20100726/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20100726-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 14 juillet 2006
 Entré en vigueur pour la Suisse le 14 janvier 2007
 
-(Etat le 17 septembre 2009)
+(Etat le 26 juillet 2010)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -338,7 +338,7 @@ Incorporation selon l’art. 3
 
 Protection des victimes de la guerre
 
-Champ d’application le 17 septembre 20098
+Champ d’application le 26 juillet 20108
 Etats parties
 
 Ratification
@@ -363,7 +363,9 @@ Fidji
 Finlande
 France
 Géorgie
+Grèce
 Guatemala
+Guyana
 Honduras
 Hongrie
 Islande
@@ -381,9 +383,6 @@ Nicaragua
 Norvège
 Ouganda
 Paraguay
-Pays-Basa
-Antilles-néerlandaises
-Arubab
 
 6 février
 17 juin
@@ -405,7 +404,9 @@ Arubab
 14 janvier
 17 juillet
 19 mars
+26 octobre
 14 mars
+21 septembre
 8 décembre
 15 novembre
 4 août
@@ -423,9 +424,6 @@ Arubab
 13 juin
 21 mai
 13 octobre
-13 décembre
-13 décembre
-13 décembre
 
 8
 
@@ -453,7 +451,9 @@ Entrée en vigueur
 2009
 2009
 2007
+2009
 2008
+2009 A
 2006
 2006
 2006
@@ -471,9 +471,6 @@ Entrée en vigueur
 2006
 2008 A
 2008
-2006
-2006
-2006
 
 6 août
 17 décembre
@@ -495,7 +492,9 @@ Entrée en vigueur
 14 juillet
 17 janvier
 19 septembre
+26 avril
 14 septembre
+21 mars
 8 juin
 15 mai
 4 février
@@ -513,9 +512,6 @@ Entrée en vigueur
 14 janvier
 21 novembre
 13 avril
-13 juin
-13 juin
-13 juin
 
 2008
 2009
@@ -537,28 +533,28 @@ Entrée en vigueur
 2009
 2010
 2007
+2010
 2008
+2010
 2007
-2007
-2007
-2008
-2009
-2009
 2007
 2007
 2008
 2009
 2009
+2007
+2007
+2008
+2009
+2009
 2009
 2007
 2009
 2007
 2008
 2009
-2007
-2007
-2007
 
+RO 2007 196 3929, 2008 665, 2009 2547, 2010 29 et 3529.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -570,23 +566,35 @@ Etats parties
 
 Ratification
 
+Pays-Basa
+Antilles-néerlandaises
+Arubab
 Philippines
+Pologne
 République dominicaine
 République tchèque
+Royaume-Uni
 Saint-Marin
 Singapour
 Slovaquie
 Slovénie
 Suisse
+Ukraine
 
+13 décembre
+13 décembre
+13 décembre
 22 août
+26 octobre
 1er avril
 23 mai
+23 octobre
 22 juin
 7 juillet
 30 mai
 10 mars
 14 juillet
+19 janvier
 
 *
 
@@ -596,31 +604,49 @@ b
 Entrée en vigueur
 
 2006
+2006
+2006
+2006
+2009
 2009
 2007
+2009
 2007
 2008
 2007
 2008
 2006
+2010
 
+13 juin
+13 juin
+13 juin
 22 février
+26 avril
 1er octobre
 23 novembre
+23 avril
 22 décembre
 7 janvier
 30 novembre
 10 septembre
 14 janvier
+19 juillet
 
 2007
+2007
+2007
+2007
+2010
 2009
 2007
+2010
 2007
 2009
 2007
 2008
 2007
+2010
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes pourront être consultés
