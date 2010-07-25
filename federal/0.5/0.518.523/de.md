@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Zusatzprotokoll vom 8. Dezember 2005 zu den Genfer Abkommen vom 12. August 1949 über die Annahme eines zusätzlichen Schutzzeichens (Protokoll III)"
 lang: "de"
-version: "2009-09-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20090917/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20090917-de-pdf-a.pdf"
+version: "2010-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20100726/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20100726-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. Juli 2006
 In Kraft getreten für die Schweiz am 14. Januar 2007
 
-(Stand am 17. September 2009)
+(Stand am 26. Juli 2010)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -105,7 +105,7 @@ gegenwärtigen Zeichen vorübergehend verwenden, sofern dadurch ihr Schutz erhö
 werden kann.
 2
 
-Annahme eines zusätzlichen Schutzzeichens - Prot. III
+Annahme eines zusätzlichen Schutzzeichens. Prot. III
 
 Art. 3
 
@@ -219,7 +219,7 @@ späteren Zeitpunkt ratifiziert oder ihm beitritt, tritt es sechs Monate nach Hi
 
 4
 
-Annahme eines zusätzlichen Schutzzeichens - Prot. III
+Annahme eines zusätzlichen Schutzzeichens. Prot. III
 
 Art. 12
 
@@ -312,7 +312,7 @@ beglaubigte Abschriften.
 
 SR 0.120
 
-Annahme eines zusätzlichen Schutzzeichens - Prot. III
+Annahme eines zusätzlichen Schutzzeichens. Prot. III
 
 0.518.523
 Anhang
@@ -336,7 +336,7 @@ Einfügung in Übereinstimmung mit Art. 3
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 17. September 20099
+Geltungsbereich am 26. Juli 20109
 Vertragsstaaten
 
 Ratifikation
@@ -360,7 +360,9 @@ Fidschi
 Finnland
 Frankreich
 Georgien
+Griechenland
 Guatemala
+Guyana
 Honduras
 Island
 Israel*
@@ -380,10 +382,6 @@ Niederlandea
 Arubab
 Niederländische Antillen
 Norwegen
-Österreich
-Paraguay
-Philippinen
-San Marino
 
 6. Februar
 2008 B
@@ -415,8 +413,11 @@ San Marino
 2009
 19. März
 2007
+26. Oktober
+2009
 14. März
 2008
+21. September 2009 B
 8. Dezember 2006
 4. August
 2006
@@ -448,14 +449,6 @@ San Marino
 13. Dezember 2006
 13. Juni
 2006
-3. Juni
-2009
-13. Oktober
-2008
-22. August
-2006
-22. Juni
-2007
 
 6. August
 2008
@@ -485,7 +478,11 @@ San Marino
 17. Januar
 2010
 19. September 2007
+26. April
+2010
 14. September 2008
+21. März
+2010
 8. Juni
 2007
 4. Februar
@@ -521,23 +518,18 @@ San Marino
 2007
 14. Januar
 2007
-3. Dezember 2009
-13. April
-2009
-22. Februar
-2007
-22. Dezember 2007
 
 9
 
 8
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
+AS 2007 196 3929, 2008 665, 2009 2547, 2010 29 und 3529.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 0.518.523
 
-Annahme eines zusätzlichen Schutzzeichens - Prot. III
+Annahme eines zusätzlichen Schutzzeichens. Prot. III
 
 Vertragsstaaten
 
@@ -546,16 +538,33 @@ Beitritt (B)
 
 Inkrafttreten
 
+Österreich
+Paraguay
+Philippinen
+Polen
+San Marino
 Schweiz
 Singapur
 Slowakei
 Slowenien
 Tschechische Republik
 Uganda
+Ukraine
 Ungarn
 Vereinigte Staaten
+Vereinigtes Königreich
 Zypern
 
+3. Juni
+2009
+13. Oktober
+2008
+22. August
+2006
+26. Oktober
+2009
+22. Juni
+2007
 14. Juli
 2006
 7. Juli
@@ -568,11 +577,23 @@ Zypern
 2007
 21. Mai
 2008 B
+19. Januar
+2010
 15. November 2006
 8. März
 2007
+23. Oktober
+2009
 27. November 2007
 
+3. Dezember 2009
+13. April
+2009
+22. Februar
+2007
+26. April
+2010
+22. Dezember 2007
 14. Januar
 2007
 7. Januar
@@ -581,9 +602,13 @@ Zypern
 10. September 2008
 23. November 2007
 21. November 2008
+19. Juli
+2010
 15. Mai
 2007
 8. September 2007
+23. April
+2010
 27. Mai
 2008
 
