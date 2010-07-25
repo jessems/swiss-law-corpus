@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocollo aggiuntivo dell' 8 dicembre 2005 alle Convenzioni di Ginevra del 12 agosto 1949 relativo all'adozione di un segno distintivo addizionale (Protocollo III)"
 lang: "it"
-version: "2009-09-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20090917/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20090917-it-pdf-a.pdf"
+version: "2010-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20100726/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20100726-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 24 marzo 20062
 Strumento di ratifica depositato dalla Svizzera il 14 luglio 2006
 Entrato in vigore per la Svizzera il 14 gennaio 2007
 
-(Stato 17 settembre 2009)
+(Stato 26 luglio 2010)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -335,7 +335,7 @@ Incorporazione secondo l’art. 3
 
 Protezione delle vittime della guerra
 
-Campo d’applicazione il 17 settembre 20099
+Campo d’applicazione il 26 luglio 20109
 Stati partecipanti
 
 Ratifica
@@ -363,7 +363,9 @@ Finlandia
 Francia
 Georgia
 Germania
+Grecia
 Guatemala
+Guyana
 Honduras
 Islanda
 Israele*
@@ -401,7 +403,9 @@ Norvegia
 17 luglio
 19 marzo
 17 giugno
+26 ottobre
 14 marzo
+21 settembre
 8 dicembre
 4 agosto
 22 novembre
@@ -445,7 +449,9 @@ Entrata in vigore
 2009
 2007
 2009
+2009
 2008
+2009 A
 2006
 2006
 2007
@@ -483,7 +489,9 @@ Entrata in vigore
 17 gennaio
 19 settembre
 17 dicembre
+26 aprile
 14 settembre
+21 marzo
 8 giugno
 4 febbraio
 22 maggio
@@ -499,8 +507,9 @@ Entrata in vigore
 2 ottobre
 14 gennaio
 
-Una versione del campo di applicazione aggiornata è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 2007 196 3929, 2008 665, 2009 2547, 2010 29 e 3529.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 2008
 2010
@@ -524,7 +533,9 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 2010
 2007
 2009
+2010
 2008
+2010
 2007
 2007
 2008
@@ -549,29 +560,35 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Polonia
 Paesi Bassia
 Antille Olandesi
 Arubab
 Paraguay
+Regno Unito
 San Marino
 Singapore
 Slovacchia
 Slovenia
 Stati Uniti
 Svizzera
+Ucraina
 Uganda
 Ungheria
 
+26 ottobre
 13 dicembre
 13 dicembre
 13 dicembre
 13 ottobre
+23 ottobre
 22 giugno
 7 luglio
 30 maggio
 10 marzo
 8 marzo
 14 luglio
+19 gennaio
 21 maggio
 15 novembre
 
@@ -582,42 +599,51 @@ b
 
 Entrata in vigore
 
+2009
 2006
 2006
 2006
 2008
+2009
 2007
 2008
 2007
 2008
 2007
 2006
+2010
 2008 A
 2006
 
+26 aprile
 13 giugno
 13 giugno
 13 giugno
 13 aprile
+23 aprile
 22 dicembre
 7 gennaio
 30 novembre
 10 settembre
 8 settembre
 14 gennaio
+19 luglio
 21 novembre
 15 maggio
 
+2010
 2007
 2007
 2007
 2009
+2010
 2007
 2009
 2007
 2008
 2007
 2007
+2010
 2008
 2007
 
