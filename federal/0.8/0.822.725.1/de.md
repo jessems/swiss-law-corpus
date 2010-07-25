@@ -4,8 +4,8 @@ sr: "0.822.725.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/334_334_334"
 title: "Übereinkommen Nr. 151 vom 27. Juni 1978 über den Schutz des Vereinigungsrechtes und über Verfahren zur Festsetzung der Beschäftigungsbedingungen im öffentlichen Dienst"
 lang: "de"
-version: "2004-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20041230/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20041230-de-pdf-a.pdf"
+version: "2010-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20100726/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20100726-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 16. Dezember 19802
 Schweizerische Ratifikationsurkunde hinterlegt am 3. März 1981
 In Kraft getreten für die Schweiz am 3. März 1982
 
-(Stand am 19. April 2005)
+(Stand am 26. Juli 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -164,7 +164,7 @@ zwischen den Parteien oder durch unabhängige und unparteiische Verfahren, wie
 Vermittlung, Schlichtung und Schiedsverfahren, anzustreben, deren Einführung in
 einer Weise erfolgt, dass die beteiligten Parteien ihnen Vertrauen entgegenbringen.
 
-Teil Vl.
+Teil VI.
 Bürgerliche und politische Rechte
 Art. 9
 Die öffentlich Bediensteten müssen, wie andere Arbeitnehmer, die bürgerlichen und
@@ -209,8 +209,6 @@ und Kündigungen, die ihm von den Mitgliedern der Organisation mitgeteilt werden
 2. Der Generaldirektor wird die Mitglieder der Organisation, wenn er ihnen von der
 Eintragung der zweiten Ratifikation, die ihm mitgeteilt wird, Kenntnis gibt, auf den
 Zeitpunkt aufmerksam machen, in dem dieses Übereinkommen in Kraft tritt.
-Art. 14
-Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der
 
 5
 
@@ -218,6 +216,8 @@ Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsek
 
 Arbeitnehmerschutz
 
+Art. 14
+Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der
 Vereinten Nationen5 vollständige Auskünfte über alle von ihm nach Massgabe der
 vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
 Art. 15
@@ -253,19 +253,18 @@ gleicher Weise massgebend.
 
 SR 0.120
 
+0.822.725.1
+
 Schutz des Vereinigungsrechtes und über Verfahren zur Festsetzung
 der Beschäftigungsbedingungen im öffentlichen Dienst
 
-0.822.725.1
-
-Geltungsbereich am 30. Dezember 2004
+Geltungsbereich am 26. Juli 20106
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Albanien
 Antigua und Barbuda
@@ -280,7 +279,9 @@ Chile
 China
 Hongkonga
 Dänemark
+El Salvador
 Finnland
+Gabun
 Georgien
 Ghana
 Griechenland
@@ -300,14 +301,9 @@ Polen
 Portugal
 Sambia
 San Marino
+São Tomé und Príncipe
 Schweden
 Schweiz
-Seychellen
-Spanien
-Suriname
-Tschad
-Türkei
-Ungarn
 
 30. Juni
 1999
@@ -349,8 +345,11 @@ Ungarn
 1997
 5. Juni
 1981
+6. September 2006
 25. Februar
 1980
+1. Oktober
+2009
 10. Oktober
 2003
 27. Mai
@@ -386,26 +385,22 @@ Ungarn
 1980
 19. April
 1988
+4. Mai
+2005
 11. Juni
 1979
 3. März
 1981
-23. November 1999
-18. September 1984
-29. September 1981
-7. Januar
-1998
-12. Juli
-1993
-4. Januar
-1994
 
 1. Juli
 1997
 5. Juni
 1982
+6. September 2007
 25. Februar
 1981
+1. Oktober
+2010
 10. Oktober
 2004
 27. Mai
@@ -441,19 +436,19 @@ Ungarn
 1981
 19. April
 1989
+4. Mai
+2006
 25. Februar
 1981
 3. März
 1982
-23. November 2000
-18. September 1985
-29. September 1982
-7. Januar
-1999
-12. Juli
-1994
-4. Januar
-1995
+
+6
+
+AS 1982 340, 1983 620, 1985 305, 1986 1194, 1989 1423, 2005 1775 und 2010 3541.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
 7
 
 0.822.725.1
@@ -463,9 +458,17 @@ Arbeitnehmerschutz
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Seychellen
+Slowakei
+Spanien
+Suriname
+Tschad
+Türkei
+Ungarn
 Uruguay
 Vereinigtes Königreich
 Gibraltar
@@ -474,43 +477,61 @@ Insel Man
 St. Helena
 Zypern
 
+23. November 1999
+22. Februar
+2010
+18. September 1984
+29. September 1981
+7. Januar
+1998
+12. Juli
+1993
+4. Januar
+1994
 19. Juni
+1989
 19. März
+1980
 11. August
+1980
 12. Mai
+1981
 18. Februar
+1997
 11. August
+1980
 6. Juli
+1981
+
+23. November 2000
+22. Februar
+2011
+18. September 1985
+29. September 1982
+7. Januar
+1999
+12. Juli
+1994
+4. Januar
+1995
+19. Juni
+1990
+19. März
+1981
+11. August
+1980
+12. Mai
+1981
+18. Februar
+1997
+11. August
+1980
+6. Juli
+1982
 
 a
 
 8
-
-In-Kraft-Treten
-
-1989
-1980
-1980
-1981
-1997
-1980
-1981
-
-19. Juni
-19. März
-11. August
-12. Mai
-18. Februar
-11. August
-6. Juli
-
-1990
-1981
-1980
-1981
-1997
-1980
-1982
 
 Vom 3. Febr. 1981 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
