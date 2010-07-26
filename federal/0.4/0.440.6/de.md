@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Übereinkommen vom 17. Oktober 2003 zur Bewahrung des immateriellen Kulturerbes"
 lang: "de"
-version: "2009-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20091230/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20091230-de-pdf-a.pdf"
+version: "2010-07-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20100727/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20100727-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008
 In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 30. Dezember 2009)
+(Stand am 27. Juli 2010)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Bildung,
 Wissenschaft und Kultur,
@@ -60,10 +60,9 @@ SR 0.103.2
 
 0.440.6
 
-Kunst.Kultur
+Kunst. Kultur
 
-der Schaffung, bei der Bewahrung, bei der Pflege und bei der fortwährenden Neuerschaffung des immateriellen Kulturerbes spielen und auf diese Weise einen
-Beitrag zur Bereicherung der kulturellen Vielfalt und der menschlichen Kreativität
+der Schaffung, bei der Bewahrung, bei der Pflege und bei der fortwährenden Neuerschaffung des immateriellen Kulturerbes spielen und auf diese Weise einen Beitrag zur Bereicherung der kulturellen Vielfalt und der menschlichen Kreativität
 leisten;
 eingedenk der grossen Wirkung der Aktivitäten der UNESCO zur Schaffung normativer Instrumente für den Schutz des Kulturerbes, insbesondere des Übereinkommens zum Schutz des Kultur- und Naturerbes der Welt von 19725;
 weiterhin eingedenk der Tatsache, dass bis anhin kein verbindliches multilaterales
@@ -168,18 +167,19 @@ Art. 3
 Bezug zu anderen internationalen Rechtsinstrumenten
 
 Kein Teil dieses Übereinkommens kann dahingehend ausgelegt werden:
-a)
 
-dass hierdurch der Status der im Rahmen des Übereinkommens zum Schutz
-des Kultur- und Naturerbes der Welt von 1972 zum Welterbe erklärten Güter
-geändert oder das Niveau des Schutzes dieser Güter verringert wird, mit
 3
 
 0.440.6
 
-Kunst.Kultur
+Kunst. Kultur
 
-denen ein Element des immateriellen Kulturerbes in einem direkten Zusammenhang steht; oder
+a)
+
+dass hierdurch der Status der im Rahmen des Übereinkommens zum Schutz
+des Kultur- und Naturerbes der Welt von 1972 zum Welterbe erklärten Güter
+geändert oder das Niveau des Schutzes dieser Güter verringert wird, mit denen ein Element des immateriellen Kulturerbes in einem direkten Zusammenhang steht; oder
+
 b)
 
 dass hierdurch die Rechte und Pflichten der Vertragsstaaten berührt werden,
@@ -219,13 +219,13 @@ Wahl und Amtszeit der Mitgliedstaaten des Komitees
 3. Die Amtszeit der Hälfte der Mitgliedstaaten des Komitees, die bei der ersten
 Wahl bestellt werden, ist jedoch auf zwei Jahre begrenzt. Diese Staaten werden bei
 der ersten Wahl durch Los ermittelt.
-4. Alle zwei Jahre wird die Hälfte der Mitgliedstaaten des Komitees von der Vollversammlung neu gewählt.
 4
 
 Bewahrung des immateriellen Kulturerbes
 
 0.440.6
 
+4. Alle zwei Jahre wird die Hälfte der Mitgliedstaaten des Komitees von der Vollversammlung neu gewählt.
 5. Sie wählt ausserdem so viele Mitgliedstaaten des Komitees wie nötig, um freie
 Plätze zu besetzen.
 6. Ein Mitgliedstaat des Komitees kann nicht für zwei aufeinander folgende Amtszeiten gewählt werden.
@@ -280,15 +280,15 @@ Arbeitsweise des Komitees
 erstattet ihr über alle seine Tätigkeiten und Entscheidungen Bericht.
 2. Das Komitee gibt sich eine Geschäftsordnung, die mit Zweidrittelmehrheit seiner
 Mitglieder verabschiedet wird.
-3. Das Komitee kann beratende ad hoc-Gremien zeitlich befristet einsetzen, die es
-zur Wahrnehmung seiner Aufgaben für erforderlich hält.
 
 5
 
 0.440.6
 
-Kunst.Kultur
+Kunst. Kultur
 
+3. Das Komitee kann beratende ad hoc-Gremien zeitlich befristet einsetzen, die es
+zur Wahrnehmung seiner Aufgaben für erforderlich hält.
 4. Das Komitee kann Organisationen des öffentlichen oder privaten Rechts oder
 natürliche Personen, die nachgewiesene Kompetenzen auf den verschiedenen Gebieten des immateriellen Kulturerbes besitzen, zur Beratung spezifischer Fragen an
 seine Sitzungen einladen.
@@ -352,8 +352,7 @@ Vertragsstaat Anstrengungen:
 a)
 
 eine allgemeine Politik zu verfolgen, die darauf gerichtet ist, die Funktion
-des immateriellen Kulturerbes in der Gesellschaft aufzuwerten und die
-Bewahrung dieses Erbes in Programmplanungen einzubeziehen;
+des immateriellen Kulturerbes in der Gesellschaft aufzuwerten und die Bewahrung dieses Erbes in Programmplanungen einzubeziehen;
 
 b)
 
@@ -390,15 +389,14 @@ breite Öffentlichkeit, insbesondere für junge Menschen,
 ii) speziellen Bildungs- und Trainingsprogrammen in den betreffenden
 Gemeinschaften und Gruppen,
 iii) Ausbildungsaktivitäten im Bereich der Bewahrung des immateriellen
-Kulturerbes, insbesondere zur Verwaltung und wissenschaftlichen
-Erforschung, und
+Kulturerbes, insbesondere zur Verwaltung und wissenschaftlichen Erforschung, und
 iv) informellen Formen der Wissensweitergabe;
 
 7
 
 0.440.6
 
-Kunst.Kultur
+Kunst. Kultur
 
 b)
 
@@ -460,10 +458,10 @@ Programme, Projekte und Aktivitäten zur Bewahrung
 des immateriellen Kulturerbes
 
 1. Auf der Grundlage der von den Vertragsstaaten vorgelegten Vorschläge und
-anhand der Kriterien, die von ihm festgelegt und von der Vollversammlung genehmigt werden, wählt das Komitee zur Bewahrung des Erbes in regelmässigen
-Abständen Programme, Projekte und Aktivitäten mit einem nationalen, subregionalen oder regionalen Charakter aus, die seiner Meinung nach die Grundsätze und
-Ziele dieses Übereinkommens am besten widerspiegeln, und berücksichtigt hierbei
-die besonderen Bedürfnisse der Entwicklungsländer.
+anhand der Kriterien, die von ihm festgelegt und von der Vollversammlung genehmigt werden, wählt das Komitee zur Bewahrung des Erbes in regelmässigen Abständen Programme, Projekte und Aktivitäten mit einem nationalen, subregionalen
+oder regionalen Charakter aus, die seiner Meinung nach die Grundsätze und Ziele
+dieses Übereinkommens am besten widerspiegeln, und berücksichtigt hierbei die
+besonderen Bedürfnisse der Entwicklungsländer.
 2. Zu diesem Zweck nimmt es die von den Vertragsstaaten gestellten Anträge auf
 internationale Unterstützung für die Erarbeitung dieser Vorschläge entgegen, prüft
 und genehmigt sie.
@@ -510,7 +508,7 @@ jedes andere Ziel, welches das Komitee für notwendig erachtet.
 0.440.6
 Art. 21
 
-Kunst.Kultur
+Kunst. Kultur
 
 Formen der internationalen Unterstützung
 
@@ -550,9 +548,9 @@ Art. 22
 
 Bedingungen der internationalen Unterstützung
 
-1. Das Komitee legt das Prüfungsverfahren für die Anträge auf internationale
-Unterstützung fest und spezifiziert die im Antrag vorzulegenden Angaben, darunter
-die geplanten Massnahmen, die erforderlichen Interventionen und die voraussichtlichen Kosten.
+1. Das Komitee legt das Prüfungsverfahren für die Anträge auf internationale Unterstützung fest und spezifiziert die im Antrag vorzulegenden Angaben, darunter die
+geplanten Massnahmen, die erforderlichen Interventionen und die voraussichtlichen
+Kosten.
 2. In dringenden Fällen ist der Antrag auf Unterstützung vom Komitee vorrangig zu
 prüfen.
 3. Um einen Beschluss zu fassen, führt das Komitee die Untersuchungen und Konsultationen durch, die es für erforderlich hält.
@@ -562,8 +560,7 @@ Anträge auf internationale Unterstützung
 
 1. Jeder Vertragsstaat kann beim Komitee einen Antrag auf internationale Unterstützung für die Bewahrung des in seinem Hoheitsgebiet befindlichen immateriellen
 Kulturerbes stellen.
-2. Ein solcher Antrag kann auch von zwei oder mehreren Staaten gemeinsam
-gestellt werden.
+2. Ein solcher Antrag kann auch von zwei oder mehreren Staaten gemeinsam gestellt werden.
 3. Der Antrag muss die in Artikel 22 Absatz 1 bezeichneten Angaben und die
 erforderlichen Dokumente enthalten.
 Art. 24
@@ -572,15 +569,16 @@ Rolle der Empfängerstaaten
 
 1. Gemäss den Bestimmungen dieses Übereinkommens treffen der Empfängerstaat
 und das Komitee eine Vereinbarung über die bewilligte internationale Unterstützung.
-2. In der Regel muss sich der Empfängerstaat im Rahmen seiner Möglichkeiten an
-den Kosten der Massnahmen zur Bewahrung beteiligen, für welche internationale
-Unterstützung geleistet wird.
+
 10
 
 Bewahrung des immateriellen Kulturerbes
 
 0.440.6
 
+2. In der Regel muss sich der Empfängerstaat im Rahmen seiner Möglichkeiten an
+den Kosten der Massnahmen zur Bewahrung beteiligen, für welche internationale
+Unterstützung geleistet wird.
 3. Der Empfängerstaat legt dem Komitee einen Bericht über die Verwendung der
 für die Bewahrung des immateriellen Kulturerbes gewährten internationalen Unterstützung vor.
 
@@ -636,7 +634,7 @@ oder sonstigen Bedingungen geknüpft werden, die mit den durch dieses Übereinko
 0.440.6
 Art. 26
 
-Kunst.Kultur
+Kunst. Kultur
 
 Beiträge der Vertragsstaaten zum Fonds
 
@@ -728,7 +726,7 @@ Verfahren.
 0.440.6
 Art. 33
 
-Kunst.Kultur
+Kunst. Kultur
 
 Beitritt
 
@@ -824,18 +822,18 @@ b)
 als Vertragsstaat dieses Übereinkommens in seiner ungeänderten Fassung im
 Verhältnis zu jedem Vertragsstaat, der nicht durch die Änderungen gebunden ist.
 
+15
+
+0.440.6
 Art. 39
+
+Kunst. Kultur
 
 Verbindliche Wortlaute
 
 Dieses Übereinkommen ist in englischer, arabischer, chinesischer, spanischer,
 französischer und russischer Sprache abgefasst, wobei jeder Wortlaut gleichermassen verbindlich ist.
-15
-
-0.440.6
 Art. 40
-
-Kunst.Kultur
 
 Registrierung
 
@@ -854,7 +852,7 @@ SR 0.120
 
 Bewahrung des immateriellen Kulturerbes
 
-Geltungsbereich am 30. Dezember 20097
+Geltungsbereich am 27. Juli 20107
 Vertragsstaaten
 
 Ratifikation
@@ -865,6 +863,7 @@ Afghanistan
 Ägypten
 Albanien
 Algerien
+Äquatorialguinea
 Argentinien*
 Armenien
 Aserbaidschan
@@ -877,6 +876,7 @@ Belize
 Bhutan
 Bolivien
 Bosnien und Herzegowina
+Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
@@ -892,16 +892,12 @@ Dominikanische Republik
 Dschibuti
 Ecuador
 Estland
+Fidschi
 Frankreich
 Gabun
 Georgien
 Grenada
 Griechenland
-Guatemala
-Guinea
-Haiti
-Honduras
-Indien
 
 30. März
 2009
@@ -911,6 +907,8 @@ Indien
 2006
 15. März
 2004
+17. Juni
+2010
 9. August
 2006
 18. Mai
@@ -934,6 +932,8 @@ Indien
 2006
 23. Februar
 2009
+1. April
+2010
 1. März
 2006
 10. März
@@ -961,6 +961,8 @@ Indien
 2008
 27. Januar
 2006
+19. Januar
+2010
 11. Juli
 2006
 18. Juni
@@ -971,14 +973,6 @@ Indien
 2009
 3. Januar
 2007
-25. Oktober
-2006
-20. Februar
-2008
-17. September 2009
-24. Juli
-2006
-9. September 2005
 
 30. September 2009
 20. April
@@ -987,6 +981,7 @@ Indien
 2006
 20. April
 2006
+17. September 2010
 9. November 2006
 18. August
 2006
@@ -1009,6 +1004,8 @@ Indien
 2006
 23. Mai
 2009
+1. Juli
+2010
 1. Juni
 2006
 10. Juni
@@ -1037,6 +1034,8 @@ Indien
 2008
 27. April
 2006
+19. April
+2010
 11. Oktober
 2006
 20. April
@@ -1047,26 +1046,17 @@ Indien
 2009
 3. April
 2007
-25. Januar
-2007
-20. Mai
-2008
-17. Dezember 2009
-24. Oktober
-2006
-20. April
-2006
 
 7
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2008 4817, 2010 89 und 3527. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 17
 
 0.440.6
 
-Kunst.Kultur
+Kunst. Kultur
 
 Vertragsstaaten
 
@@ -1074,7 +1064,13 @@ Ratifikation
 
 Inkrafttreten
 
+Guatemala
+Guinea
+Haiti
+Honduras
+Indien
 Indonesien*
+Irak
 Iran
 Island
 Italien
@@ -1090,6 +1086,7 @@ Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
+Laos
 Lesotho
 Lettland
 Libanon
@@ -1108,20 +1105,21 @@ Mongolei
 Montenegro
 Mosambik
 Namibia
+Nepal
 Nicaragua
-Niger
-Nigeria
-Norwegen
-Oman
-Österreich
-Pakistan
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
 
+25. Oktober
+2006
+20. Februar
+2008
+17. September 2009
+24. Juli
+2006
+9. September 2005
 15. Oktober
 2007
+6. Januar
+2010
 23. März
 2006
 23. November 2005
@@ -1148,6 +1146,7 @@ Peru
 2005
 29. Mai
 2007
+26. November 2009
 29. Juli
 2008
 14. Januar
@@ -1180,28 +1179,24 @@ Peru
 18. Oktober
 2007
 19. September 2007
+15. Juni
+2010
 14. Februar
 2006
-27. April
-2007
-21. Oktober
-2005
-17. Januar
-2007
-4. August
-2005
-9. April
-2009
-7. Oktober
-2005
-20. August
-2004
-12. September 2008
-14. September 2006
-23. September 2005
 
+25. Januar
+2007
+20. Mai
+2008
+17. Dezember 2009
+24. Oktober
+2006
+20. April
+2006
 15. Januar
 2008
+6. April
+2010
 23. Juni
 2006
 20. April
@@ -1230,6 +1225,8 @@ Peru
 2006
 29. August
 2007
+26. Februar
+2010
 29. Oktober
 2008
 20. April
@@ -1262,25 +1259,8 @@ Peru
 18. Januar
 2008
 19. Dezember 2007
+15. September 2010
 14. Mai
-2006
-27. Mai
-2007
-20. April
-2006
-17. April
-2007
-20. April
-2006
-9. Juli
-2009
-20. April
-2006
-20. April
-2006
-12. Dezember 2008
-14. Dezember 2006
-20. April
 2006
 
 18
@@ -1295,6 +1275,16 @@ Ratifikation
 
 Inkrafttreten
 
+Niger
+Nigeria
+Norwegen
+Oman
+Österreich
+Pakistan
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
 Philippinen
 Portugal
 Rumänien
@@ -1303,6 +1293,7 @@ São Tomé und Príncipe
 Saudi-Arabien*
 Schweiz
 Senegal
+Serbien
 Seychellen
 Simbabwe
 Slowakei
@@ -1314,6 +1305,7 @@ St. Vincent und die Grenadinen
 Sudan
 Syrien*
 Togo
+Tonga
 Tschad
 Tschechische Republik
 Tunesien
@@ -1326,9 +1318,24 @@ Usbekistan
 Venezuela
 Vereinigte Arabische Emirate
 Vietnam
-Zentralafrikanische Republik
-Zypern
 
+27. April
+2007
+21. Oktober
+2005
+17. Januar
+2007
+4. August
+2005
+9. April
+2009
+7. Oktober
+2005
+20. August
+2004
+12. September 2008
+14. September 2006
+23. September 2005
 18. August
 2006
 21. Mai
@@ -1345,6 +1352,8 @@ Zypern
 2008
 5. Januar
 2006
+30. Juni
+2010
 15. Februar
 2005
 30. Mai
@@ -1365,6 +1374,8 @@ Zypern
 2005
 5. Februar
 2009
+26. Januar
+2010
 17. Juni
 2008
 18. Februar
@@ -1388,10 +1399,25 @@ Zypern
 2. Mai
 2005
 20. September 2005
-7. Dezember 2004
-24. Februar
-2006
 
+27. Mai
+2007
+20. April
+2006
+17. April
+2007
+20. April
+2006
+9. Juli
+2009
+20. April
+2006
+20. April
+2006
+12. Dezember 2008
+14. Dezember 2006
+20. April
+2006
 18. November 2006
 21. August
 2008
@@ -1407,6 +1433,7 @@ Zypern
 2008
 20. April
 2006
+30. September 2010
 20. April
 2006
 30. August
@@ -1426,6 +1453,8 @@ Zypern
 2006
 5. Mai
 2009
+26. April
+2010
 17. September 2008
 18. Mai
 2009
@@ -1449,25 +1478,40 @@ Zypern
 2006
 20. April
 2006
-20. April
-2006
-24. Mai
-2006
-
-*
-
-a
-
-Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org/fr/ev.phpURL_ID=12024&URL_DO=DO_TOPIC&URL_SECTION=201.html eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Das Übereinkommen gilt nicht für die Färöer und Grönland.
 
 19
 
 0.440.6
 
+Kunst. Kultur
+
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Zentralafrikanische Republik
+Zypern
+
+7. Dezember 2004
+24. Februar
+2006
+
+20. April
+24. Mai
+
+*
+
+a
+
 20
 
-Kunst.Kultur
+2006
+2006
+
+Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org/fr/ev.phpURL_ID=12024&URL_DO=DO_TOPIC&URL_SECTION=201.html eingesehen oder
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereinkommen gilt nicht für die Färöer und Grönland.

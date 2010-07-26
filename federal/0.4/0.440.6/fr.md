@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Convention du 17 octobre 2003 pour la sauvegarde du patrimoine culturel immatériel"
 lang: "fr"
-version: "2009-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20091230/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20091230-fr-pdf-a.pdf"
+version: "2010-07-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20100727/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20100727-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l'Assemblée fédérale le 20 mars 20081
 Instrument de ratification déposé par la Suisse le 16 juillet 2008
 Entrée en vigueur pour la Suisse le 16 octobre 2008
 
-(Etat le 30
+(Etat le 27
 
-décembre 2009)
+juillet 2010)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture,
@@ -852,7 +852,7 @@ RS 0.120
 
 Arts. Culture
 
-Champ d’application le 30 décembre 20096
+Champ d’application le 27 juillet 20106
 Etats parties
 
 Ratification
@@ -873,6 +873,7 @@ Belize
 Bhoutan
 Bolivie
 Bosnie et Herzégovine
+Botswana
 Brésil
 Bulgarie
 Burkina Faso
@@ -896,8 +897,6 @@ Egypte
 Emirats arabes unis
 Equateur
 Espagne
-Estonie
-Ethiopie
 
 30 mars
 4 juin
@@ -915,6 +914,7 @@ Ethiopie
 12 octobre
 28 février
 23 février
+1er avril
 1er mars
 10 mars
 21 juillet
@@ -938,8 +938,6 @@ Ethiopie
 2 mai
 13 février
 25 octobre
-27 janvier
-24 février
 
 6
 
@@ -963,6 +961,7 @@ Entrée en vigueur
 2005
 2006
 2009
+2010
 2006
 2006
 2006
@@ -986,8 +985,6 @@ Entrée en vigueur
 2005
 2008
 2006
-2006
-2006
 
 30 septembre
 4 juillet
@@ -1005,6 +1002,7 @@ Entrée en vigueur
 20 avril
 28 mai
 23 mai
+1er juillet
 1er juin
 10 juin
 21 octobre
@@ -1028,8 +1026,6 @@ Entrée en vigueur
 20 avril
 13 mai
 25 janvier
-27 avril
-24 mai
 
 2009
 2006
@@ -1047,6 +1043,7 @@ Entrée en vigueur
 2006
 2006
 2009
+2010
 2006
 2006
 2006
@@ -1070,9 +1067,8 @@ Entrée en vigueur
 2006
 2008
 2007
-2006
-2006
 
+RO 2008 4816, 2010 89 et 3527.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -1084,6 +1080,9 @@ Etats parties
 
 Ratification
 
+Estonie
+Ethiopie
+Fidji
 France
 Gabon
 Géorgie
@@ -1091,11 +1090,13 @@ Grèce
 Grenade
 Guatemala
 Guinée
+Guinée équatoriale
 Haïti
 Honduras
 Hongrie
 Inde
 Indonésie*
+Iraq
 Iran
 Islande
 Italie
@@ -1103,6 +1104,7 @@ Japon
 Jordanie
 Kenya
 Kirghizistan
+Laos
 Lesotho
 Lettonie
 Liban
@@ -1121,15 +1123,12 @@ Mongolie
 Monténégro
 Mozambique
 Namibie
+Népal
 Nicaragua
-Niger
-Nigéria
-Norvège
-Oman
-Ouganda
-Ouzbékistan
-Pakistan
 
+27 janvier
+24 février
+19 janvier
 11 juillet
 18 juin
 18 mars
@@ -1137,11 +1136,13 @@ Pakistan
 15 janvier
 25 octobre
 20 février
+17 juin
 17 septembre
 24 juillet
 17 mars
 9 septembre
 15 octobre
+6 janvier
 23 mars
 23 novembre
 30 octobre
@@ -1149,6 +1150,7 @@ Pakistan
 24 mars
 24 octobre
 6 novembre
+26 novembre
 29 juillet
 14 janvier
 8 janvier
@@ -1167,63 +1169,60 @@ Pakistan
 14 septembre
 18 octobre
 19 septembre
+15 juin
 14 février
-27 avril
-21 octobre
-17 janvier
-4 août
-13 mai
-29 janvier
-7 octobre
 
 Entrée en vigueur
 
 2006
-2004
-2008
-2007
-2009
 2006
-2008
-2009
-2006
-2006
-2005
-2007
-2006
-2005
-2007
-2004
-2006
-2007
-2006
-2008
-2005
-2007
-2005
-2006
-2006
-2006
-2005
+2010
 2006
 2004
-2006
-2005
-2006
+2008
 2007
-2005
 2009
+2006
+2008
+2010
+2009
+2006
+2006
+2005
 2007
+2010
+2006
+2005
 2007
+2004
 2006
 2007
-2005
-2007
-2005
+2006
 2009
 2008
 2005
+2007
+2005
+2006
+2006
+2006
+2005
+2006
+2004
+2006
+2005
+2006
+2007
+2005
+2009
+2007
+2007
+2010
+2006
 
+27 avril
+24 mai
+19 avril
 11 octobre
 20 avril
 8 juin
@@ -1231,11 +1230,13 @@ Entrée en vigueur
 15 avril
 25 janvier
 20 mai
+17 septembre
 17 décembre
 24 octobre
 17 juin
 20 avril
 15 janvier
+6 avril
 23 juin
 20 avril
 30 janvier
@@ -1243,6 +1244,7 @@ Entrée en vigueur
 24 juin
 24 janvier
 6 février
+26 février
 29 octobre
 20 avril
 8 avril
@@ -1261,27 +1263,26 @@ Entrée en vigueur
 14 décembre
 18 janvier
 19 décembre
+15 septembre
 14 mai
-27 mai
-20 avril
-17 avril
-20 avril
-13 août
-29 avril
-20 avril
 
 2006
 2006
+2010
+2006
+2006
 2008
 2007
 2009
 2007
 2008
+2010
 2009
 2006
 2006
 2006
 2008
+2010
 2006
 2006
 2008
@@ -1289,6 +1290,7 @@ Entrée en vigueur
 2006
 2008
 2007
+2010
 2008
 2006
 2007
@@ -1307,13 +1309,7 @@ Entrée en vigueur
 2009
 2008
 2007
-2006
-2007
-2006
-2007
-2006
-2009
-2008
+2010
 2006
 17
 
@@ -1325,6 +1321,20 @@ Arts. Culture
 
 Ratification
 
+Niger
+27 avril
+Nigéria
+21 octobre
+Norvège
+17 janvier
+Oman
+4 août
+Ouganda
+13 mai
+Ouzbékistan
+29 janvier
+Pakistan
+7 octobre
 Panama
 20 août
 Papouasie-Nouvelle-Guinée
@@ -1354,6 +1364,8 @@ Sao Tomé-et-Principe
 25 juillet
 Sénégal
 5 janvier
+Serbie
+30 juin
 Seychelles
 15 février
 Slovaquie
@@ -1372,6 +1384,8 @@ Tchad
 17 juin
 Togo
 5 février
+Tonga
+26 janvier
 Tunisie
 24 juillet
 Turquie
@@ -1386,18 +1400,18 @@ Vietnam
 20 septembre
 Yémen
 8 octobre
-Zambie
-10 mai
-Zimbabwe
-30 mai
-*
-
-a
 
 18
 
 Entrée en vigueur
 
+2007
+2005
+2007
+2005
+2009
+2008
+2005
 2004
 2008
 2006
@@ -1413,6 +1427,7 @@ Entrée en vigueur
 2009
 2006
 2006
+2010
 2005
 2006
 2008
@@ -1422,6 +1437,7 @@ Entrée en vigueur
 2005
 2008
 2009
+2010
 2006
 2006
 2008
@@ -1429,9 +1445,14 @@ Entrée en vigueur
 2007
 2005
 2007
-2006
-2006
 
+27 mai
+20 avril
+17 avril
+20 avril
+13 août
+29 avril
+20 avril
 20 avril
 12 décembre
 14 décembre
@@ -1447,6 +1468,7 @@ Entrée en vigueur
 25 décembre
 25 octobre
 20 avril
+30 septembre
 20 avril
 24 juin
 18 décembre
@@ -1456,6 +1478,7 @@ Entrée en vigueur
 20 avril
 17 septembre
 5 mai
+26 avril
 24 octobre
 27 juin
 27 août
@@ -1463,40 +1486,74 @@ Entrée en vigueur
 12 juillet
 20 avril
 8 janvier
+
+2007
+2006
+2007
+2006
+2009
+2008
+2006
+2006
+2008
+2006
+2006
+2006
+2008
+2008
+2006
+2007
+2009
+2006
+2007
+2009
+2006
+2006
+2010
+2006
+2006
+2008
+2008
+2008
+2008
+2006
+2008
+2009
+2010
+2006
+2006
+2008
+2007
+2007
+2006
+2008
+
+0.440.6
+
+Sauvegarde du patrimoine culturel immatériel
+
+Etats parties
+
+Ratification
+
+Zambie
+Zimbabwe
+
+10 mai
+30 mai
+
+*
+
+a
+
+Entrée en vigueur
+
+2006
+2006
+
 10 août
 30 août
 
-2006
-2008
-2006
-2006
-2006
-2008
-2008
-2006
-2007
-2009
-2006
-2007
-2009
-2006
-2006
-2006
-2006
-2008
-2008
-2008
-2008
-2006
-2008
-2009
-2006
-2006
-2008
-2007
-2007
-2006
-2008
 2006
 2006
 
@@ -1506,3 +1563,11 @@ anglais pourront être consultés à l’adresse du site Internet de l’Organis
 Unies pour l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir
 «textes normatifs») ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 La convention ne s'applique ni aux Iles Féroé ni au Groenland.
+
+19
+
+0.440.6
+
+20
+
+Arts. Culture
