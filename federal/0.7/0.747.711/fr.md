@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protocole du 10 mars 1988 pour la répression d'actes illicites contre la sécurité des plates-formes fixes situées sur le plateau continental"
 lang: "fr"
-version: "2010-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20100504/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20100504-fr-pdf-a.pdf"
+version: "2010-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20100728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20100728-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,19 +15,17 @@ Texte original
 
 Protocole
 pour la répression d’actes illicites contre la sécurité
-des plates-formes fixes situées sur le plateau continental
+des plates-formes fixes situées sur le plateau continental1
 Conclu à Rome le 10 mars 1988
-Approuvé par l’Assemblée fédérale le 28 septembre 19921
+Approuvé par l’Assemblée fédérale le 28 septembre 19922
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entré en vigueur pour la Suisse le 10 juin 1993
 
-(Etat le 4
-
-mai 2010)
+(Etat le 28 juillet 2010)
 
 Les Etats Parties au présent Protocole,
 étant parties à la Convention pour la répression d’actes illicites contre la sécurité de
-la navigation maritime2
+la navigation maritime3
 reconnaissant que les raisons pour lesquelles la Convention a été élaborée s’appliquent également aux plates-formes fixes situées sur le plateau continental,
 tenant compte des dispositions de ladite Convention,
 affirmant que les questions qui ne sont pas réglementées par le présent Protocole
@@ -47,8 +45,10 @@ l’exploration ou de l’exploitation de ressources ou à d’autres fins écon
 
 RO 1993 1923; FF 1992 II 1533
 1
-Art. 1 al. 1 let. b de l’AF du 28 sept. 1992 (RO 1993 1909).
+Voir aussi le prot. de 2005 du 14 oct. 2005 (RS 0.747.711.1).
 2
+Art. 1 al. 1 let. b de l’AF du 28 sept. 1992 (RO 1993 1909).
+3
 RS 0.747.71
 
 1
@@ -230,7 +230,7 @@ Etats qui l’ont signé ou qui y ont adhéré.
 3. Dès l’entrée en vigueur du présent Protocole, une copie certifiée conforme en est
 transmise par le Dépositaire au Secrétaire général de l’Organisation des Nations
 Unies pour être enregistrée et publiée conformément à l’art. 102 de la Charte des
-Nations Unies3.
+Nations Unies4.
 Art. 10
 Le présent Protocole est établi en un seul exemplaire original en langues anglaise,
 arabe, chinoise, espagnole, française et russe, chaque texte faisant également foi.
@@ -239,7 +239,7 @@ respectifs, ont apposé leur signature au présent Protocole.
 Fait à Rome ce dix mars mil neuf cent quatre-vingt-huit.
 (Suivent les signatures)
 
-3
+4
 
 RS 0.120
 
@@ -249,7 +249,7 @@ RS 0.120
 
 Navigation
 
-Champ d'application le 4 mai 20104
+Champ d'application le 4 mai 20105
 Etats parties
 
 Ratification
@@ -335,7 +335,7 @@ Emirats arabes unis*
 7 décembre
 15 septembre
 
-4
+5
 
 6
 
