@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protocollo del 10 marzo 1988 per la repressione di atti illeciti contro la sicurezza delle piattaforme fisse situate sulla piattaforma continentale"
 lang: "it"
-version: "2010-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20100504/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20100504-it-pdf-a.pdf"
+version: "2010-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20100728/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20100728-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ Traduzione1
 Protocollo
 per la repressione di atti illeciti contro la sicurezza
 delle piattaforme fisse situate sulla piattaforma
-continentale
+continentale2
 Concluso a Roma il 10 marzo 1988
-Approvato dall’Assemblea federale il 28 settembre 19922
+Approvato dall’Assemblea federale il 28 settembre 19923
 Depositato dalla Svizzera con strumento ratificato il 12 marzo 1993
 Entrato in vigore per la Svizzera il 10 giugno 1993
 
-(Stato 4 maggio 2010)
+(Stato 28 luglio 2010)
 
 Gli Stati Parti del presente Protocollo,
 essendo Parti della Convenzione per la repressione di atti illeciti contro la sicurezza
@@ -34,7 +34,7 @@ affermando che le questioni che non sono regolate dal presente Protocollo contin
 generale,
 hanno convenuto quanto segue:
 Art. 1
-1. Le disposizioni degli articoli 5 e 7 e quelle degli articoli da 10 a 16 della Convenzione3 per la repressione di atti illeciti contro la sicurezza della navigazione marittima (in appresso denominata «la Convenzione») si applicano anche, mutatis mutandis, ai reati previsti all’articolo 2 del presente Protocollo quando tali reati sono
+1. Le disposizioni degli articoli 5 e 7 e quelle degli articoli da 10 a 16 della Convenzione4 per la repressione di atti illeciti contro la sicurezza della navigazione marittima (in appresso denominata «la Convenzione») si applicano anche, mutatis mutandis, ai reati previsti all’articolo 2 del presente Protocollo quando tali reati sono
 commessi a bordo o contro piattaforme fisse situate sulla piattaforma continentale.
 2. Nei casi in cui il Protocollo non è applicabile ai sensi del paragrafo 1, le sue
 disposizioni sono tuttavia applicabili se l’autore od il presunto autore del reato è
@@ -46,8 +46,10 @@ RU 1993 1923; FF 1992 II 1313
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-Art. 1 lett. b del DF del 28 sett. 1992 (RU 1993 1909).
+Vedi anche il Prot. del 2005 del 14 ott. 2005 (RS 0.747.711.1).
 3
+Art. 1 lett. b del DF del 28 sett. 1992 (RU 1993 1909).
+4
 RS 0.747.71
 
 1
@@ -235,7 +237,7 @@ che lo hanno firmato o vi hanno aderito.
 3. All’atto dell’entrata in vigore del presente Protocollo, una copia certificata
 conforme è trasmessa dal Depositario al Segretario generale dell’Organizzazione
 delle Nazioni Unite per essere registrata e pubblicata in conformità con l’articolo
-102 della Carta delle Nazione Unite4.
+102 della Carta delle Nazione Unite5.
 Art. 10
 Il presente Protocollo è redatto in un unico esemplare originale nelle lingue araba,
 cinese, francese, inglese, russa e spagnola, ciascun testo facente ugualmente fede.
@@ -244,7 +246,7 @@ Governi, hanno apposto la loro firma al presente Protocollo.
 Fatto a Roma il dieci marzo millenovecentottantotto.
 (Seguono le firme)
 
-4
+5
 
 RS 0.120
 
@@ -254,7 +256,7 @@ RS 0.120
 
 Navigazione
 
-Campo d'applicazione il 4 maggio 20105
+Campo d'applicazione il 4 maggio 20106
 Stati partecipanti
 
 Ratifica
@@ -340,7 +342,7 @@ Estonia
 15 settembre
 28 gennaio
 
-5
+6
 
 6
 

@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protokoll vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden"
 lang: "de"
-version: "2010-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20100504/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20100504-de-pdf-a.pdf"
+version: "2010-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20100728/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20100728-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,16 @@ format: "pdf"
 Protokoll
 zur Bekämpfung widerrechtlicher Handlungen
 gegen die Sicherheit fester Plattformen,
-die sich auf dem Festlandsockel befinden
+die sich auf dem Festlandsockel befinden2
 Abgeschlossen in Rom am 10. März 1988
-Von der Bundesversammlung genehmigt am 28. September 19922
+Von der Bundesversammlung genehmigt am 28. September 19923
 Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993
 In Kraft getreten für die Schweiz am 10. Juni 1993
 
-(Stand am 4. Mai 2010)
+(Stand am 28. Juli 2010)
 
 Die Vertragsstaaten dieses Protokolls –
-als Vertragsparteien des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt3,
+als Vertragsparteien des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt4,
 in der Erkenntnis, dass die Gründe für die Ausarbeitung des Übereinkommens auch
 hinsichtlich fester Plattformen, die sich auf dem Festlandsockel befinden, zutreffen,
 unter Berücksichtigung der Bestimmungen des genannten Übereinkommens,
@@ -47,8 +47,10 @@ AS 1993 1923; BBl 1992 II 1561
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
 2
-Art. 1 Abs. 1 Bst. B des BB vom 28, Sept. 1992 (AS 1993 1909).
+Siehe auch das Prot. von 2005 vom 14. Okt. 2005 (SR 0.747.711.1).
 3
+Art. 1 Abs. 1 Bst. B des BB vom 28. Sept. 1992 (AS 1993 1909).
+4
 SR 0.747.71
 
 1
@@ -230,14 +232,14 @@ beigetreten sind, beglaubigte Abschriften des Protokolls.
 
 3. Sogleich nach Inkrafttreten dieses Protokolls übermittelt der Depositar dem
 Generalsekretär der Vereinten Nationen eine beglaubigte Abschrift zur Registrierung
-und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen4.
+und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen5.
 Art. 10
 Dieses Protokoll ist in einer Urschrift in arabischer, chinesischer, englischer, französischer, russischer und spanischer Sprache abgefasst, wobei jeder Wortlaut gleichermassen verbindlich ist.
 Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
 Geschehen zu Rom am 10. März 1988
 (Es folgen die Unterschriften)
 
-4
+5
 
 SR 0.120
 
@@ -247,7 +249,7 @@ SR 0.120
 
 Schifffahrt
 
-Geltungsbereich am 4. Mai 20105
+Geltungsbereich am 4. Mai 20106
 Vertragsstaaten
 
 Ratifikation
@@ -436,7 +438,7 @@ Guinea
 2. Mai
 2005
 
-5
+6
 
 6
 
