@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Convention du 10 mars 1988 pour la répression d'actes illicites contre la sécurité de la navigation maritime"
 lang: "fr"
-version: "2010-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20100504/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20100504-fr-pdf-a.pdf"
+version: "2010-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20100728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20100728-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,18 +15,16 @@ Texte original
 
 Convention
 pour la répression d’actes illicites contre la sécurité
-de la navigation maritime
+de la navigation maritime1
 Conclue à Rome le 10 mars 1988
-Approuvée par l’Assemblée fédérale le 28 septembre 19921
+Approuvée par l’Assemblée fédérale le 28 septembre 19922
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entrée en vigueur pour la Suisse le 10 juin 1993
 
-(Etat le 4
-
-mai 2010)
+(Etat le 28 juillet 2010)
 
 Les Etats Parties à la présente Convention,
-ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2 concernant le maintien de la paix et de la sécurité internationales et le développement de
+ayant présents à l’esprit les buts et principes de la Charte des Nations Unies3 concernant le maintien de la paix et de la sécurité internationales et le développement de
 relations amicales et de la coopération entre les Etats,
 reconnaissant en particulier que chacun a droit à la vie, à la liberté et à la sécurité de
 sa personne, ainsi qu’il est prévu dans la Déclaration universelle des droits de
@@ -45,8 +43,10 @@ unilatéralement et en collaboration avec les autres Etats, ainsi qu’aux organ
 spéciale à toutes les situations – notamment le colonialisme, le racisme, les situations qui révèlent des violations massives et flagrantes des droits de l’homme et des
 libertés fondamentales et celles qui sont liées à l’occupation étrangère – qui pourRO 1993 1910; FF 1992 II 1533
 1
-Art. 1 al.1 let. a de l’AF du 28 sept. 1992 (RO 1993 1909).
+Voir aussi le prot. de 2005 du 14 oct. 2005 (RS 0.747.712).
 2
+Art. 1 al.1 let. a de l’AF du 28 sept. 1992 (RO 1993 1909).
+3
 RS 0.120
 
 1
@@ -399,12 +399,12 @@ délai raisonnable est soumis à l’arbitrage, à la demande de l’un d’entr
 les six mois qui suivent la date de la demande d’arbitrage, les parties ne parviennent
 pas à se mettre d’accord sur l’organisation de l’arbitrage, l’une quelconque d’entre
 elles peut soumettre le différend à la Cour internationale de Justice, en déposant une
-requête conformément au Statut de la Cour3.
+requête conformément au Statut de la Cour4.
 2. Tout Etat peut, au moment où il signe, ratifie, accepte ou approuve la présente
 Convention ou y adhère, déclarer qu’il ne se considère pas lié par l’une quelconque
 ou par toutes les dispositions du par. 1. Les autres Etats Parties ne sont pas liés par
 lesdites dispositions envers tout Etat Partie qui a formulé une telle réserve.
-3
+4
 
 8
 
@@ -517,7 +517,7 @@ Fait à Rome ce dix mars mil neuf cent quatre-vingt-huit.
 
 Navigation
 
-Champ d’application le 4 mai 20104
+Champ d’application le 4 mai 20105
 Etats parties
 
 Ratification
@@ -603,7 +603,7 @@ Danemark*
 20 novembre
 25 août
 
-4
+5
 
 12
 
