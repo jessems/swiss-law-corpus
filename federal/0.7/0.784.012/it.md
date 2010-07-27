@@ -4,8 +4,8 @@ sr: "0.784.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/442"
 title: "Strumento di emendamento del 24 novembre 2006 alla Costituzione dell'Unione internazionale delle telecomunicazioni così come emendata dalle Conferenze di plenipotenziari di Kyoto 1994, di Minneapolis 1998 e di Marrakech 2002 (con annesso)"
 lang: "it"
-version: "2010-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20100428/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20100428-it-pdf-a.pdf"
+version: "2010-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20100728/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20100728-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Adottato ad Antalya il 24 novembre 2006
 Ratificato con strumenti depositati dalla Svizzera il 13 maggio 2008
 Entrato in vigore per la Svizzera il 13 maggio 2008
 
-(Stato 28 aprile 2010)
+(Stato 28 luglio 2010)
 
 (Versione consolidata)3
 Preambolo
@@ -2540,11 +2540,18 @@ fissa e che può essere classificato e consultato.
 
 1017
 
+36
+
 Telecomunicazioni
 
 Telefonia: Mezzo di telecomunicazione essenzialmente destinato allo scambio di informazioni sotto forma di parole.
 
-Campo d’applicazione il 28 aprile 20107
+Costituzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
+0.784.012
+
+Campo d’applicazione il 28 luglio 20107
 Stati partecipanti
 
 Ratifica
@@ -2552,22 +2559,29 @@ Adesione (A)
 
 Arabia Saudita*
 Australia
+Austria* **
 Bahrein*
 Belarus*
 Bulgaria*
 Congo (Kinshasa)
+Corea del Sud
 Danimarca* **
 Estonia
 Francia* **
 Giappone
+Indonesia
 Kuwait*
 Libano*
 Liberia
 Liechtenstein* **
 Malta* **
+Moldova
 Myanmar*
 Nuova Zelanda* **
 Oman
+Paesi Bassi* **
+Antille olandesi
+Aruba
 Qatar
 Romania* **
 Slovacchia
@@ -2575,27 +2589,32 @@ Slovenia*
 Spagna*
 Stati Uniti*
 Svizzera*
-Vaticano, Città del*
-Vietnam*
 
 5 agosto
 17 aprile
 7 maggio
+7 maggio
 28 giugno
 7 luglio
 25 marzo
+30 aprile
 5 novembre
 23 aprile
 10 ottobre
 24 giugno
+18 maggio
 4 ottobre
 3 marzo
 8 ottobre
 20 novembre
 4 agosto
+15 febbraio
 25 marzo
 17 agosto
 3 luglio
+26 maggio
+26 maggio
+26 maggio
 4 ottobre
 17 luglio
 11 marzo
@@ -2603,29 +2622,36 @@ Vietnam*
 5 maggio
 16 gennaio
 13 maggio
-22 luglio
-16 agosto
+
+7
 
 Entrata in vigore
 
 2009
 2008
+2010
 2009
 2007
 2008
 2009 A
+2010
 2008
 2009
 2008
 2008
+2010
 2007
 2009
 2008
 2009
 2009
+2010
 2009
 2009
 2009
+2010
+2010
+2010
 2007
 2008
 2008
@@ -2633,27 +2659,32 @@ Entrata in vigore
 2009
 2009
 2008
-2009
-2007
 
 5 agosto
 17 aprile
 7 maggio
+7 maggio
 1° gennaio
 7 luglio
 25 marzo
+30 aprile
 5 novembre
 23 aprile
 10 ottobre
 24 giugno
+18 maggio
 1° gennaio
 3 marzo
 8 ottobre
 20 novembre
 4 agosto
+15 febbraio
 25 marzo
 17 agosto
 3 luglio
+26 maggio
+26 maggio
+26 maggio
 1° gennaio
 17 luglio
 11 marzo
@@ -2661,51 +2692,80 @@ Entrata in vigore
 5 maggio
 16 gennaio
 13 maggio
+
+2009
+2008
+2010
+2009
+2008
+2008
+2009
+2010
+2008
+2009
+2008
+2008
+2010
+2008
+2009
+2008
+2009
+2009
+2010
+2009
+2009
+2009
+2010
+2010
+2010
+2008
+2008
+2008
+2009
+2009
+2009
+2008
+
+RU 2008 3361, 2009 3927, 2010 2153 e 3533.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+37
+
+0.784.012
+
+Telecomunicazioni
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Vaticano, Città del*
+Vietnam*
+
+22 luglio
+16 agosto
+
+*
+**
+
+38
+
+Entrata in vigore
+
+2009
+2007
+
 22 luglio
 1° gennaio
 
 2009
 2008
-2009
-2008
-2008
-2009
-2008
-2009
-2008
-2008
-2008
-2009
-2008
-2009
-2009
-2009
-2009
-2009
-2008
-2008
-2008
-2009
-2009
-2009
-2008
-2009
-2008
 
-*
-**
-
-Riserve e dichiarazioni .
+Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, le dichiarazioni e le obiezioni fatte al termine della Conferenza addizionale dei
-plenipotenziari dell’Unione internazionale delle telecomunicazioni sono parte integrante
-degli Atti finali della Conferenza. Esse non sono pubblicate nella RU. Il testo, in francese,
-tedesco o inglese, può essere ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-
-7
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-
-36
+Le riserve, le dichiarazioni e le obiezioni, fatte al termine della Conferenza addizionale
+dei plenipotenziari dell’Unione internazionale delle telecomunicazioni sono parte
+integrante degli Atti finali della Conferenza. Esse non sono pubblicate nella RU. Il testo,
+in francese, tedesco o inglese, può essere ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
