@@ -4,8 +4,8 @@ sr: "0.784.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/443"
 title: "Instrument d'amendement du 24 novembre 2006 à la Convention de l'Union internationale des télécommunications telle qu'amendée par les Conférences de plénipotentiaires de Kyoto 1994, de Minneapolis 1998 et de Marrakech 2002 (avec annexe)"
 lang: "fr"
-version: "2009-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/443/20090716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-443-20090716-fr-pdf-a.pdf"
+version: "2010-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/443/20100728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-443-20100728-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Adopté à Antalya le 24 novembre 2006
 Instrument de ratification déposé par la Suisse le 13 mai 2008
 Entré en vigueur pour la Suisse le 13 mai 2008
 
-(Etat le 16
+(Etat le 28
 
-juillet 2009)
+juillet 2010)
 
 (Version consolidée)2
 
@@ -1048,8 +1048,8 @@ Le Comité examine les résultats des activités de l’Union et assiste le
 Secrétaire général dans la préparation du rapport, visé au numéro 86
 de la présente Convention, qui est soumis au Conseil.
 
-2. Le Comité doit s’efforcer de formuler ses conclusions par accord unani109
-PP-98 me. S’il n’est pas appuyé par la majorité du Comité, le président peut, dans
+109
+2. Le Comité doit s’efforcer de formuler ses conclusions par accord unaniPP-98 me. S’il n’est pas appuyé par la majorité du Comité, le président peut, dans
 des circonstances exceptionnelles, prendre des décisions sous sa propre
 responsabilité, s’il estime que le règlement des questions en cause est urgent
 et ne peut attendre la session suivante du Conseil. Dans ces circonstances, il
@@ -3071,8 +3071,8 @@ PP-06
 298C
 ii) toute autre organisation régionale, ou autre organisation interPP-02
 nationale, s’occupant de questions qui intéressent l’assemblée
-ou la conférence
 PP-06
+ou la conférence
 298D à Abrogés
 298 F
 PP-06
@@ -3924,115 +3924,209 @@ Télécommunications
 le président du Conseil, le Secrétaire général, le Vice-Secrétaire général, les directeurs des Bureaux, les membres du Comité du Règlement des radiocommunications ou d’autres représentants ou fonctionnaires autorisés de l’Union, y compris ceux chargés de fonctions
 officielles hors du siège de l’Union.
 
-Champ d’application le 16 juillet 20095
+Champ d’application le 28 juillet 20105
 Etats parties
 
 Ratification
 
+Arabie Saoudite*
 Australie
+Autriche*
 Bahreïn*
 Bélarus*
 Bulgarie*
+Cité du Vatican*
 Congo (Kinshasa)
+Corée (Sud)
 Danemark* **
 Espagne*
 Estonie
 Etats-Unis*
 France* **
+Indonésie*
 Japon
 Liban*
 Libéria
+Liechtenstein* **
+Malte* **
+Moldova
 Myanmar
+Nouvelle-Zélande*
+Oman
+Pays-Bas* **
+Antilles néerlandaises
+Aruba
 Qatar
 Roumanie* **
 Slovaquie
-Suisse*
-Vietnam*
 
+5 août
 17 avril
+7 mai
 7 mai
 28 juin
 7 juillet
+22 juillet
 25 mars
+30 avril
 5 novembre
 5 mai
 23 avril
 16 janvier
 10 octobre
+18 mai
 24 juin
 3 mars
 8 octobre
+20 novembre
+4 août
+15 février
 25 mars
+17 août
+3 juillet
+26 mai
+26 mai
+26 mai
 4 octobre
 17 juillet
 11 mars
-13 mai
-16 août
+
+5
+
+54
 
 Entrée en vigueur
 
+2009
 2008
+2010
 2009
 2007
 2008
 2009
+2009
+2010
 2008
 2009
 2009
 2009
 2008
+2010
 2008
 2009
 2008
+2009
+2009
+2010
 2008
+2009
+2009
+2010
+2010
+2010
 2007
 2008
 2008
-2008
-2007
 
+5 août
 17 avril
+7 mai
 7 mai
 1er janvier
 7 juillet
+22 juillet
 25 mars
+30 avril
 5 novembre
 5 mai
 23 avril
 16 janvier
 10 octobre
+18 mai
 24 juin
 3 mars
 8 octobre
+20 novembre
+4 août
+15 février
 25 mars
+17 août
+3 juillet
+26 mai
+26 mai
+26 mai
 1er janvier
 17 juillet
 11 mars
+
+2009
+2008
+2010
+2009
+2008
+2008
+2009
+2009
+2010
+2008
+2009
+2009
+2009
+2008
+2010
+2008
+2009
+2008
+2009
+2009
+2010
+2008
+2009
+2009
+2010
+2010
+2010
+2008
+2008
+2008
+
+RO 2008 3418, 2009 3929 et 2010 3535.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+Etats parties
+
+Ratification
+
+Slovénie*
+Suisse*
+Vietnam*
+
+26 août
 13 mai
 16 août
 
-2008
+*
+**
+
+0.784.022
+
+Entrée en vigueur
+
 2009
-2008
-2008
-2009
-2008
-2009
-2009
-2009
-2008
-2008
-2009
-2008
-2008
-2008
-2008
-2008
 2008
 2007
 
-*
-**
+26 août
+13 mai
+16 août
+
+2009
+2008
+2007
 
 Réserves et déclarations.
 Objections.
@@ -4042,9 +4136,10 @@ partie des Actes finaux de la Conférence. Elles ne sont pas publiées au RO. Le
 français, en allemand et en anglais pourront être obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 
-5
+55
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+0.784.022
 
-54
+56
+
+Télécommunications
