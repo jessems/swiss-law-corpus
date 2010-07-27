@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535"
 title: "Bundesgesetz vom 20. Juni 1997 über Waffen, Waffenzubehör und Munition (Waffengesetz, WG)"
 short: "WG"
 lang: "de"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20081212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20081212-de-pdf-a.pdf"
+version: "2010-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20100728/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20100728-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,24 +16,23 @@ Bundesgesetz
 514.54
 
 (Waffengesetz, WG)
-vom 20. Juni 1997 (Stand am 12. Dezember 2008)
+vom 20. Juni 1997 (Stand am 28. Juli 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 107 Absatz 11und 118 Absatz 2 Buchstabe a
-der Bundesverfassung2,3
-nach Einsicht in die Botschaft des Bundesrates vom 24. Januar 19964,
+gestützt auf die Artikel 107 Absatz 1 und 118 Absatz 2 Buchstabe a
+der Bundesverfassung1,2
+nach Einsicht in die Botschaft des Bundesrates vom 24. Januar 19963,
 beschliesst:
 
 1. Kapitel: Allgemeine Bestimmungen
 1. Abschnitt: Gegenstand, Geltungsbereich und Begriffe
-Art. 15
+Art. 14
 
 Zweck und Gegenstand
 
 1 Dieses Gesetz hat zum Zweck, die missbräuchliche Verwendung von Waffen,
 
-Waffenbestandteilen, Waffenzubehör, Munition und Munitionsbestandteilen zu
-bekämpfen.
+Waffenbestandteilen, Waffenzubehör, Munition und Munitionsbestandteilen zu bekämpfen.
 2 Es
 
 regelt den Erwerb, das Verbringen in das schweizerische Staatsgebiet, die
@@ -51,30 +50,28 @@ Munition und Munitionsbestandteilen.
 3 Es hat zudem zum Zweck, das missbräuchliche Tragen von gefährlichen Gegen-
 
 ständen zu verhindern.
-Art. 26
+Art. 25
 
 Geltungsbereich
 
 1 Dieses Gesetz gilt nicht für die Armee, die Militärverwaltungen sowie die Zoll-
 
 und die Polizeibehörden.
-AS 1998 2535
+
 1
-Diese Bestimmung entspricht Artikel 40bis der Bundesverfassung vom 29. Mai 1874 [AS
-1993 3040].
 2
-SR 101
 3
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
 4
-BBl 1996 I 1053
 5
+
+SR 101
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-6
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+BBl 1996 I 1053
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 
 1
 
@@ -93,7 +90,7 @@ Art. 3
 Recht auf Waffenerwerb, Waffenbesitz und Waffentragen
 Das Recht auf Waffenerwerb, Waffenbesitz und Waffentragen ist im Rahmen dieses
 Gesetzes gewährleistet.
-Art. 47
+Art. 46
 
 Begriffe
 
@@ -111,8 +108,7 @@ Geräte, die dazu bestimmt sind, durch Versprühen oder Zerstäuben von Stoffen 
 
 c.
 
-Messer, deren Klinge mit einem einhändig bedienbaren automatischen
-Mechanismus ausgefahren werden kann, Schmetterlingsmesser, Wurfmesser
+Messer, deren Klinge mit einem einhändig bedienbaren automatischen Mechanismus ausgefahren werden kann, Schmetterlingsmesser, Wurfmesser
 und Dolche mit symmetrischer Klinge;
 
 d.
@@ -143,21 +139,28 @@ Schalldämpfer und ihre besonders konstruierten Bestandteile;
 Laser- und Nachtsichtzielgeräte sowie ihre besonders konstruierten Bestandteile;
 Granatwerfer, die als Zusatz zu einer Feuerwaffe konstruiert wurden.
 
-3 Der
+2bis Als Schengen-Staat gilt ein Staat, der durch eines der Schengen-Assoziierungs-
 
-Bundesrat bestimmt, welche Gegenstände als wesentliche oder besonders
-konstruierte Bestandteile von Waffen oder Waffenzubehör von diesem Gesetz erfasst werden.
-
+abkommen gebunden ist. Die Schengen-Assoziierungsabkommen sind im Anhang
+aufgeführt.7
+6
 7
 
 2
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. Art. 2 Bst. d; BBl 2008 2713).
+(AS 2008 5499 5405 Art. Art. 2 Bst. d; BBl 2006 2713).
+Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des
+Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
 
 514.54
 
 Waffengesetz
+
+3 Der
+
+Bundesrat bestimmt, welche Gegenstände als wesentliche oder besonders
+konstruierte Bestandteile von Waffen oder Waffenzubehör von diesem Gesetz erfasst werden.
 
 4 Er umschreibt die Druckluft-, CO2-, Imitations-, Schreckschuss- und Soft-AirWaffen, Messer, Dolche, Elektroschockgeräte, Geräte nach Absatz 1 Buchstabe b
 und Schleudern, die als Waffen gelten.
@@ -222,21 +225,19 @@ ihren wesentlichen und besonders konstruierten Bestandteilen;
 
 b.
 
-Feuerwaffen, die einen Gebrauchsgegenstand vortäuschen, sowie ihren
-wesentlichen Bestandteilen;
-
-c.
-
-Granatwerfern nach Artikel 4 Absatz 2 Buchstabe c.
+Feuerwaffen, die einen Gebrauchsgegenstand vortäuschen, sowie ihren wesentlichen Bestandteilen;
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 
 3
 
 514.54
+c.
 
 Ausrüstung
+
+Granatwerfern nach Artikel 4 Absatz 2 Buchstabe c.
 
 3 Verboten ist das Schiessen mit:
 
@@ -250,10 +251,8 @@ Abschussgeräten nach Absatz 1 Buchstabe b und Artikel 4 Absatz 2 Buchstabe c;
 
 c.
 
-Feuerwaffen an öffentlich zugänglichen Orten ausserhalb der behördlich
-zugelassenen Schiessanlässe oder ausserhalb von Schiessplätzen; erlaubt
-sind jedoch das Schiessen an nicht öffentlich zugänglichen und entsprechend
-gesicherten Orten und das jagdliche Schiessen.
+Feuerwaffen an öffentlich zugänglichen Orten ausserhalb der behördlich zugelassenen Schiessanlässe oder ausserhalb von Schiessplätzen; erlaubt sind
+jedoch das Schiessen an nicht öffentlich zugänglichen und entsprechend gesicherten Orten und das jagdliche Schiessen.
 
 4 Die Kantone können Ausnahmen bewilligen.
 5 Die Zentralstelle (Art. 31c) kann Ausnahmen vom Verbot des Verbringens in das
@@ -295,11 +294,11 @@ betreffenden Gegenstandes berechtigt sind.
 4
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin (SR 362). Fassung gemäss Ziff. I des BG
-vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d;
-BBl 2008 2713).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin (AS 2008 447; BBl 2004 5965). Fassung gemäss Ziff. I
+des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d;
+BBl 2006 2713).
 
 514.54
 
@@ -340,12 +339,10 @@ Durchführung
 
 wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile innerhalb von zwei Monaten nach Inkrafttreten des
 Verbots bei der zuständigen Behörde ihres Wohnsitzkantons melden.
-2 Sie
+2 Sie können innerhalb von sechs Monaten nach Inkrafttreten des Verbots ein Ge-
 
-können innerhalb von sechs Monaten nach Inkrafttreten des Verbots ein
-Gesuch um die Erteilung einer Ausnahmebewilligung einreichen. Andernfalls sind
-die Gegenstände innerhalb dieser Frist einer berechtigten Person zu übertragen.
-
+such um die Erteilung einer Ausnahmebewilligung einreichen. Andernfalls sind die
+Gegenstände innerhalb dieser Frist einer berechtigten Person zu übertragen.
 3 Wird das Gesuch abgewiesen, so sind die Gegenstände innerhalb von vier Monaten
 
 nach der Abweisung einer berechtigten Person zu übertragen; andernfalls werden sie
@@ -358,14 +355,14 @@ beschlagnahmt.
 14
 
 Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 
 5
 
@@ -426,22 +423,22 @@ b.
 entmündigt sind;
 
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 Fassung gemäss Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
 Fassung gemäss Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
 Fassung gemäss Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
 Fassung gemäss Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
 Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;.
-AS 2008 5405 Art. 1 Bst. e).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
 
 514.54
 
@@ -454,12 +451,13 @@ gefährden;
 
 d.
 
-wegen einer Handlung, die eine gewalttätige oder gemeingefährliche Gesinnung bekundet, oder wegen wiederholt begangener Verbrechen oder Vergehen im Strafregister eingetragen sind, solange der Eintrag nicht gelöscht ist.
+wegen einer Handlung, die eine gewalttätige oder gemeingefährliche Gesinnung bekundet, oder wegen wiederholt begangener Verbrechen oder Vergehen im Strafregister eingetragen sind, solange der Eintrag nicht gelöscht
+ist.
 
 2bis Personen, die Feuerwaffen oder wesentliche Waffenbestandteile durch Erbgang
 erwerben, müssen innerhalb von sechs Monaten einen Waffenerwerbsschein beantragen, sofern die Gegenstände nicht innerhalb dieser Frist einer berechtigten Person
 übertragen werden.21
-3–5 ...22
+3–5 …22
 
 Art. 923
 
@@ -467,8 +465,7 @@ Zuständigkeit
 
 1 Der Waffenerwerbsschein wird von der zuständigen Behörde des Wohnsitzkantons
 
-oder für Personen mit Wohnsitz im Ausland von der zuständigen Behörde des
-Kantons, in dem die Waffe erworben wird, erteilt.
+oder für Personen mit Wohnsitz im Ausland von der zuständigen Behörde des Kantons, in dem die Waffe erworben wird, erteilt.
 2 Die Behörde holt vorgängig eine Stellungnahme der kantonalen Behörde nach
 
 Artikel 6 des Bundesgesetzes vom 21. März 199724 über die Massnahmen zur Wahrung der inneren Sicherheit ein.
@@ -496,20 +493,20 @@ Waffe oder des wesentlichen Waffenbestandteils berechtigt sind.26
 26
 
 Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
 Aufgehoben durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und
 die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
-Assoziierung an Schengen und Dublin, mit Wirkung seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
+Assoziierung an Schengen und Dublin, mit Wirkung seit 12. Dez. 2008 (AS 2008 447
+5405 Art. 1 Bst. e; BBl 2004 5965).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 SR 120
 Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 
 7
 
@@ -547,9 +544,9 @@ Art. 1029
 
 Ausnahmen von der Waffenerwerbsscheinspflicht
 
-1 Folgende Waffen sowie ihre wesentlichen Bestandteile dürfen ohne Waffener-
+1 Folgende
 
-werbsschein erworben werden:
+Waffen sowie ihre wesentlichen Bestandteile dürfen ohne Waffenerwerbsschein erworben werden:
 
 27
 
@@ -576,14 +573,14 @@ c.
 einschüssige Kaninchentöter;
 
 Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
 Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
 Fassung gemäss Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
 SR 510.10
 
 514.54
@@ -614,8 +611,7 @@ fenerwerbsschein (Art. 10) überträgt, muss Identität und Alter des Erwerbers 
 der Erwerberin anhand eines amtlichen Ausweises überprüfen.
 2 Die Waffe oder der wesentliche Waffenbestandteil darf nur übertragen werden,
 
-wenn die übertragende Person nach den Umständen annehmen darf, dass dem
-Erwerb kein Hinderungsgrund nach Artikel 8 Absatz 2 entgegensteht.
+wenn die übertragende Person nach den Umständen annehmen darf, dass dem Erwerb kein Hinderungsgrund nach Artikel 8 Absatz 2 entgegensteht.
 3 Artikel 9a gilt sinngemäss.
 4 Die übertragende Person kann sich bei der zuständigen Behörde des Wohnsitz-
 
@@ -650,15 +646,15 @@ Name, Vorname, Geburtsdatum, Wohnadresse und Unterschrift der Person,
 welche die Waffe oder den wesentlichen Waffenbestandteil erwirbt;
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 Fassung gemäss Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
 
 9
 
@@ -709,19 +705,19 @@ erfolgen, der die Waffe zur Verfügung stellt.
 
 10
 
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 Heute: Art 10 Abs. 1 und 2
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 
 514.54
 
@@ -772,23 +768,23 @@ angemessene Kontrolle der Munitionsabgabe.47
 47
 
 Fassung gemäss Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 Aufgehoben durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und
 die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
-Assoziierung an Schengen und Dublin, mit Wirkung seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
+Assoziierung an Schengen und Dublin, mit Wirkung seit 12. Dez. 2008 (AS 2008 447
+5405 Art. 1 Bst. e; BBl 2004 5965).
 Fassung gemäss Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
-Fassung gemäss Art. 3 Ziff. 6 des BB vom 17. Dez.2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
 Fassung gemäss Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
+Fassung gemäss Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
 
 11
 
@@ -805,8 +801,7 @@ Art. 16a48
 
 Besitzberechtigung
 
-Zum Besitz von Munition oder Munitionsbestandteilen ist berechtigt, wer die
-Gegenstände rechtmässig erworben hat.
+Zum Besitz von Munition oder Munitionsbestandteilen ist berechtigt, wer die Gegenstände rechtmässig erworben hat.
 
 4. Kapitel: Waffenhandel und Waffenherstellung
 1. Abschnitt: Waffenhandel
@@ -859,10 +854,10 @@ Gesuchstellerin befindet. Ausserkantonale Filialen benötigen eine eigene Waffen
 12
 
 Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 
 514.54
 
@@ -878,49 +873,52 @@ gung haben, so muss die übertragende Person der zuständigen Behörde ihres Woh
 2. Abschnitt: Waffenherstellung
 Art. 1850
 
-Gewerbsmässige Herstellung und Reparatur
+Gewerbsmässiges Herstellen, Reparieren und Umbauen
 
-1 Wer
+Eine Waffenhandelsbewilligung benötigt, wer gewerbsmässig:
+a.
 
-gewerbsmässig Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile herstellt oder
-Waffen an Teilen abändert, die für deren Funktion oder Wirkung wesentlich sind,
-benötigt eine Waffenhandelsbewilligung.51
+Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile herstellt;
 
-2 Wer gewerbsmässig Feuerwaffen repariert, benötigt eine Waffenhandelsbewilli-
+b.
 
-gung.
-Art. 18a52
+Waffen an Teilen abändert, die für deren Funktion oder Wirkung wesentlich
+sind; oder
+
+c.
+
+Feuerwaffen, deren wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile repariert oder
+umbaut.
+
+Art. 18a51
 
 Markierung von Feuerwaffen
 
-1 Die Hersteller von Feuerwaffen sowie von deren wesentlichen Bestandteilen oder
+1 Die Hersteller und Herstellerinnen von Feuerwaffen sowie von deren wesentlichen
 
-von deren Zubehör müssen diese Gegenstände zum Zweck der Identifizierung und
-der Rückverfolgbarkeit einzeln und unterschiedlich markieren.
+Bestandteilen oder von deren Zubehör müssen diese Gegenstände zum Zweck der
+Identifizierung und der Rückverfolgbarkeit einzeln und unterschiedlich markieren.
+Bei zusammengebauten Feuerwaffen genügt die Markierung eines wesentlichen
+Bestandteils.52
 2 Feuerwaffen und deren wesentliche Bestandteile und deren Zubehör, die in das
 
 schweizerische Staatsgebiet verbracht werden, müssen einzeln und unterschiedlich
 markiert sein.
-3 Die Markierung muss so angebracht werden, dass sie ohne mechanischen Aufwand
-
-weder entfernt noch abgeändert werden kann.
-4 Der Bundesrat kann bestimmen, dass unmarkierte Feuerwaffen für höchstens ein
-
-Jahr in das schweizerische Staatsgebiet verbracht werden dürfen.
 
 50
 
 51
+
 52
 
-Fassung gemäss Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
 Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin (SR 362). Fassung gemäss Ziff. I des BG vom 22. Juni
-2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin (AS 2008 447; BBl 2004 5965). Fassung gemäss Ziff. I
+des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d;
+BBl 2006 2713).
+Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
 
 13
 
@@ -928,20 +926,38 @@ Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Ass
 
 Ausrüstung
 
-Art. 1953
+3 Die Markierung muss so angebracht werden, dass sie ohne mechanischen Aufwand
 
-Nichtgewerbsmässige Herstellung und Umbau
+weder entfernt noch abgeändert werden kann.
+4 Der Bundesrat kann bestimmen, dass unmarkierte Feuerwaffen für höchstens ein
+
+Jahr in das schweizerische Staatsgebiet verbracht werden dürfen.
+Art. 18b53
+
+Markierung von Munition
+
+1 Die
+
+Hersteller und Herstellerinnen von Munition müssen die kleinste Verpackungseinheit von Munition zum Zweck der Identifizierung und der Rückverfolgbarkeit einzeln markieren.
+
+2 Die
+
+kleinsten Verpackungseinheiten von Munition, die in das schweizerische
+Staatsgebiet verbracht wird, müssen einzeln markiert sein.
+Art. 1954
+
+Nichtgewerbsmässiges Herstellen und Umbauen55
 
 1 Die nichtgewerbsmässige Herstellung von Waffen, wesentlichen oder besonders
 
-konstruierten Waffenbestandteilen, Waffenzubehör, Munition und Munitionsbestandteilen sowie der Umbau von Waffen zu solchen nach Artikel 5 Absatz 1 sind
-verboten.
+konstruierten Waffenbestandteilen, Waffenzubehör, Munition und Munitionsbestandteilen sowie der nichtgewerbsmässige Umbau von Waffen zu solchen nach
+Artikel 5 Absatz 1 sind verboten.56
 2 Die Kantone können Ausnahmen bewilligen. Der Bundesrat umschreibt die Vor-
 
 aussetzungen näher.
 3 Das Wiederladen von Munition für den Eigenbedarf ist gestattet.
 
-Art. 2054
+Art. 2057
 
 Verbotene Abänderungen
 
@@ -952,56 +968,63 @@ dern oder Entfernen von Waffennummern sowie das Verkürzen von Handfeuerwaffen s
 
 aussetzungen näher.
 
-3. Abschnitt: Buchführung und Auskunftspflicht
-Art. 2155
-
-Buchführung
-
-1 Die Inhaber und Inhaberinnen von Waffenhandelsbewilligungen sind verpflichtet,
-
-über Herstellung, Beschaffung, Verkauf oder sonstigen Vertrieb von Waffen, wesentlichen oder besonders konstruierten Waffenbestandteilen, Waffenzubehör,
-Munition und Schiesspulver Buch zu führen.56
-2 Die Bücher nach Absatz 1 sowie die Kopien der Waffenerwerbsscheine und der
-
-Ausnahmebewilligungen sind während zehn Jahren aufzubewahren.
-3 Die Unterlagen nach Absatz 2 sind der für die Erteilung von Waffenerwerbsschei-
-
-nen zuständigen kantonalen Behörde zu übergeben:
-
 53
+
 54
 55
 
 56
 
+57
+
 14
 
+Eingefügt durch Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+
+514.54
+
+Waffengesetz
+
+3. Abschnitt: Buchführung und Auskunftspflicht
+Art. 2158
+
+Buchführung
+
+1 Die Inhaber und Inhaberinnen von Waffenhandelsbewilligungen sind verpflichtet,
+
+über Herstellung, Umbau, Beschaffung, Verkauf oder sonstigen Vertrieb von Waffen, wesentlichen oder besonders konstruierten Waffenbestandteilen, Waffenzubehör, Munition und Schiesspulver sowie über Reparaturen zur Wiederherstellung der
+Schiesstauglichkeit von Feuerwaffen Buch zu führen.
+2 Die Bücher sowie die Kopien der Waffenerwerbsscheine und der Ausnahmebewil-
+
+ligungen (Unterlagen) sind während zehn Jahren aufzubewahren.
+3 Die Unterlagen sind der für die Führung des Informationssystems (Art. 32a Abs. 2)
+
+zuständigen kantonalen Behörde zu übergeben:
 a.
 
 nach Ablauf der Aufbewahrungsfrist;
 
 b.
 
-nach Aufgabe des Gewerbes durch den Gewerbetreibenden; oder
+nach Aufgabe des Gewerbes; oder
 
 c.
 
 nach Widerruf oder Entzug der Waffenhandelsbewilligung.
 
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Fassung gemäss Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+4 Die zuständige Behörde bewahrt die Unterlagen während 20 Jahren auf und ge-
 
-514.54
-
-Waffengesetz
-
+währt den Strafverfolgungs- und Justizbehörden der Kantone und des Bundes zur
+Erfüllung der gesetzlichen Aufgaben auf Antrag Einsicht.
 Art. 22
 
 Auskunftspflicht
@@ -1010,8 +1033,8 @@ Die Inhaber oder Inhaberinnen von Waffenhandelsbewilligungen und deren Personal
 sind verpflichtet, den Kontrollbehörden alle Auskünfte zu erteilen, die für eine
 sachgemässe Kontrolle erforderlich sind.
 
-5. Kapitel: Auslandsgeschäfte57
-Art. 22a58
+5. Kapitel: Auslandsgeschäfte59
+Art. 22a60
 
 Aus- und Durchfuhr, Vermittlung und Handel
 
@@ -1019,6 +1042,27 @@ Aus- und Durchfuhr, Vermittlung und Handel
 
 im Ausland und der Handel im Ausland von schweizerischem Territorium aus mit
 Waffen, Waffenbestandteilen, Waffenzubehör, Munition oder Munitionsbestandteilen richten sich:
+
+58
+
+59
+
+60
+
+Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+Ursprünglich vor Art. 23. Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die
+Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil
+und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248).
+Eingefügt durch Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+
+15
+
+514.54
+
+Ausrüstung
+
 a.
 
 nach der Kriegsmaterialgesetzgebung, wenn das Gut auch von dieser erfasst
@@ -1029,97 +1073,71 @@ b.
 nach der Güterkontrollgesetzgebung, wenn das Gut nicht auch von der
 Kriegsmaterialgesetzgebung erfasst ist.
 
-2 Die Artikel 22b, 23, 25a und 25b bleiben vorbehalten.59
+2 Die Artikel 22b, 23, 25a und 25b bleiben vorbehalten.61
 
-57
-
-58
-
-59
-
-Ursprünglich vor Art. 23. Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die
-Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil
-und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248).
-Eingefügt durch Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
-Fassung gemäss Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
-
-15
-
-514.54
-Art. 22b60
-
-Ausrüstung
+Art. 22b62
 
 Begleitschein
 
-1 Wer Feuerwaffen oder deren wesentliche Bestandteile in einen Staat, der durch
+1 Wer Feuerwaffen, deren wesentliche Bestandteile oder Munition in einen Schen-
 
-eines der Schengen-Assoziierungsabkommen61 gebunden ist (Schengen-Staat),
-ausführen will, teilt dies der Zentralstelle vor der geplanten Ausfuhr mit.
-2 Die Zentralstelle stellt einen Begleitschein aus, der die Feuerwaffen oder die we-
+gen-Staat ausführen will, benötigt einen Begleitschein der Zentralstelle.
+2 Keinen Begleitschein benötigt, wer gewerbsmässig Feuerwaffen, deren wesent-
 
-sentlichen Bestandteile bis zum Bestimmungsort begleiten muss.
-3 Der Begleitschein enthält alle notwendigen Angaben über die Beförderung der
+liche Bestandteile oder Munition, die auch von der Kriegsmaterialgesetzgebung
+erfasst sind, in einen Schengen-Staat ausführen will.
+3 Ist der Endempfänger nach dem Recht des Bestimmungslandes nicht zum Besitz
 
-Feuerwaffen oder der wesentlichen Bestandteile, die ausgeführt werden sollen,
-sowie die zur Identifikation der beteiligten Personen erforderlichen Daten.
-4 Der Begleitschein wird nicht ausgestellt, wenn der Endempfänger nach dem Recht
+der Feuerwaffen, der wesentlichen Bestandteile oder der Munition berechtigt, so
+wird kein Begleitschein ausgestellt.
+4 Der Begleitschein enthält alle notwendigen Angaben über die Beförderung der
 
-des Bestimmungslandes zum Besitz der Feuerwaffen oder der wesentlichen Bestandteile nicht berechtigt ist.
+Feuerwaffen, der wesentlichen Bestandteile oder der Munition, die ausgeführt werden sollen, sowie die zur Identifikation der beteiligten Personen erforderlichen
+Daten. Er muss diese Gegenstände bis zum Bestimmungsort begleiten.
 5 Die Zentralstelle übermittelt den zuständigen Behörden der von der Ausfuhr der
 
-Feuerwaffen oder der wesentlichen Bestandteile betroffenen Staaten die ihr vorliegenden Informationen.
-Art. 23
+Feuerwaffen, der wesentlichen Bestandteile oder der Munition betroffenen Staaten
+die ihr vorliegenden Informationen.
+Art. 22c63
 
-Anmeldepflicht62
+Kontrolle durch die Eidgenössische Zollverwaltung
 
-1 Waffen, wesentliche und besonders konstruierte Waffenbestandteile, Waffenzube-
-
-hör, Munition und Munitionsbestandteile sind beim Verbringen in das schweizeri-
-
-60
+Die Eidgenössische Zollverwaltung überprüft stichprobenweise, ob die Angaben im
+Begleitschein mit den auszuführenden Feuerwaffen, deren wesentlichen Bestandteilen oder der Munition übereinstimmen.
 
 61
 
 62
 
+63
+
 16
 
+Fassung gemäss Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
 Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin (SR 362). Fassung gemäss Ziff. I des BG vom 22. Juni
-2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei
-der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
-(SR 0.360.268.1); Abk. vom 26. Okt. 2004 in Form eines Briefwechsels zwischen dem
-Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen (SR 0.360.268.10); Übereink. vom 17. Dez. 2004 zwischen der
-Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen
-über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über
-die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1);
-Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem
-Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen
-Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur
-Gründung der Europäischen Gemeinschaft basieren (SR 0.360.314.1); Prot. vom 28. Febr.
-2008 zwischen der Europäischen Union, der Europäischen Gemeinschaft, der Schweiz
-und dem Fürstentum Liechtenstein betreffend den Beitritt des Fürstentums Liechtenstein
-zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen
-Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der
-Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.360.514.1;
-noch nicht publiziert).
-Fassung gemäss Anhang Ziff. 6 des Zollgesetzes vom 18. März 2005, in Kraft seit
-1. Mai 2007 (SR 631.0).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin (AS 2008 447; BBl 2004 5965). Fassung gemäss Ziff. I
+des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des Schengen-Besitzstands), in
+Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
+Eingefügt durch Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
 
 514.54
 
 Waffengesetz
 
-sche Staatsgebiet nach den Bestimmungen des Zollgesetzes vom 18. März 200563
-anzumelden.64
+Art. 23
+
+Anmeldepflicht64
+
+1 Waffen, wesentliche und besonders konstruierte Waffenbestandteile, Waffenzube-
+
+hör, Munition und Munitionsbestandteile sind beim Verbringen in das schweizerische Staatsgebiet nach den Bestimmungen des Zollgesetzes vom 18. März 200565
+anzumelden.66
 2 Der Bundesrat bestimmt die Ausnahmen.
 
-Art. 2465
+Art. 2467
 
 Gewerbsmässiges Verbringen in das schweizerische Staatsgebiet
 
@@ -1139,7 +1157,7 @@ schweizerische Staatsgebiet Ausnahmen von der Bewilligungspflicht vorsehen.
 4 Die Zentralstelle informiert die zuständige kantonale Behörde am Geschäftssitz des
 Bewilligungsinhabers über gewerbsmässig in das schweizerische Staatsgebiet verbrachte Waffen, wesentliche und besonders konstruierte Waffenbestandteile, Munition und Munitionsbestandteile.
 
-Art. 24a66
+Art. 24a68
 
 Einzelbewilligung
 
@@ -1152,33 +1170,35 @@ schweizerische Staatsgebiet verbringen will, benötigt eine Einzelbewilligung.
 mit dem Verbringen in das schweizerische Staatsgebiet zu keinerlei Beanstandungen
 Anlass gegeben hat, kann deren Umwandlung in eine Generalbewilligung nach
 Artikel 24b oder 24c beantragen.
-Art. 24b67
+Art. 24b69
 
 Generalbewilligung für Nichtfeuerwaffen
 
 Wer gewerbsmässig und regelmässig Nichtfeuerwaffen oder Munition und Munitionsbestandteile in das schweizerische Staatsgebiet verbringen will, benötigt eine
 Generalbewilligung für Nichtfeuerwaffen.
-
-63
 64
 65
 66
 67
+68
+69
 
+Fassung gemäss Anhang Ziff. 6 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (AS 2007 1411; BBl 2004 567).
 SR 631.0
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 
 17
 
 514.54
-Art. 24c68
+Art. 24c70
 
 Ausrüstung
 
@@ -1186,7 +1206,7 @@ Generalbewilligung für Waffen, Waffenbestandteile und Munition
 
 Wer gewerbsmässig und regelmässig Waffen, wesentliche Waffenbestandteile, Munition oder Munitionsbestandteile in das schweizerische Staatsgebiet verbringen will,
 benötigt eine Generalbewilligung für Waffen, Waffenbestandteile und Munition.
-Art. 2569
+Art. 2571
 
 Nichtgewerbsmässiges Verbringen in das schweizerische
 Staatsgebiet
@@ -1194,55 +1214,65 @@ Staatsgebiet
 1 Wer Waffen, wesentliche Waffenbestandteile, Munition oder Munitionsbestand-
 
 teile nichtgewerbsmässig in das schweizerische Staatsgebiet verbringen will, benötigt eine Bewilligung. Diese wird erteilt, wenn die antragstellende Person zum Erwerb des betreffenden Gegenstandes berechtigt ist.
-2 Die Zentralstelle erteilt die Bewilligung und befristet sie.
-3 Der Bundesrat kann für die vorübergehende Verbringung von Nichtfeuerwaffen in
+2 Die Zentralstelle erteilt die befristete Bewilligung. Die Bewilligung berechtigt zum
 
-das schweizerische Staatsgebiet Ausnahmen vorsehen.
+gleichzeitigen Verbringen von höchstens drei Waffen oder wesentlichen Waffenbestandteilen in das schweizerische Staatsgebiet.72
+2bis Der Bundesrat legt fest, in welcher Form und mit welchen Beilagen das Bewilligungsgesuch einzureichen ist; er bestimmt die Gültigkeitsdauer der Bewilligung.73
+3 Er kann für die vorübergehende Verbringung von Nichtfeuerwaffen in das schwei-
+
+zerische Staatsgebiet Ausnahmen von der Bewilligungspflicht vorsehen.74
 4 Die Zentralstelle informiert die zuständige kantonale Behörde am Wohnsitz des
-
 Bewilligungsinhabers über nichtgewerbsmässig in das schweizerische Staatsgebiet
 verbrachte Waffen, wesentliche und besonders konstruierte Waffenbestandteile,
 Munition und Munitionsbestandteile.
-Art. 25a70
 
-Vorübergehendes Verbringen von Feuerwaffen im Reiseverkehr71
+Art. 25a75
+
+Vorübergehendes Verbringen von Feuerwaffen im Reiseverkehr76
 
 1 Wer im Reiseverkehr Feuerwaffen und die dazugehörige Munition vorübergehend
 
 in das schweizerische Staatsgebiet verbringen will, benötigt eine Bewilligung nach
 Artikel 25. Diese kann für höchstens ein Jahr sowie für eine oder mehrere Reisen
-erteilt werden. Sie kann jeweils um höchstens ein Jahr verlängert werden.72
-
-68
-69
+erteilt werden. Sie kann jeweils um höchstens ein Jahr verlängert werden.77
 70
-
 71
 72
+73
+74
+75
+
+76
+77
 
 18
 
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des
+Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
+Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des
+Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
+Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des
+Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
 Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 
 514.54
 
 Waffengesetz
 
-2 Für Waffen, die aus einem Staat, der durch eines der Schengen-Assoziierungs-
+2 Für Waffen, die aus einem Schengen-Staat mitgeführt werden, wird die Bewilli-
 
-abkommen73 gebunden ist, mitgeführt werden, wird die Bewilligung nur erteilt,
-wenn sie im Europäischen Feuerwaffenpass aufgeführt sind. Die Bewilligung ist im
-Europäischen Feuerwaffenpass einzutragen.
+gung nur erteilt, wenn sie im Europäischen Feuerwaffenpass aufgeführt sind.78 Die
+Bewilligung ist im Europäischen Feuerwaffenpass einzutragen.
 3 Der Bundesrat kann Ausnahmen von der Bewilligungspflicht vorsehen für:
 
 a.
@@ -1261,52 +1291,40 @@ oder Ausbildungen;
 
 d.
 
-Staatlich beauftragte Sicherheitsbegleiter im Rahmen offizieller, angemeldeter Besuche.74
+Staatlich beauftragte Sicherheitsbegleiter im Rahmen offizieller, angemeldeter Besuche.79
 
 4 Der Europäische Feuerwaffenpass ist während des Aufenthalts in der Schweiz
 
 jederzeit mitzuführen und den Behörden auf Verlangen vorzuweisen.
-Art. 25b75
+Art. 25b80
 
 Vorübergehende Ausfuhr von Feuerwaffen im Reiseverkehr
 
 1 Wer im Reiseverkehr Feuerwaffen und die dazugehörige Munition vorübergehend
 
-in einen Staat, der durch eines der Schengen-Assoziierungsabkommen76 gebunden
-ist, ausführen will, muss bei der zuständigen Behörde des Wohnsitzkantons einen
-Europäischen Feuerwaffenpass beantragen.
-73
+in einen Schengen-Staat ausführen will, muss bei der zuständigen Behörde des
+Wohnsitzkantons einen Europäischen Feuerwaffenpass beantragen.81
+2 Der Europäische Feuerwaffenpass wird für Waffen ausgestellt, an denen der An-
 
-74
-75
+tragsteller oder die Antragstellerin seine oder ihre Berechtigung glaubhaft machen
+kann. Er ist höchstens fünf Jahre gültig und kann jeweils um zwei Jahre verlängert
+werden.
 
-76
+78
+79
+80
 
-Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
-Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses
-Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
-(SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
-zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
-(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen
-Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die
-Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die
-Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
-der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+81
+
+Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des
+Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362; vgl.
-AS 2008 5405 Art. 1 Bst. e).
-Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
-Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses
-Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
-(SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
-zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
-(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen
-Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die
-Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die
-Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
-der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
+Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des
+Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
 
 19
 
@@ -1314,27 +1332,20 @@ der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
 
 Ausrüstung
 
-2 Der
-
-Europäische Feuerwaffenpass wird für Waffen ausgestellt, an denen der
-Antragsteller oder die Antragstellerin seine oder ihre Berechtigung glaubhaft
-machen kann. Er ist höchstens fünf Jahre gültig und kann jeweils um zwei Jahre
-verlängert werden.
-
 6. Kapitel:
 Aufbewahren, Tragen und Transportieren von Waffen und Munition,
-missbräuchliches Tragen gefährlicher Gegenstände77
+missbräuchliches Tragen gefährlicher Gegenstände82
 Art. 26
 
 Aufbewahren
 
-1 Waffen, wesentliche Waffenbestandteile, Waffenzubehör, Munition und Muniti-
+1 Waffen, wesentliche Waffenbestandteile, Waffenzubehör, Munition und Munitions-
 
-onsbestandteile sind sorgfältig aufzubewahren und vor dem Zugriff unberechtigter
+bestandteile sind sorgfältig aufzubewahren und vor dem Zugriff unberechtigter
 Dritter zu schützen.
 2 Jeder Verlust einer Waffe ist sofort der Polizei zu melden.
 
-Art. 2778
+Art. 2783
 
 Waffentragen
 
@@ -1366,8 +1377,8 @@ Schweiz und kann mit Auflagen verbunden werden. Personen mit Wohnsitz im
 Ausland erhalten sie von der zuständigen Behörde des Einreisekantons.
 4 Keine Bewilligung brauchen:
 
-77
-78
+82
+83
 
 20
 
@@ -1381,18 +1392,18 @@ b.
 Teilnehmer und Teilnehmerinnen an Veranstaltungen, bei denen in Bezug
 auf historische Ereignisse Waffen getragen werden;
 
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+c.
+
+Teilnehmer und Teilnehmerinnen an Schiessveranstaltungen mit Soft-AirWaffen auf einem abgesicherten Gelände für das Tragen solcher Waffen.
+
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 
 514.54
 
 Waffengesetz
-
-c.
-
-Teilnehmer und Teilnehmerinnen an Schiessveranstaltungen mit Soft-AirWaffen auf einem abgesicherten Gelände für das Tragen solcher Waffen.
 
 d.
 
@@ -1404,7 +1415,7 @@ ausländische Behörde über eine Rahmenbewilligung nach Artikel 27a verfügt.
 dere die Erteilung an ausländische Mitglieder des Personals der diplomatischen
 Missionen, der ständigen Missionen bei den internationalen Organisationen, der
 konsularischen Posten und der Sondermissionen.
-Art. 27a79
+Art. 27a84
 
 Rahmenbewilligung auf dem Gebiet der schweizerischen Flughäfen
 
@@ -1434,17 +1445,13 @@ angemessen ausgebildet ist.
 4 Die Rahmenbewilligung regelt die Einsatzorte, die Art der Waffen, die Zusam-
 
 menarbeit mit den lokalen Behörden und den Umfang der Sicherheitsfunktionen.
-Art. 2880
+Art. 2885
 
 Transport von Waffen
 
 1 Keine Waffentragbewilligung ist erforderlich für den Transport von Waffen, insbe-
 
 sondere:
-
-79
-80
-
 a.
 
 von und zu Kursen, Übungen und Veranstaltungen von Schiess-, Jagd- oder
@@ -1459,17 +1466,6 @@ c.
 
 von und zu einem Inhaber oder einer Inhaberin einer Waffenhandelsbewilligung;
 
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-
-21
-
-514.54
-
-Ausrüstung
-
 d.
 
 von und zu Fachveranstaltungen;
@@ -1479,8 +1475,21 @@ e.
 bei einem Wohnsitzwechsel.
 
 2 Beim Transport von Feuerwaffen müssen Waffe und Munition getrennt sein.
+84
+85
 
-Art. 28a81
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+
+21
+
+514.54
+
+Ausrüstung
+
+Art. 28a86
 
 Missbräuchliches Tragen gefährlicher Gegenstände
 
@@ -1496,9 +1505,9 @@ der Eindruck erweckt wird, dass die Gegenstände missbräuchlich eingesetzt
 werden sollen, insbesondere um damit Personen einzuschüchtern, zu bedrohen oder zu verletzen.
 
 7. Kapitel:
-Ausnahmebewilligungen, Kontrolle, administrative Sanktionen82
+Ausnahmebewilligungen, Kontrolle, administrative Sanktionen87
 und Gebühren
-Art. 28b83
+Art. 28b88
 
 Ausnahmebewilligungen
 
@@ -1519,7 +1528,7 @@ c.
 
 die vom Gesetz vorgesehenen besonderen Voraussetzungen erfüllt sind.
 
-Art. 2984
+Art. 2989
 
 Kontrolle
 
@@ -1527,25 +1536,12 @@ Kontrolle
 
 eine Bewilligung nach diesem Gesetz verfügt, oder ihrer Stellvertretung:
 
-81
-82
-83
-84
+86
+87
+88
+89
 
 22
-
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-
-514.54
-
-Waffengesetz
 
 a.
 
@@ -1556,6 +1552,19 @@ b.
 
 während der üblichen Arbeitszeit die Geschäftsräume des Inhabers oder der
 Inhaberin einer Waffenhandelsbewilligung ohne Voranmeldung zu besichtigen und die einschlägigen Akten einzusehen.
+
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+
+514.54
+
+Waffengesetz
 
 2 Sie stellen belastendes Material sicher.
 3 Die Kontrolle und Einsichtnahme nach Absatz 1 ist bei Inhabern und Inhaberinnen
@@ -1575,9 +1584,9 @@ b.
 
 die mit der Bewilligung verknüpften Auflagen nicht mehr eingehalten werden.
 
-2 ...85
+2 …90
 
-Art. 30a86
+Art. 30a91
 
 Meldung verweigerter und entzogener Bewilligungen
 
@@ -1588,17 +1597,12 @@ Angabe der Gründe der Zentralstelle.
 
 Behörde, die eine Bewilligung entzieht, meldet den Entzug der Behörde,
 welche die Bewilligung erteilt hat, und der Zentralstelle.
-Art. 30b87
+Art. 30b92
 
 Melderecht
 
 Die zur Wahrung eines Amts- oder Berufsgeheimnisses verpflichteten Personen sind
 berechtigt, den zuständigen kantonalen und eidgenössischen Polizei- und Justizbehörden Personen zu melden, die:
-
-85
-86
-87
-
 a.
 
 durch die Verwendung von Waffen sich selber oder Dritte gefährden;
@@ -1607,24 +1611,16 @@ b.
 
 mit der Verwendung von Waffen gegen sich selber oder Dritte drohen.
 
-Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-
-23
-
-514.54
-
-Ausrüstung
-
-Art. 3188
+Art. 3193
 
 Beschlagnahme und Einziehung
 
 1 Die zuständige Behörde beschlagnahmt:
+
+90
+91
+92
+93
 
 a.
 
@@ -1637,30 +1633,58 @@ zum Erwerb oder Besitz nicht berechtigt sind;
 
 c.
 
-gefährliche Gegenstände, die missbräuchlich getragen werden.
+gefährliche Gegenstände, die missbräuchlich getragen werden;
 
+Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+
+23
+
+514.54
+
+Ausrüstung
+
+d.94 Feuerwaffen, deren wesentliche Bestandteile oder deren Zubehör, die nicht
+nach Artikel 18a markiert sind;
+e.95 kleinste Verpackungseinheiten von Munition, die nicht nach Artikel 18b
+markiert sind.
 2 Beschlagnahmt sie Waffen, wesentliche oder besonders konstruierte Waffenbe-
 
 standteile, Waffenzubehör, Munition oder Munitionsbestandteile oder gefährliche
 Gegenstände aus dem Besitz einer Person, die nicht eigentumsberechtigt ist, so gibt
 sie diese Gegenstände der eigentumsberechtigten Person zurück, wenn kein Hinderungsgrund nach Artikel 8 Absatz 2 besteht.
-3 Sie zieht die beschlagnahmten Gegenstände definitiv ein, wenn die Gefahr miss-
+3 Sie zieht die beschlagnahmten Gegenstände definitiv ein, wenn:
 
-bräuchlicher Verwendung besteht, insbesondere weil mit solchen Gegenständen
-Personen bedroht oder verletzt wurden.
+a.
+
+die Gefahr missbräuchlicher Verwendung besteht, insbesondere weil mit
+solchen Gegenständen Personen bedroht oder verletzt wurden; oder
+
+b.
+
+es sich um Gegenstände nach Absatz 1 Buchstabe d oder e handelt, die nach
+dem 28. Juli 2010 hergestellt oder ins schweizerische Staatsgebiet verbracht
+worden sind.96
+
 4 Sie meldet die definitive Einziehung von Waffen der Zentralstelle unter genauer
 
 Bezeichnung der Waffe.
 5 Der Bundesrat regelt das Verfahren für den Fall, dass die Rückgabe nicht möglich
 
 ist.
-Art. 31a89
+Art. 31a97
 
 Entgegennahme von Waffen durch die Kantone
 
 Die Kantone sind verpflichtet, Waffen, wesentliche und besonders konstruierte
 Waffenbestandteile, Waffenzubehör, Munition und Munitionsbestandteile gebührenfrei entgegenzunehmen. Sie dürfen Inhabern und Inhaberinnen einer Waffenhandelsbewilligung für die Entgegennahme eine Gebühr auferlegen.
-Art. 31b90
+Art. 31b98
 
 Meldestelle
 
@@ -1669,28 +1693,37 @@ Meldestelle
 Kantone bezeichnen eine Meldestelle. Sie können deren Aufgaben an im
 Waffenbereich tätige Organisationen von nationaler Bedeutung übertragen.
 
-2 Die Meldestelle nimmt die ihr nach den Artikeln 11 Absätze 3 und 4, 32k und 42a
-übertragenen Aufgaben wahr. Sie erteilt den Strafverfolgungsbehörden der Kantone
-und des Bundes auf Anfrage die erforderlichen Auskünfte.
+94
 
-88
-89
-90
+95
+
+96
+
+97
+98
 
 24
 
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+Eingefügt durch Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+Eingefügt durch Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 
 514.54
 
 Waffengesetz
 
-Art. 31c91
+2 Die Meldestelle nimmt die ihr nach den Artikeln 11 Absätze 3 und 4, 32k und 42a
+übertragenen Aufgaben wahr. Sie erteilt den Strafverfolgungsbehörden der Kantone
+und des Bundes auf Anfrage die erforderlichen Auskünfte.
+
+Art. 31c99
 
 Zentralstelle
 
@@ -1710,7 +1743,7 @@ f. Sie kann ausländischen Fluggesellschaften eine Rahmenbewilligung zur
 Ausübung von Sicherheitsfunktionen nach Artikel 27a erteilen.
 3 Der Bundesrat regelt die Tätigkeit der Zentralstelle im Einzelnen.
 
-Art. 31d92
+Art. 31d100
 
 Nationale Koordinationsstelle zur Auswertung
 von Schusswaffenspuren
@@ -1721,16 +1754,11 @@ Auswertung von Spuren von Schusswaffen nach Artikel 4 Absatz 1 Buchstaben a
 und f betreiben.
 2 Sie wird durch die Zentralstelle geführt.
 
-Art. 3293
+Art. 32101
 
 Gebühren
 
 Der Bundesrat legt die Gebühren fest für:
-
-91
-92
-93
-
 a.
 
 die Bearbeitung von Bewilligungen, Prüfungen und Bestätigungen nach diesem Gesetz;
@@ -1739,12 +1767,14 @@ b.
 
 die Aufbewahrung beschlagnahmter Waffen.
 
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
+99
+
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+100 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+101 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 
 25
 
@@ -1752,13 +1782,14 @@ Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (A
 
 Ausrüstung
 
-7a. Kapitel:94 Datenbearbeitung und Datenschutz
-1. Abschnitt:95 Datenbearbeitung
+7a. Kapitel:102 Datenbearbeitung und Datenschutz
+1. Abschnitt:103 Datenbearbeitung
 Art. 32a
 
-Datenbanken
+Informationssysteme104
 
-Die Zentralstelle führt folgende Datenbanken:
+1 Die Zentralstelle führt folgende Datenbanken:
+
 a.
 
 Datenbank über den Erwerb von Waffen durch ausländische Staatsangehörige ohne Niederlassungsbewilligung (DEWA);
@@ -1787,15 +1818,45 @@ f.
 Datenbanken zur Auswertung von Schusswaffenspuren an Waffen, Munition, insbesondere Tatmunition, und an Personen, die an Straftaten beteiligt
 oder von ihnen betroffen waren (ASWA).
 
+2 Die Kantone führen ein elektronisches Informationssystem über den Erwerb von
+
+Feuerwaffen.105
 Art. 32b
 
-Inhalte der Datenbanken
+Inhalte der Datenbanken106
 
 1 Die DEWA und die DEWS enthalten folgende Daten:
 
 a.
 
+102
+
+103
+104
+
+105
+
+106
+
+26
+
 Personalien und Registernummer des Erwerbers oder der Erwerberin;
+
+Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+Eingefügt durch Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+
+Waffengesetz
+
+514.54
 
 b.
 
@@ -1806,12 +1867,6 @@ c.
 Datum der Erfassung in der Datenbank.
 
 2 Die DEBBWA enthält folgende Daten:
-
-94
-
-95
-
-26
 
 a.
 
@@ -1836,15 +1891,6 @@ weitere Verfügungen über beschlagnahmte Waffen;
 f.
 
 Datum der Erfassung in der Datenbank.
-Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-
-514.54
-
-Waffengesetz
 
 3 Die DAWA enthält folgende Daten:
 
@@ -1891,6 +1937,30 @@ d.
 
 Umstände, die zur Einziehung der Waffe geführt haben.
 
+5 Das elektronische Informationssystem nach Artikel 32a Absatz 2 enthält die fol-
+
+genden Daten:
+
+107
+
+a.
+
+Personalien und Registernummer des Erwerbers oder der Erwerberin und der
+übertragenden Person;
+
+b.
+
+Waffenart, Hersteller oder Herstellerin, Bezeichnung, Kaliber, Waffennummer sowie Datum der Übertragung.107
+
+Eingefügt durch Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+
+27
+
+514.54
+
+Ausrüstung
+
 Art. 32c
 
 Bekanntgabe von Daten
@@ -1909,8 +1979,7 @@ für den Vollzug des Waffengesetzes zuständigen Behörden;
 
 c.
 
-den ausländischen Polizei-, Strafverfolgungs- und Sicherheitsbehörden
-sowie den EUROPOL- und INTERPOL-Stellen.
+den ausländischen Polizei-, Strafverfolgungs- und Sicherheitsbehörden sowie den EUROPOL- und INTERPOL-Stellen.
 
 2 Sämtliche Daten der DEWA, der DEBBWA und der DAWA können den kantona-
 
@@ -1918,27 +1987,23 @@ len Polizeibehörden sowie den Zollbehörden mittels eines Abrufverfahrens zugä
 3 Die Daten der DEWS müssen an die zuständigen Behörden des Wohnsitzstaates
 
 der betreffenden Person weitergegeben werden.
+3bis Die Daten des elektronischen Informationssystems nach Artikel 32a Absatz 2
+
+können den Strafverfolgungs- und den Justizbehörden der Kantone und des Bundes
+auf Anfrage zur Erfüllung ihrer gesetzlichen Aufgaben bekannt gegeben werden.108
 4 Der Bundesrat regelt den Umfang der Bekanntgabe von Daten an die Behörden des
 
 Bundes und der Kantone sowie die Kontrolle, Aufbewahrung, Berichtigung und
 Löschung der Daten.
 
-27
-
-514.54
-
-Ausrüstung
-
 2. Abschnitt:
 Datenbearbeitung und Datenschutz im Rahmen
-der Schengen-Assoziierungsabkommen96
-Art. 32d
+der Schengen-Assoziierungsabkommen109
+Art. 32d110
 
-Bekanntgabe von Personendaten an einen Staat, der durch eines der
-Schengen-Assoziierungsabkommen gebunden ist
+Bekanntgabe von Personendaten an einen Schengen-Staat
 
-Die Bekanntgabe von Personendaten an die zuständigen Behörden von Staaten, die
-durch eines der Schengen-Assoziierungsabkommen97 gebunden sind, wird der Bekanntgabe von Personendaten zwischen Bundesorganen gleichgestellt.
+Die Bekanntgabe von Personendaten an die zuständigen Behörden von SchengenStaaten wird der Bekanntgabe von Personendaten zwischen Bundesorganen gleichgestellt.
 Art. 32e
 
 Bekanntgabe von Personendaten an einen Staat, der durch keines der
@@ -1947,6 +2012,22 @@ Schengen-Assoziierungsabkommen gebunden ist
 1 An Drittstaaten dürfen Personendaten nur bekannt gegeben werden, sofern diese
 
 ein angemessenes Datenschutzniveau gewährleisten.
+
+108
+
+Eingefügt durch Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+109 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+110 Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des
+Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
+
+28
+
+514.54
+
+Waffengesetz
+
 2 Gewährleistet ein Drittstaat kein angemessenes Datenschutzniveau, so können ihm
 
 Personendaten im Einzelfall bekannt gegeben werden, wenn:
@@ -1973,26 +2054,6 @@ Schutz der betroffenen Person gewährleisten.
 4 Der Bundesrat bestimmt den Umfang der zu erbringenden Garantien und die Mo-
 
 dalitäten der Garantieerbringung.
-
-96
-97
-
-28
-
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei
-der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
-(SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
-zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
-(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung,
-Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in
-Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
-
-514.54
-
-Waffengesetz
-
 Art. 32f
 
 Informationspflicht beim Beschaffen von Personendaten
@@ -2033,32 +2094,11 @@ Art. 32g
 Auskunftsrecht
 
 Das Auskunftsrecht richtet sich nach Artikel 8 des Bundesgesetzes vom 19. Juni
-199298 über den Datenschutz (DSG). Der Inhaber oder die Inhaberin der Datensammlung erteilt auch Auskunft über die verfügbaren Angaben zur Herkunft der
+1992111 über den Datenschutz (DSG). Der Inhaber oder die Inhaberin der Datensammlung erteilt auch Auskunft über die verfügbaren Angaben zur Herkunft der
 Daten.
-Art. 32h
 
-Einschränkung der Informationspflicht und des Auskunftsrechts
+111
 
-1 Für die Einschränkung der Informationspflicht und des Auskunftsrechts gilt Arti-
-
-kel 9 Absätze 1, 2 und 4 DSG99.
-2 Wurde die Information oder die Auskunft verweigert, eingeschränkt oder auf-
-
-geschoben, so ist sie bei Wegfall des entsprechenden Grundes unverzüglich nachzuholen, ausser wenn dies nicht oder nur mit unverhältnismässigem Aufwand
-möglich ist.
-Art. 32i
-
-Beschwerderecht des Eidgenössischen Datenschutzbeauftragten
-
-Der Eidgenössische Datenschutzbeauftragte kann einen nach Artikel 27 Absatz 5
-DSG100 ergangenen Entscheid sowie den Entscheid der Beschwerdebehörde anfechten.
-
-98
-99
-100
-
-SR 235.1
-SR 235.1
 SR 235.1
 
 29
@@ -2067,7 +2107,24 @@ SR 235.1
 
 Ausrüstung
 
-3. Abschnitt:101 Meldepflichten
+Art. 32h
+
+Einschränkung der Informationspflicht und des Auskunftsrechts
+
+1 Für die Einschränkung der Informationspflicht und des Auskunftsrechts gilt Arti-
+
+kel 9 Absätze 1, 2 und 4 DSG112.
+2 Wurde die Information oder die Auskunft verweigert, eingeschränkt oder auf-
+
+geschoben, so ist sie bei Wegfall des entsprechenden Grundes unverzüglich nachzuholen, ausser wenn dies nicht oder nur mit unverhältnismässigem Aufwand möglich ist.
+Art. 32i
+
+Beschwerderecht des Eidgenössischen Datenschutzbeauftragten
+
+Der Eidgenössische Datenschutzbeauftragte kann einen nach Artikel 27 Absatz 5
+DSG113 ergangenen Entscheid sowie den Entscheid der Beschwerdebehörde anfechten.
+
+3. Abschnitt:114 Meldepflichten
 Art. 32j
 
 Meldungen im Bereich der Militärverwaltung
@@ -2094,8 +2151,23 @@ Meldepflicht der kantonalen Behörden und der Meldestellen
 Die zuständigen kantonalen Behörden sowie die Meldestellen übermitteln der Zentralstelle die ihnen vorliegenden Informationen über:
 a.
 
+112
+113
+114
+
+30
+
 die Identität von Personen ohne Niederlassungsbewilligung in der Schweiz,
 die im Inland eine Waffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil erworben haben;
+
+SR 235.1
+SR 235.1
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+
+514.54
+
+Waffengesetz
 
 b.
 
@@ -2108,35 +2180,17 @@ die erworbenen Waffen oder wesentlichen oder besonders konstruierten
 Waffenbestandteile.
 
 8. Kapitel: Strafbestimmungen
-Art. 33102
+Art. 33115
 
-Vergehen
+Vergehen und Verbrechen116
 
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
-101
-
-a.
-
-ohne Berechtigung Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile
-anbietet, überträgt, vermittelt, erwirbt, besitzt, herstellt, gewerbsmässig repariert, abändert, trägt oder in das schweizerische Staatsgebiet verbringt;
-
+a.117 ohne Berechtigung Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile anbietet, überträgt, vermittelt, erwirbt, besitzt, herstellt, abändert, umbaut,
+trägt, in einen Schengen-Staat ausführt oder in das schweizerische Staatsgebiet verbringt;
 b.
 
-als Inhaber oder Inhaberin einer Waffenhandelsbewilligung Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör,
-Munition oder Munitionsbestandteile in das schweizerische Staatsgebiet
-verbringt, ohne diese Gegenstände anzumelden oder richtig zu deklarieren;
-
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-102 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-
-30
-
-514.54
-
-Waffengesetz
+als Inhaber oder Inhaberin einer Waffenhandelsbewilligung Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile in das schweizerische Staatsgebiet verbringt, ohne diese Gegenstände anzumelden oder richtig zu deklarieren;
 
 c.
 
@@ -2149,19 +2203,44 @@ die Verpflichtungen nach Artikel 21 verletzt;
 
 e.
 
-als Inhaber oder Inhaberin einer Waffenhandelsbewilligung Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör,
-Munition oder Munitionsbestandteile nicht sicher aufbewahrt (Art. 17 Abs. 2
+als Inhaber oder Inhaberin einer Waffenhandelsbewilligung Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile nicht sicher aufbewahrt (Art. 17 Abs. 2
 Bst. d);
 
-f.
+f.118 als Inhaber oder Inhaberin einer Waffenhandelsbewilligung:
 
-als Inhaber oder Inhaberin einer Waffenhandelsbewilligung Feuerwaffen
-oder deren wesentliche oder besonders konstruierte Waffenbestandteile herstellt oder in das schweizerische Staatsgebiet verbringt, ohne diese Gegenstände mit einer Markierung nach Artikel 18a zu versehen;
+115
+
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+116 Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+117 Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+118 Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+
+31
+
+514.54
+
+Ausrüstung
+
+1.
+
+2.
+3.
 
 g.
 
-Personen nach Artikel 7 Absatz 1, die keine Ausnahmebewilligung nach
-Artikel 7 Absatz 2 vorweisen können, Waffen, wesentliche oder besonders
+Feuerwaffen, deren wesentliche Bestandteile, Waffenzubehör oder Munition herstellt oder in das schweizerische Staatsgebiet verbringt, ohne
+diese Gegenstände mit einer Markierung nach Artikel 18a oder 18b zu
+versehen,
+Feuerwaffen, deren wesentliche Bestandteile, Waffenzubehör oder Munition anbietet, erwirbt, überträgt oder vermittelt, die nicht nach Artikel 18a oder 18b markiert worden sind,
+Feuerwaffen, deren wesentliche oder besonders konstruierte Bestandteile, Waffenzubehör oder Munition anbietet, erwirbt, überträgt oder
+vermittelt, die unrechtmässig ins schweizerische Staatsgebiet verbracht
+worden sind;
+
+Personen nach Artikel 7 Absatz 1, die keine Ausnahmebewilligung nach Artikel 7 Absatz 2 vorweisen können, Waffen, wesentliche oder besonders
 konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile anbietet, überträgt oder vermittelt.
 
 2 Handelt der Täter oder die Täterin fahrlässig, so ist die Strafe Busse. In leichten
@@ -2170,21 +2249,34 @@ Fällen kann von einer Bestrafung abgesehen werden.
 3 Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer vorsätzlich
 
 und gewerbsmässig ohne Berechtigung:
-a.
-
-Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile überträgt, vermittelt, herstellt, repariert oder in das schweizerische Staatsgebiet verbringt;
-
+a.119 Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile anbietet, überträgt, vermittelt, herstellt, repariert, abändert, umbaut, in einen Schengen-Staat ausführt
+oder in das schweizerische Staatsgebiet verbringt;
 b.
 
-Waffen an wesentlichen Bestandteilen abändert.
+…120
 
-Art. 34103
+c.121 nicht gemäss Artikel 18a oder 18b markierte oder unrechtmässig ins schweizerische Staatsgebiet verbrachte Feuerwaffen, deren wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör oder Munition anbietet, erwirbt, überträgt oder vermittelt.
+
+119
+
+Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+120 Aufgehoben durch Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, mit Wirkung seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+121 Eingefügt durch Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+
+32
+
+514.54
+
+Waffengesetz
+
+Art. 34122
 
 Übertretungen
 
 1 Mit Busse wird bestraft, wer:
-
-103
 
 a.
 
@@ -2211,14 +2303,6 @@ e.
 
 als Privatperson Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile nicht
 sorgfältig aufbewahrt (Art. 26 Abs. 1);
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-
-31
-
-514.54
-
-Ausrüstung
 
 f.
 
@@ -2249,13 +2333,28 @@ k.
 
 verbotene Formen des Anbietens anwendet (Art. 7b);
 
-l.
-
-seinen Pflichten nach Artikel 22b nicht nachkommt oder den Begleitschein
-mit falschen oder unvollständigen Angaben erschleicht;
-
+l.123 den Begleitschein mit falschen oder unvollständigen Angaben erschleicht;
+lbis.124 Feuerwaffen, deren wesentliche Bestandteile oder Munition (Art. 22b
+Abs. 1) in einen Schengen-Staat ausführt, ohne dass der Begleitschein der
+Sendung beiliegt;
 m. bei der Einreise aus einem Schengen-Staat, Feuerwaffen, wesentliche oder
 besonders konstruierte Waffenbestandteile oder Munition ohne Europäischen Feuerwaffenpass mit sich führt (Art. 25a Abs. 4);
+
+122
+
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+123 Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des
+Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
+124 Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des
+Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
+
+33
+
+514.54
+
+Ausrüstung
+
 n.
 
 eine Feuerwaffe transportiert, ohne Waffe und Munition zu trennen (Art. 28
@@ -2273,7 +2372,7 @@ Art. 35
 
 Widerhandlungen in Geschäftsbetrieben
 
-Für Widerhandlungen in Geschäftsbetrieben gelten die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974104.
+Für Widerhandlungen in Geschäftsbetrieben gelten die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974125.
 Art. 36
 
 Strafverfolgung
@@ -2283,27 +2382,13 @@ Strafverfolgung
 Koordination der Strafverfolgung zwischen den Kantonen.
 2 Die Zollverwaltung untersucht und beurteilt Übertretungen dieses Gesetzes bei der
 
-Durchfuhr im Reiseverkehr und bei der Einfuhr von Waffen.105
-
-104
-105
-
-32
-
-SR 313.0
-Fassung gemäss Anhang Ziff. 6 des Zollgesetzes vom 18. März 2005, in Kraft seit
-1. Mai 2007 (SR 631.0).
-
-514.54
-
-Waffengesetz
-
+Durchfuhr im Reiseverkehr und bei der Einfuhr von Waffen.126
 3 Stellt eine Übertretung nach Absatz 2 gleichzeitig eine Widerhandlung gegen die
 
 Zollgesetzgebung oder die Mehrwertsteuergesetzgebung dar, so wird die für die
 schwerere Widerhandlung vorgesehene Strafe angewendet; diese kann angemessen
 erhöht werden.
-Art. 37106
+Art. 37127
 
 9. Kapitel: Schlussbestimmungen
 Art. 38
@@ -2316,17 +2401,37 @@ klärt.
 2 Sie erlassen die Bestimmungen für den kantonalen Vollzug und teilen sie den
 
 Bundesbehörden mit.
-Art. 39107
+Art. 39128
+
+125
+126
+
+SR 313.0
+Fassung gemäss Anhang Ziff. 6 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+127 Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+128 Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+
+34
+
+514.54
+
+Waffengesetz
+
 Art. 40
 
 Vollzugsbestimmungen des Bundesrates
 
 1 Der Bundesrat erlässt die Vollzugsbestimmungen zu diesem Gesetz.
 2 Er regelt darin insbesondere Form und Inhalt der Bewilligungen.
-3 Er bestimmt die Behörden, welche Daten direkt in die Datenbanken eingeben.108
+3 Er bestimmt die Behörden, welche Daten direkt in die Datenbanken des Bundes
+
+eingeben.129
 4 Er kann Vollzugsaufgaben der Zollverwaltung übertragen.
 
-Art. 41109
+Art. 41130
 Art. 42
 
 Übergangsbestimmung
@@ -2338,50 +2443,54 @@ deln darf und dieses Recht behalten will, muss innerhalb eines Jahres nach Inkra
 3 Ein-,
 
 Aus- und Durchfuhrbewilligungen nach dem Kriegsmaterialgesetz vom
-30. Juni 1972110 und vom 13. Dezember 1996111 behalten ihre Gültigkeit.
-
-106
-107
-108
-109
-110
-
-Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-[AS 1973 108. AS 1998 794 Art. 44]
-
-33
-
-514.54
-
-Ausrüstung
+30. Juni 1972131 und vom 13. Dezember 1996132 behalten ihre Gültigkeit.
 
 4 Wer nach bisherigem Recht eine Bewilligung für die gewerbsmässige Ein-, Aus-
 
-und Durchfuhr von Waffen, wesentlichen Waffenbestandteilen, Munition und Munitionsbestandteilen hat, darf diese Gegenstände weiterhin aufgrund dieser Bewilligung in das schweizerische Staatsgebiet verbringen und ausführen.112
+und Durchfuhr von Waffen, wesentlichen Waffenbestandteilen, Munition und Munitionsbestandteilen hat, darf diese Gegenstände weiterhin aufgrund dieser Bewilligung in das schweizerische Staatsgebiet verbringen und ausführen.133
 5 Wer bereits im Besitz von Waffen, wesentlichen oder besonders konstruierten
 
 Waffenbestandteilen nach Artikel 5 Absatz 2 oder Waffenzubehör nach Artikel 5
 Absatz 1 Buchstabe g ist, muss diese innerhalb von drei Monaten nach Inkrafttreten
 dieser Bestimmung den für die Erteilung von Ausnahmebewilligungen zuständigen
-kantonalen Behörden melden.113
+kantonalen Behörden melden.134
 6 Innerhalb von sechs Monaten nach Inkrafttreten des Verbots nach Artikel 5 Ab-
 
 satz 2 kann ein Gesuch um eine Ausnahmebewilligung eingereicht werden. Ausgenommen von dieser Bestimmung ist, wer bereits eine gültige Ausnahmebewilligung
 zum Erwerb der Waffe hat. Wer kein Gesuch einreichen will, muss die Gegenstände
+
+129
+
+130
+131
+132
+133
+134
+
+Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit
+28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+[AS 1973 108. AS 1998 794 Art. 44]
+SR 514.51
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+
+35
+
+514.54
+
+Ausrüstung
+
 innerhalb von sechs Monaten nach Inkrafttreten des Verbots einer berechtigten
-Person übertragen.114
+Person übertragen.135
 7 Wird das Gesuch um eine Ausnahmebewilligung abgewiesen, so sind die Gegen-
 
 stände innerhalb von vier Monaten nach der Abweisung einer berechtigten Person zu
-übertragen.115
-Art. 42a116
+übertragen.136
+Art. 42a137
 
 Übergangsbestimmung zur Änderung vom 17. Dezember 2004
 
@@ -2390,15 +2499,6 @@ Art. 42a116
 teils nach Artikel 10 ist, muss den Gegenstand innerhalb eines Jahres nach Inkrafttreten der Änderung vom 17. Dezember 2004 dieses Gesetzes der Meldestelle des
 Wohnsitzkantons anmelden.
 2 Nach Absatz 1 nicht anzumelden sind:
-
-111
-112
-113
-114
-115
-116
-
-34
 
 a.
 
@@ -2410,23 +2510,6 @@ b.
 
 Ordonnanzfeuerwaffen, die von der Militärverwaltung seinerzeit zu Eigentum abgegeben wurden.
 
-SR 514.51
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008
-5499 5405 Art. 2 Bst. d; BBl 2008 2713).
-Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
-AS 2008 5405 Art. 1 Bst. e).
-
-514.54
-
-Waffengesetz
-
 Art. 43
 
 Referendum und Inkrafttreten
@@ -2434,16 +2517,77 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttreten: 1. Januar 1999117
+Datum des Inkrafttreten: 1. Januar 1999138
 
-117
+135
 
-BRB vom 21. Sept. 1998 (AS 1998 2547)
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+136 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+137 Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1
+Bst. e; BBl 2004 5965).
+138 BRB vom 21. Sept. 1998
 
-35
+36
+
+Waffengesetz
+
+514.54
+Anhang139
+(Art. 4 Abs. 2bis)
+
+Schengen-Assoziierungsabkommen
+Die Schengen-Assoziierungsabkommen umfassen:
+
+139
+140
+141
+142
+143
+144
+
+a.
+
+Abkommen vom 26. Oktober 2004140 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+und Entwicklung des Schengen-Besitzstands;
+
+b.
+
+Abkommen vom 26. Oktober 2004141 in Form eines Briefwechsels zwischen
+dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+
+c.
+
+Übereinkommen vom 17. Dezember 2004142 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
+die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+
+d.
+
+Abkommen vom 28. April 2005143 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+
+e.
+
+Protokoll vom 28. Februar 2008144 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der
+Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+
+Eingefügt durch Ziff. II des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des
+Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
+SR 0.362.31
+SR 0.362.1
+SR 0.362.32
+SR 0.362.33
+SR 0.362.311; noch nicht publiziert.
+
+37
 
 514.54
 
-36
+38
 
 Ausrüstung
