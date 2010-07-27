@@ -4,8 +4,8 @@ sr: "0.784.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/442"
 title: "Änderungsurkunde vom 24. November 2006 zu der von den Konferenzen der Bevollmächtigten in Kyoto 1994 und Minneapolis 1998 und Marrakesch 2002 geänderten Konstitution der Internationalen Fernmeldeunion (mit Anlage)"
 lang: "de"
-version: "2010-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20100428/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20100428-de-pdf-a.pdf"
+version: "2010-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20100728/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20100728-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Angenommen in Antalya am 24. November 2006
 Schweizerische Ratifikationsurkunde hinterlegt am 13. Mai 2008
 Für die Schweiz in Kraft getreten am 13. Mai 2008
 
-(Stand am 28. April 2010)
+(Stand am 28. Juli 2010)
 
 (Konsolidierte Fassung)3
 Präambel
@@ -1049,9 +1049,9 @@ zu diesen Fragen anzunehmen.
 
 106
 
-(2) Die Aufgaben, für die der Sektor für die Standardisierung im Fernmeldewesen und der Sektor für das Funkwesen im Einzelnen zuständig sind, müssen hinsichtlich der beide Sektoren betreffenden
-Angelegenheiten ständig in enger Zusammenarbeit nach den einschlägigen Bestimmungen der Konvention überprüft werden. Zwischen dem Sektor für das Funkwesen, dem Sektor für die Standardisierung im Fernmeldewesen und dem Sektor für die Entwicklung
-des Fernmeldewesens ist eine optimale Koordinierung sicherzustellen.
+(2) Die Aufgaben, für die der Sektor für die Standardisierung im Fernmeldewesen und der Sektor für das Funkwesen im Einzelnen zuständig sind, müssen hinsichtlich der beide Sektoren betreffenden Angelegenheiten ständig in enger Zusammenarbeit nach den einschlägigen Bestimmungen der Konvention überprüft werden. Zwischen
+dem Sektor für das Funkwesen, dem Sektor für die Standardisierung
+im Fernmeldewesen und dem Sektor für die Entwicklung des Fernmeldewesens ist eine optimale Koordinierung sicherzustellen.
 2. Der Sektor für die Standardisierung im Fernmeldewesen übt seine Tätigkeit aus durch:
 
 107
@@ -1194,13 +1194,6 @@ c)
 er fördert das Wachstum des Fernmeldewesens durch die Zusammenarbeit mit regionalen Fernmeldeorganisationen sowie weltweiten und regionalen Institutionen zur Finanzierung der Entwicklung,
 wobei er den Fortgang der in sein Entwicklungsprogramm vorgesehenen Projekte überwacht, um so zu gewährleisten, dass sie ordnungsgemäss durchgeführt werden;
 
-16
-
-Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
-Antalya 2006
-
-0.784.012
-
 124
 
 d)
@@ -1208,6 +1201,13 @@ d)
 er fördert die Mobilisierung von Ressourcen zur Unterstützung der
 Entwicklungsländer auf dem Gebiet des Fernmeldewesens dadurch,
 dass er sich dafür einsetzt, dass günstige Vorzugskreditlinien eingeräumt werden, und dadurch, dass er mit internationalen und regionalen Finanzierungs- und Entwicklungsinstitutionen zusammenarbeitet;
+
+16
+
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.012
 
 125
 
@@ -1294,12 +1294,6 @@ b)
 
 alle Gremien oder Organisationen, die nach den einschlägigen Bestimmungen der Konvention Sektormitglied werden.
 
-17
-
-0.784.012
-
-Fernmeldeverkehr
-
 Art. 22
 
 Konferenzen für die Entwicklung des Fernmeldewesens
@@ -1310,14 +1304,18 @@ Konferenzen für die Entwicklung des Fernmeldewesens
 die Entwicklung des Fernmeldewesens betreffende Fragen, Projekte und
 Programme erörtert und behandelt und Leitlinien für das Büro für die Entwicklung des Fernmeldewesens gegeben.
 
+17
+
+0.784.012
+
 138
-
-2. Konferenzen für die Entwicklung des Fernmeldewesens sind:
-
 139
 140
 141
 
+Fernmeldeverkehr
+
+2. Konferenzen für die Entwicklung des Fernmeldewesens sind:
 a)
 
 weltweite Konferenzen für die Entwicklung des Fernmeldewesens;
@@ -1352,16 +1350,9 @@ PP-98 Entwicklung des Fernmeldewesens sind in der Konvention enthalten.
 Art. 24
 145
 
-18
-
 Büro für die Entwicklung des Fernmeldewesens
 
 Die Aufgaben des Direktors des Büros für die Entwicklung des Fernmeldewesens sind in der Konvention enthalten.
-
-Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
-Antalya 2006
-
-0.784.012
 
 PP-02 Kapitel IVA Arbeitsweise der Sektoren
 145A Die Funkversammlung, die weltweite Versammlung für die Normung im
@@ -1369,6 +1360,13 @@ PP-02 Fernmeldewesen und die weltweite Konferenz für die Entwicklung des
 Fernmeldewesens können für die Abwicklung der Arbeiten in ihrem jeweiligen Sektor entsprechende Arbeitsweisen und Verfahren ausarbeiten und
 verabschieden . Diese Arbeitsweisen und Verfahren müssen mit der Konstitution, der Konvention und den Verwaltungsverordnungen, insbesondere den
 Nummern 246D–246H der Konvention, in Einklang stehen.
+
+18
+
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.012
 
 Kapitel V
 Weitere Bestimmungen über die Arbeitsweise der Union
@@ -1406,22 +1404,21 @@ interne Verwaltung wahr; es berät den Generalsekretär und leistet ihm
 praktische Hilfe in allen Fragen der Verwaltung, der Finanzen, der Informationssysteme und der technischen Zusammenarbeit, die nicht in die ausschliessliche Zuständigkeit eines bestimmten Sektors oder des Generalsekretariats fallen, sowie auf dem Gebiet der Beziehungen nach aussen und der
 Information der Öffentlichkeit. Bei der Untersuchung dieser Fragen berücksichtigt der Ausschuss in jeder Hinsicht die Bestimmungen dieser Konstitution und der Konvention sowie die Beschlüsse des Rates und die Interessen
 der gesamten Union.
+Art. 27
+
+150
+
+Die gewählten Beamten und das Personal der Union
+
+1. (1) Die gewählten Beamten sowie das Personal der Union dürfen bei der
+Ausübung ihres Amtes Weisungen irgendeiner Regierung oder irgendeiner unionsfremden Stelle weder erbitten noch entgegennehmen. Sie müssen von jeder Handlung Abstand nehmen, die mit ihrer
+Stellung als internationale Beamte unvereinbar ist.
 
 19
 
 0.784.012
 
 Fernmeldeverkehr
-
-Art. 27
-
-Die gewählten Beamten und das Personal der Union
-
-150
-
-1. (1) Die gewählten Beamten sowie das Personal der Union dürfen bei der
-Ausübung ihres Amtes Weisungen irgendeiner Regierung oder irgendeiner unionsfremden Stelle weder erbitten noch entgegennehmen. Sie müssen von jeder Handlung Abstand nehmen, die mit ihrer
-Stellung als internationale Beamte unvereinbar ist.
 
 151
 PP-98
@@ -1454,11 +1451,13 @@ Fachkenntnis und Rechtschaffenheit zu sichern. Die Wichtigkeit einer Personalaus
 Art. 28
 
 155
-156
 
 Finanzen der Union
 
 1. Die Ausgaben der Union umfassen die Kosten:
+
+156
+
 a)
 
 des Rates,
@@ -1478,14 +1477,6 @@ der Konferenzen der Regierungsbevollmächtigten und der weltweiten Konferenzen f
 159
 2. Die Ausgaben der Union werden gedeckt durch:
 PP-98
-
-20
-
-Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
-Antalya 2006
-
-0.784.012
-
 159A
 PP-98
 
@@ -1499,6 +1490,13 @@ PP-98
 b)
 
 die übrigen in der Konvention oder in den Finanzvorschriften genannten Einnahmen.
+
+20
+
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.012
 
 159C 2bis. Alle Mitgliedstaaten und alle Sektormitglieder zahlen einen Betrag,
 PP-98 welcher der Anzahl der Einheiten in der von ihnen nach den Nummern 160–
@@ -1560,12 +1558,6 @@ Höhe der Beitragseinheit und fordert die Mitgliedstaaten auf, ihm
 spätestens vier Wochen vor dem für den Beginn der Konferenz der
 Regierungsbevollmächtigten festgelegten Tag die von ihnen vorläufig gewählte Beitragsklasse mitzuteilen.
 
-21
-
-0.784.012
-
-Fernmeldeverkehr
-
 161D
 PP-98
 
@@ -1573,6 +1565,11 @@ PP-98
 ersten Woche die vorläufige Obergrenze für die Beitragseinheit fest,
 die sich aus den vom Generalsekretär in Anwendung der Nummern
 161B und 161C getroffenen Massnahmen ergibt; dabei berücksichtigt sie auch alle dem Generalsekretär von den Mitgliedstaaten mitgeteilten Änderungen von Beitragsklassen sowie die unverändert gebliebenen Beitragsklassen.
+21
+
+0.784.012
+
+Fernmeldeverkehr
 
 161E
 PP-98
@@ -1629,6 +1626,12 @@ Beitragsklasse gilt vom ersten Zweijahresbudget nach einer Konferenz der Regieru
 164
 Aufgehoben
 PP-98
+5. Bei der Wahl seiner Beitragsklasse darf ein Mitgliedstaat diese nicht um
+165
+PP-98 mehr als zwei Beitragsklassen vermindern, und der Rat gibt ihm die Modalitäten für die schrittweise Realisierung dieser Verminderung in der Zeit
+zwischen den Konferenzen der Regierungsbevollmächtigten vor. Unter
+aussergewöhnlichen Umständen wie etwa Naturkatastrophen, die den Einsatz von internationalen Hilfsprogrammen erfordern, kann die Konferenz der
+Regierungsbevollmächtigten jedoch eine stärkere Verminderung der Anzahl
 
 22
 
@@ -1637,12 +1640,6 @@ Antalya 2006
 
 0.784.012
 
-165
-5. Bei der Wahl seiner Beitragsklasse darf ein Mitgliedstaat diese nicht um
-PP-98 mehr als zwei Beitragsklassen vermindern, und der Rat gibt ihm die Modalitäten für die schrittweise Realisierung dieser Verminderung in der Zeit
-zwischen den Konferenzen der Regierungsbevollmächtigten vor. Unter
-aussergewöhnlichen Umständen wie etwa Naturkatastrophen, die den Einsatz von internationalen Hilfsprogrammen erfordern, kann die Konferenz der
-Regierungsbevollmächtigten jedoch eine stärkere Verminderung der Anzahl
 der Beitragseinheiten zulassen, wenn ein Mitgliedstaat einen entsprechenden
 Antrag stellt und beweist, dass er seinen Beitrag in der ursprünglich gewählten Klasse nicht mehr beibehalten kann.
 165A 5bis. Unter aussergewöhnlichen Umständen, wie etwa Naturkatastrophen,
@@ -1678,13 +1675,6 @@ Sprachen
 1. (1) Die Amtssprachen der Union sind Arabisch, Chinesisch, Englisch,
 PP-06
 Französisch, Russisch und Spanisch.
-
-23
-
-0.784.012
-
-Fernmeldeverkehr
-
 172
 
 (2) Diese Sprachen werden nach den einschlägigen Beschlüssen der
@@ -1702,15 +1692,19 @@ der Union.
 2. Wenn alle Teilnehmer einer Konferenz oder einer Tagung dies vereinbaren, können die Verhandlungen in weniger als den oben genannten Sprachen
 geführt werden.
 
-175
+23
 
-Sitz der Union ist Genf.
+0.784.012
 
 Art. 30
+175
 
-Art. 31
+Fernmeldeverkehr
 
 Sitz der Union
+
+Sitz der Union ist Genf.
+Art. 31
 
 Rechtsfähigkeit der Union
 
@@ -1722,8 +1716,8 @@ PP-02 Art. 32
 Geschäftsordnung der Konferenzen, Versammlungen und
 Tagungen der Union
 
-1. Die von der Konferenz der Regierungsbevollmächtigten angenommene
 177
+1. Die von der Konferenz der Regierungsbevollmächtigten angenommene
 PP-98 Geschäftsordnung der Konferenzen, Versammlungen und Tagungen der
 PP-02 Union gelten für die Vorbereitung von Konferenzen und Versammlungen,
 für die Organisation der Arbeiten und die Leitung der Beratungen bei den
@@ -1738,13 +1732,6 @@ jedoch mit den Bestimmungen dieser Konstitution, der Konvention und
 denen aus Kapitel II vereinbar sein; werden diese ergänzenden Vorschriften
 von den Konferenzen oder den Versammlungen angenommen, so werden sie
 als Dokument dieser Konferenzen oder Versammlungen veröffentlicht.
-
-24
-
-Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
-Antalya 2006
-
-0.784.012
 
 Kapitel VI Allgemeine Bestimmungen über den
 Fernmeldedienst
@@ -1765,6 +1752,13 @@ Anhalten von Fernmeldenachrichten
 180
 1. Die Mitgliedstaaten behalten sich das Recht vor, in Übereinstimmung mit
 PP-98 ihren innerstaatlichen Rechtsvorschriften jedes Privattelegramm anzuhalten,
+24
+
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.012
+
 das als für die Sicherheit des Staates gefährlich oder seinen Gesetzen, der
 öffentlichen Ordnung oder den guten Sitten zuwiderlaufend erscheinen
 könnte; sie sind dabei verpflichtet, die Aufgabestelle unverzüglich zu benachrichtigen, dass das Telegramm oder ein Teil davon angehalten worden
@@ -1790,14 +1784,7 @@ Haftung
 183
 Die Mitgliedstaaten übernehmen keinerlei Haftung gegenüber den Benutzern
 PP-98 der internationalen Fernmeldedienste, insbesondere nicht hinsichtlich etwaiger Schadenersatzansprüche.
-
-25
-
-0.784.012
-
 Art. 37
-
-Fernmeldeverkehr
 
 Fernmeldegeheimnis
 
@@ -1819,7 +1806,14 @@ Errichtung, Betrieb und Schutz der Fernmeldeübertragungswege und Fernmeldeeinri
 1. Die Mitgliedstaaten treffen alle zweckdienlichen Massnahmen, um die
 PP-98 Übertragungswege und Einrichtungen, die zur Sicherstellung eines schnellen
 und ununterbrochenen Nachrichtenaustausches im internationalen Fernmeldeverkehr notwendig sind, in der technisch besten Weise zu erstellen.
+
+25
+
+0.784.012
+
 187
+
+Fernmeldeverkehr
 
 2. So weit wie möglich müssen diese Übertragungswege und Einrichtungen
 nach den Methoden und Verfahren betrieben werden, die sich nach den
@@ -1842,33 +1836,28 @@ Notifikation von Vertragsverletzungen
 190
 Um die Anwendung des Artikels 6 dieser Konstitution zu erleichtern, verPP-98 pflichten sich die Mitgliedstaaten, sich gegenseitig über Verletzungen der
 Bestimmungen dieser Konstitution, der Konvention und der Vollzugsordnungen zu unterrichten und gegebenenfalls zu unterstützen.
-
-26
-
-Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
-Antalya 2006
-
 Art. 40
-191
 
 Vorrang des Fernmeldeverkehrs, der die Sicherheit des
 menschlichen Lebens betrifft
 
+191
+
 Die internationalen Fernmeldedienste müssen alle Nachrichten, welche die
 Sicherheit des menschlichen Lebens auf See, zu Lande, in der Luft und im
 ausseratmosphärischen Raum betreffen, sowie den ausserordentlich dringenden Seuchennachrichten der Weltgesundheitsorganisation unbedingten Vorrang einräumen.
-Art. 41
 
 192
-
-0.784.012
-
-Vorrang der Staatsfernmeldeverbindungen
 
 Vorbehaltlich der Artikel 40 und 46 dieser Konstitution geniessen Staatsfernmeldeverbindungen (siehe Anlage zu dieser Konstitution Nummer 1014)
 im Rahmen des Möglichen Vorrang vor dem übrigen Fernmeldeverkehr,
 wenn dies vom Anmelder der Verbindung ausdrücklich verlangt wird.
+
+Art. 41
+
 Art. 42
+
+Vorrang der Staatsfernmeldeverbindungen
 
 Besondere Vereinbarungen
 
@@ -1878,6 +1867,13 @@ Betriebsunternehmen das Recht vor, besondere Vereinbarungen über Fragen
 des Fernmeldewesens zu treffen, welche für die Mitgliedstaaten in ihrer
 Gesamtheit nicht von Interesse sind. Diese Vereinbarungen dürfen jedoch
 hinsichtlich der schädlichen Störungen, die durch ihre Anwendung bei den
+26
+
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.012
+
 Funkdiensten der anderen Mitgliedstaaten verursacht werden könnten, und
 ganz allgemein hinsichtlich der technischen Beeinträchtigungen, die durch
 diese Anwendung beim Betrieb anderer Fernmeldedienste anderer Mitgliedstaaten verursacht werden könnten, nicht den Bestimmungen dieser Konstitution, der Konvention oder der Vollzugsordnungen zuwiderlaufen.
@@ -1890,12 +1886,6 @@ Die Mitgliedstaaten behalten sich das Recht vor, regionale Konferenzen
 PP-98 abzuhalten, regionale Vereinbarungen zu schliessen und regionale Organisationen zu bilden, um Fragen des Fernmeldewesens zu regeln, die zur
 Behandlung auf regionaler Ebene geeignet sind. Die regionalen Vereinbarungen dürfen nicht im Widerspruch zu dieser Konstitution oder zur
 Konvention stehen.
-
-27
-
-0.784.012
-
-Fernmeldeverkehr
 
 Kapitel VII Besondere Bestimmungen über den Funkdienst
 PP-98 Art. 44
@@ -1928,6 +1918,12 @@ verursachen bei den Funkverbindungen oder Funkdiensten der übrigen
 Mitgliedstaaten, der anerkannten Betriebsunternehmen und der anderen
 Betriebsunternehmen, die ordnungsgemäss ermächtigt sind, einen Funkdienst wahrzunehmen, und die ihren Dienst nach den Bestimmungen der
 Vollzugsordnung für den Funkdienst ausüben.
+27
+
+0.784.012
+
+Fernmeldeverkehr
+
 198
 2. Jeder Mitgliedstaat verpflichtet sich, von den von ihm anerkannten BePP-98 triebsunternehmen und den anderen hierzu ordnungsgemäss ermächtigten
 Betriebsunternehmen die Beachtung der Bestimmungen der Nummer 197 zu
@@ -1941,19 +1937,11 @@ werden.
 Art. 46
 200
 
-28
-
 Notrufe und Notmeldungen
 
 Die Funkstellen sind verpflichtet, Notrufe und Notmeldungen, woher sie
 auch kommen mögen, mit unbedingtem Vorrang aufzunehmen, diese Meldungen ebenso zu beantworten und das Erforderliche sofort zu veranlassen.
-
-Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
-Antalya 2006
-
 Art. 47
-
-0.784.012
 
 Falsche oder irreführende Notzeichen, Dringlichkeitszeichen, Sicherheitszeichen oder Kennungen
 
@@ -1983,6 +1971,13 @@ des betreffenden Funkdienstes zu benutzen sind, beachtet werden.
 geregelt werden, so müssen sie im Allgemeinen nach den für diese Dienste
 geltenden Bestimmungen betrieben werden.
 
+28
+
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.012
+
 Kapitel VIII Beziehungen zur Organisation der Vereinten
 Nationen, zu anderen internationalen Organisationen und zu
 Nichtmitgliedstaaten
@@ -2001,13 +1996,6 @@ Beziehungen zu anderen internationalen Organisationen
 Um auf internationaler Ebene zu einer vollständigen Koordinierung auf dem
 PP-02 Gebiet des Fernmeldewesens beizutragen, sollte die Union mit denjenigen
 internationalen Organisationen zusammenarbeiten, die gleichartige Interessen und Tätigkeitsbereiche haben.
-
-29
-
-0.784.012
-
-Fernmeldeverkehr
-
 Art. 51
 
 Beziehungen zu Nichtmitgliedstaaten
@@ -2035,6 +2023,12 @@ einer einzigen Urkunde gleichzeitig ratifiziert, angenommen oder genehmigt. Dies
 PP-98
 der Konvention an gerechnet, geniesst jeder Unterzeichnermitgliedstaat die den Mitgliedstaaten der Union in den Nummern 25–28 dieser Konstitution gewährten Rechte, selbst wenn er die Ratifikations-,
 Annahme- oder Genehmigungsurkunde nach Nummer 208 nicht hinterlegt hat.
+29
+
+0.784.012
+
+Fernmeldeverkehr
+
 210
 PP-98
 
@@ -2050,15 +2044,7 @@ Stimmrecht wird kein anderes Recht dieses Mitgliedstaates beeinträchtigt.
 
 3. Nach Inkrafttreten dieser Konstitution und der Konvention nach Artikel 58 dieser Konstitution wird eine Ratifikations-, Annahme- oder Genehmigungsurkunde mit dem Tag ihrer Hinterlegung beim Generalsekretär
 wirksam.
-
-30
-
-Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
-Antalya 2006
-
 Art. 53
-
-0.784.012
 
 Beitritt
 
@@ -2076,9 +2062,6 @@ Urkunde übermittelt.
 3. Nach Inkrafttreten dieser Konstitution und der Konvention nach Artikel 58 dieser Konstitution wird eine Beitrittsurkunde mit dem Tag ihrer
 Hinterlegung beim Generalsekretär wirksam, vorausgesetzt, dass in der
 Urkunde nichts anderes festgelegt ist.
-Art. 54
-
-Vollzugsordnungen
 
 215
 
@@ -2092,9 +2075,20 @@ dieser Konstitution und der Konvention entsprechen.
 nach den Artikeln 52 und 53 dieser Konstitution schliesst auch die Anerkennung der Verbindlichkeit der Vollzugsordnungen ein, die von den zuständigen weltweiten Konferenzen vor dem Zeitpunkt der Unterzeichnung dieser
 Konstitution und der Konvention angenommen wurden. Diese Anerkennung
 gilt unter Berücksichtigung jedes Vorbehalts, der zum Zeitpunkt der Unterzeichnung der Vollzugsordnungen oder einer Revision dieser Letzteren
+
+Art. 54
+
+30
+
+Vollzugsordnungen
+
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.012
+
 gemacht wurde, soweit dieser Vorbehalt zum Zeitpunkt der Hinterlegung der
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde aufrechterhalten wird.
-
 216A 2bis. Die in Nummer 216 genannten Vollzugsordnungen bleiben vorbehaltPP-98 lich der Revisionen in Kraft, die in Anwendung der Nummern 89 und 146
 dieser Konstitution angenommen und in Kraft gesetzt werden können. Jede
 teilweise oder vollständige Revision der Vollzugsordnungen tritt an dem in
@@ -2104,13 +2098,6 @@ dass sie die Verbindlichkeit einer solchen Revision anerkennen.
 217
 Aufgehoben
 PP-98
-
-31
-
-0.784.012
-
-Fernmeldeverkehr
-
 217A 3bis. Ein Mitgliedstaat erkennt die Verbindlichkeit einer teilweisen oder
 PP-98 vollständigen Revision der Vollzugsordnungen an, indem er eine Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu dieser Revision
 beim Generalsekretär hinterlegt oder indem er dem Generalsekretär notifiziert, dass er die Verbindlichkeit der Revision anerkennt.
@@ -2135,6 +2122,13 @@ der Verbindlichkeit einer solchen Revision notifiziert.
 219 Aufgehoben
 221
 PP-98
+
+31
+
+0.784.012
+
+Fernmeldeverkehr
+
 221A 5bis. Wenn ein Mitgliedstaat dem Generalsekretär seine Entscheidung hinPP-98 sichtlich der Anerkennung der Verbindlichkeit nach Nummer 218 nicht
 innerhalb von sechsunddreissig Monaten notifiziert, von dem Tag oder den
 Tagen des Inkrafttretens der Revision an gerechnet, wird dieser Mitgliedstaat so behandelt, als habe er die Revision als für sich verbindlich anerkannt.
@@ -2145,14 +2139,6 @@ Unterzeichnung der Revision möglicherweise formuliert hat. Bei jeder
 Anerkennung der Verbindlichkeit im Sinne der Nummern 216A, 217A,
 217B und 218 sind alle Vorbehalte zu berücksichtigen, die der betreffende
 Mitgliedstaat bei der Unterzeichnung der Vollzugsordnungen oder jeglicher
-
-32
-
-Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
-Antalya 2006
-
-0.784.012
-
 Revisionen der Vollzugsordnungen möglicherweise formuliert hat, vorausgesetzt, dass dieser Mitgliedstaat den Vorbehalt aufrechterhält, wenn er dem
 Generalsekretär seine Anerkennung der Verbindlichkeit notifiziert.
 222
@@ -2191,6 +2177,13 @@ dann erreicht, wenn mehr als die Hälfte der bei der Konferenz der Regierungsbev
 angenommen wird, muss er in einer Plenarsitzung von mindestens zwei
 Dritteln der bei der Konferenz der Regierungsbevollmächtigten akkreditierten stimmberechtigten Delegationen genehmigt werden.
 
+32
+
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.012
+
 228
 5. Sofern in den vorhergehenden Absätzen dieses Artikels, die massgebend
 PP-98 sind, nichts anderes bestimmt ist, gilt die Geschäftsordnung der KonferenPP-02 zen, Versammlungen und Tagungen der Union.
@@ -2200,13 +2193,6 @@ einzigen Änderungsurkunde zu einem von der Konferenz festgelegten Zeitpunkt zwi
 ihre Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu
 dieser Konstitution und zur Änderungsurkunde hinterlegt haben. Die Ratifikation, die Annahme, die Genehmigung oder der Beitritt zu nur einem Teil
 dieser Änderungsurkunde ist ausgeschlossen.
-
-33
-
-0.784.012
-
-Fernmeldeverkehr
-
 230
 7. Der Generalsekretär notifiziert allen Mitgliedstaaten die Hinterlegung
 PP-98 einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde.
@@ -2240,7 +2226,18 @@ anrufen.
 235
 3. Das fakultative Protokoll über die obligatorische Beilegung von StreitfälPP-98 len, die diese Konstitution, die Konvention und die Vollzugsordnungen
 betreffen, gilt zwischen den Mitgliedstaaten, die Partei des Protokolls sind.
+
+5
+
+SR 0.120
+
+33
+
+0.784.012
+
 Art. 57
+
+Fernmeldeverkehr
 
 Kündigung dieser Konstitution und der Konvention
 
@@ -2252,21 +2249,9 @@ Konvention gleichzeitig in Form einer einzigen Urkunde durch eine an den
 Generalsekretär zu richtende Notifikation gekündigt. Sobald diese Notifikation beim Generalsekretär eingeht, unterrichtet dieser die anderen Mitgliedstaaten darüber.
 237
 
-5
-
-34
-
 2. Eine solche Kündigung wird nach Ablauf eines Jahres wirksam, vom
 Zeitpunkt des Eingangs der Notifikation beim Generalsekretär an gerechnet.
-
-SR 0.120
-
-Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
-Antalya 2006
-
 Art. 58
-
-0.784.012
 
 Inkrafttreten und damit verbundene Fragen
 
@@ -2295,17 +2280,18 @@ Generalsekretär übermittelt jedem Unterzeichnermitgliedstaat eine beglaubigte 
 
 6
 
+34
+
 5. Weicht der Wortlaut dieser Konstitution und der Konvention in den
 verschiedenen Sprachen voneinander ab, so ist der französische Wortlaut
 massgebend.
 
 SR 0.120
 
-35
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
 
 0.784.012
-
-Fernmeldeverkehr
 
 Anlage
 
@@ -2352,16 +2338,15 @@ Person, welche die Regierung oder die Verwaltung eines Mitgliedstaates auf
 einer Konferenz oder bei einer Tagung der Union vertritt.
 1007
 
-36
-
 Betriebsunternehmen: Jede Privatperson, jede Gesellschaft, jedes Unternehmen oder jede staatliche Einrichtung, die bzw. das eine Fernmeldeanlage
 betreibt, welche für die Wahrnehmung eines internationalen Fernmeldedienstes bestimmt ist oder bei einem solchen Dienst schädliche Störungen
 verursachen kann.
 
-Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
-Antalya 2006
+35
 
 0.784.012
+
+Fernmeldeverkehr
 
 1008 Anerkanntes Betriebsunternehmen: Jedes Betriebsunternehmen im Sinne der
 PP-98 vorgenannten Begriffsbestimmung, das einen Dienst des öffentlichen Nachrichtenaustauschs oder einen Rundfunkdienst wahrnimmt und dem die in
@@ -2436,27 +2421,27 @@ Telegrafie: Form des Fernmeldeverkehrs, bei der die übermittelten Nachrichten b
 diese Nachrichten können auch in anderer Form wiedergegeben oder zur
 weiteren Benutzung gespeichert werden.
 
-37
+36
+
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
 
 0.784.012
-
-Fernmeldeverkehr
 
 Anmerkung: Ein grafisches Dokument ist ein Träger von Informationen, auf
 dem ein geschriebener oder gedruckter Text oder ein feststehendes Bild
 dauerhaft aufgezeichnet ist; es kann eingeordnet und eingesehen werden.
 1017
 
-38
-
 Telefonie: Form des Fernmeldeverkehrs, die im Wesentlichen für den Austausch von Nachrichten mittels Sprache bestimmt ist.
+
+37
 
 0.784.012
 
-Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
-Antalya 2006
+Fernmeldeverkehr
 
-Geltungsbereich am 28. April 20107
+Geltungsbereich am 28. Juli 20107
 Vertragsstaaten
 
 Ratifikation
@@ -2470,17 +2455,24 @@ Bulgarien*
 Dänemark* **
 Estland
 Frankreich* **
+Indonesien
 Japan
 Katar
 Kongo (Kinshasa)
+Korea (Süd-)
 Kuwait*
 Libanon*
 Liberia
 Liechtenstein* **
 Malta* **
+Moldau
 Myanmar*
 Neuseeland* **
+Niederlande* **
+Aruba
+Niederländische Antillen
 Oman
+Österreich* **
 Rumänien* **
 Saudi-Arabien*
 Schweiz*
@@ -2488,8 +2480,6 @@ Slowakei
 Slowenien*
 Spanien*
 Vatikanstadt*
-Vereinigte Staaten*
-Vietnam*
 
 17. April
 2008
@@ -2504,12 +2494,16 @@ Vietnam*
 2009
 10. Oktober
 2008
+18. Mai
+2010
 24. Juni
 2008
 4. Oktober
 2007
 25. März
 2009 B
+30. April
+2010
 4. Oktober
 2007
 3. März
@@ -2519,12 +2513,22 @@ Vietnam*
 20. November 2009
 4. August
 2009
+15. Februar
+2010
 25. März
 2009
 17. August
 2009
+26. Mai
+2010
+26. Mai
+2010
+26. Mai
+2010
 3. Juli
 2009
+7. Mai
+2010
 17. Juli
 2008
 5. August
@@ -2539,10 +2543,6 @@ Vietnam*
 2009
 22. Juli
 2009
-16. Januar
-2009
-16. August
-2007
 
 17. April
 2008
@@ -2557,12 +2557,16 @@ Vietnam*
 2009
 10. Oktober
 2008
+18. Mai
+2010
 24. Juni
 2008
 1. Januar
 2008
 25. März
 2009
+30. April
+2010
 1. Januar
 2008
 3. März
@@ -2572,12 +2576,22 @@ Vietnam*
 20. November 2009
 4. August
 2009
+15. Februar
+2010
 25. März
 2009
 17. August
 2009
+26. Mai
+2010
+26. Mai
+2010
+26. Mai
+2010
 3. Juli
 2009
+7. Mai
+2010
 17. Juli
 2008
 5. August
@@ -2592,26 +2606,47 @@ Vietnam*
 2009
 22. Juli
 2009
+
+7
+
+38
+
+AS 2008 3363, 2009 3927, 2010 2153 und 3533. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+
+0.784.012
+
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+Vertragsstaaten
+
+Ratifikation
+
+Vereinigte Staaten*
+Vietnam*
+
 16. Januar
-2009
-1. Januar
-2008
+16. August
 
 *
 **
 
+Inkrafttreten
+
+2009
+2007
+
+16. Januar
+1. Januar
+
+2009
+2008
+
 Vorbehalte und Erklärungen
 Einwendungen
-Die Vorbehalte, Erklärungen und Einwendungen zum Abschluss der Zusätzlichen
-Konferenz der Regierungsbevollmächtigten der Internationalen Fernmeldeunion sind
-Bestandteil der Schlussakten. Sie werden in der AS nicht veröffentlicht.
-Die französischen, deutschen und englischen Texte können bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-7
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+Die Vorbehalte, Erklärungen und Einwendungen zum Abschluss der Zusätzlichen Konferenz der Regierungsbevollmächtigten der Internationalen Fernmeldeunion sind Bestandteil der Schlussakten. Sie werden in der AS nicht veröffentlicht. Die französischen,
+deutschen und englischen Texte können bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 39
 
