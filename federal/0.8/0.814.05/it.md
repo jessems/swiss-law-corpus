@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convenzione di Basilea del 22 marzo 1989 sul controllo dei movimenti oltre frontiera di rifiuti pericolosi e sulla loro eliminazione (con All.)"
 lang: "it"
-version: "2008-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20080828/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20080828-it-pdf-a.pdf"
+version: "2010-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20100728/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20100728-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conchiusa a Basilea il 22 marzo 1989
 Ratificata con strumenti depositati dalla Svizzera il 31 gennaio 1990
 Entrata in vigore per la Svizzera il 5 maggio 1992
 
-(Stato 28 agosto 2008)
+(Stato 28 luglio 2010)
 
 Preambolo
 Le Parti alla presente Convenzione,
@@ -1374,8 +1374,8 @@ contenenti solidi in soluzione o sospensione (p. es. pitture,
 vernici, lacche, ecc., esclusi tuttavia le sostanze o i rifiuti
 classificati altrove a causa delle loro proprietà pericolose),
 che liberano vapori infiammabili a una temperatura non
-superiore a 60,5° C nella prova con crogiolo chiuso, e non
-superiore a 65,6° C nella prova con crogiolo aperto. (Siccome i
+superiore a 60,5 C nella prova con crogiolo chiuso, e non
+superiore a 65,6 C nella prova con crogiolo aperto. (Siccome i
 risultati delle prove con crogiolo sia chiuso che aperto non
 sono esattamente comparabili, tanto è vero che spesso anche i
 risultati di più prove effettuate secondo lo stesso metodo
@@ -2969,7 +2969,7 @@ Macchine fotografiche monouso, con batterie non incluse nell’elenco A
 
 Protezione dell'equilibrio ecologico
 
-Campo d'applicazione il 19 settembre 200721
+Campo d'applicazione il 28 luglio 201021
 Stati partecipanti
 
 Ratifica
@@ -3017,7 +3017,6 @@ Cina
 Hong Konga
 Macaob
 Cipro
-Colombia*
 
 29 giugno
 1999 A
@@ -3082,10 +3081,8 @@ Colombia*
 17 dicembre 1991
 6 giugno
 1997
-6 giugno
-1997
+15 dicembre 1999
 17 settembre 1992
-31 dicembre 1996
 
 27 settembre
 14 dicembre
@@ -3123,16 +3120,16 @@ Colombia*
 9 novembre
 5 maggio
 1° luglio
-1° luglio
+20 dicembre
 16 dicembre
-31 marzo
 
 21
 
 50
 
+RU 1992 1162, 2004 1185, 2005 5009, 2007 5091 e 2010 3537.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1999
 1998
@@ -3170,9 +3167,8 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1992
 1992
 1997
-1997
+1999
 1992
-1997
 
 0.814.05
 
@@ -3186,16 +3182,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Colombia*
 Comore
-Comunità europea (CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
+Corea (Nord)
 Corea (Sud)
 Costa Rica
 Côte d'Ivoire
 Croazia
 Cuba*
-Danimarcac*
+Danimarcac
 Dominica
 Dominicana, Repubblica
 Ecuador*
@@ -3208,6 +3205,7 @@ Etiopia
 Filippine
 Finlandia
 Francia
+Gabon
 Gambia
 Georgia
 Germania*
@@ -3227,13 +3225,12 @@ India
 Indonesia*
 Iran
 Irlanda
-Islanda
-Isole Cook
 
+31 dicembre
 31 ottobre
-7 febbraio
 20 aprile
 6 ottobre
+10 luglio
 28 febbraio
 7 marzo
 1° dicembre
@@ -3252,6 +3249,7 @@ Isole Cook
 21 ottobre
 19 novembre
 7 gennaio
+6 giugno
 15 dicembre
 20 maggio
 21 aprile
@@ -3271,15 +3269,14 @@ Isole Cook
 20 settembre
 5 gennaio
 7 febbraio
-28 giugno
-29 giugno
 
 Entrata in vigore
 
+1996
 1994 A
-1994
 2007 A
 1994 A
+2008 A
 1994 A
 1995 A
 1994 A
@@ -3298,6 +3295,7 @@ Entrata in vigore
 1993
 1991
 1991
+2008 A
 1997 A
 1999 A
 1995
@@ -3317,13 +3315,12 @@ Entrata in vigore
 1993 A
 1993 A
 1994
-1995 A
-2004 A
 
+31 marzo
 29 gennaio
-8 maggio
 19 luglio
 4 gennaio
+8 ottobre
 29 maggio
 5 giugno
 1° marzo
@@ -3342,6 +3339,7 @@ Entrata in vigore
 19 gennaio
 5 maggio
 5 maggio
+4 settembre
 15 marzo
 18 agosto
 20 luglio
@@ -3361,13 +3359,12 @@ Entrata in vigore
 19 dicembre
 5 aprile
 8 maggio
-26 settembre
-27 settembre
 
+1997
 1995
-1994
 2007
 1995
+2008
 1994
 1995
 1995
@@ -3386,6 +3383,7 @@ Entrata in vigore
 1994
 1992
 1992
+2008
 1998
 1999
 1995
@@ -3405,8 +3403,6 @@ Entrata in vigore
 1993
 1993
 1994
-1995
-2004
 51
 
 0.814.05
@@ -3420,6 +3416,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Islanda
+Isole Cook
 Isole Marshall
 Israele
 Italia* **
@@ -3461,9 +3459,9 @@ Niger
 Nigeria
 Norvegia*
 Nuova Zelandad
-Oman
-Paesi Bassie
 
+28 giugno
+29 giugno
 27 gennaio
 14 dicembre
 7 febbraio
@@ -3505,13 +3503,13 @@ Paesi Bassie
 13 marzo
 2 luglio
 20 dicembre
-8 febbraio
-16 aprile
 
 52
 
 Entrata in vigore
 
+1995 A
+2004 A
 2003 A
 1994
 1994
@@ -3553,9 +3551,9 @@ Entrata in vigore
 1991
 1990
 1994
-1995 A
-1993
 
+26 settembre
+27 settembre
 27 aprile
 14 marzo
 8 maggio
@@ -3597,9 +3595,9 @@ Entrata in vigore
 5 maggio
 5 maggio
 20 marzo
-9 maggio
-15 luglio
 
+1995
+2004
 2003
 1995
 1994
@@ -3641,8 +3639,6 @@ Entrata in vigore
 1992
 1992
 1995
-1995
-1993
 
 0.814.05
 
@@ -3656,6 +3652,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Oman
+Paesi Bassi* e
 Pakistan
 Panama
 Papua Nuova Guinea
@@ -3695,11 +3693,11 @@ Swaziland
 Tanzania
 Thailandia
 Togo
+Tonga
 Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
 
+8 febbraio
+16 aprile
 26 luglio
 22 febbraio
 1° settembre
@@ -3739,13 +3737,13 @@ Turkmenistan
 7 aprile
 24 novembre
 2 luglio
+26 marzo
 18 febbraio
-11 ottobre
-22 giugno
-25 settembre
 
 Entrata in vigore
 
+1995 A
+1993
 1994 A
 1991
 1995 A
@@ -3785,11 +3783,11 @@ Entrata in vigore
 1993 A
 1997
 2004 A
+2010 A
 1994 A
-1995 A
-1994
-1996 A
 
+9 maggio
+15 luglio
 24 ottobre
 5 maggio
 30 novembre
@@ -3829,11 +3827,11 @@ Entrata in vigore
 6 luglio
 22 febbraio
 30 settembre
+24 giugno
 19 maggio
-9 gennaio
-20 settembre
-24 dicembre
 
+1995
+1993
 1994
 1992
 1995
@@ -3873,10 +3871,8 @@ Entrata in vigore
 1993
 1998
 2004
+2010
 1994
-1996
-1994
-1996
 53
 
 0.814.05
@@ -3890,9 +3886,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Tunisia
+Turchia
+Turkmenistan
 Ucraina
 Uganda
 Ungheria
+Unione Europea
 Uruguay*
 Uzbekistan
 Venezuela*
@@ -3900,9 +3900,13 @@ Vietnam
 Yemen
 Zambia
 
+11 ottobre
+22 giugno
+25 settembre
 8 ottobre
 11 marzo
 21 maggio
+7 febbraio
 20 dicembre
 7 febbraio
 3 marzo
@@ -3925,9 +3929,13 @@ e
 
 Entrata in vigore
 
+1995 A
+1994
+1996 A
 1999 A
 1999 A
 1990
+1994
 1991
 1996 A
 1998
@@ -3935,9 +3943,13 @@ Entrata in vigore
 1996 A
 1994 A
 
+9 gennaio
+20 settembre
+24 dicembre
 6 gennaio
 9 giugno
 5 maggio
+8 maggio
 5 maggio
 7 maggio
 1° giugno
@@ -3945,9 +3957,13 @@ Entrata in vigore
 21 maggio
 13 febbraio
 
+1996
+1994
+1996
 2000
 1999
 1992
+1994
 1992
 1996
 1998
@@ -3957,10 +3973,10 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi originali si
-possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
-Sezione trattati internazionali, 3003 Berna.rnazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, in francese e
+inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dal 30 ott. 1995 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.

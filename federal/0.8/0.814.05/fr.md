@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convention de Bâle du 22 mars 1989 sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination (avec annexes)"
 lang: "fr"
-version: "2008-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20080828/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20080828-fr-pdf-a.pdf"
+version: "2010-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20100728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20100728-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Entrée en vigueur pour la Suisse le 5 mai 1992
 
 (Etat le 28
 
-août 2008)
+juillet 2010)
 
 Préambule
 Les Parties à la présente Convention,
@@ -687,19 +687,18 @@ Convention sont sans effet sur les mouvements transfrontières conformes à de t
 accords, à condition que ceux-ci soient compatibles avec la gestion écologiquement
 rationnelle des déchets dangereux et d’autres déchets tel que prescrit dans la présente
 Convention.
+
+13
+
+0.814.05
 Art. 12
+
+Protection de l’équilibre écologique
 
 Consultations sur les questions de responsabilité
 
 Les Parties coopèrent en vue d’adopter le plus tôt possible un protocole établissant
 les procédures appropriées en ce qui concerne la responsabilité et l’indemnisation en
-
-13
-
-0.814.05
-
-Protection de l’équilibre écologique
-
 cas de dommages résultant d’un mouvement transfrontière de déchets dangereux et
 d’autres déchets et de leur élimination2.
 Art. 13
@@ -755,8 +754,6 @@ b)
 Des renseignements sur les mouvements transfrontières de déchets dangereux ou d’autres déchets auxquels elles ont participé, et notamment:
 i) La quantité de déchets dangereux et d’autres déchets exportée, la catégorie à laquelle ils appartiennent et leurs caractéristiques, leur destination, le pays éventuel de transit et la méthode d’élimination utilisée
 comme spécifiée dans leur prise de position;
-ii) La quantité de déchets dangereux et d’autres déchets importée, la catégorie à laquelle ils appartiennent et leurs caractéristiques, leur origine et
-la méthode d’élimination utilisée;
 
 RO 1993 2934
 
@@ -765,6 +762,10 @@ et de leur élimination
 
 0.814.05
 
+ii)
+
+La quantité de déchets dangereux et d’autres déchets importée, la catégorie à laquelle ils appartiennent et leurs caractéristiques, leur origine et
+la méthode d’élimination utilisée;
 iii) Les éliminations auxquelles il n’a pas été procédé comme prévu;
 iv) Les efforts entrepris pour parvenir à réduire le volume de déchets dangereux ou d’autres déchets faisant l’objet de mouvements transfrontières.
 c)
@@ -3070,7 +3071,7 @@ piles figurant sur la liste A
 
 Protection de l’équilibre écologique
 
-Champ d’application le 19 septembre 200722
+Champ d’application le 28 juillet 201022
 Etats parties
 
 Ratification
@@ -3259,13 +3260,12 @@ Entrée en vigueur
 1999
 1992
 
+RO 1992 1161, 2004 1185, 2005 5009, 2007 5091 et 2010 3537.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
 Contrôle des mouvements transfrontières de déchets dangereux
 et de leur élimination
-
-0.814.05
 
 Etats parties
 
@@ -3274,24 +3274,21 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
 Chine
 Hong Konga
 Macaob
 Chypre
 Colombie*
 Comores
-Communauté européenne
-(CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
+Corée (Nord)
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba*
-Danemark* c
+Danemarkc
 Djibouti
 Dominique
 Egypte
@@ -3304,6 +3301,7 @@ Estonie
 Ethiopie
 Finlande
 France
+Gabon
 Gambie
 Géorgie
 Ghana
@@ -3326,31 +3324,9 @@ Iran
 17 septembre
 31 décembre
 31 octobre
-
-1991
-1997
-1999
-1992
-1996
-1994 A
-
-5 mai
-1er juillet
-20 décembre
-16 décembre
-31 mars
-29 janvier
-
-1992
-1997
-1999
-1992
-1997
-1995
-
-7 février
 20 avril
 6 octobre
+10 juillet
 28 février
 7 mars
 1er décembre
@@ -3369,6 +3345,7 @@ Iran
 12 avril
 19 novembre
 7 janvier
+6 juin
 15 décembre
 20 mai
 30 mai
@@ -3385,9 +3362,19 @@ Iran
 20 septembre
 5 janvier
 
-1994
+0.814.05
+
+Entrée en vigueur
+
+1991
+1997
+1999
+1992
+1996
+1994 A
 2007 A
 1994 A
+2008 A
 1994 A
 1995 A
 1994 A
@@ -3406,6 +3393,7 @@ Iran
 2000 A
 1991
 1991
+2008 A
 1997 A
 1999 A
 2003 A
@@ -3422,9 +3410,15 @@ Iran
 1993 A
 1993 A
 
-8 mai
+5 mai
+1er juillet
+20 décembre
+16 décembre
+31 mars
+29 janvier
 19 juillet
 4 janvier
+8 octobre
 29 mai
 5 juin
 1er mars
@@ -3443,6 +3437,7 @@ Iran
 11 juillet
 5 mai
 5 mai
+4 septembre
 15 mars
 18 août
 28 août
@@ -3459,9 +3454,15 @@ Iran
 19 décembre
 5 avril
 
-1994
+1992
+1997
+1999
+1992
+1997
+1995
 2007
 1995
+2008
 1994
 1995
 1995
@@ -3480,6 +3481,7 @@ Iran
 2000
 1992
 1992
+2008
 1998
 1999
 2003
@@ -3756,7 +3758,7 @@ Pakistan
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Base
+Pays-Bas* e
 Pérou
 Philippines
 Pologne*
@@ -3987,11 +3989,13 @@ Tanzanie
 Tchad
 Thaïlande
 Togo
+Tonga
 Trinité-et-Tobago
 Tunisie
 Turkménistan
 Turquie
 Ukraine
+Union européenne (UE)
 Uruguay*
 Venezuela*
 Vietnam
@@ -4002,11 +4006,13 @@ Zambie
 10 mars
 24 novembre
 2 juillet
+26 mars
 18 février
 11 octobre
 25 septembre
 22 juin
 8 octobre
+7 février
 20 décembre
 3 mars
 13 mars
@@ -4032,11 +4038,13 @@ Entrée en vigueur
 2004 A
 1997
 2004 A
+2010 A
 1994 A
 1995 A
 1996 A
 1994
 1999 A
+1994
 1991
 1998
 1995 A
@@ -4047,11 +4055,13 @@ Entrée en vigueur
 8 juin
 22 février
 30 septembre
+24 juin
 19 mai
 9 janvier
 24 décembre
 20 septembre
 6 janvier
+8 mai
 5 mai
 1er juin
 11 juin
@@ -4062,11 +4072,13 @@ Entrée en vigueur
 2004
 1998
 2004
+2010
 1994
 1996
 1996
 1994
 2000
+1994
 1992
 1998
 1995
@@ -4089,6 +4101,6 @@ d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc
 Macao est devenue une Région administrative spéciale (RAS) de la République populaire
 de Chine. En vertu de la déclaration chinoise, la Convention est également applicable
 à la RAS Macao à partir du 20 déc. 1999.
-La Convention ne s’applique pas au îles Féroé et au Groenland.
+La Convention s’applique au îles Féroé et au Groenland.
 La Convention ne s’applique pas aux Tokélaou.
 Pour le Royaume en Europe.

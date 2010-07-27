@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Basler Übereinkommen vom 22. März 1989 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung (mit Anlagen)"
 lang: "de"
-version: "2008-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20080828/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20080828-de-pdf-a.pdf"
+version: "2010-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20100728/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20100728-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Basel am 22. März 1989
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Januar 1990
 In Kraft getreten für die Schweiz am 5. Mai 1992
 
-(Stand am 28. August 2008)
+(Stand am 28. Juli 2010)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens
@@ -624,7 +624,7 @@ insbesondere wenn diese fachlicher Unterstützung auf diesem Gebiet bedürfen un
 
 e)
 
-bei der Entwicklung geeigneter technischer Richtlinien und/oder Hand-habungscodes zusammenarbeiten.
+bei der Entwicklung geeigneter technischer Richtlinien und/oder Handhabungscodes zusammenarbeiten.
 
 (3) Die Vertragsparteien wenden geeignete Mittel zur Zusammenarbeit an, um den
 Entwicklungsländern bei der Durchführung des Artikels 4 Absatz 2 Buchstaben a, b,
@@ -645,18 +645,17 @@ oder anderen Vereinbarungen nicht von der in diesem Übereinkommen vorgeschriebe
 enthalten, die nicht weniger umweltgerecht sind als die in dem Übereinkommen
 vorgesehenen; dabei sind die Interessen der Entwicklungsländer besonders zu berücksichtigen.
 (2) Die Vertragsparteien notifizieren dem Sekretariat alle in Absatz 1 genannten
-zweiseitigen, mehrseitigen oder regionalen Übereinkünfte oder anderen Vereinbarungen sowie alle Übereinkünfte und anderen Vereinbarungen, die sie, bevor
-dieses Übereinkommen für sie in Kraft trat, zum Zweck der Kontrolle der ausschliesslich zwischen den Vertragsparteien der Übereinkünfte erfolgenden grenzüberschreitenden Verbringung gefährlicher Abfälle und anderer Abfälle geschlossen
-haben. Das Übereinkommen berührt nicht die aufgrund solcher Übereinkünfte
-13
+zweiseitigen, mehrseitigen oder regionalen Übereinkünfte oder anderen Vereinbarungen sowie alle Übereinkünfte und anderen Vereinbarungen, die sie, bevor dieses
+Übereinkommen für sie in Kraft trat, zum Zweck der Kontrolle der ausschliesslich
+zwischen den Vertragsparteien der Übereinkünfte erfolgenden grenzüberschreitenden Verbringung gefährlicher Abfälle und anderer Abfälle geschlossen haben. Das
+Übereinkommen berührt nicht die aufgrund solcher Übereinkünfte erfolgende grenz13
 
 0.814.05
 
 Schutz des ökologischen Gleichgewichts
 
-erfolgende grenzüberschreitende Verbringung, sofern die Übereinkünfte mit der in
-dem Übereinkommen vorgeschriebenen umweltgerechten Behandlung gefährlicher
-Abfälle und anderer Abfälle vereinbar sind.
+überschreitende Verbringung, sofern die Übereinkünfte mit der in dem Übereinkommen vorgeschriebenen umweltgerechten Behandlung gefährlicher Abfälle
+und anderer Abfälle vereinbar sind.
 Art. 12
 
 Konsultationen über Haftungsfragen
@@ -1037,8 +1036,6 @@ Beilegung von Streitigkeiten
 (1) Im Falle einer Streitigkeit zwischen Vertragsparteien über die Auslegung oder
 Einhaltung dieses Übereinkommens oder eines dazugehörigen Protokolls bemühen
 sich diese Vertragsparteien, die Streitigkeit durch Verhandlung oder andere friedliche Mittel eigener Wahl beizulegen.
-(2) Können die betroffenen Vertragsparteien ihre Streitigkeit nicht durch die in
-Absatz 1 bezeichneten Mittel beilegen, so wird die Streitigkeit, falls die Streitparteien dies vereinbaren, dem Internationalen Gerichtshof oder einem Schiedsverfah-
 
 20
 
@@ -1046,7 +1043,8 @@ Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
-ren unter den in Anlage VI über das Schiedsverfahren festgelegten Bedingungen
+(2) Können die betroffenen Vertragsparteien ihre Streitigkeit nicht durch die in
+Absatz 1 bezeichneten Mittel beilegen, so wird die Streitigkeit, falls die Streitparteien dies vereinbaren, dem Internationalen Gerichtshof oder einem Schiedsverfahren unter den in Anlage VI über das Schiedsverfahren festgelegten Bedingungen
 unterbreitet. Können sich die Vertragsparteien nicht darüber einigen, die Streitigkeit
 dem Internationalen Gerichtshof vorzulegen oder einem Schiedsverfahren zu unterwerfen, so sind sie dadurch nicht der Verantwortung enthoben, sich weiterhin um
 eine Lösung durch die in Absatz 1 bezeichneten Mittel zu bemühen.
@@ -1078,8 +1076,6 @@ alle Verpflichtungen aus dem Übereinkommen gebunden. Sind ein oder mehrere
 Mitgliedstaaten einer solchen Organisation Vertragspartei des Übereinkommens, so
 entscheiden die Organisationen und die Mitgliedstaaten über ihre jeweiligen Verantwortlichkeiten hinsichtlich der Erfüllung ihrer Verpflichtungen aus dem Übereinkommen. In diesen Fällen sind die Organisation und die Mitgliedstaaten nicht
 berechtigt, die Rechte aufgrund des Übereinkommens gleichzeitig auszuüben.
-(3) In ihren Urkunden der förmlichen Bestätigung oder Genehmigungsurkunden
-erklären die in Absatz 1 bezeichneten Organisationen den Umfang ihrer Zuständigkeiten in Bezug auf die durch dieses Übereinkommen erfassten Angelegenheiten.
 
 21
 
@@ -1087,6 +1083,8 @@ erklären die in Absatz 1 bezeichneten Organisationen den Umfang ihrer Zuständi
 
 Schutz des ökologischen Gleichgewichts
 
+(3) In ihren Urkunden der förmlichen Bestätigung oder Genehmigungsurkunden
+erklären die in Absatz 1 bezeichneten Organisationen den Umfang ihrer Zuständigkeiten in Bezug auf die durch dieses Übereinkommen erfassten Angelegenheiten.
 Diese Organisationen teilen dem Depositar auch jede wesentliche Änderung des
 Umfangs ihrer Zuständigkeiten mit, der diese Mitteilung an die Vertragsparteien
 weiterleitet.
@@ -1125,7 +1123,6 @@ förmlich bestätigt oder ihm beitritt, tritt das Übereinkommen am neunzigsten 
 nach dem Zeitpunkt der Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde, der Urkunde der förmlichen Bestätigung oder der Beitrittsurkunde
 durch den betreffenden Staat oder die betreffende Organisation der wirtschaftlichen
 und/oder politischen Integration in Kraft.
-(3) Für die Zwecke der Absätze I und 2 zählt eine von einer Organisation der wirtschaftlichen und/oder politischen Integration hinterlegte Urkunde nicht als zusätz-
 
 22
 
@@ -1133,7 +1130,7 @@ Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
-liche Urkunde zu den von den Mitgliedstaaten der betreffenden Organisation hinterlegten Urkunden.
+(3) Für die Zwecke der Absätze I und 2 zählt eine von einer Organisation der wirtschaftlichen und/oder politischen Integration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den von den Mitgliedstaaten der betreffenden Organisation hinterlegten Urkunden.
 Art. 26
 
 Vorbehalte und Erklärungen
@@ -1386,7 +1383,7 @@ Entzündbare Flüssigkeiten
 Entzündbare Flüssigkeiten sind Flüssigkeiten oder Flüssigkeitsgemische oder Flüssigkeiten, die Feststoffe in Lösung oder
 Suspension enthalten (z. B. Farben, Firnisse, Lacke usw.,
 jedoch keine Stoffe oder Abfälle, die aufgrund ihrer Gefahreneigenschaften unter eine andere Gruppe fallen) und bei einer
-Temperatur von nicht mehr als 60,5 °C, Versuch im geschlossenen Tiegel, oder bei nicht mehr als 65,6 °C, Versuch
+Temperatur von nicht mehr als 60,5 C, Versuch im geschlossenen Tiegel, oder bei nicht mehr als 65,6 C, Versuch
 im offenen Tiegel, entzündbare Dämpfe entwickeln. (Da die
 Ergebnisse der Versuche im offenen und im geschlossenen
 Tiegel nicht streng vergleichbar sind und sogar bei gleichem
@@ -1532,10 +1529,8 @@ D15
 Ablagerungen in oder auf dem Boden (d. h. Deponien usw.)
 Behandlung im Boden (z. B. biologischer Abbau von flüssigen oder
 schlammigen Abfällen im Erdreich usw.)
-Verpressung (z. B. Verpressung pumpfähiger Abfälle in Bohrlöcher,
-Salzdome oder natürliche Hohlräume usw.)
-Oberflächenaufbringung (z. B. Ableitung flüssiger oder schlammiger
-Abfälle in Gruben, Teiche oder Lagunen usw.)
+Verpressung (z. B. Verpressung pumpfähiger Abfälle in Bohrlöcher, Salzdome oder natürliche Hohlräume usw.)
+Oberflächenaufbringung (z. B. Ableitung flüssiger oder schlammiger Abfälle in Gruben, Teiche oder Lagunen usw.)
 Speziell angelegte Deponien (z. B. Ablagerung in abgedichteten, getrennten Räumen, die verschlossen und gegeneinander und gegen die Umwelt
 isoliert werden usw.)
 Einleitung in ein Gewässer mit Ausnahme von Meeren/Ozeanen
@@ -1814,10 +1809,10 @@ Art. 7
 Das Gericht kann über Gegenklagen, die mit dem Streitgegenstand unmittelbar in
 Zusammenhang stehen, verhandeln und entscheiden.
 Art. 8
-Sofern das Schiedsgericht nicht wegen der besonderen Umstände des Einzelfalls
-etwas anderes beschliesst, werden die Kosten des Gerichts, einschliesslich der Vergütung seiner Mitglieder, von den Streitparteien zu gleichen Teilen getragen. Das
-Gericht verzeichnet alle seine Kosten und legt den Parteien eine Schlussabrechnung
-vor.
+Sofern das Schiedsgericht nicht wegen der besonderen Umstände des Einzelfalls etwas
+anderes beschliesst, werden die Kosten des Gerichts, einschliesslich der Vergütung
+seiner Mitglieder, von den Streitparteien zu gleichen Teilen getragen. Das Gericht
+verzeichnet alle seine Kosten und legt den Parteien eine Schlussabrechnung vor.
 Art. 9
 Hat eine Vertragspartei ein rechtliches Interesse an dem Streitgegenstand, das durch
 die Entscheidung des Falles berührt werden könnte, so kann sie mit Zustimmung des
@@ -2132,7 +2127,7 @@ Abfälle, Stoffe und Zubereitungen, die polychlorierte Biphenyle (PCB),
 polychlorierte Terphenyle (PCT), polychlorierte Naphthaline (PCN),
 polybromierte Biphenyle (PBB) oder analoge polybromierte
 Verbindungen enthalten, aus solchen bestehen oder damit verunreinigt
-sind, und zwar in Konzentrationen von ≥ 50 mg/kg7
+sind, und zwar in Konzentrationen von  50 mg/kg7
 
 A3190
 
@@ -2278,10 +2273,9 @@ In Liste B nicht aufgeführte gebrauchte Aktivkohle [siehe den diesbezüglichen 
 «Verfallsdatum überschritten» bedeutet, dass sie binnen der vom Hersteller empfohlenen
 Frist nicht verwendet wurden.
 
-0.814.05
-
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
+0.814.05
 Anlage IX11
 
 Liste B
@@ -2330,10 +2324,6 @@ massiver, bearbeiteter Form (Bleche, Grobblech, Träger, Stäbe usw.):
 – Selenschrott
 – Tellurschrott
 
-B1030
-
-Refraktärmetallhaltige Rückstände (hochschmelzende Metalle)
-
 11
 
 Eingefügt durch den Beschluss VII/19, in Kraft getreten am 8. Okt. 2005 (AS 2007 197).
@@ -2344,6 +2334,10 @@ Bereinigt gemäss Berichtigung, in Kraft seit 28. Aug. 2008 (AS 2009 5063).
 0.814.05
 
 Schutz des ökologischen Gleichgewichts
+
+B1030
+
+Refraktärmetallhaltige Rückstände (hochschmelzende Metalle)
 
 B1031
 
@@ -2396,10 +2390,6 @@ Abfälle:
 – Zinkrückstände aus dem Feuerverzinken (in der Masse) (> 92 % Zn)
 – Zinkkrätze
 – Alukrätze (oder Abschöpfungen), ausgenommen Salzschlacke
-– zur Weiterverarbeitung oder Raffination bestimmte Schlacken aus der
-Kupferproduktion, die weder Arsen noch Blei noch Cadmium in
-solchen Mengen enthalten, dass sie eine der in Anlage III festgelegten
-Gefahreneigenschaften aufweisen
 
 12
 
@@ -2419,6 +2409,10 @@ Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
+– zur Weiterverarbeitung oder Raffination bestimmte Schlacken aus der
+Kupferproduktion, die weder Arsen noch Blei noch Cadmium in
+solchen Mengen enthalten, dass sie eine der in Anlage III festgelegten
+Gefahreneigenschaften aufweisen
 – Abfälle von feuerfesten Auskleidungen einschliesslich Schmelztiegel
 aus der Verhüttung von Kupfer
 – zur Raffination bestimmte Schlacken aus der Edelmetallproduktion
@@ -2450,16 +2444,15 @@ thermische Prozesse wie offene Verbrennung einschliessen
 B1120
 
 Verbrauchte Katalysatoren, ausgenommen der als Katalysatoren verwendeten Flüssigkeiten, und die Folgendes enthalten:
-
-14
-15
-16
-
 – Übergangsmetalle, ausgenommen
 Katalysatorabfälle (verbrauchte
 Katalysatoren, gebrauchte flüssige
 oder sonstige Katalysatoren) der
 Liste A:
+
+14
+15
+16
 
 Scandium
 Vanadium
@@ -2481,18 +2474,6 @@ Molybdän
 Tantal
 Rhenium
 
-– Lanthanoide (Seltenerdmetalle):
-
-Lanthan
-Praseodym
-Samarium
-Gadolinium
-
-Cer
-Neodym
-Europium
-Terbium
-
 Dieser Eintrag erstreckt sich nicht auf Kraftwerkschrott.
 Die Wiederverwendung umfasst beispielsweise die Reparatur, Erneuerung oder
 Aufrüstung, jedoch nicht grösseren Zusammenbau.
@@ -2505,10 +2486,20 @@ Gegenstände nicht als Abfall eingestuft.
 
 Schutz des ökologischen Gleichgewichts
 
+– Lanthanoide (Seltenerdmetalle):
+
+Lanthan
+Praseodym
+Samarium
+Gadolinium
 Dysprosium
 Erbium
 Ytterbium
 
+Cer
+Neodym
+Europium
+Terbium
 Holmium
 Thulium
 Lutetium
@@ -2589,10 +2580,6 @@ Abfälle aus dem Bergbau in nichtdisperser Form:
 andere Weise zerteilt
 – Glimmerabfall
 – Abfälle aus Leuzit, Nephelin und Nephelinsyenit
-– Feldspatabfälle
-– Flussspatabfälle
-– feste Siliciumdioxidabfälle mit Ausnahme solcher, die in Giessereien
-verwendet werden
 
 48
 
@@ -2600,6 +2587,10 @@ Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
+– Feldspatabfälle
+– Flussspatabfälle
+– feste Siliciumdioxidabfälle mit Ausnahme solcher, die in Giessereien
+verwendet werden
 B2020
 
 Glasabfälle in nichtdisperser Form:
@@ -2659,6 +2650,12 @@ B2100
 Abfälle aus Aluminiumhydraten, Aluminiumoxid und Rückständen aus
 der Aluminiumoxidherstellung ausgenommen Stoffe, die zur Gasreinigung oder zu Flockungs- und Filtrierprozessen verwendet wurden
 
+49
+
+0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
 B2110
 
 Bauxitrückstände (Rotschlamm) (nach Einstellung auf pH<11,5)
@@ -2669,16 +2666,10 @@ Nicht korrosive oder sonst wie gefährliche Säure- oder Laugenabfälle mit
 einem pH >2 und <11,5 [siehe den diesbezüglichen Eintrag in Liste A
 (A4090)]
 
-49
-
-0.814.05
-
-Schutz des ökologischen Gleichgewichts
-
 B2130
 
-Bituminöses teerfreies17 Material (Asphaltabfälle) aus Strassenbau und –
-instandhaltung [siehe den diesbezüglichen Eintrag in Liste A (A3200)]
+Bituminöses teerfreies17 Material (Asphaltabfälle) aus Strassenbau und
+-instandhaltung [siehe den diesbezüglichen Eintrag in Liste A (A3200)]
 
 B3
 
@@ -2719,26 +2710,22 @@ folgende Stoffe:
 – Epoxidharze
 – Alkydharze
 – Polyamide
-– Folgende fluorierte Polymerabfälle19:
-– Perfluorethylen/-propylen (FEP)
-– Perfluoralkoxyalkan
 
 17
 18
-19
 
 50
 
 Die Konzentration von Benzo[a]pyren sollte nicht 50 mg/kg oder höher sein.
 Solche Kunststoffabfälle werden als vollständig polymerisiert betrachtet.
-– Beim Endverbraucher anfallende Abfälle gehören nicht zu diesem Eintrag.
-– Die Abfälle dürfen nicht vermischt sein.
-– Die bei offener Verbrennung entstehenden Probleme sind zu berücksichtigen.
 
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
+– Folgende fluorierte Polymerabfälle19:
+– Perfluorethylen/-propylen (FEP)
+– Perfluoralkoxyalkan
 – Tetrafluorethylen/Perfluorvinylether (PFA)
 – Tetrafluorethylen/Perfluormetylvinylether (MFA)
 – Polyvinylfluorid (PVF)
@@ -2778,12 +2765,12 @@ Garnabfälle, jedoch ausschliesslich Reissspinnstoff:
 – Garnabfälle
 – Reissspinnstoff
 – andere
-– Flachswerg und -abfälle
-– Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von
-Hanf (Cannabis sativa L.)
-– Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von
-Jute und anderen Basttextilfasern (ausschliesslich Flachs, Hanf und
-Ramie)
+
+19
+
+– Beim Endverbraucher anfallende Abfälle gehören nicht zu diesem Eintrag.
+– Die Abfälle dürfen nicht vermischt sein.
+– Die bei offener Verbrennung entstehenden Probleme sind zu berücksichtigen.
 
 51
 
@@ -2791,6 +2778,12 @@ Ramie)
 
 Schutz des ökologischen Gleichgewichts
 
+– Flachswerg und -abfälle
+– Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von
+Hanf (Cannabis sativa L.)
+– Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von
+Jute und anderen Basttextilfasern (ausschliesslich Flachs, Hanf und
+Ramie)
 – Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von
 Sisal und anderen Agavetextilfasern
 – Werg, Kämmlinge und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von Kokos
@@ -2831,13 +2824,6 @@ Abfälle aus der Agro- und Nahrungsmittelindustrie, sofern nicht infektiös:
 – getrocknete und sterilisierte pflanzliche Abfälle, Rückstände und
 Nebenerzeugnisse, auch Pellets oder Viehfutter, sofern nicht unter einer
 anderen Position aufgeführt oder enthalten
-– Degras: Rückstände aus der Verarbeitung von Fettstoffen oder
-tierischen oder pflanzlichen Wachsen
-– Abfälle aus Knochen und Hornteilen, unverarbeitet, entfettet, nur
-zubereitet, jedoch nicht zugeschnitten, mit Säure behandelt oder
-entgelatiniert
-– Fischabfälle
-– Kakaoschalen, Kakaohäutchen und anderer Kakaoabfall
 
 52
 
@@ -2845,6 +2831,13 @@ Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
+– Degras: Rückstände aus der Verarbeitung von Fettstoffen oder
+tierischen oder pflanzlichen Wachsen
+– Abfälle aus Knochen und Hornteilen, unverarbeitet, entfettet, nur
+zubereitet, jedoch nicht zugeschnitten, mit Säure behandelt oder
+entgelatiniert
+– Fischabfälle
+– Kakaoschalen, Kakaohäutchen und anderer Kakaoabfall
 – Andere Abfälle aus der Agro- und Nahrungsmittelindustrie,
 ausgenommen Nebenerzeugnisse, die den für menschliche und tierische
 Ernährung geltenden nationalen bzw. internationalen Auflagen und
@@ -2911,6 +2904,12 @@ Lösemittel, Schwermetalle oder Biozide in solchen Mengen enthalten,
 dass sie dadurch gefährlich werden [siehe den diesbezüglichen Eintrag in
 Liste A (A4070)]
 
+53
+
+0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
 B4020
 
 Abfälle aus der Herstellung, Formulierung und Verwendung von Harzen,
@@ -2918,34 +2917,26 @@ Latex, Weichmachern, Leimen/Klebstoffen, soweit sie nicht in Liste A
 aufgeführt sind und keine Lösungsmittel und andere Verunreinigungen in
 solchen Mengen enthalten, dass sie eine der in Anlage III festgelegten
 Eigenschaften aufweisen, beispielsweise wasserlösliche Produkte oder
-Klebstoffe auf der Grundlage von Casein-Stärke, Dextrin, Cellulo
-
-53
-
-0.814.05
-
-Schutz des ökologischen Gleichgewichts
-
-seethern, Polyvinylalkoholen [siehe den diesbezüglichen Eintrag in Liste
+Klebstoffe auf der Grundlage von Casein-Stärke, Dextrin, Celluloseethern, Polyvinylalkoholen [siehe den diesbezüglichen Eintrag in Liste
 A (A3050)]
-B4030
 
-54
+B4030
 
 Gebrauchte Einwegphotoapparate mit nicht in Liste A enthaltenen
 Batterien
+
+54
 
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
-Geltungsbereich am 19. September 200720
+Geltungsbereich am 28. Juli 201020
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -2984,10 +2975,9 @@ Macaub
 Cook-Inseln
 Costa Rica
 Côte d'Ivoire
-Dänemark*c
+Dänemarkc
 Deutschland*
 Dominica
-Dominikanische Republik
 
 8. Januar
 1993 B
@@ -3055,8 +3045,6 @@ Dominikanische Republik
 1995
 5. Mai
 1998 B
-10. Juli
-2000 B
 
 8. April
 1993
@@ -3124,13 +3112,12 @@ Dominikanische Republik
 1995
 3. August
 1998
-8. Oktober
-2000
 
 20
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1992 1164, 2004 1185, 2005 5009, 2007 5091 und 2010 3537.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 55
 
@@ -3142,20 +3129,20 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominikanische Republik
 Dschibuti
 Ecuador*
 El Salvador
 Eritrea
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)
+Europäische Union
 Finnland
 Frankreich
+Gabun
 Gambia
 Georgien
 Ghana
@@ -3189,9 +3176,9 @@ Kolumbien*
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
-Korea (Süd-)
-Kroatien
 
+10. Juli
+2000 B
 31. Mai
 2002 B
 23. Februar
@@ -3201,18 +3188,13 @@ Kroatien
 2005 B
 21. Juli
 1992 B
-
-29. August
-24. Mai
-5. Mai
-8. Juni
-19. Oktober
-
 7. Februar
 1994
 19. November 1991
 7. Januar
 1991
+6. Juni
+2008 B
 15. Dezember 1997 B
 20. Mai
 1999 B
@@ -3272,17 +3254,26 @@ Kroatien
 2007 B
 6. Oktober
 1994 B
-28. Februar
-1994 B
-9. Mai
-1994 B
 
+8. Oktober
+2000
+29. August
+2002
+24. Mai
+1993
+5. Mai
+1992
+8. Juni
+2005
+19. Oktober
+1992
 8. Mai
 1994
 5. Mai
 1992
 5. Mai
 1992
+4. September 2008
 15. März
 1998
 18. August
@@ -3338,18 +3329,8 @@ Kroatien
 2007
 4. Januar
 1995
-29. Mai
-1994
-7. August
-1994
 
 56
-
-2002
-1993
-1992
-2005
-1992
 
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
@@ -3359,11 +3340,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Korea (Nord-)
+Korea (Süd-)
+Kroatien
 Kuba*
 Kuwait
 Lesotho
@@ -3397,7 +3380,7 @@ Nauru
 Nepal
 Neuseelandd
 Nicaragua
-Niederlandee
+Niederlande* e
 Niger
 Nigeria
 Norwegen*
@@ -3405,10 +3388,13 @@ Oman
 Österreich
 Pakistan
 Panama
-Papua-Neuguinea
-Paraguay
-Peru
 
+10. Juli
+2008 B
+28. Februar
+1994 B
+9. Mai
+1994 B
 3. Oktober
 1994 B
 11. Oktober
@@ -3483,10 +3469,13 @@ Peru
 1994 B
 22. Februar
 1991
-1. September 1995 B
-28. September 1995 B
-23. November 1993 B
 
+8. Oktober
+2008
+29. Mai
+1994
+7. August
+1994
 1. Januar
 1995
 9. Januar
@@ -3561,10 +3550,6 @@ Peru
 1994
 5. Mai
 1992
-30. November 1995
-27. Dezember 1995
-21. Februar
-1994
 57
 
 0.814.05
@@ -3575,11 +3560,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Papua-Neuguinea
+Paraguay
+Peru
 Philippinen
 Polen*
 Portugal
@@ -3609,6 +3596,7 @@ Syrien
 Tansania
 Thailand
 Togo
+Tonga
 Trinidad und Tobago
 Tschad
 Tschechische Republik
@@ -3620,9 +3608,10 @@ Ukraine
 Ungarn
 Uruguay*
 Usbekistan
-Venezuela*
-Vereinigte Arabische Emirate
 
+1. September 1995 B
+28. September 1995 B
+23. November 1993 B
 21. Oktober
 1993
 20. März
@@ -3675,6 +3664,8 @@ Vereinigte Arabische Emirate
 24. November 1997
 2. Juli
 2004 B
+26. März
+2010 B
 18. Februar
 1994 B
 10. März
@@ -3694,10 +3685,11 @@ Vereinigte Arabische Emirate
 20. Dezember 1991
 7. Februar
 1996 B
-3. März
-1998
-17. November 1992
 
+30. November 1995
+27. Dezember 1995
+21. Februar
+1994
 19. Januar
 1994
 18. Juni
@@ -3752,6 +3744,8 @@ Vereinigte Arabische Emirate
 22. Februar
 1998
 30. September 2004
+24. Juni
+2010
 19. Mai
 1994
 8. Juni
@@ -3772,10 +3766,6 @@ Vereinigte Arabische Emirate
 1992
 7. Mai
 1996
-1. Juni
-1998
-15. Februar
-1993
 
 58
 
@@ -3787,11 +3777,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Venezuela*
+Vereinigte Arabische Emirate
 Vereinigtes Königreich*
 Akrotiri und Dhekelia
 Britisches Antarktis-Territorium
@@ -3802,6 +3793,9 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+3. März
+1998
+17. November 1992
 7. Februar
 1994
 6. September 2006
@@ -3816,6 +3810,10 @@ Zypern
 2006 B
 17. September 1992
 
+1. Juni
+1998
+15. Februar
+1993
 8. Mai
 1994
 6. September 2006
@@ -3841,21 +3839,21 @@ c
 d
 e
 
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+Vorbehalte und Erklärungen
+Einwendungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
 Vom 30. Okt. 1995 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
-China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit
-dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem
+1. Juli 1997 auch in der SAR Hongkong anwendbar.
 Vom 28. Juni 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau
-ei-ne Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
+eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
 chinesischen Erklärung ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau
 anwendbar.
-Das Übereink. gilt weder für die Färöer noch für Grönland.
+Das Übereinkommen gilt für die Färöer und Grönland.
 Das Übereink. gilt nicht für Tokelau.
 Für das Königreich in Europa.
 
