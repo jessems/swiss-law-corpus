@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Convenzione del 10 marzo 1988 per la repressione di atti illeciti contro la sicurezza della navigazione marittima"
 lang: "it"
-version: "2010-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20100504/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20100504-it-pdf-a.pdf"
+version: "2010-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20100728/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20100728-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,16 @@ Traduzione1
 
 Convenzione
 per la repressione di atti illeciti
-contro la sicurezza della navigazione marittima
+contro la sicurezza della navigazione marittima2
 Conclusa a Roma il 10 marzo 1988
-Approvata dall’Assemblea federale il 28 settembre 19922
+Approvata dall’Assemblea federale il 28 settembre 19923
 Ratificata dalla Svizzera con strumento depositato il 12 marzo 1993
 Entrata in vigore per la Svizzera il 10 giugno 1993
 
-(Stato 4 maggio 2010)
+(Stato 28 luglio 2010)
 
 Gli Stati Parte della presente Convenzione,
-tenendo presente gli obiettivi ed i principi della Carta delle Nazioni Unite3 relativi al
+tenendo presente gli obiettivi ed i principi della Carta delle Nazioni Unite4 relativi al
 mantenimento della pace e della sicurezza internazionali nonché allo sviluppo di
 amichevoli relazioni e della cooperazione tra gli Stati,
 riconoscendo in particolare che ognuno ha diritto alla vita, alla libertà ed alla sicurezza della propria persona così come previsto nella Dichiarazione universale dei
@@ -46,14 +46,15 @@ richiamando la Risoluzione 40/61 dell’Assemblea generale delle Nazioni Unite d
 9 dicembre 1985, con la quale fra l’altro «si invitano tutti gli Stati unilateralmente ed
 in collaborazione con altri Stati, nonché gli organi competenti dell’Organizzazione
 delle Nazioni Unite, a contribuire alla eliminazione graduale delle cause di fondo del
-terrorismo internazionale ed a prestare una particolare attenzione a tutte le situazioni
 RU 1993 1910; FF 1992 II 1313
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-Art. 1 lett. a del DF del 28 sett. 1992 (RU 1993 1909).
+Vedi anche il Prot. del 2005 del 14 ott. 2005 (RS 0.747.712).
 3
+Art. 1 lett. a del DF del 28 sett. 1992 (RU 1993 1909).
+4
 RS 0.120
 
 1
@@ -62,6 +63,7 @@ RS 0.120
 
 Navigazione
 
+terrorismo internazionale ed a prestare una particolare attenzione a tutte le situazioni
 – tra cui il colonialismo, il razzismo, le situazioni che rivelano violazioni massicce e
 flagranti dei diritti dell’uomo e delle libertà fondamentali, nonché quelle legate alla
 occupazione straniera – che potrebbero suscitare gli atti di terrorismo internazionale
@@ -95,23 +97,22 @@ di qualsiasi tipo, che non sia fissato in permanenza al fondo del mare, compresi
 congegni a portanza dinamica, i sommergibili e tutti gli altri mezzi galleggianti.
 Art. 2
 1. La presente Convenzione non si applica:
+a)
 
 2
 
-a)
-
 alle navi da guerra; oppure
+
+Repressione di atti illeciti contro la sicurezza della navigazione
+marittima. Conv.
+
+0.747.71
 
 b)
 
 alle navi appartenenti ad uno Stato o gestite da uno Stato quando sono utilizzate come navi da guerra ausiliarie o a fini doganali o di polizia; oppure
 
-Repressione di atti illeciti contro la sicurezza della navigazione
-marittima. Conv.
-
 c)
-
-0.747.71
 
 alle navi che sono state ritirate dalla navigazione o sono state disarmate.
 
@@ -416,7 +417,7 @@ Art. 16
 entro un termine ragionevole, è sottoposta ad arbitrato a richiesta di uno di essi. Se le
 parti, entro sei mesi dalla data della richiesta di arbitrato, non raggiungono un accordo sulla organizzazione dell’arbitrato, una qualsiasi tra di loro può sottoporre la
 controversia alla Corte Internazionale di Giustizia, presentando un ricorso unilaterale
-ai sensi dello Statuto della Corte4.
+ai sensi dello Statuto della Corte5.
 2. Ogni Stato può, all’atto di firmare, ratificare, accettare o approvare la presente
 Convenzione, o aderirvi, dichiarare che non si considera vincolato da una qualunque
 o da tutte le disposizioni del paragrafo l. Gli altri Stati non sono vincolati dalle
@@ -453,7 +454,7 @@ quindici Stati hanno, o firmato la Convenzione senza riserva per quanto riguarda
 ratifica, l’accettazione o l’approvazione, oppure depositato uno strumento di ratifica,
 di accettazione, di approvazione o di adesione.
 
-4
+5
 
 RS 0.193.501
 
@@ -530,7 +531,7 @@ Fatto a Roma il dieci marzo millenovecentottantotto.
 
 Navigazione
 
-Campo di applicazione il 4 maggio 20105
+Campo di applicazione il 4 maggio 20106
 Stati partecipanti
 
 Ratifica
@@ -616,7 +617,7 @@ Danimarca*
 20 novembre
 25 agosto
 
-5
+6
 
 12
 

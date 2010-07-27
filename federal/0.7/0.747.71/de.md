@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Übereinkommen vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt"
 lang: "de"
-version: "2010-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20100504/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20100504-de-pdf-a.pdf"
+version: "2010-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20100728/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20100728-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,16 @@ format: "pdf"
 
 Übereinkommen
 zur Bekämpfung widerrechtlicher Handlungen
-gegen die Sicherheit der Seeschifffahrt
+gegen die Sicherheit der Seeschifffahrt2
 Abgeschlossen in Rom am 10. März 1988
-Von der Bundesversammlung genehmigt am 28. September 19922
+Von der Bundesversammlung genehmigt am 28. September 19923
 Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993
 In Kraft getreten für die Schweiz am 10. Juni 1993
 
-(Stand am 4. Mai 2010)
+(Stand am 28. Juli 2010)
 
 Die Vertragsstaaten dieses Übereinkommens –
-in Anbetracht der Ziele und Grundsätze der Charta der Vereinten Nationen3 betreffend die Wahrung des Weltfriedens und der internationalen Sicherheit sowie die
+in Anbetracht der Ziele und Grundsätze der Charta der Vereinten Nationen4 betreffend die Wahrung des Weltfriedens und der internationalen Sicherheit sowie die
 Förderung freundschaftlicher Beziehungen und der Zusammenarbeit zwischen den
 Staaten,
 insbesondere in der Erkenntnis, dass jeder das Recht auf Leben sowie persönliche
@@ -46,14 +46,15 @@ eingedenk der Resolution 40/61 der Generalversammlung der Vereinten Nationen
 vom 9. Dezember 1985, in der unter anderem «alle Staaten nachdrücklich aufgefordert werden, einzeln und in Zusammenarbeit mit anderen Staaten sowie mit den
 entsprechenden Organen der Vereinten Nationen zur schrittweisen Beseitigung der
 tieferen Ursachen des internationalen Terrorismus beizutragen und ihre besondere
-Aufmerksamkeit auf alle Situationen zu richten – unter anderem den Kolonialismus,
 AS 1993 1910; BBl 1992 II 1561
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
 2
-Art. 1 Abs. 1 Bst. a des BB vom 28. Sept. 1992 (AS 1993 1909).
+Siehe auch das Prot. von 2005 vom 14. Okt. 2005 (SR 0.747.712).
 3
+Art. 1 Abs. 1 Bst. a des BB vom 28. Sept. 1992 (AS 1993 1909).
+4
 SR 0.120
 
 1
@@ -62,6 +63,7 @@ SR 0.120
 
 Schifffahrt
 
+Aufmerksamkeit auf alle Situationen zu richten – unter anderem den Kolonialismus,
 den Rassismus sowie Situationen, mit denen massive und flagrante Verletzungen der
 Menschenrechte und Grundfreiheiten einhergehen, und Situationen im Zusammenhang mit fremder Besetzung –, die zu internationalem Terrorismus führen und den
 Weltfrieden und die internationale Sicherheit gefährden können»,
@@ -401,7 +403,7 @@ der Seeschifffahrt
 
 0.747.71
 
-dem Internationalen Gerichtshof unterbreiten, indem sie einen seinem Statut4 entsprechenden Antrag stellt.
+dem Internationalen Gerichtshof unterbreiten, indem sie einen seinem Statut5 entsprechenden Antrag stellt.
 2. Jeder Staat kann bei der Unterzeichnung oder der Ratifikation, Annahme oder
 Genehmigung dieses Übereinkommens oder dem Beitritt zu diesem erklären, dass er
 sich durch einzelne oder alle Bestimmungen des Absatzes 1 nicht als gebunden
@@ -438,7 +440,7 @@ hinterlegt haben.
 sein Inkrafttreten erfüllt sind, wird die Ratifikation, die Annahme, die Genehmigung
 oder der Beitritt 90 Tage nach der Hinterlegung wirksam.
 
-4
+5
 
 SR 0.193.501
 
@@ -506,7 +508,7 @@ Geschehen zu Rom am 10. März 1988.
 
 Schifffahrt
 
-Geltungsbereich am 4. Mai 20105
+Geltungsbereich am 4. Mai 20106
 Vertragsstaaten
 
 Ratifikation
@@ -551,8 +553,6 @@ Dschibuti
 Ecuador
 El Salvador
 Estland
-Fidschi
-Finnland
 
 23. September 2003 B
 8. Januar
@@ -617,9 +617,6 @@ Finnland
 7. Dezember 2000 B
 15. Februar
 2002 B
-21. Mai
-2008 B
-12. November 1998
 
 22. Dezember 2003
 8. April
@@ -681,12 +678,8 @@ Finnland
 2001
 16. Mai
 2002
-19. August
-2008
-10. Februar
-1999
 
-5
+6
 
 12
 
@@ -706,6 +699,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Fidschi
+Finnland
 Frankreich*
 Gambia
 Georgien
@@ -747,10 +742,10 @@ Litauen
 Madagaskar
 Mali
 Malta
-Marokko
-Marshallinseln
-Mauretanien
 
+21. Mai
+2008 B
+12. November 1998
 2. Dezember 1991
 1. November 1991 B
 11. August
@@ -816,12 +811,11 @@ Mauretanien
 29. April
 2002 B
 20. November 2001 B
-8. Januar
-2002
-29. November 1994 B
-17. Januar
-2008 B
 
+19. August
+2008
+10. Februar
+1999
 1. März
 1992
 1. März
@@ -891,12 +885,7 @@ Mauretanien
 2002
 18. Februar
 2002
-8. April
-2002
-27. Februar
-1995
-16. April
-2008
+
 13
 
 0.747.71
@@ -910,6 +899,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Marokko
+Marshallinseln
+Mauretanien
 Mauritius
 Mazedonien
 Mexiko*
@@ -950,12 +942,12 @@ Senegal
 Serbien
 Seychellen
 Singapur
-Slowakei
-Slowenien
-Spanien
-Sri Lanka
-St. Kitts und Nevis
 
+8. Januar
+2002
+29. November 1994 B
+17. Januar
+2008 B
 3. August
 2004 B
 7. August
@@ -1027,15 +1019,13 @@ St. Kitts und Nevis
 1989
 3. Februar
 2004 B
-8. Dezember 2000 B
-18. Juli
-2003 B
-7. Juli
-1989
-4. September 2000 B
-17. Januar
-2002 B
 
+8. April
+2002
+27. Februar
+1995
+16. April
+2008
 1. November 2004
 5. November 2007
 11. August
@@ -1103,14 +1093,6 @@ St. Kitts und Nevis
 1992
 3. Mai
 2004
-8. März
-2001
-16. Oktober 2003
-1. März
-1992
-3. Dezember 2000
-17. April
-2002
 
 14
 
@@ -1126,6 +1108,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
@@ -1155,6 +1142,14 @@ Insel Man
 Vietnam*
 Zypern
 
+8. Dezember 2000 B
+18. Juli
+2003 B
+7. Juli
+1989
+4. September 2000 B
+17. Januar
+2002 B
 20. Mai
 2004 B
 9. Oktober 2001 B
@@ -1203,6 +1198,14 @@ Zypern
 2. Februar
 2000 B
 
+8. März
+2001
+16. Oktober 2003
+1. März
+1992
+3. Dezember 2000
+17. April
+2002
 18. August
 2004
 7. Januar
