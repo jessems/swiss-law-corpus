@@ -4,8 +4,8 @@ sr: "0.784.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/443"
 title: "Strumento di emendamento del 24 novembre 2006 alla Convenzione dell'Unione internazionale delle telecomunicazioni così come emendata dalle Conferenze di plenipotenziari di Kyoto 1994, di Minneapolis 1998 e di Marrakech 2002 (con annesso)"
 lang: "it"
-version: "2009-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/443/20090716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-443-20090716-it-pdf-a.pdf"
+version: "2010-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/443/20100728/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-443-20100728-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Adottato ad Antalya il 24 novembre 2006
 Ratificato con strumenti depositati dalla Svizzera il 13 maggio 2008
 Entrato in vigore per la Svizzera il 13 maggio 2008
 
-(Stato 16 luglio 2009)
+(Stato 28 luglio 2010)
 
 (Versione consolidata)3
 
@@ -2371,6 +2371,7 @@ c)
 scambia, con i membri, dati in forma accessibile mediante lettura automatica e sotto altre forme, elabora e, se del caso, aggiorna i documenti e le banche dati del Settore di sviluppo delle telecomunicazioni e adotta le misure richieste, di comune accordo con il Segretario
 generale, se del caso, in vista della loro pubblicazione nelle lingue
 dell’Unione, in conformità con il numero 172 della Costituzione;
+
 31
 
 0.784.022
@@ -3109,8 +3110,8 @@ questo stato di cose.
 
 2)
 
-5. Le credenziali devono essere depositate presso il segretariato della confe334
-PP-98 renza non appena possibile; a tale scopo, gli Stati membri dovrebbero inviaPP-02 re le loro credenziali prima della data d’apertura della conferenza al Segretario generale che le trasmette al segretariato della conferenza non appena
+334
+5. Le credenziali devono essere depositate presso il segretariato della confePP-98 renza non appena possibile; a tale scopo, gli Stati membri dovrebbero inviaPP-02 re le loro credenziali prima della data d’apertura della conferenza al Segretario generale che le trasmette al segretariato della conferenza non appena
 istituito. La commissione prevista al numero 68 delle Regole generali per le
 41
 
@@ -3866,46 +3867,80 @@ il presidente del Consiglio, il Segretario generale, il Vice-Segretario
 generale, i direttori degli Uffici, i membri del Comitato del Regolamento delle radiocomunicazioni o altri rappresentanti o funzionari
 autorizzati dell’Unione, compresi quelli incaricati di funzioni ufficiali fuori dalla sede dell’Unione.
 
-Campo d'applicazione il 16 luglio 20096
+53
+
+0.784.022
+
+Telecomunicazioni
+
+Campo d'applicazione il 28 luglio 20106
 Stati partecipanti
 
 Ratifica
 
+Arabia Saudita*
 Australia
+Austria*
 Bahrein*
 Belarus*
 Bulgaria*
+Città del Vaticano*
 Congo (Kinshasa)
+Corea (Sud)
 Danimarca* **
 Estonia
 Francia* **
 Giappone
+Indonesia*
 Libano*
 Liberia
+Liechtenstein*
+Malta*
+Moldova
 Myanmar
+Nuova Zelanda*
+Oman
+Paesi Bassi* **
+Antille olandesi
+Aruba
 Qatar
 Romania* **
 Slovacchia
+Slovenia*
 Spagna*
 Stati Uniti*
 Svizzera*
 Vietnam*
 
+5 agosto
 17 aprile
+7 maggio
 7 maggio
 28 giugno
 7 luglio
+22 luglio
 25 marzo
+30 aprile
 5 novembre
 23 aprile
 10 ottobre
 24 giugno
+18 maggio
 3 marzo
 8 ottobre
+20 novembre
+4 agosto
+15 febbraio
 25 marzo
+17 agosto
+3 luglio
+26 maggio
+26 maggio
+26 maggio
 4 ottobre
 17 luglio
 11 marzo
+26 agosto
 5 maggio
 16 gennaio
 13 maggio
@@ -3913,61 +3948,103 @@ Vietnam*
 
 Entrata in vigore
 
+2009
 2008
+2010
 2009
 2007
 2008
 2009
+2009
+2010
 2008
 2009
 2008
 2008
+2010
 2009
 2008
+2009
+2009
+2010
 2008
+2009
+2009
+2010
+2010
+2010
 2007
 2008
 2008
+2009
 2009
 2009
 2008
 2007
 
+5 agosto
 17 aprile
+7 maggio
 7 maggio
 1° gennaio
 7 luglio
+22 luglio
 25 marzo
+30 aprile
 5 novembre
 23 aprile
 10 ottobre
 24 giugno
+18 maggio
 3 marzo
 8 ottobre
+20 novembre
+4 agosto
+15 febbraio
 25 marzo
+17 agosto
+3 luglio
+26 maggio
+26 maggio
+26 maggio
 1° gennaio
 17 luglio
 11 marzo
+26 agosto
 5 maggio
 16 gennaio
 13 maggio
 16 agosto
 
+2009
 2008
+2010
 2009
 2008
 2008
 2009
+2009
+2010
 2008
 2009
 2008
 2008
+2010
 2009
 2008
+2009
+2009
+2010
+2008
+2009
+2009
+2010
+2010
+2010
 2008
 2008
 2008
-2008
+2009
 2009
 2009
 2008
@@ -3978,21 +4055,16 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, le dichiarazioni e le obiezioni, fatte al termine della Conferenza addizionale
-dei plenipotenziari dell’Unione internazionale delle telecomunicazioni sono parte
-integrante degli Atti finali della Conferenza. Esse non sono pubblicate nella RU. I testi
-francese, tedesco ed inglese possono essere ottenuti presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, le dichiarazioni e le obiezioni fatte al termine della Conferenza addizionale dei
+plenipotenziari dell’Unione internazionale delle telecomunicazioni sono parte integrante
+degli Atti finali della Conferenza. Esse non sono pubblicate nella RU. Il testo, in francese,
+tedesco e inglese, può essere ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 6
 
+RU 2008 3417, 2009 3929 e 2010 3535.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
-53
-
-0.784.022
-
 54
-
-Telecomunicazioni
