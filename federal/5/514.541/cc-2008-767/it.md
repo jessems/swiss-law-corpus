@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Ordinanza del 2 luglio 2008 sulle armi, gli accessori di armi e le munizioni (Ordinanza sulle armi, OArm)"
 short: "OArm"
 lang: "it"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20081212/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-767-20081212-it-pdf-a.pdf"
+version: "2010-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20100728/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-767-20100728-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle armi, gli accessori di armi e le munizioni
 514.541
 
 (Ordinanza sulle armi, OArm)
-del 2 luglio 2008 (Stato 12 dicembre 2008)
+del 2 luglio 2008 (Stato 28 luglio 2010)
 
 Il Consiglio federale svizzero,
 vista la legge del 20 giugno 19971 sulle armi (LArm);
@@ -334,7 +334,8 @@ pubblicazione, ma almeno per sei mesi;
 
 b.
 
-se l’offerta non appare in forma anonima, indicare nell’offerta almeno il proprio nome, cognome e domicilio.
+se l’offerta non appare in forma anonima, indicare nell’offerta almeno il
+proprio nome, cognome e domicilio.
 
 Art. 14
 
@@ -480,10 +481,7 @@ Fucili a ripetizione portatili
 1 Possono essere acquistati senza permesso d’acquisto di armi i fucili a ripetizione
 
 portatili seguenti:
-a.
-
-i fucili a ripetizione d’ordinanza (moschetto 11, fucile 11 e moschetto 31);
-
+a.5 i fucili a ripetizione d’ordinanza svizzeri;
 b.
 
 i fucili da sport per la munizione di calibro militare usuale in Svizzera e per
@@ -505,8 +503,11 @@ caccia sportiva.
 leva guardamano necessita di un permesso d’acquisto di armi.
 
 4
+5
 
 RS 311.0
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010
+(RU 2010 2827).
 
 7
 
@@ -515,7 +516,8 @@ Art. 20
 
 Equipaggiamento
 
-Eccezioni all’obbligo del permesso d’acquisto di armi
+Eccezioni all’obbligo del permesso d’acquisto di armi in caso
+di riparazioni di armi e di acquisto di armi bianche6
 (art. 9b cpv. 2 e 10 cpv. 2 LArm)
 
 1 Chiunque fa riparare la propria arma da un negoziante di armi, per la durata della
@@ -569,8 +571,12 @@ capoverso 2.
 
 trasmette una copia dell’autorizzazione all’autorità competente dell’ultimo luogo di
 domicilio dell’ereditando.
+6
 
 8
+
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010
+(RU 2010 2827).
 
 Ordinanza sulle armi
 
@@ -581,9 +587,10 @@ Art. 23
 Consegna a titolo di prestito di armi da sport a minorenni
 (art. 11a LArm)
 
-1 Possono essere consegnate a titolo di prestito a minorenni che siano membri di una
+1 Ai minorenni membri di una società di tiro riconosciuta possono essere consegnate
 
-società di tiro riconosciuta le seguenti armi da sport:
+a titolo di prestito, con il consenso scritto del loro rappresentante legale, le seguenti
+armi da sport: 7
 a.
 
 le armi da fuoco, le armi ad aria compressa e a CO2 ammesse dall’International Shooting Sport Federation (ISSF) per il tiro sportivo e i concorsi di
@@ -592,7 +599,7 @@ tiro di caccia sportiva;
 b.
 
 le armi da fuoco ammesse dal Dipartimento federale della difesa, della protezione della popolazione e dello sport ai sensi dell’articolo 3 capoverso 3
-dell’ordinanza del 5 dicembre 20035 sul tiro fuori del servizio;
+dell’ordinanza del 5 dicembre 20038 sul tiro fuori del servizio;
 
 c.
 
@@ -631,8 +638,11 @@ giudiziale svizzero, rilasciato al massimo tre mesi prima dell’alienazione, o 
 con il consenso scritto dell’alienante, le necessarie informazioni presso le autorità o
 persone competenti.
 
-5
+7
+8
 
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010
+(RU 2010 2827).
 RS 512.31
 
 9
@@ -792,7 +802,7 @@ delle prescrizioni legali.
 11
 
 514.541
-Art. 30
+Art. 309
 
 Equipaggiamento
 
@@ -801,21 +811,21 @@ Contabilità
 
 1 I titolari di patenti di commercio di armi devono conservare in modo ordinato i
 
-permessi d’acquisto di armi.
-2 Devono tenere un registro progressivo relativo a fabbricazione, acquisto, aliena-
+documenti di cui all’articolo 21 capoverso 2 LArm.
+2 Devono tenere i libri contabili di cui all’articolo 21 capoverso 1 LArm sotto forma
 
-zione o a ogni altro commercio di armi, parti essenziali di armi, accessori di armi,
-munizioni e polvere da sparo nel quale indicano:
+di registri progressivi e indicarvi:
 a.
 
 la quantità, il tipo, la designazione, il calibro e il numero delle armi, parti
-essenziali di armi e accessori di armi fabbricati, acquistati e alienati, nonché
-la data di fabbricazione, acquisto o alienazione;
+essenziali di armi e accessori di armi, fabbricati, acquistati o alienati, come
+pure delle armi da fuoco riparate, nonché la data di fabbricazione, acquisto,
+alienazione o riparazione;
 
 b.
 
-la quantità, il tipo e la designazione delle munizioni e della polvere da sparo
-fabbricate, acquistate e alienate, nonché la data di fabbricazione, acquisto o
+la quantità, il tipo e la designazione delle munizioni e della polvere da sparo,
+fabbricate, acquistate o alienate, nonché la data di fabbricazione, acquisto o
 alienazione;
 
 c.
@@ -826,26 +836,27 @@ d.
 
 le scorte di magazzino.
 
-3 Devono
+3 Devono permettere in ogni momento la consultazione dei documenti all’autorità
 
-permettere in ogni momento la consultazione degli atti pertinenti
-all’autorità competente. Va negata la consultazione a terzi.
+competente. Va negata la consultazione a terzi.
 Art. 31
 
-Contrassegno di armi da fuoco e di accessori di armi
+Contrassegno di armi da fuoco10
 (art. 18a LArm)
 
-1 Sulle armi da fuoco, parti essenziali di armi o accessori di armi fabbricati o intro-
+1 Sulle armi da fuoco, parti essenziali di armi e accessori di armi fabbricati in Sviz-
 
-dotti nel territorio svizzero devono figurare immediatamente, singolarmente, distintamente e in modo chiaramente leggibile:
+zera o introdotti nel territorio svizzero devono figurare immediatamente, singolarmente, distintamente e in modo chiaramente leggibile: 11
 a.
 
 un contrassegno individuale numerico o alfabetico;
 
 b.
 
-la designazione del fabbricante.
+la designazione del fabbricante;
 
+c.12 il Paese o il luogo di fabbricazione;
+d.13 l’anno di fabbricazione.
 2 Le armi da fuoco non contrassegnate possono essere introdotte nel territorio sviz-
 
 zero per:
@@ -860,6 +871,51 @@ l’esposizione e la dimostrazione.
 3 L’Ufficio centrale Armi può autorizzare l’introduzione per altri scopi di armi da
 
 fuoco non contrassegnate. L’autorizzazione è limitata nel tempo.
+9
+10
+11
+12
+13
+
+12
+
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010
+(RU 2010 2827).
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010
+(RU 2010 2827).
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010
+(RU 2010 2827).
+Introdotta dal n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
+Introdotta dal n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
+
+514.541
+
+Ordinanza sulle armi
+
+Art. 31a14
+
+Contrassegno di munizioni
+(art. 18b LArm)
+
+Sulle unità elementari d’imballaggio di munizioni fabbricate in Svizzera o introdotte
+nel territorio svizzero devono figurare immediatamente, singolarmente e in modo
+chiaramente leggibile:
+a.
+
+il numero d’identificazione della fornitura;
+
+b.
+
+la designazione del fabbricante;
+
+c.
+
+il calibro;
+
+d.
+
+il tipo di munizioni.
+
 Art. 32
 
 Autorizzazione eccezionale per la fabbricazione e la modifica a
@@ -874,12 +930,6 @@ se tali parti sono necessarie per riparare armi già esistenti.
 
 capoverso 1 LArm possono essere rilasciate esclusivamente per scopi professionali o
 sportivi.
-12
-
-Ordinanza sulle armi
-
-514.541
-
 3 Non è consentito il rilascio di autorizzazioni eccezionali per la fabbricazione a
 
 titolo non professionale di armi secondo l’articolo 5 capoverso 1 LArm e di munizioni vietate secondo l’articolo 6 LArm, nonché per la modifica a titolo non professionale di armi da fuoco in armi da fuoco per il tiro a raffica.
@@ -907,6 +957,16 @@ caccia.
 3 È vietato accorciare le armi da fuoco portatili trasformandole in armi corte da
 
 fuoco.
+
+14
+
+Introdotto dal n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
+
+13
+
+514.541
+
+Equipaggiamento
 
 Capitolo 5: Introduzione nel territorio svizzero ed esportazione
 Sezione 1:
@@ -942,13 +1002,6 @@ in possesso dell’autorizzazione eccezionale per gli oggetti in questione.
 2 La domanda di autorizzazione eccezionale per l’introduzione nel territorio svizzero
 
 a titolo professionale di munizioni vietate ai sensi dell’articolo 26 deve essere presentata all’Ufficio centrale Armi con l’apposito modulo e gli allegati seguenti:
-
-13
-
-514.541
-
-Equipaggiamento
-
 a.
 
 una copia della patente di commercio di armi;
@@ -984,8 +1037,14 @@ a titolo non professionale di munizioni vietate ai sensi dell’articolo 26 deve
 inoltrata con l’apposito modulo e i seguenti allegati all’Ufficio centrale Armi:
 a.
 
+14
+
 un estratto del casellario giudiziale svizzero, rilasciato al massimo tre mesi
 prima dell’inoltro della domanda;
+
+Ordinanza sulle armi
+
+514.541
 
 b.
 
@@ -1003,7 +1062,6 @@ Autorizzazione specifica
 (art. 24a LArm)
 
 1 La domanda di autorizzazione specifica ai sensi dell’articolo 24a LArm per la
-
 fornitura a titolo professionale di armi, parti essenziali di armi, munizioni o elementi
 di munizioni nel territorio svizzero deve essere presentata all’Ufficio centrale Armi
 con l’apposito modulo e una copia della patente di commercio di armi.
@@ -1011,14 +1069,7 @@ con l’apposito modulo e una copia della patente di commercio di armi.
 3 L’autorizzazione è valida sei mesi. L’autorità competente può prorogarne la vali-
 
 dità di tre mesi al massimo.
-
-14
-
-Ordinanza sulle armi
-
 Art. 37
-
-514.541
 
 Autorizzazione generale per armi bianche
 (art. 24b LArm)
@@ -1052,6 +1103,12 @@ armi.
 2 L’Ufficio centrale Armi controlla che le condizioni per il rilascio dell’autorizzazione siano adempite.
 3 L’autorizzazione è valida 12 mesi.
 
+15
+
+514.541
+
+Equipaggiamento
+
 Sezione 3:
 Introduzione nel territorio svizzero a titolo non professionale
 Art. 39
@@ -1083,12 +1140,6 @@ d.
 
 l’attestazione ufficiale di cui all’articolo 9a LArm.
 
-15
-
-514.541
-
-Equipaggiamento
-
 2 L’autorizzazione consente l’introduzione simultanea nel territorio svizzero di tre
 
 armi o parti essenziali di armi al massimo. È valida sei mesi e può essere prorogata
@@ -1113,9 +1164,19 @@ valida un anno e dà diritto alla ripetuta introduzione temporanea nel territori
 dimostrare il motivo del viaggio, segnatamente mediante un invito a un evento di
 caccia o sportivo, e se le armi da fuoco trasportate sono iscritte nella carta europea
 d’arma da fuoco
-4 Gli accordi di associazione alla normativa di Schengen figurano nell’allegato 3.
+4 ...15
+
+15
+
+16
+
+Abrogato dal n. I dell'O del 4 giu. 2010, con effetto dal 28 lug. 2010 (RU 2010 2827).
+
+Ordinanza sulle armi
 
 Art. 41
+
+514.541
 
 Autorizzazione per l’introduzione temporanea nel territorio svizzero
 di armi da fuoco da parte di agenti di sicurezza
@@ -1137,9 +1198,6 @@ temporanea di armi da fuoco nel territorio svizzero
 
 Le seguenti categorie di persone non necessitano di alcuna autorizzazione per
 l’introduzione temporanea di armi da fuoco nel territorio svizzero:
-
-16
-
 a.
 
 i membri stranieri del personale di missioni diplomatiche, missioni permanenti presso organizzazioni internazionali, posti consolari e missioni speciali
@@ -1154,22 +1212,22 @@ c.
 gli agenti di sicurezza con mandato statale nell’ambito di visite ufficiali
 annunciate.
 
-Ordinanza sulle armi
-
 Art. 43
-
-514.541
 
 Eccezioni agli obblighi di presentazione e di dichiarazione
 al momento dell’introduzione nel territorio doganale svizzero
 (art. 23 LArm)
 
 Sono esentati dall’obbligo di presentazione e di dichiarazione di cui agli articoli 21 e
-25 della legge del 18 marzo 20056 sulle dogane:
+25 della legge del 18 marzo 200516 sulle dogane:
+
+16
+17
+
 a.
 
 i membri stranieri del personale di missioni diplomatiche, missioni permanenti presso organizzazioni internazionali, posti consolari e missioni speciali
-se le armi, le parti essenziali di armi, le munizioni e gli elementi di munizioni sono effetti personali ai sensi della Convenzione del 26 giugno 19907
+se le armi, le parti essenziali di armi, le munizioni e gli elementi di munizioni sono effetti personali ai sensi della Convenzione del 26 giugno 199017
 relativa all’ammissione temporanea;
 
 b.
@@ -1184,6 +1242,15 @@ gli agenti di sicurezza incaricati dalla Svizzera nell’ambito di visite uffici
 annunciate all’estero se reintroducono nel territorio doganale svizzero le loro
 armi e le relative munizioni;
 
+RS 631.0
+RS 0.631.24
+
+17
+
+514.541
+
+Equipaggiamento
+
 d.
 
 le persone che comprovano di aver impiegato le loro armi e le relative munizioni per la caccia, il tiro sportivo o lo sport di combattimento all’estero e
@@ -1196,42 +1263,17 @@ per la caccia, il tiro sportivo o lo sport di combattimento in Svizzera e che in
 seguito riesporteranno le medesime.
 
 Sezione 4: Esportazione
-Art. 44
+Art. 4418
 
-Bolletta di scorta
+Obbligo di comunicazione e bolletta di scorta
 (art. 22b LArm)
 
 1 Chiunque intende esportare armi da fuoco, loro parti essenziali o le relative muni-
 
-zioni in uno Stato Schengen deve presentare una domanda per il rilascio di una
-bolletta di scorta.
-2 Non necessita di una bolletta di scorta chi intende esportare a titolo professionale
+zioni in uno Stato Schengen deve comunicarlo all’Ufficio centrale Armi mediante
+l’apposito modulo.
+2 La comunicazione deve contenere le indicazioni seguenti:
 
-armi da fuoco, parti essenziali di tali armi o le relative munizioni in uno Stato
-Schengen se gli oggetti sono contemplati anche dalla legislazione sul materiale
-bellico.
-
-6
-7
-
-RS 631.0
-RS 0.631.24
-
-17
-
-514.541
-Art. 45
-
-Equipaggiamento
-
-Domanda di rilascio di una bolletta di scorta
-(art. 22b LArm)
-
-1 La
-
-domanda per il rilascio di una bolletta di scorta deve essere presentata
-all’Ufficio centrale Armi prima della prevista esportazione di armi da fuoco, di loro
-parti essenziali o delle relative munizioni e deve contenere le seguenti indicazioni:
 a.
 
 il nome e l’indirizzo di tutte le persone interessate;
@@ -1242,8 +1284,8 @@ il luogo di destinazione;
 
 c.
 
-la quantità, il tipo di arma, il tipo di parti essenziali o il tipo di munizioni, il
-fabbricante, la designazione, il calibro e il numero delle armi da fuoco;
+la quantità e il tipo di armi, di parti essenziali o di munizioni, il fabbricante,
+la designazione, il calibro e il numero delle armi;
 
 d.
 
@@ -1251,13 +1293,12 @@ il mezzo di trasporto;
 
 e.
 
-la data di invio e del giorno di arrivo previsto.
+la data d’invio e il giorno di arrivo previsto.
 
-2 Se gli oggetti sono esportati dal titolare di una patente di commercio di armi verso
+3 Se gli oggetti sono esportati dal titolare di una patente di commercio di armi per
 
-un armaiolo riconosciuto nel luogo di destinazione, le indicazioni di cui al capoverso
-1 lettere d ed e non sono necessarie.
-3 L’Ufficio centrale Armi rilascia la bolletta di scorta se:
+essere recapitati a una persona autorizzata al commercio di armi nel luogo di destinazione, le indicazioni di cui al capoverso 2 lettere d ed e non sono necessarie.
+4 L’Ufficio centrale Armi rilascia la bolletta di scorta se:
 
 a.
 
@@ -1269,9 +1310,22 @@ il richiedente presenta un’attestazione ufficiale del Paese di destinazione
 secondo cui il destinatario finale è legittimato al possesso degli oggetti in
 questione.
 
-4 Se l’attestazione di cui al capoverso 3 lettera b non può essere presentata, l’Ufficio
+5 Se l’attestazione di cui al capoverso 4 lettera b non può essere presentata, l’Ufficio
 
 centrale Armi può rilasciarne una.
+
+18
+
+18
+
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010
+(RU 2010 2827).
+
+Ordinanza sulle armi
+
+514.541
+
+Art. 4519
 Art. 46
 
 Carta europea d’arma da fuoco
@@ -1308,12 +1362,6 @@ le armi che il richiedente è autorizzato a possedere.
 
 può essere prorogata due volte di due anni.
 
-18
-
-Ordinanza sulle armi
-
-514.541
-
 Capitolo 6:
 Custodia, porto e trasporto di armi e munizioni, porto abusivo di
 oggetti pericolosi
@@ -1335,6 +1383,16 @@ Permesso di porto di armi
 1 Chiunque intende ottenere un permesso di porto di armi deve compilare l’apposito
 
 modulo e inviarlo alla competente autorità cantonale con i seguenti allegati:
+19
+
+Abrogato dal n. I dell'O del 4 giu. 2010, con effetto dal 28 lug. 2010 (RU 2010 2827).
+
+19
+
+514.541
+
+Equipaggiamento
+
 a.
 
 un estratto del casellario giudiziale svizzero, rilasciato al massimo tre mesi
@@ -1370,13 +1428,7 @@ permesso, consulta il Dipartimento federale degli affari esteri.
 2 Nell’ambito di visite o passaggi ufficiali annunciati, l’Ufficio federale di polizia
 
 rilascia il permesso di porto di armi agli agenti di sicurezza con mandato statale.
-
-19
-
-514.541
 Art. 50
-
-Equipaggiamento
 
 Autorizzazione quadro nelle aree degli aeroporti svizzeri
 (art. 27a LArm)
@@ -1406,6 +1458,12 @@ la protezione delle succursali.
 
 porto di armi a dipendenti di tali compagnie aeree. Prima del rilascio, può prendere
 le informazioni necessarie.
+
+20
+
+Ordinanza sulle armi
+
+514.541
 
 Sezione 3: Trasporto di armi
 Art. 51
@@ -1449,18 +1507,12 @@ dà prova delle particolari capacità previste dalla legge sulle armi.
 
 2 Il Dipartimento federale di giustizia e polizia appronta i moduli per le domande, le
 
-autorizzazioni e le liste (art. 11 cpv. 2, 12 cpv. 2, 15 cpv. 1, 17 cpv. 2, 28 cpv. 1, 34
-cpv. 1, 35 cpv. 1, 36 cpv. 1, 37 cpv. 1, 38 cpv. 1, 39 cpv. 1, 45 cpv. 1, 46 cpv. 2, 48
-cpv. 1, 50 e 68 cpv. 4), nonché un contratto modello per l’alienazione di un’arma o
-di una parte essenziale di arma senza permesso d’acquisto di armi (art. 11 cpv. 1
-20
-
-Ordinanza sulle armi
-
-514.541
-
-LArm). I moduli e il contratto modello possono essere richiesti all’autorità cantonale
-competente o all’Ufficio federale delle costruzioni e della logistica.
+autorizzazioni e le liste (art. 12 cpv. 3, 15 cpv. 1, 28 cpv. 1, 34 cpv. 1, 35 cpv. 1, 36
+cpv. 1, 37 cpv. 1, 38 cpv. 1, 39 cpv. 1, 44 cpv. 1, 46 cpv. 2, 48 cpv. 1 e 68 cpv. 4)
+nonché un contratto modello per l’alienazione di un’arma o di una parte essenziale
+di arma senza permesso d’acquisto di armi (art. 11 cpv. 1 LArm). I moduli e il
+contratto modello possono essere richiesti all’autorità cantonale competente o
+all’Ufficio federale delle costruzioni e della logistica.20
 3 I moduli presentati o rispediti alle autorità competenti devono essere distrutti dopo
 
 15 anni.
@@ -1477,6 +1529,17 @@ munizioni ed elementi di munizioni.
 2 Controlla in particolare, almeno una volta ogni due anni, che i negozianti di armi
 
 svolgano la loro attività conformemente alle disposizioni della legge sulle armi,
+20
+
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010
+(RU 2010 2827).
+
+21
+
+514.541
+
+Equipaggiamento
+
 della presente ordinanza e delle esigenze minime in materia di locali commerciali
 stabilite dal Dipartimento federale di giustizia e polizia, nonché alle condizioni e agli
 oneri relativi all’autorizzazione.
@@ -1487,44 +1550,27 @@ essenziali di armi, parti di armi appositamente costruite, munizioni ed elementi
 munizioni.
 Art. 54
 
-Procedura dopo il sequestro nel caso in cui non vi sia confisca e
-la restituzione sia impossibile
-(art. 31 cpv. 4 LArm)
+Procedura dopo un sequestro senza possibilità di restituzione 21
+(art. 31 cpv. 5 LArm)
 
-1 Nel caso in cui l’acquisto di un oggetto sequestrato giusta l’articolo 31 LArm non
+1 Se l’oggetto sequestrato conformemente all’articolo 31 LArm è utilizzabile, l’auto-
 
-sia vietato, l’autorità competente può disporne liberamente.
-2 Nel caso in cui l’acquisto sia vietato, l’autorità competente può custodire l’oggetto,
+rità competente può disporne liberamente. 22
+2 Se l’oggetto non è utilizzabile, l’autorità competente può custodirlo, distruggerlo
 
-distruggerlo oppure consegnarlo a un servizio scientifico della polizia criminale o a
-un museo che appartiene a un ente di diritto pubblico.
-3 Nel caso in cui l’oggetto sequestrato sia stato acquistato legalmente, il legittimo
+oppure consegnarlo a un servizio scientifico della polizia giudiziaria o a un museo
+che appartiene a un ente di diritto pubblico. 23
+3 Il
 
-proprietario deve essere indennizzato se l’oggetto non gli può essere restituito, in
-particolare perché:
-a.
+legittimo proprietario dev’essere indennizzato se l’oggetto non può essergli
+restituito. 24
 
-il proprietario non adempie le condizioni di cui all’articolo 8 capoverso 2
-lettere b–d LArm; oppure
-
-b.
-
-l’acquisto dell’oggetto in questione è vietato.
-
-4 Se
-
-l’oggetto è alienato, l’indennizzo corrisponde al ricavato. Negli altri casi,
+4 Se l’oggetto è alienato, l’indennizzo corrisponde al ricavato. Negli altri casi,
 l’indennizzo corrisponde al valore effettivo dell’oggetto. Le spese di custodia e di
 alienazione sono dedotte dall’indennizzo.
 5 Se la procedura d’indennizzo non può aver luogo, in particolare perché il legittimo
 
 proprietario è sconosciuto o irreperibile, il ricavato è devoluto allo Stato.
-
-21
-
-514.541
-
-Equipaggiamento
 
 Capitolo 8: Emolumenti
 Art. 55
@@ -1538,8 +1584,30 @@ Art. 56
 Applicabilità dell’ordinanza generale sugli emolumenti
 
 Nella misura in cui la presente ordinanza non comporta disciplinamenti speciali,
-vigono le disposizioni dell’ordinanza generale dell’8 settembre 20048 sugli emolumenti.
+vigono le disposizioni dell’ordinanza generale dell’8 settembre 200425 sugli emolumenti.
+21
+22
+23
+24
+25
+
+22
+
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010
+(RU 2010 2827).
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010
+(RU 2010 2827).
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010
+(RU 2010 2827).
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010
+(RU 2010 2827).
+RS 172.041.1
+
+Ordinanza sulle armi
+
 Art. 57
+
+514.541
 
 Riscossione
 (art. 32 LArm)
@@ -1553,10 +1621,6 @@ Compiti
 (art. 31c LArm)
 
 1 L’Ufficio centrale Armi svolge in particolare i seguenti compiti:
-
-8
-
-22
 
 a.
 
@@ -1594,12 +1658,6 @@ g.
 
 verifica l’autenticità di attestazioni estere (art. 6b cpv. 3 e 9a cpv. 3 LArm);
 
-RS 172.041.1
-
-Ordinanza sulle armi
-
-514.541
-
 h.
 
 rilascia attestazioni ufficiali (art. 6b cpv. 3 e 9a cpv. 3 LArm);
@@ -1627,6 +1685,13 @@ effettua comunicazioni ai competenti servizi dell’amministrazione militare
 (art. 32j cpv. 1 LArm);
 
 m. presta consulenza ai cittadini e all’Amministrazione (art. 31c cpv. 2 LArm);
+
+23
+
+514.541
+
+Equipaggiamento
+
 n.
 
 esegue omologazioni e controlli di armi, nonché tiene un registro relativo
@@ -1667,152 +1732,49 @@ Diritto d’accesso ai dati della DEWS e della ASWA
 (art. 32c LArm)
 
 Ai dati della DEWS e della ASWA può accedere soltanto l’Ufficio centrale Armi.
+Art. 6026
 
-23
+Generalità
+(art. 32b LArm)
 
-514.541
-Art. 60
-
-Equipaggiamento
-
-Contenuto della DEWA, della DEWS e della DEBBWA
-(art. 32b cpv. 1 e 2 LArm)
-
-1 La DEWA e la DEWS contengono i dati seguenti:
+1 Come generalità figurano:
 
 a.
 
-il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo, la
-cittadinanza e il numero di registro dell’acquirente;
+nella DEWA, nella DEWS, nella DEBBWA, nell’ASWA e nei sistemi
+d’informazione cantonali relativi all’acquisizione di armi da fuoco: il
+cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e la
+cittadinanza;
 
 b.
 
-il tipo, il fabbricante, la designazione, il calibro, il numero dell’arma, nonché
-la data dell’alienazione;
+nella DAWA: il cognome, il nome, il cognome alla nascita, la data di nascita
+e l’indirizzo.
 
-c.
+2 La DEBBWA e la DAWA contengono, oltre alle indicazioni di cui all’articolo 32b
 
-la data della registrazione nella banca dati.
+capoverso 2 LArm, le indicazioni seguenti:
 
-2 Oltre ai dati menzionati nel capoverso 1, la DEBBWA contiene i dati seguenti:
-
-a.
-
-le circostanze che hanno portato alla revoca dell’autorizzazione;
-
-b.
-
-le circostanze che hanno giustificato il sequestro;
-
-c.
-
-altre decisioni in merito alle armi sequestrate.
-
-Art. 61
-
-Contenuto della DAWA
-(art. 32b cpv. 3 LArm)
-
-La DAWA contiene i dati seguenti:
-a.
-
-il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e
-il numero di registro delle persone che hanno ricevuto in proprietà un’arma o
-a cui è stata ritirata l’arma;
-
-b.
-
-il tipo, il fabbricante, la designazione, il calibro, il numero dell’arma, nonché
-la data dell’alienazione o del ritiro;
-
-c.
-
-la data della registrazione nella banca dati;
-
-d.
-
-le circostanze che hanno portato al ritiro dell’arma;
-
-e.
-
-altre decisioni relative ad armi sequestrate.
-
-Art. 62
-
-Contenuto della ASWA
-(art. 32b cpv. 4 LArm)
-
-La ASWA contiene i dati seguenti:
+26
 
 24
 
 a.
 
-il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo, la
-cittadinanza e il numero di registro di vittime, autori di reati o proprietari di
-armi, in relazione con reati;
+il fabbricante;
 
 b.
 
-il tipo, il fabbricante, la designazione, il calibro, il numero dell’arma, nonché
-la data dell’alienazione;
+il calibro.
 
-c.
-
-il genere di munizioni;
-
-d.
-
-la data della registrazione nella banca dati;
-
-e.
-
-le circostanze che hanno portato alla confisca dell’arma.
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010
+(RU 2010 2827).
 
 Ordinanza sulle armi
 
-Art. 63
-
 514.541
 
-Comunicazione dei dati della DEWA, della DEWS, della
-DEBBWA, della DAWA e della ASWA
-(art. 31c e 32c LArm)
-
-1 I dati della DEWA, della DEBBWA e della ASWA possono essere comunicati alle
-
-seguenti autorità per l’adempimento dei loro compiti legali:
-a.
-
-alle autorità competenti dello Stato di domicilio o d’origine;
-
-b.
-
-agli uffici doganali;
-
-c.
-
-ad altre autorità giudiziarie e amministrative, polizia compresa;
-
-d.
-
-alle autorità straniere di polizia, di perseguimento penale e di sicurezza, nonché agli uffici di Europol e Interpol.
-
-2 I dati della DEWS sono comunicati alle autorità competenti dello Stato di domi-
-
-cilio.
-3 Le seguenti autorità possono consultare, per mezzo di una procedura di richiamo, i
-
-dati della DEWA, della DEBBWA e della DAWA per l’adempimento dei loro
-compiti legali:
-a.
-
-le autorità di polizia;
-
-b.
-
-gli uffici doganali.
-
+Art. 61 a 6327
 Art. 64
 
 Comunicazione dei dati della DEWA, della DEWS, della
@@ -1861,12 +1823,6 @@ i.
 
 la persona interessata ha il diritto di essere informata sui dati che la riguardano;
 
-25
-
-514.541
-
-Equipaggiamento
-
 j.
 
 la sicurezza dei dati è garantita;
@@ -1880,22 +1836,35 @@ Art. 65
 
 Diritti degli interessati
 
-I diritti degli interessati sono retti dalle legge federale del 19 giugno 19929 sulla
+I diritti degli interessati sono retti dalle legge federale del 19 giugno 199228 sulla
 protezione dei dati.
-Art. 66
+Art. 6629
 
 Durata della conservazione dei dati
 (art. 32c cpv. 4 LArm)
 
-Sono cancellati dalla DEWA, dalla DEWS, dalla DEBBWA, dalla DAWA e dalla
-ASWA i dati riguardanti le persone:
-a.
+1 I dati della DEWA, della DEWS, della DEBBWA, della DAWA e dell’ASWA
 
-il cui decesso è annunciato da un’autorità;
+sono conservati per 50 anni.
 
-b.
+27
+28
+29
 
-che hanno compiuto 90 anni.
+Abrogati dal n. I dell'O del 4 giu. 2010, con effetto dal 28 lug. 2010 (RU 2010 2827).
+RS 235.1
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010
+(RU 2010 2827).
+
+25
+
+514.541
+
+Equipaggiamento
+
+2 I dati del sistema d’informazione cantonale relativo all’acquisizione di armi da
+
+fuoco sono conservati per almeno 30 anni.
 
 Capitolo 11: Disposizioni finali
 Art. 67
@@ -1931,17 +1900,6 @@ Armi.
 
 2 La revoca o il rifiuto di autorizzazioni cantonali nonché la confisca di armi vanno
 comunicati immediatamente all’Ufficio centrale Armi indicandone i motivi.
-
-9
-
-26
-
-RS 235.1
-
-Ordinanza sulle armi
-
-514.541
-
 3 Il rilascio e la revoca di una patente di commercio di armi vanno comunicati
 
 immediatamente all’Ufficio centrale Armi. Quest’ultimo informa la Segreteria di
@@ -1961,6 +1919,12 @@ Corpo delle guardie di confine, i competenti servizi dell’amministrazione mili
 comunicano all’Ufficio centrale le seguenti indicazioni relative alle persone che
 hanno ricevuto in proprietà un’arma, una parte essenziale di arma o una parte di
 arma appositamente costruita o a cui è stata ritirata l’arma personale o l’arma personale in prestito:
+26
+
+Ordinanza sulle armi
+
+514.541
+
 a.
 
 il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e
@@ -2002,13 +1966,6 @@ Autorizzazioni eccezionali
 possono essere rilasciate soltanto in singoli casi motivati per iscritto, per una determinata persona e di norma per una sola arma, una sola parte essenziale di arma, una
 sola parte appositamente costruita ai sensi dell’articolo 5 capoverso 1 lettera a LArm
 o un solo accessorio di un determinato tipo di arma. Tali autorizzazioni vanno limitate nel tempo; le autorizzazioni possono essere vincolate a oneri.
-
-27
-
-514.541
-
-Equipaggiamento
-
 2 I Cantoni rilasciano autorizzazioni eccezionali in particolare per:
 
 a.
@@ -2035,7 +1992,12 @@ b.
 il committente è in possesso di un’autorizzazione eccezionale per le armi, le
 parti essenziali o gli accessori di armi in questione.
 
+27
+
+514.541
 Art. 72
+
+Equipaggiamento
 
 Abrogazione e modifica del diritto vigente
 
@@ -2052,7 +2014,7 @@ La presente ordinanza entra in vigore il 12 dicembre 2008.
 
 Ordinanza sulle armi
 
-Allegato 1
+Allegato 130
 (art. 55)
 
 Emolumenti riscossi per le pratiche relative ad autorizzazioni,
@@ -2063,33 +2025,28 @@ Fr.
 
 a.
 
-b.
-c.
-
-d.
-e.
-f.
-
-g.
+30
 
 permesso d’acquisto di armi:
-1. armi a gas e scacciacani con dispositivo di lancio per pezzi
-pirotecnici
+1. ...
 2. spray per l’autodifesa
 3. armi da fuoco
 4. altre armi
 5. parti essenziali di armi
 
 20.—
-20.—
 50.—
 50.—
 20.—
+
+b.
 
 proroga dell’autorizzazione per l’introduzione nel territorio
 svizzero nonché del permesso d’acquisto di armi
 
 20.—
+
+c.
 
 autorizzazione eccezionale per acquisto, mediazione e introduzione
 nel territorio svizzero di:
@@ -2100,7 +2057,7 @@ ordinanza
 4. armi secondo l’articolo 5 capoverso 1 lettera a LArm
 5. parti essenziali di armi e parti di armi appositamente costruite
 secondo l’articolo 5 capoverso 1 lettere a e b LArm
-6. armi secondo l’articolo 5 capoverso 1 lettera d LArm
+6. armi secondo l’articolo 5 capoverso 1 lettera f LArm
 7. armi secondo l’articolo 5 capoverso 1 lettera b LArm
 8. accessori di armi
 
@@ -2109,15 +2066,21 @@ secondo l’articolo 5 capoverso 1 lettere a e b LArm
 150.—
 100.—
 
+d.
+
 autorizzazione eccezionale per il tiro a raffica
 (art. 5 cpv. 4 LArm)
 
 100.—
 
+e.
+
 autorizzazione eccezionale per i cittadini di determinati Stati
 (art. 7 cpv. 2 LArm)
 
 150.—
+
+f.
 
 autorizzazione eccezionale per la fabbricazione, la modifica e le
 trasformazioni vietate (senza i costi effettivi secondo fatturazione
@@ -2126,15 +2089,13 @@ dell’organo abilitato a eseguire l’esame)
 
 100.—
 
-attestazione dell’Ufficio centrale Armi (art. 6b cpv. 3 e 9a cpv. 2
-LArm)
-
+20.—
 50.—
-
-20.—
-20.—
 50.—
 150.—
+
+Aggiornato dal n. II cpv. 1 dell'O del 4 giu. 2010, in vigore dal 28 lug. 2010
+(RU 2010 2827).
 
 29
 
@@ -2144,11 +2105,20 @@ Equipaggiamento
 
 Fr.
 
+g.
+
+attestazione dell’Ufficio centrale Armi (art. 6b cpv. 3 e 9a cpv. 2
+LArm)
+
+50.—
+
 h.
 
-i.
-
-j.
+patente di commercio di armi:
+1. esame pratico
+2. esame teorico
+3. rilascio
+4. adeguamento di un’autorizzazione già rilasciata
 
 150.—
 150.—
@@ -2166,9 +2136,9 @@ permesso di porto di armi:
 50.—
 20.—
 
-sequestro e custodia di armi:
-1. per arma
-2. custodia per singolo caso e in base all’onere
+i.
+
+j.
 
 200.—
 max. 5000.—
@@ -2252,37 +2222,47 @@ proroga della validità della carta europea d’arma da fuoco
 
 100.—
 
+p.
+q.
+
+30
+
+sequestro e custodia di armi:
+1. per arma
+2. custodia per singolo caso e in base all’onere
+
+Ordinanza sulle armi
+
+514.541
+Fr.
+
+x.
+
 iscrizione dell’autorizzazione nella carta europea d’armi da fuoco
 (art. 25a cpv. 2 LArm)
 
 50.—
 
+y.
+
 rilascio di una bolletta di scorta (art. 44 cpv. 1)
 
 50.—
 
-p.
-q.
-
-x.
-y.
-
-30
-
-patente di commercio di armi:
-1. esame pratico
-2. esame teorico
-3. rilascio
-4. adeguamento di un’autorizzazione già rilasciata
-
-Ordinanza sulle armi
+31
 
 514.541
+
+Equipaggiamento
+
 Allegato 2
 (art. 1 e 26 cpv. 1 lett. c)
 
 Sostanze irritanti
 Sono considerate sostanze irritanti:
+
+32
+
 a.
 
 CA (cianuro di bromobenzile);
@@ -2293,77 +2273,29 @@ CS (o-clorobenzilidenmalononitrile);
 
 c.
 
-CN (ω-cloroacetofenone);
+CN (-cloroacetofenone);
 
 d.
 
 CR (dibenzo(b,f)-1,4-oxazepina).
 
+514.541
+
+Ordinanza sulle armi
+
+Allegato 331
+(art. 40 cpv. 4)
+
 31
+
+Abrogato dal n. II cpv. 2 dell'O del 4 giu. 2010, con effetto dal 28 lug. 2010
+(RU 2010 2827).
+
+33
 
 514.541
 
 Equipaggiamento
-
-Allegato 3
-(art. 40 cpv. 4)
-
-Accordi di associazione alla normativa di Schengen
-Gli accordi di associazione alla normativa di Schengen comprendono:
-
-10
-11
-12
-13
-14
-
-32
-
-a.
-
-l’Accordo del 26 ottobre 200410 tra la Confederazione Svizzera, l’Unione
-europea e la Comunità europea riguardante l’associazione della Svizzera
-all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
-(AAS);
-
-b.
-
-l’Accordo del 26 ottobre 200411 sotto forma di scambio di lettere tra il
-Consiglio dell’Unione europea e la Confederazione Svizzera concernente i
-comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
-esecutivi;
-
-c.
-
-l’Accordo del 17 dicembre 200412 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
-sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
-determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-
-d.
-
-l’Accordo del 28 aprile 200513 tra la Confederazione Svizzera e il Regno di
-Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
-dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
-che istituisce la Comunità europea;
-
-e.
-
-il Protocollo del 28 febbraio 200814 tra la Confederazione Svizzera, l’Unione
-europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
-del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
-l’Unione europea e la Comunità europea riguardante l’associazione della
-Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo
-dell’acquis di Schengen.
-
-RS 0.360.268.1
-RS 0.360.268.10
-RS 0.360.598.1
-RS 0.360.314.1
-RS 0.360.514.1
-
-514.541
-
-Ordinanza sulle armi
 
 Allegato 4
 (art. 72)
@@ -2373,70 +2305,24 @@ I
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 21 settembre 199815 sulle armi, gli accessori di armi e le
+ordinanza del 21 settembre 199832 sulle armi, gli accessori di armi e le
 munizioni;
 
 2.
 
-ordinanza del DFGP del 1° febbraio 200216 sulle munizioni vietate.
+ordinanza del DFGP del 1° febbraio 200233 sulle munizioni vietate.
 
 II
 Le ordinanze qui appresso sono modificate come segue:
+...34
 
-1. Ordinanza ISIS del 30 novembre 200117
-Ingresso
-...
-Art. 4 cpv. 1 lett. d, 2 lett. fbis, gbis e gter, nonché 3
-...
-Art. 10 cpv. 2bis lett. b
-...
-Art. 13 cpv. 1 frase introduttiva e 6
-...
-Art. 15 cpv. 2
-...
-Art. 17 cpv. 4
-...
-15
-16
-17
-
-[RU 1998 2549, 2001 1009, 2002 319 n. II 2671, 2003 5143, 2005 2695 n. II 4, 2007
-1469 all. 4 n. 11]
-[RU 2002 258]
-RS 120.3. Le modifiche qui appresso sono inserite nell’O menzionata.
-
+32
 33
-
-514.541
-
-Equipaggiamento
-
-Allegato
-...
-
-2. Ordinanza del 25 febbraio 199818 concernente il materiale bellico
-Sostituzione di un’espressione
-Nell’intero testo, ad eccezione dell’allegato 1, l’espressione «armi da fuoco portatili
-e armi corte da fuoco» è sostituita con «armi da fuoco».
-Art. 6a
-...
-Allegato 3
-...
-
-3. Ordinanza del 25 giugno 199719 sul controllo dei beni a
-duplice impiego
-Sostituzione di un’espressione
-Nell’intero testo l’espressione «armi da fuoco portatili e armi corte da fuoco» è
-sostituita con «armi da fuoco».
-Art. 13 cpv. 1 lett. k e 3
-...
-Allegato 6
-...
-
-18
-19
+34
 
 34
 
-RS 514.511. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 946.202.1. Le modifiche qui appresso sono inserite nell’O menzionata.
+[RU 1998 2549, 2001 1009, 2002 319 n. II 2671, 2003 5143, 2005 2695 n. II 4,
+2007 1469 all. 4 n. 11]
+[RU 2002 258]
+Le modifiche possono essere consultate alla RU 2008 5525.
