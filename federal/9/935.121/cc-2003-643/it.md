@@ -4,8 +4,8 @@ sr: "935.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/643"
 title: "Ordinanza del 26 novembre 2003 della legge federale sulla promozione del settore alberghiero"
 lang: "it"
-version: "2003-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/643/20031215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-643-20031215-it-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/643/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-643-20100801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ del settore alberghiero
 
 935.121
 
-del 26 novembre 2003 (Stato 9 dicembre 2003)
+del 26 novembre 2003 (Stato 1° agosto 2010)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 20 giugno 20031 sulla promozione del settore alberghiero
@@ -89,7 +89,7 @@ Art. 6
 
 Perdite sui mutui
 
-1 Il Segretariato di Stato dell’economia (seco) decide, d’intesa con l’Amministra-
+1 La Segreteria di Stato dell’economia (SECO)2 decide, d’intesa con l’Amministra-
 
 zione federale delle finanze, circa l’assunzione da parte della Confederazione,
 conformemente all’articolo 14 capoverso 3 della legge, delle perdite sui mutui.
@@ -125,17 +125,26 @@ l’accettazione o la modifica dello statuto e del regolamento della Società so
 
 Dipartimento federale dell’economia (Dipartimento) il diritto di esaminare gli affari
 della Società e gli consegna i rapporti annuali.
-4 Quale organo di controllo è designata una società fiduciaria qualificata e indipen-
-
-dente. La scelta è operata dall’assemblea generale d’intesa con il Dipartimento.
 
 2
 
-Promozione del settore alberghiero – O
+2
 
-Art. 9
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
+
+Promozione del settore alberghiero. O
 
 935.121
+
+4 Quale organo di controllo è designata una società fiduciaria qualificata e indipen-
+
+dente. La scelta è operata dall’assemblea generale d’intesa con il Dipartimento.
+5 Il personale della Società è assunto secondo le disposizioni del Codice delle obbli-
+
+gazioni3.4
+Art. 9
 
 Amministrazione
 
@@ -189,23 +198,33 @@ Art. 12
 
 Diritto previgente: abrogazione
 
-L’ordinanza d’esecuzione del 23 dicembre 19662 della legge federale per il promovimento del credito all’industria alberghiera e alle stazioni climatiche è abrogata.
-Art. 13
+L’ordinanza d’esecuzione del 23 dicembre 19665 della legge federale per il promovimento del credito all’industria alberghiera e alle stazioni climatiche è abrogata.
 
-Entrata in vigore
+3
+4
+5
 
-La presente ordinanza entra in vigore il 15 dicembre 2003.
-
-2
-
+RS 220
+Introdotto dal n. 8 dell'all. 3 all'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
 [RU 1966 1707, 1976 71, 1978 1717, 1993 1789, 2000 187 art. 22 cpv. 1 n. 24]
 
 3
 
 935.121
+Art. 13
 
 Servizi
 
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 15 dicembre 2003.
+
+4
+
+Promozione del settore alberghiero. O
+
+935.121
 Allegato
 
 Regioni turistiche
@@ -252,7 +271,8 @@ Il Cantone di Nidvaldo.
 Nel Cantone di Glarona
 –
 i Comuni di Braunwald e Glarona,
-– i Comuni delle regioni Glarner Hinterland Sernftal e Kerenzerberg
+–
+i Comuni delle regioni Glarner Hinterland Sernftal e Kerenzerberg
 (i Comuni di Filzbach, Mühlehorn e Obstalden).
 
 8.
@@ -271,11 +291,11 @@ Nel Cantone di Friburgo
 Nel Cantone di Soletta
 – i Comuni di Balm bei Günsberg e Oberdorf.
 
-4
-
-Promozione del settore alberghiero – O
+5
 
 935.121
+
+Servizi
 
 11.
 
@@ -325,7 +345,7 @@ Il Cantone del Ticino.
 20.
 
 Nel Cantone di Vaud
-– i distretti d’Aubonne, Cossonay, Echallens, Moudon Orbe, Oron, e
+– i distretti d’Aubonne, Cossonay, Echallens, Moudon, Orbe, Oron, e
 Pays-d’Enhaut,
 – i Comuni rivieraschi dei laghi Lemano, di Morat, di Neuchâtel e di
 Joux.
@@ -347,10 +367,4 @@ Nel Cantone del Giura
 – le regioni delle Franches-Montagnes, Clos du Doubs e Baroche,
 – i Comuni di St-Ursanne e Porrentruy.
 
-5
-
-935.121
-
 6
-
-Servizi
