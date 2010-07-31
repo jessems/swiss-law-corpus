@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordonnance-cadre du 20 décembre 2000 relative à la loi sur le personnel de la Confédération (Ordonnance-cadre LPers)"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20100701-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance-cadre
 relative à la loi sur le personnel de la Confédération
 (Ordonnance-cadre LPers)
-du 20 décembre 2000 (Etat le 1er juillet 2010)
+du 20 décembre 2000 (Etat le 1er août 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 32e, al. 3, et 37 de la loi du 24 mars 2000 sur le personnel de la
@@ -285,8 +285,8 @@ b.
 cadres supérieurs;
 
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 26 sept. 2003 relative aux conditions
-de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er nov. 2003
-(RO 2003 3669).
+de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le
+1er nov. 2003 (RO 2003 3669).
 RS 220
 
 Loi sur le personnel de la Confédération – Ordonnance-cadre
@@ -327,8 +327,10 @@ des EPF exerçant des fonctions similaires;
 b.
 
 les employés engagés dans des projets d’enseignement ou de recherche et les
-personnes travaillant à des projets financés par des tiers.
+personnes travaillant à des projets financés par des tiers;
 
+c.15 les membres du détachement d’exploration de l’armée: le contrat de durée
+déterminée peut être prolongé pour une durée maximale de dix ans.
 2 Les employeurs établissent une liste des contrats de travail relevant de l’al. 1. Ils
 rendent compte de ces contrats conformément à l’art. 4.
 
@@ -344,6 +346,7 @@ formation professionnelle s’élève à 38 000 francs par an au minimum.
 
 13
 14
+15
 
 a.
 
@@ -357,6 +360,8 @@ Introduit par le ch. I de l’O du 18 déc. 2002 (RO 2003 240). Nouvelle teneur 
 ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010 (RO 2010 2209).
 Introduit par le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2209).
+Introduite par le ch. I de l'O du 18 juin 2010, en vigueur depuis le 1er août 2010
+(RO 2010 2819).
 
 5
 
@@ -370,12 +375,12 @@ Temps de travail et vacances
 
 1 Le temps de travail maximum est déterminé par la loi du 8 octobre 1971 sur la
 
-durée du travail15 ou par les art. 9 ss de la loi du 13 mars 1964 sur le travail16 et les
-art. 22 ss de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail17.
+durée du travail16 ou par les art. 9 ss de la loi du 13 mars 1964 sur le travail17 et les
+art. 22 ss de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail18.
 2 La durée de vacances minimale est régie par les art. 329 ss du code des obliga-
 
-tions18.
-Art. 919
+tions19.
+Art. 920
 
 Congé de maternité
 (art. 17, al. 2, LPers)
@@ -394,15 +399,15 @@ quatre mois au minimum si elle justifie de plus d’une année de service.
 
 2 Les dispositions de la loi fédérale du 25 septembre 1952 sur les allocations pour
 
-perte de gain20 ou des lois cantonales sont réservées.
-Art. 1021
+perte de gain21 ou des lois cantonales sont réservées.
+Art. 1022
 
 Allocations familiales et allocations complémentaires
 (art. 31, al. 1, LPers)
 
 1 L’employeur octroie à l’employé l’allocation familiale prévue par la loi du 24 mars
 
-2006 sur les allocations familiales (LAFam)22.
+2006 sur les allocations familiales (LAFam)23.
 2 Si l’allocation familiale est inférieure au montant correspondant indiqué à l’al. 3,
 
 l’employeur verse à l’employé des allocations complémentaires conformément aux
@@ -412,7 +417,6 @@ allocations complémentaires.
 
 un montant annuel minimal de:
 
-15
 16
 17
 18
@@ -420,6 +424,7 @@ un montant annuel minimal de:
 20
 21
 22
+23
 
 6
 
