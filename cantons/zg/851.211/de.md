@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "851.211"
 title: "Gesetz über die Förderung von preisgünstigem Wohnraum"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/101748/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/101750/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19796"
 format: "pdf"
 ---
@@ -31,68 +31,90 @@ auch altersgerechtem Wohnraum, insbesondere für Familien, Haushalte
 mit geringem Einkommen, Menschen mit Behinderung sowie bedürftige
 Betagte;
 b) den Bau und den Erwerb von Wohneigentum für Personen, welche über
-ein mittleres Einkommen verfügen.
-§2
-Geltungsbereich
-1
-Das Gesetz gilt für alle Arten von Wohnraum im Kanton Zug, namentlich für Miet- und Eigentumswohnungen sowie Einfamilienhäuser.
+ein mittleres Einkommen verfügen;
+c) alternative Wohnformen von Personen, die das ordentliche oder flexible
+AHV-Rentenalter4) erreicht haben.5)
+
 GS 27, 699
 BGS 111.1
 3)
 Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 381); in Kraft am 1. Jan. 2008.
+4)
+SR 831.10
+5)
+Fassung gemäss Änderung vom 6. Mai 2010 (GS 30, 537); in Kraft am 1. Aug. 2010.
 1)
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2010 – 11
 
 851.211
+Die Einwohnergemeinden fördern solchen Wohnraum durch
+a) Erwerb von Land und Liegenschaften und Abgabe im Baurecht an gemeinnützige Bauträger;
+b) Realisierung eigener Bauvorhaben.1)
+3
+
+§2
+Geltungsbereich
+1
+Das Gesetz gilt für alle Arten von Wohnraum im Kanton Zug, namentlich für Miet- und Eigentumswohnungen sowie Einfamilienhäuser.
 2
 Als Wohnraum gelten alle ständig dem Wohnen dienenden Räume und
 damit verbundene individuelle und gemeinschaftliche Einrichtungen.
 3
 Das Gesetz gilt nicht für Zweit- und Ferienwohnungen.
-
-§3
-Kostenlimiten
-Der Regierungsrat legt die Kostenlimiten und die baulichen Anforderungen für die Erstellung, die Erneuerung, den Erwerb und die Erhaltung bestehenden Wohnraums fest.
+§ 31)
+Anlagekostenlimiten
+Der Regierungsrat legt die Anlagekostenlimiten und die baulichen Anforderungen fest für
+a) die Erstellung, die Erneuerung, den Erwerb und die Erhaltung bestehenden Wohnraums sowie
+b) die nach § 8a geförderten Wohnungen, wobei die marktüblichen Mietzinse vergleichbarer Wohnungen nicht überstiegen werden dürfen.
 §4
-Wegfall der Beiträge
+Wegfall der Vergünstigung
 1
 Die Einhaltung der massgebenden Einkommens-, Vermögens-, Belastungs- und Belegungsvorschriften wird periodisch überprüft. Die Betroffenen
 haben dem Amt für Wohnungswesen entsprechende Auskünfte zu erteilen.
 2
 Sind diese Vorschriften nicht mehr eingehalten, so wird die Ausrichtung
-der Beiträge eingestellt.
+der Vergünstigungen gemäss §§ 6 Abs. 1 Bst. a und b sowie 13 Bst. a eingestellt.1)
 §5
 Zweckentfremdungsverbot
 1
 Während der Dauer der Hilfe darf der geförderte Wohnraum für keine
 anderen als für Wohnzwecke verwendet werden.
 2
-Während dieser Dauer wird dem Kanton für den geförderten Wohnraum
-nach § 9 Bst. b bzw. § 13 Bst. a zur Sicherung der Zweckerhaltung ein Kaufund Vorkaufsrecht in der Höhe des jeweiligen Ertragswerts eingeräumt.
+Während der Dauer wird dem Kanton für den geförderten Wohnraum
+nach §§ 8a, 9 Bst. b bzw. 13 Bst. a dieses Gesetzes zur Sicherung der
+Zweckerhaltung ein Kauf- und Vorkaufsrecht in der Höhe des jeweiligen
+Ertragswerts eingeräumt.1)
+1)
+
+2
+
+Fassung gemäss Änderung vom 6. Mai 2010 (GS 30, 537); in Kraft am 1. Aug. 2010.
+
+851.211
 3
 Das Kauf- und Vorkaufsrecht kann den Gemeinden sowie Organisationen des gemeinnützigen Wohnungsbaus abgetreten werden.
 4
 Das Zweckentfremdungsverbot sowie das damit verbundene Kauf- und
 Vorkaufsrecht sind als öffentlich-rechtliche Eigentumsbeschränkung im
 Grundbuch anzumerken.1)
+
 2. Abschnitt
 Förderung preisgünstiger Mietwohnungen
 §6
 Förderungsinstrumente
+1
 Zur Förderung werden eingesetzt:
 a) nicht rückzahlbare Beiträge zur Verbilligung der Mietzinse von neu
 erstellten, erworbenen, erneuerten oder bestehenden Wohnungen;
-b) zinslose Darlehen als Starthilfe für gemeinnützige Bauträger.
-1)
-
+b) Darlehen für den Erwerb von Bauland, Liegenschaften, Wohnungen und
+Baurechten;2)
+c) zinslose Projektdarlehen als Starthilfe für gemeinnützige Bauträger.
 2
-
-Die Eigentumsbeschränkung wurde gemäss Art. 962 Abs. 2 ZGB vom EJPD am 22. Nov. 2004 genehmigt.
-
-851.211
+Der Regierungsrat kann zur Förderung von preisgünstigen Wohnungen
+einen Beirat einsetzen, welcher insbesondere zur Beschaffung von geeigneten Objekten beigezogen wird.2)
 §7
 Beiträge zur Verbilligung der Mietzinse
 1
@@ -108,59 +130,138 @@ d) der Mietzins in Funktion der Liegenschaftskosten festgelegt wird.
 Der Regierungsrat bestimmt:
 a) die massgebenden Einkommens- und Vermögensgrenzen der Mieterinnen
 und Mieter;
+1)
+2)
+
+Die Eigentumsbeschränkung wurde gemäss Art. 962 Abs. 2 ZGB vom EJPD am 22. Nov. 2004 genehmigt.
+Fassung gemäss Änderung vom 6. Mai 2010 (GS 30, 537); in Kraft am 1. Aug. 2010.
+
+3
+2. A. – 1. 8. 2010 – 11
+
+851.211
 b) die Grenze der Wohnkostenbelastung und bei welchen Einkommenslimiten sie in Kraft gesetzt wird;
 c) die minimale Anzahl Bewohnerinnen und Bewohner für die verschiedenen Wohnungstypen;
 d) die anrechenbaren Liegenschaftenkosten.
 3
 Die Gemeinden können weitere Beiträge zur Senkung der Mietkosten
 leisten.
+4
+Der Regierungsrat kann für die Mietwohnungen Belegungsvorschriften
+erlassen.1)
 §8
 Beiträge für bestehende Wohnungen
 1
-Bei einem Mangel an günstigen Wohnungen kann der Kanton zur Senkung der Mietkosten nicht rückzahlbare Beiträge für bestehende Wohnungen
-ausrichten, sofern die Voraussetzungen nach § 7 erfüllt sind. Die Beiträge
-werden im Rahmen von objektgebundenen Leistungsvereinbarungen mit
-Bauträgern gewährt.
+Bei einem Mangel an günstigen Wohnungen kann der Kanton zur Senkung der Mietkosten nicht rückzahlbare Beiträge ausrichten für Wohnungen,
+welche nach dem WEG2)/WFG nicht mehr beitragsgefördert sind, sofern die
+Voraussetzungen nach § 7 erfüllt sind. Die Beiträge werden im Rahmen von
+objektgebundenen Leistungsvereinbarungen mit Bauträgern gewährt.1)
 2
 Die Leistungsvereinbarungen enthalten:
 a) Art, Umfang und Abgeltung der von den Wohnbauträgern zu erbringenden Leistungen;
 b) Modalitäten über die periodische Berichterstattung sowie der Zweckerhaltungs- und Qualitätskontrolle.
-§9
-Höhe der Beiträge
-Der Kanton kann jährlich einen nicht rückzahlbaren Beitrag gewähren für
-Wohnungen, welche:
-3
-2. A. – 1. 1. 2008 – 3
-
-851.211
-a) von Bund und Kanton gefördert werden, von höchstens 0,6 % der Anlagekosten. Bei höheren kantonalen Einkommens- und Vermögensgrenzen
-nach § 9 gewährt der Kanton für Wohnungen ohne Bundeshilfe einen
-nicht rückzahlbaren Beitrag von höchstens 1,8 % der Anlagekosten;
-b) ohne Bundeshilfe gefördert werden, von höchstens 1,8 % der Anlagekosten;
-c) mit objektgebundenen Leistungsvereinbarungen gefördert werden, von
-höchstens 1,2 % der Anlagekosten.
-§ 10
-Weitergabe der Beiträge
-Die Eigentümerinnen und Eigentümer sowie die Baurechtsberechtigten
-sind verpflichtet, die erhaltenen Leistungen in Form von Zinsvergünstigungen an die Mieterinnen und Mieter weiterzugeben.
-§ 11
-Dauer der Beiträge
-1
-Die Beiträge nach § 9 Bst. a und b werden in der Regel für 20, höchstens
-aber für 25 Jahre gewährt. Bei vorzeitiger Beendigung der Bundeshilfe entscheidet das Amt für Wohnungswesen über die Weiterführung der kantonalen
-Leistungen.
-2
-Die Leistungsvereinbarungen für die Beiträge nach § 8 werden für
-höchstens 10 Jahre abgeschlossen.
-§ 12
+§ 8a1)
 Darlehen
 1
+Der Kanton kann zur Förderung von preisgünstigem Wohnraum zinslose oder zinsvergünstigte Darlehen gewähren
+a) für den Erwerb von Bauland, Liegenschaften und Wohnungen an Gemeinden oder an gemeinnützige Bauträger sowie
+b) für den Erwerb von Baurechten durch gemeinnützige Bauträger von
+Dritten mit Ausnahme von Gemeinden.
+2
+Die Darlehen sind grundpfandrechtlich sicherzustellen.
+3
+Für die mit Darlehen geförderten Objekte gelten die Bestimmungen des
+WFG. Sie dürfen die Anlagekostengrenze nach § 3 WFG nicht übersteigen.
+Objekte, welche im Rahmen der Vorprüfung durch das Amt für Wohnungswesen diese Voraussetzungen nicht erfüllen, sind von der Förderung ausgeschlossen.
+1)
+2)
+
+4
+
+Fassung gemäss Änderung vom 6. Mai 2010 (GS 30, 537); in Kraft am 1. Aug. 2010.
+SR 843
+
+851.211
+4
+Die Mietzinse sind während der Dauer der Förderung nach den Kosten
+gemäss WFG festzulegen.
+5
+Rückzahlungen von Darlehen sind wieder für die Wohnraumförderung
+im Sinn dieses Gesetzes zu verwenden.
+
+§ 8b1)
+Höhe und Verzinsung der Darlehen
+1
+Die Darlehen werden nach der Höhe der Anlagekosten festgelegt und
+entsprechen der Differenz der tatsächlichen Anlagekosten zu den WFGAnlagekosten nach § 3.
+2
+Wenn die Voraussetzungen gemäss § 7 erfüllt sind, werden die Darlehen
+zinslos oder zinsvergünstigt ausgerichtet.
+3
+Bei Wegfall der Vergünstigung haben die Eigentümerinnen und Eigentümer auf Beginn des folgenden Jahres das Darlehen nach dem Zinssatz am
+31. Dezember für variable 1. Hypotheken der Zuger Kantonalbank zu verzinsen. Führt der Wegfall der Zinsvergünstigung zu einer die definierte Obergrenze übersteigenden Mietzinsbelastung, kann auf die Verzinsung während
+höchstens vier Jahren ganz oder teilweise verzichtet werden. Der Regierungsrat legt die Grenze der Mietzinsbelastung fest.
+§ 8c1)
+Alternative Wohnformen
+Der Kanton unterstützt Projekte zur Förderung alternativer Wohnformen
+von Personen, die das ordentliche oder flexible AHV-Rentenalter1) erreicht
+haben, mit einmaligen Beiträgen. Das Amt für Wohnungswesen entscheidet
+über die Höhe des Beitrags.
+§ 91)
+Höhe der Beiträge
+Der Kanton kann jährlich einen nicht rückzahlbaren Beitrag gewähren für
+Wohnungen, welche
+a) von Bund und Kanton gefördert werden, von höchstens 0,6 % der Anlagekosten. Bei höheren kantonalen Einkommens- und Vermögensgrenzen
+gewährt der Kanton für Wohnungen ohne Bundeshilfe einen nicht rückzahlbaren Beitrag von höchstens 1,8 % der Anlagekosten;
+b) ohne Bundeshilfe gefördert werden, von höchstens 1,8 % der Anlagekosten;
+1)
+
+Fassung gemäss Änderung vom 6. Mai 2010 (GS 30, 537); in Kraft am 1. Aug. 2010.
+
+5
+2. A. – 1. 8. 2010 – 11
+
+851.211
+c) nach § 8 erstellt oder nach § 8a gefördert werden, von höchstens 0,6 % der
+bundesrechtlichen Anlagekosten. Der bisherige Mietzins darf nach Abzug
+des Beitrags nicht unterschritten werden. Der Regierungsrat kann die
+Höchstgrenze der Beiträge an die veränderten Verhältnisse anpassen;
+d) nach dem bisherigen WEG keine Leistungen mehr erhalten und mit
+objektgebundenen Leistungsvereinbarungen von höchstens 1,2 % der Anlagekosten gefördert werden.
+§ 101)
+Projektdarlehen
+1
 Der Kanton kann gemeinnützigen Wohnbauträgern einmalig zinslose
-Darlehen als Starthilfe für Bauvorhaben gewähren.
+Projektdarlehen als Starthilfe für Bauvorhaben gewähren.
 2
 Die Höhe der Darlehen beträgt höchstens 4 % der mutmasslichen Anlagekosten des Bauvorhabens.
 3
 Die Darlehen sind nach 10 Jahren zu amortisieren.
+§ 111)
+Weitergabe der Leistungen
+Die Eigentümerinnen und Eigentümer sowie die Baurechtsberechtigten
+sind verpflichtet, die erhaltenen Leistungen in Form von Zinsvergünstigungen an die Mieterinnen und Mieter weiterzugeben.
+§ 121)
+Dauer der Beiträge und Darlehen
+1
+Die Dauer der Beiträge beträgt
+a) 20 Jahre für nach § 9 Bst. a und b geförderte Wohnungen. Sie können
+gegenseitig jeweils für höchstens zehn Jahre verlängert werden;
+b) 20 Jahre für nach § 9 Bst. c geförderte Wohnungen. Sie können vom
+Kanton einseitig, für weitere max. 30 Jahre, anschliessend gegenseitig für
+jeweils zehn Jahre, verlängert werden;
+c) jeweils höchstens zehn Jahre für nach § 9 Bst. d geförderte Wohnungen.
+2
+Darlehen nach § 8a werden in der Regel für 30 Jahre gewährt. Sie können vom Kanton einseitig um max. weitere 20 Jahre verlängert werden. Die
+Darlehen sind innerhalb der Förderungsdauer zu amortisieren.
+
+1)
+
+6
+
+Fassung gemäss Änderung vom 6. Mai 2010 (GS 30, 537); in Kraft am 1. Aug. 2010.
+
+851.211
 3. Abschnitt
 Förderung preisgünstigen Wohneigentums
 § 13
@@ -168,9 +269,6 @@ Förderungsinstrumente
 Zur Förderung werden eingesetzt:
 a) nicht rückzahlbare Beiträge zur Senkung der Zinslasten;
 b) nicht rückzahlbare Bausparbeiträge für den Erwerb von Wohneigentum.
-4
-
-851.211
 § 14
 Beiträge
 Der Kanton kann Wohneigentümerinnen und Wohneigentümern zur Senkung der Zinslasten während der Dauer von längstens 15 Jahren nicht rückzahlbare Beiträge von jährlich höchstens 1,2 % der Anlagekosten für die
@@ -195,6 +293,10 @@ Der Regierungsrat regelt die Einzelheiten. Er legt insbesondere die Höhe
 des erforderlichen Eigenkapitals, die angemessene Wohnkostenbelastung, die
 Höchstgrenzen für Einkommen, Vermögen und Anlagekosten fest und bestimmt das angemessene Verhältnis der Zimmer zur Zahl der Bewohnerinnen
 und Bewohner.
+7
+2. A. – 1. 8. 2010 – 11
+
+851.211
 § 16
 Bausparbeiträge
 1
@@ -204,10 +306,6 @@ Höhe des Zinsbonusses bei Bausparmodellen von Banken und Sparkassen
 von höchstens Fr. 35 000.– gewähren.
 2
 Der Regierungsrat kann diese Limite veränderten Verhältnissen anpassen.
-5
-2. A. – 1. 1. 2008 – 3
-
-851.211
 § 17
 Voraussetzungen für Bausparbeiträge
 Bausparbeiträge werden gewährt, wenn:
@@ -223,38 +321,34 @@ innerhalb von 10 Jahren nach deren Ausrichtung veräussert oder zweckentfremdet 
 3
 Die Pflicht zur Rückerstattung von Beiträgen entfällt, sofern die Veräusserung an Nachkommen erfolgt und diese Nachkommen selber die Voraussetzungen von § 15 erfüllen. Die erwerbende Person übernimmt die Rechte
 und Pflichten der veräussernden Person.
-
 4. Abschnitt
 Finanzierung
 § 19
-Verpflichtungskredite
-1
+Verpflichtungskredite1)
 Der Kantonsrat beschliesst mehrjährige Verpflichtungskredite für die
-Gewährung von:
-a) nicht rückzahlbaren Beiträgen nach § 6 Bst. a und § 13 Bst. a und b;
-b) zinsgünstigen Darlehen nach § 6 Bst. b.
-2
-…1)
+Gewährung von
+a) nicht rückzahlbaren Beiträgen nach § 6 Bst. a, § 13 Bst. a und b;
+b) Darlehen nach § 6 Bst. b und c.
+1)
+
+8
+
+Fassung gemäss Änderung vom 6. Mai 2010 (GS 30, 537); in Kraft am 1. Aug. 2010.
+
+851.211
 § 20
 Gebührenfreiheit
 Anmerkungen sowie deren Änderungen im Grundbuch nach diesem Gesetz sind gebührenfrei.
-1)
-
-6
-
-Aufgehoben durch Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 381).
-
-851.211
 5. Abschnitt
 Vollzug
-
-§ 21
+§ 211)
 Vollzug
 1
-Das Amt für Wohnungswesen ist mit dem Vollzug dieses Gesetz betraut.
-Es ist zuständig, soweit nicht eine andere Behörde bestimmt ist.
+Der Regierungsrat ist für die Vergabe von Darlehen nach § 8a zuständig.
 2
-Es kann bei der Verwendung der Mittel sachliche und örtliche Prioritäten festlegen.
+Im Übrigen ist das Amt für Wohnungswesen mit dem Vollzug dieses Gesetzes betraut. Es ist zuständig, soweit nicht eine andere Behörde bestimmt ist.
+2
+Es kann bei der Verwendung der Mittel sachliche und örtliche Prioritäten festlegen und überprüft regelmässig die Wirksamkeit der Massnahmen.
 § 22
 Auskunftspflicht
 1
@@ -268,22 +362,27 @@ Die gleiche Auskunftspflicht besteht für Personen, Organe und Vertretungen von 
 Wird die Auskunftspflicht verletzt, werden Behörden durch unrichtige
 Angaben oder Unterdrückung von Tatsachen irregeführt oder wird eine solche Irreführung versucht, kann die Zusicherung oder die Ausrichtung von
 Leistungen verweigert werden; bereits erfolgte Leistungen können mit Zinsen zurückgefordert werden. Die strafrechtliche Verfolgung bleibt vorbehalten.
-
 § 23
 Mietzinskontrolle
 1
 Während der Dauer der Förderung von Wohnraum durch die öffentliche
-Hand kontrolliert das Amt für Wohnungswesen die Mietzinse.
+Hand nach § 9 dieses Gesetzes und der Dauer eines allfälligen Baurechts
+kontrolliert das Amt für Wohnungswesen die Mietzinse.1)
+1)
+
+Fassung gemäss Änderung vom 6. Mai 2010 (GS 30, 537); in Kraft am 1. Aug. 2010.
+
+9
+2. A. – 1. 8. 2010 – 11
+
+851.211
 2
 Die Mieterschaft kann jederzeit eine Überprüfung beantragen. Das Amt
 für Wohnungswesen versucht, unter den Parteien eine Einigung herbeizuführen. Kommt keine Einigung zustande, so erlässt das Amt für Wohnungswesen
 eine Verfügung.
 3
 Zur Überprüfung der Nebenkosten ist die Schlichtungsbehörde in Mietsachen nach dem Obligationenrecht zuständig.
-7
-2. A. – 1. 1. 2008 – 3
 
-851.211
 6. Abschnitt
 Schlussbestimmungen
 § 24
@@ -310,19 +409,28 @@ Wohneigentumsförderung vom 27. August 19922), welche vor Inkraftsetzung
 dieses Gesetzes eröffnet worden sind, bleibt das bisherige Recht anwendbar.
 4
 Nach Ausschöpfung des Rahmenkredits nach § 11 des Kantonsratsbeschlusses betreffend Wohnbauförderung vom 26. März 19921) werden die
-Leistungen für die Restlaufzeiten der Objekte dem Kredit gemäss § 11 des
-Kantonsratsbeschlusses betreffend Wohneigentumsförderung vom 27. August 19922) belastet.
-§ 26
-Referendum und Inkrafttreten
-Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung4) am 1. Januar 2003 in Kraft.
 
 GS 24, 43
 GS 24, 117
 3)
 GS 21, 409 (BGS 215.35)
-4)
-BGS 111.1
 1)
 2)
 
-8
+10
+
+851.211
+Leistungen für die Restlaufzeiten der Objekte dem Kredit gemäss § 11 des
+Kantonsratsbeschlusses betreffend Wohneigentumsförderung vom 27. August 19921) belastet.
+§ 26
+Referendum und Inkrafttreten
+Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung2) am 1. Januar 2003 in Kraft.
+
+1)
+2)
+
+GS 24, 117
+BGS 111.1
+
+11
+2. A. – 1. 8. 2010 – 11
