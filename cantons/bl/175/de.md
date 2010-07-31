@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/11467/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/11469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2976"
 format: "pdf"
 ---
@@ -639,7 +639,7 @@ a.
 Verfügungen letztinstanzlicher Gemeindebehörden,
 bis 1
 a . Verfügungen letztinstanzlicher Zweckverbandsorgane,
-a ter.2 Verfügungen letztinstanzlicher Burgerkorporationsorgane
+a ter .2 Verfügungen letztinstanzlicher Burgerkorporationsorgane
 b.
 Verfügungen der Bezirksbehörden,
 c.
@@ -996,6 +996,8 @@ SR 281.1
 
 175
 
+18
+
 § 46a 1
 Verjährung öffentlich-rechtlicher Geldforderungen des Kantons
 Öffentlich-rechtliche Geldforderungen des Kantons können spätestens 5 Jahre,
@@ -1014,13 +1016,24 @@ ist;
 c. solange weder die pflichtige noch die mithaftende Person in der Schweiz
 W ohnsitz oder Aufenthalt haben.
 
-18
+G.
 
 175
-
-den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...1
+Schlussbestimmungen
 
 1
+
+§ 48
+Änderung des Gemeindegesetzes
+Das Gesetz vom 28. Mai 19701 über die Organisation und die Verwaltung der
+Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...2
+§ 49
+Änderung des Steuer- und Finanzgesetzes
+Das Gesetz vom 7. Februar 1974 3 über die Staats- und Gemeindesteuern und
+den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...4
+§ 50
+Änderung des Sachversicherungsgesetzes
+Das Gesetz vom 12. Januar 19815 über die Versicherung von Gebäuden, Grundstücken und Fahrhabe (Sachversicherungsgesetz) wird wie folgt geändert: ...6
 
 4
 
@@ -1035,191 +1048,167 @@ d. der Einleitung einer Strafverfolgung.
 
 Abweichende Bestimmungen in anderen Erlassen bleiben vorbehalten.
 
-§ 472
+§ 46b2
+
+Zentrale Bewirtschaftung von Verlustscheinen der kantonalen
+Verwaltung
+1
+Die Steuerverwaltung führt die zentrale Bewirtschaftung von Verlustscheinen,
+die bei der kantonalen Verwaltung, der Strafverfolgungsbehörden sowie den
+Gerichten vorhanden sind, durch. Die einzelnen Dienststellen und Gerichte
+stellen ihr die dafür notwendigen Unterlagen zur Verfügung.
+2
+Die Steuerverwaltung kann die Bewirtschaftung von Verlustscheinen von
+öffentlich-rechtlichen Anstalten und Körperschaften des Kantons übernehmen.
+3
+Die Steuerverwaltung kann bei privaten Anbietern Informationen über die
+Bonität der Schuldner einholen. Es ist sicherzustellen, dass die Anbieter die
+Anfragen der Steuerverwaltung nicht für eigene Zwecke verwenden.
+§ 473
 Übergangsbestimmung
 Für die bei Inkrafttreten dieser Gesetzesänderung vom 10. Juni 2004 hängigen
 Verfahren gelten die bisherigen Bestimmungen.
+1
+2
+3
 
-§ 50
-Änderung des Sachversicherungsgesetzes
-Das Gesetz vom 12. Januar 19812 über die Versicherung von Gebäuden, Grundstücken und Fahrhabe (Sachversicherungsgesetz) wird wie folgt geändert: ...3
+Ergänzung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
+Ergänzung vom 11. Februar 2010 (GS 37.172), in Kraft seit 1. August 2010.
+Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
+
+85 - 1.9.2010
+
 § 51
 
-...4
+...7
 
 § 52
 Änderung des Wasserversorgungsgesetzes
-Das Gesetz vom 3. April 1967 5 über die W asserversorgung der basellandschaftlichen Gemeinden (W asserversorgungsgesetz) wird wie folgt geändert: ...6
+Das Gesetz vom 3. April 1967 8 über die W asserversorgung der basellandschaftlichen Gemeinden (W asserversorgungsgesetz) wird wie folgt geändert: ...9
 § 53
 
 Änderung des Einführungsgesetzes zum
 Landwirtschaftsgesetz
-Das Gesetz vom 8. Mai 1958 7 betreffend die Einführung des Bundesgesetzes
+Das Gesetz vom 8. Mai 1958 10 betreffend die Einführung des Bundesgesetzes
 über die Förderung der Landwirtschaft und die Erhaltung des Bauernstandes
-(LG) wird wie folgt geändert: ...8
+(LG) wird wie folgt geändert: ...11
 § 54
 
 Änderung des Einführungsgesetzes zum bäuerlichen
 Grundbesitz
-Das kantonale Einführungsgesetz vom 9. Oktober 1952 9 zum Bundesgesetz vom
-12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes wird wie folgt
-geändert: ...10
-§ 55
-Änderung des Jagdgesetzes
-Das Jagdgesetz vom 14. September 1967 11 wird wie folgt geändert: ...12
-§ 56
-Änderung des Fischereigesetzes
-Das Fischereigesetz vom 24. Juni 1981 13 wird wie folgt geändert: ...14
+Das kantonale Einführungsgesetz vom 9. Oktober 1952 12 zum Bundesgesetz
+vom 12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes wird wie
+folgt geändert: ...13
 
-G.
-
-Schlussbestimmungen
-
-§ 48
-Änderung des Gemeindegesetzes
-Das Gesetz vom 28. Mai 1970 3 über die Organisation und die Verwaltung der
-Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...4
-§ 49
-Änderung des Steuer- und Finanzgesetzes
-Das Gesetz vom 7. Februar 1974 5 über die Staats- und Gemeindesteuern und
-1
-2
-3
-4
-5
-
-Ergänzung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
-Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
-GS 24.293, SGS 180
-GS 29.690
-GS 25.427, SGS 331
-
-85 - 1.9.2010
-
-§ 57
-
-Änderung des Schulgesetzes
-
-1 GS 29.694
-2 GS 27.690, SGS 350
-3 GS 29.694
-4 Aufgehoben am 8. Januar 1998 (GS 33.331), mit Wirkung ab 1. Januar 1999.
-5 GS 23.434, SGS 455
-6 GS 29.695
-7 GS 21.323, SGS 510
-8 GS 29.696
-9 GS 20.507, SGS 512
-10 GS 29.696
-11 GS 23.527, SGS 520
-12 GS 29.696
-13 GS 27.753, SGS 530
-14 GS 29.696
+1 GS 24.293, SGS 180
+2 GS 29.690
+3 GS 25.427, SGS 331
+4 GS 29.694
+5 GS 27.690, SGS 350
+6 GS 29.694
+7 Aufgehoben am 8. Januar 1998 (GS 33.331), mit Wirkung ab 1. Januar 1999.
+8 GS 23.434, SGS 455
+9 GS 29.695
+10 GS 21.323, SGS 510
+11 GS 29.696
+12 GS 20.507, SGS 512
+13 GS 29.696
 
 19
 
 175
 
-Das Schulgesetz vom 26. April 1979 1 wird wie folgt geändert: ...2
+§ 55
+Änderung des Jagdgesetzes
+Das Jagdgesetz vom 14. September 1967 1 wird wie folgt geändert: ...2
+§ 56
+Änderung des Fischereigesetzes
+Das Fischereigesetz vom 24. Juni 1981 3 wird wie folgt geändert: ...4
+§ 57
+Änderung des Schulgesetzes
+Das Schulgesetz vom 26. April 1979 5 wird wie folgt geändert: ...6
 § 58
 Änderung des Stipendiengesetzes
-Das Gesetz vom 21. Dezember 1964 3 über die Staatsstipendien und Studiendarlehen wird wie folgt geändert: ...4
+Das Gesetz vom 21. Dezember 1964 7 über die Staatsstipendien und Studiendarlehen wird wie folgt geändert: ...8
 § 59
 Änderung des Gesundheitsgesetzes
-Das Gesundheitsgesetz vom 10. Dezember 1973 5 wird wie folgt geändert: ...6
+Das Gesundheitsgesetz vom 10. Dezember 1973 9 wird wie folgt geändert: ...10
 § 60
 
 Änderung des Verwaltungs- und Sozialversicherungsrechtspflegegesetzes
-Das Gesetz vom 22. Juni 1959 7 über die Rechtspflege in Verwaltungs- und
-Sozialversicherungssachen wird wie folgt geändert: ...8
+Das Gesetz vom 22. Juni 195911 über die Rechtspflege in Verwaltungs- und
+Sozialversicherungssachen wird wie folgt geändert: ...12
+§ 61
+Änderung des Fürsorgegesetzes
+Das Fürsorgegesetz vom 6. Mai 1974 13 wird wie folgt geändert: ...14
+§ 62
+Änderung des Alkoholfürsorgegesetzes
+Das Gesetz vom 29. April 1965 15 betreffend das Fürsorgewesen für Alkoholgefährdete wird wie folgt geändert: ...16
+
+1 GS 23.527, SGS 520
+2 GS 29.696
+3 GS 27.753, SGS 530
+4 GS 29.696
+5 GS 27.169, SGS 640
+6 GS 29.697
+7 GS 23.62, SGS 365
+8 GS 29.697
+9 GS 25.379, SGS 901
+10 GS 29.697
+11 GS 21.470, SGS 271
+12 GS 29.698
+13 GS 25.568, SGS 851
+14 GS 29.699
+15 GS 23.164, SGS 852
+16 GS 29.699
+
+85 - 1.9.2010
 
 20
 
 175
 
-§ 65
-Änderung des Gesetzes über Mietzinsbeiträge
-Das Gesetz vom 9. Dezember 1963 1 über die Ausrichtung von Mietzinsbeiträgen
-an kinderreiche Familien und Betagte in bescheidenen finanziellen Verhältnissen
-wird wie folgt geändert: ...2
-§ 66
-Änderung des Feuerschutzgesetzes
-Das Gesetz vom 12. Januar 1981 3 über den Feuerschutz wird wie folgt geändert:
-...4
-§ 67
-Änderung des Verkehrsabgabegesetzes
-Das Gesetz vom 25. Juni 1981 5 über die Verkehrsabgaben wird wie folgt geändert: ...6
-
-§ 61
-Änderung des Fürsorgegesetzes
-Das Fürsorgegesetz vom 6. Mai 1974 9 wird wie folgt geändert: ...10
-
-§ 68
-Änderung des Viehversicherungsgesetzes
-Das Gesetz vom 6. September 1982 7 über die Viehversicherung und die Tierseuchenkasse wird wie folgt geändert: ...8
-
-§ 62
-Änderung des Alkoholfürsorgegesetzes
-Das Gesetz vom 29. April 1965 11 betreffend das Fürsorgewesen für Alkoholgefährdete wird wie folgt geändert: ...12
-
-§ 69
-Änderung des kantonalen Berufsbildungsgesetzes
-Das Gesetz vom 10. Juni 1985 9 über die Berufsbildung wird wie folgt geändert:
-...10
-
 § 63
 Änderung des Gesetzes über Wohnbaubeiträge
-Das Gesetz vom 21. Mai 1953 13 über die Beitragsleistung an einfache W ohnbauten für Familien in bescheidenen finanziellen Verhältnissen und an Alterswohnungen wird wie folgt geändert: ...14
-
-§ 70
-Änderung des Abwasserbeseitigungsgesetzes
-Das Gesetz vom 22. April 1971 11 über die Abwasserbeseitigung wird wie folgt
-geändert: ...12
-
+Das Gesetz vom 21. Mai 19531 über die Beitragsleistung an einfache W ohnbauten für Familien in bescheidenen finanziellen Verhältnissen und an Alterswohnungen wird wie folgt geändert: ...2
 § 64
 Änderung des Gesetzes über Wohnbausanierungen
-Das Gesetz vom 21. Mai 1953 15 über die Beitragsleistungen an Umbauten und
+Das Gesetz vom 21. Mai 1953 3 über die Beitragsleistungen an Umbauten und
 Sanierungen zur Beschaffung zusätzlichen billigen W ohnraumes (Umbau- und
-Sanierungsaktion) wird wie folgt geändert: ...16
-1 GS 27.169, SGS 640
-2 GS 29.697
-3 GS 23.62, SGS 365
-4 GS 29.697
-5 GS 25.379, SGS 901
-6 GS 29.697
-7 GS 21.470, SGS 271
-8 GS 29.698
-9 GS 25.568, SGS 851
-10 GS 29.699
-11 GS 23.164, SGS 852
-12 GS 29.699
-13 GS 20.609, SGS 842
-14 GS 29.699
-15 GS 20.620, SGS 843
-16 GS 29.700
+Sanierungsaktion) wird wie folgt geändert: ...4
+§ 65
+Änderung des Gesetzes über Mietzinsbeiträge
+Das Gesetz vom 9. Dezember 19635 über die Ausrichtung von Mietzinsbeiträgen
+an kinderreiche Familien und Betagte in bescheidenen finanziellen Verhältnissen
+wird wie folgt geändert: ...6
+§ 66
+Änderung des Feuerschutzgesetzes
+Das Gesetz vom 12. Januar 1981 7 über den Feuerschutz wird wie folgt geändert:
+...8
+§ 67
+Änderung des Verkehrsabgabegesetzes
+Das Gesetz vom 25. Juni 1981 9 über die Verkehrsabgaben wird wie folgt geändert: ...10
+§ 68
+Änderung des Viehversicherungsgesetzes
+Das Gesetz vom 6. September 1982 11 über die Viehversicherung und die Tierseuchenkasse wird wie folgt geändert: ...12
+§ 69
+Änderung des kantonalen Berufsbildungsgesetzes
+Das Gesetz vom 10. Juni 1985 13 über die Berufsbildung wird wie folgt geändert:
+...14
 
-85 - 1.9.2010
-
-§ 71
-Änderung des Abfallgesetzes
-Das Gesetz vom 5. Dezember 1974 13 über die Verwertung und Beseitigung von
-Abfällen (Abfallgesetz) wird wie folgt geändert: ...14
-§ 72
-
-Änderung des Ladenschlussgesetzes
-
-1 GS 22.627, SGS 844
-2 GS 29.700
-3 GS 27.704, SGS 761
+1 GS 20.609, SGS 842
+2 GS 29.699
+3 GS 20.620, SGS 843
 4 GS 29.700
-5 GS 27.762, SGS 341
+5 GS 22.627, SGS 844
 6 GS 29.700
-7 GS 28.245, SGS 355
+7 GS 27.704, SGS 761
 8 GS 29.700
-9 GS 29.124, SGS 681
-10 GS 29.701
-11 GS 24.577, SGS 782
-12 GS 29.701
-13 GS 25.771, SGS 784
+9 GS 27.762, SGS 341
+10 GS 29.700
+11 GS 28.245, SGS 355
+12 GS 29.700
+13 GS 29.124, SGS 681
 14 GS 29.701
 
 21
@@ -1230,17 +1219,20 @@ Abfällen (Abfallgesetz) wird wie folgt geändert: ...14
 
 175
 
-Das Ladenschlussgesetz vom 6. September 1976 1 wird wie folgt geändert: ...2
+§ 70
+Änderung des Abwasserbeseitigungsgesetzes
+Das Gesetz vom 22. April 1971 1 über die Abwasserbeseitigung wird wie folgt
+geändert: ...2
 
 Vademekum
-
-§ 73
-Änderung des Einführungsgesetzes zum StGB
-Das Gesetz vom 30. Oktober 1941 3 betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...4
-
 Erlasstitel
 
 Verwaltungsverfahrensgesetz (VwVG BL)
+
+§ 71
+Änderung des Abfallgesetzes
+Das Gesetz vom 5. Dezember 1974 3 über die Verwertung und Beseitigung von
+Abfällen (Abfallgesetz) wird wie folgt geändert: ...4
 
 SGS-Nr.
 
@@ -1250,41 +1242,43 @@ GS-Nr.
 
 29.677
 
-§ 74
-Aufhebung bisherigen Rechts
-Das Gesetz vom 28. April 1958 5 über das Verwaltungsverfahren wird aufgehoben.
+§ 72
+Änderung des Ladenschlussgesetzes
+Das Ladenschlussgesetz vom 6. September 1976 5 wird wie folgt geändert: ...6
 
-Erlassdatum 13. Juni 1988 (LRV 1986-119)
 In Kraft seit
 
+§ 73
+Änderung des Einführungsgesetzes zum StGB
+Das Gesetz vom 30. Oktober 1941 7 betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...8
+§ 74
+Aufhebung bisherigen Rechts
+Das Gesetz vom 28. April 1958 9 über das Verwaltungsverfahren wird aufgehoben.
+§ 75
+Inkrafttreten
+Der Regierungsrat beschliesst das Inkrafttreten10 dieses Gesetzes.
+
+1 GS 24.577, SGS 782
+2 GS 29.701
+3 GS 25.771, SGS 784
+4 GS 29.701
+5 GS 26.235, SGS 541
+6 GS 29.702
+7 GS 18.592, SGS 241
+8 GS 29.702
+9 GS 21.303
+10 Vom Regierungsrat am 4. Oktober 1988 auf den 1. Januar 1989 in Kraft gesetzt.
+
+85 - 1.9.2010
+
+Erlassdatum 13. Juni 1988 (LRV 1986-119)
 1. Januar 1989
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
-§ 75
-Inkrafttreten
-Der Regierungsrat beschliesst das Inkrafttreten 6 dieses Gesetzes.
-
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
 woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
 sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-1
-2
-3
-4
-5
-6
-
-GS 26.235, SGS 541
-GS 29.702
-GS 18.592, SGS 241
-GS 29.702
-GS 21.303
-Vom Regierungsrat am 4. Oktober 1988 auf den 1. Januar 1989 in Kraft gesetzt.
-
-85 - 1.9.2010
-
 Datum
 
 GS-Nr.
@@ -1292,6 +1286,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+11.02.2010
+
+37.172
+
+01.08.2010
+
+wg. Verlustscheinbewirtschaftung
 
 26.11.2009
 
