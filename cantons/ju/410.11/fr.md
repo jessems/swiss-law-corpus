@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.11"
 title: "Loi sur l’école enfantine, l’école primaire et l’école secondaire"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/47319/fr"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/47321/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8887"
 format: "pdf"
 ---
@@ -2552,12 +2552,12 @@ la présente loi sont dites "période transitoire".
 Prolongation de
 la période
 administrative
-échéant au 31
-juillet 2009
+échéant le 31
+juillet 2010
 
 Art. 170a36) La période administrative des enseignants des classes
-enfantines, primaires et secondaires, échéant au 31 juillet 2009, est
-prolongée jusqu'au 31 juillet 2010. Demeurent réservés les cas pour
+enfantines, primaires et secondaires, échéant le 31 juillet 2010, est
+prolongée jusqu'au 31 décembre 2010. Demeurent réservés les cas pour
 lesquels, à l'entrée en vigueur du présent article, l'autorité de nomination
 a déjà informé l'enseignant concerné qu'elle entendait renoncer à ses
 services.
@@ -2826,7 +2826,9 @@ Titre introduit par le ch. l de la loi du 22 août 2007, en vigueur depuis le 1e
 35)
 Abrogé par le ch. l de la loi du 25 mars 2009, en vigueur depuis le 1er juillet 2009
 36)
-Introduit par le ch. l de la loi du 25 mars 2009, en vigueur depuis le 1er juillet 2009
+Introduit par le ch. l de la loi du 25 mars 2009, en vigueur depuis le 1er juillet 2009.
+Nouvelle teneur selon le ch. I de la loi du 19 mai 2010, en vigueur depuis le 1er août
+2010
 
 48
 
@@ -3145,7 +3147,7 @@ Situations particulières.......................................................
 Article
 SECTION 2 : Les maîtres
 Nomination ................................................................................................................ 170
-Prolongation de la période administrative échéant au 31 juillet 2009 ...................... 170a
+Prolongation de la période administrative échéant le 31 juillet 2010 ....................... 170a
 Changement de poste ............................................................................................... 171
 Mise au concours....................................................................................................... 172
 Classification, droits acquis ....................................................................................... 173
