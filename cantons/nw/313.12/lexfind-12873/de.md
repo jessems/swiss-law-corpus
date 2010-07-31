@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "313.12"
 title: "Vollzugsverordnung über die Brückenangebote für schulentlassene Jugendliche"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/66300/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/66303/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12873"
 format: "pdf"
 ---
 
-313.12 Vollzugsverordnung über die Brückenangebote für schulentlassene
-Jugendliche (Brückenangebotsverordnung)
+313.12 Vollzugsverordnung über die Brückenangebote für schulentlassene Jugendliche
+(Brückenangebotsverordnung, BrAV) 5
 vom 09. Dezember 2008 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 5 des Einführungsgesetzes vom 23.
@@ -76,7 +76,7 @@ einem Praktikumsbetrieb.
 4. Integratives Brückenangebot
 
 1 Das Integrative Brückenangebot richtet sich an Jugendliche mit noch ungenügenden Deutschkenntnissen.
-2 Der Unterricht findet an zwei Tagen je Woche statt.
+2 Der Unterricht findet an fünf Tagen je Woche statt. 5
 
 § 6
 
@@ -320,3 +320,7 @@ NG 311.1
 4
 
 A 2003, 1631; NG 312.21
+
+5
+
+Fassung gemäss Regierungsratsbeschluss vom 7. Dezember 2010, A 2010, 2179; in Kraft seit 1. August 2010
