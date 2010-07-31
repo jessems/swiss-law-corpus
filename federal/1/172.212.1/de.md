@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Organisationsverordnung vom 28. Juni 2000 für das Eidgenössische Departement des Innern (OV-EDI)"
 short: "OV-EDI"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20100101-de-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20100801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Departement des Innern
 172.212.1
 
 (OV-EDI)
-vom 28. Juni 2000 (Stand am 1. Januar 2010)
+vom 28. Juni 2000 (Stand am 1. August 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -158,7 +158,7 @@ Es übt die Aufsicht aus über die dem Bund unterstehenden gemeinnützigen
 Stiftungen.
 
 Eingefügt durch Anhang 2 Ziff. 2 der Behindertengleichstellungsverordnung vom
-19. Nov. 2003, in Kraft seit 1. Jan. 2004 (SR 151.31).
+19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4501).
 
 Organisationsverordnung für das EDI
 
@@ -213,9 +213,9 @@ Fachbehörde für die Gleichstellung der Geschlechter.
 7
 
 Fassung gemäss Art. 13 Abs. 2 der V vom 14. Okt. 2009 über Menschenrechts- und
-Antirassismusprojekte, in Kraft seit 1. Jan. 2010 (SR 151.21).
+Antirassismusprojekte, in Kraft seit 1. Jan. 2010 (AS 2009 5327).
 Eingefügt durch Anhang 2 Ziff. 2 der Behindertengleichstellungsverordnung vom
-19. Nov. 2003, in Kraft seit 1. Jan. 2004 (SR 151.31).
+19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4501).
 SR 151.3
 SR 151.31
 
@@ -250,8 +250,8 @@ Behörden und Private aus und kann Gutachten erstellen.
 
 c.
 
-Es informiert und sensibilisiert die Öffentlichkeit, indem es sich an Projekten von gesamtschweizerischer und internationaler Bedeutung beteiligt,
-Tagungen organisiert, Publikationen herausgibt und eine Dokumentationsstelle führt.
+Es informiert und sensibilisiert die Öffentlichkeit, indem es sich an Projekten von gesamtschweizerischer und internationaler Bedeutung beteiligt, Tagungen organisiert, Publikationen herausgibt und eine Dokumentationsstelle
+führt.
 
 4 Darüber hinaus erfüllt das EBG folgende besonderen Aufgaben:
 
@@ -317,8 +317,7 @@ Kulturbereich und beaufsichtigt und koordiniert ihren Vollzug.
 d.9 Es regelt den Kulturgütertransfer und führt die Fachstelle.
 e.
 
-Es betreibt und fördert Institutionen, welche der Sammlung, Erhaltung,
-Erschliessung und Vermittlung von Kulturgut dienen.
+Es betreibt und fördert Institutionen, welche der Sammlung, Erhaltung, Erschliessung und Vermittlung von Kulturgut dienen.
 
 4 Darüber hinaus erfüllt das BAK folgende besonderen Aufgaben:
 
@@ -386,7 +385,7 @@ e.
 Es erschliesst das Archivgut, wertet es aus und vermittelt den Benutzerinnen
 und Benutzern den Zugang zu den Archiven.
 Fassung gemäss Art. 28 der Kulturgütertransferverordnung vom 13. April 2005, in Kraft
-seit 1. Juni 2005 (SR 444.11).
+seit 1. Juni 2005 (AS 2005 1883).
 Aufgehoben durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5255).
 
 5
@@ -456,8 +455,7 @@ Krankheit und Unfall sowie für die ihm übertragenen Bereiche des Konsumentensc
 
 a.
 
-die Gesundheit im Sinne eines umfassenden körperlichen, geistigen und
-sozialen Wohlbefindens schützen und fördern;
+die Gesundheit im Sinne eines umfassenden körperlichen, geistigen und sozialen Wohlbefindens schützen und fördern;
 
 b.
 
@@ -480,8 +478,7 @@ Organisationsverordnung für das EDI
 
 172.212.1
 
-e.12 die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall
-gewährleisten und nachhaltig weiterentwickeln;
+e.12 die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall gewährleisten und nachhaltig weiterentwickeln;
 f.13 den Zugang der gesamten Bevölkerung zu einer umfassenden medizinischen
 Betreuung und einer qualitativ guten Pflege bei weiterhin tragbaren Gesundheitskosten sicherstellen.
 3 Zur Verfolgung dieser Ziele nimmt das BAG folgende Funktionen wahr:
@@ -489,9 +486,7 @@ Betreuung und einer qualitativ guten Pflege bei weiterhin tragbaren Gesundheitsk
 a.
 
 Es ist vorbereitend und mitwirkend tätig bei der Erarbeitung der Erlasse über
-das öffentliche Gesundheitswesen wie auch über die soziale Sicherheit
-gegenüber den Folgen von Krankheit und Unfall und beaufsichtigt und
-koordiniert ihren Vollzug, insbesondere in folgenden Bereichen:14
+das öffentliche Gesundheitswesen wie auch über die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall und beaufsichtigt und koordiniert ihren Vollzug, insbesondere in folgenden Bereichen:14
 1. Überwachung und Bekämpfung übertragbarer, stark verbreiteter oder
 bösartiger Krankheiten, namentlich auch Prävention von Suchtkrankheiten,
 2. Strahlenschutz,
@@ -501,9 +496,8 @@ Gesundheit gefährden können,
 5. Aus-, Weiter- und Fortbildung in den akademischen Medizinalberufen,
 6.15 Kranken-, Unfall- und Militärversicherung;
 
-b.16 Es steuert die Forschung auf dem Gebiet der Gesundheit, der Kranken-,
-Unfall- und Militärversicherung und der Aus-, Weiter- und Fortbildung in
-den akademischen Medizinalberufen.
+b.16 Es steuert die Forschung auf dem Gebiet der Gesundheit, der Kranken-, Unfall- und Militärversicherung und der Aus-, Weiter- und Fortbildung in den
+akademischen Medizinalberufen.
 c.17 Es wirkt mit bei der Steuerung von wichtigen gesundheits- und sozialpolitischen Prozessen und bei der Erarbeitung der dafür notwendigen Grundlagen.
 d.18 Es informiert über den Gesundheits-, Konsumenten- und Versicherungsschutz.
 
@@ -576,8 +570,7 @@ Kreise in statistischen Fragen.
 
 b.
 
-Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der
-öffentlichen Statistik vor und setzt sie um und erstellt das vierjährige statistische Mehrjahresprogramm.
+Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der öffentlichen Statistik vor und setzt sie um und erstellt das vierjährige statistische Mehrjahresprogramm.
 
 c.
 
@@ -598,11 +591,9 @@ Art. 11
 
 Bundesamt für Sozialversicherungen19
 
-1 Das
+1 Das Bundesamt für Sozialversicherungen (BSV) ist die Fachbehörde für die sozia-
 
-Bundesamt für Sozialversicherungen (BSV) ist die Fachbehörde für die
-soziale Sicherheit.
-
+le Sicherheit.
 2 Das BSV verfolgt insbesondere folgende Ziele:
 
 a.20 die soziale Sicherheit gewährleisten gegenüber den Folgen von Alter, Invalidität und Verlust der versorgenden Person sowie bei Erwerbsausfall von
@@ -761,9 +752,8 @@ Es fördert die kantonalen Universitäten, die universitären Hochschulinstituti
 
 g.
 
-Es besorgt die Anerkennung kantonaler und ausländischer gymnasialer
-Maturitäten, führt die eidgenössischen Maturitätsprüfungen durch und
-gewährt Ausbildungsbeihilfen.
+Es besorgt die Anerkennung kantonaler und ausländischer gymnasialer Maturitäten, führt die eidgenössischen Maturitätsprüfungen durch und gewährt
+Ausbildungsbeihilfen.
 
 Organisationsverordnung für das EDI
 
@@ -781,14 +771,93 @@ Der Bereich der Eidgenössischen Technischen Hochschulen (ETH-Bereich) wirkt
 bei der Vorbereitung der Hochschul-, Forschungs- und Technologiepolitik des Bundes mit.
 Art. 16a27
 
+Bereich der Eidgenössischen Technischen Hochschulen
+
+Aufgaben und Organisation des Bereichs der Eidgenössischen Technischen Hochschulen (ETH-Bereich) sind im ETH-Gesetz vom 4. Oktober 199128 und in der
+Verordnung ETH-Bereich vom 19. November 200329 geregelt.
+Art. 16b30
+
+Eidgenössische Technische Hochschule Zürich und
+Eidgenössische Technische Hochschule Lausanne
+
+Aufgaben und Organisation der Eidgenössischen Technischen Hochschule Zürich
+(ETHZ) und der Eidgenössischen Technischen Hochschule Lausanne (ETHL) sind
+im ETH-Gesetz vom 4. Oktober 199131 und in gestützt darauf erlassenen Verordnungen des ETH-Rates geregelt.
+Art. 16c32
+
+Forschungsanstalten des ETH-Bereichs
+
+Aufgaben und Organisation der folgenden vier Forschungsanstalten des ETH-Bereichs sind im ETH-Gesetz vom 4. Oktober 199133 und in gestützt darauf erlassenen
+Verordnungen des ETH-Rates geregelt:
+a.
+
+25
+26
+27
+
+28
+29
+30
+31
+32
+33
+
+Paul-Scherrer-Institut (PSI);
+
+Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4123).
+Fassung gemäss Anhang Ziff. II 3 der V vom 19. Nov. 2003 über den Bereich der
+Eidgenössischen Technischen Hochschulen, in Kraft seit 1. Jan. 2004 (AS 2004 305).
+Eingefügt durch Art. 13 Ziff. 2 der Organisationsverordnung für das Schweizerische
+Heilmittelinstitut vom 28. Sept. 2001 (AS 2001 3025). Fassung gemäss Anhang 3 Ziff. 4
+der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+SR 414.110
+SR 414.110.3
+Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+SR 414.110
+Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+SR 414.110
+
+11
+
+172.212.1
+
+Bundeskanzlei und eidgenössische Departemente
+
+b.
+
+Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft (WSL);
+
+c.
+
+Eidgenössische Materialprüfungs- und Forschungsanstalt (EMPA);
+
+d.
+
+Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz (EAWAG).
+
+Art. 16d34
+
+Schweizerisches Nationalmuseum
+
+Aufgaben und Organisation des Schweizerischen Nationalmuseums (SNM) sind im
+Museums- und Sammlungsgesetz vom 12. Juni 200935 geregelt.
+Art. 16e36
+
+Stiftung «Pro Helvetia»
+
+1 Aufgaben und Organisation der Stiftung «Pro Helvetia» sind im Bundesgesetz
+
+vom 17. Dezember 196537 betreffend die Stiftung «Pro Helvetia»geregelt.
+2 Das Personal der Pro Helvetia wird nach Obligationenrecht38 angestellt.
+
+Art. 16f39
+
 Swissmedic, Schweizerisches Heilmittelinstitut
 
-1 Die Swissmedic, Schweizerisches Heilmittelinstitut (Institut) ist die Fachbehörde
-
-für die Zulassung, für die Herstellungs- und Qualitätskontrolle sowie für die Marktüberwachung der Heilmittel. Das Institut ist dem Departement unterstellt.
-2 Aufgaben, Leistungsauftrag und -vereinbarung, Organisation und Zuständigkeiten
-
-des Instituts sind im Heilmittelgesetz vom 15. Dezember 200028 und in der Organisationsverordnung vom 28. September 200129 für das Schweizerische Heilmittelinstitut geregelt.
+Aufgaben und Organisation von Swissmedic, dem Schweizerischen Heilmittelinstitut, sind im Heilmittelgesetz vom 15. Dezember 200040 und in der Organisationsverordnung vom 28. September 200141 für das Schweizerische Heilmittelinstitut geregelt.
 
 4. Kapitel: Schlussbestimmungen
 Art. 17
@@ -800,64 +869,57 @@ Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Februar 198830 über das Büro für die Gleichstellung von
+Die Verordnung vom 24. Februar 198842 über das Büro für die Gleichstellung von
 Frau und Mann wird aufgehoben.
-Art. 19
 
-Änderung bisherigen Rechts
+34
+35
+36
+37
+38
+39
+40
+41
+42
 
-Die nachstehenden Erlasse werden wie folgt geändert:
+12
 
-25
-26
-27
-28
-29
-30
-
-Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 4123).
-Fassung gemäss Anhang Ziff. II 3 der V vom 19. Nov. 2003 über den Bereich der
-Eidgenössischen Technischen Hochschulen, in Kraft seit 1. Jan. 2004 (SR 414.110.3).
-Eingefügt durch Art. 13 Ziff. 2 der Organisationsverordnung für das Schweizerische
-Heilmittelinstitut vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002 (SR 812.216).
+Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+SR 432.30
+Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+SR 447.1
+SR 220
+Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
 SR 812.21
 SR 812.216
 [AS 1988 408]
 
-11
+Organisationsverordnung für das EDI
+
+Art. 19
 
 172.212.1
 
-Bundeskanzlei und eidgenössische Departemente
+Änderung bisherigen Rechts
 
-1. Verordnung vom 9. Mai 197931 über die Aufgaben der Departemente,
-Gruppen und Ämter
-3. Abschnitt (Art. 4 und 5)
-Aufgehoben
-2. Delegationsverordnung vom 28. März 199032
-2. Abschnitt (Art. 5–8)
-Aufgehoben
-3. Regierungs- und Verwaltungsorganisationsverordnung
-vom 25. November 199833
-Anhang
-…
+…43
 Art. 20
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2000 in Kraft.
 
-31
+43
 
-32
-33
+Die Änderungen können unter AS 2000 1837 konsultiert werden.
 
-12
+13
 
-[AS 1979 684,1983 1051, 1990 606 1535 1611, 1992 2 Art. 2 Bst. b 366 Art. 31 Abs. 2,
-1994 1080, 1998 650, 1999 909 2179 Art. 17 Abs. 2, 2000 243 Anhang Ziff. 3 291
-Anhang Ziff. II 2 330 Art. 18 Abs. 2 1239 Art. 12 Ziff. 11837 Art. 19 Ziff. 1].
-[1990 606, 1996 2239, 1998 660, 1999 913 2179 Art. 17 Abs. 3, 2000 243 Anhang
-Ziff. 4 291 Anhang Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2].
-SR 172.010.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+172.212.1
+
+14
+
+Bundeskanzlei und eidgenössische Departemente
