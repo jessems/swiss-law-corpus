@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "5.1.7.4"
 title: "Regolamento della Scuola cantonale di commercio"
 lang: "it"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/105988/it"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/105996/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20195"
 format: "pdf"
 ---
+
+5.1.7.4: R della Scuola cantonale di commercio - 30 agosto 2000
 
 5.1.7.4
 Regolamento
@@ -62,7 +64,8 @@ c) matematica applicata all’economia.
 A partire dalla prima classe sono istituiti due corsi di francese disciplina fondamentale:
 francese 1, per gli allievi che alla scuola media non hanno seguito il corso opzionale di francese e francese
 2 per gli allievi che hanno concluso il corso opzionale di francese in quarta media indipendentemente dalla
-nota conseguita.1)
+[1]
+nota conseguita.
 Insegnamento bilingue
 1
 Art. 3
@@ -76,7 +79,8 @@ Nell’ambito della dotazione oraria della sede la direzione può istituire cors
 Capitolo II
 Lezioni settimanali
 Piano delle ore-lezione settimanali
-Art. 52)
+[2]
+Art. 5
 Il piano delle lezioni settimanali obbligatorie è stabilito come segue:
 I
 II
@@ -203,7 +207,8 @@ studi della SCC, delle iscrizioni e della dotazione oraria della sede.
 E’ escluso il cambiamento dell’opzione nel passaggio dal terzo al quarto anno.
 4
 Possono iscriversi all’opzione di francese gli allievi che hanno seguito il corso di francese 2 o che hanno
-superato un esame di ammissione.3)
+[3]
+superato un esame di ammissione.
 Insegnamento bilingue
 1
 Art. 11
@@ -245,20 +250,24 @@ Il settore di studio della matematica e delle scienze sperimentali comprende: la
 applicata all’economia e le scienze naturali.
 4
 Il settore di studio delle scienze umane ed economiche comprende il diritto, l’economia aziendale,
-l’economia politica, la geografia, la storia.4)
+[4]
+l’economia politica, la geografia, la storia.
 5
 Le scienze umane comprendono parzialmente anche l’insegnamento della civica e dell’educazione alla
-cittadinanza.5)
+[5]
+cittadinanza.
 6
 La valutazione attestante il raggiungimento degli obiettivi stabiliti per l’insegnamento della civica e
 dell’educazione alla cittadinanza è inserita nelle note semestrali e finali delle seguenti materie:
 a) nel primo anno: economia aziendale, geografia e storia;
 b) nel secondo anno: economia aziendale, diritto, geografia e storia;
 c) nel terzo anno: economia aziendale, diritto, economia politica, geografia e storia;
-d) nel quarto anno: economia aziendale e nel progetto interdisciplinare. 6)
+[6]
+d) nel quarto anno: economia aziendale e nel progetto interdisciplinare.
 7
 L’insegnamento della civica e dell’educazione alla cittadinanza può completarsi con l’organizzazione di
-alcune giornate o mezze giornate riservate a queste tematiche in base alle disposizioni dell’art. 22.7)
+[7]
+alcune giornate o mezze giornate riservate a queste tematiche in base alle disposizioni dell’art. 22.
 Comunicazione
 1
 Art. 15
@@ -284,12 +293,13 @@ Dotazione oraria della sede
 1
 Art. 17
 Il Dipartimento dell’educazione, della cultura e dello sport, sentito il Collegio dei direttori delle
-scuole medie superiori, definisce annualmente la dotazione di ore della sede.8)
+[8]
+scuole medie superiori, definisce annualmente la dotazione di ore della sede.
 2
 La dotazione oraria della sede è destinata all’organizzazione degli insegnamenti e delle attività previsti dal
 presente regolamento.
-Capitolo II
 
+Capitolo II
 Organizzazione degli insegnamenti
 Organizzazione dell’anno scolastico
 Art. 18
@@ -360,8 +370,8 @@ Corsi complementari di educazione fisica
 Art. 29
 Sono istituiti corsi complementari di educazione fisica e sportiva di due ore settimanali.
 La direzione definisce il numero dei corsi tenendo conto della dotazione oraria della sede.
-Promovimento delle conoscenze linguistiche
 
+Promovimento delle conoscenze linguistiche
 Art. 30
 La direzione, per promuovere la conoscenza delle lingue e di altre culture, incoraggia la
 partecipazione degli allievi a corsi linguistici, a scambi individuali o di classe, a soggiorni in altre scuole in
@@ -407,16 +417,19 @@ senza i requisiti
 1
 Art. 34
 Gli allievi di cui all’art. 33 cpv. a) devono sostenere un esame di ammissione scritto e orale in
-italiano, tedesco, scienze e matematica.9)
+[9]
+italiano, tedesco, scienze e matematica.
 2
 L’esame è superato con la sufficienza in tutte le materie o con al massimo una insufficienza non inferiore al
 3.
 3
 Gli allievi che intendono seguire il corso di francese 2 devono inoltre superare un esame scritto e orale di
-francese 2.10)
+[10]
+francese 2.
 4
 Sono esonerati dall’esame di francese 2 gli allievi che hanno seguito il corso opzionale di francese nella
-scuola media ottenendo la sufficienza.11)
+[11]
+scuola media ottenendo la sufficienza.
 b) allievi provenienti da altre scuole
 1
 Art. 35
@@ -430,12 +443,12 @@ L’esame è superato con la suﬃcienza in tutte le materie o con al massimo du
 Gli allievi che intendono seguire il corso di francese 2 devono superare un esame scritto e orale di
 francese 2.2)
 Ammissione al secondo e al terzo anno
+
 della SCC degli allievi provenienti dal liceo
 1
 Art. 36
 Possono iscriversi al secondo rispettivamente al terzo anno della SCC gli allievi promossi dalla
 prima rispettivamente dalla seconda classe del liceo o da altre scuole pubbliche o private di altri cantoni o
-
 svizzere all’estero riconosciute ai sensi dell’O/RRM, purché abbiano compito o compiano entro l’anno i
 sedici rispettivamente i diciassette anni.
 2
@@ -498,7 +511,8 @@ Organizzazione degli esami di ammissione
 Art. 40
 Gli esami di ammissione al primo anno della SCC sono organizzati nell’ambito degli esami di
 ammissione alle scuole medie superiori, per incarico del Dipartimento dell’educazione, della cultura e dello
-sport, entro la fine di agosto.12)
+[12]
+sport, entro la fine di agosto.
 2
 Gli esami di ammissione al secondo e al terzo anno della SCC sono organizzati entro la ﬁne di agosto
 dalla direzione della SCC.
@@ -506,6 +520,9 @@ Capitolo II
 Promozione
 Assegnazione delle note finali
 1
+
+1
+
 Art. 41
 Le prestazioni dell’allievo sono valutate al termine di ogni semestre sulla base degli obiettivi del
 piano di studio con note espresse in punti interi e mezzi punti.
@@ -513,9 +530,6 @@ piano di studio con note espresse in punti interi e mezzi punti.
 Le note semestrali e ﬁnali vanno dall’1 al 6; la nota migliore è il 6, la nota peggiore l’1; il 4 signiﬁca la
 sufficienza.
 3
-
-3
-
 Le note ﬁnali sono assegnate alla ﬁne dell’anno scolastico dai docenti delle discipline fondamentali,
 dell’opzione e dei corsi facoltativi, tenendo conto delle note semestrali e dei progressi dell’allievo.
 4
@@ -585,11 +599,11 @@ Materie
 Art. 46
 L’attestato di maturità reca:
 a) le note delle seguenti materie
+
 1. italiano
 2. tedesco
 3. inglese
 4. economia aziendale
-
 5. diritto
 6. economia politica
 7. geografia
@@ -622,7 +636,8 @@ e un esame orale nella materia progetto interdisciplinare.
 L’esame deve svolgersi essenzialmente sul programma degli ultimi due anni.
 3
 La Divisione della scuola è competente a emanare le disposizioni riguardanti l’organizzazione degli esami
-e l’assegnazione delle note.13)
+[13]
+e l’assegnazione delle note.
 Assegnazione delle note
 1
 Art. 48
@@ -662,18 +677,17 @@ Ottengono l’attestato di maturità gli allievi che presentano al minimo 80 pun
 che sono dispensati dall’educazione fisica, e al massimo 3 insufficienze.
 2
 Quando non sia stata assegnata la nota di maturità in una materia obbligatoria l’attestato di maturità non è
+
 concesso. Fa eccezione il caso in cui sia stata accordata la dispensa per l’educazione fisica.
 Provvedimento eccezionale di concessione
 dell’attestato di maturità
 1
-
-1
-
 Art. 52
 Se il consiglio di classe giudica un allievo idoneo all’ottenimento dell’attestato di maturità
 benché non abbia raggiunto i risultati prescritti dall’art. 51, può decidere di concedergli l’attestato nel caso in
 cui sussistano almeno 79 punti, 75 per gli allievi dispensati dall’educazione ﬁsica, e al massimo 3
-insufficienze.14)
+[14]
+insufficienze.
 2
 L’applicazione del provvedimento, che non modiﬁca il totale dei punti né le singole note, è segnata nella
 tabella della scuola e nella pagella dell’allievo.
@@ -712,52 +726,42 @@ entra in vigore a partire dall’anno scolastico 2000/2001, per le prime classi,
 
 Pubblicato nel BU 2000, 301.
 
-Note:
-1)
-Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
-classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 467.
-2)
+[1]
 
+Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in seguito
+per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU 2006, 467.
+[2]
 Art. modificato dal R 17.05.2005; in vigore dall’anno scolastico 2005/2006 - BU 2005, 168.
-
-3)
-Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
-classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 467.
-4)
-
+[3]
+Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in seguito
+per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU 2006, 467.
+[4]
 Cpv. modificato dal R 25.6.2002; in vigore dal 1.7.2002 - BU 2002, 166.
-
-5)
-
+[5]
 Cpv. introdotti dal R 25.6.2002; in vigore dal 1.7.2002 - BU 2002, 166.
-
-6)
-
+[6]
 Cpv. introdotti dal R 25.6.2002; in vigore dal 1.7.2002 - BU 2002, 166.
-
-7)
-
+[7]
 Cpv. introdotti dal R 25.6.2002; in vigore dal 1.7.2002 - BU 2002, 166.
+[8]
+Cpv. modificato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in seguito
+per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU 2006, 467.
 
-8)
-Cpv. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
-classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 467.
+[9]
 
-9)
-Cpv. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
-classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 467.
-10)
-Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
-classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 467.
-11)
-Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
-classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 467.
-12)
-Cpv. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
-classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 467.
-13)
-Cpv. modiﬁcato dal R 22.10.2003; in vigore dal 1.9.2003 - BU 2003, 285; precedente modiﬁca:
-BU 2002, 195.
-14)
-
+Cpv. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in seguito
+per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU 2006, 467.
+[10]
+Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in seguito
+per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU 2006, 467.
+[11]
+Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in seguito
+per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU 2006, 467.
+[12]
+Cpv. modificato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in
+seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU 2006, 467.
+[13]
+Cpv. modiﬁcato dal R 22.10.2003; in vigore dal 1.9.2003 - BU 2003, 285; precedente modiﬁca: BU 2002,
+195.
+[14]
 Cpv. modificato dal R 22.10.2003; in vigore dal 1.9.2003 - BU 2003, 285.
