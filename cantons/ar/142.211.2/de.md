@@ -3,13 +3,13 @@ jurisdiction: "AR"
 number: "142.211.2"
 title: "Weisungen über die Entschädigung von Stellvertretungen und besonderen Aufgaben an kantonalen Schulen"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/9372/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/186899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2609"
 format: "pdf"
 ---
 
-1115
+1159
 
 Ausserrhodische Gesetzessammlung
 
@@ -19,63 +19,68 @@ Weisungen
 über die Entschädigung von
 Stellvertretungen und besonderen Aufgaben
 an kantonalen Schulen
-vom 16. Juni 2009
+Änderung vom 26. Mai 2010
 
-Der Regierungsrat von Appenzell Ausserrhoden,
-gestützt auf Art. 18 Abs. 5 der Besoldungsverordnung vom 30. Oktober
-1)
-2006 ,
+Der Regierungsrat von Appenzell Ausserrhoden
 beschliesst:
-Art. 1
 
-Entschädigungen
-
-Kantonale Lehrende erhalten für Aufgaben und Verantwortungen, die über
-den Berufsauftrag hinausgehen, folgende Entschädigungen:
-a) Fachvorstand am Berufsbildungszentrum Herisau:
-Nach Massgabe der zeitlichen Belastung und des Umfangs der Verantwortung beträgt die Pauschale für den Fachvorstand Fr. 1200.- bis 4800.pro Jahr, ausbezahlt in zwölf Monatsraten.
-b) Betreuung von Maturaarbeiten:
-Einzelarbeit Fr. 775.-;
-Gruppenarbeit (zwei Personen) Fr. 1025.-, zusätzlich Fr. 250.- pro weitere
-Person.
-Art. 2
-
-Stellvertretungen
-
+I.
+Die Weisungen vom 16. Juni 2009 über die Entschädigung von
+Stellvertretungen und besonderen Aufgaben an kantonalen Schulen werden
+wie folgt geändert:
+Art. 1a Klassenlehrerfunktion
 1
 
-Lehrende sind im Rahmen ihres Berufsauftrags verpflichtet, zur Verhinderung von unvorhergesehenen Schulausfällen kurzfristige Stellvertretungen
-ohne zusätzliche Entschädigung zu übernehmen. Im Vollpensum sind maximal zehn zusätzliche Lektionen pro Schuljahr zu leisten; im Teilpensum
-reduziert sich die Verpflichtung entsprechend.
+Lehrenden mit Klassenlehrerfunktion in den ersten zwei Jahren der
+Fachmittelschule, der Berufsfachschule Wirtschaft und des Gymnasiums
+wird eine Lektion an das Pensum angerechnet.
 
-1)
+2
 
-BVO (bGS 142.211)
+Lehrenden mit Klassenlehrerfunktion in der beruflichen Grundbildung, im
+Brückenangebot, in den letzten zwei Jahren des Gymnasiums und im dritten
+Jahr der Fachmittelschule und der Berufsfachschule Wirtschaft wird ein
+Drittel einer Lektion an das Pensum angerechnet.
 
 1
-
-1115
-
-Stellvertretung und besondere Aufgaben
 
 142.211.2
 
+1159
+
+Stellvertretung und besondere Aufgaben
+
+II.
+1)
+
+Die Personalverordnung vom 20. November 2007 wird wie folgt geändert:
+
+Anhang 3:
+Art. 1
+In den Hauptaufgaben gemäss Art. 25 Abs. 2 Schulgesetz
+Lehrenden insbesondere enthalten:
+
+2)
+
+sind für die
+
+(lit. a, b und d unverändert)
+c) Gemeinschaftsarbeit Schule
+Zusammenarbeit mit anderen Lehrenden, Schulleitungen, Erziehungsberechtigten, Fachstellen, Schulbehörden und Aufsichtskommissionen;
+Mitwirkung an der Gestaltung und Entwicklung der eigenen Schule (Mitarbeit
+in Arbeitsgruppen, in den Abteilungen und im Konvent, Weiterentwicklung
+Lehrplan, Betreuung der selbständigen Arbeiten der Lernenden, soweit
+keine separaten Entschädigungen vorgesehen sind); Sorge für ein gutes
+Lern- und Arbeitsklima; Beiträge zur pädagogischen Erneuerung; Übernahme administrativer und organisatorischer Aufgaben für die zugeteilten
+Lernenden.
+
+III.
+Diese Änderung tritt am 1. August 2010 in Kraft.
+
+1)
+2)
+
 2
 
-Stellvertretungen unter einem Monat werden nach Anzahl der geleisteten
-Lektionen abgerechnet. Es gelten folgende Ansätze:
-a) Bei einer Unterrichtsverpflichtung von 23 Wochenlektionen: 80 Prozent
-der ordentlichen Besoldung;
-b) Bei einer Unterrichtsverpflichtung von 25 Wochenlektionen oder mehr:
-85 Prozent der ordentlichen Besoldung.
-3
-
-Bei Stellvertretungen, die mindestens einen Monat dauern, ist für die
-gesamte Dauer der Stellvertretung die ordentliche Besoldung auszurichten.
-Art. 3
-
-Inkrafttreten
-
-Diese Weisungen treten auf den 1. August 2009 in Kraft.
-
-2
+PGV (bGS 142.212)
+bGS 411.0
