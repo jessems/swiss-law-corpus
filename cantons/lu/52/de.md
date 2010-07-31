@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/52994/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/52996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -43,12 +43,8 @@ HTML
 
 PDF (259KB)
 
-Anhang 1 (47KB)
-Anhang 2 (38KB)
-
-Hinweise
-
-Erlass ändert per 1. August 2010
+Anhang 1 (99KB)
+Anhang 2 (91KB)
 
 Tabelle der Änderungen der Verordnung zum Personalgesetz (Personalverordnung) vom
 24. September 2002 (G 2002 342)
@@ -158,18 +154,23 @@ geändert
 
 12.
 13.
+14.
 
+Änderung
 Änderung
 Änderung
 
 13. 2. 09
 4. 5. 10
+27. 4. 10
 
+—
 —
 —
 
 G 2009 55
 G 2010 83
+G 2010 77
 
 §5
 Ingress
@@ -187,9 +188,11 @@ Ingress
 Anhänge 1 und 2
 § 67
 Titel nach § 50, § 50a
+Anhänge 1 und 2
 
 geändert
 eingefügt
+geändert
 
 SRL Nr. 52
 Verordnung
@@ -1956,11 +1959,15 @@ Lehrpersonen in Halbklassenunterricht für die Fächer Technisches Gestalten und
 –
 Lehrpersonen in Gruppen- und Einzelunterricht
 –
-Lehrpersonen für Integrative Förderung auf Primar- und Kindergartenstufe und auf Sekundarstufe I
+Lehrpersonen für Integrative Förderung auf Primar- und Kindergartenstufe
+–
+Lehrpersonen für Integrative Förderung auf Sekundarstufe I
+–
+Lehrpersonen für die Musikschule
 –
 Für Fachpersonen der schulischen Dienste beträgt
 der Zeitanteil für den Aufgabenbereich Kind und
-Bezugspersonen 75 Prozent der Normalarbeitszeit.
+Bezugspersonen 75 Prozent der Normalarbeitszeit.7
 Entlastung für Klassenlehrpersonen
 
 29 Lektionen zu 45 Minuten
@@ -1969,7 +1976,9 @@ Entlastung für Klassenlehrpersonen
 29 Lektionen zu 45 Minuten
 29 Lektionen zu 45 Minuten 2
 29 Lektionen zu 45 Minuten 3
-29 Lektionen zu 45 Minuten
+29 Lektionen zu 45 Minuten4
+28 Lektionen zu 45 Minuten5
+28 Lektionen zu 60 Minuten6
 
 1 Lektion pro Woche
 
@@ -1987,8 +1996,20 @@ in Kraft.
 Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
 3
 Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
+4
+Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
+5
+Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
+6
+Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
+7
+Gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77), wurde der bisherige 8. Strich zum 10. Strich.
 
-B. Kantonale Schulen der Sekundarstufe I 4
+2
+
+Nr. 52
+
+B. Kantonale Schulen der Sekundarstufe I 8
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
 Lehrpersonen für die Fächer Instrumentalunterricht und Sologesang
@@ -2009,7 +2030,6 @@ Klasse)
 28 Lektionen zu 45 Minuten
 26 Lektionen zu 45 Minuten
 25 Lektionen zu 45 Minuten
-
 1 Lektion pro Woche und Klasse
 1 Lektion pro Woche und Klasse
 
@@ -2017,7 +2037,7 @@ Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhal
 Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
 fest.
 
-C. Brückenangebote 5
+C. Brückenangebote 9
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
 Lehrpersonen für den Unterricht in Brückenangeboten
@@ -2030,22 +2050,23 @@ Klassenlehrpersonen an Brückenangeboten
 28 Lektionen zu 45 Minuten
 
 1/4 Lektion pro Woche und Klasse
-
 1 Lektion pro Woche und Klasse
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer
 Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
 fest.
 
-4
-5
+8
+9
 
 Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 
-2
+Nr. 52
 
-D. Kantonale Schulen der Sekundarstufe II 6
+3
+
+D. Kantonale Schulen der Sekundarstufe II 10
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
 Lehrpersonen in den Fächern Instrumentalunterricht und Sologesang an Gymnasien
@@ -2076,8 +2097,8 @@ Klassenlehrpersonen an Fachmittelschulen
 Klassenlehrpersonen an Obergymnasien
 (3. Klasse)
 –
-Klassenlehrpersonen an Obergymnasien (4. bis
-6. Klasse)
+Klassenlehrpersonen an Obergymnasien (4. bis 6.
+Klasse)
 –
 Klassenlehrpersonen an Kurzzeitgymnasien
 (2. bis 4. Klasse)
@@ -2092,23 +2113,25 @@ Klassenlehrpersonen an Kurzzeitgymnasien
 23 Lektionen zu 45 Minuten
 20 Lektionen zu 45 Minuten
 
-1⁄4 Lektion pro Woche und Klasse
-1⁄4 Lektion pro Woche und Klasse
-1⁄2 Lektion pro Woche und Klasse
+1?4 Lektion pro Woche und Klasse
+1?4 Lektion pro Woche und Klasse
+1?2 Lektion pro Woche und Klasse
 
 1 Lektion pro Woche und Klasse
-1⁄2 Lektion pro Woche und Klasse
-1⁄2 Lektion pro Woche und Klasse
+1?2 Lektion pro Woche und Klasse
+1?2 Lektion pro Woche und Klasse
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer
 Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
 fest.
 
-6
+10
 
 Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 
-3
+4
+
+Nr. 52
 
 E. Kantonale Schulen der Tertiärstufe
 Tertiärschulen im Nichthochschulbereich
@@ -2130,8 +2153,6 @@ Der Leistungsauftrag der Professorinnen und Professoren umfasst die Elemente Leh
 und Forschung, Betreuung der Studierenden, Dienstleistungen sowie Führungsaufgaben.
 Die wöchentliche Lehrverpflichtung wird im Rahmen von 6–8 Semesterwochenstunden
 festgelegt.
-
-4
 
 Anhang 2
 
@@ -2185,10 +2206,9 @@ Die Basisentlastung beträgt
 
 Die Zusatzentlastung beträgt pro Klasse
 
-1⁄3 Lektion
+1(3 Lektion
 
 Die Schulleitung ist für die Verwendung des Schulpools verantwortlich.
-
 Abteilungsleiterinnen und -leiter, Fachvorstände:
 –
 –
@@ -2207,6 +2227,10 @@ Die Entlastung wird im Einzelfall von der Schulleitung festgelegt.
 
 Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der
 Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen.
+
+2
+
+Nr. 52
 
 B. Berufsschulen
 Entlastungspool an Berufsschulen:
@@ -2246,19 +2270,21 @@ Entlastungen an Volksschulen (§ 80)
 Schulleitung
 –
 
-1 3⁄ 8
-
 pro Klasse
 
-Lektionen 2
+13(8
 
-Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen.
+Lektionen
+
+Integrative Förderung, integrative Sonderschulung, Tagesstrukturen, schulische Dienste
+und Sonderschulen sind speziell zu berücksichtigen. Die Dienststelle Volksschulbildung
+erlässt Richtlinien.2
 Sonderfunktionen (Schulpool) 3
 –
 
-3/ 4
-
 pro Klasse
+
+3/4
 
 Lektion
 
@@ -2267,7 +2293,5 @@ Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu be
 2
 3
 
-Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173).
+Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
 Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
-
-2
