@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20100701-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la géoinformation
 510.620
 
 (OGéo)
-du 21 mai 2008 (Etat le 1er juillet 2010)
+du 21 mai 2008 (Etat le 1er août 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, 5, 6, 9, al. 2, 12, al. 2, 13, al. 1 à 4, 14, al. 2, 15, al. 3, et
@@ -1556,8 +1556,9 @@ X
 
 Mise à jour selon le ch. II de l'O du 6 mai 2009 (RO 2009 1835), le ch. 2 de l'annexe à l'O
 du 2 sept. 2009 sur le cadastre des restrictions de droit public à la propriété foncière
-(RO 2009 4723) le ch. I de l'O du 14 avril 2010 (RO 2010 1649) et le ch. 4 de l’annexe à
-l’O du 14 avril 2010 concernant l’inventaire fédéral des voies de communication historiques de la Suisse, en vigueur depuis le 1er juillet 2010 (RO 2010 1593).
+(RO 2009 4723), le ch. I de l'O du 14 avril 2010 (RO 2010 1649), le ch. 4 de l’annexe à
+l’O du 14 avril 2010 concernant l’inventaire fédéral des voies de communication historiques de la Suisse (RO 2010 1593) et le ch III de l'O du 30 juin 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3223).
 
 19
 
@@ -1630,47 +1631,6 @@ A
 X
 
 14
-
-RS 431.112
-art. 1 ss.
-RS 451 art. 5
-RS 451.1
-art. 23, al. 1, let. c
-RS 451.13
-Inventaire des voies de
-RS 451 art. 5
-communication historiques RS 451.1 art. 23,
-de la Suisse – régionales et al. 1, let. c
-locales
-RS 172.217.1
-art. 10, al. 3, let. a
-Inventaire fédéral des
-RS 451 art. 5
-paysages, sites et monuRS 451.11
-ments naturels d’imporart. 1 ss.
-tance nationale
-Inventaire fédéral des
-RS 451 art. 18a
-zones alluviales
-RS 451.31
-d’importance nationale
-art. 1 ss.
-Inventaire fédéral des
-RS 451 art. 18a
-hauts-marais et des marais RS 451.32 art. 1
-de transition d’importance ss.
-nationale
-Inventaire fédéral des bas- RS 451 art. 18a
-marais d’importance
-RS 451.33
-nationale
-art. 1 ss.
-Inventaire fédéral des sites RS 451 art. 18a
-de reproduction de
-RS 451.34
-batraciens d’importance
-art. 1 ss.
-nationale
 
 OFS
 
@@ -1751,6 +1711,47 @@ la population
 Inventaire fédéral des
 voies de communication
 historiques
+
+RS 431.112
+art. 1 ss.
+RS 451 art. 5
+RS 451.1
+art. 23, al. 1, let. c
+RS 451.13
+Inventaire des voies de
+RS 451 art. 5
+communication historiques RS 451.1 art. 23,
+de la Suisse – régionales et al. 1, let. c
+locales
+RS 172.217.1
+art. 10, al. 3, let. a
+Inventaire fédéral des
+RS 451 art. 5
+paysages, sites et monuRS 451.11
+ments naturels d’imporart. 1 ss.
+tance nationale
+Inventaire fédéral des
+RS 451 art. 18a
+zones alluviales
+RS 451.31
+d’importance nationale
+art. 1 ss.
+Inventaire fédéral des
+RS 451 art. 18a
+hauts-marais et des marais RS 451.32 art. 1
+de transition d’importance ss.
+nationale
+Inventaire fédéral des bas- RS 451 art. 18a
+marais d’importance
+RS 451.33
+nationale
+art. 1 ss.
+Inventaire fédéral des sites RS 451 art. 18a
+de reproduction de
+RS 451.34
+batraciens d’importance
+art. 1 ss.
+nationale
 
 20
 
@@ -3245,6 +3246,15 @@ RS 814.01
 art. 32c
 RS 814.680
 art. 5
+RS 814.41
+Art. 45a
+RS 814.01 Art. 44
+RS 814.01 art. 44
+RS 814.318.142.1
+art. 39
+RS 814.01 art. 44
+RS 814.318.142.1
+art. 27
 RS 814.01 art. 44
 
 OFEV
@@ -3305,14 +3315,6 @@ Cartes nationales sur la
 pollution atmosphérique
 
 28
-
-RS 814.01 art. 44
-RS 814.318.142.1
-art. 39
-RS 814.01 art. 44
-RS 814.318.142.1
-art. 27
-RS 814.01 art. 44
 
 Identificateur
 
@@ -3648,6 +3650,31 @@ Cantons
 
 B
 
+Cantons
+[OFEV]
+
+A
+
+Cantons
+[OFEV]
+
+A
+
+OFROU
+[OFEV]
+
+A
+
+DDPS
+[OFEV]
+
+A
+
+Cantons
+[OFEV]
+
+A
+
 Approvisionnement en eau
 potable (relevés d’intérêt
 national)
@@ -3706,35 +3733,10 @@ a été autorisée
 
 30
 
-A
-
 Cantons
 [OFEV]
 
 A
-
-Cantons
-[OFEV]
-
-A
-
-OFROU
-[OFEV]
-
-A
-
-DDPS
-[OFEV]
-
-A
-
-Cantons
-[OFEV]
-
-A
-
-Cantons
-[OFEV]
 
 X
 
@@ -4210,17 +4212,46 @@ X
 
 510.620
 
-RS 520.19
-art. 4
-
-OFPP
+Ordonnance sur la géoinformation
 
 Identificateur
 
-Structures du réseau
-POLYCOM
+OFPP
+
+C
+
+X
+
+175
+
+OFAC
+[OFEV]
+
+A
+
+176
+
+DDPS
+[OFEV]
+
+A
+
+177
+
+Cadastre RDPPF
 
 Service de téléchargement
+
+RS 520.19
+art. 4
+RS 814.41
+Art. 37, 45
+RS 814.01 Art. 44
+Cadastres de bruit pour
+RS 814.41
+les places d’armes, de tir et Art. 37, 45
+d’exercice militaires
+RS 814.01 Art. 44
 
 Service
 compétent
@@ -4233,22 +4264,17 @@ Confédération]
 Niveau d’autorisation
 d’accès
 
+Structures du réseau
+POLYCOM
+Cadastres de bruit pour
+les aérodromes civils
+
 Base légale
-
-Cadastre RDPPF
-
-Désignation
 
 Géodonnées
 de référence
 
-Ordonnance sur la géoinformation
-
-C
-
-X
-
-175
+Désignation
 
 33
 
