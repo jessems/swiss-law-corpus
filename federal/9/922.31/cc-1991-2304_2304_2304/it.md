@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordinanza del 30 settembre 1991 sulle bandite federali (OBAF)"
 short: "OBAF"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20080101-it-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20100801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle bandite federali
 922.31
 
 (OBAF)1
-del 30 settembre 1991 (Stato 1° gennaio 2008)
+del 30 settembre 1991 (Stato 1° agosto 2010)
 
 Il Consiglio federale svizzero,
 visti l’articolo 11 della legge federale del 20 giugno 19862 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia);
@@ -55,10 +55,6 @@ c.
 provvedimenti particolari riguardanti la protezione delle specie e dei biotopi
 e la relazione degli effettivi delle specie cacciabili, nonché la durata di validità dei provvedimenti;
 
-d.
-
-eventualmente un perimetro all’esterno della bandita, nel quale sono indennizzati i danni della selvaggina.
-
 RU 1991 2304
 1
 Nuovo testo giusta l’art. 2 lett. r dell’O del 10 gen. 1996 che rettifica alcune abbreviazioni
@@ -71,8 +67,11 @@ RS 451
 1
 
 922.31
+d.
 
 Caccia
+
+eventualmente un perimetro all’esterno della bandita, nel quale sono indennizzati i danni della selvaggina.
 
 3 L’inventario
 
@@ -140,8 +139,6 @@ d.
 è vietato portar seco, conservare o adoperare armi e trappole. I Cantoni possono consentire eccezioni per persone che abitano all’interno della bandita e
 per zone parzialmente protette. Le persone legittimate alla caccia o i militari
 hanno il diritto, rispettivamente nei periodi venatorio o di servizio (servizio,
-tiro e ispezione obbligatori), di traversare la bandita con armi scariche. I
-guardiacaccia sono legittimati ad adoperare armi e trappole;
 
 [RU 1987 600. RU 2004 4929 art. 20]. Vedi ora la LF del 18 giu. 2004 sulle raccolte del
 diritto federale e sul Foglio federale (RS 170.512).
@@ -151,6 +148,8 @@ Nuovo testo giusta il n. I dell’O del 18 feb. 2004 (RU 2004 1265).
 
 Bandite federali
 
+tiro e ispezione obbligatori), di traversare la bandita con armi scariche. I
+guardiacaccia sono legittimati ad adoperare armi e trappole;
 e.
 
 è vietato piantare tende o campeggiare. È fatto salvo l’uso di campeggi ufficiali. I Cantoni possono accordare eccezioni;
@@ -201,14 +200,11 @@ delle bandite.
 3 Nelle bandite va rivolta particolare attenzione alla conservazione dei biotopi a
 
 tenore dell’articolo 18 capoverso 1bis LPNP, segnatamente come spazi vitali dei
-mammiferi e degli uccelli selvatici indigeni e migratori. I Cantoni provvedono in
-particolare affinché tali biotopi:
-a.
+
 6
 7
 8
 
-siano usati adeguatamente a fini agricoli e forestali;
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 RS 172.010
@@ -220,6 +216,12 @@ e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 922.31
 
 Caccia
+
+mammiferi e degli uccelli selvatici indigeni e migratori. I Cantoni provvedono in
+particolare affinché tali biotopi:
+a.
+
+siano usati adeguatamente a fini agricoli e forestali;
 
 b.
 
@@ -273,15 +275,15 @@ Regolazione degli effettivi
 1 I Cantoni provvedono affinché gli effettivi di ungulati cacciabili che vivono nelle
 
 bandite siano adeguati di continuo alle condizioni locali, e che vi sia una struttura
-naturale delle classi d’età e di sesso. Essi tengono conto, al riguardo, delle necessità
-dell’agricoltura, della protezione della natura, e del paesaggio e della conservazione
-della foresta.
 4
 
 922.31
 
 Bandite federali
 
+naturale delle classi d’età e di sesso. Essi tengono conto, al riguardo, delle necessità
+dell’agricoltura, della protezione della natura, e del paesaggio e della conservazione
+della foresta.
 2 A tal fine vengono delimitate:
 
 a.
@@ -541,7 +543,7 @@ La presente ordinanza entra in vigore il 1° gennaio 1992.
 8
 
 RS 451.1
-[RU 1981 1452, 1986 1440; RS 922.01 art. 20 n. 3].
+[RU 1981 1452, 1986 1440, 1988 517 art. 20 n. 3].
 
 Bandite federali
 
@@ -616,8 +618,9 @@ Inventario federale delle bandite federali14
 
 L’inventario, e relative sue modifiche, non é pubblicato nella RU. Fanno accezione a ciò
 le modifiche del 18 feb. 2004, apparse nella RU del 9 mar. 2004 (RU 2004 1265). Il testo
-può essere richiesto separatamente presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna (vedi RU 1994 1902, 2000
-2119, 2002 4340 4341, 2003 863).
+può essere richiesto separatamente presso l’Ufficio dell’ambiente UFAM, 3003 Berna,
+http://www.bafu.admin.ch/publikationen/index.html?lang=it (vedi RU 1994 1902, 2000
+2119, 2002 4340 4341, 2003 863, 2010 3329).
 
 11
 

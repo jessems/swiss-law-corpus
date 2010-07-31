@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Verordnung vom 30. September 1991 über die eidgenössischen Jagdbanngebiete (VEJ)"
 short: "VEJ"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20080101-de-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20100801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 922.31
 
 (VEJ)
-vom 30. September 1991 (Stand am 1. Januar 2008)
+vom 30. September 1991 (Stand am 1. August 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 11 des Bundesgesetzes vom 20. Juni 19861
@@ -132,25 +132,23 @@ d.
 Das Tragen, Aufbewahren und die Verwendung von Waffen und Fallen ist
 verboten. Die Kantone können für Personen, die innerhalb des Banngebiets
 wohnen und für Gebiete mit partiellem Schutz, Ausnahmen gestatten. Auf
-Wegen und Strassen dürfen Jagdberechtigte während der Jagd und Militärdienstpflichtige zur Erfüllung ihrer Wehrpflicht (Dienst-, Schiess- und
-Inspektionspflicht) das Banngebiet mit ungeladenen Waffen durchqueren.
-Die Verwendung von Fallen und Waffen durch Organe der Wildhut ist gestattet.
+Wegen und Strassen dürfen Jagdberechtigte während der Jagd und Militärdienstpflichtige zur Erfüllung ihrer Wehrpflicht (Dienst-, Schiess- und Inspektionspflicht) das Banngebiet mit ungeladenen Waffen durchqueren. Die
+Verwendung von Fallen und Waffen durch Organe der Wildhut ist gestattet.
 
 e.
 
 Das freie Zelten und Campieren ist verboten. Vorbehalten bleibt die Benutzung offizieller Zeltplätze. Die Kantone können Ausnahmen bewilligen.
-
-Fassung gemäss Ziff. I der V vom 18. Febr. 2004 (AS 2004 1265).
-
-Eidgenössische Jagdbanngebiete
-
-922.31
 
 f.
 
 Die zuständige kantonale Behörde kann mit Zustimmung des Grundbesitzers
 ein Verbot des Betretens des Banngebietes mit Hängegleitern (Deltas und
 Gleitschirme) erlassen.
+Fassung gemäss Ziff. I der V vom 18. Febr. 2004 (AS 2004 1265).
+
+Eidgenössische Jagdbanngebiete
+
+922.31
 
 g.
 
@@ -192,11 +190,6 @@ des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19976 mit.7
 satz 1bis NHG, insbesondere als Lebensräume der einheimischen und ziehenden
 wildlebenden Säugetiere und Vögel, besondere Beachtung zu schenken. Die Kantone
 sorgen insbesondere dafür, dass solche Lebensräume
-
-5
-6
-7
-
 a.
 
 land- und forstwirtschaftlich angepasst genutzt werden;
@@ -208,6 +201,16 @@ nicht zerschnitten werden;
 c.
 
 ein ausreichendes Äsungsangebot aufweisen.
+
+4 Weitergehende oder anders lautende Biotopschutzmassnahmen nach Artikel 2 Ab-
+
+satz 2 dieser Verordnung und nach den Artikeln 18 ff. NHG bleiben vorbehalten.
+5 Die Förderung von Biotopschutzmassnahmen richtet sich nach den Artikeln 18 ff.
+
+NHG.
+5
+6
+7
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
@@ -221,12 +224,6 @@ Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
 Jagd
 
-4 Weitergehende oder anders lautende Biotopschutzmassnahmen nach Artikel 2 Ab-
-
-satz 2 dieser Verordnung und nach den Artikeln 18 ff. NHG bleiben vorbehalten.
-5 Die Förderung von Biotopschutzmassnahmen richtet sich nach den Artikeln 18 ff.
-
-NHG.
 Art. 7
 
 Markierung und Information
@@ -269,21 +266,22 @@ der Landwirtschaft, des Natur- und Landschaftsschutzes und der Walderhaltung.
 
 a.
 
-4
-
 Gebiete, in denen Regulierungsmassnahmen nur in Ausnahmefällen angeordnet werden können (integral geschützte Gebiete);
 
-Eidgenössische Jagdbanngebiete
-
 b.
-
-922.31
 
 Gebiete, in denen Bestände von Rehen, Gemsen, Rothirschen und Wildschweinen regelmässig reguliert oder reduziert werden können (partiell geschützte Gebiete).
 
 3 Bevor in Gebieten mit integralem Schutz Regulierungsmassnahmen vorgesehen
 
 werden, ist das Bundesamt anzuhören.
+
+4
+
+Eidgenössische Jagdbanngebiete
+
+922.31
+
 4 Die Kantone erstellen für Gebiete mit partiellem Schutz Abschusspläne für die ein-
 
 zelnen Wildarten und geben diese dem Bundesamt bekannt. Grenzen Banngebiete
@@ -337,11 +335,6 @@ Erhebung und Überwachung der Bestände wildlebender Tiere in den Banngebieten;
 c.
 
 Mitarbeit bei der Planung, der Pflege und dem Unterhalt besonderer Lebensräume;
-5
-
-922.31
-
-Jagd
 
 d.
 
@@ -355,6 +348,11 @@ f.
 
 Mitarbeit bei der Planung von Massnahmen zur Verhütung von Wildschäden
 und der Regulierung von Huftierbeständen sowie Durchführung dieser Massnahmen;
+5
+
+922.31
+
+Jagd
 
 g.
 
@@ -404,11 +402,6 @@ Aufsicht
 
 bieten wird zwischen dem Bundesamt und dem betroffenen Kanton ausgehandelt.
 Sie richtet sich nach:
-
-8
-
-6
-
 a.
 
 der Fläche der Banngebiete;
@@ -417,13 +410,6 @@ b.
 
 den Kosten der Grundausbildung und der Ausrüstung sowie der zeitweiligen
 Verstärkung oder Aushilfe für die Wildhut;
-
-Fassung gemäss Ziff. I 22 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-
-Eidgenössische Jagdbanngebiete
-
-922.31
 
 c.
 
@@ -435,6 +421,16 @@ den unter Beteiligung des Bundesamtes erarbeiteten Nutzungskonzepten zur
 Vermeidung von erheblicher Störung.
 
 2 Der Grundbeitrag beträgt pro Jahr:
+8
+
+6
+
+Fassung gemäss Ziff. I 22 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
+(AS 2007 5823).
+
+Eidgenössische Jagdbanngebiete
+
+922.31
 
 a.
 
@@ -482,16 +478,6 @@ die Angaben und Unterlagen zu den Gegenständen der Programmvereinbarung.
 Erfüllung der Pflicht zur Berichterstattung und zur Leistungserbringung gelten die
 Artikel 10–11 der Verordnung vom 16. Januar 19919 über den Natur- und Heimatschutz sinngemäss.
 
-9
-
-SR 451.1
-
-7
-
-922.31
-
-Jagd
-
 7. Abschnitt: Schlussbestimmungen
 Art. 18
 
@@ -504,16 +490,18 @@ Art. 19
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1992 in Kraft.
-
+9
 10
 
-8
-
+SR 451.1
 [AS 1981 1452, 1986 1440, 1988 517 Art. 20 Ziff. 3]
 
-Eidgenössische Jagdbanngebiete
+7
 
 922.31
+
+Jagd
+
 Anhang 111
 (Art. 2 Abs. 1)
 
@@ -549,11 +537,14 @@ Eidgenössische Jagdbanngebiete
 29. Les Bimis-Ciernes Picat Kanton VD
 11
 
+8
+
 Bereinigt gemäss Ziff. I der V vom 18. Febr. 2004 (AS 2004 1265).
 
-9
+Eidgenössische Jagdbanngebiete
 
 922.31
+
 30. Le Noirmont Kanton VD
 31. Pierreuse-Gummfluh Kanton VD
 32. Aletschwald Kanton VS
@@ -567,13 +558,12 @@ Bereinigt gemäss Ziff. I der V vom 18. Febr. 2004 (AS 2004 1265).
 40. Turtmanntal Kanton VS
 41. Dixence Kanton VS
 
-10
+9
+
+922.31
 
 Jagd
 
-Eidgenössische Jagdbanngebiete
-
-922.31
 Anhang 2
 (Art. 2 Abs. 2 und 3)
 
@@ -582,15 +572,10 @@ Bundesinventar der eidgenössischen Jagdbanngebiete12
 
 12
 
+10
+
 Dieses Inventar wird als Sonderdruck herausgegeben und daher – mit Ausnahme der am
-9. März 2004 veröffentlichten Änd. (AS 2004 1265) – nicht in der AS veröffentlicht.
-Es kann beim BBL, Verkauf Bundespublikationen, 3003 Bern, bezogen werden (siehe AS
-1994 1902, 2000 2119, 2002 4340 4341, 2003 863).
-
-11
-
-922.31
-
-12
-
-Jagd
+9. März 2004 veröffentlichten Änd. (AS 2004 1265) – nicht in der AS veröffentlicht. Es
+kann beim Bundesamt für Umwelt BAFU, 3003 Bern bezogen werden:
+http://www.bafu.admin.ch/publikationen/index.html?lang=de (siehe AS 1994 1902, 2000
+2119, 2002 4340 4341, 2003 863, 2010 3329).
