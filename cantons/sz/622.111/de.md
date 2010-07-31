@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "622.111"
 title: "Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/85226/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/85227/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17285"
 format: "pdf-layout"
 ---
@@ -226,9 +226,9 @@ Nach Bedarf können weitere Personen beratend beigezogen werden.
 
 <sup>2</sup> Die Schulleitung kann die Teilnahme an Schulanlässen ausserhalb des Stundenplans für obligatorisch erklären. Die Interessen der Lehrbetriebe sind dabei zu berücksichtigen.
 
-###### § 24 Beurteilung
+###### § 24[^6] Beurteilung
 
-Für jedes Semester wird ein Zeugnis mit Noten über die Leistungen ausgestellt.
+Für jedes Semester wird ein Zeugnis mit Noten über die Leistungen und mit einer fächerbezogenen Beurteilung des Arbeits- und Sozialverhaltens der Lernenden ausgestellt.
 
 ###### § 25 Urlaub und Dispensationen
 
@@ -426,7 +426,7 @@ Das Amt für Berufsbildung kann im Rahmen der bewilligten Mittel Pilot- oder Leh
 
 <sup>2</sup> Im Übrigen gilt der kantonale Gebührentarif.
 
-###### § 46[^6] Berufsfachschulen
+###### § 46[^7] Berufsfachschulen
 
 <sup>1</sup> Für den Besuch der Angebote zur Vorbereitung auf die berufliche Grundbildung sowie der Schulen für Lernende ausserhalb der betrieblich organisierten Grundbildung werden Schulgelder erhoben. Diese werden bei Schuljahresbeginn oder bei Semesterbeginn fällig. In begründeten Fällen, insbesondere wenn eine Lehrstelle angetreten wird, können diese ganz oder teilweise zurückerstattet werden.
 
@@ -468,13 +468,13 @@ Die Rektorinnen oder Rektoren sowie die Lehrbetriebsvertretungen der kaufmännis
 
 Mit dem Inkrafttreten dieses Beschlusses werden die folgenden Erlasse aufgehoben:
 
-- a) Regierungsratsbeschluss über den Vollzug der Verordnung über die Berufsbildung und Berufsberatung (Berufsbildungs-Statut) vom 3. Januar 1984;[^7]
-- b) Regierungsratsbeschluss über die Schulgelder für den Besuch ausserkantonaler Berufsschulen vom 10. August 1970;[^8]
-- c) Verordnung über die Förderung der allgemeinen Erwachsenenbildung vom 29. Oktober 2002.[^9]
+- a) Regierungsratsbeschluss über den Vollzug der Verordnung über die Berufsbildung und Berufsberatung (Berufsbildungs-Statut) vom 3. Januar 1984;[^8]
+- b) Regierungsratsbeschluss über die Schulgelder für den Besuch ausserkantonaler Berufsschulen vom 10. August 1970;[^9]
+- c) Verordnung über die Förderung der allgemeinen Erwachsenenbildung vom 29. Oktober 2002.[^10]
 
 ###### § 52 Veröffentlichung, Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2007 in Kraft.[^10]
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2007 in Kraft.[^11]
 
 <sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
@@ -483,8 +483,9 @@ Mit dem Inkrafttreten dieses Beschlusses werden die folgenden Erlasse aufgehoben
 [^3]: Fassung vom 17. Juni 2008.
 [^4]: Abs. 2 und 3 (neu) in der Fassung vom 27. Mai 2008; bisheriger Abs. 3 wurde zu Abs. 4.
 [^5]: Abs. 1 Bst. a in der Fassung vom 17. Juni 2008.
-[^6]: Abs. 2 aufgehoben am 23. Juni 2009; bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
-[^7]: GS 17-471.
-[^8]: GS 15-793.
-[^9]: GS 20-332.
-[^10]: Abl 2006 1942; Änderungen vom 17. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1339), vom 27. Mai 2008 am 1. August 2008 (Abl 2008 1160) und vom 23. Juni 2009 (§ 46 Abs. 2, 3 und 4) am 1. August 2009 (Abl 2009 1464) in Kraft getreten.
+[^6]: Fassung vom 23. Juni 2009.
+[^7]: Abs. 2 aufgehoben am 23. Juni 2009; bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
+[^8]: GS 17-471.
+[^9]: GS 15-793.
+[^10]: GS 20-332.
+[^11]: Abl 2006 1942; Änderungen vom 17. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1339), vom 27. Mai 2008 am 1. August 2008 (Abl 2008 1160) und vom 23. Juni 2009 am 1. August 2009 [§ 46 Abs. 2, 3 und 4] bzw. am 1. August 2010 [§ 24] (Abl 2009 1464) in Kraft getreten.
