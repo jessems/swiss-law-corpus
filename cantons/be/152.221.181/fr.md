@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/126804/fr"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/126827/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -567,7 +567,7 @@ publique des écoles professionnelles [n'est plus valable (jusqu' au 31. 12. 200
 
 20. Ordonnance du 6 juillet 1988 concernant l'octroi de subsides de formation (Ordonnance sur les
 bourses) [Abrogée par O du 5. 4. 2006 sur l'octroi de subsides de formation (OSF); RSB 438.312]
-21. Règlement du 3 novembre 1931 de la «Fondation de Harries» [RSB 438.513]
+21. Règlement du 3 novembre 1931 de la «Fondation de Harries» [RSB 438.513; abrogé ROB 10–77]
 22. Ordonnance du 22 août 2001 sur la péréquation financière et la compensation des charges
 (OPFC) [RSB 631.111]
 23. Ordonnance cantonale du 29 octobre 1997 sur les forêts (OCFo) [RSB 921.111]
@@ -600,7 +600,7 @@ Secrétariat général
 1.2 ... [Abrogés le 5. 3. 2008]
 à
 1.4
-2. Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation [Teneur
+2. Office de l'enseignement préscolaire et obligatoire, du conseil et de l'orientation [Teneur
 du 5. 3. 2008]
 
 2.1 Kommission für Lehrplan- und Lehrmittelfragen – LPLMK [Teneur du 28. 5. 2008]
@@ -611,9 +611,13 @@ du canton
 2.5 Commission de formation des conseillers/conseillères en éducation et psychologues scolaires
 [Teneur du 28. 5. 2008]
 
-2.6 Commission de l’Ecole cantonale de langue française de Berne [Teneur du 28. 5. 2008]
-2.7 ... [Abrogé le 28. 5. 2008]
-2.8 ... [Abrogé le 5. 3. 2008]
+2.6 Commission de l'Ecole cantonale de langue française de Berne [Teneur du 28. 5. 2008]
+2.7 Commission des congés de formation pour la partie francophone du canton [Teneur du 3. 3.
+2010]
+
+2.8 Commission des congés de formation pour la partie germanophone du canton [Teneur du 3. 3.
+2010]
+
 2.9 ... [Abrogé le 28. 5. 2008]
 2.10 ... [Abrogé le 28. 3. 2007]
 2.11 ... [Abrogé le 28. 3. 2007]
@@ -625,7 +629,8 @@ Office de l'enseignement secondaire du 2e degré et de la formation professionne
 3.2 ... [Abrogé le 7. 11. 2007]
 3.3 Commission du gymnase français [Teneur du 7. 11. 2007]
 3.4 Commission cantonale de maturité - CCM
-3.5 Commission cantonale d’examen pour les écoles de culture générale – CCECG [Teneur du 7.
+
+3.5 Commission cantonale d'examen pour les écoles de culture générale – CCECG [Teneur du 7.
 11. 2007]
 
 3.6 Kommission für das Seeland Gymnasium Biel [Teneur du 7. 11. 2007]
@@ -642,7 +647,7 @@ Office de l'enseignement secondaire du 2e degré et de la formation professionne
 3.17 Kommission für das Gymnasium Neufeld [Teneur du 7. 11. 2007]
 3.18 Kommission für das Bildungszentrum Sekundarstufe II Langenthal
 3.19 ... [Abrogé le 7. 11. 2007]
-3.20 Conférence des directions d’école de culture générale – CDECG [Teneur du 7. 11. 2007]
+3.20 Conférence des directions d'école de culture générale – CDECG [Teneur du 7. 11. 2007]
 3.21 Conférence des directions de gymnase – CDG [Teneur du 7. 11. 2007]
 3.22 Conseil pour la formation professionnelle - CFPr
 3.23 Conférence des écoles professionnelles du canton de Berne, CEPB [Teneur du 9. 11. 2005]
@@ -669,26 +674,22 @@ bernois
 3.43 Kantonale Prüfungskommission Bern-Mittelland - KPK II
 3.44 Kantonale Prüfungskommission Emmental/Oberaargau - KPK III
 3.45 Commission d'examen cantonale de Biel/Bienne-Seeland - CEC IV
-3.46 Commission d'examen cantonale du Jura bernois - CEC V
 
-3.47 Commission d’orientation professionnelle [Teneur du 5. 3. 2008]
+3.46 Commission d'examen cantonale du Jura bernois - CEC V
+3.47 Commission d'orientation professionnelle [Teneur du 5. 3. 2008]
 3.48 ... [Abrogés le 9. 11. 2005]
 à
 3.75
 4. Office de l'enseignement supérieur
 4.1 Commission de maturité pour les études de théologie [Teneur du 5. 3. 2008]
 4.2 Conférence de coordination Université - Direction de l'instruction publique - BEDUNI
-4.3 Conférence de coordination Haute école spécialisée bernoise – Direction de l’instruction
+4.3 Conférence de coordination Haute école spécialisée bernoise – Direction de l'instruction
 publique – HES-BE/INS [Teneur du 5. 3. 2008]
 4.4 Koordinationskonferenz Pädagogische Hochschule – Erziehungsdirektion – PÄDHERZ [Teneur
 du 5. 3. 2008]
 
-4.5 Commission des congés de formation pour la partie francophone du canton [Teneur du 5. 3.
-2008]
-
-4.6 Commission des congés de formation pour la partie germanophone du canton [Teneur du 5. 3.
-2008]
-
+4.5 ... [Abrogé le 3. 3. 2010]
+4.6 ... [Abrogé le 3. 3. 2010]
 4.7 ... [Abrogés le 28. 3. 2007]
 à
 4.11
@@ -744,7 +745,7 @@ ROB 03–88; O sur la mise en œuvre des mesures découlant de l'Examen stratég
 publiques dans les domaines de compétence de la Direction de la police et des affaires militaires; en
 vigueur dès le 1. 1. 2004
 23.6.2004 O
-ROB 04–54 (art. 27); O réglant l’admission et la promotion dans les écoles cantonales de maturité
+ROB 04–54 (art. 27); O réglant l'admission et la promotion dans les écoles cantonales de maturité
 spécialisée (OAPEMSp); en vigueur dès le 1. 8. 2004
 30.6.2004 O
 ROB 04–55; en vigueur dès le 1. 9. 2004 et le 1. 1. 2005
@@ -774,5 +775,7 @@ ROB 08–32; en vigueur dès le 1. 5. 2008
 ROB 08–63 (art. 29); O sur l'école obligatoire (OEO); en vigueur dès le 1. 8. 2008
 29.10.2008 O
 
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+3.3.2010 O
+ROB 10–27 (II.); O sur le statut du corps enseignant (OSE); en vigueur dès le 1. 8. 2010
