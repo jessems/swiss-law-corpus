@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "317.121.2"
 title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/66095/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/66097/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12815"
 format: "pdf"
 ---
 
 317.121.2 Studien- und Prüfungsreglement der Pädagogischen Hochschule
-Zentralschweiz 8 (PHZ-Prüfungsreglement)
+Zentralschweiz 10 (PHZ-Prüfungsreglement)
 vom 3. Juli 2006 1
 Der Konkordatsrat der Pädagogischen Hochschule Zentral-schweiz,
 gestützt auf Art. 11 des Konkordats über die Pädagogische Hochschule Zentralschweiz (PHZ-Konkordat) vom 15.
@@ -28,7 +28,7 @@ Geltungsbereich
 1 Das Reglement regelt die Voraussetzungen für den Abschluss der Ausbildungen an der Pädagogischen Hochschule
 Zentralschweiz (PHZ), die Zuständigkeiten für Studienentscheide sowie die Modalitäten von Promotions- und
 Prüfungsverfahren.
-2 Das Reglement gilt für die folgenden Ausbildungsgänge:
+2 Das Reglement gilt für folgende Ausbildungsgänge: 10
 
 a.
 
@@ -36,15 +36,19 @@ Ausbildung zur Lehrperson für den Kindergarten und die Unterstufe der Primarsch
 
 b.
 
-Ausbildung zur Lehrperson für die Primarschule,
+Ausbildung zur Lehrperson der Primarschule,
 
 c.
 
-Ausbildung zur Lehrperson für die Sekundarstufe I,
+Ausbildung zur Lehrperson der Sekundarstufe I,
 
 d.
 
-Ausbildung zum Lehrdiplom in Schulischer Heilpädagogik. 8
+Ausbildung zum Lehrdiplom in Schulischer Heilpädagogik,
+
+e.
+
+Studienprogramm Sekundarstufe II.
 
 Art. 2
 
@@ -72,8 +76,7 @@ A
 
 Hervorragend:
 
-ausgezeichnete Leistungen, nur wenig unbedeutende
-Fehler
+ausgezeichnete Leistungen, nur wenig unbe-deutende Fehler
 
 B
 
@@ -85,8 +88,8 @@ C
 
 Gut:
 
-insgesamt gute und solide Arbeit, jedoch mit einigen
-grundlegenden Fehlern
+insgesamt gute und solide Arbeit, jedoch mit einigen grundlegenden
+Fehlern
 
 D
 
@@ -98,15 +101,14 @@ E
 
 Ausreichend:
 
-die gezeigten Leistungen entsprechen den
-Mindestanforderungen
+die gezeigten Leistungen entsprechen den Mindestanforderungen
 
 FX
 
 Nicht bestanden:
 
-das heisst es sind Verbesserungen erforderlich, bevor
-die Leistungen anerkannt werden
+das heisst es sind Verbesserungen erforderlich, bevor die Leistungen
+anerkannt werden
 
 F
 
@@ -118,7 +120,7 @@ ECTS-Punkte
 
 es sind erhebliche Verbesserungen erforderlich
 
-Die Anzahl ECTS-Punkte für jedes Qualifikationselement, für jedes Bachelor- und Masterprüfungselement sowie für die
+Die Anzahl ECTS-Punkte für jedes Qualifikationselement, für jedes Ba-chelor- und Masterprüfungselement sowie für die
 Bachelor- und die Masterarbeit ist im jeweiligen Studienplan festgelegt.
 II.
 
@@ -200,9 +202,9 @@ Art. 9
 
 Prüfungskommission
 
-1 Das Rektorat jeder Teilschule setzt eine Prüfungskommission ein, die aus vier bis sechs Mitgliedern besteht und sich
+1 Das Rektorat jeder Teilschule setzt eine Prüfungskommission ein, die aus vier bis acht Mitgliedern besteht und sich
 aus der Rektorin oder dem Rektor der Teilschule, Vertreterinnen und Vertretern der verschiedenen Ausbildungsbereiche
-sowie mindestens einer Vertreterin oder einem Vertreter einer anderen Teilschule zusammensetzt. 9
+sowie mindestens einer Vertreterin oder einem Vertreter einer anderen Teilschule zusammensetzt. 10
 2 Sie entscheidet:
 
 a.
@@ -225,14 +227,13 @@ Examinierende
 
 1 Die Dozentinnen und Dozenten nehmen als Examinierende die Bachelor- und die Masterprüfung ab.
 2 Sie beurteilen oder bewerten im Einvernehmen mit den Fachexpertinnen und -experten die von den Studierenden
-
 erbrachten Leistungen. Bei Uneinigkeit entscheiden die Fachexpertinnen und –experten. 9
+
 Art. 11
 
 Fachexpertinnen und -experten
 
 1 Die jeweilige Prüfungskommission setzt Fachexpertinnen und -experten ein, die bei der Bachelor- und der
-
 Masterprüfung mitwirken und den ordnungsgemässen Verlauf der Prüfungen überwachen. 9
 2 Die Überwachung der verschiedenen Prüfungsteile kann stichprobenartig erfolgen.
 
@@ -256,17 +257,9 @@ Voraussetzungen für dessen erfolgreichen Abschluss fest und gibt sie den Studie
 
 Art. 13
 
-Schlussprüfungen 8
+Grundstudium 10
 
-Die Ausbildungen zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe werden mit der Bachelorprüfung,
-die Ausbildungen zur Lehrperson für die Sekundarstufe I und zur Lehrperson in Schulischer Heilpädagogik mit der
-Masterprüfung abgeschlossen.
-... 8
-Art. 14
-
-Grundsatz
-
-Im Rahmen des stufenübergreifenden Grundstudiums wird:
+Im Rahmen des stufenübergreifenden Grundstudiums wird
 a.
 
 die berufsspezifische Eignung für das Studium und für den Beruf abgeklärt (Eignungsabklärung) und
@@ -275,9 +268,9 @@ b.
 
 im Rahmen der Akzessmodule die richtige Stufen- und Fachwahl bezüglich des Hauptstudiums sichergestellt.
 
-Art. 15
+Art. 14
 
-Bestehen von Modulen und Eignungsabklärung
+Bestehen von Modulen und Eignungsabklärung 10
 
 1 Module und Eignungsabklärung sind bestanden, wenn die für die einzelnen Module und die Eignungsabklärung
 festgelegten Anforderungen erfüllt sind.
@@ -286,10 +279,15 @@ Konkordatsrat zu genehmigen sind. Die Prüfungskommission legt auf der Grundlage
 Wiederholungsauflagen für jede Studierende und jeden Studierenden fest.
 3 Wird die Eignungsabklärung nicht bestanden, muss das Mentorat des Grundjahrs wiederholt werden.
 
-2.
+Art. 15
 
-Bachelorprüfung bei der Ausbildung zur Lehrperson der Sekundarstufe I
+Schlussprüfungen der Studiengänge 10
 
+Die Ausbildungen zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe werden mit der Bachelorprüfung,
+die Ausbildungen zur Lehrperson für die Sekundarstufe I und zur Lehrperson in Schulischer Heilpädagogik mit der
+Masterprüfung abgeschlossen.
+2. Bachelorprüfung bei der Ausbildung zur Lehrperson der
+Sekundarstufe I
 Art. 16
 
 Grundsatz
@@ -361,12 +359,13 @@ Primarstufe,
 
 c.
 
-im Fach Deutsch sowie in drei weiteren Fächern des Studienbereichs "Fach und Unterricht" gemäss Vorgaben der
-Schulleitung für die Kindergarten/Unterstufe,
+im Fach Deutsch sowie in drei weiteren Fächern des Studienbereichs "Fach und Unterricht" gemäss Vorgaben
+der Schulleitung für die Kindergarten/Unterstufe,
 
 d.
 
-in zwei frei wählbaren Studienbereichen gemäss Studienplan des Masterstudiengangs Schulische Heilpädagogik,
+in zwei frei wählbaren Studienbereichen gemäss Studienplan des Masterstudiengangs Schulische
+Heilpädagogik,
 
 e.
 
@@ -415,6 +414,18 @@ c.
 
 eine Bescheinigung über das absolvierte Spezialisierungsstudium.
 
+4. 10
+
+Studienprogramm Sekundarstufe II
+
+Art. 22 bis
+1 Im Rahmen des Studienprogramms Sekundarstufe II führt die PHZ auf der Basis einer Vereinbarung für
+Hochschulen, welche Ausbildungen von Lehrpersonen für die Sekundarstufe II anbieten, bestimmte pädagogischdidaktische Teilmodule zu Handen der Gesamtausbildung durch.
+2 Die übertragenen Module werden von der PHZ in eigener Verantwortung und gestützt auf das für die PHZ geltende
+Ausbildungsrecht durchgeführt und bewertet.
+3 Das Studienprogramm Sekundarstufe II ist organisatorisch der Leitung des Studiengangs Sekundarstufe I
+zugeordnet.
+
 IV.
 
 SCHLUSSBESTIMMUNGEN
@@ -458,24 +469,31 @@ Art. 27
 Rechtsmittel
 
 1 Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die
+
 Verwaltungsrechtspflege vom 3. Juli 1972 6 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und
 begründet Verwaltungsbeschwerde geführt werden.
-2 Die Beschwerdefrist beträgt 30 Tage. 9
+3 Die Rechtsmittelbefugnis gegen Entscheide in Modulen, die gestützt auf Artikel 22bis für die Universität Luzern
 
-Art. 27b is
+durchgeführt werden, richtet sich nach § 24 der Studien- und Prüfungsordnung (SPO) der Universität Luzern für den
+Studiengang Master of Arts in Religionslehre mit Lehrdiplom für Maturitätsschulen im Schulfach Religionslehre (MA
+Religionslehre). 10
+2 Die Beschwerdefrist beträgt 30 Tage. 10
+
+Art. 27 bis
 
 Übergangsregelung 8
 
 Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen gilt bis und mit denjenigen Ausbildungen, die im
+
 Studienjahr 2007/2008 beginnen, kantonal luzernisches Recht.
 Art. 28
 
 Inkrafttreten
 
 1 Dieses Reglement tritt am 1. August 2006 in Kraft. Es ist zu veröffentlichen.
-2 Mit dem Inkrafttreten dieses Reglement wird das Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz
+2 Mit dem Inkrafttreten dieses Reglements wird das Prüfungsreglement der Pädagogischen Hochschule
+Zentralschweiz vom 6. Februar 2004 7 aufgehoben.
 
-vom 6. Februar 2004 7 aufgehoben.
 Endnoten
 1
 
@@ -516,3 +534,7 @@ Fassung gemäss Konkordatsratsbeschluss vom 4. Juli 2007, A 2007, 1412; in Kraft
 9
 
 Fassung gemäss Konkordatsratsbeschluss vom 18. Dezember 2008, A 2009, 311; in Kraft seit 1. Januar 2009
+
+10
+
+Fassung gemäss Konkordatsratsbeschluss vom 2. Juli 2010, A 2010, 1779; in Kraft seit 1. August 2010
