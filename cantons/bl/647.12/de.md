@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "647.12"
 title: "Verordnung für die Schulleitung und die Schulsekretariate"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/7084/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/7085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1966"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Februar 2010 (rückwirkend)
+1. August 2010
 
 647.12
 
@@ -68,9 +68,11 @@ d. sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsp
 e. sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
 zusammen.
 2
+
 Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und den
 Mitarbeiterinnen und Mitarbeitern der Schulsekretariate in personellen, pädagogischen, organisatorischen und administrativen Fragen weisungsberechtigt.5
-
+3
+Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
 1
 2
 3
@@ -89,9 +91,6 @@ Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 20
 
 647.12
 
-3
-
-Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
 §3
 Organisation, Zusammensetzung, Konstituierung
 Die Organisation der Schulleitung wird auf Antrag der Schulleitung durch den
@@ -108,6 +107,12 @@ Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz
 Der Lehrerinnen- und Lehrerkonvent hat in Bezug auf den Vorsitz der Schulleitung ein Vorschlagsrecht.
 4
 Im Übrigen konstituiert sich die Schulleitung selbst.
+
+3
+
+647.12
+
+trag für ihr ganzes Pensum. Darin ist die Unterrichtsverpflichtung zu regeln.
 
 1
 
@@ -144,18 +149,13 @@ Anstellung von Schulleitungsmitgliedern mit pädagogischer
 Ausbildung
 1
 Die Schulleitungsmitglieder der Volksschule mit pädagogischer Ausbildung
-1
-
-Ergänzung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
-
-3
-
-647.12
-
 erhalten für ihre Unterrichts- und ihre Schulleitungstätigkeit je einen unbefristeten
 Anstellungsvertrag.
 2
-Die Schulleitungsmitglieder mit pädagogischer Ausbildung der Berufsfachschulen, Musikschulen und Gymnasien erhalten einen unbefristeten Arbeitsvertrag für ihr ganzes Pensum. Darin ist die Unterrichtsverpflichtung zu regeln.
+Die Schulleitungsmitglieder mit pädagogischer Ausbildung der Berufsfachschulen, Musikschulen und Gymnasien erhalten einen unbefristeten Arbeitsver1
+
+Ergänzung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
+
 §7
 Rückkehr in die Lehrtätigkeit
 Schulleitungsmitgliedern mit pädagogischer Ausbildung ist nach Aufgabe der
@@ -191,6 +191,7 @@ Volksschulen
 
 § 94
 Leitungszeit
+1
 Die Leitungszeit für die Schulleitungen der Volksschulen besteht aus einem
 Lektionensockel und einer Leitungszeitzuteilung, welche aufgrund der Klassenzahl der Schule berechnet werden.
 2
@@ -200,13 +201,19 @@ Lehrer der entsprechenden Schulart berechnet.
 Die Leitungszeit wird alle 2 Schuljahre durch das Amt für Volksschulen überprüft
 und ist bei veränderten Verhältnissen aufgrund der Klassenzahl des Vorjahres
 auf den 1. August anzupassen.
+§ 105
+Lektionensockel
+Für Kindergärten und Primarschulen beträgt der Lektionensockel pro Schule:
+
 1
 
 1
 2
 3
 4
+5
 
+Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
 Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
 Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
 Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
@@ -218,10 +225,6 @@ Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 20
 
 647.12
 
-§ 101
-Lektionensockel
-1
-Für Kindergärten und Primarschulen beträgt der Lektionensockel pro Schule:
 a. 1 Lektion bei 1 bis 5 Klassen;
 b. 2 Lektionen bei 6 bis 10 Klassen;
 c. 3 Lektionen bei 11 und mehr Klassen.
@@ -230,56 +233,19 @@ c. 3 Lektionen bei 11 und mehr Klassen.
 Für Sekundarschulen (inkl. W erkjahr) beträgt der Lektionensockel:
 a. 8 Lektionen bei 8 und mehr Klassen;
 b. 2 Lektionen pro Nebenschulstandort.
-§ 112
+§ 111
 Leitungszeitzuteilung
+1
 Für Kindergärten und Primarschulen beträgt die Leitungszeitzuteilung 1 Lektion
 pro Klasse.
 2
 Für Sekundarschulen (inkl. W erkjahr) beträgt die Leitungszeitzuteilung 1.2
 Lektionen pro Klasse.
 3
-Für die Integrative Schulungsform (ISF) beträgt die Leitungszeitzuteilung:
-a. 0.5 Lektion für 14-27 Lektionen;
-b. 1 Lektion für 28-55 Lektionen;
-c. 2 Lektionen für 56-83 Lektionen.
-
-1
-
-5
-
-647.12
-
-d. Primarschule mit Integrativer Schulungsform (ISF) und Kleinklassen (KK)
-e. Sekundarschule (inkl. W erkjahr)
-
-10
-9
-
-2
-
-Die Einreihung in die höhere Lohnklasse gemäss Buchstaben b und d setzt
-voraus, dass an der Schule mindestens 10 Kinder im Umfang von mindestens 14
-Lektionen VSH, ISF oder KK-Unterricht in Anspruch nehmen.
-3
-W ird die VSH, ISF oder der KK-Unterricht in einem Kreisschulverband geführt,
-wird die Kreisschulleitung für Spezielle Förderung in die entsprechend höhere
-Lohnklasse eingereiht.
+Bei der Integrativen Schulungsform (ISF) entspricht die Leitungszeitzuteilung
+der Anzahl indizierter Förderlektionen geteilt durch die Pflichtlektionen der jeweiligen Schulstufe multipliziert mit dem entsprechenden Leitungsansatz gemäss den
+Absätzen 1 und 2.2
 4
-Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50 Prozent
-als Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in
-die Lohnklassen gemäss Absatz 1 eingereiht.
-5
-Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50 Prozent
-als Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in die
-Lohnklassen gemäss Absatz 1 und für das Unterrichtspensum in die ihrer
-Lehrerinnen- und Lehrerfunktion entsprechende Lohnklasse eingereiht.
-
-B.
-
-Berufsfachschulen, Gymnasien
-
-4
-
 Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf Erhöhung der Leitungszeit.
 
 § 123
@@ -304,15 +270,46 @@ b. Kindergarten mit Vorschul Heilpädagogik (VSH)
 11
 c. Primarschule ohne Integrative Schulungsform (ISF) und Klein11
 klassen (KK)
+d. Primarschule mit Integrativer Schulungsform (ISF) und Klein10
+klassen (KK)
+e. Sekundarschule (inkl. W erkjahr)
+9
 1
 2
 3
 4
 
 Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
+Fassung vom 27. April 2010 (GS 37.71), in Kraft seit 1. August 2010.
 Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
 Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
-Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
+
+5
+
+647.12
+
+2
+
+Die Einreihung in die höhere Lohnklasse gemäss Buchstaben b und d setzt
+voraus, dass an der Schule mindestens 10 Kinder im Umfang von mindestens 14
+Lektionen VSH, ISF oder KK-Unterricht in Anspruch nehmen.
+3
+W ird die VSH, ISF oder der KK-Unterricht in einem Kreisschulverband geführt,
+wird die Kreisschulleitung für Spezielle Förderung in die entsprechend höhere
+Lohnklasse eingereiht.
+4
+Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50 Prozent
+als Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in
+die Lohnklassen gemäss Absatz 1 eingereiht.
+5
+Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50 Prozent
+als Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in die
+Lohnklassen gemäss Absatz 1 und für das Unterrichtspensum in die ihrer
+Lehrerinnen- und Lehrerfunktion entsprechende Lohnklasse eingereiht.
+
+B.
+
+Berufsfachschulen, Gymnasien
 
 § 141
 Amtsauftrag
@@ -329,25 +326,28 @@ Unterrichtsverpflichtung von 6 Lektionen pro W oche.
 
 § 163
 Stellenplan
-Den Schulen der Sekundarstufe II stehen für Schulleitungsaufgaben die folgenden Stellenprozente zur Verfügung:
+1
+Den Schulen der Sekundarstufe II stehen für Schulleitungsaufgaben folgende
+Stellenprozente zur Verfügung:
 a. Berufsfachschulen Liestal, Münchenstein und Muttenz
 je 240%
-
+b. Berufsfachschule Muttenz für die Führung der Kantonalen Techni30%
+ker/innenschule für Informatik (KTSI)
+c. Gymnasien Muttenz, Münchenstein, Oberwil
+je 295%
+d. Gymnasium Liestal
+365%
 1
 2
 3
 
 Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
 Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
-Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
+Fassung vom 27. April 2010 (GS 37.71), in Kraft seit 1. August 2010.
 
 85 - 1.9.2010
 
 6
-b. Berufsfachschule Muttenz für die Führung der Kantonalen
-Techniker/innenschule für Informatik (KTSI)
-c. Gymnasien Muttenz, Münchenstein, Oberwil
-d. Gymnasium Liestal
 e. Gymnasium Laufental-Thierstein
 f. Amt für Berufsbildung und Berufsberatung für die besonderen
 Schulleitungsaufgaben
@@ -356,23 +356,24 @@ Schulleitungsaufgaben
 
 7
 
-30%
-
-f.
-
-je 295%
-365%
 225%
 100%
 
+g.
+h.
+
+2
+Dem Gymnasium, dessen Rektorin oder Rektor die Dienstelle Gymnasien leitet,
+stehen zusätzliche Personalressourcen im Umfang von maximal 70% zur Verfügung. Diese können in der Schulleitung oder im administrativen Bereich eingesetzt werden.
+
 § 171
 Lohneinreihung
-1
 Die Rektorinnen und Rektoren der Berufsfachschulen und Gymnasien mit
 pädagogischer Ausbildung sind in der Lohnklasse 6 eingereiht.
 2
 Die übrigen Schulleitungsmitglieder mit pädagogischer Ausbildung sind in der
 Lohnklasse 8 eingereiht.
+1
 
 C.
 
@@ -399,14 +400,22 @@ c. sie besucht die Lehrerinnen und Lehrer im Unterricht;
 d. sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt die
 Personalakten;
 e. sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf;
+f. sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung;
 
 1
 
+1
+2
+3
+
+Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
+Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
+Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
+
 647.12
 
-sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung;
-g. sie führt im Auftrag des Schulrates die interne Evaluation der Schule durch;
-h. sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen
+sie führt im Auftrag des Schulrates die interne Evaluation der Schule durch;
+sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen
 Evaluation um;
 i. sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und Mentoren bei;
 j. sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht;
@@ -429,6 +438,7 @@ Busse gegenüber den Erziehungsberechtigten.
 
 Der Aufgabenkatalog kann nach den Bedürfnissen der Schularten und Schulen
 ergänzt werden.
+
 V.
 
 Unterrichtsbesuche
@@ -446,26 +456,16 @@ Arbeitsverträgen in der Regel ein Mal jährlich;
 d. auf W unsch der Lehrerinnen und Lehrer.
 2
 
-1
-2
-3
-
-Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
-Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
-Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
-
 Die Unterrichtsbesuche finden in der Regel angekündigt statt. Die Schulleitungsmitglieder und die Lehrerinnen und Lehrer können vorgängig Beobachtungskriterien vereinbaren.
-85 - 1.9.2010
+3
+Die Schulleitungsmitglieder halten die Eindrücke der Unterrichtsbesuche zu85 - 1.9.2010
 
 8
 
 647.12
 
-3
-
-Die Schulleitungsmitglieder halten die Eindrücke der Unterrichtsbesuche zuhanden der betreffenden Lehrerinnen und Lehrer schriftlich fest und besprechen
+handen der betreffenden Lehrerinnen und Lehrer schriftlich fest und besprechen
 diese mit ihnen. Das Schriftstück wird in die Personalakten abgelegt.
-
 § 22
 Unterrichtsbesuche durch Fachpersonen
 Zur Beurteilung des Unterrichts können die Schulleitungen oder die Lehrerinnen
@@ -480,18 +480,6 @@ schriftlich festgehalten.
 4
 Die für die Schulart zuständige Dienststelle erlässt über den Unterrichtsbesuch
 von Fachpersonen Richtlinien und sorgt für deren Aus- und W eiterbildung.
-
-9
-
-647.12
-
-§ 25 1
-Mitarbeiterinnen und Mitarbeiter der Schulsekretariate
-Das Mitarbeiterinnen- und Mitarbeitergespräch mit den Mitarbeiterinnen und
-Mitarbeitern der Schulsekretariate wird gemäss der Personalgesetzgebung,
-welcher die betreffende Mitarbeiterin oder der betreffende Mitarbeiter unterstellt
-ist, durchgeführt.
-
 1
 
 § 23
@@ -508,6 +496,17 @@ A.
 
 M itarbeiterinnen- und M itarbeitergespräch
 Durchführung1
+
+9
+
+647.12
+
+§ 25 1
+Mitarbeiterinnen und Mitarbeiter der Schulsekretariate
+Das Mitarbeiterinnen- und Mitarbeitergespräch mit den Mitarbeiterinnen und
+Mitarbeitern der Schulsekretariate wird gemäss der Personalgesetzgebung,
+welcher die betreffende Mitarbeiterin oder der betreffende Mitarbeiter unterstellt
+ist, durchgeführt.
 
 B.
 
@@ -532,20 +531,13 @@ f. die individuelle Zielvereinbarung;
 g. die Arbeitsbedingungen an der Schule.
 2
 
-2
-
 § 24
-Lehrerinnen un Lehrer
+Lehrerinnen un Lehrer2
+1
 Die Mitglieder der Schulleitung führen mit den Lehrerinnen und Lehrern folgende Mitarbeiterinnen- und Mitarbeitergespräche durch:3
 a. bei unbefristeten und bei auf mehr als 12 Monaten befristeten Arbeitsverträgen spätestens einen Monat vor Ablauf der allfälligen Probezeit;
 b. nach Ablauf der Probezeit regelmässig oder auf W unsch der Schulleitung
 oder der Mitarbeiterin oder des Mitarbeiters.
-
-Die Lehrerinnen und Lehrer haben das Recht, aus ihrer Sicht die Leistungen der
-Schulleitung zu beurteilen.
-
-1
-
 2
 
 Ort und Termin des Mitarbeiterinnen- und Mitarbeitergesprächs werden einvernehmlich angesetzt. Spezielle Gesprächsgegenstände werden im Voraus
@@ -558,6 +550,9 @@ schriftlich ausgetauscht.
 Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
 Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
 Fassung vom 9. Februar 2010 (GS 37.21), rückwirkend in Kraft seit 1. Februar 2010.
+
+Die Lehrerinnen und Lehrer haben das Recht, aus ihrer Sicht die Leistungen der
+Schulleitung zu beurteilen.
 
 § 28
 Zweitbeurteilung
