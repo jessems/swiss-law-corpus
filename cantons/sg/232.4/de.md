@@ -1,107 +1,87 @@
 ---
 jurisdiction: "SG"
 number: "232.4"
-title: "Vereinbarung über den Besuch von Berufsschulen des Kantons St.Gallen durch Lehrlinge aus dem Fürstentum Liechtenstein"
+title: "Vereinbarung über den Besuch von Berufsfachschulen im Kanton St.Gallen durch Lernende aus dem Fürstentum Liechtenstein"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/73559/de"
+version: "2010-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/232.4/versions/411/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14557"
-format: "pdf"
+format: "lexwork"
 ---
 
 232.4
 
-Vereinbarung
-über den Besuch von Berufsschulen des Kantons St.Gallen durch
-Lehrlinge aus dem Fürstentum Liechtenstein
-vom 23. April 2003 1
+Vereinbarung<br>über den Besuch von Berufsfachschulen im Kanton St.Gallen durch Lernende aus dem Fürstentum Liechtenstein
+
+vom 29.06.2010 (Stand 01.08.2010)
+
 Die Regierungen des Fürstentums Liechtenstein und des Kantons St.Gallen
-vereinbaren:
 
-Grundsatz
-Art. 1.
-1
-Lehrlinge mit Lehrort im Fürstentum Liechtenstein können den Unterricht
-an den Berufs- und Weiterbildungszentren des Kantons St.Gallen sowie an
-Berufsschulen mit nichtstaatlichen Trägern nach Art. 18 Abs. 2 des
-Einführungsgesetzes zur Bundesgesetzgebung über die Berufsbildung des
-Kantons St.Gallen vom 19. Juni 19832 besuchen.
-2 Es gelten die gleichen Bedingungen wie für St.Galler Lehrlinge.
-Betriebsbeiträge
-Art. 2.
-1 Das Fürstentum Liechtenstein leistet für Lehrlinge mit Lehrort im
-Fürstentum Liechtenstein Betriebsbeiträge, die den Leistungen von Bund und
-Kanton für Lehrlinge mit Lehrort im Kanton St.Gallen entsprechen.
-Baukostenbeiträge
-Art. 3.
-1 Für das Berufs- und Weiterbildungszentrum Buchs leistet das Fürstentum
-Liechtenstein zusätzlich anteilige Baukostenbeiträge in der Höhe der Beiträge
-von Bund und Kanton.
-2 Anträge für Baukostenbeiträge an Neu- oder Umbauten werden dem Amt
-für Berufsbildung des Fürstentums Liechtenstein vor dem Projektbeginn zur
-Stellungnahme vorgelegt. Rechnungen und Bauabrechnung werden getrennt
-eingereicht.
-3 Wird eine Baukommission bestellt, kann das Fürstentum Liechtenstein eine
-Vertretung delegieren. Bei der Vergabe von Bau-, Liefer- und
-Dienstleistungsaufträgen werden Anbieter aus dem Fürstentum Liechtenstein
-schweizerischen Anbietern gleich gestellt.
-Mitsprache
-Art. 4.
-1 In Grundsatzfragen der Gestaltung des Berufsschulbetriebes für
-Grundausbildung und Weiterbildung am Berufs- und Weiterbildungszentrum
-Buchs, die in der Weisungskompetenz des Amtes für Berufsbildung liegen,
-wird das Amt für Berufsbildung des Fürstentums Liechtenstein in
-angemessener Weise einbezogen.
-Vertretung in der Berufsschulkommission
-Art. 5.
-1 Dem Fürstentum Liechtenstein wird eine angemessene Vertretung in den
-Berufsschulkommissionen gewährt.
-Zutritt zu Unterricht und Prüfungen
-Art. 6.
-1 Das Amt für Berufsbildung des Fürstentums Liechtenstein kann Unterricht
-und Prüfungen an den Berufs- und Weiterbildungszentren und an den
-Berufsschulen nach Art. 1 Abs. 1 dieser Vereinbarung jederzeit besuchen
-lassen, wenn die Besuche Angelegenheiten oder Prüfungen von Lehrlingen
-mit Lehrort im Fürstentum Liechtenstein betreffen.
-2 Berufs- und Weiterbildungszentren sowie Prüfungsbehörden des Kantons
-St.Gallen gewähren dem Amt für Berufsbildung des Fürstentums
-Liechtenstein Zutritt zu Teil-, Zwischen- und Lehrabschlussprüfungen sowie
-Einsicht in die Prüfungsunterlagen, soweit Lehrlinge mit Lehrort im
-Fürstentum Liechtenstein an den Prüfungen beteiligt sind.
-Wählbarkeit
-Art. 7.
-1 Personen mit Wohnsitz im Fürstentum Liechtenstein, welche die
-Anforderungen nach der st.gallischen Gesetzgebung erfüllen, sind als
+vereinbaren:[^1]
 
-Lehrkräfte sowie als Prüfungsexpertinnen und Prüfungsexperten wählbar.
+###### Art. 1 Besuch von Berufsfachschulen a)Grundsatz
 
-Kündigung
-Art. 8.
-1
-Diese Vereinbarung kann unter Einhaltung einer Frist von fünf Jahren auf
-das Ende eines Schuljahrs gekündigt werden.
-2 Eine vorzeitige Kündigung dieser Vereinbarung ist zulässig, wenn
-wesentliche Voraussetzungen der Vereinbarung nicht mehr erfüllt sind.
-Aufhebung bisherigen Rechts
-Art. 9.
-1
-Die Vereinbarung über den Besuch st.gallischer Berufsschulen durch
-Lehrlinge aus dem Fürstentum Liechtenstein vom 3. Februar 19713 wird
-aufgehoben.
-Anwendung
-Art. 10.
-1
-Diese Vereinbarung wird ab 1. Juli 2003 angewendet.
-Vaduz, 6. Mai 2003
-Regierung des Fürstentums Liechtenstein,
-Der Regierungschef:
-Otmar Hasler
-St.Gallen, 23. April 2003
-Der Präsident der Regierung:
-lic. iur. Peter Schönenberger
-Der Staatssekretär:
-lic. iur. Martin Gehrer
+<sup>1</sup> Lernende in der beruflichen Grundbildung mit Lehrort im Fürstentum Liechtenstein können den Unterricht an den Berufsfachschulen des Kantons St.Gallen sowie an Berufsfachschulen von nichtstaatlichen Trägern nach Art. 9 Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über die Berufsbildung des Kantons St.Gallen vom 23. September 2007[^2] besuchen. Es gelten die gleichen Bedingungen wie für Lernende mit Lehrort im Kanton St.Gallen.
 
-1 In Vollzug ab 1. Juli 2003.
-2 sGS 231.1.
-3 nGS 20-72 (sGS 232.4).
+<sup>2</sup> Diese Vereinbarung wird sachgemäss auf Personen mit Wohnsitz im Fürstentum Liechtenstein angewendet, die an Berufsfachschulen des Kantons St.Gallen Brückenangebote nach Art. 5 des Einführungsgesetzes zur Bundesgesetzgebung über die Berufsbildung des Kantons St.Gallen vom 23. September 2007[^3] absolvieren.
+
+###### Art. 2 b)Ausnahme
+
+<sup>1</sup> Diese Vereinbarung wird auf Lehrgänge zur Erlangung der Berufsmaturität nach Lehrabschluss (BM 2) nicht angewendet. Deren Besuch und finanzielle Abgeltung richten sich nach der Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II (Regionales Schulabkommen) vom 1. März 2001[^4].
+
+###### Art. 3 Schulgeld
+
+<sup>1</sup> Das Fürstentum Liechtenstein entrichtet ein Schulgeld:
+
+- a) in der Höhe der Vollkosten für Lernende nach Art. 1 Abs. 1 dieser Vereinbarung;
+- b) nach dem Gebührentarif für die Berufsbildung des Kantons St.Gallen vom 9.März 2010[^5] für Personen nach Art. 1 Abs. 2 dieser Vereinbarung.
+
+###### Art. 4 Vertretung in den Berufsfachschulkommissionen
+
+<sup>1</sup> Das Bildungsdepartement des Kantons St.Gallen gewährt dem Fürstentum Liechtenstein eine angemessene Vertretung in den Berufsfachschulkommissionen.[^6]
+
+###### Art. 5 Zutritt zu Unterricht und Prüfungen
+
+<sup>1</sup> Das Amt für Berufsbildung und Berufsberatung des Fürstentums Liechtenstein und die von ihm bezeichneten Personen haben jederzeit Zutritt zu Unterricht und Prüfungen an Berufsfachschulen, soweit Lernende nach Art. 1 dieser Vereinbarung den Unterricht besuchen oder an Prüfungen teilnehmen.
+
+<sup>2</sup> Schulen und Prüfungsbehörden gewähren dem Amt für Berufsbildung und Berufsberatung des Fürstentums Liechtenstein Zutritt zu Qualifikationsverfahren und Einsicht in die Prüfungsunterlagen von Lernenden nach Art. 1 Abs. 1 dieser Vereinbarung.
+
+###### Art. 6 Wählbarkeit als Lehrpersonen sowie Prüfungsexpertinnen und experten
+
+<sup>1</sup> Personen mit Wohnsitz im Fürstentum Liechtenstein, welche die Anforderungen an die Ausübung von Lehr sowie Expertinnen und Expertentätigkeit nach der eidgenössischen und der st.gallischen Gesetzgebung erfüllen, sind als Lehrpersonen an den Berufs und Weiterbildungszentren des Kantons St.Gallen sowie als Prüfungsexpertinnen und experten wählbar.
+
+###### Art. 7 Kündigung
+
+<sup>1</sup> Diese Vereinbarung kann unter Einhaltung einer Frist von fünf Jahren auf das Ende eines Schuljahres gekündigt werden.
+
+<sup>2</sup> Eine vorzeitige Kündigung ist zulässig,wenn wesentliche Voraussetzungen der Vereinbarung nicht mehr erfüllt sind.
+
+###### Art. 8 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Vereinbarung über den Besuch von Berufsschulen des Kantons St.Gallen durch Lehrlinge aus dem Fürstentum Liechtenstein vom 23. April 2003[^7] wird aufgehoben.
+
+###### Art. 9 Vollzug
+
+<sup>1</sup> Diese Vereinbarung wird ab 1. August 2010 angewendet.
+
+nGS 45–66
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 45–66 | 29.06.2010 | 01.08.2010 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 29.06.2010 | 01.08.2010 | Erlass | Grunderlass | 45–66 |
+
+[^1]: Im Amtsblatt veröffentlicht am 6. September 2010, ABl 2010, 2861; in Vollzug ab 1. August 2010.
+[^2]: sGS 231.1.
+[^3]: sGS 231.1.
+[^4]: sGS 211.81.
+[^5]: sGS 231.12.
+[^6]: Die Wahl der Berufsfachschulkommissionen obliegt nach Art. 17 Abs. 1 des Einführungsgesetzes zur Bundesgesetzgebung über die Berufsbildung vom 23. September 2007 (sGS 231.1) dem Bildungsdepartement.
+[^7]: nGS 38–46 (sGS 232.4).
