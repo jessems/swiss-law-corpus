@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Organisationsverordnung vom 14. Juni 1999 für das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (OV-WBF)"
 short: "OV-WBF"
 lang: "de"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20090401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20090401-de-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20100801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Organisationsverordnung
 für das Eidgenössische Volkswirtschaftsdepartement
 (OV–EVD)
-vom 14. Juni 1999 (Stand am 1. April 2007)
+vom 14. Juni 1999 (Stand am 1. August 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 55 des Regierungs- und
@@ -112,36 +112,37 @@ als Mitglied des Bundesrates und Chef oder Chefin des Departements.
 
 b.
 
-Es ist betraut mit Strategie, Planung, Controlling und Koordination auf
-Departementsstufe.
+Es ist betraut mit Strategie, Planung, Controlling und Koordination auf Departementsstufe.
 
 c.
 
 Ihm obliegen die Informationsbeschaffung, die Informationsplanung und die
 Kommunikation.
 
-d.
-
-Es stellt Logistikdienste bereit.
-
+d.3 Es steuert Personal, Finanzen, Logistik, Informatik und Übersetzungswesen
+auf Departementsstufe und betreibt ein SAP-Dienstleistungszentrum.
 e.
 
-Es besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung auf
-Departementsstufe.
+Es besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung auf Departementsstufe.
 
 2 Dem Generalsekretariat unterstellt sind das Büro für Konsumentenfragen (Art. 12)
 
 und die Vollzugsstelle für den Zivildienst (Art. 14).
-3 Dem
-
-Generalsekretariat administrativ zugewiesen ist die Preisüberwachung
-(Art. 11).
+3
 
 2
+
+Fassung gemäss Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
 
 Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
 
 172.216.1
+
+2bis Dem Generalsekretariat unterstellt ist zudem der Informatik-Leistungserbringer
+ISCeco. Er integriert und betreibt die Fachanwendungen der Verwaltungseinheiten
+des Departements.4
+3 Dem Generalsekretariat administrativ zugewiesen ist die Preisüberwachung (Art. 11).
 
 2. Abschnitt: Die Ämter
 Art. 5
@@ -155,8 +156,8 @@ und Zusammenarbeit (DEZA) des Eidgenössischen Departements für auswärtige
 Angelegenheiten (EDA), der Entwicklungspolitik und Ostzusammenarbeit.
 2 Das SECO verfolgt insbesondere folgende Ziele:
 
-3
 4
+5
 
 a.
 
@@ -195,43 +196,47 @@ Es gestaltet das öffentliche Arbeitnehmerschutzrecht sowie die Rahmenbedingunge
 
 i.
 
-Es unterstützt die Eingliederung oder Wiedereingliederung von Stellensuchenden in den Arbeitsprozess und gewährleistet ein angemessenes
-Ersatzeinkommen für Arbeitslose.
+Es unterstützt die Eingliederung oder Wiedereingliederung von Stellensuchenden in den Arbeitsprozess und gewährleistet ein angemessenes Ersatzeinkommen für Arbeitslose.
 
 j.
 
 Es unterstützt die Sozialpartnerschaft.
 
-k.3
+k.
 
-Es betreibt die Schweizerische Akkreditierungsstelle (SAS), die private und
-öffentliche Prüf- und Konformitätsbewertungsstellen in der Schweiz nach
-international anerkannten Anforderungen akkreditiert.
+…5
 
-l.4
+Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+Eingefügt durch Ziff. III 3 der V vom 10. März 2006 (AS 2006 1089). Aufgehoben durch
+Anhang 3 Ziff. 5 der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010
+(AS 2010 3175).
+
+3
+
+172.216.1
+l.6
+
+Bundeskanzlei und eidgenössische Departemente
 
 Es erleichtert die Verabschiedung und die Umsetzung von Massnahmen zur
 Reduktion der administrativen Belastung der kleinen und mittleren Unternehmen (KMU) und zur Sicherstellung einer kohärenten KMU-Politik des
 Bundes.
 
-Eingefügt durch Ziff. III 3 der V vom 10. März 2006 (AS 2006 1089).
-Eingefügt durch Art. 15 der V vom 8. Dez. 2006 über die Koordination der Politik des
-Bundes zugunsten der kleinen und mittleren Unternehmen, in Kraft seit 1. Febr. 2007
-(SR 172.091).
-
-3
-
-172.216.1
-
-Bundeskanzlei und eidgenössische Departemente
-
 3 Im Bereich der Entwicklungs- und Ostzusammenarbeit sind die Aufgaben und
 
-Zuständigkeiten des SECO in besonderen Erlassen5 festgelegt.
+Zuständigkeiten des SECO in besonderen Erlassen7 festgelegt.
 4 Das SECO ist zuständig für die wirtschaftspolitische Gesetzgebung; vorbehalten
 
 bleiben die arbeitsmarktlichen Aufgaben des Eidgenössischen Justiz- und Polizeidepartements (EJPD) im Ausländer- und Flüchtlingswesen und die privatrechtliche
 Gesetzgebung.
+5 Das SECO ist im Bereich der Arbeitslosenversicherung zur Beschwerde an das
+
+Bundesgericht berechtigt.8
+6 Dem SECO unterstellt ist die Schweizerische Akkreditierungsstelle (SAS). Sie
+
+akkreditiert private und öffentliche Prüf- und Konformitätsbewertungsstellen in der
+Schweiz nach international anerkannten Anforderungen.9
 Art. 6
 
 Bundesamt für Berufsbildung und Technologie
@@ -243,11 +248,20 @@ Technologiepolitik.
 2 Das BBT verfolgt in Zusammenarbeit mit den Kantonen, der Wirtschaft und den
 
 zuständigen Organisationen insbesondere folgende Ziele:
+
+6
+
+7
+
+8
+9
+
+4
+
 a.
 
 Im Bereich der Berufsbildung sichert und stärkt es Qualität und Attraktivität
-der Berufsbildung entsprechend den sich wandelnden Bedürfnissen des
-Arbeitsmarktes nach Fachkräften.
+der Berufsbildung entsprechend den sich wandelnden Bedürfnissen des Arbeitsmarktes nach Fachkräften.
 
 b.
 
@@ -258,45 +272,38 @@ c.
 Im Bereich von Technologie und Innovation fördert es die Innovationstätigkeit und -fähigkeit, insbesondere über die rasche Umsetzung von neuestem
 Wissen in innovative Produkte und Verfahren.
 
-3 Innerhalb des BBT ist die Kommission für Technologie und Innovation (KTI) das
-
-Kompetenzzentrum für Innovationsförderung sowie Wissens- und Technologietransfer. Organisation und Aufgaben der KTI werden durch besondere Erlasse6 geregelt.
-4 Aufgaben
-
-im Zusammenhang mit dem Eidgenössischen Hochschulinstitut für
-Berufsbildung (EHB), die in die Zuständigkeit des Departements fallen, kann dieses
-dem BBT übertragen.7
-
-5 Im Politikbereich von Bildung, Forschung und Technologie tragen das BBT und
-
-das Staatssekretariat8 des EDI gemeinsam die Verantwortung für die strategische
-Leistungs- und Ressourcenplanung. Das BBT trägt die primäre Verantwortung für
-die Berufsbildungs-, Fachhochschul- und Technologiepolitik des Bundes einschliesslich der internationalen Aufgaben im Bereich der Technologiepolitik.
-5
-
-6
-7
-8
-
-4
-
+Eingefügt durch Art. 15 der V vom 8. Dez. 2006 über die Koordination der Politik des
+Bundes zugunsten der kleinen und mittleren Unternehmen, in Kraft seit 1. Febr. 2007
+(AS 2007 73).
 V vom 12. Dez. 1977 über die internationale Entwicklungszusammenarbeit und
 humanitäre Hilfe (SR 974.01).
 V vom 6. Mai 1992 über die Zusammenarbeit mit den Staaten Osteuropas (SR 974.11).
 V vom 14. Aug. 1991 über die Durchführung von Umweltprogrammen und -projekten
 von globaler Bedeutung in Entwicklungsländern (SR 172.018).
-V vom 17. Dez. 1982 über Bundesbeiträge zur Förderung von Technologie und
-Innovation (SR 823.312).
-Fassung gemäss Anhang Ziff. 1 der EHB-Verordnung vom 14. Sept. 2005, in Kraft seit
-1. Jan. 2007 (SR 412.106.1).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
 
 Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
 
-Art. 7
-
 172.216.1
+
+3 Innerhalb des BBT ist die Kommission für Technologie und Innovation (KTI) das
+
+Kompetenzzentrum für Innovationsförderung sowie Wissens- und Technologietransfer. Organisation und Aufgaben der KTI werden durch besondere Erlasse10 geregelt.
+4 Aufgaben
+
+im Zusammenhang mit dem Eidgenössischen Hochschulinstitut für
+Berufsbildung (EHB), die in die Zuständigkeit des Departements fallen, kann dieses
+dem BBT übertragen.11
+
+5 Im Politikbereich von Bildung, Forschung und Technologie tragen das BBT und
+
+das Staatssekretariat12 des EDI gemeinsam die Verantwortung für die strategische
+Leistungs- und Ressourcenplanung. Das BBT trägt die primäre Verantwortung für
+die Berufsbildungs-, Fachhochschul- und Technologiepolitik des Bundes einschliesslich der internationalen Aufgaben im Bereich der Technologiepolitik.
+Art. 7
 
 Bundesamt für Landwirtschaft
 
@@ -307,10 +314,8 @@ für den Agrarsektor.
 
 a.
 
-Es setzt sich im binnen- und aussenwirtschaftlichen Bereich für eine multifunktionale Landwirtschaft ein, die einen wesentlichen Beitrag leistet zur
-sicheren Versorgung der Bevölkerung mit Nahrungsmitteln, zur Erhaltung
-der natürlichen Lebensgrundlagen, zur Pflege der Kulturlandschaft und zur
-dezentralen Besiedlung des Landes.
+Es setzt sich im binnen- und aussenwirtschaftlichen Bereich für eine multifunktionale Landwirtschaft ein, die einen wesentlichen Beitrag leistet zur sicheren Versorgung der Bevölkerung mit Nahrungsmitteln, zur Erhaltung der
+natürlichen Lebensgrundlagen, zur Pflege der Kulturlandschaft und zur dezentralen Besiedlung des Landes.
 
 b.
 
@@ -318,26 +323,44 @@ Es schafft und sichert günstige Rahmenbedingungen für die Produktion und
 den Absatz landwirtschaftlicher Erzeugnisse im In- und Ausland, für ökologische Leistungen der Landwirtschaft mittels einer umweltverträglichen
 Bewirtschaftung und für eine sozialverträgliche Entwicklung der Landwirtschaft.
 
-3 Dem
+3 Dem BLW sind unter der Bezeichnung Agroscope die eidgenössischen landwirt-
 
-BLW sind die eidgenössischen landwirtschaftlichen Forschungsanstalten
-unterstellt. Sie sind die Kompetenzzentren des Bundes im Bereich der landwirtschaftlichen Forschung. Sie unterstützen die Landwirtschaft im Bestreben, qualitativ
-hochwertige und wettbewerbsfähige Produkte im Einklang mit dem Prinzip der
-nachhaltigen Entwicklung zu erzeugen. Ihre Organisation und ihre Aufgaben werden
-durch besondere Erlasse9 geregelt.
+schaftlichen Forschungsanstalten und das schweizerische Nationalgestüt unterstellt.
+Agroscope ist das Kompetenzzentrum des Bundes im Bereich der landwirtschaftlichen Forschung. Sie unterstützt die Landwirtschaft im Bestreben, qualitativ hochwertige und wettbewerbsfähige Produkte im Einklang mit dem Prinzip der nachhaltigen Entwicklung zu erzeugen. Ihre Organisation und ihre Aufgaben sind in den
+Artikeln 114 und 115 des Landwirtschaftsgesetzes vom 29. April 199813 und in der
+Verordnung vom 9. Juni 200614 über die landwirtschaftliche Forschung geregelt.15
 
-4 Dem BLW ist das Schweizerische Nationalgestüt10 in Avenches unterstellt. Dieses
+10
+11
+12
+13
+14
+15
 
-ist das Kompetenzzentrum des Bundes zur Unterstützung einer konkurrenzfähigen
-bäuerlichen Pferdezucht, die im Einklang steht mit dem Prinzip der nachhaltigen
-Entwicklung. Seine Organisation und seine Aufgaben werden durch besondere
-Erlasse11 geregelt.
+V vom 17. Dez. 1982 über Bundesbeiträge zur Förderung von Technologie und
+Innovation (SR 823.312).
+Fassung gemäss Anhang Ziff. 1 der EHB-Verordnung vom 14. Sept. 2005, in Kraft seit
+1. Jan. 2007 (AS 2005 4607).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+SR 910.1
+SR 915.7
+Fassung gemäss Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+
+5
+
+172.216.1
+
+Bundeskanzlei und eidgenössische Departemente
+
+4 …16
 5 Das BLW führt das Sekretariat des nationalen Komitees der Ernährungs- und
 
 Landwirtschaftsorganisation der Vereinten Nationen (FAO-Komitee).
 6 Im Bereich des geistigen Eigentums nimmt das BLW die Aufgaben nach dem Sor-
 
-tenschutzgesetz vom 20. März 197512 wahr.
+tenschutzgesetz vom 20. März 197517 wahr.
 Art. 8
 
 Bundesamt für Veterinärwesen
@@ -346,26 +369,6 @@ Bundesamt für Veterinärwesen
 
 des für die Bereiche Tiergesundheit, Tierschutz und Artenschutz im internationalen
 Handel.
-
-9
-10
-11
-12
-
-Art. 114 und 115 des Landwirtschaftsgesetzes vom 29. April 1998 (SR 910.1).
-V vom 9. Juni 2006 über die landwirtschaftliche Forschung (SR 915.7).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Art. 147 des Landwirtschaftsgesetzes vom 29. April 1998 (SR 910.1).
-Art. 18 der Tierzuchtverordnung vom 14. Nov. 2007 (SR 916.310).
-SR 232.16
-
-5
-
-172.216.1
-
-Bundeskanzlei und eidgenössische Departemente
-
 2 Das BVET verfolgt, gestützt auf die wissenschaftlichen Grundlagen, insbesondere
 
 folgende Ziele:
@@ -387,20 +390,40 @@ d.
 
 Es fördert die Öffnung der Märkte für Tiere und tierische Produkte.
 
-3 Dem
+3 Dem BVET ist als Forschungsanstalt das Institut für Viruskrankheiten und Im-
 
-BVET ist als Forschungsanstalt das Institut für Viruskrankheiten und
-Immunprophylaxe (IVI) unterstellt. Das IVI ist das Kompetenzzentrum des Bundes
-im Bereich der Tierseuchenbekämpfung. Es befasst sich insbesondere mit der Diagnostik, Überwachung und Kontrolle hoch ansteckender Tierseuchen zur Verhinderung gesundheitlicher und wirtschaftlicher Schäden sowie mit der Registrierung von
+munprophylaxe (IVI) unterstellt. Das IVI ist das Kompetenzzentrum des Bundes im
+Bereich der Tierseuchenbekämpfung. Es befasst sich insbesondere mit der Diagnostik, Überwachung und Kontrolle hoch ansteckender Tierseuchen zur Verhinderung
+gesundheitlicher und wirtschaftlicher Schäden sowie mit der Registrierung von
 Impfstoffen für Tiere.
-
 4 Das BVET nimmt im Bereich der Lebensmittelgesetzgebung die Aufgaben im
 
 Zusammenhang mit der Mast, der Schlachtung und der Fleischgewinnung wahr,
 kontrolliert die Ein-, Durch- und Ausfuhr von Fleisch und Fleischerzeugnissen und
 sorgt für die Sicherung der Qualität der Milch und anderer Lebensmittel tierischer
-Herkunft; im Übrigen ist der Lebensmittelbereich Sache des Bundesamtes für
-Gesundheit (BAG) des EDI.
+Herkunft; im Übrigen ist der Lebensmittelbereich Sache des Bundesamtes für Gesundheit (BAG) des EDI.
+5 Dem BVET ist die Bundeseinheit für die Lebensmittelkette (BLK) administrativ
+
+zugewiesen. Die BLK wird von den Direktorinnen und Direktoren des BLW, des
+BVET und des Bundesamtes für Gesundheit des EDI gemeinsam geführt. Sie unterstützt diese Ämter bei der Aufsicht über den Vollzug der Pflanzengesundheit-,
+Futtermittel-, Tierseuchen-, Tierschutz- und Lebensmittelgesetzgebung sowie bei
+der Erarbeitung des nationalen Kontrollplans. Als Koordinationsstelle trägt sie zur
+
+16
+17
+
+6
+
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, mit Wirkung seit
+1. Aug. 2010 (AS 2010 3175).
+SR 232.16
+
+Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
+
+172.216.1
+
+Gewährleistung der Lebensmittelsicherheit auf allen Produktionsstufen entlang der
+Lebensmittelkette bei.18
 Art. 9
 
 Bundesamt für wirtschaftliche Landesversorgung
@@ -411,15 +434,10 @@ zentrum des Bundes für Massnahmen zur Überwindung von Störungen der Versorgun
 2 Das BWL verfolgt in Zusammenarbeit mit der Wirtschaft insbesondere folgende
 
 Ziele:
-
-6
-
 a.
 
 Es mindert die Risiken von Störungen der Versorgung mit lebenswichtigen
-Gütern und Dienstleistungen durch eine angepasste Bereitschaft und eine
-jederzeit einsatzbereite Organisation der Wirtschaft, des Bundes und der
-Kantone.
+Gütern und Dienstleistungen durch eine angepasste Bereitschaft und eine jederzeit einsatzbereite Organisation der Wirtschaft, des Bundes und der Kantone.
 
 b.
 
@@ -432,14 +450,10 @@ c.
 Es strebt bei der Versorgungssicherung eine internationale Zusammenarbeit
 und Solidarität an.
 
-Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
-
-172.216.1
-
 3 Die
 
 Organisation der wirtschaftlichen Landesversorgung wird durch besondere
-Erlasse geregelt13.
+Erlasse geregelt19.
 Art. 10
 
 Bundesamt für Wohnungswesen
@@ -450,10 +464,12 @@ des im Bereich der Wohnungspolitik; es ist für Massnahmen der Wohnbau- und
 Eigentumsförderung zuständig und erfüllt mietrechtliche Aufgaben.
 2 Das BWO verfolgt insbesondere folgende Ziele:
 
+18
+19
+
 a.
 
-Es fördert die Wohnraumbeschaffung für benachteiligte Gruppen, den
-genossenschaftlichen Wohnungsbau, die Erhaltung der bestehenden Wohnbausubstanz und das Wohneigentum.
+Es fördert die Wohnraumbeschaffung für benachteiligte Gruppen, den genossenschaftlichen Wohnungsbau, die Erhaltung der bestehenden Wohnbausubstanz und das Wohneigentum.
 
 b.
 
@@ -464,13 +480,24 @@ c.
 
 Es sorgt für die Verhinderung missbräuchlicher Forderungen aus dem Mietverhältnis und für den Ausgleich der unterschiedlichen Interessen von Vermietern und Mietern.
 
+Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+Art. 53 des Landesversorgungsgesetzes vom 8. Okt. 1982 (SR 531).
+V vom 6. Juli 1983 über Organisation und Aufgaben der wirtschaftlichen
+Landesversorgung (SR 531.11).
+
+7
+
+172.216.1
 d.
+
+Bundeskanzlei und eidgenössische Departemente
 
 Es fördert paritätische Vertragsbeziehungen zwischen Vermietern und Mietern, namentlich Rahmenmietverträge und deren Allgemeinverbindlicherklärung.
 
 3 Das BWO erfüllt die mietrechtlichen Aufgaben gestützt auf Artikel 34septies der
 
-Bundesverfassung14; im Übrigen ist das Mietrecht Sache des EJPD.
+Bundesverfassung20; im Übrigen ist das Mietrecht Sache des EJPD.
 
 3. Abschnitt:
 Weitere Verwaltungseinheiten der zentralen Bundesverwaltung
@@ -484,29 +511,10 @@ der Preise, die nicht das Ergebnis wirksamen Wettbewerbs sind.
 2 Ziele der Preisüberwachungen sind die Verhinderung und Beseitigung von miss-
 
 bräuchlichen Preisen sowie die Schaffung von Transparenz.
-3 Organisation
+3 Organisation und Aufgaben der Preisüberwachung werden durch besondere Erlas-
 
-und Aufgaben der Preisüberwachung werden durch besondere
-Erlasse15 geregelt.
-
-13
-
-14
-15
-
-Art. 53 des Landesversorgungsgesetzes vom 8. Okt. 1982 (SR 531).
-V vom 6. Juli 1983 über Organisation und Aufgaben der wirtschaftlichen
-Landesversorgung (SR 531.11).
-[BS 1 3; AS 1987 282]. Siehe heute: Art. 109 der Bundesverfassung vom 18. April 1999
-(SR 101).
-Preisüberwachungsgesetz vom 20. Dez. 1985 (SR 942.20).
-
-7
-
-172.216.1
+se21 geregelt.
 Art. 12
-
-Bundeskanzlei und eidgenössische Departemente
 
 Das Büro für Konsumentenfragen
 
@@ -516,7 +524,7 @@ Belange der Konsumentinnen und Konsumenten im Rahmen der allgemeinen Wirtschafts
 2 Organisation
 
 und Aufgaben des Büros für Konsumentenfragen werden durch
-besondere Erlasse16 geregelt.
+besondere Erlasse22 geregelt.
 
 Art. 13
 
@@ -533,8 +541,23 @@ Politischen Direktion des EDA und des SECO.
 
 a.
 
+20
+21
+22
+
+8
+
 Es beobachtet und analysiert die europäische Integrationsentwicklung, bereitet Entscheidungen in Integrationsangelegenheiten vor und instruiert die
 Schweizerische Mission bei der EU.
+
+[BS 1 3; AS 1987 282]. Siehe heute: Art. 109 der Bundesverfassung vom 18. April 1999
+(SR 101).
+Preisüberwachungsgesetz vom 20. Dez. 1985 (SR 942.20).
+Konsumenteninformationsgesetz vom 5. Okt. 1990 (SR 944.0).
+
+Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
+
+172.216.1
 
 b.
 
@@ -554,29 +577,13 @@ e.
 Es informiert über die schweizerische Integrationspolitik, die europäische
 Integration im Allgemeinen und das Europarecht.
 
-Art. 1417
+Art. 1423
 
 Vollzugsstelle für den Zivildienst
 
 1 Die Vollzugsstelle für den Zivildienst (Vollzugsstelle) ist das Kompetenzzentrum
 
-des Bundes für den Zivildienst. Sie sorgt für eine rasche Behandlung der Gesuche
-um Zulassung zum Zivildienst, die effiziente Organisation der Einsätze der zivildienstpflichtigen Personen und die Sicherstellung des volkswirtschaftlichen Nutzens
-des Zivildienstes.
-
-16
-17
-
-8
-
-Konsumenteninformationsgesetz vom 5. Okt. 1990 (SR 944.0).
-Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
-(AS 2009 1071).
-
-Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
-
-172.216.1
-
+des Bundes für den Zivildienst. Sie sorgt für die Behandlung der Gesuche um Zulassung zum Zivildienst, die effiziente Organisation der Einsätze der zivildienstpflichtigen Personen und die Sicherstellung des volkswirtschaftlichen Nutzens des Zivildienstes.24
 2 Die Vollzugsstelle nimmt insbesondere folgende Aufgaben wahr:
 
 a.
@@ -603,8 +610,12 @@ Die Wettbewerbskommission
 
 1 Die Wettbewerbskommission (WEKO) und ihr Sekretariat sind das Kompetenz-
 
-zentrum des Bundes in Wettbewerbsfragen und Fragen des Binnenmarktgesetzes18.
+zentrum des Bundes in Wettbewerbsfragen und Fragen des Binnenmarktgesetzes25.
 2 Die WEKO verfolgt insbesondere folgende Ziele:
+
+23
+24
+25
 
 a.
 
@@ -614,46 +625,24 @@ b.
 
 Sie fördert den diskriminierungsfreien Zugang zum Binnenmarkt Schweiz.
 
-2bis Die WEKO ist in ihrem Zuständigkeitsbereich zur Einreichung von Verwal-
-
-tungsgerichtsbeschwerden befugt (Art. 103 Bst. b Bundesrechtspflegegesetz vom
-16. Dez. 194319).20
-3 Organisation und Aufgaben der WEKO werden durch besondere Erlasse21 geregelt.
-
-18
-19
-
-20
-21
-
+Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1071).
+Fassung gemäss Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
 Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02).
 Kartellgesetz vom 6. Okt. 1995 (SR 251).
-[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
-767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
-1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
-Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
-Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
-1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
-Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
-1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
-Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
-505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029
-Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1,
-2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
-2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7.
-AS 2006 1205 Art. 131. Abs. 1]. Siehe heute: das Bundesgerichtsgesetz vom
-17. Juni 2005 (SR 173.110).
-Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 1067).
-Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02).
-Kartellgesetz vom 6. Okt. 1995 (SR 251).
-Luftfahrtgesetz vom 21. Dez. 1948 (SR 748.0).
 
 9
 
 172.216.1
-Art. 15a22
 
 Bundeskanzlei und eidgenössische Departemente
+
+2bis …26
+3 Organisation und Aufgaben der WEKO werden durch besondere Erlasse27 geregelt.
+
+Art. 15a28
+Art. 15b29
 
 Eidgenössisches Hochschulinstitut für Berufsbildung
 
@@ -662,13 +651,65 @@ Eidgenössisches Hochschulinstitut für Berufsbildung
 Berufspädagogik, der Berufsbildung und der Berufsentwicklung.
 2 Organisation und Aufgaben des Hochschulinstituts werden durch die EHB-Ver-
 
-ordnung vom 14. September 200523 geregelt.
-Art. 15b24
+ordnung vom 14. September 200530 geregelt.
+Art. 15c31
 
 Die Schweizerische Exportrisikoversicherung
 
 Organisation und Aufgaben der Schweizerischen Exportrisikoversicherung (SERV)
-sind im Exportrisikoversicherungsgesetz vom 16. Dezember 200525 geregelt.
+sind im Exportrisikoversicherungsgesetz vom 16. Dezember 200532 geregelt.
+Art. 15d33
+
+Schweiz Tourismus
+
+Organisation und Aufgaben von Schweiz Tourismus (ST) sind im Bundesgesetz
+vom 21. Dezember 195534 über Schweiz Tourismus geregelt.
+Art. 15e35
+
+Schweizerische Gesellschaft für Hotelkredit
+
+Organisation und Aufgaben der Schweizerischen Gesellschaft für Hotelkredit (SGH)
+sind im Bundesgesetz vom 20. Juni 200336 über die Förderung der Beherbergungswirtschaft geregelt.
+
+26
+
+27
+
+28
+29
+30
+31
+32
+33
+34
+35
+36
+
+10
+
+Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 1067). Aufgehoben durch
+Anhang 3 Ziff. 5 der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010
+(AS 2010 3175).
+Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02).
+Kartellgesetz vom 6. Okt. 1995 (SR 251).
+Luftfahrtgesetz vom 21. Dez. 1948 (SR 748.0).
+Noch nicht in Kraft.
+Ursprünglich 15a. Eingefügt durch Anhang Ziff. 1 der EHB-Verordnung vom
+14. Sept. 2005, in Kraft seit 1. Jan. 2007 (AS 2005 4607).
+SR 412.106.1
+Ursprünglich 15b. Eingefügt durch Art. 30 Ziff. 1 der V vom 25. Okt. 2006 über die
+Schweizerische Exportrisikoversicherung, in Kraft seit 1. Jan. 2007 (AS 2006 4403).
+SR 946.10
+Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+SR 935.21
+Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+SR 935.12
+
+Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
+
+172.216.1
 
 4. Kapitel: Schlussbestimmungen
 Art. 16
@@ -684,76 +725,34 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-der Bundesratsbeschluss vom 15. Januar 194626 über die Organisation des
+der Bundesratsbeschluss vom 15. Januar 194637 über die Organisation des
 Bundesamtes für Industrie, Gewerbe und Arbeit;
 
 b.
 
-die Verordnung vom 1. Juli 199227 über das Institut für Viruskrankheiten
+die Verordnung vom 1. Juli 199238 über das Institut für Viruskrankheiten
 und Immunprophylaxe.
 
-2 Die Verordnung vom 9. Mai 197928 über die Aufgaben der Departemente, Grup-
+2–4 …39
 
-pen und Ämter wird wie folgt geändert:
-7. Abschnitt (Art. 12 und 13)
-Aufgehoben
-
-22
-23
-24
-25
-26
-27
-28
-
-10
-
-Eingefügt durch Anhang Ziff. 1 der EHB-Verordnung vom 14. Sept. 2005, in Kraft seit
-1. Jan. 2007 (SR 412.106.1).
-SR 412.106.1
-Eingefügt durch Art. 30 Ziff. 1 der V vom 25. Okt. 2006 über die Schweizerische
-Exportrisikoversicherung, in Kraft seit 1. Jan. 2007 (SR 946.101).
-SR 946.10
-[BS 1 423; AS 1948 123]
-[AS 1992 1506]
-[AS 1979 684, 1983 1051, 1990 606 Art. 30 Ziff. 1 1535 1611, 1992 2 Art. 2 Bst. b 366
-Art. 31 Abs. 2, 1994 1080, 1998 650, 1999 909, 2000 243 Anhang Ziff. 3 291 Anhang
-Ziff. II 2 330 Art. 18 Abs. 2 1239 Art. 12 Ziff. 1 1837 Art. 19 Ziff. 1. AS 2001 267
-Art. 32 Bst. a]
-
-Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
-
-172.216.1
-
-3 Die Delegationsverordnung vom 28. März 199029 wird wie folgt geändert:
-
-6. Abschnitt (Art. 20 und 21)
-Aufgehoben
-4 Der Anhang zur RVOV (Liste der Verwaltungseinheiten der Bundesverwaltung)
-
-wird gemäss Beilage geändert.
 Art. 18
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
-29
+37
+38
+39
 
-[AS 1990 606, 1996 2239, 1998 660, 1999 913, 2000 243 Anhang Ziff. 4 291 Anhang
-Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2. AS 2001 267 Art. 32 Bst. c]
+[BS 1 423; AS 1948 123]
+[AS 1992 1506]
+Die Änderungen können unter AS 1999 2179 konsultiert werden.
 
 11
 
 172.216.1
 
-Bundeskanzlei und eidgenössische Departemente
-
-Beilage
-…30
-
-30
-
 12
 
-Text eingefügt in der RVOV.
+Bundeskanzlei und eidgenössische Departemente
