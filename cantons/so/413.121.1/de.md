@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.121.1"
 title: "Vollzugsverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/76407/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/76409/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15287"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 413.121.1
 Vollzugsverordnung zum
 Volksschulgesetz
-RRB vom 5. Mai 1970 (Stand 1. Juli 2010)
+RRB vom 5. Mai 1970 (Stand 1. August 2010)
 
 Der Regierungsrat des Kantons Solothurn
 1
@@ -44,10 +44,7 @@ Himmelfahrt auf einen Dienstag, so beginnt das Schuljahr am Mittwoch.
 3
 Die Frühlingsferien dauern wenigstens zwei Wochen. Sie müssen ganz im
 April liegen.
-4
-Die kommunale Aufsichtsbehörde setzt in regionaler Zusammenarbeit
-fest:
-a) Die Herbst, Februar-, Frühlings- und Sommerferien; sie sind so zu bemessen, dass die Unterrichtszeit gemäss § 8 Absatz 1 des Volksschulgesetzes nicht unterschritten ist;
+
 ________________
 1
 
@@ -71,6 +68,11 @@ BGS 413.411.
 1
 
 413.121.1
+4
+
+Die kommunale Aufsichtsbehörde setzt in regionaler Zusammenarbeit
+fest:
+a) Die Herbst, Februar-, Frühlings- und Sommerferien; sie sind so zu bemessen, dass die Unterrichtszeit gemäss § 8 Absatz 1 des Volksschulgesetzes nicht unterschritten ist;
 b) die Dauer der Sommerferien.
 § 4.
 3. Verlegung des Unterrichts in Schullager
@@ -112,40 +114,36 @@ d) die wöchentliche Verteilung der Unterrichtsstunden.
 3. Koordination
 Die Bildungspläne gewährleisten die Koordination innerhalb einer Schulstufe (Durchlässigkeit), von Schulstufe zu Schulstufe und im Schulwesen
 der deutschsprachigen Schweiz.
-3
 
-§ 10. ) 4. Verfahren
-Mit der Schaffung der Bildungspläne beauftragt das Departement interne
-oder externe Stellen.
-4
-
-§ 11. ... )
 ________________
 1
 
 )
 )
-)
-4
-)
+
 2
-3
 
 2
 
 § 6 Fassung vom 4. April 2006.
 § 7 Fassung vom 4. April 2006.
-§ 10 Fassung vom 4. April 2006.
-§ 11 aufgehoben am 4. April 2006.
 
 413.121.1
+1
+
+§ 10. ) 4. Verfahren
+Mit der Schaffung der Bildungspläne beauftragt das Departement interne
+oder externe Stellen.
+2
+
+§ 11. ... )
 § 12. 2. Tagesschule
 Wo ein grosser Teil der Schüler weite Schulwege zurückzulegen hat und
 die Mittagsverpflegung in der Schule eingenommen werden kann, bleibt
 eine besondere zeitliche Regelung des Schultages vorbehalten.
 § 13. 3. Religionsunterricht
 Der Religionsunterricht soll so angesetzt werden, dass dadurch keine vermeidbaren Zwischenstunden entstehen.
-bis 1
+bis 3
 
 bis
 
@@ -175,7 +173,26 @@ e) das Angebot für Schüler mit besonderer kognitiver Leistungsfähigkeit
 (Begabtenförderung);
 f) den zusätzlichen Unterricht für Blockzeitenmodelle/Tagesschulen;
 g) das Freifachangebot.
-ter 2
+
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+§ 10 Fassung vom 4. April 2006.
+§ 11 aufgehoben am 4. April 2006.
+bis
+§ 13 eingefügt am 4. April 2006.
+
+3
+
+413.121.1
+ter 1
 
 § 13 . ) 2. Staatsbeiträge, Terminierung und Einzelheiten
 1
@@ -189,42 +206,110 @@ des Departements festgelegt.
 3
 Die kantonale Aufsichtsbehörde fertigt die Leistungsvereinbarungen bis
 31. März nach dem Prinzip der Chancengerechtigkeit aus. Das Zwischenreporting (ohne Rechungswesen) der kommunalen Aufsichtsbehörde ist bis
-________________
-1
-
-)
-)
-
-2
-
-bis
-
-§ 13 eingefügt am 4. April 2006.
-ter
-§ 13 eingefügt am 4. April 2006.
-
-3
-
-413.121.1
 am 31. August, das Jahresreporting bis am 31. Januar im Folgejahr an die
 kantonale Aufsichtsbehörde einzureichen.
 4
 Die kantonale Aufsichtsbehörde regelt namens des Departements die
 Einzelheiten zur fachlichen Leistungsvereinbarung.
+quater 2
+
+§ 13
+. ) Externe Schulevaluation
+1
+Das Amt für Volksschule und Kindergarten schliesst namens des Departementes mit einer externen Fachstelle eine Leistungsvereinbarung zur
+Evaluation der Volksschulen ab.
+2
+Es bestimmt jährlich die zu evaluierenden Schulen.
+3
+Eine Schule wird in der Regel alle vier bis sechs Jahre evaluiert. Das Amt
+für Volksschule und Kindergarten kann auf Antrag der kommunalen Aufsichtsbehörde oder von sich aus eine zusätzliche Schulevaluation innerhalb
+dieser Zeit anordnen.
+4
+Es kann eine vertiefte Evaluation eines Entwicklungsschwerpunktes anordnen.
+quinquies 3
+
+§ 13
+. ) Evaluationskriterien
+1
+Die kantonale Aufsichtsbehörde legt höchstens acht Qualitätsmerkmale
+als Evaluationskriterien fest.
+2
+Das Beurteilungsergebnis wird für jedes Qualitätskriterium mit einer
+Farbe ausgedrückt:
+a) grün, wenn das Kriterium erfüllt ist;
+b) gelb, wenn das Kriterium nicht erfüllt, der Mangel jedoch nur vorübergehender Natur ist;
+c) rot, wenn bezüglich des Kriteriums schwerwiegende Mängel festgestellt werden.
+sexies 4
+
+§ 13 . ) Externe Schulevaluationsteams
+1
+Zur Durchführung der Schulevaluation setzt die externe Stelle Evaluationsteams ein.
+2
+Die Mitglieder der Evaluationsteams dürfen keine personellen und funktionellen Verflechtungen mit Personen der zu evaluierenden Schule haben.
+
+________________
+1
+
+)
+)
+3
+)
+4
+)
+2
+
+4
+
+ter
+
+§ 13 eingefügt am 4. April 2006.
+quater
+§ 13
+eingefügt am 20. April 2010.
+quinquies
+§ 13
+eingefügt am 20. April 2010.
+sexies
+§ 13
+eingefügt am 20. April 2010.
+
+413.121.1
+3
+
+Die Mitglieder dürfen von kommunalen Aufsichtsbehörden, Schulleitungen und Lehrpersonen die für ihre Tätigkeit erforderlichen Auskünfte
+verlangen und Einblick in die einschlägigen Unterlagen nehmen.
+septies 1
+
+§ 13
+. ) Evaluationsberichte und Massnahmen
+1
+Die externe Schulevaluationsstelle hält die Evaluationsergebnisse in einem detaillierten schriftlichen Bericht zuhanden der Schulleitung, der
+kommunalen und der kantonalen Aufsichtsbehörde fest. Sie informiert die
+Adressaten vorgängig mündlich über die wesentlichen Feststellungen.
+2
+Die Schulleitung erarbeitet aufgrund des Berichts nötigenfalls einen
+Massnahmenplan. Dieser wird von der kommunalen Aufsichtsbehörde
+genehmigt und der kantonalen Aufsichtsbehörde zur Kenntnis gebracht.
+3
+Die kantonale Aufsichtsbehörde ordnet Massnahmen an, wenn bei mindestens einem Qualitätsmerkmal schwerwiegende Mängel festgestellt
+wurden oder der Massnahmenplan ungenügend ist.
+4
+Die externe Schulevaluationsstelle erstattet dem Departement jeweils per
+31. Juli einen zusammenfassenden und qualitativen Bericht mit Empfehlungen zur Qualitätsentwicklung.
 nonies
 
 §§ 14. - 14
 
-1
+2
 
 . ... )
 
-decies 2
+decies 3
 
 § 14
 . ) Einsatz von Schulassistenten
 Die kantonale Aufsichtsbehörde entscheidet über den Einsatz von Schulassistenten.
-undecies 3
+undecies 4
 
 § 14
 . ) Subventionskürzungen
@@ -234,10 +319,42 @@ tatsächlichen Schülerzahlen entsprechen, oder werden die im Pensenbewilligungs
 betreffende Kalenderjahr der Staatsbeitrag ausgesetzt. Die Einwohnergemeinde wird unter diesen Umständen rückzahlungspflichtig. Der rückzahlungspflichtige Betrag kann mit dem Staatsbeitrag der Folgejahre verrechnet werden.
 § 15. Zeitpunkt für die Einreichung von Gesuchen G § 13
 Gesuche um Änderungen im Bestand der Schulen sind spätestens 8 Monate vor Beginn des Schuljahres einzureichen.
-4
+5
 
 § 16. ) Generelle Projekte für Schulräume und -anlagen G § 14
 Die generellen Projekte sind vor der Beschlussfassung durch die Schulgemeinden der kantonalen Aufsichtsbehörde zu unterbreiten.
+
+________________
+1
+
+)
+)
+3
+)
+4
+)
+5
+)
+2
+
+septies
+
+§ 13
+eingefügt am 20. April 2010.
+nonies
+§§ 14-14
+aufgehoben am 4. April 2006.
+decies
+§ 14
+Fassung vom 4. April 2006.
+undecies
+§ 14
+Fassung vom 4. April 2006.
+§ 16 Fassung vom 4. April 2006.
+
+5
+
+413.121.1
 § 17.
 
 Staatsbeiträge an Musikunterricht
@@ -252,49 +369,18 @@ Die Berechnung des Staatsbeitrages erfolgt nach der Klassifikation für
 Lehrerbesoldungen.
 bis
 
-5
+1
 
 § 18 . ... )
-
-________________
-1
-
-)
-)
-3
-)
-4
-)
-5
-)
 2
-
-4
-
-nonies
-
-§§ 14-14
-aufgehoben am 4. April 2006.
-decies
-§ 14
-Fassung vom 4. April 2006.
-undecies
-§ 14
-Fassung vom 4. April 2006.
-§ 16 Fassung vom 4. April 2006.
-bis
-§ 18 aufgehoben am 4. April 2006.
-
-413.121.1
-1
 
 § 19. ... )
 bis
 
-2
+3
 
 § 19 ... )
-ter 3
+ter 4
 
 § 19 . ) Eintritt
 Die Aufnahme in den Kindergarten erfolgt nicht früher als zwei Jahre vor
@@ -303,13 +389,13 @@ quater
 
 § 19
 
-4
+5
 
 . ... )
 
 quinquies
 
-5
+6
 
 § 19
 . Stundenzahl des Kindergartenkindes )
@@ -321,41 +407,26 @@ Zählt eine Kindergartenabteilung nur Kinder des letzten vorschulpflichtigen Jah
 Stunden.
 3
 Zählt die Abteilung 7 - 15 Kinder, so besuchen die Kinder den Kindergarten während mindestens 9 ¼ Stunden.
-sexies. 6
+sexies. 7
 
 § 19
 . ) Pflichtpensum der Kindergärtnerin
 1
-7
+8
 ... )
 2
-8
+9
 ... )
 3
 Die Grösse des Pensums wird der Kindergärtnerin vor Beginn des neuen
 Schuljahres, und zwar spätestens am 20. März, nachdem die Kinder für den
 Kindergarten eingeschrieben worden sind, mitgeteilt.
-septies 9
-
-§ 19
-. ) Altersgemischte Abteilungen und minimale Unterrichtsdauer
-1
-In altersgemischten Abteilungen erteilt die Kindergärtnerin mindestens
-35% ihres Unterrichts im Abteilungsverband.
-2
-Es sollten keine Gruppen gebildet werden, die nur aus Kindern des
-zweitletzten vorschulpflichtigen Jahres bestehen.
-3
-Der Unterricht im Kindergarten dauert für alle Kinder pro Unterrichtshalbtag zwei bis zweieinhalb Stunden (120 - 150 Minuten). Werden an
-Kindergärten Blockzeiten geführt, kann die kantonale Aufsichtsbehörde
-10
-Abweichungen bewilligen. )
-
 ________________
 1
 
 )
 )
+3
 )
 4
 )
@@ -369,11 +440,13 @@ ________________
 )
 9
 )
-10
-)
 2
-3
 
+6
+
+bis
+
+§ 18 aufgehoben am 4. April 2006.
 § 19 aufgehoben am 4. April 2006.
 bis
 § 19 aufgehoben am 4. Juli 2000.
@@ -394,35 +467,44 @@ Absatz 1 aufgehoben am 8. März 2010.
 sexies
 § 19
 Absatz 2 aufgehoben am 8. März 2010.
-septies
-§ 19
-Fassung vom 16. Dezember 1997.
-septies
-§ 19
-Absatz 3 Fassung vom 4. April 2006.
-
-5
 
 413.121.1
-§ 20. 2. Berechnung
+septies 1
+
+. ) Altersgemischte Abteilungen und minimale Unterrichtsdauer
+§ 19
+In altersgemischten Abteilungen erteilt die Kindergärtnerin mindestens
+35% ihres Unterrichts im Abteilungsverband.
+2
+Es sollten keine Gruppen gebildet werden, die nur aus Kindern des
+zweitletzten vorschulpflichtigen Jahres bestehen.
+3
+Der Unterricht im Kindergarten dauert für alle Kinder pro Unterrichtshalbtag zwei bis zweieinhalb Stunden (120 - 150 Minuten). Werden an
+Kindergärten Blockzeiten geführt, kann die kantonale Aufsichtsbehörde
+2
+Abweichungen bewilligen. )
 1
+
+§ 20. 2. Berechnung
 Für die Berechnung des Staatsbeitrages ist die Klassifikation der Sitzgemeinde für die Lehrerbesoldungen der Gruppe 15-90 % massgebend.
 2
 Für private Kindergärten, deren finanzielle Verhältnisse von denjenigen
 der Sitzgemeinde sehr verschieden sind, trifft der Regierungsrat eine Sonderregelung.
 3
-1
+3
 Private Kindergärten haben dem Departement für Bildung und Kultur )
 ihre Jahresrechnung zu unterbreiten, sofern sie Anspruch auf Subvention
 erheben. auf
+1
+
 bis
 
 ter
 
-2
+4
 
 §§ 20 - 20 . ... )
-quater 3
+quater 5
 
 § 20
 . ) Aussergewöhnliche Fälle
@@ -433,13 +515,21 @@ ________________
 
 )
 )
-)
-
-2
 3
+)
+4
+)
+5
+)
+2
 
-6
+septies
 
+§ 19
+Fassung vom 16. Dezember 1997.
+septies
+§ 19
+Absatz 3 Fassung vom 4. April 2006.
 Neue Departementsbezeichnung ab 1. August 2000.
 bis
 ter
@@ -447,6 +537,8 @@ ter
 quater
 § 20
 Fassung vom 4. April 2006.
+
+7
 
 413.121.1
 II. Teil
@@ -504,12 +596,12 @@ ________________
 2
 3
 
+8
+
 § 21 Fassung vom 4. April 2006.
 § 22 Fassung vom 4. April 2006.
 § 23 Fassung vom 4. April 2006.
 § 24 Fassung vom 4. April 2006.
-
-7
 
 413.121.1
 dem Schulschluss desjenigen Jahres, in dem der Schüler das 15. Altersjahr
@@ -578,8 +670,6 @@ ________________
 3
 4
 
-8
-
 § 25 Absatz 2 Fassung nach § 20 Ziffer 4 Schuljahrverordnung vom 27. Oktober
 1987; GS 90, 994.
 § 26 Absatz 2 Fassung vom 4. April 2006.
@@ -590,15 +680,16 @@ bis
 § 29 Absatz 1 aufgehoben am 4. April 2006.
 § 29 Absatz 2 Fassung vom 4. April 2006.
 
+9
+
 413.121.1
 § 30. 5. Befreiung von Schulbesuch aus besonderen Gründen
+1
 1
 ... )
 2
 Schüler sind vom Schulleiter auf Begehren der Eltern für religiöse Feier2
 tage vom Unterricht zu dispensieren. )
-1
-
 3
 
 § 31. ... )
@@ -626,12 +717,12 @@ ________________
 2
 3
 
+10
+
 § 30 Absatz 1 aufgehoben am 4. April 2006.
 § 30 Absatz 2 Fassung vom 4. April 2006.
 § 31 aufgehoben am 4. April 2006.
 § 33 aufgehoben am 22. Dezember 1998.
-
-9
 
 413.121.1
 III. Teil
@@ -674,9 +765,9 @@ ________________
 
 )
 
-10
-
 Fassung vom 19. September 1983; GS 89, 317.
+
+11
 
 413.121.1
 § 42. 5. Beginn des vorbereitenden Unterrichts
@@ -734,13 +825,13 @@ ________________
 3
 4
 
+12
+
 § 42 Fassung nach § 20 Ziffer 4 Schuljahrverordnung vom 27. Oktober 1987;
 GS 90, 994.
 § 43 Absatz 1 Fassung vom 4. April 2006.
 § 45 Fassung vom 4. April 2006.
 § 48 Fassung vom 4. April 2006.
-
-11
 
 413.121.1
 1
@@ -770,12 +861,12 @@ ________________
 2
 3
 
-12
-
 Fassung vom 19. September 1983, GS 89, 317.
 Fassung vom 19. September 1983, GS 89, 317.
 Fassung vom 19. September 1983; GS 89, 317.
 § 50 aufgehoben am 4. April 2006.
+
+13
 
 413.121.1
 IV. Teil
@@ -841,13 +932,13 @@ ________________
 2
 3
 
+14
+
 § 51 Fassung vom 4. April 2006.
 § 52 Absatz 2 Fassung vom 4. April 2006.
 § 53 Fassung vom 18. Oktober 1983; GS 89, 336.
 § 53 Absatz 1 Fassung vom 4. April 2006.
 § 53 Absatz 3 Fassung vom 27. März 2001.
-
-13
 
 413.121.1
 bis spätestens 31. Januar des nachfolgenden Jahres für die Besoldungsko1
@@ -910,14 +1001,14 @@ ________________
 
 )
 
-14
-
 § 43 Absatz 4 Fassung vom 4. April 2006.
 bis
 § 53 Fassung vom 4. April 2006.
 § 54 Fassung vom 6. Juni 2006 Verordnung über die Gemeindebeiträge an die
 Kosten der progymn. und gymn. Ausbildung während der oblig. Schulzeit.
 § 56 Fassung vom 18. Dezember 2007.
+
+15
 
 413.121.1
 bis 1
@@ -931,10 +1022,10 @@ Schulgelder für bewilligte inner- oder ausserkantonale Schulbesuche
 werden subventioniert.
 3
 Die Höhe des Schulgeldes richtet sich
-d) für innerkantonale Schulbesuche: nach § 53;
-e) für ausserkantonale Schulbesuche: nach dem Regionalen Schulabkommen 2000 (RSA 2000) über die gegenseitige Aufnahme von Auszubildenden zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt,
+a) für innerkantonale Schulbesuche: nach § 53;
+b) für ausserkantonale Schulbesuche: nach dem Regionalen Schulabkommen 2000 (RSA 2000) über die gegenseitige Aufnahme von Auszubildenden zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt,
 2
-Bern, Freiburg, Luzern, Solothurn und Zürich vom 8. Juli 1999 ) .
+Bern, Freiburg, Luzern, Solothurn und Zürich vom 8. Juli 1999 ).
 § 57.
 
 Unkostenbeitrag aus besonderen Gründen.
@@ -985,6 +1076,8 @@ ________________
 )
 2
 
+16
+
 bis
 
 § 56 Fassung vom 18. Dezember 2007.
@@ -992,8 +1085,6 @@ BGS 411.241.
 § 57 Absatz 1 Fassung vom 18. Oktober 1983; GS 89, 336.
 § 57 Absatz 3 Fassung vom 30. Oktober 1973; GS 86, 243.
 § 59 Fassung vom 18. Dezember 2007.
-
-15
 
 413.121.1
 f)
@@ -1042,14 +1133,14 @@ ________________
 )
 2
 
-16
-
 bis
 
 § 59 eingefügt am 18. Dezember 2007.
 ter
 § 59 eingefügt am 18. Dezember 2007.
 § 60 aufgehoben am 18. Dezember 2007.
+
+17
 
 413.121.1
 V. Teil
@@ -1076,9 +1167,9 @@ Die Gemeinden können freie Lehrerstellen zusätzlich ausschreiben.
 G §§ 12, 13 und 55
 Vor jeder Ausschreibung freier Lehrerstellen nach § 62 dieser Verordnung
 prüft die kantonale Aufsichtsbehörde, ob
-e) die frei gewordene Lehrerstelle weiterzuführen ist;
-f) die frei gewordene Lehrerstelle zu befristen ist;
-g) die Höhe des Pensums der frei gewordenen Lehrerstelle beizubehalten
+a) die frei gewordene Lehrerstelle weiterzuführen ist;
+b) die frei gewordene Lehrerstelle zu befristen ist;
+c) die Höhe des Pensums der frei gewordenen Lehrerstelle beizubehalten
 ist.
 5
 
@@ -1117,14 +1208,14 @@ ________________
 2
 3
 
+18
+
 § 61 Fassung vom 4. April 2006.
 § 62 Fassung vom 27. März 2001.
 § 62 Absatz 1 Fassung vom 4. April 2006.
 § 63 Fassung vom 4. April 2006.
 § 64 aufgehoben am 27. März 2001.
 § 65 Fassung vom 4. April 2006.
-
-17
 
 413.121.1
 § 67. 2. Differenzierung des Unterrichts
@@ -1188,8 +1279,6 @@ ________________
 2
 3
 
-18
-
 § 68 Absatz 3 aufgehoben am 27. März 2001.
 §§ 69-72 aufgehoben am 8. März 2010.
 § 73 Fassung vom 4. April 2006.
@@ -1197,6 +1286,8 @@ bis
 § 73 eingefügt am 12. Dezember 2005.
 ter
 § 73 eingefügt am 12. Dezember 2005.
+
+19
 
 413.121.1
 quater 1
@@ -1253,6 +1344,8 @@ ________________
 )
 2
 
+20
+
 quater
 
 § 73
@@ -1265,8 +1358,6 @@ sexies
 eingefügt am 12. Dezember 2005.
 §§ 74-79 aufgehoben am 4. April 2006.
 §§ 80-83 aufgehoben am 22. Dezember 1998.
-
-19
 
 413.121.1
 VI. Teil
@@ -1340,8 +1431,6 @@ ________________
 5
 6
 
-20
-
 § 84 Fassung vom 4. April 2006.
 § 85 Fassung vom 4. April 2006.
 § 86 Absatz 2 und 3 aufgehoben durch § 93 VRG vom 15. November 1970;
@@ -1350,6 +1439,8 @@ GS 85, 244.
 § 90 Fassung vom 4. April 2006.
 §§ 91-94 aufgehoben am 3. September 1985; GS 90, 117.
 § 95 aufgehoben am 4. Juli 2000.
+
+21
 
 413.121.1
 VII. Teil
@@ -1397,9 +1488,7 @@ d) der Regierungsratsbeschluss über den Schulbesuch ausserhalb der
 Wohngemeinde beziehungsweise des Schulkreises vom 26. April 1968;
 e) die Vollzugsbestimmungen für die Abtrennung der unteren Realklassen der Kantonsschule Solothurn und den vorbereitenden Unterricht
 an den Bezirksschulen vom 19. März 1968.
-f) die Verordnung über die Subventionierung von Transport-, Verpflegungs- und Unterkunftskosten der Schulgemeinden vom 21. Juli
-6 7
-1970 ). )
+
 ________________
 1
 
@@ -1410,12 +1499,10 @@ ________________
 )
 5
 )
-6
-)
-7
-)
 2
 3
+
+22
 
 Neue Departementsbezeichnung ab 1. August 2000.
 § 97 Fassung vom 22. Dezember 1998.
@@ -1423,10 +1510,6 @@ Neue Departementsbezeichnung ab 1. August 2000.
 bis
 § 97 aufgehoben am 22. Dezember 1998.
 Neue Departementsbezeichnung ab 1. August 2000.
-BGS 413.311.51.
-§ 98 Absatz 2 Buchstabe f angefügt am 18. Dezember 2007.
-
-21
 
 413.121.1
 § 99. Genehmigung durch den Kantonsrat
@@ -1441,8 +1524,6 @@ ________________
 1
 
 )
-
-22
 
 Inkrafttreten der Änderungen vom:
 - 10. März 1972 am 15. April 1972;
@@ -1491,4 +1572,7 @@ und 97 auf den 1. Januar 1999.
 - 18. Dezember 2007 (§ 56) am 1. Januar 2008;
 - 18. Dezember 2007 am 1. Januar 2009;
 - 31. März 2009 am 1. Juni 2009;
-- 8. März 2010 am 1. Juli 2010.
+- 8. März 2010 am 1. Juli 2010;
+- 20. April 2010 am 1. August 2010.
+
+23
