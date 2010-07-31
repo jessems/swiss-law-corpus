@@ -1,111 +1,1165 @@
 ---
 jurisdiction: "VD"
 number: "413.01.1"
-title: "RÈGLEMENT d'application de la loi du 19 septembre 1990 sur la formation professionnelle"
+title: "RÈGLEMENT d'application de la loi du 9 juin 2009 sur la formation professionnelle"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/98819/fr"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/98824/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19342"
 format: "pdf"
 ---
 
-Adopté le 22.05.1992, entrée en vigueur le 22.05.1992 - Etat au 01.08.2010 (en vigueur)
+Adopté le 30.06.2010, entrée en vigueur le 01.08.2010 - Etat au 01.08.2010 (en vigueur)
 
 RÈGLEMENT
-d'application de la loi du 19 septembre 1990 sur la formation professionnelle
+d'application de la loi du 9 juin 2009 sur la formation professionnelle
 (RLVLFPr)
 
 413.01.1
 
-du 22 mai 1992
+du 30 juin 2010
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 19 septembre 1990 sur la formation professionnelle (ci-après : la loi) A
-vu le préavis du Département de l'agriculture, de l'industrie et du commerce
+vu la loi du 9 juin 2009 sur la formation professionnelle (ci-après : LVLFPr) A
+vu le préavis du Département de la formation, de la jeunesse et de la culture (ci-après : le département)
 arrête
+
+TITRE I
+
+DISPOSITIONS GÉNÉRALES
+
+Art. 1
+
+Conseil vaudois de formation professionnelle (art. 6 LVLFPr)
+a) Missions et compétences
+1
+Dans le cadre de sa mission, le Conseil vaudois de formation professionnelle :
+a.
+b.
+c.
+d.
+
+donne son avis sur les options stratégiques envisagées par le département ;
+examine les sujets qui lui sont soumis par le département ;
+émet des propositions à l’intention du département ;
+collabore au développement de la qualité et des réseaux.
+
+b) Composition
+Art. 2
+1
+Le Conseil vaudois de formation professionnelle est un organe consultatif représentant les partenaires de la formation
+professionnelle.
+2
+
+Il comprend :
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+
+le chef du département, président ;
+le chef du service en charge de la formation professionnelle, vice-président ;
+six représentants des organisations du monde du travail, dont au moins deux représentants syndicaux ;
+un représentant des Hautes écoles spécialisées ;
+un représentant des Ecoles supérieures ;
+deux directeurs d’établissements d’enseignement postobligatoire ;
+deux enseignants, membres de la Conférence cantonale des présidents au sens de l’article 40 du présent
+règlement.
+
+c) Désignation et organisation
+Art. 3
+1
+Le Conseil d’Etat désigne les membres du Conseil vaudois de formation professionnelle pour une législature,
+renouvelable.
+2
+
+Le Conseil vaudois de formation professionnelle se réunit en principe deux fois par année, sur convocation de son
+président ou à la demande de cinq de ses membres. Il s’organise librement.
+3
+
+Le département en assure le secrétariat.
+
+Art. 4
+Collaboration
+1
+Les écoles professionnelles et supérieures subventionnées ou publiques collaborent entre elles lorsqu’une même filière de
+formation est dispensée dans plusieurs écoles. Dans ce cas, les conditions cadres régissant les admissions, le contenu de la
+formation et les procédures de certification sont identiques.
+
+TITRE II
+
+FORMATIONS INITIALES
 
 Chapitre I
 
-Organes des établissements (Ch. II, art. 8 à 10 de la loi A)
+Généralités
+
+Art. 5
+Remboursement des frais professionnels (art. 14 LVLFPr)
+1
+Le montant forfaitaire annuel de remboursement des frais professionnels est versé à l’apprenti sous la forme de douze
+mensualités.
+2
+
+Dans les écoles de métiers, le versement des mensualités peut être effectué semestriellement.
+
+413.01.1
+
+R. d'applic. LVLFPr
+
+Chapitre II
+
+Formation en entreprise (ci-après : formation duale)
 
 SECTION I
 
-CONSEIL D'ÉTABLISSEMENT (LOI ART. 8)
+AUTORISATION DE FORMER
 
-Art. 1
-Organisation 4
+Art. 6
+Réseau (art. 17 LVLFPr)
 1
-Le conseil d'établissement (ci-après: le conseil) s'organise lui-même; le directeur et le délégué du corps enseignant ne
-peuvent en être le président.
+Les différentes entreprises ou institutions affiliées à un réseau doivent disposer de formateurs qualifiés au sens de
+l’ordonnance de la formation considérée.
+Art. 7
+Renouvellement de l'autorisation de former (art. 18 LVLFPr)
+1
+L’entreprise formatrice adresse au département la requête visant au renouvellement de son autorisation de former six mois
+avant son échéance.
 2
 
-Le conseil se réunit au minimum deux fois par année ou sur demande du tiers au moins de ses membres.
-
-3
-
-Le département en charge de la formation professionnelle (ci-après : le département) Areçoit les convocations ; si l'ordre
-du jour le justifie, il délègue un représentant, qui a voix consultative.
-4
-
-Le secrétariat de l'établissement tient pour chaque séance un procès-verbal, qui est adressé au département.
-
-5
-
-La répartition des sièges au sein du conseil est précisée dans le règlement interne de l'établissement.
-
-Art. 2
-Délibérations
-1
-Les décisions du conseil sont prises valablement à la majorité des voix si les deux tiers au moins des membres sont
-présents.
-2
-
-Si la nature des délibérations le justifie, le conseil peut décider de siéger sans la présence du membre du corps enseignant,
-voire du directeur.
-3
-
-Lorsque le conseil délibère d'une question qui touche personnellement un de ses membres, celui-ci peut être invité à se
-retirer.
-Art. 3
-Durée du mandat des membres
-1
-La durée du mandat des membres du conseil, à l'exception du directeur et des délégués de la commune, siège de
-l'établissement, ne peut excéder trois législatures.
-2
-
-La limite d'âge est fixée à la fin de l'année où ils atteignent 65 ans révolus.
+Le département peut demander une visite de l’entreprise.
 
 SECTION II
 
-DIRECTEUR, DIRECTEUR ADJOINT, DOYEN, MAÎTRE PRINCIPAL
+CONTRAT D'APPRENTISSAGE
 
-Art. 4
-Directeur (Loi art. 9)
+Art. 8
+Contrat d'apprentissage (art. 21-23 LVLFPr)
 1
-Les responsabilités pédagogiques, techniques, administratives et financières du directeur sont fixées dans des directives du
-département et un cahier des charges.
+Le département met à disposition des entreprises formatrices la formule officielle de contrat d'apprentissage.
 2
 
-Il représente l'établissement dans sa région et auprès des associations économiques et professionnelles.
-
-Art. 5
-Conseil de direction (Loi art. 9) 4
-1
-Selon les besoins de l'établissement, le directeur peut être assisté par des directeurs adjoints et des doyens; la répartition
-des compétences est définie par la décision d'organisation de l'établissement et par les cahiers des charges.
-2
-
-Les directeurs, les directeurs adjoints et les doyens sont au bénéfice d'une formation en rapport avec leur charge ou d'une
-expérience professionnelle reconnue équivalente par l'autorité d'engagement.
+L’entreprise soumet le contrat d’apprentissage et ses éventuelles annexes signés par les parties au département au plus
+tard le 31 juillet de l’année d’entrée en formation.
 3
 
-…
+Un contrat soumis après le 31 juillet peut être approuvé par le département jusqu’à la date prévue pour la rentrée scolaire
+si les parties font valoir des justes motifs.
+4
 
-Art. 5a
-Organisation 4
+Ces délais ne s’appliquent pas aux nouveaux contrats intervenus en cours de formation suite à la rupture d’un précédent
+contrat d’apprentissage.
+5
+
+Le contrat d’apprentissage se termine au plus tard à la fin du mois d’août.
+
+Art. 9
+Salaire de l'apprenti
 1
-Les directeurs adjoints remplacent le directeur.
+Le salaire de l’apprenti est fixé d’entente entre les parties en tenant compte des recommandations en vigueur dans la
+branche ou de l’usage.
+Art. 10
+Encadrement
+1
+L’apprenti doit être encadré à son poste de travail par un formateur ou par une personne qualifiée au sens de l’ordonnance
+de la formation considérée.
+Art. 11
+Matériel de travail
+1
+L’entreprise formatrice met à la disposition de l’apprenti le matériel nécessaire à l’exercice de la profession.
+Art. 12
+Participation aux cours obligatoires et aux examens
+1
+Une journée de cours professionnels, de cours interentreprises ou de procédure de qualification est considérée comme une
+journée complète de travail en entreprise.
+2
+
+L’entreprise formatrice ne peut exiger que l’apprenti reprenne son travail à l’issue des cours, sous réserve de
+l’article 13 du présent règlement.
+Art. 13
+Fermeture de l'établissement
+1
+Lorsque l’établissement scolaire est fermé ou que l’enseignement ne peut être assuré pendant au moins une demi-journée
+complète, les apprentis sont à la disposition de l’entreprise formatrice.
+Art. 14
+Vacances
+1
+Les apprentis prennent leurs vacances pendant les périodes de vacances scolaires.
+2
+
+A la demande de l’apprenti, l’entreprise formatrice lui accorde au moins trois semaines consécutives de vacances, sauf si
+des raisons majeures s’y opposent.
+Art. 15
+Fréquentation des cours en cas de rupture du contrat d'apprentissage
+1
+En cas de rupture du contrat d’apprentissage, l’apprenti dispose d’un délai de trois mois pour retrouver une nouvelle place
+d’apprentissage. Durant cette période, il est autorisé à suivre les cours à l'école professionnelle.
+2
+
+Le département statue sur les cas particuliers.
+
+Formation professionnelle en générale
+
+SECTION III
+
+413.01.1
+
+ENSEIGNEMENT PROFESSIONNEL
+
+Art. 16
+Répartition des apprentis dans les établissements
+1
+Le département décide de la répartition des apprentis en formation duale entre les établissements.
+Art. 17
+Congé maternité
+1
+L’apprentie au bénéfice d’un congé maternité peut suivre les cours ou se présenter à la procédure de qualification pendant
+la durée de celui-ci.
+
+Chapitre III
+
+Ecoles professionnelles, de métiers et de maturité professionnelle publiques
+
+SECTION I
+Sous-section I
+
+GÉNÉRALITÉS
+Dispositions communes
+
+Art. 18
+Formations organisées, ouverture de filières et classes et outils de gestion
+1
+Le département détermine chaque année quelles formations sont organisées dans le canton.
+2
+
+Sur proposition de la Conférence des directeurs et en fonction des effectifs, le département fixe chaque année le nombre
+de classes et cours ainsi que les filières ouverts dans les établissements.
+3
+
+Le département détermine les outils de gestion utilisés par les établissements.
+
+Art. 19
+Autorisation de fréquenter une école professionnelle ou de métiers dans un autre canton
+1
+Le département octroie une autorisation de fréquenter un établissement hors canton si l'une des conditions suivantes est
+remplie :
+a.
+b.
+
+la formation spécifique n’est pas offerte par le canton ;
+le candidat a réussi la procédure d’admission vaudoise et le nombre de places disponibles dans le Canton de
+Vaud est insuffisant ;
+c. le trajet en transport public à destination du lieu de formation dans le Canton de Vaud dépasse la durée fixée
+par le département.
+2
+Le département statue sur les cas particuliers.
+Art. 20
+Prix du matériel scolaire (art. 30 LVLFPr)
+1
+Le département détermine les conditions auxquelles des fournitures peuvent être vendues aux apprentis par les
+établissements ou les enseignants.
+2
+
+Le matériel, les manuels et les supports de cours sont vendus aux apprentis au prix d’achat, taxes comprises.
+
+Art. 21
+Admission en cours d'année scolaire
+1
+En principe, aucun apprenti n'est admis en cours d'année scolaire.
+Art. 22
+Activités culturelles et sportives
+1
+Les établissements encouragent l'accès des apprentis aux activités culturelles et sportives.
+Art. 23
+Fermeture des établissements
+1
+Les établissements sont fermés au maximum deux semaines consécutives pendant les vacances d’été. Une permanence
+doit être assurée le reste du temps.
+Art. 24
+Demi-journées de congé
+1
+Le directeur peut accorder, au maximum, deux demi-journées de congé pour l’ensemble de l’établissement. Il en
+informe d’avance le département.
+
+Sous-section II
+
+Autorités et organisation des établissements
+
+Art. 25
+Conférence des directeurs
+1
+La Conférence des directeurs réunit les directeurs de tous les établissements d’enseignement professionnel publics, sous la
+présidence de l'un d'entre eux.
+2
+
+Elle assure la coordination nécessaire à l’activité des établissements dans le respect de leur autonomie.
+
+3
+
+Elle est l’autorité de décision en matière de répartition des apprentis dans les écoles de métiers.
+
+4
+
+Elle concourt avec le département à la bonne marche de l’enseignement.
+
+5
+
+Au surplus, la Conférence des directeurs exerce les attributions qui lui sont dévolues par le présent règlement ou qui lui
+sont confiées par le département.
+
+413.01.1
+
+R. d'applic. LVLFPr
+
+Art. 26
+
+Directeur
+a) Désignation
+1
+Le directeur de l'établissement (ci-après : le directeur) est désigné par le Conseil d’Etat.
+2
+
+Ses responsabilités pédagogiques, administratives et financières sont fixées par le département et figurent dans son cahier
+des charges.
+3
+
+Il représente l’établissement auprès des associations économiques et professionnelles de sa région.
+
+b) Titres et conditions exigés pour le directeur
+Art. 27
+1
+Le directeur est porteur d'un titre pédagogique requis pour l’enseignement professionnel ou postobligatoire reconnu en
+Suisse et, en principe, d’un master délivré par une Haute école. Il doit en outre justifier de connaissances et compétences en
+matière de gestion, ainsi que d’une expérience professionnelle. Le département fixe les conditions particulières.
+2
+
+A titre exceptionnel, le directeur peut être porteur de titres permettant d’enseigner dans un autre ordre d’enseignement.
+
+c) Remplacement
+Art. 28
+1
+Le directeur est remplacé par le directeur adjoint de son établissement.
+2
+
+S’il n’y a pas de directeur adjoint, un doyen peut remplacer le directeur.
+
+Art. 29
+Directeur adjoint
+1
+Le département désigne le directeur adjoint.
+2
+
+Celui-ci doit en principe disposer des mêmes titres et qualifications que le directeur.
+
+Art. 30
+Vacances du directeur et du directeur adjoint
+1
+Les directeur et directeur adjoint prennent leurs vacances pendant les vacances scolaires.
+Art. 31
+
+Conseil de direction (art. 31 LVLFPr)
+a) Composition
+1
+Le directeur adjoint et les doyens composent, avec le directeur et sous sa présidence, le Conseil de direction de
+l’établissement.
+b) Attributions
+Art. 32
+1
+Le Conseil de direction assiste le directeur dans l’exercice de ses tâches et de ses responsabilités.
+Art. 33
+
+Doyens
+a) Désignation
+1
+Sur proposition du directeur, le département désigne les doyens parmi les maîtres de l’établissement. Leur désignation est
+limitée dans le temps mais peut être renouvelée.
+2
+
+Les doyens doivent être titulaires des titres professionnels et pédagogiques requis pour l’enseignement professionnel ou
+postobligatoire.
+3
+
+Les doyens sont engagés à un taux d’activité minimum de 80%.
+
+4
+
+Les doyens restent titulaires de l’enseignement pour lequel ils ont été engagés, mais sont libérés d’une partie de leurs
+périodes d’enseignement. A titre exceptionnel, ils peuvent être libérés de l’entier de leur charge d’enseignement, pour une
+durée limitée.
+b) Attributions
+Art. 34
+1
+Les doyens sont, en principe, responsables d’une division ou d’un secteur de l’établissement dont ils rendent compte
+auprès du directeur.
+2
+
+Leurs attributions sont proposées par le directeur au département.
+
+c) Rétribution
+Art. 35
+1
+Les doyens reçoivent une indemnité fixée par le Conseil d’Etat.
+Art. 36
+Maîtres principaux
+1
+Sur proposition du directeur, le département désigne les maîtres principaux parmi les enseignants des branches
+professionnelles de l’établissement et fixe la décharge d'enseignement qui leur est accordée. Leur désignation est limitée
+dans le temps mais peut être renouvelée.
+2
+
+Les maîtres principaux doivent être titulaires des titres professionnels et pédagogiques requis pour l’enseignement
+professionnel et sont engagés, en principe, à un taux d’activité minimum de 80%. Ils conservent une charge
+d’enseignement.
+
+Formation professionnelle en générale
+
+413.01.1
+
+3
+
+Le maîtres principaux assurent la coordination du travail, des programmes, des horaires et des méthodes d’enseignement
+d’une ou de plusieurs branches professionnelles. Ils peuvent se voir confier des missions particulières.
+4
+
+Les maîtres principaux reçoivent une indemnité fixée par le Conseil d'Etat.
+
+Art. 37
+Chefs de file
+1
+Les chefs de file assurent la coordination de l'enseignement dans une discipline déterminée de culture générale.
+2
+
+Les chefs de file sont désignés par le directeur après consultation des maîtres postobligatoires de la discipline concernée.
+Leur désignation est limitée dans le temps, mais peut être renouvelée.
+3
+
+Leurs attributions sont en particulier les suivantes :
+a.
+b.
+c.
+d.
+
+ils conseillent les maîtres débutants et remplaçants ;
+ils participent à l'élaboration des épreuves d'examen ;
+ils participent aux séances des conférences cantonales de leur discipline ;
+ils collaborent avec les chefs de file des autres disciplines et, cas échéant, avec ceux des autres ordres
+d’enseignement ;
+e. ils représentent leurs collègues auprès de la direction et des instances cantonales ;
+f. ils proposent au directeur le projet de budget de leur discipline.
+4
+L'activité des chefs de file donne lieu à une décharge fixée par le département.
+Art. 38
+Conférences cantonales des chefs de file
+1
+Les chefs de file d'une discipline de chaque établissement se réunissent en conférence cantonale au moins une fois par
+année, sous la présidence de l'un d'entre eux, pour assurer la coordination cantonale de l'enseignement de leur branche et
+pour proposer au département les programmes et les thèmes d’examens cantonaux.
+2
+
+Le président de chacune des conférences cantonales est désigné par le département sur proposition de la Conférence
+cantonale des chefs de file et sur préavis de la Conférence des directeurs. Son activité donne lieu à une décharge fixée par
+le département.
+3
+
+Les conférences cantonales peuvent être appelées à collaborer entre elles. Elles collaborent aussi avec les instances
+représentant d'autres ordres d'enseignement.
+Art. 39
+Conférences thématiques
+1
+Le département peut créer d’autres conférences thématiques.
+Art. 40
+Conférence cantonale des présidents
+1
+La Conférence cantonale des présidents réunit au moins une fois par année les présidents des conférences cantonales des
+chefs de file ainsi que ceux des conférences thématiques. Elle est présidée par un représentant du département.
+2
+
+Elle est convoquée par son président d’office ou à la demande d'un cinquième au moins de ses membres.
+
+3
+
+Elle émet des avis ou des propositions sur les questions pédagogiques touchant la répartition et la coordination des
+branches d'enseignement.
+4
+
+Les directeurs peuvent également assister aux séances à titre consultatif.
+
+Art. 41
+
+Conférence du corps enseignant (art. 31 LVLFPr)
+a) Composition
+1
+Au sein de chaque établissement, une Conférence du corps enseignant est constituée.
+2
+
+Elle se compose du directeur, qui la préside, et de l'ensemble des maîtres de l'établissement.
+
+3
+
+Les chargés de cours et remplaçants participent à la Conférence du corps enseignant sur convocation expresse du
+directeur. Les heures qu’ils y consacrent sont considérées comme des heures d’enseignement.
+b) Convocation
+Art. 42
+1
+La Conférence du corps enseignant tient séance au moins une fois par semestre. Elle est convoquée par le directeur
+lorsqu'il le juge nécessaire ou sur demande d'au moins un cinquième du corps enseignant.
+2
+
+En règle générale, la Conférence est convoquée au moins quinze jours à l'avance.
+
+3
+
+Sauf cas exceptionnels, elle siège en dehors des heures d’enseignement.
+
+4
+
+Le directeur peut convoquer des conférences sectorielles pour le règlement de questions spécifiques.
+
+c) Attributions
+Art. 43
+1
+La Conférence du corps enseignant :
+a.
+b.
+
+élabore le règlement interne de l'établissement ;
+concourt avec le directeur à la bonne marche de l'établissement. Elle collabore avec le directeur pour régler les
+questions relatives à la vie de l'établissement, en particulier en ce qui concerne les orientations pédagogiques,
+
+413.01.1
+
+R. d'applic. LVLFPr
+
+l’utilisation du budget, la discipline, les activités culturelles, ainsi que les manifestations scolaires et
+parascolaires ;
+c. élit son représentant au Conseil d’école pour une période de deux ans, en veillant à assurer une alternance entre
+les divers types d'enseignement ;
+d. participe à la démarche qualité de l’établissement.
+2
+La Conférence du corps enseignant, le cas échéant organisée en conférence sectorielle :
+a.
+b.
+c.
+
+étudie et discute les questions relevant du domaine pédagogique et des programmes ;
+étudie le choix des moyens et du matériel d'enseignement ;
+discute les cas d’apprentis dont le travail ou la conduite laissent à désirer et formule des propositions à
+l'intention des parties intéressées.
+3
+Pour le surplus, la Conférence du corps enseignant exerce les compétences qui lui sont dévolues par le présent règlement.
+Art. 44
+
+Conseil des élèves (art. 31 LVLFPr)
+a) Composition et compétences
+1
+Chaque établissement institue un Conseil des élèves. Chaque classe ou groupe de classes désigne un représentant pour
+siéger au sein du Conseil des élèves.
+2
+
+Il représente les apprentis de l’établissement auprès de la direction et peut lui faire des propositions sur la vie et le
+fonctionnement de l’établissement.
+3
+
+Le directeur consulte le Conseil des élèves lorsqu’il le juge nécessaire.
+
+b) Organisation
+Art. 45
+1
+Le Conseil des élèves s’organise librement selon les dispositions du règlement interne.
+2
+
+Sauf cas exceptionnels, il siège en dehors des heures d’enseignement.
+
+Art. 46
+Conseil d'école (art. 32 LVLFPr)
+1
+Le Conseil d’école a un rôle consultatif et a pour mission :
+a. d’être un lien entre l’école et le tissu social, économique et culturel régional ;
+b. de faire des propositions relatives au développement des formations dispensées dans l’école.
+2
+Il peut mettre en place des projets communs en collaboration avec les milieux professionnels régionaux et les autorités
+locales.
+
+Sous-section III
+
+Organisation de l'enseignement
+
+Art. 47
+Année scolaire et semestre
+1
+L'année scolaire débute le 1er août et se termine le 31 juillet.
+2
+
+L’année scolaire est divisée en deux semestres dont les échéances sont fixées par le département.
+
+Art. 48
+Durée de la période d'enseignement
+1
+La durée de la période d’enseignement est de 45 minutes.
+2
+
+En atelier ou en laboratoire, la période peut être étendue à 55 minutes pour tenir compte des exigences de l’enseignement.
+
+3
+
+Une pause d’au moins 5 minutes est prévue entre chaque période d’enseignement.
+
+Art. 49
+Journée d'enseignement
+1
+Une journée de cours ne peut comporter plus de neuf périodes d’enseignement, cours facultatifs et cours d’appui compris.
+Art. 50
+Effectif des classes et des cours
+1
+En principe, l’effectif d’une classe ou d’un cours ne dépasse pas 26 élèves et n’est pas inférieur à 10 élèves.
+2
+
+Le département peut déterminer des exceptions et en fixe les modalités en tenant compte des spécificités liées à la
+formation.
+Art. 51
+Cours d'appui
+1
+Les établissements organisent des cours d’appui destinés aux apprentis confrontés à des difficultés scolaires.
+Art. 52
+Cours facultatifs
+1
+Les cours facultatifs sont organisés, le cas échéant, en collaboration avec les associations professionnelles intéressées.
+2
+
+Certains cours obligatoires de branches techniques peuvent constituer un enseignement facultatif pour les apprentis de
+professions apparentées.
+3
+
+Les conditions requises pour suivre les cours facultatifs sont définies par le directeur.
+
+Formation professionnelle en générale
+
+413.01.1
+
+Art. 53
+Activités parascolaires
+1
+Les camps ou courses d’études, ainsi que les activités sportives et les visites d’entreprises ou de chantiers complètent le
+programme d’enseignement des apprentis.
+2
+
+Ces activités sont soumises à l’autorisation du directeur.
+
+3
+
+Durant l’année scolaire, les établissements disposent au maximum de cinq jours, consécutifs ou non, pour des activités
+parascolaires. Le département émet des instructions à ce sujet et peut accorder des dérogations.
+4
+
+Une participation aux frais de ces activités peut être mise à la charge des apprentis. Le directeur peut, dans des situations
+particulières, accorder des exemptions.
+5
+
+Aucune de ces activités ne donne lieu à une rétribution particulière.
+
+Art. 54
+Handicap
+1
+Le département veille à ce que les personnes souffrant d’un handicap puissent être intégrées au sein de la formation
+professionnelle.
+Art. 55
+
+Mesure prise durant la formation en cas de problème de santé ou de handicap
+(art. 62 al. 5 LVLFPr)
+1
+L’apprenti qui désire bénéficier de mesures particulières en raison d’un problème de santé ou d’un handicap pendant les
+travaux écrits ou oraux, et lors des procédures de qualification dont l’organisation incombe aux établissements, en
+informe le directeur qui statue sur la demande.
+2
+
+Le directeur peut, le cas échéant, demander l’avis de l’infirmier scolaire ou du médecin-conseil.
+
+3
+
+Selon le type de demande, l’apprenti peut être astreint à des tests ou bilans spécifiques effectués par un spécialiste.
+
+4
+
+Les mesures particulières peuvent consister en moyens auxiliaires ou supplément de temps.
+
+Art. 56
+
+Mesure prise lors des procédures de qualification en cas de problème de santé ou de handicap
+(art. 62 al. 5 LVLFPr)
+1
+Pour les procédures de qualification organisées par le département, ce dernier se prononce sur les demandes de moyens
+auxiliaires spécifiques ou de supplément de temps d’un candidat.
+2
+
+L’établissement informe les candidats aux procédures de qualification de l’obligation d’annoncer l’existence d’un
+handicap pouvant affecter le déroulement de celles-ci.
+3
+
+Les demandes motivées, accompagnées d’un certificat médical, sont remises au directeur qui les transmet au département.
+
+4
+
+Le département consulte le cas échéant le médecin-conseil.
+
+Sous-section IV
+
+Fréquentation des cours
+
+Art. 57
+Absence aux cours (art. 36 LVLFPr)
+1
+Les établissements tiennent un contrôle régulier des absences et arrivées tardives des apprentis.
+2
+
+Le règlement interne fixe les sanctions applicables en cas d’absence injustifiée ou arrivées tardives. Les absences
+injustifiées et arrivées tardives sont punies par des sanctions pouvant aller jusqu’à l’exclusion définitive, selon des
+modalités définies par le règlement interne.
+3
+
+Le candidat libre est soumis, en tant qu’auditeur, aux mêmes règles de fréquentation des cours que les autres apprentis.
+
+Art. 58
+Justification d'absence et avis d'absence
+1
+Toute absence doit être justifiée par écrit auprès du directeur, qui apprécie le motif invoqué.
+2
+
+L’excuse doit être signée par le représentant légal ou l’apprenti majeur et par l’entreprise formatrice.
+
+3
+
+En cas d’absences répétées ou de longue durée, le directeur peut exiger un certificat médical.
+
+4
+
+Les absences font l’objet d’un avis d’absence adressé par le directeur à l’entreprise formatrice et au représentant légal de
+l’apprenti.
+Art. 59
+Absence à une épreuve
+1
+Lorsque le motif d’absence à une épreuve est reconnu valable, le maître en organise le remplacement, si cela est
+nécessaire.
+2
+
+Une absence dont le motif n’est pas reconnu valable conduit, en principe, à l’attribution de la note 1 à l’épreuve annoncée
+et manquée.
+Art. 60
+Demande de congé
+1
+Pour toute absence prévisible, une demande de congé écrite et clairement motivée doit être adressée suffisamment à
+l’avance au directeur qui statue.
+
+413.01.1
+2
+
+R. d'applic. LVLFPr
+
+La demande de congé doit être visée par l’entreprise formatrice et signée par le représentant légal si l’apprenti est mineur.
+
+3
+
+Il n’est accordé de congé que dans des cas exceptionnels immédiatement avant ou après les vacances scolaires ou un jour
+férié.
+
+Sous-section V
+
+Evaluation
+
+Art. 61
+Bulletin de notes
+1
+A la fin de chaque semestre, un bulletin des moyennes est établi. Il est communiqué à l’entreprise formatrice et à
+l’apprenti ainsi que, s’il est mineur, à son représentant légal.
+2
+
+Chaque moyenne semestrielle doit être établie sur trois travaux notés au moins.
+
+Art. 62
+Récusation
+1
+Toute personne appelée à évaluer l’apprenti et dont l’appréciation a une conséquence sur la procédure de qualification
+peut faire l’objet d’une demande de récusation, si elle apparaît prévenue.
+2
+
+Les règles prévues par la loi du 28 octobre 2008 sur la procédure administrative As’appliquent.
+
+Art. 63
+Fraude et plagiat
+1
+En cas de fraude ou de tentative de fraude dans un travail scolaire ou à l’examen, en particulier en cas de plagiat, la
+note 1 est attribuée.
+
+Sous-section VI
+
+Discipline et sanctions
+
+Art. 64
+Observation du règlement interne de l’établissement (art. 37 LVLFPr)
+1
+L’apprenti est tenu d’observer les règles en vigueur dans l’établissement.
+Art. 65
+Responsabilité de l'établissement
+1
+Le directeur, le directeur adjoint, les doyens et les maîtres assurent le maintien de l’ordre et de la discipline en classe et
+dans l’établissement. Ils sont tenus de faire respecter les règles en vigueur.
+Art. 66
+Sanctions (art. 38 LVLFPr)
+1
+Les sanctions font l’objet d’un avis adressé à l’apprenti, ou à son représentant légal s’il est mineur, et à l’entreprise
+formatrice.
+Art. 67
+Retenue et exclusion temporaire (art. 38 LVLFPr)
+1
+La retenue a lieu en dehors des heures de classe. L’apprenti est astreint à effectuer un travail scolaire imposé.
+2
+
+L’exclusion temporaire ne dépasse pas six jours de cours ou trois semaines dans les écoles de métiers et donne lieu à un
+travail scolaire imposé.
+Art. 68
+Perturbation lors des procédures de qualification
+1
+La perturbation du déroulement d’une épreuve par un candidat entraîne, en principe, son exclusion de l’examen.
+2
+
+En cas d’exclusion de l’examen, les épreuves du domaine de qualification durant lequel s’est produite la perturbation ainsi
+que, le cas échéant, toutes les épreuves restantes de la session d’examen sont réputées échouées. Les notes suffisantes
+obtenues lors des épreuves des domaines de qualification antérieurs restent acquises.
+
+SECTION II
+Sous-section I
+
+FORMATION EN ÉCOLE DE MÉTIERS
+Inscription, admission, contrat de formation et écolage
+
+Art. 69
+Inscription
+1
+Les délais et les modalités d’inscription sont annoncés dans la "Feuille des avis officiels du Canton de Vaud" et sur le site
+internet du département.
+2
+
+Le département fixe le montant d’une éventuelle taxe d’inscription.
+
+3
+
+L’émolument versé reste acquis même en cas de désistement en cours d’admission.
+
+4
+
+Lorsque des filières sont ouvertes dans plusieurs établissements, le département attribue à l’un d’entre eux la mise en
+œuvre de la procédure d’inscription.
+Art. 70
+Admission (art. 43 LVLFPr)
+1
+Si le nombre de candidats est inférieur ou égal au nombre de places disponibles, tous les candidats sont admis d’office.
+2
+
+Si le nombre de candidats est supérieur au nombre de places disponibles, le conseil de direction de l’établissement en
+charge de la procédure d’inscription organise une procédure d’admission selon les critères et les modalités fixés par le
+département.
+
+Formation professionnelle en générale
+3
+
+413.01.1
+
+Aucune candidature ne peut être écartée sur la seule base du parcours ou des résultats scolaires du candidat.
+
+Art. 71
+Confirmation de l’admission et enclassement
+1
+Le candidat admis confirme son inscription en renvoyant le contrat de formation dans le délai imparti par l’école, signé
+par lui-même et son représentant légal s’il est mineur. A défaut, il est réputé avoir renoncé à intégrer l’établissement.
+2
+
+Si le candidat admis entend contester son enclassement lorsque la formation est offerte au sein de plusieurs
+établissements, il peut déposer une demande de reconsidération motivée auprès de la Conférence des directeurs.
+Art. 72
+Report de l’entrée en formation
+1
+Le candidat admis qui ne commence pas la formation à la première date utile suivant la décision d'admission est en
+principe tenu de présenter un nouveau dossier de candidature pour une session ultérieure.
+2
+
+Lorsque des circonstances particulières le justifient, le directeur peut accorder au candidat admis un report de son entrée
+en formation, sans l’astreindre à présenter un nouveau dossier de candidature.
+Art. 73
+Contrat de formation (art. 40 LVLFPr)
+1
+L’apprenti peut résilier par écrit en tout temps le contrat de formation.
+2
+
+L’école, par le directeur, peut résilier le contrat de formation notamment si l’apprenti ne remplit pas les conditions de
+promotion fixées par le département ou pour des raisons disciplinaires.
+Art. 74
+Rémunération
+1
+L’apprenti au bénéfice d’un contrat de formation ne reçoit pas de salaire.
+2
+
+Le département peut déroger à cette règle pour certains types de formations.
+
+Art. 75
+Taxe d’écolage des apprentis domiciliés hors canton (art. 41 LVLFPr)
+1
+Le montant de l’écolage annuel pour les apprentis domiciliés hors canton et qui ne bénéficient pas d’un accord sur le
+financement avec leur canton compétent (canton débiteur) ou qui sont domiciliés à l’étranger est fixé par le Conseil d’Etat.
+
+Sous-section II
+
+Conditions de promotion
+
+Art. 76
+Promotion (art. 45 LVLFPr)
+1
+La promotion est annuelle.
+2
+
+Sous réserve des règles de promotion fixées dans les ordonnances de formation, l’apprenti doit, pour être promu, obtenir
+une moyenne suffisante à la partie théorique et à la partie pratique.
+3
+
+Pour chaque métier, le département décide des branches déterminantes et des modes de calcul.
+
+Art. 77
+Promotion provisoire
+1
+L’apprenti qui ne remplit pas les conditions de promotion est promu à titre provisoire. Il ne peut être promu à titre
+provisoire qu’une seule fois au cours de sa formation.
+2
+
+Un apprenti promu provisoirement doit obtenir un bulletin suffisant au semestre suivant, faute de quoi il n’est pas autorisé
+à continuer sa classe.
+3
+
+Les cas limites et les circonstances particulières sont appréciés par le directeur, sur préavis de la Conférence du corps
+enseignant, dans le cadre fixé par le département.
+Art. 78
+Redoublement
+1
+L’apprenti a droit à un seul redoublement durant sa formation.
+2
+
+Exceptionnellement, un deuxième redoublement peut être autorisé par le directeur, sur préavis de la Conférence du corps
+enseignant et dans le cadre fixé par le département, si son cas peut être considéré comme limite ou si l’apprenti fait valoir
+des circonstances particulières.
+
+Chapitre IV
+
+Cours interentreprises
+
+Art. 79
+Accès aux cours interentreprises
+1
+L’accès aux cours interentreprises est assuré à tous les apprentis.
+Art. 80
+Calendrier des cours interentreprises (art. 57 LVLFPr)
+1
+Lorsque les cours interentreprises ne peuvent être organisés en dehors des jours où les cours ordinaires des écoles
+professionnelles ont lieu, l’école professionnelle et l’organisateur des cours interentreprises se mettent d’accord sur un
+calendrier.
+2
+
+En cas de désaccord, le département tranche.
+
+413.01.1
+
+R. d'applic. LVLFPr
+
+Art. 81
+Système de qualité (art. 59 LVLFPr)
+1
+A la demande du département, les organisateurs de cours interentreprises rendent compte de la mise en place d’un
+système de qualité.
+Art. 82
+Contrôle des coûts
+1
+Les organisateurs de cours interentreprises fournissent au département le détail de leurs coûts selon un plan comptable de
+référence établi par le département en collaboration avec les organisations du monde du travail.
+Art. 83
+Participation aux cours interentreprises
+1
+Les organisateurs des cours interentreprises communiquent au département le nom des apprentis qui n’ont pas suivi les
+cours interentreprises.
+2
+
+Sauf circonstances particulières, le département refuse l’accès aux examens finals à l’apprenti qui n’a pas suivi les cours
+interentreprises sans motif valable.
+Art. 84
+Ecoles de métiers
+1
+Les écoles de métiers publiques et subventionnées intègrent le programme des cours interentreprises dans les formations
+qu’elles dispensent à leurs apprentis.
+
+Chapitre V
+
+Procédures de qualification
+
+SECTION I
+
+LOCAUX
+
+Art. 85
+Locaux
+1
+Les associations professionnelles mettent à disposition les locaux nécessaires aux procédures de qualification les
+concernant.
+
+SECTION II
+
+EXAMENS INTERMÉDIAIRES
+
+Art. 86
+Généralités (art. 60 LVLFPr)
+1
+Le département désigne, d’entente avec les associations professionnelles, les professions dans lesquelles des examens
+intermédiaires sont organisés. Dans ce cas, ces examens sont obligatoires.
+Art. 87
+Contenu et évaluation
+1
+Le contenu et l’évaluation des examens théoriques et pratiques sont identiques pour l’ensemble des candidats d’une
+même filière du canton.
+2
+
+Les écoles élaborent et évaluent les épreuves théoriques, sous la coordination de la Conférence des directeurs, dans le
+cadre défini par le département.
+Art. 88
+Examinateurs et experts
+1
+Les épreuves théoriques sont conduites et évaluées par les enseignants concernés fonctionnant comme examinateurs.
+2
+
+Les épreuves pratiques sont conduites et évaluées par des experts des associations professionnelles désignés par celles-ci.
+
+Art. 89
+Financement
+1
+Les associations professionnelles qui organisent les épreuves pratiques sont responsables de leur financement.
+
+SECTION III
+
+PROCÉDURES DE QUALIFICATION STANDARD
+
+Art. 90
+Date (art. 62ss LVLFPr)
+1
+En principe, la session ordinaire des examens finals a lieu entre les mois de mai et juin.
+2
+
+Tous les apprentis sont automatiquement inscrits aux procédures de qualification à moins qu’ils y renoncent expressément
+dans les délais impartis par le département.
+Art. 91
+Cas limites et circonstances particulières
+1
+Le Conseil de direction apprécie, pour ce qui concerne la partie scolaire, les cas limites et les circonstances particulières,
+dans le cadre fixé par le département.
+Art. 92
+Session supplémentaire d’examens
+1
+Une session supplémentaire a lieu à la fin des vacances d’automne. Elle est réservée :
+a.
+
+aux apprentis qui, pour de justes motifs, n’ont pas pu se présenter à la session ordinaire ;
+
+Formation professionnelle en générale
+
+2
+
+413.01.1
+
+b. aux apprentis qui sont en échec à la seule partie scolaire des examens finals d’apprentissage.
+Le directeur se détermine sur les justes motifs invoqués sur la base des directives du département.
+
+Art. 93
+Candidats selon l’article 32 OFPr
+1
+Les candidats à la procédure de qualification en application de l'article 32 de l'ordonnance du 19 novembre 2003 sur la
+formation professionnelle (ci-après : OFPr) Adéposent un dossier complet auprès du département qui vérifie si les
+conditions d'admission définies dans les ordonnances de formation professionnelle initiale sont réunies.
+2
+
+Le département fixe le délai de dépôt de dossier pour chaque session de procédure de qualification.
+
+Art. 94
+Candidats des écoles privées accréditées
+1
+Les notes d’école attribuées par les écoles privées accréditées non subventionnées ne sont pas prises en considération lors
+des procédures de qualification standard.
+Art. 95
+Absence de longue durée
+1
+En cas d’absence de longue durée pour des motifs reconnus valables, le directeur de l’école et, cas échéant, le formateur
+en entreprise émettent un préavis conjoint quant à l’admission du candidat aux procédures de qualification. Le département
+statue.
+Art. 96
+Absence à la procédure de qualification
+1
+Une absence à la procédure de qualification dont le motif n’est pas reconnu valable conduit, en principe, à l’attribution de
+la note 1 à l’épreuve manquée.
+Art. 97
+Examens avancés
+1
+L’examen relatif à un domaine de qualification ou un examen partiel peut être organisé de manière anticipée durant la
+formation.
+Art. 98
+Commissions de qualification
+1
+Le département constitue pour une année, renouvelable, des commissions de qualification par profession, sur préavis des
+associations professionnelles.
+2
+
+La Commission de qualification se compose d’un chef expert issu des milieux économiques qui en est le président, et de
+trois experts au minimum. Elle comprend au moins un maître d’enseignement professionnel et un formateur en cours
+interentreprises. Dans la mesure du possible, employeurs et syndicats sont représentés paritairement.
+3
+
+Ses missions sont notamment :
+
+a. d’organiser les examens de fin d’apprentissage ;
+b. de surveiller les examens ;
+c. de statuer sur les résultats des examens ;
+d. de vérifier le niveau d’exigence et la qualité de la procédure de qualification ;
+e. de veiller au respect des exigences des ordonnances de formation.
+4
+Elle peut, si nécessaire, consulter des spécialistes.
+Art. 99
+Commissions romandes de qualification
+1
+Le département désigne la représentation cantonale aux commissions romandes de qualification.
+Art. 100
+Chef expert et experts
+1
+Le département s’assure que les experts suivent les cours d’instruction organisés par la Confédération qui leur sont
+destinés. Si nécessaire, le département met en place des cours d’instruction cantonaux.
+2
+
+Sauf exception dûment motivée, le chef expert et les experts sont actifs dans le domaine professionnel dans lequel ils
+exercent leur mandat.
+Art. 101
+Mission du chef expert
+1
+Le chef expert collabore avec le département à l’organisation des examens.
+2
+
+Il coordonne l’action des experts et est responsable de la formation et de la surveillance des experts d’examens.
+
+3
+
+Il règle et coordonne les contenus et les procédures d’examens.
+
+4
+
+Le département peut lui confier d’autres tâches.
+
+Art. 102
+Indemnités
+1
+Les experts et le chef expert qui ne sont pas des employés de l’Etat de Vaud sont indemnisés pour leur activité, sur la base
+du tarif arrêté par le Conseil d’Etat.
 
 413.01.1
 
@@ -113,181 +1167,581 @@ R. d'applic. LVLFPr
 
 2
 
-Les doyens sont en principe chefs d'une division ou de secteurs de l'établissement dont ils sont responsables à l'égard du
-directeur.
+Les enseignants des écoles publiques qui œuvrent en qualité d’experts bénéficient d’une décharge déterminée par le
+département, en fonction de l’importance de la tâche.
 3
 
-Les doyens bénéficient d'une décharge d'enseignement. Ils assurent, en principe, six périodes hebdomadaires
-d'enseignement au minimum.
-Art. 6
-Obligation d'enseigner des directeurs, directeurs adjoints et doyens
+Les collaborateurs de l’Etat qui œuvrent en tant qu’experts durant leur temps de travail ne perçoivent aucune indemnité
+pour cette tâche.
+Art. 103
+Communication des résultats
 1
-Les directeurs, les directeurs adjoints et les doyens assurent quelques périodes d'enseignement dont le nombre est défini
-par le département sur proposition de la direction.
-Art. 7
-Maîtres principaux
-1
-En accord avec la direction, les maîtres principaux assurent la coordination du travail, des programmes, des horaires et des
-méthodes pour une branche ou une section.
+Les résultats des procédures de qualification sont transmis au département dans un délai de dix jours ouvrables dès la fin
+des épreuves.
 2
 
-Le département fixe la décharge d'enseignement qui leur est accordée.
+Le département informe les candidats de leurs résultats et, pour ceux qui ont échoué, des modalités pour se présenter à un
+nouvel examen.
 
-Art. 8
-Indemnité accordée aux doyens et aux maîtres principaux
+SECTION IV
+
+VALIDATION D'ACQUIS
+
+Art. 104
+Collaboration
 1
-Les doyens et les maîtres principaux reçoivent une indemnité fixée par le Conseil d'Etat.
-Art. 9
-Vacances des directeurs, directeurs adjoints et doyens
-1
-Les vacances des directeurs, directeurs adjoints et doyens sont prises pendant la fermeture de l'établissement, selon les
-directives du département.
-
-SECTION III
-
-CONFÉRENCE DES MAÎTRES (LOI ART. 10)
-
-Art. 10
-Composition 4
-1
-Les maîtres d'enseignement professionnel titulaires, les maîtres d'enseignement professionnel auxiliaires et les maîtres
-d'enseignement professionnel en formation actifs dans l'établissement constituent la conférence des maîtres; ils sont tenus
-de participer aux réunions même si celles-ci ont lieu en dehors de leur horaire d'enseignement.
+Le bilan initial est établi par le département en étroite collaboration avec le service en charge de l’orientation
+professionnelle, universitaire et de carrière, en tenant compte des compétences respectives.
 2
 
-Les chargés de cours et remplaçants participent aux réunions de travail et à la conférence des maîtres sur convocation
-expresse du directeur.
-3
+Le département collabore avec les autres cantons en vue de coordonner et d’optimiser, dans la mesure du possible, l’offre
+en matière de validation des acquis sur le plan régional.
+Art. 105
+Référentiel de compétences et profil d’exigences
+1
+A défaut du référentiel de compétences validé par l’Office fédéral de la formation professionnelle et de la technologie
+pour l’obtention du titre visé, le bilan de compétences est établi sur la base d’un référentiel établi par le département en
+collaboration avec les associations professionnelles concernées.
+Art. 106
+Durée de la procédure
+1
+Le candidat dispose d’un délai de cinq ans dès son inscription auprès du département pour faire valider l’ensemble des
+compétences requises pour l’octroi du titre visé, à défaut de quoi la procédure prend fin.
+Art. 107
+Frais de matériel et de formation complémentaire
+1
+Les frais de matériel liés à la procédure ainsi que les frais de formation complémentaire sont à la charge du candidat.
+Art. 108
+Certification partielle (art. 73 LVLFPr)
+1
+La Commission de qualification délivre l’attestation prévue par l’article 73 de la loi A.
+2
 
-Les chargés de cours sont défrayés s'ils sont convoqués en dehors de leur horaire d'enseignement.
+La commission de qualification relève les lacunes constatées et indique sur quels points une formation complémentaire est
+nécessaire.
+Art. 109
+Emolument (art. 72 LVLFPr)
+1
+Aucun émolument n’est perçu pour la procédure de validation des acquis lorsque le candidat est domicilié ou contribuable
+dans le canton sans interruption depuis une année au moins au moment de l’inscription et ne dispose pas d’un autre titre
+professionnel reconnu.
+2
 
-Art. 11
+Le département statue sur les cas particuliers.
+
+Chapitre VI
+
+Aménagements de la formation et autres formations
+
+SECTION I
+
+MATURITÉ PROFESSIONNELLE
+
+Art. 110
+Bases légales (art. 75 LVLFPr)
+1
+La présente section précise les règles relatives aux formations menant à la maturité professionnelle dans les écoles
+professionnelles ou de métiers.
+2
+
+Les formations menant à la maturité professionnelle dispensées en Ecole de culture générale et de commerce sont
+précisées par le règlement des gymnases.
+Art. 111
 Organisation
 1
-La conférence est présidée par le directeur ou son remplaçant. Un secrétaire tient le procès-verbal de chaque séance.
+Les cours préparant à la maturité professionnelle selon le modèle "intégré" à la formation menant au certificat fédéral de
+capacité sont organisés en complément ou en remplacement de cours professionnels obligatoires. Ils sont répartis sur six
+semestres au moins.
 2
 
-La conférence tient au moins deux séances par année. De plus, le directeur la réunit chaque fois qu'il le juge nécessaire; il
-est aussi tenu de la convoquer dans la quinzaine, sur demande d'au moins un cinquième du corps enseignant.
+Les cours préparant à la maturité professionnelle selon le modèle "post-CFC" à plein temps sont organisés après la fin de
+l'apprentissage. Ils s'étendent sur deux semestres au minimum.
 3
 
-Des conférences partielles pour le règlement de questions spécifiques peuvent être convoquées par les doyens et les
-maîtres principaux.
-Art. 12
-Attributions
-1
-La conférence
-– étudie et discute les problèmes pédagogiques et les programmes;
-– étudie le choix du matériel d'enseignement;
-– donne son avis pour l'élaboration du budget de l'établissement;
-– étudie et discute des questions qui intéressent la marche de l'établissement;
-– participe à l'élaboration du règlement interne de l'établissement;
-– discute les cas d'élèves dont le travail ou la conduite laissent à désirer et formule des propositions à l'intention
-des parties intéressées;
-– élit son représentant au conseil pour une période de deux ans, en veillant à assurer une alternance entre les
-divers types d'enseignement.
-2
+Les cours préparant à la maturité professionnelle selon le modèle "post-CFC" à temps partiel peuvent être organisés sur
+une durée plus longue.
 
-D'autres attributions peuvent lui être données par le directeur ou le règlement interne.
-
-Chapitre II
-
-Personnel enseignant (Ch. II, art. 11 de la loi A)
-
-Art. 13
-Catégories de fonctions 4
-1
-Les membres du corps enseignant de la formation professionnelle peuvent être engagés en qualité de maître
-d'enseignement professionnel titulaire, de maître d'enseignement professionnel auxiliaire, de maître d'enseignement
-professionnel en formation, de chargé de cours ou de remplaçant.
-Art. 13a
-Maître d'enseignement professionnel titulaire 4
-1
-Le maître d'enseignement professionnel titulaire dispose des titres professionnels et pédagogiques ainsi que de
-l'expérience professionnelle requise par la législation fédérale sur la formation professionnelle A.
-
-Formation professionnelle
+Formation professionnelle en générale
 
 413.01.1
 
+a) Admission modèle "intégré"
+Art. 112
+1
+Sont admissibles en écoles de maturité professionnelle du modèle "intégré" les candidats qui remplissent, à la fin de la
+scolarité obligatoire, les conditions requises pour l’admission à l’école de maturité ou de culture générale et de commerce,
+en application du règlement des gymnases.
 2
 
-Il est engagé par contrat de durée indéterminée, sous réserve des articles 80 de la loi scolaire Bet 19 de la loi sur le
-personnel de l'Etat de Vaud C.
+Sont également admissibles :
+a.
+
+les candidats qui ont réussi l’examen d’admission en école de maturité ou en école de culture générale et de
+commerce ;
+b. les candidats qui remplissent les conditions d’admission et dont la candidature a été retenue à l’issue de la
+procédure d’admission dans leur canton de domicile.
+3
+Le département peut exceptionnellement admettre des candidats ne remplissant pas les conditions d’admission si des
+circonstances particulières le justifient.
+b) Admission en modèle "post-CFC"
+Art. 113
+1
+Sont admissibles dans les classes de maturité professionnelle du modèle post-CFC, les titulaires d'un CFC qui :
+a. répondent aux exigences de l'article précédent ou
+b. ont satisfait aux exigences d’un examen spécifique organisé par le département.
+2
+Le département peut exceptionnellement admettre des candidats ne remplissant pas les conditions si des circonstances
+particulières le justifient.
+Art. 114
+Branches mixtes
+1
+Si une branche figure à la fois aux programmes de maturité professionnelle et de CFC (modèle intégré), les moyennes
+semestrielles et les notes d'examen sont reprises dans les deux bulletins de notes.
+Art. 115
+Evaluation du travail interdisciplinaire centré sur un projet
+1
+Chacun des enseignants des disciplines concernées attribue une note au travail interdisciplinaire centré sur un projet
+(ci-après : TIP). Cette note est prise en compte dans la note d’école de la discipline considérée.
+Art. 116
+Organisation de l’examen final
+1
+L'examen final a lieu au terme de la formation, lors d’une session unique. Il est coordonné par branche au plan cantonal.
+Les dates de l'examen sont arrêtées par le département.
+2
+
+L'examen final est organisé par les écoles concernées dans le cadre fixé par le département.
+
+Art. 117
+Jury
+1
+Pour les examens oraux, les candidats sont évalués par un examinateur interne à l’école et un expert extérieur. Les
+examinateurs sont les enseignants des écoles concernées. Les directions d’école désignent des experts extérieurs,
+notamment parmi les enseignants des hautes écoles spécialisées.
+2
+
+Les employés de l’Etat qui œuvrent en tant qu’experts durant leur temps de travail ne perçoivent aucune indemnité pour
+cette tâche.
 3
 
-Il occupe un poste complet ou partiel.
-
-Art. 13b
-Maître d'enseignement professionnel auxiliaire 4
+Les enseignants des écoles publiques qui œuvrent en qualité d’experts bénéficient d’une décharge ou d’une rétribution,
+déterminée par le département, en fonction de l’importance de la tâche.
+Art. 118
+Appréciation des cas limites en cas d’échec à l’examen final
 1
-Le maître d'enseignement professionnel auxiliaire dispose des titres professionnels ainsi que de l'expérience
-professionnelle requis par la législation fédérale sur la formation professionnelle A; il n'est pas encore au bénéfice d'une
-formation pédagogique.
+La Conférence du corps enseignant apprécie les cas limites et les circonstances particulières dans le cadre fixé par le
+département.
+Art. 119
+Examens avancés
+1
+Le nombre de branches faisant l'objet d'un examen avancé au sens de l'article 25 de l'ordonnance du 24 juin 2009 sur la
+maturité professionnelle fédérale (ci-après : OMPr) Aest limité à deux.
 2
 
-Le maître d'enseignement professionnel auxiliaire est engagé par contrat de durée déterminée d'une année, renouvelable
-une fois au maximum. Le renouvellement est subordonné à la condition que le maître s'engage à entreprendre une
-formation pédagogique aux conditions fixées par l'autorité d'engagement.
-3 A
-4
-
-Le maître d'enseignement professionnel auxiliaire occupe un poste complet ou partiel.
-
-5
-
-Les conditions de rémunération sont celles des maîtres d'enseignement professionnel titulaires, diminuées de 10%.
-
-Art. 13c
-Maître d'enseignement professionnel en formation 4
-1
-Le maître d'enseignement professionnel en formation suit un processus de formation pédagogique conjointement à son
-enseignement, aux conditions fixées par l'autorité d'engagement, en vue de l'obtention d'un titre exigé par la législation
-fédérale sur la formation professionnelle A.
-2
-
-Il est engagé par contrat de durée déterminée, renouvelable pendant la durée de sa formation pédagogique.
+Les examens avancés ont lieu à la fin d'un semestre et sont coordonnés par le département comme l’examen final.
 
 3
 
-Il occupe un poste complet ou partiel.
+Les notes des examens avancés sont communiquées aux candidats à l'issue de la session d’examens considérée.
 
 4
 
-Les conditions de rémunération sont celles des maîtres d'enseignement professionnel titulaires, diminuées de 10%.
+La répétition d'un ou deux examens avancés insuffisants ne peut avoir lieu qu'à la session suivant le terme de la procédure
+complète de l'examen final.
+Art. 120
+Octroi du certificat de maturité
+1
+Le candidat qui a réussi l’examen final obtient le certificat de maturité professionnelle pour autant qu’il ait également
+réussi l’examen de fin d’apprentissage.
 
-Art. 13d
-Chargé de cours 4
+413.01.1
+SECTION II
+
+R. d'applic. LVLFPr
+
+ENCADREMENT INDIVIDUEL SPÉCIALISÉ
+
+Art. 121
+Principe (art. 77-78 LVLFPr)
+1
+Le département assure une offre en matière d’encadrement individuel spécialisé. Il en contrôle la qualité.
+2
+
+Le département :
+
+a. décide des mesures d’encadrement ;
+b. définit la forme et la durée des mesures d’encadrement ;
+c. évalue l'effet des mesures d’encadrement.
+3
+Les décisions du département prises en application des lettres a et b de l’alinéa précédent se fondent sur un préavis du
+prestataire à la formation pratique ou du directeur d’établissement.
+
+SECTION III
+
+FORMATIONS PROFESSIONNELLES ACCÉLÉRÉES
+
+Art. 122
+But
+1
+La formation professionnelle accélérée (ci-après : FPA) permet d’obtenir un CFC en deux ans. Elle est destinée aux
+candidats détenteurs d’une maturité gymnasiale ou d’un certificat d’une école de culture générale et de commerce.
+2
+
+Le département arrête la liste des professions faisant l’objet d’une FPA.
+
+3
+
+Le département statue sur les cas particuliers, après avoir recueilli le préavis du directeur de l’école.
+
+Chapitre VII
+
+Mesures de préparation à la formation professionnelle initiale
+
+SECTION I
+Sous-section I
+
+PRÉAPPRENTISSAGE
+Généralités
+
+Art. 123
+Bénéficiaires et types de mesures
+1
+Les mesures de préapprentissage sont destinées aux personnes libérées de la scolarité obligatoire.
+2
+
+Elles se déroulent sous forme de préapprentissage dual et de préapprentissage en école de métiers.
+
+Art. 124
+Analogie
+1
+Sous réserve des dispositions du présent chapitre, les articles du présent règlement relatifs à la formation professionnelle
+initiale sont applicables par analogie.
+Art. 125
+Contrat
+1
+L’entreprise ou l’école de métiers soumet le contrat de préapprentissage, et ses éventuelles annexes, signé par les parties
+au département pour approbation avant le début de la formation.
+Art. 126
+Admission en cours d’année
+1
+L’admission peut intervenir en cours d’année scolaire.
+Art. 127
+Pédagogie différenciée, moyens d’enseignement, plan d’étude et grille horaire
+1
+Les besoins du préapprenti sont pris en compte par une pédagogie différenciée et un suivi individualisé.
+2
+
+Le programme et les moyens d’enseignement sont adaptés à ses besoins et aux objectifs à atteindre. Ils sont validés par le
+département.
+3
+
+L’enseignement théorique fait l’objet d’un plan d’étude et d’une grille horaire adoptés par le département.
+
+Art. 128
+Dossier de postulation
+1
+En cours de formation, le préapprenti constitue un dossier de postulation et effectue les démarches utiles pour trouver une
+place d’apprentissage.
+Art. 129
+Evaluation
+1
+Au terme de la mesure de préapprentissage, les entreprises formatrices et les prestataires à la formation théorique délivrent
+un certificat attestant des compétences acquises.
+
+Sous-section II
+
+Spécificités du préapprentissage dual
+
+Art. 130
+But
+1
+Le préapprentissage dual prépare le préapprenti à entreprendre un apprentissage dans le métier correspondant.
+
+Formation professionnelle en générale
+
+413.01.1
+
+Art. 131
+Organisation de la formation
+1
+Le préapprentissage dual comprend en règle générale quatre jours par semaine de formation pratique en entreprise et un
+jour de cours théoriques.
+Art. 132
+Entreprise formatrice
+1
+L’entreprise formatrice doit être au bénéfice de l’autorisation de former prévue à l’article 15 de la loi A.
+
+Sous-section III
+
+Spécificités du préapprentissage en école de métiers
+
+Art. 133
+But
+1
+Le préapprentissage en école de métiers prépare le préapprenti à entreprendre une formation dans le champ professionnel
+correspondant.
+Art. 134
+Organisation de la formation
+1
+Le préapprentissage en école de métiers est en principe organisé à raison d’une moyenne hebdomadaire d’un à deux jours
+de cours théoriques et de trois à quatre jours de formation pratique en école ou sous forme de stage en entreprise.
+
+SECTION II
+
+ECOLE DE LA TRANSITION
+
+Art. 135
+But
+1
+L’école de la transition prépare à l’entrée en apprentissage tout en offrant des mesures d’orientation professionnelle, de
+développement personnel et d’appuis spécialisés.
+2
+
+Le département peut confier à l’école de la transition d’autres missions, notamment l’accueil des jeunes migrants.
+
+Art. 136
+Organisation de la formation
+1
+Les offres de formation en école de la transition sont organisées en fonction des besoins des élèves, notamment en ce qui
+concerne la part respective des cours théoriques et de la formation pratique sous forme de stages d’initiation.
+2
+
+Les programmes et plans d’étude sont validés par le département.
+
+SECTION III
+
+LE CONSEIL DE COORDINATION
+
+Art. 137
+
+Conseil de coordination
+a) Objectif
+1
+Le Conseil de coordination assiste le département en ce qui concerne les filières et formations particulières, notamment
+celles réservées aux personnes en difficulté, les mesures de préapprentissage, les formations en école de la transition, les
+formations initiales en deux ans et l’encadrement individuel spécialisé.
+b) Composition
+Art. 138
+1
+Le Conseil de coordination se compose de représentants des départements et services concernés, des organisations du
+monde du travail, des milieux associatifs et des milieux de l’enseignement.
+c) Organisation
+Art. 139
+1
+Le Conseil de coordination est présidé par un représentant du département. Il se réunit au moins une fois par an.
+2
+
+Pour le reste, le Conseil de coordination s’organise librement.
+
+TITRE III
+
+SURVEILLANCE
+
+Art. 140
+
+Commissaires professionnels (art. 90 LVLFPr)
+a) Profil
+1
+Les commissaires professionnels doivent répondre à des critères de qualification et de formation fixés par le département
+en collaboration avec les organisations du monde du travail.
+b) Demande d’autorisation de former
+Art. 141
+1
+Lorsqu’une entreprise sollicite l’autorisation de former des apprentis, le commissaire professionnel effectue une visite de
+l’entreprise et transmet un préavis motivé au département ou, si le préavis est négatif, à la commission de formation
+professionnelle.
+2
+
+Une visite supplémentaire de l’entreprise par le commissaire professionnel a lieu dans l’année qui suit la délivrance de
+l’autorisation de former.
+
+413.01.1
+
+R. d'applic. LVLFPr
+
+c) Instruments de détection
+Art. 142
+1
+Le département met en place des instruments, notamment un questionnaire aux apprentis, permettant de détecter les
+situations nécessitant l’intervention du commissaire professionnel ou du conseiller aux apprentis.
+d) Visites aux apprentis
+Art. 143
+1
+Au début de la première année de formation, le commissaire professionnel, en collaboration avec le conseiller aux
+apprentis, organise une séance d’information destinée aux apprentis actifs dans la profession ou le domaine professionnel
+dont il est responsable.
+2
+
+En tenant compte des instruments de détection, le commissaire professionnel effectue des visites aux apprentis sur leur
+lieu de travail afin de vérifier que les conditions de formation sont adéquates.
+3
+
+L’entreprise formatrice est, en principe, informée au moins une semaine à l’avance de la visite du commissaire
+professionnel. Elle met à disposition de ce dernier tous les documents utiles et s’organise pour qu’il puisse s’entretenir
+notamment avec les apprentis et les formateurs concernés.
+4
+
+S’il l’estime nécessaire, le commissaire professionnel peut effectuer des visites inopinées.
+
+e) Rapport
+Art. 144
+1
+Le commissaire professionnel consigne les résultats de ses visites dans un rapport qu’il transmet au département aux
+échéances fixées par ce dernier.
+Art. 145
+Cours interentreprises
+1
+Le commissaire professionnel contrôle la qualité des cours interentreprises dans le canton sur la base de visites et des
+documents qu’il peut requérir.
+2
+
+Il remet annuellement au département un rapport sur la qualité des cours interentreprises.
+
+Art. 146
+Commission de formation professionnelle (art. 91-92 LVLFPr)
+1
+Dans la mesure du possible, le département assure une représentation équitable des associations professionnelles et des
+associations syndicales.
+2
+
+Les membres des commissions doivent être professionnellement actifs dans le domaine professionnel concerné.
+
+3
+
+La Conférence des directeurs émet un préavis sur la proposition de nomination de l’enseignant des branches
+professionnelles.
+4
+
+Les Commissions de formation professionnelle ne peuvent être présidées par un commissaire professionnel.
+
+TITRE IV
+
+FORMATIONS PROFESSIONNELLES SUPÉRIEURES
+
+Art. 147
+Champ d’application (art. 95ss LVLFPr)
+1
+Les dispositions du présent titre s’appliquent :
+–
+–
+
+aux écoles supérieures publiques ;
+aux écoles supérieures privées subventionnées, sous réserve de celles relatives à la gestion de l’école, aux
+organes et aux enseignants.
+
+Art. 148
+Critères
+1
+La procédure d’admission dans une école supérieure peut comporter l’une ou plusieurs des épreuves suivantes :
+a. un dossier personnel de candidature précisant la motivation ;
+b. un entretien personnalisé ;
+c. un test d’aptitude intellectuelle ;
+d. un test d’aptitude physique.
+2
+L’école peut demander la production d’un certificat médical en relation avec les exigences de la filière de formation
+envisagée.
+3
+
+L’école peut demander la production d’un extrait du casier judiciaire.
+
+Art. 149
+Autorisation de fréquenter une école supérieure dans un autre canton
+1
+L’article 19 s’applique, par analogie, aux demandes d’autorisation de fréquenter une école supérieure dans un autre
+canton.
+Art. 150
+Absences
+1
+La présence des élèves aux cours prévus par le plan de formation et lors des stages est obligatoire.
+2
+
+Les absences cumulées de l’élève lors des périodes de présence obligatoire ne peuvent dépasser le dixième de la durée
+totale de ces périodes.
+
+Formation professionnelle en générale
+3
+
+413.01.1
+
+La direction de l’école peut exiger la compensation des absences.
+
+Art. 151
+
+Procédures de qualification
+a) Accès
+1
+Pour se présenter aux procédures de qualification, le candidat doit avoir suivi toute la formation dispensée dans la filière
+et avoir effectué toutes les évaluations prévues par le plan de formation, sous réserve des dispenses accordées.
+b) Diplômes complémentaires
+Art. 152
+1
+Le règlement de la filière de formation peut prévoir que la délivrance du diplôme de l’école supérieure dépend de
+l’obtention préalable par le candidat d’un diplôme délivré par un tiers.
+c) Compétence
+Art. 153
+1
+Le règlement de la filière de formation détermine quelle est l’autorité compétente pour statuer sur le résultat de la
+procédure de qualification.
+d) Experts
+Art. 154
+1
+Le directeur de l’école supérieure est compétent pour désigner les experts, notamment ceux proposés par les organisations
+du monde du travail au sens de l’article 9, alinéa 4 de l'ordonnance du DFE du 11 mars 2005 concernant les conditions
+minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures A.
+Art. 155
+Diplôme des écoles supérieures
+1
+Les diplômes délivrés par les écoles supérieures publiques ainsi que ceux délivrés par les écoles supérieures privées pour
+une filière qui fait l’objet d’une subvention sont signés par le chef du département et le directeur de l’école.
+
+TITRE V
+
+FORMATEURS
+
+Art. 156
+Catégories d’enseignants (art. 108 al. 2 LVLFPr)
+1
+Les membres du corps enseignant peuvent être engagés dans les emplois-types suivants en qualité de maître
+d'enseignement post-obligatoire, de maître d'enseignement professionnel et de maître de transition. Ils peuvent également
+être engagés en qualité de chargé de cours ou de remplaçant.
+Art. 157
+Titres
+1
+Les titres nécessaires pour enseigner dans le domaine de la formation postobligatoire ou professionnelle sont définis par le
+Conseil d'Etat.
+2
+
+Le maître d'enseignement postobligatoire ou professionnel est engagé par contrat de durée indéterminée, sous réserve des
+articles 80 de la loi scolaire du 12 juin 1984 (ci-après : LS) Aet 19 de la loi du 12 novembre 2001 sur le personnel de l'Etat
+de Vaud (ci-après : LPers) B.
+Art. 158
+Chargé de cours
 1
 Le chargé de cours dispose des titres professionnels ainsi que de l'expérience professionnelle requis par la législation
-fédérale sur la formation professionnelle A. Il enseigne à titre accessoire des branches en lien direct avec la pratique de
-l'activité professionnelle qu'il exerce à titre principal. Il ne peut enseigner une autre branche. Le chargé de cours ne peut
-enseigner plus de huit périodes hebdomadaires. Son enseignement figure à la grille horaire.
+fédérale sur la formation professionnelle. Il enseigne à titre accessoire des branches en lien direct avec la pratique de
+l'activité professionnelle qu'il exerce à titre principal, à condition qu'elles ne puissent pas être dispensées par des
+enseignants réguliers. Il ne peut enseigner une autre branche. Le chargé de cours ne peut enseigner plus de huit périodes
+hebdomadaires.
 2
 
-Le chargé de cours doit suivre une formation à la pédagogie professionnelle au plus tard dès la troisième année
-d'engagement.
+Son enseignement figure à la grille horaire.
+
 3
 
-Il est engagé par contrat de durée déterminée, renouvelable conformément aux dispositions de la loi sur le personnel de
-l'Etat de Vaud Bet de son règlement d'application C.
-4
+Les conditions de rémunération sont fixées par le Conseil d'Etat.
 
-Le département fixe les tarifs de rémunération des chargés de cours.
-
-Art. 13e
-Qualification des enseignants de maturité professionnelle 4
+Art. 159
+Qualification des enseignants de maturité professionnelle
 1
-L'enseignant qui prépare à la maturité professionnelle dispose d'une formation supérieure complète dans les branches
-enseignées ainsi que d'une formation pédagogique et didactique dans la branche et le degré considérés.
+L'enseignant qui prépare à la maturité professionnelle dispose d'un titre pédagogique HEP pour le secondaire II dans la
+branche enseignée.
 2
 
-Il doit être initié à la pédagogie de l'enseignement professionnel selon les exigences de la législation fédérale sur la
-formation professionnelle A.
-Art. 13f
-Remplaçant 4
+Le département peut, dans des cas particuliers, accorder une dérogation.
+
+Art. 160
+Remplaçant
 1
-Le remplaçant est engagé pour assurer temporairement un enseignement en cas d'urgence; il est en principe au bénéfice
+Le remplaçant est engagé pour assurer temporairement un enseignement en cas d'urgence ; il est en principe au bénéfice
 d'une formation dans le domaine enseigné.
 2
 
@@ -297,56 +1751,50 @@ Il est engagé par contrat de durée déterminée inférieure à six mois.
 
 Le département fixe les tarifs de rémunération des remplaçants.
 
-Art. 13g
-Cas de nécessité ou de pénurie 4
-1
-En cas de nécessité ou de pénurie et pour assurer l'enseignement, une personne ne disposant pas des titres professionnels
-ou de l'expérience requis peut être engagée par contrat de durée déterminée d'une année au maximum. Le contrat peut être
-renouvelé conformément aux dispositions de la loi sur le personnel de l'Etat de Vaud Aet de son règlement d'application B.
-Les conditions de rémunération sont celles des maîtres d'enseignement professionnel titulaires, diminuées de 10%.
-Art. 14
-Engagement des enseignants titulaires
-1
-Le conseil analyse les offres de services transmises par le département et convoque les candidats retenus.
-2
-
-Il transmet ensuite son préavis au département.
-
 413.01.1
 
 R. d'applic. LVLFPr
 
-Art. 15
-Engagement des enseignants 4
+Art. 161
+Cas de pénurie
 1
-Lorsqu'un poste est vacant dans un établissement, le directeur peut demander au service en charge de la formation
-professionnelle (ci-après : le service) la mise au concours.
+En cas de pénurie et pour assurer l'enseignement, une personne ne disposant pas des titres professionnels ou de
+l'expérience requis peut être engagée par contrat de durée déterminée d'une année au maximum. Le contrat peut être
+renouvelé conformément aux dispositions de la LPers Aet de son règlement d'application B.
 2
 
-Avant de mettre un poste au concours, le service vérifie que l'article 11b de la loi Aa été appliqué.
+Les conditions de rémunération sont fixées par le Conseil d’Etat.
+
+Art. 162
+Engagement des enseignants
+1
+Lorsqu'un poste est vacant dans un établissement, le directeur demande au département la mise au concours.
+2
+
+Avant de mettre un poste au concours, le département vérifie que l'article 83 LS Aa été appliqué.
 
 3
 
-Le service annonce le concours dans la «Feuille des avis officiels du Canton de Vaud», en précisant la nature du poste, les
-titres exigés, le niveau salarial, les conditions requises (au sens des articles 46 OFPr Bet 21 OMP C) et le délai de
+Le département annonce le concours dans la "Feuille des avis officiels du Canton de Vaud", en précisant la nature du
+poste, les titres exigés, le niveau salarial, les conditions requises (au sens des articles 46 OFPr Bet 21 OMPr C) et le délai de
 postulation.
 4
 
-Le service reçoit les dossiers de candidature, les étudie du point de vue de la recevabilité et les transmet au directeur.
+Le département reçoit les dossiers de candidature, les étudie du point de vue de la recevabilité et les transmet au directeur.
 
 5
 
-Le directeur examine les candidatures et propose ou non au service l'engagement d'un candidat après consultation du
-conseil de direction et du conseil d'établissement, selon l'article 8 de la loi.
-Art. 16
-Conditions de détachements et transferts 4
+Le directeur examine les candidatures et propose ou non au département l'engagement d'un candidat après consultation du
+Conseil de direction.
+Art. 163
+Conditions de détachements et transferts
 1
 Un enseignant peut demander son détachement partiel ou son transfert dans un autre établissement ou service,
-conformément aux dispositions de la loi sur le personnel de l'Etat de Vaud A.
+conformément aux dispositions de la LPers A.
 2
 
-En cas de détachement partiel au sens de l'article 11b de la loi B, les directeurs concernés se concertent pour la répartition
-et l'horaire d'enseignement afin de limiter les déplacements nécessaires.
+En cas de détachement partiel au sens de l'article 83 LS B, les directeurs concernés se concertent pour la répartition et
+l'horaire d'enseignement afin de limiter les déplacements nécessaires.
 3
 
 L'accord de l'enseignant est réservé si les horaires prévus lui imposent un déplacement dans la même demi-journée.
@@ -355,8 +1803,8 @@ L'enseignant bénéficie des indemnités prévues par le département pour maît
 
 Le temps de déplacement n'est pas compté comme temps de travail.
 
-Art. 17
-Perfectionnement et formation continue 4
+Art. 164
+Perfectionnement et formation continue
 1
 L'enseignant a droit, sur son temps d'enseignement, à deux jours de perfectionnement ou de formation continue reconnue
 par année.
@@ -366,18 +1814,18 @@ L'enseignant exerçant une activité particulière, notamment celle de médiateu
 d'enseignement, un jour supplémentaire de formation continue dans ce domaine d'activité.
 3
 
-Pour les personnes à temps partiel, le droit est calculé au prorata du taux d'activité.
+Le maître travaillant à temps partiel bénéficie pleinement de cette mesure, quel que soit son taux d’activité.
 
 4
 
 Les cours de formation continue supplémentaires sont suivis hors du temps d'enseignement, sauf congé particulier accordé
 par le directeur.
-Art. 17a
-Formation continue obligatoire 4
+Art. 165
+Formation continue et obligatoire
 1
-L'autorité d'engagement peut astreindre l'enseignant de branches professionnelles, selon les besoins identifiés dans le
-cadre de ses connaissances professionnelles, à suivre des stages en entreprise. Les autres enseignants peuvent être astreints
-à compléter ou à mettre à jour leurs connaissances dans une institution adéquate.
+L'autorité d'engagement peut astreindre le maître d’enseignement professionnel, selon les besoins identifiés dans le cadre
+de ses connaissances professionnelles, à suivre des stages en entreprise. Les autres enseignants peuvent être astreints à
+compléter ou à mettre à jour leurs connaissances dans une institution adéquate.
 2
 
 L'enseignant peut être astreint, selon les besoins identifiés, à suivre des cours de formation pour élargir son domaine de
@@ -386,8 +1834,8 @@ compétence en vue d'une nouvelle mission à remplir.
 
 L'autorité d'engagement peut imposer une formation qu'elle juge nécessaire au maintien du niveau des prestations de
 l'enseignant.
-Art. 17b
-Formation continue collective 4
+Art. 166
+Formation continue collective
 1
 Chaque établissement peut organiser une journée ou deux demi-jours de formation continue collective avec mise en congé
 des élèves.
@@ -395,8 +1843,8 @@ des élèves.
 
 Certaines actions de formation continue de grande envergure peuvent être organisées par le département, en partie sur le
 temps d'enseignement.
-Art. 18
-Horaire des enseignants 4
+Art. 167
+Horaire des enseignants
 1
 Le nombre de périodes hebdomadaires d'enseignement est de 25 pour les leçons de théorie, de 37½ en atelier ou en
 laboratoire.
@@ -412,42 +1860,31 @@ En règle générale, l'enseignant ne peut donner plus de sept périodes de thé
 
 Dans le cadre de son horaire hebdomadaire, il peut être appelé à donner des cours dans le domaine de la formation
 continue lorsque ceux-ci sont organisés par un établissement.
-5
 
-…
+Formation professionnelle en générale
 
-Art. 18a
-Disponibilité avant la rentrée 4
+413.01.1
+
+Art. 168
+Disponibilité avant la rentrée
 1
 Avant le début de l'année scolaire, le directeur peut convoquer les maîtres pour les besoins de l'enseignement
 (organisation et pédagogie) jusqu'à un maximum de deux jours ouvrables précédant la rentrée d'août.
 2
 
-Le calendrier de ces deux jours est fixé trois mois à l'avance.
-
-Formation professionnelle
-
-413.01.1
+Le calendrier des deux jours est fixé trois mois à l'avance.
 
 3
 
-En plus de ces deux jours, si la conférence des maîtres le décide, des activités collectives supplémentaires peuvent être
-fixées pendant un jour ouvrable précédant la rentrée d'août.
-Art. 18b
-Disponibilité au début des vacances d'été 4
+En plus de ces deux jours, si la Conférence du corps enseignant le décide, des activités collectives supplémentaires
+peuvent être fixées pendant un jour ouvrable précédant la rentrée d'août.
+Art. 169
+Disponibilité au début des vacances d'été (art. 110 LVLFPr)
 1
 Les maîtres peuvent être convoqués par la direction de l'établissement jusqu'à concurrence de cinq jours au début des
 vacances d'été pour répondre aux obligations et demandes en relation avec le bouclement des dossiers des examens et des
 promotions.
-Art. 19
-Durée de la période d'enseignement
-1
-La durée de la période d'enseignement est de 45 minutes.
-2
-
-En atelier ou en laboratoire, la période peut être étendue à 55 minutes pour tenir compte des exigences de l'enseignement.
-
-Art. 20
+Art. 170
 Décharges
 1
 L'enseignant à qui sont confiées des tâches particulières faisant l'objet d'un cahier des charges peut être mis au bénéfice
@@ -456,45 +1893,37 @@ d'une décharge, selon les directives du département.
 
 Le directeur établit un rapport annuel sur les décharges accordées.
 
-Art. 20a
-Formation continue, décharges et congés sabbatiques 2
+Art. 171
+Formation continue, décharges et congés sabbatiques
 1
-Les articles 76a, 87et 87a de la loi scolaire du 12 juin 1984 Aet les dispositions réglementaires y relatives s'appliquent aux
-membres du corps enseignant des écoles professionnelles du degré secondaire II.
+Les articles 76a, 87 et 87a LS Aet les dispositions réglementaires y relatives s'appliquent aux membres du corps enseignant
+des écoles professionnelles du degré secondaire II.
 2
 
 Les dispositions relatives à l'octroi des décharges en fin de carrière sont régies par les articles 137a, 137b, 137c et 137d du
-règlement d'application de la loi scolaire B.
+règlement d'application de la LS B.
 3
 
-Les modalités concernant l'octroi des congés sabbatiques prévus par l'article 87a de la loi scolaire sont réglées par un
-règlement spécifique commun aux ordres d'enseignement bénéficiant de cette mesure.
-Art. 21
-Périodes d'enseignement supplémentaires
+Les modalités concernant l'octroi des congés sabbatiques prévus par l'article 87a LS sont réglées par un règlement
+spécifique commun aux ordres d'enseignement bénéficiant de cette mesure.
+Art. 172
+Périodes d’enseignement supplémentaires
 1
 En cas de besoin, l'enseignant peut être astreint à effectuer des périodes supplémentaires.
 2
 
-Le nombre maximum de périodes supplémentaires rémunérées est de huitante par année.
+Les règles de la LPers As’appliquent.
 
-3
-
-Le département, sur proposition du directeur et avec l'accord de l'enseignant, peut autoriser un dépassement.
-
-Art. 22
+Art. 173
 Travaux spéciaux
 1
 Le directeur confie des travaux spéciaux aux enseignants dont l'horaire hebdomadaire est diminué occasionnellement.
-Art. 23
+Art. 174
 Leçons privées
 1
-L'enseignant n'est pas autorisé à donner des leçons privées rétribuées à ses propres élèves.
-Art. 24
-Programmes et manuels autorisés
-1
-L'enseignant respecte le programme et s'en tient aux manuels prescrits par le département.
-Art. 25
-Elaboration de manuels
+L'enseignant n'est pas autorisé à donner des leçons privées rétribuées.
+Art. 175
+Elaboration des manuels
 1
 L'enseignant qui élabore un manuel ou un support de cours ne peut prétendre à une rétribution ou à une décharge que si
 celle-ci est explicitement prévue dans un mandat du département.
@@ -502,1391 +1931,263 @@ celle-ci est explicitement prévue dans un mandat du département.
 
 Une directive du département fixe la procédure.
 
-Art. 26
+Art. 176
 Absences, congés, remplacements
 1
-Un enseignant ne peut manquer une leçon sans autorisation préalable du directeur.
+Sauf cas de force majeure , un enseignant ne peut manquer une leçon sans autorisation préalable du directeur.
 2
 
-En cas d'absence, l'enseignant est tenu de fournir un programme de travail à son remplaçant et de mettre à la disposition
-de ce dernier le matériel didactique ainsi que toutes les informations utiles. Celui-ci est tenu d'effectuer le travail de
-correction, de notation et d'administration en rapport avec sa tâche.
+En cas d’absence, l’enseignant est tenu de fournir un programme de travail à son remplaçant et de mettre à la disposition
+de ce dernier le matériel didactique ainsi que toutes les informations utiles. Le remplaçant est tenu d’effectuer le travail de
+correction, de notation et d’administration en rapport avec sa tâche.
 
-Chapitre III
+TITRE VI
 
-Organes de concertation (Ch. II, section 3 de la loi A)
+FORMATION CONTINUE
 
-Art. 27
-Commission consultative pour la formation et le perfectionnement professionnels (Loi art. 15)
+Art. 177
+Formation continue à des fins professionnelles – reconnaissance des diplômes (art. 112 LVLFPr)
 1
-La commission est présidée par le chef du département ou par le suppléant qu'il désigne.
+Sur préavis des associations professionnelles concernées, le Conseil d’Etat peut reconnaître un diplôme de formation
+continue à des fins professionnelles, pour autant que celle-ci fasse suite à une formation professionnelle initiale reconnue
+par la Confédération, qu’elle comporte au minimum 350 périodes d’enseignement réparties sur une année au moins, et que
+l’organisateur soit une association ou un organisme vaudois reconnu, à but non lucratif et remplissant des tâches de
+formation d’utilité publique.
 2
-
-Elle se réunit au moins deux fois par année ou sur demande du tiers au moins de ses membres.
-
 3
 
-Elle prend connaissance du rapport annuel et des statistiques établis par le département.
+Le département fixe la procédure de reconnaissance ainsi que l’énoncé du diplôme.
 
-4
-
-Elle est consultée lors de la modification de la réglementation d'application de la loi.
+Le diplôme délivré par l’organisateur accrédité comporte notamment la mention "diplôme de perfectionnement
+professionnel".
 
 413.01.1
 
 R. d'applic. LVLFPr
 
-5
-
-Elle se prononce sur toute question que le département soumet à son examen. Elle peut de son propre chef faire des
-propositions.
-Art. 28
-Conseil pour la formation continue (Loi art. 16)
-1
-Le conseil est présidé par le chef du Service de la formation professionnelle (ci-après: le service) ou par le suppléant qu'il
-désigne.
-2
-
-Le conseil se réunit au moins une fois par année.
-
-3
-
-Il prend connaissance du rapport annuel du bureau.
-
-4
-
-Il se prononce sur toute question que le département soumet à son examen. Il peut de son propre chef faire des
-propositions.
-Art. 29
-Bureau du conseil de la formation continue
-1
-Le bureau donne notamment son préavis sur les demandes de subventions parvenues au département qui sortent du champ
-d'application de la loi ou qui émanent d'associations ou d'organismes non reconnus.
-Art. 30
-Commissions de formation professionnelle (Loi art. 17)
-1
-Le département et les établissements collaborent avec les commissions de formation professionnelle en particulier dans
-les domaines suivants:
-– organisation des cours d'introduction, de formation pour maîtres d'apprentissage et de perfectionnement
-professionnel;
-– désignation des commissaires professionnels et des experts aux examens de fin d'apprentissage;
-– préavis sur les dossiers de candidature aux postes de maîtres titulaires d'enseignement professionnel;
-– propositions d'adaptation des programmes et des moyens d'enseignement.
-
-Chapitre IV
-
-Apprentissage (Ch. III, sections 1 et 2 de la loi A)
-
-SECTION I
-
-GÉNÉRALITÉS
-
-Art. 31
-Autorisation de former (Loi art. 19)
-1
-Le chef d'entreprise qui souhaite engager un apprenti doit prouver qu'il est en mesure de respecter le règlement
-d'apprentissage au moment de l'enquête effectuée par le commissaire professionnel.
-2
-
-Le formateur doit prouver qu'il a suivi un cours pour maîtres d'apprentissage ou qu'il remplit les conditions lui permettant
-d'en être dispensé.
-Art. 32
-Retrait du droit de former
-1
-Après avoir entendu la commission d'apprentissage, le département décide du retrait du droit de former en application de
-l'article 10, alinéa 4, de la loi fédérale sur la formation professionnelle (ci-après: LFPr) A.
-Art. 33
-Cours d'introduction (Loi art. 22)
-1
-Le département délègue dans chaque commission des cours d'introduction un représentant ainsi qu'un commissaire
-professionnel. Ceux-ci reçoivent un exemplaire de la convocation et du procès-verbal de séances, ainsi que de tous les
-autres documents (convocations aux cours, etc.).
-(Loi art. 29, al. 2)
-2
-
-Le commissaire professionnel visite les cours et fait rapport au département.
-
-Art. 34
-Vacances (Loi art. 24)
-1
-Les vacances doivent être prises pendant les périodes d'interruption de cours. Pour les besoins de la formation, le directeur
-de l'établissement peut accorder des dérogations.
-2
-
-Le maître d'apprentissage accorde à l'apprenti trois semaines consécutives de vacances, sauf si des raisons majeures s'y
-opposent.
-
-SECTION II
-
-CONTRATS D'APPRENTISSAGE
-
-Art. 35
-Demande de contrat
-1
-Le département établit une formule officielle de demande de contrat d'apprentissage qui est délivrée gratuitement par la
-commission d'apprentissage (ci-après: la commission).
-2
-
-Le maître d'apprentissage doit remettre à la commission la demande de contrat dûment remplie et signée.
-
-Formation professionnelle
-
-413.01.1
-
-Art. 36
-Contrat d'apprentissage
-1
-La commission vérifie la demande et établit un avis d'entrée en apprentissage; elle envoie une formule officielle de contrat
-en trois exemplaires au maître d'apprentissage qui doit les lui retourner remplis et signés au plus tard le 31 août.
-2
-
-Après vérification et approbation, la commission transmet le contrat au département pour enregistrement.
-
-Art. 37
-Modifications, prolongation du contrat
-1
-Le maître d'apprentissage doit communiquer à la commission les modifications du contrat ou sa prolongation dans les
-quatorze jours.
-Art. 38
-Résiliation du contrat
-1
-Lorsque l'une des parties souhaite résilier le contrat, la commission convoque les intéressés pour une tentative de
-conciliation.
-2
-
-Lorsque les deux parties conviennent d'un commun accord de mettre fin au contrat, la commission examine le dossier et
-convoque, le cas échéant, les intéressés. Elle s'assure que des mesures sont prises en vue de la poursuite d'une formation.
-3
-
-Sauf situation exceptionnelle, la commission n'approuve pas les résiliations de contrats et les changements de profession
-convenus d'entente entre les parties six mois avant la date des examens de fin d'apprentissage.
-
-SECTION III
-
-COMMISSIONS D'APPRENTISSAGE
-
-Art. 39
-Limite d'âge des membres des commissions d'apprentissage
-1
-Pour les secrétaires des commissions d'apprentissage et les commissaires professionnels, la limite d'âge est fixée à la fin
-de l'année où ils atteignent 65 ans révolus.
-Art. 40
-Commissaires professionnels (Loi art. 29)
-1
-Le département peut convoquer les commissaires professionnels à des cours ou des séminaires de formation. Les
-commissaires ne peuvent se soustraire à cette obligation.
-2
-
-Le département fixe les indemnités et les débours qui leur sont accordés.
-
-SECTION IV
-
-EXAMENS INTERMÉDIAIRES (LOI ART. 30)
-
-Art. 41
-But
-1
-L'examen intermédiaire doit permettre
-– de contrôler les capacités, les aptitudes et les connaissances des apprentis;
-– de s'assurer que la formation théorique et pratique des apprentis est conforme aux programmes d'apprentissage
-et aux exigences professionnelles.
-Art. 42
-Contrôle des connaissances théoriques et pratiques
-1
-Les établissements contrôlent les connaissances des branches de l'enseignement théorique figurant au programme.
-2
-
-Les associations professionnelles peuvent contrôler la formation pratique acquise chez le maître d'apprentissage.
-
-Art. 43
-Organisation
-1
-L'examen a lieu en principe à la fin de la première année d'apprentissage.
-2
-
-Les experts sont désignés par les établissements et les associations professionnelles.
-
-Art. 44
-Financement de l'examen intermédiaire pratique
-1
-Les associations professionnelles qui organisent l'examen intermédiaire pratique sont responsables de son financement.
-2
-
-Les experts sont rémunérés par le département selon le tarif mentionné à l'article 89.
-
-Art. 45
-Communication des résultats
-1
-Les associations professionnelles communiquent aux établissements les résultats des examens pratiques, avec leurs
-remarques et commentaires, au plus tard dix jours après l'examen.
-Art. 46
-Résultats insuffisants
-1
-Les établissements transmettent aux commissions d'apprentissage les résultats insuffisants des examens théoriques, avec
-le préavis de la direction et ceux des examens pratiques, avec les commentaires de l'association, afin que chaque situation
-individuelle puisse être réglée avant les vacances scolaires.
-2
-
-Les commissions d'apprentissage convoquent les parties, ainsi qu'un représentant de l'école afin de proposer les mesures
-les plus appropriées.
-
-413.01.1
-3
-
-R. d'applic. LVLFPr
-
-Celles-ci peuvent consister notamment en:
-– une admission conditionnelle dans l'année supérieure assortie d'un soutien pédagogique;
-– une prolongation de l'apprentissage assortie d'une répétition des cours de l'année et le cas échéant d'un soutien
-pédagogique;
-– une rupture du contrat d'apprentissage et la recherche d'une autre possibilité de formation en collaboration avec
-l'Office d'orientation scolaire et professionnelle.
-
-Chapitre V
-
-Organisation pédagogique et scolaire (Ch. III, section 3 de la loi A)
-
-SECTION I
-
-ORGANISATION PÉDAGOGIQUE
-
-Art. 47
-Conseillers pédagogiques
-1
-Pour certaines branches, le département désigne des conseillers pédagogiques.
-2
-
-Ils sont chargés de la coordination et de l'évaluation de l'enseignement dans les domaines relevant de leur compétence. Ils
-contribuent à assurer l'information et la formation continue des enseignants.
-3
-
-Ils enseignent à temps partiel.
-
-Art. 48
-Commissions d'étude et de branches
-1
-Sur proposition du département, le Conseil d'Etat désigne des commissions d'étude et des commissions de branches. Le
-département fixe leur mandat, sa durée et les modalités de couverture des frais.
-2
-
-Ces commissions peuvent s'adjoindre des experts, avec l'accord du département.
-
-3
-
-Elles remettent périodiquement un rapport au département.
-
-Art. 49
-Choix des manuels
-1
-Le département établit la liste des manuels autorisés, après avoir pris l'avis des directeurs.
-2
-
-Ceux-ci consultent préalablement les conférences des maîtres.
-
-Art. 50
-Formation et perfectionnement pédagogiques
-1
-Dans la mesure où l'Institut suisse de pédagogie pour la formation professionnelle n'offre pas de cours de formation,
-d'initiation et de perfectionnement pédagogiques adéquats, le département y supplée, en fonction des besoins des
-établissements.
-Art. 51
-Conférence des directeurs
-1
-Le département réunit les directeurs des établissements pour discuter des affaires relatives à l'enseignement.
-Art. 52
-Consultation du corps enseignant
-1
-Le département consulte les représentants du corps enseignant.
-Art. 53
-Médiateurs
-1
-Les médiateurs sont des enseignants spécialement formés. Ils sont déchargés d'une partie de leur enseignement pour
-recevoir et conseiller des élèves en difficulté de leur établissement.
-2
-
-Leur statut est réglé par un cahier des charges.
-
-Art. 54
-Programme «Jeunesse et santé» (Loi art. 38)
-1
-Les mesures de protection et de promotion de la santé de l'apprenti sont définies dans le cadre du programme «Jeunesse et
-santé», qui fait l'objet d'un accord interdépartemental.
-2
-
-Elles sont mises en oeuvre, avec l'accord du directeur, par les infirmières et médecins d'établissement, les médiateurs et
-les enseignants.
-3
-
-L'activité des médecins et des infirmières est placée sous la surveillance du médecin cantonal et de l'Office médico-social
-vaudois.
-
-SECTION II
-
-ORGANISATION SCOLAIRE
-
-Art. 55
-Année scolaire
-1
-L'année scolaire débute le 1er août et se termine le 31 juillet, sous réserve de dispositions particulières décidées par le
-département.
-Art. 56
-Vacances des établissements
-1
-Les vacances des établissements correspondent à celles des établissements cantonaux d'enseignement secondaire
-supérieur.
-
-Formation professionnelle
-
-413.01.1
-
-2
-
-Les directeurs peuvent accorder des dérogations, d'entente avec les associations professionnelles concernées et moyennant
-compensation des périodes d'enseignement.
-Art. 57
-Demi-journées de congé 2
-1
-Avec l'accord du conseil, le directeur peut accorder, au maximum, deux demi-journées de congé; il en informe d'avance le
-département.
-Art. 58
-Limite d'âge des élèves
-1
-Les établissements ne peuvent imposer une limite supérieure d'âge d'admission.
-Art. 59
-Préparation à une répétition de l'examen
-1
-Les jeunes gens désireux de se représenter aux examens de fin d'apprentissage après un échec sont autorisés à suivre
-gratuitement l'enseignement professionnel.
-Art. 60
-Cours d'appoint (Loi art. 35)
-1
-Tout élève qui le désire est admis à suivre un cours d'appoint, avec l'accord du directeur.
-2
-
-La commission d'apprentissage ou le directeur peut y astreindre un élève.
-
-3
-
-Les cours d'appoint sont en principe organisés pendant les heures de travail de l'entreprise.
-
-4
-
-Ils sont ouverts aux apprentis qui suivent les cours obligatoires dans un autre établissement.
-
-Art. 61
-Cours facultatifs (Loi art. 36)
-1
-Les cours facultatifs sont organisés, le cas échéant en collaboration avec les associations professionnelles intéressées.
-2
-
-Certains cours obligatoires de branches techniques peuvent constituer un enseignement facultatif pour les élèves de
-professions apparentées. Le directeur fixe les conditions.
-3
-
-A l'issue d'un cours facultatif, les participants reçoivent une attestation s'ils l'ont suivi régulièrement.
-
-Art. 62
-Matériel scolaire
-1
-Le matériel, les manuels et les supports de cours sont vendus aux élèves au prix de revient.
-Art. 63
-Baccalauréat technique (Loi art. 42)
-1
-Le département décide de l'ouverture de classes de baccalauréat technique A.
-2
-
-Les candidats sont préparés dans des classes distinctes de celles des apprentis fréquentant l'enseignement professionnel
-obligatoire.
-3
-
-Les dispositions fédérales régissant la fréquentation de l'école professionnelle supérieure sont applicables par analogie aux
-cours conduisant au baccalauréat technique.
-Art. 64
-Activités culturelles (Loi art. 37)
-1
-Les établissements facilitent l'accès des élèves aux spectacles et activités culturelles.
-Art. 65
-Certificats et diplômes
-1
-Le département règle la signature des certificats et des diplômes.
-Art. 66
-Courses d'étude, visites d'entreprises
-1
-Les courses d'étude et les visites d'entreprises ou de chantiers complètent le programme d'enseignement et la formation
-des élèves.
-2
-
-Elles sont soumises à l'autorisation du directeur et à celle du département si elles ont lieu à l'étranger.
-
-3
-
-Aucune course, visite ou voyage d'étude ne donne lieu à la rétribution de périodes supplémentaires d'enseignement. Le
-département règle la situation des chargés de cours.
-Art. 67
-Déplacements scolaires
-1
-Lors de déplacements scolaires organisés par l'établissement, l'usage de véhicules privés est interdit, sauf autorisation
-écrite donnée par le directeur.
-Art. 68
-Dégâts, vols
-1
-Les élèves sont responsables des dégâts qu'ils causent dans l'enceinte de l'établissement, intentionnellement ou par
-négligence, sans préjudice des sanctions qu'ils encourent.
-2
-
-Les établissements n'assument aucune responsabilité en cas de vols et de dégâts survenant aux véhicules dans l'enceinte de
-l'école ou au matériel personnel des élèves et des maîtres.
-
-413.01.1
-
-R. d'applic. LVLFPr
-
-Art. 69
-Publicité
-1
-Toute publicité, toute propagande et tout colportage sont interdits dans l'enceinte des établissements.
-2
-
-Le directeur peut accorder les dérogations conformes à l'intérêt des élèves et de leur formation.
-
-Art. 70
-Alcool et tabac
-1
-Il est interdit de fumer et de consommer de l'alcool dans les bâtiments des établissements.
-2
-
-Le directeur peut autoriser des dérogations pour des lieux particuliers.
-
-Art. 71
-Incendie
-1
-En collaboration avec les services locaux de lutte contre l'incendie, le directeur tient à jour un plan d'évacuation rapide des
-bâtiments et les instructions y relatives.
-2
-
-Ce plan et ces instructions sont affichés dans l'établissement. Les nouveaux élèves en sont informés.
-
-3
-
-Le corps enseignant, le personnel administratif, technique et d'entretien sont instruits périodiquement.
-
-4
-
-Le directeur peut procéder à un exercice d'alarme et d'évacuation rapide, le cas échéant en collaboration avec le corps des
-sapeurs-pompiers.
-
-Chapitre VI
-
-Elèves des établissements
-
-Art. 72
-Droits et devoirs des élèves
-1
-Le règlement interne de l'établissement définit les droits et devoirs des élèves.
-Art. 73
-Information des élèves
-1
-Le directeur prend les mesures propres à informer les élèves sur les questions qui les concernent directement dans le cadre
-de l'établissement.
-Art. 74
-Consultation des élèves
-1
-La consultation des élèves a lieu principalement par l'intermédiaire du ou des délégués de classe élu(s) au début de l'année
-scolaire.
-2
-
-Le directeur organise les relations avec les délégués de classe. Il prévoit au minimum une réunion par année.
-
-Art. 75
-Médiateur, infirmière scolaire
-1
-Les élèves peuvent consulter le médiateur ou l'infirmière scolaire pendant les heures de cours.
-Art. 76
-Fréquentation des cours
-1
-La fréquentation des cours est obligatoire; à titre exceptionnel, le directeur peut accorder un congé. La demande, visée par
-le maître d'apprentissage et le représentant légal, doit être présentée suffisamment tôt à la direction.
-2
-
-Dans les écoles de métiers ou d'arts appliqués, le temps manqué est remplacé selon des modalités définies par le
-règlement interne.
-3
-
-Les entreprises et les associations professionnelles qui organisent des cours de formation interne à l'intention des apprentis
-doivent veiller à ce qu'ils n'empiètent en aucun cas sur l'enseignement professionnel obligatoire.
-Art. 77
-Fermeture de l'établissement
-1
-Lorsque l'établissement est fermé ou que l'enseignement ne peut être assuré, les élèves sont à la disposition du maître
-d'apprentissage.
-Art. 78
-Absences
-1
-Les absences font l'objet d'une excuse visée par le représentant légal et le maître d'apprentissage.
-2
-
-Un certificat médical peut être exigé par le directeur.
-
-Art. 79
-Discipline
-1
-Les règles de discipline de l'établissement sont fixées par le règlement interne.
-Art. 80
-Bulletin de notes
-1
-A la fin de chaque semestre, les moyennes sont inscrites dans un bulletin, qui doit être signé par le directeur, le maître
-d'apprentissage et le représentant légal.
-2
-
-Chaque moyenne semestrielle doit être établie sur trois notes au moins.
-
-3
-
-Le bulletin semestriel des élèves qui obtiennent des résultats insuffisants est communiqué au commissaire professionnel.
-
-Formation professionnelle
-
-413.01.1
-
-Art. 81
-Résultats insuffisants
-1
-En cas de résultats insuffisants d'un élève, le directeur prend les mesures suivantes:
-– il donne à l'élève un avertissement écrit avec copie au maître d'apprentissage, au représentant légal et au
-commissaire professionnel;
-– le cas échéant, il astreint l'élève à suivre des cours d'appoint;
-– il convoque le maître d'apprentissage, le représentant légal et au besoin le commissaire professionnel;
-– si la gravité de l'échec le justifie, il transmet le cas à la commission d'apprentissage avec son préavis.
-2
-
-Dans la mesure du possible, l'élève intéressé est informé préalablement des démarches et assiste aux entretiens.
-
-Chapitre VII
-
-Examens de fin d'apprentissage (Ch. III, section 4 de la loi A)
-
-SECTION I
-
-ORGANISATION (LOI ART. 44)
-
-Art. 82
-Organisation des examens de fin d'apprentissage
-1
-Le département enregistre les inscriptions et convoque les candidats.
-Art. 83
-Admission aux examens selon l'article 41, alinéa 1, LFPr
-1
-Le service décide de l'admission à l'examen de fin d'apprentissage selon l'article 41, alinéa 1 LFPr A.
-Art. 84
-Indemnités aux apprentis
-1
-Dans des cas exceptionnels, le département peut allouer aux apprentis une indemnité pour frais de voyage et d'entretien.
-Art. 85
-Finance d'examens
-1
-Les candidats sans contrat d'apprentissage qui se représentent aux examens de fin d'apprentissage après un échec, ainsi
-que les candidats admis conformément à l'article 41, alinéa 1 LFPr Aou l'article 59, alinéa 3 de la loi B, sont astreints à payer
-une finance d'examen.
-Art. 86
-Communication des résultats
-1
-Le service communique aux candidats le résultat des examens. Il informe ceux qui ont échoué des possibilités de se
-présenter à un nouvel examen.
-Art. 87
-Publication
-1
-Le nom des candidats ayant subi avec succès l'examen de fin d'apprentissage, et celui du maître d'apprentissage, sont
-publiés après chaque session dans la «Feuille des avis officiels du Canton de Vaud».
-
-SECTION II
-
-EXPERTS (LOI ART. 46)
-
-Art. 88
-Limite d'âge des experts
-1
-La limite d'âge des experts est fixée à la fin de l'année où ils atteignent 65 ans révolus.
-Art. 89
-Indemnités aux experts
-1
-Les experts sont rémunérés selon un tarif arrêté par le département.
-
-Chapitre VIII
-
-Formation
-pratique - formation élémentaire - formation professionnelle initiale de 2
-ans 3
-
-SECTION I
-
-COMMISSION CONSULTATIVE DES FORMATIONS INDIVIDUALISÉES 3
-
-Art. 90
-Composition de la commission 3
-1
-Le Conseil d'Etat désigne une commission consultative des formations individualisées (ci-après : la commission).
-2
-
-Elle se compose de représentants du département, de l'Office cantonal d'orientation scolaire et professionnelle, de l'Office
-régional de réadaptation professionnelle, des associations professionnelles et des milieux de l'enseignement concernés.
-Art. 91
-Attributions de la commission 3
-1
-La commission donne son préavis sur toute demande d'admission en formation élémentaire et en formation pratique, ainsi
-que sur tout contrat de formation professionnelle initiale de 2 ans.
-2
-
-Elle examine tous les problèmes d'application de la formation pratique, de la formation élémentaire et de la formation
-professionnelle initiale de 2 ans dans le canton et formule des propositions auprès du département.
-
-413.01.1
-SECTION II
-
-R. d'applic. LVLFPr
-
-FORMATION PRATIQUE
-
-Art. 92
-Organisation de la formation pratique
-1
-Un arrêté du Conseil d'Etat règle l'organisation de la formation pratique.
-
-SECTION III
-
-FORMATION ÉLÉMENTAIRE
-
-Art. 93
-Durée de la formation élémentaire
-1
-La durée de la formation est en principe fixée à deux ans.
-Art. 94
-Demande d'admission, préavis
-1
-Après avoir examiné les aptitudes du candidat, l'Office d'orientation scolaire et professionnelle ou de réadaptation
-professionnelle transmet au département une demande d'admission accompagnée d'un rapport pédagogique.
-2
-
-Le département soumet le dossier à la commission, qui donne son préavis.
-
-Art. 95
-Contrat
-1
-Sur demande du département, le commissaire professionnel fait établir le contrat et le programme de formation en
-entreprise selon l'article 96.
-2
-
-Le département vérifie et approuve le contrat.
-
-Art. 96
-Programme de formation en entreprise
-1
-Le programme de formation en entreprise est individuel. Il doit être adapté aux aptitudes du candidat et aux possibilités de
-formation offertes. Il est négocié entre les parties contractantes sous la responsabilité du commissaire professionnel.
-2
-
-Lorsque les associations professionnelles ont établi un programme-type de formation, le commissaire en assure
-l'individualisation.
-Art. 97
-Maître de formation
-1
-Le maître de formation doit posséder les mêmes qualifications que celles exigées d'un maître d'apprentissage ou doit être
-au bénéfice d'une autorisation spéciale délivrée par le département.
-2
-
-La formation a lieu en entreprise ou en institution; dans ce dernier cas, la personne en formation effectue un stage
-prolongé dans une entreprise reconnue par le département.
-Art. 98
-Surveillance
-1
-La surveillance de la formation en entreprise est confiée au commissaire professionnel de la branche concernée.
-Art. 99
-Enseignement professionnel
-1
-L'enseignement professionnel obligatoire est donné à raison d'un jour par semaine dans un établissement. Il comprend des
-branches générales et techniques.
-2
-
-L'enseignement des branches générales est surtout centré sur des connaissances permettant d'acquérir une autonomie
-suffisante dans la vie quotidienne.
-3
-
-Le maître de formation peut être appelé à dispenser tout ou partie de l'enseignement des branches techniques si aucun
-établissement n'est à même de l'assumer.
-Art. 100
-Enseignants
-1
-Les enseignants doivent posséder une formation reconnue par le département; ce dernier veille à leur donner la formation
-complémentaire nécessaire à la prise en charge de ce type d'enseignement.
-Art. 101
-Mesures d'accompagnement
-1
-La direction de l'établissement charge un enseignant d'assurer les relations entre la personne en formation, le représentant
-légal, le maître de formation et éventuellement d'autres partenaires.
-2
-
-Un cahier des charges est établi.
-
-3
-
-L'enseignant peut être mis au bénéfice d'une décharge conformément à l'article 20.
-
-Art. 102
-Contrôle des acquis
-1
-A la fin du temps de formation, le contrôle des acquis permet de déterminer si le but de la formation a été atteint.
-2
-
-Il comprend un contrôle pratique suivi d'un entretien en présence du maître de formation, du commissaire professionnel et
-d'un représentant du département; un enseignant peut y assister.
-
-Formation professionnelle
-
-413.01.1
-
-Art. 103
-Prolongation du contrat
-1
-La prolongation du contrat ne peut être admise que si des compétences nouvelles peuvent être acquises ou si les objectifs
-ne sont pas atteints.
-2
-
-La demande doit être présentée auprès du département avant l'échéance du contrat.
-
-Art. 104
-Attestation officielle
-1
-L'attestation mentionne la liste des travaux pratiques que le candidat est capable de réaliser seul ou en équipe, la durée de
-la formation, la fréquentation de l'enseignement professionnel ainsi que le nom du maître de formation.
-2
-
-Elle est signée par le chef du département ainsi que par le maître de formation.
-
-FORMATION PROFESSIONNELLE INITIALE DE 2 ANS 3
-
-SECTION IV
-
-Art. 104a
-Principe 3
-1
-La formation professionnelle initiale de 2 ans est ouverte à des personnes qui, notamment en raison d'un déficit scolaire,
-linguistique ou de leur profil psychosocial, ne sont pas directement en mesure d'entreprendre une formation professionnelle
-initiale débouchant sur un certificat fédéral de capacité.
-Art. 104b
-Encadrement 3
-1
-Les personnes en formation professionnelle initiale de 2 ans doivent bénéficier d'un encadrement spécifique et
-particulièrement différencié, voire individualisé.
-Art. 104c
-Procédure 3
-1
-La commission émet un préavis à l'attention du département.
-2
-
-Elle veille à ce que les personnes souhaitant suivre cette filière de formation correspondent au profil défini à l'article 104a.
-
-3
-
-Le département approuve de contrat.
-
-Chapitre IX
-
-Enseignement professionnel supérieur (Ch. VIII de la loi A)
-
-SECTION I
-
-ECOLES TECHNIQUES SUPÉRIEURES
-
-Art. 105
-
-1
-
-…
-
-Art. 106
-Titre de professeur
-1
-Sur proposition du conseil d'établissement, le Conseil d'Etat peut conférer le titre de professeur aux membres du corps
-enseignant particulièrement qualifiés dans les domaines technique et pédagogique, nommés depuis au moins cinq ans dans
-l'enseignement professionnel supérieur.
-2
-
-Les conditions sont fixées dans une directive du département.
-
-413.01.1
-
-R. d'applic. LVLFPr
-
-Art. 107 1
-
-…
-
-Art. 108 1
-
-…
-
-Art. 109 1
-
-…
-
-Art. 110 1
-
-…
-
-SECTION II
-
-ECOLES TECHNIQUES
-
-Art. 111
-Dispositions générales
-1
-Les dispositions suivantes du présent règlement sont applicables aux écoles techniques et de niveau équivalent:
-Chap. I - ORGANES DES ETABLISSEMENTS
-Conseil d'établissement
-Art. 1
-Organisation
-Art. 2
-Délibérations
-Art. 3
-Durée du mandat des membres
-Directeur, directeur adjoint, doyen, maître principal
-Art. 4
-Directeur
-Art. 5
-Conseil de direction
-Art. 6
-Obligation d'enseigner des directeurs, directeurs adjoints et doyens
-Art. 7
-Maîtres principaux
-Art. 8
-Indemnité accordée aux doyens et aux maîtres principaux
-Art. 9
-Vacances des directeurs, directeurs adjoints et doyens
-Conférences des maîtres
-Art. 10 Composition
-Art. 11 Organisation
-Art. 12 Attributions
-Chap. II - PERSONNEL ENSEIGNANT
-Art. 13 Catégories de fonctions
-Art. 14 Engagement des enseignants titulaires
-Art. 15 Engagement des enseignants temporaires, des chargés de cours et
-remplaçants
-Art. 16 Enseignement dans plusieurs établissements
-Art. 17 Perfectionnement
-Art. 18 Horaire des enseignants
-Art. 19 Durée de la période d'enseignement
-Art. 20 Décharges
-Art. 21 Périodes d'enseignement supplémentaires
-Art. 22 Travaux spéciaux
-Art. 23 Leçons privées
-Art. 25 Elaboration de manuels
-Art. 26 Absences, congés, remplacements
-Chap. III - ORGANES DE CONCERTATION
-Art. 27 Commission consultative pour la formation et leperfectionnement
-professionnels
-Art. 28 Conseil pour la formation continue
-Art. 29 Bureau du conseil de la formation continue
-Chap. V - ORGANISATION PEDAGOGIQUE ET SCOLAIRE
-Organisation pédagogique
-Art. 48 Commission d'étude et de branches
-Art. 50 Formation et perfectionnement pédagogiques
-Art. 51 Conférence des directeurs
-Art. 52 Consultation du corps enseignant
-Organisation scolaire
-Art. 56 Vacances des établissements
-Art. 57 Fermeture des établissements
-Art. 58 Limite d'âge des élèves
-Art. 62 Matériel scolaire
-Art. 64 Activités culturelles
-Art. 65 Certificats et diplômes
-Art. 66 Courses d'études, visites d'entreprises
-Art. 68 Dégâts, vols
-Art. 69 Publicité
-Art. 70 Alcool et tabac
-Art. 71 Incendie
-Chap. VI - ELEVES DES ETABLISSEMENTS
-Art. 72 Droits et devoirs des élèves
-
-Formation professionnelle
-
-413.01.1
-
-Art. 73 Information des élèves
-Art. 74 Consultation des élèves
-Art. 79 Discipline
-Chap. XI - MESURES FINANCIERES
-Fonds cantonal de formation et de perfectionnement professionnels
-Art. 121 Champ d'application
-Art. 122 Encouragement d'initiatives prises par les associations
-Art. 123 Aides individuelles
-Art. 124 Utilisation du fonds
-Art. 125 Commission du fonds cantonal de formation et de perfectionnement
-professionnels
-Aures fonds
-Art. 126 Fonds des établissements
-Ecolages, finances d'inscription
-Art. 129 Ecolages
-Art. 130 Finances d'inscription
-Locaux, équipement
-Art. 131 Mise à disposition de locaux
-Art. 132 Achat déquipement
-2
-
-Le règlement interne de ces établissements règle les autres questions.
-
-Art. 112
-Titre de professeur
-1
-Par analogie avec l'article 106, le titre de professeur peut être accordé aux maîtres qui dispensent depuis au moins cinq ans
-plus de la moitié de leur enseignement aux techniciens ET.
-Art. 113
-Propriété intellectuelle
-1
-Sauf accord particulier pour chaque mandat, les travaux des professeurs, des maîtres et des élèves restent propriété de
-l'Etat.
-Art. 114
-Indemnités aux experts
-1
-Les experts aux examens sont rémunérés selon un tarif arrêté par le département.
-
-Chapitre X
-
-Perfectionnement, recyclage et réinsertion professionnels (Ch. IX de la loi A)
-
-Art. 115
-Cours conduisant aux examens professionnels et professionnels supérieurs
-1
-Les associations professionnelles organisent l'enseignement conduisant aux examens professionnels et professionnels
-supérieurs au sens de la législation fédérale.
-Art. 116
-Cours de perfectionnement (Loi art. 72)
-1
-Le département coordonne et tient à jour la liste des cours de perfectionnement qu'il encourage et la diffuse, notamment à
-l'Office cantonal d'orientation scolaire et professionnelle.
-2
-
-Il enregistre les demandes de perfectionnement qui lui sont transmises. En cas d'opportunité, décidée en accord avec les
-associations professionnelles, il encourage ces dernières à organiser un cours; à défaut, il l'organise.
-Art. 117
-Cours de préparation à l'examen selon l'article 41, alinéa 1 LFPr (Loi art. 72)
-1
-Si le nombre des candidats d'une profession admis à l'examen de fin d'apprentissage selon l'article 41, alinéa 1 LFPr Aest
-insuffisant pour former une classe homogène, le département organise des cours de culture générale regroupant les
-candidats de plusieurs professions.
-Art. 118
-Cours de réinsertion et de recyclage professionnels (Loi art. 74)
-1
-Le département tient à jour un programme de cours de réinsertion et de recyclage professionnels ayant pour but de donner
-les compétences permettant de satisfaire aux exigences minimales d'un poste de travail ou de favoriser la recherche d'un
-emploi.
-2
-
-Les établissements peuvent être appelés à organiser ces cours.
-
-Art. 119
-Diplômes cantonaux (Loi art. 75)
-1
-A défaut d'un titre admis par la législation fédérale, le Conseil d'Etat, après avoir consulté les associations professionnelles
-concernées, peut reconnaître un diplôme sanctionnant des mesures de perfectionnement.
-
-413.01.1
-
-R. d'applic. LVLFPr
-
-Chapitre XI
-
-Mesures financières (Ch. XI de la loi A)
-
-SECTION I
-
-CONTRIBUTION PATRONALE
-
-Art. 120
-Taxe d'apprentissage (Loi art. 80)
-1
-La taxe d'apprentissage est fixée à 30 francs par apprenti sous contrat au 1er janvier de la première année d'apprentissage.
-
-SECTION II
-
-FONDS CANTONAL DE FORMATION ET DE PERFECTIONNEMENT PROFESSIONNELS
-
-Art. 121
-Champ d'application
-1
-Le capital du fonds et ses intérêts peuvent être utilisés pour les buts mentionnés à l'article 81, alinéa 2 de la loi Aet relevant
-du champ d'application de la LFPr B.
-Art. 122
-Encouragement d'initiatives prises par les associations (Loi art. 81, al. 2 litt. a)
-1
-Le capital du fonds et ses intérêts peuvent être affectés notamment:
-– à encourager les initiatives prises par les associations et les organismes reconnus pour l'organisation de cours,
-l'acquisition de matériel, l'aménagement de locaux nécessaires à l'enseignement, à la formation, au
-perfectionnement professionnels, aux cours d'introduction ou pour maîtres d'apprentissage ne bénéficiant pas de
-subventions cantonale et fédérale, exceptionnellement en complément de celles-ci;
-– à favoriser la promotion de la formation professionnelle par des actions ponctuelles telles que concours,
-expositions, publications, recherches.
-Art. 123
-Aides individuelles (Loi art. 81, al. 2 litt. b)
-1
-Les aides individuelles peuvent être accordées à fonds perdu ou sous forme de prêts sans intérêts.
-Art. 124
-Utilisation du fonds
-1
-Le capital du fonds et ses intérêts peuvent être utilisés, à l'exception d'une réserve de 200'000 francs.
-Art. 125
-Commission du fonds cantonal de formation et de perfectionnement professionnels (Loi art. 83)
-1
-La commission est divisée en deux sections; l'une donne son préavis sur les demandes émanant des associations et des
-organismes reconnus, l'autre sur les demandes d'aides individuelles.
-2
-
-La commission plénière se réunit au moins une fois par année; à cette occasion, le département lui remet un rapport
-d'activité.
-
-SECTION III
-
-AUTRES FONDS
-
-Art. 126
-Fonds des établissements
-1
-La liste des fonds spéciaux des établissements est portée à la connaissance du département.
-2
-
-Le règlement de chaque fonds précise les modalités d'utilisation et de contrôle.
-
-SECTION IV
+TITRE VII
 
 SUBVENTIONS
 
-Art. 127
-Procédure pour les demandes de subventions (Loi art. 84 litt. b)
+Art. 178
+Forme de la demande de subvention
 1
-Le département fixe le délai dans lequel doivent lui être présentés les budgets et les comptes. Ces derniers seront adressés
-au département avec les pièces justificatives.
+Les demandes de subvention doivent être adressées au département par écrit et s’accompagner de toutes les pièces utiles.
+Art. 179
+Coûts réels plafonnés (art. 115, 116 et 118 LVLFPr)
+1
+Pour chaque domaine subventionné, le département détermine quels sont les éléments comptables pris en considération
+pour le calcul des coûts réels, leur plafond et le taux de la subvention.
 2
 
-Le cas échéant, le département peut accorder des avances en cours d'exercice.
-
-SECTION V
-
-COURS POUR MAÎTRES D'APPRENTISSAGE
-
-Art. 128
-Finance d'inscription
+Les bénéficiaires de subventions présentent leurs coûts réels sur la base du plan comptable de référence établi par le
+département.
+Art. 180
+Mise à disposition des locaux (art. 120 LVLFPr)
 1
-Les participants versent une finance d'inscription comprenant le matériel qui leur est remis.
-
-SECTION VI
-
-ECOLAGES, FINANCES D'INSCRIPTION
-
-Art. 129
-Ecolages
+Si la subvention prend la forme d’une mise à disposition de locaux, les associations et les organismes utilisateurs doivent
+être titulaires d'une police d'assurance responsabilité civile couvrant les dégâts qui pourraient être causés.
+Art. 181
+Décision, convention
 1
-Les écolages payés par les élèves des écoles de métiers et d'arts appliqués et par les étudiants des établissements
-d'enseignement professionnel supérieur sont fixés par décision du Conseil d'Etat.
-Art. 130
-Finances d'inscription
+La décision ou la convention de subventionnement précise notamment :
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+
+le bénéficiaire ;
+l’affectation de la subvention ;
+la base et les modalités de calcul de la subvention ;
+la durée et les conditions auxquelles la subvention peut être subordonnée ;
+l’obligation de renseigner et de collaborer du bénéficiaire ;
+la procédure de suivi, de contrôle et d’évaluation de la subvention ;
+les sanctions en cas de non respect des obligations incombant au bénéficiaire.
+
+TITRE VIII
+
+FONDATION EN FAVEUR DE LA FORMATION PROFESSIONNELLE
+
+Chapitre I
+
+But et organisation
+
+Art. 182
+
+Conseil de fondation
+a) Compétences
 1
-Dans les écoles de métiers et d'arts appliqués et dans les établissements d'enseignement supérieur, le règlement interne
-précise les modalités des finances d'inscription.
+Le Conseil de fondation est notamment compétent pour :
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+j.
 
-Formation professionnelle
+représenter la fondation envers les tiers ;
+adopter le budget de la fondation et le rapport annuel ;
+fixer le taux de la contribution ;
+proposer au Conseil d’Etat l’organe de révision externe ;
+édicter des directives ;
+publier les comptes ;
+présenter et remettre les comptes, le rapport d'activité et le rapport de révision au Conseil d’Etat, dans le
+courant du premier semestre suivant l’année clôturant l’exercice ;
+nommer, suivre, surveiller l’administrateur et fixer sa rémunération ;
+affecter les excédents de la Fondation ;
+passer des accords financiers.
 
-SECTION VII
-
-413.01.1
-
-LOCAUX, ÉQUIPEMENT
-
-Art. 131
-Mise à disposition de locaux (Loi art. 72)
+b) Organisation
+Art. 183
 1
-Dans la mesure des disponibilités, le département met gratuitement à disposition les locaux et l'équipement courant des
-établissements pour l'organisation des cours qu'il subventionne ou qu'il délègue.
+L’organisation et le fonctionnement de la Fondation sont définis dans un règlement interne adopté par le Conseil de
+fondation et ratifié par le Conseil d’Etat.
 2
 
-Dans les autres cas, une location est facturée.
+Ce règlement est public.
+
+c) Indemnisation
+Art. 184
+1
+Les membres du Conseil de fondation reçoivent une indemnité pour leur participation aux séances.
+2
+
+L’arrêté sur les commissions As’applique par analogie.
 
 3
 
-Les associations et les organismes utilisateurs doivent être titulaires d'une police d'assurance responsabilité civile couvrant
-les dégâts qui pourraient être causés.
-Art. 132
-Achat d'équipement
+Le président du Conseil de Fondation reçoit, en plus des indemnités de séances et des frais, une indemnité annuelle.
+
+d) Responsabilité financière des membres
+Art. 185
 1
-Dans le cadre du budget alloué, le directeur est compétent pour acheter le matériel d'équipement et d'enseignement. Il
-sollicite le préavis du conseil d'établissement ou de la commission de formation professionnelle si le montant dépasse
-50'000 francs.
+Les membres du Conseil de Fondation n'assument aucune responsabilité financière personnelle quant aux engagements de
+la Fondation, lesquels sont garantis uniquement par les biens de cette dernière.
 
-Chapitre XII
+Formation professionnelle en générale
 
-Dispositions finales
+413.01.1
 
-Art. 133
+Art. 186
+Compétences de l’administrateur (art. 129 al. 3 LVLFPr)
+1
+L’administrateur gère et administre la fondation selon les directives du Conseil de fondation, lequel définit son cahier des
+charges.
+2
+
+Outre les tâches générales de gestion et d’administration, l’administrateur a notamment pour tâche de :
+
+a. informer les organisations du monde du travail ;
+b. coordonner les relations avec les autres fonds de formation professionnelle ;
+c. proposer au Conseil de fondation le taux de la contribution ;
+d. tenir la comptabilité et le secrétariat de la Fondation ;
+e. traiter les demandes de participation financière ;
+f. exécuter les ordres de paiement et procéder au recouvrement des créances ;
+g. préparer le budget annuel ;
+h. élaborer le rapport d’activité annuel.
+3
+L’administrateur, à la demande du président, convoque le Conseil de fondation, participe aux séances avec voix
+consultative et tient le procès-verbal.
+Art. 187
+Frais de fonctionnement
+1
+Le règlement interne de la Fondation délimite le montant annuel maximum alloué aux frais de fonctionnement de la
+fondation.
+
+Chapitre II
+
+Ressources et prestations
+
+Art. 188
+Part de financement des prestations
+1
+Le Conseil de fondation définit chaque année la part de financement des différentes prestations en fonction des ressources
+à disposition. Elles sont réévaluées en cours d’année en fonction des dépenses réelles.
+2
+
+Il veille à respecter l’égalité de traitement.
+
+Art. 189
+Conditions de versement
+1
+La Fondation participe au financement des prestations sur la base des dossiers financiers qui lui sont remis par les
+bénéficiaires.
+2
+
+Les bénéficiaires présentent leurs coûts réels selon les directives établies par le département au sens de l’article 179,
+alinéa 2.
+3
+
+Le taux de la participation financière du fonds aux frais peut être réduit pour une profession ou une mesure, lorsque les
+coûts connaissent une croissance inhabituelle par rapport à la moyenne des années précédentes.
+Art. 190
+Versement concernant les cours interentreprises
+1
+Lorsque les apprentis d'une entreprise assujettie à la fondation suivent des cours interentreprises en dehors du canton, la
+fondation verse aux organisateurs de cours interentreprises hors canton des prestations équivalentes à celles versées dans le
+canton.
+2
+
+Les prestataires de cours interentreprises bénéficiant d’une dérogation du département au sens de l’article 23, alinéa 3 de
+la loi fédérale du 13 décembre 2002 sur la formation professionnelle Areçoivent pour chaque apprenti un montant au
+maximum équivalent à la prise en charge financière des cours suivis par les apprentis des entreprises astreintes.
+
+TITRE IX
+
+DISPOSITIONS TRANSITOIRES ET FINALES
+
+Art. 191
+Maturité professionnelle
+1
+Les règles relatives au TIP sont déterminées par l’ancien droit durant l'année scolaire 2010-2011.
+Art. 192
+Session supplémentaire d’examens (art. 62 al. 3 LVLFPr)
+1
+La session supplémentaire d’examens prévue à l’article 92 du présent règlement se tiendra dès la rentrée
+scolaire 2011-2012.
+Art. 193
+Règlement interne (art. 27 LVLFPr)
+1
+Les écoles professionnelles, de métiers et de maturité professionnelle publiques disposent d’un an pour élaborer des
+règlements internes conformes à la loi Aet au présent règlement ; à défaut, ils seront imposés par le département.
+Art. 194
 Abrogation
 1
-Le présent règlement abroge
-– le règlement général du 23 novembre 1984 des établissements d'enseignement professionnel;
-– le règlement du 8 mai 1987 concernant la formation élémentaire;
-– le règlement du 8 août 1984 de l'Ecole d'ingénieurs de l'Etat de Vaud;
-– l'arrêté du 5 juillet 1982 instituant un Fonds cantonal de la formation professionnelle;
-– le règlement du 8 août 1984, modifié le 21 janvier 1987, concernant le Fonds cantonal des contributions
-patronales en matière de formation professionnelle.
-Art. 134
-Exécution
+Le présent règlement abroge :
+–
+–
+
+le règlement du 22 mai 1992 d’application de la loi du 19 septembre 1990 sur la formation professionnelle ;
+le règlement du 9 février 1994 concernant l’assurance-maladie et accidents des apprentis.
+
+413.01.1
+Art. 195
+Transition entre l’ancienne et la nouvelle réglementation
 1
-Le Département de l'agriculture, de l'industrie et du commerce Aest chargé de l'exécution du présent règlement qui entre
-immédiatement en vigueur.
+Les articles 48, alinéa 3, 70 et 112 du présent règlement s’appliquent pour la rentrée scolaire 2011-2012.
+Art. 196
+Entrée en vigueur
+1
+Le département est chargé de l’exécution du présent règlement qui entre en vigueur le 1er août 2010.
+
+R. d'applic. LVLFPr
+
+413.01.1
 
 Tableau des modifications ( RLVLFPr )
 
-413.01.1
+Règlement d'application de la loi du 9 juin 2009 sur la formation
+professionnelle (RLVLFPr)
 
 en vigueur
 Etat au 01.08.2010
-
-Règlement d'application de la loi du 19 septembre 1990 sur la
-formation professionnelle (RLVLFPr)
-du 22.05.1992
-
-(RA/FAO 1992 141)
-
-ev le 22.05.1992
-
-(RA/FAO 1992 141)
-
-Abrogé et remplacé par règlement du 30.06.2010 d'application de la loi du 09.06.2009 sur la formation professionnelle (RSV 413.01.1)
-
-413.01.1-01
-
-modif. en
-
-(RA/FAO 1998 108)
-
-ev le 11.02.1998
-
-(RA/FAO 1998 108)
-
-bloc le 11.02.1998
-Art.
-105
-107
-108
-109
-110
-
-Alinéa(s)
-
-413.01.1-02
-
-En vigueur le
-
-modif. en
-
-Etat
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-
-(RA/FAO 2003 135)
-
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.03.2003
-
-(RA/FAO 2003 135)
-
-bloc le 19.02.2003
-Art.
-20a
-57
-
-Alinéa(s)
-
-413.01.1-03
-
-En vigueur le
-
-modif. en
-
-Etat
-Introduction
-Modification
-
-(RA/FAO 2004 1051)
-
-historique
-historique
-
-ev le 01.01.2005
-
-(RA/FAO 2004 1051)
-
-bloc le 23.12.2004
-Art.
-C8
-C8, S1
-C8, S4
-90
-91
-104a
-104b
-104c
-
-Alinéa(s)
-
-En vigueur le
-
-1
-
-Etat
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-
-413.01.1-04
-
-modif. diff. le 14.06.2006 (RA/FAO 07.07.2006)
-
-Art.
-1
-5
-5
-5a
-10
-13
-13a
-13b
-13c
-13d
-13e
-13f
-13g
-13b
-
-En vigueur le
-
-15
-16
-17
-
-Alinéa(s)
-3
-2
-3
-1
-
-3
-
-Inconnue
-
-Etat
-Modification
-Modification
-Abrogation
-Introduction
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-
-Modification
-Modification
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.08.2006
-
-Le Conseil d'Etat fixera
-ultérieurement l'entrée en
-vigueur de cet alinéa
-
-(RA/FAO 07.07.2006)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-historique
-historique
-historique
-
-17a
-17b
-18
-18a
-18b
-
-Introduction
-Introduction
-Abrogation
-Introduction
-Introduction
-
-5
-
-413.01.1-99
-
-(RA/FAO 13.07.2010)
-
-acte
-
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.08.2010
-
-(RA/FAO 13.07.2010)
-
-abrogé le 30.06.2010
-Actes liés
-Art.
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
 
 413.01.1
 
@@ -1896,150 +2197,105 @@ en vigueur
 
 lien vers acte en vigueur
 
-Règlement d'application de la loi du 19 septembre 1990 sur la formation
+Règlement d'application de la loi du 9 juin 2009 sur la formation
 professionnelle (RLVLFPr)
-du 22.05.1992
+du 30.06.2010
 Préambule
 Comm. A : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
 
-C1
-Comm. A : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
-
-C2
-Comm. A : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
-
-C3
-Comm. A : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
-
-C4
-Comm. A : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
-
-C5
-Comm. A : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
-
-C7
-Comm. A : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
-
-C9
-Comm. A : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
-
-C10
-Comm. A : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
-
-C11
-Comm. A : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
-
-Art. 1
+Art. 62
 
 lien vers article
 
-Comm. A : Actuellement Département de la formation, de la jeunesse et de la culture
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
-Art. 13a
-
-lien vers article
-
-Comm. A : Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-Comm. B : Loi scolaire du 12.06.1984 ( RSV 400.01)
-Comm. C : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
-
-Art. 13b
+Art. 93
 
 lien vers article
 
-Comm. A : Le Conseil d'Etat fixera ultérieurement l'entrée en vigueur de cet alinéa
+Comm. A : Ordonnance du 19.11.2003 sur la formation professionnelle (RS 412.101)
 
-Art. 13c
-
-lien vers article
-
-Comm. A : Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-
-Art. 13d
+Art. 108
 
 lien vers article
 
-Comm. A : Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-Comm. B : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
-Comm. C : Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de
+Comm. A : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
+
+Art. 119
+
+lien vers article
+
+Comm. A : Ordonnance du 24.06.2009 sur la maturité professionnelle fédérale (RS 412.103.1)
+
+Art. 132
+
+lien vers article
+
+Comm. A : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
+
+Art. 154
+
+lien vers article
+
+Comm. A : Ordonnance du 11.03.2005 concernant les conditions minimales de reconnaissance des filières
+de formation et des études postdiplômes des écoles supérieures (RS 412.101.61)
+Art. 157
+
+lien vers article
+
+Comm. A : Loi scolaire du 12.06.1984 ( RSV 400.01)
+Comm. B : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+
+Art. 161
+
+lien vers article
+
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+Comm. B : Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de
 Vaud ( RSV 172.31.1)
 
-Art. 13e
+Art. 162
 
 lien vers article
 
-Comm. A : Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-
-Art. 13g
-
-lien vers article
-
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
-Comm. B : Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de
-Vaud ( RSV 172.31.1)
-
-Art. 15
-
-lien vers article
-
-Comm. A : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
+Comm. A : Loi scolaire du 12.06.1984 ( RSV 400.01)
 Comm. B : Ordonnance du 19.11.2003 sur la formation professionnelle (RS 412.101)
-Comm. C : Ordonnance du 11.12.1995 sur les marchés publics (RS 172.056.11)
+Comm. C : Ordonnance du 24.06.2009 sur la maturité professionnelle fédérale (RS 412.103.1)
 
-Art. 16
+Art. 163
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
-Comm. B : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+Comm. B : Loi scolaire du 12.06.1984 ( RSV 400.01)
 
-Art. 20a
+Art. 171
 
 lien vers article
 
 Comm. A : Loi scolaire du 12.06.1984 ( RSV 400.01)
 Comm. B : Règlement du 25.06.1997 d'application de la loi scolaire du 12.06.1984 ( RSV 400.01.1)
 
-Art. 32
+Art. 172
+
+lien vers article
+
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+
+Art. 184
+
+lien vers article
+
+Comm. A : Arrêté du 19.10.1977 sur les commissions ( RSV 172.115.5 )
+
+Art. 190
 
 lien vers article
 
 Comm. A : Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
 
-Art. 63
-
-lien vers article
-
-Comm. A : Actuellement maturité professionnelle
-
-Art. 83
-
-lien vers article
-
-Comm. A : Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-
-Art. 85
-
-lien vers article
-
-Comm. A : Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-Comm. B : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
-
-Art. 117
-
-lien vers article
-
-Comm. A : Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-
-Art. 121
+Art. 193
 
 lien vers article
 
 Comm. A : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
-Comm. B : Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-
-Art. 134
-
-lien vers article
-
-Comm. A : Actuellement Département de la formation, de la jeunesse et de la culture
