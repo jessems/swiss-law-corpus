@@ -3,20 +3,21 @@ jurisdiction: "AI"
 number: "172.411"
 title: "Standeskommissionsbeschluss über die kantonale Versicherungskasse (Vorsorgereglement)"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/3482/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/3483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1046"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 1
 
 172.411
 
-Standeskommissionsbeschluss über die kantonale
+Standeskommissionsbeschluss
+über die kantonale
 Versicherungskasse (Vorsorgereglement)
-vom 16. Dezember 2008
+vom 16. Dezember 20081
 
 Die Standeskommission des Kantons Appenzell I.Rh., gestützt auf Art. 8 der Verordnung über die Versicherungskasse (VKV) vom 1. Dezember 1969,
 beschliesst:
@@ -71,8 +72,9 @@ Rückdeckung
 Die Versicherungskasse kann die Leistungen ganz oder teilweise bei einer in der
 Schweiz der Versicherungsaufsicht unterstellten Lebensversicherungsgesellschaft
 rückdecken.
+1 Mit Revision vom 29. Juni 2010.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -144,14 +146,14 @@ und im Ausland genügend versichert sind, sofern sie die Befreiung von der Aufna
 
 Sinkt der Jahreslohn unter den als Eintrittsschwelle festgesetzten Betrag und ist
 eine Person demzufolge gemäss diesem Reglement nicht mehr obligatorisch zu
-versichern, erlischt der Anspruch auf die reglementarischen Leistungen. Die Versicherungskasse führt das Sparkapital sowie allfällige Sonder-Sparkapitalien gemäss
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+versichern, erlischt der Anspruch auf die reglementarischen Leistungen. Die Versi* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 3
 
 172.411
 
+cherungskasse führt das Sparkapital sowie allfällige Sonder-Sparkapitalien gemäss
 Art. 8 längstens während zwei Jahren beitragsfrei weiter, ausser die versicherte
 Person verlange eine Überweisung seiner Austrittsleistung gemäss Art. 22. Im Vorsorgefall werden das Sparkapital sowie die Sonder-Sparkapitalien ausbezahlt. Der
 Anspruch richtet sich sinngemäss nach diesem Reglement.
@@ -205,14 +207,14 @@ Vorbehalte
 
 Auf den mit der eingebrachten Austrittsleistung erworbenen Vorsorgeleistungen
 wird kein Gesundheitsvorbehalt ausgesprochen, es sei denn, in der früheren Vorsorgeeinrichtung habe bereits ein solcher bestanden. Für diesen Vorbehalt ist die in
-der früheren Vorsorgeeinrichtung bereits abgelaufene Dauer des Vorbehalts anzurechnen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
 4
 
+der früheren Vorsorgeeinrichtung bereits abgelaufene Dauer des Vorbehalts anzurechnen.
 4
 
 Bestehende
@@ -286,7 +288,7 @@ Der Versicherungsschutz beginnt mit dem Antritt des Arbeitsverhältnisses.
 Für die Risiken Tod und Invalidität bleibt die versicherte Person während eines Monats nach Auflösung des Vorsorgeverhältnisses versichert. Tritt sie vorher in ein
 neues Vorsorgeverhältnis ein, ist die neue Vorsorgeeinrichtung zuständig.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 5
 
 172.411
@@ -372,7 +374,7 @@ am Ende des Todesmonats;
 mit Beendigung der Lohnfortzahlung oder Erschöpfung der Leistungen aus einer Taggeldversicherung, an die der Arbeitgeber mindestens die Hälfte der
 Prämien geleistet hat;
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -475,7 +477,7 @@ die persönlichen Sparbeiträge;
 die aus früheren Vorsorgeverhältnissen eingebrachten Austrittsleistungen;
 die Rückzahlungen im Rahmen der Wohneigentumsförderung (anteilsmässig);
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 7
 
 d)
@@ -582,7 +584,7 @@ Invalidität
 Bei Vollinvalidität werden die Sparbeiträge weiterhin aufgrund des zuletzt versicherten Jahreslohns dem Sparkapital bis zum Rücktrittsalter gutgeschrieben. Bei
 Teilinvalidität wird das Sparkapital nach Massgabe der Rentenabstufung gemäss
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -652,7 +654,7 @@ gemäss der Tabelle im Anhang 4 vorzufinanzieren. Die AHV-Ersatzrente wird ab
 dem für die Vorfinanzierung massgebenden Rücktrittsalter ausbezahlt, auch wenn
 die versicherte Person über dieses Rücktrittsalter hinaus weiterarbeitet.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 9
 
 172.411
@@ -734,7 +736,7 @@ Im Einverständnis mit dem Arbeitgeber kann sich eine versicherte Person ab Alte
 58 teilweise pensionieren lassen. Die erstmalige Reduktion des Arbeitspensums
 muss mindestens 30% eines vollen Arbeitspensums betragen. Eine Teilpensionierung kann höchstens in zwei Schritten erfolgen. Der Beschäftigungsgrad und der
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -773,7 +775,7 @@ Aufschub
 
 Beim Aufschub der ganzen Altersleistung muss der Jahreslohn mindestens zwei
 Drittel des Jahreslohns betragen, den die versicherte Person bei Beginn des Rentenalters bezogen hat, beim Aufschub der halben Altersleistung mindestens ein Drittel.
-Art. 11
+Art. 111
 Alterskapital
 1
 
@@ -790,8 +792,7 @@ Erklärung
 
 Ein entsprechender schriftlicher Antrag (vgl. Anhang 6) muss spätestens
 sechs Monate vor Erreichen des Rücktrittsalters bzw. spätestens sechs Monate vor
-einer allfälligen vorzeitigen Pensionierung eingereicht werden. Ein solcher Antrag ist
-unwiderruflich.
+einer allfälligen vorzeitigen oder aufgeschobenen Pensionierung eingereicht werden. Ein solcher Antrag ist unwiderruflich.
 
 Zustimmung des
 Ehegatten
@@ -807,8 +808,9 @@ Restriktionen
 
 Für Bezüger einer Invalidenrente ist der Kapitalbezug nur möglich, falls die versicherte Person den Antrag auf Kapitalbezug vor Eintritt der Erwerbsunfähigkeit
 schriftlich angemeldet hat.
+1 Abs. 2 ergänzt durch StKB vom 29. Juni 2010 (Inkrafttreten: 1. August 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 11
 
 172.411
@@ -887,7 +889,7 @@ Versicherungskasse versichert waren.
 
 Anspruch
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -958,7 +960,7 @@ Höhe
 Die jährliche volle Invaliden-Kinderrente beträgt für jedes anspruchsberechtigte
 Kind 20% der versicherten bzw. ausbezahlten Invalidenrente. Bei teilweiser Invalidität bemisst sich der Umfang der Invaliden-Kinderrente nach Art. 14 Abs. 3.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 13
 
 172.411
@@ -1040,7 +1042,7 @@ a)
 
 Eheschliessung während des 66. Altersjahrs: um 15%;
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -1118,7 +1120,7 @@ Tod als Rentenbezüger
 
 Im Todesfall eines Rentenbezügers besteht kein Anspruch auf eine Lebenspartnerrente.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 15
 
 172.411
@@ -1203,7 +1205,7 @@ Dritteln invalid sind, bis zur Erlangung der Erwerbsfähigkeit. Die Rente, auf d
 invalide Kinder Anspruch haben, wird unter Berücksichtigung des Invaliditätsgrads des Kinds (analoge Abstufung wie in Art. 14 Abs. 3) bemessen. Ist das
 Kind dauernd erwerbsunfähig, entscheidet die Verwaltungskommission über eine allfällige weitere Auszahlung der Rente.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -1216,7 +1218,7 @@ Höhe
 Die jährliche Waisenrente beträgt für jedes anspruchsberechtigte Kind 20% der
 versicherten oder laufenden Invalidenrente bzw. 20% der laufenden Altersrente. Bei
 Vollwaisen wird die Rente verdoppelt.
-Art. 20
+Art. 201
 Todesfallkapital
 1
 
@@ -1244,7 +1246,7 @@ aufkommen muss; bei deren Fehlen
 
 c)
 
-die Kinder, sofern diese nicht schon unter Ziff. b fallen; bei deren Fehlen
+die Kinder, sofern diese nicht schon unter lit. a fallen; bei deren Fehlen
 
 d)
 
@@ -1279,7 +1281,9 @@ Die Sonder-Sparkapitalien werden bei allen Personengruppen als zusätzliches Tod
 werden die nicht bezogenen Rentenraten ebenfalls als zusätzliches Todesfallkapital
 ausbezahlt, sofern die AHV-Ersatzrente gemäss Anhang 4 vorfinanziert wurde.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+1 Abs. 2 lit. c abgeändert durch StKB vom 29. Juni 2010 (Inkrafttreten: 1. August 2010).
+
+Gesetzessammlung Appenzell I. Rh. – August 2010
 17
 
 172.411
@@ -1347,7 +1351,7 @@ Art. 39 Abs. 4.
 
 Mindestbetrag
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -1429,7 +1433,7 @@ Ehegatte
 Ist die austretende versicherte Person verheiratet, ist die Barauszahlung nur zulässig, wenn der Ehegatte dieser schriftlich zugestimmt hat. Die Versicherungskasse
 kann eine notarielle Beglaubigung oder eine andere Kontrolle der Unterschrift verlangen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 19
 
 172.411
@@ -1507,7 +1511,7 @@ Austrittsleistung beziehen oder verpfänden. Hat sie das 50. Altersjahr übersch
 darf sie höchstens die Austrittsleistung, auf die sie im 50. Altersjahr Anspruch gehabt hätte, oder die Hälfte der Austrittsleistung im Zeitpunkt des Bezugs in Anspruch
 nehmen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -1590,7 +1594,7 @@ das BVG-Altersguthaben werden dann im Verhältnis des bezogenen Kapitals zum
 Sparkapital vor Bezug gekürzt. Das Verhältnis des persönlichen Sparkapitals zum
 Sparkapital wird durch die Überweisung nicht verändert.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 21
 
 172.411
@@ -1661,7 +1665,7 @@ Zeitpunkt
 Massgebend für die Berechnung der Koordination der Vorsorgeleistungen ist der
 Zeitpunkt des Anspruchsbeginns auf Invalidenleistungen bzw. des Todes. Die Versicherungskasse kann die Voraussetzungen und den Umfang einer Kürzung jederzeit überprüfen und ihre Leistungen anpassen, wenn sich die Verhältnisse wesentlich ändern.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -1731,7 +1735,7 @@ Verrechnung
 
 Der Leistungsanspruch darf mit Forderungen, welche der Arbeitgeber der Versicherungskasse abgetreten hat, nur verrechnet werden, wenn sie sich auf reglementari-
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 23
 
 172.411
@@ -1790,7 +1794,7 @@ und Vorschuss
 
 Sofern sich die Versicherungskasse bei ihrer Leistungszusprechung auf die Leistungen eines anderen Versicherungsträgers stützt, erfolgt die Auszahlung der Leistungen erst nach Vorliegen der rechtskräftigen Entscheide des Versicherers. Verzö-
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -1870,14 +1874,14 @@ und Verfahren
 
 Die Voraussetzungen und das Verfahren der Teilliquidation werden in einem separaten Reglement festgehalten.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 25
 
 172.411
 
 I. Organisation, Verwaltung und Kontrolle
 
-Art. 34
+Art. 341
 Verwaltungskommission
 1
 
@@ -1888,17 +1892,15 @@ Organe
 2
 
 Die Verwaltungskommission ist das oberste Organ der Versicherungskasse. Sie
-besteht aus sechs Mitgliedern. Drei Mitglieder werden durch die Standeskommission gewählt. Drei Mitglieder werden von den versicherten Personen aus ihrem Kreis
-gewählt.
+besteht aus sechs Mitgliedern. Zwei Mitglieder werden gewählt durch die Standeskommission, ein Mitglied durch die der Versicherungskasse angeschlossenen Betriebe und Körperschaften und drei Mitglieder durch die versicherten Personen aus
+ihrem Kreis.
 
 Zusammensetzung
 
 3
 
-Die Verwaltungskommission leitet die Versicherungskasse nach den Vorschriften
-des Gesetzes, nach den Bestimmungen des Vorsorgereglements, den weiteren
-Reglementen und den Weisungen der Aufsichtsbehörde. Sie kann die Verwaltung
-ganz oder Teile davon einem oder mehreren Dritten übertragen. Die Verwaltungskommission bezeichnet die Kassenverwaltung und bildet die erforderlichen Kommissionen.
+Die Verwaltungskommission leitet die Versicherungskasse nach dem Gesetz, den
+Ausführungserlassen und den Weisungen der Aufsichtsbehörde. Sie vertritt die Versicherungskasse nach aussen, unter Vorbehalt der Befugnisse der Kassenverwaltung. Sie bezeichnet diejenigen Personen, die für die Versicherungskasse verbindlich zeichnen, sowie die Art der Zeichnungsberechtigung.
 
 Aufgaben
 
@@ -1919,7 +1921,7 @@ Arbeitnehmervertreter
 6
 
 Die Verwaltungskommission konstituiert sich selbst. Sie wählt aus ihrer Mitte den
-Präsidenten und den Vizepräsidenten. Die Verwaltungskommission vertritt die Versicherungskasse nach aussen und bezeichnet diejenigen Personen, die für die Versicherungskasse verbindlich zeichnen, sowie die Art der Zeichnungsberechtigung.
+Präsidenten und den Vizepräsidenten. Sie bildet die erforderlichen Kommissionen.
 
 Konstituierung
 
@@ -1945,8 +1947,9 @@ Beschlussfassung
 Die Verwaltungskommission ist beschlussfähig, sofern mindestens vier Mitglieder
 anwesend sind. Die Verwaltungskommission entscheidet unter Wahrung der Parität
 mit einfacher Stimmenmehrheit. Bei Stimmengleichheit ist nach einer Kompromisslösung zu suchen oder eine externe Schiedsinstanz anzurufen. Über die Beschlüsse
+1 Abs. 2, 3, 6 und 10 abgeändert durch StKB vom 29. Juni 2010 (Inkrafttreten: 1. August 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -1954,29 +1957,30 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 der Verwaltungskommission wird Protokoll geführt. Dieses ist vom Präsidenten bzw.
 Vizepräsidenten und vom Protokollführer zu unterzeichnen.
-10
-
 Entscheidungsbefugnis
 
-Die Verwaltungskommission entscheidet in allen Fragen unter Vorbehalt von
-Art. 41 Abs. 3 dieses Reglements endgültig. Sie kann in begründeten Einzelfällen
-unter Wahrung der Ansprüche der Berechtigten und der gesetzlichen Bestimmungen Entscheidungen treffen, die vom Reglement abweichen.
+10
 
 Zirkularbeschlüsse
 
 11
 
+Die Verwaltungskommission entscheidet in allen Fragen dieses Reglements. Sie
+kann in begründeten Einzelfällen unter Wahrung der Ansprüche der Berechtigten
+und der gesetzlichen Bestimmungen Entscheidungen treffen, die vom Reglement
+abweichen.
+
 Beschlüsse der Verwaltungskommission können auch auf dem Zirkularweg gefasst
 werden, wenn kein Mitglied die mündliche Beratung verlangt und die Beschlüsse
 einstimmig gefasst werden.
-Art. 35
+Art. 351
 Kassenverwaltung, Geschäftsjahr
 1
 
 Verantwortlichkeiten
 
 Die laufenden Geschäfte werden unter Aufsicht der Verwaltungskommission durch
-die Kassenverwaltung besorgt.
+eine von der Standeskommission bezeichnete Kassenverwaltung besorgt.
 
 Orientierung
 
@@ -2021,16 +2025,18 @@ Auskunftspflicht
 Die versicherte Person und deren Hinterlassenen haben der Versicherungskasse
 wahrheitsgetreu über ihre für die Versicherung und die Bemessung der Leistungen
 massgebenden Verhältnisse sowie über allfällige Änderungen Auskunft zu geben
+1 Abs. 1 abgeändert durch StKB vom 29. Juni 2010 (Inkrafttreten: 1. August 2010).
+
+Gesetzessammlung Appenzell I. Rh. – August 2010
+27
+
+172.411
+
 und auf eigene Kosten die einverlangten Unterlagen und Nachweise einzureichen.
 Der Versicherungskasse ist insbesondere in folgenden Fällen Meldung zu erstatten:
 a)
 
 Änderung des Invaliditätsgrades von rentenberechtigten Personen;
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-27
-
-172.411
 
 b)
 
@@ -2089,18 +2095,18 @@ Informationspflicht Arbeitgeber
 
 Rentenberechtigungsnachweis
 
-Die Kassenverwaltung ist verpflichtet, von den Rentenbezügern jährlich einen Rentenberechtigungsnachweis und einen amtlichen Ausweis über die Zivilstandsverhältnisse einzufordern. Sie kann die Leistungen einstellen, wenn die Anspruchsberechtigten ihrer Auskunftspflicht nicht nachkommen. Entstehen infolge
-unvollständiger oder falscher Angaben zusätzliche Umtriebe, können die Kosten
-den Fehlbaren auferlegt werden. Zu Unrecht bezogene Beträge müssen samt Zinsen zurückerstattet werden.
+Die Kassenverwaltung ist verpflichtet, von den Rentenbezügern jährlich einen Rentenberechtigungsnachweis und einen amtlichen Ausweis über die Zivilstandsverhältnisse einzufordern. Sie kann die Leistungen einstellen, wenn die Anspruchsbe-
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
+28
+
+rechtigten ihrer Auskunftspflicht nicht nachkommen. Entstehen infolge unvollständiger oder falscher Angaben zusätzliche Umtriebe, können die Kosten den Fehlbaren
+auferlegt werden. Zu Unrecht bezogene Beträge müssen samt Zinsen zurückerstattet werden.
 Informationen
 auf Anfrage
-
-28
 
 7
 
@@ -2159,15 +2165,16 @@ Art. 40 selbst beheben, wobei die Massnahmen dem Grad der Unterdeckung und
 dem Risikoprofil der Versicherungskasse Rechnung tragen müssen. Folgende
 Massnahmen stehen, unter Beachtung der gesetzlichen Regelungen, grundsätzlich
 zur Verfügung:
+
+Gesetzessammlung Appenzell I. Rh. – August 2010
+29
+
+172.411
+
 a)
 
 Sanierungsbeiträge von Arbeitnehmer und Arbeitgeber. Der Beitrag des Arbeitgebers muss dabei mindestens gleich hoch sein wie die Gesamtbeiträge der
 Arbeitnehmer;
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-29
-
-172.411
 
 b)
 
@@ -2210,24 +2217,24 @@ Sanierungsmassnahmen gemäss Art. 39 zu prüfen und gegebenenfalls umzusetzen.
 
 Garantie
 
+Gesetzessammlung Appenzell I. Rh. – August 2010
+
+172.411
+
+30
+
 J. Übergangs- und Schlussbestimmungen
 
 Art. 41
 Inkrafttreten, Änderungen
 1
 
+Inkrafttreten
+
 Dieses Reglement tritt auf den 1. Januar 2009 in Kraft. Es ersetzt den Standeskommissionsbeschluss über die Versicherungskasse vom 30. März 1999 (StKB
 VKV).
 
-Inkrafttreten
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-
-172.411
-
 Revision
-
-30
 
 2
 
@@ -2277,15 +2284,15 @@ per 01.01.2009
 Infolge der sofortigen Reduktion der Umwandlungssätze auf den 1. Januar 2009
 wird als Ausgleich bzw. Teilausgleich den aktiven versicherten Personen ab 51 Jahren per 1. Januar 2009 eine aus der Versicherungskasse finanzierte Einmaleinlage
 gewährt.
-Die individuelle Einlage wird in einem ersten Schritt wie folgt bestimmt: Die anwartschaftliche Altersrente im 65. Altersjahr, welche nach Standeskommissionsbeschluss über die Versicherungskasse vom 30. April 1999 resultieren würde, wird
-frankenmässig ermittelt. Falls die Altersrente im 65. Altersjahr nach dem Vorsorgereglement, gültig ab 1. Januar 2009, tiefer ausfällt, wird berechnet, welche Einmaleinlage notwendig ist, damit sich nach neuem Vorsorgereglement die frankenmässig
-gleich hohe anwartschaftliche Altersrente im 65. Altersjahr ergibt.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 31
 
 172.411
 
+Die individuelle Einlage wird in einem ersten Schritt wie folgt bestimmt: Die anwartschaftliche Altersrente im 65. Altersjahr, welche nach Standeskommissionsbeschluss über die Versicherungskasse vom 30. April 1999 resultieren würde, wird
+frankenmässig ermittelt. Falls die Altersrente im 65. Altersjahr nach dem Vorsorgereglement, gültig ab 1. Januar 2009, tiefer ausfällt, wird berechnet, welche Einmaleinlage notwendig ist, damit sich nach neuem Vorsorgereglement die frankenmässig
+gleich hohe anwartschaftliche Altersrente im 65. Altersjahr ergibt.
 In einem zweiten Schritt werden zur Berechnung der im ersten Schritt ermittelten
 individuellen Einlage das Alter sowie die Dienstjahre multiplikativ wie folgt berücksichtigt:
 Aktive versicherte Personen der Jahrgänge 1949 und älter erhalten die volle Einlage. Bei versicherten Personen mit den Jahrgängen 1959 und jünger besteht kein
@@ -2331,24 +2338,24 @@ dem Geburtsjahr.
 
 BVG-Alter
 
-Zinssatz zur Verzinsung des BVG-Altersguthabens (vgl. Anhang 5).
-
-BVG-Zinssatz
-
-Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom
-18. April 1984.
-
-BVV2
-
-Nach Inkrafttreten des Partnerschaftsgesetzes per 1. Januar 2007 umfasst der Begriff neben Ehegatten auch eingetragene Partner.
-
-Ehegatte
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
 32
+
+BVG-Zinssatz
+
+Zinssatz zur Verzinsung des BVG-Altersguthabens (vgl. Anhang 5).
+
+BVV2
+
+Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom
+18. April 1984.
+
+Ehegatte
+
+Nach Inkrafttreten des Partnerschaftsgesetzes per 1. Januar 2007 umfasst der Begriff neben Ehegatten auch eingetragene Partner.
 
 Erwerbsunfähigkeit
 
@@ -2410,16 +2417,16 @@ Unfall
 Unfall ist die plötzliche, nicht beabsichtigte schädigende Einwirkung eines ungewöhnlichen äusseren Faktors auf den menschlichen Körper, die eine Beeinträchtigung der körperlichen, geistigen oder psychischen Gesundheit oder den Tod zur
 Folge hat (Art. 4 ATSG).
 
-Unterdeckung
+Gesetzessammlung Appenzell I. Rh. – August 2010
+33
+
+172.411
 
 Eine Unterdeckung besteht, wenn am Bilanzstichtag das nach anerkannten
 Grundsätzen durch den Experten für berufliche Vorsorge berechnete versicherungstechnisch notwendige Vorsorgekapital (Spar- und Deckungskapital, inklusive Verstärkungen) nicht durch das dafür verfügbare Vorsorgevermögen (Aktiven zu
 Marktwerten abzüglich kaufmännische Verbindlichkeiten) gedeckt ist.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-33
-
-172.411
+Unterdeckung
 
 Bundesgesetz über die Unfallversicherung vom 20. März 1981 samt Ausführungsbestimmungen.
 
@@ -2447,7 +2454,7 @@ vom 3. Oktober 1994.
 
 WEFV
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -2631,7 +2638,7 @@ Total
 
 Der Übergang in die nächsthöhere Beitragsgruppe erfolgt jeweils am 1. Januar.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -2842,13 +2849,13 @@ Modellbeispiel:
 Die Abzugsfähigkeit des Einkaufs vom steuerbaren Einkommen ist von der
 versicherten Person selber bei den Steuerbehörden abzuklären.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
 36
 
-Anhang 3
+Anhang 31
 
 Einkauf in vorzeitige Pensionierung
 
@@ -2857,19 +2864,11 @@ Maximal mögliches Sonder-Sparkapital "Einkauf vorzeitige Pensionierung"
 in % des versicherten Jahreslohns
 
 Alter beim Einkauf
-Frauen
-
-Männer und Frauen
-
 ordentliches Rücktrittsalter
-
-Männer
 
 vorzeitiges Rücktrittsalter
 
 65
-
-64
 
 64
 
@@ -2887,8 +2886,6 @@ vorzeitiges Rücktrittsalter
 
 23
 
-22
-
 0%
 
 0%
@@ -2904,8 +2901,6 @@ vorzeitiges Rücktrittsalter
 0%
 
 24
-
-23
 
 1%
 
@@ -2923,8 +2918,6 @@ vorzeitiges Rücktrittsalter
 
 25
 
-24
-
 2%
 
 4%
@@ -2940,8 +2933,6 @@ vorzeitiges Rücktrittsalter
 18%
 
 26
-
-25
 
 3%
 
@@ -2959,8 +2950,6 @@ vorzeitiges Rücktrittsalter
 
 27
 
-26
-
 4%
 
 8%
@@ -2976,8 +2965,6 @@ vorzeitiges Rücktrittsalter
 36%
 
 28
-
-27
 
 5%
 
@@ -2995,8 +2982,6 @@ vorzeitiges Rücktrittsalter
 
 29
 
-28
-
 6%
 
 13%
@@ -3012,8 +2997,6 @@ vorzeitiges Rücktrittsalter
 55%
 
 30
-
-29
 
 7%
 
@@ -3031,8 +3014,6 @@ vorzeitiges Rücktrittsalter
 
 31
 
-30
-
 8%
 
 17%
@@ -3048,8 +3029,6 @@ vorzeitiges Rücktrittsalter
 75%
 
 32
-
-31
 
 9%
 
@@ -3067,8 +3046,6 @@ vorzeitiges Rücktrittsalter
 
 33
 
-32
-
 11%
 
 22%
@@ -3084,8 +3061,6 @@ vorzeitiges Rücktrittsalter
 96%
 
 34
-
-33
 
 12%
 
@@ -3103,8 +3078,6 @@ vorzeitiges Rücktrittsalter
 
 35
 
-34
-
 13%
 
 27%
@@ -3120,8 +3093,6 @@ vorzeitiges Rücktrittsalter
 117%
 
 36
-
-35
 
 14%
 
@@ -3139,8 +3110,6 @@ vorzeitiges Rücktrittsalter
 
 37
 
-36
-
 15%
 
 32%
@@ -3156,8 +3125,6 @@ vorzeitiges Rücktrittsalter
 139%
 
 38
-
-37
 
 17%
 
@@ -3175,8 +3142,6 @@ vorzeitiges Rücktrittsalter
 
 39
 
-38
-
 18%
 
 38%
@@ -3192,8 +3157,6 @@ vorzeitiges Rücktrittsalter
 162%
 
 40
-
-39
 
 19%
 
@@ -3211,8 +3174,6 @@ vorzeitiges Rücktrittsalter
 
 41
 
-40
-
 21%
 
 43%
@@ -3228,8 +3189,6 @@ vorzeitiges Rücktrittsalter
 187%
 
 42
-
-41
 
 22%
 
@@ -3247,8 +3206,6 @@ vorzeitiges Rücktrittsalter
 
 43
 
-42
-
 24%
 
 49%
@@ -3264,8 +3221,6 @@ vorzeitiges Rücktrittsalter
 212%
 
 44
-
-43
 
 25%
 
@@ -3283,8 +3238,6 @@ vorzeitiges Rücktrittsalter
 
 45
 
-44
-
 26%
 
 55%
@@ -3300,8 +3253,6 @@ vorzeitiges Rücktrittsalter
 238%
 
 46
-
-45
 
 28%
 
@@ -3319,8 +3270,6 @@ vorzeitiges Rücktrittsalter
 
 47
 
-46
-
 29%
 
 61%
@@ -3336,8 +3285,6 @@ vorzeitiges Rücktrittsalter
 265%
 
 48
-
-47
 
 31%
 
@@ -3355,8 +3302,6 @@ vorzeitiges Rücktrittsalter
 
 49
 
-48
-
 33%
 
 68%
@@ -3372,8 +3317,6 @@ vorzeitiges Rücktrittsalter
 293%
 
 50
-
-49
 
 34%
 
@@ -3391,8 +3334,6 @@ vorzeitiges Rücktrittsalter
 
 51
 
-50
-
 36%
 
 74%
@@ -3408,8 +3349,6 @@ vorzeitiges Rücktrittsalter
 322%
 
 52
-
-51
 
 38%
 
@@ -3427,8 +3366,6 @@ vorzeitiges Rücktrittsalter
 
 53
 
-52
-
 39%
 
 82%
@@ -3444,8 +3381,6 @@ vorzeitiges Rücktrittsalter
 353%
 
 54
-
-53
 
 41%
 
@@ -3463,8 +3398,6 @@ vorzeitiges Rücktrittsalter
 
 55
 
-54
-
 43%
 
 89%
@@ -3480,8 +3413,6 @@ vorzeitiges Rücktrittsalter
 385%
 
 56
-
-55
 
 45%
 
@@ -3499,8 +3430,6 @@ vorzeitiges Rücktrittsalter
 
 57
 
-56
-
 46%
 
 96%
@@ -3517,8 +3446,6 @@ vorzeitiges Rücktrittsalter
 
 58
 
-57
-
 48%
 
 100%
@@ -3533,11 +3460,7 @@ vorzeitiges Rücktrittsalter
 
 435%
 
-370%
-
 59
-
-58
 
 50%
 
@@ -3549,9 +3472,9 @@ vorzeitiges Rücktrittsalter
 
 295%
 
-60
+370%
 
-59
+60
 
 52%
 
@@ -3563,11 +3486,7 @@ vorzeitiges Rücktrittsalter
 
 307%
 
-244%
-
 61
-
-60
 
 54%
 
@@ -3575,9 +3494,9 @@ vorzeitiges Rücktrittsalter
 
 176%
 
-62
+244%
 
-61
+62
 
 56%
 
@@ -3585,17 +3504,13 @@ vorzeitiges Rücktrittsalter
 
 183%
 
-121%
-
 63
-
-62
 
 58%
 
-64
+121%
 
-63
+64
 
 60%
 
@@ -3607,10 +3522,11 @@ Tabellenwert für Alter 52:
 122%
 Vollständiger Auskauf der Rentenkürzung:
 122% x Fr. 40'000.-Fr.
-48'000.-Die Abzugsfähigkeit des Einkaufs vom steuerbaren Einkommen ist von der versicherten Person selber bei den Steuerbehörden
-abzuklären.
+48'000.-Die Abzugsfähigkeit des Einkaufs vom steuerbaren Einkommen ist von der versicherten Person selber bei den Steuerbehörden abzuklären.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+1 Abgeändert durch StKB vom 29. Juni 2010 (Inkrafttreten: 1. August 2010).
+
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -4241,7 +4157,7 @@ Einkauf
 
 100%
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -4337,7 +4253,7 @@ Der Umwandlungssatz kann jederzeit von der Verwaltungskommission überprüft
 und auf den 1. Januar eines Geschäftsjahres angepasst werden. Bei der Bestimmung des Umwandlungssatzes wird das Alter der versicherten Person auf Jahr und
 Monate genau berechnet (Interpolation).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -4388,13 +4304,13 @@ Unterschrift Ehegatte:
 
 ..................................................
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
-Anhang 7
-
 40
+
+Anhang 71
 
 Erklärung über die Verteilung des Todesfallkapitals
 
@@ -4409,12 +4325,12 @@ b. Natürliche Personen, die von der versicherten Person zum Zeitpunkt ihres Tod
 hat oder die für den Unterhalt eines oder mehrerer gemeinsamer Kinder aufkommen muss; bei deren Fehlen
 
 c. Die Kinder, sofern diese nicht schon
-unter Ziff. b fallen; bei deren Fehlen
+unter lit. a fallen; bei deren Fehlen
 
 Anspruchsberechtigte
 Personen
 
-Quote *
+Quote*
 (in % / in
 Fr.)
 
@@ -4472,7 +4388,9 @@ Ort / Datum und Unterschrift:
 
 ................................................................
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+1 Abgeändert durch StKB vom 29. Juni 2010 (Inkrafttreten: 1. August 2010).
+
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -4518,7 +4436,7 @@ Unterschrift und Name des Antragstellers:
 
 Unterschrift des Lebenspartners:..................................................................................
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 172.411
 
@@ -4641,7 +4559,7 @@ Ehescheidung
 19
 Vorbezug oder Verpfändung zur Finanzierung von Wohneigentum 19
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2010
 43
 
 172.411
