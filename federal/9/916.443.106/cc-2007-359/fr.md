@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2010-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100716-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 16 juillet 2010)
+du 16 mai 2007 (Etat le 1er août 2010)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -247,7 +247,8 @@ du 6 juillet 2009 (RO 2009 3533), du 7 oct. 2009 (RO 2009 5193), du 5 nov. 2009
 du 10 déc. 2009 (RO 2009 6853), du 21 déc. 2009 (RO 2009 7095), du 16 fév. 2010
 (RO 2010 671), du 30 mars 2010 (RO 2010 1441), du 3 mai 2010 (RO 2010 1875), du 15
 juin 2010 (RO 2010 2797 2801), du 21 juin 2010 (RO 2010 2859), du 28 juin 2010 (RO
-2010 2981) et du 15 juillet 2010, en vigueur depuis le 16 juillet 2010 (RO 2010 3321).
+2010 2981), du 15 juillet 2010 (RO 2010 3321) et du 20 juillet 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3323).
 
 Ordonnance sur les contrôles OITE
 
@@ -526,10 +527,6 @@ de micro-organismes pathogènes spécifiés peuvent être importés et transiter
 applicables en matière de certification vétérinaire, et modifiant
 les décisions 93/342/CEE, 2000/585/CE et 2003/812/CE
 (JO L 295 du 25.10.2006, p. 1)
-Décision 2004/432/CE de la Commission du 29 avril 2004
-concernant l’approbation des plans de surveillance des résidus
-présentés par les pays tiers conformément à la directive
-96/23/CE du Conseil
 
 8
 
@@ -541,6 +538,10 @@ Catégorie
 
 Texte législatif communautaire
 
+Décision 2004/432/CE de la Commission du 29 avril 2004
+concernant l’approbation des plans de surveillance des résidus
+présentés par les pays tiers conformément à la directive
+96/23/CE du Conseil
 (JO L 154 du 30.4.2004, p. 43)
 modifiée en dernier lieu par la décision 2010/327/UE de la
 Commission du 11 juin 2010 modifiant l’annexe de la décision
@@ -554,14 +555,12 @@ du Conseil du 3 octobre 2002 établissant des règles sanitaires
 applicables aux sous-produits animaux non destinés à la
 consommation humaine
 (JO L 273 du 10.10.2002, p. 1)
-modifié en dernier lieu par le Règlement (CE) no 596/2009 du
-Parlement européen et du Conseil du 18 juin 2009 portant
-adaptation à la décision 1999/468/CE du Conseil de certains
-actes soumis é la procédure visée à l’art. 251 du traité, en ce
-qui concerne la procédure de réglementation avec contrôle –
-Adaptation à la procédure de réglementation avec contrôle –
-Quatrième partie
-(JO L 188 du 18.7.2009, p. 14)
+modifié en dernier lieu par le règlement (UE) no 595/2010 de la
+Commission du 2 juillet 2010 modifiant les annexes VIII, X et
+XI du règlement (CE) no 1774/2002 du Parlement européen et
+du Conseil établissant des règles sanitaires applicables aux
+sous-produits animaux non destinés à la consommation humaine
+(JO L 173 du 8.7.2010, p. 1)
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -578,20 +577,17 @@ l’égard de l’ESB
 14. ...
 15. lait
 
-Décision 2004/438/CE de la Commission du 29 avril 2004
-arrêtant les conditions sanitaires et de police sanitaire ainsi que
-la certification vétérinaire requises à l’introduction dans la
-Communauté de lait traité thermiquement, de produits à base
-de lait et de lait cru destinés à la consommation humaine
-(JO L 154 du 30.04.2004, p. 73)
-modifiée en dernier lieu par la décision 2008/338/CE de la
-Commission du 24 avril 2008 portant modification de l’annexe
-I de la décision 2004/438/CE en ce qui concerne le lait cru et
-les produits à base de lait cru en provenance d’Australie ainsi
-que le lait et les produits à base de lait en provenance de
-Serbie, et actualisant dans cette annexe la rubrique concernant
-la Suisse
-(JO L 115 du 29.4.2008, p. 35)
+Règlement (UE) no 605/2010 de la Commission du 2 juillet
+2010 arrêtant les conditions sanitaires et de police sanitaire
+ainsi que les exigences en matière de certification vétérinaire
+pour l’introduction dans l’Union européenne de lait cru et de
+produits laitiers destinés à la consommation humaine
+(JO L 175 du 10.7.2010, p. 1)
+Décision 2004/432/CE de la Commission du 29 avril 2004
+concernant l’approbation des plans de surveillance des résidus
+présentés par les pays tiers conformément à la directive
+96/23/CE du Conseil
+(JO L 154 du 30.4.2004, p. 43)
 
 9
 
@@ -603,11 +599,6 @@ Agriculture
 
 Texte législatif communautaire
 
-Décision 2004/432/CE de la Commission du 29 avril 2004
-concernant l’approbation des plans de surveillance des résidus
-présentés par les pays tiers conformément à la directive
-96/23/CE du Conseil
-(JO L 154 du 30.4.2004, p. 43)
 modifiée en dernier lieu par la décision 2010/327/UE de la
 Commission du 11 juin 2010 modifiant l’annexe de la décision
 2004/432/CE concernant l’approbation des plans de surveillance des résidus présentés par les pays tiers conformément à la
@@ -1032,17 +1023,10 @@ aux conditions de police sanitaire régissant les mouvements
 d’équidés et les importations d’équidés en provenance des
 pays tiers
 (JO L 224 du 18.8.1990, p. 42)
-modifiée en dernier lieu par la directive 2008/73/CE du
-Conseil du 15 juillet 2008 simplifiant les procédures
-d’établissement des listes et de publication de l’information
-dans les domaines vétérinaire et zootechnique, et modifiant
-les directives 64/432/CEE, 77/504/CEE, 88/407/CEE,
-88/661/CEE, 89/361/CEE, 89/556/CEE, 90/426/CEE,
-90/427/CEE, 90/428/CEE, 90/429/CEE, 90/539/CEE,
-91/68/CEE, 91/496/CEE, 92/35/CEE, 92/65/CEE, 92/66/CEE,
-92/119/CEE, 94/28/CE, 2000/75/CE, la décision 2000/258/CE
-et les directives 2001/89/CE, 2002/60/CE et 2005/94/CE
-(JO L 219 du 14.8.2008, p. 40)
+rectifiée par le rectificatif à la directive 90/426/CEE du
+Conseil du 26 juin 1990 relative aux conditions de police
+sanitaire régissant les mouvements d’équidés et les importations d’équidés en provenance des pays tiers
+(JO L 172 du 7.7.2010, p. 5)
 Décision 2010/57/UE de la Commission du 3 février 2010
 établissant des garanties sanitaires pour le transit des équidés
 transportés à travers les territoires mentionnés à l’annexe I de
@@ -1067,16 +1051,6 @@ Communauté de chevaux enregistrés en provenance d’Afrique
 du Sud
 (JO L 235 du 2.9.2008, p. 16)
 
-16
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif communautaire
-
 4. chevaux enregistrés
 en vue des courses,
 de la compétition et de
@@ -1087,6 +1061,17 @@ relative aux conditions sanitaires et à la certification sanitaire
 requises pour la réadmission de chevaux enregistrés en vue des
 courses, de la compétition et de manifestations culturelles
 après exportation temporaire
+
+16
+
+Ordonnance sur les contrôles OITE
+
+Catégorie
+
+916.443.106
+
+Texte législatif communautaire
+
 (JO L 86 du 6.4.1993, p. 1)
 modifiée en dernier lieu par la décision 2010/266/UE de la
 Commission du 30 avril 2010 modifiant les décisions
@@ -1094,7 +1079,6 @@ Commission du 30 avril 2010 modifiant les décisions
 qui concerne l’importation de chevaux enregistrés en provenance de certaines parties de la Chine et adaptant certaines
 dénominations de pays tiers
 (JO L 117 du 11.5.2010, p. 85)
-
 5. équidés de boucherie
 
 Décision 93/196/CEE de la Commission du 5 février 1993,
@@ -1134,6 +1118,9 @@ jour; œufs à couver; œufs
 exempts de microorganismes pathogènes
 spécifiés; viandes, viandes
 hachées et séparées mécaniquement de volailles, y
+compris viandes de ratites et
+de gibier à plumes sauvage,
+œufs et ovoproduits
 
 Règlement (CE) no 798/2008 de la Commission du 8 août
 2008 établissant une liste des pays tiers, territoires, zones ou
@@ -1153,9 +1140,6 @@ Agriculture
 
 Texte législatif communautaire
 
-compris viandes de ratites et
-de gibier à plumes sauvage,
-œufs et ovoproduits
 modifié en dernier lieu par le règlement (CE) no 332/2010 de
 la Commission du 22 avril 2010 modifiant les données relatives à Israël dans la liste de pays tiers, de territoires, de zones
 ou de compartiments figurant à l’annexe I du règlement (CE)
@@ -1278,8 +1262,9 @@ les directives 64/432/CEE, 77/504/CEE, 88/407/CEE,
 88/661/CEE, 89/361/CEE, 89/556/CEE, 90/426/CEE,
 90/427/CEE, 90/428/CEE, 90/429/CEE, 90/539/CEE,
 91/68/CEE, 91/496/CEE, 92/35/CEE, 92/65/CEE, 92/66/CEE,
-92/119/CEE, 94/28/CE, 2000/75/CE, la décision 2000/258/CE
-et les directives 2001/89/CE, 2002/60/CE et 2005/94/CE
+92/119/CEE, 94/28/CE, 2000/75/CE, la décision
+2000/258/CE et les directives 2001/89/CE, 2002/60/CE et
+2005/94/CE
 (JO L 219 du 14.8.2008, p. 40)
 
 19
@@ -1305,11 +1290,11 @@ modifié en dernier lieu par le règlement (UE) no 239/2010 de
 la Commission du 22 mars 2010 modifiant le règlement (CE)
 no 318/2007 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans la Communauté et les conditions de quarantaine qui leur sont applicables
 (JO L 75 du 23.3.2010, p. 18)
-Décision 2007/25/CE de la Commission du 22 décembre 2006
-relative à certaines mesures de protection en relation avec
-l’influenza aviaire hautement pathogène et l’introduction dans
-la Communauté d’oiseaux de compagnie accompagnant leur
-propriétaire
+Décision 2007/25/CE de la Commission du 22 décembre
+2006 relative à certaines mesures de protection en relation
+avec l’influenza aviaire hautement pathogène et l’introduction
+dans la Communauté d’oiseaux de compagnie accompagnant
+leur propriétaire
 (JO L 8 du 13.1.2007, p. 29)
 modifiée en dernier lieu par la décision 2009/818/CE de la
 Commission du 6 novembre 2009 modifiant les décisions
@@ -1354,9 +1339,6 @@ d’estomacs, vessies et boyaux traités destinés à la
 consommation humaine en provenance de pays tiers et
 abrogeant la décision 2005/432/CE
 (JO L 312 du 30.11.2007, p. 49)
-modifiée en dernier lieu par la décision 2009/864/CE de la
-Commission du 30 novembre 2009 modifiant la décision
-2007/777/CE de la Commission en ce qui concerne les importations vers la Communauté de lanières de viande séchée
 
 20
 
@@ -1368,7 +1350,12 @@ Catégorie
 
 Texte législatif communautaire
 
-provenant d’Uruguay et de certaines parties d’Afrique du Sud
+modifiée en dernier lieu par la décision 2009/864/CE de la
+Commission du 30 novembre 2009 modifiant la décision
+2007/777/CE de la Commission en ce qui concerne les
+importations vers la Communauté de lanières de viande
+séchée provenant d’Uruguay et de certaines parties d’Afrique
+du Sud
 (JO L 314 du 1.12.2009, p. 97)
 24. préparations de viandes
 
@@ -1389,7 +1376,7 @@ consommation humaine,
 collagène et matières
 premières pour la production de gélatine et collagène
 destinés à la consommation
-humaine
+7humaine
 
 Règlement (CE) no 2074/2005 de la Commission du
 5 décembre 2005 établissant les mesures d’application
@@ -1411,36 +1398,29 @@ humaine
 
 25. lait
 
-Décision 2004/438/CE de la Commission du 29 avril 2004
-arrêtant les conditions sanitaires et de police sanitaire ainsi
-que la certification vétérinaire requises à l’introduction dans
-la Communauté de lait traité thermiquement, de produits à
-base de lait et de lait cru destinés à la consommation humaine
-(JO L 154 du 30.4.2004, p. 76)
-modifiée en dernier lieu par la Décision 2008/338/CE de la
-Commission du 24 avril 2008 portant modification de
-l’annexe I de la décision 2004/438/CE en ce qui concerne le
-lait cru et les produits à base de lait cru en provenance
-d’Australie ainsi que le lait et les produits à base de lait en
-provenance de Serbie, et actualisant dans cette annexe la
-rubrique concernant la Suisse
-(JO L 115 du 29.4.2008, p. 35)
-
-21
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif communautaire
+Règlement (UE) no 605/2010 de la Commission du 2 juillet
+2010 arrêtant les conditions sanitaires et de police sanitaire
+ainsi que les exigences en matière de certification vétérinaire
+pour l’introduction dans l’Union européenne de lait cru et de
+produits laitiers destinés à la consommation humaine
+(JO L 175 du 10.7.2010, p. 1)
 
 26. boyaux d’animaux
 
 Décision 2003/779/CE de la Commission du 31 octobre 2003
 établissant les conditions sanitaires et la certification
 vétérinaire requises à l’importation de boyaux d’animaux en
+
+21
+
+916.443.106
+
+Catégorie
+
+Agriculture
+
+Texte législatif communautaire
+
 provenance de pays tiers
 (JO L 285 01.11.2003, p. 38)
 modifiée en dernier lieu par la décision 2004/414/CE
@@ -1449,7 +1429,6 @@ de la Commission du 28 avril 2004 modifiant la décision
 certification vétérinaire pour les boyaux d’animaux en transit
 ou temporairement entreposés dans la Communauté
 (JO L 151 du 30.4.2004, p. 65)
-
 27. sous-produits animaux
 
 Règlement (CE) no 1774/2002 du Parlement Européen et du
@@ -1457,14 +1436,12 @@ Conseil du 3 octobre 2002 établissant des règles sanitaires
 applicables aux sous-produits animaux non destinés à la
 consommation humaine
 (JO L 273 du 10.10.2002, p. 1)
-modifié en dernier lieu par le Règlement (CE) no 596/2009 du
-Parlement européen et du Conseil du 18 juin 2009 portant
-adaptation à la décision 1999/468/CE du Conseil de certains
-actes soumis é la procédure visée à l’art. 251 du traité, en ce
-qui concerne la procédure de réglementation avec contrôle –
-Adaptation à la procédure de réglementation avec contrôle –
-Quatrième partie
-(JO L 188 du 18.7.2009, p. 14)
+modifié en dernier lieu par le règlement (UE) no 595/2010 de la
+Commission du 2 juillet 2010 modifiant les annexes VIII, X et
+XI du règlement (CE) no 1774/2002 du Parlement européen et
+du Conseil établissant des règles sanitaires applicables aux
+sous-produits animaux non destinés à la consommation humaine
+(JO L 173 du 8.7.2010, p. 1)
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -1497,6 +1474,9 @@ Commission du 15 avril 2010 modifiant le règlement (CE)
 no 1251/2008 en ce qui concerne les exigences applicables à la
 mise sur le marché et à l’importation de lots d’animaux
 d’aquaculture destinés à des États membres ou parties d’États
+membres faisant l’objet de mesures nationales approuvées par
+la décision 2010/221/UE
+(JO L 104 du 24.4.2010, p. 1)
 
 Ordonnance sur les contrôles OITE
 
@@ -1506,9 +1486,6 @@ Catégorie
 
 Texte législatif communautaire
 
-membres faisant l’objet de mesures nationales approuvées par
-la décision 2010/221/UE
-(JO L 104 du 24.4.2010, p. 1)
 Décision 2008/946/CE de la Commission du
 12 décembre 2008 portant application de la directive
 2006/88/CE du Conseil en ce qui concerne les exigences liées
@@ -1828,8 +1805,8 @@ Certificat sanitaire selon le modèle fixé à l’annexe X, chap. 10B du règle
 Certificat sanitaire selon le modèle fixé à l’annexe X, chap. 14A du règlement (CE) no 1774/2002 pour les importations de dérivés lipidiques non destinés à la consommation humaine et servant à des fins techniques;
 
 Introduite par le ch. II de l’O du DFE du 27 août 2008 (RO 2008 4443). Mise à jour selon
-le ch. I de l’O de l’OVF du 13 janv. 2009, en vigueur depuis le 18 janv. 2009
-(RO 2009 161 2010 797).
+le ch. I des O de l’OVF du 13 janv. 2009 (RO 2009 161, 2010 797) et du 20 juillet 2010,
+en vigueur depuis le 1er août 2010 (RO 2010 3323).
 JO L 273 du 10.10.2002, p. 1, modifié par le règlement (CE) no 829/2007 de la
 Commission du 28 juin 2007 modifiant les annexes I, II, VII, VIII, X et XI du règlement
 (CE) no 1774/2002 du Parlement européen et du Conseil établissant des règles sanitaires
@@ -1839,6 +1816,8 @@ JO L 191 du 21.7.2007, p. 1.
 Ordonnance sur les contrôles OITE
 
 19
+
+20
 
 916.443.106
 
@@ -1853,12 +1832,24 @@ Certificat sanitaire selon le modèle fixé à l’annexe X, chap. 4C, du règle
 l’exception du sérum d’équidés et des produits intermédiaires visés à l’art. 1
 du règlement (CE) no 2007/2006 de la Commission utilisés à des fins techniques19.
 
+9.
+
+Certificat sanitaire selon le modèle fixé à l’annexe X, chap. 18, du règlement
+(CE) no 1774/2002 pour les importations de cornes et de produits à base de
+corne (à l’exclusion de la farine de corne) ainsi que d’onglons et de produits
+à base d’onglons (à l’exclusion de la farine d’onglons), destinés à la production d’engrais organiques ou d’amendements et destinés à être expédiés vers
+l’Union européenne ou à transiter par l’Union européenne20.
+
 Règlement (CE) no 2007/2006 de la Commission du 22 déc. 2006 portant application
 du règlement (CE) no 1774/2002 du Parlement européen et du Conseil en ce qui concerne
 l’importation et le transit de certains produits intermédiaires dérivés de matières de
 catégorie 3 destinés à des utilisations techniques dans des dispositifs médicaux, des
 produits pour diagnostic in vitro et des réactifs de laboratoire et modifiant ce règlement,
 JO L 379, 28.12.2006, p. 98
+Règlement (UE) no 595/2010 de la Commission du 2 juillet 2010 modifiant les annexes
+VIII, X et XI du règlement (CE) no 1774/2002 du Parlement européen et du Conseil
+établissant des règles sanitaires applicables aux sous-produits animaux non destinés à la
+consommation humaine, JO L 173 du 8.7.2010, p. 1.
 
 29
 
@@ -1866,7 +1857,7 @@ JO L 379, 28.12.2006, p. 98
 
 Agriculture
 
-Annexe 420
+Annexe 421
 (art. 5b)
 
 Importation de produits animaux dans le trafic voyageurs
@@ -1959,7 +1950,7 @@ Tous
 
 11.
 
-20
+21
 
 30
 
