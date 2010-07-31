@@ -3,50 +3,21 @@ jurisdiction: "LU"
 number: "8"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/59154/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/59158/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11196"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-8
-
-Titel
-
-Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen
-und Ausländer und zum Asylgesetz
-
-Abkürzung
-Datum
-
-27. November 2009
-
-Inkrafttreten
-
-1. Januar 2010
-
-Fundstelle
-
-G 2009 419
-
-Änderungen
-Rechtstext
-
-HTML
-
-PDF (101KB)
-
-SRL Nr. 8
+Nr. 8
 Verordnung
 zum Einführungsgesetz zum Bundesgesetz
 über die Ausländerinnen und Ausländer
 und zum Asylgesetz
-vom 27. November 2009*
+vom 27. November 2009* (Stand 1. August 2010)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 1 Absatz 2 des Organisationsgesetzes vom 13. Mai 19951, § 27 des Einführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer vom
+gestützt auf § 1 Absatz 2 des Organisationsgesetzes vom 13. Mai 1995 1, § 27 des Einführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer vom
 14. September 20092 sowie auf § 13 Absatz 1 des Gebührengesetzes vom 14. September
 19933,
 auf Antrag des Justiz- und Sicherheitsdepartementes,
@@ -74,18 +45,24 @@ SR 142.31. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 2
 
+Nr. 8
+
 §2
 
-Nr. 8
 Amt für Migration
-
 Das Amt für Migration ist die zuständige kantonale Behörde gemäss AuG und AsylG
 sowie gemäss deren Ausführungserlassen, soweit nicht ausdrücklich eine andere Behörde als zuständig bezeichnet ist.
+
+§ 2a6
+
+Ansprechstelle für Integrationsfragen
+Kantonale Ansprechstelle für Integrationsfragen gemäss Artikel 57 Absatz 3 AuG und
+§ 5 des Einführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer
+vom 14. September 20097 ist die Fachstelle Gesellschaftsfragen der Dienststelle Soziales und Gesellschaft.
 
 §3
 
 Gemeinde
-
 Die Gemeinde
 a. führt eine Kontrolle über die Ausländerinnen und Ausländer, die sich in der Gemeinde aufhalten, soweit keine besonderen Regelungen bestehen,
 b. sorgt dafür, dass sich die Ausländerinnen und Ausländer rechtzeitig anmelden und
@@ -97,50 +74,57 @@ II. Verfahren
 §4
 
 Anmeldung
-
 Ausländerinnen und Ausländer, die eine Anwesenheitsbewilligung erhalten wollen, haben sich gemäss den Vorschriften des Ausländerrechts innert 14 Tagen bei der Gemeinde anzumelden.
 
 §5
+
 Einreichung der Gesuche
 Gesuche für eine Anwesenheitsbewilligung sind dem Amt für Migration einzureichen.
+
 §6
 
 Wirtschaftliche Begutachtung
-
 Bei der Behandlung von Gesuchen ist dem gesamten volkswirtschaftlichen Interesse
 sowie den wirtschaftlichen Besonderheiten und Bedürfnissen innerhalb der einzelnen
 Erwerbszweige und Regionen Rechnung zu tragen.
 
-§7
+6
+7
 
-Rechtsverweis
-
-Im Asylbereich richtet sich das Verfahren nach der Asylgesetzgebung.
+Eingefügt durch Änderung vom 6. Juli 2010, in Kraft seit dem 1. August 2010 (G 2010 125).
+SRL Nr. 7
 
 Nr. 8
 
 3
 
+§7
+
+Rechtsverweis
+Im Asylbereich richtet sich das Verfahren nach der Asylgesetzgebung.
+
 III. Härtefallkommission
 §8
 
 Aufgaben
-
-1
-
 Die Kommission für Härtefälle im Asylwesen (Härtefallkommission) prüft auf Gesuch
 der Betroffenen, des Amtes für Migration oder des Justiz- und Sicherheitsdepartementes, ob bei einem Asylbewerber oder bei einer Asylbewerberin oder einem vorläufig
 aufgenommenen Ausländer oder einer vorläufig aufgenommenen Ausländerin ein Härtefall nach Artikel 14 Absatz 2 AsylG vorliegt und stellt dem Amt für Migration oder dem
 Justiz- und Sicherheitsdepartement Antrag.
+1
+
 2
 
 Die Kommission prüft zudem auf Ersuchen der Betroffenen, des Amtes für Migration
 oder des Justiz- und Sicherheitsdepartementes, ob die Voraussetzungen für die Umwandlung einer vorläufigen Aufnahme in eine humanitäre Aufenthaltsbewilligung nach
 Artikel 84 Absatz 5 AuG in Verbindung mit Artikel 30 Absatz 1b AuG erfüllt sind, und
 stellt dem Amt für Migration oder dem Justiz- und Sicherheitsdepartement Antrag.
+
 3
+
 Das Justiz- und Sicherheitsdepartement und das Amt für Migration können der Kommission weitere Fälle aus dem Asylbereich zur Prüfung und Antragstellung unterbreiten,
 welche als Härtefälle in Frage kommen.
+
 4
 
 Die Härtefallkommission wird vom Regierungsrat gewählt.
@@ -151,54 +135,52 @@ IV. Gebühren
 Erhebung
 Die Erhebung der Gebühren richtet sich nach der Verordnung über die Gebühren zum
 Bundesgesetz über die Ausländerinnen und Ausländer (Gebührenverordnung AuG) vom
-24. Oktober 20076 und dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 19827.
+24. Oktober 2007 8 und dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 19829.
 1
 
 2
 Die Gebühren für ein kantonales Verfahren dürfen die Höchstansätze von Artikel 8 der
 Gebührenverordnung AuG nicht übersteigen.
 
-§ 10
-
-Höhe
-
-1
-
-Das Amt für Migration und die Gemeinden beziehen die Höchstgebühren nach der Gebührenverordnung AuG.
-2
-
-a.
-6
-7
-
-Sie beziehen zudem für
-die Ausstellung einer Bestätigung
+8
+9
 
 SR 142.209. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 SRL Nr. 681
 
-Fr. 30.–
-
 4
-b.
-c.
-d.
-e.
-f.
-g.
-
-h.
 
 Nr. 8
+
+§ 10
+
+Höhe
+Das Amt für Migration und die Gemeinden beziehen die Höchstgebühren nach der Gebührenverordnung AuG.
+
+1
+
+2
+
+Sie beziehen zudem für
+a.
+die Ausstellung einer Bestätigung
+b.
 die Visierung eines Einladungsschreibens
+c.
 die Erteilung von einfachen schriftlichen Auskünften
+d.
 den Widerruf von Bewilligungen, den Erlass von Wegweisungsverfügungen oder deren Androhung
+e.
 die Edition von Akten an Rechtsvertreterinnen und -vertreter
+f.
 eine Verwarnung
+g.
 schriftliche Auskunftserteilungen und Stellungnahmen mit erheblichem Aufwand, wenn der Anfrager oder die Anfragerin ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitaufwand, pro
 Stunde
+h.
 die Erledigterklärung infolge Rückzugs des Gesuchs
 
+Fr. 30.–
 Fr. 50.–
 Fr. 30.–
 Fr. 350.–
@@ -210,7 +192,7 @@ Fr. 50.–
 
 3
 
-Die Gemeinde bezieht zudem für weitere Tätigkeiten die Gebühren nach der Verordnung über den Gebührenbezug der Gemeinden vom 16. Dezember 20038.
+Die Gemeinde bezieht zudem für weitere Tätigkeiten die Gebühren nach der Verordnung über den Gebührenbezug der Gemeinden vom 23. November 201010.
 4
 
 Für Verfügungen und Dienstleistungen, die auf Ersuchen hin dringlich oder ausserhalb
@@ -221,14 +203,20 @@ V. Schlussbestimmungen
 § 11
 
 Aufhebung eines Erlasses
-
 Die Verordnung zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer
-und zum Asylgesetz vom 12. Dezember 20009 wird aufgehoben.
+und zum Asylgesetz vom 12. Dezember 200011 wird aufgehoben.
+
+10
+11
+
+SRL Nr. 687 (G 2010 296)
+G 2000 425 (SRL Nr. 7)
+
+Nr. 8
 
 § 12
 
 Inkrafttreten
-
 Die Verordnung tritt am 1. Januar 2010 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 27. November 2009
@@ -236,8 +224,4 @@ Im Namen des Regierungsrates
 Der Präsident: Max Pfister
 Der Staatsschreiber: Markus Hodel
 
-8
-9
-
-SRL Nr. 687
-G 2000 425 (SRL Nr. 7)
+5
