@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/829"
 title: "Verordnung vom 22. November 2006 über die Organisation des öffentlichen Beschaffungswesens des Bundes (Org-VöB)"
 short: "Org-VöB"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/829/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-829-20100101-de-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/829/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-829-20100801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Organisation des öffentlichen Beschaffungswesens
 des Bundes
 (Org-VöB)1
-vom 22. November 2006 (Stand am 1. Januar 2010)
+vom 22. November 2006 (Stand am 1. August 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absätze 2 und 3 sowie 47 Absatz 2 des Regierungs- und
@@ -29,27 +29,21 @@ Art. 1
 
 Gegenstand und Geltungsbereich
 
-1 Diese
+1 Diese Verordnung regelt die Aufgaben und Zuständigkeiten im öffentlichen Be-
 
-Verordnung regelt die Aufgaben und Zuständigkeiten im öffentlichen
-Beschaffungswesen der Bundesverwaltung.
+schaffungswesen der Bundesverwaltung.
+2 Sie gilt für die Einheiten der zentralen und der dezentralen Bundesverwaltung nach
 
-2 Sie gilt für die Einheiten der zentralen und der dezentralen Bundesverwaltung;
-
-ausgenommen sind die Verwaltungseinheiten, die sowohl über eigene Rechtspersönlichkeit als auch eigene Rechnung verfügen.
+den Artikeln 7 und 7a Absatz 1 Buchstaben a und b der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 19985.6
 3 Sie gilt nicht für die Beschaffung von Bauleistungen; diese richtet sich nach der
 
-Verordnung vom 14. Dezember 19985 über das Immobilienmanagement und die
+Verordnung vom 14. Dezember 19987 über das Immobilienmanagement und die
 Logistik des Bundes.
 Art. 2
 
 Begriffe
 
 In dieser Verordnung bedeuten:
-a.
-
-zentrale Beschaffungsstelle: Organisationseinheit, die Güter und Dienstleistungen, die die Bundesverwaltung zur Erfüllung ihrer Aufgaben benötigt,
-zentral beschafft;
 
 AS 2006 5613
 1
@@ -63,6 +57,11 @@ SR 172.056.1
 Fassung gemäss Ziff. III 2 der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
 5
+SR 172.010.1
+6
+Fassung gemäss Anhang 3 Ziff. 3 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+7
 [AS 1999 1167, 2000 1227 Anhang Ziff. II 3, 2002 2047, 2003 4501 Anhang 2 Ziff. 1
 5047 Anhang Ziff. II 1, 2004 305 Anhang Ziff. II 2, 2005 481, 2006 5613 Art. 30 Abs. 2
 Ziff. 2, 2007 2819 5957 Anhang 4 Ziff. II 1. AS 2008 6279 Art. 42]. Siehe heute: die V
@@ -71,12 +70,17 @@ vom 5. Dez. 2008 (SR 172.010.21).
 1
 
 172.056.15
-b.
 
 Weisungen an die Verwaltung
 
-Bedarfsstelle: Organisationseinheit, die Güter und Dienstleistungen zur
-Erfüllung ihrer Aufgaben benötigt.
+a.
+
+zentrale Beschaffungsstelle: Organisationseinheit, die Güter und Dienstleistungen, die die Bundesverwaltung zur Erfüllung ihrer Aufgaben benötigt,
+zentral beschafft;
+
+b.
+
+Bedarfsstelle: Organisationseinheit, die Güter und Dienstleistungen zur Erfüllung ihrer Aufgaben benötigt.
 
 2. Kapitel:
 Zentrale Beschaffung von Gütern und Dienstleistungen
@@ -547,11 +551,11 @@ Entscheid über Schadenersatzbegehren
 
 1 Für den Erlass von Verfügungen über Schadenersatzbegehren nach dem BöB ist
 
-das EFD zuständig. Es konsultiert vorgängig die Dienststelle, die für den vom Schadenersatzbegehren betroffenen Bereich zuständig ist.6
+das EFD zuständig. Es konsultiert vorgängig die Dienststelle, die für den vom Schadenersatzbegehren betroffenen Bereich zuständig ist.8
 2 Die Eidgenössische Zollverwaltung ist in ihrem Geschäftsbereich zuständig für
 
 Verfügungen über Ansprüche unter 10 000 Franken.
-6
+8
 
 8
 
@@ -582,7 +586,7 @@ Art. 25
 Einsatz der Mittel
 
 Finanzielle Verpflichtungen dürfen erst eingegangen werden, wenn die erforderlichen Kredite gesprochen sind.
-Art. 267
+Art. 269
 
 Aufbewahrung der Unterlagen
 
@@ -607,7 +611,7 @@ Vollzug
 schen Massnahmen für die Überwachung des öffentlichen Beschaffungswesens in
 ihrem Zuständigkeitsbereich bis zum 1. Januar 2008 um.
 
-7
+9
 
 Fassung gemäss Ziff. III 2 der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
@@ -633,41 +637,31 @@ Aufhebung und Änderung bisherigen Rechts
 a.
 
 die Verordnung des Eidgenössischen Finanzdepartements vom 1. Oktober
-19998 über die Koordination von Dienstleistungsaufträgen unter Anwendung
-von Rahmentarifen;
+199910 über die Koordination von Dienstleistungsaufträgen unter Anwendung von Rahmentarifen;
 
 b.
 
 das Einkaufsstellenverzeichnis der Bundesverwaltung des EFD vom
-1. Januar 19909.
+1. Januar 199011.
 
 2 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Verordnung vom 11. Dezember 199510 über das öffentliche Beschaffungswesen
-(VoeB)
-Art. 58, 59, 59a, 60–68
-Aufgehoben
-2. Verordnung vom 14. Dezember 199811 über das Immobilienmanagement und
-die Logistik des Bundes (VILB)
-Art. 18, 19 Abs. 1–5 und 20
-Aufgehoben
+…12
 Art. 31
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-8
-9
 10
 11
+12
 
 10
 
 In der AS nicht veröffentlicht.
 In der AS nicht veröffentlicht.
-SR 172.056.11
-[AS 1999 1167]. Siehe heute: die V vom 5. Dez. 2008 (SR 172.010.21).
+Die Änderungen können unter AS 2006 5613 konsultiert werden.
 
 172.056.15
 
