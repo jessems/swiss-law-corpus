@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2010-03-30"
-source: "https://www.lexfind.ch/tolv/3247/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/3248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 1
 
 411.012
@@ -56,13 +56,13 @@ vorgesehenen Kinder spätestens bis Ende März beim Schulrat an.
 
 1 Mit Revisionen vom 7. Dezember 2005, 30. August 2006, 27. September 2006, 27. Juni 2007,
 28. November 2007, 16. Januar 2008, 16. April 2008, 18. Juni 2008, 5. November 2008, 11. Februar
-2009, 18. März 2009, 28. Oktober 2009 und 30. März 2010.
+2009, 18. März 2009, 28. Oktober 2009, 13. Januar 2010 und 30. März 2010.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Verfahren zur
 Aufnahme
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
@@ -130,7 +130,7 @@ Am Anfang der ersten Einführungsklasse werden zusätzliche Programme zur indivi
 Gegen Ende der zweiten Einführungsklasse wird ein Übungsprogramm zur Vorbereitung auf den Übertritt in eine zweite Klasse durchgeführt. Es wird auf vermehrte
 Selbständigkeit und raschere Arbeitsweise geachtet.
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 3
 
 411.012
@@ -189,7 +189,7 @@ Testergebnisse mit der Begründung für den Antrag auf die Einweisung in die Vor
 Verfahren zur
 Aufnahme
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
@@ -258,7 +258,7 @@ Die Inhaber der elterlichen Sorge oder die Kindergärtnerin, letztere nach Orien
 Die Lehrkraft hat die Möglichkeit, nach Orientierung der Inhaber der elterlichen
 Sorge, beim Schulrat ein Kind zur Einteilung in die Kleinklasse anzumelden.
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 5
 
 411.012
@@ -322,7 +322,7 @@ Schulgemeinde Oberegg eine Integrative Schulungsform führt.
 
 Geltungsbereich
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
@@ -369,7 +369,7 @@ Veränderungen in der Stundentafel vorgenommen werden. Grundvoraussetzung ist
 die pädagogische Begründung und die organisatorische Machbarkeit einer solchen
 Massnahme.
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 7
 
 411.012
@@ -445,7 +445,7 @@ den Erziehungsauftrag von Art. 2 Abs. 3 SchG nicht erfüllen.
 
 Entzug der Bewilligung
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
@@ -512,7 +512,7 @@ zur Verfügung zu halten.
 
 Diese Schulen unterstehen der ordentlichen Aufsicht durch die Behörden.
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 9
 
 411.012
@@ -567,7 +567,7 @@ Die institutionelle Lehrerfortbildung der Innerrhoder Lehrkräfte geschieht in Z
 
 Koordination
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
@@ -631,7 +631,7 @@ ist unter Beilage des Budgets eine Bewilligung der Landesschulkommission einzuho
 1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006.
 2 Angefügt (Abs. 4) durch LdsKB vom 28. November 2007.
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 11
 
 411.012
@@ -694,7 +694,7 @@ a) erfüllte Fortbildungspflicht;
 
 Voraussetzungen
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
@@ -755,7 +755,7 @@ der aufnehmenden Schulgemeinde wird mit dem ordentlichen Ansatz subventioniert.
 
 Bei Nichterfüllung des Programms müssen die Kosten anteilsmässig, gemäss Entscheid der Landesschulkommission, zurückerstattet werden.
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 13
 
 411.012
@@ -807,7 +807,7 @@ f) Vorlage der Abschlussarbeit.
 
 Vertrag
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
@@ -870,7 +870,7 @@ Diese sind von unten nach oben zu erteilen, z.B. 5–6,
 2 = schwach
 1 = sehr schwach
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 15
 
 411.012
@@ -921,7 +921,7 @@ nicht textil
 Bildnerisches Gestalten (3. Klasse *)
 Musik (3. Klasse *)
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
@@ -983,7 +983,7 @@ Wer in der 2. bis 5. Primarklasse im 2. Semester den geforderten Notenschnitt vo
 2 Ergänzt (Abs. 2) durch LdsKB vom 7. Dezember 2005. Abgeändert (Abs. 3) durch LdsKB vom
 16. Januar 2008.
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 17
 
 411.012
@@ -1046,7 +1046,7 @@ Rückversetzung
 nach bedingter
 Beförderung
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
@@ -1110,7 +1110,7 @@ der religiösen Haltung sein. Sie beziehen sich lediglich auf die Arbeit im Reli
 
 Aussagen über das Betragen sind unter der Rubrik Bemerkungen zum entsprechenden Fach oder unter den allgemeinen Bemerkungen einzutragen.
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 19
 
 411.012
@@ -1168,7 +1168,7 @@ elf Wochen. Nach bedingter Beförderung entscheidet die Lehrkraft aufgrund der e
 
 Promotionsordnung in der Sekundarschule
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
@@ -1224,7 +1224,7 @@ von Appenzell I.Rh. ist gewährleistet.
 
 1 Abgeändert durch LdsKB vom 27. Juni 2007.
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 21
 
 411.012
@@ -1261,6 +1261,9 @@ Die Vergleichsarbeiten werden unter der Leitung des Schulamtes erstellt und ausg
 
 Die Ergebnisse der Vergleichsarbeiten dienen den Lehrkräften für die Beurteilung,
 welche Oberstufenabteilung für das Kind die geeignete ist sowie als Kontrollinstrument für die Aufnahmekommission.
+4
+
+Für den Übertritt von der 1. Realklasse in die 1. Sekundarklasse sind die Durchschnittsnoten in den Fächern Deutsch, Englisch, Arithmetik und Geometrie massgeblich.
 Art. 65
 1
 
@@ -1285,18 +1288,22 @@ Die von der Landesschulkommission festgelegten Prozentanteile der einzelnen Abte
 Es gelten als Richtwerte:
 a) für die Sekundarstufe l Niveau C (Gymnasium) ein Prozentanteil von 15 - 25 %
 eines Jahrganges;
-b) für die Sekundarstufe l Niveau B (Sekundarschule) 35 - 55 % eines Jahrganges;
-c) für die Sekundarstufe l Niveau A (Realschule) 30 - 40 % eines Jahrganges;
-
-1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006 und 28. November 2007.
+1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006 und 28. November 2007. Abs. 4 angefügt
+durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
 
 Qualitätssicherung und Kontrolle
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
+b)
+c)
+
 22
+
+für die Sekundarstufe l Niveau B (Sekundarschule) 35 - 55 % eines Jahrganges;
+für die Sekundarstufe l Niveau A (Realschule) 30 - 40 % eines Jahrganges;
 
 gesamthaft 60 - 70 % in die anforderungsreicheren Abteilungen, davon 50 - 55 % direkt aus der Primarklasse und 10 - 15 % über die 1. Realklasse.
 3
@@ -1335,13 +1342,13 @@ Empfehlungen durch die abgebenden Lehrkräfte formell:
 4
 
 Das Schulamt:
-– überwacht das Übertrittsverfahren, insbesondere die Einhaltung der Grenzwerte
-sowie den Erfolg der Schüler in den weiterführenden Schulen und in der Berufsausbildung;
 
 1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006. Abgeändert (Abs. 3 und 6) und Abs. 7 aufgehoben durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 23
+
+–
 
 –
 –
@@ -1350,6 +1357,8 @@ Gesetzessammlung Appenzell I. Rh. – März 2010
 
 411.012
 
+überwacht das Übertrittsverfahren, insbesondere die Einhaltung der Grenzwerte
+sowie den Erfolg der Schüler in den weiterführenden Schulen und in der Berufsausbildung;
 organisiert die Vergleichsarbeiten und Tests und wertet sie zuhanden der Lehrkräfte aus;
 berichtet der Landesschulkommission alljährlich bis Ende Februar über den
 Verlauf des Übertrittsverfahrens und der Probezeit;
@@ -1372,7 +1381,7 @@ der Realschule, der Sekundarschule und des Gymnasiums;
 – je zwei Vertretern der Schulgemeinde Appenzell und der Schulrätekonferenz
 der Landschulgemeinden des inneren Landesteils;
 – sowie einem Vertreter des Erziehungsdepartementes (nachfolgend Departement genannt).
-Art. 68
+Art. 681
 1
 
 Wer aufgrund der Prüfungsergebnisse und der Empfehlung durch die abgebende
@@ -1384,22 +1393,28 @@ Schnitt von (3 x Deutsch + 2 x Französisch + 2 x Englisch + 3 x Arithmetik + 2 
 Geometrie + Geschichte + Geografie + Biologie + Physik/Chemie)
 2
 
-Über alle aufgenommenen Schüler, welche den zum Bestehen der Probezeit nötigen Durchschnitt nicht erreichen, erstatten die Lehrkräfte Bericht an die Aufnahmekommission, welche anhand dieses Berichtes den Schüler in der Regel unter Mitteilung an die betreffenden Lehrkräfte und die Inhaber der elterlichen Sorge auf den
-ersten Montag im neuen Semester an die Abteilung mit leichteren Anforderungen
-versetzt oder bei erfüllter Schulpflicht entlässt.
+Die Lehrkraft ist verpflichtet, während der Probezeit ein Elterngespräch zu führen.
+Bei einer Gefährdung der Promotion ist dieses Gespräch in der ersten Hälfte des
+Monats November durchzuführen.
 3
 
-Es steht den Inhabern der elterlichen Sorge frei, das Kind zum Zeitpunkt der
-Herbstferien an die Abteilungen mit leichteren Anforderungen zu versetzen.
+Über alle aufgenommenen Schüler, welche den zum Bestehen der Probezeit nötigen Durchschnitt nicht erreichen, erstatten die Lehrkräfte Bericht an die Aufnahmekommission, welche anhand dieses Berichtes den Schüler in der Regel unter Mittei1 Abs. 2 eingefügt durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
 
 Probezeit
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
 24
 
+lung an die betreffenden Lehrkräfte und die Inhaber der elterlichen Sorge auf den
+ersten Montag im neuen Semester an die Abteilung mit leichteren Anforderungen
+versetzt oder bei erfüllter Schulpflicht entlässt.
+4
+
+Es steht den Inhabern der elterlichen Sorge frei, das Kind zum Zeitpunkt der
+Herbstferien an die Abteilungen mit leichteren Anforderungen zu versetzen.
 Art. 69
 Übertritt
 
@@ -1444,35 +1459,29 @@ b) ausgeglichene Verteilung von Mädchen und Knaben.
 Die Sekundarlehrkräfte erstellen zuhanden des Schulrates einen Einteilungsvorschlag unter Berücksichtigung der Vorschläge der Primarlehrkräfte, sowie der folgenden zusätzlichen Kriterien:
 a) Belegung von Wahlfächern;
 b) Machbarkeit des Stundenplanes.
-Art. 69d3
-Zuteilungen in
-die Leistungsniveaus
 
-Die Primarlehrkräfte reichen dem Schulrat nach Rücksprache mit den Inhabern der
-elterlichen Sorge und den Schülern einen Antrag über die Zuteilung in die Leistungsniveaus ein. Dabei berücksichtigen sie:
 1 Eingefügt (Abschnitt II.) durch LdsKB vom 28. November 2007.
 2 Abgeändert (Abs. 2) durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
-3 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 25
-
-a)
-b)
-c)
-d)
-e)
 
 411.012
 
-das gesamte Leistungsvermögen während der vergangenen zwei Semester im
+Art. 69d1
+Die Primarlehrkräfte reichen dem Schulrat nach Rücksprache mit den Inhabern der
+elterlichen Sorge und den Schülern einen Antrag über die Zuteilung in die Leistungsniveaus ein. Dabei berücksichtigen sie:
+a) das gesamte Leistungsvermögen während der vergangenen zwei Semester im
 betreffenden Fach;
-das voraussichtliche Leistungsvermögen auf der Sekundarschulstufe (in Französisch auf Grund bisheriger Leistungen im Fremdsprachenerwerb);
-den Lernwillen und das Durchhaltevermögen;
-das Lerntempo und
-die geistige Beweglichkeit.
-Art. 69e1
+b) das voraussichtliche Leistungsvermögen auf der Sekundarschulstufe (in Französisch auf Grund bisheriger Leistungen im Fremdsprachenerwerb);
+c) den Lernwillen und das Durchhaltevermögen;
+d) das Lerntempo und
+e) die geistige Beweglichkeit.
 
+Zuteilungen in
+die Leistungsniveaus
+
+Art. 69e2
 Der Schulrat nimmt die Einteilung in die Stammklassen und Niveaugruppen vor und
 teilt den Entscheid den Inhabern der elterlichen Sorge schriftlich mit.
 
@@ -1485,9 +1494,6 @@ Der Wechsel der Niveaugruppe ist grundsätzlich während der gesamten Schulzeit
 durch die Sekundarlehrkräfte möglich. Sie entscheiden:
 a) auf begründetes Gesuch der Inhaber der elterlichen Sorge oder
 b) aufgrund der Fachleistung und des Arbeits- und Lernverhaltens des Schülers.
-
-Umstufungen
-
 2
 
 Ein Wechsel in ein höheres Niveau setzt gute bis sehr gute Leistungen über längere Zeit im aktuellen Niveau voraus.
@@ -1499,25 +1505,25 @@ Als Umstufungstermine gelten:
 Mitte November
 Ende des ersten Schulsemesters
 Ende des Schuljahres.
-Schulversuche2
-
-Art. 703
-Die Beschlüsse der Landesschulkommission betreffend die Bewilligung von Schulversuchen werden als Anhänge zu diesem Beschluss veröffentlicht.
 
 1 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
-2 Die bisherigen Art. 70 - 75 aufgehoben und im Anhang I neu geregelt durch LdsKB vom 7. Dezember
-2005.
-3 Eingefügt durch LdsKB vom 7. Dezember 2005.
+2 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
 
-Bewilligung
+Umstufungen
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
 26
 
-Organisatorisches1
+Schulversuche1
+
+Art. 702
+Bewilligung
+
+Die Beschlüsse der Landesschulkommission betreffend die Bewilligung von Schulversuchen werden als Anhänge zu diesem Beschluss veröffentlicht.
+Organisatorisches3
 
 I. Allgemeines
 Art. 71
@@ -1564,19 +1570,21 @@ Wohnsitzwechsel
 
 1
 
-Wechselt ein Kind den Wohn- resp. den Schulort, hat die Lehrkraft bzw. das Schulsekretariat das Zeugnis den Inhabern der elterlichen Sorge zu übergeben und unverzüglich das Schulamt, die Einwohnerkontrolle des bisherigen sowie das Schulpräsidium des neuen Wohnortes über den Wohnsitzwechsel zu informieren.
-2
+Wechselt ein Kind den Wohn- resp. den Schulort, hat die Lehrkraft bzw. das Schulsekretariat das Zeugnis den Inhabern der elterlichen Sorge zu übergeben und un1 Die bisherigen Art. 70 - 75 aufgehoben und im Anhang I neu geregelt durch LdsKB vom 7. Dezember
+2005.
+2 Eingefügt durch LdsKB vom 7. Dezember 2005.
+3 Die bisherigen Art. 76 - 92 werden Art. 71 -87 durch LdsKB vom 7. Dezember 2005.
 
-Zieht ein Kind von auswärts in eine Schulgemeinde des Kantons Appenzell I.Rh.,
-erhalten der Schulrat und das Schulamt durch die Einwohnerkontrolle entsprechende Mitteilung.
-
-1 Die bisherigen Art. 76 - 92 werden Art. 71 -87 durch LdsKB vom 7. Dezember 2005.
-
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 27
 
 411.012
 
+verzüglich das Schulamt, die Einwohnerkontrolle des bisherigen sowie das Schulpräsidium des neuen Wohnortes über den Wohnsitzwechsel zu informieren.
+2
+
+Zieht ein Kind von auswärts in eine Schulgemeinde des Kantons Appenzell I.Rh.,
+erhalten der Schulrat und das Schulamt durch die Einwohnerkontrolle entsprechende Mitteilung.
 II. Lehrpläne und Lehrmittel
 Art. 75
 Die Anwendung der durch das Schulamt erstellten und durch die Landesschulkommission genehmigten Lehrpläne sämtlicher Schulstufen sind für die Lehrkräfte verbindlich.
@@ -1631,17 +1639,20 @@ Kantons abgegeben:
 
 Folgende Drucksachen werden den Schulgemeinden verrechnet, wie:
 – Unterrichtshefte,
-– Schulzahnpflegehefte.
 
 Bestellwesen
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
+–
+
 28
 
+Schulzahnpflegehefte.
 Art. 791
+
 Verwendung der
 Lehrmittel
 
@@ -1688,7 +1699,7 @@ auf Wunsch des Lehrbetriebes.
 1 Abgeändert (lit. b) durch LdsKB vom 5. November 2008.
 2 Eingefügt durch LdsKB vom 30. August 2006.
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 29
 
 411.012
@@ -1753,7 +1764,7 @@ Gemäss Art. 1a Abs. 1 der Verordnung über die Unfallversicherung vom 20. Dezem
 
 Versicherungsschutz
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
@@ -1805,7 +1816,7 @@ Längere Abwesenheiten kann nur der Schulrat unter Bekanntgabe an die Landesschu
 1 Die bisherigen Art. 93 - 98 werden Art. 88 - 93 durch LdsKB vom 7. Dezember 2005.
 2 Abgeändert durch LdsKB vom 27. September 2006.
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 31
 
 411.012
@@ -1865,7 +1876,7 @@ Der Schulrat kann die Handhabung des Absenzenwesens seinem Präsidenten, einem a
 
 Aufsicht
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
@@ -1913,7 +1924,7 @@ Einbau von Materialräumen für den Schulunterricht usw.
 
 1 Die bisherigen Art. 99 - 109 werden Art. 94 - 104 durch LdsKB vom 7. Dezember 2005.
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 33
 
 411.012
@@ -1978,7 +1989,7 @@ Fr. 2.50 pro Tag und Teilnehmer als Lagerentschädigung zusätzlich.
 
 Kursleiterentschädigung
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
@@ -2031,7 +2042,7 @@ Dieser Beschluss tritt nach Annahme durch die Landesschulkommission auf den
 
 1 Abgeändert durch LdsKB vom 16. April 2008
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 35
 
 411.012
@@ -2079,7 +2090,7 @@ Arbeit mit Lerngruppen nach Auftrag der Lehrperson, Lern- und Aufgabenhilfe, Auf
 
 Aufgabenbereich
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 411.012
 
