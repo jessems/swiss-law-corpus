@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "314.11"
 title: "Vollzugsverordnung zum Gesetz über die kantonale Mittelschule"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/66166/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/66168/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12838"
 format: "pdf"
 ---
 
 314.11 Vollzugsverordnung zum Gesetz über die kantonale Mittelschule
-(Mittelschulverordnung)
+(Mittelschulverordnung, MSV 16 )
 vom 12. Juni 2007 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 21 Abs. 2 und Art. 22 Abs. 2 des
@@ -179,9 +179,9 @@ A.
 § 14
 
 Schulzeit
-Jährlich
+Jährlich 16
 
-Das Schuljahr umfasst 37 Unterrichtswochen.
+Das Schuljahr umfasst 37 bis 38 Unterrichtswochen.
 § 15
 
 Wöchentlich
@@ -869,7 +869,7 @@ LEHRPERSONEN
 
 § 63
 
-... 14
+… 14
 
 § 64
 
@@ -890,11 +890,11 @@ Fachberatung
 Hinsicht zu sichern und kontinuierlich weiterzuentwickeln.
 2 Das Verfahren und die Aufgaben der Fachberatung werden im Qualitätskonzept geregelt.
 
-§ 66 -73
+§ 66 –73
 VI.
 § 74
 
-... 14
+… 14
 
 LEHRERKONFERENZ
 Aufgaben
@@ -1071,7 +1071,7 @@ Strafantrag einzureichen.
 
 Übergangsbestimmung
 
-1 Für das Schuljahr 2008/9 richtet sich die Aufnahme in die Mittelschule nach den Paragraphen 5-7 des MittelschulAufnahmereglements vom 19. Juni 1997 10 .
+1 Für das Schuljahr 2008/9 richtet sich die Aufnahme in die Mittelschule nach den Paragraphen 5–7 des MittelschulAufnahmereglements vom 19. Juni 1997 10 .
 
 § 90
 
@@ -1159,3 +1159,7 @@ Fassung gemäss Regierungsratsbeschluss vom 24. Juni 2008, A 2008, 1527; in Kraf
 15
 
 Fassung gemäss Regierungsratsbeschluss vom 8. Juli 2008, A 2008, 1621; in Kraft seit 1. August 2008
+
+16
+
+Fassung gemäss Regierungsratsbeschluss vom 13. Juli 2010, A 2010, 1383; in Kraft seit 1. August 2010
