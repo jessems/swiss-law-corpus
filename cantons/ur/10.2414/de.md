@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2414"
 title: "REGLEMENT über die Maturitätsprüfungen an der Kantonalen Mittelschule Uri"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/89940/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/89942/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18132"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.2414
 REGLEMENT
 über die Maturitätsprüfungen an der Kantonalen Mittelschule Uri (MPR)
-(vom 5. September 2002 1 ; Stand am 1. August 2009)
+(vom 5. September 2002 1 ; Stand am 1. August 2010)
 
 Der Mittelschulrat des Kantons Uri,
 gestützt auf Artikel 27 Buchstabe b der Mittelschulverordnung vom 5. April
@@ -421,9 +421,8 @@ Maturitätsfächer
 
 1 Die Grundlagenfächer, ein Schwerpunktfach, ein Ergänzungsfach und die
 
-Maturaarbeit bilden die Maturafächer.
+Maturaarbeit bilden die Maturitätsfächer. 18
 2 Grundlagenfächer sind:
-
 a) Deutsch;
 b) Französisch oder Italienisch;
 c) Englisch;
@@ -441,7 +440,8 @@ b) Italienisch;
 c) Spanisch;
 d) Physik und Anwendungen der Mathematik (PAM);
 e) Bildnerisches Gestalten;
-f) Musik.
+f) Musik;
+g) Wirtschaft und Recht 19 .
 4 Als Ergänzungsfächer werden angeboten:
 a) Biologie;
 b) Chemie;
@@ -449,20 +449,27 @@ c) Psychologie;
 d) Geografie;
 e) Geschichte;
 f) Religion;
-g) Wirtschaft und Recht.
-5 Die Schwerpunktfächer und die Ergänzungsfächer werden nur geführt,
-wenn sich genügend Schülerinnen und Schüler dafür anmelden. Niemand
-kann beanspruchen, dass sie oder er ein solches Fach tatsächlich besuchen kann.
 ___________
 17
 
 Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
 (AB vom 29. Februar 2008).
+18
+Fassung gemäss MSRB vom 21. Januar 2010, in Kraft gesetzt auf den 1. August 2010
+(AB vom 19. Februar 2010).
+19
+Eingefügt durch MSRB vom 21. Januar 2010, in Kraft gesetzt auf den 1. August 2010
+(AB vom 19. Februar 2010).
 
 8
 
 10.2414
-Artikel 31 18
+g) Wirtschaft und Recht.
+4bis Zusätzlich ist eine Einführung in Wirtschaft und Recht obligatorisch. 20
+5 Die Schwerpunktfächer und die Ergänzungsfächer werden nur geführt,
+wenn sich genügend Schülerinnen und Schüler dafür anmelden. Niemand
+kann beanspruchen, dass sie oder er ein solches Fach tatsächlich besuchen kann.
+Artikel 31 21
 
 Bestehensnorm
 
@@ -492,8 +499,23 @@ c) den Namen «Kantonale Mittelschule Uri»;
 d) den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer:
 Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers;
 e) die Angabe der Zeit, während der die Inhaberin oder der Inhaber die Mittelschule besucht hat;
-f) die Noten der Maturitätsfächer gemäss Artikel 30; 19
-g) das Thema und die Gesamtnote der Maturaarbeit; 20
+f) die Noten der Maturitätsfächer gemäss Artikel 30 Absatz 1; 22
+___________
+20
+
+Eingefügt durch MSRB vom 21. Januar 2010, in Kraft gesetzt auf den 1. August 2010
+(AB vom 19. Februar 2010).
+21
+Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 29. Februar 2008).
+22
+Fassung gemäss MSRB vom 21. Januar 2010, in Kraft gesetzt auf den 1. August 2010
+(AB vom 19. Februar 2010).
+
+9
+
+10.2414
+g) das Thema und die Gesamtnote der Maturaarbeit; 23
 h) die Note für das eidgenössisch vorgeschriebene Fach Sport;
 i) die Unterschrift der Bildungsdirektorin oder des Bildungsdirektors und
 der Rektorin oder des Rektors der Kantonalen Mittelschule Uri.
@@ -503,21 +525,6 @@ Aufbewahrung der Prüfungsakten
 
 Die Mittelschule bewahrt die Akten der Maturitätsprüfungen während
 10 Jahren im Schularchiv auf.
-___________
-18
-
-Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
-(AB vom 29. Februar 2008).
-19
-Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
-(AB vom 29. Februar 2008).
-20
-Fassung gemäss MSRB vom 22. Juni 2009, in Kraft gesetzt auf den 1. August 2009
-(AB vom 17. Juli 2009).
-
-9
-
-10.2414
 11. Abschnitt: Rechtsmittel
 Artikel 35
 1 Gegen
@@ -526,21 +533,38 @@ Verfügungen und Entscheide aufgrund dieses Reglements kann
 innert zehn Tagen seit der Zustellung schriftlich bei der Maturitätskommission Einsprache erhoben werden.
 2 Gegen Verfügungen und Entscheide der Maturitätskommission kann innert
 zwanzig Tagen seit der Eröffnung Verwaltungsbeschwerde beim Erziehungsrat erhoben werden.
-3 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 21 .
+3 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 24 .
 12. Abschnitt: Schluss- und Übergangsbestimmungen
 Artikel 36
 
 Aufhebung bisherigen Rechts
 
 Das Reglement vom 18. August 1999 über die Maturitätsprüfungen an der
-Mittelschule des Kantons Uri 22 wird aufgehoben.
-Artikel 36a 23 Übergangsbestimmung zur Änderung
+Mittelschule des Kantons Uri 25 wird aufgehoben.
+Artikel 36a 26 Übergangsbestimmung zur Änderung
 vom 24. Januar 2008
 1 Die Änderung vom 24. Januar 2008 gilt für Schülerinnen und Schüler, die
 
 im Schuljahr 2008/2009 oder in den Folgejahren die dritte Gymnasialklasse
 besuchen.
 2 Für die übrigen Schülerinnen und Schüler gilt das bisherige Recht.
+
+___________
+23
+
+Fassung gemäss MSRB vom 22. Juni 2009, in Kraft gesetzt auf den 1. August 2009
+(AB vom 17. Juli 2009).
+24
+RB 2.2345
+25
+RB 10.2414
+26
+Eingefügt durch MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 29. Februar 2008).
+
+10
+
+10.2414
 Artikel 37
 
 Inkrafttreten
@@ -556,14 +580,5 @@ nicht zehn, sondern neun Maturitätsfächer.
 Im Namen des Mittelschulrates
 Der Präsident: Josef Arnold
 Der Rektor: Dr. Josef Arnold
-___________
-21
 
-RB 2.2345
-RB 10.2414
-23
-Eingefügt durch MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
-(AB vom 29. Februar 2008).
-22
-
-10
+11
