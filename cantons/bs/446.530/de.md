@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.530"
 title: "Ordnung der Philosophisch-Historischen Fakultät der Universität Basel für das Masterstudium"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/19940/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/19941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4601"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ Die Anhänge 1–35 werden hier nicht abgedruckt. Sie können auf der Homepage d
 2)
 
 1
-1. 5. 2010 84
+1. 10. 2010 85
 
 446.530
 
@@ -142,30 +142,30 @@ l) Italianistik – Italian Language and Literature
 m) Jüdische Studien – Jewish Studies
 n) Klassische Archäologie – Classical Archaeology
 o) Kulturanthropologie – Cultural Anthropology
-p) Kulturwissenschaft der Antike – Cultural Studies of Antiquity
+p)
 q) Kunstgeschichte – Art History
 r) Latinistik – Latin Philology
 s) Medienwissenschaft – Media Studies
-t) Musikwissenschaft – Musicology
-
 6)
 
 Im Masterstudium mit zwei Studienfächern kann das Studienfach Deutsche
 Philologie nicht mit dem Studienfach Neuere Deutsche Literaturwissenschaft
 kombiniert werden. Gleiches gilt für die Studienfächer Geschichte und Osteuropäische Geschichte.
 7)
-§ 6: Abs. 1 lit. cc beigefügt durch Fakultätsbeschluss vom 24. 4. 2008 (wirksam
-seit 1. 8. 2008); Abs. 1. lit. dd beigefügt durch Fakultätsbeschluss vom 15. 10.
-2010 (wirksam seit 1. 2. 2010, publiziert am 13. 2. 2010); Abs. 2 lit. b aufgehoben
-durch den vorgenannten Fakultätsbeschluss vom 15. 10. 2010; Abs. 2 lit. e beigefügt durch Fakultätsbeschluss vom 14. 12. 2006 (wirksam seit 1. 8. 2007).
+§ 6: Abs. 1 lit. p aufgehoben durch Fakultätsbeschluss vom 25. 3. 2010 (wirksam
+seit 1. 8. 2010, publiziert am 20. 10. 2010); Abs. 1 lit. cc beigefügt durch Fakultätsbeschluss vom 24. 4. 2008 (wirksam seit 1. 8. 2008); Abs. 1. lit. dd beigefügt
+durch Fakultätsbeschluss vom 15. 10. 2009 (wirksam seit 1. 2. 2010, publiziert
+am 13. 2. 2010); Abs. 2 lit. b aufgehoben durch den vorgenannten Fakultätsbeschluss vom 15. 10. 2010; Abs. 2 lit. e beigefügt durch Fakultätsbeschluss vom
+14. 12. 2006 (wirksam seit 1. 8. 2007).
 
 3
-1. 5. 2010 84
+1. 10. 2010 85
 
 446.530
 
 Fakultäten
 
+t) Musikwissenschaft – Musicology
 u) Neuere Deutsche Literaturwissenschaft –
 Modern German Literature
 v) Nordische Philologie – Nordic Philology
@@ -211,7 +211,7 @@ werden.
 
 § 7: Abs. 2: lit. b aufgehoben durch Fakultätsbeschluss vom 28. 6. 2007 (wirksam
 seit 8. 11. 2007); Abs. 2 lit. f aufgehoben durch Fakultätsbeschluss vom 15. 10.
-2010 (wirksam seit 1. 2. 2010, publiziert am 13. 2. 2010).
+2009 (wirksam seit 1. 2. 2010, publiziert am 13. 2. 2010).
 9)
 § 7 Abs. 2: lit. c, d und g sind in Vorbereitung und vom Universitätsrat noch
 nicht genehmigt.
@@ -254,11 +254,11 @@ Credit Transfer and Accumulation System (ECTS). Ein Kreditpunkt
 
 10)
 
-§ 9 in der Fassung des Fakultätsbeschlusses vom 15. 10. 2010 (wirksam seit 1. 2.
+§ 9 in der Fassung des Fakultätsbeschlusses vom 15. 10. 2009 (wirksam seit 1. 2.
 2010, publiziert am 13. 2. 2010).
 
 5
-1. 5. 2010 84
+1. 10. 2010 85
 
 446.530
 
@@ -361,7 +361,7 @@ Erwerb von Kreditpunkten ist im Anhang 113) aufgeführt.
 Anhang 1: Siehe Fussnote 3.
 
 7
-1. 5. 2010 84
+1. 10. 2010 85
 
 446.530
 
@@ -449,7 +449,7 @@ Die Bewertung erfolgt durch die für die Lehrveranstaltung zuständigen Dozieren
 (pass / fail).
 
 9
-1. 5. 2010 84
+1. 10. 2010 85
 
 446.530
 
@@ -540,7 +540,7 @@ Korreferentin bzw. dem Korreferenten direkt einzureichen und hat den
 in den einzelnen Studienfächern und Studiengängen geforderten Darstellungsformen zu genügen. Der eigentliche Text soll (ohne Abbildungen, Apparat usw.) in der Regel 80 Seiten nicht übersteigen.
 
 11
-1. 5. 2010 84
+1. 10. 2010 85
 
 446.530
 
@@ -615,10 +615,7 @@ diese Empfangsbestätigung gilt als verbindliche Prüfungsanmeldung.
 Die Fakultät regelt die Prüfungsabläufe und Termine in einem Reglement.
 4
 Masterprüfungen finden frühestens am Ende des Semesters statt, in
-dem die Masterarbeit abgegeben wurde, spätestens im darauf folgenden Semester. Die Prüfungen beider Studienfächer bzw. des Studiengangs schliessen unmittelbar aneinander an. Ausgenommen sind Studienfächer, bei denen ein abgeschlossenes, von der Fakultät vorgängig
-anerkanntes Studium übernommen wurde. Über weitere, besonders
-begründete Ausnahmen entscheidet auf Antrag die Prüfungskommission. Für Masterprüfungen in ausserfakultären Studienfächern gelten
-die Regeln in den entsprechenden Studienordnungen.
+dem die Masterarbeit abgegeben wurde, spätestens im darauf folgenden Semester. Für Masterprüfungen in ausserfakultären Studienfächern gelten die Regeln in den entsprechenden Studienordnungen.
 5
 Die Masterprüfungen dauern in jedem Studienfach 60, in einem Studiengang zweimal 60 Minuten und werden von den Prüfenden benotet.
 6
@@ -628,11 +625,12 @@ bzw. Studiengänge geregelt.
 
 15)
 
-§ 27 Abs. 1 und 4 in der Fassung des Fakultätsbeschlusses vom 28. 6. 2007
-(wirksam seit 8. 11. 2007).
+§ 27: Abs. 1 in der Fassung des Fakultätsbeschlusses vom 28. 6. 2007 (wirksam
+seit 8. 11. 2007); Abs. 4, 7 und 8 in der Fassung des Fakultätsbeschlusses vom
+6. 5. 2010 (wirksam seit 20. 10. 2010).
 
 13
-1. 5. 2010 84
+1. 10. 2010 85
 
 446.530
 
@@ -640,12 +638,14 @@ Fakultäten
 
 7
 
-Als Prüfende fungieren die Dozierenden des betreffenden Studienfachs bzw. Studiengangs, die über eine Habilitation oder eine vergleichbare Qualifikation verfügen. Über Ausnahmen entscheidet die Studiendekanin bzw. der Studiendekan auf Empfehlung der für das jeweilige Studienfach bzw. Studiengang zuständigen Unterrichtskommission.
+Als Prüfende fungieren die Dozierenden des betreffenden Studienfachs bzw. Studiengangs, die über eine Promotion verfügen. Über Ausnahmen entscheidet die Studiendekanin bzw. der Studiendekan auf
+Empfehlung der für das jeweilige Studienfach bzw. den jeweiligen Studiengang zuständigen Unterrichtskommission.
 8
-Die Prüfungen finden unter der Aufsicht einer bzw. eines Prüfungsvorsitzenden statt. Prüfungsvorsitzende müssen während der ganzen
-Prüfung anwesend sein und dürfen selbst nicht prüfen. Sie haben die
-faire und rechtmässige Durchführung der Prüfung zu überwachen und
-bezeugen dies mit ihrer Unterschrift. Zur Übernahme des Prüfungsvorsitzes berechtigt sind alle habilitierten oder gleichwertig qualifizierten Dozierenden der Fakultät; Inhaberinnen bzw. Inhaber von Professuren sind dazu verpflichtet.
+Die Prüfungen finden unter der Aufsicht einer bzw. eines Prüfungsbeisitzenden statt. Prüfungsbeisitzende müssen während der ganzen
+Prüfung anwesend sein und dürfen selbst nicht prüfen; sie stammen
+nicht aus demselben Institut bzw. Seminar wie die Prüfenden. Sie
+haben die faire und rechtmässige Durchführung der Prüfung zu überwachen und bezeugen dies mit ihrer Unterschrift. Zur Übernahme des
+Prüfungsbeisitzes berechtigt sind alle promovierten Mitglieder der Fakultät sowie Mitglieder mit einem Master- oder Lizentiatsabschluss; Inhaberinnen bzw. Inhaber von Professuren sind dazu verpflichtet.
 9
 Eine nicht bestandene Masterprüfung kann einmal wiederholt werden. Das wiederholte Nichtbestehen führt zum Ausschluss vom Studium im betreffenden Studienfach bzw. Studiengang. Der Ausschluss
 wird von der Fakultät verfügt.
@@ -708,7 +708,7 @@ Masterarbeit bzw. Masterprüfung als nicht bestanden (fail) bzw. wird
 mit der Note 1,0 bewertet.
 
 15
-1. 5. 2010 84
+1. 10. 2010 85
 
 446.530
 
@@ -773,7 +773,7 @@ Entscheide an die Vorsitzende bzw. den Vorsitzenden der Prüfungskommission dele
 Zur Erfüllung ihrer Aufgaben haben die Mitglieder der Prüfungskommission das Recht auf Einsicht in die Prüfungsunterlagen.
 
 17
-1. 5. 2010 84
+1. 10. 2010 85
 
 446.530
 
@@ -821,4 +821,4 @@ Wirksamkeit
 1. Oktober 2006 wirksam.
 
 19
-1. 5. 2010 84
+1. 10. 2010 85
