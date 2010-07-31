@@ -1,69 +1,52 @@
 ---
 jurisdiction: "GL"
 number: "IV B/31/1"
-title: "Verordnung über den Kindergarten und die Volksschule"
+title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/34199/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/34200/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6925"
 format: "pdf"
 ---
 
 Kanton Glarus
-2002
+1995
 
 IV B/31/1
 
-Verordnung über den Kindergarten und die Volksschule
-(Schulverordnung)
-(Vom 27. Juni 2001; in Kraft bis 31. Juli 2011)
+Verordnung über die Volksschule
+(Vom 23. Dezember 2009)
 
 Der Landrat,
-gestützt auf die Artikel 13, 16, 17, 19 und 104 des Gesetzes vom 6. Mai 2001
-über Schule und Bildung (Bildungsgesetz)1),
+gestützt auf die Artikel 25, 43, 104, 105 und 115 des Gesetzes vom 6. Mai
+2001 über Schule und Bildung (Bildungsgesetz)1),
 verordnet:
 
 I. Allgemeine Bestimmungen
 Art. 1
 Zweck
-1
-
-Diese Verordnung regelt organisatorische Belange in den Bereichen Kindergarten und Volksschule. Es bleiben für das Gymnasium die Schulordnung der Kantonsschule2) und für die Sonderschulen die Verordnung über
-die Sonderschulen3) vorbehalten.
-2
-Die Verordnung enthält zudem spezielle Vorschriften über den Kindergarten, die Kleinklassen und die Einführungsklassen.
+Diese Verordnung regelt organisatorische Belange der Volksschule und die
+Sonderschulung.
 Art. 2
 Lektionsdauer
-1 Im Kindergarten und an der Primarstufe dauert eine Lektion 50 Minuten.
-2 An der Sekundarstufe I dauert eine Lektion 45 Minuten.
+1 Im Kindergarten und auf der Primarstufe dauert eine Lektion 50 Minuten.
+2 Auf der Sekundarstufe I dauert eine Lektion 45 Minuten.
 
-Art. 3 *
+Art. 3
 Wöchentliche Unterrichtszeit der Lernenden
-Die wöchentliche Unterrichtszeit beträgt für Lernende:
-a. im Kindergarten
-1. Jahrgang 14 Lektionen,
-2. Jahrgang 20 Lektionen;
-b. an der Primarstufe
-1. Klasse
-22 Lektionen,
-2. Klasse
-24 Lektionen,
-3. Klasse
-26 Lektionen,
-4. Klasse
-28 Lektionen,
-5. Klasse
-28 Lektionen,
-6. Klasse
-28 Lektionen;
+Der Regierungsrat legt die Anzahl der Lektionen pro Klasse fest und bestimmt den minimalen Umfang des Halbklassenunterrichts.
+Art. 4
+Stundenplan
+1 Auf der Kindergarten- und der Primarstufe wird am Morgen in Blöcken
+
+zu vier Lektionen unterrichtet oder der Unterrichtsbetrieb wird durch ein
+betreutes Angebot ergänzt. Findet der Unterricht am Nachmittag statt, so ist
+er in Blöcken von mindestens zwei Lektionen zu erteilen.
+2 Die Schulleitung ist für den Stundenplan verantwortlich und sorgt für dessen Festlegung bis Ende Mai. Auf der Sekundarstufe I dürfen im obligatorischen Teil des Unterrichts nicht mehr als neun Lektionen pro Tag unterrichtet werden.
+
 1)
 
 GS IV B/1/3
-
-2) GS IV B/4/2
-3)
-
-GS IV B/31/8
 
 1. 7. 2010 – 35
 
@@ -73,47 +56,36 @@ IV B/31/1
 
 Schulverordnung
 
-c. an der Sekundarstufe I
-1. Klasse
-32 Lektionen,
-2. Klasse
-34 Lektionen,
-3. Klasse
-34 Lektionen.
-Art. 4
-Wöchentliche Unterrichtszeit der Lehrpersonen
-1 Die wöchentliche Unterrichtszeit der Lehrpersonen setzt sich aus Unter-
-
-richts- und Präsenzlektionen zusammen. Sie beträgt:
-a. im Kindergarten
-24 Unterrichtslektionen und 4 Auffanglektionen und 2 Präsenzlektionen;
-b. an der Primarstufe
-28 Unterrichtslektionen und 2 Präsenzlektionen;
-c. an der Sekundarstufe I
-28 Unterrichtslektionen und 2 Präsenzlektionen.
-2 Die Präsenzlektionen, welche im Stundenplan einzutragen sind, dienen
-insbesondere der Teamarbeit, Gesprächen mit den Lernenden und den
-Erziehungsberechtigten sowie der schulischen Weiterbildung.
-3 Lehrpersonen können verpflichtet werden, vorübergehend maximal vier
-weitere Unterrichtslektionen zu übernehmen.
 Art. 5
-Stundenplan
-1 Der Stundenplan hat in erster Linie auf die Bedürfnisse der Lernenden und
+Wöchentliche Unterrichtszeit der Lehrpersonen
+1
 
-die örtlichen Verhältnisse Rücksicht zu nehmen. An der Sekundarstufe I dürfen nicht mehr als neun Unterrichtslektionen pro Tag erteilt und besucht
-werden.
-2 Die Schulbehörde genehmigt den von den Lehrpersonen vorgelegten
-Stundenplan und gibt ihn dem Departement für Bildung und Kultur (Departement) bis spätestens Ende Juni zur Kenntnis.
-Art. 6 *
+Die wöchentliche Unterrichtszeit der Lehrpersonen beträgt 30 Lektionen
+und setzt sich aus Unterrichts- und Präsenzlektionen zusammen. Sie teilt
+sich grundsätzlich in 28 Unterrichts- und zwei Präsenzlektionen auf. Das
+weitere regelt die Gemeinde im Rahmen des Berufsauftrages sowie ihrer
+Schulorganisation.
+2
+Die Präsenzlektionen, welche im Stundenplan einzutragen sind, dienen
+insbesondere der Teamarbeit und Gesprächen mit den Erziehungsberechtigten.
+3
+Lehrpersonen mit einem Vollpensum können auf Anordnung der Schulleitung vorübergehend maximal vier weitere Unterrichtslektionen übernehmen.
+Die Mehrbelastung ist später zu kompensieren und nur im Ausnahmefall
+abzugelten.
+Art. 6
 Klassengrössen
 1
-Die Klassengrösse beträgt in den folgenden Stufen
-minimal/maximal
+Die Klassengrösse beträgt auf den folgenden Stufen
+minimal
+maximal
 a. im Kindergarten
 16
-22
-b. an der Primarstufe
-1- und 2-klassige Abteilungen
+24
+b. auf der Primarstufe
+1-klassige Abteilungen
+16
+24
+2-klassige Abteilungen
 16
 22
 mehr als 2-klassige Abteilungen
@@ -124,18 +96,7 @@ Einführungsklassen
 Kleinklassen
 8
 14
-Textilarbeit/Werken
-10
-14
-
-2
-
-Schulverordnung
-
-IV B/31/1
-
-c. an der Sekundarstufe I
-minimal/maximal
+c. auf der Sekundarstufe I
 Kleinklassen
 8
 14
@@ -144,44 +105,67 @@ Oberschule
 16
 Realschule
 16
-20
+22
 Sekundarschule
 16
-22
-Hauswirtschaft, Textilarbeit/Werken
-10
-14
+24
+2 Wird eine Klasse durch integrativen Unterricht besonders belastet, ist die
+maximale Klassengrösse angemessen zu reduzieren.
+3
+Müssen die minimalen oder maximalen Klassengrössen aus unausweichlichen, betrieblichen Gründen unter- oder überschritten werden, so sind die
+für eine Klasse eingesetzten Pensen angemessen anzupassen.
+4 Für den Unterricht in Halbklassen ist die Klassengrösse dem Fach und den
+betrieblichen Bedingungen angemessen anzupassen.
+Art. 7
+Beginn der Schulpflicht
+1
+
+Werden Kinder schulpflichtig, so treten sie grundsätzlich in den Kindergarten ein.
 2
-Die minimalen oder maximalen Klassengrössen können mit der Genehmigung des Departements unter- oder überschritten werden.
-Art. 7 *
-Genehmigung der Lehrstellen; Entlastung
-1 Die Schulbehörden legen dem Departement jährlich ihren Stellenplan zur
 
-Genehmigung vor. Dieser orientiert sich an den Klassengrössen gemäss
-Artikel 6, trägt der Entwicklung der Schülerzahlen und den örtlichen Verhältnissen Rechnung und basiert auf einer mehrjährigen Planung.
-2 Das Departement kann befristete Abweichungen von den Klassengrössen
-bewilligen, namentlich wenn:
-a. die Schülerzahlen nur für kurze Zeit abweichen;
-b. nur ein Teilpensum genehmigt wird;
-c. zusätzliche Entlastungslektionen genehmigt werden.
-3 Es kann Abweichungen auf Dauer bewilligen, wenn:
-a. dies für eine den örtlichen Verhältnissen angepasste Schulstruktur erforderlich ist;
-b. eine Abteilung mit mehr als zwei Klassen geführt wird.
-4
-Aus wichtigem Grund kann das Departement auf Antrag der Schulbehörde
-zusätzliche Entlastung gewähren.
+Schulverordnung
 
-II. Kindergarten
+IV B/31/1
+
+2 Die Schulkommission kann über den Zeitpunkt des Eintritts abweichend
+
+entscheiden, wenn der Entwicklungsstand des Kindes dies erfordert.
+3 Ein Gesuch der Erziehungsberechtigten im Sinne von Artikel 43 Absatz 2
+Bildungsgesetz ist bei der Schulleitung einzureichen. Diese veranlasst allenfalls nötige Abklärungen und stellt der Schulkommission sodann Antrag.
+4 Falls die geografischen Verhältnisse dies erfordern, kann die Schulkommission Kinder auf Gesuch der Erziehungsberechtigten vom ersten Jahr der
+Schulpflicht ganz oder teilweise dispensieren.
+
+II. Sonderschulung
+1. Grundsätze
 Art. 8
-Angebot; Privatkindergärten
-1 Die Schulgemeinden gewährleisten den Besuch des Kindergartens.
-2 Die Führung von Privatkindergärten, die ohne öffentlichen Auftrag Kinder-
+Anspruch
+Kinder und Jugendliche ab Geburt bis zum vollendeten 20. Lebensjahr
+haben unter folgenden Voraussetzungen ein Recht auf angemessene sonderpädagogische Massnahmen:
+a. vor der Einschulung: wenn festgestellt wird, dass ihre Entwicklung eingeschränkt oder gefährdet ist oder sie dem Unterricht in der Regelschule
+ohne spezifische Unterstützung nicht werden folgen können;
+b. während der obligatorischen Schulzeit: wenn festgestellt wird, dass sie in
+ihren Entwicklungs- und Bildungsmöglichkeiten so stark beeinträchtigt
+sind, dass sie dem Unterricht in der Regelschule ohne spezifische Unterstützung nicht beziehungsweise nicht mehr folgen können oder wenn ein
+anderer besonderer Bildungsbedarf festgestellt worden ist.
+Art. 9
+Verstärkte Massnahmen
+Verstärkte Massnahmen im Sinne von Artikel 25 Absatz 3 Bildungsgesetz
+zeichnen sich durch einzelne oder alle der folgenden Merkmale aus:
+a. lange Dauer,
+b. hohe Intensität,
+c. hoher Spezialisierungsgrad der Fachpersonen, sowie
+d. einschneidende Konsequenzen auf den Alltag, das soziale Umfeld oder
+den Lebenslauf des Kindes oder des Jugendlichen.
+Art. 10
+Abklärungsstelle
+1 Die
 
-gartenunterricht (Art. 13 Bildungsgesetz) anbieten, bedarf einer Bewilligung
-des Regierungsrates; auf bestehende Privatkindergärten ist Artikel 115
-Absatz 1 des Bildungsgesetzes sinngemäss anwendbar. Für die Bewilligungserteilung sowie die staatliche Aufsicht gilt Artikel 6 des Bildungsgesetzes sinngemäss.
-3 Für Privatkindergärten mit öffentlicher Aufgabenerfüllung, namentlich Spezialkindergärten in Sonderschulen und Sonderschulheimen, gelten die Artikel 8 und 115 Absatz 2 des Bildungsgesetzes sinngemäss.
-7. 5. 2006 – 30/31
+kantonale Abklärungsstelle besteht aus dem schulpsychologischen
+und logopädischen Dienst.
+2
+Sie erfüllt zusätzliche Beratungsaufgaben und unterstützt die Regelschulen
+bei der Prävention.
+1. 7. 2010 – 35
 
 3
 
@@ -189,86 +173,87 @@ IV B/31/1
 
 Schulverordnung
 
-Art. 9
-Aufnahme
-1 In
-
-den Kindergarten sind die Kinder der zwei vorschulpflichtigen Jahrgänge sowie jene Kinder aufzunehmen, deren Schuleintritt um ein Jahr
-hinausgeschoben worden ist.
-2 Dispensationsgesuche betreffend das obligatorische Kindergartenjahr
-(Art. 13 Abs. 2 Bildungsgesetz) sind schriftlich bei der zuständigen Schulbehörde einzureichen. Diese orientiert das Departement über erteilte
-Dispensationsbewilligungen.
-3 Über die Zuweisung in einen Spezialkindergarten entscheidet die zuständige Schulbehörde, nötigenfalls unter Beizug des Schulpsychologischen
-Dienstes.
-Art. 10
-Aufsicht
-Die unmittelbare Aufsicht über die Kindergärten obliegt der zuständigen
-Schulbehörde gemäss Artikel 81 des Bildungsgesetzes.
 Art. 11
-Lehrplan
-Der Regierungsrat erlässt zu den Zielen und Inhalten des Unterrichts einen
-Kindergartenlehrplan.
-
-III. Kleinklassen
+Aufgaben von Kanton und Gemeinden
+Die Gemeinden sind für die Förderangebote gemäss den Artikeln 48–51
+Bildungsgesetz und den darauf basierenden Bestimmungen des Regierungsrates verantwortlich, der Kanton ist für den Bereich der verstärkten
+Massnahmen sowie für die Zeit vor der Einschulung zuständig.
+2. Verfahren bei verstärkten Massnahmen
 Art. 12
-Gliederung der Kleinklassen; Integration in die Oberschule
-1
-Die Kleinklassen gliedern sich in Unterstufe (1.– 3. Klasse), Mittelstufe
-(4.– 6. Klasse) und Sekundarstufe I (7.– 8. Klasse). Die Abteilungen sind nach
-Möglichkeit getrennt zu führen.
+Abklärungsverfahren
+1 Die kantonale Abklärungsstelle leitet das Verfahren zur Bedarfsabklärung
+
+auf Antrag der Schulleitung ein.
 2
-Die Kleinklassen der Sekundarstufe I können bei zusätzlichen ambulanten
-Fördermassnahmen in die Oberschule integriert werden. Die Verordnung
-über ambulante Fördermassnahmen legt die Bedingungen zur Integration
-fest.
-
+Die Ermittlung des individuellen Bedarfs erfolgt im Rahmen eines standardisierten Abklärungsverfahrens.
+3
+Gestützt auf die Resultate der Abklärungen entwirft die Abklärungsstelle
+unter Beizug der Erziehungsberechtigten und allfälligen weiteren Betroffenen Massnahmen, welche der Fachstelle Sonderpädagogik (Fachstelle) zum
+Entscheid zu unterbreiten sind.
 Art. 13
-Zugang
-1 Den Kleinklassen sind zuzuweisen:
-a. Lernende, bei denen eine verminderte Lern- und Leistungsfähigkeit vorliegt, welche den Anforderungen der Regelklassen nicht genügt;
+Abklärungsverfahren im Vorschulbereich
+Für die Zeit vor der Schulpflicht können die Erziehungsberechtigten oder
+involvierte Fachpersonen direkt an eine vom Departement zugelassene
+Abklärungsstelle gelangen. Die Fachstelle führt darüber eine Liste.
+Art. 14
+Entscheid; Durchführung der Massnahmen
+1 Die Fachstelle strebt mit den Erziehungsberechtigten, der Schulleitung und
 
+den weiteren Beteiligten einvernehmliche Entscheide über die Anordnung,
+Fortsetzung, Anpassung oder Beendigung der Massnahmen an. Bei Uneinigkeit verfügt sie die nötigen Massnahmen.
+2 Die Zweckmässigkeit der angeordneten Massnahmen ist periodisch zu
+überprüfen.
+3 Erweisen sich verstärkte Massnahmen als nicht oder nicht mehr nötig, so
+kann die Fachstelle die Lernenden wieder in die Zuständigkeit der Schulleitung der Regelschule verweisen.
+Art. 15
+Wahl der Durchführungsstelle
+Die Fachstelle weist die Durchführung der Massnahmen einem kantonalen,
+nötigenfalls auch einem ausserkantonalen Kompetenzzentrum dann zu,
 4
 
 Schulverordnung
 
 IV B/31/1
 
-b. Repetenten, die das Ziel der repetierten Klasse nicht erreicht haben;
-c. Lernende, welche eine Einführungsklasse während zweier Jahre besucht
-und das Lehrziel der 1. Klasse nicht erreicht haben (Art. 25 Abs. 4).
-2
-Der Kleinklasse dürfen nicht zugewiesen werden:
-a. Intellektuell oder körperlich behinderte Lernende, die Anspruch auf
-Beiträge der Invalidenversicherung für Sonderschulung haben;
-b. Lernende, welche wegen Unkenntnis der deutschen Sprache dem allgemeinen Unterricht nicht zu folgen vermögen;
-c. verhaltensauffällige Lernende mit normaler intellektueller Leistungsfähigkeit.
-Art. 14
-Anmeldung; Abklärung
-1 Lehrpersonen des Kindergartens und der Regelklasse haben Lernende,
-bei denen eine Zuweisung zur Kleinklasse in Betracht fällt, nach Rücksprache mit den Erziehungsberechtigten zur Abklärung beim Schulpsychologischen Dienst anzumelden.
-2 Das Untersuchungsergebnis ist den Erziehungsberechtigten mitzuteilen.
-Erachtet der Schulpsychologische Dienst die Zuweisung in die Kleinklasse
-als angezeigt, stellt er nach Rücksprache mit der zuständigen Lehrperson
-den Antrag an die Schulbehörde.
-
-Art. 15
-Entscheid
-1 Ueber die Zuweisung in die Kleinklassen entscheidet die für die Regelklasse zuständige Schulbehörde aufgrund des Berichtes der zuständigen
-Lehrperson und des Antrages des Schulpsychologischen Dienstes gemäss
-Artikel 14 Absatz 2. Liegen medizinische Gründe vor, ist auch ein Bericht
-des Schularztes einzuholen.
-2 Der Entscheid wird der für die Kleinklasse zuständigen Schulbehörde
-übermittelt, welche gegebenenfalls die zur Aufnahme des Kindes erforderlichen Vorkehrungen trifft.
-
+wenn eine integrative Sonderschulungsform nicht genügend wäre oder nur
+mit unverhältnismässigem Aufwand verwirklicht werden könnte.
 Art. 16
-Lehrpersonen
-1 Lehrpersonen an den Kleinklassen haben sich über eine abgeschlossene
-Ausbildung in Schulischer Heilpädagogik gemäss dem von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) erlassenen
-Reglement über die Anerkennung der Lehrdiplome in Schulischer Heilpädagogik auszuweisen.
-2
-Mit Bewilligung des Departements können vorübergehend auch Lehrpersonen ohne Ausbildung in Schulischer Heilpädagogik unterrichten.
+Massnahmen aus nichtschulischen Gründen
+Werden schulpflichtige Kinder oder Jugendliche von weiteren Amtsstellen
+aufgrund vormundschaftlicher, jugendstrafrechtlicher oder aus anderen
+nichtschulischen Gründen in einer Institution platziert, so richten sich
+Rechte und Pflichten der Beteiligten sowie die Finanzierung dieser Massnahme nach den dafür anwendbaren spezialgesetzlichen Bestimmungen.
+Über die allfällige Abgeltung der Kosten der Beschulung einigen sich die
+betroffenen kantonalen Departemente untereinander.
+3. Durchführungsstellen
+Art. 17
+Kompetenzzentren
+Als öffentliche Schulen gemäss Artikel 8 Bildungsgesetz werden anerkannt:
+a. Schule an der Linth,
+b. Heilpädagogisches Zentrum Glarnerland.
+Art. 18
+Leistungsaufträge
+1
 
-7. 5. 2006 – 30/31
+Die Leistungsaufträge mit den Kompetenzzentren gemäss Artikel 115
+Absatz 3 Bildungsgesetz regeln insbesondere:
+a. das Angebot und die Grundzüge der Organisation der Schule,
+b. die Anforderungen an die Ausbildung der Lehrpersonen sowie deren
+Besoldung,
+c. die Rechnungslegung und Berichterstattung,
+d. das Verfahren zur jährlichen Festlegung der Schülerpauschalen,
+e. die Qualitätssicherung.
+2
+Das Departement kann mit weiteren Institutionen Vereinbarungen für ergänzende Leistungen treffen.
+Art. 19
+Abgeltungen
+1 Die Abgeltung des Nettoaufwandes der Kompetenzzentren für den Schulbetrieb und die notwendige Betreuung erfolgt mittels Pauschalen.
+2
+Der Regierungsrat legt die Höhe der Pauschalen unter Berücksichtigung
+eines allfälligen Investitionsanteils fest.
+3 Die notwendigen Transportkosten sind gesondert abzurechnen.
+
+1. 7. 2010 – 35
 
 5
 
@@ -276,158 +261,94 @@ IV B/31/1
 
 Schulverordnung
 
-Art. 17
-Lehrziele; Lehrmittel; Beurteilung
-1 Die Lernenden werden entsprechend ihren Fähigkeiten individuell geför-
+4 Der Kanton trägt die Kosten für die Glarner Lernenden. Die Kompetenz-
 
-dert bzw. unterrichtet; es soll darauf geachtet werden, Kernziele des Lehrplanes der entsprechenden Stufe zu erreichen. Der Wiedereintritt in die entsprechende Klasse der Volksschule ist zu fördern.
-2 An den Kleinklassen können Lehrmittel für Regel- und Sonderklassen verwendet werden.
-3 Die Beurteilung richtet sich nach den vom Regierungsrat erlassenen Promotionsvorschriften.
-Art. 18
-Lehrplan
-Der Unterricht an den Kleinklassen richtet sich nach dem vom Regierungsrat erlassenen Lehrplan.
-Art. 19
-Übertritt in die Regelklassen
-1 Erachtet die zuständige Lehrperson einen Übertritt in die Regelklasse als
-angezeigt, so stellt sie der zuständigen Schulbehörde Antrag.
-2 Wird der Antrag auf Übertritt von den Erziehungsberechtigten gestellt und
-stimmt die zuständige Lehrperson diesem nicht zu, so ist der Schulpsychologische Dienst beizuziehen, der nach Massgabe von Artikel 14 Absatz 2
-Bericht erstattet und der zuständigen Schulbehörde Antrag stellt.
-3
-Über den Übertritt in die Regelklasse entscheidet die für die Kleinklassen
-zuständige Schulbehörde. Artikel 15 Absatz 2 gilt sinngemäss.
-
-IV. Einführungsklassen
+zentren beziehen für die weiteren Lernenden bei den dafür zuständigen
+ausserkantonalen Instanzen Beiträge in mindestens gleicher Höhe.
 Art. 20
-Angebot
-Die Schulgemeinden können mit Bewilligung des Departements Einführungsklassen führen.
-Art. 21
-Zugang
-1 In die Einführungsklassen werden intellektuell normalbegabte Kinder auf-
+Ausbildung der Lehrpersonen
+1 Wer
 
-genommen:
-a. deren Entwicklung so verzögert ist, dass sie den Anforderungen der ersten Regelklasse noch nicht gewachsen sind;
+als Lehrperson im Rahmen einer Sonderschulung unterrichtet,
+benötigt die dafür vorgesehene, zusätzliche Ausbildung. Werden die anerkannten Ausbildungsanforderungen nicht erfüllt, so ist eine Tätigkeit nur
+unter fachlicher Aufsicht von ausgebildetem Personal zulässig.
+2 Die Kompetenzzentren sorgen dafür, dass sie über genügend Personal mit
+anerkannter Ausbildung verfügen.
+Art. 21
+Interkantonale Vereinbarungen
+Der Regierungsrat kann interkantonale Verwaltungsvereinbarungen über
+den Zugang zu Sonderschulinstitutionen und die Abgeltung von Leistungen
+abschliessen.
+
+III. Finanzielle Bestimmungen
+Art. 22
+Kantonsbeiträge an die Kosten der Tagesstrukturen
+1 Der Kanton richtet den Gemeinden jährlich für jedes betreute Kind einen
+
+pauschalen Beitrag an die Betreuungskosten aus.
+2 Die Beitragshöhe richtet sich nach dem Umfang der täglich in Anspruch
+genommenen Betreuungseinheiten vor dem Unterricht, über Mittag und am
+Nachmittag sowie nach der wirtschaftlichen Leistungsfähigkeit der Erziehungsberechtigten gemäss Sozialtarif.
+3
+Der Regierungsrat bestimmt die Höhe der pauschalen Beiträge und legt
+die Abstufung der Sozialtarife fest.
+4
+Die Ausrichtung der Beiträge erfolgt im Rahmen des vom Landrat bewilligten Budgets. Falls die Mittel nicht ausreichen, werden alle Beiträge prozentual gekürzt.
+5 Von den Gesamtkosten der Tagesstrukturen trägt jede Gemeinde einen
+Anteil in der Höhe von mindestens 10 Prozent.
+Art. 23
+Kosten der integrativen Sonderschulung
+1 Der Kanton entschädigt die Gemeinden für die Durchführung von verstärkten Massnahmen in der Regelschule.
+
 6
 
 Schulverordnung
 
 IV B/31/1
 
-b. deren Lern- und Leistungsfähigkeit gehemmt ist;
-c. die sozial unangepasst sind, deswegen jedoch die Unterrichtserteilung
-nicht verunmöglichen;
-d. die in Bezug auf ihr Sprachvermögen einer heilpädagogischen Betreuung
-bedürfen, um dem Unterricht in der ersten Regelklasse folgen zu können.
-2 Nicht in die Einführungsklassen aufgenommen werden Kinder:
-a. die intellektuell minderbegabt sind;
-b. die wegen ihres Verhaltens in der ersten Regelklasse nicht tragbar sind;
-c. die die erste Regelklasse wiederholen müssen.
-3 Die Aufnahme in die Einführungsklasse erfolgt in der Regel nach Abschluss des Kindergartens. In besonderen Fällen ist eine Versetzung aus der
-ersten Klasse möglich.
-Art. 22
-Anmeldung; Aufnahmeentscheid; Einverständnis der Erziehungsberechtigten
-1 Die Erziehungsberechtigten oder mit deren Einverständnis die Lehrperson
-des Kindergartens, die Lehrperson der ersten Klasse oder der Schularzt
-können Lernende, bei denen die Absolvierung der Einführungsklasse in
-Betracht fällt, zur Abklärung beim Schulpsychologischen Dienst anmelden.
-Vorgängig der Abklärung sind die Erziehungsberechtigten darüber in Kenntnis zu setzen, dass der Unterricht in der Einführungsklasse zwei Jahre dauert, jedoch nur als ein Schuljahr gezählt wird.
-2
-Das Untersuchungsergebnis ist den Erziehungsberechtigten und der
-anmeldenden Person mitzuteilen. Erachtet der Schulpsychologische Dienst
-die Aufnahme in die Einführungsklasse als angezeigt, stellt er nach Rücksprache mit der zuständigen Lehrperson den Antrag an die für die Einführungklasse zuständige Schulbehörde und informiert die für die Regelklasse zuständige Schulbehörde.
-3 Ueber die Aufnahme in die Einführungsklasse entscheidet die für die Einführungsklasse zuständige Schulbehörde. Sie stützt sich dabei auf den
-Bericht der zuständigen Lehrperson und den Antrag des Schulpsychologischen Dienstes gemäss Absatz 2. Sie übermittelt ihren Entscheid der für die
-Regelklasse zuständigen Schulbehörde.
-4 Der Eintritt in die Einführungsklasse setzt das Einverständnis der Erziehungsberechtigten voraus. Nach der Eröffnung des Aufnahmeentscheides
-ist ein Wechsel in die Regelklasse nur nach den Bestimmungen von Artikel
-25 möglich.
+2 Der
 
-Art. 23
-Aufnahme auswärtiger Kinder; Kosten
-1 Kinder aus Schulgemeinden ohne eigene Einführungsklasse müssen aufgenommen werden, soweit in der bestehenden Klasse nach der Aufnahme
-
-1. 7. 2004 – 29
-
-7
-
-IV B/31/1
-
-Schulverordnung
-
-der Kinder aus der eigenen Schulgemeinde bzw. aus dem eigenen Schulkreis noch Plätze vorhanden sind (Art. 6 Abs. 1 Bst. b und Abs. 2).
-2
-Das Anmelde- und Aufnahmeverfahren richtet sich nach Artikel 22. Ist absehbar, dass für ein angemeldetes Kind in der bestehenden Einführungsklasse kein Platz vorhanden ist, überweist die zuständige Schulbehörde die
-Sache der Schulbehörde der nächstgelegenen Einführungsklasse im Kanton, sofern die Erziehungsberechtigten damit einverstanden sind.
-3 Der Regierungsrat regelt die Entschädigung der aufnehmenden durch die
-abgebende Schulgemeinde. Die Transportkosten gehen zu Lasten der
-Erziehungsberechtigten soweit die Beteiligten nicht etwas anderes vereinbaren.
+Umfang der Entschädigung wird zwischen der Fachstelle und der
+Schulleitung der Regelschule mittels Vereinbarung im Einzelfall festgelegt.
 Art. 24
-Unterricht; Beurteilung
+Elternbeiträge für die Sonderschulung
 1
-Der Unterricht und die pädagogischen Massnahmen müssen den Bedürfnissen, Besonderheiten und dem Entwicklungsstand der Lernenden angepasst sein.
-2
-Die Beurteilung richtet sich nach den vom Regierungsrat erlassenen Promotionsvorschriften.
 
+An die Kosten von Verpflegung, Betreuung und Unterbringung von Lernenden in Tagessonderschulen oder Internaten haben die Erziehungsberechtigten Pauschalbeiträge zu leisten.
+2 Der Regierungsrat legt die Höhe der Pauschalen fest.
+3
+Bei Bedürftigkeit können diese Beiträge vom Departement teilweise oder
+ganz erlassen werden.
+
+IV. Rechtsschutz und Schlussbestimmungen
 Art. 25
-Uebertritt
-1
-
-Nach der Einführungsklasse treten die Lernenden in die zweite Klasse der
-Primarschule ein.
-2 Ein vorzeitiger Uebertritt in die erste Regelklasse ist ausnahmsweise bis
-vor Ablauf des ersten Jahres möglich, wenn es der psychische und der
-schulische Entwicklungsstand erlauben. Hierüber entscheidet die Schulbehörde aufgrund eines Berichtes der Lehrperson sowie nach Rücksprache
-mit den Erziehungsberechtigten; in Zweifelsfällen ist der Schulpsychologische Dienst beizuziehen.
-3 Die Einführungsklassen können nicht wiederholt werden.
-4
-Lernende, die das Unterrichtsziel der Einführungsklassen nicht erreicht
-haben, werden den Kleinklassen zugewiesen, sofern sich keine andere
-Schulung als notwendig erweist. Das Zuweisungsverfahren richtet sich nach
-den Artikeln 14 und 15 bzw. nach der Regelung betreffend das Aufnahmeverfahren für den in Betracht fallenden anderweitigen Schultyp.
-Art. 26
-Lehrpersonen
-1 Die Lehrpersonen müssen im Besitze einer anerkannten Ausbildung für die
-Primarstufe sein und sollen über eine mindestens zweijährige Erfahrung im
-
-8
-
-Schulverordnung
-
-IV B/31/1
-
-Unterrichten von Lernenden der ersten Regelklasse und über eine heilpädagogische Ausbildung verfügen.
-2
-Mit Bewilligung des Departements können vorübergehend auch andere
-geeignete Lehrpersonen an Einführungsklassen unterrichten.
-
-V. Schlussbestimmungen
-Art. 27
 Rechtsschutz
-Der Rechtsschutz gegen Entscheide gestützt auf diese Verordnung richtet
-sich nach Artikel 114 des Bildungsgesetzes und im Übrigen nach dem Verwaltungsrechtspflegegesetz1).
-Art. 28
-Aufhebung bisherigen Rechts
-Mit Inkrafttreten dieser Verordnung werden die Verordnung vom 5. September 1984 über die Hilfsschule und die Verordnung vom 5. September 1984
-über die Einführungsklassen aufgehoben.
-Art. 29
-Vollzug
-Der Regierungsrat wird mit dem Vollzug beauftragt.
-Art. 30
-Inkrafttreten
-Diese Verordnung tritt auf den 1. August 2002 in Kraft.
-Änderungen der Verordnung:
-LR 14. Jan. 2004 (SBE 9. Bd. Heft 2 S. 63)
-Art. 6, 7 in Kraft ab 1. August 2004
-Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
-(GS II A/3/2): Art. 5 Abs. 2, 6 Abs. 2, 7, 9 Abs. 2, 16 Abs. 2, 20, 26 Abs. 2 in Kraft ab LG
-2006
-LR 25. Jan. 2006 (SBE 9. Bd. Heft 6 S. 000)
-Art. 3 Bst. b in Kraft ab 1. August 2006
+1 Bei Streitigkeiten aus dem Schulverhältnis, an denen private Schulen mit
 
+öffentlichem Auftrag beteiligt sind, kann das Departement angerufen werden, welches darüber einen Entscheid trifft.
+2
+Bei Streitigkeiten aus dem Schulverhältnis und aus dem Anstellungsverhältnis von Lehrpersonen, an denen als öffentliche Schulen anerkannte
+Einrichtungen mit privater Trägerschaft beteiligt sind, entscheidet die
+oberste Schulinstanz als kantonale Schulbehörde im Sinne von Artikel 114
+Absatz 3 des Bildungsgesetzes.
+3
+Um Übrigen richtet sich der Rechtsschutz gegen Entscheide gestützt auf
+diese Verordnung nach Artikel 114 des Bildungsgesetzes.
+Art. 26
+Aufhebung bisherigen Rechts
+Die Verordnung vom 27. Juni 2001 über den Kindergarten und die Volksschule und die Verordnung vom 25. Juni 2003 über die Sonderschulung
+werden aufgehoben.
+Art. 27
+Inkrafttreten
+Diese Verordnung tritt am 1. August 2011 in Kraft. Der Regierungsrat kann
+einzelne Bestimmungen vorzeitig in Kraft setzen.1) Über das Inkrafttreten der
+Artikel 22 und 23 Absatz 1 befindet der Regierungsrat nach der Neuregelung
+des innerkantonalen Finanzausgleichs.
 1)
 
-GS III G/1
+Art. 3 in Kraft ab 1. August 2010 (B RR 9. 2. 2010); Art. 8 –10, 12 – 19 und 24 in Kraft
+ab 1. August 2010 (B RR 15. 6. 2010)
 
-7. 5. 2006 – 30/31
+1. 7. 2010 – 35
 
-9
+7
