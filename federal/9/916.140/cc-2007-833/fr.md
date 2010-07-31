@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Ordonnance du 14 novembre 2007 sur la viticulture et l'importation de vin (Ordonnance sur le vin)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20090101-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,8 @@ sur la viticulture et l’importation de vin
 916.140
 
 (Ordonnance sur le vin)
-du 14 novembre 2007 (Etat le 1er janvier 2009)
+du 14 novembre 2007 (Etat le 1er août 2010)
+
 Le Conseil fédéral suisse,
 vu les art. 60, al. 4, 63, al 2, 4 et 5, 64, al. 1, 2 et 4, 170, al. 3, et 177 de la loi du
 29 avril 1998 sur l’agriculture1,
@@ -498,17 +499,12 @@ a.
 la région Suisse romande comprenant les cantons de Genève, Vaud, Valais,
 Fribourg, Neuchâtel, Jura et la région du lac de Bienne du canton de Berne;
 
-b.
-
-la région Suisse allemande comprenant les cantons de Bâle-Campagne et
+b.5 la région Suisse allemande comprenant les cantons de Bâle-Campagne et de
 Bâle-Ville, Soleure, Argovie, Schaffhouse, Thurgovie, St-Gall, Glaris,
-Zurich, Schwyz, Zoug, Lucerne, Obwald, Nidwald, Appenzell RhodesExtérieures et Appenzell Rhodes-Intérieures, Uri, Grisons et Berne à
-l’exception de la région du lac de Bienne;
-
-c.
-
-la région Suisse italienne comprenant le canton du Tessin.
-
+Zurich, Schwyz, Zoug, Lucerne, Obwald, Nidwald, Appenzell RhodesExtérieures et Appenzell Rhodes-Intérieures, Uri, Grison à l’exception de la
+région de la Mesolcina et Berne à l’exception de la région du Lac de Bienne;
+c.6 la région Suisse italienne comprenant le canton du Tessin et la région de la
+Mesolcina.
 Art. 21
 
 Vins d’appellation d’origine contrôlée
@@ -549,6 +545,20 @@ un système d’analyse et d’examen organoleptique du vin prêt à la vente.
 
 3 Les cantons peuvent étendre une AOC au-delà de leurs frontières:
 
+5
+6
+
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+(RO 2010 733).
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+(RO 2010 733).
+
+7
+
+916.140
+
+Agriculture
+
 a.
 
 lorsque le vignoble constitue une entité géographique bien déterminée, et
@@ -557,54 +567,71 @@ b.
 
 lorsque l’AOC commune est soumise aux mêmes exigences.
 
+3bis L’aire de production du raisin peut être étendue à une aire limitrophe du territoire suisse à la condition:
+
+a.
+
+qu’un accord international le prévoie;
+
+b.
+
+que le vignoble constitue une entité géographique bien déterminée avec le
+vignoble suisse limitrophe;
+
+c.
+
+que les exigences spécifiques soient fixées par le canton concerné d’entente
+avec l’office;
+
+d.
+
+que les dispositions applicables au contrôle hors du territoire suisse soient
+garanties par un organe de contrôle agréé dans le pays concerné. 7
+
 4 Les cantons contrôlent la conformité des vins AOC aux exigences qu’ils ont fixées
 
 conformément à l’al. 2.
-
-7
-
-916.140
-
-Agriculture
-
 5 Ils ne peuvent fixer des teneurs minimales naturelles en sucre inférieures aux
 
 teneurs suivantes:
+
+Région Suisse romande
+
 cépages blancs
 °Brix
 
 cépages rouges
 °Brix
 
-Région Suisse romande
+15,2°
 
-15,2 °
-
-17 °
+17,0°
 
 Région Suisse allemande
 
-15,8 °
+15,8°
 
-17 °
+17,0°
 
 Région Suisse italienne
 
-15,8 °
+15,8°
 
-17 °
+17,6°
 
-Le tableau de conversion des degrés Brix et des degrés Oechslé figure dans l’annexe 2.
+8
+
 6 Les rendements à l’unité de surface fixés par les cantons ne peuvent être supérieurs
 
 aux rendements suivants:
-Cépages blancs
-kg/m2
-
-Cépages rouges
-kg/m2
 
 Région Suisse romande
+
+cépages blancs
+kg/m2
+
+cépages rouges
+kg/m2
 
 1,4
 
@@ -620,9 +647,28 @@ Région Suisse italienne
 
 1,2
 
-1,0
+1,2
+
+7
+8
+9
+
+8
+
+9
+
+Introduit par le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+(RO 2010 733).
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+(RO 2010 733).
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+(RO 2010 733).
+
+Ordonnance sur le vin
 
 Art. 22
+
+916.140
 
 Vins de pays
 
@@ -653,8 +699,6 @@ Vins de pays avec dénomination traditionnelle propre
 
 1 Par vin de pays avec dénomination traditionnelle propre on entend un vin de pays:
 
-8
-
 a.
 
 obtenu à partir de raisins issus de l’aire géographique d’un seul canton;
@@ -663,10 +707,6 @@ b.
 
 portant une dénomination traditionnelle mentionnée à l’annexe 3 et définie
 par la législation du canton qui en est le détenteur.
-
-Ordonnance sur le vin
-
-916.140
 
 2 Une dénomination traditionnelle ne peut être utilisée pour un vin de pays si la
 
@@ -685,7 +725,24 @@ cépages blancs et de 14,4 °Brix pour les raisins de cépages rouges.
 
 annoncée au canton jusqu’au 31 juillet de l’année de récolte. Le canton délivre le
 droit de production concernant le vin de table pour cette surface.
+Art. 24a10
+
+Zone de production transfrontalière
+
+L’aire de production de vins de pays ou de vins de table peut être élargie à une aire
+limitrophe du territoire suisse aux conditions fixées à l’art. 21, al. 3bis.
+
+10
+
+Introduit par le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+(RO 2010 733).
+
+9
+
+916.140
 Art. 25
+
+Agriculture
 
 Répertoire des appellations d’origine contrôlée
 
@@ -729,12 +786,6 @@ Objet
 tion, à l’exception des produits provenant des plantations prévues à l’art. 2, al. 4. Il a
 pour but d’assurer le respect des dispositions de production conformément aux
 art. 21 à 24.
-9
-
-916.140
-
-Agriculture
-
 2 Le contrôle de la vendange s’effectue selon le système de l’autocontrôle et de la
 surveillance sur la base de l’analyse des risques conformément aux art. 29 et 30.
 3 Les cantons peuvent prévoir un contrôle systématique de la vendange.
@@ -744,6 +795,8 @@ Art. 29
 Obligations de l’encaveur
 
 1 L’encaveur enregistre pour chaque lot de vendange les données suivantes:
+
+10
 
 a.
 
@@ -761,6 +814,8 @@ d.
 
 la variété du cépage;
 
+Ordonnance sur le vin
+
 e.
 
 la quantité en kg;
@@ -773,9 +828,11 @@ g.
 
 la date de réception.
 
+916.140
+
 2 La teneur naturelle en sucre doit être déterminée avant tout traitement de la ven-
 
-dange au moyen d’un réfractomètre agréé par le laboratoire cantonal.
+dange au moyen d’un réfractomètre contrôlé par le laboratoire cantonal. 11
 3 L’encaveur classe les lots de vendange dans l’une des trois classes de vins définies
 
 aux art. 21 à 24.
@@ -806,9 +863,6 @@ Obligations des cantons
 1 Les cantons règlent et exécutent le contrôle de la vendange en fonction des risques
 
 encourus. Ce faisant, ils tiennent compte en particulier:
-
-10
-
 a.
 
 des risques identifiés en matière de limitation de la production et de la teneur
@@ -826,8 +880,6 @@ d.
 
 de la taille de l’entreprise;
 
-Ordonnance sur le vin
-
 e.
 
 de tout soupçon motivé d’infraction aux dispositions pertinentes;
@@ -836,16 +888,29 @@ f.
 
 d’éventuelles conditions météorologiques particulières.
 
-916.140
-
 2 Ils font procéder, le cas échéant, au déclassement de lots de vendange et de moûts
 
 selon l’art. 27.
-3 Ils collectent les déclarations d’encavage selon l’art. 29, al. 5.
+3 Ils collectent les déclarations d’encavage selon l’art. 29, al. 6. 12
+
+11
+12
+
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+(RO 2010 733).
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+(RO 2010 733).
+
+11
+
+916.140
+
+Agriculture
+
 4 Ils livrent, pour la fin de novembre de chaque année, un rapport de la vendange
 
 comprenant les données statistiques selon l’ordonnance du 30 juin 1993 concernant
-l’exécution des relevés statistiques fédéraux5.
+l’exécution des relevés statistiques fédéraux13.
 Art. 31
 
 Participation de la Confédération
@@ -892,20 +957,15 @@ tre du commerce et doit s’annoncer à l’organe de contrôle 30 jours avant l
 son activité. Une copie authentifiée de l’inscription au registre est jointe à l’annonce.
 Les producteurs définis à l’art. 36, al. 2, ne sont pas soumis à l’obligation de
 s’inscrire au registre du commerce.
-5
-
-RS 431.012.1
-
-11
-
-916.140
-
-Agriculture
-
 2 Elle doit tenir une comptabilité de cave de toutes les opérations selon un modèle de
 
 formulaire admis par l’organe de contrôle. Les travaux de comptabilité doivent être
 exécutés au fur et à mesure. Doivent notamment être enregistrés:
+
+13
+
+12
+
 a.
 
 les entrées et les sorties;
@@ -913,6 +973,12 @@ les entrées et les sorties;
 b.
 
 les noms des fournisseurs et des acheteurs commerciaux;
+
+RS 431.012.1
+
+Ordonnance sur le vin
+
+916.140
 
 c.
 
@@ -976,16 +1042,10 @@ Obligations de l’organe de contrôle
 compte en particulier:
 a.
 
-12
-
 des risques identifiés en matière d’assemblage, de coupage, de respect des
 dénominations et désignations;
 
-Ordonnance sur le vin
-
 b.
-
-916.140
 
 des antécédents de l’entreprise contrôlée au regard du respect de la législation;
 
@@ -1000,6 +1060,11 @@ de la taille de l’entreprise;
 e.
 
 de la diversité des vins commercialisés;
+13
+
+916.140
+
+Agriculture
 
 f.
 
@@ -1050,35 +1115,36 @@ Organe de contrôle
 
 1 L’exécution du contrôle est confiée à la fondation «Contrôle suisse du commerce
 
-des vins» (organe de contrôle fédéral).6
+des vins» (organe de contrôle fédéral).14
 1bis L’organe de contrôle fédéral agit conformément au contrat de prestations avec
 
 l’office. Le contrat régit notamment les obligations de l’organe de contrôle fédéral,
-la surveillance et la protection des données.7
+la surveillance et la protection des données.15
 2 Pour les producteurs qui ne transforment et ne vendent que leurs propres produits,
 
 qui n’achètent pas plus de 20 hl par an en provenance de la même région de production, un contrôle équivalent relevant de la responsabilité du canton peut être reconnu
-par l’office. Les organes de contrôle désignés par les cantons sont soumis aux obli6
-7
-
-Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5843).
-Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5843).
-
-13
-
-916.140
-
-Agriculture
-
-gations selon l’art. 35. L’office statue sur la reconnaissance de l’équivalence des
+par l’office. Les organes de contrôle désignés par les cantons sont soumis aux obligations selon l’art. 35. L’office statue sur la reconnaissance de l’équivalence des
 contrôles sur demande des cantons. Il peut révoquer la reconnaissance en cas de
 non-respect des obligations.
 3 Toute entreprise répondant aux exigences de l’al. 2 peut demander à être soumise
 
 au contrôle de l’organe de contrôle fédéral.
-Art. 378
+
+14
+15
+
+14
+
+Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5843).
+Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5843).
+
+Ordonnance sur le vin
+
+916.140
+
+Art. 3716
 Art. 38
 
 Frais de contrôle et émoluments
@@ -1107,7 +1173,7 @@ selon l’art. 34, al. 2. En cas de soupçon d’infraction, leur activité peut
 en tout temps.
 2 Les entreprises soumises au contrôle selon les dispositions de l’ordonnance du
 
-22 septembre 1997 sur l’agriculture biologique9 peuvent demander à l’organe de
+22 septembre 1997 sur l’agriculture biologique17 peuvent demander à l’organe de
 contrôle respectif que le contrôle du commerce des vins soit effectué par l’organisme de certification, sous réserve que les conditions énoncées à l’art. 35 soient
 respectées. L’organe de certification transmet le résultat de son contrôle à l’organe
 de contrôle respectif.
@@ -1126,27 +1192,27 @@ cole ou à celle sur les denrées alimentaires observée dans le cadre de leur a
 
 les données relatives au dédouanement, nécessaires à l’exécution de la présente
 ordonnance.
-8
-9
-
-14
-
-Abrogé par le ch. I de l’O du 12 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 5843).
-RS 910.18
-
-Ordonnance sur le vin
-
-916.140
-
 4 Sur
 
 demande, les services fédéraux et cantonaux transmettent aux organes de
 contrôle tout renseignement utile à leur activité.
-Art. 4110
+
+16
+17
+
+Abrogé par le ch. I de l'O du 12 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 5843).
+RS 910.18
+
+15
+
+916.140
+Art. 4118
+
+Agriculture
 
 Surveillance
 
-L’organe de contrôle fédéral est soumis à la surveillance du département.
+L'organe de contrôle fédéral est soumis à la surveillance du département.
 
 Section 6
 
@@ -1200,27 +1266,28 @@ qui remplissent les obligations décrites à l’art. 34.
 
 2 Les parts du «contingent particulier» ne sont attribuées qu’aux personnes:
 
-a.
+18
 
-10
+16
+
+a.
 
 qui importent les vins dans des récipients d’une contenance supérieure à 2
 litres, et
 
-Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5843).
-
-15
-
-916.140
 b.
-
-Agriculture
 
 qui les destinent uniquement à leurs clients particuliers (hôteliers et restaurateurs inclus), qui achètent les vins pour leur propre usage ou le débit dans
 leur restaurant ou hôtel, toute autre forme de commerce étant exclue.
 
+Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5843).
+
+Ordonnance sur le vin
+
 Art. 45
+
+916.140
 
 Attribution des parts de contingent tarifaire
 
@@ -1232,7 +1299,7 @@ des déclarations d’importation.
 3 Les parts du «contingent particulier» sont attribuées chaque année pour un volume
 
 de 10 000 hl en vertu du protocole franco-suisse du 11 juin 1965 concernant la
-gestion du contingent de vins français destinés à la clientèle particulière suisse11. Les
+gestion du contingent de vins français destinés à la clientèle particulière suisse19. Les
 importations ne sont pas imputées au contingent tarifaire.
 Art. 46
 
@@ -1279,48 +1346,48 @@ droit.
 
 2008 peuvent être élaborés conformément aux exigences fixées par les cantons selon
 l’ancien droit fédéral.
-11
-
-16
-
-RS 0.946.293.492.1
-
-Ordonnance sur le vin
-
-916.140
-
 3 Les cantons doivent adapter leurs dispositions relatives aux vins d’appellation
 
 d’origine contrôlée le 1er juin 2009 au plus tard.
+
+19
+
+RS 0.946.293.492.1
+
+17
+
+916.140
 Art. 49
+
+Agriculture
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 28 mai 1997 sur le contrôle du commerce des vins12 et l’ordonnance du 7 décembre 1998 sur le vin13 sont abrogées.
+L’ordonnance du 28 mai 1997 sur le contrôle du commerce des vins20 et l’ordonnance du 7 décembre 1998 sur le vin21 sont abrogées.
 Art. 50
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-12
-13
+20
+21
+
+18
 
 [RO 1997 1182, 1999 303 ch. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705
 ch. II 102]
 [RO 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 annexe 4 ch. 53]
 
-17
-
 916.140
 
-Agriculture
+Ordonnance sur le vin
 
-Annexe 1
+Annexe 122
 (art. 19, al. 1)
 
 Termes vinicoles spécifiques
-Mentions
+Désignations
 
 Définitions
 
@@ -1335,83 +1402,88 @@ Sélection
 de grains nobles
 
 Vin d’appellation d’origine contrôlée élaboré avec des
-raisins atteints par la pourriture noble. La teneur
-naturelle minimale en sucre est fixée par les cantons.
-Elle est au minimum de 26,0 % Brix. Tout
-enrichissement ou concentration est interdit.
+raisins atteints par la pourriture noble. La teneur naturelle
+minimale en sucre est fixée par les cantons. Elle est au
+minimum de 26,0 % Brix. Tout enrichissement ou
+concentration est interdit.
 
 Beerli/Beerliwein
 
-Vin rouge d’appellation d’origine contrôlée vinifié
-sans les rafles.
+Vin rouge d’appellation d’origine contrôlée vinifié sans
+les rafles.
 
-Château/Castello/Schloss
+Château/Castello/
+Schloss
 
 Dénomination pour un vin d’appellation d’origine
 contrôlée définie par la législation cantonale.
 
 Eiswein/Vin de glace
 
-Vin d’appellation d’origine contrôlée issu de raisins
-gelés sur souche au moment de la récolte et pressés
-avant leur dégel. La récolte doit avoir lieu à une
-température inférieure ou égale à –7 °C. Tout enrichissement ou concentration est interdit. Minimum
-15 % vol. d’alcool en puissance, soit 25,3 % Brix
-minimum.
+Vin d’appellation d’origine contrôlée issu de raisins gelés
+sur souche au moment de la récolte et pressés avant
+leur dégel. La récolte doit avoir lieu à une température
+inférieure ou égale à –7 °C. Tout enrichissement ou
+concentration est interdit. Minimum 15 % vol. d’alcool
+en puissance, soit 25,3 % Brix minimum.
 
-Federweiss/Weissherbst
+Federweiss/
+Weissherbst
 
-Vin d’appellation d’origine contrôlée de Suisse
-alémanique issu de raisins de cépages rouges pressés
-avant ou en début de la fermentation.
+Vin d’appellation d’origine contrôlée de Suisse alémanique
+issu de raisins de cépages rouges pressés avant ou en début
+de la fermentation.
 
 Flétri, flétri sur souche
 
-Vin doux d’appellation d’origine contrôlée issu de
-raisins flétris sur souche, d’une teneur de 13 % vol.
-d’alcool en puissance au minimum, n’ayant subi
-aucune addition d’alcool, de sucre ou de jus de raisin
-concentré, et qui contient encore du sucre résiduel
-après fermentation normale. Tout enrichissement ou
-concentration est interdit. Les dénominations mi-flétri,
-semi-flétri, etc. sont interdites.
+Vin doux d’appellation d’origine contrôlée issu de raisins
+flétris sur souche, d’une teneur de 13 % vol. d’alcool
+en puissance au minimum, n’ayant subi aucune addition
+d’alcool, de sucre ou de jus de raisin concentré, et qui
+contient encore du sucre résiduel après fermentation
+normale. Tout enrichissement ou concentration est interdit.
+Les dénominations mi-flétri, semi-flétri, etc. sont interdites.
 
 Gletscherwein/
 Vin des Glaciers
 
 Vin blanc d’appellation d’origine contrôlée produit en
 Valais, élevé dans le Val d’Anniviers selon la tradition
-locale, élaboré avec des vins d’un ou plusieurs
-cépages, de plusieurs millésimes, présentant une
-tendance oxydative.
+locale, élaboré avec des vins d’un ou plusieurs cépages, de
+plusieurs millésimes, présentant une tendance oxydative.
 
-18
+22
+
+Nouvelle teneur selon le ch. II de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+(RO 2010 733).
+
+19
 
 916.140
 
-Ordonnance sur le vin
+Agriculture
 
-Mentions
+Désignations
 
 Définitions
 
 Oeil-de-Perdrix
 
-Vin rosé d’appellation d’origine contrôlée issu de
-raisins indigènes du cépage Pinot noir.
+Vin rosé d’appellation d’origine contrôlée issu de raisins
+indigènes du cépage Pinot noir.
 
 Passerillé/Strohwein/
 Sforzato
 
-Vin d’appellation d’origine contrôlée élaboré à partir
-de raisins blancs ou rouges séchés sur de la paille, des
-claies, des cagettes ou par autre méthode appropriée.
-Tout enrichissement ou concentration est interdit.
+Vin d’appellation d’origine contrôlée élaboré à partir de
+raisins blancs ou rouges séchés sur de la paille, des claies,
+des cagettes ou par autre méthode appropriée. Tout
+enrichissement ou concentration est interdit.
 
 Pressé doux/Süssdruck
 
-Vin rosé élaboré à partir de raisins rouges pressés
-avant ou durant la phase initiale de fermentation.
+Vin rosé élaboré à partir de raisins rouges pressés avant
+ou durant la phase initiale de fermentation.
 
 Primeur/Novello/
 Vin nouveau
@@ -1419,13 +1491,14 @@ Vin nouveau
 Vin vinifié et mis en bouteille avant la fin de l’année
 de récolte.
 
-Riserva
+Riserva/Reserva
 
-Vin d’appellation d’origine contrôlée tessinois mis
-dans le commerce après une période de vieillissement
-d’au moins 18 mois pour les vins rouges et 12 mois
-pour les vins blancs à partir du 1er octobre de l’année
-de récolte.
+Vin d’appellation d’origine contrôlée pour les vins
+du Tessin ou de la Mesolcina (Riserva) ou des Grisons
+(Reserva) mis dans le commerce après une période de
+vieillissement d’au moins 18 mois pour les vins rouges et
+12 mois pour les vins blancs à partir du 1er octobre de
+l’année de récolte.
 
 Spätlese/
 Vendange tardive/
@@ -1433,10 +1506,10 @@ Vendemmia tardiva
 
 Vin d’appellation d’origine contrôlée issu de raisins
 récoltés au moins 7 jours après la date des vendanges
-usuelles de l’appellation et du cépage considéré et
-produit selon des critères qualitatifs définis dans la
-législation cantonale. La richesse naturelle en sucre
-doit être supérieure à la moyenne de l’année.
+usuelles de l’appellation et du cépage considéré et produit
+selon des critères qualitatifs définis dans la législation
+cantonale. La richesse naturelle en sucre doit être
+supérieure à la moyenne de l’année.
 
 Sur lie(s)/auf der Hefe
 ausgebaut
@@ -1445,11 +1518,11 @@ Vin élevé sur lie pendant au moins un hiver.
 
 Trockenbeerenauslese
 
-Vin d’appellation d’origine contrôlée, constitué par
-des raisins flétris sur souche, récoltés et vinifiés selon
-la tradition en Suisse alémanique. Teneur naturelle
-minimale de 34,3 % Brix. Tout enrichissement ou
-concentration est interdit.
+Vin d’appellation d’origine contrôlée, constitué par des
+raisins flétris sur souche, récoltés et vinifiés selon la
+tradition en Suisse alémanique. Teneur naturelle minimale
+de 34,3 % Brix. Tout enrichissement ou concentration est
+interdit.
 
 Village(s)
 
@@ -1459,18 +1532,18 @@ contrôlée définie par la législation cantonale.
 Vin doux naturel
 
 Synonyme pour un vin de liqueur répondant à une
-définition cantonale précise en matière de limitation de
-la production et de la teneur en sucre. Tout
-enrichissement ou concentration est interdit.
+définition cantonale précise en matière de limitation de la
+production et de la teneur en sucre. Tout enrichissement ou
+concentration est interdit.
 
-19
+20
 
 916.140
 
-Agriculture
+Ordonnance sur le vin
 
-Annexe 2
-(art. 21, al. 5)
+Annexe 223
+(art. 21, al.5)
 
 Table de conversion des degrés Brix et des degrés Oechslé
 Degré Oechslé en fonction du pour-cent massique de saccharose
@@ -1534,41 +1607,41 @@ Température de référence: 20 °C
 7.8
 11.7
 15.7
-19.7
-23.7
+19.6
+23.6
 27.7
-30.2
-31.0
+30.1
+30.9
 31.8
 32.6
 33.4
-34.3
-35.1
+34.2
+35.0
 35.9
-35.7
+36.7
 37.5
-38.4
+38.3
 39.2
 40.0
-40.9
-41.7
+40.8
+41.6
 42.5
 43.3
-44.2
+44.1
 45.0
 45.8
-45.7
+46.6
 47.5
-48.4
+48.3
 49.2
 50.0
 50.9
 51.7
-52.6
+52.5
 53.4
-54.3
+54.2
 55.1
-56.0
+55.9
 56.8
 
 14.0
@@ -1614,37 +1687,37 @@ Température de référence: 20 °C
 22.0
 
 56.8
-57.7
+57.6
 58.5
 59.4
 60.2
 61.1
-62.0
+61.9
 62.8
 63.7
 64.5
 65.4
-66.3
+66.2
 67.1
 68.0
-68.9
-69.6
+68.8
+69.7
 70.6
 71.5
-72.4
+72.3
 73.2
 74.1
 75.0
-75.9
-76.8
+75.8
+76.7
 77.6
 78.5
 79.4
 80.3
-81.2
-82.1
-83.0
-83.9
+81.1
+82.0
+82.9
+83.8
 84.7
 85.6
 86.5
@@ -1699,52 +1772,58 @@ Température de référence: 20 °C
 
 91.9
 92.8
-93.8
+93.7
 94.6
-95.6
-96.5
-97.4
-98.3
+95.5
+96.4
+97.3
+98.2
 99.2
 100.1
 101.0
 101.9
-102.9
-103.8
+102.8
+103.7
 104.7
 105.6
-106.6
-107.5
+106.5
+107.4
 108.4
 109.3
-110.3
-111.2
+110.2
+111.1
 112.1
-113.1
-114.0
+113.0
+113.9
 114.9
-115.9
-116.8
+115.8
+116.7
 117.7
-118.7
+118.6
 119.6
-120.6
+120.5
 121.5
-122.5
-123.4
-124.4
-125.3
-126.3
+122.4
+123.3
+124.3
+125.2
+126.2
 127.2
-128.2
+128.1
 129.1
 
-20
+23
 
-Ordonnance sur le vin
+Nouvelle teneur selon le ch. II de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+(RO 2010 733).
+
+21
 
 916.140
-Annexe 314
+
+Agriculture
+
+Annexe 324
 (art. 23, al. 1, let. b)
 
 Dénominations traditionnelles
@@ -1756,20 +1835,20 @@ Fendant (VS)
 Goron (VS)
 Johannisberg du Valais (VS)
 Malvoisie du Valais (VS)
-Nostrano (TI)
+Nostrano (TI et Mesolcina)
 Salvagnin (VD)
 Païen ou Heida (VS)
 
-14
+24
 
-Nouvelle teneur selon le ch. II de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5843).
+22
 
-21
+Nouvelle teneur selon le ch. II de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+(RO 2010 733).
 
 916.140
 
-Agriculture
+Ordonnance sur le vin
 
 Annexe 4
 (art. 18, al. 2)
@@ -1830,4 +1909,10 @@ Réduction des contributions de 10 %, mais de 200 francs au moins et de 1000 fra
 au plus. Un refus des contrôles entraîne la suppression des contributions pour la
 mesure concernée.
 
-22
+23
+
+916.140
+
+24
+
+Agriculture
