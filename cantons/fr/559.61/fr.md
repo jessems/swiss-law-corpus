@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "559.61"
 title: "Ausführungsbeschluss zum Konkordat über die Sicherheitsunternehmen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/20881/fr"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/20882/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4776"
 format: "pdf"
 ---
@@ -47,39 +47,22 @@ concordat.
 
 Entreprises de sécurité – A
 
+Art. 3
+…
+
 559.61
 
-Art. 3
 b) Service
-1 Le Service de la police du commerce (ci-après : le Service) est l’organe
-d’exécution de la Direction de la sécurité et de la justice.
-2 Il est compétent pour :
-a) délivre les autorisations régies par le concordat ;
-b) reconnaître les autorisations ou les certificats de capacité ou d’aptitude
-délivrés par les cantons non concordataires (art. 10 al. 3 et 10a du
-concordat) ;
-c) approuver les matériaux utilisés par les agents de sécurité (art. 18 et 19
-du concordat) ;
-d) recevoir des autorités compétentes d’autres cantons concordataires et
-communiquer à celles-là tout fait pouvant entraîner le retrait d’une
-autorisation ainsi que toute autre décision prise à l’encontre d’une
-personne soumise au concordat (art. 14 al. 1 du concordat) ;
-e) recevoir les communications des entreprises de sécurité (art. 11 du
-concordat) et des autorités judiciaires (art. 11b du concordat) ;
-f) organiser le test d’aptitude pour les chiens et les maîtres chiens.
-3 Il prend en outre toutes les décisions et les mesures qui ne sont pas
-attribuées par le présent arrêté à une autre autorité.
+
 Art. 4
-
 c) Commission d’examen pour les entreprises de sécurité
-
 1 La Commission d’examen pour les entreprises de sécurité (ci-après : la
-
-Commission d’examen) est composée de trois membres, soit d’un
-président, choisi à l’extérieur de l’administration, du chef du Service et
-d’un représentant de la Police cantonale.
+Commission d’examen) est composée de trois membres, soit un président,
+représentant la Direction de la sécurité et de la justice, et deux personnes
+représentant la Police cantonale.
 2 Les membres sont nommés pour une période administrative de quatre
-ans. Le secrétariat de la Commission d’examen est assumé par le Service.
+ans. Le secrétariat de la Commission d’examen est assumé par la Police
+cantonale.
 3 La Commission d’examen est notamment compétente pour :
 a) organiser les examens portant sur la connaissance de la législation
 applicable aux entreprises et aux agents de sécurité (art. 8 al. 1 let. f et
@@ -89,18 +72,35 @@ Commission concordataire pour les entreprises de sécurité (ci-après : la
 Commission concordataire).
 Art. 5
 d) Police cantonale
-1 La Police cantonale collabore à l’application du concordat.
+1 La Police cantonale est l’organe d’exécution de la Direction de la sécurité
+et de la justice.
+2 Elle est compétente pour :
+a) délivrer les autorisations régies par le concordat (art. 7 à 10a du
+concordat) ;
+b) délivrer les autorisations régies par l’article 6 du présent arrêté ;
+c) reconnaître les autorisations ou les certificats de capacité ou d’aptitude
+délivrés par les cantons non concordataires (art. 10 al. 3 et 10a du
+concordat) ;
+d) approuver les matériaux utilisés par les agents de sécurité (art. 18 et 19
+du concordat) ;
+e) recevoir des autorités compétentes d’autres cantons concordataires et
+communiquer à celles-là tout fait pouvant entraîner le retrait d’une
+autorisation ainsi que toute autre décision prise à l’encontre d’une
+personne soumise au concordat (art. 14 al. 1 du concordat) ;
+f) recevoir les communications des entreprises de sécurité (art. 11 du
+concordat) et des autorités judiciaires (art. 11a du concordat) ;
+
 2
 
 Entreprises de sécurité – A
 
 559.61
 
-2 Elle donne son préavis sur les demandes d’autorisations.
-3 Elle est chargée de vérifier si les personnes soumises au concordat sont
-
-autorisées. Elle peut être chargée, par la Direction de la sécurité et de la
-justice ou par le Service, de procéder à d’autres contrôles.
+g) organiser le test d’aptitude pour les chiens et les maîtres chiens ;
+h) contrôler l’application du concordat, notamment en vérifiant si les
+personnes soumises au concordat sont autorisées.
+3 Elle prend en outre toutes les décisions et les mesures qui ne sont pas
+attribuées par le présent arrêté à une autre autorité.
 II. Personnel de surveillance d’établissements publics
 Art. 6
 1 Les personnes chargées du maintien de l’ordre dans les établissements
@@ -120,8 +120,8 @@ III. Procédure d’autorisation
 Art. 8
 Généralités
 Les demandes d’autorisations d’exploiter, d’engager du personnel,
-d’exercer et d’utiliser un chien doivent être adressées au Service par
-l’entreprise de sécurité ou par l’exploitant de l’établissement public, au
+d’exercer et d’utiliser un chien doivent être adressées à la Police cantonale
+par l’entreprise de sécurité ou par l’exploitant de l’établissement public, au
 moyen de la formule prévue à cet effet.
 Art. 9 et 10
 …
@@ -131,35 +131,41 @@ Examen pour les chefs d’entreprises et de succursales
 par année.
 2 Le responsable de l’entreprise de sécurité ou le chef de succursale doit
 être inscrit à l’examen par l’entreprise de sécurité.
-3 Le contenu, le barème et les conditions de réussite de l’examen sont
-réglés par une directive de la Commission concordataire (art. 8 al. 2 du
-concordat).
+
 3
 
 Entreprises de sécurité – A
 
 559.61
 
+3 Le contenu, le barème et les conditions de réussite de l’examen sont
+
+réglés par une directive de la Commission concordataire (art. 8 al. 2 du
+concordat).
 Art. 12
 Renouvellement des autorisations
-1 Les requêtes de renouvellement d’autorisations doivent être adressées au
-Service par l’entreprise de sécurité ou par l’exploitant de l’établissement
-public, au moyen de la formule prévue à cet effet.
+1 Les requêtes de renouvellement d’autorisations doivent être adressées à la
+Police cantonale par l’entreprise de sécurité ou par l’exploitant de
+l’établissement public, au moyen de la formule prévue à cet effet.
 2 La demande de renouvellement doit être présentée à l’autorité compétente
 au moins quatre mois avant l’échéance de l’autorisation.
-3 Le Service détermine si et pour quelle matière l’examen doit être à
-nouveau effectué par les chefs d’entreprises et de succursales.
+3 La Police cantonale détermine si et pour quelle matière l’examen doit être
+à nouveau effectué par les chefs d’entreprises et de succursales.
 Art. 13
 
 Traitement des données concernant les personnes soumises au
 concordat
-1 Le Service tient un fichier des entreprises, des succursales d’entreprises
-et de leurs représentants ainsi que des agents de sécurité titulaires d’une
-autorisation délivrée par le canton.
-2 Il communique régulièrement aux autorités compétentes des cantons
-concordataires l’état des personnes soumises au concordat et autorisées
-dans le canton ; l’accès à ces données personnelles peut être accordé au
-moyen d’une procédure d’appel.
+1 La Police cantonale tient le fichier des entreprises, des succursales
+d’entreprises et de leurs représentants ainsi que des agents de sécurité et
+des surveillants d’établissements publics titulaires d’une autorisation
+délivrée par le canton. Le fichier des entreprises de sécurité et des
+succursales d’entreprises est publié sur le site Internet de la Police
+cantonale.
+2 La Police cantonale communique régulièrement à la Commission
+concordataire concernant les entreprises de sécurité (CES) la liste des
+personnes soumises au concordat et autorisées dans le canton qui ont fait
+l’objet de mesures administratives au sens de l’article 13 du concordat ;
+l’accès à ces données peut être accordé au moyen d’une procédure d’appel.
 3 Les dispositions de la loi sur la protection des données s’appliquent pour
 le surplus.
 IV. Emoluments et voies de droit
@@ -171,13 +177,6 @@ d’exploiter ou d’engager un chef de succursale
 b) octroi, renouvellement, refus ou retrait de l’autorisation
 d’engager un agent de sécurité ou de l’autorisation
 d’exercer
-c) reconnaissance d’autorisations ou de certificats de
-capacité émanant d’autres cantons non concordataires
-(sous réserve de l’application de la loi fédérale sur le
-marché intérieur)
-d) octroi, refus ou retrait d’autorisations temporaires (par
-personne)
-e) examens
 
 Fr.
 
@@ -185,15 +184,21 @@ Fr.
 
 300.–
 
-200 à 300.–
-100.–
-
 4
 
 Entreprises de sécurité – A
 
 559.61
 
+c) reconnaissance d’autorisations ou de certificats de
+capacité émanant d’autres cantons non concordataires
+(sous réserve de l’application de la loi fédérale sur le
+marché intérieur)
+200 à 300.–
+d) octroi, refus ou retrait d’autorisations temporaires (par
+personne)
+100.–
+e) examens
 – 1 partie
 200.–
 – 2 parties
@@ -229,5 +234,10 @@ Art. 17
 1 Cet arrêté entre en vigueur le 1er janvier 1999.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 imprimé en livrets.
-
 5
+
+Entreprises de sécurité – A
+
+559.61
+
+6
