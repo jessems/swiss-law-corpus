@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "853.211"
 title: "Ordonnance sur la politique de la jeunesse"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/50796/fr"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/50798/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9602"
 format: "pdf"
 ---
@@ -48,10 +48,17 @@ sièges
 
 Art. 5 Les sièges du Parlement de la jeunesse sont répartis de la manière
 suivante :
-a) vingt-cinq sièges sont attribués au Centre jurassien d'enseignement et de
-formation et répartis entre les divisions selon le nombre d'élèves;
-b) un siège est attribué au Collège Saint-Charles de Porrentruy;
-c) quatre sièges sont attribués aux personnes sorties de la scolarité
+a)
+
+vingt-cinq sièges sont attribués au Centre jurassien d'enseignement et
+de formation et répartis entre les divisions selon le nombre d'élèves;
+b)
+un siège est attribué au Collège Saint-Charles de Porrentruy;
+bbis)3) un siège est attribué à la Fondation rurale interjurassienne à
+Courtemelon;
+4)
+c)
+trois sièges sont attribués aux personnes sorties de la scolarité
 obligatoire fréquentant un établissement du niveau secondaire II à
 l'extérieur du Canton ou n'étant pas scolarisées.
 
@@ -444,8 +451,14 @@ Le chancelier : Sigismond Jacquod
 1)
 2)
 
+3)
+4)
+
 RSJU 853.21
 Nouvelle teneur selon le ch. I de l'ordonnance du 5 mai 2009, en vigueur depuis le 1er juillet
 2009
+Introduite par le ch. I de l'ordonnance du 9 mars 2010, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l'ordonnance du 9 mars 2010, en vigueur depuis le
+1er août 2010
 
 8
