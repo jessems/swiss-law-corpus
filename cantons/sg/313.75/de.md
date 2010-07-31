@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.75"
 title: "Bäderverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/77027/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/77029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15447"
 format: "pdf"
 ---
@@ -20,16 +20,15 @@ als Verordnung:
 
 I. Allgemeine Bestimmungen
 Geltungsbereich
-Art. 1.
-1
-Diese Verordnung gilt für:
+Art. 1.3
+1 Diese Verordnung gilt für:
 a) öffentliche Naturbäder, wie See-, Fluss- und Weiherbäder;
 b) öffentliche Bäder mit künstlichen Becken, wie Freiluft- und Hallenbäder;
-c) Bäder mit beschränktem öffentlichem Zutritt in Schulen, Hotels, Heimen,
-Heilanstalten und ähnlichen Institutionen.
-2 Der Begriff Bäder umfasst auch die dazugehörenden Einrichtungen wie
+c) öffentliche Duschanlagen.
+2 Öffentlichen Bädern und öffentlichen Duschanlagen gleichgestellt sind
 
-Duschen, Toiletten, Whirlpools, Saunatauchbecken und Betriebsräume.
+entsprechende Anlagen in Sportanlagen, Schulen, Hotels, Campingplätzen,
+Heimen, Heilanstalten und ähnlichen Institutionen.
 
 II. Technische Anforderungen
 Grundsatz
@@ -37,12 +36,9 @@ Art. 2.
 1 Bäder werden so angelegt und betrieben, dass die Gesundheit der Badegäste
 nicht gefährdet ist.
 Technik und Hygiene
-Art. 3.
+Art. 3.4
 1 Bäder werden räumlich so gestaltet und eingerichtet, dass sie hygienisch und
-technisch sicher betrieben werden können.3
-2 Für die Aufbereitung von Schwimmbadwasser dürfen nur die vom Bundesamt
-für Gesundheit zugelassenen Desinfektionsmittel und Desinfektionsverfahren4
-eingesetzt werden.
+technisch sicher betrieben werden können.
 
 III. Betriebliche Anforderungen
 Badewasser und Raumluft
@@ -52,14 +48,15 @@ Bades die Anforderungen nach dem Anhang zu dieser Verordnung.
 Verantwortliche Person
 a) Bezeichnung
 Art. 5.
-1 Der Betreiber des Bades bezeichnet eine für den Betrieb verantwortliche
+1
+Der Betreiber des Bades bezeichnet eine für den Betrieb verantwortliche
 Person und je nach Bedarf einen oder mehrere Stellvertreter.
 b) Aufgaben
 Art. 6.
-1
-Die verantwortliche Person ist zur Selbstkontrolle und zur Einhaltung der
+1 Die verantwortliche Person ist zur Selbstkontrolle und zur Einhaltung der
 vorgeschriebenen Toleranzwerte verpflichtet.
-2 Die Selbstkontrolle beinhaltet mikrobiologische, physikalische und chemische
+2
+Die Selbstkontrolle beinhaltet mikrobiologische, physikalische und chemische
 Untersuchungen des Badewassers sowie das Führen einer Dokumentation.
 Diese umfasst insbesondere Angaben über den Badebetrieb und dessen
 Organisation, eine Gefahrenanalyse, Weisungen für das Personal sowie das
@@ -69,25 +66,24 @@ IV. Aufsicht
 Amt für Gesundheits- und Verbraucherschutz
 Art. 7.5
 1 Das Amt für Gesundheits- und Verbraucherschutz:
-
 a) inspiziert Bäder;
 b) entnimmt Proben für Laboruntersuchungen;
 c) teilt die Ergebnisse der Inspektionen und Laboruntersuchungen der
+
 verantwortlichen Person, dem Betreiber des Bades und der zuständigen
 Gemeindebehörde mit;
 d) verfügt Massnahmen und erstattet Strafanzeige.
 2 Es kann Dritte zu Inspektionen und Probenahmen beiziehen.
-3
+3 Es kann die Öffentlichkeit über die Wasserqualität informieren und den
 
-Es kann die Öffentlichkeit über die Wasserqualität informieren und den
 Betreiber zur Information der Gäste verpflichten.
 
 Kosten
 Art. 8.
-1 Der Betreiber des Bades trägt die Kosten der Laboruntersuchungen. Bei
+1
+Der Betreiber des Bades trägt die Kosten der Laboruntersuchungen. Bei
 Nachkontrollen wird der effektive Aufwand berechnet.
-2
-Die Kosten richten sich nach Art. 3 der Verordnung über die
+2 Die Kosten richten sich nach Art. 3 der Verordnung über die
 Lebensmittelkontrolle vom 29. Mai 19966.
 
 V. Schlussbestimmungen
@@ -102,15 +98,12 @@ Bestehende Bäder sind dieser Verordnung spätestens bei einer Sanierung
 anzupassen.
 Vollzugsbeginn
 Art. 11.
-1 Diese Verordnung wird ab 1. Januar 2001 angewendet.
-Der Präsident der Regierung:
-lic. iur. Anton Grüninger, Landammann
-Der Staatssekretär:
-lic. iur. Martin Gehrer
+1
+Diese Verordnung wird ab 1. Januar 2001 angewendet.
 
 Anhang
 A. Naturbäder
-(Art. 1 lit. a der Bäderverordnung)
+(Art. 1 Bst. a der Bäderverordnung)
 
 Qualitätsklassen
 Keimart
@@ -169,33 +162,31 @@ vom Baden
 abgeraten
 
 B.Übrige Bäder
-(Art. 1 lit. b und c der Bäderverordnung)
+(Art. 1 Bst. b der Bäderverordnung)
 
 Toleranzwert
 
 Grenzwert
 
-8
-
 9
+
+10
 
 KBE = koloniebildende Einheiten
 
 1.
 
-2.
-
 Mikrobiologische
 Beurteilungskriterien
 Aerobe mesophile Keime
 Escherichia coli
-Pseudomonas aeruginosa10
 
 1000 KBE/ml
 nicht nachweisbar in 100 ml
-nicht nachweisbar in 100 ml
 
-Legionella pneumophila11, 12
+Pseudomonas aeruginosa11
+
+2.
 
 nicht nachweisbar in 100 ml
 
@@ -205,12 +196,11 @@ a) Desinfektionsmittel im
 Beckenwasser
 Freies Chlor
 Gebundenes Chlor
-Ozon13
+Ozon12
 
 höchstens 0,8 mg/l
 höchstens 0,3 mg/l
-max.
-0,02 mg/l
+höchstens 0,02 mg/l
 
 b) Oxidierbarkeit des
 Beckenwassers
@@ -234,28 +224,48 @@ Trübung
 einwandfreie Sicht über den
 ganzen Beckenboden
 
-1 Im Amtsblatt veröffentlicht am 11. Dezember 2000, ABl 2000, 2749; in
-Vollzug ab 1. Januar 2001. Geändert durch Abschnitt II Ziff. 18 des VI.
-Nachtrags zur GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
+C.Warmwasser für Duschen, Whirlpools und sonstige Einrichtungen mit
+Aerosolbildung
+(Art. 1 der Bäderverordnung)
+
+Toleranzwert
+
+Grenzwert
+
+KBE = koloniebildende
+Einheiten
+
+KBE = koloniebildende
+Einheiten
+
+1000 KBE/l
+
+10 000 KBE/l
+
+Mikrobiologische
+Beurteilungskriterien
+Legionella pneumophila
+
+1 nGS 36-8. Im Amtsblatt veröffentlicht am 11. Dezember 2000, ABl 2000,
+2749; in Vollzug ab 1. Januar 2001. Geändert durch Abschnitt II Ziff. 18 des
+VI. Nachtrags zur GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3);
+Nachtrag vom 29. Juni 2010, nGS 45-68.
 2 sGS 311.1.
-3 SIA-Norm 385/1 «Wasser und Wasseraufbereitungsanlagen in
-Gemeinschaftsbädern».
-4 Bulletin des Bundesamtes für Gesundheit 1986, Nr. 38, S. 316.
+3 Fassung gemäss Nachtrag.
+4 Fassung gemäss Nachtrag.
 5 Geändert durch VI. Nachtrag zum GeschR.
 6 sGS 315.11.
 7 nGS 24-50 (sGS 313.75).
-8 Wert, bei dessen Überschreiten eine Beanstandung erfolgt und Massnahmen
+8 Fassung gemäss Nachtrag.
+9 Wert, bei dessen Überschreiten eine Beanstandung erfolgt und Massnahmen
 zu ergreifen sind.
-9 Wert, bei dessen Überschreiten mit einer gesundheitlichen Gefährdung des
-Badegastes gerechnet werden muss. Beim Überschreiten eines Grenzwertes ist
-der Badebetrieb unverzüglich einzustellen. Die Wiederaufnahme des Betriebes
-darf erst nach Behebung der Störung und Unterschreiten des Grenzwertes
+10 Wert, bei dessen Überschreiten mit einer gesundheitlichen Gefährdung des
+Badegastes gerechnet werden muss. Beim Überschreiben eines Grenzwerts ist
+der Badebetrieb unverzüglich einzustellen. Die Wiederaufnahme des Betriebs
+darf erst nach Behebung der Störung und Unterschreiten des Grenzwerts
 erfolgen.
-10 Kontrolluntersuchungen im Reinwasser, nur wenn die
-Badewasseruntersuchungen Störungen in der Aufbereitung vermuten lassen.
 11 Kontrolluntersuchungen im Reinwasser, nur wenn die
 Badewasseruntersuchungen Störungen in der Aufbereitung vermuten lassen.
-12 Für Warmsprudelbecken und Becken mit aerosolbildenden Kreisläufen
-über 30 °C.
-13 Nur in Ausnahmefällen, z. B. Solebäder oder gewisse Mineralbäder, mit
+12 Nur in Ausnahmefällen, z. B. Solebäder oder gewisse Mineralbäder, mit
 Überwachung der Hallenluft.
+13 Eingefügt durch Nachtrag.
