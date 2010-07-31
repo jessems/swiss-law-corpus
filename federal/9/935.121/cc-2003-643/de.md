@@ -4,8 +4,8 @@ sr: "935.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/643"
 title: "Verordnung vom 26. November 2003 zum Bundesgesetz über die Förderung der Beherbergungswirtschaft"
 lang: "de"
-version: "2003-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/643/20031215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-643-20031215-de-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/643/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-643-20100801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Beherbergungswirtschaft
 
 935.121
 
-vom 26. November 2003 (Stand am 9. Dezember 2003)
+vom 26. November 2003 (Stand am 1. August 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 20. Juni 20031 über die Förderung der
@@ -56,11 +56,9 @@ Kosten der Wiederbeschaffung der im Laufe der Zeit entwerteten Anlagen (Ersatzin
 3 Bei Hotelneubauten werden zur Ermittlung des Ertragswerts die Erfahrungszahlen
 
 von Betrieben gleicher Art, Grösse und Umsatzstruktur herangezogen.
-4 Erträge
+4 Erträge aus Nebenbetrieben, nicht betriebsnotwendige Vermögensteile wie Um-
 
-aus Nebenbetrieben, nicht betriebsnotwendige Vermögensteile wie
-Umschwung oder Gebäulichkeiten, sind entsprechend zu berücksichtigen.
-
+schwung oder Gebäulichkeiten, sind entsprechend zu berücksichtigen.
 5 Das Nähere bestimmt das Geschäftsreglement.
 
 AS 2003 4317
@@ -88,7 +86,8 @@ Darlehensverluste
 
 1 Über die Übernahme von Darlehensverlusten durch den Bund gemäss Artikel 14
 
-Absatz 3 des Gesetzes entscheidet das Staatssekretariat für Wirtschaft (seco) im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
+Absatz 3 des Gesetzes entscheidet das Staatssekretariat für Wirtschaft (SECO) im
+Einvernehmen mit der Eidgenössischen Finanzverwaltung.
 2 Vom Bund übernommene Darlehensverluste werden von seinen Guthaben gegen-
 
 über der Gesellschaft abgeschrieben. Vom Bund nicht übernommene Darlehensverluste hat die Gesellschaft aus eigenen Mitteln zu decken.
@@ -117,26 +116,34 @@ die Kontrollstelle.
 über Erlass und Änderung der Statuten und des Geschäftsreglements bedürfen der
 Genehmigung durch den Bundesrat. Die Genehmigung der entsprechenden Anträge
 ist vor der Beschlussfassung durch die Generalversammlung einzuholen.
-3 Die Verwaltung ist das geschäftsführende Organ der Gesellschaft. Sie hat dem
+3 Die Verwaltung ist das geschäftsführende Organ der Gesellschaft. Sie hat dem Eid-
 
-Eidgenössischen Volkswirtschaftsdepartement (Departement) Einblick in die
-Geschäfte der Gesellschaft zu gewähren und ihm den Jahresbericht einzusenden.
+genössischen Volkswirtschaftsdepartement (Departement) Einblick in die Geschäfte
+der Gesellschaft zu gewähren und ihm den Jahresbericht einzusenden.
 4 Als Kontrollstelle wird eine unabhängige und fachlich ausgewiesene Treuhand-
 
 gesellschaft gewählt. Die Wahl erfolgt durch die Generalversammlung im Einvernehmen mit dem Departement.
+5 Das Personal der Gesellschaft wird nach Obligationenrecht2 angestellt.3
+2
+3
+
+2
+
+SR 220
+Eingefügt durch Anhang 3 Ziff. 8 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+
+Förderung der Beherbergungswirtschaft. V
+
 Art. 9
+
+935.121
 
 Verwaltung
 
 1 Die Verwaltung besteht aus dem Präsidenten oder der Präsidentin und acht Mit-
 
 gliedern.
-2
-
-Förderung der Beherbergungswirtschaft – V
-
-935.121
-
 2 Bei der Wahl der Mitglieder der Verwaltung ist eine angemessene Vertretung der
 
 Beherbergungswirtschaft und der Banken anzustreben.
@@ -156,8 +163,7 @@ die Festlegung der Organisation;
 
 c.
 
-die Ausgestaltung des Rechnungswesens, der Finanzkontrolle sowie der
-Finanzplanung;
+die Ausgestaltung des Rechnungswesens, der Finanzkontrolle sowie der Finanzplanung;
 
 d.
 
@@ -165,8 +171,8 @@ die Ernennung und Abberufung der mit der Geschäftsführung und der Vertretung b
 
 e.
 
-die Oberaufsicht über die mit der Geschäftsführung betrauten Personen,
-namentlich im Hinblick auf die Befolgung der Gesetze, Statuten, Reglemente und Weisungen;
+die Oberaufsicht über die mit der Geschäftsführung betrauten Personen, namentlich im Hinblick auf die Befolgung der Gesetze, Statuten, Reglemente
+und Weisungen;
 
 f.
 
@@ -187,7 +193,7 @@ Art. 12
 
 Aufhebung bisherigen Rechts
 
-Die Vollziehungsverordnung vom 23. Dezember 19662 zum Bundesgesetz über die
+Die Vollziehungsverordnung vom 23. Dezember 19664 zum Bundesgesetz über die
 Förderung des Hotel- und Kurortkredites wird aufgehoben.
 Art. 13
 
@@ -195,7 +201,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 15. Dezember 2003 in Kraft.
 
-2
+4
 
 [AS 1966 1665, 1976 71, 1978 1717, 1993 1789, 2000 187 Art. 22 Abs. 1 Ziff. 24]
 
@@ -216,8 +222,8 @@ Im Kanton Bern
 Heutte, Péry, Plagne, Romont und Vauffelin), Frutigen, Interlaken, La
 Neuveville, Niedersimmental, Oberhasli, Obersimmental und Saanen,
 – die Gemeinden Affoltern i. E., Buchholterberg, Eggiwil, Eriz, Guggisberg, Heiligenschwendi, Hilterfingen, Horrenbach-Buchen, Huttwil,
-Konolfingen, Langnau i. E., Lauperswil, Oberhofen, Oberhünigen,
-Rüschegg, Schangnau, Schwendibach, Sigriswil, Steffisburg, Sumiswald, Thun, Wahlern und Walkringen,
+Konolfingen, Langnau i. E., Lauperswil, Oberhofen, Oberhünigen, Rüschegg, Schangnau, Schwendibach, Sigriswil, Steffisburg, Sumiswald,
+Thun, Wahlern und Walkringen,
 – die an den Bielersee grenzenden Gemeinden.
 
 2.
@@ -233,8 +239,7 @@ Der Kanton Uri.
 4.
 
 Im Kanton Schwyz
-– die Gemeinden Alpthal, Arth, Einsiedeln, Feusisberg, Gersau, Ingenbohl, Küssnacht am Rigi, Lachen, Lauerz, Morschach, Muotathal,
-Oberiberg, Schwyz und Unteriberg.
+– die Gemeinden Alpthal, Arth, Einsiedeln, Feusisberg, Gersau, Ingenbohl, Küssnacht am Rigi, Lachen, Lauerz, Morschach, Muotathal, Oberiberg, Schwyz und Unteriberg.
 
 5.
 
@@ -250,8 +255,7 @@ Im Kanton Glarus
 –
 die Gemeinden Braunwald und Glarus,
 –
-die Gemeinden in den Regionen Glarner Hinterland Sernftal und
-Kerenzerberg (Gemeinden Filzbach, Mühlehorn und Obstalden).
+die Gemeinden in den Regionen Glarner Hinterland Sernftal und Kerenzerberg (Gemeinden Filzbach, Mühlehorn und Obstalden).
 
 8.
 
@@ -272,7 +276,7 @@ Im Kanton Solothurn
 
 4
 
-Förderung der Beherbergungswirtschaft – V
+Förderung der Beherbergungswirtschaft. V
 
 935.121
 
@@ -296,7 +300,7 @@ Der Kanton Appenzell I.-Rh.
 
 15.
 
-Im Kanton St.Gallen
+Im Kanton St. Gallen
 – die Bezirke Obertoggenburg, Sargans (mit Ausnahme der Gemeinde
 Sargans) und Werdenberg (mit Ausnahme der Gemeinde Sennwald),
 – die Gemeinden Amden, Degersheim, Ernetschwil, Goldingen, Gommiswald, Hemberg, Mogelsberg, Oberhelfenschwil, Rieden und Weesen.
@@ -324,7 +328,7 @@ Der Kanton Tessin.
 20.
 
 Im Kanton Waadt
-– die Bezirke Aubonne, Cossonay, Echallens, Moudon Orbe, Oron, und
+– die Bezirke Aubonne, Cossonay, Echallens, Moudon, Orbe, Oron, und
 Pays-d’Enhaut,
 – die an den Genfer-, Murten- und Neuenburgersee sowie an den Lac de
 Joux grenzenden Gemeinden.
