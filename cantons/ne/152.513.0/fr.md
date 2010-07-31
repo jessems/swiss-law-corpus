@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.0"
 title: "Règlement d'application, pour le personnel des établissements d'enseignement public, de la loi concernant le statut général du personnel relevant du budget de l'Etat"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/56863/fr"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/56864/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10764"
 format: "pdf"
 ---
@@ -20,12 +20,11 @@ public, de la loi concernant le statut général du
 personnel relevant du budget de l'Etat
 
 Etat en
-août 2009
+août 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
-1)
-du 4 février 1981 (ci-après: "loi");
+du 4 février 19811) (ci-après: "loi");
 vu le préavis de la commission consultative mixte de travail instituée à l'article
 35 de la loi concernant les traitements des titulaires de fonctions publiques
 grevant le budget de l'Etat, du 19 octobre 19712);
@@ -41,7 +40,12 @@ Dispositions générales
 Art. 1 à 183)
 Classification
 
-Art. 194) La classification des fonctions est la suivante:
+4)
+
+Art. 19
+
+La classification des fonctions est la suivante:
+
 Classes D2 - D1
 directeur de l'Ecole normale cantonale
 directeurs des gymnases cantonaux
@@ -110,315 +114,24 @@ sous-directeurs des écoles secondaires.
 2
 
 152.513.0
-Art. 205)
+5)
+
+Art. 20
 Collocation et
-indice
+indice horaire
 
-6)
-
-1
-
-Art. 21
-Le personnel enseignant est colloqué, selon ses fonctions, en
-différentes classes de traitement.
+Art. 216) 1Le personnel enseignant est colloqué, selon les degrés, les titres
+obtenus et les fonctions, en différentes classes de traitement.
 2
 
-A chaque fonction correspond un indice général, soit le nombre de leçons
-hebdomadaires, qui varie selon le degré ou la nature de l'enseignement:
-
-Classes 2a - 1a - hc a
-
-Indice général
-
-maîtres de l'Ecole normale, titulaires d'une licence ou d'un titre
-équivalent ......................................................................................
-
-23
-
-maîtres de méthodologie du Séminaire pédagogique de
-l'enseignement secondaire ............................................................
-
-23
-
-maîtres de l'enseignement secondaire du degré supérieur et de
-l'enseignement commercial, titulaires d'une licence ou d'un titre
-équivalent .....................................................................................
-
-23
-
-maîtres de l'Ecole d'ingénieurs ETS, de l'Ecole suisse de
-droguerie et des écoles professionnelles commerciales et des
-filières conduisant aux maturités professionnelles, titulaires d'une
-licence ou d'un titre équivalent ......................................................
-
-23
-
-maîtres de théorie des écoles de métiers, des écoles
-professionnelles et des classes de langues modernes des écoles
-supérieures de commerce, titulaires d'une licence ou d'un titre
-équivalent .....................................................................................
-
-27
-
-maîtres de branches générales des écoles de métiers et des
-écoles professionnelles, titulaires d'une licence ou d'un titre
-équivalent .....................................................................................
-
-28
-
-Classes 4a – 3a – 2a
-maîtres de l'enseignement secondaire du degré inférieur, titulaires
-d'une licence ou d'un titre équivalent ............................................
-
-28
-
-Classes 5a – 4a – 3a
-maîtres de l'Ecole normale, titulaires du brevet pour
-l'enseignement littéraire ou scientifique (BESI), titulaires du brevet
-spécial pour l'enseignement des langues modernes ou d'un titre
-équivalent .....................................................................................
-
-23
-
-maîtres de l'enseignement secondaire du degré supérieur et de
-l'enseignement commercial, titulaires du brevet spécial pour
-l'enseignement des langues modernes .........................................
-
-23
-
-maîtres de l'Ecole d'ingénieurs ETS, de l'Ecole suisse de
-droguerie et des filières conduisant aux maturités professionnelles,
-titulaires du brevet spécial pour l'enseignement des langues
-modernes .....................................................................................
-
-23
-
-5)
-6)
-
-o
-
-Abrogé par A du 18 décembre 1996 (FO 1996 N 97)
-Teneur selon A du 9 juin 2004 (FO 2004 N° 56), A du 24 mai 2006 (FO 2006 N° 39) et A du
-6 mai 2009 (FO 2009 N° 18)
-
+A chaque fonction correspond un indice horaire, soit le nombre de leçons
+hebdomadaires, qui varie selon le degré et la nature de l’enseignement.
 3
 
-152.513.0
-maîtres des écoles de métiers, des écoles professionnelles et des
-classes de langues modernes des écoles supérieures de
-commerce, titulaires du brevet spécial pour l'enseignement des
-langues modernes ........................................................................
-
-27
-
-maîtres de théorie, titulaires d'un diplôme fédéral de droguerie ....
-
-28
-
-maîtres de théorie chargés d'un laboratoire ou d'un bureau de
-construction de l'Ecole d'ingénieurs ETS et des écoles de métiers,
-titulaires d'un diplôme d'ingénieur ETS ou d'un titre équivalent ....
-
-35
-
-chefs des ateliers des écoles de métiers et des écoles
-professionnelles, titulaires d'un diplôme d'ingénieur ETS, de
-technicien ET, de la maîtrise fédérale ou d'un titre équivalent et du
-brevet cantonal de maître de pratique ..........................................
-
-50
-
-Classes 7a – 6a – 5a
-maîtres de l'Ecole normale, titulaires du certificat pédagogique,
-d'un brevet spécial pour un autre enseignement que celui des
-langues modernes ou d'un titre équivalent ....................................
-
-28
-
-maîtres de l'enseignement secondaire du degré inférieur, titulaires
-du brevet pour l'enseignement littéraire ou scientifique (BESI) ou
-d'un titre équivalent .......................................................................
-
-28
-
-maîtres de théorie de l'Ecole d'ingénieurs ETS (division d'apport),
-des écoles de métiers et des écoles professionnelles, titulaires
-d'un diplôme d'ingénieur ETS, d'un diplôme de technicien ET,
-d'une maîtrise fédérale ou d'un titre équivalent .............................
-
-28
-
-maîtres de branches générales des écoles de métiers et des
-écoles professionnelles, titulaires du brevet fédéral de l'Institut
-suisse de pédagogie .....................................................................
-
-28
-
-maîtres de pratique de l'Ecole d'ingénieurs ETS, des écoles de
-métiers et des écoles professionnelles, titulaires d'un diplôme
-d'ingénieur ETS, de technicien ET, de la maîtrise fédérale ou d'un
-titre équivalent et du brevet cantonal de maître de pratique ..........
-
-35
-
-Classes 8a – 7a – 6a
-maîtres de l'enseignement secondaire du degré inférieur, titulaires
-du brevet spécial pour l'enseignement des langues modernes .....
-
-28
-
-maîtres de sténodactylographie, titulaires d'un brevet spécial A de
-l'enseignement secondaire ...........................................................
-
-28
-
-maîtres de l'enseignement secondaire du degré supérieur, de
-l'enseignement commercial, des écoles de métiers et des écoles
-professionnelles, titulaires d'un brevet spécial A de l'enseignement
-secondaire ou d'un titre équivalent ...............................................
-
-30
-
-Classes 9a – 8a – 7a
-maîtres de théorie des écoles de métiers et des écoles
-professionnelles, non titulaires d'un diplôme de technicien ET, de
-la maîtrise fédérale ou d'un titre équivalent ...................................
-
-4
-
-28
-
-152.513.0
-maîtres de pratique des écoles de métiers et des écoles
-professionnelles, titulaires d'un certificat fédéral de capacité ou
-d'un titre équivalent et du brevet cantonal de maître de pratique ..
-
-35
-
-Classes 10a – 9a – 8a
-maîtres de branches générales des écoles de métiers et des
-écoles professionnelles, non titulaires du brevet fédéral de l'Institut
-suisse de pédagogie .....................................................................
-
-28
-
-maîtres de l'enseignement secondaire du degré inférieur et de
-l'enseignement primaire, titulaires d'un brevet spécial A de
-l'enseignement secondaire ...........................................................
-
-30
-
-maîtres de soutien pédagogique aux malentendants, titulaires de
-la formation particulière exigée par le Département de l'éducation,
-de la culture et des sports .............................................................
-
-30
-
-instituteurs de l'enseignement spécialisé, titulaires d'un brevet
-pour l'enseignement dans les classes spéciales ...........................
-
-30
-
-maîtres de l'enseignement ménager, des écoles de métiers et des
-écoles professionnelles, titulaires du brevet spécial A de
-l'enseignement secondaire ou d'un titre équivalent .......................
-
-30
-
-maîtres d'éducation physique des écoles de métiers et des écoles
-professionnelles, titulaires du diplôme de maître de sport EFSM ..
-
-30
-
-instituteurs, institutrices des institutions spécialisées titulaires d'un
-brevet pour l'enseignement dans les classes spéciales
-l'indice passe de 30 à 28 au début de l'année scolaire 2004-2005
-Classes 11a – 10a – 9a
-maîtres de l'Ecole normale, titulaires du brevet pédagogique pour
-l'école enfantine ou d'un titre équivalent .......................................
-
-28
-
-instituteurs et institutrices de l'enseignement secondaire
-l'indice passe de 30 à 29 au début de l'année scolaire 2002-2003
-et de 29 à 28 au début de l'année scolaire 2003-2004
-instituteurs et institutrices de l'enseignement secondaire engagés
-en 6e année, classes d'orientation et de transition .......................
-
-28
-
-maîtres d'éducation physique, d'économie familiale, d'activités
-manuelles sur bois, cartonnage, vannerie, métal, etc. (AMB),
-d'activités manuelles sur textiles (AMT), d'activités créatrices, des
-écoles de métiers et des écoles professionnelles, titulaires d'un
-brevet spécial B de l'enseignement secondaire ............................
-
-30
-
-maîtres de sténographie de l'enseignement commercial des écoles
-de métiers et des écoles professionnelles, titulaires d'un brevet
-spécial B de l'enseignement secondaire .......................................
-
-28
-
-instituteurs et institutrices des institutions spécialisées non
-titulaires d'un brevet pour l'enseignement spécialisé
-les classes passent de 12a – 11a – 10a aux classes 11a – 10a –
-9a et l'indice de 29 à 28 dès le début de l'année scolaire 20042005.
-
-5
-
-152.513.0
-Classes 12a – 11a – 10a
-instituteurs de l'enseignement spécialisé des écoles primaires, non
-titulaires d'un brevet pour l'enseignement dans les classes
-spéciales ......................................................................................
-
-29
-
-maîtres de l'enseignement ménager du degré secondaire inférieur
-......................................................................................................
-
-30
-
-maître de soutien pédagogique à l'école primaire d'éducation par
-le mouvement et d'appui langagier à l'école enfantine et à l'école
-primaire au bénéfice d'une formation complémentaire reconnue ou
-porteur d'un diplôme pour l'enseignement dans les classes
-spéciales ......................................................................................
-
-29
-
-Classes 13a – 12a –11 a
-instituteurs de l'enseignement primaire .........................................
-
-29
-
-maîtres de l'enseignement secondaire du degré inférieur et de
-l'enseignement primaire, titulaires d'un brevet spécial B de
-l'enseignement secondaire ...........................................................
-
-30
-
-maîtres de soutien pédagogique et d'appui langagier à l'école
-primaire porteurs d'un diplôme d'instituteur/trice ...........................
-
-29
-
-Classes 17a – 16a – 15a
-
+Les différentes classes de traitement et les indices horaires sont fixés dans
+les tableaux annexés au présent règlement.
 Ensemble des
 obligations
-
-maîtres de l'école enfantine ..........................................................
-
-30
-
-maître d'appui langagier à l'école enfantine porteurs d'un diplôme
-de maître/sse d'école enfantine ....................................................
-
-25
 
 Art. 22 Pour apprécier l'ensemble des obligations des maîtres chargés
 d'enseignement dont l'indice horaire est différent, on tient compte du rapport
@@ -436,7 +149,6 @@ En outre, il règle distinctement les obligations horaires liées à la fonction
 chef de laboratoire, de chef de bureau de construction et de chef d'atelier, des
 maîtres de théorie, titulaires d'un laboratoire d'informatique, ainsi que celles
 des maîtres de pratique.
-
 Chefs de
 laboratoires ou de
 bureau de
@@ -450,24 +162,15 @@ titulaires d'une licence, d'un diplôme d'ingénieur EPF ou ETS, ou d'un titre
 laboratoire ou de bureau de construction, reçoivent, pour cette fonction, un
 supplément de traitement fixé par le Conseil d'Etat.
 
-7)
-8)
+Indice horaire
 
-6
-
-o
-
-Abrogé par A du 18 décembre 1996 (FO 1996 N 97)
-Teneur selon A du 4 juillet 1990 (RLN XV 124)
-
-152.513.0
-Indice général
-
-Art. 26 L'indice général appliqué à chaque catégorie de membres du
+Art. 26 L'indice horaire appliqué à chaque catégorie de membres du
 personnel enseignant est déterminant pour la fixation du traitement assuré,
 des allégements d'horaire à consentir ou des leçons supplémentaires à payer.
-Art. 27 à 299)
 
+9)
+
+Art. 27 à 2910)
 Cas particulier de
 collocation
 
@@ -480,22 +183,1317 @@ chaque discipline.
 
 Le département dresse la liste des branches principales et des branches
 spéciales.
-Art. 31 à 9810)
+5)
 
-Disposition transitoire à la modification du 11 décembre 198911)
+o
+
+Abrogé par A du 18 décembre 1996 (FO 1996 N 97)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 6 mai 2009 (FO 2009 N° 18) et A du
+11 août 2010 (FO 2010 N° 32)
+7)
+o
+Abrogé par A du 18 décembre 1996 (FO 1996 N 97)
+8)
+Teneur selon A du 4 juillet 1990 (RLN XV 124)
+9)
+Teneur selon A du 11 août 2010 (FO 2010 N° 32)
+10)
+o
+Abrogés par A du 18 décembre 1996 (FO 1996 N 97)
+6)
+
+3
+
+152.513.0
+Art. 31 à 9811)
+
+Disposition transitoire à la modification du 11 décembre 1989 12)
 En 1990, le traitement sera divisé en vingt-six parts égales, et versé à raison
 de deux vingt-sixièmes par mois, du mois de janvier au mois de novembre, et
 de trois vingt-sixièmes au mois de décembre.
 
-9)
-
-o
-
-Abrogés par A du 18 décembre 1996 (FO 1996 N 97)
-o
-Abrogés par A du 18 décembre 1996 (FO 1996 N 97)
 11)
+12)
+
+4
+
+o
+
+Abrogés par A du 18 décembre 1996 (FO 1996 N 97)
 RLN XIV 384
-10)
+
+152.513.0
+ANNEXE
+(art. 21)
+Classes de traitement et indices horaires du personnel enseignant
+
+Cycles 1 et 2 de la scolarité
+obligatoire
+Tableau 1
+Ecoles enfantine et primaire
+
+Cycles 2 et 3 de la scolarité
+obligatoire
+
+Tableaux 2 et 3
+
+Secondaire 1
+
+Enseignement spécialisé
+
+Lycées et fonctions couvrant
+l'ensemble du post-obligatoire
+
+Formation professionnelle
+
+Tableau 4
+
+Tableau 5
+
+Tableau 6
+
+5
+
+152.513.0
+
+Cycles 1 et 2 de la scolarité obligatoire  Ecoles enfantine et primaire (tableau 1)
+
+Années
+de scolarité selon
+HarmoS
+
+ACT: Activités Créatrices sur Textile / compl.: complémentaire / EE: Ecole Enfantine / ens.: enseignement / EP: Ecole Primaire / EPS: Education Physique et Sportive / FCES: Formation
+Complémentaire en Enseignement Spécialisé / HEP: Haute Ecole Pédagogique / insti.: instituteur-institutrice / péd.: pédagogique / SE1: Secondaire 1
+
+1ère
+et
+2e
+
+1
+
+EE
+
+Diplôme
+d'insti. de
+l'école normale
+(ou certificat
+péd.)
+
+Diplôme
+d'ens. +
+formation
+compl. HEP
+pour le cycle
+1 (-2/+2)
+
+Enseignant-e
+
+17a-16a-15a
+(25)
+
+17a-16a-15a
+(25)
+
+17a-16a-15a
+(25)
+
+17a-16a-15a
+(25)
+
+17a-16a-15a
+(25)
+
+17a-16a-15a
+(25)
+
+1ère
+et
+2e
+
+EE
+
+Enseignant-e
+de soutien
+langagier
+
+1ère
+à
+2e
+
+EE
+
+Enseignant-e
+de soutien par
+le mouvement
+
+3e
+à
+7e
+
+EP
+
+Enseignant-e
+
+3e
+à
+7e
+
+EP
+
+Enseignant-e
+spécialiste
+(ex: ACT
+ou EPS)
+
+3e
+à
+7e
+
+EP
+
+Enseignant-e
+de soutien
+langagier
+
+3e
+à
+7e
+
+EP
+
+Enseignant-e
+de soutien par
+le mouvement
+
+EP
+
+Enseignant-e
+de soutien
+pédagogique
+
+3e
+à
+7e
+
+Diplôme
+d'ens. HEP
+pour les cycles
+1 et 2 de la
+scolarité
+obligatoire
+
+Diplôme
+d'enseignante d'école
+enfantine
+de l'école
+normale
+(ou autre si
+reconnu)
+
+Master
+en ens.
+spécialisé ou
+brevet ou
+diplôme
+d'enseignant-e
+spécialisé-e ou
+en pédagogie
+curative
+scolaire
+
+Bachelor en
+ens.
+spécialisé
+
+FCES
+
+Formation
+compl.
+reconnue
+(ex: soutien
+par le
+mouvement ou
+pédagogique)
+
+11a-10a-9a
+(29)
+
+12a-11a-10a
+(29)
+
+11a-10a-9a
+(29)
+
+12a-11a-10a
+(29)
+
+Brevet
+spécial B
+
+12a-11a-10a
+(29)
+
+13a-12a-11a
+(29)
+
+13a-12a-11a
+(29)
+
+13a-12a-11a
+(29)
+(pour le
+cycle 1)
+
+13a-12a-11a
+(29)
+
+13a-12a-11a
+(30)
+
+13a-12a-11a
+(29)
+
+13a-12a-11a
+(29)
+
+13a-12a-11a
+(29)
+(pour le
+cycle 1)
+
+11a-10a-9a
+(29)
+
+12a-11a-10a
+(29)
+
+11a-10a-9a
+(29)
+
+12a-11a-10a
+(29)
+
+12a-11a-10a
+(29)
+
+13a-12a-11a
+(29)
+
+13a-12a-11a
+(29)
+
+13a-12a-11a
+(29)
+(pour le
+cycle 1)
+
+11a-10a-9a
+(29)
+
+12a-11a-10a
+(29)
+
+11a-10a-9a
+(29)
+
+12a-11a-10a
+(29)
+
+6
+
+152.513.0
+
+Cycles 2 et 3 de la scolarité obligatoire  Secondaire 1 (tableaux 2 et 3)
+
+2
+
+Master* ou
+licence*
+uni. ou HES
++ titre
+pédagogiqu
+e reconnu
+
+Bachelor*
+uni. ou HES
++ titre
+pédagogiqu
+e reconnu
+
+8e
+à
+11e
+
+Enseignant-e
+d'une branche
+générale
+
+4a-3a-2a
+(28)
+
+7a-6a-5a
+(28)
+
+A: 8a-7a-6a
+B: 7a-6a-5a
+C: 4a-3a-2a
+(28)
+
+8e
+à
+11e
+
+Enseignant-e de
+branche spéciale
+(ACM, EMU, EVA)
+
+9a-8a-7a
+(30)
+
+10a-9a-8a
+(30)
+
+A: 11a-10a-9a
+B: 10a-9a-8a
+C: 9a-8a-7a
+(30)
+
+8e
+à
+11e
+
+Enseignant-e de
+l'ens.
+ménager
+(EFA)
+
+Années
+de scolarité selon HarmoS
+
+Années
+de scolarité
+selon HarmoS
+
+ACM: Activités Créatrices et Manuelles / BESI: Brevet pour l'Enseignement littéraire ou Scientifique / CEP: Certificat d'Education Physique / compl.: complémentaire / ECTS: European Credit
+Transfer and accumulation System / EFA: Economie Familiale / EMU: Education Musicale / ens.: enseignement / EPS: Education Physique et Sportive / EVA: Education Visuelle et Artistique / FCES:
+Formation Complémentaire en Enseignement Spécialisé / HEP: Haute Ecole Pédagogique / péd.: pédagogique / HES: Haute Ecole Spécialisée / Instit.: instituteur-institutrice / PF: Plateforme /
+sec.: secondaire / TE: classe Terminale / uni. : universitaire
+
+3
+
+8e
+à
+11e
+
+Enseignant
+-e d'une
+classe
+spéciale
+(classe
+d'accueil ou
+de TE)
+
+8e
+à
+11e
+
+Enseignant
+-e d'EPS
+
+Master*
+ou
+licence*
+uni. ou
+HES
++ titre
+péd.
+reconnu
+
+9a-8a7a
+(30)
+
+Certificats* uni. ou
+HES
+A: de 120 à 179 ECTS
+B: 180 à 239 ECTS
+C: dès 240 ECTS
+
+BESI
+
+Brevet spécial
+pour l'ens. des
+langues
+modernes
+
+Diplôme d'ens.
+HEP pour les cycles
+1 et 2 de la scolarité
+obligatoire ou
+diplôme d'instit.
++ formation compl.
+pour le sec. 1
+
+7a-6a-5a
+(28)
+
+8a-7a-6a
+(28)
+
+11a-10a-9a
+(28)
+
+Certificat
+d'ens. HEP
+
+13a-12a11a
+(30)
+12a-11a10a
+(30)
+
+Bachelor*
+uni. ou
+HES
++ titre
+péd.
+reconnu
+
+10a-9a-8a
+(30)
+
+Certificats*
+uni. ou HES
+A: de 120 à 179
+ECTS
+B: 180 à 239
+ECTS
+C: dès 240
+ECTS
+
+A: 11a-10a-9a
+B: 10a-9a-8a
+C: 9a-8a-7a
+(30)
+
+Breve
+t
+fédér
+al I
+ou II
+
+10a9a-8a
+(30)
+
+C.E.P
++ titre péd.
+reconnu
+
+13a-12a-11a
+(30)
+
+Brevet
+d'ens.
+ménager
+
+Certificat
+d'ens. HEP
+
+13a-12a11a
+(30)
+
+Brevet
+spécial A
+
+10a-9a-8a
+(30)
+
+Brevet
+spécial B
+
+12a-11a10a
+(30)
+
+Brevet
+spécial A
+
+Brevet
+spécial B
+
+10a-9a-8a
+(30)
+
+13a-12a-11a
+(30)
+
+10a-9a-8a
+(30)
+
+Master
+en ens.
+spécialisé
+ou
+FCES
+
+Brevet ou
+diplôme
+en ens.
+spécialisé
+
+Bachelor
+en ens.
+spécialisé
+
+Diplôme
+d'ens. HEP
+pour les
+cycles 1 et 2
+de la scolarité
+obligatoire ou
+diplôme
+d'instit.
++ formation
+compl. pour le
+sec. 1
+
+10a-9a-8a
+(28)
+
+10a-9a-8a
+(28)
+
+10a-9a-8a
+(28)
+
+11a-10a-9a
+(28)
+
+13a-12a11a
+(30)
+
+* en lien avec la-les branche-s enseignée-s
 
 7
+
+152.513.0
+
+Enseignement spécialisé (tableau 4)
+
+Années
+de scolarité selon HarmoS
+
+compl.: complémentaire / dévelop.: développement / EE: Ecole Enfantine / ens.: enseignement / ESp: Enseignement Spécialisé
+Enseignement Spécialisé / HEP: Haute Ecole Pédagogique / HES: Haute Ecole Spécialisée / insti.: instituteur-institutrice
+
+3e
+à
+7e
+
+4
+
+Master
+en ens.
+spécialisé
+ou brevet
+ou diplôme
+en
+ens.
+spécialisé
+ou en
+pédagogie
+curative
+scolaire
+
+Bachelor
+en ens.
+spécialisé
+
+Diplôme
+d'ens. HEP
+pour les
+cycles 1 et 2
+de la scolarité
+obligatoire
+
+Diplôme
+d'insti. de
+l'école
+normale
+(ou certificat
+pédagogique)
+
+Diplôme
+d'enseignant-e
+d'école
+enfantine
+de l'école
+normale
+(ou autre si
+reconnu)
+
+Formation
+compl.
+reconnue
+(ex:
+formations
+certifiées pour
+les
+malentendant
+s ou les
+malvoyants)
+
+/ ex.: exemple
+
+FCES
+
+Enseignant-e
+d'une classe
+spéciale de
+l'école
+primaire
+(classe
+d'adaptation, de
+dévelop.,
+d'appui et
+spéciale)
+
+10a-9a-8a
+(29)
+
+11a-10a-9a
+(29)
+
+12a-11a-10a
+(29)
+
+12a-11a-10a
+(29)
+
+10a-9a-8a
+(29)
+
+ESp
+
+Enseignant-e
+d'une classe
+spéciale des
+écoles
+spécialisées et
+des
+institutions
+
+10a-9a-8a
+(28)
+
+10a-9a-8a
+(28)
+
+11a-10a-9a
+(28)
+
+11a-10a-9a
+(28)
+
+10a-9a-8a
+(28)
+
+ESp
+
+Enseignant-e
+de soutien
+pédagogique
+aux
+malentendants
+
+10a-9a-8a
+(29)
+
+10a-9a-8a
+(29)
+
+11a-10a-9a
+(29)
+
+11a-10a-9a
+(29)
+
+ESp
+
+11a-10a-9a
+(29)
+
+10a-9a-8a
+(29)
+
+/
+
+FCES: Formation Complémentaire en
+
+Diplôme
+d'éducateurtrice
+spécialisé
+HES
++ formation
+compl.
+
+Diplôme
+d'ens. +
+formation
+compl. HEP
+pour le cycle 1
+(-2/+2)
+
+12a-11a-10a
+(29)
+(pour le
+cycle 1)
+
+Classification
+fixée par
+CCT-ES*
+
+Formation
+compl.
+reconnue
+(ex: soutien
+par le
+mouvement
+ou péd.)
+
+11a-10a-9a
+(29)
+
+11a-10a-9a
+(28)
+
+10a-9a-8a
+(29)
+
+* CCT-ES: Convention Collective de Travail pour l'Enseignement Spécialisé, du 24 mai 2005
+
+8
+
+152.513.0
+
+Lycées et fonctions couvrant l'ensemble du post-obligatoire (tableau 5)
+Bureaut.: bureautique / CEP: Certificat d'Education Physique / corres.: correspondance / ECTS: European Credit Transfer and Accumulation System / EFSM: Ecole Fédéral de Sport de Macolin /
+ens.: enseignement / HEP: Haute Ecole Pédagogique / HES: Haute Ecole Spécialisée / mat.: maturité / péd.: pédagogique / prof.: professionnel / uni.: universitaire
+
+5
+
+Master*
+ou licence*
+uni. ou
+HES
++ titre péd.
+reconnu
+
+Bachelor *
+uni. ou
+HES
++ titre péd.
+reconnu
+
+Certificats* uni.
+ou HES
+A: de 120 à 179
+ECTS
+B: 180 à 239
+ECTS
+C: dès 240
+ECTS
+
+Brevet
+spécial
+pour l'ens.
+des
+langues
+modernes
+
+Brevet
+spécial A
+
+Enseignant-e
+de théorie
+
+2a-1a-hca
+(24)
+
+4a-3a-2a
+(24)
+
+A: 5a-4a-3a
+B: 4a-3a-2a
+C: 2a-1a-hca
+(24)
+
+5a-4a-3a
+(24)
+
+6a-5a-4a
+(24)
+
+Enseignant-e
+de pratique
+
+7a-6a-5a
+(30)
+
+8a-7a-6a
+(30)
+
+A: 9a-8a-7a
+B: 8a-7a-6a
+C: 7a-6a-5a
+(30)
+
+8a-7a-6a
+(30)
+
+11a-10a-9a
+(30)
+
+Enseignant-e
+d'EPS
+(pratique)
+
+7a-6a-5a
+(30)
+
+8a-7a-6a
+(30)
+
+A: 9a-8a-7a
+B: 8a-7a-6a
+C: 7a-6a-5a
+(30)
+
+8a-7a-6a
+(30)
+
+11a-10a-9a
+(30)
+
+Enseignant-e
+de théorie de
+l'ens.
+commercial
+
+2a-1a-hca
+(24)
+
+4a-3a-2a
+(24)
+
+A: 5a-4a-3a
+B: 4a-3a-2a
+C: 2a-1a-hca
+(24)
+
+Brevet
+spécial B
+
+Brevet
+fédéral II
+de sport
+
+EFSM
+
+Brevet
+cantonal A
+de sport
+
+C.E.P
+
+C.E.P
+
+sans
+licence
+
+avec
+licence
+
+Diplôme
+fédéral
+de
+maître
+prof. en
+bureaut.
+et
+corres.
+
+9a-8a-7a
+(24)
+
+Fonctions couvrant l'ensemble
+du post-obligatoire
+
+Lycées
+
+6a-5a-4a
+(24)
+
+Maturité
+fédérale ou
+cantonale
+
+Enseignant-e
+de bureautique
+
+5a-4a-3a
+(24)
+
+6a-5a-4a
+(24)
+
+8a-7a-6a
+(28)
+
+8a-7a-6a
+(30)
+
+10a-9a-8a
+(30)
+
+8a-7a-6a
+(30)
+
+11a-10a-9a
+(30)
+(dès 1/5 de
+poste en
+EPS)
+
+7a-6a-5a
+(30)
+(dès 1/5 de
+poste en
+EPS)
+
+11a-10a-9a
+(30)
+
+6a-5a-4a
+(24)
+
+11a-10a-9a
+(28)
+
+8a-7a-6a
+(28)
+
+* en lien avec la-les branche-s enseignée-s
+
+9
+
+152.513.0
+Formation professionnelle (tableau 6)
+Cant.: cantonal / Constr: construction / Dipl. : diplôme / ECTS: European Credit Transfer and accumulation System / EFSM: Ecole Fédérale de Sport de Macolin / ens.: enseignement / équi.: équivalent / ES: Ecole Supérieure /
+ESCEA: Ecole Supérieure de Cadres pour l'Economie et l'Administration / ESES: Educateur-trice Social-e ES / ET: Ecole Technique / ETS: Ecole Technique Supérieure / HEP: Haute Ecole Pédagogique / HES: Haute Ecole
+Spécialisée / IFFP: Institut Fédéral de Formation Professionnelle / ing. : ingénieur / insti. : instituteur-institutrice / péd.: pédagogique / prof.: professionnelle / sec.: secondaire / techn.: technicien-ne / uni. : universitaire
+
+6
+
+Master*
+ou licence*
+univ. ou
+HES
++ titre péd.
+reconnu
+(HEP ou
+IFFP)
+
+Bachelor*
+uni. ou HES +
+titre péd.
+reconnu
+(HEP ou
+IFFP)
+
+Enseignant-e de
+théorie (filières
+des préapprentissages)
+
+2a-1a-hca
+Raccordement
+(24)
+Autres
+filières
+(27)
+
+4a-3a-2a
+Raccordement
+(24)
+Autres
+filières
+(27)
+
+Enseignant-e de
+théorie (filières
+menant aux CFC)
+
+2a-1a-hca
+(27)
+Culture
+générale
+(28)
+
+4a-3a-2a
+(27)
+Culture
+générale
+(28)
+
+Enseignant-e de
+théorie (filières
+menant à une
+maturité prof. ou à
+un titre ES)
+
+2a-1a-hca
+(24)
+
+4a-3a-2a
+(24)
+
+Enseignant-e de
+théorie chargé-e
+d'un bureau de
+constr. ,d'un
+laboratoire ou
+d'un atelier
+
+2a-1a-hca
+(35)
+
+4a-3a-2a
+(35)
+
+Enseignant-e en
+arts-visuels
+
+2a-1a-hca
+(30)
+
+4a-3a-2a
+(30)
+
+Enseignant-e de
+pratique d'une
+école prof.***
+
+Assistant-e
+technique
+
+4a-3a-2a
+(35)
+
+Dipl.
+d'instit.ou
+diplôme d'ens.
+HEP pour les
+cycles 1 et 2
+de la scolarité
+obligatoire
++ brevet de
+l'IFFP
+
+7a-6a-5a
+(28)
+Sans brevet
+IFFP:
+10a-9a-8a
+(28)
+
+Brevet
+spécial
+pour
+l'ens.
+des
+langues
+moderne
+s
+
+Certificats* uni.
+ou HES
+A: de 120 à 179
+ECTS
+B: 180 à 239
+ECTS
+C: dès 240
+ECTS
+
+5a-4a-3a
+Raccordement
+(24)
+Autres
+filières
+(27)
+
+A: 5a-4a-3a
+B: 4a-3a-2a
+C: 2a-1a-hca
+Raccordement
+(24)
+Autres filières
+(27)
+A: 5a-4a-3a
+B: 4a-3a-2a
+C: 2a-1a-hca
+(27)
+Culture
+générale
+(28)
+
+5a-4a-3a
+(27)
+
+5a-4a-3a
+(24)
+
+CFC ou maturité
+ou brevet cant.
+de maître de
+pratique
+(non titulaire d'un
+diplôme d'ing. ou
+de techn. ou
+d'une maîtrise
+fédérale ou d'un
+titre équivalent)
+
+Brevet
+spécial A
+pour l'ens.
+sec.
+
+Brevet
+spécial B
+pour l'ens.
+sec.
+
+9a-8a-7a
+(28)
+
+Diplôme
+- d'ingénieur
+ETS
+- d’infirmière
+- d’économiste
+ESCEA
+- d'éducatrice
+ESES
+- d'assistant
+social
+
+7a-6a-5a
+(28)
+
+Diplôme
+ES**
+
+Brevet
+fédéral
+(équivalent
+à 2 ans de
+formation)
+
+Diplôme
+fédéral ou
+maîtrise
+fédérale
+(équivalent
+à 4 ans de
+formation)
+
+7a-6a-5a
+(28)
+
+9a-8a-7a
+(28)
+
+7a-6a-5a
+(28)
+
+Maîtrise
+fédérale ou
+diplôme
+d'ing. ou de
+techn. ou
+titre équi. +
+brevet
+cant. de
+maître de
+pratique
+
+A: 5a-4a-3a
+B: 4a-3a-2a
+C: 2a-1a-hca
+(24)
+
+5a-4a-3a
+(35)
+
+A: 5a-4a-3a
+B: 4a-3a-2a
+C: 2a-1a-hca
+(30)
+A: 5a-4a-3a
+B: 4a-3a-2a
+C: 2a-1a-hca
+(35)
+
+9a-7a-8a
+(35)
+
+8a-7a-6a
+(35)
+
+Junior:
+17a-16a-15a
+Standard:
+13a-12a-11a
+Senior:
+12a-11a-10a
+(50)
+
+11a-10a-9a
+(35)
+
+5a-4a-3a
+(35)
+
+7a-6a-5a
+(35)
+
+7a-6a-5a
+(35)
+
+Junior:
+17a-16a-15a
+Standard:
+13a-12a-11a
+Senior:
+12a-11a-10a
+(50)
+
+Junior:
+17a-16a-15a
+Standard:
+13a-12a-11a
+Senior:
+12a-11a-10a
+(50)
+
+9a-8a-7a
+(35)
+
+7a-6a-5a
+(35)
+
+7a-6a-5a
+(35)
+
+* en lien avec la-les branche-s enseignée-s
+** les anciens diplômes ET sont maintenant devenus des diplômes ES
+*** attention: la pratique telle que définie ici ne correspond pas aux branches de pratique de l'enseignement obligatoire et des lycées
+
+10
