@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/518_518_518"
 title: "Ordinanza dell'11 dicembre 1995 sugli acquisti pubblici (OAPub)"
 short: "OAPub"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/518_518_518/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-518_518_518-20100101-it-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/518_518_518/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-518_518_518-20100801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli acquisti pubblici
 172.056.11
 
 (OAPub)
-dell’11 dicembre 1995 (Stato 1° gennaio 2010)
+dell’11 dicembre 1995 (Stato 1° agosto 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoversi 2 e 3, 7 capoverso 2, 10 capoverso 3, 13 capoversi 2 e 3,
@@ -484,7 +484,8 @@ k.
 il committente può acquistare beni, nell’ambito di una promozione conveniente e limitata nel tempo, ad un prezzo notevolmente inferiore a quello usuale (segnatamente nelle vendite di liquidazione);
 
 l.25 il committente aggiudica la pianificazione successiva o il coordinamento
-delle prestazioni per l’attuazione della pianificazione al vincitore che ha elaborato la soluzione di un compito di pianificazione nel quadro di una procedura preliminare. In merito devono essere adempite le seguenti condizioni:
+delle prestazioni per l’attuazione della pianificazione al vincitore che ha
+elaborato la soluzione di un compito di pianificazione nel quadro di una procedura preliminare. In merito devono essere adempite le seguenti condizioni:
 
 24
 25
@@ -1236,11 +1237,12 @@ a.
 52
 53
 
-tutte le autorità e le unità amministrative ai sensi dell’articolo 6 dell’ordinanza del 25 novembre 199853 sull’organizzazione del Governo e dell’Amministrazione, i servizi postali e automobilistici della Posta Svizzera nonché
-i committenti di cui all’articolo 2a per commesse:
+i committenti sottoposti alla legge, le unità amministrative dell’Amministrazione federale centrale e decentralizzata secondo gli articoli 7 e 7a capoverso
+1 dell’ordinanza del 25 novembre 199853 sull’organizzazione del Governo e
+dell’Amministrazione, nonché la Posta Svizzera per gli acquisti relativi ai
+servizi postali e automobilistici, per commesse:
 1. inferiori ai valori soglia di cui all’articolo 6 della legge e all’articolo 2a
-capoverso 3 della presente ordinanza,
-2. non sottoposte alla legge per altri motivi;
+capoverso 3 della presente ordinanza, o
 RS 0.632.231.422
 Nuovo testo giusta il n. II 5 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2779).
@@ -1251,8 +1253,11 @@ RS 172.010.1
 17
 
 172.056.11
+2.
 
 Regolamenti per l’amministrazione
+
+non sottoposte alla legge per altri motivi;54
 
 b.
 
@@ -1271,7 +1276,7 @@ Reciprocità
 renti esteri a condizione che il loro Stato accordi la reciprocità agli offerenti svizzeri.
 2 Il principio di reciprocità non si applica agli acquisti nell’ambito del decreto del
 
-4 ottobre 199154 sul transito alpino.
+4 ottobre 199155 sul transito alpino.
 3 Il
 
 SECO informa periodicamente i servizi d’acquisto sul diritto di reciprocità
@@ -1291,12 +1296,12 @@ di una procedura mediante invito o trattativa privata.
 
 aggiudicazioni nell’ambito della procedura libera o di quella selettiva si
 applicano le disposizioni della legge e le disposizioni del capitolo 2 della presente
-ordinanza, ad eccezione della sezione 3.55
+ordinanza, ad eccezione della sezione 3.56
 
 3 Alle aggiudicazioni dei servizi automobilistici della Posta Svizzera e delle FFS
 
 nell’ambito della procedura libera o selettiva si applicano l’articolo 18 capoverso 2
-della legge e l’articolo 16 capoversi 5 e 6 della presente ordinanza.56
+della legge e l’articolo 16 capoversi 5 e 6 della presente ordinanza.57
 Art. 35
 
 Procedura mediante invito
@@ -1306,20 +1311,17 @@ Procedura mediante invito
 senza bando di concorso, a presentare un’offerta.
 2 Il committente deve se possibile procurarsi almeno tre offerte. Almeno una di
 
-queste tre offerte deve provenire da un offerente esterno.57
-3 Nella procedura mediante invito si possono aggiudicare:
-
-a.
-
+queste tre offerte deve provenire da un offerente esterno.58
 54
 55
 56
 57
+58
 
 18
 
-le commesse di cui all’articolo 3 capoverso 1 lettera e della legge;
-
+Nuovo testo giusta il n. 2 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
 RS 742.104
 Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6149).
@@ -1330,23 +1332,29 @@ Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 201
 
 O sugli acquisti pubblici
 
-b.
-
 172.056.11
+
+3 Nella procedura mediante invito si possono aggiudicare:
+
+a.
+
+le commesse di cui all’articolo 3 capoverso 1 lettera e della legge;
+
+b.
 
 le commesse di forniture e servizi che non raggiungono il valore soglia di
 cui all’articolo 6 capoverso 1 lettere a e b della legge;
 
-c.58 le commesse di forniture e servizi dei servizi automobilistici della Posta
+c.59 le commesse di forniture e servizi dei servizi automobilistici della Posta
 Svizzera che non raggiungono il valore soglia di cui all’articolo 6 capoverso 1 lettera d della legge;
-d.59 le commesse di forniture e servizi ai sensi dell’articolo 2a capoverso 2 lettera a che non raggiungono il valore soglia di cui all’articolo 2a capoverso 3
+d.60 le commesse di forniture e servizi ai sensi dell’articolo 2a capoverso 2 lettera a che non raggiungono il valore soglia di cui all’articolo 2a capoverso 3
 lettera a;
-e.60 le commesse di forniture e servizi ai sensi dell’articolo 2a capoverso 2 lettera b che non raggiungono il valore soglia di cui all’articolo 2a capoverso 3
+e.61 le commesse di forniture e servizi ai sensi dell’articolo 2a capoverso 2 lettera b che non raggiungono il valore soglia di cui all’articolo 2a capoverso 3
 lettera b;
-f.61 le commesse di forniture e servizi ai sensi dell’articolo 2a capoverso 2 lettera c che non raggiungono il valore soglia di cui all’articolo 2a capoverso 3
+f.62 le commesse di forniture e servizi ai sensi dell’articolo 2a capoverso 2 lettera c che non raggiungono il valore soglia di cui all’articolo 2a capoverso 3
 lettera c;
-g.62 le commesse edili il cui valore non raggiunge 2 milioni di franchi;
-h.63 le commesse edili di cui all’articolo 14.
+g.63 le commesse edili il cui valore non raggiunge 2 milioni di franchi;
+h.64 le commesse edili di cui all’articolo 14.
 Art. 36
 
 Procedura mediante trattativa privata
@@ -1357,13 +1365,11 @@ verso 1.
 2 Inoltre, i committenti possono aggiudicare una commessa direttamente e senza
 
 bando di concorso se:
-a.64 la commessa è aggiudicata nell’ambito dell’articolo 3 capoverso 1 lettere
+a.65 la commessa è aggiudicata nell’ambito dell’articolo 3 capoverso 1 lettere
 a–d e capoverso 2 della legge;
-b.65 si tratta di una commessa edile o di una commessa di prestazioni inferiore a
+b.66 si tratta di una commessa edile o di una commessa di prestazioni inferiore a
 150 000 franchi;
-c.66 si tratta di una commessa di forniture inferiore a 50 000 franchi;
-
-58
+c.67 si tratta di una commessa di forniture inferiore a 50 000 franchi;
 59
 60
 61
@@ -1387,8 +1393,6 @@ Nuovo testo giusta il n. I dell’O del 30 nov. 2001, in vigore dal 1° giu. 200
 (RU 2002 886).
 Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6149).
-Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6149).
 
 19
 
@@ -1396,21 +1400,21 @@ Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 201
 
 Regolamenti per l’amministrazione
 
-d.67 per eseguire o integrare una commessa aggiudicata in precedenza in una procedura di bando o in una procedura mediante invito si rendono necessarie
+d.68 per eseguire o integrare una commessa aggiudicata in precedenza in una procedura di bando o in una procedura mediante invito si rendono necessarie
 prestazioni supplementari e il cambiamento di offerente non è possibile per
 motivi tecnici o economici oppure provocherebbe al committente notevoli
 difficoltà o un aumento sproporzionato dei costi;
 e.
 
-...68
+...69
 
-f.69
+f.70
 
 si tratta di una commessa di cui all’articolo 3 capoverso 1 lettera e della
 legge e la procedura mediante trattativa privata è indispensabile per preservare imprese indigene importanti per la difesa nazionale.
 
 3 Se unitamente a beni si acquistano prestazioni di servizi, si applica il valore soglia
-per l’acquisto di beni.70
+per l’acquisto di beni.71
 
 Art. 37
 
@@ -1423,7 +1427,7 @@ Art. 38
 Conclusione del contratto
 
 La conclusione del contratto è disciplinata dall’articolo 29.
-Art. 3971
+Art. 3972
 
 Decisioni di aggiudicazione
 
@@ -1446,9 +1450,12 @@ misura in cui non contraddicono quelle del presente capitolo.
 69
 70
 71
+72
 
 20
 
+Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6149).
 Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6149).
 Abrogata dal n. I dell’O del 18 nov. 2009, con effetto dal 1° gen. 2010
@@ -1626,12 +1633,12 @@ esperti.
 4 I membri della giuria nonché gli esperti cui fa capo devono essere indipendenti dai
 
 partecipanti al concorso. I motivi di astensione e ricusazione di cui agli articoli 22 e
-23 della legge federale del 16 dicembre 194372 sull’organizzazione giudiziaria si
+23 della legge federale del 16 dicembre 194373 sull’organizzazione giudiziaria si
 applicano per analogia. Almeno la metà dei membri specializzati dev’essere inoltre
 indipendente dal committente.
 5 La composizione della giuria, inclusi i sostituti, nonché gli esperti cui si fa capo sin
 
-dall’inizio devono essere resi noti nel bando e nel programma di concorso.73
+dall’inizio devono essere resi noti nel bando e nel programma di concorso.74
 Art. 51
 
 Compiti della giuria
@@ -1639,7 +1646,7 @@ Compiti della giuria
 1 La giuria approva il programma di concorso e giudica i lavori presentati. Essa
 
 documenta la valutazione in maniera ricostruibile. Essa decide sulla classificazione e
-l’assegnazione dei premi.74
+l’assegnazione dei premi.75
 2 La giuria formula inoltre una raccomandazione a destinazione del committente per
 l’attribuzione di un’ulteriore commessa di studio, di un appalto o per il seguito della
 procedura.
@@ -1655,10 +1662,10 @@ Classifica e premi
 
 che si scostano in alcuni punti essenziali dalle disposizioni del programma, se:
 
-72
-
 73
+
 74
+75
 
 a.
 
@@ -1766,18 +1773,18 @@ Pubblicazione
 Il committente comunica per scritto a tutti i partecipanti la decisione della giuria ed
 assicura un’adeguata diffusione nella stampa dei risultati del concorso. Con la pubblicazione della decisione, espone pubblicamente i lavori in concorso.
 
-Capitolo 5: Organizzazione, competenza e autorità di sorveglianza75
+Capitolo 5: Organizzazione, competenza e autorità di sorveglianza76
 Sezione 1: …
-Art. 58 e 5976
-Art. 59a77
+Art. 58 e 5977
+Art. 59a78
 
-Sezione 2:78 …
+Sezione 2:79 …
 Art. 60 a 63
 
-Sezione 3:79 …
+Sezione 3:80 …
 Art. 64 a 68
 
-Sezione 4:80 Autorità di sorveglianza
+Sezione 4:81 Autorità di sorveglianza
 Art. 68a
 
 Commissione
@@ -1785,9 +1792,7 @@ Commissione
 La sorveglianza degli impegni internazionali della Svizzera in materia di acquisti
 pubblici incombe a una commissione paritaria composta di rappresentanti della
 Confederazione e dei Cantoni.
-75
 76
-
 77
 
 78
@@ -1796,20 +1801,22 @@ Confederazione e dei Cantoni.
 
 80
 
+81
+
 Nuovo testo giusta il n. I dell’O del 30 nov. 2001, in vigore dal 1° giu. 2002
 (RU 2002 886).
 Abrogati dal n. 1 del cpv. 2 dell’art. 30 della O del 22 nov. 2006 concernente
 l’organizzazione degli acquisti pubblici della Confederazione, con effetto dal
-1° gen. 2007 (RS 172.056.15).
+1° gen. 2007 (RU 2006 5613).
 Introdotto dal n. I dell’O del 30 nov. 2001 (RU 2002 886). Abrogato dal n. 1 del cpv. 2
 dell’art. 30 della O del 22 nov. 2006 concernente l’organizzazione degli acquisti pubblici
-della Confederazione, con effetto dal 1° gen. 2007 (RS 172.056.15).
+della Confederazione, con effetto dal 1° gen. 2007 (RU 2006 5613).
 Abrogata dal n. 1 del cpv. 2 dell’art. 30 della O del 22 nov. 2006 concernente
 l’organizzazione degli acquisti pubblici della Confederazione, con effetto dal
-1° gen. 2007 (RS 172.056.15).
+1° gen. 2007 (RU 2006 5613).
 Abrogata dal n. 1 del cpv. 2 dell’art. 30 della O del 22 nov. 2006 concernente
 l’organizzazione degli acquisti pubblici della Confederazione, con effetto dal
-1° gen. 2007 (RS 172.056.15).
+1° gen. 2007 (RU 2006 5613).
 Introdotta dal n. I dell’O del 30 nov. 2001, in vigore dal 1° giu. 2002 (RU 2002 886).
 
 25
@@ -1882,7 +1889,7 @@ O sugli acquisti pubblici
 172.056.11
 
 Capitolo 6: Disposizioni finali
-Art. 6981
+Art. 6982
 
 Sorveglianza
 
@@ -1901,51 +1908,18 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 31 marzo 197182 sugli appalti;
+l’ordinanza del 31 marzo 197183 sugli appalti;
 
 b.
 
-l’ordinanza dell’8 dicembre 197583 sugli acquisti.
+l’ordinanza dell’8 dicembre 197584 sugli acquisti.
 
 Art. 72
 
 Modificazione del diritto vigente
 
-1. Ordinanza del 3 febbraio 199384 concernente l’organizzazione e la procedura delle
-commissioni federali di ricorso e arbitrato:
-Allegato 1
-Dipartimento federale delle finanze
-Aggiungere:
-…85
-2. Ordinanza del 1° ottobre 197386 sulle indennità ai membri delle commissioni, ai
-periti e agli incaricati:
-Articolo 2
-Abrogato
-
-81
-82
-83
-84
-
-85
-86
-
-Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6149).
-[RU 1971 673 1052, 1983 1518, 1993 2524]
-[RU 1975 2373, 1988 1206, 1993 2525]
-[RU 1993 879 2079, 1996 518 art. 72 n. 1 1799, 1997 2823, 1998 665, 1999 1070
-art. 28 n. 2 3497, 2000 2847, 2001 2197 all. n. II 4 2747 3294 n. II 1 3597, 2002 3635
-4160 art. 25, 2003 n. II 3, 2004 2155 5267, 2005 n. II 1. RU 2006 4705 n. I 5]
-Testo inserito nell’O menzionata.
-[RU 1973 1559, 1989 50. RU 1996 1651 art. 21 lett. b]
-
-27
-
-172.056.11
-Art. 72a87
-
-Regolamenti per l’amministrazione
+...85
+Art. 72a86
 
 Disposizioni transitorie della modifica del 30 novembre 2001
 
@@ -1956,11 +1930,19 @@ data, sono disciplinate dal nuovo diritto.
 2 Le altre procedure sono rette dal diritto anteriore e non sono determinanti per il
 
 calcolo dei valori soglia.
-Art. 72b88
+Art. 72b87
 
 Disposizione transitoria della modifica del 18 novembre 2009
 
 Il nuovo diritto è applicabile:
+
+82
+83
+84
+85
+86
+87
+
 a.
 
 alle procedure di aggiudicazione che sono indette pubblicamente dopo
@@ -1972,25 +1954,32 @@ alle procedure di aggiudicazione senza bando pubblico il cui primo invito a
 presentare un’offerta è effettuato dopo l’entrata in vigore della modifica del
 18 novembre 2009 della presente ordinanza.
 
+Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6149).
+[RU 1971 673 1052, 1983 1518, 1993 2524]
+[RU 1975 2373, 1988 1206, 1993 2525]
+Le modifiche possono essere consultate alla RU 1996 518.
+Introdotto dal n. I dell’O del 30 nov. 2001, in vigore dal 1° giu. 2002 (RU 2002 886).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6149).
+
+27
+
+172.056.11
 Art. 73
+
+Regolamenti per l’amministrazione
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1996.
 
-87
-88
-
 28
-
-Introdotto dal n. I dell’O del 30 nov. 2001, in vigore dal 1° giu. 2002 (RU 2002 886).
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6149).
 
 172.056.11
 
 O sugli acquisti pubblici
 
-Allegato 189
+Allegato 188
 (art. 3 cpv. 1 e 32 lett. b)
 
 Beni
@@ -2047,7 +2036,7 @@ ex 28.50: prodotti tossici
 ex 28.51: prodotti tossici
 ex 28.54: esplosivi
 
-89
+88
 
 Introdotto dal n. II cpv. 1 dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6149).
@@ -2402,7 +2391,7 @@ non menzionati nella lista dei materiali civili per la difesa e la protezione ci
 
 O sugli acquisti pubblici
 
-Allegato 1a90
+Allegato 1a89
 (art. 3 cpv. 2 e 32 lett. a n. 2)
 
 Prestazioni di servizi
@@ -2479,14 +2468,14 @@ Ricerca di mercato e sondaggi
 
 10. Consulenza aziendale e relative attività
 
-865, 86691
+865, 86690
 
 11. Architettura, pianificazione urbana e paesaggistica
 
 867
 
+89
 90
-91
 
 Originario all. 1. Nuovo testo giusta il n. II cpv. 1 dell’O del 18 nov. 2009, in vigore dal
 1° gen. 2010 (RU 2009 6149).
@@ -2550,7 +2539,7 @@ incluse nel campo di applicazione della legge né in quello del capitolo 2 della
 
 O sugli acquisti pubblici
 
-Allegato 292
+Allegato 291
 (art. 3 cpv. 3)
 
 Lavori edilizi e di genio civile (prestazioni edili)
@@ -2591,7 +2580,7 @@ demolizione, comprese le prestazioni per il personale
 
 518
 
-92
+91
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6149).
@@ -2602,14 +2591,14 @@ Nuovo testo giusta il n. II cpv. 2 dell’O del 18 nov. 2009, in vigore dal 1° 
 
 Regolamenti per l’amministrazione
 
-Allegato 2a93
+Allegato 2a92
 (art. 7 cpv. 2)
 
 Accordi di base dell’OIL
 Si considerano accordi di base dell’Organizzazione internazionale del lavoro (OIL)
 ai sensi dell’articolo 7 capoverso 2 della presente ordinanza i seguenti accordi:
 
-93
+92
 
 38
 
@@ -2745,7 +2734,7 @@ Prova dell’avvenuto pagamento dei contributi sociali e delle imposte
 
 Regolamenti per l’amministrazione
 
-Allegato 494
+Allegato 493
 (art. 16 cpv. 1 e 5 e all. 5a)
 
 Indicazioni minime per il bando pubblico di una commessa
@@ -2808,7 +2797,7 @@ forme ammesse dal committente: compra-vendita, leasing, locazione o nolovendita,
 13.
 
 indicazione in cui si precisa se il bando è conforme o meno all’Accordo
-GATT95;
+GATT94;
 
 14.
 
@@ -2819,8 +2808,8 @@ c.
 
 b.
 
+93
 94
-95
 
 40
 
@@ -2851,7 +2840,7 @@ eventuale intenzione di condurre dialoghi (art. 26a cpv. 1) o trattative;
 
 eventuale riserva di aggiudicare a trattative private la pianificazione successiva o il coordinamento ai sensi dell’articolo 13 capoverso 1 lettera l;
 
-17.96 eventuale intenzione di suddividere la commessa in più prestazioni (lotti;
+17.95 eventuale intenzione di suddividere la commessa in più prestazioni (lotti;
 art. 22 cpv. 2);
 18.
 
@@ -2873,7 +2862,7 @@ cpv. 1).
 
 devono inoltre figurare tutte le indicazioni ai sensi dell’allegato 5.
 
-96
+95
 
 Ora privo d’oggetto.
 
@@ -2883,7 +2872,7 @@ Ora privo d’oggetto.
 
 Regolamenti per l’amministrazione
 
-Allegato 597
+Allegato 596
 (art. 18 cpv. 1 lett. a e all. 4)
 
 Indicazioni minime per la documentazione del bando
@@ -2930,7 +2919,7 @@ costi di trasporto, d’assicurazione e d’ispezione, dazi e altri tributi d’
 valuta e condizioni di pagamento;
 
 10. eventuali condizioni d’ammissione di offerte di altri Paesi che non sono parte
-all’Accordo GATT98, ma che osservano le disposizioni dell’articolo XII
+all’Accordo GATT97, ma che osservano le disposizioni dell’articolo XII
 dell’Accordo;
 11. eventuale indicazione che gli offerenti possono presentare le loro richieste
 anche in un’altra forma usuale nelle relazioni commerciali (art. 20 cpv. 1);
@@ -2942,8 +2931,8 @@ passano integralmente o parzialmente al committente (art. 23a cpv. 2);
 e per l’utilizzazione delle vie di soluzione e dei modi di procedere proposti
 o ulteriormente sviluppati (art. 26a cpv. 2).
 
+96
 97
-98
 
 42
 
@@ -2955,7 +2944,7 @@ RS 0.632.231.422
 
 O sugli acquisti pubblici
 
-Allegato 5a99
+Allegato 5a98
 (art. 19a cpv. 2 lett. a)
 
 Indicazioni minime del preannuncio che determina la riduzione
@@ -2965,7 +2954,7 @@ Il preannuncio di un bando pubblico che determina la riduzione dei termini del
 bando ordinario (art. 19a cpv. 2 lett. a), deve contenere le seguenti indicazioni
 minime:
 
-99
+98
 
 1.
 
@@ -3002,7 +2991,7 @@ Introdotto dal n. II cpv. 5 dell’O del 18 nov. 2009, in vigore dal 1° gen. 20
 
 Regolamenti per l’amministrazione
 
-Allegato 6100
+Allegato 699
 (art. 46)
 
 Indicazioni minime di un bando di concorso
@@ -3062,7 +3051,7 @@ indicazione in cui si precisa se la decisione della giuria vincola il committent
 11. indicazione in cui si precisa se i partecipanti hanno diritto a un’indennità
 fissa;
 
-100
+99
 
 44
 
