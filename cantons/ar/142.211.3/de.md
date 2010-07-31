@@ -1,0 +1,206 @@
+---
+jurisdiction: "AR"
+number: "142.211.3"
+title: "Weisungen über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen"
+lang: "de"
+version: "2010-08-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.211.3/versions/757/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/2650"
+format: "lexwork"
+---
+
+142.211.3
+
+Weisungen<br>über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen
+
+vom 26.05.2010 (Stand 01.08.2010)
+
+Der Regierungsrat von Appenzell Ausserrhoden,
+
+gestützt auf Art. 18 Abs. 5 der Besoldungsverordnung vom 30. Oktober 2006[^1],
+
+beschliesst:
+
+# (1.) I. Allgemeine Bestimmungen
+
+###### Art. 1 Gegenstand und Geltungsbereich
+
+<sup>1</sup> Diese Weisungen regeln die besoldungsrelevanten Laufbahnentscheide sowie die weiteren Kriterien für die individuelle Lohnbestimmung der Lehrenden an den kantonalen Schulen.
+
+<sup>2</sup> Für Lehrende an Volksschulabteilungen der kantonalen Schulen gelten diese Weisungen sinngemäss.[^2]
+
+<sup>3</sup> Sie gelten nicht für Schulleitungsmitglieder sowie für Mitarbeitende des Zentrums für pädagogisch-therapeutische Dienste.
+
+###### Art. 2 Zweck
+
+<sup>1</sup> Diese Weisungen dienen der Überprüfung, Erhaltung und Verbesserung der Schulqualität.
+
+# (2.) II. Mitarbeitendengespräch und Laufbahnqualifikation
+
+###### Art. 3 Zuständigkeit
+
+<sup>1</sup> Für die Durchführung von Mitarbeitendengespräch und Laufbahnqualifikation ist die Schulleitung verantwortlich.
+
+<sup>2</sup> Die Rektorin oder der Rektor führt diese selber durch oder beauftragt eine erfahrene und geeignete Person, in der Regel ein Schulleitungsmitglied.
+
+###### Art. 4 Mitarbeitendengespräch
+
+<sup>1</sup> Unter dem Vorbehalt von Art. 5 absolvieren Lehrende in jedem Kalenderjahr mindestens ein Mitarbeitendengespräch.[^3]
+
+###### Art. 5 Laufbahnqualifikation
+
+<sup>1</sup> Im Rahmen des Laufbahnqualifikationsverfahrens wird die Qualität der Erfüllung des Berufsauftrages der Lehrenden[^4] bewertet.
+
+<sup>2</sup> An Stelle des Mitarbeitendengesprächs wird in den folgenden Fällen eine Laufbahnqualifikation eingeleitet:
+
+- a) generell im ersten Jahr nach dem Anstellungsbeginn;
+- b) jeweils im zweiten Semester der 3., 5., 10. und 15. Laufbahnstufe;
+- c) falls im Rahmen des Mitarbeitendengesprächs die Leistungen nicht als gut beurteilt werden;
+- d) jederzeit auf Anordnung der Schulleitung oder auf Antrag der oder des Lehrenden.
+
+###### Art. 6 Besoldungsrelevanz; individuelle Lohnmassnahmen
+
+<sup>1</sup> Eine Lehrende oder ein Lehrender wird zu Beginn eines Kalenderjahres auf der nächst höheren Laufbahnstufe gemäss Art. 14 besoldet, wenn:
+
+- a) im Rahmen des Mitarbeitendengesprächs die Leistungen als gut beurteilt worden sind;
+- b) aufgrund des Ergebnisses des Laufbahnqualifikationsverfahrens eine Beförderung erfolgt ist.
+
+<sup>2</sup> Lohnmassnahmen nach Abs. 1 können ausgesetzt werden, wenn der Regierungsrat im Rahmen der Gesamtsumme, die für Lohnerhöhungen oder -kürzungen zur Verfügung steht[^5], keinen Anteil für individuelle Lohnmassnahmen vorsieht.
+
+<sup>3</sup> Das Departement Bildung informiert den Regierungsrat jährlich über die individuellen Lohnmassnahmen, die Nichtbeförderungen und die zusätzlichen Anstiege.
+
+###### Art. 7 Zeitpunkt und Dauer der Laufbahnqualifikation
+
+<sup>1</sup> Das Laufbahnqualifikationsverfahren wird in der Regel im Februar eingeleitet und bis Ende September abgeschlossen.
+
+###### Art. 8 Instrumente der Laufbahnqualifikation
+
+<sup>1</sup> Das Laufbahnqualifikationsverfahren beinhaltet:
+
+- a) mindestens zwei angekündigte Schulbesuche (Visitationen),
+- b) eine anonyme Fremdbeurteilung durch Lernende, und
+- c) ein Portfolio der oder des Lehrenden zum Berufsauftrag mit einer Rechenschaftslegung zu spezifischen, von der Schulleitung vorgegebenen Themen und Kriterien.
+
+<sup>2</sup> Die visitierende Person führt mit der oder dem Lehrenden nach jedem Schulbesuch ein Gespräch und stellt innert zwei Wochen einen schriftlichen Kurzbericht zu. Der oder die Lehrende kann dazu innert derselben Frist zu Handen der Schulleitung schriftlich Stellung nehmen.
+
+<sup>3</sup> In besonderen Fällen können die Beurteilungsinstrumente auf Antrag der oder des Lehrenden oder auf Anordnung der Schulleitung spezifisch ausgestaltet werden (Anpassen oder Weglassen von Instrumenten nach Abs. 1 resp. Hinzufügen von zusätzlichen Instrumenten).
+
+###### Art. 9 Strukturiertes Beurteilungsgespräch zur Laufbahnqualifikation
+
+<sup>1</sup> Am Ende des Laufbahnqualifikationsverfahrens wird ein strukturiertes Beurteilungsgespräch durchgeführt.
+
+<sup>2</sup> Grundlagen sind die Instrumente der Laufbahnqualifikation nach Art. 8; Gegenstand die Ergebnisse des Verfahrens (insbesondere die Beurteilung der Leistung und des Verhaltens) sowie allfällige Massnahmen.
+
+<sup>3</sup> Am Gespräch nehmen das beurteilende Mitglied der Schulleitung und die oder der Lehrende teil. Auf Antrag einer der vorgenannten Personen werden allfällige weitere am Qualifikationsverfahren Beteiligte in das Gespräch einbezogen.
+
+###### Art. 10 Ergebnisse aus dem Mitarbeitendengespräch
+
+<sup>1</sup> Sind die Leistungen als gut beurteilt worden, teilt dies die Schulleitung der oder dem Lehrenden schriftlich mit.
+
+<sup>2</sup> Sind die Leistungen nicht als gut beurteilt worden, teilt dies die Schulleitung der oder dem Lehrenden unter Angabe der Gründe schriftlich mit.
+
+###### Art. 11 Eröffnung der Entscheide aus der Laufbahnqualifikation
+
+<sup>1</sup> Im Anschluss an das Beurteilungsgespräch eröffnet die beurteilende Person der oder dem Lehrenden mündlich den Antrag an die Schulleitung auf Beförderung oder Nichtbeförderung sowie allfällig beantragte Massnahmen. Die Beförderung setzt eine gute Leistung voraus.[^6]
+
+<sup>2</sup> Die Schulleitung entscheidet über die Beförderung oder Nichtbeförderung und eröffnet der oder dem Lehrenden schriftlich ihren Entscheid. Bei Nichtbeförderung werden die Gründe dargelegt. Weiter gibt die Schulleitung allfällig angeordnete Massnahmen bekannt.
+
+###### Art. 12 Einsprache und Verfügung
+
+<sup>1</sup> Lehrende, die mit Entscheiden nach Art. 11 nicht einverstanden sind, können bei der Schulleitung innert 14 Tagen schriftlich und unter Angabe der Gründe Einsprache erheben.
+
+<sup>2</sup> Kommt keine Einigung zustande, erlässt die Schulleitung eine anfechtbare Verfügung.[^7] Hinsichtlich der aufschiebenden Wirkung, der Kosten und der weiteren Verfahrensbestimmungen kommen das Personalgesetz[^8] und das Gesetz über die Verwaltungsrechtspflege[^9] zur Anwendung.
+
+###### Art. 13 Folgen bei Ausbleiben von guten Leistungen oder Nichtbestehen der Laufbahnqualifikation
+
+<sup>1</sup> Werden im Rahmen des Mitarbeitendengesprächs die Leistungen nicht als gut beurteilt, so wird umgehend ein Laufbahnqualifikationsverfahren eingeleitet und individuelle Lohnmassnahmen ausgesetzt. Besteht die Lehrperson das Laufbahnqualifikationsverfahren, werden rückwirkend individuelle Lohnmassnahmen gewährt.
+
+<sup>2</sup> Besteht eine Lehrende oder ein Lehrender das Laufbahnqualifikationsverfahren nicht, so ordnet die Schulleitung im nächsten Kalenderjahr eine Wiederholung der Laufbahnqualifikation an. Individuelle Lohnmassnahmen werden erst dann wieder gewährt, wenn das Laufbahnqualifikationsverfahren bestanden ist.
+
+<sup>3</sup> Bei wiederholter Nichtbeförderung oder bei deutlich ungenügenden Leistungen prüft die Schulleitung die Auflösung des Arbeitsverhältnisses. Vorbehalten bleiben weitere Massnahmen.[^10]
+
+# (3.) III. Besoldung
+
+###### Art. 14 Laufbahnstufen und Besoldungshöhe
+
+<sup>1</sup> Der Arbeitgeber richtet den Lehrenden der Kategorie A[^11] bei vollem Pensum jährlich die folgende Besoldung aus[^12] :
+
+| Laufbahnstufe | Besoldungshöhe |
+|---|---|
+| 1 | 92 850 |
+| 2 | 98 167 |
+| 3 | 103 485 |
+| 4 | 110 498 |
+| 5 | 113 761 |
+| 6 | 119 201 |
+| 7 | 121 497 |
+| 8 | 123 675 |
+| 9 | 124 763 |
+| 10 | 125 618 |
+| 11 | 134 697 |
+| 12 | 136 876 |
+| 13 | 139 057 |
+| 14 | 141 237 |
+| 15 | 143 418 |
+| 16 | 149 959 |
+| 17 | 152 437 |
+| 18 | 153 529 |
+| 19 | 154 322 |
+| 20 | 155 995 |
+
+<sup>2</sup> Für die Lehrenden der Kategorien B, C und D[^13] gelten die entsprechend tieferen Besoldungswerte.
+
+<sup>3</sup> Lehrende, welche in der zweiten Hälfte des Kalenderjahres in eine kantonale Schule eintreten, können erstmals zu Beginn des übernächsten Kalenderjahres auf der nächst höheren Stufe besoldet werden.
+
+<sup>4</sup> Sofern der Regierungsrat im Rahmen des Budgets generelle Lohnmassnahmen für die kantonalen Angestellten beschliesst[^14], werden die Tabellenwerte von Abs. 1 entsprechend angepasst und im Amtsblatt veröffentlicht.
+
+<sup>5</sup> Erbringen einzelne Lehrende aussergewöhnlich gute Leistungen, kann ihnen die Schulleitung einen zusätzlichen Anstieg in der Laufbahnstufe bewilligen.
+
+###### Art. 15 Besoldungseinstufung bei Beginn der Tätigkeit
+
+<sup>1</sup> Die Anfangseinstufung erfolgt auf der Laufbahnstufe 1 oder unter Anrechnung von früherer Berufstätigkeit oder Kindererziehung in der Familie auf einer höheren Stufe. Zusatzqualifikationen wie Promotion oder Zweitstudium können angemessen berücksichtigt werden.
+
+<sup>2</sup> Eine frühere Tätigkeit in einem Lehr- oder Erziehungsberuf und eine andere Berufstätigkeit vor der Ausbildung in einem Lehrberuf werden voll, eine solche in einem anderen Beruf oder in der Kindererziehung in der Familie nach der Ausbildung in einem Lehrberuf zur Hälfte angerechnet. Geleistete Teilpensen werden dabei angemessen berücksichtigt.
+
+# (4.) IV. Inkrafttreten
+
+###### Art. 16
+
+<sup>1</sup> Abschnitt III tritt für alle am 1. August 2010 oder später eintretenden Lehrenden am 1. August 2010 in Kraft; für Lehrende mit bestehenden Arbeitsverträgen am 1. Januar 2011. Die bestehenden Löhne sind garantiert.[^15] Die bestehenden Arbeitsverträge werden beibehalten.
+
+<sup>2</sup> Die weiteren Bestimmungen treten am 1. Januar 2011 in Kraft.
+
+<sup>3</sup> Per 1. Januar 2011 werden alle Lehrenden auf der nächst höheren Laufbahnstufe besoldet, ausser
+
+- a) beim Mitarbeitendengespräch 2010 sind die Leistungen nicht als gut beurteilt worden;
+- b) der oder die Lehrende hat die Arbeitsstelle am 1. August 2010 oder später angetreten.
+
+Lf. Nr. / Abl. 1161
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 26.05.2010 | 01.08.2010 | Erlass | Erstfassung | 1161 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 26.05.2010 | 01.08.2010 | Erstfassung | 1161 |
+
+[^1]: BVO (bGS 142.211)
+[^2]: Art. 1 Abs. 2 Anstellungsverordnung Volksschule (bGS 412.21)
+[^3]: Art. 55 Personalgesetz (PG; bGS 142.21), Art. 21 Personalverordnung (PGV; bGS 142.212)
+[^4]: Anhang 3 zur Personalverordnung (PGV; bGS 142.212)
+[^5]: Art. 35 Abs. 2 Personalgesetz (PG; bGS 142.21)
+[^6]: Art. 7 Abs. 1 BVO
+[^7]: Art. 70 Abs. 1 Personalgesetz (PG; bGS 142.21)
+[^8]: insb. Art. 70 Abs. 4 und 5 Personalgesetz (PG; bGS 142.21)
+[^9]: VRPG (bGS 143.1)
+[^10]: Art. 69 Personalgesetz (PG; bGS 142.21)
+[^11]: Art. 18 Abs. 2 BVO
+[^12]: Per 1. Januar 2012 (RRB vom 6. Dezember 2011; Abl. 2011, S. 1421)
+[^13]: Art. 18 Abs. 2 BVO
+[^14]: Art. 35 Abs. 3 Personalgesetz (PG; bGS 142.21)
+[^15]: Art. 24 Abs. 2 BVO
