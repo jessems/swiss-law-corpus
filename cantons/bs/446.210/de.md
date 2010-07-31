@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.210"
 title: "Ordnung für das Bachelorstudium Rechtswissenschaft der Juristischen Fakultät der Universität Basel"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/11333/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/11335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2957"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ Ingress in der Fassung des Fakultätsbeschlusses vom 23. 4. 2009 (wirksam seit
 1. 2. 2010).
 
 1
-1. 5. 2010 84
+1. 10. 2010 85
 
 446.210
 
@@ -66,11 +66,10 @@ Studienbeginn
 Zweiter Abschnitt: Studium und Leistungsüberprüfungen
 I. Studienaufbau
 Gliederung des Studiums
-§ 5. Das Bachelorstudium Rechtswissenschaft gliedert sich in zwei
+§ 5.4) Das Bachelorstudium Rechtswissenschaft gliedert sich in zwei
 Teile:
 a) das Grundstudium mit 60 Kreditpunkten und einer ordentlichen
-Studienzeit von einem Jahr
-und
+Studienzeit von einem Jahr und
 b) das Aufbaustudium mit 120 Kreditpunkten und einer Regelstudienzeit von zwei Jahren im Vollzeitstudium. Bei einem Teilzeitstudium verlängert sich das Aufbaustudium entsprechend.
 Kreditpunkte
 § 6. Die Berechnung der Kreditpunkte richtet sich nach dem European Credit Transfer System ECTS. Die Anzahl der Kreditpunkte pro
@@ -88,10 +87,13 @@ Lehrveranstaltung oder mehrere inhaltlich zusammenhängende Lehrveranstaltungen.
 
 3)
 
-2
-
 § 4 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam seit 1. 10.
 2006).
+4)
+§ 5 in der Fassung des Fakultätsbeschlusses vom 15. 10. 2009 (wirksam seit 1. 8.
+2010).
+
+2
 
 Juristische Fakultät: Bachelorordnung
 
@@ -99,56 +101,71 @@ Juristische Fakultät: Bachelorordnung
 
 II. Grundstudium
 Aufbau
-§ 8. Das Grundstudium umfasst Pflichtlehrveranstaltungen in folgenden Modulen:
-a) Privatrecht I mit 19 Kreditpunkten,
-b) Öffentliches Recht I mit 19 Kreditpunkten,
-c) Strafrecht I mit 19 Kreditpunkten,
-d) Rechtsgeschichte mit 3 Kreditpunkten.
+§ 8.5) Das Grundstudium umfasst Pflichtlehrveranstaltungen in folgenden Modulen
+a) Privatrecht I mit 18 Kreditpunkten,
+b) Öffentliches Recht I mit 18 Kreditpunkten,
+c) Strafrecht I mit 18 Kreditpunkten,
+d) Rechtsgeschichte mit 3 Kreditpunkten,
+e) Juristisches Arbeiten mit 3 Kreditpunkten.
 2
 Einzelheiten regelt die Wegleitung.
 Erwerb der Kreditpunkte
-§ 9. Die Kreditpunkte werden erworben durch als genügend benotete schriftliche Klausuren von zwei Stunden Dauer in den Modulen
+§ 9.6) Die Kreditpunkte werden erworben durch als genügend benotete schriftliche Klausuren von zwei Stunden Dauer in den Modulen
 a)–c) und von eineinhalb Stunden Dauer im Modul Rechtsgeschichte.
 2
+Das Modul Juristisches Arbeiten wird mit einem schriftlichen oder
+elektronischen Leistungsnachweis überprüft. Die Leistungsüberprüfung im Modul Juristisches Arbeiten wird mit Bestanden / nicht bestanden (pass/fail) bewertet. Wird die Leistungsüberprüfung nicht bestanden, kann das Modul erneut belegt werden.
+3
 Ist einzig die Note des Moduls Rechtsgeschichte ungenügend, der
-Durchschnitt der Noten aller Module jedoch mindestens 4,5, so werden
-die Kreditpunkte dieses Moduls dennoch erworben.
+Durchschnitt der Noten der Module a)–d) jedoch mindestens 4,5, so
+werden die Kreditpunkte dieses Moduls dennoch erworben.
 Zeitpunkt
 § 10. Die Klausuren finden nach dem Ende der Vorlesungen des
 zweiten Studiensemesters in der gleichen Prüfungssession statt. Die
 Studierenden sind automatisch angemeldet.
 2
 Das Studiendekanat kann aus triftigen Gründen die Ablegung der
-Klausuren nach drei Semestern bewilligen.4)
+Klausuren nach drei Semestern bewilligen.7)
 Wiederholung
 § 11. Die Wiederholung ungenügender Klausuren ist einmal möglich.
-2
 Wiederholungsprüfungen im Modul Rechtsgeschichte werden
 mündlich abgelegt. Sie dauern als Einzelprüfungen 20 Minuten, als
 Zweierprüfungen 30 Minuten.
 3
 Die Wiederholung erfolgt jeweils nach einem weiteren Semester.
 Das Studiendekanat kann aus triftigen Gründen die Frist zur Ablegung
-der Wiederholungsprüfung um ein Semester erstrecken.5)
+der Wiederholungsprüfung um ein Semester erstrecken.8)
+2
 
-4)
+5)
 
+§ 8 Abs. 1 in der Fassung des Fakultätsbeschlusses vom 15. 10. 2009 (wirksam
+seit 1. 8. 2010).
+§ 9 Abs. 2 und 3 in der Fassung des Fakultätsbeschlusses vom 15. 10. 2009 (wirksam seit 1. 8. 2010).
+7)
 § 10 Abs. 2 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam
 seit 1. 10. 2006).
-5)
+8)
 § 11 Abs. 3 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam
 seit 1. 10. 2006).
+6)
 
 3
-1. 5. 2010 84
+1. 10. 2010 85
 
 446.210
 
 Fakultäten
 
 Abschluss des Grundstudiums
-§ 12. Das Grundstudium ist erfolgreich abgeschlossen, wenn die Kreditpunkte aus den Modulen gemäss § 8 erworben sind.
+§ 12.9) Das Grundstudium ist erfolgreich abgeschlossen, wenn die
+Kreditpunkte aus den Modulen gemäss § 8 lit. a–e erworben sind.
 2
+Das Grundstudium soll innert einem Jahr abgeschlossen werden.
+Falls Kreditpunkte im « Modul Juristisches Arbeiten» gemäss § 8 Abs. 1
+lit. e fehlen, kann das Aufbaustudium unter dem Vorbehalt begonnen
+werden, dass die fehlenden Kreditpunkte später erworben oder angerechnet werden.
+3
 Studierende, welche das Grundstudium nicht erfolgreich abgeschlossen haben, sind vom Weiterstudium in Rechtswissenschaft an der Universität Basel ausgeschlossen. Die Dekanin oder der Dekan teilt dies
 durch Verfügung mit.
 
@@ -172,19 +189,24 @@ a) Vorlesungsprüfungen,
 b) Fachprüfungen,
 c) eine Proseminar- und eine Seminarleistung,
 d) Leistungsüberprüfung für den ausserfakultären Wahlbereich.
+
+9)
+
+4
+
+§ 12 in der Fassung des Fakultätsbeschluss vom 15. 10. 2009 (wirksam seit 1. 8.
+2010).
+
+Juristische Fakultät: Bachelorordnung
+
+446.210
+
 Kompensation von Kreditpunkten bei ungenügenden Prüfungsleistungen
 § 15. Im Fall ungenügender Leistungen in Vorlesungs- und Fachprüfungen werden die jeweiligen Kreditpunkte dennoch erworben, sofern
 die Kandidatin oder der Kandidat
 a) in der Gesamtheit der Vorlesungsprüfungen und der Fachprüfungen einen genügenden Notendurchschnitt erzielt hat, nicht mehr
 als 3 Minuspunkte (§ 15 Abs. 2) und nicht mehr als zwei ungenügende Einzelnoten vorweist,
 und
-
-4
-
-Juristische Fakultät: Bachelorordnung
-
-446.210
-
 b) in den drei Fachprüfungen allein einen genügenden Notendurchschnitt erzielt hat und nicht mehr als eine ungenügende Einzelnote
 vorweist.
 und
@@ -197,10 +219,14 @@ Kreditpunkte aus den Modulen gemäss § 13 erworben sind.
 2
 Studierenden, welche das Aufbaustudium nicht erfolgreich abgeschlossen haben, wird der Ausschluss vom Studium der Rechtswissenschaft an der Universität Basel vom Dekan oder von der Dekanin
 durch Verfügung eröffnet.
+3
+Die Wiederholung einzelner ungenügender Leistungen ist nach dem
+Bestehen des Bachelorstudiums unter Anwendung von § 15 nicht mehr
+möglich.10)
 
 b. vorlesungsprüfungen
 Die einzelnen Prüfungen
-§ 17.6) Zu den Vorlesungen und zugehörigen Übungen im
+§ 17.11) Zu den Vorlesungen und zugehörigen Übungen im
 a) Obligationenrecht Besonderer Teil oder Gesellschaftsrecht,
 abis) Erbrecht, Familienrecht oder Sachenrecht,
 b) Strafrecht Besonderer Teil,
@@ -209,6 +235,22 @@ d) Zivilprozessrecht,
 e) Völker- und Europarecht,
 f) Grundlagen des Rechts,
 ist je eine Vorlesungsprüfung abzulegen.
+10)
+
+§ 16 Abs. 3 beigefügt durch Fakultätsbeschluss vom 15. 10. 2009 (wirksam seit
+1. 8. 2010).
+11)
+§ 17: lit. a in der Fassung des Fakultätsbeschlusses vom 23. 4. 2009 (wirksam
+seit 1. 2. 2010); lit. abis eingefügt durch Fakultätsbeschluss vom 16. 12. 2004
+(wirksam seit 1. 10. 2005).
+
+5
+1. 10. 2010 85
+
+446.210
+
+Fakultäten
+
 Zulassung und Zeitpunkt
 § 18. Vorlesungsprüfungen werden nach Besuch der entsprechenden
 Lehrveranstaltungen abgelegt. Die Studierenden wählen im Übrigen
@@ -216,20 +258,6 @@ die Prüfungssession frei.
 2
 Die Vorlesungsprüfungen gemäss § 17 lit. a–c müssen vor den Fachprüfungen, die Vorlesungsprüfungen gemäss § 17 lit. d–f spätestens mit
 den Fachprüfungen abgelegt werden.
-
-6)
-
-§ 17: lit. a in der Fassung des Fakultätsbeschlusses vom 23. 4. 2009 (wirksam seit
-1. 2. 2010); lit. abis eingefügt durch Fakultätsbeschluss vom 16. 12. 2004 (wirksam
-seit 1. 10. 2005).
-
-5
-1. 5. 2010 84
-
-446.210
-
-Fakultäten
-
 Durchführung
 § 19. Vorlesungsprüfungen sind in der Regel mündlich und dauern
 als Einzelprüfungen 15 Minuten, als Zweierprüfungen 20 Minuten.
@@ -237,7 +265,7 @@ als Einzelprüfungen 15 Minuten, als Zweierprüfungen 20 Minuten.
 Die Wegleitung kann schriftliche Prüfungen zulassen. Sie regelt die
 Einzelheiten.
 Wiederholung
-§ 20. Eine ungenügende Vorlesungsprüfung kann zweimal wiederholt werden. § 227) Abs. 2 bleibt vorbehalten. Die Wiederholung genügender Prüfungen ist ausgeschlossen.
+§ 20. Eine ungenügende Vorlesungsprüfung kann zweimal wiederholt werden. § 2212) Abs. 2 bleibt vorbehalten. Die Wiederholung genügender Prüfungen ist ausgeschlossen.
 2
 Erzielt eine Studentin oder ein Student in mehreren Vorlesungsprüfungen desselben Moduls ungenügende Noten, wird die zuletzt erzielte
 Note für das Bestehen und das Prädikat des Bachelor gewertet.
@@ -262,15 +290,8 @@ gegeben.
 5
 Noch nicht abgelegte Vorlesungsprüfungen müssen in der gleichen
 Prüfungssession abgelegt werden.
-Wiederholung
-§ 22. Die ungenügenden Fachprüfungen können einmal wiederholt
-werden. Sie müssen gemeinsam in einer Prüfungssession wiederholt
-werden.
-2
-Wer eine Fachprüfung wiederholt, kann auf Antrag ungenügende
-Vorlesungsprüfungen in der gleichen Session noch einmal ablegen.
 
-7)
+12)
 
 6
 
@@ -279,6 +300,14 @@ Vorlesungsprüfungen in der gleichen Session noch einmal ablegen.
 Juristische Fakultät: Bachelorordnung
 
 446.210
+
+Wiederholung
+§ 22. Die ungenügenden Fachprüfungen können einmal wiederholt
+werden. Sie müssen gemeinsam in einer Prüfungssession wiederholt
+werden.
+2
+Wer eine Fachprüfung wiederholt, kann auf Antrag ungenügende
+Vorlesungsprüfungen in der gleichen Session noch einmal ablegen.
 
 d. proseminar- und seminarleistung
 § 23. Die Kreditpunkte im Modul Schreibkompetenz und wissenschaftliches Arbeiten werden, im Rahmen eines Proseminars und eines
@@ -309,18 +338,24 @@ Prädikat
 Bachelor of Law.
 2
 Das Prädikat wird nach folgendem Schlüssel vergeben:
-a) 5,6 bis 6,0 ausgezeichnete Leistung («summa cum laude»),
-b) 5,2 bis 5,5 sehr gute Leistung («magna cum laude»),
-c) 4,8 bis 5,1 gute Leistung («cum laude»),
-d) 4,4 bis 4,7 befriedigende Leistung («bene»),
-e) 4,0 bis 4,3 genügende Leistung («rite»).
 
 7
-1. 5. 2010 84
+1. 10. 2010 85
 
 446.210
+a) 5,6 bis 6,0
+b) 5,2 bis 5,5
+c) 4,8 bis 5,1
+d) 4,4 bis 4,7
+e) 4,0 bis 4,3
 
 Fakultäten
+
+ausgezeichnete Leistung («summa cum laude»),
+sehr gute Leistung («magna cum laude»),
+gute Leistung («cum laude»),
+befriedigende Leistung («bene»),
+genügende Leistung («rite»).
 
 Dritter Abschnitt: Gemeinsame Bestimmungen
 I. Prüfungen
@@ -352,10 +387,6 @@ f) 3,5 nicht ausreichend,
 g) 3,0 mangelhaft,
 h) 2,0 schwach,
 i) 1,0 wertlos.
-Zeugnis
-§ 31. Die Studierenden erhalten nach dem Grundstudium und nach
-dem Aufbaustudium je ein Zeugnis über die erworbenen Kreditpunkte, die abgelegten Prüfungen und Leistungen sowie die erzielten
-Noten, unabhängig davon, ob sie den betreffenden Studienabschnitt erfolgreich abgeschlossen haben oder nicht.
 
 8
 
@@ -363,6 +394,10 @@ Juristische Fakultät: Bachelorordnung
 
 446.210
 
+Zeugnis
+§ 31. Die Studierenden erhalten nach dem Grundstudium und nach
+dem Aufbaustudium je ein Zeugnis über die erworbenen Kreditpunkte, die abgelegten Prüfungen und Leistungen sowie die erzielten
+Noten, unabhängig davon, ob sie den betreffenden Studienabschnitt erfolgreich abgeschlossen haben oder nicht.
 Eröffnung – Einsichtsrecht
 § 32. Die Prüfungsergebnisse werden den Kandidatinnen und Kandidaten in Form einer Verfügung eröffnet.
 2
@@ -371,9 +406,9 @@ Anmeldung
 § 33. Ausser für die Prüfungen des Grundstudiums müssen sich die
 Studierenden für alle Prüfungen anmelden. Ein Rückzug der Anmeldung ist nicht möglich. § 35 bleibt vorbehalten.
 Verlängerung der Prüfungsdauer
-§ 34.8) Das Studiendekanat kann bei Vorliegen triftiger Gründe, insbesondere bei Fremdsprachigkeit oder Behinderung, die Dauer mündlicher und schriftlicher Prüfungen im Einzelfall auf Gesuch hin angemessen verlängern.
+§ 34.13) Das Studiendekanat kann bei Vorliegen triftiger Gründe, insbesondere bei Fremdsprachigkeit oder Behinderung, die Dauer mündlicher und schriftlicher Prüfungen im Einzelfall auf Gesuch hin angemessen verlängern.
 Verschiebung, Verhinderung und Fernbleiben
-§ 35.9) Ein Gesuch um Verschiebung von Leistungsüberprüfungen
+§ 35.14) Ein Gesuch um Verschiebung von Leistungsüberprüfungen
 oder Abgabeterminen ist unter Geltendmachung triftiger Gründe
 schriftlich beim Studiendekanat einzureichen. Wird das Gesuch aus gesundheitlichen Gründen gestellt, ist dem Studiendekanat ein ärztliches
 Zeugnis vorzulegen.
@@ -383,31 +418,28 @@ Das Studiendekanat entscheidet über das Gesuch.
 Bleibt eine Studentin oder ein Student ohne triftige Gründe einer
 Prüfung fern, gilt diese Prüfung als nicht bestanden und wird mit der
 Note 1,0 bewertet.
-Unlauteres Prüfungsverhalten
-§ 36. Falls eine Studentin oder ein Student eine Prüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht, gilt die betreffende Prüfung als nicht bestanden und wird mit der Note 1,0 bewertet.
-2
-Wer als schriftliche Arbeit ein Plagiat einreicht, insbesondere die Arbeiten Dritter verwertet und sich als Autorin oder Autor ausgibt, kann
-von der Curriculums- und Prüfungskommission vom Studium der
-Rechtswissenschaft an der Universität Basel ausgeschlossen werden.10)
 
-8)
+13)
 
-§ 34 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam seit 1.
-10. 2006).
+§ 34 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam seit
+1. 10. 2006).
+14)
 § 35 Abs. 1 und 2 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006
 (wirksam seit 1. 10. 2006).
-10)
-§ 36 Abs. 2 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam
-seit 1. 10. 2006).
-9)
 
 9
-1. 5. 2010 84
+1. 10. 2010 85
 
 446.210
 
 Fakultäten
 
+Unlauteres Prüfungsverhalten
+§ 36. Falls eine Studentin oder ein Student eine Prüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht, gilt die betreffende Prüfung als nicht bestanden und wird mit der Note 1,0 bewertet.
+2
+Wer als schriftliche Arbeit ein Plagiat einreicht, insbesondere die Arbeiten Dritter verwertet und sich als Autorin oder Autor ausgibt, kann
+von der Curriculums- und Prüfungskommission vom Studium der
+Rechtswissenschaft an der Universität Basel ausgeschlossen werden.15)
 Anrechnung von Studien- und Prüfungsleistungen
 § 37. Die Fakultät regelt in der Wegleitung die Anrechnung von
 auswärtigen Studien- und Prüfungsleistungen. Dabei beachtet sie die
@@ -417,7 +449,7 @@ schweizerischen Rechtsfakultäten.
 Über die Anrechnung von Kreditpunkten oder Noten, welche in
 einem anderen Studiengang oder an einer anderen Universität oder
 Hochschule erworben wurden, entscheidet das Studiendekanat. Eine
-Anrechnung für Fachprüfungen ist nicht möglich.11)
+Anrechnung für Fachprüfungen ist nicht möglich.16)
 3
 Die Anrechnung von Noten sowie von Kreditpunkten wird durch
 Verfügung eröffnet.
@@ -429,10 +461,28 @@ einem gleichwertigen Ausweis abgenommen.
 2
 Die Fakultät kann andere Dozentinnen und Dozenten zur Abnahme
 von Prüfungen ermächtigen.
-Curriculums- und Prüfungskommission, Studiendekanin oder Studiendekan12)
-§ 39.12) Die Fakultät wählt eine Curriculums- und Prüfungskommission sowie eine Studiendekanin oder einen Studiendekan. Die Wegleitung regelt die Einzelheiten.
-Curriculums- und Prüfungskommission13)
-§ 40.13) Die Curriculums- und Prüfungskommission veröffentlicht jeweils spätestens im Januar einen Plan der Lehrveranstaltungen für das
+Curriculums- und Prüfungskommission, Studiendekanin oder Studiendekan17)
+§ 39.17) Die Fakultät wählt eine Curriculums- und Prüfungskommission sowie eine Studiendekanin oder einen Studiendekan. Die Wegleitung regelt die Einzelheiten.
+
+15)
+
+§ 36 Abs. 2 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam
+seit 1. 10. 2006).
+§ 37 Abs. 2 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam
+seit 1. 10. 2006).
+17)
+§§ 39 und 40 jeweils samt Titel in der Fassung des Fakultätsbeschlusses vom
+27. 4. 2006 (wirksam seit 1. 10. 2006).
+16)
+
+10
+
+Juristische Fakultät: Bachelorordnung
+
+446.210
+
+Curriculums- und Prüfungskommission18)
+§ 40.18) Die Curriculums- und Prüfungskommission veröffentlicht jeweils spätestens im Januar einen Plan der Lehrveranstaltungen für das
 im Herbst beginnende akademische Jahr.
 
 III. Rechtsmittel
@@ -441,28 +491,12 @@ der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung
 zu eröffnen. Sie können gemäss § 27 des Universitätsgesetzes bei der
 vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
 
-11)
-
-§ 37 Abs. 2 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam
-seit 1. 10. 2006).
-§§ 39 und 40 jeweils samt Titel in der Fassung des Fakultätsbeschlusses vom
-27. 4. 2006 (wirksam seit 1. 10. 2006).
-13)
-§ 40 samt Titel: Siehe Fussnote 12.
-12)
-
-10
-
-Juristische Fakultät: Bachelorordnung
-
-446.210
-
 IV. Härtefälle
-§ 42.14) In Härtefällen kann die Curriculums- und Prüfungskommission begründete Ausnahmen von einzelnen Regelungen dieser Ordnung gewähren.
+§ 42.19) In Härtefällen kann die Curriculums- und Prüfungskommission begründete Ausnahmen von einzelnen Regelungen dieser Ordnung gewähren.
 
 Vierter Abschnitt: Übergangs- und Schlussbestimmungen
 Geltung und Übergangsbestimmungen
-§ 43.15) Diese Ordnung gilt für alle Studierenden, welche ihr Bachelorstudium in Rechtswissenschaft an der Universität Basel im Wintersemester 2004/2005 oder später beginnen.
+§ 43.20) Diese Ordnung gilt für alle Studierenden, welche ihr Bachelorstudium in Rechtswissenschaft an der Universität Basel im Wintersemester 2004/2005 oder später beginnen.
 2
 Studierende, die ihr Rechtsstudium an der Universität Basel vor dem
 1. Oktober 2004 begonnen haben, beenden ihr Studium nach der Studien- und Prüfungsordnung der Juristischen Fakultät der Universität
@@ -472,32 +506,43 @@ der Lizentiatsprüfung um höchstens ein Jahr erstrecken.
 3
 Für Studierende, welche im Wintersemester 2004/2005 ihr Rechtsstudium in Basel begonnen haben oder ihr Studium nach der vorliegenden
 Ordnung fortsetzen, gilt § 17 in der Fassung vom 7. April 2004.
+
+18)
+
+§ 40 samt Titel: Siehe Fussnote 17.
+§ 42 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam seit
+1. 10. 2006).
+20)
+§ 43 Abs. 2 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam
+seit 1. 10. 2006); Abs. 4 (beigefügt durch Fakultätsbeschluss vom 16. 12. 2004)
+aufgehoben durch denselben Beschluss.
+19)
+
+11
+1. 10. 2010 85
+
+446.210
+
+Fakultäten
+
 Wirksamkeit und Änderung anderer Erlasse
 § 44. Diese Ordnung ist zu publizieren; sie wird am 1. Oktober 2004
 wirksam.
+2
 Auf den gleichen Zeitpunkt wird die Studien- und Prüfungsordnung
 der Juristischen Fakultät der Universität Basel vom 5. November 1998
-wie folgt geändert:16)
+wie folgt geändert:21)
 3
 Die Studiendekanin oder der Studiendekan, das Studiendekanat
 sowie die Curriculums- und Prüfungskommission ersetzen die in den
 Studien- und Prüfungsordnungen vom 23. Mai 1991 und 5. November
-1998 vorgesehenen entsprechenden Organe und nehmen deren Aufgaben wahr.17)
-2
+1998 vorgesehenen entsprechenden Organe und nehmen deren Aufgaben wahr.22)
 
-14)
+21)
+22)
 
-§ 42 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam seit
-1. 10. 2006).
-§ 43 Abs. 2 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam
-seit 1. 10. 2006); Abs. 4 (beigefügt durch Fakultätsbeschluss vom 16. 12. 2004)
-aufgehoben durch denselben Beschluss.
-16)
+12
+
 § 44 Abs. 2: Die Änderung wird hier nicht abgedruckt.
-17)
 § 44 Abs. 3 beigefügt durch Fakultätsbeschluss vom 27. 4. 2006 (wirksam seit
 1. 10. 2006).
-15)
-
-11
-1. 5. 2010 84
