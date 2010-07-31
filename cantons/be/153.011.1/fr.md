@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/125849/fr"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/125864/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -2267,11 +2267,12 @@ confirmer qu’ils en ont pris connaissance, et conservés dans le dossier perso
 
 Art. 165
 Procédure en cas de désaccord
-1 S'il ou elle estime que l’appréciation de ses performances et de son comportement est incorrecte ou
+1 S'il ou elle estime que l'appréciation de ses performances et de son comportement est incorrecte ou
 
-contraire à la réalité, un agent ou une agente peut s’adresser à son supérieur ou à sa supérieure
-hiérarchique directe dans un délai de dix jours suivant la réception de la feuille de résultats afin d’en
-demander la révision. Cette révision est réalisée dans le cadre d’un entretien dont le résultat est consigné
+contraire à la réalité, un agent ou une agente peut s'adresser à son supérieur ou à sa supérieure
+hiérarchique directe [il faut lire: au supérieur ou à la supérieure de son supérieur ou de sa supérieure
+hiérarchique directe] dans un délai de dix jours suivant la réception de la feuille de résultats afin d'en
+demander la révision. Cette révision est réalisée dans le cadre d'un entretien dont le résultat est consigné
 par écrit.
 2 S'il ou elle n'est pas d'accord avec le résultat de la révision, l'agent ou l'agente peut remettre une
 
@@ -2309,6 +2310,7 @@ du temps de travail et ne donne pas lieu en règle générale à une obligation 
 7.2.3 Perfectionnement externe
 Art. 172
 Principe
+
 1 Le perfectionnement des agents ou des agentes est soutenu par l’octroi de contributions ou de congés
 
 selon l’intérêt du service. [Teneur du 13. 9. 2006]
@@ -2382,6 +2384,7 @@ conformément aux articles 178 et 179.
 2 La contribution peut être versée et le congé payé peut être pris dès que l’engagement de rembourser est
 
 pris par écrit conformément à l'alinéa 1.
+
 3 Cet engagement n’est pas nécessaire lorsque la fréquentation du cours est expressément ordonnée par
 
 écrit.
@@ -2450,8 +2453,8 @@ concernée.
 Art. 183
 Réglementation dérogatoire
 Le Conseil-exécutif peut édicter, à l’intention de catégories de personnel ou de catégories
-professionnelles déterminées, des réglementations dérogatoires quant aux compétences en matière
 
+professionnelles déterminées, des réglementations dérogatoires quant aux compétences en matière
 d’autorisation et de remboursement.
 8. Autres aspects des rapports de travail
 8.1 Couverture d'assurance
@@ -2506,8 +2509,8 @@ permettre au personnel de contracter une assurance-maladie complémentaire.
 Art. 190
 Adhésion
 Tout agent ou agente est libre d'adhérer ou non à l'assurance-maladie complémentaire.
-Art. 191
 
+Art. 191
 Administration et exécution
 L'administration du contrat d’assurance-maladie complémentaire et l'exécution des mesures qui en
 découlent incombent à l'Office du personnel.
@@ -2567,6 +2570,7 @@ occupant le logement de service la possibilité de participer à l'évaluation.
 au sens de l’alinéa 4 et communique les modifications générales de la valeur des logements de service et
 des frais accessoires par écrit.
 Art. 194a [Introduit le 15. 10. 2008]
+
 Frais accessoires
 1 L’Office des immeubles et des constructions détermine les frais accessoires des logements de service
 
@@ -2634,8 +2638,8 @@ Art. 198
 des membres et la composition des commissions des divisions administratives.
 10. Activités extérieures au service
 10.1 Exercice d'une charge publique
-Art. 199
 
+Art. 199
 Définition
 1 Exerce une charge publique quiconque est membre d'un parlement, d'un exécutif, d'un tribunal ou d'une
 
@@ -2975,7 +2979,7 @@ Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Nuspliger
 
-Annexe I [Teneur du 15. 10. 2008]
+Annexe I [Teneur du 12. 5. 2010]
 Classement des postes dans les classes de traitement
 Les fonctions repérées par * sont suivies par la commission d'évaluation conformément à l'article 34a.
 CT Intitulé du poste
@@ -3053,15 +3057,14 @@ CT Intitulé du poste
 27 Chef(fe) de l'Office de la coordination environnementale et de l'énergie [Teneur du 26. 10. 2005]
 27 Secrétaire du parlement
 27 Chef(fe) de l'Office de l'information géographique
-27 Chargé-e de communication du Conseil-exécutif [Introduit le 16. 5. 2007]
 27 Planificateur/trice des finances
 26 Chef(fe) de projet IlI *
 26 Chef(fe) de section I
 26 Chef(fe) de section I Police
 26 Délégué(e) aux affaires ecclésiastiques
 26 Directeur/trice d'établissement II
-
 26 Directeur/trice d'institut II HEP
+
 26 Médecin principal(e)
 26 Chef(fe) de service juridique de Direction II
 26 Greffier/greffière de la Cour suprême/du Tribunal administratif
@@ -3102,8 +3105,8 @@ CT Intitulé du poste
 24 Chef(fe) de clinique II
 24 Inspecteur/trice scolaire
 24 Médecin hospitalier
-
 24 Chef(fe) du Bureau cantonal de l'égalité entre la femme et l'homme
+
 24 Chef(fe) d'office régional des poursuites et faillites II
 24 Spécialiste ll *
 24 Personne déléguée à la protection de l'enfant [Introduit le 24. 5. 2006]
@@ -3145,8 +3148,8 @@ CT Intitulé du poste
 23 Chef(fe) des finances lll
 23 Chef(fe) des ressources humaines lll
 23 Informaticien(ne) I
-
 23 Chef(fe) de centre d'expertises et d'examens ll
+
 23 Enseignant(e) llI
 23 Pasteur(e) de région
 22 Chef(fe) de division/enseignant(e) spécialisé(e) de l'Ecole d'horticulture d'Oeschberg II
@@ -3188,8 +3191,8 @@ CT Intitulé du poste
 21 Préposé(e) aux poursuites et faillites III
 21 Chef(fe) de service I de la Police de sûreté
 21 Chef(fe) de service I de la Police territoriale/Police mobile
-
 21 Chef(fe) de service Ia
+
 21 Expert(e) fiscal(e) spécialisé(e) I
 21 Enseignant(e)/Conseiller/ère en agriculture II
 21 Inspecteur/trice des denrées alimentaires
@@ -3231,8 +3234,8 @@ I
 20 Auxiliaire ecclésiastique I
 20 Collaborateur/trice spécialisé(e) supérieur(e) I
 20 Enseignant(e)/Conseiller/ère en agriculture III
-
 20 Educateur/trice spécialisé(e) en chef II
+
 20 Directeur/trice d'ateliers protégés I
 20 Directeur/trice d'école d'enseignement ménager III
 20 Infirmier/ère chef(fe) de service
@@ -3274,8 +3277,8 @@ II
 19 Suppléant(e) de l'infirmier/ère chef(fe) de service
 19 Inspecteur/trice technique I
 19 Terminologue-traducteur/trice
-
 19 Traducteur/trice-terminologue II
+
 19 Administrateur/trice d'école III
 19 Collaborateur/trice scientifique V HESB
 19 Chef(fe) de la comptabilité ll
@@ -3317,8 +3320,8 @@ II
 18 Infirmier/ère chef(fe) d'unité de soins
 18 Inspecteur/trice des routes suppléant(e) II
 18 Chef(fe) d'atelier I
-
 18 Spécialiste des finances et de la comptabilité lll
+
 18 Spécialiste du personnel l
 18 Informaticien(ne) VI
 18 Expert(e) de la circulation l
@@ -3360,8 +3363,8 @@ d'opération, etc.
 17 Suppléant(e) de l'infirmier/ère chef(fe) d'unité de soins
 17 Technicien(ne) I
 17 Inspecteur/trice technique II
-
 17 Chef(fe) d'atelier II
+
 17 Garde-faune I
 17 Comptable l
 17 Spécialiste du personnel ll
@@ -3403,8 +3406,8 @@ d'opération, etc.
 16 Garde-faune II
 16 Comptable lI
 16 Spécialiste du personnel lll
-
 16 Informaticien(ne) VIII
+
 16 Expert(e) de la circulation lll
 16 Officier/officière de l'état civil II
 15 Assistant(e) social(e) dans un établissement pénitentiaire I
@@ -3446,8 +3449,8 @@ d'opération, etc.
 14 Chef(fe) d'équipe II
 14 Chef(fe) de conciergerie I
 14 Directeur/trice de crèche II
-
 14 Chef(fe) de cuisine IV
+
 14 Laborantin(e) I
 14 Gardien(ne) d'animaux en chef
 14 Sous-chef(fe) d'hôtellerie IV
@@ -3488,8 +3491,8 @@ d'opération, etc.
 13 Responsable de secteur agricole III
 13 Technicien(ne)-dentiste I
 13 Collaborateur/trice de comptabilité lI
-
 13 Assistant(e) du personnel lll
+
 13 Officier/officière de l'état civil III
 12 Collaborateur/trice qualifié(e) d'hôtellerie II
 12 Ouvrier/ère qualifié(e) I
@@ -3531,8 +3534,8 @@ d'opération, etc.
 10 Ouvrier/ère qualifié(e) III
 10 Employé(e) de bibliothèque
 10 Surveillant(e) III
-
 10 Collaborateur/trice spécialisé(e) IIb
+
 10 Secrétaire III
 10 Collaborateur/trice technique spécialisé(e) V
 10 Gardien(ne) d'animaux I
@@ -3781,3 +3784,6 @@ de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
 8.4.2009 O
 ROB 09–46 (II.); O sur la formation professionnelle, la formation continue et l'orientation professionnelle
 (OFOP); en vigueur dès le 1. 7. 2009
+12.5.2010 O
+ROB 10–41 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
+CHA); en vigueur dès le 1. 8. 2010
