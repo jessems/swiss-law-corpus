@@ -1,0 +1,192 @@
+---
+jurisdiction: "BL"
+number: "642.1"
+title: "Dekret über die Sekundarschulkreise und Sekundarschulstandorte"
+lang: "de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/227040/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/3824"
+format: "pdf"
+---
+
+1
+
+642.1
+
+Dekret
+über die Sekundarschulkreise und
+Sekundarschulstandorte
+Vom 28. Januar 2010 (Stand 1. August 2010)
+Der Landrat des Kantons Basel-Landschaft,
+gestützt auf die § 29 und § 89 Bst. d des Bildungsgesetzes vom 6. Juni 20021),
+beschliesst:
+§ 1
+Sekundarschulkreise
+1
+Es bestehen folgende Sekundarschulkreise:
+a.
+Laufental: Laufen - Burg - Liesberg - Röschenz - Roggenburg - Wahlen Zwingen - Blauen - Brislach - Dittingen - Grellingen - Nenzlingen;
+b.
+Birseck: Aesch - Duggingen - Pfeffingen - Reinach - Arlesheim - Münchenstein;
+c.
+Birsigtal: Therwil - Ettingen - Oberwil - Biel Benken - Allschwil - Schönenbuch - Binningen - Bottmingen;
+d.
+Rheintal: Birsfelden - Muttenz - Pratteln - Augst - Giebenach;
+e.
+Ergolz 1: Frenkendorf - Füllinsdorf - Liestal - Arisdorf - Bubendorf -Hers berg - Lausen - Lupsingen - Ramlinsburg - Seltisberg;
+f.
+Ergolz 2: Sissach - Böckten - Buckten - Diegten - Diepflingen - Eptingen Häfelfingen - Itingen - Känerkinden - Läufelfingen - Nusshof - Rümligen Tenniken - Thürnen - Wintersingen - Wittinsburg - Zunzgen - Gelterkinden
+- Anwil - Buus - Hemmiken - Kilchberg - Maisprach - Oltingen - Ormalingen - Rickenbach- Rothenfluh - Rünenberg - Tecknau - Wenslingen Zeglingen;
+g.
+Frenkentäler: Reigoldswil - Arboldswil - Bretzwil - Lauwil - Titterten - Ziefen - Oberdorf - Bennwil - Hölstein - Lampenberg - Langenbruck - Liedertswil - Niederdorf - Waldenburg.
+§ 2
+Sekundarschulstandorte
+1
+Sekundarschulen werden an folgenden Standorten geführt:
+a.
+Aesch
+b.
+Allschwil
+1) SGS 640
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0174
+
+642.1
+
+2
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+k.
+l.
+m.
+n.
+o.
+p.
+q.
+r.
+
+Arlesheim-Münchenstein, mit je einer Schulanlage
+Binningen
+Birsfelden
+Frenkendorf
+Gelterkinden
+Laufental, mit je einer Schulanlage in Laufen und Zwingen
+Liestal mit zwei Schulanlagen
+Muttenz
+Waldenburgertal, mit Schulanlage in Oberdorf
+Oberwil
+Pratteln
+Reinach
+Reigoldswil
+Sissach
+Therwil
+
+§ 3
+Leitung und Aufsicht
+1
+Jeder Sekundarschulstandort wird durch eine Schulleitung geleitet und je ein
+Schulrat nimmt die Aufsichtspflicht wahr.
+§ 4
+Inkrafttreten
+1
+Dieses Dekret tritt am 1. August 2010 in Kraft.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0174
+
+642.1
+
+3
+
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+28.01.2010
+
+01.08.2010
+
+Erlass
+
+Erstfassung
+
+GS 37.0174
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0174
+
+642.1
+
+4
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+28.01.2010
+
+01.08.2010
+
+Erstfassung
+
+GS 37.0174
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0174
+
+Erlasstitel:
+
+Dekret über die Sekundarschulkreise und Sekundarschulstandorte
+
+SGS-Nr.
+
+642.1
+
+GS-Nr.
+
+37.174
+
+Erlassdatum 28. Januar 2010 (LRV 2009-181)
+In Kraft seit
+
+1. August 2010
+
+> Übersicht Systematische Gesetzessammlung des Kantons BL
+www.bl.ch
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
+sind. > Mehr
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+Datum
+
+GS-Nr.
+
+In Kraft seit
+
+Bemerkungen
