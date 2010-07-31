@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Vollziehungsverordnung zum Schulgesetz"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/47696/it"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/47699/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ di conto un'immediata educazione speciale.
 5) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
 6) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
 
-1.1.2009
+1.1.2011
 
 1
 
@@ -72,7 +72,7 @@ empirica
 
 c) Altre eccezioni
 
-Ordinanza d’esecuzione della legge scolastica
+Ordinanza d'esecuzione della legge scolastica
 
 Art.
 
@@ -113,9 +113,9 @@ indispensabile per l'ulteriore formazione della scolara rispettivamente dello sc
 
 2
 
-1.1.2009
+1.1.2011
 
-Ordinanza d’esecuzione della legge scolastica
+Ordinanza d'esecuzione della legge scolastica
 
 421.010
 
@@ -166,13 +166,13 @@ la frequenza della scuola sita nell'altro comune avviene per ragioni personali d
 3) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
 4) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
 
-1.1.2009
+1.1.2011
 
 3
 
 421.010
 
-Ordinanza d’esecuzione della legge scolastica
+Ordinanza d'esecuzione della legge scolastica
 
 III.
 Testi didattici
@@ -228,151 +228,194 @@ Se in una scuola elementare in base all'articolo 25 della legge scolastica 6) vi
 
 4
 
-1.1.2009
+1.1.2011
 
-Ordinanza d’esecuzione della legge scolastica
+Ordinanza d'esecuzione della legge scolastica
 
 421.010
 
 Art. 15bis 1)
 1 3)
-L'insegnamento della lingua italiana inizia nella 4a classe elementare e Lingua seconda
+L'insegnamento dell'italiano inizia nella 3a classe elementare e di re- Lingue straniere
 nelle scuole
-di regola nella 4a classe ridotta.
+gola nella 3a classe ridotta.
 elementari e nelle
-a
 2 4)
-L'insegnamento del romancio inizia di regola nella 1 classe elementa- classi ridotte di 2)
-lingua tedesca
-re rispettivamente nella 1a classe ridotta; tale insegnamento dev'essere pea
-rò offerto al più tardi a partire dalla 4 classe elementare e di regola dalla
-4a classe ridotta.
+L'insegnamento del romancio inizia di regola nella 1a classe elemen- classi ridotte di
+a
+tare rispettivamente nella 1 classe ridotta; tale insegnamento dev'essere lingua tedesca 2)
+però offerto al più tardi a partire dalla 3a classe elementare e di regola dalla 3a classe ridotta.
 3 5)
-Se in un comune vengono offerte quali materie d'opzione obbligatoria
-il romancio e l'italiano, spetta a quanti esercitano l'autorità parentale decidere in quale delle due lingue debba essere impartito l'insegnamento ai
-propri figli. Su richiesta delle rispettivamente dei rappresentanti legali il
-consiglio scolastico può autorizzare, in casi motivati, altre assegnazioni.
-Sezioni con meno di cinque scolare o scolari possono essere gestite solo
-in casi eccezionali e con il permesso del Governo. 6)
+Se un ente scolastico offre quali materie d'opzione obbligatoria il romancio o l'italiano, spetta a quanti esercitano l'autorità parentale decidere
+in quale delle due lingue debba essere impartito l'insegnamento ai propri
+figli. Su richiesta delle rispettivamente dei rappresentanti legali, l'ente
+scolastico può autorizzare, in casi motivati, altre assegnazioni. Sezioni
+con meno di cinque scolare o scolari possono essere gestite solo in casi
+eccezionali e con il permesso del Governo.
 4
 Nelle scuole elementari e nelle classi ridotte di lingua tedesca site in circoli in cui la maggioranza della popolazione parla romancio il Cantone
 può promuovere, tramite una consulenza in materia, l'introduzione e l'insegnamento della lingua romancia a titolo di lingua d'incontro e del vicino.
-
-V.
-
-.... 7)
-
-Art. 16 8)
+Art. 15ter 6)
 1
-Materie
-.... 9)
-d'insegnamento
-2
-Valgono per analogia le disposizioni sulle materie d'insegnamento per la nelle classi ridotte
-scuola elementare e per la scuola di avviamento pratico.
+L'insegnamento del tedesco inizia nella 3a classe elementare e di regola Lingue straniere
+nelle scuole
+nella 3a classe ridotta.
+elementari e nelle
+classi ridotte di
+lingua romancia
 
 1) Introduzione giusta DGC del 7 ott. 1996; vedi nota all'art. 15
-2) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-3) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-4) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-5) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-6) Con l'art. 10 dell'ordinanza sulla delega di competenze del Governo ai diparti-
+2) Testo giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525; PGC
 
-menti e ai servizi, CSC 170.340, la competenza per il rilascio di un'autorizzazione d'eccezione viene delegata al Dipartimento; entrata in vigore il 1° gennaio
-2009
-7) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-8) Testo giusta DGC del 5 ott. 2000; M del 29 mag. 2000, 319; PGC 2000/2001,
-349
-9) Abrogazione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
-1.1.2009
+del 22 aprile 2008; 625; posto in vigore il 1° agosto 2010con DG del 13 aprile
+2010
+3) Testo giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525; PGC
+del 22 aprile 2008; 625; posto in vigore il 1° agosto 2010con DG del 13 aprile
+2010
+4) Testo giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525; PGC
+del 22 aprile 2008; 625; posto in vigore il 1° agosto 2010con DG del 13 aprile
+2010
+5) Testo giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525; PGC
+del 22 aprile 2008; 625; posto in vigore il 1° agosto 2010con DG del 13 aprile
+2010
+6) Introduzione giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525;
+PGC del 22 aprile 2008; 625; posta in vigore il 1° agosto 2010 con DG del 13
+aprile 2010
+1.1.2011
 
 5
 
 421.010
 
-Ordinanza d’esecuzione della legge scolastica
+Lingue straniere
+nelle scuole
+elementari e nelle
+classi ridotte di
+lingua italiana
+
+Ordinanza d'esecuzione della legge scolastica
+
+Art. 15quater 1)
+1
+L'insegnamento del tedesco inizia nella 3a classe elementare e di regola
+nella 3a classe ridotta.
+
+V.
+
+.... 2)
+
+Art. 16 3)
+1
+Materie
+.... 4)
+d'insegnamento
+2
+Valgono
+per analogia le disposizioni sulle materie d'insegnamento per la
+nelle classi ridotte
+scuola elementare e per la scuola di avviamento pratico.
 
 VI.
 Materie
 d'insegnamento
 alla scuola di
 avviamento
-pratico 3)
+pratico 7)
 
-.... 1)
+.... 5)
 
-Art. 16bis 2)
+Art. 16bis 6)
 1
 Nelle scuole di lingua tedesca, romancia e italiana sono materie obbligatorie: il tedesco, il romancio e l'italiano quali rispettive prime lingue,
 un'ulteriore lingua cantonale stabilita dall'ente responsabile della scuola
-quale lingua seconda, l'inglese, la matematica (aritmetica, algebra, geometria), uomo e ambiente (religione, scienze naturali, geografia, storia/civica
-e attività commerciali, economia domestica), l'educazione figurativa, le
-attività manuali (tessili o artigianali), il canto e la musica, l'educazione fisica, l'informatica di base.
+quale lingua seconda, l'inglese, la matematica (aritmetica, algebra, geometria), uomo e ambiente (religione 8), scienze naturali, geografia, storia/civica e attività commerciali, economia domestica), l'educazione figurativa, le attività manuali (tessili o artigianali), il canto e la musica, l'educazione fisica, l'informatica di base.
 2
-.... 4)
+.... 9)
 3
-.... 5)
-4 6)
+.... 10)
+4 11)
 Se vi partecipano almeno cinque scolare o scolari e vi sono le necessarie insegnanti rispettivamente i necessari insegnanti possono essere impartite quali materie d'opzione obbligatoria e materie opzionali: metodi di
-studio e di lavoro, coro/orchestra, altre lingue straniere (italiano, romancio, francese), il disegno tecnico, le attività manuali (tessili o artigianali),
+studio e di lavoro, coro/orchestra, altre lingue straniere (italiano, roman1) Introduzione giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525;
+
+PGC del 22 aprile 2008; 625; posta in vigore il 1° agosto 2010 con DG del 13
+aprile 2010
+2) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+3) Testo giusta DGC del 5 ott. 2000; M del 29 mag. 2000, 319; PGC 2000/2001,
+349
+4) Abrogazione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
+5) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+6) Testo giusta DGC del 5 ott. 2000; vedi nota all'art. 16
+7) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+8) Ora insegnamento della religione, nonché scienza delle religioni ed etica
+9) Abrogazione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
+10) Abrogazione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
+11) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+
+6
+
+1.1.2011
+
+Ordinanza d'esecuzione della legge scolastica
+
+421.010
+
+cio, francese), il disegno tecnico, le attività manuali (tessili o artigianali),
 l'economia domestica, la dattilografia, le esercitazioni matematiche, le esercitazioni scientifiche, le esercitazioni tecniche, teatro e danza, l'educazione fisica, nozioni commerciali.
 5
 Per le lingue nazionali che non vengono offerte quali materie obbligatorie, sono da offrire corsi di lingua adeguati indipendentemente dal numero
 di partecipanti. Questi corsi di lingua possono essere svolti quali materie
 opzionali che sono da sovvenzionare nei limiti dell'ordinanza sullo stipendio degli insegnanti. Se i corsi di lingua vengono integralmente o parzialmente offerti sotto forma di corsi intensivi al di fuori del programma ordinario della scuola, il Cantone concede contributi nel limite delle sue competenze giusta la Costituzione cantonale.
-6 7)
+6 1)
 Gli intenti educativi relativi all'igiene e alla salute, all'ambiente, ai
 mass-media e all'educazione stradale nonché la preparazione della scelta
 della professione devono essere inglobati a titolo interdisciplinare in tutte
 le materie d'insegnamento, soprattutto nell'insegnamento delle lingue, nel
 settore uomo e ambiente, nonché nell'educazione fisica.
-
-1) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-2) Testo giusta DGC del 5 ott. 2000; vedi nota all'art. 16
-3) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-4) Abrogazione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
-5) Abrogazione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
-6) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-7) Nuova numerazione dei capoversi giusta DGC del 5 ott. 2000; vedi nota all'art.
-
-16
-
-6
-
-1.1.2009
-
-Ordinanza d’esecuzione della legge scolastica
-
-421.010
-
-7 1)
-
-Il Governo emana regolamentazioni sulle possibilità di rinunciare a determinate materie.
+7 2)
+Il Governo emana regolamentazioni sulle possibilità di rinunciare a dedeterminate materie.
 
 VII.
 
-.... 2)
+.... 3)
 
 Art.
 
-17 3)
+17 4)
 
 Art.
 
-18 4)
+18 5)
 
-Art. 19 5)
+Art. 19 6)
 1
 Nelle scuole di lingua tedesca, romancia e italiana sono materie obbliga- Materie
 torie: il tedesco, il romancio e l'italiano quali rispettive prime lingue, d'insegnamento
 alla scuola
-un'ulteriore lingua cantonale stabilita dall'ente responsabile della scuola secondaria 6)
-quale lingua seconda, l'inglese, la matematica (aritmetica, algebra, geometria), uomo e ambiente (religione, scienze naturali, geografia, storia/civica
-e attività commerciali, economia domestica), l'educazione figurativa, le
-attività manuali (tessili o artigianali), il canto e la musica, l'educazione fisica, l'informatica di base.
+un'ulteriore lingua cantonale stabilita dall'ente responsabile della scuola secondaria 7)
+quale lingua seconda, l'inglese, la matematica (aritmetica, algebra, geometria), uomo e ambiente (religione 8), scienze naturali, geografia, storia/civica e attività commerciali, economia domestica), l'educazione figu1) Nuova numerazione dei capoversi giusta DGC del 5 ott. 2000; vedi nota all'art.
+
+16
+2) Introduzione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
+3) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+4) Abrogazione giusta DGC del 27 set. 1983; vedi nota all'art. 2
+5) Abrogazione giusta DGC del 17 mag. 1977; M del 14 mar. 1977, 54; PGC
+
+1977/78, 102, 115
+6) Testo giusta DGC del 5 ott. 2000; vedi nota all'art. 16
+7) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+8) Ora insegnamento della religione, nonché scienza delle religioni ed etica
+
+1.1.2011
+
+7
+
+421.010
+
+Ordinanza d'esecuzione della legge scolastica
+rativa, le attività manuali (tessili o artigianali), il canto e la musica, l'educazione fisica, l'informatica di base.
 2
-.... 7)
-3 8)
+.... 1)
+3 2)
 Se vi partecipano almeno cinque scolare o scolari e vi sono le necessarie insegnanti rispettivamente i necessari insegnanti possono essere impartite quali materie d'opzione obbligatoria e materie opzionali: metodi di
 studio e di lavoro, coro/orchestra, altre lingue straniere (inglese, romancio,
 italiano, francese), il disegno tecnico, le attività manuali (tessili o artigianali), l'economia domestica, la dattilografia, le esercitazioni matematiche,
@@ -380,48 +423,45 @@ le esercitazioni scientifiche, le esercitazioni tecniche, teatro e danza, l'educ
 4
 Per le lingue nazionali che non vengono offerte quali materie obbligatorie, sono da offrire corsi di lingua adeguati indipendentemente dal numero
 di partecipanti. Questi corsi di lingua possono essere svolti quali materie
-opzionali che sono da sovvenzionare nei limiti dell'ordinanza sullo stipendio degli insegnanti. Se i corsi di lingua vengono integralmente o parzialmente offerti sotto forma di corsi intensivi al di fuori del programma ordi-
-
-1) Introduzione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
-2) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-3) Abrogazione giusta DGC del 27 set. 1983; vedi nota all'art. 2
-4) Abrogazione giusta DGC del 17 mag. 1977; M del 14 mar. 1977, 54; PGC
-
-1977/78, 102, 115
-5) Testo giusta DGC del 5 ott. 2000; vedi nota all'art. 16
-6) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-7) Abrogazione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
-8) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-
-1.1.2009
-
-7
-
-421.010
-
-Ordinanza d’esecuzione della legge scolastica
-nario della scuola, il Cantone concede contributi nel limite delle sue competenze giusta la Costituzione cantonale.
-5 1)
+opzionali che sono da sovvenzionare nei limiti dell'ordinanza sullo stipendio degli insegnanti. Se i corsi di lingua vengono integralmente o parzialmente offerti sotto forma di corsi intensivi al di fuori del programma ordinario della scuola, il Cantone concede contributi nel limite delle sue competenze giusta la Costituzione cantonale.
+5 3)
 Gli intenti educativi relativi all'igiene e alla salute, all'ambiente, ai
 mass-media e all'educazione stradale nonché la preparazione alla scelta
 della professione devono essere inglobati a titolo interdisciplinare in tutte
 le materie d'insegnamento, soprattutto nell'insegnamento delle lingue, nel
 settore uomo e ambiente, nonché nell'educazione fisica.
-6 2)
+6 4)
 Il Governo emana regolamentazioni sulle possibilità di rinunciare a dedeterminate materie.
 
-VIII. Insegnanti delle scuole pubbliche 3)
+VIII. Insegnanti delle scuole pubbliche 5)
 Supplenze
 
-Formazione
-supplementare
-
-Art. 20 4)
+Art. 20 6)
 Se un comune pretende il sussidio cantonale alle spese di supplenza, deve
 inviare al Dipartimento le relative comprove.
-Art. 21 5)
+
+1) Abrogazione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
+2) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+3) Nuova numerazione dei capoversi giusta DGC del 5 ott. 2000; vedi nota all'art.
+
+16
+4) Introduzione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
+5) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+6) Testo giusta DGC del 27 set. 1983; vedi nota all'art. 2
+
+8
+
+1.1.2011
+
+Ordinanza d'esecuzione della legge scolastica
+
+421.010
+
+Art. 21 1)
 1
-Il Dipartimento può organizzare corsi di formazione supplementare nonché giornate di studio per insegnanti e dichiararne obbligatoria la partecipazione. Esso può dichiarare obbligatoria anche la partecipazione a corsi e
+Il Dipartimento può organizzare corsi di formazione supplementare non- Formazione
+ché giornate di studio per insegnanti e dichiararne obbligatoria la parteci- supplementare
+pazione. Esso può dichiarare obbligatoria anche la partecipazione a corsi e
 giornate di studio svolti da organizzazioni professionali.
 2
 Nel caso di corsi dichiarati obbligatori per gli insegnanti in fase di perfezionamento il Governo può disporre riduzioni dell'orario di lavoro per un
@@ -429,163 +469,151 @@ massimo di due lezioni durante la durata dei corsi. La riduzione dell'orario
 di lavoro non comporta una riduzione del sussidio cantonale all'ente responsabile.
 
 IX.
-Sussidi cantonali
-a) Stipendio del
-corpo insegnante
 
 Doveri dei comuni e finanziamento
 
-Art. 22 6)
-Il Cantone sovvenziona, a seconda della capacità finanziaria dei comuni,
-il 20 percento, il 28 percento, il 37 percento, il 46 percento o il 55 percento degli importi giusta il capitolo II dell'ordinanza sullo stipendio degli insegnanti delle scuole popolari e delle educatrici di scuola dell'infanzia nel
+Art. 22 2)
+Il Cantone sovvenziona, a seconda della capacità finanziaria dei comuni, Sussidi cantonali
+Stipendio del
+il 20 percento, il 28 percento, il 37 percento, il 46 percento o il 55 percen- a)
+corpo insegnante
+to degli importi giusta il capitolo II dell'ordinanza sullo stipendio degli insegnanti delle scuole popolari e delle educatrici di scuola dell'infanzia nel
 Cantone dei Grigioni.
-1) Nuova numerazione dei capoversi giusta DGC del 5 ott. 2000; vedi nota all'art.
-
-16
-2) Introduzione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
-3) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-4) Testo giusta DGC del 27 set. 1983; vedi nota all'art. 2
-5) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-6) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-
-8
-
-1.1.2009
-
-Ordinanza d’esecuzione della legge scolastica
-
-421.010
-
-Art. 23 1)
-1 3)
+Art. 23 3)
+1 5)
 Per la determinazione dei sussidi cantonali allo stipendio, da versare Calcolo per
 di
 alle corporazioni di comuni e ai circoli a sostegno dello stipendio del cor- corporazioni
 comuni e
-2)
-po insegnante, viene ponderata la capacità finanziaria dei comuni interes- circoli
+po insegnante, viene ponderata la capacità finanziaria dei comuni interes- circoli 4)
 sati in proporzione al numero dei loro abitanti.
-2 4)
+2 6)
 Per il computo dell'indice misto si tiene conto di un comune anche
 quando manda alla scuola della corporazione di comuni o del circolo almeno un'alunna rispettivamente un alunno all'anno, pur non essendone
 membro.
 3
 Il numero degli abitanti si basa sulla più recente statistica federale della
 popolazione annuale (ESPOP).
-4 5)
+4 7)
 Le basi statistiche per la determinazione delle aliquote di sussidio determinanti per le corporazioni di comuni o per i circoli vengono riesaminate ogni due anni.
-Art.
 
-24 6)
-
-Art.
-
-25 7)
-
-Art.
-
-26 8)
-
-Art.
-
-27 9)
-
-Art. 28
-Il credito necessario per l'edizione dei testi didattici è fissato dal Gran f) Per i testi
-didattici
-Consiglio nel preventivo cantonale.
-
-1) Testo giusta AGS 1990, 2411
+1) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
 2) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-3) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+3) Testo giusta AGS 1990, 2411
 4) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
 5) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-6) Abrogazione giusta AGS 1990, 2411
-7) Abrogazione giusta DGC del 7 ott. 1996; vedi nota all'art. 15
-8) Abrogazione giusta AGS 1990, 2411
-9) Abrogazione giusta AGS 1990, 2411
+6) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+7) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
 
-1.1.2009
+1.1.2011
 
 9
 
 421.010
 
+f) Per i testi
+didattici
+
 k) per l'aggiornamento e il perfezionamento
 
-Ordinanza d’esecuzione della legge scolastica
+Ordinanza d'esecuzione della legge scolastica
 
+Art.
+
+24 1)
+
+Art.
+
+25 2)
+
+Art.
+
+26 3)
+
+Art.
+
+27 4)
+
+Art. 28
+Il credito necessario per l'edizione dei testi didattici è fissato dal Gran
+Consiglio nel preventivo cantonale.
 Art
 
-29 1)
+29 5)
 
 Art.
 
-30 2)
+30 6)
 
 Art.
 
-31 3)
+31 7)
 
 Art. 32
-1 4)
+1 8)
 Il Gran Consiglio stabilisce nel preventivo il credito per l'aggiornamento e il perfezionamento del corpo insegnante.
 2
-... 5)
+... 9)
 Art.
 
 m) Per le spese di
 trasporto
 
-33 6)
+33 10)
 
 Art. 34
-1 7)
+1 11)
 Il sussidio per le spese di trasporto giusta l'articolo 54 capoverso 1
 numero 9 della legge ammonta al 20-55 percento delle spese computabili
 nei limiti del preventivo approvato dal Gran Consiglio.
-2
-.... 8)
-3
-.... 9)
 
-1) Abrogazione giusta DGC del 27 mag. 1977; M del 14 mar. 1977, 54, DGC
+1) Abrogazione giusta AGS 1990, 2411
+2) Abrogazione giusta DGC del 7 ott. 1996; vedi nota all'art. 15
+3) Abrogazione giusta AGS 1990, 2411
+4) Abrogazione giusta AGS 1990, 2411
+5) Abrogazione giusta DGC del 27 mag. 1977; M del 14 mar. 1977, 54, DGC
 
 1977/78, 102, 115
-2) Testo risp. abrogazione giusta AGS 1990, 2411
-3) Abrogazione con DGC del 27 set. 1983; vedi nota all'art. 2
-4) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-5) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-6) Abrogazione giusta AGS 1990, 2411
-7) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-8) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+6) Testo risp. abrogazione giusta AGS 1990, 2411
+7) Abrogazione con DGC del 27 set. 1983; vedi nota all'art. 2
+8) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
 9) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+10) Abrogazione giusta AGS 1990, 2411
+11) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
 
 10
 
-1.1.2009
+1.1.2011
 
-Ordinanza d’esecuzione della legge scolastica
+Ordinanza d'esecuzione della legge scolastica
 
-X.
+2
+3
 
 421.010
+
+.... 1)
+.... 2)
+
+X.
 
 Disposizioni finali e transitorie
 
 Art. 35
-La presente ordinanza entra in vigore unitamente alla legge. 1)
+La presente ordinanza entra in vigore unitamente alla legge. 3)
 Art.
 
-36 2)
+36 4)
 
 Art.
 
-37 3)
+37 5)
 
 Entrata in vigore
 
-1) Entrata in vigore il 1° lug. 1962 giusta l'art. 79 legge scolastica; la revisione del
+1) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+2) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+3) Entrata in vigore il 1° lug. 1962 giusta l'art. 79 legge scolastica; la revisione del
 
 27 set. 1983 è stata dichiarata in vigore dal Governo con decreto del 5 mar.
 1984 per l’anno scolastico 1984/85; la revisione del 26 nov. 1986 è stata dichiarata in vigore dal Governo con decreto del 21 apr. 1987 per l’anno scolastico
@@ -595,8 +623,8 @@ dell’italiano quale seconda lingua nelle scuole elementari e nelle classi rido
 germanofone giusta l’art. 15, 16 e 15 bism che entrano in vigore il 1° ago 1999;
 la revisione del 27 mar. 2000 è stata posta in vigore con DG del 20 feb. 2001
 per il 1° ago. 2001; la revisione del 5 ott. 2000 entra in vigore per il 1° ago 2002
-2) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-3) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-1.1.2009
+4) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+5) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+1.1.2011
 
 11
