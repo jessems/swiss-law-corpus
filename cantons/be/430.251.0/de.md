@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/116642/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/116674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -36,17 +36,16 @@ b
 
 Höhere Fachschule für Holz (technikerschulen hf holz biel).
 
-2 Die Anstellungsverhältnisse an folgenden vom Kanton subventionierten Schulen sind dem Privatrecht
+2 Die Anstellungsverhältnisse an folgenden vom Kanton subventionierten Berufsfachschulen und höheren
 
-unterstellt, wobei die Anstellungsbedingungen in einem vom Mittelschul- und Berufsbildungsamt zu
-genehmigenden Reglement festzuhalten sind:
+Fachschulen sind dem Privatrecht unterstellt, wobei die Anstellungsbedingungen in einem vom Mittelschulund Berufsbildungsamt zu genehmigenden Reglement festzuhalten sind: [Fassung vom 3. 3. 2010]
 a
 
 Gartenbauschule Hünibach,
 
 b
 
-Berufsfachschule für medizinische Assistenzberufe medAss AG,
+Berufsfachschule für medizinische Assistenzberufe be-med AG, [Fassung vom 3. 3. 2010]
 
 c
 
@@ -58,7 +57,11 @@ Berner Bildungszentrum für Pflege,
 
 e
 
-Pflegeassistenzkurse des Schweizerischen Roten Kreuzes, Kantonalverband Bern.
+Pflegeassistenzkurse des Schweizerischen Roten Kreuzes, Kantonalverband Bern,
+
+f
+
+Akademie für Erwachsenenbildung Schweiz. [Eingefügt am 3. 3. 2010]
 
 Art. 2
 Zuständigkeiten der Behörden
@@ -76,8 +79,8 @@ Kündigungsfristen die Bestimmungen der Personalgesetzgebung gelten.
 Art. 4
 Regelungen für Lehrkräfte
 Die Regelungen für Lehrkräfte gelten unter Vorbehalt abweichender Bestimmungen auch für andere
-Personen gemäss Artikel 2 Absatz 2 LAG.
 
+Personen gemäss Artikel 2 Absatz 2 LAG.
 2. Anstellungsverhältnis
 2.1 Entstehung und Dauer des Anstellungsverhältnisses
 Art. 5 [Fassung vom 7. 11. 2007]
@@ -144,15 +147,23 @@ b
 
 über die stufengerechte Lehr- und Fachkompetenz verfügt.
 
-2 Über das Vorliegen der stufengerechten Lehr- und Fachkompetenz entscheidet
+2 Über das Vorliegen der stufengerechten Lehr- und Fachkompetenz entscheidet [Absatz 2 Fassung vom
+
+3. 3. 2010]
 
 a
 
-für die Volksschule und den Kindergarten das Amt für Hochschulen,
+die Abteilung Pädagogische Hochschulen des Amtes für Hochschulen für im deutschsprachigen
+Kantonsteil unterrichtende Lehrkräfte der Volksschule und des Kindergartens,
 
 b
 
-für die Sekundarstufe II und die höheren Fachschulen die Anstellungsbehörde.
+die französischsprachige Abteilung des Amtes für Hochschulen für im französischsprachigen
+Kantonsteil unterrichtende Lehrkräfte der Volksschule und des Kindergartens,
+
+c
+
+die Anstellungsbehörde für Lehrkräfte der Sekundarstufe II und der höheren Fachschulen.
 
 3 Die stufengerechte Lehrkompetenz liegt vor, wenn die Lehrkraft über eine pädagogisch-didaktische
 
@@ -177,7 +188,7 @@ wenn das Ende der Anstellung mit grosser Wahrscheinlichkeit feststeht,
 
 b
 
-wenn die Lehrkraft für Einzellektionen angestellt wird,
+wenn die Lehrkraft als Fachreferentin oder Fachreferent angestellt wird, [Fassung vom 3. 3. 2010]
 
 c
 
@@ -187,9 +198,25 @@ d
 
 wenn die Voraussetzungen nach Artikel 9 nicht erfüllt sind.
 
-2 Die Erziehungsdirektion regelt das Nähere zu Entstehung, Dauer, Gehalt und Beendigung von
+2 Befristete Anstellungsverhältnisse enden mit Ablauf der vereinbarten Dauer. Sie können [Absatz 2
 
-Anstellungen für Einzellektionen und für Stellvertretungen durch Verordnung.
+Fassung vom 3. 3. 2010]
+
+a
+
+von der Anstellungsbehörde aus triftigen Gründen unter Wahrung einer Frist von drei Monaten
+auf das Ende eines Schulsemesters oder aus wichtigen Gründen fristlos aufgelöst werden,
+
+b
+
+von der Lehrkraft unter Wahrung einer Frist von drei Monaten auf das Ende eines
+Schulsemesters oder aus wichtigen Gründen fristlos aufgelöst werden.
+
+3 Die Erziehungsdirektion regelt das Nähere zu Entstehung, Dauer, Gehalt und Beendigung von
+
+Anstellungen für Fachreferentinnen und Fachreferenten sowie für Stellvertretungen durch Verordnung.
+[Eingefügt am 3. 3. 2010]
+
 Art. 11
 Probezeit
 Für die Probezeit gilt Artikel 22 des Personalgesetzes vom 16. September 2004 (PG [BSG 153.01]).
@@ -232,7 +259,6 @@ Das Amt für Kindergarten, Volksschule und Beratung oder das Mittelschul- und Be
 auf Meldung hin oder von Amtes wegen, ob die Voraussetzungen der Artikel 14 und 15 erfüllt sind.
 Art. 14
 Reorganisation
-
 Eine Reorganisation im Sinne von Artikel 10a Absatz 1 LAG liegt vor, wenn die Organisationsstruktur
 einer oder mehrerer Schulen wesentlich geändert wird.
 Art. 15
@@ -292,7 +318,6 @@ Verbindliches Stellenangebot
 1 Ist die für die neue Stelle zuständige Anstellungsbehörde mit einer Anstellung einverstanden, so
 
 unterbereitet sie raschmöglichst nach dem Entscheid zur Anstellungsbereitschaft der von der Auflösung
-
 des Anstellungsverhältnisses betroffenen Lehrkraft ein schriftliches Angebot.
 2 Nimmt die Lehrkraft das Angebot nicht innerhalb von fünf Arbeitstagen an, so gilt es als abgelehnt.
 
@@ -340,6 +365,7 @@ den gemäss Artikel 19 Absatz 2 zuständigen Anstellungsbehörden.
 Art. 25
 Artikel 16 StvV kommt ergänzend zur Anwendung.
 3. Gehaltssystem
+
 3.1 Grundsätzliches
 Art. 26
 Gehalts- und Vorstufen
@@ -348,10 +374,9 @@ Gehalts- und Vorstufen
 Prozent des Grundgehalts.
 2 Dem Grundgehalt sind 50 Vorstufen von je 0,75 Prozent des Grundgehalts vorangestellt.
 
-Art. 27
+Art. 27 [Fassung vom 3. 3. 2010]
 Zuordnung zu Gehaltsklassen
-
-Die Zuordnung der Lehrkräftekategorien der verschiedenen Schulstufen zu Gehaltsklassen erfolgt
+Die Zuordnung der Gehaltsklassen zu den Schultypen, Schulstufen oder Unterrichtsbereichen erfolgt
 gemäss Anhang 1.
 Art. 28
 Einstufung
@@ -374,9 +399,9 @@ sicher. Ihr steht die dafür erforderliche Akteneinsicht zu.
 Art. 29
 Nicht erfüllte Ausbildungsanforderungen
 1 Der Abzug vom Grundgehalt bei nicht erfüllten Ausbildungsanforderungen erfolgt gemäss Anhang 1.
-2 Für Lehrkräfte, die keiner Kategorie des Anhangs 1 direkt zugeordnet werden können, werden bei nicht
+2 Für Lehrkräfte, die keiner Kategorie des Anhangs 1 zugeordnet werden können, werden folgende
 
-erfüllten Ausbildungsanforderungen folgende Abzüge vom Grundgehalt vorgenommen:
+Abzüge vom Grundgehalt vorgenommen: [Fassung vom 3. 3. 2010]
 a
 
 Ist entweder die pädagogisch-didaktische oder die fachliche Ausbildung nur teilweise
@@ -384,23 +409,27 @@ abgeschlossen, werden mindestens 7,5 Prozent vom Grundgehalt abgezogen.
 
 b
 
-Fehlt entweder die abgeschlossene pädagogisch-didaktische oder die fachliche Ausbildung
-vollumfänglich, werden mindestens 15 Prozent vom Grundgehalt abgezogen.
+Fehlt entweder die abgeschlossene pädagogisch-didaktische oder die abgeschlossene fachliche
+Ausbildung vollumfänglich oder sind beide Ausbildungen teilweise abgeschlossen, werden
+mindestens 15 Prozent vom Grundgehalt abgezogen. [Fassung vom 3. 3. 2010]
 
 c
 
 Fehlen sowohl die abgeschlossene pädagogisch-didaktische als auch die abgeschlossene
-fachliche Ausbildung, werden mindestens 25 Prozent vom Grundgehalt abgezogen.
+fachliche Ausbildung vollumfänglich, werden mindestens 25 Prozent vom Grundgehalt
+abgezogen. [Fassung vom 3. 3. 2010]
 
-3 Sobald die Ausbildungsanforderungen erfüllt sind, wird das Gehalt auf Beginn des folgenden Monats
+3 Für Fächer, für welche nur die pädagogisch-didaktische Ausbildung abgeschlossen ist, wird kein Abzug
 
-entsprechend angehoben. Für Lehrkräfte, die auf Semester- oder Schuljahreswechsel in den Schuldienst
-eintreten und innerhalb der darauffolgenden sechs Monate die Ausbildungsanforderungen erfüllen, werden
-keine Abzüge nach Absatz 1 vorgenommen.
-4 Die Erziehungsdirektion regelt das Nähere sowie Abweichungen von den Absätzen 2 und 3 zur
+vorgenommen, sofern der Unterricht in diesen Fächern weniger als 25 Prozent des erteilten Pensums
+ausmacht. [Fassung vom 3. 3. 2010]
+4 Sobald die Ausbildungsanforderungen erfüllt sind, wird das Gehalt auf den Beginn des folgenden
+
+Monates entsprechend angehoben. [Fassung vom 3. 3. 2010]
+5 Die Erziehungsdirektion regelt das Nähere sowie Abweichungen von den Absätzen 1 bis 4 zur
 
 Sicherstellung des Unterrichts, bei Mangel an Lehrkräften und zur Rekrutierung von Spezialistinnen und
-Spezialisten durch Verordnung.
+Spezialisten durch Verordnung. [Eingefügt am 3. 3. 2010]
 Art. 30
 Erfahrung
 1 Die Erfahrung innerhalb und ausserhalb des Berufs wird beim Eintritt oder Wiedereintritt in den
@@ -410,9 +439,10 @@ Schuldienst durch Gehaltsstufen angerechnet.
 
 a
 
-Praxisjahre als Lehrkraft werden unabhängig vom Beschäftigungsgrad für die gesamte Dauer
-angerechnet. Unterrichtspraxis von weniger als einem Jahr ist anrechenbar, wenn die einzelne
-Anstellung mindestens drei Wochen gedauert hat.
+Praxisjahre als Lehrkraft und betreuende oder leitende Tätigkeiten an Institutionen zur
+Betreuung, Erziehung und Bildung werden unabhängig vom Beschäftigungsgrad für die gesamte
+Dauer angerechnet. Erfahrung von weniger als einem Jahr ist anrechenbar, wenn die einzelne
+Anstellung mindestens drei Wochen gedauert hat. [Fassung vom 3. 3. 2010]
 
 b
 
@@ -428,7 +458,6 @@ Unterbrüche der beruflichen Tätigkeit zur Erfüllung von Elternpflichten (bis 
 
 gesamte Dauer angerechnet werden, wenn sie eine Voraussetzung zur Erfüllung der fachlichen
 Unterrichtskompetenz darstellen.
-
 4 Erfahrung innerhalb und ausserhalb des Berufs darf nicht mehrfach angerechnet werden.
 5 Nicht angerechnet wird die Zeit der Aus- und Weiterbildung, einschliesslich der dazugehörenden
 
@@ -475,6 +504,7 @@ jedoch bis zum Ende der Anstellung.
 
 worden ist, wird das volle Gehalt nach Eintritt der Arbeitsunfähigkeit für weitere 20 Arbeitstage
 ausgerichtet.
+
 6 Vorbehalten bleibt die Einstellung und Rückforderung des Gehalts, wenn eine Lehrkraft sich weigert,
 
 sich durch eine Vertrauensärztin oder einen Vertrauensarzt untersuchen zu lassen, oder wenn sie die
@@ -489,7 +519,6 @@ Absenzenmanagement
 1 Bei Abwesenheit von mehr als fünf Tagen wegen Krankheit oder Unfall ist der Schulleitung spätestens
 
 am fünften Tag ein Arztzeugnis zuzustellen, das über die voraussichtliche Dauer der Abwesenheit
-
 Auskunft gibt.
 2 Spätestens nach vier Wochen Abwesenheit ist der Schulleitung ein Arztzeugnis zuzustellen, welches
 
@@ -532,6 +561,7 @@ Für Familienzulagen [Fassung vom 17. 9. 2008] und für Betreuungszulagen sowie 
 die Bestimmungen der Personalgesetzgebung.
 4.2 Entschädigung für Fahrkosten und andere Spesen
 Art. 39
+
 Die Erziehungsdirektion regelt die Entschädigung von Fahrkosten und anderen Spesen durch
 Verordnung.
 5. Arbeitszeit und Beschäftigungsgrad
@@ -543,7 +573,6 @@ Unterrichtszeit sowie aus der für die übrigen Bereiche des Berufsauftrags aufz
 Art. 41
 Grundsatz für Gehaltsausrichtung
 Das Gehalt wird entsprechend dem Beschäftigungsgrad ausgerichtet.
-
 Art. 42
 Festlegung des Beschäftigungsgrads
 1. Allgemeines
@@ -566,16 +595,15 @@ Art. 43
 vom entlöhnten Beschäftigungsgrad abweicht.
 2 Bewilligte Abweichungen sind nach Möglichkeit im gleichen Semester im Rahmen der Erfüllung des
 
-Berufsauftrags oder durch Mehr- oder Minderlektionen zu kompensieren. Andernfalls sind sie in einer
-individuellen Pensenbuchhaltung auszuweisen.
-3 Die bewilligten Abweichungen dürfen insgesamt maximal minus 8 bis plus 20
+Berufsauftrags oder durch Mehr- oder Minderlektionen zu kompensieren. [Fassung vom 3. 3. 2010]
+3 Bewilligte Abweichungen, welche nicht im gleichen Semester kompensiert werden können, sind in einer
 
-Beschäftigungsgradprozente betragen. Die Erziehungsdirektion kann in besonderen Fällen eine grössere
-Abweichung bewilligen.
-4 Die bewilligten Abweichungen, welche nicht im gleichen Semester kompensiert werden können, sind in
+individuellen Pensenbuchhaltung auszuweisen. Negative Saldi können auch ohne Zustimmung der
+Lehrkraft ins nächste Schuljahr übertragen werden. [Fassung vom 3. 3. 2010]
+4 Am Ende des Schuljahres darf ein Saldo von maximal minus 8 bis plus 50 Beschäftigungsgradprozente
 
-einer individuellen Pensenbuchhaltung auszuweisen. Negative Saldi können auch ohne Zustimmung der
-Lehrkraft ins nächste Schuljahr übertragen werden.
+auf das nächste Schuljahr übertragen werden. Die Erziehungsdirektion kann in besonderen Fällen eine
+grössere Abweichung bewilligen. [Fassung vom 3. 3. 2010]
 5 Bei Beendigung der Anstellung wird der aktuelle Saldo der individuellen Pensenbuchhaltung mit dem
 
 letzten Gehalt verrechnet. Diese Verrechnung erfolgt auf der Basis der aktuellen Gehaltseinstufung.
@@ -592,6 +620,7 @@ Beschäftigungsgrad versuchsweise durch alternative Modelle festgelegt wird.
 
 Art. 45
 Abgeltung für Klassenlehrkräfte
+
 1 Die Tätigkeit als Klassenlehrkraft der Volksschule und des Kindergartens wird mit einer Lektion pro
 
 Woche abgegolten.
@@ -609,7 +638,6 @@ Lektionen pro Woche abgegolten.
 2 Die Schulinspektorinnen und Schulinspektoren entscheiden über die ausserordentliche Belastung und
 
 die Höhe der Abgeltung.
-
 3 Die Erziehungsdirektion regelt das Nähere durch Verordnung.
 
 Art. 46
@@ -628,16 +656,14 @@ Art. 48
 1 Lehrkräfte erhalten nach zurückgelegtem 50., 54. und 58. Altersjahr auf Beginn des nächsten Semesters
 
 eine Altersentlastung. Diese beträgt je vier Prozent des individuellen Beschäftigungsgrads.
-2 Die Anstellungsbehörde kann Schulleitungen und die Schulleitung kann Lehrkräften mit einem
+2 Die Anstellungsbehörde kann Schulleitungen und die Schulleitung kann Lehrkräften auf Gesuch hin die
 
-Beschäftigungsgrad von mindestens 20 Prozent auf Gesuch hin die Äufnung der Altersentlastung
-bewilligen, wenn die betrieblichen Verhältnisse dies erlauben.
+Äufnung der Altersentlastung bewilligen, wenn die betrieblichen Verhältnisse dies erlauben. [Fassung vom
+3. 3. 2010]
 3 Die bewilligten Abweichungen gemäss Artikel 43 Absatz 1 und das durch die Altersentlastung geäufnete
 
-Guthaben dürfen zusammen 20 Beschäftigungsgradprozente nicht überschreiten.
-4 Die Altersentlastung darf längstens während vier Jahren geäufnet werden, ohne dass der Bezug in Form
-
-eines Urlaubs oder einer Pensenreduktion erfolgt.
+Guthaben dürfen zusammen 50 Beschäftigungsgradprozente [Fassung vom 3. 3. 2010] nicht überschreiten.
+4 ... [Aufgehoben am 3. 3. 2010]
 5 Die Erziehungsdirektion regelt das Nähere durch Verordnung.
 
 5.4 Urlaub
@@ -745,7 +771,6 @@ Beraten
 
 stehen den für deren Erziehung und Förderung verantwortlichen Personen für Auskünfte und Beratung zur
 Verfügung.
-
 2 Das Beraten umfasst insbesondere die Steuerung und Unterstützung von Lernprozessen, die Prävention
 
 von Lernproblemen, das Aktivieren von zusätzlichen Ressourcen und die Unterstützung bei Schul- und
@@ -788,6 +813,7 @@ Mitarbeit und die Zusammenarbeit rund 12 Prozent der Jahresarbeitszeit einzusetz
 2 Für die Weiterbildung sind rund drei Prozent der Jahresarbeitszeit einzusetzen. Die Schulleitung kann
 
 die Lehrkräfte zur Weiterbildung in diesem Rahmen verpflichten.
+
 3 Die Schulleitungen der Schulen der Sekundarstufe II und der höheren Fachschulen können im Interesse
 
 der gesamten Schule oder der einzelnen Lehrkraft Differenzierungen in der Gewichtung der verschiedenen
@@ -796,14 +822,13 @@ Art. 61
 Anwesenheitspflicht
 1 Die Schulleitungen der Volksschulen und Kindergärten sowie der Sekundarstufe II können die Lehrkräfte
 
-während der unterrichtsfreien Zeit bis zu maximal zehn Arbeitstagen pro Schuljahr für die
+während der unterrichtsfreien Zeit bis zu maximal fünf Arbeitstagen pro Schuljahr für die
 Unterrichtsplanung und zur Mitarbeit bei der Unterrichts-, Schul- und Qualitätsentwicklung, zur
-Zusammenarbeit sowie zur Weiterbildung einsetzen.
+Zusammenarbeit sowie zur Weiterbildung einsetzen. [Fassung vom 3. 3. 2010]
 2 Sie informieren mindestens neun Monate vor dem Ereignis über den Zeitpunkt der Anwesenheitspflicht.
 3 Sie können aus wichtigen Gründen eine Lehrkraft von der Anwesenheitspflicht freistellen. Die
 
 Freistellung muss kompensiert werden.
-
 Art. 62
 Lehrkräfte mit kleinen Pensen
 Für Lehrkräfte mit kleinen Pensen können die Anstellungsbehörde die Aufgaben gemäss Berufsauftrag
@@ -853,10 +878,12 @@ festgehalten, von den am Gespräch beteiligten Personen im Sinne der Kenntnisnah
 im Personaldossier abgelegt.
 Art. 66
 Vorgehen bei Differenzen
-1 Lehrkräfte und Schulleitungen, welche die Ergebnisse des Gesprächs für unzutreffend oder unkorrekt
+1 Lehrkräfte und Schulleitungen, welche die Ergebnisse des Gesprächs als [Fassung vom 3. 3. 2010]
 
-betrachten, können innert zehn Tagen nach dem Gespräch eine Überprüfung verlangen. Diese
-Überprüfung erfolgt im Rahmen einer Aussprache, deren Ergebnis schriftlich festzuhalten ist.
+unzutreffend oder unkorrekt betrachten, können innert zehn Tagen nach dem Gespräch eine Überprüfung
+verlangen. Diese Überprüfung erfolgt im Rahmen einer Aussprache, deren Ergebnis schriftlich festzuhalten
+
+ist.
 2 Die Überprüfung gemäss Absatz 1 erfolgt
 
 a
@@ -876,7 +903,6 @@ zuhanden des Personaldossiers eine schriftliche Erklärung abgeben.
 7.2.1 Allgemeines
 Art. 67
 Durchführung
-
 1 Die Weiterbildung erfolgt durch Teilnahme an Veranstaltungen, Projekten und im Selbststudium.
 2 Sie kann auch schulintern von den Schulleitungen und von den Kollegien geplant und durchgeführt
 
@@ -921,26 +947,27 @@ Art. 72
 
 Interesses die Kosten für die Veranstaltungen sowie allfällige Stellvertretungskosten ganz oder teilweise
 übernehmen.
-2 Die Erziehungsdirektion kann für übrige Weiterbildungsveranstaltungen je nach Massgabe des
+2 Die Erziehungsdirektion kann für übrige Weiterbildungsveranstaltungen die Kostenübernahme direkt mit
 
-dienstlichen Interesses die Kostenübernahme direkt mit der Institution vereinbaren, welche die
-entsprechenden Weiterbildungsveranstaltungen anbietet.
+einer Institution vereinbaren, welche die entsprechenden Weiterbildungsveranstaltungen anbietet.
+[Fassung vom 3. 3. 2010]
 3 Besteht keine Vereinbarung gemäss Absatz 2, können Lehrkräfte an Schulen gemäss Artikel 2 Absatz 1
 
-Buchstaben a bis c LAG ein Gesuch um ganze oder teilweise Übernahme der Kosten einreichen:
+Buchstabe a bis c LAG ein Gesuch um ganze oder teilweise Übernahme der Kosten einreichen, wobei
+dem Gesuch die Stellungnahme der Schulleitung beizulegen ist: [Fassung vom 3. 3. 2010]
 a
 
-im deutschsprachigen Kantonsteil unterrichtende Lehrkräfte beim Amt für Hochschulen und
+im deutschsprachigen Kantonsteil unterrichtende Lehrkräfte nach dem Besuch der Veranstaltung
+beim Amt für Kindergarten, Volksschule und Beratung und
 
 b
 
-im französischsprachigen Kantonsteil unterrichtende Lehrkräfte bei der gemeinsamen
-Pädagogischen Hochschule der Kantone Bern, Jura und Neuenburg.
+im französischsprachigen Kantonsteil unterrichtende Lehrkräfte vor dem Besuch der
+Veranstaltung bei der Pädagogischen Hochschule der Kantone Bern, Jura und Neuenburg.
 
-4 Die in Absatz 3 genannten Stellen entscheiden je nach Massgabe des dienstlichen Interesses über die
+4 Die Schulleitung kann für Weiterbildungsveranstaltungen des Lehrerkollegiums ein Gesuch um
 
-ganze oder teilweise Übernahme der Kosten. Dem Gesuch ist die Stellungnahme der Schulleitung
-beizulegen.
+Übernahme der Kosten bei den in Absatz 3 genannten Stellen einreichen. [Fassung vom 3. 3. 2010]
 5 Bei Lehrkräften an Schulen gemäss Artikel 2 Absatz 1 Buchstaben d bis h LAG, die
 
 Weiterbildungsveranstaltungen besuchen, für die keine Vereinbarung gemäss Absatz 2 besteht,
@@ -977,17 +1004,21 @@ Art. 75
 Bewilligung oder Ablehnung der Gesuche
 1 Die Kommission für Bildungsurlaube für den deutschsprachigen Kantonsteil beantragt dem Amt für
 
-Hochschulen die Bewilligung oder Ablehnung der Gesuche um Bildungsurlaube von im deutschsprachigen
-Kantonsteil unterrichtenden Lehrkräften der Volksschule und der Kindergärten.
+Kindergarten, Volksschule und Beratung die Bewilligung oder Ablehnung der Gesuche um
+Bildungsurlaube von im deutschsprachigen Kantonsteil unterrichtenden Lehrkräften der Volksschule und
+der Kindergärten. [Fassung vom 3. 3. 2010]
 2 Die zuständige Abteilung des Mittelschul- und Berufsbildungsamtes verfügt die Bewilligung oder
 
 Ablehnung der Gesuche um Bildungsurlaube von Lehrkräften der Sekundarstufe II und der höheren
 Fachschulen, die im deutschsprachigen Kantonsteil unterrichten.
-3 Die Kommission für Bildungsurlaube für den französischsprachigen Kantonsteil beantragt dem Amt für
+3 Die Kommission für Bildungsurlaube für den französischsprachigen Kantonsteil beantragt der
 
-Hochschulen oder der zuständigen Abteilung des Mittelschul- und Berufsbildungsamtes die Bewilligung
-oder Ablehnung der Gesuche um Bildungsurlaube von im französischsprachigen Kantonsteil
-unterrichtenden Lehrkräften.
+französischsprachigen Abteilung des Amtes für Kindergarten, Volksschule und Beratung [Fassung vom 3.
+
+3. 2010] oder der zuständigen Abteilung des Mittelschul- und Berufsbildungsamtes die Bewilligung oder
+
+Ablehnung der Gesuche um Bildungsurlaube von im französischsprachigen Kantonsteil unterrichtenden
+Lehrkräften.
 Art. 76
 Berichterstattung
 Die Beurlaubten legen nach Beendigung des Urlaubs der zuständigen Kommission der
@@ -1000,7 +1031,6 @@ Ein allfällig während des Bildungsurlaubs zusätzlich erzieltes Erwerbseinkomm
 wird mit dem Gehalt verrechnet. Bei der Verrechnung können während der Beurlaubung entstandene
 unvermeidbare Mehrauslagen berücksichtigt werden.
 Art. 78
-
 Stellvertretung
 1 Eine qualifizierte Stellvertretung muss sichergestellt sein.
 2 Die Stellvertretungskosten für Lehrkräfte, denen ein Bildungsurlaub gewährt worden ist, unterliegen der
@@ -1088,7 +1118,6 @@ französischsprachigen Kommission können für zwei volle Amtsdauern gewählt we
 Art. 82
 3. Sitzungen und Beschlüsse
 1 Die Kommissionen sind beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
-
 2 Bei Abstimmungen entscheidet das Mehr der abgegebenen Stimmen, wobei die Präsidentin oder der
 
 Präsident mitstimmt. Bei Stimmengleichheit gibt sie oder er den Stichentscheid.
@@ -1127,6 +1156,7 @@ melden sowie über Tatsachen zu informieren, welche eine Bewilligungspflicht beg
 gesetzlichen Schweigepflicht unterliegende oder besonders schützenswerte Daten sind nicht
 offenzulegen.
 Art. 86
+
 Bewilligungspflicht
 1 Meldepflichtige Nebenbeschäftigungen müssen durch die Anstellungsbehörde bewilligt werden.
 
@@ -1151,7 +1181,6 @@ Tätigkeit in Vereinen verschiedenster Zweckbestimmungen, einschliesslich Vorsta
 sofern die Funktion ehrenamtlich oder gegen ein bescheidenes Entgelt ausgeübt wird.
 
 9. Schulleitung und Schuladministration
-
 9.1 Aufgaben und Kompetenzen
 Art. 88
 Ergänzendes Recht
@@ -1206,6 +1235,7 @@ Schulleitungspool
 
 Beschäftigungsgradprozenten. Für die Leitung des Spezialunterrichts der Volksschule und des
 Kindergartens besteht ein separater Pool.
+
 2 Die Berechnungsgrundlagen für den Schulleitungspool und für den Pool für die Leitung des
 
 Spezialunterrichts sowie die Grundsätze zur Nutzung und Verteilung der den Pools zugewiesenen
@@ -1309,7 +1339,6 @@ Gesetzgebung im Einzelfall fest.
 Art. 97
 Über vermögensrechtliche Ansprüche verfügt das Amt für zentrale Dienste der Erziehungsdirektion.
 11. Übergangs- und Schlussbestimmungen
-
 Art. 98
 Anstellungskompetenz in an Maturitätsschulen angeschlossenen Handelsmittelschulen
 Für Handelsmittelschulen, die einer Maturitätsschule angeschlossen sind, gelten bis zum Inkrafttreten des
@@ -1353,6 +1382,7 @@ ihr Abzug vom Grundgehalt gemäss Anhang 1 mit Inkrafttreten dieser Verordnung �
 
 Art. 102
 Vorstufenabzug bei Schulleitungsfunktionen
+
 Der Abzug von zehn Prozent vom Grundgehalt bei Stelleninhaberinnen und Stelleninhabern von
 Schulleitungsfunktionen gemäss Anhang 2 Buchstabe a, die keine anerkannte Ausbildung für
 Schulleitungen abgeschlossen haben, erfolgt ab dem 1. August 2010.
@@ -1368,7 +1398,6 @@ Erziehungsdirektion (Organisationsverordnung ERZ, OrV ERZ [BSG 152.221.181]):
 2. Kindergartenverordnung vom 30. Januar 1985 (KGV [BSG 432.111]):
 3. Volksschulverordnung vom 4. August 1993 (VSV [Aufgehoben durch Volksschulverordnung vom 28.
 5. 2008, BSG 432.211.1]):
-
 4. Maturitätsschulverordnung vom 27. November 1996 (MaSV [Aufgehoben durch
 Mittelschulverordnung vom 7. 11. 2007, BSG 433.121]):
 5. Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die
@@ -1386,27 +1415,526 @@ Bern, 28. März 2007
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
-Anhang 1 [Fassung vom 8. 4. 2009]
+Anhang 1 [Fassung vom 3. 3. 2010]
 Zu Artikel 27
+Gehaltsklassen und Bestimmung des Vorstufenabzugs in Prozent
 
 Anhang 2
 Zu Artikel 95 Absatz 1
 Einstufung der Schulleitungsfunktion in Gehaltsklassen
+a) Schulleitung (Gesamtverantwortung) [Fassung vom 3. 3. 2010]
+Schultyp
 
-Anhang 3A
+Gehaltsklasse
+
+Grosse Schule der Sekundarstufe II und höhere
+Fachschulen
+
+21
+
+Mittlere Schule der Sekundarstufe II und höhere
+Fachschulen
+
+20
+
+Kleine Schule der Sekundarstufe II und höhere
+Fachschulen
+
+19
+
+Schule der Sekundarstufe I [In Schulen mit einer
+
+15
+
+Kombination Primarstufe/Sekundarstufe I und
+Kindergarten/Primarstufe/ Sekundarstufe I erfolgt die
+Einreihung der Schulleitungsmitglieder in die
+Gehaltsklasse 15. Dies gilt, sofern diese Mitglieder
+auch Schulleitungsaufgaben für die Sekundarstufe I
+wahrnehmen.], [Für Stelleninhaberinnen und
+Stelleninhaber wird der Abschluss einer durch das
+Amt für Kindergarten, Volksschule und Beratung der
+Erziehungsdirektion anerkannten Ausbildung für
+Schulleitungen vorausgesetzt. Bei fehlender
+Ausbildung erfolgt ein Abzug von 10 Prozent.]
+
+Schule der Primarstufe [In Schulen mit einer
+
+12
+
+Kombination Primarstufe/Sekundarstufe I und
+Kindergarten/Primarstufe/ Sekundarstufe I erfolgt die
+Einreihung der Schulleitungsmitglieder in die
+Gehaltsklasse 15. Dies gilt, sofern diese Mitglieder
+auch Schulleitungsaufgaben für die Sekundarstufe I
+wahrnehmen.], [Für Stelleninhaberinnen und
+Stelleninhaber wird der Abschluss einer durch das
+Amt für Kindergarten, Volksschule und Beratung der
+Erziehungsdirektion anerkannten Ausbildung für
+Schulleitungen vorausgesetzt. Bei fehlender
+Ausbildung erfolgt ein Abzug von 10 Prozent.]
+
+Spezialunterricht [Für Stelleninhaberinnen und
+
+12
+
+Stelleninhaber wird der Abschluss einer durch das
+Amt für Kindergarten, Volksschule und Beratung der
+Erziehungsdirektion anerkannten Ausbildung für
+Schulleitungen vorausgesetzt. Bei fehlender
+Ausbildung erfolgt ein Abzug von 10 Prozent.]
+
+Kindergarten [In Schulen mit einer Kombination
+
+12
+
+Primarstufe/Sekundarstufe I und
+Kindergarten/Primarstufe/ Sekundarstufe I erfolgt die
+Einreihung der Schulleitungsmitglieder in die
+Gehaltsklasse 15. Dies gilt, sofern diese Mitglieder
+auch Schulleitungsaufgaben für die Sekundarstufe I
+wahrnehmen.], [Für Stelleninhaberinnen und
+Stelleninhaber wird der Abschluss einer durch das
+Amt für Kindergarten, Volksschule und Beratung der
+Erziehungsdirektion anerkannten Ausbildung für
+Schulleitungen vorausgesetzt. Bei fehlender
+Ausbildung erfolgt ein Abzug von 10 Prozent.]
+
+b) Weitere Schulleitungsfunktionen
+Schultyp
+
+Gehaltsklasse
+
+Schulleitungsstellvertretung, grosse Schule der
+Sekundarstufe II und höhere Fachschulen
+
+20
+
+Schulleitungsstellvertretung, mittlere Schule der
+Sekundarstufe II und höhere Fachschulen
+
+19
+
+Schulleitungsstellvertretung, kleinere Schule der
+Sekundarstufe II und höhere Fachschulen
+
+18
+
+Weitere Schulleitungsfunktionen an einer grossen 19
+Schule der Sekundarstufe II und höhere
+Fachschulen
+Weitere Schulleitungsfunktionen an einer mittleren 18
+Schule der Sekundarstufe II und höhere
+Fachschulen
+Weitere Schulleitungsfunktionen an einer kleinen
+Schule der Sekundarstufe II und höhere
+Fachschulen
+
+17
+
+Anmerkungen:
+1. ... [Aufgehoben am 3. 3. 2010]
+2. Die Gehaltsklassen der unter a) aufgeführten Funktionen können höchstens für eine Vollzeitstelle
+beansprucht werden.
+3. Die Gehaltsklasse einer Schulleitungsstellvertretung kann höchstens für eine Vollzeitstelle beansprucht
+werden.
+Anhang 3A [Fassung vom 3. 3. 2010]
 Zu Artikel 42 Absatz 2
 Unterrichtsdauer im Rahmen der Jahresarbeitszeit und einer Lektionendauer von 45 Minuten
 (Kindergärten , Volksschul- und Sekundarstufe II)
+Schultyp
 
+Anzahl
+Anzahl Lektionen
+Beschäftigungsgrad Bemerkung
+Schulwochen pro Woche
+in Prozent pro
+pro Jahr
+für einen
+Wochenlektion
+Beschäftigungsgrad
+von 100 %
+
+Kindergarten,
+Volksschule
+
+39
+
+28
+
+3.5714
+
+38
+
+29
+
+3.4483
+
+Berufsvorbereitendes
+39
+Schuljahr, Vorlehren
+(theoretischer Unterricht)
+
+26
+
+3.8462
+
+38
+
+27
+
+3.7037
+
+37
+
+27,5
+
+3.6363
+
+36
+
+28
+
+3.5714
+
+35
+
+29
+
+3.4483
+
+34
+
+30
+
+3.3333
+
+33
+
+31
+
+3.2258
+
+32
+
+32
+
+3.1250
+
+31
+
+33
+
+3.0303
+
+30
+
+34
+
+2.9412
+
+39
+
+35
+
+2.8571
+
+38
+
+36
+
+2.7778
+
+37
+
+37
+
+2.7027
+
+36
+
+38
+
+2.6316
+
+35
+
+39
+
+2.5641
+
+34
+
+40,5
+
+2.4691
+
+33
+
+41,5
+
+2.4096
+
+Berufsvorbereitendes
+Schuljahr (praktischer
+Unterricht)
+
+Lektionendauer
+= 60 Minuten
+
+32
+
+43
+
+2.3256
+
+31
+
+44
+
+2.2727
+
+30
+
+45,5
+
+2.1978
+
+Handelsmittelschule,
+39
+Lehrwerkstätte
+(theoretischer Unterricht),
+Berufsschule inkl.
+berufliche Weiterbildung
+
+25
+
+4.0000
+
+38
+
+26
+
+3.8462
+
+37
+
+26,5
+
+3.7736
+
+36
+
+27
+
+3.7037
+
+35
+
+28
+
+3.5714
+
+34
+
+29
+
+3.4483
+
+33
+
+30
+
+3.3333
+
+32
+
+30,5
+
+3.2787
+
+31
+
+31,5
+
+3.1746
+
+30
+
+33
+
+3.0303
+
+Berufsmaturitätsschule,
+39
+Fachmittelschule,
+Berufsmaturitätsunterricht
+an Handelsmittelschulen
+
+24
+
+4.1667
+
+38
+
+24,5
+
+4.0816
+
+37
+
+25,5
+
+3.9216
+
+36
+
+26
+
+3.8462
+
+35
+
+26,5
+
+3.7736
+
+34
+
+27,5
+
+3.6364
+
+33
+
+28,5
+
+3.5088
+
+32
+
+29,5
+
+3.3333
+
+31
+
+30,5
+
+3.2787
+
+30
+
+31,5
+
+3.1746
+
+39
+
+23
+
+4.3478
+
+38
+
+23,5
+
+4.2553
+
+Gymnasium
+
+Anmerkungen:
+– Berufspraktischer Unterricht: vgl. Artikel 46
 Anhang 3B
 Zu Artikel 42 Absatz 2
 Unterrichtsdauer im Rahmen der Jahresarbeitszeit und einer Lektionendauer von 45 Minuten
 (Höhere Berufsbildung und Weiterbildung)
+Schultyp
 
+Anzahl Schulwochen
+pro Jahr
+
+Anzahl Lektionen pro Jahr Bemerkungen
+für einen
+Beschäftigungsgrad von
+100%
+
+Höhere Berufsbildung,
+Weiterbildung
+
+46
+
+805
+
+45
+
+810
+
+44
+
+814
+
+43
+
+817
+
+42
+
+819
+
+41
+
+820
+
+40
+
+820
+
+39
+
+819
+
+38
+
+817
+
+37
+
+814
+
+36
+
+828
+
+35
+
+822,5
+
+34
+
+816
+
+33
+
+825
+
+32
+
+832
+
+31
+
+821,5
+
+30
+
+825
+
+Anmerkung:
+– Für Einzelunterricht erhöht sich das Pflichtpensumum drei Lektionen
 Anhang 4
 Zu den Artikeln 90 bis 93
 1. Ressourcen für Schulleitungen
-
 1.1 Die Gemeinde definiert, welche Klassen und Unterrichtseinheiten mithilfe eines
 Schulleitungspools geleitet werden.
 1.2 Mithilfe der Ressourcen des Schulleitungspools sind die individuellen Aufgaben und
@@ -1419,21 +1947,23 @@ Schulleitungspool in Beschäftigungsgradprozenten
 (Ausnahme: Ist der Schulleitungspool nach der Berechnung kleiner als fünf
 Beschäftigungsgradprozente, werden ihm fünf Beschäftigungsgradprozente zugesprochen.)
 a
+
+=
+Anzahl Auszubildende pro Schule
+
 b
 
 =
-=
+Anzahl Lektionen gemäss Pensenmeldung pro Schule (exkl. Lektionen für
+Spezialunterricht und Klassenlehrerlektion)
 
-Anzahl Auszubildende pro Schule
-Anzahl Lektionen gemäss
-Pensenmeldung pro Schule (exkl.
-Lektionen für Spezialunterricht und
-Klassenlehrerlektion)
 c
+
 =
-Anzahl Lehrkräfte gemäss
-Pensenmeldung pro Schule (exkl.
-Lehrkräfte für Spezialunterricht)
+Anzahl Lehrkräfte gemäss Pensenmeldung pro Schule (exkl. Lehrkräfte für
+Spezialunterricht und exkl. eine Person mit Schulleitungsfunktion [Fassung vom 3. 3.
+2010])
+
 Massgebend für die Berechnung der Grösse des Schulleitungspools sind die am 1. Juni per 1.
 August gemeldeten Werte der Pensenmeldung.
 Die Formel bezieht sich auf 39 Schulwochen pro Jahr. Das Amt für Kindergarten, Volksschule
@@ -1441,6 +1971,7 @@ und Beratung gibt den Umrechnungsfaktor zur Berechnung der Grösse des Schulleit
 bei einer anderen Anzahl Schulwochen pro Jahr vor.
 1.4 Das Amt für Kindergarten, Volksschule und Beratung kann den Schulleitungspool bei
 zweisprachigen Schulen durch eine Erhöhung des Faktors a um 0,03 vergrössern.
+
 1.5 Die Schulkommission entscheidet auf Antrag der Schulleitung über die Aufteilung der zur
 Verfügung stehenden Ressourcen auf die einzelnen Schulleitungsmitglieder. Die
 Schulkommission kann dem Schulleitungspool zugewiesene Beschäftigungsgradprozente auf
@@ -1454,18 +1985,38 @@ Verantwortungsbereiche der Leitungen für den Spezialunterricht zu erfüllen.
 2.2 Diese werden von der zuständigen Schulkommission in einer Stellenbeschreibung oder einem
 Pflichtenheft beschrieben.
 2.3 ... [Aufgehoben am 19. 9. 2007]
-2.4 Dem Leitungspool Spezialunterricht werden 0,1 Beschäftigungsgradprozente pro Lektion
-Spezialunterricht zugewiesen. Anstellungen werden ab einem Beschäftigungsgrad von
-mindestens 0,5 Prozent vorgenommen.
+2.4 Der Leitungspool Spezialunterricht wird in Beschäftigungsgradprozenten festgelegt. Die
+Berechnung der Grösse des Leitungspools erfolgt anhand folgender Formel: [Ziffer 2. 4 Fassung
+vom 3. 3. 2010]
+
+Leitungspool Spezialunterricht in Beschäftigungsgradprozenten = d × 0,106 + e × 0,194
+d
+
+=
+Anzahl Lektionen für Spezialunterricht gemäss Pensenmeldung
+
+e
+
+=
+Anzahl Lehrkräfte für Spezialunterricht gemäss Pensenmeldung
+
+(exkl. eine Person mit Schulleitungsfunktion)
 2.5 Den näheren Ablauf bezüglich Freigabe und Beanspruchung der Beschäftigungsgradprozente
 des Leitungspools Spezialunterricht legt das Amt für Kindergarten, Volksschule und Beratung
 fest.
 3. Ressourcen für Spezialaufgaben
-3.1 Die Gemeinde definiert, welche Klassen und Unterrichtseinheiten mithilfe eines Schulpools
-administriert werden.
+3.1
 
-3.2 Mithilfe der Ressourcen des Schulpools kann die Schulleitung insbesondere in folgenden
+Die Gemeinde definiert, welche Klassen und Unterrichtseinheiten mithilfe eines
+Schulpools administriert werden.
+
+3.2
+
+Mithilfe der Ressourcen des Schulpools kann die Schulleitung insbesondere in folgenden
 Bereichen unterstützt werden:
+
+3.3
+
 –
 
 Unterrichtsorganisation und -abläufe (z. B. Stundenplanung, Betreuung von
@@ -1473,31 +2024,40 @@ Fachräumen),
 
 –
 
-Schul- und Qualitätsentwicklung (z. B. Organisation spezieller Anlässe und Projekte,
-Planung und Leitung der Umsetzung von kantonalen Entwicklungsschwerpunkten),
+Schul- und Qualitätsentwicklung (z. B. Organisation spezieller Anlässe und
+Projekte, Planung und Leitung der Umsetzung von kantonalen
+Entwicklungsschwerpunkten),
 
 –
 
-Informations- und Weiterbildungsmöglichkeiten für Schülerinnen, Schüler und Lehrkräfte
-(z. B. Mediothek bzw. Bibliothek).
+Informations- und Weiterbildungsmöglichkeiten für Schülerinnen, Schüler und
+Lehrkräfte (z. B. Mediothek bzw. Bibliothek).
 
-3.3 Der Schulpool wird in Beschäftigungsgradprozenten festgelegt. Er macht 35 Prozent des
+Der Schulpool wird in Beschäftigungsgradprozenten festgelegt. Er macht 35 Prozent des
 Schulleitungspools gemäss Ziffer 1.3 aus.
-3.4 Das Amt für Kindergarten, Volksschule und Beratung kann den Schulpool bei Schulen
-vergrössern, wenn diese Unterricht in der anderen Landessprache als Unterrichtssprache in
-einzelnen Fächern durchführen: [Fassung vom 28. 5. 2008]
+
+3.4Fassung Das Amt für Kindergarten, Volksschule und Beratung kann den Schulpool bei Schulen
+vom 28. 5. vergrössern, wenn diese Unterricht in der anderen Landessprache als
+2008
+Unterrichtssprache in einzelnen Fächern durchführen:
 –
 
 bis neun beteiligte Klassen um 3,5 Prozent pro Schule,
 
 –
 
-- ab zehn beteiligte Klassen um 7 Prozent pro Schule.
+ab zehn beteiligte Klassen um 7 Prozent pro Schule.
 
-3.5 Die Umwandlung der Beschäftigungsgradprozente des Schulpools in
+3.5
+
+Die Umwandlung der Beschäftigungsgradprozente des Schulpools in
 Beschäftigungsgradprozente des Schulleitungspools ist ausgeschlossen.
-3.6 Die Schulleitung entscheidet über die Aufteilung der Beschäftigungsgradprozente auf die
+
+3.6
+
+Die Schulleitung entscheidet über die Aufteilung der Beschäftigungsgradprozente auf die
 einzelnen Lehrkräfte und legt die Aufgaben in Stellenbeschreibungen fest.
+
 4. Ressourcen für die Betreuung der Informatik
 Für die Betreuung der Informatik werden folgende Beschäftigungsgradprozente festgelegt: 0,33
 Beschäftigungsgradprozente pro Informatikgerät, das durch die Schülerinnen und Schüler der Klassen der
@@ -1524,3 +2084,21 @@ Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
 8.4.2009 V
 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 09–46 (II.), in Kraft am 1. 7. 2009
 bzw. 1. 8. 2009 (Anhang 1)
+3.3.2010 V
+BAG 10–27, in Kraft am 1. 8. 2010
+Übergangsbestimmungen
+1. Lehrkräfte, die mit Inkrafttreten dieser Änderung nach Anhang 1 oder 2 in eine tiefere
+Gehaltsklasse eingestuft werden, werden in der bisherigen Gehaltsklasse belassen.
+2. Die Einreihung von Lehrkräften in Gehalts- und Vorstufen wird nicht korrigiert, wenn der Abzug
+vom Grundgehalt gemäss Anhang 1 mit Inkrafttreten dieser Änderung erhöht wird.
+3. Die Einreihung von Lehrkräften in Gehalts- oder Vorstufen wird auf Gesuch hin auf den folgenden
+Monat angepasst, wenn
+a
+
+ihnen mit Inkrafttreten dieser Änderung der Abzug vom Grundgehalt gemäss Anhang 1
+reduziert wird,
+
+b
+
+ihnen mit Inkrafttreten dieser Änderung die Berufserfahrung in Institutionen zur
+Betreuung, Erziehung und Bildung im Sinne von Artikel 30 angerechnet werden kann.
