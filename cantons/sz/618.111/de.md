@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "618.111"
 title: "Weisungen zur Führung von privaten Volksschulen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/85800/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/85803/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17446"
 format: "pdf-layout"
 ---
@@ -117,7 +117,7 @@ Privatschulen melden Ein- und Austritte innert Monatsfrist der Schulbehörde der
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-II. Übergangsbestimmung zur Änderung vom 16. September 2010<sup>15</sup>
+II. Übergangsbestimmung zur Änderung vom 16. September 2010[^15]
 
 <sup>1</sup> Gesuche für die Führung von Privatschulen und zur Erteilung von Privatunterricht ab dem Schuljahr 2010/2011 werden nach den geänderten Weisungen beurteilt.
 
@@ -136,4 +136,5 @@ II. Übergangsbestimmung zur Änderung vom 16. September 2010<sup>15</sup>
 [^11]: Neu eingefügt am 16. September 2010.
 [^12]: Abs. 1 und 2 in der Fassung vom 2. Juli 2008. Abs. 3 und 4 neu eingefügt am 16. September 2010; bisheriger Abs. 3 wird zu Abs. 5.
 [^13]: Abs. 1 in der Fassung vom 16. September 2010 und Abs. 3 in der Fassung vom 2. Juli 2008.
-[^14]: 1. August 2006 (Abl 2006 1117); Inkrafttreten der Änderungen: vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512) und vom 16. September 2010 am 1. August 2008 (Abl 2010 2213).
+[^14]: 1. August 2006 (Abl 2006 1117); Inkrafttreten der Änderungen: vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512) und vom 16. September 2010 am 1. August 2010 (Abl 2010 2213).
+[^15]: Neu eingefügt am 16. September 2010.
