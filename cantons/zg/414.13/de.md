@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.13"
 title: "Promotionsordnung für die Kantonsschule Zug"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/114076/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/114082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21027"
 format: "pdf"
 ---
@@ -13,18 +13,18 @@ format: "pdf"
 
 Promotionsordnung
 für die Kantonsschule Zug
-vom 1. Februar 1999
+vom 1. Februar 19991)
 Die Schulkommission der Kantonsschule Zug,
 gestützt auf § 2 Abs. 3 des Gesetzes über die kantonalen Schulen vom
-27. September 19901),
+27. September 19902),
 beschliesst:
 §1
 Zeugnis
 1
 Schülerinnen und Schülern wird Ende des Semesters ein Zeugnis ausgestellt.
 2
-Die Zeugnisse enthalten Promotionsentscheide und Angaben über die
-Leistungen in den einzelnen Fächern für das abgelaufene Semester und bestätigen den Besuch des Unterrichts in weiteren Fächern.
+Das Zeugnis enthält Angaben über die Leistungen in den einzelnen Fächern, den Promotionsentscheid, unentschuldigte Absenzen sowie Beschlüsse und allfällige Bemerkungen der Promotionskonferenz; es kann ferner den
+Besuch des Unterrichts in weiteren Fächern bestätigen.3)
 3
 In der Rubrik Bemerkungen werden längere Absenzen begründet sowie
 Ein- und Austritte während des Semesters eingetragen. Bemerkungen allgemeiner Art wie Charaktereigenschaften, Arbeitshaltung usw. sind im Zeugnis
@@ -37,20 +37,26 @@ Für die Leistungen werden folgende ganze und dazwischenliegende halbe Noten ert
 2 = schwach
 4 = genügend
 1 = sehr schwach
+
+GS 26, 359
+BGS 414.11
+3)
+Fassung gemäss Änderung vom 10. Juli 2010 (GS 30, 511); in Kraft am 1. Aug. 2010.
+1)
+2)
+
+1
+2. A. – 1. 1. 2011 – 12
+
+414.13
 §2
 Zwischenberichte
 1
-In der Mitte des Semesters beurteilt die Klassenlehrperson in Zusammenarbeit mit den Fachlehrpersonen den Stand der Leistungen ihrer Klasse.
-1)
-
-BGS 414.11
-
-1
-2. A. – 1. 1. 2009 – 6
-
-414.13
-In einem Zwischenbericht orientiert sie die provisorisch promovierten oder
-gefährdeten Schülerinnen und Schüler, bei unmündigen auch deren Eltern.
+In der Mitte des Semesters beurteilt die Klassenlehrperson in Zusammenarbeit mit den Fachlehrpersonen den Stand der Leistungen ihrer
+Klasse.
+In einem Zwischenbericht orientiert sie die provisorisch promovierten
+oder gefährdeten Schülerinnen und Schüler, bei unmündigen auch deren
+Eltern.
 2
 Die Termine für den Zwischenbericht werden zu Beginn des Schuljahres
 von der Schulleitung festgelegt.
@@ -58,41 +64,42 @@ von der Schulleitung festgelegt.
 Promotionsfächer
 Promotionsfächer sind:
 a) Gymnasium (inkl. Übergangskurs):
-1. Klasse:
+1. Klasse
 Deutsch, Französisch, Geschichte, Geografie, Religion oder Weltreligionen, Mathematik, Biologie, Bildnerisches Gestalten, Musik, Profilfach.
 2. Klasse
 Deutsch, Französisch, Englisch, Geschichte, Geografie, Religion oder
 Weltreligionen, Mathematik, Biologie, Bildnerisches Gestalten, Musik,
 Profilfach.
-3. Klasse:
+3. Klasse
 Deutsch, Französisch, Englisch (bzw. Latein oder Italienisch)1), Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach2).
 3. Klasse Übergangskurs
 Deutsch, Französisch, Englisch (bzw. Latein oder Italienisch)1), Geschichte, Geografie, Mathematik, Chemie, Biologie, Bildnerisches Gestalten
 oder Musik, Schwerpunktfach2).
 4. Klasse
-Deutsch, Französisch, Englisch (bzw. Latein oder Italienisch)1), Geschichte, Geografie, Wirtschaft und Recht, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach2).
-5. Klasse
-Deutsch, Französisch, Englisch (bzw. Latein oder Italienisch)1), Geschichte, Geografie, Wirtschaft und Recht, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach.
+Deutsch, Französisch, Englisch (bzw. Latein oder Italienisch)1), Geschichte, Geografie, Wirtschaft und Recht, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach2), Medien3).
 
+Latein oder Italienisch sind nur möglich, wenn das Schwerpunktfach Englisch belegt wird.
+In der 3. und 4. Klasse fliessen die Leistungen im obligatorischen Fach Informatik entweder in die Mathematiknote oder in die Note im Schwerpunktfach Wirtschaft und Recht ein. Die Einzelheiten werden von der
+Schulleitung jeweils vor Beginn des Schuljahres geregelt.
+3)
+Fassung gemäss Änderung vom 15. Juli 2009 (GS 30, 613); in Kraft am 1. Aug. 1009.
 1)
 2)
 
 2
 
-Latein oder Italienisch sind nur möglich, wenn das Schwerpunktfach Englisch belegt wird.
-In der 3. und 4. Klasse fliessen die Leistungen im obligatorischen Fach Informatik entweder in die Mathematiknote oder in die Note im Schwerpunktfach Wirtschaft und Recht ein. Die Einzelheiten werden von der
-Schulleitung jeweils vor Beginn des Schuljahres geregelt.
-
 414.13
+5. Klasse
+Deutsch, Französisch, Englisch (bzw. Latein oder Italienisch)1), Geschichte, Geografie, Wirtschaft und Recht, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach.
 6. Klasse
-Deutsch, Französisch, Englisch (bzw. Latein oder Italienisch)1), Geschichte, Mathematik, Physik, Schwerpunktfach, Ergänzungsfach, Maturaarbeit
-(nur 1. Semester).
-b) …2)
+Deutsch, Französisch, Englisch (bzw. Latein oder Italienisch)1), Geschichte, Mathematik, Physik, Schwerpunktfach, Ergänzungsfach, Kunst und
+Kultur2).
+b) …3)
 §4
 Provisorische Promotion
 1
 Schülerinnen und Schüler der 1.–3. Klassen des Gymnasiums (inkl.
-Übergangskurs) werden nur provisorisch promoviert,3)
+Übergangskurs) werden nur provisorisch promoviert,4)
 a) wenn der Durchschnitt aus den Promotionsfächern unter 4,00 liegt;
 b) wenn bei einem Durchschnitt unter 4,40 die Noten in mehr als zwei Promotionsfächern unter 4,00 liegen;
 c) wenn bei einem Durchschnitt von mindestens 4,40 die Noten in mehr als
@@ -110,23 +117,25 @@ Rückversetzung
 Schülerinnen und Schüler werden zurückversetzt, sobald die Bedingungen für eine provisorische Promotion innerhalb dreier aufeinanderfolgender
 Semester zweimal erfüllt sind. Das Zeugnis des ersten Semesters des Übergangskurses wird für die Promotion nicht gerechnet. Die Aufnahme in die
 nächsttiefere Klasse erfolgt provisorisch.
-2
-Bei einer freiwilligen Repetition erfolgt die Aufnahme in die nächsttiefere Klasse definitiv und die Zählung der provisorischen Promotion beginnt
-neu. Dies gilt nur, wenn der Antrag auf freiwillige Repetition im Anschluss an
-eine gültige Promotion vor Unterrichtsaufnahme im neuen Semester gestellt
 Latein oder Italienisch sind nur möglich, wenn das Schwerpunktfach Englisch belegt wird.
+Fassung gemäss Änderung vom 15. Juli 2009 (GS 30, 613); in Kraft am 1. Aug. 1009.
+3)
 Aufgehoben durch § 16 Promotionsordnung für die Wirtschaftsmittelschule vom 14. Dez. 2006 (GS 29, 97);
 in Kraft am 1. Aug. 2007.
-3)
+4)
 Fassung gemäss § 16 Promotionsordnung für die Wirtschaftsmittelschule vom 14. Dez. 2006 (GS 29, 97);
 in Kraft am 1. Aug. 2007.
 1)
 2)
 
 3
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 414.13
+2
+Bei einer freiwilligen Repetition erfolgt die Aufnahme in die nächsttiefere Klasse definitiv und die Zählung der provisorischen Promotion beginnt
+neu. Dies gilt nur, wenn der Antrag auf freiwillige Repetition im Anschluss an
+eine gültige Promotion vor Unterrichtsaufnahme im neuen Semester gestellt
 wird. Bei Antrag auf freiwillige Repetition während des Semesters entscheidet die zuständige Rektorin bzw. der zuständige Rektor über die Art der Aufnahme in die neue Klasse.
 3
 Im Semester, in welchem die Maturitätsprüfung abgelegt wird, darf eine
@@ -160,7 +169,6 @@ dispensiert werden.
 4
 Bei Nichtbestehen der Maturitätsprüfung kann die oberste Klasse einmal
 wiederholt werden, auch wenn früher bereits einmal eine Rückversetzung erfolgt ist.1)
-
 Fassung gemäss § 16 Promotionsordnung für die Wirtschaftsmittelschule vom 14. Dez. 2006 (GS 29, 97);
 in Kraft am 1. Aug. 2007.
 2)
@@ -194,7 +202,7 @@ In der Regel werden die Promotionskonferenzen der Klassen zur Notenkonferenz der
 5
 Promotions- und Notenkonferenz werden von der Rektorin bzw. vom
 Rektor geleitet.
-§ 8 …1)
+§ 81)
 §9
 Inkrafttreten
 1
@@ -217,4 +225,4 @@ Aufgehoben durch Änderung vom 22. Dez. 2008 (GS 29, 1063); in Kraft am 1. Jan. 
 GS 25, 647
 
 5
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
