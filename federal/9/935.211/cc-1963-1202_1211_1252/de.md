@@ -4,8 +4,8 @@ sr: "935.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/1202_1211_1252"
 title: "Verordnung vom 22. November 1963 über Schweiz Tourismus"
 lang: "de"
-version: "2009-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/1202_1211_1252/20091201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-1202_1211_1252-20091201-de-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/1202_1211_1252/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-1202_1211_1252-20100801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 935.211
 
-vom 22. November 1963 (Stand am 1. Dezember 2009)
+vom 22. November 1963 (Stand am 1. August 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 4 Absatz 2 des Bundesgesetzes vom 21. Dezember 19552
@@ -113,9 +113,7 @@ Art. 613
 1 Der Jahresbeitrag beträgt mindestens 1400 Franken. Der Vorstand passt den Bei-
 
 trag periodisch der Teuerung an. Er kann mit den einzelnen Mitgliedern Vereinbarungen über zusätzliche finanzielle Leistungen abschliessen.
-2 Direkt anrechenbare Dienstleistungen werden in Absprache mit den Partnern fest-
 
-gelegt und in Rechnung gestellt.
 8
 9
 10
@@ -139,6 +137,9 @@ Schweiz Tourismus
 
 935.211
 
+2 Direkt anrechenbare Dienstleistungen werden in Absprache mit den Partnern fest-
+
+gelegt und in Rechnung gestellt.
 3 Die Mitglieder erhalten Vergünstigungen im Bereich der Angebotsberatung und der
 
 ausgeschriebenen Gemeinschaftsaktionen.
@@ -233,13 +234,6 @@ der touristischen Gebiete und Leistungsträger zu achten.
 Art. 1420
 1 Der Vorstand:
 
-18
-19
-20
-21
-
-4
-
 a.
 
 schlägt dem Bundesrat den Präsidenten zur Wahl vor;
@@ -261,6 +255,17 @@ e.
 
 genehmigt den Marketingplan und den Voranschlag.
 
+2 Der Vorstand lädt die Mitglieder von Schweiz Tourismus einmal jährlich zu einer
+
+konsultativen Konferenz ein. An der Konferenz wird die Marketingstrategie begut-
+
+18
+19
+20
+21
+
+4
+
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
@@ -271,9 +276,7 @@ Schweiz Tourismus
 
 935.211
 
-2 Der Vorstand lädt die Mitglieder von Schweiz Tourismus einmal jährlich zu einer
-
-konsultativen Konferenz ein. An der Konferenz wird die Marketingstrategie begutachtet und auf die übrigen Kommunikations- und Marketinganstrengungen abgestimmt.22
+achtet und auf die übrigen Kommunikations- und Marketinganstrengungen abgestimmt.22
 3 Der Vorstand fördert die Zusammenarbeit mit den freiwilligen Beitragszahlern
 
 («Schweizer Tourismusrat»).
@@ -289,16 +292,15 @@ Schweiz im Inland.
 
 dessprache.
 Art. 1926
-Der Geschäftsstelle steht ein Direktor oder eine Direktorin vor, der oder die nach
+1 Der Geschäftsstelle steht ein Direktor oder eine Direktorin vor, der oder die nach
+
 Statuten und Reglementen die Geschäfte von Schweiz Tourismus leitet.
+2 Das Personal der Geschäftsstelle wird nach Obligationenrecht27 angestellt.28
 
-5. Die Revisionsstelle27
-Art. 2028
+5. Die Revisionsstelle29
+Art. 2030
 1 Die Revisionsstelle prüft die Jahresrechnung und die Bilanz und berichtet schriftlich dem Vorstand zuhanden der ordentlichen Mitgliederversammlung.
-2 Die Revisionsstelle besteht aus dem vom Bundesrat ernannten Obmann, zwei Mit-
 
-gliedern und zwei Ersatzmitgliedern, die von der Mitgliederversammlung für die Zeit
-der Amtsdauer des Vorstandes gewählt werden. Wiederwahl ist zulässig.
 22
 23
 24
@@ -306,6 +308,8 @@ der Amtsdauer des Vorstandes gewählt werden. Wiederwahl ist zulässig.
 26
 27
 28
+29
+30
 
 Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Dez. 2009
 (AS 2009 5437).
@@ -314,6 +318,9 @@ Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Dez. 2009
 (AS 2009 5437).
+SR 220
+Eingefügt durch Anhang 3 Ziff. 9 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 
@@ -323,13 +330,17 @@ Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 
 Dienstleistungsgewerbe
 
+2 Die Revisionsstelle besteht aus dem vom Bundesrat ernannten Obmann, zwei Mit-
+
+gliedern und zwei Ersatzmitgliedern, die von der Mitgliederversammlung für die Zeit
+der Amtsdauer des Vorstandes gewählt werden. Wiederwahl ist zulässig.
 3 Die Rechte und Pflichten der Revisionsstelle richten sich im Übrigen nach dem
 
-Obligationenrecht29 (Art. 728–730).
+Obligationenrecht31 (Art. 728–730).
 
 6. Finanzielles und Rechnungsführung
 Art. 21
-1 Die Einnahmen von Schweiz Tourismus setzen sich zusammen aus:30
+1 Die Einnahmen von Schweiz Tourismus setzen sich zusammen aus:32
 
 a.
 
@@ -353,31 +364,25 @@ Abgeltungen für direkt anrechenbare Dienstleistungen;
 
 f.
 
-Schenkungen.31
+Schenkungen.33
 
 2 Die Ausgaben sollen sich im Rahmen der Einnahmen und des Voranschlages hal-
 
 ten.
 3 Für die Verbindlichkeiten haftet Schweiz Tourismus allein mit seinem Vermögen.
 
-Art. 2232
+Art. 2234
 Geschäftsjahr ist das Kalenderjahr. Für die Buchführung und die Bilanzierung sind
-die Artikel 957–963 sowie 662–674 des Obligationenrechts33 entsprechend anwendbar.
+die Artikel 957–963 sowie 662–674 des Obligationenrechts35 entsprechend anwendbar.
 Art. 23
 Wird Schweiz Tourismus aufgehoben oder aufgelöst, so verfügt der Bundesrat über
 das Vermögen und regelt das Liquidationsverfahren.
 
-V. Schlussbestimmung
-Art. 24
-1 Diese Verordnung tritt am 1. Dezember 1963 in Kraft. Sie ersetzt das Organisati-
-
-onsstatut vom 8. Juni 196034.
-29
-30
 31
 32
 33
 34
+35
 
 6
 
@@ -388,24 +393,30 @@ Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Dez. 2009
 (AS 2009 5437).
 SR 220
-In der AS nicht veröffentlicht.
 
 Schweiz Tourismus
 
 935.211
 
+V. Schlussbestimmung
+Art. 24
+1 Diese Verordnung tritt am 1. Dezember 1963 in Kraft. Sie ersetzt das Organisati-
+
+onsstatut vom 8. Juni 196036.
 2 Die Zusammensetzung des Vorstandes und des Ausschusses ist auf Beginn der
 
 nächsten Amtsdauer (1. Januar 1965) diesen Vorschriften anzupassen.
 
-Schlussbestimmungen der Änderung vom 26. April 199535
+Schlussbestimmungen der Änderung vom 26. April 199537
 1 Der bisherige Vorstand wird aufgelöst.
 2 Die Mitglieder des bisherigen Ausschusses werden zu Mitgliedern des neuen Vor-
 
 standes. Ihre Amtsdauer endet am 31. Dezember 1996.
 
-35
+36
+37
 
+In der AS nicht veröffentlicht.
 AS 1995 1385
 
 7

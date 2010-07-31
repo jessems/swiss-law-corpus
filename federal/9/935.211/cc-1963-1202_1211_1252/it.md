@@ -4,8 +4,8 @@ sr: "935.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/1202_1211_1252"
 title: "Ordinanza del 22 novembre 1963 concernente Svizzera turismo"
 lang: "it"
-version: "2009-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/1202_1211_1252/20091201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-1202_1211_1252-20091201-it-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/1202_1211_1252/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-1202_1211_1252-20100801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernente Svizzera turismo1
 
 935.211
 
-del 22 novembre 1963 (Stato 1° dicembre 2009)
+del 22 novembre 1963 (Stato 1° agosto 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 4 capoverso 2 della legge federale del 21 dicembre 19552
@@ -291,11 +291,15 @@ la Svizzera.
 2 Esse portano il nome di «Svizzera Turismo» nella rispettiva lingua nazionale.
 
 Art. 1926
-Capo della direzione è il direttore, che cura gli affari di Svizzera turismo secondo le
-disposizioni degli statuti e ordinamenti.
+1 Capo della direzione è il direttore, che cura gli affari di Svizzera turismo secondo le
 
-5. L’ufficio di revisione27
-Art. 2028
+disposizioni degli statuti e ordinamenti.
+2 Il personale della direzione è assunto secondo le disposizioni del Codice delle
+
+obbligazioni27.28
+
+5. L’ufficio di revisione29
+Art. 2030
 1 L’ufficio di revisione verifica i conti annui e il bilancio e fa rapporto scritto all’as-
 
 semblea generale ordinaria, per il tramite del comitato.
@@ -305,13 +309,8 @@ supplenti, nominati dall’assemblea generale, che stanno in carica come il comi
 Essi sono rieleggibili.
 3 Per il resto, i diritti e gli obblighi dell’ufficio di revisione sono disciplinati dal
 
-Codice delle obbligazioni29 (art. 728–730).
+Codice delle obbligazioni31 (art. 728–730).
 
-6. Finanze e contabilità
-Art. 21
-1 Le entrate di Svizzera turismo sono le seguenti:
-
-a.
 23
 24
 25
@@ -319,13 +318,17 @@ a.
 27
 28
 29
+30
+31
 
-i contributi della Confederazione;
 Abrogati dal n. I dell’O del 26 apr. 1995 (RU 1995 1385).
 Nuovo testo giusta il n. I dell’O del 26 apr. 1995 (RU 1995 1385).
 Nuovo testo giusta il n. I dell’O del 26 apr. 1995 (RU 1995 1385).
 Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° dic. 2009
 (RU 2009 5437).
+RS 220
+Introdotto dal n. 9 dell'all. 3 all'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
 Nuovo testo giusta il n. I dell’O del 26 apr. 1995 (RU 1995 1385).
 Nuovo testo giusta il n. I dell’O del 26 apr. 1995 (RU 1995 1385).
 RS 220
@@ -333,6 +336,17 @@ RS 220
 5
 
 935.211
+
+Industria
+
+6. Finanze e contabilità
+Art. 21
+1 Le entrate di Svizzera turismo sono le seguenti:
+
+a.
+
+i contributi della Confederazione;
+
 b.
 
 le quote annuali;
@@ -351,17 +365,15 @@ gli indennizzi di prestazioni di servizio direttamente computabili;
 
 f.
 
-le donazioni.30
-
-Industria
+le donazioni.32
 
 2 Le spese devono essere adeguate alle entrate e al bilancio di previsione.
 3 Svizzera turismo risponde delle obbligazioni unicamente con il proprio patrimonio.
 
-Art. 2231
+Art. 2233
 L’anno commerciale coincide con quello civile. Per la tenuta della contabilità e per
 la stesura del bilancio sono applicabili gli articoli 957–963 e 662–674 del Codice
-delle obbligazioni32.
+delle obbligazioni34.
 Art. 23
 Qualora Svizzera turismo dovesse essere soppressa o sciolta, il Consiglio federale
 prende i provvedimenti necessari per l’impiego del patrimonio e disciplina la procedura di liquidazione.
@@ -370,22 +382,15 @@ V. Disposizioni finali
 Art. 24
 1 La presente ordinanza entra in vigore il 1° dicembre 1963 e sostituisce gli statuti
 
-dell’8 giugno 196033.
+dell’8 giugno 196035.
 2 La composizione del comitato e del sottocomitato deve essere adeguata alle pre-
 
 senti prescrizioni per l’inizio del nuovo periodo amministrativo (1° gennaio 1965).
 
-Disposizioni finali della modificazione del 26 aprile 199534
-1 Il comitato attuale è sciolto.
-2 I membri dell’ufficio attuale diventano membri del nuovo comitato. Il loro mandato
-
-scade il 31 dicembre 1996.
-
-30
-31
 32
 33
 34
+35
 
 6
 
@@ -394,4 +399,25 @@ Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° dic. 200
 (RU 2009 5437).
 RS 220
 Non pubblicati nella RU.
+
+Svizzera turismo. O
+
+935.211
+
+Disposizioni finali della modificazione del 26 aprile 199536
+1 Il comitato attuale è sciolto.
+2 I membri dell’ufficio attuale diventano membri del nuovo comitato. Il loro mandato
+
+scade il 31 dicembre 1996.
+
+36
+
 RU 1995 1385
+
+7
+
+935.211
+
+8
+
+Industria

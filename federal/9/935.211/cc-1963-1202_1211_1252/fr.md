@@ -4,8 +4,8 @@ sr: "935.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/1202_1211_1252"
 title: "Ordonnance du 22 novembre 1963 concernant Suisse Tourisme"
 lang: "fr"
-version: "2009-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/1202_1211_1252/20091201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-1202_1211_1252-20091201-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/1202_1211_1252/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-1202_1211_1252-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernant Suisse tourisme1
 
 935.211
 
-du 22 novembre 1963 (Etat le 1er décembre 2009)
+du 22 novembre 1963 (Etat le 1er août 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 4, al. 2, de la loi fédérale du 21 décembre 1955 concernant Suisse
@@ -292,11 +292,15 @@ Suisse.
 
 établies.
 Art. 1926
-La direction est dirigée par un directeur qui gère les affaires de Suisse Tourisme dans
-le cadre des dispositions statutaires et réglementaires.
+1 La direction est dirigée par un directeur qui gère les affaires de Suisse Tourisme
 
-5. L’organe de révision27
-Art. 2028
+dans le cadre des dispositions statutaires et réglementaires.
+2 Le personnel de la direction est engagé sur la base d’un contrat soumis au code des
+
+obligations27.28
+
+5. L’organe de révision29
+Art. 2030
 1 L’organe de révision vérifie les comptes annuels et le bilan et adresse un rapport
 
 écrit sur ses constatations à l’assemblée générale ordinaire, par l’entremise du comité.
@@ -306,7 +310,7 @@ suppléants nommés par l’assemblée générale pour la durée du mandat du co
 Tous sont rééligibles.
 3 Les droits et obligations de l’organe de révision sont par ailleurs régis par le code
 
-des obligations29 (art. 728 à 730).
+des obligations31 (art. 728 à 730).
 
 23
 24
@@ -315,12 +319,17 @@ des obligations29 (art. 728 à 730).
 27
 28
 29
+30
+31
 
 Abrogés par le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er déc. 2009
 (RO 2009 5437).
+RS 220
+Introduit par le ch. 9 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3175).
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 RS 220
@@ -357,14 +366,14 @@ des indemnités pour les prestations de service directement imputables;
 
 f.
 
-des dons.30
+des dons.32
 
 2 Les dépenses se maintiendront dans les limites des recettes et du budget.
 3 L’actif de la corporation répond seul des dettes de Suisse Tourisme.
 
-Art. 2231
+Art. 2233
 L’exercice comptable coïncide avec l’année civile. Les art. 957 à 963 et 662 à 674 du
-code des obligations32 s’appliquent à la comptabilité et à l’établissement du bilan.
+code des obligations34 s’appliquent à la comptabilité et à l’établissement du bilan.
 Art. 23
 En cas de suppression ou de dissolution de Suisse Tourisme, le Conseil fédéral prend
 les mesures nécessaires pour l’emploi de l’actif ou sa liquidation et arrête la procédure à suivre.
@@ -373,15 +382,15 @@ V. Dispositions finales
 Art. 24
 1 La présente ordonnance entre en vigueur le 1er décembre 1963. Elle remplace les
 
-statuts du 8 juin 196033.
+statuts du 8 juin 196035.
 2 La composition du comité et du bureau devra être adaptée aux nouvelles prescrip-
 
 tions pour le début de la prochaine période administrative (1er janvier 1965).
 
-30
-31
 32
 33
+34
+35
 
 6
 
@@ -395,13 +404,13 @@ Suisse tourisme
 
 935.211
 
-Dispositions finales de la modification du 26 avril 199534
+Dispositions finales de la modification du 26 avril 199536
 1 Le comité actuel est dissous.
 2 Les membres du bureau actuel deviennent membres du nouveau comité. La durée
 
 de leur mandat expire le 31 décembre 1996.
 
-34
+36
 
 RO 1995 1385
 
