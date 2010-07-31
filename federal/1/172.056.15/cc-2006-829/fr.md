@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/829"
 title: "Ordonnance du 22 novembre 2006 sur l'organisation des marchés publics de la Confédération (Org-OMP)"
 short: "Org-OMP"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/829/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-829-20100101-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/829/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-829-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Confédération
 172.056.15
 
 (Org-OMP)
-du 22 novembre 2006 (Etat le 1er janvier 2010)
+du 22 novembre 2006 (Etat le 1er août 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2 et 3, et 47, al. 2, de la loi du 21 mars 1997 sur l’organisation du
@@ -36,14 +36,13 @@ Objet et champ d’application
 1 La présente ordonnance règle les tâches et les compétences relatives aux marchés
 
 publics de l’administration fédérale.
-2 Elle s’applique aux unités centralisées et décentralisées de l’administration fédéra-
+2 Elle s’applique aux unités de l’administration fédérale visées aux art. 7 et 7a, al. 1,
 
-le, mais pas aux unités qui disposent à la fois de la personnalité juridique et de leur
-propre comptabilité.
+let. a et b, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration3.4
 3 Elle ne s’applique pas à l’acquisition de marchés de construction, ces derniers étant
 
 réglés dans l’ordonnance du 14 décembre 1998 concernant la gestion de
-l’immobilier et la logistique de la Confédération3.
+l’immobilier et la logistique de la Confédération5.
 Art. 2
 
 Définitions
@@ -65,6 +64,11 @@ RS 172.010
 2
 RS 172.056.1
 3
+RS 172.010.1
+4
+Nouvelle teneur selon le ch. 3 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3175).
+5
 [RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047
 annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2007 2819 5957 annexe 4 ch. II 1.
 RO 2008 6279 art. 42]. Voir actuellement l'O du 5 déc. 2008 (RS 172.010.21).
@@ -585,14 +589,14 @@ Emploi des moyens
 
 Les engagements financiers ne peuvent être conclus que si les crédits requis sont
 accordés.
-Art. 264
+Art. 266
 
 Conservation des documents
 
 En l’absence de dispositions plus rigoureuses, les services d’achat et les services
 demandeurs conservent tous les documents liés à une procédure d’adjudication
 pendant au moins trois ans à compter de la clôture définitive de cette dernière.
-4
+6
 
 8
 
@@ -639,26 +643,29 @@ Abrogation et modification du droit en vigueur
 a.
 
 l’ordonnance du Département fédéral des finances du 1er octobre 1999 sur la
-coordination des marchés de services à l’aide d’échelles de tarifs5;
+coordination des marchés de services à l’aide d’échelles de tarifs7;
 
 b.
 
 la liste des centres d’achat de l’administration fédérale du 1er janvier 1990,
-publiée par le DFF6.
+publiée par le DFF8.
 
 2 Les règlements ci-après sont modifiés comme suit:
 
-1. Ordonnance du 11 décembre 1995 sur les marchés publics (OMP)7
-Art. 58, 59, 59a, 60 à 68
-Abrogés
+...9
+Art. 31
 
-5
-6
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2007.
+
 7
+8
+9
 
 Non publiée au RO.
 Non publiée au RO.
-RS 172.056.11
+Les modifications peuvent être consultées au RO 2006 5613.
 
 9
 
@@ -666,29 +673,7 @@ RS 172.056.11
 
 Règlements pour l'administration
 
-2. Ordonnance du 14 décembre 1998 concernant la gestion de l’immobilier et
-la logistique de la Confédération (OIMP)8
-Art. 18, 19, al. 1 à 5, et 20
-Abrogés
-Art. 31
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2007.
-
-8
-
-10
-
-[RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047
-annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2007 2819 5957 annexe 4 ch. II 1.
-RO 2008 6279 art. 42].
-
-172.056.15
-
-Organisation des marchés publics de la Confédération
-
-Annexe9
+Annexe10
 (art. 3, 4, al. 1, et 5, al. 1)
 
 Biens et services acquis par les services d’achat centraux
@@ -764,27 +749,27 @@ Informatique et moyens de télécommunication
 
 x
 
-Centrale
-des voyages
-de la Confédération
-
 x
 Informatique et moyens de télécommunication
 pour les systèmes de conduite et d’intervention de
 l’armée
 Services informatiques
 
-9
+10
 
-x
+10
 
 RO 2007 2547
 
-11
+x
+
+Centrale
+des voyages
+de la Confédération
 
 172.056.15
 
-Règlements pour l'administration
+Organisation des marchés publics de la Confédération
 
 Groupe
 armasuisse
@@ -798,8 +783,6 @@ d’hôtellerie et réservations d’hôtel, notamment par
 des tiers; acquisition de prestations, telles que la
 réservation et la location de voitures et de services
 de limousine
-
-12
 
 Office fédéral
 des constructions et de la
@@ -817,3 +800,11 @@ domaine domaine
 de compé- de compétence
 tence
 x
+
+11
+
+172.056.15
+
+12
+
+Règlements pour l'administration
