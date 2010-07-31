@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.1"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/65010/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/65012/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12572"
 format: "pdf"
 ---
@@ -47,12 +47,14 @@ c. schaffen die Grundlagen für die Mitgestaltung des gesellschaftlichen,
 kulturellen und wirtschaftlichen Lebens sowie für verantwortungsvolles
 Verhalten gegenüber der Umwelt.
 3
+
 Die öffentlichen Schulen und ihre Behörden beachten bei ihrer Tätigkeit
 das Anliegen einer geschlechterdifferenzierten Pädagogik.
+
 4
+
 Alle an der Bildung Beteiligten arbeiten im Hinblick auf die Erreichung der
 Bildungsziele zusammen.
-
 B. Gliederung des Bildungswesens und öffentliche Schulträger
 Art. 3
 
@@ -63,6 +65,25 @@ Gliederung
 Das Bildungswesen gliedert sich in die Volksschulstufe, die
 Sekundarstufe II, die Tertiärstufe und die Quartärstufe gemäss Grafik im
 Anhang dieses Gesetzes.
+
+1
+
+2
+
+ABl 2006, Anhang (Abstimmungsvorlage vom 21. Mai 2006, S. 37) und 806; geändert
+durch das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
+(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
+420), die Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie
+sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom
+25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987). und den Nachtrag
+vom 28. Oktober 2010 (Mensa und Mittagsverpflegung), in Kraft rückwirkend seit
+1. August 2010 (ABl 2010, 2066 und 2332)
+GDB 101
+
+Bildungsgesetz
+
+410.1
+
 2
 
 Die Sonderschule erstreckt sich über die Volksschulstufe und die
@@ -75,28 +96,29 @@ Art. 4
 
 Öffentliche Schulen sind die vom Kanton oder von der Einwohnergemeinde
 geführten Schulen.
+
 2
 
 Der Kanton ist im Rahmen dieses Gesetzes Träger der öffentlichen
 Schulen der Sekundarstufe II und der Angebote der Quartärstufe.
 
-Bildungsgesetz
-
-410.1
-
 3
 
 Die Einwohnergemeinde ist Trägerin der öffentlichen Schulen der
 Volksschulstufe (Gemeindeschulen).
+
 C. Aufgaben des Kantons
 Art. 5
 
 Bildungsangebot
 
 1
+
 Der Kanton sorgt für ein angemessenes Angebot in der Aus- und
 Weiterbildung.
+
 2
+
 Wo sich die Schaffung eines eigenen Angebots nicht rechtfertigt, kann der
 Kanton den Zugang zu ausserkantonalen Aus- und Weiterbildungsinstitutionen sicherstellen.
 3
@@ -112,15 +134,18 @@ Qualitätssicherung und -entwicklung, Schulentwicklung
 
 Der Kanton fördert die Qualität des Bildungswesens und kann dazu
 Vorgaben aufstellen.
+
 2
 
 Er kann im Interesse der Qualitätssicherung und Weiterentwicklung des
 Bildungswesens Projekte bewilligen oder anordnen.
+
 3
 
 Im Rahmen von Schulentwicklungsprojekten kann von der Gesetzgebung
 abgewichen werden, sofern die Bildungsziele gemäss Art. 2 erreicht und der
 Auftrag gemäss Art. 55 bzw. 81 dieses Gesetzes erfüllt werden können.
+
 4
 
 Der Kantonsrat regelt die Einzelheiten durch Verordnung.
@@ -139,10 +164,16 @@ Zusammenarbeit unter den Kantonen
 Das Bildungswesen wird nach Möglichkeit mit den andern Kantonen
 koordiniert. Zu diesem Zweck arbeitet der Kanton in interkantonalen
 Konferenzen mit.
+
 2
 
 Der Kanton kann sich an interkantonalen Fachstellen und Projekten zur
 Entwicklung und Koordination des Bildungswesens beteiligen.
+
+Bildungsgesetz
+
+410.1
+
 D. Aufgaben der Einwohnergemeinde
 Art. 9
 
@@ -158,14 +189,10 @@ d. Förderangebote,
 e. eine Schulbibliothek,
 f. eine Musikschule.
 2
+
 Erweist sich die selbstständige Führung einer Schule, einzelner Klassen
 oder weiterer Angebote als unzweckmässig, so hat die Einwohnergemeinde
 das Angebot durch vertragliche Abmachung mit einer anderen Gemeinde
-
-Bildungsgesetz
-
-410.1
-
 oder Institution sicherzustellen. Können sich die Gemeinden nicht einigen,
 so entscheidet der Kanton.
 
@@ -176,6 +203,7 @@ Art. 10
 Diskriminierungsverbot
 
 1
+
 Die öffentlichen Schulen sind politisch neutral. Sie wahren die Glaubensund Gewissensfreiheit, nehmen auf Minderheiten Rücksicht und fördern alle
 Schülerinnen und Schüler sowie Studierenden gleichermassen.
 2
@@ -199,12 +227,17 @@ Schulergänzende Tagesstrukturen und Angebote
 
 Kanton und Einwohnergemeinde fördern schulergänzende Tagesstrukturen
 und entsprechende Angebote.
+
 2
+
 Zu den schulergänzenden Tagesstrukturen zählen die Betreuung vor der
 Schule, ein betreuter Mittagstisch und betreutes Lernen nach der Schule.
+
 3
+
 Die Einwohnergemeinde kann schulergänzende Tagesstrukturen einrichten
 oder private Institutionen mit der Führung beauftragen.
+
 4
 
 Von den Erziehungsberechtigten werden Beiträge für Verpflegung und
@@ -216,14 +249,21 @@ Schuljahr und Schulferien
 
 Der Kanton legt das Schuljahr und die Ferien für die öffentlichen Schulen
 fest.
+
+Bildungsgesetz
+
 Art. 14
+
+410.1
 
 Schulweg
 
 1
+
 Die unmündigen Schülerinnen und Schüler sowie Studierenden
 unterstehen ausserhalb des Schulareals der Verantwortung der
 Erziehungsberechtigten.
+
 2
 
 Bei unzumutbarem Schulweg hat die Einwohnergemeinde die unentgeltliche Benützung eines Schulbusses oder öffentlichen Verkehrsmittels zu
@@ -235,12 +275,7 @@ Leistungsauftrag und Globalbudget
 Der Schulträger kann seinen Schulen im Sinne wirkungsorientierter
 Verwaltungsführung und verbunden mit einem Leistungsauftrag ein
 Globalbudget bewilligen.
-
-Bildungsgesetz
-
 Art. 16
-
-410.1
 
 Ergänzende Bestimmungen
 
@@ -274,6 +309,7 @@ Schulbetrieb, Mitarbeit und Mitsprache
 
 Der Schulbetrieb berücksichtigt die Voraussetzungen und Fähigkeiten der
 Schülerinnen und Schüler sowie Studierenden.
+
 2
 
 Das Schulprogramm und das Organisationsstatut sehen eine dem Alter
@@ -287,7 +323,12 @@ Die Schülerinnen und Schüler sowie Studierenden haben den Unterricht und
 die als obligatorisch erklärten Schulveranstaltungen zu besuchen. Sie haben
 in angemessener Weise Verantwortung für den eigenen sowie
 Mitverantwortung für den Lernprozess der anderen zu tragen.
+
+Bildungsgesetz
+
 Art. 20
+
+410.1
 
 Disziplinarische Massnahmen
 
@@ -296,32 +337,32 @@ Disziplinarische Massnahmen
 Die Lehrpersonen sorgen für einen geordneten Betrieb in Unterricht und
 Schule. Verstösse ahnden sie selbstständig durch die Anordnung
 pädagogisch sinnvoller Massnahmen.
+
 2
 
 Für die Beratung und Unterstützung bei disziplinarischen Schwierigkeiten
 können die entsprechenden Schuldienste beigezogen werden.
+
 3
 
 Können disziplinarische Schwierigkeiten nicht in der Klasse gelöst werden,
 so können weitergehende Massnahmen ergriffen werden. Während der
 Schulpflicht gemäss Art. 56 dieses Gesetzes ist in der Regel lediglich ein
 befristeter Ausschluss von der Schule zulässig.
+
 4
+
 In Ausnahmefällen, insbesondere bei Gewalttätigkeit, Drohung,
 Erpressung, Mobbing, Verstössen gegen das Betäubungsmittelgesetz oder
 Alkoholmissbrauch, können Schülerinnen und Schüler sowie Studierende
 ganz von der Schule ausgeschlossen werden.
+
 5
 
 Der Kantonsrat regelt die einzelnen Disziplinarmassnahmen und die
 Zuständigkeiten durch Verordnung. Der Regierungsrat kann in den
 Ausführungsbestimmungen zur Berufsbildung abweichende Vorschriften
 erlassen.3
-
-Bildungsgesetz
-
-410.1
-
 C. Erziehungsberechtigte
 Art. 21
 
@@ -341,8 +382,8 @@ Der Schulrat, die Schulleitung bzw. das Rektorat, die Lehrpersonen und die
 Erziehungsberechtigten arbeiten im Rahmen ihrer Verantwortlichkeiten
 zusammen. Die Zusammenarbeit dient der gemeinsam zu verantwortenden
 Bildung und Erziehung des Kindes.
-2
 
+2
 Die Erziehungsberechtigten Unmündiger werden regelmässig informiert
 über:
 a. deren Entwicklungs-, Lern- und Erziehungsprozesse,
@@ -361,11 +402,23 @@ Schulbesuch
 
 Die Erziehungsberechtigten sind für den regelmässigen Schulbesuch des
 Kindes und die Erfüllung der Schulpflicht verantwortlich.
+
 2
+
+3
+4
 
 Ergänzende Vorschriften regelt der Kantonsrat durch Verordnung.
 
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 7.a.)
+SR 210
+
+Bildungsgesetz
+
 Art. 24
+
+410.1
 
 Mitwirkung im Allgemeinen
 
@@ -375,10 +428,11 @@ Die Erziehungsberechtigten unterstützen die Schule bei der Erfüllung ihres
 Bildungsauftrags. Sie können sich an der Gestaltung der Schule der
 Volksschulstufe beteiligen. Art und Umfang der Mitwirkung sind im
 Organisationsstatut zu regeln.
+
 2
+
 Die Schulen haben die Mitwirkung der Erziehungsberechtigten von
 Studierenden der Sekundarstufe II angemessen zu berücksichtigen.
-
 Art. 25
 
 Mitwirkung im Einzelnen
@@ -387,6 +441,7 @@ Mitwirkung im Einzelnen
 
 Die Erziehungsberechtigten beteiligen sich im Rahmen ihrer Rechte und
 Pflichten an Entscheidungen, die das Kind betreffen.
+
 2
 
 Die Erziehungsberechtigten sowie Mütter und Väter, denen die elterliche
@@ -402,15 +457,12 @@ Anstellung
 Das Anstellungsverhältnis der Lehrpersonen an öffentlichen Schulen richtet
 sich unter Vorbehalt der abweichenden Bestimmungen dieses Gesetzes und
 dessen Ausführungserlassen nach der kantonalen Personalgesetzgebung.
+
 2
 
 Lehrpersonen werden mit einem öffentlich-rechtlichen Vertrag angestellt.
 
-Bildungsgesetz
-
 Art. 27
-
-410.1
 
 Anforderungen und Lehrbewilligung
 
@@ -420,6 +472,7 @@ Zur Erfüllung des Bildungs- und Erziehungsauftrags verfügen die
 Lehrpersonen über die dafür notwendigen fachlichen, methodischen und
 sozialen Kompetenzen.
 2
+
 Sie besitzen einen Ausbildungsabschluss, der gestützt auf die
 Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen5 gültig ist. Es können auch Ausbildungsabschlüsse weiterer
 Ausbildungseinrichtungen anerkannt werden.
@@ -427,6 +480,7 @@ Ausbildungseinrichtungen anerkannt werden.
 
 Der Kanton erteilt eine Lehrbewilligung, wenn die Anforderungen erfüllt
 sind. Ausnahmen regelt der Kantonsrat durch Verordnung.
+
 4
 
 Der Kanton kann einer Lehrperson an einer öffentlichen Schule die
@@ -450,8 +504,17 @@ Beurteilung
 
 Die Lehrpersonen haben das Recht und die Pflicht, sich regelmässig
 beurteilen zu lassen.
+
+5
+
+GDB 410.4
+
+Bildungsgesetz
+
 Art. 30
 1
+
+410.1
 
 Entlöhnung und berufliche Vorsorge
 
@@ -461,10 +524,12 @@ Die Lehrpersonen werden vom Schulträger entlöhnt.
 
 Die Entlöhnung der Lehrpersonen richtet sich nach dem kantonalen
 Personalrecht.
-3
-Die Lehrpersonen sind ab Beginn der Anstellung bei der Vorsorgeeinrichtung zu versichern, die für die kantonale Verwaltung bestimmt ist.
 
+3
+
+Die Lehrpersonen sind ab Beginn der Anstellung bei der Vorsorgeeinrichtung zu versichern, die für die kantonale Verwaltung bestimmt ist.
 Art. 31
+
 1
 
 Weiterbildung
@@ -486,12 +551,9 @@ Art. 33
 Altersgrenze
 
 1
+
 Lehrpersonen scheiden am Ende des Schuljahrs, in welchem sie das
 Pensionsalter erreichen, aus dem Schuldienst aus.
-
-Bildungsgesetz
-
-410.1
 
 2
 
@@ -502,18 +564,22 @@ Art. 34
 Auflösung des Anstellungsverhältnisses
 
 1
+
 Das unbefristete öffentlich-rechtliche Anstellungsverhältnis kann von der
 Anstellungsinstanz oder von der Lehrperson unter Einhaltung einer
 Kündigungsfrist von sechs Monaten auf das Ende eines Schuljahrs beendet
 werden.
+
 2
 
 Auf begründetes Gesuch hin kann die Anstellungsinstanz einen früheren
 Austritt bewilligen.
+
 3
 
 Aus wichtigen Gründen kann das Anstellungsverhältnis jederzeit fristlos
 aufgelöst werden.
+
 4
 
 Der Entzug der Lehrbewilligung gemäss Art. 27 Abs. 4 dieses Gesetzes hat
@@ -532,6 +598,11 @@ Der Kantonsrat regelt die Einzelheiten über das Anstellungsverhältnis,
 insbesondere die Lehrbewilligung, den beruflichen Auftrag, die Arbeitszeit
 und die Unterrichtsverpflichtung, die Beurteilung, die Entlöhnung und die
 Weiterbildung, durch Verordnung.
+
+Bildungsgesetz
+
+410.1
+
 E. Privatschulen und Privatunterricht
 Art. 37
 
@@ -545,12 +616,14 @@ Bewilligung des Kantons. Diese wird erteilt, wenn die Schülerinnen und
 Schüler sowie Studierenden eine verglichen mit der öffentlichen Schule
 gleichwertige Bildung erhalten. Sie haben die Qualitätsvorgaben des
 Kantons gemäss Art. 6 dieses Gesetzes zu erfüllen.
+
 2
 
 Die Trägerschaft der Privatschulen muss Gewähr bieten, dass die
 Schülerinnen und Schüler sowie Studierenden nicht pädagogischen oder
 weltanschaulichen Einflüssen ausgesetzt werden, die den Zielen der
 öffentlichen Schule zuwiderlaufen.
+
 3
 
 Der Kanton kann private Bildungseinrichtungen auf der Tertiärstufe
@@ -561,20 +634,17 @@ Art. 38
 b. Aufsicht
 
 1
+
 Die Privatschulen werden durch den Kanton beaufsichtigt. Bestehen
 begründete Zweifel, ob die Lernziele erreicht oder die Bewilligungsvoraussetzungen weiterhin erfüllt werden, so kann die Bewilligungsinstanz
 Anordnungen treffen oder die Bewilligung entziehen.
+
 2
 
 In begründeten Fällen kann für Lehrpersonen an Privatschulen eine
 Fachaufsicht angeordnet oder ihnen bei schweren Pflichtverletzungen das
 Unterrichten untersagt werden.
-
-Bildungsgesetz
-
 Art. 39
-
-410.1
 
 c. Kantonale Leistungen
 
@@ -584,11 +654,13 @@ Privatschulen können die in der öffentlichen Schule während der
 Schulpflicht abgegebenen obligatorischen Lehrmittel unentgeltlich beziehen,
 sofern diese für Schülerinnen und Schüler aus dem Kanton Obwalden
 eingesetzt werden.
+
 2
 
 Schülerinnen und Schüler, deren Erziehungsberechtigte zivilrechtlichen
 Wohnsitz im Kanton Obwalden haben, können die kantonalen Schuldienste
 unentgeltlich in Anspruch nehmen.
+
 3
 
 Im Übrigen bestehen keine weiteren Ansprüche.
@@ -601,20 +673,25 @@ Der Besuch von Privatunterricht zur Erfüllung der Volksschulpflicht ausserhalb 
 Bewilligung können Bedingungen geknüpft werden.
 F. Schuldienste und weitere Angebote
 Art. 41
+1
 
 Schuldienste
-
-1
 
 Der Kanton führt:
 a. einen schulpsychologischen Dienst,
 b. eine psychomotorische Therapiestelle,
 c. einen logopädischen Dienst,
 d. eine Berufs- und Weiterbildungsberatungsstelle.
+
+Bildungsgesetz
+
+410.1
+
 2
 
 Die Zusammenarbeit mit weiteren kantonalen Beratungsdiensten ist
 sicherzustellen.
+
 3
 
 Der Regierungsrat regelt die Einzelheiten in Ausführungsbestimmungen.
@@ -630,6 +707,7 @@ die Einwohnergemeinde Fachpersonen für schulische Sozialarbeit
 einsetzen. Der Kanton und die Einwohnergemeinde koordinieren
 gemeinsam die Aufgabenbereiche zwischen den kantonalen Schul- und
 Beratungsdiensten und der schulischen Sozialarbeit.
+
 2
 
 Den Lehrpersonen, Schulleitungen und Mitgliedern von Schulbehörden
@@ -657,12 +735,7 @@ Kantonsbibliothek. Die finanzielle Beteiligung bewegt sich in jener
 Grössenordnung, die die Gemeinde Sarnen erfahrungsgemäss für eine
 eigene Schulbibliothek aufwenden müsste. Die Beteiligung wird zwischen
 dem Kanton und der Einwohnergemeinde Sarnen vertraglich geregelt.
-
-Bildungsgesetz
-
 Art. 44
-
-410.1
 
 Musikschulen
 
@@ -670,6 +743,7 @@ Musikschulen
 
 Die Einwohnergemeinde führt allein oder gemeinsam mit andern eine
 Musikschule.
+
 2
 
 Sie kann Beiträge erheben.
@@ -688,6 +762,7 @@ Ergänzende Bestimmungen
 
 Der Kantonsrat regelt das Mindestangebot der Musikschulen sowie den
 freiwilligen Schulsport durch Verordnung.
+
 2
 
 Der Regierungsrat regelt Aufgaben, Organisation und Zuständigkeit der
@@ -698,13 +773,17 @@ Art. 47
 Stipendien und Darlehen
 
 1
-
 Der Kanton fördert die schulische und berufliche Aus- und Weiterbildung
 durch Stipendien und Darlehen.
 2
 
 Der Kantonsrat regelt Art und Höhe der Stipendien und Darlehen sowie die
 Bezugsvoraussetzungen durch Verordnung.
+
+Bildungsgesetz
+
+410.1
+
 I. Religionsunterricht
 Art. 48
 
@@ -714,18 +793,20 @@ Konfessioneller Religionsunterricht
 
 Für den konfessionellen Religionsunterricht sind die öffentlich-rechtlich
 anerkannten Kirchen zuständig.
+
 2
 
 Die Kosten für den konfessionellen Religionsunterricht tragen die
 Kirchgemeinden. Wo keine selbstständige Kirchgemeinde besteht, trägt die
 Einwohnergemeinde die Kosten zu Lasten der Kirchenrechnung.
+
 3
+
 Der Kanton und die Einwohnergemeinde stellen die für den konfessionellen
 Religionsunterricht erforderlichen Räumlichkeiten unentgeltlich zur
 Verfügung. Die zeitliche Ansetzung des konfessionellen Religionsunterrichts
 erfolgt in Absprache zwischen den Schulleitungen und den Beauftragten der
 Kirchen. Die Blockzeiten sind zu berücksichtigen.
-
 K. Kostentragung und Beiträge
 Art. 49
 
@@ -738,12 +819,7 @@ b. allfälliger Fachpersonen für schulische Sozialarbeit gemäss Art. 42
 Abs. 1 dieses Gesetzes,
 c. der Schulbibliotheken,
 d. der Musikschulen.
-
-Bildungsgesetz
-
 Art. 50
-
-410.1
 
 Kostentragung durch den Kanton
 
@@ -765,14 +841,18 @@ von Lehrpersonen der öffentlichen Schulen der Sekundarstufe II, soweit
 die Verordnung dies vorsieht,
 m. für weitere Dienstleistungen, die der Weiterentwicklung des Bildungswesens dienen.
 Art. 51
+1
 
 Kostentragung durch Kanton und Gemeinden
-
-1
 
 Der Kanton und die Einwohnergemeinde tragen je zur Hälfte die
 Weiterbildungskosten der Lehrpersonen der Volksschulstufe, soweit dies die
 Verordnung vorsieht.
+
+Bildungsgesetz
+
+410.1
+
 2
 
 Der Kantonsrat regelt die Mitbeteiligung der Lehrpersonen an den
@@ -785,6 +865,7 @@ Beiträge des Kantons
 
 Der Kanton kann der Einwohnergemeinde Beiträge zur Förderung und
 Koordination der Schulentwicklung leisten.
+
 2
 
 Der Kanton kann Beiträge an die schulergänzenden Tagesstrukturen und
@@ -809,12 +890,7 @@ Primarstufe können gemäss Art. 69 dieses Gesetzes in der Basisstufe oder
 Grundstufe vereinigt werden. Die Sekundarstufe I umfasst die letzten drei
 Jahre der Schulpflicht, die in der Orientierungsschule oder im Gymnasium
 erfüllt werden.
-
-Bildungsgesetz
-
 Art. 55
-
-410.1
 
 Auftrag
 
@@ -845,16 +921,21 @@ Schulen der Volksschulstufe zu besuchen.
 Die Schulpflicht beginnt gemäss Art. 68 dieses Gesetzes mit dem
 obligatorischen Kindergartenjahr und dauert zehn Jahre, längstens jedoch
 bis zum Abschluss der Orientierungsschule.
+
 3
+4
 
 Die Einwohnergemeinde überprüft die Einhaltung der Schulpflicht.
-
-4
 
 Aus wichtigen Gründen können Schülerinnen und Schüler vorzeitig aus der
 Schulpflicht entlassen werden, frühestens jedoch nach neun Schuljahren
 oder dem vollendeten 15. Altersjahr.
+
+Bildungsgesetz
+
 Art. 57
+
+410.1
 
 Unentgeltlichkeit
 
@@ -862,11 +943,13 @@ Unentgeltlichkeit
 
 Der Unterricht an den öffentlichen Schulen der Volksschulstufe ist
 unentgeltlich.
+
 2
 
 Lehr- und Gebrauchsmittel werden im Kindergarten und während der
 obligatorischen Schulzeit unter dem Vorbehalt von Absatz 3 unentgeltlich
 zur Verfügung gestellt.
+
 3
 
 Die Beteiligung der Erziehungsberechtigten an den Kosten für
@@ -888,13 +971,10 @@ Qualitätssicherung und -entwicklung
 
 Die Qualitätssicherung und -entwicklung auf der Volksschulstufe ist eine
 Verbundaufgabe zwischen der Einwohnergemeinde und dem Kanton.
+
 2
 
 Der Kantonsrat regelt die Einzelheiten durch Verordnung.
-
-Bildungsgesetz
-
-410.1
 
 B. Schulen der Einwohnergemeinde
 1. Bestimmungen für alle Stufen
@@ -903,12 +983,15 @@ Art. 60
 Schule als pädagogische Organisation
 
 1
+
 Die Schule ist eine pädagogische Organisation. Sie wird als betrieblichorganisatorische Einheit geleitet. Sie umfasst die Schulleitung, die
 Lehrpersonen, die Schülerinnen und Schüler sowie das Betriebspersonal.
+
 2
 
 Die Schule wird aus einem oder mehreren Schulhäusern einer Gemeinde
 unter Einbezug der Kindergärten gebildet.
+
 3
 
 Die Einwohnergemeinde ist zuständig für den Erlass:
@@ -931,11 +1014,21 @@ Der Lehrplan enthält die Unterrichtsziele und -inhalte.
 Die Stundentafel bestimmt die Aufteilung der Unterrichtszeit auf die Fächer
 bzw. Fächergruppen. Sie legt fest, welches Mindestangebot an fakultativem
 Unterricht die Schulen bereitzustellen haben.
+
 3
+
+6
 
 Der Lehrplan und die Stundentafel werden vom Kanton erlassen.
 
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 7.b.)
+
+Bildungsgesetz
+
 Art. 62
+
+410.1
 
 Lehrmittel, Gebrauchsmittel
 
@@ -966,6 +1059,7 @@ Die Schülerinnen und Schüler werden einer Klasse zugeteilt.
 Für jede Klasse ist eine Klassenlehrperson verantwortlich. Bei
 Pensenteilung oder besonderen Umständen kann diese Funktion von zwei
 Lehrpersonen gemeinsam wahrgenommen werden.
+
 3
 
 Der Unterricht findet grundsätzlich in den Klassen statt. Er kann teilweise in
@@ -979,27 +1073,23 @@ Unterrichts- und Blockzeiten
 
 Der Kanton legt die Rahmenbedingungen für die Unterrichts- und die
 Blockzeiten fest.
+
 2
 
 Die Einwohnergemeinde legt die täglichen Unterrichtszeiten
 Beachtung der kantonalen Rahmenbedingungen fest.
-
-unter
-
-Bildungsgesetz
-
 Art. 66
 
-410.1
+unter
 
 Beurteilung der Schülerinnen und Schüler
 
 1
 
-Leistungen und Verhalten der Schülerinnen und Schüler
+Leistungen und Verhalten
 regelmässig beurteilt.
 
-werden
+der Schülerinnen und Schüler werden
 
 2
 
@@ -1018,9 +1108,11 @@ Art. 68
 Eintritt, Dauer
 
 1
+
 Kinder, die bis zu einem bestimmten Stichtag das fünfte Altersjahr
 vollenden, treten auf Beginn des nächsten Schuljahrs in den Kindergarten
 ein.
+
 2
 
 Der obligatorische Kindergarten dauert ein Jahr. Die Einwohnergemeinde
@@ -1032,6 +1124,11 @@ Basisstufe, Grundstufe
 Wird regional oder gesamtschweizerisch das Modell der Basisstufe oder
 Grundstufe zur Einführung empfohlen, so kann der Kantonsrat dies in
 Abweichung zu diesem Gesetz durch Verordnung beschliessen.
+
+Bildungsgesetz
+
+410.1
+
 3. Primarschule
 Art. 70
 
@@ -1042,6 +1139,7 @@ Ziel, Dauer
 In der Primarschule werden die Kinder zum strukturierten Lernen geführt, in
 ihrer Selbstständigkeit und Gemeinschaftsfähigkeit gefördert sowie auf den
 Übertritt in die Sekundarstufe I vorbereitet.
+
 2
 
 Die Primarschule dauert von der 1. bis zur 6. Klasse.
@@ -1058,6 +1156,7 @@ Kenntnisse vertieft und erweitert. Die Schülerinnen und Schüler werden im
 Berufsfindungsprozess und bei der Wahl der weiterführenden Schulen
 unterstützt sowie auf den Übertritt an weiterführende Schulen und auf das
 Berufsleben vorbereitet.
+
 2
 
 Die Orientierungsschule dauert von der 7. bis zur 9. Klasse.
@@ -1078,10 +1177,6 @@ Organisationsform
 
 der
 
-Bildungsgesetz
-
-410.1
-
 5. Förderangebote
 Art. 73
 
@@ -1091,12 +1186,13 @@ Grundsatz
 
 Förderangebote dienen der bestmöglichen Schulung von Schülerinnen und
 Schülern mit besonderen pädagogischen Bedürfnissen.
+
 2
+
 Besondere pädagogische Bedürfnisse entstehen bei Kindern mit
 Lernschwierigkeiten in einzelnen Fächern oder bei Kindern, die zu
 weitergehenden Leistungen fähig sind. Ebenso können Massnahmen zur
 Integration besondere pädagogische Betreuung erfordern.
-
 Art. 74
 
 Formen der Förderung
@@ -1105,6 +1201,7 @@ Formen der Förderung
 
 Die Einwohnergemeinde bietet in der Regel eine integrative Förderung an,
 die gemeinsam durch Förder- und Regel-Lehrpersonen vermittelt wird.
+
 2
 
 Sie kann in Ausnahmefällen auch Spezialklassen führen.
@@ -1119,18 +1216,26 @@ Klassengrössen und die Abweichung von den Höchstbeständen, die
 Unterrichtszeiten, die Blockzeiten, die Promotion und den Übertritt, den
 Eintritt in den Kindergarten, die Organisationsform der Orientierungsschule
 sowie die Förderangebote, durch Verordnung.
+
+Bildungsgesetz
+
+410.1
+
 C. Sonderschulung
 Art. 76
 
 Grundsatz
 
 1
+
 Kinder und Jugendliche mit besonderen heilpädagogischen oder
 erzieherischen Bedürfnissen, die im Rahmen der Volksschule nicht durch
 Förderangebote gemäss Art. 73 und 74 dieses Gesetzes abgedeckt werden
 können, haben für die Dauer der Schulpflicht Anspruch auf eine ihrer
 Bildungsfähigkeit entsprechende Sonderschulung.
+
 2
+
 Die Sonderschulung kann in begründeten Fällen in Übereinstimmung mit
 der Bundesgesetzgebung über die Invalidenversicherung7 bis zum
 20. Altersjahr verlängert werden.
@@ -1138,6 +1243,7 @@ der Bundesgesetzgebung über die Invalidenversicherung7 bis zum
 
 Die Sonderschulung erfolgt in öffentlichen oder privaten IV-anerkannten
 Institutionen.
+
 4
 
 In Ausnahmefällen kann die Sonderschulung als integrierte Sonderschulung im Rahmen der Volksschule erfolgen. Ausnahmen bewilligt der
@@ -1153,17 +1259,13 @@ einer Sonderschulung von den Erziehungsberechtigten, der Lehrperson und
 der Schulleitung unter Einbezug einer schulpsychologischen Stellungnahme
 gemeinsam festgestellt. Kann keine Einigung erzielt werden, so entscheidet
 die Einwohnergemeinde.
+
 2
 
 Über Beschwerden gegen den Entscheid über eine Zuweisung entscheidet
 der Kanton unter Beizug einer externen ärztlichen oder psychologischen
 Fachperson.8
-
-Bildungsgesetz
-
 Art. 78
-
-410.1
 
 Heilpädagogische Früherziehung
 
@@ -1191,6 +1293,18 @@ Auftrag
 
 Die Gymnasialbildung und die berufliche Grundbildung zielen auf eine
 anhaltende und systematische Förderung des Wissens und Könnens, der
+
+7
+8
+
+SR 831.20
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 7.c.)
+
+Bildungsgesetz
+
+410.1
+
 ethisch begründeten Werthaltungen, der Gemeinschaftsfähigkeit, der
 Lernfähigkeit und der Lernbereitschaft.
 B. Gymnasialbildung und weitere Vollzeitausbildungen
@@ -1208,6 +1322,7 @@ Ziel
 
 Die Kantonsschule vermittelt eine umfassende Allgemeinbildung und führt
 die Schülerinnen und Schüler sowie Studierenden zur Hochschulreife.
+
 2
 
 Sie gewährleistet den Anschluss an weiterführende Schulen wie
@@ -1220,6 +1335,7 @@ Art. 84
 Ausbildung
 
 1
+
 Die Kantonsschule bietet die Möglichkeit, einen vom Bund und von der
 Schweizerischen
 Konferenz
@@ -1227,6 +1343,7 @@ der
 kantonalen
 Erziehungsdirektoren
 anerkannten Maturitätsausweis zu erlangen.
+
 2
 
 Die Ausbildung nach der Primarschule dauert sechs Jahre.
@@ -1234,16 +1351,11 @@ Die Ausbildung nach der Primarschule dauert sechs Jahre.
 3
 Es ist der gebrochene und der ungebrochene Bildungsweg gemäss Art. 86
 Abs. 2 dieses Gesetzes möglich.
-
-Bildungsgesetz
-
-410.1
-
 4
-
 Der Kanton legt die Schwerpunkt- und Ergänzungsfächer sowie die
 Mindestschülerzahl zur Führung derselben fest. Die interkantonale
 Koordination ist zu berücksichtigen.
+
 Art. 85
 
 Pädagogische Organisation
@@ -1254,6 +1366,7 @@ Die Kantonsschule ist eine pädagogische Organisation. Sie wird als
 betrieblich-organisatorische Einheit geleitet. Sie umfasst das Rektorat, die
 Lehrpersonen, die Schülerinnen und Schüler, die Studierenden sowie das
 Betriebspersonal.
+
 2
 
 Der Kanton ist zuständig für den Erlass:
@@ -1266,23 +1379,34 @@ festgelegten Ziele der Schule enthält und Mittel, Termine und Formen der
 Umsetzung aufzeigt.
 Art. 86
 
-Aufnahme
-
 1
+
+Aufnahme
 
 Der Besuch der Kantonsschule steht offen:
 a. Schülerinnen und Schülern sowie Studierenden mit Wohnsitz im Kanton,
 b. ausserkantonalen Schülerinnen und Schülern sowie Studierenden im
 Rahmen der verfügbaren Plätze.
+
+9
+
+SR 413.11
+
+Bildungsgesetz
+
+410.1
+
 2
 
 Die Aufnahme in die Kantonsschule erfolgt in der Regel nach der sechsten
 Primarklasse. Ein späterer Einstieg in höhere Klassen ist möglich.
+
 3
 
 Schülerinnen und Schüler sowie Studierende werden in die Kantonsschule
 aufgenommen, wenn sie die Aufnahmebedingungen erfüllen.
 Art. 87
+
 1
 
 Schulgeld
@@ -1302,6 +1426,7 @@ Beurteilung und Promotion
 
 Leistungen und Verhalten der Schülerinnen und Schüler sowie der
 Studierenden werden regelmässig beurteilt.
+
 2
 
 Über Schulbesuch, Leistung und Verhalten wird ein Zeugnis ausgestellt.
@@ -1320,12 +1445,31 @@ Rektorat
 Dem Rektor oder der Rektorin obliegt die Leitung der Kantonsschule. Er
 oder sie trägt die Gesamtverantwortung für die Schule und vertritt diese
 nach aussen.
+Art. 90a10
+1
 
-Bildungsgesetz
+Mensa mit Mittagsverpflegung
 
+Der Kanton bietet
+Mittagsverpflegung an.
+
+an
+
+der
+
+Kantonsschule
+
+eine
+
+Mensa
+
+mit
+
+2
+
+Der Regierungsrat kann die Führung der Mensa mit Mittagsverpflegung
+Dritten übertragen.
 Art. 91
-
-410.1
 
 Ergänzende Bestimmungen
 
@@ -1340,15 +1484,26 @@ besondere
 Verbrauchsmaterialien, die Klassengrössen, den Lehrplan und die
 Stundentafel, die Lehrmittel, die Beurteilung und Promotion, die
 Qualitätssicherung, die Aufgaben und Zuständigkeiten des Rektors oder der
-Rektorin sowie die Maturitätsprüfungen, in Ausführungsbestimmungen.
-2. Vereinbarungen
+Rektorin, die Mensa mit Mittagsverpflegung sowie die Maturitätsprüfungen,
+in Ausführungsbestimmungen.11
 Art. 92
 
 Vereinbarung mit dem Kloster Muri-Gries
 
 Die Zusammenarbeit bezüglich Kantonsschule zwischen dem Kanton und
 dem Kloster Muri-Gries wird, soweit notwendig, durch Vertrag geregelt.
+
+10
+11
+
+Eingefügt durch Nachtrag vom 28. Oktober 2010 (Mensa und Mittagsverpflegung)
+Geändert durch Nachtrag vom 28. Oktober 2010 (Mensa und Mittagsverpflegung)
+
+Bildungsgesetz
+
 Art. 93
+
+410.1
 
 Private Schulen im Kanton
 
@@ -1386,16 +1541,12 @@ Kostentragung durch die Erziehungsberechtigten
 
 Die Erziehungsberechtigten tragen das Schulgeld sowie die Kosten für die
 Lehr- und Gebrauchsmittel nach der obligatorischen Schulzeit.
+
 2
 
 Allfällige Transportkosten für den Schulweg sowie die auswärtige
 Verpflegung gehen während der gesamten gymnasialen Ausbildung zu
 Lasten der Erziehungsberechtigten.
-
-Bildungsgesetz
-
-410.1
-
 C. Berufsbildung
 1. Allgemeine Bestimmungen
 Art. 97
@@ -1403,22 +1554,30 @@ Art. 97
 Auftrag
 
 1
+
 Die Berufsbildung auf der Sekundarstufe II vermittelt eine vertiefte
 Allgemeinbildung und eine berufsspezifische Ausbildung mit dem Ziel, einen
 eidgenössisch anerkannten beruflichen Abschluss zu erlangen. Sie bereitet
 auf Ausbildungsgänge der Tertiärstufe vor.
+
 2
 
 Der Kanton kann ein bedarfsgerechtes Angebot an Brückenangeboten
 führen um Studierende am Ende der obligatorischen Schulzeit auf die
 Berufsbildung vorzubereiten.
+
 3
+
 Zeichnet sich ein Ungleichgewicht auf dem Markt für berufliche
 Grundbildung ab oder ist ein solches Ungleichgewicht bereits eingetreten, so
 kann der Kanton im Rahmen der verfügbaren Mittel ausgleichende
 Massnahmen treffen.
 
+Bildungsgesetz
+
 Art. 98
+
+410.1
 
 Vollzug der Bundesgesetzgebung
 
@@ -1426,6 +1585,7 @@ Vollzug der Bundesgesetzgebung
 
 Die kantonale Berufsbildung richtet sich nach der Bundesgesetzgebung
 über die Berufsbildung.
+
 2
 
 Der Regierungsrat regelt den Vollzug der Bundesgesetzgebung,
@@ -1455,6 +1615,7 @@ Das Berufs- und Weiterbildungszentrum ist eine pädagogische
 Organisation. Sie wird als betrieblich-organisatorische Einheit geleitet. Sie
 umfasst das Rektorat, die Lehrpersonen, die Studierenden sowie das
 Betriebspersonal.
+
 2
 
 Der Kanton ist zuständig für den Erlass:
@@ -1465,12 +1626,7 @@ der gesamten Schule regelt;
 c. eines Schulprogramms, welches die für die nächsten drei bis fünf Jahre
 festgelegten Ziele der Schule enthält und Mittel, Termine und Formen der
 Umsetzung aufzeigt.
-
-Bildungsgesetz
-
 Art. 102
-
-410.1
 
 Qualitätssicherung und -entwicklung
 
@@ -1490,6 +1646,11 @@ Ergänzende Bestimmungen
 Der Regierungsrat regelt die Ausbildungsangebote und die Höhe allfälliger
 Kursgelder sowie weitere Einzelheiten, insbesondere über die Kostenbeteiligung, die Qualitätssicherung, die Aufgaben und Zuständigkeiten des
 Rektors oder der Rektorin sowie die Berufsmaturität, in Ausführungsbestimmungen.
+
+Bildungsgesetz
+
+410.1
+
 3. Vereinbarungen
 Art. 105
 
@@ -1507,6 +1668,7 @@ Ausserkantonaler Schulbesuch
 
 Soweit der berufliche Unterricht innerhalb des Kantons nicht gewährleistet
 werden kann, vermittelt das zuständige Amt den Besuch von ausserkantonalen Berufsfachschulen, Berufsmaturitätsschulen und Fachkursen.
+
 2
 
 Der Kanton ermöglicht die Ausbildung an ausserkantonalen Ausbildungseinrichtungen der Berufsbildung durch Vereinbarungen und Beiträge.
@@ -1522,23 +1684,21 @@ Kosten:
 a. für Angebote des Berufs- und Weiterbildungszentrums gemäss Art. 104
 dieses Gesetzes,
 b. für Angebote gemäss Art. 53 des Bundesgesetzes über die
-Berufsbildung10,
+Berufsbildung12,
 c. für die Ausbildung gemäss Art. 105 und 106 dieses Gesetzes,
 d. für den Bau und Unterhalt des Berufs- und Weiterbildungszentrums.
+
 2
+
 Der Regierungsrat legt in den Ausführungsbestimmungen die
 Beitragssätze des Kantons fest, sofern dieser nicht die vollen Kosten für ein
 Angebot übernimmt. Er kann die Beiträge Dritter festlegen.
+
 3
 
 Der Kanton kann Investitions- und Betriebsbeiträge an von ihm anerkannte
 Institutionen gewähren.
-
-Bildungsgesetz
-
 Art. 108
-
-410.1
 
 Kostentragung durch die Studierenden
 
@@ -1546,6 +1706,7 @@ Kostentragung durch die Studierenden
 
 Der berufliche Unterricht an öffentlichen Berufsfachschulen ist für
 Studierende unentgeltlich.
+
 2
 
 Die Anschaffung der Lehrmittel geht zu Lasten der Studierenden. Für
@@ -1564,7 +1725,16 @@ Auftrag
 
 Auf der Tertiärstufe wird wissenschaftliches Denken und professionelles
 Arbeiten in einem ausgewählten Fachbereich gefördert.
+
+12
+
+SR 412.10
+
+Bildungsgesetz
+
 Art. 111
+
+410.1
 
 Vereinbarungen
 
@@ -1594,24 +1764,22 @@ In der Weiterbildung erwerben, erhalten und erweitern Erwachsene im
 Sinne des lebenslangen Lernens ihre Kompetenzen und Qualifikationen um
 ihre beruflichen Chancen zu erhöhen und um ihr soziales oder privates
 Leben selbstverantwortlich gestalten und darin bestehen zu können.
+
 2
+
 Die Weiterbildung fördert insbesondere die Persönlichkeitsentfaltung, die
 Lernfähigkeit, die Urteilsbildung, die soziale Mitverantwortung, die
 beruflichen Qualifikationen, die berufliche Flexibilität sowie die
 Verantwortung gegenüber der natürlichen Umwelt.
-
 B. Aufgaben des Kantons und der Einwohnergemeinde
 Art. 115
-1
 
 Grundsatz
 
+1
+
 Die Weiterbildung liegt in erster Linie in der Verantwortung der einzelnen
 Person sowie der privaten Institutionen, die in der Weiterbildung tätig sind.
-
-Bildungsgesetz
-
-410.1
 
 2
 
@@ -1644,15 +1812,16 @@ Beiträge
 
 Kanton und Einwohnergemeinde gewähren Beiträge an Angebote und
 Massnahmen gemäss Art. 115 Abs. 2 dieses Gesetzes.
+
 2
 
 Für die Ausrichtung von Beiträgen können Qualitätsstandards festgelegt
 werden.
+
 3
 
 Kanton und Einwohnergemeinde können
 Weiterbildung Leistungsverträge abschliessen.
-Art. 118
 
 mit
 
@@ -1660,12 +1829,19 @@ Institutionen
 
 der
 
+Bildungsgesetz
+
+Art. 118
+
+410.1
+
 Kantonale Angebote
 
 1
 
 Der Kanton sorgt für ein bedarfsgerechtes Weiterbildungsangebot im
 Rahmen von Art. 115 Abs. 2 dieses Gesetzes.
+
 2
 
 Weiterbildungsangebote sind grundsätzlich zu marktgerechten Preisen
@@ -1696,6 +1872,7 @@ Regierungsrat
 
 Dem Regierungsrat obliegt die Oberaufsicht über das Bildungswesen. Er
 erlässt die erforderlichen Ausführungsbestimmungen.
+
 2
 
 Er ist in stufenübergreifenden Belangen insbesondere zuständig für:
@@ -1707,17 +1884,12 @@ Projekten gemäss Art. 8 Abs. 2 dieses Gesetzes;
 c. die Bewilligung von Privatschulen gemäss Art. 37 dieses Gesetzes;
 d. den Abschluss einer vertraglichen Regelung mit der Einwohnergemeinde
 Sarnen betreffend Beteiligung an den Betriebskosten der Kantonsbibliothek gemäss Art. 43 Abs. 3 dieses Gesetzes.
-
-Bildungsgesetz
-
-410.1
-
 3
 
 Er ist in Belangen der Volksschulstufe insbesondere zuständig für:
 a. den Entscheid bei Uneinigkeit betreffend Sicherstellung der Ausbildungsangebote der Einwohnergemeinde gemäss Art. 9 dieses Gesetzes,
 b. den Entscheid über die Kostentragung für auswärtigen Schulbesuch
-gemäss Art. 58 dieses Gesetzes,11
+gemäss Art. 58 dieses Gesetzes,13
 c. den Erlass des Lehrplans und der Stundentafeln gemäss Art. 61 Abs. 3
 dieses Gesetzes.
 4
@@ -1731,6 +1903,15 @@ b. den Erlass eines Leitbilds, eines Organisationsstatuts und eines
 Schulprogramms gemäss Art. 85 Abs. 2 dieses Gesetzes,
 c. den Erlass von Bestimmungen über Beurteilung und Promotion gemäss
 Art. 88 Abs. 2 dieses Gesetzes,
+13
+
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 7.d.)
+
+Bildungsgesetz
+
+410.1
+
 d. Vertragsabschlüsse zur Zusammenarbeit zwischen der Kantonsschule
 und dem Kloster Muri-Gries gemäss Art. 92 dieses Gesetzes unter dem
 abschliessenden Genehmigungsvorbehalt des Kantonsrats,
@@ -1759,7 +1940,9 @@ a. die Anerkennung privater Bildungseinrichtungen auf der Tertiärstufe
 gemäss Art. 37 Abs. 3 dieses Gesetzes,
 b. die Ermöglichung des Besuchs von Ausbildungseinrichtungen durch
 Vereinbarungen und Beiträge gemäss Art. 111 dieses Gesetzes.
+
 7
+
 Der Regierungsrat erlässt die für den Vollzug erforderlichen Ausführungsbestimmungen. Er regelt insbesondere:
 a. die Schuldienste (Art. 41),
 b. die Aufgaben, die Organisation und Zuständigkeit der Kantonsbibliothek
@@ -1769,12 +1952,7 @@ d. die Berufsbildung in Ausführung zur Bundesgesetzgebung (Art. 98),
 e. Einzelheiten zum Berufs- und Weiterbildungszentrum (Art. 104),
 f. die Beitragshöhe des Kantons in der Berufsbildung (Art. 107),
 g. die Weiterbildung (Art. 119).
-
-Bildungsgesetz
-
 Art. 122
-
-410.1
 
 Zuständiges Departement
 
@@ -1783,7 +1961,9 @@ Zuständiges Departement
 Das zuständige Departement leitet das gesamte Bildungswesen des
 Kantons. Es vollzieht die Bildungsgesetzgebung, soweit der Vollzug nicht
 einer andern Behörde oder Instanz zugewiesen ist.
+
 2
+
 Das zuständige Departement ist in stufenübergreifenden Belangen
 insbesondere zuständig für:
 a. die Beaufsichtigung der Schulen des Kantons und der Einwohnergemeinde gemäss Art. 7 dieses Gesetzes sowie der Privatschulen
@@ -1797,6 +1977,11 @@ deren Lehrpersonen gemäss Art. 38 Abs. 2 dieses Gesetzes,
 e. die Bewilligung zum Besuch von Privatunterricht zur Erfüllung der
 Volksschulpflicht ausserhalb von Privatschulen gemäss Art. 40 dieses
 Gesetzes.
+
+Bildungsgesetz
+
+410.1
+
 3
 
 Das zuständige Departement ist in Belangen der Volksschule insbesondere
@@ -1806,7 +1991,7 @@ Gebrauchsmittel gemäss Art. 62 dieses Gesetzes,
 b. Ausnahmebewilligungen bezüglich der integrierten Sonderschulung im
 Rahmen der Volksschule gemäss Art. 76 Abs. 4 dieses Gesetzes,
 c. die Zuweisung in eine Sonderschule im Falle einer Beschwerde gegen
-den Schulratsentscheid gemäss Art. 77 Abs. 2 dieses Gesetzes.12
+den Schulratsentscheid gemäss Art. 77 Abs. 2 dieses Gesetzes.14
 4
 
 Das zuständige Departement zieht Betroffene bei der Planung von
@@ -1820,6 +2005,7 @@ Bildungskommission
 
 Die Bildungskommission berät und unterstützt das zuständige Departement
 in Grundsatzfragen des gesamten Bildungsbereichs.
+
 2
 
 Zusammensetzung, Aufgaben
@@ -1844,6 +2030,7 @@ Einwohnergemeinderat
 
 Dem Einwohnergemeinderat obliegt die mittelbare Aufsicht über das
 Volksschulangebot der Einwohnergemeinde.
+
 2
 
 Er hat insbesondere folgende Aufgaben:
@@ -1854,25 +2041,23 @@ kann;
 c. den Erlass eines Reglements über die Musikschulen gemäss Art. 44
 dieses Gesetzes.
 Art. 125
-1
 
 Schulrat
 
+1
+
 Der Schulrat besteht aus mindestens fünf Mitgliedern und wird auf eine
 Amtsdauer von vier Jahren gewählt. Der Einwohnergemeinderat muss im
-
-Bildungsgesetz
-
-410.1
-
 Schulrat vertreten sein. Die Schulleitung hat mit beratender Stimme Einsitz
 im Schulrat.
+
 2
 
 Der Schulrat hat die unmittelbare Aufsicht über das Volksschulangebot der
 Einwohnergemeinde. Er ist für die strategischen Belange der Schule und für
 alle Massnahmen zuständig, deren Anordnung nicht andern Organen
 übertragen ist.
+
 3
 
 Dem Schulrat obliegt:
@@ -1886,6 +2071,15 @@ e. die Zuteilung der finanziellen Mittel, über welche die Schulleitung
 verfügen kann;
 f. die Aufsicht über die Einhaltung der Schulpflicht gemäss Art. 56 Abs. 3
 dieses Gesetzes;
+14
+
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 7.e.)
+
+Bildungsgesetz
+
+410.1
+
 g. der Entscheid über die Entlassung aus der Schulpflicht gemäss Art. 56
 Abs. 4 dieses Gesetzes;
 h. die Bewilligung des Schulbesuchs in einer andern Gemeinde gemäss
@@ -1915,6 +2109,7 @@ Belange der Schule zuständig. Unter dem Vorbehalt der Zuständigkeit des
 Schulrats ist sie für die pädagogische, betriebliche und personelle Leitung,
 Führung und Entwicklung der Schule verantwortlich. Sie vertritt die Schule
 im Rahmen ihrer Zuständigkeit nach aussen.
+
 2
 
 Sie ist insbesondere zuständig für:
@@ -1933,16 +2128,11 @@ dieses Gesetzes,
 k. die Festlegung der täglichen Unterrichtszeiten gemäss Art. 65 Abs. 2
 dieses Gesetzes.
 
-Bildungsgesetz
-
-410.1
-
 VIII. Rechtsschutz und Strafbestimmungen
 Art. 128
+1
 
 Rechtsmittel
-
-1
 
 Beschwerden gegen Verfügungen sind zu richten:
 a. an die Schulleitung bzw. das Rektorat, falls sich die Beschwerde gegen
@@ -1954,18 +2144,25 @@ c. an das zuständige Departement, falls sich die Beschwerde gegen den
 Schulrat bzw. das zuständige Amt richtet;
 d. an den Regierungsrat, falls sich die Beschwerde gegen den
 Einwohnergemeinderat bzw. das zuständige Departement richtet.
+
+Bildungsgesetz
+
+410.1
+
 2
+
 Beschwerden gegen Verfügungen in Disziplinarfällen und betreffend die
 Zuteilung der Schülerinnen und Schüler sowie Studierenden in die Klassen
-werden vom zuständigen Departement entschieden.13
+werden vom zuständigen Departement entschieden.15
+
 3
 
 Die von einer Verfügung betroffenen Studierenden haben neben den
 Erziehungsberechtigten, ungeachtet ihrer Handlungsfähigkeit, ein selbstständiges Beschwerderecht.
-4
 
-Im Übrigen gelten die Bestimmungen des Staatsverwaltungsgesetzes14 und
-der Verwaltungsverfahrensverordnung15.
+4
+Im Übrigen gelten die Bestimmungen des Staatsverwaltungsgesetzes16 und
+der Verwaltungsverfahrensverordnung17.
 
 Art. 129
 
@@ -1975,19 +2172,21 @@ Strafbestimmungen
 
 Vorsätzliche Widerhandlungen gegen dieses Gesetz sowie darauf
 gestützte Erlasse und Verfügungen werden mit Busse bestraft. Strafbar ist
-insbesondere das unerlaubte Fernbleiben vom obligatorischen Schulunterricht.16
+insbesondere das unerlaubte Fernbleiben vom obligatorischen Schulunterricht.18
+
 2
 
 Strafbar sind die Erziehungsberechtigten, die selber gegen das Gesetz
 verstossen oder das Kind zu einer Widerhandlung veranlasst haben.
+
 3
 
-Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung17.
+Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung19.
 
 4
 
 Von jedem rechtskräftigen Strafurteil gestützt auf Art. 62 oder 63 des
-Berufsbildungsgesetzes18 ist dem zuständigen Departement eine Kopie
+Berufsbildungsgesetzes20 ist dem zuständigen Departement eine Kopie
 zuzustellen.
 
 IX. Übergangs- und Schlussbestimmungen
@@ -1995,7 +2194,7 @@ Art. 130
 
 Änderung des Finanzausgleichsgesetzes
 
-Das Finanzausgleichsgesetz vom 26. September 199319 wird wie folgt
+Das Finanzausgleichsgesetz vom 26. September 199321 wird wie folgt
 geändert:
 a. Art. 1
 Grundsatz
@@ -2012,13 +2211,7 @@ a. durch jährliche Beiträge des Kantons in der Höhe von 4,1 Prozent des
 Nettoertrags der Staatssteuern des Vorjahrs samt Nebensteuern;
 b. durch Beiträge der Einwohnergemeinden, deren Steuerkraft mehr als
 130 Prozent des Mittels aller Gemeinden beträgt.
-
-Bildungsgesetz
-
-410.1
-
 2
-
 Der Lastenausgleich wird finanziert durch die jährlichen Beiträge des
 Kantons in der Höhe von 1,8 Prozent des Nettoertrags der Staatssteuern
 des Vorjahrs samt Nebensteuern, mindestens aber mit 1,5 Millionen
@@ -2027,6 +2220,27 @@ c. Art. 3 Sachüberschrift: Verteilung des Ressourcenausgleichs
 d. Art. 3 Abs. 2
 Für die Verteilung wird auf die Finanzkraft der Einwohnergemeinden
 abgestellt, die sich nach der Steuerkraft und der Steuerbelastung
+15
+16
+17
+18
+19
+20
+21
+
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 7.f.)
+GDB 130.1
+GDB 133.21
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 7.)
+GDB 320.11
+SR 412.10
+GDB 630.1
+
+Bildungsgesetz
+
+410.1
+
 bemisst. Die Gewichtung der Bemessungskriterien regelt der Kantonsrat
 durch Verordnung. Einwohnergemeinden, deren Steuerbelastung unter
 dem Durchschnitt aller Gemeinden liegt, erhalten aus dem
@@ -2049,7 +2263,7 @@ Art. 131
 
 Änderung der Finanzausgleichsverordnung
 
-Die Finanzausgleichsverordnung vom 15. Oktober 199320 wird wie folgt
+Die Finanzausgleichsverordnung vom 15. Oktober 199322 wird wie folgt
 geändert:
 a. Art. 3a
 Normaufwand und Normsteuerertrag
@@ -2088,11 +2302,6 @@ verbindlich erklärten Bestimmungen und Abschreibungssätze für die
 ordentlichen Abschreibungen auf Investitionen, Anschaffungen und
 Beitragsleistungen anzuwenden. Zusätzliche Abschreibungen und
 Rückstellungen sind gesondert auszuweisen.
-
-Bildungsgesetz
-
-410.1
-
 e. Art. 7 Abs. 1
 1
 Der Regierungsrat kann Finanzausgleichsbeiträge kürzen, wenn gegen
@@ -2101,7 +2310,16 @@ verstossen wird.
 f. Art. 8 Abs. 2
 2
 Die kantonale Finanzkontrolle überwacht die einheitliche Rechnungsführung der Einwohnergemeinden.
+
+22
+
+GDB 630.11
+
+Bildungsgesetz
+
 Art. 132
+
+410.1
 
 Übergangsbestimmungen
 
@@ -2109,35 +2327,56 @@ Art. 132
 
 Die allfällige Anpassung von Anstellungsverträgen gemäss Art. 26 dieses
 Gesetzes hat bis 1. August 2007 zu erfolgen.
+
 2
 
 Das 10. Schuljahr (schulisches Brückenangebot) bleibt bis und mit
 Schuljahr 2006/2007 Aufgabe der Einwohnergemeinde.
+
 3
 
 Die nachfolgenden Verordnungen bleiben in Kraft, bis sie durch
 Ausführungsbestimmungen gemäss diesem Gesetz abgelöst und ausser
 Kraft gesetzt werden:
-a. die Verordnung über die Kantonsschule vom 11. Oktober 198421,
+a. die Verordnung über die Kantonsschule vom 11. Oktober 198423,
 b. die Vollziehungsverordnung zur Bundesgesetzgebung über die
-Berufsbildung vom 8. September 199522,
+Berufsbildung vom 8. September 199524,
 c. die Verordnung über den kantonalen Sprachheildienst vom 21. Juli
-197223,
+197225,
 d. die Verordnung über den schulpsychologischen Dienst vom 26. März
-198724,
-e. die Verordnung über die Kantonsbibliothek vom 7. September 197825.
+198726,
+e. die Verordnung über die Kantonsbibliothek vom 7. September 197827.
 Art. 133
 
 Aufhebung bisherigen Rechts
 
-Das Gesetz über Schule und Bildung vom 28. Mai 197826 wird aufgehoben.
+Das Gesetz über Schule und Bildung vom 28. Mai 197828 wird aufgehoben.
 Art. 134
 
 Inkrafttreten und Referendum
 
 Das Gesetz, ausgenommen Art. 30 Abs. 2, tritt am 1. August 2006 in Kraft.
 Der Regierungsrat bestimmt, wann Art. 30 Abs. 2 in Kraft tritt. Das Gesetz
-unterliegt dem fakultativen Referendum.27
+unterliegt dem fakultativen Referendum.29
+
+23
+24
+25
+26
+27
+28
+29
+
+LB XIX, 61 (GDB 414.21)
+LB XXIII, 427 (GDB 416.11)
+LB XIV, 110 (GDB 410.61)
+LB XX, 18 (GDB 410.71
+LB XVI, 200 (GDB 451.51)
+LB XVI, 121, XX, 96, XXII, 126, XXIV, 76, XXIV, 320, XXV, 410, ABI 2001, 845,
+ABI 2001 Anhang, 48
+Der Kantonsrat beschloss gestützt auf Art. 59 Abs. 2 KV das Behördenreferendum;
+das Bildungsgesetz wurde an der Volksabstimmung vom 21. Mai 2006 angenommen
+(ABl 2006, 779)
 
 Bildungsgesetz
 
@@ -2172,93 +2411,16 @@ Vollzeitausbildungen
 
 Gymnasialbildung
 
+Sonderschule
+Musikschule
+
 Höhere
 Berufs- und
 Fachschulbildung
 
 Fachhochschulbildung
 
-Weiterbildung
-
 Universitäre
 Hochschulbildung
 
-Sonderschule
-Musikschule
-
-1
-
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-
-ABl 2006, Anhang (Abstimmungsvorlage vom 21. Mai 2006, S. 37) und 806; geändert
-durch das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
-(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
-420), und die Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie
-sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom
-25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987)
-GDB 101
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (A. Gesetze: Ziff. 7.a.)
-SR 210
-GDB 410.4
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (A. Gesetze: Ziff. 7.b.)
-SR 831.20
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (A. Gesetze: Ziff. 7.c.)
-SR 413.11
-SR 412.10
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (A. Gesetze: Ziff. 7.d.)
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (A. Gesetze: Ziff. 7.e.)
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (A. Gesetze: Ziff. 7.f.)
-GDB 130.1
-GDB 133.21
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 7.)
-GDB 320.11
-SR 412.10
-GDB 630.1
-GDB 630.11
-LB XIX, 61 (GDB 414.21)
-LB XXIII, 427 (GDB 416.11)
-LB XIV, 110 (GDB 410.61)
-
-Bildungsgesetz
-
-24
-25
-26
-27
-
-410.1
-
-LB XX, 18 (GDB 410.71
-LB XVI, 200 (GDB 451.51)
-LB XVI, 121, XX, 96, XXII, 126, XXIV, 76, XXIV, 320, XXV, 410, ABI 2001, 845,
-ABI 2001 Anhang, 48
-Der Kantonsrat beschloss gestützt auf Art. 59 Abs. 2 KV das Behördenreferendum;
-das Bildungsgesetz wurde an der Volksabstimmung vom 21. Mai 2006 angenommen
-(ABl 2006, 779)
+Weiterbildung
