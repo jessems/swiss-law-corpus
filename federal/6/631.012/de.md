@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100701-de-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Juli 2010)
+vom 4. April 2007 (Stand am 1. August 2010)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -737,8 +737,8 @@ EFD vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008
 (AS 2009 6509), vom 23. Dez. 2009 (AS 2010 67), vom 29. Jan. 2010 (AS 2010 531),
 vom 23. Febr. 2010 (AS 2010 881), vom 30. März 2010 (AS 2010 1497), vom
 28. April 2010 (AS 2010 2053), vom 26. Mai 2010 (AS 2010 2211), der V des EFD vom
-26. Mai 2010 (AS 2010 2307) und der OZD vom 29. Juni 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2961).
+26. Mai 2010 (AS 2010 2307), der OZD vom 29. Juni 2010 (AS 2010 2961) und vom
+29. Juli 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3443).
 SR 632.10 Anhang
 
 631.012
@@ -1277,8 +1277,8 @@ brutto
 2.50
 frei
 4.––
-10.50
-8.50
+10.––
+8.––
 20.—
 20.—
 20.—

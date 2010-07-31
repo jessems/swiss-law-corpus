@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100701-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er juillet 2010)
+du 4 avril 2007 (Etat le 1er août 2010)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -778,8 +778,8 @@ du 25 mars 2009 (RO 2009 1507), du 29 avril 2009 (RO 2009 1837), du 27 mai 2009
 (RO 2009 5691), du 25 nov. 2009 (RO 2009 6509), du 23 déc. 2009 (RO 2010 67),
 du 29 janv. 2010 (RO 2010 531), du 23 fév. 2010 (RO 2010 881), du 30 mars 2010,
 (RO 2010 1497), du 28 avril 2010 (RO 2010 2053), du 26 mai 2010 (RO 2010 2211), du
-DFF du 26 mai 2010 (RO 2010 2307) et de la DGD du 29 juin 2010, en vigueur depuis le
-1er juillet 2010 (RO 2010 2961).
+DFF du 26 mai 2010 (RO 2010 2307), de la DGD du 29 juin 2010 (RO 2010 2961) et du
+29 juillet 2010, en vigueur depuis le 1er août 2010 (RO 2010 3443).
 RS 632.10 annexe
 
 11
@@ -1292,9 +1292,9 @@ exempt
 
 4.—
 
-10.50
+10.—
 
-8.50
+8.—
 
 20.—
 20.—
