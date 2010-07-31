@@ -4,8 +4,8 @@ sr: "0.784.405.226.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/902"
 title: "Accordo dell' 11 ottobre 2007 tra la Confederazione Svizzera e la Comunità europea nel settore audiovisivo che stabilisce le modalità e le condizioni della partecipazione della Confederazione Svizzera al programma comunitario MEDIA 2007 (con all. e atto finale)"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/902/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-902-20070901-it-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/902/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-902-20100801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,40 +20,46 @@ partecipazione della Confederazione Svizzera al programma
 comunitario MEDIA 2007
 Concluso l’11 ottobre 2007
 Applicato provvisoriamente dal 1° settembre 2007
+Approvato dall'Assemblea federale il 12 giugno 20091
+Entrato in vigore il 1° agosto 20102
 
-(Stato 1° settembre 2007)
+(Stato 1° agosto 2010)
 
 La Confederazione Svizzera,
 in seguito denominata «Svizzera», da una parte,
 e
-La Comunità europea,
+La Comunità europea3,
 in seguito denominata «Comunità», dall’altra,
 in seguito denominate «parti contraenti»,
 considerando che la Comunità ha istituito, conformemente alla decisione n.
-1718/2006/CE del Parlamento europeo e del Consiglio, del 15 novembre 20061,
+1718/2006/CE del Parlamento europeo e del Consiglio, del 15 novembre 20064,
 relativa all’attuazione di un programma di sostegno al settore audiovisivo europeo
 (MEDIA 2007) (di seguito «decisione che istituisce il programma MEDIA 2007»),
 un programma di sostegno al settore audiovisivo europeo;
 considerando che l’articolo 8 della decisione che istituisce il programma MEDIA
 2007 prevede, a determinate condizioni, la partecipazione di paesi terzi parti della
-convenzione del Consiglio d’Europa sulla televisione transfrontaliera2, diversi dagli
+convenzione del Consiglio d’Europa sulla televisione transfrontaliera5, diversi dagli
 Stati EFTA membri dell’accordo SEE e dai paesi candidati all’adesione all’Unione
 europea sulla base di stanziamenti supplementari e di procedure specifiche da concordare tra le parti interessate;
 considerando che in base alla predetta disposizione l’apertura del programma ai
 predetti paesi terzi è subordinata a un esame preliminare della compatibilità della
 loro legislazione nazionale con l’acquis comunitario in materia;
 considerando che la Svizzera ha partecipato ai programmi MEDIA Plus e MEDIA
-Formazione, scaduti il 31 dicembre 20063;
+Formazione, scaduti il 31 dicembre 20066;
 considerando che la Svizzera si è impegnata a integrare il quadro legislativo nazionale al fine di assicurare il livello richiesto di compatibilità con l’aquis comunitario;
 considerando, pertanto, che alla data di entrata in vigore del presente accordo la
-Svizzera soddisfa le condizioni di partecipazione fissate dall’articolo 8 della decisione che istituisce il programma MEDIA 2007;
-
-RU 2007 6953
+RU 2007 6953; FF 2007 6067, 2008 7853
 1
-GU L 327 del 24.11.2006, pag. 12.
+RU 2010 3497
 2
-RS 0.784.405
+RU 2010 3499
 3
+Ora: Unione europea
+4
+GU L 327 del 24.11.2006, pag. 12.
+5
+RS 0.784.405
+6
 [RU 2006 1041]
 
 1
@@ -62,6 +68,7 @@ RS 0.784.405
 
 Telecomunicazioni
 
+Svizzera soddisfa le condizioni di partecipazione fissate dall’articolo 8 della decisione che istituisce il programma MEDIA 2007;
 considerando, in particolare, che una cooperazione tra la Comunità europea e la
 Svizzera intesa a perseguire gli obiettivi fissati per il programma MEDIA 2007 nel
 contesto di attività di cooperazione transnazionale in cui cooperino la Comunità e la
@@ -104,10 +111,9 @@ MEDIA 2007.
 3. Al fine di garantire la dimensione comunitaria del programma, tutti i progetti e
 tutte le attività che richiedono un partenariato europeo, per essere ammissibili al
 sostegno finanziario della Comunità devono includere almeno un partner proveniente da uno degli Stati membri della Comunità. Gli altri progetti e le altre azioni devono presentare una chiara dimensione europea e comunitaria.
-
 2
 
-Partecipazione al programma comunitario MEDIA 2007 - Acc . con la CE
+Partecipazione al programma comunitario MEDIA 2007. Acc . con la CE
 
 Art. 4
 
@@ -208,7 +214,7 @@ sostegno al settore audiovisivo europeo, l’accordo potrà essere prorogato o r
 12 mesi dopo la data della notifica. I progetti e le attività in corso al momento del
 4
 
-Partecipazione al programma comunitario MEDIA 2007 - Acc . con la CE
+Partecipazione al programma comunitario MEDIA 2007. Acc . con la CE
 
 0.784.405.226.8
 
@@ -257,7 +263,7 @@ Libertà di ricezione e di ritrasmissione di trasmissioni televisive
 1. La Svizzera garantisce libertà di ricezione e di ritrasmissione nel suo territorio
 delle trasmissioni televisive soggette alla giurisdizione di uno Stato membro della
 Comunità, determinata conformemente alla direttiva n. 89/552/CEE del Consiglio,
-del 3 ottobre 19894, relativa al coordinamento di determinate disposizioni legislative, regolamentari e amministrative degli Stati Membri concernenti l’esercizio delle
+del 3 ottobre 19897, relativa al coordinamento di determinate disposizioni legislative, regolamentari e amministrative degli Stati Membri concernenti l’esercizio delle
 attività televisive (di seguito «direttiva televisione senza frontiere») secondo le
 modalità seguenti:
 La Svizzera conserva il diritto di:
@@ -294,14 +300,14 @@ frontiere».
 senza frontiere», la Svizzera notifica alla Commissione europea le misure adottate o
 che intende adottare in materia.
 
-4
+7
 
 6
 
 GU L 298 del 17.10.1989, pag. 23. Direttiva modificata dalla direttiva n. 97/36/CE del
 Parlamento europeo e del Consiglio (GU L 202 del 30.07.1997, pag. 60).
 
-Partecipazione al programma comunitario MEDIA 2007 - Acc . con la CE
+Partecipazione al programma comunitario MEDIA 2007. Acc . con la CE
 
 Art. 3
 
@@ -321,9 +327,9 @@ Prima del 30 novembre 2009, restano applicabili le disposizioni dell’articolo 
 dell’allegato II, dell’accordo del 26 ottobre 2004 tra la Confederazione Svizzera e la
 Comunità europea nel settore audiovisivo che stabilisce modalità e condizioni della
 partecipazione della Confederazione Svizzera ai programmi comunitari MEDIA
-Plus e MEDIA Formazione5.
+Plus e MEDIA Formazione8.
 
-5
+8
 
 GU L 90 del 28.03.2006, pag. 22.
 
@@ -372,8 +378,8 @@ Anno 2013
 2.
 
 Il regolamento (CE, Euratom) n. 1605/2002 del Consiglio, del 25 giugno
-20026, che stabilisce il regolamento finanziario applicabile al bilancio generale delle Comunità europee e il regolamento (CE, Euratom) n. 2342/2002
-della Commissione, del 23 dicembre 20027, recante modalità d’esecuzione
+20029, che stabilisce il regolamento finanziario applicabile al bilancio generale delle Comunità europee e il regolamento (CE, Euratom) n. 2342/2002
+della Commissione, del 23 dicembre 200210, recante modalità d’esecuzione
 del regolamento (CE, Euratom) n. 1605/2002 del Consiglio si applicano, in
 particolare, alla gestione del contributo della Svizzera.
 
@@ -396,18 +402,18 @@ pagamento del contributo darà luogo a un pagamento di interessi, da parte
 della Svizzera, sull’importo dovuto a decorrere dalla data di scadenza. Il tasso di interesse è pari al tasso applicato alla data della scadenza dalla Banca
 centrale europea per le sue operazioni in euro, maggiorato di 3,5 punti percentuali.
 
-6
-7
+9
+10
 
 8
 
-GU L 248 del 16.09.2002, pag. 1 Regolamento modificato dal regolamento (CE,
-Euratom) n. 1995/2006, del 13 dicembre 2006 (GU L 390 del 30.12.2006, pag. 1).
-GU L 357 del 31.12.2002, pag. 1. Regolamento modificato dal regolamento (CE,
-Euratom) n. 478/2007 della Commissione, del 23 apr. 2007 (GU L 111 del 28.04.2007,
-pag. 13).
+GU L 248 del 16.09.2002, pag. 1 Regolamento modificato dal regolamento
+(CE, Euratom) n. 1995/2006, del 13 dicembre 2006 (GU L 390 del 30.12.2006, pag. 1).
+GU L 357 del 31.12.2002, pag. 1. Regolamento modificato dal regolamento
+(CE, Euratom) n. 478/2007 della Commissione, del 23 apr. 2007 (GU L 111 del
+28.04.2007, pag. 13).
 
-Partecipazione al programma comunitario MEDIA 2007 - Acc . con la CE
+Partecipazione al programma comunitario MEDIA 2007. Acc . con la CE
 
 0.784.405.226.8
 Allegato III
@@ -449,10 +455,10 @@ Controlli sul posto
 
 1. Nel quadro dell’accordo, la Commissione (e l’OLAF) è autorizzata ad effettuare
 sul territorio svizzero controlli e verifiche sul posto, conformemente al regolamento
-(Euratom, CE) n. 2185/96 del Consiglio, dell’11 novembre 19968, relativo ai controlli e alle verifiche sul posto effettuati dalla Commissione ai fini della tutela degli
+(Euratom, CE) n. 2185/96 del Consiglio, dell’11 novembre 199611, relativo ai controlli e alle verifiche sul posto effettuati dalla Commissione ai fini della tutela degli
 interessi finanziari delle Comunità europee contro le frodi e altre irregolarità.
 
-8
+11
 
 GU L 292 del 15.11.1996, pag. 2.
 
@@ -510,11 +516,11 @@ n. 1605/2002, al regolamento (CE, Euratom) n. 2342/2002 e al regolamento (CE,
 
 10
 
-Partecipazione al programma comunitario MEDIA 2007 - Acc . con la CE
+Partecipazione al programma comunitario MEDIA 2007. Acc . con la CE
 
 0.784.405.226.8
 
-Euratom) n. 2988/95 del Consiglio, del 18 dicembre 19959, relativo alla protezione
+Euratom) n. 2988/95 del Consiglio, del 18 dicembre 199512, relativo alla protezione
 degli interessi finanziari delle Comunità europee.
 Art. 7
 
@@ -532,7 +538,7 @@ della Corte di giustizia delle Comunità europee e del Tribunale di primo grado
 pronunciate in virtù di una clausola compromissoria hanno forza esecutiva alle
 stesse condizioni.
 
-9
+12
 
 GU L 312 del 23.12.1995, pag. 1.
 
@@ -574,7 +580,7 @@ Alvaro Mendonça E Moura
 
 12
 
-Partecipazione al programma comunitario MEDIA 2007 - Acc . con la CE
+Partecipazione al programma comunitario MEDIA 2007. Acc . con la CE
 
 0.784.405.226.8
 
@@ -586,7 +592,7 @@ dell’accordo, sia in altre sedi, ove si dimostri opportuno e necessario. Le du
 dichiarano che in questo spirito i rappresentanti della Svizzera potranno essere
 invitati a riunioni organizzate a margine delle riunioni del «comitato di contatto»
 istituito dalla direttiva 97/36/CE del Parlamento europeo e del Consiglio, del
-30 giugno 199710, che modifica la direttiva 89/552/CE del Consiglio relativa al
+30 giugno 199713, che modifica la direttiva 89/552/CE del Consiglio relativa al
 coordinamento di determinate disposizioni legislative, regolamentari e amministrative degli Stati Membri concernenti l’esercizio delle attività televisive.
 
 Dichiarazione comune delle parti contraenti sull’adeguamento
@@ -607,7 +613,7 @@ Dichiarazione del Consiglio sull’allegato I dell’accordo
 Ai fini del corretto funzionamento del presente accordo:
 i)
 
-10
+13
 
 in conformità all’impegno assunto dalla Svizzera in merito alla libertà di
 ricezione e di ritrasmissione di trasmissioni televisive, le emittenti televisive
