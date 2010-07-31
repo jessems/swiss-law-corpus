@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "411.214"
 title: "Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/107760/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/107763/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20373"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Generalist) oder in einem breiten Spektrum der Fachbereiche (Fächergruppenlehre
 BGS 411.2
 
 1
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 8. 2010 – 11
 
 411.214
 2. Kapitel
@@ -127,7 +127,7 @@ Hochschulen (Passerellenreglement) vom 4. März 2004.
 2)
 
 3
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 8. 2010 – 11
 
 411.214
 3
@@ -201,7 +201,7 @@ Wenn eine Ausbildung als Fächergruppenlehrkraft ausgewiesen wird, so
 ist die Inhaberin oder der Inhaber eines anerkannten Diploms berechtigt, sich
 als «diplomierte Fächergruppenlehrerin für die …stufe (EDK)», «diplomierter Fächergruppenlehrer für die …stufe (EDK)», zu bezeichnen.
 5
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 8. 2010 – 11
 
 411.214
 3
@@ -260,30 +260,14 @@ Art. 15
 Verzeichnis
 Die EDK führt ein Verzeichnis der anerkannten Diplome.
 
-4. Kapitel
-
-Anerkennung von ausländischen Diplomen
-Art. 16
-Die EDK kann ausländische Diplome nach den Grundsätzen dieses
-Reglementes und unter Berücksichtigung von internationalem Recht anerkennen.
-2
-Sie kann dafür Anpassungslehrgänge, Eignungsprüfungen oder eine zusätzliche Berufserfahrung vorschreiben.
-3
-Für das Verfahren gilt sinngemäss das 3. Kapitel dieses Reglementes.
-4
-Der Vorstand der EDK kann einzelne Kompetenzen an die Anerkennungskommission oder an deren Geschäftsstelle delegieren.
-1
-
+4. Kapitel1)
+Art. 161)
 5. Kapitel
 
 Rechtsmittel
 Art. 17
 Gegen Entscheide der Anerkennungsbehörde stehen als Rechtsmittel die
 staatsrechtliche Klage bzw. die staatsrechtliche Beschwerde an das Bundesgericht zur Verfügung (Art. 10 Diplomvereinbarung).
-7
-2. A. – 1. 1. 2010 – 9
-
-411.214
 6. Kapitel
 
 Schlussbestimmungen
@@ -296,6 +280,14 @@ Kantonale oder kantonal anerkannte Diplome,
 a) die vor Inkrafttreten dieses Reglementes ausgestellt wurden;
 b) die in einer Übergangsfrist von zehn Jahren nach Inkrafttreten dieses
 Reglementes ausgestellt werden;
+1)
+
+Aufgehoben durch Änderung vom 27. Okt. 2006 (GS 30, 513); in Kraft am 1. Jan. 2010.
+
+7
+2. A. – 1. 8. 2010 – 11
+
+411.214
 gelten nach der Anerkennung der ersten Lehrdiplome gemäss diesem
 Reglement ebenfalls als anerkannt.
 2
@@ -321,13 +313,6 @@ der Änderungen vom 28. Oktober 2005 mit Diplomstudien nach bisherigem
 Recht beginnen.
 2
 Sofern die hochschulinternen Regelungen dies vorsehen, können Studierende, die ihr Studium nach bisherigem Recht begonnen haben, dieses
-1)
-
-8
-
-Fassung gemäss Änderung vom 28. Okt. 2005 (GS 30, 279); in Kraft am 1. Jan. 2006.
-
-411.214
 nach bisherigem Recht beenden. Die Hochschulen können eine Überführung
 in Studiengänge nach neuem Recht vorsehen, wobei den Studierenden, die
 nach bisherigem Recht begonnen haben, aus einem Wechsel keine Nachteile
@@ -339,6 +324,13 @@ Anerkennungsgesuche, die gemäss bisherigem Recht eingereicht wurden, werden ges
 2
 Anerkennungsgesuche, die bis spätestens zwei Jahre nach dem In-KraftTreten der Änderungen vom 28. Oktober 2005 eingereicht werden, werden
 auf Antrag nach bisherigem Recht beurteilt.
+1)
+
+8
+
+Fassung gemäss Änderung vom 28. Okt. 2005 (GS 30, 279); in Kraft am 1. Jan. 2006.
+
+411.214
 3
 Die Entscheide gemäss Absatz 1 und 2 enthalten Hinweise bezüglich der
 im Hinblick auf eine Anpassung an das neue Recht zu vollziehenden Änderungen.
@@ -346,6 +338,7 @@ im Hinblick auf eine Anpassung an das neue Recht zu vollziehenden Änderungen.
 Anerkennungsgesuche, die mehr als zwei Jahre nach In-Kraft-Treten der
 Änderungen vom 28. Oktober 2005 eingereicht werden, werden nach neuem
 Recht beurteilt.
+
 Art. 221)
 Überprüfung der Anerkennungsentscheide
 1
@@ -357,6 +350,7 @@ Ergibt die Überprüfung, dass die geänderten Studiengänge dem neuen
 Recht entsprechen, beantragt die Anerkennungskommission beim Vorstand
 die Bestätigung des Anerkennungsentscheids. Ergibt die Überprüfung, dass
 die Anpassungen ungenügend sind, wird der Bestätigungsentscheid mit Auflagen verknüpft.
+
 3. Abschnitt
 Inkrafttreten
 Art. 23
@@ -370,4 +364,4 @@ Es ist auf alle Kantone anwendbar, die der Diplomvereinbarung beigetreten sind.
 Fassung gemäss Änderung vom 28. Okt. 2005 (GS 30, 279); in Kraft am 1. Jan. 2006.
 
 9
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 8. 2010 – 11
