@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/518_518_518"
 title: "Verordnung vom 11. Dezember 1995 über das öffentliche Beschaffungswesen (VöB)"
 short: "VöB"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/518_518_518/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-518_518_518-20100101-de-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/518_518_518/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-518_518_518-20100801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 172.056.11
 
 (VöB)1
-vom 11. Dezember 1995 (Stand am 1. Januar 2010)
+vom 11. Dezember 1995 (Stand am 1. August 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absätze 2 und 3, 7 Absatz 2, 10 Absatz 3,
@@ -150,7 +150,7 @@ Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
 Eingefügt durch Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
 (AS 2002 886).
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 c.
 
@@ -293,7 +293,7 @@ entsprechende Gesetzesartikel nicht im Verordnungstext erwähnt ist.
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 172.056.11
 
@@ -415,7 +415,7 @@ erhalten.
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 172.056.11
 
@@ -557,7 +557,7 @@ Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 172.056.11
 
@@ -722,7 +722,7 @@ Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 172.056.11
 
@@ -864,7 +864,7 @@ Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 Art. 21a37
 
@@ -1014,7 +1014,7 @@ Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 3.
 4.
@@ -1162,7 +1162,7 @@ Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 a.
 
@@ -1296,7 +1296,9 @@ Art. 3253
 Geltungsbereich
 
 Den Bestimmungen dieses Kapitels unterstehen:
-a.
+a.54 die dem Gesetz unterstellten Auftraggeberinnen, die Verwaltungseinheiten
+der zentralen und der dezentralen Bundesverwaltung nach den Artikeln 7
+und 7a Absatz 1 der Regierungs- und Verwaltungsorganisationsverordnung
 
 50
 
@@ -1307,9 +1309,6 @@ a.
 
 18
 
-sämtliche Behörden und Verwaltungseinheiten nach Artikel 6 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 199854,
-die Post- und die Automobildienste der Schweizerischen Post sowie die Auftraggeberinnen nach Artikel 2a: für Aufträge, die:
-
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
@@ -1318,18 +1317,16 @@ Fassung gemäss Ziff. II 5 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2779).
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
-SR 172.010.1
+Fassung gemäss Anhang 3 Ziff. 2 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
 
-Öffentliches Beschaffungswesen - V
-
-1.
-2.
+Öffentliches Beschaffungswesen. V
 
 172.056.11
 
-unter den Schwellenwerten nach Artikel 6 des Gesetzes oder nach Artikel 2a Absatz 3 dieser Verordnung liegen, oder
-aus anderen Gründen nicht unter das Gesetz fallen;
-
+vom 25. November 199855 sowie die Schweizerische Post bei Beschaffungen für ihre Post- und Automobildienste: für Aufträge, die:
+1. unter den Schwellenwerten nach Artikel 6 des Gesetzes oder nach Artikel 2a Absatz 3 dieser Verordnung liegen, oder
+2. aus anderen Gründen nicht unter das Gesetz fallen;
 b.
 
 die Rüstungsbetriebe: für öffentliche Aufträge, die der Verordnung, nicht
@@ -1349,7 +1346,7 @@ Anbieterinnen nur insoweit berücksichtigt werden, als schweizerischen Anbietern
 und Anbieterinnen im betreffenden Staat Gegenrecht gewährt wird.
 2 Vom Gegenrechtsprinzip ausgenommen sind die Beschaffungen im Rahmen des
 
-Alpentransit-Beschlusses vom 4. Oktober 199155.
+Alpentransit-Beschlusses vom 4. Oktober 199156.
 3 Das SECO informiert die Beschaffungsstellen periodisch darüber, inwieweit die
 
 Staaten Gegenrecht gewähren. Es beantwortet zudem entsprechende Anfragen von
@@ -1367,12 +1364,12 @@ oder im freihändigen Verfahren vergeben.
 2 Für die Vergaben im offenen oder im selektiven Verfahren gelten die Bestimmun-
 
 gen des Gesetzes und die Bestimmungen des 2. Kapitels dieser Verordnung mit
-Ausnahme von dessen 3. Abschnitt.56
+Ausnahme von dessen 3. Abschnitt.57
 3
 
 Für die Vergaben der Automobildienste der Schweizerischen Post und der SBB im
 offenen oder selektiven Verfahren gelten die Artikel 18 Absatz 2 des Gesetzes und
-Artikel 16 Absätze 5 und 6 dieser Verordnung.57
+Artikel 16 Absätze 5 und 6 dieser Verordnung.58
 
 Art. 35
 
@@ -1381,11 +1378,12 @@ Einladungsverfahren
 1 Im Einladungsverfahren bestimmt die Auftraggeberin, welche Anbieter und Anbie-
 
 terinnen sie ohne Ausschreibung direkt zur Angebotsabgabe einladen will.
-
 55
 56
 57
+58
 
+SR 172.010.1
 SR 742.104
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
@@ -1401,7 +1399,7 @@ Weisungen an die Verwaltung
 2 Sie muss wenn möglich mindestens drei Angebote einholen. Von diesen soll min-
 
 destens eines von einem ortsfremden Anbieter oder einer ortsfremden Anbieterin
-stammen.58
+stammen.59
 3 Im Einladungsverfahren können vergeben werden:
 
 a.
@@ -1413,16 +1411,16 @@ b.
 Liefer- und Dienstleistungsaufträge, die den Schwellenwert nach Artikel 6
 Absatz 1 Buchstaben a und b des Gesetzes nicht erreichen;
 
-c.59 die Liefer- und Dienstleistungsaufträge der Automobildienste der Schweizerischen Post, die den Schwellenwert nach Artikel 6 Absatz 1 Buchstabe d
+c.60 die Liefer- und Dienstleistungsaufträge der Automobildienste der Schweizerischen Post, die den Schwellenwert nach Artikel 6 Absatz 1 Buchstabe d
 des Gesetzes nicht erreichen;
-d.60 die Liefer- und Dienstleistungsaufträge nach Artikel 2a Absatz 2 Buchstabe a, die den Schwellenwert nach Artikel 2a Absatz 3 Buchstabe a nicht
+d.61 die Liefer- und Dienstleistungsaufträge nach Artikel 2a Absatz 2 Buchstabe a, die den Schwellenwert nach Artikel 2a Absatz 3 Buchstabe a nicht
 erreichen;
-e.61 die Liefer- und Dienstleistungsaufträge nach Artikel 2a Absatz 2 Buchstabe b, die den Schwellenwert nach Artikel 2a Absatz 3 Buchstabe b nicht
+e.62 die Liefer- und Dienstleistungsaufträge nach Artikel 2a Absatz 2 Buchstabe b, die den Schwellenwert nach Artikel 2a Absatz 3 Buchstabe b nicht
 erreichen;
-f.62 die Liefer- und Dienstleistungsaufträge nach Artikel 2a Absatz 2 Buchstabe c, die den Schwellenwert nach Artikel 2a Absatz 3 Buchstabe c nicht
+f.63 die Liefer- und Dienstleistungsaufträge nach Artikel 2a Absatz 2 Buchstabe c, die den Schwellenwert nach Artikel 2a Absatz 3 Buchstabe c nicht
 erreichen;
-g.63 die Bauaufträge, deren Wert 2 Millionen Franken nicht erreicht;
-h.64 die Bauaufträge nach Artikel 14.
+g.64 die Bauaufträge, deren Wert 2 Millionen Franken nicht erreicht;
+h.65 die Bauaufträge nach Artikel 14.
 Art. 36
 
 Freihändiges Verfahren
@@ -1431,8 +1429,7 @@ Freihändiges Verfahren
 2 Im Weiteren können Auftraggeberinnen einen Auftrag direkt und ohne Ausschrei-
 
 bung vergeben, wenn:
-a.65 der Auftrag im Rahmen von Artikel 3 Absatz 1 Buchstaben a–d und Absatz 2 des Gesetzes vergeben wird;
-58
+
 59
 60
 61
@@ -1457,27 +1454,26 @@ Eingefügt durch Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
 (AS 2002 886).
 Eingefügt durch Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
 (AS 2002 886).
-Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
-(AS 2002 886).
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 172.056.11
 
-b.66 ein Bau- oder Dienstleistungsauftrag den Wert von 150 000 Franken nicht
+a.66 der Auftrag im Rahmen von Artikel 3 Absatz 1 Buchstaben a–d und Absatz 2 des Gesetzes vergeben wird;
+b.67 ein Bau- oder Dienstleistungsauftrag den Wert von 150 000 Franken nicht
 erreicht;
-c.67 ein Lieferauftrag den Wert von 50 000 Franken nicht erreicht;
-d.68 zusätzliche Leistungen eines zuvor in einem Ausschreibungs- oder Einladungsverfahren vergebenen Auftrages beschafft werden und ein Anbieterwechsel aus wirtschaftlichen oder technischen Gründen nicht möglich ist
+c.68 ein Lieferauftrag den Wert von 50 000 Franken nicht erreicht;
+d.69 zusätzliche Leistungen eines zuvor in einem Ausschreibungs- oder Einladungsverfahren vergebenen Auftrages beschafft werden und ein Anbieterwechsel aus wirtschaftlichen oder technischen Gründen nicht möglich ist
 oder für die Auftraggeberin erhebliche Schwierigkeiten oder unverhältnismässige Kostensteigerungen zur Folge hätte;
 e.
 
-…69
+…70
 
-f.70 es sich um einen Auftrag nach Artikel 3 Absatz 1 Buchstabe e des Gesetzes
+f.71 es sich um einen Auftrag nach Artikel 3 Absatz 1 Buchstabe e des Gesetzes
 handelt und das freihändige Verfahren zum Erhalt von inländischen Unternehmen, die für die Landesverteidigung wichtig sind, unerlässlich ist.
 3 Werden Güter gemeinsam mit Dienstleistungen beschafft, so gilt der Schwellen-
 
-wert für die Güterbeschaffung.71
+wert für die Güterbeschaffung.72
 Art. 37
 
 Zuschlagskriterien
@@ -1489,7 +1485,7 @@ Art. 38
 Vertragsschluss
 
 Der Vertragsschluss richtet sich nach Artikel 29.
-Art. 3972
+Art. 3973
 
 Vergabeentscheide
 
@@ -1503,7 +1499,10 @@ nicht mit Beschwerde angefochten werden.
 70
 71
 72
+73
 
+Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
+(AS 2002 886).
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
@@ -1591,7 +1590,7 @@ b.
 beim Projektwettbewerb aus der gesamten Preissumme und dem geschätzten
 Wert der im Wettbewerbsprogramm definierten weiteren planerischen Leistung;
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 c.
 
@@ -1699,14 +1698,14 @@ dige beiziehen.
 4 Die Mitglieder des Preisgerichts sowie die beigezogenen Sachverständigen müssen
 
 von den am Wettbewerb teilnehmenden Anbietern und Anbieterinnen unabhängig
-sein. Die Ausstandsgründe nach den Artikel 22 und 23 des Bundesrechtspflegegesetzes vom 16. Dezember 194373 gelten analog. Mindestens die Hälfte der Fachpreisrichter und Fachpreisrichterinnen muss zudem von der Auftraggeberin unabhängig sein.
+sein. Die Ausstandsgründe nach den Artikel 22 und 23 des Bundesrechtspflegegesetzes vom 16. Dezember 194374 gelten analog. Mindestens die Hälfte der Fachpreisrichter und Fachpreisrichterinnen muss zudem von der Auftraggeberin unabhängig sein.
 5 Die Zusammensetzung des Preisgerichts samt Ersatzleuten sowie die von Anfang
 
-an beigezogenen Sachverständigen werden in der Ausschreibung und im Wettbewerbsprogramm bekanntgegeben.74
-
-73
+an beigezogenen Sachverständigen werden in der Ausschreibung und im Wettbewerbsprogramm bekanntgegeben.75
 
 74
+
+75
 
 24
 
@@ -1728,7 +1727,7 @@ AS 2006 1205 Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 Art. 51
 
@@ -1739,7 +1738,7 @@ Aufgaben des Preisgerichts
 1 Das Preisgericht genehmigt das Wettbewerbsprogramm und beurteilt die Wett-
 
 bewerbsarbeiten. Es dokumentiert die Beurteilung auf nachvollziehbare Weise. Es
-entscheidet über die Rangierung und die Vergabe der Preise.75
+entscheidet über die Rangierung und die Vergabe der Preise.76
 2 Es spricht zudem eine Empfehlung zuhanden der Auftraggeberin aus für die Ertei-
 
 lung eines weiteren planerischen Auftrages, eines Zuschlages oder für das weitere
@@ -1788,7 +1787,7 @@ Ansprüche aus den Wettbewerben
 
 a.
 
-75
+76
 
 eines Ideenwettbewerbs hat keinen Anspruch auf einen weiteren planerischen Auftrag;
 
@@ -1838,15 +1837,15 @@ Veröffentlichung
 Die Auftraggeberin teilt sämtlichen Teilnehmern und Teilnehmerinnen den Entscheid des Preisgerichts schriftlich mit und sorgt für eine angemessene Veröffentlichung des Wettbewerbsergebnisses in der Presse. Sie stellt die Wettbewerbsbeiträge
 mit der Veröffentlichung des Entscheides öffentlich aus.
 
-5. Kapitel: Organisation, Zuständigkeit und Überwachungsbehörde76
+5. Kapitel: Organisation, Zuständigkeit und Überwachungsbehörde77
 1. Abschnitt: …
-Art. 58 und 5977
-59a78
+Art. 58 und 5978
+59a79
 
-76
 77
-
 78
+
+79
 
 26
 
@@ -1854,22 +1853,22 @@ Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
 (AS 2002 886).
 Aufgehoben durch Art. 30 Abs. 2 Ziff. 1 der V vom 22. Nov. 2006 über die Organisation
 des öffentlichen Beschaffungswesens des Bundes, mit Wirkung seit 1. Jan 2007
-(SR 172.056.15).
+(AS 2006 5613).
 Eingefügt durch Ziff. I der V vom 30. Nov. 2001 (AS 2002 886). Aufgehoben durch
 Art. 30 Abs. 2 Ziff. 1 der V vom 22. Nov. 2006 über die Organisation des öffentlichen
-Beschaffungswesens des Bundes, mit Wirkung seit 1. Jan 2007 (SR 172.056.15).
+Beschaffungswesens des Bundes, mit Wirkung seit 1. Jan 2007 (AS 2006 5613).
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 172.056.11
 
-2. Abschnitt:79 …
-Art. 60−63
+2. Abschnitt:80 …
+Art. 6063
 
-3. Abschnitt: 80 …
-Art. 64−68
+3. Abschnitt: 81 …
+Art. 6468
 
-4. Abschnitt:81 Überwachungsbehörde
+4. Abschnitt:82 Überwachungsbehörde
 Art. 68a
 
 Kommission
@@ -1902,20 +1901,20 @@ Pflege der Beziehungen zu ausländischen Überwachungsbehörden im Rahmen der in
 die ihre Mitglieder ernannt haben, wahr:
 a.
 
-79
-
 80
 
 81
+
+82
 
 sie erteilt Ratschläge und vermittelt in Einzelfällen bei Streitigkeiten im Zusammenhang mit Geschäften gemäss Absatz 1;
 
 Aufgehoben durch Art. 30 Abs. 2 Ziff. 1 der V vom 22. Nov. 2006 über die Organisation
 des öffentlichen Beschaffungswesens des Bundes, mit Wirkung seit 1. Jan 2007
-(SR 172.056.15).
+(AS 2006 5613).
 Aufgehoben durch Art. 30 Abs. 2 Ziff. 1 der V vom 22. Nov. 2006 über die Organisation
 des öffentlichen Beschaffungswesens des Bundes, mit Wirkung seit 1. Jan 2007
-(SR 172.056.15).
+(AS 2006 5613).
 Eingefügt durch Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
 (AS 2002 886).
 
@@ -1956,7 +1955,7 @@ erteilenden Behörde verursacht wurden, die ihrer Überwachung unterstellt sind.
 3 Die Vertreter des Bundes in der Kommission haben keinen Vergütungsanspruch.
 
 6. Kapitel: Schlussbestimmungen
-Art. 6982
+Art. 6983
 
 Überwachung
 
@@ -1973,26 +1972,26 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-82
 83
 84
+85
 
 28
 
 a.
 
-die Submissionsverordnung vom 31. März 197183;
+die Submissionsverordnung vom 31. März 197184;
 
 b.
 
-die Einkaufsverordnung vom 8. Dezember 197584.
+die Einkaufsverordnung vom 8. Dezember 197585.
 
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
 [AS 1971 677, 1983 1518, 1993 2524]
 [AS 1975 2373, 1988 1206, 1993 2525]
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 Art. 72
 
@@ -2000,14 +1999,7 @@ Art. 72
 
 Änderung bisherigen Rechts
 
-1. Verordnung vom 3. Februar 199385 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen:
-Anhang 1
-Finanzdepartement
-hinzufügen:
-…
-2. Verordnung vom 1. Oktober 197386 über die Entschädigung für Kommissionsmitglieder, Experten und Beauftragte:
-Artikel 2
-Aufgehoben
+…86
 Art. 72a87
 
 Übergangsbestimmungen zur Änderung vom 30. November 2001
@@ -2039,17 +2031,12 @@ Art. 73
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
-85
 
 86
 87
 88
 
-[AS 1993 879 2079, 1996 518 Art. 72 Ziff. 1 1799, 1997 2823, 1998 665, 1999 1070
-Art. 28 Ziff. 2 3497, 2000 2847, 2001 2197 Anhang Ziff. II 4 2747 3294 Ziff. II 1 3597,
-2002 3635 4160 Art. 25, 2003 Ziff. II 3, 2004 2155 5267, 2005 Ziff. II 1. AS 2006 4705
-Ziff. I 5]
-[AS 1973 1559, 1989 50. AS 1996 1651 Art. 21 Bst. b]
+Die Änderungen können unter AS 1996 518 konsultiert werden.
 Eingefügt durch Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
 (AS 2002 886).
 Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
@@ -2125,7 +2112,7 @@ Eingefügt durch Ziff. II Abs. 1 der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 
 
 Kapitel 28
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 172.056.11
 
@@ -2300,7 +2287,7 @@ Kapitel 73
 
 32
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 172.056.11
 
@@ -2444,7 +2431,7 @@ Kapitel 98
 
 34
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 172.056.11
 
@@ -2563,7 +2550,7 @@ Ohne Schiedsgerichts- und Schlichtungsleistungen.
 
 172.056.11
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 Zentrale
 Produkteklassifikation
@@ -2658,7 +2645,7 @@ Produkteklassifikation
 Fassung gemäss Ziff. II Abs. 2 der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 172.056.11
 Anhang 2a93
@@ -2802,7 +2789,7 @@ Nachweis der Bezahlung von Sozialabgaben und Steuern
 
 172.056.11
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 Anhang 494
 (Art. 16 Abs. 1 und 5, Anhang 5a)
@@ -2911,7 +2898,7 @@ Diese Ziff. ist heute gegenstandslos.
 
 172.056.11
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 Anhang 597
 (Art. 18 Abs. 1 Bst. a und Anhang 4)
@@ -2986,7 +2973,7 @@ und für die Nutzung der vorgeschlagenen oder weiterentwickelten Lösungswege un
 
 44
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 172.056.11
 Anhang 5a99
@@ -3100,7 +3087,7 @@ Angabe, ob die Entscheidung des Preisgerichts die Auftraggeberin bindet;
 Fassung gemäss Ziff. II Abs. 6 der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
 
-Öffentliches Beschaffungswesen - V
+Öffentliches Beschaffungswesen. V
 
 172.056.11
 
