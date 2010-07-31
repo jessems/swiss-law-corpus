@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20100701-it-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20100801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e il riconoscimento di altre farmacopee1
 
 812.214.11
 
-del 9 novembre 2001 (Stato 1° luglio 2010)
+del 9 novembre 2001 (Stato 1° agosto 2010)
 
 L’Istituto svizzero per gli agenti terapeutici (Istituto),
 visto l’articolo 52 capoverso 1 della legge del 15 dicembre 20002 sugli agenti
@@ -37,8 +37,9 @@ Pharmacopoea Europaea, 6a edizione (Ph. Eur. 6), del marzo 20067, il
 supplemento 6.1 alla Pharmacopoea Europaea del marzo 20077, il supplemento 6.2 alla Pharmacopoea Europaea del marzo 20077, il supplemento
 6.3 alla Pharmacopoea Europaea del marzo 20077, il supplemento 6.4 alla
 Pharmacopoea Europaea del marzo 20087, il supplemento 6.5 alla Pharmacopoea Europaea del marzo 20087, il supplemento 6.6 alla Pharmacopoea
-Europaea del marzo 20087, il supplemento 6.7 alla Pharmacopoea Europaea del marzo 20097 e il supplemento 6.8 alla Pharmacopoea Europaea del
-giugno 20097;
+Europaea del marzo 20087, il supplemento 6.7 alla Pharmacopoea Europaea del marzo 20097; il supplemento 6.8 alla Pharmacopoea Europaea del
+giugno 20097 e la modifica urgente delle monografie Heparinum calcicum e
+Heparinum natricum alla Pharmacopoea Europaea dell’aprile 20108;
 
 RU 2001 3008
 1
@@ -54,8 +55,8 @@ RS 812.216
 Nuovo testo giusta il n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari
 e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 6
-Nuovo testo giusta il n. I dell’O del Consiglio d’Istituto del 12 mar. 2010, in vigore dal
-1° lug. 2010 (RU 2010 1313).
+Nuovo testo giusta il n. I dell’O del Consiglio d’Istituto del 26 mag. 2010, in vigore dal
+1° ago. 2010 (RU 2010 2849).
 7
 Edita in versione originale dal Consiglio d’Europa. L’edizione originale francese può
 essere ottenuta presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna, alle
@@ -63,6 +64,9 @@ condizioni previste dall’O del 23 nov. 2005 sugli emolumenti per le pubblicazi
 (RS 172.041.11). Fino alla pubblicazione della versione tedesca, le bozze di singoli testi
 in lingua tedesca sono ottenibili presso la divisione della Farmacopea di Swissmedic,
 Istituto svizzero per gli agenti terapeutici.
+8
+I testi integrali possono essere ottenuti presso la divisione della Farmacopea di Swissmedic, Istituto svizzero per gli agenti terapeutici, o consultati all’indirizzo Internet
+http://www.swissmedic.ch.
 
 1
 
@@ -71,10 +75,10 @@ b.
 
 Sostanze terapeutiche
 
-Pharmacopoea Helvetica, 10a edizione (Ph. Helv. 10), del maggio 20068, il
-supplemento 10.1 alla Pharmacopoea Helvetica del giugno 20078, il supplemento 10.2 alla Pharmacopoea Helvetica del settembre 20088 e il supplemento 10.3 alla Pharmacopoea Helvetica del marzo 20108.
+Pharmacopoea Helvetica, 10a edizione (Ph. Helv. 10), del maggio 20069, il
+supplemento 10.1 alla Pharmacopoea Helvetica del giugno 20079, il supplemento 10.2 alla Pharmacopoea Helvetica del settembre 20089 e il supplemento 10.3 alla Pharmacopoea Helvetica del marzo 20109.
 
-Art. 1a9
+Art. 1a10
 
 Farmacopee riconosciute
 
@@ -85,9 +89,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-8
-
 9
+
+10
 
 2
 
@@ -100,34 +104,34 @@ fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 Emanazione della farmacopea e riconoscimento di altre farmacopee
 
 812.214.11
-Allegato10
+Allegato11
 (art. 1a)
 
 Farmacopee riconosciute
 Sono riconosciute come farmacopee o loro parti specialmente designate:
 
-10
 11
-
 12
+
 13
+14
 
 a.
 
 dalla Germania: Homöopathisches Arzneibuch 2005 (HAB 2005), edizione
-ufficiale, pubblicata dal Ministero federale tedesco per la salute e la sicurezza11;
+ufficiale, pubblicata dal Ministero federale tedesco per la salute e la sicurezza12;
 
 b.
 
 dalla Francia: Pharmacopée Française, 10e édition (Ph.F) nella stesura
 dell’ottobre 2005, Edition Collection Afssaps; parte «Monographies de
-souches pour préparations homéopathiques»12;
+souches pour préparations homéopathiques»13;
 
 c.
 
 dalla Gran Bretagna: British Homoeopathic Pharmacopoeia 1999
 (B.Hom.P), published by the British Association of Homoeopathic Manufacturers (BAHM) and produced by the Association’s Scientific Committee;
-prescrizioni di fabbricazione Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 e 1213.
+prescrizioni di fabbricazione Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 e 1214.
 
 Introdotto dal n. II dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari e
 fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
