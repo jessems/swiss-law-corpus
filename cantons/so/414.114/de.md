@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.114"
 title: "Verordnung über die Maturitätsschulen des Kantons Solothurn"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/79774/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/79776/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16098"
 format: "pdf"
 ---
@@ -12,273 +12,232 @@ format: "pdf"
 414.114
 Verordnung über die Maturitätsschulen
 des Kantons Solothurn
-RRB vom 30. Juni 1997 (Stand 1. August 2008)
+Vom 30. Juni 1997 (Stand 1. August 2010)
 
 Der Regierungsrat des Kantons Solothurn
 in Ausführung der Verordnung über die Anerkennung von gymnasialen
 Maturitätsausweisen (Maturitäts-Anerkennungsverordnung MAV) vom
-1
-15. Februar 1995 ) und gestützt auf §§ 3 und 8 des Gesetzes über die Kan2
-tonsschule Solothurn vom 29. August 1909 ), auf § 3 des Gesetzes über die
-3
-Kantonsschule Olten vom 26. Mai 1963 ) und auf § 84 des Volksschulgeset4
-zes vom 14. September 1969 )
+15. Februar 19951) und gestützt auf §§ 3 und 8 des Gesetzes über die Kantonsschule Solothurn vom 29. August 1909 2), auf § 3 des Gesetzes über die
+Kantonsschule Olten vom 26. Mai 19633) und auf § 84 des Volksschulgesetzes vom 14. September 19694)
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§ 1.
+1. Allgemeine Bestimmungen
+§ 1
 Geltungsbereich der Verordnung
+1
 Diese Verordnung gilt für die Maturitätsausbildung, soweit sie an den
 Kantonsschulen Olten und Solothurn (nachstehend Schulen) erteilt wird;
 sie bezieht sich auf die letzten vier Jahre vor der Maturität.
-bis 5
-
-§ 1 . ) Schulversuche
+§ 1bis* Schulversuche
+1
 Das Departement kann im Rahmen von befristeten Schulversuchen von
 den Bestimmungen dieser Verordnung abweichen.
-§ 2.
+§ 2
 Ziel
+1
 Die Maturitätsschulen bieten Ausbildungsgänge an, die der MaturitätsAnerkennungsverordnung vom 15. Februar 1995 entsprechen und zu eidgenössisch anerkannten Maturitätsausweisen führen.
 
-II. Fächerangebot
-6
-
-§ 3. ) Maturitätsfächer
-Die Schülerinnen und Schüler besuchen als Maturitätsfächer die Grundlagenfächer sowie nach ihrer Wahl ein Schwerpunktfach und zwei Ergänzungsfächer und verfassen eine Maturaarbeit.
-________________
+2. Fächerangebot
+§ 3*
+Maturitätsfächer
 1
+Die Schüler und Schülerinnen besuchen als Maturitätsfächer die Grundlagenfächer sowie nach ihrer Wahl ein Schwerpunktfach und ein Ergänzungsfach und verfassen eine Maturaarbeit.
 
-)
-)
-)
-4
-)
-5
-)
-6
-)
-2
-3
+1)
+2)
+3)
+4)
 
 SR 413.11.
 BGS 414.111.
 BGS 414.115.
 BGS 413.111.
-bis
-§ 1 eingefügt am 25. April 2006.
-§ 3 Fassung vom 6. Mai 2008.
+
+GS 94, 202
 
 1
 
 414.114
-§. 4. Grundlagenfächer
+§ 4
+Grundlagenfächer
 1
-Obligatorische Grundlagenfächer für alle Schüler und Schülerinnen sind:
-a) Deutsch;
-b) Französisch oder Italienisch;
-c) Italienisch oder Französisch oder Englisch oder Latein;
-d) Mathematik;
-e) Biologie;
-f) Chemie;
-g) Physik;
-h) Geschichte/Staatskunde;
-i) Geografie;
-1
-j) Bildnerisches Gestalten und/oder Musik. )
+Obligatorische Grundlagenfächer für alle Schüler und Schülerinnen sind:*
+a)
+Deutsch;
+b)
+Französisch oder Italienisch;
+c)
+Italienisch oder Französisch oder Englisch oder Latein;
+d)
+Mathematik;
+e)
+Biologie;
+f)
+Chemie;
+g)
+Physik;
+h)
+Geschichte/Staatskunde;
+i)
+Geografie;
+j)
+Bildnerisches Gestalten und/oder Musik.
 2
 Wer als zweite Landessprache Italienisch wählt, muss als dritte Sprache
 Französisch belegen.
-§. 5. Schwerpunktfächer
+§ 5
+Schwerpunktfächer
+1
 Aus dem folgenden Angebot ist ein Schwerpunktfach auszuwählen, das
 während der ganzen Ausbildungszeit (vier Jahre) zu belegen ist:
-a) Latein;
-b) Griechisch;
-c) Italienisch;
-d) Spanisch;
-e) Physik und Anwendungen der Mathematik;
-f) Biologie und Chemie;
-g) Wirtschaft und Recht;
-h) Bildnerisches Gestalten;
-i) Musik.
-§. 6. Ergänzungsfächer
+a)
+Latein;
+b)
+Griechisch;
+c)
+Italienisch;
+d)
+Spanisch;
+e)
+Physik und Anwendungen der Mathematik;
+f)
+Biologie und Chemie;
+g)
+Wirtschaft und Recht;
+h)
+Bildnerisches Gestalten;
+i)
+Musik.
+§ 6
+Ergänzungsfächer
 1
-Als Ergänzungsfächer im 12. Schuljahr werden angeboten:
-a) Physik;
-b) Chemie;
-c) Biologie;
-d) Anwendungen der Mathematik;
-e) Geschichte;
-f) Geografie;
-g) Philosophie;
-h) Religionslehre;
-i) Wirtschaft und Recht;
-j) Pädagogik/Psychologie;
-k) Bildnerisches Gestalten;
-l) Musik;
-m) Sport;
-________________
-1
-
-)
-
+Als Ergänzungsfächer im 12. Schuljahr werden angeboten:*
+a)
+Physik;
+b)
+Chemie;
+c)
+Biologie;
+d)
+Anwendungen der Mathematik;
+e)
+Geschichte;
+f)
+Geografie;
+g)
+Philosophie;
+h)
+Religionslehre;
+i)
+Wirtschaft und Recht;
+j)
+Pädagogik/Psychologie;
+k)
+Bildnerisches Gestalten;
+l)
+Musik;
+m)
+Sport;
+n)*
+…
+o)
+Informatik.
 2
-
-§ 4 Absatz 1 Fassung vom 6. Mai 2008.
 
 414.114
-n) Literatur moderner Fremdsprachen (kantonales Ergänzungsfach);
-1
-o) Informatik. )
-2
-Die Ergänzungsfächer werden an den Schulen profilübergreifend ange2
-boten. Die Koordination obliegt der Schulleitung. )
+Die Ergänzungsfächer werden an den Schulen profilübergreifend angeboten. Die Koordination obliegt der Schulleitung.*
 3
 Über die Durchführung von Ergänzungsfächern, die nur von wenigen
-3
-Schülerinnen und Schülern belegt werden, entscheidet die Schulleitung. )
-§ 7.
+Schülerinnen und Schülern belegt werden, entscheidet die Schulleitung.*
+2
 
-Einschränkende Bestimmungen bei der Wahl des
-Schwerpunktfaches
+§ 7
+
+Einschränkende Bestimmungen bei der Wahl des Schwerpunktfaches
 1
 Die Wahl eines Faches als Schwerpunktfach schliesst aus:
-a) die Wahl des Faches als Grundlagenfach;
-b) die Wahl des Faches als Ergänzungsfach.
+a)
+die Wahl des Faches als Grundlagenfach;
+b)
+die Wahl des Faches als Ergänzungsfach.
 2
 Die Wahl von Musik oder Bildnerischem Gestalten als Schwerpunktfach
-schliesst die Wahl von Musik, von Bildnerischem Gestalten oder von Sport
-4
-als für die Maturität zählendes Ergänzungsfach aus. )
+schliesst die Wahl von Musik, Bildnerischem Gestalten und Sport als Ergänzungsfach aus.*
 3
-5
-... )
-§ 8.
+…*
+§ 8
 Weitere ordentliche Fächer
-Weitere ordentliche Fächer sind:
-a) Religion oder Ethik als Wahlpflichtfach;
-6
-b) ... )
-c) Informatik;
-d) Sport.
-7
-e) Einführung in Wirtschaft und Recht. )
-2
-8
-... )
 1
-
-§ 9.
+Weitere ordentliche Fächer sind:
+a)*
+Religion oder Ethik;
+b)* …
+c)
+Informatik;
+d)
+Sport;
+e)*
+Einführung in Wirtschaft und Recht.
+2
+…*
+§ 9
 Lernen am Projekt und Blockunterricht
+1
 Zur Förderung des selbständigen Arbeitens und für fächerübergreifende
-Projekte sieht die Stundentafel eine bestimmte Anzahl Lektionen vor.
-Diese als Lernen am Projekt bezeichneten Lektionen dürfen nicht einem
-einzelnen Fach zugeordnet werden.
+Projekte sieht die Stundentafel eine bestimmte Anzahl Lektionen vor. Diese als Lernen am Projekt bezeichneten Lektionen dürfen nicht einem einzelnen Fach zugeordnet werden.
 2
 Zur Förderung des interdisziplinären Lernens können Lektionen verschiedener Fächer zusammengefasst und für Blockunterricht verwendet werden.
+§ 10* Freikurse
 1
-
-9
-
-§ 10. ) Freikurse
 Die Schulen legen im Rahmen des vorgegebenen Kostendaches die Freikursangebote fest. Für die Bestimmung des profilübergreifenden Angebotes ist die Schulleitung zuständig.
-________________
+§ 11
+Sonderveranstaltungen
 1
-
-9
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-8
-)
-9
-)
-2
-3
-
-§ 6 Absatz 1 Fassung vom 6. Mai 2008.
-§ 6 Absatz 2 Fassung vom 10. Dezember 2001.
-§ 6 Absatz 3 Fassung vom 6. Mai 2008.
-§ 7 Absatz 2 Fassung vom 6. Mai 2008.
-§ 7 Absatz 3 aufgehoben am 11. April 2000.
-§ 8 Absatz 1 litera b aufgehoben am 11. April 2000.
-§ 8 Absatz 1 Buchstabe e angefügt am 6. Mai 2008.
-§ 8 Absatz 2 aufgehoben am 11. April 2000.
-§ 10 Fassung vom 10. Dezember 2001.
-
+Sonderveranstaltungen, wie Studientage, Studienwochen, Spezialwochen, Projektwochen, Wirtschafts- und Sozialpraktika, Klassenaustausche,
+Kontakte zu ausländischen Schulen, ergänzen das durch die Stundentafel
+definierte Angebot. Die Sonderveranstaltungen werden im Rahmen der
+verfügbaren Kredite schulintern geregelt.
+§ 12
+Maturaarbeit
+1
+Die Schülerinnen und Schüler müssen allein oder in einer Gruppe eine
+grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit erstellen und mündlich präsentieren.
 3
 
 414.114
-§ 11. Sonderveranstaltungen
-Sonderveranstaltungen, wie Studientage, Studienwochen, Spezialwochen,
-Projektwochen, Wirtschafts- und Sozialpraktika, Klassenaustausche, Kontakte zu ausländischen Schulen, ergänzen das durch die Stundentafel
-definierte Angebot. Die Sonderveranstaltungen werden im Rahmen der
-verfügbaren Kredite schulintern geregelt.
-§ 12. Maturaarbeit
-1
-Die Schülerinnen und Schüler müssen allein oder in einer Gruppe eine
-grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit
-erstellen und mündlich präsentieren.
-2
-Die Mittelschulkonferenz erlässt Weisungen über die Abfassung und
-Bewertung der Maturaarbeit und, im Falle von Gruppenarbeiten, über die
+Die Mittelschulkonferenz erlässt Weisungen über die Abfassung und Bewertung der Maturaarbeit und, im Falle von Gruppenarbeiten, über die
 Grösse der Gruppe und wie die Anteile der einzelnen Schüler festgestellt
-1
-und beurteilt werden. )
+und beurteilt werden.*
+2
 
-III. Stundentafeln und Lehrpläne
-§ 13. Stundentafel
+3. Stundentafeln und Lehrpläne
+§ 13
+Stundentafel
+1
 Der Regierungsrat erlässt eine Rahmenstundentafel und die Profilstundentafeln.
-§ 14. Lehrpläne
+§ 14
+Lehrpläne
 1
 Der Regierungsrat erlässt die Bildungsziele nach den Vorgaben des Rahmenlehrplans der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren. Die Formulierung der Lernziele und Inhalte für die einzelnen
 Stufen bleibt den Schulen überlassen.
 2
-2
-... )
-§ 15. Besoldungswirksame Lektionen
+…*
+§ 15
+Besoldungswirksame Lektionen
+1
 Für den vierjährigen Maturitätslehrgang stehen den Schulen pro Klasse
-im Durchschnitt höchstens 156 Jahreswochenstunden für den ordentlichen
-Unterricht und für die Freifächer (ohne Instrumentalunterricht und Kunst3
-betrachtung) zur Verfügung. )
+im Durchschnitt höchstens 158 Jahreswochenstunden für den ordentlichen
+Unterricht und für die Freifächer (ohne Instrumentalunterricht und Kunstbetrachtung) zur Verfügung.*
 2
-Bei Klassen mit verschiedenen Schwerpunktfächern kann die Zahl der
-besoldungswirksamen Lektionen um höchstens drei Jahreswochenstunden
-4
-pro Jahr erhöht werden. )
-1
+Bei Klassen mit verschiedenen Schwerpunktfächern kann die Zahl der besoldungswirksamen Lektionen um höchstens drei Jahreswochenstunden
+pro Jahr erhöht werden.*
 
-________________
-1
-
-)
-)
-)
-4
-)
-2
-3
-
-4
-
-§ 12 Absatz 2 Fassung vom 10. Dezember 2001.
-§ 14 Absatz 2 aufgehoben am 6. Mai 2008.
-§ 15 Absatz 1 Fassung vom 11. April 2000.
-§ 15 Absatz 2 Fassung vom 11. April 2000.
-
-414.114
-IV. Schulorganisation
-§ 16. Maturitätsprofile
+4. Schulorganisation
+§ 16
+Maturitätsprofile
 1
 Klassen mit gleichen oder verwandten Schwerpunktfächern werden in
-Maturitätsprofilen zusammengefasst, die an die Stelle der bisherigen Maturitätsabteilungen treten. Klassen desselben Maturitätsprofils bilden
-organisatorisch eine selbständige Einheit, die von einem Rektor oder einer
+Maturitätsprofilen zusammengefasst, die an die Stelle der bisherigen Maturitätsabteilungen treten. Klassen desselben Maturitätsprofils bilden organisatorisch eine selbständige Einheit, die von einem Rektor oder einer
 Rektorin geleitet wird. Einem Rektor oder einer Rektorin können auch
 zwei solche Einheiten zugewiesen werden.
 2
@@ -286,74 +245,274 @@ Bei kleinen Beständen werden profilübergreifende Klassen gebildet, die
 nur für den Unterricht in den Schwerpunkt- und in den Ergänzungsfächern
 aufgeteilt werden.
 3
-An den Kantonsschulen Olten und Solothurn werden vier Maturitätsprofile mit folgenden Schwerpunktfächern geführt:
-- Sprachliches Maturitätsprofil mit den Schwerpunktfächern Griechisch,
-Latein, Italienisch und Spanisch;
-- Mathematisch-naturwissenschaftliches Maturitätsprofil mit den Schwerpunktfächern Physik und Anwendungen der Mathematik sowie Biologie
-und Chemie;
-- Wirtschaftlich-rechtliches Maturitätsprofil mit dem Schwerpunktfach
+An den Kantonsschulen Olten und Solothurn werden vier Maturitätsprofile mit folgenden Schwerpunktfächern geführt:*
+a)
+Sprachliches Maturitätsprofil mit den Schwerpunktfächern Griechisch, Latein, Italienisch und Spanisch;
+b)
+Mathematisch-naturwissenschaftliches Maturitätsprofil mit den
+Schwerpunktfächern Physik und Anwendungen der Mathematik sowie Biologie und Chemie;
+
+4
+
+414.114
+c)
+d)
+
+Wirtschaftlich-rechtliches Maturitätsprofil mit dem Schwerpunktfach
 Wirtschaft und Recht;
-- Musisches Maturitätsprofil mit den Schwerpunktfächern Bildnerisches
+Musisches Maturitätsprofil mit den Schwerpunktfächern Bildnerisches Gestalten und Musik.
+
+§ 17
+Information und Beratung
 1
-Gestalten und Musik. )
-§ 17. Information und Beratung
-Die Rektorate sorgen für eine umfassende Information der abgebenden
-Schulen und der Öffentlichkeit über die Ausbildungsmöglichkeiten an den
-Maturitätsschulen.
+Die Schulleitungen sorgen für eine umfassende Information der abgebenden Schulen und der Öffentlichkeit über die Ausbildungsmöglichkeiten an
+den Maturitätsschulen.*
 2
 Die Schulen unterstützen die Schülerinnen und Schüler bei der Wahl ihres
 Ausbildungsganges und ihrer späteren Studienrichtung.
+§ 18
+Lehrerfortbildung
 1
-
-§ 18. Lehrerfortbildung
 Die Schulen und die einzelnen Maturitätsprofile organisieren im Rahmen
-der verfügbaren Kredite die für die Erreichung der von der MaturitätsAnerkennungsverordnung vorgegebenen Ziele notwendigen Fortbildungsveranstaltungen.
-§ 19. Schülerzuweisung
-2
-Das Departement für Bildung und Kultur ) bestimmt die Einzugsgebiete
-der beiden Kantonsschulen. Zur Sicherung angemessener Klassenbestände
-können Schülerinnen und Schüler im Einzugsgebiet der Kantonsschule
-Olten der Kantonsschule Solothurn, Schülerinnen und Schüler im Einzugsgebiet der Kantonsschule Solothurn der Kantonsschule Olten zugewiesen
-werden. Die Zuweisung gilt für die ganze Schuldauer.
-
-________________
+der verfügbaren Kredite die für die Erreichung der von der Maturitäts-Anerkennungsverordnung vorgegebenen Ziele notwendigen Fortbildungsveranstaltungen.
+§ 19* Schülerzuweisung
 1
+Das Departement für Bildung und Kultur bestimmt die Einzugsgebiete
+der beiden Kantonsschulen. Zur Sicherung angemessener Klassenbestände
+kann das zuständige Amt Schüler und Schülerinnen im Einzugsgebiet der
+Kantonsschule Olten der Kantonsschule Solothurn, Schüler und Schülerinnen im Einzugsgebiet der Kantonsschule Solothurn der Kantonsschule Olten zuweisen. Die Zuweisung gilt für die ganze Schuldauer.
 
-)
-)
-
+5. Übergangs- und Schlussbestimmungen
+§ 20
+Inkraftsetzung
+1
+Diese Verordnung tritt auf den 1. August 1998 in Kraft. Sie gilt aufsteigend für alle Klassen, die ab diesem Zeitpunkt den vierjährigen Ausbildungsgang zur Maturität beginnen. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 2
-
-§ 16 Absatz 3 Fassung vom 11. April 2000.
-neue Departementsbezeichnung ab 1. August 2000.
+Für die höheren Klassen ist bis 31. Januar 2002 das bisherige Recht massgebend.
+§ 21
+Repetentinnen und Repetenten
+1
+Schülerinnen und Schüler, die aus einer auslaufenden Klasse eines bisherigen Maturitätstypus zurückversetzt werden, werden in eine Klasse des entsprechenden Maturitätsprofils eingeteilt.
+§ 22
+Untere Gymnasialklassen
+1
+Die unteren Gymnasialklassen und die progymnasialen Klassen an Bezirksschulen bereiten Schülerinnen und Schüler vor, die beabsichtigen, das
+Sprachprofil mit einer alten Sprache als Grundlagen- oder Schwerpunktfach zu wählen.
 
 5
 
 414.114
-V. Übergangs- und Schlussbestimmungen
-§ 20. Inkraftsetzung
+§ 23* Übergangsbestimmung der Teilrevision vom 27. April 2010
 1
-1
-Diese Verordnung tritt auf den 1. August 1998 in Kraft. ) Sie gilt aufsteigend für alle Klassen, die ab diesem Zeitpunkt den vierjährigen Ausbildungsgang zur Maturität beginnen. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
-2
-Für die höheren Klassen ist bis 31. Januar 2002 das bisherige Recht massgebend.
-§ 21. Repetentinnen und Repetenten
-Schülerinnen und Schüler, die aus einer auslaufenden Klasse eines bisherigen Maturitätstypus zurückversetzt werden, werden in eine Klasse des
-entsprechenden Maturitätsprofils eingeteilt.
-§ 22. Untere Gymnasialklassen
-Die unteren Gymnasialklassen und die progymnasialen Klassen an Bezirksschulen bereiten Schülerinnen und Schüler vor, die beabsichtigen, das
-Sprachprofil mit einer alten Sprache als Grundlagen- oder Schwerpunktfach zu wählen.
+Die Änderung der §§ 3, 6–8 und 15 gilt für alle Klassen, die ab 2010 den
+Maturitätslehrgang beginnen.
 Die Einspruchsfrist ist am 11. September 1997 unbenutzt abgelaufen.
-
-________________
-1
-
-)
+Publiziert im Amtsblatt vom 19. September 1997.
 
 6
 
-Inkrafttreten der Änderungen vom
-- 11. April 2000 am 1. August 2000;
-- 10. Dezember 2001 am 1. August 2002;
-- 25. April 2006 am 1. August 2006;
-- 6. Mai 2008 am 1. August 2008.
+414.114
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.04.2000
+11.04.2000
+11.04.2000
+11.04.2000
+11.04.2000
+10.12.2001
+10.12.2001
+10.12.2001
+25.04.2006
+06.05.2008
+06.05.2008
+06.05.2008
+06.05.2008
+06.05.2008
+06.05.2008
+27.04.2010
+27.04.2010
+27.04.2010
+27.04.2010
+27.04.2010
+27.04.2010
+27.04.2010
+
+Inkrafttreten
+01.08.2000
+01.08.2000
+01.08.2000
+01.08.2000
+01.08.2000
+01.08.2002
+01.08.2002
+01.08.2002
+01.08.2006
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+
+Element
+§ 7 Abs. 3
+§ 8 Abs. 1, b)
+§ 8 Abs. 2
+§ 15 Abs. 2
+§ 16 Abs. 3
+§ 6 Abs. 2
+§ 10
+§ 12 Abs. 2
+§ 1bis
+§3
+§ 4 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 3
+§ 8 Abs. 1, e)
+§ 14 Abs. 2
+§ 6 Abs. 1, n)
+§ 7 Abs. 2
+§ 8 Abs. 1, a)
+§ 15 Abs. 1
+§ 17 Abs. 1
+§ 19
+§ 23
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+eingefügt
+
+GS Fundstelle
+-
+
+7
+
+414.114
+Änderungstabelle - Nach Artikel
+Element
+§ 1bis
+§3
+§ 4 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 1, n)
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 8 Abs. 1, a)
+§ 8 Abs. 1, b)
+§ 8 Abs. 1, e)
+§ 8 Abs. 2
+§ 10
+§ 12 Abs. 2
+§ 14 Abs. 2
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 16 Abs. 3
+§ 17 Abs. 1
+§ 19
+§ 23
+
+8
+
+Beschluss
+25.04.2006
+06.05.2008
+06.05.2008
+06.05.2008
+27.04.2010
+10.12.2001
+06.05.2008
+27.04.2010
+11.04.2000
+27.04.2010
+11.04.2000
+06.05.2008
+11.04.2000
+10.12.2001
+10.12.2001
+06.05.2008
+27.04.2010
+11.04.2000
+11.04.2000
+27.04.2010
+27.04.2010
+27.04.2010
+
+Inkrafttreten
+01.08.2006
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2010
+01.08.2002
+01.08.2008
+01.08.2010
+01.08.2000
+01.08.2010
+01.08.2000
+01.08.2008
+01.08.2000
+01.08.2002
+01.08.2002
+01.08.2008
+01.08.2010
+01.08.2000
+01.08.2000
+01.08.2010
+01.08.2010
+01.08.2010
+
+Änderung
+eingefügt
+totalrevidiert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+totalrevidiert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+eingefügt
+
+GS Fundstelle
+-
