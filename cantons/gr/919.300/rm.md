@@ -1,165 +1,149 @@
 ---
 jurisdiction: "GR"
 number: "919.300"
-title: "Reglement über die Kost en für Unterkunft und Verpflegung sowie über die Kursgelder am landwirtschaftlichen Bildungs- und Beratungszentrum Plantahof"
+title: "Reglement über die Kost en für Unterkunft und Verpflegung sowie über die Kursgelder am land- wirtschaftlichen Bildungs- und Beratungszentrum Plantahof"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/40049/rm"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/40057/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7779"
 format: "pdf"
 ---
 
 919.300
 
-Reglament davart ils custs d'alloschi e d'alimentaziun sco er davart las taxas da curs al center da
-furmaziun e cussegliaziun agricula Plantahof
-sa basond sin l'art. 9 da l'ordinaziun davart l'agricultura dal chantun
-Grischun 1)
-relaschà da la regenza ils 18 da favrer 2003
-Art. 1
-1
-Ils custs d'alimentaziun e d'alloschi vegnan incassads pauschalmain per Custs d'alimentaziun e d'alloschi
-semester ed importan per:
-1. per ina scola– scola professiunala
-fr.
-210.– ziun a temp
-cumplain
-(per gentar: fr. 10.–)
-– scola d'agricultura intern
-fr.
-2 700.–
-– scola d'agricultura extern
-fr.
-1 150.–
-– furmaziun secundara intern
-fr.
-3 150.–
-– furmaziun secundara extern
-fr.
-1 400.–
-– scola media professiunala intern
-fr.
-2 250.–
-– scola media professiunala extern
-fr.
-1 150.–
-– curs CTA intern
-fr.
-2 650.–
-– curs CTA extern
-fr.
-1 200.–
-– curs da signun (curs fundamental)
-fr.
-450.–
-– curs da signun (curs da furmaziun supplementara)
-fr.
-180.–
-– curs da tudestg (5 emnas)
-fr.
-1 300.–
-2
-Ils custs s'enclegian inclusiv la taglia sin la plivalur.
-3
-Per scolars externs cumpiglian ils custs d'alimentaziun sin excursiuns il
-gentar e la marenda da pausa. Totalmain vegnan mess a quint per quest
-intent 200 francs per semester.
-Art. 2
-1
-2. per curs d'in di
-Ils custs d'alimentaziun e d'alloschi vegnan mess a quint sco suonda:
-– scola da direcziun da gestiun
-gentar, incl. café/cornet
-fr.
-20.–
-– curs avert
-gentar, incl. café/cornet
-fr.
-20.–
-– examen da maister
-gentar
-fr.
-18.–
-1) DG 910.050
+Reglament davart ils custs d'alloschi e d'alimentaziun sco
+er davart las taxas da curs al center da furmaziun e
+cussegliaziun agricula Plantahof
+dals 29-06-2010 (versiun dals 01-08-2010)
 
-1-1-2007
+sa basond sin l'art. 9 da l'ordinaziun davart l'agricultura dal chantun Grischun1)
+relaschada da la regenza ils 29 da zercladur 2010
+Art. 1
+
+Alloschi ed alimentaziun
+1. sectur da furmaziun
+1
+Il sectur da furmaziun cumpiglia scolaziuns structuradas che vegnan purschidas dal
+center da furmaziun e cussegliaziun agricula Plantahof (CFCA Plantahof) e che las
+emprendistas ed ils emprendists frequentan da princip en blocs emnils en l'internat.
+2
+Decisivas èn las tariffas da la AVS per retratgas en natiralias respectivamain per
+l'alimentaziun e per l'alloschi gratuits 2).
+3
+La pauschala emnila per emprendistas e per emprendists en l'internat vegn
+calculada sin fundament da 7 pernottaziuns, 5 ensolvers, 5 gentars e 4 tschainas.
+4
+En connex cun la pauschala emnila per emprendistas e per emprendists en
+l'externat vegnan resguardads 5 gentars. En l'externat s'augmenta la tariffa decisiva
+da la AVS per 50 pertschient, uschia che la marenda da pausa vegn er indemnisada.
+5
+En cas motivads po il CFCA Plantahof reducir las tariffas tenor ils alineas 3 e 4 fin
+a 30 pertschient per la scola media professiunala da scienza natirala.
+Art. 2
+2. sectur da seminaris
+1
+Il sectur da seminaris cumpiglia dietas da furmaziun supplementara u autras
+occurrenzas da furmaziun che vegnan ubain purschidas directamain dal CFCA
+Plantahof ubain per las qualas il CFCA Plantahof metta mo a disposiziun
+l'infrastructura.
+2
+Per il sectur da seminaris vegnan fixads pretschs da martgà individuals en il singul
+cas. Ils pretschs fixads na dastgan betg sutpassar las tariffas tenor l'artitgel 1.
+1)
+2)
+
+DG 910.050
+Las tariffas èn publitgadas en l'internet sut: www.plantahof.ch/Dokumentation
+
+* tabellas da las modificaziuns a la fin dal relasch
 
 1
 
 919.300
-
-Reglament davart ils custs sco er davart las taxas al Plantahof
-– pensiun cumplaina per in'emna
-– pensiun cumplaina per duas emnas
-– pensiun cumplaina per trais emnas
-– pensiun cumplaina per quatter emnas
-– pensiun cumplaina per mintga ulteriur di
-2
-Ils custs s'enclegian inclusiv la taglia sin la plivalur.
-
-Taxas da curs
-
-Meds d'instrucziun, material,
-excursiuns,
-assicuranzas
-Entrada en vigur,
-aboliziun dal
-dretg vertent
-
-Art. 3 1)
-I vegnan incassadas las suandantas taxas da curs:
-a) per curs da furmaziun supplementara
-– ½ di
-– 1 di
-– 2 dis
-– 3 dis
-– 1 emna
-b) per furmaziun supplementara structurada
-– scola da manader da gestiun per di
-– curs avert per di
-– curs da signun (curs da furmaziun supplementara)
-– curs da signun (curs fundamental)
-– curs da tudestg (Grischuns)
-– curs da tudestg (persunas d'ordaifer)
-
-fr.
-fr.
-fr.
-fr.
-fr.
-
-180.–
-300.–
-450.–
-600.–
-30.–
-
-fr. 40.–
-fr. 60.–
-fr. 120.–
-fr. 180.–
-fr. 300.–
-fr. 30.–
-fr. 30.–
-fr. 200.–
-fr. 400.–
-fr. 200.–
-Fr. 400.–
-
-Art. 4
-Ils custs per meds d'instrucziun, auter material d'instrucziun, excursiuns
-ed assicuranzas van sin donn e cust da las persunas en scolaziun.
-Art. 5
+Art. 3
+Singuls gentars
 1
-Quest reglament entra en vigur ils 15 d'avrigl 2003.
+Per singuls gentars valan ils suandants pretschs:
+a)
+emprendistas ed emprendists en il sectur da furmaziun: tariffa da la AVS
+b)
+autras persunas en il sectur da furmaziun: tariffa dubla da la AVS
+c)
+persunas en il sectur da seminaris (inclusiv marenda da pausa): 2,5 giadas la
+tariffa da la AVS
+Art. 4
+
+Curs
+1. taxas
+1
+La taxa per in curs importa 60 francs per in di e 40 francs per in mez di.
 2
-Sin quest termin vegn abolì il reglament dals 4 da mars 1985 2) davart ils
-custs da viadi sco er ils custs d'alloschament, dunsena e curs a la scola
-d'agricultura Plantahof a Landquart.
+Per emprendistas e per emprendists en la furmaziun da basa na vegn betg incassada
+ina taxa da curs. Exceptada è la furmaziun da cumpensaziun, per la quala vegn
+incassada ina taxa da curs da 40 francs per in di.
+3
+En cas motivads poi vegnir divergià da questas tariffas e po vegnir fixà in pretsch
+pauschal.
+Art. 5
+2. material d'instrucziun ed excursiuns
+1
+Ils custs per meds d'instrucziun e per ulteriuras materialias d'instrucziun sco er per
+excursiuns van sin donn e cust da las emprendistas e dals emprendists.
+Art. 6
+Taglia sin la plivalur
+1
+En tut las tariffas ed en tut las taxas è cumpigliada la taglia sin la plivalur.
+Art. 7
+Entrada en vigur, aboliziun dal dretg vertent
+1
+Quest reglament entra en vigur il 1. d'avust 2010.
+2
+Per quest termin vegn abolì il reglament davart ils custs d'alloschi e d'alimentaziun
+sco er davart las taxas da curs al center da furmaziun e cussegliaziun agricula
+Plantahof dals 18 da favrer 20031).
 
-1) versiun tenor CR dals 4 da december 2006; entrà en vigur il 1. da schaner 2007
-2) CUL 1985, 1415; CUL 1991, 2535; CUL 1995, 3430
+1)
 
 2
 
-1-1-2007
+CUL 2003, FUC 2003_1106
+
+919.300
+
+Tabella da las modificaziuns - tenor conclus
+Conclus
+29-06-2010
+
+Entrada en vigur
+01-08-2010
+
+Element
+relasch
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
+
+3
+
+919.300
+
+Tabella da las modificaziuns - tenor element
+Element
+relasch
+
+4
+
+Conclus
+29-06-2010
+
+Entrada en vigur
+01-08-2010
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
