@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211"
 title: "Verordnung über die Organisation und die Aufgaben der Staatskanzlei"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/127699/fr"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/127715/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22778"
 format: "pdf"
 ---
@@ -139,7 +139,9 @@ la Commission de l'égalité,
 c
 
 la Commission cantonale de conciliation contre les discriminations dans les rapports de travail (CCDR).
-[Introduite le 11. 8. 1999]
+[Introduite le 11. 8. 1999] [A été remplacée au 1. 1. 2011 par l'Autorité régionale de conciliation de Berne-Mittelland
+(art. 2 de la loi du 16. 11. 1998 portant introduction de la loi fédérale sur l'égalité entre femmes et hommes [LiLEg;
+RSB 152.072])]
 
 2 La Commission de rédaction est instituée par la loi sur le Grand Conseil [RSB 151.21] .
 
@@ -277,9 +279,9 @@ mesure requise celui de la Chancellerie d'Etat.
 
 services décentralisés.
 IV. Tâches du Secrétariat général et des offices [Teneur du 12. 5. 2010]
+
 Art. 10a [Introduit le 15. 11. 2006]
 Secrétariat général (SG CHA) [Teneur du 12. 5. 2010]
-
 Le Secrétariat général [Teneur du 12. 5. 2010]
 a
 
@@ -487,7 +489,7 @@ i
 
 assure en collaboration avec les services administratifs concernés l'information du personnel de
 l'administration cantonale concernant les décisions du Conseil-exécutif et les activités de l'administration
-cantonale; [Introduite le 12. 5. 2010]
+cantonale; [Teneur du 12. 5. 2010]
 
 k
 
@@ -507,11 +509,11 @@ les instructions techniques nécessaires pour l'administration cantonale. [Intro
 
 Art. 14 [Teneur du 4. 11. 2009]
 Archives de l'Etat (AEB)
+
 Les tâches des Archives de l'Etat sont régies par les dispositions de la législation sur l'archivage.
 Art. 15
 Bureau de l'égalité entre la femme et l'homme (BEFH)
 1. Mission et tâches
-
 1 Le Bureau de l'égalité entre la femme et l'homme défend le principe de l'égalité des chances entre la femme et
 
 l'homme, celui de leur égalité dans tous les domaines de la vie et lutte contre toutes les formes de discrimination,
@@ -520,19 +522,19 @@ directe et indirecte.
 
 a
 
-il développe des mesures et des projets destinés à l’instauration de l’égalité de fait entre les femmes et les
+il développe des mesures et des projets destinés à l'instauration de l'égalité de fait entre les femmes et les
 hommes dans le canton de Berne; [Teneur du 3. 11. 2004]
 
 b
 
-il agit pour l’inclusion de la perspective de l’égalité dans tous les domaines politiques de l’administration et
+il agit pour l'inclusion de la perspective de l'égalité dans tous les domaines politiques de l'administration et
 soutient les services compétents dans la préparation et la mise en œuvre de mesures, projets et textes
-législatifs déterminants en matière d’égalité; [Teneur du 3. 11. 2004]
+législatifs déterminants en matière d'égalité; [Teneur du 3. 11. 2004]
 
 c
 
 il peut contrôler la conformité des actes législatifs cantonaux et des mesures arrêtées par le canton avec
-l'article 8, alinéas 2 et 3 de la Constitution fédérale [RS 101] et avec l’article 10, alinéas 2 et 3 de la
+l'article 8, alinéas 2 et 3 de la Constitution fédérale [RS 101] et avec l'article 10, alinéas 2 et 3 de la
 Constitution cantonale [RSB 101.1]; [Teneur du 3. 11. 2004]
 
 d
@@ -566,9 +568,11 @@ k
 il assure les relations publiques et gère un centre de documentation.
 
 3 Le Bureau de l'égalité est autonome dans son travail.
-4 Il tient le secrétariat de la Commission cantonale de l’égalité et de la Commission cantonale de conciliation contre la
+4 Il tient le secrétariat de la Commission cantonale de l'égalité et de la Commission cantonale de conciliation contre la
 
-discrimination dans les rapports de travail. [Introduit le 3. 11. 2004]
+discrimination dans les rapports de travail. [Introduit le 3. 11. 2004] [La Commission cantonale de conciliation contre la
+discrimination dans les rapports de travail n'existe plus depuis le 1. 1. 2011 (cf. note concernant l'art. 5, al. 1, lit. c)]
+
 Art. 16
 2. Collaboration
 1 Le Bureau de l'égalité
@@ -613,12 +617,12 @@ c
 procéder à des visites des lieux.
 
 Art. 17
+
 Secrétariat du parlement (SP)
 1 Le Secrétariat du parlement est dirigé par le ou la secrétaire du parlement.
 2 Le Secrétariat du parlement accomplit les tâches décrites à l’article 45, alinéa 1 de la loi du 8 novembre 1988 sur le
 
 Grand Conseil (loi sur le Grand Conseil; LGC) [RSB 151.21]. [Teneur du 3. 11. 2004]
-
 V. Personnel
 Art. 18
 1 La Chancellerie d'Etat dispose des postes de cadre suivants:

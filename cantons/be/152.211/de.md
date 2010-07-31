@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211"
 title: "Verordnung über die Organisation und die Aufgaben der Staatskanzlei"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/127699/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/127715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22778"
 format: "pdf"
 ---
@@ -45,13 +45,13 @@ europäischen Integration, sofern nicht andere Direktionen zuständig sind; [Fas
 
 e
 
-sie besorgt die Information der Öffentlichkeit und des Personals der Kantonsverwaltung; [Fassung vom 3.
-11. 2004]
+sie besorgt die Information der Öffentlichkeit und des Personals der Kantonsverwaltung; [Fassung vom 3. 11.
+2004]
 
 f
 
-sie plant und koordiniert direktionsübergreifende Geschäfte, sofern nicht andere Direktionen zuständig
-sind; [Buchstaben f bis l entsprechen den bisherigen Buchstaben e bis k]
+sie plant und koordiniert direktionsübergreifende Geschäfte, sofern nicht andere Direktionen zuständig sind;
+[Buchstaben f bis l entsprechen den bisherigen Buchstaben e bis k]
 
 g
 
@@ -79,11 +79,10 @@ Buchstaben e bis k]
 
 II. Gliederung
 Art. 2
-Stabsabteilung und Ämter [Fassung vom 15. 11. 2006]
-1 Die Staatskanzlei gliedert sich gemäss Anhang in die Stabsabteilung und folgende Ämter: [Einleitungssatz
+Generalsekretariat und Ämter [Fassung vom 12. 5. 2010]
+1 Die Staatskanzlei gliedert sich gemäss Anhang in das Generalsekretariat [Fassung vom 12. 5. 2010] und folgende
 
-Fassung vom 15. 11. 2006]
-
+Ämter: [Einleitungssatz Fassung vom 15. 11. 2006]
 a
 
 Amt für Zentrale Dienste (AZD STA [Fassung vom 27. 11. 2002] ),
@@ -112,12 +111,12 @@ Ratssekretariat (RS).
 
 Art. 3
 Unterstellung
-1 Die Stabsabteilung und die Ämter sind der Staatsschreiberin oder dem Staatsschreiber direkt unterstellt.
+1 Das Generalsekretariat [Fassung vom 12. 5. 2010] und die Ämter sind der Staatsschreiberin oder dem Staatsschreiber
 
-[Fassung vom 15. 11. 2006]
-2 Das Ratssekretariat ist der Staatskanzlei administrativ angegliedert; für die Ausübung seiner Funktionen ist es
+direkt unterstellt. [Fassung vom 15. 11. 2006]
+2 Das Ratssekretariat ist der Staatskanzlei administrativ angegliedert; für die Ausübung seiner Funktionen ist es einzig
 
-einzig dem Grossen Rat und seinen Organen verantwortlich.
+dem Grossen Rat und seinen Organen verantwortlich.
 Art. 4
 Stiftung Archiv des ehemaligen Fürstbistums Basel
 1 Im Aufgabengebiet der Staatskanzlei ist die Stiftung Archiv des ehemaligen Fürstbistums Basel tätig.
@@ -139,8 +138,9 @@ die Fachkommission für Gleichstellungsfragen,
 
 c
 
-die Schlichtungskommission gegen Diskriminierungen im Erwerbsleben (SKDE). [Eingefügt am 11. 8.
-1999]
+die Schlichtungskommission gegen Diskriminierungen im Erwerbsleben (SKDE). [Eingefügt am 11. 8. 1999]
+[Neu ab 1.1.2011 Regionale Schlichtungsbehörde Bern-Mittelland (Art. 2 des Einführungsgesetzes vom 16.11.1998
+zum Bundesgesetz über die Gleichstellung von Frau und Mann [EG GlG; BSG 152.072])]
 
 2 Die Redaktionskommission ist durch das Gesetz über den Grossen Rat [BSG 151.21] eingesetzt.
 
@@ -149,30 +149,30 @@ Art. 6
 1 Der Regierungsrat wählt zwischen 15 und 21 Mitglieder der Fachkommission für Gleichstellungsfragen
 
 (Fachkommission). Dieser gehören Vertreterinnen und Vertreter verschiedener Frauenorganisationen und -projekte
-sowie Institutionen und Einzelpersonen an, die sich mit Gleichstellungsfragen befassen. Dabei soll politisch und
-sozial ein möglichst breites Spektrum gewährleistet sein.
-2 Die Fachkommission unterstützt die Fachstelle und berät sie sowie den Regierungsrat. Sie sorgt für ein
+sowie Institutionen und Einzelpersonen an, die sich mit Gleichstellungsfragen befassen. Dabei soll politisch und sozial
+ein möglichst breites Spektrum gewährleistet sein.
+2 Die Fachkommission unterstützt die Fachstelle und berät sie sowie den Regierungsrat. Sie sorgt für ein Informations-
 
-Informations- und Kontaktnetz zwischen der Fachstelle und den verschiedenen Frauenorganisationen und projekten sowie den Institutionen, die sich mit Gleichstellungsfragen befassen.
-3 Die Fachstelle nimmt mit beratender Stimme an den Sitzungen der Fachkommission teil und kann Anträge
+und Kontaktnetz zwischen der Fachstelle und den verschiedenen Frauenorganisationen und -projekten sowie den
+Institutionen, die sich mit Gleichstellungsfragen befassen.
+3 Die Fachstelle nimmt mit beratender Stimme an den Sitzungen der Fachkommission teil und kann Anträge stellen.
 
-stellen. Sie führt das Sekretariat der Kommission.
+Sie führt das Sekretariat der Kommission.
 4 Die Fachkommission konstituiert sich selbst.
 
 III. Führung
 Art. 7
 Staatsschreiberin oder Staatsschreiber
 1. Führungsfunktion
-1 Die Staatsschreiberin oder der Staatsschreiber führt die Staatskanzlei und trifft alle Entscheide im
+1 Die Staatsschreiberin oder der Staatsschreiber führt die Staatskanzlei und trifft alle Entscheide im Geschäftsbereich
 
-Geschäftsbereich der Staatskanzlei, soweit die Entscheidungsbefugnis nicht durch Gesetzgebung oder
-Geschäftsordnung der Stabsabteilung oder einem Amt übertragen ist. [Fassung vom 15. 11. 2006]
-2 Sie oder er erlässt eine Geschäftsordnung und regelt die Organisation der Staatskanzlei im Einzelnen,
+der Staatskanzlei, soweit die Entscheidungsbefugnis nicht durch Gesetzgebung oder Geschäftsordnung dem
+Generalsekretariat [Fassung vom 12. 5. 2010] oder einem Amt übertragen ist. [Fassung vom 15. 11. 2006]
+2 Sie oder er erlässt eine Geschäftsordnung und regelt die Organisation der Staatskanzlei im Einzelnen, insbesondere
 
-insbesondere
 a
 
-die Gliederung der Stabsabteilung und der Ämter, [Fassung vom 15. 11. 2006]
+die Gliederung des Generalsekretariates und der Ämter, [Fassung vom 12. 5. 2010]
 
 b
 
@@ -192,20 +192,20 @@ die Kompetenzdelegation,
 
 f
 
-die Zusammenarbeit der Stabsabteilung und der Ämter, [Fassung vom 15. 11. 2006]
+die Zusammenarbeit des Generalsekretariates und der Ämter, [Fassung vom 12. 5. 2010]
 
 g
 
 die gegenseitige Information.
 
-3 Die Staatsschreiberin oder der Staatsschreiber führt die Stabsabteilung und die ihr oder ihm direkt unterstellten
+3 Die Staatsschreiberin oder der Staatsschreiber führt das Generalsekretariat [Fassung vom 12. 5. 2010] und die ihr
 
-Ämter grundsätzlich mit Leistungsvereinbarungen gemäss Artikel 22 OrG [BSG 152.01]. [Fassung vom 15. 11. 2006]
-4 Sie oder er erlässt die Stellenbeschreibungen aller ihr oder ihm direkt unterstellten Mitarbeiterinnen und
-
-Mitarbeiter und genehmigt die Reglemente der Stabsabteilung und der ihr oder ihm direkt unterstellten Ämter.
+oder ihm direkt unterstellten Ämter grundsätzlich mit Leistungsvereinbarungen gemäss Artikel 22 OrG [BSG 152.01].
 [Fassung vom 15. 11. 2006]
+4 Sie oder er erlässt die Stellenbeschreibungen aller ihr oder ihm direkt unterstellten Mitarbeiterinnen und Mitarbeiter
 
+und genehmigt die Reglemente des Generalsekretariates [Fassung vom 12. 5. 2010] und der ihr oder ihm direkt
+unterstellten Ämter. [Fassung vom 15. 11. 2006]
 Art. 8
 2. Aufgaben
 Die Staatsschreiberin oder der Staatsschreiber
@@ -224,8 +224,8 @@ berät den Regierungsrat bei der Gesamtplanung auf der Regierungsebene;
 
 d
 
-bereitet den Bericht über die Richtlinien der Regierungspolitik vor und erstattet dem Regierungsrat
-Bericht über deren Vollzug;
+bereitet den Bericht über die Richtlinien der Regierungspolitik vor und erstattet dem Regierungsrat Bericht
+über deren Vollzug;
 
 e
 
@@ -269,11 +269,11 @@ Aufgaben. [Fassung vom 15. 11. 2006]
 
 Art. 10
 Vorsteherinnen und Vorsteher
-1 Die Leiterin oder der Leiter der Stabsabteilung und die Vorsteherinnen und Vorsteher der Ämter sorgen für die
+1 Die Generalsekretärin oder der Generalsekretär der Staatskanzlei [Fassung vom 12. 5. 2010] und die Vorsteherinnen
 
-Erfüllung der Aufgaben ihrer Organisationseinheit. Sie arbeiten dabei, soweit erforderlich, mit den übrigen
-Organisationseinheiten der Staatskanzlei und der Verwaltung sowie mit verwaltungsexternen Stellen zusammen.
-[Fassung vom 15. 11. 2006]
+und Vorsteher der Ämter sorgen für die Erfüllung der Aufgaben ihrer Organisationseinheit. Sie arbeiten dabei, soweit
+erforderlich, mit den übrigen Organisationseinheiten der Staatskanzlei und der Verwaltung sowie mit
+verwaltungsexternen Stellen zusammen. [Fassung vom 15. 11. 2006]
 2 Sie legen Aufgaben, Kompetenzen und Verantwortung der Mitarbeiterinnen und Mitarbeiter schriftlich fest und
 
 umschreiben die Organisation und die Abläufe ihrer Organisationseinheit in einem Reglement, soweit die
@@ -281,11 +281,10 @@ Geschäftsordnung der Ergänzung bedarf.
 3 Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Stäben, Abteilungen und
 
 dezentralisierten Zweigstellen.
-
-IV. Aufgaben der Stabsabteilung und der Ämter [Fassung vom 15. 11. 2006]
+IV. Aufgaben des Generalsekretariates und der Ämter [Titel Fassung vom 12. 5. 2010]
 Art. 10a [Eingefügt am 15. 11. 2006]
-Stabsabteilung
-Die Stabsabteilung
+Generalsekretariat (GS STA) [Fassung vom 12. 5. 2010]
+Das Generalsekretariat [Fassung vom 12. 5. 2010]
 a
 
 berät und unterstützt die Staatsschreiberin oder den Staatsschreiber bei der Erfüllung ihrer bzw. seiner
@@ -307,8 +306,8 @@ Staatsschreiber unterbreiten, sofern in der Geschäftsordnung nichts anderes bes
 
 e
 
-koordiniert die Tätigkeit der Ämter und legt für alle Geschäfte, die mehrere Ämter betreffen, die
-Federführung fest;
+koordiniert die Tätigkeit der Ämter und legt für alle Geschäfte, die mehrere Ämter betreffen, die Federführung
+fest;
 
 f
 
@@ -317,8 +316,8 @@ Amt zu;
 
 g
 
-sorgt zusammen mit den zuständigen Ämtern für die Bearbeitung aller Fragen, die für die Staatskanzlei
-von grundsätzlicher Bedeutung sind;
+sorgt zusammen mit den zuständigen Ämtern für die Bearbeitung aller Fragen, die für die Staatskanzlei von
+grundsätzlicher Bedeutung sind;
 
 h
 
@@ -331,7 +330,11 @@ betreut unter Beizug der Ämter das Mitberichts- und Vernehmlassungsverfahren;
 
 k
 
-führt die Kanzlei und beglaubigt amtliche und notarielle Unterschriften.
+führt die Kanzlei und beglaubigt amtliche und notarielle Unterschriften;
+
+l
+
+besorgt den Verkauf von ausgewählten kantonalen Drucksachen. [Eingefügt am 12. 5. 2010]
 
 Art. 11 [Fassung vom 15. 11. 2006]
 Amt für Zentrale Dienste (AZD STA)
@@ -370,19 +373,26 @@ unterstützt mit seinen Diensten die Ämter;
 
 i
 
-betreut den An- und Verkauf aller kantonalen Drucksachen, besorgt ihre Produktion und den Versand
-und überwacht die Qualität der in der gesamten Kantonsverwaltung hergestellten Drucksachen;
+betreut den Ankauf aller für die Kantonsverwaltung hergestellten Drucksachen unter den Gesichtspunkten
+der Sparsamkeit, Wirtschaftlichkeit und Ökologie, besorgt ihre Produktion, organisiert den Versand und
+überwacht die Qualität; [Fassung vom 12. 5. 2010]
 
 k
 
-sorgt für ein einheitliches Erscheinungsbild;
+erlässt Weisungen für die Kantonsverwaltung für den Einkauf von Drucksachen und Papier; [Fassung vom 12.
+5. 2010]
 
 l
 
-besorgt die Rathausverwaltung und stellt die Weibeldienste sicher.
+sorgt für ein einheitliches Erscheinungsbild; [Die Buchstaben l und m entsprechen den bisherigen Buchstaben k
+und l]
+
+m besorgt die Rathausverwaltung und stellt die Weibeldienste sicher. [Die Buchstaben l und m entsprechen den
+bisherigen Buchstaben k und l]
 
 Art. 12 [Fassung vom 15. 11. 2006]
 Amt für Sprachen- und Rechtsdienste (ASR)
+
 1 Das Amt für Sprachen- und Rechtsdienste
 
 a
@@ -392,10 +402,10 @@ ist zuständig für Fragen der Zweisprachigkeit des Kantons;
 b
 
 betreut die Zusammenarbeit der Kantonsverwaltung mit den durch das Gesetz vom 13. September 2004
-über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des
-zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG [BSG 102.1]) eingesetzten Organen und
-führt die Generalsekretariate des Bernjurassischen Rats und des Rats für französischsprachige
-Angelegenheiten des zweisprachigen Amtsbezirks Biel;
+über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen
+Amtsbezirks Biel (Sonderstatutsgesetz, SStG [BSG 102.1]) eingesetzten Organen und führt die
+Generalsekretariate des Bernjurassischen Rats und des Rats für französischsprachige Angelegenheiten des
+zweisprachigen Amtsbezirks Biel;
 
 c
 
@@ -415,9 +425,9 @@ unterstützt das Sekretariat der Deputation;
 
 g
 
-überprüft Texte, die vom Grossen Rat und vom Regierungsrat erlassen werden sowie stichprobenweise
-oder auf Wunsch alle anderen Texte, die innerhalb der Direktionen übersetzt werden, auf die
-Übereinstimmung der Fassungen in den beiden Amtssprachen und auf ihre sprachliche Richtigkeit;
+überprüft Texte, die vom Grossen Rat und vom Regierungsrat erlassen werden sowie stichprobenweise oder
+auf Wunsch alle anderen Texte, die innerhalb der Direktionen übersetzt werden, auf die Übereinstimmung
+der Fassungen in den beiden Amtssprachen und auf ihre sprachliche Richtigkeit;
 
 h
 
@@ -429,8 +439,8 @@ unterstützt und berät die Übersetzungsdienste der Direktionen;
 
 k
 
-leitet die Terminologiearbeiten und verwaltet die Terminologiedatenbank und die Terminologiebibliothek
-der Kantonsverwaltung;
+leitet die Terminologiearbeiten und verwaltet die Terminologiedatenbank und die Terminologiebibliothek der
+Kantonsverwaltung;
 
 l
 
@@ -443,9 +453,9 @@ n
 
 führt das Sekretariat der Redaktionskommission.
 
-2 Die Leiterin oder der Leiter des Dienstes für Aussenbeziehungen (DAB) ist administrativ dem Amt für Sprachen-
+2 Die Leiterin oder der Leiter des Dienstes für Aussenbeziehungen (DAB) ist administrativ dem Amt für Sprachen- und
 
-und Rechtsdienste unterstellt.
+Rechtsdienste unterstellt.
 Art. 13
 Amt für Kommunikation (KomBE) [Fassung vom 2. 7. 2008]
 Das Amt für Kommunikation [Fassung vom 2. 7. 2008]
@@ -481,14 +491,30 @@ Kommunikationsbereich [Fassung vom 3. 11. 2004] zur Verfügung;
 
 h
 
-berät die Organe des Grossen Rates in Fragen der Information der Öffentlichkeit und der
-Öffentlichkeitsarbeit und kann für die Verbreitung der Informationen beansprucht werden;
+berät die Organe des Grossen Rates in Fragen der Information der Öffentlichkeit und der Öffentlichkeitsarbeit
+und kann für die Verbreitung der Informationen beansprucht werden;
 
 i
 
 gewährleistet in Zusammenarbeit mit den betroffenen Verwaltungsstellen die verwaltungsübergreifende
 Information des Personals der Kantonsverwaltung über Beschlüsse des Regierungsrates und über die
-Tätigkeit der Kantonsverwaltung. [Eingefügt am 3. 11. 2004]
+Tätigkeit der Kantonsverwaltung; [Eingefügt am 3. 11. 2004]
+
+k
+
+betreut den Internetauftritt des Grossen Rates; [Eingefügt am 12. 5. 2010]
+
+l
+
+ist verantwortlich für die Kantonsportale Internet und Intranet und für deren Inhalt; [Eingefügt am 12. 5. 2010]
+
+m betreut den Internet- und Intranetauftritt der Staatskanzlei; [Eingefügt am 12. 5. 2010]
+
+n
+
+berät und unterstützt die Direktionen und die Staatskanzlei hinsichtlich Gestaltung, Informationsarchitektur
+und Inhaltsaufbereitung von Web-Angeboten in Übereinstimmung mit dem kantonalen Corporate Design und
+erlässt die notwendigen fachlichen Weisungen für die Kantonsverwaltung. [Eingefügt am 12. 5. 2010]
 
 Art. 14 [Fassung vom 4. 11. 2009]
 Staatsarchiv (StAB)
@@ -496,9 +522,9 @@ Die Aufgaben des Staatsarchivs richten sich nach den Bestimmungen der Gesetzgebu
 Art. 15
 Fachstelle für die Gleichstellung von Frauen und Männern (FGS)
 1. Auftrag und Aufgaben
-1 Die Fachstelle setzt sich ein für die Chancengleichheit zwischen Frauen und Männern, für ihre Gleichstellung in
+1 Die Fachstelle setzt sich ein für die Chancengleichheit zwischen Frauen und Männern, für ihre Gleichstellung in allen
 
-allen Lebensbereichen und für die Beseitigung direkter und indirekter Diskriminierung.
+Lebensbereichen und für die Beseitigung direkter und indirekter Diskriminierung.
 2 Die Fachstelle hat namentlich folgende Aufgaben:
 
 a
@@ -515,13 +541,13 @@ Massnahmen, Projekten und Erlassen; [Fassung vom 3. 11. 2004] ;
 c
 
 sie kann kantonale Erlasse und Massnahmen auf ihre Vereinbarkeit mit Artikel 8 Absätze 2 und 3 der
-Bundesverfassung [SR 101] und Artikel 10 Absätze 2 und 3 der Kantonsverfassung [BSG 101.1]
-überprüfen; [Fassung vom 3. 11. 2004]
+Bundesverfassung [SR 101] und Artikel 10 Absätze 2 und 3 der Kantonsverfassung [BSG 101.1] überprüfen;
+[Fassung vom 3. 11. 2004]
 
 d
 
-sie kann die kantonale Subventions- und Submissionspraxis bezüglich der Verwirklichung der
-tatsächlichen Gleichstellung von Frauen und Männern durch Private überprüfen;
+sie kann die kantonale Subventions- und Submissionspraxis bezüglich der Verwirklichung der tatsächlichen
+Gleichstellung von Frauen und Männern durch Private überprüfen;
 
 e
 
@@ -537,8 +563,8 @@ sie arbeitet mit Organisationen und Institutionen zusammen, die sich mit Gleichs
 
 h
 
-sie berät Behörden, Organisationen, Unternehmen und Private in Fragen der Gleichstellung von Frauen
-und Männern und unterbreitet ihnen Empfehlungen oder Vermittlungsvorschläge;
+sie berät Behörden, Organisationen, Unternehmen und Private in Fragen der Gleichstellung von Frauen und
+Männern und unterbreitet ihnen Empfehlungen oder Vermittlungsvorschläge;
 
 i
 
@@ -551,15 +577,17 @@ sie leistet Öffentlichkeitsarbeit und unterhält eine Dokumentationsstelle.
 3 Sie ist fachlich unabhängig.
 4 Sie führt die Sekretariate der kantonalen Fachkommission für Gleichstellungsfragen und der kantonalen
 
-Schlichtungskommission gegen Diskriminierungen im Erwerbsleben. [Eingefügt am 3. 11. 2004]
+Schlichtungskommission gegen Diskriminierungen im Erwerbsleben. [Eingefügt am 3. 11. 2004] [Die kantonale
+Schlichtungskommission gegen Diskriminierungen im Erwerbsleben besteht seit dem 1.1.2011 nicht mehr (vgl. Fussnote betr.
+Art. 5 Abs. 1, Bst.c).]
+
 Art. 16
 2. Zusammenarbeit
 1 Die Fachstelle
 
 a
 
-kann im Rahmen ihres Auftrages die Mithilfe sämtlicher Dienststellen der Kantonsverwaltung
-beanspruchen;
+kann im Rahmen ihres Auftrages die Mithilfe sämtlicher Dienststellen der Kantonsverwaltung beanspruchen;
 
 b
 
@@ -569,23 +597,23 @@ beantragen;
 
 c
 
-nimmt selbständig am verwaltungsinternen Mitberichtsverfahren zu Geschäften teil, welche die
-Gleichstellung von Frauen und Männern betreffen;
+nimmt selbständig am verwaltungsinternen Mitberichtsverfahren zu Geschäften teil, welche die Gleichstellung
+von Frauen und Männern betreffen;
 
 d
 
-kann im Auftrag des Regierungsrates bei grundsätzlichen Fragen, die die Stellung von Frauen und
-Männern innerhalb der Kantonsverwaltung betreffen, Einsicht in die entsprechenden verwaltungsinternen
-Akten nehmen;
+kann im Auftrag des Regierungsrates bei grundsätzlichen Fragen, die die Stellung von Frauen und Männern
+innerhalb der Kantonsverwaltung betreffen, Einsicht in die entsprechenden verwaltungsinternen Akten
+nehmen;
 
 e
 
 kann beantragen, dass sie Einsitz in verwaltungsinterne, ausserparlamentarische und universitäre
 Kommissionen bzw. Arbeitsgruppen erhält, die sich mit Fragen aus ihrem Aufgabenbereich befassen.
 
-2 Wird die Fachstelle von Dritten in ihrer Funktion als Vermittlungsstelle (Art. 15 Abs. 2 Bst. h) angerufen, kann sie
+2 Wird die Fachstelle von Dritten in ihrer Funktion als Vermittlungsstelle (Art. 15 Abs. 2 Bst. h) angerufen, kann sie im
 
-im Einverständnis mit den Beteiligten
+Einverständnis mit den Beteiligten
 a
 
 Auskünfte und Unterlagen einholen;
@@ -601,12 +629,11 @@ Augenscheine durchführen.
 Art. 17
 Ratssekretariat (RS)
 1 Das Ratssekretariat wird von der Ratssekretärin oder vom Ratssekretär geleitet.
-2 Das Ratssekretariat erfüllt die Aufgaben gemäss Artikel 45 Absatz 1 des Gesetzes vom 8. November 1988 über
+2 Das Ratssekretariat erfüllt die Aufgaben gemäss Artikel 45 Absatz 1 des Gesetzes vom 8. November 1988 über den
 
-den Grossen Rat (Grossratsgesetz; GRG [BSG 151.21]). [Fassung vom 3. 11. 2004]
+Grossen Rat (Grossratsgesetz; GRG [BSG 151.21]). [Fassung vom 3. 11. 2004]
 V. Personal
 Art. 18
-
 1 Die Staatskanzlei verfügt über folgende Kaderstellen: [Absatz 1 Fassung vom 15. 11. 2006]
 
 a
@@ -615,7 +642,7 @@ zwei Vizestaatsschreiberinnen oder Vizestaatsschreiber,
 
 b
 
-eine Leiterin oder einen Leiter der Stabsabteilung,
+eine Generalsekretärin oder einen Generalsekretär der Staatskanzlei, [Fassung vom 12. 5. 2010]
 
 c
 
@@ -631,12 +658,11 @@ eine Leiterin oder einen Leiter des Dienstes für Aussenbeziehungen,
 
 f
 
-eine Kommunikationsbeauftragte oder einen Kommunikationsbeauftragten des Regierungsrates.
-[Eingefügt am 16. 5. 2007]
+... [Aufgehoben am 12. 5. 2010]
 
-2 Für die Wahl der Staatsschreiberin oder des Staatsschreibers und die Ernennung der Vizestaatsschreiberinnen
+2 Für die Wahl der Staatsschreiberin oder des Staatsschreibers und die Ernennung der Vizestaatsschreiberinnen und
 
-und der Vizestaatsschreiber gelten folgende Voraussetzungen:
+der Vizestaatsschreiber gelten folgende Voraussetzungen:
 a
 
 eine der genannten Personen muss über eine abgeschlossene juristische Ausbildung verfügen;
@@ -651,27 +677,26 @@ VI. Schlussbestimmungen
 Art. 19
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-1. Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz; IG) [BSG
-107.1]
+1. Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz; IG) [BSG 107.1]
+2. Verordnung vom 26. Oktober 1994 über die Information der Bevölkerung (Informationsverordnung; IV) [BSG
+107.111]
 
-2. Verordnung vom 26. Oktober 1994 über die Information der Bevölkerung (Informationsverordnung; IV)
-[BSG 107.111]
-
-3. Die Verordnung vom 24. Juni 1992 über das Staatsarchiv des Kantons Bern [Aufgehoben durch V vom 4.
-11. 2009 über die Archivierung, BSG 108.111]
+3. Die Verordnung vom 24. Juni 1992 über das Staatsarchiv des Kantons Bern [Aufgehoben durch V vom 4. 11.
+2009 über die Archivierung, BSG 108.111]
 
 Art. 20
 Aufhebung eines Erlasses
-Die Verordnung vom 25. April 1990 über die Kantonale Stelle für die Gleichstellung von Frauen und Männern und
-die Kantonale Frauenkommission wird aufgehoben.
+Die Verordnung vom 25. April 1990 über die Kantonale Stelle für die Gleichstellung von Frauen und Männern und die
+Kantonale Frauenkommission wird aufgehoben.
 Art. 21
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 Bern, 18. Oktober 1995
-Im Namen des Regierungsrate
+
+Im Namen des Regierungsrates
 Die Regierungspräsidentin: Schaer
 Der Staatsschreiber: Nuspliger
-Anhang I (Artikel 2) [Fassung vom 2. 7. 2008]
+Anhang I (Artikel 2) [Fassung vom 12. 5. 2010]
 
 Anhang II
 18.10.1995 V
@@ -693,7 +718,10 @@ Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
 BAG 07–10, in Kraft am 1. 1. 2007
 16.5.2007 V
 BAG 07–61, in Kraft am 1. 8. 2007
+
 2.7.2008 V
 BAG 08–73, in Kraft am 1. 8. 2008
 4.11.2009 V
 über die Archivierung, BAG 09–137 (Art. 33), in Kraft am 1. 1. 2010
+12.5.2010 V
+BAG 10–41, in Kraft am 1. 8. 2010
