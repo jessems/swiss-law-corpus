@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.212"
 title: "Kantonsratsbeschluss betreffend Bewilligung von Personalstellen in den Jahren 2009 - 2011"
 lang: "de"
-version: "2009-12-05"
-source: "https://www.lexfind.ch/tolv/111383/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/111385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20726"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung2),
 beschliesst:
 §1
-Der kantonalen Verwaltung werden für den Zeitraum 2009 – 2011 maximal 978.60 Personalstellen bewilligt.3)
+Der kantonalen Verwaltung werden für den Zeitraum 2009 – 2011 maximal 988.05 Personalstellen bewilligt.3)
 2
 Für die Dauer des Projektes Pragma werden zwei Personalstellen bewilligt.4)
 a) Zusätzlich 1 Personaleinheit für eine für 4 Jahre befristete Stelle für
@@ -38,12 +38,13 @@ BGS 111.1
 3)
 Fassung gemäss Änderung vom 24. Sept. 2009 (GS 30, 333); in Kraft am 5. Dez. 2009.
 4)
-Fassung gemäss Änderung vom 2. Juli 2009 (GS 30, 201 und 203); in Kraft am 2. resp. 11. Juli 2009.
+Fassung gemäss Änderung des Wohnraumförderungsgesetzes vom 6. Mai 2010 (GS 30, 537); in Kraft am
+1. Aug. 2010.
 1)
 2)
 
 1
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 8. 2010 – 11
 
 154.212
 e) alle Personen, welche gemäss § 2 Abs. 2 des Personalgesetzes1) durch
