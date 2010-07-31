@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Ordonnance du 19 décembre 1966 sur l'impôt anticipé (OIA)"
 short: "OIA"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20100101-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 sur l’impôt anticipé
 (OIA)1
-du 19 décembre 1966 (Etat le 1er janvier 2010)
+du 19 décembre 1966 (Etat le 1er août 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 73, al. 1, de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé2
@@ -53,7 +53,6 @@ de peine, les faits déterminants pour l’assujettissement fiscal et la fixatio
 ment automatique ou électronique des données, ce procédé ne peut
 être admis, pour la perception de l’impôt anticipé, que si le traitement
 complet et exact de toutes les opérations et sommes essentielles du
-point de vue fiscal est garanti, depuis la pièce comptable originale jusqu’aux comptes annuels et relevés d’impôt, et si les pièces justificati-
 
 RO 1966 1641
 1
@@ -72,7 +71,7 @@ Conseil fédéral à la révision totale de la procédure fédérale, en vigueur
 
 Impôts
 
-ves nécessaires à la fixation de l’impôt dû sont bien classées et lisibles.
+point de vue fiscal est garanti, depuis la pièce comptable originale jusqu’aux comptes annuels et relevés d’impôt, et si les pièces justificatives nécessaires à la fixation de l’impôt dû sont bien classées et lisibles.
 3 L’Administration fédérale des contributions peut permettre au contri-
 
 buable, à des charges et conditions qu’elle fixera, de conserver les pièces justificatives sous forme de microfilms. Dans ce cas, le contribuable est tenu de présenter à ses frais les agrandissements des pièces
@@ -261,7 +260,7 @@ registre du commerce que l’impôt anticipé dû a été payé.
 [RO 1957 509, 1975 2373 art. 19 al. 1 let. b. RO 1986 154 art. 51 ch. 3]. Voir
 actuellement l’O du 5 avril 2006 sur les finances de la Confédération (RS 611.01).
 Abrogé par le ch. 14 de l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
-procédure des commissions fédérales de recours et d’arbitrage [RO 1993 879].
+procédure des commissions fédérales de recours et d’arbitrage (RO 1993 879).
 
 O sur l’impôt anticipé
 
@@ -335,6 +334,23 @@ faite au créancier, fondée sur le rapport de dette et ne se caractérisant
 pas comme un remboursement de la dette en capital.
 2 …8
 
+Art. 14a9
+1a. Avoirs dans
+le groupe
+
+1 Les avoirs entre les sociétés d’un groupe ne sont pas considérés
+
+comme des obligations au sens de l’art. 4, al. 1, let. a ni comme des
+avoirs de clients au sens de l’art. 4, al. 1, let. d de la loi, quels que
+soient leur durée, leur monnaie et leur taux d’intérêt.
+2 Sont des sociétés d’un groupe au sens de l’al. 1, les sociétés dont les
+
+comptes annuels sont intégralement consolidés dans les comptes d’un
+groupe conformément à des normes comptables reconnues.
+3 La règle de l’al. 1 n’est pas applicable si une société suisse d’un
+
+groupe garantit une obligation d’une société étrangère appartenant au
+même groupe.
 Art. 15
 2. Obligations et
 titres émis en
@@ -359,14 +375,30 @@ et destinés à être placés dans le public.
 2 Sont des cédules hypothécaires et lettres de rente émises en série, les
 
 cédules hypothécaires et lettres de rente émises en plusieurs exemplaires, à des conditions semblables, stipulées au porteur ou à ordre, ou
+
+8
+9
+
+6
+
+Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2994). Voir aussi les disp. fin. de
+cette modification à la fin du présent texte.
+Introduit par le ch. I 2 de l'O du 18 juin 2010, en vigueur depuis le 1er août 2010
+(RO 2010 2963).
+
+O sur l’impôt anticipé
+
+642.211
+
 accompagnées de coupons stipulés au porteur ou à ordre, et qui ont
 économiquement le même caractère que les titres d’emprunt.
-Art. 169
+Art. 1610
 3. Avoirs de
 clients
 
 La franchise au sens de l’art. 5, al. 1, let. c, de la loi s’applique aux
 intérêts qui sont crédités une fois par année civile par avoir de client.
+Art. 17
 
 II. Déclaration
 comme
@@ -374,27 +406,9 @@ contribuable
 
 1 La personne domiciliée en Suisse (art. 9, al. 1, de la loi) qui émet des
 
-Art. 17
-
-8
-9
-
-6
-
 obligations, cédules hypothécaires ou lettres de rente en série, qui
 s’offre publiquement à recevoir des fonds portant intérêt ou accepte de
-façon constante des fonds contre intérêts est tenue, avant de commencer son activité, de s’annoncer spontanément à l’Administration fédé-
-
-Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2994). Voir aussi les disp. fin. de
-cette modification à la fin du présent texte.
-Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 3471).
-
-O sur l’impôt anticipé
-
-642.211
-
-rale des contributions; la déclaration peut être combinée avec l’avis
+façon constante des fonds contre intérêts est tenue, avant de commencer son activité, de s’annoncer spontanément à l’Administration fédérale des contributions; la déclaration peut être combinée avec l’avis
 exigé pour le droit de timbre sur obligations.
 2 La déclaration indiquera: le nom (raison sociale) et le siège de l’en-
 
@@ -421,13 +435,25 @@ d’impôt
 1. Obligations
 d’emprunt, etc.
 
+10
+
 L’impôt sur le rendement des obligations d’emprunt, et des obligations, cédules hypothécaires et lettres de rente émises en série que
 l’Administration fédérale des contributions assimile aux obligations
-d’emprunt en ce qui concerne le relevé d’impôt, ainsi que sur le rendement des avoirs figurant au livre de la dette, doit être payé spontanément à l’Administration fédérale des contributions dans les trente
+d’emprunt en ce qui concerne le relevé d’impôt, ainsi que sur le rendement des avoirs figurant au livre de la dette, doit être payé sponta-
+
+Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 3471).
+
+7
+
+642.211
+
+Impôts
+
+nément à l’Administration fédérale des contributions dans les trente
 jours après l’échéance du rendement (échéance du coupon), sur la base
 d’un relevé sur formule officielle.
 Art. 19
-
 2. Obligations de 1 L’impôt sur le rendement des obligations de caisse, bons de caisse et
 caisse, etc.;
 avoirs de clients certificats de dépôt, reconnaissances de dette analogues aux effets de
@@ -440,12 +466,6 @@ clients auprès de banques et caisses d’épargne, doit être payé spontanéme
 jours après l’expiration de chaque trimestre commercial, pour les intérêts et autres rendements échus pendant ce trimestre, sur la base d’un
 relevé sur formule officielle.
 
-7
-
-642.211
-
-Impôts
-
 2 Pour
 
 éviter des complications disproportionnées, l’Administration
@@ -457,7 +477,7 @@ que l’impôt échu au cours des trois premiers trimestres civils
 soit estimé approximativement et que l’impôt échu pour toute
 l’année ne fasse l’objet d’un relevé définitif qu’après l’expiration du dernier trimestre civil;
 
-b.10 que, dans les cas où la valeur nominale totale des obligations
+b.11 que, dans les cas où la valeur nominale totale des obligations
 et des avoirs en banques au sens de l’al. 1 ne dépasse pas
 1 000 000 de francs, l’impôt échu sur leurs rendements ne fasse l’objet que d’un seul relevé annuel.
 3 Le contribuable doit faire figurer séparément dans ses livres les états
@@ -465,9 +485,24 @@ et des avoirs en banques au sens de l’al. 1 ne dépasse pas
 suivants, avec les rendements correspondants: obligations de caisse (y
 compris les obligations, cédules hypothécaires et lettres de rente émises en série qui leur sont assimilées en ce qui concerne le relevé d’impôt); les reconnaissances de dette analogues aux effets de change et
 autres papiers escomptables; les avoirs de clients au sens de l’art. 11,
-al. 1, let. b, de la loi fédérale du 4 octobre 1917 sur les droits de timbre11, ainsi que les autres avoirs de clients, chacun de ces deux groupes devant être subdivisé en avoirs dont les intérêts sont exonérés de
+al. 1, let. b, de la loi fédérale du 4 octobre 1917 sur les droits de timbre12, ainsi que les autres avoirs de clients, chacun de ces deux groupes devant être subdivisé en avoirs dont les intérêts sont exonérés de
 l’impôt (art. 5, al. 1, let. c, de la loi) et en avoirs dont les intérêts sont
 soumis à l’impôt.
+
+11
+12
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2994).
+[RS 6 103; RO 1966 385 art. 68 ch. I. RO 1974 11 art. 53 al. 1 let. a]. Citation devenue
+sans objet à l’entrée en vigueur de la LF du 27 juin 1973 sur les droits de timbre
+(RS 641.10).
+
+642.211
+
+O sur l’impôt anticipé
 
 B. Impôt sur le rendement d’actions, de parts de sociétés
 à responsabilité limitée et sociétés coopératives et de bons
@@ -482,39 +517,19 @@ bilité limitée et sociétés coopératives, toute prestation appréciable en
 argent faite par la société aux possesseurs de droits de participation, ou
 à des tiers les touchant de près, qui ne se présente pas comme remboursement des parts au capital social versé existant au moment où la
 prestation est effectuée (dividendes, bonis, actions gratuites, bons de
-participation gratuits, excédents de liquidation etc.).12
-
-10
-11
-
-12
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2994).
-[RS 6 103; RO 1966 385 art. 68 ch. I. RO 1974 11 art. 53 al. 1 let. a]. Citation devenue
-sans objet à l’entrée en vigueur de la LF du 27 juin 1973 sur les droits de timbre
-(RS 641.10).
-Nouvelle teneur selon le ch. I de l’O du 20 mai 1992, en vigueur depuis le 1er juillet 1992
-(RO 1992 1200).
-
-642.211
-
-O sur l’impôt anticipé
-
+participation gratuits, excédents de liquidation etc.).13
 2 Est un rendement imposable de bons de participation et de bons de
 
 jouissance, toute prestation appréciable en argent, fondée sur le droit
 de participation ou le droit de jouissance, et faite aux possesseurs de
 ces droits; le remboursement de la valeur nominale des bons de participation émis gratuitement ne constitue pas un élément du rendement
 imposable, pour autant que la société prouve qu’elle a payé l’impôt
-anticipé sur la valeur nominale lors de l’émission des titres.13
+anticipé sur la valeur nominale lors de l’émission des titres.14
 3 Un transfert de siège qui produit ses effets conformément à l’art. 10
 
 de l’arrêté du Conseil fédéral du 12 avril 1957 protégeant par des
 mesures conservatoires les personnes morales, sociétés de personnes
-et raisons individuelles14 ne tombe pas sous le coup de l’art. 4, al. 2,
+et raisons individuelles15 ne tombe pas sous le coup de l’art. 4, al. 2,
 de la loi.
 Art. 21
 II. Relevé
@@ -525,6 +540,10 @@ sociétés à
 responsabilité
 limitée
 a. En général
+
+13
+14
+15
 
 1 Toute
 
@@ -544,6 +563,18 @@ b.
 
 si une prestation imposable découle de la décision d’affectation du bénéfice;
 
+Nouvelle teneur selon le ch. I de l’O du 20 mai 1992, en vigueur depuis le 1er juillet 1992
+(RO 1992 1200).
+Nouvelle teneur selon le ch. I de l’O du 20 mai 1992, en vigueur depuis le 1er juillet 1992
+(RO 1992 1200).
+RS 531.54
+
+9
+
+642.211
+
+Impôts
+
 c.
 
 si une prestation imposable est échue au courant de l’exercice
@@ -552,37 +583,17 @@ comptable;
 d.
 
 si la société est taxée sur la base de l’art. 69 de la loi fédérale
-du 14 décembre 1990 sur l’impôt fédéral direct15 ou de
+du 14 décembre 1990 sur l’impôt fédéral direct16 ou de
 l’art. 28 de la loi fédérale du 14 décembre 1990 sur
-l’harmonisation des impôts directs des cantons et des communes16; ou
+l’harmonisation des impôts directs des cantons et des communes17; ou
 
 e.
 
 si la société a été au bénéfice d’une convention de double
-imposition conclue entre la Suisse et un autre Etat.17
+imposition conclue entre la Suisse et un autre Etat.18
 
 1bis Dans les autres cas, la société doit remettre les documents sur
-demande de l’Administration fédérale des contributions.18
-13
-14
-15
-16
-17
-
-Nouvelle teneur selon le ch. I de l’O du 20 mai 1992, en vigueur depuis le 1er juillet 1992
-(RO 1992 1200).
-RS 531.54
-RS 642.11
-RS 642.14
-Nouvelle teneur selon le ch. I 2 de l'O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5073).
-
-9
-
-642.211
-
-Impôts
-
+demande de l’Administration fédérale des contributions.19
 2 L’impôt sur des rendements qui ne sont pas échus à la suite de l’ap-
 
 probation du compte annuel ou qui ne sont pas versés sur la base du
@@ -608,10 +619,31 @@ transfert de siège
 
 1 Si une société anonyme ou une société à responsabilité limitée est
 
-dissoute (art. 736 et 820 du code des obligations19), elle doit en informer sans délai l’Administration fédérale des contributions.
+dissoute (art. 736 et 820 du code des obligations20), elle doit en informer sans délai l’Administration fédérale des contributions.
 2 La société dissoute doit adresser à l’Administration fédérale des con-
 
 tributions une copie signée du bilan dressé par les liquidateurs et l’informer régulièrement, suivant ses instructions, de l’état de la liquidation et en particulier de l’utilisation de l’actif; la liquidation terminée,
+
+16
+17
+18
+19
+20
+
+10
+
+RS 642.11
+RS 642.14
+Nouvelle teneur selon le ch. I 2 de l'O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5073).
+Introduit par le ch. I 2 de l'O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5073).
+RS 220
+
+642.211
+
+O sur l’impôt anticipé
+
 une copie signée du compte de liquidation, avec un relevé concernant
 la répartition de l’excédent de liquidation, doivent être adressés à
 l’Administration fédérale des contributions.
@@ -629,19 +661,6 @@ transfert de siège et en même temps payer l’impôt dû sur la fortune
 excédant le montant du capital social versé. Cette disposition est
 également applicable si une société, dont le siège statutaire se trouve à
 l’étranger, veut transférer à l’étranger sa direction effective.
-18
-19
-
-10
-
-Introduit par le ch. I 2 de l'O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5073).
-RS 220
-
-642.211
-
-O sur l’impôt anticipé
-
 Art. 23
 2. Sociétés
 coopératives
@@ -655,8 +674,8 @@ registre du commerce ou dès l’adoption des dispositions correspondantes dans 
 joint à la déclaration.
 2 Les art. 21 et 22 sont applicables par analogie au relevé de l’impôt,
 
-au dépôt des comptes annuels et à la dissolution de la société coopérative.20
-3 à 5 …21
+au dépôt des comptes annuels et à la dissolution de la société coopérative.21
+3 à 5 …22
 
 Art. 24
 III. Déclaration
@@ -665,6 +684,9 @@ paiement de
 l’impôt
 1. Cas
 d’application
+
+21
+22
 
 1 La société peut être autorisée, à sa demande, à exécuter son obliga-
 
@@ -682,6 +704,17 @@ en cas d’émission ou d’augmentation de la valeur nominale
 d’actions ou parts sociales au moyen de réserves de la société
 (actions gratuites, etc.);
 
+Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5073).
+Abrogés par le ch. I 2 de l’O du 15 oct. 2008, avec effet au 1er janv. 2009
+(RO 2008 5073).
+
+11
+
+642.211
+
+Impôts
+
 c.
 
 en cas de distribution de dividendes en nature ou d’un excédent de liquidation par cession d’actif;
@@ -694,32 +727,14 @@ en cas de transfert du siège à l’étranger.
 
 que les personnes à qui l’impôt anticipé devrait être transféré (bénéficiaires de la prestation) auraient droit au remboursement de cet impôt
 d’après la loi ou l’ordonnance, et si leur nombre ne dépasse pas vingt.
-Art. 24a22
+Art. 24a23
 2. Déclaration en
 cas de rachat de
 ses droits de
 participation
 
-20
-21
-22
-
 A sa demande, la société peut être autorisée à exécuter son obligation
 fiscale par une déclaration de la prestation imposable, si:
-
-Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5073).
-Abrogés par le ch. I 2 de l’O du 15 oct. 2008, avec effet au 1er janv. 2009
-(RO 2008 5073).
-Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2994). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
-
-11
-
-642.211
-
-Impôts
-
 a.
 
 l’impôt est dû en vertu de l’art. 4a, al. 2, de la loi;
@@ -739,7 +754,7 @@ le vendeur a comptabilisé régulièrement la vente.
 
 Art. 25
 3. Demande;
-autorisation23
+autorisation24
 
 1 La demande doit être adressée par écrit à l’Administration fédérale
 
@@ -765,11 +780,26 @@ bénéficiaire de la prestation à l’échéance de celle-ci.
 
 avant de faire la déclaration, que le bénéficiaire avait encore son
 domicile ou son séjour durable en Suisse à l’échéance de la prestation.
+
+23
+24
+
+12
+
+Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2994). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2994).
+
+O sur l’impôt anticipé
+
+642.211
+
 Art. 26
 4. Déclaration;
 réclamation
 subséquente de
-l’impôt24
+l’impôt25
 
 1 La déclaration de la prestation imposable doit contenir toutes les in-
 
@@ -782,21 +812,6 @@ l’al. 1 quant à son contenu et au nombre des exemplaires requis, il
 n’est pas besoin d’adresser une déclaration; sinon, la déclaration
 remplaçant le paiement de l’impôt (art. 24, al. 1, let. a) doit être
 envoyée dans les trente jours qui suivent l’autorisation.
-
-23
-24
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2994).
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2994).
-
-O sur l’impôt anticipé
-
-642.211
-
 3 L’Administration fédérale des contributions envoie les déclarations
 
 aux autorités cantonales compétentes. Celles-ci sont tenues, lorsque la
@@ -807,7 +822,7 @@ réserve, conformément à l’art. 25, al. 2, de lui faire savoir si le bénéf
 l’impôt, l’Administration fédérale des contributions réclame l’impôt à
 la société ou aux personnes responsables avec elle. La poursuite
 pénale est réservée.
-Art. 26a25
+Art. 26a26
 5. Déclaration
 remplaçant le
 paiement de
@@ -822,7 +837,7 @@ de capitaux ou la collectivité publique au sens de l'art. 24, al. 1 de la
 loi qui détient directement au moins 20 % du capital d’une société de
 capitaux ou d’une société coopérative peut, au moyen d’un formulaire
 officiel, ordonner à cette société de lui verser ses dividendes sans
-déduire l’impôt anticipé.26
+déduire l’impôt anticipé.27
 2 De son côté, la société assujettie à l’impôt complète la demande et
 
 l’envoie spontanément à l’Administration fédérale des contributions
@@ -832,7 +847,27 @@ officiel à joindre au compte annuel. L’art. 21 est applicable.
 
 que la société de capitaux, la société coopérative, le placement collectif de capitaux ou la collectivité publique à qui l’impôt anticipé
 devrait être transféré aurait droit au remboursement de cet impôt
-d’après la loi ou l’ordonnance.27
+d’après la loi ou l’ordonnance.28
+25
+26
+27
+28
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2994).
+Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2994).
+Nouvelle teneur selon le ch. I 2 de l'O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5073).
+Nouvelle teneur selon le ch. I 2 de l'O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5073).
+
+13
+
+642.211
+
+Impôts
+
 4 Si le contrôle de l’Administration fédérale des contributions révèle
 
 que la procédure de déclaration a été utilisée à tort, l’impôt anticipé
@@ -847,32 +882,14 @@ IV. Remise
 doit être adressée à l’Administration fédérale des contributions au plus
 tard avec le relevé de l’impôt échu (art. 21) ou avec la déclaration
 d’impôt (art. 23, al. 2).
-
-25
-26
-27
-
-Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2994).
-Nouvelle teneur selon le ch. I 2 de l'O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5073).
-Nouvelle teneur selon le ch. I 2 de l'O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5073).
-
-13
-
-642.211
-
-Impôts
-
 2 L’Administration fédérale des contributions peut exiger du requérant
 
 les renseignements et pièces justificatives nécessaires sur tous les faits
 qui pourraient être importants pour la remise; si le requérant ne satisfait pas à l’obligation qui lui est imposée, la demande est rejetée.
 
 C. Impôt sur le rendement des parts de placement collectif
-de capitaux28
-Art. 2829
+de capitaux29
+Art. 2830
 I. Objet
 de l’impôt
 1. Rendement
@@ -896,21 +913,11 @@ capital, les versements en capital et les rendements des immeubles
 détenus en propriété directe distribués sont exonérés de l’impôt, s’ils
 sont indiqués séparément dans le relevé destiné au porteur de la part.
 
-Art. 29
-2. Répartition
-des pertes et des
-frais
-
-28
-
 29
 
-14
+30
 
-Les pertes subies dans un placement collectif de capitaux et les frais
-en rapport avec la réalisation des bénéfices en capital (frais
-d’obtention du bénéfice, commission de distribution, etc.) doivent être
-comptabilisés au débit des bénéfices en capital réalisés et du capital.
+14
 
 Nouvelle expression selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 5073). Il a été tenu compte de cette modification dans tout le
@@ -922,12 +929,22 @@ Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 
 
 O sur l’impôt anticipé
 
+Art. 29
+2. Répartition
+des pertes et des
+frais
+
+Les pertes subies dans un placement collectif de capitaux et les frais
+en rapport avec la réalisation des bénéfices en capital (frais
+d’obtention du bénéfice, commission de distribution, etc.) doivent être
+comptabilisés au débit des bénéfices en capital réalisés et du capital.
 Art. 30
+
 3. Direction du
 fonds et banque
-dépositaire30
+dépositaire31
 
-1 …31
+1 …32
 2 Toute disposition traitant de «direction du fonds» ou de «banque
 
 dépositaire» s’applique par analogie aux personnes qui exercent ces
@@ -939,7 +956,7 @@ comme contribuable
 1 La personne domiciliée en Suisse qui est contribuable selon l’art. 10,
 
 al. 2 de la loi est tenue, avant que l’émission de parts n’ait commencé,
-de s’annoncer spontanément à l’Administration fédérale des contributions.32
+de s’annoncer spontanément à l’Administration fédérale des contributions.33
 2 La déclaration indiquera: le nom (raison sociale) et le siège de la
 
 direction du fonds, ceux de la banque dépositaire et, si la direction du
@@ -947,8 +964,13 @@ fonds et la banque dépositaire se trouvent à l’étranger, ceux de la
 personne domiciliée en Suisse qui s’est jointe à elles pour l’émission
 des parts, ainsi que ceux de toute personne servant en Suisse de domicile de paiement (art. 10, al. 2 de la loi); le nom du placement collectif
 de capitaux; la date à laquelle l’émission des parts commencera;
-l’exercice comptable et la durée du fonds.33
+l’exercice comptable et la durée du fonds.34
 2bis Les documents suivants sont à remettre avec l’annonce:
+
+31
+32
+33
+34
 
 a.
 
@@ -964,32 +986,11 @@ c.
 
 le contrat de société de la société en commandite de placements collectifs;
 
-d.
-
-les statuts et le règlement de placement de la société
-d’investissement à capital fixe (SICAF).34
-
-3 Les
-
-modifications qui surviennent après le début de l’activité
-concernant les données et les documents visés aux al. 2 et 2bis, en
-particulier l’ouverture de domiciles de paiement, doivent être déclarées spontanément à l’Administration fédérale des contributions.35
-30
-31
-32
-33
-34
-35
-
 Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5073).
 Abrogé par le ch. I 2 de l’O du 15 oct. 2008, avec effet au 1er janv. 2009
 (RO 2008 5073).
 Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5073).
-Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5073).
-Introduit par le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5073).
 Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5073).
@@ -1000,6 +1001,16 @@ Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 
 
 Impôts
 
+d.
+
+les statuts et le règlement de placement de la société
+d’investissement à capital fixe (SICAF).35
+
+3 Les
+
+modifications qui surviennent après le début de l’activité
+concernant les données et les documents visés aux al. 2 et 2bis, en
+particulier l’ouverture de domiciles de paiement, doivent être déclarées spontanément à l’Administration fédérale des contributions.36
 4 Si des parts sont émises par une personne domiciliée à l’étranger
 
 conjointement avec une personne domiciliée en Suisse, la personne
@@ -1019,7 +1030,7 @@ la base d’un relevé sur formule officielle.
 
 de remettre spontanément à l’Administration fédérale des contributions le rapport annuel et les comptes annuels établis selon la loi
 fédérale du 23 juin 2006 sur les placements collectifs de capitaux
-(LPCC)36. 37
+(LPCC)37. 38
 3 Le
 
 compte annuel qui doit être remis conformément à l’al. 2
@@ -1028,17 +1039,40 @@ indiquera quelle partie des bénéfices en capital figurant dans ce compte a ét
 4 Si, dans les six mois suivant la fin de l’exercice, le rapport annuel et
 le compte annuel n’ont pas encore été établis, le contribuable est tenu
 d’indiquer à l’Administration fédérale des contributions, avant l’expiration du septième mois, les motifs du retard et la date présumée de
-l’établissement du rapport annuel et du compte annuel.38
+l’établissement du rapport annuel et du compte annuel.39
 
 Art. 33
 2. Liquidation;
 transfert de siège
 à l’étranger
 
+35
+36
+37
+38
+39
+
+16
+
 1 Si un placement collectif de capitaux est dissous, le contribuable est
 
 tenu d’en informer l’Administration fédérale des contributions avant
 tout acte de liquidation.
+
+Introduit par le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5073).
+Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5073).
+RS 951.31
+Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5073).
+Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5073).
+
+642.211
+
+O sur l’impôt anticipé
+
 2 Le commerce des parts sera suspendu en bourse dès le moment de la
 
 dissolution.
@@ -1050,28 +1084,11 @@ après que l’Administration fédérale des contributions y a consenti.
 personne domiciliée en Suisse ne lui succède pas dans ses obligations
 fiscales, conformément à l’art. 10, al. 2, de la loi, il doit en informer
 sans délai l’Administration fédérale des contributions.
-
-36
-37
-38
-
-16
-
-RS 951.31
-Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5073).
-Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5073).
-
-642.211
-
-O sur l’impôt anticipé
-
 Art. 34
 IV. Non-perception de l’impôt
 contre
 déclaration de
-domicile39
+domicile40
 1. Conditions
 
 1 Si le contribuable établit de façon plausible que le rendement impo-
@@ -1083,7 +1100,7 @@ l’impôt, dans la mesure où le rendement est versé, viré ou crédité à de
 2 L’autorisation est accordée si le contribuable donne toute garantie
 
 pour un contrôle exact des comptes annuels et des déclarations bancaires qui lui sont remises; elle peut être limitée aux déclarations de
-certains instituts.40
+certains instituts.41
 3 L’Administration fédérale des contributions révoquera l’autorisation
 
 si son usage correct ou si le contrôle ne sont plus garantis.
@@ -1105,19 +1122,30 @@ domicile
 suivants:
 a. Etablissement
 
-39
-
+a.
 40
+
 41
 42
 
-a.
+banques au sens de la loi du 8 novembre 1934 sur les banques42;
 
-banques au sens de la loi du 8 novembre 1934 sur les banques41;
+Nouvelle expression selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5073). Il a été tenu de cette modification dans tout le présent
+texte.
+Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5073).
+RS 952.0
+
+17
+
+642.211
+
+Impôts
 
 b.
 
-directions de fonds suisses au sens de la LPCC42;
+directions de fonds suisses au sens de la LPCC43;
 
 c.
 
@@ -1128,27 +1156,13 @@ d.
 
 services de dépôts suisses soumis à une surveillance officielle;
 
-Nouvelle expression selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5073). Il a été tenu de cette modification dans tout le présent
-texte.
-Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5073).
-RS 952.0
-RS 951.31
-
-17
-
-642.211
-
-Impôts
-
 e.
 
 commerçants de titres selon l’art. 3, al. 5 de l’ordonnance du
-2 décembre 1996 sur les bourses43 agissant pour le compte de
-clients.44
+2 décembre 1996 sur les bourses44 agissant pour le compte de
+clients.45
 
-2 L’institut doit confirmer par écrit dans la déclaration:45
+2 L’institut doit confirmer par écrit dans la déclaration:46
 
 a.
 
@@ -1172,22 +1186,13 @@ d’étrangers en faveur desquels une déclaration de domicile peut être
 4 Un institut qui n’a pas les parts en dépôt à l’échéance du rendement
 
 imposable ne peut délivrer une déclaration que sur la base d’une
-déclaration correspondante établie par un autre institut suisse.46
+déclaration correspondante établie par un autre institut suisse.47
 5 L’Administration fédérale des contributions peut aussi admettre les
 
-déclarations de domicile d’un institut étranger soumis à une surveillance officielle.47
+déclarations de domicile d’un institut étranger soumis à une surveillance officielle.48
 6 Les déclarations de domicile sous forme électronique ne sont admi-
 
-ses que si l’Administration fédérale des contributions les a autorisées.48
-Art. 37
-b. Contrôle
-
-1 L’institut qui délivre une déclaration doit soumettre, à la demande de
-
-l’Administration fédérale des contributions, les pièces justificatives
-nécessaires au contrôle, y compris les pièces qu’il doit, au besoin, se
-procurer auprès de la banque étrangère ou de l’office de dépôt (art. 36,
-al. 5).49
+ses que si l’Administration fédérale des contributions les a autorisées.49
 
 43
 44
@@ -1199,6 +1204,7 @@ al. 5).49
 
 18
 
+RS 951.31
 RS 954.11
 Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5073).
@@ -1210,13 +1216,19 @@ Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 
 (RO 2008 5073).
 Introduit par le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5073).
-Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5073).
 
 O sur l’impôt anticipé
 
 642.211
 
+Art. 37
+b. Contrôle
+
+1 L’institut qui délivre une déclaration doit soumettre, à la demande de
+l’Administration fédérale des contributions, les pièces justificatives
+nécessaires au contrôle, y compris les pièces qu’il doit, au besoin, se
+procurer auprès de la banque étrangère ou de l’office de dépôt (art. 36,
+al. 5).50
 2 Si l’institut se refuse à présenter les pièces justificatives, s’il produit
 
 des pièces insuffisantes ou s’il a donné une déclaration inexacte,
@@ -1224,7 +1236,7 @@ l’impôt doit être acquitté. L’Administration fédérale des contributions
 peut interdire à l’institut de délivrer des déclarations, auquel cas, elle
 informe les autres instituts, de même que le contribuable, qu’à l’avenir
 les déclarations de cet institut seront sans effet. L’ouverture de la
-procédure pénale est réservée.50
+procédure pénale est réservée.51
 Art. 38
 V. Déclaration
 remplaçant le
@@ -1243,7 +1255,7 @@ l’échéance de cet impôt.
 
 de domicile après l’établissement du relevé définitif, l’impôt anticipé
 déjà payé sur ces rendements peut être déduit dans le prochain relevé.
-Art. 38a51
+Art. 38a52
 4. Relevé
 
 1 Sur demande, l’Administration fédérale des contributions peut auto-
@@ -1253,16 +1265,13 @@ déclaration des prestations imposables pour autant que ses investisseurs soient
 professionnelle, de la prévoyance liée, des institutions de libre passage, des assurances sociales ou des caisses de compensation, ainsi que
 des assureurs sur la vie soumis à la surveillance de la Confédération
 ou des assureurs suisses sur la vie de droit public.
-2 La procédure de déclaration est admissible seulement s’il est établi
-
-que les bénéficiaires de la prestation à qui l’impôt anticipé devrait être
-transféré auraient droit au remboursement de cet impôt d’après la loi
-ou l’ordonnance. Les art. 25 et 26, al. 1, 2 et 4 sont applicables par
-analogie à la procédure.
 
 50
 51
+52
 
+Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5073).
 Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5073).
 Introduit par le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
@@ -1273,6 +1282,13 @@ Introduit par le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv
 642.211
 
 Impôts
+
+2 La procédure de déclaration est admissible seulement s’il est établi
+
+que les bénéficiaires de la prestation à qui l’impôt anticipé devrait être
+transféré auraient droit au remboursement de cet impôt d’après la loi
+ou l’ordonnance. Les art. 25 et 26, al. 1, 2 et 4 sont applicables par
+analogie à la procédure.
 
 Chapitre 3
 
@@ -1292,7 +1308,7 @@ me totale gagnée par le billet entier est déterminante pour l’assujettisseme
 
 loi, sont les opérations assimilées aux loteries et aux concours par
 l’art. 43 de l’ordonnance du 27 mai 1924 relative à la loi fédérale sur
-les loteries et les paris professionnels52.
+les loteries et les paris professionnels53.
 Art. 40
 II. Déclaration
 comme
@@ -1310,16 +1326,12 @@ l’organisateur et d’un éventuel représentant; la désignation de l’entre
 de l’émission, le nombre de billets, le nombre et la somme totale des
 lots; la durée de l’opération; la date du tirage; le délai de prescription
 des lots non réclamés (art. 12 de la LF du 8 juin 1923 sur les loteries et
-les paris professionnels53).
+les paris professionnels54).
 3 Les autorités cantonales compétentes pour autoriser les loteries et
 
 paris sont tenues de rappeler aux organisateurs l’obligation de faire la
 déclaration prévue à l’al. 1; elles doivent envoyer à l’Administration
-fédérale des contributions un double de l’état qu’elles adressent à
-l’Office fédéral de la police54 du Département fédéral de justice et
-police concernant les autorisations accordées par elles.
 
-52
 53
 54
 
@@ -1327,14 +1339,14 @@ police concernant les autorisations accordées par elles.
 
 RS 935.511
 RS 935.51
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
-cette modification dans tout le présent texte.
-
-642.211
 
 O sur l’impôt anticipé
 
+642.211
+
+fédérale des contributions un double de l’état qu’elles adressent à
+l’Office fédéral de la police55 du Département fédéral de justice et
+police concernant les autorisations accordées par elles.
 Art. 41
 III. Paiement de
 l’impôt;
@@ -1372,6 +1384,18 @@ déduction de l’impôt; en même temps, l’organisateur doit attester par
 
 née civile au cours de laquelle l’impôt a été payé.
 
+55
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
+cette modification dans tout le présent texte.
+
+21
+
+642.211
+
+Impôts
+
 Chapitre 4
 
 Impôt sur les prestations d’assurances
@@ -1390,13 +1414,6 @@ surance est soumise à l’impôt si le preneur d’assurance ou l’ayant
 droit est domicilié en Suisse au moment de sa demande de résiliation
 (demande de rachat, etc.) ou au moment de la déclaration de résiliation
 de l’assureur.
-
-21
-
-642.211
-
-Impôts
-
 2 Si une assurance est totalement ou partiellement résiliée de façon
 
 anticipée et que la prestation de l’assureur, à elle seule ou ajoutée à
@@ -1440,6 +1457,13 @@ de groupe.
 2 Si l’assureur de groupe verse sa prestation directement à l’assuré ou
 
 à un ayant droit, il doit aussi indiquer dans la déclaration de la prestation imposable le nom du preneur de l’assurance de groupe.
+
+22
+
+O sur l’impôt anticipé
+
+642.211
+
 3 L’assureur de groupe ou le preneur de l’assurance de groupe qui est
 
 exempté de l’obligation fiscale (al. 1), n’est pas dispensé de tenir la
@@ -1450,13 +1474,6 @@ concernant le rapport d’assurance.
 4 L’indemnité de départ versée à un assuré en cas de cessation préma-
 
 turée des rapports de service est libérée de l’impôt si elle est directement transférée, en vue du rachat, par l’institution d’assurance de l’ancien assureur à celle du nouveau.
-
-22
-
-O sur l’impôt anticipé
-
-642.211
-
 5 Le présent article est applicable par analogie aux assurances indivi-
 
 duelles qu’une institution de prévoyance conclut comme preneur d’assurance.
@@ -1500,6 +1517,12 @@ déclarations prévues à l’art. 19 de la loi.
 fédérale des contributions peut admettre, à des
 charges et conditions qu’elle fixera, des déclarations non signées.
 
+23
+
+642.211
+
+Impôts
+
 3 Si plusieurs prestations en capital doivent être effectuées successi-
 
 vement sur la base d’une même assurance, la déclaration de la première prestation indiquera les prétentions d’assurances qui arriveront
@@ -1509,13 +1532,6 @@ ultérieurement à échéance.
 comme prestation en capital, lors du versement de la première rente;
 les bases de calcul de la valeur actuelle et l’échéance de la dernière
 rente doivent être indiquées.
-
-23
-
-642.211
-
-Impôts
-
 5 Pour les rentes viagères et les pensions, la déclaration de la première
 
 rente indiquera le début du service de la rente, le montant de la rente
@@ -1562,16 +1578,17 @@ prescrite.
 2 Pour l’impôt sur les rentes viagères et les pensions, une seule attes-
 
 tation sera établie concernant toute l’année civile.
-3 Si une prestation d’assurance est répartie entre plusieurs ayants droit,
-
-chacun d’eux peut demander, pour sa part, une attestation qui doit être
-désignée comme une attestation partielle.
 
 24
 
 642.211
 
 O sur l’impôt anticipé
+
+3 Si une prestation d’assurance est répartie entre plusieurs ayants droit,
+
+chacun d’eux peut demander, pour sa part, une attestation qui doit être
+désignée comme une attestation partielle.
 
 Titre 2
 Chapitre 1
@@ -1613,24 +1630,20 @@ ou de l’usage international ont droit au remboursement de l’impôt anticipé
 fédérale des contributions sur formule officielle.
 3 L’impôt anticipé est remboursé en espèces ou imputé sur l’impôt
 
-pour la défense nationale55 dû par le requérant.
+pour la défense nationale56 dû par le requérant.
 Art. 53
 3. Caisses
 d’assurances et
 institutions de
 prévoyance
 
+56
+
 1 Les établissements, caisses et autres institutions servant à l’assu-
 
 rance-vieillesse, invalidité ou survivants, ou à la prévoyance sociale,
 ont droit au remboursement de l’impôt anticipé qui a été déduit des
 rendements de leurs propres placements ou de ceux qu’ils ont effectués au nom de leurs déposants.
-2 La demande doit être adressée à l’Administration fédérale des contri-
-
-butions; si elle comprend des rendements de placements effectués au
-nom des déposants, elle doit être accompagnée d’une liste indiquant
-les nom et adresse de ces déposants, ainsi que le montant de leurs placements et le rendement brut de ceux-ci.
-55
 
 Actuellement «impôt fédéral direct».
 
@@ -1640,6 +1653,11 @@ Actuellement «impôt fédéral direct».
 
 Impôts
 
+2 La demande doit être adressée à l’Administration fédérale des contri-
+
+butions; si elle comprend des rendements de placements effectués au
+nom des déposants, elle doit être accompagnée d’une liste indiquant
+les nom et adresse de ces déposants, ainsi que le montant de leurs placements et le rendement brut de ceux-ci.
 3 Les déposants n’ont individuellement aucun droit au remboursement
 
 de l’impôt anticipé qui doit être demandé conformément à l’al. 1, et
@@ -1661,12 +1679,12 @@ d’entreprise
 sens de l’art. 9, al. 2, de la loi, a droit au remboursement de l’impôt
 anticipé pour le compte du déposant, si sa part aux rendements bruts
 ne dépasse pas 200 francs pour une année civile. La demande doit être
-adressée à l’Administration fédérale des contributions.56
+adressée à l’Administration fédérale des contributions.57
 2 Si cette part dépasse 200 francs, l’association ou la caisse est tenue
 
 d’informer le déposant qu’il doit lui-même demander le remboursement de l’impôt anticipé et qu’il ne l’obtiendra que sur la base d’une
 attestation selon l’art. 3, al. 2. L’association ou la caisse doit, à la
-demande du déposant, lui délivrer l’attestation. 57
+demande du déposant, lui délivrer l’attestation. 58
 3 Pour
 
 éviter des complications disproportionnées, l’Administration
@@ -1681,22 +1699,18 @@ masses de biens
 sans personnalité
 juridique
 
-56
 57
 58
 59
+60
 
 26
 
 Ont droit au remboursement de l’impôt anticipé, comme les personnes
 morales:
-a.58 les entreprises communes (consortiums de construction et
+a.59 les entreprises communes (consortiums de construction et
 autres) et les communautés de propriétaires par étages
-(art. 712a ss du code civil59), pour la part échéant au copropriétaire domicilié en Suisse, si l’impôt anticipé a été déduit
-des intérêts d’avoirs constitués exclusivement pour des buts de
-l’entreprise commune ou pour financer les charges et frais
-communs de la communauté des propriétaires par étages et si
-une liste indiquant le nom, l’adresse, le domicile et la part de
+(art. 712a ss du code civil60), pour la part échéant au copropriétaire domicilié en Suisse, si l’impôt anticipé a été déduit
 
 Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 3471).
@@ -1710,6 +1724,10 @@ RS 210
 
 O sur l’impôt anticipé
 
+des intérêts d’avoirs constitués exclusivement pour des buts de
+l’entreprise commune ou pour financer les charges et frais
+communs de la communauté des propriétaires par étages et si
+une liste indiquant le nom, l’adresse, le domicile et la part de
 tous les participants est jointe à la demande de remboursement;
 b.
 
@@ -1735,7 +1753,7 @@ privés
 
 1 Les banquiers privés soumis à la loi fédérale du 8 novembre 1934 sur
 
-les banques60, qui exploitent leur entreprise en raison individuelle,
+les banques61, qui exploitent leur entreprise en raison individuelle,
 doivent adresser à l’Administration fédérale des contributions la
 demande en remboursement de l’impôt anticipé déduit des revenus
 provenant de l’actif de l’entreprise.
@@ -1756,6 +1774,17 @@ la place du tiers.
 2 Le remboursement est accordé conformément aux règles applicables
 
 au représenté ou à l’auteur du droit.
+
+61
+
+RS 952.0
+
+27
+
+642.211
+
+Impôts
+
 Art. 58
 3. Héritiers
 a. Droit
@@ -1767,17 +1796,7 @@ leur lieu de séjour.
 2 Si le rendement soumis à l’impôt anticipé d’un élément de la succes-
 
 sion est échu après le décès et avant le partage, chaque héritier a droit
-au remboursement de l’impôt anticipé au prorata de sa part successo60
-
-RS 952.0
-
-27
-
-642.211
-
-Impôts
-
-rale, dans la mesure où il remplit personnellement les conditions
+au remboursement de l’impôt anticipé au prorata de sa part successorale, dans la mesure où il remplit personnellement les conditions
 requises.
 3 Si, en vertu de la législation cantonale, une communauté héréditaire
 
@@ -1814,27 +1833,26 @@ Sport-Toto,
 prestation
 d’assurance)
 
+28
+
 1 Si vingt personnes au maximum se sont liées entre elles par contrat
 
 afin d’effectuer et de gérer en commun des placements en titres (club
 d’investissement), l’Administration fédérale des contributions peut
 permettre, à des charges et conditions qu’elle fixera, que le remboursement de l’impôt anticipé déduit du rendement des titres fasse l’objet
 d’une demande commune présentée à la Confédération.
+
+642.211
+
+O sur l’impôt anticipé
+
 2 Si plusieurs personnes ont fait, grâce à une mise commune, un gain
 
 de loterie ayant subi la déduction de l’impôt anticipé (club de SportToto, etc.), le remboursement doit être demandé par chacun des participants au prorata de sa part au gain; doit être jointe à la demande, une
 attestation signée par le porteur de l’attestation originale (art. 41, al. 3)
 donnant tous les renseignements contenus dans l’attestation originale
 et indiquant la part au gain du requérant. Si tous les participants sont
-assujettis à l’impôt dans le même canton, l’autorité cantonale compé-
-
-28
-
-642.211
-
-O sur l’impôt anticipé
-
-tente peut permettre, à des charges et conditions qu’elle fixera, que le
+assujettis à l’impôt dans le même canton, l’autorité cantonale compétente peut permettre, à des charges et conditions qu’elle fixera, que le
 remboursement fasse l’objet d’une demande commune.
 3 Si plusieurs personnes avaient droit à une prestation d’assurance
 
@@ -1881,21 +1899,20 @@ fédérale des
 générales et prend les décisions particulières nécessaires au rembourcontributions
 
 sement de l’impôt anticipé par la Confédération; elle fixe la forme et
-le contenu des formules de demandes en remboursement et des questionnaires et désigne les pièces justificatives qui doivent être jointes
-aux demandes.
-
-2 Les
-
-art. 6 et 7 concernant les demandes de renseignements, les
-auditions et l’examen des livres sont applicables par analogie à la procédure en remboursement.
-
 29
 
 642.211
 
 Impôts
 
+le contenu des formules de demandes en remboursement et des questionnaires et désigne les pièces justificatives qui doivent être jointes
+aux demandes.
+2 Les
+
+art. 6 et 7 concernant les demandes de renseignements, les
+auditions et l’examen des livres sont applicables par analogie à la procédure en remboursement.
 Art. 64
+
 II. Obligations
 du requérant
 
@@ -1914,39 +1931,30 @@ Art. 65
 III. Remboursements par
 acomptes
 1. Conditions et
-procédure61
+procédure62
 
 1 Si l’ayant droit établit de façon plausible que son droit au rembour-
 
 sement calculé pour l’année entière porte sur 4000 francs au moins,
 l’Administration fédérale des contributions lui accorde, à sa demande,
 des remboursements par acomptes.
-2 …62
+2 …63
 3 Celui qui a obtenu des remboursements par acomptes est tenu, dans
 
 les trois mois suivant l’expiration de l’année en cause, de présenter
 une demande pour la totalité de l’impôt anticipé, en indiquant les
 acomptes reçus.
-Art. 65a63
+Art. 65a64
 2. Calcul
 
 1 Les remboursements par acomptes sont effectués à la fin de chacun
 
 des trois premiers trimestres et sont calculés de manière à correspondre en principe au quart du montant probable à rembourser pour
 l’année ou l’exercice annuel concerné.
-2 Le calcul des remboursements par acomptes tiendra compte du fait
 
-que les rendements grevés de l’impôt anticipé arrivent à échéance en
-majorité au cours d’un trimestre de l’année ou de l’exercice annuel.
-3 Le calcul des remboursements par acomptes ne tiendra pas compte
-
-du droit au remboursement de l’impôt anticipé dans la mesure où le
-montant correspondant de l’impôt anticipé n’est payable à l’Administration fédérale des contributions qu’au cours de l’année ou de
-l’exercice annuel suivant.
-
-61
 62
 63
+64
 
 30
 
@@ -1959,6 +1967,16 @@ Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 
 642.211
 
 O sur l’impôt anticipé
+
+2 Le calcul des remboursements par acomptes tiendra compte du fait
+
+que les rendements grevés de l’impôt anticipé arrivent à échéance en
+majorité au cours d’un trimestre de l’année ou de l’exercice annuel.
+3 Le calcul des remboursements par acomptes ne tiendra pas compte
+
+du droit au remboursement de l’impôt anticipé dans la mesure où le
+montant correspondant de l’impôt anticipé n’est payable à l’Administration fédérale des contributions qu’au cours de l’année ou de
+l’exercice annuel suivant.
 
 Chapitre 3
 
@@ -2002,25 +2020,16 @@ passée en force.
 
 3 L’Administration fédérale des contributions a qualité pour recourir
 
-devant le Tribunal fédéral.64
+devant le Tribunal fédéral.65
 Art. 67
 2. Autorités
 cantonales
 
+65
+
 1 L’autorité désignée par le canton veille à l’application uniforme des
 
 prescriptions fédérales sur le territoire du canton et exerce la surveillance sur les offices auxquels incombe le remboursement de l’impôt anticipé.
-2 Les cantons doivent soumettre à l’approbation de l’Administration
-
-fédérale des contributions les formules prévues pour demander le
-remboursement de l’impôt anticipé, avant de les éditer.
-3 Les remboursements accordés doivent être portés dans un registre
-
-spécial; les demandes en remboursement traitées et les moyens de
-preuve doivent être conservés, en bon ordre, pendant cinq ans dès la
-fin de l’année civile au cours de laquelle la décision de remboursement est entrée en force.
-
-64
 
 Nouvelle teneur selon le ch. II 46 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
 du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
@@ -2032,6 +2041,15 @@ du Conseil fédéral à la révision totale de la procédure fédérale, en vigu
 
 Impôts
 
+2 Les cantons doivent soumettre à l’approbation de l’Administration
+
+fédérale des contributions les formules prévues pour demander le
+remboursement de l’impôt anticipé, avant de les éditer.
+3 Les remboursements accordés doivent être portés dans un registre
+
+spécial; les demandes en remboursement traitées et les moyens de
+preuve doivent être conservés, en bon ordre, pendant cinq ans dès la
+fin de l’année civile au cours de laquelle la décision de remboursement est entrée en force.
 4 Si une autorité cantonale veut faire contrôler, conformément à l’art.
 
 50, al. 2, de la loi, une attestation concernant la déduction de l’impôt
@@ -2078,9 +2096,15 @@ qui a obtenu le remboursement de l’impôt anticipé sans
 demande préalable est tenu de présenter une demande, soit à la requête
 spéciale de l’autorité, soit avant de quitter le canton, et en tout cas au
 moment où il doit faire une déclaration d’impôt selon le droit cantonal; la demande doit contenir tous les éléments nécessaires afin de
+
+32
+
+642.211
+
+O sur l’impôt anticipé
+
 fixer exactement le droit au remboursement pour l’année où le remboursement a été accordé sans demande préalable et pour déterminer
 les différences en plus ou en moins.
-
 4 Celui qui ne satisfait pas aux obligations prescrites à l’al. 3 est tenu
 
 de restituer le montant qui lui a été remboursé sans demande préalable.
@@ -2088,11 +2112,6 @@ La poursuite pénale est réservée.
 5 Les héritiers répondent solidairement des obligations prescrites aux
 
 al. 3 et 4.
-32
-
-642.211
-
-O sur l’impôt anticipé
 
 Titre 3
 
@@ -2105,13 +2124,31 @@ en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 1967.
 2 Sont abrogées dès cette date les ordonnances du Département fédéral
 
-des finances et des douanes concernant l’impôt anticipé, no 1a, du
-20 novembre 194465, no 2, du 30 juin 194466 no 3, du 21 janvier
-194667, et no 4b, du 19 décembre 195168, ainsi que l’ordonnance du
-31 août 1945 tendant à garantir les droits du fisc en matière d’assurance69.
+des finances et des douanes concernant l’impôt anticipé, no 1a du
+20 novembre 194466, no 2 du 30 juin 194467, no 3 du 21 janvier 194668
+et no 4b du 19 décembre 195169, ainsi que l’ordonnance du 31 août
+1945 tendant à garantir les droits du fisc en matière d’assurance70.
+
+66
+67
+68
+69
+70
+
+[RS 6 341]
+[RS 6 343]
+[RS 6 345]
+[RO 1951 1282]
+[RS 6 350]
+
+33
+
+642.211
+
+Impôts
 
 Dispositions finales de la modification du
-22 novembre 200070
+22 novembre 200071
 1 Les nouvelles dispositions s’appliquent aux prestations imposables
 
 échéant après le 31 décembre 2000. L’art. 24a s’applique lorsque le
@@ -2121,30 +2158,20 @@ délai de l’art. 4a, al. 2, de la loi échoit après le 31 décembre 2000.
 hypothécaires et les lettres de rentes émises en série après le 31 décembre 2000.
 
 Dispositions transitoires de la modification du
-15 octobre 200871
+15 octobre 200872
 La présente modification s’applique aux prestations imposables
 échues après le 31 décembre 2008.
 
-65
-66
-67
-68
-69
-70
+Disposition transitoire de la modification du 18 juin 201073
+Les dispositions modifiées s’appliquent aux prestations imposables
+échéant après le 31 juillet 2010.
+
 71
-
-[RS 6 341]
-[RS 6 343]
-[RS 6 345]
-[RO 1951 1282]
-[RS 6 350]
-RO 2000 2994
-RO 2008 5073
-
-33
-
-642.211
+72
+73
 
 34
 
-Impôts
+RO 2000 2994
+RO 2008 5073
+RO 2010 2963
