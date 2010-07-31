@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "622.112"
 title: "Reglement über die Brückenangebote an den Berufsfachschulen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/85195/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/85197/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17280"
 format: "pdf-layout"
 ---
@@ -13,11 +13,11 @@ format: "pdf-layout"
 
 (Vom 27. Mai 2008)
 
-Der Regierungsrat des Kantons Schwyz
+Der Regierungsrat des Kantons Schwyz,[^2]
 
-in Ausführung von Art. 12 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^2] und Art. 7 der Verordnung über die Berufsbildung vom 19. November 2003,[^3]
+in Ausführung von Art. 12 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^3] und Art. 7 der Verordnung über die Berufsbildung vom 19. November 2003,[^4]
 
-gestützt auf § 8 Abs. 3 der Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung vom 31. Oktober 2006,[^4]
+gestützt auf § 8 Abs. 4 der Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung vom 31. Oktober 2006,[^5]
 
 beschliesst:
 
@@ -36,11 +36,9 @@ Ziel der Brückenangebote ist es, Jugendliche, die nach der obligatorischen Schu
 
 <sup>2</sup> Weitere Brückenangebote kann der Regierungsrat bewilligen, sofern ein entsprechender Bedarf besteht.
 
-###### § 3 Vereinbarung
+###### § 3[^6] Vereinbarung
 
-<sup>1</sup> Die Berufsfachschulen schliessen mit den Jugendlichen eine Ausbildungsvereinbarung ab.
-
-<sup>2</sup> Wird die Vereinbarung nicht eingehalten, so entscheidet die Schulleitung nach Anhören der Beteiligten über den Ausschluss aus dem Brückenangebot.
+Die Berufsfachschulen schliessen mit den Jugendlichen eine Ausbildungsvereinbarung ab.
 
 ###### § 4 Beurteilung
 
@@ -52,11 +50,15 @@ Ziel der Brückenangebote ist es, Jugendliche, die nach der obligatorischen Schu
 
 <sup>4</sup> Alle Lernenden erhalten von der Schulleitung eine Bestätigung über das absolvierte Brückenangebot.
 
-###### § 5 Schulgeld
+###### § 5[^7] Schulgeld
 
-Für den Besuch der Brückenangebote ist ein Schulgeld zu entrichten. Dieses wird vom Regierungsrat festgelegt.
+<sup>1</sup> Für den Besuch der Brückenangebote ist ein Schulgeld zu entrichten. Dieses wird vom Regierungsrat festgelegt.
 
-# II. Aufnahme
+<sup>2</sup> Das Schulgeld ist zu Beginn des Schuljahres fällig.
+
+<sup>3</sup> Bei vorzeitigem Austritt oder Ausschluss aus dem Brückenangebot erfolgt eine Rückerstattung des Schulgeldes nur in besonderen Ausnahmesituationen oder Härtefällen.
+
+# II. Aufnahme, Austritt[^8]
 
 ###### § 6 Anmeldung, Aufnahmekriterien
 
@@ -80,6 +82,20 @@ Für den Besuch der Brückenangebote ist ein Schulgeld zu entrichten. Dieses wir
 
 <sup>2</sup> Die Schulleitung entscheidet über die Aufnahme in das Brückenangebot ihrer Schule. Der Aufnahmeentscheid beinhaltet die Zuweisung in das geeignete Brückenangebot sowie den Schulort.
 
+###### § 7a[^9] Vorzeitiger Austritt, Ausschluss
+
+<sup>1</sup> Ein vorzeitiger Austritt aus dem Brückenangebot ist nur aus wichtigen Gründen möglich und muss von der Schulleitung bewilligt werden.
+
+<sup>2</sup> Die Schulleitung kann Lernende nach Anhören der Beteiligten aus dem Brückenangebot ausschliessen, wenn sie:
+
+- a) Fachkurse nicht besuchen;
+- b) sich nicht um Praktikumsplätze bemühen;
+- c) keinen Einsatz zeigen;
+- d) sich nicht an die Vereinbarung halten;
+- e) gegen die Schulordnung verstossen.
+
+<sup>3</sup> Werden Lernende aus dem Brückenangebot ausgeschlossen oder verlassen sie das Brückenangebot unbewilligt, erhebt die Schulleitung eine Gebühr von bis zu Fr. 1000.--.
+
 # III. Anwendbares Recht
 
 ###### § 8 Ergänzendes Recht
@@ -88,13 +104,13 @@ Für die Brückenangebote finden die Vorschriften über die Berufsbildung, insbe
 
 ###### § 9 Rechtspflege
 
-Verfahren und Rechtsmittel richten sich nach der Verordnung über die Verwaltungsrechtspflege.[^5]
+Verfahren und Rechtsmittel richten sich nach der Verordnung über die Verwaltungsrechtspflege.[^10]
 
 # IV. Schlussbestimmungen
 
 ###### § 10 Änderung bisherigen Rechts
 
-Die Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung vom 31. Oktober 2006[^6] wird wie folgt geändert:
+Die Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung vom 31. Oktober 2006[^11] wird wie folgt geändert:
 
 § 8 Abs. 2, 3 (neu), 4
 
@@ -106,14 +122,19 @@ Bisheriger Abs. 3 wird zu Abs. 4.
 
 ###### § 11 Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt am 1. August 2008 in Kraft.[^7] Die Bestimmungen über das Aufnahmeverfahren kommen bereits für die Aufnahme in die Brückenangebote des Schuljahres 2008/09 zur Anwendung.
+<sup>1</sup> Dieser Beschluss tritt am 1. August 2008 in Kraft.[^12] Die Bestimmungen über das Aufnahmeverfahren kommen bereits für die Aufnahme in die Brückenangebote des Schuljahres 2008/09 zur Anwendung.
 
 <sup>2</sup> Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-9.
-[^2]: SR 412.10.
-[^3]: SR 412.101.
-[^4]: SRSZ 622.111.
-[^5]: SRSZ 234.110.
-[^6]: GS 21-93.
-[^7]: Abl 2008 1160.
+[^1]: GS 22-9 mit Änderung vom 6. Juli 2010 (GS 22-111).
+[^2]: Fassung vom 6. Juli 2010.
+[^3]: SR 412.10.
+[^4]: SR 412.101.
+[^5]: SRSZ 622.111.
+[^6]: Abs. 2 aufgehoben am 6. Juli 2010.
+[^7]: Fassung vom 6. Juli 2010 (Abs. 2 und 3 neu).
+[^8]: Fassung vom 6. Juli 2010.
+[^9]: Neu eingefügt am 6. Juli 2010.
+[^10]: SRSZ 234.110.
+[^11]: GS 21-93.
+[^12]: Abl 2008 1160. Änderung vom 6. Juli 2010 ist am 1. August 2010 (Abl 2010 1562) in Kraft getreten.
