@@ -1,134 +1,151 @@
 ---
 jurisdiction: "ZH"
 number: "415.437"
-title: "Verordnung über das Zentrum für Zahn-, Mund- und Kieferheilkunde der Universität Zürich"
+title: "Verordnung über das Zentrum für Zahnmedizin der Universität Zürich"
 lang: "de"
-version: "2002-12-01"
-source: "https://zh.odat.ch/cc/415.437-039.html"
+version: "2010-08-01"
+source: "https://zh.odat.ch/cc/415.437-070.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22437"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über das Zentrum für Zahn-, Mund- und Kieferheilkunde der Universität Zürich
+Verordnung über das Zentrum für Zahnmedizin der Universität Zürich
 
-(vom 5. Mai 2000)[^1]
+(vom 28. Juni 2010)[^1]
 
 Der Universitätsrat beschliesst:
 
 # 1. Teil: Allgemeines
 
-###### § 1[^2] Aufgaben
+###### § 1 Aufgaben
 
-Das Zentrum für Zahn-, Mund- und Kieferheilkunde sorgt für die wissenschaftliche und praktische Aus-, Weiter- und Fortbildung von Studierenden sowie Zahnärztinnen und Zahnärzten und für die Forschung auf dem Gebiet der Zahnmedizin.
+<sup>1</sup> Das Zentrum für Zahnmedizin hat die Aufgabe, für die wissenschaftliche und praktische Ausbildung von Studierenden der Zahnmedizin und für die Weiter- und Fortbildung von Zahnärztinnen und Zahnärzten zu sorgen. Zudem betreibt und fördert das Zentrum für Zahnmedizin die Forschung auf allen Gebieten der Zahnmedizin.
 
-Am Zentrum werden Patientinnen und Patienten primär zur Erfüllung dieser Aufgaben behandelt.
+<sup>2</sup> Primär zur Erfüllung dieser Aufgaben werden am Zentrum für Zahnmedizin Patientinnen und Patienten behandelt.
 
-# 2. Teil: Zusammensetzung und Organisation
+# 2. Teil: Organisation und Zusammensetzung
 
-###### § 2[^2] Fachbereiche
+###### § 2 Organisation
 
-Das Zentrum besteht aus fünf Kliniken und einem Institut, die je von einer Direktorin oder einem Direktor geleitet werden.
+Das Zentrum besteht aus fünf Kliniken, dem Institut für Orale Biologie und der Verwaltung. Diese Einheiten werden je von einer Direktorin oder einem Direktor geleitet.
 
-###### § 3[^2] Zentrumsvorsteherin oder Zentrumsvorsteher
+###### § 3 Zentrumsvorsteherin oder Zentrumsvorsteher
 
-Das Zentrum wird von einer Vorsteherin oder einem Vorsteher geführt. Sie oder er verfügt über ein entsprechendes Weisungsrecht.
+<sup>1</sup> Das Zentrum wird von einer Zentrumsvorsteherin oder einem Zentrumsvorsteher geführt. Sie oder er verfügt über ein entsprechendes Weisungsrecht.
 
-Die Zentrumsvorsteherin oder der Zentrumsvorsteher sowie ihre oder seine Stellvertretung werden auf Antrag der Zentrumsversammlung von der Universitätsleitung gewählt.
+<sup>2</sup> Die Zentrumsvorsteherin oder der Zentrumsvorsteher trägt die Verantwortung für die Führung des Zentrums für Zahnmedizin. Während ihrer oder seiner Tätigkeit als Zentrumsvorsteherin oder Zentrumsvorsteher wird sie oder er von allfälligen Verpflichtungen in Lehre und Forschung teilweise freigestellt. Es bleibt ihr oder ihm jedoch unbenommen, eine privatärztliche Tätigkeit im Rahmen der entsprechenden Regelungen auszuüben.
 
-Während ihrer oder seiner Tätigkeit als Vorsteherin oder Vorsteher wird sie oder er von allfälligen Verpflichtungen in Lehre und Forschung teilweise freigestellt. Es bleibt ihr oder ihm jedoch unbenommen, eine privatärztliche Tätigkeit im Rahmen der entsprechenden Regelungen auszuüben.
+###### § 4 Zentrumsleitung – a. Zusammensetzung und Beschlussfassung
 
-###### § 4[^2] Verwaltung
+<sup>1</sup> Die Zentrumsleitung besteht aus der Zentrumsvorsteherin oder dem Zentrumsvorsteher sowie der Direktorin oder dem Direktor Forschung, der Direktorin oder dem Direktor Lehre sowie der Direktorin oder dem Direktor Verwaltung.
 
-Die Verwaltung des Zentrums obliegt einer Geschäftsführerin oder einem Geschäftsführer. Für die Ernennung stellt die Vorsteherin oder der Vorsteher Antrag bei der Universitätsleitung.
+<sup>2</sup> Die Mitglieder der Zentrumsleitung, ohne die Direktorin oder den Direktor Verwaltung, sowie deren Stellvertretungen werden auf Antrag der Zentrumsversammlung von der Universitätsleitung für eine Amtszeit von zwei Jahren gewählt. Wiederwahl in derselben Funktion ist für maximal zwei aufeinanderfolgende Amtsperioden möglich. Wählbar sind Mitglieder der Medizinischen Fakultät am Zentrum für Zahnmedizin.
 
-###### § 5[^2] Zentrumsleitung
+<sup>3</sup> Die Direktorin oder der Direktor Verwaltung, die oder der für diese Aufgabe angestellt wird, ist ex officio Mitglied der Zentrumsleitung. Bei der Auswahl bezieht die Zentrumsleitung die anderen Mitglieder der Medizinischen Fakultät am Zentrum für Zahnmedizin ein.
 
-Die Zentrumsleitung besteht aus der Vorsteherin oder dem Vorsteher (Vorsitz), der Stellvertreterin oder dem Stellvertreter und der Geschäftsführerin oder dem Geschäftsführer. Die Prodekanin oder der Prodekan Zahnheilkunde kann überdies in der Zentrumsleitung Einsitz nehmen.
+<sup>4</sup> Die Zentrumsleitung entscheidet mit einfacher Mehrheit. Bei Stimmengleichheit gibt die Zentrumsvorsteherin oder der Zentrumsvorsteher den Stichentscheid.
 
-Die Zentrumsleitung ist zuständig für die
+<sup>5</sup> Die Zentrumsleitung kann weitere Personen mit beratender Stimme zu ihren Sitzungen einladen.
 
-- 1. Leitung des Zentrums,
-- 2. Vertretung des Zentrums gegen aussen,
-- 3. Koordination des Klinikbetriebes,
-- 4. Erstellung der Lehrpläne,
-- 5. Organisation und Durchführung der fakultären Prüfungen,
-- 6. Antragstellung betreffend Tarif- und Gebührenordnung[^3] für das Zentrum zuhanden der Universitätsleitung,
-- 7. Antragstellung zur Entwicklungs- und Finanzplanung des Zentrums, konsolidiert aus den Budgets der Kliniken, zuhanden der Fakultät,
-- 8. Antragstellung zum Erlass der Regelung über die Ausübung der Privatpraxis zuhanden der Universitätsleitung.
+###### § 5 b. Aufgaben
 
-###### § 5a[^4] Zentrumsversammlung
+<sup>1</sup> Die Zentrumsleitung steht den Kliniken, dem Institut für Orale Biologie und der Verwaltung vor. Die Zentrumsleitung ist insbesondere zuständig für die
 
-Die Direktorinnen und Direktoren des Zentrums, eine Delegierte oder ein Delegierter jedes Standes, die Geschäftsführerin oder der Geschäftsführer des Zentrums sowie die Vorsteherin oder der Vorsteher bilden die Zentrumsversammlung und nehmen an deren Sitzungen als stimmberechtigte Mitglieder teil. Die Vorsteherin oder der Vorsteher beruft die Sitzungen mindestens zweimal pro Semester ein und leitet diese.
+- 1. Leitung und Verwaltung des Zentrums,
+- 2. Vertretung des Zentrums gegen innen und aussen,
+- 3. Sicherstellung des Lehrbetriebes und der Prüfungen,
+- 4. Koordination der Forschung am Zentrum,
+- 5. Koordination des Klinikbetriebes,
+- 6. Auswahl der Direktorin oder des Direktors Verwaltung,
+- 7. Antragstellung betreffend Gebührenordnung für das Zentrum an das Dekanat der Medizinischen Fakultät zuhanden der Universitätsleitung,
+- 8. Antragstellung zur Entwicklungs- und Finanzplanung des Zentrums, zuhanden der Medizinischen Fakultät,
+- 9. Leistungsvereinbarung mit der Universität.
 
-Der Zentrumsversammlung obliegt die Beratung und Antragstellung zuhanden der Zentrumsleitung in zahnärztlichen, strukturellen, logistischen, betrieblichen und organisatorischen Belangen des Zentrums im Zusammenhang mit dessen Aufgaben in Unterricht, Forschung und Dienstleitung. Des Weitern obliegt der Zentrumsversammlung die Beratung und Antragstellung zuhanden der Fachbereichs-Sitzung in akademischen Belangen.
+<sup>2</sup> Die Zentrumsleitung kann unter Einbezug der Zentrumsversammlung Kommissionen schaffen und diesen Aufgaben übertragen.
 
-Zu den Sitzungen der Zentrumsversammlung können bei Bedarf weitere Personen eingeladen werden.
+###### § 6 Zentrumsversammlung
 
-# 3. Teil: Privatärztliche Tätigkeit am Zentrum[^2]
+<sup>1</sup> Die Mitglieder der Zentrumsleitung, die Direktorinnen und Direktoren der Kliniken und des Instituts für Orale Biologie sowie eine Delegierte oder ein Delegierter jeden Standes bilden die Zentrumsversammlung und nehmen an deren Sitzungen als stimmberechtigte Mitglieder teil. Die Zentrumsvorsteherin oder der Zentrumsvorsteher beruft die Sitzungen mindestens zweimal pro Semester ein und leitet diese.
 
-###### § 6 Privatpraxis – a) Ärztinnen und Ärzte in leitender Stellung
+<sup>2</sup> Der Zentrumsversammlung obliegt die Beratung und Antragstellung zuhanden der Zentrumsleitung in zahnärztlichen, strukturellen, logistischen, betrieblichen und organisatorischen Belangen des Zentrums im Zusammenhang mit dessen Aufgaben in Lehre, Forschung und Klinikbetrieb.
 
-Für die Ausübung privatärztlicher Tätigkeit durch Leitende Ärztinnen und Ärzte, Oberärztinnen und Oberärzte sowie Oberassistentinnen und Oberassistenten werden höchstens 30 Bewilligungen erteilt. Auf Antrag der Zentrumsversammlung bezeichnet die Vorsteherin oder der Vorsteher zuhanden der Universitätsleitung die Personen, denen die Bewilligung erteilt werden soll.[^2]
+<sup>3</sup> Die Zentrumsversammlung stellt Antrag auf Wahl der Zentrumsvorsteherin oder des Zentrumsvorstehers und der Direktorin oder des Direktors Forschung sowie der Direktorin oder des Direktors Lehre an das Dekanat der Medizinischen Fakultät zuhanden der Universitätsleitung.
 
-Die Bewilligung setzt einen Beschäftigungsgrad von mindestens 80% voraus. Die aufgewendete Arbeitszeit ist zu kompensieren.
+<sup>4</sup> Zu den Sitzungen der Zentrumsversammlung können bei Bedarf weitere Personen mit beratender Stimme eingeladen werden.
 
-Die Ausübung der privatärztlichen Tätigkeit steht unter der Aufsicht der jeweiligen Direktorin oder des jeweiligen Direktors.
+# 3. Teil: Privatärztliche Tätigkeit am Zentrum
 
-###### § 7 b) Gemeinsame Bestimmungen
+###### § 7 Privatpraxis – a. Allgemeine Bestimmungen
 
-Die Ausübung privatärztlicher Tätigkeit von Professorinnen und Professoren sowie Ärztinnen und Ärzten in leitender Stellung darf die universitäre Aufgabenerfüllung nicht beeinträchtigen.
+Die Universitätsleitung kann gemäss § 51 Personalverordnung der Universität Zürich[^2]
 
-Die Bewilligung wird in der Regel für die Dauer der Anstellung erteilt und kann aus besonderen Gründen widerrufen werden.
+Professorinnen und Professoren, leitenden Ärztinnen und Ärzten, Oberärztinnen und Oberärzten sowie Oberassistentinnen und Oberassistenten die Bewilligung erteilen, Patientinnen und Patienten privatärztlich zu behandeln.
 
-Sie gilt nur für persönliche Verrichtungen der Bewilligungsinhaberin und des Bewilligungsinhabers. Bei Abwesenheit kann eine Stellvertreterin oder ein Stellvertreter Privatpatientinnen und Privatpatienten behandeln, wenn sie oder er hierzu eine Bewilligung besitzt.
+###### § 8 b. Ärztinnen und Ärzte in leitender Stellung
 
-Die weiteren Einzelheiten werden in der Bewilligung geregelt.
+<sup>1</sup> Für die Ausübung privatärztlicher Tätigkeit durch leitende Ärztinnen und Ärzte, Oberärztinnen und Oberärzte sowie Oberassistentinnen und Oberassistenten werden höchstens 40 Bewilligungen erteilt. Auf Antrag der Zentrumsversammlung bezeichnet die Zentrumsvorsteherin oder der Zentrumsvorsteher zuhanden der Universitätsleitung die Personen, denen die Bewilligung erteilt werden soll.
 
-###### § 8 Honorarabgabe – a) Professorinnen und Professoren
+<sup>2</sup> Die Bewilligung setzt einen Beschäftigungsgrad von mindestens 80% voraus. Die aufgewendete Arbeitszeit ist zu kompensieren.
 
-Als Entgelt für die Bewilligung zur Ausübung privatärztlicher Tätigkeit haben die Professorinnen und Professoren dem Zentrum 40% der Nettoeinnahmen abzugeben.
+<sup>3</sup> Die Ausübung der privatärztlichen Tätigkeit steht unter der Aufsicht der jeweiligen Klinikdirektorin oder des jeweiligen Klinikdirektors.
 
-###### § 9 b) Ärztinnen und Ärzte in leitender Stellung
+###### § 9 c. Gemeinsame Bestimmungen
 
-Betragen die Einnahmen der Leitenden Ärztinnen und Ärzte, Oberärztinnen und Oberärzte sowie Oberassistentinnen und Oberassistenten nach Abzug der Abgaben an das Zentrum nicht mehr als Fr. 80 000 im Kalenderjahr, haben sie dem Zentrum 30% der Nettoeinnahmen abzugeben. Für Nettoeinnahmen, die diesen Betrag übersteigen, beträgt der Abgabesatz 70%.[^2]
+<sup>1</sup> Die Ausübung privatärztlicher Tätigkeit darf die universitäre Aufgabenerfüllung nicht beeinträchtigen.
 
-###### § 10 c) Gemeinsame Bestimmungen
+<sup>2</sup> Die Bewilligung wird in der Regel für die Dauer der Anstellung erteilt und kann aus besonderen Gründen widerrufen werden.
 
-Die Entschädigung für honorarberechtigte Konsilien sowie Berichte, Zeugnisse und Gutachten über Privatpatientinnen und Privatpatienten wird zu den abgabepflichtigen Erträgen hinzugerechnet.
+<sup>3</sup> Die Bewilligung gilt nur für persönliche Verrichtungen der Bewilligungsinhaberin und des Bewilligungsinhabers. Bei deren oder dessen Abwesenheit kann eine von der Zentrumsvorsteherin oder dem Zentrumsvorsteher bestätigte Stellvertreterin oder ein Stellvertreter die Privatpatientinnen und Privatpatienten vorübergehend behandeln.
+
+<sup>4</sup> Die weiteren Einzelheiten werden in der Bewilligung geregelt.
+
+###### § 10 Honorarabgabe – a. Allgemeine Bestimmungen
+
+<sup>1</sup> Als Entschädigung für die Nutzung von Infrastruktur, Material und Personal im Rahmen der privatärztlichen Tätigkeit entrichten die Bewilligungsinhaberinnen und Bewilligungsinhaber dem Zentrum eine Abgabe.
+
+<sup>2</sup> Die Entschädigung für honorarberechtigte Konsilien sowie Berichte, Zeugnisse und Gutachten über Privatpatientinnen und Privatpatienten wird zu den abgabepflichtigen Erträgen hinzugerechnet.
+
+###### § 11 b. Professorinnen und Professoren
+
+Für Professorinnen und Professoren beträgt der Abgabesatz 40% der Nettoeinnahmen.
+
+###### § 12 c. Ärztinnen und Ärzte in leitender Stellung
+
+Betragen die Einnahmen der leitenden Ärztinnen und Ärzte, Oberärztinnen und Oberärzte sowie Oberassistentinnen und Oberassistenten nach Abzug der Abgaben an das Zentrum nicht mehr als Fr. 90 000 im Kalenderjahr, haben sie dem Zentrum 30% der Nettoeinnahmen abzugeben. Für Nettoeinnahmen, die diesen Betrag übersteigen, beträgt der Abgabesatz 70%.
 
 # 4. Teil: Patientenschutz
 
-###### § 11 Einsichtsrecht
+###### § 13 Einsichtsrecht
 
-Patientinnen und Patienten können Einsicht in die zur Krankengeschichte gehörenden Unterlagen verlangen wie:
+<sup>1</sup> Patientinnen und Patienten können Einsicht in die zur Krankengeschichte gehörenden Unterlagen verlangen wie:
 
 - 1. Ergebnisse apparativer Untersuchungen wie Röntgenbilder, Laborbefunde,
 - 2. Aufzeichnungen über diagnostische und therapeutische Massnahmen,
 - 3. klinischer Status,
 - 4. anamnestische Angaben,
 - 5. Ergebnisse von Tests,
-- 6. Behandlungsprotokolle. Die Einsichtnahme in persönliche Notizen der Ärztinnen und Ärzte ist ausgeschlossen. Für die Vorlegung der Unterlagen und die Anfertigung von Kopien wird in der Regel eine kostendeckende Gebühr erhoben.
+- 6. Behandlungsprotokolle.
 
-###### § 12 Auskünfte
+<sup>2</sup> Die Einsichtnahme in persönliche Notizen der Ärztinnen und Ärzte ist ausgeschlossen.
 
-Dritten darf Auskunft über Patientinnen und Patienten nur mit deren Einverständnis erteilt werden.
+<sup>3</sup> Für die Anfertigung von Kopien wird in der Regel eine kostendeckende Gebühr erhoben.
 
-Vorbehalten bleiben Auskünfte zum Zwecke der Forschung oder auf Grund besonderer Meldepflichten oder -befugnisse.
+###### § 14 Auskünfte
 
-###### § 13 Krankengeschichte
+<sup>1</sup> Dritten darf Auskunft über Patientinnen und Patienten nur mit deren Einverständnis erteilt werden.
+
+<sup>2</sup> Vorbehalten bleiben Auskünfte aufgrund gesetzlich geregelter Meldepflichten oder -befugnisse.
+
+###### § 15 Krankengeschichte
 
 Über jede Patientin und jeden Patienten wird eine Krankengeschichte geführt. Sie bleibt Eigentum des Zentrums und wird während mindestens zehn Jahren nach Abschluss der Behandlung aufbewahrt.
 
-Die jeweilige Direktorin oder der jeweilige Direktor entscheidet über die weitere Aufbewahrung und die wissenschaftliche Verwendung der Krankengeschichte.
-
 # 5. Teil: Schlussbestimmung
 
-###### § 14 Inkrafttreten
+###### § 16 Inkrafttreten
 
-Diese Verordnung tritt auf den 1. Juni 2000 in Kraft. Sie ersetzt die Verordnung über das Zentrum für Zahn-, Mund- und Kieferheilkunde vom 18. Mai 1994.
+Diese Verordnung tritt am 1. August 2010 in Kraft. Die Verordnung über das Zentrum für Zahn-, Mund- und Kieferheilkunde vom 5. Mai 2000 wird aufgehoben.
 
-[^1]: OS 56, 106.
-[^2]: Fassung gemäss URB vom 25. November 2002 (OS 57, 401). In Kraft seit 1. Dezember 2002.
-[^3]: 415.439.5.
-[^4]: Eingefügt durch URB vom 25. November 2002 (OS 57, 401). In Kraft seit 1. Dezember 2002.
+[^1]: OS 65, 480.
+[^2]: LS 415.21.
