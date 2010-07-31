@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259"
 title: "Loi fédérale du 21 juin 1991 sur la pêche (LFSP)"
 short: "LFSP"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20080801-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur la pêche
 923.0
 
 (LFSP1)
-du 21 juin 1991 (Etat le 1er août 2008)
+du 21 juin 1991 (Etat le 1er août 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 24sexies et 25 de la constitution2,3
+vu les art. 78, al. 4, et 79 de la Constitution2,3
 vu le message du Conseil fédéral du 25 mai 19884,
 arrête:
 
@@ -58,13 +58,12 @@ RO 1991 2259
 1
 Abréviation introduite par le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 2
-[RS 1 3, 1962 783, 1988 352]. Aux dispositions mentionnées correspondent actuellement
-les art. 78 et 79 de la Constitution du 18 avril 1999 (RS 101).
+RS 101
 3
-Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 21 mars 2003 sur le génie
-génétique, en vigueur depuis le 1er janv. 2004 (RS 814.91).
+Nouvelle teneur selon le ch. II 4 de la LF du 19 mars 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3233; FF 2009 4887).
 4
 FF 1988 II 1293
 
@@ -399,13 +398,13 @@ des poissons et des écrevisses; elles représentent au maximum 40 % des frais.8
 9
 
 Nouvelle teneur selon le ch. 12 de l’annexe à la loi du 9 oct. 1992 sur la statistique
-fédérale, en vigueur depuis le 1er août 1993 (RS 431.01).
+fédérale, en vigueur depuis le 1er août 1993 (RO 1993 2080; FF 1992 I 353).
 Nouvelle teneur selon le ch. II 32 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Abrogé par le ch. II 32 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
 et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 5
 
@@ -453,16 +452,17 @@ Art. 16
 
 Délits
 
-1 Sera puni de l’emprisonnement jusqu’à six mois ou de l’amende celui qui, inten-
+1 Sera puni d’une peine pécuniaire de 180 jours-amende au plus celui qui, intention-
 
-tionnellement, aura nui aux peuplements de poissons ou d’écrevisses ou en aura
-compromis l’existence:
+nellement, aura nui aux peuplements de poissons ou d’écrevisses ou en aura compromis l’existence: 14
 
 10
 11
 
 12
 13
+
+14
 
 6
 
@@ -479,11 +479,13 @@ La désignation de l’unité administrative a été adaptée en application l�
 du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Nouvelle teneur selon le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 RS 836.1
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
 selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
+de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
+Nouvelle teneur selon le ch. II 4 de la LF du 19 mars 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3233; FF 2009 4887).
 
 923.0
 
@@ -500,13 +502,14 @@ d.
 en vendant ou en utilisant comme appâts vivants des poissons d’espèce, de
 race ou de variété étrangère au pays ou à la région (art. 6, al. 4).
 
-2 Si l’auteur a agi par négligence, il sera passible des arrêts ou de l’amende.
+2 Si l’auteur a agi par négligence, il sera passible d’une amende de 20 000 francs au
 
+plus.15
 Art. 17
 
 Contraventions
 
-1 Sera puni des arrêts ou de l’amende celui qui:
+1 Sera puni d’une amende de 20 000 francs au plus celui qui, intentionnellement:16
 
 a.
 
@@ -517,11 +520,9 @@ b.
 aura acquis, reçu en don ou écoulé des poissons, des écrevisses ou des organismes leur servant de pâture s’il savait ou devait présumer qu’ils avaient été
 obtenus par un acte punissable;
 
-c.
-
-aura intentionnellement contrevenu d’une autre manière aux dispositions de
-la présente loi, aux prescriptions du Conseil fédéral qui prévoient la punissabilité de l’infraction ou à une décision individuelle faisant référence au présent article.
-
+c.17 aura contrevenu d’une autre manière aux dispositions de la présente loi, aux
+prescriptions du Conseil fédéral qui prévoient la punissabilité de l’infraction
+ou à une décision individuelle faisant référence au présent article.
 2 La tentative et la complicité sont punissables.
 3 Si l’auteur a agi par négligence, il sera passible de l’amende.
 
@@ -529,7 +530,7 @@ Art. 18
 
 Application du droit pénal administratif
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif14
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif18
 s’appliquent par analogie aux actes punissables en vertu de la présente loi.
 Art. 19
 
@@ -542,32 +543,39 @@ graves ou réitérées.
 2 Le retrait administratif du droit de pêche par l’autorité cantonale compétente est
 réservé.
 
-Art. 20
+15
+16
+17
+18
 
-Poursuite pénale
-
-1 La poursuite pénale et le jugement des infractions sont du ressort des cantons.
-
-14
-
+Nouvelle teneur selon le ch. II 4 de la LF du 19 mars 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3233; FF 2009 4887).
+Nouvelle teneur selon le ch. II 4 de la LF du 19 mars 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3233; FF 2009 4887).
+Nouvelle teneur selon le ch. II 4 de la LF du 19 mars 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3233; FF 2009 4887).
 RS 313.0
 
 7
 
 923.0
+Art. 20
 
 Pêche
 
+Poursuite pénale
+
+1 La poursuite pénale et le jugement des infractions sont du ressort des cantons.
 2 L’Office vétérinaire fédéral poursuit et juge les infractions en rapport avec l’impor-
 
 tation. S’il y a simultanément infraction à la loi fédérale du 1er octobre 1925 sur les
-douanes15, l’enquête est menée par l’Administration fédérale des douanes, qui
+douanes19, l’enquête est menée par l’Administration fédérale des douanes, qui
 décerne aussi le mandat de répression.
 3 Si un acte constitue à la fois une infraction selon l’al. 2 et une infraction à la loi
 
-fédérale du 9 mars 1978 sur la protection des animaux16, à la loi fédérale du
-1er octobre 1925 sur les douanes, à la loi fédérale du 8 décembre 1905 sur le commerce des denrées alimentaires et de divers objets usuels17 ou à la loi du 1er juillet
-1966 sur les épizooties18, qui doivent être poursuivies par les mêmes autorités administratives, la peine encourue est celle qui est prévue pour l’infraction la plus grave;
+fédérale du 9 mars 1978 sur la protection des animaux20, à la loi fédérale du
+1er octobre 1925 sur les douanes, à la loi fédérale du 8 décembre 1905 sur le commerce des denrées alimentaires et de divers objets usuels21 ou à la loi du 1er juillet
+1966 sur les épizooties22, qui doivent être poursuivies par les mêmes autorités administratives, la peine encourue est celle qui est prévue pour l’infraction la plus grave;
 cette peine peut être augmentée de façon appropriée.
 
 Section 8
@@ -588,20 +596,17 @@ cantonaux chargés de la surveillance de la pêche dans les eaux frontière suis
 dans l’accomplissement de cette tâche, responsable également de l’application de la
 loi sur la pêche. Avant de rendre sa décision, elle consulte les cantons concernés.
 L’office et les autres services fédéraux concernés collaborent à l’exécution conformément aux art. 62a et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du
-gouvernement et de l’administration19.20
-5 Si la procédure définie à l’al. 4 n’est pas adaptée à certaines tâches, le Conseil
+gouvernement et de l’administration23.24
 
-fédéral réglemente l’exécution de celles-ci par les services fédéraux concernés.21
-15
-
-16
-17
-
-18
 19
+
 20
 
 21
+
+22
+23
+24
 
 8
 
@@ -610,23 +615,25 @@ fédéral réglemente l’exécution de celles-ci par les services fédéraux co
 ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1
 art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131
 al. 1]. Voir actuellement la loi du 18 mars 2005 sur les douanes (RS 631.0).
-RS 455
+[RO 1981 562 1064, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3,
+2006 2197 annexe ch. 45. RO 2008 2665 art. 43]. Voir actuellement la LF du 16 déc.
+2005 (RS 455).
 [RS 4 475; RO 1979 1758, 1985 1992 ch. I 1, 1991 362 ch. II 404. RO 1995 1469
 art. 58 let. a]. Voir actuellement la loi du 9 oct. 1992 sur les denrées alimentaires
 (RS 817.0)
 RS 916.40
 RS 172.010
 Introduit par le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
-FF 1998 2221).
-Introduit par le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 
 923.0
 
 Loi fédérale
 
+5 Si la procédure définie à l’al. 4 n’est pas adaptée à certaines tâches, le Conseil
+
+fédéral réglemente l’exécution de celles-ci par les services fédéraux concernés.25
 Art. 22
 
 Cantons
@@ -636,7 +643,7 @@ Cantons
 combe pas à la Confédération.
 2 Ils édictent les dispositions nécessaires.
 
-Art. 22a22
+Art. 22a26
 
 Information et conseils
 
@@ -683,6 +690,23 @@ Approbation d’actes législatifs cantonaux
 
 cantons soumettent à l’approbation de la Confédération leurs dispositions
 d’exécution concernant:
+
+25
+
+26
+
+Introduit par le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la simplification
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
+FF 1998 2221).
+Introduit par le ch. 3 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1155; FF 1993 II 1337).
+
+9
+
+923.0
+
+Pêche
+
 a.
 
 l’exploitation (art. 3);
@@ -698,19 +722,8 @@ les espèces et les races menacées (art. 5).
 2 Les actes législatifs dont la durée de validité n’excède pas trois mois ne sont pas
 
 soumis à l’approbation.
-22
-
-Introduit par le ch. 3 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
-
-9
-
-923.0
-
-Pêche
-
-Art. 26a23
-Art. 26b24
+Art. 26a27
+Art. 26b28
 
 Section 9
 
@@ -720,58 +733,9 @@ Art. 27
 
 Abrogation et modification de lois fédérales
 
-1. La loi fédérale du 14 décembre 1973 sur la pêche25 est abrogée.
-2. La loi fédérale du 19 avril 1978 sur la formation professionnelle26
-est modifiée comme il suit:
-Art. 1, al. 3
-...
-3. La loi fédérale d’organisation judiciaire du 16 décembre 194327
-est modifiée comme il suit:
-Art. 99, let. d
-...
-
-23
-
-24
-
-25
-26
-
-27
-
-10
-
-Introduit par le ch. 11 de l’annexe à la loi du 21 mars 2003 sur le génie génétique
-(RS 814.91). Abrogé par le ch. 129 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-Anciennement art. 26a. Introduit par le ch. I 18 de la LF du 18 juin 1999 sur la
-coordination et la simplification des procédures de décision (RO 1999 3071;
-FF 1998 2221). Abrogé par le ch. 129 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-[RO 1975 2345 2589, 1985 660 ch. I 81, 1992 1860 art. 75 ch. 1]
-[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,
-1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1,
-1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557
-annexe ch. I 1]
-[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
-1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
-1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
-art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
-ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
-1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
-art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
-ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
-2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
-894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
-annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
-2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205
-art. 131 al. 1]
-
-923.0
-
-Loi fédérale
-
-Art. 2828
+1. La loi fédérale du 14 décembre 1973 sur la pêche29 est abrogée.
+2. et 3. ...30
+Art. 2831
 Art. 29
 
 Référendum et entrée en vigueur
@@ -790,20 +754,29 @@ qui suit un délai de deux ans après l’acceptation de la loi par le peuple.
 3 L’art. 6 entre en vigueur après l’échéance du délai référendaire ou lorsque la loi a
 
 été acceptée par le peuple.
-Date de l’entrée en vigueur29: 1er janvier 1994
+Date de l’entrée en vigueur32: 1er janvier 1994
 Art. 6: 1er octobre 1991
+27
 
 28
+
 29
+30
+31
+32
 
+10
+
+Introduit par le ch. 11 de l’annexe à la loi du 21 mars 2003 sur le génie génétique
+(RO 2003 4803; FF 2000 2283). Abrogé par le ch. 129 de l’annexe à la loi du 17 juin
+2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF
+2001 4000).
+Anciennement art. 26a. Introduit par le ch. I 18 de la LF du 18 juin 1999 sur la
+coordination et la simplification des procédures de décision (RO 1999 3071;
+FF 1998 2221). Abrogé par le ch. 129 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[RO 1975 2345 2589, 1985 660 ch. I 81, 1992 1860 art. 75 ch. 1]
+Les modifications peuvent être consultées au RO 1991 2259.
 Abrogé par le ch. II 51 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-ACF du 1er oct. 1991 (RO 1991 2268)
-
-11
-
-923.0
-
-12
-
-Pêche
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+ACF du 1er oct. 1991
