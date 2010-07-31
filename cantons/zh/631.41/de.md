@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.41"
 title: "Verordnung über die Quellensteuer für ausländische Arbeitnehmer"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/128829/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/128833/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22955"
 format: "pdf"
 ---
@@ -20,17 +20,18 @@ Verordnung
 Der Regierungsrat beschliesst:
 
 A. Steuerpflicht
-§ 1. Ausländische Arbeitnehmer, welche die fremdenpolizeiliche I. Arbeitnehmer
+§ 1. 1 Ausländische Arbeitnehmer, welche die fremdenpolizeiliche I. Arbeitnehmer
 Niederlassungsbewilligung nicht besitzen, im Kanton jedoch steuer- mit Wohnsitz
-rechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für Ein- im Kanton
-künfte im Sinne von § 4 einem Steuerabzug an der Quelle.
-Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben,
+rechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für Einkünf- im Kanton
+te im Sinne von § 4 einem Steuerabzug an der Quelle.
+2 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben,
 werden im ordentlichen Verfahren veranlagt, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung
 besitzt.
 § 2. Arbeitnehmer ohne steuerrechtlichen Wohnsitz oder Auf- II. Arbeitenthalt in der Schweiz, die hier für kurze Dauer, als Grenzgänger oder nehmer ohne
 Wochenaufenthalter oder als leitende Angestellte für einen Arbeit- Wohnsitz
 in der Schweiz
-geber mit Sitz oder Betriebsstätte im Kanton erwerbstätig sind, unter- 1. Im allliegen für Einkünfte im Sinne von § 4 ohne Rücksicht auf die Staats- gemeinen
+geber mit Sitz oder Betriebsstätte im Kanton erwerbstätig sind, unter- 1. Im
+liegen für Einkünfte im Sinne von § 4 ohne Rücksicht auf die Staats- Allgemeinen
 angehörigkeit einem Steuerabzug an der Quelle.
 § 3. Arbeitnehmer ohne steuerrechtlichen Wohnsitz oder Auf- 2. Bei
 enthalt in der Schweiz, die für Arbeit im internationalen Verkehr an internationalen
@@ -40,11 +41,15 @@ diese Leistungen sowie für die an deren Stelle tretenden Ersatzeinkünfte im Si
 einem Steuerabzug an der Quelle.
 
 B. Steuerberechnung
-§ 4. Die Quellensteuer wird von den Bruttoeinkünften berech- I. Steuerbare
-Leistungen
+§ 4.
 net.
 
-1.1.99 - 23
+1
+
+1. 10. 10 - 70
+
+Die Quellensteuer wird von den Bruttoeinkünften berech- I. Steuerbare
+Leistungen
 
 1
 
@@ -52,35 +57,36 @@ net.
 
 Quellensteuerverordnung I
 
+2
+
 Steuerbar sind:
-a) alle Einkünfte aus Arbeitsverhältnis, mit Einschluss der Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Provisionen,
+a. alle Einkünfte aus Arbeitsverhältnis, mit Einschluss der Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Provisionen,
 Kinder- und andere Zulagen, Dienstalters- und Jubiläumsgeschenke,
-Gratifikationen, Trinkgelder, Tantiemen und andere geldwerte
-Vorteile;
-b) alle an die Stelle des Erwerbseinkommens tretenden Ersatzeinkünfte aus Arbeitsverhältnis sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung. Insbesondere gehören dazu
+Gratifikationen, Trinkgelder, Tantiemen und andere geldwerte Vorteile,
+b. alle an die Stelle des Erwerbseinkommens tretenden Ersatzeinkünfte aus Arbeitsverhältnis sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung. Insbesondere gehören dazu
 Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen.
-Naturalleistungen und Trinkgelder werden in der Regel nach den
+3 Naturalleistungen und Trinkgelder werden in der Regel nach den
 für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 II. Steuertarif
 1. Grundlage
 
-§ 5. Die Finanzdirektion berechnet die Quellensteuertarife entsprechend den für die Einkommenssteuer natürlicher Personen geltenden Steuersätzen.
-Der Steuerabzug umfasst die Staats- und Gemeindesteuern sowie
+§ 5. 1 Die Finanzdirektion berechnet die Quellensteuertarife entsprechend den für die Einkommenssteuer natürlicher Personen geltenden Steuersätzen.
+2 Der Steuerabzug umfasst die Staats- und Gemeindesteuern sowie
 die direkte Bundessteuer.
-Die Gemeindesteuern berechnen sich nach dem gewogenen Mittel
-der Gemeindesteuern im Kanton.
+3 Die Gemeindesteuern berechnen sich nach dem gewogenen Mittel der Gemeindesteuern im Kanton.
 
 2. Ausgestaltung
 
-§ 6. Bei der Festsetzung der Steuertarife werden Pauschalen für
+§ 6. 1 Bei der Festsetzung der Steuertarife werden Pauschalen für
 Berufskosten und Versicherungsprämien sowie Abzüge für Familienlasten berücksichtigt.
-Der Steuerabzug für die in rechtlich und tatsächlich ungetrennter
+2 Der Steuerabzug für die in rechtlich und tatsächlich ungetrennter
 Ehe lebenden Ehegatten, die beide erwerbstätig sind, richtet sich nach
 Tarifen, die ihrem Gesamteinkommen Rechnung tragen und die alle
 Pauschalen und Abzüge nach Abs. 1 sowie den Abzug bei Erwerbstätigkeit beider Ehegatten berücksichtigen.
-Für den Steuerabzug massgebend sind die Verhältnisse zum Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung.
+3 Für den Steuerabzug massgebend sind die Verhältnisse zum Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung.
 
-III. Abgegoltene Steuer
+III. Abgegoltene
+Steuer
 
 § 7. Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern. §§ 8 und 9 bleiben vorbehalten.
 
@@ -89,7 +95,7 @@ I. Ergänzende
 ordentliche
 Veranlagung
 
-§ 8. Die der Quellensteuer unterliegenden Personen werden für
+§ 8. 1 Die der Quellensteuer unterliegenden Personen werden für
 ihr Einkommen, das dem Steuerabzug an der Quelle nicht unterworfen ist, sowie für ihr Vermögen im ordentlichen Verfahren veranlagt.
 2
 
@@ -97,20 +103,22 @@ Quellensteuerverordnung I
 
 631.41
 
-Der Steuerpflichtige ist in diesen Fällen verpflichtet, fristgerecht
+2 Der Steuerpflichtige ist in diesen Fällen verpflichtet, fristgerecht
 eine Steuererklärung einzureichen.
-§ 9. Sind die dem Steuerabzug an der Quelle unterworfenen II. NachträgBruttoeinkünfte eines Steuerpflichtigen in einem Kalenderjahr höher liche ordentliche
+
+§ 9. 1 Sind die dem Steuerabzug an der Quelle unterworfenen II. Nachträgliche
+Bruttoeinkünfte eines Steuerpflichtigen in einem Kalenderjahr höher ordentliche
 als der durch die Finanzdirektion festgelegte Betrag, wird, falls Wohn- Veranlagung
 sitz oder Aufenthalt im Kanton besteht, eine nachträgliche Veranlagung für das gesamte Einkommen und Vermögen durchgeführt. Die
 an der Quelle abgezogene Steuer wird dabei zinslos angerechnet.
-Dauert die Steuerpflicht im Kanton kein volles Kalenderjahr, sind
+2 Dauert die Steuerpflicht im Kanton kein volles Kalenderjahr, sind
 die an der Quelle besteuerten, auf zwölf Monate umgerechneten
 Bruttoeinkünfte massgebend.
-In den Folgejahren wird bis zum Ende der Quellensteuerpflicht
+3 In den Folgejahren wird bis zum Ende der Quellensteuerpflicht
 eine nachträgliche Veranlagung für das gesamte Einkommen und Vermögen auch dann durchgeführt, wenn die durch die Finanzdirektion
 festgelegte Limite vorübergehend oder dauernd wieder unterschritten
 wird.
-Ist eine nachträgliche Veranlagung durchzuführen, kann auf die
+4 Ist eine nachträgliche Veranlagung durchzuführen, kann auf die
 Erhebung der Quellensteuer verzichtet werden, wenn der Arbeitgeber
 hinreichende Sicherheit leistet. Die Finanzdirektion erlässt entsprechende Weisungen.
 § 10. Bei Erhalt der Niederlassungsbewilligung oder bei Heirat III. Wechsel
@@ -123,17 +131,16 @@ Veranlagung.
 von einem Ehegatten, der das Schweizer Bürgerrecht oder die Nieder- von der
 lassungsbewilligung besitzt, unterliegen ausländische Arbeitnehmer, ordentlichen
 Veranlagung zur
-welche die fremdenpolizeiliche Niederlassungsbewilligung nicht be- Quellensteuer
-sitzen, ab Beginn des folgenden Monats dem Steuerabzug an der
-Quelle.
-§ 12. Erhält der Steuerpflichtige die Vergütungen von einem Lei- V. Vergütungen
-stungsschuldner im Ausland und werden diese nicht von einer Be- aus dem
-triebsstätte oder festen Einrichtung in der Schweiz getragen, wird er im Ausland
-ordentlichen Verfahren veranlagt.
-Der Steuerpflichtige ist in diesen Fällen verpflichtet, fristgerecht
+welche die fremdenpolizeiliche Niederlassungsbewilligung nicht besit- Quellensteuer
+zen, ab Beginn des folgenden Monats dem Steuerabzug an der Quelle.
+§ 12. 1 Erhält der Steuerpflichtige die Vergütungen von einem V. Vergütungen
+Leistungsschuldner im Ausland und werden diese nicht von einer aus dem
+Betriebsstätte oder festen Einrichtung in der Schweiz getragen, wird er Ausland
+im ordentlichen Verfahren veranlagt.
+2 Der Steuerpflichtige ist in diesen Fällen verpflichtet, fristgerecht
 eine Steuererklärung einzureichen.
 
-1.1.99 - 23
+1. 10. 10 - 70
 
 3
 
@@ -146,22 +153,23 @@ I. Pflichten des
 Schuldners der
 steuerbaren
 Leistung
-1. Im allgemeinen
+1. Im
+Allgemeinen
 
-§ 13. Der Schuldner der steuerbaren Leistung ist verpflichtet,
+§ 13. 1 Der Schuldner der steuerbaren Leistung ist verpflichtet,
 sämtliche zur richtigen Steuererhebung notwendigen Massnahmen zu
 treffen, insbesondere:
-a) vor Auszahlung der steuerbaren Leistung die Quellensteuerpflicht
-und den anwendbaren Tarif festzustellen;
-b) im Zeitpunkt der Fälligkeit, ungeachtet allfälliger Einwände oder
-Lohnpfändungen, bei Geldleistungen die geschuldete Steuer zurückzubehalten und bei anderen Leistungen (namentlich Naturalleistungen und Trinkgeldern) die geschuldete Steuer vom Steuerpflichtigen einzufordern;
-c) den Steuerabzug auch dann vorzunehmen, wenn der Steuerpflichtige in einem anderen Kanton der Besteuerung unterliegt;
-d) mit dem kantonalen Steueramt über die der Quellenbesteuerung
-unterworfenen Personen periodisch abzurechnen und die Quellensteuern fristgerecht abzuliefern. Die Finanzdirektion setzt die Abrechnungsfristen fest;
-e) dem Steuerpflichtigen eine Aufstellung oder eine Bestätigung über
-die Höhe des Steuerabzuges sowie auf Verlangen einen Lohnausweis auszustellen;
-f)5
-Zur Kontrolle der Steuererhebung hat der Schuldner der steuerbaren Leistung dem kantonalen Steueramt Einblick in alle Unterlagen
+a. vor Auszahlung der steuerbaren Leistung die Quellensteuerpflicht
+und den anwendbaren Tarif festzustellen,
+b. im Zeitpunkt der Fälligkeit, ungeachtet allfälliger Einwände oder
+Lohnpfändungen, bei Geldleistungen die geschuldete Steuer zurückzubehalten und bei anderen Leistungen (namentlich Naturalleistungen und Trinkgeldern) die geschuldete Steuer vom Steuerpflichtigen einzufordern,
+c. den Steuerabzug auch dann vorzunehmen, wenn der Steuerpflichtige in einem anderen Kanton der Besteuerung unterliegt,
+d. mit dem kantonalen Steueramt über die der Quellenbesteuerung
+unterworfenen Personen periodisch abzurechnen und die Quellensteuern fristgerecht abzuliefern. Die Finanzdirektion setzt die Abrechnungsfristen fest,
+e. dem Steuerpflichtigen eine Aufstellung oder eine Bestätigung über
+die Höhe des Steuerabzuges sowie auf Verlangen einen Lohnausweis auszustellen.
+f.5
+2 Zur Kontrolle der Steuererhebung hat der Schuldner der steuerbaren Leistung dem kantonalen Steueramt Einblick in alle Unterlagen
 zu gewähren und ihm sowie dem Gemeindesteueramt auf Verlangen
 mündlich oder schriftlich Auskunft zu erteilen.
 
@@ -171,7 +179,8 @@ mündlich oder schriftlich Auskunft zu erteilen.
 
 II. Pflichten
 des Steuerpflichtigen
-1. Im allgemeinen
+1. Im
+Allgemeinen
 
 § 15. Der Steuerpflichtige hat den zuständigen Steuerbehörden
 sowie dem Schuldner der steuerbaren Leistung über die für die Erhebung der Quellensteuern massgebenden Verhältnisse mündlich oder
@@ -188,17 +197,18 @@ beim Schuldner der steuerbaren Leistung nicht möglich ist.
 III. Pflichten
 des Gemeindesteueramtes
 
-§ 17. Die Gemeindesteuerämter sind verpflichtet, bei der Quellensteuererhebung mitzuwirken. Die Finanzdirektion kann entsprechende Weisungen erlassen.
+§ 17. 1 Die Gemeindesteuerämter sind verpflichtet, bei der Quellensteuererhebung mitzuwirken. Die Finanzdirektion kann entsprechende Weisungen erlassen.
 4
 
 Quellensteuerverordnung I
 
 631.41
 
-Die Gemeindesteuerämter führen über die gemäss dieser Verordnung quellensteuerpflichtigen Personen ein Register und melden diese
+2 Die Gemeindesteuerämter führen über die gemäss dieser Verordnung quellensteuerpflichtigen Personen ein Register und melden diese
 Steuerpflichtigen dem kantonalen Steueramt.
-Die Gemeindesteuerämter teilen den Schuldnern der steuerbaren
+3 Die Gemeindesteuerämter teilen den Schuldnern der steuerbaren
 Leistung mit, aufgrund welchen Tarifs der Quellensteuerabzug vorzunehmen ist.
+
 § 18. Das kantonale Steueramt meldet dem Gemeindesteueramt IV. Pflichten
 der Wohnsitzgemeinde diejenigen bisher dem Steuerabzug an der des kantonalen
 Quelle unterworfenen Steuerpflichtigen, die fortan im ordentlichen Steueramtes
@@ -206,26 +216,27 @@ Verfahren zu veranlagen sind.
 
 E. Erhebung der Quellensteuer im interkantonalen Verhältnis
 § 19. Ist die der Quellensteuer unterliegende Person nicht im I. AusserKanton steuerpflichtig, überweist das kantonale Steueramt die ein- kantonale
-gegangenen Steuerbeträge der Steuerbehörde des zur Besteuerung be- Steuerpflichtige
-fugten Kantons.
-§ 20. Steuerpflichtige mit ausserkantonalem Schuldner der steuer- II. Ausserbaren Leistung unterliegen der Quellensteuer nach Massgabe dieser kantonale
+gegangenen Steuerbeträge der Steuerbehörde des zur Besteuerung Steuerpflichtige
+befugten Kantons.
+§ 20. 1 Steuerpflichtige mit ausserkantonalem Schuldner der steuer- II. Ausserbaren Leistung unterliegen der Quellensteuer nach Massgabe dieser kantonale
 Schuldner
 Verordnung.
-Die vom ausserkantonalen Schuldner abgezogene und überwiesene Steuer wird an die nach Massgabe dieser Verordnung geschuldete
+2 Die vom ausserkantonalen Schuldner abgezogene und überwiesene Steuer wird an die nach Massgabe dieser Verordnung geschuldete
 Steuer angerechnet.
-Dem Steuerpflichtigen werden zuviel bezogene Steuern zinslos
+3 Dem Steuerpflichtigen werden zu viel bezogene Steuern zinslos
 zurückerstattet; zuwenig bezogene Steuern werden von diesem zinslos
 nachgefordert.
-Nachbezug und Rückerstattung erfolgen durch das kantonale
+4 Nachbezug und Rückerstattung erfolgen durch das kantonale
 Steueramt direkt beim Steuerpflichtigen.
 
 F. Verfahren
-§ 21.4 Die Vorschriften des Steuergesetzes2 und der Verordnung I. Im allzum Steuergesetz3 über Verfahrensgrundsätze, Nachsteuer- und gemeinen
-Rechtsmittelverfahren sowie Steuerstrafrecht finden auf die Erhebung
-der Quellensteuern sinngemäss Anwendung.
+§ 21.4 Die Vorschriften des Steuergesetzes2 und der Verordnung I. Im
+zum Steuergesetz3 über Verfahrensgrundsätze, Nachsteuer- und Rechts- Allgemeinen
+mittelverfahren sowie Steuerstrafrecht finden auf die Erhebung der
+Quellensteuern sinngemäss Anwendung.
 § 22. Die Durchführung der Quellenbesteuerung obliegt dem II. Durchkantonalen Steueramt in Zusammenarbeit mit dem Schuldner der führung
 steuerbaren Leistung sowie den Gemeindesteuerämtern.
-1.1.99 - 23
+1. 10. 10 - 70
 
 5
 
@@ -235,11 +246,11 @@ Quellensteuerverordnung I
 
 III. Zuständigkeit
 
-§ 23. Zuständig ist das Steueramt der Gemeinde, in der:
-a) die im Kanton unbeschränkt steuerpflichtigen ausländischen Arbeitnehmer ihren steuerrechtlichen Wohnsitz oder Aufenthalt haben;
-b) der Schuldner der steuerbaren Leistung in den Fällen von §§ 2 und
-3 bei Fälligkeit Sitz oder Betriebsstätte hat.
-In Zweifelsfällen bezeichnet das kantonale Steueramt das zuständige Gemeindesteueramt.
+§ 23. 1 Zuständig ist das Steueramt der Gemeinde, in der:
+a. die im Kanton unbeschränkt steuerpflichtigen ausländischen Arbeitnehmer ihren steuerrechtlichen Wohnsitz oder Aufenthalt haben,
+b. der Schuldner der steuerbaren Leistung in den Fällen von §§ 2 und 3
+bei Fälligkeit Sitz oder Betriebsstätte hat.
+2 In Zweifelsfällen bezeichnet das kantonale Steueramt das zuständige Gemeindesteueramt.
 
 IV. Überprüfung der
 Tarifeinstufung4
@@ -288,34 +299,41 @@ Quellensteuerverordnung I
 
 631.41
 
-§ 30. Hat der Schuldner der steuerbaren Leistung einen zu hohen VIII. RückSteuerabzug vorgenommen, muss er dem Steuerpflichtigen die Diffe- erstattung
+§ 30. 1 Hat der Schuldner der steuerbaren Leistung einen zu hohen VIII. RückSteuerabzug vorgenommen, muss er dem Steuerpflichtigen die Diffe- erstattung
 renz zurückzahlen.
-Das kantonale Steueramt kann dem Steuerpflichtigen zuviel abgezogene und abgerechnete Quellensteuern auch direkt zurückerstatten.
-§ 31. Der Schuldner der steuerbaren Leistung erhält für seine IX. BezugsMitwirkung eine Bezugsprovision von 4% des abgelieferten Steuer- provision
+2 Das kantonale Steueramt kann dem Steuerpflichtigen zu viel
+abgezogene und abgerechnete Quellensteuern auch direkt zurückerstatten.
+§ 31. 1 Der Schuldner der steuerbaren Leistung erhält für seine IX. BezugsMitwirkung eine Bezugsprovision von 4% des abgelieferten Steuer- provision
 betrags.
-Verletzt der Schuldner der steuerbaren Leistung seine Verfahrenspflichten, kann das kantonale Steueramt die Bezugsprovision herabsetzen. Muss mangels Einreichung einer Abrechnung vom kantonalen
-Steueramt eine Schätzung vorgenommen werden, entfällt die Bezugsprovision.
+2 Verletzt der Schuldner der steuerbaren Leistung seine Verfahrenspflichten, kann das kantonale Steueramt die Bezugsprovision herabsetzen. Muss mangels Einreichung einer Abrechnung vom kantonalen
+Steueramt eine Schätzung vorgenommen oder muss gemäss § 29 eine
+Nachforderung verfügt werden, entfällt die Bezugsprovision.6
 
 G. Steuerbezug
-§ 32. Die Vorschriften des Steuergesetzes und der entsprechen- I. Im allden Ausführungsbestimmungen über Steuerbezug und Steuererlass gemeinen
+§ 32. Die Vorschriften des Steuergesetzes und der entsprechen- I. Im
+den Ausführungsbestimmungen über Steuerbezug und Steuererlass Allgemeinen
 finden auf die Erhebung der Quellensteuern sinngemäss Anwendung.
 § 33. Die Quellensteuern werden durch das kantonale Steueramt II. Behörde
 bezogen.
-§ 34. Der Steuerbetrag ist innert 30 Tagen nach Ablauf der III. ZahlungsAbrechnungsfrist vom Schuldner der steuerbaren Leistung dem kan- frist
-tonalen Steueramt zu überweisen.
-§ 35. Für verspätet entrichtete Steuern werden Verzugszinsen be- IV. Verzugszinsen
-lastet.
-Der Zinsenlauf beginnt 30 Tage nach Ablauf der Abrechnungsfrist.
+§ 34.6 1 Der Steuerbetrag wird mit Ablauf der Abrechnungsfrist III. Fälligkeit
+und
+(§ 13 Abs. 1 lit. d) fällig.
+Zahlungsfrist
+2 Die Zahlungsfrist beträgt 30 Tage nach Rechnungsstellung.
+§ 35.6 1 Für verspätet abgerechnete Quellensteuern werden Aus- IV. Zinsen
+gleichszinsen belastet.
+2 Für Quellensteuern, die bis zum Ablauf der Zahlungsfrist nicht
+entrichtet werden, werden Verzugszinsen erhoben.
 
 H. Aufteilung des Steuerertrags
-§ 36. Vom Bruttoertrag der aufgrund dieser Verordnung erhobe- I. Aufteilung
-nen Steuern werden vorweg die anrechenbaren Bundessteuern sowie zwischen Bund,
+§ 36.6 1 Vom Bruttobetrag der aufgrund dieser Verordnung erho- I. Aufteilung
+benen Quellensteuern werden vorweg die Anteile für die direkte Bun- zwischen Bund,
 Kanton und
-die Anteile für Personalsteuer ausgeschieden.
+dessteuer sowie für die Personalsteuer ausgeschieden.
 Gemeinde
-In den verbleibenden Betrag teilen sich der Kanton und die Gesamtheit der Gemeinden im Verhältnis der Staatssteuer zum gewogenen Mittel der Gemeindesteuern.
-
-1.1.99 - 23
+2 Den verbleibenden Betrag teilen sich der Kanton und die Gesamtheit der Gemeinden im Verhältnis der Staatssteuer zum gewogenen
+Mittel der Gemeindesteuern.
+1. 10. 10 - 70
 
 7
 
@@ -323,18 +341,18 @@ In den verbleibenden Betrag teilen sich der Kanton und die Gesamtheit der Gemein
 
 Quellensteuerverordnung I
 
-Der für die Gesamtheit der Gemeinden zur Verfügung stehende
+3 Der für die Gesamtheit der Gemeinden zur Verfügung stehende
 Betrag wird den politischen Gemeinden nach Massgabe ihrer Steuerberechtigung und unter Berücksichtigung des für die Einwohner der
 Gemeinde massgebenden Gesamtsteuerfusses zugewiesen.
+
 II. Aufteilung
 auf die
 Gemeinden
 
 § 37. Die politische Gemeinde übernimmt die Aufteilung auf die
 Gemeinden nach Massgabe der Bruttosollbeträge der ordentlichen
-Steuern am Ende des Steuerjahres; der für die Kirchgemeinden gesamthaft berechnete Anteil wird zwischen den Kirchgemeinden der
-staatlich anerkannten Konfessionen nach dem Steuerfuss und der Zahl
-der quellensteuerpflichtigen Konfessionsangehörigen aufgeteilt.
+Steuern am Ende des Steuerjahres; der für die Kirchgemeinden gesamthaft berechnete Anteil wird zwischen den Kirchgemeinden der staatlich anerkannten Konfessionen nach dem Steuerfuss und der Zahl der
+quellensteuerpflichtigen Konfessionsangehörigen aufgeteilt.
 
 III. Entschädigung
 an Gemeinde
@@ -371,11 +389,13 @@ III. Inkrafttreten
 1
 
 OS 52, 760.
-631.1.
-3 631.11.
+LS 631.1.
+3 LS 631.11.
 4 Fassung gemäss RRB vom 3. Juni 1998 (OS 54, 617). In Kraft seit 1. Januar
 1999.
 5 Aufgehoben durch RRB vom 3. Juni 1998 (OS 54, 617).
+6 Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 466; ABl 2010, 1481). In Kraft
+seit 1. August 2010.
 2
 
 8
