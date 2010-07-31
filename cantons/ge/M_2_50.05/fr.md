@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50.05"
 title: "Règlement sur la vigne et les vins de Genève"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/179467/fr"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/179468/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31820"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ du 20 mai 2009
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur l'agriculture, du 29 avril 1998;
 vu l'ordonnance sur la viticulture et l'importation de vin (ordonnance sur le vin), du 14 novembre 2007 (ci-après : l’ordonnance sur le vin);
-vu la loi sur la viticulture, du 17 mars 2000 (ci-après : la loi),
+vu la loi sur la viticulture, du 17 mars 2000 (ci-après : la loi);
+vu l'Annexe 7 de l'Accord entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles, du 21 juin 1999, (2)
 arrête :
 
 Titre I Dispositions générales
@@ -93,10 +94,11 @@ Chapitre I Cadastre viticole
 Art. 9 Plan
 Le plan du cadastre viticole, au sens de l'article 8 de la loi, est établi par commune, à l'échelle de 1/5 000 e au maximum.
 Art. 10 Registre des vignes
-1 Le registre des vignes complète le plan et décrit les particularités des surfaces plantées en vigne ou en cours de reconstitution. Il est mis à jour annuellement.
+1 Le registre des vignes complète le plan et décrit les particularités des surfaces plantées en vigne ou en cours de reconstitution, sises sur le territoire du canton de Genève et sur les
+parcelles en France pouvant prétendre à l'AOC Genève. Il est mis à jour annuellement. (2)
+
 2 A cette fin, chaque exploitant doit fournir à la direction générale, sur une formule ad hoc, les données suivantes :
 a) son nom et celui du propriétaire foncier;
-
 b) les indications cadastrales (numéro de la parcelle, surface totale en ares, commune, lieu-dit);
 c) la surface plantée en vigne ou en reconstitution, en distinguant les parcelles destinées à une production vinicole ou non vinicole;
 d) l'année de plantation ou d'arrachage;
@@ -105,7 +107,9 @@ f) le cépage;
 g) à des fins statistiques et techniques, le porte-greffe, le clone du cépage ainsi que celui du porte-greffe, le système de culture, le mode d'entretien du sol et d'autres informations
 diverses telles que les remaniements ou drainages effectués peuvent être demandés.
 3 Ces données doivent être communiquées au plus tard le 31 mars de chaque année. Passé ce délai, les déclarations ne sont plus prises en considération.
-4 La direction générale peut en tout temps procéder au contrôle de l'exactitude des renseignements fournis.
+4 La direction générale peut en tout temps procéder au contrôle de l'exactitude des renseignements fournis et solliciter, à cet effet, toute pièce justificative. Les contrôles physiques sur
+le territoire français sont effectués sur mandat de la direction générale par un organisme de contrôle français agréé par les autorités françaises. L’organisme fait rapport à la direction
+générale. (2)
 Art. 11 Production issue des vignes
 Toute production vinicole doit être issue exclusivement de vignes destinées à cette affectation, selon le cadastre viticole. Une valorisation des produits issus de ces vignes sous forme
 non alcoolique est également admise.
@@ -174,10 +178,10 @@ Art. 24 Mise à ban – Interdiction de pénétrer dans les vignes
 
 Titre III Appellations et désignations des vins
 Chapitre I Dispositions générales
+
 Art. 25 Classement des vins
 1 Les vins sont classés de la manière suivante :
 a) vins d'appellation d'origine contrôlée (AOC);
-
 b) vins de pays;
 c) vins de table.
 2 Les vins AOC se répartissent en deux catégories :
@@ -266,10 +270,10 @@ cette période supplémentaire est nécessaire pour l'évaluation des résultats
 4 En fonction de l'aptitude de la nouvelle variété à produire des vins de qualité, le requérant peut solliciter auprès de la direction générale l'introduction de cette nouvelle variété dans la
 liste cantonale des cépages autorisés en AOC.
 Art. 34 Méthodes de culture autorisées
+
 1 La densité de plantation doit s'élever à 4 000 pieds/hectare au minimum ou le système de conduite doit permettre d'obtenir un rapport feuille/fruit correspondant au minimum à 1 m 2
 de surface folière exposée (SFE) par kilo de raisin produit.
 2 La vigne doit être plantée et cultivée uniformément sur l'ensemble de la surface.
-
 Art. 35 Méthodes de vinification autorisées
 Seules les pratiques et traitements œnologiques figurant à l'annexe 1 de l'ordonnance du DFI sur les boissons alcooliques, du 23 novembre 2005, selon état au 1 er janvier 2009, sont
 admises pour les vins AOC, à l'exception de l'utilisation de morceaux de bois de chêne.
@@ -346,10 +350,10 @@ périmètre et d'une proposition d'appellation.
 2 Les plans, après avoir été soumis à la commission du cadastre pour préavis, sont mis à l'enquête publique pendant 30 jours, par publication dans la Feuille d'avis officielle.
 3 A la fin de l'enquête publique, le département, après avoir traité les oppositions et obtenu le préavis de la commission du cadastre sur ces dernières, approuve le périmètre.
 4 La décision du département est publiée dans la Feuille d'avis officielle.
+
 5 Toute modification des périmètres est soumise à la même procédure.
 Art. 53 Critères de délimitation
 1 Le périmètre nécessaire pour l'obtention d'une AOC Premier cru doit avoir en principe une surface totale minimale de 1 hectare, si possible d'un seul tenant.
-
 2 Seules peuvent être prises en considération les parcelles orientées du nord-est au nord-ouest en passant par le sud, à l'exclusion de celles qui sont orientées au nord.
 3 Le sol doit être favorable à la culture de la vigne.
 4 La délimitation du périmètre doit tenir compte de la configuration du terrain, des limites parcellaires ainsi que, si elles existent, des limites naturelles, telles que routes, ruisseaux,
@@ -415,19 +419,33 @@ Art. 56 Elaboration et conditionnement
 multiples et sous-multiples, et de 5 décilitres.
 
 Chapitre IV AOC Genève
-Art. 57 Aire géographique de production
-L'aire géographique de l'AOC Genève s'étend à l'ensemble du cadastre viticole à destination vinicole.
+Art. 57(2) Aire géographique
+L'aire géographique de l'AOC Genève comprend :
+a) la totalité du territoire du canton de Genève;
+b) la totalité des communes françaises de Challex et Ferney-Voltaire;
+c) les parties des communes françaises d'Ornex, Chens-sur-Léman, Veigy-Foncenex, Saint-Julien-en-Genevois et Viry, conformément au plan adopté par le Conseil d'Etat et
+conservé par la direction générale.
+Art. 57A(2) Zone de production du raisin
+La zone de production pouvant prétendre à l'AOC Genève comprend :
+a) sur le territoire genevois : les surfaces faisant partie du cadastre viticole au sens de l'article 61 de la loi fédérale sur l'agriculture, du 29 avril 1998, et dont la production est
+destinée à la vinification;
+b) sur le territoire français : les surfaces des communes ou parties de communes visées à l'article 57, plantées en vignes ou pouvant bénéficier de droits de replantation
+représentant au plus 140 hectares.
+Art. 57B(2) Zone de vinification du vin
+La zone de vinification du vin se limite au territoire suisse.
 Art. 58 Mention communale
-1 Le nom de la commune d'où provient le raisin peut être mentionné sur un vin AOC Genève. Cette mention doit être distincte du nom de l'appellation.
+1 Le nom de la commune genevoise d'où provient le raisin peut être mentionné sur un vin AOC Genève. Cette mention doit être distincte du nom de l'appellation. (2)
 2 Les vins issus de raisins provenant de communes limitrophes, situées dans l'aire géographique de l'AOC Genève, peuvent porter le nom de la commune d'où provient au moins 85%
 de la production. Le droit de coupage demeure réservé.
 3 Les vins issus des vignes sises sur la commune de Céligny ont droit à la mention : La Côte Céligny.
+4 Toute mention du nom d'une commune française pour les vins issus de raisins en provenance du territoire français est exclue. (2)
 Art. 59 Mention régionale
-1 Les exploitants d'une même région, formée d'une ou plusieurs communes, peuvent s'entendre pour délimiter, sur des plans, des périmètres donnant droit à une mention régionale ou
-communale pouvant être indiquée sur l'étiquette d'un vin AOC Genève. Cette mention doit être distincte du nom de l'appellation.
+1 Les exploitants d'une même région, formée d'une ou plusieurs communes genevoises, peuvent s'entendre pour délimiter, sur des plans, des périmètres donnant droit à une mention
+régionale ou communale pouvant être indiquée sur l'étiquette d'un vin AOC Genève. Cette mention doit être distincte du nom de l'appellation.(2)
 2 Les plans sont établis par la direction générale à la demande des exploitants. La procédure stipulée à l'article 52 s'applique par analogie.
 3 Les périmètres prévus ne peuvent, ni entièrement ni partiellement, se superposer.
 4 Les vins issus de raisins provenant de régions limitrophes peuvent porter le nom de la région d'où provient au moins 85% de la production. Le droit de coupage demeure réservé.
+5 Toute mention du nom d'une région française pour les vins issus de raisins en provenance du territoire français est exclue. (2)
 Art. 60 Teneurs naturelles en sucre
 Les vins bénéficiant de la mention AOC Genève doivent être issus de vendanges dont les teneurs naturelles minimales en sucre sont les suivantes :
 % Brix ° Oechslé
@@ -470,6 +488,13 @@ autres cépages rouges
 
 75,0°
 
+2° vins mousseux
+a)
+b)
+
+cépages blancs
+cépages rouges
+
 15,2%
 
 62,0°
@@ -477,13 +502,6 @@ autres cépages rouges
 17,0%
 
 69,6°
-
-2° vins mousseux
-a)
-b)
-
-cépages blancs
-cépages rouges
 
 Art. 61 Normes de limitation de la production
 Le rendement autorisé est limité à :
@@ -502,19 +520,19 @@ autres cépages blancs et rouges
 
 2° vins mousseux
 a)
-
-cépages blancs
-
-112 hl/hectare°
-
 b)
 
+cépages blancs
 cépages rouges
 
+112 hl/hectare°
 96 hl/hectare°
 
 Titre IV Contrôle de la vendange
 Chapitre I Dispositions générales
+Art. 61A(2) Principe
+Le contrôle de la vendange porte sur l'ensemble de la production issue des vignes à destination vinicole sises sur le territoire genevois et sur celle issue de la zone de production
+définie à l'article 57A, lettre b, du présent règlement.
 Art. 62 Normes de référence
 1 La vendange s'exprime :
 a) sur le plan quantitatif : en litres, respectivement en kilogrammes pour le raisin non pressuré;
@@ -573,6 +591,7 @@ c) étalonner ses réfractomètres;
 d) déterminer le volume des récipients qui seront utilisés pour encaver la vendange et inscrire le résultat sur ces derniers, de manière indélébile.
 
 Chapitre IV Opérations pendant la vendange
+
 Art. 72 Obligations de l'encaveur
 L'encaveur doit :
 a) déterminer la quantité du lot de vendange en kilogrammes;
@@ -664,6 +683,7 @@ a) anhydride sulfureux total;
 b) métaux (fer et cuivre);
 c) polyphénols totaux, intensité colorante et anthocyanes;
 d) recherche de l'origine des troubles;
+
 e) mise en culture, comptage des germes totaux;
 f) tests de stabilité;
 g) essais de collage.
@@ -682,7 +702,6 @@ Titre VI Economie viti-vinicole
 Chapitre I Gestion de la production
 Art. 86 Paiement à la qualité
 Le paiement de la vendange doit être effectué de manière à favoriser sa qualité.
-
 Art. 87 Stocks de vins
 1 Les encaveurs établissent annuellement, au 31 décembre, un inventaire des stocks de vins genevois.
 2 Tous les encaveurs domiciliés sur le territoire du canton ou en dehors de ce dernier sont soumis à cette déclaration obligatoire, dès qu'ils disposent de vins issus de vendanges
@@ -742,6 +761,7 @@ commission de contre-expertise afin qu'elle procède à une nouvelle dégustatio
 Titre VII Emoluments
 Art. 98 Perception
 La direction générale est autorisée à percevoir des émoluments conformément aux dispositions du présent règlement.
+
 Art. 99 Programme d'analyses de vin
 L'émolument perçu pour les travaux liés au programme d'analyses de vin et aux analyses et prestations complémentaires est fixé forfaitairement, par échantillon déposé à la direction
 générale, à :
@@ -749,9 +769,10 @@ a)
 b)
 c)
 
+8,50 F
+
 programme complet
 
-8,50 F
 7F
 
 programme partiel, par groupe
@@ -774,7 +795,6 @@ analyses de reconstitution, par interprétation
 
 Art. 102 Expertises viticoles
 1 Les expertises viticoles font l'objet d'un émolument en fonction du barème suivant :
-
 a) si la valeur de l'expertise est inférieure ou égale
 à 1 000 F
 
@@ -883,12 +903,15 @@ Art. 109 Clause abrogatoire
 Le règlement d'application de la loi sur la viticulture, du 25 juillet 2001, ainsi que le règlement sur les vins genevois, du 28 juin 2000, sont abrogés.
 Art. 110 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+
 Art. 111 Dispositions transitoires
 1 Les cépages à l'essai au sens de l'article 33 sont admis en AOC Premier cru jusqu'au millésime 2011.
 2 Les vins des millésimes 2009 et 2010 issus des aires géographiques de production communales et régionales au sens des articles 58 et 59 peuvent être étiquetés, en remplacement
 de l'AOC Genève, en AOC accompagnée de la mention de l'aire géographique correspondante, pour autant que :
 a) les exigences applicables aux vins AOC Genève soient respectées;
 b) la totalité de la production provienne de l'aire géographique considérée.
+3 Les vignes sises sur territoire français qui ne figurent pas dans la zone de production définie à l'article 57A, lettre b, peuvent prétendre à l'AOC Genève jusqu'au millésime 2013 inclus,
+sous réserve qu'elles aient bénéficié antérieurement et légalement d'une appellation d'origine suisse et respectent les exigences y relatives.(2)
 
 RSG
 
@@ -907,8 +930,12 @@ Entrée en vigueur
 28.05.2009
 
 10.03.2010
+09.06.2010
 
 01.06.2010
+01.08.2010
 
 Modifications :
 1. n. : 4/4, 5/5, 6/4, 7/3; n.t. : 4/1
+2. n. : 4°cons., 57A, 57B, 58/4, 59/5, 61A, 111/3;
+n.t. : 10/1, 10/4, 57, 58/1, 59/1
