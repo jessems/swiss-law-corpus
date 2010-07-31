@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860"
 title: "Loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux)"
 short: "LEaux"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20080801-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur la protection des eaux
 814.20
 
 (LEaux)
-du 24 janvier 1991 (Etat le 1er août 2008)
+du 24 janvier 1991 (Etat le 1er août 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 24bis de la constitution1,2
+vu l’art. 76, al. 2 et 3, de la Constitution1,2
 vu le message du Conseil fédéral du 29 avril 19873,
 arrête:
 
@@ -77,13 +77,13 @@ Devoir de diligence
 
 Chacun doit s’employer à empêcher toute atteinte nuisible aux eaux en y mettant la
 diligence qu’exigent les circonstances.
+
 RO 1992 1860
 1
-[RS 1 3; RO 1976 711]. A la disposition mentionnée correspond actuellement l’art. 76 de
-la Constitution du 18 avril 1999 (RS 101).
+RS 101
 2
-Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 21 mars 2003 sur le génie génétique,
-en vigueur depuis le 1er janv. 2004 (RS 814.91).
+Nouvelle teneur selon le ch. II 2 de la LF du 19 mars 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3233; FF 2009 4887).
 3
 FF 1987 II 1081
 
@@ -195,7 +195,7 @@ Si les intérêts de la défense nationale l’exigent, ou en cas d’urgence, l
 2
 
 Introduit par le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1 nov. 1997
-(RO 1997 2243 2248; FF 1996 IV 1213).
+(RO 1997 2243; FF 1996 IV 1213).
 
 Protection des eaux – LF
 
@@ -260,10 +260,10 @@ b.
 
 l’infiltration des eaux à évacuer;
 
-Nouvelle teneur selon le ch. I 3 de la LF du 21 déc. 2007 sur la suppression et la simplification de procédures d’autorisation, en vigueur depuis le ler juin 2008 (RO 2008 2265
-2268; FF 2007 311).
+Nouvelle teneur selon le ch. I 3 de la LF du 21 déc. 2007 sur la suppression et la simplification de procédures d’autorisation, en vigueur depuis le ler juin 2008 (RO 2008 2265; FF
+2007 311).
 Introduit par le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1 nov. 1997
-(RO 1997 2243 2248; FF 1996 IV 1213).
+(RO 1997 2243; FF 1996 IV 1213).
 Abrogé par le ch. 2 de l’annexe à la LF du 21 déc. 1995 (RO 1997 1155;
 FF 1993 II 1337).
 
@@ -338,7 +338,7 @@ les amener jusqu’à la station centrale d’épuration.
 4
 
 Introduit par le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1 nov. 1997
-(RO 1997 2243 2248; FF 1996 IV 1213).
+(RO 1997 2243; FF 1996 IV 1213).
 Abrogé par le ch. I de la LF du 20 juin 1997 (RO 1997 2243; FF 1996 IV 1213).
 
 Protection des eaux – LF
@@ -480,9 +480,9 @@ c.
 les résidus des stations d’épuration des eaux, leur valorisation ou leur évacuation;
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4287 4289; FF 2005 869).
+1er janv. 2007 (RO 2006 4287; FF 2005 869).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4287 4289; FF 2005 869).
+1er janv. 2007 (RO 2006 4287; FF 2005 869).
 
 Protection des eaux – LF
 
@@ -615,9 +615,9 @@ tion, la détection facile et la rétention des fuites doivent être garanties.
 8
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4287 4289; FF 2005 869).
+1er janv. 2007 (RO 2006 4287; FF 2005 869).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4287 4289; FF 2005 869).
+1er janv. 2007 (RO 2006 4287; FF 2005 869).
 
 Protection des eaux – LF
 
@@ -662,9 +662,9 @@ Art. 2615
 15
 
 Abrogé par le ch. I de la LF du 24 mars 2006, avec effet au 1er janv. 2007
-(RO 2006 4287 4289; FF 2005 869).
+(RO 2006 4287; FF 2005 869).
 Abrogé par le ch. I de la LF du 24 mars 2006, avec effet au 1er janv. 2007
-(RO 2006 4287 4289; FF 2005 869).
+(RO 2006 4287; FF 2005 869).
 
 9
 
@@ -990,16 +990,10 @@ Couverture ou mise sous terre des cours d’eau
 1 Les cours d’eau ne doivent ni être couverts ni mis sous terre.
 2 L’autorité peut autoriser des exceptions pour:
 
+a.
 16
 
-a.
-
 les canaux des déversoirs de crues et les canaux d’irrigation;
-
-b.
-
-les passages sous des voies de communication;
-
 RS 721.10. L’art 5 est abrogé. Voir actuellement l’art. 3 al. 2 de la LF du 21 juin 1991 sur
 l’aménagement des cours d’eau (RS 721.100).
 
@@ -1008,6 +1002,10 @@ l’aménagement des cours d’eau (RS 721.100).
 814.20
 
 Protection de l'équilibre écologique
+
+b.
+
+les passages sous des voies de communication;
 
 c.
 
@@ -1071,7 +1069,14 @@ tus flottants recueillis en amont. L’autorité peut autoriser des exceptions.
 2 Il doit recueillir périodiquement les détritus flottant aux abords des installations,
 
 conformément aux prescriptions de l’autorité.
+
+14
+
+Protection des eaux – LF
+
 Art. 42
+
+814.20
 
 Prélèvement et déversement d’eau
 
@@ -1079,13 +1084,6 @@ Prélèvement et déversement d’eau
 
 par une modification sensible de la stratification et des courants du lac, ni entraîner
 de variation de niveau susceptible de porter atteinte à la zone riveraine.
-
-14
-
-Protection des eaux – LF
-
-814.20
-
 2 Lorsque de l’eau est évacuée dans un cours d’eau, le mode et l’emplacement du
 
 déversement seront choisis de façon à éviter autant que possible les endiguements et
@@ -1142,15 +1140,15 @@ c.
 
 dans les cours d’eau, lorsque le débit solide charrié ne compense pas les prélèvements.
 
-3 L’exploitation de matériaux peut être autorisée au-dessus de nappes souterraines
-
-exploitables à condition qu’une couche protectrice de matériau soit maintenue audessus du niveau le plus élevé que la nappe peut atteindre. L’épaisseur de cette couche sera fixée en fonction des conditions locales.
-
 15
 
 814.20
 
 Protection de l'équilibre écologique
+
+3 L’exploitation de matériaux peut être autorisée au-dessus de nappes souterraines
+
+exploitables à condition qu’une couche protectrice de matériau soit maintenue audessus du niveau le plus élevé que la nappe peut atteindre. L’épaisseur de cette couche sera fixée en fonction des conditions locales.
 
 Titre 3
 Exécution, études de base, financement, mesures d’encouragement et
@@ -1200,31 +1198,26 @@ Compétence exécutive de la Confédération
 
 dans l’accomplissement de cette tâche, responsable également de l’application de la
 loi sur la protection des eaux. Avant de rendre sa décision, elle consulte les cantons
-concernés. L’Office fédéral de l’environnement20 (office) et les autres services
-fédéraux concernés collaborent à l’exécution conformément aux art. 62a et 62b de la
-
 17
 18
 19
 
-20
-
 16
 
 Nouvelle teneur selon le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997
-(RO 1997 2243 2248; FF 1996 IV 1213).
+(RO 1997 2243; FF 1996 IV 1213).
 Abrogé par l’art. 12 ch. 3 de la loi du 18 mars 2005 sur la consultation, avec effet au
-1er sept. 2005 (RS 172.061).
+1er sept. 2005 (RO 2005 4099; FF 2004 485).
 Nouvelle teneur selon le ch I 15 de la LF du 18 juin 1999 sur la coordination et
 la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+(RO 1999 3071; FF 1998 2221).
 
 Protection des eaux – LF
 
 814.20
 
+concernés. L’Office fédéral de l’environnement20 (office) et les autres services
+fédéraux concernés collaborent à l’exécution conformément aux art. 62a et 62b de la
 loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de
 l’administration21.
 2 Si la procédure définie à l’al. 1 n’est pas adaptée à certaines tâches, le Conseil fédé-
@@ -1278,10 +1271,11 @@ Libre accès et maintien du secret
 
 vées et dans les eaux publiques. Ils peuvent aménager les équipements nécessaires à
 cet effet et procéder au contrôle des installations. Les propriétaires fonciers et les
-détenteurs des installations sont tenus d’accorder le libre accès aux personnes chargées de ces tâches et de leur fournir les renseignements nécessaires.
-
+20
 21
 
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 RS 172.010
 
 17
@@ -1290,6 +1284,7 @@ RS 172.010
 
 Protection de l'équilibre écologique
 
+détenteurs des installations sont tenus d’accorder le libre accès aux personnes chargées de ces tâches et de leur fournir les renseignements nécessaires.
 2 Les personnes chargées de l’application de la présente loi, de même que les experts
 
 et les membres de commissions et de groupes de travail, sont soumis au secret de
@@ -1471,15 +1466,14 @@ a.
 
 installations et équipements servant à l’élimination de l’azote dans les stations centrales d’épuration des eaux usées, dans la mesure où ils permettent
 de respecter des accords internationaux ou des décisions d’organisations
-internationales visant à lutter contre la pollution des eaux en dehors de
-Suisse;
+internationales visant à lutter contre la pollution des eaux en dehors de Suisse;
 
 Introduit par le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997
-(RO 1997 2243 2248; FF 1996 IV 1213).
+(RO 1997 2243; FF 1996 IV 1213).
 Anciennement chap. 3.
 Nouvelle teneur selon le ch. II 23 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 Protection des eaux – LF
 
@@ -1545,13 +1539,13 @@ b.
 ... 29
 
 Nouvelle teneur selon le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997
-(RO 1997 2243 2248; FF 1996 IV 1213).
+(RO 1997 2243; FF 1996 IV 1213).
 Introduit par le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er oct. 2006
-(RO 2006 3859 3860; FF 2003 7321 7341).
+(RO 2006 3859; FF 2003 7321 7341).
 Abrogé par le ch. II 33 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 Abrogée par le ch. II 33 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 
 21
 
@@ -1616,20 +1610,20 @@ de la technique et sont économiques.
 22
 
 Introduit par le ch. 6 de l’annexe à la loi du 29 avril 1998 sur l’agriculture, en vigueur
-depuis le 1er janv. 1999 (RS 910.1).
+depuis le 1er janv. 1999 (RO 1998 3033; FF 1996 IV 1).
 RS 910.1
 RS 451
 Nouvelle teneur selon le ch. II 23 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Abrogé par le ch. II 23 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
 et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 23 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997
-(RO 1997 2243 2248; FF 1996 IV 1213).
+(RO 1997 2243; FF 1996 IV 1213).
 
 Protection des eaux – LF
 
@@ -1693,19 +1687,19 @@ dération peut accorder une garantie conformément à l’art. 64a.
 
 Nouvelle teneur selon le ch. II 23 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 23 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1 nov. 1997
-(RO 1997 2243 2248; FF 1996 IV 1213).
+(RO 1997 2243; FF 1996 IV 1213).
 Introduit par le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1 nov. 1997
-(RO 1997 2243 2248; FF 1996 IV 1213).
+(RO 1997 2243; FF 1996 IV 1213).
 Nouvelle teneur selon le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1 nov. 1997
-(RO 1997 2243 2248; FF 1996 IV 1213).
+(RO 1997 2243; FF 1996 IV 1213).
 Nouvelle teneur selon le ch. II 23 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 RS 616.1
 
 23
@@ -1770,12 +1764,12 @@ le président de la Commission fédérale d’estimation peut autoriser l’appl
 
 Anciennement chap. 4.
 Nouvelle teneur selon le ch. 92 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Introduit par le ch. I 15 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 Abrogé par le ch. 92 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 RS 711
 
 Protection des eaux – LF
@@ -1801,12 +1795,16 @@ Art. 70
 
 Délits
 
-1 Sera puni de l’emprisonnement ou de l’amende, celui qui, intentionnellement:
+1 Sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
+
+niaire celui qui, intentionnellement:53
 
 49
 50
 51
 52
+
+53
 
 a.
 
@@ -1841,38 +1839,37 @@ f.
 aura, sans autorisation de l’autorité cantonale ou en violation des conditions
 énoncées dans l’autorisation, introduit des substances solides dans un lac
 (art. 39, al. 2);
-
-g.
-
-aura, sans autorisation ou en violation des conditions énoncées dans l’autorisation, exploité du gravier, du sable ou d’autres matériaux ou entrepris des
-fouilles préliminaires à cette fin (art. 44).
-
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
-1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
+1er juillet 1997 (RO 1997 1155; FF 1993 II 1337).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Abrogé par le ch. 2 de l’annexe à la LF du 21 déc. 1995 (RO 1997 1155;
-FF 1993 II 1337).
+Abrogé par le ch. 2 de l’annexe à la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II
+1337).
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
 selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
+de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
+Nouvelle teneur selon le ch. II 2 de la LF du 19 mars 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3233; FF 2009 4887).
 
 25
 
 814.20
+g.
 
 Protection de l'équilibre écologique
 
-2 Si l’auteur a agi par négligence, la peine sera l’emprisonnement pour six mois au
+aura, sans autorisation ou en violation des conditions énoncées dans l’autorisation, exploité du gravier, du sable ou d’autres matériaux ou entrepris des
+fouilles préliminaires à cette fin (art. 44).
 
-plus ou l’amende.
+2 Si l’auteur a agi par négligence, la peine sera une peine pécuniaire de 180 jours-
+
+amende au plus.54
 Art. 71
 
 Contraventions
 
-1 Sera puni des arrêts ou d’une amende de 20 000 francs au plus celui qui, intention-
+1 Sera puni d’une amende de 20 000 francs au plus celui qui, intentionnellement:55
 
-nellement:
 a.
 
 aura de toute autre manière contrevenu à la présente loi;
@@ -1883,21 +1880,40 @@ aura contrevenu à une décision d’espèce à lui communiquée sous comminatio
 
 2 La peine sera l’amende si l’auteur a agi par négligence.
 3 La complicité est punissable.
-4 L’action pénale se prescrit par un an, la peine par deux ans.
+4 ...56
 
 Art. 72
 
 Application du code pénal suisse
 
-Lorsqu’une infraction à la présente loi tombe simultanément sous le coup des dispositions pénales de celle-ci et de l’art. 234 du code pénal suisse53, seule cette dernière
+Lorsqu’une infraction à la présente loi tombe simultanément sous le coup des dispositions pénales de celle-ci et de l’art. 234 du code pénal suisse57, seule cette dernière
 disposition est applicable. Pour le reste, les dispositions pénales de la présente loi
 s’appliquent concurremment avec celles du code pénal suisse.
 Art. 73
 
 Application du droit pénal administratif
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif54
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif58
 s’appliquent par analogie aux actes punissables en vertu de la présente loi.
+
+54
+55
+56
+57
+58
+
+26
+
+Nouvelle teneur selon le ch. II 2 de la LF du 19 mars 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3233; FF 2009 4887).
+Nouvelle teneur selon le ch. II 2 de la LF du 19 mars 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3233; FF 2009 4887).
+Abrogé par le ch. II 2 de la LF du 19 mars 2010, avec effet au 1er août 2010 (RO 2010
+3233; FF 2009 4887).
+RS 311.0
+RS 313.0
+
+Protection des eaux – LF
 
 Titre 6
 Chapitre 1
@@ -1909,87 +1925,15 @@ Art. 74
 
 Abrogation de la loi sur la protection des eaux
 
-La loi fédérale du 8 octobre 1971 sur la protection des eaux contre la pollution55 (loi
+814.20
+
+La loi fédérale du 8 octobre 1971 sur la protection des eaux contre la pollution59 (loi
 sur la protection des eaux) est abrogée.
 Art. 75
 
 Modification de lois fédérales
 
-1. La loi fédérale du 14 décembre 1973 sur la pêche56 est modifiée comme il suit:
-Art. 24
-…
-53
-54
-55
-56
-
-26
-
-RS 311.0
-RS 313.0
-[RO 1972 958, 1979 1573 art. 38, 1980 1796, 1982 1961, 1984 1122 art. 66 ch. 3,
-1985 660 ch. I 51, 1991 362 ch. II 402 857 appendice ch. 19, 1992 288 annexe ch. 32].
-[RO 1975 2345, 1985 660 ch. I 81. RO 1991 2259 art. 27 ch. 1]
-
-Protection des eaux – LF
-
-814.20
-
-Art. 48
-…
-2. La loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage57
-est modifiée comme il suit:
-Art. 21, al. 2
-…
-Art. 22, al. 2
-…
-3. La loi fédérale du 22 juin 1877 sur la police des eaux58 est modifiée comme il
-suit:
-Art. 5, al. 1, 1bis, 2bis, 2ter, 2quater 59
-…
-4. La loi fédérale du 7 octobre 1983 sur la protection de l’environnement60
-est modifiée comme il suit:
-Art. 30, al 5.61
-…
-Art. 32, al. 4, let. h62
-…
-5. La loi fédérale du 3 octobre 1951 sur l’amélioration de l’agriculture et
-le maintien de la population paysanne (loi sur l’agriculture)63 est modifiée
-comme il suit:
-Art. 19g
-…
-
-57
-58
-59
-60
-61
-62
-63
-
-RS 451. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 721.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-Cet article est abrogé.
-RS 814.01
-Cet article a actuellement une nouvelle teneur.
-Cet article a actuellement une nouvelle teneur.
-[RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1971 1465 disp. fin. trans. tit. X,
-art. 6 ch. 7, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676
-annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25
-2611, 1992 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28,
-1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190,
-1998 1822 art. 15. RO 1998 3033 annexe let. c].
-
-27
-
-814.20
-
-Protection de l'équilibre écologique
-
-6. La loi fédérale du 22 décembre 1916 sur l’utilisation des forces hydrauliques
-(LFH)64 est modifiée comme il suit:
-Art. 22, al. 3 à 5
-…
+…60
 
 Chapitre 2 Dispositions transitoires
 Section 1
@@ -2010,7 +1954,23 @@ Installations d’entreposage des engrais de ferme
 Les cantons fixent dans chaque cas, selon l’urgence de la situation, les délais à respecter pour l’adaptation de la capacité des installations d’entreposage des engrais de
 ferme. Ils veillent à ce que toutes les installations d’entreposage soient assainies dans
 un délai de quinze ans à compter de l’entrée en vigueur de la présente loi.
-Art. 78 et 7965
+Art. 78 et 7961
+
+59
+60
+61
+
+[RO 1972 958, 1979 1573 art. 38, 1980 1796, 1982 1961, 1984 1122 art. 66 ch. 3,
+1985 660 ch. I 51, 1991 362 ch. II 402 857 appendice ch. 19, 1992 288 annexe ch. 32].
+Les modifications peuvent être consultées au RO 1992 1860.
+Abrogés par le ch. II 33 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+
+27
+
+814.20
+
+Protection de l'équilibre écologique
 
 Section 2
 
@@ -2024,25 +1984,11 @@ Assainissement
 
 d’assainir son cours aval, conformément aux prescriptions de l’autorité, sans que les
 droits d’utilisation existants soient atteints d’une manière qui justifierait un dédommagement.
-
-64
-65
-
-28
-
-RS 721.80. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-Abrogés par le ch. II 33 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-
-Protection des eaux – LF
-
-814.20
-
 2 L’autorité ordonne des mesures d’assainissement supplémentaires lorsqu’il s’agit
 
 de cours d’eau qui traversent des paysages ou des biotopes répertoriés dans un inventaire national ou cantonal ou que des intérêts publics prépondérants l’exigent. La
 procédure de constat, et le cas échéant, la détermination du montant de l’indemnité
-sont régis par la loi fédérale du 20 juin 1930 sur l’expropriation66.
+sont régis par la loi fédérale du 20 juin 1930 sur l’expropriation62.
 Art. 81
 
 Délais d’assainissement
@@ -2050,7 +1996,7 @@ Délais d’assainissement
 1 L’autorité fixe dans chaque cas et selon l’urgence de la situation les délais à respec-
 
 ter pour les mesures d’assainissement.
-2 Elle veille à ce que l’assainissement soit terminé à fin 2012 au plus tard.67
+2 Elle veille à ce que l’assainissement soit terminé à fin 2012 au plus tard.63
 
 Art. 82
 
@@ -2077,6 +2023,7 @@ d.
 la situation juridique.
 
 2 Les cantons apprécient les prélèvements d’eau recensés et décident, le cas échéant,
+
 de l’étendue des mesures d’assainissement nécessaires. Ils consignent les résultats de
 leur examen dans un rapport. Celui-ci indiquera si possible l’ordre dans lequel les
 opérations doivent se dérouler.
@@ -2091,28 +2038,26 @@ Concessions accordées sous l’empire de l’ancien droit
 
 que le prélèvement n’a pas encore été réalisé, la protection du cours d’eau en aval
 doit être assurée par des mesures conformes à la présente loi, en évitant, dans la mesure du possible, que les droits d’utilisation existants soient atteints d’une manière
-qui justifierait un dédommagement. Les mesures prévues à l’art. 31 ne donnent pas
-lieu à une indemnisation lorsque la concession a été octroyée après le 1er juin 1987.
+62
+63
 
-66
-67
+28
 
 RS 711
 Nouvelle teneur selon le ch. I 11 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er janv. 2005 (RO 2004 1633 1647;
-FF 2003 5091).
+budgétaire 2003, en vigueur depuis le 1er janv. 2005 (RO 2004 1633; FF 2003 5091).
 
-29
+Protection des eaux – LF
 
 814.20
 
-Protection de l'équilibre écologique
-
+qui justifierait un dédommagement. Les mesures prévues à l’art. 31 ne donnent pas
+lieu à une indemnisation lorsque la concession a été octroyée après le 1er juin 1987.
 2 Si des intérêts publics prépondérants exigent une protection supplémentaire, l’au-
 
 torité ordonnera les mesures à prendre en vertu de la présente loi. La procédure de
 constat et, le cas échéant, la détermination du montant de l’indemnité sont régies par
-la loi fédérale du 20 juin 1930 sur l’expropriation68.
+la loi fédérale du 20 juin 1930 sur l’expropriation64.
 3 Les mesures prévues à l’al. 2 doivent avoir été arrêtées avant le début des travaux
 
 de construction des installations destinées au prélèvement.
@@ -2127,7 +2072,7 @@ Art. 84
 truction a commencé avant l’entrée en vigueur de la présente loi sont traitées selon
 l’ancien droit. L’indemnité est calculée d’après la capacité financière du canton au
 moment où elle est allouée.
-2 …69
+2 …65
 
 Chapitre 3
 
@@ -2137,49 +2082,43 @@ Art. 85
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er novembre 199270
+Date de l’entrée en vigueur: 1er novembre 199266
 
-68
-69
-70
-
-30
+64
+65
+66
 
 RS 711
 Abrogé par le ch. I de la LF du 20 juin 1997 (RO 1997 2243; FF 1996 IV 1213).
-ACF du 5 oct. 1992 (RO 1992 1886; FF 1992 V 443)
+ACF du 5 oct. 1992
 
-Protection des eaux – LF
+29
 
 814.20
 
-Dispositions finales de la modification du 20 juin 199771
+Protection de l'équilibre écologique
+
+Dispositions finales de la modification du 20 juin 199767
 1 Les demandes d’indemnités déposées en vertu de l’art. 61, al. 2, let. a, b, c, e et f,
 
-de la loi sur la protection des eaux dans sa version du 24 janvier 199172 sont appréciées en fonction de ces dispositions si elles ont été présentées avant le 1er janvier
+de la loi sur la protection des eaux dans sa version du 24 janvier 199168 sont appréciées en fonction de ces dispositions si elles ont été présentées avant le 1er janvier
 1995. Toutefois, la condition selon laquelle la réalisation doit avoir commencé dans
 les cinq ans qui suivent l’entrée en vigueur de la loi est remplacée par la condition
 selon laquelle la décision de première instance relative à la réalisation de l’installation doit avoir été prise avant le 1er novembre 1997.
 2 Les demandes d’indemnités déposées en vertu de l’art. 61, al. 1, let. c, de la loi sur
 
-la protection des eaux dans sa version du 18 mars 199473 sont appréciées en fonction
+la protection des eaux dans sa version du 18 mars 199469 sont appréciées en fonction
 de ces dispositions si elles sont présentées avant le 1er novembre 2002 et que les mesures sont prises et font l’objet d’un décompte de subventions avant cette date.
 3 Les demandes d’indemnités déposées en vertu de l’art. 61, al. 2, de la loi sur la
 protection des eaux dans sa version du 18 mars 1994 avant l’entrée en vigueur de la
 présente modification sont appréciées en fonction du nouveau droit.
 
-71
-72
-73
+67
+68
+69
+
+30
 
 RO 1997 2243; FF 1996 IV 1213
 RO 1992 1860
 RO 1994 1634
-
-31
-
-814.20
-
-32
-
-Protection de l'équilibre écologique
