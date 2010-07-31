@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "687.7"
-title: "Vereinbarung über den beruflichen Unterricht für Medizinische Praxisassistentinnen und Medizinische Praxisassistentenin den Kantonen Basel-Stadt und Basel-Landschaft"
+title: "Leistungsvereinbarung über den Berufsfachschulunterricht im Lehrberuf Medizinische Praxisassistentin / Medizinischer Praxisassistent EFZ"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/15544/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/15550/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3647"
 format: "pdf"
 ---
@@ -13,181 +13,280 @@ format: "pdf"
 
 687.7
 
-2
+Leistungsvereinbarung über den
+Berufsfachschulunterricht im Lehrberuf Medizinische
+Praxisassistentin / Medizinischer Praxisassistent EFZ
+Vom 7. September 2010 (Stand 1. August 2010)
 
-Vereinbarung
-über den beruflichen Unterricht für Medizinische
-Praxisassistentinnen und Medizinische Praxisassistenten
-in den Kantonen Basel-Stadt und Basel-Landschaft
-
-a.
-
-Vom 13. November 19951
-GS 32.443
-
-Die Kantone Basel-Stadt und Basel-Landschaft, vertreten durch das Erziehungsdepartement Basel-Stadt und die Erziehungs- und Kulturdirektion Basel-Landschaft, nachstehend Partnerkantone genannt, und die Huber Widemann Schule
-Basel, nachstehend HWS genannt, vertreten durch den Präsidenten des Verwaltungsrates und dem Direktor, vereinbaren was folgt:
-1.
+Die Kantone Basel-Stadt und Basel-Landschaft, vertreten durch das Erziehungsdepartement Basel-Stadt und die Bildungs-, Kultur- und Sportdirektion
+Basel-Landschaft, nachstehend Partnerkantone genannt, und die Huber Widemann Schule Basel, nachstehend HWS genannt, vertreten durch die Leiterin
+der HWS, vereinbaren was folgt1):
+§ 1
 
 Grundsatz der Zusammenarbeit der Kantone Basel-Stadt und
 Basel-Landschaft
 1
-Die Partnerkantone erfüllen die aus dem Bundesgesetz über die Berufsbildung
-vom 19. April 1978, Art. 32, resultierenden Verpflichtungen im Hinblick auf den
-neugeschaffenen Beruf der Medizinischen Praxisassistentin/des Medizinischen
-Praxisassistenten nach Massgabe der folgenden Bestimmungen gemeinsam.
-2
-Die Anerkennung durch den Bund bleibt vorbehalten.
-2.
+Die Partnerkantone erfüllen die aus Artikel 22 und 24 des Bundesgesetzes
+über die Berufsbildung vom 13. Dezember 2002 resultierenden Verpflichtungen
+im Hinblick auf die Ausbildung im Lehrberuf Medizinische Praxisassistentin /
+Medizinischer Praxisassistent nach Massgabe der folgenden Bestimmungen
+gemeinsam.
+§ 2
 Delegation des beruflichen Unterrichts
 1
-Der berufliche Unterricht für die Medizinischen Praxisassistentinnen und Medizinischen Praxisassistenten (MPA) mit Lehrverhältnissen in den Partnerkantonen
-wird von den Partnerkantonen an die HWS delegiert.
+Der berufskundliche Unterricht sowie der Unterricht in Allgemeinbildung für
+Lernende des Berufs Medizinische Praxisassistentin/Medizinischer Praxisassistent EFZ mit Lehrverhältnissen in den Partnerkantonen wird von den Partnerkantonen an die HWS delegiert.
 2
 Die Partnerkantone anerkennen die HWS im Sinne ihrer kantonalen Gesetze
-über die Berufsbildung.
-3.
+über die Berufsbildung als Berufsfachschule für diesen Beruf.
+§ 3
+Leistungen der HWS
+1
+Die HWS führt den berufskundlichen und den allgemeinbildenden Unterricht
+für Medizinische Praxisassistentinnen und Medizinische Praxisassistenten EFZ
+nach den massgebenden Bestimmungen des Bundes und des Kantons BaselStadt durch.
 
-Leistungsauftrag der HWS
-Die Partnerkantone erteilen der HWS den Leistungsauftrag, ab Schuljahr
-1996/97 den beruflichen Unterricht für die MPA nach den massgebenden Bestimmungen des Bundes und des Kantons Basel-Stadt durchzuführen.
+1) Beschlossen am 17. August / 7. September 2010
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0667
+
 2
-Dazu gehören insbesondere:
-1
-
-1
-
-Vom Landrat am 25. März 1996 genehmigt.
-
-57 - 1.9.1996
 
 687.7
 
-die Einhaltung des Lehrplans für den beruflichen Unterricht, erlassen vom
-Bundesamtes für Industrie, Gewerbe und Arbeit (BIGA) am 12. September
-1994;
-b. die Einhaltung der von der Schulkommission festgelegten Stundentafel;
-c. die Einhaltung einer Klassengrösse von maximal 22; Überschreitungen
-können durch die Schulkommission bewilligt werden;
-d. die Einsetzung einer Fachleitung und die Erteilung des Unterrichts durch
-qualifizierte Lehrkräfte;
-e. der Erlass eines Schulreglementes;
-f. die Beachtung der Rechte und Pflichten der Schülerschaft, insbesondere der
-Unentgeltlichkeit des Pflichtunterrichts, Mitspracherechte, Absenzen und
-Disziplinarwesen gemäss Verordnung für die Berufsschulen vom 25. Februar
-1986.
+2
+
+Dazu gehören insbesondere:
+a.
+Die Einhaltung des Lehrplans für den beruflichen Unterricht nach den jeweils geltenden Ausbildungsbestimmungen des Bundesamtes für Berufsbildung und Technologie BBT (Bildungsverordnung und Bildungsplan für
+MPA EFZ vom 8. Juli 2009, in Kraft ab 1. Januar 2010; Artikel 21 Absatz 1 BBG und Artikel 17 BBV).
+b.
+Die Einrichtung von Förderangeboten, Frei- und Stützkursen (Artikel 20
+Absatz 4 BBV). Bestehende Angebote kantonaler Berufsfachschulen können in Anspruch genommen werden.
+c.
+Die Möglichkeit, lehrbegleitend die Berufsmaturität zu erwerben (Artikel
+25 BBG). Bestehende Angebote kantonaler Berufsfachschulen können in
+Anspruch genommen werden.
+d.
+Die Einhaltung einer Klassengrösse von maximal 23 Lernenden. Überschreitungen müssen durch die Schulkommission bewilligt werden.
+e.
+Die Einsetzung einer Schulleitung und die Erteilung des Unterrichts durch
+qualifizierte Lehrkräfte gemäss Artikel 46 BBG und Artikel 46 BBV; abweichende Bildungslaufbahnen müssen durch die Schulkommission genehmigt werden.
+f.
+Der Erlass eines Schulreglements.
+g.
+Die Beachtung der Rechte und Pflichten der Lernenden, insbesondere
+der Unentgeltlichkeit des Pflichtunterrichts, der Mitspracherechte, der Absenzen- und Disziplinarordnung gemäss baselstädtischer Verordnung für
+die Berufsfachschulen vom 19. Februar 2008.
+h.
+Die Einhaltung der im Anhang B definierten Leistungsziele.
 3
-Die HWS verpflichtet sich zu wirtschaftlicher Leistungserbringung, transparenter
-Budget- und Rechnungsgestaltung sowie zur Erteilung aller Auskünfte an die von
-den Partnerkantonen bezeichneten Stellen.
-4.
+Es besteht ein schulinternes Qualitätsmanagement.
+4
+Die HWS kooperiert mit den andern Lernorten, insbesondere engagiert sie
+sich nach Abschluss des ersten Ausbildungsdurchgangs nach der neuen Bildungsverordnung von 2010 in der Arbeitsgruppe Lernortsübergreifende Qualitätsentwicklung LQE.
+5
+Die HWS verpflichtet sich zu transparenter Budget- und Rechnungsstellung.
+Die von der Schulleitung erstellte und revidierte Jahresrechnung wird der Abteilung BBE zugestellt. Akonto- und Schlussrechung sind gemäss den Vorlagen
+im Anhang C und D zu erstellen. Diese sind den zahlungspflichtigen Kantonen
+direkt einzureichen.
+6
+Die HWS informiert die Partnerkantone schriftlich über beabsichtigte Änderungen der Grundlagen der HWS gemäss Anhang A. Änderungen, die sich auf
+die Leistungserbringung oder die Finanzierungsverhältnisse auswirken können,
+bedürfen der Zustimmung der Partnerkantone.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0667
+
+3
+
+687.7
+
+§ 4
 Zuständige Behörden
-Die nach den BIGA-Vorschriften den kantonalen Behörden zugeordneten Aufgaben und Kompetenzen werden grundsätzlich von den zuständigen Behörden
-des Kantons Basel-Stadt nach den Vorschriften des Kantons Basel-Stadt wahrgenommen. Diese verpflichten sich, vor Entscheidungen die entsprechenden
-Behörden des Kantons Basel-Landschaft zu konsultieren.
-5.
-Schulaufsicht, Schulkommission
+1
+Die nach Artikel 24 BBG den kantonalen Behörden zugeordneten Aufgaben
+und Kompetenzen im schulischen Bereich werden von den zuständigen Behörden des Kantons Basel-Stadt nach den Vorschriften des Kantons Basel-Stadt
+vorgenommen. Diese verpflichten sich, vor Entscheidungen die entsprechenden Behörden des Kantons Basel-Landschaft zu konsultieren.
+§ 5
+Schulaufsicht und Schulkommission
 1
 Für die Aufsicht gelten sinngemäss die Bestimmungen des baselstädtischen
-Schulgesetzes vom 4. April 1929 (Kapitel Privatschulen, §§ 130 bis 134) mit der
-Massgabe, dass die Fachaufsicht über den Berufsschulunterricht für MPA einer
+Schulgesetzes vom 4. April 1929 (Kapitel Privatschulen, §§ 130 bis 134) mit
+der Massgabe, dass die Fachaufsicht über den Berufsfachschulunterricht für
+Medizinische Praxisassistentinnen und Medizinische Praxisassistenten einer
 Schulkommission obliegt, die vom Erziehungsdepartement des Kantons BaselStadt auf baselstädtische Amtsdauer gewählt wird und sich wie folgt zusammensetzt:
-– je eine Vertretung des Amtes für Gewerbe, Industrie und Berufsbildung des
-Kantons Basel-Stadt (AGIB) und des Amtes für Berufsbildung des Kantons
-Basel-Landschaft, vorzuschlagen von den zuständigen Departementen;
-– eine Vertretung des Erziehungsdepartementes Kanton Basel-Stadt;
-– je eine Vertretung der Ärztegesellschaften der Partnerkantone, vorzuschlagen von den beiden Ärztegesellschaften:
-– eine Vertretung der HWS, von dieser vorzuschlagen, mit beratender Stimme.
-2
-Den Vorsitz führt die das AGIB vertretende Person.
-
-3
-
-687.7
-
-4
-
+1.
+Eine Vertretung der Abteilung BBE des Erziehungsdepartements Basel-Stadt, auf Vorschlag des zuständigen kantonalen Departements
+2.
+Eine Vertretung des AfBB der Bildungs-, Kultur- und Sportdirektion BaselLandschaft, auf Vorschlag der zuständigen kantonalen Direktion
+3.
+Je eine Vertretung der Ärztegesellschaften der Partnerkantone, vorzuschlagen von den beiden Ärztegesellschaften (medges Basel-Stadt und
+Ärztegesellschaft Basel-Landschaft)
+4.
+Je eine Vertretung der beiden Berufsverbände der Medizinischen Praxisangestellten (SVA und BSMPA), wenn möglich je eine Vertretung aus
+BS und BL
+5.
+Eine Vertretung der Lehrpersonen
 6.
-Aufnahme von Schülerinnen und Schüler
-Es werden nur Schülerinnen und Schüler aufgenommen, die einen genehmigten
-Lehrvertrag vorweisen können.
-2
-Schülerinnen und Schüler mit Lehrort ausserhalb der Partnerkantone dürfen nur
-aufgenommen werden, wenn die Lehrortskantone das in Ziffer 8 festgesetzte
-Entgelt an die HWS leisten und die Schulkommission zustimmt.
-
-2
-
-1
-
+Eine Vertretung der Lernenden
 7.
-Lehrabschlussprüfungen
-Die Durchführung der Lehrabschlussprüfungen richtet sich nach den Bestimmungen der Partnerkantone, das heisst obliegt im Kanton Basel-Stadt dem Gewerbeverband, im Kanton Basel-Landschaft dem Amt für Berufsbildung.
-8.
-Preis des Leistungsauftrages
-1
-Als Entgelt für die Erfüllung des Leistungsauftrages stellt die HWS pro Schülerin
-oder Schüler mit Lehrort in den Partnerkantonen jährlich 5'500 Fr. in Rechnung.
+Eine Vertretung der HWS mit beratender Stimme.
 2
-Mit diesem Betrag sind sämtliche der HWS erwachsenden Personal- und
-Sachkosten für den MPA-Unterricht mit Ausnahme der Lehrmittel abgegolten.
+Den Vorsitz führen die Vertretungen der beiden Ärztegesellschaften, jährlich
+alternierend als Präsidium und Vize-Präsidium.
 3
-Die Lehrmittel werden gemäss den in den Partnerkantonen geltenden Regelungen den Lehrbetrieben respektive den Auszubildenden in Rechnung gestellt.
-9.
-Indexklausel
-Das Entgelt ist an den Landesindex gebunden. Das auf den Beginn eines Schuljahres im August festzulegende Entgelt richtet sich jeweils nach dem Indexstand
-vom 31. Mai des Vorjahres. (Erstmalige Neuberechnung für das Schuljahr
-1997/98 nach dem Indexstand vom 31. Mai 1996).
+Die Aufgaben der Schulkommission werden in einer Geschäftsordnung geregelt.
+§ 6
+Aufnahme von Lernenden
+1
+Es werden nur Lernende aufgenommen, die einen von den Partnerkantonen
+genehmigten Lehrvertrag vorweisen.
+2
+Lernende mit Lehrort ausserhalb der Partnerkantone dürfen nur aufgenommen werden, wenn die zuweisenden Lehrortskantone das in Ziffer 8 festgelegte Entgelt der HWS vor Lehrbeginn schriftlich zugesichert haben.
 
-3
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0667
+
+4
 
 687.7
-Es gilt die Indexbasis gemäss Ziffer 9.
-Zahlungstermin ist der November des laufenden Schuljahres.
 
-12.
-Bundessubventionen
+§ 7
+Qualifikationsverfahren
 1
-Der Kanton Basel-Stadt verlangt und vereinnahmt die Bundessubventionen.
-2
-Die HWS stellt alle angeforderten Unterlagen rechtzeitig zur Verfügung.
-13.
-Finanzkontrolle
-Die Finanzkontrolle des Kantons Basel-Stadt übt im Hinblick auf die Rechnung
-der HWS für die Berufsbildung der MPA die gleiche Kontrolltätigkeit aus wie
-gegenüber der Staatsverwaltung.
-14.
-Schlussbestimmungen
+Die Durchführung des Qualifikationsverfahrens (Lehrabschlussprüfung) richtet
+sich nach den Bestimmungen des Kantons Basel-Stadt, die Durchführung der
+Prüfung für Lernende mit Lehrort Basel-Landschaft wird dem Kanton Basel-Stadt zugewiesen.
+§ 8
+Abgeltung der Leistung
 1
-Diese Vereinbarung tritt nach der Genehmigung1 durch die zuständigen Behörden der Partnerkantone auf den 1. Januar 1996 in Kraft und gilt vorerst bis
-31. Juli 1999.
+Als Entgelt für die Erfüllung des Leistungsauftrags stellt die HWS dem jeweiligen Lehrortskanton jährlich CHF 7'050 pro lernende Person in Rechnung.
 2
-Über diesen Zeitpunkt hinaus gilt sie als stillschweigend verlängert, sofern sie
-nicht von einem der Partnerkantone oder beiden Partnerkantonen oder der HWS
-gekündigt wird.
+Dieser Betrag gilt für Lernende nach der neuen Bildungsverordnung vom 8.
+Juli 2009, in Kraft ab 1. Januar 2010 (1740 Lektionen), und für die Dauer dieser
+Leistungsvereinbarung. Er wird vor deren Ablauf unter Vorlage der Vollkostenrechung überprüft.
 3
-Kündigungstermin ist der 31. Juli; die Kündigungsfrist beträgt ein Jahr.
+Für Lernende nach dem alten Ausbildungsreglement vom 12. September
+1994 (Lehrbeginn 2008 und 2009: 1590 Lektionen) gilt der Betrag von CHF
+6'650 pro lernende Person.
 4
-Im Kündigungsfalle sind die Vertragsparteien verpflichtet, den Schülerinnen und
-Schülern einen ordnungsgemässen Abschluss der Ausbildung zu ermöglichen.
-
-10.
+Mit diesem Betrag sind sämtliche der HWS erwachsenden Personal- und
+Sachkosten für den Unterricht der Medizinischen Praxisassistentinnen und Medizinischen Praxisassistenten EFZ abgegolten.
+5
+Nicht eingeschlossen sind die Lehrmittel, deren Kosten nach den gesetzlichen Bestimmungen der Kantone verrechnet werden.
+§ 9
 Auszahlungsmodus
-Der Kanton Basel-Stadt entrichtet das Entgelt von 5'500 Fr. an die HWS für die
-Auszubildenden mit Lehrort in den Partnerkantonen wie folgt:
-a. Jeweils auf den 31. August des Schuljahres 3'000 Fr. pro Schülerin oder
-Schüler als Akontozahlung. Die Anzahl der Schülerinnen und Schüler richtet
-sich nach dem Anmeldestand am 15. August des laufenden Schuljahres.
-b. Der Betrag von 5'500 Fr. pro Person und Schuljahr abzüglich der Akontozahlung gemäss lit. a wird auf Ende November des laufenden Schuljahres vom
-Kanton Basel-Stadt an die HWS überwiesen. Das Stichdatum für die definitive Rechnungsstellung ist der 15. November.
-11.
-Abgeltung innerhalb der Partnerkantone
 1
-Der Kanton Basel-Landschaft vergütet für Schülerinnen und Schüler mit Lehrort
-im Kanton Basel-Landschaft dem Kanton Basel-Stadt 4'800 Fr. pro Person und
-Schuljahr.
-57 - 1.9.1996
-
+Die Partnerkantone entrichten das Entgelt gemäss Ziffer 8 an die HWS für die
+Lernenden aus ihrem Kanton wie folgt:
+a.
+Jeweils auf den 31. August des Schuljahres CHF 3'500 pro lernende Person als Akontozahlung. Die Rechnungsstellung richtet sich dabei nach
+dem Anmeldestand vom 15. August des laufenden Schuljahres.
+b.
+Der Betrag von CHF 7'050 bzw. CHF 6'650 pro lernende Person und
+Schuljahr abzüglich der Akontozahlung gemäss Buchstabe a wird jeweils
+auf Ende November des laufenden Schuljahres überwiesen. Die definitive
+Rechnungsstellung richtet sich dabei nach dem Anmeldestand der Schülerinnen und Schüler per Stichtag 15. November des laufenden Schuljahres.
+§ 10
+Finanzkontrolle
 1
+Die Finanzkontrolle der Partnerkantone übt im Hinblick auf die Rechnung der
+HWS für die Berufsbildung der Medizinischen Praxisassistentinnen und Medizinischen Praxisassistenten die gleiche Kontrolltätigkeit aus wie gegenüber der
+Staatsverwaltung.
 
-Vom Landrat am 25. März 1996 genehmigt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0667
+
+5
+
+687.7
+
+§ 11
+Geltungsdauer, Erneuerung, Kündigung
+1
+Diese Leistungsvereinbarung tritt auf den 1. August 2010 in Kraft und ersetzt
+diejenige vom 1. August 20081). Sie ist auf vier Jahre befristet.
+2
+Mindestens ein Jahr vor Ende der Geltungsdauer stellt die HWS den Antrag
+zu Verhandlungen über die Erneuerung dieser Leistungsvereinbarung.
+3
+Grundlage für die Erneuerung sind die ausgewiesene Erreichung der Leistungsziele gemäss Anhang B und die Übersicht über die Vollkostenrechung der
+Geltungsperiode dieser Vereinbarung.
+4
+Im Kündigungsfalle sind die Vertragsparteien verpflichtet, den Lernenden
+einen ordnungsgemässen Abschluss der Ausbildung zu ermöglichen.
+§ 12
+Anhänge
+1
+Die Anhänge A-D bilden integrierenden Bestandteil dieser Vereinbarung 2).
+
+1) In der Gesetzessammlung nicht publiziert.
+2) Sie können unter afbb@bl.ch angefordert werden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0667
+
+687.7
+
+6
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+07.09.2010
+
+01.08.2010
+
+Erlass
+
+Erstfassung
+
+GS 37.0667
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0667
+
+687.7
+
+7
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+07.09.2010
+
+01.08.2010
+
+Erstfassung
+
+GS 37.0667
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0667
