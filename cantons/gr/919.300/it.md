@@ -1,153 +1,142 @@
 ---
 jurisdiction: "GR"
 number: "919.300"
-title: "Reglement über die Kost en für Unterkunft und Verpflegung sowie über die Kursgelder am landwirtschaftlichen Bildungs- und Beratungszentrum Plantahof"
+title: "Reglement über die Kost en für Unterkunft und Verpflegung sowie über die Kursgelder am land- wirtschaftlichen Bildungs- und Beratungszentrum Plantahof"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/40049/it"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/40057/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7779"
 format: "pdf"
 ---
 
 919.300
 
-Regolamento sulle spese per l'alloggio ed il vitto,
-nonché sulle tasse per i corsi presso il Centro di
+Regolamento sulle spese per l'alloggio e il vitto, nonché
+sulle tasse d'iscrizione ai corsi presso il Centro di
 formazione e consulenza agraria Plantahof
-emanato dal Governo il 18 febbraio 2003
+del 29 giugno 2010 (stato 1 agosto 2010)
+
+emanato dal Governo il 29 giugno 2010
 in virtù dell'art. 9 dell'ordinanza sull'agricoltura del Cantone dei Grigioni 1)
 Art. 1
-1 2)
-Le spese di vitto e alloggio vengono riscosse forfettariamente per Spese di vitto e
-alloggio
-semestre e ammontano a:
-1. In caso di
-– scuola professionale
-fr. 210.– formazione a
-tempo pieno
-(per ogni pranzo: fr. 10.-)
-– scuola professionale di base pensione completa internato fr. 2 400.–
-– scuola professionale di base solo pranzo
-fr. 1 025.–
-– seconda formazione pensione completa internato
-fr. 3 150.–
-– seconda formazione solo pranzo
-fr. 1 400.–
-– scuola di maturità professionale pensione completa
-internato
-fr. 2 250.–
-– scuola di maturità professionale solo pranzo
-fr. 1 150.–
-– corso per malgaro (corso base)
-fr. 450.–
-– corso per malgaro (corso di perfezionamento)
-fr. 180.–
-– corso di tedesco (5 settimane)
-fr. 1 300.–
+
+Alloggio e vitto
+1. Settore formativo
+1
+Il settore formativo comprende i cicli di formazione strutturati offerti dal Centro di
+formazione e consulenza agraria Plantahof (CFCA Plantahof), frequentati di principio in blocchi settimanali in internato dagli apprendisti.
 2
-Le spese si intendono inclusa l'imposta sul valore aggiunto.
-3 3)
-Esterni (vale per scuola professionale di base, seconda formazione e
-scuola di maturità professionale): durante le escursioni per ogni allievo
-esterno e per semestre vengono richiesti 100 franchi per lo spuntino.
+Sono determinanti le aliquote AVS per i prelevamenti in natura o per alloggio e vitto2).
+3
+La forfetaria settimanale per apprendisti in internato si calcola sulla base di sette
+pernottamenti, cinque colazioni, cinque pranzi e quattro cene.
+4
+La forfetaria settimanale per apprendisti in esternato viene calcolata sulla base di
+cinque pranzi. In esternato l'aliquota AVS determinante aumenta del 50 per cento, in
+questo modo vengono compensate anche le consumazioni durante le pause.
+5
+In casi motivati, per la maturità professionale ad orientamento scienze naturali il
+CFCA Plantahof può ridurre fino al 30 per cento le aliquote secondo i capoversi 3 e
+4.
 Art. 2
-1 4)
-Le spese di vitto e alloggio vengono fatturate come segue:
-– perfezionamento strutturato, scuola per capo-azienda
-pranzo, incl. caffè/gipfel
-– corsi e convegni
-pranzo, incl. caffè/gipfel
-– pensione completa per una settimana
+2. Settore dei seminari
+1
+Il settore dei seminari comprende convegni di perfezionamento professionale o altre manifestazioni formative offerti dal CFCA Plantahof o per i quali il CFCA Plan tahof mette unicamente a disposizione l'infrastruttura.
+2
+Nel settore dei seminari vengono stabiliti caso per caso prezzi di mercato individuali. I prezzi convenuti non possono essere inferiori alle aliquote conformemente
+all'articolo 1.
+1)
+2)
 
-fr. 20.–
+CSC 910.050
+Le aliquote sono pubblicate in internet all'indirizzo: www.plantahof.ch/Dokumentation
 
-2. Per corsi
-giornalieri
-
-fr. 20.–
-fr. 180.–
-
-1) CSC 910.050
-2) Testo giusta DG del 4 dic. 2006; entrato in vigore il 1° gen. 2007
-3) Testo giusta DG del 4 dic. 2006; entrato in vigore il 1° gen. 2007
-4) Testo giusta DG del 4 dic. 2006; entrato in vigore il 1° gen. 2007
-
-1.1.2007
+* Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 919.300
-
-Regolamento sulle spese per i corsi presso il Plantahof
-–
-–
-–
-–
-
-pensione completa per due settimane
-pensione completa per tre settimane
-pensione completa per quattro settimane
-pensione completa per ogni ulteriore giorno
-2
-Le spese si intendono inclusa l'imposta sul valore aggiunto.
-
-Tasse per i corsi
-
-Testi didattici,
-materiale,
-escursioni,
-assicurazioni
-Entrata in vigore,
-abrogazione del
-diritto previgente
-
-Art. 3 1)
-Vengono riscosse le seguenti tasse per i corsi:
-a) per corsi di perfezionamento
-– ½ giornata
-– 1 giorno
-– 2 giorni
-– 3 giorni
-– 1 settimana
-b) per il perfezionamento strutturato
-– scuola per capo-azienda al giorno
-– corso aperto al giorno
-– corso per malgaro (corso di perfezionamento)
-– corso per malgaro (corso base)
-– corso di tedesco (grigionesi)
-– corso di tedesco (esterni)
-
-fr. 300.–
-fr. 450.–
-fr. 600.–
-fr. 30.–
-
-fr. 40.–
-fr. 60.–
-fr. 120.–
-fr. 180.–
-fr. 300.–
-fr. 30.–
-fr. 30.–
-fr. 200.–
-fr. 400.–
-fr. 200.–
-fr. 400.–
-
-Art. 4
-Le spese per testi didattici, altro materiale di insegnamento, escursioni e
-assicurazioni sono a carico della persona in formazione.
-Art. 5
+Art. 3
+Singoli pranzi
 1
-Il presente regolamento entra in vigore il 15 aprile 2003.
+Per singoli pranzi valgono i prezzi seguenti:
+a)
+apprendisti nel settore formativo: aliquota AVS
+b)
+altre persone nel settore formativo: doppia aliquota AVS
+c)
+persone nel settore dei seminari (incluse le consumazioni durante le pause):
+2,5 volte l'aliquota AVS
+Art. 4
+
+Corsi
+1. Tasse d'iscrizione
+1
+La tassa d'iscrizione a un corso ammonta a 60 franchi al giorno e a 40 franchi per
+mezza giornata.
 2
-A questa data viene abrogato il Regolamento sui contributi alle spese di
-viaggio nonché sui costi dell'alloggio, del vitto e dei corsi nella Scuola
-agraria del Plantahof a Landquart del 4 marzo 1985 2).
+Per gli apprendisti nella formazione di base non viene riscossa alcuna tassa d'iscrizione ai corsi. Fa eccezione la formazione di recupero, per la quale viene riscossa
+una tassa d'iscrizione ai corsi di 40 franchi al giorno.
+3
+In casi motivati, in deroga a queste tariffe è possibile fissare un prezzo forfetario.
+Art. 5
+2. Materiale didattico ed escursioni
+1
+Le spese per materiale didattico e altro materiale di insegnamento, nonché per
+escursioni sono a carico degli apprendisti.
+Art. 6
+Imposta sul valore aggiunto
+1
+In tutte le aliquote e le tasse è compresa l'imposta sul valore aggiunto.
+Art. 7
+Entrata in vigore, abrogazione del diritto previgente
+1
+Il presente regolamento entra in vigore il 1° agosto 2010.
+2
+A tale data viene abrogato il Regolamento sulle spese per l'alloggio ed il vitto, nonché sulle tasse per i corsi presso il Centro di formazione e consulenza agraria Planta hof del 18 febbraio 20031).
 
-1) Testo giusta DG del 4 dic. 2006; entrato in vigore il 1° gen. 2007
-2) AGS 1985, 1415; AGS 1991, 2535, AGS 1995, 3430
+1)
 
 2
 
-1.1.2007
+AGS 2003, FUC 2003_1106
+
+919.300
+
+Tabella modifiche - Secondo decisione
+Decisione
+29.06.2010
+
+Entrata in vigore
+01.08.2010
+
+Elemento
+atto normativo
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
+
+3
+
+919.300
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+
+4
+
+Decisione
+29.06.2010
+
+Entrata in vigore
+01.08.2010
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-

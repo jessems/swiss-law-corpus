@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GR"
 number: "919.300"
-title: "Reglement über die Kost en für Unterkunft und Verpflegung sowie über die Kursgelder am landwirtschaftlichen Bildungs- und Beratungszentrum Plantahof"
+title: "Reglement über die Kost en für Unterkunft und Verpflegung sowie über die Kursgelder am land- wirtschaftlichen Bildungs- und Beratungszentrum Plantahof"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/40049/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/40057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7779"
 format: "pdf"
 ---
@@ -12,129 +12,129 @@ format: "pdf"
 919.300
 
 Reglement über die Kosten für Unterkunft und
-Verpflegung sowie über die Kursgelder am landwirtschaftlichen Bildungs- und Beratungszentrum
+Verpflegung sowie über die Kursgelder am
+landwirtschaftlichen Bildungs- und Beratungszentrum
 Plantahof
-Gestützt auf Art. 9 der Landwirtschaftsverordnung des Kantons Graubünden 1)
-von der Regierung erlassen am 18. Februar 2003
-Art. 1
-1 2)
-Die Verpflegungs- und Unterkunftskosten werden pauschal pro Semes- Verpflegungsund Unterkunftster erhoben und betragen für:
-kosten
-– Berufsschule
-Fr. 210.– 1. Bei Vollzeitausbildung
-(je Mittagessen Fr. 10.–)
-– Berufsfachschule Vollpension Internat
-Fr. 2 400.–
-– Berufsfachschule nur Mittagessen
-Fr. 1 025.–
-– Zweitausbildung Vollpension Internat
-Fr. 3 150.–
-– Zweitausbildung nur Mittagessen
-Fr. 1 400.–
-– Berufsmaturitätsschule Vollpension Internat
-Fr. 2 250.–
-– Berufsmaturitätsschule nur Mittagessen
-Fr. 1 150.–
-– Sennenkurs (Grundkurs)
-Fr. 450.–
-– Sennenkurs (Weiterbildungskurs)
-Fr. 180.–
-– Deutschkurs (5 Wochen)
-Fr. 1 300.–
-2
-Die Kosten verstehen sich inklusive Mehrwertsteuer.
-3 3)
-Extern (gilt für Berufsfachschule, Zweitausbildung und Berufsmaturitätsschule): Auf Exkursionen wird pro externer Schüler und pro Semester
-100 Franken für die Pausenverpflegung verlangt.
-Art. 2
-1 4)
-Die Verpflegungs- und Unterkunftskosten werden wie folgt in Rech- 2. Bei Tageskursen
-nung gestellt:
-– Strukturierte Weiterbildung, Betriebsleiterschule
-Fr. 20.–
-Mittagessen, inkl. Kaffee/Gipfeli
-– Kurse und Tagungen
-Fr. 20.–
-1) BR 910.050
-2) Fassung gemäss RB vom 4. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
-3) Fassung gemäss RB vom 4. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
-4) Fassung gemäss RB vom 4. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+Vom 29. Juni 2010 (Stand 1. August 2010)
 
-1.01.2007
+Gestützt auf Art. 9 der Landwirtschaftsverordnung des Kantons Graubünden1)
+von der Regierung erlassen am 29. Juni 2010
+Art. 1
+
+Unterkunft und Verpflegung
+1. Bildungsbereich
+1
+Der Bildungsbereich umfasst vom Landwirtschaftlichen Bildungs- und Beratungszentrum Plantahof (LBBZ Plantahof) angebotene strukturierte Ausbildungsgänge,
+die von Auszubildenden grundsätzlich in Wochenblöcken im Internat besucht wer den.
+2
+Massgebend sind die AHV-Ansätze für Naturalbezüge beziehungsweise freie Unterkunft und Verpflegung2).
+3
+Die Wochenpauschale für Auszubildende im Internat berechnet sich aufgrund von
+sieben Übernachtungen, fünf Frühstücken, fünf Mittagessen und vier Abendessen.
+4
+Bei der Wochenpauschale für Auszubildende im Externat wird von fünf Mittagessen ausgegangen. Im Externat erhöht sich der massgebende AHV-Ansatz um 50 Prozent, womit auch die Pausenverpflegung abgegolten ist.
+5
+Die Ansätze nach den Absätzen 3 und 4 können vom LBBZ Plantahof in begründeten Fällen für die naturwissenschaftliche Berufsmittelschule um bis zu 30 Prozent
+reduziert werden.
+Art. 2
+2. Seminarbereich
+1
+Der Seminarbereich umfasst Weiterbildungstagungen oder andere Bildungsveranstaltungen, welche entweder vom LBBZ Plantahof angeboten werden oder für welche das LBBZ Plantahof lediglich die Infrastruktur zur Verfügung stellt.
+1)
+2)
+
+BR 910.050
+Die Ansätze sind im Internet publiziert unter: www.plantahof.ch/Dokumentation
+
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 919.300
-
-TR Gesetz über die Kosten und Kursgelder am Plantahof
-Mittagessen inkl. Kaffee/Gipfeli
-Vollpension für eine Woche
-Vollpension für zwei Wochen
-Vollpension für drei Wochen
-Vollpension für vier Wochen
-Vollpension je weiteren Tag
 2
-Die Kosten verstehen sich inkl. Mehrwertsteuer.
 
-–
-–
-–
-–
-–
-
-Kursgelder
-
-Lehrmittel, Materialien, Exkursionen, Versicherungen
-In-Kraft-Treten,
-Aufhebung
-bisherigen Rechts
-
-Art. 3 1)
-Es werden folgende Kursgelder erhoben:
-a) für Weiterbildungskurse
-– ½ Tag
-– 1 Tag
-– 2 Tage
-– 3 Tage
-– 1 Woche
-b) für strukturierte Weiterbildung
-– Betriebsleiterschule pro Tag
-– Offener Kurs pro Tag
-– Sennenkurs (Weiterbildungskurs)
-– Sennenkurs (Grundkurs)
-– Deutschkurs (Bündner)
-– Deutschkurs (Auswärtige)
-
-Fr. 180.–
-Fr. 300.–
-Fr. 450.–
-Fr. 600.–
-Fr. 30.–
-
-Fr. 40.–
-Fr. 60.–
-Fr. 120.–
-Fr. 180.–
-Fr. 300.–
-Fr. 30.–
-Fr. 30.–
-Fr. 200.–
-Fr. 400.–
-Fr. 200.–
-Fr. 400.–
-
-Art. 4
-Die Kosten für Lehrmittel, andere Unterrichtsmaterialien, Exkursionen
-und Versicherungen gehen zulasten der Auszubildenden.
-Art. 5
+Im Seminarbereich werden individuelle Marktpreise im Einzelfall festgelegt. Die
+vereinbarten Preise dürfen die Ansätze gemäss Artikel 1 nicht unterbieten.
+Art. 3
+Einzelne Mittagessen
 1
-Dieses Reglement tritt auf den 15. April 2003 in Kraft.
+Für einzelne Mittagessen gelten folgende Preise:
+a)
+Auszubildende im Bildungsbereich: AHV-Ansatz
+b)
+Andere Personen im Bildungsbereich: doppelter AHV-Ansatz
+c)
+Personen im Seminarbereich (inklusive Pausenverpflegung): 2.5-facher AHVAnsatz
+Art. 4
+
+Kurse
+1. Gebühren
+1
+Die Gebühr für einen Kurs beträgt pro Tag 60 Franken und pro Halbtag 40 Franken.
 2
-Auf diesen Zeitpunkt wird das Reglement über Reisekostenbeiträge sowie Kosten von Unterkunft, Verpflegung und Kursen an der landwirtschaftlichen Schule Plantahof, Landquart, vom 4. März 1985 2) aufgehoben.
+Für Auszubildende in der Grundbildung wird kein Kursgeld erhoben. Ausgenommen ist die Nachholbildung, für die ein Kursgeld von 40 Franken pro Tag erhoben
+wird.
+3
+In begründeten Fällen kann von diesen Ansätzen abgewichen und ein Pauschalpreis
+festgelegt werden.
+Art. 5
+2. Lehrmaterial und Exkursionen
+1
+Die Kosten für Lehrmittel und weitere Unterrichtsmaterialien sowie Exkursionen
+gehen zulasten der Auszubildenden.
+Art. 6
+Mehrwertsteuer
+1
+In allen Ansätzen und Gebühren ist die Mehrwertsteuer inbegriffen.
+Art. 7
+Inkrafttreten, Aufhebung bisherigen Rechts
+1
+Dieses Reglement tritt am 1. August 2010 in Kraft.
+2
+Auf diesen Zeitpunkt wird das Reglement über die Kosten für Unterkunft und Verpflegung sowie über die Kursgelder am landwirtschaftlichen Bildungs- und Beratungszentrum Plantahof vom 18. Februar 20031) aufgehoben.
 
-1) Fassung gemäss RB vom 4. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
-2) AGS 1985, 1415; AGS 1991, 2535, AGS 1995, 3430
+1)
 
 2
 
-1.01.2007
+AGS 2003, KA 2003_1106
+
+919.300
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+29.06.2010
+
+Inkrafttreten
+01.08.2010
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-
+
+3
+
+919.300
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+4
+
+Beschluss
+29.06.2010
+
+Inkrafttreten
+01.08.2010
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-
