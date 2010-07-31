@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "622.112"
 title: "Reglement über die Brückenangebote an den Berufsfachschulen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/85195/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/85197/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17280"
 format: "pdf"
 ---
@@ -16,13 +16,14 @@ Reglement über die Brückenangebote an den Berufsfachschulen
 
 (Vom 27. Mai 2008)
 
-Der Regierungsrat des Kantons Schwyz
+Der Regierungsrat des Kantons Schwyz, 2
 in Ausführung von Art. 12 des Bundesgesetzes über die Berufsbildung vom
-13. Dezember 20022 und Art. 7 der Verordnung über die Berufsbildung vom
-19. November 2003,3
-gestützt auf § 8 Abs. 3 der Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung vom 31. Oktober 2006,4
+13. Dezember 20023 und Art. 7 der Verordnung über die Berufsbildung vom
+19. November 2003,4
+gestützt auf § 8 Abs. 4 der Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung vom 31. Oktober 2006,5
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §1
 
@@ -44,29 +45,24 @@ b) kombiniertes Brückenangebot mit Teilzeitunterricht und Praktikum.
 2
 Weitere Brückenangebote kann der Regierungsrat bewilligen, sofern ein entsprechender Bedarf besteht.
 
-§3
+§36
 
 Vereinbarung
 
-1
 Die Berufsfachschulen schliessen mit den Jugendlichen eine Ausbildungsvereinbarung ab.
-2
-Wird die Vereinbarung nicht eingehalten, so entscheidet die Schulleitung nach
-Anhören der Beteiligten über den Ausschluss aus dem Brückenangebot.
-
 §4
 
 Beurteilung
 
-1
 Die Lernenden werden pro Semester beurteilt. Die Beurteilung gibt Auskunft
 über das Arbeitsverhalten, die Einstellung und das Verhalten in der Gruppe
 sowie über die schulischen Leistungen.
 2
 Lernende des kombinierten Brückenangebots erhalten vom Praktikumsbetrieb
 ein Qualifikationsblatt oder ein Arbeitszeugnis.
+1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 1
 
@@ -76,13 +72,21 @@ Das schulische Brückenangebot wird mit einer Abschlussprüfung abgeschlossen. D
 Alle Lernenden erhalten von der Schulleitung eine Bestätigung über das absolvierte Brückenangebot.
 3
 
-§5
+§57
 
 Schulgeld
 
 Für den Besuch der Brückenangebote ist ein Schulgeld zu entrichten. Dieses
 wird vom Regierungsrat festgelegt.
-II. Aufnahme
+2
+Das Schulgeld ist zu Beginn des Schuljahres fällig.
+3
+Bei vorzeitigem Austritt oder Ausschluss aus dem Brückenangebot erfolgt eine
+Rückerstattung des Schulgeldes nur in besonderen Ausnahmesituationen oder
+Härtefällen.
+1
+
+II. Aufnahme, Austritt 8
 §6
 
 Anmeldung, Aufnahmekriterien
@@ -114,6 +118,29 @@ Brückenangebot sowie den Schulort.
 1
 2
 
+§ 7a 9
+
+Vorzeitiger Austritt, Ausschluss
+
+1
+Ein vorzeitiger Austritt aus dem Brückenangebot ist nur aus wichtigen Gründen
+möglich und muss von der Schulleitung bewilligt werden.
+
+2
+
+622.112
+Die Schulleitung kann Lernende nach Anhören der Beteiligten aus dem Brückenangebot ausschliessen, wenn sie:
+a) Fachkurse nicht besuchen;
+b) sich nicht um Praktikumsplätze bemühen;
+c) keinen Einsatz zeigen;
+d) sich nicht an die Vereinbarung halten;
+e) gegen die Schulordnung verstossen.
+3
+Werden Lernende aus dem Brückenangebot ausgeschlossen oder verlassen sie
+das Brückenangebot unbewilligt, erhebt die Schulleitung eine Gebühr von bis zu
+Fr. 1000.--.
+2
+
 III. Anwendbares Recht
 §8
 
@@ -124,20 +151,16 @@ Für die Brückenangebote finden die Vorschriften über die Berufsbildung, insbe
 
 Rechtspflege
 
-Verfahren und Rechtsmittel richten sich nach der Verordnung über die Verwaltungsrechtspflege.5
-2
-
-622.112
+Verfahren und Rechtsmittel richten sich nach der Verordnung über die Verwaltungsrechtspflege.10
 IV. Schlussbestimmungen
 § 10
 
 Änderung bisherigen Rechts
 
 Die Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung
-und Weiterbildung vom 31. Oktober 20066 wird wie folgt geändert:
+und Weiterbildung vom 31. Oktober 200611 wird wie folgt geändert:
 
 § 8 Abs. 2, 3 (neu), 4
-2
 Die Schulleitungen der Berufsfachschulen entscheiden über die Aufnahme in
 ein kantonales Brückenangebot.
 3
@@ -145,34 +168,51 @@ Das Amt für Berufsbildung entscheidet über die Zuweisung an ausserkantonale
 Anbieter von Brückenangeboten. Es kann ausnahmsweise, insbesondere zur
 Integration fremdsprachiger Lernender, den Besuch eines zweiten Brückenangebots bewilligen.
 Bisheriger Abs. 3 wird zu Abs. 4.
+2
 
 § 11
 
 Inkrafttreten
 
-Dieser Beschluss tritt am 1. August 2008 in Kraft.7 Die Bestimmungen über
+Dieser Beschluss tritt am 1. August 2008 in Kraft.12 Die Bestimmungen über
 das Aufnahmeverfahren kommen bereits für die Aufnahme in die Brückenangebote des Schuljahres 2008/09 zur Anwendung.
-2
+
+1
+
+SRSZ 1.2.2011
+
+3
+
+622.112
 Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
-1
-
-1
-
-GS 22-9.
-SR 412.10.
-3
-SR 412.101.
-4
-SRSZ 622.111.
-5
-SRSZ 234.110.
-6
-GS 21-93.
-7
-Abl 2008 1160.
 2
 
-SRSZ 1.2.2009
+1
 
+GS 22-9 mit Änderung vom 6. Juli 2010 (GS 22-111).
+Fassung vom 6. Juli 2010.
 3
+SR 412.10.
+4
+SR 412.101.
+5
+SRSZ 622.111.
+6
+Abs. 2 aufgehoben am 6. Juli 2010.
+7
+Fassung vom 6. Juli 2010 (Abs. 2 und 3 neu).
+8
+Fassung vom 6. Juli 2010.
+9
+Neu eingefügt am 6. Juli 2010.
+10
+SRSZ 234.110.
+11
+GS 21-93.
+12
+Abl 2008 1160. Änderung vom 6. Juli 2010 ist am 1. August 2010 (Abl 2010 1562) in Kraft
+getreten.
+2
+
+4
