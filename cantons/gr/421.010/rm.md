@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Vollziehungsverordnung zum Schulgesetz"
 lang: "rm"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/47696/rm"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/47699/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ PCG 1999/2000, 939
 5) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
 6) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
 
-1-1-2009
+1-1-2011
 
 1
 
@@ -128,7 +128,7 @@ da la scolara u dal scolar.
 
 2
 
-1-1-2009
+1-1-2011
 
 Ordinaziun executiva tar la lescha da scola
 
@@ -184,7 +184,7 @@ chaschunads da lur relaziuns persunalas u da quellas da l'uffant.
 3) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
 4) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
 
-1-1-2009
+1-1-2011
 
 3
 
@@ -255,7 +255,7 @@ confurm al senn l'artitgel 16bis da questa ordinaziun executiva.
 
 4
 
-1-1-2009
+1-1-2011
 
 Ordinaziun executiva tar la lescha da scola
 
@@ -263,86 +263,111 @@ Ordinaziun executiva tar la lescha da scola
 
 Art. 15bis 1)
 1 3)
-L'instrucziun da talian cumenza en la 4. classa primara e per regla en la Segunda lingua
-en scolas
-4. classa pitschna.
-primaras
+L'instrucziun da talian cumenza en la 3. classa primara e per regla en Linguas estras en
+scolas prima¬ras
+la 3. classa pitschna.
+tudestgas ed en
 2 4)
-L'instrucziun da rumantsch cumenza per regla en la 1. classa primara tudestgas e
-classas
-respectivamain en la 1. classa pitschna; ella sto dentant vegnir purschida il pitschnas 2)
-pli tard davent da la 4. classa primara e per regla davent da la 4. classa
+L'instrucziun da rumantsch cumenza per regla en la 1. classa primara classas
+pitsch¬nas
+respectivamain en la 1. classa pitschna; ella sto dentant vegnir purschida il tudestgas 2)
+pli tard a partir da la 3. classa primara e per regla a partir da la 3. classa
 pitschna.
 3 5)
-Sch'i vegnan purschids en ina vischnanca rumantsch e talian sco roms
-d'elecziun obligatorics, decidan las persunas cun la pussanza dals geniturs
-en tgenina da las duas linguas che lur uffants han da vegnir instruids. En
-cas motivads po il cussegl da scola, sin dumonda dals represchentants
-legals, permetter regruppaments. Partiziuns cun main che tschintg scolaras
-e scolars dastgan vegnir manadas mo en cas excepziunals e cun la
-permissiun da la regenza 6).
+Sch'ina instituziun ch'è responsabla per la scola porscha rumantsch e
+talian sco roms d'elecziun obligatorics, decidan las persunas cun la
+pussanza dals geniturs en tgenina da las duas linguas che lur uffants han
+da vegnir instruids. En cas motivads po l'instituziun ch'è responsabla per
+la scola permetter – sin dumonda da las represchentantas legalas e dals
+represchentants legals – regruppaments. Partiziuns cun main che tschintg
+scolaras e scolars dastgan vegnir manadas mo en cas excepziunals e cun la
+permissiun da la regenza.
 4
 En scolas primaras tudestgas e classas pitschnas tudestgas en
 vischnancas per gronda part rumantschas po il chantun promover tras ina
 cussegliaziun correspundenta l'introducziun e l'instrucziun da la lingua
 rumantscha en il senn d'ina lingua da contact e da vischinanza.
-
-V.
-
-.... 7)
-
-Art. 16 8)
+Art. 15ter 6)
 1
-Roms
-.... 9)
-2
-Las disposiziuns davart ils roms d'instrucziun da la scola primara e da la d'instrucziun
-classa pitschna
-scola reala valan confurm al senn.
+L'instrucziun da tudestg cumenza en la 3. classa primara e per regla en la Linguas estras en
+scolas primaras
+3. classa pitschna.
+rumantschas ed
+
+en classas pitschnas rumantschas
 
 1) integraziun tenor CCG dals 7 d'october 1996; vesair A tar l'art. 15
-2) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
-3) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
-4) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
-5) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
-6) tras l'art. 10 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza
+2) versiun tenor CCG dals 22 d'avrigl 2008; 8; M dals 27 da november 2007, 525;
 
-als departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza da
-conceder ina permissiun excepziunala delegada al departament; entrà en vigur il
-1. da schaner 2009
-7) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
-8) versiun tenor CCG dals 5 d'october 2000; M dals 29 da matg 2000, 319; PCG
-2000/2001, 349
-9) abolì tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
-1-1-2009
+PCG dals 22 d'avrigl 2008, 625; mess en vigur cun CR dals 13 d'avrigl 2010 per
+il 1 d'avust 2010
+3) versiun tenor CCG dals 22 d'avrigl 2008; 8; M dals 27 da november 2007, 525;
+PCG dals 22 d'avrigl 2008, 625; mess en vigur cun CR dals 13 d'avrigl 2010 per
+il 1 d'avust 2010
+4) versiun tenor CCG dals 22 d'avrigl 2008; 8; M dals 27 da november 2007, 525;
+PCG dals 22 d'avrigl 2008, 625; mess en vigur cun CR dals 13 d'avrigl 2010 per
+il 1 d'avust 2010
+5) versiun tenor CCG dals 22 d'avrigl 2008; 8; M dals 27 da november 2007, 525;
+PCG dals 22 d'avrigl 2008, 625; mess en vigur cun CR dals 13 d'avrigl 2010 per
+il 1 d'avust 2010
+6) integrà tenor CCG dals 22 d'avrigl 2008; 8; M dals 27 da november 2007, 525;
+PCG dals 22 d'avrigl 2008, 625; mess en vigur cun CR dals 13 d'avrigl 2010 per
+il 1. d'avust 2010
+1-1-2011
 
 5
 
 421.010
 
+Linguas estras en
+scolas primaras
+talianas ed en
+classas pitschnas
+talianas
+
+Roms
+d'instrucziun
+classa pitschna
+
 Ordinaziun executiva tar la lescha da scola
+
+Art. 15quater 1)
+1
+L'instrucziun da tudestg cumenza en la 3. classa primara e per regla en la
+3. classa pitschna.
+
+V.
+
+Art. 16 3)
+1
+.... 4)
+2
+Las disposiziuns davart ils roms d'instrucziun da la scola primara e da la
+scola reala valan confurm al senn.
 
 VI.
 Roms
 d'instrucziun
 scola reala
 
-.... 1)
+.... 2)
 
-Art. 16bis 2)
+.... 5)
+
+Art. 16bis 6)
 1
 Ils roms d'instrucziun obligatorics per scolas tudestgas, rumantschas e
 talianas èn: tudestg, rumantsch e talian mintgamai sco emprima lingua,
 in'ulteriura lingua chantunala che vegn fixada da l'instituziun responsabla
 sco segunda lingua, englais, matematica (aritmetica, algebra, geometria),
-uman ed ambient (religiun, instrucziun da la natira, geografia,
+uman ed ambient (religiun 7), instrucziun da la natira, geografia,
 istorgia/istorgia civica ed istorgia da l'economia, tegnairchasa), furmar
 creativ, lavurs a maun (lavurs a maun textil u zambregiar), chant e musica,
 educaziun sportiva, enconuschientschas da basa da l'informatica.
 2
-.... 3)
+.... 8)
 3
-.... 4)
+.... 9)
 4
 Sco roms d'elecziun obligatorics e roms facultativs pon vegnir instruids
 tar ina participaziun d'almain 5 scolaras e scolars e sche las persunas
@@ -350,6 +375,28 @@ d'instrucziun necessarias èn avant maun: tecnica d'emprender e da lavur,
 chor/orchester, ulteriuras linguas estras (talian, rumantsch, franzos),
 dissegn geometric, lavurs a maun (lavurs a maun textil e zambregiar),
 tegnairchasa, scriver cun maschina, praticum matematic, praticum
+1) integrà tenor CCG dals 22 d'avrigl 2008; 8; M dals 27 da november 2007, 525;
+
+PCG dals 22 d'avrigl 2008, 625; mess en vigur cun CR dals 13 d'avrigl 2010 per
+il 1. d'avust 2010
+2) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
+3) versiun tenor CCG dals 5 d'october 2000; M dals 29 da matg 2000, 319; PCG
+2000/2001, 349
+4) abolì tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
+5) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
+6) versiun tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
+7) ussa instrucziun da religiun sco er enconuschientscha da las religiuns ed etica
+8) abolì tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
+9) abolì tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
+
+6
+
+1-1-2011
+
+Ordinaziun executiva tar la lescha da scola
+
+421.010
+
 d'enconuschientschas da la natira e da la patria, praticum tecnic,
 teater/gieu figurativ/saut, educaziun sportiva, economia.
 5
@@ -362,58 +409,57 @@ magisters. Sche quels curs da lingua vegnan purschids - totalmain u per
 part - en furma da curs intensivs ordaifer il program ordinari da scola, paja
 il chantun contribuziuns en il rom da las cumpetenzas tenor la
 constituziun chantunala.
-6 5)
+6 1)
 Ils giavischs da l'educaziun da sanadad, da las medias, da l'ambient e
 dal traffic sco er da la preparaziun per la tscherna da la professiun ston
 vegnir integrads en moda interdisciplinara en tut ils roms d'instrucziun,
 oravant tut en l'instrucziun linguistica, en la sparta uman ed ambient sco
 er en l'educaziun sportiva.
-
-1) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
-2) versiun tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
-3) abolì tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
-4) abolì tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
-5) nova numeraziun dals alineas tenor CCG dals 5 d'october 2000; vesair A tar
-
-l'art. 16
-
-6
-
-1-1-2009
-
-Ordinaziun executiva tar la lescha da scola
-
-421.010
-
-7 1)
-
+7 2)
 La regenza relascha ordinaziuns davart las pussaivladads da betg pli
 eleger in rom.
-.... 2)
+.... 3)
 
 VII.
 Art.
 
-17 3)
+17 4)
 
 Art.
 
-18 4)
+18 5)
 
-Art. 19 5)
+Art. 19 6)
 1
 Ils roms d'instrucziun obligatorics per scolas tudestgas, rumantschas e Roms
 talianas èn: tudestg, rumantsch e talian mintgamai sco emprima lingua, d'instrucziun
 scola secundara
 in'ulteriura lingua chantunala che vegn fixada da l'instituziun responsabla
 sco segunda lingua, englais, matematica (aritmetica, algebra, geometria),
-uman ed ambient (religiun, instrucziun da la natira, geografia,
+uman ed ambient (religiun 7), instrucziun da la natira, geografia,
 istorgia/istorgia civica ed istorgia da l'economia, tegnairchasa), furmar
 creativ, lavurs a maun (lavurs a maun textil u zambregiar), chant e musica,
 educaziun sportiva, enconuschientschas da basa da l'informatica.
-2
-.... 6)
-3
+1) nova numeraziun dals alineas tenor CCG dals 5 d'october 2000; vesair A tar
+
+l'art. 16
+2) integraziun tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
+3) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
+4) abolì tenor CCG dals 27 da settember 1983; vesair A tar l'art. 2
+5) abolì tenor CCG dals 17 da matg 1977; M dals 14 da mars 1977, 54; PCG
+
+1977/78, 102, 115
+6) versiun tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
+7) ussa instrucziun da religiun sco er enconuschientscha da las religiuns ed etica
+
+1-1-2011
+
+7
+
+421.010
+
+Ordinaziun executiva tar la lescha da scola
+.... 1)
 Sco roms d'elecziun obligatorics e roms facultativs pon vegnir instruids
 tar ina participaziun d'almain 5 scolaras e scolars e sche las persunas
 d'instrucziun necessarias èn avant maun: tecnica d'emprender e da lavur,
@@ -430,47 +476,49 @@ da lingua pon vegnir realisads sco roms facultativs che ston vegnir
 subvenziunads en il rom da l'ordinaziun davart la salarisaziun dals
 magisters. Sche quels curs da lingua vegnan purschids - totalmain u per
 part - en furma da curs intensivs ordaifer il program ordinari da scola, paja
-
-1) integraziun tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
-2) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
-3) abolì tenor CCG dals 27 da settember 1983; vesair A tar l'art. 2
-4) abolì tenor CCG dals 17 da matg 1977; M dals 14 da mars 1977, 54; PCG
-
-1977/78, 102, 115
-5) versiun tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
-6) abolì tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
-
-1-1-2009
-
-7
-
-421.010
-
-Ordinaziun executiva tar la lescha da scola
 il chantun contribuziuns en il rom da las cumpetenzas tenor la
 constituziun chantunala.
-5 1)
+5 2)
 Ils giavischs da l'educaziun da sanadad, da las medias, da l'ambient e
 dal traffic sco er da la preparaziun per la tscherna da la professiun ston
 vegnir integrads en moda interdisciplinara en tut ils roms d'instrucziun,
 oravant tut en l'instrucziun linguistica, en la sparta uman ed ambient sco
 er en l'educaziun sportiva.
-6 2)
+6 3)
 La regenza relascha ordinaziuns davart las pussaivladads da betg pli
 eleger in rom.
+2
+3
 
-VIII. Las persunas d'instrucziun da las scolas publicas 3)
+VIII. Las persunas d'instrucziun da las scolas publicas 4)
 Substituziun
+
+Art. 20 5)
+La vischnanca che pretenda la contribuziun chantunala vi dals custs da
+substituziun sto inoltrar al departament la documentaziun correspundenta.
 
 Perfecziunament
 
-Art. 20 4)
-La vischnanca che pretenda la contribuziun chantunala vi dals custs da
-substituziun sto inoltrar al departament la documentaziun correspundenta.
-Art. 21 5)
+Art. 21 6)
 1
 Il departament po organisar curs da perfecziunament e dietas da lavur per
 persunas d'instrucziun e declerar la participaziun sco obligatorica. El po er
+
+1) abolì tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
+2) nova numeraziun tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
+3) integraziun tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
+4) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
+5) versiun tenor CCG dals 27 da settember 1983; vesair A tar l'art. 2
+6) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
+
+8
+
+1-1-2011
+
+Ordinaziun executiva tar la lescha da scola
+
+421.010
+
 declerar sco obligatorica la participaziun a curs ed a dietas da lavur che
 vegnan arranschads d'organisaziuns professiunalas.
 2
@@ -481,46 +529,25 @@ pensum n'ha betg per consequenza ina reducziun da la contribuziun
 chantunala a l'instituziun responsabla.
 
 IX.
-Contribuziuns
-chantunalas
-a) salarisaziun da
-las persunas
-d'instrucziun
 
 Obligaziuns da la vischnanca e finanziaziun
 
-Art. 22 6)
-Il chantun subvenziunescha tut segund la forza finanziala da la vischnanca
-20 pertschient, 28 pertschient, 37 pertschient, 46 pertschient u 55
-pertschient dals imports tenor la part II da l'ordinaziun davart la
-salarisaziun da las persunas d'instrucziun da la scola populara e da las
+Art. 22 1)
+Il chantun subvenziunescha tut segund la forza finanziala da la vischnanca Contribuziuns
+20 pertschient, 28 pertschient, 37 pertschient, 46 pertschient u 55 chantunalas
+a) salarisaziun da
+pertschient dals imports tenor la part II da l'ordinaziun davart la las persunas
+salarisaziun da las persunas d'instrucziun da la scola populara e da las d'instrucziun
 mussadras en il chantun Grischun.
-
-1) nova numeraziun tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
-2) integraziun tenor CCG dals 5 d'october 2000; vesair A tar l'art. 16
-3) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
-4) versiun tenor CCG dals 27 da settember 1983; vesair A tar l'art. 2
-5) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
-6) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
-
-8
-
-1-1-2009
-
-Ordinaziun executiva tar la lescha da scola
-
-421.010
-
-Art. 23 1)
-1 3)
+Art. 23 2)
+1 4)
 Per eruir las contribuziuns chantunalas da salarisaziun a corporaziuns Calculaziun per
 da
 da vischnancas e circuls vegn valitada la forza finanziala da las corporaziuns
 vischnancas e
-2)
-circuls
+circuls 3)
 vischnancas participadas en proporziun al dumber d'abitants.
-2 4)
+2 5)
 Per la calculaziun da la taxa maschadada vegn ina vischnanca
 resguardada er alura, sch'ella lascha instruir almain ina scolara u in scolar
 per onn tras la corporaziun da vischnancas u il circul, senza esser
@@ -528,46 +555,26 @@ commembra da quels.
 3
 Sco basa dal dumber d'abitants da las vischnancas serva l'ultima
 statistica federala disponibla dal stadi annual da la populaziun (ESPOP).
-4 5)
+4 6)
 La basa statistica per eruir las taxas da contribuziun decisivas per las
 corporaziuns da vischnancas u per ils circuls vegnan examinadas mintga
 dus onns.
-Art.
 
-24 6)
-
-Art.
-
-25 7)
-
-Art.
-
-26 8)
-
-Art.
-
-27 9)
-
-Art. 28
-Il credit necessari per l'ediziun dals meds d'instrucziun fixescha il cussegl f) per ils meds
-d'instrucziun
-grond en il preventiv.
-
-1) versiun tenor CUL 1990, 2411
-2) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
+1) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
+2) versiun tenor CUL 1990, 2411
 3) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
 4) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
 5) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
-6) abolì tenor CUL 1990, 2411
-7) abolì tenor CCG dals 7 d'october 1996; vesair A tar l'art. 15
-8) abolì tenor CUL 1990, 2411
-9) abolì tenor CUL 1990, 2411
+6) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
 
-1-1-2009
+1-1-2011
 
 9
 
 421.010
+
+f) per ils meds
+d'instrucziun
 
 k) per il
 perfecziunament
@@ -578,76 +585,101 @@ Ordinaziun executiva tar la lescha da scola
 
 Art.
 
-29 1)
+24 1)
 
 Art.
 
-30 2)
+25 2)
 
 Art.
 
-31 3)
+26 3)
+
+Art.
+
+27 4)
+
+Art. 28
+Il credit necessari per l'ediziun dals meds d'instrucziun fixescha il cussegl
+grond en il preventiv.
+Art.
+
+29 5)
+
+Art.
+
+30 6)
+
+Art.
+
+31 7)
 
 Art. 32
-1 4)
+1 8)
 Il credit per il perfecziunament e la scolaziun supplementara da las
 persunas d'instrucziun fixescha il grond cussegl en il preventiv.
 2
-... 5)
+... 9)
 Art.
 
 m) per ils custs da
 transport
 
-33 6)
+33 10)
 
 Art. 34
-1 7)
+1 11)
 La contribuziun per ils custs da transport tenor l'art. 54 al. 1 cifra 9 da
 la lescha munta a 20-55 pertschient dals custs imputabels en il rom dal
 preventiv approvà dal cussegl grond.
-2
-.... 8)
-3
-.... 9)
 
-1) abolì tenor CCG dals 27 da matg 1977; M dals 14 da mars 1977, 54; PCG
+1) abolì tenor CUL 1990, 2411
+2) abolì tenor CCG dals 7 d'october 1996; vesair A tar l'art. 15
+3) abolì tenor CUL 1990, 2411
+4) abolì tenor CUL 1990, 2411
+5) abolì tenor CCG dals 27 da matg 1977; M dals 14 da mars 1977, 54; PCG
 
 1977/78, 102, 115
-2) versiun resp. abrogaziun tenor CUL 1990, 2411
-3) abolì tenor CCG dals 27 da settember 1983; vesair A tar l'art. 2
-4) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
-5) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
-6) abolì tenor CUL 1990, 2411
-7) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
-8) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
+6) versiun resp. abrogaziun tenor CUL 1990, 2411
+7) abolì tenor CCG dals 27 da settember 1983; vesair A tar l'art. 2
+8) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
 9) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
+10) abolì tenor CUL 1990, 2411
+11) versiun tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
 
 10
 
-1-1-2009
+1-1-2011
 
 Ordinaziun executiva tar la lescha da scola
 
-X.
+2
+3
 
 421.010
+
+.... 1)
+.... 2)
+
+X.
 
 Disposiziuns finalas e transitoricas
 
 Art. 35
-Questa ordinaziun entra en vigur il medem mument sco la lescha 1).
+Questa ordinaziun entra en vigur il medem mument sco la lescha 3).
 Art.
 
-36 2)
+36 4)
 
 Art.
 
-37 3)
+37 5)
 
 Entrada en vigur
 
-1) mess en vigur tenor l'art. 79 da la lescha da scola per il 1. da fanadur 1962; la
+1) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
+2) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
+3) mess en vigur tenor l'art. 79 da la lescha da scola per il 1. da fanadur 1962; la
 
 revisiun dals 27 da settember 1983 è vegnida messa en vigur da la regenza cun
 conclus dals 5 da mars 1984 per il cumenzament da l'onn da scola 1984/85; la
@@ -661,8 +693,8 @@ tudestgas e classas pitschnas tudestgas tenor art. 15, art. 16 ed art. 15bis che
 entran en vigur il 1. d'avust 1999; la revisiun dals 27 da mars 2000 è vegnida
 messa en vigur cun il CR dals 20 da favrer 2001 per il 1. d'avust 2001; la
 revisiun dals 5 d'october 2000 entra en vigur per il 1. d'avust 2002
-2) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
-3) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
-1-1-2009
+4) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
+5) abolì tenor CCG dals 27 da mars 2000, vesair A tar l'ingress
+1-1-2011
 
 11
