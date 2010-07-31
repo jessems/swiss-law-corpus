@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/228"
 title: "Ordonnance du 5 avril 2006 sur les finances de la Confédération (OFC)"
 short: "OFC"
 lang: "fr"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20100201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20100201-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les finances de la Confédération
 611.01
 
 (OFC)
-du 5 avril 2006 (Etat le 1er février 2010)
+du 5 avril 2006 (Etat le 1er août 2010)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 7 octobre 2005 sur les finances de la Confédération (LFC)1,
@@ -1597,21 +1597,24 @@ aux services qui lui sont subordonnés.
 plus être réalisée, l’organe compétent statue sur l’utilisation des fonds.
 
 Section 422
-Art. 64a
 
 Compte consolidé
+
+Art. 64a23
+
 Exclusion de la consolidation
 (art. 55, al. 2, let. a, LFC)
 
-La caisse de pensions de la Confédération PUBLICA est exclue de la présentation
-consolidée des comptes.
-
+La caisse de pensions de la Confédération PUBLICA et la corporation Suisse Tourisme sont exclues de la présentation consolidée des comptes.
 22
+23
 
 22
 
 Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
+Nouvelle teneur selon le ch. 7 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le 1er
+août 2010 (RO 2010 3175).
 
 Finances de la Confédération - O
 
@@ -1707,7 +1710,7 @@ Délais de paiement et mises en demeure
 (art. 57 LFC)
 
 Les délais de paiement et les mises en demeure sont régis par l’art. 12, al. 2 à 4, de
-l’ordonnance générale du 8 septembre 2004 sur les émoluments23.
+l’ordonnance générale du 8 septembre 2004 sur les émoluments24.
 Art. 68
 
 Office central d’encaissement
@@ -1738,7 +1741,7 @@ l’Administration des finances, elles peuvent engager des poursuites en vue de 
 
 Confédération ou contre elle incombent à l’Administration des finances.
 
-23
+24
 
 24
 
@@ -1763,7 +1766,7 @@ ration.
 cés auprès de la Confédération, à moins qu’ils ne soient fixés par voie législative,
 réglementaire ou contractuelle. Elle tient compte, ce faisant, de l’état du marché
 ainsi que de la nature et de la durée des avoirs.
-Art. 70a24
+Art. 70a25
 
 Risques de change
 (art. 60 LFC)
@@ -1811,7 +1814,7 @@ vraisemblable sa qualité de propriétaire.
 
 dix ans, qui suivent l’échéance.
 
-24
+25
 
 Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
@@ -1898,7 +1901,7 @@ Finances de la Confédération - O
 
 611.01
 
-f.25 sur les marges de tolérance et les exigences techniques relatives à
+f.26 sur les marges de tolérance et les exigences techniques relatives à
 l’approbation par voie électronique et à l’autorisation d’exécuter des ordres
 de paiement (art. 37, al. 3, et 37b);
 g.
@@ -1919,7 +1922,7 @@ j.
 
 sur la prise en charge des risques et le règlement des sinistres (art. 50, al. 3);
 
-k.26 sur la conclusion de contrats de leasing (art. 52, al. 2) et sur la collaboration
+k.27 sur la conclusion de contrats de leasing (art. 52, al. 2) et sur la collaboration
 avec des partenaires privés (art. 52a, al. 2);
 l.
 
@@ -1935,31 +1938,29 @@ o.
 sur la présentation des informations dans l’annexe des comptes annuels
 (art. 60);
 
-obis.27sur les rapports relatifs au compte consolidé (art. 64d);
+obis.28sur les rapports relatifs au compte consolidé (art. 64d);
 p.
 
 sur l’encaissement et l’exécution forcée (art. 67 à 69);
 
-q.28 sur l’assurance contre les risques de change (art. 70a).
+q.29 sur l’assurance contre les risques de change (art. 70a).
 Art. 76
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 11 juin 1990 sur les finances de la Confédération29 est abrogée.
+L’ordonnance du 11 juin 1990 sur les finances de la Confédération30 est abrogée.
 Art. 77
 
 Modification du droit en vigueur
 
-L’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
-l’administration30 est modifiée comme suit:
-Art. 7, al. 3
-Abrogé
-25
+...31
+
 26
 27
 28
 29
 30
+31
 
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
@@ -1971,22 +1972,18 @@ Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv.
 (RO 2008 6455).
 [RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
 annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15]
-RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite
-ordonnance.
+La modification peut être consultée au RO 2006 1295.
 
 27
 
 611.01
+Art. 78
 
 Gestion financière
 
-Art. 33
-…
-Art. 78
-
 Disposition transitoire
 
-L’ordonnance du 11 juin 1990 sur les finances de la Confédération31 reste applicable:
+L’ordonnance du 11 juin 1990 sur les finances de la Confédération32 reste applicable:
 a.
 
 à l’exécution du dernier budget et des ses suppléments adoptés avant l’entrée
@@ -2002,7 +1999,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2006.
 
-31
+32
 
 28
 
@@ -2013,7 +2010,7 @@ Actif
 
 29
 
-32
+33
 
 109
 
@@ -2157,7 +2154,7 @@ d’investissement
 
 Compte des investissements
 
-Annexe 132
+Annexe 133
 (art. 33)
 
 611.01
@@ -2286,7 +2283,7 @@ Compte des investissements
 
 Finances de la Confédération - O
 
-Annexe 233
+Annexe 234
 (art. 53, al. 2)
 
 Compte de la Confédération:
@@ -2369,7 +2366,7 @@ Le matériel d’armement et de
 protection civile n’est pas inscrit à
 l’actif.
 
-33
+34
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 5 déc. 2008 (RO 2008 6455). Mise à jour
 selon le ch. I de l'O du 20 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 445).
@@ -2448,13 +2445,13 @@ Evaluation des instruments
 financiers en général
 
 Directives de la Commission 25 mars 2004
-fédérale des banques34 sur les
+fédérale des banques35 sur les
 dispositions des art. 23 à 27
 de l’ordonnance sur les banques régissant l’établissement
 des comptes (DEC-CFB) du
 14 décembre 1994
 
-34
+35
 
 32
 
@@ -2492,7 +2489,7 @@ incorporelles
 
 Gestion financière
 
-Annexe 335
+Annexe 336
 (art. 64c, al. 2)
 
 Compte consolidé de la Confédération:
@@ -2525,7 +2522,7 @@ accounting).
 
 3
 
-35
+36
 
 34
 
@@ -2667,7 +2664,7 @@ Evaluation des instruments
 financiers en général
 
 Directives de la Commission 25 mars 2004
-fédérale des banques36 sur les
+fédérale des banques37 sur les
 dispositions des art. 23 à 27
 de l’ordonnance sur les banques régissant l’établissement
 des comptes (DEC-CFB) du
@@ -2692,7 +2689,7 @@ Norme comptable internatio- 31 mars 2004
 nale IAS 38, Immobilisations
 incorporelles
 
-36
+37
 
 36
 

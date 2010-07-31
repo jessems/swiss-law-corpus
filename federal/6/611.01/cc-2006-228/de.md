@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/228"
 title: "Finanzhaushaltverordnung vom 5. April 2006 (FHV)"
 short: "FHV"
 lang: "de"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20100201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20100201-de-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20100801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Finanzhaushaltverordnung
 611.01
 
 (FHV)
-vom 5. April 2006 (Stand am 1. Februar 2010)
+vom 5. April 2006 (Stand am 1. August 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 7. Oktober 20051 über den eidgenössischen
@@ -32,8 +32,8 @@ Geltungsbereich
 
 dieser Verordnung, welche die Verwaltungseinheiten betreffen,
 sind auf die Bundesversammlung, die eidgenössischen Gerichte, die Schieds- und
-Rekurskommissionen sowie auf den Bundesrat sinngemäss anwendbar, soweit
-Gesetz und Verordnung nichts anderes bestimmen.
+Rekurskommissionen sowie auf den Bundesrat sinngemäss anwendbar, soweit Gesetz
+und Verordnung nichts anderes bestimmen.
 
 2 Die Sonderstellung der Bundesversammlung, der eidgenössischen Gerichte und der
 
@@ -552,10 +552,9 @@ zur Erleichterung der Kreditbewirtschaftung.
 4 Mit der Kreditabtretung weist der Bundesrat oder eine von ihm bezeichnete Stelle
 
 Kreditbeträge aus einem Globalkredit einzelnen Verwaltungseinheiten zu.
-5 Die
+5 Die Kreditverschiebung ist die dem Bundesrat mit den Beschlüssen über den Vor-
 
-Kreditverschiebung ist die dem Bundesrat mit den Beschlüssen über den
-Voranschlag und seine Nachträge ausdrücklich erteilte Befugnis, einen Voranschlagskredit zulasten eines anderen zu erhöhen.
+anschlag und seine Nachträge ausdrücklich erteilte Befugnis, einen Voranschlagskredit zulasten eines anderen zu erhöhen.
 6 Die Kreditüberschreitung ist die Beanspruchung eines Voranschlags- oder Nach-
 
 tragskredites über den von der Bundesversammlung bewilligten Betrag hinaus.
@@ -632,8 +631,9 @@ Nachtragskredite
 in der Sommersession (Nachtrag I) oder in der Wintersession (Nachtrag II).
 2 Dringliche Aufwände und Investitionsausgaben werden vom Bundesrat mit Zu-
 
-stimmung der Finanzdelegation bewilligt (gewöhnlicher Vorschuss). Ausnahmsweise und bei besonderer Dringlichkeit kann der Bundesrat allein entscheiden
-(dringlicher Vorschuss).
+stimmung der Finanzdelegation bewilligt (gewöhnlicher Vorschuss). Ausnahmsweise
+und bei besonderer Dringlichkeit kann der Bundesrat allein entscheiden (dringlicher
+Vorschuss).
 Art. 25
 
 Dringlichkeit
@@ -951,10 +951,9 @@ Art. 38
 Zuständigkeiten bei Belegen und Zahlungsanweisungen
 (Art. 39 FHG)
 
-1 Die
+1 Die Direktoren und Direktorinnen der Verwaltungseinheiten bestimmen, wer zu-
 
-Direktoren und Direktorinnen der Verwaltungseinheiten bestimmen, wer
-zuständig ist:
+ständig ist:
 a.
 
 zur Erfassung und zur Unterzeichnung von Belegen;
@@ -1507,12 +1506,13 @@ entscheidet die zur Annahme zuständige Stelle über die Verwendung der Mittel.
 Finanzhaushalt
 
 4. Abschnitt:17 Konsolidierte Rechnung
-Art. 64a
+Art. 64a18
 
 Ausnahmen von der Konsolidierung
 (Art. 55 Abs. 2 Bst. a FHG)
 
-Die Pensionskasse des Bundes PUBLICA wird von der konsolidierten Rechnungsdarstellung ausgenommen.
+Die Pensionskasse des Bundes PUBLICA und die Gesellschaft Schweiz Tourismus
+werden von der konsolidierten Rechnungsdarstellung ausgenommen.
 Art. 64b
 
 Rechnungslegungsgrundsätze
@@ -1558,22 +1558,25 @@ Zahlungsverkehr
 1 Der gesamte Zahlungsverkehr des Bundes wird über die Finanzverwaltung abge-
 
 wickelt. Diese kann Ausnahmen bewilligen.
-2 Alle Zahlungsaufträge müssen von der Finanzverwaltung mit Doppelunterschrift
-
-unterzeichnet werden. Verwaltungseinheiten mit einer Ausnahmebewilligung der
-Finanzverwaltung unterzeichnen ihre Zahlungsaufträge mit Doppelunterschrift; bei
 
 17
+18
 
 22
 
 Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6455).
+Fassung gemäss Anhang 3 Ziff. 7 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
 
 611.01
 
 Verordnung
 
+2 Alle Zahlungsaufträge müssen von der Finanzverwaltung mit Doppelunterschrift
+
+unterzeichnet werden. Verwaltungseinheiten mit einer Ausnahmebewilligung der
+Finanzverwaltung unterzeichnen ihre Zahlungsaufträge mit Doppelunterschrift; bei
 den Auslandvertretungen kann die Finanzverwaltung ausnahmsweise die Bewilligung zur Einzelunterschrift erteilen.
 3 Die
 
@@ -1601,7 +1604,7 @@ Art. 67
 Zahlungsfristen und Mahnungen
 (Art. 57 FHG)
 
-Zahlungsfristen und Mahnungen richten sich nach Artikel 12 Absätze 2–4 der Allgemeinen Gebührenverordnung vom 8. September 200418.
+Zahlungsfristen und Mahnungen richten sich nach Artikel 12 Absätze 2–4 der Allgemeinen Gebührenverordnung vom 8. September 200419.
 Art. 68
 
 Zentrale Inkassostelle
@@ -1619,7 +1622,7 @@ aller Unterlagen die zentrale Inkassostelle mit dem Eintreiben der Forderung.
 
 derungen und von Verlustscheinen.
 
-18
+19
 
 SR 172.041.1
 
@@ -1655,7 +1658,7 @@ Geldbeschaffung und Verzinsung
 haben beim Bund, soweit sie nicht in Gesetzen, Verordnungen oder Verträgen
 festgelegt sind. Sie berücksichtigt dabei die Marktverhältnisse sowie die Art und die
 Dauer der Guthaben.
-Art. 70a19
+Art. 70a20
 
 Fremdwährungsrisiken
 (Art. 60 FHG)
@@ -1686,7 +1689,7 @@ entscheidet die zuständige Verwaltungseinheit nach Rücksprache mit der Finanzv
 tungskredites durch die Bundesversammlung vorzunehmen.
 4 Die Finanzverwaltung regelt die Einzelheiten in Weisungen.
 
-19
+20
 
 24
 
@@ -1784,7 +1787,7 @@ e.
 
 zum internen Kontrollsystem (Art. 36 Abs. 2);
 
-f.20
+f.21
 
 zu den Toleranzgrenzen und zu den technischen Anforderungen für die
 elektronische Genehmigung und Freigabe (Art. 37 Abs. 3 und 37b);
@@ -1805,7 +1808,7 @@ j.
 
 zur Risikotragung und Schadenerledigung (Art. 50 Abs. 3);
 
-k.21
+k.22
 
 zum Abschluss von Leasingverträgen (Art. 52 Abs. 2) und zur Zusammenarbeit mit Privaten (Art. 52a Abs. 2);
 
@@ -1823,17 +1826,17 @@ o.
 
 zur Offenlegung im Anhang der Jahresrechnung (Art. 60);
 
-obis.22 zur Berichterstattung über die konsolidierte Rechnung (Art. 64d);
+obis.23 zur Berichterstattung über die konsolidierte Rechnung (Art. 64d);
 p.
 
 zum Inkasso und zur Zwangsvollstreckung (Art. 67–69);
 
-q.23 zur Absicherung von Fremdwährungsrisiken (Art. 70a).
+q.24 zur Absicherung von Fremdwährungsrisiken (Art. 70a).
 
-20
 21
 22
 23
+24
 
 26
 
@@ -1854,22 +1857,17 @@ Art. 76
 
 Aufhebung bisherigen Rechts
 
-Die Finanzhaushaltverordnung vom 11. Juni 199024 wird aufgehoben.
+Die Finanzhaushaltverordnung vom 11. Juni 199025 wird aufgehoben.
 Art. 77
 
 Änderung bisherigen Rechts
 
-Die Regierungs- und Verwaltungsorganisationsverordnung vom 25. November
-199825 wird wie folgt geändert:
-Art. 7 Abs. 3
-Aufgehoben
-Art. 33
-…
+…26
 Art. 78
 
 Übergangsbestimmung
 
-Die Finanzhaushaltverordnung vom 11. Juni 199026 bleibt anwendbar auf:
+Die Finanzhaushaltverordnung vom 11. Juni 199027 bleibt anwendbar auf:
 a.
 
 den Vollzug des letzten vor Inkrafttreten des Finanzhaushaltgesetzes vom
@@ -1886,15 +1884,15 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2006 in Kraft.
 
-24
-
 25
+
 26
+27
 
 [AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
 1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
 2004 4471 Art. 15]
-SR 172.010.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderung kann unter AS 2006 1295 konsultiert werden.
 [AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
 1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
 2004 4471 Art. 15]
@@ -1905,7 +1903,7 @@ Aktiven
 
 28
 
-27
+28
 
 109
 
@@ -2040,7 +2038,7 @@ Investitionseinnahmen
 
 Investitionsrechnung
 
-Anhang 127
+Anhang 128
 (Art. 33)
 
 611.01
@@ -2157,7 +2155,7 @@ Investitionsrechnung
 
 Finanzhaushalt
 
-Anhang 228
+Anhang 229
 (Art. 53 Abs. 2)
 
 Abweichungen der Bundesrechnung von den IPSAS
@@ -2232,7 +2230,7 @@ nach dem Grundsatz der Periodengerechtigkeit (Accrual Accounting).
 
 18.1 Angaben zu den Aufgabengebieten basieren auf der Finanzierungssicht.
 
-28
+29
 
 30
 
@@ -2293,7 +2291,7 @@ Standard
 Bewertung der Finanzinstrumente im Allgemeinen
 
 25. März 2004
-Richtlinien der Eidgenössischen Bankenkommission29
+Richtlinien der Eidgenössischen Bankenkommission30
 zu den Rechnungslegungsvorschriften der Art. 23–27
 BankV vom 14. Dezember
 1994 (RRV-EBK)
@@ -2313,7 +2311,7 @@ Standards (IAS) 38, Immaterielle Vermögenswerte
 
 31. März 2004
 
-29
+30
 
 Stand
 
@@ -2325,7 +2323,7 @@ Heute: Eidgenössische Finanzmarktaufsicht.
 
 Finanzhaushalt
 
-Anhang 330
+Anhang 331
 (Art. 64c Abs. 2)
 
 Abweichungen der Konsolidierten Rechnung Bund
@@ -2388,7 +2386,7 @@ und Darstellung.
 Nettodarstellung: Agio und Disagio werden bei der Fremdfinanzierung miteinander verrechnet und
 als Aufwand oder Aufwandminderung verbucht.
 
-30
+31
 
 32
 
@@ -2470,7 +2468,7 @@ Standard
 Bewertung der Finanzinstrumente im Allgemeinen
 
 Richtlinien der Eidgenös25. März 2004
-sischen Bankenkommission31
+sischen Bankenkommission32
 zu den Rechnungslegungsvorschriften der Art. 23–27
 BankV vom 14. Dezember
 1994 (RRV-EBK)
@@ -2498,7 +2496,7 @@ Standards (IAS) 38, Immaterielle Vermögenswerte
 
 31. März 2004
 
-31
+32
 
 34
 
