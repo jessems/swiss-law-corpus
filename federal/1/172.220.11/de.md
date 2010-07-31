@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG)"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20100701-de-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20100801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ zum Bundespersonalgesetz
 172.220.11
 
 (Rahmenverordnung BPG)
-vom 20. Dezember 2000 (Stand am 1. Juli 2010)
+vom 20. Dezember 2000 (Stand am 1. August 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 32e Absatz 3 und 37 des Bundespersonalgesetzes vom
@@ -48,6 +48,10 @@ Regelung von Einzelheiten den Leitungen der ETH und der Forschungsanstalten
 3 Die Ausführungsbestimmungen des ETH-Rates nach Absatz 2 bedürfen zu ihrer
 
 Gültigkeit der Genehmigung des Bundesrates.
+4 Der
+
+ETH-Rat regelt die Zusammensetzung und das Wahlverfahren sowie die
+Organisation des paritätischen Organs für das Vorsorgewerk des ETH-Bereichs. Bei
 
 AS 2001 912
 1
@@ -57,10 +61,8 @@ Fassung gemäss Anhang Ziff. 3 der V vom 2. Mai 2007 über das paritätische Org
 Vorsorgewerks Bund (AS 2007 2235).
 3
 Datum des Inkrafttretens für die SBB: 1. Jan. 2001 (Art. 1 Abs. 1 der V vom
-20. Dez. 2000 – AS 2001 917), für die Bundesverwaltung, die dezentralisierten
-Verwaltungseinheiten, die eidgenössischen Rekurs- und Schiedskommissionen,
-das Bundesgericht und die Parlamentsdienste sowie die Post: 1. Jan. 2002 (Art. 1 Abs. 1
-der V vom 3. Juli 2001 – AS 2001 2197 – und vom 21. Nov. 2001 – AS 2001 3292).
+20. Dez. 2000 – AS 2001 917), für die Bundesverwaltung, die dezentralisierten Verwaltungseinheiten, die eidgenössischen Rekurs- und Schiedskommissionen, das Bundesgericht und die Parlamentsdienste sowie die Post: 1. Jan. 2002 (Art. 1 Abs. 1 der V vom 3.
+Juli 2001 – AS 2001 2197 – und vom 21. Nov. 2001 – AS 2001 3292).
 4
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft sei 1. Jan. 2010
 (AS 2009 4289).
@@ -71,12 +73,7 @@ Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft sei 1. Jan. 2010
 
 Bundespersonal
 
-4 Der
-
-ETH-Rat regelt die Zusammensetzung und das Wahlverfahren sowie die
-Organisation des paritätischen Organs für das Vorsorgewerk des ETH-Bereichs. Bei
 gemeinschaftlichen Vorsorgewerken legen die Arbeitgeber ihre Regelungen gemeinsam fest.5
-
 5 Zu Mitgliedern des paritätischen Organs dürfen nur fachkundige und zur Wahr-
 
 nehmung ihrer Führungsaufgabe geeignete Personen gewählt werden. Soweit möglich sollen die Geschlechter und Amtssprachen angemessen vertreten sein.6
@@ -231,8 +228,7 @@ die Einheiten der zentralen und der dezentralen Bundesverwaltung dem Departement
 
 d.
 
-die mit Verwaltungsaufgaben betrauten Organisationen und Dritten dem
-Departement, dem sie fachlich zugeordnet sind, beziehungsweise der Bundeskanzlei.
+die mit Verwaltungsaufgaben betrauten Organisationen und Dritten dem Departement, dem sie fachlich zugeordnet sind, beziehungsweise der Bundeskanzlei.
 
 5 Die Departemente und die Bundeskanzlei liefern dem Eidgenössischen Personal-
 
@@ -263,22 +259,14 @@ seinen Ausführungsbestimmungen nach Artikel 2 Absätze 2 und 3. Das Reporting
 richtet sich nach Artikel 4.
 3bis Post und SBB können insbesondere das folgende Personal dem Obligationenrecht unterstellen:
 
-a.
-
 11
 12
 
 4
 
+a.
+
 oberstes Kader;
-
-Fassung gemäss Anhang Ziff. 2 der V vom 26. Sept. 2003 über die Arbeitsverhältnisse
-des Personals, in Kraft seit 1. Nov. 2003 (AS 2003 3669).
-SR 220
-
-Rahmenverordnung
-
-172.220.11
 
 b.
 
@@ -288,8 +276,15 @@ c.
 
 mittleres Kader, soweit dies vom Einfluss auf den finanziellen Erfolg sowie
 von der Führungs- und Fachverantwortung her gerechtfertigt ist;
+Fassung gemäss Anhang Ziff. 2 der V vom 26. Sept. 2003 über die Arbeitsverhältnisse
+des Personals, in Kraft seit 1. Nov. 2003 (AS 2003 3669).
+SR 220
+
+Rahmenverordnung
 
 d.
+
+172.220.11
 
 Personen, an die spezielle Anforderungen gestellt werden, namentlich in der
 Informatik und in Schlüsselbereichen.13
@@ -315,8 +310,9 @@ Funktion;
 b.
 
 die Angestellten in Lehr- und Forschungsprojekten sowie für Personen in
-Projekten, die mit Drittmitteln finanziert werden.
+Projekten, die mit Drittmitteln finanziert werden;
 
+c.15 die Angehörigen des Armee-Aufklärungsdetachements; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden.
 2 Die Arbeitgeber führen über die Arbeitsverhältnisse nach Absatz 1 eine Liste. Sie
 
 erstatten über die Arbeitsverhältnisse nach Absatz 1 Bericht nach Artikel 4.
@@ -334,6 +330,7 @@ Berufslehre beträgt mindestens 38 000 Franken brutto im Jahr.
 
 13
 14
+15
 
 a.
 
@@ -347,6 +344,8 @@ Eingefügt durch Ziff. I der V vom 18. Dez. 2002 (AS 2003 240). Fassung gemäss 
 der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2209).
 Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2209).
+Eingefügt durch Ziff. I der V vom 18. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 2819).
 
 5
 
@@ -361,13 +360,13 @@ Arbeitszeit und Ferien
 1 Die
 
 Höchstarbeitszeit richtet sich nach dem Arbeitszeitgesetz vom 8. Oktober
-197115 beziehungsweise nach den Artikeln 9 ff. des Arbeitsgesetzes vom 13. März
-196416 und den Artikeln 22 ff. der Verordnung 1 vom 10. Mai 200017 zum Arbeitsgesetz.
+197116 beziehungsweise nach den Artikeln 9 ff. des Arbeitsgesetzes vom 13. März
+196417 und den Artikeln 22 ff. der Verordnung 1 vom 10. Mai 200018 zum Arbeitsgesetz.
 
 2 Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obliga-
 
-tionenrechts18.
-Art. 919
+tionenrechts19.
+Art. 920
 
 Mutterschaftsurlaub
 (Art. 17 Abs. 2 BPG)
@@ -386,15 +385,15 @@ mindestens 4 Monaten bei mehr als einem Dienstjahr.
 
 2 Vorbehalten bleiben die Bestimmungen des Erwerbsersatzgesetzes vom 25. Sep-
 
-tember 195220 oder kantonaler Gesetze.
-Art. 1021
+tember 195221 oder kantonaler Gesetze.
+Art. 1022
 
 Familienzulagen und ergänzende Leistungen
 
 1 Der
 
 Arbeitgeber richtet der angestellten Person die Familienzulage nach dem
-Familienzulagengesetz vom 24. März 200622 (FamZG) aus.
+Familienzulagengesetz vom 24. März 200623 (FamZG) aus.
 
 2 Ist die Familienzulage tiefer als der massgebende Betrag nach Absatz 3, so richtet
 
@@ -403,9 +402,7 @@ sinngemäss anwendbar.
 3 Die Familienzulage und die ergänzenden Leistungen betragen zusammen pro Jahr
 
 mindestens:
-a.
 
-15
 16
 17
 18
@@ -413,10 +410,22 @@ a.
 20
 21
 22
+23
 
 6
 
+a.
+
 3800 Franken für das erste zulagenberechtigte Kind;
+
+b.
+
+2400 Franken für jedes weitere zulagenberechtigte Kind;
+
+c.
+
+3000 Franken für jedes weitere zulagenberechtigte Kind, welches das
+16. Altersjahr vollendet hat und in Ausbildung steht.
 
 SR 822.21
 SR 822.11
@@ -432,15 +441,6 @@ SR 836.2
 Rahmenverordnung
 
 172.220.11
-
-b.
-
-2400 Franken für jedes weitere zulagenberechtigte Kind;
-
-c.
-
-3000 Franken für jedes weitere zulagenberechtigte Kind, welches das
-16. Altersjahr vollendet hat und in Ausbildung steht.
 
 4 Der Anspruch auf ergänzende Leistungen erlischt mit dem Anspruch auf die Fami-
 

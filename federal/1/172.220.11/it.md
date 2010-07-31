@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordinanza quadro del 20 dicembre 2000 relativa alla legge sul personale federale (Ordinanza quadro LPers)"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20100701-it-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20100801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ relativa alla legge sul personale federale
 172.220.11
 
 (Ordinanza quadro LPers)
-del 20 dicembre 2000 (Stato 1° luglio 2010)
+del 20 dicembre 2000 (Stato 1° agosto 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 32e capoverso 3 e 37 della legge del 24 marzo 20001 sul personale
@@ -60,7 +60,7 @@ le commissioni federali di ricorso e d’arbitraggio, il Tribunale federale, i S
 Parlamento e la Posta: 1° gen. 2002 (art. 1 cpv. 1 dell’O del 3 lug. 2001 – RU 2001 2197
 e del 21 nov. 2001 – RU 2001 3292).
 4
-Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4289).
 
 1
@@ -328,8 +328,10 @@ esercitano una funzione simile;
 b.
 
 agli impiegati che lavorano in progetti d’insegnamento e di ricerca né a
-persone che collaborano a progetti finanziati da terzi.
+persone che collaborano a progetti finanziati da terzi;
 
+c.15 ai militari del distaccamento d’esplorazione dell’esercito; il rapporto di lavoro
+di durata determinata può essere prorogato fino ad un massimo di dieci anni.
 2 I datori di lavoro tengono un elenco dei rapporti di lavoro secondo il capoverso 1.
 
 Essi rendono conto di detti rapporti di lavoro secondo l’articolo 4.
@@ -342,6 +344,10 @@ Stipendio
 terminato la formazione professionale ammonta almeno a 38 000 franchi all’anno.
 2 I datori di lavoro possono ridurre questo ammontare come segue:
 
+13
+14
+15
+
 a.
 
 del 20 per cento al massimo per gli impiegati di meno di 18 anni;
@@ -351,38 +357,28 @@ b.
 del 50 per cento al massimo per gli impiegati che seguono la loro formazione
 presso la Confederazione.
 
-Art. 8
-
-Tempo di lavoro e vacanze
-(art. 17 LPers)
-
-1 Il tempo di lavoro massimo è retto dalla legge dell’8 ottobre 197115 sulla durata del
-
-lavoro e dagli articoli 9 e seguenti della legge del 13 marzo 196416 sul lavoro nonché
-dagli articoli 22 e seguenti della relativa ordinanza 1 del 10 maggio 200017.
-
-13
-14
-15
-16
-17
-
-Introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 240). Nuovo testo giusta il n. I dell’O
+Introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 240). Nuovo testo giusta il n. I dell'O
 del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2209).
-Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2209).
-RS 822.21
-RS 822.11
-RS 822.111
+Introdotto dal n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2209).
+Introdotta dal n. I dell'O del 18 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 2819).
 
 5
 
 172.220.11
+Art. 8
 
 Personale federale
 
-2 La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del CO18.
+Tempo di lavoro e vacanze
+(art. 17 LPers)
 
-Art. 919
+1 Il tempo di lavoro massimo è retto dalla legge dell’8 ottobre 197116 sulla durata del
+
+lavoro e dagli articoli 9 e seguenti della legge del 13 marzo 196417 sul lavoro nonché
+dagli articoli 22 e seguenti della relativa ordinanza 1 del 10 maggio 200018.
+2 La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del CO19.
+
+Art. 920
 
 Congedo di maternità
 (art. 17 cpv. 2 LPers)
@@ -399,16 +395,16 @@ b.
 
 almeno quattro mesi se ha al suo attivo più di un anno di servizio.
 
-2 Sono fatte salve le disposizioni della legge federale del 25 settembre 195220 sulle
+2 Sono fatte salve le disposizioni della legge federale del 25 settembre 195221 sulle
 
 indennità di perdita di guadagno o delle leggi cantonali.
-Art. 1021
+Art. 1022
 
 Assegni familiari e prestazioni integrative
 
 1 Il datore di lavoro versa all’impiegato l’assegno familiare previsto dalla legge del
 
-24 marzo 200622 sugli assegni familiari (LAFam).
+24 marzo 200623 sugli assegni familiari (LAFam).
 2 Se l’assegno familiare è inferiore agli importi di cui al capoverso 3, il datore di
 
 lavoro versa all’impiegato prestazioni integrative conformemente alle disposizioni
@@ -433,21 +429,20 @@ sedicesimo anno d’età e segue una formazione.
 4 Il diritto alle prestazioni integrative cessa con l’estinzione del diritto all’assegno
 
 familiare.
-Art. 11
-
-Entrata in vigore
-(art. 42 LPers)
-
-La presente ordinanza entra in vigore il 1° gennaio 2001.
-
+16
+17
 18
 19
 20
 21
 22
+23
 
 6
 
+RS 822.21
+RS 822.11
+RS 822.111
 RS 220
 Nuovo testo giusta il n. I 1 dell’O del 10 giu. 2005 concernente l’introduzione
 dell’indennità di maternità nella legislazione sul personale federale (RU 2005 2479).
@@ -455,3 +450,22 @@ RS 834.1
 Nuovo testo giusta il n. 1 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore
 dal 1° gen. 2009 (RU 2008 145).
 RS 836.2
+
+Ordinanza quadro
+
+Art. 11
+
+172.220.11
+
+Entrata in vigore
+(art. 42 LPers)
+
+La presente ordinanza entra in vigore il 1° gennaio 2001.
+
+7
+
+172.220.11
+
+8
+
+Personale federale
