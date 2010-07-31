@@ -3,23 +3,23 @@ jurisdiction: "ZG"
 number: "414.367"
 title: "Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/106389/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/106393/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20238"
 format: "pdf"
 ---
 
 414.367
 
-Studien- und Prüfungsreglement
+Prüfungsreglement
 der Pädagogischen Hochschule Zentralschweiz
-(PHZ-Prüfungsreglement) 1)
-vom 3. Juli 20062)
+(PHZ-Prüfungsreglement)
+vom 3. Juli 20061)
 Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
 gestützt auf Art. 11 des Konkordats über die Pädagogische Hochschule
-Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 20003) sowie auf das
+Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 20002) sowie auf das
 Statut der Pädagogischen Hochschule Zentralschweiz (PHZ-Statut) vom
-13. September 20024),
+13. September 20023),
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -34,21 +34,21 @@ Das Reglement gilt für folgende Ausbildungsgänge:
 a) Ausbildung zur Lehrperson für den Kindergarten und die Unterstufe der
 Primarschule,
 b) Ausbildung zur Lehrperson der Primarschule,
-c) Ausbildung zur Lehrperson der Sekundarstufe I;
-d) Ausbildung zum Lehrdiplom in Schulischer Heilpädagogik.1)
-Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 295); in Kraft am 1. Aug. 2007.
+c) Ausbildung zur Lehrperson der Sekundarstufe I,
+
 GS 28, 757
-3)
 BGS 414.361
-4)
+3)
 BGS 414.365
 1)
 2)
 
 1
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 1. 2011 – 12
 
 414.367
+d) Ausbildung zum Lehrdiplom in Schulischer Heilpädagogik1),
+e) Studienprogramm Sekundarstufe II2).
 Art. 21)
 Anerkennung von Studienleistungen
 1
@@ -84,18 +84,22 @@ die gezeigten Leistungen entsprechen den Mindestanforderungen
 FX Nicht bestanden: das heisst es sind Verbesserungen erforderlich, bevor
 die Leistungen anerkannt werden
 F Nicht bestanden: es sind erhebliche Verbesserungen erforderlich
+
+1)
+2)
+
+2
+
+Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 295); in Kraft am 1. Aug. 2007.
+Fassung gemäss Änderung vom 2. Juli 2010 (GS 30, 577); in Kraft am 1. Aug. 2010.
+
+414.367
 Art. 4
 ECTS-Punkte
 Die Anzahl ECTS-Punkte für jedes Qualifikationselement, für jedes
 Bachelor- und Masterprüfungselement sowie für die Bachelor- und die
 Masterarbeit ist im jeweiligen Studienplan festgelegt.
-1)
 
-2
-
-Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 295); in Kraft am 1. Aug. 2007.
-
-414.367
 II. Organe
 Art. 5
 Direktionskonferenz
@@ -116,6 +120,14 @@ Leiterinnen und Leiter eines Studiengangs
 Die Leiterin oder der Leiter eines Studiengangs ist für sämtliche Belange
 des Studiengangs zuständig, soweit das übergeordnete Recht keine anderen
 Zuständigkeiten vorsieht. Insbesondere
+1)
+
+Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 295); in Kraft am 1. Aug. 2007.
+
+3
+2. A. – 1. 1. 2011 – 12
+
+414.367
 a) legt sie oder er im Rahmen der Anforderungen des Studienplans das
 Anspruchsniveau der Ausbildung fest und
 b) sorgt sie oder er für die Koordination der Module innerhalb der Ausbildung.
@@ -125,14 +137,6 @@ Die verantwortliche Dozentin oder der verantwortliche Dozent eines
 Moduls ist für sämtliche Belange der Ausbildung im Rahmen des Moduls
 zuständig, soweit das übergeordnete Recht keine anderen Zuständigkeiten
 vorsieht. Insbesondere
-1)
-
-Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 295); in Kraft am 1. Aug. 2007.
-
-3
-2. A. – 1. 4. 2009 – 7
-
-414.367
 a) legt sie oder er das Anspruchsniveau der Prüfungen, der Qualifikationsschritte oder anderer im Rahmen des Moduls zu erbringenden Leistungsnachweise fest,
 b) legt sie oder er die Voraussetzungen für das Bestehen des Moduls fest,
 c) entscheidet sie oder er über das Bestehen des Moduls und
@@ -142,8 +146,7 @@ Art. 9
 Prüfungskommission
 1
 Das Rektorat jeder Teilschule setzt eine Prüfungskommission ein, die
-aus vier bis sechs Mitgliedern besteht und sich aus der Rektorin oder dem
-Rektor der Teilschule, Vertreterinnen und Vertretern der verschiedenen
+aus vier bis acht Mitgliedern besteht und sich aus der Rektorin oder dem Rektor der Teilschule, Vertreterinnen und Vertretern der verschiedenen
 Ausbildungsbereiche sowie mindestens einer Vertreterin oder einem Vertreter
 einer anderen Teilschule zusammensetzt.1)
 2
@@ -156,9 +159,17 @@ Art. 10
 Examinierende
 1
 Die Dozentinnen und Dozenten nehmen als Examinierende die Bachelor- und die Masterprüfung ab.
+1)
+
+4
+
+Fassung gemäss Änderung vom 2. Juli 2010 (GS 30, 577); in Kraft am 1. Aug. 2010.
+
+414.367
 2
 Sie beurteilen oder bewerten im Einvernehmen mit den Fachexpertinnen
 und -experten die von den Studierenden erbrachten Leistungen. Bei Uneinigkeit entscheiden die Fachexpertinnen und -experten.1)
+
 Art. 11
 Fachexpertinnen und -experten
 1
@@ -166,13 +177,7 @@ Die jeweilige Prüfungskommission setzt Fachexpertinnen und -experten
 ein, die bei der Bachelor- und der Masterprüfung mitwirken und den ordnungsgemässen Verlauf der Prüfungen überwachen.1)
 2
 Die Überwachung der verschiedenen Prüfungsteile kann stichprobenartig erfolgen.
-1)
 
-4
-
-Fassung gemäss Änderung vom 18. Dezember 2008 (GS 30, 71); in Kraft am 1. Jan. 2009.
-
-414.367
 III. Ausbildungen
 1. Allgemeine Bestimmungen
 Art. 12
@@ -187,34 +192,33 @@ Abschluss fest und gibt sie den Studierenden im Voraus bekannt.
 3
 Die Studierenden führen eine Lern- und Leistungsdokumentation.
 Art. 131)
-Schlussprüfungen
-Die Ausbildungen zur Lehrperson für Kindergarten/Unterstufe und für die
-Primarstufe werden mit der Bachelorprüfung, die Ausbildungen zur Lehrperson für die Sekundarstufe I und zur Lehrperson in Schulischer Heilpädagogik
-mit der Masterprüfung abgeschlossen.
-Art. 14
-Grundsatz
+Grundstudium
 Im Rahmen des stufenübergreifenden Grundstudiums wird
 a) die berufsspezifische Eignung für das Studium und für den Beruf abgeklärt (Eignungsabklärung) und
 b) im Rahmen der Akzessmodule die richtige Stufen- und Fachwahl bezüglich des Hauptstudiums sichergestellt.
-Art. 15
-Bestehen von Modulen und Eignungsabklärung
-1
-Module und Eignungsabklärung sind bestanden, wenn die für die einzelnen Module und die Eignungsabklärung festgelegten Anforderungen
-erfüllt sind.
-2
-Die Direktionskonferenz erlässt Richtlinien betreffend die Wiederholung nicht bestandener Module, die vom Konkordatsrat zu genehmigen sind.
 1)
 
-Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 295); in Kraft am 1. Aug. 2007.
+Fassung gemäss Änderung vom 2. Juli 2010 (GS 30, 577); in Kraft am 1. Aug. 2010.
 
 5
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 1. 2011 – 12
 
 414.367
+Art. 141)
+Bestehen von Modulen und Eignungsabklärung
+1
+Module und Eignungsabklärung sind bestanden, wenn die für die einzelnen Module und die Eignungsabklärung festgelegten Anforderungen erfüllt sind.
+2
+Die Direktionskonferenz erlässt Richtlinien betreffend die Wiederholung nicht bestandener Module, die vom Konkordatsrat zu genehmigen sind.
 Die Prüfungskommission legt auf der Grundlage der Richtlinien die Wiederholungsauflagen für jede Studierende und jeden Studierenden fest.
 3
 Wird die Eignungsabklärung nicht bestanden, muss das Mentorat des
 Grundjahrs wiederholt werden.
+Art. 151)
+Schlussprüfungen der Studiengänge
+Die Ausbildungen zur Lehrperson für Kindergarten/Unterstufe und für die
+Primarstufe werden mit der Bachelorprüfung, die Ausbildungen zur Lehrperson für die Sekundarstufe I und zur Lehrperson in Schulischer Heilpädagogik
+mit der Masterprüfung abgeschlossen.
 
 2. Bachelorprüfung bei der Ausbildung
 zur Lehrperson der Sekundarstufe I
@@ -228,9 +232,17 @@ Das Bestehen der Bachelorprüfung ist Voraussetzung für den Übertritt
 ins Masterstudium.
 Art. 17
 Bestehen der Bachelorprüfung
-Die Bachelorprüfung in der Ausbildung zum Lehrdiplom für die Sekundarstufe I ist bestanden, wenn sämtliche Prüfungen mindestens mit dem Leistungswert E gemäss der ECTS-Skala bewertet werden. In Zweifelsfällen können bei der Bewertung die Leistungen in den einzelnen Modulen während der
-Ausbildung berücksichtigt werden.
+Die Bachelorprüfung in der Ausbildung zum Lehrdiplom für die Sekundarstufe I ist bestanden, wenn sämtliche Prüfungen mindestens mit dem
+Leistungswert E gemäss der ECTS-Skala bewertet werden. In Zweifelsfällen
+können bei der Bewertung die Leistungen in den einzelnen Modulen während
+der Ausbildung berücksichtigt werden.
+1)
 
+6
+
+Fassung gemäss Änderung vom 2. Juli 2010 (GS 30, 577); in Kraft am 1. Aug. 2010.
+
+414.367
 3. Bachelor- und Masterprüfung bei Studienabschluss
 Art. 18
 Zulassung zur Bachelor- oder Masterprüfung
@@ -239,9 +251,6 @@ a) wer die bis zum Zeitpunkt der Anmeldung vorgeschriebenen Module im
 Rahmen der Ausbildung erfolgreich absolviert,
 b) sich fristgerecht angemeldet und
 c) die festgelegte Prüfungsgebühr bezahlt hat.
-6
-
-414.367
 Art. 19
 Bachelor- oder Masterarbeit
 1
@@ -268,6 +277,14 @@ b) im Fach Deutsch sowie in den drei Fächern des Studienbereichs «Fach
 und Unterricht» mit Vertiefung für die Primarstufe;
 c) im Fach Deutsch sowie in drei weiteren Fächern des Studienbereichs
 «Fach und Unterricht» gemäss Vorgaben der Schulleitung für die Kindergarten/Unterstufe;
+1)
+
+Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 295); in Kraft am 1. Aug. 2007.
+
+7
+2. A. – 1. 1. 2011 – 12
+
+414.367
 d) in zwei frei wählbaren Studienbereichen gemäss Studienplan des Masterstudiengangs Schulische Heilpädagogik;
 e) in Berufspraxis und
 f) in einem Bereich der Bildungs- und Sozialwissenschaften.
@@ -277,15 +294,6 @@ Die Direktionskonferenz kann beschliessen, die Prüfungen auf verschiedene Zeitp
 Die weiteren Fächer des Studienbereichs «Fach und Unterricht» werden
 mit einem qualifizierten und gemäss ECTS differenzierten Leistungsausweis
 abgeschlossen.
-
-1)
-
-Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 295); in Kraft am 1. Aug. 2007.
-
-7
-2. A. – 1. 4. 2009 – 7
-
-414.367
 Art. 21
 Bestehen der Bachelor- oder Masterprüfung
 Die Bachelor- oder Masterprüfung ist bestanden, wenn sämtliche Prüfungen und die Bachelor- oder Masterarbeit mindestens mit dem Leistungswert
@@ -308,16 +316,6 @@ Masterprüfung, das Thema und die Bewertung der Bachelor- oder Masterarbeit enth
 b) ein Diplomzusatz, welcher den absolvierten Studiengang näher beschreibt
 und mit Bezug auf die Lern- und Leistungsdokumentation eine Fremdund Selbstevaluation im Hinblick auf die Ausbildungsziele enthält und
 c) eine Bescheinigung über das absolvierte Spezialisierungsstudium.
-
-IV. Schlussbestimmungen
-Art. 23
-Wiederholung
-1
-Jedes Modul sowie jede Bachelor- und Masterprüfung können in der
-Regel innerhalb eines Jahres an einem nächsten ordentlichen Prüfungstermin
-einmal wiederholt werden.
-2
-Die Prüfungskommission kann die Wiederholung auf einzelne Elemente beschränken.
 Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 295); in Kraft am 1. Aug. 2007.
 vgl. Ziff. 4.3.2.3. und 4.3.2.4 Erlasssammlung der EDK
 3)
@@ -328,6 +326,27 @@ vgl. Ziff. 4.3.2.6 Erlasssammlung der EDK
 8
 
 414.367
+4. Studienprogramm Sekundarstufe II 4)
+Art. 22bis 4)
+Im Rahmen des Studienprogramms Sekundarstufe II führt die PHZ auf
+der Basis einer Vereinbarung für Hochschulen, welche Ausbildungen von
+Lehrpersonen für die Sekundarstufe II anbieten, bestimmte pädagogischdidaktische Teilmodule zu Handen der Gesamtausbildung durch.
+2
+Die übertragenen Module werden von der PHZ in eigener Verantwortung und gestützt auf das für die PHZ geltende Ausbildungsrecht durchgeführt und bewertet.
+3
+Das Studienprogramm Sekundarstufe II ist organisatorisch der Leitung
+des Studiengangs Sekundarstufe I zugeordnet.
+1
+
+IV. Schlussbestimmungen
+Art. 23
+Wiederholung
+1
+Jedes Modul sowie jede Bachelor- und Masterprüfung können in der
+Regel innerhalb eines Jahres an einem nächsten ordentlichen Prüfungstermin
+einmal wiederholt werden.
+2
+Die Prüfungskommission kann die Wiederholung auf einzelne Elemente beschränken.
 Art. 24
 Ausschluss
 1
@@ -341,6 +360,14 @@ Art. 25
 Unredlichkeiten
 Bei Unredlichkeiten, insbesondere bei Gebrauch unerlaubter Hilfsmittel
 bei Qualifikationsschritten, Bachelor- oder Masterarbeiten sowie Bacheloroder Masterprüfungen können Qualifikationsschritte, Prüfungen und Arbeiten ganz oder teilweise für «nicht bestanden» erklärt werden.
+1)
+
+Fassung gemäss Änderung vom 2. Juli 2010 (GS 30, 577); in Kraft am 1. Aug. 2010.
+
+9
+2. A. – 1. 1. 2011 – 12
+
+414.367
 Art. 26
 Verhinderung
 1
@@ -359,22 +386,17 @@ den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli
 1972 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich
 und begründet Verwaltungsbeschwerde geführt werden.
 2
+Die Rechtsmittelbefugnis gegen Entscheide in Modulen, die gestützt auf
+Artikel 22bis für die Universität Luzern durchgeführt werden, richtet sich nach
+§ 24 der Studien- und Prüfungsordnung (SPO) der Universität Luzern für den
+Studiengang Master of Arts in Religionslehre mit Lehrdiplom für Maturitätsschulen im Schulfach Religionslehre (MA Religionslehre).1)
+3
 Die Beschwerdefrist beträgt 30 Tage.1)
 Art. 27bis 2)
 Übergangsregelung
 Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen
 gilt bis und mit denjenigen Ausbildungen, die im Studienjahr 2007/2008
 beginnen, kantonal luzernisches Recht.
-1)
-2)
-
-Fassung gemäss Änderung vom 18. Dezember 2008 (GS 30, 71); in Kraft am 1. Jan. 2009.
-Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 295); in Kraft am 1. Aug. 2007.
-
-9
-2. A. – 1. 4. 2009 – 7
-
-414.367
 Art. 28
 Inkrafttreten
 1
@@ -382,9 +404,11 @@ Dieses Reglement tritt am 1. August 2006 in Kraft. Es ist zu veröffentlichen.
 2
 Mit dem Inkrafttreten dieses Reglement wird das Prüfungsreglement der
 Pädagogischen Hochschule Zentralschweiz vom 6. Februar 20041) aufgehoben.
-
-1)
-
+Fassung gemäss Änderung vom 2. Juli 2010 (GS 30, 577); in Kraft am 1. Aug. 2010.
+Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 295); in Kraft am 1. Aug. 2007.
+3)
 GS 28, 27
+1)
+2)
 
 10
