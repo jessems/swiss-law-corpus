@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "418.110.1"
 title: "Arrêté concernant l'adoption des barèmes A, B, C et D, destinés au calcul des bourses d'études, d'apprentissage, de perfectionnement et de reconversion professionnels"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/58165/fr"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/58166/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11003"
 format: "pdf"
 ---
@@ -19,13 +19,12 @@ concernant l'adoption des barèmes A, B, C et D,
 destinés au calcul des bourses d'études, d'apprentissage,
 de perfectionnement et de reconversion professionnels
 
-Etat au
-er
-1 août 2006
+Etat en
+août 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur les bourses d'études et de formation, du 1er février 19941), modifiée
-les 20 juin 2000 et 19 juin 2001;
+vu la loi sur les bourses d'études et de formation, du 1er février 19941),
+modifiée les 20 juin 2000 et 19 juin 2001;
 vu le règlement d'exécution de ladite loi, du 22 août 20012);
 sur la proposition du conseiller d'Etat, chef du Département de l'instruction
 publique et des affaires culturelles,
@@ -37,12 +36,15 @@ reconversion professionnels. Ces barèmes font partie intégrante du présent
 arrêté.
 Art. 23) Le Département de l'éducation, de la culture et des sports est chargé
 de l'exécution du présent arrêté qui entre en vigueur au début de l'année
-scolaire 2002–2003 et qui abroge l'arrêté du Conseil d'Etat du 22 août 20014).
+4)
+scolaire 2002–2003 et qui abroge l'arrêté du Conseil d'Etat, du 22 août 2001 .
 Art. 3 Le présent arrêté, ainsi que les barèmes précités, seront insérés au
 Recueil de la législation neuchâteloise et feront l'objet d'un avis dans la Feuille
 officielle.
 
-FO 2002 No 45
+o
+
+FO 2002 N 45
 1)
 RSN 418.10
 2)
@@ -77,7 +79,6 @@ Principes de calcul Art. 2
 Le montant d'une bourse, à l'exception des bourses relatives à des
 études ou à une formation effectuée en emploi, est calculé en vertu du présent
 barème, selon un système de points.
-
 2
 
 Les éléments pris en considération sont:
@@ -98,9 +99,6 @@ taxes, livres et matériel
 
 E. Circonstances spéciales
 Valeur des pointsbourse
-
-Choix du lieu des
-études
 
 2
 
@@ -124,10 +122,14 @@ polytechniques fédérales ou similaires) ainsi que pour les élèves
 d'autres écoles qui font suite à des études secondaires du degré
 supérieur ou à un apprentissage.
 
-Art. 4 1Le requérant a le libre choix du lieu des études. Toutefois, les frais
-pris en considération dans le calcul d'une bourse sont ceux occasionnés par
-
 418.110.1
+Choix du lieu des
+études
+
+1
+
+Art. 4 Le requérant a le libre choix du lieu des études. Toutefois, les frais
+pris en considération dans le calcul d'une bourse sont ceux occasionnés par
 une formation accomplie dans une école située dans le canton de Neuchâtel,
 pour autant qu'un tel établissement existe dans le canton.
 2
@@ -162,9 +164,9 @@ n'est fixée pour son entretien, la situation financière des deux parents est p
 en considération.
 3
 
-La prise en compte de la situation financière des deux parents intervient par le
-cumul des éléments déterminants mentionnés à l'article 9 du présent barème,
-dont on déduit:
+La prise en compte de la situation financière des deux parents intervient par
+le cumul des éléments déterminants mentionnés à l'article 9 du présent
+barème, dont on déduit:
 – la somme des frais annuels de loyer et de chauffage des deux parents,
 divisée par deux et
 – la différence entre le double de la norme de minimum vital pour une
@@ -177,7 +179,6 @@ la bourse
 
 Le montant annuel d'une bourse peut varier entre un minimum de 500
 francs et un maximum de 13.000 francs.
-
 2
 
 Lorsque le requérant effectue dans le canton une formation post-obligatoire,
@@ -193,13 +194,13 @@ Art. 9 1A partir du revenu des parents du requérant (chiffre 6.13 "revenus
 nets" de la déclaration d'impôts) on ajoute:
 a) les revenus du requérant;
 b) le 8% de l'excédent de fortune calculé de la façon suivante:
-chiffre 6.13 de la déclaration d'impôts (fortune nette) ./. franchise de 50.000
-francs = excédent (pour les personnes seules, la franchise est de 25.000
-francs);
 
 3
 
 418.110.1
+chiffre 6.13 de la déclaration d'impôts (fortune nette) ./. franchise de 50.000
+francs = excédent (pour les personnes seules, la franchise est de 25.000
+francs);
 c) les déductions relatives aux primes d'assurances-vie, maladie, accident et
 intérêts des capitaux d'épargne figurant sous chiffre 6.8 de la déclaration
 d'impôts;
@@ -249,21 +250,15 @@ loyer seront équivalents au revenu locatif mentionné sous chiffre 4 de la
 déclaration d'impôts.
 Unité économique
 
-Art. 115) 1Si le détenteur de l'autorité parentale est célibataire, séparé, divorcé
-ou veuf et qu'il vit maritalement sans être lié par un contrat de mariage, l'office
-applique la notion d'unité économique. L'aide de "l'ami(e)" prise en
-considération est basée sur les normes du minimum vital définies par l'office
-des poursuites ainsi que sur les frais de loyer et de chauffage. Ces deux
-éléments pris chacun pour moitié constituent la participation de "l'ami(e)". Si le
-représentant légal ou son ami(e) est propriétaire de son habitation, les frais de
-loyer seront équivalents au revenu locatif mentionné sous chiffre 4 de la
-déclaration d'impôts. (Décision du Tribunal administratif, du 2 février 1989).
-2
-
-Cette participation s'ajoute aux revenus du représentant légal. De même, si le
-détenteur de l'autorité parentale bénéficie d'une aide extérieure, non prévue
-dans le présent barème et qui ne figure pas dans la déclaration fiscale, l'office
-en tient compte dans l'appréciation du dossier.
+Art. 115) 1Si le détenteur de l'autorité parentale est célibataire, séparé,
+divorcé ou veuf et qu'il vit maritalement sans être lié par un contrat de
+mariage, l'office applique la notion d'unité économique. L'aide de "l'ami(e)"
+prise en considération est basée sur les normes du minimum vital définies par
+l'office des poursuites ainsi que sur les frais de loyer et de chauffage. Ces
+deux éléments pris chacun pour moitié constituent la participation de "l'ami(e)".
+Si le représentant légal ou son ami(e) est propriétaire de son habitation, les
+frais de loyer seront équivalents au revenu locatif mentionné sous chiffre 4 de
+la déclaration d'impôts. (Décision du Tribunal administratif, du 2 février 1989).
 
 5)
 
@@ -272,6 +267,12 @@ en tient compte dans l'appréciation du dossier.
 Teneur selon A du 29 mai 2006 (FO 2006 N° 40)
 
 418.110.1
+2
+
+Cette participation s'ajoute aux revenus du représentant légal. De même, si le
+détenteur de l'autorité parentale bénéficie d'une aide extérieure, non prévue
+dans le présent barème et qui ne figure pas dans la déclaration fiscale, l'office
+en tient compte dans l'appréciation du dossier.
 3
 
 L'article 11 n'est pas applicable si le représentant légal et son ami(e) sont les
@@ -296,10 +297,9 @@ nette (chiffre 6.13 de la déclaration d'impôts).
 Atténuation de la Art. 13 1La situation financière des parents, calculée selon les éléments ciprise en
 devant, est prise en considération à 70%:
 considération de la
-situation financière a) lorsque le requérant entreprend une première formation ou complète celle-ci
-des parents
+situation financière a) lorsque le requérant entreprend une première formation ou complète celledes parents
 
-après l'âge de 25 ans révolus, ou
+ci après l'âge de 25 ans révolus, ou
 
 b) lorsqu'après avoir achevé une première formation professionnelle et avant
 le début de la formation pour laquelle il demande une bourse, le requérant
@@ -309,8 +309,7 @@ rémunérée à raison d'un salaire net annuel de 30.000 francs au moins.
 
 Pour le surplus, les modalités d'attribution des bourses de perfectionnement
 et de reconversion professionnels demeurent valables.
-Art. 14 1Le revenu déterminant obtenu ci-après donne droit aux points-bourse
-suivants:
+Art. 146) 1Le revenu déterminant obtenu ci-après donne droit aux pointsbourse suivants:
 Revenu déterminant
 en milliers de francs
 
@@ -338,44 +337,7 @@ Fr. 110.–
 42 (40)
 43 (41)
 44 (42)
-45 (43)
-46 (44)
-47 (45)
-48 (46)
-49 (47)
-50 (48)
-51 (49)
 
-+
-+
-+
-+
-+
-+
-+
-+
-+
-+
-+
-+
-+
-+
-+
-+
-+
-+
-+
-+
-+
-+
-
-+
-+
-+
-+
-+
-+
-+
 +
 +
 +
@@ -407,6 +369,7 @@ Fr. 110.–
 +
 +
 +
+
 +
 +
 +
@@ -414,6 +377,16 @@ Fr. 110.–
 +
 +
 +
++
++
++
++
++
++
++
++
+
+6)
 
 58
 53
@@ -430,13 +403,6 @@ Fr. 110.–
 16
 13
 11
-9
-7
-6
-4
-3
-2
-1
 
 52
 48
@@ -453,13 +419,6 @@ Fr. 110.–
 14
 12
 10
-8
-6
-5
-4
-3
-2
-1
 
 47
 44
@@ -476,16 +435,19 @@ Fr. 110.–
 13
 11
 9
-7
-6
-5
-4
-3
-2
-1
+
+Teneur selon A du 28 juin 2010 (FO 2010 N° 26)
+
 5
 
 418.110.1
+45 (43)
+46 (44)
+47 (45)
+48 (46)
+49 (47)
+50 (48)
+51 (49)
 52 (50)
 53 (51)
 54 (52)
@@ -512,6 +474,13 @@ Fr. 110.–
 75 (73)
 76 (74)
 
++
++
++
++
++
++
++
 –
 –
 –
@@ -538,6 +507,13 @@ Fr. 110.–
 –
 –
 
+9
+7
+6
+4
+3
+2
+1
 0
 1
 2
@@ -564,6 +540,13 @@ Fr. 110.–
 78
 83
 
++
++
++
++
++
++
++
 –
 –
 –
@@ -590,6 +573,13 @@ Fr. 110.–
 –
 –
 
+8
+6
+5
+4
+3
+2
+1
 0
 1
 2
@@ -616,6 +606,13 @@ Fr. 110.–
 70
 75
 
++
++
++
++
++
++
++
 –
 –
 –
@@ -642,6 +639,13 @@ Fr. 110.–
 –
 –
 
+7
+6
+5
+4
+3
+2
+1
 0
 1
 2
@@ -679,32 +683,32 @@ l'échelle de calcul subit un décalage de 2000 francs et le point 0 est fixé �
 parenthèses ( ).
 – lorsqu'après la scolarité obligatoire:
 a) deux enfants au moins se trouvent en études ou en formation en même
-temps à l'extérieur du domicile des parents et que ceux-ci doivent
-supporter les frais de chambre et de pension à l'extérieur en raison de
-l'éloignement du lieu des études, le revenu déterminant est réduit:
+temps à l'extérieur du domicile des parents et que ceux-ci doivent supporter
+les frais de chambre et de pension à l'extérieur en raison de l'éloignement
+du lieu des études, le revenu déterminant est réduit:
 – de 5000 francs par enfant en formation à l'extérieur;
 si en plus des deux enfants, d'autres enfants sont contraints de prendre
 leurs repas de midi à l'extérieur du domicile des parents en raison de
 l'éloignement, on réduit encore le revenu déterminant:
-– de 1500 francs pour chaque enfant se trouvant dans cette situation.
-b) un enfant se trouve en études ou en formation à l'extérieur du domicile
-des parents et que ceux-ci doivent supporter les frais de chambre et de
-pension à l'extérieur en raison de l'éloignement du lieu des études et
-qu'en même temps deux autres enfants ou plus sont contraints de
-prendre leurs repas de midi à l'extérieur du domicile des parents en
-raison de l'éloignement, le revenu déterminant est réduit:
-– de 5000 francs pour l'enfant qui doit prendre chambre et pension à
-l'extérieur,
+– de 1800 francs pour chaque enfant se trouvant dans cette situation.
 
 6
 
 418.110.1
-– de 1500 francs par enfant, pour ceux qui doivent prendre leurs repas
-de midi à l'extérieur.
+b) un enfant se trouve en études ou en formation à l'extérieur du domicile des
+parents et que ceux-ci doivent supporter les frais de chambre et de pension
+à l'extérieur en raison de l'éloignement du lieu des études et qu'en même
+temps deux autres enfants ou plus sont contraints de prendre leurs repas
+de midi à l'extérieur du domicile des parents en raison de l'éloignement, le
+revenu déterminant est réduit:
+– de 5000 francs pour l'enfant qui doit prendre chambre et pension à
+l'extérieur,
+– de 1800 francs par enfant, pour ceux qui doivent prendre leurs repas de
+midi à l'extérieur.
 c) trois enfants ou plus sont en études ou en formation en même temps et
 qu'ils doivent prendre leurs repas de midi à l'extérieur du domicile des
 parents en raison de l'éloignement, le revenu déterminant est réduit:
-– de 1500 francs pour chaque enfant se trouvant dans cette situation.
+– de 1800 francs pour chaque enfant se trouvant dans cette situation.
 
 B. Ressources et gains personnels
 Art. 15 Les gains du requérant sont ajoutés au revenu familial (lettre A du
@@ -715,7 +719,9 @@ c) des pensions alimentaires.
 Gains
 occasionnels
 
-Art. 16 1L'office détermine dans quelle mesure les gains occasionnels sont
+1
+
+Art. 16 L'office détermine dans quelle mesure les gains occasionnels sont
 pris en considération dans le calcul de la bourse (gain durant les vacances par
 exemple). Ces gains peuvent être estimés par l'office jusqu'à concurrence d'un
 montant de 8700 francs par année.
@@ -769,6 +775,10 @@ enfants
 Points par enfant, requérant excepté
 
 a) avant la scolarité
+
+7
+
+418.110.1
 obligatoire
 
 10
@@ -806,9 +816,6 @@ c) en formation
 
 19
 
-7
-
-418.110.1
 Exemple:
 Famille de 4 enfants:
 
@@ -828,12 +835,12 @@ TOTAL
 D. Frais découlant du choix de la formation
 Frais de pension
 
-Art. 20 Les frais de pension sont calculés comme suit:
+Art. 207) Les frais de pension sont calculés comme suit:
 a) repas au domicile des parents: 0 point
 b) repas de midi à l'extérieur du domicile des parents:
+Maximum 20 points à Fr.
+Maximum 18 points à Fr.
 Maximum 17 points à Fr.
-Maximum 15 points à Fr.
-Maximum 14 points à Fr.
 
 90.–
 100.– selon le genre de formation
@@ -890,15 +897,19 @@ Art. 23 Les frais de taxes, livres et matériel sont calculés en fonction des
 informations fournies par l'école à l'office, à concurrence d'un nombre
 maximum de 32 points.
 
+7)
+
+8
+
+Teneur selon A du 28 juin 2010 (FO 2010 N° 26)
+
+418.110.1
 Matériel spécial
 
 Art. 24 Les dépenses occasionnées par l'achat de matériel spécial (machine
 à écrire, à calculer, trousse dentaire, etc.) ne sont pas prises en considération
 dans le calcul.
 
-8
-
-418.110.1
 E. Circonstances spéciales
 Art. 25 1Lorsque des circonstances particulières l'exigent, l'office peut
 attribuer des points supplémentaires au titre de "circonstances spéciales".
@@ -990,31 +1001,31 @@ l'extérieur
 
 Art. 8 Lorsque le requérant prend ses repas et loge au domicile conjugal, il
 est tenu compte des frais ci-après:
-a) frais de pension pour le couple: ...........................
+a) frais de pension pour le couple: ..........................
 
 Fr.
 
 10.600.– par an
 
 b) frais de logement pour le couple, selon coût
-effectif, mais au maximum: ..................................
+effectif, mais au maximum: .................................
 
 Fr.
 
 9.300.– par an
 
-Art. 9 1Lorsque le requérant doit prendre chambre et pension à l'extérieur du
-domicile du couple, il est mis au bénéfice des indemnités supplémentaires
+Art. 98) 1Lorsque le requérant doit prendre chambre et pension à l'extérieur
+du domicile du couple, il est mis au bénéfice des indemnités supplémentaires
 suivantes qui sont ajoutées à celles mentionnées à l'article 8:
 a) repas de midi: ..................................
-b) pension complète: ............................
-c) logement: .........................................
+b) pension complète: ...........................
+c) logement: ........................................
 
 Fr.
 Fr.
 Fr.
 
-1.500.– au maximum par an
+1.800.– au maximum par an
 3.950.– au maximum par an
 4.950.– au maximum par an
 
@@ -1052,15 +1063,20 @@ l'enfant ne peut pas bénéficier d'une bourse.
 
 Les gains éventuels des enfants sont ajoutés aux revenus du couple (voir
 lettre B, art. 16 et 17).
+
+8)
+
+Teneur selon A du 28 juin 2010 (FO 2010 N°26)
+
+11
+
+418.110.1
 Frais de
 déplacements
 
 Art. 12 Les frais de déplacements pour se rendre au lieu de formation sont
 pris en considération selon le tarif des transports publics.
 
-11
-
-418.110.1
 Frais de taxes,
 livres et matériel
 
@@ -1117,14 +1133,14 @@ et intérêts des capitaux d'épargne figurant sous chiffre 6.8 de la
 déclaration d'impôts;
 b) la déduction sur l'un des revenus du travail des conjoints mentionnée
 sous chiffre 6.9 de la déclaration d'impôts;
-et dont on déduit:
-c) le montant des pensions alimentaires versées pour l'entretien d'autres
-enfants majeurs et non déductibles sous le chiffre 6.10 de la déclaration
-d'impôts;
 
 12
 
 418.110.1
+et dont on déduit:
+c) le montant des pensions alimentaires versées pour l'entretien d'autres
+enfants majeurs et non déductibles sous le chiffre 6.10 de la déclaration
+d'impôts;
 d) le montant des frais médicaux déductibles sous chiffre 6.14 de la
 déclaration d'impôts.
 – 2% au maximum de la fortune nette des parents (chiffre 6.13 de la
@@ -1220,6 +1236,8 @@ Frais de pension
 et de logement à
 l'extérieur
 
+9)
+
 Fr.
 
 6.100.– si le requérant vit seul
@@ -1246,16 +1264,21 @@ avec son ami(e) de sorte
 que l'article 18 du présent
 barème est applicable.
 
-Art. 8 1Si le requérant doit prendre ses repas de midi à l'extérieur de son
+1
+
+Art. 8
+Si le requérant doit prendre ses repas de midi à l'extérieur de son
 domicile, il est mis au bénéfice d'une indemnité supplémentaire d'un montant
-maximum de 1500 francs par année.
+maximum de 1800 francs par année.
 2
 
 Les frais de pension complète et de logement à l'extérieur ne sont pas pris en
 considération. Il est admis que le requérant peut loger au lieu des études.
 Frais divers
 
-Art. 9 1Un montant forfaitaire annuel de 6700 francs est pris en considération
+1
+
+Art. 9 Un montant forfaitaire annuel de 6700 francs est pris en considération
 pour tous les frais divers du requérant. A ce montant s'ajoute la somme
 effective des impôts légaux payés, mais au maximum 1500 francs par année.
 2
@@ -1276,6 +1299,9 @@ Lorsque le requérant a la charge mais non la garde des enfants, le forfait de
 pensions réellement versées en faveur des enfants. Si le montant des
 pensions est supérieur au forfait ci-devant, il n'est pas tenu compte de la
 charge supplémentaire.
+9)
+
+Teneur selon A du 28 juin 2010 (FO 2010 N°26)
 
 15
 
@@ -1299,8 +1325,8 @@ Frais de taxes,
 livres et matériel
 
 Art. 12 Les frais de taxes, livres et matériel sont calculés en fonction des
-informations fournies par l'école à l'office, à concurrence de 3500 francs par an
-au maximum.
+informations fournies par l'école à l'office, à concurrence de 3500 francs par
+an au maximum.
 
 Matériel spécial
 
@@ -1343,7 +1369,9 @@ peut estimer un montant d'apport personnel.
 C. Aide des parents
 Aide des parents
 
-Art. 17 1L'aide estimée des parents est calculée annuellement selon le critère
+1
+
+Art. 17 L'aide estimée des parents est calculée annuellement selon le critère
 suivant et ajoutée aux gains du requérant:
 – 15% au maximum du revenu des parents, déterminé selon les éléments ciaprès:
 revenu net (chiffre 6.13 de la déclaration d'impôts), auquel on ajoute:
@@ -1370,7 +1398,9 @@ Dans la détermination de la participation des parents, l'office tient compte de
 enfants à charge de ceux-ci.
 
 D. Notion d'unité économique
-Art. 18 1Lorsque le requérant vit maritalement sans être lié par un contrat de
+1
+
+Art. 18 Lorsque le requérant vit maritalement sans être lié par un contrat de
 mariage, l'office applique la notion d'unité économique. L'aide de "l'ami(e)"
 prise en considération est basée sur les normes du minimum vital définies par
 l'office des poursuites ainsi que sur les frais de loyer et de chauffage. Ces
@@ -1391,7 +1421,7 @@ scolaire 2002–2003. Il abroge le barème C du 22 août 2001.
 
 418.110.1
 
-Barème D6)
+Barème D10)
 
 Barème destiné au calcul des bourses d'études, d'apprentissage, de
 perfectionnement et de reconversion professionnels, ainsi que des subsides
@@ -1428,9 +1458,9 @@ b) aide financière des parents calculée comme suit:
 – 10% au maximum du revenu des parents, déterminé selon les éléments
 ci-après:
 revenu net (chiffre 6.13 de la déclaration d'impôts) auquel on ajoute:
-a) les déductions relatives aux primes d'assurance-vie, maladie, accident
-et intérêts des capitaux d'épargne figurant sous chiffre 6.8 de la
-déclaration d'impôts;
+a) les déductions relatives aux primes d'assurance-vie, maladie,
+accident et intérêts des capitaux d'épargne figurant sous chiffre 6.8
+de la déclaration d'impôts;
 b) la déduction sur l'un des revenus du travail des conjoints mentionnée
 sous chiffre 6.9 de la déclaration d'impôts;
 et dont on déduit:
@@ -1439,7 +1469,7 @@ enfants majeurs et non déductibles sous le chiffre 6.10 de la
 déclaration d'impôts;
 d) le montant des frais médicaux déductibles sous chiffre 6.14 de la
 déclaration d'impôts;
-6)
+10)
 
 18
 
@@ -1462,43 +1492,43 @@ Fr.
 
 Taux
 
-Jusqu'à ................................
-36.999.– ............................................
+Jusqu'à ...............................
+36.999.– ...........................................
 100%
 de .......... 37.000.–
 à
-39.999.– ............................................
+39.999.– ...........................................
 90%
 de .......... 40.000.–
 à
-41.999.– ............................................
+41.999.– ...........................................
 80%
 de .......... 42.000.–
 à
-43.999.– ............................................
+43.999.– ...........................................
 70%
 de .......... 44.000.–
 à
-45.999.– ............................................
+45.999.– ...........................................
 60%
 de .......... 46.000.–
 à
-47.999.– ............................................
+47.999.– ...........................................
 50%
 de .......... 48.000.–
 à
-49.999.– ............................................
+49.999.– ...........................................
 40%
 de .......... 50.000.–
 à
-51.999.– ............................................
+51.999.– ...........................................
 30%
 de .......... 52.000.–
 à
-53.999.– ............................................
+53.999.– ...........................................
 20%
 dès
-54.000.– ...........................
+54.000.– ............................................
 plus droit à la bourse ou au subside
 
 B. Requérants mariés
@@ -1507,7 +1537,12 @@ déterminant
 a) requérants
 mariés
 
-Art. 57) Le revenu déterminant se compose des éléments suivants:
+11)
+
+Art. 5
+
+Le revenu déterminant se compose des éléments suivants:
+
 a) totalité des gains annuels du mari et de l'épouse, soit:
 – salaires nets réalisés par le couple;
 – autres revenus annuels figurant dans la déclaration d'impôts.
@@ -1524,20 +1559,22 @@ peut être ajouté au revenu.
 b) unité
 économique
 
-Art. 5a8) 1Lorsque le requérant vit maritalement sans être lié par un contrat de
-mariage, l'office applique la notion d'unité économique. L'aide de "l'ami(e)"
+12)
+
+1
+
+Art. 5a
+Lorsque le requérant vit maritalement sans être lié par un contrat
+de mariage, l'office applique la notion d'unité économique. L'aide de "l'ami(e)"
 prise en considération est basée sur les normes du minimum vital définies par
 l'office des poursuites ainsi que sur les frais de loyer et de chauffage. Ces
 deux éléments, pris chacun pour moitié, constituent la participation de
 "l'ami(e)". Si le requérant ou son ami(e) est propriétaire de son habitation, les
 frais de loyer seront équivalents au revenu locatif mentionné sous chiffre 4 de
 la déclaration d'impôts. (Décision du Tribunal administratif, du 2 février 1989.).
-2
 
-Cette participation s'ajoute aux revenus du requérant.
-
-7)
-8)
+11)
+12)
 
 Teneur selon A du 29 mai 2006 (FO 2006 N° 40)
 Introduit par A du 29 mai 2006 (FO 2006 N° 40)
@@ -1545,6 +1582,10 @@ Introduit par A du 29 mai 2006 (FO 2006 N° 40)
 19
 
 418.110.1
+2
+
+Cette participation s'ajoute aux revenus du requérant.
+
 Echelle de calcul
 
 Art. 6 L'échelle de calcul est fixée comme suit:
@@ -1555,42 +1596,43 @@ Fr.
 
 Taux
 
-Jusqu'à ................................
-42.999.– ............................................
+Jusqu'à ...............................
+42.999.– ...........................................
 100%
 de .......... 43.000.–
 à
-46.999.– ............................................
+46.999.– ...........................................
 90%
 de .......... 47.000.–
 à
-50.999.– ............................................
+50.999.– ...........................................
 80%
 de .......... 51.000.–
 à
-53.999.– ............................................
+53.999.– ...........................................
 70%
 de .......... 54.000.–
 à
-56.999.– ............................................
+56.999.– ...........................................
 60%
 de .......... 57.000.–
 à
-58.999.– ............................................
+58.999.– ...........................................
 50%
 de .......... 59.000.–
 à
-60.999.– ............................................
+60.999.– ...........................................
 40%
 de .......... 61.000.–
 à
-62.999.– ............................................
+62.999.– ...........................................
 30%
 de .......... 63.000.–
 à
-64.999.– ............................................
+64.999.– ...........................................
 20%
-dès ......... 65.000.– ............................ plus droit à la bourse ou au subside
+dès ........ 65.000.– ...........................................
+plus droit à la bourse ou au subside
 Enfants à charge
 
 Art. 7 Pour les enfants à charge du requérant, le revenu déterminant calculé
@@ -1621,8 +1663,11 @@ dépasse pas 360 francs.
 
 Frais de pension
 
-Art. 10 1Les requérants qui doivent prendre leur repas de midi ou du soir hors
-de leur domicile ont droit à un subside de 10 francs par jour.
+Art. 10 Les requérants qui doivent prendre leur repas de midi ou du soir
+hors de leur domicile ont droit à un subside de 10 francs par jour.
+
+1
+
 2
 
 Les requérants qui doivent prendre les trois repas hors de leur domicile ont
@@ -1631,8 +1676,8 @@ Frais de
 déplacements
 
 Art. 11 Les requérants qui sont domiciliés en dehors de la localité où se situe
-l'école ont droit au remboursement de leurs frais de déplacements selon le tarif
-des transports publics.
+l'école ont droit au remboursement de leurs frais de déplacements selon le
+tarif des transports publics.
 
 Frais de taxes,
 livres et matériel
@@ -1641,23 +1686,23 @@ Art. 12 Les frais de taxes, livres et matériel sont pris en considération dans
 calcul selon les informations fournies par l'école à l'office des bourses, à
 concurrence de 3500 francs par an au maximum.
 
+20
+
+418.110.1
 Frais d'impression
 de thèses
 
 Art. 13 Les frais découlant de l'impression des thèses de doctorats de
 l'Université de Neuchâtel sont pris en considération dans le calcul sur la base
+des 50% du montant de la facture acceptée par le service des bibliothèques
+de l'Université, à concurrence de 1250 francs au maximum.
 
-20
-
-418.110.1
-des 50% du montant de la facture acceptée par le service des bibliothèques de
-l'Université, à concurrence de 1250 francs au maximum.
 Entrée en vigueur
 
 Art. 14 Le présent barème entre en vigueur avec effet au 1er janvier 2003. Il
-abroge le barème D du 17 juin 20029).
+abroge le barème D du 17 juin 200213).
 
-9)
+13)
 
 FO 2002 N° 45
 
@@ -1676,14 +1721,14 @@ Article
 
 Requérants célibataires
 I. Dispositions générales
-Bases légales .......................................................................................
-Principes de calcul ...............................................................................
-Valeur des points-bourse .....................................................................
-Choix du lieu des études ......................................................................
-Cumul des demandes ...........................................................................
-Nature de l'aide ....................................................................................
-Parents séparés ou divorcés ................................................................
-Montant annuel de la bourse ................................................................
+Bases légales .....................................................................................
+Principes de calcul ..............................................................................
+Valeur des points-bourse ....................................................................
+Choix du lieu des études .....................................................................
+Cumul des demandes .........................................................................
+Nature de l'aide ...................................................................................
+Parents séparés ou divorcés ...............................................................
+Montant annuel de la bourse ...............................................................
 
 1
 2
@@ -1696,13 +1741,13 @@ Montant annuel de la bourse ....................................................
 
 II. Calcul de la bourse
 A. Revenu familial
-Revenu déterminant .............................................................................
-Minimum vital ........................................................................................
-Budget justificatif ..................................................................................
-Unité économique .................................................................................
-Franchise financière en cas de remariage ...........................................
+Revenu déterminant ............................................................................
+Minimum vital ......................................................................................
+Budget justificatif .................................................................................
+Unité économique ...............................................................................
+Franchise financière en cas de remariage ..........................................
 Atténuation de la prise en considération de la situation financière des
-parents ..................................................................................................
+parents .................................................................................................
 
 9
 10
@@ -1715,25 +1760,25 @@ B. Ressources et gains personnels
 
 15
 
-Gains occasionnels ..............................................................................
-Apport personnel ..................................................................................
-Gains personnels maximum .................................................................
+Gains occasionnels .............................................................................
+Apport personnel .................................................................................
+Gains personnels maximum ................................................................
 
 16
 17
 18
 
 C. Nombre d'enfants à charge des parents
-Enfants à charge des parents .................................................................
+Enfants à charge des parents ................................................................
 
 19
 
 D. Frais découlant du choix de la formation
-Frais de pension ...................................................................................
-Frais de logement .................................................................................
-Frais de déplacements .........................................................................
-Frais de taxes, livres et matériel ...........................................................
-Matériel spécial ....................................................................................
+Frais de pension .................................................................................
+Frais de logement ...............................................................................
+Frais de déplacements ........................................................................
+Frais de taxes, livres et matériel ..........................................................
+Matériel spécial ...................................................................................
 
 20
 21
@@ -1741,7 +1786,7 @@ Matériel spécial .............................................................
 23
 24
 
-E. Circonstances spéciales .............................................................
+E. Circonstances spéciales ..............................................................
 
 25
 
@@ -1752,17 +1797,16 @@ Entrée en vigueur .............................................................
 Barème B
 Requérants mariés
 I. Dispositions générales
-
 22
 
 418.110.1
-Bases légales .......................................................................................
-Principes de calcul ...............................................................................
-Budget ..................................................................................................
-Conjoints en formation ..........................................................................
-Choix du lieu des études ......................................................................
-Nature de l'aide ....................................................................................
-Montant annuel de la bourse ................................................................
+Bases légales .....................................................................................
+Principes de calcul ..............................................................................
+Budget ................................................................................................
+Conjoints en formation ........................................................................
+Choix du lieu des études .....................................................................
+Nature de l'aide ...................................................................................
+Montant annuel de la bourse ...............................................................
 
 1
 2
@@ -1774,14 +1818,14 @@ Montant annuel de la bourse ....................................................
 
 II. Calcul de la bourse
 A. Dépenses du couple
-Frais de pension et de logement au lieu des études ............................
-Frais de pension et de logement à l'extérieur .......................................
-Frais divers ...........................................................................................
-Enfants à charge du couple ..................................................................
-Frais de déplacements .........................................................................
-Frais de taxes livres et matériel ............................................................
-Matériel spécial ....................................................................................
-Circonstances spéciales .......................................................................
+Frais de pension et de logement au lieu des études ...........................
+Frais de pension et de logement à l'extérieur ......................................
+Frais divers .........................................................................................
+Enfants à charge du couple ................................................................
+Frais de déplacements ........................................................................
+Frais de taxes livres et matériel ...........................................................
+Matériel spécial ...................................................................................
+Circonstances spéciales .....................................................................
 
 8
 9
@@ -1793,9 +1837,9 @@ Circonstances spéciales .......................................................
 15
 
 B. Gains du couple
-Gains du conjoint ..................................................................................
-Gains du requérant ...............................................................................
-Fortune du couple ................................................................................
+Gains du conjoint ................................................................................
+Gains du requérant .............................................................................
+Fortune du couple ...............................................................................
 
 16
 17
@@ -1817,12 +1861,12 @@ C/2.
 Requérants célibataires avec charge de famille
 
 I. Dispositions générales
-Bases légales .......................................................................................
-Principes de calcul ...............................................................................
-Budget ..................................................................................................
-Choix du lieu des études ......................................................................
-Nature de l'aide ....................................................................................
-Montant annuel de la bourse ................................................................
+Bases légales .....................................................................................
+Principes de calcul ..............................................................................
+Budget ................................................................................................
+Choix du lieu des études .....................................................................
+Nature de l'aide ...................................................................................
+Montant annuel de la bourse ...............................................................
 
 1
 2
@@ -1833,14 +1877,14 @@ Montant annuel de la bourse ....................................................
 
 II. Calcul de la bourse
 A. Dépenses du requérant
-Frais de pension et de logement au lieu des études ............................
-Frais de pension et de logement à l'extérieur .......................................
-Frais divers ...........................................................................................
-Enfants à charge du requérant .............................................................
-Frais de déplacements .........................................................................
-Frais de taxes, livres et matériel ...........................................................
-Matériel spécial ....................................................................................
-Circonstances spéciales .......................................................................
+Frais de pension et de logement au lieu des études ...........................
+Frais de pension et de logement à l'extérieur ......................................
+Frais divers .........................................................................................
+Enfants à charge du requérant ............................................................
+Frais de déplacements ........................................................................
+Frais de taxes, livres et matériel ..........................................................
+Matériel spécial ...................................................................................
+Circonstances spéciales .....................................................................
 
 7
 8
@@ -1852,13 +1896,13 @@ Circonstances spéciales .......................................................
 14
 
 B. Gains du requérant
-Gains du requérant ...............................................................................
+Gains du requérant .............................................................................
 
 15
 23
 
 418.110.1
-Fortune du requérant ............................................................................
+Fortune du requérant ..........................................................................
 
 16
 
@@ -1867,7 +1911,7 @@ Aide des parents ...............................................................
 
 17
 
-D. Notion d'unité économique ..........................................................
+D. Notion d'unité économique .........................................................
 
 18
 
@@ -1877,7 +1921,7 @@ Entrée en vigueur
 
 Barème D
 I. Dispositions générales
-Bases légales ......................................................................................
+Bases légales .....................................................................................
 
 1
 
@@ -1887,19 +1931,19 @@ Montant de la bourse ou du subside
 2
 
 A. Requérants célibataires, divorcés ou séparés en droit
-Revenu déterminant .............................................................................
-Echelle de calcul ..................................................................................
+Revenu déterminant ............................................................................
+Echelle de calcul .................................................................................
 
 3
 4
 
 B. Requérants mariés
-Revenu déterminant .............................................................................
-a) requérants mariés ............................................................................
-b) unité économique ............................................................................
-Echelle de calcul ..................................................................................
-Enfants à charge ..................................................................................
-Circonstances spéciales .......................................................................
+Revenu déterminant ............................................................................
+a) requérants mariés ..........................................................................
+b) unité économique ...........................................................................
+Echelle de calcul .................................................................................
+Enfants à charge .................................................................................
+Circonstances spéciales .....................................................................
 
 5
 5a
@@ -1908,12 +1952,12 @@ Circonstances spéciales .......................................................
 8
 
 C. Dépenses reconnues
-Frais de logement à l'extérieur .............................................................
-Frais de pension ...................................................................................
-Frais de déplacements .........................................................................
-Frais de taxes, livres et matériel ...........................................................
-Frais d'impression de thèses ................................................................
-Entrée en vigueur .................................................................................
+Frais de logement à l'extérieur ............................................................
+Frais de pension .................................................................................
+Frais de déplacements ........................................................................
+Frais de taxes, livres et matériel ..........................................................
+Frais d'impression de thèses ...............................................................
+Entrée en vigueur ................................................................................
 
 24
 
