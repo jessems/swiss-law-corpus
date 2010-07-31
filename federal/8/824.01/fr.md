@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685"
 title: "Ordonnance du 11 septembre 1996 sur le service civil (OSCi)"
 short: "OSCi"
 lang: "fr"
-version: "2010-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20100315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20100315-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le service civil
 824.01
 
 (OSCi1)
-du 11 septembre 1996 (Etat le 15 mars 2010)
+du 11 septembre 1996 (Etat le 1er août 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 79, al. 1, de la loi fédérale du 6 octobre 1995 sur le service civil (LSC)2,
@@ -560,7 +560,7 @@ Influence sur le marché du travail
 
 Art. 934
 
-(art. 6 LSC)
+(art. 6, al. 2, et 41, al. 2, LSC)35
 
 1 L’organe d’exécution fixe dans la décision de reconnaissance l’effectif maximal de
 
@@ -571,37 +571,54 @@ d’affectation ou dans l’un de ses secteurs, conformément à l’annexe 1.
 spécialement créé pour l’affectation des personnes en service, qu’il exerce une activité dans un domaine dans lequel il n’existait jusque-là aucun emploi, qu’il utilisait
 pour cette activité jusque-là uniquement des volontaires ou lorsque les affectations
 ont lieu à l’étranger.
-3 L’organe d’exécution peut déroger à l’annexe 1 dans le cadre de programmes prio-
-
-ritaires, d’affectations spéciales et de cas d’aide en cas de catastrophe et de situation
-d’urgence.
-4 L’effectif maximal de personnes en service, indiqué à l’annexe 1, peut être dépassé
-
-d’une personne lorsque cette personne est convoquée d’office selon l’art. 31a, al. 4,
-et que l’établissement d’affectation garantit l’encadrement de toutes les personnes en
-service. 35
+3 L’organe d’exécution peut déroger à l’annexe 1:
 
 34
 35
+36
 
 8
 
+a.
+
+en cas de programmes prioritaires;
+
+b.
+
+en cas d’affectations spéciales;
+
+c.
+
+en matière d’aide en cas de catastrophe et de situations d’urgence;
+
+d.
+
+s’il est l’établissement d’affectation. 36
+
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Introduit par le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4877).
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2010, en vigueur depuis le 1er août 2010
+(RO 2010 3113).
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2010, en vigueur depuis le 1er août 2010
+(RO 2010 3113).
 
 824.01
 
 Service civil – O
 
+4 L’effectif maximal de personnes en service, indiqué à l’annexe 1, peut être dépassé
+
+d’une personne lorsque cette personne est convoquée d’office selon l’art. 31a, al. 4,
+et que l’établissement d’affectation garantit l’encadrement de toutes les personnes en
+service. 37
+
 Section 5
 
 Service civil accompli à l’étranger
 
-Art. 1036
+Art. 1038
 
 Formation professionnelle ou expérience spécifique
-(art. 7, al. 1, et 19, al. 2, LSC)37
+(art. 7, al. 1, et 19, al. 2, LSC)39
 
 Pour les affectations à l’étranger, l’organe d’exécution ne convoque que les personnes astreintes qui:
 a.
@@ -623,6 +640,10 @@ Examen des programmes
 compétentes en la matière.
 2 Ces organes et institutions se prononcent notamment sur:
 
+37
+38
+39
+
 a.
 
 la conformité de l’affectation aux objectifs de la coopération suisse en
@@ -642,7 +663,18 @@ d.
 
 les possibilités de contrôle existant sur place.
 
+Introduit par le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4877).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+Nouvelle teneur du renvoi selon le ch. I de l'O du 6 mars 2009, en vigueur depuis le
+1er avril 2009 (RO 2009 1101).
+
+9
+
+824.01
 Art. 12
+
+Travail d’intérêt général
 
 Obligations particulières de l’établissement d’affectation
 (art. 7, al. 3, et 39 LSC)
@@ -653,32 +685,15 @@ cure les documents de voyage nécessaires pour le service à accomplir à l’é
 2 Il prend en charge les frais de voyage et de transport des bagages à partir de la
 
 frontière suisse et jusqu’à la frontière suisse même si le voyage aller ou retour a lieu
-en dehors de la période d’affectation.38
+en dehors de la période d’affectation.40
 3 L’organe d’exécution peut obliger un établissement d’affectation à mettre au point
 
-un dispositif de sécurité et à le discuter avec lui.39
-36
-37
-38
-39
-
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Nouvelle teneur du renvoi selon le ch. I de l'O du 6 mars 2009, en vigueur depuis le
-1er avril 2009 (RO 2009 1101).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-
-9
-
-824.01
-
-Travail d’intérêt général
-
+un dispositif de sécurité et à le discuter avec lui.41
 4 L’établissement d’affectation informe immédiatement l’organe d’exécution de la
 
 dégradation de l’état de la sécurité et de tout accident, maladie ou évacuation de la
-personne en service.40
-Art. 1341
+personne en service.42
+Art. 1343
 
 Fin de l’affectation à l’étranger
 (art. 7, al. 3, LSC)
@@ -697,9 +712,9 @@ manière que celles qui sont accomplies en Suisse.
 
 Chapitre 3
 
-Prolongation et fin du service civil42
+Prolongation et fin du service civil44
 
-Art. 1543
+Art. 1545
 
 Prolongation du service civil et report de la libération
 (art. 8, al. 2, et 11, al. 2bis, LSC)
@@ -712,31 +727,18 @@ service civil.
 2 Elle peut retirer son consentement à prolonger son affectation à l’étranger, mais
 
 non pas son consentement à un report de sa libération du service civil.
-3 Elle peut retirer en tout temps son consentement à prolonger son affectation par des
-
-jours supplémentaires de service civil conformément à l’art. 8, al. 2, LSC.
-4 L’organe d’exécution libère du service civil une personne astreinte aux termes de
-
-l’al. 1 au plus tard à la fin de l’année où elle a accompli sa 46e année révolue.
-Art. 1644
-
-Libération et exclusion
-(art. 11 et 12 LSC)
-
-1 L’organe d’exécution décide de libérer des personnes astreintes de l’obligation
-
-d’effectuer le service civil et de les exclure du service civil.
-2 La libération du service civil et l’exclusion à titre permanent sont définitives.
 40
 41
 42
 43
 44
+45
 
 10
 
-Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
@@ -745,14 +747,29 @@ Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 
 Service civil – O
 
+3 Elle peut retirer en tout temps son consentement à prolonger son affectation par des
+
+jours supplémentaires de service civil conformément à l’art. 8, al. 2, LSC.
+4 L’organe d’exécution libère du service civil une personne astreinte aux termes de
+
+l’al. 1 au plus tard à la fin de l’année où elle a accompli sa 46e année révolue.
+Art. 1646
+
+Libération et exclusion
+(art. 11 et 12 LSC)
+
+1 L’organe d’exécution décide de libérer des personnes astreintes de l’obligation
+
+d’effectuer le service civil et de les exclure du service civil.
+2 La libération du service civil et l’exclusion à titre permanent sont définitives.
 3 Les
 
 personnes astreintes qui avaient le grade de sous-officier supérieur ou
 d’officier subalterne à l’armée sont libérées du service civil à la fin de l’année où
 elles atteignent l’âge de 36 ans.
-Art. 1745
+Art. 1747
 
-Art. 1846
+Art. 1848
 
 Incapacité de travail
 (art. 11, al. 3, let. a, et 33 LSC)
@@ -761,7 +778,7 @@ Incapacité de travail
 
 d’exécution peut faire évaluer la capacité de travail de la personne
 astreinte par un médecin-conseil. Ce médecin-conseil peut être un médecin du
-service compétent du Service sanitaire de l’armée.47
+service compétent du Service sanitaire de l’armée.49
 
 2 Le médecin-conseil communique à l’organe d’exécution le degré de capacité de
 
@@ -779,6 +796,11 @@ Réincorporation dans l’armée
 
 1 La personne astreinte peut être réincorporée dans l’armée:
 
+46
+47
+48
+49
+
 a.
 
 à la demande de la personne astreinte;
@@ -787,31 +809,11 @@ b.
 
 lorsque la décision d’admission au service civil a été révoquée.
 
-2 La demande de réincorporation est adressée à l’organe d’exécution. Le livret de
-
-service est joint à la demande.48
-3 L’organe d’exécution transmet les pièces utiles du dossier à l’état-major de condui-
-
-te de l’armée. Celui-ci statue sur la réincorporation dans l’armée.49
-4 L’état-major de conduite de l’armée communique sa décision à l’organe d’exé-
-
-cution.50
-
-45
-46
-47
-48
-49
-50
-
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Abrogé par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
 (RO 2009 1101).
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4877).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 
 11
 
@@ -819,23 +821,32 @@ Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 
 Travail d’intérêt général
 
+2 La demande de réincorporation est adressée à l’organe d’exécution. Le livret de
+
+service est joint à la demande.50
+3 L’organe d’exécution transmet les pièces utiles du dossier à l’état-major de condui-
+
+te de l’armée. Celui-ci statue sur la réincorporation dans l’armée.51
+4 L’état-major de conduite de l’armée communique sa décision à l’organe d’exé-
+
+cution.52
 5 Lorsque
 
 la demande de réincorporation dans l’armée est déposée auprès de
 l’organe d’exécution par une personne qui avait été astreinte à un travail d’intérêt
-public et exclue de l’armée, l’organe d’exécution transmet les pièces utiles du dossier à l’Office de l’auditeur en chef.51
+public et exclue de l’armée, l’organe d’exécution transmet les pièces utiles du dossier à l’Office de l’auditeur en chef.53
 
 Chapitre 4
 
 Exemption du service
 
-Art. 2052
+Art. 2054
 
 Droit applicable
 (art. 13 LSC)
 
 L’organe d’exécution applique les art. 73 à 79 de l’ordonnance du 19 novembre
-2003 concernant les obligations militaires (OOMi)53, sous réserve des exceptions
+2003 concernant les obligations militaires (OOMi)55, sous réserve des exceptions
 suivantes:
 a.
 
@@ -857,7 +868,30 @@ Les personnes mentionnées à l’art. 18, al. 1, let. c à i, LAAM, sont exempt
 service civil après avoir accompli du service civil pour une durée équivalant à
 1,5 fois celle de l’école de recrues qu’elles auraient dû effectuer. L’accomplissement
 partiel de l’école de recrues est pris en compte.
-Art. 2254
+
+50
+51
+52
+53
+54
+55
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4877).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4877).
+RS 512.21
+
+824.01
+
+Service civil – O
+
+Art. 2256
 
 Accomplissement du service civil à la fin de l’exemption
 (art. 13 LSC)
@@ -872,24 +906,7 @@ année d’exemption.
 
 en compte.
 
-51
-52
-53
-54
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4877).
-RS 512.21
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-
-824.01
-
-Service civil – O
-
-Chapitre 555 Admission au service civil
+Chapitre 557 Admission au service civil
 Art. 23
 
 Dépôt d’une demande
@@ -936,16 +953,12 @@ Demandes de personnes refusant leur recrutement
 
 Lorsqu’un conscrit ayant déposé sa demande d’admission au service civil refuse le
 recrutement, l’organe d’exécution demande une appréciation médicale par une
-commission de visite sanitaire en vertu de l’art. 6 de l’ordonnance du 24 novembre
-2004 concernant l’appréciation médicale de l’aptitude au service et de l’aptitude à
-faire service56.
-
-55
 56
+57
 
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
 (RO 2009 1101).
-RS 511.12
 
 13
 
@@ -953,7 +966,10 @@ RS 511.12
 
 Travail d’intérêt général
 
-Art. 2657
+commission de visite sanitaire en vertu de l’art. 6 de l’ordonnance du 24 novembre
+2004 concernant l’appréciation médicale de l’aptitude au service et de l’aptitude à
+faire service58.
+Art. 2659
 
 Demandes déposées durant une période de service militaire
 (art. 17, al. 2, et 18 LSC)
@@ -1012,17 +1028,12 @@ service civil équivaut à 1,2 fois la durée totale des services d’instructio
 pas encore été accomplis.
 6 A partir de cinq dixièmes de jour, la durée est arrondie à l’entier supérieur.
 
-Art. 28
-
-Décision
-(art. 18 LSC)
-
-L’organe d’exécution peut signer ses décisions par signature électronique.
-
-57
+58
+59
 
 14
 
+RS 511.12
 Nouvelle teneur selon le ch. I de l'O du 24 fév. 2010, en vigueur depuis le 15 mars 2010
 (RO 2010 839).
 
@@ -1030,8 +1041,15 @@ Nouvelle teneur selon le ch. I de l'O du 24 fév. 2010, en vigueur depuis le 15 
 
 Service civil – O
 
+Art. 28
+
+Décision
+(art. 18 LSC)
+
+L’organe d’exécution peut signer ses décisions par signature électronique.
+
 Chapitre 6
-Section 158
+Section 160
 
 Accomplissement du service civil
 Définitions
@@ -1067,24 +1085,28 @@ Période d’affectation à l’essai
 
 Une période d’affectation à l’essai sert à vérifier de manière approfondie si une personne astreinte est apte à une affectation déterminée.
 
+60
+
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+
+15
+
+824.01
+
+Travail d’intérêt général
+
 Section 2
 
 Préparation des périodes d’affectation
 
-Art. 3059
-Art. 3160
+Art. 3061
+Art. 3162
 
 Données sur la personne astreinte
-(art. 19 et 80, al. 1bis let. c, LSC)61
+(art. 19 et 80, al. 1bis let. c, LSC)63
 
 L’organe d’exécution peut recueillir auprès de la personne astreinte des données
 supplémentaires, notamment sur:
-
-58
-59
-60
-61
-
 a.
 
 ses aptitudes et ses goûts;
@@ -1097,18 +1119,6 @@ c.
 
 les lieux, établissements et dates d’affectation potentiels;
 
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Abrogé par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Nouvelle teneur du renvoi selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le
-1er avril 2009 (RO 2009 1101).
-
-15
-
-824.01
-
-Travail d’intérêt général
-
 d.
 
 sa formation initiale et continue, effectuée et planifiée;
@@ -1117,49 +1127,32 @@ e.
 
 sa profession.
 
-Art. 31a62
+Art. 31a64
 
 Recherche de possibilités d’affectation
 (art. 19 LSC)
 
 1 La personne astreinte cherche des établissements d’affectation et convient avec eux
 
-de ses périodes d’affectation. Les art. 8a, al. 2, 8b, al. 3, et 8c, al. 3, sont réservés.63
+de ses périodes d’affectation. Les art. 8a, al. 2, 8b, al. 3, et 8c, al. 3, sont réservés.65
 2 L’organe d’exécution lui fournit les informations dont elle a besoin pour cette
 
-recherche et l’assiste à sa demande.64
-3 …65
+recherche et l’assiste à sa demande.66
+3 …67
 4 Si
 
 les résultats de la recherche ne permettent pas d’établir une convocation,
 l’organe d’exécution fixe lui-même dans une convocation où et quand auront lieu
 des périodes d’affectation (convocation d’office). Il prend alors en considération
 l’aptitude de la personne astreinte et les intérêts d’un bon déroulement de l’exécution du service civil. Il peut déroger à l’art. 39a si aucun établissement d’affectation
-n’est à disposition.66
+n’est à disposition.68
 
 5 L’organe d’exécution convient des périodes d’affectation visées à l’al. 4 avec les
 
 établissements d’affectation envisagés et donne à la personne astreinte l’occasion de
-se prononcer.67
-Art. 3268
+se prononcer.69
 
-Collaboration avec l’établissement d’affectation
-(art. 19 LSC)
-
-1 L’établissement d’affectation communique à l’organe d’exécution le résultat de
-
-l’entretien individuel qu’il a mené avec la personne astreinte.
-2 Il peut refuser une personne astreinte inadéquate.
-
-Art. 32a69
-
-Appréciation de l’aptitude
-(art. 19, al. 2, LSC)
-
-L’organe d’exécution fonde en particulier son appréciation de l’aptitude d’une
-personne astreinte à une affectation sur le résultat de la négociation avec l’établissement d’affectation et sur la capacité de la personne astreinte à répondre aux
-exigences particulières du cahier des charges à propos de l’affectation en question.
-
+61
 62
 63
 64
@@ -1171,6 +1164,10 @@ exigences particulières du cahier des charges à propos de l’affectation en q
 
 16
 
+Abrogé par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+Nouvelle teneur du renvoi selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le
+1er avril 2009 (RO 2009 1101).
 Introduit par le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998
 (RO 1998 2519).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
@@ -1179,20 +1176,35 @@ Abrogé par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4877).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
-(RO 2009 1101).
 
 824.01
 
 Service civil – O
 
+Art. 3270
+
+Collaboration avec l’établissement d’affectation
+(art. 19 LSC)
+
+1 L’établissement d’affectation communique à l’organe d’exécution le résultat de
+
+l’entretien individuel qu’il a mené avec la personne astreinte.
+2 Il peut refuser une personne astreinte inadéquate.
+
+Art. 32a71
+
+Appréciation de l’aptitude
+(art. 19, al. 2, LSC)
+
+L’organe d’exécution fonde en particulier son appréciation de l’aptitude d’une
+personne astreinte à une affectation sur le résultat de la négociation avec l’établissement d’affectation et sur la capacité de la personne astreinte à répondre aux
+exigences particulières du cahier des charges à propos de l’affectation en question.
 Art. 33
 
 Période d’affectation à l’essai
 (art. 19 LSC)
 
-1 …70
+1 …72
 2 L’organe d’exécution autorise une période d’affectation à l’essai de cinq jours au
 
 plus lorsque:
@@ -1206,13 +1218,13 @@ b.
 
 le placement de la personne astreinte se heurte à des difficultés.
 
-Art. 3471
+Art. 3473
 
 Section 3
 
 Durée minimale et succession des périodes d’affectation
 
-Art. 3572
+Art. 3574
 
 Principes
 (art. 20 LSC)
@@ -1220,23 +1232,8 @@ Principes
 1 La personne astreinte planifie ses affectations et les accomplit de façon à avoir
 
 effectué la totalité des jours de service civil ordinaire dus découlant de l’art. 8 LSC
-avant d’être libérée de l’obligation de servir. L’art. 118quater est réservé.73
+avant d’être libérée de l’obligation de servir. L’art. 118quater est réservé.75
 2 L’organe d’exécution convoque la personne astreinte de manière appropriée.
-3 Il la convoque pour que l’affectation commence en règle générale un lundi et se
-
-termine un vendredi.
-4 L’accomplissement du service civil à temps partiel est exclu. L’art. 53, al. 5, est
-
-réservé.
-Art. 3674
-Art. 3775
-
-Affectation longue
-(art. 20 LSC)
-
-1 La personne astreinte qui doit effectuer 340 jours ou plus de service civil ordinaire
-
-accomplit une affectation longue d’au moins 180 jours de service.
 
 70
 71
@@ -1245,13 +1242,14 @@ accomplit une affectation longue d’au moins 180 jours de service.
 74
 75
 
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
+(RO 2009 1101).
 Abrogé par le ch. I de l’O du 28 sept. 1998 (RO 1998 2519).
 Abrogé par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3461).
-Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 
 17
 
@@ -1259,10 +1257,25 @@ Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 
 Travail d’intérêt général
 
+3 Il la convoque pour que l’affectation commence en règle générale un lundi et se
+
+termine un vendredi.
+4 L’accomplissement du service civil à temps partiel est exclu. L’art. 53, al. 5, est
+
+réservé.
+Art. 3676
+Art. 3777
+
+Affectation longue
+(art. 20 LSC)
+
+1 La personne astreinte qui doit effectuer 340 jours ou plus de service civil ordinaire
+
+accomplit une affectation longue d’au moins 180 jours de service.
 2 La personne astreinte qui doit effectuer moins de 340 jours de service civil ordinai-
 
 re et qui n’a pas accompli d’école de recrues s’acquitte d’une affectation longue d’au
-moins la moitié des jours de service à accomplir.76
+moins la moitié des jours de service à accomplir.78
 3 La personne astreinte peut accomplir l’affectation longue en deux fois en l’espace
 
 de deux années civiles.
@@ -1274,33 +1287,50 @@ qu’elle l’effectue en une ou en deux fois.
 5 La personne astreinte dont l’affectation longue dure 90 jours ou plus au total
 
 accomplit cette affectation de préférence dans le cadre d’un programme prioritaire, à
-l’étranger ou auprès de l’organe d’exécution. 77
+l’étranger ou auprès de l’organe d’exécution. 79
 6 En cas d’affectations longues dans le domaine de la protection de la nature, de
 
 l’environnement et de l’entretien du paysage, l’organe d’exécution peut autoriser un
 changement d’établissement d’affectation si l’affectation est saisonnière ou le
 volume de travail limité.
-7 …78
+7 …80
 
-Art. 3879
+Art. 3881
 
-Durée minimale80
+Durée minimale82
 (art. 20 LSC)
 
 1 La durée minimale d’une période d’affectation est de 26 jours.
 2 Les affectations suivantes peuvent être plus courtes:
+
+a.
 
 76
 77
 78
 79
 80
+81
+82
 
 18
 
-a.
-
 les cours d’introduction et de formation;
+
+Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3461).
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4877).
+Abrogé par le ch. I de l’O du 27 juin 2007, avec effet au 1er août 2007 (RO 2007 3461).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4877).
+
+824.01
+
+Service civil – O
 
 b.
 
@@ -1326,21 +1356,8 @@ g.
 
 la dernière période d’affectation.
 
-Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
-(RO 2007 3461).
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4877).
-Abrogé par le ch. I de l’O du 27 juin 2007, avec effet au 1er août 2007 (RO 2007 3461).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4877).
-
-824.01
-
-Service civil – O
-
-Art. 38a81
-Art. 3982
+Art. 38a83
+Art. 3984
 
 Début de la première période d’affectation
 (art. 21 LSC)
@@ -1349,7 +1366,7 @@ La personne astreinte commence sa première période d’affectation après le d
 à l’art. 21 LSC si l’organe d’exécution:
 a.
 
-…83
+…85
 
 b.
 
@@ -1359,7 +1376,7 @@ c.
 
 ne peut l’affecter à un établissement d’affectation approprié.
 
-Art. 39a84
+Art. 39a86
 
 Répartition des périodes d’affectation
 (art. 20 LSC)
@@ -1388,22 +1405,10 @@ de ses 27 ans.
 
 concernant, a 26 ans révolus:
 
-81
-82
 83
 84
-
-a.
-
-effectue, au cours de l’année suivant l’entrée en force de la décision
-d’admission la concernant, au moins un nombre de jours de service civil tel
-qu’il ne lui reste, au cours des années suivantes, en moyenne que 26 jours de
-service au plus à accomplir par année jusqu’à ce qu’elle atteigne la limite
-d’âge ordinaire fixée à l’art. 11 LSC;
-
-b.
-
-achève son affectation longue (art. 37) au plus tard au cours de l’année suivant l’entrée en force de la décision d’admission la concernant.
+85
+86
 
 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Abrogé par le ch. I de l’O du
 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
@@ -1417,6 +1422,18 @@ ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 487
 824.01
 
 Travail d’intérêt général
+
+a.
+
+effectue, au cours de l’année suivant l’entrée en force de la décision
+d’admission la concernant, au moins un nombre de jours de service civil tel
+qu’il ne lui reste, au cours des années suivantes, en moyenne que 26 jours de
+service au plus à accomplir par année jusqu’à ce qu’elle atteigne la limite
+d’âge ordinaire fixée à l’art. 11 LSC;
+
+b.
+
+achève son affectation longue (art. 37) au plus tard au cours de l’année suivant l’entrée en force de la décision d’admission la concernant.
 
 4 La personne astreinte qui a 26 ans révolus effectue dans l’année qui suit son retour
 
@@ -1433,9 +1450,9 @@ au plus à accomplir par année jusqu’à ce qu’elle atteigne la limite d’�
 
 Section 4
 
-Convocation et carte de légitimation du service civil85
+Convocation et carte de légitimation du service civil87
 
-Art. 4086
+Art. 4088
 
 Convocation
 (art. 22, al. 1, LSC)
@@ -1460,7 +1477,21 @@ médicales.
 
 d’exécution ne convoque pas une personne astreinte à une période
 d’affectation qui a lieu dans les trois mois qui précèdent un examen important.
-Art 40a87
+
+87
+88
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4877).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+
+824.01
+
+Service civil – O
+
+Art 40a89
 
 Convocation à des affectations spéciales et à l’aide en cas
 de catastrophe et de situation d’urgence
@@ -1470,25 +1501,7 @@ de catastrophe et de situation d’urgence
 
 ciales et à l’aide en cas de catastrophe et de situation d’urgence dès que la décision
 d’admission au service civil est entrée en force.
-2 …88
-
-85
-86
-87
-88
-
-20
-
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4877).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
-
-824.01
-
-Service civil – O
-
+2 …90
 3 Le délai de convocation est:
 
 a.
@@ -1504,7 +1517,7 @@ longue durée.
 4 L’organe d’exécution confirme immédiatement par écrit les convocations par télé-
 
 phone, par fax ou par courrier électronique.
-Art. 40b89
+Art. 40b91
 
 Décision de transfert
 (art. 7a, 21 et 22, al. 3, LSC)
@@ -1538,26 +1551,28 @@ achevée ou prolongée.
 7 L’organe d’exécution confirme immédiatement par lettre les convocations effec-
 
 tuées par téléphone, par fax ou par courrier électronique.
-Art. 4190
+
+89
+90
+91
+
+Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
+Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+
+21
+
+824.01
+Art. 4192
+
+Travail d’intérêt général
 
 Absence de convocation
 (art. 22, al. 2, LSC)
 
 La personne astreinte qui n’a pas reçu de convocation quatorze jours avant le début
 de la période d’affectation planifiée en informe immédiatement l’organe d’exécution.
-
-89
-90
-
-Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-
-21
-
-824.01
-Art. 4291
-
-Travail d’intérêt général
+Art. 4293
 
 Carte de légitimation du service civil
 (art. 22, al. 1, LSC)
@@ -1579,11 +1594,11 @@ Art. 43
 
 1 L’organe d’exécution examine l’interruption d’une période d’affectation d’office
 
-ou sur demande écrite de la personne en service ou de l’établissement d’affectation.92
+ou sur demande écrite de la personne en service ou de l’établissement d’affectation.94
 2 Il peut décider d’interrompre la période d’affectation en cours pour transférer la
 
 personne en service dans une affectation spéciale, dans une affectation d’aide en cas
-de catastrophe et de situation d’urgence ou dans un service de piquet.93
+de catastrophe et de situation d’urgence ou dans un service de piquet.95
 3 En cas d’interruption de la période d’affectation, l’organe d’exécution statue sur la
 
 date à laquelle elle prend effet. Il peut décider que l’interruption prendra effet au
@@ -1594,19 +1609,21 @@ demeure.
 d’exécution réaffecte immédiatement celle-ci, sauf lorsqu’il s’agissait d’une période
 d’affectation à l’essai.
 4bis En cas d’interruption d’une longue affectation ou d’une partie de celle-ci, la personne astreinte accomplit le solde des jours restants dans les deux années civiles au
-cours desquelles l’affectation longue doit être accomplie.94
+cours desquelles l’affectation longue doit être accomplie.96
 5 La personne astreinte, l’établissement d’affectation et les tiers ne peuvent faire
 
 valoir aucun droit à des dommages-intérêts du fait de l’interruption de la période
 d’affectation.
 
-91
 92
 93
 94
+95
+96
 
 22
 
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4877).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
@@ -1621,21 +1638,21 @@ Section 6
 
 Report de service
 
-Art. 4495
+Art. 4497
 
 Dépôt de la demande
 (art. 24 LSC)
 
 1 Une demande de report de service doit être déposée lorsqu’une obligation légale ou
 
-une convocation ne peut être exécutée. 96
+une convocation ne peut être exécutée. 98
 2 La personne astreinte et l’établissement d’affectation déposent leur demande de
 
 report de service par écrit à l’organe d’exécution.
 3 Les demandes doivent être motivées et contenir les moyens de preuve nécessaires,
 
 et mentionner à quel moment la période d’affectation en question sera exécutée.
-Art. 4597
+Art. 4599
 
 Effets de la demande
 (art. 24 LSC)
@@ -1650,11 +1667,11 @@ Motifs
 1 L’organe d’exécution peut ordonner d’office un report de service, notamment lors-
 
 que:
-a. 98 la période d’affectation prévue se révèle inexécutable ou lorsque la convocation ne peut être suivie;
+a. 100la période d’affectation prévue se révèle inexécutable ou lorsque la convocation ne peut être suivie;
 b.
 
 la personne astreinte est convoquée à une affectation spéciale, à une affectation à l’aide en cas de catastrophe et de situation d’urgence ou à un service
-de piquet.99
+de piquet.101
 
 2 Il peut accepter la demande de report présentée par un établissement d’affectation
 
@@ -1662,13 +1679,6 @@ lorsqu’elle est fondée sur des motifs importants.
 3 Il peut accepter la demande de report présentée par une personne astreinte, notam-
 
 ment lorsque celle-ci:
-
-95
-96
-97
-98
-99
-
 a.
 
 doit passer un examen important pendant la période d’affectation ou dans les
@@ -1682,14 +1692,19 @@ des inconvénients insupportables;
 c.
 
 perdrait son emploi en cas de rejet de la demande;
+
+97
+98
+
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4877).
+99
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4877).
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+100 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4877).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+101 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 
 23
 
@@ -1701,17 +1716,17 @@ Travail d’intérêt général
 n’est provisoirement pas en mesure d’accomplir la période d’affectation prévue pour des raisons de santé; l’organe d’exécution peut en l’occurrence
 ordonner un examen par un médecin-conseil;
 
-e.100 rend crédible que le rejet de la demande la mettrait elle-même, ses proches
+e.102 rend crédible que le rejet de la demande la mettrait elle-même, ses proches
 ou son employeur dans une situation extrêmement difficile.
-4 …101
+4 …103
 5 L’organe d’exécution refuse de reporter le service notamment:
 
-a.102 si la demande de la personne astreinte peut être satisfaite dans une large
+a.104 si la demande de la personne astreinte peut être satisfaite dans une large
 mesure par l’octroi d’un congé, ou
-b.103 si le report ne permet pas de garantir que la personne astreinte accomplira la
+b.105 si le report ne permet pas de garantir que la personne astreinte accomplira la
 totalité des jours de service civil ordinaire dus avant d’être libérée de
-l’obligation de servir.104
-Art. 46a105
+l’obligation de servir.106
+Art. 46a107
 
 Affectations à l’étranger planifiées
 (art. 7, 11, al. 2bis, et 24, LSC)
@@ -1724,8 +1739,8 @@ doit atteindre pour être libérée de l’obligation de servir.
 2 Il vérifie périodiquement les intentions de la personne astreinte. Si cette dernière
 
 renonce à ses intentions, il révoque le report de service et la personne astreinte
-accomplit son obligation de servir conformément à l’art. 39a.106
-Art. 47107
+accomplit son obligation de servir conformément à l’art. 39a.108
+Art. 47109
 
 Conséquences de la décision
 (art. 24 LSC)
@@ -1737,14 +1752,14 @@ les annexes.
 2 Il peut joindre une nouvelle convocation à la décision accordant le report. Il n’est
 pas lié par le délai prévu à l’art. 22 LSC.
 
-100
-101
 102
 103
 104
 105
 106
 107
+108
+109
 
 24
 
@@ -1764,7 +1779,7 @@ Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 
 Service civil – O
 
-3 Dans la décision accordant le report, il détermine également le moment où l’affectation reportée doit être rattrapée.108
+3 Dans la décision accordant le report, il détermine également le moment où l’affectation reportée doit être rattrapée.110
 4 La personne astreinte, l’établissement d’affectation et des tiers ne peuvent faire
 
 valoir aucun droit à des dommages-intérêts du fait de l’admission d’une demande de
@@ -1783,7 +1798,7 @@ sans interruption, ou celle qui est membre de l’équipage d’un navire d’un
 2 Avant son départ, elle présente à l’organe d’exécution, en temps utile et par écrit,
 
 sa demande de congé à l’étranger. L’organe d’exécution peut exiger des documents
-supplémentaires.109
+supplémentaires.111
 3 Le service civil accompli à l’étranger (art. 7 LSC) ne nécessite pas un congé au
 
 sens de l’al. 1.
@@ -1792,7 +1807,7 @@ sens de l’al. 1.
 vaille en Suisse ou y suit une formation, n’a pas besoin d’un congé à l’étranger. Elle
 indiquera son lieu de travail ou de formation en Suisse, ainsi que tout changement y
 relatif, à l’organe d’exécution. Elle déposera une demande de congé à l’étranger si
-elle met fin à son travail ou à sa formation en Suisse.110
+elle met fin à son travail ou à sa formation en Suisse.112
 5 La personne astreinte qui s’est rendue à l’étranger sans congé et veut y rester plus
 
 de douze mois dépose auprès de l’organe d’exécution une demande en vue de l’approbation rétroactive du congé à l’étranger. Jusqu’à la notification de l’autorisation,
@@ -1805,13 +1820,13 @@ Autorisation
 1 Le congé à l’étranger est accordé lorsque la personne astreinte a rempli ses obliga-
 
 tions conformément à la loi fédérale du 12 juin 1959 sur la taxe d’exemption de
-l’obligation de servir (LTEO)111.112
+l’obligation de servir (LTEO)113.114
 
-108
-109
 110
 111
 112
+113
+114
 
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4877).
@@ -1830,7 +1845,7 @@ Travail d’intérêt général
 2 En règle générale, une personne astreinte convoquée à une période d’affectation ne
 
 se verra accorder le congé à l’étranger que lorsqu’elle aura accompli son affectation
-ou lorsque l’organe d’exécution aura approuvé sa demande de report de service.113
+ou lorsque l’organe d’exécution aura approuvé sa demande de report de service.115
 3 L’organe d’exécution peut limiter la durée de l’autorisation de congé à l’étranger et
 
 joindre à l’approbation du congé une convocation pour la prochaine période d’affectation.
@@ -1846,16 +1861,16 @@ auraient dû effectuer. L’accomplissement partiel de l’école de recrues ser
 compte.
 6 L’organe d’exécution informe la personne concernée de ses obligations liées à un
 
-congé à l’étranger et communique, si nécessaire, l’autorisation de congé aux autorités du canton de domicile compétentes en matière de taxe d’exemption de l’obligation de servir. 114
+congé à l’étranger et communique, si nécessaire, l’autorisation de congé aux autorités du canton de domicile compétentes en matière de taxe d’exemption de l’obligation de servir. 116
 Art. 50
 
 Obligation de s’annoncer
-(art. 32 LSC)115
+(art. 32 LSC)117
 
 1 La personne astreinte avise l’organe d’exécution lorsqu’elle renonce à son congé à
 
 l’étranger ou le reporte. L’organe d’exécution annule le congé à l’étranger lorsqu’il
-ne débute pas dans les deux mois qui suivent le début du congé autorisé. 116
+ne débute pas dans les deux mois qui suivent le début du congé autorisé. 118
 2 La personne astreinte qui est en congé à l’étranger indique à l’organe d’exécution
 
 son domicile à l’étranger ou, lorsqu’elle n’en a pas, une adresse en Suisse pour les
@@ -1867,19 +1882,19 @@ Retour en Suisse
 
 1 La personne astreinte avise l’organe d’exécution de sa prise de domicile en Suisse
 
-dans les quatorze jours. 117
+dans les quatorze jours. 119
 
-113
-114
+115
+116
 
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4877).
-115 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4877).
-116 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4877).
 117 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4877).
+118 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4877).
+119 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4877).
 
 26
@@ -1891,7 +1906,7 @@ Service civil – O
 2 L’organe d’exécution annule le congé à l’étranger. Il en avise, si nécessaire, les
 
 autorités compétentes en matière de taxe d’exemption du canton du dernier domicile
-de la personne astreinte.118
+de la personne astreinte.120
 3 A son retour, la personne astreinte accomplit la totalité du service civil ordinaire
 
 non effectué. Lorsque le congé à l’étranger a duré plus de six ans, le total de la durée
@@ -1904,7 +1919,7 @@ l’étranger n’est pas annulée si la durée de son séjour en Suisse ne dép
 mois. Lorsque cela se justifie, l’organe d’exécution peut prolonger ce délai jusqu’à
 six mois à la demande de la personne concernée. Il communique la prolongation aux
 autorités compétentes en matière de taxe d’exemption du dernier canton de domicile
-de la personne astreinte.119
+de la personne astreinte.121
 
 Section 8
 
@@ -1935,13 +1950,13 @@ Jours de service pris en compte
 
 1 Sont pris en compte au titre de l’accomplissement du service civil ordinaire:
 
-118
-119
 120
+121
+122
 
 a.
 
-…120
+…122
 
 b.
 
@@ -1996,7 +2011,7 @@ part, pour une raison autre que la maladie ou l’accident;
 
 j.
 
-les jours de vacances au sens de l’art. 72.121
+les jours de vacances au sens de l’art. 72.123
 
 2 L’organe d’exécution ne prend en compte que les prestations qui sont accomplies
 
@@ -2005,7 +2020,7 @@ dans le cadre d’une période d’affectation à laquelle la personne en servic
 
 l’organe d’exécution prend en compte au maximum le nombre de jours chômés en se
 référant à l’annexe 2, ch. 1, indépendamment du fait qu’il ait ou non des jours fériés
-dans la période d’affectation.122
+dans la période d’affectation.124
 4 La prise en compte des jours de service s’effectue par jours entiers.
 5 La participation de la personne en service suite à une convocation, à un cours d’in-
 
@@ -2023,11 +2038,11 @@ l’accomplissement du service civil six jours au plus d’absence pour cause de
 2 Pour les périodes d’affectation plus courtes et les portions de 30 jours, l’organe
 
 d’exécution prend en compte au maximum le nombre de jours d’absence prévu à
-l’annexe 2, ch. 2.123
+l’annexe 2, ch. 2.125
 
-121
-122
 123
+124
+125
 
 28
 
@@ -2062,12 +2077,12 @@ Jours de service non pris en compte
 
 1 Ne sont pas pris en compte au titre de l’accomplissement du service civil:
 
-124
-125
+126
+127
 
 a.
 
-…124
+…126
 
 b.
 
@@ -2084,7 +2099,7 @@ personne en service a congé;
 
 e.
 
-…125
+…127
 
 f.
 
@@ -2131,7 +2146,7 @@ Travail d’intérêt général
 maladie ou d’accident pendant un congé, l’organe d’exécution prend en compte les
 jours d’incapacité de travail dans le cadre des jours d’absence au sens de l’art. 54, au
 titre de l’accomplissement du service civil.
-Art. 56a126
+Art. 56a128
 
 Vacances annuelles
 (art. 24 LSC)
@@ -2154,26 +2169,26 @@ Livret de service
 
 Art. 58
 
-(art. 24 et 79, al. 1, LSC)127
+(art. 24 et 79, al. 1, LSC)129
 
 1 L’organe d’exécution détermine les indications à inscrire dans le livret de service.
 2 Si les inscriptions du livret de service ne concordent pas avec les données du sys-
 
 tème d’information du service civil (ZIVI+), ce sont par principe celles du système
-d’information qui font foi.128
+d’information qui font foi.130
 3 Si la personne astreinte perd son livret de service, l’organe d’exécution commande
 
 un duplicata auprès de l’état-major de conduite de l’armée. La personne astreinte en
-assume les frais.129
+assume les frais.131
 4 Les frais s’élèvent à 300 francs au plus. Les services compétents peuvent renoncer
 
-à les percevoir.130
+à les percevoir.132
 
-126
-127
 128
 129
 130
+131
+132
 
 30
 
@@ -2198,23 +2213,23 @@ Statut de la personne astreinte
 Droits et devoirs en général
 Conseil et assistance
 
-(art. 26, al. 2, LSC et art. 13 LAS) 131
+(art. 26, al. 2, LSC et art. 13 LAS) 133
 
 1 A sa demande, l’organe d’exécution assiste et conseille la personne astreinte cherchant de l’aide dans ses relations avec les organes spécialisés publics ou privés.
 2 A sa demande, il conseille la personne astreinte pour les questions juridiques qui se
 
 posent en relation avec l’exécution du service civil.
-3 Au besoin, l’organe d’exécution lui rend visite à son lieu d’affectation.132
+3 Au besoin, l’organe d’exécution lui rend visite à son lieu d’affectation.134
 4 Les autorités d’aide sociale du canton de séjour sont compétentes pour le conseil et
 
 l’assistance sociale d’une personne en service qui accomplit son affectation hors de
 son canton de domicile, lorsque la visite à l’autorité d’aide sociale impliquerait que
 la personne en service soit absente plus d’un jour de travail de l’établissement
-d’affectation.133
-Art. 59a134
-Art. 60135
-Art. 60a136
-Art. 61137
+d’affectation.135
+Art. 59a136
+Art. 60137
+Art. 60a138
+Art. 61139
 
 Propagande politique et prosélytisme religieux
 (art. 27 LSC)
@@ -2230,13 +2245,13 @@ Obligations particulières découlant des affectations collectives
 
 ment et des repas collectifs, même lorsqu’elles sont accomplies en dehors des heures
 de travail.
-131
-132
 133
 134
 135
 136
 137
+138
+139
 
 Nouvelle teneur du renvoi selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le
 1er avril 2009 (RO 2009 1101).
@@ -2300,7 +2315,7 @@ Prestations en faveur de la personne en service, généralités
 
 1 Le Département fédéral de l’économie fixe le montant des prestations dues en
 
-vertu de l’art. 29 LSC.138
+vertu de l’art. 29 LSC.140
 2 La personne en service qui n’accepte pas les prestations en nature offertes par
 
 l’établissement d’affectation ne peut pas réclamer les prestations en espèces correspondantes, à l’exception des cas dans lesquels l’acceptation des prestations en nature
@@ -2313,7 +2328,7 @@ Logement
 1 L’établissement d’affectation peut refuser d’offrir un logement à la personne en
 
 service lorsque:
-138
+140
 
 32
 
@@ -2338,20 +2353,20 @@ l’art. 29, al. 2, LSC.
 Art. 67
 
 Indemnité pour les frais de déplacement
-(art. 29, al. 1, let. e, LSC)139
+(art. 29, al. 1, let. e, LSC)141
 
 1 La personne en service a droit au remboursement par l’établissement d’affectation
 
 des frais effectifs de transports publics selon justificatifs.
 1bis Si la personne en service utilise un abonnement privé, l’établissement d’affecta-
 
-tion prend en charge les frais qu’il devrait assumer dans le cadre de l’al. 1.140
+tion prend en charge les frais qu’il devrait assumer dans le cadre de l’al. 1.142
 2 La personne en service qui utilise un véhicule privé alors que l’on peut raisonna-
 
 blement exiger d’elle qu’elle utilise les transports publics ne peut prétendre à aucune
 indemnité pour les frais de déplacement. Est considérée comme raisonnablement
 exigible l’utilisation des transports publics lorsque le trajet quotidien aller et retour
-n’excède pas trois heures.141
+n’excède pas trois heures.143
 3 La personne en service a droit à une indemnité de l’établissement d’affectation
 
 lorsque l’utilisation d’un véhicule privé pour la totalité ou une partie du trajet jusqu’au lieu de travail est indispensable. L’organe d’exécution en fixe le montant.
@@ -2370,13 +2385,13 @@ charge les frais qui sont nécessaires en rapport avec l’accomplissement des t
 qu’il fournit aussi usuellement à ses propres employés. L’organe d’exécution règle
 les détails.
 
-139
+141
 
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4877).
-140 Introduit par le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998
+142 Introduit par le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998
 (RO 1998 2519).
-141 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+143 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 
 33
 
@@ -2385,25 +2400,25 @@ Art. 69
 
 Travail d’intérêt général
 
-Exclusion d’autres prestations (art. 29 LSC)142
+Exclusion d’autres prestations (art. 29 LSC)144
 
 1 Tout arrangement entre l’établissement d’affectation et la personne en service
 
-visant à étendre ou réduire les prestations prévues par l’art. 29 LSC est nul.143
+visant à étendre ou réduire les prestations prévues par l’art. 29 LSC est nul.145
 2 L’établissement d’affectation ne fournit de prestations en espèces dépassant le
 
 cadre de l’art. 29 LSC ni à la personne en service ni à ses proches, à moins qu’il ne
 s’agisse de prestations en espèces remplaçant des prestations en nature qui n’ont pas
-été touchées (art. 65, al. 2).144
+été touchées (art. 65, al. 2).146
 3 La personne en service rembourse à l’établissement d’affectation les prestations
 
 qui lui ont été versées en violation de l’al. 2, dans la mesure fixée par l’art. 64 du
-code des obligations (CO)145.
+code des obligations (CO)147.
 4 Les prestations pécuniaires que la personne en service a versées à l’établissement
 d’affectation à titre de don ou à titre analogue pendant la durée de son affectation
 doivent lui être remboursées intégralement. Toute promesse de don ou d’action
 analogue faite par la personne en service à l’établissement d’affectation dans le
-cadre du plan d’affectation ou pendant la durée de son affectation est nulle.146
+cadre du plan d’affectation ou pendant la durée de son affectation est nulle.148
 
 Art. 70
 
@@ -2417,22 +2432,22 @@ d’affectation ou par l’organe d’exécution dans la convocation.
 2 La personne en service dépose sa demande de congé par écrit et y joint les moyens
 
 de preuve éventuels.
-3 ...147
+3 ...149
 4 Elle n’est pas autorisée à prendre un congé accordé ou à le continuer si le motif de
 
-ce congé disparaît.148
+ce congé disparaît.150
 5 L’établissement d’affectation joint la demande de congé acceptée à l’annonce des
 
-jours de service destinée à l’organe d’exécution.149
+jours de service destinée à l’organe d’exécution.151
 
-142
-143
 144
 145
 146
 147
 148
 149
+150
+151
 
 34
 
@@ -2475,12 +2490,12 @@ c.
 
 en cas de naissance d’un propre enfant;
 
-d.150 pour passer un examen de formation professionnelle qui ne peut être reporté.
+d.152 pour passer un examen de formation professionnelle qui ne peut être reporté.
 2 Il lui accorde en outre un jour de congé au plus pour:
 
 a.
 
-...151
+...153
 
 b.
 
@@ -2500,10 +2515,10 @@ a.
 pour les démarches urgentes que la personne en service ne peut effectuer ni
 pendant son temps libre ni dans le cadre de l’horaire libre;
 
-b.152 pour d’autres motifs importants au cas où le refus de sa demande serait
+b.154 pour d’autres motifs importants au cas où le refus de sa demande serait
 insupportable pour la personne en service ou pour son employeur.
 4 Si l’établissement d’affectation veut accorder un congé plus long, il demande à
-l’organe d’exécution de lui en déléguer la compétence.153
+l’organe d’exécution de lui en déléguer la compétence.155
 5 Lorsque son exploitation le permet, l’établissement d’affectation peut accorder à la
 
 personne en service un congé pour la formation professionnelle ou continue à la
@@ -2517,15 +2532,15 @@ Jours de vacances
 1 Lors d’une période d’affectation ininterrompue d’au moins 180 jours, la personne
 
 en service a droit à huit jours de vacances pour les six premiers mois et à deux jours
-par mois supplémentaire.154
-2 … 155
+par mois supplémentaire.156
+2 … 157
 
-150
-151
 152
 153
 154
 155
+156
+157
 
 Introduite par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Abrogée par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
@@ -2543,12 +2558,12 @@ Travail d’intérêt général
 3 Les jours de vacances qui ne sont pas pris sont perdus sans indemnité.
 4 Si la période d’affectation ininterrompue a lieu dans plusieurs établissements
 d’affectation, la personne en service répartit ses jours de vacances en proportion du
-temps qu’elle a passé dans chacun d’eux.156
+temps qu’elle a passé dans chacun d’eux.158
 5 Si une personne astreinte veut prolonger une affectation de moins de 180 jours de
 
 façon à avoir droit à des jours de vacances et si elle veut simultanément changer
 d’établissement d’affectation, l’organe d’exécution lui accorde la prolongation seulement si les établissements d’affectation s’accordent sur la répartition des jours de
-vacances.157
+vacances.159
 Art. 73
 
 Vacances annuelles
@@ -2574,23 +2589,23 @@ Certificat de travail
 
 1 L’établissement d’affectation délivre un certificat de travail lorsque la période
 
-d’affectation a duré 26 jours ou plus.158
+d’affectation a duré 26 jours ou plus.160
 2 Il en adresse une copie à l’organe d’exécution.
 
 Section 3
 Obligations envers les autorités et l’établissement d’affectation
-Art. 75159
+Art. 75161
 
-Obligation de s’annoncer a. contrôle des données160
+Obligation de s’annoncer a. contrôle des données162
 (art. 32 LSC)
 
 1 La personne astreinte communique sans délai à l’organe d’exécution, notamment:
 
-156
-157
 158
 159
 160
+161
+162
 
 36
 
@@ -2619,9 +2634,9 @@ sa profession et ses changements d’activité professionnelle;
 
 d.
 
-…161.
+…163.
 
-2 …162
+2 …164
 3 Les personnes astreintes qui ne sont pas atteignables à l’adresse annoncée pendant
 
 plus de six mois communiquent à l’organe d’exécution une adresse en Suisse à
@@ -2643,18 +2658,18 @@ bilité d’obéir à une convocation pour raisons de santé. Elle joint à sa c
 un certificat médical.
 2 La personne en service annonce sans délai à l’établissement d’affectation toute
 
-atteinte à sa capacité de travail pour cause de maladie ou d’accident.163
+atteinte à sa capacité de travail pour cause de maladie ou d’accident.165
 3 Lorsque l’incapacité de travail dure plus d’un jour, la personne en service se pro-
 
 cure un certificat médical qu’elle remet à l’établissement d’affectation dans les trois
-jours.164 Le choix du médecin est libre.
+jours.166 Le choix du médecin est libre.
 4 L’établissement d’affectation avise immédiatement l’organe d’exécution lorsque la
 
-durée probable de l’incapacité de travail dépasse cinq jours.165
+durée probable de l’incapacité de travail dépasse cinq jours.167
 5 Il joint le certificat médical à la prochaine annonce des jours de service qu’il com-
 
 munique à l’organe d’exécution.
-Art. 76a166
+Art. 76a168
 
 c. atteinte à la santé de la personne en service
 (art. 32 LSC)
@@ -2663,24 +2678,24 @@ Au début de chaque période d’affectation, la personne en service annonce à 
 d’exécution toute atteinte à sa santé ou à sa capacité de travail. Elle joint à cette
 annonce un certificat médical.
 
-161
-162
 163
+164
+165
 
 Abrogée par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
 Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4877).
-164 Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+166 Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3461).
-165 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-166 Introduit par le ch. I de l’O du 28 sept. 1998 (RO 1998 2519). Nouvelle teneur selon le
+167 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+168 Introduit par le ch. I de l’O du 28 sept. 1998 (RO 1998 2519). Nouvelle teneur selon le
 ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 
 37
 
 824.01
-Art. 77167
+Art. 77169
 
 Travail d’intérêt général
 
@@ -2697,7 +2712,7 @@ personne astreinte collabore à l’établissement des statistiques par l’orga
 d’exécution, ainsi qu’aux mesures de contrôle de l’efficacité, de la qualité et des
 résultats.
 
-Section 4168 Cours d’introduction et de formation
+Section 4170 Cours d’introduction et de formation
 Art. 77a
 
 Cours d’introduction donné par l’organe d’exécution
@@ -2709,7 +2724,7 @@ sur leurs droits et leurs devoirs et de la manière dont s’effectue le service
 2 Il peut leur transmettre d’autres connaissances ayant un lien étroit avec le service
 
 civil et dont elles peuvent avoir besoin pour accomplir le service civil.
-3 …169
+3 …171
 
 Art. 78
 
@@ -2734,9 +2749,9 @@ les cours d’introduction, mais au maximum 833 francs par personne astreinte, s
 l’établissement d’affectation n’est pas en mesure de transmettre lui-même les
 connaissances spécifiques nécessaires.
 
-167
-168
 169
+170
+171
 
 38
 
@@ -2757,7 +2772,7 @@ parvient à l’organe d’exécution qu’après le début des cours d’introd
 4 L’organe d’exécution peut assortir de charges et de conditions la décision de pren-
 
 dre en charge les frais.
-Art. 80170
+Art. 80172
 
 Cours de formation de l’organe d’exécution
 (art. 36, al. 4, et 37, al. 1, LSC)
@@ -2822,7 +2837,7 @@ d’affectation de donner des cours d’introduction selon l’art. 78.
 
 par participant et par cours.
 
-170
+172
 
 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
 (RO 2009 1101).
@@ -2833,7 +2848,7 @@ Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er
 
 Travail d’intérêt général
 
-Art. 81171
+Art. 81173
 
 Cours de formation en soins
 (art. 36, al. 3, LSC)
@@ -2858,7 +2873,7 @@ b.
 
 qui a accompli l’école de recrues comme soldat sanitaire.
 
-Art. 81a172
+Art. 81a174
 
 Durée des cours de formation et des affectations subséquentes
 (art. 36, al. 3 et 4, LSC)
@@ -2893,11 +2908,11 @@ Frais de conception des programmes
 d’introduction ou de formation, la Confédération peut prendre en charge jusqu’à
 75 % des frais des travaux de conception du programme qui ont été effectués sans
 mandat de l’organe d’exécution.
-171
+173
 
 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
 (RO 2009 1101).
-172 Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
+174 Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
 (RO 2009 1101).
 
 40
@@ -2922,19 +2937,19 @@ Voyages gratuits pour la personne astreinte
 1 Au début et à la fin de la période d’affectation, la personne astreinte voyage gra-
 
 tuitement du lieu de son domicile ou de résidence au lieu d’affectation et retour si
-elle emprunte les transports publics.173
-2 …174
+elle emprunte les transports publics.175
+2 …176
 3 La personne en service qui n’utilise pas son logement privé durant la période
 
 d’affectation a en outre droit à un voyage hebdomadaire gratuit avec les transports
 publics du lieu de son affectation au lieu de son domicile ou de résidence et
-retour.175
+retour.177
 4 L’organe d’exécution fixe le nombre des voyages au sens de l’al. 3 en rapport avec
 
-la durée de la période d’affectation.176
-5 Sur demande, la personne en service reçoit les titres de transport nécessaires.177
+la durée de la période d’affectation.178
+5 Sur demande, la personne en service reçoit les titres de transport nécessaires.179
 
-Art. 84178
+Art. 84180
 
 Annonce et décompte
 (art. 39 LSC)
@@ -2947,12 +2962,12 @@ l’art. 83.
 
 ports publics. Un tarif réduit est appliqué.
 
-173
-174
 175
 176
 177
 178
+179
+180
 
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009
@@ -2967,7 +2982,7 @@ Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 41
 
 824.01
-Art. 85179
+Art. 85181
 
 Travail d’intérêt général
 
@@ -2987,10 +3002,10 @@ la période d’affectation.
 2 L’organe d’exécution rembourse à la personne astreinte, sur présentation des quit-
 
 tances, les frais de transport des bagages par les entreprises de transports publics si
-ces transports étaient nécessaires. Il ne prend pas en charge les frais de déménagement.180
+ces transports étaient nécessaires. Il ne prend pas en charge les frais de déménagement.182
 
-Section 6181 Equipement à titre d’identification
-Art. 86a182
+Section 6183 Equipement à titre d’identification
+Art. 86a184
 
 Identification des personnes astreintes au service civil
 (art. 40a LSC)
@@ -3024,14 +3039,14 @@ des supports écrits appropriés.
 veille à ce que les affectations de groupe puissent être identifiées en tant
 qu’affectations de service civil.
 
-179
+181
 
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4877).
-180 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-181 Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+182 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+183 Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3461).
-182 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
+184 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
 (RO 2009 1101).
 
 42
@@ -3041,7 +3056,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1e
 Service civil – O
 
 Chapitre 8
-Procédure de reconnaissance des établissements d’affectation183
+Procédure de reconnaissance des établissements d’affectation185
 Art. 87
 
 Demande
@@ -3052,24 +3067,24 @@ Demande
 requises par les art. 2 à 6 LSC.
 2 Elle joint à sa demande les documents suivants:
 
-a.184 son rapport d’activité et de gestion des deux dernières années;
-b.185 les statuts et les bases juridiques;
-c.186 un organigramme de toute l’institution et un plan des postes de travail du
+a.186 son rapport d’activité et de gestion des deux dernières années;
+b.187 les statuts et les bases juridiques;
+c.188 un organigramme de toute l’institution et un plan des postes de travail du
 secteur concerné;
-d.187 des cahiers des charges détaillés concernant toutes les tâches à assumer par
+d.189 des cahiers des charges détaillés concernant toutes les tâches à assumer par
 les personnes en service;
-e.188 une attestation de son utilité publique; sont libérées de cette obligation les
+e.190 une attestation de son utilité publique; sont libérées de cette obligation les
 institutions de droit public.
 3 Les exploitations agricoles n’ont pas à produire les documents mentionnés à l’al. 2,
 
 let. a, b et e. Elles attestent qu’elles remplissent les conditions mentionnées à l’art. 5
-ou 6.189
+ou 6.191
 4 Quiconque souhaite affecter des personnes astreintes à l’aide en cas de catastrophe
 
 et de situation d’urgence joint à sa demande une attestation des autorités locales ou
 de l’organe de direction compétent. L’attestation fournit en particulier des indications sur les dommages survenus et sur la coordination des affectations du service
 civil avec les autres moyens permettant de remédier aux dommages, ainsi qu’une
-estimation de l’ampleur de la tâche.190
+estimation de l’ampleur de la tâche.192
 5 L’institution requérante signale:
 
 a.
@@ -3084,14 +3099,14 @@ mœurs des personnes en service;
 
 c.
 
-les exigences particulières, spécifiées dans le cahier des charges de la personne en service, qui doivent être vérifiées par l’organe d’exécution.191
+les exigences particulières, spécifiées dans le cahier des charges de la personne en service, qui doivent être vérifiées par l’organe d’exécution.193
 
-183
-184
 185
 186
 187
 188
+189
+190
 
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
@@ -3100,9 +3115,9 @@ Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Introduite par le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998
 (RO 1998 2519).
-189 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-190 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-191 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
+191 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+192 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+193 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
 (RO 2009 1101).
 
 43
@@ -3113,10 +3128,10 @@ Travail d’intérêt général
 
 6 Elle exprime sa volonté de respecter, en qualité d’établissement d’affectation, les
 
-droits et obligations définis par la LSC et ses ordonnances d’exécution.192
-7 L’organe d’exécution peut exiger d’autres documents ou renseignements.193
+droits et obligations définis par la LSC et ses ordonnances d’exécution.194
+7 L’organe d’exécution peut exiger d’autres documents ou renseignements.195
 
-Art. 87a194
+Art. 87a196
 
 Dépôt de la demande par voie électronique
 (art. 41, al. 1, LSC)
@@ -3125,12 +3140,12 @@ Dépôt de la demande par voie électronique
 
 requérante peut déposer sa demande de reconnaissance par voie
 électronique. Elle confirme le dépôt de sa demande par l’envoi, en original, d’une
-déclaration prévue à l’art. 87, al. 6, signée à la main.195
+déclaration prévue à l’art. 87, al. 6, signée à la main.197
 
 2 Les demandes de modification des décisions de reconnaissance ne nécessitent pas
 
 la confirmation écrite prévue à l’al. 1.
-Art. 88196
+Art. 88198
 
 Rejet de la demande de reconnaissance lorsque la demande est suffisante
 (art. 42, al. 3, let. a, LSC)
@@ -3143,17 +3158,17 @@ des secteurs économiques de la région couverte par un centre régional.
 cahier des charges est similaire dans un établissement d’affectation comparable.
 3 S’il met en place un programme prioritaire, il peut déroger à l’al. 2.
 
-Art. 89197
+Art. 89199
 
 Reconnaissance
 (art. 42 et 43, al. 1, LSC)
 
 1 La décision de reconnaissance comporte notamment:
 
-192
-193
 194
 195
+196
+197
 
 a.
 
@@ -3184,8 +3199,8 @@ Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
 (RO 2009 1101).
-196 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-197 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+198 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+199 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 
 44
 
@@ -3203,7 +3218,7 @@ sager une participation de la Confédération aux coûts des cours d’introduct
 4 Lorsqu’une même demande concerne plusieurs institutions, chacune d’elles reçoit
 une décision.
 
-Art. 90198
+Art. 90200
 
 Reconnaissance d’une institution de la Confédération
 (art. 42 LSC)
@@ -3213,7 +3228,7 @@ Reconnaissance d’une institution de la Confédération
 d’affectation résulte d’un accord écrit avec l’organe d’exécution.
 2 Elle peut être modifiée ou révoquée par accord réciproque.
 
-Art. 91199
+Art. 91201
 
 Examen de la décision de reconnaissance
 (art. 43, al. 4, LSC)
@@ -3224,11 +3239,11 @@ répond aux conditions légales.
 2 Il peut réclamer des documents et des renseignements à l’établissement d’affec-
 
 tation.
-Art. 92200
+Art. 92202
 
 Modification et révocation de la décision de reconnaissance
 
-(art. 23, al. 1, et 43, al. 4, LSC)201
+(art. 23, al. 1, et 43, al. 4, LSC)203
 
 1 L’organe d’exécution peut modifier la décision de reconnaissance si l’établisse-
 
@@ -3244,10 +3259,10 @@ lieu dans l’établissement d’affectation pendant trois années consécutives
 seules des périodes d’affectation à l’essai ont eu lieu.
 4 Il révoque la décision de reconnaissance lorsque l’établissement d’affectation:
 
-198
-199
 200
 201
+202
+203
 
 a.
 
@@ -3271,15 +3286,15 @@ c.
 Travail d’intérêt général
 
 ne garantit plus, pour d’autres motifs, l’exécution normale du service
-civil.202
+civil.204
 
 4bis Si l’organe d’exécution est informé de circonstances qui pourraient entraîner la
 révocation de la reconnaissance, il peut révoquer les convocations à des affectations
-déjà ordonnées mais dont l’entrée en service n’a pas encore eu lieu.203
+déjà ordonnées mais dont l’entrée en service n’a pas encore eu lieu.205
 4ter L’organe
 
 d’exécution procure immédiatement une nouvelle affectation à la
-personne astreinte au service civil concernée par une révocation de la convocation.204
+personne astreinte au service civil concernée par une révocation de la convocation.206
 
 5 La révocation sera prononcée au moment où toutes les périodes d’affectation en
 
@@ -3291,7 +3306,7 @@ autorités cantonales de l’emploi et à d’autres institutions spécialisées
 
 l’al. 4, let. b ou c, peut présenter une nouvelle demande de reconnaissance en tant
 qu’établissement d’affectation au plus tôt cinq ans après l’entrée en force de la
-décision de révocation.205
+décision de révocation.207
 
 Chapitre 9
 Section 1
@@ -3299,7 +3314,7 @@ Section 1
 Statut de l’établissement d’affectation
 Rapports avec les autorités
 
-Art. 93206
+Art. 93208
 
 Inspections de l’établissement d’affectation
 (art. 44 LSC)
@@ -3320,11 +3335,11 @@ Obligation de renseigner; annonce des jours de service effectués
 les renseignements utiles en relation avec le service civil et lui remet les documents
 nécessaires. Il lui notifie sans délai tous les événements particuliers importants.
 
-202
-203
 204
 205
 206
+207
+208
 
 46
 
@@ -3344,8 +3359,8 @@ Service civil – O
 
 2 Il remet à l’organe d’exécution l’annonce des jours de service effectués le mois
 
-précédent dans les cinq jours qui suivent la fin d’une période de décompte.207
-Art. 95208
+précédent dans les cinq jours qui suivent la fin d’une période de décompte.209
+Art. 95210
 
 Montant des contributions de l’établissement d’affectation
 (art. 46, al. 1, LSC)
@@ -3358,11 +3373,11 @@ progressif fixé à l’annexe 2a. Son calcul se fonde sur le taux journalier de
 
 d’affectation ne paie qu’une demi-contribution pendant les
 26 premiers jours d’affectation.
-Art. 96209
+Art. 96211
 
 Renonciation au prélèvement des contributions
 
-(art. 46, al. 1bis, 2 et 3, LSC)210
+(art. 46, al. 1bis, 2 et 3, LSC)212
 
 1 L’organe d’exécution peut renoncer à prélever les contributions en totalité ou en
 
@@ -3373,7 +3388,7 @@ lorsque, dans un domaine d’activités d’une région concernée, l’offre de
 
 b.
 
-…211;
+…213;
 
 c.
 
@@ -3390,20 +3405,20 @@ b.
 en cas d’affectations pour lesquelles l’établissement d’affectation reçoit une
 aide financière en vertu de l’art. 47 LSC;
 
-c.212 lorsque l’établissement d’affectation est une exploitation agricole privée ou
+c.214 lorsque l’établissement d’affectation est une exploitation agricole privée ou
 une exploitation d’estivage dont le revenu ne dépasse pas 25 000 francs par
 année;
-d.213 lorsqu’il s’agit d’une affectation à l’aide en cas de catastrophe et de situation
+d.215 lorsqu’il s’agit d’une affectation à l’aide en cas de catastrophe et de situation
 d’urgence;
-e.214 lorsque l’établissement d’affectation est une institution de la Confédération.
-207
-208
+e.216 lorsque l’établissement d’affectation est une institution de la Confédération.
 209
 210
 211
 212
 213
 214
+215
+216
 
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
@@ -3434,13 +3449,13 @@ exploitations agricoles qui les constituent ont un revenu individuel ne dépassa
 
 b.
 
-lorsqu’il s’agit d’exploitations d’estivage qui comportent plusieurs exploitants privés indépendants. 215
+lorsqu’il s’agit d’exploitations d’estivage qui comportent plusieurs exploitants privés indépendants. 217
 
 4 L’organe d’exécution détermine le revenu au sens de l’al. 2, let. c et de l’al. 3,
 
 let. a, de la manière suivante: revenu imposable, taxé selon les principes de l’impôt
 fédéral direct, majoré d’un montant de 500 francs pour chaque tranche de
-10 000 francs de fortune imposable selon la dernière taxation fiscale entrée en force.216
+10 000 francs de fortune imposable selon la dernière taxation fiscale entrée en force.218
 Art. 97
 
 Aide financière en faveur des établissements d’affectation
@@ -3452,11 +3467,11 @@ pratique se situe dans le domaine d’activité de la «protection de la nature,
 l’environnement et de l’entretien du paysage», dont la réalisation revêt un intérêt
 particulier pour l’organe d’exécution, mais qui pourrait être compromise du fait que
 l’établissement d’affectation, malgré des efforts d’économies avérés, ne peut en
-assurer le financement complet.217
+assurer le financement complet.219
 2 L’établissement
 
 d’affectation présente une demande à l’organe d’exécution en
-temps utile avant le début du projet.218 La demande est adressée en deux exemplaires et comporte notamment les indications suivantes:
+temps utile avant le début du projet.220 La demande est adressée en deux exemplaires et comporte notamment les indications suivantes:
 a.
 
 une description complète du projet;
@@ -3470,21 +3485,21 @@ c.
 la démonstration que toutes les mesures supportables ont été prises pour
 diminuer les coûts;
 
-d.219 la preuve que toutes les autres sources de financement ont été envisagées et
+d.221 la preuve que toutes les autres sources de financement ont été envisagées et
 épuisées;
-e.220 un plan financier complet informant également sur les besoins financiers qui
+e.222 un plan financier complet informant également sur les besoins financiers qui
 restent à couvrir.
 3 L’organe d’exécution soumet la demande à l’examen du service compétent de la
 
 Confédération ou du canton concerné. Ce service évalue, à l’intention de l’organe
 d’exécution, la nécessité, l’opportunité et la rentabilité du projet proposé.
 
-215
-216
 217
 218
 219
 220
+221
+222
 
 48
 
@@ -3510,14 +3525,14 @@ des frais causés par la participation de personnes en service au projet.
 approuvé, au moyen d’un forfait par jour de service avec un plafonnement des coûts.
 L’aide financière ne peut pas dépasser la moitié des coûts budgétés du projet pris en
 compte. Les coûts du projet survenus avant le dépôt de la demande ne sont pas pris
-en compte.221
-6 Le paiement s’effectue sur la base des jours de service accomplis.222
+en compte.223
+6 Le paiement s’effectue sur la base des jours de service accomplis.224
 7 L’établissement
 
 d’affectation établit régulièrement à l’attention de l’organe
-d’exécution un rapport sur le déroulement du projet.223
+d’exécution un rapport sur le déroulement du projet.225
 
-Art. 97a224
+Art. 97a226
 
 Matériel remis en prêt à des établissements d’affectation
 pour leur identification
@@ -3560,10 +3575,10 @@ leur est interdit de le vendre ou de le mettre en gage.
 
 prêt.
 
-221
-222
 223
 224
+225
+226
 
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
@@ -3574,7 +3589,7 @@ Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2
 49
 
 824.01
-Art. 98225
+Art. 98227
 
 Travail d’intérêt général
 
@@ -3602,25 +3617,25 @@ Délégation à des tiers du droit de donner des instructions
 1 La délégation à des tiers du droit de donner des instructions est possible unique-
 
 ment lorsque l’affectation de la personne en service en faveur de tiers est prévue
-dans le cahier des charges.226
+dans le cahier des charges.228
 2 L’établissement d’affectation limite la délégation du droit de donner des instruc-
 
 tions à une certaine durée, à un certain lieu, à certains domaines et à certaines indications relatives aux tiers bénéficiaires. La cession complète à des tiers du droit de
-donner des instructions n’est pas autorisée.227
+donner des instructions n’est pas autorisée.229
 3 La délégation du droit de donner des instructions ne libère pas l’établissement
 
 d’affectation de ses obligations.
 4 L’établissement d’affectation répond de la manière dont les tiers usent du droit de
 
 donner des instructions qu’il leur a délégué ainsi que de leurs actes et omissions à
-l’encontre de la personne en service.228
+l’encontre de la personne en service.230
 5 Il informe la personne en service sur la mesure dans laquelle les tiers peuvent faire
 
-usage du droit de donner des instructions qui leur a été délégué.229
+usage du droit de donner des instructions qui leur a été délégué.231
 6 Les tiers bénéficiant de la délégation du droit de donner des instructions ne sont
 
-pas autorisés à le déléguer à d’autres personnes ni à d’autres institutions.230
-Art. 99a231
+pas autorisés à le déléguer à d’autres personnes ni à d’autres institutions.232
+Art. 99a233
 
 Droit de donner des instructions lors d’affectations en groupe
 (art. 26, al. 5, et 49 LSC)
@@ -3631,13 +3646,13 @@ de donner des instructions à des personnes en service appropriées.
 2 Il limite la délégation du droit de donner des instructions à une certaine durée, à un
 
 certain lieu et à certains domaines.
-225
-226
 227
 228
 229
 230
 231
+232
+233
 
 50
 
@@ -3663,7 +3678,7 @@ Transfert des droits et des obligations
 d’autres institutions adresse à l’organe d’exécution, pour chaque institution concernée, une demande remplissant les conditions de l’art. 87, al. 2 et 4.
 1bis L’organe d’exécution peut soumettre la demande pour avis aux services canto-
 
-naux de l’emploi et à d’autres institutions spécialisées.232
+naux de l’emploi et à d’autres institutions spécialisées.234
 2 L’organe d’exécution statue sur la demande dans le cadre de la procédure de recon-
 
 naissance, dans la convocation ou par une décision particulière.
@@ -3677,10 +3692,10 @@ b.
 
 aux institutions intéressées;
 
-c.233 aux institutions visées à l’al. 1bis lorsqu’elles ont donné leur avis.;
+c.235 aux institutions visées à l’al. 1bis lorsqu’elles ont donné leur avis.;
 d.
 
-…234
+…236
 
 4 L’approbation par l’organe d’exécution ne constitue pas une reconnaissance des
 
@@ -3704,9 +3719,9 @@ Demande
 
 Quiconque fait valoir un dommage au sens des dispositions de la LSC sur la responsabilité civile présente sa demande à l’organe d’exécution.
 
-232
-233
 234
+235
+236
 
 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
@@ -3725,16 +3740,16 @@ Fraude pour esquiver le service civil
 1 Quiconque, dans le dessein de se soustraire ou de soustraire un tiers, de façon
 
 permanente ou provisoire, au service civil, use de moyens destinés à tromper
-l’organe d’exécution ou d’autres autorités, est puni de l’amende.235
-2 L’infraction est punie disciplinairement si elle est de peu de gravité.236
+l’organe d’exécution ou d’autres autorités, est puni de l’amende.237
+2 L’infraction est punie disciplinairement si elle est de peu de gravité.238
 
 Chapitre 11 Astreinte au travail pour refus de servir (art. 81 CPM)
-Art. 103237
+Art. 103239
 
 Délai d’exécution de l’astreinte au travail
 (art. 11 LSC; art. 81, al. 3 à 5, CPM)
 
-1 Les personnes astreintes au travail effectuent une période d’affectation par an.238
+1 Les personnes astreintes au travail effectuent une période d’affectation par an.240
 2 Les personnes astreintes au travail qui ont été exclues de l’armée terminent leur
 
 astreinte au travail avant qu’il y ait prescription de la peine prévue par l’art. 57
@@ -3742,7 +3757,7 @@ CPM.
 3 Les personnes astreintes au travail qui n’ont pas été exclues de l’armée terminent
 
 leur astreinte dans les trois ans qui suivent l’entrée en force du jugement pénal militaire.
-Art. 104239
+Art. 104241
 
 Dispositions de la LSC ne s’appliquant pas à l’astreinte au travail
 (art. 81, al. 5, CPM)
@@ -3763,11 +3778,11 @@ la protection civile.
 astreinte au travail ne soit pas convoquée à la protection civile durant les périodes
 d’affectation de l’astreinte au travail.
 
-235
-236
 237
 238
 239
+240
+241
 
 52
 
@@ -3784,7 +3799,7 @@ Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 
 Service civil – O
 
-Art. 106240
+Art. 106242
 
 Information des autorités militaires de contrôle
 (art. 81, al. 5, CPM)
@@ -3795,7 +3810,7 @@ exclues de l’armée.
 
 ne soit pas convoquée au service militaire durant les périodes d’affectation de
 l’astreinte au travail.
-Art. 107241
+Art. 107243
 
 Libération au terme de l’astreinte au travail
 (art. 81, al. 5, CPM)
@@ -3824,7 +3839,7 @@ Moyens auxiliaires
 service civil.
 2 Il peut signer ses décisions par des moyens mécaniques.
 
-Art. 110242
+Art. 110244
 Art. 111
 
 Compétence de procéder à des essais
@@ -3836,9 +3851,9 @@ modifiée au préalable, donner la compétence à l’organe d’exécution de t
 l’exécution du service civil les modifications suivantes:
 a.
 
-240
-241
 242
+243
+244
 
 extension du champ d’application des périodes d’affectation à l’essai
 (art. 33);
@@ -3852,24 +3867,24 @@ Abrogé par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 
 Travail d’intérêt général
 
-b.243 prolongation ou réduction de la durée minimale des périodes d’affectation
+b.245 prolongation ou réduction de la durée minimale des périodes d’affectation
 (art. 37 et 38);
-c.244 élargissement des possibilités d’accomplir des périodes d’affectation de
+c.246 élargissement des possibilités d’accomplir des périodes d’affectation de
 moins de 26 jours (art. 38);
-d.245 possibilité de partager différemment l’affectation longue (art. 37);
-e.246 extension du catalogue des motifs de congé et de la durée du congé (art. 71);
-f.247 expérimentation d’autres possibilités de gérer le contrôle des données prévues par l’art. 75.
+d.247 possibilité de partager différemment l’affectation longue (art. 37);
+e.248 extension du catalogue des motifs de congé et de la durée du congé (art. 71);
+f.249 expérimentation d’autres possibilités de gérer le contrôle des données prévues par l’art. 75.
 g.
 
-…248
+…250
 
 2 Il limite la durée de validité des essais.
 
-Art. 111a249
+Art. 111a251
 
 Sommation
 (art. 79 LSC, art. 4 de la LF du 4 oct. 1974 instituant des mesures destinées
-à améliorer les finances fédérales250)
+à améliorer les finances fédérales252)
 
 1 L’organe d’exécution adresse une sommation écrite aux personnes et institutions
 
@@ -3878,7 +3893,7 @@ a été imparti.
 2 La personne ou l’institution sommée est redevable d’un émolument de 50 francs à
 l’organe d’exécution.
 
-Art. 111b251
+Art. 111b253
 
 Emoluments pour les convocations d’office
 (art. 46a LOGA)
@@ -3890,13 +3905,13 @@ tion d’office (art. 31a, al. 4).
 
 400 francs. Le tarif horaire est de 70 francs.
 
-243
-244
 245
 246
 247
 248
 249
+250
+251
 
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
@@ -3906,8 +3921,8 @@ Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Abrogée par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Introduit par le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 3083).
-250 RS 611.010
-251 Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
+252 RS 611.010
+253 Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2687).
 
 54
@@ -3916,16 +3931,16 @@ Introduit par le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 
 
 Service civil – O
 
-Art. 111c252
+Art. 111c254
 
 Applicabilité de l’ordonnance générale sur les émoluments
 (art. 46a LOGA)
 
-L’ordonnance générale du 8 septembre 2004 sur les émoluments253 s’applique, sauf
+L’ordonnance générale du 8 septembre 2004 sur les émoluments255 s’applique, sauf
 disposition particulière de la présente ordonnance.
 
 Chapitre 13 Dispositions transitoires
-Art. 112254
+Art. 112256
 
 Personnes ayant été astreintes au travail
 (art. 83, al. 3, LSC)
@@ -3937,7 +3952,7 @@ qu’elles aient ou non dépassé la limite d’âge fixée à l’art. 11, al. 
 
 2 Sont applicables les dispositions de l’art. 103.
 
-Art. 113255
+Art. 113257
 
 Affectations de personnes ayant au moins trente ans
 (art. 20 LSC)
@@ -3976,14 +3991,14 @@ les membres les plus proches de sa famille ou pour son employeur.
 tard le 31 décembre 2007.
 3 L’art. 46, al. 5, let. b, s’applique par analogie.
 
-252
+254
 
 Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2687).
-253 RS 172.041.1
-254 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
+255 RS 172.041.1
+256 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
 (RO 2009 1101).
-255 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
+257 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
 (RO 2009 1101).
 
 55
@@ -3992,7 +4007,7 @@ Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 
 
 Travail d’intérêt général
 
-Art. 114256
+Art. 114258
 
 Dispositions transitoires relatives à la modification
 du 15 octobre 2008
@@ -4012,7 +4027,7 @@ est valable tant que le report de service n’a pas été accordé.
 reconnaissance d’établissements d’affectation œuvrant dans le domaine de
 l’agriculture reste valable jusqu’à l’échéance de la durée de validité de la décision de
 reconnaissance, des contingents accordés ou du cahier des charges.
-Art. 115257
+Art. 115259
 
 Dispositions transitoires relatives à la modification du 6 mars 2009
 
@@ -4035,11 +4050,11 @@ gorie selon l’annexe 2a doit être adaptée, cet établissement d’affectatio
 de verser la contribution déterminée en fonction de la catégorie fixée jusque-là tant
 que la modification ne sera pas entrée en force.
 
-256
+258
 
 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
 (RO 2009 1101).
-257 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
+259 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
 (RO 2009 1101).
 
 56
@@ -4048,12 +4063,12 @@ Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er
 
 Service civil – O
 
-Art. 116 et 117258
-Art. 118259
-Art. 118bis 260
-Art. 118ter 261
-Art. 118quater 262
-Art. 118quinquies 263
+Art. 116 et 117260
+Art. 118261
+Art. 118bis 262
+Art. 118ter 263
+Art. 118quater 264
+Art. 118quinquies 265
 
 Chapitre 14 Entrée en vigueur
 Art. 119
@@ -4066,14 +4081,14 @@ pendice 3, ch. 5.
 2 L’appendice 3, ch. 5, entre en vigueur le 1er janvier 1997 et s’applique pour la
 première fois à l’année d’exemption de 1997.
 
-258
-259
-
 260
-
 261
+
 262
+
 263
+264
+265
 
 Abrogés par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Abrogé par le
@@ -4095,25 +4110,16 @@ Introduit par le ch. I de l’O du 15 oct. 2008 (RO 2008 4877). Abrogé par le c
 
 Travail d’intérêt général
 
-Annexe 1264
+Annexe 1266
 (art. 9, al. 1 et 3)
 
 Effectif maximal des personnes en service
 par établissement d’affectation
-Nombre d’employés
-de l’établissement
+Nombre de postes à plein Effectif maximal de personnes en Nombre de postes à plein Effectif maximal de
+temps de l’établissement service
+temps de l’établissement personnes en service
 d’affectation
-
-Effectif maximal
-de personnes en service
-
-Nombre d’employés
-de l’établissement
 d’affectation
-
-Effectif maximal
-de personnes en service
-
 jusqu’à
 
 maximum
@@ -4123,20 +4129,24 @@ jusqu’à
 maximum
 
 1
-24
-34
-45
-69
-94
+8
+17
+29
+43
+60
+80
+104
 129
-164
-204
-249
-299
-349
-409
-469
-539
+158
+190
+224
+262
+302
+345
+392
+440
+492
+547
 
 1
 2
@@ -4153,27 +4163,31 @@ maximum
 13
 14
 15
-
-609
-689
-769
-859
-949
-1039
-1139
-1239
-1349
-1459
-1579
-1699
-1829
-1959
-2099
-
 16
 17
 18
 19
+
+605
+665
+728
+795
+864
+936
+1011
+1088
+1169
+1253
+1339
+1428
+1520
+1616
+1713
+1814
+1918
+2024
+2134
+
 20
 21
 22
@@ -4185,23 +4199,31 @@ maximum
 28
 29
 30
+31
+32
+33
+34
+35
+36
+37
+38
 
-Pour les établissements de plus de 50 employés, l’effectif maximal des personnes en
-service est fixé par secteur de l’établissement d’affectation. Sont valables les mêmes
-règles que pour l’ensemble de l’établissement d’affectation.
+Pour les établissements comptant plus de 60 postes à plein temps, l’effectif maximal
+des personnes en service est fixé par secteur de l’établissement d’affectation. Les
+règles valables pour l’ensemble de l’établissement d’affectation s’appliquent.
 
-264
+266
 
 58
 
-Anciennement appendice 1. Nouvelle teneur selon le ch. III al. 1 de l’O du 5 déc. 2003
-(RO 2003 5215).
+Nouvelle teneur selon le ch. II de l'O du 23 juin 2010, en vigueur depuis le 1er août 2010
+(RO 2010 3113).
 
 824.01
 
 Service civil – O
 
-Annexe 2265
+Annexe 2267
 (art. 53, al. 3, et 54, al. 2)
 
 Jours chômés (art. 53, al. 3) et jours d’absence pour cause de
@@ -4210,7 +4232,7 @@ maladie ou d’accident (art. 54, al. 2) pris en compte
 
 2.
 
-265
+267
 
 Total des jours de service à accomplir
 (durée totale ou solde):
@@ -4298,7 +4320,7 @@ Anciennement appendice 2. Nouvelle teneur selon le ch. III al. 1 de l’O du 5 d
 
 Travail d’intérêt général
 
-Annexe 2a266
+Annexe 2a268
 (art. 95, al. 1)
 
 Montant des contributions en fonction du salaire brut
@@ -4370,7 +4392,7 @@ dès 8400.–
 *
 **
 
-266
+268
 
 60
 
@@ -4389,17 +4411,17 @@ le ch. II de l'O du 6 mars 2009, en vigueur depuis le 1er avril 2009 (RO 2009 11
 
 Service civil – O
 
-Annexe 3267
+Annexe 3269
 
 Abrogation et modification du droit en vigueur
 1. L’ordonnance du 1er juillet 1992 sur l’astreinte au travail pour les
-objecteurs de conscience (OAST)268 est abrogée.
+objecteurs de conscience (OAST)270 est abrogée.
 2. à 9. Les ordonnances ci-dessous sont modifiées comme il suit:
-...269
+...271
 
-267
-268
 269
+270
+271
 
 Anciennement appendice.
 [RO 1992 1516, 1994 3094, 1996 1477]
