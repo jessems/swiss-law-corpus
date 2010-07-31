@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1115"
 title: "VERORDNUNG zum Schulgesetz"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/88803/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/88805/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17957"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.1115
 VERORDNUNG
 zum Schulgesetz (Schulverordnung)
-(vom 22. April 1998 1 ; Stand am 1. August 2009)
+(vom 22. April 1998 1 ; Stand am 1. August 2010)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 72 des Schulgesetzes vom 2. März 1997 2 und Artikel 90
@@ -48,10 +48,10 @@ Artikel 3
 
 Bildung von Kreisschulen (Art. 4 SchG)
 
-1 Vermag eine Gemeinde kein genügendes und zweckmässiges Schulange-
+1 Vermag eine Gemeinde kein genügendes und zweckmässiges Schulan-
 
-bot einzurichten und zu erhalten, kann sie sich für das ganze Schulangebot
-oder für Teile davon mit einer oder mehreren Gemeinden zu einer Kreisschule zusammenschliessen.
+gebot einzurichten und zu erhalten, kann sie sich für das ganze Schulangebot oder für Teile davon mit einer oder mehreren Gemeinden zu einer
+Kreisschule zusammenschliessen.
 2 Kreisschulen sind als öffentlich-rechtliche Körperschaften zu begründen.
 Ihre Statuten müssen mindestens Bestimmungen enthalten über: Name und
 ___________
@@ -198,7 +198,8 @@ d) Förderungsunterricht (Art. 2 Abs. 3, Art. 7 Bst. d SchG)
 1 Schülerinnen und Schüler, die dem Unterricht in einzelnen Lernbereichen,
 
 namentlich bei Sprachen oder bei der Mathematik, nicht zu folgen vermögen, erhalten Förderungsunterricht.
-2 Fremdsprachige Schülerinnen und Schüler erhalten Deutschunterricht, soweit sich das als notwendig erweist.
+2 Fremdsprachige Schülerinnen und Schüler erhalten Deutschunterricht,
+soweit sich das als notwendig erweist.
 3 Der Schulrat bewilligt den Förderungsunterricht auf Antrag der Lehrperson
 oder gestützt auf ein Gutachten des Schulpsychologischen Dienstes. Er hat
 den Förderungsunterricht zeitlich zu begrenzen.
@@ -220,7 +221,9 @@ Fassung gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2
 
 10.1115
 b) die Durchführung von integrierten Förderungsprogrammen und individuellen Projekten im Unterricht;
-c) schulorganisatorische Massnahmen wie vorzeitige Aufnahme in den Kindergarten, frühzeitige Einschulung, Überspringen einer Schulklasse, vorzeitiger Eintritt in die Mittelschule, Dispensation in gewissen Fächern,
+c) schulorganisatorische Massnahmen wie vorzeitige Aufnahme in den
+Kindergarten, frühzeitige Einschulung, Überspringen einer Schulklasse,
+vorzeitiger Eintritt in die Mittelschule, Dispensation in gewissen Fächern,
 zeitliche Freistellung für eine Teilnahme an inner- und ausserschulischen
 Zusatzangeboten.
 2 Der Schulrat bewilligt entsprechende Gesuche auf Antrag der Eltern und
@@ -405,8 +408,7 @@ Fassung gemäss LRB vom 3. September 2008, in Kraft gesetzt auf den 1. August 20
 7
 
 10.1115
-die Unterlassung. Die Lehrperson meldet unentschuldigte Absenzen den
-Eltern und dem Schulratspräsidium, sofern der Schulrat nichts anderes bestimmt.
+die Unterlassung. Die Lehrperson meldet unentschuldigte Absenzen den Eltern und dem Schulratspräsidium, sofern der Schulrat nichts anderes bestimmt.
 4 Der Erziehungsrat erlässt nähere Bestimmungen.
 Artikel 25
 
@@ -606,8 +608,8 @@ Lehrbewilligung (Art. 53 SchG)
 
 Direktion 16 erteilt sie gestützt auf anerkannte Lehrdiplome und Studienabschlüsse.
 2 Die zuständige Direktion 17 kann Lehrpersonen, die kein anerkanntes Lehrdiplom und keinen anerkannten Studienabschluss haben, in begründeten
-Fällen trotzdem eine befristete Lehrbewilligung ausstellen, sofern die Ausbildung und die persönlichen Eigenschaften der Lehrperson Gewähr bieten für
-eine verantwortbare Schulführung.
+Fällen trotzdem eine befristete Lehrbewilligung ausstellen, sofern die Ausbildung und die persönlichen Eigenschaften der Lehrperson Gewähr bieten
+für eine verantwortbare Schulführung.
 Artikel 38 18
 
 Wahl und Anstellungsverhältnis (Art. 55 SchG)
@@ -673,7 +675,8 @@ a) im Rahmen des Lehrplanes die Lehrmethoden frei zu wählen;
 b) für ihre Schulführung durch die Schulleitung und die Schulinspektorate
 beurteilt zu werden;
 c) sich fortzubilden und beraten zu lassen;
-d) im gesetzlichen Rahmen für ihre Fortbildung finanziell unterstützt zu werden;
+d) im gesetzlichen Rahmen für ihre Fortbildung finanziell unterstützt zu
+werden;
 e) bei der Gestaltung des Schulbetriebes und bei der Weiterentwicklung der
 Schule mitzureden;
 f) durch die Schulbehörden vor ungerechtfertigten Angriffen geschützt zu
@@ -689,8 +692,7 @@ Pflichten der Lehrperson (Art. 52 ff. SchG)
 1 Die Lehrperson ist verpflichtet,
 
 a) die Schülerinnen und Schüler gemäss den Zielsetzungen des Schulgesetzes auszubilden, zu fördern und zu erziehen;
-b) den Schülerinnen und Schülern sowie allen weiteren im Schulbetrieb
-tätigen Personen Achtung und Wertschätzung entgegenzubringen;
+b) den Schülerinnen und Schülern sowie allen weiteren im Schulbetrieb tätigen Personen Achtung und Wertschätzung entgegenzubringen;
 ___________
 22
 
@@ -849,8 +851,37 @@ Artikel 49 28
 
 Kantonale Schulaufsicht (Art. 65 SchG)
 
-Die zuständige Direktion 29 beaufsichtigt die Einhaltung der gesetzlichen
+1 Die zuständige Direktion 29
+
+beaufsichtigt die Einhaltung der gesetzlichen
 Vorgaben durch die Schulen.
+2 Sie überprüft in Zusammenarbeit mit der externen Evaluation die Qualität
+und Vergleichbarkeit des Bildungsangebotes an den einzelnen Schulen und
+im Kanton als Ganzes.
+3 Der Erziehungsrat erlässt nähere Vorschriften. Er hat insbesondere dafür
+zu sorgen, dass der Schulrat, die Schulleitung, die kantonale Schulaufsicht
+und die Eltern in geeigneter Form über das Ergebnis der externen Evaluation informiert werden.
+
+___________
+28
+
+Fassung gemäss LRB vom 11. Februar 2009, in Kraft gesetzt auf den 1. August 2010
+(AB vom 20. Februar 2009).
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+
+29
+
+16
+
+10.1115
+Artikel 49a 30 Externe Evaluation
+1 Die externe Evaluation vermittelt der einzelnen Schule eine systematische,
+
+fachlich fundierte, umfassende Aussensicht ihrer jeweiligen Stärken und
+Schwächen, sowie des Entwicklungspotenzials.
+2 Die Schulen werden regelmässig extern evaluiert. Der Kanton bestimmt
+das Verfahren und trägt die Kosten, die ausserhalb der Schulen entstehen.
+3 Der Erziehungsrat erlässt nähere Vorschriften.
 10. Kapitel:
 
 RECHTSSCHUTZ
@@ -860,19 +891,6 @@ Artikel 50
 Grundsatz (Art. 68 ff. SchG)
 
 Der Rechtsschutz richtet sich nach dem Schulgesetz.
-
-___________
-28
-
-Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
-(AB vom 7. Juli 2006).
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-
-29
-
-16
-
-10.1115
 Artikel 51
 
 Rechtsschutz von Behörden (Art. 61 SchG)
@@ -884,9 +902,9 @@ b) Streitigkeiten über behördliche Zuständigkeiten und Aufgaben zwischen
 1. Gemeinderat und Schulrat;
 2. zwei oder mehreren Gemeinden;
 3. Gemeinde und Erziehungsrat;
-4. zuständige Direktion 30 und Erziehungsrat.
+4. zuständige Direktion 31 und Erziehungsrat.
 2 Der Entscheid des Regierungsrates ist endgültig. Die Bestimmungen der
-Verordnung über die Verwaltungsrechtspflege 31 gelten sinngemäss.
+Verordnung über die Verwaltungsrechtspflege 32 gelten sinngemäss.
 11. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -901,35 +919,45 @@ Artikel 53
 
 Aufhebung bisherigen Rechts
 
-Die Schulordnung des Kantons Uri vom 21. April 1971 32 wird aufgehoben.
+Die Schulordnung des Kantons Uri vom 21. April 1971 33 wird aufgehoben.
+___________
+30
+
+Eingefügt durch LRB vom 11. Februar 2009, in Kraft gesetzt auf den 1. August 2010
+(AB vom 20. Februar 2009).
+31
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+32
+RB 2.2345
+33
+RB 10.1111
+
+17
+
+10.1115
 Artikel 54
 ...
 
 Änderung bisherigen Rechts
 
-33
+34
 
 Artikel 55
 
 Inkrafttreten
 
-Diese Verordnung untersteht dem fakultativen Referendum. Der Regierungsrat bestimmt, wann sie in Kraft tritt 34 . Er kann sie schrittweise in Kraft
+Diese Verordnung untersteht dem fakultativen Referendum. Der Regierungsrat bestimmt, wann sie in Kraft tritt 35 . Er kann sie schrittweise in Kraft
 setzen.
 
 Im Namen des Landrates
 Die Präsidentin: Maria Baumann
 Der Kanzleidirektor: Dr. Peter Huber
+
 ___________
-30
-
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-RB 2.2345
-32
-RB 10.1111
-33
-Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
 34
-Vom Regierungsrat in Kraft gesetzt am 1. August 1998 (AB vom 28. August 1998).
-31
+35
 
-17
+Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
+Vom Regierungsrat in Kraft gesetzt auf den 1. August 1998 (AB vom 28. August 1998).
+
+18
