@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/126804/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/126827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -561,7 +561,7 @@ gültig (bis 31. 12. 2005)]
 20. Verordnung vom 6. Juli 1988 über die Ausbildungsbeiträge (Stipendienverordnung) [Aufgehoben
 durch V vom 5. 4. 2006 über die Ausbildungsbeiträge, BSG 438.312]
 
-21. Reglement vom 3. November 1931 für die Stiftung de Harries [BSG 438.513]
+21. Reglement vom 3. November 1931 für die Stiftung de Harries [Aufgehoben durch BAG 10–77]
 22. Verordnung vom 22. August 2001 über den Finanz- und Lastenausgleich (FILAV) [BSG 631.111]
 23. Kantonale Waldverordnung vom 29. Oktober 1997 (KWaV) [BSG 921.111]
 Art. 19
@@ -607,8 +607,10 @@ Amt für Kindergarten, Volksschule und Beratung
 5. 2008]
 
 2.6 Commission de l'Ecole cantonale de langue française de Berne [Fassung vom 28. 5. 2008]
-2.7 ... [Aufgehoben am 28. 5. 2008]
-2.8 ... [Aufgehoben am 5. 3. 2008]
+2.7 Commission des congés de formation pour la partie francophone du canton [Fassung vom 3. 3.
+2010]
+
+2.8 Kommission für Bildungsurlaube für den deutschsprachigen Kantonsteil [Fassung vom 3. 3. 2010]
 2.9 ... [Aufgehoben am 28. 5. 2008]
 2.10 ... [Aufgehoben am 28. 3. 2007]
 2.11 ... [Aufgehoben am 28. 3. 2007]
@@ -654,11 +656,11 @@ Mittelschul- und Berufsbildungsamt
 3.35 Schulrat [Fassung vom 7. 11. 2007] für das Berufs- und Weiterbildungszentrum Lyss
 3.36 Schulrat [Fassung vom 7. 11. 2007] für die Gewerblich-Industrielle Berufsschule Thun
 3.37 Schulrat [Fassung vom 7. 11. 2007] für die Schlossbergschule Spiez [Fassung vom 9. 11. 2005]
-3.38 Conseil d’école [Fassung vom 7. 11. 2007] du Centre professionnel artisanal et industriel du Jura
+3.38 Conseil d'école [Fassung vom 7. 11. 2007] du Centre professionnel artisanal et industriel du Jura
 bernois
-3.39 Conseil d’école [Fassung vom 7. 11. 2007] du Centre professionnel commercial du Jura bernois
-3.40 Conseil d’école [Fassung vom 7. 11. 2007] de l'école supérieure de commerce de La Neuveville
-3.41 Conseil d’école [Fassung vom 7. 11. 2007] de l'école supérieure de commerce de St-Imier
+3.39 Conseil d'école [Fassung vom 7. 11. 2007] du Centre professionnel commercial du Jura bernois
+3.40 Conseil d'école [Fassung vom 7. 11. 2007] de l'école supérieure de commerce de La Neuveville
+3.41 Conseil d'école [Fassung vom 7. 11. 2007] de l'école supérieure de commerce de St-Imier
 3.42 Kantonale Prüfungskommission Oberland - KPK I
 3.43 Kantonale Prüfungskommission Bern-Mittelland - KPK II
 3.44 Kantonale Prüfungskommission Emmental/Oberaargau - KPK III
@@ -668,7 +670,10 @@ bernois
 3.48 ... [Aufgehoben am 9. 11. 2005]
 –
 3.75
-4. Amt für Hochschulen
+4.
+
+Amt für Hochschulen
+
 4.1 Kirchlich-theologische Maturitätskommission [Fassung vom 5. 3. 2008]
 4.2 Koordinationskonferenz Universität - Erziehungsdirektion - BEDUNI
 4.3 Koordinationskonferenz Berner Fachhochschule – Erziehungsdirektion BEFHERZ [Fassung vom
@@ -677,16 +682,14 @@ bernois
 4.4 Koordinationskonferenz Pädagogische Hochschule – Erziehungsdirektion PÄDHERZ [Fassung
 vom 5. 3. 2008]
 
-4.5 Commission des congés de formation pour la partie francophone du canton [Fassung vom 5. 3.
-2008]
-
-4.6 Kommission für Bildungsurlaube für den deutschsprachigen Kantonsteil [Fassung vom 5. 3. 2008]
+4.5 ... [Aufgehoben am 3. 3. 2010]
+4.6 ... [Aufgehoben am 3. 3. 2010]
 4.7– ... [Aufgehoben am 28. 3. 2007]
 4.11
 4.12 ... [Aufgehoben am 30. 6. 2004]
 4.13 ... [Aufgehoben am 30. 6. 2004]
-
 4.14 ... [Aufgehoben am 28. 3. 2007]
+
 4.15 ... [Aufgehoben am 28. 3. 2007]
 4.16 ... [Aufgehoben am 30. 6. 2004]
 bis
@@ -738,8 +741,8 @@ BAG 03–88, in Kraft am 1. 1. 2004
 über die Aufnahmen und Promotionen an den kantonalen Fachmittelschulen mit Fachmaturität , BAG 04–
 54 (Art. 27), in Kraft am 1. 8. 2004
 30.6.2004 V
-
 BAG 04–55, in Kraft am 1. 9. 2004 bzw. 1. 1. 2005
+
 IV.
 1. Die Änderungen des Artikels 9 Absatz 1 Buchstaben v und w, des Artikels 11 Absatz 1
 Buchstaben e und f, des Anhangs II Ziffern 1.1 und 3.75 sowie Abschnitt II, Ziffer 8 treten am 1.
@@ -766,3 +769,5 @@ Mittelschulverordnung, BAG 08–9 (Art. 93), in Kraft am 1. 8. 2008
 Volksschulverordnung, BAG 08–63 (Art. 29), in Kraft am 1. 8. 2008
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+3.3.2010 V
+über die Anstellung der Lehrkräfte, BAG 10–27 (II.), in Kraft am 1. 8. 2010
