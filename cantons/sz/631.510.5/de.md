@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.510.5"
 title: "Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/85162/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/85163/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17272"
 format: "pdf"
 ---
@@ -31,11 +31,11 @@ an der Pädagogischen Hochschule Zentralschweiz (PHZ), die Zuständigkeiten für
 Studienentscheide sowie die Modalitäten von Promotions- und Prüfungsverfahren.
 2
 Das Reglement gilt für die folgenden Ausbildungsgänge:
-a) Ausbildung zur Lehrperson für den Kindergarten und die Unterstufe der
-Primarschule,
-b) Ausbildung zur Lehrperson für die Primarschule,
-c) Ausbildung zur Lehrperson für die Sekundarstufe I,
-d) Ausbildung zum Lehrdiplom in Schulischer Heilpädagogik.
+a) Ausbildung zur Lehrperson für den Kindergarten und die Unterstufe der Primarschule
+b) Ausbildung zur Lehrperson der Primarschule,
+c) Ausbildung zur Lehrperson der Sekundarstufe I.
+d) Ausbildung zum Lehrdiplom in Schulischer Heilpädagogik,
+e) Studienprogramm Sekundarstufe II.
 
 Art. 2 6
 
@@ -58,16 +58,17 @@ Art. 3
 Leistungsbeurteilungen und -bewertungen
 
 Die Studienleistungen werden unter Vorbehalt von Abs. 2 mit den Qualifikationen “bestanden“ oder "nicht bestanden" beurteilt. Sie können nach der Bewertungsskala im European Credit Transfer System (ECTS) bewertet werden.
-2
-Die Bachelor- und die Masterprüfung sowie die Bachelor- und die Masterarbeit
-sind in jedem Fall nach der Bewertungsskala im ECTS zu bewerten.
+
 1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 1
 
 631.510.5
+Die Bachelor- und die Masterprüfung sowie die Bachelor- und die Masterarbeit
+sind in jedem Fall nach der Bewertungsskala im ECTS zu bewerten.
+3
 Die Bewertung nach der Bewertungsskala im ECTS bemisst sich nach folgenden Standards:
 A
 Hervorragend:
@@ -83,7 +84,7 @@ grundlegenden Fehlern
 D
 Befriedigend:
 mittelmässig, jedoch deutliche Mängel
-3
+2
 
 E
 FX
@@ -102,7 +103,6 @@ ECTS-Punkte
 
 Die Anzahl ECTS-Punkte für jedes Qualifikationselement, für jedes Bachelorund Masterprüfungselement sowie für die Bachelor- und die Masterarbeit ist im
 jeweiligen Studienplan festgelegt.
-
 II. Organe
 Art. 5
 
@@ -150,8 +150,9 @@ Art. 9 8
 Prüfungskommission
 
 Das Rektorat jeder Teilschule setzt eine Prüfungskommission ein, die aus vier
-bis sechs Mitgliedern besteht und sich aus der Rektorin oder dem Rektor der
-Teilschule, Vertreterinnen und Vertretern der verschiedenen Ausbildungsbereiche sowie mindestens einer Vertreterin oder einem Vertreter einer anderen Teilschule zusammensetzt.
+bis acht Mitgliedern besteht und sich aus der Rektorin oder dem Rektor der Teilschule, Vertreterinnen und Vertretern der verschiedenen Ausbildungsbereiche
+sowie mindestens einer Vertreterin oder einem Vertreter einer anderen Teilschule
+zusammensetzt.
 2
 Sie entscheidet
 a) am Ende des Grundstudiums über die Zulassung zum Hauptstudium,
@@ -174,7 +175,7 @@ Sie beurteilen oder bewerten im Einvernehmen mit den Fachexpertinnen und
 -experten die von den Studierenden erbrachten Leistungen. Bei Uneinigkeit
 entscheiden die Fachexpertinnen und -experten.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 3
 
@@ -207,21 +208,14 @@ Die Studierenden führen eine Lern- und Leistungsdokumentation.
 
 Art. 13 11
 
-Schlussprüfungen
-
-Die Ausbildungen zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe werden mit der Bachelorprüfung, die Ausbildungen zur Lehrperson für
-die Sekundarstufe I und zur Lehrperson in Schulischer Heilpädagogik mit der
-Masterprüfung abgeschlossen.
-Art. 14
-
-Grundsatz
+Grundstudium
 
 Im Rahmen des stufenübergreifenden Grundstudiums wird
 a) die berufsspezifische Eignung für das Studium und für den Beruf abgeklärt
 (Eignungsabklärung) und
 b) im Rahmen der Akzessmodule die richtige Stufen- und Fachwahl bezüglich
 des Hauptstudiums sichergestellt.
-Art. 15
+Art. 14 12
 
 Bestehen von Modulen und Eignungsabklärung
 
@@ -229,17 +223,23 @@ Module und Eignungsabklärung sind bestanden, wenn die für die einzelnen
 Module und die Eignungsabklärung festgelegten Anforderungen erfüllt sind.
 2
 Die Direktionskonferenz erlässt Richtlinien betreffend die Wiederholung nicht
-bestandener Module, die vom Konkordatsrat zu genehmigen sind. Die Prüfungskommission legt auf der Grundlage der Richtlinien die Wiederholungsauflagen
-für jede Studierende und jeden Studierenden fest.
+bestandener Module, die vom Konkordatsrat zu genehmigen sind. Die Prüfungskommission legt auf der Grundlage der Richtlinien die Wiederholungsauflagen für
+jede Studierende und jeden Studierenden fest.
 3
 Wird die Eignungsabklärung nicht bestanden, muss das Mentorat des Grundjahrs wiederholt werden.
 1
 
+Art. 15 13
+
+Schlussprüfungen der Studiengänge
+
+Die Ausbildungen zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe werden mit der Bachelorprüfung, die Ausbildungen zur Lehrperson für die
+Sekundarstufe I und zur Lehrperson in Schulischer Heilpädagogik mit der Masterprüfung abgeschlossen.
 4
 
 631.510.5
 
-2. Bachelorprüfung bei der Ausbildung zur Lehrperson der Sekundarstufe I 12
+2. Bachelorprüfung bei der Ausbildung zur Lehrperson der Sekundarstufe I 14
 Art. 16
 
 Grundsatz
@@ -263,7 +263,7 @@ ist bestanden, wenn sämtliche Prüfungen mindestens mit dem Leistungswert E
 gemäss der ECTS-Skala bewertet werden. In Zweifelsfällen können bei der Bewertung die Leistungen in den einzelnen Modulen während der Ausbildung
 berücksichtigt werden.
 
-3. Bachelor- und Masterprüfung bei Studienabschluss 13
+3. Bachelor- und Masterprüfung bei Studienabschluss 15
 Art. 18
 
 Zulassung zur Bachelor- oder Masterprüfung
@@ -273,7 +273,7 @@ a) wer die bis zum Zeitpunkt der Anmeldung vorgeschriebenen Module im
 Rahmen der Ausbildung erfolgreich absolviert,
 b) sich fristgerecht angemeldet und
 c) die festgelegte Prüfungsgebühr bezahlt hat.
-Art. 19 14
+Art. 19 16
 
 Bachelor- oder Masterarbeit
 
@@ -294,12 +294,12 @@ oder neu erarbeitet werden. Eine nicht fristgerecht eingereichte Bachelor- oder
 Masterarbeit gilt als nicht bestanden.
 1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 5
 
 631.510.5
-Art. 20 15
+Art. 20 17
 
 Bachelor- oder Masterprüfung
 
@@ -329,7 +329,7 @@ Bestehen der Bachelor- oder Masterprüfung
 Die Bachelor- oder Masterprüfung ist bestanden, wenn sämtliche Prüfungen und
 die Bachelor- oder Masterarbeit mindestens mit dem Leistungswert E gemäss
 der ECTS-Skala bewertet werden.
-Art. 22 16
+Art. 22 18
 
 Diplom, Diplomzusatz und Diplomzeugnis
 
@@ -338,7 +338,7 @@ Studiengang der Pädagogischen Hochschule Zentralschweiz und die damit verbunden
 des Konkordatsrats, der Direktorin oder dem Direktor der PHZ und von der Rektorin oder dem Rektor der Teilschule unterzeichnet.
 2
 Der mit dem Diplom verliehene Titel richtet sich nach den massgebenden
-Anerkennungsreglementen17 sowie dem Titelreglement18 der Schweizerischen
+Anerkennungsreglementen19 sowie dem Titelreglement20 der Schweizerischen
 Konferenz der kantonalen Erziehungsdirektoren (EDK).
 3
 Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
@@ -353,7 +353,18 @@ c) eine Bescheinigung über das absolvierte Spezialisierungsstudium.
 6
 
 631.510.5
-IV. Schlussbestimmungen
+IV. Studienprogramm Sekundarstufe II 21
+Art. 22bis 22
+1
+Im Rahmen des Studienprogramms Sekundarstufe II führt die PHZ auf der
+Basis einer Vereinbarung für Hochschulen, welche Ausbildungen von Lehrpersonen für die Sekundarstufe II anbieten, bestimmte pädagogisch-didaktische Teilmodule zu Handen der Gesamtausbildung durch.
+2
+Die übertragenen Module werden von der PHZ in eigener Verantwortung und
+gestützt auf das für die PHZ geltende Ausbildungsrecht durchgeführt und bewertet.
+3
+Das Studienprogramm Sekundarstufe II ist organisatorisch der Leitung des
+Studiengangs Sekundarstufe I zugeordnet.
+
 Art. 23
 
 Wiederholung
@@ -396,7 +407,12 @@ wichtigen Gründen nicht antreten oder vollenden kann, hat die verantwortliche
 Dozentin oder den verantwortlichen Dozenten des Moduls umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen.
 1
 
-Art. 27 19
+SRSZ 1.2.2011
+
+7
+
+631.510.5
+Art. 27 23
 
 Rechtsmittel
 
@@ -406,80 +422,94 @@ Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972
 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und
 begründet Verwaltungsbeschwerde geführt werden.
 2
+Die Rechtsmittelbefugnis gegen Entscheide in Modulen, die gestützt auf Artikel
+22bis für die Universität Luzern durchgeführt werden, richtet sich nach § 24 der
+Studien- und Prüfungsordnung (SPO) der Universität Luzern für den Studiengang
+Master of Arts in Religionslehre mit Lehrdiplom für Maturitätsschulen im Schulfach Religionslehre (MA Religionslehre).
+3
 Die Beschwerdefrist beträgt 30 Tage.
 
-Art. 27bis 20
+Art. 27bis 24
 
 Übergangsregelung
 
 Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen gilt bis
 und mit denjenigen Ausbildungen, die im Studienjahr 2007/2008 beginnen,
 kantonal luzernisches Recht.
-SRSZ 1.2.2010
-
-7
-
-631.510.5
 Art. 28
 
 Inkrafttreten
 
-Dieses Reglement tritt am 1. August 2006 in Kraft.21 Es ist zu veröffentlichen.
-Mit dem Inkrafttreten dieses Reglement wird das Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz vom 6. Februar 200422 aufgehoben.
+Dieses Reglement tritt am 1. August 2006 in Kraft.25 Es ist zu veröffentlichen.
+Mit dem Inkrafttreten dieses Reglement wird das Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz vom 6. Februar 200426 aufgehoben.
 
 1
 2
 
 1
-
-GS 21-86 mit Änderungen vom 4. Juli 2007 (GS 21-137) und vom 18. Dezember 2008..
+GS 21-86 mit Änderungen vom 4. Juli 2007 (GS 21-137), vom 18. Dezember 2008 (GS 2257) und vom 2. Juli 2010 (GS 22-112).
+2
 Fassung vom 4. Juli 2007.
 3
 SRSZ 631.510.1.
 4
 SRSZ 631.510.2.
 5
-Abs. 2 in der Fassung vom 4. Juli 2007.
+Abs. 2 in der Fassung vom 2. Juli 2010.
 6
 Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 4. Juli 2007; bisheriger Abs. 2 wird zu
 Abs. 3.
 7
 Fassung vom 4. Juli 2007.
 8
-Abs. 1 in der Fassung vom 18. Dezember 2008.
+Abs. 1 in der Fassung vom 2. Juli 2010.
 9
 Abs. 2 in der Fassung vom 18. Dezember 2008.
 10
 Abs. 1 in der Fassung vom 18. Dezember 2008.
 11
-Fassung vom 4. Juli 2007.
+Fassung vom 2. Juli 2010.
 12
-Neu nummeriert in der Fassung vom 4. Juli 2007; Untertitel vor Art. 14 aufgehoben.
+Fassung vom 2. Juli 2010.
 13
-Neu nummeriert in der Fassung vom 4. Juli 2007; Untertitel vor Art. 14 aufgehoben.
+Fassung vom 2. Juli 2010.
 14
-Abs. 2 und 3 in der Fassung vom 4. Juli 2007.
+Neu nummeriert in der Fassung vom 4. Juli 2007; Untertitel vor Art. 14 aufgehoben.
 15
-Abs. 1 in der Fassung vom 4. Juli 2007.
+Neu nummeriert in der Fassung vom 4. Juli 2007; Untertitel vor Art. 14 aufgehoben.
 16
-Abs. 1 in der Fassung vom 4. Juli 2007.
+Abs. 2 und 3 in der Fassung vom 4. Juli 2007.
 17
+Abs. 1 in der Fassung vom 4. Juli 2007.
+18
+Abs. 1 in der Fassung vom 4. Juli 2007.
+
+8
+
+631.510.5
+19
 Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und
 der Primarstufe vom 10. Juni 1999 (Ziffer 4.3.2.3. Erlasssammlung der EDK); Reglement über
 die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August
 1999 (Ziffer 4.3.2. 4. Erlasssammlung der EDK).
-18
+20
 Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der
 Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 (Ziffer 4.3.2.6. Erlasssammlung der EDK).
-19
-Abs. 2 in der Fassung vom 18. Dezember 2008.
-20
-Neu eingefügt am 4. Juli 2007.
 21
-Abl 2006 1534. Inkrafttreten der Änderungen: vom 4. Juli 2007 am 1. August 2007 (Abl
-2007 1410) und vom 18. Dezember 2008 am 1. Januar 2009 (Abl 2009 386).
+Fassung vom 2. Juli 2010.
 22
+Neu eingefügt am 2. Juli 2010.
+23
+Abs. 2 und 3 (neu) in der Fassung vom 2. Juli 2010.
+24
+Neu eingefügt am 4. Juli 2007.
+25
+Abl 2006 1534. Inkrafttreten der Änderungen: vom 4. Juli 2007 am 1. August 2007 (Abl
+2007 1410) vom 18. Dezember 2008 am 1. Januar 2009 (Abl 2009 386) und vom 2. Juli 2010
+am 1. August 2010.
+26
 GS 20-512.
-2
 
-8
+SRSZ 1.2.2011
+
+9
