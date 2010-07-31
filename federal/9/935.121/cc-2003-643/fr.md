@@ -4,16 +4,18 @@ sr: "935.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/643"
 title: "Ordonnance du 26 novembre 2003 relative à la loi fédérale sur l'encouragement du secteur de l'hébergement"
 lang: "fr"
-version: "2003-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/643/20031215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-643-20031215-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/643/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-643-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-935.121
 Ordonnance
-relative à la loi fédérale sur l’encouragement du secteur
-de l’hébergement
-du 26 novembre 2003 (Etat le 9 décembre 2003)
+relative à la loi fédérale sur l’encouragement
+du secteur de l’hébergement
+
+935.121
+
+du 26 novembre 2003 (Etat le 1er août 2010)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 20 juin 2003 sur l’encouragement du secteur de l’hébergement
@@ -24,9 +26,8 @@ Art. 1
 Secteur de l’hébergement
 
 Le secteur de l’hébergement, au sens l’art. 1, al. 1, de la loi, comprend les hôtels, les
-auberges, les motels et les établissements d’hébergement de la parahôtellerie,
-comme les auberges de jeunesse, les centres de vacances pour familles et d’autres
-formes d’hébergement similaires.
+auberges, les motels et les établissements d’hébergement de la parahôtellerie, comme les auberges de jeunesse, les centres de vacances pour familles et d’autres formes
+d’hébergement similaires.
 Art. 2
 
 Régions bénéficiaires
@@ -87,7 +88,7 @@ Art. 6
 
 Pertes sur prêts
 
-1 Le Secrétariat d’Etat à l’économie (seco) décide, en accord avec l’Administration
+1 Le Secrétariat d’Etat à l’économie (SECO) décide, en accord avec l’Administration
 
 fédérale des finances, de la reprise par la Confédération des pertes sur prêts, conformément à l’art. 14, al. 3, de la loi.
 2 Les pertes sur prêts endossées par la Confédération sont déduites de sa créance en-
@@ -121,17 +122,20 @@ du Conseil fédéral. Cette approbation doit être demandée avant que l’assem
 3 L’administration est l’organe chargé de gérer les affaires de la société. Elle accorde
 
 au Département fédéral de l’économie (département) un droit de regard dans les affaires de la société et lui remet ses rapports annuels.
-4 Une société fiduciaire qualifiée et indépendante est désignée comme organe de
-
-contrôle. Elle est nommée par l’assemblée générale, en accord avec le département.
 
 2
 
-Encouragement du secteur de l'hébergement - O
-
-Art. 9
+Encouragement du secteur de l’hébergement. O
 
 935.121
+
+4 Une société fiduciaire qualifiée et indépendante est désignée comme organe de
+
+contrôle. Elle est nommée par l’assemblée générale, en accord avec le département.
+5 Le personnel de la société est engagé sur la base d’un contrat soumis au code des
+
+obligations2.3
+Art. 9
 
 Administration
 
@@ -184,27 +188,39 @@ Art. 11
 Exécution
 
 Le département est chargé de l’exécution.
+
+2
+3
+
+RS 220
+Introduit par le ch. 8 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3175).
+
+3
+
+935.121
 Art. 12
+
+Services
 
 Abrogation du droit en vigueur
 
-L'ordonnance d’exécution du 23 décembre 1966 de la loi fédérale sur l’encouragement du crédit à l’hôtellerie et aux stations de villégiature2 est abrogée.
+L'ordonnance d’exécution du 23 décembre 1966 de la loi fédérale sur l’encouragement du crédit à l’hôtellerie et aux stations de villégiature4 est abrogée.
 Art. 13
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 décembre 2003.
 
-2
+4
+
+4
 
 [RO 1966 1723, 1976 71, 1978 1717, 1993 1789, 2000 187 art. 22 al. 1 ch. 24]
 
-3
+Encouragement du secteur de l’hébergement. O
 
 935.121
-
-Services
-
 Annexe
 
 Régions bénéficiaires
@@ -261,11 +277,11 @@ Dans le canton de Fribourg:
 – les communes de Bulle, Cerniat, Charmey, Châtel-Saint-Denis, Châtelsur-Montsalvens, Crésuz, Estavayer-le-Lac, Fribourg, Gruyères, HautIntyamon, Bellegarde, Meyriez, Muntelier, Morat, Planfayon et Romont;
 – les communes riveraines des lacs de la Gruyère, de Morat et de Neuchâtel.
 
-4
-
-Encouragement du secteur de l'hébergement - O
+5
 
 935.121
+
+Services
 
 10.
 
@@ -342,10 +358,4 @@ Dans le canton du Jura:
 – les régions des Franches-Montagnes, du Clos du Doubs et de La Baroche;
 – les communes de Saint-Ursanne et Porrentruy.
 
-5
-
-935.121
-
 6
-
-Services
