@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "409"
 title: "Verordnung über die Sonderschulung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/180878/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/180880/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32107"
 format: "pdf"
 ---
@@ -32,16 +32,16 @@ G 2007 506
 
 Änderungen
 
-Tabelle (18KB)
+Tabelle (35KB)
 
 Rechtstext
 
 HTML
 
-PDF (133KB)
+PDF (134KB)
 
-Tabelle der Änderungen der Verordnung über die Sonderschulung vom 11. Dezember 2007 (G
-2007 506)
+Tabelle der Änderungen der Verordnung über die Sonderschulung vom 11. Dezember 2007
+(G 2007 506)
 Nr. der
 Änderung
 
@@ -63,20 +63,25 @@ Art der
 Änderung
 
 1.
+2.
 
+Änderung
 Änderung
 
 1. 7. 08
+27. 4. 10
 
+—
 —
 
 G 2008 322
+G 2010 81
 
 §§ 20, 23, 25, 29
+Ingress, § 31
 
 geändert
-
-1
+geändert
 
 SRL Nr. 409
 Verordnung
@@ -84,7 +89,8 @@ Verordnung
 vom 11. Dezember 2007*
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 7 Absatz 3 des Gesetzes über die Volksschulbildung vom 22. März 19991,
+gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März
+19991,2
 auf Antrag des Bildungs- und Kulturdepartementes,
 beschliesst:
 
@@ -101,14 +107,17 @@ d. sonderpädagogischer Einzelunterricht und psychotherapeutische Massnahmen.
 §2
 
 Sonderschulen
+
 Als Sonderschulen gelten
 a. Sonderkindergärten,
 b. Sonderschulen und Sonderschulheime von Kanton und Gemeinden,
 c. private Sonderschulen und Sonderschulheime.
-
 * G 2007 506
 1
 SRL Nr. 400a
+2
+Fassung des Ingresses gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010
+(G 2010 81).
 
 2
 
@@ -350,7 +359,7 @@ Nach Abschluss der Abklärung stellt der schulpsychologische Dienst, wenn mögli
 Übereinstimmung mit den Erziehungsberechtigten, den Antrag für Sonderschulungsmassnahmen an die Dienststelle Volksschulbildung.
 4
 
-Im Vorschulbereich kann die Abklärung auch von heilpädagogischen Früherzieherinnen und -erziehern vorgenommen werden.2
+Im Vorschulbereich kann die Abklärung auch von heilpädagogischen Früherzieherinnen und -erziehern vorgenommen werden.3
 
 § 21
 
@@ -385,7 +394,7 @@ g. Verhaltensbehinderung
 8
 1
 
-2
+3
 
 Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 322).
 
@@ -475,7 +484,7 @@ Die zuständige Schulleitung kann für die einzelnen Klassen die Pensen unter de
 Durchschnitt eingehalten werden.
 5
 
-…3
+…4
 
 VI. Rahmenbedingungen bei integrierter Sonderschulung
 § 24
@@ -490,7 +499,7 @@ Voraussetzungen bei den Regelklassen
 
 1
 
-Regelklassen, in denen behinderte Lernende mit einer individuellen Verfügung integrativ geschult werden, dürfen nicht mehr als 18 Lernende umfassen.4
+Regelklassen, in denen behinderte Lernende mit einer individuellen Verfügung integrativ geschult werden, dürfen nicht mehr als 18 Lernende umfassen.5
 2
 
 Werden mehrere behinderte Lernende in einer Regelklasse geschult, so werden ihr pro
@@ -498,7 +507,7 @@ behindertes Kind zwei Lernende an den Gesamtklassenbestand angerechnet.
 3
 
 Kann der maximale Klassenbestand nicht eingehalten werden, wird die Lektionenzahl
-pro behindertes Kind um zwei Lektionen erhöht.5
+pro behindertes Kind um zwei Lektionen erhöht.6
 
 VII. Rechnungsführung
 § 26
@@ -507,9 +516,9 @@ Kostenrahmen und Kostenrechnung
 
 1
 
-Die Trägerschaft hat für jede von ihr geführte anerkannte soziale Einrichtung eine Kostenrechnung zu führen, welche die Richtlinien des Vorstandes der Vereinbarungskonfe3
-4
+Die Trägerschaft hat für jede von ihr geführte anerkannte soziale Einrichtung eine Kostenrechnung zu führen, welche die Richtlinien des Vorstandes der Vereinbarungskonfe4
 5
+6
 
 Aufgehoben durch Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 322).
 Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 322).
@@ -520,7 +529,7 @@ Nr. 409
 9
 
 renz gemäss der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom
-20. September 20026 einhält.
+20. September 20027 einhält.
 2
 
 Öffentlich-rechtliche Einrichtungen, die ihre Rechnung nach staatlichem Kontenplan
@@ -544,10 +553,10 @@ an.
 
 Anrechenbarer Betriebsaufwand
 
-Die Eckwerte für den anrechenbaren Betriebsaufwand richten sich nach den Bestimmungen der Verordnung zum Gesetz über die sozialen Einrichtungen vom 11. Dezember 20077.
+Die Eckwerte für den anrechenbaren Betriebsaufwand richten sich nach den Bestimmungen der Verordnung zum Gesetz über die sozialen Einrichtungen vom 11. Dezember 20078.
 
 VIII. Finanzierung
-§ 298
+§ 299
 
 Grundsatz
 Die Kosten der Sonderschulung werden zur Hälfte vom Kanton und zu je einem Viertel
@@ -561,9 +570,9 @@ Pauschale pro Schultag
 
 Kanton und Gemeinden entrichten je Schultag eine Pauschale, welche vom Regierungsrat in den jeweiligen Leistungsaufträgen in der Regel für vier Jahre für jede Behinderung separat festgelegt wird. Absatz 2 bleibt vorbehalten.
 
-6
 7
 8
+9
 
 SRL Nr. 896
 G 2007 544 (SRL Nr. 894b)
@@ -576,12 +585,12 @@ Nr. 409
 2
 Die Dienststelle Volksschulbildung passt diese Pauschale in den Leistungsvereinbarungen mit den Sonderschulinstitutionen im Rahmen der Vorgaben des Leistungsauftrags und unter Berücksichtigung der Betriebskostenrechnung jährlich an.
 
-§ 31
+§ 3110
 
 Abgeltung für die Sonderschulung in Privatschulen
 
 Für Lernende in Regelklassen von Privatschulen gemäss § 17 Absatz 3 zahlen Kanton
-und Gemeinden je einen Beitrag von 30 Franken pro Schultag. Die Aufteilung des Gemeindebeitrags richtet sich nach § 29.
+und Gemeinden je hälftig die von der Dienststelle Volksschulbildung anerkannten Kosten der Sonderschulung. Die Aufteilung des Gemeindebeitrags richtet sich nach § 29.
 
 § 32
 
@@ -605,8 +614,7 @@ Rechtsmittel
 
 1
 
-Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 19999 und des Gesetzes
-über die Verwaltungsrechtspflege vom 3. Juli 197210 schriftlich und begründet Beschwerde geführt werden.
+Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 199911 und des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 197212 schriftlich und begründet Beschwerde geführt werden.
 2
 
 Die Beschwerdefrist beträgt 20 Tage.
@@ -616,18 +624,20 @@ Die Beschwerdefrist beträgt 20 Tage.
 Aufhebung von Erlassen
 
 Folgende Erlasse werden aufgehoben:
-a. Verordnung über die Sonderschulung vom 21. Dezember 199911,
-b. Beschluss über die Beiträge im Sonderschulwesen vom 16. Dezember 198612, wobei
+a. Verordnung über die Sonderschulung vom 21. Dezember 199913,
+b. Beschluss über die Beiträge im Sonderschulwesen vom 16. Dezember 198614, wobei
 § 4 erst per 1. August 2008 aufgehoben wird.
-9
+10
 
+Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81).
 SRL Nr. 400a
 SRL Nr. 40
+13
 G 1999 398 (SRL Nr. 409)
-12
+14
 G 1986 269 (SRL Nr. 415)
-10
 11
+12
 
 Nr. 409
 
