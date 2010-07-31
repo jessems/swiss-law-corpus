@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/829"
 title: "Ordinanza del 22 novembre 2006 concernente l'organizzazione degli acquisti pubblici della Confederazione (Org-OAPub)"
 short: "Org-OAPub"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/829/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-829-20100101-it-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/829/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-829-20100801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’organizzazione degli acquisti pubblici
 della Confederazione
 (Org-OAPub)
-del 22 novembre 2006 (Stato 1° gennaio 2010)
+del 22 novembre 2006 (Stato 1° agosto 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoversi 2 e 3 e 47 capoverso 2 della legge federale del
@@ -32,13 +32,15 @@ Oggetto e campo d’applicazione
 1 La presente ordinanza disciplina i compiti e le competenze nel settore degli acqui-
 
 sti pubblici dell’Amministrazione federale.
-2 Si applica alle unità centralizzate e decentralizzate dell’Amministrazione federale;
+2 Si
 
-sono escluse le unità amministrative dotate di personalità giuridica e di contabilità
-propria.
+applica alle unità amministrative dell’Amministrazione federale centrale e
+decentralizzata secondo gli articoli 7 e 7a capoverso 1 lettere a e b dell’ordinanza
+del 25 novembre 19983 sull’organizzazione del Governo e dell’Amministrazione.4
+
 3 Non si applica all’acquisto di prestazioni edili, retto dall’ordinanza del 14 dicem-
 
-bre 19983 sulla gestione immobiliare e la logistica della Confederazione.
+bre 19985 sulla gestione immobiliare e la logistica della Confederazione.
 Art. 2
 
 Definizioni
@@ -60,6 +62,11 @@ RS 172.010
 2
 RS 172.056.1
 3
+RS 172.010.1
+4
+Nuovo testo giusta il n. 3 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
+5
 [RU 1999 1167, 2000 1227 all. n. II 3, 2002 2047, 2003 4501 all. n. 1 5074 all. II 1, 2004
 305 all. n. II 2, 2005 481, 2006 5613 art 30 cpv. 2 n. 2, 2007 2819 5957 all. 4 n. II 1. RU
 2008 6279 art. 42]. Vedi ora l'O del 5 dic. 2008 (RS 172.010.21).
@@ -565,7 +572,7 @@ necessari.
 
 Organizzazione degli acquisti pubblici della Confederazione
 
-Art. 264
+Art. 266
 
 172.056.15
 
@@ -608,58 +615,47 @@ Abrogazione e modifica del diritto vigente
 
 a.
 
-l’ordinanza del DFF del 1° ottobre 19995 concernente il coordinamento delle
+l’ordinanza del DFF del 1° ottobre 19997 concernente il coordinamento delle
 commesse di servizi in applicazione di tariffe quadro;
 
 b.
 
 l’elenco dei servizi degli acquisti dell’Amministrazione federale stilato dal
-DFF il 1° gennaio 19906.
+DFF il 1° gennaio 19908.
 
 2 Le seguenti ordinanze sono modificate come segue:
 
-4
-5
+…9
+
 6
+7
+8
+9
 
 Nuovo testo giusta il n. III 2 dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6149).
 Non pubblicata nella RU.
 Non pubblicato nella RU.
+Le modifiche possono essere consultate alla RU 2006 5613.
 
 9
 
 172.056.15
+Art. 31
 
 Regolamenti per l'amministrazione
-
-1. Ordinanza dell’11 dicembre 19957 sugli acquisti pubblici (OAPub)
-Art. 58, 59, 59a, 60–68
-Abrogati
-2. Ordinanza del 14 dicembre 19988 sulla gestione immobiliare e la logistica della
-Confederazione (OILC)
-Art. 18, 19 cpv. 1–5 e 20
-Abrogati
-Art. 31
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-7
-8
-
 10
-
-RS 172.056.11
-[RU 1999 1167, 2000 1227 all. n. II 3, 2002 2047, 2003 4501 all. n. 1 5074 all. II 1,
-2004 305 all. n. II 2, 2005 481, 2007 2819 5957 all. 4 n. II 1. RU 2008 6279 art. 42]
 
 172.056.15
 
 Organizzazione degli acquisti pubblici della Confederazione
 
-Allegato9
+Allegato10
 (art. 3, 4 cpv. 1 e 5 cpv. 1)
 
 Beni e prestazioni di servizi il cui acquisto è di competenza dei
@@ -736,17 +732,12 @@ x
 Informatica e mezzi di telecomunicazione
 Informatica e mezzi di telecomunicazione per i
 sistemi di condotta e d’impiego dell’esercito
-
-x
-x
-
 Prestazioni informatiche
-Prestazioni di servizi necessari per
-9
+
+10
 
 x
 x
-
 x
 
 RU 2007 2547
@@ -755,6 +746,7 @@ RU 2007 2547
 
 172.056.15
 
+Prestazioni di servizi necessari per
 l’approntamento, l’esercizio e la manutenzione
 di beni
 
@@ -777,10 +769,12 @@ Ufficio federale
 delle costruzioni e della
 logistica
 
+x
 secondo
 il settore
 di competenza
 
+x
 secondo
 il settore
 di competenza
