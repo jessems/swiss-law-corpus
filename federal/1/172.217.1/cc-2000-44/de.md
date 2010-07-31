@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Organisationsverordnung vom 6. Dezember 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (OV-UVEK)"
 short: "OV-UVEK"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20100101-de-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20100801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verkehr, Energie und Kommunikation
 172.217.1
 
 (OV-UVEK)
-vom 6. Dezember 1999 (Stand am 1. Januar 2010)
+vom 6. Dezember 1999 (Stand am 1. August 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 43 Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19971 (RVOG)
@@ -449,7 +449,7 @@ Personen im Strassenverkehr, Verhalten im Strassenverkehr, Fuss- und
 Wanderwege, Velowege und historische Verkehrswege (Langsamverkehr).
 
 Fassung gemäss Anhang Ziff. 5 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 Eingefügt durch Ziff. I der V vom 26. Okt. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5441).
 
@@ -507,12 +507,12 @@ und die schweizerischen Nutzungsrechte und Orbitalpositionen von Satelliten für
 und Verwaltung der Frequenzressourcen, Erteilung von Dienste- und Funkkonzessionen sowie deren Aufsicht.
 
 Fassung gemäss Anhang 4 Ziff. II 2 der Nationalstrassenverordnung vom 7. Nov. 2007,
-in Kraft seit 1. Jan. 2008 (SR 725.111).
+in Kraft seit 1. Jan. 2008 (AS 2007 5957).
 Aufgehoben durch Ziff. II 12 der V vom 8. Nov. 2006 über die Anpassung von
 Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
 1. Jan. 2007 (AS 2006 4705).
 Dritter Satz eingefügt durch Anhang 4 Ziff. II 2 der Nationalstrassenverordnung vom
-7. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 725.111).
+7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
 Eingefügt durch Ziff. II 12 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705).
 
@@ -578,7 +578,7 @@ b.
 Als Grundlage der Ressourcenbewirtschaftung betreibt es Umweltbeobachtung und informiert über den Zustand der Umwelt und die Möglichkeiten,
 die natürlichen Ressourcen ausgewogen zu nutzen und zu schützen.
 
-Eingefügt durch Anhang 3 Ziff. II 1 der V vom 18. Nov. 2009 über die elektromagnetische Verträglichkeit, in Kraft seit 1. Jan. 2010 (SR 734.5).
+Eingefügt durch Anhang 3 Ziff. II 1 der V vom 18. Nov. 2009 über die elektromagnetische Verträglichkeit, in Kraft seit 1. Jan. 2010 (AS 2009 6243).
 Fassung gemäss Ziff. I der V vom 26. Okt. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5441).
 
@@ -637,8 +637,7 @@ c.
 Es sorgt bei der Erfüllung von raum- und verkehrswirksamen Aufgaben für
 die bundesinterne Koordination. Insbesondere beteiligt es sich an der Erarbeitung von Konzepten und Sachplänen des Bundes, erarbeitet allgemeine
 verkehrsplanerische und verkehrspolitische Grundlagen im Hinblick auf eine
-koordinierte Verkehrspolitik des Bundes und sorgt dafür, dass in den Sachpolitiken des Bundes das Prinzip der nachhaltigen Entwicklung vermehrt
-berücksichtigt wird.
+koordinierte Verkehrspolitik des Bundes und sorgt dafür, dass in den Sachpolitiken des Bundes das Prinzip der nachhaltigen Entwicklung vermehrt berücksichtigt wird.
 
 d.
 
@@ -669,83 +668,91 @@ Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2611).
 Bundeskanzlei und eidgenössische Departemente
 
 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
-1. Abschnitt: Administrativ dem Departement zugewiesene Einheiten
-Art. 13
+…26
+Art. 1327
 
 Unabhängige Untersuchungsorgane
 
-Das Büro für Flugunfalluntersuchungen (Art. 25 Luftfahrtgesetz vom 21. Dez.
-194826, LFG) und das Büro für Eisenbahnunfalluntersuchungen (Art. 15 Eisenbahngesetz vom 20. Dez. 195727; EBG) sind dem Generalsekretariat administrativ zugewiesen.
-Art. 13a28
+Das Büro für Flugunfalluntersuchungen (Art. 25 Luftfahrtgesetz vom 21. Dez. 194828)
+und die Unfalluntersuchungsstelle Bahnen und Schiffe (Art. 15 Eisenbahngesetz
+vom 20. Dez. 195729) sind dem Generalsekretariat administrativ zugewiesen.
+Art. 13a30
+Art. 1431
 
 Postregulationsbehörde
 
-Die Postregulationsbehörde (Art. 40 Postverordnung vom 26. Nov. 200329) ist
-administrativ dem Generalsekretariat zugewiesen.
-Art. 14
-
-Sekretariate von unabhängigen Kommissionen
-
-1 Das Sekretariat der Unabhängigen Beschwerdeinstanz für Radio und Fernsehen ist
-
-dem Generalsekretariat administrativ zugewiesen.
-2 Das Sekretariat der Kommunikationskommission ist dem BAKOM administrativ
-
-zugewiesen.
-3 Das Sekretariat der Schiedskommission im Eisenbahnverkehr ist dem BAV admi-
-
-nistrativ zugewiesen.
-Art. 14a30
+Die Postregulationsbehörde (Art. 40 Postverordnung vom 26. Nov. 200332) ist dem
+Generalsekretariat administrativ zugewiesen.
+Art. 14a33
 
 Eidgenössisches Nuklearsicherheitsinspektorat
 
 Das Eidgenössische Nuklearsicherheitsinspektorat ist administrativ dem Generalsekretariat zugewiesen.
 
-2. Abschnitt: Behördenkommissionen
-Art. 15
+…34
+Art. 1535
 
-Zugewiesene Beschwerdeorgane
+Unabhängige Beschwerdeinstanz für Radio und Fernsehen
 
-1 Die Eidgenössische Flugunfallkommission (Art. 26 LFG31) ist dem Generalsekre-
-
-tariat administrativ zugewiesen.
+Die Unabhängige Beschwerdeinstanz für Radio und Fernsehen (Art. 82–85 Bundesgesetz vom 24. März 200636 über Radio und Fernsehen) ist dem Generalsekretariat
+administrativ zugewiesen.
 
 26
 27
 28
 29
 30
+
 31
+32
+33
+34
+35
+36
 
 10
 
+Aufgehoben durch Anhang 3 Ziff. 6 der V vom 30. Juni 2010, mit Wirkung seit
+1. Aug. 2010 (AS 2010 3175).
+Fassung gemäss Anhang 3 Ziff. 6 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
 SR 748.0
 SR 742.101
-Eingefügt durch Art. 46 der Postverordnung vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(SR 783.01).
+Eingefügt durch Art. 46 der Postverordnung vom 26. Nov. 2003 (AS 2003 4753). Aufgehoben durch Anhang 3 Ziff. 6 der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010
+(AS 2010 3175).
+Fassung gemäss Anhang 3 Ziff. 6 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
 SR 783.01
 Eingefügt durch Anhang Ziff. 5 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-SR 748.0
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+Aufgehoben durch Anhang 3 Ziff. 6 der V vom 30. Juni 2010, mit Wirkung seit
+1. Aug. 2010 (AS 2010 3175).
+Fassung gemäss Anhang 3 Ziff. 6 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+SR 784.40
 
 Organisationsverordnung für das UVEK
 
+Art. 1637
+
 172.217.1
 
-2 Die Unabhängige Beschwerdeinstanz für Radio und Fernsehen (Art. 58 Bundes-
+Elektrizitätskommission
 
-gesetz vom 21. Juni 199132 über Radio und Fernsehen; RTVG) ist dem Generalsekretariat administrativ zugewiesen.
-Art. 16
+Die Elektrizitätskommission (Art. 21 Stromversorgungsgesetz vom 23. März 200738)
+ist dem BFE administrativ zugewiesen.
+Art. 1739
 
 Kommunikationskommission
 
-Die Kommunikationskommission (Art. 56 Fernmeldegesetz vom 30. April 199733)
+Die Kommunikationskommission (Art. 56 Fernmeldegesetz vom 30. April 199740)
 ist dem BAKOM administrativ zugewiesen.
-Art. 17
+Art. 17a41
 
 Schiedskommission im Eisenbahnverkehr
 
-Die Schiedskommission im Eisenbahnverkehr (Art. 40a EBG34) ist dem BAV administrativ zugewiesen.
+Die Schiedskommission im Eisenbahnverkehr (Art. 40a Eisenbahngesetz vom
+20. Dez. 195742) ist dem BAV administrativ zugewiesen.
 
 4. Kapitel: Schlussbestimmungen
 Art. 18
@@ -759,16 +766,21 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-32
+37
+38
+39
+40
+41
+42
 
-33
-34
-
-[AS 1992 601, 1993 3354, 1997 2187 Anhang Ziff. 4, 2000 1891 Ziff. VIII 2, 2001 2790
-Anhang Ziff. 2, 2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3, 2004 Ziff. I 9 4929 Art. 21
-Ziff. 3, 2006 1039 Art. 2. AS 2007 737 Anhang Ziff. I]. Siehe heute: das BG vom
-24. März 2006 (SR 784.40).
+Fassung gemäss Anhang 3 Ziff. 6 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+SR 734.7
+Fassung gemäss Anhang 3 Ziff. 6 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
 SR 784.10
+Eingefügt durch Anhang 3 Ziff. 6 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
 SR 742.101
 
 11
@@ -782,191 +794,15 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 1. Die Verordnung des Eidgenössischen Departement des Innern vom
-12. Juni 199535 über die Landeshydrologie und -geologie wird
+12. Juni 199543 über die Landeshydrologie und -geologie wird
 aufgehoben.
-2. Die Regierungs- und Verwaltungsorganisationsverordnung vom
-25. November 199836 wird wie folgt geändert:
-Anhang
-…
+2.–13.
+…44
 
-3. Die Verordnung vom 9. Mai 197937 über die Aufgaben der
-Departemente, Gruppen und Ämter wird wie folgt geändert:
-Art. 4 Bst. i
-Aufgehoben
-8. Abschnitt (Art. 14 und 15)
-Aufgehoben
-
-4. Die Verordnung vom 28. März 199038 über die Zuständigkeit der
-Departemente und der ihnen unterstellten Amtsstellen zur
-selbständigen Erledigung von Geschäften wird wie folgt geändert:
-Art. 7
-Aufgehoben
-
-35
-36
-37
-
-38
+43
+44
 
 12
 
 [AS 1995 3186]
-SR 172.010.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-[AS 1979 684, 1983 1051, 1990 606 Art. 30 Ziff. 1 1535 1611, 1992 2 Art. 2 Bst. b 366
-Art. 31 Abs. 2, 1994 1080, 1998 650, 1999 909 2179 Art. 17 Abs. 2, 2000 291
-Anhang Ziff. II 2 330 Art. 18 Abs. 2 1239 Art. 12 Ziff. 1 1837 Art. 19 Ziff. 1.
-AS 2001 267 Art. 32 Bst. a]
-[AS 1990 606, 1996 2239, 1998 660, 1999 913 2179 Art. 17 Abs. 3, 2000 291
-Anhang Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2. AS 2001 267 Art. 32 Bst. c]
-
-Organisationsverordnung für das UVEK
-
-172.217.1
-
-7. Abschnitt (Art. 22–26)
-Aufgehoben
-
-5. Die Verordnung vom 2. November 199439 über den Wasserbau
-wird wie folgt geändert:
-Art. 18a
-…
-Art. 26 Abs. 2
-…
-
-6. Die Verkehrsregelnverordnung vom 13. November 196240
-wird wie folgt geändert:
-Ersatz von Ausdrücken
-1 Im Artikel 67 Absatz 9 wird der Ausdruck «das Eidgenössische Departement für
-
-Umwelt, Verkehr, Energie und Kommunikation» durch «Bundesamt für Strassen
-(ASTRA)» ersetzt.
-2 In den Artikeln 77 Absatz 3, 83 Absatz 2 dritter Satz und Artikel 84 Absatz 1 wird
-
-der Ausdruck «das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation» durch «ASTRA» ersetzt.
-3 Im Artikel 78 Absatz 3 wird der Ausdruck «Bundesamt für Strassen (ASTRA)»
-durch «ASTRA» ersetzt.
-4 Betrifft nur den französischen Text.
-
-Art. 83 Abs. 3
-…
-Art. 97 Abs. 1 zweiter Satz
-…
-
-39
-40
-
-SR 721.100.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 741.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-13
-
-172.217.1
-
-Bundeskanzlei und eidgenössische Departemente
-
-7. Die Verordnung vom 11. Januar 191841 betreffend Einrichtung und
-Führung des Pfandbuches über die Verpfändung von Eisenbahn- und
-Schifffahrtsunternehmungen wird wie folgt geändert:
-Gliederungstitel vor Art. 21a
-…
-Art. 21a
-…
-
-8. Die Signalisationsverordnung vom 5. September 197942
-wird wie folgt geändert:
-Ersatz von Ausdrücken
-1 In den Artikeln 12 Absatz 3, 29 Absatz 1, 58 Absatz 4 Buchstabe c, 61, 89 Absatz 8
-
-und 109 Absatz 2 wird der Ausdruck «UVEK» durch «ASTRA» ersetzt.
-2 In Artikel 108 Absatz 1 wird der Ausdruck «EJPD» durch «UVEK» ersetzt.
-
-Art. 115
-…
-
-9. Die Durchgangsstrassenverordnung vom 18. Dezember 199143
-wird wie folgt geändert:
-Art. 6 Abs. 2
-…
-
-41
-
-42
-43
-
-14
-
-SR 742.211.1. Heute: die V vom 11. Jan. 1918 über das Pfandbuch betreffend Eisenbahnund Schifffahrtsunternehmen. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 741.21. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 741.272. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-Organisationsverordnung für das UVEK
-
-172.217.1
-
-10. Die Verkehrsversicherungsverordnung vom 20. November 195944
-wird wie folgt geändert:
-Ersatz eines Ausdrucks
-In den Artikeln 76a Absatz 1 erster Satz, in Anhang 2 Buchstabe A Ziffer 2, Anhang 3 Buchstabe A Ziffer 2 Buchstabe d sowie Ziffer 7 wird der Ausdruck «Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation» durch
-«Bundesamt für Strassen» ersetzt.
-
-11. Die Verordnung vom 27. Oktober 197645 über die Zulassung von
-Personen und Fahrzeugen zum Strassenverkehr wird wie folgt
-geändert:
-Ersatz von Ausdrücken
-1 In den Artikeln 14 Absatz 4, 17c, 19 Absätze 3 und 4 Buchstabe d, 50 Absatz 1, 51
-
-Absatz 1 Einleitungssatz und Absatz 4, 55 Absatz 3, 57 zweiter Satz, 83 Absätze 1
-zweiter Satz und 4, 133, 137 Absatz 2, 141 Absatz 1 zweiter Satz und 150 Absatz 6
-wird der Ausdruck «Departement» durch «Bundesamt» ersetzt.
-2 In Artikel 3 Absatz 3 Buchstabe h wird der Ausdruck «Bundesamt für Strassen
-(ASTRA)» durch «Bundesamt» ersetzt.
-3 In Artikel 150 Absätze 2 und 7 wird der Ausdruck «ASTRA» durch «Bundesamt»
-
-ersetzt.
-4 In den Artikeln 17 Absatz 3, 43 Absatz 3, 45 Absätze 1, 5 und 7, 50 Absatz 1, 59
-
-Absatz 1, 74 Absatz 1 Buchstabe a Ziffer 2, 75 Absatz 5, 92 Absatz 4, 116 Absatz 5,
-118 Absätze 1 Einleitungssatz, 1bis, 2, 3 und 4, 121 Absätze 4 und 6, 127 Absatz 4,
-128 Absatz 1 und 129 Absatz 1 wird der Ausdruck «Bundesamt für Strassen» durch
-«Bundesamt» ersetzt.
-Art. 2 Abs. 2 erstes Lemma
-…
-Art. 85 Abs. 5
-…
-Art. 94 Abs. 7
-…
-
-44
-45
-
-SR 741.31. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 741.51. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-15
-
-172.217.1
-
-Bundeskanzlei und eidgenössische Departemente
-
-Art. 130 Abs. 4
-…
-
-12. Die Verordnung vom 19. Juni 199546 über die Typengenehmigung
-von Strassenfahrzeugen wird wie folgt geändert:
-Art. 45 Abs. 1
-…
-
-13. Die Verordnung vom 6. Mai 198147 über die Arbeits- und Ruhezeit
-der berufsmässigen Führer von leichten Personaltransportfahrzeugen
-und schweren Personenwagen wird wie folgt geändert:
-Art. 32
-…
-
-46
-47
-
-16
-
-SR 741.511. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 822.222. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2000 243 konsultiert werden.

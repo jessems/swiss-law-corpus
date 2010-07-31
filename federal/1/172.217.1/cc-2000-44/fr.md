@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Ordonnance du 6 décembre 1999 sur l'organisation du Département fédéral de l'environnement, des transports, de l'énergie et de la communication (Org DETEC)"
 short: "Org DETEC"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20100101-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et de la communication
 172.217.1
 
 (Org DETEC)
-du 6 décembre 1999 (Etat le 1er janvier 2010)
+du 6 décembre 1999 (Etat le 1er août 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 43, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -399,9 +399,10 @@ a.
 préparer et appliquer des décisions en vue d’une politique énergétique cohérente, notamment en ce qui concerne la préparation et l’exécution d’actes
 législatifs et de programmes de politique énergétique;
 
-Abrogé par le ch. I de l’O du 26 oct. 2005, avec effet au 1er janv. 2006 (RO 2005 5441).
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
+Abrogé par le ch. I de l’O du 26 oct. 2005, avec effet au 1er janv. 2006
 (RO 2005 5441).
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 5441).
 
 5
 
@@ -489,7 +490,7 @@ de la réglementation relative à l’utilisation de la part de l’impôt sur l
 Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5441).
 Nouvelle teneur selon le ch. 5 de l'annexe à l'O du 12 nov. 2008 sur l'Inspection fédérale
-de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5441).
 
@@ -553,12 +554,12 @@ de la Société suisse de radiodiffusion et télévision ainsi que de l’organe
 d’encaissement des redevances de radio-télévision;
 
 Nouvelle teneur selon le ch. II 2 de l’annexe 4 à l’O du 7 nov. 2007 sur les routes
-nationales, en vigueur depuis le 1er janv. 2008 (RS 725.111).
+nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
 Abrogée par le ch. II 12 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
 Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
 Phrase introduite par le ch. II 2 de l’annexe 4 à l’O du 7 nov. 2007 sur les routes
-nationales, en vigueur depuis le 1er janv. 2008 (RS 725.111).
+nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
 Introduit par le ch. II 12 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
 Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
 1er janv. 2007 (RO 2006 4705).
@@ -631,7 +632,7 @@ concerne l’exploitation durable des ressources naturelles, la protection de
 l’homme contre les dangers naturels et la protection de l’environnement
 contre des nuisances excessives;
 
-Introduite par le ch. II 1 de l'annexe 3 à l'O du 18 nov. 2009 sur la compatibilité électromagnétique, en vigueur depuis le 1er janv. 2010 (RS 734.5).
+Introduite par le ch. II 1 de l'annexe 3 à l'O du 18 nov. 2009 sur la compatibilité électromagnétique, en vigueur depuis le 1er janv. 2010 (RO 2009 6243).
 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5441).
 
@@ -734,38 +735,25 @@ il veille conjointement avec les cantons à une application correcte du droit de
 l’aménagement du territoire.
 
 Chapitre 3
-Section 1
+... 26
 
 Unités de l’administration fédérale décentralisée
-Organes d’enquête et secrétariats de commissions
 
-Art. 13
+Art. 1327
 
 Organes d’enquête indépendants
 
 Le Bureau d’enquête sur les accidents d’aviation (art. 25 de la LF du 21 déc. 1948
-sur l’aviation, LA26) et le Bureau d’enquête sur les accidents ferroviaires (art. 15 de
-la LF du 20 déc. 1957 sur les chemins de fer, LCdF27) sont rattachés administrativement au Secrétariat général.
-Art. 13a28
+sur l’aviation28) et le Service d’enquête sur les accidents des transports publics
+(art. 15 de la LF du 20 déc. 1957 sur les chemins de fer29) sont rattachés administrativement au Secrétariat général.
+Art. 13a30
+Art. 1431
 
 Autorité de régulation postale
 
-L’autorité de régulation postale (art. 40 de l’O du 26 nov. 2003 sur la poste29) est
+L’Autorité de régulation postale (art. 40 de l’O du 26 nov. 2003 sur la poste32) est
 rattachée administrativement au Secrétariat général.
-Art. 14
-
-Secrétariats des commissions indépendantes
-
-1 Le secrétariat de l’Autorité indépendante d’examen des plaintes en matière de
-
-radio-télévision est rattaché administrativement au Secrétariat général.
-2 Le secrétariat de la Commission fédérale de la communication est rattaché admini-
-
-strativement à l’OFCOM.
-3 Le secrétariat de la Commission d’arbitrage dans le domaine des chemins de fer est
-
-rattaché administrativement à l’OFT.
-Art. 14a30
+Art. 14a33
 
 Inspection fédérale de la sécurité nucléaire
 
@@ -778,49 +766,58 @@ Secrétariat général.
 29
 30
 
+31
+32
+33
+
 10
 
+Abrogé par le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, avec effet au 1er août 2010
+(RO 2010 3175).
+Nouvelle teneur selon le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3175).
 RS 748.0
 RS 742.101
-Introduit par l’art. 46 de l’O du 26 nov. 2003 sur la poste, en vigueur depuis le
-1er janv. 2004 (RS 783.01).
+Introduit par l’art. 46 de l’O du 26 nov. 2003 sur la poste (RO 2003 4753).
+Abrogé par le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, avec effet au 1er août 2010
+(RO 2010 3175).
+Nouvelle teneur selon le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3175).
 RS 783.01
 Introduit par le ch. 5 de l'annexe à l'O du 12 nov. 2008 sur l'Inspection fédérale de la
-sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 Organisation du Département fédéral de l’environnement, des transports,
 de l’énergie et de la communication
 
-Section 2
-
-Commissions à pouvoir décisionnel
-
-Art. 15
-
-Instances de recours
-
 172.217.1
 
-1 La Commission fédérale sur les accidents d’aviation (art. 26 LA31) est rattachée
+... 34
+Art. 1535
 
-administrativement au Secrétariat général.
-2 L’Autorité
+Autorité indépendante d’examen des plaintes en matière
+de radio-télévision
 
-indépendante d’examen des plaintes en matière de radio-télévision
-(art. 58 de la LF du 21 juin 1991 sur la radio et la télévision, LRTV32) est rattachée
+L’Autorité indépendante d’examen des plaintes en matière de radio-télévision
+(art. 82 à 85 de la LF du 24 mars 2006 sur la radio et la télévision36) est rattachée
 administrativement au Secrétariat général.
-Art. 16
+Art. 1637
+
+Commission de l’électricité
+
+La Commission de l’électricité (art. 21 de la loi du 23 mars 2007 sur l’approvisionnement en électricité38) est rattachée administrativement à l’OFEN.
+Art. 1739
 
 Commission de la communication
 
 La Commission de la communication (art. 56 de la loi du 30 avril 1997 sur les
-télécommunications33) est rattachée administrativement à l’OFCOM.
-Art. 17
+télécommunications40) est rattachée administrativement à l’OFCOM.
+Art. 17a41
 
 Commission d’arbitrage dans le domaine des chemins de fer
 
-La Commission d’arbitrage dans le domaine des chemins de fer (art. 40a LCdF34)
-est rattachée administrativement à l’OFT.
+La Commission d’arbitrage dans le domaine des chemins de fer (art. 40a de la LF du
+20 déc. 1957 sur les chemins de fer42) est rattachée administrativement à l’OFT.
 
 Chapitre 4
 
@@ -837,18 +834,29 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2000.
 
-31
-32
-
-33
 34
+35
+36
+37
+38
+39
+40
+41
+42
 
-RS 748.0
-[RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
-annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3,
-2006 1039 art. 2. RO 2007 737 annexe ch. I]. Voir actuellement la LF du 24 mars 2006
-(RS 784.40)
+Abrogé par le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, avec effet au 1er août 2010 (RO
+2010 3175).
+Nouvelle teneur selon le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3175).
+RS 784.40
+Nouvelle teneur selon le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3175).
+RS 734.7
+Nouvelle teneur selon le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3175).
 RS 784.10
+Introduit par le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3175).
 RS 742.101
 
 11
@@ -862,197 +870,13 @@ Annexe
 
 Abrogation et modification du droit en vigueur
 1. L’ordonnance du 12 juin 1995 sur le service hydrologique et
-géologique national35 est abrogée.
-2. L’ordonnance du 25 novembre 1998 sur l’organisation du
-gouvernement et de l’administration36 est modifiée comme suit:
-Annexe
-…
+géologique national43 est abrogée.
+2. à 13. ...44
 
-3. L’ordonnance du 9 mai 1979 réglant les tâches des départements,
-des groupements et des offices37 est modifiée comme suit:
-Art. 4, let. i
-Abrogée
-Section 8 (art. 14 et 15)
-Abrogée
-
-4. L’ordonnance du 28 mars 1990 donnant aux départements et aux
-services qui leur sont subordonnés la compétence de régler certaines
-affaires38 est modifiée comme suit:
-Art. 7
-Abrogé
-
-35
-36
-37
-
-38
+43
+44
 
 12
 
 [RO 1995 3186]
-RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-[RO 1979 684, 1983 1051, 1990 606 art. 30 ch. 1 1535 1611, 1992 2 art. 2 let. b 366
-art. 31 al. 2, 1994 1080, 1998 650, 1999 909, 2179 art. 17 al. 2, 2000 291
-annexe ch. II 2 330 art. 18 al. 2 1239 art. 12 ch. 1 1837 art. 19 ch. 1. RO 2001 267
-art. 32 let. a]
-[RO 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 al. 3, 2000 291 annexe
-ch. II 3 1239 art. 12 ch. 2 1837 art. 19 ch. 2. RO 2001 267 art. 32 let. c]
-
-Organisation du Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication
-
-172.217.1
-
-Section 7 (art. 22 à 26)
-Abrogée
-
-5. L’ordonnance du 2 novembre 1994 sur l’aménagement des cours
-d’eau39 est modifiée comme suit:
-Art. 18a
-…
-Art. 26, al. 2
-…
-
-6. L’ordonnance du 13 novembre 1962 sur les règles de la circulation
-routière40 est modifiée comme suit:
-Remplacement d’expressions
-1 A l’art. 67, al. 9, «Département fédéral de l’environnement, des transports, de
-
-l’énergie et de la communication» est remplacé par «Office fédéral des routes
-(OFROU)».
-2 Aux art. 77, al. 3, 83, al. 2, 3e phrase, et à l’art. 84, al. 1, «Département fédéral de
-
-l’environnement, des transports, de l’énergie et de la communication» est remplacé
-par «OFROU».
-3 A l’art. 78, al. 3, «Office fédéral des routes (office fédéral, OFROU)» est remplacé
-
-par «OFROU».
-4 Aux art. 79, al. 3, 83, al. 2, 90, al. 4, 92, al. 2 et 5, et 93, al. 1, «office fédéral» est
-
-remplacé par «OFROU».
-Art. 83, al. 3
-…
-Art. 97, al. 1, 2e phrase
-…
-
-39
-40
-
-RS 721.100.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 741.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-13
-
-172.217.1
-
-Chancellerie fédérale et départements fédéraux
-
-7. Le règlement du 11 janvier 1918 concernant l’ordonnance et la tenue
-du registre des gages sur les entreprises de chemins de fer et de
-navigation41 est modifié comme suit:
-Titre précédant l’art. 21a
-…
-Art. 21a
-…
-
-8. L’ordonnance du 5 septembre 1979 sur la signalisation routière42
-est modifiée comme suit:
-Remplacement d’expressions
-1 Aux art. 12, al. 3, 29, al. 1, 58, al. 4, let. c, 61, 89, al. 8, et 109, al. 2, «DETEC» est
-
-remplacé par «OFROU».
-2 A l’art. 108, al. 1 ... Ne concerne que les textes allemand et italien.
-
-Art. 115
-…
-
-9. L’ordonnance du 18 décembre 1991 concernant les routes de grand
-transit43 est modifiée comme suit:
-Art. 6, al. 2
-…
-
-41
-
-42
-43
-
-14
-
-RS 742.211.1. Actuellement "R concernant le registre des gages sur les entreprises de
-chemins de fer et de navigation". Les modifications mentionnées ci-dessous sont insérées
-dans ledit règlement.
-RS 741.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 741.272. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-
-Organisation du Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication
-
-172.217.1
-
-10. L’ordonnance du 20 novembre 1959 sur l’assurance des véhicules44
-est modifiée comme suit:
-Remplacement d’une expression
-A l’art. 76a, al. 1, 1re phrase, à l’annexe 2, let. A, ch. 2, à l’annexe 3, let. A, ch. 2,
-let. d, et ch. 7, «Département fédéral de l’environnement, des transports, de l’énergie
-et de la communication» est remplacé par «Office fédéral des routes»
-
-11. L’ordonnance du 27 octobre 1976 réglant l’admission des personnes
-et des véhicules à la circulation routière45 est modifiée comme suit:
-Remplacement d’expressions
-1 Aux art. 14, al. 4, 17c, 19, al. 3 et 4, let. d, 50, al. 1, 51, al. 1, phrase introductive
-
-et al. 4, 55, al. 3, 57, 2e phrase, 83, al. 1, 2e phrase, et al. 4, 133, 137, al. 2, 141,
-al. 1, 2e phrase, et 150, al. 6, «le département» est remplacé par «l’office».
-2 A l’art. 3, al. 3, let. h, «Office fédéral des routes (OFROU)» est remplacé par
-
-«office».
-3 A l’art. 150, al. 2 et 7, «OFROU» est remplacé par «office».
-4 Aux art. 17, al. 3, 43, al. 3, 45, al. 1, 5 et 7, 50, al. 1, 59, al. 1, 74, al. 1, let. a,
-ch. 2, 75, al. 5, 92, al. 4, 116, al. 5, 118, al. 1, phrase introductive, 1bis, 2, 3 et 4,
-121, al. 4 (al. 6, ne concerne que l’allemand), 127, al. 4, 128, al. 1, et 129, al. 1,
-«Office fédéral des routes» est remplacé par «office».
-
-Art. 2, al. 2, premier tiret
-…
-Art. 85, al. 5
-…
-Art. 94, al. 7
-…
-Art. 130, al. 4
-…
-
-44
-45
-
-RS 741.31. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 741.51. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-15
-
-172.217.1
-
-Chancellerie fédérale et départements fédéraux
-
-12. L’ordonnance du 19 juin 1995 sur la réception par type des
-véhicules routiers46 est modifiée comme suit:
-Art. 45, al. 1
-…
-
-13. L’ordonnance du 6 mai 1981 sur la durée du travail et du repos des
-conducteurs professionnels de véhicules légers affectés au transport de
-personnes et de voitures de tourisme lourdes47 est modifiée comme suit:
-Art. 32
-…
-
-46
-47
-
-16
-
-RS 741.511. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 822.222. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Les modifications peuvent être consultées au RO 2000 243.
