@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.113"
 title: "Reglement über die Promotion an den öffentlichen Schulen"
 lang: "de"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/101483/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/101485/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19772"
 format: "pdf"
 ---
@@ -23,10 +23,10 @@ Allgemeine Bestimmungen
 § 15)
 Zeugnisse
 1
-Jeder Klassenlehrer hat für seine Schüler Ende Schuljahr und ab der
-5. Klasse der Primarstufe auch Ende Januar ein Zeugnis auszustellen.
+Jede Klassenlehrperson hat für ihre Schüler Ende Schuljahr und ab der
+4. Klasse der Primarstufe zusätzlich Ende Januar ein Zeugnis auszustellen.6)
 2
-Das Zeugnis enthält Ende der 1. bis 5. Klasse der Primarstufe den Promotionsentscheid und gibt ab der 4. Klasse der Primarstufe über den Lernerfolg in Noten Auskunft.6)
+Das Zeugnis enthält Ende der 1. bis 5. Klasse der Primarstufe den Promotionsentscheid und gibt ab der 4. Klasse der Primarstufe über den Lernerfolg in Noten Auskunft.7)
 3
 Die Klassenlehrer sind berechtigt, das Zeugnis durch einen Bericht zu
 ergänzen.
@@ -46,15 +46,17 @@ BGS 412.11
 4)
 BGS 414.11
 5)
-Fassung gemäss Änderung vom 1. Mai 1996 (GS 25, 269); in Kraft am 1. Aug. 1996.
+Fassung gemäss Änderung vom 1. Mai 1996 (GS 25, 269); in Kraft am 1. Aug. 1996.6
 6)
+Fassung gemäss Änderung vom 17. März 2010 (GS 30, 477); in Kraft am 1. Aug. 2010.
+7)
 Fassung gemäss Änderung vom 18. Aug. 1999 (GS 26, 405); in Kraft am 1. Aug. 2000.
 1)
 2)
 3)
 
 1
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 8. 2010 – 11
 
 412.113
 2
@@ -153,7 +155,7 @@ Natur und Technik, Lebenskunde, Bibel)
 Fassung gemäss Änderung vom 14. Jan. 2009 (GS 30, 265); in Kraft am 1. Febr. 2009.
 
 3
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 8. 2010 – 11
 
 412.113
 Englisch
@@ -249,7 +251,7 @@ Deutsch Förderstunde
 Informatik
 Studium
 5
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 8. 2010 – 11
 
 412.113
 § 231)
@@ -337,7 +339,7 @@ Fassung gemäss Änderung vom 13. Juli 2005 (GS 28, 405); in Kraft am 1. Aug. 20
 2)
 
 7
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 8. 2010 – 11
 
 412.113
 § 291)
@@ -399,12 +401,7 @@ Bestimmungen der Abs. 1–3.
 5
 Schüler aus Privatschulen, die die Bedingungen von Abs. 4 nicht erfüllen, werden zu den Aufnahmeprüfungen zugelassen, wenn die Schule
 bestätigt, dass ein gleichwertiges Niveau erreicht worden ist. Die Erfahrungsnote wird für das Bestehen der Prüfung nicht gezählt.
-§ 29ter 1)
-Schulisches Brückenangebot
-Für den Übertritt in das Schulische Brückenangebot ist ein Aufnahmeverfahren zu absolvieren. Zugelassen sind Schüler, die die 3. Klasse der
-Sekundarstufe I abgeschlossen und keine der Werkschule entsprechende
-heilpädagogische Förderung beansprucht haben.
-302)
+301)
 Anforderungen
 1
 Für das Gymnasium umfasst die Aufnahmeprüfung für Schüler der
@@ -415,30 +412,28 @@ Schulen.
 2
 Für die Handelsmittelschule und die Fachmittelschule wird der Unterrichtsstoff der ersten fünf Semester der Sekundarschule geprüft.
 3
-Das Aufnahmeverfahren für das Schulische Brückenangebot wird durch
-die Schulkommission geregelt.
-4
 Die Durchführung der Aufnahmeprüfungen ist Sache der einzelnen
-Schule.
-Fassung gemäss Änderung vom 13. Juli 2005 (GS 28, 405); Numerierung durch Änderung vom 8. Juni 2006
-(GS 28, 719).
-2)
-Fassung gemäss Änderung vom 23. Sept. 2004 (GS 28, 249); in Kraft am 1. Aug. 2004.
-1)
-
-9
-2. A. – 1. 1. 2010 – 9
-
-412.113
+Schule.2)
 6. Abschnitt
 Schlussbestimmungen
 § 31
 Dieses Reglement tritt vorbehältlich der Genehmigung durch den Regierungsrat auf Beginn des Schuljahres 1982/83 in Kraft.
+1
+
+1)
+2)
+
+Fassung gemäss Änderung vom 23. Sept. 2004 (GS 28, 249); in Kraft am 1. Aug. 2004.
+Fassung gemäss Änderung vom 17. März 2010 (GS 30, 477); in Kraft am 8. Mai 2010.
+
+9
+2. A. – 1. 8. 2010 – 11
+
+412.113
 2
 Gleichzeitig werden alle widersprechenden Vorschriften über die Promotion an der Volksschule, insbesondere die Verordnung III zum Schulgesetz
 über die Abgabe der Schulzeugnisse in der Volksschule vom 28. Januar 19711)
 in der Fassung vom 13. August 19812), aufgehoben.
-1
 
 § 323)
 Übergangsbestimmung
