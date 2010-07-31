@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordinanza 1 del 10 maggio 2000 concernente la legge sul lavoro (OLL 1)"
 short: "OLL 1"
 lang: "it"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20090601-it-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20100801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la legge sul lavoro
 822.111
 
 (OLL 1)
-del 10 maggio 2000 (Stato 1° giugno 2009)
+del 10 maggio 2000 (Stato 1° agosto 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 40 della legge del 13 marzo 19641 sul lavoro (legge, LL);
@@ -124,7 +124,7 @@ frutticoltura, la viticoltura, l’orticoltura, la bacchicoltura, la tenuta di b
 2
 
 Abrogato dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani lavoratori,
-con effetto dal 1° gen. 2008 (RS 822.115).
+con effetto dal 1° gen. 2008 (RU 2007 4959).
 Introdotto dal n. I dell’O del 7 apr. 2004, in vigore dal 1° gen. 2005
 (RU 2004 2411).
 
@@ -194,7 +194,7 @@ Stati esteri comprende:
 7
 
 Abrogato dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani lavoratori,
-con effetto dal 1° gen. 2008 (RS 822.115).
+con effetto dal 1° gen. 2008 (RU 2007 4959).
 Introdotto dal n. I dell’O del 7 apr. 2004, in vigore dal 1° gen. 2005
 (RU 2004 2411).
 
@@ -816,42 +816,62 @@ Art. 30
 Lavoro notturno senza alternanza con il lavoro diurno
 (art. 25 e 26 LL)
 
-1 Il lavoro notturno durante più di sei settimane senza alternanza con il lavoro diurno
+1 Il lavoro notturno durante più di sei settimane e fino a 12 settimane al massimo
 
-conformemente all’articolo 25 capoverso 3 della legge è ammesso purché:
+senza alternanza con il lavoro diurno conformemente all’articolo 25 capoverso 3
+della legge è ammesso purché:10
+10
 
 12
 
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3111).
+
+Ordinanza 1 concernente la legge sul lavoro
+
+822.111
+
+a.11 esso sia indispensabile per ragioni aziendali o la maggioranza dei lavoratori
+interessati chieda per scritto di rinunciare all’alternanza tra lavoro diurno e
+notturno poiché tale alternanza non è per loro accettabile, in particolare per
+ragioni personali o familiari;
+b.
+
+il lavoratore abbia dato il suo consenso per scritto; e
+
+c.
+
+nello spazio di 24 settimane, i periodi di lavoro diurno abbiano complessivamente almeno la stessa durata dei periodi di lavoro notturno.
+
+2 Il lavoro notturno durante più di 12 settimane senza alternanza conformemente
+
+all’articolo 25 capoverso 3 della legge è ammesso purché:
 a.
 
-esso sia necessario per ragioni aziendali;
+esso sia indispensabile per ragioni aziendali o la maggioranza dei lavoratori
+interessati chieda per scritto di rinunciare all’alternanza tra lavoro diurno e
+notturno poiché tale alternanza non è per loro accettabile, in particolare per
+ragioni personali o familiari;
 
 b.
 
 il lavoratore abbia dato il suo consenso per scritto; e
 
-Ordinanza 1 concernente la legge sul lavoro
-
 c.
 
-822.111
+i presupposti giusta l’articolo 29 capoverso 1 lettere a–d siano adempiuti.12
 
-nello spazio di 24 settimane, i periodi di lavoro diurno abbiano complessivamente almeno la stessa durata dei periodi di lavoro notturno.
+2bis Vi è indispensabilità per ragioni aziendali secondo i capoversi 1 lettera a e 2
+lettera a se:
 
-2 Il lavoro notturno durante più di 12 settimane senza alternanza con il lavoro diurno
-
-conformemente all’articolo 25 capoverso 3 della legge è ammesso purché:
 a.
 
-i presupposti giusta l’articolo 29 capoverso 1 lettere a-d siano adempiuti;
+si tratta di un lavoro notturno per il quale non esiste un lavoro diurno e serale
+corrispondente; oppure
 
 b.
 
-esso sia indispensabile per ragioni aziendali; e
-
-c.
-
-il lavoratore abbia dato il suo consenso per scritto.
+nel mercato del lavoro ordinario non può essere reclutato sufficiente personale qualificato per costituire squadre da impiegare in alternanza.13
 
 3 I lavoratori che effettuano lavoro notturno conformemente al capoverso 2:
 
@@ -869,6 +889,22 @@ giorni di congedo.
 4 I presupposti e le condizioni di cui ai capoversi 1–3 non sono applicabili ai lavoratori che svolgono lavoro notturno regolare al massimo durante un’ora situata
 all’inizio o al termine del lavoro notturno fra le 05.00 e le 06.00 o fra le 23.00 e le
 24.00.
+
+11
+12
+13
+
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3111).
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3111).
+Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3111).
+
+13
+
+822.111
+
+Tutela dei lavoratori
 
 Sezione 7: Supplemento salariale e tempo di riposo supplementare
 Art. 31
@@ -904,11 +940,6 @@ a.
 b.
 
 36 ore, dedotte le pause, nel caso della settimana di quattro giorni.
-13
-
-822.111
-
-Tutela dei lavoratori
 
 2 Un sistema di orario di lavoro è considerato proprio dell’azienda se è applicato
 
@@ -939,6 +970,12 @@ residenza, indennità di economia domestica né indennità per figli.
 2 Nel salario a cottimo, il supplemento salariale è, di regola, calcolato secondo il
 salario all’ora conseguito in media durante il periodo di paga, senza indennità di
 residenza, indennità di economia domestica né indennità per figli.
+
+14
+
+Ordinanza 1 concernente la legge sul lavoro
+
+822.111
 
 La legislazione federale sull’assicurazione per la vecchiaia e per i superstiti è
 applicabile per analogia alla valutazione del salario in natura, delle prestazioni di
@@ -971,20 +1008,17 @@ coincidano con un periodo di riposo o un periodo di riposo compensativo.
 4 In caso di sistemi di organizzazione del tempo di lavoro a tre o più squadre che
 
 prevedono la partecipazione del lavoratore a tutte le squadre, vale quanto segue:
-14
-
-Ordinanza 1 concernente la legge sul lavoro
-
 a.
-
-822.111
 
 la durata di una squadra non può superare 10 ore, pause incluse;
 
-b.10 la rotazione delle squadre si effettua dal mattino verso la sera e dalla sera
+b.14
+
+la rotazione delle squadre si effettua dal mattino verso la sera e dalla sera
 verso la notte (rotazione in avanti); una rotazione in senso inverso è
 ammessa solo in via eccezionale, se la maggioranza dei lavoratori interessati
 ne fa richiesta scritta;
+
 c.
 
 il lavoro straordinario giusta l’articolo 25 è ammesso solo in giorni feriali
@@ -1000,10 +1034,20 @@ e di lavoro notturno
 È possibile rinunciare alla rotazione delle squadre se:
 a.
 
+14
+
 i lavoratori possono lavorare solo al mattino o alla sera a causa di particolare
 ragioni personali;
 
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° dic. 2008
+(RU 2008 5181).
+
+15
+
+822.111
 b.
+
+Tutela dei lavoratori
 
 una delle due squadre è notevolmente più breve dell’altra e non supera le
 cinque ore.
@@ -1039,19 +1083,10 @@ essere ridotto come segue:
 
 a.
 
-10
-
 a 17 se la durata del lavoro giornaliero del singolo lavoratore non supera otto
 ore;
-Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° dic. 2008
-(RU 2008 5181).
 
-15
-
-822.111
 b.
-
-Tutela dei lavoratori
 
 a 13 se, oltre alla condizione di cui alla lettera a, la durata della settimana
 lavorativa, comprese le pause, non supera 42 ore.
@@ -1076,7 +1111,15 @@ Questo spazio può essere eccezionalmente prolungato fino a 20 settimane.
 
 singoli periodi di sette giorni consecutivi. In via eccezionale, può essere prolungata a
 60 ore se gran parte della durata del lavoro si compone di mero tempo di presenza e
-se il lavoratore non è esposto ad attività gravose dal profilo fisico, psichico e mentale. La durata massima della settimana lavorativa va quindi rispettata nella media di
+se il lavoratore non è esposto ad attività gravose dal profilo fisico, psichico e men-
+
+16
+
+Ordinanza 1 concernente la legge sul lavoro
+
+822.111
+
+tale. La durata massima della settimana lavorativa va quindi rispettata nella media di
 16 settimane.
 3 La durata del lavoro per singolo lavoratore non può superare nove ore su 24 e deve
 
@@ -1100,9 +1143,6 @@ alcuni giorni.
 2 L’occupazione di lavoratori in squadre durante il fine settimana fra il giovedì sera
 
 (alle 20.00) e il lunedì mattina (dalle 05.00 alle 07.00) è ammessa purché:
-
-16
-
 a.
 
 i lavoratori, fatta eccezione per casi eccezionali quali le sostituzioni in caso
@@ -1116,10 +1156,6 @@ di 12 ore;
 c.
 
 la durata del riposo giornaliero di 11 ore non sia ridotta;
-
-Ordinanza 1 concernente la legge sul lavoro
-
-822.111
 
 d.
 
@@ -1151,6 +1187,12 @@ carattere eccezionale. È possibile un prolungamento unico di sei mesi.
 2 Il lavoro notturno è considerato regolare o periodico quando il volume temporale
 
 dello stesso supera le condizioni di cui al capoverso 1.
+17
+
+822.111
+
+Tutela dei lavoratori
+
 3 Il lavoro domenicale è considerato temporaneo ai sensi dell’articolo 19 della legge
 
 quando:
@@ -1197,11 +1239,6 @@ la durata prevista del permesso;
 e.
 
 la conferma del consenso del lavoratore;
-17
-
-822.111
-
-Tutela dei lavoratori
 
 f.
 
@@ -1222,6 +1259,8 @@ Rilascio del permesso
 (art. 49 LL)
 
 1 Il permesso concernente la durata del lavoro indica:
+
+18
 
 a.
 
@@ -1245,6 +1284,10 @@ e.
 
 i giorni, notti od ore permessi, l’orario permesso, la durata del riposo e le
 pause da osservare, la rotazione delle squadre ed eventuali deroghe;
+
+Ordinanza 1 concernente la legge sul lavoro
+
+822.111
 
 f.
 
@@ -1281,12 +1324,6 @@ Definizione di visita medica e consulenza
 in questione. L’estensione della visita dipende dal tipo di attività che il lavoratore
 deve esercitare e dai rischi sul posto di lavoro. L'Ufficio federale emana una guida
 per la visita medica e la consulenza.
-18
-
-Ordinanza 1 concernente la legge sul lavoro
-
-822.111
-
 2 La visita medica giusta gli articoli 29, 30 e 45 dev’essere effettuata da un medico
 
 che si è familiarizzato con il processo di lavoro, le condizioni di lavoro e i principi di
@@ -1307,6 +1344,13 @@ Diritto alla visita medica e alla consulenza
 1 Il lavoratore che lavora per 25 notti o più nel corso di un anno ha diritto, su richie-
 
 sta, a una visita medica e alla consulenza.
+
+19
+
+822.111
+
+Tutela dei lavoratori
+
 2 Il lavoratore può far valere il suo diritto alla visita medica e alla consulenza a
 
 intervalli regolari di due anni. Dopo il compimento dei 45 anni, il lavoratore può far
@@ -1350,13 +1394,6 @@ elencata nel capoverso 1 e successivamente si svolgono ogni due anni.
 3 Il medico incaricato della visita comunica le sue conclusioni quanto all’idoneità o
 
 all’inidoneità al lavoratore interessato, al datore di lavoro e all’autorità competente.
-
-19
-
-822.111
-
-Tutela dei lavoratori
-
 4 I lavoratori che secondo il medico non sono idonei o che rifiutano di sottoporsi alla
 
 visita non possono essere impiegati durante la notte per le attività di cui al capoverso
@@ -1368,6 +1405,12 @@ l’impiego integrale o parziale del lavoratore, purché l’azienda adotti le m
 visita sono svincolati dal segreto professionale nei confronti del datore di lavoro in
 quanto sia necessario per adottare misure nell’azienda e sempreché il lavoratore in
 questione dia il suo consenso.
+
+20
+
+Ordinanza 1 concernente la legge sul lavoro
+
+822.111
 
 Sezione 2: Ulteriori misure
 Art. 46
@@ -1395,19 +1438,8 @@ d.
 sostenere i lavoratori che hanno obblighi di educazione o di assistenza conformemente all’articolo 36 della legge, affinché essi possano provvedervi
 direttamente o attraverso terzi.
 
-Capitolo 4:11 …
+Capitolo 4:15 …
 Art. 47 a 59
-
-11
-
-20
-
-Abrogato dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani lavoratori,
-con effetto dal 1° gen. 2008 (RS 822.115).
-
-Ordinanza 1 concernente la legge sul lavoro
-
-822.111
 
 Capitolo 5: Protezione speciale delle donne
 Sezione 1: Occupazione durante la maternità
@@ -1426,8 +1458,19 @@ in alcun modo le nove ore.
 computato come segue sul tempo di lavoro:
 a.
 
+15
+
 il periodo che una madre dedica all’allattamento all’interno dell’azienda è
 considerato tempo di lavoro;
+
+Abrogato dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani lavoratori,
+con effetto dal 1° gen. 2008 (RU 2007 4959).
+
+21
+
+822.111
+
+Tutela dei lavoratori
 
 b.
 
@@ -1470,19 +1513,15 @@ esclusione di cui al capoverso 4.
 
 minare minacce pericolose per la salute della madre e del bambino, l’efficacia di
 queste misure deve essere verificata periodicamente, almeno ogni trimestre. Se
-
-21
-
-822.111
-
-Tutela dei lavoratori
-
 l’obiettivo di protezione non viene raggiunto, occorre procedere conformemente agli
 articoli 64 capoverso 2 e 65 della presente ordinanza.
 3 Sono considerati lavori pericolosi o gravosi per le donne incinte e le madri allat-
 
 tanti tutti quei lavori che, per esperienza, si ripercuotono negativamente sulla salute
 di queste donne e dei loro bambini. Ne fanno parte in particolare:
+
+22
+
 a.
 
 lo spostamento manuale di carichi pesanti;
@@ -1506,6 +1545,10 @@ i lavori che espongono al freddo o al caldo oppure a un’umidità eccessiva;
 f.
 
 i lavori sottoposti agli effetti di radiazioni nocive o al rumore;
+
+Ordinanza 1 concernente la legge sul lavoro
+
+822.111
 
 g.
 
@@ -1531,7 +1574,7 @@ Valutazione dei rischi e informazione
 con lavori pericolosi o gravosi per la madre e il bambino giusta
 l’articolo 62 deve, mediante un esperto competente, procedere alla valutazione dei
 rischi secondo i principi dell’articolo 11a segg. dell’ordinanza del 19 dicembre
-198312 sulla prevenzione degli infortuni e delle malattie professionali e alle prescrizioni specifiche sul ricorso a specialisti in caso di maternità.
+198316 sulla prevenzione degli infortuni e delle malattie professionali e alle prescrizioni specifiche sul ricorso a specialisti in caso di maternità.
 2 La valutazione dei rischi è effettuata prima dell’assunzione di donne in un’azienda
 
 o in una parte dell’azienda giusta l’articolo 62 e in occasione di ogni modifica
@@ -1540,28 +1583,15 @@ importante delle condizioni di lavoro.
 
 cialisti devono essere registrati per scritto. Nella valutazione dei rischi occorre
 osservare:
-
-12
-13
-
-22
-
 a.
 
 le prescrizioni giusta l’articolo 62 capoverso 4;
 
 b.
 
-le prescrizioni dell’ordinanza 3 del 18 agosto 199313 concernente la legge; e
-
-RS 832.30
-RS 822.113
-
-Ordinanza 1 concernente la legge sul lavoro
+le prescrizioni dell’ordinanza 3 del 18 agosto 199317 concernente la legge; e
 
 c.
-
-822.111
 
 l’ordinanza del 19 dicembre 1983 sulla prevenzione degli infortuni e delle
 malattie professionali.
@@ -1580,6 +1610,19 @@ Esenzione dal lavoro e trasferimento
 1 Le donne incinte e le madri allattanti sono esentate, su loro domanda, da lavori che
 
 sono gravosi per loro.
+
+16
+17
+
+RS 832.30
+RS 822.113
+
+23
+
+822.111
+
+Tutela dei lavoratori
+
 2 Le donne che, conformemente al certificato medico, nei primi mesi dopo il parto
 
 non hanno ripreso appieno la propria capacità lavorativa, non possono essere impiegate in lavori che superano detta capacità.
@@ -1627,12 +1670,6 @@ d.
 
 attività di breve durata a carattere non manuale.
 
-23
-
-822.111
-
-Tutela dei lavoratori
-
 Capitolo 6: Obblighi particolari del datore di lavoro e del lavoratore
 Sezione 1: Regolamento aziendale
 Art. 67
@@ -1643,18 +1680,29 @@ o emanato dal datore di lavoro
 
 1 La delegazione dei lavoratori è eletta liberamente se l’elezione è avvenuta secondo
 
-i principi degli articoli 5–7 della legge del 17 dicembre 199314 sulla partecipazione.
+i principi degli articoli 5–7 della legge del 17 dicembre 199318 sulla partecipazione.
 2 Se il regolamento aziendale è emanato dal datore di lavoro, un esemplare è affisso
 
-nell’azienda in luogo ben visibile o è distribuito ai lavoratori. Entro quattro settimane, i lavoratori possono esprimere per scritto il loro parere o devono essere ascoltati personalmente dal datore di lavoro.
+nell’azienda in luogo ben visibile o è distribuito ai lavoratori. Entro quattro setti18
+
+24
+
+RS 822.14
+
+Ordinanza 1 concernente la legge sul lavoro
+
+822.111
+
+mane, i lavoratori possono esprimere per scritto il loro parere o devono essere ascoltati personalmente dal datore di lavoro.
 Art. 68
 
 Pubblicazione del regolamento aziendale
 (art. 39 LL)
 
 1 Il regolamento aziendale va affisso nell’azienda in luogo ben visibile o distribuito
+
 ai lavoratori.
-2 Esso va inviato all’autorità cantonale.15
+2 Esso va inviato all’autorità cantonale.19
 
 Sezione 2: Ulteriori obblighi nei confronti dei lavoratori
 Art. 69
@@ -1673,21 +1721,7 @@ un impiego previsto con i nuovi orari di lavoro, sul momento dell’introduzione
 verso 1 lettera b della legge le prescrizioni della legge e della presente ordinanza in
 materia di protezione dei giovani, di maternità e di attribuzione di periodi di riposo
 compensativi per il lavoro notturno.
-
-14
-15
-
-24
-
-RS 822.14
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-
-Ordinanza 1 concernente la legge sul lavoro
-
 Art. 70
-
-822.111
 
 Informazione e istruzione dei lavoratori
 (art. 48 LL)
@@ -1702,7 +1736,18 @@ caso di modifica delle condizioni di lavoro; se necessario, va ripetuta.
 2 Le informazioni e le istruzioni devono essere impartite durante l’orario di lavoro e
 
 non possono essere messe a carico dei lavoratori.
+
+19
+
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+
+25
+
+822.111
 Art. 71
+
+Tutela dei lavoratori
 
 Partecipazione dei lavoratori
 (art. 48 e 6 cpv. 3 LL)
@@ -1722,7 +1767,9 @@ Art. 72
 Accesso all’azienda
 (art. 45 LL)
 
-1 Il datore di lavoro deve permettere agli organi d’esecuzione e di vigilanza l’accesso a tutti i locali dell’azienda, compresi i refettori e i soggiorni.
+1 Il datore di lavoro deve permettere agli organi d’esecuzione e di vigilanza l’ac-
+
+cesso a tutti i locali dell’azienda, compresi i refettori e i soggiorni.
 2 Gli organi d’esecuzione e di vigilanza, nell’ambito dei loro compiti, possono inter-
 
 rogare il datore di lavoro e, in assenza di terzi, i lavoratori occupati nell’azienda
@@ -1734,6 +1781,8 @@ Elenchi e altri atti
 
 1 Gli elenchi e gli atti devono contenere i dati necessari all’esecuzione della legge, in
 particolare:
+
+26
 
 a.
 
@@ -1750,12 +1799,7 @@ la durata (giornaliera e settimanale) del lavoro effettivamente svolto, inclusi
 il lavoro compensativo e il lavoro straordinario nonché la loro posizione
 sull’arco della giornata;
 
-25
-
-822.111
 d.
-
-Tutela dei lavoratori
 
 i giorni di riposo o di riposo compensativo concessi settimanalmente se non
 cadono regolarmente di domenica;
@@ -1782,7 +1826,11 @@ i.
 i risultati delle inchieste mediche quanto all’idoneità o all’inidoneità in caso
 di lavoro notturno o di maternità;
 
+Ordinanza 1 concernente la legge sul lavoro
+
 j.
+
+822.111
 
 la presenza di motivi di esclusione oppure i risultati della valutazione dei
 rischi in caso di maternità e le misure aziendali adottate di conseguenza.
@@ -1817,22 +1865,14 @@ Ufficio federale
 
 1 L’Ufficio federale è il servizio della Confederazione preposto alla protezione dei
 
-lavoratori. Esso esplica in particolare i seguenti compiti:16
+lavoratori. Esso esplica in particolare i seguenti compiti:20
+
+20
+
 a.
-
-16
-
-26
 
 controlla e coordina l’applicazione della legge da parte dei Cantoni e vigila
 sull’uniformità dell’applicazione del diritto;
-
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-
-Ordinanza 1 concernente la legge sul lavoro
-
-822.111
 
 b.
 
@@ -1856,6 +1896,15 @@ f.
 
 studia questioni di fondo e casi particolari relativi alla protezione dei lavoratori e chiarisce casi di importanza generale;
 
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+
+27
+
+822.111
+
+Tutela dei lavoratori
+
 g.
 
 sostiene gli sforzi intesi a promuovere la protezione della salute sul posto di
@@ -1874,7 +1923,7 @@ nelle amministrazioni pubbliche;
 j.
 
 applica la procedura di approvazione dei piani giusta gli articoli 7 e 8 della
-legge nell’ambito del coordinamento della procedura federale giusta l’articolo 62a – 62c della legge federale del 21 marzo 199717 sull’organizzazione
+legge nell’ambito del coordinamento della procedura federale giusta l’articolo 62a – 62c della legge federale del 21 marzo 199721 sull’organiz-zazione
 del Governo e dell’Amministrazione.
 
 2 Sempreché lo esigano i compiti di cui al capoverso 1, l’Ufficio federale ha accesso
@@ -1889,26 +1938,13 @@ assolverli.
 
 federale può prescrivere moduli uniformi per domande, permessi e
 approvazioni.
-Art. 7618
+Art. 7622
 
 Competenze regionali degli Ispettorati federali del lavoro
 
 Il Dipartimento federale dell’economia definisce le competenze regionali degli
 Ispettorati federali del lavoro conformemente all’articolo 42 capoverso 4 della legge.
-
-17
-18
-
-RS 172.010
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-
-27
-
-822.111
 Art. 77
-
-Tutela dei lavoratori
 
 Decisioni dell’Ufficio federale e misure sostitutive
 (art. 42, 50, 51 e 53 LL)
@@ -1927,9 +1963,25 @@ conferma.
 
 misure imposte, l’Ufficio federale adotta le misure che si impongono a spese del
 datore di lavoro e pronuncia le sanzioni penali appropriate.
-4 …19
+4 …23
+
+21
+22
+23
+
+28
+
+RS 172.010
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+
+Ordinanza 1 concernente la legge sul lavoro
 
 Art. 78
+
+822.111
 
 Misure concernenti l’alta vigilanza
 (art. 42 LL)
@@ -1949,11 +2001,6 @@ Compiti
 1 Sempreché l’esecuzione della legge e delle ordinanze non sia riservata alla Confe-
 
 derazione, essa spetta alle autorità cantonali le quali devono in particolare:
-
-19
-
-28
-
 a.
 
 eseguire controlli nelle aziende sull’osservanza delle prescrizioni della legge
@@ -1970,13 +2017,6 @@ c.
 informare i datori di lavoro, i lavoratori, le loro organizzazioni nonché altre
 organizzazioni professionali e servizi interessati su questioni d’attualità e
 relativi sviluppi.
-
-Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-
-Ordinanza 1 concernente la legge sul lavoro
-
-822.111
 
 2 I Cantoni provvedono affinché:
 
@@ -2004,7 +2044,12 @@ perfezionamento professionale e il numero delle persone preposte alla vigilanza 
 impiegare per ogni Cantone in funzione del numero delle aziende, dei compiti legali
 da adempiere e della loro complessità.
 
+29
+
+822.111
 Art. 80
+
+Tutela dei lavoratori
 
 Comunicazioni e rapporti
 (art. 41 LL)
@@ -2040,18 +2085,7 @@ all’alta vigilanza.
 fine dell’anno di riferimento.
 4 L’autorità cantonale trasmette all’Ufficio federale una copia dei permessi concer-
 
-nenti la durata del lavoro da essa rilasciati e lo informa delle decisioni e dei provvedimenti presi conformemente agli articoli 51 capoversi 2 e 3, 52 e 53 della legge.20
-
-20
-
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-
-29
-
-822.111
-
-Tutela dei lavoratori
+nenti la durata del lavoro da essa rilasciati e lo informa delle decisioni e dei provvedimenti presi conformemente agli articoli 51 capoversi 2 e 3, 52 e 53 della legge.24
 
 Sezione 3: Commissione federale del lavoro
 Art. 81
@@ -2084,6 +2118,18 @@ cabile alle autorità federali.
 4 Per l’esame di determinati problemi, la Commissione può costituire sottocommis-
 
 sioni e ricorrere a periti.
+
+24
+
+30
+
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+
+Ordinanza 1 concernente la legge sul lavoro
+
+822.111
+
 5 Il regolamento interno è emanato dal Dipartimento federale dell’economia, d’inte-
 
 sa con la Commissione.
@@ -2097,7 +2143,6 @@ Obbligo del segreto
 (art. 44 LL)
 
 1 L’obbligo del segreto giusta l’articolo 44 della legge riguarda anche le autorità di
-
 vigilanza e di esecuzione della legge, i membri della Commissione federale del
 lavoro, i periti e gli ispettori specializzati ai quali si ricorre.
 2 Se si ricorre a periti e a ispettori specializzati, questi vanno resi attenti per scritto al
@@ -2112,13 +2157,6 @@ Comunicazione di dati personali degni di particolare protezione
 
 stanze, non è evidentemente al corrente della comunicazione di dati che la riguardano, è necessario notificarle la comunicazione e l’effettiva estensione dei suoi dati
 personali, accordandole inoltre l’opportunità di esprimersi in merito.
-
-30
-
-Ordinanza 1 concernente la legge sul lavoro
-
-822.111
-
 2 È possibile rinunciare ad accordare il diritto di essere ascoltato prima della comunicazione dei dati qualora sussista il pericolo che vengano lesi i diritti o importanti
 interessi di terzi o che venga impedito l’adempimento di compiti legali, oppure se,
 entro i termini, l’interessato non si manifesta o è introvabile.
@@ -2144,12 +2182,19 @@ di particolare protezione
 1 La comunicazione generale di dati personali non degni di particolare protezione è
 
 rivolta alle autorità di esecuzione e di vigilanza della legge e della legge sull’assicurazione contro gli infortuni.
+
+31
+
+822.111
+
+Tutela dei lavoratori
+
 2 Nel singolo caso e su richiesta motivata è possibile comunicare anche a terzi dati
 personali non degni di particolare protezione, qualora si possa far valere un interesse
 pubblico o un interesse privato superiore.
 
 Sezione 2: Sistemi di informazione e di documentazione
-Art. 8521
+Art. 8525
 
 Sistema di informazione e di documentazione della Confederazione
 (art. 44b LL e. 96 LAINF)
@@ -2158,9 +2203,6 @@ Sistema di informazione e di documentazione della Confederazione
 
 federale, nell’ambito della sua attività di vigilanza e di esecuzione,
 gestisce un sistema automatizzato di informazione e di documentazione per:
-
-21
-
 a.
 
 i permessi concernenti la durata del lavoro;
@@ -2179,15 +2221,6 @@ d.
 la banca dati inerente all’esecuzione, gestita dalla Commissione federale di
 coordinamento per la sicurezza sul lavoro (CFSL), che contiene in particolare dati sull’attività d’ispezione degli organi d’esecuzione della legge e
 della LAINF;
-
-Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° giu. 2009
-(RU 2009 2399).
-
-31
-
-822.111
-
-Tutela dei lavoratori
 
 e.
 
@@ -2217,6 +2250,10 @@ la data di registrazione nel sistema e la data di cancellazione.
 
 3 Il sistema può inoltre contenere:
 
+25
+
+32
+
 a.
 
 i piani, le descrizioni dei piani, le approvazioni dei piani e i permessi
@@ -2236,7 +2273,14 @@ d.
 le decisioni, le valutazioni dei rischi, le perizie, le denunce e le sentenze
 penali.
 
-Art. 8622
+Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° giu. 2009
+(RU 2009 2399).
+
+Ordinanza 1 concernente la legge sul lavoro
+
+Art. 8626
+
+822.111
 
 Sistemi di informazione e di documentazione dei Cantoni
 (art. 44b LL)
@@ -2260,7 +2304,7 @@ c.
 i piani, le descrizioni dei piani, le approvazioni dei piani e i permessi
 d’esercizio.
 
-Art. 8723
+Art. 8727
 
 Scambio di dati e sicurezza dei dati
 (art. 44 cpv. 2, 44a e 44b LL)
@@ -2270,21 +2314,6 @@ Scambio di dati e sicurezza dei dati
 legge o della LAINF si scambiano reciprocamente i dati se ciò è necessario per
 l’adempimento dei loro compiti legali. L’autorità cantonale comunica immediatamente all’Ufficio federale in particolare i dati di cui all’articolo 86 capoverso 2
 lettere a e b.
-
-22
-23
-
-32
-
-Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° giu. 2009
-(RU 2009 2399).
-Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° giu. 2009
-(RU 2009 2399).
-
-Ordinanza 1 concernente la legge sul lavoro
-
-822.111
-
 2 Le autorità della Confederazione e dei Cantoni possono connettere i loro sistemi
 
 automatizzati di informazione e di documentazione.
@@ -2314,6 +2343,20 @@ Protezione dei dati
 
 I diritti delle persone interessate, in particolare il diritto di informazione, di rettifica
 e di cancellazione, sono retti dalle disposizioni della legge federale del 19 giugno
+26
+27
+
+Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° giu. 2009
+(RU 2009 2399).
+Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° giu. 2009
+(RU 2009 2399).
+
+33
+
+822.111
+
+Tutela dei lavoratori
+
 1992 sulla protezione dei dati, sempreché la legge non preveda disposizioni deroganti.
 Art. 90
 
@@ -2325,18 +2368,7 @@ informazione è disciplinata dalla legge del 19 giugno 1992 sulla protezione dei
 Capitolo 9: Disposizioni finali
 Sezione 1: Diritto previgente: abrogazione
 Art. 91
-L’ordinanza 1 del 14 gennaio 196624 concernente la legge sul lavoro è abrogata.
-
-24
-
-[RU 1966 85, 1969 81 n. II lett. E n. 1 376, 1972 800, 1974 1817, 1977 2367, 1978 1707,
-1979 643, 1989 2483, 2000 187 art. 22 cpv. 1 n. 8]
-
-33
-
-822.111
-
-Tutela dei lavoratori
+L’ordinanza 1 del 14 gennaio 196628 concernente la legge sul lavoro è abrogata.
 
 Sezione 2: Disposizioni transitorie
 Art. 92
@@ -2347,7 +2379,7 @@ del diritto anteriore
 I permessi concernenti la durata del lavoro rilasciati in virtù del diritto anteriore
 rimangono in vigore fino alla loro scadenza, tuttavia la più tardi fino al 31 marzo
 2003.
-Art. 9325
+Art. 9329
 
 Sezione 3: Entrata in vigore
 Art. 94
@@ -2356,13 +2388,16 @@ Art. 94
 
 (art. 83–91) entrano in vigore contemporaneamente alla legge federale del 24 marzo
 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di
-dati personali26.
+dati personali30.
 
-25
-26
+28
+29
+30
 
 34
 
+[RU 1966 85, 1969 81 n. II lett. E n. 1 376, 1972 800, 1974 1817, 1977 2367, 1978 1707,
+1979 643, 1989 2483, 2000 187 art. 22 cpv. 1 n. 8]
 Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 RU 2000 1891 1914. Questa L è entrata in vigore il 1° set. 2000.
