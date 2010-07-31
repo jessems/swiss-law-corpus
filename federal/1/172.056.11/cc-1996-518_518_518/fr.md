@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/518_518_518"
 title: "Ordonnance du 11 décembre 1995 sur les marchés publics (OMP)"
 short: "OMP"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/518_518_518/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-518_518_518-20100101-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/518_518_518/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-518_518_518-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les marchés publics
 172.056.11
 
 (OMP)
-du 11 décembre 1995 (Etat le 1er janvier 2010)
+du 11 décembre 1995 (Etat le 1er août 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 2 et 3, 7, al. 2, 10, al. 3, 13, al. 2 et 3, 17, 19, al. 2, 20, al. 2, 24, al. 1,
@@ -1300,16 +1300,13 @@ Art. 3251
 Champ d’application
 
 Sont soumis aux dispositions du présent chapitre:
-a.
-
-toutes les autorités et les unités administratives visées à l’art. 6 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
-l’administration52, les services postaux et les services des automobiles de La
-Poste Suisse et les adjudicateurs au sens de l’art. 2a, pour les marchés:
-1. dont la valeur est inférieure aux seuils fixés à l’art. 6 de la loi et à
-l’art. 2a, al. 3, de la présente ordonnance, ou
-2. qui n’entrent pas dans le champ d’application de la loi pour d’autres
-motifs;
-
+a. 52 les adjudicateurs qui relèvent de la présente loi, les unités de l’administration
+fédérale visées aux art. 7 et 7a , al. 1, de l’ordonnance du 25 novembre 1998
+sur l’organisation du gouvernement et de l’administration (OLOGA)53 et La
+Poste Suisse, pour l’adjudication de prestations destinées à ses services postaux ou ses services des automobiles, lorsque le marché:
+1. a une valeur inférieure aux seuils fixés à l’art. 6 de la loi et à l’art. 2a,
+al. 3, de la présente ordonnance, ou
+2. n’entre pas dans le champ d’application de la loi pour d’autres motifs;
 b.
 
 les entreprises d’armement, pour les marchés publics soumis à la présente
@@ -1329,7 +1326,7 @@ d’un Etat étranger ne doivent être pris en considération que si cet Etat ac
 réciprocité aux soumissionnaires suisses.
 2 Ne sont pas soumis au principe de la réciprocité les marchés adjugés dans le cadre
 
-de l’arrêté du 4 octobre 1991 sur le transit alpin53.
+de l’arrêté du 4 octobre 1991 sur le transit alpin54.
 3 Le SECO indique périodiquement aux services d’achat dans quelle mesure les
 
 Etats accordent la réciprocité. Il répond aux questions des soumissionnaires à ce
@@ -1351,11 +1348,14 @@ invitant à soumissionner ou selon la procédure de gré à gré.
 51
 52
 53
+54
 
 18
 
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
+Nouvelle teneur selon le ch. 2 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3175).
 RS 172.010.1
 RS 742.104
 
@@ -1366,10 +1366,10 @@ Marchés publics - O
 2 Sont applicables aux marchés adjugés selon la procédure ouverte ou sélective les
 
 dispositions de la loi et celles du chap. 2 de la présente ordonnance, à l’exception de
-la section 3. 54
+la section 3. 55
 3 Sont applicables aux marchés adjugés selon la procédure ouverte ou sélective par
 les services des automobiles de La Poste Suisse et par les CFF, l’art. 18, al. 2, de la
-loi et l’art. 16, al. 5 et 6, de la présente ordonnance.55
+loi et l’art. 16, al. 5 et 6, de la présente ordonnance.56
 
 Art. 35
 
@@ -1380,7 +1380,7 @@ Procédure invitant à soumissionner
 soumissionnaires, sans lancer d’appel d’offres, à présenter une offre.
 2 Il doit si possible demander au moins trois offres. Une au moins d’entre elles doit
 
-provenir d’un soumissionnaire d’une autre région. 56
+provenir d’un soumissionnaire d’une autre région. 57
 3 Peuvent être adjugés selon la procédure invitant à soumissionner:
 
 a.
@@ -1392,18 +1392,17 @@ b.
 les marchés de fournitures et de services dont la valeur n’atteint pas le seuil
 fixé à l’art. 6, al. 1, let. a et b, de la loi;
 
-c.57 les marchés de fournitures et de services des services des automobiles de La
+c.58 les marchés de fournitures et de services des services des automobiles de La
 Poste Suisse, dont la valeur n’atteint pas le seuil fixé à l’art. 6, al. 1, let. d, de
 la loi;
-d.58 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. a, dont
+d.59 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. a, dont
 la valeur n’atteint pas le seuil fixé à l’art. 2a, al. 3, let. a;
-e.59 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. b,
+e.60 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. b,
 dont la valeur n’atteint pas le seuil fixé à l’art. 2a, al. 3 let. b;
-f.60 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. c, dont
+f.61 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. c, dont
 la valeur n’atteint pas le seuil fixé à l’art. 2a, al. 3, let. c;
-g.61 les marchés de construction dont la valeur n’atteint pas 2 millions de francs;
-h.62 les marchés de construction au sens de l’art. 14.
-54
+g.62 les marchés de construction dont la valeur n’atteint pas 2 millions de francs;
+h.63 les marchés de construction au sens de l’art. 14.
 55
 56
 57
@@ -1412,6 +1411,7 @@ h.62 les marchés de construction au sens de l’art. 14.
 60
 61
 62
+63
 
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
@@ -1445,26 +1445,26 @@ Procédure de gré à gré
 2 L’adjudicateur peut en outre adjuger un marché directement, sans lancer d’appel
 
 d’offres, si l’une des conditions suivantes est remplie:
-a.63 le marché est adjugé dans les limites définies à l’art. 3, al. 1, let. a à d, et
+a.64 le marché est adjugé dans les limites définies à l’art. 3, al. 1, let. a à d, et
 al. 2, de la loi;
-b. 64 le marché est un marché de construction ou de services d’une valeur inférieure à 150 000 francs;
-c. 65 le marché est un marché de fournitures d’une valeur inférieure à
+b. 65 le marché est un marché de construction ou de services d’une valeur inférieure à 150 000 francs;
+c. 66 le marché est un marché de fournitures d’une valeur inférieure à
 50 000 francs;
-d. 66 le marché porte sur des prestations complémentaires à un marché qui a été
+d. 67 le marché porte sur des prestations complémentaires à un marché qui a été
 adjugé en procédure d’appel d’offres ou en procédure invitant à soumissionner, et un changement de soumissionnaire est impossible pour des raisons
 économiques ou techniques ou entraînerait pour l’adjudicateur des difficultés
 considérables ou une augmentation disproportionnée des frais;
 e.
 
-...67
+...68
 
-f.68
+f.69
 
 il s’agit d’un marché selon l’art. 3, al. 1, let. e, de la loi, la procédure de gré à
 gré pour le maintien, dans le pays, d’entreprises importantes pour la défense
 nationale étant indispensable.
 
-3 Si des biens sont acquis avec des services, la valeur seuil des biens est applicable.69
+3 Si des biens sont acquis avec des services, la valeur seuil des biens est applicable.70
 
 Art. 37
 
@@ -1479,13 +1479,13 @@ Conclusion du contrat
 
 La conclusion du contrat est régie par les dispositions de l’art. 29.
 
-63
 64
 65
 66
 67
 68
 69
+70
 
 20
 
@@ -1505,7 +1505,7 @@ Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 
 
 Marchés publics - O
 
-Art. 3970
+Art. 3971
 
 172.056.11
 
@@ -1564,7 +1564,7 @@ Procédure applicable
 sélective si la valeur du marché en question atteint le seuil déterminant fixé à l’art. 6,
 al. 1, de la loi ou 2 millions de francs dans le cas des concours portant sur les études
 et la réalisation de constructions.
-70
+71
 
 Nouvelle teneur selon par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6149).
@@ -1696,10 +1696,10 @@ d’autres personnes que l’adjudicateur choisit librement.
 4 Les membres du jury et les experts auxquels il est fait appel doivent être indépen-
 
 dants des soumissionnaires participant au concours. Les motifs de récusation inscrits
-aux art. 22 et 23 de la loi fédérale d’organisation judiciaire du 16 décembre 194371
+aux art. 22 et 23 de la loi fédérale d’organisation judiciaire du 16 décembre 194372
 sont applicables par analogie. Au moins la moitié des juges spécialisés doivent par
 ailleurs être indépendants de l’adjudicateur.
-71
+72
 
 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
@@ -1723,7 +1723,7 @@ Règlement pour l’administration
 
 5 Les membres du jury, les suppléants ainsi que les experts auxquels il est fait appel
 
-dès le début sont mentionnés dans l’appel d’offres et le programme du concours. 72
+dès le début sont mentionnés dans l’appel d’offres et le programme du concours. 73
 Art. 51
 
 Tâches du jury
@@ -1731,7 +1731,7 @@ Tâches du jury
 1 Le jury approuve le programme du concours et juge les projets présentés. Il garde
 
 une trace de l’évaluation permettant de la reconstituer. Il décide du classement et de
-l’attribution des prix. 73
+l’attribution des prix. 74
 2 Il émet en outre une recommandation à l’intention de l’adjudicateur concernant
 
 l’adjudication d’un marché d’étude supplémentaire, une adjudication ou la suite des
@@ -1774,8 +1774,8 @@ Dans toutes les procédures de concours, les participants conservent leurs droit
 d’auteur sur les projets. Les documents accompagnant les projets récompensés par
 un prix ou une mention deviennent la propriété de l’adjudicateur.
 
-72
 73
+74
 
 24
 
@@ -1847,25 +1847,25 @@ Section 1
 
 Règlement pour l’administration
 
-Organisation, compétences et autorité de surveillance74
+Organisation, compétences et autorité de surveillance75
 …
 
-Art. 58 et 5975
-Art. 59a76
+Art. 58 et 5976
+Art. 59a77
 
-Section 277
+Section 278
 
 …
 
 Art. 60 à 63
 
-Section 378
+Section 379
 
 …
 
 Art. 64 à 68
 
-Section 479
+Section 480
 
 Autorité de surveillance
 
@@ -1883,13 +1883,13 @@ Tâches
 
 a.
 
-74
 75
 76
-
 77
+
 78
 79
+80
 
 26
 
@@ -1963,14 +1963,14 @@ Chapitre 6
 
 Dispositions finales
 
-Art. 6980
+Art. 6981
 
 Surveillance
 
 Les organes de contrôle internes des adjudicateurs veillent au respect de la présente
 ordonnance.
 
-80
+81
 
 Nouvelle teneur selon par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6149).
@@ -1992,18 +1992,18 @@ Abrogation du droit en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance du 31 mars 197181 sur les soumissions;
+l’ordonnance du 31 mars 197182 sur les soumissions;
 
 b.
 
-l’ordonnance du 8 décembre 197582 sur les achats.
+l’ordonnance du 8 décembre 197583 sur les achats.
 
 Art. 72
 
 Modification du droit en vigueur
 
-...83
-Art. 72a84
+... 84
+Art. 72a85
 
 Dispositions transitoires de la modification du 30 novembre 2001
 
@@ -2014,7 +2014,7 @@ en vigueur de la présente modification mais pour lesquels aucun contrat n’a �
 2 Les autres procédures sont régies par l’ancien droit et ne sont pas déterminantes
 
 pour le calcul des valeurs seuils.
-Art. 72b85
+Art. 72b86
 
 Dispositions transitoires concernant la modification
 du 18 novembre 2009
@@ -2036,11 +2036,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-81
 82
 83
 84
 85
+86
 
 28
 
@@ -2056,7 +2056,7 @@ Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le
 
 Marchés publics - O
 
-Annexe 186
+Annexe 187
 (art. 3, al. 1, et 32, let. b)
 
 Biens
@@ -2110,7 +2110,7 @@ ex 28.50: produits toxicologiques
 ex 28.51: produits toxicologiques
 ex 28.54: produits toxicologiques
 
-86
+87
 
 Introduite par le ch. II al. 1 de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
@@ -2456,7 +2456,7 @@ protection civile ou qui ne sont pas mentionnés dans cette liste.
 
 Règlement pour l’administration
 
-Annexe 1a87
+Annexe 1a88
 (art. 3, al. 2, et 32, let. a, ch. 2)
 
 Services
@@ -2534,15 +2534,15 @@ Etudes de marché et sondages
 
 10. Conseil en gestion et services connexes
 
-865, 86688
+865, 86689
 
 11. Architecture, aménagement urbain et architecture
 paysagère
 
 867
 
-87
 88
+89
 
 34
 
@@ -2607,7 +2607,7 @@ présente ordonnance (let. A).
 
 Règlement pour l’administration
 
-Annexe 289
+Annexe 290
 (art. 3, al. 3)
 
 Prestations directement liées à l’édification de bâtiments
@@ -2650,7 +2650,7 @@ compris
 
 518
 
-89
+90
 
 36
 
@@ -2660,14 +2660,14 @@ Nouvelle teneur selon le ch. II al. 2 de l’O du 18 nov. 2009, en vigueur depui
 Marchés publics - O
 
 172.056.11
-Annexe 2a90
+Annexe 2a91
 (art. 7, al. 2)
 
 Conventions fondamentales de l’OIT
 Par conventions fondamentales de l’Organisation internationale du travail (OIT) au
 sens de l’art. 7, al. 2, de la présente ordonnance, on entend les conventions suivantes:
 
-90
+91
 
 1.
 
@@ -2804,7 +2804,7 @@ Preuve du paiement des cotisations sociales et des impôts
 
 Marchés publics - O
 
-Annexe 491
+Annexe 492
 (art. 16, al. 1 et 5, et annexe 5a)
 
 Indications minimales de l’appel d’offres public concernant
@@ -2870,12 +2870,12 @@ principales conditions de financement et de paiement;
 11. prix des documents concernant l’appel d’offres et modalités de paiement;
 12. forme du marché faisant l’objet de l’appel d’offres: achat, crédit-bail, location ou location-vente ou combinaison de ces formes;
 13. mention indiquant si l’appel d’offres est conforme aux règles de l’Accord du
-GATT92 ou non;
+GATT93 ou non;
 14. critères d’adjudication dans les cas où il n’est pas remis de documents
 concernant l’appel d’offres;
 15. le cas échéant, intention d’engager un dialogue (art. 26a, al. 1) ou des négociations;
-91
 92
+93
 
 Nouvelle teneur selon le ch. II al. 4 de l’O du 18 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6149).
@@ -2890,7 +2890,7 @@ Règlement pour l’administration
 16. le cas échéant, indication selon laquelle l’adjudicateur, sur la base de
 l’art. 13, al. 1, let. l, se réserve le droit d’adjuger la planification subséquente
 ou la coordination selon la procédure de gré à gré;
-17.93le cas échéant, intention de diviser le marché en plusieurs prestations (lots)
+17.94le cas échéant, intention de diviser le marché en plusieurs prestations (lots)
 (art. 22, al. 2);
 18. le cas échéant, indication selon laquelle seules des offres partielles sont
 admises ou selon laquelle les offres partielles doivent être accompagnées
@@ -2905,7 +2905,7 @@ variantes (art. 22a, al. 1).
 
 contenir en outre toutes les indications mentionnées dans l’annexe 5.
 
-93
+94
 
 40
 
@@ -2915,7 +2915,7 @@ Ce chiffre est actuellement sans objet.
 
 Marchés publics - O
 
-Annexe 594
+Annexe 595
 (art. 18, al. 1, let. a, et annexe 4)
 
 Indications minimales dans les documents d’appel d’offres remis
@@ -2966,7 +2966,7 @@ pour évaluer les prix mentionnés dans l’offre;
 monnaie du paiement et modalités de paiement;
 
 10. éventuelles conditions relatives à la présentation d’offres provenant de pays
-qui ne sont pas parties à l’Accord du GATT95 mais qui se conforment aux
+qui ne sont pas parties à l’Accord du GATT96 mais qui se conforment aux
 dispositions de l’art. XII de celui-ci;
 11. le cas échéant, indication selon laquelle les soumissionnaires peuvent remettre les indications sous une autre forme usuelle dans les échanges commerciaux (art. 20, al. 1);
 12. le cas échéant, indemnité, en particulier pour les prestations préalables
@@ -2975,8 +2975,8 @@ dispositions de l’art. XII de celui-ci;
 intellectuelle sont transférés en tout ou partie à l’adjudicateur (art. 23a,
 al. 2);
 
-94
 95
+96
 
 Nouvelle teneur selon le ch. II al. 4 de l’O du 18 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6149, 2010 1565).
@@ -2998,7 +2998,7 @@ pour l’utilisation des solutions et des procédés proposés ou développés
 
 Marchés publics - O
 
-Annexe 5a96
+Annexe 5a97
 (art. 19a, al. 2, let. a)
 
 Indications minimales dans l’annonce préalable d’un marché
@@ -3007,7 +3007,7 @@ en procédure ouverte ou sélective, conduisant
 L’annonce préalable d’un appel d’offres conduisant à un raccourcissement du délai
 (art. 19a, al. 2, let. a) doit contenir les indications minimales suivantes:
 
-96
+97
 
 1.
 
@@ -3045,7 +3045,7 @@ Introduite par le ch. II al. 5 de l’O du 18 nov. 2009, en vigueur depuis le
 
 Règlement pour l’administration
 
-Annexe 697
+Annexe 698
 (art. 46)
 
 Indications minimales dans l’appel d’offres
@@ -3108,7 +3108,7 @@ Indication précisant si la décision du jury lie l’adjudicateur
 10. Montant total des prix
 11. Indication précisant si les participants ont droit à une indemnité fixe
 
-97
+98
 
 44
 
