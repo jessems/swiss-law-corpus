@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordonnance 1 du 10 mai 2000 relative à la loi sur le travail (OLT 1)"
 short: "OLT 1"
 lang: "fr"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20090601-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi sur le travail
 822.111
 
 (OLT 1)
-du 10 mai 2000 (Etat le 1er juin 2009)
+du 10 mai 2000 (Etat le 1er août 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 40 de la loi du 13 mars 1964 sur le travail (loi, LTr)1,
@@ -118,7 +118,7 @@ b.
 de satisfaire aux critères d’admission d’ouverture de leur propre cabinet.
 
 Abrogé par l’art. 22 de l’O du 28 sept. 2007 sur la protection des jeunes travailleurs, avec
-effet au 1er janv. 2008 (RS 822.115).
+effet au 1er janv. 2008 (RO 2007 4959).
 Introduit par le ch. I de l’O du 7 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2411).
 
@@ -188,7 +188,7 @@ pas de dispositions plus avantageuses.
 7
 
 Abrogé par l’art. 22 de l’O du 28 sept. 2007 sur la protection des jeunes travailleurs, avec
-effet au 1er janv. 2008 (RS 822.115).
+effet au 1er janv. 2008 (RO 2007 4959).
 Introduit par le ch. I de l’O du 7 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2411).
 
@@ -834,13 +834,13 @@ Art. 30
 Travail de nuit sans alternance avec un travail de jour
 (art. 25 et 26 LTr)
 
-1 Le travail de nuit pendant une période de plus de six semaines sans alternance avec
+1 Le travail de nuit pendant une période de plus de six semaines mais ne dépassant
 
-un travail de jour au sens de l’art. 25, al. 3, de la loi est admis pour autant:
-a.
-
-que des raisons d’exploitation l’exigent;
-
+pas douze semaines sans alternance avec un travail de jour au sens de l’art. 25, al. 3,
+de la loi est admis pour autant:9
+a.10 qu’il soit indispensable pour des raisons d’exploitation ou que la majorité
+des travailleurs concernés demandent par écrit que l’on renonce à l’alternance entre travail de jour et travail de nuit parce que l’alternance n’est pour
+eux pas acceptable, en particulier pour des raisons personnelles ou familiales;
 b.
 
 que le travailleur y ait consenti par écrit; et
@@ -855,15 +855,46 @@ dans leur totalité, au moins de durée égale aux périodes de travail de nuit.
 avec un travail de jour au sens de l’art. 25, al. 3, de la loi est admis pour autant:
 a.
 
-que les conditions fixées à l’art. 29, al. 1, let. a à d, soient remplies;
+qu’il soit indispensable pour des raisons d’exploitation ou que la majorité
+des travailleurs concernés demandent par écrit que l’on renonce à l’alternance entre travail de jour et travail de nuit parce que l’alternance n’est pour
+eux pas acceptable, en particulier pour des raisons personnelles ou familiales;
 
 b.
 
-que des raisons d’exploitation l’exigent; et
+que le travailleur y ait consenti par écrit, et
 
 c.
 
-que le travailleur y ait consenti par écrit.
+que les conditions fixées à l’art. 29, al. 1, let. a à d, soient remplies. 11
+
+2bis Il y a indispensabilité pour des raisons d’exploitation au sens des al. 1, let. a, et
+
+2, let. a:
+a.
+
+9
+10
+11
+
+lorsqu’il s’agit d’un travail de nuit pour lequel il n’existe pas de travail de
+jour et du soir correspondant; ou
+
+Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+(RO 2010 3111).
+Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+(RO 2010 3111).
+Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+(RO 2010 3111).
+
+13
+
+822.111
+b.
+
+Protection des travailleurs
+
+lorsqu’il n’est pas possible de recruter sur le marché du travail habituel suffisamment de personnel qualifié pour constituer des équipes travaillant en
+alternance. 12
 
 3 Les travailleurs occupés de nuit selon l’al. 2:
 
@@ -882,12 +913,6 @@ pendant leurs jours de congé.
 
 nuit à caractère régulier couvre au maximum 1 heure située au début ou à la fin du
 travail de nuit, entre 5 heures et 6 heures ou entre 23 heures et 24 heures.
-
-13
-
-822.111
-
-Protection des travailleurs
 
 Section 7
 
@@ -920,6 +945,11 @@ supplémentaire
 pas dû lorsque la durée maximale du travail hebdomadaire fixée par le système
 d’organisation du temps de travail propre à l’entreprise n’excède pas, pour un
 emploi à temps complet:
+
+12
+
+14
+
 a.
 
 35 heures, pauses comprises, en cas de durée de poste réduite à 7 heures en
@@ -928,6 +958,13 @@ moyenne ;
 b.
 
 36 heures, pauses déduites, en cas de semaine de quatre jours.
+
+Introduit par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+(RO 2010 3111).
+
+O 1 relative à la loi sur le travail
+
+822.111
 
 2 Est réputé propre à l’entreprise un système d’organisation du temps de travail
 
@@ -957,13 +994,6 @@ Calcul du supplément de salaire
 
 travail de nuit et travail du dimanche se calcule d’après le salaire horaire sans
 l’allocation de résidence, l’allocation de ménage ni les allocations pour enfants.
-
-14
-
-O 1 relative à la loi sur le travail
-
-822.111
-
 2 En cas de travail à la tâche, le supplément de salaire se calcule en règle générale
 d’après le salaire moyen de la période de paye sans l’allocation de résidence,
 l’allocation de ménage ni les allocations pour enfants.
@@ -997,33 +1027,25 @@ travail de jour en deux équipes n’empiétant pas sur la nuit n’excède pas
 n’est admis que les jours ouvrables ordinairement chômés, pour autant qu’ils ne
 coïncident pas avec une période de repos ou de repos compensatoire légale.
 
-4 Les systèmes d’exploitation comportant trois équipes ou plus à la totalité desquel-
-
-les le travailleur participe successivement sont soumis aux exigences suivantes:9
-a.
-
-la durée d’un poste n’excède pas 10 heures, pauses incluses;
-
-b. 10 la rotation des équipes s’effectue du matin vers le soir, et du soir vers la nuit
-(rotation vers l’avant); la rotation en sens inverse est admise à titre exceptionnel si la majorité des travailleurs concernés en font la demande par écrit;
-c.
-
-9
-10
-
-le travail supplémentaire au sens de l’art. 25 n’est admis que les jours ouvrables ordinairement chômés, pour autant qu’ils ne coïncident pas avec une
-période de repos ou de repos compensatoire légale.
-
-Nouvelle teneur selon le ch. I de l'O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008
-(RO 2008 5181).
-Nouvelle teneur selon le ch. I de l'O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008
-(RO 2008 5181).
-
 15
 
 822.111
 
 Protection des travailleurs
+
+4 Les systèmes d’exploitation comportant trois équipes ou plus à la totalité desquel-
+
+les le travailleur participe successivement sont soumis aux exigences suivantes:13
+a.
+
+la durée d’un poste n’excède pas 10 heures, pauses incluses;
+
+b. 14 la rotation des équipes s’effectue du matin vers le soir, et du soir vers la nuit
+(rotation vers l’avant); la rotation en sens inverse est admise à titre exceptionnel si la majorité des travailleurs concernés en font la demande par écrit;
+c.
+
+le travail supplémentaire au sens de l’art. 25 n’est admis que les jours ouvrables ordinairement chômés, pour autant qu’ils ne coïncident pas avec une
+période de repos ou de repos compensatoire légale.
 
 Art. 35
 
@@ -1072,6 +1094,20 @@ tomber un dimanche et inclure au moins la période comprise entre 6 h et 16 h.
 2 Pour autant que le dimanche couvre la période comprise entre le samedi à 23 h et
 le dimanche à 23 h, le nombre de dimanches de repos peut être abaissé:
 
+13
+14
+
+16
+
+Nouvelle teneur selon le ch. I de l'O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 5181).
+Nouvelle teneur selon le ch. I de l'O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 5181).
+
+O 1 relative à la loi sur le travail
+
+822.111
+
 a.
 
 à 17, pour autant que la durée quotidienne de travail de l’intéressé n’excède
@@ -1091,14 +1127,7 @@ repos hebdomadaire.
 4 Le travailleur dispose d’un repos quotidien de 24 heures après toute tranche d’une
 
 durée maximale de sept jours de travail consécutifs.
-
-16
-
-O 1 relative à la loi sur le travail
-
 Art. 38
-
-822.111
 
 Durée du travail
 (art. 24, al. 5, LTr)
@@ -1142,7 +1171,12 @@ a.
 que le travailleur concerné n’exerce – sauf circonstances exceptionnelles telles qu’intérims en cas de vacances – pas d’autre activité salariée le reste de
 la semaine;
 
+17
+
+822.111
 b.
+
+Protection des travailleurs
 
 qu’aucun poste n’impose au travailleur plus de 10 heures de travail dans un
 intervalle de 12 heures;
@@ -1160,12 +1194,6 @@ e.
 
 que le travailleur dispose, par année civile, d’un minimum de cinq jours de
 repos tombant un dimanche.
-
-17
-
-822.111
-
-Protection des travailleurs
 
 Section 10
 
@@ -1231,6 +1259,10 @@ l’horaire prévu, avec indication des repos et des pauses, de la rotation des
 travail en trois équipes ou davantage ou de travail continu, la demande peut
 renvoyer à des graphiques indiquant les horaires et les plans d’équipes;
 
+O 1 relative à la loi sur le travail
+
+822.111
+
 d.
 
 la durée prévue de validité du permis;
@@ -1252,11 +1284,7 @@ h.
 
 l’accord de tiers, pour autant qu’il soit prévu par la loi ou par l’ordonnance.
 
-O 1 relative à la loi sur le travail
-
 Art. 42
-
-822.111
 
 Délivrance de permis
 (art. 49 LTr)
@@ -1312,12 +1340,20 @@ soit prescrite par la loi ou par une ordonnance.
 dans lesquels les entreprises ont leur siège; les cantons font de même pour les permis
 portant sur des éléments de fait empiétant sur d’autres cantons.
 
+19
+
+822.111
+
+Protection des travailleurs
+
 Chapitre 3
 Section 1
-Art. 43
 
 Mesures prescrites en cas de travail de nuit
 Examen médical et conseils
+
+Art. 43
+
 Définition de l’examen médical et des conseils
 (art. 17c, 42, al. 4, LTr)
 
@@ -1326,13 +1362,6 @@ Définition de l’examen médical et des conseils
 Son envergure est déterminée par la nature de l’activité à exercer et par les risques
 que présente le poste de travail. L’office fédéral publie un descriptif de l’examen
 médical et des conseils.
-
-19
-
-822.111
-
-Protection des travailleurs
-
 2 L’examen médical prévu aux art. 29, 30 et 45 est confié à un médecin ayant acquis
 
 les connaissances nécessaires sur les procédés de travail, les conditions de travail
@@ -1363,6 +1392,8 @@ Examen médical et conseils obligatoires
 nuit, de façon régulière ou périodique, entre 1 h et 6 h, ainsi que pour les personnes
 qui effectuent, de façon régulière ou périodique, un travail de nuit largement composé d’activités pénibles ou dangereuses, ou qui se trouvent exposées à des situations pénibles ou dangereuses imputables:
 
+20
+
 a.
 
 à un bruit portant atteinte à l’ouïe, à des vibrations fortes et à l’exposition à
@@ -1377,6 +1408,10 @@ par la loi fédérale du 20 mars 1981 sur l’assurance-accidents;
 c.
 
 à des contraintes excessives d’ordre physique, psychique ou mental;
+
+O 1 relative à la loi sur le travail
+
+822.111
 
 d.
 
@@ -1393,13 +1428,6 @@ vité visée à l’al. 1; il est répété tous les deux ans.
 3 Le médecin chargé de l’examen transmet ses conclusions quant à l’aptitude ou à la
 
 non-aptitude au travailleur, à l’employeur et à l’autorité compétente en la matière.
-
-20
-
-O 1 relative à la loi sur le travail
-
-822.111
-
 4 Les travailleurs que le médecin déclare inaptes à cette forme de travail ou qui refu-
 
 sent de se soumettre à l’examen ne peuvent être affectés de nuit aux activités visées
@@ -1442,19 +1470,14 @@ le soutien de l’employeur aux travailleurs assumant des tâches d’éducation
 ou de prise en charge au sens de l’art. 36 de la loi, pour leur permettre
 d’assumer eux-mêmes ces charges ou de les confier à des tiers.
 
-Chapitre 411 …
-Art. 47 à 59
-
-11
-
-Abrogé par l’art. 22 de l’O du 28 sept. 2007 sur la protection des jeunes travailleurs,
-avec effet au 1er janv. 2008 (RS 822.115).
-
 21
 
 822.111
 
 Protection des travailleurs
+
+Chapitre 415 …
+Art. 47 à 59
 
 Chapitre 5
 Section 1
@@ -1514,6 +1537,17 @@ Activités dangereuses ou pénibles en cas de grossesse et de maternité
 1 L’employeur n’est autorisé à affecter des femmes enceintes, des accouchées ou des
 
 mères qui allaitent à des travaux dangereux ou pénibles que lorsque l’inexistence de
+15
+
+22
+
+Abrogé par l’art. 22 de l’O du 28 sept. 2007 sur la protection des jeunes travailleurs,
+avec effet au 1er janv. 2008 (RO 2007 4959).
+
+O 1 relative à la loi sur le travail
+
+822.111
+
 toute menace pour la santé de la mère ou celle de l’enfant est établie sur la base
 d’une analyse de risques ou que la prise de mesures de protection adéquates permet
 d’y parer. Sont réservées les interdictions d’affectation énoncées à l’al. 4.
@@ -1523,13 +1557,6 @@ contraintes dangereuses pour la santé de la mère ou celle de l’enfant, l’e
 ces mesures est soumise, à intervalles de trois mois au maximum, à un contrôle
 périodique. En cas d’inaptitude à assurer la protection adéquate, les art. 64, al. 2, et
 65 sont applicables.
-
-22
-
-O 1 relative à la loi sur le travail
-
-822.111
-
 3 Est réputée travail pénible ou dangereux pour les femmes enceintes et les mères
 
 qui allaitent toute activité dont l’expérience a démontré l’impact préjudiciable sur
@@ -1583,19 +1610,26 @@ Analyse de risques; information
 
 pour l’enfant au sens de l’art. 62 est, en cas de maternité d’une travailleuse, tenue de
 confier l’analyse de risques qui s’impose à un spécialiste au sens des art. 11a ss de
-l’ordonnance du 19 décembre 1983 sur la prévention des accidents12 et des prescriptions spécifiques sur l’obligation de faire appel à des spécialistes.
+l’ordonnance du 19 décembre 1983 sur la prévention des accidents16 et des prescriptions spécifiques sur l’obligation de faire appel à des spécialistes.
 2 L’analyse de risques précède l’entrée en service de femmes dans une entreprise ou
 
 partie d’entreprise au sens de l’art. 62, et est répétée lors de toute modification
 importante des conditions de travail.
+
+16
+
+RS 832.30
+
+23
+
+822.111
+
+Protection des travailleurs
+
 3 Le résultat de l’analyse de risques, de même que les mesures de protection préconi-
 
 sées par le spécialiste de la sécurité au travail, sont consignés par écrit. L’analyse de
 risques s’effectue en considération:
-
-12
-13
-
 a.
 
 des prescriptions énoncées à l’art. 62, al. 4;
@@ -1603,19 +1637,11 @@ des prescriptions énoncées à l’art. 62, al. 4;
 b.
 
 des prescriptions de l’ordonnance 3 du 18 août 1993 relative à la loi sur le
-travail13;
+travail17;
 
 c.
 
 de l’ordonnance du 19 décembre 1983 sur la prévention des accidents.
-RS 832.30
-RS 822.113
-
-23
-
-822.111
-
-Protection des travailleurs
 
 4 L’employeur veille à dispenser en temps utile aux femmes exerçant une activité
 
@@ -1658,16 +1684,24 @@ Travaux interdits au cours de la maternité
 En cas d’impossibilité d’un transfert au sens de l’art. 64, al. 2, toute affectation de
 l’intéressée dans l’entreprise ou la partie de l’entreprise comportant le risque en
 question est interdite.
+
+17
+
+24
+
+RS 822.113
+
+O 1 relative à la loi sur le travail
+
 Art. 66
+
+822.111
 
 Travaux interdits
 (art. 36a LTr)
 
 Il est interdit d’occuper des femmes dans des chantiers de construction souterrains,
 hormis pour exercer:
-
-24
-
 a.
 
 des activités scientifiques;
@@ -1684,10 +1718,6 @@ d.
 
 des interventions de courte durée et de nature non manuelle.
 
-O 1 relative à la loi sur le travail
-
-822.111
-
 Chapitre 6
 Obligations particulières incombant à l’employeur et au travailleur
 Section 1
@@ -1699,7 +1729,7 @@ Règlement établi par convention ou par l’employeur
 
 1 La délégation des travailleurs est réputée librement élue lorsque son élection a lieu
 
-conformément aux art. 5 à 7 de la loi du 17 décembre 1993 sur la participation14.
+conformément aux art. 5 à 7 de la loi du 17 décembre 1993 sur la participation18.
 2 Lorsque l’employeur établit lui-même le règlement d’entreprise, il en affiche le
 
 projet dans l’entreprise, à un endroit bien en vue, ou le distribue aux travailleurs. Il
@@ -1713,7 +1743,7 @@ Communication du règlement
 1 L’employeur affiche le règlement d’entreprise à un endroit bien en vue ou le distri-
 
 bue aux travailleurs.
-2 Le règlement d’entreprise est remis à l’autorité cantonale.15
+2 Le règlement d’entreprise est remis à l’autorité cantonale.19
 
 Section 2
 
@@ -1728,15 +1758,8 @@ la protection
 1 Les travailleurs sont entendus lors de la planification et de la modification des
 
 horaires de travail en vigueur dans l’entreprise, tels qu’horaires usuels, services de
-piquet, plans d’interventions et horaires bénéficiant d’un permis. Les dates
-d’introduction des horaires de travail en vigueur sont communiquées aux travailleurs
-suffisamment tôt, en règle générale deux semaines au plus tard avant une intervention prévue sur la base de nouveaux horaires.
-2 Sont réputées dispositions spéciales de protection selon l’art. 47, al. 1, let. b, de la
-
-loi les prescriptions de la loi et de la présente ordonnance sur la protection des jeunes gens et sur celle de la maternité, ainsi que la fixation de périodes de repos compensatoire pour le travail de nuit.
-
-14
-15
+18
+19
 
 RS 822.14
 Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
@@ -1745,9 +1768,16 @@ Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1
 25
 
 822.111
-Art. 70
 
 Protection des travailleurs
+
+piquet, plans d’interventions et horaires bénéficiant d’un permis. Les dates
+d’introduction des horaires de travail en vigueur sont communiquées aux travailleurs
+suffisamment tôt, en règle générale deux semaines au plus tard avant une intervention prévue sur la base de nouveaux horaires.
+2 Sont réputées dispositions spéciales de protection selon l’art. 47, al. 1, let. b, de la
+
+loi les prescriptions de la loi et de la présente ordonnance sur la protection des jeunes gens et sur celle de la maternité, ainsi que la fixation de périodes de repos compensatoire pour le travail de nuit.
+Art. 70
 
 Information et instruction des travailleurs
 (art. 48 LTr)
@@ -1790,7 +1820,14 @@ local de l’entreprise, réfectoires et foyers compris.
 
 tions, autorisés à interroger l’employeur de même que, en dehors de la présence de
 tiers, les travailleurs occupés dans l’entreprise, sur l’application de la loi, des ordonnances et des décisions officielles.
+
+26
+
+O 1 relative à la loi sur le travail
+
 Art. 73
+
+822.111
 
 Registres et autres pièces
 (art. 46 LTr)
@@ -1798,9 +1835,6 @@ Registres et autres pièces
 1 Les registres et pièces au sens de l’art. 46 de la loi comportent toutes les données
 
 nécessaires à l’exécution de la loi, notamment:
-
-26
-
 a.
 
 l’identité du travailleur;
@@ -1809,10 +1843,6 @@ b.
 
 la nature de son activité, les dates du début et de la cessation de ses rapports
 de service;
-
-O 1 relative à la loi sur le travail
-
-822.111
 
 c.
 
@@ -1892,7 +1922,7 @@ Office fédéral
 
 1 L’office fédéral représente le service de la Confédération auquel ressortit la pro-
 
-tection des travailleurs. Il est notamment chargé:16
+tection des travailleurs. Il est notamment chargé:20
 a.
 
 de contrôler et de coordonner l’application de la loi par les cantons et de
@@ -1943,7 +1973,7 @@ j.
 d’appliquer la procédure d’approbation des plans selon les art. 7 et 8 de la loi
 dans le cadre de la procédure fédérale coordonnée fixée à l’art. 62a à 62c de
 la loi du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration17.
+l’administration21.
 
 2 Les entreprises donnent à l’office fédéral accès à leurs locaux, pour autant que
 
@@ -1954,8 +1984,8 @@ intégralement ou partiellement certaines tâches incombant à un canton qui se 
 faute de personnel, de formation ou d’infrastructure, dans l’impossibilité d’y faire
 face.
 
-16
-17
+20
+21
 
 28
 
@@ -1970,7 +2000,7 @@ O 1 relative à la loi sur le travail
 4 L’office fédéral peut prescrire l’emploi de formulaires uniformes pour les deman-
 
 des, permis et approbations.
-Art. 7618
+Art. 7622
 
 Compétences territoriales des inspections fédérales
 
@@ -1995,7 +2025,7 @@ appliquer la loi et donner confirmation des mesures prises.
 
 tion du délai imparti, l’office fédéral ordonne l’exécution aux frais de l’employeur et
 sous réserve de sanctions pénales.
-4 ...19
+4 ...23
 
 Art. 78
 
@@ -2020,8 +2050,8 @@ Attributions
 Confédération, elle incombe aux autorités cantonales, qui sont notamment chargées:
 a
 
-18
-19
+22
+23
 
 d’effectuer dans les entreprises les contrôles nécessaires pour s’assurer de
 l’observation des prescriptions de la loi et des ordonnances;
@@ -2120,7 +2150,7 @@ O 1 relative à la loi sur le travail
 4 L’autorité cantonale envoie à l’office fédéral un exemplaire des permis concernant
 
 la durée du travail qu’elle a délivrés et l’informe des décisions et mesures prises en
-vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.20
+vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.24
 
 Section 3
 
@@ -2175,7 +2205,7 @@ de la Commission fédérale du travail ainsi qu’aux experts consultés et aux 
 2 Les experts ou inspecteurs spécialisés auxquels il est fait appel sont informés par
 
 écrit de leur obligation de garder le secret à l’égard de tiers.
-20
+24
 
 Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1347).
@@ -2228,7 +2258,7 @@ Section 2
 
 Systèmes d’information et de documentation
 
-Art. 8521
+Art. 8525
 
 Système d’information et de documentation de la Confédération
 (art. 44b LTr, art. 96 LAA)
@@ -2237,7 +2267,7 @@ Système d’information et de documentation de la Confédération
 
 tion, un système d’information et de documentation automatisé pour:
 
-21
+25
 
 32
 
@@ -2311,7 +2341,7 @@ d.
 des décisions, des analyses de risques, des expertises, des dénonciations et
 des sanctions pénales.
 
-Art. 8622
+Art. 8626
 
 Systèmes d’information et de documentation des cantons
 (art. 44b LTr)
@@ -2323,7 +2353,7 @@ d’exécution, un système d’information et de documentation sur les entrepri
 industrielles.
 2 Le système contient pour chaque entreprise industrielle:
 
-22
+26
 
 a.
 
@@ -2344,7 +2374,7 @@ Nouvelle teneur selon le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er ju
 33
 
 822.111
-Art. 8723
+Art. 8727
 
 Protection des travailleurs
 
@@ -2395,7 +2425,7 @@ Disposition pénale
 La poursuite pénale pour violation de la protection des données ou infraction à
 l’obligation de renseigner est régie par la loi fédérale du 19 juin 1992 sur la protection des données.
 
-23
+27
 
 34
 
@@ -2413,7 +2443,7 @@ Dispositions finales
 Abrogation du droit en vigueur
 
 Art. 91
-L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail24 est abrogée.
+L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail28 est abrogée.
 
 Section 2
 
@@ -2426,7 +2456,7 @@ droit
 
 Les permis concernant la durée de travail délivrés sur la base de l’ancienne loi conserveront leur validité jusqu’à leur expiration, sans excéder toutefois la date du
 31 mars 2003.
-Art. 9325
+Art. 9329
 
 Section 3
 
@@ -2438,11 +2468,11 @@ Art. 94
 
 des données (art. 83 à 91) entrent en vigueur simultanément avec la loi fédérale du
 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement
-de données personnelles26.
+de données personnelles30.
 
-24
-25
-26
+28
+29
+30
 
 [RO 1966 85 1587 ch. II, 1969 81 ch. II let. E ch. 1 376, 1972 880, 1974 1817,
 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 al. 1 ch. 8]
