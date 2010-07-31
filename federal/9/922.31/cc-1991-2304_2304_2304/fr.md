@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordonnance du 30 septembre 1991 concernant les districts francs fédéraux (ODF)"
 short: "ODF"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20080101-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ concernant les districts francs fédéraux
 922.31
 
 (ODF)
-du 30 septembre 1991 (Etat le 1er janvier 2008)
+du 30 septembre 1991 (Etat le 1er août 2010)
 
 Le Conseil fédéral suisse,
-vu l’art. 11 de la loi fédérale du 20 juin 19861 sur la chasse et la protection des
-mammifères et oiseaux sauvages (loi sur la chasse);
-vu l’art. 26 de la loi fédérale du 1er juillet 19662 sur la protection de la nature et du
-paysage (LPN),
+vu l’art. 11 de la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammifères et oiseaux sauvages (loi sur la chasse)1,
+vu l’art. 26 de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du
+paysage (LPN)2,
 arrête:
 
 Section 1
@@ -64,7 +63,7 @@ dégâts causés par la faune sauvage sont indemnisés.
 
 3 L’Inventaire, qui fait partie intégrante de la présente ordonnance n’est pas publié
 
-(art. 4 de la loi du 21 mars 19863 sur les publications officielles) dans le Recueil officiel des lois fédérales (RO), mais paraît sous forme de tiré à part (annexe 2).
+(art. 4 de la loi du 21 mars 1986 sur les publications officielles3) dans le Recueil officiel des lois fédérales (RO), mais paraît sous forme de tiré à part (annexe 2).
 RO 1991 2304
 1
 RS 922.0
@@ -545,7 +544,7 @@ Districts francs fédéraux
 
 922.31
 Annexe 111
-(art. 2, 1er al.)
+(art. 2, al. 1)
 
 Districts francs fédéraux
 1.
@@ -728,17 +727,17 @@ Districts francs fédéraux
 
 922.31
 Annexe 2
-(art. 2, 2e et 3e al.)
+(art. 2, al. 2 et 3)
 
 Districts francs fédéraux
 Inventaire fédéral des districts francs fédéraux12
 
 12
 
-N’étant pas publiés au RO, à l’exception de la modification parue au RO 2004 1265, cet
-inventaire et ses modifications ne figurent pas dans le présent recueil. Le texte peut être
-obtenu, sous forme de tiré à part, auprès de l’OFCL, Vente des publications fédérales,
-3003 Berne (voir RO 1994 1902, 2000 2119, 2002 4340 4341, 2003 863).
+N’étant pas publiés au RO, cet inventaire et ses modifications, à l’exception de la modification parue au RO 2004 1265, ne figurent pas dans le présent recueil. Le texte peut être
+obtenu, sous forme de tiré à part, auprès de l’Office fédéral de l’environnement,
+3003 Berne, http://www.bafu.admin.ch/publikationen/index.html?lang=fr
+(voir RO 1994 1902, 2000 2119, 2002 4340 4341, 2003 863, 2010 3329).
 
 11
 
