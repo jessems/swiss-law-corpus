@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "911.11"
 title: "Vollziehungsverordnung zum Gesetz über das Polizeiwesen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63114/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/63116/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12010"
 format: "pdf"
 ---
@@ -281,7 +281,7 @@ die Vertretung des Polizeikorps nach aussen;
 
 13. 15
 
-...
+…
 
 14.
 
@@ -580,16 +580,25 @@ Aufnahme
 
 Der Regierungsrat verfügt auf Antrag der Polizeidirektion die Aufnahme als Polizeianwärter und setzt die Besoldung
 während der Ausbildungszeit fest.
+Ausbildung 18
+
 § 21
 
-Ausbildung, Probezeit
+1 Polizeianwärterinnen und Polizeianwärter werden an der Polizeischule zu Polizistinnen und Polizisten ausgebildet.
+2 Das Polizeikommando bestimmt:
 
-1 Die Ausbildung der Polizeianwärter dauert ein Jahr.
-2 Während dieser Zeit absolviert der Polizeianwärter die Polizeischule.
-3 Das Polizeikommando bestimmt die Ausbildungsziele, den Ausbildungsstoff und die Organisation im Rahmen der
-geltenden Abmachungen betreffend den Besuch auswärtiger Polizeischulen.
-4 Die Polizeianwärter werden uniformiert.
-5 Die Dauer des Ausbildungsjahres gilt als Probezeit.
+1.
+
+die Ausbildungsziele;
+
+2.
+
+den Ausbildungsstoff;
+
+3.
+
+die Organisation im Rahmen der geltenden Abmachungen betreffend den Besuch auswärtiger Polizeischulen.
+3 Die Polizeianwärterinnen und Polizeianwärter werden uniformiert.
 
 § 22
 
@@ -597,16 +606,17 @@ Praktischer Einsatz
 
 Beim praktischen Einsatz bei der Kantonspolizei untersteht der Polizeianwärter den gleichen Dienstvorschriften wie der
 Polizeibeamte.
+Auflösung des Dienstverhältnisses 18
+
 § 23
 
-Auflösung des Dienstverhältnisses
+1 Während der Ausbildung kann das Dienstverhältnis beidseitig gemäss Art. 56 des Personalgesetzes 6 aufgelöst
 
-1 Während der Dauer des Ausbildungsjahres kann das Dienstverhältnis beidseitig in den ersten drei Monaten auf das
-Ende der auf die Kündigung folgenden Woche, nachher auf das Ende des der Kündigung folgenden Monats aufgelöst
 werden.
-2 Vorbehalten bleiben die Abkürzung der Kündigungsfrist im gegenseitigen Einvernehmen und die sofortige Auflösung
-des Dienstverhältnisses aus wichtigen Gründen.
-3 Der Regierungsrat befindet im Einzelfall über die Rückzahlung der Ausbildungskosten.
+2 Das Nichtbestehen der Berufsprüfung gilt als wesentlicher Kündigungsgrund im Sinne von Art. 59 des
+Personalgesetzes.
+3 Vorbehalten bleibt die fristlose Auflösung des Dienstverhältnisses aus wichtigen Gründen gemäss Art. 57 des
+Personalgesetzes.
 
 3.
 
@@ -649,10 +659,7 @@ gemacht werden.
 
 § 25
 
-Wahl 14
-
-1 Die Polizeibeamten werden durch den Regierungsrat gewählt.
-2 Vorbehalten bleibt das Wahlrecht des Landrates für den Polizeikommandanten.
+… 18
 
 § 26
 
@@ -664,49 +671,39 @@ Der Polizeikommandant nimmt die Zuteilung zu einer Dienstabteilung vor.
 Offene Stellen
 
 1 Die im Polizeikorps offenen Stellen werden korpsintern zur freien Bewerbung ausgeschrieben.
-
 2 Das Polizeikommando weist die Stellen zu, soweit sie mit Dienstgraden gemäss § 7 Abs. 1 Ziff. 5 bis 8 zu besetzen
 sind.
+
 3 Mit höheren Dienstgraden zu besetzende Stellen teilt der Regierungsrat zu unter Vorbehalt der Wahlrechte des
 Landrates.
 
 § 28
 
-Rückerstattungspflicht
+Rückerstattungspflicht der Ausbildungskosten 18
 
-1 Der Polizeianwärter hat sich vor dem Besuch der Polizeischule schriftlich zu verpflichten, die Ausbildungskosten dem
-Kanton teilweise zurückzuerstatten, wenn er innerhalb der ersten vier Dienstjahre nach der Wahl als Polizeibeamter das
-Dienstverhältnis bei der Kantonspolizei auflöst.
-2 Die Rückerstattungspflicht umfasst bei einem Austritt innerhalb:
+1 Polizeianwärterinnen und Polizeianwärter beziehungsweise Polizistinnen und Polizisten haben dem Kanton die mit
+der Ausbildung entstandenen Kosten pauschal (inklusive Lohn während der Polizeischule) ganz oder teilweise
+zurückzuerstatten, wenn sie:
 
 1.
 
-des ersten Dienstjahres
-
-Fr. 6000.–;
+die Ausbildung abbrechen;
 
 2.
 
-des zweiten Dienstjahres
-
-Fr. 4000.–;
+die Berufsprüfung nicht bestehen;
 
 3.
 
-des dritten Dienstjahres
+das Dienstverhältnis binnen dreier Jahre nach der Anstellung auflösen.
+2 Vorbehalten bleibt die Kostenübernahme durch das Konkordatsmitglied im Sinne von Art. 32 Abs. 3 des
 
-Fr. 2000.–;
+Polizeischulkonkordats 19 , wenn Polizistinnen oder Polizisten in den Dienst eines anderen Konkordatsmitglieds
+wechseln.
+3 Die Rückerstattung ist vor dem Stellenantritt in einem Vertrag zu regeln.
+4 Sie richtet sich nach den Vorschriften der Weiterbildungsverordnung 20 über die Rückerstattung von
 
-4.
-
-des vierten Dienstjahres
-
-Fr. 1000.–.
-
-3 Mit der Vollendung des vierten Dienstjahres erlischt die Rückerstattungspflicht.
-4 Der Regierungsrat kann Ausnahmen von der Rückerstattungspflicht beschliessen, wenn sie auch im Interesse des
-Polizeikorps liegen.
-
+Weiterbildungskosten.
 4.
 
 Dienstpflichten
@@ -751,9 +748,10 @@ Strafverfahren vor ausländischen Behörden.
 § 32
 
 Arbeitszeit
-
 1. allgemein
+
 1 Die Mindestarbeitszeit der Polizeibeamten richtet sich stundenmässig nach der Beamtengesetzgebung.
+
 2 Das Polizeikommando setzt für die Polizeibeamten in Dienstplänen die Arbeitszeit sowie den Pikett- und
 Bereitschaftsdienst fest.
 3 Überzeitarbeit ist, soweit sie nicht kompensiert wird, nach den vom Regierungsrat festgesetzten Ansätzen zu
@@ -894,13 +892,14 @@ Gesamtbeurteilung zu enthalten; der Bericht ist dem Betroffenen in einem Gesprä
 4 Zeigt die Qualifikation eines Polizeibeamten Mängel auf, die der Aufgabenerfüllung entgegenlaufen, trifft der
 Polizeikommandant die notwendigen Massnahmen.
 5 Gestützt auf die Qualifikationen und den Stellenplan (Organigramm) erstellt das Polizeikommando individuelle
-
 Laufbahnplanungen; die Polizeibeamten sind anzuhören.
+
 § 48
 
 Stellenplan
 
 1 Der Stellenplan ist ein verbindlicher Richtplan über den gesamten Mannschaftsbestand, die Personalzuteilung an die
+
 einzelnen Dienstabteilungen und Dienststellen und die für die einzelnen Funktionen vorgesehenen Dienstgrade.
 2 Der Stellenplan wird vom Regierungsrat im Dienstreglement festgesetzt, wobei er sich an die Zahl der geschaffenen
 Stellen zu halten hat.
@@ -971,13 +970,14 @@ durch einen Vorgesetzten oder einen Mitarbeiter beim Polizeikommandanten Dienstb
 2 Gemeinsame Beschwerden mehrerer Polizeibeamten sind nicht zulässig.
 3 Dienstbeschwerden gegen den Polizeikommandanten sind bei der Polizeidirektion einzureichen.
 4 Der Polizeikommandant beziehungsweise die Polizeidirektion klärt den Sachverhalt ab und verfügt die nötigen
-
 Massnahmen.
+
 § 57
 
 2. persönliche Aussprache
 
 1 Vor der Einreichung einer Dienstbeschwerde hat eine persönliche Aussprache mit dem Beschwerdegegner
+
 stattzufinden, um die mündlich oder schriftlich nachzusuchen ist.
 2 Der Beschwerdegegner ist verpflichtet, dem Gesuch um eine persönliche Aussprache so rasch als möglich zu
 entsprechen.
@@ -1044,14 +1044,17 @@ und ausreichend zu motorisieren.
 3 Der Einsatz der Hilfsmittel ist im Dienstreglement zu ordnen.
 
 7.
-§ 64
 
 Beförderung
+
+§ 64
+
 Voraussetzungen
 
 1 Die Beförderung ist eine Anerkennung für gutes dienstliches Verhalten und gute berufliche Leistung; Dienstjahre
 allein bilden keinen Grund zur Beförderung.
 2 Die Beförderungsmöglichkeit richtet sich nach dem Stellenplan gemäss § 48.
+
 3 Weitere Voraussetzungen für eine Beförderung sind:
 
 1.
@@ -1148,6 +1151,7 @@ und der mitgeführten Gegenstände zu verlangen.
 Unbegleiteter Transport
 
 1 Mit der Bahn beförderte Personen werden in der Zelle des Gepäckwagens eingeschlossen.
+
 2 Dem Personal werden der Transportgutschein, der Transportbefehl und die mitzuführenden Gegenstände
 übergeben.
 
@@ -1229,31 +1233,27 @@ Entschädigung an Dritte
 nicht selbst verschuldet hat, leistet der Kanton Schadenersatz.
 2 Der Kanton hat eine entsprechende Versicherung (Unfall und die Folgen der Haftpflicht) abzuschliessen.
 3 Die Aussetzung einer Belohnung für Angaben, die zur Ermittlung oder Festnahme eines Straftäters führen, richtet
-sich nach § 55 Absatz 3 der Strafprozessordnung 3 .
+sich nach § 59 Absatz 3 der Strafprozessordnung 3 .
 
 § 80
 
 Haftpflichtversicherung bei Gefahrenabwehr durch Private
 
 Bewilligungsinhaber für die gewerbsmässige Ausübung einer Tätigkeit gemäss Art. 31 Absatz 1 des Polizeigesetzes 2
-haben eine Haftpflichtversicherung nachzuweisen, deren Deckungssumme je Schadenfall mindestens Fr. 2'000’000.–
-beträgt.
-
+haben eine Haftpflichtversicherung nachzuweisen, deren Deckungssumme je Schadenfall mindestens Fr. 2'000’000.beträgt.
 V.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
 § 81
 
+ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
 Anpassung bisherigen Rechts
 1. Beamtenverordnung
 
-Die Beamtenverordnung vom 10. Oktober 1970 10 wird wie folgt geändert: ...
+Die Beamtenverordnung vom 10. Oktober 1970 10 wird wie folgt geändert: …
 § 82
 
 2. Ämterverzeichnis
 
-Das Ämterverzeichnis vom 6. Januar 1984 11 wird wie folgt geändert: ...
+Das Ämterverzeichnis vom 6. Januar 1984 11 wird wie folgt geändert: …
 § 83
 
 Rechtskraft
@@ -1331,3 +1331,15 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 17
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1736, A 2007, 5; in Kraft seit 1. Januar 2007
+
+18
+
+Fassung gemäss Landratsbeschluss vom 21. April 2010, A 2010, 736, 1348; in Kraft seit 1. August 2010
+
+19
+
+NG 912.4
+
+20
+
+NG 165.114
