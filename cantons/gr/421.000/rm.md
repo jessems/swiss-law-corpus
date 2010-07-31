@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.000"
 title: "Gesetz für die Volksschulen des Kantons Graubünden"
 lang: "rm"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/47769/rm"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/47775/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8989"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ abilitad creativa e lur enconuschientschas, sveglia lur chapientscha per ils
 conumans e per l'ambient e furma els tenor princips cristians a members
 da la cuminanza independents e conscients da lur responsabladad.
 Art. 2
-Las instituziuns ch'è responsablas per las scolas popularas publicas èn las Scolas publicas
+Las instituziuns ch'èn responsablas per las scolas popularas publicas èn las Scolas publicas
 vischnancas, las corporaziuns da vischnancas u ils circuls.
 Art. 3
 1
@@ -52,10 +52,9 @@ La scola populara cumpiglia ils suandants tips da scola:
 2
 Ins sto tschertgar la collavuraziun tranter ils singuls tips da scola, fin a la
 furmaziun da classas da nivel sin il stgalim superiur da la scola populara.
-
 1) M dals 14 da december 1999, 413; PCG 1999/2000, 939
 
-1-7-2010
+1-1-2011
 
 1
 
@@ -68,11 +67,15 @@ superiur da la scola populara 1).
 
 Instrucziun
 gratuita
+
 Experiments da
 scola
 
 Instrucziun da
-religiun
+religiun, enconuschientscha da las
+religiuns ed etica
+
+Linguas estras 3)
 
 Art. 5
 L'instrucziun en la scola populara è gratuita.
@@ -90,51 +93,66 @@ L'instrucziun da religiun è in rom d'instrucziun obligatoric da la scola.
 Resalvada resta ina decleraziun da renunzia en scrit tras las persunas cun
 la pussanza dals geniturs, e quai sa referind a la libertad da cretta e da
 conscienza.
+3 2)
+Tut las scolaras e tut ils scolars ston frequentar obligatoricamain il rom
+d'instrucziun da la scola "enconuschientscha da las religiuns ed etica".
 Art. 8
 En las scolas primaras ed en las classas pitschnas sto vegnir purschida
 almain ina lingua chantunala sco segunda lingua, e quai sco rom
 obligatoric.
-2
-La segunda lingua en scolas primaras rumantschas e talianas ed en
-classas pitschnas rumantschas e talianas è il tudestg. La segunda lingua en
-scolas primaras tudestgas ed en classas pitschnas tudestgas è il talian. La
-segunda lingua en scolas primaras tudestgas ed en classas pitschnas
-tudestgas cun ina instrucziun rumantscha è il rumantsch, premess che quel
-na vegnia betg remplazzà dal talian sin basa d'in conclus communal.
-3
-Tras in conclus communal po vegnir instruì rumantsch empè da talian en
-scolas primaras tudestgas ed en classas pitschnas tudestgas. Las
-vischnancas han er la pussaivladad da porscher talian e rumantsch sco
-roms d'elecziun obligatorics. En quel connex po il rumantsch vegnir
-instruì l'emprim en las emprimas trais classas da la scola primara sco rom
-obligatoric.
-
-Segunda lingua
 
 1
-
-Servetsch
-medicinal da
-scola, tgira da
-dents en scola
-
-1
-
-Art. 9
-Il servetsch medicinal e dentistic da scola vegn realisà en tut las scolas
-suttamessas a questa lescha tenor las prescripziuns da la confederaziun e
-dal chantun. Visitas da controlla èn obligatoricas.
 
 1) DG 421.015
+2) integrà tenor il conclus dal pievel dals 17 da matg 2009 – acceptada è vegnida
+
+la cuntraproposta tar l'iniziativa d'etica: M dals 7 d'october 2008, 699; CCG dals
+10 da favrer 2009, PCG 2008/2009, 589; cun conclus dals 30 da november 2010
+ha la regenza concludì da metter en vigur questa disposiziun pass per pass, e
+quai sco suonda:
+– per las 1. classas dal stgalim superiur cun il cumenzament da l'onn da scola
+2012/13;
+– per las 2. classas dal stgalim superiur cun il cumenzament da l'onn da scola
+2013/14;
+– per tut las trais classas dal stgalim superiur cun la fin da l'onn da scola
+2014/15
+3) versiun tenor CCG dals 22 d'avrigl 2008; 8; M dals 27 da november 2007, 525;
+PCG dals 22 d'avrigl 2008, 625; mess en vigur cun CR dals 13 d'avrigl 2010 per
+il 1 d'avust 2010
 
 2
 
-1-7-2010
+1-1-2011
 
 Lescha da scola
 
 421.000
 
+2 1)
+L'emprima lingua estra en scolas primaras rumantschas e talianas ed
+en classas pitschnas rumantschas e talianas è il tudestg. L'emprima lingua
+estra en scolas primaras tudestgas ed en classas pitschnas tudestgas è il
+talian. L'emprima lingua estra en scolas primaras tudestgas ed en classas
+pitschnas tudestgas cun ina instrucziun rumantscha è il rumantsch,
+premess che quel na vegnia betg remplazzà dal talian sin basa d'in conclus
+da l'instituziun ch'è responsabla per la scola.
+3 2)
+Tras in conclus da l'instituziun ch'è responsabla per la scola po vegnir
+instruì rumantsch empè da talian en scolas primaras tudestgas ed en
+classas pitschnas tudestgas. Las instituziuns ch'èn responsablas per la
+scola han er la pussaivladad da porscher rumantsch e talian sco roms
+d'elecziun obligatorics. En quest connex po il rumantsch vegnir instruì
+l'emprim en las emprimas duas classas da la scola primara sco rom
+obligatoric.
+
+Art. 9
+1
+Il servetsch medicinal e dentistic da scola vegn realisà en tut las scolas Servetsch
+da
+suttamessas a questa lescha tenor las prescripziuns da la confederaziun e medicinal
+scola, tgira da
+dal chantun. Visitas da controlla èn obligatoricas.
+dents en scola
 2
 Las instituziuns ch'èn responsablas per la scola elegian la media u il
 medi da scola e la dentista u il dentist da scola.
@@ -142,29 +160,55 @@ medi da scola e la dentista u il dentist da scola.
 La realisaziun da questas mesiras, spezialmain las obligaziuns, la
 surveglianza e l'indemnisaziun da las medias e dals medis da scola sco er
 da las dentistas e dals dentists da scola regla la regenza en in'ordinaziun
-speziala 1).
-
+speziala 3).
 Art. 10
 Il chantun maina in servetsch psicologic da scola e promova la Servetsch
 psicologic da
 cussegliaziun psicologica da scola.
 scola
+4)
 2
-Ils detagls regla il cussegl grond en in'ordinaziun speziala 2).
+Ils detagls regla il cussegl grond en in'ordinaziun speziala .
 1
 
+1) versiun tenor CCG dals 22 d'avrigl 2008; 8; M dals 27 da november 2007, 525;
+
+PCG dals 22 d'avrigl 2008, 625; mess en vigur cun CR dals 13 d'avrigl 2010 per
+il 1 d'avust 2010
+2) versiun tenor CCG dals 22 d'avrigl 2008; 8; M dals 27 da november 2007, 525;
+PCG dals 22 d'avrigl 2008, 625; mess en vigur cun CR dals 13 d'avrigl 2010 per
+il 1 d'avust 2010
+3) DG 421.800, DG 421.850
+4) OCG davart il servetsch psicologic da scola en il chantun Grischun, DG
+421.050
+1-1-2011
+
+3
+
+421.000
+
+Lescha da scola
+
 II.
+Cumenzament da
+scola, frequentaziun da la scola
+
+Durada
+
+Relaschada
+anticipada
+
+Exclusiun
 
 Obligaziun d'ir a scola
 
 Art. 11
 1
-Cumenzament da
 La vegliadetgna per ir a scola vegn fixada dal cussegl grond.
-scola, frequenta2
-Il cussegl da scola po permetter ad uffants d'ir anticipadamain a scola u ziun da la scola
+2
+Il cussegl da scola po permetter ad uffants d'ir anticipadamain a scola u
 suspender l'obligaziun d'ir a scola.
-3 3)
+3 1)
 Las persunas cun la pussanza dals geniturs èn obligadas da trametter ils
 uffants regularmain a scola. Davart motivs da stgisa decida il cussegl da
 scola.
@@ -175,8 +219,7 @@ geniturs dastgan fixar libramain 3 dis da scola sco dis da congedi.
 L'uffizi po conceder congedi da frequentar la scola per pli che 15 dis da
 scola, ordinond las mesiras necessarias.
 Art. 12
-1
-L'obligaziun d'ir a scola dura 9 onns per la scola populara. La relaschada Durada
+L'obligaziun d'ir a scola dura 9 onns per la scola populara. La relaschada
 vegn fatga la fin dal 9avel onn da scola.
 2
 A scolaras ed a scolars che han accumplì ils 9 onns obligatorics da scola
@@ -187,29 +230,7 @@ malgrà l'admoniziun e l'orientaziun dals geniturs u sch'ellas e sch'els
 s'opponan a l'urden da scola, po il cussegl da scola excluder ellas ed els da
 la scola. Scolaras e scolars dal 10avel onn da scola facultativ vegnan
 tractads egualmain sco quellas e sco quels ch'èn obligads d'ir a scola.
-1) DG 421.800, DG 421.850
-2) OCG
-
-davart il servetsch psicologic da scola en il chantun Grischun, DG
-421.050
-3) versiun tenor l'art. 19bis cifra 1 da la lescha davart las scolas medias, DG
-425.000; entrà en vigur il 1. da settember 2008
-1-7-2010
-
-3
-
-421.000
-
-Relaschada
-anticipada
-
-Exclusiun
-
-Temp da scola
-annual e per
-emna
-
-Lescha da scola
+1
 
 Art. 13
 1
@@ -226,16 +247,31 @@ persunas cun la pussanza dals geniturs, pon vegnir exclus da l'instrucziun
 cun ina decisiun dal cussegl da scola a basa d'in rapport en scrit da
 l'inspecturat da scola cumpetent e dal servetsch psicologic da scola e cun
 annunzia a l'autoritad tutelara.
+1) versiun tenor l'art. 19bis cifra 1 da la lescha davart las scolas medias, DG
+
+425.000; entrà en vigur il 1. da settember 2008
+
+4
+
+1-1-2011
+
+Lescha da scola
+
+421.000
+
 Art. 15
 1
-Il temp da scola annual per la scola populara importa 38 emnas
+Il temp da scola annual per la scola populara importa 38 emnas Temp da scola
+annual e per
 effectivas da scola.
+emna
 2
 Il temp da scola per emna sto vegnir fixà tras in conclus communal. Quel
 s'extenda almain sin 5 dis da glindesdi fin venderdi. Latiers ston vegnir
 observads il plan d'instrucziun e l'urari.
 Art. 16
-Mintga uffant ha da frequentar la scola da quella vischnanca, en la quala
+1
+Mintga uffant ha da frequentar la scola da quella vischnanca, en la quala Lieu da scola
 el ha dimora permanenta cun consentiment da la represchentanza legala.
 2
 Sin dumonda po in uffant vegnir recepì en la scola d'ina autra
@@ -243,43 +279,24 @@ vischnanca. Las vischnancas participadas sa cunvegnan davart
 in'eventuala taxa da scola che la vischnanca da domicil da l'uffant paja per
 regla. En cas da dispita decida il departament davart l'assegnaziun e davart
 la taxa da scola.
-
-Lieu da scola
-
-1
-
-Instrucziun
-privata, scolas
-privatas
-
-1
-
-Promoziun
-speziala
-
-4
-
 Art. 17
-In uffant che survegn regularmain instrucziun privata u che frequenta ina
+In uffant che survegn regularmain instrucziun privata u che frequenta ina Instrucziun
+privata, scolas
 scola privata è dispensà da frequentar la scola publica.
+privatas
 2
 Sche l'instrucziun privata na correspunda betg a las pretensiuns legalas e
 dal plan d'instrucziun, po il departament disponer la midada en la scola
 publica da las scolaras e dals scolars cun instrucziun privata. Il
 departament po disponer da serrar scolas privatas che n'observan betg las
 disposiziuns legalas.
-Art. 18
-Las vischnancas pussibiliteschan ad uffants da lingua estra da frequentar
-la scola publica cun als promover spezialmain en la lingua d'instrucziun.
-La contribuziun chantunala importa 20 fin 50 pertschient da las expensas
 1
 
-1-7-2010
-
-Lescha da scola
-
-421.000
-
+Art. 18
+1
+Las vischnancas pussibiliteschan ad uffants da lingua estra da frequentar Promoziun
+la scola publica cun als promover spezialmain en la lingua d'instrucziun. speziala
+La contribuziun chantunala importa 20 fin 50 pertschient da las expensas
 renconuschidas. La regenza fixescha las contribuziuns a basa dal credit
 concedì dal cussegl grond. Ils detagls regla la regenza en in'ordinaziun 1).
 2
@@ -292,31 +309,49 @@ davart la scolaziun che divergeschan da las disposiziuns da la lescha da
 scola davart l'organisaziun da l'instrucziun, davart ils tips da scola e davart
 las persunas d'instrucziun.
 
+1) DG 421.900
+
+1-1-2011
+
+5
+
+421.000
+
+Lescha da scola
+
 III.
+Cumenzament da
+l'onn da scola,
+vacanzas
+
+Roms d'instrucziun, plans
+d'instrucziun
+
+Perfecziunament
+per ils novs roms
+d'instrucziun
+
+Meds
+d'instrucziun
 
 Organisaziun da l'instrucziun
 
 Art. 19
-L'onn da scola cumenza suenter las vacanzas da stad, il pli baud la Cumenzament da
-da scola,
-mesadad d'avust. Ils termins per l'onn da scola e per las vacanzas fixescha l'onn
-vacanzas
+L'onn da scola cumenza suenter las vacanzas da stad, il pli baud la
+mesadad d'avust. Ils termins per l'onn da scola e per las vacanzas fixescha
 il cussegl da scola. El sa stenta per ina coordinaziun entaifer la regiun.
 Art. 20
 1
-Il cussegl grond fixescha en l'ordinaziun executiva 2) ils roms Roms d'instrucziun, plans
+Il cussegl grond fixescha en l'ordinaziun executiva 1) ils roms
 obligatorics, ils roms d'elecziun obligatorics ed ils roms facultativs.
-d'instrucziun
 2
-La regenza fixescha en ils plans d'instrucziun 3) las finamiras, ils
+La regenza fixescha en ils plans d'instrucziun 2) las finamiras, ils
 mussavias, ils secturs da materia e d'emprender, il dumber da las lecziuns
 obligatoricas per emna sco er il dumber maximal da lecziuns per emna.
 Art. 21
 1
-En connex cun l'introducziun dals novs roms d'instrucziun èn las Perfecziunament
-ils novs roms
-persunas d'instrucziun obligadas da frequentar curs da perfecziunament per
-d'instrucziun
+En connex cun l'introducziun dals novs roms d'instrucziun èn las
+persunas d'instrucziun obligadas da frequentar curs da perfecziunament
 ordinads dal departament, ils quals crodan per regla almain per la
 mesadad en il temp liber d'instrucziun.
 2
@@ -332,43 +367,37 @@ quai tenor ina tariffa maximala che vegn fixada dal departament.
 4
 Il chantun surpiglia ils custs dals curs da perfecziunament da las
 persunas d'instrucziun ed ils custs per l'acquisiziun dals meds
-1) DG 421.900
-2) DG 421.010
-3) betg cuntegnì en il DG
-
-1-7-2010
-
-5
-
-421.000
-
-Lescha da scola
 d'instrucziun. A l'indemnisaziun da la persuna d'instrucziun che ha da far
 il perfecziunament paja el contribuziuns tenor l'artitgel 54 alinea 1 cifra 3
 e surpiglia ils custs imputabels per la substituziun tenor l'ordinaziun
-davart la salarisaziun da las persunas d'instrucziun 1). La durada da la
+davart la salarisaziun da las persunas d'instrucziun 3). La durada da la
 substituziun vegn fixada dal departament.
-
-Meds
-d'instrucziun
-
-Attestat,
-promoziun
-
 Art. 22
 Il chantun po edir agens meds d'instrucziun e surpigliar auters meds
 d'instrucziun. Suenter avair consultà la cumissiun per meds d'instrucziun
+
+1) DG 421.010
+2) betg cuntegnì en il DG
+3) DG 421.080
+
+6
+
+1-1-2011
+
+Lescha da scola
+
+421.000
+
 inditgescha la regenza ils meds d'instrucziun obligatorics e permess per
-las scolas publicas 2).
+las scolas publicas 1).
 Art. 23
-1
-Las persunas cun la pussanza dals geniturs vegnan infurmadas davart la
-cumpetenza en la materia e davart il cumportament d'emprender, da
+Las persunas cun la pussanza dals geniturs vegnan infurmadas davart la Attestat,
+cumpetenza en la materia e davart il cumportament d'emprender, da promoziun
 lavurar e social da las scolaras e dals scolars almain a la fin da l'onn da
 scola tras in attestat ed – en cas ch'ina promoziun è periclitada u en cas
 ch'èn avant maun motivs spezials – a temp durant l'onn da scola tras in
 rapport en scrit.
-2 3)
+2 2)
 Scolaras e scolars che han cuntanschì la finamira d'instrucziun d'ina
 classa avanzan en la proxima classa (promoziun). Davart la promoziun u
 davart la nunpromoziun decidan las persunas d'instrucziun cumpetentas a
@@ -378,42 +407,51 @@ talas disposiziuns che vegnan inoltradas entaifer 10 dis dapi la communicaziun e
 suenter avair tadlà il cussegl da scola. Cunter sia decisiun poi vegnir fatg
 recurs tar il departament entaifer 10 dis.
 3
-La regenza relascha in'ordinaziun da promoziun 4).
+La regenza relascha in'ordinaziun da promoziun 3).
+1
 
-1) DG 421.080
-2) tras l'art. 7 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza
+1) tras l'art. 7 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza
 
 als departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza da
 designar ils meds d'instrucziun delegada al departament; entrà en vigur il 1. da
 schaner 2009
-3) versiun tenor l'art. 19bis cifra 1 da la lescha davart las scolas medias, DG
+2) versiun tenor l'art. 19bis cifra 1 da la lescha davart las scolas medias, DG
 425.000; entrà en vigur il 1. da settember 2008
-4) DG 421.180
+3) DG 421.180
+1-1-2011
 
-6
-
-1-7-2010
-
-Lescha da scola
+7
 
 421.000
 
+Lescha da scola
+
+Di da visita
+
 Art. 24
-Durant l'onn da scola ha lieu in di da visita public che duai surtut dar als Di da visita
+Durant l'onn da scola ha lieu in di da visita public che duai surtut dar als
 geniturs invista a la lavur en scola. Il cussegl da scola po ordinar ultra da
 quai autras occurrenzas che promovan il contact tranter geniturs e scola.
+
+Biblioteca
+
 Art. 25
-Las instituziuns responsablas fundeschan atgnas bibliotecas per scolaras e Biblioteca
+Las instituziuns responsablas fundeschan atgnas bibliotecas per scolaras e
 per scolars u guardan che quellas e che quels possian retrair cudeschs
 adattads da bibliotecas.
 
 IV.
+Finamiras
+
+Organisaziun
+
+8
 
 Tips da scola
 
 Art. 26
 1
-La scola primara intermediescha ils elements fundamentals da la Finamiras
+La scola primara intermediescha ils elements fundamentals da la
 furmaziun. Sco scola fundamentala stgaffescha ella las premissas per
 pudair frequentar las scolas che suondan.
 2
@@ -436,7 +474,7 @@ ina vasta furmaziun generala e prepara per la furmaziun professiunala sco
 er per scolas cuntinuantas.
 Art. 27
 1
-La scola primara cumpiglia sis classa successivas. Ella po vegnir manada Organisaziun
+La scola primara cumpiglia sis classa successivas. Ella po vegnir manada
 en partiziuns cun ina u cun pliras classas. Sco scolas cumplessivas valan
 scolas cun sis classas.
 2
@@ -447,27 +485,24 @@ classas sco er en furma integrativa.
 L'organisaziun da las classas pitschnas sco er l'assegnaziun, la midada u
 la reintegraziun da las scolaras e dals scolars vegnan regladas da la
 regenza en in'ordinaziun speziala.
-4
-La scola reala e la scola secundara cumpiglian mintgamai trais classas.
-1-7-2010
 
-7
-
-421.000
-
-Dumbers
-maximals e
-minimals
-1. princip
-
-2. excepziuns
+1-1-2011
 
 Lescha da scola
 
+4
+
+421.000
+
+La scola reala e la scola secundara cumpiglian mintgamai trais classas.
+
 Art. 28
 1
-Ina partiziun da scola primara na dastga per regla betg dumbrar dapli
+Ina partiziun da scola primara na dastga per regla betg dumbrar dapli Dumbers
+maximals e
 che:
+minimals
+1. princip
 28 scolaras e scolars tar ina partiziun d'ina classa;
 24 scolaras e scolars tar ina partiziun da duas u da trais classas;
 20 scolaras e scolars tar ina partiziun da quatter u da tschintg
@@ -499,31 +534,34 @@ main che 5, scolas realas betg main che 7, scolas secundaras betg main
 che 10 e partiziuns da lavurs a maun e d'economia da chasa betg main che
 5 scolaras e scolars.
 Art. 29
-La regenza po conceder ina permissiun excepziunala limitada, premess
+La regenza po conceder ina permissiun excepziunala limitada, premess 2. excepziuns
 ch'il dumber minimal na vegn betg cuntanschì temporarmain e premess
 ch'i na sa betg vegnir pretendì da las scolaras e dals scolars da frequentar
 in'autra scola. La permissiun per surpassar temporarmain il dumber
 maximal vegn concedida dal departament 1).
-
 1) tras l'art. 8 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza
 
 als departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza da
 conceder ina permissiun excepziunala limitada delegada a l'uffizi; entrà en vigur
 il 1. da schaner 2009
+1-1-2011
 
-8
-
-1-7-2010
-
-Lescha da scola
+9
 
 421.000
 
-Art. 30
-Admissiun e midada en la scola secundara u en la scola reala (stgalim Admissiun en la
-secundara e
-superiur da la scola populara) vegnan fatgas resguardond l'adattaziun da scola
+Admissiun en la
+scola secundara e
 reala
+
+Scolas secundaras
+da vallada
+
+Lescha da scola
+
+Art. 30
+Admissiun e midada en la scola secundara u en la scola reala (stgalim
+superiur da la scola populara) vegnan fatgas resguardond l'adattaziun da
 las scolaras e dals scolars. La regenza regla en in'ordinaziun la procedura
 d'admissiun 1).
 2 2)
@@ -535,8 +573,8 @@ tar l'inspecturat da scola cumpetent.
 Cunter decisiuns da l'inspecturat da scola che concernan la procedura
 d'admissiun poi vegnir fatg recurs entaifer 10 dis tar il departament.
 Art. 31
-Per mantegnair la cultura dal Grischun talian e sco preparaziun per la Scolas secundaras
-scola media po la regenza renconuscher mintgamai ina scola secundara en da vallada
+Per mantegnair la cultura dal Grischun talian e sco preparaziun per la
+scola media po la regenza renconuscher mintgamai ina scola secundara en
 ils circuls da la Bergiaglia, da Brusio, da la Calanca, da Mesauc, da
 Puschlav e da Roveredo sco scola secundara da vallada.
 2
@@ -554,13 +592,15 @@ spezialas. Ils detagls regla il cussegl grond en in'ordinaziun speziala.
 1
 
 V.
+Cundiziuns
+d'engaschament
 
 Las persunas d'instrucziun da las scolas publicas
 
 Art. 32 4)
 1
-Sco persuna d'instrucziun da la scola primara po vegnir engaschà tgi che Cundiziuns
-posseda la patenta grischuna da magistra u da magister, in diplom d'engaschament
+Sco persuna d'instrucziun da la scola primara po vegnir engaschà tgi che
+posseda la patenta grischuna da magistra u da magister, in diplom
 renconuschì en Svizra u ina permissiun da dar scola concedida da l'uffizi.
 2
 Sco persuna d'instrucziun da classas pitschnas, da la scola reala, da la
@@ -575,28 +615,23 @@ scola secundara e sco persuna d'instrucziun spezialisada po vegnir
 4) versiun tenor l'art. 26 da la lescha davart la scola auta da pedagogia; DG
 
 427.200; entrà en vigur il 1. da schaner 2006
-1-7-2010
 
-9
+10
+
+1-1-2011
+
+Lescha da scola
 
 421.000
 
-Lescha da scola
 engaschà tgi che posseda in diplom renconuschì en Svizra u da la regenza
 ubain ina permissiun da dar scola concedida da l'uffizi.
 3
 ... 1)
-
-Retratga da la
-permissiun
-d'instruir
-
-Relaziun
-d'engaschament
-
 Art. 33
-2)Il departament po retrair la permissiun d'instruir e remartgar la retratga
-en il diplom d'instrucziun, sche la qualificaziun per instruir manca. Sche
+2)Il departament po retrair la permissiun d'instruir e remartgar la retratga Retratga da la
+en il diplom d'instrucziun, sche la qualificaziun per instruir manca. Sche permissiun
+d'instruir
 las relaziuns sa midan essenzialmain, po il departament revocar la retratga
 ed emetter per la persuna pertutgada in diplom d'instrucziun senza
 remartga.
@@ -611,7 +646,8 @@ glista naziunala davart persunas d'instrucziun senza permissiun d'instruir.
 
 Art. 34
 1
-Las persunas d'instrucziun èn emploiadas da las instituziuns ch'èn
+Las persunas d'instrucziun èn emploiadas da las instituziuns ch'èn Relaziun
+d'engaschament
 responsablas per la scola.
 2
 L'engaschament sa drizza tenor las disposiziuns da questas instituziuns.
@@ -635,19 +671,28 @@ dals 25 d'avrigl 2006; CUL 2006, FUC 2006_1797; entrà en vigur il 1. da
 schaner 2007
 4) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
 CUL 2006, FUC 3315; entrà en vigur il 1. da schaner 2007
+1-1-2011
 
-10
-
-1-7-2010
-
-Lescha da scola
+11
 
 421.000
 
+Salarisaziun,
+cassa da pensiun
+
+Substituziun
+
+Dumber da
+lecziuns,
+obligaziuns ed
+incumbensas
+
+Lescha da scola
+
 Art. 35
 1 1)
-Il cussegl grond fixescha en l'ordinaziun davart la salarisaziun da las Salarisaziun,
-persunas d'instrucziun da la scola populara e da las persunas d'instrucziun cassa da pensiun
+Il cussegl grond fixescha en l'ordinaziun davart la salarisaziun da las
+persunas d'instrucziun da la scola populara e da las persunas d'instrucziun
 da la scolina en il chantun Grischun (OSP) la salarisaziun minimala per
 las persunas d'instrucziun da la scola populara. La salarisaziun minimala
 per onn senza il 13avel salari mensil sto vegnir fixada per las singulas
@@ -659,8 +704,7 @@ dals pretschs da consum da 102,4 puncts (index da basa dal december
 Per la prevenziun professiunala da las persunas d'instrucziun vala la
 legislaziun chantunala davart la cassa da pensiun.
 Art. 36
-1
-Per ina persuna d'instrucziun ch'interrumpa l'instrucziun pli che in'emna Substituziun
+Per ina persuna d'instrucziun ch'interrumpa l'instrucziun pli che in'emna
 ha il cussegl da scola d'engaschar ina substituziun professiunala ch'è
 adattada.
 2
@@ -673,13 +717,13 @@ substituziuns per ina durada maximala fixada d'el.
 3
 Ils detagls regla il cussegl grond en l'ordinaziun davart la salarisaziun da
 las persunas d'instrucziun 2).
+1
+
 Art. 37
 1
-Il cussegl grond po fixar il dumber da las lecziuns, da lur durada e da la Dumber da
-divergenza maximala dal pensum obligatoric ch'è pussaivel en cas lecziuns,
-obligaziuns ed
+Il cussegl grond po fixar il dumber da las lecziuns, da lur durada e da la
+divergenza maximala dal pensum obligatoric ch'è pussaivel en cas
 spezials senza che la contribuziun chantunala vegnia scursanida.
-incumbensas
 2
 La persuna d'instrucziun ha d'ademplir conscienziusamain las
 obligaziuns da ses uffizi, d'instruir tenor il plan d'instrucziun, da liquidar
@@ -696,14 +740,15 @@ per il cumenzament da l'onn da scola 2009/2010
 2) ussa ordinaziun davart la salarisaziun da las persunas d'instrucziun da la scola
 populara e da las persunas d'instrucziun da la scolina en il chantun Grischun,
 DG 421.080
-1-7-2010
 
-11
+12
 
-421.000
+1-1-2011
 
 Lescha da scola
 b)
+
+421.000
 
 da surpigliar incumbensas supplementaras che l'incumbensa
 d'educaziun e da furmaziun sco er il manaschi da scola pretendan, e
@@ -718,25 +763,13 @@ c)
 d)
 e)
 
-Perfecziunament,
-scolaziun
-supplementara
-
 Art. 38 1)
-Il chantun po promover il perfecziunament e la scolaziun supplementara
-da las persunas d'instrucziun, numnadamain cun organisar curs e cun dar
+Il chantun po promover il perfecziunament e la scolaziun supplementara Perfecziunament,
+da las persunas d'instrucziun, numnadamain cun organisar curs e cun dar scolaziun
+supplementara
 contribuziuns.
 
 VI.
-Autoritads ed
-organs da
-surveglianza
-
-Cussegl da scola
-a) organisaziun
-
-b) obligaziuns e
-cumpetenzas
 
 Autoritads, organs da surveglianza e cumissiuns
 
@@ -747,14 +780,19 @@ La surveglianza sur ils affars da scola vegn exequida:
 3. … 2)
 4. dal departament;
 5. da la regenza.
+
+Autoritads ed
+organs da
+surveglianza
+
 Art. 40
-Mintga instituziun ch'è responsabla per ina scola elegia tenor sias
-prescripziuns in cussegl da scola che consista d'almain trais commembras
+Mintga instituziun ch'è responsabla per ina scola elegia tenor sias Cussegl da scola
+prescripziuns in cussegl da scola che consista d'almain trais commembras a) organisaziun
 e commembers.
 Art. 41
 1
-La direcziun e la surveglianza da la scola èn chaussa dal cussegl da
-scola. El visita la scola pliras giadas durant l'onn da scola e sustegna las
+La direcziun e la surveglianza da la scola èn chaussa dal cussegl da b) obligaziuns e
+scola. El visita la scola pliras giadas durant l'onn da scola e sustegna las cumpetenzas
 persunas d'instrucziun en l'execuziun da lur professiun. El promova la
 collavuraziun cun ils geniturs e sa stenta ensemen cun els da cuntanscher
 l'incumbensa d'educaziun e da furmaziun da la scola. El procura che
@@ -768,15 +806,13 @@ proposta da las persunas d'instrucziun e liquidescha grevs cas disciplinars.
 
 PCG 2004/2005, 643; mess en vigur cun CR dal 1. da mars 2005 per il 1. da
 mars 2005
+1-1-2011
 
-12
-
-1-7-2010
-
-Lescha da scola
+13
 
 421.000
 
+Lescha da scola
 Il cussegl da scola è autorisà da conceder a scolaras ed a scolars congedi
 da fin totalmain 15 dis da scola per onn.
 3
@@ -785,9 +821,13 @@ cumpetenzas ed obligaziuns attribuidas en questa lescha al cussegl da
 scola.
 2
 
+Inspecturats
+
+Departament
+
 Art. 42
 1
-Las inspecturas ed ils inspecturs da scola surveglian e promovan tut las Inspecturats
+Las inspecturas ed ils inspecturs da scola surveglian e promovan tut las
 spartas da la scola populara.
 2
 Las inspecturas ed ils inspecturs da scola èn emploiads chantunals.
@@ -795,15 +835,19 @@ Las inspecturas ed ils inspecturs da scola èn emploiads chantunals.
 La regenza fixescha il dumber dals districts d'inspecturat e regla ils
 detagls en in'ordinaziun 1).
 Art. 43
-Il departament dispona e decida en il rom da sias cumpetenzas tenor Departament
+Il departament dispona e decida en il rom da sias cumpetenzas tenor
 questa lescha e procura per l'execuziun da la lescha.
 Art.
+
+Via giudiziala
+
+Regenza
 
 44 2)
 
 Art. 45
 1 3)
-Cunter disposiziuns e decisiuns dal cussegl da scola en fatgs da scola Via giudiziala
+Cunter disposiziuns e decisiuns dal cussegl da scola en fatgs da scola
 pon las persunas directamain pertutgadas recurrer entaifer 30 dis dapi la
 communicaziun tar il departament, premess che la lescha na fixescha betg
 insatge auter.
@@ -811,8 +855,6 @@ insatge auter.
 ... 4)
 Art. 46
 La regenza surveglia tut ils fatgs d'educaziun e da scola.
-
-Regenza
 
 1) OR davart la surveglianza da scola en il chantun Grischun, DG 421.400
 2) abolì tenor CCG dals 21 d'october 2004; M dals 22 da zercladur 2004, 935;
@@ -823,36 +865,28 @@ mars 2005
 (LGA); CUL 2006, FUC 3315; entrà en vigur il 1. da schaner 2007
 4) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
 CUL 2006, FUC 3315; entrà en vigur il 1. da schaner 2007
-1-7-2010
 
-13
+14
 
-421.000
-
-Cumissiun da
-cussegliaziun
+1-1-2011
 
 Lescha da scola
 
+421.000
+
 Art. 47
-La regenza po numnar cumissiuns che cusseglian professiunalmain il
+La regenza po numnar cumissiuns che cusseglian professiunalmain il Cumissiun da
+cussegliaziun
 departament. Ils detagls po reglar la regenza 1).
 
 VII.
-Frequentaziun da
-la scola, transport
-
-Infrastructura,
-meds d'instrucziun
-
-Urden disciplinar,
-urden da scola
 
 Obligaziuns da las vischnancas e finanziaziun
 
 Art. 48
 1
-La vischnanca da domicil pussibilitescha a mintga uffant da frequentar la
+La vischnanca da domicil pussibilitescha a mintga uffant da frequentar la Frequentaziun da
+la scola, transport
 scola populara.
 2
 Sche las relaziuns pretendan quai, èn las vischnancas respectivamain las
@@ -873,13 +907,15 @@ scolaras e dals scolars. En cas da dispita decida il departament davart
 l'assegnaziun e davart la taxa da scola. Resalvada resta la pussaivladad
 d'ina disposiziun da participaziun a basa da la lescha da vischnancas 2).
 Art. 49
-L'instituziun ch'è responsabla per la scola metta a disposiziun a ses custs
-ils locals ed ils indrizs ch'èn necessaris per realisar l'instrucziun confurma
+L'instituziun ch'è responsabla per la scola metta a disposiziun a ses custs Infrastructura,
+d'instrucils locals ed ils indrizs ch'èn necessaris per realisar l'instrucziun confurma meds
+ziun
 als plans d'instrucziun sco er ils meds d'instrucziun generals e specifics
 per mintga tip da scola. Ella prenda las ulteriuras mesiras ch'èn
 necessarias per il manaschi.
 Art. 50
-L'instituziun ch'è responsabla per la scola relascha in urden disciplinar ed
+L'instituziun ch'è responsabla per la scola relascha in urden disciplinar ed Urden disciplinar,
+urden da scola
 in urden da scola. L'urden da scola sto vegnir approvà dal departament.
 
 1) tras l'art. 9 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza
@@ -888,18 +924,26 @@ als departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza da
 numnar cumissiuns da cussegliaziun delegada al departament; entrà en vigur il
 1. da schaner 2009
 2) DG 175.050
+1-1-2011
 
-14
-
-1-7-2010
-
-Lescha da scola
+15
 
 421.000
 
+Assicuranzas
+
+Consequenza da
+negligientscha
+
+Prestaziuns dal
+chantun
+a) contribuziuns
+da construcziun
+
+Lescha da scola
+
 Art. 51
 1
-Assicuranzas
 La vischnanca ha da far sin agens custs las suandantas assicuranzas:
 1. assicuranza per las scolaras e per ils scolars cunter accidents en scola,
 durant occurrenzas da scola e sin via da scola;
@@ -908,15 +952,14 @@ scolaras e per scolars en il manaschi da scola.
 2
 La regenza fixescha las prestaziuns minimalas d'assicuranza.
 Art. 52
-Negligescha ina vischnanca sias obligaziuns envers la scola e sche Consequenza da
-l'admoniziun n'ha nagin success, fa la regenza exequir quai che manca a negligientscha
+Negligescha ina vischnanca sias obligaziuns envers la scola e sche
+l'admoniziun n'ha nagin success, fa la regenza exequir quai che manca a
 custs da la vischnanca.
 Art. 53
 1
-Il chantun dat contribuziuns per scolas publicas per la construcziun nova, Prestaziuns dal
-per la midada totala u per l'engrondiment da chasas da scola, per chantun
-a) contribuziuns
-stabiliments da gimnastica sco er per la cumpra da mobigliar da scola e da da construcziun
+Il chantun dat contribuziuns per scolas publicas per la construcziun nova,
+per la midada totala u per l'engrondiment da chasas da scola, per
+stabiliments da gimnastica sco er per la cumpra da mobigliar da scola e da
 meds d'instrucziun generals che vegnan cumprads en connex cun edifizis
 e quai en l'autezza da 10 fin 40 pertschient dals custs imputabels.
 2 1)
@@ -951,23 +994,23 @@ il 1. da schaner 2004
 4) nova numeraziun tenor il conclus dal pievel dals 30 da november 2003; entrà en
 
 vigur il 1. da schaner 2004
-1-7-2010
 
-15
+16
 
-421.000
+1-1-2011
 
 Lescha da scola
 
 6
 
-b) autras
-contribuziuns
+421.000
 
 1)Ils detagls regla la regenza en in'ordinaziun speziala 2).
 
 Art. 54
+b) autras
 Il chantun dat contribuziuns a las scolas publicas per:
+contribuziuns
 1. acziuns spezialas per la profilaxa ch'il chantun intimescha ordaifer il
 servetsch ordinari medicinal e dentistic da scola; la regenza relascha
 disposiziuns detagliadas;
@@ -1005,15 +1048,13 @@ per il cumenzament da l'onn da scola 2009/2010
 5) integraziun tenor CCG dals 22 d'avrigl 2008; M dals 27 da november 2007,
 525; PCG dals 22 d'avrigl 2008, 625; mess en vigur cun CR dals 9 da favrer
 2009 per il 1. da mars 2009
+1-1-2011
 
-16
-
-1-7-2010
-
-Lescha da scola
+17
 
 421.000
 
+Lescha da scola
 ... 1)
 2)L'autezza da las contribuziuns tenor l'alinea 1 vegn fixada dal cussegl
 grond en l'ordinaziun executiva 3) u en ordinaziuns spezialas.
@@ -1027,23 +1068,29 @@ cun pajar contribuziuns unicas fin a maximalmain 5 000 francs per directura u pe
 2
 3
 
+c) contribuziuns
+or da l'extensiun
+dal champ d'applicaziun
+
 Art. 54a 5)
-Las disposiziuns davart il pajament da contribuziuns per direcziuns da c) contribuziuns
-da l'extensiun
-scola valan er per las direcziuns da scolinas. Partiziuns da scolina valan or
-dal champ d'apsco partiziuns che han in dretg da survegnir subvenziuns.
-plicaziun
+Las disposiziuns davart il pajament da contribuziuns per direcziuns da
+scola valan er per las direcziuns da scolinas. Partiziuns da scolina valan
+sco partiziuns che han in dretg da survegnir subvenziuns.
 
 VIII. Disposiziuns penalas
+Cumpetenza da la
+vischnanca
+
+Cumpetenza dal
+departament
+
 Art. 55
-Sche la persuna cun la pussanza dals geniturs na trametta senza motiv da Cumpetenza da la
-stgisa l'uffant betg regularmain a scola u piglia quest ord scola senza ina vischnanca
+Sche la persuna cun la pussanza dals geniturs na trametta senza motiv da
+stgisa l'uffant betg regularmain a scola u piglia quest ord scola senza ina
 permissiun da congedi dal cussegl da scola, vegn ella chastiada da
 l'autoritad communala cumpetenta cun ina multa da 50 fin 1 000 francs.
 Art. 56
-Cumpetenza dal
 Cun multa da 100 fin 5 000 francs vegn chastià dal departament:
-departament
 1. tgi che surpassa sco persuna cun la pussanza dals geniturs las
 disposiziuns davart l'obligaziun d'ir a scola e da la durada da scola;
 2. tgi che tralascha en questa funcziun e senza motiv da stgisa da
@@ -1063,14 +1110,19 @@ il 1. da mars 2009
 5) integraziun tenor CCG dals 22 d'avrigl 2008; M dals 27 da november 2007,
 525; PCG dals 22 d'avrigl 2008, 625; mess en vigur cun CR dals 9 da favrer
 2009 per il 1. da mars 2009
-1-7-2010
 
-17
+18
 
-421.000
+1-1-2011
 
 Lescha da scola
 3.
+4.
+5.
+
+IX.
+
+421.000
 
 tgi che piglia en questa funcziun l'uffant ord scola per dapli che 15
 dis da scola senza permissiun da congedi da l'uffizi;
@@ -1081,23 +1133,10 @@ attestats da la persuna d'instrucziun che dat instrucziun privata u che
 instruescha en ina scola privata u tgi che n'annunzia sapientivamain
 betg l'avertura d'ina scola privata.
 
-4.
-5.
-
-IX.
-Execuziun
-
-Coordinaziun da
-scola, concordat
-
-Aboliziun dal
-dretg vertent
-Midada dal dretg
-vertent
-
 Disposiziuns finalas
 
 Art. 57
+Execuziun
 Il cussegl grond relascha in'ordinaziun executiva 1) e regla spezialmain:
 1. la vegliadetgna per cumenzar la scola;
 2. la frequentaziun da la scola, las premissas e la procedura per ir
@@ -1105,44 +1144,54 @@ anticipadamain a scola e per suspender l'obligaziun d'ir a scola;
 3. ils roms d'instrucziun;
 4. il sursiglir ina classa;
 5. la relaschada anticipada da l'obligaziun d'ir a scola;
-6. l'instrucziun da la segunda lingua;
+6. 2) il cumenzament da l'instrucziun da linguas estras;
 7. l'instrucziun privata e las scolas privatas.
 Art. 58
-La regenza vegn autorisada da concluder la participaziun dal chantun
+La regenza vegn autorisada da concluder la participaziun dal chantun Coordinaziun da
+scola, concordat
 Grischun al concordat davart la coordinaziun da la scola.
 Art. 59
-La lescha da scola dals 19 da november 1961 2) vegn abolida.
-Art. 59a 3)
-La lescha davart las scolas medias en il chantun Grischun (lescha davart
+La lescha da scola dals 19 da november 1961 3) vegn abolida.
+
+Aboliziun dal
+dretg vertent
+
+Art. 59a 4)
+La lescha davart las scolas medias en il chantun Grischun (lescha davart Midada dal dretg
+vertent
 las scolas medias) dals 7 d'october 1962 vegn midada sco suonda:
-Art. 2 al. 1 cifra 1
-1. da la cumissiun da surveglianza dals fatgs da scola media,
 
 1) DG 421.010
-2) vDG 1962, 17 e midadas vDG 1966, 137, 1967, 353, 1970, 182 e 278, 1973,
+2) versiun tenor CCG dals 22 d'avrigl 2008; 8; M dals 27 da november 2007, 525;
 
+PCG dals 22 d'avrigl 2008, 625; mess en vigur cun CR dals 13 d'avrigl 2010 per
+il 1 d'avust 2010
+3) vDG 1962, 17 e midadas vDG 1966, 137, 1967, 353, 1970, 182 e 278, 1973,
 342 e 370 sco er midadas tenor la survista alfabetica tar la CUL 1976 – 2000
-3) integraziun tenor CCG dals 21 d'october 2004; M dals 22 da zercladur 2004,
-
+4) integraziun tenor CCG dals 21 d'october 2004; M dals 22 da zercladur 2004,
 935; PCG 2004/2005, 643; mess en vigur cun CR dal 1. da mars 2005 per il 1.
 da mars 2005
+1-1-2011
 
-18
-
-1-7-2010
-
-Lescha da scola
+19
 
 421.000
 
+Lescha da scola
+
+Art. 2 al. 1 cifra 1
+1. da la cumissiun da surveglianza dals fatgs da scola media,
 Art. 9
 abolì
+
+Entrada en vigur
+
 Art. 60
-La lescha vegn messa en vigur 1) da la regenza suenter ch'ella è vegnida Entrada en vigur
+La lescha vegn messa en vigur 1) da la regenza suenter ch'ella è vegnida
 acceptada dal pievel.
 
 1) messa en vigur cun CR dals 20 da favrer 2001 per il 1. d'avust 2001
 
-1-7-2010
+20
 
-19
+1-1-2011
