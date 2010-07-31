@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "313.11"
 title: "Vollzugsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/181141/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/181143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32126"
 format: "pdf"
 ---
@@ -272,9 +272,9 @@ nicht einigen, entscheidet das Amt.
 
 § 18
 
-Schuljahr
+Schuljahr 9
 
-Das Schuljahr umfasst 38 Unterrichtswochen.
+Das Schuljahr umfasst 38 bis 39 Unterrichtswochen.
 2.
 
 Absenzen
@@ -603,8 +603,7 @@ erworbener, nicht formalisierter Bildung und die Zulassung zu Qualifikationsverf
 
 Validierung
 
-1 Das Amt stellt einen Ausweis für die erworbene, nicht formalisierte Bildung aus wenn:
-
+Das Amt stellt einen Ausweis für die erworbene, nicht formalisierte Bildung aus wenn:
 1.
 
 die Kompetenzen, die ausserhalb üblicher Bildungsgänge durch berufliche oder ausserberufliche Praxiserfahrung
@@ -838,3 +837,7 @@ SR 412.101
 8
 
 NG 313.112, A 2003, 112
+
+9
+
+Fassung gemäss Regierungsratsbeschluss vom 13. Juli 2010, A 2010, 1382, in Kraft seit 1. August 2010
