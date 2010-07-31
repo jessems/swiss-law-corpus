@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111"
 title: "Loi sur le fonds pour la formation et le perfectionnement professionnels"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/57946/fr"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/57948/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10964"
 format: "pdf"
 ---
@@ -16,28 +16,32 @@ août
 
 Loi
 sur le fonds pour la formation
-et le perfectionnement professionnels
+et le perfectionnement professionnels (LFFPP)1 )
 
 Etat au
 er
-1 janvier 2009
+1 août 2010
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
-vu la loi cantonale sur la formation professionnelle, du 23 juin 19812);
+vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
+2)
+2002 ;
+vu la loi sur la formation professionnelle (LFP), du 22 février 20053);
 sur la proposition du Conseil d'Etat, du 12 mai 1999,
 décrète:
 
 I. BUT ET PRESTATIONS
 Constitution
 
-Article premier3) Il est constitué un fonds pour l'encouragement de la
+Article premier4) Il est constitué un fonds pour l'encouragement de la
 formation et du perfectionnement professionnels en entreprise ou en
 institution, doté de la personnalité juridique.
 
 Objectifs du fonds
 
-Art. 24)
+Art. 2
+
+5)
 
 1
 
@@ -74,6 +78,28 @@ dépasser celui de la formation professionnelle et des formations pratiques.
 
 Le fonds ne se substitue pas au régime ordinaire de la participation financière
 fédérale ou cantonale.
+
+1)
+
+er
+
+Introduit par L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 août 2010
+o
+FO 1999 N 66
+2)
+er
+Teneur selon L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 août 2010; RS 412.10
+3)
+er
+Teneur selon L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 août 2010; RSN 414.10
+4)
+Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 15 août 2005
+5)
+Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 15 août 2005
+
+1
+
+414.111
 4
 
 Le fonds ne se substitue pas aux actions financées par les fonds
@@ -82,25 +108,11 @@ d'associations professionnelles et de travailleurs.
 
 Le fonds ne se substitue pas aux prestations de la loi sur les bourses.
 
-FO 1996 No 66
-1)
-RS 412.10
-2)
-RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
-3)
-Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 15 août 2005
-4)
-Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 15 août 2005
-
-1
-
-414.111
 Prestations du
 fonds
 
-Art. 35) Le fonds contribue notamment à financer les actions suivantes:
-a) allocation d'une indemnité forfaitaire à l'engagement des personnes en
-formation professionnelle initiale dans une entreprise ou une institution;
+Art. 36) Le fonds contribue notamment à financer les actions suivantes:
+a) abrogée;
 b) cours interentreprises et autres lieux de formation comparables donnés aux
 personnes neuchâteloises en formation professionnelle initiale;
 c) part de la durée supplémentaire des cours interentreprises et autres lieux
@@ -122,14 +134,19 @@ l) autres mesures incitatives.
 II. RESSOURCES
 Ressources
 
-Art. 46) 1Les ressources du fonds sont constituées par une contribution
+7)
+
+1
+
+Art. 4
+Les ressources du fonds sont constituées par une contribution
 annuelle à la charge des employeurs assujettis et un transfert de 800.000
 francs émanant du fonds pour l'encouragement des études et de la formation
 professionnelle.
 2
 
 Les conditions d'assujettissement et d'exemption de la loi fédérale sur les
-allocations familiales (LAFam), du 24 mars 20067), et de ses dispositions
+allocations familiales (LAFam), du 24 mars 20068), et de ses dispositions
 d'exécution sont applicables.
 3
 
@@ -143,44 +160,56 @@ Art. 5 L'employeur doit fournir tous les renseignements nécessaires
 notamment à l'assujettissement, à la fixation et à la perception de la
 contribution.
 
-5)
-
 6)
 
 7)
+8)
 
 2
 
-Teneur selon L du 2 décembre 2003 (FO 2003 N° 95) et L du 22 février 2005 (FO 2005 N°
-19) avec effet au 15 août 2005
-Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1er janvier
+Teneur selon L du 2 décembre 2003 (FO 2003 N° 95), L du 22 février 2005 (FO 2005 N° 19)
+er
+avec effet au 15 août 2005 et L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 août
+2010
+er
+Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 janvier
 2009
 RS 836.2
 
 414.111
-Montant de la
-contribution
+Contributions des
+employeurs
 
-Art. 68) 1La contribution est fixée chaque année par le Conseil d'Etat, sur
-proposition du Conseil de direction, en francs, par salarié.
+9)
+
+1
+
+Art. 6
+La contribution est calculée sur la base des salaires déterminants
+selon la législation sur l'assurance-vieillesse et survivants.
 2
 
-Son montant est déterminé en fonction des besoins réels définis par la
-direction du fonds. Il se monte initialement à 20 francs par an et par salarié et
-ne pourra dépasser 40 francs par an et par salarié.
+Le taux de la contribution est déterminé en fonction des objectifs poursuivis et
+des besoins évalués par le conseil de direction du fonds.
 3
 
-La définition du salarié de la LAFam est applicable par analogie.
-
+Le taux de la contribution est fixé par le Conseil d'Etat tous les ans, sur
+proposition du conseil de direction.
 4
 
-Les modalités nécessaires pour la détermination de l'effectif des salariés
-occupés par les employeurs assujettis sont fixées par le règlement du Conseil
-d'Etat.
+0
+
+Il ne peut excéder 1 /00 des salaires déterminants.
+
 Organes de
 perception
 
-Art. 79) 1La contribution est perçue par les caisses de compensation pour
+10)
+
+1
+
+Art. 7
+La contribution est perçue par les caisses de compensation pour
 allocations familiales au sens de la LAFam actives dans le canton.
 2
 
@@ -203,7 +232,7 @@ nécessaires à son calcul.
 Voies de droit et
 force exécutoire
 
-Art. 910) 1Les décisions des caisses peuvent faire l'objet d'un recours auprès
+Art. 911) 1Les décisions des caisses peuvent faire l'objet d'un recours auprès
 du département désigné par le Conseil d'Etat, puis du Tribunal administratif.
 2
 
@@ -213,37 +242,25 @@ La loi sur la procédure et la juridiction administratives est applicable.
 
 Les décisions des caisses passées en force sont assimilées à un jugement
 exécutoire au sens de l'article 80, alinéa 2 de la loi fédérale sur la poursuite
-pour dettes et faillite, du 11 avril 188911).
+12)
+pour dettes et faillite, du 11 avril 1889 .
 
 III. SUBVENTIONNEMENT
 Bénéficiaires
 potentiels
 
-Art. 10 1Les associations, groupements d'entreprises, commissions
+1
+
+Art. 10 Les associations, groupements d'entreprises, commissions
 paritaires, groupes d'intérêt constitués en vue d'actions spécifiques, ainsi que
 les collectivités publiques peuvent prioritairement demander l'intervention du
 fonds.
-
-8)
-
-Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1er janvier
-2009
-9)
-Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1er janvier
-2009
-10)
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
-11)
-RS 281.1
-
-3
-
-414.111
 2
 
 Le subventionnement
 également possible.
-Conditions d'octroi
+
+9)
 
 direct
 
@@ -255,7 +272,26 @@ d'entreprises
 
 est
 
-Art. 11 Les conditions de subventionnement sont fixées par le règlement du
+er
+
+Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 janvier
+er
+2009 et L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 août 2010
+10)
+er
+Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 janvier
+2009
+11)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+12)
+RS 281.1
+
+3
+
+414.111
+Conditions d'octroi Art. 11
+
+Les conditions de subventionnement sont fixées par le règlement du
 Conseil d'Etat.
 
 IV. ORGANISATION
@@ -292,8 +328,11 @@ recours au Conseil d'Etat.
 
 Administration
 
-Art. 15 1L'administration du fonds est assurée par un administrateur
+Art. 15 L'administration du fonds est assurée par un administrateur
 animateur, rémunéré par les ressources du fonds.
+
+1
+
 2
 
 Il est engagé par le Conseil de direction et lui est subordonné
@@ -328,4 +367,5 @@ Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 13 octobre 1999. L'entrée en vigueur
 est immédiate.
+
 4
