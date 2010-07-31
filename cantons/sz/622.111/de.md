@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "622.111"
 title: "Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/85226/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/85227/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17285"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ Laufbahnberatung im Kanton zuständig.
 2
 Es führt regionale Beratungs- und Informationszentren (BIZ).
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 1
 
@@ -168,7 +168,7 @@ Sind bei einem Bewilligungsentzug laufende Lehrverhältnisse betroffen, ist das
 Amt für Berufsbildung bei der Suche nach einem neuen Lehrbetrieb behilflich.
 1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 3
 
@@ -278,7 +278,7 @@ sowie des Handels- und Industrievereins;
 f) einer Vertreterin oder einem Vertreter der Lehrerschaft der kantonalen Berufsfachschulen.
 Nach Bedarf können weitere Personen beratend beigezogen werden.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 5
 
@@ -348,11 +348,12 @@ Die Schulleitung kann die Teilnahme an Schulanlässen ausserhalb des Stundenplan
 zu berücksichtigen.
 2
 
-§ 24
+§ 24 6
 
 Beurteilung
 
-Für jedes Semester wird ein Zeugnis mit Noten über die Leistungen ausgestellt.
+Für jedes Semester wird ein Zeugnis mit Noten über die Leistungen und mit
+einer fächerbezogenen Beurteilung des Arbeits- und Sozialverhaltens der Lernenden ausgestellt.
 § 25
 
 Urlaub und Dispensationen
@@ -360,17 +361,16 @@ Urlaub und Dispensationen
 Die Schulleitung kann auf begründetes Gesuch hin und mit dem Einverständnis
 des Lehrbetriebs Lernenden Urlaub erteilen oder sie vom Besuch einzelner
 Lektionen dispensieren.
-
 3. Angebote
 § 26
 
 Grundangebote
 
+1
 Die Angebote der Berufsfachschulen richten sich nach dem jeweiligen
 Leistungsauftrag und den entsprechenden Bundesvorschriften.
 2
 Die Schullehrpläne sind für die Lehrkräfte und Lernenden verbindlich.
-1
 
 § 27
 
@@ -401,14 +401,15 @@ der Abschluss eidgenössisch anerkannt ist;
 b) eine Nachfrage ausgewiesen ist und einem Bedarf des Arbeitsmarktes entspricht;
 c) das Bedürfnis nicht bereits durch ein bestehendes gleiches oder ähnliches,
 auch ausserkantonales Angebot abgedeckt ist;
-d) das Angebot einen längerfristigen Nutzen sowohl für Lernende als auch für
-den Arbeitsmarkt aufweist.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 7
 
 622.111
+d) das Angebot einen längerfristigen Nutzen sowohl für Lernende als auch für
+den Arbeitsmarkt aufweist.
+2
 Das Amt für Berufsbildung überprüft die Voraussetzungen und übt die Aufsicht
 aus.
 3
@@ -416,8 +417,6 @@ Der Kanton unterstützt den Besuch von ausserkantonalen höheren Fachschulen
 mit Beiträgen gemäss interkantonaler Abkommen.
 4
 Über die Führung kantonaler höherer Fachschulen entscheidet der Regierungsrat.
-2
-
 § 29
 
 Berufs- und höhere Fachprüfungen
@@ -509,7 +508,7 @@ die Kursunterlagen verlangen.
 Weiterbildungskurse
 
 Freiwillige Weiterbildungskurse für Berufsbildnerinnen und Berufsbildner können vom Amt für Berufsbildung oder von Dritten durchgeführt werden.
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 9
 
@@ -622,7 +621,7 @@ jeweiligen Berufsausbildung.
 Investitions- und Infrastrukturkosten sind in den Pauschalen eingeschlossen.
 1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 11
 
@@ -654,7 +653,7 @@ direkten Kosten.
 2
 Im Übrigen gilt der kantonale Gebührentarif.
 
-§ 46 6
+§ 46 7
 
 Berufsfachschulen
 
@@ -723,11 +722,11 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Beschlusses werden die folgenden Erlasse aufgehoben:
 a) Regierungsratsbeschluss über den Vollzug der Verordnung über die Berufsbildung und Berufsberatung (Berufsbildungs-Statut) vom 3. Januar
-1984;7
-b) Regierungsratsbeschluss über die Schulgelder für den Besuch ausserkantonaler Berufsschulen vom 10. August 1970;8
+1984;8
+b) Regierungsratsbeschluss über die Schulgelder für den Besuch ausserkantonaler Berufsschulen vom 10. August 1970;9
 c) Verordnung über die Förderung der allgemeinen Erwachsenenbildung vom
-29. Oktober 2002.9
-SRSZ 1.2.2010
+29. Oktober 2002.10
+SRSZ 1.2.2011
 
 13
 
@@ -736,7 +735,7 @@ SRSZ 1.2.2010
 
 Veröffentlichung, Inkrafttreten
 
-Dieser Beschluss tritt am 1. Januar 2007 in Kraft.10
+Dieser Beschluss tritt am 1. Januar 2007 in Kraft.11
 Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
 2
@@ -753,16 +752,18 @@ Abs. 2 und 3 (neu) in der Fassung vom 27. Mai 2008; bisheriger Abs. 3 wurde zu A
 5
 Abs. 1 Bst. a in der Fassung vom 17. Juni 2008.
 6
-Abs. 2 aufgehoben am 23. Juni 2009; bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
+Fassung vom 23. Juni 2009.
 7
-GS 17-471.
+Abs. 2 aufgehoben am 23. Juni 2009; bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
 8
-GS 15-793.
+GS 17-471.
 9
-GS 20-332.
+GS 15-793.
 10
+GS 20-332.
+11
 Abl 2006 1942; Änderungen vom 17. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1339), vom
-27. Mai 2008 am 1. August 2008 (Abl 2008 1160) und vom 23. Juni 2009 (§ 46 Abs. 2, 3 und
-4) am 1. August 2009 (Abl 2009 1464) in Kraft getreten.
+27. Mai 2008 am 1. August 2008 (Abl 2008 1160) und vom 23. Juni 2009 am 1. August 2009
+[§ 46 Abs. 2, 3 und 4] bzw. am 1. August 2010 [§ 24] (Abl 2009 1464) in Kraft getreten.
 
 14
