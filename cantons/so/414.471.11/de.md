@@ -3,493 +3,359 @@ jurisdiction: "SO"
 number: "414.471.11"
 title: "Verordnung über die Erteilung der Maturität an den Maturitätsschulen des Kantons Solothurn"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/77366/de"
+version: "2010-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.471.11/versions/3674/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15521"
-format: "pdf"
+format: "lexwork"
 ---
 
 414.471.11
-Verordnung über die Erteilung der
-Maturität an den Maturitätsschulen des
-Kantons Solothurn
+
+Verordnung über die Erteilung der Maturität an den Maturitätsschulen des Kantons Solothurn
+
 (Maturitätsverordnung)
-RRB Nr. 2004/1015 vom 10. Mai 2004 (Stand 1. Januar 2009)
+
+Vom 10.05.2004 (Stand 01.08.2010)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf § 12 Absatz 1 des Gesetzes über die Kantonsschule Solothurn
-1
-vom 29. August 1909 )
+
+gestützt auf § 12 Absatz 1 des Gesetzes über die Kantonsschule Solothurn vom 29. August 1909[^1]
+
 beschliesst:
 
-I. Durchführung der Prüfungen
-§ 1.
-Organisation
-Die Maturitätsprüfungen stehen unter der Leitung des Rektors beziehungsweise der Rektorin und werden in der Regel von den Lehrpersonen
-abgenommen, welche die Schüler und Schülerinnen in den Prüfungsfächern unterrichtet haben.
-§ 2.
-Zeitpunkt
-1
-Die Maturitätsprüfungen finden vor den Sommerferien statt.
-2
-In Prüfungsfächern, die nicht bis zum Ende der Schulzeit unterrichtet
-werden, werden die Maturitätsprüfungen nach Abschluss des betreffenden Fachunterrichts durchgeführt. Diese Prüfungen finden zu Beginn des
-letzten Schuljahres statt.
-§ 3.
-Zulassung
-1
-Zu den Prüfungen, die am Ende des letzten Ausbildungsjahres abgenommen werden, werden Schüler und Schülerinnen zugelassen, welche
-die Schule mindestens während des letzten Jahres besucht und eine Ma2
-turaarbeit verfasst haben. )
-2
-3
-... )
-3
-Wer zweimal eine Maturitätsprüfung nicht bestanden hat, wird zu keiner
-weiteren Maturitätsprüfung zugelassen.
+# 1. Durchführung der Prüfungen
 
-________________
-1
+###### § 1 Organisation
 
-)
-)
-)
+<sup>1</sup> Die Maturitätsprüfungen stehen unter der Leitung des Rektors beziehungsweise der Rektorin und werden in der Regel von den Lehrpersonen abgenommen, welche die Schüler und Schülerinnen in den Prüfungsfächern unterrichtet haben.
 
-2
-3
+###### § 2 Zeitpunkt
 
-BGS 414.411.
-§ 3 Absatz 1 Fassung vom 6. Mai 2008.
-§ 3 Absatz 2 aufgehoben am 6. Mai 2008.
+<sup>1</sup> Die Maturitätsprüfungen finden vor den Sommerferien statt.
 
-1
+<sup>2</sup> In Prüfungsfächern, die nicht bis zum Ende der Schulzeit unterrichtet werden, werden die Maturitätsprüfungen nach Abschluss des betreffenden Fachunterrichts durchgeführt. Diese Prüfungen finden zu Beginn des letzten Schuljahres statt.
 
-414.471.11
-§ 4.
-Verhinderung
-Kandidaten und Kandidatinnen, die wegen Krankheit oder Unfall eine
-Prüfung nicht ablegen können, haben ein Arztzeugnis vorzulegen und
-werden zu einer Nachprüfung aufgeboten. Nachträgliche Meldungen
-werden nicht berücksichtigt. Die Kandidaten und Kandidatinnen sind vor
-Beginn der Prüfung über diese Bestimmung schriftlich in Kenntnis zu setzen.
-§ 5.
-Maturitätsfächer
-1
-Für das Bestehen der Maturitätsprüfung entscheiden die Leistungen in
-folgenden Fächern:
-a) den zehn Grundlagenfächern;
-b) dem gewählten Schwerpunktfach;
-c) dem gewählten Ergänzungsfach;
-1
-d) der Maturaarbeit. )
-2
-Bis spätestens Ende des zweitletzten Ausbildungsjahres müssen die
-Schüler und Schülerinnen eines der gewählten Ergänzungsfächer als Maturitätsfach festlegen.
-§ 6.
-Grundlagenfächer, Schwerpunktfach und Ergänzungsfächer
-1
-Grundlagenfächer sind:
-- Deutsch
-- Französisch oder Italienisch
-- Italienisch oder Französisch oder Englisch oder Latein
-- Mathematik
-- Biologie
-- Chemie
-- Physik
-- Geschichte
-- Geografie
-2
-- Bildnerisches Gestalten oder Musik )
-2
-Schwerpunktfächer sind:
-- Latein
-- Griechisch
-- Italienisch
-- Spanisch
-- Physik und Anwendungen der Mathematik
-- Biologie und Chemie
-- Wirtschaft und Recht
-- Bildnerisches Gestalten
-- Musik
-3
-Ergänzungsfächer, die für das Bestehen der Maturität mitzählen, sind:
-- Physik
-- Chemie
-________________
-1
+###### § 3 Zulassung
 
-)
-)
+<sup>1</sup> Zu den Prüfungen, die am Ende des letzten Ausbildungsjahres abgenommen werden, werden Schüler und Schülerinnen zugelassen, welche die Schule mindestens während des letzten Jahres besucht und eine Maturaarbeit verfasst haben.\*
 
-2
+<sup>2</sup> …\*
 
-2
+<sup>3</sup> Wer zweimal eine Maturitätsprüfung nicht bestanden hat, wird zu keiner weiteren Maturitätsprüfung zugelassen.
 
-§ 5 Absatz 1 Fassung vom 6. Mai 2008.
-§ 6 Absatz 1 Fassung vom 6. Mai 2008.
+###### § 4 Verhinderung
 
-414.471.11
-- Biologie
-- Anwendungen der Mathematik
-- Geschichte
-- Geografie
-- Philosophie
-- Religionslehre
-- Wirtschaft und Recht
-- Pädagogik/Psychologie
-- Bildnerisches Gestalten
-- Musik
-- Sport
-1
-- Informatik )
-4
-Die Wahl desselben Fachs als Schwerpunkt- und als Ergänzungsfach ist
-ausgeschlossen. Überdies schliesst die Wahl von Musik als Schwerpunktfach die Wahl von Bildnerischem Gestalten oder Sport als Ergänzungsfach,
-das für das Bestehen der Maturität zählt, aus. Die Wahl von Bildnerischem
-Gestalten als Schwerpunktfach schliesst die Wahl von Musik oder Sport als
-Ergänzungsfach, das für das Bestehen der Maturität zählt, aus.
-2
+<sup>1</sup> Kandidaten und Kandidatinnen, die wegen Krankheit oder Unfall eine Prüfung nicht ablegen können, haben ein Arztzeugnis vorzulegen und werden zu einer Nachprüfung aufgeboten. Nachträgliche Meldungen werden nicht berücksichtigt. Die Kandidaten und Kandidatinnen sind vor Beginn der Prüfung über diese Bestimmung schriftlich in Kenntnis zu setzen.
 
-§ 7. ) Zählende Noten
-Für die Maturitätsnoten zählen Erfahrungsnoten und Prüfungsnoten. Die
-Maturaarbeit wird aufgrund des Arbeitsprozesses, der schriftlichen Arbeit
-und deren Präsentation bewertet.
-§ 8.
-Erfahrungsnoten
-Die Erfahrungsnoten werden wie folgt berechnet:
-a) In den Grundlagenfächern, im Schwerpunktfach und im Ergänzungs3
-fach zählt die letzte Zeugnisnote als Erfahrungsnote. )
-b) Die Erfahrungsnote im Grundlagenfach Musik entspricht dem auf
-ganze und halbe Noten gerundeten arithmetischen Mittel aus der letzten Zeugnisnote im Fach Musik und der Note im Instrumentalunterricht.
-c) Die Erfahrungsnote im Schwerpunktfach Musik entspricht dem arithmetischen Mittel aus der letzten Zeugnisnote im Fach Musik und der
-Note im Instrumentalunterricht.
-4
-d) ... )
-5
-e) ... )
-f) Wo die Schwerpunktfächer auch als Grundlagenfächer unterrichtet
-werden, bezeichnet die Schulleitung die Semester oder bei Jahrespromotion die Jahresperiode, deren Zeugnisnoten als Erfahrungsnoten
-zählen.
+###### § 5 Maturitätsfächer
 
-________________
-1
+<sup>1</sup> Für das Bestehen der Maturitätsprüfung entscheiden die Leistungen in folgenden Fächern:\*
 
-)
-)
-)
-4
-)
-5
-)
-2
-3
+- a) den zehn Grundlagenfächern;
+- b) dem gewählten Schwerpunktfach;
+- c) dem gewählten Ergänzungsfach;
+- d) der Maturaarbeit.
 
-§ 6 Absatz 3 Fassung vom 6. Mai 2008.
-§ 7 Fassung vom 6. Mai 2008.
-§ 8 Buchstabe a Fassung vom 6. Mai 2008.
-§ 8 Buchstabe d aufgehoben am 6. Mai 2008.
-§ 8 Buchstabe e aufgehoben am 6. Mai 2008.
+<sup>2</sup> …\*
 
-3
+###### § 6 Grundlagen-, Schwerpunkt- und Ergänzungsfächer\*
 
-414.471.11
-§ 9.
-Sonderfälle
-Für die Ermittlung der Erfahrungsnoten von Schülern und Schülerinnen,
-welche aus einer anderen Schule im Verlaufe des dritten Ausbildungsjahres an die Kantonsschule übertreten, trifft die Schulleitung eine Sonderregelung.
-§ 10. Maturitätsnoten von Fächern ohne Prüfung
-In Fächern, in denen keine Prüfung abgelegt wird, entsprechen die Maturitätsnoten den Erfahrungsnoten.
-1
+<sup>1</sup> Grundlagenfächer sind:\*
 
-§ 11. ) Prüfungsfächer
-Folgende Fächer werden geprüft:
-a) Deutsch
-b) Französisch oder Italienisch
-c) die zweite Fremdsprache (Grundlagenfach)
-d) Mathematik
-e) Schwerpunktfach
-f) Biologie oder Chemie oder Physik
-g) Geschichte oder Geografie
-§ 12. Prüfungsart
-Geprüft wird in den Fächern
-a) Deutsch: schriftlich und mündlich
-b) Französisch oder Italienisch: schriftlich
-c) zweite Fremdsprache (Grundlagenfach): schriftlich oder mündlich oder
-erste Fremdsprache: mündlich
-d) Mathematik: schriftlich und mündlich
-e) Schwerpunktfach: schriftlich und mündlich
-f) Biologie oder Chemie oder Physik: schriftlich oder mündlich
-2
-g) Geschichte oder Geografie: schriftlich oder mündlich )
-2
-Die Schulleitung bestimmt die Prüfungsfächer nach Absatz 1 Buchstaben
-c und f, die Schüler und Schülerinnen können das Prüfungsfach nach Ab3
-satz 1 Buchstabe g wählen. )
-3
-4
-... )
-4
-Die Schulleitung bestimmt die Prüfungsart in den Fächern nach Absatz 1
-Buchstaben c, f und g. Mindestens fünf Prüfungen müssen schriftlich
-5
-sein. )
-5
-In den Schwerpunktfächern Musik und Bildnerischem Gestalten wird
-schriftlich und mündlich-praktisch geprüft.
-1
+- a) Deutsch;
+- b) Französisch oder Italienisch;
+- c) Italienisch oder Französisch oder Englisch oder Latein;
+- d) Mathematik;
+- e) Biologie;
+- f) Chemie;
+- g) Physik;
+- h) Geschichte;
+- i) Geografie;
+- j) Bildnerisches Gestalten oder Musik.
 
-________________
-1
+<sup>2</sup> Schwerpunktfächer sind:
 
-)
-)
-)
-4
-)
-5
-)
-2
-3
+- a) Latein;
+- b) Griechisch;
+- c) Italienisch;
+- d) Spanisch;
+- e) Physik und Anwendungen der Mathematik;
+- f) Biologie und Chemie;
+- g) Wirtschaft und Recht;
+- h) Bildnerisches Gestalten;
+- i) Musik.
 
-4
+<sup>3</sup> Ergänzungsfächer sind:\*
 
-§ 11 Fassung vom 6. Mai 2008.
-§ 11 Absatz 1 Fassung vom 6. Mai 2008.
-§ 12 Absatz 2 Fassung vom 6. Mai 2008.
-§ 12 Absatz 3 aufgehoben am 6. Mai 2008.
-§ 12 Absatz 4 Fassung vom 6. Mai 2008.
+- a) Physik;
+- b) Chemie;
+- c) Biologie;
+- d) Anwendungen der Mathematik;
+- e) Geschichte;
+- f) Geografie;
+- g) Philosophie;
+- h) Religionslehre;
+- i) Wirtschaft und Recht;
+- j) Pädagogik/Psychologie;
+- k) Bildnerisches Gestalten;
+- l) Musik;
+- m) Sport;
+- n) Informatik.
 
-414.471.11
-§ 13. Information über das Prüfungsverfahren
-Spätestens zwei Monate vor einer Prüfung muss die Fachlehrperson die
-Kandidaten und Kandidatinnen über das Prüfungsverfahren orientieren.
-§ 14. Schriftliche Prüfungen
-Die schriftlichen Prüfungen dauern im Fach Deutsch vier Stunden, in allen
-übrigen Fächern drei Stunden.
-2
-Die Prüfungsaufgaben werden von den Fachlehrpersonen ausgearbeitet
-und den Experten und Expertinnen rechtzeitig zur Genehmigung vorgelegt.
-3
-Im Einverständnis mit der Schulleitung legen die Fachschaftskonferenzen
-zusammen mit den Experten oder Expertinnen die erlaubten Hilfsmittel
-fest.
-4
-Die Fachlehrperson korrigiert und bewertet die Prüfungsarbeiten. Diese
-sind den Experten und Expertinnen rechtzeitig zuzustellen, so dass sie sich
-ebenfalls ein Bild über die Arbeiten machen können. Die Noten werden
-von der Fachlehrperson gemeinsam mit dem Experten oder der Expertin
-festgelegt.
-1
+<sup>4</sup> Die Wahl desselben Fachs als Schwerpunkt- und als Ergänzungsfach ist ausgeschlossen. Überdies schliesst die Wahl von Musik als Schwerpunktfach die Wahl von Bildnerischem Gestalten oder Sport als Ergänzungsfach aus. Die Wahl von Bildnerischem Gestalten als Schwerpunktfach schliesst die Wahl von Musik oder Sport als Ergänzungsfach aus.\*
 
-§ 15. Mündliche Prüfungen
-1
-Die mündliche Prüfung dauert pro Kandidat oder Kandidatin 15 Minuten.
-2
-Der Experte oder die Expertin hält den Verlauf der mündlichen Prüfung
-schriftlich fest. Die Noten werden im Anschluss an die Prüfung von der
-Fachlehrperson und dem Experten oder der Expertin gemeinsam festgelegt.
-§ 16. Mündlich-praktische Prüfungen
-1
-Im Schwerpunktfach Musik dauert die mündlich-praktische Prüfung eine
-halbe Stunde. Der praktische Teil der Prüfung besteht aus einem Instrumentalvortrag oder Sologesang.
-2
-Im Schwerpunktfach Bildnerisches Gestalten umfasst die mündlichpraktische Prüfung einen praktischen Teil von vier Stunden, eine mündliche Präsentation der Arbeiten von 15 Minuten und eine mündliche Prüfung von 15 Minuten.
-3
-Der Experte oder die Expertin hält den Verlauf der mündlichen Prüfung
-beziehungsweise der Präsentation und des Instrumentalvortrages schriftlich fest. Die Noten werden im Anschluss an die Prüfung von der Fachlehrperson und dem Experten oder der Expertin gemeinsam festgelegt.
-§ 17. Strittige Fälle
-In allen Fällen, in denen sich Fachlehrperson und Experte oder Expertin
-über die Notengebung nicht einigen können, entscheidet die Maturitätskommission.
-§ 18. Prüfungsnoten
-1
-Die Noten der schriftlichen und der mündlichen beziehungsweise der
-mündlich-praktischen Prüfungen werden in ganzen und halben Zahlen
-ausgedrückt. 6 ist die beste Note, 1 die schlechteste.
+###### § 7\* Zählende Noten
 
-5
+<sup>1</sup> Für die Maturitätsnoten zählen Erfahrungsnoten und Prüfungsnoten. Die Maturaarbeit wird aufgrund des Arbeitsprozesses, der schriftlichen Arbeit und deren Präsentation bewertet.
 
-414.471.11
-2
+###### § 8 Erfahrungsnoten
 
-Die Prüfungsnote entspricht dem arithmetischen Mittel der Noten des
-schriftlichen und des mündlichen oder des mündlich-praktischen Examens.
-Die Note wird nicht gerundet.
-3
-Wird nur schriftlich oder mündlich geprüft, zählt die Note als Prüfungsnote.
-§ 19. Maturitätsnoten von Fächern mit Prüfung
-In den Maturitätsfächern mit Prüfung entsprechen die Maturitätsnoten
-dem auf halbe und ganze Noten gerundeten arithmetischen Mittel aus
-Prüfungsnote und Erfahrungsnote. Liegt es genau zwischen einer ganzen
-und einer halben Note, so wird aufgerundet.
-§ 20. Bestehen der Prüfung
-Die Maturitätsprüfung ist bestanden, wenn in den zwölf Maturitätsfächern und der Maturaarbeit
-a) nicht mehr als vier Noten unter 4 erteilt wurden; und
-b) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht
-1
-grösser ist als die Summe aller Notenabweichungen von 4 nach oben. )
-2
-Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte
-Vorteile verschafft, hat die Maturitätsprüfung nicht bestanden.
-3
-Kandidaten oder Kandidatinnen, die sich weigern, eine von ihnen verlangte bewertbare Prüfungsleistung zu erbringen, wird die Maturität nicht
-erteilt.
-1
+<sup>1</sup> Die Erfahrungsnoten werden wie folgt berechnet:
 
-§ 21. Entscheid
-1
-Der Entscheid über die Erteilung des Maturitätszeugnisses wird auf Antrag der Fachlehrpersonen und der Experten und Expertinnen von der
-Maturitätskommission gefällt.
-2
-Nach der Sitzung eröffnet der Rektor beziehungsweise die Rektorin oder
-die Klassenlehrperson die Ergebnisse im Namen der Maturitätskommission.
-Die Schüler und Schülerinnen sind im Besitz der schriftlichen Rechtsmittelbelehrung.
-3
-Jeder Kandidat und jede Kandidatin hat das Recht, nach Abschluss der
-Prüfung die eigenen korrigierten Prüfungsarbeiten und die erhaltenen
-Noten einzusehen.
-§ 22. Maturitätsausweis
-1
-Form und Inhalt des Maturitätszeugnisses richten sich nach Artikel 20 der
-Verordnung der Konferenz der kantonalen Erziehungsdirektoren über die
-Anerkennung von gymnasialen Maturitätsausweisen vom 15. Februar
-2
-1995 ).
-2
-Zusätzlich im Maturitätszeugnis aufgeführt werden:
-a) das Thema der Maturaarbeit;
-3
-b) die Note des kantonalen Ergänzungsfachs. )
-3
-Auf Antrag des Schülers oder der Schülerin werden vollständig absolvierte fakultative Kurse ins Maturitätszeugnis eingetragen.
-________________
-1
+- a)\* In den Grundlagenfächern, im Schwerpunktfach und im Ergänzungsfach zählt die letzte Zeugnisnote als Erfahrungsnote.
+- b) Die Erfahrungsnote im Grundlagenfach Musik entspricht dem auf ganze und halbe Noten gerundeten arithmetischen Mittel aus der letzten Zeugnisnote im Fach Musik und der Note im
+- c) Die Erfahrungsnote im Schwerpunktfach Musik entspricht dem arithmetischen Mittel aus der letzten Zeugnisnote im Fach Musik und der Note im Instrumentalunterricht.
+- d)\* …
+- e)\* …
+- f)\* …
 
-)
-)
-)
+###### § 9 Sonderfälle
 
-2
-3
+<sup>1</sup> Für die Ermittlung der Erfahrungsnoten von Schülern und Schülerinnen, welche aus einer anderen Schule im Verlaufe des dritten Ausbildungsjahres an die Kantonsschule übertreten, trifft die Schulleitung eine Sonderregelung.
 
-6
+###### § 10 Maturitätsnoten von Fächern ohne Prüfung
 
-§ 20 Absatz 1 Fassung vom 6. Mai 2008.
-SR 413.11.
-§ 22 Absatz 2 Fassung vom 6. Mai 2008.
+<sup>1</sup> In Fächern, in denen keine Prüfung abgelegt wird, entsprechen die Maturitätsnoten den Erfahrungsnoten.
 
-414.471.11
-§ 23. Rechtsmittel
-Gegen Entscheide aufgrund dieser Verordnung kann innerhalb von zehn
-Tagen beim Departement für Bildung und Kultur Beschwerde geführt
-1
-werden. ... )
+###### § 11\* Prüfungsfächer
 
-II. Wiederholung der Maturitätsprüfung
-§ 24. Zulassung
-Wer die Maturitätsprüfung nicht bestanden hat oder von ihr ausgeschlossen worden ist, kann erst zur Maturitätsprüfung des folgenden Jahres
-wieder zugelassen werden.
-§ 25.
+<sup>1</sup> Folgende Fächer werden geprüft:
 
-Repetition des letzten Schuljahres, Berechnung der
-Erfahrungsnoten und der Maturitätsnoten
-1
-Der Kandidat oder die Kandidatin kann die Maturitätsprüfung nur nach
-Repetition des ganzen letzten Jahres wiederholen. Eine weitere Maturaar2
-beit kann verfasst werden, sofern die erste ungenügend war. )
-2
-Wird gegen die Nichterteilung des Maturitätszeugnisses Beschwerde
-geführt, so ist der Unterricht auch während der Dauer des Beschwerdeverfahrens zu besuchen.
-3
-Die Erfahrungsnoten in den Fächern Deutsch, Französisch, Englisch oder
-Italienisch oder Latein und Mathematik sowie die Erfahrungsnoten im
-Schwerpunktfach und im für die Maturität zählenden Ergänzungsfach
-stützen sich ausschliesslich auf das Repetitionsjahr.
-4
-3
-... )
-5
-Ist die Maturitätsnote im geprüften Fach Geschichte oder Geografie
-ungenügend, kann der Kandidat oder die Kandidatin eine Nachprüfung in
-diesem Fach absolvieren. Die Maturitätsnote ergibt sich aus der Note die4
-ser Nachprüfung und der Erfahrungsnote. )
-6
-Ist die Maturitätsnote im geprüften naturwissenschaftlichen Fach ungenügend, kann der Kandidat oder die Kandidatin eine Nachprüfung in
-diesem Fach absolvieren. Die Maturitätsnote ergibt sich aus der Note die5
-ser Nachprüfung und der Erfahrungsnote. )
-7
-6
-Die Schulleitung regelt die Prüfungsmodalitäten der Nachprüfungen. )
+- a) Deutsch;
+- b) Französisch oder Italienisch;
+- c) die zweite Fremdsprache (Grundlagenfach);
+- d) Mathematik;
+- e) Schwerpunktfach;
+- f) Biologie oder Chemie oder Physik;
+- g) Geschichte oder Geografie.
 
-________________
-1
+###### § 12 Prüfungsart
 
-)
-)
-)
-4
-)
-5
-)
-6
-)
-2
-3
+<sup>1</sup> Geprüft wird in den Fächern\*
 
-§ 23 zweiter Satz aufgehoben am 13. Januar 2009.
-§ 25 Absatz 1 Fassung vom 6. Mai 2008.
-§ 25 Absatz 4 aufgehoben am 6. Mai 2008.
-§ 25 Absatz 5 Fassung vom 6. Mai 2008.
-§ 25 Absatz 6 Fassung vom 6. Mai 2008.
-§ 25 Absatz 7 angefügt am 6. Mai 2008.
+- a) Deutsch: schriftlich und mündlich;
+- b) Französisch oder Italienisch: schriftlich;
+- c) zweite Fremdsprache (Grundlagenfach): schriftlich oder mündlich oder erste Fremdsprache: mündlich;
+- d) Mathematik: schriftlich und mündlich;
+- e) Schwerpunktfach: schriftlich und mündlich;
+- f) Biologie oder Chemie oder Physik: schriftlich oder mündlich;
+- g) Geschichte oder Geografie: schriftlich oder mündlich.
 
-7
+<sup>2</sup> Die Schulleitung bestimmt die Prüfungsfächer nach Absatz 1 Buchstabe c. Die Schüler und Schülerinnen können das Prüfungsfach nach Absatz 1 Buchstaben f und g wählen, wobei jeweils jährlich die Schulleitung festlegt, ob Biologie oder Chemie geprüft wird.\*
 
-414.471.11
-III. Übergangs- und Schlussbestimmungen
-1
+<sup>3</sup> …\*
 
-§ 26. Inkrafttreten )
-1
-Diese Verordnung tritt am 1. August 2004 in Kraft.
-2
-§ 2, Absatz 1 wird erstmals auf die Maturitätsprüfungen 2005 angewendet.
-3
-§ 11, Buchstaben f und g und § 12, Absatz 1, Buchstaben f und g werden
-erstmals auf die Maturitätsprüfungen (Vormatura) 2005 angewendet.
-4
-§ 11, Buchstabe c und § 12, Absatz 1, Buchstaben b und c sowie Absatz 3
-und 4 werden erstmals auf die Maturität 2006 angewendet.
-§ 27. Aufhebung geltenden Rechts
-Alle dieser Verordnung widersprechenden Bestimmungen, insbesondere
-die Verordnung über die Erteilung der Maturität an den Maturitätsschulen
-2
-des Kantons Solothurn (Maturitätsverordnung) vom 17. März 1998 ) sind
-aufgehoben.
-3
+<sup>4</sup> Die Schulleitung bestimmt die Prüfungsart in den Fächern nach Absatz 1 Buchstaben c, f und g. Mindestens fünf Prüfungen müssen schriftlich sein.\*
 
-§ 28. ) Schulversuche
-Das Departement kann im Rahmen von befristeten Schulversuchen von
-den Bestimmungen dieser Verordnung abweichen.
+<sup>5</sup> In den Schwerpunktfächern Musik und Bildnerischem Gestalten wird schriftlich und mündlich-praktisch geprüft.
+
+###### § 13 Information über das Prüfungsverfahren
+
+<sup>1</sup> Spätestens zwei Monate vor einer Prüfung muss die Fachlehrperson die Kandidaten und Kandidatinnen über das Prüfungsverfahren orientieren.
+
+###### § 14 Schriftliche Prüfungen
+
+<sup>1</sup> Die schriftlichen Prüfungen dauern im Fach Deutsch vier Stunden, in allen übrigen Fächern drei Stunden.
+
+<sup>2</sup> Die Prüfungsaufgaben werden von den Fachlehrpersonen ausgearbeitet und den Experten und Expertinnen rechtzeitig zur Genehmigung vorgelegt.
+
+<sup>3</sup> Im Einverständnis mit der Schulleitung legen die Fachschaftskonferenzen zusammen mit den Experten oder Expertinnen die erlaubten Hilfsmittel fest.
+
+<sup>4</sup> Die Fachlehrperson korrigiert und bewertet die Prüfungsarbeiten. Diese sind den Experten und Expertinnen rechtzeitig zuzustellen, so dass sie sich ebenfalls ein Bild über die Arbeiten machen können. Die Noten werden von der Fachlehrperson gemeinsam mit dem Experten oder der Expertin festgelegt.
+
+###### § 15 Mündliche Prüfungen
+
+<sup>1</sup> Die mündliche Prüfung dauert pro Kandidat oder Kandidatin 15 Minuten.
+
+<sup>2</sup> Der Experte oder die Expertin hält den Verlauf der mündlichen Prüfung schriftlich fest. Die Noten werden im Anschluss an die Prüfung von der Fachlehrperson und dem Experten oder der Expertin gemeinsam festgelegt.
+
+###### § 16 Mündlich-praktische Prüfungen
+
+<sup>1</sup> Im Schwerpunktfach Musik dauert die mündlich-praktische Prüfung eine halbe Stunde. Der praktische Teil der Prüfung besteht aus einem Instrumentalvortrag oder Sologesang.
+
+<sup>2</sup> Im Schwerpunktfach Bildnerisches Gestalten umfasst die mündlich-praktische Prüfung einen praktischen Teil von vier Stunden, eine mündliche Präsentation der Arbeiten von 15 Minuten und eine mündliche Prüfung von 15 Minuten.
+
+<sup>3</sup> Der Experte oder die Expertin hält den Verlauf der mündlichen Prüfung beziehungsweise der Präsentation und des Instrumentalvortrages schriftlich fest. Die Noten werden im Anschluss an die Prüfung von der Fachlehrperson und dem Experten oder der Expertin gemeinsam festgelegt.
+
+###### § 17 Strittige Fälle
+
+<sup>1</sup> In allen Fällen, in denen sich Fachlehrperson und Experte oder Expertin über die Notengebung nicht einigen können, entscheidet die Maturitätskommission.
+
+###### § 18 Prüfungsnoten
+
+<sup>1</sup> Die Noten der schriftlichen und der mündlichen beziehungsweise der mündlich-praktischen Prüfungen werden in ganzen und halben Zahlen ausgedrückt. 6 ist die beste Note, 1 die schlechteste.
+
+<sup>2</sup> Die Prüfungsnote entspricht dem arithmetischen Mittel der Noten des schriftlichen und des mündlichen oder des mündlich-praktischen Examens. Die Note wird nicht gerundet.
+
+<sup>3</sup> Wird nur schriftlich oder mündlich geprüft, zählt die Note als Prüfungsnote.
+
+###### § 19 Maturitätsnoten von Fächern mit Prüfung
+
+<sup>1</sup> In den Maturitätsfächern mit Prüfung entsprechen die Maturitätsnoten dem auf halbe und ganze Noten gerundeten arithmetischen Mittel aus Prüfungsnote und Erfahrungsnote. Liegt es genau zwischen einer ganzen und einer halben Note, so wird aufgerundet.
+
+###### § 20 Bestehen der Prüfung
+
+<sup>1</sup> Die Maturitätsprüfung ist bestanden, wenn in den zwölf Maturitätsfächern und der Maturaarbeit\*
+
+- a) nicht mehr als vier Noten unter 4 erteilt wurden; und
+- b) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben.
+
+<sup>2</sup> Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte Vorteile verschafft, hat die Maturitätsprüfung nicht bestanden.
+
+<sup>3</sup> Kandidaten oder Kandidatinnen, die sich weigern, eine von ihnen verlangte bewertbare Prüfungsleistung zu erbringen, wird die Maturität nicht erteilt.
+
+###### § 21 Entscheid
+
+<sup>1</sup> Der Entscheid über die Erteilung des Maturitätszeugnisses wird auf Antrag der Fachlehrpersonen und der Experten und Expertinnen von der Maturitätskommission gefällt.
+
+<sup>2</sup> Nach der Sitzung eröffnet der Rektor beziehungsweise die Rektorin oder die Klassenlehrperson die Ergebnisse im Namen der Maturitätskommission. Die Schüler und Schülerinnen sind im Besitz der schriftlichen Rechtsmittelbelehrung.
+
+<sup>3</sup> Jeder Kandidat und jede Kandidatin hat das Recht, nach Abschluss der Prüfung die eigenen korrigierten Prüfungsarbeiten und die erhaltenen Noten einzusehen.
+
+###### § 22 Maturitätsausweis
+
+<sup>1</sup> Form und Inhalt des Maturitätszeugnisses richten sich nach Artikel 20 der Verordnung der Konferenz der kantonalen Erziehungsdirektoren über die Anerkennung von gymnasialen Maturitätsausweisen vom 15. Februar 1995[^2].
+
+<sup>2</sup> Zusätzlich im Maturitätszeugnis aufgeführt wird das Thema der Maturaarbeit.\*
+
+<sup>3</sup> Auf Antrag des Schülers oder der Schülerin werden vollständig absolvierte fakultative Kurse ins Maturitätszeugnis eingetragen.
+
+###### § 23 Rechtsmittel
+
+<sup>1</sup> Gegen Entscheide aufgrund dieser Verordnung kann innerhalb von zehn Tagen beim Departement für Bildung und Kultur Beschwerde geführt werden.\*
+
+# 2. Wiederholung der Maturitätsprüfung
+
+###### § 24 Zulassung
+
+<sup>1</sup> Wer die Maturitätsprüfung nicht bestanden hat oder von ihr ausgeschlossen worden ist, kann erst zur Maturitätsprüfung des folgenden Jahres wieder zugelassen werden.
+
+###### § 25 Repetition des letzten Schuljahres, Berechnung der Erfahrungsnoten und der Maturitätsnoten
+
+<sup>1</sup> Der Kandidat oder die Kandidatin kann die Maturitätsprüfung nur nach Repetition des ganzen letzten Jahres wiederholen. Eine weitere Maturaarbeit kann verfasst werden, sofern die erste ungenügend war.\*
+
+<sup>2</sup> Wird gegen die Nichterteilung des Maturitätszeugnisses Beschwerde geführt, so ist der Unterricht auch während der Dauer des Beschwerdeverfahrens zu besuchen.
+
+<sup>3</sup> Die Erfahrungsnoten in den Fächern Deutsch, Französisch, Englisch oder Italienisch oder Latein, Mathematik, Physik und Geschichte sowie die Erfahrungsnoten im Schwerpunktfach stützen sich ausschliesslich auf das Repetitionsjahr.\*
+
+<sup>4</sup> …\*
+
+<sup>5</sup> Ist die Maturitätsnote im geprüften Fach Geschichte oder Geografie ungenügend, kann der Kandidat oder die Kandidatin eine Nachprüfung in diesem Fach absolvieren. Die Maturitätsnote ergibt sich aus der Note dieser Nachprüfung und der Erfahrungsnote.\*
+
+<sup>6</sup> Ist die Maturitätsnote im geprüften Fach Biologie oder Chemie oder Physik ungenügend, kann der Kandidat oder die Kandidatin eine Nachprüfung in diesem Fach absolvieren. Die Maturitätsnote ergibt sich aus der Note dieser Nachprüfung und der Erfahrungsnote.\*
+
+<sup>7</sup> Die Schulleitung regelt die Prüfungsmodalitäten der Nachprüfungen.\*
+
+# 3. Übergangs- und Schlussbestimmungen
+
+###### § 26 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft.
+
+<sup>2</sup> § 2, Absatz 1 wird erstmals auf die Maturitätsprüfungen 2005 angewendet.
+
+<sup>3</sup> § 11, Buchstaben f und g und § 12, Absatz 1, Buchstaben f und g werden erstmals auf die Maturitätsprüfungen (Vormatura) 2005 angewendet.
+
+<sup>4</sup> § 11, Buchstabe c und § 12, Absatz 1, Buchstaben b und c sowie Absatz 3 und 4 werden erstmals auf die Maturität 2006 angewendet.
+
+###### § 27 Aufhebung geltenden Rechts
+
+<sup>1</sup> Alle dieser Verordnung widersprechenden Bestimmungen, insbesondere die Verordnung über die Erteilung der Maturität an den Maturitätsschulen des Kantons Solothurn (Maturitätsverordnung) vom 17. März 1998[^3] sind aufgehoben.
+
+###### § 28\* Schulversuche
+
+<sup>1</sup> Das Departement kann im Rahmen von befristeten Schulversuchen von den Bestimmungen dieser Verordnung abweichen.
+
+###### § 29\* Übergangsbestimmung der Teilrevision vom 27. April 2010
+
+<sup>1</sup> Die Änderung der §§ 5, 6, 8, 12, 22 und 25 gilt für alle Klassen, die ab 2010 den Maturitätslehrgang beginnen.
+
 Die Einspruchsfrist ist am 15. Juli 2004 unbenutzt abgelaufen.
+
 Publiziert im Amtsblatt vom 30. Juli 2004.
 
-________________
-1
+GS 99, 108
 
-)
+# \* Änderungstabelle - Nach Beschluss
 
-2
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 10.05.2004 | 01.08.2004 | Erlass | Erstfassung | GS 99, 108 |
+| 25.04.2006 | 01.08.2006 | § 28 | eingefügt | - |
+| 06.05.2008 | 01.08.2008 | § 3 Abs. 1 | geändert | - |
+| 06.05.2008 | 01.08.2008 | § 3 Abs. 2 | aufgehoben | - |
+| 06.05.2008 | 01.08.2008 | § 5 Abs. 1 | geändert | - |
+| 06.05.2008 | 01.08.2008 | § 6 Abs. 1 | geändert | - |
+| 06.05.2008 | 01.08.2008 | § 7 | totalrevidiert | - |
+| 06.05.2008 | 01.08.2008 | § 8 Abs. 1, a) | geändert | - |
+| 06.05.2008 | 01.08.2008 | § 8 Abs. 1, d) | aufgehoben | - |
+| 06.05.2008 | 01.08.2008 | § 8 Abs. 1, e) | aufgehoben | - |
+| 06.05.2008 | 01.08.2008 | § 11 | totalrevidiert | - |
+| 06.05.2008 | 01.08.2008 | § 12 Abs. 1 | geändert | - |
+| 06.05.2008 | 01.08.2008 | § 12 Abs. 3 | aufgehoben | - |
+| 06.05.2008 | 01.08.2008 | § 12 Abs. 4 | geändert | - |
+| 06.05.2008 | 01.08.2008 | § 20 Abs. 1 | geändert | - |
+| 06.05.2008 | 01.08.2008 | § 25 Abs. 1 | geändert | - |
+| 06.05.2008 | 01.08.2008 | § 25 Abs. 4 | aufgehoben | - |
+| 06.05.2008 | 01.08.2008 | § 25 Abs. 5 | geändert | - |
+| 06.05.2008 | 01.08.2008 | § 25 Abs. 7 | eingefügt | - |
+| 13.01.2009 | 01.01.2010 | § 23 Abs. 1 | geändert | - |
+| 27.04.2010 | 01.08.2010 | § 5 Abs. 2 | aufgehoben | - |
+| 27.04.2010 | 01.08.2010 | § 6 | Sachüberschrift geändert | - |
+| 27.04.2010 | 01.08.2010 | § 6 Abs. 3 | geändert | - |
+| 27.04.2010 | 01.08.2010 | § 6 Abs. 4 | geändert | - |
+| 27.04.2010 | 01.08.2010 | § 8 Abs. 1, f) | aufgehoben | - |
+| 27.04.2010 | 01.08.2010 | § 12 Abs. 2 | geändert | - |
+| 27.04.2010 | 01.08.2010 | § 22 Abs. 2 | geändert | - |
+| 27.04.2010 | 01.08.2010 | § 25 Abs. 3 | geändert | - |
+| 27.04.2010 | 01.08.2010 | § 25 Abs. 6 | geändert | - |
+| 27.04.2010 | 01.08.2010 | § 29 | eingefügt | - |
 
-)
-)
+# \* Änderungstabelle - Nach Artikel
 
-3
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.05.2004 | 01.08.2004 | Erstfassung | GS 99, 108 |
+| § 3 Abs. 1 | 06.05.2008 | 01.08.2008 | geändert | - |
+| § 3 Abs. 2 | 06.05.2008 | 01.08.2008 | aufgehoben | - |
+| § 5 Abs. 1 | 06.05.2008 | 01.08.2008 | geändert | - |
+| § 5 Abs. 2 | 27.04.2010 | 01.08.2010 | aufgehoben | - |
+| § 6 | 27.04.2010 | 01.08.2010 | Sachüberschrift geändert | - |
+| § 6 Abs. 1 | 06.05.2008 | 01.08.2008 | geändert | - |
+| § 6 Abs. 3 | 27.04.2010 | 01.08.2010 | geändert | - |
+| § 6 Abs. 4 | 27.04.2010 | 01.08.2010 | geändert | - |
+| § 7 | 06.05.2008 | 01.08.2008 | totalrevidiert | - |
+| § 8 Abs. 1, a) | 06.05.2008 | 01.08.2008 | geändert | - |
+| § 8 Abs. 1, d) | 06.05.2008 | 01.08.2008 | aufgehoben | - |
+| § 8 Abs. 1, e) | 06.05.2008 | 01.08.2008 | aufgehoben | - |
+| § 8 Abs. 1, f) | 27.04.2010 | 01.08.2010 | aufgehoben | - |
+| § 11 | 06.05.2008 | 01.08.2008 | totalrevidiert | - |
+| § 12 Abs. 1 | 06.05.2008 | 01.08.2008 | geändert | - |
+| § 12 Abs. 2 | 27.04.2010 | 01.08.2010 | geändert | - |
+| § 12 Abs. 3 | 06.05.2008 | 01.08.2008 | aufgehoben | - |
+| § 12 Abs. 4 | 06.05.2008 | 01.08.2008 | geändert | - |
+| § 20 Abs. 1 | 06.05.2008 | 01.08.2008 | geändert | - |
+| § 22 Abs. 2 | 27.04.2010 | 01.08.2010 | geändert | - |
+| § 23 Abs. 1 | 13.01.2009 | 01.01.2010 | geändert | - |
+| § 25 Abs. 1 | 06.05.2008 | 01.08.2008 | geändert | - |
+| § 25 Abs. 3 | 27.04.2010 | 01.08.2010 | geändert | - |
+| § 25 Abs. 4 | 06.05.2008 | 01.08.2008 | aufgehoben | - |
+| § 25 Abs. 5 | 06.05.2008 | 01.08.2008 | geändert | - |
+| § 25 Abs. 6 | 27.04.2010 | 01.08.2010 | geändert | - |
+| § 25 Abs. 7 | 06.05.2008 | 01.08.2008 | eingefügt | - |
+| § 28 | 25.04.2006 | 01.08.2006 | eingefügt | - |
+| § 29 | 27.04.2010 | 01.08.2010 | eingefügt | - |
 
-8
-
-Inkrafttreten der Änderungen vom:
-- 25. April 2006 am 1. August 2006;
-- 6. Mai 2008 am 1. August 2008;
-- 13. Januar 2009 am 1. Januar 2009.
-GS 94, 430 (BGS 414.471.11).
-§ 28 angefügt am 25. April 2006.
+[^1]: BGS 414.411.
+[^2]: SR 413.11.
+[^3]: GS 94, 430 (BGS 414.471.11).
