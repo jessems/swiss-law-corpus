@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "412.012"
 title: "Landesschulkommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2010-03-30"
-source: "https://www.lexfind.ch/tolv/5559/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/5560/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1475"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 1
 
 412.012
@@ -61,9 +61,9 @@ Art. 3
 Schulstunden, welche infolge einer Fortbildungsveranstaltung von einer Lehrperson
 nicht gehalten werden können, sollen wenn immer möglich von einer anderen Lehrperson übernommen werden, worauf ein Stundenabtausch zu erfolgen hat.
 1 Mit Revisionen vom 22. August 2007, 28. November 2007, 27. August 2008, 17. Dezember 2008, 18.
-März 2009, 28. Oktober 2009 und 30. März 2010.
+März 2009, 28. Oktober 2009, 13. Januar 2010 und 30. März 2010.
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 412.012
 
@@ -122,7 +122,7 @@ der Grundsatzentscheid über einen beantragten Urlaub zu fällen; spätestens ei
 halbes Jahr vor Antritt des Urlaubs muss der Landesschulkommission das konkrete
 Programm vorliegen. Es hat zu enthalten:
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 3
 
 a)
@@ -185,7 +185,7 @@ b) Aussage über das Erreichen der Ziele des Urlaubes;
 c) zu erwartende Auswirkungen auf die eigene Schulpraxis;
 d) allfällige Lehren und Konsequenzen für Urlaube weiterer Lehrpersonen.
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 412.012
 
@@ -200,9 +200,14 @@ Art. 101
 Schüler mit erfüllter Primarschulpflicht oder abgeschlossenem ersten Sekundarschuljahr können die Schulbildung auf der Sekundarstufe I am Gymnasium fortführen.
 2
 
-Für Schüler des Kantons Appenzell I. Rh. gilt für die Aufnahme grundsätzlich das
-gleiche Anmelde- und Aufnahmeverfahren wie für die Sekundarschulen.
+Für Schüler aus der Primarschule gilt für die Aufnahme grundsätzlich das gleiche
+Anmelde- und Aufnahmeverfahren wie für die Sekundarschulen.
 3
+
+Für Schüler aus der ersten Sekundarklasse ist gemäss Promotionsordnung (Art. 58
+Abs. 1 Landesschulkommissionsbeschluss zum Schulgesetz) die Durchschnittsnote
+5, sowie die Empfehlung der abgebenden Klassenlehrkraft erforderlich.
+4
 
 Für ausserkantonale Schüler gilt ein den speziellen Verhältnissen angepasstes
 Übertrittsverfahren. Die Schulleitung legt die Einzelheiten fest.
@@ -226,6 +231,15 @@ Art. 13
 
 Schüler aus dem Kanton Appenzell I. Rh., welche mindestens die 2. Sekundarklasse mit gutem Erfolg besuchen, können sich für das Aufnahmeverfahren in die
 3. Gymnasialklasse anmelden.
+
+1 Abgeändert (Abs. 1) durch LdsKB vom 28. November 2007 und 13. Januar 2010 (Inkrafttreten:
+1. August 2010).
+
+Gesetzessammlung Appenzell I. Rh. – August 2010
+5
+
+412.012
+
 2
 
 Schüler aus dem Kanton Appenzell A. Rh. werden im Rahmen der zwischen den
@@ -234,15 +248,8 @@ beiden Kantonen verabredeten vertraglichen Bestimmungen aufgenommen.
 3
 
 Für übrige Schüler gelten Art. 18 und 19 dieses Beschlusses.
-
-1 Abgeändert (Abs. 1) durch LdsKB vom 28. November 2007.
-
-Gesetzessammlung Appenzell I. Rh. – März 2010
-5
-
-412.012
-
 Art. 141
+
 Der Anmeldung sind die Zeugnisse der letzten drei Schulsemester und eine schriftliche Stellungnahme der Klassenlehrperson beizulegen.
 Art. 15
 Die Anmeldung hat bis anfangs Februar an die Schulleitung zu erfolgen.
@@ -278,23 +285,23 @@ C. Übrige Eintritte
 Art. 18
 Schüler, welche von einem Gymnasium mit eidg. anerkannter Maturität ans Gymnasium Appenzell übertreten, werden der abgebenden Schule entsprechend definitiv
 bzw. provisorisch eingestuft.
+
+1 Abgeändert durch LdsKB vom 17. Dezember 2008 (Inkrafttreten: 1. Januar 2009).
+2 Abgeändert durch LdsKB vom 28. November 2007. Abgeändert durch LdsKB vom 17. Dezember
+2008 (Inkrafttreten: 1. Januar 2009).
+
+Gesetzessammlung Appenzell I. Rh. – August 2010
+
+412.012
+
+6
+
 Art. 19
 1
 
 Schüler aus anderen Schulen haben sich einem Eignungstest in den Fächern
 Deutsch, Latein (für den Übertritt in die 2. Gymnasialklasse), Französisch, Englisch,
 Mathematik und in einem Schwerpunkt- resp. Ergänzungsfach zu unterziehen.
-
-1 Abgeändert durch LdsKB vom 17. Dezember 2008 (Inkrafttreten: 1. Januar 2009).
-2 Abgeändert durch LdsKB vom 28. November 2007. Abgeändert durch LdsKB vom 17. Dezember
-2008 (Inkrafttreten: 1. Januar 2009).
-
-Gesetzessammlung Appenzell I. Rh. – März 2010
-
-412.012
-
-6
-
 2
 
 Dabei stellen die Fachlehrpersonen fest, ob der Schüler über genügend Kenntnisse
@@ -335,17 +342,17 @@ Art. 23
 Als Entschuldigungen gelten:
 a) Unfall oder Krankheit. Im Zweifelsfall kann ein ärztliches Zeugnis verlangt werden.
 b) Von der Schulleitung erteilte Sonderbewilligungen.
+
+Gesetzessammlung Appenzell I. Rh. – August 2010
+7
+
+412.012
+
 2
 
 Die schriftlichen Absenzmeldungen sind der Klassenlehrperson und den betroffenen Fachlehrpersonen unmittelbar nach Wiederaufnahme des Unterrichtsbesuchs
 innerhalb einer Woche unaufgefordert vorzulegen; andernfalls gelten die Absenzen
 als unentschuldigt.
-
-Gesetzessammlung Appenzell I. Rh. – März 2010
-7
-
-412.012
-
 Art. 24
 1
 
@@ -394,21 +401,20 @@ jeweils zu den durch die Schulleitung vorgegebenen Terminen den zuständigen
 Klassenlehrpersonen ab.
 2
 Über unentschuldigte Absenzen sind umgehend die jeweiligen Klassenlehrpersonen wie auch die Schulleitung zu orientieren.
+
+Gesetzessammlung Appenzell I. Rh. – August 2010
+
+412.012
+
+8
+
 Art. 29
 1
 
 Die Klassenlehrperson kontrolliert die Absenzen und Entschuldigungen regelmässig.
 2
 Die erfolgte Kontrolle ist mit Datum und Visum zu bestätigen.
-
-Gesetzessammlung Appenzell I. Rh. – März 2010
-
-412.012
-
-8
-
 3
-
 Entschuldigungen sind von der Klassenlehrperson während eines Semesters aufzubewahren.
 4
 Am Ende jedes Semesters überträgt die Klassenlehrperson die Absenzen auf die
@@ -454,18 +460,19 @@ Die Noten in den einzelnen Fächern werden durch die zuständige Lehrperson aufg
 2
 
 Die Lehrperson ist befugt, in begründeten Fällen aufgrund der Gesamtbeurteilung
-die aus den Einzelnoten des Semesters sich ergebende Gesamtnote über das übliche Mass hinaus auf- bzw. abzurunden, höchstens aber so, dass die Semesternote
+die aus den Einzelnoten des Semesters sich ergebende Gesamtnote über das übli-
+
+Gesetzessammlung Appenzell I. Rh. – August 2010
+9
+
+412.012
+
+che Mass hinaus auf- bzw. abzurunden, höchstens aber so, dass die Semesternote
 nicht mehr als einen halben Punkt von der Note mit üblicher Rundung abweicht.
 3
 
 Wird ein Schüler bei einer Prüfung oder einer anderen notenrelevanten Arbeit der
 Unehrlichkeit überführt, so ist die Fachlehrperson befugt, für diese Arbeit die Note 1
-
-Gesetzessammlung Appenzell I. Rh. – März 2010
-9
-
-412.012
-
 zu verrechnen oder dann im Semesterzeugnis eine Note zu setzen, die gegenüber
 dem Durchschnitt (ohne Verrechnung einer Note für die unehrliche Arbeit) bis zu
 einem Punkt tiefer liegt. - Allfällige Disziplinarmassnahmen bleiben vorbehalten.
@@ -514,7 +521,7 @@ Die Promotionsverfügungen werden im Zeugnis vermerkt.
 1Eingefügt durch LdsKB vom 28. Oktober 2009 (Inkrafttreten: 1. Februar 2010). Neue Fassung durch
 LdsKB vom 30. März 2010.
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 412.012
 
@@ -565,7 +572,7 @@ Der Promotionsstatus für Neueintretende richtet sich nach den Bestimmungen dies
 ergänzt und Abs. 3 angefügt) durch LdsKB vom 18. März 2009 (Inkrafttreten: 1. August 2009).
 2 Abgeändert (Abs. 1) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 11
 
 412.012
@@ -616,7 +623,7 @@ Die Landesschulkommission setzt eine kantonale Maturitätskommission ein.
 
 1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 412.012
 
@@ -676,7 +683,7 @@ B. Die Prüfungen
 Art. 48
 Die Maturitätsprüfung soll feststellen, ob der Kandidat/die Kandidatin durch Verarbeitung des gymnasialen Bildungsstoffes die Hochschulreife erlangt hat. Diese setzt
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 13
 
 412.012
@@ -727,7 +734,7 @@ Die Prüfungsgebühr wird durch das Departement festgesetzt.
 1 Abs. 2 aufgehoben, nachfolgende Absätze nachgerückt durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 2 Abs. 5 aufgehoben durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 412.012
 
@@ -792,7 +799,7 @@ Am gleichen Tag darf nur eine schriftliche Prüfung abgenommen werden.
 2 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 3 Abgeändert (Abs. 3) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 15
 
 412.012
@@ -852,7 +859,7 @@ der mündlichen Präsentation.
 
 1 Abgeändert (Abs. 2) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 
 412.012
 
@@ -896,7 +903,7 @@ h) die Unterschrift des kantonalen Erziehungsdirektors und des Rektors der Schul
 3 Abgeändert (Abs. 2) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 4 Abgeändert (lit. f und g) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – März 2010
+Gesetzessammlung Appenzell I. Rh. – August 2010
 17
 
 i)
