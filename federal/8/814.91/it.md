@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Legge federale del 21 marzo 2003 sull'ingegneria genetica nel settore non umano (Legge sull'ingegneria genetica, LIG)"
 short: "LIG"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20070101-it-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20100801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,17 @@ sull’ingegneria genetica nel settore non umano
 814.91
 
 (Legge sull’ingegneria genetica, LIG)
-del 21 marzo 2003 (Stato 13 giugno 2006)
+del 21 marzo 2003 (Stato 1° agosto 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 74, 118 e 120 della Costituzione federale1;
-in esecuzione di convenzioni internazionali2;
-visto il messaggio del Consiglio federale del 1° marzo 20003;
-visto il rapporto della Commissione della scienza, dell’educazione e della cultura del
-Consiglio degli Stati del 30 aprile 20014,
+visti gli articoli 74 capoverso 1, 118 capoverso 2 lettera a e 120 capoverso 2
+della Costituzione federale1;
+in esecuzione della Convenzione del 5 giugno 19922 sulla diversità biologica
+e del Protocollo di Cartagena del 29 gennaio 20003 sulla biosicurezza relativo alla
+Convenzione sulla diversità biologica;
+visto il messaggio del Consiglio federale del 1° marzo 20004;
+visto il rapporto del 30 aprile 20015 della Commissione della scienza,
+dell’educazione e della cultura del Consiglio degli Stati,6
 decreta:
 
 Capitolo 1: Disposizioni generali
@@ -67,27 +70,31 @@ f.
 
 promuovere l’informazione del pubblico;
 
-g.
-
-tenere conto dell’importanza che la ricerca scientifica nel settore dell’ingegneria genetica riveste per l’uomo, la fauna e l’ambiente.
-
 RU 2003 4803
 1
 RS 101
 2
 RS 0.451.43
 3
-FF 2000 2145
+RS 0.451.431
 4
-Boll. Uff., Allegati, CSt, sessione estiva 2001 pag. 22
+FF 2000 2145
+5
+Boll. Uff., Allegati, Consiglio degli Stati, Sessione estiva 2001, pag. 22.
+6
+Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3233; FF 2009 4721).
 
 1
 
 814.91
+g.
+
 Art. 2
 
 Protezione dell'equilibrio ecologico
 
+tenere conto dell’importanza che la ricerca scientifica nel settore dell’ingegneria genetica riveste per l’uomo, la fauna e l’ambiente.
 Principio di prevenzione e di causalità
 
 1 A scopo di prevenzione, i pericoli e pregiudizi legati agli organismi geneticamente
@@ -337,6 +344,18 @@ all’autorizzazione della Confederazione.
 2 Il Consiglio federale stabilisce le esigenze e la procedura nonché l’informazione
 
 del pubblico.
+Art. 12a7
+
+Procedura d’opposizione
+
+1 Le domande di autorizzazione per immissioni sperimentali nell’ambiente di orga-
+
+nismi geneticamente modificati e per la messa in commercio di organismi geneticamente modificati destinati all’impiego nell’ambiente sono pubblicate nel Foglio
+federale dall’autorità che rilascia l’autorizzazione e depositate pubblicamente per
+30 giorni.
+2 Chi ha qualità di parte secondo le prescrizioni della legge federale del 20 dicembre
+
+19688 sulla procedura amministrativa può, durante il termine di deposito, fare opposizione presso l’autorità competente in materia di autorizzazione. Se non fa opposizione, è escluso dal seguito della procedura.
 Art. 13
 
 Verifica delle autorizzazioni
@@ -354,20 +373,28 @@ autonomo
 1 Per
 
 determinati organismi geneticamente modificati, il Consiglio federale può
-prevedere deroghe o semplificazioni quanto all’obbligo di notifica o d’autorizzazione se, in base allo stato delle conoscenze scientifiche o all’esperienza, è esclusa
-una violazione dei principi di cui agli articoli 6–9.
+prevedere deroghe o semplificazioni quanto all’obbligo di notifica o d’autorizza-
 
-2 Se per un’attività svolta in sistemi chiusi o per la messa in commercio di determi-
+7
+8
 
-nati organismi geneticamente modificati non vi è obbligo d’autorizzazione, la persona o impresa responsabile controlla autonomamente il rispetto dei principi di cui agli
-articoli 6–9. Il Consiglio federale disciplina la natura, l’estensione e la verifica di
-tale controllo autonomo.
+Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3233; FF 2009 4721).
+RS 172.021
 
 5
 
 814.91
 
 Protezione dell'equilibrio ecologico
+
+zione se, in base allo stato delle conoscenze scientifiche o all’esperienza, è esclusa
+una violazione dei principi di cui agli articoli 6–9.
+2 Se per un’attività svolta in sistemi chiusi o per la messa in commercio di determi-
+
+nati organismi geneticamente modificati non vi è obbligo d’autorizzazione, la persona o impresa responsabile controlla autonomamente il rispetto dei principi di cui agli
+articoli 6–9. Il Consiglio federale disciplina la natura, l’estensione e la verifica di
+tale controllo autonomo.
 
 Sezione 2: Disposizioni speciali
 Art. 15
@@ -388,10 +415,10 @@ articoli 6–9 non sono violati se gli organismi sono utilizzati conformemente
 alla loro destinazione.
 
 2 Le istruzioni del fabbricante e dell’importatore devono essere osservate.
-3 Per consegnare ad aziende agricole o silvicole organismi geneticamente modificati
-
+3 Per consegnare ad aziende agricole o forestali9 organismi geneticamente modificati
 che devono essere etichettati come tali è necessario il consenso scritto del titolare
 dell’azienda.
+
 Art. 16
 
 Separazione del flusso delle merci
@@ -415,6 +442,19 @@ li come tali per l’acquirente allo scopo di garantire la libera scelta dei con
 sensi dell’articolo 7 e di impedire le frodi in relazione ai prodotti. Sull’etichetta deve
 figurare la scritta «geneticamente modificato». Il Consiglio federale disciplina i
 particolari.
+
+9
+
+6
+
+Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3233; FF 2009 4721). Di detta modifica é stato tenuto conto in tutto il presente
+testo.
+
+Legge sull’ingegneria genetica
+
+814.91
+
 2 Per le miscele, gli oggetti e i prodotti che contengono involontariamente tracce di
 organismi geneticamente modificati, il Consiglio federale fissa valori soglia al di
 sotto dei quali non è necessaria l’etichettatura.
@@ -429,13 +469,6 @@ alimentari e additivi, ottenuti da organismi geneticamente modificati.
 
 essere etichettati come tali quando sono messi in commercio. Esso emana anche
 prescrizioni concernenti la protezione contro gli abusi di una simile etichettatura.
-
-6
-
-Legge sull’ingegneria genetica
-
-814.91
-
 6 Nell’emanare le prescrizioni di cui al presente articolo, il Consiglio federale tiene
 
 conto delle raccomandazioni sovranazionali e delle relazioni commerciali con
@@ -485,6 +518,12 @@ d.
 prescrivere provvedimenti volti a evitare pregiudizi alla diversità biologica e
 alla sua utilizzazione sostenibile;
 
+7
+
+814.91
+
+Protezione dell'equilibrio ecologico
+
 e.
 
 prescrivere indagini a lungo termine per l’utilizzazione di determinati organismi geneticamente modificati;
@@ -492,12 +531,6 @@ prescrivere indagini a lungo termine per l’utilizzazione di determinati organi
 f.
 
 prevedere consultazioni pubbliche in relazione alle procedure d’autorizzazione.
-
-7
-
-814.91
-
-Protezione dell'equilibrio ecologico
 
 Capitolo 3: Esecuzione
 Art. 20
@@ -547,20 +580,19 @@ federale per l’emanazione di prescrizioni e alle autorità per l’esecuzione.
 sentita in merito alle domande d’autorizzazione. Può emanare raccomandazioni
 relative a tali domande; in casi importanti e motivati, può chiedere preventivamente
 perizie ed esami.
+8
+
+Legge sull’ingegneria genetica
+
+814.91
+
 3 La Commissione collabora con altre commissioni federali e cantonali che si occu-
 
 pano di questioni legate alla biotecnologia.
 4 La Commissione dialoga con il pubblico. Riferisce periodicamente al Consiglio
 
 federale sulla propria attività.
-
-8
-
-Legge sull’ingegneria genetica
-
 Art. 23
-
-814.91
 
 Commissione federale d’etica per la biotecnologia nel settore
 non umano
@@ -611,20 +643,20 @@ debbano essere messi a disposizione dell’autorità federale che effettua il ri
 
 ne, quali le indicazioni concernenti i segreti d’affari e di fabbricazione, sono trattate
 in maniera confidenziale.
+
+9
+
+814.91
 Art. 25
+
+Protezione dell'equilibrio ecologico
 
 Tasse
 
 Il Consiglio federale fissa le tasse per l’esecuzione da parte delle autorità federali e
 può stabilire importi minimi e massimi per le tasse cantonali. Può prevedere deroghe
 all’obbligo di pagare le tasse.
-
-9
-
-814.91
 Art. 26
-
-Protezione dell'equilibrio ecologico
 
 Promozione della ricerca, del dibattito pubblico e della formazione
 
@@ -639,7 +671,7 @@ piego nonché sulle opportunità e i rischi della biotecnologia.
 incaricate dell’adempimento dei compiti previsti nella presente legge.
 
 Capitolo 4: Rimedi giuridici
-Art. 275
+Art. 2710
 
 Procedura di ricorso
 
@@ -659,12 +691,26 @@ Art. 29
 
 Ricorso delle autorità
 
-1 L’Ufficio federale dell’ambiente6 può impugnare con i rimedi giuridici del diritto
+1 L’Ufficio federale dell’ambiente11 può impugnare con i rimedi giuridici del diritto
 
 cantonale e del diritto federale le decisioni delle autorità cantonali prese in applicazione della presente legge e delle sue disposizioni d’esecuzione.
 2 Lo stesso diritto spetta anche ai Cantoni per controversie riguardanti gli effetti
 
 provenienti da Cantoni vicini.
+
+10
+11
+
+10
+
+Nuovo testo giusta il n. 93 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+
+Legge sull’ingegneria genetica
+
+814.91
 
 Capitolo 5: Responsabilità civile
 Art. 30
@@ -673,37 +719,23 @@ Principi
 
 1 La persona soggetta all’obbligo d’autorizzazione o di notifica che utilizza in un
 
-sistema chiuso organismi geneticamente modificati, immette tali organismi nell’ambiente a titolo sperimentale o li mette in commercio senza autorizzazione è respon-
-
-5
-6
-
-10
-
-Nuovo testo giusta il n. 93 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-
-Legge sull’ingegneria genetica
-
-814.91
-
-sabile dei danni che si verificano in seguito a tale utilizzazione a causa della modifica del materiale genetico.
+sistema chiuso organismi geneticamente modificati, immette tali organismi nell’ambiente a titolo sperimentale o li mette in commercio senza autorizzazione è responsabile dei danni che si verificano in seguito a tale utilizzazione a causa della modifica del materiale genetico.
 2 La responsabilità per i danni dovuti alla modifica del materiale genetico, causati
 
-alle aziende agricole e silvicole o ai consumatori di prodotti di tali aziende dalla
+alle aziende agricole e forestali o ai consumatori di prodotti di tali aziende dalla
 messa in commercio autorizzata di organismi geneticamente modificati, incombe
 esclusivamente alla persona soggetta all’obbligo di autorizzazione se gli organismi:
 a.
 
-sono contenuti in materie ausiliarie dell’agricoltura o della selvicoltura; o
+sono contenuti in mezzi di produzione12 dell’agricoltura o della economia
+forestale13; o
 
 b.
 
-derivano da tali materie ausiliarie.
+derivano da tali mezzi di produzione.
 
 3 Nell’ambito della responsabilità secondo il capoverso 2 è fatto salvo il diritto di
+
 regresso verso persone che hanno utilizzato in modo inappropriato tali organismi o
 hanno contribuito in altro modo al verificarsi o all’aggravamento del danno.
 4 La responsabilità per i danni dovuti alla modifica del materiale genetico, causati
@@ -728,10 +760,13 @@ c.
 del momento in cui sono stati messi in commercio.
 
 6 Un prodotto ottenuto con organismi geneticamente modificati non è da ritenersi
-
 difettoso per il solo fatto che successivamente sia stato messo in commercio un
 prodotto migliorato.
 7 Il danno deve essersi verificato a causa:
+
+12
+
+13
 
 a.
 
@@ -741,26 +776,28 @@ b.
 
 della moltiplicazione o modificazione degli organismi; o
 
+Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3233; FF 2009 4721). Di detta modifica é stato tenuto conto in tutto il presente
+testo.
+Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3233; FF 2009 4721).
+
+11
+
+814.91
 c.
+
+Protezione dell'equilibrio ecologico
 
 della trasmissione del materiale genetico modificato degli organismi.
 
 8 È liberato dalla responsabilità civile colui che prova che il danno è stato causato da
 
 forza maggiore o da colpa grave del danneggiato o di terzi.
-9 Sono applicabili gli articoli 42–47e 49–53 del Codice delle obbligazioni7.
+9 Sono applicabili gli articoli 42–47e 49–53 del Codice delle obbligazioni14.
 10 La Confederazione, i Cantoni e i Comuni rispondono anch’essi secondo i capoversi 1–9.
 
-7
-
-RS 220
-
-11
-
-814.91
 Art. 31
-
-Protezione dell'equilibrio ecologico
 
 Danni arrecati all’ambiente
 
@@ -806,14 +843,22 @@ danno.
 ragionevolmente pretendere che la persona a cui le incombe la fornisca, il giudice
 può accontentarsi di un alto grado di verosimiglianza. Il giudice può inoltre ordinare
 d’ufficio l’accertamento dei fatti.
+
+14
+
+12
+
+RS 220
+
+Legge sull’ingegneria genetica
+
 Art. 34
+
+814.91
 
 Garanzia
 
 Allo scopo di proteggere il danneggiato, il Consiglio federale può:
-
-12
-
 a.
 
 prescrivere che le persone soggette all’obbligo d’autorizzazione o di notifica
@@ -833,13 +878,11 @@ d.
 
 prevedere che la garanzia sia sospesa o cessi soltanto 60 giorni dopo il ricevimento della notifica.
 
-Legge sull’ingegneria genetica
-
-814.91
-
-Capitolo 6: Disposizioni penali8
+Capitolo 6: Disposizioni penali15
 Art. 35
 1 Chiunque intenzionalmente:
+
+15
 
 a.
 
@@ -878,6 +921,16 @@ h.
 
 viola le prescrizioni sull’etichettatura di prodotti ottenuti da organismi geneticamente modificati (art. 17 cpv. 4);
 
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell'art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459; FF 19991669).
+
+13
+
+814.91
+
+Protezione dell'equilibrio ecologico
+
 i.
 
 mette in commercio organismi geneticamente modificati etichettandoli come
@@ -887,25 +940,11 @@ j.
 
 viola prescrizioni particolari concernenti l’utilizzazione di organismi geneticamente modificati (art. 19),
 
-è punito con la detenzione o con la multa.
-2 Se l’uomo, gli animali o l’ambiente sono stati messi in grave pericolo, la pena è
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.16
+2 ...17
+3 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria sino a 180 ali-
 
-della detenzione.
-3 Se l’autore ha agito per negligenza, la pena è della detenzione sino a sei mesi o
-
-della multa.
-
-8
-
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-
-13
-
-814.91
-
-Protezione dell'equilibrio ecologico
+quote giornaliere.18
 
 Capitolo 7: Disposizioni finali
 Art. 36
@@ -920,303 +959,72 @@ Periodo transitorio per l’impiego di geni resistenti agli antibiotici
 I geni resistenti agli antibiotici impiegati nella medicina umana e veterinaria possono
 essere utilizzati nelle immissioni sperimentali nell’ambiente fino al 31 dicembre
 2008.
+Art. 37a19
+
+Periodo transitorio per la messa in commercio di organismi
+geneticamente modificati
+
+Fino al 27 novembre 2013 non possono essere rilasciate autorizzazioni per la messa
+in commercio di piante e parti di piante geneticamente modificate, di sementi geneticamente modificate e di altro materiale vegetale di moltiplicazione geneticamente
+modificato, nonché di animali geneticamente modificati per fini agricoli, orticoli o
+forestali. Entro tale data il Consiglio federale emana le disposizioni d’esecuzione
+necessarie.
+
+16
+17
+18
+19
+
+14
+
+Nuovo testo della comminatoria giusta il n. I della LF del 19 mar. 2010, in vigore dal
+1° ago. 2010 (RU 2010 3233; FF 2009 4721).
+Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° ago. 2010
+(RU 2010 3233; FF 2009 4721).
+Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3233; FF 2009 4721).
+Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 28 nov. 2010
+(RU 2010 3233; FF 2009 4721).
+
+Legge sull’ingegneria genetica
+
 Art. 38
+
+814.91
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 20049
-All. n. 4, art. 54 cpv. 2 II° per. : 1° agosto 200510
-All. n. 3, art. 7a, 7c e 29 n. 1 lett. abis e aquater : 2 maggio 200611
+Data dell’entrata in vigore: 1° gennaio 200420
+All. n. 4, art. 54 cpv. 2 II° per. : 1° agosto 200521
+All. n. 3, art. 7a, 7c e 29 n. 1 lett. abis e aquater : 2 maggio 200622
 All. n. 3, rimanenti modifiche: ulteriormente
 
-9
-10
-11
+20
+21
+22
 
-14
-
-DCF del 19 nov. 2003 (RU 2003 4816).
+DCF del 19 nov. 2003.
 RU 2005 2601 2293
 RU 2006 1425
 
-Legge sull’ingegneria genetica
+15
 
 814.91
+
+Protezione dell'equilibrio ecologico
+
 Allegato
 (art. 36)
 
 Modifica del diritto vigente
 Le seguenti leggi sono modificate come segue:
-1. Codice penale12
-Art. 230bis
-...
-2. Legge federale del 1° luglio 1966 13 sulla protezione della natura
-e del paesaggio
-Ingresso
-...
-Art. 1 lett. d...
-Art. 2 cpv. 1, frase introduttiva
-...
-Art. 20 cpv. 1, secondo periodo
-...
-Art. 25c
-...
+...23
 
-12
-13
-
-RS 311. La modifica qui appresso é inserita nel codice menzionato.
-RS 451. Le modifiche qui appresso sono inserite nella L menzionata.
-
-15
-
-814.91
-
-Protezione dell'equilibrio ecologico
-
-3. Legge federale del 9 marzo 1978 14 sulla protezione degli animali
-Ingresso
-visti gli articoli 64, 80, 120 e 123 della Costituzione federale15;
-in esecuzione di varie convenzioni europee16;
-visto il messaggio del Consiglio federale del 9 febbraio 197717,
-Numerazione delle sezioni
-Concerne solo il testo tedesco
-Art. 2 cpv. 3
-3 Nessuno può infliggere ingiustificatamente dolori, sofferenze, lesioni o spavento
-
-ad animali, oppure ledere in altro modo la loro dignità.
-Sezione 2a:...
-Art. 7a
-...
-Art. 7b
-
-Obbligo di autorizzazione per animali geneticamente modificati
-
-1 La produzione, l’allevamento, la custodia, il commercio e l’utilizzazione di animali
-
-geneticamente modificati necessitano ciascuno di un’autorizzazione cantonale. La
-procedura d’autorizzazione è retta dalle disposizioni concernenti gli esperimenti
-sugli animali e dalla legge del 21 marzo 200318 sull’ingegneria genetica.
-2 Il Consiglio federale, sentite le cerchie interessate, la Commissione federale d’etica
-
-per la biotecnologia nel settore non umano, la Commissione federale per la sicurezza
-biologica e la Commissione federale per gli esperimenti sugli animali (art. 19),
-stabilisce criteri per la ponderazione degli interessi in riferimento alla produzione,
-all’allevamento, alla custodia, al commercio e all’utilizzazione di animali geneticamente modificati.
-3 Il Consiglio federale può prevedere deroghe all’obbligo d’autorizzazione o sempli-
-
-ficazioni nella procedura d’autorizzazione, segnatamente quando è accertato che la
-produzione o l’allevamento non provoca negli animali dolori, sofferenze, lesioni o
-disturbi del comportamento e quando è altrimenti tenuta in considerazione la dignità
-della creatura.
-14
-
-15
-16
-17
-18
-
-16
-
-RS 455. Le modifiche qui appresso entreranno in vigore ulteriormente, ad eccezione del
-tit. sez. 2a e degli art. 7a, 7c e 29 n. 1 lett. abis e aquater, che sono entrati in vigore
-il 2 mag. 2006.
-RS 101
-RS 0.454, 0.456, 0.457, 0.458
-FF 1977 I 987
-RS 814.91
-
-Legge sull’ingegneria genetica
-
-814.91
-
-Art. 7c
-...
-Art. 12 cpv. 2
-2 Le pratiche di cui all’articolo 7b capoverso 1 sono, dal profilo procedurale, equipa-
-
-rate agli esperimenti sugli animali.
-Art. 19
-
-Commissione federale per gli esperimenti sugli animali
-
-1 Il Consiglio federale istituisce una commissione di specialisti, la Commissione
-
-federale per gli esperimenti sugli animali, che consiglia l’Ufficio federale di veterinaria. La Commissione è pure a disposizione dei Cantoni per questioni di principio e
-casi controversi.
-2 La Commissione collabora con la Commissione federale d’etica per la biotecnolo-
-
-gia nel settore non umano.
-Art. 19a, rubrica e cpv. 4
-Centro di documentazione, statistica e informazione
-4 L’Ufficio federale di veterinaria informa l’opinione pubblica in merito agli esperi-
-
-menti sugli animali e segnatamente alle modifiche genetiche sugli animali.
-Art. 22 cpv. 3
-3 Il Consiglio federale può vietare altre pratiche sugli animali, in particolare se
-
-ledono la dignità della creatura.
-Art. 29 n. 1 lett. abis, ater e aquater
-1. Chiunque intenzionalmente:
-abis. ...
-ater. in violazione delle prescrizioni produce, alleva, custodisce, commercia o utilizza animali geneticamente modificati (art. 7b);
-aquater....
-4. Legge federale del 7 ottobre 198319 sulla protezione dell’ambiente
-Ingresso
-…
-
-19
-
-RS 814.01. Le modifiche qui appresso sono state inserite nella L menzionata.
-
-17
-
-814.91
-Art. 1 cpv. 1
-...
-Art. 4 cpv. 2
-...
-Art. 7 cpv. 1, 5bis, 5ter, 5 quater e 6 ter
-1 ...
-5bis Concerne solo il testo francese.
-5ter Concerne solo il testo francese.
-5quater ...
-6ter ...
-
-Il capitolo 3 è integralmente sostituito come segue:
-...
-Art. 29a–29h
-...
-Art. 33 cpv. 1
-...
-Art. 41 cpv. 1
-...
-Art. 44 cpv. 3
-...
-Art. 49 cpv. 2
-...
-Art. 54 cpv. 2 e 3
-...
-Art. 55 cpv. 1
-...
-
-18
-
-Protezione dell'equilibrio ecologico
-
-Legge sull’ingegneria genetica
-
-814.91
-
-Art. 59a, rubrica, cpv. 1 seconda frase, cpv. 2 frase introduttiva e lett. d, nonché
-cpv. 4
-...
-Art. 59abis
-...
-Art. 59b lett. a
-...
-Art. 59c–59d
-...
-Art. 60 cpv. 1 lett. e–l
-...
-l. Abrogata
-Art. 65 cpv. 2, primo periodo
-...
-5. Legge federale del 24 gennaio 199120 sulla protezione delle acque
-Sostituzione di espressioni
-...
-Ingresso,
-…
-Art. 67
-...
-6. Legge federale del 9 ottobre 199221 sulle derrate alimentari
-Ingresso
-…
-20
-21
-
-RS 814.20. Le modifiche qui appresso sono state inserite nella L menzionata.
-RS 817.0. Le modifiche qui appresso sono state inserite nella L menzionata.
-
-19
-
-814.91
-
-Protezione dell'equilibrio ecologico
-
-Art. 9 lett. b
-b. ...
-7. Legge federale del 18 dicembre 197022 sulle epidemie
-Ingresso
-...
-Art. 1 cpv. 3 e 4
-...
-Art. 29b cpv. 2
-Abrogato
-Art. 29e
-...
-Art. 35 cpv. 1 lett. i
-i. Abrogata
-8. Legge federale del 29 aprile 1998 23 sull’agricoltura
-Ingresso
-…
-Art. 14 cpv. 1 lett. e, nonché cpv. 3
-...
-Titolo prima dell’art. 27a
-...
-Art. 27a
-...
-
-22
 23
 
-20
+16
 
-RS 818.101. Le modifiche qui appresso sono state inserite nella L menzionata.
-RS 910.1. Le modifiche qui appresso sono state inserite nella L menzionata.
-
-Legge sull’ingegneria genetica
-
-814.91
-
-Art. 146a
-...
-9. Legge federale del 4 ottobre 199124 sulle foreste
-Ingresso
-…
-Art. 46 cpv. 1bis e 1ter
-...
-10. Legge federale del 20 giugno 198625 sulla caccia
-Ingresso
-…
-Titolo prima dell’art. 24
-...
-Art. 24, rubrica
-...
-Art. 25, rubrica
-...
-Art. 25a
-...
-11. Legge federale del 21 giugno 199126 sulla pesca
-Ingresso
-…
-Art. 26a–26b
-...
-24
-25
-26
-
-RS 921.0. Le modifiche qui appresso sono state inserite nella L menzionata.
-RS 922.0. Le modifiche qui appresso sono state inserite nella L menzionata.
-RS 923.0. Le modifiche qui appresso sono state inserite nella L menzionata.
-
-21
-
-814.91
-
-22
-
-Protezione dell'equilibrio ecologico
+Le modifiche possono essere consultate alla RU 2003 4803.
