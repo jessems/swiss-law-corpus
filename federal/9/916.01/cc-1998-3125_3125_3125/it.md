@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100701-it-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 1° luglio 2010)
+del 7 dicembre 1998 (Stato 1° agosto 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -1248,8 +1248,8 @@ del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasfor
 2995), dal n. II cpv. 1 dell’O del 16 mag. 2007 (RU 2007 2327), dal n. III cpv. 1 dell’O
 del 14 nov. 2007 (RU 2007 6225), dal n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 2008
 3559), dal n. I dell’O del 6 mag. 2009 (RU 2009 2585), dai n. I delle O del DFE del
-18 giu. 2009 (RU 2009 3141), del 21 giu. 2010 (RU 2010 2851 2855) e dell'UFAG del 21
-giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2977).
+18 giu. 2009 (RU 2009 3141), del 21 giu. 2010 (RU 2010 2851 2855) e dell'UFAG del
+22 lug. 2010, in vigore dal 1° ago. 2010 (RU 2010 3413).
 
 19
 
@@ -2545,17 +2545,17 @@ di dazio
 
 6.00
 5.00
-11.00 *
+9.00 *
 4.85
-11.00 *
+9.00 *
 0.35
-1.00 *
-10.00 *
+0.80 *
+8.00 *
 4.85
-10.00 *
+8.00 *
 0.35
-1.00 *
-11.00 *
+0.80 *
+9.00 *
 4.85
 0.00
 0.00
@@ -2575,8 +2575,8 @@ di dazio
 0.15
 0.95
 28.35
-17.00 *
-21.00
+16.00 *
+20.00 *
 3.00
 38.00
 38.00
@@ -2589,7 +2589,7 @@ di dazio
 10.35
 10.35
 10.35
-14.00 *
+12.00 *
 3.00
 5.00
 0.00
@@ -2653,50 +2653,50 @@ di dazio
 [1]
 
 6.00
-10.00 *
-1.10 *
-11.00 *
+8.00 *
+0.90 *
+9.00 *
 4.85
-10.00 *
+8.00 *
 1.25
-1.00 *
-10.00 *
+0.80 *
+8.00 *
 4.85
-10.00 *
+8.00 *
 0.35
-1.10 *
+0.90 *
 17.00
 0.00
 0.00
 0.00
 5.00
-17.00 *
-17.00 *
-16.00
+16.00 *
+16.00 *
+15.00 *
 9.00
 18.00
 1.10
 43.00
-12.00 *
+10.00 *
 0.95
 3.35
 0.40
 0.95
 8.00
-21.00
+20.00 *
 0.50 *
-19.00
-22.00 *
-22.00 *
-22.00
+18.00 *
+21.00 *
+21.00 *
+21.00 *
 1.00
-22.00 *
-24.00 *
-22.00 *
-28.00 *
-17.00 *
-2.00
+21.00 *
+23.00 *
+21.00 *
 27.00 *
+15.00 *
+2.00
+26.00 *
 2.00
 20.00
 0.00
@@ -2762,39 +2762,39 @@ di dazio
 [1]
 
 0.00
-12.00 *
-1.25
-1.10 *
-10.00 *
-4.85
 10.00 *
 1.25
-1.00 *
-10.00 *
+0.90 *
+8.00 *
 4.85
-10.00 *
+8.00 *
+1.25
+0.80 *
+8.00 *
+4.85
+8.00 *
 0.35
 0.00
 2.00
 2.00
 5.00
 0.00
-1.70 *
-1.70 *
-1.60
+1.60 *
+1.60 *
+1.50 *
 0.55
 2.70
 45.90
 0.85
-1.20 *
+1.00 *
 0.00
 0.00
 0.95
 0.00
 0.25
-2.10
-22.00 *
-14.00 *
+2.00 *
+21.00 *
+12.00 *
 4.85
 4.85
 10.35
@@ -2871,18 +2871,18 @@ di dazio
 [1]
 
 5.00
-12.00 *
-11.00 *
+10.00 *
+9.00 *
 0.35
-1.00 *
-10.00 *
+0.80 *
+8.00 *
 4.85
-10.00 *
+8.00 *
 1.25
-1.00 *
-10.00 *
+0.80 *
+8.00 *
 4.85
-11.00 *
+9.00 *
 0.00
 0.00
 0.00
@@ -2894,7 +2894,7 @@ di dazio
 4.15
 42.00
 6.00
-3.00 *
+2.50 *
 0.95
 3.35
 0.95
@@ -2902,17 +2902,17 @@ di dazio
 0.00
 57.00
 0.95
-19.00 *
-24.00
-22.00 *
-17.00 *
+18.00 *
+23.00 *
+21.00 *
+15.00 *
 19.00
-24.00 *
-22.00
+23.00 *
+21.00 *
 22.00
 26.00
 22.00
-21.00 *
+20.00 *
 26.00
 6.00
 12.00
@@ -3434,7 +3434,7 @@ di dazio
 [1]
 
 0.00
-8.00 *
+10.00 *
 0.00
 2.00
 0.00
@@ -3462,14 +3462,14 @@ Aliquota
 di dazio
 [1]
 
-8.00 *
-8.00 *
-9.00
+10.00 *
+10.00 *
+7.00 *
 1.00
 0.00
 2.00
 6.00
-163.75 *
+163.70 *
 13.00
 0.00
 
@@ -3490,14 +3490,14 @@ di dazio
 2309.9082
 3809.1010
 
-8.00 *
+10.00 *
 0.00
 0.00
 0.00
 0.00
 4.00
 4.00
-11.60 *
+10.90 *
 19.00
 
 Voce di
@@ -3517,17 +3517,17 @@ Aliquota
 di dazio
 [1]
 
-12.00 *
+14.00 *
 15.00
 0.00
 0.00
-7.00
+5.00 *
 0.00
-11.60 *
-11.60 *
+10.90 *
+10.90 *
 0.00
 
-[1] Le nuove aliquote di dazio sono contrassegnate con «*»
+[1] Le nuove aliquote di dazio sono contrassegnate con un «*».
 
 13.2 Per le seguenti voci di tariffa non è richiesto alcun PGI
 0713.1012
