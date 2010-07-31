@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100701-it-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° luglio 2010)
+del 4 aprile 2007 (Stato 1° agosto 2010)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -756,8 +756,8 @@ della DGD dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 200
 (RU 2009 5691), 25 nov. 2009 (RU 2009 6509), 23 dic. 2009 (RU 2010 67), 29 gen. 2010
 (RU 2010 531), 23 feb. 2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497), 28 apr. 2010
 (RU 2010 2053), 26 mag. 2010 (RU 2010 2211), dell'O del DFF del 26 mag. 2010
-(RU 2010 2307) e della DGD del 29 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010
-2961).
+(RU 2010 2307), delle O della DGD del 29 giu. 2010 (RU 2010 2961) e del 29 lug. 2010,
+in vigore dal 1° ago. 2010 (RU 2010 3443).
 RS 632.10 all.
 
 11
@@ -1262,9 +1262,9 @@ esenti
 
 4.––
 
-10.50
+10. —
 
-8.50
+8. —
 
 20.—
 20.—
