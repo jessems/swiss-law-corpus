@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121.1"
 title: "Mittelschuldirektionsverordnung"
 lang: "de"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/131749/de"
+version: "2010-08-01"
+source: "https://www.lexfind.ch/tolv/131757/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23441"
 format: "pdf"
 ---
@@ -82,12 +82,12 @@ Unregelmässigkeiten im Ablauf der Prüfungen
 1 Werden Unregelmässigkeiten im Ablauf der Prüfungen oder Unredlichkeiten einer Kandidatin oder eines
 
 Kandidaten festgestellt, insbesondere die Benützung, Bereitstellung oder Vermittlung unerlaubter Hilfen,
-ist dies sofort der zuständigen Behörde zu melden.
-2 Diese kann geeignete Massnahmen zur Erreichung eines ordnungsgemässen Prüfungsverlaufs treffen
+ist dies sofort der Prüfungsleitung bzw. dem Präsidium der zuständigen Kommission zu melden. [Fassung
+vom 28. 6. 2010]
+2 Die Prüfungsleitung bzw. das Präsidium der zuständigen Kommission erklärt die ganze Prüfung
 
-(z.B. die Wiederholung von Prüfungsteilen oder der gesamten Prüfung anordnen) oder die Prüfung der
-betreffenden Kandidatinnen oder Kandidaten einstellen.
-3 Sie kann die ganze Prüfung fehlbarer Kandidatinnen oder Kandidaten als nicht bestanden erklären.
+fehlbarer Kandidatinnen oder Kandidaten als nicht bestanden. [Fassung vom 28. 6. 2010]
+3 ... [Aufgehoben am 28. 6. 2010]
 
 Art. 5
 Fernbleiben von der Prüfung, Prüfungsabbruch
@@ -106,9 +106,12 @@ Aufnahmezeitpunkt
 
 Bildungsgänge, die spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind, bleiben die
 Bestimmungen von Artikel 38 vorbehalten.
-2 Während des Schuljahrs sind Aufnahmen nur bei einem aus persönlichen Gründen notwendigen
+2 Die Aufnahmeberechtigung aufgrund eines Aufnahmeverfahrens (Empfehlung oder Prüfung) gilt nur für
 
-Schulwechsel möglich, insbesondere bei Wohnortswechsel.
+den nächstmöglichen Übertrittszeitpunkt. [Fassung vom 28. 6. 2010]
+3 Während des Schuljahrs sind Aufnahmen nur bei einem aus persönlichen Gründen notwendigen
+
+Schulwechsel möglich, insbesondere bei Wohnortswechsel. [Absatz 3 entspricht dem bisherigen Absatz 2]
 Art. 7
 Provisorische Aufnahme, Probezeit
 1 Aufnahmen in Mittelschulbildungsgänge erfolgen provisorisch für eine Probezeit von einem Semester
@@ -142,10 +145,10 @@ Austritt.
 Beginn des ersten Semesters mit Erfahrungsnoten für die Abschlussprüfungen.
 Art. 9
 Gastschülerinnen und Gastschüler
+
 1 Schülerinnen oder Schüler können für höchstens zwölf Monate als Gastschülerin oder Gastschüler zum
 
 Unterricht in einem Mittelschulbildungsgang zugelassen werden.
-
 2 Der Unterrichtsbesuch wird bestätigt. Auf Wunsch kann der Gastschülerin oder dem Gastschüler ein
 
 Bericht über die erbrachten Leistungen ausgestellt werden.
@@ -239,6 +242,22 @@ Unterschrift.
 4 Die Schule bewahrt das Zeugnis auf und händigt es der Inhaberin oder dem Inhaber bei Schulaustritt
 
 aus.
+Art. 14a [Eingefügt am 28. 6. 2010]
+Aufbewahrungsfristen
+Die Schulen bewahren wichtige Dokumente während folgenden Fristen auf:
+a
+
+Maturarbeiten, selbstständige Arbeiten der Fachmittelschule und Fachmaturarbeiten 10 Jahre,
+
+b
+
+Semester- und Jahreszeugnisse 15 Jahre,
+
+c
+
+Abschlusszeugnisse (Maturausweise, Fachmittelschulausweise, Fachmaturitätszeugnisse)
+unbefristet.
+
 2. Gymnasiale Bildungsgänge
 2.1 Aufnahmen
 2.1.1 Aufnahmezeitpunkt
@@ -342,6 +361,7 @@ Die Beurteilung und die Schullaufbahnentscheide im 8. und 9. Schuljahr sind in d
 vom 7. Mai 2002 über die Beurteilung und Schullaufbahnentscheide in der Volksschule (DVBS) [BSG
 432.213.11] geregelt und definieren für die «sections préparant aux écoles de maturité (section p)» die
 Aufnahme in den gymnasialen Bildungsgang auf Beginn des 9. Schuljahrs.
+
 Art. 25
 Übertritte aus dem 9. Schuljahr von öffentlichen Schulen des Kantons Bern 1. Übertrittsverfahren,
 Anmeldung
@@ -423,6 +443,7 @@ Schülerinnen und Schüler Übertrittsakten zuhanden der Schulleitung des zustä
 
 Schuljahrs und des zweiten Semesters des 8. Schuljahrs; für Schülerinnen und Schüler, die für die
 Prüfung angemeldet sind, zusätzlich die Empfehlung der Schulleitung.
+
 2.1.4 Aufnahmen auf Beginn des 10. und 11. Schuljahrs
 Art. 30
 Aufnahmeverfahren, Anmeldung
@@ -472,9 +493,9 @@ Erziehungsdirektoren (EDK) anerkannt ist.
 Handelsmittelschule werden auf Beginn des 11. Schuljahrs prüfungsfrei aufgenommen, wenn die Schule
 bestätigt, dass die Leistungen vorbehältlich des Praktikums und der Berufsmaturitätsarbeit für die
 Ausstellung des Berufsmaturitätsausweises ausreichend sind.
-4 Schülerinnen und Schüler von Mittelschulbildungsgängen werden auf Beginn des 11. Schuljahrs
+4 Inhaberinnen und Inhaber von andern Mittelschulabschlüssen werden auf Beginn des 11. Schuljahrs
 
-prüfungsfrei aufgenommen, wenn
+prüfungsfrei aufgenommen, wenn [Einleitungssatz Fassung vom 28. 6. 2010]
 a
 
 der Bildungsgang nachobligatorisch mindestens drei Jahre umfasst,
@@ -495,6 +516,7 @@ Aufnahmeentscheid
 
 2.1.5 Aufnahmen in gymnasiale Bildungsgänge mit besonderen Aufgaben
 Art. 34
+
 Aufnahmen und Übertritte in Bildungsgänge, die zu einer zweisprachigen Maturität führen
 1 Die Aufnahmen und Übertritte in Bildungsgänge, die zu einer zweisprachigen Maturität führen, erfolgen
 
@@ -503,7 +525,6 @@ auf Beginn des 10. Schuljahrs.
 
 beim Übertritt aus dem ordentlichen gymnasialen Bildungsgang die entsprechenden
 Promotionsbedingungen erfüllt werden.
-
 Art. 35
 Aufnahmen und Übertritte in Bildungsgänge, die besondere Begabungen unterstützen
 1 Die Aufnahmen und Übertritte in Bildungsgänge, die besondere Begabungen unterstützen, erfolgen auf
@@ -571,13 +592,13 @@ Aufnahmen in Bildungsgänge, die spezifisch auf die Bedürfnisse Erwachsener aus
 
 Beginn des 4. Semesters gelten die Bestimmungen von Artikel 32 sinngemäss. Die übrigen Aufnahmen
 erfolgen mit Prüfung.
+
 3 Die Bestimmungen zum Prüfungsverfahren finden sich in Anhang 6.
 
 2.2 Promotionen
 2.2.1 Allgemeines
 Art. 39
 9. Schuljahr an der «section préparant aux écoles de maturité (section p)» im französischsprachigen
-
 Kantonsteil
 Für den Unterricht an der «section préparant aux écoles de maturité (section p)» im
 französischsprachigen Kantonsteil sind Beurteilung und Schullaufbahnentscheide im 9. Schuljahr in der
@@ -744,7 +765,6 @@ nach den Standards der professionellen Ausbildung beurteilt.
 
 betreffenden Begabungsbereich der Durchschnitt der massgebenden Teilnoten mindestens 4,5 und im
 Begabungsbereich Musik die Note im Hauptinstrument mindestens 5 beträgt.
-
 5 Im Begabungsbereich Musik ist in begründeten Fällen eine Promotion auch dann möglich, wenn die
 
 Promotionsbestimmungen der Hochschule der Künste Bern erfüllt sind. Die Schulleitung des Gymnasiums
@@ -787,15 +807,22 @@ Bildungsgang weiterhin gewährt, wenn die Bestimmungen von Artikel 46 bis 49 sin
 
 mehr als drei Schuljahre zur Förderung besonderer Begabungen nicht in jedem Semester alle gemäss
 Lektionentafel für die Promotion massgebenden Zeugnisnoten gesetzt werden.
-3 Die detaillierten Promotionsbestimmungen sind vorgängig in einer Vereinbarung zwischen der Schülerin
+3 In ordentlichen Bildungsgängen kann bei Schülerinnen und Schülern mit besonderen Begabungen im 9.
 
-oder dem Schüler beziehungsweise den Eltern und der Schulleitung schriftlich festzuhalten.
+Schuljahr auf Bildnerisches Gestalten oder Musik als Promotionsfach verzichtet werden. [Fassung vom 28.
+6. 2010]
+4 Die detaillierten Promotionsbestimmungen sind vorgängig in einer Vereinbarung zwischen der Schülerin
+
+oder dem Schüler beziehungsweise den Eltern und der Schulleitung schriftlich festzuhalten. [Absatz 4
+entspricht dem bisherigen Absatz 3]
+
 2.2.4 Bildungsgänge, die spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind
 Art. 51
 Promotionsbedingungen
 1 In Bildungsgängen, die spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind, wird promoviert,
 
 wer die Prüfung gemäss Anhang 6 bestanden hat.
+
 2 Die Bestimmungen von Artikel 40 bis Artikel 42 gelten sinngemäss.
 3 Ab dem dritten Semester erfolgt eine Promotion nur, wenn der Unterricht in jedem Fach regelmässig
 
@@ -805,7 +832,6 @@ Wiederholungsmöglichkeit
 Vom Beginn des 3. Semesters an haben nicht promovierte Schülerinnen und Schüler das Recht, einmal
 ein Jahr zu wiederholen.
 2.3 Maturitätsprüfungen
-
 Art. 53
 Zeitpunkt der Prüfungen
 Die Präsidentin oder der Präsident der Kantonalen Maturitätskommission (KMK) bestimmt im
@@ -859,6 +885,7 @@ Prüfungsablauf und Prüfungsumfang festgelegt.
 
 Teilfächer zu berücksichtigen.
 Art. 58
+
 Maturitätsfächer
 1 Maturitätsfächer sind die im MAR festgelegten Grundlagenfächer, das Schwerpunktfach, das
 
@@ -921,11 +948,12 @@ c
 für die Aufteilung der Prüfung für besonders begabte Schülerinnen und Schüler gemäss Artikel
 60 Absätze 2 und 3.
 
-2 Entsprechende Gesuche sind über die Schulleitung der Präsidentin oder dem Präsidenten der KMK in
+2 Entsprechende Gesuche sind der Präsidentin oder dem Präsidenten der KMK mit einer Stellungnahme
 
-der Regel zwei Jahre vor Prüfungsbeginn einzureichen.
+der Schulleitung in der Regel zwei Jahre vor Prüfungsbeginn einzureichen. [Fassung vom 28. 6. 2010]
 Art. 64
 Erfahrungs- und Prüfungsnoten
+
 1 Für jedes Maturitätsfach mit Ausnahme der Maturaarbeit wird eine Erfahrungsnote ermittelt. Diese ist
 
 das ungerundete arithmetische Mittel der Zeugnisnoten des letzten Schuljahrs, in dem das Fach
@@ -938,7 +966,6 @@ Erfahrungsnoten vor Beginn der Prüfungen durch Verfügung fest.
 
 Prüfungsnote eines Faches.
 Art. 65
-
 Maturitätsnoten
 1 Die Maturitätsnote in den fünf Prüfungsfächern ist das auf eine ganze oder halbe Zahl gerundete
 
@@ -986,11 +1013,14 @@ entsprechende Bemerkung. [Eingefügt am 12. 1. 2009]
 5 Er enthält bei Schülerinnen und Schülern mit einer Sonderregelung gemäss Artikel 63 Absatz 1
 
 Buchstabe a eine entsprechende Bemerkung. [Eingefügt am 12. 1. 2009]
+6 Abhanden gekommene Maturitätsausweise werden durch ein Duplikat mit Unterschrift des Vorstehers
+
+der Abteilung Mittelschulen ersetzt. [Eingefügt am 28. 6. 2010]
 Art. 69
-Aufbewahrung der Maturaarbeiten
-Die Schulen bewahren die schriftlichen Maturaarbeiten mindestens während zehn Jahren auf.
+... [Aufgehoben am 28. 6. 2010]
 3. Fachmittelschulbildungsgänge
 3.1 Aufnahmen
+
 3.1.1 Aufnahmezeitpunkt
 Art. 70
 Aufnahmen in Fachmittelschulbildungsgänge, die zum Fachmittelschulausweis führen, können auf Beginn
@@ -1064,6 +1094,7 @@ Art. 75
 1 Die Schulleitung der prüfungsleitenden Fachmittelschule entscheidet über die Aufnahme gestützt auf
 
 das Ergebnis der Prüfung.
+
 2 Sie eröffnet den Eltern den Entscheid mit einer Verfügung.
 
 Art. 76
@@ -1076,7 +1107,6 @@ Aufnahmeprüfung für alle eine Gutschrift von einem Punkt.
 
 diejenigen Kandidatinnen und Kandidaten mit den schlechtesten Prüfungsergebnissen nicht
 aufgenommen.
-
 Art. 77
 Übrige Aufnahmen 1. Aufnahmeverfahren, Anmeldung
 1 Aufnahmen von Kandidatinnen und Kandidaten, deren Alter mehr als ein Jahr über dem Referenzalter
@@ -1141,6 +1171,7 @@ Niveau BBB
 
 mit dem oder den daraus folgenden niedrigeren Niveaus erreicht wird.
 Art. 81
+
 3. Entscheid aufgrund der Beurteilung
 1 Die für das 9. Schuljahr zuständige Behörde fällt den Entscheid aufgrund der Beurteilung und eröffnet
 
@@ -1216,11 +1247,11 @@ Für die spezielle Förderung besonders Begabter in ordentlichen Fachmittelschul
 die Bestimmungen von Artikel 35 für den gymnasialen Bildungsgang sinngemäss.
 3.1.6 Aufnahmen in das Fachmaturitätsmodul
 Art. 89
-
 Anmeldung und Aufnahme
-1 Bewerberinnen und Bewerber melden sich bis Ende Juli bei ihrer Fachmittelschule an. Die Schulleitung
+1 Bewerberinnen und Bewerber melden sich bis Ende April bei ihrer Fachmittelschule an. Die Schulleitung
 
-der Fachmittelschule kann in begründeten Fällen abweichende Termine bewilligen.
+der Fachmittelschule kann in begründeten Fällen abweichende Termine bewilligen. [Fassung vom 28. 6.
+2010]
 2 Die Aufnahme in das Fachmaturitätsmodul eines entsprechenden Berufsfelds erfolgt, falls
 
 a
@@ -1311,7 +1342,6 @@ Lernbereiche abwählen.
 Schülerinnen und Schüler zusätzlich die Zeugnisnote im Lernbereich Berufsfeld Gesundheit oder im
 Lernbereich Berufsfeld Pädagogik und Soziale Arbeit für die Promotion massgebend.
 Art. 92
-
 Promotionsbedingungen
 Ein Zeugnis ist genügend, wenn
 a
@@ -1364,35 +1394,56 @@ und die mündliche Verteidigung der Fachmaturitätsarbeit je eine Note gesetzt.
 
 aufgrund der Skala des Praktikumsbetriebs bewertet.
 Art. 96
+
 Praktikum
-1 Die Bewertung des Praktikums für die Berufsfelder Gesundheit und Soziale Arbeit bezieht sich auf die
+1 Wenn die Fachmaturität Gesundheit nicht parallel zu einem andern Bildungsgang erworben wird, kann
+
+das Praktikum nur angerechnet und bewertet werden, wenn der dazu gehörige Vorbereitungskurs
+vollständig absolviert wurde. [Fassung vom 28. 6. 2010]
+2 Die Bewertung des Praktikums für die Berufsfelder Gesundheit und Soziale Arbeit bezieht sich auf die
 
 Fähigkeiten, auf die zu betreuenden beziehungsweise zu pflegenden Personen eingehen, sich abgrenzen,
-sich in den Betrieb einfügen und Zusammenhänge verstehen zu können.
-2 Die Bewertung der praktischen Leistung für andere Berufsfelder orientiert sich an den fachlichen
+sich in den Betrieb einfügen und Zusammenhänge verstehen zu können. [Absätze 2 bis 4 entsprechen den
+bisherigen Absätzen 1 bis 3]
+3 Die Bewertung der praktischen Leistung für andere Berufsfelder orientiert sich an den fachlichen
 
 Anforderungen der Fachhochschulen und den Fähigkeiten, sich in einen Betrieb einfügen zu können und
-Zusammenhänge verstehen zu können.
-3 Die Bewertung erfolgt durch die Fachmittelschule unter Einbezug der Praktikumsanbieter.
+Zusammenhänge verstehen zu können. [Absätze 2 bis 4 entsprechen den bisherigen Absätzen 1 bis 3]
+4 Die Bewertung erfolgt durch die Fachmittelschule unter Einbezug der Praktikumsanbieter. [Absätze 2 bis
+
+4 entsprechen den bisherigen Absätzen 1 bis 3]
+5 Die Fachmittelschule eröffnet die Bewertung des Praktikums mit einer Verfügung. [Eingefügt am 28. 6.
+
+2010]
 
 Art. 97
 Schriftliche Fachmaturitätsarbeit
 1 Die schriftliche Fachmaturitätsarbeit einreichen kann, wer ein mindestens als genügend bewertetes
 
 Praktikum im Berufsfeld absolviert hat.
+2 Die schriftliche Fachmaturitätsarbeit umfasst die vertiefte Darstellung eines Fallbeispiels und die
 
-2 Die schriftliche Fachmaturitätsarbeit umfasst die Präsentation der Praktikumsinstitution, die vertiefte
+Bearbeitung von erkannten Zusammenhängen und Problemfeldern. [Fassung vom 28. 6. 2010]
+3 Die Fachmittelschule gibt verbindliche Termine für einzelne Arbeitsschritte im Zusammenhang mit der
 
-Darstellung eines Fallbeispiels und die Bearbeitung von erkannten Zusammenhängen und Problemfeldern.
-3 Die Bewertung erfolgt durch die Fachmittelschule unter Einbezug der Praktikumsanbieter oder einer
+Fachmaturitätsarbeit vor. [Fassung vom 28. 6. 2010]
+4 Nicht Einhalten von Terminen wird bei der Beurteilung des Teilbereichs Arbeitsprozess berücksichtigt.
 
-Expertin bzw. eines Experten.
-4 Eine als ungenügend bewertete Fachmaturitätsarbeit kann innert vier Wochen nachgebessert werden.
+Im Wiederholungsfall kann die FMS-Leitung den Ausschluss aus dem Fachmaturitätsmodul verfügen.
+[Fassung vom 28. 6. 2010]
+5 Die Bewertung erfolgt durch die FMS-Betreuungsperson und eine Expertin bzw. einen Experten der
 
-Die nachgebesserte Arbeit kann maximal mit der Note 4 bewertet werden. [Fassung vom 12. 1. 2009]
-5 Die Schulen bewahren die schriftliche Fachmaturitätsarbeit während mindestens zehn Jahren auf.
+KPFMS. [Fassung vom 28. 6. 2010]
+6 Eine als ungenügend bewertete Fachmaturitätsarbeit kann innert vier Wochen nachgebessert werden.
 
-[Entspricht dem bisherigen Absatz 4]
+Die nachgebesserte Arbeit kann maximal mit der Note 4 bewertet werden. [Absatz 6 entspricht dem
+bisherigen Absatz 4]
+7 Die Schulen bewahren die schriftliche Fachmaturitätsarbeit während mindestens zehn Jahren auf.
+
+[Absatz 7 entspricht dem bisherigen Absatz 5]
+8 Die Fachmittelschule eröffnet die Bewertung der Fachmaturitätsarbeit mit einer Verfügung. [Eingefügt am
+
+28. 6. 2010]
 
 3.3 Fachmittelschulausweis- und Fachmaturitätsprüfungen
 Art. 98
@@ -1410,6 +1461,7 @@ und bezahlen gleichzeitig die Prüfungsgebühr. [Fassung vom 12. 1. 2009]
 zurückerstattet.
 Art. 100
 Zulassung zur Prüfung
+
 Zur Prüfung wird zugelassen, wer
 a
 
@@ -1455,7 +1507,6 @@ ist auf klaren sprachlichen Ausdruck der Kandidatinnen und Kandidaten zu achten.
 3 Die Prüfung erstreckt sich schwergewichtig auf das Unterrichtspensum der zwei letzten Schuljahre.
 
 Umfang und Schwerpunkte für die einzelnen Fächer werden in den Weisungen der KPFMS zum
-
 Prüfungsablauf und Prüfungsumfang festgelegt.
 4 Besteht ein Prüfungsfach aus mehreren Teilfächern, sind bei der Prüfung und Bewertung alle Teilfächer
 
@@ -1505,6 +1556,7 @@ Lernbereiche beider Berufsfelder einzeln als FMS-Ausweisfach.
 Art. 104
 Prüfungsfächer
 1 Die Prüfungsfächer, Prüfungsart und Prüfungsdauer finden sich in Anhang 9.
+
 2 Stehen zwei Fächer zur Auswahl, erfolgt die Wahl durch die Schülerin oder den Schüler.
 
 Art. 105
@@ -1542,9 +1594,11 @@ c
 für besonders begabte Schülerinnen und Schüler sinngemäss zu Artikel 60 Absätze 2 und 3
 sowie Artikel 94 Absatz 4.
 
-2 Entsprechende Gesuche sind über die Schulleitung der Präsidentin oder dem Präsidenten der KPFMS
+2 Entsprechende Gesuche sind der Präsidentin oder dem Präsidenten der KPFMS mit einer
 
-in der Regel spätestens zwei Jahre vor Prüfungsbeginn einzureichen.
+Stellungnahme der Schulleitung in der Regel spätestens zwei Jahre vor Prüfungsbeginn einzureichen.
+[Fassung vom 28. 6. 2010]
+
 Art. 108
 Erfahrungs- und Prüfungsnoten
 1 Für jedes FMS-Ausweisfach wird eine Erfahrungsnote ermittelt. Diese ist das ungerundete arithmetische
@@ -1571,6 +1625,7 @@ FMS-Ausweisnoten
 
 arithmetische Mittel aus der Erfahrungs- und Prüfungsnote. X,25 und X,75 werden aufgerundet.
 2 Die FMS-Ausweisnote für die selbstständige Arbeit ist die Note gemäss Artikel 109.
+
 3 Die FMS-Ausweisnote in den übrigen Fachmittelschulausweisfächern ist die auf die nächstliegende
 
 ganze oder halbe Zahl gerundete Erfahrungsnote. X,25 und X,75 werden aufgerundet.
@@ -1579,7 +1634,8 @@ Bestehensnorm
 Die Abschlussprüfung ist bestanden, wenn
 a
 
-der Durchschnitt aller FMS-Ausweisnoten mindestens 4,0 beträgt,
+der ungerundete Durchschnitt aller FMS-Ausweisnoten mindestens 4 beträgt, [Fassung vom 28. 6.
+2010]
 
 b
 
@@ -1604,13 +1660,15 @@ Fachmittelschulausweis
 
 Konferenz der kantonalen Erziehungsdirektoren vom 12. Juni 2003 über die Anerkennung der Abschlüsse
 von Fachmittelschulen [BSG 439.181.10] aus.
-2 Der Ausweis wird von der Präsidentin oder dem Präsidenten der KPFMS sowie dem für die
+2 Der Fachmittelschulausweis wird von der Erziehungsdirektorin oder dem Erziehungsdirektor, von der
 
-Fachmittelschulbildungsgänge verantwortlichen Schulleitungsmitglied unterschrieben.
+Präsidentin oder dem Präsidenten der KPFMS sowie dem für die Fachmittelschulbildungsgänge
+verantwortlichen Schulleitungsmitglied unterschrieben. [Fassung vom 28. 6. 2010]
+3 Abhanden gekommene Fachmittelschulausweise werden durch ein Duplikat mit Unterschrift des
+
+Vorstehers der Abteilung Mittelschulen ersetzt. [Eingefügt am 28. 6. 2010]
 Art. 114
-
-Aufbewahrung der selbstständigen Arbeiten
-Die Schulen bewahren die selbstständigen Arbeiten mindestens während zehn Jahren auf.
+... [Aufgehoben am 28. 6. 2010]
 3.3.2 Fachmaturitätsprüfungen
 Art. 115
 Anmeldung
@@ -1631,20 +1689,23 @@ Prüfung
 
 dargelegten Position.
 2 Die Prüfung erfolgt mündlich und dauert 30 Minuten.
+
 3 Bewertet werden insbesondere die Klarheit der Präsentation und der Darstellung der Zusammenhänge
 
 und Problemfelder sowie die Argumentation bei der Verteidigung der eigenen Position.
 Art. 118
 Zuständigkeit
 1 Die KPFMS trägt die Gesamtverantwortung für die Prüfung.
-2 Die Prüfung wird von einer Lehrkraft der Schule in Anwesenheit einer Expertin oder eines Experten
+2 Die Prüfung wird von der FMS-Betreuungsperson in Anwesenheit einer Expertin oder eines Experten
 
-abgenommen. Eine Vertreterin oder ein Vertreter des Praktikumsbetriebs darf der Prüfung beiwohnen.
-Expertin bzw. Experte sowie Vertreterin oder Vertreter des Praktikumsbetriebs sind berechtigt, im Rahmen
-der Prüfungszeit zusätzlich zu prüfen.
-3 Die Expertin oder der Experte stellt durch geeignete Massnahmen sicher, dass der Ablauf der Prüfung in
+der KPFMS abgenommen. Die Expertin bzw. der Experte ist berechtigt, im Rahmen der Prüfungszeit
+zusätzlich zu prüfen. [Fassung vom 28. 6. 2010]
+3 Die Bewertung erfolgt durch die FMS-Betreuungsperson und die Expertin bzw. den Experten. [Fassung
 
-einem Beschwerdefall dargelegt werden kann.
+vom 28. 6. 2010]
+4 Die Expertin oder der Experte stellt durch geeignete Massnahmen sicher, dass der Ablauf der Prüfung in
+
+einem Beschwerdefall dargelegt werden kann. [Absatz 4 entspricht dem bisherigen Absatz 3]
 Art. 119
 Bestehensnorm und Note der Fachmaturitätsarbeit
 1 Die Prüfung ist bestanden, wenn sie mindestens als genügend bewertet wurde.
@@ -1666,18 +1727,21 @@ Prüfungsergebnis nach den Bestimmungen dieser Verordnung zustande gekommen sind
 Rechtsmittelbelehrung.
 Art. 121
 Fachmaturitätszeugnis
-
 1 Die Schule stellt das Fachmaturitätszeugnis nach Artikel 18 des Reglements der Schweizerischen
 
 Konferenz der kantonalen Erziehungsdirektoren vom 12. Juni 2003 über die Anerkennung der Abschlüsse
 von Fachmittelschulen aus.
-2 Der Ausweis wird von der Präsidentin oder dem Präsidenten der KPFMS sowie dem für die
+2 Das Fachmaturitätszeugnis wird von der Erziehungsdirektorin oder dem Erziehungsdirektor, von der
 
-Fachmittelschulbildungsgänge verantwortlichen Schulleitungsmitglied unterschrieben.
+Präsidentin oder dem Präsidenten der KPFMS sowie dem für die Fachmittelschulbildungsgänge
+verantwortlichen Schulleitungsmitglied unterschrieben. [Fassung vom 28. 6. 2010]
 3 Für das Berufsfeld Soziale Arbeit wird das Fachmaturitätszeugnis erst ausgehändigt, wenn die
 
 Kandidatin oder der Kandidat zusätzlich zu Artikel 90 eine Arbeitswelterfahrung von 32 Wochen Dauer
 nachweist.
+4 Abhanden gekommene Fachmaturitätszeugnisse werden durch ein Duplikat mit Unterschrift des
+
+Vorstehers der Abteilung Mittelschulen ersetzt. [Eingefügt am 28. 6. 2010]
 4. Weitere allgemein bildende Bildungsgänge mit anerkannten Abschlüssen der Sekundarstufe II
 und spezielle Bildungsgänge, die auf den Eintritt in bestimmte Hochschulstudiengänge vorbereiten
 4.1 Passerelle Berufsmaturität – universitäre Hochschule
@@ -1686,6 +1750,7 @@ Aufnahmebedingung
 In den Vorbereitungskurs auf die Ergänzungsprüfung werden nur Studierende mit
 Berufsmaturitätsausweis aufgenommen.
 Art. 123
+
 Anmeldung, Schulgeld
 1 Die Kandidatinnen und Kandidaten für die kantonalen Bildungsgänge melden sich auf besonderem
 
@@ -1733,7 +1798,6 @@ Aufnahmeverfahren
 
 Direktionsverordnung vom 6. April 2006 über die Berufsbildung, die Weiterbildung und die Berufsberatung
 (BerDV) [BSG 435.111.1].
-
 2 Für das Aufnahmeverfahren in Vorbereitungskurse im Bereich Musik findet eine Abklärung statt, ob das
 
 Potenzial für ein Hochschulstudium vorhanden ist.
@@ -1750,6 +1814,7 @@ Unterrichtsfreie Schulhalbtage
 Die Schulleitung kann maximal vier unterrichtsfreie Schulhalbtage pro Schuljahr bestimmen, um in
 besonderen Fällen schulorganisatorisch sinnvolle Lösungen zu treffen. Der Bildungserfolg darf dadurch
 nicht gefährdet werden.
+
 Art. 130
 Umteilungen von Schülerinnen und Schülern
 Liegen für einen Schulungsort mehr Anmeldungen vor als Plätze verfügbar sind, so werden in erster Linie
@@ -1891,7 +1956,6 @@ für die Übernahme spezieller Verpflichtungen im Auftrag der Schule.
 4 Die Schulleitung entscheidet.
 
 Art. 136
-
 Folgen bei unentschuldigten und nicht begründeten Absenzen
 1 Nicht begründete oder der Klassenlehrkraft nicht ordnungsgemäss gemeldete Absenzen gelten als
 
@@ -1905,7 +1969,7 @@ Für spezifisch auf die Bedürfnisse Erwachsener ausgerichtete Bildungsgänge un
 Kapitel 4 gelten Artikel 134 und Artikel 135 sinngemäss.
 6. Finanzierung der kantonalen Bildungsangebote
 6.1 Finanzierung von Mensen und Internaten
-Art. 138
+Art. 138 [Fassung vom 28. 6. 2010]
 Mensen
 1 Zum Entscheid, ob eine Mensa kostendeckend geführt werden kann, werden folgende Kennzahlen
 
@@ -1916,12 +1980,19 @@ Warenaufwand im Verhältnis zum Umsatz und
 
 b
 
-Personalaufwand im Verhältnis zum Umsatz.
+Personalaufwand im Verhältnis zum Umsatz und
 
-2 Die Werte der Kennzahlen orientieren sich am Durchschnitt. Besonderheiten können berücksichtigt
+c
 
-werden.
-3 Bei Internaten müssen die direkten Kosten (ohne Mietwert) gedeckt sein.
+Aufwand Unternehmungsführung und Unternehmensgewinn im Verhältnis zum Umsatz.
+
+2 Die Werte der Kennzahlen müssen in den branchenüblichen Bandbreiten liegen. Lokale Besonderheiten
+
+können berücksichtigt werden.
+3 Die Berechnung des Kostendeckungsgrades ist gemäss einem vorgegebenen Kalkulationsschema
+
+einzureichen.
+4 Bei Internaten müssen die direkten Kosten (ohne Mietwert) gedeckt sein.
 
 6.2 Entschädigungen und Spesen
 Art. 139
@@ -1971,7 +2042,6 @@ Entschädigung von 900 Franken pro Jahr ausgerichtet.
 
 sich nach der Verordnung über die Taggelder und die Reiseentschädigung der Mitglieder staatlicher
 Kommissionen.
-
 Art. 141
 Entschädigung für Maturitätsprüfungen-, FMS-Ausweisprüfungen und Fachmaturitätsprüfungen
 1 Die Entschädigung der Expertinnen und Experten beträgt pro zweistündige Prüfung zwölf Franken, pro
@@ -1989,6 +2059,7 @@ Fachmaturitätsprüfung beträgt pauschal 150 Franken pro Kandidatin oder Kandid
 4 Für den Ersatz der Spesen gelten die Bestimmungen für das Kantonspersonal.
 
 Art. 142
+
 Entschädigung für Schlusssitzung und Besprechungen
 1 Die Entschädigung der Expertinnen und Experten für die Teilnahme an der Schlusssitzung oder an
 
@@ -2029,7 +2100,6 @@ Ausbildungsjahr) teilgenommen haben, erfolgt für die Primen des Schuljahrs 2008
 Semesters eine Promotion nach den bisherigen Bestimmungen, und im letzten Zeugnis des gymnasialen
 Bildungsgangs wird in den Promotionsfächern die Leistung im ganzen letzten Ausbildungsjahr bewertet.
 Art. 148 [Fassung vom 12. 1. 2009]
-
 Abschlussprüfungen
 1 Wer einen gymnasialen Bildungsgang nach bisherigem Recht begonnen hat, schliesst diesen nach
 
@@ -2114,18 +2184,19 @@ Ausbildungsjahrs
 «Zeugnis
 ungenügend»
 
-«Zeugnis ungenügend»
-
 Übrige Semester
-
-«Zeugnis genügend,
-promoviert»
 
 «Zeugnis ungenügend, «Zeugnis ungenügend,
 nächste Promotion
 nicht promoviert» [wenn
 bereits ein Ausbildungsjahr
 gefährdet»
+
+«Zeugnis genügend,
+promoviert»
+
+«Zeugnis ungenügend»
+
 gemäss Artikel 13 wiederholt
 worden ist: «Zeugnis
 ungenügend, Austritt»]
@@ -2147,12 +2218,13 @@ gemäss Artikel 56 oder
 
 Zeugnis unvollständig
 «Zeugnis unvollständig, Austritt»
+
 Anhang 2
 Einzelheiten zum Empfehlungsverfahren für den Besuch des gymnasialen Unterrichts im 9.
 Schuljahr (Artikel 17)
 1. Allgemeines
-Die Beurteilung der Eignung für den Besuch des gymnasialen Unter¬richts im 9. Schuljahr richtet sich
-nach folgenden Grundsätzen:
+Die Beurteilung der Eignung für den Besuch des gymnasialen Unterrichts im 9. Schuljahr richtet sich nach
+folgenden Grundsätzen:
 a
 
 Massgebend für die Beurteilung sind die Sachkompetenz sowie das Arbeits- und Lernverhalten
@@ -2219,7 +2291,6 @@ Empfehlung im Bereich Arbeits- und Lernverhalten werden pro Fach die sechs Einze
 berücksichtigt.
 Für eine Gesamtbewertung «Empfohlen» sind mindestens vier Teilbewertungen «Empfohlen» nötig.
 Die Empfehlung im jeweiligen Fach ist auf dem Beurteilungsbogen festzuhalten.
-
 4. Ermittlung des Antrags zur Aufnahme in den gymnasialen Unterricht
 Die Ermittlung des Antrags stützt sich auf die Einzelempfehlungen in den Bereichen Sachkompetenz sowie
 Arbeits- und Lernverhalten. Die Empfehlungen bezüglich Sachkompetenz sowie Arbeits- und
@@ -2286,9 +2357,9 @@ Problemlöseverhalten)
 2. Aufnahmebedingungen
 Aus der Prüfung ergeben sich vier Noten. Wer mindestens 16 Punkte erreicht und nicht mehr als zwei
 Noten unter 4 aufweist, wird in den gymnasialen Bildungsgang aufgenommen.
-3. Prüfungspensen [Fassung vom 12. 1. 2009]
-Die Prüfungspensen richten sich nach dem Lehrplan der Volksschule Primarstufe und Sekundarstufe I. Sie
-werden jährlich publiziert.
+3. Prüfungspensen [Fassung vom 28. 6. 2010]
+Die Prüfungspensen richten sich nach dem Lehrplan der Volksschule Primarstufe und Sekundarstufe I und
+orientieren sich an den Anforderungen des Sekundarschulniveaus. Sie werden jährlich publiziert.
 Prüfungspensen, die berücksichtigen, dass die Ziele und Inhalte des Lehrplans für das 8. Schuljahr zum
 Zeitpunkt der Prüfung erst zur Hälfte erarbeitet wurden, werden erlassen
 –
@@ -2302,7 +2373,8 @@ Referenzalter liegt, und
 
 –
 
-für Schülerinnen und Schüler aus spezifisch-strukturierten Ausbildungsgängen für Hochbegabte.
+für Schülerinnen und Schüler aus spezifisch-strukturierten Ausbildungsgängen innerhalb der
+obligatorischen Schulzeit für Hochbegabte.
 
 Prüfungspensen, die berücksichtigen, dass die Ziele und Inhalte des Lehrplans für das 9. Schuljahr zum
 Zeitpunkt der Prüfung mindestens zur Hälfte erarbeitet wurden, werden erlassen
@@ -2410,9 +2482,6 @@ werden.]
 1
 
 Erstsprache (Französisch) 120 Min.
-
-15 Min.
-
 [Kandidatinnen und
 Kandidaten mit geringen
 Französischkenntnissen
@@ -2424,6 +2493,8 @@ geprüft werden sollen, wobei
 die Beurteilung die Dauer des
 Unterrichts in der Erstsprache
 berücksichtigt.]
+
+15 Min.
 
 2
 
@@ -2479,7 +2550,7 @@ schriftlichen und mündlichen Prüfungen ergeben sich sechs Noten. Wer mit den s
 zuzüglich von zwei Punkten bei gesprochener Empfehlung mindestens 26 Punkte erreicht, wird
 aufgenommen.
 4. Prüfungspensen
-Die Prüfungspensen richten sich nach dem «plan d’études pour les écoles secondaires de langue
+Die Prüfungspensen richten sich nach dem «plan d'études pour les écoles secondaires de langue
 française» und entsprechen den Anforderungen von Niveau A. Sie werden jährlich publiziert.
 Die Prüfungspensen berücksichtigen, dass die Ziele und Inhalte des Lehrplans für das 9. Schuljahr zum
 Zeitpunkt der Prüfung erst zur Hälfte bearbeitet wurden.
@@ -2563,7 +2634,7 @@ Wer in den Prüfungen mit den Noten in den vier Prüfungsfächern mindestens 16 
 aufgenommen.
 3. Prüfungspensen
 Die Prüfungspensen richten sich im deutschsprachigen Kantonsteil nach dem Lehrplan gymnasialer
-Bildungsgang 9. bis 12. Schuljahr, im französischsprachigen Kantonsteil nach dem Plan d’études cantonal
+Bildungsgang 9. bis 12. Schuljahr, im französischsprachigen Kantonsteil nach dem Plan d'études cantonal
 francophone pour la formation gymnasiale. Sie umfassen den Stoff bis und mit 10. Schuljahr.
 Anhang 6
 Prüfungsverfahren für Aufnahme und Promotionen im gymnasialen Bildungsgang, der spezifisch
@@ -3381,8 +3452,10 @@ Pädagogik
 
 Vorbehalten bleiben Sonderregelungen für die Prüfungen gemäss Artikel 107.
 Anhang 10
-27.52008 V
+27.5.2008 DV
 BAG 08–65, in Kraft am 1. 8. 2008
 Änderungen
-12.1.2009 V
+12.1.2009 DV
 BAG 09–16, in Kraft am 1. 3. 2009
+28.6.2010 DV
+BAG 10–59, in Kraft am 1. 8. 2010
