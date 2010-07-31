@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/228"
 title: "Ordinanza del 5 aprile 2006 sulle finanze della Confederazione (OFC)"
 short: "OFC"
 lang: "it"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20100201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20100201-it-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20100801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle finanze della Confederazione
 611.01
 
 (OFC)
-del 5 aprile 2006 (Stato 1° febbraio 2010)
+del 5 aprile 2006 (Stato 1° agosto 2010)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 7 ottobre 20051 sulle finanze della Confederazione (LFC),
@@ -1509,12 +1509,13 @@ dipartimenti possono demandare la competenza a servizi subordinati.
 questa non è più realizzabile, sull’utilizzazione dei mezzi finanziari decide il servizio competente per l’accettazione.
 
 Sezione 4:17 Consuntivo consolidato
-Art. 64a
+Art. 64a18
 
 Eccezioni al consolidamento
 (art. 55 cpv. 2 lett. a LFC)
 
-La Cassa pensioni della Confederazione PUBLICA non è inclusa nella presentazione del consuntivo consolidato.
+La Cassa pensioni della Confederazione PUBLICA e la corporazione Svizzera
+Turismo non sono incluse nella presentazione del consuntivo consolidato.
 Art. 64b
 
 Principi della presentazione dei conti
@@ -1552,10 +1553,13 @@ L’Amministrazione delle finanze prepara per il Consiglio federale il rapporto 
 consuntivo consolidato e ne disciplina i dettagli mediante istruzioni.
 
 17
+18
 
 22
 
 Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Nuovo testo giusta il n. 7 dell'all. 3 all'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
 
 Finanze della Confederazione. O
 
@@ -1603,7 +1607,7 @@ Termini di pagamento e diffide
 (art. 57 LFC)
 
 I termini di pagamento e le diffide sono retti dall’articolo 12 capoversi 2–4
-dell’ordinanza generale dell’8 settembre 200418 sugli emolumenti.
+dell’ordinanza generale dell’8 settembre 200419 sugli emolumenti.
 Art. 68
 
 Servizio centrale d’incasso
@@ -1615,7 +1619,7 @@ re all’esazione dei crediti in via giudiziaria e alla realizzazione di attesta
 di beni. Essa può autorizzare altre unità amministrative a svolgere questi compiti nel
 loro settore.
 
-18
+19
 
 RS 172.041.1
 
@@ -1662,7 +1666,7 @@ Confederazione.
 
 collocati presso la Confederazione, sempre che non siano già stabiliti in leggi, ordinanze o contratti. Al riguardo, tiene conto della situazione del mercato, come anche
 del tipo e della durata degli averi.
-Art. 70a19
+Art. 70a20
 
 Rischi di cambio
 (art. 60 LFC)
@@ -1672,7 +1676,7 @@ Rischi di cambio
 estera, di regola l’Amministrazione delle finanze garantisce il rischio di cambio
 qualora:
 
-19
+20
 
 24
 
@@ -1793,7 +1797,7 @@ e.
 
 per il sistema di controllo interno (art. 36 cpv. 2);
 
-f.20 i limiti di tolleranza, le esigenze tecniche relative all’approvazione e
+f.21 i limiti di tolleranza, le esigenze tecniche relative all’approvazione e
 all’autorizzazione per via elettronica (art. 37 cpv. 3 e 37b);
 g.
 
@@ -1813,7 +1817,7 @@ j.
 
 per l’assunzione del rischio e la liquidazione dei danni (art. 50 cpv. 3);
 
-k.21 la conclusione di contratti di leasing (art. 52 cpv. 2) e la collaborazione con
+k.22 la conclusione di contratti di leasing (art. 52 cpv. 2) e la collaborazione con
 privati (art. 52a cpv. 2);
 l.
 
@@ -1829,7 +1833,7 @@ o.
 
 per la pubblicazione nell’allegato al conto annuale (art. 60);
 
-bis 22
+bis 23
 
 o .
 
@@ -1839,12 +1843,12 @@ p.
 
 per l’incasso e l’esecuzione forzata (art. 67–69);
 
-q. 23 la garanzia dei rischi di cambio (art. 70a).
+q. 24 la garanzia dei rischi di cambio (art. 70a).
 
-20
 21
 22
 23
+24
 
 26
 
@@ -1863,21 +1867,17 @@ Art. 76
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’11 giugno 199024 sulle finanze della Confederazione è abrogata.
+L’ordinanza dell’11 giugno 199025 sulle finanze della Confederazione è abrogata.
 Art. 77
 
 Modifica del diritto vigente
 
-L’ordinanza del 25 novembre 199825 sull’organizzazione del Governo e dell’Amministrazione è modificata come segue:
-Art. 7 cpv. 3
-Abrogato
-Art. 33
-…
+...26
 Art. 78
 
 Disposizione transitoria
 
-L’ordinanza dell’11 giugno 199026 sulle finanze della Confederazione continua ad
+L’ordinanza dell’11 giugno 199027 sulle finanze della Confederazione continua ad
 applicarsi:
 a.
 
@@ -1893,13 +1893,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2006.
 
-24
 25
 26
+27
 
 [RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
 2000 198 art. 32 n. 1, 2001 267 art. 33 n. 2, 2003 537, 2004 4471 art. 15]
-RS 172.010.1. La modifica qui appresso é stata inserita nell’O menzionata.
+La modifica può essere consultata alla RU 2006 1295.
 [RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
 2000 198 art. 32 n. 1, 2001 267 art. 33 n. 2, 2003 537, 2004 4471 art. 15]
 
@@ -1909,7 +1909,7 @@ Attivi
 
 28
 
-27
+28
 
 109
 
@@ -2060,7 +2060,7 @@ investimenti
 
 Conto degli investimenti
 
-Allegato 127
+Allegato 128
 (art. 33)
 
 611.01
@@ -2187,7 +2187,7 @@ Conto degli investimenti
 
 Gestione finanziaria
 
-Allegato 228
+Allegato 229
 (art. 53 cpv. 2)
 
 Deroghe del conto della Confederazione agli IPSAS
@@ -2270,7 +2270,7 @@ secondo il principio della conformità temporale (Accrual Accounting).
 18.1 I dati sui settori di compiti si
 basano sull’ottica di finanziamento.
 
-28
+29
 
 30
 
@@ -2342,7 +2342,7 @@ finanziari in generale
 
 Direttive del 14 dicembre
 1994 della Commissione
-federale delle banche29 concernenti le prescrizioni
+federale delle banche30 concernenti le prescrizioni
 sull’allestimento dei conti
 articoli 23–27 OBCR (PACCFB)
 
@@ -2356,7 +2356,7 @@ Numero 23b PAC-CFB
 
 31 dicembre 1996
 
-29
+30
 
 Ora: Autorità federale di vigilanza sui mercati finanziari.
 
@@ -2386,7 +2386,7 @@ patrimoniali immateriali
 
 Finanze della Confederazione. O
 
-Allegato 330
+Allegato 331
 (art. 64c cpv. 2)
 
 Deroghe del consuntivo consolidato della Confederazione
@@ -2449,7 +2449,7 @@ nel consolidamento secondo il
 metodo equity (capitale proprio
 proporzionale).
 
-30
+31
 
 Introdotto dal n. II cpv. 2 dell’O del 5 dic. 2008 (RU 2008 6455). Aggiornato dal n. I
 dell'O del 20 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 445).
@@ -2546,10 +2546,10 @@ Norma di riferimento
 Valutazione degli strumenti
 finanziari in generale
 
-Direttive del 14 dicembre
 25 marzo 2004
+Direttive del 14 dicembre
 1994 della Commissione
-federale delle banche31 concernenti le prescrizioni
+federale delle banche32 concernenti le prescrizioni
 sull’allestimento dei conti
 articoli 23–27 OBCR (PACCFB).
 1° gennaio 2005
@@ -2574,7 +2574,7 @@ International Accounting
 Standards (IAS) 38, valori
 patrimoniali immateriali
 
-31
+32
 
 Stato
 
