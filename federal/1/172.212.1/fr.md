@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordonnance du 28 juin 2000 sur l'organisation du Département fédéral de l'intérieur (Org DFI)"
 short: "Org DFI"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20100101-fr-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20100801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral de l’intérieur
 (Org DFI)
-du 28 juin 2000 (Etat le 1er janvier 2010)
+du 28 juin 2000 (Etat le 1er août 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -163,10 +163,10 @@ Commission fédérale contre le racisme;
 2
 
 Introduit par le ch. 2 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour
-les handicapés, en vigueur depuis le 1er janv. 2004 (RS 151.31).
+les handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4501).
 Nouvelle teneur selon l'art. 13 al. 2 de l'O du 14 oct. 2009 sur les projets en faveur des
 droits de l'homme et de la lutte contre le racisme, en vigueur depuis le 1er janv. 2010
-(RS 151.21).
+(RO 2009 5327).
 
 Organisation du Département fédéral de l’intérieur
 
@@ -228,8 +228,7 @@ b.
 encourager et garantir l’égalité entre les sexes dans tous les domaines de la
 vie.
 
-Introduit par le ch. 2 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité
-pour les handicapés, en vigueur depuis le 1er janv. 2004 (RS 151.31).
+Introduit par le ch. 2 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour les handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4501).
 RS 151.3
 RS 151.31
 
@@ -398,7 +397,7 @@ compétente pour les domaines météorologique et climatologique.
 11
 
 Nouvelle teneur selon l’art. 28 de l’O du 13 avril 2005 sur le transfert des biens culturels,
-en vigueur depuis le 1er juin 2005 (RS 444.11).
+en vigueur depuis le 1er juin 2005 (RO 2005 1883).
 Abrogée par le ch. I de l’O du 10 déc. 2004 (RO 2004 5255).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
@@ -713,9 +712,10 @@ recherche;
 
 Abrogé par le ch. 3 de l’annexe à l’O du 27 avril 2005, avec effet au 1er juillet 2005
 (RO 2005 2885).
-Abrogé par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4123).
-Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
+Abrogé par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005
 (RO 2004 4123).
+Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4123).
 
 9
 
@@ -804,19 +804,100 @@ Le domaine des EPF participe à la politique fédérale de l’enseignement sup�
 la recherche et de la technologie.
 Art. 16a27
 
+Domaine des écoles polytechniques fédérales
+
+Les tâches et l’organisation du domaine des écoles polytechniques fédérales
+(domaine des EPF) sont régies par la loi du 4 octobre 1991 sur les EPF28 et par
+l’ordonnance du 19 novembre 2003 sur le domaine des EPF29.
+Art. 16b30
+
+Ecole polytechnique fédérale de Zurich et
+Ecole polytechnique fédérale de Lausanne
+
+Les tâches et l’organisation de l’Ecole polytechnique fédérale de Zurich (EPFZ) et
+de l’Ecole polytechnique fédérale de Lausanne (EPFL) sont régies par la loi du
+4 octobre 1991 sur les EPF31 et par les ordonnances édictées par le Conseil des EPF
+en exécution de cette loi.
+Art. 16c32
+
+Etablissements de recherche du domaine des EPF
+
+Les tâches et l’organisation des quatre établissements de recherche du domaine des
+EPF ci-après sont régies par la loi du 4 octobre 1991 sur les EPF33 et par les ordonnances édictées par le Conseil des EPF en exécution de cette loi:
+
+25
+26
+27
+
+28
+29
+30
+31
+32
+33
+
+a.
+
+Institut Paul Scherrer (PSI);
+
+b.
+
+Institut fédéral de recherches sur la forêt, la neige et le paysage (WSL);
+
+Abrogés par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005
+(RO 2004 4123).
+Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 19 nov. 2003 sur le domaine des
+EPF, en vigueur depuis le 1er janv. 2004 (RO 2004 305).
+Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse
+des produits thérapeutiques (RO 2001 3025). Nouvelle teneur selon le ch. 4 de l'annexe 3
+à l'O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+RS 414.110
+RS 414.110.3
+Introduit par le ch. 4 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le 1er août
+2010 (RO 2010 3175).
+RS 414.110
+Introduit par le ch. 4 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le 1er août
+2010 (RO 2010 3175).
+RS 414.110
+
+11
+
+172.212.1
+
+Chancellerie fédérale et départements
+
+c.
+
+Laboratoire fédéral d’essai des matériaux et de recherche (EMPA);
+
+d.
+
+Institut fédéral pour l’aménagement, l’épuration et la protection des eaux
+(EAWAG).
+
+Art. 16d34
+
+Musée national suisse
+
+Les tâches et l’organisation du Musée national suisse (MNS) sont régies par la loi du
+12 juin 2009 sur les musées et les collections35.
+Art. 16e36
+
+Fondation Pro Helvetia
+
+1 Les tâches et l’organisation de la fondation Pro Helvetia sont régies par la loi
+
+fédérale du 17 décembre 1965 concernant la fondation Pro Helvetia37.
+2 Le personnel de la fondation Pro Helvetia est engagé sur la base d’un contrat
+
+soumis au code des obligations38.
+Art. 16f39
+
 Swissmedic, Institut suisse des produits thérapeutiques
 
-1 Swissmedic,
-
-Institut suisse des produits thérapeutiques (institut), est l’autorité
-chargée de l’autorisation de mise sur le marché, du contrôle de la fabrication et de la
-qualité ainsi que de la surveillance du marché des produits thérapeutiques. L’institut
-est subordonné au département.
-
-2 Les tâches, le mandat et le contrat de prestations, l’organisation et les compétences
-
-de l’institut sont régis par la loi du 15 décembre 2000 sur les produits thérapeutiques28 et par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut
-suisse des produits thérapeutiques29.
+Les tâches et l’organisation de Swissmedic, Institut suisse des produits thérapeutiques, sont régies par la loi du 15 décembre 2000 sur les produits thérapeutiques40 et
+par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut suisse des
+produits thérapeutiques41.
 
 Chapitre 4
 
@@ -832,63 +913,56 @@ Art. 18
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et
-hommes30 est abrogée.
-Art. 19
+hommes42 est abrogée.
 
-Modification du droit en vigueur
+34
+35
+36
+37
+38
+39
+40
+41
+42
 
-Les actes législatifs ci-dessous sont modifiés comme suit:
+12
 
-25
-26
-27
-28
-29
-30
-
-Abrogés par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4123).
-Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 19 nov. 2003 sur le domaine des
-EPF, en vigueur depuis le 1er janv. 2004 (RS 414.110.3).
-Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse
-des produits thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.216).
+Introduit par le ch. 4 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le 1er août
+2010 (RO 2010 3175).
+RS 432.30
+Introduit par le ch. 4 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le 1er août
+2010 (RO 2010 3175).
+RS 447.1
+RS 220
+Introduit par le ch. 4 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le 1er août
+2010 (RO 2010 3175).
 RS 812.21
 RS 812.216
 [RO 1988 408]
 
-11
+Organisation du Département fédéral de l’intérieur
+
+Art. 19
 
 172.212.1
 
-Chancellerie fédérale et départements
+Modification du droit en vigueur
 
-1. Ordonnance du 9 mai 1979 réglant les tâches des départements,
-des groupements et des offices31
-Section 3 (art. 4 et 5)
-Abrogée
-2. Ordonnance du 28 mars 1990 sur la délégation de compétences32
-Section 2 (art. 5 à 8)
-Abrogée
-3. Ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et
-de l’administration33
-Annexe
-…
+...43
 Art. 20
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2000.
 
-31
+43
 
-32
-33
+Les modifications peuvent être consultées au RO 2000 1837.
 
-12
+13
 
-[RO 1979 684, 1983 1051, 1990 606 art. 30 ch. 1 1535 1611, 1992 2 art. 2 let. b 366
-art. 31 al. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 al. 2, 2000 243 annexe ch. 3 291
-annexe ch. II 2 330 art. 18 al. 2 1239 art. 12 ch. 1 1837 art. 19 ch. 1. RO 2001 267 art. 32
-let. a]
-[RO 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 al. 3, 2000 243 annexe ch. 4
-291 annexe ch. II 3 1239 art. 12 ch. 2 1837 art. 19 ch. 2. RO 2001 267 art. 32 let.c]
-RS 172.010.1. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
+172.212.1
+
+14
+
+Chancellerie fédérale et départements

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordinanza del 28 giugno 2000 sull'organizzazione del Dipartimento federale dell'interno (OOrg-DFI)"
 short: "OOrg-DFI"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20100101-it-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20100801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Dipartimento federale dell’interno
 (OOrg-DFI)
-del 28 giugno 2000 (Stato 1° gennaio 2010)
+del 28 giugno 2000 (Stato 1° agosto 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale del
@@ -160,9 +160,9 @@ c.4
 gestione del Servizio per la lotta al razzismo e della segreteria della Commissione federale contro il razzismo.
 
 Introdotto dal n. 2 dell’all. 2 all’O del 19 nov. 2003 sui disabili, in vigore dal 1° gen. 2004
-(RS 151.31).
+(RU 2003 4501).
 Nuovo testo giusta l'art. 13 cpv. 2 dell'O del 14 ott. 2009 sui progetti in favore dei diritti
-umani e contro il razzismo, in vigore dal 1° gen. 2010 (RS 151.21).
+umani e contro il razzismo, in vigore dal 1° gen. 2010 (RU 2009 5327).
 
 Organizzazione del Dipartimento federale dell'interno
 
@@ -225,7 +225,7 @@ partecipa all’elaborazione di atti normativi federali, nella misura in cui son
 significativi per la parità;
 
 Introdotto dal n. 2 dell’all. 2 all’O del 19 nov. 2003 sui disabili, in vigore dal 1° gen. 2004
-(RS 151.31).
+(RU 2003 4501).
 RS 151.3
 RS 151.31
 
@@ -308,7 +308,7 @@ e.
 gestisce e sostiene istituzioni attive nella raccolta, cura, accesso e mediazione di beni culturali.
 RS 151.1
 Nuovo testo giusta l’art. 28 dell’O del 13 apr. 2005 sul trasferimento dei beni culturali,
-in vigore dal 1° giu. 2005 (RS 441.11).
+in vigore dal 1° giu. 2005 (RU 2010 2653).
 
 Organizzazione del Dipartimento federale dell'interno
 
@@ -767,33 +767,119 @@ Il settore dei politecnici federali (settore dei PF) partecipa alla preparazione
 politica della Confederazione in materia di scuole universitarie, ricerca e tecnologia.
 Art. 16a27
 
-Swissmedic, Istituto svizzero per gli agenti terapeutici
+Settore dei politecnici federali
 
-1 Lo Swissmedic, Istituto svizzero per gli agenti terapeutici (Istituto), è l’autorità
-
-competente per l’omologazione, la fabbricazione e il controllo della qualità nonché
-per la sorveglianza del mercato dei medicamenti. L’Istituto è subordinato al Dipartimento.
-
+I compiti e l’organizzazione del Settore dei politecnici federali (settore dei PF) sono
+disciplinati nella legge del 4 ottobre 199128 sui PF e nell’ordinanza del 19 novembre
+200329 sul settore dei PF.
 25
 26
 27
+
+28
+29
 
 10
 
 Abrogati dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4123).
 Nuovo testo giusta il n. II 3 dell’all. all’O del 19 nov. 2003 sul settore dei politecnici
-federali, in vigore dal 1° gen. 2004 (RS 414.110.3).
+federali, in vigore dal 1° gen. 2004 (RU 2004 305).
 Introdotto dall’art. 13 n. 2 dell’O del 28 set. 2001 concernente l’organizzazione
-dell’Istituto svizzero per gli agenti terapeutici, in vigore dal 1° gen. 2002 (RS 812.216).
+dell’Istituto svizzero per gli agenti terapeutici (RU 2001 3025). Nuovo testo giusta il n. 4
+dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+RS 414.110
+RS 414.110.3
 
 Organizzazione del Dipartimento federale dell'interno
 
+Art. 16b30
+
 172.212.1
 
-2 I compiti, il mandato di prestazioni e l’accordo di prestazione, l’organizzazione e
+Politecnico federale di Zurigo e Politecnico federale di Losanna
 
-le competenze dell’Istituto sono disciplinati nella legge del 15 dicembre 200028
-concernente gli agenti terapeutici e nell’ordinanza del 28 settembre 200129 sull’organizzazione dell’Istituto svizzero per gli agenti terapeutici.
+I compiti e l’organizzazione del Politecnico federale di Zurigo (PFZ) e del Politecnico federale di Losanna (PFL) sono disciplinati nella legge del 4 ottobre 199131 sui
+PF e nelle relative ordinanze emanate dal Consiglio dei PF.
+Art. 16c32
+
+Istituti di ricerca del settore dei PF
+
+I compiti e l’organizzazione dei quattro istituti di ricerca seguenti del settore dei PF
+sono disciplinati nella legge del 4 ottobre 199133 sui PF e nelle relative ordinanze
+emanate dal Consiglio dei PF:
+a.
+
+Istituto Paul Scherrer (PSI);
+
+b.
+
+Istituto federale di ricerca per la foresta, la neve e il paesaggio (WSL);
+
+c.
+
+Laboratorio federale di prova dei materiali e di ricerca (EMPA);
+
+d.
+
+Istituto federale per l’approvvigionamento, la depurazione e la protezione
+delle acque (EAWAG).
+
+Art. 16d34
+
+Museo nazionale svizzero
+
+I compiti e l’organizzazione del Museo nazionale svizzero (MNS) sono disciplinati
+nella legge del 12 giugno 200935 sui musei e le collezioni.
+Art. 16e36
+
+Fondazione «Pro Helvetia»
+
+1 I compiti e l’organizzazione della Fondazione «Pro Helvetia» sono disciplinati
+
+nella legge federale del 17 dicembre 196537 concernente la Fondazione «Pro Helvetia».
+2 Il personale della Fondazione «Pro Helvetia» è assunto secondo le disposizioni del
+
+Codice delle obbligazioni38.
+Art. 16f39
+
+Swissmedic, Istituto svizzero per gli agenti terapeutici
+
+I compiti e l’organizzazione di Swissmedic, Istituto svizzero per gli agenti terapeutici, sono disciplinati nella legge del 15 dicembre 200040 sugli agenti terapeutici e
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+
+Introdotto dal n. 4 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
+RS 414.110
+Introdotto dal n. 4 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
+RS 414.110
+Introdotto dal n. 4 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
+RS 432.30
+Introdotto dal n. 4 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
+RS 447.1
+RS 220
+Introdotto dal n. 4 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
+
+11
+
+172.212.1
+
+Cancelleria federale e Dipartimenti federali
+
+nell’ordinanza del 28 settembre 200141 concernente l’organizzazione dell’Istituto
+svizzero per gli agenti terapeutici.
 
 Capitolo 4: Disposizioni finali
 Art. 17
@@ -805,52 +891,27 @@ Art. 18
 
 Abrogazione del diritto vigente
 
-L’ordinanza istitutiva del 24 febbraio 198830 dell’Ufficio per l’uguaglianza fra
+L’ordinanza istitutiva del 24 febbraio 198842 dell’Ufficio per l’uguaglianza fra
 donna e uomo è abrogata.
 Art. 19
 
 Modifica del diritto vigente
 
-Gli atti legislativi qui di seguito sono modificati come segue:
-1. Ordinanza del 9 maggio 197931 sui compiti dei dipartimenti,
-dei gruppi e degli uffici
-Sezione 3 (art. 4 e 5)
-Abrogata
-2. Ordinanza del 28 marzo 199032 sulla delega di competenze
-Sezione 2 (art. 5–8)
-Abrogata
-3. Ordinanza del 25 novembre 199833 sull’organizzazione del Governo
-e dell’Amministrazione
-Allegato
-…
-28
-29
-30
-31
-
-32
-33
-
-RS 812.21
-RS 812.216
-[RU 1988 408]
-[RU 1979 684, 1983 1051, 1990 606 art. 30 n. 1 1535 1611, 1992 2 art. 2 lett. b 366
-art. 31 cpv. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 cpv. 2, 2000 243 all. n. 3 291
-all. n. II 2 330 art. 18 cpv. 2 1239 art. 12 n. 1 1837 art. 19 n. 1. RU 2001 267 art. 32
-lett. a]
-[RU 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 cpv. 3, 2000 243 all. n. 4 291
-all. n. II 3 1239 art. 12 n. 2 1837 art. 19 n. 2. RU 2001 267 art. 32 lett.c]
-RS 172.010.1. La modificazione qui appresso è inserita nell’O menzionata.
-
-11
-
-172.212.1
+…43
 Art. 20
-
-Cancelleria federale e Dipartimenti federali
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 20
 
+40
+41
+42
+43
+
 12
+
+RS 812.21
+RS 812.216
+[RU 1988 408]
+Le modifiche possono essere consultate alla RU 2000 1837.
