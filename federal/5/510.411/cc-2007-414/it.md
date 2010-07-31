@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Ordinanza del 4 luglio 2007 sulla protezione delle informazioni della Confederazione (Ordinanza sulla protezione delle informazioni, OPrI)"
 short: "OPrI"
 lang: "it"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20070801-it-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20100801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulla protezione delle informazioni della Confederazione
 (Ordinanza sulla protezione delle informazioni, OPrI)
-del 4 luglio 2007 (Stato 1° agosto 2007)
+del 4 luglio 2007 (Stato 1° agosto 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8 capoverso 1 e 43 capoverso 2 della legge del 21 marzo 19971
@@ -255,36 +255,33 @@ h.
 
 gli interessi economici, monetari o valutari della Svizzera.
 
-2 I supporti di informazioni con informazioni classificate CONFIDENZIALE posso-
+2 I supporti di informazioni con informazioni classificate CONFIDENZIALE possono essere numerati.
 
-no essere numerati.
 Art. 7
 
 Informazioni AD USO INTERNO
 
-1 Sono classificate AD USO INTERNO le informazioni seguenti:
+1 Sono classificate AD USO INTERNO le informazioni:
 
 a.
 
-informazioni soggette al segreto d’ufficio, al segreto professionale, al segreto commerciale o al segreto di fabbricazione che necessitano una protezione
-delle informazioni accresciuta e che non devono essere classificate
-SEGRETO o CONFIDENZIALE;
+la cui conoscenza da parte di persone non autorizzate può pregiudicare gli
+interessi nazionali; e
 
 b.
 
-informazioni dell’esercito soggette al segreto di servizio.
+che non devono essere classificate né SEGRETO né CONFIDENZIALE.4
 
 2 Le informazioni provenienti dall’estero classificate «RESTRICTED» o con classi-
 
 ficazione equivalente sono trattate come informazioni classificate AD USO
 INTERNO.
-Art. 8
+Art. 85
 
 Catalogo di classificazione
 
-Le modalità di classificazione di determinate informazioni frequenti della Confederazione degne di protezione sono stabilite in un catalogo di classificazione
-dall’organo di coordinamento per la protezione delle informazioni in seno alla
-Confederazione (art. 20).
+La Conferenza dei segretari generali stabilisce in un catalogo di classificazione le
+modalità di classificazione di determinate informazioni frequenti della Confederazione degne di protezione.
 Art. 9
 
 Classificazione a tempo determinato
@@ -314,19 +311,25 @@ beneficiare di una formazione e di un aggiornamento adeguati.
 
 2 La decisione se i detentori di segreti ai quali si prevede di conferire l’accesso a
 
-informazioni classificate SEGRETO o CONFIDENZIALE debbano o meno sottoporsi a un controllo di sicurezza relativo alle persone si fonda sull'ordinanza del
-19 dicembre 20014 sui controlli di sicurezza relativi alle persone.
+informazioni classificate SEGRETO o CONFIDENZIALE debbano o meno sotto-
+
 4
+5
 
 4
 
-RS 120.4
+Nuovo testo giusta il n. I dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3207).
+Nuovo testo giusta il n. I dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3207).
 
 O sulla protezione delle informazioni
 
-Art. 11
-
 510.411
+
+porsi a un controllo di sicurezza relativo alle persone si fonda sull'ordinanza del
+19 dicembre 20016 sui controlli di sicurezza relativi alle persone.
+Art. 11
 
 Formazione e aggiornamento
 
@@ -360,7 +363,7 @@ a persone che devono averne conoscenza.
 3 In caso di domanda di accesso a documenti ufficiali, l’organo competente verifica,
 
 indipendentemente da eventuali menzioni di classificazione, se, conformemente alla
-legge federale del 17 dicembre 20045 sul principio di trasparenza dell’amministrazione, l'accesso va accordato, limitato, negato o prorogato.
+legge federale del 17 dicembre 20047 sul principio di trasparenza dell’amministrazione, l'accesso va accordato, limitato, negato o prorogato.
 4 Il
 
 trattamento di informazioni classificate provenienti dall’estero si fonda sui
@@ -374,7 +377,19 @@ L’autore di un’informazione classificata CONFIDENZIALE e numerata o di
 un’informazione classificata SEGRETO ne verifica il livello di protezione e l’elenco
 dei destinatari almeno ogni cinque anni e sempre nel quadro dell'obbligo di offerta
 all’Archivio federale.
+
+6
+7
+
+RS 120.4
+RS 152.3
+
+5
+
+510.411
 Art. 15
+
+Organizzazione e amministrazione
 
 Protezione in caso di errata o mancata classificazione
 
@@ -382,16 +397,6 @@ Protezione in caso di errata o mancata classificazione
 
 cate in modo errato o che, per errore, non sono state classificate, ne assicura la
 protezione fino al momento della modifica della classificazione.
-5
-
-RS 152.3
-
-5
-
-510.411
-
-Organizzazione e amministrazione
-
 2 Egli avvisa senza indugio l’autore. Quest’ultimo adotta immediatamente le misure
 
 necessarie.
@@ -420,13 +425,10 @@ Prescrizioni in materia di trattamento
 1 Il trattamento di informazioni classificate e le operazioni con pertinenti supporti di
 
 informazioni sono disciplinati nell'allegato.
-2 L'organo di coordinamento per la protezione delle informazioni in seno alla Con-
+2 La Conferenza dei segretari generali emana prescrizioni in materia di trattamento.8
+3 Essa disciplina le operazioni semplificate nel settore delle informazioni dei servizi
 
-federazione (art. 20) emana prescrizioni dettagliate in materia di trattamento.
-3 Esso disciplina le operazioni semplificate nel settore delle informazioni dei servizi
-
-di informazione e della polizia, conformemente alle esigenze di quest’ultimi e salvaguardando una sufficiente protezione delle informazioni ai sensi della presente
-ordinanza.
+di informazione e della polizia conformemente alle loro esigenze; al riguardo garantisce una sufficiente protezione delle informazioni ai sensi della presente ordinanza.9
 
 Sezione 5: Organi di sicurezza
 Art. 19
@@ -439,60 +441,121 @@ della protezione delle informazioni.
 2 Gli incaricati della protezione delle informazioni adempiono segnatamente i com-
 
 piti seguenti:
+a.
+
+8
+9
 
 6
-
-a.
 
 provvedono alla concretizzazione della protezione delle informazioni nel
 proprio settore di competenza;
 
+Nuovo testo giusta il n. I dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3207).
+Nuovo testo giusta il n. I dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3207).
+
+O sulla protezione delle informazioni
+
 b.
+
+510.411
 
 controllano periodicamente la presenza e la completezza dei supporti di
 informazioni classificati SEGRETO.
 
-O sulla protezione delle informazioni
+Art. 2010
 
-Art. 20
+Comitato di coordinamento per la protezione delle informazioni
+in seno alla Confederazione
 
-510.411
+1 Gli incaricati della protezione delle informazioni dei dipartimenti e della Cancel-
 
-Organo di coordinamento per la protezione delle informazioni in
-seno alla Confederazione
+leria formano il comitato di coordinamento per la protezione delle informazioni in
+seno alla Confederazione (comitato di coordinamento).
+2 Il comitato di coordinamento ha i compiti seguenti:
 
-1 La Protezione delle informazioni e delle opere in seno al Dipartimento federale
-
-della difesa, della protezione della popolazione e dello sport gestisce l’organo di
-coordinamento per la protezione delle informazioni in seno alla Confederazione
-(organo di coordinamento).
-2 L'organo di coordinamento emana, d’intesa con i dipartimenti e la Cancelleria
-federale, un regolamento interno in cui disciplina dettagliatamente la propria organizzazione e le proprie attività.
-3 In collaborazione con gli incaricati della protezione delle informazioni dei diparti-
-
-menti e della Cancelleria federale, esso adempie segnatamente i compiti seguenti:
 a.
 
-emana le necessarie istruzioni tecniche, segnatamente il catalogo di classificazione (art. 8) e le prescrizioni dettagliate in materia di trattamento
-(art. 18);
+prepara, all’attenzione della Conferenza dei segretari generali, il catalogo di
+classificazione, le prescrizioni in materia di trattamento e il disciplinamento
+per le operazioni semplificate nel settore delle informazioni dei servizi di
+informazione e della polizia;
 
 b.
 
-stabilisce le direttive per la formazione dei detentori di segreti e allestisce i
-necessari mezzi didattici;
+provvede a un’esecuzione uniforme della protezione delle informazioni in
+seno alla Confederazione;
 
 c.
 
-può eseguire controlli e le ispezioni di sicurezza previste in accordi internazionali;
+coordina le sue attività con il Comitato per la sicurezza informatica;
 
 d.
 
-funge da interlocutore nell'ambito delle relazioni internazionali e nazionali;
+assicura l’informazione della Conferenza dei segretari generali;
 
 e.
 
 presenta un rapporto annuale alla Giunta del Consiglio federale in materia di
-sicurezza.
+sicurezza;
+
+f.
+
+può far capo ad altri servizi.
+
+3 D’intesa con i dipartimenti e la Cancelleria federale, il comitato di coordinamento
+
+emana un proprio regolamento interno e un regolamento interno per l’organo di
+coordinamento.
+Art. 20a11
+
+Organo di coordinamento per la protezione delle informazioni
+in seno alla Confederazione
+
+1 L’organo di coordinamento assiste il comitato di coordinamento. Esso ha i compiti
+seguenti:
+
+10
+11
+
+a.
+
+gestisce il segretariato del comitato di coordinamento;
+
+b.
+
+funge da interlocutore centrale per i contatti con gli organi nazionali, esteri e
+internazionali nel settore della protezione delle informazioni;
+
+c.
+
+assiste gli incaricati della protezione delle informazioni dei dipartimenti e
+della Cancelleria federale nel rispettivo ambito;
+
+d.
+
+allestisce i necessari mezzi didattici;
+
+e.
+
+può eseguire le ispezioni di sicurezza previste in accordi internazionali e altri
+controlli d’intesa con i dipartimenti e la Cancelleria federale.
+
+Nuovo testo giusta il n. I dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3207).
+Introdotto dal n. I dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
+
+7
+
+510.411
+
+Organizzazione e amministrazione
+
+2 L’organo di coordinamento è aggregato amministrativamente alla Protezione delle
+
+informazioni e delle opere in seno al Dipartimento federale della difesa, della protezione della popolazione e dello sport.
 
 Sezione 6: Disposizioni finali
 Art. 21
@@ -509,34 +572,15 @@ Abrogazione e modifica del diritto previgente
 
 a.
 
-l’ordinanza del 10 dicembre 19906 sulla classificazione e il trattamento delle
-informazioni nel settore civile dell’amministrazione;
+l’ordinanza del 10 dicembre 199012 sulla classificazione e il trattamento delle informazioni nel settore civile dell’amministrazione;
 
 b.
 
-l’ordinanza del 1° maggio 19907 sulla protezione d’informazioni militari
+l’ordinanza del 1° maggio 199013 sulla protezione d’informazioni militari
 (Ordinanza sulla protezione d’informazioni).
 
-2 L’ordinanza del 26 settembre 20038 concernente l’informatica e la telecomunicazione nell’Amministrazione federale è modificata come segue:
+2 ...14
 
-6
-7
-8
-
-[RU 1991 44, 1999 2424 art. 27 n. 1]
-[RU 1990 887, 1999 2424 art. 27 n. 3]
-RS 172.010.58. Le modifiche qui appresso sono inserite nell'O menzionata.
-
-7
-
-510.411
-
-Organizzazione e amministrazione
-
-Art. 16 cpv. 2 lett. h
-...
-Art. 17 cpv. 3bis
-...
 Art. 23
 
 Disposizioni transitorie
@@ -552,10 +596,23 @@ Art. 24
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° agosto 2007 e ha effetto al più tardi sino
+1 La presente ordinanza entra in vigore il 1° agosto 2007 e ha effetto al più tardi sino
+
 al 31 dicembre 2011.
+2 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
+2014.15
+
+12
+13
+14
+15
 
 8
+
+[RU 1991 44, 1999 2424 art. 27 n. 1]
+[RU 1990 887, 1999 2424 art. 27 n. 3]
+Le modifiche possono essere consultate alla RU 2007 3401.
+Introdotto dal n. I dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
 
 obbligatoria
 
@@ -567,8 +624,8 @@ Registrazione
 
 9
 
-9
-10
+16
+17
 
 menzione CONFIDENZIALE su
 ogni pagina
@@ -609,7 +666,7 @@ elettronicamente: unicamente con
 convenute nel quadro
 coordinamento
 dell’esecuzione dell’O del 29 ago.
-199010 sulla procedura di tutela del
+199017 sulla procedura di tutela del
 segreto in occasione di mandati con
 contenuto classificato dal punto di
 vista militare)
@@ -627,7 +684,7 @@ autore
 Competenza
 
 Allegato
-(art. 18 cpv. 1)9
+(art. 18 cpv. 1)16
 
 510.411
 
@@ -652,8 +709,8 @@ Fax
 
 crittaggio
 
-crittaggio o via di trasmissione
 codificazione o crittaggio
+crittaggio o via di trasmissione
 protetta oppure concetto in materia
 di sicurezza
 
@@ -759,21 +816,6 @@ autorizzata in maniera limitata
 
 autorizzata in maniera limitata
 
-unicamente con mezzi autorizzati
-dall’organo di coordinamento
-(eccezione: esercito) e mediante
-l'impiego di software di sicurezza
-conformi agli standard della
-Confederazione
-
-autorizzati in maniera limitata; in
-caso di esemplari numerati:
-raccomandata
-
-autorizzata; in caso di esemplari
-numerati: unicamente contro
-ricevuta
-
 autorizzata
 
 autorizzata
@@ -784,7 +826,22 @@ autorizzato
 
 autorizzati in maniera limitata
 
+autorizzati in maniera limitata; in
+caso di esemplari numerati:
+raccomandata
+
+unicamente con mezzi autorizzati
+dall’organo di coordinamento
+(eccezione: esercito) e mediante
+l'impiego di software di sicurezza
+conformi agli standard della
+Confederazione
+
 autorizzata
+
+autorizzata; in caso di esemplari
+numerati: unicamente contro
+ricevuta
 
 Unicamente in presenza di persone autorizzate; unicamente in settori protetti dalle intercettazioni
 

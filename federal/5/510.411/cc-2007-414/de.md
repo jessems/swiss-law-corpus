@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Verordnung vom 4. Juli 2007 über den Schutz von Informationen des Bundes (Informationsschutzverordnung, ISchV)"
 short: "ISchV"
 lang: "de"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20070801-de-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20100801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.411
 
 (Informationsschutzverordnung, ISchV)
-vom 4. Juli 2007 (Stand am 1. August 2007)
+vom 4. Juli 2007 (Stand am 1. August 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8 Absatz 1 und 43 Absatz 2 des Regierungs- und
@@ -29,12 +29,10 @@ Art. 1
 
 Gegenstand
 
-1 Diese
+1 Diese Verordnung regelt den Schutz von Informationen des Bundes und der Ar-
 
-Verordnung regelt den Schutz von Informationen des Bundes und der
-Armee, soweit er im Interesse des Landes geboten ist. Sie legt insbesondere deren
+mee, soweit er im Interesse des Landes geboten ist. Sie legt insbesondere deren
 Klassifizierung und Bearbeitung fest.
-
 2 Vorbehalten bleiben spezialgesetzliche Bestimmungen.
 
 Art. 2
@@ -57,8 +55,7 @@ klassifizierte Informationen bearbeiten, soweit dies im Bundesrecht vorgesehen i
 
 d.
 
-eidgenössische und kantonale Gerichte, die klassifizierte Informationen
-bearbeiten, soweit dies im Bundesrecht vorgesehen ist.
+eidgenössische und kantonale Gerichte, die klassifizierte Informationen bearbeiten, soweit dies im Bundesrecht vorgesehen ist.
 
 AS 2007 3401
 1
@@ -90,8 +87,7 @@ b.
 
 Informationsträger:
 Träger von Informationen irgendwelcher Art, namentlich Schriftstücke und
-Träger von Text-, Bild-, Ton- oder andern Daten; Zwischenmaterial,
-namentlich Entwürfe, gelten ebenfalls als Informationsträger;
+Träger von Text-, Bild-, Ton- oder andern Daten; Zwischenmaterial, namentlich Entwürfe, gelten ebenfalls als Informationsträger;
 
 c.
 
@@ -236,8 +232,7 @@ Organisation und Verwaltung
 
 d.
 
-die wirtschaftliche Landesversorgung oder die Sicherheit von wichtigen
-Infrastrukturanlagen beeinträchtigen kann;
+die wirtschaftliche Landesversorgung oder die Sicherheit von wichtigen Infrastrukturanlagen beeinträchtigen kann;
 
 e.
 
@@ -251,8 +246,7 @@ Schweiz beeinträchtigen kann;
 
 g.
 
-die Beziehungen zwischen Bund und Kantonen oder zwischen Kantonen
-beeinträchtigen kann;
+die Beziehungen zwischen Bund und Kantonen oder zwischen Kantonen beeinträchtigen kann;
 
 h.
 
@@ -265,27 +259,27 @@ Art. 7
 
 INTERNE Informationen
 
-1 Als INTERN werden folgende Informationen klassifiziert:
+1 Als INTERN werden Informationen klassifiziert:
 
 a.
 
-Informationen, die dem Amts-, Berufs-, Geschäfts- oder Fabrikationsgeheimnis unterliegen und einen erhöhten Informationsschutz benötigen,
-sofern sie weder GEHEIM noch VERTRAULICH klassifiziert werden müssen;
+deren Kenntnisnahme durch Unberechtigte den Landesinteressen einen
+Nachteil zufügen kann; und
 
 b.
 
-Informationen der Armee, die dem Dienstgeheimnis unterliegen.
+die weder als GEHEIM noch als VERTRAULICH klassifiziert werden müssen.4
 
 2 Als
 
 «RESTRICTED» oder gleichwertig klassifizierte Informationen aus dem
 Ausland werden wie als INTERN klassifizierte Informationen bearbeitet.
-Art. 8
+Art. 85
 
 Klassifizierungskatalog
 
-Die Koordinationsstelle für den Informationsschutz im Bund (Art. 20) legt in einem
-Klassifizierungskatalog fest, wie gewisse häufig anfallende schutzwürdige Informationen des Bundes zu klassifizieren sind.
+Die Generalsekretärenkonferenz legt in einem Klassifizierungskatalog fest, wie
+gewisse häufig anfallende schutzwürdige Informationen des Bundes zu klassifizieren sind.
 Art. 9
 
 Befristete Klassifizierung
@@ -293,6 +287,14 @@ Befristete Klassifizierung
 Die Klassifizierung ist zu befristen, wenn voraussehbar ist, wann die Schutzwürdigkeit dahinfallen wird.
 
 4
+5
+
+4
+
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
 
 Informationsschutzverordnung
 
@@ -321,7 +323,7 @@ entsprechend aus- und weiterzubilden.
 2 Ob sich Geheimnisträgerinnen und Geheimnisträger, die Zugang zu als GEHEIM
 
 oder als VERTRAULICH klassifizierten Informationen erhalten sollen, einer Personensicherheitsprüfung unterziehen müssen, richtet sich nach der Verordnung vom
-19. Dezember 20014 über die Personensicherheitsprüfungen.
+19. Dezember 20016 über die Personensicherheitsprüfungen.
 Art. 11
 
 Aus- und Weiterbildung
@@ -355,11 +357,11 @@ zugänglich gemacht werden, die davon Kenntnis haben müssen.
 3 Bei Gesuchen um Zugang zu amtlichen Dokumenten überprüft die zuständige
 
 Stelle, unabhängig von einem allfälligen Klassifizierungsvermerk, ob der Zugang
-nach dem Bundesgesetz vom 17. Dezember 20045 über das Öffentlichkeitsprinzip
+nach dem Bundesgesetz vom 17. Dezember 20047 über das Öffentlichkeitsprinzip
 der Verwaltung zu gewähren, zu beschränken, aufzuschieben oder zu verweigern ist.
 
-4
-5
+6
+7
 
 SR 120.4
 SR 152.3
@@ -416,17 +418,20 @@ Bearbeitungsvorschriften
 1 Die Bearbeitung klassifizierter Informationen und der Umgang mit entsprechenden
 
 Informationsträgern sind im Anhang geregelt.
-2 Die
-
-Koordinationsstelle für den Informationsschutz im Bund (Art. 20) erlässt
-detaillierte Bearbeitungsvorschriften.
-
+2 Die Generalsekretärenkonferenz erlässt Bearbeitungsvorschriften.8
 3
 
-Sie regelt die vereinfachte Handhabung im Bereich von Informationen der Nachrichtendienste und der Polizei nach deren Bedürfnissen und unter Wahrung eines
-hinreichenden Informationsschutzes nach dieser Verordnung.
+Sie regelt die vereinfachte Handhabung im Bereich von Informationen der Nachrichtendienste und der Polizei nach deren Bedürfnissen; dabei wahrt er einen hinreichenden Informationsschutz nach dieser Verordnung.9
+
+8
+9
 
 6
+
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
 
 Informationsschutzverordnung
 
@@ -454,50 +459,95 @@ b.
 Sie kontrollieren periodisch das Vorhandensein und die Vollständigkeit der
 als GEHEIM klassifizierten Informationsträger.
 
-Art. 20
+Art. 2010
 
-Koordinationsstelle für den Informationsschutz im Bund
+Koordinationsausschuss für den Informationsschutz im Bund
 
 1 Die
 
-Informations- und Objektsicherheit im Eidgenössischen Departement für
-Verteidigung, Bevölkerungsschutz und Sport betreibt die Koordinationsstelle für den
-Informationsschutz im Bund (Koordinationsstelle).
+Informationsschutzbeauftragten der Departemente und der Bundeskanzlei
+bilden den Koordinationsausschuss für den Informationsschutz im Bund (Koordinationsausschuss).
 
-2 Die Koordinationsstelle gibt sich im Einvernehmen mit den Departementen und
+2 Der Koordinationsausschuss hat die folgenden Aufgaben:
 
-der Bundeskanzlei ein Geschäftsreglement, in dem die Einzelheiten ihrer Organisation und ihrer Tätigkeit geregelt sind.
-3 Sie nimmt in Zusammenarbeit mit den Informationsschutzbeauftragten der Depar-
-
-temente und der Bundeskanzlei insbesondere folgende Aufgaben wahr:
 a.
 
-Sie erlässt die nötigen fachtechnischen Weisungen, namentlich den Klassifizierungskatalog (Art. 8) und die detaillierten Bearbeitungsvorschriften
-(Art. 18).
+Er bereitet zuhanden der Generalsekretärenkonferenz den Klassifizierungskatalog, die Bearbeitungsvorschriften und die Regelung für die vereinfachte
+Handhabung im Bereich von Informationen der Nachrichtendienste und der
+Polizei vor.
 
 b.
 
-Sie legt die Vorgaben für die Ausbildung der Geheimnisträgerinnen und
-Geheimnisträger fest und erstellt die notwendigen Ausbildungshilfsmittel.
+Er sorgt für einen einheitlichen Vollzug des Informationsschutzes im Bund.
 
 c.
 
-Sie kann Kontrollen und die in völkerrechtlichen Verträgen vorgesehenen
-Sicherheitsinspektionen durchführen.
+Er koordiniert seine Tätigkeiten mit dem Ausschuss Informatiksicherheit.
 
 d.
 
-Sie ist Ansprechstelle im internationalen und nationalen Verkehr.
+Er stellt die Information der Generalsekretärenkonferenz sicher.
 
 e.
 
-Sie erstattet dem Sicherheitsausschuss des Bundesrats jährlich Bericht.
+Er erstattet dem Sicherheitsausschuss des Bundesrats jährlich Bericht.
+
+f.
+
+Er kann weitere Dienststellen beibeziehen.
+
+3 Er gibt sich und der Koordinationsstelle im Einvernehmen mit den Departementen
+und der Bundeskanzlei ein Geschäftsreglement.
+
+Art. 20a11
+
+Koordinationsstelle für den Informationsschutz im Bund
+
+1 Der Koordinationsausschuss wird unterstützt von der Koordinationsstelle. Diese
+
+hat die folgenden Aufgaben:
+
+10
+11
+
+a.
+
+Sie führt das Sekretariat des Koordinationsausschusses.
+
+b.
+
+Sie ist zentrale Ansprechstelle für Kontakte mit inländischen, ausländischen
+und internationalen Stellen im Bereich des Informationsschutzes.
+
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
+Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
 
 7
 
 510.411
 
 Organisation und Verwaltung
+
+c.
+
+Sie unterstützt die Informationsschutzbeauftragten der Departemente und der
+Bundeskanzlei in deren Bereich.
+
+d.
+
+Sie erstellt die notwendigen Ausbildungshilfsmittel.
+
+e.
+
+Sie kann die in völkerrechtlichen Verträgen vorgesehenen Sicherheitsinspektionen und im Einvernehmen mit den Departementen und der Bundeskanzlei
+weitere Kontrollen durchführen.
+
+2 Die Koordinationsstelle ist der Informations- und Objektsicherheit im Eidgenös-
+
+sischen Departement für Verteidigung, Bevölkerungsschutz und Sport administrativ
+zugeordnet.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 21
@@ -513,19 +563,14 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-die Verordnung vom 10. Dezember 19906 über die Klassifizierung und
-Behandlung von Informationen im zivilen Verwaltungsbereich;
+die Verordnung vom 10. Dezember 199012 über die Klassifizierung und Behandlung von Informationen im zivilen Verwaltungsbereich;
 
 b.
 
-die Verordnung vom 1. Mai 19907 über den Schutz militärischer Informationen (Informationsschutzverordnung).
+die Verordnung vom 1. Mai 199013 über den Schutz militärischer Informationen (Informationsschutzverordnung).
 
-2 Die Bundesinformatikverordnung vom 26. September 20038 wird wie folgt geändert:
+2 …14
 
-Art. 16 Abs. 2 Bst. h
-...
-Art. 17 Abs. 3bis
-...
 Art. 23
 
 Übergangsbestimmungen
@@ -541,18 +586,24 @@ Art. 24
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. August 2007 in Kraft und gilt längstens bis zum
-31. Dezember 2011.
+1 Diese Verordnung tritt am 1. August 2007 in Kraft und gilt längstens bis zum
 
-6
-7
-8
+31. Dezember 2011.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2014 verlän-
+
+gert.15
+12
+13
+14
+15
 
 8
 
 [AS 1991 44, 1999 2424 Art. 27 Ziff. 1]
 [AS 1990 887, 1999 2424 Art. 27 Ziff. 3]
-SR 172.010.58 . Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Die Änderungen können unter AS 2007 3401 konsultiert werden.
+Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
 
 Formulare der Koordinationsstelle
 
@@ -560,8 +611,8 @@ Registrierung
 
 9
 
-9
-10
+16
+17
 
 zwingend
 
@@ -594,7 +645,7 @@ elektronisch: nur mit von der
 (vorbehalten bleiben die im Rahmen Koordinationsstelle bewilligten
 des Vollzuges der V vom 29. Aug.
 Mitteln
-199010 über das Geheimschutzverfahren bei Aufträgen mit militärisch
+199017 über das Geheimschutzverfahren bei Aufträgen mit militärisch
 klassifiziertem Inhalt vereinbarten
 Regelungen)
 
@@ -620,29 +671,37 @@ Verfasser
 Zuständig
 
 Anhang
-(Art. 18 Abs. 1)9
+(Art. 18 Abs. 1)16
 
 510.411
+
+10
+
+Nur gegenüber Berechtigten, in abhörsicheren Bereichen
+
+Mündliche Äusserungen
+
+Zulässig, Schutz notwendig,
+z. B. Bundesnetz
 
 Verschlüsselung oder geschützter
 Übertragungsweg
 
-Nur gegenüber Berechtigten, in abhörsicheren Bereichen
+Verschlüsselung oder geschützter
+Übertragungsweg
 
 Datenübertragung
 
-Mündliche Äusserungen
+Zulässig, Schutz notwendig,
+z. B. Bundesnetz
 
-10
+Verschlüsselt
 
 Verschlüsselt und nachvollziehbar
 
 E-Mail (bzw. Anhang derselben)
 
-Verschlüsselung oder geschützter
-Übertragungsweg
-
-Verschlüsselt
+zulässig
 
 Verschlüsselung oder geschützter
 Übertragungsweg oder Sicherheitskonzept
@@ -651,6 +710,16 @@ Verschlüsselung oder geschützter
 Übertragungsweg oder Sicherheitskonzept
 
 Fax
+
+Codiert bzw. Bundesnetz
+
+darf nur Berechtigten
+zugänglich sein
+
+darf nur Berechtigten
+zugänglich sein
+
+INTERN
 
 Codiert oder verschlüsselt
 
@@ -683,24 +752,6 @@ elektronisch
 Speicherung bzw. Aufbewahrung
 
 Organisation und Verwaltung
-
-Zulässig, Schutz notwendig;,
-z. B. Bundesnetz
-
-Zulässig, Schutz notwendig,
-z. B. Bundesnetz
-
-zulässig
-
-Codiert bzw. Bundesnetz
-
-darf nur Berechtigten
-zugänglich sein
-
-darf nur Berechtigten
-zugänglich sein
-
-INTERN
 
 Verfasser bzw.
 Geheimnisträger
