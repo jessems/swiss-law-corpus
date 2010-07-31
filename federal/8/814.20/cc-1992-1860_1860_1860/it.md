@@ -5,21 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860"
 title: "Legge federale del 24 gennaio 1991 sulla protezione delle acque (LPAc)"
 short: "LPAc"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20080801-it-pdf-a.pdf"
+version: "2010-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20100801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+814.20
 Legge federale
 sulla protezione delle acque
-
-814.20
-
 (LPAc)
-del 24 gennaio 1991 (Stato 1° agosto 2008)
+del 24 gennaio 1991 (Stato 1° agosto 2010
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 24bis della Costituzione federale1;2
+visto l’articolo 76 capoversi 2 e 3 della Costituzione federale1;2
 visto il messaggio del Consiglio federale del 29 aprile 19873,
 decreta:
 
@@ -75,11 +73,10 @@ Ognuno è tenuto ad usare tutta la diligenza richiesta dalle circostanze al fine
 
 RU 1992 1860
 1
-[CS 1 3; RU 1976 711]. A questa disp. corrisponde ora l’art. 76 della Cost. federale del
-18 apr. 1999 (RS 101).
+RS 101
 2
-Nuovo testo giusta il n. 5 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica,
-in vigore dal 1° gen. 2004 (RS 814.91).
+Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3233; FF 2009 4721).
 3
 FF 1987 II 905
 
@@ -192,9 +189,9 @@ In quanto lo esigano la difesa integrata o situazioni d’emergenza, il Consigli
 2
 
 Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997
-(RU 1997 2243 2248; FF 1996 IV 1041).
+(RU 1997 2243; FF 1996 IV 1041).
 
-Protezione delle acque – LF
+Protezione delle acque. LF
 
 814.20
 
@@ -251,9 +248,9 @@ l’infiltrazione delle acque di scarico;
 
 Nuovo testo giusta il n. I 3 della LF del 21 dic. 2007 sulla soppressione e la
 semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
-(RU 2008 2265 2268; FF 2007 309).
+(RU 2008 2265; FF 2007 309).
 Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997
-(RU 1997 2243 2248; FF 1996 IV 1041).
+(RU 1997 2243; FF 1996 IV 1041).
 Abrogato dal n. 2 dell’all. alla LF del 21 dic. 1995 (RU 1997 1155; FF 1993 II 1213).
 
 3
@@ -331,10 +328,10 @@ vogliarle verso la stazione centrale di depurazione.
 4
 
 Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997
-(RU 1997 2243 2248; FF 1996 IV 1041).
+(RU 1997 2243; FF 1996 IV 1041).
 Abrogato dal n. I della LF del 20 giu. 1997 (RU 1997 2243; FF 1996 IV 1041).
 
-Protezione delle acque – LF
+Protezione delle acque. LF
 
 Art. 12
 
@@ -473,11 +470,11 @@ d.
 ai controlli degli impianti e delle installazioni;
 
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4287 4289; FF 2005 835).
+(RU 2006 4287; FF 2005 835).
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4287 4289; FF 2005 835).
+(RU 2006 4287; FF 2005 835).
 
-Protezione delle acque – LF
+Protezione delle acque. LF
 
 e.
 
@@ -598,11 +595,11 @@ liquidi, nonché garantite la loro facile individuazione e ritenuta.
 8
 
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4287 4289; FF 2005 835).
+(RU 2006 4287; FF 2005 835).
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4287 4289; FF 2005 835).
+(RU 2006 4287; FF 2005 835).
 
-Protezione delle acque – LF
+Protezione delle acque. LF
 
 814.20
 
@@ -651,9 +648,9 @@ dizievole per le acque, in particolare quelli causati dal convogliamento e dal d
 15
 
 Abrogato dal n. I della LF del 24 mar. 2006, con effetto dal 1° gen. 2007
-(RU 2006 4287 4289; FF 2005 835).
+(RU 2006 4287; FF 2005 835).
 Abrogato dal n. I della LF del 24 mar. 2006, con effetto dal 1° gen. 2007
-(RU 2006 4287 4289; FF 2005 835).
+(RU 2006 4287; FF 2005 835).
 
 9
 
@@ -751,7 +748,7 @@ seguenti esigenze:
 
 10
 
-Protezione delle acque – LF
+Protezione delle acque. LF
 
 814.20
 
@@ -917,7 +914,7 @@ tata di dotazione fissata, deve restituire, durante tale periodo, solo una quant
 
 12
 
-Protezione delle acque – LF
+Protezione delle acque. LF
 
 814.20
 
@@ -1076,7 +1073,7 @@ qualità delle acque sotterranee o alla vegetazione.
 
 14
 
-Protezione delle acque – LF
+Protezione delle acque. LF
 
 814.20
 
@@ -1190,9 +1187,9 @@ all’esecuzione conformemente agli articoli 62a e 62b della legge del 21 marzo
 16
 
 Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997
-(RU 1997 2243 2248; FF 1996 IV 1041).
+(RU 1997 2243; FF 1996 IV 1041).
 Abrogato dall’art. 12 n. 3 della L del 18 mar. 2005 sulla consultazione, con effetto dal
-1° set. 2005 (RS 172.061).
+1° set. 2005 (RU 2005 4099; FF 2004 453).
 Nuovo testo giusta il n. I 15 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071 3124; FF 1998 2029).
@@ -1201,7 +1198,7 @@ cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). D
 modifica è stato tenuto conto in tutto il presente testo.
 RS 172.010
 
-Protezione delle acque – LF
+Protezione delle acque. LF
 
 814.20
 
@@ -1332,7 +1329,7 @@ altri aspetti della protezione delle acque.
 
 RS 172.021
 
-Protezione delle acque – LF
+Protezione delle acque. LF
 
 814.20
 
@@ -1394,7 +1391,7 @@ c.
 degli interessi;
 
 Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997
-(RU 1997 2243 2248; FF 1996 IV 1041).
+(RU 1997 2243; FF 1996 IV 1041).
 
 19
 
@@ -1462,9 +1459,9 @@ Nuovo testo giusta il n. II 23 della LF del 6 ott. 2006 (Nuova impostazione dell
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997
-(RU 1997 2243 2248; FF 1996 IV 1041).
+(RU 1997 2243; FF 1996 IV 1041).
 
-Protezione delle acque – LF
+Protezione delle acque. LF
 
 814.20
 
@@ -1538,13 +1535,13 @@ sulla protezione della natura e del paesaggio.33
 33
 
 Introdotto dal n. I della LF dell’8 ott. 2004, in vigore dal 1° ott. 2006
-(RU 2006 3859 3860; FF 2003 6957 6977).
+(RU 2006 3859; FF 2003 6957 6977).
 Abrogato dal n. II 33 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 Abrogata dal n. II 33 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 Introdotto dal n. 6 dell’all. alla LF del 29 apr. 1998 sull’agricoltura, in vigore dal
-1° gen. 1999 (RS 910.1).
+1° gen. 1999 (RU 1998 3033; FF 1996 IV 1).
 RS 910.1
 RS 451
 Nuovo testo giusta il n. II 23 della LF del 6 ott. 2006 (Nuova impostazione della
@@ -1616,7 +1613,7 @@ Nuovo testo giusta il n. II 23 della LF del 6 ott. 2006 (Nuova impostazione dell
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997
-(RU 1997 2243 2248; FF 1996 IV 1041).
+(RU 1997 2243; FF 1996 IV 1041).
 Nuovo testo giusta il n. II 23 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
@@ -1624,9 +1621,9 @@ Nuovo testo giusta il n. II 23 della LF del 6 ott. 2006 (Nuova impostazione dell
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997
-(RU 1997 2243 2248; FF 1996 IV 1041).
+(RU 1997 2243; FF 1996 IV 1041).
 
-Protezione delle acque – LF
+Protezione delle acque. LF
 
 Art. 64a40
 
@@ -1678,16 +1675,16 @@ giustizia federale.
 45
 
 Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997
-(RU 1997 2243 2248; FF 1996 IV 1041).
+(RU 1997 2243; FF 1996 IV 1041).
 Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997
-(RU 1997 2243 2248; FF 1996 IV 1041).
+(RU 1997 2243; FF 1996 IV 1041).
 Nuovo testo giusta il n. II 23 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 RS 616.1
 Originario Cap. 4.
 Nuovo testo giusta il n. 92 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
 23
 
@@ -1745,7 +1742,7 @@ Introdotto dal n. I 15 della LF del 18 giu. 1999 sul coordinamento e la semplifi
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071 3124; FF 1998 2029).
 Abrogato dal n. 92 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 RS 711
 Nuovo testo giusta il n. 2 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155 1176; FF 1993 II 1213).
@@ -1753,7 +1750,7 @@ La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 Abrogato dal n. 2 dell’all. alla LF del 21 dic. 1995 (RU 1997 1155; FF 1993 II 1213).
 
-Protezione delle acque – LF
+Protezione delle acque. LF
 
 814.20
 
@@ -1762,8 +1759,9 @@ Art. 70
 
 Delitti
 
-1 È punito con la detenzione o con la multa chiunque, intenzionalmente:
+1 È punito con una pena detentiva fino a tre anni o con una pena pecuniaria chiun-
 
+que, intenzionalmente:53
 a.
 
 illecitamente, direttamente o indirettamente, introduce nelle acque, lascia
@@ -1801,16 +1799,21 @@ g.
 senza esserne autorizzato dall’autorità cantonale o contrariamente alle condizioni fissate nell’autorizzazione, estrae ghiaia, sabbia o altro materiale, o
 intraprende lavori di scavo a tale scopo (art. 44).
 
-2 Se l’autore ha agito per negligenza, la pena è della detenzione fino a sei mesi o
+2 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 ali-
 
-della multa.
+quote giornaliere.54
 Art. 71
 
 Contravvenzioni
 
-1 È punito con l’arresto o con la multa fino a 20 000 franchi chiunque, intenzional-
+1 È punito con la multa fino a 20 000 franchi chiunque, intenzionalmente:55
 
-mente:
+52
+
+53
+54
+55
+
 a.
 
 contravviene altrimenti alla presente legge;
@@ -1820,35 +1823,39 @@ b.
 contravviene a una singola decisione comunicatagli sotto comminatoria delle
 pene previste nel presente articolo.
 
-2 Se l’autore ha agito per negligenza, la pena è della multa.
-3 La complicità è punibile.
-4 L’azione penale si prescrive in un anno, la pena in due anni.
-
-52
-
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
 la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
 della LF del 13. dic. 2002 (RU 2006 3459).
+Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3233; FF 2009 4721).
+Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3233; FF 2009 4721).
+Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3233; FF 2009 4721).
 
 25
 
 814.20
 
-Art. 72
-
 Protezione dell'equilibrio ecologico
+
+2 Se l’autore ha agito per negligenza, la pena è della multa.
+3 La complicità è punibile.
+4 ...56
+
+Art. 72
 
 Applicazione del Codice penale svizzero
 
 Se un’infrazione alla presente legge adempie contemporaneamente la fattispecie
-dell’articolo 234 del Codice penale svizzero53, soltanto quest’ultima disposizione è
+dell’articolo 234 del Codice penale svizzero57, soltanto quest’ultima disposizione è
 applicabile. Del rimanente, le disposizioni penali della presente legge si applicano
 accanto a quelle del Codice penale svizzero.
 Art. 73
 
 Applicazione del diritto penale amministrativo
 
-Gli articoli 6 e 7 della legge federale del 22 marzo 197454 sul diritto penale amministrativo sono applicabili per analogia ai reati secondo la presente legge.
+Gli articoli 6 e 7 della legge federale del 22 marzo 197458 sul diritto penale amministrativo sono applicabili per analogia ai reati secondo la presente legge.
 
 Titolo sesto: Disposizioni finali
 Capitolo 1: Diritto previgente: abrogazione e modificazione
@@ -1856,61 +1863,34 @@ Art. 74
 
 Abrogazione della legge contro l’inquinamento delle acque
 
-La legge federale dell’8 ottobre 197155 contro l’inquinamento delle acque è abrogata.
+La legge federale dell’8 ottobre 197159 contro l’inquinamento delle acque è abrogata.
 Art. 75
 
 Modifica di leggi federali
 
-1. La legge federale del 14 dicembre 197356 sulla pesca è modificata come segue:
-Art. 24
-…
-Art. 48
-…
-2. La legge federale del 1° luglio 196657 sulla protezione della natura
-e del paesaggio è modificata come segue:
-Art. 21 cpv. 2
-…
-Art. 22 cpv. 2
-…
-
-53
-54
-55
+…60
 
 56
 57
+58
+59
+
+60
 
 26
 
+Abrogato dal n. II 2 della LF del 19 mar. 2010, con effetto dal 1° ago. 2010
+(RU 2010 3233; FF 2009 4721).
 RS 311.0
 RS 313.0
 [RU 1972 1120, 1979 1573 art. 38, 1980 1796, 1982 1961, 1984 1122 art. 66 n. 3,
 1985 600 n. I 51, 1991 362 n. II 402, 857 all. n. 19, 1992 288 all. n. 32.
 RU 1992 1860 art. 74]
-[RU 1975 2345, 1985 660 n. I 81, 1991 362 n. III. RU 1991 art. 27 n. 1]
-RS 451. Le modifiche sono inserite nella LF menzionata.
+Le modifiche possono essere consultate alla RU 1992 1860.
 
-Protezione delle acque – LF
+Protezione delle acque. LF
 
 814.20
-
-3. La legge federale del 22 giugno 187758 sulla polizia delle acque
-è modificata come segue:
-Art. 5 cpv. 1, cpv. 1bis, 2bis, 2ter, 2quater
-…
-4. La legge federale del 7 ottobre 198359 sulla protezione dell’ambiente
-è modificata come segue:
-Art. 30 cpv. 5
-…
-Art. 32 cpv. 4 lett. h
-…
-5. La legge del 3 ottobre 195160 sull’agricoltura è modificata come segue:
-Art. 19g
-…
-6. La legge federale del 22 dicembre 191661 sull’utilizzazione delle forze idriche è
-modificata come segue
-Art. 22 cpv. 3–5
-…
 
 Capitolo 2: Disposizioni transitorie
 Sezione 1:
@@ -1924,29 +1904,6 @@ Eliminazione delle acque di scarico non inquinate
 I Cantoni provvedono affinché, entro 15 anni a contare dall’entrata in vigore dalla
 presente legge, non pervengano più in stazioni di depurazione acque di scarico non
 inquinate con afflusso permanente (art. 12 cpv. 3) che ne pregiudicano l’efficacia.
-58
-59
-60
-
-61
-
-RS 721.10. L’art. 5 è ora abrogato. Vedi ora l’art. 3 cpv. 2 della LF del 21 giu. 1991 sulla
-sistemazione dei corsi d’acqua (RS 721.100).
-RS 814.01. Le modifiche sono inserite nella LF menzionata.
-[RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1971 1465 disp. fin. e trans. tit. X
-art. 6 n. 7, 1974 763, 1975 1204, 1977 2249 I 921 942 931, 1979 2060, 1982 1676
-all. n. 6, 1988 640, 1989 504 art. 33 lett. c, 1991 362 n. II 51 857 appendice n. 25 2611,
-1992 1986 art. 36 cpv. 1, 1993 1410 art. 92 n. 4 1571 2080 all. n. 11, 1994 28, 1995 1469
-art. 59 n. 3 1837 3517 n. I 2, 1996 2588 all. n. 2, 1997 1187 1190, 1998 1822 art. 15.
-RU 1998 3033 all. lett. c].]
-RS 721.80. Le modifiche sono inserite nella LF menzionata.
-
-27
-
-814.20
-
-Protezione dell'equilibrio ecologico
-
 Art. 77
 
 Impianti di deposito per concime di fattoria
@@ -1955,7 +1912,7 @@ I Cantoni stabiliscono il termine per l’adattamento della capacità degli impi
 deposito di concime di fattoria tenendo conto dell’urgenza di ogni singolo caso. Essi
 vegliano affinché tutti gli impianti di deposito siano risanati entro 15 anni a contare
 dall’entrata in vigore della presente legge.
-Art. 78 e 7962
+Art. 78 e 7961
 
 Sezione 2: Prelievi di acqua
 Art. 80
@@ -1968,7 +1925,7 @@ valle deve essere risanato, conformemente alle prescrizioni dell’autorità, ne
 tale da giustificare il versamento di un’indennità.
 2 L’autorità ordina misure di risanamento supplementari per i corsi d’acqua che
 
-attraversano paesaggi o biotopi inclusi in un inventario nazionale o cantonale, ovvero qualora altri interessi pubblici preponderanti lo esigano. La procedura di accertamento dell’obbligo di indennizzo e la determinazione dell’ammontare dell’indennizzo sono disciplinati dalla legge federale del 20 giugno 193063 sull’espropriazione.
+attraversano paesaggi o biotopi inclusi in un inventario nazionale o cantonale, ovvero qualora altri interessi pubblici preponderanti lo esigano. La procedura di accertamento dell’obbligo di indennizzo e la determinazione dell’ammontare dell’indennizzo sono disciplinati dalla legge federale del 20 giugno 193062 sull’espropriazione.
 Art. 81
 
 Termini per il risanamento
@@ -1976,9 +1933,23 @@ Termini per il risanamento
 1 L’autorità stabilisce i termini per l’attuazione delle misure di risanamento tenuto
 
 conto dell’urgenza di ogni singolo caso.
+
+61
+62
+
+Abrogati dal n. II 33 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+RS 711
+
+27
+
+814.20
+
+Protezione dell'equilibrio ecologico
+
 2 Essa provvede affinché le misure di risanamento siano concluse entro la fine del
 
-2012.64
+2012.63
 Art. 82
 
 Criteri per il risanamento
@@ -1986,13 +1957,6 @@ Criteri per il risanamento
 1 I Cantoni compilano l’inventario dei prelievi d’acqua esistenti definiti nell’arti-
 
 colo 29; l’inventario indica per ogni prelievo:
-
-62
-63
-64
-
-28
-
 a.
 
 la quantità d’acqua prelevata;
@@ -2008,16 +1972,6 @@ la portata di dotazione;
 d.
 
 la situazione giuridica.
-
-Abrogati dal n. II 33 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
-RS 711
-Nuovo testo giusta il n. I 11 della LF del 19 dic. 2003 sul programma di sgravio 2003,
-in vigore dal 1° dic. 2005 (RU 2004 1633 1647; FF 2003 4857).
-
-Protezione delle acque – LF
-
-814.20
 
 2 I Cantoni valutano i prelievi d’acqua elencati nell’inventario e decidono se e in
 
@@ -2037,7 +1991,7 @@ da provvedimenti secondo la presente legge, nella misura in cui non si arrechi a
 diritti esistenti di sfruttamento delle acque un pregiudizio tale da giustificare il versamento di un’indennità. Le misure giusta l’articolo 31 non danno luogo ad indennizzo, sempreché la concessione sia stata accordata dopo il 1° giugno 1987.
 2 Se interessi pubblici preponderanti esigono una protezione supplementare, l’auto-
 
-rità ordina le misure necessarie secondo la presente legge. La procedura di accertamento dell’obbligo di indennizzo e la determinazione dell’ammontare dell’indennizzo sono disciplinati dalla legge federale del 20 giugno 193065 sull’espropriazione.
+rità ordina le misure necessarie secondo la presente legge. La procedura di accertamento dell’obbligo di indennizzo e la determinazione dell’ammontare dell’indennizzo sono disciplinati dalla legge federale del 20 giugno 193064 sull’espropriazione.
 3 L’autorità ordina le misure al più tardi prima dell’inizio dei lavori di costruzione
 
 degli impianti destinati al prelievo d’acqua.
@@ -2046,53 +2000,65 @@ Sezione 3: Indennità
 Art. 84
 1 Le domande di indennità per impianti e installazioni la cui costruzione è iniziata
 
-prima dell’entrata in vigore della presente legge sono decise secondo il diritto previgente. L’indennità è calcolata secondo la capacità finanziaria del Cantone nel
+prima dell’entrata in vigore della presente legge sono decise secondo il diritto previ-
+
+63
+64
+
+28
+
+Nuovo testo giusta il n. I 11 della LF del 19 dic. 2003 sul programma di sgravio 2003,
+in vigore dal 1° dic. 2005 (RU 2004 1633 1647; FF 2003 4857).
+RS 711
+
+Protezione delle acque. LF
+
+814.20
+
+gente. L’indennità è calcolata secondo la capacità finanziaria del Cantone nel
 momento in cui è assegnata.
-2 …66
+2 …65
 
 Capitolo 3: Referendum e entrata in vigore
 Art. 85
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° novembre 199267
-65
-66
+Data dell’entrata in vigore: 1° novembre 199266
 
-RS 711
-Abrogato dal n. I della LF del 20 giu. 1997 (RU 1997 2243; FF 1996 IV 1041).
-
-29
-
-814.20
-
-Protezione dell'equilibrio ecologico
-
-Disposizioni finali della modifica del 20 giugno 199768
+Disposizioni finali della modifica del 20 giugno 199767
 1 Le domande di indennità giusta l’articolo 61 capoverso 2 lettere a, b, c, e ed f della
 
-legge sulla protezione delle acque nella versione del 24 gennaio 199169 sono decise
+legge sulla protezione delle acque nella versione del 24 gennaio 199168 sono decise
 secondo questo diritto se sono presentate prima del 1° gennaio 1995. Al posto della
 condizione ivi contenuta, secondo la quale i lavori di costruzione dovevano incominciare entro cinque anni dall’entrata in vigore della legge, subentra la condizione
 secondo cui la decisione di prima istanza sulla costruzione dell’impianto deve essere
 presa prima del 1° novembre 1997.
 2 Le domande di indennità giusta l’articolo 61 capoverso 1 lettera c della legge sulla
 
-protezione delle acque nella versione del 18 marzo 199470 sono decise secondo questo diritto se sono presentate prima del 1° novembre 2002 e se i provvedimenti sono
+protezione delle acque nella versione del 18 marzo 199469 sono decise secondo questo diritto se sono presentate prima del 1° novembre 2002 e se i provvedimenti sono
 presi e conteggiati prima di tale data.
 3 Le domande di indennità giusta l’articolo 61 capoverso 2 della legge sulla prote-
 
 zione delle acque nella versione del 18 marzo 1994, presentate prima dell’entrata in
 vigore della presente modifica, sono decise secondo il nuovo diritto.
 
+65
+66
 67
 68
 69
-70
 
-30
-
-DCF del 5 ott. 1992 (RU 1992 1887; FF 1992 V 346).
+Abrogato dal n. I della LF del 20 giu. 1997 (RU 1997 2243; FF 1996 IV 1041).
+DCF del 5 ott. 1992.
 RU 1997 2243
 RU 1992 1860
 RU 1994 1634
+
+29
+
+814.20
+
+30
+
+Protezione dell'equilibrio ecologico
