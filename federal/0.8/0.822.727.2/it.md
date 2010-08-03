@@ -4,8 +4,8 @@ sr: "0.822.727.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4207_4207_4207"
 title: "Convenzione n. 172 del 25 giugno 1991 concernente le condizioni di lavoro negli alberghi, ristoranti e esercizi pubblici affini"
 lang: "it"
-version: "2005-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4207_4207_4207/20050907/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4207_4207_4207-20050907-it-pdf-a.pdf"
+version: "2010-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4207_4207_4207/20100804/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4207_4207_4207-20100804-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 16 marzo 19932
 Ratificata con strumenti depositati dalla Svizzera il 15 febbraio 1994
 Entrata in vigore per la Svizzera il 15 febbraio 1995
 
-(Stato 15 novembre 2005)
+(Stato 4 agosto 2010)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale
@@ -114,7 +114,7 @@ dei datori di lavoro e dei lavoratori, escludere particolari categorie di lavora
 RS 0.820.1
 
 Condizioni di lavoro negli alberghi, ristoranti e esercizi
-pubblici affini - Convenzione n.172
+pubblici affini. Conv. n.172
 
 0.822.727.2
 
@@ -192,7 +192,7 @@ dopo la data di registrazione della sua ratifica.
 4
 
 Condizioni di lavoro negli alberghi, ristoranti e esercizi
-pubblici affini - Convenzione n.172
+pubblici affini. Conv. n.172
 
 0.822.727.2
 
@@ -254,22 +254,19 @@ Art. 16
 Le versioni francese e inglese del presente testo fanno parimenti fede.
 (Seguono le firme)
 
-6
-
-0.822.727.2
-
-Condizioni di lavoro negli alberghi, ristoranti e esercizi
-pubblici affini - Convenzione n.172
-
-Campo d'applicazione il 7 settembre 2005
+Campo d'applicazione il 4 agosto 20106
 Stati partecipanti
 
 Ratifica
+
+Entrata in vigore
 
 Austria
 Barbados
 Cipro
 Dominicana, Repubblica
+Figi
+Germania
 Guyana
 Iraq
 Irlanda
@@ -277,7 +274,7 @@ Libano
 Lussemburgo
 Messico
 Paesi Bassi
-Antille Olandesia
+Antille olandesia
 Spagna
 Svizzera
 Uruguay
@@ -286,6 +283,8 @@ Uruguay
 22 luglio
 28 febbraio
 4 giugno
+28 maggio
+14 novembre
 20 agosto
 9 luglio
 9 giugno
@@ -297,6 +296,8 @@ Uruguay
 1997
 1997
 1998
+2008
+2006
 1996
 2001
 1998
@@ -308,17 +309,21 @@ Uruguay
 22 luglio
 28 febbraio
 4 giugno
+28 maggio
+14 novembre
 20 agosto
 9 luglio
 9 giugno
 23 febbraio
 6 marzo
-7 luglio
+7 giugno
 
 1995
 1998
 1998
 1999
+2009
+2007
 1997
 2002
 1999
@@ -348,14 +353,12 @@ Uruguay
 
 a
 
-Entrata in vigore
+La Conv. s’applica alle Antille olandesi senza modifiche.
 
-La Conv. s'applica alle Antille olandesi senza modifiche.
+6
 
-7
+RU 1995 4212, 2005 5019 e 2010 3819.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
-0.822.727.2
-
-8
-
-Tutela dei lavoratori
+6

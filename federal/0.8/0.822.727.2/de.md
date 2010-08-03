@@ -4,8 +4,8 @@ sr: "0.822.727.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4207_4207_4207"
 title: "Übereinkommen Nr. 172 vom 25. Juni 1991 über die Arbeitsbedingungen in Hotels, Gaststätten und ähnlichen Betrieben"
 lang: "de"
-version: "2005-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4207_4207_4207/20050907/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4207_4207_4207-20050907-de-pdf-a.pdf"
+version: "2010-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4207_4207_4207/20100804/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4207_4207_4207-20100804-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 16. März 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Februar 1994
 In Kraft getreten für die Schweiz am 15. Februar 1995
 
-(Stand am 15. November 2005)
+(Stand am 4. August 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -46,11 +46,11 @@ dabei bestimmt, dass diese Anträge die Form eines internationalen Übereinkomme
 erhalten sollen.
 
 AS 1995 4207; BBl 1992 III 741
+1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1995 4206
-1
 
 1
 
@@ -69,8 +69,7 @@ Hotels und ähnlichen Beherbergungsbetrieben;
 
 b)
 
-Gaststätten und ähnlichen Betrieben, die Speisen, Getränke oder beides
-verabreichen.
+Gaststätten und ähnlichen Betrieben, die Speisen, Getränke oder beides verabreichen.
 
 2. Die Definition der vorstehend in den Buchstaben a) und b) genannten Kategorien
 ist von jedem Mitglied unter Berücksichtigung der innerstaatlichen Verhältnisse und
@@ -153,7 +152,7 @@ SR 0.820.1
 
 Arbeitnehmerschutz
 
-4. Die betreffenden Arbeitnehmer sind, soweit möglich, rechtzeitig im voraus über
+4. Die betreffenden Arbeitnehmer sind, soweit möglich, rechtzeitig im Voraus über
 die Einteilung der Arbeitszeiten zu unterrichten, damit sie ihr Privat- und Familienleben entsprechend einrichten können.
 Art. 5
 1. Falls von Arbeitnehmern verlangt wird, an Feiertagen zu arbeiten, müssen sie
@@ -177,10 +176,9 @@ den in Artikel 1 erwähnten Betrieben zu verbieten.
 Art. 8
 1. Die Bestimmungen dieses Übereinkommens können durch die innerstaatliche
 Gesetzgebung, durch Gesamtarbeitsverträge, Schiedssprüche, gerichtliche Entscheidungen oder auf eine andere geeignete, den innerstaatlichen Gepflogenheiten entsprechende Weise durchgeführt werden.
-2. In Mitgliedstaaten, in denen die Bestimmungen dieses Übereinkommens
-üblicherweise Sache von Vereinbarungen zwischen Arbeitgebern oder Arbeitgeberverbänden und Arbeitnehmerverbänden sind oder üblicherweise auf anderem Wege
-als dem der rechtlichen Regelung durchgeführt werden, gelten diese Bestimmungen
-als erfüllt, wenn sie durch solche Vereinbarungen oder andere Mittel auf die überwiegende Mehrheit der betreffenden Arbeitnehmer Anwendung finden.
+2. In Mitgliedstaaten, in denen die Bestimmungen dieses Übereinkommens üblicherweise Sache von Vereinbarungen zwischen Arbeitgebern oder Arbeitgeberverbänden und Arbeitnehmerverbänden sind oder üblicherweise auf anderem Wege als
+dem der rechtlichen Regelung durchgeführt werden, gelten diese Bestimmungen als
+erfüllt, wenn sie durch solche Vereinbarungen oder andere Mittel auf die überwiegende Mehrheit der betreffenden Arbeitnehmer Anwendung finden.
 
 4
 
@@ -255,17 +253,21 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 6
 
-Arbeitsbedingungen in Hotels, Gaststätten und ähnlichen Betrieben
-
 0.822.727.2
 
-Geltungsbereich am 7. September 2005
+Arbeitsbedingungen in Hotels, Gaststätten und ähnlichen Betrieben
+
+Geltungsbereich am 4. August 20106
 Vertragsstaaten
 
 Ratifikation
 
+Inkrafttreten
+
 Barbados
+Deutschland
 Dominikanische Republik
+Fidschi
 Guyana
 Irak
 Irland
@@ -281,26 +283,44 @@ Uruguay
 Zypern
 
 22. Juli
-4. Juni
-20. August
-9. Juli
-9. Juni
-23. Februar
-6. März
-7. Juni
-
-a
-
-In-Kraft-Treten
-
 1997
+14. November 2006
+4. Juni
 1998
+28. Mai
+2008
+20. August
 1996
+9. Juli
 2001
+9. Juni
 1998
+23. Februar
 2000
+6. März
 2003
+7. Juni
 1993
+
+22. Juli
+1998
+14. November 2007
+4. Juni
+1999
+28. Mai
+2009
+20. August
+1997
+9. Juli
+2002
+9. Juni
+1999
+23. Februar
+2001
+6. März
+2004
+7. Juli
+1994
 
 15. Juni
 1999
@@ -314,24 +334,6 @@ In-Kraft-Treten
 28. Februar
 1997
 
-22. Juli
-4. Juni
-20. August
-9. Juli
-9. Juni
-23. Februar
-6. März
-7. Juli
-
-1998
-1999
-1997
-2002
-1999
-2001
-2004
-1994
-
 15. Juni
 1999
 2. Mai
@@ -344,7 +346,15 @@ In-Kraft-Treten
 28. Februar
 1998
 
-Das Übereink. findet auf die Niederländischen Antillen Anwendung ohne Änderungen.
+a
+
+Das Übereink. findet auf die Niederländischen Antillen ohne Änderungen Anwendung.
+
+6
+
+AS 1995 4212, 2005 5019 und 2010 3819.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 7
 

@@ -4,8 +4,8 @@ sr: "0.822.727.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4207_4207_4207"
 title: "Convention n<sup>o</sup> 172 du 25 juin 1991 concernant les conditions de travail dans les hôtels, restaurants et établissements similaires"
 lang: "fr"
-version: "2005-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4207_4207_4207/20050907/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4207_4207_4207-20050907-fr-pdf-a.pdf"
+version: "2010-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4207_4207_4207/20100804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4207_4207_4207-20100804-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 16 mars 19931
 Instrument de ratification déposé par la Suisse le 15 février 1994
 Entrée en vigueur pour la Suisse le 15 février 1995
 
-(Etat le 15 novembre 2005)
+(Etat le 4 août 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -57,8 +57,8 @@ RO 1995 4206
 Protection des travailleurs
 
 Art. 1
-1. Sous réserve des dispositions de l’article 2, paragraphe 1, la présente convention
-s’applique aux travailleurs occupés:
+1. Sous réserve des dispositions de l’art. 2, par. 1, la présente convention s’applique
+aux travailleurs occupés:
 a)
 
 dans les hôtels et établissements similaires qui offrent un hébergement;
@@ -68,7 +68,7 @@ b)
 dans les restaurants et établissements similaires qui fournissent des repas,
 des boissons ou les deux.
 
-2. La définition des catégories visées aux alinéas a) et b) ci-dessus sera arrêtée par
+2. La définition des catégories visées aux al. a) et b) ci-dessus sera arrêtée par
 chaque Membre à la lumière des conditions nationales et après consultation des
 organisations d’employeurs et de travailleurs intéressées. Tout Membre qui ratifie la
 convention peut, après consultation des organisations d’employeurs et de travailleurs intéressées, exclure de son application des types particuliers d’établissements
@@ -90,18 +90,17 @@ une déclaration notifiée au Directeur général du Bureau international du
 Travail.
 
 4. Tout Membre qui ratifie la présente convention doit, dans le premier rapport sur
-l’application de celle-ci qu’il est tenu de présenter en vertu de l’article 22 de la
-Constitution de l’Organisation internationale du Travail2, indiquer, avec motifs à
-l’appui, les types d’établissements qui ont été l’objet d’une exclusion en application
-du paragraphe 2 ci-dessus en indiquant les positions respectives des organisations
-d’employeurs et de travailleurs intéressées quant à ces exclusions, et exposer, dans
-les rapports ultérieurs, l’état de sa législation et de sa pratique quant auxdits établissements, en précisant dans quelle mesure il a été donné suite, ou il est proposé de
-donner suite, à la présente convention dans les établissements en question.
+l’application de celle-ci qu’il est tenu de présenter en vertu de l’art. 22 de la Constitution de l’Organisation internationale du Travail2, indiquer, avec motifs à l’appui,
+les types d’établissements qui ont été l’objet d’une exclusion en application du par. 2
+ci-dessus en indiquant les positions respectives des organisations d’employeurs et de
+travailleurs intéressées quant à ces exclusions, et exposer, dans les rapports ultérieurs, l’état de sa législation et de sa pratique quant auxdits établissements, en
+précisant dans quelle mesure il a été donné suite, ou il est proposé de donner suite, à
+la présente convention dans les établissements en question.
 Art. 2
 1. Aux fins de la présente convention, l’expression «travailleurs intéressés» désigne
 les travailleurs, occupés dans les établissements auxquels la convention s’applique
-conformément aux dispositions de l’article 1, quelles que soient la nature et la durée
-de leur relation d’emploi. Néanmoins, tout Membre peut, à la lumière du droit, des
+conformément aux dispositions de l’art. 1, quelles que soient la nature et la durée de
+leur relation d’emploi. Néanmoins, tout Membre peut, à la lumière du droit, des
 conditions et de la pratique nationales, et après consultation des organisations
 d’employeurs et de travailleurs intéressées, exclure certaines catégories particulières
 
@@ -117,10 +116,10 @@ Conditions de travail dans les hôtels, restaurants et établissements similaire
 
 de travailleurs de l’application de la totalité des dispositions de la présente convention ou de certaines d’entre elles.
 2. Tout Membre qui ratifie la présente convention devra, dans le premier rapport sur
-l’application de celle-ci qu’il est tenu de présenter en vertu de l’article 22 de la
-Constitution de l’Organisation internationale du Travail3, indiquer, avec motifs à
-l’appui, les catégories de travailleurs qui ont fait l’objet d’une exclusion en application du paragraphe 1 ci-dessus et exposer, dans les rapports ultérieurs, tout progrès
-accompli sur la voie d’une plus large application.
+l’application de celle-ci qu’il est tenu de présenter en vertu de l’art. 22 de la Constitution de l’Organisation internationale du Travail3, indiquer, avec motifs à l’appui,
+les catégories de travailleurs qui ont fait l’objet d’une exclusion en application du
+par. 1 ci-dessus et exposer, dans les rapports ultérieurs, tout progrès accompli sur la
+voie d’une plus large application.
 Art. 3
 1. Tout Membre doit, sans porter atteinte à l’autonomie des organisations d’employeurs et de travailleurs intéressées, adopter et appliquer, de manière appropriée
 au droit, aux conditions et à la pratique nationales, une politique visant à améliorer
@@ -159,8 +158,7 @@ Protection des travailleurs
 suffisante pour donner droit à un congé annuel complet, les travailleurs intéressés
 doivent avoir droit à des congés payés proportionnels à la durée de la période de
 service, ou au paiement d’un salaire compensatoire, selon ce qui sera déterminé par
-la négociation collective ou conformément à la législation ou à la pratique
-nationales.
+la négociation collective ou conformément à la législation ou à la pratique nationales.
 Art. 6
 1. Le terme «pourboire» désigne la somme que le client donne volontairement au
 travailleur en sus du montant qu’il doit payer pour les services reçus.
@@ -168,7 +166,7 @@ travailleur en sus du montant qu’il doit payer pour les services reçus.
 rémunération de base versée à intervalles réguliers.
 Art. 7
 Là où cette pratique existe, l’achat et la vente des emplois dans les établissements
-visés à l’article 1 doivent être interdits.
+visés à l’art. 1 doivent être interdits.
 Art. 8
 1. L’application des dispositions de la présente convention peut être assurée par
 voie de législation nationale, de conventions collectives, de sentences arbitrales ou
@@ -214,10 +212,9 @@ Membres de l’Organisation sur la date à laquelle la présente convention entr
 vigueur.
 Art. 13
 Le Directeur général du Bureau international du Travail communiquera au Secrétaire
-général des Nations Unies, aux fins d’enregistrement, conformément à l’article 102
-de la Charte des Nations Unies4, des renseignements complets au sujet de toutes
-ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément
-aux articles précédents.
+général des Nations Unies, aux fins d’enregistrement, conformément à l’art. 102 de
+la Charte des Nations Unies4, des renseignements complets au sujet de toutes ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément aux
+articles précédents.
 Art. 14
 Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application
 de la présente convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la
@@ -239,7 +236,8 @@ totale ou partielle de la présente convention, et à moins que la nouvelle conv
 ne dispose autrement:
 a)
 
-la ratification par un Membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’article 11 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention
+la ratification par un Membre de la nouvelle convention portant révision
+entraînerait de plein droit, nonobstant l’art. 11 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention
 portant révision soit entrée en vigueur;
 
 b)
@@ -255,15 +253,25 @@ Les versions française et anglaise du texte de la présente convention font ég
 foi.
 (Suivent les signatures)
 
-Champ d’application le 7 septembre 2005
+6
+
+Conditions de travail dans les hôtels, restaurants et établissements similaires
+
+0.822.727.2
+
+Champ d’application le 4 août 20105
 Etats parties
 
 Ratification
 
+Entrée en vigueur
+
+Allemagne
 Autriche
 Barbade
 Chypre
 Espagne
+Fidji
 Guyana
 Iraq
 Irlande
@@ -276,10 +284,12 @@ République dominicaine
 Suisse
 Uruguay
 
+14 novembre
 2 mai
 22 juillet
 28 février
 7 juillet
+28 mai
 20 août
 9 juillet
 9 juin
@@ -287,10 +297,12 @@ Uruguay
 6 mars
 7 juin
 
+2006
 1994
 1997
 1997
 1993
+2008
 1996
 2001
 1998
@@ -298,10 +310,12 @@ Uruguay
 2003
 1993
 
+14 novembre
 2 mai
 22 juillet
 28 février
 7 juillet
+28 mai
 20 août
 9 juillet
 9 juin
@@ -309,10 +323,12 @@ Uruguay
 6 mars
 7 juillet
 
+2007
 1995
 1998
 1998
 1994
+2009
 1997
 2002
 1999
@@ -342,8 +358,18 @@ Uruguay
 
 a
 
-6
-
-Entrée en vigueur
-
 La Convention s’applique aux Antilles néerlandaises sans modifications.
+
+5
+
+RO 1995 4212, 2005 5019 et 2010 3819.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+7
+
+0.822.727.2
+
+8
+
+Protection des travailleurs
