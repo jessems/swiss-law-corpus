@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "141.1"
 title: "Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrats"
 lang: "de"
-version: "2009-12-05"
-source: "https://www.lexfind.ch/tolv/110428/de"
+version: "2010-08-04"
+source: "https://www.lexfind.ch/tolv/110430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20641"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Fassung gemäss Änderung vom 24. Sept. 2009 (GS 30, 333); in Kraft am 5. Dez. 2
 2)
 
 1
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 1. 2011 – 12
 
 141.1
 §3
@@ -138,7 +138,7 @@ Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 Fassung gemäss Änderung vom 24. Sept. 2009 (GS 30, 333); in Kraft am 5. Dez. 2009.
 
 3
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 1. 2011 – 12
 
 141.1
 §9
@@ -229,7 +229,7 @@ Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004
 3)
 
 5
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 1. 2011 – 12
 
 141.1
 2
@@ -283,16 +283,19 @@ Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 161); in Kraft am 1. Jan. 200
 Justizprüfungskommission
 1
 Die Justizprüfungskommission prüft die Rechenschaftsberichte des
-Obergerichts und des Verwaltungsgerichts.
+Obergerichts und des Verwaltungsgerichts sowie den Tätigkeitsbericht
+der Ombudsperson.2)
 2
 Der Justizprüfungskommission obliegen ausserdem:
 a) die Prüfung der Begnadigungsgesuche;
 b) die Begutachtung von Petitionen, sofern diese vom Kantonsrat nicht der
 Regierung zur Berichterstattung und Antragstellung oder zur direkten Erledigung überwiesen werden;
-c) die Oberaufsicht über den Strafvollzug.2)
+c) die Oberaufsicht über den Strafvollzug;3)
+d) die Vorbereitung der Wahl der Ombudsperson und deren Stellvertretung
+durch den Kantonsrat.2)
 3
-Für die Behandlung von Geschäften aus dem Bereich der Justizgesetzgebung wird die Justizprüfungskommission um acht auf 15 Mitglieder erweitert. Die Wahl dieser zusätzlichen Mitglieder erfolgt für die ganze Amtsdauer.3)
-§ 19bis 4)
+Für die Behandlung von Geschäften aus dem Bereich der Justizgesetzgebung wird die Justizprüfungskommission um acht auf 15 Mitglieder erweitert. Die Wahl dieser zusätzlichen Mitglieder erfolgt für die ganze Amtsdauer.4)
+§ 19bis 5)
 Konkordatskommission
 1
 Die Konkordatskommission besteht aus sieben Mitgliedern. Sie wirkt
@@ -306,25 +309,28 @@ c) das Recht, dem Regierungsrat für die Verhandlungen und Entscheide
 Empfehlungen zu erteilen;
 d) die Berichterstattung und Unterbreitung eines Antrags an den Kantonsrat
 gleichzeitig mit der Vorlage des Regierungsrates.
-§ 201)
-Redaktionskommission
-Die Redaktionskommission besorgt die sprachliche Bereinigung der vom
-Kantonsrat durchberatenen Gesetze und Beschlüsse. Sie hat alle Änderungen
-dem Kantonsrat vorzulegen.
+
 Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
-Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 166); in Kraft am 1. Jan. 2008.
+Fassung gemäss § 19 Ombudsgesetz vom 27. Mai 2010 (GS 30, 551); in Kraft am 4. Aug. 2010.
 3)
-Fassung gemäss Änderung vom 24. Febr. 2005 (GS 28, 311); in Kraft am 5. März 2005.
+Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 166); in Kraft am 1. Jan. 2008.
 4)
+Fassung gemäss Änderung vom 24. Febr. 2005 (GS 28, 311); in Kraft am 5. März 2005.
+5)
 Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
 1)
 2)
 
 7
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 1. 2011 – 12
 
 141.1
-§ 20bis 1)
+§ 201)
+Redaktionskommission
+Die Redaktionskommission besorgt die sprachliche Bereinigung der vom
+Kantonsrat durchberatenen Gesetze und Beschlüsse. Sie hat alle Änderungen
+dem Kantonsrat vorzulegen.
+§ 20bis 2)
 Begleitkommission Pragma
 1
 Der Regierungsrat erstattet dem Kantonsrat jährlich Bericht über die
@@ -337,7 +343,7 @@ des Projektes zu informieren.
 4
 Sie nimmt Einsicht in die erarbeiteten Leistungsaufträge der Pilotämter
 und -abteilungen und gibt dem Regierungsrat Empfehlungen dazu ab.
-§ 212)
+§ 211)
 Nichtständige Kommissionen, besondere Untersuchungskommissionen
 1
 Der Kantonsrat kann für jedes in seine Kompetenz fallende Geschäft
@@ -345,7 +351,7 @@ eine Kommission zur Vorberatung und Antragstellung ernennen.
 2
 Der Kantonsrat kann aus seiner Mitte auch besondere Untersuchungskommissionen wählen. Diese sind befugt, alle im Dienste des Kantons stehenden Personen zur Sache einzuvernehmen. Die Einvernommenen sind vom
 Amtsgeheimnis entbunden.
-§ 222)
+§ 221)
 Wahl, Aufgaben und Organisation der Kommissionen
 1
 Die Kommissionen und ihre Präsidenten werden in geheimer oder in offener Abstimmung gewählt. Der Präsident ist dafür verantwortlich, dass die
@@ -353,23 +359,20 @@ Kommission die gestellten Aufgaben rechtzeitig erfüllt. Als Mitglieder der
 Kommissionen können nur Mitglieder des Kantonsrates gewählt werden.
 2
 Die Fraktionen sollen in den Kommissionen angemessen, d.h. proportional zur Anzahl ihrer Parlamentssitze, vertreten sein. Die Zuteilung der
-Kommissionssitze erfolgt auf Antrag der Fraktionschefkonferenz in sinngemässer Anwendung der §§ 61 und 62 des Gesetzes über die Wahlen und Abstimmungen3).4)
-2 bis
-In die Kommissionen sind auch Ratsmitglieder wählbar, die keiner
-Fraktion angehören. Eine Gruppe von mindestens drei Ratsmitgliedern kann
-eine Fraktion bilden, in dem sie sich als solche konstituiert und beim Büro anmeldet.4)
-Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 161); in Kraft am 1. Jan. 2005.
-Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
-3)
-BGS 131.1
-4)
-Fassung gemäss Änderung vom 24. Febr. 2005 (GS 28, 311); in Kraft am 5. März 2005.
+
 1)
 2)
 
 8
 
+Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
+Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 161); in Kraft am 1. Jan. 2005.
+
 141.1
+Kommissionssitze erfolgt auf Antrag der Fraktionschefkonferenz in sinngemässer Anwendung der §§ 46 und 47 des Gesetzes über die Wahlen und Abstimmungen1).2)
+2 bis
+In die Kommissionen sind auch Ratsmitglieder wählbar, die keiner Fraktion angehören. Eine Gruppe von mindestens drei Ratsmitgliedern kann eine
+Fraktion bilden, in dem sie sich als solche konstituiert und beim Büro anmeldet.2)
 3
 Das Sekretariat der Kommissionen wird, je nach Zuständigkeitsbereich,
 von einem Beamten der Verwaltung oder der Gerichte besorgt.
@@ -381,8 +384,7 @@ Orientierung der Öffentlichkeit entscheidet die Kommission.
 5
 Bei Abstimmungen stimmt der Präsident der Kommission mit. Ergibt
 sich Stimmengleichheit, so zählt die Stimme des Präsidenten doppelt.
-
-§ 231)
+§ 233)
 Teilnahme Dritter an Kommissionssitzungen
 1
 Die Kommissionen laden in der Regel den Vertreter des Regierungsrates
@@ -396,7 +398,7 @@ Die Kommissionen sind befugt, Gutachten bis zum Betrag von
 Fr. 30 000.– einzuholen und in Anwesenheit des Vorstehers der zuständigen
 Direktion oder des Vertreters des entsprechenden Gerichts Mitarbeiter des
 Kantons sowie Aussenstehende anzuhören.
-§ 241)
+§ 243)
 Auskunfts- und Akteneinsichtsrecht der Kommissionen
 1
 Die Kommissionen sind befugt, in sämtliche Akten des Beratungsgegenstandes Einsicht zu nehmen und von den zuständigen Direktionen beziehungsweise Gerichten alle zur Erfüllung ihrer Aufgaben notwendigen
@@ -405,30 +407,31 @@ Auskünfte zu verlangen. Der Persönlichkeitsschutz und die Geheimnissphäre sin
 Verweigert eine Direktion bzw. ein Gericht die verlangte Auskunft oder
 Akteneinsicht, entscheidet nach Anhörung eines Vertreters der Regierung
 bzw. des zuständigen Gerichts das Büro des Kantonsrates.
-3
-Soweit Kommissionsmitglieder und übrige Teilnehmer an Kommissionssitzungen Kenntnis von Akten oder Äusserungen erhalten, die dem Amtsgeheimnis unterstehen, sind sie ihrerseits an das Amtsgeheimnis gebunden.
-§ 24bis 2)
-Sachverständige
-1
-Die Kommissionen können im Rahmen bewilligter Budgetkredite externe Sachverständige beiziehen.
+BGS 131.1
+Fassung gemäss Änderung vom 24. Febr. 2005 (GS 28, 311); in Kraft am 5. März 2005.
+3)
+Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 1)
 2)
 
-Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
-Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
-
 9
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 1. 2011 – 12
 
 141.1
+3
+Soweit Kommissionsmitglieder und übrige Teilnehmer an Kommissionssitzungen Kenntnis von Akten oder Äusserungen erhalten, die dem Amtsgeheimnis unterstehen, sind sie ihrerseits an das Amtsgeheimnis gebunden.
+
+§ 24bis 1)
+Sachverständige
+1
+Die Kommissionen können im Rahmen bewilligter Budgetkredite externe Sachverständige beiziehen.
 2
 Diesen stehen bezüglich Auskunfts- und Akteneinsichtsrecht die gleichen Befugnisse zu wie den Kommissionen.
 3
 Sie sind auf ihr Berufs- und Geschäftsgeheimnis ausdrücklich zu verpflichten.
-§ 251)
+§ 252)
 Verhandlungen und Abstimmungen
-
-§ 262)
+§ 263)
 Berichterstatter und Anträge
 Die Kommissionen bezeichnen ihren Berichterstatter, der ihre Anträge
 vor dem Kantonsrat zu vertreten hat. Die Kommissionsminderheiten können
@@ -436,14 +439,26 @@ ebenfalls einen Berichterstatter ernennen. Sobald die Kommission zur Berichterst
 
 III. Die Verhandlungen des Kantonsrates
 1. Die Sitzungen
-§ 272)
+§ 273)
 Einberufung
 1
 Der Rat versammelt sich an den vom Büro festgelegten Daten. Im Übrigen beruft der Präsident den Rat ein, wenn der Regierungsrat oder ein Viertel
 der Ratsmitglieder es unter Angabe der Gründe schriftlich verlangen.
 2
-Sitzungstermine und Beratungsgegenstände werden in der Regel zweimal, erstmals mindestens 10 Tage vor der Sitzung, im Amtsblatt bekanntgegeben. Ausserdem stellt die Staatskanzlei den Ratsmitgliedern eine schriftliche Einladung zu.3)
-§ 284)
+Sitzungstermine und Beratungsgegenstände werden in der Regel zweimal, erstmals mindestens 10 Tage vor der Sitzung, im Amtsblatt bekanntgegeben. Ausserdem stellt die Staatskanzlei den Ratsmitgliedern eine schriftliche Einladung zu.4)
+Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
+Aufgehoben durch Änderung vom 31. Okt. 1991 (GS 23, 841).
+3)
+Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
+4)
+Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
+1)
+2)
+
+10
+
+141.1
+§ 28
 Beginn der Sitzungen
 1
 Die Sitzungen beginnen in der Regel um 8.30 Uhr und dauern bis
@@ -451,18 +466,6 @@ Die Sitzungen beginnen in der Regel um 8.30 Uhr und dauern bis
 2
 Der Präsident kann mit Zustimmung des Rates ohne vorherige Ankündigung eine weitere Sitzung auf den Nachmittag oder auf einen der folgenden
 Tage ansetzen.
-Aufgehoben durch Änderung vom 31. Okt. 1991 (GS 23, 841).
-Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
-3)
-Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
-4)
-Eingefügt durch Änderung vom 28. Juni 1990 (GS 23, 627).
-1)
-2)
-
-10
-
-141.1
 § 291)
 Präsenzpflicht der Mitglieder des Regierungsrates
 Die Mitglieder des Regierungsrates sind verpflichtet, den Verhandlungen
@@ -485,12 +488,6 @@ Im allgemeinen Interesse kann die Abhaltung von geheimen Sitzungen
 beschlossen werden.
 3
 Vor Beratung über die Frage, ob eine geheime Sitzung zu halten sei, haben sich die Zuhörer und die Vertreter der Presse zu entfernen. Wird die geheime Beratung beschlossen, so sind die Mitglieder verpflichtet, über die Verhandlungen Stillschweigen zu beobachten.
-§ 311)
-Publikum und Medien
-Dem Publikum und den Vertretern der Medien sind zur Verfolgung der
-Verhandlungen besondere Plätze angewiesen. Die Zuhörer haben Stillschweigen zu bewahren und Zustimmungs- oder Missfallensäusserungen zu
-unterlassen. Zuwiderhandelnde werden auf Anordnung des Präsidenten weggewiesen. Nach fruchtloser Mahnung kann der Präsident die Wegweisung
-sämtlicher Zuhörer anordnen. Die Sitzung wird bis zur Ausführung der Weisung eingestellt.
 
 1)
 2)
@@ -499,10 +496,16 @@ Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 Eingefügt durch Änderung vom 28. Juni 1990 (GS 23, 627).
 
 11
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 1. 2011 – 12
 
 141.1
-§ 31bis 1)
+§ 311)
+Publikum und Medien
+Dem Publikum und den Vertretern der Medien sind zur Verfolgung der
+Verhandlungen besondere Plätze angewiesen. Die Zuhörer haben Stillschweigen zu bewahren und Zustimmungs- oder Missfallensäusserungen zu
+unterlassen. Zuwiderhandelnde werden auf Anordnung des Präsidenten weggewiesen. Nach fruchtloser Mahnung kann der Präsident die Wegweisung
+sämtlicher Zuhörer anordnen. Die Sitzung wird bis zur Ausführung der Weisung eingestellt.
+§ 31bis 2)
 Tonaufnahmen, Radio, Fernsehen usw.
 1
 Die Verhandlungen können auf ein Tonband aufgenommen werden, das
@@ -519,7 +522,7 @@ Präsenzpflicht
 1
 Die Mitglieder sind gehalten, allen Sitzungen und während ihrer ganzen
 Dauer beizuwohnen. Entschuldigungen sind der Staatskanzlei zuhanden des
-Ratspräsidenten bekanntzugeben.1)
+Ratspräsidenten bekanntzugeben.2)
 2
 Die Sitzung wird mit einmaligem Namensaufruf eröffnet. Später erscheinende Mitglieder haben sich beim Standesweibel zu melden und sich in
 der Präsenzliste persönlich einzutragen. Ein Mitglied, das sich beim Namensaufruf nicht meldet oder sich nicht in die Präsenzliste eingetragen hat,
@@ -529,31 +532,33 @@ Beschlussfähigkeit
 1
 Um gültig verhandeln zu können, ist die Anwesenheit der absoluten
 Mehrheit sämtlicher Mitglieder des Kantonsrates notwendig.
+1)
+2)
+
+Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
+Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
+
+12
+
+141.1
 2
 Sobald die Zahl der anwesenden Mitglieder unter der zur Gültigkeit der
 Verhandlungen festgestellten Anzahl sich befindet, lässt der Präsident einen
 zweiten Namensaufruf vornehmen. Ist der Rat nicht beschlussfähig, so wird
 die Sitzung aufgehoben. Abwesende Mitglieder verlieren ihren Anspruch auf
 das Sitzungsgeld.
-§ 342)
+
+§ 341)
 Sitzungsgelder
 Die Sitzungsgelder der Mitglieder, des Büros und der Kommission werden durch das Besoldungsgesetz geregelt.
-1)
-2)
 
-Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
-Vgl. G über die Entschädigung der nebenamtlichen Behördenmitglieder vom 27. Jan. 1994 (BGS 154.25).
-
-12
-
-141.1
 2. Die Gegenstände der Beratung
 § 35
-Einbringen der Geschäfte1)
+Einbringen der Geschäfte2)
 Die Beratungsgegenstände gelangen an den Kantonsrat:
-1. durch Ausübung des Initiativrechtes gemäss § 35 der Kantonsverfassung2); 3)
+1. durch Ausübung des Initiativrechtes gemäss § 35 der Kantonsverfassung3); 4)
 2. durch Berichte und Anträge des Regierungsrates;
-3. durch Berichte und Anträge des Obergerichtes und des Verwaltungsgerichtes;1)
+3. durch Berichte und Anträge des Obergerichtes und des Verwaltungsgerichtes;2)
 4. durch Berichte und Anträge der kantonsrätlichen Kommissionen;
 5. durch Motionen, Postulate und Interpellationen;
 6. durch Petitionen und Beschwerden.
@@ -566,38 +571,35 @@ die innert 9 Monaten dem Rat Bericht und Antrag zu unterbreiten hat.
 Wenn die Kommission eine Erstreckung der Verhandlungsfrist im Sinne
 von § 35 Abs. 4 KV für notwendig erachtet, hat sie dem Kantonsrat spätestens
 nach vier Monaten Antrag zu stellen.
-§ 374)
-Berichte und Anträge
-Die Berichte und Anträge des Regierungsrates oder der kantonsrätlichen
-Kommissionen sind den Ratsmitgliedern spätestens acht Tage vor der Sitzung
-schriftlich zuzustellen. In besonderen Fällen sind Ausnahmen gestattet.
-§ 385)
-Motionen und Postulate
-1
-Motionen sind selbständige Anträge, durch deren Erheblicherklärung
-der Regierungsrat oder eine Kommission des Kantonsrates verbindlich beauftragt wird, einen Gesetzes- oder Beschlussesentwurf vorzulegen oder bestimmte Massnahmen zu treffen.
+Vgl. G über die Entschädigung der nebenamtlichen Behördenmitglieder vom 27. Jan. 1994 (BGS 154.25).
 Fassung gemäss Änderung vom 28. Juni 1990 (GS 23, 627).
-BGS 111.1
 3)
-Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
+BGS 111.1
 4)
-Fassung gemäss KRB vom 28. Aug. 1969 (GS 19, 603).
-5)
-Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
+Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 1)
 2)
 
 13
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 1. 2011 – 12
 
 141.1
+§ 371)
+Berichte und Anträge
+Die Berichte und Anträge des Regierungsrates oder der kantonsrätlichen
+Kommissionen sind den Ratsmitgliedern spätestens acht Tage vor der Sitzung
+schriftlich zuzustellen. In besonderen Fällen sind Ausnahmen gestattet.
+§ 382)
+Motionen und Postulate
+1
+Motionen sind selbständige Anträge, durch deren Erheblicherklärung
+der Regierungsrat oder eine Kommission des Kantonsrates verbindlich beauftragt wird, einen Gesetzes- oder Beschlussesentwurf vorzulegen oder bestimmte Massnahmen zu treffen.
 2
 Postulate sind selbständige Anträge, durch deren Erheblicherklärung der
 Regierungsrat eingeladen wird, einen Gesetzes- oder Beschlussesentwurf
 vorzulegen oder bestimmte Massnahmen zu treffen.
 3
-Motionen und Postulate können sowohl in Form der allgemeinen Anregung als auch als ausgearbeitete Gesetzesentwürfe eingereicht werden.1)
-
+Motionen und Postulate können sowohl in Form der allgemeinen Anregung als auch als ausgearbeitete Gesetzesentwürfe eingereicht werden.3)
 § 392)
 Behandlung der Motionen und Postulate
 1
@@ -610,39 +612,38 @@ Der Regierungsrat oder die Kommission des Kantonsrates haben binnen
 Jahresfrist seit der Überweisung dem Kantonsrat Bericht über die Annahme
 oder Ablehnung zu unterbreiten. In Ausnahmefällen kann der Kantonsrat die
 Frist auf Grund eines Zwischenberichtes des Regierungsrates oder der Kommission maximal um ein Jahr erstrecken. Liegen äussere Umstände vor, welche die fristgemässe Berichterstattung verunmöglichen, so kann der Kantonsrat die Frist aufgrund eines Zwischenberichtes des Regierungsrates oder
-der zuständigen Kommission nochmals erstrecken.3)
+der zuständigen Kommission nochmals erstrecken.4)
 3
 Auf Antrag eines Ratsmitgliedes oder des Regierungsrates kann der Rat
 eine Motion als Postulat oder ein Postulat als Motion überweisen bzw. erheblich erklären, sofern der Motionär oder Postulant einverstanden ist.1)
-4
-Stehen Motionen oder Postulate mit einem beim Kantonsrat anhängigen
-Beratungsgegenstand im Zusammenhang, so sind sie in der Regel mit diesem
-zu erledigen und gleich gewöhnlichen Anträgen zu behandeln.
-§ 39bis 4)
-Erledigung erheblich erklärter Motionen und Postulate
-1
-Die Vorlagen, die durch erheblich erklärte Motionen und Postulate verlangt wurden, sind dem Kantonsrat innert drei Jahren seit der Erheblicherklärung zu unterbreiten.
-
-Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
+Fassung gemäss KRB vom 28. Aug. 1969 (GS 19, 603).
 Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 3)
-Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
+Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 4)
-Fassung gemäss Änderung vom 24. Febr. 2005 (GS 28, 313); in Kraft am 5. März 2005.
+Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
 1)
 2)
 
 14
 
 141.1
+4
+Stehen Motionen oder Postulate mit einem beim Kantonsrat anhängigen
+Beratungsgegenstand im Zusammenhang, so sind sie in der Regel mit diesem
+zu erledigen und gleich gewöhnlichen Anträgen zu behandeln.
+
+§ 39bis 1)
+Erledigung erheblich erklärter Motionen und Postulate
+1
+Die Vorlagen, die durch erheblich erklärte Motionen und Postulate verlangt wurden, sind dem Kantonsrat innert drei Jahren seit der Erheblicherklärung zu unterbreiten.
 2
 Liegen äussere Umstände vor, welche die fristgerechte Erledigung verunmöglichen, so kann der Kantonsrat die Frist aufgrund eines Zwischenberichtes des Regierungsrates oder der zuständigen Kommission erstrecken.
 3
 Sofern bei der Erheblicherklärung von Motionen und Postulaten eine davon abweichende Frist beschlossen wird, geht diese vor.
 4
 Die Frist von drei Jahren gemäss Abs. 1 beginnt bei bereits erheblich erklärten Motionen und Postulaten mit Inkrafttreten dieser Änderung.
-
-§ 401)
+§ 402)
 Interpellationen und Kleine Anfragen
 1
 Jedes Ratsmitglied ist befugt, vom Regierungsrat über jeden die Angelegenheit des Kantons betreffenden Gegenstand Auskunft zu verlangen, und
@@ -653,28 +654,30 @@ Mitgliedern des Kantonsrates und des Regierungsrates zuzustellen. Der Regierungs
 nach Bekanntgabe schriftlich zu beantworten. In Ausnahmefällen kann der
 Kantonsrat diese Frist erstrecken.
 3
-Der Interpellant kann erklären, ob er von der Antwort des Regierungsrates befriedigt ist. Eine Diskussion findet statt, sofern nicht der Rat mit einer
-Mehrheit von zwei Dritteln der anwesenden Mitglieder anders beschliesst.
+Der Interpellant kann erklären, ob er von der Antwort des Regierungsrates befriedigt ist. Eine Diskussion findet statt, sofern nicht der Rat mit
+einer Mehrheit von zwei Dritteln der anwesenden Mitglieder anders beschliesst.
 4
 Vom Eingang einer Kleinen Anfrage bei der Staatskanzlei gibt diese dem
 Ratspräsidenten und dem Regierungsrat Kenntnis. Der Regierungsrat hat die
 Kleine Anfrage binnen einer Frist von einem Monat nach Bekanntgabe
 schriftlich zu beantworten. Die Antwort der Regierung ist dem Kantonsrat
 schriftlich zuzustellen, womit das Geschäft für den Rat erledigt ist.
+
+1)
+2)
+
+Fassung gemäss Änderung vom 24. Febr. 2005 (GS 28, 313); in Kraft am 5. März 2005.
+Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
+
+15
+2. A. – 1. 1. 2011 – 12
+
+141.1
 § 41
 Petitionen und Beschwerden
 Petitionen und Beschwerden werden erst nach vorgängiger Berichterstattung und Antragstellung durch den Regierungsrat behandelt. Stehen sie dagegen in Zusammenhang mit einem vor dem Rat hängigen Beratungsgegenstand, so werden sie von der betreffenden kantonsrätlichen Kommission
 begutachtet, oder, sofern keine solche besteht, vom Rat direkt behandelt. Über
 die Erledigung der Eingaben ist den Gesuchstellern Bericht zu geben.
-
-1)
-
-Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
-
-15
-2. A. – 1. 1. 2010 – 9
-
-141.1
 3. Die Beratung
 § 421)
 Traktandenliste
@@ -683,10 +686,9 @@ Der Kantonsrat setzt die Reihenfolge der zu behandelnden Gegenstände endgültig
 § 43
 Eintretensfrage
 Bei jedem Beratungsgegenstand ist zuerst die Eintretensfrage zu behandeln. Wird Eintreten und sofortige Behandlung beschlossen, so folgt die
-artikelweise Beratung, sofern der Rat nicht beschliesst, die Vorlage abschnittweise oder in ihrer Gesamtheit zu beraten. Nach erfolgtem Eintretensbeschluss können Anträge auf Verschiebung, Rückzug der Vorlage oder Übergang zur Tagesordnung nur noch mit 2⁄3 -Mehrheit der anwesenden Mitglieder
-beschlossen werden. Der Rat kann jedoch immer mit einfacher Mehrheit die
-Überweisung einzelner Abschnitte oder Artikel an die Kommissionen oder an
-den Regierungsrat zu nochmaliger Prüfung und Berichterstattung beschliessen.
+artikelweise Beratung, sofern der Rat nicht beschliesst, die Vorlage abschnittweise oder in ihrer Gesamtheit zu beraten. Nach erfolgtem Eintretensbeschluss
+können Anträge auf Verschiebung, Rückzug der Vorlage oder Übergang zur
+Tagesordnung nur noch mit 2⁄3 -Mehrheit der anwesenden Mitglieder beschlossen werden. Der Rat kann jedoch immer mit einfacher Mehrheit die Überweisung einzelner Abschnitte oder Artikel an die Kommissionen oder an den Regierungsrat zu nochmaliger Prüfung und Berichterstattung beschliessen.
 § 44
 Berichterstatter
 Die Berichterstatter erhalten zuerst das Wort, sodann die Mitglieder der
@@ -696,9 +698,6 @@ Regierung handelt, und im Falle einer Motion oder Interpellation der Motionär b
 Anmeldung zum Wort
 Die Mitglieder, die zu einem in Beratung liegenden Gegenstande sprechen
 wollen, haben sich beim Präsidenten zu melden. Die Meldung zum Wort kann
-erst nach Eröffnung der Beratung stattfinden. Kein Mitglied darf sprechen,
-ohne das Wort erhalten zu haben.
-
 1)
 
 Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
@@ -706,6 +705,8 @@ Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 16
 
 141.1
+erst nach Eröffnung der Beratung stattfinden. Kein Mitglied darf sprechen,
+ohne das Wort erhalten zu haben.
 § 45bis 1)
 Bekanntgabe von Interessenbindungen
 Die Mitglieder geben ihre Interessenbindungen bekannt, wenn sie sich im
@@ -719,8 +720,8 @@ gesprochen hat.
 2
 Das Wort ist ausserhalb der Reihenfolge zu erteilen, wenn ein Mitglied
 des Rates die Beobachtung des Reglementes verlangt, einen Ordnungsantrag
-stellen, auf eine persönliche Bemerkung antworten oder einen Irrtum über
-Tatsachen berichtigen will. Ist ein Ordnungsantrag gestellt, so wird die Beratung in der Hauptsache bis zur Erledigung des Ordnungsantrages unterbrochen.
+stellen, auf eine persönliche Bemerkung antworten oder einen Irrtum über Tatsachen berichtigen will. Ist ein Ordnungsantrag gestellt, so wird die Beratung
+in der Hauptsache bis zur Erledigung des Ordnungsantrages unterbrochen.
 § 47
 Teilnahme des Präsidenten an der Diskussion
 Wünscht der Präsident sich an der Beratung zu beteiligen, so hat er beim
@@ -738,18 +739,18 @@ wenn er sich beleidigende Äusserungen erlaubt, so hat ihn der Präsident zur
 Ordnung zu rufen. Der Antrag auf Ordnungsruf kann auch von einem Ratsmitglied gestellt werden, worauf der Rat ohne Diskussion über den Antrag abstimmt. Bei fortgesetzten Ordnungswidrigkeiten entzieht ihm der Präsident
 für den Rest der Sitzung das Wort oder schliesst ihn von der Sitzung aus. Erhebt der Redner Einsprache gegen den Ordnungsruf, so entscheidet der Rat
 ohne Diskussion.
-3
-Wird die ordnungsgemässe Behandlung der Geschäfte durch Unruhe
-fortwährend gestört, so kann der Präsident Unterbruch oder Aufhebung der
-Sitzung verfügen.
 1)
 
 Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
 
 17
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 1. 2011 – 12
 
 141.1
+3
+Wird die ordnungsgemässe Behandlung der Geschäfte durch Unruhe
+fortwährend gestört, so kann der Präsident Unterbruch oder Aufhebung der
+Sitzung verfügen.
 § 491)
 Immunität
 Für die Immunität gilt die entsprechende Bestimmung der Kantonsverfassung (§ 19bis Abs. 4 KV).
@@ -764,6 +765,7 @@ Trotz Antrag auf Debattenschluss hat das zur Aufklärung interpellierte
 Mitglied oder dasjenige, das einen Tatsachenirrtum berichtigen oder auf eine
 persönliche Bemerkung antworten will, das Recht, sich zu äussern. Es muss
 sich aber strenge an diesen Gegenstand halten.
+
 § 51
 Gebundene Debatte
 1
@@ -828,7 +830,7 @@ Fassung gemäss Änderung vom 29. März 1990 (GS 23, 499).
 2)
 
 19
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 1. 2011 – 12
 
 141.1
 3
@@ -913,7 +915,7 @@ Präsident setzt den Wortlaut der Stimmabgabe fest.
 Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 
 21
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 1. 2011 – 12
 
 141.1
 2
@@ -994,7 +996,7 @@ Bestätigungswahl
 1
 Das dem Kantonsrate für Wahlen anderer Behörden zustehende Bestätigungsrecht wird in der Form ausgeübt, dass über die Bestätigung mit Stimmzettel durch einfaches Ja oder Nein abgestimmt wird.
 23
-2. A. – 1. 1. 2010 – 9
+2. A. – 1. 1. 2011 – 12
 
 141.1
 2
