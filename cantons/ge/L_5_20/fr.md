@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 lang: "fr"
-version: "2009-09-17"
-source: "https://www.lexfind.ch/tolv/177016/fr"
+version: "2010-08-05"
+source: "https://www.lexfind.ch/tolv/177018/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31561"
 format: "pdf"
 ---
@@ -90,11 +90,24 @@ Les loyers répondant aux besoins prépondérants de la population peuvent être
 contribuables personnes physiques.
 La fourchette des loyers peut exceptionnellement être dépassée si des circonstances particulières le justifient, soit si :
 – la surface brute locative des pièces est importante;
-– la protection du patrimoine génère des coûts supplémentaires;
-– des mesures d’économie d’énergie dépassant les exigences légales ou réglementaires génèrent des coûts supplémentaires et entraînent une baisse des charges du locataire;
-– en cas d’installation d’une unité de production d’énergie renouvelable, il en découle un avantage financier pour le locataire. (2)
+– la protection du patrimoine génère des coûts supplémentaires. (13)
+Les mesures suivantes peuvent également être répercutées sur les loyers aux conditions prévues par l’article 14 de l’ordonnance sur le bail à loyer et le bail à ferme d’habitations et de
+locaux commerciaux, du 9 mai 1990 :
+– les mesures destinées à réduire les pertes énergétiques de l’enveloppe du bâtiment;
+– les mesures visant à une utilisation rationnelle de l’énergie;
+– les mesures destinées à réduire les émissions des installations techniques;
+– les mesures visant à utiliser les énergies renouvelables;
+– le remplacement d’appareils ménagers à forte consommation d’énergie par des appareils à faible consommation. (13)
+Pour les loyers correspondant, avant travaux, aux besoins prépondérants de la population, le loyer après travaux n'excédera pas le montant maximum de la fourchette des loyers
+correspondant aux besoins prépondérants de la population, majoré :
+a) d'un montant correspondant à la baisse prévisible des charges énergétiques du locataire, auquel peut être rajouté, si nécessaire :
+b) un montant correspondant à la contribution énergétique du locataire, qui ne pourra pas dépasser 10 F par pièce, par mois. (13)
+Pour les loyers situés, avant travaux, au-delà des besoins prépondérants de la population, la hausse mentionnée ci-dessus n'excédera pas la baisse prévisible des charges
+énergétiques du locataire à laquelle peut être rajouté, si nécessaire un montant correspondant à la contribution énergétique du locataire qui ne pourra pas dépasser 10 F par pièce, par
+mois.(13)
 
 Chapitre III Changements d’affectation
+
 Art. 7 Principe
 Nul ne peut, sous réserve de l’octroi d’une dérogation au sens de l’article 8, changer l’affectation de tout ou partie d’un bâtiment au sens de l’article 2, alinéa 1, occupé ou inoccupé.
 Art. 8 Dérogations
@@ -105,7 +118,6 @@ Art. 8 Dérogations
 logement.
 Dans ce cas, les locaux réaffectés aux logements doivent correspondre à une surface ainsi qu’à des conditions de logement au moins équivalentes et avoir des loyers répondant aux
 besoins prépondérants de la population.
-
 De plus, les locaux réaffectés aux logements doivent être situés en règle générale dans le même quartier, si possible à proximité immédiate, à moins que le changement d’affectation
 ne soit effectué au profit d’un secteur comme le centre ville où la proportion de logement est faible par rapport aux surfaces d’activités.
 Si le changement d’affectation a lieu à l’intérieur d’un tel secteur, la compensation doit être effectuée à proximité immédiate.
@@ -142,9 +154,21 @@ prépondérants de la population sont compris entre 2 400 F et 3 225 F la pièce
 les deux ans par le Conseil d’Etat en fonction de l’évolution du revenu brut fiscal médian des contribuables personnes physiques. (7)
 4 La fourchette des loyers peut exceptionnellement être dépassée si la surface brute locative des pièces est importante. (7)
 5 La fourchette des loyers peut être dépassée si des circonstances particulières le justifient, soit si :
-a) la protection du patrimoine génère des coûts supplémentaires;
-b) des mesures d’économie d’énergie dépassant les exigences légales ou réglementaires génèrent des coûts supplémentaires et entraînent une baisse des charges du locataire;
-c) l’installation d’une unité de production d’énergie renouvelable procure un avantage financier au locataire. (7)
+– la protection du patrimoine génère des coûts supplémentaires.
+6 Les mesures suivantes peuvent également être répercutées sur les loyers, aux conditions prévues par l’article 14 de l’ordonnance sur le bail à loyer et le bail à ferme d’habitations et
+de locaux commerciaux, du 9 mai 1990 :
+– les mesures destinées à réduire les pertes énergétiques de l’enveloppe du bâtiment;
+– les mesures visant à une utilisation rationnelle de l’énergie;
+– les mesures destinées à réduire les émissions des installations techniques;
+– les mesures visant à utiliser les énergies renouvelables;
+– le remplacement d’appareils ménagers à forte consommation d’énergie par des appareils à faible consommation.
+Pour les loyers correspondant, avant travaux, aux besoins prépondérants de la population, le loyer après travaux n'excédera pas le montant maximum de la fourchette des loyers
+correspondant aux besoins prépondérants de la population, majoré :
+a) d'un montant correspondant à la baisse prévisible des charges énergétiques du locataire, auquel peut être rajouté, si nécessaire :
+b) un montant correspondant à la contribution énergétique du locataire, qui ne pourra pas dépasser 10 F par pièce, par mois.
+Pour les loyers situés, avant travaux, au-delà des besoins prépondérants de la population, la hausse mentionnée ci-dessus n'excédera pas la baisse prévisible des charges
+énergétiques du locataire à laquelle peut être rajouté, si nécessaire, un montant correspondant à la contribution énergétique du locataire qui ne pourra pas dépasser 10 F par pièce, par
+mois.(13)
 
 Chapitre V Fixation des loyers et des prix en cas de démolitions ou de transformations
 Art. 10 Principe
@@ -177,6 +201,7 @@ Lorsqu’une autorisation est accordée, le département impose, en règle gén�
 Art. 14 Modifications pendant le contrôle
 1 Pendant la période de contrôle, les loyers et les prix de vente fixés par le département ne peuvent être dépassés.
 2 Lorsque l’évolution des critères de fixation de loyers au sens des articles 269 et suivants du code des obligations le justifie, une demande de modification des loyers ou des prix peut
+
 être présentée au département, qui statue en regard des articles précités.
 3 Toute hausse du loyer admise par le département reste soumise aux dispositions du droit fédéral sur le bail à loyer.
 
@@ -198,7 +223,6 @@ des locataires en place en cas de dépassement des normes de revenus.
 conditions fixées par l’article 39B de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977.
 5 Le département peut déroger à d’autres dispositions légales ou réglementaires si ces dispositions sont de nature à renchérir notablement le coût des travaux de rénovation.
 6 En cas de pénurie dans une catégorie d’appartements, le département peut ordonner l’affectation en logements des locaux à usage commercial, administratif, artisanal ou industriel,
-
 vides depuis plus de 24 mois, qui ont été précédemment affectés au moins une fois au logement, pour autant qu’il n’en résulte pas des frais disproportionnés pour le bailleur. (2)
 
 Section 2 Bonus conjoncturel à la rénovation
@@ -277,6 +301,7 @@ Voie de recours
 2 Cette décision est susceptible d'un recours au Conseil d'Etat dans les 10 jours dès sa notification. (11)
 
 Chapitre VII Mesures visant à lutter contre la pénurie d’appartements locatifs
+
 Section 1 Appartements assujettis
 Art. 25 Principe
 1 Pour remédier à la pénurie d’appartements locatifs dont la population a besoin, tout appartement jusqu’alors destiné à la location doit conserver son affectation locative, dans les
@@ -298,7 +323,6 @@ dépasse de manière abusive le loyer admissible en vertu du droit fédéral.
 Art. 28 Motif légitime
 Constitue notamment un motif légitime de maintenir un appartement vide le dépôt d’une requête en autorisation de démolir ou de transformer, lorsque, sur la base du dossier, le
 département considère :
-
 a) soit que la démolition est susceptible d’être autorisée;
 b) soit que l’état de l’immeuble impose à l’évidence sa transformation hors la présence des occupants.
 Art. 29 Obligation d’annoncer
@@ -369,6 +393,7 @@ a) a été dès sa construction soumis au régime de la propriété par étages 
 b) était, le 30 mars 1985, soumis au régime de la propriété par étages ou à une forme de propriété analogue et qu’il avait déjà été cédé de manière individualisée;
 c) n’a jamais été loué;
 d) a fait une fois au moins l’objet d’une autorisation d’aliéner en vertu de la présente loi.
+
 L’autorisation ne porte que sur un appartement à la fois. Une autorisation de vente en bloc peut toutefois être accordée en cas de mise en vente simultanée, pour des motifs
 d’assainissement financier, de plusieurs appartements à usage d’habitation ayant été mis en propriété par étages et jusqu’alors offerts en location, avec pour condition que l’acquéreur
 ne peut les revendre que sous la même forme, sous réserve de l’obtention d’une autorisation individualisée au sens du présent alinéa.(5)
@@ -389,7 +414,6 @@ Art. 42 Restrictions
 l’exécution des travaux qu’elles concernent rend nécessaires des démolitions ou transformations interdites par la présente loi.
 2 L’autorisation de démolir peut être délivrée par le département alors même que le bâtiment est encore occupé. Dans ce cas, le département informe individuellement les locataires
 des dispositions des alinéas 4 et 5 du présent article.
-
 3 L’autorisation de transformer ou de changer d’affectation stipule si les travaux imposent le départ ou non de tout ou partie des locataires. Le cas échéant, le département informe
 individuellement les locataires des dispositions des alinéas 4 et 5 du présent article.
 4 L’ouverture du chantier est subordonnée au relogement des locataires touchés par l’autorisation définitive.
@@ -491,6 +515,7 @@ faveur des locataires et de l’emploi)
 22.02.2008
 18.09.2008
 17.09.2009
+07.03.2010
 
 13.01.2001
 02.06.2001
@@ -501,6 +526,7 @@ faveur des locataires et de l’emploi)
 07.03.2009
 23.06.2009
 17.09.2009
+05.08.2010
 
 Modifications :
 1. n. : (d. : 17/5-7 >> 17/6-8) 17/5
@@ -517,3 +543,6 @@ a. : 24/3, 47
 10. n. : (d. : 8/3 >> 8/4) 8/3, 11/4
 11. n.t. : 24/2, 45
 12. a. : rectification selon 216A/3a, B 1 01 (45/4)
+13. n. : 6/3 paragraphes 5, 6 et 7, 9/6;
+n.t. : 6/3 paragraphe 4;
+a. : 9/5b, 9/5c
