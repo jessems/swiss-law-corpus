@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173508/fr"
+version: "2010-08-05"
+source: "https://www.lexfind.ch/tolv/173509/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31245"
 format: "pdf"
 ---
@@ -26,9 +26,9 @@ Chapitre I(15) Plans localisés de quartier
 Art. 1 (20) Développement normal
 1 En vue d’assurer le développement normal des voies de communication et l’aménagement des quartiers ou localités dans les zones ordinaires, le Conseil d’Etat peut, au fur et à
 mesure des besoins, adopter, modifier ou abroger des plans localisés de quartier.
-Elaboration du projet de plan localisé de quartier par le département des constructions et des technologies de l’information (34)
+Elaboration du projet de plan localisé de quartier par le département des constructions et des technologies de l’information (35)
 
-2 A cet effet, un projet de plan localisé de quartier est élaboré par le département des constructions et des technologies de l’information (34) (ci‑après : département) de sa propre
+2 A cet effet, un projet de plan localisé de quartier est élaboré par le département des constructions et des technologies de l’information (35) (ci‑après : département) de sa propre
 initiative ou sur demande du Conseil d’Etat ou d’une commune; il est mis au point par le département, en collaboration avec la commune et la commission d’urbanisme, sur la base d’un
 avant-projet étudié par le département, la commune ou des particuliers.
 Elaboration du projet de plan localisé de quartier par la commune
@@ -51,7 +51,8 @@ a) le périmètre d’implantation, le gabarit et la destination des bâtiments 
 b) les espaces libres, privés ou publics, notamment les places, promenades, espaces verts et places de jeux pour enfants;
 c) les terrains réservés aux équipements publics;
 d) la végétation à sauvegarder ou à créer;
-e) les places de parcage et les garages.
+e) les places de parcage et les garages;
+f) un concept énergétique territorial au sens de l'article 6, alinéa 12, de la loi sur l'énergie, du 18 septembre 1986. (34)
 2 En outre, ils prévoient les éléments de base du programme d’équipement, soit :
 a) le tracé des voies de communication projetées et les modifications à apporter aux voies existantes, ainsi que les alignements le long ou en retrait de ces voies, en distinguant
 les voies publiques cantonales, communales ou privées; dans tous les cas, il est tenu compte de la protection du cadre de vie;
@@ -68,9 +69,9 @@ Effets
 4 Les projets de construction concernant des parcelles comprises dans le périmètre d’un plan localisé de quartier doivent être conformes à celui-ci. Toutefois, lors du contrôle de
 conformité des requêtes en autorisation de construire avec le plan localisé de quartier, le département(33) peut admettre que le projet s’écarte légèrement du plan dans la mesure où la
 mise au point technique du dossier ou un autre motif d’intérêt général le justifie. Il en va de même pour la réalisation des éléments d’équipement de base visés à l’alinéa 2, lettre b.
-5 Le haut standard énergétique, reconnu comme tel par le service compétent, d’une construction prévue par un plan localisé de quartier constitue un motif d’intérêt général justifiant que
-le projet de construction s’écarte de ce plan. Dans cette hypothèse, la surface de plancher constructible peut excéder de 10% au maximum celle qui résulterait de la stricte application
-du plan.(32)
+5 La haute performance énergétique, reconnue comme telle par le service compétent, d’une construction prévue par un plan localisé de quartier constitue un motif d’intérêt général
+justifiant que le projet de construction s’écarte de ce plan. Dans cette hypothèse, la surface de plancher constructible peut excéder de 10% au maximum celle qui résulterait de la stricte
+application du plan.(34)
 Déclaration d’utilité publique
 
 6 L’aliénation des droits et immeubles nécessaires à la réalisation des éléments de base du programme d’équipement visés à l’alinéa 2 est déclarée d’utilité publique au sens de l’article
@@ -108,8 +109,8 @@ Préavis communal
 
 3 Simultanément à l’ouverture de l’enquête publique, le département transmet à la commune le projet de plan pour qu’il soit porté à l’ordre du jour du conseil municipal. A l’issue de
 l’enquête, le département transmet à la commune les observations reçues. L’autorité municipale doit communiquer son préavis dans un délai de 45 jours à compter de la réception des
-observations. Son silence vaut approbation sans réserve.
 
+observations. Son silence vaut approbation sans réserve.
 4 L'enquête publique visée à l'alinéa 1 est toutefois facultative en cas d'accord des propriétaires concernés et lorsque le périmètre du projet de plan localisé de quartier est compris dans
 celui d'un plan directeur de quartier en force depuis moins de 10 ans. En l'absence d'enquête publique, le département transmet à la commune le projet de plan pour qu’il soit porté à
 l’ordre du jour du conseil municipal. L’autorité municipale doit alors communiquer son préavis dans un délai de 45 jours à compter de la réception du projet de plan. Son silence vaut
@@ -199,8 +200,8 @@ et en limitant les nuisances qui pourraient résulter de l’activité économiq
 leur conseil municipal.
 2 Le Conseil d’Etat peut imposer aux communes un délai jusqu’à 5 ans pour qu’elles adoptent leurs plans d’utilisation du sol et leurs règlements d’application. Elles rendent public
 l’engagement d’une étude d’élaboration d’un plan d’utilisation du sol.
-3 Les présentes dispositions ne s’appliquent pas à la construction et à la transformation de bâtiments destinés principalement à un équipement public de la Confédération, de l’Etat de
 
+3 Les présentes dispositions ne s’appliquent pas à la construction et à la transformation de bâtiments destinés principalement à un équipement public de la Confédération, de l’Etat de
 Genève, de la Ville de Genève et d’établissements ou de fondations de droit public. De même, la construction de bâtiments destinés aux organisations intergouvernementales, au
 bénéfice d’un accord de siège, sur des terrains propriété de la Confédération, de l’Etat de Genève ou de la Ville de Genève, n’est pas soumise aux plans d’utilisation du sol. (25)
 Art. 15B(14)
@@ -279,8 +280,8 @@ b) pour les immeubles non bâtis :
 2 Le Conseil d’Etat peut, suivant le cas, étendre les délais de paiement.
 
 Chapitre IV Etendue de l’expropriation
-Art. 25
 
+Art. 25
 1 Le Conseil d’Etat a le droit de poursuivre l’expropriation des immeubles situés à une distance inférieure à 25 mètres des alignements prévus.
 2 Il a en outre le droit d’exproprier, dans leur totalité, les parcelles atteintes, s’il n’en reste qu’une partie ne permettant pas d’y élever des constructions salubres ou d’un aspect
 convenable.
@@ -418,9 +419,11 @@ Entrée en vigueur
 26.10.2004
 
 30.05.2006
+07.03.2010
 18.05.2010
 
 30.05.2006
+05.08.2010
 18.05.2010
 
 Modifications :
@@ -463,4 +466,5 @@ n.t. : (d. : 5/11 >> 5/13), 5/4-11
 32. n. : (d. : 3/5-11 >> 3/6-12) 3/5, ( d. : 35/1-2 >> 35/2-3) 35/1;
 n.t. : 3/3, 3/11-12
 33. n.t. : rectification selon 7C/1, B 2 05 (1, 3, 12, 21, 31)
-34. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+34. n. : 3/1f; n.t. : 3/5
+35. n.t. : rectification selon 7C/1, B 2 05 (1/2)
