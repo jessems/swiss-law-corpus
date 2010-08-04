@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/178028/fr"
+version: "2010-08-05"
+source: "https://www.lexfind.ch/tolv/178029/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (10) Autorité compétente
-1 Sauf disposition contraire du présent règlement, le département chargé de l’environnement (18) (ci-après : département) est l’autorité compétente chargée de l’application de la loi.
+1 Le département chargé de l'énergie (ci-après : département) est l'autorité compétente chargée de l'application de la loi. (19)
 2 Conformément à l’article 12, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985, le service de l’énergie (13) (ci-après : service) peut exercer les attributions du
 département pour celui-ci.
 Art. 2 Collaboration
@@ -34,6 +34,9 @@ collabore avec l’autorité compétente chargée de l’application de la loi e
 Milieux intéressés
 
 2 Il en va de même des milieux et autorités énoncés à l’article 3 de la loi.
+Art. 2A (19) Délégation de tâches d'exécution
+1 Le département peut déléguer des tâches d'exécution à des personnes de droit privé ou de droit public.
+2 Le service supervise régulièrement les activités de ces dernières et tient une liste desdites personnes et des tâches qui leur sont confiées, pour le compte du département.
 
 Chapitre II Recherche et développement
 Art. 3 Participation de l’Etat
@@ -67,69 +70,411 @@ Art. 9 Amélioration de l’instrument statistique
 Le département veille à l’amélioration constante de l’instrument statistique aux fins d’accroître la connaissance des données nécessaires à la politique énergétique, compte tenu des
 objectifs de la loi.
 
-Section 2 Conception cantonale de l’énergie
-Art. 10 Généralités
+Section 2(19) Planification
+Art. 10 Conception générale de l'énergie (19)
 1 Le Conseil d’Etat établit un projet de conception générale en matière d’énergie, dont l’élaboration est confiée au département. Celui-ci sollicite le préavis de la commission. (3)
 2 Les services des administrations cantonale et communales, les Services industriels de Genève, l’université, ainsi que les autres milieux intéressés publics ou privés collaborent avec
 le département.
 3 La conception générale de l’énergie est adoptée, puis réexaminée périodiquement, conformément à l’article 10, alinéas 3 à 5, de la loi. Au besoin, notamment sur proposition de la
 commission, la conception générale de l’énergie est adaptée en fonction de l’évolution de la technique, des données économiques ou de tout autre facteur d’influence important.(10)
-Art. 11 Objectifs
+Art. 11 Objectifs de la conception générale de l'énergie (19)
 La conception générale de l’énergie vise à améliorer la gestion de l’ensemble des ressources énergétiques par, notamment : (10)
 a) des économies d’énergie;
 b) la diversification des agents énergétiques primaires;
 c) la recherche et le développement des ressources d’énergies indigènes;
 d) l’amélioration des cycles de conversion, en veillant à la protection de l’environnement.
-
-Section 3 Plan directeur cantonal de l’énergie
-Art. 12 Objectifs
+Art. 12 Plan directeur cantonal de l'énergie (19)
 1 Sur la base de la conception générale de l’énergie, le département élabore, à l’attention du Conseil d’Etat, le plan directeur cantonal de l’énergie, lequel comprend notamment le plan
 directeur des énergies de réseau. (10)
 2 Le plan directeur cantonal de l’énergie détermine les mesures à prendre conformément aux objectifs de la loi, compte tenu notamment des critères suivants :
 a) ressources énergétiques à l’échelon mondial;
 b) état actuel de la technique;
 c) délais de réalisation.
+Art. 12A(19) Concept énergétique territorial
+
+1 Peuvent faire l'objet d'un concept énergétique territorial, en application de l'article 11, alinéa 3, de la loi, les portions de territoire qui présentent d'importants enjeux énergétiques ou
+environnementaux en relation avec l'utilisation de l'énergie.
+2 Le service peut demander une mise à jour d'un concept énergétique territorial élaboré en application de l'article 11, alinéas 2 et 3, de la loi lorsque les conditions d'élaboration dudit
+concept ont sensiblement évolué.
+3 Le concept énergétique territorial identifie et caractérise notamment les éléments suivants, chacun étant traité à une échelle spatiale pertinente et décrit avec un degré de précision
+tenant compte du niveau de planification :
+a) le potentiel des ressources énergétiques renouvelables et locales ainsi que des rejets thermiques;
+b) la structure qualitative et quantitative des besoins énergétiques actuels et son évolution future;
+c) les acteurs concernés et leur rôle;
+d) les infrastructures énergétiques existantes et projetées;
+e) les stratégies de valorisation du potentiel visé par la lettre a et les infrastructures énergétiques associées;
+f) les stratégies d'approvisionnement et les infrastructures énergétiques associées;
+g) les mesures à prévoir pour les niveaux de planification inférieurs (quartiers, bâtiments) permettant une valorisation future des ressources énergétiques renouvelables et locales
+ainsi que des rejets thermiques,
+et synthétise les orientations et recommandations qui en découlent pour les différents acteurs concernés.
+4 Les concepts énergétiques territoriaux sont validés par le service.
+5 Les fournisseurs et consommateurs publics et privés ainsi que les distributeurs d'énergie mettent à la disposition des autorités compétentes les données nécessaires à l'élaboration
+des concepts énergétiques territoriaux.
+6 Une directive du service précise la forme des données à fournir ainsi que les modalités de leur transmission. Elle définit également les modalités d'élaboration et la forme d'un concept
+énergétique territorial.
 
 Chapitre IV Economies d’énergie
-Section 1(10) Concept énergétique
+Section 1(19) Prescriptions et standards énergétiques
+Art. 12B(19) Standards de haute performance énergétique
+1 Les bâtiments neufs au bénéfice du label Minergie® sont considérés comme répondant à un standard de haute performance énergétique.
+2 Sont également considérés comme répondant à un standard de haute performance énergétique les bâtiments neufs respectant les critères cumulatifs suivants :
+a) les besoins de chauffage sont inférieurs ou égaux à 80% des besoins admissibles de chaleur pour le chauffage définis par la norme SIA 380/1;
+b) la part d'énergie non renouvelable pour couvrir les besoins de chauffage et d'eau chaude sanitaire est inférieure ou égale à 60% des besoins admissibles de chaleur définis par
+la norme SIA 380/1;
+c) les valeurs cibles relatives à la demande globale en énergie définies par la norme SIA 380/4 sont respectées pour la ventilation/climatisation et l'éclairage.
+3 Les extensions de bâtiments existants, si elles comportent moins de 50 m 2 de surface de référence énergétique ou si elles représentent moins de 20% de la surface de référence
+énergétique du bâtiment existant, sans dépasser 1 000 m2 , sont considérées comme répondant à un standard de haute performance énergétique, aux conditions cumulatives
+suivantes :
+a) les éléments d'isolation opaques contre l'extérieur respectent les valeurs limites ponctuelles de la norme SIA 380/1 améliorées de 25%;
+b) les éléments d'isolation translucides contre l'extérieur respectent les valeurs limites ponctuelles de la norme SIA 380/1, améliorées de 15%, dans le cas où leur surface totale
+représente moins de 60% de la surface totale d'enveloppe thermique en façade ou améliorées de 25% dans le cas contraire.
+4 Sont encore considérés comme répondant à un standard de haute performance énergétique les extensions de bâtiments existants, non visées par l'alinéa 3, respectant les critères
+cumulatifs suivants :
+a) les besoins de chauffage sont inférieurs ou égaux à 80% des besoins admissibles de chaleur pour le chauffage définis par la norme SIA 380/1;
+b) la part d'énergie non renouvelable pour couvrir les besoins de chauffage et d'eau chaude sanitaire est inférieure ou égale à 70% des besoins admissibles de chaleur définis par
+la norme SIA 380/1;
+c) les valeurs cibles relatives à la demande globale en énergie définies par la norme SIA 380/4 sont respectées pour la ventilation/climatisation et l'éclairage.
+5 Les bâtiments rénovés au bénéfice du label Minergie® rénovation sont considérés comme répondant à un standard de haute performance énergétique.
+6 Les bâtiments ne répondent au standard de haute performance énergétique que s'ils respectent en outre les prescriptions énergétiques minimales des articles 12E à 12M.
+7 Lorsqu'un bâtiment est équipé d'un système de récupération de la chaleur de l'air extrait, les justificatifs de conformité à un standard de haute performance énergétique sont établis
+sur la base des besoins de chaleur calculés en tenant compte de la chaleur récupérée et de l'énergie consommée pour la mise en œuvre de ladite récupération.
+Art. 12C(19) Standards de très haute performance énergétique
+1 Les bâtiments neufs au bénéfice du label Minergie-P® sont considérés comme répondant à un standard de très haute performance énergétique.
+2 Sont également considérés comme répondant à un standard de très haute performance énergétique les bâtiments neufs respectant les critères cumulatifs suivants :
+a) les besoins de chauffage sont inférieurs ou égaux à 60% des besoins admissibles de chaleur définis par la norme SIA 380/1;
+b) la part d'énergie non renouvelable pour couvrir les besoins de chauffage et d'eau chaude sanitaire est inférieure ou égale à 50% des besoins admissibles de chaleur définis par
+la norme SIA 380/1;
+c) les valeurs cibles de la norme SIA 380/4 sont respectées pour la ventilation/climatisation et l'éclairage.
+3 Les bâtiments rénovés au bénéfice du label Minergie-P® rénovation sont considérés comme répondant à un standard de très haute performance énergétique.
+4 Les bâtiments ne répondent au standard de très haute performance énergétique que s'ils respectent en outre les prescriptions énergétiques minimales des articles 12E à 12M.
+5 Lorsqu'un bâtiment est équipé d'un système de récupération de la chaleur de l'air extrait, les justificatifs de conformité à un standard de très haute performance énergétique sont
+établis sur la base des besoins de chaleur calculés en tenant compte de la chaleur récupérée et de l'énergie consommée pour la mise en œuvre de ladite récupération.
+Art. 12D(19) Prescriptions énergétiques
+1 Les prescriptions énergétiques minimales de l'article 14, alinéa 1, de la loi correspondent principalement aux normes SIA en vigueur ainsi qu'à l'état de la technique et sont précisées
+aux articles 12E à 12N du présent règlement. Dans le cas de processus industriels, les installations de chauffage, de production d'eau chaude, de ventilation, d'éclairage et de
+climatisation sont dimensionnées et exploitées selon l'état de la technique applicable.
+2 Par bâtiment neuf, on entend un bâtiment à construire au sens de la norme SIA 380/1.
+3 Il y a rénovation au sens de la loi lorsque des constructions ou des éléments de constructions sont touchés par des travaux qui modifient la performance énergétique du bâtiment.
+Sont notamment des travaux de rénovation les travaux d'isolation de l'enveloppe du bâtiment tels qu'isolation de la toiture, des façades, des planchers et le remplacement des fenêtres.
+Il y a rénovation d'une toiture au sens de l'article 15, alinéa 5, de la loi lors de la réfection de l'ensemble du complexe d'une toiture comprenant notamment la sous-toiture et son
+isolation.
+4 La surface de référence énergétique est définie par la norme SIA 416/1.
+5 La régulation évite la fourniture de prestations non nécessaires en tenant compte des variations horaires et saisonnières ainsi que des conditions extérieures et intérieures.
+6 A la suite de travaux d'amélioration énergétique, la régulation des installations couvrant les besoins de chaleur et de froid est adaptée aux besoins thermiques.
+7 Une directive du service précise les modalités d'élaboration et la forme des justificatifs de conformité aux prescriptions du présent règlement.
+8 Au moins 30 jours avant l'ouverture d'un chantier ayant pour objet une installation soumise à autorisation énergétique, un dossier énergétique complet incluant le formulaire relatif à la
+performance énergétiquede cette dernière, ainsi que ses annexes, est remis par le requérant au département pour contrôle.
+Art. 12E (19) Prescriptions en matière d'isolation thermique et de protection thermique estivale
+1 En matière d'isolation thermique et de protection thermique estivale des bâtiments, les normes SIA 180, SIA 380/1 et SIA 382/1 sont respectées.
+2 L'isolation thermique des chauffe-eau ainsi que celle des accumulateurs d'eau chaude sanitaire et de chaleur respecte les épaisseurs minimales indiquées dans l'annexe au présent
+règlement.
+3 Les canaux d’aération, les tuyaux ainsi que les appareils de ventilation et de climatisation sont isolés thermiquement en fonction des conditions d'exploitation et conformément aux
+valeurs limites mentionnées dans l'annexe au présent règlement. Les épaisseurs d'isolation peuvent être réduites notamment pour les intersections ou traversées de murs ou de dalles,
+les conduites peu utilisées dont les clapets se trouvent à l’intérieur de l’enveloppe thermique ou encore en cas de problèmes d’espaces lors du remplacement ou de l’assainissement
+d’installations.
+4 Les nouvelles installations et les installations mises à neuf de distribution et d'émission de chaleur sont entièrement isolées contre les pertes thermiques, conformément aux
+exigences figurant dans l'annexe au présent règlement. Cette règle s'applique à la robinetterie, aux pompes ainsi qu'aux conduites :
+a) de distribution de chaleur dans des locaux non chauffés et à l'extérieur;
+b) d'eau chaude sanitaire dans des locaux non chauffés et à l'extérieur, excepté les conduites alimentant, sans circulation ni ruban chauffant, des points de soutirage isolés;
+c) de circulation d’eau chaude sanitaire ou conduites d’eau chaude sanitaire équipées d'un ruban chauffant dans des locaux chauffés;
+d) d'eau chaude sanitaire allant de l'accumulateur à la nourrice incluse.
+L'isolation thermique peut être moins épaisse notamment en cas d’intersections ou de traversées de murs et de dalles ou lorsque les températures de départ n’excèdent pas 30°C, ainsi
+que pour la robinetterie, les pompes, etc. Les épaisseurs indiquées sont valables pour des températures d'exploitation allant jusqu'à 90°C. Si des températures d'exploitation plus
+élevées sont nécessaires, l'isolation thermique est augmentée dans les proportions qui s'imposent.
+5 Les conduites de distribution de chaleur enterrées sont isolées de façon à ce que les valeurs limites de transmission thermique indiquées dans l'annexe au présent règlement ne
+soient pas dépassées.
 
-Art. 13(10) Principe
-1 Dans les cas définis par la loi et le présent règlement, un concept énergétique est obligatoire.
-2 Par concept énergétique, on entend le produit d’une démarche systématique du maître de l’ouvrage, incluant une approche exergétique et l’élaboration de variantes, visant à limiter
-les besoins en énergie d’une construction et de ses installations et à minimiser le recours aux énergies non renouvelables.
-3 Les variantes doivent toutes présenter une performance énergétique au moins conforme à la norme SIA 380/1 et à la recommandation SIA 380/4 en vigueur.
-4 Le concept énergétique doit obligatoirement être validé par le service, qui publie des directives sur ses modalités d’élaboration, sa forme et son contenu.
+6 Lors du remplacement d'une chaudière ou d'un chauffe-eau, les conduites accessibles sont adaptées aux exigences indiquées à l’alinéa 3, dans la mesure où la place à disposition le
+permet.
+7 En application de l'article 14, alinéa 2, de la loi, lorsqu'il est vraisemblable que des locaux neufs ou rénovés devront être climatisés ultérieurement, les exigences à respecter en
+matière d'isolation et de protection thermique estivale sont celles prévues pour les locaux climatisés par la norme SIA 382/1. Pour le surplus, le département peut exiger, au cas par
+cas, la prise de mesures proportionnées permettant l'intégration future d'installations de climatisation avec une plus grande efficacité énergétique.
+Art. 12F(19) Prescriptions en matière de préparation d'eau chaude sanitaire
+1 Les besoins de chaleur admissibles pour l'eau chaude sanitaire sont définis par la norme SIA 380/1.
+2 En matière de préparation d'eau chaude sanitaire à partir de pompes à chaleur, la norme SIA 380/4 est respectée en termes de valeur minimale des coefficients de performance.
+3 Les installations de préparation d'eau chaude sanitaire sont équipées d'un dispositif de comptage permettant de déterminer leur consommation d'énergie. Si la chaleur nécessaire à la
+préparation d'eau chaude sanitaire est produite par le générateur de chaleur utilisé pour le chauffage, seule la pose d'un compteur de la consommation d'eau chaude est exigée.
+4 Les chauffe-eau sont dimensionnés pour une température d'exploitation n'excédant pas 60°C. Peuvent être dispensés de cette exigence les chauffe-eau devant être réglés sur une
+température plus élevée pour des raisons d'exploitation ou d'hygiène.
+5 Le montage d'un nouveau système de préparation d'eau chaude sanitaire à résistance électrique n'est autorisé dans les habitations qu’aux conditions cumulatives suivantes :
+a) pendant la période de chauffe, l'eau chaude sanitaire est chauffée ou préchauffée avec le générateur de chaleur pour le chauffage;
+b) l'eau chaude sanitaire est prioritairement chauffée avec des énergies renouvelables ou des rejets thermiques qui ne sont pas utilisables autrement, pour couvrir au minimum
+30% des besoins de chaleur admissibles.
+6 Le propriétaire peut être dispensé des exigences de l'alinéa 5 en cas de remplacement d'un chauffe-eau électrique défectueux par un autre chauffe-eau électrique, pour autant que
+des mesures constructives et techniques soient prises pour permettre ultérieurement et à moindre coût le respect des exigences de l'alinéa 5.
+Art. 12G(19) Prescriptions en matière d'aération
+1 En matière d'aération, les normes SIA 180, SIA 380/4 et SIA 382/1 sont respectées.
+2 Les installations de ventilation double-flux sont munies de récupérateurs d'énergie thermique.
+3 Les installations d'extraction d'air des locaux chauffés sont équipées d'un dispositif d'amenée d'air neuf contrôlé ainsi que d'un récupérateur d'énergie thermique ou d'un dispositif de
+valorisation de la chaleur de l'air repris lorsque le volume d'air extrait représente plus de 1 000 m3 /h et que leur temps d'exploitation est supérieur à 500 heures par an. Dans le cas de
+plusieurs installations d'extraction d'air distinctes mais sises dans un même immeuble, celles-ci sont considérées comme une seule installation.
+4 La vitesse de l'air dans les appareils et dans les gaines de distribution ne dépasse pas les valeurs limites mentionnées dans l'annexe au présent règlement. Des vitesses supérieures
+peuvent être admises si un calcul de la consommation énergétique démontre que ce dépassement n'entraîne pas de consommation supplémentaire, lorsque l'installation fonctionne
+moins de 1 000 heures par an ou si de telles vitesses sont inévitables du fait de conditions spécifiques aux locaux concernés.
+5 Dans des locaux ou groupes de locaux aux affectations ou périodes d’exploitation sensiblement différentes, les installations de ventilation comportent des dispositifs permettant une
+exploitation différenciée.
+Art. 12H(19) Prescriptions en matière d'éclairage
+En matière d'éclairage, les installations respectent les valeurs limites ponctuelles définies par la norme SIA 380/4.
+Art. 12I(19) Prescriptions en matière de chauffage
+1 En matière de dimensionnement, les installations de chauffage respectent la norme SIA 384/1.
+2 Les générateurs de chaleur sont équipés d'un dispositif de comptage de l'énergie consommée.
+3 Les réseaux hydrauliques et aérauliques de chauffage sont munis de dispositifs de réglage de débit et font l'objet d'un équilibrage avant leur mise en service, en vue de minimiser
+l'ensemble des consommations d'énergie, y compris la consommation électrique.
+4 Les systèmes d'émission de chaleur neufs ou mis à neuf sont dimensionnés et exploités de manière à ce que les températures de départ ne dépassent pas 50°C lorsque la
+température extérieure atteint la valeur servant au dimensionnement; pour les chauffages au sol, ce seuil est de 35°C. Sont dispensés le chauffage de halles au moyen de panneaux
+rayonnants, les systèmes de chauffage des serres et des constructions semblables, pour autant qu'elles réclament effectivement une température de départ plus élevée.
+5 Les locaux chauffés sont équipés de dispositifs permettant de fixer pour chacun d’eux la température ambiante indépendamment et de régler cette dernière automatiquement. Sont
+dispensés de ces exigences les locaux bénéficiant prioritairement d'un chauffage par le sol avec une température de départ de 30°C maximum.
+6 Dans les bâtiments neufs, les installations productrices de chaleur alimentées en combustibles fossiles utilisent la chaleur de condensation lorsque leur température de sécurité est
+inférieure à 110°C.
+7 Lors du renouvellement d'installations productrices de chaleur alimentées en combustibles fossiles, l'alinéa 6 est applicable dans le respect du principe de la proportionnalité.
+8 Sont réservées les dispositions du règlement sur la protection de l'air, du 19 juin 2002, et celles du règlement d'application de la loi sur le ramonage et les contrôles spécifiques des
+émanations de fumée, du 24 mars 1982.
+Art. 12J (19) Prescriptions en matière de climatisation
+1 En matière de climatisation, les normes SIA 380/4, SIA 382/1 et SIA 382/2 sont respectées.
+2 Les installations frigorifiques à compression de vapeur ou à sorption d'une puissance frigorifique supérieure à 20 kW sont équipées d'un dispositif de comptage de l'énergie électrique
+consommée. Les équipements auxiliaires de telles installations sont également munis d'un même dispositif de comptage de l'énergie électrique consommée. Si la puissance frigorifique
+de telles installations est supérieure à 100 kW, elles sont équipées d'un dispositif d'enregistrement de la puissance électrique maximale journalière mise en œuvre. Les relevés de ces
+données sont tenus à la disposition du département.
+3 Les réseaux hydrauliques et aérauliques de climatisation sont munis de dispositifs de réglage de débit et font l'objet d'un équilibrage avant leur mise en service, en vue de minimiser
+l'ensemble des consommations d'énergie y compris la consommation électrique.
+4 Lors du montage, de la modification ou du renouvellement d'une installation de climatisation, cette dernière est dimensionnée et exploitée de manière à ce que les températures de
+départ du fluide de refroidissement ne soient pas inférieures à 14°C lorsque la température extérieure atteint la valeur servant au dimensionnement. Le département peut déroger à
+cette exigence notamment lorsqu'un contrôle de l'humidité de l'air est nécessaire à des fins d'exploitation.
+5 Les mesures constructives prévues par les normes SIA 180 et SIA 380/1 ainsi que les mesures techniques applicables sont prises prioritairement au recours à une installation de
+climatisation.
+6 La solution technique retenue limite le besoin en puissance et en énergie, notamment par la dérive de la température de consigne intérieure durant l'été pour les climatisations de
+confort.
+7 La puissance frigorifique est calculée au plus juste selon les besoins. L'installation éventuelle de toute puissance supplémentaire à la puissance strictement nécessaire doit être
+dûment justifiée.
+8 L'installation de climatisation s'intègre dans une vision globale du bâtiment et tient compte de l'évolution de l'ensemble des besoins thermiques de l'environnement bâti de manière à
+permettre une valorisation maximale des rejets de chaleur et à limiter au maximum les besoins en énergie, notamment en évitant la multiplication des installations.
+9 Les rejets de chaleur des installations de climatisation sont valorisés. Des dérogations sont possibles sur la base d'un justificatif de disproportion économique et/ou de non faisabilité
+technique. En cas de dérogation, les installations sont néanmoins équipées d'un dispositif permettant la valorisation ultérieure des rejets de chaleur sur place ou par des preneurs de
+chaleur de l'environnement bâti à proximité desdites installations, sous réserve de l'application du principe de proportionnalité.
+10 Sont réservées notamment les dispositions de l'ordonnance sur la réduction des risques liés à l’utilisation de substances, de préparations et d’objets particulièrement dangereux, du
+18 mai 2005, celles de la loi sur l'inspection et les relations du travail, du 12 mars 2004, celles du règlement sur la protection contre le bruit et les vibrations, du 12 février 2003, et celles
+du règlement sur la protection de l'air, du 19 juin 2002.
+11 Le propriétaire d'une installation de climatisation non soumise à autorisation remet au département au minimum 30 jours avant le début des travaux une déclaration telle que prévue
+par l'article 22B, alinéa 5, de la loi.
+Art. 12K(19) Prescriptions en matière de contrôle des consommations d'énergie
+1 Lors de la construction ou de la rénovation d'un bâtiment, un indice de dépense de chaleur admissible relatif aux besoins de chauffage et d'eau chaude sanitaire est calculé par le
+requérant en autorisation de construire. Il est remis par ce dernier au département au minimum 30 jours avant le début des travaux.
+2 Pour un bâtiment neuf, l'indice de dépense de chaleur admissible est calculé sur la base des besoins de chaleur admissibles pour le chauffage et l'eau chaude sanitaire et de la
+fraction utile définis par la norme SIA 380/1.
+3 Pour un bâtiment rénové, l'indice de dépense de chaleur admissible est calculé sur la base de la moyenne sur les 3 dernières années avant travaux de l'indice de dépense de chaleur
+pour le chauffage et l'eau chaude dudit bâtiment dont est soustrait la baisse prévisible de la consommation d'énergie au sens de l'article 13K, alinéa 2.
+4 Pour un bâtiment existant faisant l'objet d'une extension, l'indice de dépense de chaleur admissible du bâtiment après extension est calculé en tenant compte de la moyenne, d'une
+part, de l'indice de dépense de chaleur admissible du bâtiment avant extension calculé selon la méthode définie à l'alinéa 3 et, d'autre part, de l'indice de dépense de chaleur
+admissible pour l'extension calculé selon la méthode définie à l'alinéa 2, cette moyenne étant pondérée par les surfaces concernées.
+5 Lors de la mise en place d'une installation de climatisation de confort d'une puissance supérieure à 20 kW, un indice de dépense d'électricité admissible est calculé sur la base de la
+valeur limite définie par la norme SIA 380/4 pour la demande en électricité, ou, pour les bâtiments de haute performance énergétique, sur la base de la valeur admissible définie par
+ledit standard. Il est remis au département par le requérant en autorisation de construire au minimum 30 jours avant le début des travaux.
+Dépassement des indices
+
+6 Lorsque le département constate que la moyenne des 3 dernières années de l'indice de dépense de chaleur pour le chauffage et l'eau chaude d'un bâtiment neuf ou d'un bâtiment
+
+ayant fait l'objet d'une extension dépasse de 50% l'indice de dépense de chaleur admissible au sens du présent article, il peut ordonner que le bâtiment fasse l'objet d'un audit de
+conformité aux prescriptions énergétiques et d'optimisation. Sur la base de l'audit, le département peut ordonner la réalisation dans un délai de 2 ans de toutes les mesures
+d'optimisation de la gestion énergétique du bâtiment concerné identifiées par l'audit et rentables, individuellement ou conjointement, en 3 ans.
+7 Lorsque le département constate que la moyenne des 3 dernières années de l'indice de dépense de chaleur pour le chauffage et l'eau chaude d'un bâtiment neuf ou d'un bâtiment
+ayant fait l'objet d'une extension dépasse de 100% l'indice de dépense de chaleur admissible au sens du présent article, il peut ordonner que le bâtiment fasse l'objet d'un audit de
+conformité aux prescriptions énergétiques et d'optimisation. Sur la base de l'audit, le département peut ordonner la réalisation dans un délai de 2 ans de toutes les mesures
+d'optimisation de la gestion énergétique du bâtiment concerné identifiées par l'audit et rentables, individuellement ou conjointement, en 5 ans.
+8 Lorsque le département constate que la moyenne des 3 dernières années de l'indice de dépense de chaleur pour le chauffage et l'eau chaude d'un bâtiment rénové est supérieure à
+la moyenne sur les 3 dernières années avant travaux de l'indice de dépense de chaleur pour le chauffage et l'eau chaude dudit bâtiment dont est soustrait 40% de la baisse prévisible
+de la consommation d'énergie au sens de l'article 13K, alinéa 2, il peut ordonner que le bâtiment fasse l'objet d'un audit de conformité aux prescriptions énergétiques et d'optimisation.
+Sur la base de l'audit, le département peut ordonner la réalisation dans un délai de 2 ans de toutes les mesures d'optimisation de la gestion énergétique du bâtiment concerné
+identifiées par l'audit et rentables, individuellement ou conjointement, en 3 ans.
+9 Lorsque le département constate que la moyenne des 3 dernières années de l'indice de dépense de chaleur pour le chauffage et l'eau chaude d'un bâtiment rénové est supérieure à
+la moyenne sur les 3 dernières années avant travaux de l'indice de dépense de chaleur pour le chauffage et l'eau chaude dudit bâtiment dont est soustrait 20% de la baisse prévisible
+de la consommation d'énergie au sens de l'article 13K, alinéa 2, il peut ordonner que le bâtiment fasse l'objet d'un audit de conformité aux prescriptions énergétiques et d'optimisation.
+Sur la base de l'audit, le département peut ordonner la réalisation dans un délai de 2 ans de toutes les mesures d'optimisation de la gestion énergétique du bâtiment concerné
+identifiées par l'audit et rentables, individuellement ou conjointement, en 5 ans.
+10 Lorsque le département constate que la moyenne des 3 dernières années de l'indice de dépense d'électricité d'une installation de climatisation de confort d'une puissance supérieure
+à 20 kW dépasse de 50% l'indice de dépense d'électricité admissible au sens du présent article, il peut ordonner que l'installation fasse l'objet d'un audit de conformité aux prescriptions
+énergétiques et d'optimisation. Sur la base de l'audit, le département peut ordonner la réalisation dans un délai de 2 ans de toutes les mesures d'optimisation de l'installation concernée
+identifiées par l'audit et rentables, individuellement ou conjointement, en 3 ans.
+11 Lorsque le département constate que la moyenne des 3 dernières années de l'indice de dépense d'électricité d'une installation de climatisation de confort d'une puissance supérieure
+à 20 kW dépasse de 100% l'indice de dépense d'électricité admissible au sens du présent article, il peut ordonner que l'installation fasse l'objet d'un audit de conformité aux
+prescriptions énergétiques et d'optimisation. Sur la base de l'audit, le département peut ordonner la réalisation dans un délai de 2 ans de toutes les mesures d'optimisation de
+l'installation concernée identifiées par l'audit et rentables, individuellement ou conjointement, en 5 ans.
+Rapport d’audit
+
+12 L'audit, au sens des alinéas 6 à 11, identifie les mesures d'économie d'énergie et calcule la rentabilité de chacune d'elle ainsi que celle de leur réalisation conjointe. Le rapport d'audit
+décrit le protocole de mesures et de vérification des consommations d'énergie qui permet de contrôler l'efficacité énergétique desdites mesures.
+Mesures rentables
+
+13 Sont considérées comme rentables, au sens des alinéas 6 à 11, les mesures dont le coût d'investissement est compensé par le montant des économies d'énergie, compte tenu des
+subventions à disposition tant sur le plan fédéral que cantonal.
+Art. 12L(19) Prescriptions en matière de locaux frigorifiques
+1 Dans un local frigorifique maintenu à une température inférieure à 8°C, l'apport de chaleur moyen à travers des éléments de construction constituant l'enveloppe du local ne dépasse
+pas 5 W/m 2 par zone de température. Le calcul de cet apport se fonde, d'une part, sur la température de consigne du local et, d'autre part, sur les températures ambiantes suivantes à
+l'extérieur du local frigorifique :
+a) pour les parois du local frigorifique contre des locaux chauffés : la température de consigne de ces locaux;
+b) pour les parois du local frigorifique contre l'extérieur : 20°C;
+c) pour les parois du local frigorifique contre terrain ou contre des locaux non chauffés : 10°C.
+2 Pour les locaux frigorifiques de moins de 30 m 3 de volume utile, les exigences sont aussi respectées si les éléments de construction présentent une valeur de transmission thermique
+moyenne inférieure ou égale à 0,15 W/m2 K.
+Art. 12M(19) Prescriptions en matière de serres, de halles gonflables chauffées et de structures amovibles chauffées
+1 Une directive du service précise les exigences applicables aux serres artisanales ou agricoles dans lesquelles la reproduction, la production ou la commercialisation de plantes
+imposent des conditions de croissance bien définies.
+2 Cette directive comporte également un chapitre sur les exigences en matière de halles gonflables chauffées.
+3 Les structures amovibles chauffées, placées durant toute la saison froide sur diverses installations (tennis, piscine, etc.), sont soumises aux mêmes exigences d'isolation que les
+bâtiments.
+Art. 12N(19) Installations productrices d'électricité
+1 Les installations productrices d'électricité alimentées en combustibles fossiles ou renouvelables dont la puissance électrique est inférieure au seuil fixé par l'article 13F, alinéa 1,
+valorisent la majorité de leurs rejets de chaleur.
+2 L'alinéa 1 n'est pas applicable aux installations de secours, ni aux installations non raccordées au réseau dont la durée de fonctionnement ou d'essais est inférieure à 50 heures par
+an.
+Art. 12O(19) Grands consommateurs
+1 Les entreprises d'approvisionnement en énergie de réseau opérant sur le territoire du canton de Genève fournissent au département la liste de leurs clients qui sont des grands
+consommateurs au sens de l'article 6, alinéa 15, de la loi.
+2 Le département impartit un délai d'une année aux grands consommateurs pour opter ou non pour l'application de l'article 14, alinéa 7, de la loi.
+Audit énergétique et mesures d'optimisation
+
+3 A la fin de ce délai, si l'article 14, alinéa 7, de la loi n'est pas applicable, le département ordonne aux grands consommateurs de réaliser à leurs frais, dans un délai d'une année, un
+audit énergétique de leur consommation d'énergie thermique, d'eau et d'électricité. L'audit identifie et évalue toutes les mesures d'optimisation de la consommation d'énergie visant à
+atteindre un objectif d'économie d'énergie fixé par une directive du service. Il calcule également la rentabilité de chacune d'elle ainsi que celle de leur réalisation conjointe. Le rapport
+d'audit décrit le protocole de mesures et de vérification des consommations d'énergie qui permet de contrôler l'efficacité énergétique desdites mesures.
+4 En fonction du résultat de l'audit, le département ordonne la réalisation dans les 2 ans des mesures raisonnables d'optimisation de leur consommation, à savoir des mesures qui
+correspondent à l'état de la technique, qui n'entraînent pas d'inconvénients majeurs au niveau de l'exploitation et qui sont rentables, individuellement ou conjointement, en 3 ans,
+compte tenu des subventions à disposition tant sur le plan fédéral que cantonal. Ce faisant, il tient compte des mesures prises dans les 5 années précédant l'audit.
+5 Les procès-verbaux de réception des travaux ainsi qu'une copie des bilans énergétiques établis selon le protocole de l'alinéa 3 sont remis au département au plus tard à la fin du
+délai de 2 ans.
+6 Un nouvel audit est demandé par le département 10 ans après la décision ordonnant le premier audit, sauf si le grand consommateur opte pour l'application de l'article 14, alinéa 7,
+de la loi.
+Objectif d’évolution spécifique
+
+7 Lorsque les grands consommateurs optent pour l'application de l'article 14, alinéa 7, de la loi, ils présentent au département un objectif d'évolution spécifique de leur efficacité
+énergétique à atteindre dans un délai de 10 ans sur la base d'une directive du service. Ils présentent également les objectifs intermédiaires à atteindre année après année, les mesures
+prévues pour atteindre ces objectifs intermédiaires ainsi que le protocole de mesures et de suivi des consommations d'énergie qui permet de contrôler l'efficacité réelle desdites
+mesures une fois qu'elles ont été mises en œuvre.
+8 Le département statue sur l'agrément ou non des objectifs visés à l'alinéa 7 ainsi que sur le protocole de suivi énergétique proposé. Ce faisant, il tient compte notamment des
+mesures prises dans les 5 années précédentes, du potentiel d'économie d'énergie disponible et de l'évolution technique et économique dans le domaine d'activité des grands
+consommateurs concernés.
+9 Lorsque les objectifs des grands consommateurs ont été agréés au sens de l'alinéa 8, ces derniers remettent un rapport annuel au département, rapport qui fait état du résultat des
+mesures mises en œuvre, ce résultat étant mesuré selon le protocole de suivi agréé.
+10 En cas de non respect des objectifs annuels fixés en vertu de l'alinéa 8, le département peut annuler sa décision portant sur l'agrément desdits objectifs, les grands consommateurs
+étant alors soumis au régime de l'article 14, alinéa 4, de la loi.
+11 En cas de non respect de l'objectif à 10 ans fixé en vertu de l'alinéa 8, le département peut annuler sa décision portant sur l'agrément des objectifs, les grands consommateurs étant
+alors soumis au régime de l'article 14, alinéa 4, de la loi, ou prolonger le délai de 10 ans de 2 années supplémentaires au maximum pour autant que l'écart à l'objectif fixé à 10 ans soit
+inférieur à 30% et qu'un plan de mesures d'économies permettant d'atteindre l'objectif fixé lui soit remis.
+12 A l'échéance du délai de 10 ans ou de son éventuelle prolongation, les grands consommateurs peuvent, si l'objectif visé a été atteint, présenter au département un nouvel objectif à
+10 ans, les alinéas 7 et suivants étant applicables.
+13 Les conventions d'objectifs établies sous l'égide de la Confédération par un organisme agréé font également l'objet d'une décision du département agréant lesdits objectifs.
+14 Les articles 14, alinéas 3 et 8, ainsi que 15C, alinéa 4, de la loi ne s'appliquent pas aux grands consommateurs qui optent pour l'application de l'article 14, alinéa 7, de la loi dès que
+le département a agréé leurs objectifs et ce pendant la durée dudit agrément.
+Contrats à la performance
+
+15 Les grands consommateurs fournissent au département, sous réserve de l'application de l'alinéa 14, copie des contrats à la performance conclus en application de l'article 14, alinéa
+8, de la loi, ceux qui exploitent eux-mêmes leurs installations fournissant leurs protocoles internes de suivi des consommations d'énergie qui sont établis selon les principes qui
+régissent les contrats à la performance.
+Directive d’application
+
+16 Le service édicte une directive d'application relative au régime applicable aux grands consommateurs.
+
+Art. 12P (19) Exceptions aux prescriptions relatives aux capteurs solaires thermiques
+Toitures neuves
+
+1 En application de l'article 15, alinéa 2, de la loi, le département peut déroger, sur requête dûment justifiée, à l'obligation de la pose, sur des toitures neuves, de capteurs solaires
+thermiques couvrant au minimum 30% des besoins de chaleurs admissibles pour l'eau chaude sanitaire lorsque, notamment, ces besoins sont couverts par d'autres énergies
+renouvelables, en cas de toiture mal orientée ou ombragée, de locaux inoccupés pendant l'été ou de faible besoin en eau chaude sanitaire en raison, notamment, de l'affectation de
+l'immeuble.
+2 La couverture de 30% au minimum des besoins de chaleur admissibles pour l'eau chaude sanitaire par d'autres énergies renouvelables au sens de l'alinéa 1 peut justifier une
+exception à l'obligation de la pose de capteurs solaires, notamment lorsque les conditions cumulatives suivantes sont respectées :
+a) l'énergie renouvelable est tirée de la biomasse ou des déchets de biomasse et alimente un générateur de chaleur situé dans le bâtiment;
+b) le préavis du service de protection de l'air est favorable;
+c) des mesures constructives et techniques, telles que la réservation d'une gaine technique reliant toiture et chaufferie et la réservation d'espaces en toiture et en chaufferie, sont
+prises pour permettre l'intégration ultérieure de capteurs solaires thermiques au système de production d'eau chaude sanitaire.
+3 La couverture de 30% au minimum des besoins de chaleur admissibles pour l'eau chaude sanitaire par d'autres énergies renouvelables au sens de l'alinéa 1 peut justifier une
+exception à l'obligation de la pose de capteurs solaires, notamment lorsque les conditions cumulatives suivantes sont respectées :
+a) l'énergie renouvelable est tirée de la chaleur ambiante;
+b) si une pompe à chaleur est utilisée pour ce faire, ladite pompe présente un coefficient de performance, mesuré selon les normes européennes EN 14511 (pour une production
+d'eau chaude à 55°C) ou EN 255, supérieur ou égal à l'une des valeurs figurant dans une directive du service;
+c) dans le cas du recours à une sonde géothermique, le préavis du service de géologie, sols et déchets est favorable, le dimensionnement de la sonde ne dépasse pas 30 W/m
+et le circuit primaire ne contient pas de glycol;
+d) aucun appoint énergétique par une résistance électrique ne contribue à la préparation d'eau chaude sanitaire, excepté lorsque la température extérieure est inférieure à la
+température de dimensionnement fixée par les normes en vigueur;
+e) des mesures constructives et techniques, telles que la réservation d'une gaine technique reliant toiture et chaufferie et la réservation d'espaces en toiture et en chaufferie, sont
+prises pour permettre l'intégration ultérieure de capteurs solaires thermiques au système de production d'eau chaude sanitaire.
+Toitures rénovées
+
+4 En application de l'article 15, alinéa 6, de la loi, le département peut déroger, sur requête dûment justifiée, à l'obligation de la pose, sur des toitures rénovées, de capteurs solaires
+thermiques couvrant au minimum 30% des besoins de chaleur admissibles pour l'eau chaude sanitaire, notamment en raison des caractéristiques de l'immeuble, en cas de toiture mal
+orientée ou ombragée, de locaux inoccupés pendant l'été ou de faible besoin en eau chaude sanitaire en raison notamment de l'affectation de l'immeuble.
+5 La couverture de 30% au minimum des besoins de chaleur admissibles pour l'eau chaude sanitaire par d'autres énergies renouvelables au sens de l'alinéa 4 peut justifier une
+exception à l'obligation de la pose de capteurs solaires, notamment lorsque les conditions cumulatives suivantes sont respectées :
+a) l'énergie renouvelable est tirée de la biomasse ou des déchets de biomasse et elle alimente un générateur de chaleur situé dans le bâtiment;
+b) le préavis du service de protection de l'air est favorable.
+6 La couverture de 30% au minimum des besoins de chaleur admissibles pour l'eau chaude sanitaire par d'autres énergies renouvelables au sens de l'alinéa 4 peut justifier une
+exception à l'obligation de la pose de capteurs solaires, notamment lorsque les conditions cumulatives suivantes sont respectées :
+a) l'énergie renouvelable est tirée de la chaleur ambiante;
+b) si une pompe à chaleur est utilisée pour ce faire, ladite pompe présente un coefficient de performance, mesuré selon les normes européennes EN 14511 (pour une production
+d'eau chaude à 55°C) ou EN 255, supérieur ou égal à l'une des valeurs figurant dans une directive du service;
+c) aucun appoint énergétique par une résistance électrique ne contribue à la préparation d'eau chaude sanitaire, excepté lorsque la température extérieure est inférieure à la
+température de dimensionnement fixée par les normes en vigueur;
+d) dans le cas du recours à une sonde géothermique, le préavis du service de géologie, sols et déchets est favorable, le dimensionnement de la sonde ne dépasse pas 30 W/m
+et le circuit primaire ne contient pas de glycol.
+Art. 12Q(19) Bâtiments et installations des collectivités publiques et des établissements et fondations de droit public et de leurs caisses de pension
+1 Le coût externe de l'énergie à intégrer dans le calcul de la rentabilité au sens de l'article 16, alinéa 2, de la loi est défini par la norme SIA 480.
+2 Les bâtiments visés par l'article 16, alinéa 3, de la loi font l'objet d'une certification énergétique dans les 5 ans dès l'entrée en vigueur de la loi. En sont exemptés les bâtiments qui ont
+fait l'objet, avant l'entrée en vigueur de la loi modifiant la loi sur l'énergie, du 7 mars 2010, d'une certification énergétique selon les critères du cahier technique SIA 2031, ceux du centre
+de certification CECB créé par la Conférence des directeurs cantonaux de l'énergie ou ceux de l'étiquette énergie Display®.
+3 La certification énergétique est effectuée par un certificateur agréé par le centre de certification CECB créé par la Conférence des directeurs cantonaux de l'énergie.
+4 Les certifications énergétiques sont renouvelées tous les 10 ans.
+5 Les variantes proposées dans le cadre de l'élaboration du concept énergétique d'une nouvelle construction de l'Etat ou des communes et dont la surface de référence énergétique est
+supérieure à 10 000 m2 ont pour objectif de présenter un projet conforme à un standard de très haute performance énergétique tel que défini à l'article 12C. L'étude de rentabilité
+technico-économique desdites variantes est jointe au dossier de requête en autorisation de construire.
+6 L'Etat et les communes établissent tous les 4 ans un diagnostic en matière d'efficacité énergétique et de pollution lumineuse de leur parc d'installations d'éclairages et d'illuminations
+publics.
+7 Sur cette base, l'Etat et les communes élaborent un plan directeur lumière, lequel décrit les mesures à prendre visant à concevoir, maintenir et exploiter lesdites installations de
+manière exemplaire en termes d'utilisation rationnelle de l'énergie et de diminution des émissions lumineuses polluantes.
+Art. 13(19) Concept énergétique de bâtiment
+1 Les variantes proposées dans le cadre de l'élaboration du concept énergétique d'une nouvelle construction ont pour objectif d'étudier l'approvisionnement du bâtiment en énergies
+renouvelables et d'intégrer un système de chaleur à très basse température.
+2 Les variantes proposées dans le cadre de l'élaboration du concept énergétique d'un bâtiment dont 50% ou plus de la surface d'enveloppe thermique est rénovée ont pour objectif de
+présenter un projet conforme à un standard de haute performance énergétique. L'étude de rentabilité technico-économique desdites variantes est jointe au dossier de requête en
+autorisation de construire.
+3 Le projet proposé dans le cadre de l'élaboration du concept énergétique d'un bâtiment dont moins de 50% de la surface d'enveloppe thermique est rénovée a pour objectif de
+maximiser les performances énergétiques ponctuelles des éléments d'enveloppe rénovés et de maximiser l'efficacité et la part d'énergie renouvelable alimentant les générateurs de
+chaleur ou de froid modifiés ou remplacés, pour autant que les mesures prévues dans ces variantes ne soient pas disproportionnées au plan économique ni non faisables au plan
+technique.
+4 Le service établit des directives sur les modalités d'élaboration, la forme et le contenu du concept énergétique.
+5 Le requérant retient la variante optimale sur le plan énergétique, pour autant que son coût ne soit pas disproportionné. N'est pas disproportionné un coût d'investissement, de
+maintenance et d'achat d'énergie qui, réparti sur la durée de vie de la construction, n'est pas supérieur de plus de 10% à celui de la variante la moins coûteuse parmi celles étudiées et
+qui tient compte des subventions à disposition tant sur le plan fédéral que cantonal.
+6 Le concept énergétique de bâtiment intègre les orientations et recommandations des concepts énergétiques territoriaux y afférents. En l'absence de tels concepts territoriaux, les
+variantes retenues découlent d'une analyse rigoureuse du contexte énergétique, intégrant notamment un inventaire exhaustif des énergies disponibles.
+7 Le concept énergétique inclut l'élaboration et la mise en œuvre d'un concept de mesure et de suivi mensuel des consommations d'électricité, de chaleur et de froid. Les données sont
+archivées et tenues à la disposition du département.
+8 Un concept énergétique de bâtiment n'est notamment pas exigé :
+a) en cas d'extension d'un bâtiment d'importance si la nouvelle construction représente moins de 15% de la surface de référence énergétique du bâtiment, sans dépasser
+1 000 m2 ; ou
+b) en cas de rénovation partielle d'un bâtiment d'importance concernant moins de 500 m 2 de surface de référence énergétique.
 Art. 13A(10) Commission du standard énergétique
-1 Pour les types de constructions auxquelles le standard de l'article 13, alinéa 3, du présent règlement ne s'applique pas directement, un standard équivalent est arrêté par le
-département, sur la base d'avis d'experts choisis en consultation avec les milieux professionnels concernés, après consultation d'une commission nommée par le Conseil d'Etat et
-composée de :(12)
-a) trois représentants de l’administration (dont le président);
-b) trois représentants des milieux économiques;
-c) trois représentants des milieux écologiques;
-d) deux représentants des milieux immobiliers;(12)
-e) deux représentants des organisations de défense des locataires. (12)
-2 La loi sur les commissions officielles, du 18 septembre 2009, est applicable. (17)
-Art. 13B(10) Autorisations de construire
-1 Constituent des bâtiments neufs et des rénovations d’une certaine importance, pour lesquels un concept énergétique est obligatoire en vue d’obtenir une autorisation de construire au
-sens de la loi sur les constructions et les installations diverses, du 14 avril 1988, les constructions suivantes :
-a) les constructions destinées au logement dont la surface brute de plancher chauffé est supérieure à 3 000 m 2 ;
-b) les constructions destinées à des activités administratives dont la surface brute de plancher chauffé est supérieure à 2 000 m 2 ;
-c) les constructions destinées à l’industrie et aux arts et métiers dont la surface brute de plancher chauffé est supérieure à 2 000 m 2 ;
-d) les constructions destinées au commerce de détail dont la surface brute de plancher chauffé est supérieure à 1 000 m 2 ;
-e) les constructions destinées à l’hôtellerie dont la surface brute de plancher chauffé est supérieure à 1 000 m 2 ;
-f) les constructions destinées à la restauration dont la surface brute de plancher chauffé est supérieure à 300 m 2 ;
-g) les constructions destinées à l’enseignement;
-h) les constructions à destination hospitalière et les établissements médico-sociaux.
-2 Le service peut dispenser le requérant de l’obligation de soumettre un concept énergétique lorsque l’objet de la demande d’autorisation de construire n’est pas susceptible de
-présenter un impact énergétique sensible.
-3 Au terme de l’élaboration du concept énergétique, le requérant retient la variante présentant la performance énergétique la meilleure, à tout le moins à un coût qui ne soit pas
-disproportionné; est réputé tel un coût d'investissement, de maintenance, de service, d'entretien et d'achat d'énergie dont le total sur le nombre d'années de la durée de vie de la
-construction ne soit pas supérieur de plus de 10% à celui de la variante la moins coûteuse parmi celles étudiées.
-4 L’autorisation définitive de construire stipule la performance énergétique de la variante retenue et astreint le propriétaire au calcul annuel de l’indice de dépense de chaleur, au sens
-de l’article 15B, alinéa 1, de la loi, et de tous autres indicateurs nécessaires au contrôle de la performance énergétique.
-5 Si, dès la troisième année qui suit la délivrance du permis d’occuper (art. 38 du règlement d’application de la loi sur les constructions et les installations diverses, du 27 février 1978),
-la performance énergétique est inférieure de plus de 10% à celle stipulée dans l’autorisation de construire, un délai en vue de la mise en conformité du bâtiment est imparti au
-propriétaire en application des dispositions des articles 129 à 136 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
+1 Pour les types de constructions auxquels les standards des articles 12B à 12N ne sont pas adaptés, un standard équivalent est arrêté par le département, sur la base d'avis d'experts
+choisis en consultation avec les milieux professionnels concernés, après consultation d'une commission du standard énergétique nommée par le Conseil d'Etat et composée de :
+a) 3 représentants de l'administration (dont le président);
+b) 3 représentants des milieux économiques;
+c) 3 représentants des milieux écologiques;
+d) 2 représentants des milieux immobiliers;
+e) 2 représentants des organisations de défense des locataires;
+f) 1 représentant des Services industriels de Genève. (19)
+2 Cette commission peut être consultée par le département notamment pour l'établissement ou la modification de seuils du présent règlement. (19)
+3 La loi sur les commissions officielles, du 18 septembre 2009, est applicable. (19)
+Art. 13B(19) Bâtiments d'importance
+1 Sont d’importance les bâtiments dont la surface de référence énergétique est supérieure à :
+a) 3 000 m 2 pour les bâtiments destinés au logement;
+b) 2 000 m 2 pour les bâtiments destinés à d'autres affectations.
+
+2 Sont également d'importance :
+a) les bâtiments qui font l'objet d'une même requête en autorisation de construire et dont la surface de référence énergétique totale est supérieure au seuil de l'alinéa 1;
+b) les extensions de bâtiments, lorsque la surface de référence énergétique des bâtiments existants et de leurs extensions dépasse le seuil de l'alinéa 1.
+3 Lors de la rénovation de bâtiments d'importance, la performance énergétique des éléments opaques rénovés est plus élevée d'au moins 20% que la performance minimale définie par
+la norme SIA 380/1.
+4 Dans les bâtiments d'importance, le respect des valeurs limites de la demande annuelle d'électricité de la norme SIA 380/4 est exigé pour les nouvelles installations d'éclairage, de
+ventilation et de climatisation.
 Art. 13C(10) Rejets de chaleur
 Conformément à l’article 22C de la loi, le département peut imposer un système de récupération de chaleur. Cette mesure est intégrée à la décision du département chargé de
 l’application de la loi sur les constructions et les installations diverses, du 14 avril 1988, dont elle constitue une charge. Elle ne donne pas lieu à une procédure ou à une publication
@@ -142,81 +487,157 @@ installations diverses, du 27 février 1978, s’appliquent par analogie aux aut
 2 Toute demande d’autorisation énergétique doit être effectuée sur formule officielle. Elle est adressée au département chargé de l’application de la loi sur les constructions et les
 installations diverses, du 14 avril 1988, qui veille à la coordination des procédures avec le département chargé de l’application de la loi sur l’énergie, du 18 septembre 1986, auquel la
 demande est transmise pour enregistrement, instruction et décision.
-3 Le département peut exiger un concept énergétique lorsque la demande concerne un bâtiment visé par l’article 13B du présent règlement.
-Art. 13E (10) Installations fixes de chauffage électrique
-1 Les installations fixes de chauffage électrique sont sujettes à autorisation du département conformément à l’article 15A de la loi.
-2 Le département transmet la demande aux Services industriels de Genève pour préavis portant sur les limites et contraintes du réseau en regard du projet, les possibilités d’avoir
-recours à un autre agent énergétique ainsi que la conformité du projet aux prescriptions techniques en vigueur.
-3 L’autorisation peut être accordée si l’installation ou la construction dont elle fait partie a un caractère temporaire (inférieur à 3 ans) et si la durée d’utilisation du chauffage est faible
-(inférieure à 500 heures par an), pour autant que la puissance spécifique installée du bâtiment soit inférieure à 30W par mètre carré de surface de référence énergétique; si l’une de ces
-deux conditions seulement est remplie, l’autorisation est refusée.
-4 Pour déterminer si un investissement est disproportionné, le département se base sur l'évaluation des coûts annuels moyens; le département peut grever l'autorisation de charges
-visant la maîtrise de la demande d'énergie.
-Art. 13F(10) Installations productrices d’électricité alimentées aux combustibles fossiles
-1 Les installations productrices d’électricité alimentées aux combustibles fossiles sont sujettes à autorisation du département conformément à l’article 15C de la loi.
-2 L’autorisation ne sera accordée, en particulier, que si la preuve est apportée que la majorité des rejets de chaleur est utilisée selon l’état de la technique.
-3 Des dérogations peuvent être consenties pour les installations de secours dont la durée de fonctionnement ou d’essais est inférieure à 50 heures par an.
+Art. 13E (19) Installations fixes de chauffage électrique à résistance
+1 Lorsqu'il est saisi d'une demande d'autorisation exceptionnelle de raccordement au réseau public d'une installation fixe de chauffage électrique à résistance, le département peut
+requérir le préavis des Services industriels de Genève au sujet des limites et contraintes du réseau, des possibilités de recourir à un autre agent énergétique ainsi que de la conformité
+du projet aux prescriptions techniques en vigueur.
+2 Une autorisation exceptionnelle ne peut être délivrée que si l'installation concernée ou la construction dont elle fait partie a un caractère temporaire (inférieur à 3 ans) et si la durée
+d'utilisation du chauffage est inférieure à 500 heures par an.
+3 Pour déterminer si un investissement est disproportionné au sens de l'article 15B, alinéa 4, lettre a, de la loi, le département se base sur l'évaluation des coûts annuels moyens
+découlant de l'usage d'un autre agent énergétique.
+4 Lorsqu'il délivre une autorisation exceptionnelle, le département peut l'assortir de charges visant notamment à la diminution de la consommation d'énergie.
+5 Lorsqu'une installation fixe de chauffage électrique à résistance complète une installation principale de chauffage quand la température extérieure est inférieure à la température de
+dimensionnement fixée par la norme en vigueur, une attestation du fabricant et/ou de l'installateur, mentionnant la puissance électrique de l'installation fixe de chauffage électrique à
+résistance et la température de consigne à partir de laquelle celle-ci est enclenchée, est fournie au département.
+6 Lorsque l'installation et l’usage du chauffage électrique à résistance sont destinés à maintenir des locaux hors-gel quand l'absence prolongée des utilisateurs de ces locaux a pour
+conséquence que l'installation principale de chauffage ne peut pas remplir cette fonction, une attestation du fabricant et/ou de l'installateur mentionnant la puissance électrique et la
+température de consigne à partir de laquelle l'installation est enclenchée est fournie au département.
+7 Ne sont pas soumises à autorisation exceptionnelle :
+a) les installations fixes de chauffage électrique à résistance dont la puissance cumulée par preneur d'électricité est inférieure à 2 kW pour autant qu'elles se trouvent dans un
+bâtiment qui répond aux prescriptions en vigueur relatives à son isolation thermique;
+b) les installations fixes de chauffage électrique à résistance à vocation militaire ou destinées à la sécurité des personnes (abris de protection civile).
+Art. 13F(19) Installations productrices d'électricité
+1 La mise en place, le renouvellement ou la transformation d'installations productrices d'électricité alimentées en combustibles est soumise à autorisation délivrée par le département,
+sur préavis du service de protection de l'air :
+a) dès une puissance électrique de 300 kW;
+b) dès une puissance électrique de 30 kW pour les combustibles d'origine renouvelable visés par le Plan de mesures OPair.
+2 Sont réservées les dispositions d'autres règlements, notamment du règlement sur la protection de l'air, du 19 juin 2002, et du règlement d'application de la loi sur le ramonage et les
+contrôles spécifiques des émanations de fumée, du 24 mars 1982.
 Art. 13G(10) Chauffage d’endroits ouverts
 L’installation, la modification ou le renouvellement d’installations de chauffage d’endroits ouverts tels que terrasses, rampes, passages et autres emplacements analogues, ainsi que les
 piscines et rideaux d’air chaud à l’entrée des immeubles, sont sujets à autorisation du département conformément à l’article 22A de la loi.
-Art. 13H(10) Climatisation
-Principe
+Art. 13H(19) Installations de climatisation soumises à autorisation
+1 Une autorisation peut être accordée pour les installations de climatisation de confort dont les rejets de chaleur sont valorisés pour l'essentiel au sens de l'article 22B, alinéa 4, de la loi
+lorsque les conditions cumulatives suivantes sont respectées :
+a) au moins 80% des rejets de chaleur disponibles sont valorisés;
+b) le requérant s'engage à ce que l'installation respecte toutes les prescriptions énergétiques définie par l'article 12J du présent règlement;
+c) l'installation fait l'objet d'un concept de mesure et de suivi annuel de la consommation d'énergie et de la chaleur récupérée;
+d) l'eau de refroidissement est valorisée à sa sortie si l'installation est alimentée par le réseau d'eau potable.
+2 Une autorisation peut être accordée pour les installations de climatisation de confort situées dans un bâtiment conforme à un standard de haute performance énergétique au sens de
+l'article 22B, alinéa 4, de la loi lorsque les conditions cumulatives suivantes sont respectées :
+a) les locaux climatisés ne sont pas utilisés pour le logement;
+b) elles répondent à la définition d'une installation de faible puissance électrique au sens de la norme SIA 382/1;
+c) leurs rejets de chaleurs sont valorisés dans le bâtiment ou mis à disposition d'autres preneurs de chaleur par des mesures constructives et techniques adéquates;
+d) le requérant s'engage à ce que l'installation respecte toutes les prescriptions énergétiques définies par l'article 12J du présent règlement;
+e) l'eau de refroidissement est valorisée à sa sortie si l'installation est alimentée par le réseau d'eau potable.
+3 Les installations de climatisation de confort d'une puissance frigorifique supérieure à 20 kW font l'objet d'un suivi annuel de leur consommation d'énergie. Il en va de même pour
+plusieurs installations de climatisation de confort utilisées par un même preneur de froid et situées dans un même bâtiment dont la puissance frigorifique cumulée est supérieure à
+20 kW. Les installations de climatisation de confort d'une puissance frigorifique supérieure à 100 kW font l'objet d'un suivi journalier de la puissance énergétique maximale mise en
+œuvre.
+4 Les données découlant des suivis de consommation d'énergie sont tenues à la disposition du département.
+5 Les rejets de chaleur des installations de climatisation sont valorisés. Des dérogations sont possibles sur la base d'un justificatif de disproportion économique et/ou de non faisabilité
+technique. La disproportion est avérée s'il est démontré un surcoût de plus de 10% sur la base d'un calcul s'effectuant sur la durée de vie des installations et intégrant le coût des
+travaux et les économies d'énergie consécutifs à la valorisation des rejets, compte tenu des subventions à disposition tant sur le plan fédéral que cantonal.
+6 Les conditions de confort ne sont pas garanties au sens de l'article 22B, alinéa 3, de la loi lorsque :
+a) les charges thermiques internes dépassent les seuils prévus par la norme SIA 382/1;
+b) la température ambiante répond à des exigences particulières dûment justifiées; ou
+c) la température de l'air intérieur dépasse la limite fixée par la norme SIA 382/1 pendant plus de 100 heures par an durant la période d'utilisation des locaux concernés.
+Art. 13I(19) Installations productrices de chaleur alimentées en combustibles fossiles
+1 Par système de chaleur force ou cogénération, on entend un système ou une installation produisant simultanément de la chaleur et de l'électricité, qui est en règle générale pilotée
+par les besoins de chaleur.
+2 La mise en place, le renouvellement ou la transformation d'installations productrices de chaleur alimentées en combustibles fossiles (tels que notamment le gaz ou le mazout) d'une
+puissance supérieure ou égale à 1 mégawatt (MW) est soumise à autorisation délivrée par le département.
+3 Par couverture raisonnable de la demande d'énergie au moyens d'énergies renouvelables ou de rejets de chaleur au sens de l'article 21, alinéa 3, lettre a, de la loi, on entend la
+présence d'une ressource d'énergie renouvelable ou de rejets de chaleur disponibles en quantité suffisante pour être exploitées à des coûts non disproportionnés.
+4 Par meilleure technologie disponible au sens de l'article 21, alinéa 3, lettre b, de la loi, on entend celle qui permet le plus de limiter les émissions de polluants pour un même degré
+d'efficacité exergétique.
+5 Par haut degré d'efficacité exergétique au sens de l'article 21, alinéa 3, lettre b, de la loi, on entend la variante qui présente le meilleur coefficient exergétique pour un coût non
+disproportionné.
+6 Lorsqu'une installation productrice de chaleur alimentée en combustibles fossiles est soumise à autorisation, le requérant remet au département un justificatif selon lequel l'installation
+s'intègre dans une vision globale du ou des bâtiments qu'elle alimente et tient compte de l'évolution de l'ensemble des besoins thermiques de l'environnement bâti de manière à limiter
+au maximum les besoins en énergie, notamment en évitant la multiplication des installations.
+7 Sont réservées les dispositions d'autres règlements, notamment du règlement sur la protection de l'air, du 19 juin 2002, et du règlement d'application de la loi sur le ramonage et les
+contrôles spécifiques des émanations de fumée, du 24 mars 1982.
 
-1 L’installation, la modification ou le renouvellement d’installations de climatisation dans les bâtiments sont sujets à autorisation du département conformément à l’article 22B de la loi.
-Conditions
+Art. 13J (19) Installations productrices de chaleur alimentées en combustibles d'origine renouvelable
+1 La mise en place, le renouvellement ou la transformation d'installations productrices de chaleur alimentées en combustibles d'origine renouvelable est soumise à autorisation délivrée
+par le département, sur préavis du service de protection de l'air :
+a) dès une puissance thermique de 1 MW;
+b) dès une puissance thermique de 70 kW pour les combustibles visés par le Plan de mesures OPair.
+2 Par couverture raisonnable de la demande d'énergie au moyen de rejets de chaleur au sens de l'article 21, alinéa 4, lettre a, de la loi, on entend la présence de rejets de chaleur
+disponibles en quantité suffisante pour être exploités à des coûts non disproportionnés.
+3 Par meilleure technologie disponible au sens de l'article 21, alinéa 4, lettre b, de la loi, on entend celle qui permet le plus de limiter les émissions de polluants pour un même degré
+d'efficacité exergétique, notamment de réduire les émissions de poussières et d'oxydes d'azote.
+4 Par haut degré d'efficacité exergétique au sens de l'article 21, alinéa 4, lettre b, de la loi, on entend la variante qui présente le meilleur coefficient exergétique pour un coût non
+disproportionné.
+5 Lorsqu'une installation productrice de chaleur alimentée en combustibles d'origine renouvelable est soumise à autorisation, le requérant remet au département un justificatif selon
+lequel l'installation s'intègre dans une vision globale du ou des bâtiments qu'elle alimente et tient compte de l'évolution de l'ensemble des besoins thermiques de l'environnement bâti de
+manière à limiter au maximum les besoins en énergie, notamment en évitant la multiplication des installations.
+6 Sont réservées les dispositions d'autres règlements, notamment du règlement sur la protection de l'air, du 19 juin 2002, et du règlement d'application de la loi sur le ramonage et les
+contrôles spécifiques des émanations de fumée, du 24 mars 1982.
 
-2 L’autorisation peut être accordée si les conditions suivantes sont réunies :
-a) le besoin est démontré conformément aux alinéas 4 et 5 ci-dessous;
-b) la puissance frigorifique est calculée au plus juste;
-c) les apports extérieurs de chaleur sont limités, l’inertie du bâtiment et le rafraîchissement nocturne sont valorisés;
-d) la solution technique proposée permet de limiter le besoin en puissance et en énergie;
-e) la régulation permet d’éviter la fourniture de prestations non nécessaires;
-f) les rejets de chaleur sont valorisés.
-3 Des conditions supplémentaires peuvent être exigées pour les gros consommateurs. Dans ce cas, le département peut exiger une évaluation des impacts de l’installation, l’étude de
-variantes et le suivi des installations ou le contrôle de leurs performances et des résultats énergétiques.
-Preuve du besoin
+Section 3(19) Répercussion du coût des travaux sur les loyers et bonus conjoncturel
+Art. 13K(19) Répercussion du coût des travaux sur les loyers
+1 Le calcul de la baisse prévisible des charges énergétiques repose sur une estimation normalisée de la baisse prévisible des consommations énergétiques, qui est convertie en francs
+sur la base du prix moyen du kilojoule par agent énergétique et qui est répartie entre logements selon la clef de répartition des charges en vigueur avant les travaux.
+2 L'estimation normalisée de la baisse prévisible des consommations énergétiques est calculée par le requérant à l'aide d'une feuille de calcul fournie par le service selon une méthode
+préavisée par la commission du standard énergétique, qui tient compte de la typologie des travaux et qui est décrite dans une directive publiée par le service.
+3 En présence de circonstances particulières, le requérant peut solliciter de l'autorité compétente, par une demande dûment motivée, l'application d'une autre méthode de calcul. La
+commission du standard énergétique examine si la demande est fondée et, si tel est le cas, fixe le montant de la baisse prévisible des charges énergétiques à appliquer dans le cas
+d'espèce.
+4 Le prix moyen du kilojoule par agent énergétique est fixé chaque année par le Conseil d'Etat selon une méthode préavisée par la commission du standard énergétique dans un arrêté
+publié au recueil systématique de la législation genevoise.
+Art. 13L(19) Bonus conjoncturel à l'énergie
+1 Une demande de subvention peut être déposée tant dans le cadre d'une démolition que d'une transformation ou d'une rénovation au sens de la loi sur les démolitions, transformations
+et rénovations de maisons d'habitation (mesures de soutien en faveur des locataires et de l'emploi), du 25 janvier 1996 (ci-après : la loi sur les démolitions, transformations et
+rénovations de maisons d’habitation).
+2 La demande de subvention est adressée au département des constructions et des technologies de l'information simultanément au dépôt de la requête en autorisation de construire.
+3 Le montant de la subvention équivaut en règle générale au montant capitalisé en fonction de la durée d'amortissement des travaux correspondant à la différence entre le montant
+que le requérant pourrait répercuter sur les loyers en raison des travaux d'amélioration énergétique selon l'article 15, alinéa 11, de la loi et celui qu'il peut effectivement répercuter en
+raison de la limitation prévue à l'article 15, alinéas 12 et 13, de la loi et aux articles 6, alinéa 3, et 9, alinéa 6, de la loi sur les démolitions, transformations et rénovations de maisons
+d’habitation.
+4 Le département des constructions et des technologies de l’information statue sur préavis de la commission d'attribution.
+5 Aucune subvention ne peut être octroyée si le requérant n'a pas auparavant fait toutes les demandes de subvention à sa disposition, tant sur le plan fédéral que cantonal.
+6 Le montant de la subvention est payé après exécution des travaux énergétiques et pour autant qu'ils aient été réalisés conformément à l'autorisation de construire.
 
-4 Le besoin de réfrigérer ou d’humidifier est établi si, malgré la mise en place de mesures constructives, des conditions de confort raisonnables ou celles requises par une affectation
-particulière ne peuvent pas être garanties. Les mesures constructives requises sont définies dans la norme SIA 180 en vigueur. Dans les bâtiments existants, elles doivent être prises
-pour autant que cela soit techniquement réalisable, économiquement supportable et que cela ne s’oppose pas à des intérêts prépondérants de la protection du patrimoine bâti.
-5 La preuve du besoin n’est pas exigée dans les cas suivants :
-a) la réfrigération, si la puissance froid totale nécessaire à cet effet est inférieure à 20 kW pour l’ensemble d’un bâtiment;
-
-b) la réfrigération, si la puissance électrique spécifique pour la production de froid et le transport d’air des fluides caloporteurs ensemble ne dépassent pas 5 W/m 2 de surface
-utile refroidie;
-c) l’humidification, si la puissance de chauffage totale à cet effet est inférieure à 20 kW;
-d) si les bâtiments et installations répondent aux conditions du standard Minergie.
-
-Section 3(10) Indice de dépense de chaleur et décompte individuel des frais de chauffage et d’eau chaude
-Art. 14(10) Indice de dépense de chaleur
+Section 4(19) Indice de dépense de chaleur
+Art. 14(19) Indice de dépense de chaleur
 Assujettissement
 
-1 Sont assujettis au calcul de l’indice de dépense de chaleur :
-a) les immeubles ayant fait l’objet d’une requête définitive en autorisation de construire avant le 1 er janvier 1993 et comprenant au moins 5 utilisateurs d’une installation de
-chauffage central;
-b) les immeubles ayant fait l’objet dans l’autorisation de construire d’une charge d’assujettissement à l’indice de décompte de chaleur à des fins de suivi énergétique.
-Calcul
-
-2 Le département organise un réseau de concessionnaires tiers professionnellement qualifiés appliquant un tarif fixé en vue du calcul et de la notification de l’indice de dépense de
-chaleur.
-3 Le propriétaire d’un bâtiment assujetti au calcul de l’indice de dépense de chaleur ou son représentant (ci-après : mandant) est tenu de mandater chaque année un concessionnaire
-de son choix en lui communiquant toutes les données nécessaires.
-4 Le concessionnaire procède au calcul et transmet le résultat au département et au mandant en mentionnant la possibilité de déposer une réclamation.
-5 En cas de réclamation dans le délai de 30 jours, le département fait procéder à un nouveau calcul par un autre concessionnaire de son choix, aux frais du mandant. Est retenue la
-moins élevée des deux valeurs de l’indice.
-6 Le département publie des directives administratives relatives notamment à la forme et aux délais à observer.
-Information
-
-7 L’indice de dépense de chaleur ainsi que l’emplacement et le type de système de production de chaleur sont des données intégrées au système d’information du territoire à Genève.
-En outre le propriétaire est tenu de faire figurer l’indice de dépense de chaleur des deux dernières années dans le décompte annuel des frais de chauffage envoyé aux preneurs.
-Art. 14A(10) Décompte individuel des frais de chauffage
+1 Le propriétaire d'un bâtiment d'habitation alimenté par une ou plusieurs centrales de chauffe et comprenant moins de 5 preneurs de chaleur est dispensé de l'obligation de calculer
+l'indice de dépense de chaleur pendant les 3 années suivant l'entrée en vigueur de la loi modifiant la loi sur l’énergie, du 7 mars 2010.
+2 Pour les bâtiments visés à l'alinéa 1, une dispense à la fréquence annuelle du calcul de l'indice de dépense de chaleur est octroyée après le calcul de ce dernier pendant 3 années
+consécutives. Le propriétaire reste néanmoins tenu de calculer l'indice de dépense de chaleur également pendant 3 années consécutives :
+a) après des travaux d'amélioration énergétique, soit notamment d'isolation d'un élément de l'enveloppe du bâtiment, de remplacement des fenêtres ou d'un générateur de
+chaleur ou d'installation de panneaux solaires thermiques;
+b) tous les 10 ans à compter de l'année du dernier calcul.
+3 Le département organise un réseau de concessionnaires tiers professionnellement qualifiés appliquant un tarif fixé par le département en vue du calcul et de la notification de l'indice
+de dépense de chaleur.
+4 Le propriétaire mandate un de ces concessionnaires en lui communiquant toutes les données nécessaires au calcul de l'indice de dépense de chaleur.
+5 Le concessionnaire procède au calcul et transmet le résultat au département et au propriétaire.
+6 Le service publie une directive relative notamment aux données nécessaires au calcul de l'indice, à la manière de le calculer et aux délais à observer.
+7 L'indice de dépense de chaleur ainsi que l'emplacement et le type de système de production de chaleur sont des données intégrées au système d'information du territoire genevois.
+Art. 14A(19) Seuils
+1 Le seuil prévu par l'article 22F, alinéa 5, de la loi est de 600 MJ/m 2 .an.
+2 Le seuil prévu par l'article 15C, alinéa 4, de la loi est de 800 MJ/m 2 .an. Il y a dépassement de ce seuil lorsque l’indice moyen de dépense de chaleur des 3 dernières années est
+supérieur à cette valeur.
+3 Il y a dépassement significatif du seuil au sens de l'article 15C, alinéa 4, de la loi lorsque cet indice est supérieur à 900 MJ/m 2 .an.
+4 Lorsque les seuils des alinéas 2 ou 3 sont dépassés, le département ordonne la réalisation d'un audit énergétique aux frais du propriétaire. Ce dernier évalue la conformité du
+bâtiment et de ses installations aux prescriptions applicables en matière énergétique ainsi que les mesures d'optimisation des consommations d'énergie qui peuvent être mises en
+œuvre. Il calcule la rentabilité de chacune de ces mesures ainsi que la rentabilité de leur réalisation conjointe.
+5 Lorsque le seuil de 800 MJ/m 2 .an au sens de l'alinéa 2 est dépassé, le département ordonne toutes les mesures d'optimisation identifiées par l'audit et qui sont rentables
+individuellement ou conjointement en 3 ans. Ces dernières sont réalisées dans un délai de 2 ans. L'application de l'article 12O est réservée.
+6 Lorsque le seuil est dépassé de manière significative au sens de l'alinéa 3, le département ordonne la prise de mesures nécessaires, dans un délai de 5 ans, pour que l'indice de
+dépense de chaleur soit inférieur à 900 MJ/m 2 .an.
+7 Sont considérées comme rentables, au sens de l'alinéa 5, les mesures dont le coût d'investissement est compensé par les économies d'énergie.
+Art. 14B(19) Décompte individuel des frais de chauffage
 Champ d’application
 
 1 Le décompte individuel des frais de chauffage est obligatoire pour tous les bâtiments comptant au moins 5 utilisateurs d’une installation de chauffage central.
 Application facultative
 
-2 Il est facultatif pour les bâtiments qui ont fait l’objet d’un dépôt de requête définitive en autorisation de construire avant le 1 er janvier 1993 dont l’indice de dépense de chaleur, défini à
-l’article 15B de la loi sur l’énergie, du 18 septembre 1986, est inférieur à 600 MJ/m 2 ·a sur la moyenne des deux dernières années.
+2 Il est facultatif pour les bâtiments qui ont fait l'objet d'un dépôt de requête définitive en autorisation de construire avant le 1 er janvier 1993 dont la moyenne des 2 dernières années de
+l'indice de dépense de chaleur, défini à l'article 15C de la loi, est inférieur au seuil fixé à l'article 14A, alinéa 1, du présent règlement.(19)
 Exemptions
 
 3 Sont exemptés les bâtiments visés à l’alinéa précédent qui sont notamment équipés :
@@ -231,6 +652,7 @@ b) l’installation des dispositifs de saisie engendre des coûts disproportionn
 c) l’installation heurte des objectifs de protection du patrimoine;
 d) ou l’immeuble est voué à une démolition ou transformation lourde prochaine.
 Le département tient compte, dans son appréciation, de l’année de construction du bâtiment.
+
 Transformations lourdes
 
 5 Par transformations lourdes au sens de l’article 22G de la loi, on entend celles qui affectent notamment le système de distribution de chauffage.
@@ -243,10 +665,7 @@ Décision d’assujettissement
 Litiges
 
 8 Les litiges entre propriétaires et preneurs de chaleur sont du ressort des juridictions civiles compétentes.
-Dispense Minergie
-
-9 Les bâtiments conformes au standard Minergie sont dispensés de l’installation du décompte individuel des frais de chauffage.
-Art. 14B(10) Dispositifs de saisie
+Art. 14C(19) Dispositifs de saisie
 1 Les systèmes de mesure fonctionnant selon les principes suivants peuvent être utilisés :
 a) compteurs de chaleur;
 b) répartiteurs des frais de chauffage;
@@ -260,14 +679,14 @@ Pose
 Protection de l’espace privatif
 
 4 Dans le cadre des bâtiments neufs et lorsque la technique le permet, les dispositifs de mesure doivent pouvoir être relevés et entretenus hors de l’espace privatif.
-Art. 14C(10) Décompte
+Art. 14D(19) Décompte
 Modèle
 
 1 La répartition des frais doit être effectuée conformément au modèle de décompte individuel recommandé par la Confédération.
 Présentation
 
 2 Le décompte individuel annuel envoyé au preneur doit être présenté de manière à permettre sa vérification.
-Art. 14D(10) Décompte individuel des frais d’eau chaude
+Art. 14E (19) Décompte individuel des frais d’eau chaude
 Champ d’application
 
 1 Le décompte individuel des frais d’eau chaude est obligatoire pour tous les bâtiments visés aux articles 22H à 22L de la loi.
@@ -284,7 +703,7 @@ accessible à moins de travaux importants.
 Transformations lourdes
 
 4 Par transformations lourdes au sens de l’article 22K de la loi, on entend celles qui affectent notamment le système de distribution d’eau chaude.
-Art. 14E (10) Dispositifs de saisie
+Art. 14F(19) Dispositifs de saisie
 Qualité
 
 1 Les compteurs d’eau chaude doivent porter l’estampille de qualité ou le label correspondant délivré par un service agréé de la Confédération.
@@ -294,7 +713,7 @@ Pose des dispositifs de saisie
 Protection de l’espace privatif
 
 3 Dans les bâtiments neufs et lorsque la technique le permet, les dispositifs de mesure doivent pouvoir être relevés et entretenus hors de l’espace privatif.
-Art. 14F(10) Décompte
+Art. 14G(19) Décompte
 Calcul
 
 1 La répartition des frais doit être effectuée conformément au modèle de décompte individuel recommandé par la Confédération.
@@ -302,14 +721,7 @@ Présentation
 
 2 Le décompte individuel annuel envoyé au preneur doit être présenté de manière à permettre sa vérification.
 
-Section 4(10) Autres mesures
-Sous-section 1(10) Bâtiments publics
-Art. 14G(10) Concept énergétique
-1 Tout projet de construction ou de transformation de bâtiments des collectivités et établissements de droit public fait l’objet d’un concept énergétique au sens de l’article 13 du présent
-règlement.
-2 L’exposé des motifs à l’appui, le cas échéant, de la demande d’ouverture de crédit en fait mention.
-
-Sous-section 2(10) Aide financière de l’Etat
+Section 5(19) Aide financière de l’Etat
 Art. 15 Principes
 1 L’Etat peut participer par une aide financière à des travaux, notamment en matière d’amélioration thermique des bâtiments ou d’utilisation d’énergies renouvelables, conformes aux
 objectifs de la loi.
@@ -326,14 +738,13 @@ d) une réduction ou la suppression des taxes et redevances pour l’utilisation
 Art. 16A(8) Subvention
 1 Une subvention peut être accordée afin de favoriser le recours aux énergies renouvelables en substitution d’agents énergétiques non renouvelables. L’installation faisant l’objet de la
 demande de subvention doit être située dans le canton de Genève.
-2 Les collectivités publiques n’ont pas accès aux subventions.
+2 Les collectivités publiques n'ont pas accès aux subventions, sauf si la requête concerne des mesures en faveur de personnes privées. (19)
 3 Un montant équivalent à 5% au maximum des subventions allouées dans l’année peut être affecté à la promotion, à l’encadrement et au contrôle de l’efficacité des subventions.
 Art. 17 Prêt
 1 Le prêt consiste dans la mise à disposition, sans intérêt, d’une somme d’argent. Les modalités du prêt et de son remboursement sont fixés dans un cahier des charges.
 2 En cas de retard dans le remboursement, il est calculé un intérêt de 5% l’an sur le montant de l’amortissement dû.
-Art. 18 Dégrèvement fiscal
-La loi générale sur les contributions publiques, du 9 novembre 1887, et de son règlement d’application, du 30 décembre 1958, déterminent les conditions auxquelles un dégrèvement
-fiscal peut être accordé au sens de l’article 20 de la loi.
+Art. 18(19) Dégrèvement fiscal
+La législation fiscale détermine les conditions auxquelles un dégrèvement fiscal peut être accordé au sens de l'article 20 de la loi.
 Art. 19 Autorités compétentes en matière d’aides financières de l’Etat (2)
 1 Le département est compétent pour accorder une subvention ou un prêt. (2)
 2 Le département des finances (4) est compétent pour accorder un dégrèvement fiscal.
@@ -343,6 +754,7 @@ Art. 20 Montant de l’aide financière
 1 Le montant de l’aide financière de l’Etat est déterminé en fonction notamment de l’efficacité du projet sur le plan énergétique et de son intérêt sur le plan économique. Il est tenu
 compte également de son utilité pour la collectivité publique.
 2 Le montant de la subvention accordée en application de l’article 16A est déterminé sur la base de directives établies par le département qui tiennent compte notamment de l’efficacité
+
 économique et énergétique de l’installation en accord avec les objectifs de la loi.(8)
 Art. 21(2) Requête
 Généralités
@@ -370,7 +782,7 @@ a) le cahier des charges n’est pas respecté;
 b) le bénéficiaire l’a obtenue en fournissant des indications inexactes ou en omettant volontairement de signaler certains faits relevant pour l’octroi de l’aide financière.
 2 La poursuite pénale est réservée.
 
-Sous-section 3(10) Informations et conseils
+Section 6(19) Informations et conseils
 Art. 23 Centre d’information public en matière d’énergie
 Généralités
 
@@ -383,7 +795,6 @@ Art. 24 Prestations particulières
 énergétique.
 2 Durant la période de chauffage, sur requête du propriétaire et avec sa collaboration, le centre d’information détermine la signature énergétique du bâtiment.
 3 Sur requête du propriétaire et avec sa collaboration, le centre d’information analyse la qualité thermique du bâtiment par la mesure du rayonnement infrarouge.
-
 Art. 25 Campagnes d’information
 1 En collaboration avec les services des administrations cantonale et communales, les établissements et fondations de droit public, notamment les Services industriels de Genève, les
 établissements d’enseignement, ainsi qu’avec les entreprises du secteur privé, le département organise périodiquement des campagnes d’information.
@@ -395,15 +806,7 @@ Art. 26 Formation et perfectionnement
 En collaboration avec les services des administrations cantonale et communales, les établissements et fondations de droit public, notamment les Services industriels de Genève, les
 établissements d’enseignement, ainsi qu’avec les entreprises du secteur privé, le département organise périodiquement des cours de formation ou de perfectionnement ouverts à toute
 personne intéressée par les techniques de production, de distribution et de gestion de l’énergie.
-
-Section 5(14) Standards de haute performance énergétique
-Art. 26A(14) Définition des standards de haute performance énergétique
-Sont considérés comme des standards de haute performance énergétique :
-a) les bâtiments répondant aux critères d'octroi du label Minergie®;
-b) les bâtiments répondant aux critères d'octroi du label Minergie-P®;
-c) les bâtiments dont la part d'énergies non renouvelables ne dépasse pas 60% des besoins admissibles de chaleur tels que définis par la norme SIA 380/1 pour le chauffage et
-l'eau chaude sanitaire et dont la demande en électricité ne dépasse pas les valeurs-cibles de la norme SIA 380/4 pour les parties bâties qui ne sont pas destinées à l'habitat
-collectif ou individuel au sens de la norme SIA 380/1.
+Art. 26A(19)
 
 Chapitre V(15)
 [Art. 27, 28, 28A, 28B] (15)
@@ -430,22 +833,18 @@ Art. 29B(10) Tarif
 Le tarif des émoluments est le suivant :
 1. Autorisations, dérogations et préavis
 a) Chauffage électrique
-
-100 F / kW puissance permanente maximale de chauffage
-
 b) Installation de production d’électricité à partir d’énergie
 fossile
-
-10 F/ kVA
-
 c) Chauffage d’endroit ouvert
-
-200 F
-
 d) Climatisation
+
+100 F / kW puissance permanente maximale de chauffage
+10 F/ kVA
+200 F
+10 F /kW frigorifique
+
 e) Concept énergétique, y compris contrôle après réalisation
 
-10 F /kW frigorifique
 0,20 F / m² de surface de référence énergétique
 
 2. Prestations de concessionnaires indépendants agréés
@@ -467,65 +866,209 @@ b) Expertise et autres prestations équivalentes
 
 100 F / heure
 
+ANNEXE(19)
+I. Isolation
+Isolation des chauffe-eau
+L'épaisseur minimale de l'isolation thermique des chauffe-eau et des accumulateurs d'eau chaude sanitaire ou de chaleur, au sens de l'article 12E, alinéa 2, est la suivante :
+Capacité
+en litres
+
+Epaisseur de l'isolation thermique si Epaisseur de l'isolation thermique si
+0,03 W/mK < λ ≤ 0,05 W/mK
+λ ≤ 0,03 W/mK
+
+Jusqu'à 400
+
+110 mm
+
+90 mm
+
+> 400 à 2 000
+
+130 mm
+
+100 mm
+
+> 2 000
+
+160 mm
+
+120 mm
+
+λ : conductivité thermique du matériau isolant en W/mK
+
+2. Isolation des canaux d'aération, des tuyaux ainsi que des appareils de ventilation et de climatisation
+Les canaux d’aération, les tuyaux ainsi que les appareils de ventilation et de climatisation, au sens de l'article 12E, alinéa 3, sont protégés contre les transmissions de chaleur (perte ou
+prise de chaleur) en fonction de la différence de température à la valeur de dimensionnement et de la conductivité thermique (valeur λ en W/mK) du matériau isolant.
+Les épaisseurs minimales d'isolation pour des canaux d'aération, des tuyaux et des appareils d'aération et de climatisation, au sens de l'article 12E, alinéa 3, sont les suivantes :
+Différence de température en degré Kelvin (°K) 5 10 15 ou plus
+à la température de dimensionnement
+Epaisseur d'isolation en mm pour λ tel que
+0,03 W/mK < λ ≤ 0,05 W/mK
+
+30 60
+
+100
+
+3. Isolation thermique des conduites
+Les épaisseurs minimales de l'isolation thermique des conduites de chauffage et d'eau chaude sanitaire, au sens de l'article 12E, alinéa 4, sont les suivantes :
+Diamètre
+
+Pouces
+
+nominal [DN]
+
+si
+
+si
+
+0,03W/mK< λ ≤ 0,05 W/mK λ ≤ 0,03 W/mK
+
+10 - 15
+
+3/8" - 1/2"
+
+40 mm
+
+30 mm
+
+20 - 32
+
+3/4" - 11/4"
+
+50 mm
+
+40 mm
+
+40 - 50
+
+11/2" - 2"
+
+60 mm
+
+50 mm
+
+65 - 80
+
+21/2" - 3"
+
+80 mm
+
+60 mm
+
+100 - 150
+
+4" - 6"
+
+100 mm
+
+80 mm
+
+175 - 200
+
+7" - 8"
+
+120 mm
+
+80 mm
+
+N.B. : Les valeurs limites à respecter pour les diamètres situés entre deux intervalles correspondent à la moyenne des valeurs limites à respecter pour les intervalles inférieur et
+supérieur.
+4. Isolation des conduites enterrées
+Les valeurs limites de transmission thermique (Uc) pour les conduites enterrées, au sens de l'article 12E, alinéa 5, en fonction du diamètre nominal (DN) sont les suivantes :
+a) pour les conduites rigides [W/mK] :
+DN 20
+
+25
+
+32
+
+40
+
+50
+
+65
+
+80 100 125 150 175 200
+
+Uc 0,14 0,17 0,18 0,21 0,22 0,25 0,27 0,28 0,31 0,34 0,36 0,37
+
+b) pour les conduites souples et tubes jumelés [W/mK] :
+DN 20
+
+25
+
+32
+
+40
+
+50
+
+65
+
+80 100 125 150 175 200
+
+Uc 0,16 0,18 0,18 0,24 0,27 0,27 0,28 0,31 0,34 0,36 0,38 0,40
+Tableau de correspondance des diamètres en DN et en pouce
+DN
+
+20 25 32
+
+40 50 65 80 100 125 150 175 200
+
+pouce 3/4" 1" 5/4" 11/2" 2" 21/2" 3" 4"
+
+5"
+
+6"
+
+7"
+
+8"
+
+N.B. : Les valeurs limites à respecter pour les diamètres situés entre deux intervalles correspondent à la moyenne des valeurs limites à respecter pour les intervalles inférieur et
+supérieur.
+
+II. Ventilation
+La vitesse de l'air, au sens de l'article 12G, alinéa 4, rapportée à la section nette, est inférieure à 2 mètres par seconde (m/s) dans les appareils et ne dépasse pas la vitesse ci-dessous
+dans les gaines de distribution :
+Débit
+
+Vitesse d'air
+
+jusqu'à 1 000 m 3 /h
+
+3 m/s
+
+jusqu’à 2 000 m 3 /h
+
+4 m/s
+
+jusqu’à 4 000 m 3 /h
+
+5 m/s
+
+jusqu’à 10 000 m 3 /h
+
+6 m/s
+
+au-delà de 10 000 m 3 /h
+
+7 m/s
+
 RSG
 
 Intitulé
+
+Date
+Entrée en
+d'adoption vigueur
 
 L 2 30.01
 
 R d’application de la loi sur l’énergie
 
-Date d'adoption
-
-Entrée en vigueur
-
-31.08.1988
-
-22.09.1988
-
-06.09.1989
-09.10.1990
-
-16.09.1989
-20.10.1990
-
-21.10.1992
-
-01.01.1993
-
-22.12.1993
-12.01.1994
-15.05.1996
-22.04.1998
-16.09.1998
-14.02.2001
-29.01.2003
-
-01.01.1994
-20.01.1994
-23.05.1996
-30.04.1998
-24.09.1998
-01.07.2001
-01.02.2003
-
-28.02.2006
-23.07.2008
-11.11.2008
-08.12.2008
-18.02.2009
-03.06.2009
-10.03.2010
-18.05.2010
-
-28.02.2006
-31.07.2008
-11.11.2008
-16.12.2008
-01.01.2009
-11.06.2009
-01.06.2010
-18.05.2010
+31.08.1988 22.09.1988
 
 Modifications :
 1. n. : 13A-13C; n.t. : 13
@@ -550,3 +1093,28 @@ a. : 8
 16. n.t. : 21/5
 17. n.t. : 13A/2
 18. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+19. n. : 2A, 12A, 12B, 12C, 12D, 12E, 12F, 12G, 12H, 12I, 12J, 12K, 12L, 12M, 12N, 12O, 12P, 12Q, ( d. : 13A/2 >> 13A/3) 13A/2, 13I, 13J, ( d. : section 3 du chap. IV >>
+section 4 du chap. IV) section 3 du chap. IV, 13K, 13L, (d. : 14A-14F >> 14B-14G) 14A, section 5 du chap. IV, section 6 du chap. IV, annexe;
+n.t. : 1/1, section 2 du chap. III, 10 (note), 11 (note), 12 (note), section 1 du chap. IV, 13, 13A/1, 13B, 13E, 13F, 13H, section 4 du chap. IV, 14, 14B/2, 16A/2, 18;
+a. : section 3 du chap. III, 13D/3, 14B/9, section 4 du chap. IV, sous-section 1 de la section 4 du chap. IV, 14G, section 5 du chap. IV, 26A
+
+06.09.1989 16.09.1989
+09.10.1990 20.10.1990
+21.10.1992 01.01.1993
+22.12.1993 01.01.1994
+12.01.1994 20.01.1994
+15.05.1996 23.05.1996
+22.04.1998 30.04.1998
+16.09.1998 24.09.1998
+14.02.2001 01.07.2001
+29.01.2003 01.02.2003
+
+28.02.2006 28.02.2006
+23.07.2008 31.07.2008
+11.11.2008 11.11.2008
+08.12.2008 16.12.2008
+18.02.2009 01.01.2009
+03.06.2009 11.06.2009
+10.03.2010 01.06.2010
+18.05.2010 18.05.2010
+28.07.2010 05.08.2010
