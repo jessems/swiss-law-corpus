@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/179571/fr"
+version: "2010-08-05"
+source: "https://www.lexfind.ch/tolv/179572/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31836"
 format: "pdf"
 ---
@@ -365,9 +365,9 @@ demeure réservé;
 b) les charges durables et 40% des rentes viagères versées par le débirentier;
 c) les frais effectifs d'administration de la fortune mobilière imposable ainsi que les impôts à la source étrangers qui ne peuvent être ni remboursés ni imputés;
 d) les frais nécessaires à l'entretien des immeubles privés que possède le contribuable, les frais de remise en état d’immeubles acquis récemment, les primes d'assurances
-relatives à ces immeubles et les frais d'administration par des tiers. Le Département fédéral des finances détermine dans quelle mesure les investissements destinés à
-économiser l'énergie et à ménager l'environnement peuvent être assimilés aux frais d'entretien. Pour son propre logement, le contribuable peut faire valoir une déduction
-forfaitaire au lieu du montant effectif de ces frais et primes. Le Conseil d'Etat arrête ces déductions forfaitaires;
+relatives à ces immeubles, les frais d'administration par des tiers, ainsi que les investissements destinés à économiser l'énergie et à ménager l'environnement concernant les
+bâtiments existants. Pour son propre logement, le contribuable peut faire valoir une déduction forfaitaire au lieu du montant effectif de ces frais et primes. Le Conseil d'Etat arrête
+ces déductions forfaitaires; (1)
 e) les frais occasionnés par des travaux de restauration de monuments historiques, que le contribuable entreprend en vertu de dispositions légales, en accord avec les autorités
 ou sur leur ordre, pour autant qu'ils ne soient pas subventionnés par ailleurs.
 Art. 35 Déduction pour frais de garde des enfants
@@ -1109,8 +1109,11 @@ Entrée en vigueur
 01.01.2010
 
 27.09.2009
+07.03.2010
 
 01.01.2011
+05.08.2010
 
-Modification et commentaire :
+Modifications et commentaires :
 a. ad 19A, 60 : (autre date d’entrée en vigueur)
+1. n.t. : 34/d
