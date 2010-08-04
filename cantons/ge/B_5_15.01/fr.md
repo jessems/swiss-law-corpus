@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers"
 lang: "fr"
-version: "2010-02-11"
-source: "https://www.lexfind.ch/tolv/171016/fr"
+version: "2010-08-05"
+source: "https://www.lexfind.ch/tolv/171017/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -264,8 +264,12 @@ Chancellerie
 3.4
 3.5
 3.6
+3.7
+3.8
 
 4.
+
+32
 
 Secrétariat général – CHA
 
@@ -291,12 +295,24 @@ Groupe de confiance
 
 Responsable du groupe de confiance
 
-32
+27(28)
+
+Protection des données et transparence
+
+Préposé à la protection des données et à la transparence
+
+31(29)
+
+Secrétariat général
+
+Vice-Chancelier
+
+32(29)
+
 27
 29
 27
 27
-27(28)
 
 Département des finances
 4.1
@@ -313,8 +329,6 @@ Département des finances
 4.11
 4.12
 4.13
-4.14
-4.15
 
 Secrétariat général – DF
 
@@ -368,14 +382,6 @@ DGFE – Trésorerie générale
 
 Directeur trésorerie de l’Etat – DGFE
 
-Direction générale des finances de l’Etat
-
-Directeur général adjoint – DGFE
-
-Inspection cantonale des finances
-
-Directeur inspection cantonale des finances
-
 32
 27
 27
@@ -389,9 +395,9 @@ Directeur inspection cantonale des finances
 27
 32
 27
-30
-30
 
+4.14
+4.15
 4.16
 4.17
 4.18
@@ -401,7 +407,15 @@ Directeur inspection cantonale des finances
 4.22
 4.23
 
-28
+30
+
+Direction générale des finances de l’Etat
+
+Directeur général adjoint – DGFE
+
+Inspection cantonale des finances
+
+Directeur inspection cantonale des finances
 
 Unité des systèmes d'information
 
@@ -441,6 +455,8 @@ Préposé poursuites ou faillites
 
 28(28)
 
+30
+28
 27
 27
 32
@@ -467,6 +483,7 @@ Département de l'instruction publique, de la culture et du sport (28)
 5.16
 5.17
 5.18
+5.19
 
 Secrétariat général – DIP
 
@@ -540,6 +557,10 @@ Secrétariat général du DIP
 
 Directeur du contrôle interne
 
+Secrétariat général du DIP
+
+Secrétaire adjoint 3
+
 32
 30
 28
@@ -558,11 +579,28 @@ Directeur du contrôle interne
 30(26)
 27
 27
+27(29)
 
 Département de la sécurité, de la police et de l’environnement (28)
 
 6.
 6.1
+6.2
+6.3
+6.4
+6.5
+6.6
+6.7
+6.8
+6.9
+6.10
+6.11
+6.12
+6.13
+
+32
+
+Secrétariat général – DSPE
 
 Secrétaire général de département
 
@@ -634,6 +672,20 @@ Chef d’état-major
 
 28(28)
 
+33
+27
+
+6.14
+6.15
+6.16
+6.17
+6.18
+6.19
+6.20
+6.21
+6.22
+7.
+
 Corps de police
 
 Chef des services généraux – Police
@@ -651,39 +703,6 @@ Corps de police
 Chef de la police remplaçant
 
 31(28)
-
-6.2
-
-6.3
-6.4
-6.5
-6.6
-6.7
-6.8
-6.9
-6.10
-6.11
-6.12
-6.13
-6.14
-6.15
-6.16
-
-32
-
-Secrétariat général – DSPE
-
-33
-
-27
-
-6.17
-6.18
-6.19
-6.20
-6.21
-6.22
-7.
 
 Corps de police
 
@@ -890,9 +909,6 @@ Département de l’intérieur et de la mobilité (28)
 8.6
 8.7
 8.8
-8.9
-8.10
-8.11
 
 32
 
@@ -942,6 +958,13 @@ Directeur du service d’organisation et des systèmes d’information
 
 27(28)
 
+8.9
+8.10
+8.11
+8.12
+8.13
+9.
+
 DGI – Service de la mensuration officielle
 
 Directeur du service de la mensuration officielle
@@ -959,10 +982,6 @@ Agriculture
 Directeur général de l’agriculture
 
 28(28)
-
-8.12
-8.13
-9.
 
 SG – Service des ressources humaines et gestion
 
@@ -1011,17 +1030,13 @@ Département de la solidarité et de l’emploi
 11.3
 11.4
 11.5
+11.6
 12.
 12.1
 12.2
 12.3
 12.4
 12.5
-12.6
-
-12.7
-13.
-13.1
 
 Secrétariat général – DSE
 
@@ -1177,6 +1192,12 @@ Directeur de la promotion et de la communication de l'université
 
 27(27)
 
+Université
+
+Directeur des affaires juridiques université
+
+27(29)
+
 31
 29
 28
@@ -1215,30 +1236,17 @@ Haute école du paysage, d'ingénierie et d'architecture
 
 Directeur d'école HES
 
-Haute école en travail social
-
-Directeur d'école HES
-
-Haute école de musique
-
-Directeur d'école HEM
-
 30
 28
 28
 28
 28(27)
-28
 
-28
-
-Hospice général
-Direction
-
-Directeur général
-
-31
-
+12.6
+12.7
+12.8
+13.
+13.1
 13.2
 13.3
 13.4
@@ -1253,6 +1261,7 @@ Directeur général
 16.1
 16.2
 16.3
+16.4
 17.
 17.1
 17.2
@@ -1281,12 +1290,27 @@ Directeur général
 17.25
 17.26
 17.27
-17.28
-17.29
-17.30
-17.31
-17.32
-17.33
+
+Haute école en travail social
+
+Directeur d'école HES
+
+Haute école de musique
+
+Directeur d'école HEM
+
+HES
+
+Directeur financier HES
+
+28
+28
+27(29)
+
+Hospice général
+Direction
+
+Directeur général
 
 Direction
 
@@ -1308,6 +1332,7 @@ Ressources humaines
 
 Directeur
 
+31
 28
 28
 28
@@ -1338,17 +1363,25 @@ Direction
 
 Directeur général
 
+30(29)
+
 CCGC
 
-Directeur général adjoint
+Directeur
+
+29(29)
 
 OCAI
 
-Directeur général adjoint
+Directeur
 
-29
-28
-27
+29(29)
+
+Finances
+
+Directeur
+
+27(29)
 
 Hôpitaux universitaires de Genève
 DG – Direction générale
@@ -1459,30 +1492,6 @@ MGL – Iccc-encadrement
 
 Médecin chef de service
 
-GO – Service de gynécologie NC
-
-Médecin chef de service
-
-PE – Service de pédiatrie
-
-Médecin chef de service
-
-MC – Chefs de clinique
-
-Médecin chef de service
-
-PS – Direction départ. psy
-
-Médecin chef de service
-
-RG – Gestion du département
-
-Médecin chef de service
-
-SETE – Service technique-staff
-
-Chef de service technique
-
 32
 28
 27
@@ -1510,13 +1519,13 @@ Chef de service technique
 28
 28
 28
-28
-28
-28
-28
-28
-27
 
+17.28
+17.29
+17.30
+17.31
+17.32
+17.33
 17.34
 17.35
 17.36
@@ -1548,6 +1557,39 @@ Chef de service technique
 17.62
 17.63
 17.64
+17.65
+17.66
+17.67
+17.68
+17.69
+17.70
+17.71
+17.72
+17.73
+
+GO – Service de gynécologie NC
+
+Médecin chef de service
+
+PE – Service de pédiatrie
+
+Médecin chef de service
+
+MC – Chefs de clinique
+
+Médecin chef de service
+
+PS – Direction départ. psy
+
+Médecin chef de service
+
+RG – Gestion du département
+
+Médecin chef de service
+
+SETE – Service technique-staff
+
+Chef de service technique
 
 SEC – Service études et constructions
 
@@ -1673,21 +1715,7 @@ CH – Unité de transplantation n-c
 
 Médecin adjoint agrégé
 
-17.65 CH – Gestion service de chirurgie maxillo-faciale
-17.66
-17.67
-17.68
-17.69
-17.70
-17.71
-17.72
-17.73
-17.74
-17.75
-17.76
-17.77
-17.78
-17.79
+CH – Gestion service de chirurgie maxillo-faciale
 
 Médecin adjoint agrégé
 
@@ -1723,6 +1751,100 @@ MGL – Laboratoire d'hémostase
 
 Médecin adjoint agrégé resp. d’unité
 
+28
+28
+28
+28
+28
+27
+27
+27
+27
+28
+27
+27
+27
+28
+28
+28
+28
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+
+17.74
+17.75
+17.76
+17.77
+17.78
+17.79
+17.80
+17.81
+17.82
+17.83
+17.84
+17.85
+17.86
+17.87
+17.88
+17.89
+17.90
+17.91
+17.92
+17.93
+17.94
+17.95
+17.96
+17.97
+17.98
+17.99
+17.100
+17.101
+17.102
+17.103
+17.104
+17.105
+17.106
+17.107
+17.108
+17.109
+17.110
+17.111
+17.112
+17.113
+17.114
+17.115
+17.116
+17.117
+17.118
+17.119
+
 MGL – Laboratoire central de sérologie transfusion
 
 Médecin adj. resp. d’unité (sans privat doc.) / 7
@@ -1746,73 +1868,6 @@ Médecin adj. resp. d’unité (sans privat doc.) / 7
 MGL – Laboratoire des agents infectieux
 
 Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-27
-27
-27
-28
-27
-27
-27
-28
-28
-28
-28
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-
-17.80
-17.81
-17.82
-17.83
-17.84
-17.85
-17.86
-17.87
-17.88
-17.89
-17.90
-17.91
-17.92
-17.93
-17.94
-17.95
-17.96
-17.97
-17.98
 
 RG – EM SMIR Beau‑Séjour
 
@@ -1974,6 +2029,59 @@ RA – Radio-oncologie
 
 Médecin chef de service
 
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+27
+27
+27
+28
+28
+28
+
+17.120
+17.121
+17.122
+17.123
+17.124
+
 RA – Informatique médicale
 
 Médecin chef de service
@@ -1994,87 +2102,7 @@ RA – Radio-pédiatrie
 
 Médecin adjoint agrégé resp. d’unité
 
-RA – Radiologie générale et oncologique
-
-Médecin adjoint agrégé resp. d’unité
-
-17.99
-
-17.100
-17.101
-17.102
-17.103
-17.104
-17.105
-17.106
-17.107
-17.108
-17.109
-17.110
-17.111
-17.112
-17.113
-17.114
-17.115
-17.116
-17.117
-17.118
-17.119
-17.120
-17.121
-17.122
-17.123
-17.124
-17.125
-
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-
+17.125 RA – Radiologie générale et oncologique
 17.126
 17.127
 17.128
@@ -2115,13 +2143,8 @@ Médecin adjoint agrégé resp. d’unité
 17.163
 17.164
 17.165
-17.166
-17.167
 
-17.168
-17.169
-17.170
-17.171
+Médecin adjoint agrégé resp. d’unité
 
 MC – Service d'enseignement thérapeutique pour maladie
 
@@ -2283,30 +2306,12 @@ ME – Hématologie
 
 Médecin adjoint agrégé
 
-ME – Centre transf. sanguine
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-ME – Service de gastro-entérologie et d'hépatologie
-
-Médecin adjoint agrégé
-
-ME – Service de médecine interne générale
-
-Médecin adjoint agrégé
-
-ME – Endocrinologie
-
-Médecin adjoint agrégé
-
-ME – Service d'angiologie et d'hémostase non-conso
-
-Médecin adjoint agrégé
-
-ME – Néphrologie
-
-Médecin adjoint agrégé
-
+28
+28
+28
+28
+28
+27
 28
 28
 28
@@ -2334,8 +2339,6 @@ Médecin adjoint agrégé
 28
 28
 28
-27
-27
 27
 27
 27
@@ -2350,11 +2353,12 @@ Médecin adjoint agrégé
 27
 27
 
-27
-27
-27
-27
-
+17.166
+17.167
+17.168
+17.169
+17.170
+17.171
 17.172
 17.173
 17.174
@@ -2395,15 +2399,32 @@ Médecin adjoint agrégé
 17.209
 18.
 18.1
-19.
-19.1
-20.
-20.1
-20.2
-20.3
-20.4
 
 27
+
+ME – Centre transf. sanguine
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+ME – Service de gastro-entérologie et d'hépatologie
+
+Médecin adjoint agrégé
+
+ME – Service de médecine interne générale
+
+Médecin adjoint agrégé
+
+ME – Endocrinologie
+
+Médecin adjoint agrégé
+
+ME – Service d'angiologie et d'hémostase non-conso
+
+Médecin adjoint agrégé
+
+ME – Néphrologie
+
+Médecin adjoint agrégé
 
 ME – Service de gastro-entérologie et d'hépatologie
 
@@ -2568,6 +2589,12 @@ Médecin adjoint responsable d'unité
 27(27)
 
 27
+27
+27
+27
+27
+27
+27
 28
 28
 28
@@ -2607,6 +2634,18 @@ Médecin-chef
 
 31
 
+19.
+19.1
+20.
+20.1
+20.2
+20.3
+20.4
+20.5
+20.6
+21.
+21.1
+
 Clinique genevoise de Montana
 Médical
 
@@ -2631,16 +2670,6 @@ FSASD
 
 Directeur financier
 
-31
-29
-27
-27
-
-20.5
-20.6
-21.
-21.1
-
 FSASD
 
 Directrice des pratiques professionnelles
@@ -2649,6 +2678,10 @@ FSASD
 
 Directrice des ressources humaines
 
+31
+29
+27
+27
 27
 27
 
@@ -2750,10 +2783,13 @@ n.t. : annexe (12.5)
 n.t. : annexe (5 (note), 6 (note), 8 (note), 10 (note), 11.1);
 a. : annexe (6.4 (d. : 6.5-6.13 >> 6.4-6.12), 6.14-6.15 ( d. : 6.16-6.20 >> 6.14-6.18), 7.15 ( d. : 7.16-7.19 >> 7.15-7.18), 8.2, 8.7, 8.11, 8.13, 8.15, 8.16 ( d. : 8.3-8.18 >>
 8.2-8.12))
+29. n. : annexe (3.7, 3.8, 5.19, 11.6, 12.8, 16.4);
+28.07.2010
+n.t. : annexe (16.1, 16.2, 16.3)
 
 01.02.1982
 
-Modifications et commentaires:
+Modifications et commentaire :
 
 24.05.1984
 01.01.1986
@@ -2784,3 +2820,5 @@ Modifications et commentaires:
 21.05.2009
 22.10.2009
 11.02.2010
+
+05.08.2010
