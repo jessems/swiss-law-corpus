@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20.01"
 title: "Règlement d’application de la loi sur les démolitions, transformations et rénovations de maisons d’habitation"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/172552/fr"
+version: "2010-08-05"
+source: "https://www.lexfind.ch/tolv/172553/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31153"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 29 avril 1996
 (Entrée en vigueur : 9 mai 1996)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Transformations, changements d’affectations et démolitions
@@ -42,15 +42,23 @@ prise de bénéfice.
 
 Section 2 Procédure
 Art. 5 (2) Pièces à fournir
-1 Lors du dépôt d’une demande d’autorisation portant sur des travaux de démolition ou de transformation, le requérant communique au département des constructions et des
-technologies de l’information(3) (ci-après : département), en cas de démolition, un rapport technique sur l’état de l’immeuble et, en cas de transformation, la liste complète des travaux
-projetés. Dans les deux cas, les indications et les documents relatifs aux montants des loyers, au coût des travaux et à leur incidence sur les loyers sont également fournis.
-2 Dans la situation décrite à l’article 11, alinéa 3, de la loi, il appartient au requérant de démontrer, par toutes pièces utiles, que le propriétaire n’est pas en mesure de supporter
+1 Lors du dépôt d'une demande d'autorisation portant sur des travaux de démolition, de transformation ou de rénovation, le requérant communique au département des constructions et
+des technologies de l'information (ci-après : département), en cas de démolition, un rapport technique sur l'état de l'immeuble et, en cas de transformation, la liste complète des travaux
+projetés. Dans les deux cas, les pièces justificatives relatives, d'une part, à la performance énergétique avant travaux des installations techniques et des éléments de l'enveloppe
+thermique du bâtiment (composition et caractéristiques thermiques des éléments opaques et translucides, photographies du détail des fenêtres types et de chacune des façades, etc.)
+et, d'autre part, à la baisse prévisible des consommations énergétiques sont fournies. Les indications et les documents relatifs aux montants des loyers, aux charges énergétiques avant
+travaux (avec la clé de répartition entre logements), au coût des travaux et à leur incidence sur les loyers, et au calcul de la baisse prévisible des charges sont également remis. Une
+distinction est faite entre les coûts liés à l'amélioration énergétique de l'immeuble et ceux qui ne le sont pas.(6)
+2 En règle générale, la part des travaux d’amélioration énergétique qui constitue des prestations supplémentaires au sens de l’article 14, alinéa 3, de l’ordonnance sur le bail à loyer et
+le bail à ferme d’habitations et de locaux commerciaux, du 9 mai 1990, s’élève à 50% du coût total des travaux d’amélioration énergétique considéré.(6)
+3 Le solde constitue d’importantes réparations au sens de l’article 14, alinéa 1, de l’ordonnance précitée et doit être considéré, en règle générale, à raison de 50 à 70%, comme des
+investissements créant des plus-values.(6)
+4 Dans la situation décrite à l’article 11, alinéa 3, de la loi, il appartient au requérant de démontrer, par toutes pièces utiles, que le propriétaire n’est pas en mesure de supporter
 économiquement le coût des travaux sans majoration de loyer. Par pièces utiles, le département fait prioritairement référence à un calcul de rendement de l’immeuble. Subsidiairement,
 il peut être recouru à une étude comparative entre les loyers de l’immeuble et ceux résultant des statistiques publiées chaque année par le canton, étant précisé qu’à année de
 construction égale, la limite au-delà de laquelle le propriétaire est présumé pouvoir supporter économiquement le coût des travaux sans majoration de loyer est fixée, sauf exception, au
 3 e quartile. Le département tient compte, dans son appréciation, des autres facteurs de hausse et de baisse à prendre en considération au sens des articles 269 et suivants du code
-des obligations.
+des obligations.(6)
 Art. 5A (2) Travaux pris en compte
 Par l’ensemble des travaux à effectuer tel que mentionné à l’article 11, alinéa 1, de la loi, il convient d’entendre l’intégralité des travaux faisant l’objet de la requête en autorisation de
 construire déposée.
@@ -83,16 +91,13 @@ Art. 7D (2) Décision
 A l’échéance du délai prévu à l’article 7C, le département peut ordonner au propriétaire de réaffecter en logements les locaux vides.
 
 Chapitre II Bonus conjoncturel à la rénovation
+
 Section 1 Commission d’attribution
 Art. 8 Composition de la commission
-1 La commission est composée de 5 membres, soit un représentant de chacune des entités énoncées à l’article 19, alinéa 2, de la loi.
-Nomination et durée du mandat
-
-2 Après consultation des milieux intéressés, le Conseil d’Etat nomme les 5 membres titulaires de la commission ainsi que 10 membres suppléants. L’échéance du mandat est fixée au
-31 décembre 1997. En cas d’ouverture d’un nouveau crédit par le Grand Conseil au sens de l’article 17, alinéa 6, de la loi, le mandat peut être renouvelé.
-Présidence et secrétariat
-
-3 La commission est présidée par le représentant de l’Etat. Elle dispose d’un secrétariat permanent mis à disposition par le département.
+1 La commission d’attribution est composée de 6 membres, 2 représentants de l'Etat (l'un pour le département et l'autre pour le département chargé de l'énergie) et 4 représentant
+chacune des autres entités énoncées à l'article 19, alinéa 2, de la loi.(6)
+2 Après consultation des milieux intéressés, le Conseil d'Etat nomme les 6 membres titulaires de la commission ainsi que 12 membres suppléants. (6)
+3 La commission est présidée par le représentant du département. Elle dispose d'un secrétariat permanent mis à disposition par le département. (6)
 Frais
 
 4 Les frais d’administration et de fonctionnement de la commission, ainsi que la rétribution des fonctions de ses membres, sont supportés par le budget du département. Les membres
@@ -114,6 +119,8 @@ Art. 10 Procédure
 3 L’autorisation de construire portant sur les travaux bénéficiant d’une subvention n’est délivrée que si la décision relative à l’octroi de la subvention est définitive.
 4 Si les travaux ne sont pas engagés dans un délai de 3 mois suivant l’entrée en force de l’autorisation de construire, la décision d’octroi d’une subvention devient caduque. Lorsque
 des circonstances objectives le justifient, le département peut, sur demande du requérant et à titre exceptionnel, prolonger ce délai de 3 mois supplémentaires. (1)
+Art. 10A(6) Bonus conjoncturel à l'énergie
+Les conditions d'attribution du bonus conjoncturel à l'énergie et la procédure qui y est liée sont fixées dans le règlement d'application de la loi sur l'énergie, du 31 août 1988.
 
 Chapitre III Mesures visant à lutter contre la pénurie d’appartements locatifs
 Section 1 Appartements assujettis
@@ -200,10 +207,12 @@ Entrée en vigueur
 28.02.2006
 21.02.2007
 10.03.2010
+28.07.2010
 
 28.02.2006
 01.03.2007
 01.06.2010
+05.08.2010
 
 Modifications :
 1. n. : 10/4 phr. 2; n.t. : 8/4
@@ -213,3 +222,5 @@ a. : 4/4
 3. n.t. : rectification selon 7C/1, B 2 05 (5)
 4. n.t. : 18
 5. n.t. : 8/4; a. : 8/6
+6. n. : (d. : 5/2 >> 5/4) 5/2, 5/3, 10A;
+n.t. : 5/1, 8/1, 8/2, 8/3
