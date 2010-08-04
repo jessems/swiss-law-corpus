@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35.01"
 title: "Règlement d’application de la loi générale sur les zones de développement"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171885/fr"
+version: "2010-08-05"
+source: "https://www.lexfind.ch/tolv/171886/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31082"
 format: "pdf"
 ---
@@ -43,7 +43,9 @@ d) tableau et schéma de répartition des droits à bâtir, ainsi que toutes pi�
 e) rapport d’enquête préliminaire et cahier des charges pour le rapport d’impact sur l’environnement (pour les installations soumises à l’étude d’impact sur l’environnement dont le
 plan localisé de quartier constitue la procédure décisive pour la 1re étape selon le règlement d’application de l’ordonnance fédérale relative à l’étude de l’impact sur
 l’environnement, du 11 avril 2001);
-f) études directrices complémentaires, permettant de situer le projet dans un périmètre élargi.
+f) études directrices complémentaires, permettant de situer le projet dans un périmètre élargi;
+g) concept énergétique territorial au sens des articles 6, alinéa 12, de la loi sur l’énergie, du 18 septembre 1986, et 3, alinéa 1, lettre f, de la loi générale sur les zones de
+développement, du 29 juin 1957.(10)
 5 La réponse à une demande de renseignement contresignée par la majorité, en surface et en nombre, des propriétaires et ayants droit des terrains directement concernés donne à
 ceux-ci un droit à demander au Conseil d’Etat le réexamen ou l’adoption d'un plan localisé de quartier ou d’un plan et règlement directeur de zone de développement industriel, aux
 conditions fixées par l'article 13A de la loi d'application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987.
@@ -91,9 +93,9 @@ plan doit correspondre à 75% du montant total de ces frais. La taxe est répart
 qu’elles résultent du tableau de répartition des droits à bâtir afférent au plan localisé de quartier considéré.
 4 Dans tous les cas, la taxe d'équipement nécessaire à la réalisation des équipements publics nécessaires à la réalisation de l’ouvrage projeté par l'autorisation définitive de construire
 ne doit pas excéder 2,5% du coût de construction de cet ouvrage.
+
 5 Le montant de 40 F le m 2 de surface brute de plancher à créer, visé à l'alinéa 2, est adapté à l'indice suisse des prix de la construction applicable à la région lémanique à compter du
 1 er janvier 2004, lors de chaque écart égal ou supérieur de 5%.
-
 Art. 11A(4) Exonération
 L'Etat, les communes, les établissements ou fondations de droit public sont exonérés des taxes d'équipement liées à la réalisation d’équipements publics socio-culturels, tels qu'écoles
 ou crèches, autres que du logement.
@@ -178,9 +180,9 @@ Les mesures sont ordonnées et les amendes infligées par le département, sous 
 Section 2 Recouvrement
 Art. 18 Taxes d’équipement et frais des mesures d’office
 1 Les taxes d’équipement et les frais résultant des mesures exécutées d’office sont mis à la charge des intéressés par la notification d’un bordereau par le département. Ce bordereau
+
 peut être frappé d’un recours, conformément aux dispositions de l’article 7 de la loi et de l’article 23 du présent règlement.
 2 Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont solidairement obligées envers l’Etat au paiement de ces frais.
-
 3 La créance de l’Etat est productive d’intérêts au taux de 5% l’an dès la notification du bordereau.
 Art. 19 Poursuites
 1 Les décisions définitives infligeant une amende, ainsi que les bordereaux définitifs relatifs aux paiements des taxes d’équipement et aux frais des mesures exécutées d’office, sont
@@ -255,6 +257,7 @@ Entrée en vigueur
 11.11.2008
 23.11.2009
 18.05.2010
+28.07.2010
 
 30.06.1988
 01.10.1992
@@ -265,6 +268,7 @@ Entrée en vigueur
 11.11.2008
 01.12.2009
 18.05.2010
+05.08.2010
 
 Modifications :
 1. n.t. : 15-16
@@ -276,3 +280,4 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (2/4)
 8. n. : chap. IVA, 12A, 12B
 9. n.t. : rectification selon 7C/1, B 2 05 (1)
+10. n. : 2/4g
