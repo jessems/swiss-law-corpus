@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 03.01"
 title: "Règlement concernant la constitution et le fonctionnement de la commission de surveillance des professions de la santé et des droits des patients"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178672/fr"
+version: "2010-08-05"
+source: "https://www.lexfind.ch/tolv/178673/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31729"
 format: "pdf"
 ---
@@ -38,26 +38,65 @@ Art. 2 Eligibilité des membres
 1 Les médecins choisis au sein des établissements médicaux publics peuvent être des médecins-chefs de service, des médecins-adjoints ou des chefs de clinique, titulaires d’un titre
 FMH.
 2 Tous les professionnels de la santé siégeant au sein de la commission de surveillance doivent être titulaires d’une autorisation de pratiquer, au sens de la loi sur la santé.
+Art. 2A (3) Conditions de nomination
+1 Pour être susceptible d’être nommée en tant que membre de la commission de surveillance, la personne candidate doit remplir au minimum les conditions suivantes :
+a) être majeure;
+b) jouir de la capacité de discernement;
+c) disposer de compétences susceptibles de contribuer au bon fonctionnement de la commission de surveillance;
+d) n’être l’objet d’aucune inscription au casier judiciaire relative à une condamnation à une peine privative de liberté ou à une peine pécuniaire de plus de 180 jours-amende.
+2 Ces conditions doivent être remplies durant toute la durée du mandat; à défaut, le membre perd de plein droit cette qualité avec effet au jour de la disparition de l’une de celles-ci.
+Art. 2B (3) Procédure de nomination
+1 Afin qu’une candidature puisse être prise en considération, la personne candidate transmet au département chargé de la santé (ci-après : département) un curriculum vitae
+permettant d’apprécier ses compétences ainsi qu’un extrait de casier judiciaire récent.
+2 Le département consulte les milieux associatifs ou professionnels concernés en vue de la désignation de leur(s) représentant(s) au sein de la commission de surveillance, à
+l’exception des membres nommés par le Grand Conseil et des professionnels de la santé choisis au sein des établissements publics médicaux qui sont proposés par les directions
+générales des établissements publics médicaux.
+Art. 2C (3) Procédure lors du choix de membres par le Grand Conseil
+1 Le secrétariat général du Grand Conseil veille notamment au respect des conditions de l’article 2A du présent règlement lors du choix des 2 représentants de partis politiques visés à
+l’article 3, alinéa 2, lettre i, de la loi.
+2 Il communique les personnes choisies à la chancellerie d’Etat, en vue de leur nomination par le Conseil d’Etat.
+Art. 2D (3) Devoirs généraux
+1 Les membres sont tenus en toutes circonstances au respect de l’intérêt de l’Etat et doivent s’abstenir de tout ce qui peut lui porter préjudice, tant dans l’activité qu’ils déploient au sein
+de la commission de surveillance que par leur comportement général.
+2 Ils se doivent de remplir tous les devoirs de leur fonction consciencieusement et avec diligence, en vue du bon accomplissement des tâches et missions de la commission de
+surveillance.
+Art. 2E(3) Assiduité aux séances
+Les membres doivent veiller à assister assidûment aux travaux de la commission de surveillance et à demeurer disponibles pour les séances de celle-ci.
+Art. 2F (3) Suppléance
+Sous réserve de la séance constitutive de la commission de surveillance, un membre suppléant ne peut pas siéger en séance plénière, à l’exception du membre suppléant qui a
+remplacé un membre titulaire lors de l’instruction d’un dossier par une sous-commission. Dans un tel cas, le membre titulaire ne siège pas pour cette affaire en séance plénière et ne
+prend pas part au vote.
 Art. 3 Secret de fonction
 1 Les membres sont soumis au secret de fonction, sans préjudice de leur soumission au secret professionnel au sens de l’article 321 du code pénal suisse, pour toutes les informations
-dont ils ont connaissance dans l’exercice de leur mandat dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ne leur permet pas de les
-communiquer à autrui, ainsi que pour les objets relevant de l’activité de la commission de surveillance pour lesquels le secret est expressément prescrit ou décidé.
+dont ils ont connaissance dans l’exercice de leur mandat dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5
+octobre 2001, ne leur permet pas de les communiquer à autrui, ainsi que pour les objets relevant de l’activité de la commission de surveillance pour lesquels le secret est expressément
+prescrit ou décidé. (3)
 2 L’obligation de garder le secret subsiste après la cessation des fonctions.
-3 La levée totale ou partielle du secret de fonction relève de la compétence du Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département des affaires régionales, de
-l’économie et de la santé(2).
-Art. 4 Durée du mandat
-Les membres et leurs suppléants sont nommés pour une période de 4 ans, renouvelable une fois au maximum.
-Art. 5 Récusation
+3 La levée totale ou partielle du secret de fonction relève de la compétence du Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département. (3)
+Art. 4 (3) Récusation
 1 Les dispositions de l’article 15 de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables en matière de récusation.
 2 Lorsque le membre titulaire et le suppléant ont été récusés, il est fait appel à un représentant de la branche concernée, sur proposition de son association.
+Art. 4A (3) Exhortation
+Lors de l’entrée en fonction des membres, le président de la commission de surveillance doit attirer expressément l’attention de ceux-ci sur les obligations mentionnées dans le présent
+règlement et sur le fait qu’ils s’exposent à des sanctions en cas de violation de leurs devoirs.
+Art. 5 (3) Durée du mandat
+1 Les membres et leurs suppléants sont nommés pour une période de 4 ans, renouvelable une fois au maximum.
+2 Les membres désignés en cours de mandat ne le sont que jusqu’à l’expiration de la période non révolue de celui-ci.
+Art. 5A (3) Révocation
+1 Le Conseil d’Etat peut en particulier, après avoir respecté son droit d’être entendu, révoquer pour justes motifs un membre de la commission de surveillance ayant violé ses
+obligations.
+2 La révocation peut faire l’objet d’un recours dans les 30 jours auprès du Tribunal administratif.
 Art. 6 Procès-verbaux
 1 Chaque séance de sous-commissions et de délégations fait l’objet d’un procès-verbal. Celui concernant une délégation est signé par le psychiatre chargé de la rédaction de la
 décision.
+
 2 Les séances de la commission plénière font l’objet d’un procès-verbal signé par le président et un greffier-juriste. Il n’en peut être délivré aucun extrait sans qu’il soit signé du
 président ou de son remplaçant.
 3 Les registres des procès-verbaux sont conservés au greffe de la commission de surveillance.
-Art. 7 Indemnités
-Les membres de la commission de surveillance, les suppléants et le médiateur reçoivent des jetons de présence dont le montant est fixé par le Conseil d’Etat.
+Art. 7 (3) Rémunération
+1 Les membres de la commission de surveillance, les suppléants et le médiateur reçoivent une rémunération dont le montant est fixé par le Conseil d’Etat.
+2 Les membres du personnel de l’Etat ou de tout établissement public médical désignés en tant que tels au sein de la commission de surveillance ne reçoivent aucune indemnité pour
+les prestations qu’ils fournissent dans ce cadre.
 
 Chapitre II Bureau
 Art. 8 Composition
@@ -91,7 +130,6 @@ Art. 12 Procédure
 2 L’article 38, alinéa 2, de la loi sur la santé est réservé.
 Art. 13 Sanctions disciplinaires
 1 En cas de manquement à ses obligations ou aux règles de déontologie qui lui sont applicables, le médiateur peut faire l'objet d'une sanction disciplinaire prononcée par le Conseil
-
 d'Etat sur préavis de la commission.
 2 Selon la gravité du cas, les sanctions applicables sont les suivantes :
 a) l'avertissement;
@@ -133,6 +171,7 @@ Chapitre V Délégations
 Art. 20 Constitution
 La commission de surveillance constitue en son sein des délégations chargées de l’instruction des dossiers visés à l’article 7, alinéa 1, lettres c à f, de la loi.
 Art. 21 Composition
+
 1 Chaque délégation doit compter en son sein un juriste, membre titulaire de la commission de surveillance.
 2 Les psychiatres composant les délégations ne peuvent pas appartenir aux établissements médicaux publics. Ils sont choisis indifféremment parmi les membres titulaires de la
 commission de surveillance ou sur la liste établie par le Conseil d’Etat, conformément à l’article 3, alinéa 5, de la loi.
@@ -185,10 +224,14 @@ la santé et des droits des patients
 
 13.09.2006
 18.05.2010
+28.07.2010
 
 21.09.2006
 18.05.2010
+05.08.2010
 
 Modifications :
 1. n.t. : 16/1
 2. n.t. : rectification selon 7C/1, B 2 05 (3/3)
+3. n. : 2A, 2B, 2C, 2D, 2E, 2F, 4A, 5A;
+n.t. : 3/1, 3/3, 4, 5, 7
