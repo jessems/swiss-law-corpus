@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/10530/de"
+version: "2010-08-08"
+source: "https://www.lexfind.ch/tolv/10531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdep
 2)
 
 1
-1. 1. 2010 83
+1. 10. 2010 85
 
 834.420
 
@@ -55,15 +55,14 @@ Kranken- und Unfallversicherung
 Anhang4)
 Liste der Pflegeheime für den Kanton Basel-Stadt
 Heim
-
-Adresse
-
 Adullam-Stiftung Basel
 Pflegeheim
 
+Adresse
 Mittlere Strasse 15
 4003 Basel
 
+Plätze
 230
 
 Adullam Stiftung Basel
@@ -178,6 +177,13 @@ Fischerweg 2
 
 45
 
+City-Gate
+
+St. Jakobs-Str. 197
+56
+4052 Basel
+per 1. Januar 2013
+
 Dandelion
 Pflegezentrum
 
@@ -198,14 +204,11 @@ Schützengasse 60
 
 2
 
-Plätze
-
-Anhang in der Fassung des RRB vom 22. 12. 2009 (wirksam seit 1. 1. 2010).
+Anhang in der Fassung des RRB vom 3. 8. 2010 (wirksam seit 8. 8. 2010).
 
 834.420
 
 Pflegeheimliste: RRB
-5)
 
 Heim
 
@@ -350,6 +353,13 @@ Allmendstrasse 40
 
 70
 
+St. Johann Pflegehotel
+
+St. Johanns-Ring 122
+4056 Basel
+
+75
+
 5)
 
 Plätze
@@ -357,7 +367,7 @@ Plätze
 PWG: Pflegewohngruppe.
 
 3
-1. 1. 2010 83
+1. 10. 2010 85
 
 834.420
 
@@ -368,13 +378,6 @@ Heim
 Adresse
 
 Plätze
-
-St. Johann Pflegehotel
-
-St. Johanns-Ring 122
-4056 Basel
-
-75
 
 Sternenhof
 Haus für Betagte
@@ -416,6 +419,13 @@ Bahnhofstrasse 26
 
 28
 
+Südpark
+
+Meret Oppenheimer28
+Strasse 62
+4053 Basel
+per 1. Januar 2012
+
 Tertianum St. Jakob-Park
 
 St. Jakobs-Strasse 395
@@ -452,6 +462,7 @@ Giornicostrasse 144
 4059 Basel
 
 60
-Total 2'848
+
+im Jahr 2010: Total 2'848
 
 4
