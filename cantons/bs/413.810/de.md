@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.810"
 title: "Verordnung über die Zeugnisse, die Promotionen und Remotionen sowie die Lernberichte an den Gymnasien Basel-Stadt"
 lang: "de"
-version: "2009-08-10"
-source: "https://www.lexfind.ch/tolv/10740/de"
+version: "2010-08-09"
+source: "https://www.lexfind.ch/tolv/10742/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2872"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ Allgemeines
 § 1.2) Die Zeugnisse geben über die Leistungen der Schülerinnen und
 Schüler sowie über die Regelmässigkeit des Schulbesuchs Aufschluss
 und halten die massgeblichen Beschlüsse der Zeugnisklassenkonferenz
-fest.
+fest.3)
 2
 Die Zeugnisse werden in der ersten Klasse zweimal, vor dem Semesterwechsel und vor Schuljahresschluss, in den zweiten bis fünften Klassen einmal, vor Schuljahresschluss, ausgestellt.
 3
@@ -44,32 +44,37 @@ unter 4 stehen in der vorliegenden Verordnung für ungenügende Leistungen.
 Für die Erteilung von Fachnoten ist ausschliesslich die in dem betreffenden Fach unterrichtende Lehrkraft zuständig.
 3
 Eine Note, die Leistungen aus verschiedenen Fächern zusammenfassend beurteilt, ist durch die beteiligten Lehrkräfte gemeinsam festzusetzen.
-4
-Die Fachlehrkräfte sind verpflichtet, in ihrem Fach allen Schülerinnen und Schülern eine Note zu erteilen. Fehlen ihnen dazu die nötigen
-Unterlagen, so kann die Schulleitung auf Antrag der Fachlehrkräfte
-eine Semester- oder Jahresprüfung anordnen. Für eine ohne triftigen
-Grund versäumte Semester- oder Jahresprüfung wird die Note 1 gesetzt.
+
 1)
-2)
 
 SG 410.100.
-§§ 1, 9, 10 samt Titel, 11 samt Titel und 19 in der Fassung des RRB vom 22. 9.
-2009 (wirksam seit 10. 8. 2009, publiziert am 26. 9. 2009).
+§ 1 in der Fassung des RRB vom 22. 9. 2009 (wirksam seit 10. 8. 2009, publiziert
+am 26. 9. 2009).
+3)
+§ 1 Abs. 1: In den Schuljahren 2010/11 bis 2015/16 kann das Gymnasium Bäumlihof den ohne Probezeit in die ersten «Erfahrungsklassen GBplus » eintretenden
+Schülerinnen und Schülern nur ein Zeugnis vor Schuljahresschluss ausstellen
+(Fussnote in der Fassung des RRB vom 2. 3. 2010, wirksam seit 9. 8. 2010).
+2)
 
 1
-1. 1. 2010 83
+1. 10. 2010 85
 
 413.810
 
 Mittelschulen
 
-5
+4
 
+Die Fachlehrkräfte sind verpflichtet, in ihrem Fach allen Schülerinnen und Schülern eine Note zu erteilen. Fehlen ihnen dazu die nötigen
+Unterlagen, so kann die Schulleitung auf Antrag der Fachlehrkräfte
+eine Semester- oder Jahresprüfung anordnen. Für eine ohne triftigen
+Grund versäumte Semester- oder Jahresprüfung wird die Note 1 gesetzt.
+5
 Leistungsnoten werden in jedem Zeugnis in allen Promotionsfächern
 erteilt, welche während der vorangehenden Zeugnisperiode unterrichtet worden sind. Ob und wann in den übrigen Fächern Noten erteilt
 werden, entscheidet die Schule.
 Promotionsfächer
-§ 3.3) Für das weitere Fortkommen sind die Leistungen in den nachstehend aufgeführten Promotionsfächern massgebend:
+§ 3.4) Für das weitere Fortkommen sind die Leistungen in den nachstehend aufgeführten Promotionsfächern massgebend:
 1. Erstsprache: Deutsch
 2. Zweite Landessprache: Französisch
 3. Dritte Sprache: Englisch oder Italienisch oder Latein
@@ -95,6 +100,18 @@ Beförderung
 von den Bestimmungen der §§ 5–7 nicht betroffen sind.
 2
 Die Eintragung im Zeugnis lautet: Befördert.
+
+4)
+
+2
+
+§ 3 in der Fassung des RRB vom 9. 12. 1997 (wirksam seit 11. 8. 1997, publiziert
+am 17. 12. 1997).
+
+Gymnasien: LernbeurteilungsV
+
+413.810
+
 Remotion im Winterzeugnis der ersten Klasse
 § 5. Schülerinnen und Schüler, welche mit einer Probezeit von einem
 Semester aus der Orientierungsschule in das Gymnasium übergetreten
@@ -107,18 +124,6 @@ Die Eintragung im Zeugnis lautet: Removiert.
 3
 Die betroffenen Schülerinnen und Schüler treten in die erste Klasse
 der Weiterbildungsschule über.
-
-3)
-
-2
-
-§ 3 in der Fassung des RRB vom 9. 12. 1997 (wirksam seit 11. 8. 1997, publiziert
-am 17. 12. 1997).
-
-Gymnasien: LernbeurteilungsV
-
-413.810
-
 Remotion im Sommerzeugnis der ersten Klasse
 § 6. Schülerinnen und Schüler werden im Zeugnis vor Schuljahresschluss nicht befördert, wenn sie die Remotionsbedingungen gemäss
 § 5 Abs. 1 erfüllen.
@@ -132,9 +137,9 @@ oben oder wenn mehr als drei ungenügende Noten vorkommen.
 2
 Die Eintragung im Zeugnis lautet: Nicht befördert.
 Beschlussfassung
-§ 8.4)
+§ 8.5)
 Ausnahmen
-§ 9.5) Auch wenn die Voraussetzungen für eine Remotion gemäss den
+§ 9.6) Auch wenn die Voraussetzungen für eine Remotion gemäss den
 §§ 5–7 erfüllt sind, kann die Zeugnisklassenkonferenz im Einverständnis der Schulleitung von einer Remotion absehen, wenn die Leistungen
 einer Schülerin bzw. eines Schülers durch unregelmässige Vorbildung,
 längere Krankheit oder ungünstige häusliche Verhältnisse so beeinträchtigt worden sind, dass ihnen in einzelnen Fächern keine oder keine
@@ -146,29 +151,31 @@ In diesen Fällen lautet die Eintragung im Zeugnis: Befördert gemäss
 Die Zeugnisklassenkonferenz kann die Beförderung gemäss § 9
 Abs. 1 mit einer ausserordentlichen Probezeit verbinden. Die Zeugnisklassenkonferenz entscheidet unter sinngemässer Anwendung der
 §§ 3–7, ob die ausserordentliche Probezeit bestanden ist oder nicht.
-4
-Die mündige Schülerin oder der mündige Schüler bzw. die Inhaberinnen und Inhaber der elterlichen Sorge sind dafür verantwortlich, dass
-die Klassenlehrkraft über die in Abs. 1 genannten Beeinträchtigungen
-spätestens acht Tage vor der Zeugnisklassenkonferenz schriftlich in
-Kenntnis gesetzt wird. Spätestens bis zur Zeugnisklassenkonferenz
-sind entsprechende Dokumente beizubringen.
 
-4)
+5)
 
 § 8 aufgehoben durch RRB vom 22. 9. 2009 (wirksam seit 10. 8. 2009, publiziert
 am 26. 9. 2009).
-5)
-§ 9: Siehe Fussnote 2.
+6)
+§ 9 in der Fassung des RRB vom 22. 9. 2009 (wirksam seit 10. 8. 2009, publiziert
+am 26. 9. 2009).
 
 3
-1. 1. 2010 83
+1. 10. 2010 85
 
 413.810
 
 Mittelschulen
 
-Beschlussfassung6)
-§ 10.6) Zu Beginn des Schuljahres legt die Schulleitung fest, bis zu welchem Datum die Noten in den Zeugnistabellen eingetragen sein müssen. In der Folge finden an den von der Schulleitung bestimmten Daten
+4
+
+Die mündige Schülerin oder der mündige Schüler bzw. die Inhaberinnen und Inhaber der elterlichen Sorge sind dafür verantwortlich, dass
+die Klassenlehrkraft über die in Abs. 1 genannten Beeinträchtigungen
+spätestens acht Tage vor der Zeugnisklassenkonferenz schriftlich in
+Kenntnis gesetzt wird. Spätestens bis zur Zeugnisklassenkonferenz
+sind entsprechende Dokumente beizubringen.
+Beschlussfassung7)
+§ 10.7) Zu Beginn des Schuljahres legt die Schulleitung fest, bis zu welchem Datum die Noten in den Zeugnistabellen eingetragen sein müssen. In der Folge finden an den von der Schulleitung bestimmten Daten
 unter der Leitung der Klassenlehrkräfte die Zeugnisklassenkonferenzen statt. In der Zeugnisklassenkonferenz werden die Zeugnisnoten
 durch die Fachlehrkräfte festgesetzt, die Zeugnisse namentlich jener
 Schülerinnen und Schüler besprochen, deren Fortkommen in der
@@ -185,8 +192,8 @@ Fachlehrkräfte oder bei der Beschlussfassung der Zeugnisklassenkonferenz nachwe
 4
 Die Zeugnisklassenkonferenz fällt ihre Entscheide mit Mehrheitsbeschluss. Jede an der Zeugnisklassenkonferenz anwesende Lehrperson
 hat eine Stimme.
-Abgabe der Zeugnisse7)
-§ 11.7) Nach der Zeugnisklassenkonferenz werden die Zeugnisse von
+Abgabe der Zeugnisse8)
+§ 11.8) Nach der Zeugnisklassenkonferenz werden die Zeugnisse von
 der Klassenlehrkraft unterzeichnet und an einem von der Schulleitung
 festgesetzten Datum den Schülerinnen und Schülern übergeben.
 2
@@ -197,22 +204,13 @@ vollständiges Zeugnis.
 Zeugnisse, welche keine ordnungsgemässe Beförderung beinhalten,
 sind an dem von der Schulleitung festgesetzten Datum den Inhaberinnen und Inhabern der elterlichen Sorge oder den mündigen Schülerinnen und Schülern zuzustellen.
 
-ii. lernberichte
-Allgemeines
-§ 12.8) Für jede Schülerin und jeden Schüler der 1. und 2. Klasse wird
-einmal jährlich ein Lernbericht erstellt. Schülerinnen und Schüler der
-ersten Klasse erhalten ihren Lernbericht im dritten Quartal, alle übrigen im zweiten oder dritten Quartal.
-2
-Die Schulleitungen der einzelnen Schulen entscheiden, ob in der 3., 4.
-und 5. Klasse ein Lernbericht erstellt wird.
-
-6)
-
-§ 10 samt Titel: Siehe Fussnote 2.
-§ 11 samt Titel: Siehe Fussnote 2.
-8)
-§ 12: Abs. 1 geändert durch RRB vom 23. 1. 2001 (wirksam seit 1. 1. 2001, publiziert am 27. 1. 2001); Abs. 2 beigefügt durch denselben RRB.
 7)
+
+§ 10 samt Titel in der Fassung des RRB vom 22. 9. 2009 (wirksam seit 10. 8.
+2009, publiziert am 26. 9. 2009).
+8)
+§ 11 samt Titel in der Fassung des RRB vom 22. 9. 2009 (wirksam seit 10. 8.
+2009, publiziert am 26. 9. 2009).
 
 4
 
@@ -220,12 +218,20 @@ Gymnasien: LernbeurteilungsV
 
 413.810
 
+ii. lernberichte
+Allgemeines
+§ 12.9) Für jede Schülerin und jeden Schüler der 1. und 2. Klasse wird
+einmal jährlich ein Lernbericht erstellt. Schülerinnen und Schüler der
+ersten Klasse erhalten ihren Lernbericht im dritten Quartal, alle übrigen im zweiten oder dritten Quartal.
+2
+Die Schulleitungen der einzelnen Schulen entscheiden, ob in der 3., 4.
+und 5. Klasse ein Lernbericht erstellt wird.
 Inhalt
 § 13. Der Lernbericht dient der Förderung des eigenverantwortlichen Lernverhaltens sowie der Orientierung und hat keine promotionswirksamen Folgen.
 2
 Im Lernbericht werden das Lern- und Arbeitsverhalten und nach
 Vorgabe der Schulleitung die Erfüllung bestimmter fachlicher Anforderungen beurteilt. Zudem gibt der Lernbericht Aufschluss über die
-Regelmässigkeit des Schulbesuchs.9)
+Regelmässigkeit des Schulbesuchs.10)
 3
 Er besteht aus einem von den Lehrkräften und einem von der Schülerin oder dem Schüler verfassten Teil. Die beiden Teile sollen unabhängig voneinander erstellt werden.
 Gespräch
@@ -234,35 +240,36 @@ Lernbericht Kenntnis genommen zu haben.
 2
 Eine vom Klassenteam beauftragte Fachlehrkraft bespricht, auch
 wenn kein Lernbericht vorliegt, jährlich die in § 13 festgelegten Inhalte
-mit der Schülerin oder dem Schüler. Zu diesem Gespräch sind die Erziehungsberechtigten einzuladen.10)
+mit der Schülerin oder dem Schüler. Zu diesem Gespräch sind die Erziehungsberechtigten einzuladen.11)
 Zugang
-§ 15. Lernberichte sind vertrauliche Akten, zu denen nur der Lehrkörper der Schule, die Schülerinnen und Schüler sowie die Inhaberinnen und Inhaber der elterlichen Sorge11) Zugang haben.
+§ 15. Lernberichte sind vertrauliche Akten, zu denen nur der Lehrkörper der Schule, die Schülerinnen und Schüler sowie die Inhaberinnen und Inhaber der elterlichen Sorge12) Zugang haben.
 2
 Nach Unterzeichnung werden die Lernberichte verschlossen in der
 Schule aufbewahrt und ein Jahr nach dem Austritt der Schülerin oder
 des Schülers aus dem Gymnasium vernichtet.
+
+9)
+
+§ 12: Abs. 1 geändert durch RRB vom 23. 1. 2001 (wirksam seit 1. 1. 2001, publiziert am 27. 1. 2001); Abs. 2 beigefügt durch denselben RRB.
+§ 13 Abs. 2 geändert durch RRB vom 23. 1. 2001 (wirksam seit 1. 1. 2001, publiziert am 27. 1. 2001).
+11)
+§ 14 Abs. 2 geändert durch RRB vom 23. 1. 2001 (wirksam seit 1. 1. 2001, publiziert am 27. 1. 2001).
+12)
+§ 15 Abs. 1: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
+10)
+
+5
+1. 10. 2010 85
+
+413.810
+
+Mittelschulen
 
 iii. ein- und austritte
 Aufnahme
 § 16. Die Aufnahme in das Gymnasium bildet, soweit es sich nicht um
 den Übertritt am Ende der Orientierungsschule in das Gymnasium
 handelt, Gegenstand einer besonderen Regelung.
-
-9)
-
-§ 13 Abs. 2 geändert durch RRB vom 23. 1. 2001 (wirksam seit 1. 1. 2001, publiziert am 27. 1. 2001).
-§ 14 Abs. 2 geändert durch RRB vom 23. 1. 2001 (wirksam seit 1. 1. 2001, publiziert am 27. 1. 2001).
-11)
-§ 15 Abs. 1: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
-10)
-
-5
-1. 1. 2010 83
-
-413.810
-
-Mittelschulen
-
 Wiedereintritt
 § 17. Wünschen zurückversetzte Schülerinnen oder Schüler nach vorübergehendem Austritt wieder in die bisherige Schule einzutreten, so
 können sie nur in derjenigen Klasse Aufnahme finden, zu deren Besuch
@@ -270,8 +277,8 @@ sie nach dem letzten Zeugnis berechtigt sind.
 2
 Ausnahmen können nur gestattet werden, wenn besondere Verhältnisse vorliegen. Für den Entscheid ist die Schulleitung zuständig.
 Klassenwiederholung
-§ 18. Nach abgeschlossener Klassenwiederholung müssen bis zu Beginn einer weiteren Klassenwiederholung mindestens zwei Jahre verstreichen. Dies gilt auch bei einer freiwilligen Klassenwiederholung.12)
-§ 18a.13) Die Schulleitung kann auf begründeten Antrag der Inhaberin oder des Inhabers der elterlichen Sorge, bzw. der mündigen Schülerin oder des mündigen Schülers eine freiwillige Klassenwiederholung
+§ 18. Nach abgeschlossener Klassenwiederholung müssen bis zu Beginn einer weiteren Klassenwiederholung mindestens zwei Jahre verstreichen. Dies gilt auch bei einer freiwilligen Klassenwiederholung.13)
+§ 18a.14) Die Schulleitung kann auf begründeten Antrag der Inhaberin oder des Inhabers der elterlichen Sorge, bzw. der mündigen Schülerin oder des mündigen Schülers eine freiwillige Klassenwiederholung
 genehmigen.
 2
 Ein Antrag auf freiwillige Klassenwiederholung kann in der zweiten
@@ -284,27 +291,28 @@ auszustellen ist, regelt die KROS mittels Richtlinien.
 
 iv. rechtsmittel
 Rekurs
-§ 19.14) Gegen Zeugnisse und gegen Verfügungen der Schulleitung
+§ 19.15) Gegen Zeugnisse und gegen Verfügungen der Schulleitung
 (§ 17) kann nach den Bestimmungen des Organisationsgesetzes an die
 zuständige Departementsvorsteherin bzw. den zuständigen Departementsvorsteher rekurriert werden.
-Aufsichtsbeschwerde
-§ 20. Die Inhaberinnen und Inhaber der elterlichen Gewalt oder die
-mündigen Schülerinnen und Schüler können, wenn sie mit Lernberichten nicht einverstanden sind, bei der Schulleitung Aufsichtsbeschwerde
-einreichen.
 
-12)
+13)
 
 § 18: 2. Satz beigefügt durch RRB vom 22. 10. 2002 (wirksam seit 31. 10. 2002).
 § 18a eingefügt durch RRB vom 22. 10. 2002 (wirksam seit 31. 10. 2002).
+15)
+§ 19 in der Fassung des RRB vom 22. 9. 2009 (wirksam seit 10. 8. 2009, publiziert am 26. 9. 2009).
 14)
-§ 19: Siehe Fussnote 2.
-13)
 
 6
 
 Gymnasien: LernbeurteilungsV
 
 413.810
+
+Aufsichtsbeschwerde
+§ 20. Die Inhaberinnen und Inhaber der elterlichen Gewalt oder die
+mündigen Schülerinnen und Schüler können, wenn sie mit Lernberichten nicht einverstanden sind, bei der Schulleitung Aufsichtsbeschwerde
+einreichen.
 
 v. schluss- und übergangsbestimmungen
 § 21. Durch diese Verordnung werden die Verordnung über die
@@ -321,11 +329,11 @@ die Zeugnisse und die Promotionen und Remotionen für die Kantonale
 Handelsschule Basel vom 26. April 1966 weiterhin.
 3
 Diese Verordnung ist zu publizieren; sie wird auf den Beginn des
-Schuljahres 1997/98 wirksam.15)
+Schuljahres 1997/98 wirksam.16)
 
-15)
+16)
 
 Wirksam seit 11. 8. 1997.
 
 7
-1. 1. 2010 83
+1. 10. 2010 85
