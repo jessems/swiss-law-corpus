@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.110"
 title: "Verordnung zum Gesetz betreffend die Tagesbetreuung von Kindern"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/13420/de"
+version: "2010-08-09"
+source: "https://www.lexfind.ch/tolv/13421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3254"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ SG 211.222.338.
 2)
 
 1
-1. 1. 2009 81
+1. 10. 2010 85
 
 815.110
 
@@ -134,7 +134,7 @@ Mitarbeitenden des zuständigen Departements ist auf Verlangen Zutritt zu den R�
 Gefährdungen von Kindern sind der Abteilung Kindes- und Jugendschutz bzw. der Vormundschaftsbehörde zu melden.
 
 3
-1. 1. 2009 81
+1. 10. 2010 85
 
 815.110
 
@@ -218,7 +218,7 @@ an Kinder über 14 Jahre
 Schulpsychologischen Dienstes können Beiträge über das 14. Altersjahr bis maximal zum Ende der obligatorischen Schulzeit gewährt werden, wenn das Kind zur schulischen Integration Hilfe und Unterstützung benötigt, die von der Schule und/oder den Eltern bzw. den Erziehungsberechtigten nicht geleistet werden kann.
 
 5
-1. 1. 2009 81
+1. 10. 2010 85
 
 815.110
 
@@ -298,7 +298,7 @@ Zusätzliche kurzfristige Betreuung wird den Eltern bzw. Erziehungsberechtigten 
 Zusätzliche kurzfristige Belegungen werden nicht an die Normauslastung angerechnet und nicht subventioniert.
 
 7
-1. 1. 2009 81
+1. 10. 2010 85
 
 815.110
 
@@ -364,20 +364,7 @@ b) ab Kindergarteneintritt mindestens sechs Stunden pro Woche.
 3
 Für Kinder mit Behinderungen legt die zuständige Stelle des zuständigen Departements die Mindestbelegung individuell fest.
 Betreuung in Tagesschulen
-§ 33. Die Belegung in Tagesschulen wird pauschal in Stunden pro
-Woche wie folgt berechnet:
-a) Am frühen Morgen vor Kindergarten- bzw. Schulbeginn . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1 Stunden
-b) Mittagsbetreuung einschliesslich Mittagessen . . . . . . 2 Stunden
-c) Betreuung zwischen 14.00 und 16.00 Uhr . . . . . . . . . . 2 Stunden
-d) Betreuung zwischen 16.00 und 18.00 Uhr . . . . . . . . . . 2 Stunden
-2
-Schulferien werden nicht verrechnet.
-3
-Die Schulen können eine Mindestbelegung verlangen.
-4
-Die Regelungen für krankheits- und unfallbedingte sowie andere
-Abwesenheiten gemäss § 27 Abs. 3 und 4 dieser Verordnung gelten
-sinngemäss.
+§ 33. 6)
 Auflösung des Betreuungsverhältnisses
 § 34. In subventionierten Tagesheimen sowie in Tagesfamilien einer
 subventionierten Trägerschaft ist eine Auflösung des Betreuungsverhältnisses jederzeit mit einer zweimonatigen Kündigungsfrist auf das
@@ -387,18 +374,23 @@ Bei Tagesschulen ist die ordentliche Auflösung nur auf Ende des
 Schuljahres möglich.
 3
 Vorbehalten bleibt die ausserordentliche Auflösung des Betreuungsverhältnisses aus wichtigen Gründen.
+Ergänzende Beiträge für Kinder in nicht subventionierten Einrichtungen
+§ 35. Ergänzende Beiträge gemäss § 9 Tagesbetreuungsgesetz können auf Antrag der Eltern bzw. Erziehungsberechtigten durch die zuständige Stelle des zuständigen Departements oder der Gemeinden
+ausgerichtet werden.
+
+6)
+
+§ 33 aufgehoben durch RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
 
 9
-1. 1. 2009 81
+1. 10. 2010 85
 
 815.110
 
 Kinderbetreuung
 
-Ergänzende Beiträge für Kinder in nicht subventionierten Einrichtungen
-§ 35. Ergänzende Beiträge gemäss § 9 Tagesbetreuungsgesetz können auf Antrag der Eltern bzw. Erziehungsberechtigten durch die zuständige Stelle des zuständigen Departements oder der Gemeinden
-ausgerichtet werden.
 2
+
 Ergänzende Beiträge werden nur ausgerichtet, wenn die Platzierung
 durch die Vermittlungsstelle des Kantons bzw. der Gemeinde erfolgt.
 3
@@ -431,13 +423,17 @@ Räumlichkeiten nicht mehr als Tagesheim verwendet werden. Die
 Richtlinien bestimmen den Umfang der Rückforderung.
 
 VIII. Berechnung der Beiträge der Eltern bzw. Erziehungsberechtigten
-an die Tagesbetreuung (Tagesheime, Tagesfamilien und Tagesschulen)
+an die Tagesbetreuung in Tagesheimen und Tagesfamilien7)
 Grundsatz
 § 37. Grundlage für die Ermittlung und Berechnung der Beiträge der
 Eltern bzw. Erziehungsberechtigten an die Tagesbetreuung bilden das
 Harmonisierungsgesetz Sozialleistungen (SoHaG) vom 25. Juni 2008
 sowie die Verordnung über die Harmonisierung und Koordination von
 bedarfsabhängigen Sozialleistungen (SoHaV) vom 25. November 2008.
+
+7)
+
+Titel VIII. in der Fassung des RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
 
 10
 
@@ -462,7 +458,8 @@ Einkommen um 0,1 Prozent.
 3
 Bei Teilzeitbetreuung in Tagesheimen reduziert sich der Ansatz prozentual entsprechend dem Betreuungsverhältnis.
 4
-Für die Betreuung in Tagesfamilien und Tagesschulen wird ein Stundenansatz berechnet, indem der errechnete Jahresbeitrag für eine Betreuung von 100 Prozent durch 1920 dividiert wird.
+Für die Betreuung in Tagesfamilien wird ein Stundenansatz berechnet, indem der errechnete Jahresbeitrag für eine Betreuung von 100
+Prozent durch 1920 dividiert wird.8)
 5
 Werden die Unterlagen, die zur Berechnung des Beitrags der Eltern
 bzw. der Erziehungsberechtigten an die Tagesbetreuung nötig sind,
@@ -474,26 +471,28 @@ eines Kindes CHF 300 pro Kind und Monat.
 Bei Teilzeitbetreuung reduziert sich der Minimalbeitrag an die Tagesbetreuung anteilsmässig, beträgt jedoch mindestens CHF 150 pro Kind
 und Monat.
 Maximalbeitrag
-§ 41. Der monatliche Maximalbeitrag an die Tagesbetreuung umfasst
-die effektiven Vollkosten und beträgt in subventionierten Tagesheimen
-CHF 2'200 für ein Kind bezogen auf eine ganztägige Betreuung des
-Kindes während fünf Tagen.
+§ 41.9) Der monatliche Maximalbeitrag an die Tagesbetreuung umfasst die effektiven Vollkosten und beträgt in subventionierten Tagesheimen CHF 2'200 für ein Kind bezogen auf eine ganztägige Betreuung
+des Kindes während fünf Tagen.
 2
 Bei Teilzeitbetreuung in Tagesheimen reduziert sich der Ansatz prozentual entsprechend dem Betreuungsverhältnis.
-3
-Der Maximalbeitrag für die Betreuung in Tagesfamilien beträgt
-CHF 11 pro Betreuungsstunde.
-4
-Der Maximalbeitrag für die Betreuung in Tagesschulen beträgt
-CHF 10.50 pro Betreuungsstunde.
+
+8)
+9)
+
+§ 39 Abs. 4 geändert durch RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
+§ 41 Abs. 4 aufgehoben durch RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
 
 11
-1. 1. 2009 81
+1. 10. 2010 85
 
 815.110
 
 Kinderbetreuung
 
+3
+
+Der Maximalbeitrag für die Betreuung in Tagesfamilien beträgt
+CHF 11 pro Betreuungsstunde.
 Reduktion der Beiträge für die Betreuung von zwei oder mehr Kindern
 § 42. Wenn zwei Kinder der gleichen Eltern bzw. Erziehungsberechtigten Angebote der Tagesbetreuung nutzen, reduzieren sich die Beiträge der Eltern bzw. Erziehungsberechtigten an die Tagesbetreuung
 um je 15% pro Betreuungsverhältnis.
@@ -508,16 +507,14 @@ Auf den Minimalbeitrag gemäss § 40 dieser Verordnung wird keine
 Reduktion der Beiträge für die Betreuung von zwei oder mehr Kindern
 gewährt.
 Härtefallregelung
-§ 43. Ist der errechnete ordentliche Beitrag der Eltern bzw. der Erziehungsberechtigten an die Tagesbetreuung nicht tragbar, weil die effektiv verfügbaren Mittel gegenüber dem Durchschnitt wesentlich geringer sind, können betroffene Eltern bzw. Erziehungsberechtigte einen
-Antrag an die zuständige Stelle des zuständigen Departements bzw. für
-die schulergänzend und schulintegriert geführten Angebote der von
-den Gemeinden Bettingen und Riehen geführten Schulen und Kindergärten an die zuständige Gemeindeverwaltung richten. Diese prüfen
-die finanziellen Verhältnisse im Einzelnen und setzen anschliessend
-einen allenfalls abweichenden Beitrag der Eltern bzw. Erziehungsberechtigten an die Tagesbetreuung fest.
+§ 43.10) Ist der errechnete ordentliche Beitrag der Eltern bzw. der Erziehungsberechtigten an die Tagesbetreuung nicht tragbar, weil die effektiv verfügbaren Mittel gegenüber dem Durchschnitt wesentlich geringer sind, können betroffene Eltern bzw. Erziehungsberechtigte
+einen Antrag an die zuständige Stelle des zuständigen Departements
+richten. Diese prüft die finanziellen Verhältnisse im Einzelnen und
+setzt anschliessend einen allenfalls abweichenden Beitrag der Eltern
+bzw. Erziehungsberechtigten an die Tagesbetreuung fest.
 2
-Setzt die zuständige Stelle des zuständigen Departements bzw. die
-Gemeindeverwaltung einen abweichenden Beitrag der Eltern bzw. Erziehungsberechtigten an die Tagesbetreuung fest, gilt dieser Beitrag ab
-dem ersten Tag des Folgemonats nach Eingang des Gesuchs für maximal 12 Monate.
+Setzt die zuständige Stelle des zuständigen Departements einen abweichenden Beitrag der Eltern bzw. Erziehungsberechtigten an die
+Tagesbetreuung fest, gilt dieser Beitrag ab dem ersten Tag des Folgemonats nach Eingang des Gesuchs für maximal 12 Monate.
 3
 Das zuständige Departement erlässt entsprechende Richtlinien.
 Besondere Regelungen für Beiträge von Pflegeeltern
@@ -526,26 +523,30 @@ Pauschalbetrag.
 2
 Das zuständige Departement legt die Pauschalbeträge fest.
 
+10)
+
 12
+
+§§ 43, 45 und Titel IX. in der Fassung des RRB vom 19. 1. 2010 (wirksam seit
+9. 8. 2010).
 
 Tagesbetreuung: V
 
 815.110
 
 Zuständige Stelle für die Beitragsberechnung
-§ 45. Die Beitragsberechnung erfolgt durch die zuständige Stelle des
-zuständigen Departements. Für die schulergänzend und schulintegriert
-geführten Angebote der von den Gemeinden Bettingen und Riehen geführten Schulen und Kindergärten erfolgt die Beitragsverfügung durch
-die zuständige Gemeindeverwaltung. Die Höhe des Beitrages wird den
-Eltern bzw. den Erziehungsberechtigten mittels Verfügung mitgeteilt.
+§ 45.11) Die Beitragsberechnung erfolgt durch die zuständige Stelle
+des zuständigen Departements. Die Höhe des Beitrages wird den Eltern bzw. den Erziehungsberechtigten mittels Verfügung mitgeteilt.
 2
-Den Trägerschaften und den Schulleitungen wird nur der Monatsbzw. Stundenansatz ohne Berechnungsgrundlage mitgeteilt.
+Den Trägerschaften wird nur der Monats- bzw. Stundenansatz ohne
+Berechnungsgrundlage mitgeteilt.
 3
-Die Beiträge werden von den Trägerschaften und den Schulleitungen
-mit einer monatlichen Rechnung eingezogen.
+Die Beiträge werden von den Trägerschaften mit einer monatlichen
+Rechnung eingezogen.
 
-IX. Schulergänzende Angebote (Verpflegung, Betreuung und
-Förderung an Mittagstischen, am Nachmittag und in Tagesferien)
+IX. Tagesschulen und schulergänzende Angebote (Verpflegung,
+Betreuung und Förderung an Mittagstischen, am Nachmittag und in
+Tagesferien)12)
 § 46. Mittagstische sind ein regelmässiges Angebot während der offiziellen Schulzeit, an welchem den Kindern eine ausgewogene Verpflegung und eine altersgemässe Betreuung zwischen mindestens 12.15
 Uhr und 13.30 Uhr angeboten werden.
 § 47. Nachmittagsbetreuung gewährleistet Schülerinnen und Schülern Förderung und Betreuung mit verbindlichen Abmachungen über
@@ -568,19 +569,37 @@ Nachmittagsbetreuung und Tagesferien wird von der zuständigen
 Stelle des zuständigen Departements in einer Leistungsvereinbarung
 mit den Trägerschaften festgelegt.
 
+11)
+12)
+
+§ 45: Siehe Fussnote 10.
+Titel IX.: Siehe Fussnote 10.
+
 13
-1. 1. 2009 81
+1. 10. 2010 85
 
 815.110
 
 Kinderbetreuung
 
 Elternbeiträge in Form von Pauschalen
-§ 51. Für Mittagstische, Nachmittagsbetreuung und Tagesferien legt
-die zuständige Stelle des zuständigen Departements gemäss den Richtlinien des zuständigen Departements Pauschalbeträge fest (Mittags-,
-Nachmittags-, Tages- bzw. Wochenpauschalen).
+§ 51.13) Für Tagesschulen, Mittagstische, Nachmittagsbetreuung und
+Tagesferien legt die zuständige Stelle des zuständigen Departements
+gemäss den Richtlinien des zuständigen Departements Pauschalbeträge fest (Mittags-, Nachmittags-, Tages- bzw. Wochenpauschalen).
 2
 Diese Pauschalen können für Kinder, deren Eltern bzw. Erziehungsberechtigte Anspruch auf einkommensabhängige Prämienbeiträge gemäss der Verordnung über die Krankenversicherung im Kanton BaselStadt (KVO) vom 1. Januar 2009 haben, nach Massgabe der Prämiengruppen abgestuft werden.
+Härtefallregelung
+§ 51a.14) Ist der Beitrag der Eltern bzw. der Erziehungsberechtigten
+an die Tagesbetreuung nicht tragbar, weil die effektiv verfügbaren Mittel gegenüber dem Durchschnitt wesentlich geringer sind, können betroffene Eltern bzw. Erziehungsberechtigte einen Antrag an die zuständige Stelle des zuständigen Departements bzw. für die Angebote
+der von den Gemeinden Bettingen und Riehen geführten Schulen und
+Kindergärten an die zuständige Gemeindeverwaltung richten. Diese
+prüfen die finanziellen Verhältnisse im Einzelnen und setzen anschliessend einen allenfalls abweichenden Beitrag der Eltern bzw. Erziehungsberechtigten an die Tagesbetreuung fest.
+2
+Setzt die zuständige Stelle des zuständigen Departements bzw. die
+Gemeindeverwaltung einen abweichenden Beitrag der Eltern bzw. Erziehungsberechtigten an die Tagesbetreuung fest, gilt dieser Beitrag ab
+dem ersten Tag des Folgemonats nach Eingang des Gesuchs für maximal 12 Monate.
+3
+Das zuständige Departement erlässt entsprechende Richtlinien.
 
 X. Beiträge an die Betreuung in der Familie
 § 52. Ist die Betreuung noch nicht schulpflichtiger Kinder durch
@@ -589,6 +608,18 @@ Departements dem Elternteil auf dessen Antrag einen Betreuungsbeitrag gewähren,
 hat.
 2
 Das zuständige Departement erlässt entsprechende Richtlinien.
+
+13)
+14)
+
+14
+
+§ 51 Abs. 1 geändert durch RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
+§ 51a eingefügt durch RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
+
+Tagesbetreuung: V
+
+815.110
 
 XI. Entschädigungen, Gebühren und Kosten für Inkassomassnahmen
 § 53. Die Tätigkeit der Bewilligungs- und Aufsichtsbehörden erfolgt
@@ -612,12 +643,6 @@ Die Voraussetzungen zur Erhebung von Verzugszinsen, Mahngebühren und Umtriebsge
 richten sich nach den Bestimmungen der Verordnung zum Gesetz über
 die Verwaltungsgebühren vom 20. Juni 1972.
 
-14
-
-Tagesbetreuung: V
-
-815.110
-
 XII. Vollzug
 § 54. Das Erziehungsdepartement wird mit dem Vollzug beauftragt.
 
@@ -633,7 +658,16 @@ betreffend Gebühren wegen Meldepflichtverletzung gemäss § 39
 SoHaV mit Wohnsitz in der Stadt Basel können nach den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und
 der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom
 22. April 1976 Rekurs an das zuständige Departement erheben.
+
+15
+1. 10. 2010 85
+
+815.110
+
+Kinderbetreuung
+
 2
+
 Betroffene Personen von Verfügungen betreffend Beiträge von Eltern bzw. Erziehungsberechtigten gemäss dieser Verordnung sowie betreffend Gebühren wegen Meldepflichtverletzung gemäss § 39 SoHaV
 mit Wohnsitz in der Gemeinde Bettingen oder Riehen können gemäss
 den Bestimmungen der Gemeindeordnung Rekurs an den Gemeinderat erheben. Gegen Entscheide des Gemeinderats kann gemäss dem in
@@ -647,13 +681,6 @@ Verfügungsbegründung und Rechtsmittelbelehrung
 § 58. Die zuständige Behörde kann auf eine Verfügungsbegründung
 sowie eine Rechtsmittelbelehrung verzichten, wenn die Verfügung den
 Begehren der Gesuchstellenden voll entspricht und die Gesuchstellenden keine Begründung verlangen.
-
-15
-1. 1. 2009 81
-
-815.110
-
-Kinderbetreuung
 
 XIV. Übergangs- und Schlussbestimmungen
 Anpassung der Elternbeiträge an die Gesetzgebung der Harmonisierung
