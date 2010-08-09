@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Convenzione del 17 marzo 1992 sulla protezione e l'utilizzazione dei corsi d'acqua transfrontalieri e dei laghi internazionali (con All.)"
 lang: "it"
-version: "2004-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20040616/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20040616-it-pdf-a.pdf"
+version: "2010-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20100810/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20100810-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 giugno 19942
 Ratificata dalla Svizzera con strumento depositato il 23 maggio 1995
 Entrata in vigore per la Svizzera il 6 ottobre 1996
 
-(Stato 31 agosto 2004)
+(Stato 10 agosto 2010)
 
 Preambolo
 Le Parti alla presente Convenzione,
@@ -29,7 +29,8 @@ Consapevoli che la protezione e l’utilizzazione dei corsi d’acqua transfront
 dei laghi internazionali sono compiti importanti ed urgenti che potranno essere svolti
 in maniera efficace solo mediante una più intensa cooperazione,
 Preoccupati per gli effetti pregiudizievoli a breve o lungo termine che le modifiche
-dello stato dei corsi d’acqua transfrontalieri e dei laghi internazionali possono o minacciano di avere sull’ambiente, sull’economia e sul benessere dei Paesi membri
+dello stato dei corsi d’acqua transfrontalieri e dei laghi internazionali possono o
+minacciano di avere sull’ambiente, sull’economia e sul benessere dei Paesi membri
 della Commissione economica per l’Europa (CEE),
 Sottolineando la necessità di rafforzare i provvedimenti adottati a livello nazionale
 ed internazionale per prevenire, controllare e ridurre la discarica di sostanze pericolose nell’ambiente acquatico e diminuire l’eutrofizzazione e l’acidificazione nonché
@@ -40,14 +41,12 @@ per rafforzare la cooperazione a livello bilaterale e multilaterale, in vista di
 durevole dell’acqua, preservare le risorse di acqua e tutelare l’ambiente,
 Richiamando le disposizioni ed i principi pertinenti della Dichiarazione della Conferenza di Stoccolma sull’ambiente, dell’Atto finale della Conferenza per sicurezza e
 la cooperazione in Europa (CSCE), dei documenti finali delle riunioni di Madrid e di
-Vienna, dei rappresentanti degli Stati partecipanti alla CSCE e della Strategia
-regionale per la tutela dell’ambiente e l’utilizzazione razionale delle risorse naturali
-nei Paesi membri della CEE nel periodo che va fino all’anno 2000 e oltre,
+Vienna, dei rappresentanti degli Stati partecipanti alla CSCE e della Strategia regionale per la tutela dell’ambiente e l’utilizzazione razionale delle risorse naturali nei
+Paesi membri della CEE nel periodo che va fino all’anno 2000 e oltre,
 Consapevoli del ruolo svolto dalla Commissione economica delle Nazioni Unite per
 l’Europa di incoraggiare la cooperazione internazionale ai fini della prevenzione, del
 controllo e della riduzione dell’inquinamento delle acque transfrontaliere e dell’utilizzazione durevole di queste acque, e richiamando a tal fine la Dichiarazione di
-principio della CEE sulla prevenzione dell’inquinamento delle acque, compreso
-RU 1997 835; FF 1994 I 233
+principio della CEE sulla prevenzione dell’inquinamento delle acque, compreso l’inRU 1997 835; FF 1994 I 233
 1
 Il testo originale francese è pubblicato nell’ediz. franc. della presente Raccolta.
 2
@@ -59,34 +58,30 @@ RU 1997 834
 
 Protezione dell’equilibrio ecologico
 
-l’inquinamento transfrontaliero, e sulla lotta contro questo inquinamento; la Dichiarazione di principio della CEE sulla utilizzazione razionale dell’acqua; i Principi
-della CEE relativi alla cooperazione nel campo delle acque transfrontaliere; la Carta
-della CEE per la gestione delle acque sotterranee ed il Codice di condotta relativo
-all’inquinamento accidentale delle acque interne transfrontaliere;
+quinamento transfrontaliero, e sulla lotta contro questo inquinamento; la Dichiarazione di principio della CEE sulla utilizzazione razionale dell’acqua; i Principi della
+CEE relativi alla cooperazione nel campo delle acque transfrontaliere; la Carta della
+CEE per la gestione delle acque sotterranee ed il Codice di condotta relativo all’inquinamento accidentale delle acque interne transfrontaliere;
 Facendo riferimento alle decisioni I (42) e I (44) adottate dalla Commissione economica per l’Europa, rispettivamente nella sua quarantaduesima e quarantaquattresima sessione, ed ai risultati della Riunione della CSCE sulla protezione ambientale
 (Sofia (Bulgaria), 17 ottobre–3 novembre 1989),
 Sottolineando che la cooperazione tra i Paesi membri in materia di protezione e di
-utilizzazione delle acque transfrontaliere deve essere prioritaria mediante la elaborazione di accordi tra Paesi rivieraschi delle stesse acque, in particolare se tali
-accordi non esistono ancora,
+utilizzazione delle acque transfrontaliere deve essere prioritaria mediante la elaborazione di accordi tra Paesi rivieraschi delle stesse acque, in particolare se tali accordi non esistono ancora,
 Hanno convenuto quanto segue:
 Art. 1
 
 Definizioni
 
 Ai fini della presente Convenzione,
-1. L’espressione «acque transfrontaliere» significa tutte le acque superficiali e
-sotterranee che delimitano le frontiere tra due Stati o più, le attraversano o sono
-situate su queste frontiere; nel caso di acque transfrontaliere che si gettano in mare
-senza formare un estuario, il limite di queste acque è una linea diritta tracciata attraverso la loro imboccatura tra i punti limiti della linea di basso mare sulle rive;
-2. L’espressione «impatto transfrontaliero» significa qualsiasi effetto pregiudizievole
-importante, prodotto sull’ambiente di una zona soggetta alla giurisdizione di un’altra
-Parte, da una modifica dello stato delle acque transfrontaliere causata da una attività
-umana la cui origine fisica è interamente o parzialmente situata in una zona soggetta
-alla giurisdizione di una Parte. Questo effetto sull’ambiente può assumere varie
-forme: pregiudizio alla salute e alla sicurezza dell’uomo, alla flora, alla fauna, al
-suolo, all’aria, all’acqua, al clima, al paesaggio ed ai monumenti storici o ad altre
-costruzioni o interazioni di parecchi di questi fattori; può trattarsi anche di un
-pregiudizio al patrimonio culturale o alle condizioni socio-economiche derivanti da
+1. L’espressione «acque transfrontaliere» significa tutte le acque superficiali e sotterranee che delimitano le frontiere tra due Stati o più, le attraversano o sono situate
+su queste frontiere; nel caso di acque transfrontaliere che si gettano in mare senza
+formare un estuario, il limite di queste acque è una linea diritta tracciata attraverso la
+loro imboccatura tra i punti limiti della linea di basso mare sulle rive;
+2. L’espressione «impatto transfrontaliero» significa qualsiasi effetto pregiudizievole importante, prodotto sull’ambiente di una zona soggetta alla giurisdizione di
+un’altra Parte, da una modifica dello stato delle acque transfrontaliere causata da una
+attività umana la cui origine fisica è interamente o parzialmente situata in una zona
+soggetta alla giurisdizione di una Parte. Questo effetto sull’ambiente può assumere
+varie forme: pregiudizio alla salute e alla sicurezza dell’uomo, alla flora, alla fauna,
+al suolo, all’aria, all’acqua, al clima, al paesaggio ed ai monumenti storici o ad altre
+costruzioni o interazioni di parecchi di questi fattori; può trattarsi anche di un pregiudizio al patrimonio culturale o alle condizioni socio-economiche derivanti da
 modifiche di questi fattori;
 3. L’espressione «Parte» significa, salvo se diversamente indicato nel testo, una
 Parte contraente alla presente Convenzione;
@@ -98,7 +93,7 @@ rivierasche;
 2
 
 Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali - Conv.
+e dei laghi internazionali. Conv.
 
 0.814.20
 
@@ -123,8 +118,7 @@ rischiante di avere un impatto transfrontaliero;
 b)
 
 per vigilare affinché le acque transfrontaliere siano utilizzate allo scopo di
-assicurare una gestione dell’acqua che tenga conto dell’ambiente e sia razionale, nonché la conservazione delle risorse di acqua e la protezione
-dell’ambiente;
+assicurare una gestione dell’acqua che tenga conto dell’ambiente e sia razionale, nonché la conservazione delle risorse di acqua e la protezione dell’ambiente;
 
 c)
 
@@ -170,8 +164,7 @@ generazioni future di soddisfare le loro esigenze.
 6. Le Parti rivierasche cooperano su una base di uguaglianza e di reciprocità, in
 particolare per mezzo di accordi bilaterali e multilaterali, in vista di elaborare politiche, programmi e strategie armonizzate, applicabili a tutti i bacini idrografici interessati o a parte di essi, e finalizzati a prevenire, controllare e ridurre l’impatto transfrontaliero ed a tutelare l’ambiente delle acque transfrontaliere o l’ambiente sul
 quale queste acque esercitano un’influenza, compreso l’ambiente marino.
-7. L’attuazione della presente Convenzione non deve dar luogo ad un deterioramento
-dello stato dell’ambiente né ad un accrescimento dell’impatto transfrontaliero.
+7. L’attuazione della presente Convenzione non deve dar luogo ad un deterioramento dello stato dell’ambiente né ad un accrescimento dell’impatto transfrontaliero.
 8. Le disposizioni della presente Convenzione non pregiudicano il diritto delle Parti
 di adottare e di applicare individualmente o congiuntamente misure più severe di
 quelle enunciate nella presente Convenzione.
@@ -187,9 +180,8 @@ misura del possibile, per fare in modo, in particolare:
 
 a)
 
-che l’emissione di inquinanti sia evitata, controllata e ridotta alla fonte
-grazie all’applicazione, in particolare, di tecniche poco inquinanti o senza
-detriti;
+che l’emissione di inquinanti sia evitata, controllata e ridotta alla fonte grazie
+all’applicazione, in particolare, di tecniche poco inquinanti o senza detriti;
 
 b)
 
@@ -228,7 +220,7 @@ pericolose provenienti da fonti diffuse, in particolare quando la fonte principa
 linee direttive per l’elaborazione di metodologie ambientali ottimali);
 
 Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali - Conv.
+e dei laghi internazionali. Conv.
 
 0.814.20
 
@@ -301,7 +293,8 @@ Protezione dell’equilibrio ecologico
 
 d)
 
-a sopprimere progressivamente e/o sostituire le sostanze che rischiano di avere un impatto transfrontaliero;
+a sopprimere progressivamente e/o sostituire le sostanze che rischiano di
+avere un impatto transfrontaliero;
 
 e)
 
@@ -318,8 +311,7 @@ rispettino l’ambiente;
 
 h)
 
-a procedere alla valutazione materiale e finanziaria dei danni derivanti
-dall’impatto transfrontaliero.
+a procedere alla valutazione materiale e finanziaria dei danni derivanti dall’impatto transfrontaliero.
 
 Le Parti si comunicano i risultati di questi programmi di ricerca in attuazione
 dell’articolo 6 della presente Convenzione.
@@ -358,7 +350,7 @@ oggetto di una cooperazione. Tali accordi o intese includono le questioni pertin
 6
 
 Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali - Conv.
+e dei laghi internazionali. Conv.
 
 0.814.20
 
@@ -382,8 +374,7 @@ cui al paragrafo 2 a) del presente articolo;
 
 d)
 
-stabilire limiti di emissione per le acque reflue e valutare l’efficacia dei
-programmi di lotta contro l’inquinamento;
+stabilire limiti di emissione per le acque reflue e valutare l’efficacia dei programmi di lotta contro l’inquinamento;
 
 e)
 
@@ -422,9 +413,7 @@ considerevolmente pregiudicato da un impatto transfrontaliero, le Parti rivieras
 possono, se sono tutte d’accordo, invitare questo Stato costiero a svolgere un ruolo
 adeguato nelle attività degli organi comuni multilaterali istituiti dalle Parti rivierasche di tali acque transfrontaliere.
 4. Gli organi comuni ai sensi della presente Convenzione invitano gli organi comuni
-istituiti dagli Stati costieri al fine di tutelare l’ambiente marino che subisce
-direttamente un impatto transfrontaliero a cooperare per armonizzare i loro lavori e
-prevenire, controllare e ridurre questo impatto transfrontaliero.
+istituiti dagli Stati costieri al fine di tutelare l’ambiente marino che subisce direttamente un impatto transfrontaliero a cooperare per armonizzare i loro lavori e prevenire, controllare e ridurre questo impatto transfrontaliero.
 
 7
 
@@ -432,9 +421,8 @@ prevenire, controllare e ridurre questo impatto transfrontaliero.
 
 Protezione dell’equilibrio ecologico
 
-5. Qualora esistano due organi comuni o più nello stesso bacino idrografico, questi si
-sforzano di coordinare le loro attività al fine di rafforzare la prevenzione, il controllo
-e la riduzione dell’impatto transfrontaliero in questo bacino.
+5. Qualora esistano due organi comuni o più nello stesso bacino idrografico, questi
+si sforzano di coordinare le loro attività al fine di rafforzare la prevenzione, il controllo e la riduzione dell’impatto transfrontaliero in questo bacino.
 Art. 10
 
 Consultazioni
@@ -476,21 +464,21 @@ Scambio di informazioni tra le Parti rivierasche
 1. Le Parti rivierasche scambiano, nell’ambito di accordi o di altre intese pertinenti
 concluse secondo l’articolo 9 della presente Convenzione, i dati ragionevolmente
 disponibili, in particolare sulle seguenti questioni:
-a)
 
 8
 
-stato ambientale delle acque transfrontaliere;
-
 Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali - Conv.
-
-b)
+e dei laghi internazionali. Conv.
 
 0.814.20
 
-esperienza acquisita nell’attuazione e nello sfruttamento della migliore
-tecnologia disponibile e dei risultati dei lavori di ricerca-sviluppo;
+a)
+
+stato ambientale delle acque transfrontaliere;
+
+b)
+
+esperienza acquisita nell’attuazione e nello sfruttamento della migliore tecnologia disponibile e dei risultati dei lavori di ricerca-sviluppo;
 
 c)
 
@@ -506,9 +494,9 @@ autorizzazioni o disposizioni regolamentari rilasciate dall’Autorità competen
 
 2. Al fine di armonizzare i limiti di emissione, le Parti rivierasche procedono a
 scambi di informazioni sulle loro rispettive regolamentazioni nazionali.
-3. Qualora una Parte rivierasca domandi ad una altra Parte rivierasca di comunicarLe
-dati o informazioni che non sono disponibili, quest’ultima Parte fa ogni sforzo per
-accedere alla domanda ma può anteporre all’espletamento della richiesta la condizione che la Parte che ha fatto la domanda prenda a proprio carico le spese
+3. Qualora una Parte rivierasca domandi ad una altra Parte rivierasca di comunicarLe dati o informazioni che non sono disponibili, quest’ultima Parte fa ogni sforzo
+per accedere alla domanda ma può anteporre all’espletamento della richiesta la
+condizione che la Parte che ha fatto la domanda prenda a proprio carico le spese
 ragionevoli derivanti dalla raccolta e, se del caso, dall’elaborazione di tali dati o
 informazioni.
 4. Ai fini dell’applicazione della presente Convenzione, le Parti rivierasche facilitano
@@ -540,7 +528,6 @@ direzione, controllo, coordinamento e supervisione dell’assistenza;
 b)
 
 agevolazioni e servizi che la Parte che richiede assistenza deve fornire localmente, compresa, se del caso, la semplificazione degli adempimenti doganali;
-
 9
 
 0.814.20
@@ -589,8 +576,7 @@ corrispettivo.
 Parte III
 Disposizioni istituzionali e disposizioni finali
 Art. 17 Riunione delle Parti
-1. La prima riunione delle Parti è convocata non oltre un anno dopo la data di entrata
-in vigore della presente Convenzione. In seguito, avranno luogo riunioni ordinarie
+1. La prima riunione delle Parti è convocata non oltre un anno dopo la data di entrata in vigore della presente Convenzione. In seguito, avranno luogo riunioni ordinarie
 ogni tre anni o ad intervalli più ravvicinati fissati dal Regolamento interno. Le Parti
 terranno una riunione straordinaria, qualora sia stato così deciso in una riunione
 ordinaria ovvero una di loro abbia fatto domanda in tal senso per iscritto, sotto
@@ -606,7 +592,7 @@ esaminano le loro politiche e procedure metodologiche in materia di protezione e
 ulteriormente la protezione e l’utilizzazione di queste acque;
 
 Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali - Conv.
+e dei laghi internazionali. Conv.
 
 0.814.20
 
@@ -618,9 +604,8 @@ cui una o più di esse sono Parti;
 
 c)
 
-sollecitano, se del caso, i servizi degli organi competenti della CEE nonché di
-altri organi internazionali o di taluni comitati competenti per tutte le questioni
-connesse con la realizzazione degli obiettivi della presente Convenzione;
+sollecitano, se del caso, i servizi degli organi competenti della CEE nonché
+di altri organi internazionali o di taluni comitati competenti per tutte le questioni connesse con la realizzazione degli obiettivi della presente Convenzione;
 
 d)
 
@@ -676,13 +661,14 @@ Emendamenti alla Convenzione
 1. Ogni Parte può proporre emendamenti alla presente Convenzione.
 2. Le proposte di emendamenti alla presente Convenzione sono esaminate nel corso
 di una riunione delle Parti.
-3. Il testo di ogni proposta di emendamento alla presente Convenzione viene sottoposto per iscritto al Segretario esecutivo della Commissione economica per l’Europa
+
 11
 
 0.814.20
 
 Protezione dell’equilibrio ecologico
 
+3. Il testo di ogni proposta di emendamento alla presente Convenzione viene sottoposto per iscritto al Segretario esecutivo della Commissione economica per l’Europa
 che lo comunica a tutte le Parti almeno novanta giorni prima della riunione durante
 la quale l’emendamento è proposto per adozione.
 4. Ogni emendamento alla presente Convenzione è adottato per consenso dai rappresentanti delle Parti alla Convenzione presenti ad una riunione delle Parti ed entra
@@ -698,11 +684,11 @@ Soluzione delle controversie
 1. Qualora una controversia sorga tra due o più Parti riguardo all’interpretazione o
 all’applicazione della presente Convenzione, queste Parti ricercheranno una soluzione per via negoziale o con ogni altro metodo di soluzione delle controversie che
 ritengono accettabile.
-2. Nel firmare, ratificare, accettare ed approvare la presente Convenzione, o aderirvi,
-o in ogni altro momento successivo, una Parte può significare per iscritto al Depositario che, per le controversie che non sono state risolte secondo il paragrafo 1 del
-presente articolo, essa accetta di considerare come obbligatorio(i), nelle sue relazioni
-con ogni Parte che accetta lo stesso obbligo, uno o entrambi i mezzi di regolamento
-delle controversie di cui in appresso:
+2. Nel firmare, ratificare, accettare ed approvare la presente Convenzione, o aderirvi, o in ogni altro momento successivo, una Parte può significare per iscritto al
+Depositario che, per le controversie che non sono state risolte secondo il paragrafo 1
+del presente articolo, essa accetta di considerare come obbligatorio(i), nelle sue
+relazioni con ogni Parte che accetta lo stesso obbligo, uno o entrambi i mezzi di
+regolamento delle controversie di cui in appresso:
 a)
 
 Presentazione della controversia alla Corte internazionale di Giustizia;
@@ -732,7 +718,7 @@ trattati su tali materie.
 12
 
 Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali - Conv.
+e dei laghi internazionali. Conv.
 
 Art. 24
 
@@ -756,9 +742,8 @@ Stati membri di tale Organizzazione sono parti alla presente Convenzione, tale
 Organizzazione ed i suoi Stati membri stabiliscono di comune accordo le loro rispettive responsabilità nella esecuzione degli obblighi contratti in virtù della Convenzione. In tal caso, l’Organizzazione e gli Stati membri non sono abilitati ad esercitare congiuntamente i diritti che derivano dalla presente Convenzione.
 4. Nei loro strumenti di ratifica, di accettazione, di approvazione o di adesione, le
 Organizzazioni d’integrazione economica regionale di cui all’articolo 23 indicano la
-portata della loro competenza nei confronti delle materie che sono oggetto della
-presente Convenzione. Inoltre, queste Organizzazioni informano il Depositario di
-ogni modifica importante della portata della loro competenza.
+portata della loro competenza nei confronti delle materie che sono oggetto della presente Convenzione. Inoltre, queste Organizzazioni informano il Depositario di ogni
+modifica importante della portata della loro competenza.
 Art. 26
 
 Entrata in vigore
@@ -803,17 +788,17 @@ Fatta a Helsinki, il diciassette marzo millenovecentonovantadue.
 14
 
 Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali - Conv.
+e dei laghi internazionali. Conv.
 
 0.814.20
 
 Annesso I
 
 Definizione dell’espressione «Tecnologia ottimale disponibile»
-1. L’espressione «tecnologia ottimale disponibile» indica l’ultima fase di sviluppo di
-procedimenti, equipaggiamenti o metodi di gestione nella quale viene riscontrato che
-una data misura è applicabile in pratica per limitare le emissioni, le discariche ed i
-detriti. Al fine di determinare se un insieme di procedimenti, equipaggiamenti e di
+1. L’espressione «tecnologia ottimale disponibile» indica l’ultima fase di sviluppo
+di procedimenti, equipaggiamenti o metodi di gestione nella quale viene riscontrato
+che una data misura è applicabile in pratica per limitare le emissioni, le discariche ed
+i detriti. Al fine di determinare se un insieme di procedimenti, equipaggiamenti e di
 metodi di gestione costituiscono la tecnologia ottimale disponibile, in linea generale
 o particolari casi, è necessario innanzitutto prendere in considerazione:
 a)
@@ -832,8 +817,7 @@ l’applicabilità di questa tecnologia dal punto di vista economico;
 
 d)
 
-i termini di attuazione sia nelle nuove installazioni che nelle installazioni
-esistenti;
+i termini di attuazione sia nelle nuove installazioni che nelle installazioni esistenti;
 
 e)
 
@@ -868,8 +852,7 @@ le conseguenze derivanti all’ambiente dalla scelta di attività e di prodotti 
 
 b)
 
-elaborazione ed applicazione di codici per una metodologia ambientale
-corretta applicabile a tutte le fasi della durata del prodotto;
+elaborazione ed applicazione di codici per una metodologia ambientale corretta applicabile a tutte le fasi della durata del prodotto;
 
 c)
 
@@ -890,10 +873,11 @@ applicazione di strumenti economici ad attività, prodotti o gruppi di prodotti;
 
 g)
 
-adozione di un sistema di rilascio di autorizzazioni accompagnato da una serie di limitazioni o da un divieto;
+adozione di un sistema di rilascio di autorizzazioni accompagnato da una
+serie di limitazioni o da un divieto;
 
-2. Per determinare quale combinazione di misure rappresenti una metodologia ambientale ottimale, in linea generale o in casi particolari, sarà opportuno innanzitutto
-prendere in considerazione:
+2. Per determinare quale combinazione di misure rappresenti una metodologia
+ambientale ottimale, in linea generale o in casi particolari, sarà opportuno innanzitutto prendere in considerazione:
 a)
 
 il rischio per l’ambiente costituito:
@@ -927,32 +911,20 @@ g)
 
 le conseguenze sociali ed economiche.
 
-3. Deriva, da quanto sopra che, per una determinata fonte, le metodologie ambientali
-ottimali evolveranno nel tempo, in funzione dei progressi tecnologici, di fattori
-
+3. Deriva, da quanto sopra che, per una determinata fonte, le metodologie ambientali ottimali evolveranno nel tempo, in funzione dei progressi tecnologici, di fattori
+economici e sociali e dell’evoluzione delle conoscenze e della comprensione scientifica.
 16
 
+0.814.20
+
 Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali - Conv.
-
-0.814.20
-
-economici e sociali e dell’evoluzione delle conoscenze e della comprensione scientifica.
-
-17
-
-0.814.20
-
-Protezione dell’equilibrio ecologico
+e dei laghi internazionali. Conv.
 
 Annesso III
 
 Linee direttive per la messa a punto di obiettivi e di criteri
 qualitativi dell’acqua
 Gli obiettivi ed i criteri di qualità dell’acqua:
-
-18
-
 a)
 
 tengono conto dello scopo perseguito, che è di preservare e, se necessario,
@@ -984,18 +956,17 @@ f)
 tengono conto del livello di realizzazione degli obiettivi e di misure di protezione supplementari, basate sui limiti di emissione, che possono rivelarsi
 necessarie in particolari casi.
 
-Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali - Conv.
+17
 
 0.814.20
+
+Protezione dell’equilibrio ecologico
 
 Annesso IV
 
 Arbitrato
-1. In caso di controversia sottoposta ad arbitrato ai sensi del paragrafo 2 dell’articolo
-22 della presente Convenzione, una Parte (o le Parti) notifica(no) al Segretariato
-l’oggetto dell’arbitrato ed indica(no) in particolare gli articoli della presente Convenzione la cui interpretazione o applicazione è in causa. Il Segretariato trasmette le
-informazioni ricevute a tutte le Parti alla presente Convenzione.
+1. In caso di controversia sottoposta ad arbitrato ai sensi del paragrafo 2 dell’articolo 22 della presente Convenzione, una Parte (o le Parti) notifica(no) al Segretariato l’oggetto dell’arbitrato ed indica(no) in particolare gli articoli della presente
+Convenzione la cui interpretazione o applicazione è in causa. Il Segretariato trasmette le informazioni ricevute a tutte le Parti alla presente Convenzione.
 2. Il Tribunale arbitrale è composto da tre membri. La (o le) Parte(i) ricorrente(i) e
 l’altra (o le altre) Parte(i) alla controversia nominano un arbitro ed i due arbitri in tal
 modo nominati designano di comune accordo il terzo arbitro come Presidente del
@@ -1032,24 +1003,24 @@ b)
 
 lo autorizzano, se del caso, a notificare ed a udire testimoni o esperti.
 
-10. Le Parti e gli arbitri proteggono il segreto di ogni informazione da essi ricevuta a
-titolo confidenziale durante la procedura arbitrale.
-19
+10. Le Parti e gli arbitri proteggono il segreto di ogni informazione da essi ricevuta
+a titolo confidenziale durante la procedura arbitrale.
+
+18
+
+Protezione e utilizzazione dei corsi d’acqua transfrontalieri
+e dei laghi internazionali. Conv.
 
 0.814.20
 
-Protezione dell’equilibrio ecologico
-
 11. Il Tribunale arbitrale può, a richiesta di una delle Parti, raccomandare misure
 cautelari.
-12. Se una delle Parti alla controversia non si presenta dinnanzi al Tribunale arbitrale
-o non fa valere i suoi mezzi, l’altra Parte può chiedere al Tribunale di proseguire la
-procedura e di pronunciare la sentenza definitiva. Se una Parte non si presenta o non
-fa valere i suoi mezzi, ciò non costituisce ostacolo allo svolgimento della procedura.
+12. Se una delle Parti alla controversia non si presenta dinnanzi al Tribunale arbitrale o non fa valere i suoi mezzi, l’altra Parte può chiedere al Tribunale di proseguire la procedura e di pronunciare la sentenza definitiva. Se una Parte non si presenta o non fa valere i suoi mezzi, ciò non costituisce ostacolo allo svolgimento della
+procedura.
 13. Il Tribunale arbitrale può giudicare e decidere ricorsi riconvenzionali direttamente collegati all’oggetto della controversia.
-14. A meno che il Tribunale arbitrale non decida diversamente a causa di circostanze
-particolari del caso, le spese del Tribunale, compresa la retribuzione dei suoi membri, sono sostenute in parti uguali dalle Parti alla controversia. Il Tribunale tiene un
-estratto di tutte le spese e ne fornisce un rendiconto finale alle Parti.
+14. A meno che il Tribunale arbitrale non decida diversamente a causa di circostanze particolari del caso, le spese del Tribunale, compresa la retribuzione dei suoi
+membri, sono sostenute in parti uguali dalle Parti alla controversia. Il Tribunale tiene
+un estratto di tutte le spese e ne fornisce un rendiconto finale alle Parti.
 15. Ogni Parte alla presente Convenzione che ha, per quanto concerne l’oggetto
 della controversia, un interesse di natura legale suscettibile di essere pregiudicato
 dalla decisione pronunciata nel caso, può intervenire nella procedura con il consenso
@@ -1065,14 +1036,13 @@ ricevute a tutte le Parti alla presente Convenzione.
 lodo arbitrale può essere sottoposta da una delle Parti al Tribunale arbitrale che ha
 reso la sentenza oppure, se quest’ultimo non può esserne investito, ad un altro Tribunale costituito a tal fine nella stessa maniera del primo.
 
-20
+19
 
 0.814.20
 
-Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali - Conv.
+Protezione dell’equilibrio ecologico
 
-Campo d'applicazione della Convenzione il 16 giugno 2004
+Campo d'applicazione il 10 agosto 20103
 Stati partecipanti
 
 Ratifica
@@ -1083,8 +1053,9 @@ Austria*
 Azerbaigian
 Belarus
 Belgio
+Bosnia e Erzegovina
 Bulgaria
-Comunità europea
+Ceca, Repubblica
 Croazia
 Danimarca*
 Estonia
@@ -1092,6 +1063,7 @@ Finlandia
 Francia*
 Germania*
 Grecia
+Guinea-Bissau
 Italia
 Kazakstan
 Lettonia
@@ -1100,10 +1072,9 @@ Lituania*
 Lussemburgo
 Moldova
 Norvegia
-Paesi Bassi*
+Paesi Bassi* a
 Polonia
 Portogallo
-Repubblica Ceca
 Romania
 Russia
 Slovacchia
@@ -1119,8 +1090,9 @@ Ungheria
 3 agosto
 29 maggio
 8 novembre
+3 dicembre
 28 ottobre
-14 settembre
+12 giugno
 8 luglio
 28 maggio
 16 giugno
@@ -1128,6 +1100,7 @@ Ungheria
 30 giugno
 30 gennaio
 6 settembre
+19 maggio
 23 maggio
 11 gennaio
 10 dicembre
@@ -1139,7 +1112,6 @@ Ungheria
 14 marzo
 15 marzo
 9 dicembre
-12 giugno
 31 maggio
 2 novembre
 7 luglio
@@ -1150,7 +1122,9 @@ Ungheria
 8 ottobre
 2 settembre
 
-*
+3
+
+20
 
 Entrata in vigore
 
@@ -1159,8 +1133,9 @@ Entrata in vigore
 2000 A
 2003 A
 2000
+2009 A
 2003
-1995
+2000 A
 1996 A
 1997
 1995
@@ -1168,6 +1143,7 @@ Entrata in vigore
 1998
 1995
 1996
+2010 A
 1996
 2001 A
 1996
@@ -1179,7 +1155,6 @@ Entrata in vigore
 1995
 2000
 1994
-2000 A
 1995
 1993
 1999 A
@@ -1191,82 +1166,115 @@ Entrata in vigore
 1994
 
 6 ottobre
+1996
 23 ottobre
-1° novembre
+1996
+1° novembre 2000
 27 agosto
-6 febbraio
-27 gennaio
-6 ottobre
-6 ottobre
-26 agosto
-6 ottobre
-6 ottobre
-28 settembre
-6 ottobre
-5 dicembre
-6 ottobre
-11 aprile
-10 marzo
-17 febbraio
-27 luglio
-6 ottobre
-6 ottobre
-6 ottobre
-6 ottobre
-13 giugno
-6 ottobre
-10 settembre
-6 ottobre
-6 ottobre
-5 ottobre
-12 luglio
-16 maggio
-6 ottobre
-6 ottobre
-6 gennaio
-6 ottobre
-
-1996
-1996
-2000
 2003
+6 febbraio
 2001
+3 marzo
+2010
+27 gennaio
 2004
+10 settembre 2000
+6 ottobre
 1996
-1996
+26 agosto
 1997
+6 ottobre
 1996
+6 ottobre
 1996
-1998
+28 settembre 1998
+6 ottobre
 1996
+5 dicembre 1996
+17 agosto
+2010
+6 ottobre
 1996
-1996
+11 aprile
 2001
+10 marzo
 1997
+17 febbraio
 1998
+27 luglio
 2000
+6 ottobre
 1996
+6 ottobre
 1996
+6 ottobre
 1996
+6 ottobre
 1996
+13 giugno
 2000
+6 ottobre
 1996
-2000
+6 ottobre
 1996
+6 ottobre
 1996
+5 ottobre
 1999
+12 luglio
 1999
+16 maggio
 2000
+6 ottobre
 1996
+6 ottobre
 1996
+6 gennaio
 2000
+6 ottobre
 1996
 
-Riserve e dichiarazioni, vedi qui appresso.
+RU 1997 855, 2004 4007 e 2010 3613.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+0.814.20
+
+Protezione e utilizzazione dei corsi d’acqua transfrontalieri
+e dei laghi internazionali. Conv.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Unione europea
+Uzbekistan
+
+14 settembre
+4 settembre
+
+*
+
+a
+
+Entrata in vigore
+
+1995
+2007 A
+
+6 ottobre
+3 dicembre
+
+1996
+2007
+
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
 essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
+http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Al Regno in Europa.
 
 21
 
