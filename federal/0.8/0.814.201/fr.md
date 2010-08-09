@@ -4,8 +4,8 @@ sr: "0.814.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/207"
 title: "Protocole du 17 juin 1999 sur l'eau et la santé à la Convention de 1992 sur la protection et l'utilisation des cours d'eau transfrontières et des lacs internationaux"
 lang: "fr"
-version: "2007-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20070125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-207-20070125-fr-pdf-a.pdf"
+version: "2010-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20100810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-207-20100810-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification déposé par la Suisse le 27 octobre 2006
 Entré en vigueur pour la Suisse le 25 janvier 2007
 
-(Etat le 25 janvier 2007)
+(Etat le 10 août 2010)
 
 Les Parties au présent Protocole,
 sachant que l’eau est essentielle à la vie et que la disponibilité d’eau en quantité et
@@ -35,7 +35,8 @@ ressources renouvelables ayant une capacité limitée à se remettre des impacts
 tout non-respect de ces limites peut avoir des effets préjudiciables, à court et à long
 termes, sur la santé et le bien-être des personnes qui dépendent de ces ressources et
 de leur qualité, et qu’en conséquence une gestion durable du cycle hydrologique est
-indispensable tant pour répondre aux besoins de l’homme que pour protéger l’environnement;
+indispensable tant pour répondre aux besoins de l’homme que pour protéger
+l’environnement;
 conscientes également des conséquences sur la santé publique des déficits d’eau en
 quantité et d’une qualité suffisantes pour répondre aux besoins fondamentaux de
 l’homme, et des graves effets de tels déficits, en particulier sur les personnes vulnérables, défavorisées ou socialement exclues;
@@ -99,8 +100,8 @@ RS 0.814.20
 RS 0.814.06
 RS 0.814.04
 
-Protection et utilisation des cours d'eau transfrontières
-et des lacs internationaux - Prot. sur l’eau et la santé
+Protection et utilisation des cours d’eau transfrontières
+et des lacs internationaux – Prot. sur l’eau et la santé
 
 Art. 1
 
@@ -144,8 +145,9 @@ indirectement par l’état des eaux dans une zone relevant de la juridiction d�
 Partie, ou par une modification quantitative ou qualitative de ces eaux, que cet effet
 constitue ou non un impact transfrontière;
 7. l’expression «impact transfrontière» désigne tout effet préjudiciable important
-qu’une modification de l’état des eaux transfrontières causée par une activité humaine dont l’origine physique se situe entièrement ou en partie dans une zone relevant de la juridiction d’une Partie produit sur l’environnement d’une zone relevant
-de la juridiction d’une autre Partie. Cet effet sur l’environnement peut prendre
+qu’une modification de l’état des eaux transfrontières causée par une activité humaine dont l’origine physique se situe entièrement ou en partie dans une zone relevant
+de la juridiction d’une Partie produit sur l’environnement d’une zone relevant de la
+juridiction d’une autre Partie. Cet effet sur l’environnement peut prendre
 
 3
 
@@ -183,7 +185,8 @@ conformément à la législation ou à la coutume du pays, les associations, org
 12. l’expression «autorité publique» désigne:
 a)
 
-l’administration publique à l’échelon national ou régional ou à un autre niveau,
+l’administration publique à l’échelon national ou régional ou à un autre
+niveau,
 
 b)
 
@@ -201,7 +204,8 @@ ci-dessus,
 
 d)
 
-les institutions de toute organisation d’intégration économique régionale visée à l’art. 21 qui est Partie au présent Protocole,
+les institutions de toute organisation d’intégration économique régionale
+visée à l’art. 21 qui est Partie au présent Protocole,
 
 la présente définition n’englobe pas les organes ou institutions agissant dans
 l’exercice de pouvoirs judiciaires ou législatifs;
@@ -210,8 +214,8 @@ au-dessous de l’échelon de l’Etat;
 
 4
 
-Protection et utilisation des cours d'eau transfrontières
-et des lacs internationaux - Prot. sur l’eau et la santé
+Protection et utilisation des cours d’eau transfrontières
+et des lacs internationaux – Prot. sur l’eau et la santé
 
 0.814.201
 
@@ -296,7 +300,8 @@ c)
 
 une protection efficace des ressources en eau utilisées pour l’approvisionnement en eau potable et des écosystèmes aquatiques correspondants contre
 la pollution due à d’autres causes, notamment à l’agriculture, à l’industrie et
-aux autres rejets et émissions de substances dangereuses. Cette protection visera à réduire et à éliminer effectivement les rejets et émissions de substances jugées dangereuses pour la santé de l’homme et pour les écosystèmes
+aux autres rejets et émissions de substances dangereuses. Cette protection
+visera à réduire et à éliminer effectivement les rejets et émissions de substances jugées dangereuses pour la santé de l’homme et pour les écosystèmes
 aquatiques;
 
 d)
@@ -310,7 +315,8 @@ l’aquaculture;
 e)
 
 la mise en place de systèmes efficaces pour surveiller les situations risquant
-d’entraîner des épisodes ou des incidents de maladies liées à l’eau et pour intervenir en cas d’épisodes et d’incidents, ou de risque d’épisodes et d’incidents, de telles maladies.
+d’entraîner des épisodes ou des incidents de maladies liées à l’eau et pour
+intervenir en cas d’épisodes et d’incidents, ou de risque d’épisodes et d’incidents, de telles maladies.
 
 3. Toute mention ultérieure dans le présent Protocole des expressions «eau potable»
 et «assainissement» se rapporte à l’eau potable et à l’assainissement qui sont nécessaires pour remplir les conditions requises au par. 2 du présent article.
@@ -342,8 +348,8 @@ publique.
 
 6
 
-Protection et utilisation des cours d'eau transfrontières
-et des lacs internationaux - Prot. sur l’eau et la santé
+Protection et utilisation des cours d’eau transfrontières
+et des lacs internationaux – Prot. sur l’eau et la santé
 
 0.814.201
 
@@ -381,8 +387,9 @@ le principe pollueur-payeur, en vertu duquel les coûts des mesures de préventi
 c)
 
 conformément à la Charte des Nations Unies6 et aux principes du droit international, les Etats ont le droit souverain d’exploiter leurs propres ressources
-selon leur politique d’environnement et de développement, et ils ont le devoir de faire en sorte que les activités exercées dans les limites de leur juridiction ou sous leur contrôle ne causent pas de dommages à l’environnement
-dans d’autres Etats ou dans des zones ne relevant d’aucune juridiction nationale;
+selon leur politique d’environnement et de développement, et ils ont le
+devoir de faire en sorte que les activités exercées dans les limites de leur
+juridiction ou sous leur contrôle ne causent pas de dommages à l’environnement dans d’autres Etats ou dans des zones ne relevant d’aucune juridiction nationale;
 
 d)
 
@@ -392,7 +399,8 @@ satisfaire leurs propres besoins;
 
 e)
 
-des mesures préventives devraient être prises pour éviter les épisodes et incidents de maladies liées à l’eau et protéger les ressources en eau utilisées
+des mesures préventives devraient être prises pour éviter les épisodes et
+incidents de maladies liées à l’eau et protéger les ressources en eau utilisées
 pour l’approvisionnement en eau potable car ces mesures sont plus efficaces
 et peuvent présenter un meilleur rapport coût-efficacité que les mesures
 curatives;
@@ -423,18 +431,20 @@ i)
 l’accès à l’information et la participation du public au processus décisionnel
 concernant l’eau et la santé sont nécessaires, notamment pour améliorer la
 qualité des décisions et leur application, sensibiliser le public aux problèmes,
-lui donner la possibilité d’exprimer ses préoccupations et permettre aux autorités publiques de tenir dûment compte de ces préoccupations. Cet accès et
-cette participation devraient être complétés par un accès approprié à une
+lui donner la possibilité d’exprimer ses préoccupations et permettre aux
+autorités publiques de tenir dûment compte de ces préoccupations. Cet accès
+et cette participation devraient être complétés par un accès approprié à une
 procédure de recours judiciaire et administratif contre les décisions en question;
 
 j)
 
 les ressources en eau devraient être gérées, dans toute la mesure possible,
 d’une façon intégrée au niveau des bassins hydrographiques, afin de lier,
-d’une part, le développement social et économique à la protection des écosystèmes naturels, et, d’autre part, la gestion des ressources en eau à des mesures réglementaires concernant d’autres secteurs de l’environnement. Cette
-démarche intégrée devrait s’appliquer à l’ensemble du bassin hydrographique, qu’il soit transfrontière ou non, y compris aux eaux côtières concernées,
-à l’ensemble de la nappe souterraine ou aux parties pertinentes de ce bassin
-hydrographique ou de cette nappe souterraine;
+d’une part, le développement social et économique à la protection des écosystèmes naturels, et, d’autre part, la gestion des ressources en eau à des
+mesures réglementaires concernant d’autres secteurs de l’environnement.
+Cette démarche intégrée devrait s’appliquer à l’ensemble du bassin hydrographique, qu’il soit transfrontière ou non, y compris aux eaux côtières
+concernées, à l’ensemble de la nappe souterraine ou aux parties pertinentes
+de ce bassin hydrographique ou de cette nappe souterraine;
 
 k)
 
@@ -470,8 +480,8 @@ b)
 
 l’assainissement pour tous,
 
-Protection et utilisation des cours d'eau transfrontières
-et des lacs internationaux - Prot. sur l’eau et la santé
+Protection et utilisation des cours d’eau transfrontières
+et des lacs internationaux – Prot. sur l’eau et la santé
 
 0.814.201
 
@@ -564,7 +574,8 @@ soit la source;
 n)
 
 la fréquence de la publication d’informations sur la qualité de l’eau potable
-fournie et des autres eaux à prendre en considération pour atteindre les objectifs mentionnés dans le présent paragraphe, dans l’intervalle entre deux
+fournie et des autres eaux à prendre en considération pour atteindre les
+objectifs mentionnés dans le présent paragraphe, dans l’intervalle entre deux
 publications des informations requises au titre du par. 2 de l’art. 7.
 
 3. Dans les deux ans qui suivent la date à laquelle elle devient Partie au présent
@@ -605,8 +616,8 @@ des mécanismes juridiques et institutionnels, pour surveiller, promouvoir et,
 si nécessaire, faire respecter les autres normes et niveaux de résultat pour
 lesquels les objectifs mentionnés au par. 2 du présent article sont fixés.
 
-Protection et utilisation des cours d'eau transfrontières
-et des lacs internationaux - Prot. sur l’eau et la santé
+Protection et utilisation des cours d’eau transfrontières
+et des lacs internationaux – Prot. sur l’eau et la santé
 
 Art. 7
 
@@ -653,8 +664,12 @@ Systèmes d’intervention
 1. Chaque Partie veille, en tant que de besoin, à ce que:
 a)
 
-des systèmes nationaux et/ou locaux complets de surveillance et d’alerte rapide soient mis en place, améliorés ou maintenus pour:
-i) identifier les épisodes ou incidents de maladies liées à l’eau ou les menaces importantes de tels épisodes ou incidents, y compris ceux résultant de pollutions de l’eau ou de phénomènes météorologiques extrêmes,
+des systèmes nationaux et/ou locaux complets de surveillance et d’alerte
+rapide soient mis en place, améliorés ou maintenus pour:
+i) identifier les épisodes ou incidents de maladies liées à l’eau ou les
+menaces importantes de tels épisodes ou incidents, y compris ceux
+résul-tant de pollutions de l’eau ou de phénomènes météorologiques
+extrêmes,
 ii) signaler rapidement et clairement ces épisodes, incidents ou menaces
 aux autorités publiques concernées,
 
@@ -705,8 +720,9 @@ b)
 
 aux droits relatifs à l’eau que le droit privé et le droit public garantissent aux
 personnes physiques et morales et aux organismes du secteur public comme
-du secteur privé et aux obligations correspondantes qu’ils leur imposent, ainsi qu’à l’obligation morale qu’ont ces personnes et ces organismes de contribuer à la protection du milieu aquatique et à la conservation des ressources
-en eau.
+du secteur privé et aux obligations correspondantes qu’ils leur imposent,
+ainsi qu’à l’obligation morale qu’ont ces personnes et ces organismes de
+contribuer à la protection du milieu aquatique et à la conservation des ressources en eau.
 
 2. Les Parties s’emploient à faire en sorte que:
 
@@ -724,8 +740,8 @@ les principes de base de la gestion de l’eau, de l’approvisionnement en eau 
 de l’assainissement soient mieux compris par les responsables de la santé
 publique.
 
-Protection et utilisation des cours d'eau transfrontières
-et des lacs internationaux - Prot. sur l’eau et la santé
+Protection et utilisation des cours d’eau transfrontières
+et des lacs internationaux – Prot. sur l’eau et la santé
 
 0.814.201
 
@@ -771,15 +787,18 @@ les mesures visant à promouvoir la sensibilisation du public, la formation
 théorique et pratique, la recherche-développement et l’information conformément à l’art. 9.
 
 2. Chaque Partie veille à ce que les autorités publiques, dans le cadre de la législation nationale, mettent à la disposition du public, dans un délai raisonnable, les
-autres informations relatives à l’application du présent Protocole qui leur sont demandées.
+autres informations relatives à l’application du présent Protocole qui leur sont
+demandées.
 3. Les Parties veillent à ce que le public puisse avoir accès aux informations visées
 au par. 4 de l’art. 7 et au par. 1 du présent article à tout moment raisonnable et puisse
 en prendre connaissance gratuitement, et elles mettent à la disposition des membres
 du public des moyens suffisants pour qu’ils puissent obtenir copie de ces informations contre paiement de frais raisonnables.
-4. Rien dans le présent Protocole n’oblige une autorité publique à publier des informations ou à mettre des informations à la disposition du public si:
+4. Rien dans le présent Protocole n’oblige une autorité publique à publier des
+informations ou à mettre des informations à la disposition du public si:
 a)
 
-l’autorité publique en question n’est pas en possession des informations demandées;
+l’autorité publique en question n’est pas en possession des informations
+demandées;
 13
 
 0.814.201
@@ -794,10 +813,10 @@ trop généraux; ou
 c)
 
 les informations portent sur des documents qui sont en cours d’élaboration
-ou concernent des communications internes des autorités publiques à condition que cette exception soit prévue par le droit interne ou la coutume,
-compte tenu de l’intérêt que la divulgation des informations demandées présenterait pour le public.
+ou concernent des communications internes des autorités publiques à condition que cette exception soit prévue par le droit interne ou la coutume, compte tenu de l’intérêt que la divulgation des informations demandées présenterait pour le public.
 
-5. Rien dans le présent Protocole n’oblige une autorité publique à publier des informations où à mettre des informations à la disposition du public au cas où la
+5. Rien dans le présent Protocole n’oblige une autorité publique à publier des
+informations où à mettre des informations à la disposition du public au cas où la
 divulgation de ces informations aurait des incidences défavorables sur:
 a)
 
@@ -860,8 +879,8 @@ b)
 sur demande, pour mettre en œuvre des plans nationaux et locaux aux fins
 du présent Protocole.
 
-Protection et utilisation des cours d'eau transfrontières
-et des lacs internationaux - Prot. sur l’eau et la santé
+Protection et utilisation des cours d’eau transfrontières
+et des lacs internationaux – Prot. sur l’eau et la santé
 
 Art. 12
 
@@ -886,7 +905,8 @@ la mise en place de systèmes communs ou coordonnés de surveillance et
 d’alerte rapide, de plans d’urgence et de moyens d’intervention dans le cadre
 ou en complément des systèmes nationaux maintenus conformément à
 l’art. 8 pour faire face aux épisodes et incidents de maladies liées à l’eau et
-aux menaces importantes de tels épisodes et incidents, notamment à ceux résultant de pollutions de l’eau ou de phénomènes météorologiques extrêmes;
+aux menaces importantes de tels épisodes et incidents, notamment à ceux
+résultant de pollutions de l’eau ou de phénomènes météorologiques extrêmes;
 
 d)
 
@@ -905,13 +925,16 @@ la notification rapide et claire par les autorités compétentes d’une Partie 
 autorités compétentes des autres Parties susceptibles d’être touchées:
 i) des épisodes et incidents de maladies liées à l’eau et
 ii) des menaces importantes de tels épisodes et incidents
-qui ont été identifiés;
 
 g)
 
+l’échange d’informations sur les moyens efficaces de diffuser auprès du
+public des informations relatives aux maladies liées à l’eau.
+
+qui ont été identifiés;
+
 Art. 13
 
-l’échange d’informations sur les moyens efficaces de diffuser auprès du public des informations relatives aux maladies liées à l’eau.
 Coopération concernant les eaux transfrontières
 
 1. Lorsque des Parties sont riveraines des mêmes eaux transfrontières, indépendamment de leurs autres obligations découlant des art. 11 et 12, elles coopèrent et,
@@ -927,20 +950,22 @@ b)
 
 elles s’efforcent d’établir, avec les autres Parties riveraines des mêmes eaux
 transfrontières, des plans de gestion de l’eau communs ou coordonnés
-conformément à l’al. b) du par. 5 de l’art. 6 ainsi que des systèmes de surveillance et d’alerte rapide et des plans d’urgence conformément au par. 1 de
-15
+conformément à l’al. b) du par. 5 de l’art. 6 ainsi que des systèmes de sur15
 
 0.814.201
 
 Protection de l'équilibre écologique
 
+veillance et d’alerte rapide et des plans d’urgence conformément au par. 1 de
 l’art. 8 pour faire face aux épisodes et incidents de maladies liées à l’eau et
-aux menaces importantes de tels épisodes et incidents, notamment à ceux résultant de pollutions de l’eau ou de phénomènes météorologiques extrêmes;
+aux menaces importantes de tels épisodes et incidents, notamment à ceux
+résultant de pollutions de l’eau ou de phénomènes météorologiques extrêmes;
 c)
 
 elles adaptent, sur une base d’égalité et de réciprocité, leurs accords et autres
 arrangements concernant leurs eaux transfrontières afin d’éliminer toute
-contradiction avec les principes fondamentaux du présent Protocole et de définir leurs relations mutuelles et la conduite à tenir en ce qui concerne les
+contradiction avec les principes fondamentaux du présent Protocole et de
+définir leurs relations mutuelles et la conduite à tenir en ce qui concerne les
 buts du présent Protocole;
 
 d)
@@ -965,7 +990,8 @@ nationaux et locaux en application de la let. b) de l’art. 11, les Parties, en
 a)
 
 l’élaboration de plans de gestion de l’eau dans un contexte transfrontière,
-dans un contexte national et/ou dans un contexte local, et de programmes visant à améliorer l’approvisionnement en eau et l’assainissement;
+dans un contexte national et/ou dans un contexte local, et de programmes
+visant à améliorer l’approvisionnement en eau et l’assainissement;
 
 b)
 
@@ -987,7 +1013,8 @@ l’élaboration de la législation nécessaire pour appuyer l’application du 
 
 f)
 
-la formation théorique et pratique des cadres et du personnel technique indispensables;
+la formation théorique et pratique des cadres et du personnel technique
+indispensables;
 
 g)
 
@@ -1001,18 +1028,17 @@ l’exploitation de réseaux efficaces pour surveiller et évaluer la prestation
 services relatifs à l’eau et leur qualité, et la mise en place de systèmes
 d’information intégrés et de bases de données;
 
+Protection et utilisation des cours d’eau transfrontières
+et des lacs internationaux – Prot. sur l’eau et la santé
+
 i)
-
-l’instauration d’une assurance qualité pour les activités de surveillance, y
-compris en matière de comparabilité interlaboratoires.
-
-Protection et utilisation des cours d'eau transfrontières
-et des lacs internationaux - Prot. sur l’eau et la santé
 
 Art. 15
 
 0.814.201
 
+l’instauration d’une assurance qualité pour les activités de surveillance, y
+compris en matière de comparabilité interlaboratoires.
 Examen du respect des dispositions
 
 Les Parties examinent si les dispositions du présent Protocole sont respectées par les
@@ -1032,7 +1058,8 @@ présent article. Les Parties tiennent une réunion extraordinaire si elles en d
 ainsi lors d’une réunion ordinaire, ou si l’une d’entre elles en fait la demande par
 écrit, sous réserve que cette demande soit appuyée par un tiers au moins des Parties
 dans les six mois qui suivent sa communication à l’ensemble des Parties.
-2. Si possible, les réunions ordinaires des Parties se tiennent à l’occasion des réunions des Parties à la Convention.
+2. Si possible, les réunions ordinaires des Parties se tiennent à l’occasion des
+réunions des Parties à la Convention.
 3. Lors de leurs réunions, les Parties suivent l’application du présent Protocole et,
 en ayant cet objectif présent à l’esprit:
 a)
@@ -1068,20 +1095,20 @@ fixent les modalités de participation d’autres organismes internationaux
 gouvernementaux et non gouvernementaux compétents à toutes les réunions
 et autres activités pertinentes aux fins du présent Protocole;
 
-g)
-
-étudient s’il est nécessaire d’adopter d’autres dispositions concernant l’accès
-à l’information, la participation du public au processus décisionnel et l’accès
-du public à une procédure de recours judiciaire et administratif contre les
-
 17
 
 0.814.201
 
 Protection de l'équilibre écologique
 
+g)
+
+étudient s’il est nécessaire d’adopter d’autres dispositions concernant l’accès
+à l’information, la participation du public au processus décisionnel et l’accès
+du public à une procédure de recours judiciaire et administratif contre les
 décisions relevant du présent Protocole à la lumière de l’expérience acquise
 en la matière dans d’autres instances internationales;
+
 h)
 
 établissent un programme de travail, y compris des projets à exécuter
@@ -1124,12 +1151,14 @@ application des dispositions du présent Protocole;
 
 c)
 
-ils s’acquittent des autres fonctions que la Réunion des Parties peut leur assigner en fonction des ressources disponibles.
+ils s’acquittent des autres fonctions que la Réunion des Parties peut leur
+assigner en fonction des ressources disponibles.
 
 2. Le Secrétaire exécutif de la Commission économique pour l’Europe et le Directeur régional du Bureau régional de l’Europe de l’Organisation mondiale de la santé:
 a)
 
-arrêtent, dans un mémorandum d’accord, les modalités de répartition des tâches et informent la Réunion des Parties en conséquence;
+arrêtent, dans un mémorandum d’accord, les modalités de répartition des
+tâches et informent la Réunion des Parties en conséquence;
 
 b)
 
@@ -1143,16 +1172,17 @@ Amendements au Protocole
 1. Toute Partie peut proposer des amendements au présent Protocole.
 2. Les propositions d’amendements au présent Protocole sont examinées lors d’une
 réunion des Parties.
-3. Le texte de toute proposition d’amendement au présent Protocole est soumis par
-écrit au secrétariat, qui le communique à toutes les Parties quatre-vingt-dix jours au
-moins avant la réunion au cours de laquelle l’amendement est proposé pour adoption.
+
 18
 
-Protection et utilisation des cours d'eau transfrontières
-et des lacs internationaux - Prot. sur l’eau et la santé
+Protection et utilisation des cours d’eau transfrontières
+et des lacs internationaux – Prot. sur l’eau et la santé
 
 0.814.201
 
+3. Le texte de toute proposition d’amendement au présent Protocole est soumis par
+écrit au secrétariat, qui le communique à toutes les Parties quatre-vingt-dix jours au
+moins avant la réunion au cours de laquelle l’amendement est proposé pour adoption.
 4. Tout amendement au présent Protocole est adopté par consensus par les représentants des Parties présents à la réunion. L’amendement adopté est communiqué par le
 secrétariat au Dépositaire, qui le distribue à toutes les Parties pour acceptation.
 L’amendement entre en vigueur à l’égard des Parties qui l’ont accepté le quatrevingt-dixième jour qui suit la date à laquelle les deux tiers d’entre elles ont déposé
@@ -1196,19 +1226,18 @@ dans tout autre cas, la soumission du différend à la Cour internationale de
 Justice, à moins que les Parties ne conviennent de recourir à l’arbitrage ou à
 un autre mode de règlement des différends.
 
+19
+
+0.814.201
 Art. 21
+
+Protection de l'équilibre écologique
 
 Signature
 
 Le présent Protocole est ouvert à la signature des Etats membres de la Commission
 économique pour l’Europe, des Etats membres du Comité régional de l’Europe de
 l’Organisation mondiale de la santé, des Etats dotés du statut consultatif auprès de la
-19
-
-0.814.201
-
-Protection de l'équilibre écologique
-
 Commission économique pour l’Europe en vertu du par. 8 de la résolution 36 (IV)
 du Conseil économique et social du 28 mars 1947, et des organisations d’intégration
 économique régionale constituées par des Etats souverains, membres de la Commission économique pour l’Europe ou membres du Comité régional de l’Europe de
@@ -1246,16 +1275,18 @@ d’adhésion.
 2. Aux fins du par. 1 du présent article, l’instrument déposé par une organisation
 d’intégration économique régionale ne s’ajoute pas à ceux qui sont déposés par les
 Etats membres de cette organisation.
-3. A l’égard de chaque Etat ou organisation visé à l’art. 21 qui ratifie, accepte ou
-approuve le présent Protocole ou y adhère après le dépôt du seizième instrument de
-ratification, d’acceptation, d’approbation ou d’adhésion, le Protocole entre en vigueur le quatre-vingt-dixième jour qui suit la date du dépôt par cet Etat ou organisation de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
+
 20
+
+Protection et utilisation des cours d’eau transfrontières
+et des lacs internationaux – Prot. sur l’eau et la santé
 
 0.814.201
 
-Protection et utilisation des cours d'eau transfrontières
-et des lacs internationaux - Prot. sur l’eau et la santé
-
+3. A l’égard de chaque Etat ou organisation visé à l’art. 21 qui ratifie, accepte ou
+approuve le présent Protocole ou y adhère après le dépôt du seizième instrument de
+ratification, d’acceptation, d’approbation ou d’adhésion, le Protocole entre en
+vigueur le quatre-vingt-dixième jour qui suit la date du dépôt par cet Etat ou organisation de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 Art. 24
 
 Dénonciation
@@ -1280,37 +1311,25 @@ En foi de quoi, les soussignés, à ce dûment autorisés, ont signé le présen
 Fait à Londres, le dix-sept juin mil neuf cent quatre-vingt-dix-neuf.
 (Suivent les signatures)
 
-Champ d’application le 25 janvier 2007
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Albanie
-
-8 mars
-
-Entrée en vigueur
-
-2002
-
-4 août
-
-2005
 21
 
 0.814.201
 
 Protection de l'équilibre écologique
 
+Champ d’application le 10 août 20107
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Albanie
+Allemagne
 Azerbaïdjan
+Bélarus
 Belgique
 Croatie
+Espagne
 Estonie
 Finlande
 France
@@ -1320,6 +1339,7 @@ Lituanie
 Luxembourg
 Moldova
 Norvège
+Pays-Bas
 Portugal
 République tchèque
 Roumanie
@@ -1328,9 +1348,13 @@ Slovaquie
 Suisse
 Ukraine
 
+8 mars
+15 janvier
 9 janvier
+22 avril
 29 juin
 28 juillet
+24 septembre
 9 septembre
 3 mars
 6 mai
@@ -1340,6 +1364,7 @@ Ukraine
 4 octobre
 16 septembre
 6 janvier
+25 juin
 6 septembre
 15 novembre
 5 janvier
@@ -1348,13 +1373,19 @@ Ukraine
 27 octobre
 26 septembre
 
+7
+
 22
 
 Entrée en vigueur
 
+2002
+2007
 2003 A
+2009 A
 2004
 2006
+2009
 2003
 2005
 2005
@@ -1364,6 +1395,7 @@ Entrée en vigueur
 2001
 2005
 2004
+2009
 2006
 2001
 2001
@@ -1373,8 +1405,12 @@ Entrée en vigueur
 2003
 
 4 août
+15 avril
+4 août
+21 juillet
 4 août
 26 octobre
+23 décembre
 4 août
 4 août
 4 août
@@ -1384,6 +1420,7 @@ Entrée en vigueur
 4 août
 15 décembre
 4 août
+23 septembre
 5 décembre
 4 août
 4 août
@@ -1393,8 +1430,12 @@ Entrée en vigueur
 4 août
 
 2005
+2007
+2005
+2009
 2005
 2006
+2009
 2005
 2005
 2005
@@ -1404,6 +1445,7 @@ Entrée en vigueur
 2005
 2005
 2005
+2009
 2006
 2005
 2005
@@ -1411,3 +1453,7 @@ Entrée en vigueur
 2005
 2007
 2005
+
+RO 2007 1298 et 2010 3615.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
