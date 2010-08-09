@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Übereinkommen vom 17. März 1992 zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen (mit Anhängen)"
 lang: "de"
-version: "2004-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20040616/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20040616-de-pdf-a.pdf"
+version: "2010-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20100810/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20100810-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 23. Mai 1995
 In Kraft getreten für die Schweiz am 6. Oktober 1996
 
-(Stand am 31. August 2004)
+(Stand am 10. August 2010)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens,
@@ -33,8 +33,7 @@ und internationaler Seen auf die Umwelt, auf die Volkswirtschaften und das Wohle
 Commission for Europe, ECE),
 in der Betonung der Notwendigkeit, verstärkte nationale und internationale Massnahmen zur Vermeidung, Kontrolle und Verringerung der Abgabe von gefährlichen
 Stoffen in die Umwelt von Gewässern und zur Bekämpfung der Eutrophierung und
-Ansäuerung sowie der Verschmutzung der Meeresumwelt, insbesondere der
-Küstengebiete vom Lande aus, durchzuführen,
+Ansäuerung sowie der Verschmutzung der Meeresumwelt, insbesondere der Küstengebiete vom Lande aus, durchzuführen,
 in lobender Anerkennung der bereits von den ECE-Regierungen unternommenen
 Anstrengungen zur Stärkung der Zusammenarbeit sowohl auf bilateraler als auch auf
 multilateraler Ebene im Hinblick auf die Vermeidung, Kontrolle und Verringerung
@@ -102,7 +101,7 @@ Wasser, Klima, Landschaft und geschichtliche Denkmäler oder andere natürliche 
 Ausserdem zählt hierzu die Einwirkung auf das kulturelle Erbe oder sozioökonomische Bedingungen, die sich aus Änderungen dieser Faktoren ergeben;
 
 Schutz und Nutzung grenzüberschreitender Wasserläufe
-und internationaler Seen
+und internationaler Seen. Übereink.
 
 0.814.20
 
@@ -131,7 +130,10 @@ zu diesem Übereinkommen enthalten).
 
 Teil I:
 Bestimmungen für alle Vertragsparteien
-Art. 2 Allgemeine Bestimmungen
+Art. 2
+
+Allgemeine Bestimmungen
+
 1. Die Vertragsparteien ergreifen alle geeigneten Massnahmen, um jede grenzüberschreitende Beeinträchtigung zu vermeiden, zu kontrollieren und zu verringern.
 2. Die Vertragsparteien ergreifen insbesondere alle geeigneten Massnahmen, um
 a)
@@ -146,8 +148,9 @@ Schutzes der Wasserressourcen und der Umwelt genutzt werden;
 
 c)
 
-sicherzustellen, dass grenzüberschreitende Gewässer auf vernünftige und gerechte Weise genutzt werden, wobei ihr grenzüberschreitender Charakter im
-Falle von Tätigkeiten, die grenzüberschreitende Beeinträchtigungen verursachen oder wahrscheinlich verursachen, besonders berücksichtigt wird;
+sicherzustellen, dass grenzüberschreitende Gewässer auf vernünftige und
+gerechte Weise genutzt werden, wobei ihr grenzüberschreitender Charakter
+im Falle von Tätigkeiten, die grenzüberschreitende Beeinträchtigungen verursachen oder wahrscheinlich verursachen, besonders berücksichtigt wird;
 
 d)
 
@@ -169,8 +172,12 @@ Massnahmen ergreifen, lassen sie sich von folgenden Grundsätzen leiten:
 a)
 
 dem Vorsorgeprinzip, wonach Massnahmen zur Vermeidung möglicher
-grenzüberschreitender Beeinträchtigungen durch die Freisetzung gefährlicher Stoffe nicht deshalb zeitlich verzögert werden dürfen, weil für den
-kausalen Zusammenhang zwischen diesen Stoffen und der möglichen grenzüberschreitenden Beeinträchtigung noch keine abschliessenden wissenschaftlichen Beweise vorhanden sind;
+grenzüberschreitender Beeinträchtigungen durch die Freisetzung gefährlicher Stoffe nicht deshalb zeitlich verzögert werden dürfen, weil für den kausalen Zusammenhang zwischen diesen Stoffen und der möglichen grenzüberschreitenden
+Beeinträchtigung
+noch
+keine
+abschliessenden
+wissenschaftlichen Beweise vorhanden sind;
 
 b)
 
@@ -183,14 +190,13 @@ Wasserressourcen sind so zu bewirtschaften, dass der Bedarf der heutigen
 Generation gedeckt werden kann, ohne dass die Möglichkeit zukünftiger
 Generationen, ihren Eigenbedarf zu decken, beeinträchtigt wird.
 
-6. Die Anrainerstaaten arbeiten insbesondere durch bilaterale und multilaterale Abkommen auf der Grundlage der Gleichberechtigung und Gegenseitigkeit zusammen,
-um abgestimmte Massnahmen, Programme und Strategien für die entsprechenden
-Einzugsgebiete oder Teile dieser Einzugsgebiete zu entwickeln, wobei die Vermeidung, Kontrolle und Verringerung grenzüberschreitender Beeinträchtigungen und
-der Schutz der Umwelt der grenzüberschreitenden Gewässer oder aber der Umwelt,
-die durch solche Gewässer beeinflusst wird, einschliesslich der Meeresumwelt, zum
-Ziel gesetzt werden.
-7. Die Anwendung dieses Übereinkommens darf nicht zu einer Verschlechterung der
-Umweltbedingungen oder zu einem Anstieg der grenzüberschreitenden Beeinträchtigungen führen.
+6. Die Anrainerstaaten arbeiten insbesondere durch bilaterale und multilaterale
+Abkommen auf der Grundlage der Gleichberechtigung und Gegenseitigkeit zusammen, um abgestimmte Massnahmen, Programme und Strategien für die entsprechenden Einzugsgebiete oder Teile dieser Einzugsgebiete zu entwickeln, wobei die
+Vermeidung, Kontrolle und Verringerung grenzüberschreitender Beeinträchtigungen
+und der Schutz der Umwelt der grenzüberschreitenden Gewässer oder aber der
+Umwelt, die durch solche Gewässer beeinflusst wird, einschliesslich der Meeresumwelt, zum Ziel gesetzt werden.
+7. Die Anwendung dieses Übereinkommens darf nicht zu einer Verschlechterung
+der Umweltbedingungen oder zu einem Anstieg der grenzüberschreitenden Beeinträchtigungen führen.
 8. Die Bestimmungen dieses Übereinkommens beeinträchtigen nicht das Recht von
 Vertragsparteien, entweder einzeln oder gemeinsam strengere als in diesem Übereinkommen festgelegte Massnahmen anzunehmen und umzusetzen.
 Art. 3
@@ -204,8 +210,8 @@ und bringen sie miteinander in Einklang, um unter anderem sicherzustellen, dass:
 
 a)
 
-die Emission von Schadstoffen durch die Anwendung unter anderem von abfallarmer oder abfallfreier Technologie an der Quelle vermieden, kontrolliert
-und verringert wird;
+die Emission von Schadstoffen durch die Anwendung unter anderem von
+abfallarmer oder abfallfreier Technologie an der Quelle vermieden, kontrolliert und verringert wird;
 
 b)
 
@@ -214,23 +220,26 @@ geschützt werden, indem Abwassereinleitungen vorher durch die zuständigen nati
 Einleitungen überwacht und kontrolliert werden;
 
 Schutz und Nutzung grenzüberschreitender Wasserläufe
-und internationaler Seen
+und internationaler Seen. Übereink.
 
 0.814.20
 
 c)
 
 die in den Genehmigungen angegebenen Grenzen für Abwassereinleitungen
-auf der Grundlage der besten verfügbaren Technologie für die Einleitung gefährlicher Stoffe gesetzt werden;
+auf der Grundlage der besten verfügbaren Technologie für die Einleitung
+gefährlicher Stoffe gesetzt werden;
 
 d)
 
 strengere Bestimmungen, die in Einzelfällen sogar zu einem Verbot führen
-können, eingehalten werden müssen, wenn die Güte des Gewässers, in welches die Schadstoffe eingeleitet werden sollen, oder das Ökosystem dies erfordert;
+können, eingehalten werden müssen, wenn die Güte des Gewässers, in welches die Schadstoffe eingeleitet werden sollen, oder das Ökosystem dies
+erfordert;
 
 e)
 
-zumindest und, wenn notwendig, Schritt für Schritt, biologische Behandlungsverfahren oder gleichwertige Verfahren auf städtisches Abwasser angewandt werden;
+zumindest und, wenn notwendig, Schritt für Schritt, biologische Behandlungsverfahren oder gleichwertige Verfahren auf städtisches Abwasser
+angewandt werden;
 
 f)
 
@@ -250,7 +259,10 @@ Umweltverträglichkeitsprüfungen und andere Arten von Prüfungen angewandt werd
 
 i)
 
-eine dauerhafte Wasserressourcenbewirtschaftung, einschliesslich der Anwendung eines ökosystemaren Ansatzes gefördert wird;
+eine dauerhafte Wasserressourcenbewirtschaftung, einschliesslich
+Anwendung eines ökosystemaren Ansatzes gefördert wird;
+
+der
 
 j)
 
@@ -265,11 +277,13 @@ l)
 die Gefahr der Verschmutzung durch Unfälle auf ein Minimum reduziert
 wird.
 
-2. Zu diesem Zweck setzt jede Vertragspartei Emissionsgrenzwerte für die Einleitung aus Punktquellen in Oberflächengewässer auf der Grundlage der besten verfügbaren Technologie fest, welche speziell auf einzelne Industriebereiche oder Industrien, aus denen gefährliche Stoffe stammen, anwendbar sind. Zu den geeigneten
-und in Absatz 1 dieses Artikels genannten Massnahmen zur Vermeidung, Kontrolle
-und Verringerung des Eintrags gefährlicher Stoffe aus Punktquellen und diffusen
-Quellen ins Wasser kann unter anderem das vollständige oder teilweise Verbot der
-Produktion oder Verwendung solcher Stoffe zählen. Bereits vorhandene Listen solcher Industriebereiche oder Industrien und solcher gefährlicher Stoffe in internationalen Übereinkommen oder Regelungen, die im Anwendungsbereich dieses Übereinkommens gelten, werden berücksichtigt.
+2. Zu diesem Zweck setzt jede Vertragspartei Emissionsgrenzwerte für die Einleitung aus Punktquellen in Oberflächengewässer auf der Grundlage der besten verfügbaren Technologie fest, welche speziell auf einzelne Industriebereiche oder
+Industrien, aus denen gefährliche Stoffe stammen, anwendbar sind. Zu den geeigneten und in Absatz 1 dieses Artikels genannten Massnahmen zur Vermeidung, Kontrolle und Verringerung des Eintrags gefährlicher Stoffe aus Punktquellen und
+diffusen Quellen ins Wasser kann unter anderem das vollständige oder teilweise
+Verbot der Produktion oder Verwendung solcher Stoffe zählen. Bereits vorhandene
+Listen solcher Industriebereiche oder Industrien und solcher gefährlicher Stoffe in
+internationalen Übereinkommen oder Regelungen, die im Anwendungsbereich
+dieses Übereinkommens gelten, werden berücksichtigt.
 3. Ausserdem legt jede Vertragspartei soweit angemessen, Wasserqualitätsziele fest
 und nimmt Wasserqualitätskriterien zum Zweck der Vermeidung, Kontrolle und
 Verringerung grenzüberschreitender Beeinträchtigungen an. Allgemeine Leitlinien
@@ -292,8 +306,8 @@ Art. 5
 Forschung und Entwicklung
 
 Die Vertragsparteien arbeiten in Forschung und Entwicklung zur Herstellung effektiver Techniken zur Vermeidung, Kontrolle und Verringerung grenzüberschreitender
-Beeinträchtigungen zusammen. Zu diesem Zweck bemühen sich die Vertragsparteien auf bilateraler und/oder multilateraler Basis und unter Berücksichtigung der
-in diesbezüglichen internationalen Foren durchgeführten Forschungsarbeiten, gegebenenfalls spezifische Forschungsprogramme unter anderem mit folgendem Inhalt
+Beeinträchtigungen zusammen. Zu diesem Zweck bemühen sich die Vertragsparteien auf bilateraler und/oder multilateraler Basis und unter Berücksichtigung der in
+diesbezüglichen internationalen Foren durchgeführten Forschungsarbeiten, gegebenenfalls spezifische Forschungsprogramme unter anderem mit folgendem Inhalt
 einzuleiten oder zu verstärken:
 a)
 
@@ -340,7 +354,7 @@ enthalten sind.
 6
 
 Schutz und Nutzung grenzüberschreitender Wasserläufe
-und internationaler Seen
+und internationaler Seen. Übereink.
 
 Art. 7
 
@@ -357,7 +371,8 @@ Schutz von Informationen
 Die Bestimmungen dieses Übereinkommens wirken sich nicht auf die Rechte oder
 die Pflichten von Vertragsparteien aus, die ihnen aufgrund ihres nationalen Rechtssystems und geltender überregionaler Regeln zum Schutz von Informationen, die
 unter die Pflicht zur Geheimhaltung industrieller und kommerzieller Kenntnisse
-fallen, einschliesslich des geistigen Eigentums oder der nationalen Sicherheit erwachsen.
+fallen, einschliesslich des geistigen Eigentums oder der nationalen Sicherheit
+erwachsen.
 
 Teil II:
 Vorschriften für die Anrainerstaaten
@@ -365,13 +380,13 @@ Art. 9
 
 Bilaterale und multilaterale Zusammenarbeit
 
-1. Die Anrainerstaaten gehen auf der Grundlage der Gleichberechtigung und Gegenseitigkeit bilaterale oder multilaterale Abkommen oder andere Vereinbarungen ein,
-soweit diese noch nicht bestehen, oder passen, soweit notwendig, bereits vorhandene
-Abkommen oder Vereinbarungen dahingehend an, dass Widersprüche zu den
-Grundprinzipien dieses Übereinkommens ausgeräumt werden, um so ihre gegenseitigen Beziehungen und ihr Verhalten in bezug auf die Vermeidung, Kontrolle und
-Verringerung grenzüberschreitender Beeinträchtigungen festzulegen. Die Anrainerstaaten legen das Einzugsgebiet oder Teile dieses Einzugsgebietes, in welchem die
-Zusammenarbeit stattfinden soll, fest. Diese Abkommen oder Vereinbarungen
-umfassen die diesbezüglichen und durch dieses Übereinkommen abgedeckten Themen sowie alle weiteren Bereiche, in welchen die Anrainerstaaten eine Zusammenarbeit für notwendig halten.
+1. Die Anrainerstaaten gehen auf der Grundlage der Gleichberechtigung und
+Gegenseitigkeit bilaterale oder multilaterale Abkommen oder andere Vereinbarungen ein, soweit diese noch nicht bestehen, oder passen, soweit notwendig, bereits
+vorhandene Abkommen oder Vereinbarungen dahingehend an, dass Widersprüche
+zu den Grundprinzipien dieses Übereinkommens ausgeräumt werden, um so ihre
+gegenseitigen Beziehungen und ihr Verhalten in bezug auf die Vermeidung, Kontrolle und Verringerung grenzüberschreitender Beeinträchtigungen festzulegen. Die
+Anrainerstaaten legen das Einzugsgebiet oder Teile dieses Einzugsgebietes, in welchem die Zusammenarbeit stattfinden soll, fest. Diese Abkommen oder Vereinbarungen umfassen die diesbezüglichen und durch dieses Übereinkommen abgedeckten Themen sowie alle weiteren Bereiche, in welchen die Anrainerstaaten eine
+Zusammenarbeit für notwendig halten.
 2. Die in Absatz 1 dieses Artikels erwähnten Abkommen und Vereinbarungen sehen
 die Einrichtung gemeinsamer Gremien vor. Die Aufgabe dieser gemeinsamen Gremien umfasst unter anderem und unbeschadet diesbezüglich bereits vorhandener
 Abkommen oder Vereinbarungen folgende Teilaufgaben:
@@ -406,7 +421,8 @@ Vorschlag diesbezüglicher Massnahmen zur Aufrechterhaltung und gegebenenfalls V
 
 f)
 
-Entwicklung abgestimmter Aktionsprogramme zur Verringerung des Eintrags von Schadstoffen sowohl aus Punktquellen (z. B. städtischen und industriellen Quellen) als auch aus diffusen Quellen (insbesondere aus der
+Entwicklung abgestimmter Aktionsprogramme zur Verringerung des Eintrags von Schadstoffen sowohl aus Punktquellen (z. B. städtischen und
+industriellen Quellen) als auch aus diffusen Quellen (insbesondere aus der
 Landwirtschaft);
 
 g)
@@ -450,7 +466,7 @@ Bestimmungen dieses Übereinkommens beziehen. Jede Beratung wird, soweit
 8
 
 Schutz und Nutzung grenzüberschreitender Wasserläufe
-und internationaler Seen
+und internationaler Seen. Übereink.
 
 0.814.20
 
@@ -480,7 +496,8 @@ Art. 13
 
 Austausch von Informationen zwischen Anrainerstaaten
 
-1. Die Anrainerstaaten tauschen im Rahmen diesbezüglicher Abkommen oder anderer Vereinbarungen nach Artikel 9 dieses Übereinkommens Daten aus, die mit
+1. Die Anrainerstaaten tauschen im Rahmen diesbezüglicher Abkommen oder
+anderer Vereinbarungen nach Artikel 9 dieses Übereinkommens Daten aus, die mit
 vertretbarem Aufwand verfügbar gemacht werden können und die sich unter anderem auf folgende Punkte beziehen:
 a)
 
@@ -508,11 +525,12 @@ Schutz des ökologischen Gleichgewichts
 von der zuständigen Behörde oder dem zuständigen Gremium ausgestellte
 Genehmigungen oder aufgestellte Regelungen für die Abwassereinleitungen.
 
-2. Zur Harmonisierung ihrer Emissionsgrenzwerte tauschen die Anrainerstaaten Informationen über ihre nationalen Regelungen aus.
-3. Wenn ein Anrainerstaat von einem anderen Anrainerstaat darum gebeten wird, nicht
-zur Verfügung stehende Daten oder Informationen zur Verfügung zu stellen, so hat
-sich der erstgenannte Anrainerstaat darum zu bemühen, diesem Ersuchen nachzukommen. Hierbei kann er jedoch die Bedingung aufstellen, dass der um die Informationen
-ersuchende Staat einen angemessenen Teil der Kosten für die Sammlung und gegebenenfalls die Verarbeitung solcher Daten und Informationen übernimmt.
+2. Zur Harmonisierung ihrer Emissionsgrenzwerte tauschen die Anrainerstaaten
+Informationen über ihre nationalen Regelungen aus.
+3. Wenn ein Anrainerstaat von einem anderen Anrainerstaat darum gebeten wird,
+nicht zur Verfügung stehende Daten oder Informationen zur Verfügung zu stellen, so
+hat sich der erstgenannte Anrainerstaat darum zu bemühen, diesem Ersuchen nachzukommen. Hierbei kann er jedoch die Bedingung aufstellen, dass der um die Informationen ersuchende Staat einen angemessenen Teil der Kosten für die Sammlung und
+gegebenenfalls die Verarbeitung solcher Daten und Informationen übernimmt.
 4. Zum Zwecke der Umsetzung dieses Übereinkommens erleichtern die Anrainerstaaten den Austausch der besten verfügbaren Technologie, insbesondere durch die
 Förderung folgender Aktivitäten: den kommerziellen Austausch verfügbarer Technologie, direkte industrielle Kontakte und Zusammenarbeit einschliesslich Joint
 Ventures, den Austausch von Informationen und Erfahrung und die Bereitstellung
@@ -527,8 +545,8 @@ durch welche grenzüberschreitende Beeinträchtigungen hervorgerufen werden
 könnten. Die Anrainerstaaten stellen gegebenenfalls abgestimmte oder gemeinsame
 Kommunikations-, Warn- und Alarmsysteme auf und betreiben diese, um so Informationen zu erhalten und zu übermitteln. Diese Systeme werden auf der Grundlage
 kompatibler Datenübertragungs- und -verarbeitungsverfahren sowie entsprechender
-Einrichtungen durchgeführt, auf welche sich die Anrainerstaaten einigen. Die Anrainerstaaten informieren einander über die für diesen Zweck zuständigen Behörden
-oder Kontaktadressen.
+Einrichtungen durchgeführt, auf welche sich die Anrainerstaaten einigen. Die
+Anrainerstaaten informieren einander über die für diesen Zweck zuständigen Behörden oder Kontaktadressen.
 Art. 15
 
 Gegenseitige Hilfeleistung
@@ -553,7 +571,7 @@ Partei zu stellen sind, einschliesslich gegebenenfalls der Erleichterung von
 Grenzformalitäten;
 
 Schutz und Nutzung grenzüberschreitender Wasserläufe
-und internationaler Seen
+und internationaler Seen. Übereink.
 
 0.814.20
 
@@ -606,9 +624,6 @@ regelmässige Tagungen abgehalten. Die Vertragsparteien treffen zu einer aussero
 beschliessen oder wenn eine Vertragspartei dies schriftlich erbeten hat, vorausgesetzt, diese Vertragspartei hat ihren Wunsch innerhalb von sechs Monaten allen
 Vertragsparteien mitgeteilt und dieser wird von mindestens einem Drittel der Vertragsparteien unterstützt.
 2. Auf ihren Tagungen überprüfen die Vertragsparteien laufend die Umsetzung dieses Übereinkommens und aus diesem Grund
-a)
-
-überprüfen sie die Verfahren und methodischen Ansätze der Vertragsparteien zum Schutz und zur Nutzung grenzüberschreitender Gewässer in bezug
 
 11
 
@@ -616,17 +631,23 @@ a)
 
 Schutz des ökologischen Gleichgewichts
 
+a)
+
+überprüfen sie die Verfahren und methodischen Ansätze der Vertragsparteien zum Schutz und zur Nutzung grenzüberschreitender Gewässer in bezug
 auf die weitere Verbesserung des Schutzes und der Nutzung der grenzüberschreitenden Gewässer;
+
 b)
 
-tauschen sie Informationen aus über die im Zusammenhang mit dem Abschluss und der Umsetzung bilateraler und multilateraler Abkommen oder
+tauschen sie Informationen aus über die im Zusammenhang mit dem
+Abschluss und der Umsetzung bilateraler und multilateraler Abkommen oder
 anderer Vereinbarungen zum Schutz und zur Nutzung grenzüberschreitender
 Gewässer, bezüglich deren eine oder mehrere Vertragsparteien Anrainerstaaten sind, gesammelte Erfahrung;
 
 c)
 
 erbitten sie gegebenenfalls die Dienste der diesbezüglichen ECE-Gremien
-sowie anderer zuständiger internationaler Gremien und fachlicher Ausschüsse bei allen Aspekten im Zusammenhang mit der Erfüllung des Zwecks dieses Übereinkommens;
+sowie anderer zuständiger internationaler Gremien und fachlicher Ausschüsse bei allen Aspekten im Zusammenhang mit der Erfüllung des Zwecks
+dieses Übereinkommens;
 
 d)
 
@@ -681,7 +702,7 @@ Die Anhänge zu diesem Übereinkommen bilden einen Bestandteil dieses Übereinko
 12
 
 Schutz und Nutzung grenzüberschreitender Wasserläufe
-und internationaler Seen
+und internationaler Seen. Übereink.
 
 Art. 21
 
@@ -692,24 +713,21 @@ Art. 21
 1. Jede Vertragspartei kann Änderungen dieses Übereinkommens vorschlagen.
 2. Vorschläge für Änderungen dieses Übereinkommens werden während einer
 Tagung der Vertragsparteien geprüft.
-3. Der Wortlaut jeder vorgeschlagenen Änderung dieses Übereinkommens wird dem
-Exekutivsekretär der Wirtschaftskommission für Europa schriftlich vorgelegt, welcher ihn allen Vertragsparteien spätestens 90 Tage vor der Tagung, auf welcher er
-zur Annahme vorgeschlagen wird, mitteilt.
-4. Eine Änderung des vorliegenden Übereinkommens wird im Konsens der Vertreter
-der auf dieser Vertragsparteientagung anwesenden Vertragsparteien angenommen
-und tritt für die Vertragsparteien, welche sie angenommen haben, am neunzigsten
-Tag nach dem Tag in Kraft, an welchem zwei Drittel dieser Vertragsparteien ihre
-Urkunde über die Annahme der Änderung beim Depositar hinterlegt haben. Für jede
-andere Vertragspartei tritt die Änderung am neunzigsten Tag nach dem Tag in Kraft,
-an welchem diese Vertragspartei ihre Urkunde über die Annahme der Änderung
-hinterlegt hat.
+3. Der Wortlaut jeder vorgeschlagenen Änderung dieses Übereinkommens wird
+dem Exekutivsekretär der Wirtschaftskommission für Europa schriftlich vorgelegt,
+welcher ihn allen Vertragsparteien spätestens 90 Tage vor der Tagung, auf welcher
+er zur Annahme vorgeschlagen wird, mitteilt.
+4. Eine Änderung des vorliegenden Übereinkommens wird im Konsens der Vertreter der auf dieser Vertragsparteientagung anwesenden Vertragsparteien angenommen und tritt für die Vertragsparteien, welche sie angenommen haben, am neunzigsten Tag nach dem Tag in Kraft, an welchem zwei Drittel dieser Vertragsparteien
+ihre Urkunde über die Annahme der Änderung beim Depositar hinterlegt haben. Für
+jede andere Vertragspartei tritt die Änderung am neunzigsten Tag nach dem Tag in
+Kraft, an welchem diese Vertragspartei ihre Urkunde über die Annahme der Änderung hinterlegt hat.
 Art. 22
 
 Beilegung von Streitigkeiten
 
-1. Wenn sich zwischen zwei oder mehreren Parteien über die Auslegung oder Anwendung dieses Übereinkommens eine Streitigkeit ergibt, so bemühen sie sich durch
-Verhandlung oder durch eine andere Möglichkeit der Streitschlichtung, welche den
-Streitparteien annehmbar erscheint, eine Lösung herbeizuführen.
+1. Wenn sich zwischen zwei oder mehreren Parteien über die Auslegung oder
+Anwendung dieses Übereinkommens eine Streitigkeit ergibt, so bemühen sie sich
+durch Verhandlung oder durch eine andere Möglichkeit der Streitschlichtung, welche den Streitparteien annehmbar erscheint, eine Lösung herbeizuführen.
 2. Bei Unterzeichnung, Ratifikation, Annahme, Genehmigung oder Beitritt zu diesem Übereinkommen oder zu jedem späteren Zeitpunkt kann eine Vertragspartei
 dem Depositar schriftlich erklären, dass sie für eine nicht nach Absatz 1 dieses Artikels beigelegte Streitigkeit eine oder beide der folgenden Möglichkeiten der Streitschlichtung als verpflichtend in bezug auf jede andere Vertragspartei ansieht, welche
 dieselbe Verpflichtung eingeht:
@@ -738,8 +756,8 @@ Wirtschaftskommission für Europa beratenden Status haben. Dies gilt auch für
 
 Schutz des ökologischen Gleichgewichts
 
-Organisationen zur regionalen Wirtschaftsintegration, die sich aus souveränen
-Mitgliedstaaten der Wirtschaftskommission für Europa zusammensetzen und welchen diese Mitgliedstaaten die Zuständigkeit für Angelegenheiten im Rahmen dieses
+Organisationen zur regionalen Wirtschaftsintegration, die sich aus souveränen Mitgliedstaaten der Wirtschaftskommission für Europa zusammensetzen und welchen
+diese Mitgliedstaaten die Zuständigkeit für Angelegenheiten im Rahmen dieses
 Übereinkommens, einschliesslich der Ermächtigung zum Abschluss von Verträgen
 über diese Angelegenheiten, übertragen haben.
 Art. 24
@@ -752,8 +770,8 @@ Art. 25
 
 Ratifikation, Annahme, Genehmigung und Beitritt
 
-1. Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung der
-Unterzeichnerstaaten und Organisationen zur regionalen Wirtschaftsintegration.
+1. Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung
+der Unterzeichnerstaaten und Organisationen zur regionalen Wirtschaftsintegration.
 2. Dieses Übereinkommen liegt zum Beitritt für die in Artikel 23 genannten Staaten
 und Organisationen auf.
 3. Jede in Artikel 23 genannte Organisation, die Vertragspartei dieses Übereinkommens wird, ohne dass einer ihrer Mitgliedstaaten Vertragspartei ist, unterliegt
@@ -761,11 +779,10 @@ allen Verpflichtungen aus diesem Übereinkommen. In den Fällen, in denen ein od
 mehrere Mitgliedstaaten dieser Organisation Vertragsparteien dieses Übereinkommens sind, entscheiden die Organisation und ihre Mitgliedstaaten über ihre jeweilige
 Verantwortlichkeit für die Erfüllung ihrer Verpflichtungen aus diesem Übereinkommen. In solchen Fällen sind die Organisation und die Mitgliedstaaten nicht dazu
 berechtigt, ihre Rechte nach diesem Übereinkommen gleichzeitig auszuüben.
-4. In ihren Ratifizierungs-, Annahme-, Genehmigungs- oder Beitrittsurkunden geben
-die in Artikel 23 genannten Organisationen zur regionalen Wirtschaftsintegration
-den Umfang ihrer Zuständigkeit in bezug auf Angelegenheiten an, die durch dieses
-Übereinkommen geregelt werden. Diese Organisationen informieren den Depositar
-auch über jede wesentliche Veränderung im Umfang ihrer Zuständigkeit.
+4. In ihren Ratifizierungs-, Annahme-, Genehmigungs- oder Beitrittsurkunden
+geben die in Artikel 23 genannten Organisationen zur regionalen Wirtschaftsintegration den Umfang ihrer Zuständigkeit in bezug auf Angelegenheiten an, die durch
+dieses Übereinkommen geregelt werden. Diese Organisationen informieren den
+Depositar auch über jede wesentliche Veränderung im Umfang ihrer Zuständigkeit.
 Art. 26
 
 Inkrafttreten
@@ -777,12 +794,12 @@ in Kraft.
 regionalen Wirtschaftsintegration hinterlegte Urkunde nicht zusätzlich zu den von
 den Mitgliedstaaten dieser Organisation hinterlegten Urkunden.
 3. Für jeden in Artikel 23 bezeichneten Staat oder für jede dort genannte Organisation, von denen dieses Übereinkommen nach Hinterlegung der sechzehnten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde ratifiziert, angenommen
-oder genehmigt wird oder die diesem beitreten, tritt das Übereinkommen am neunzigsten Tag nach dem Tag der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch einen Staat oder eine solche Organisation
-in Kraft.
+oder genehmigt wird oder die diesem beitreten, tritt das Übereinkommen am neunzigsten Tag nach dem Tag der Hinterlegung seiner Ratifikations-, Annahme-,
+Genehmigungs- oder Beitrittsurkunde durch einen Staat oder eine solche Organisation in Kraft.
 14
 
 Schutz und Nutzung grenzüberschreitender Wasserläufe
-und internationaler Seen
+und internationaler Seen. Übereink.
 
 Art. 27
 
@@ -826,7 +843,8 @@ jüngster Zeit erfolgreich getestet wurden;
 
 b)
 
-technische Fortschritte und Erneuerungen in den wissenschaftlichen Erkenntnissen und im wissenschaftlichen Verständnis;
+technische Fortschritte und Erneuerungen in den wissenschaftlichen
+Erkenntnissen und im wissenschaftlichen Verständnis;
 
 c)
 
@@ -853,7 +871,7 @@ wissenschaftlichen Erkenntnissen und im wissenschaftlichen Verständnis ändert.
 16
 
 Schutz und Nutzung grenzüberschreitender Wasserläufe
-und internationaler Seen
+und internationaler Seen. Übereink.
 
 0.814.20
 
@@ -943,7 +961,7 @@ Schutz des ökologischen Gleichgewichts
 18
 
 Schutz und Nutzung grenzüberschreitender Wasserläufe
-und internationaler Seen
+und internationaler Seen. Übereink.
 
 0.814.20
 
@@ -969,7 +987,8 @@ Bewässerung usw.) zu berücksichtigen;
 
 d)
 
-die spezifischen Bedingungen in bezug auf empfindliche und besonders geschützte Gewässer und deren Umgebung, z. B. Seen und Grundwasservorräte, zu berücksichtigen;
+die spezifischen Bedingungen in bezug auf empfindliche und besonders
+geschützte Gewässer und deren Umgebung, z. B. Seen und Grundwasservorräte, zu berücksichtigen;
 
 e)
 
@@ -1026,7 +1045,7 @@ a)
 stellen ihm alle diesbezüglichen Unterlagen, Einrichtungen und Informationen zur Verfügung;
 
 Schutz und Nutzung grenzüberschreitender Wasserläufe
-und internationaler Seen
+und internationaler Seen. Übereink.
 
 b)
 
@@ -1043,7 +1062,8 @@ Schutzmassnahmen empfehlen.
 Fall nicht verteidigt, so kann die andere Partei das Gericht darum ersuchen, das Verfahren fortzuführen und seine endgültige Entscheidung zu fällen. Wenn eine Partei
 nicht erscheint oder ihren Fall nicht vertritt, so stellt dies kein Hindernis für das
 weitere Verfahren dar.
-13. Das Schiedsgericht kann Gegenklagen, die sich direkt aus dem Streitpunkt ergeben, anhören und darüber entscheiden.
+13. Das Schiedsgericht kann Gegenklagen, die sich direkt aus dem Streitpunkt
+ergeben, anhören und darüber entscheiden.
 14. Soweit das Schiedsgericht aufgrund der besonderen Umstände des Falles nicht
 anders entscheidet, sind die Kosten für das Gericht, einschliesslich der Vergütung
 der Mitglieder des Gerichts, in gleichen Teilen von den Streitparteien zu tragen. Das
@@ -1069,24 +1089,28 @@ derselben Art und Weise eingesetzten Gericht vorgelegt werden.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich des Übereinkommens am 16. Juni 2004
+Geltungsbereich des Übereinkommens am 10. August 20103
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
 Albanien
 Aserbaidschan
 Belarus
 Belgien
+Bosnien und Herzegowina
 Bulgarien
 Dänemark*
 Deutschland*
 Estland
-Europäische Gemeinschaft
+Europäische Union
 Finnland
 Frankreich*
 Griechenland
+Guinea-Bissau
 Italien
 Kasachstan
 Kroatien
@@ -1095,7 +1119,7 @@ Liechtenstein*
 Litauen*
 Luxemburg
 Moldau
-Niederlande*
+Niederlande* a
 Norwegen
 Österreich*
 Polen
@@ -1108,160 +1132,185 @@ Slowakei
 Slowenien
 Spanien*
 Tschechische Republik
-Ukraine
-Ungarn
 
 5. Januar
+1994
 3. August
+2000 B
 29. Mai
-8. November
+2003 B
+8. November 2000
+3. Dezember 2009 B
 28. Oktober
+2003
 28. Mai
+1997
 30. Januar
+1995
 16. Juni
-14. September
+1995
+14. September 1995
 21. Februar
+1996
 30. Juni
-6. September
+1998
+6. September 1996
+19. Mai
+2010 B
 23. Mai
+1996
 11. Januar
+2001 B
 8. Juli
-10. Dezember
-19. November
+1996 B
+10. Dezember 1996
+19. November 1997 B
 28. April
+2000
 7. Juni
+1994
 4. Januar
+1994 B
 14. März
+1995
 1. April
+1993
 25. Juli
+1996
 15. März
-9. Dezember
+2000
+9. Dezember 1994
 31. Mai
-2. November
+1995
+2. November 1993
 5. August
+1993
 23. Mai
+1995
 7. Juli
+1999 B
 13. April
+1999 B
 16. Februar
+2000
 12. Juni
-8. Oktober
-2. September
+2000 B
 
-*
+6. Oktober
+1996
+1. November 2000
+27. August
+2003
+6. Februar
+2001
+3. März
+2010
+27. Januar
+2004
+26. August
+1997
+6. Oktober
+1996
+6. Oktober
+1996
+6. Oktober
+1996
+6. Oktober
+1996
+28. September 1998
+5. Dezember 1996
+17. August
+2010
+6. Oktober
+1996
+11. April
+2001
+6. Oktober
+1996
+10. März
+1997
+17. Februar
+1998
+27. Juli
+2000
+6. Oktober
+1996
+6. Oktober
+1996
+6. Oktober
+1996
+6. Oktober
+1996
+23. Oktober
+1996
+13. Juni
+2000
+6. Oktober
+1996
+6. Oktober
+1996
+6. Oktober
+1996
+6. Oktober
+1996
+6. Oktober
+1996
+5. Oktober
+1999
+12. Juli
+1999
+16. Mai
+2000
+10. September 2000
+
+3
 
 22
 
-In-Kraft-Treten
+Diese Veröffentlichung ergänzt die früheren in AS 1997 854, 2004 4007 und 2010 3613.
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
-1994
-2000 B
-2003 B
-2000
-2003
-1997
-1995
-1995
-1995
-1996
-1998
-1996
-1996
-2001 B
-1996 B
-1996
-1997 B
-2000
-1994
-1994 B
-1995
-1993
-1996
-2000
-1994
-1995
-1993
-1993
-1995
-1999 B
-1999 B
-2000
-2000 B
-1999 B
-1994
+0.814.20
 
-6. Oktober
-1. November
-27. August
-6. Februar
-27. Januar
-26. August
-6. Oktober
-6. Oktober
-6. Oktober
-6. Oktober
-28. September
-5. Dezember
-6. Oktober
-11. April
-6. Oktober
-10. März
-17. Februar
-27. Juli
-6. Oktober
-6. Oktober
-6. Oktober
-6. Oktober
-23. Oktober
-13. Juni
-6. Oktober
-6. Oktober
-6. Oktober
-6. Oktober
-6. Oktober
-5. Oktober
-12. Juli
-16. Mai
-10. September
+Schutz und Nutzung grenzüberschreitender Wasserläufe
+und internationaler Seen. Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Ukraine
+Ungarn
+Usbekistan
+
+8. Oktober
+1999 B
+2. September 1994
+4. September 2007 B
+
 6. Januar
+2000
 6. Oktober
+1996
+3. Dezember 2007
 
-1996
-2000
-2003
-2001
-2004
-1997
-1996
-1996
-1996
-1996
-1998
-1996
-1996
-2001
-1996
-1997
-1998
-2000
-1996
-1996
-1996
-1996
-1996
-2000
-1996
-1996
-1996
-1996
-1996
-1999
-1999
-2000
-2000
-2000
-1996
+*
+
+a
 
 Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Für das Königreich in Europa.
+
+23
+
+0.814.20
+
+24
+
+Schutz des ökologischen Gleichgewichts
