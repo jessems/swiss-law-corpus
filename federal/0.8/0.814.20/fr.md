@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Convention du 17 mars 1992 sur la protection et l'utilisation des cours d'eau transfrontières et des lacs internationaux (avec annexes)"
 lang: "fr"
-version: "2004-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20040616/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20040616-fr-pdf-a.pdf"
+version: "2010-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20100810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20100810-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 juin 19941
 Instrument de ratification déposé par la Suisse le 23 mai 1995
 Entrée en vigueur pour la Suisse le 6 octobre 1996
 
-(Etat le 31 août 2004)
+(Etat le 10 août 2010)
 
 Préambule
 Les Parties à la présente Convention,
@@ -41,16 +41,17 @@ durable de l’eau, de préserver les ressources en eau et de protéger l’envi
 Rappelant les dispositions et principes pertinents de la Déclaration de la Conférence
 de Stockholm sur l’environnement, de l’Acte final de la Conférence sur la sécurité et
 la coopération en Europe (CSCE)2, des documents finals des réunions de Madrid et
-de Vienne des représentants des Etats participant à la CSCE, et de la Stratégie régionale pour la protection de l’environnement et l’utilisation rationnelle des ressources naturelles dans les pays membres de la CEE pendant la période allant jusqu’en
-l’an 2000 et au-delà,
+de Vienne des représentants des Etats participant à la CSCE, et de la Stratégie régionale pour la protection de l’environnement et l’utilisation rationnelle des ressources
+naturelles dans les pays membres de la CEE pendant la période allant jusqu’en l’an
+2000 et au-delà,
 Conscientes du rôle que joue la Commission économique des Nations Unies pour
 l’Europe pour ce qui est d’encourager la coopération internationale aux fins de la
-prévention, de la maîtrise et de la réduction de la pollution des eaux transfrontières
-et de l’utilisation durable de ces eaux et rappelant à cet égard la Déclaration de principe de la CEE sur la prévention de la pollution des eaux, y compris la pollutionRO 1997 835; FF 1994 I 253
+
+RO 1997 835; FF 1994 I 253
 1
 RO 1997 834
 2
-Actuellement "Organisation pour la sécurité et la coopération en Europe (OSCE)".
+Actuellement «Organisation pour la sécurité et la coopération en Europe (OSCE)».
 
 1
 
@@ -58,7 +59,8 @@ Actuellement "Organisation pour la sécurité et la coopération en Europe (OSCE
 
 Protection de l’équilibre écologique
 
-transfrontière, et sur la lutte contre cette pollution; la Déclaration de principe de la
+prévention, de la maîtrise et de la réduction de la pollution des eaux transfrontières
+et de l’utilisation durable de ces eaux et rappelant à cet égard la Déclaration de principe de la CEE sur la prévention de la pollution des eaux, y compris la pollutiontransfrontière, et sur la lutte contre cette pollution; la Déclaration de principe de la
 CEE sur l’utilisation rationnelle de l’eau; les Principes de la CEE relatifs à la coopération dans le domaine des eaux transfrontières; la Charte de la CEE pour la gestion
 des eaux souterraines et le Code de conduite relatif à la pollution accidentelle des
 eaux intérieures transfrontières,
@@ -87,11 +89,10 @@ laisse de basse mer sur les rives;
 
 L’expression «impact transfrontière» désigne tout effet préjudiciable important qu’une modification de l’état des eaux transfrontières causée par une
 activité humaine dont l’origine physique se situe entièrement ou en partie
-dans une zone relevant de la juridiction d’une Partie produit sur
-l’environnement d’une zone relevant de la juridiction d’une autre Partie. Cet
-effet sur l’environnement peut prendre plusieurs formes: atteinte à la santé et
-à la sécurité de l’homme, à la flore, à la faune, au sol, à l’air, à l’eau, au climat, au paysage et aux monuments historiques ou autres constructions, ou
-interaction de plusieurs de ces facteurs; il peut s’agir aussi d’une atteinte au
+dans une zone relevant de la juridiction d’une Partie produit sur l’environnement d’une zone relevant de la juridiction d’une autre Partie. Cet effet sur
+l’environnement peut prendre plusieurs formes: atteinte à la santé et à la
+sécurité de l’homme, à la flore, à la faune, au sol, à l’air, à l’eau, au climat,
+au paysage et aux monuments historiques ou autres constructions, ou interaction de plusieurs de ces facteurs; il peut s’agir aussi d’une atteinte au
 patrimoine culturel ou aux conditions socio-économiques résultant de modifications de ces facteurs;
 
 3.
@@ -107,7 +108,8 @@ eaux transfrontières;
 5.
 
 L’expression «organe commun» désigne toute commission bilatérale ou
-multilatérale ou autre mécanisme institutionnel approprié de coopération entre les Parties riveraines;
+multilatérale ou autre mécanisme institutionnel approprié de coopération
+entre les Parties riveraines;
 
 Protection et utilisation des cours d’eau transfrontières
 et des lacs internationaux – Conv.
@@ -146,7 +148,8 @@ d’assurer une gestion de l’eau respectueuse de l’environnement et rationne
 c)
 
 Pour veiller à ce qu’il soit fait un usage raisonnable et équitable des eaux
-transfrontières, en tenant particulièrement compte de leur caractère transfrontière, dans le cas d’activités qui entraînent ou risquent d’entraîner un impact transfrontière;
+transfrontières, en tenant particulièrement compte de leur caractère transfrontière, dans le cas d’activités qui entraînent ou risquent d’entraîner un
+impact transfrontière;
 
 d)
 
@@ -156,8 +159,7 @@ Pour assurer la conservation et, si nécessaire, la remise en état des écosyst
 sont prises, si possible, à la source.
 4. Ces mesures ne provoquent pas, directement ou indirectement, de transfert de
 pollution vers d’autres milieux.
-5. Lors de l’adoption des mesures visées aux paragraphes 1 et 2 du présent article,
-les Parties sont guidées par les principes suivants:
+5. Lors de l’adoption des mesures visées aux par. 1 et 2 du présent article, les Parties sont guidées par les principes suivants:
 a)
 
 Le principe de précaution, en vertu duquel elles ne diffèrent pas la mise en
@@ -168,9 +170,7 @@ substances, d’une part, et un éventuel impact transfrontière, d’autre part
 
 b)
 
-Le principe pollueur-payeur, en vertu duquel les coûts des mesures de
-prévention, de maîtrise et de réduction de la pollution sont à la charge du
-pollueur;
+Le principe pollueur-payeur, en vertu duquel les coûts des mesures de prévention, de maîtrise et de réduction de la pollution sont à la charge du pollueur;
 
 3
 
@@ -242,8 +242,9 @@ et des lacs internationaux – Conv.
 g)
 
 Que des mesures appropriées et les meilleures pratiques environnementales
-soient mises au point et appliquées en vue de réduire les apports de nutriments et de substances dangereuses provenant de sources diffuses, en particulier lorsque la principale source est l’agriculture (on trouvera des lignes directrices pour la mise au point des meilleures pratiques environnementales à
-l’annexe II de la présente Convention);
+soient mises au point et appliquées en vue de réduire les apports de nutriments et de substances dangereuses provenant de sources diffuses, en particulier lorsque la principale source est l’agriculture (on trouvera des lignes
+directrices pour la mise au point des meilleures pratiques environnementales
+à l’annexe II de la présente Convention);
 
 h)
 
@@ -270,10 +271,9 @@ Que le risque de pollution accidentelle soit réduit au minimum.
 
 2. A cette fin, chaque Partie fixe, en se fondant sur la meilleure technologie disponible, des limites d’émission pour les rejets dans les eaux de surface à partir de sources ponctuelles, limites qui sont expressément applicables aux différents secteurs
 industriels ou branches de l’industrie d’où proviennent des substances dangereuses.
-Au nombre des mesures appropriées, visées au paragraphe 1 du présent article, pour
-prévenir, maîtriser et réduire les rejets de substances dangereuses dans les eaux à
-partir de sources ponctuelles ou diffuses peut figurer l’interdiction totale ou partielle
-de la production ou de l’emploi de ce genre de substances. Les listes de ces secteurs
+Au nombre des mesures appropriées, visées au par. 1 du présent article, pour prévenir, maîtriser et réduire les rejets de substances dangereuses dans les eaux à partir de
+sources ponctuelles ou diffuses peut figurer l’interdiction totale ou partielle de la
+production ou de l’emploi de ce genre de substances. Les listes de ces secteurs
 industriels ou branches de l’industrie et les listes des substances dangereuses en
 question, qui ont été établies dans le cadre de conventions ou règlements internationaux applicables dans le domaine visé par la présente Convention, sont prises en
 considération.
@@ -301,7 +301,8 @@ en tenant compte des activités de recherche menées dans les instances internat
 
 Protection de l’équilibre écologique
 
-les compétentes, d’entreprendre ou d’intensifier, s’il y a lieu, des programmes de recherche particuliers visant notamment:
+les compétentes, d’entreprendre ou d’intensifier, s’il y a lieu, des programmes de
+recherche particuliers visant notamment:
 a)
 
 A mettre au point des méthodes d’évaluation de la toxicité des substances
@@ -328,8 +329,7 @@ respectant l’environnement;
 
 f)
 
-A concevoir des méthodes spéciales pour améliorer l’état des eaux
-transfrontières;
+A concevoir des méthodes spéciales pour améliorer l’état des eaux transfrontières;
 
 g)
 
@@ -341,7 +341,7 @@ h)
 A procéder à l’évaluation matérielle et financière des dommages résultant de
 l’impact transfrontière.
 
-Les Parties se communiquent les résultats de ces programmes de recherche en application de l’article 6 de la présente Convention.
+Les Parties se communiquent les résultats de ces programmes de recherche en application de l’art. 6 de la présente Convention.
 Art. 6
 
 Echange d’informations
@@ -377,15 +377,16 @@ Art. 9
 
 Coopération bilatérale et multilatérale
 
-1. Les Parties riveraines concluent, sur une base d’égalité et de réciprocité, des accords bilatéraux ou multilatéraux ou d’autres arrangements, quand il n’en existe pas
-encore, ou adaptent ceux qui existent lorsque cela est nécessaire pour éliminer les
-contradictions avec les principes fondamentaux de la présente Convention, afin de
-définir leurs relations mutuelles et la conduite à tenir en ce qui concerne la prévention, la maîtrise et la réduction de l’impact transfrontière. Les Parties riveraines précisent le bassin hydrographique ou la (ou les) partie(s) de ce bassin qui fait (font)
+1. Les Parties riveraines concluent, sur une base d’égalité et de réciprocité, des
+accords bilatéraux ou multilatéraux ou d’autres arrangements, quand il n’en existe
+pas encore, ou adaptent ceux qui existent lorsque cela est nécessaire pour éliminer
+les contradictions avec les principes fondamentaux de la présente Convention, afin
+de définir leurs relations mutuelles et la conduite à tenir en ce qui concerne la prévention, la maîtrise et la réduction de l’impact transfrontière. Les Parties riveraines
+précisent le bassin hydrographique ou la (ou les) partie(s) de ce bassin qui fait (font)
 l’objet d’une coopération. Ces accords ou arrangements englobent les questions pertinentes visées par la présente Convention ainsi que toutes autres questions au sujet
 desquelles les Parties riveraines peuvent juger nécessaire de coopérer.
-2. Les accords ou arrangements mentionnés au paragraphe 1 du présent article prévoient la création d’organes communs. Les attributions de ces organes communs
-sont notamment, et sans préjudice des accords ou arrangements pertinents existants,
-les suivantes:
+2. Les accords ou arrangements mentionnés au par. 1 du présent article prévoient la
+création d’organes communs. Les attributions de ces organes communs sont notamment, et sans préjudice des accords ou arrangements pertinents existants, les suivantes:
 a)
 
 Recueillir, rassembler et évaluer des données afin d’identifier les sources de
@@ -398,8 +399,7 @@ qualitatif et quantitatif;
 
 c)
 
-Dresser des inventaires et échanger des informations sur les sources de
-pollution visées au paragraphe 2 a) du présent article;
+Dresser des inventaires et échanger des informations sur les sources de pollution visées au par. 2 a) du présent article;
 
 d)
 
@@ -409,13 +409,15 @@ programmes de lutte contre la pollution;
 e)
 
 Définir des objectifs et des critères communs de qualité de l’eau en tenant
-compte des dispositions du paragraphe 3 de l’article 3 de la présente
-Convention, et proposer des mesures appropriées pour préserver et, si nécessaire, améliorer la qualité de l’eau;
+compte des dispositions du par. 3 de l’art. 3 de la présente Convention, et
+proposer des mesures appropriées pour préserver et, si nécessaire, améliorer
+la qualité de l’eau;
 
 f)
 
 Mettre au point des programmes d’action concertés pour réduire les charges
-de pollution tant à partir de sources ponctuelles (par exemple, urbaines et industrielles) qu’à partir de sources diffuses (en particulier l’agriculture);
+de pollution tant à partir de sources ponctuelles (par exemple, urbaines et
+industrielles) qu’à partir de sources diffuses (en particulier l’agriculture);
 
 g)
 
@@ -424,13 +426,14 @@ Etablir des procédures d’alerte et d’alarme;
 h)
 
 Servir de cadre pour l’échange d’informations sur les utilisations de l’eau et
-des installations connexes existantes et prévues qui risquent d’avoir un impact transfrontière;
+des installations connexes existantes et prévues qui risquent d’avoir un
+impact transfrontière;
 
 i)
 
 Promouvoir la coopération et l’échange d’informations sur la meilleure
-technologie disponible conformément aux dispositions de l’article 13 de la
-présente Convention et encourager la coopération dans le cadre de programmes de recherche scientifique;
+technologie disponible conformément aux dispositions de l’art. 13 de la présente Convention et encourager la coopération dans le cadre de programmes
+de recherche scientifique;
 
 7
 
@@ -456,19 +459,20 @@ Consultations
 
 Des consultations sont organisées entre les Parties riveraines sur la base de la réciprocité, de la bonne foi et du bon voisinage, à la demande de l’une quelconque de
 ces Parties. Ces consultations visent à instaurer une coopération au sujet des questions visées par les dispositions de la présente Convention. Toute consultation de ce
-type est menée par l’intermédiaire d’un organe commun créé en application de l’article 9 de la présente Convention, lorsqu’un tel organe existe.
+type est menée par l’intermédiaire d’un organe commun créé en application de
+l’art. 9 de la présente Convention, lorsqu’un tel organe existe.
 Art. 11
 
 Surveillance et évaluation communes
 
-1. Dans le cadre de la coopération générale prévue à l’article 9 de la présente Convention ou d’arrangements particuliers, les Parties riveraines élaborent et appliquent
+1. Dans le cadre de la coopération générale prévue à l’art. 9 de la présente Convention ou d’arrangements particuliers, les Parties riveraines élaborent et appliquent
 des programmes communs en vue de surveiller l’état des eaux transfrontières, y
 compris les crues et les glaces flottantes, ainsi que l’impact transfrontière.
 2. Les Parties riveraines se mettent d’accord sur les paramètres de pollution et les
 polluants dont le rejet et la concentration dans les eaux transfrontières font l’objet
 d’une surveillance régulière.
 3. Les Parties riveraines procèdent, à intervalles réguliers, à des évaluations communes ou coordonnées de l’état des eaux transfrontières et de l’efficacité des mesures prises pour prévenir, maîtriser et réduire l’impact transfrontière. Les résultats de
-ces évaluations sont portés à la connaissance du public conformément aux dispositions de l’article 16 de la présente Convention.
+ces évaluations sont portés à la connaissance du public conformément aux dispositions de l’art. 16 de la présente Convention.
 4. A cette fin, les Parties riveraines harmonisent les règles relatives à l’établissement et à l’application des programmes de surveillance, systèmes de mesure, dispositifs, techniques d’analyse, méthodes de traitement et d’évaluation des données et
 méthodes d’enregistrement des polluants rejetés.
 
@@ -483,16 +487,16 @@ Art. 12
 
 Activités communes de recherche-développement
 
-Dans le cadre de la coopération générale prévue à l’article 9 de la présente Convention ou d’arrangements spéciaux, les Parties riveraines entreprennent des activités
-particulières de recherche-développement en vue de parvenir aux objectifs et aux
-critères de qualité de l’eau qu’elles ont décidé d’un commun accord de fixer et
-d’adopter et de se tenir à ces objectifs et à ces critères.
+Dans le cadre de la coopération générale prévue à l’art. 9 de la présente Convention
+ou d’arrangements spéciaux, les Parties riveraines entreprennent des activités particulières de recherche-développement en vue de parvenir aux objectifs et aux critères
+de qualité de l’eau qu’elles ont décidé d’un commun accord de fixer et d’adopter et
+de se tenir à ces objectifs et à ces critères.
 Art. 13
 
 Echange d’informations entre les Parties riveraines
 
 1. Les Parties riveraines échangent, dans le cadre d’accords ou autres arrangements
-pertinents conclus conformément à l’article 9 de la présente Convention, les données
+pertinents conclus conformément à l’art. 9 de la présente Convention, les données
 qui sont raisonnablement disponibles, notamment sur les questions suivantes:
 a)
 
@@ -500,8 +504,7 @@ Etat environnemental des eaux transfrontières;
 
 b)
 
-Expérience acquise dans l’application et l’exploitation de la meilleure
-technologie disponible et résultats des travaux de recherche-développement;
+Expérience acquise dans l’application et l’exploitation de la meilleure technologie disponible et résultats des travaux de recherche-développement;
 
 c)
 
@@ -548,8 +551,8 @@ Art. 15
 
 Assistance mutuelle
 
-1. En cas de situation critique, les Parties riveraines s’accordent mutuellement assistance sur demande, selon des procédures à établir conformément au paragraphe 2 du
-présent article.
+1. En cas de situation critique, les Parties riveraines s’accordent mutuellement assistance sur demande, selon des procédures à établir conformément au par. 2 du présent
+article.
 2. Les Parties riveraines définissent et adoptent d’un commun accord des procédures d’assistance mutuelle qui portent notamment sur les questions suivantes:
 a)
 
@@ -562,7 +565,8 @@ Facilités et services à fournir localement par la Partie qui demande une assis
 c)
 
 Arrangements visant à dégager la responsabilité de la Partie qui fournit
-l’assistance et/ou de son personnel, à l’indemniser et/ou à lui accorder réparation, ainsi qu’à permettre le transit sur le territoire de tierces Parties, si nécessaire;
+l’assistance et/ou de son personnel, à l’indemniser et/ou à lui accorder réparation, ainsi qu’à permettre le transit sur le territoire de tierces Parties, si
+nécessaire;
 
 d)
 
@@ -621,7 +625,8 @@ et, en ayant cet objectif présent à l’esprit:
 a)
 
 Examinent leurs politiques et leurs démarches méthodologiques en matière
-de protection et d’utilisation des eaux transfrontières en vue d’améliorer encore la protection et l’utilisation de ces eaux;
+de protection et d’utilisation des eaux transfrontières en vue d’améliorer
+encore la protection et l’utilisation de ces eaux;
 
 b)
 
@@ -654,8 +659,8 @@ Art. 18
 
 Droit de vote
 
-1. Sous réserve des dispositions du paragraphe 2 du présent article, les Parties à la
-présente Convention ont chacune une voix.
+1. Sous réserve des dispositions du par. 2 du présent article, les Parties à la présente
+Convention ont chacune une voix.
 2. Les organisations d’intégration économique régionale, dans les domaines relevant
 de leur compétence, disposent, pour exercer leur droit de vote, d’un nombre de voix
 égal au nombre de leurs Etats membres qui sont Parties à la présente Convention.
@@ -678,8 +683,7 @@ Il convoque et prépare les réunions des Parties;
 
 b)
 
-Il transmet aux Parties les rapports et autres renseignements reçus en
-application des dispositions de la présente Convention; et
+Il transmet aux Parties les rapports et autres renseignements reçus en application des dispositions de la présente Convention; et
 
 c)
 
@@ -701,8 +705,9 @@ d’une réunion des Parties.
 par écrit au Secrétaire exécutif de la Commission économique pour l’Europe, qui le
 communique à toutes les Parties quatre-vingt-dix jours au moins avant la réunion au
 cours de laquelle l’amendement est proposé pour adoption.
-4. Tout amendement à la présente Convention est adopté par consensus par les représentants des Parties à la Convention présents à une réunion des Parties et entre en
-vigueur à l’égard des Parties à la Convention qui l’ont accepté le quatre-vingtdixième jour qui suit la date à laquelle les deux tiers d’entre elles ont déposé leurs
+4. Tout amendement à la présente Convention est adopté par consensus par les
+représentants des Parties à la Convention présents à une réunion des Parties et entre
+en vigueur à l’égard des Parties à la Convention qui l’ont accepté le quatre-vingtdixième jour qui suit la date à laquelle les deux tiers d’entre elles ont déposé leurs
 instruments d’acceptation de l’amendement auprès du Dépositaire. L’amendement
 entre en vigueur à l’égard de toute autre Partie le quatre-vingt-dixième jour qui suit
 la date à laquelle cette Partie a déposé son instrument d’acceptation de l’amendement.
@@ -716,10 +721,10 @@ voie de négociation ou par toute autre méthode de règlement des différends q
 jugent acceptable.
 2. Lorsqu’elle signe, ratifie, accepte, approuve la présente Convention, ou y adhère,
 ou à tout autre moment par la suite, une Partie peut signifier par écrit au Dépositaire
-que, pour les différends qui n’ont pas été réglés conformément au paragraphe 1 du
-présent article, elle accepte de considérer comme obligatoire(s), dans ses relations
-avec toute Partie acceptant la même obligation, l’un des deux ou les deux moyens de
-règlement des différends ci-après:
+que, pour les différends qui n’ont pas été réglés conformément au par. 1 du présent
+article, elle accepte de considérer comme obligatoire(s), dans ses relations avec toute
+Partie acceptant la même obligation, l’un des deux ou les deux moyens de règlement
+des différends ci-après:
 
 12
 
@@ -736,14 +741,15 @@ et des lacs internationaux – Conv.
 
 0.814.20
 
-3. Si les Parties au différend ont accepté les deux moyens de règlement des différends visés au paragraphe 2 du présent article, le différend ne peut être soumis qu’à
-la Cour internationale de Justice, à moins que les Parties n’en conviennent autrement.
+3. Si les Parties au différend ont accepté les deux moyens de règlement des différends visés au par. 2 du présent article, le différend ne peut être soumis qu’à la Cour
+internationale de Justice, à moins que les Parties n’en conviennent autrement.
 Art. 23
 
 Signature
 
 La présente Convention est ouverte à la signature des Etats membres de la Commission économique pour l’Europe ainsi que des Etats dotés du statut consultatif auprès
-de la Commission économique pour l’Europe en vertu du paragraphe 8 de la résolution 36 (IV) du Conseil économique et social du 28 mars 1947, et des organisations
+de la Commission économique pour l’Europe en vertu du par. 8 de la résolution 36
+(IV) du Conseil économique et social du 28 mars 1947, et des organisations
 d’intégration économique régionale constituées par des Etats souverains, membres
 de la Commission économique pour l’Europe, qui leur ont transféré compétence
 pour des matières dont traite la présente Convention, y compris la compétence pour
@@ -762,14 +768,14 @@ Ratification, acceptation, approbation et adhésion
 
 1. La présente Convention est soumise à la ratification, l’acceptation ou l’approbation des Etats et des organisations d’intégration économique régionale signataires.
 2. La présente Convention est ouverte à l’adhésion des Etats et organisations visés à
-l’article 23.
-3. Toute organisation visée à l’article 23 qui devient Partie à la présente Convention
+l’art. 23.
+3. Toute organisation visée à l’art. 23 qui devient Partie à la présente Convention
 sans qu’aucun de ses Etats membres n’en soit Partie est liée par toutes les obligations qui découlent de la Convention. Lorsqu’un ou plusieurs Etats membres d’une
 telle organisation sont Parties à la présente Convention, cette organisation et ses
 Etats membres conviennent de leurs responsabilités respectives dans l’exécution des
 obligations contractées en vertu de la Convention. En pareil cas, l’organisation et les
 Etats membres ne sont pas habilités à exercer concurremment les droits qui découlent de la présente Convention.
-4. Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion, les organisations d’intégration économique régionale visées à l’article 23 indiquent l’étendue de leur compétence à l’égard des matières dont traite la présente
+4. Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion, les organisations d’intégration économique régionale visées à l’art. 23 indiquent l’étendue de leur compétence à l’égard des matières dont traite la présente
 Convention. En outre, ces organisations informent le Dépositaire de toute modification importante de l’étendue de leur compétence.
 
 13
@@ -784,9 +790,10 @@ Entrée en vigueur
 1. La présente Convention entre en vigueur le quatre-vingt-dixième jour qui suit la
 date de dépôt du seizième instrument de ratification, d’acceptation, d’approbation ou
 d’adhésion.
-2. Aux fins du paragraphe 1 du présent article, l’instrument déposé par une organisation d’intégration économique régionale ne s’ajoute pas à ceux qui sont déposés
-par les Etats membres de cette organisation.
-3. A l’égard de chaque Etat ou organisation visé à l’article 23 qui ratifie, accepte ou
+2. Aux fins du par. 1 du présent article, l’instrument déposé par une organisation
+d’intégration économique régionale ne s’ajoute pas à ceux qui sont déposés par les
+Etats membres de cette organisation.
+3. A l’égard de chaque Etat ou organisation visé à l’art. 23 qui ratifie, accepte ou
 approuve la présente Convention ou y adhère après le dépôt du seizième instrument
 de ratification, d’acceptation, d’approbation ou d’adhésion, la Convention entre en
 vigueur le quatre-vingt-dixième jour qui suit la date du dépôt par cet Etat ou organisation de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
@@ -819,7 +826,8 @@ et des lacs internationaux – Conv.
 Annexe I
 
 Définition de l’expression «meilleure technologie disponible»
-1. L’expression «meilleure technologie disponible» désigne le dernier stade de développement des procédés, équipements ou méthodes d’exploitation indiquant
+1. L’expression «meilleure technologie disponible» désigne le dernier stade de
+développement des procédés, équipements ou méthodes d’exploitation indiquant
 qu’une mesure donnée est applicable dans la pratique pour limiter les émissions, les
 rejets et les déchets. Pour déterminer si un ensemble de procédés, d’équipements et
 de méthodes d’exploitation constituent la meilleure technologie disponible de façon
@@ -864,7 +872,8 @@ Annexe II
 
 Lignes directrices pour la mise au point des meilleures pratiques
 environnementales
-1. En choisissant pour des cas particuliers la combinaison la plus appropriée de mesures susceptibles de constituer la meilleure pratique environnementale, on devra
+1. En choisissant pour des cas particuliers la combinaison la plus appropriée de
+mesures susceptibles de constituer la meilleure pratique environnementale, on devra
 prendre en considération la série de mesures ci-après selon la gradation indiquée:
 a)
 
@@ -926,8 +935,7 @@ Les avantages ou inconvénients que des matériaux ou activités de remplacement
 
 e)
 
-Les progrès et l’évolution des connaissances et de la compréhension
-scientifiques;
+Les progrès et l’évolution des connaissances et de la compréhension scientifiques;
 
 f)
 
@@ -985,7 +993,8 @@ chimiques permettant d’examiner la préservation et l’amélioration de la qu
 
 f)
 
-Tiennent compte du degré de réalisation des objectifs et des mesures de protection supplémentaires, fondés sur les limites d’émission, qui peuvent se révéler nécessaires dans des cas particuliers.
+Tiennent compte du degré de réalisation des objectifs et des mesures de protection supplémentaires, fondés sur les limites d’émission, qui peuvent se
+révéler nécessaires dans des cas particuliers.
 
 0.814.20
 
@@ -995,9 +1004,11 @@ et des lacs internationaux – Conv.
 Annexe IV
 
 Arbitrage
-1. Dans le cas d’un différend soumis à l’arbitrage en vertu du paragraphe 2 de l’article 22 de la présente Convention, une Partie (ou les Parties) notifie(nt) au secrétariat
-l’objet de l’arbitrage et indique(nt), en particulier, les articles de la présente Convention dont l’interprétation ou l’application est en cause. Le secrétariat transmet les
-informations reçues à toutes les Parties à la présente Convention.
+1. Dans le cas d’un différend soumis à l’arbitrage en vertu du par. 2 de l’art. 22 de la
+présente Convention, une Partie (ou les Parties) notifie(nt) au secrétariat l’objet de
+l’arbitrage et indique(nt), en particulier, les articles de la présente Convention dont
+l’interprétation ou l’application est en cause. Le secrétariat transmet les informations
+reçues à toutes les Parties à la présente Convention.
 2. Le tribunal arbitral est composé de trois membres. La (ou les) Partie(s) requérante(s) et l’autre (ou les autres) Partie(s) au différend nomment un arbitre et les
 deux arbitres ainsi nommés désignent d’un commun accord le troisième arbitre qui
 est le président du tribunal arbitral. Ce dernier ne doit pas être ressortissant de l’une
@@ -1015,7 +1026,8 @@ désignation, le président du tribunal arbitral demande à la Partie qui n’a 
 d’arbitre de le faire dans un délai de deux mois. Si elle ne le fait pas dans ce délai, le
 président en informe le Secrétaire exécutif de la Commission économique pour l’Europe, qui procède à cette nomination dans un nouveau délai de deux mois.
 5. Le tribunal rend sa sentence conformément au droit international et aux dispositions de la présente Convention.
-6. Tout tribunal arbitral constitué en application des dispositions de la présente annexe arrête lui-même sa procédure.
+6. Tout tribunal arbitral constitué en application des dispositions de la présente
+annexe arrête lui-même sa procédure.
 7. Les décisions du tribunal arbitral, tant sur les questions de procédure que sur le
 fond, sont prises à la majorité de ses membres.
 8. Le tribunal peut prendre toutes les mesures voulues pour établir les faits.
@@ -1051,13 +1063,17 @@ membres, sont supportés à parts égales par les Parties au différend. Le trib
 un relevé de tous ses frais et en fournit un état final aux Parties.
 15. Toute Partie à la présente Convention qui a, en ce qui concerne l’objet du différend, un intérêt d’ordre juridique susceptible d’être affecté par la décision rendue
 dans l’affaire peut intervenir dans la procédure, avec l’accord du tribunal.
-16. Le tribunal arbitral rend sa sentence dans les cinq mois qui suivent la date à laquelle il a été constitué, à moins qu’il ne juge nécessaire de prolonger ce délai d’une
-durée qui ne devrait pas excéder cinq mois.
-17. La sentence du tribunal arbitral est assortie d’un exposé des motifs. Elle est définitive et obligatoire pour toutes les Parties au différend. Le tribunal arbitral la
-communique aux Parties au différend et au secrétariat. Ce dernier transmet les informations reçues à toutes les Parties à la présente Convention.
+16. Le tribunal arbitral rend sa sentence dans les cinq mois qui suivent la date à
+laquelle il a été constitué, à moins qu’il ne juge nécessaire de prolonger ce délai
+d’une durée qui ne devrait pas excéder cinq mois.
+17. La sentence du tribunal arbitral est assortie d’un exposé des motifs. Elle est
+définitive et obligatoire pour toutes les Parties au différend. Le tribunal arbitral la
+communique aux Parties au différend et au secrétariat. Ce dernier transmet les
+informations reçues à toutes les Parties à la présente Convention.
 18. Tout différend entre les Parties au sujet de l’interprétation ou de l’exécution de
-la sentence peut être soumis par l’une des Parties au tribunal arbitral qui a rendu ladite sentence ou, si ce dernier ne peut en être saisi, à un autre tribunal constitué à cet
-effet de la même manière que le premier.
+la sentence peut être soumis par l’une des Parties au tribunal arbitral qui a rendu
+ladite sentence ou, si ce dernier ne peut en être saisi, à un autre tribunal constitué à
+cet effet de la même manière que le premier.
 
 20
 
@@ -1066,7 +1082,7 @@ effet de la même manière que le premier.
 Protection et utilisation des cours d’eau transfrontières
 et des lacs internationaux – Conv.
 
-Champ d’application de la convention le 16 juin 2004
+Champ d’application le 10 août 20103
 Etats parties
 
 Ratification
@@ -1078,8 +1094,8 @@ Autriche*
 Azerbaïdjan
 Bélarus
 Belgique
+Bosnie et Herzégovine
 Bulgarie
-Communauté européenne
 Croatie
 Danemark*
 Espagne*
@@ -1087,6 +1103,7 @@ Estonie
 Finlande
 France*
 Grèce
+Guinée-Bissau
 Hongrie
 Italie
 Kazakhstan
@@ -1096,7 +1113,8 @@ Lituanie*
 Luxembourg
 Moldova
 Norvège
-Pays-Bas*
+Ouzbékistan
+Pays-Bas* a
 Pologne
 Portugal
 République tchèque
@@ -1105,8 +1123,6 @@ Russie
 Slovaquie
 Slovénie
 Suède
-Suisse
-Ukraine
 
 5 janvier
 30 janvier
@@ -1114,8 +1130,8 @@ Ukraine
 3 août
 29 mai
 8 novembre
+3 décembre
 28 octobre
-14 septembre
 8 juillet
 28 mai
 16 février
@@ -1123,6 +1139,7 @@ Ukraine
 21 février
 30 juin
 6 septembre
+19 mai
 2 septembre
 23 mai
 11 janvier
@@ -1132,6 +1149,7 @@ Ukraine
 7 juin
 4 janvier
 1er avril
+4 septembre
 14 mars
 15 mars
 9 décembre
@@ -1141,10 +1159,8 @@ Ukraine
 7 juillet
 13 avril
 5 août
-23 mai
-8 octobre
 
-*
+3
 
 Entrée en vigueur
 
@@ -1154,8 +1170,8 @@ Entrée en vigueur
 2000 A
 2003 A
 2000
+2009 A
 2003
-1995
 1996 A
 1997
 2000
@@ -1163,6 +1179,7 @@ Entrée en vigueur
 1996
 1998
 1996
+2010 A
 1994
 1996
 2001 A
@@ -1172,6 +1189,7 @@ Entrée en vigueur
 1994
 1994 A
 1993
+2007 A
 1995
 2000
 1994
@@ -1181,8 +1199,6 @@ Entrée en vigueur
 1999 A
 1999 A
 1993
-1995
-1999 A
 
 6 octobre
 6 octobre
@@ -1190,8 +1206,8 @@ Entrée en vigueur
 1er novembre
 27 août
 6 février
+3 mars
 27 janvier
-6 octobre
 6 octobre
 26 août
 16 mai
@@ -1199,6 +1215,7 @@ Entrée en vigueur
 6 octobre
 28 septembre
 5 décembre
+17 août
 6 octobre
 6 octobre
 11 avril
@@ -1208,6 +1225,7 @@ Entrée en vigueur
 6 octobre
 6 octobre
 6 octobre
+3 décembre
 6 octobre
 13 juin
 6 octobre
@@ -1217,8 +1235,6 @@ Entrée en vigueur
 5 octobre
 12 juillet
 6 octobre
-6 octobre
-6 janvier
 
 1996
 1996
@@ -1226,8 +1242,8 @@ Entrée en vigueur
 2000
 2003
 2001
+2010
 2004
-1996
 1996
 1997
 2000
@@ -1235,6 +1251,7 @@ Entrée en vigueur
 1996
 1998
 1996
+2010
 1996
 1996
 2001
@@ -1244,6 +1261,7 @@ Entrée en vigueur
 1996
 1996
 1996
+2007
 1996
 2000
 1996
@@ -1253,19 +1271,51 @@ Entrée en vigueur
 1999
 1999
 1996
-1996
-2000
 
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+RO 1997 855 et 2004 4007 et 2010 3613.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 21
 
 0.814.20
 
+Protection de l’équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
+Suisse
+Ukraine
+Union européenne (UE)
+
+23 mai
+1995
+8 octobre
+1999 A
+14 septembre 1995
+
+6 octobre
+6 janvier
+6 octobre
+
+*
+
+a
+
 22
 
-Protection de l’équilibre écologique
+1996
+2000
+1996
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe
