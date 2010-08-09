@@ -4,8 +4,8 @@ sr: "0.814.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/207"
 title: "Protocollo del 17 giugno 1999 su acqua e salute della Convenzione del 1992 sulla protezione e l'utilizzazione dei corsi d'acqua transfrontalieri e dei laghi internazionali"
 lang: "it"
-version: "2007-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20070125/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-207-20070125-it-pdf-a.pdf"
+version: "2010-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20100810/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-207-20100810-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 23 giugno 20062
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 25 gennaio 2007
 
-(Stato 25 gennaio 2007)
+(Stato 10 agosto 2010)
 
 Le Parti al presente Protocollo,
 rammentando che l’acqua è un elemento essenziale per la vita e che la disponibilità
@@ -42,9 +42,7 @@ gruppi vulnerabili, svantaggiati ed esclusi sotto il profilo sociale;
 consci che la prevenzione, il controllo e la riduzione delle patologie legate all’utilizzo idrico sono compiti importanti e urgenti che possono essere adempiuti in
 maniera soddisfacente solo attraverso una maggiore cooperazione a tutti i livelli e tra
 tutti i settori, sia all’interno dei singoli paesi sia tra Stati diversi;
-consci anche che la sorveglianza delle patologie legate all’utilizzo idrico e
-l’istituzione di sistemi di allarme rapido e di risposta sono aspetti importanti della
-prevenzione, del controllo e della riduzione delle suddette patologie;
+consci anche che la sorveglianza delle patologie legate all’utilizzo idrico e l’istituzione di sistemi di allarme rapido e di risposta sono aspetti importanti della prevenzione, del controllo e della riduzione delle suddette patologie;
 
 RU 2007 1277; FF 2004 6049
 1
@@ -57,7 +55,7 @@ RU 2007 1275
 
 0.814.201
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 basandosi sulle conclusioni della Conferenza delle Nazioni Unite sull’ambiente e
 sullo sviluppo sostenibile (Rio de Janeiro, 1992), in particolare la dichiarazione di
@@ -105,8 +103,8 @@ RS 0.814.20
 RS 0.814.06
 RS 0.814.04
 
-Protezione e l’utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali – Prot. su acqua e salute
+Protezione e utilizzazione dei corsi d’acqua transfrontalieri
+e dei laghi internazionali. Prot. su acqua e salute
 
 Art. 1
 
@@ -156,7 +154,7 @@ paesaggio e i monumenti storici o altre costruzioni oppure interazioni di alcuni
 
 0.814.201
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 questi fattori; può trattarsi anche di un pregiudizio al patrimonio culturale o alle
 condizioni socioeconomiche causato dai cambiamenti di questi fattori;
@@ -193,7 +191,8 @@ della gestione e della fornitura idriche,
 c)
 
 qualsiasi altra persona fisica o giuridica che sia investita di competenze o
-funzioni pubbliche o presti servizi pubblici sotto il controllo degli enti o delle persone di cui alle lettere a) o b),
+funzioni pubbliche o presti servizi pubblici sotto il controllo degli enti o
+delle persone di cui alle lettere a) o b),
 
 d)
 
@@ -207,8 +206,8 @@ sotto dello Stato;
 
 4
 
-Protezione e l’utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali – Prot. su acqua e salute
+Protezione e utilizzazione dei corsi d’acqua transfrontalieri
+e dei laghi internazionali. Prot. su acqua e salute
 
 0.814.201
 
@@ -282,7 +281,7 @@ RS 0.814.20
 
 0.814.201
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 b)
 
@@ -341,8 +340,8 @@ relazione ad un’azione proposta, devono rispettare le disposizioni del paragra
 presente articolo rispetto alla medesima azione.
 6
 
-Protezione e l’utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali – Prot. su acqua e salute
+Protezione e utilizzazione dei corsi d’acqua transfrontalieri
+e dei laghi internazionali. Prot. su acqua e salute
 
 0.814.201
 
@@ -409,7 +408,7 @@ RS 0.120
 
 0.814.201
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 g)
 
@@ -473,8 +472,8 @@ non pregiudichi la salute umana e alla protezione degli ecosistemi acquatici.
 
 8
 
-Protezione e l’utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali – Prot. su acqua e salute
+Protezione e utilizzazione dei corsi d’acqua transfrontalieri
+e dei laghi internazionali. Prot. su acqua e salute
 
 0.814.201
 
@@ -550,7 +549,7 @@ molluschi;
 
 0.814.201
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 k)
 
@@ -611,8 +610,8 @@ istituisce e mantiene in vigore accordi, compresi eventuali accordi giuridici e
 istituzionali, per il controllo, la promozione del conseguimento ed eventualmente l’esecuzione di altre norme e livelli di prestazione per i quali vengono
 definiti i traguardi di cui al paragrafo 2 del presente articolo.
 
-Protezione e l’utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali – Prot. su acqua e salute
+Protezione e utilizzazione dei corsi d’acqua transfrontalieri
+e dei laghi internazionali. Prot. su acqua e salute
 
 Art. 7
 
@@ -666,7 +665,7 @@ ii) notificare, in maniera chiara e tempestiva, alle autorità pubbliche compete
 
 0.814.201
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 iii) in caso di un eventuale e imminente rischio per la salute pubblica dovuto a una patologia connessa con l’utilizzo idrico, divulgare al pubblico
 potenzialmente interessato tutte le informazioni a disposizione delle
@@ -706,8 +705,7 @@ b)
 
 i diritti e gli obblighi in materia di acque sanciti dal diritto pubblico e privato
 delle persone fisiche e giuridiche e delle istituzioni del settore pubblico o
-privato, nonché gli obblighi morali di contribuire alla protezione
-dell’ambiente acquatico e alla conservazione delle risorse idriche.
+privato, nonché gli obblighi morali di contribuire alla protezione dell’ambiente acquatico e alla conservazione delle risorse idriche.
 
 2. Le Parti promuovono:
 a)
@@ -729,8 +727,8 @@ perfezionamento delle conoscenze e delle specializzazioni di tale personale. Le
 
 12
 
-Protezione e l’utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali – Prot. su acqua e salute
+Protezione e utilizzazione dei corsi d’acqua transfrontalieri
+e dei laghi internazionali. Prot. su acqua e salute
 
 0.814.201
 
@@ -797,7 +795,7 @@ modo troppo generico; oppure
 0.814.201
 c)
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 le informazioni riguardino una documentazione in corso di completamento o
 comunicazioni interne delle autorità pubbliche, sempre che siffatta deroga
@@ -875,8 +873,8 @@ a)
 la definizione di traguardi comunemente accettati per le materie di cui
 all’articolo 6 paragrafo 2;
 
-Protezione e l’utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali – Prot. su acqua e salute
+Protezione e utilizzazione dei corsi d’acqua transfrontalieri
+e dei laghi internazionali. Prot. su acqua e salute
 
 0.814.201
 
@@ -909,7 +907,8 @@ e legale;
 
 f)
 
-la notifica chiara e tempestiva, da parte delle autorità competenti di una Parte alle omologhe autorità delle altre Parti interessate, di:
+la notifica chiara e tempestiva, da parte delle autorità competenti di una
+Parte alle omologhe autorità delle altre Parti interessate, di:
 i) epidemie o di casi di patologie connesse con l’utilizzo idrico, e
 ii) rischi significativi di tali epidemie o casi rilevati;
 
@@ -943,7 +942,7 @@ a incidenti di inquinamento idrico o a fenomeni meteorologici estremi;
 
 0.814.201
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 c)
 
@@ -1017,8 +1016,8 @@ i)
 la garanzia qualità per le attività di monitoraggio, compresa la comparabilità
 tra i laboratori.
 
-Protezione e l’utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali – Prot. su acqua e salute
+Protezione e utilizzazione dei corsi d’acqua transfrontalieri
+e dei laghi internazionali. Prot. su acqua e salute
 
 Art. 15
 
@@ -1077,7 +1076,7 @@ afferenti al conseguimento degli obiettivi del presente Protocollo;
 
 0.814.201
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 g)
 
@@ -1156,8 +1155,8 @@ una riunione delle Parti.
 
 18
 
-Protezione e l’utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali – Prot. su acqua e salute
+Protezione e utilizzazione dei corsi d’acqua transfrontalieri
+e dei laghi internazionali. Prot. su acqua e salute
 
 0.814.201
 
@@ -1201,18 +1200,17 @@ b)
 in ogni altro caso, il deferimento della controversia alla Corte internazionale
 di giustizia, salvo che le Parti accettino l’arbitrato o altre forme di composizione delle controversie.
 
+19
+
+0.814.201
 Art. 21
+
+Protezione dell’equilibrio ecologico
 
 Sottoscrizione
 
 Il presente Protocollo è aperto alla sottoscrizione a Londra il 17 e il 18 giugno 1999
-in occasione della terza conferenza ministeriale su Ambiente e salute, e successiva19
-
-0.814.201
-
-Protezione dell'equilibrio ecologico
-
-mente nella sede delle Nazioni Unite a New York sino al 18 giugno 2000, per gli
+in occasione della terza conferenza ministeriale su Ambiente e salute, e successivamente nella sede delle Nazioni Unite a New York sino al 18 giugno 2000, per gli
 Stati membri della Commissione economica per l’Europa, per gli Stati membri del
 Comitato regionale per l’Europa dell’Organizzazione mondiale della sanità, per gli
 Stati aventi condizione giuridica consultiva rispetto alla Commissione economica
@@ -1227,8 +1225,7 @@ Ratifica, accettazione, approvazione o adesione
 1. Il presente Protocollo è soggetto a ratifica, accettazione o approvazione da parte
 degli Stati e delle organizzazioni d’integrazione economica regionale da cui è stato
 sottoscritto.
-2. Al presente Protocollo possono aderire gli Stati e le organizzazioni di cui
-all’articolo 21.
+2. Al presente Protocollo possono aderire gli Stati e le organizzazioni di cui all’articolo 21.
 3. Qualsiasi organizzazione ai sensi dell’articolo 21 che divenga Parte del presente
 Protocollo senza che alcuno dei suoi Stati membri ne sia Parte contraente, assume la
 totalità degli obblighi stabiliti dal Protocollo stesso. Se uno o più Stati dell’organizzazione sono Parti del presente Protocollo, l’organizzazione stessa ed i suoi Stati
@@ -1248,18 +1245,17 @@ Entrata in vigore
 1. Il presente Protocollo entra in vigore il novantesimo giorno successivo al deposito del sedicesimo strumento di ratifica, di accettazione, di approvazione o di adesione.
 2. Ai fini del paragrafo 1, lo strumento depositato da un’organizzazione d’integrazione economica regionale non viene computato in aggiunta a quelli depositati dagli
 Stati membri dell’organizzazione stessa.
-3. Per ogni Stato od organizzazione di cui all’articolo 21 che ratifichi, accetti o
-approvi il presente Protocollo o aderisca allo stesso successivamente al deposito del
-sedicesimo strumento di ratifica, accettazione, approvazione o adesione, il Protocol20
+20
 
-Protezione e l’utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali – Prot. su acqua e salute
+Protezione e utilizzazione dei corsi d’acqua transfrontalieri
+e dei laghi internazionali. Prot. su acqua e salute
 
 0.814.201
 
-lo entra in vigore il novantesimo giorno successivo a quello in cui lo Stato stesso o
-l’organizzazione stessa ha depositato il proprio strumento di ratifica, di accettazione,
-di approvazione o di adesione.
+3. Per ogni Stato od organizzazione di cui all’articolo 21 che ratifichi, accetti o
+approvi il presente Protocollo o aderisca allo stesso successivamente al deposito del
+sedicesimo strumento di ratifica, accettazione, approvazione o adesione, il Protocollo entra in vigore il novantesimo giorno successivo a quello in cui lo Stato stesso
+o l’organizzazione stessa ha depositato il proprio strumento di ratifica, di accettazione, di approvazione o di adesione.
 Art. 24
 
 Denuncia
@@ -1288,9 +1284,9 @@ Fatto a Londra, il diciassette giugno millenovencentonovantanove.
 
 0.814.201
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 25 gennaio 2007
+Campo d'applicazione il 10 agosto 20108
 Stati partecipanti
 
 Ratifica
@@ -1298,45 +1294,55 @@ Adesione (A)
 
 Albania
 Azerbaigian
+Belarus
 Belgio
 Ceca, Repubblica
 Croazia
 Estonia
 Finlandia
 Francia
+Germania
 Lettonia
 Lituania
 Lussemburgo
 Moldova
 Norvegia
+Paesi Bassi
 Portogallo
 Romania
 Russia
 Slovacchia
+Spagna
 Svizzera
 Ucraina
 Ungheria
 
 8 marzo
 9 gennaio
+22 aprile
 29 giugno
 15 novembre
 28 luglio
 9 settembre
 3 marzo
 6 maggio
+15 gennaio
 24 novembre
 17 marzo
 4 ottobre
 16 settembre
 6 gennaio
+25 giugno
 6 settembre
 5 gennaio
 31 dicembre
 2 ottobre
+24 settembre
 27 ottobre
 26 settembre
 7 dicembre
+
+8
 
 22
 
@@ -1344,63 +1350,79 @@ Entrata in vigore
 
 2002
 2003 A
+2009 A
 2004
 2001
 2006
 2003
 2005
 2005
+2007
 2004
 2004
 2001
 2005
 2004
+2009
 2006
 2001
 1999
 2001
+2009
 2006
 2003
 2001
 
 4 agosto
 4 agosto
+21 luglio
 4 agosto
 4 agosto
 26 ottobre
 4 agosto
 4 agosto
 4 agosto
+15 aprile
 4 agosto
 4 agosto
 4 agosto
 15 dicembre
 4 agosto
+23 settembre
 5 dicembre
 4 agosto
 4 agosto
 4 agosto
+23 dicembre
 25 gennaio
 4 agosto
 4 agosto
 
+RU 2007 1298 e 2010 3615.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 2005
 2005
-2005
-2005
-2006
-2005
-2005
-2005
-2005
-2005
-2005
+2009
 2005
 2005
 2006
 2005
 2005
 2005
+2007
+2005
+2005
+2005
+2005
+2005
+2009
+2006
+2005
+2005
+2005
+2009
 2007
 2005
 2005
