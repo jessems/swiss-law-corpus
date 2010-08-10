@@ -4,8 +4,8 @@ sr: "0.451.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/380_380_380"
 title: "Protocole du 3 décembre 1982 en vue d'amender la convention relative aux zones humides d'importance internationale particulièrement comme habitats de la sauvagine (avec annexe)"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20080401-fr-pdf-a.pdf"
+version: "2010-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20100811/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20100811-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Conclu à Paris le 3 décembre 1982
 Signé par la Suisse le 30 mai 19841
 Entré en vigueur pour la Suisse le 1er octobre 1986
 
-(Etat le 1er avril 2008)
+(Etat le 11
+
+août 2010)
 
 Les Parties contractantes,
 Considérant que l’efficacité de la Convention relative aux zones humides d’importance internationale particulièrement comme habitats de la sauvagine adoptée à
@@ -34,22 +36,22 @@ d’amendement, ce qui rend difficile tout amendement du texte qui pourrait êtr
 nécessaire;
 sont convenues de ce qui suit:
 Art. 1
-L’article suivant sera inséré entre l’art. 10 et l’art. 11 de la Convention3:
-Art. 10 bis
-...
+L’article suivant sera inséré entre l’art. 10 et l’art. 11 de la Convention:
+...3
 Art. 2
 Les mots «le texte anglais servant de référence en cas de divergence d’interprétation» contenus dans la clause qui suit l’art. 12 de la Convention, sont remplacés
 par les mots «tous les textes étant également authentiques».
 Art. 3
 Le texte corrigé de la version originale française de la Convention est reproduit en
 annexe au présent Protocole.
+
 RO 1987 380
 1
 Sans réserve de ratification.
 2
 RS 0.451.45
 3
-La modification mentionnée ci-dessous est insérée dans ladite convention.
+La modification peut être consultée au RO 1987 380.
 
 1
 
@@ -152,19 +154,19 @@ Protection de la nature et du paysage
 Annexe
 
 Texte corrigé de la version originale française
-...5
+... 5
 
 5
 
 4
 
-Texte inséré dans la convention.
+La correction peut être consultée au RO 1987 380.
 
 0.451.451
 
 Zones humides comme habitats de la sauvagine. Prot. d’amendement
 
-Champ d’application le le 1er avril 20086
+Champ d’application le le 11 août 20106
 Etats parties
 
 Ratification
@@ -183,15 +185,20 @@ Arménie
 Australie
 Autriche
 Azerbaïdjan
+Bahamas
 Bahreïn
 Bangladesh
 Barbade
-Belgique
+Bélarus
 Belize
 Bénin
+Bolivie
+Botswana
 Brésil
 Bulgarie
+Burkina Faso
 Burundi
+Cambodge
 Cameroun
 Canada
 Cap-Vert
@@ -205,13 +212,6 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
-Côte d’Ivoire
-Danemark
-Egypte
-El Salvador
-Emirats arabes unis
-Espagne
-Estonie
 
 26 mai
 31 octobre
@@ -222,15 +222,20 @@ Estonie
 12 août
 18 décembre
 21 mai
+7 février
 27 octobre
 21 mai
 12 décembre
-28 octobre
+10 septembre
 22 avril
 24 janvier
+27 juin
+9 décembre
 24 mai
 27 février
+27 juin
 5 juin
+23 juin
 20 mars
 2 juin
 18 juillet
@@ -244,13 +249,6 @@ Estonie
 18 janvier
 28 mars
 27 décembre
-27 février
-3 décembre
-9 septembre
-22 janvier
-29 août
-27 mai
-29 mars
 
 6
 
@@ -265,15 +263,20 @@ Entrée en vigueur
 1983 A
 1992
 2001 A
+1997
 1997 A
 1992 A
 2005 A
-1998 A
+1999 S
 1998 A
 2000 A
+1990 A
+1996 A
 1993 A
 1986 Si
+1990 A
 2002 A
+1999 A
 2006 A
 1983 Si
 2005
@@ -287,13 +290,6 @@ Entrée en vigueur
 1996 A
 1997 A
 1991
-1996 A
-1982 Si
-1988 A
-1999
-2007 A
-1987
-1994
 
 1er octobre
 29 février
@@ -304,15 +300,20 @@ Entrée en vigueur
 1er octobre
 18 décembre
 21 septembre
+7 juin
 27 février
 21 septembre
 12 avril
-28 octobre
+21 décembre
 22 août
 24 mai
+27 octobre
+9 avril
 24 septembre
 1er octobre
+27 octobre
 5 octobre
+23 octobre
 20 juillet
 1er octobre
 18 novembre
@@ -326,13 +327,6 @@ Entrée en vigueur
 18 mai
 28 juillet
 27 avril
-27 juin
-1er octobre
-9 septembre
-22 mai
-29 décembre
-27 mai
-29 juillet
 
 1986
 1996
@@ -343,15 +337,20 @@ Entrée en vigueur
 1986
 1992
 2001
+1997
 1998
 1992
 2006
-1998
+1991
 1998
 2000
+1990
+1997
 1993
 1986
+1990
 2002
+1999
 2006
 1986
 2005
@@ -365,15 +364,10 @@ Entrée en vigueur
 1996
 1997
 1992
-1996
-1986
-1988
-1999
-2007
-1987
-1994
 
-Une version du champ d'application mise à jour est publiée sur le site web du DFAE
+RO 1987 390 1008, 1989 185, 1990 1193, 1991 969, 2004 3247, 2005 1523, 2006 4253,
+2008 2175 et 2010 3637.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
 5
@@ -391,13 +385,28 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Côte d’Ivoire
+Cuba
+Danemark
+Djibouti
+Egypte
+El Salvador
+Emirats arabes unis
+Equateur
+Espagne
+Estonie
 Etats-Unis
 Fidji
 Finlande
 France
+Gabon
 Gambie
+Géorgie
+Ghana
 Grèce
+Guatemala
 Guinée
+Guinée équatoriale
 Guinée-Bissau
 Honduras
 Hongrie
@@ -414,33 +423,33 @@ Jamaïque
 Japon
 Jordanie
 Kazakhstan
+Kenya
+Kirghizistan
 Lesotho
 Lettonie
-Libye
-Liechtenstein
-Lituanie
-Luxembourg
-Madagascar
-Malaisie
-Malawi
-Malte
-Maroc
-Maurice
-Mauritanie
-Mexique
-Moldova
-Monaco
-Mongolie
-Mozambique
-Myanmar
 
+27 février
+12 avril
+3 décembre
+22 novembre
+9 septembre
+22 janvier
+29 août
+7 septembre
+27 mai
+29 mars
 18 décembre
 11 avril
 15 mai
 26 juillet
+30 décembre
 16 septembre
+7 février
+22 février
 2 juin
+26 juin
 18 novembre
+2 juin
 14 mai
 23 juin
 28 août
@@ -457,37 +466,37 @@ Myanmar
 26 juin
 15 mars
 2 janvier
+5 juin
+12 novembre
 1er juillet
 25 juillet
-5 avril
-6 août
-20 août
-15 avril
-25 septembre
-10 novembre
-14 novembre
-30 septembre
-3 octobre
-30 mai
-31 mai
-4 juillet
-20 juin
-20 août
-8 décembre
-3 août
-17 novembre
 
 6
 
 Entrée en vigueur
 
+1996 A
+2001
+1982 Si
+2002 A
+1988 A
+1999
+2007 A
+1990 A
+1987
+1994
 1986
 2006 A
 1984
 1984
+1986 Si
 1996
+1997 A
 1988 A
+1988 A
+1990 A
 1992 A
+2003 A
 1990 A
 1993 A
 1986 A
@@ -504,33 +513,33 @@ Entrée en vigueur
 1987 A
 1984 Si
 2007 A
+1990 A
+2002 A
 2004 A
 1995 A
-2000 A
-1991 A
-1993 A
-1998
-1998 A
-1994
-1996 A
-1988 A
-1985 Si
-2001
-1989 A
-1986 A
-2000 A
-1997
-1997 A
-2004 A
-2004 A
 
+27 juin
+12 août
+1er octobre
+22 mars
+9 septembre
+22 mai
+29 décembre
+7 janvier
+27 mai
+29 juillet
 18 décembre
 11 août
 1er octobre
 1er octobre
+30 avril
 16 janvier
+7 juin
+22 juin
 2 juin
+26 octobre
 18 mars
+2 octobre
 14 mai
 23 octobre
 1er octobre
@@ -547,33 +556,33 @@ Entrée en vigueur
 26 juin
 1er octobre
 2 mai
+5 octobre
+12 février
 1er novembre
 25 novembre
-5 août
-6 décembre
-20 décembre
-15 août
-25 janvier
-10 mars
-14 mars
-30 septembre
-1er octobre
-30 septembre
-31 mai
-1er octobre
-20 octobre
-20 décembre
-8 avril
-3 décembre
-17 mars
 
+1996
+2001
+1986
+2003
+1988
+1999
+2007
+1991
+1987
+1994
 1986
 2006
 1986
 1986
+1987
+1997
 1997
 1988
+1988
+1990
 1993
+2003
 1990
 1993
 1986
@@ -590,8 +599,200 @@ Entrée en vigueur
 1987
 1986
 2007
+1990
+2003
 2004
 1995
+
+0.451.451
+
+Zones humides comme habitats de la sauvagine. Prot. d’amendement
+
+Entrée en vigueur
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature sans réserve
+de ratification (Si)
+
+Liban
+Libéria
+Libye
+Liechtenstein
+Lituanie
+Luxembourg
+Madagascar
+Malaisie
+Malawi
+Malte
+Maroc
+Maurice
+Mauritanie
+Mexique
+Moldova
+Monaco
+Mongolie
+Monténégro
+Mozambique
+Myanmar
+Namibie
+Népal
+Nicaragua
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélande
+Ouganda
+Ouzbékistan
+Pakistan
+Palaos
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Antilles néerlandaises
+Aruba
+Pérou
+Philippines
+Pologne
+Portugal
+République centrafricaine
+
+16 avril
+2 juillet
+5 avril
+6 août
+20 août
+15 avril
+25 septembre
+10 novembre
+14 novembre
+30 septembre
+3 octobre
+30 mai
+31 mai
+4 juillet
+20 juin
+20 août
+8 décembre
+26 avril
+3 août
+17 novembre
+23 août
+17 décembre
+30 juillet
+30 avril
+2 octobre
+3 décembre
+9 février
+4 mars
+8 octobre
+13 août
+18 octobre
+26 novembre
+16 mars
+7 juin
+12 octobre
+12 octobre
+
+1999 A
+2003 A
+2000 A
+1991 A
+1993 A
+1998
+1998 A
+1994
+1996 A
+1988 A
+1985 Si
+2001
+1989 A
+1986 A
+2000 A
+1997
+1997 A
+2007 S
+2004 A
+2004 A
+1995 A
+1987 A
+1997 A
+1987 Si
+2000 A
+1982 Si
+1987 Si
+1988
+2001 A
+1985 A
+2002 A
+1990 A
+1993 A
+1995
+1983
+1983
+
+30 mars
+8 juillet
+8 février
+18 décembre
+5 décembre
+
+1992
+1994 A
+1984 A
+1984 A
+2005 A
+
+16 août
+2 novembre
+5 août
+6 décembre
+20 décembre
+15 août
+25 janvier
+10 mars
+14 mars
+30 septembre
+1er octobre
+30 septembre
+31 mai
+1er octobre
+20 octobre
+20 décembre
+8 avril
+3 juin
+3 décembre
+17 mars
+23 décembre
+17 avril
+30 novembre
+30 août
+2 février
+1er octobre
+9 février
+4 juillet
+8 février
+1er octobre
+18 février
+26 novembre
+16 juillet
+7 octobre
+1er octobre
+1er octobre
+1er octobre
+30 mars
+8 novembre
+1er octobre
+1er octobre
+5 avril
+
+1999
+2003
 2000
 1991
 1993
@@ -607,14 +808,38 @@ Entrée en vigueur
 2000
 1997
 1998
+2006
 2004
 2005
+1995
+1988
+1997
+1987
+2001
+1986
+1987
+1988
+2002
+1986
+2003
+1990
+1993
+1995
+1986
+1986
+1986
+1992
+1994
+1986
+1986
+2006
+7
 
 0.451.451
 
-Zones humides comme habitats de la sauvagine. Prot. d’amendement
-
 Etats parties
+
+Protection de la nature et du paysage
 
 Ratification
 Adhésion (A)
@@ -623,47 +848,14 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
-Namibie
-23 août
-Nicaragua
-30 juillet
-Nigéria
-2 octobre
-Norvège
-3 décembre
-Nouvelle-Zélande
-9 février
-Ouzbékistan
-8 octobre
-Pakistan
-13 août
-Panama
-26 novembre
-Papouasie-Nouvelle-Guinée
-16 mars
-Paraguay
-7 juin
-Pays-Bas
-12 octobre
-Antilles néerlandaises
-12 octobre
-Aruba
-Pérou
-30 mars
-Philippines
-8 juillet
-Pologne
-8 février
-Portugal
-18 décembre
-République centrafricaine
-5 décembre
 République dominicaine
 15 mai
 République tchèque
 26 mars
-19 avril
+Roumanie
+21 mai
 Royaume-Uni*
+19 avril
 Akrotiri et Dhekelia
 28 juin
 Bermudes
@@ -697,30 +889,49 @@ Russie
 11 février
 Rwanda
 1er décembre
+Sainte-Lucie
+19 février
 Samoa
 6 octobre
+Sao Tomé-et-Principe
+21 août
+Sénégal
+15 mai
+Seychelles
+22 novembre
+Sierra Leone
+13 décembre
+Slovaquie
+31 mars
+Slovénie
+13 avril
+Soudan
+7 janvier
+Sri Lanka
+15 juin
+Suède
+3 mai
+Suisse
+30 mai
+Syrie
+5 mars
+Tadjikistan
+18 juillet
+Tanzanie
+13 avril
+Tchad
+13 juin
+Thaïlande
+13 mai
+Togo
+4 juillet
+8
 
 Entrée en vigueur
 
-1995 A
-1997 A
-2000 A
-1982 Si
-1987 Si
-2001 A
-1985 A
-1990 A
-1993 A
-1995
-1983
-1983
-1992
-1994 A
-1984 A
-1984 A
-2005 A
 2002 A
 1993 S
+1991 A
 1984
 2002 A
 1984
@@ -728,26 +939,9 @@ Entrée en vigueur
 1998
 1984
 
-23 décembre
-30 novembre
-2 février
-1er octobre
-9 février
-8 février
-1er octobre
-26 novembre
-16 juillet
-7 octobre
-1er octobre
-1er octobre
-1er octobre
-30 mars
-8 novembre
-1er octobre
-1er octobre
-5 avril
 15 septembre
 1er janvier
+21 mai
 1er octobre
 28 octobre
 1er octobre
@@ -755,26 +949,9 @@ Entrée en vigueur
 8 janvier
 1er octobre
 
-1995
-1997
-2001
-1986
-1987
-2002
-1986
-1990
-1993
-1995
-1986
-1986
-1986
-1992
-1994
-1986
-1986
-2006
 2002
 1993
+1991
 1986
 2002
 1986
@@ -812,22 +989,72 @@ Entrée en vigueur
 1998
 1992 A
 2005 A
+2002 A
 2004 A
+2006 A
+1985
+2004 A
+1999 A
+1993 S
+2004 A
+2005 A
+1990 A
+1984 Si
+1984 Si
+1998 A
+2001 A
+2000 A
+1990
+1998
+1995 A
 
 8 janvier
 11 février
 1er avril
+19 juin
 6 février
+21 décembre
+1er octobre
+22 mars
+13 avril
+1er janvier
+13 août
+7 mai
+15 octobre
+1er octobre
+1er octobre
+5 juillet
+18 novembre
+13 août
+13 octobre
+13 septembre
+4 novembre
 
 1999
 1992
 2006
+2002
 2005
-7
+2006
+1986
+2005
+2000
+1993
+2004
+2005
+1990
+1986
+1986
+1998
+2001
+2000
+1990
+1998
+1995
 
 0.451.451
 
-Protection de la nature et du paysage
+Zones humides comme habitats de la sauvagine. Prot. d’amendement
 
 Etats parties
 
@@ -838,111 +1065,77 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
-Sao Tomé-et-Principe
-Sénégal
-Seychelles
-Sierra Leone
-Slovaquie
-Slovénie
-Suède
-Suisse
-Syrie
-Tadjikistan
-Tanzanie
-Thaïlande
-Togo
 Trinité-et-Tobago
 Tunisie
+Turkménistan
 Turquie
+Ukraine
 Venezuela
+Vietnam
+Yémen
 Zambie
 
-21 août
-15 mai
-22 novembre
-13 décembre
-31 mars
-13 avril
-3 mai
-30 mai
-5 mars
-18 juillet
-13 avril
-13 mai
-4 juillet
 21 décembre
 15 mai
+3 mars
 13 juillet
+15 juillet
 23 novembre
+20 septembre
+8 octobre
 28 août
 
 *
-a
 
-8
+a
 
 Entrée en vigueur
 
-2006 A
-1985
-2004 A
-1999 A
-1993 S
-2004 A
-1984 Si
-1984 Si
-1998 A
-2001 A
-2000 A
-1998
-1995 A
 1992 A
 1987 A
+2009 A
 1994 A
+1997 S
 1988 A
+1988 A
+2008 A
 1991 A
 
-21 décembre
-1er octobre
-22 mars
-13 avril
-1er janvier
-13 août
-1er octobre
-1er octobre
-5 juillet
-18 novembre
-13 août
-13 septembre
-4 novembre
 21 avril
 15 mai
+3 juillet
 13 novembre
+11 février
 23 novembre
+20 janvier
+8 février
 28 décembre
 
-2006
-1986
-2005
-2000
-1993
-2004
-1986
-1986
-1998
-2001
-2000
-1998
-1995
 1993
 1987
+2009
 1994
+1977
 1988
+1989
+2008
 1991
 
-Les réserves et déclarations ne sont pas publiées au RO.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet de l'UNESCO:
+http://www.unesco.org/new/fr/unesco/
+ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne
 Du 1er oct. 1986 au 30 juin 1997, le protocole était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 9 juin 1997, le protocole est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+
+9
+
+0.451.451
+
+10
+
+Protection de la nature et du paysage
