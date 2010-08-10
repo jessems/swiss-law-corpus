@@ -4,8 +4,8 @@ sr: "0.451.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/380_380_380"
 title: "Protocollo del 3 dicembre 1982 che modifica la Convenzione sulle zone umide d'importanza internazionale segnatamente come habitat degli uccelli acquatici e palustri"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20080401-it-pdf-a.pdf"
+version: "2010-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20100811/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20100811-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conchiuso a Parigi il 3 dicembre 1982
 Firmato dalla Svizzera il 30 maggio 19842
 Entrato in vigore per la Svizzera il 1° ottobre 1986
 
-(Stato 1° aprile 2008)
+(Stato 11 agosto 2010)
 
 Le Parti contraenti,
 considerato che per l’efficacia della Convenzione sulle zone umide d’importanza
@@ -33,12 +33,13 @@ emendamento, per cui risulterebbe ardua qualsiasi modificazione del testo eventu
 hanno convenuto quanto segue:
 Art. 1
 Tra gli articoli 10 e 11 della Convenzione è inserito l’articolo seguente:
-Art. 10bis
 …4
 Art. 2
 Alla locuzione «il testo inglese servendo da riferimento in caso di divergenze
 d’interpretazione», contenuta nella clausola seguente l’articolo 12 della Convenzione, è sostituita la locuzione «tutti i testi essendo parimenti autentici».
-
+Art. 3
+Il testo rettificato della versione originale francese della Convenzione è riprodotto in
+allegato al presente Protocollo.
 RU 1987 380
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -48,7 +49,7 @@ Senza riserva di ratificazione.
 3
 RS 0.451.145
 4
-Testo inserito nella Conv. menzionata.
+Il testo della modifica può essere consultato alla ru 1987 380..
 
 1
 
@@ -56,9 +57,6 @@ Testo inserito nella Conv. menzionata.
 
 Protezione della natura e del paesaggio
 
-Art. 3
-Il testo rettificato della versione originale francese della Convenzione è riprodotto in
-allegato al presente Protocollo.
 Art. 4
 Il presente Protocollo è aperto alla firma, dal 3 dicembre 1982, alla sede
 dell’UNESCO a Parigi.
@@ -98,18 +96,18 @@ vi hanno aderito.
 dell’articolo 5, il Protocollo entra in vigore alla data della sua firma senza riserva di
 ratificazione, accettazione o approvazione oppure della ratificazione, accettazione,
 approvazione o adesione.
-
-2
-
-Zone umide d’importanza internazionale segnatamente come habitat
-degli uccelli acquatici e palustri – Prot.
-
-0.451.451
-
 3. Per quanto concerne qualsiasi Stato che diventa Parte contraente del presente
 Protocollo nel modo descritto nei numeri 1 e 2 dell’articolo 5 durante il periodo
 intercorrente tra l’apertura alla firma e l’entrata in vigore del presente Protocollo,
 quest’ultimo entra in vigore alla data stabilita nel numero I.
+
+2
+
+Zone umide d’importanza internazionale segnatamente come habitat
+degli uccelli acquatici e palustri. Prot.
+
+0.451.451
+
 Art. 7
 1. Il testo originale del presente Protocollo nelle lingue inglese e francese, ciascuna
 versione essendo parimente autentica, sarà affidato al Depositario, il quale ne rilascerà copie certificate conformi a tutte le Parti che l’avranno firmato o che avranno
@@ -149,7 +147,7 @@ RS 0.120
 
 Protezione della natura e del paesaggio
 
-Campo d'applicazione il 1° aprile 20086
+Campo d'applicazione l'11 agosto 20106
 Stati partecipanti
 
 Ratifica
@@ -166,19 +164,25 @@ Armenia
 Australia
 Austria
 Azerbaigian
+Bahamas
 Bahrein
 Bangladesh
 Barbados
-Belgio
+Belarus
 Belize
 Benin
+Bolivia
+Botswana
 Brasile
 Bulgaria
+Burkina Faso
 Burundi
+Cambogia
 Camerun
 Canada
 Capo Verde
 Ceca, Repubblica
+Ciad
 Cile
 Cina
 Hong Kong
@@ -187,15 +191,6 @@ Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corea (Sud)
-Costa Rica
-Côte d'Ivoire
-Danimarca
-Dominicana, Repubblica
-Egitto
-El Salvador
-Emirati Arabi Uniti
-Estonia
 
 31 ottobre
 2 giugno
@@ -204,19 +199,25 @@ Estonia
 12 agosto
 18 dicembre
 21 maggio
+7 febbraio
 27 ottobre
 21 maggio
 12 dicembre
-28 ottobre
+10 settembre
 22 aprile
 24 gennaio
+27 giugno
+9 dicembre
 24 maggio
 27 febbraio
+27 giugno
 5 giugno
+23 giugno
 20 marzo
 2 giugno
 18 luglio
 26 marzo
+13 giugno
 14 febbraio
 31 marzo
 9 giugno
@@ -225,15 +226,6 @@ Estonia
 9 febbraio
 18 giugno
 18 gennaio
-28 marzo
-27 dicembre
-27 febbraio
-3 dicembre
-15 maggio
-9 settembre
-22 gennaio
-29 agosto
-29 marzo
 
 6
 
@@ -248,19 +240,25 @@ Entrata in vigore
 1983 A
 1992
 2001 A
+1997
 1997 A
 1992 A
 2005 A
-1998 A
+1999 S
 1998 A
 2000 A
+1990 A
+1996 A
 1993 A
 1986 F
+1990 A
 2002 A
+1999 A
 2006 A
 1983 F
 2005
 1993 S
+1990
 1985
 1992 A
 1997
@@ -269,15 +267,6 @@ Entrata in vigore
 1995 A
 1998 A
 1996 A
-1997 A
-1991
-1996 A
-1982 F
-2002 A
-1988 A
-1999
-2007 A
-1994
 
 29 febbraio
 2 ottobre
@@ -286,19 +275,25 @@ Entrata in vigore
 1° ottobre
 18 dicembre
 21 settembre
+7 giugno
 27 febbraio
 21 settembre
 12 aprile
-28 ottobre
+21 dicembre
 22 agosto
 24 maggio
+27 ottobre
+9 aprile
 24 settembre
 1° ottobre
+27 ottobre
 5 ottobre
+23 ottobre
 20 luglio
 1° ottobre
 18 novembre
 1° gennaio
+13 ottobre
 1° ottobre
 31 luglio
 1° luglio
@@ -307,18 +302,6 @@ Entrata in vigore
 9 giugno
 18 ottobre
 18 maggio
-28 luglio
-27 aprile
-27 giugno
-1° ottobre
-15 settembre
-9 settembre
-22 maggio
-29 dicembre
-29 luglio
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
 
 1996
 2005
@@ -327,19 +310,25 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1986
 1992
 2001
+1997
 1998
 1992
 2006
-1998
+1991
 1998
 2000
+1990
+1997
 1993
 1986
+1990
 2002
+1999
 2006
 1986
 2005
 1993
+1990
 1986
 1992
 1997
@@ -348,18 +337,14 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1995
 1998
 1996
-1997
-1992
-1996
-1986
-2002
-1988
-1999
-2007
-1994
+
+RU 1987 390 1008, 1989 185, 1990 1193, 1991 969, 2004 3247, 2005 1523, 2006 4253,
+2008 2175 e 2010 3637.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 Zone umide d’importanza internazionale segnatamente come habitat
-degli uccelli acquatici e palustri – Prot.
+degli uccelli acquatici e palustri. Prot.
 
 Stati partecipanti
 
@@ -370,17 +355,34 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Corea (Sud)
+Costa Rica
+Côte d'Ivoire
+Cuba
+Danimarca
+Dominicana, Repubblica
+Ecuador
+Egitto
+El Salvador
+Emirati Arabi Uniti
+Estonia
 Figi
 Filippine
 Finlandia
 Francia
+Gabon
 Gambia
+Georgia
 Germania
+Ghana
 Giamaica
 Giappone
+Gibuti
 Giordania
 Grecia
+Guatemala
 Guinea
+Guinea equatoriale
 Guinea-Bissau
 Honduras
 India
@@ -392,9 +394,193 @@ Islanda
 Isole Marshall
 Israele
 Italia
+
+28 marzo
+27 dicembre
+27 febbraio
+12 aprile
+3 dicembre
+15 maggio
+7 settembre
+9 settembre
+22 gennaio
+29 agosto
+29 marzo
+11 aprile
+8 luglio
+15 maggio
+26 luglio
+30 dicembre
+16 settembre
+7 febbraio
+13 gennaio
+22 febbraio
+7 ottobre
+26 giugno
+22 novembre
+15 marzo
+2 giugno
+26 giugno
+18 novembre
+2 giugno
+14 maggio
+23 giugno
+9 marzo
+8 aprile
+29 aprile
+17 ottobre
+15 novembre
+11 giugno
+13 luglio
+12 novembre
+27 luglio
+
+0.451.451
+
+Entrata in vigore
+
+1997 A
+1991
+1996 A
+2001
+1982 F
+2002 A
+1990 A
+1988 A
+1999
+2007 A
+1994
+2006 A
+1994 A
+1984
+1984
+1986 F
+1996
+1997 A
+1983 F
+1988 A
+1997 A
+1987 A
+2002 A
+1984 F
+1988 A
+1990 A
+1992 A
+2003 A
+1990 A
+1993 A
+1984 A
+1992 A
+1986 A
+2007 A
+1984 F
+1986 F
+2004 A
+1996
+1987
+
+28 luglio
+27 aprile
+27 giugno
+12 agosto
+1° ottobre
+15 settembre
+7 gennaio
+9 settembre
+22 maggio
+29 dicembre
+29 luglio
+11 agosto
+8 novembre
+1° ottobre
+1° ottobre
+30 aprile
+16 gennaio
+7 giugno
+1° ottobre
+22 giugno
+7 febbraio
+26 giugno
+22 marzo
+1° ottobre
+2 giugno
+26 ottobre
+18 marzo
+2 ottobre
+14 maggio
+23 ottobre
+1° ottobre
+8 agosto
+1° ottobre
+17 febbraio
+1° ottobre
+1° ottobre
+13 novembre
+12 marzo
+27 luglio
+
+1997
+1992
+1996
+2001
+1986
+2002
+1991
+1988
+1999
+2007
+1994
+2006
+1994
+1986
+1986
+1987
+1997
+1997
+1986
+1988
+1998
+1987
+2003
+1986
+1988
+1990
+1993
+2003
+1990
+1993
+1986
+1992
+1986
+2008
+1986
+1986
+2004
+1997
+1987
+
+5
+
+0.451.451
+
+Protezione della natura e del paesaggio
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
 Kazakstan
+Kenya
+Kirghizistan
 Lesotho
 Lettonia
+Libano
+Liberia
 Libia
 Liechtenstein
 Lituania
@@ -410,33 +596,32 @@ Messico
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
+Myanmar
+Namibia
+Nepal
+Nicaragua
+Niger
+Nigeria
+Norvegia
+Nuova Zelanda
+Paesi Bassi
+Antille olandesi
+Aruba
+Pakistan
+Palau
+Panama
+Papua Nuova Guinea
+Paraguay
 
-11 aprile
-8 luglio
-15 maggio
-26 luglio
-16 settembre
-13 gennaio
-7 ottobre
-26 giugno
-15 marzo
-2 giugno
-18 novembre
-14 maggio
-23 giugno
-9 marzo
-8 aprile
-29 aprile
-17 ottobre
-15 novembre
-11 giugno
-13 luglio
-12 novembre
-27 luglio
 2 gennaio
+5 giugno
+12 novembre
 1° luglio
 25 luglio
+16 aprile
+2 luglio
 5 aprile
 6 agosto
 20 agosto
@@ -452,37 +637,26 @@ Mozambico
 20 giugno
 20 agosto
 8 dicembre
+26 aprile
 3 agosto
+17 novembre
+23 agosto
+17 dicembre
+30 luglio
+30 aprile
+2 ottobre
+3 dicembre
+9 febbraio
+12 ottobre
+12 ottobre
 
-0.451.451
-
-Entrata in vigore
-
-2006 A
-1994 A
-1984
-1984
-1996
-1983 F
-1997 A
-1987 A
-1984 F
-1988 A
-1992 A
+2007 A
 1990 A
-1993 A
-1984 A
-1992 A
-1986 A
-2007 A
-1984 F
-1986 F
-2004 A
-1996
-1987
-2007 A
+2002 A
 2004 A
 1995 A
+1999 A
+2003 A
 2000 A
 1991 A
 1993 A
@@ -498,54 +672,46 @@ Entrata in vigore
 2000 A
 1997
 1997 A
+2007 S
 2004 A
+2004 A
+1995 A
+1987 A
+1997 A
+1987 F
+2000 A
+1982 F
+1987 F
+1983
+1983
 
-11 agosto
-2006
-8 novembre 1994
-1° ottobre
-1986
-1° ottobre
-1986
-16 gennaio
-1997
-1° ottobre
-1986
-7 febbraio
-1998
-26 giugno
-1987
-1° ottobre
-1986
-2 giugno
-1988
-18 marzo
-1993
-14 maggio
-1990
-23 ottobre
-1993
-1° ottobre
-1986
-8 agosto
-1992
-1° ottobre
-1986
-17 febbraio
-2008
-1° ottobre
-1986
-1° ottobre
-1986
-13 novembre 2004
-12 marzo
-1997
-27 luglio
-1987
+13 agosto
+18 ottobre
+26 novembre
+16 marzo
+7 giugno
+
+1985 A
+2002 A
+1990 A
+1993 A
+1995
+
+6
+
+Entrata in vigore
+
 2 maggio
 2007
+5 ottobre
+1990
+12 febbraio
+2003
 1° novembre 2004
 25 novembre 1995
+16 agosto
+1999
+2 novembre 2003
 5 agosto
 2000
 6 dicembre 1991
@@ -571,14 +737,45 @@ Entrata in vigore
 20 dicembre 1997
 8 aprile
 1998
+3 giugno
+2006
 3 dicembre 2004
-5
+17 marzo
+2005
+23 dicembre 1995
+17 aprile
+1988
+30 novembre 1997
+30 agosto
+1987
+2 febbraio
+2001
+1° ottobre
+1986
+9 febbraio
+1987
+1° ottobre
+1986
+1° ottobre
+1986
+1° ottobre
+1986
+1° ottobre
+1986
+18 febbraio
+2003
+26 novembre 1990
+16 luglio
+1993
+7 ottobre
+1995
 
 0.451.451
 
-Stati partecipanti
+Zone umide d’importanza internazionale segnatamente come habitat
+degli uccelli acquatici e palustri. Prot.
 
-Protezione della natura e del paesaggio
+Stati partecipanti
 
 Ratifica
 Adesione (A)
@@ -587,31 +784,6 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Myanmar
-17 novembre
-Namibia
-23 agosto
-Nicaragua
-30 luglio
-Nigeria
-2 ottobre
-Norvegia
-3 dicembre
-Nuova Zelanda
-9 febbraio
-Paesi Bassi
-12 ottobre
-Antille olandesi
-12 ottobre
-Aruba
-Pakistan
-13 agosto
-Panama
-26 novembre
-Papua Nuova Guinea
-16 marzo
-Paraguay
-7 giugno
 Perù
 30 marzo
 Polonia
@@ -643,17 +815,21 @@ Jersey
 19 aprile
 Montserrat
 19 aprile
-Sant'Elena e dipendenze (Ascen19 aprile
-sion e Tristan da Cunha)
+Sant'Elena e dipendenze
+(Ascension e Tristan da Cunha)19 aprile
 Territorio britannico dell'Oceano
 Indiano
 8 settembre
 Rep. Centrafricana
 5 dicembre
+Romania
+21 maggio
 Ruanda
 1° dicembre
 Russia
 11 febbraio
+Saint Lucia
+19 febbraio
 Samoa
 6 ottobre
 São Tomé e Príncipe
@@ -664,22 +840,25 @@ Senegal
 15 maggio
 Sierra Leone
 13 dicembre
-6
+Siria
+5 marzo
+Slovacchia
+31 marzo
+Slovenia
+13 aprile
+Spagna
+27 maggio
+Sri Lanka
+15 giugno
+Stati Uniti
+18 dicembre
+Sudafrica
+26 maggio
+Sudan
+7 gennaio
 
 Entrata in vigore
 
-2004 A
-1995 A
-1997 A
-2000 A
-1982 F
-1987 F
-1983
-1983
-1985 A
-1990 A
-1993 A
-1995
 1992
 1984 A
 1984 A
@@ -688,19 +867,6 @@ Entrata in vigore
 1984
 1984
 
-17 marzo
-23 dicembre
-30 novembre
-2 febbraio
-1° ottobre
-9 febbraio
-1° ottobre
-1° ottobre
-1° ottobre
-1° ottobre
-26 novembre
-16 luglio
-7 ottobre
 30 marzo
 1° ottobre
 1° ottobre
@@ -709,19 +875,6 @@ Entrata in vigore
 1° ottobre
 1° ottobre
 
-2005
-1995
-1997
-2001
-1986
-1987
-1986
-1986
-1986
-1986
-1990
-1993
-1995
 1992
 1986
 1986
@@ -765,36 +918,69 @@ Entrata in vigore
 
 1998
 2005 A
+1991 A
 2005 A
 1992 A
+2002 A
 2004 A
 2006 A
 2004 A
 1985
 1999 A
+1998 A
+1993 S
+2004 A
+1987
+1990 A
+1986
+1983 F
+2005 A
 
 8 gennaio
 5 aprile
+21 maggio
 1° aprile
 11 febbraio
+19 giugno
 6 febbraio
 21 dicembre
 22 marzo
 1° ottobre
 13 aprile
+5 luglio
+1° gennaio
+13 agosto
+27 maggio
+15 ottobre
+18 dicembre
+1° ottobre
+7 maggio
 
 1999
 2006
+1991
 2006
 1992
+2002
 2005
 2006
 2005
 1986
 2000
+1998
+1993
+2004
+1987
+1990
+1986
+1986
+2005
 
-Zone umide d’importanza internazionale segnatamente come habitat
-degli uccelli acquatici e palustri – Prot.
+7
+
+0.451.451
+
+Protezione della natura e del paesaggio
 
 Stati partecipanti
 
@@ -805,12 +991,6 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Siria
-Slovacchia
-Slovenia
-Spagna
-Stati Uniti
-Sudafrica
 Svezia
 Svizzera
 Tagikistan
@@ -820,17 +1000,16 @@ Togo
 Trinidad e Tobago
 Tunisia
 Turchia
+Turkmenistan
+Ucraina
+Uganda
 Ungheria
 Uzbekistan
 Venezuela
+Vietnam
+Yemen
 Zambia
 
-5 marzo
-31 marzo
-13 aprile
-27 maggio
-18 dicembre
-26 maggio
 3 maggio
 30 maggio
 18 luglio
@@ -840,23 +1019,22 @@ Zambia
 21 dicembre
 15 maggio
 13 luglio
+3 marzo
+15 luglio
+4 marzo
 28 agosto
 8 ottobre
 23 novembre
+20 settembre
+8 ottobre
 28 agosto
 
 *
 
-0.451.451
+8
 
 Entrata in vigore
 
-1998 A
-1993 S
-2004 A
-1987
-1986
-1983 F
 1984 F
 1984 F
 2001 A
@@ -866,17 +1044,16 @@ Entrata in vigore
 1992 A
 1987 A
 1994 A
+2009 A
+1997 S
+1988
 1986 A
 2001 A
 1988 A
+1988 A
+2008 A
 1991 A
 
-5 luglio
-1° gennaio
-13 agosto
-27 maggio
-18 dicembre
-1° ottobre
 1° ottobre
 1° ottobre
 18 novembre
@@ -886,17 +1063,16 @@ Entrata in vigore
 21 aprile
 15 maggio
 13 novembre
+3 luglio
+11 febbraio
+4 luglio
 1° ottobre
 8 febbraio
 23 novembre
+20 gennaio
+8 febbraio
 28 dicembre
 
-1998
-1993
-2004
-1987
-1986
-1986
 1986
 1986
 2001
@@ -906,18 +1082,18 @@ Entrata in vigore
 1993
 1987
 1994
+2009
+1977
+1988
 1986
 2002
 1988
+1989
+2008
 1991
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU.
-
-7
-
-0.451.451
-
-8
-
-Protezione della natura e del paesaggio
+Le riserve e dichiarazioni, non sono pubblicate nella RU. I testi francese e inglese
+possono essere consultati sul sito Internet dell’UNESCO:
+http://www.unesco.org/new/en/unesco/ o richiesti alla Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
