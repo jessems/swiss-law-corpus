@@ -4,8 +4,8 @@ sr: "0.451.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139"
 title: "Convention du 2 février 1971 relative aux zones humides d'importance internationale particulièrement comme habitats des oiseaux d'eau"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20080401-fr-pdf-a.pdf"
+version: "2010-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20100811/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20100811-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,9 @@ Approuvée par l’Assemblée fédérale le 19 juin 19752
 Instrument de ratification déposé par la Suisse le 16 janvier 1976
 Entrée en vigueur pour la Suisse le 16 mai 1976
 
-(Etat le 1er avril 2008)
+(Etat le 11
+
+août 2010)
 
 Les Parties contractantes,
 Reconnaissant l’interdépendance de l’homme et de son environnement,
@@ -44,12 +46,12 @@ mètres.
 2. Au sens de la présente Convention, les oiseaux d’eau sont les oiseaux dont
 l’existence dépend, écologiquement, des zones humides.
 
-RO 1976 1139; 1987 384; FF 1974 II 553
-Texte corrigé de la version originale française selon l’art. 3 du prot. du 3 déc. 1982, en
-vigueur pour la Suisse depuis le 1er oct. 1986 (RS 0.451.451)
-2
-Art. 1 al. 1 de l’AF du 19 juin 1975 (RS 451.41)
+RO 1976 1139, 1987 384; FF 1974 II 553
 1
+Texte corrigé de la version originale française selon l’art. 3 du prot. du 3 déc. 1982, en
+vigueur pour la Suisse depuis le 1er oct. 1986 (RO 1987 380)
+2
+Art. 1 al. 1 de l’AF du 19 juin 1975 (RO 1095 2221)
 
 1
 
@@ -59,7 +61,7 @@ Protection de la nature et du paysage
 
 Art. 2
 1. Chaque Partie contractante devra désigner les zones humides appropriées de son
-territoire à inclure dans la liste des zones humides d’importance internationale, appelée ci-après «la liste», et qui est tenue par le Bureau institué en vertu de l’article 8.
+territoire à inclure dans la liste des zones humides d’importance internationale, appelée ci-après «la liste», et qui est tenue par le Bureau institué en vertu de l’art. 8.
 Les limites de chaque zone humide devront être décrites de façon précise et reportées sur une carte, et elles pourront inclure des zones de rives ou de côtes adjacentes
 à la zone humide et des îles ou des étendues d’eau marine d’une profondeur supérieure à six mètres à marée basse, entourée par la zone humide, particulièrement
 lorsque ces zones, îles ou étendues d’eau ont de l’importance en tant qu’habitat des
@@ -71,10 +73,10 @@ soit.3
 trouve située.
 4. Chaque Partie contractante désigne au moins une zone humide à inscrire sur la
 liste au moment de signer la Convention ou de déposer son instrument de ratification
-ou d’adhésion, conformément aux dispositions de l’article 9.
+ou d’adhésion, conformément aux dispositions de l’art. 9.
 5. Toute Partie contractante a le droit d’ajouter à la liste d’autres zones humides situées sur son territoire, d’étendre celles qui sont déjà inscrites, ou pour des raisons
 pressantes d’intérêt national, de retirer de la liste ou de réduire l’étendue des zones
-humides déjà inscrites et, le plus rapidement possible, elle informe de ces modifications l’organisation ou le gouvernement responsable des fonctions du Bureau permanent spécifiées par l’article 8.
+humides déjà inscrites et, le plus rapidement possible, elle informe de ces modifications l’organisation ou le gouvernement responsable des fonctions du Bureau permanent spécifiées par l’art. 8.
 6. Chaque Partie contractante tient compte de ses responsabilités internationales, sur
 le plan international, pour la conservation, la gestion, et l’utilisation rationnelle des
 populations migratrices d’oiseaux d’eau, tant lorsqu’elle désigne les zones humides
@@ -102,7 +104,7 @@ Zones humides comme habitats des oiseaux d’eau
 2. Chaque Partie contractante prend les dispositions nécessaires pour être informée
 dès que possible des modifications des caractéristiques écologiques des zones humides situées sur son territoire et inscrites sur la liste, qui se sont produits, ou sont en
 train ou susceptibles de se produire, par suite d’évolutions technologiques, de pollution ou d’une autre intervention humaine. Les informations sur de telles modifications seront transmises sans délai à l’organisation ou au gouvernement responsable
-des fonctions du Bureau permanent spécifiées à l’article 8.
+des fonctions du Bureau permanent spécifiées à l’art. 8.
 Art. 4
 1. Chaque Partie contractante favorise la conservation des zones humides et des
 oiseaux d’eau en créant des réserves naturelles dans les zones humides, que celles-ci
@@ -125,9 +127,10 @@ Elles s’efforcent en même temps de coordonner et de soutenir leurs politiques
 leur flore et de leur faune.
 Art. 6
 1. Il est institué une Conférence des Parties contractantes pour examiner et promouvoir la mise en application de la présente Convention. Le Bureau dont il est fait
-mention au paragraphe 1 de l’article 8 convoque des sessions ordinaires de la Conférence à des intervalles de trois ans au plus, à moins que la Conférence n’en décide
-autrement, et des sessions extraordinaires lorsque la demande écrite en est faite par
-au moins un tiers des Parties contractantes. La Conférence des Parties contractantes
+mention au par. 1 de l’art. 8 convoque des sessions ordinaires de la Conférence à des
+intervalles de trois ans au plus, à moins que la Conférence n’en décide autrement, et
+des sessions extraordinaires lorsque la demande écrite en est faite par au moins un
+tiers des Parties contractantes. La Conférence des Parties contractantes détermine, à
 
 3
 
@@ -135,8 +138,7 @@ au moins un tiers des Parties contractantes. La Conférence des Parties contract
 
 Protection de la nature et du paysage
 
-détermine, à chacune de ses sessions ordinaires, la date et le lieu de sa prochaine
-session ordinaire.5
+chacune de ses sessions ordinaires, la date et le lieu de sa prochaine session ordinaire.5
 2. La Conférence des Parties contractantes aura compétence:6
 a)
 
@@ -147,7 +149,7 @@ c)
 
 pour examiner les informations sur les modifications des caractéristiques
 écologiques des zones humides inscrites dans la liste fournies en exécution
-du paragraphe 2 de l’article 3,
+du par. 2 de l’art. 3,
 
 d)
 
@@ -220,18 +222,19 @@ moment où une autre organisation ou un gouvernement sera désigné par une majo
 
 a)
 
-d’aider à convoquer et à organiser les conférences visées à l’article 6,
+d’aider à convoquer et à organiser les conférences visées à l’art. 6,
 
 b)
 
 de tenir la liste des zones humides d’importance internationale, et recevoir
-des Parties contractantes les informations prévues par le paragraphe 5 de
-l’article 2, sur toutes additions, extensions, suppressions ou diminutions, relatives aux zones humides inscrites sur la liste,
+des Parties contractantes les informations prévues par le par. 5 de l’art. 2, sur
+toutes additions, extensions, suppressions ou diminutions, relatives aux zones humides inscrites sur la liste,
 
 c)
 
 de recevoir des Parties contractantes les informations prévues conformément
-au paragraphe 2 de l’article 3 sur toutes modifications des conditions écologiques des zones humides inscrites sur la liste,
+au par. 2 de l’art. 3 sur toutes modifications des conditions écologiques des
+zones humides inscrites sur la liste,
 
 d)
 
@@ -279,8 +282,8 @@ ratification ou d’adhésion auprès du Directeur général de l’Organisation
 Unies pour l’éducation, la science et la culture (ci-après appelée le «Dépositaire»).
 Art. 10
 1. La Convention entrera en vigueur quatre mois après que sept Etat seront devenus
-Parties contractantes à la Convention conformément aux dispositions du paragraphe
-2 de l’article 9.
+Parties contractantes à la Convention conformément aux dispositions du par. 2 de
+l’art. 9.
 2. Par la suite, la Convention entrera en vigueur, pour chacune des Parties contractantes, quatre mois après la date de sa signature sans réserve de ratification, ou du
 dépôt de son instrument de ratification ou d’adhésion.
 Art. 10bis15
@@ -301,14 +304,15 @@ commentaires reçus à cette date.
 
 RS 0.193.501
 Introduit par l’art. 1 du prot. du 3 déc. 1982, en vigueur pour la Suisse depuis
-le 1er oct. 1986 (RS 0.451.451).
+le 1er oct. 1986 (RO 1987 380).
 
 Zones humides comme habitats des oiseaux d’eau
 
 0.451.45
 
-4. Une réunion des Parties contractantes en vue d’examiner un amendement communiqué en conformité avec le paragraphe 3 est convoquée par le Bureau à la demande écrite d’un tiers du nombre des Parties contractantes. Le Bureau consulte les
-Parties en ce qui concerne la date et le lieu de la réunion.
+4. Une réunion des Parties contractantes en vue d’examiner un amendement communiqué en conformité avec le par. 3 est convoquée par le Bureau à la demande
+écrite d’un tiers du nombre des Parties contractantes. Le Bureau consulte les Parties
+en ce qui concerne la date et le lieu de la réunion.
 5. Les amendements sont adoptés à la majorité des deux tiers des Parties contractantes présentes et votantes.
 6. Lorsqu’il a été adopté, un amendement entre en vigueur, pour les Parties contractantes qui l’ont accepté, le premier jour du quatrième mois suivant la date à laquelle
 deux tiers des Parties contractantes ont déposé un instrument d’acceptation auprès
@@ -322,7 +326,8 @@ cinq ans après la date à laquelle elle sera entrée en vigueur pour cette Part
 faisant par écrit la notification au Dépositaire. La dénonciation prendra effet quatre
 mois après le jour où la notification en aura été reçue par le Dépositaire.
 Art. 12
-1. Le Dépositaire informera aussitôt que possible tous les Etats ayant signé la Convention ou y ayant adhéré:
+1. Le Dépositaire informera aussitôt que possible tous les Etats ayant signé la
+Convention ou y ayant adhéré:
 a)
 
 des signatures de la Convention,
@@ -344,7 +349,7 @@ e)
 des notifications de dénonciation de la Convention.
 
 2. Lorsque la Convention sera entrée en vigueur, le Dépositaire la fera enregistrer au
-Secrétariat des Nations Unies conformément à l’article 102 de la Charte16.
+Secrétariat des Nations Unies conformément à l’art. 102 de la Charte16.
 En foi de quoi, les soussignés, dûment mandatés à cet effet, ont signé la présente
 Convention.
 
@@ -363,7 +368,18 @@ lequel exemplaire sera confié au Dépositaire qui en délivrera des copies cert
 conformes à toutes les Parties contractantes.17
 (Suivent les signatures)
 
-Champ d’application le 1er avril 200818
+17
+
+8
+
+Nouvelle teneur selon l’art. 2 du prot. du 3 déc. 1982, en vigueur pour la Suisse depuis le
+1er oct. 1986 (RO 1987 380).
+
+0.451.45
+
+Zones humides comme habitats des oiseaux d’eau
+
+Champ d’application le 11 août 201018
 Etats parties
 
 Ratification
@@ -376,7 +392,7 @@ de ratification (Si)
 Afrique du Sud
 Albanie
 Algérie
-Allemagne
+Allemagne*
 Antigua-et-Barbuda
 Argentine
 Arménie
@@ -387,18 +403,26 @@ Bahreïn
 Bangladesh
 Barbade
 Bélarus
-Belgique
+Belgique*
 Belize
 Bénin
 Bolivie
 Bosnie et Herzégovine
 Brésil
-Bulgarie
+Bulgarie*
 Burkina Faso
 Burundi
 Cambodge
 Cameroun
 Canada
+Cap-Vert
+Chili
+Chine
+Hong Konga
+Chypre
+Colombie
+Comores
+Congo (Brazzaville)
 
 12 mars
 31 octobre
@@ -426,11 +450,16 @@ Canada
 23 juin
 20 mars
 15 janvier
+18 juillet
+27 juillet
+31 mars
+9 juin
+11 juillet
+18 juin
+9 février
+18 juin
 
-17
 18
-
-8
 
 Entrée en vigueur
 
@@ -460,6 +489,14 @@ Entrée en vigueur
 1999 A
 2006 A
 1981 A
+2005 A
+1981 A
+1992 A
+1997
+2001 A
+1998 A
+1995 A
+1998 A
 
 21 décembre
 29 février
@@ -487,6 +524,14 @@ Entrée en vigueur
 23 octobre
 20 juillet
 15 mai
+18 novembre
+27 novembre
+31 juillet
+1er juillet
+11 novembre
+18 octobre
+9 juin
+18 octobre
 
 1975
 1996
@@ -514,199 +559,6 @@ Entrée en vigueur
 1999
 2006
 1981
-
-Nouvelle teneur selon l’art. 2 du prot. du 3 déc. 1982, en vigueur pour la Suisse depuis le
-1er oct. 1986 (RS 0.451.451).
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-0.451.45
-
-Zones humides comme habitats des oiseaux d’eau
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-Signature sans réserve
-de ratification (Si)
-
-Cap-Vert
-Chili
-Chine
-Hong Konga
-Chypre
-Colombie
-Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Sud)
-Costa Rica
-Côte d’Ivoire
-Croatie
-Danemark
-Djibouti
-El Salvador
-Emirats arabes unis
-Equateur
-Espagne
-Estonie
-Etats-Unis
-Fidji
-Finlande
-Gabon
-Gambie
-Ghana
-Grèce
-Guatemala
-Guinée
-Guinée équatoriale
-Honduras
-Hongrie
-Iles Marshall
-Inde
-Indonésie
-Iran
-Iraq
-Irlande
-Islande
-Israël
-Italie
-Jamaïque
-
-18 juillet
-27 juillet
-31 mars
-9 juin
-11 juillet
-18 juin
-9 février
-18 juin
-18 janvier
-28 mars
-27 décembre
-27 février
-19 novembre
-2 septembre
-22 novembre
-22 janvier
-29 août
-7 septembre
-4 mai
-29 mars
-18 décembre
-11 avril
-28 mai
-30 décembre
-16 septembre
-22 février
-21 août
-26 juin
-18 novembre
-2 juin
-23 juin
-11 avril
-13 juillet
-1er octobre
-8 avril
-23 juin
-17 octobre
-15 novembre
-2 décembre
-12 novembre
-14 décembre
-7 octobre
-
-Entrée en vigueur
-
-2005 A
-1981 A
-1992 A
-1997
-2001 A
-1998 A
-1995 A
-1998 A
-1996 A
-1997 A
-1991
-1996 A
-1992 S
-1977 A
-2002 A
-1999
-2007 A
-1990 A
-1982 A
-1994
-1986
-2006 A
-1974
-1986 Si
-1996
-1988 A
-1975 A
-1990 A
-1992 A
-2003 A
-1993 A
-1979 A
-2004 A
-1981 A
-1992 A
-1975
-2007 A
-1984
-1977 A
-1996
-1976
-1997 A
-
-18 novembre
-27 novembre
-31 juillet
-1er juillet
-11 novembre
-18 octobre
-9 juin
-18 octobre
-18 mai
-28 juillet
-27 avril
-27 juin
-8 octobre
-2 janvier
-22 mars
-22 mai
-29 décembre
-7 janvier
-4 septembre
-29 juillet
-18 décembre
-11 août
-21 décembre
-30 avril
-16 janvier
-22 juin
-21 décembre
-26 octobre
-18 mars
-2 octobre
-23 octobre
-11 août
-13 novembre
-1er février
-8 août
-21 décembre
-17 février
-15 mars
-2 avril
-12 mars
-14 avril
-7 février
-
 2005
 1981
 1992
@@ -715,40 +567,12 @@ Entrée en vigueur
 1998
 1995
 1998
-1996
-1997
-1992
-1996
-1991
-1978
-2003
-1999
-2007
-1991
-1982
-1994
-1986
-2006
-1975
-1987
-1997
-1988
-1975
-1990
-1993
-2003
-1993
-1979
-2004
-1982
-1992
-1975
-2008
-1985
-1978
-1997
-1977
-1998
+
+RO 1976 1145, 1978 306, 1981 460, 1983 142, 1984 1064, 1985 1602, 1987 1007, 1989
+184, 1990 1192, 1991 968, 2004 3243, 2005 1521, 2006 4251, 2008 2173 et 2010 3635.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 9
 
 0.451.45
@@ -764,12 +588,243 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Congo (Kinshasa)
+Corée (Sud)
+Costa Rica
+Côte d’Ivoire
+Croatie
+Cuba
+Danemark*
+Djibouti
+Egypte
+El Salvador
+Emirats arabes unis
+Equateur
+Espagne
+Estonie
+Etats-Unis
+Fidji
+Finlande
+France
+Gabon
+Gambie
+Géorgie
+Ghana
+Grèce
+Guatemala
+Guinée
+Guinée équatoriale
+Guinée-Bissau
+Honduras
+Hongrie*
+Iles Marshall
+Inde
+Indonésie
+Iran
+Iraq
+Irlande
+Islande
+Israël
+Italie
+Jamaïque
 Japon
 Jordanie
 Kazakhstan
+
+18 janvier
+28 mars
+27 décembre
+27 février
+19 novembre
+12 avril
+2 septembre
+22 novembre
+9 septembre
+22 janvier
+29 août
+7 septembre
+4 mai
+29 mars
+18 décembre
+11 avril
+28 mai
+1er décembre
+30 décembre
+16 septembre
+7 février
+22 février
+21 août
+26 juin
+18 novembre
+2 juin
+14 mai
+23 juin
+11 avril
+13 juillet
+1er octobre
+8 avril
+23 juin
+17 octobre
+15 novembre
+2 décembre
+12 novembre
+14 décembre
+7 octobre
+17 juin
+10 janvier
+2 janvier
+
+10
+
+Entrée en vigueur
+
+1996 A
+1997 A
+1991
+1996 A
+1992 S
+2001
+1977 A
+2002 A
+1988
+1999
+2007 A
+1990 A
+1982 A
+1994
+1986
+2006 A
+1974
+1986
+1986 Si
+1996
+1997 A
+1988 A
+1975 A
+1990 A
+1992 A
+2003 A
+1990 A
+1993 A
+1979 A
+2004 A
+1981 A
+1992 A
+1975
+2007 A
+1984
+1977 A
+1996
+1976
+1997 A
+1980 A
+1977 A
+2007 A
+
+18 mai
+28 juillet
+27 avril
+27 juin
+8 octobre
+12 août
+2 janvier
+22 mars
+9 janvier
+22 mai
+29 décembre
+7 janvier
+4 septembre
+29 juillet
+18 décembre
+11 août
+21 décembre
+1er avril
+30 avril
+16 janvier
+7 juin
+22 juin
+21 décembre
+26 octobre
+18 mars
+2 octobre
+14 septembre
+23 octobre
+11 août
+13 novembre
+1er février
+8 août
+21 décembre
+17 février
+15 mars
+2 avril
+12 mars
+14 avril
+7 février
+17 octobre
+10 mai
+2 mai
+
+1996
+1997
+1992
+1996
+1991
+2001
+1978
+2003
+1989
+1999
+2007
+1991
+1982
+1994
+1986
+2006
+1975
+1987
+1987
+1997
+1997
+1988
+1975
+1990
+1993
+2003
+1990
+1993
+1979
+2004
+1982
+1992
+1975
+2008
+1985
+1978
+1997
+1977
+1998
+1980
+1977
+2007
+
+0.451.45
+
+Zones humides comme habitats des oiseaux d’eau
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature sans réserve
+de ratification (Si)
+
 Kenya
+Kirghizistan
 Lesotho
 Lettonie
+Liban
 Libéria
 Libye
 Liechtenstein
@@ -798,21 +853,21 @@ Niger
 Nigéria
 Norvège
 Nouvelle-Zélande
+Iles Cook
+Nioué
+Tokelau
 Ouganda
 Ouzbékistan
 Pakistan
 Palaos
 Panama
 Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas
 
-17 juin
-10 janvier
-2 janvier
 5 juin
+12 novembre
 1er juillet
 25 juillet
+16 avril
 2 juillet
 5 avril
 6 août
@@ -841,25 +896,23 @@ Pays-Bas
 2 octobre
 9 juillet
 13 août
+13 août
+13 août
+13 août
 4 mars
 8 octobre
 23 juillet
 18 octobre
 26 novembre
 16 mars
-7 juin
-23 mai
-
-10
 
 Entrée en vigueur
 
-1980 A
-1977 A
-2007 A
 1990 A
+2002 A
 2004 A
 1995 A
+1999 A
 2003 A
 2000 A
 1991 A
@@ -888,21 +941,21 @@ Entrée en vigueur
 2000 A
 1974 Si
 1976 Si
+1976 Si
+1976 Si
+1976 Si
 1988
 2001 A
 1976
 2002 A
 1990 A
 1993 A
-1995
-1980
 
-17 octobre
-10 mai
-2 mai
 5 octobre
+12 mars
 1er novembre
 25 novembre
+16 août
 2 novembre
 5 août
 6 décembre
@@ -931,21 +984,21 @@ Entrée en vigueur
 2 février
 21 décembre
 13 décembre
+13 décembre
+13 décembre
+13 décembre
 4 juillet
 8 février
 23 novembre
 18 février
 26 novembre
 16 juillet
-7 octobre
-23 septembre
 
-1980
-1977
-2007
 1990
+2003
 2004
 1995
+1999
 2003
 2000
 1991
@@ -974,20 +1027,22 @@ Entrée en vigueur
 2001
 1975
 1976
+1976
+1976
+1976
 1988
 2002
 1976
 2003
 1990
 1993
-1995
-1980
+11
 
 0.451.45
 
-Zones humides comme habitats des oiseaux d’eau
-
 Etats parties
+
+Protection de la nature et du paysage
 
 Ratification
 Adhésion (A)
@@ -996,6 +1051,10 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Paraguay
+7 juin
+Pays-Bas
+23 mai
 Antilles néerlandaises
 23 mai
 Aruba
@@ -1037,8 +1096,8 @@ Iles Falkland et dépendances
 Sandwich du Sud)
 5 janvier
 Iles Pitcairn (Ducie, Oeno,
-5 janvier
 Henderson et Pitcairn)
+5 janvier
 Iles Turques et Caïques
 5 janvier
 Iles Vierges britanniques
@@ -1051,9 +1110,9 @@ Sainte-Hélène et dépendances (Ascension et Tristan
 da Cunha)
 5 janvier
 Territoire britannique de
-8 septembre
 l’Océan Indien
-Russie
+8 septembre
+Russie*
 11 octobre
 Rwanda
 1er décembre
@@ -1067,15 +1126,14 @@ Sénégal
 11 juillet
 Serbie
 3 juillet
-Sierra Leone
-13 décembre
-Slovaquie
-31 mars
-Slovénie
-5 novembre
+Seychelles
+22 novembre
+12
 
 Entrée en vigueur
 
+1995
+1980
 1980
 1986
 1992
@@ -1095,6 +1153,8 @@ Entrée en vigueur
 1992
 1976
 
+7 octobre
+23 septembre
 23 septembre
 1er janvier
 30 mars
@@ -1114,6 +1174,8 @@ Entrée en vigueur
 1er octobre
 5 mai
 
+1995
+1980
 1980
 1986
 1992
@@ -1171,9 +1233,7 @@ Entrée en vigueur
 2006 A
 1977 A
 2001 S
-1999 A
-1993 S
-1992 S
+2004 A
 
 8 janvier
 11 février
@@ -1183,9 +1243,7 @@ Entrée en vigueur
 21 décembre
 11 novembre
 27 avril
-13 avril
-1er janvier
-25 juin
+22 mars
 
 1999
 1977
@@ -1195,14 +1253,11 @@ Entrée en vigueur
 2006
 1977
 1992
-2000
-1993
-1991
-11
+2005
 
 0.451.45
 
-Protection de la nature et du paysage
+Zones humides comme habitats des oiseaux d’eau
 
 Etats parties
 
@@ -1213,6 +1268,9 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Sierra Leone
+Slovaquie
+Slovénie
 Soudan
 Sri Lanka
 Suède
@@ -1226,11 +1284,18 @@ Thaïlande
 Togo
 Trinité-et-Tobago
 Tunisie
+Turkménistan
 Turquie
+Ukraine
 Uruguay
-Vietnam
+Venezuela
+Vietnam*
+Yémen
 Zambie
 
+13 décembre
+31 mars
+5 novembre
 7 janvier
 15 juin
 5 décembre
@@ -1244,17 +1309,24 @@ Zambie
 4 juillet
 21 décembre
 24 novembre
+3 mars
 13 juillet
+15 juillet
 22 mai
+23 novembre
 20 septembre
+8 octobre
 28 août
+
+*
 
 a
 
-12
-
 Entrée en vigueur
 
+1999 A
+1993 S
+1992 S
 2005 A
 1990 A
 1974 Si
@@ -1268,11 +1340,18 @@ Entrée en vigueur
 1995 A
 1992 A
 1980 A
+2009 A
 1994 A
+1997 S
 1984 A
+1988 S
 1988 A
+2007 A
 1991 A
 
+13 avril
+1er janvier
+25 juin
 7 mai
 15 octobre
 21 décembre
@@ -1286,11 +1365,18 @@ Entrée en vigueur
 4 novembre
 21 avril
 24 mars
+3 juillet
 13 novembre
+11 février
 22 septembre
+23 mars
 20 janvier
+8 février
 28 décembre
 
+2000
+1993
+1991
 2005
 1990
 1975
@@ -1304,13 +1390,31 @@ Entrée en vigueur
 1995
 1993
 1981
+2009
 1994
+1977
 1984
 1989
+1989
+2008
 1991
 
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet de l'UNESCO:
+http://www.unesco.org/new/fr/unesco/
+ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne
 Du 10 sept. 1979 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 1er juillet 1997, la Convention
 est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+
+13
+
+0.451.45
+
+14
+
+Protection de la nature et du paysage
