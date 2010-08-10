@@ -4,8 +4,8 @@ sr: "0.451.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139"
 title: "Convenzione del 2 febbraio 1971 sulle zone umide d'importanza internazionale segnatamente come habitat degli uccelli acquatici e palustri"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20080401-it-pdf-a.pdf"
+version: "2010-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20100811/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20100811-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 19 giugno 19752
 Istrumento di ratificazione depositato dalla Svizzera il 16 gennaio 1976
 Entrata in vigore per la Svizzera il 16 maggio 1976
 
-(Stato 1° aprile 2008)
+(Stato 11 agosto 2010)
 
 Le Parti contraenti,
 Riconosciuta l’interdipendenza dell’Uomo e del suo ambiente,
@@ -50,7 +50,7 @@ RU 1976 1139; FF 1974 II 541
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-Art. 1 cpv. 1 del DF del 19 giu. 1975 (RS 451.41).
+Art. 1 cpv. 1 del DF del 19 giu. 1975 (RU 1975 2221).
 
 1
 
@@ -139,9 +139,9 @@ b)
 per discutere di aggiunte e modificazioni nell’Elenco;
 
 Nuovo testo giusta l’emendamento del 28 mag. 1987, approvato dall’AF il 16 dic. 1988,
-in vigore per la Svizzera dal 1° mag. 1994 (RU 1995 65; FF 1988 II 1).
+in vigore per la Svizzera dal 1° mag. 1994 (RU 1995 65 64; FF 1988 II 1).
 Nuovo testo giusta l’emendamento del 28 mag. 1987, approvato dall’AF il 16 dic. 1988,
-in vigore per la Svizzera dal 1° mag. 1994 (RU 1995 65; FF 1988 II 1).
+in vigore per la Svizzera dal 1° mag. 1994 (RU 1995 65 64; FF 1988 II 1).
 
 3
 
@@ -198,15 +198,15 @@ non preveda altrimenti.9
 4
 
 Introdotta (o) dall’emendamento del 28 mag. 1987, approvato dall’AF il 16 dic. 1988,
-in vigore per la Svizzera dal 1° mag. 1994 (RU 1995 65; FF 1988 II 1).
+in vigore per la Svizzera dal 1° mag. 1994 (RU 1995 65 64; FF 1988 II 1).
 Introdotta (o) dall’emendamento del 28 mag. 1987, approvato dall’AF il 16 dic. 1988,
-in vigore per la Svizzera dal 1° mag. 1994 (RU 1995 65; FF 1988 II 1).
+in vigore per la Svizzera dal 1° mag. 1994 (RU 1995 65 64; FF 1988 II 1).
 Introdotta (o) dall’emendamento del 28 mag. 1987, approvato dall’AF il 16 dic. 1988,
-in vigore per la Svizzera dal 1° mag. 1994 (RU 1995 65; FF 1988 II 1).
+in vigore per la Svizzera dal 1° mag. 1994 (RU 1995 65 64; FF 1988 II 1).
 Introdotta (o) dall’emendamento del 28 mag. 1987, approvato dall’AF il 16 dic. 1988,
-in vigore per la Svizzera dal 1° mag. 1994 (RU 1995 65; FF 1988 II 1).
+in vigore per la Svizzera dal 1° mag. 1994 (RU 1995 65 64; FF 1988 II 1).
 Nuovo testo giusta l’emendamento del 28 mag. 1987, approvato dall’AF il 16 dic. 1988,
-in vigore per la Svizzera dal 1° mag. 1994 (RU 1995 65, FF 1988 II 1).
+in vigore per la Svizzera dal 1° mag. 1994 (RU 1995 65 64; FF 1988 II 1).
 
 Zone umide d’importanza internazionale segnatamente
 come habitat degli uccelli acquatici e palustri
@@ -309,7 +309,7 @@ disdetta ha effetto quattro mesi dopo il giorno in cui la notificazione sarà st
 6
 
 Introdotto dall’art. 1 del Prot. del 3 dic. 1982, in vigore per la Svizzera dal 1° ott. 1986
-(RS 0.451.451).
+(RU 1987 380).
 
 Zone umide d’importanza internazionale segnatamente
 come habitat degli uccelli acquatici e palustri
@@ -350,7 +350,7 @@ le Parti contraenti.13
 
 RS 0.120
 Nuovo testo giusta l’art. 2 del Prot. del 3 dic. 1982, in vigore per la Svizzera dal
-1° ott. 1986 (RS 0.451.451).
+1° ott. 1986 (RU 1987 380).
 
 7
 
@@ -358,7 +358,7 @@ Nuovo testo giusta l’art. 2 del Prot. del 3 dic. 1982, in vigore per la Svizze
 
 Protezione della natura e del paesaggio
 
-Campo di'applicazione il 1° aprile 200814
+Campo d'applicazione l'11 agosto 201014
 Stati partecipanti
 
 Ratifica
@@ -380,13 +380,13 @@ Bahrein
 Bangladesh
 Barbados
 Belarus
-Belgio
+Belgio*
 Belize
 Benin
 Bolivia
 Bosnia e Erzegovina
 Brasile
-Bulgaria
+Bulgaria*
 Burkina Faso
 Burundi
 Cambogia
@@ -402,6 +402,7 @@ Cipro
 Colombia
 Comore
 Congo (Brazzaville)
+Congo (Kinshasa)
 
 31 ottobre
 4 novembre
@@ -437,6 +438,7 @@ Congo (Brazzaville)
 18 giugno
 9 febbraio
 18 giugno
+18 gennaio
 
 14
 
@@ -478,6 +480,7 @@ Entrata in vigore
 1998 A
 1995 A
 1998 A
+1996 A
 
 29 febbraio
 4 marzo
@@ -513,9 +516,7 @@ Entrata in vigore
 18 ottobre
 9 giugno
 18 ottobre
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+18 maggio
 
 1996
 1984
@@ -551,6 +552,12 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1998
 1995
 1998
+1996
+
+RU 1976 1145, 1978 306, 1981 460, 1983 142, 1984 1064, 1985 1602, 1987 1007, 1989
+184, 1990 1192, 1991 968, 2004 3243, 2005 1521, 2006 4251, 2008 2173 e 2010 3635.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.451.45
 
@@ -566,23 +573,26 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
 Côte d'Ivoire
 Croazia
-Danimarca
+Cuba
+Danimarca*
 Dominicana, Repubblica
 Ecuador
+Egitto
 El Salvador
 Emirati Arabi Uniti
 Estonia
 Figi
 Filippine
 Finlandia
+Francia
 Gabon
 Gambia
-Germania
+Georgia
+Germania*
 Ghana
 Giamaica
 Giappone
@@ -592,6 +602,7 @@ Grecia
 Guatemala
 Guinea
 Guinea equatoriale
+Guinea-Bissau
 Honduras
 India
 Indonesia
@@ -603,24 +614,26 @@ Isole Marshall
 Israele
 Italia
 Kazakstan
-Kenya
 
-18 gennaio
 28 marzo
 27 dicembre
 27 febbraio
 19 novembre
+12 aprile
 2 settembre
 15 maggio
 7 settembre
+9 settembre
 22 gennaio
 29 agosto
 29 marzo
 11 aprile
 8 luglio
 28 maggio
+1° dicembre
 30 dicembre
 16 settembre
+7 febbraio
 25 febbraio
 22 febbraio
 7 ottobre
@@ -631,6 +644,7 @@ Kenya
 26 giugno
 18 novembre
 2 giugno
+14 maggio
 23 giugno
 1° ottobre
 8 aprile
@@ -642,26 +656,28 @@ Kenya
 12 novembre
 14 dicembre
 2 gennaio
-5 giugno
 
 Entrata in vigore
 
-1996 A
 1997 A
 1991
 1996 A
 1992 S
+2001
 1977 A
 2002 A
 1990 A
+1988
 1999
 2007 A
 1994
 2006 A
 1994 A
 1974
+1986
 1986 F
 1996
+1997 A
 1976
 1988 A
 1997 A
@@ -672,6 +688,7 @@ Entrata in vigore
 1990 A
 1992 A
 2003 A
+1990 A
 1993 A
 1981 A
 1992 A
@@ -683,24 +700,26 @@ Entrata in vigore
 1996
 1976
 2007 A
-1990 A
 
-18 maggio
 28 luglio
 27 aprile
 27 giugno
 8 ottobre
+12 agosto
 2 gennaio
 15 settembre
 7 gennaio
+9 gennaio
 22 maggio
 29 dicembre
 29 luglio
 11 agosto
 8 novembre
 21 dicembre
+1° aprile
 30 aprile
 16 gennaio
+7 giugno
 25 giugno
 22 giugno
 7 febbraio
@@ -711,6 +730,7 @@ Entrata in vigore
 26 ottobre
 18 marzo
 2 ottobre
+14 settembre
 23 ottobre
 1° febbraio
 8 agosto
@@ -722,16 +742,16 @@ Entrata in vigore
 12 marzo
 14 aprile
 2 maggio
-5 ottobre
 
-1996
 1997
 1992
 1996
 1991
+2001
 1978
 2002
 1991
+1989
 1999
 2007
 1994
@@ -739,6 +759,8 @@ Entrata in vigore
 1994
 1975
 1987
+1987
+1997
 1997
 1976
 1988
@@ -750,6 +772,7 @@ Entrata in vigore
 1990
 1993
 2003
+1990
 1993
 1982
 1992
@@ -761,8 +784,6 @@ Entrata in vigore
 1997
 1977
 2007
-1990
-
 9
 
 0.451.45
@@ -778,8 +799,11 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Kenya
+Kirghizistan
 Lesotho
 Lettonia
+Libano
 Liberia
 Libia
 Liechtenstein
@@ -808,18 +832,21 @@ Niger
 Nigeria
 Norvegia
 Nuova Zelanda
+Isole Cook
+Niue
+Tokelau
 Paesi Bassi
 Antille olandesi
 Aruba
 Pakistan
 Palau
 Panama
-Papua Nuova Guinea
-Paraguay
-Perù
 
+5 giugno
+12 novembre
 1° luglio
 25 luglio
+16 aprile
 2 luglio
 5 aprile
 6 agosto
@@ -848,22 +875,25 @@ Perù
 2 ottobre
 9 luglio
 13 agosto
+13 agosto
+13 agosto
+13 agosto
 23 maggio
 23 maggio
 1° gennaio
 23 luglio
 18 ottobre
 26 novembre
-16 marzo
-7 giugno
-30 marzo
 
 10
 
 Entrata in vigore
 
+1990 A
+2002 A
 2004 A
 1995 A
+1999 A
 2003 A
 2000 A
 1991 A
@@ -892,18 +922,24 @@ Entrata in vigore
 2000 A
 1974 F
 1976 F
+1976 F
+1976 F
+1976 F
 1980
 1980
 1986
 1976
 2002 A
 1990 A
-1993 A
-1995
-1992
 
+5 ottobre
+1990
+12 marzo
+2003
 1° novembre 2004
 25 novembre 1995
+16 agosto
+1999
 2 novembre 2003
 5 agosto
 2000
@@ -946,6 +982,9 @@ Entrata in vigore
 2001
 21 dicembre 1975
 13 dicembre 1976
+13 dicembre 1976
+13 dicembre 1976
+13 dicembre 1976
 23 settembre 1980
 23 settembre 1980
 1° gennaio 1986
@@ -953,12 +992,6 @@ Entrata in vigore
 18 febbraio
 2003
 26 novembre 1990
-16 luglio
-1993
-7 ottobre
-1995
-30 marzo
-1992
 
 0.451.45
 
@@ -974,6 +1007,12 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Papua Nuova Guinea
+16 marzo
+Paraguay
+7 giugno
+Perù
+30 marzo
 Polonia
 22 novembre
 Portogallo
@@ -997,9 +1036,8 @@ Isola di Man
 1° giugno
 Isole Caimane
 5 gennaio
-Isole Falkland e dipendenze
-(Georgia del Sud e Isole
-Sandwich del Sud)
+Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
+del Sud)
 5 gennaio
 Isole Turche e Caicos
 5 gennaio
@@ -1012,15 +1050,15 @@ Montserrat
 Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
 5 gennaio
 Territorio britannico dell'Oceano
-8 settembre
 Indiano
+8 settembre
 Rep. Centrafricana
 5 ottobre
 Romania
 21 maggio
 Ruanda
 1° dicembre
-Russia
+Russia*
 11 ottobre
 Saint Lucia
 19 febbraio
@@ -1028,6 +1066,8 @@ Samoa
 6 ottobre
 São Tomé e Príncipe
 21 agosto
+Seicelle
+22 novembre
 Senegal
 11 luglio
 Serbia
@@ -1042,11 +1082,12 @@ Slovenia
 5 novembre
 Spagna
 4 maggio
-Sri Lanka
-15 giugno
 
 Entrata in vigore
 
+1993 A
+1995
+1992
 1977 A
 1980
 1976
@@ -1055,6 +1096,9 @@ Entrata in vigore
 1976
 1976
 
+16 luglio
+7 ottobre
+30 marzo
 22 marzo
 24 marzo
 5 maggio
@@ -1063,6 +1107,9 @@ Entrata in vigore
 5 maggio
 5 maggio
 
+1993
+1995
+1992
 1978
 1981
 1976
@@ -1118,6 +1165,7 @@ Entrata in vigore
 2002 A
 2004 A
 2006 A
+2004 A
 1977 A
 2001 S
 1999 A
@@ -1125,7 +1173,6 @@ Entrata in vigore
 1993 S
 1992 S
 1982 A
-1990 A
 
 8 gennaio
 5 aprile
@@ -1135,6 +1182,7 @@ Entrata in vigore
 19 giugno
 6 febbraio
 21 dicembre
+22 marzo
 11 novembre
 27 aprile
 13 aprile
@@ -1142,7 +1190,6 @@ Entrata in vigore
 1° gennaio
 25 giugno
 4 settembre
-15 ottobre
 
 1999
 2006
@@ -1152,6 +1199,7 @@ Entrata in vigore
 2002
 2005
 2006
+2005
 1977
 1992
 2000
@@ -1159,8 +1207,6 @@ Entrata in vigore
 1993
 1991
 1982
-1990
-
 11
 
 0.451.45
@@ -1176,6 +1222,7 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
@@ -1189,13 +1236,18 @@ Togo
 Trinidad e Tobago
 Tunisia
 Turchia
+Turkmenistan
+Ucraina
 Uganda
-Ungheria
+Ungheria*
 Uruguay
 Uzbekistan
-Vietnam
+Venezuela
+Vietnam*
+Yemen
 Zambia
 
+15 giugno
 18 dicembre
 12 marzo
 7 gennaio
@@ -1209,12 +1261,18 @@ Zambia
 21 dicembre
 24 novembre
 13 luglio
+3 marzo
+15 luglio
 4 marzo
 11 aprile
 22 maggio
 8 ottobre
+23 novembre
 20 settembre
+8 ottobre
 28 agosto
+
+*
 
 a
 
@@ -1222,6 +1280,7 @@ a
 
 Entrata in vigore
 
+1990 A
 1986
 1975 F
 2005 A
@@ -1235,13 +1294,18 @@ Entrata in vigore
 1992 A
 1980 A
 1994 A
+0209 A
+1997 S
 1988
 1979 A
 1984 A
 2001 A
+1988 S
 1988 A
+2007 A
 1991 A
 
+15 ottobre
 18 dicembre
 21 dicembre
 7 maggio
@@ -1255,13 +1319,18 @@ Entrata in vigore
 21 aprile
 24 marzo
 13 novembre
+3 luglio
+11 febbraio
 4 luglio
 11 agosto
 22 settembre
 8 febbraio
+23 marzo
 20 gennaio
+8 febbraio
 28 dicembre
 
+1990
 1986
 1975
 2005
@@ -1275,13 +1344,22 @@ Entrata in vigore
 1993
 1981
 1994
+2009
+1977
 1988
 1979
 1984
 2002
 1989
+1989
+2008
 1991
 
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni, non sono pubblicate nella RU. I testi francese e inglese
+possono essere consultati sul sito Internet dell’UNESCO:
+http://www.unesco.org/new/en/unesco/ o richiesti alla Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dal 1° ott. 1986 al 30 giu. 1997 il Prot. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
