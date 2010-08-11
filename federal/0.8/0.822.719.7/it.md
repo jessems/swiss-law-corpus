@@ -4,8 +4,8 @@ sr: "0.822.719.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/689_689_689"
 title: "Convenzione n. 87 del 9 luglio 1948 concernente la libertà sindacale e la protezione del diritto sindacale"
 lang: "it"
-version: "2007-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20070404/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20070404-it-pdf-a.pdf"
+version: "2010-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20100812/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20100812-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 26 novembre 19742
 Ratificata dalla Svizzera con strumento depositato il 25 marzo 1975
 Entrata in vigore per la Svizzera il 25 marzo 1976
 
-(Stato 6 settembre 2007)
+(Stato 12 agosto 2010)
 
 La Conferenza internazionale dell’Organizzazione internazionale del Lavoro,
 convocata a San Francisco dal Consiglio d’amministrazione dell’Ufficio internazionale del lavoro, e riunitasi il 17 giugno 1948 nella sua trentunesima sessione;
@@ -93,7 +93,7 @@ articoli 2, 3 e 4.
 
 2
 
-La libertà sindacale e la protezione del diritto sindacale
+Libertà sindacale e protezione del diritto sindacale
 
 0.822.719.7
 
@@ -176,7 +176,7 @@ da due o più Membri dell’Organizzazione per un territorio collocato sotto la
 loro autorità congiunta;
 RS 0.820.1
 
-La libertà sindacale e la protezione del diritto sindacale
+Libertà sindacale e protezione del diritto sindacale
 
 b.
 
@@ -268,7 +268,7 @@ dei membri.
 
 RS 0.120
 
-La libertà sindacale e la protezione del diritto sindacale
+Libertà sindacale e protezione del diritto sindacale
 
 0.822.719.7
 
@@ -285,7 +285,7 @@ fede.
 
 Tutela dei lavoratori
 
-Campo d’applicazione il 6 settembre 2007
+Campo d'applicazione il 12 agosto 20106
 Stati partecipanti
 
 Ratifica
@@ -330,9 +330,6 @@ Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
-Côte d’Ivoire
-Croazia
-Cuba
 
 3 giugno
 19 ottobre
@@ -465,9 +462,6 @@ Cuba
 10 novembre
 20 giugno
 2 giugno
-21 novembre
-8 ottobre
-25 giugno
 
 1997
 1966
@@ -476,9 +470,6 @@ Cuba
 1960 S
 2001
 1960
-1960 S
-1991 S
-1952
 
 1° luglio
 24 maggio
@@ -487,9 +478,6 @@ Cuba
 10 novembre
 20 giugno
 2 giugno
-21 novembre
-8 ottobre
-25 giugno
 
 1997
 1967
@@ -498,17 +486,20 @@ Cuba
 1960
 2002
 1961
-1960
-1991
-1953
+
+6
 
 8
 
 Entrata in vigore
 
+RU 1976 695, 1982 836, 1985 289, 1992 672, 2005 1747, 2008 29 e 2010 3811.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 0.822.719.7
 
-La libertà sindacale e la protezione del diritto sindacale
+Libertà sindacale e protezione del diritto sindacale
 
 Stati partecipanti
 
@@ -518,6 +509,9 @@ successione (S)
 
 Entrata in vigore
 
+Côte d'Ivoire
+Croazia
+Cuba
 Danimarca
 Groenlandia
 Isole Faeröer
@@ -559,9 +553,10 @@ Guyana
 Haiti
 Honduras
 Indonesia
-Irlanda
-Islanda
 
+21 novembre
+8 ottobre
+25 giugno
 13 giugno
 31 maggio
 28 settembre
@@ -585,6 +580,9 @@ Islanda
 27 aprile
 19 marzo
 
+1960 S
+1991 S
+1952
 1951
 1954
 1960
@@ -608,6 +606,9 @@ Islanda
 1955
 1954
 
+21 novembre
+8 ottobre
+25 giugno
 13 giugno
 31 maggio
 28 settembre
@@ -631,6 +632,9 @@ Islanda
 27 aprile
 19 marzo
 
+1960
+1991
+1953
 1952
 1954
 1960
@@ -672,8 +676,6 @@ Islanda
 5 giugno
 27 giugno
 9 giugno
-4 giugno
-19 agosto
 
 1990
 1960 S
@@ -693,8 +695,6 @@ Islanda
 1979
 1956
 1998
-1955
-1950
 
 13 marzo
 14 ottobre
@@ -714,8 +714,6 @@ Islanda
 5 giugno
 27 giugno
 9 giugno
-4 giugno
-19 agosto
 
 1990
 1960
@@ -735,9 +733,6 @@ Islanda
 1980
 1957
 1999
-1956
-1951
-
 9
 
 0.822.719.7
@@ -752,6 +747,8 @@ successione (S)
 
 Entrata in vigore
 
+Irlanda
+Islanda
 Israele
 Italia
 Kazakstan
@@ -794,9 +791,11 @@ Polonia
 Portogallo
 Regno Unito c
 Bermuda
-Gibilterra*
-Isola di Man
 
+4 giugno
+1955
+19 agosto
+1950
 28 gennaio
 1957
 13 maggio
@@ -853,8 +852,7 @@ Isola di Man
 1950
 25 giugno
 1951
-1° gennaio
-1986
+1° gennaio 1986
 14 febbraio
 1951
 3 giugno
@@ -873,11 +871,11 @@ Isola di Man
 1949
 10 gennaio
 1962
-19 giugno
-1958
-27 giugno
-1949
 
+4 giugno
+1956
+19 agosto
+1951
 28 gennaio
 1958
 13 maggio
@@ -934,8 +932,7 @@ Isola di Man
 1951
 25 giugno
 1951
-1° gennaio
-1986
+1° gennaio 1986
 14 febbraio
 1952
 3 giugno
@@ -954,16 +951,12 @@ Isola di Man
 1950
 10 gennaio
 1962
-19 giugno
-1958
-4 luglio
-1950
 
 10
 
 0.822.719.7
 
-La libertà sindacale e la protezione del diritto sindacale
+Libertà sindacale e protezione del diritto sindacale
 
 Stati partecipanti
 
@@ -971,12 +964,14 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Gibilterra*
 Guernesey
+Isola di Man
 Isole Falkland
 Isole Vergini britanniche
 Jersey
 Montserrat
-Sant’Elena*
+Sant'Elena*
 Rep. Centrafricana
 Romania
 Ruanda
@@ -984,6 +979,7 @@ Russia
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
+Samoa
 San Marino
 São Tomé e Príncipe
 Seicelle
@@ -1002,6 +998,7 @@ Svizzera
 Swaziland
 Tagikistan
 Tanzania
+Timor-Leste
 Togo
 Trinidad e Tobago
 Tunisia
@@ -1011,10 +1008,9 @@ Ucraina
 Uganda
 Ungheria
 Uruguay
-Vanuatu
-Venezuela
-Yemen
 
+19 giugno
+27 giugno
 27 giugno
 5 luglio
 12 giugno
@@ -1028,6 +1024,7 @@ Yemen
 25 agosto
 14 maggio
 9 novembre
+30 giugno
 19 dicembre
 17 giugno
 6 febbraio
@@ -1046,6 +1043,7 @@ Yemen
 26 aprile
 26 novembre
 18 aprile
+16 giugno
 7 giugno
 24 maggio
 18 giugno
@@ -1055,12 +1053,11 @@ Yemen
 2 giugno
 6 giugno
 18 marzo
-28 agosto
-20 settembre
-29 luglio
 
 Entrata in vigore
 
+1958
+1949
 1949
 1962
 1964
@@ -1074,6 +1071,7 @@ Entrata in vigore
 2000
 1980 S
 2001
+2008
 1986
 1992
 1978 S
@@ -1092,6 +1090,7 @@ Entrata in vigore
 1978 S
 1993 S
 2000
+2009
 1960 S
 1963 S
 1957
@@ -1101,10 +1100,9 @@ Entrata in vigore
 2006
 1957
 1954
-2006
-1982
-1976
 
+19 giugno
+4 luglio
 4 luglio
 5 luglio
 12 giugno
@@ -1118,6 +1116,7 @@ Entrata in vigore
 25 agosto
 14 maggio
 9 novembre
+30 giugno
 19 dicembre
 17 giugno
 6 febbraio
@@ -1136,6 +1135,7 @@ Entrata in vigore
 26 aprile
 26 novembre
 18 aprile
+16 giugno
 7 giugno
 24 maggio
 18 giugno
@@ -1145,10 +1145,9 @@ Entrata in vigore
 2 giugno
 6 giugno
 18 marzo
-28 agosto
-20 settembre
-29 luglio
 
+1958
+1950
 1950
 1962
 1964
@@ -1162,6 +1161,7 @@ Entrata in vigore
 2001
 1980
 2002
+2009
 1987
 1993
 1978
@@ -1180,6 +1180,7 @@ Entrata in vigore
 1978
 1993
 2001
+2010
 1960
 1963
 1958
@@ -1189,9 +1190,6 @@ Entrata in vigore
 2007
 1958
 1955
-2007
-1983
-1977
 11
 
 0.822.719.7
@@ -1204,20 +1202,35 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Vanuatu
+Venezuela
+Yemen (Sana'a)
 Zambia
 Zimbabwe
 
+28 agosto
+20 settembre
+29 luglio
 2 settembre
 9 aprile
 
 Entrata in vigore
 
+2006
+1982
+1976
 1996
 2003
 
+28 agosto
+20 settembre
+29 luglio
 2 settembre
 9 aprile
 
+2007
+1983
+1977
 1997
 2004
 

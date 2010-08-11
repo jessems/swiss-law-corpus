@@ -4,8 +4,8 @@ sr: "0.822.719.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/689_689_689"
 title: "Convention n<sup>o</sup> 87 du 9 juillet 1948 concernant la liberté syndicale et la protection du droit syndical"
 lang: "fr"
-version: "2007-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20070404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20070404-fr-pdf-a.pdf"
+version: "2010-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20100812/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20100812-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 26 novembre 19741
 Instrument de ratification déposé par la Suisse le 25 mars 1975
 Entrée en vigueur pour la Suisse le 25 mars 1976
 
-(Etat le 6 septembre 2007)
+(Etat le 12
+
+août 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à San Francisco par le Conseil d’administration du Bureau international
@@ -41,7 +43,7 @@ internationales,
 adopte, ce neuvième jour de juillet mil neuf cent quarante-huit, la convention ciaprès, qui sera dénommée Convention sur la liberté syndicale et la protection du
 droit syndical, 1948.
 
-RO 1976 689; FF 1974 I 1577
+RO 1976 6899; FF 1974 I 1577
 1
 Art. 1 al. 1 let. a de l’AF du 26 nov. 1974 (RO 1976 687)
 
@@ -84,7 +86,7 @@ et 4 ci-dessus.
 
 2
 
-La liberté syndicale et la protection du droit syndicale
+Liberté syndicale et protection du droit syndicale
 
 0.822.719.7
 
@@ -136,7 +138,8 @@ Membre de l’Organisation qui ratifie la présente convention doit communiquer 
 Directeur général du Bureau international du Travail, en même temps que sa ratification, ou dans le plus bref délai possible après sa ratification, une déclaration faisant connaître:
 a)
 
-les territoires pour lesquels il s’engage à ce que les dispositions de la convention soient appliquées sans modification;
+les territoires pour lesquels il s’engage à ce que les dispositions de la
+convention soient appliquées sans modification;
 
 b)
 
@@ -182,7 +185,7 @@ autre disposition en vigueur, à l’égard de ce territoire.
 
 RS 0.120
 
-La liberté syndicale et la protection du droit syndicale
+Liberté syndicale et protection du droit syndicale
 
 0.822.719.7
 
@@ -264,7 +267,7 @@ portant revision.
 
 RS 0.120
 
-La liberté syndicale et la protection du droit syndicale
+Liberté syndicale et protection du droit syndicale
 
 0.822.719.7
 
@@ -279,7 +282,7 @@ foi.
 
 Protection des travailleurs
 
-Champ d’application le 6 septembre 20076
+Champ d’application le 12 août 20106
 Etats parties
 
 Ratification
@@ -295,6 +298,7 @@ Antigua-et-Barbuda
 Argentine
 Arménie
 Australie
+Ile Norfolk
 Autriche
 Azerbaïdjan
 Bahamas
@@ -323,8 +327,6 @@ Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
-Côte d’Ivoire
-Croatie
 
 19 février
 3 juin
@@ -335,6 +337,7 @@ Croatie
 18 janvier
 2 janvier
 28 février
+15 juin
 18 octobre
 19 mai
 14 juin
@@ -364,6 +367,7 @@ Croatie
 1983 S
 1960
 2006
+1973
 1973
 1950
 1992 S
@@ -395,6 +399,7 @@ Croatie
 18 janvier
 2 janvier
 28 février
+28 février
 18 octobre
 19 mai
 14 juin
@@ -425,6 +430,7 @@ Croatie
 1961
 2007
 1974
+1974
 1951
 1992
 2002
@@ -453,8 +459,6 @@ Croatie
 10 novembre
 20 juin
 2 juin
-21 novembre
-8 octobre
 
 1997
 1966
@@ -463,8 +467,6 @@ Croatie
 1960 S
 2001
 1960
-1960 S
-1991 S
 
 1er juillet
 24 mai
@@ -473,8 +475,6 @@ Croatie
 10 novembre
 20 juin
 2 juin
-21 novembre
-8 octobre
 
 1997
 1967
@@ -483,8 +483,6 @@ Croatie
 1960
 2002
 1961
-1960
-1991
 
 6
 
@@ -492,12 +490,15 @@ Croatie
 
 Entrée en vigueur
 
+RO 1976 695, 1982 836, 1985 289, 1992 672, 2005 1747, 2008 29 et 2010 3811.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.822.719.7
 
-La liberté syndicale et la protection du droit syndicale
+Liberté syndicale et protection du droit syndicale
+
+Entrée en vigueur
 
 Etats parties
 
@@ -505,8 +506,8 @@ Ratification
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Côte d’Ivoire
+Croatie
 Cuba
 Danemark
 Groenland
@@ -548,9 +549,9 @@ Israël
 Italie
 Jamaïque
 Japon
-Kazakhstan
-Kirghizistan
 
+21 novembre
+8 octobre
 25 juin
 13 juin
 31 mai
@@ -572,6 +573,8 @@ Kirghizistan
 19 mars
 19 mars
 
+1960 S
+1991 S
 1952
 1951
 1954
@@ -593,6 +596,8 @@ Kirghizistan
 1954
 1954
 
+21 novembre
+8 octobre
 25 juin
 13 juin
 31 mai
@@ -614,6 +619,8 @@ Kirghizistan
 19 mars
 19 mars
 
+1960
+1991
 1953
 1952
 1954
@@ -656,8 +663,6 @@ Kirghizistan
 13 mai
 26 décembre
 14 juin
-13 décembre
-31 mars
 
 1990
 1960 S
@@ -680,8 +685,6 @@ Kirghizistan
 1958
 1962 S
 1965
-2000
-1992 S
 
 13 mars
 14 octobre
@@ -704,8 +707,6 @@ Kirghizistan
 13 mai
 26 décembre
 14 juin
-13 décembre
-31 mars
 
 1990
 1960
@@ -728,8 +729,6 @@ Kirghizistan
 1959
 1962
 1966
-2001
-1992
 9
 
 0.822.719.7
@@ -742,6 +741,8 @@ Ratification
 Déclaration de
 succession (S)
 
+Kazakhstan
+Kirghizistan
 Kiribati
 Koweït
 Lesotho*
@@ -760,6 +761,7 @@ Mauritanie
 Mexique
 Moldova
 Mongolie
+Monténégro
 Mozambique
 Myanmar
 Namibie
@@ -783,10 +785,9 @@ République centrafricaine
 République dominicaine
 République tchèque
 Roumanie
-Royaume-Unic
-Bermudes
-Gibraltar*
 
+13 décembre
+31 mars
 3 février
 21 septembre
 31 octobre
@@ -804,6 +805,7 @@ Gibraltar*
 20 juin
 1er avril
 12 août
+3 juin
 3 juin
 23 décembre
 4 mars
@@ -828,14 +830,13 @@ Gibraltar*
 5 décembre
 1er janvier
 28 mai
-27 juin
-10 janvier
-19 juin
 
 10
 
 Entrée en vigueur
 
+2000
+1992 S
 2000 S
 1961
 1966 S
@@ -854,6 +855,7 @@ Entrée en vigueur
 1950
 1996
 1969
+2006 S
 1996
 1955
 1995
@@ -877,10 +879,9 @@ Entrée en vigueur
 1956
 1993 S
 1957
-1949
-1962
-1958
 
+13 décembre
+31 mars
 3 février
 21 septembre
 31 octobre
@@ -898,6 +899,7 @@ Entrée en vigueur
 20 juin
 1er avril
 12 août
+3 juin
 3 juin
 23 décembre
 4 mars
@@ -922,10 +924,9 @@ Entrée en vigueur
 5 décembre
 1er janvier
 28 mai
-4 juillet
-10 janvier
-19 juin
 
+2001
+1992
 2000
 1962
 1966
@@ -944,6 +945,7 @@ Entrée en vigueur
 1951
 1997
 1970
+2006
 1997
 1956
 1996
@@ -967,20 +969,25 @@ Entrée en vigueur
 1957
 1993
 1958
-1950
-1962
-1958
 
 0.822.719.7
 
-La liberté syndicale et la protection du droit syndicale
+Liberté syndicale et protection du droit syndicale
 
 Etats parties
+
+Entrée en vigueur
 
 Ratification
 Déclaration de
 succession (S)
 
+Royaume-Unic
+27 juin
+Bermudes
+10 janvier
+Gibraltar*
+19 juin
 Guernesey
 27 juin
 Iles Falkland
@@ -1006,6 +1013,8 @@ Saint-Kitts-et-Nevis
 Saint-Marin
 19 décembre
 Saint-Vincent-et-les Grenadines 9 novembre
+Samoa
+30 juin
 Sao Tomé-et-Principe
 17 juin
 Sénégal
@@ -1038,6 +1047,8 @@ Tanzanie
 18 avril
 Tchad
 10 novembre
+Timor-Leste
+16 juin
 Togo
 7 juin
 Trinité-et-Tobago
@@ -1058,15 +1069,10 @@ Venezuela
 20 septembre
 Yémen
 29 juillet
-Zambie
-2 septembre
-Zimbabwe
-9 avril
-*
-a
 
-Entrée en vigueur
-
+1949
+1962
+1958
 1949
 1962
 1949
@@ -1080,6 +1086,7 @@ Entrée en vigueur
 2000
 1986
 2001
+2008
 1992
 1960 S
 2000 S
@@ -1096,6 +1103,7 @@ Entrée en vigueur
 1993 S
 2000
 1960 S
+2009
 1960 S
 1963 S
 1957
@@ -1106,9 +1114,10 @@ Entrée en vigueur
 2006
 1982
 1976
-1996
-2003
 
+4 juillet
+10 janvier
+19 juin
 4 juillet
 5 juillet
 4 juillet
@@ -1122,6 +1131,7 @@ Entrée en vigueur
 25 août
 19 décembre
 9 novembre
+30 juin
 17 juin
 4 novembre
 23 juillet
@@ -1138,6 +1148,7 @@ Entrée en vigueur
 26 novembre
 18 avril
 10 novembre
+16 juin
 7 juin
 24 mai
 18 juin
@@ -1148,9 +1159,10 @@ Entrée en vigueur
 28 août
 20 septembre
 29 juillet
-2 septembre
-9 avril
 
+1950
+1962
+1958
 1950
 1962
 1950
@@ -1164,6 +1176,7 @@ Entrée en vigueur
 2001
 1987
 2002
+2009
 1993
 1960
 1959
@@ -1180,6 +1193,7 @@ Entrée en vigueur
 1993
 2001
 1960
+2010
 1960
 1963
 1958
@@ -1190,31 +1204,45 @@ Entrée en vigueur
 2007
 1983
 1977
+11
+
+0.822.719.7
+
+Protection des travailleurs
+
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
+Zambie
+Zimbabwe
+
+2 septembre
+9 avril
+
+*
+a
+
+b
+
+c
+
+Entrée en vigueur
+
+1996
+2003
+
+2 septembre
+9 avril
+
 1997
 2004
 
 Réserves et déclarations, voir ci-après.
 Du 15 oct. 1963 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
 déclaration d’extension territoriale du Royaume-Uni.
-
-11
-
-0.822.719.7
-
-Etats parties
-
-b
-
-c
-
-Protection des travailleurs
-
-Ratification
-Déclaration de
-succession (S)
-
-Entrée en vigueur
-
 Le 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de
 la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la
 conv. est également applicable à la RAS Hong Kong à partir dudit 1er juillet 1997.
