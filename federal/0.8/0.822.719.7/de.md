@@ -4,8 +4,8 @@ sr: "0.822.719.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/689_689_689"
 title: "Übereinkommen Nr. 87 vom 9. Juli 1948 über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes"
 lang: "de"
-version: "2007-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20070404/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20070404-de-pdf-a.pdf"
+version: "2010-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20100812/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20100812-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 26. November 19742
 Schweizerische Ratifikationsurkunde hinterlegt am 25. März 1975
 In Kraft getreten für die Schweiz am 25. März 1976
 
-(Stand am 6. September 2007)
+(Stand am 12. August 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrate des Internationalen Arbeitsamtes nach San Francisco einberufen wurde und am 17. Juni 1948 zu ihrer einunddreissigsten Tagung zusammengetreten ist,
@@ -42,10 +42,9 @@ als Übereinkommen über die Vereinigungsfreiheit und den Schutz des Vereinigung
 
 AS 1976 689; BBl 1974 I 1633
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
-Art. 1 Abs. 1 Bst. a des BB vom 26. Nov. 1974 (AS 1976 687)
+Art. 1 Abs. 1 Bst. a des BB vom 26. Nov. 1974 (AS 1976 687).
 
 1
 
@@ -98,8 +97,7 @@ dieses Übereinkommen zuerkannten Rechte an die Gesetze zu halten.
 Gesetzgebung noch durch die Art ihrer Anwendung geschmälert werden.
 Art. 9
 1. Die Gesetzgebung bestimmt, inwieweit die in diesem Übereinkommen vorgesehenen Rechte auf das Heer und die Polizei Anwendung finden.
-2. Die Ratifikation dieses Übereinkommens durch ein Mitglied lässt bereits bestehende Gesetze, Entscheidungen, Gewohnheiten oder Vereinbarungen, die den Angehörigen des Heeres und der Polizei irgendwelche in diesem Übereinkommen
-vorgesehene Rechte einräumen, gemäss dem Grundsatz des Artikels 19 Absatz 8 der
+2. Die Ratifikation dieses Übereinkommens durch ein Mitglied lässt bereits bestehende Gesetze, Entscheidungen, Gewohnheiten oder Vereinbarungen, die den Angehörigen des Heeres und der Polizei irgendwelche in diesem Übereinkommen vorgesehene Rechte einräumen, gemäss dem Grundsatz des Artikels 19 Absatz 8 der
 Verfassung der Internationalen Arbeitsorganisation3 unberührt.
 Art. 10
 In diesem Übereinkommen bezeichnet der Ausdruck «Organisation» jede Organisation von Arbeitnehmern oder von Arbeitgebern, welche die Förderung und den
@@ -116,8 +114,8 @@ Teil III:
 Verschiedene Bestimmungen
 Art. 12
 1. Für die in Artikel 35 der Verfassung der Internationalen Arbeitsorganisation4 in
-der Fassung der Abänderungsurkunde von 1946 bezeichneten Gebiete, mit Ausnahme der Gebiete nach den Absätzen 4 und 5 des genannten Artikels in seiner neuen
-Fassung, hat jedes Mitglied der Organisation, das dieses Übereinkommen ratifiziert,
+der Fassung der Abänderungsurkunde von 1946 bezeichneten Gebiete, mit Ausnahme der Gebiete nach den Absätzen 4 und 5 des genannten Artikels in seiner
+neuen Fassung, hat jedes Mitglied der Organisation, das dieses Übereinkommen
 3
 4
 
@@ -130,9 +128,8 @@ SR 0.820.1
 
 Arbeitnehmerschutz
 
-dem Generaldirektor des Internationalen Arbeitsamtes mit seiner Ratifikation oder
-so bald wie möglich nach der Ratifikation eine Erklärung zu übermitteln, welche die
-Gebiete bekanntgibt.
+ratifiziert, dem Generaldirektor des Internationalen Arbeitsamtes mit seiner Ratifikation oder so bald wie möglich nach der Ratifikation eine Erklärung zu übermitteln,
+welche die Gebiete bekanntgibt.
 a)
 
 für die es die Verpflichtung zur unveränderten Durchführung des Übereinkommens übernimmt,
@@ -278,7 +275,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Arbeitnehmerschutz
 
-Geltungsbereich des Übereinkommens am 6. September 20077
+Geltungsbereich am 12. August 20107
 Vertragsstaaten
 
 Ratifikation
@@ -322,8 +319,6 @@ Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
-El Salvador
-Eritrea
 
 6. November
 3. Juni
@@ -444,8 +439,6 @@ Eritrea
 5. Dezember
 3. August
 29. Mai
-6. September
-22. Februar
 
 1997
 1960
@@ -458,8 +451,6 @@ Eritrea
 1956
 1978 N
 1967
-2006
-2000
 
 1. Juli
 2. Juni
@@ -472,8 +463,6 @@ Eritrea
 5. Dezember
 3. August
 29. Mai
-6. September
-22. Februar
 
 1997
 1961
@@ -486,8 +475,16 @@ Eritrea
 1957
 1978
 1968
+
+El Salvador
+
+6. September
+
+2006
+
+6. September
+
 2007
-2001
 
 7
 
@@ -495,8 +492,9 @@ Eritrea
 
 Inkrafttreten
 
+AS 1976 695, 1982 836, 1985 289, 1992 672, 2005 1747, 2008 29 und 2010 3811.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.822.719.7
 
@@ -509,6 +507,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Eritrea
 Estland
 Fidschi
 Finnland
@@ -551,10 +550,8 @@ Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
-Kongo (Kinshasa)
-Kroatien
-Kuba
 
+22. Februar
 22. März
 17. April
 20. Januar
@@ -562,6 +559,7 @@ Kuba
 27. April
 19. März
 
+2000
 1994
 2002
 1950
@@ -569,6 +567,7 @@ Kuba
 1955
 1954
 
+22. Februar
 22. März
 17. April
 20. Januar
@@ -576,6 +575,7 @@ Kuba
 27. April
 19. März
 
+2001
 1995
 2003
 1951
@@ -618,9 +618,6 @@ Kuba
 16. November
 23. Oktober
 10. November
-20. Juni
-8. Oktober
-25. Juni
 
 1990
 1955
@@ -657,9 +654,6 @@ Kuba
 1976
 1978 N
 1960 N
-2001
-1991 N
-1952
 
 13. März
 27. April
@@ -696,9 +690,6 @@ Kuba
 16. November
 23. Oktober
 10. November
-20. Juni
-8. Oktober
-25. Juni
 
 1990
 1955
@@ -735,9 +726,7 @@ Kuba
 1977
 1978
 1960
-2002
-1991
-1953
+
 9
 
 0.822.719.7
@@ -749,6 +738,9 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
+Kongo (Kinshasa)
+Kroatien
+Kuba
 Kuwait
 Lesotho*
 Lettland
@@ -790,11 +782,10 @@ Ruanda
 Rumänien
 Russland
 Sambia
-San Marino
-São Tomé und Príncipe
-Schweden
-Schweiz
 
+20. Juni
+8. Oktober
+25. Juni
 21. September
 31. Oktober
 27. Januar
@@ -836,15 +827,14 @@ Schweiz
 28. Mai
 10. August
 2. September
-19. Dezember
-17. Juni
-25. November
-25. März
 
 10
 
 Inkrafttreten
 
+2001
+1991 N
+1952
 1961
 1966 N
 1992
@@ -886,11 +876,10 @@ Inkrafttreten
 1957
 1956
 1996
-1986
-1992
-1949
-1975
 
+20. Juni
+8. Oktober
+25. Juni
 21. September
 31. Oktober
 27. Januar
@@ -932,11 +921,10 @@ Inkrafttreten
 28. Mai
 10. August
 2. September
-19. Dezember
-17. Juni
-25. November
-25. März
 
+2002
+1991
+1953
 1962
 1966
 1993
@@ -978,10 +966,6 @@ Inkrafttreten
 1958
 1957
 1997
-1987
-1993
-1950
-1976
 
 0.822.719.7
 
@@ -992,6 +976,16 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
+Samoa
+30. Juni
+San Marino
+19. Dezember
+São Tomé und Príncipe
+17. Juni
+Schweden
+25. November
+Schweiz
+25. März
 Senegal
 4. November
 Serbien
@@ -1027,6 +1021,8 @@ Tadschikistan
 26. November
 Tansania
 18. April
+Timor-Leste
+16. Juni
 Togo
 7. Juni
 Trinidad und Tobago
@@ -1053,7 +1049,7 @@ Vanuatu
 28. August
 Venezuela
 20. September
-Vereinigtes Königreichc *
+Vereinigtes Königreichc
 27. Juni
 Bermudas
 10. Januar
@@ -1069,14 +1065,14 @@ Insel Man
 27. Juni
 Jersey
 27. Juni
-Montserrat
-26. November
-St. Helena*
-26. Mai
-Zentralafrikanische Republik 27. Oktober
 
 Inkrafttreten
 
+2008
+1986
+1992
+1949
+1975
 1960 N
 2000 N
 1978 N
@@ -1095,6 +1091,7 @@ Inkrafttreten
 1960 N
 1993 N
 2000
+2009
 1960 N
 1963 N
 1960 N
@@ -1116,10 +1113,12 @@ Inkrafttreten
 1949
 1949
 1949
-1962
-1966
-1960 N
 
+30. Juni
+19. Dezember
+17. Juni
+25. November
+25. März
 4. November
 23. Juli
 6. Februar
@@ -1138,6 +1137,7 @@ Inkrafttreten
 26. Juli
 26. November
 18. April
+16. Juni
 7. Juni
 24. Mai
 10. November
@@ -1159,10 +1159,12 @@ Inkrafttreten
 4. Juli
 4. Juli
 4. Juli
-26. November
-26. Mai
-27. Oktober
 
+2009
+1987
+1993
+1950
+1976
 1960
 1959
 1978
@@ -1181,6 +1183,7 @@ Inkrafttreten
 1961
 1993
 2001
+2010
 1960
 1963
 1960
@@ -1202,10 +1205,6 @@ Inkrafttreten
 1950
 1950
 1950
-1962
-1966
-1960
-
 11
 
 0.822.719.7
@@ -1217,8 +1216,14 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
+Montserrat
+St. Helena*
+Zentralafrikanische Republik
 Zypern
 
+26. November
+26. Mai
+27. Oktober
 24. Mai
 
 *
@@ -1230,10 +1235,19 @@ c
 
 Inkrafttreten
 
+1962
+1966
+1960 N
 1966
 
+26. November
+26. Mai
+27. Oktober
 24. Mai
 
+1962
+1966
+1960
 1967
 
 Vorbehalte und Erklärungen siehe hiernach.
