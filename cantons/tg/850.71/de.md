@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "850.71"
 title: "Verordnung des Regierungsrates über die Heimaufsicht"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/88172/de"
+version: "2010-08-14"
+source: "https://www.lexfind.ch/tolv/88175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17860"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Die direkte Aufsicht obliegt:
 1. dem Departement für Erziehung und Kultur für Sonderschulheime;
 2. dem Departement für Justiz und Sicherheit für Kinder- und Jugendheime;
 
-1/2006
+1/2011
 
 Geltungsbereich
 
@@ -105,7 +105,7 @@ Tatsachen sind dem zuständigen Departement umgehend zu melden.
 5
 Die Bewilligung kann befristet oder unbefristet erteilt und mit Bedingungen oder Auflagen verbunden werden.
 
-1/2006
+1/2011
 
 Heimaufsicht - RRV
 
@@ -144,19 +144,9 @@ haben den Bedürfnissen der betreuten Personen zu entsprechen.
 Die Räumlichkeiten sind zweckentsprechend einzurichten und haben im
 Besonderen den hygienischen und den feuerpolizeilichen Ansprüchen zu
 genügen.
-3
-Das zuständige Departement erlässt die erforderlichen Richtlinien.
+1)3 Das zuständige Departement erlässt die erforderlichen Richtlinien.
+Diese sind periodisch zu überprüfen. Die Branchenverbände sind anzuhören.
 1
-
-§ 10
-1
-Die Heime sichern die Qualität aufgrund eines Qualitätsmanagements,
-welches:
-1. Aufgaben, Verantwortung und Prozesse der Qualitätssteuerung beschreibt;
-2. Qualitätsstandards und die dazugehörenden Qualitätsindikatoren sowie deren Mess- beziehungsweise Überprüfungsinstrumente für die
-Kernleistungen festlegt;
-
-1/2006
 
 Organe
 
@@ -165,19 +155,31 @@ Heimleitung
 Anforderungen
 an die Heime
 
-Qualitätssicherung
+1) Fassung gemäss RRV vom 9. August 2010, in Kraft gesetzt auf den 14. August
+
+2010.
+
+1/2011
 
 3
 
 850.71
 
+Qualitätssicherung
+
+Interne Aufsicht
+
 Heimaufsicht - RRV
 
-3.
-4.
-
-die Qualität der erbrachten Dienstleistungen periodisch beurteilt;
-die Ergebnisse der Qualitätsprüfung und Massnahmen bei Zielabweichungen dokumentiert.
+§ 10
+1
+Die Heime sichern die Qualität aufgrund eines Qualitätsmanagements,
+welches:
+1. Aufgaben, Verantwortung und Prozesse der Qualitätssteuerung beschreibt;
+2. Qualitätsstandards und die dazugehörenden Qualitätsindikatoren sowie deren Mess- beziehungsweise Überprüfungsinstrumente für die
+Kernleistungen festlegt;
+3. die Qualität der erbrachten Dienstleistungen periodisch beurteilt;
+4. die Ergebnisse der Qualitätsprüfung und Massnahmen bei Zielabweichungen dokumentiert.
 2
 Die Ergebnisse der Qualitätsüberprüfung sind den betreuten Personen
 sowie ihren Angehörigen und gesetzlichen Vertreterinnen und Vertretern
@@ -185,9 +187,6 @@ in geeigneter Form zugänglich zu machen.
 3
 Die Qualitätsmanagement-Dokumentation ist innerhalb von zwei Jahren
 nach Eröffnung des Heims der Aufsichtsbehörde unaufgefordert einzureichen.
-
-Interne Aufsicht
-
 § 11
 Das Heim legt Aufgaben, Kompetenzen und Abläufe für eine wirksame
 interne Aufsicht und Behandlung von Beanstandungen im Betriebskonzept fest. Durch geeignete organisatorische und personelle Massnahmen sichert das Heim die Unabhängigkeit der internen Aufsicht.
@@ -196,8 +195,6 @@ III. Rechte und Pflichten der betreuten Personen
 Grundsatz
 
 Akteneinsicht
-
-Aktenaufbewahrung
 
 4
 
@@ -210,19 +207,18 @@ persönliche Weiterentwicklung zu fördern.
 § 13
 Den betreuten Personen ist auf Wunsch Einsicht in die über sie geführten
 Akten oder das über sie geführte Journal zu gewähren.
+
+1/2011
+
+Heimaufsicht - RRV
+
 § 14
 1
 Akten über betreute Personen sind vom Heim für die Dauer von zehn
 Jahren aufzubewahren.
 2
 Der betreuten Person oder ihrer gesetzlichen Vertretung sind beim Heimaustritt die Akten auf schriftliches Gesuch herauszugeben.
-
-1/2006
-
-Heimaufsicht - RRV
-
 § 15
-1
 Die Herausgabe von Akten an Dritte oder deren Akteneinsicht setzen das
 Einverständnis der betreuten Person oder ihrer gesetzlichen Vertretung
 voraus.
@@ -233,6 +229,8 @@ Haushalt führt oder ihr regelmässig und persönlich Beistand leistet, wird
 das Einverständnis vermutet.
 3
 Der gesetzlichen Vertretung und den Aufsichtsbehörden steht unabhängig vom Einverständnis der betroffenen Person das Recht auf Auskunft und Akteneinsicht zu.
+1
+
 § 16
 Die betreuten Personen haben sich an die Weisungen des Heims zu halten
 und Anordnungen des Personals zu befolgen.
@@ -250,7 +248,11 @@ Die Anzeige erstattende Person ist soweit erforderlich über das Ergebnis
 zu orientieren. Schutzwürdige Geheimhaltungsinteressen Dritter sind zu
 wahren.
 
+1/2011
+
 850.71
+
+Aktenaufbewahrung
 
 Auskunfts- und
 Einsichtsrecht
@@ -263,24 +265,29 @@ Beanstandungen
 
 Anzeigen
 
-IV. Kantonale Aufsichtstätigkeit
-§ 19
-1
-Die Aufsichtsinstanzen orientieren sich am Wohl der betreuten Personen.
-Sie führen periodisch Audits durch und nehmen dabei insbesondere
-folgende Aufgaben wahr:
-1. Überprüfung der Bewilligungsvoraussetzungen;
-
-1/2006
-
-Kantonale Audits
-
 5
 
 850.71
 
 Heimaufsicht - RRV
 
+IV. Kantonale Aufsichtstätigkeit
+Kantonale Audits
+
+Bericht
+
+Massnahmen
+
+Bewilligungsentzug
+
+6
+
+§ 19
+1
+Die Aufsichtsinstanzen orientieren sich am Wohl der betreuten Personen.
+Sie führen periodisch Audits durch und nehmen dabei insbesondere
+folgende Aufgaben wahr:
+1. Überprüfung der Bewilligungsvoraussetzungen;
 2. Überprüfung der Qualitätssicherung und internen Aufsicht;
 3. Überprüfung der Rechtsstellung der betreuten Personen;
 4. Befragung von betreuten Personen;
@@ -292,15 +299,6 @@ Betrieb zu erteilen und Einsicht in sämtliche Unterlagen sowie freien
 Zutritt zu allen Räumlichkeiten zu gewähren.
 3
 Sie ermöglichen den betreuten Personen und dem Personal, sich unbeobachtet und frei zu äussern.
-
-Bericht
-
-Massnahmen
-
-Bewilligungsentzug
-
-6
-
 § 20
 1
 Die Aufsichtsinstanz erstellt über den Audit einen Bericht und gewährt
@@ -326,7 +324,7 @@ Anordnungen treffen.
 Ist Gefahr in Verzug, ordnet das zuständige Departement die sofortige
 Schliessung des Heims an.
 
-1/2006
+1/2011
 
 Heimaufsicht - RRV
 
@@ -345,7 +343,7 @@ Die Verordnung des Regierungsrates über die Heimaufsicht vom
 § 25
 Diese Verordnung tritt auf den 1. Januar 2006 in Kraft.
 
-1/2006
+1/2011
 
 Bisherige
 Bewilligungen
