@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2010-07-08"
-source: "https://www.lexfind.ch/tolv/169768/fr"
+version: "2010-08-15"
+source: "https://www.lexfind.ch/tolv/169769/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -311,7 +311,7 @@ a) le secrétariat général, qui comprend :
 b) la direction générale de l'action sociale, qui comprend :
 1° le service des prestations complémentaires,
 2° le service de l'assurance-maladie,
-3° le service cantonal d'avances et de recouvrement des pensions alimentaires,
+3° le service cantonal d'avance et de recouvrement des pensions alimentaires,
 4° le service des tutelles d'adultes;
 c) l'office cantonal de l'emploi, qui comprend :
 1° le service de l'office régional de placement,
