@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.110"
 title: "Bau- und Planungsverordnung"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/17088/de"
+version: "2010-08-15"
+source: "https://www.lexfind.ch/tolv/17090/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3935"
 format: "pdf"
 ---
@@ -108,7 +108,7 @@ IV. Kennzeichnung der Gebäude (§ 76 BPG) . . . . . . . . . . . . . . . . . . .
 11
 
 1
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
@@ -238,7 +238,7 @@ I. Bauausführung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 20
 20
 20
-21
+20
 
 II. Abnahme und Freigabe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1. Abnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -254,7 +254,7 @@ c) Ausnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 21
 21
 21
-22
+21
 
 III. Abwehrmassnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1. Gefahr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -329,7 +329,7 @@ B. Verfahren der Nutzungsplanung (§§ 109–118 BPG) . . . . . . . . . . . . . 
 27
 
 3
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
@@ -487,7 +487,7 @@ Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten inn
 SG 730.100.
 
 5
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
@@ -581,7 +581,7 @@ Einfriedungen im Einzelfall verfügt.
 2006).
 
 7
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
@@ -665,7 +665,7 @@ Auf Entscheide über Planentwürfe, die nicht oder nur teilweise berücksichtigt
 § 16 Abs. 2 in der Fassung des RRB vom 28. 10. 2003 (wirksam seit 1. 1. 2004).
 
 9
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
@@ -733,7 +733,7 @@ Bettingen und Riehen dürfen nur mit Zustimmung des Gemeinderates
 erteilt werden.
 
 11
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
@@ -828,7 +828,7 @@ Titel vor § 32 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5.
 12)
 
 13
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
@@ -917,7 +917,7 @@ Koordinationspflicht bezeichnen.
 § 35 Abs. 2 in der Fassung des RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002).
 
 15
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
@@ -971,8 +971,6 @@ zur Mitwirkung zuständigen Behörden.
 Das Bauinspektorat kann zur Abklärung von Grundsatzfragen oder
 wesentlichen Teilfragen ein Zulassungsverfahren durchführen. Nach
 Abschluss des Zulassungsverfahrens wird das Prüfungsverfahren eingeleitet.
-3
-Werden bei der Vorprüfung oder im Zulassungsverfahren schwerwiegende Verstösse gegen öffentlichrechtliche Vorschriften festgestellt, wird das Baubegehren ohne Publikation abgewiesen.
 b) Stellungnahmen mitwirkender Behörden
 § 41. Das Bauinspektorat entscheidet aufgrund einer umfassenden
 Interessenabwägung über die Stellungnahmen mitwirkender Behörden. Ausgenommen sind Stellungnahmen, die eine Rechtsnorm als verbindlich bezeichnet.
@@ -1002,14 +1000,14 @@ b) andere Behörden oder Sachverständige mit den Beurteilungen beauftragen, die
 
 19)
 
-§ 40 Abs. 2 und 3 in der Fassung des RRB vom 16. 4. 2002 (wirksam seit 5. 5.
-2002).
+§ 40: Abs. 2 in der Fassung des RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002);
+Abs. 3 aufgehoben durch RRB vom 10. 8. 2010 (wirksam seit 15. 8. 2010).
 20)
 § 42 Abs. 1–3 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5.
 2006).
 
 17
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
@@ -1025,7 +1023,7 @@ Kantonsblatt und im Internet an.
 2
 Das vereinfachte Baubegehren wird nicht angezeigt.
 3
-Das generelle Baubegehren wird öffentlich angezeigt. Die Bauherrschaft kann verlangen, dass auf eine Publikation verzichtet wird.
+Das generelle Baubegehren wird öffentlich angezeigt.
 b) Hinweis im Gelände
 § 46. Das Bauinspektorat sorgt dafür, dass auf ordentliche Baubegehren während der Einsprachefrist mit einem oder mehreren Schildern im Gelände hingewiesen wird. Die Schilder müssen mindestens
 den Text der öffentlichen Anzeige enthalten.
@@ -1049,8 +1047,9 @@ setzt ihr eine Frist zur Stellungnahme, wenn die Einwände nicht offensichtlich 
 
 21)
 
-§ 45 Abs. 1 und 2 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5.
-2006).
+§ 45: Abs. 1 und 2 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5.
+2006); Abs. 3 in der Fassung des RRB vom 10. 8. 2010 (wirksam seit 15. 8.
+2010).
 22)
 § 47 samt Titel in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5.
 2006).
@@ -1101,7 +1100,7 @@ Ein begonnenes Bauwerk muss innerhalb angemessener Frist beendet werden. Das Bau
 2006).
 
 19
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
@@ -1137,7 +1136,11 @@ das Bauvorhaben eingestellt.
 3
 Das Bauinspektorat kann verlangen, dass sich die Fachperson über
 die für die Bauausführung nötigen Kenntnisse ausweist.
-
+3. Anzeigen
+§ 58. Die verantwortliche Fachperson oder die Bauherrschaft hat den
+Beginn der Bauausführung, die Vollendung des Rohbaues und die Fertigstellung der Bauten und Anlagen dem Bauinspektorat mit dem amtlichen Formular anzuzeigen.
+2
+Vor dem Beginn des Rohbaues sind die erforderlichen Absteckungen vom Grundbuch- und Vermessungsamt auszuführen oder kontrollieren zu lassen. Die erfolgte Kontrolle ist dem Bauinspektorat anzuzeigen.
 25)
 
 20
@@ -1149,12 +1152,8 @@ Bau- und PlanungsV
 
 730.110
 
-3. Anzeigen
-§ 58. Die verantwortliche Fachperson oder die Bauherrschaft hat den
-Beginn der Bauausführung, die Vollendung des Rohbaues und die Fertigstellung der Bauten und Anlagen dem Bauinspektorat mit dem amtlichen Formular anzuzeigen.
-2
-Vor dem Beginn des Rohbaues sind die erforderlichen Absteckungen vom Grundbuch- und Vermessungsamt auszuführen oder kontrollieren zu lassen. Die erfolgte Kontrolle ist dem Bauinspektorat anzuzeigen.
 3
+
 Das Bauinspektorat legt im Bauentscheid fest, welche Anzeigen erforderlich sind.26)
 4
 Bei Vorhaben, die der Meldepflicht unterliegen, sind keine Anzeigen
@@ -1185,6 +1184,10 @@ zu ihrer Behebung.
 3
 Für die Behebung von Mängeln, die nach der Abnahme festgestellt
 oder gemeldet werden, hat die sachlich zuständige Behörde zu sorgen.
+3. Freigabe
+§ 63. Das Bauinspektorat verfügt die Freigabe der Bauten und Anlagen, wenn sie bei der Abnahme keine wesentlichen Sicherheitsmängel
+aufweisen und den Anforderungen des Umwelt- und Gesundheitsschutzes entsprechen.
+
 26)
 27)
 
@@ -1193,16 +1196,14 @@ oder gemeldet werden, hat die sachlich zuständige Behörde zu sorgen.
 Abs. 2 aufgehoben durch RRB vom 28. 10. 2003 (wirksam seit 1. 1. 2004).
 
 21
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
 Hochbauten
 
-3. Freigabe
-§ 63. Das Bauinspektorat verfügt die Freigabe der Bauten und Anlagen, wenn sie bei der Abnahme keine wesentlichen Sicherheitsmängel
-aufweisen und den Anforderungen des Umwelt- und Gesundheitsschutzes entsprechen.
 2
+
 Bauten und Anlagen dürfen erst bezogen oder in Betrieb genommen
 werden, wenn sie vom Bauinspektorat freigegeben worden sind und
 wenn die nötigen Betriebsbewilligungen vorliegen.
@@ -1225,7 +1226,7 @@ Beseitigung der Bauten und Anlagen.
 a) Ersatzvornahme durch das Bauinspektorat selbst oder durch beauftragte Dritte auf Kosten der säumigen oder verhinderten
 Pflichtigen. Die Kosten sind durch besondere Verfügung festzusetzen.
 b) Verzeigung wegen Widerhandlung gegen baupolizeiliche Vorschriften gemäss dem kantonalen Übertretungsstrafgesetz nach
-den Vorschriften der Strafprozessordnung.
+den Vorschriften der Strafprozessordnung27a).
 c) Verzeigung wegen Ungehorsams nach Art. 292 des Schweizerischen Strafgesetzbuches, soweit keine andere Strafbestimmung
 anwendbar ist.
 2
@@ -1234,7 +1235,12 @@ Pflichtigen an und räumt ihnen eine angemessene Erfüllungsfrist ein.
 3
 Bei der Ersatzvornahme kann das Bauinspektorat auf die Androhung und die Einräumung einer Erfüllungsfrist verzichten, wenn Gefahr im Verzuge ist.
 
+27a)
+
 22
+
+§ 66 Abs. 1 lit. b: Diese O ist aufgehoben. Massgebend sind jetzt die StPO vom
+5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
 
 Bau- und PlanungsV
 
@@ -1285,7 +1291,7 @@ beauftragt war.
 Abs. 3 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 
 23
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
@@ -1364,7 +1370,7 @@ notwendigen Inhalt des Richtplanes gehörenden Gegenstand kein Beschluss der Pla
 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 25
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
@@ -1445,7 +1451,7 @@ kantonalen Fachstelle für Raumplanung die Nachführung der Zonenpläne für die
 33)
 
 27
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
@@ -1525,7 +1531,7 @@ Stelle zu entscheiden hat.
 § 86 Abs. 1 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 
 29
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
@@ -1604,7 +1610,7 @@ die Planwerke der amtlichen Vermessung.
 § 93 Abs. 2 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 
 31
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
@@ -1687,7 +1693,7 @@ Berechnungsgrundlagen wesentlich geändert haben.39)
 § 101 Abs. 2 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 
 33
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
@@ -1768,7 +1774,7 @@ die nicht mehr erhoben werden können.
 Abs. 5) in der Fassung des vorgenannten RRB.
 
 35
-1. 1. 2010 83
+1. 1. 2011 86
 
 730.110
 
