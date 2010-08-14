@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/19216/de"
+version: "2010-08-15"
+source: "https://www.lexfind.ch/tolv/19218/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "pdf"
 ---
@@ -107,7 +107,7 @@ II. Anzahl Gesuchsunterlagen . . . . . . . . . . . . . . . . . . . . . . . . . .
 12
 
 1
-1. 7. 2009 82
+1. 10. 2010 85
 
 730.115
 
@@ -292,7 +292,7 @@ Delegation der Kompetenz zur Bewilligung von Ausnahmen und zu weiteren Entscheid
 26
 
 3
-1. 7. 2009 82
+1. 10. 2010 85
 
 Bau- und PlanungsV: Ausführungsbestimmungen
 
@@ -337,7 +337,7 @@ Vom Bau- und Verkehrsdepartement genehmigt am 15. 1. 2009.
 SG 730.110.
 
 5
-1. 7. 2009 82
+1. 10. 2010 85
 
 730.115
 
@@ -396,7 +396,7 @@ oder auf die das Denkmalschutzrecht Anwendung findet.
 2
 Das Bauinspektorat entscheidet über die Durchführung eines Zulassungsverfahrens.
 3
-Die Publikation des Bauvorhabens erfolgt nach positiv abgeschlossenem Zulassungsverfahren.
+Die Publikation des Bauvorhabens erfolgt nach positiv abgeschlossener Vorprüfung.3)
 2. Einspracheverfahren
 § 10. Im ordentlichen Bewilligungsverfahren wird zusammen mit
 dem Prüfverfahren ein Einspracheverfahren durchgeführt. Das Einspracheverfahren wird durch die Publikation des Bauvorhabens im
@@ -412,8 +412,13 @@ Interessen und keine Rechte Dritter berührt werden oder das schriftliche Einver
 3
 Eine Abnahme wird nur dann vorgenommen, wenn das Bauinspektorat dies im Bauentscheid ausdrücklich anordnet.
 
+3)
+
+§ 9 Abs. 3 in der Fassung des Beschlusses des Bauinspektorates vom 11. 8. 2010
+(wirksam seit 15. 8. 2010).
+
 7
-1. 7. 2009 82
+1. 10. 2010 85
 
 730.115
 
@@ -440,7 +445,7 @@ g) offene, nicht gewerbliche Schwimmbäder;
 h) Stützmauern und Einfriedungsmauern über 1,20 m Höhe;
 i) Velounterstände und Kleinbauten in Vorgärten und innerhalb des
 Baugebiets oder innerhalb bewilligter Familiengartenareale, soweit sie nicht gemäss § 14 dieser Bestimmungen bewilligungsfrei
-erstellt werden können;3)
+erstellt werden können;4)
 k) Aushub und Terrainveränderungen bis 100 m2 und 1,00 m Höhe in
 Bereichen ohne geschützte Bäume.
 
@@ -457,10 +462,10 @@ in Baumschutzgebieten liegen;
 e) Einfriedungen und Zäune innerhalb des Baugebiets, sofern nicht
 mehr als 40 cm hohe Mauern erstellt werden;
 f) Gartenhäuser und Geräteschuppen bis zu einer Grundfläche von
-10 m2 innerhalb des Baugebiets oder innerhalb bewilligter Familiengartenareale;4)
-3)
-
+10 m2 innerhalb des Baugebiets oder innerhalb bewilligter Familiengartenareale;5)
 4)
+
+5)
 
 8
 
@@ -491,7 +496,7 @@ des Meldeverfahrens erfüllt, werden Vorhaben in der Stadt- und Dorfbild-Schutzz
 Denkmalpflege, solche in der Stadt- und Dorfbild-Schonzone der zuständigen Stadt- oder Ortsbildkommission zur direkten Erledigung zugewiesen.
 
 v. bewilligungsfreie bauten und anlagen
-§ 14.5) Die nachfolgenden Vorhaben sind ohne Baubewilligung und
+§ 14.6) Die nachfolgenden Vorhaben sind ohne Baubewilligung und
 Meldung an das Bauinspektorat zulässig:
 a) Firmenaufschriften und Eigenreklamen bis zu einer Fläche von
 0,50 m2 je Betrieb in den mit Ziffern bezeichneten Zonen und in
@@ -508,13 +513,13 @@ und Energie und zur fernmeldetechnischen Übertragung von Information und von Ra
 h) Beläge, Entwässerungen und Beleuchtungsanlagen von Strassen,
 Wegen und Plätzen;
 
-5)
+6)
 
 § 14 lit. r und lit s. eingefügt durch den Beschluss des Bauinspektorates vom
 23. 4. 2009 (wirksam seit 1. 5. 2009).
 
 9
-1. 7. 2009 82
+1. 10. 2010 85
 
 730.115
 
@@ -595,7 +600,7 @@ Die Grundeigentümerschaft bleibt auch dann für den Zustand ihrer
 Liegenschaft verantwortlich, wenn sie nicht die Bauherrschaft ist.
 
 11
-1. 7. 2009 82
+1. 10. 2010 85
 
 730.115
 
@@ -685,7 +690,7 @@ allfällige Zweckänderungen, die Umgebungsgestaltung, Baumfällungen und Neubep
 Beurteilung erforderliche Masse ersichtlich sein.
 
 13
-1. 7. 2009 82
+1. 10. 2010 85
 
 730.115
 
@@ -771,7 +776,7 @@ Eingabeplänen mit blauer Farbe hervorzuheben.
 2
 
 15
-1. 7. 2009 82
+1. 10. 2010 85
 
 730.115
 
@@ -860,7 +865,7 @@ Andere Personen haben anhand eines Gesuches ihr Interesse an der
 Akteneinsicht detailliert darzulegen. Über die Gesuche entscheidet
 das Bauinspektorat im Einzelfall.
 17
-1. 7. 2009 82
+1. 10. 2010 85
 
 730.115
 
@@ -938,13 +943,17 @@ Bauentscheid.
 § 52. Gehen gegen ein Bauvorhaben mehr als zwanzig Einsprachen
 ein, so wird das Dispositiv des Entscheides über die Einsprache publiziert. Es gelten hierfür die für die Publikation von Bauvorhaben aufgestellten Bestimmungen. Ein Hinweis im Gelände erfolgt jedoch nicht.
 2
-Der Einspracheentscheid und eine Ausfertigung des Bauentscheides
-werden den Einsprecherinnen und Einsprechern zugestellt. Die Zustellung der Mitteilung muss nicht nachgewiesen werden; für den Fristenlauf massgeblich ist das Datum der Publikation.
+Für den Fristenlauf massgeblich ist das Datum der Publikation.7)
 § 53. Einsprachen, die mehrere Unterschriften aufweisen, gelten als
 eine Einsprache. Die Einsprachebeantwortung erfolgt nur an die Erstunterzeichnerin oder den Erstunterzeichner.
 
+7)
+
+§ 52 Abs. 2 in der Fassung des Beschlusses des Bauinspektorats vom 11. 8. 2010
+(wirksam seit 15. 8. 2010).
+
 19
-1. 7. 2009 82
+1. 10. 2010 85
 
 730.115
 
@@ -1018,7 +1027,7 @@ b) Absteckungen
 abzuleiten ist.
 
 21
-1. 7. 2009 82
+1. 10. 2010 85
 
 730.115
 
@@ -1092,7 +1101,7 @@ planen, auszuführen und zu unterhalten. Als fachgerecht gilt dabei, was
 nach dem jeweiligen Stand der Technik möglich ist und aufgrund ausreichender Erfahrungen oder Untersuchungen als geeignet und wirtschaftlich anerkannt wird.
 
 23
-1. 7. 2009 82
+1. 10. 2010 85
 
 730.115
 
@@ -1153,7 +1162,7 @@ Abweichung von Vorschriften über die Lüftung
 § 83 Abs. 2 Mehrwertabgabe bis zur Höhe von CHF 50'000.00
 
 25
-1. 7. 2009 82
+1. 10. 2010 85
 
 730.115
 
