@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.121.31"
 title: "Reglement über die Ausstellung der Schulzeugnisse"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/121355/de"
+version: "2010-08-16"
+source: "https://www.lexfind.ch/tolv/121358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21941"
 format: "pdf"
 ---
@@ -75,6 +75,7 @@ vier Teilbereichen.
 2 Auf der Sekundarstufe wird die Notengebung in Mathematik und
 in Realien differenziert. In den Sprachen wird je eine Gesamtnote
 erteilt. Diese beruht auf der Beurteilung von je vier Teilbereichen.
+3 Die Abschlussarbeit wird im Zeugnis der 3. Klasse der Sekundarstufe auf Ende Schuljahr benotet.4
 
 Kurse in heimatlicher Sprache
 und Kultur
@@ -108,7 +109,6 @@ Schülerinnen
 und Schülern
 
 § 11. 1 Ab der zweiten Klasse werden das Arbeits- und Lernverhalten sowie das Sozialverhalten beurteilt.
-
 2
 
 Zeugnisreglement
@@ -132,9 +132,11 @@ Verfügung gestellten Formulare zu verwenden.
 Erziehungsberechtigten eingesehen und der Lehrperson unterschrie- der Eltern und
 Erziehungsben zurückgegeben. Die Unterschrift bedeutet die Kenntnisnahme.
 berechtigten
-§ 15. 1 Die für die Klasse verantwortliche Lehrperson führt eine Absenzenliste
-Absenzenliste. Darin sind die Absenzen als bewilligt oder nicht bewilligt und die Jokertage einzutragen.
+§ 15.5 1 Die für die Klasse verantwortliche Lehrperson führt eine Absenzenliste
+Absenzenliste. Darin sind die Absenzen als entschuldigt oder unentschuldigt und die Jokertage einzutragen.
 2 Fachlehrpersonen melden die Absenzen.
+3 Die Absenzen werden in Halbtagen erfasst. Sie werden in die
+Zeugnisse der Sekundarstufe als entschuldigt oder unentschuldigt eingetragen.
 § 16. 1 Die Zeugnisse werden am Ende der Kindergartenstufe, Aushändigung
 der Primarstufe, der Sekundarstufe oder beim Schulaustritt ausgehän- und
 Archivierung
@@ -164,6 +166,8 @@ in Kraft.
 OS 63, 603.
 LS 412.100.
 3 Eingefügt durch B vom 27. April 2009 (OS 64, 250). In Kraft seit 1. Juni 2009.
+4 Eingefügt durch B vom 7. Dezember 2009 (OS 65, 519). In Kraft seit 16. August 2010.
+5 Fassung gemäss B vom 7. Dezember 2009 (OS 65, 519). In Kraft seit 16. August 2010.
 2
 
 4
