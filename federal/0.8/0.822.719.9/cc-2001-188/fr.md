@@ -4,8 +4,8 @@ sr: "0.822.719.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/188"
 title: "Convention n<sup>o</sup> 98 du 1<sup>er</sup> juillet 1949 concernant l'application des principes du droit d'organisation et de négociation collective"
 lang: "fr"
-version: "2005-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20050826/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-188-20050826-fr-pdf-a.pdf"
+version: "2010-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20100817/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-188-20100817-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 18 mars 19991
 Instrument de ratification déposé par la Suisse le 17 août 1999
 Entrée en vigueur pour la Suisse le 17 août 2000
 
-(Etat le 15 novembre 2005)
+(Etat le 17 août 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -31,7 +31,6 @@ quatrième point à l’ordre du jour de la session;
 après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
 adopte, ce premier jour de juillet mil neuf cent quarante-neuf, la convention ci-après,
 qui sera dénommée Convention sur le droit d’organisation et de négociation collective, 1949.
-
 Art. 1
 1. Les travailleurs doivent bénéficier d’une protection adéquate contre tous actes de
 discrimination tendant à porter atteinte à la liberté syndicale en matière d’emploi.
@@ -59,7 +58,8 @@ RO 2001 1359
 Protection des travailleurs
 
 Art. 2
-1. Les organisations de travailleurs et d’employeurs doivent bénéficier d’une protection adéquate contre tous actes d’ingérence des unes à l’égard des autres, soit directement, soit par leurs agents ou membres, dans leur formation, leur fonctionnement et leur administration.
+1. Les organisations de travailleurs et d’employeurs doivent bénéficier d’une protection adéquate contre tous actes d’ingérence des unes à l’égard des autres, soit
+directement, soit par leurs agents ou membres, dans leur formation, leur fonctionnement et leur administration.
 2. Sont notamment assimilées à des actes d’ingérence au sens du présent article des
 mesures tendant à provoquer la création d’organisations de travailleurs dominées par
 un employeur ou une organisation d’employeurs, ou à soutenir des organisations de
@@ -71,7 +71,8 @@ institués pour assurer le respect du droit d’organisation défini par les art
 Art. 4
 Des mesures appropriées aux conditions nationales doivent, si nécessaire, être prises
 pour encourager et promouvoir le développement et l’utilisation les plus larges de
-procédures de négociation volontaire de conventions collectives entre les employeurs et les organisations d’employeurs d’une part, et les organisations de travailleurs d’autre part, en vue de régler par ce moyen les conditions d’emploi.
+procédures de négociation volontaire de conventions collectives entre les
+employeurs et les organisations d’employeurs d’une part, et les organisations de travailleurs d’autre part, en vue de régler par ce moyen les conditions d’emploi.
 Art. 5
 1. La mesure dans laquelle les garanties prévues par la présente Convention
 s’appliqueront aux forces armées ou à la police sera déterminée par la législation
@@ -92,13 +93,14 @@ ou à leur statut.
 
 RS 0.820.1
 
-Application des principes du droit d’organisation et de négociation collective
-- Conv. n° 98
+Application des principes du droit d’organisation et de négociation collective –
+Conv. no 98
 
 0.822.719.9
 
 Art. 7
-Les ratifications formelles de la présente Convention seront communiquées au Directeur général du Bureau international du Travail et par lui enregistrées.
+Les ratifications formelles de la présente Convention seront communiquées au
+Directeur général du Bureau international du Travail et par lui enregistrées.
 Art. 8
 1. La présente Convention ne liera que les Membres de l’Organisation internationale du Travail dont la ratification aura été enregistrée par le Directeur général.
 2. Elle entrera en vigueur douze mois après que les ratifications de deux Membres
@@ -151,7 +153,8 @@ l’Organisation internationale du Travail4 doivent indiquer si les dispositions
 convention seront appliquées dans le territoire avec ou sans modifications; lorsque la
 déclaration indique que les dispositions de la convention s’appliquent sous réserve
 de modifications, elle doit spécifier en quoi consistent lesdites modifications.
-2. Le Membre ou les Membres ou l’autorité internationale intéressés pourront renoncer entièrement ou partiellement, par une déclaration ultérieure, au droit
+2. Le Membre ou les Membres ou l’autorité internationale intéressés pourront
+renoncer entièrement ou partiellement, par une déclaration ultérieure, au droit
 d’invoquer une modification indiquée dans une déclaration antérieure.
 3. Le Membre ou les Membres ou l’autorité internationale intéressés pourront, pendant les périodes au cours desquelles la convention peut être dénoncée conformément aux dispositions de l’art. 11, communiquer au Directeur général une nouvelle
 déclaration modifiant à tout autre égard les termes d’une déclaration antérieure et
@@ -171,7 +174,8 @@ Art. 12
 Membres de l’Organisation internationale du Travail l’enregistrement de toutes les
 ratifications, déclarations et dénonciations qui lui seront communiquées par les
 Membres de l’Organisation.
-2. En notifiant aux Membres de l’Organisation l’enregistrement de la deuxième ratification qui lui aura été communiquée, le Directeur général appellera l’attention
+2. En notifiant aux Membres de l’Organisation l’enregistrement de la deuxième
+ratification qui lui aura été communiquée, le Directeur général appellera l’attention
 des Membres de l’Organisation sur la date à laquelle la présente Convention entrera
 en vigueur.
 
@@ -181,8 +185,8 @@ en vigueur.
 
 RS 0.820.1
 
-Application des principes du droit d’organisation et de négociation collective
-- Conv. n° 98
+Application des principes du droit d’organisation et de négociation collective –
+Conv. no 98
 
 0.822.719.9
 
@@ -193,12 +197,14 @@ Art. 14
 A l’expiration de chaque période de dix années à compter de l’entrée en vigueur de
 la présente Convention, le Conseil d’administration du Bureau international du Travail devra présenter à la Conférence générale un rapport sur l’application de la présente Convention et décidera s’il y a lieu d’inscrire à l’ordre du jour de la Conférence la question de sa révision totale ou partielle.
 Art. 15
-1. Au cas où la Conférence adopterait une nouvelle convention portant révision totale ou partielle de la présente Convention, et à moins que la nouvelle convention ne
-dispose autrement:
+1. Au cas où la Conférence adopterait une nouvelle convention portant révision
+totale ou partielle de la présente Convention, et à moins que la nouvelle convention
+ne dispose autrement:
 a)
 
-la ratification par un Membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’art. 11 ci-dessus, dénonciation immédiate de la présente Convention, sous réserve que la nouvelle convention
-portant révision soit entrée en vigueur;
+la ratification par un Membre de la nouvelle convention portant révision
+entraînerait de plein droit, nonobstant l’art. 11 ci-dessus, dénonciation
+immédiate de la présente Convention, sous réserve que la nouvelle convention portant révision soit entrée en vigueur;
 
 b)
 
@@ -206,8 +212,8 @@ b)
 révision, la présente Convention cesserait d’être ouverte à la ratification des
 Membres.
 
-2. La présente Convention demeurerait en tout cas en vigueur dans sa forme et teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention
-portant révision.
+2. La présente Convention demeurerait en tout cas en vigueur dans sa forme et
+teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention portant révision.
 Art. 16
 Les versions française et anglaise du texte de la présente Convention font également
 foi.
@@ -223,10 +229,11 @@ RS 0.120
 
 Protection des travailleurs
 
-Champ d’application le 26 août 2005
+Champ d’application le 17 août 20106
 Etats parties
 
 Ratification
+Adhésion (A)
 Déclaration de
 succession (S)
 
@@ -268,10 +275,6 @@ Colombie
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
-Costa Rica
-Côte d’Ivoire
-Croatie
-Cuba
 
 19 février
 3 juin
@@ -404,10 +407,6 @@ Cuba
 23 octobre
 26 novembre
 16 juin
-2 juin
-5 mai
-8 octobre
-29 avril
 
 1997
 1999
@@ -416,10 +415,6 @@ Cuba
 1978
 1999
 1969
-1960
-1961
-1991 S
-1952
 
 1er juillet
 20 décembre
@@ -428,10 +423,6 @@ Cuba
 23 octobre
 26 novembre
 16 juin
-2 juin
-5 mai
-8 octobre
-29 avril
 
 1997
 1999
@@ -440,33 +431,41 @@ Cuba
 1979
 2000
 1970
-1961
-1962
-1991
-1953
+
+6
 
 6
 
 Entrée en vigueur
 
-Application des principes du droit d’organisation et de négociation collective
-- Conv. n° 98
+RO 2001 1359, 2005 5015 et 2010 3813.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+Application des principes du droit d’organisation et de négociation collective –
+Conv. no 98
 
 0.822.719.9
 
 Etats parties
 
 Ratification
+Adhésion (A)
 Déclaration de
 succession (S)
 
 Entrée en vigueur
 
+Costa Rica
+Côte d’Ivoire
+Croatie
+Cuba
 Danemark
 Iles Féroéa
 Djibouti
 Dominique
 Egypte
+El Salvador
 Equateur
 Erythrée
 Espagne
@@ -500,17 +499,17 @@ Honduras
 Hongrie
 Indonésie
 Iraq
-Irlande
-Islande
-Israël
-Italie
-Jamaïque
 
+2 juin
+5 mai
+8 octobre
+29 avril
 15 août
 28 septembre
 3 août
 28 février
 3 juillet
+6 septembre
 28 mai
 22 février
 20 avril
@@ -527,11 +526,16 @@ Jamaïque
 27 avril
 27 novembre
 
+1960
+1961
+1991 S
+1952
 1955
 1960
 1978
 1983
 1954
+2006
 1959
 2000
 1977
@@ -548,11 +552,16 @@ Jamaïque
 1955
 1974
 
+2 juin
+5 mai
+8 octobre
+29 avril
 15 août
 28 septembre
 3 août
 28 février
 3 juillet
+6 septembre
 28 mai
 22 février
 20 avril
@@ -569,11 +578,16 @@ Jamaïque
 27 avril
 27 novembre
 
+1961
+1962
+1991
+1953
 1956
 1960
 1979
 1984
 1955
+2007
 1960
 2001
 1978
@@ -607,11 +621,6 @@ Jamaïque
 6 juin
 15 juillet
 27 novembre
-4 juin
-15 juillet
-28 janvier
-13 mai
-26 décembre
 
 1990
 1961
@@ -629,11 +638,6 @@ Jamaïque
 1956
 1957
 1957
-1962
-1955
-1952
-1957
-1958
 1962
 
 13 mars
@@ -653,11 +657,6 @@ Jamaïque
 6 juin
 15 juillet
 27 novembre
-4 juin
-15 juillet
-28 janvier
-13 mai
-26 décembre
 
 1990
 1962
@@ -676,11 +675,6 @@ Jamaïque
 1958
 1958
 1963
-1956
-1953
-1958
-1959
-1963
 7
 
 0.822.719.9
@@ -690,15 +684,22 @@ Protection des travailleurs
 Etats parties
 
 Ratification
+Adhésion (A)
 Déclaration de
 succession (S)
 
+Irlande
+Islande
+Israël
+Italie
+Jamaïque
 Japon
 Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
 Kiribati
+Koweït
 Lesotho
 Lettonie
 Liban
@@ -717,6 +718,7 @@ Maurice
 Mauritanie
 Moldova
 Mongolie
+Monténégro
 Mozambique
 Namibie
 Népal
@@ -729,21 +731,19 @@ Ouganda
 Ouzbékistan
 Pakistan
 Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas
-Pérou
-Philippines
-Pologne
-Portugal*
-République centrafricaine
 
+4 juin
+15 juillet
+28 janvier
+13 mai
+26 décembre
 20 octobre
 12 décembre
 18 mai
 13 janvier
 31 mars
 3 février
+9 août
 31 octobre
 27 janvier
 1er juin
@@ -762,6 +762,7 @@ République centrafricaine
 3 décembre
 12 août
 3 juin
+3 juin
 23 décembre
 3 janvier
 11 novembre
@@ -774,25 +775,23 @@ République centrafricaine
 13 juillet
 26 mai
 16 mai
-1er mai
-21 mars
-22 décembre
-13 mars
-29 décembre
-25 février
-1er juillet
-9 juin
 
 8
 
 Entrée en vigueur
 
+1955
+1952
+1957
+1958
+1962
 1953
 1968
 2001
 1964
 1992
 2000
+2007
 1966
 1992
 1977
@@ -811,6 +810,7 @@ Entrée en vigueur
 2001
 1996
 1969
+2006 A
 1996
 1995
 1996
@@ -823,21 +823,19 @@ Entrée en vigueur
 1992
 1952
 1966
-1976
-1966
-1993
-1964
-1953
-1957
-1964
-1964
 
+4 juin
+15 juillet
+28 janvier
+13 mai
+26 décembre
 20 octobre
 12 décembre
 18 janvier
 13 janvier
 31 mars
 3 février
+9 août
 31 octobre
 27 janvier
 1er juin
@@ -856,6 +854,7 @@ Entrée en vigueur
 3 décembre
 12 août
 3 juin
+3 juin
 23 décembre
 3 janvier
 11 novembre
@@ -868,21 +867,19 @@ Entrée en vigueur
 13 juillet
 26 mai
 16 mai
-1er mai
-21 mars
-22 décembre
-13 mars
-29 décembre
-25 février
-1er juillet
-9 juin
 
+1956
+1953
+1958
+1959
+1963
 1954
 1969
 2002
 1965
 1993
 2001
+2008
 1967
 1993
 1978
@@ -901,6 +898,7 @@ Entrée en vigueur
 2002
 1997
 1970
+2006
 1997
 1996
 1997
@@ -913,24 +911,25 @@ Entrée en vigueur
 1993
 1953
 1967
-1977
-1967
-1994
-1965
-1954
-1958
-1965
-1965
 
-Application des principes du droit d’organisation et de négociation collective
-- Conv. n° 98
+Application des principes du droit d’organisation et de négociation collective –
+Conv. no 98
 
 Etats parties
 
 Ratification
+Adhésion (A)
 Déclaration de
 succession (S)
 
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Pérou
+Philippines
+Pologne
+Portugal
+République centrafricaine
 République dominicaine
 République tchèque
 Roumanie
@@ -951,9 +950,10 @@ Saint-Kitts-et-Nevis
 Sainte-Lucie
 Saint-Marin
 Saint-Vincent-et-les Grenadines
+Samoa
 Sao Tomé-et-Principe
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Seychelles
 Sierra Leone
 Singapour
@@ -965,16 +965,15 @@ Suède
 Suisse
 Suriname
 Swaziland
-Syrie
-Tadjikistan
-Tanzanie
-Tchad
-Togo
-Trinité-et-Tobago
-Tunisie
-Turkménistan
-Turquie
 
+1er mai
+21 mars
+22 décembre
+13 mars
+29 décembre
+25 février
+1er juillet
+9 juin
 22 septembre
 1er janvier
 26 novembre
@@ -995,6 +994,7 @@ Turquie
 14 mai
 19 décembre
 21 octobre
+30 juin
 17 juin
 28 juillet
 24 novembre
@@ -1009,20 +1009,19 @@ Turquie
 17 août
 5 juin
 26 avril
-7 juin
-26 novembre
-30 janvier
-8 juin
-8 novembre
-24 mai
-15 mai
-15 mai
-23 janvier
 
 0.822.719.9
 
 Entrée en vigueur
 
+1976
+1966
+1993
+1964
+1953
+1957
+1964
+1964
 1953
 1993 S
 1958
@@ -1043,6 +1042,7 @@ Entrée en vigueur
 1980
 1986
 1998 S
+2008
 1992
 1961
 2000 S
@@ -1057,16 +1057,15 @@ Entrée en vigueur
 1999
 1996
 1978
-1957
-1993
-1962
-1961
-1983
-1963
-1957
-1997
-1952
 
+1er mai
+21 mars
+22 décembre
+13 mars
+29 décembre
+25 février
+1er juillet
+9 juin
 22 septembre
 1er janvier
 26 novembre
@@ -1087,6 +1086,7 @@ Entrée en vigueur
 14 mai
 19 décembre
 31 mai
+30 juin
 17 juin
 28 juillet
 23 juillet
@@ -1101,16 +1101,15 @@ Entrée en vigueur
 17 août
 5 juin
 26 avril
-7 juin
-26 novembre
-30 janvier
-8 juin
-8 novembre
-24 mai
-15 mai
-15 mai
-23 janvier
 
+1977
+1967
+1994
+1965
+1954
+1958
+1965
+1965
 1954
 1993
 1959
@@ -1131,6 +1130,7 @@ Entrée en vigueur
 1981
 1987
 1995
+2009
 1993
 1962
 1959
@@ -1145,15 +1145,6 @@ Entrée en vigueur
 2000
 1997
 1979
-1958
-1994
-1963
-1962
-1984
-1964
-1958
-1998
-1953
 9
 
 0.822.719.9
@@ -1163,49 +1154,103 @@ Protection des travailleurs
 Etats parties
 
 Ratification
+Adhésion (A)
 Déclaration de
 succession (S)
 
+Syrie
+Tadjikistan
+Tanzanie
+Tchad
+Timor-Leste
+Togo
+Trinité-et-Tobago
+Tunisie
+Turkménistan
+Turquie
 Ukraine
 Uruguay
+Vanuatu
 Venezuela
 Yémen
 Zambie
 Zimbabwe
 
+7 juin
+26 novembre
+30 janvier
+8 juin
+16 juin
+8 novembre
+24 mai
+15 mai
+15 mai
+23 janvier
 14 septembre
 18 mars
+28 août
 19 décembre
 14 avril
 2 septembre
 27 août
 
-*
 a
 
 10
 
-Réserves et déclarations, voir ci-après.
 Applicable sans modification.
 
 Entrée en vigueur
 
+1957
+1993
+1962
+1961
+2009
+1983
+1963
+1957
+1997
+1952
 1956
 1954
+2006
 1968
 1969
 1996
 1998
 
+7 juin
+26 novembre
+30 janvier
+8 juin
+16 juin
+8 novembre
+24 mai
+15 mai
+15 mai
+23 janvier
 14 septembre
 18 mars
+28 août
 19 décembre
 14 avril
 2 septembre
 27 août
 
+1958
+1994
+1963
+1962
+2010
+1984
+1964
+1958
+1998
+1953
 1957
 1955
+2007
 1969
 1970
 1997

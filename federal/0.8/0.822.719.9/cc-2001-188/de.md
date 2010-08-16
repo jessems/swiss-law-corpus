@@ -4,8 +4,8 @@ sr: "0.822.719.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/188"
 title: "Übereinkommen Nr. 98 vom 1. Juli 1949 über die Anwendung der Grundsätze des Vereinigungsrechtes und des Rechtes zu Kollektivverhandlungen"
 lang: "de"
-version: "2005-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20050826/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-188-20050826-de-pdf-a.pdf"
+version: "2010-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20100817/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-188-20100817-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 18. März 19992
 Schweizerische Ratifikationsurkunde hinterlegt am 17. August 1999
 In Kraft getreten für die Schweiz am 17. August 2000
 
-(Stand am 15. November 2005)
+(Stand am 17. August 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrate des Internationalen Arbeitsamtes nach Genf einberufen
@@ -70,11 +70,9 @@ Art. 2
 Bildung, Tätigkeit und Verwaltung gebührend Schutz gegen jede Einmischung von
 der anderen Seite, sowohl seitens der Organisationen wie auch ihrer Vertreter oder
 Mitglieder, zu gewähren.
-2. Als Einmischung im Sinne dieses Artikels gelten Handlungen, die darauf gerichtet
-sind, von einem Arbeitgeber oder von einer Organisation von Arbeitgebern abhängige Organisationen von Arbeitnehmern ins Leben zu rufen oder Organisationen von
-Arbeitnehmern durch Geldmittel oder auf sonstige Weise zu unterstützen, um sie
-unter den Einfluss eines Arbeitgebers oder einer Organisation von Arbeitgebern zu
-bringen.
+2. Als Einmischung im Sinne dieses Artikels gelten Handlungen, die darauf gerichtet sind, von einem Arbeitgeber oder von einer Organisation von Arbeitgebern
+abhängige Organisationen von Arbeitnehmern ins Leben zu rufen oder Organisationen von Arbeitnehmern durch Geldmittel oder auf sonstige Weise zu unterstützen,
+um sie unter den Einfluss eines Arbeitgebers oder einer Organisation von Arbeitgebern zu bringen.
 Art. 3
 Soweit erforderlich, sind den Landesverhältnissen angepasste Einrichtungen zu
 schaffen, um den Schutz des Vereinigungsrechtes im Sinne der vorangehenden
@@ -240,14 +238,15 @@ SR 0.120
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 26. August 2005
+Geltungsbereich am 17. August 20107
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -270,7 +269,7 @@ Belize
 Benin
 Bolivien
 Bosnien und Herzegowina
-Botswana
+Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
@@ -287,10 +286,6 @@ Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
-Ecuador
-Eritrea
-Estland
-Fidschi
 
 3. Juli
 1954
@@ -403,13 +398,6 @@ Fidschi
 22. September 1953
 3. August
 1978
-28. Mai
-1959
-22. Februar 2000
-22. März
-1994
-19. April
-1974
 
 1. Juli
 1997
@@ -428,30 +416,34 @@ Fidschi
 22. September 1954
 3. August
 1979
-28. Mai
-1960
-22. Februar
-2001
-22. März
-1995
-19. April
-1975
+
+7
 
 6
+
+AS 2001 1359, 2005 5015 und 2010 3813.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+0.822.719.9
 
 Anwendung der Grundsätze des Vereinigungsrechtes
 und des Rechtes zu Kollektivverhandlungen
 
-0.822.719.9
-
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Ecuador
+El Salvador
+Eritrea
+Estland
+Fidschi
 Finnland
 Frankreich
 Französisch Guyanaa
@@ -487,15 +479,18 @@ Jemen
 Jordanien
 Kambodscha
 Kamerun
-Kapverden
+Kap Verde
 Kasachstan
 Kenia
-Kirgisistan
-Kiribati
-Kolumbien
-Komoren
-Kongo (Brazzaville)
 
+28. Mai
+1959
+6. September 2006
+22. Februar 2000
+22. März
+1994
+19. April
+1974
 22. Dezember 1951
 26. Oktober
 1951
@@ -503,6 +498,15 @@ Kongo (Brazzaville)
 1955
 27. November 1974
 
+28. Mai
+1960
+6. September 2007
+22. Februar
+2001
+22. März
+1995
+19. April
+1975
 22. Dezember 1952
 26. Oktober
 1952
@@ -569,14 +573,6 @@ Kongo (Brazzaville)
 2001
 13. Januar
 1964
-31. März
-1992
-3. Februar
-2000
-16. November 1976
-23. Oktober
-1978
-26. November 1999
 
 13. März
 1990
@@ -637,14 +633,6 @@ Kongo (Brazzaville)
 2002
 13. Januar
 1965
-31. März
-1993
-3. Februar
-2001
-16. November 1977
-23. Oktober
-1979
-26. November 2000
 7
 
 0.822.719.9
@@ -654,14 +642,21 @@ Arbeitnehmerschutz
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kirgisistan
+Kiribati
+Kolumbien
+Komoren
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Kroatien
 Kuba
+Kuwait
 Lesotho
 Lettland
 Libanon
@@ -680,6 +675,7 @@ Mauritius
 Mazedonien
 Moldau
 Mongolei
+Montenegro
 Mosambik
 Namibia
 Nepal
@@ -695,21 +691,23 @@ Panama
 Papua-Neuguinea
 Paraguay
 Peru
-Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien
-Russland
-Sambia
-San Marino
 
+31. März
+1992
+3. Februar
+2000
+16. November 1976
+23. Oktober
+1978
+26. November 1999
 16. Juni
 1969
 8. Oktober
 1991 N
 29. April
 1952
+9. August
+2007
 31. Oktober
 1966
 27. Januar
@@ -742,6 +740,8 @@ San Marino
 1996
 3. Juni
 1969
+3. Juni
+2006 B
 23. Dezember 1996
 3. Januar
 1995
@@ -768,24 +768,23 @@ San Marino
 1966
 13. März
 1964
-29. Dezember 1953
-25. Februar
-1957
-1. Juli
-1964
-8. November 1988
-26. November 1958
-10. August
-1956
-2. September 1996
-19. Dezember 1986
 
+31. März
+1993
+3. Februar
+2001
+16. November 1977
+23. Oktober
+1979
+26. November 2000
 16. Juni
 1970
 8. Oktober
 1991
 29. April
 1953
+9. August
+2008
 31. Oktober
 1967
 27. Januar
@@ -818,6 +817,8 @@ San Marino
 1997
 3. Juni
 1970
+3. Juni
+2006
 23. Dezember 1997
 3. Januar
 1996
@@ -844,38 +845,37 @@ San Marino
 1967
 13. März
 1965
-29. Dezember 1954
-25. Februar
-1958
-1. Juli
-1965
-8. November 1989
-26. November 1959
-10. August
-1957
-2. September 1997
-19. Dezember 1987
 
 8
+
+0.822.719.9
 
 Anwendung der Grundsätze des Vereinigungsrechtes
 und des Rechtes zu Kollektivverhandlungen
 
-0.822.719.9
-
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
-Sao Tome und Principe
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
+Sambia
+Samoa
+San Marino
+São Tomé und Príncipe
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -894,6 +894,7 @@ Swasiland
 Syrien
 Tadschikistan
 Tansania
+Timor-Leste
 Togo
 Trinidad und Tobago
 Tschad
@@ -904,17 +905,20 @@ Turkmenistan
 Uganda
 Ukraine
 Ungarn
-Uruguay
-Usbekistan
-Venezuela
-Vereinigtes Königreich
-Anguillaa
-Bermudasa
-Britische Jungferninselna
-Falklandinselna
-Gibraltara
-Guernseya
 
+29. Dezember 1953
+25. Februar
+1957
+1. Juli
+1964
+8. November 1988
+26. November 1958
+10. August
+1956
+2. September 1996
+30. Juni
+2008
+19. Dezember 1986
 17. Juni
 1992
 18. Juli
@@ -957,6 +961,8 @@ Guernseya
 26. November 1993
 30. Januar
 1962
+16. Juni
+2009
 8. November 1983
 24. Mai
 1963
@@ -975,26 +981,20 @@ Guernseya
 14. September 1956
 6. Juni
 1957
-18. März
-1954
-13. Juli
-1992
-19. Dezember 1968
-30. Juni
-1950
-4. Februar
-1963
-15. Januar
-1963
-12. Juni
-1964
-18. Februar
-1963
-19. Juni
-1958
-30. Juni
-1950
 
+29. Dezember 1954
+25. Februar
+1958
+1. Juli
+1965
+8. November 1989
+26. November 1959
+10. August
+1957
+2. September 1997
+30. Juni
+2009
+19. Dezember 1987
 17. Juni
 1993
 18. Juli
@@ -1038,6 +1038,8 @@ Guernseya
 26. November 1994
 30. Januar
 1963
+16. Juni
+2010
 8. November 1984
 24. Mai
 1964
@@ -1056,10 +1058,78 @@ Guernseya
 14. September 1957
 6. Juni
 1958
+9
+
+0.822.719.9
+
+Arbeitnehmerschutz
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigtes Königreich
+Anguillaa
+Bermudasa
+Britische Jungferninselna
+Falklandinselna
+Gibraltara
+Guernseya
+Insel Mana
+Jerseya
+Montserrata
+St. Helenaa
+Zentralafrikanische Republik
+Zypern
+
+18. März
+1954
+13. Juli
+1992
+28. August
+2006
+19. Dezember 1968
+30. Juni
+1950
+4. Februar
+1963
+15. Januar
+1963
+12. Juni
+1964
+18. Februar
+1963
+19. Juni
+1958
+30. Juni
+1950
+30. Juni
+1950
+30. Juni
+1950
+26. November 1962
+17. Juni
+1966
+9. Juni
+1964
+24. Mai
+1966
+
 18. März
 1955
 13. Juli
 1993
+28. August
+2007
 19. Dezember 1969
 18. Juli
 1951
@@ -1075,39 +1145,6 @@ Guernseya
 1958
 30. Juni
 1950
-9
-
-0.822.719.9
-
-Arbeitnehmerschutz
-
-Vertragsstaaten
-
-Ratifikation
-Nachfolgeerklärung
-(N)
-
-In-Kraft-Treten
-
-Insel Mana
-Jerseya
-Montserrata
-St. Helenaa
-Zentralafrikanische Republik
-Zypern
-
-30. Juni
-1950
-30. Juni
-1950
-26. November 1962
-17. Juni
-1966
-9. Juni
-1964
-24. Mai
-1966
-
 30. Juni
 1950
 30. Juni
