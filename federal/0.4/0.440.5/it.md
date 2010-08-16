@@ -4,8 +4,8 @@ sr: "0.440.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965"
 title: "Convenzione europea del 16 gennaio 1992 per la salvaguardia del patrimonio archeologico (riveduta)"
 lang: "it"
-version: "2006-01-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20060105/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20060105-it-pdf-a.pdf"
+version: "2010-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20100817/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20100817-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,18 +21,16 @@ Approvata dall’Assemblea federale il 6 dicembre 19952
 Ratificata dalla Svizzera con strumento depositato il 27 marzo 1996
 Entrata in vigore per la Svizzera il 28 settembre 1996
 
-(Stato 28 febbraio 2006)
+(Stato 17 agosto 2010)
 
 Preambolo
-Gli Stati membri del Consiglio d’Europa e gli altri Stati, parti contraenti della
-Convenzione culturale europea, firmatari della presente Convenzione (riveduta),
+Gli Stati membri del Consiglio d’Europa e gli altri Stati, parti contraenti della Convenzione culturale europea, firmatari della presente Convenzione (riveduta),
 Considerato che lo scopo del Consiglio d’Europa è di realizzare un’unione più stretta
 tra i suoi Membri al fine, in particolare, di salvaguardare e promuovere gli ideali e i
 principi che sono loro patrimonio comune;
 Vista la Convenzione culturale europea, firmata a Parigi il 19 dicembre 19543, e in
 particolare gli articoli 1 e 5;
-Vista la Convenzione per la salvaguardia del patrimonio architettonico europeo,
-firmata a Granada il 3 ottobre 19854;
+Vista la Convenzione per la salvaguardia del patrimonio architettonico europeo, firmata a Granada il 3 ottobre 19854;
 Vista la Convenzione europea sui delitti concernenti i beni culturali, firmata a Delfi
 il 23 giugno 1985;
 Viste le raccomandazioni dell’Assemblea parlamentare relative all’archeologia, e in
@@ -41,21 +39,19 @@ Vista la Raccomandazione no. R (89) 5 relativa alla protezione e alla valorizzaz
 del patrimonio archeologico nel contesto della pianificazione urbana e rurale;
 Ricordando che il patrimonio archeologico è un elemento essenziale per la conoscenza del passato delle civiltà;
 Riconoscendo che il patrimonio archeologico europeo, testimone della storia antica,
-è gravemente minacciato dal moltiplicarsi dei grandi lavori di pianificazione del
-territorio e dai rischi naturali, dagli scavi clandestini o privi di carattere scientifico, o
+è gravemente minacciato dal moltiplicarsi dei grandi lavori di pianificazione del territorio e dai rischi naturali, dagli scavi clandestini o privi di carattere scientifico, o
 dall’insufficiente informazione del pubblico;
-Affermando l’importanza di istituire, laddove non esistano ancora, procedure di
-controllo amministrativo e scientifico, e la necessità di integrare la protezione
 
 RU 1996 2965; FF 1995 III 429
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc della presente Raccolta (RU 1996 2965).
+1
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc della
+presente Raccolta.
 2
 RU 1996 2964
 3
 RS 0.440.1
 4
 RS 0.440.4
-1
 
 1
 
@@ -63,7 +59,8 @@ RS 0.440.4
 
 Arti. Cultura
 
-dell’archeologia nelle politiche di pianificazione urbana e rurale, e di sviluppo culturale;
+Affermando l’importanza di istituire, laddove non esistano ancora, procedure di
+controllo amministrativo e scientifico, e la necessità di integrare la protezione dell’archeologia nelle politiche di pianificazione urbana e rurale, e di sviluppo culturale;
 Sottolineando che la responsabilità della protezione del patrimonio archeologico
 incombe non solo allo Stato direttamente interessato, ma anche all’insieme dei paesi
 europei, al fine di ridurre i rischi di degrado e promuovere la conservazione, favorendo gli scambi di esperti e d’esperienze;
@@ -83,14 +80,12 @@ storico e scientifico.
 reperti, beni e altre tracce dell’esistenza dell’uomo nel passato:
 i)
 
-la cui salvaguardia e studio permettono di descrivere l’evoluzione della
-storia dell’uomo e del suo rapporto con la natura;
+la cui salvaguardia e studio permettono di descrivere l’evoluzione della storia dell’uomo e del suo rapporto con la natura;
 
 ii)
 
 i cui principali mezzi di informazione sono costituiti da scavi e scoperte,
-nonché da altri mezzi di ricerca concernenti l’uomo e l’ambiente che lo
-circonda;
+nonché da altri mezzi di ricerca concernenti l’uomo e l’ambiente che lo circonda;
 
 iii) che si trovano su territori soggetti alla giurisdizione delle Parti contraenti.
 3 Il patrimonio archeologico comprende le strutture, costruzioni, complessi architet-
@@ -102,20 +97,21 @@ Identificazione del patrimonio e misure di protezione
 Art. 2
 Ogni Parte si impegna ad adottare, secondo le modalità proprie a ciascuno Stato, un
 regime giuridico per la protezione del patrimonio archeologico che preveda:
-i)
-
 5
 
 2
 
-la gestione di un inventario del proprio patrimonio archeologico e la classificazione dei monumenti e delle zone protette;
-RU 1970 1223, 1996 2785
+[RU 1970 1223. RU 1996 2785]
 
-Salvaguardia del patrimonio archeologico – Conv.
-
-ii)
+Salvaguardia del patrimonio archeologico. Conv.
 
 0.440.5
+
+i)
+
+la gestione di un inventario del proprio patrimonio archeologico e la classificazione dei monumenti e delle zone protette;
+
+ii)
 
 la costituzione di riserve archeologiche, anche dove non vi siano evidenti
 reperti in superficie o sott’acqua, per conservare le testimonianze materiali,
@@ -139,14 +135,12 @@ scientifico e che:
 distruttivi;
 – gli elementi del patrimonio archeologico non vengano portati alla luce
 né lasciati esposti durante o dopo gli scavi senza che siano state adottate
-delle disposizioni per la loro preservazione, conservazione e
-gestione;
+delle disposizioni per la loro preservazione, conservazione e gestione;
 
 ii)
 
 a fare in modo che gli scavi e le altre tecniche potenzialmente distruttive
-vengano praticate esclusivamente da persone qualificate e munite di
-un’autorizzazione speciale;
+vengano praticate esclusivamente da persone qualificate e munite di un’autorizzazione speciale;
 
 iii) a sottomettere ad un’autorizzazione preliminare, nei casi previsti dalla legislazione interna dello Stato, l’utilizzazione di rivelatori di metalli e di altri
 strumenti di rivelazione o di altri procedimenti per la ricerca archeologica.
@@ -154,9 +148,7 @@ Art. 4
 Ogni Parte si impegna ad adottare misure di protezione fisica del patrimonio archeologico che prevedano, secondo le circostanze:
 i)
 
-l’acquisto o la protezione mediante altri mezzi appropriati, da parte
-dell’autorità pubblica, dei terreni destinati a diventare zone di riserva
-archeologica;
+l’acquisto o la protezione mediante altri mezzi appropriati, da parte dell’autorità pubblica, dei terreni destinati a diventare zone di riserva archeologica;
 
 ii)
 
@@ -215,10 +207,12 @@ competenze;
 ii)
 
 ad aumentare i mezzi materiali dell’archeologia preventiva:
-a) adottando disposizioni utili affinché, in caso di importanti lavori pubblici o privati di sistemazione, siano previsti fondi, provenienti in maniera appropriata dal settore pubblico e da quello privato, che si assumano la totalità dei costi delle operazioni archeologiche necessarie
+a) adottando disposizioni utili affinché, in caso di importanti lavori pubblici o privati di sistemazione, siano previsti fondi, provenienti in
+maniera appropriata dal settore pubblico e da quello privato, che si
+assumano la totalità dei costi delle operazioni archeologiche necessarie
 legate a questi lavori;
 
-Salvaguardia del patrimonio archeologico – Conv.
+Salvaguardia del patrimonio archeologico. Conv.
 
 b)
 
@@ -255,8 +249,7 @@ e scientifico di tali elementi;
 
 ii)
 
-a promuovere gli scambi di informazioni sulla ricerca archeologica e gli
-scavi in corso, e a contribuire all’organizzazione di programmi di ricerca internazionali.
+a promuovere gli scambi di informazioni sulla ricerca archeologica e gli scavi in corso, e a contribuire all’organizzazione di programmi di ricerca internazionali.
 
 Sensibilizzazione del pubblico
 Art. 9
@@ -324,7 +317,7 @@ a prestarsi una mutua assistenza tecnica e scientifica, sotto forma di uno
 scambio di esperienze e di esperti nelle materie relative al patrimonio
 archeologico;
 
-Salvaguardia del patrimonio archeologico – Conv.
+Salvaguardia del patrimonio archeologico. Conv.
 
 ii)
 
@@ -342,15 +335,15 @@ del Consiglio d’Europa6, è incaricato di seguire l’applicazione della Conve
 i)
 
 di sottoporre periodicamente al Comitato dei Ministri del Consiglio
-d’Europa un rapporto sulla situazione delle politiche di protezione del
-patrimonio archeologico negli Stati parti contraenti della Convenzione (riveduta) e sull’applicazione dei principi da essa enunciati;
+d’Europa un rapporto sulla situazione delle politiche di protezione del patrimonio archeologico negli Stati parti contraenti della Convenzione (riveduta)
+e sull’applicazione dei principi da essa enunciati;
 
 ii)
 
 di proporre al Comitato dei Ministri del Consiglio d’Europa misure volte
-all’applicazione delle disposizioni della Convenzione (riveduta), ivi
-comprese quelle nel campo delle attività multilaterali e in materia di revisione o di emendamento della Convenzione (riveduta), nonché d’informazione
-del pubblico sugli obiettivi della Convenzione (riveduta);
+all’applicazione delle disposizioni della Convenzione (riveduta), ivi comprese quelle nel campo delle attività multilaterali e in materia di revisione o
+di emendamento della Convenzione (riveduta), nonché d’informazione del
+pubblico sugli obiettivi della Convenzione (riveduta);
 
 iii) di fare delle raccomandazioni al Comitato dei Ministri del Consiglio
 d’Europa relative all’invito di Stati non membri del Consiglio d’Europa ad
@@ -374,7 +367,7 @@ la suddetta Convenzione o se non la denuncia contemporaneamente.
 7
 
 RS 0.192.030
-RU 1970 1223, 1996 2785
+[RU 1970 1223. RU 1996 2785]
 
 7
 
@@ -390,9 +383,8 @@ paragrafi precedenti.
 4 Nel caso in cui, in applicazione dei paragrafi precedenti, l’effetto della denuncia
 
 della Convenzione del 6 maggio 1969 e l’entrata in vigore della presente Convenzione (riveduta) non fossero simultanei, uno Stato contraente può dichiarare, al
-momento del deposito del suo strumento di ratifica, d’accettazione o
-d’approvazione, che continuerà ad applicare la convenzione del 6 maggio 1969 fino
-all’entrata in vigore della presente Convenzione (riveduta).
+momento del deposito del suo strumento di ratifica, d’accettazione o d’approvazione, che continuerà ad applicare la convenzione del 6 maggio 1969 fino all’entrata
+in vigore della presente Convenzione (riveduta).
 5 La presente Convenzione (riveduta) entrerà in vigore nei confronti di tutti gli Stati
 firmatari che esprimeranno ulteriormente il loro consenso ad esserne vincolati sei
 mesi dopo la data del deposito dello strumento di ratifica, d’accettazione o d’approvazione.
@@ -401,14 +393,12 @@ Art. 15
 1 Dopo l’entrata in vigore della presente Convenzione (riveduta), il Comitato dei
 
 Ministri del Consiglio d’Europa8 potrà invitare qualunque Stato non membro del
-Consiglio, così come la Comunità economica europea, ad aderire alla presente
-Convenzione (riveduta), con una decisione presa con la maggioranza prevista
-all’articolo 20.d dello Statuto del Consiglio d’Europa, e all’unanimità dei rappresentanti degli Stati contraenti che hanno diritto ad un seggio nel Comitato.
-2 Per ciascuno Stato aderente, o per la Comunità economica europea in caso di
+Consiglio, così come la Comunità economica europea, ad aderire alla presente Convenzione (riveduta), con una decisione presa con la maggioranza prevista all’articolo 20.d dello Statuto del Consiglio d’Europa, e all’unanimità dei rappresentanti
+degli Stati contraenti che hanno diritto ad un seggio nel Comitato.
+2 Per ciascuno Stato aderente, o per la Comunità economica europea in caso di ade-
 
-adesione, la Convenzione (riveduta) entrerà in vigore sei mesi dopo la data del
-deposito dello strumento d’adesione presso il Segretario Generale del Consiglio
-d’Europa.
+sione, la Convenzione (riveduta) entrerà in vigore sei mesi dopo la data del deposito
+dello strumento d’adesione presso il Segretario Generale del Consiglio d’Europa.
 Art. 16
 1 Ciascuno Stato può, al momento della firma o al momento del deposito dello stru-
 
@@ -416,10 +406,9 @@ mento di ratifica, d’accettazione, d’approvazione o d’adesione, indicare i
 ai quali si applicherà la presente Convenzione (riveduta).
 2 Ciascuno Stato può, in ogni altro momento seguente, con una dichiarazione inviata
 
-al Segretario Generale del Consiglio d’Europa, estendere l’applicazione della
-presente Convenzione (riveduta) a ogni altro territorio indicato nella dichiarazione.
-La Convenzione (riveduta) entrerà in vigore nei confronti di questo territorio sei
-mesi dopo la data di ricevimento della dichiarazione da parte del Segretario Generale.
+al Segretario Generale del Consiglio d’Europa, estendere l’applicazione della presente Convenzione (riveduta) a ogni altro territorio indicato nella dichiarazione. La
+Convenzione (riveduta) entrerà in vigore nei confronti di questo territorio sei mesi
+dopo la data di ricevimento della dichiarazione da parte del Segretario Generale.
 3 Ogni dichiarazione fatta ai sensi dei due paragrafi precedenti potrà essere ritirata,
 
 per quel che concerne ciascun territorio indicato in tale dichiarazione, con notifica
@@ -431,7 +420,7 @@ indirizzata al Segretario Generale. Il ritiro avrà effetto sei mesi dopo la dat
 
 RS 0.192.030
 
-Salvaguardia del patrimonio archeologico – Conv.
+Salvaguardia del patrimonio archeologico. Conv.
 
 0.440.5
 
@@ -443,10 +432,9 @@ inviando una notifica al Segretario Generale del Consiglio d’Europa.
 
 del Segretario Generale.
 Art. 18
-Il Segretario Generale del Consiglio d’Europa notificherà agli Stati membri del
-Consiglio d’Europa, agli altri Stati aderenti alla Convenzione culturale europea,
-nonché ad ogni Stato e alla Comunità economica europea aderente o invitato ad
-aderire alla presente Convenzione (riveduta):
+Il Segretario Generale del Consiglio d’Europa notificherà agli Stati membri del Consiglio d’Europa, agli altri Stati aderenti alla Convenzione culturale europea, nonché
+ad ogni Stato e alla Comunità economica europea aderente o invitato ad aderire alla
+presente Convenzione (riveduta):
 i)
 
 ogni sottoscrizione;
@@ -459,8 +447,7 @@ d’adesione;
 iii) ogni data di entrata in vigore della presente Convenzione, conformemente ai
 suoi articoli 14, 15 e 16;
 iv) ogni altro atto, notifica o comunicazione riguardante la presente Convenzione (riveduta).
-In fede di che, i sottoscritti, debitamente autorizzati all’uopo, hanno firmato la
-presente Convenzione (riveduta).
+In fede di che, i sottoscritti, debitamente autorizzati all’uopo, hanno firmato la presente Convenzione (riveduta).
 Fatto a Valletta, il 16 gennaio 1992, in francese e in inglese, le due versioni facendo
 egualmente testo, in un solo esemplare che sarà depositato negli archivi del Consiglio d’Europa. Il Segretario Generale del Consiglio d’Europa ne comunicherà copie
 certificate conformi a tutti gli Stati membri del Consiglio d’Europa, agli altri Stati
@@ -475,16 +462,18 @@ o alla Comunità economica europea invitati ad aderire alla presente Convenzione
 
 Arti. Cultura
 
-Campo d'applicazione il 5 gennaio 20069
+Campo d'applicazione il 17 agosto 20109
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Albania
 Andorra
 Armenia
 Azerbaigian
 Bulgaria
+Ceca, Repubblica
 Cipro
 Croazia
 Danimarcaa
@@ -493,34 +482,36 @@ Finlandia
 Francia
 Georgia
 Germania
+Grecia
 Irlanda
 Lettonia
 Liechtenstein
 Lituania
+Macedonia
 Malta
 Moldova
 Monaco
 Norvegia
+Paesi Bassib
+Antille olandesi
 Polonia
 Portogallo
 Regno Unito
 Isola di Man
 Jersey
-Repubblica Ceca
 Romania
 Santa Sede
+Serbia
 Slovacchia
 Slovenia
 Svezia
-Svizzera
-Turchia
-Ucraina
-Ungheria
 
+19 febbraio
 26 giugno
 17 dicembre
 28 marzo
 2 giugno
+22 marzo
 26 aprile
 6 agosto
 16 novembre
@@ -529,38 +520,42 @@ Ungheria
 10 luglio
 13 aprile
 22 gennaio
+10 luglio
 18 marzo
 29 luglio
 1° luglio
 7 dicembre
+6 febbraio
 24 novembre
 21 dicembre
 21 ottobre
 20 settembre
+11 giugno
+11 giugno
 30 gennaio
 5 agosto
 19 settembre
 19 settembre
 19 settembre
-22 marzo
 20 novembre
 7 maggio
+14 settembre
 31 ottobre
 7 maggio
 11 ottobre
-27 marzo
-29 novembre
-26 febbraio
-9 febbraio
 
-a
+9
+
+10
 
 Entrata in vigore
 
+2008
 1998
 2004
 2000 A
 1993
+2000
 2000
 2004
 2005
@@ -569,34 +564,36 @@ Entrata in vigore
 1995
 2000
 2003
+2006
 1997
 2003
 1996
 1999
+2006
 1994
 2001
 1998
 1995
+2007
+2007
 1996
 1998
-2000
 2000
 2000
 2000
 1997
 1999
+2009
 2000
 1999
 1995
-1996
-1999
-2004
-1993
 
+20 agosto
 27 dicembre
 18 giugno
 29 settembre
 25 maggio
+23 settembre
 27 ottobre
 7 febbraio
 17 maggio
@@ -605,34 +602,40 @@ Entrata in vigore
 11 gennaio
 14 ottobre
 23 luglio
+11 gennaio
 19 settembre
 30 gennaio
 2 gennaio
 8 giugno
+7 agosto
 25 maggio
 22 giugno
 22 aprile
 21 marzo
+12 dicembre
+12 dicembre
 31 luglio
 6 febbraio
 20 marzo
 20 marzo
 20 marzo
-23 settembre
 21 maggio
 8 novembre
+15 marzo
 1° maggio
 8 novembre
 12 aprile
-28 settembre
-30 maggio
-27 agosto
-25 maggio
 
+RU 1996 2973, 2003 2427, 2006 789 e 2010 3855.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+2008
 1998
 2005
 2000
 1995
+2000
 2000
 2005
 2006
@@ -641,35 +644,73 @@ Entrata in vigore
 1996
 2000
 2003
+2007
 1997
 2004
 1997
 2000
+2006
 1995
 2002
 1999
 1996
+2007
+2007
 1996
 1999
 2001
 2001
 2001
-2000
 1998
 1999
+2010
 2001
 1999
 1996
+
+0.440.5
+
+Salvaguardia del patrimonio archeologico. Conv.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Svizzera
+Turchia
+Ucraina
+Ungheria
+
+27 marzo
+29 novembre
+26 febbraio
+9 febbraio
+
+Entrata in vigore
+
+1996
+1999
+2004
+1993
+
+28 settembre
+30 maggio
+27 agosto
+25 maggio
+
 1996
 2000
 2004
 1995
 
-La Conv. non s’applica alle Isole Färöer né alla Groenlandia.
+a La Conv. non s’applica alle Isole Färöer né alla Groenlandia.
+b Per il Regno in Europa.
 
-9
+11
 
-10
+0.440.5
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+12
+
+Arti. Cultura
