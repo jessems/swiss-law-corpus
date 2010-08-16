@@ -4,8 +4,8 @@ sr: "0.822.720.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/485_507_507"
 title: "Übereinkommen Nr. 105 vom 25. Juni 1957 über die Abschaffung der Zwangsarbeit"
 lang: "de"
-version: "2007-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20070404/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20070404-de-pdf-a.pdf"
+version: "2010-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20100817/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20100817-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,14 +13,14 @@ format: "pdf"
 
 0.822.720.5
 
-Internationales Übereinkommen Nr. 105
+Übereinkommen Nr. 105
 über die Abschaffung der Zwangsarbeit
 Angenommen in Genf am 25. Juni 1957
 Von der Bundesversammlung genehmigt am 18. Juni 19582
 Schweizerische Ratifikationsurkunde hinterlegt am 18. Juli 1958
 In Kraft getreten für die Schweiz am 18. Juli 1959
 
-(Stand am 2. Februar 2008)
+(Stand am 17. August 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -173,7 +173,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Abschaffung der Zwangsarbeit
 
-Geltungsbereich am 2. Februar 20087
+Geltungsbereich am 17. August 20107
 Vertragsstaaten
 
 Ratifikation
@@ -220,12 +220,11 @@ Dänemark
 Färöer
 Grönland
 Deutschland
-Dominica
 
 16. Mai
 1963
-23. Oktober
 1958
+23. Oktober
 27. Februar
 1997
 12. Juni
@@ -347,8 +346,6 @@ Dominica
 1958
 22. Juni
 1959
-28. Februar
-1983 N
 
 1. Juli
 1997
@@ -365,13 +362,12 @@ Dominica
 1959
 22. Juni
 1960
-28. Februar
-1983
 
 7
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1973 1684, 1975 2502, 1982 840, 1985 290, 1992 673, 2005 1853, 2008 31 und 2010
+3991. Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 5
 
@@ -387,6 +383,7 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
@@ -430,8 +427,9 @@ Kamerun
 Kanada
 Kap Verde
 Kasachstan
-Katar
 
+28. Februar
+1983 N
 23. Juni
 1958
 3. August
@@ -502,9 +500,9 @@ Katar
 1979 N
 18. Mai
 2001
-2. Februar
-2007
 
+28. Februar
+1983
 23. Juni
 1959
 3. August
@@ -575,8 +573,6 @@ Katar
 1979
 18. Mai
 2002
-2. Februar
-2008
 
 6
 
@@ -592,6 +588,7 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Katar
 Kenia
 Kirgisistan
 Kiribati
@@ -609,6 +606,7 @@ Liberia
 Libyen
 Litauen
 Luxemburg
+Madagaskar
 Malawi
 Mali
 Malta
@@ -623,6 +621,7 @@ Montenegro
 Mosambik
 Namibia
 Nauru
+Nepal
 Neuseeland
 Cook-Inseln
 Niue
@@ -633,16 +632,15 @@ Aruba
 Niederländische Antillen
 Niger
 Nigeria
-Norwegen
-Oman
-Österreich
 
+2. Februar
+2007
 13. Januar
 1964 N
 18. Februar
 1999
-3. Februar
 2000 N
+3. Februar
 7. Juni
 1963
 23. Oktober
@@ -668,6 +666,8 @@ Oman
 26. September 1994
 24. Juli
 1964
+6. Juni
+2007
 19. November 1999
 28. Mai
 1962
@@ -691,6 +691,8 @@ Oman
 1977
 15. November 2000
 5. September 1968 N
+30. August
+2007
 14. Juni
 1968
 28. September 1973
@@ -710,13 +712,9 @@ Oman
 1962
 17. Oktober
 1960 N
-14. April
-1958
-21. Juli
-2005
-5. März
-1958
 
+2. Februar
+2008
 13. Januar
 1964
 18. Februar
@@ -748,6 +746,8 @@ Oman
 26. September 1995
 24. Juli
 1965
+6. Juni
+2008
 19. November 2000
 28. Mai
 1963
@@ -771,6 +771,8 @@ Oman
 1978
 15. November 2001
 5. September 1968
+30. August
+2008
 14. Juni
 1969
 28. September 1973
@@ -790,12 +792,6 @@ Oman
 1963
 17. Oktober
 1960
-14. April
-1959
-21. Juli
-2006
-5. März
-1959
 7
 
 0.822.720.5
@@ -810,6 +806,9 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Norwegen
+Oman
+Österreich
 Pakistan
 Panama
 Papua-Neuguinea
@@ -825,6 +824,7 @@ St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Sambia
+Samoa
 San Marino
 Sao Tomé und Principe
 Saudi-Arabien
@@ -850,11 +850,13 @@ Tansania
 Thailand
 Togo
 Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien
-Türkei
 
+14. April
+1958
+21. Juli
+2005
+5. März
+1958
 15. Februar
 1960
 16. Mai
@@ -877,12 +879,14 @@ Türkei
 2000
 14. Mai
 1980 N
-21. Oktober
 1998 N
+21. Oktober
 22. Februar
 1965
-1. Februar
+30. Juni
+2008
 1995
+1. Februar
 4. Mai
 2005
 15. Juni
@@ -906,8 +910,8 @@ Türkei
 1997
 18. November 1960 N
 6. November 1967
-7. Januar
 2003
+7. Januar
 5. März
 1997
 22. Oktober
@@ -926,15 +930,13 @@ Türkei
 1999
 24. Mai
 1963 N
-8. Juni
-1961
-6. August
-1996
-12. Januar
-1959
-29. März
-1961
 
+14. April
+1959
+21. Juli
+2006
+5. März
+1959
 15. Februar
 1961
 16. Mai
@@ -961,6 +963,8 @@ Türkei
 1995
 22. Februar
 1966
+30. Juni
+2009
 1. Februar
 1996
 4. Mai
@@ -1006,14 +1010,6 @@ Türkei
 2000
 24. Mai
 1963
-8. Juni
-1962
-6. August
-1997
-12. Januar
-1960
-29. März
-1962
 
 8
 
@@ -1029,6 +1025,10 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
 Turkmenistan
 Uganda
 Ukraine
@@ -1053,6 +1053,14 @@ Vereinigte Staaten*
 Zentralafrikanische Republik
 Zypern
 
+8. Juni
+1961
+6. August
+1996
+12. Januar
+1959
+29. März
+1961
 15. Mai
 1997
 4. Juni
@@ -1065,8 +1073,8 @@ Zypern
 28. August
 2006
 16. November 1964
-24. Februar
 1997
+24. Februar
 30. Dezember 1957
 20. August
 1958
@@ -1093,6 +1101,14 @@ Zypern
 1964
 23. September 1960 N
 
+8. Juni
+1962
+6. August
+1997
+12. Januar
+1960
+29. März
+1962
 15. Mai
 1998
 4. Juni
@@ -1111,8 +1127,8 @@ Zypern
 1959
 17. Januar
 1959
-17. Januar
 1959
+17. Januar
 17. Januar
 1959
 17. Januar
@@ -1145,9 +1161,8 @@ d
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Internationalen
-Arbeitsorganisation: http://www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei
-der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: http://www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Vom 25. Nov. 1959 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der

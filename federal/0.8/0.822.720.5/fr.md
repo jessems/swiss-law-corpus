@@ -4,8 +4,8 @@ sr: "0.822.720.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/485_507_507"
 title: "Convention n<sup>o</sup> 105 du 25 juin 1957 concernant l'abolition du travail forcé"
 lang: "fr"
-version: "2007-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20070404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20070404-fr-pdf-a.pdf"
+version: "2010-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20100817/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20100817-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 18 juin 19581
 Instrument de ratification déposé par la Suisse le 18 juillet 1958
 Entrée en vigueur pour la Suisse le 18 juillet 1959
 
-(Etat le 2 février 2008)
+(Etat le 17
+
+août 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -171,7 +173,7 @@ foi.
 
 Abolition du travail forcé
 
-Champ d’application le 2 février 20086
+Champ d’application le 17 août 20106
 Etats parties
 
 Ratification
@@ -215,8 +217,6 @@ Chine
 Hong Konga
 Macaob c
 Chypre
-Colombie
-Comores
 
 16 mai
 5 mars
@@ -252,6 +252,10 @@ Comores
 3 avril
 1er février
 
+6
+
+Entrée en vigueur
+
 1963
 1997
 1997
@@ -285,6 +289,11 @@ Comores
 1959
 1979 S
 1999
+
+6 juin
+1997
+20 décembre 1999
+23 septembre 1960 S
 
 16 mai
 5 mars
@@ -354,36 +363,15 @@ Comores
 1979
 2000
 
-6 juin
-20 décembre
-23 septembre
-7 juin
-23 octobre
-
-1997
-1999
-1960 S
-1963
-1978 S
-
 1er juillet
-20 décembre
-23 septembre
-7 juin
-23 octobre
-
 1997
-1999
-1960
-1964
-1978
+20 décembre 1999
+23 septembre 1960
 
-6
-
-Entrée en vigueur
-
+RO 1973 1684, 1975 2502, 1982 840, 1985 290, 1992 673, 2005 1853, 2008 31
+et 2010 3991.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 5
 
@@ -397,6 +385,8 @@ Ratification
 Déclaration de
 succession (S)
 
+Colombie
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
@@ -439,9 +429,9 @@ Guinée équatoriale
 Guinée-Bissau
 Guyana
 Haïti
-Honduras
-Hongrie
 
+7 juin
+23 octobre
 26 novembre
 20 juin
 4 mai
@@ -484,13 +474,13 @@ Hongrie
 21 février
 8 juin
 4 mars
-4 août
-4 janvier
 
 6
 
 Entrée en vigueur
 
+1963
+1978 S
 1999
 2001
 1959
@@ -533,9 +523,9 @@ Entrée en vigueur
 1977 S
 1966 S
 1958
-1958
-1994
 
+7 juin
+23 octobre
 26 novembre
 20 juin
 4 mai
@@ -578,9 +568,9 @@ Entrée en vigueur
 21 février
 8 juin
 4 mars
-4 août
-4 janvier
 
+1964
+1978
 2000
 2002
 1960
@@ -623,8 +613,6 @@ Entrée en vigueur
 1977
 1966
 1959
-1959
-1995
 
 0.822.720.5
 
@@ -638,6 +626,8 @@ succession (S)
 
 Entrée en vigueur
 
+Honduras
+Hongrie
 Inde
 Indonésie
 Iran
@@ -661,6 +651,7 @@ Libye
 Lituanie
 Luxembourg
 Macédoine
+Madagascar
 Malawi
 Mali
 Malte
@@ -674,15 +665,16 @@ Montenegro
 Mozambique
 Namibie
 Nauru
+Népal
 Nicaragua
 Niger
 Nigéria
 Norvège
-Nouvelle-Zélande
-Iles Cook
-Nioué
-Tokelau
 
+4 août
+1958
+4 janvier
+1994
 18 mai
 2000
 7 juin
@@ -707,8 +699,8 @@ Tokelau
 1964 S
 18 février
 1999
-3 février
 2000 S
+3 février
 21 septembre 1961
 14 juin
 2001
@@ -725,6 +717,8 @@ Tokelau
 1964
 15 juillet
 2003
+6 juin
+2007
 19 novembre 1999
 28 mai
 1962
@@ -746,6 +740,8 @@ Tokelau
 1977
 15 novembre 2000
 5 septembre 1968 S
+30 août
+2007
 31 octobre
 1967
 23 mars
@@ -754,14 +750,11 @@ Tokelau
 1960 S
 14 avril
 1958
-14 juin
-1968
-28 septembre 1973
-14 juin
-1968
-14 juin
-1968
 
+4 août
+1959
+4 janvier
+1995
 18 mai
 2001
 7 juin
@@ -804,6 +797,8 @@ Tokelau
 1965
 15 juillet
 2004
+6 juin
+2008
 19 novembre 2000
 28 mai
 1963
@@ -825,6 +820,8 @@ Tokelau
 1978
 15 novembre 2001
 5 septembre 1968
+30 août
+2008
 31 octobre
 1968
 23 mars
@@ -833,13 +830,6 @@ Tokelau
 1960
 14 avril
 1959
-14 juin
-1969
-28 septembre 1973
-14 juin
-1969
-14 juin
-1969
 7
 
 0.822.720.5
@@ -852,6 +842,10 @@ Ratification
 Déclaration de
 succession (S)
 
+Nouvelle-Zélande
+Iles Cook
+Nioué
+Tokelau
 Oman
 Ouganda
 Ouzbékistan
@@ -888,15 +882,15 @@ Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
+Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie
-Seychelles
-Sierra Leone
-Slovaquie
-Slovénie
-Somalie
 
+14 juin
+28 septembre
+14 juin
+14 juin
 21 juillet
 4 juin
 15 décembre
@@ -933,19 +927,19 @@ Somalie
 12 octobre
 1er février
 21 octobre
+30 juin
 4 mai
 28 juillet
 10 juillet
-6 février
-13 juin
-29 septembre
-24 juin
-18 novembre
 
 8
 
 Entrée en vigueur
 
+1968
+1973
+1968
+1968
 2005
 1963 S
 1997
@@ -982,15 +976,15 @@ Entrée en vigueur
 2000
 1995
 1998 S
+2008
 2005
 1961
 2003
-1978 S
-1961 S
-1997
-1997
-1960 S
 
+14 juin
+28 septembre
+14 juin
+14 juin
 21 juillet
 4 juin
 15 décembre
@@ -1027,15 +1021,15 @@ Entrée en vigueur
 12 octobre
 1er février
 31 mai
+30 juin
 4 mai
 28 juillet
 10 juillet
-6 février
-13 juin
-29 septembre
-24 juin
-18 novembre
 
+1969
+1973
+1969
+1969
 2006
 1963
 1998
@@ -1072,14 +1066,10 @@ Entrée en vigueur
 2001
 1996
 1995
+2009
 2006
 1962
 2004
-1978
-1961
-1998
-1998
-1960
 
 0.822.720.5
 
@@ -1091,6 +1081,11 @@ Ratification
 Déclaration de
 succession (S)
 
+Seychelles
+Sierra Leone
+Slovaquie
+Slovénie
+Somalie
 Soudan
 Sri Lanka
 Suède
@@ -1115,6 +1110,11 @@ Yémend
 Zambie
 Zimbabwe
 
+6 février
+13 juin
+29 septembre
+24 juin
+18 novembre
 22 octobre
 7 janvier
 2 juin
@@ -1150,6 +1150,11 @@ d
 
 Entrée en vigueur
 
+1978 S
+1961 S
+1997
+1997
+1960 S
 1970
 2003
 1958
@@ -1174,6 +1179,11 @@ Entrée en vigueur
 1965
 1998
 
+6 février
+13 juin
+29 septembre
+24 juin
+18 novembre
 22 octobre
 7 janvier
 2 juin
@@ -1198,6 +1208,11 @@ Entrée en vigueur
 22 février
 27 août
 
+1978
+1961
+1998
+1998
+1960
 1971
 2004
 1959
