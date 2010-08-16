@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "514.21"
 title: "Allgemeinverbindlicherklärung des Gesamtarbeitsvertrages für die Tankstellenshops des Kantons St.Gallen"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/71588/de"
+version: "2010-08-17"
+source: "https://www.lexfind.ch/tolv/71589/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14167"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ beschliesst:
 Gegenstand
 1.
 1 Die im Amtsblatt des Kantons St.Gallen 3 fett gedruckten Bestimmungen
-des Gesamtarbeitsvertrages für die Tankstellen-Shops des Kantons St.Gallen
+des Gesamtarbeitsvertrages für die Tankstellenshops des Kantons St.Gallen
 werden allgemein verbindlich erklärt.
 Geltungsbereich
 2.
@@ -62,16 +62,14 @@ Geltungsdauer
 anschliessenden Veröffentlichung im Amtsblatt des Kantons St.Gallen am
 ersten Tag des auf diese Veröffentlichung folgenden Monats in Kraft und gilt
 bis zum 31. März 2010.
-Der Präsident der Regierung:
-Dr. Josef Keller
-Der Staatssekretär:
-lic. iur. Martin Gehrer
 
 1 Vom Eidgenössischen Volkswirtschaftsdepartement genehmigt am
-
 21. Februar 2005; im Amtsblatt veröffentlicht am 7. März 2005, ABl 2005,
-516; in Vollzug ab 1. April 2005.
+516; in Vollzug ab 1. April 2005 bis 31. März 2010. Verlängerung bzw.
+Wiederinkraftsetzung durch Beschluss der Regierung vom 17. August 2010,
+ABl 2010, 3218.
 2 SR 221.215.311.
 3 ABl 2004, 2179 ff.
+
 4 Ziff. 3.3.4 des Gesamtarbeitsvertrages für die Tankstellen-Shops des
 Kantons St.Gallen.
