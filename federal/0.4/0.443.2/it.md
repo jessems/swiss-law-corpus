@@ -4,8 +4,8 @@ sr: "0.443.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/794_794_794"
 title: "Convenzione europea del 2 ottobre 1992 sulla coproduzione cinematografica (con Allegati)"
 lang: "it"
-version: "2007-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/794_794_794/20070314/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-794_794_794-20070314-it-pdf-a.pdf"
+version: "2010-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/794_794_794/20100817/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-794_794_794-20100817-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclusa a Strasburgo il 2 ottobre 1992
 Firmata2 dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° aprile 1994
 
-(Stato 14 marzo 2007) (Stato 14 marzo 2007)
+(Stato 17 agosto 2010)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa e gli altri Stati contraenti della Convenzione
@@ -115,10 +115,8 @@ a.
 2
 
 il termine «opera cinematografica» designa le opere di qualsiasi durata e su
-qualsiasi supporto, in particolare le opere cinematografiche di fiction, di
-animazione ed i documentari, conformemente alle disposizioni relative
-all’industria cinematografica esistente in ciascuna Parte interessata, destinati
-ad essere diffusi nelle sale cinematografiche;
+qualsiasi supporto, in particolare le opere cinematografiche di fiction, di animazione ed i documentari, conformemente alle disposizioni relative all’industria cinematografica esistente in ciascuna Parte interessata, destinati ad
+essere diffusi nelle sale cinematografiche;
 
 Coproduzione cinematografica
 
@@ -151,8 +149,7 @@ Assimilazione ai film nazionali
 
 template dalla presente Convenzione fruiscono a pieno diritto dei vantaggi accordati
 ai film nazionali in virtù delle disposizioni legislative e regolamentari in vigore in
-ciascuna Parte della presente Convenzione partecipante alla coproduzione in
-questione.
+ciascuna Parte della presente Convenzione partecipante alla coproduzione in questione.
 2 I vantaggi sono accordati a ciascun coproduttore dalla parte in cui esso risiede, alle
 
 condizioni ed entro i limiti previsti dalle disposizioni legislative e regolamentari di
@@ -164,8 +161,7 @@ Modalità d’ammissione al regime di coproduzione
 1 Ogni coproduzione di opere cinematografiche deve essere approvata dalle autorità
 
 competenti delle Parti in cui risiedono i coproduttori, dopo la consultazione tra loro e
-conformemente alle modalità fissate nell’allegato I che è parte integrante della
-presente Convenzione.
+conformemente alle modalità fissate nell’allegato I che è parte integrante della presente Convenzione.
 2 Le richieste di ammissione al regime di coproduzione sono stabilite, in vista della
 
 loro approvazione da parte delle autorità competenti, secondo le disposizioni della
@@ -179,7 +175,6 @@ regime di coproduzione.
 4 I benefici previsti dalla coproduzione sono accordati ai coproduttori reputati di
 
 possedere un’organizzazione tecnica e finanziaria adeguata nonché qualifiche professionali sufficienti.
-5 Ogni Stato contraente indica quali sono le autorità competenti menzionate al paragrafo 2 mediante una dichiarazione fatta al momento della firma o del deposito dello
 
 3
 
@@ -187,7 +182,9 @@ possedere un’organizzazione tecnica e finanziaria adeguata nonché qualifiche 
 
 Arti. Cultura
 
+5 Ogni Stato contraente indica quali sono le autorità competenti menzionate al paragrafo 2 mediante una dichiarazione fatta al momento della firma o del deposito dello
 strumento di ratifica, di accettazione, di approvazione o di adesione. Tale dichiarazione può essere modificata in qualsiasi momento successivo.
+
 Art. 6
 
 Proporzioni dei rispettivi apporti dei coproduttori
@@ -238,19 +235,20 @@ Coproduzioni finanziarie
 e ai limiti fissati nelle disposizioni in vigore nelle Parti, possono essere ammesse al
 beneficio della presente Convenzione le coproduzioni che rispondono alle condizioni
 seguenti:
-a.
 
 4
+
+Coproduzione cinematografica
+
+0.443.2
+
+a.
 
 includere una o più partecipazioni minoritarie che potrebbero essere limitate
 all’ambito finanziario, conformemente al contratto di coproduzione, a condizione che ciascuna Parte nazionale non sia né inferiore al 10 per cento né
 superiore al 25 per cento dei costi di produzione;
 
-Coproduzione cinematografica
-
 b.
-
-0.443.2
 
 includere un coproduttore maggioritario che apporti una partecipazione tecnica e artistica effettiva e che soddisfi le condizioni richieste per far sì che
 l’opera cinematografica venga riconosciuta quale lavoro nazionale nel suo
@@ -280,7 +278,8 @@ coproduzione.
 2 Se una Parte constata, dopo un periodo ragionevole di tempo, un deficit nei suoi
 
 rapporti di coproduzione con una o più Parti può subordinare, per ragioni legate alla
-tutela della sua identità culturale, il suo consenso ad una futura coproduzione al ripristino dell’equilibrio nelle sue relazioni cinematografiche con tale o tali Parti.
+tutela della sua identità culturale, il suo consenso ad una futura coproduzione al
+ripristino dell’equilibrio nelle sue relazioni cinematografiche con tale o tali Parti.
 Art. 11
 
 Entrata e soggiorno
@@ -300,7 +299,13 @@ l’indicazione dei Paesi coproduttori.
 
 pubblicità commerciale e nel materiale promozionale delle opere cinematografiche e
 al momento della loro presentazione.
+
+5
+
+0.443.2
 Art. 13
+
+Arti. Cultura
 
 Esportazione
 
@@ -308,12 +313,6 @@ Se un’opera cinematografica realizzata in coproduzione è esportata in un Paes
 le importazioni di opere cinematografiche sono contingentate e una delle
 Parti contraenti non dispone della libera entrata delle sue opere cinematografiche nel
 Paese importatore:
-5
-
-0.443.2
-
-Arti. Cultura
-
 a.
 
 l’opera cinematografica è aggiunta in linea di massima al contingente del
@@ -368,7 +367,13 @@ la firma con riserva di ratifica, accettazione o approvazione, seguita da ratifi
 2 Gli strumenti di ratifica, accettazione o approvazione saranno depositati presso il
 Segretario generale del Consiglio d’Europa.
 
+6
+
+Coproduzione cinematografica
+
 Art. 17
+
+0.443.2
 
 Entrata in vigore
 
@@ -379,13 +384,6 @@ membri del Consiglio d’Europa, avranno espresso il loro consenso ad esserne vi
 2 Per ogni Stato firmatario che esprimerà ulteriormente il suo consenso ad essere
 
 vincolato dalla Convenzione, quest’ultima entrerà in vigore il primo giorno del mese
-
-6
-
-Coproduzione cinematografica
-
-0.443.2
-
 successivo alla scadenza di un periodo di tre mesi dalla data della firma o del deposito
 dello strumento di ratifica, accettazione o approvazione.
 Art. 18
@@ -423,7 +421,17 @@ quanto riguarda ciascun territorio indicato in tale dichiarazione, mediante noti
 indirizzata al Segretario generale. Il ritiro ha effetto dal primo giorno del mese
 successivo alla scadenza di tre mesi dalla data di ricevimento della notifica da parte
 del Segretario generale.
+
+4
+
+RS 0.192.030
+
+7
+
+0.443.2
 Art. 20
+
+Arti. Cultura
 
 Riserve
 
@@ -438,16 +446,7 @@ diversa da quella stabilita all’articolo 9 paragrafo 1a. Non è ammessa altra 
 può ritirarla completamente o in parte, indirizzando una notifica al Segretario generale
 del Consiglio d’Europa. Il ritiro ha effetto dalla data di ricevimento della notifica da
 parte del Segretario generale.
-4
-
-RS 0.192.030
-
-7
-
-0.443.2
 Art. 21
-
-Arti. Cultura
 
 Denuncia
 
@@ -461,9 +460,11 @@ Art. 22
 
 Notifiche
 
-Il Segretario generale del Consiglio d’Europa notificherà agli Stati membri del
-Consiglio nonché a ciascuno Stato e alla Comunità economica europea che hanno
-aderito alla presente Convenzione o che sono stati invitati a farlo:
+Il Segretario generale del Consiglio d’Europa notificherà agli Stati membri del Consiglio nonché a ciascuno Stato e alla Comunità economica europea che hanno aderito
+alla presente Convenzione o che sono stati invitati a farlo:
+
+8
+
 a.
 
 ogni firma;
@@ -489,6 +490,10 @@ f.
 
 ogni altro atto, notifica o comunicazione in relazione alla presente Convenzione.
 
+Coproduzione cinematografica
+
+0.443.2
+
 In fede di che, i sottoscritti, debitamente autorizzati a questo scopo, hanno firmato la
 presente Convenzione.
 Fatta a Strasburgo il 2 ottobre 1992, in francese e inglese, le due versioni facenti
@@ -499,11 +504,12 @@ copie certificate conformi a ciascuno degli Stati menzionati nell’articolo 16 
 presente Convenzione.
 (Seguono le firme)
 
-8
-
-Coproduzione cinematografica
+9
 
 0.443.2
+
+Arti. Cultura
+
 Allegato I
 
 Procedura di presentazione delle domande
@@ -543,11 +549,11 @@ nella lingua delle autorità competenti alle quali devono essere sottoposte.
 Le autorità nazionali competenti provvedono a trasmettersi reciprocamente le documentazioni che avranno ricevuto. Quelle della Parte con una partecipazione finanziaria minoritaria non daranno il loro consenso che dopo avere conosciuto l’opinione
 di quelle della Parte la cui partecipazione è maggioritaria.
 
-9
+10
 
 0.443.2
 
-Arti. Cultura
+Coproduzione cinematografica
 
 Allegato II
 1 Un’opera cinematografica è europea ai sensi dell’articolo 3 paragrafo 3 se essa
@@ -564,9 +570,9 @@ Elementi europei
 Punti di valutazione
 
 Gruppo autori
-Regista ...........................................................................................
-Sceneggiatore .................................................................................
-Compositore ...................................................................................
+Regista
+Sceneggiatore
+Compositore
 
 3
 3
@@ -574,9 +580,9 @@ Compositore ....................................................................
 7
 
 Gruppo interpreti
-Primo ruolo ....................................................................................
-Secondo ruolo ................................................................................
-Terzo ruolo .....................................................................................
+Primo ruolo
+Secondo ruolo
+Terzo ruolo
 
 3
 2
@@ -584,15 +590,13 @@ Terzo ruolo ....................................................................
 6
 
 Gruppo tecnica e ripresa
-Immagine .......................................................................................
-Suono e missaggio .........................................................................
-Montaggio ......................................................................................
-Scene e costumi .............................................................................
-Studio o luogo delle riprese ...........................................................
-Luogo della postproduzione ...........................................................
+Immagine
+Suono e missaggio
+Montaggio
+Scene e costumi
+Studio o luogo delle riprese
+Luogo della postproduzione
 N.B.
-
-10
 
 1
 1
@@ -606,11 +610,13 @@ a. I primi, secondi e terzi ruoli sono determinati in base ai giorni di ripresa.
 b. Per quanto riguarda l’articolo 8, il termine artistico si riferisce al gruppo autori
 e al gruppo interpreti, il termine tecnico al gruppo tecnica e ripresa.
 
+11
+
 0.443.2
 
-Coproduzione cinematografica
+Arti. Cultura
 
-Campo d’applicazione il 14 marzo 20075
+Campo d'applicazione il 17 agosto 20105
 Stati partecipanti
 
 Ratifica
@@ -618,10 +624,12 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Albania*
 Armenia
 Austria
 Azerbaigian
 Belgio*
+Bosnia e Erzegovina
 Bulgaria
 Ceca, Repubblica
 Cipro
@@ -633,7 +641,7 @@ Francia*
 Georgia
 Germania
 Grecia
-Irlanda
+Irlanda*
 Islanda
 Italia
 Lettonia
@@ -642,25 +650,25 @@ Lussemburgo
 Macedonia
 Malta
 Montenegro
+Norvegia*
 Paesi Bassi*
 Polonia*
 Portogallo*
 Regno Unito
+Gibilterra
 Romania
 Russia
 Serbia
 Slovacchia
 Slovenia
-Spagna
-Svezia
-Svizzera
-Turchia
-Ungheria
+Spagna*
 
+9 settembre
 17 dicembre
 2 settembre
 28 marzo
 25 agosto
+30 marzo
 27 aprile
 24 febbraio
 29 novembre
@@ -680,10 +688,12 @@ Ungheria
 21 giugno
 3 giugno
 17 settembre
-6 giugno
+2 giugno
+9 luglio
 24 marzo
 30 dicembre
 13 dicembre
+9 dicembre
 9 dicembre
 28 marzo
 30 marzo
@@ -691,19 +701,19 @@ Ungheria
 23 gennaio
 28 novembre
 7 ottobre
-10 giugno
-5 novembre
-9 marzo
-24 ottobre
 
 5
 
+12
+
 Entrata in vigore
 
+2009
 2004
 1994
 2000 A
 2004
+2009
 2004
 1997 F
 2000
@@ -723,10 +733,12 @@ Entrata in vigore
 1996
 2003
 2001
-2006 S
+2004
+2009
 1995
 2002
 1996
+1993
 1993
 2002
 1994 F
@@ -734,110 +746,121 @@ Entrata in vigore
 1995
 2003
 1996
-1993 F
-1992 F
-2005
-1996 F
 
+1° gennaio 2010
 1° aprile
-1° gennaio
-1° luglio
-1° dicembre
-1° agosto
-1° giugno
-1° marzo
-1° dicembre
-1° aprile
-1° settembre
-1° settembre
-1° marzo
-1° febbraio
-1° luglio
-1° ottobre
-1° agosto
-1° settembre
-1° giugno
-1° aprile
-1° ottobre
-1° ottobre
-1° ottobre
-1° gennaio
-6 giugno
-1° luglio
-1° aprile
-1° aprile
-1° aprile
-1° luglio
-1° luglio
-1° ottobre
-1° maggio
-1° marzo
-1° febbraio
-1° aprile
-1° aprile
-1° luglio
-1° febbraio
-
 2005
-1995
+1° gennaio 1995
+1° luglio
 2000
+1° dicembre 2004
+1° luglio
+2009
+1° agosto
 2004
-2004
+1° giugno
 1997
+1° marzo
 2001
-2004
+1° dicembre 2004
+1° aprile
 1994
-1997
-1995
+1° settembre 1997
+1° settembre 1995
+1° marzo
 2002
-2003
+1° febbraio 2003
+1° luglio
 1995
+1° ottobre
 2002
+1° agosto
 2000
+1° settembre 1997
+1° giugno
 1997
-1997
+1° aprile
 1994
+1° ottobre
 1999
+1° ottobre
 1996
+1° ottobre
 2003
-2002
+1° gennaio 2002
+6 giugno
 2006
+1° novembre 2009
+1° luglio
 1995
+1° aprile
 2003
+1° aprile
 1997
+1° aprile
 1994
+1° aprile
+1994
+1° luglio
 2002
+1° luglio
 1994
+1° ottobre
 2004
+1° maggio
 1995
+1° marzo
 2004
-1997
-1994
-1994
-2005
-1997
+1° febbraio 1997
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
-
-11
+RU 1996 794, 2002 572, 2005 1155, 2007 1397 e 2010 3633.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 0.443.2
 
+Coproduzione cinematografica
+
 Stati partecipanti
-
-*
-
-12
-
-Arti. Cultura
 
 Ratifica
 Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Svezia
+Svizzera
+Turchia
+Ucraina*
+Ungheria
+
+10 giugno
+5 novembre
+9 marzo
+28 agosto
+24 ottobre
+
+*
+
 Entrata in vigore
+
+1993 F
+1992 F
+2005
+2009
+1996 F
+
+1° aprile
+1° aprile
+1° luglio
+1° dicembre
+1° febbraio
+
+1994
+1994
+2005
+2009
+1997
 
 Riserve e dichiarazioni (gli * del campo d’applicazione qui sopra non comprendono le
 dichiarazioni di tutti gli Stati parte concernenti le autorità competenti, secondo
@@ -846,3 +869,11 @@ Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e ingl
 consultare sul sito Internet del Consiglio d’Europa: http://conventions.coe.int od ottenere
 presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
 internazionali, 3003 Berna.
+
+13
+
+0.443.2
+
+14
+
+Arti. Cultura
