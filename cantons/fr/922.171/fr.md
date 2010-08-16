@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "922.171"
-title: "Verordnung über die Regulierung des Steinwildbestands im Jahr 2009"
+title: "Verordnung über die Regulierung des Steinwildbestands im Jahr 2010"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/18542/fr"
+version: "2010-08-17"
+source: "https://www.lexfind.ch/tolv/18543/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4333"
 format: "pdf"
 ---
 
 922.171
 Ordonnance
-du 30 juin 2009
+du 17 août 2010
 
-concernant la régulation du cheptel des bouquetins en 2009
+concernant la régulation du cheptel des bouquetins en 2010
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des
@@ -30,30 +30,28 @@ forêts,
 
 Arrête :
 Art. 1
-1 Du 31 août au 5 septembre 2009, cinq bouquetins pourront être abattus
-dans le district franc fédéral de Hochmatt–Motélon et à ses abords.
+1 Du 1er au 4 septembre 2010, trois bouquetins pourront être abattus dans
+le district franc fédéral de la Dent-de-Lys et à ses abords.
 2 En cas de nécessité due à une force majeure, le Service des forêts et de la
 faune (ci-après : le Service) peut prolonger cette durée.
 3 Pourront être abattus :
-– deux femelles sans lait âgées de 3½ ans et plus,
-– deux mâles âgés de 3½ ans à 5½ ans,
+– deux femelles sans lait âgées de 3½ ans et plus ;
 – un mâle âgé de 6½ ans à 10½ ans.
 Art. 2
 Cette chasse de régulation n’est ouverte qu’aux chasseurs qui, avant
-2009, ont été titulaires du permis A au moins trois fois.
+2010, ont été titulaires du permis A au moins trois fois.
+2 Outre cette condition, les chasseurs intéressés par ces tirs doivent :
 1
 
 1
 
-Régulation du cheptel des bouquetins en 2009 – O
+Régulation du cheptel des bouquetins – O
 
 922.171
 
-2 Outre cette condition, les chasseurs intéressés par ces tirs doivent :
-
 a) être domiciliés dans le canton de Fribourg ;
 b) posséder les aptitudes physiques nécessaires ;
-c) déposer auprès du Service, jusqu’au 1er juillet 2009, une demande
+c) déposer auprès du Service, jusqu’au 1er juillet 2010, une demande
 écrite précisant le sexe et l’âge de la bête souhaitée ;
 d) s’engager, par leur demande, à participer de façon suivie à la
 réalisation du tir qui leur aura été autorisé ;
@@ -72,7 +70,7 @@ Art. 5
 Les gardes-faune organisent la manière de pratiquer ces tirs de
 régulation. Ils fixent, avec les chasseurs désignés par le sort, les lieux de tir
 et les jours de tir.
-2 Le transport des armes est autorisé dès le 30 août 2009, mais seulement
+2 Le transport des armes est autorisé dès le 31 août 2010, mais seulement
 jusqu’à un chalet. Ce jour-là, il est interdit d’être sur le terrain de chasse
 avec des armes.
 1
@@ -87,16 +85,14 @@ statistique. Le chasseur doit présenter le bouquetin et la formule de
 contrôle au garde-faune de la région, au plus tard au moment du retour au
 domicile. Le garde-faune a le droit de prélever des échantillons d’organes
 pour analyse.
-
+3 Tout bouquetin tiré au mépris du plan de tir est confisqué et vendu au
+profit du fonds de la faune.
 2
 
-Régulation du cheptel des bouquetins en 2009 – O
+Régulation du cheptel des bouquetins – O
 
 922.171
 
-3 Tout bouquetin tiré au mépris du plan de tir est confisqué et vendu au
-
-profit du fonds de la faune.
 4 Tout bouquetin abattu mais non récupéré est considéré comme acquis et
 
 n’est pas remplacé.
@@ -123,22 +119,14 @@ Art. 8
 
 –
 –
-–
 
-300 francs, pour un bouquetin femelle âgé de 3½ ans et plus,
-400 francs, pour un bouquetin mâle âgé de 3½ ans à 5½ ans,
+300 francs, pour un bouquetin femelle âgé de 3½ ans et plus ;
 800 francs, pour un bouquetin mâle âgé de 6½ ans à 10½ ans.
 3 Cette taxe est facturée par le Service après l’exécution du tir.
 Art. 9
 Les infractions aux dispositions de la présente ordonnance constituent des
 contraventions au sens de l’article 54 al. 1 let. b et al. 3 LCha.
 Art. 10
-Cette ordonnance entre en vigueur le 1er juillet 2009.
+Cette ordonnance entre en vigueur immédiatement.
 
 3
-
-Régulation du cheptel des bouquetins en 2009 – O
-
-922.171
-
-4
