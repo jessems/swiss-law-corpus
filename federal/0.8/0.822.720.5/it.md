@@ -4,8 +4,8 @@ sr: "0.822.720.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/485_507_507"
 title: "Convenzione n. 105 del 25 giugno 1957 concernente la soppressione del lavoro forzato"
 lang: "it"
-version: "2007-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20070404/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20070404-it-pdf-a.pdf"
+version: "2010-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20100817/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20100817-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,16 +13,15 @@ Traduzione1
 
 0.822.720.5
 
-Convenzione Internazionale Nr. 105
+Convenzione Nr. 105
 concernente la soppressione del lavoro forzato
 Adottata a Ginevra il 25 giugno 1957
 Approvata dall’Assemblea federale il 18 giugno 19582
 Ratificata dalla Svizzera con strumento depositato il 18 luglio 1958
 Entrata in vigore per la Svizzera il 18 luglio 1959
 
-(Stato 2 febbraio 2008)
+(Stato 17 agosto 2010)
 
-Convenzione (Nr. 105) concernente la soppressione del lavoro forzato
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
 lavoro, e ivi riunitasi il 5 giugno 1957, nella sua quarantesima sessione;
@@ -43,6 +42,7 @@ come sono contemplati nella Carta delle Nazioni Unite6 ed enunciati nella Dichia
 deciso che tali proposte assumerebbero la forma di una convenzione internazionale,
 adotta, in questo venticinquesimo giorno di giugno dell’anno mille novecento
 cinquantasette, la Convenzione seguente, che sarà denominata Convenzione concernente la soppressione del lavoro forzato, 1957;
+
 RU 1958 507
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -113,7 +113,7 @@ un anno dalla sua registrazione.
 
 2
 
-La soppressione del lavoro forzato - Convenzione
+La soppressione del lavoro forzato. Conv.
 
 0.822.720.5
 
@@ -164,7 +164,7 @@ I testi francese e inglese della presente convenzione fanno ugualmente fede.
 
 Tutela dei lavoratori
 
-Campo d’applicazione il 2 febbraio 20087
+Campo d’applicazione il 17 agosto 20107
 Stati partecipanti
 
 Ratifica
@@ -208,8 +208,6 @@ Cina
 Hong Konga
 Macaob c
 Cipro
-Colombia
-Comore
 
 16 maggio
 27 febbraio
@@ -350,26 +348,18 @@ Comore
 6 giugno
 20 dicembre
 23 settembre
-7 giugno
-23 ottobre
 
 1997
 1999
 1960 S
-1963
-1978 S
 
 1° luglio
 20 dicembre
 23 settembre
-7 giugno
-23 ottobre
 
 1997
 1999
 1960
-1964
-1978
 
 7
 
@@ -377,12 +367,14 @@ Comore
 
 Entrata in vigore
 
+RU 1973 1684, 1975 2502, 1982 840, 1985 290, 1992 673, 2005 1853, 2008 31 e
+2010 3991.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.822.720.5
 
-La soppressione del lavoro forzato - Convenzione
+La soppressione del lavoro forzato. Conv.
 
 Stati partecipanti
 
@@ -390,6 +382,8 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Colombia
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
@@ -432,9 +426,9 @@ Grenada
 Guatemala
 Guinea
 Guinea Equatoriale
-Guinea-Bissau
-Guyana
 
+7 giugno
+23 ottobre
 26 novembre
 20 giugno
 4 maggio
@@ -477,11 +471,11 @@ Guyana
 9 dicembre
 11 luglio
 13 agosto
-21 febbraio
-8 giugno
 
 Entrata in vigore
 
+1963
+1978 S
 1999
 2001
 1959
@@ -524,9 +518,9 @@ Entrata in vigore
 1959
 1961
 2001
-1977 S
-1966 S
 
+7 giugno
+23 ottobre
 26 novembre
 20 giugno
 4 maggio
@@ -569,9 +563,9 @@ Entrata in vigore
 9 dicembre
 11 luglio
 13 agosto
-21 febbraio
-8 giugno
 
+1964
+1978
 2000
 2002
 1960
@@ -614,8 +608,6 @@ Entrata in vigore
 1960
 1962
 2002
-1977
-1966
 5
 
 0.822.720.5
@@ -628,6 +620,8 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Guinea-Bissau
+Guyana
 Haiti
 Honduras
 India
@@ -659,20 +653,20 @@ Mauritania
 Maurizio
 Messico
 Moldova
+Madagascar
 Mongolia
 Montenegro
 Mozambico
 Namibia
 Nauru
+Nepal
 Nicaragua
 Niger
 Nigeria
 Norvegia
-Nuova Zelanda
-Isole Cook
-Niue
-Tokelau
 
+21 febbraio
+8 giugno
 4 marzo
 4 agosto
 18 maggio
@@ -704,24 +698,24 @@ Tokelau
 2 dicembre
 1° giugno
 10 marzo
+6 giugno
 15 marzo
 3 giugno
 6 giugno
 15 novembre
 5 settembre
+30 agosto
 31 ottobre
 23 marzo
 17 ottobre
 14 aprile
-14 giugno
-28 settembre
-14 giugno
-14 giugno
 
 6
 
 Entrata in vigore
 
+1977 S
+1966 S
 1958
 1958
 2000
@@ -753,20 +747,20 @@ Entrata in vigore
 1969 S
 1959
 1993
+2007
 2005
 2006 S
 1977
 2000
 1968 S
+2007
 1967
 1962
 1960 S
 1958
-1968
-1973
-1968
-1968
 
+21 febbraio
+8 giugno
 4 marzo
 4 agosto
 18 maggio
@@ -798,20 +792,20 @@ Entrata in vigore
 2 dicembre
 1° giugno
 10 marzo
+6 giugno
 15 marzo
 3 giugno
 6 giugno
 15 novembre
 5 settembre
+30 agosto
 31 ottobre
 23 marzo
 17 ottobre
 14 aprile
-14 giugno
-28 settembre
-14 giugno
-14 giugno
 
+1977
+1966
 1959
 1959
 2001
@@ -843,23 +837,21 @@ Entrata in vigore
 1969
 1960
 1994
+2008
 2006
 2006
 1978
 2001
 1968
+2008
 1968
 1963
 1960
 1959
-1969
-1973
-1969
-1969
 
 0.822.720.5
 
-La soppressione del lavoro forzato - Convenzione
+La soppressione del lavoro forzato. Conv.
 
 Stati partecipanti
 
@@ -867,6 +859,10 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Nuova Zelanda
+Isole Cook
+Niue
+Tokelau
 Oman
 Paesi Bassi
 Antille olandesi
@@ -897,6 +893,7 @@ Russia
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
+Samoa
 San Marino
 São Tomé e Príncipe
 Seicelle
@@ -906,12 +903,11 @@ Sierra Leone
 Siria
 Slovacchia
 Slovenia
-Somalia
-Spagna
-Sri Lanka
-Stati Uniti*
-Sudafrica
 
+14 giugno
+28 settembre
+14 giugno
+14 giugno
 21 luglio
 18 febbraio
 18 febbraio
@@ -942,6 +938,7 @@ Sudafrica
 12 ottobre
 14 maggio
 21 ottobre
+30 giugno
 1° febbraio
 4 maggio
 6 febbraio
@@ -951,14 +948,13 @@ Sudafrica
 23 ottobre
 29 settembre
 24 giugno
-18 novembre
-6 novembre
-7 gennaio
-25 settembre
-5 marzo
 
 Entrata in vigore
 
+1968
+1973
+1968
+1968
 2005
 1959
 1959
@@ -989,6 +985,7 @@ Entrata in vigore
 2000
 1980 S
 1998 S
+2008
 1995
 2005
 1978 S
@@ -998,12 +995,11 @@ Entrata in vigore
 1958
 1997
 1997
-1960 S
-1967
-2003
-1991
-1997
 
+14 giugno
+28 settembre
+14 giugno
+14 giugno
 21 luglio
 18 febbraio
 18 febbraio
@@ -1034,6 +1030,7 @@ Entrata in vigore
 12 ottobre
 14 maggio
 31 maggio
+30 giugno
 1° febbraio
 4 maggio
 6 febbraio
@@ -1043,12 +1040,11 @@ Entrata in vigore
 23 ottobre
 29 settembre
 24 giugno
-18 novembre
-6 novembre
-7 gennaio
-25 settembre
-5 marzo
 
+1969
+1973
+1969
+1969
 2006
 1960
 1960
@@ -1079,6 +1075,7 @@ Entrata in vigore
 2001
 1980
 1995
+2009
 1996
 2006
 1978
@@ -1087,11 +1084,6 @@ Entrata in vigore
 1961
 1959
 1998
-1998
-1960
-1968
-2004
-1992
 1998
 7
 
@@ -1105,6 +1097,11 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Somalia
+Spagna
+Sri Lanka
+Stati Uniti*
+Sudafrica
 Sudan
 Suriname
 Svezia
@@ -1129,6 +1126,11 @@ Yemend
 Zambia
 Zimbabwe
 
+18 novembre
+6 novembre
+7 gennaio
+25 settembre
+5 marzo
 22 ottobre
 15 giugno
 2 giugno
@@ -1166,6 +1168,11 @@ d
 
 Entrata in vigore
 
+1960 S
+1967
+2003
+1991
+1997
 1970
 1976 S
 1958
@@ -1190,6 +1197,11 @@ Entrata in vigore
 1965
 1998
 
+18 novembre
+6 novembre
+7 gennaio
+25 settembre
+5 marzo
 22 ottobre
 15 giugno
 2 giugno
@@ -1214,6 +1226,11 @@ Entrata in vigore
 22 febbraio
 27 agosto
 
+1960
+1968
+2004
+1992
+1998
 1971
 1976
 1959
