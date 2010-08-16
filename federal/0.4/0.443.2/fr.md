@@ -4,8 +4,8 @@ sr: "0.443.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/794_794_794"
 title: "Convention européenne du 2 octobre 1992 sur la coproduction cinématographique (avec annexes)"
 lang: "fr"
-version: "2007-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/794_794_794/20070314/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-794_794_794-20070314-fr-pdf-a.pdf"
+version: "2010-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/794_794_794/20100817/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-794_794_794-20100817-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,9 @@ Conclue à Strasbourg le 2 octobre 1992
 Signée1 par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er avril 1994
 
-(Etat le 14 mars 2007)
+(Etat le 17
+
+août 2010)
 
 Préambule
 Les Etats membres du Conseil de l’Europe et les autres Etats parties à la Convention
@@ -46,7 +48,7 @@ Considérant que l’adoption de règles communes tend à diminuer les contraint
 favoriser la coopération européenne dans le domaine des coproductions cinématographiques,
 Sont convenus de ce qui suit:
 
-RO 1996 794
+RO 1966 794
 1
 Sans réserve de ratification.
 2
@@ -86,10 +88,11 @@ b.
 aux coproductions associant au moins trois coproducteurs établis dans trois
 Parties différentes à la Convention, ainsi qu’un ou plusieurs coproducteurs
 qui ne sont pas établis dans ces dernières. L’apport total des coproducteurs
-non établis dans des Parties à la Convention ne peut toutefois excéder 30
-pour cent du coût total de la production.
+non établis dans des Parties à la Convention ne peut toutefois excéder 30 %
+du coût total de la production.
 Dans tous les cas, la présente Convention n’est applicable qu’à condition que
-l’œuvre coproduite réponde à la définition d’œuvre cinématographique européenne telle que précisée à l’art. 3, par. 3, ci-dessous.
+l’œuvre coproduite réponde à la définition d’œuvre cinématographique
+européenne telle que précisée à l’art. 3, par. 3, ci-dessous.
 
 3 Les dispositions des accords bilatéraux conclus entre les Parties à la présente Con-
 
@@ -142,13 +145,12 @@ Assimilation aux films nationaux
 
 1 Les œuvres cinématographiques européennes réalisées en coproduction multilaté-
 
-rale et relevant de la présente Convention jouissent de plein droit des avantages accordés aux films nationaux en vertu des dispositions législatives et réglementaires en
-vigueur dans chacune des Parties à la présente Convention participant à la coproduction concernée.
-2 Les avantages sont accordés à chaque coproducteur par la Partie dans laquelle ce-
+rale et relevant de la présente Convention jouissent de plein droit des avantages
+accordés aux films nationaux en vertu des dispositions législatives et réglementaires
+en vigueur dans chacune des Parties à la présente Convention participant à la coproduction concernée.
+2 Les avantages sont accordés à chaque coproducteur par la Partie dans laquelle
 
-lui-ci est établi, dans les conditions et limites prévues par les dispositions législatives
-et réglementaires de cette Partie, et conformément aux dispositions de la présente
-Convention.
+celui-ci est établi, dans les conditions et limites prévues par les dispositions législatives et réglementaires de cette Partie, et conformément aux dispositions de la présente Convention.
 Art. 5
 
 Modalités d’admission au régime de la coproduction
@@ -188,16 +190,16 @@ Proportions des apports respectifs des coproducteurs
 
 1 Dans le cas d’une coproduction multilatérale, la participation la plus faible ne peut
 
-être inférieure à 10 pour cent et la participation la plus importante ne peut excéder
-70 pour cent du coût total de production de l’oeuvre cinématographique. Lorsque la
-participation la plus faible est inférieure à 20 pour cent, la Partie concernée peut
-prendre des dispositions tendant à réduire ou à supprimer l’accès aux mécanismes
-nationaux d’aide à la production.
+être inférieure à 10 % et la participation la plus importante ne peut excéder 70 % du
+coût total de production de l’oeuvre cinématographique. Lorsque la participation la
+plus faible est inférieure à 20 %, la Partie concernée peut prendre des dispositions
+tendant à réduire ou à supprimer l’accès aux mécanismes nationaux d’aide à la
+production.
 2 Lorsque la présente Convention tient lieu d’accord bilatéral entre deux Parties dans
 
 les conditions prévues à l’art. 2, par. 4, la participation la plus faible ne peut être
-inférieure à 20 pour cent et la participation la plus importante ne peut excéder 80
-pour cent du coût total de production de l’œuvre cinématographique.
+inférieure à 20 % et la participation la plus importante ne peut excéder 80 % du coût
+total de production de l’œuvre cinématographique.
 Art. 7
 
 Droits des coproducteurs
@@ -239,9 +241,10 @@ Coproduction cinématographique
 
 a.
 
-comporter une ou plusieurs participations minoritaires qui pourront être limitées au domaine financier, conformément au contrat de coproduction, à
-condition que chaque part nationale ne soit ni inférieure à 10 pour cent ni
-supérieure à 25 pour cent du coût de production;
+comporter une ou plusieurs participations minoritaires qui pourront être
+limitées au domaine financier, conformément au contrat de coproduction, à
+condition que chaque part nationale ne soit ni inférieure à 10 % ni supérieure
+à 25 % du coût de production;
 
 b.
 
@@ -278,7 +281,8 @@ Art. 11
 
 Entrée et séjour
 
-Dans le cadre de la législation et de la réglementation, ainsi que des obligations internationales en vigueur, chacune des Parties facilite l’entrée et le séjour, ainsi que
+Dans le cadre de la législation et de la réglementation, ainsi que des obligations
+internationales en vigueur, chacune des Parties facilite l’entrée et le séjour, ainsi que
 l’octroi des autorisations de travail sur son territoire, des personnels techniques et
 artistiques des autres Parties participant à la coproduction. De même, chacune des
 Parties permet l’importation temporaire et la réexportation de matériel nécessaire à
@@ -402,11 +406,11 @@ Clause territoriale
 
 ment de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les
 territoires au(x)quel(s) s’appliquera la présente Convention.
-2 Toute Partie peut, à tout moment par la suite, par une déclaration adressée au Se-
-
-crétaire Général du Conseil de l’Europe, étendre l’application de la présente Convention à tout autre territoire désigné dans la déclaration. La Convention entrera en
+2 Toute Partie peut, à tout moment par la suite, par une déclaration adressée au
+Secrétaire Général du Conseil de l’Europe, étendre l’application de la présente Convention à tout autre territoire désigné dans la déclaration. La Convention entrera en
 vigueur à l’égard de ce territoire le premier jour du mois qui suit l’expiration d’un
-délai de trois mois après la date de réception de la déclaration par le Secrétaire Général.
+délai de trois mois après la date de réception de la déclaration par le Secrétaire
+Général.
 3 Toute déclaration faite en vertu des deux paragraphes précédents pourra être reti-
 
 rée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification
@@ -429,11 +433,10 @@ Réserves
 
 1 Tout Etat peut, au moment de la signature ou au moment du dépôt de son instru-
 
-ment de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer que l’art.
-2, par. 4, ne s’applique pas dans ses relations bilatérales de coproduction avec une
-ou plusieurs Parties. En outre, il peut se réserver le droit de fixer une participation
-maximale différente de celle qui est établie à l’art. 9, par. 1.a. Aucune autre réserve
-ne peut être faite.
+ment de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer que
+l’art. 2, par. 4, ne s’applique pas dans ses relations bilatérales de coproduction avec
+une ou plusieurs Parties. En outre, il peut se réserver le droit de fixer une participation maximale différente de celle qui est établie à l’art. 9, par. 1.a. Aucune autre
+réserve ne peut être faite.
 2 Toute Partie qui a formulé une réserve en vertu du paragraphe précédent peut la
 
 retirer en tout ou en partie en adressant une notification au Secrétaire Général du
@@ -448,7 +451,8 @@ Dénonciation
 une notification au Secrétaire Général du Conseil de l’Europe.
 2 La dénonciation prendra effet le premier jour du mois qui suit l’expiration d’un
 
-délai de six mois après la date de réception de la notification par le Secrétaire Général.
+délai de six mois après la date de réception de la notification par le Secrétaire
+Général.
 Art. 22
 
 Notifications
@@ -469,20 +473,20 @@ c.
 toute date d’entrée en vigueur de la présente Convention, conformément à
 ses art. 17, 18 et 19;
 
-d. toute déclaration faite conformément à l’art. 5, par. 5; e. toute dénonciation notifiée conformément à l’art. 21;
+d. toute déclaration faite conformément à l’art. 5, par. 5; e. toute dénonciation
+notifiée conformément à l’art. 21;
 f.
 
-tout autre acte, notification ou communication ayant trait à la présente Convention.
-
-En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
-Convention.
-
 8
+
+tout autre acte, notification ou communication ayant trait à la présente Convention.
 
 Coproduction cinématographique
 
 0.443.2
 
+En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
+Convention.
 Fait à Strasbourg, le 2 octobre 1992, en français et en anglais, les deux textes faisant
 également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
 l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie
@@ -544,8 +548,8 @@ Coproduction cinématographique
 Annexe II
 1 Une œuvre cinématographique est européenne au sens de l’art. 3, par. 3, si elle
 
-contient des éléments européens représentant au moins 15 points sur un total de 19
-points, selon les critères indiqués dans l’échelle ci-dessous.
+contient des éléments européens représentant au moins 15 points sur un total de
+19 points, selon les critères indiqués dans l’échelle ci-dessous.
 2 Compte tenu des exigences du scénario, les autorités compétentes peuvent, après
 
 concertation entre elles, et lorsqu’elles estiment que l’œuvre reflète néanmoins
@@ -554,20 +558,20 @@ un nombre de points inférieur aux 15 points normalement exigés.
 Eléments européens
 
 Groupe création auteur
-Réalisateur ........................................................................................
-Scénariste ..........................................................................................
-Compositeur ......................................................................................
+Réalisateur
+Scénariste
+Compositeur
 Groupe création acteur
-Premier rôle ......................................................................................
-Deuxième rôle ...................................................................................
-Troisième rôle ...................................................................................
+Premier rôle
+Deuxième rôle
+Troisième rôle
 Groupe création technique et de tournage
-Image ................................................................................................
-Son et mixage ...................................................................................
-Montage ............................................................................................
-Décors et costumes ...........................................................................
-Studio ou lieu de tournage ................................................................
-Lieu de la postproduction .................................................................
+Image
+Son et mixage
+Montage
+Décors et costumes
+Studio ou lieu de tournage
+Lieu de la postproduction
 
 Points d’évaluation
 
@@ -599,7 +603,7 @@ et de tournage».
 
 Arts. Culture
 
-Champ d’application le 14 mars 20074
+Champ d’application le 17 août 20104
 Etats parties
 
 Ratification
@@ -608,16 +612,18 @@ Signature sans
 réserve de ratification
 (Si)
 
+Albanie*
 Allemagne
 Arménie
 Autriche
 Azerbaïdjan
 Belgique*
+Bosnie et Herzégovine
 Bulgarie
 Chypre
 Croatie
 Danemark
-Espagne
+Espagne*
 Estonie
 Finlande
 France*
@@ -633,23 +639,24 @@ Luxembourg
 Macédoine
 Malte
 Monténégro
+Norvège*
 Pays-Bas*
 Pologne*
 Portugal*
 République tchèque
 Roumanie
 Royaume-Uni
+Gibraltar
 Russie
 Serbie
-Slovaquie
-Slovénie
-Suède
 
+9 septembre
 24 mars
 17 décembre
 2 septembre
 28 mars
 25 août
+30 mars
 27 avril
 29 novembre
 6 août
@@ -670,17 +677,16 @@ Suède
 3 juin
 17 septembre
 6 juin
+9 juillet
 24 mars
 30 décembre
 13 décembre
 24 février
 28 mars
 9 décembre
+9 décembre
 30 mars
 2 juin
-23 janvier
-28 novembre
-10 juin
 
 4
 
@@ -688,11 +694,13 @@ Suède
 
 Entrée en vigueur
 
+2009
 1995
 2004
 1994
 2000 A
 2004
+2009
 2004
 2000
 2004
@@ -712,84 +720,97 @@ Entrée en vigueur
 1996
 2003
 2001
-2006 S
+2006 A
+2009
 1995
 2002
 1996
 1997 Si
 2002
 1993
+1993
 1994 Si
 2004
-1995
-2003
-1993 Si
 
+1er janvier
 1er juillet
-1995
 1er avril
+1er janvier
+1er juillet
+1er décembre
+1er juillet
+1er août
+1er mars
+1er décembre
+1er avril
+1er février
+1er septembre
+1er septembre
+1er mars
+1er février
+1er octobre
+1er février
+1er août
+1er septembre
+1er juin
+1er avril
+1er octobre
+1er octobre
+1er octobre
+1er janvier
+6 juin
+1er novembre
+1er juillet
+1er avril
+1er avril
+1er juin
+1er juillet
+1er avril
+1er avril
+1er juillet
+1er octobre
+
+2010
+1995
 2005
 1995
-1er janvier
-1er juillet
 2000
-1er décembre 2004
 2004
-1er août
-1er mars
+2009
+2004
 2001
-1er décembre 2004
-1994
-1er avril
-1er février
-1997
-1er septembre 1997
-1er septembre 1995
-1er mars
-2002
-1er février
-2003
-1er octobre 2002
-1er février
-1997
-1er août
-2000
-1er septembre 1997
-1er juin
-1997
-1er avril
-1994
-1er octobre 1999
-1er octobre 1996
-1er octobre 2003
-1er janvier
-2002
-6 juin
-2006
-1er juillet
-1995
-1er avril
-2003
-1er avril
-1997
-1er juin
-1997
-1er juillet
-2002
-1er avril
-1994
-1er juillet
-1994
-1er octobre 2004
-1995
-1er mai
-1er mars
 2004
-1er avril
 1994
+1997
+1997
+1995
+2002
+2003
+2002
+1997
+2000
+1997
+1997
+1994
+1999
+1996
+2003
+2002
+2006
+2009
+1995
+2003
+1997
+1997
+2002
+1994
+1994
+1994
+2004
 
+RO 1996 794, 2002 572, 2005 1155, 2007 1397 et 2010 3633.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.443.2
 
@@ -803,24 +824,44 @@ Signature sans
 réserve de ratification
 (Si)
 
+Slovaquie
+Slovénie
+Suède
 Suisse
 Turquie
+Ukraine*
 
+23 janvier
+28 novembre
+10 juin
 5 novembre
 9 mars
+28 août
 
 *
 
 Entrée en vigueur
 
+1995
+2003
+1993 Si
 1992 Si
 2005
+2009
 
+1er mai
+1er mars
+1er avril
 1er avril
 1er juillet
+1er décembre
 
+1995
+2004
+1994
 1994
 2005
+2009
 
 Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les
 déclarations de tous les Etats parties concernant les autorités compétentes, selon art. 5,
