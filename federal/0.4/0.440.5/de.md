@@ -4,8 +4,8 @@ sr: "0.440.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965"
 title: "Europäisches Übereinkommen vom 16. Januar 1992 zum Schutz des archäologischen Erbes (revidierte Fassung)"
 lang: "de"
-version: "2006-01-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20060105/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20060105-de-pdf-a.pdf"
+version: "2010-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20100817/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20100817-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 6. Dezember 19952
 Schweizerische Ratifikationsurkunde hinterlegt am 27. März 1996
 Für die Schweiz in Kraft getreten am 28. September 1996
 
-(Stand am 28. Februar 2006)
+(Stand am 17. August 2010)
 
 Präambel
 Die Mitgliedstaaten des Europarats und die anderen Staaten, Vertragsparteien des
@@ -33,17 +33,15 @@ im Hinblick auf das am 19. Dezember 19543 in Paris unterzeichnete Europäische
 Kulturabkommen, insbesondere auf dessen Artikel 1 und 5;
 im Hinblick auf das am 3. Oktober 19854 in Granada unterzeichnete Übereinkommen zum Schutz des baugeschichtlichen Erbes Europas;
 im Hinblick auf das am 23. Juni 1985 in Delphi unterzeichnete Europäische Übereinkommen über Straftaten im Zusammenhang mit Kulturgut;
-im Hinblick auf die Empfehlungen der Parlamentarischen Versammlung über
-Archäologie, insbesondere die Empfehlungen 848 (1978), 921 (1981) und 1072
-(1988);
+im Hinblick auf die Empfehlungen der Parlamentarischen Versammlung über Archäologie, insbesondere die Empfehlungen 848 (1978), 921 (1981) und 1072 (1988);
 im Hinblick auf die Empfehlung Nr. R (89) 5 betreffend den Schutz und die Förderung des archäologischen Erbes im Rahmen der Städteplanung und Raumordnung;
 eingedenk der Tatsache, dass das archäologische Erbe wesentlich zur Kenntnis der
 Menschheitsgeschichte beiträgt;
 in der Erkenntnis, dass das europäische archäologische Erbe, das von der frühesten
 Geschichte Zeugnis ablegt, durch die wachsende Zahl grossangelegter Planungsvorhaben, natürliche Gefahren, heimliche oder unwissenschaftliche Ausgrabungen und
 unzulängliches öffentliches Bewusstsein ernsthaft von Zerstörung bedroht ist;
-in Bekräftigung der Tatsache, dass es wichtig ist, geeignete verwaltungsmässige und
-wissenschaftliche Überwachungsverfahren einzuführen, soweit sie noch nicht vorAS 1996 2965; BBl 1995 III 445
+
+AS 1996 2965; BBl 1995 III 445
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
@@ -60,7 +58,8 @@ SR 0.440.4
 
 Kunst, Kultur
 
-handen sind, und dass es notwendig ist, den Schutz des archäologischen Erbes in
+in Bekräftigung der Tatsache, dass es wichtig ist, geeignete verwaltungsmässige und
+wissenschaftliche Überwachungsverfahren einzuführen, soweit sie noch nicht vorhanden sind, und dass es notwendig ist, den Schutz des archäologischen Erbes in
 Städtebau und Raumordnung sowie in der Kulturentwicklungspolitik fest zu verankern;
 unter Hinweis darauf, dass die Verantwortung für den Schutz des archäologischen
 Erbes nicht nur dem unmittelbar betroffenen Staat, sondern gemeinsam allen europäischen Staaten obliegen soll, damit die Gefahr der Zerstörung verringert und die
@@ -98,7 +97,7 @@ gleichviel ob an Land oder unter Wasser.
 
 2
 
-[AS 1970 1227, 1996 2785]
+[AS 1970 1227. AS 1996 2785]
 
 Schutz des archäologischen Erbes
 
@@ -106,7 +105,9 @@ Schutz des archäologischen Erbes
 
 Erfassung des Erbes und Schutzmassnahmen
 Art. 2
-Jede Vertragspartei verpflichtet sich, durch die dem betreffenden Staat geeignet erscheinenden Mittel ein Rechtssystem zum Schutz des archäologischen Erbes einzuführen und dabei folgendes vorzusehen:
+Jede Vertragspartei verpflichtet sich, durch die dem betreffenden Staat geeignet
+erscheinenden Mittel ein Rechtssystem zum Schutz des archäologischen Erbes
+einzuführen und dabei folgendes vorzusehen:
 i)
 
 Sie führt ein Inventar ihres archäologischen Erbes und bezeichnet geschützte
@@ -117,8 +118,7 @@ ii)
 sie schafft archäologische Schutzzonen auch dort, wo auf der Erdoberfläche
 oder unter Wasser keine Überreste sichtbar sind, um die von künftigen Generationen zu untersuchenden Zeugnisse der Vergangenheit zu erhalten;
 
-iii) sie verpflichtet den Entdecker eines zufälligen Fundes von Elementen
-archäologischen Erbes, den Fund den zuständigen Behörden zu melden, und
+iii) sie verpflichtet den Entdecker eines zufälligen Fundes von Elementen archäologischen Erbes, den Fund den zuständigen Behörden zu melden, und
 stellt den Fund zu Untersuchungszwecken zur Verfügung.
 Art. 3
 Zur Bewahrung des archäologischen Erbes und um die wissenschaftliche Bedeutung
@@ -226,8 +226,8 @@ unter ihrer Hoheitsgewalt anzufertigen oder auf den neuesten Stand zu bringen;
 
 ii)
 
-alle durchführbaren Massnahmen zu ergreifen, um nach Abschluss der
-archäologischen Arbeiten vor der notwendigen vollständigen Veröffentlichung der Spezialuntersuchungen eine zur Veröffentlichung geeignete wissenschaftliche Zusammenfassung zu erwirken.
+alle durchführbaren Massnahmen zu ergreifen, um nach Abschluss der archäologischen Arbeiten vor der notwendigen vollständigen Veröffentlichung
+der Spezialuntersuchungen eine zur Veröffentlichung geeignete wissenschaftliche Zusammenfassung zu erwirken.
 
 Art. 8
 Jede Vertragspartei verpflichtet sich:
@@ -281,19 +281,21 @@ iv) in Bezug auf Museen und ähnliche Einrichtungen, die sich im Hoheitsgebiet
 einer Vertragspartei befinden, deren Ankäufe jedoch nicht staatlicher Aufsicht unterstehen,
 a. diesen Museen und Einrichtungen den Wortlaut dieses (revidierten)
 Übereinkommens zu übermitteln;
-b. keine Mühe zu scheuen, um sicherzustellen, dass die genannten Museen
-und Einrichtungen die in Absatz iii) dargelegten Grundsätze beachten;
+
 6
 
 Schutz des archäologischen Erbes
 
+b.
 v)
 
 0.440.5
 
+keine Mühe zu scheuen, um sicherzustellen, dass die genannten Museen
+und Einrichtungen die in Absatz iii) dargelegten Grundsätze beachten;
+
 soweit wie möglich durch bildungspolitische Massnahmen, Aufklärung,
-Wachsamkeit und Zusammenarbeit die Übertragung von Elementen des
-archäologischen Erbes zu unterbinden, die aus unüberwachten Funden oder
+Wachsamkeit und Zusammenarbeit die Übertragung von Elementen des archäologischen Erbes zu unterbinden, die aus unüberwachten Funden oder
 unerlaubten Ausgrabungen stammen oder bei amtlichen Ausgrabungen entwendet wurden.
 
 Art. 11
@@ -320,30 +322,28 @@ Fachleuten auf dem Gebiet der Erhaltung des archäologischen Erbes, einschliessl
 Art. 13
 Für die Zwecke dieses (revidierten) Übereinkommens wird ein vom Ministerkomitee
 des Europarates nach Artikel 17 der Satzung des Europarates6 eingesetzter Sachverständigenausschuss die Anwendung des (revidierten) Übereinkommens überwachen und insbesondere:
+i)
 
 6
-
-i)
 
 dem Ministerkomitee des Europarates regelmässig über den Stand der in den
 Vertragsstaaten des (revidierten) Übereinkommens verfolgten Politik zum
 Schutz des archäologischen Erbes und über die Anwendung der in dem (revidierten) Übereinkommen niedergelegten Grundsätze berichten;
-
-ii)
-
-dem Ministerkomitee des Europarates Massnahmen zur Durchführung des
-(revidierten) Übereinkommens vorschlagen, darunter auch mehrseitige Tätigkeiten, eine Revision oder Änderung des (revidierten) Übereinkommens
 
 SR 0.192.030
 
 7
 
 0.440.5
+ii)
 
 Kunst, Kultur
 
+dem Ministerkomitee des Europarates Massnahmen zur Durchführung des
+(revidierten) Übereinkommens vorschlagen, darunter auch mehrseitige Tätigkeiten, eine Revision oder Änderung des (revidierten) Übereinkommens
 und die Information der Öffentlichkeit über den Zweck des (revidierten)
 Übereinkommens;
+
 iii) dem Ministerkomitee des Europarates Empfehlungen hinsichtlich der Einladung an Nichtmitgliedstaaten des Europarates zum Beitritt zu dem (revidierten) Übereinkommen unterbreiten.
 
 Schlussbestimmungen
@@ -365,23 +365,21 @@ den Absätzen 1 und 2 ihre Zustimmung ausgedrückt haben, durch das (revidierte)
 Hinterlegung seiner Ratifikations-, Annahme- oder Genehmigungsurkunde erklären,
 dass er das Übereinkommen vom 6. Mai 1969 bis zum Inkrafttreten dieses (revidierten) Übereinkommens anwenden wird.
 5) Für jeden Unterzeichnerstaat, der später seine Zustimmung ausdrückt, durch dieses (revidierte) Übereinkommen gebunden zu sein, tritt es sechs Monate nach Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde in Kraft.
-Art. 15
-1) Nach Inkrafttreten dieses (revidierten) Übereinkommens kann das Ministerkomitee des Europarates durch einen mit der in Artikel 20 Buchstabe d der Satzung des
-Europarates8 vorgesehenen Mehrheit und mit einhelliger Zustimmung der Vertreter
-der Vertragsstaaten, die Anspruch auf einen Sitz im Komitee haben, gefassten
+
 7
-8
 
 8
 
-AS 1970 1227. 1996 2785
-SR 0.192.030
+[AS 1970 1227. AS 1996 2785]
 
 Schutz des archäologischen Erbes
 
 0.440.5
 
-Beschluss jeden Staat, der nicht Mitglied des Rates ist, und die Europäische Wirtschaftsgemeinschaft einladen, dem (revidierten) Übereinkommen beizutreten.
+Art. 15
+1) Nach Inkrafttreten dieses (revidierten) Übereinkommens kann das Ministerkomitee des Europarates durch einen mit der in Artikel 20 Buchstabe d der Satzung des
+Europarates8 vorgesehenen Mehrheit und mit einhelliger Zustimmung der Vertreter
+der Vertragsstaaten, die Anspruch auf einen Sitz im Komitee haben, gefassten Beschluss jeden Staat, der nicht Mitglied des Rates ist, und die Europäische Wirtschaftsgemeinschaft einladen, dem (revidierten) Übereinkommen beizutreten.
 2) Für jeden beitretenden Staat oder für die Europäische Wirtschaftsgemeinschaft,
 falls sie beitritt, tritt dieses (revidierte) Übereinkommen sechs Monate nach Hinterlegung der Beitrittsurkunde beim Generalsekretär des Europarates in Kraft.
 Art. 16
@@ -401,6 +399,17 @@ Art. 18
 Der Generalsekretär des Europarates notifiziert den Mitgliedstaaten des Europarates,
 den anderen Staaten, die Vertragsparteien des Europäischen Kulturabkommens sind,
 sowie jedem Staat und der Europäischen Wirtschaftsgemeinschaft, die diesem Übereinkommen beigetreten sind oder eingeladen wurden, dem (revidierten) Übereinkommen beizutreten,
+
+8
+
+SR 0.192.030
+
+9
+
+0.440.5
+
+Kunst, Kultur
+
 i)
 
 jede Unterzeichnung;
@@ -413,13 +422,6 @@ iii) jeden Zeitpunkt des Inkrafttretens dieses (revidierten) Übereinkommens
 nach den Artikeln 14, 15 und 16;
 iv) jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem (revidierten) Übereinkommen.
-
-9
-
-0.440.5
-
-Kunst, Kultur
-
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses (revidierte) Übereinkommen unterschrieben.
 Geschehen zu Valletta am 16. Januar 1992 in englischer und französischer Sprache,
 wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
@@ -434,7 +436,7 @@ eingeladen werden, beglaubigte Abschriften.
 
 Schutz des archäologischen Erbes
 
-Geltungsbereich am 5. Januar 20069
+Geltungsbereich am 17. August 20109
 Vertragsstaaten
 
 Ratifikation
@@ -442,6 +444,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Albanien
 Andorra
 Armenien
 Aserbaidschan
@@ -452,6 +455,7 @@ Estland
 Finnland
 Frankreich
 Georgien
+Griechenland
 Heiliger Stuhl
 Irland
 Kroatien
@@ -459,25 +463,27 @@ Lettland
 Liechtenstein
 Litauen
 Malta
+Mazedonien
 Moldau
 Monaco
+Niederlandeb
+Niederländische Antillen
 Norwegen
 Polen
 Portugal
 Rumänien
 Schweden
 Schweiz
+Serbien
 Slowakei
 Slowenien
 Tschechische Republik
 Türkei
 Ukraine
 Ungarn
-Vereinigtes Königreich
-Insel Man
-Jersey
-Zypern
 
+19. Februar
+2008
 26. Juni
 1998
 17. Dezember 2004
@@ -494,6 +500,8 @@ Zypern
 1995
 13. April
 2000
+10. Juli
+2006
 7. Mai
 1999
 18. März
@@ -506,9 +514,15 @@ Zypern
 1996
 7. Dezember 1999
 24. November 1994
+6. Februar
+2006
 21. Dezember 2001
 21. Oktober
 1998
+11. Juni
+2007
+11. Juni
+2007
 20. September 1995
 30. Januar
 1996
@@ -519,6 +533,7 @@ Zypern
 1995
 27. März
 1996
+14. September 2009
 31. Oktober
 2000
 7. Mai
@@ -530,12 +545,9 @@ Zypern
 2004
 9. Februar
 1993
-19. September 2000
-19. September 2000
-19. September 2000
-26. April
-2000
 
+20. August
+2008
 27. Dezember 1998
 18. Juni
 2005
@@ -554,6 +566,8 @@ Zypern
 1996
 14. Oktober
 2000
+11. Januar
+2007
 8. November 1999
 19. September 1997
 7. Februar
@@ -566,10 +580,14 @@ Zypern
 2000
 25. Mai
 1995
+7. August
+2006
 22. Juni
 2002
 22. April
 1999
+12. Dezember 2007
+12. Dezember 2007
 21. März
 1996
 31. Juli
@@ -581,6 +599,8 @@ Zypern
 12. April
 1996
 28. September 1996
+15. März
+2010
 1. Mai
 2001
 8. November 1999
@@ -591,28 +611,51 @@ Zypern
 2004
 25. Mai
 1995
-20. März
-2001
-20. März
-2001
-20. März
-2001
-27. Oktober
-2000
-
-a
-
-Das Übereink. gilt nicht für die Färöer-Inseln und Grönland.
 
 9
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+AS 1996 2973, 2003 2427, 2006 789 und 2010 3855. Eine aktualisierte Fassung des
+Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 11
 
 0.440.5
 
+Kunst, Kultur
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vereinigtes Königreich
+Insel Man
+Jersey
+Zypern
+
+19. September 2000
+19. September 2000
+19. September 2000
+26. April
+2000
+
+20. März
+20. März
+20. März
+27. Oktober
+
+a
+b
+
 12
 
-Kunst, Kultur
+Das Übereink. gilt nicht für die Färöer-Inseln und Grönland.
+Für das Königreich in Europa.
+
+2001
+2001
+2001
+2000
