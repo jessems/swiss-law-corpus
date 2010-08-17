@@ -4,8 +4,8 @@ sr: "0.814.502.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/692_688_712"
 title: "Übereinkommen Nr. 115 vom 22. Juni 1960 über den Schutz der Arbeitnehmer vor ionisierenden Strahlen (mit Empfehlungen)"
 lang: "de"
-version: "2004-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/692_688_712/20041019/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-692_688_712-20041019-de-pdf-a.pdf"
+version: "2010-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/692_688_712/20100818/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-692_688_712-20100818-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Dezember 19612
 Schweizerische Ratifikationsurkunde hinterlegt am 29. Mai 1963
 In Kraft getreten für die Schweiz am 29. Mai 1964
 
-(Stand am 12. April 2005)
+(Stand am 18. August 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -59,9 +59,8 @@ AS 1963 691
 
 Schutz des ökologischen Gleichgewichts
 
-2. Dieses Übereinkommen gilt weder für diejenigen radioaktiven Stoffe in
-umschlossener oder offener Form noch für diejenigen ionisierende Strahlen erzeugenden Geräte, welche auf Grund der geringfügigen Dosen ionisierender Strahlen,
-die von ihnen empfangen werden können, nach einer der in Artikel 1 vorgesehenen
+2. Dieses Übereinkommen gilt weder für diejenigen radioaktiven Stoffe in umschlossener oder offener Form noch für diejenigen ionisierende Strahlen erzeugenden Geräte, welche auf Grund der geringfügigen Dosen ionisierender Strahlen, die
+von ihnen empfangen werden können, nach einer der in Artikel 1 vorgesehenen
 Methoden zur Durchführung des Übereinkommens von seiner Anwendung ausgenommen werden.
 Art. 3
 1. Nach dem jeweiligen Stand der Erkenntnisse sind alle geeigneten Massnahmen
@@ -80,13 +79,11 @@ den Bestimmungen des Übereinkommens zu entsprechen;
 b.
 
 hat das betreffende Mitglied die von ihm vor der Ratifikation des Übereinkommens getroffenen Massnahmen so bald als möglich abzuändern, damit
-sie dessen Bestimmungen entsprechen, und in gleicher Weise die Abänderung anderer Massnahmen zu fördern, die im Zeitpunkt der Ratifikation
-bestehen;
+sie dessen Bestimmungen entsprechen, und in gleicher Weise die Abänderung anderer Massnahmen zu fördern, die im Zeitpunkt der Ratifikation bestehen;
 
 c.
 
-hat das betreffende Mitglied dem Generaldirektor des Internationalen
-Arbeitsamtes bei der Ratifikation des Übereinkommens eine Erklärung zu
+hat das betreffende Mitglied dem Generaldirektor des Internationalen Arbeitsamtes bei der Ratifikation des Übereinkommens eine Erklärung zu
 übermitteln, in der es angibt, in welcher Weise und auf welche Kategorien
 von Arbeitnehmern die Bestimmungen des Übereinkommens Anwendung
 finden, und in seinen Berichten über die Durchführung des Übereinkommens
@@ -166,8 +163,7 @@ Nach einer der in Artikel 1 dieses Übereinkommens vorgesehenen Durchführungsme
 des Grades der Strahleneinwirkung unverzüglich folgende Massnahmen zu veranlassen sind:
 a.
 
-der Arbeitnehmer hat sich einer geeigneten ärztlichen Untersuchung zu
-unterziehen;
+der Arbeitnehmer hat sich einer geeigneten ärztlichen Untersuchung zu unterziehen;
 
 b.
 
@@ -298,11 +294,9 @@ werden. Bei der Durchführung der Empfehlung sollte die zuständige Stelle Vertr
 der Arbeitgeber und der Arbeitnehmer anhören.
 2. (1) Diese Empfehlung gilt für alle Tätigkeiten, bei denen Arbeitnehmer bei ihrer
 Arbeit ionisierenden Strahlen ausgesetzt werden.
-(2) Diese Empfehlung gilt weder für diejenigen radioaktiven Stoffe in
-umschlossener oder offener Form noch für diejenigen ionisierende Strahlen
-erzeugenden Geräte, welche auf Grund der geringfügigen Dosen ionisierender Strahlen, die von ihnen empfangen werden können, nach einer der in
-Absatz 1 vorgesehenen Methoden zur Durchführung der Empfehlung von
-ihrer Anwendung ausgenommen werden.
+(2) Diese Empfehlung gilt weder für diejenigen radioaktiven Stoffe in umschlossener oder offener Form noch für diejenigen ionisierende Strahlen erzeugenden Geräte, welche auf Grund der geringfügigen Dosen ionisierender
+Strahlen, die von ihnen empfangen werden können, nach einer der in Absatz
+1 vorgesehenen Methoden zur Durchführung der Empfehlung von ihrer Anwendung ausgenommen werden.
 3. Zum Zweck der Durchführung von Artikel 3 Absatz 2 des Übereinkommens über
 den Strahlenschutz, 1960, sollte jedes Mitglied die von der Internationalen Kommission für Strahlenschutz von Zeit zu Zeit herausgegebenen Empfehlungen und die
 von den anderen zuständigen Organisationen angenommenen Normen berücksichtigen.
@@ -312,15 +306,16 @@ vorgesehenen Werte sollten unter Berücksichtigung der von Zeit zu Zeit von der
 Internationalen Kommission für Strahlenschutz empfohlenen entsprechenden Werte
 festgesetzt werden. Ferner sollten die höchstzulässigen Konzentrationen von radioaktiven Stoffen in Luft und Wasser, die in den Körper gelangen können, auf der
 Grundlage dieser Werte festgesetzt werden.
-5. Alle zweckdienlichen Massnahmen des kollektiven und persönlichen Schutzes
-sollten getroffen werden, damit die in Artikel 6, 7 und 8 des Übereinkommens über
-den Strahlenschutz, 1960, bezeichneten höchstzulässigen Werte und die oben in
+
 7
 
 0.814.502.1
 
 Schutz des ökologischen Gleichgewichts
 
+5. Alle zweckdienlichen Massnahmen des kollektiven und persönlichen Schutzes
+sollten getroffen werden, damit die in Artikel 6, 7 und 8 des Übereinkommens über
+den Strahlenschutz, 1960, bezeichneten höchstzulässigen Werte und die oben in
 Absatz 4 bezeichneten höchstzulässigen Konzentrationen von radioaktiven Stoffen
 in Luft und Wasser, die in den Körper gelangen können, nicht überschritten werden.
 III. Sachkundige Person
@@ -340,32 +335,29 @@ sollten sie überprüft werden, bevor sie verwendet werden sowie nach jeder
 Änderung der Verwendungsweise, der Ausrüstung oder der Abschirmung.
 (3) Jeder an diesen Schutzvorrichtungen und Schutzgeräten festgestellte Mangel
 sollte unverzüglich behoben werden; nötigenfalls sollte die Anlage, zu der
-sie gehören, unverzüglich bis zur Behebung des Mangels ausser Betrieb
-gesetzt werden.
+sie gehören, unverzüglich bis zur Behebung des Mangels ausser Betrieb gesetzt werden.
 (4) Die zuständige Stelle sollte vorschreiben, dass die Hauptbestandteile der
 Schutzausrüstung und insbesondere die Strahlenmessgeräte in geeigneter
 Weise und in regelmässigen Zeitabständen überprüft werden.
 9. (1) Arbeiten mit offenen radioaktiven Stoffen sollten mit aller durch ihre Toxizität gebotenen Vorsicht ausgeführt werden.
-(2) Die anzuwendenden Methoden sollten so gewählt werden, dass die Möglichkeit eines Eindringens radioaktiver Stoffe in den Körper sowie die
-Gefahr einer radioaktiven Kontaminierung auf ein Mindestmass beschränkt
+(2) Die anzuwendenden Methoden sollten so gewählt werden, dass die Möglichkeit eines Eindringens radioaktiver Stoffe in den Körper sowie die Gefahr einer radioaktiven Kontaminierung auf ein Mindestmass beschränkt
 werden.
 10. Vorsorgliche Massnahmen sollten getroffen werden, damit
+a.
 
 8
-
-a.
 
 jede Undichtigkeit oder jeder Bruch eines umschlossenen radioaktiven Stoffes, welche die Gefahr einer radioaktiven Kontaminierung mit sich bringen
 können, so rasch als möglich entdeckt werden;
 
+Schutz der Arbeitnehmer vor ionisierenden Strahlen
+
 b.
+
+0.814.502.1
 
 sofortige Massnahmen gegen die Ausbreitung der radioaktiven Kontaminierung und andere Sicherheitsmassnahmen, einschliesslich von Massnahmen
 zur Dekontaminierung, ergriffen werden, wenn nötig unter sofortiger Mitarbeit aller beteiligten Stellen.
-
-Schutz der Arbeitnehmer vor ionisierenden Strahlen
-
-0.814.502.1
 
 11. Die radioaktiven Stoffe, bei denen die Möglichkeit besteht, dass Arbeitnehmer
 ionisierenden Strahlen ausgesetzt werden, und die Orte, an denen dies geschehen
@@ -401,15 +393,18 @@ Filmen, Dosimetern oder anderen geeigneten Vorrichtungen erfolgen.
 (3) Im Falle einer Bestrahlung von innen sollte, wenn Gründe für die Annahme
 vorliegen, dass sie den höchstzulässigen Werten nahe kommen kann oder sie
 überschritten hat, diese Überwachung die Ermittlung einschliessen
-a. der radioaktiven Kontaminierung,
-b. wenn möglich der Menge der im Körper vorhandenen radioaktiven
-Stoffe.
 
 9
 
 0.814.502.1
+a.
+b.
 
 Schutz des ökologischen Gleichgewichts
+
+der radioaktiven Kontaminierung,
+wenn möglich der Menge der im Körper vorhandenen radioaktiven
+Stoffe.
 
 (4) Ausser der Messung der Ganzkörperbestrahlung sollte die Überwachung
 auch die Bestimmung der Teilbestrahlung ermöglichen, die für den Organismus am schädlichsten ist.
@@ -437,11 +432,6 @@ Arbeit erhalten hat, damit die kumulierten Dosen im Hinblick auf seine Beschäft
 27. Erscheint es auf Grund eines ärztlichen Gutachtens im Sinne von Artikel 14 des
 Übereinkommens über den Strahlenschutz, 1960, als nicht ratsam, dass ein Arbeitnehmer bei seiner normalen Beschäftigung weiterhin ionisierenden Strahlen ausgesetzt wird, so sollten alle zumutbaren Anstrengungen unternommen werden, um
 diesem Arbeitnehmer eine andere geeignete Beschäftigung zuzuweisen.
-VII. Aufsicht und Anzeigepflicht
-28. Den in Artikel 15 des Übereinkommens über den Strahlenschutz, 1960,
-bezeichneten Aufsichtsdiensten sollte eine ausreichende Anzahl von Personen angehören oder jederzeit zur Verfügung stehen, die mit den Gefahren der ionisierenden
-Strahlen vollständig vertraut und befähigt sind, in Strahlenschutzfragen Rat zu
-erteilen.
 
 10
 
@@ -449,12 +439,15 @@ Schutz der Arbeitnehmer vor ionisierenden Strahlen
 
 0.814.502.1
 
+VII. Aufsicht und Anzeigepflicht
+28. Den in Artikel 15 des Übereinkommens über den Strahlenschutz, 1960, bezeichneten Aufsichtsdiensten sollte eine ausreichende Anzahl von Personen angehören oder jederzeit zur Verfügung stehen, die mit den Gefahren der ionisierenden
+Strahlen vollständig vertraut und befähigt sind, in Strahlenschutzfragen Rat zu
+erteilen.
 29. (1) Vertreter dieser Aufsichtsdienste sollten befugt sein, Massnahmen zur Behebung der festgestellten Mängel einer Betriebsanlage, eines Gerätes oder der
 Arbeitsverfahren zu veranlassen, die sie mit gutem Grund als eine Bedrohung der Gesundheit oder der Sicherheit der Arbeitnehmer durch ionisierende Strahlen erachten.
 (2) Um solche Massnahmen veranlassen zu können, sollten die Vertreter der
-Aufsichtsdienste befugt sein, vorbehaltlich jedes etwaigen gesetzlichen
-Berufungsrechtes an eine Gerichts- oder Verwaltungsbehörde, anzuordnen
-oder anordnen zu lassen, dass
+Aufsichtsdienste befugt sein, vorbehaltlich jedes etwaigen gesetzlichen Berufungsrechtes an eine Gerichts- oder Verwaltungsbehörde, anzuordnen oder
+anordnen zu lassen, dass
 a. jene Änderungen an den Anlagen innerhalb einer bestimmten Frist ausgeführt werden, die zur genauen Einhaltung der Vorschriften über den
 Schutz der Gesundheit und die Sicherheit der Arbeitnehmer notwendig
 sind;
@@ -498,8 +491,7 @@ Zusammenarbeit zwischen den Staatsorganen und den Arbeitgeber- und Arbeitnehmerv
 eine Frage, die den fünften Gegenstand ihrer Tagesordnung bildet, und
 dabei bestimmt, dass diese Anträge die Form einer Empfehlung erhalten sollen.
 Die Konferenz nimmt heute, am 20. Juni 1960, die folgende Empfehlung an, die als
-Empfehlung betreffend die Beratung in einzelnen Wirtschaftszweigen und im
-gesamtstaatlichen Rahmen, 1960, bezeichnet wird.
+Empfehlung betreffend die Beratung in einzelnen Wirtschaftszweigen und im gesamtstaatlichen Rahmen, 1960, bezeichnet wird.
 1. (1) Den innerstaatlichen Verhältnissen entsprechende Massnahmen sollten
 getroffen werden zur Förderung einer wirksamen Beratung und Zusammenarbeit in einzelnen Wirtschaftszweigen und im gesamtstaatlichen Rahmen
 zwischen den Staatsorganen und den Arbeitgeber- und Arbeitnehmerverbänden sowie zwischen diesen Verbänden zu den in Absatz 4 und 5 bezeichneten Zwecken und in anderen von den Parteien allenfalls bestimmten Angelegenheiten gemeinsamen Interesses.
@@ -552,9 +544,9 @@ Arbeitnehmerverbände in geeigneter Weise um ihre Meinung, ihren Rat und
 ihre Mitarbeit in Angelegenheiten wie den folgenden ersuchen:
 i) Vorbereitung und Durchführung von Rechtsvorschriften, die die Interessen dieser Verbände berühren;
 ii) Errichtung und Tätigkeit innerstaatlicher Stellen, die für Fragen wie die
-Organisation des Arbeitsmarktes, die berufliche Ausbildung und
-Umschulung, den Arbeitsschutz, die Unfallverhütung und Arbeitshygiene, die Produktivität, die soziale Sicherheit und die Wohlfahrt
-zuständig sind;
+Organisation des Arbeitsmarktes, die berufliche Ausbildung und Umschulung, den Arbeitsschutz, die Unfallverhütung und Arbeitshygiene,
+die Produktivität, die soziale Sicherheit und die Wohlfahrt zuständig
+sind;
 iii) Ausarbeitung und Durchführung von Plänen für die wirtschaftliche und
 soziale Entwicklung.
 
@@ -564,14 +556,13 @@ soziale Entwicklung.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 19. Oktober 2004
+Geltungsbereich am 18. August 20104
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Argentinien
@@ -609,12 +600,8 @@ Japan
 Kirgisistan
 Lettland
 Libanon
+Luxemburg
 Mexiko
-Nicaragua
-Niederlande
-Norwegen
-Paraguay
-Polen
 
 18. März
 1964
@@ -687,16 +674,10 @@ Polen
 8. März
 1993
 6. Dezember 1977
+8. April
+2008
 19. Oktober
 1983
-1. Oktober
-1981
-29. November 1966
-17. Juni
-1961
-10. Juli
-1967
-23. Dezember 1964
 
 1. Juli
 1997
@@ -736,31 +717,35 @@ Polen
 8. März
 1994
 6. Dezember 1978
+8. April
+2009
 19. Oktober
 1984
-1. Oktober
-1982
-29. November 1967
-17. Juni
-1962
-10. Juli
-1968
-23. Dezember 1965
+
+4
 
 14
 
-Schutz der Arbeitnehmer vor ionisierenden Strahlen
+AS 1973 1688, 1975 2504, 1982 1817, 1985 888, 2005 1735 und 2010 3859.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.814.502.1
+
+Schutz der Arbeitnehmer vor ionisierenden Strahlen
 
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Nicaragua
+Niederlande
+Norwegen
+Paraguay
+Polen
 Portugal
 Russland
 Schweden
@@ -780,6 +765,14 @@ Bermudas
 Guernsey
 Jersey
 
+1. Oktober
+1981
+29. November 1966
+17. Juni
+1961
+10. Juli
+1967
+23. Dezember 1964
 17. März
 1994
 22. September 1967
@@ -811,6 +804,14 @@ Jersey
 1967
 11. Dezember 1964
 
+1. Oktober
+1982
+29. November 1967
+17. Juni
+1962
+10. Juli
+1968
+23. Dezember 1965
 17. März
 1995
 22. September 1968
