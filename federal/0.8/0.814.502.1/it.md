@@ -4,8 +4,8 @@ sr: "0.814.502.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/692_688_712"
 title: "Convenzione n. 115 del 22 giugno 1960 concernente la protezione dei lavoratori contro le radiazioni ionizzanti (con raccomandazioni)"
 lang: "it"
-version: "2004-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/692_688_712/20041019/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-692_688_712-20041019-it-pdf-a.pdf"
+version: "2010-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/692_688_712/20100818/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-692_688_712-20100818-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 4 dicembre 19612
 Ratificata dalla Svizzera con strumento depositato il 29 maggio 1963
 Entrata in vigore per la Svizzera il 29 maggio 1964
 
-(Stato 12 aprile 2005)
+(Stato 18 agosto 2010)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -104,7 +104,7 @@ radiazioni ionizzanti, e tutti gli interessati eviteranno di esporvisi inutilmen
 
 2
 
-Protezione contro le radiazioni ionizzanti – Conv.
+Protezione contro le radiazioni ionizzanti. Conv.
 
 0.814.502.1
 
@@ -175,8 +175,7 @@ nelle quali il lavoratore lavora;
 
 d.
 
-il datore di lavoro deve prendere tutte le misure correttive necessarie in
-conformità degli accertamenti tecnici e dei consigli medici.
+il datore di lavoro deve prendere tutte le misure correttive necessarie in conformità degli accertamenti tecnici e dei consigli medici.
 
 Art. 14
 Nessun lavoratore può, contro il parere del perito medico, essere addetto o attendere
@@ -197,7 +196,7 @@ ratificazione di almeno due Membri.
 
 4
 
-Protezione contro le radiazioni ionizzanti – Conv.
+Protezione contro le radiazioni ionizzanti. Conv.
 
 0.814.502.1
 
@@ -229,11 +228,9 @@ giorno la questione della revisione totale o parziale della medesima.
 Art. 22
 1. Nel caso in cui la Conferenza adottasse una nuova convenzione che riveda totalmente o parzialmente la presente e qualora la nuova convenzione non disponga
 altrimenti:
-a.
 
 3
 
-la ratificazione, da parte di un Membro, della nuova convenzione di revisione implicherebbe di pieno diritto – nonostante l’articolo 18 – la disdetta
 RS 0.120
 
 5
@@ -242,23 +239,25 @@ RS 0.120
 
 Protezione dell’equilibrio ecologico
 
+a.
+
+la ratificazione, da parte di un Membro, della nuova convenzione di revisione implicherebbe di pieno diritto – nonostante l’articolo 18 – la disdetta
 immediata della presente, a condizione che la nuova convenzione sia entrata
 in vigore;
+
 b.
 
-a contare dall’entrata in vigore della nuova convenzione di revisione, la
-presente cesserebbe d’essere aperta alla ratificazione dei Membri.
+a contare dall’entrata in vigore della nuova convenzione di revisione, la presente cesserebbe d’essere aperta alla ratificazione dei Membri.
 
 2. La presente convenzione rimarrebbe in ogni caso in vigore nella sua forma e
-contenuto per quei Membri che l’hanno ratificata e non ratificassero la nuova
-convenzione di revisione.
+contenuto per quei Membri che l’hanno ratificata e non ratificassero la nuova convenzione di revisione.
 Art. 23
 I testi francese e inglese della presente convenzione fanno parimente fede.
 (Seguono le firme)
 
 6
 
-Protezione contro le radiazioni ionizzanti – Conv.
+Protezione contro le radiazioni ionizzanti. Conv.
 
 0.814.502.1
 
@@ -293,8 +292,7 @@ secondo tali valori.
 5. Tutte le misure utili di protezione collettiva od individuale dovrebbero essere
 applicate affinché non siano superati i valori massimi ammissibili specificati negli
 articoli 6, 7 e 8 della convenzione sulla protezione contro le radiazioni, 1960, né
-siano sorpassate per l’aria e l’acqua suscettive di penetrare nell’organismo le
-concentrazioni ammissibili designate nel numero 4.
+siano sorpassate per l’aria e l’acqua suscettive di penetrare nell’organismo le concentrazioni ammissibili designate nel numero 4.
 
 7
 
@@ -343,7 +341,7 @@ riconoscibili.
 
 8
 
-Protezione contro le radiazioni ionizzanti – Conv.
+Protezione contro le radiazioni ionizzanti. Conv.
 
 0.814.502.1
 
@@ -353,8 +351,7 @@ radioattività, ermeticamente chiuse o no, che essa impiega o conserva.
 sull’utilizzazione di queste sostanze, compilato nel modo da essa stabilito.
 (2) Se dette sostanze non vengono utilizzate, la conservazione dovrebbe avvenire secondo le modalità stabilite dall’autorità competente.
 14. Non dovrebbe esser fatto alcun trasferimento di sostanze radioattive ad altri
-datori di lavoro o ad altre imprese, senza la notificazione che fosse richiesta
-dall’autorità competente.
+datori di lavoro o ad altre imprese, senza la notificazione che fosse richiesta dall’autorità competente.
 15. (1) Chiunque abbia motivo di credere che una sostanza radioattiva sia stata
 perduta, smarrita, rubata o danneggiata, dovrebbe avvertire immediatamente
 la persona competente, menzionata nel numero 6 oppure, se ciò non è possibile, un’altra persona responsabile che possa avvertirla quanto prima.
@@ -420,7 +417,7 @@ b. siano prese misure immediatamente esecutive se l’imminenza del pericolo per
 
 10
 
-Protezione contro le radiazioni ionizzanti – Conv.
+Protezione contro le radiazioni ionizzanti. Conv.
 
 0.814.502.1
 
@@ -432,8 +429,10 @@ stabilite, della fornitura di dette fonti;
 b. la notificazione all’autorità competente, secondo le modalità da essa
 stabilite, delle informazioni concernenti la natura degli apparecchi e
 delle istallazioni e delle misure previste per assicurare la protezione
-contro le radiazioni ionizzanti, prima di intraprendere, per la prima volta, dei lavori comportanti l’esposizione dei lavoratori a radiazioni ionizzanti o di procedere a ampliamenti e modifiche importanti di apparecchi
-e istallazioni che emanano radiazioni ionizzanti o assicurano la radioprotezione.
+contro le radiazioni ionizzanti, prima di intraprendere, per la prima
+volta, dei lavori comportanti l’esposizione dei lavoratori a radiazioni
+ionizzanti o di procedere a ampliamenti e modifiche importanti di apparecchi e istallazioni che emanano radiazioni ionizzanti o assicurano la
+radioprotezione.
 31. Il datore di lavoro dovrebbe pure avvertire l’autorità competente, secondo le
 modalità da essa stabilite, della cessazione definitiva dei lavori comportanti l’esposizione dei lavoratori a radiazioni ionizzanti.
 VIII. Collaborazione tra datori di lavoro e lavoratori
@@ -487,10 +486,9 @@ soluzioni approvate da ambo le parti;
 b. fare in modo che le pubbliche autorità competenti sollecitino il parere, i
 consigli e la collaborazione delle organizzazioni dei datori di lavoro e
 dei lavoratori circa:
-(i) la preparazione e l’applicazione delle prescrizioni legali che
-toccano i loro interessi;
-(ii) la creazione e l’attività d’organi nazionali come quelli che si occupano dell’organizzazione dell’impiego, della formazione e del riadattamento professionali, della protezione dei lavoratori,
-dell’igiene e sicurezza industriale, della produttività, della sicurezza sociale e del benessere;
+(i) la preparazione e l’applicazione delle prescrizioni legali che toccano i loro interessi;
+(ii) la creazione e l’attività d’organi nazionali come quelli che si occupano dell’organizzazione dell’impiego, della formazione e del riadattamento professionali, della protezione dei lavoratori, dell’igiene e sicurezza industriale, della produttività, della sicurezza
+sociale e del benessere;
 (iii) l’elaborazione e l’applicazione dei piani di sviluppo economico e
 sociale.
 
@@ -498,16 +496,14 @@ sociale.
 
 0.814.502.1
 
-Protezione contro le radiazioni ionizzanti – Conv.
+Protezione contro le radiazioni ionizzanti. Conv.
 
-Campo d'applicazione il 19 ottobre 2004
+Campo d'applicazione il 18 agosto 20104
 Stati partecipanti
 
 Ratifica
 Dichiarazione di
 successione (S)
-
-Entrata in vigore
 
 Argentina
 Azerbaigian
@@ -516,6 +512,7 @@ Belarus
 Belgio
 Belize
 Brasile
+Ceca, Repubblica
 Cile*
 Cina
 Hong Konga
@@ -545,12 +542,8 @@ Italia
 Kirghizistan
 Lettonia
 Libano
+Lussemburgo
 Messico
-Nicaragua
-Norvegia
-Paesi Bassi
-Paraguay
-Polonia
 
 15 giugno
 19 maggio
@@ -559,6 +552,7 @@ Polonia
 2 luglio
 15 dicembre
 5 settembre
+1° gennaio
 14 ottobre
 
 1978
@@ -568,6 +562,7 @@ Polonia
 1965
 1983 S
 1966
+1993 S
 1994
 
 15 giugno
@@ -577,6 +572,7 @@ Polonia
 2 luglio
 15 dicembre
 5 settembre
+1° gennaio
 14 ottobre
 
 1979
@@ -586,6 +582,7 @@ Polonia
 1966
 1983
 1967
+1993
 1995
 
 6 giugno
@@ -615,12 +612,8 @@ Polonia
 31 marzo
 8 marzo
 6 dicembre
+8 aprile
 19 ottobre
-1° ottobre
-17 giugno
-29 novembre
-10 luglio
-23 dicembre
 
 1997
 1999
@@ -649,12 +642,8 @@ Polonia
 1992 S
 1993
 1977
+2008
 1983
-1981
-1961
-1966
-1967
-1964
 
 1° luglio
 20 dicembre
@@ -683,12 +672,8 @@ Polonia
 31 marzo
 8 marzo
 6 dicembre
+8 aprile
 19 ottobre
-1° ottobre
-17 giugno
-29 novembre
-10 luglio
-23 dicembre
 
 1997
 1999
@@ -717,12 +702,17 @@ Polonia
 1992
 1994
 1978
+2009
 1984
-1982
-1962
-1967
-1968
-1965
+
+4
+
+Entrata in vigore
+
+RU 1973 1688, 1975 2504, 1982 1817, 1985 888, 2005 1735 e 2010 3859.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 13
 
 0.814.502.1
@@ -735,12 +725,16 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Nicaragua
+Norvegia
+Paesi Bassi
+Paraguay
+Polonia
 Portogallo
 Regno Unito
 Bermuda
 Guernesey
 Jersey
-Repubblica Ceca
 Russia
 Siria
 Slovacchia
@@ -754,12 +748,16 @@ Ucraina
 Ungheria
 Uruguay
 
+1° ottobre
+17 giugno
+29 novembre
+10 luglio
+23 dicembre
 17 marzo
 9 marzo
 17 settembre
 7 giugno
 11 dicembre
-1° gennaio
 22 settembre
 15 gennaio
 1° gennaio
@@ -773,14 +771,26 @@ Uruguay
 8 giugno
 22 settembre
 
+*
+a
+
+b
+c
+
+14
+
 Entrata in vigore
 
+1981
+1961
+1966
+1967
+1964
 1994
 1962
 1964
 1967
 1964
-1993 S
 1967
 1964
 1993 S
@@ -794,12 +804,16 @@ Entrata in vigore
 1968
 1992
 
+1° ottobre
+17 giugno
+29 novembre
+10 luglio
+23 dicembre
 17 marzo
 9 marzo
 17 settembre
 7 giugno
 11 dicembre
-1° gennaio
 22 settembre
 15 gennaio
 1° gennaio
@@ -813,12 +827,16 @@ Entrata in vigore
 8 giugno
 22 settembre
 
+1982
+1962
+1967
+1968
+1965
 1995
 1963
 1964
 1967
 1964
-1993
 1968
 1965
 1993
@@ -836,14 +854,14 @@ Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
 essere ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
 Trattati internazionali, 3003 Berna.
-a Dal 10 gen. al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
-una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 6 giugno, la Conv. è applicabile anche alla RAS Hong Kong dal
-1° lug. 1997.
-b Applicabile senza modifica.
-c Dal 13 set. al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione
+Dal 10 gen. al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 6 giu., la Conv. è applicabile anche alla RAS Hong
+Kong dal 1° lug. 1997.
+Applicabile senza modifica.
+Dal 13 set. al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione
 d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione
-amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 lug. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
-*
-
-14
+amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 13 lug. 1999, la Conv. è applicabile anche alla RAS Macao dal
+20 dic. 1999.

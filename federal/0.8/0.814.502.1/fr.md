@@ -4,8 +4,8 @@ sr: "0.814.502.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/692_688_712"
 title: "Convention n<sup>o</sup> 115 du 22 juin 1960 concernant la protection des travailleurs contre les radiations ionisantes (avec recommandations)"
 lang: "fr"
-version: "2004-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/692_688_712/20041019/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-692_688_712-20041019-fr-pdf-a.pdf"
+version: "2010-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/692_688_712/20100818/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-692_688_712-20100818-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,21 +13,22 @@ Texte original
 
 0.814.502.1
 
-Convention (no 115) concernant la protection
+Convention no 115 concernant la protection
 des travailleurs contre les radiations ionisantes
 Adoptée à Genève le 22 juin 1960
 Approuvée par l’Assemblée fédérale le 4 décembre 19611
 Instrument de ratification déposé par la Suisse le 29 mai 1963
 Entrée en vigueur pour la Suisse le 29 mai 1964
 
-(Etat le 12 avril 2005)
+(Etat le 18 août 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
 Travail, et s’y étant réunie le 1er juin 1960, en sa quarante-quatrième session;
 Après avoir décidé d’adopter diverses propositions relatives à la protection des travailleurs contre les radiations ionisantes, question qui constitue le quatrième point à
 l’ordre du jour de la session;
-Après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
+Après avoir décidé que ces propositions prendraient la forme d’une convention
+internationale,
 adopte, ce vingt-deuxième jour de juin mil neuf cent soixante, la convention
 ci-après, qui sera dénommée Convention sur la protection contre les radiations,
 1960:
@@ -35,7 +36,11 @@ ci-après, qui sera dénommée Convention sur la protection contre les radiation
 Partie I.
 Dispositions générales
 Art. 1
-Tout membre de l’Organisation internationale du Travail qui ratifie la présente convention s’engage à l’appliquer par voie de législation, par voie de recueils de directives pratiques ou par d’autres mesures appropriées. En donnant effet aux dispositions de la convention, l’autorité compétente consultera des représentants des employeurs et des travailleurs.
+Tout membre de l’Organisation internationale du Travail qui ratifie la présente
+convention s’engage à l’appliquer par voie de législation, par voie de recueils de
+directives pratiques ou par d’autres mesures appropriées. En donnant effet aux
+dispositions de la convention, l’autorité compétente consultera des représentants des
+employeurs et des travailleurs.
 Art. 2
 1. La présente convention s’applique à toutes les activités entraînant l’exposition de
 travailleurs à des radiations ionisantes au cours de leur travail.
@@ -56,8 +61,8 @@ doses de radiations ionisantes pouvant être reçues de leur fait, seront exempt
 son application selon l’une des méthodes donnant effet à la convention prévues à
 l’art. 1.
 Art. 3
-1. A la lumière de l’évolution des connaissances toutes les mesures appropriées seront prises pour assurer une protection efficace des travailleurs contre les radiations
-ionisantes, du point de vue de leur santé et de leur sécurité.
+1. A la lumière de l’évolution des connaissances toutes les mesures appropriées
+seront prises pour assurer une protection efficace des travailleurs contre les radiations ionisantes, du point de vue de leur santé et de leur sécurité.
 2. A cet effet, les règles et mesures nécessaires seront adoptées et les informations
 essentielles pour l’obtention d’une protection efficace seront mises à disposition.
 3. Pour qu’une telle protection efficace soit assurée:
@@ -95,7 +100,7 @@ Les activités visées à l’art. 2 doivent être organisées et exécutées de
 
 2
 
-La protection des travailleurs contre les radiations ionisantes – conv.
+Protection des travailleurs contre les radiations ionisantes
 
 0.814.502.1
 
@@ -181,14 +186,15 @@ qu’une inspection adéquate est assurée.
 
 4
 
-La protection des travailleurs contre les radiations ionisantes – conv.
+Protection des travailleurs contre les radiations ionisantes
 
 0.814.502.1
 
 Partie III.
 Dispositions finales
 Art. 16
-Les ratifications formelles de la présente convention seront communiquées au Directeur général du Bureau international du Travail et par lui enregistrées.
+Les ratifications formelles de la présente convention seront communiquées au
+Directeur général du Bureau international du Travail et par lui enregistrées.
 Art. 17
 1. La présente convention ne liera que les Membres de l’Organisation internationale
 du Travail dont la ratification aura été enregistrée par le Directeur général.
@@ -198,8 +204,9 @@ auront été enregistrées par le Directeur général.
 après la date où sa ratification aura été enregistrée.
 Art. 18
 1. Tout Membre ayant ratifié la présente convention peut la dénoncer à l’expiration
-d’une période de cinq années après la date de la mise en vigueur initiale de la convention, par un acte communiqué au Directeur général du Bureau international du
-Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
+d’une période de cinq années après la date de la mise en vigueur initiale de la
+convention, par un acte communiqué au Directeur général du Bureau international
+du Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
 avoir été enregistrée.
 2. Tout membre ayant ratifié la présente convention qui, dans le délai d’une année
 après l’expiration de la période de cinq années mentionnée au paragraphe précédent,
@@ -231,13 +238,14 @@ Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bure
 de la présente convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la
 Conférence la question de sa revision totale ou partielle.
 Art. 22
-1. Au cas où la Conférence adopterait une nouvelle convention portant révision totale ou partielle de la présente convention, et à moins que la nouvelle convention ne
-dispose autrement:
+1. Au cas où la Conférence adopterait une nouvelle convention portant révision
+totale ou partielle de la présente convention, et à moins que la nouvelle convention
+ne dispose autrement:
 a.
 
 La ratification par un Membre de la nouvelle convention portant révision
-entraînerait de plein droit, nonobstant l’art. 18 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention
-portant révision soit entrée en vigueur;
+entraînerait de plein droit, nonobstant l’art. 18 ci-dessus, dénonciation
+immédiate de la présente convention, sous réserve que la nouvelle convention portant révision soit entrée en vigueur;
 
 b.
 
@@ -245,8 +253,8 @@ A partir de la date de l’entrée en vigueur de la nouvelle convention portant
 révision, la présente convention cesserait d’être ouverte à la ratification des
 Membres.
 
-2. La présente convention demeurerait en tout cas en vigueur dans sa forme et teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention
-portant révision.
+2. La présente convention demeurerait en tout cas en vigueur dans sa forme et
+teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention portant révision.
 Art. 23
 Les versions française et anglaise du texte de la présente convention font également
 foi.
@@ -258,7 +266,7 @@ foi.
 
 RS 0.120
 
-La protection des travailleurs contre les radiations ionisantes – conv.
+Protection des travailleurs contre les radiations ionisantes
 
 0.814.502.1
 
@@ -292,8 +300,10 @@ protection contre les radiations et des normes adoptées par les autres organisa
 compétentes.
 II. Niveau maximaux admissibles
 4. Les niveaux prévus aux art. 6, 7 et 8 de la convention sur la protection contre les
-radiations, 1960, devraient être fixés, compte tenu des valeurs correspondantes recommandées de temps à autre par la Commission internationale de protection contre
-les radiations. En outre, les concentrations maximales admissibles de substances radioactives dans l’air et dans l’eau susceptibles de pénétrer dans l’organisme devraient être fixées sur la base desdits niveaux.
+radiations, 1960, devraient être fixés, compte tenu des valeurs correspondantes
+recommandées de temps à autre par la Commission internationale de protection
+contre les radiations. En outre, les concentrations maximales admissibles de substances radioactives dans l’air et dans l’eau susceptibles de pénétrer dans l’organisme
+devraient être fixées sur la base desdits niveaux.
 
 7
 
@@ -339,7 +349,7 @@ Pour détecter aussi rapidement que possible tout défaut d’étanchéité ou t
 rupture de source scellée de substances radioactives, susceptible d’entraîner
 un risque de contamination radioactive;
 
-La protection des travailleurs contre les radiations ionisantes – conv.
+Protection des travailleurs contre les radiations ionisantes
 
 b.
 
@@ -353,8 +363,10 @@ décontamination, avec, lorsque cela est nécessaire, la collaboration immédiat
 ionisantes et les lieux dans lesquels une telle exposition peut se produire ou dans
 lesquels des travailleurs peuvent être exposés à une contamination radioactive
 devraient faire l’objet, dans les cas appropriés, d’une signalisation facilement reconnaissable.
-12. Toutes les sources, scellées ou non, de substances radioactives, utilisées ou conservées par l’entreprise, devraient être convenablement enregistrées.
-13.(1) L’autorité compétente devrait prescrire à tout employeur ou entreprise utilisant ou détenant des substances radioactives de faire rapport, selon les modalités fixées par elle, sur l’utilisation desdites substances.
+12. Toutes les sources, scellées ou non, de substances radioactives, utilisées ou
+conservées par l’entreprise, devraient être convenablement enregistrées.
+13.(1) L’autorité compétente devrait prescrire à tout employeur ou entreprise utilisant ou détenant des substances radioactives de faire rapport, selon les
+modalités fixées par elle, sur l’utilisation desdites substances.
 (2) Si lesdites substances ne sont pas utilisées, elles devraient être conservées
 suivant les modalités fixées par l’autorité compétente.
 14. Aucune substance radioactive ne devrait être cédée à un autre employeur ou à
@@ -369,7 +381,8 @@ personne responsable qui en aviserait celle-ci aussitôt que possible.
 16. En raison des problèmes médicaux particuliers posés par l’emploi, dans les travaux sous radiations, des femmes en âge de concevoir, toutes précautions devraient
 être prises pour s’assurer qu’elles ne sont pas exposées à des risques de forte irradiation.
 V. Contrôle de l’irradiation
-17. (1) Un contrôle approprié des travailleurs et des lieux de travail devrait être effectué afin de mesurer l’exposition des travailleurs à des radiations ionisantes et à des substances radioactives, en vue de vérifier que les niveaux
+17. (1) Un contrôle approprié des travailleurs et des lieux de travail devrait être
+effectué afin de mesurer l’exposition des travailleurs à des radiations ionisantes et à des substances radioactives, en vue de vérifier que les niveaux
 fixés sont respectés.
 (2) Dans le cas d’irradiation externe, le contrôle devrait s’exercer à l’aide de
 films, de dosimètres ou d’autres moyens appropriés.
@@ -416,12 +429,13 @@ autre emploi convenable.
 VII. Inspection et notification
 28. Les services d’inspection désignés à l’art. 15 de la convention sur la protection
 contre les radiations, 1960, devraient se composer ou pouvoir aisément disposer
-d’un nombre suffisant de personnes parfaitement au courant des risques dus aux radiations ionisantes et aptes à faire fonction de conseiller en matière de protection
+d’un nombre suffisant de personnes parfaitement au courant des risques dus aux
+radiations ionisantes et aptes à faire fonction de conseiller en matière de protection
 contre les radiations ionisantes.
 
 10
 
-La protection des travailleurs contre les radiations ionisantes – conv.
+Protection des travailleurs contre les radiations ionisantes
 
 0.814.502.1
 
@@ -454,7 +468,8 @@ fixées par elle, de la cessation définitive des travaux impliquant une exposit
 travailleurs à des radiations ionisantes.
 VIII. Collaboration entre employeurs et travailleurs
 32. Tous efforts devraient être faits par les employeurs et par les travailleurs en vue
-d’une collaboration aussi étroite que possible pour l’application des mesures de protection contre les radiations ionisantes.
+d’une collaboration aussi étroite que possible pour l’application des mesures de
+protection contre les radiations ionisantes.
 
 11
 
@@ -474,7 +489,8 @@ travailleurs aux échelons industriel et national, question qui constitue le cin
 point à l’ordre du jour de la session;
 Après avoir décidé que ces propositions prendraient la forme d’une recommandation,
 adopte, ce vingtième jour de juin mil neuf cent soixante, la recommandation
-ci-après, qui sera dénommée Recommandation sur la consultation aux échelons industriel et national, 1960:
+ci-après, qui sera dénommée Recommandation sur la consultation aux échelons
+industriel et national, 1960:
 1. (1) Des mesures appropriées aux conditions nationales devraient être prises en
 vue de promouvoir aux échelons industriel et national une consultation et
 une collaboration efficaces entre les autorités publiques et les organisations
@@ -506,11 +522,12 @@ Soit par une quelconque combinaison de ces méthodes.
 
 4. Cette consultation et cette collaboration devraient avoir pour objectif général de
 promouvoir une mutuelle compréhension et de bonnes relations entre les autorités
-publiques et les organisations d’employeurs et de travailleurs, ainsi qu’entre ces organisations, en vue de développer l’économie en général, ou certaines de ses branches, d’améliorer les conditions de travail et d’élever les niveaux de vie.
+publiques et les organisations d’employeurs et de travailleurs, ainsi qu’entre ces
+organisations, en vue de développer l’économie en général, ou certaines de ses branches, d’améliorer les conditions de travail et d’élever les niveaux de vie.
 
 12
 
-La protection des travailleurs contre les radiations ionisantes – conv.
+Protection des travailleurs contre les radiations ionisantes
 
 0.814.502.1
 
@@ -524,11 +541,14 @@ mesure du possible, à des solutions acceptées de part et d’autre;
 b.
 
 A faire en sorte que les autorité publiques compétentes sollicitent dé façon
-appropriée les vues, les conseils et le concours des organisations d’employeurs et de travailleurs dans des domaines tels que:
+appropriée les vues, les conseils et le concours des organisations
+d’employeurs et de travailleurs dans des domaines tels que:
 (i) la préparation et la mise en œuvre de la législation touchant leurs intérêts;
 (ii) la création et le fonctionnement d’organismes nationaux tels que ceux
 qui s’occupent de l’organisation de l’emploi, de la formation et de la
-réadaptation professionnelles, de la protection des travailleurs, de l’hygiène et de la sécurité industrielles, de la productivité, de la sécurité sociale et du bien-être;
+réadaptation professionnelles, de la protection des travailleurs, de
+l’hygiène et de la sécurité industrielles, de la productivité, de la sécurité
+sociale et du bien-être;
 (iii) l’élaboration et la mise en oeuvre des plans de développement économique et social.
 
 13
@@ -537,7 +557,7 @@ réadaptation professionnelles, de la protection des travailleurs, de l’hygiè
 
 Protection de l’équilibre écologique
 
-Champ d’application le 19 octobre 2004
+Champ d’application le 18 août 20103
 Etats parties
 
 Ratification
@@ -582,10 +602,7 @@ Japon
 Kirghizistan
 Lettonie
 Liban
-Mexique
-Nicaragua
-Norvège
-Paraguay
+Luxembourg
 
 26 septembre
 15 juin
@@ -655,10 +672,7 @@ Paraguay
 31 mars
 8 mars
 6 décembre
-19 octobre
-1er octobre
-17 juin
-10 juillet
+8 avril
 
 1997
 1999
@@ -688,10 +702,7 @@ Paraguay
 1992 S
 1993
 1977
-1983
-1981
-1961
-1967
+2008
 
 1er juillet
 20 décembre
@@ -721,10 +732,7 @@ Paraguay
 31 mars
 8 mars
 6 décembre
-19 octobre
-1er octobre
-17 juin
-10 juillet
+8 avril
 
 1997
 1999
@@ -754,16 +762,21 @@ Paraguay
 1992
 1994
 1978
-1984
-1982
-1962
-1968
+2009
+
+3
 
 14
 
 Entrée en vigueur
 
-La protection des travailleurs contre les radiations ionisantes – conv.
+RO 1973 1688, 1975 2504, 1982 1817, 1985 888, 2005 1735 et 2010 3859.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+0.814.502.1
+
+Protection des travailleurs contre les radiations ionisantes
 
 Etats parties
 
@@ -771,6 +784,10 @@ Ratification
 Déclaration de
 succession (S)
 
+Mexique
+Nicaragua
+Norvège
+Paraguay
 Pays-Bas
 Pologne
 Portugal
@@ -790,6 +807,10 @@ Turquie
 Ukraine
 Uruguay
 
+19 octobre
+1er octobre
+17 juin
+10 juillet
 29 novembre
 23 décembre
 17 mars
@@ -809,10 +830,19 @@ Uruguay
 19 juin
 22 septembre
 
-0.814.502.1
+*
+
+a
+
+b
+c
 
 Entrée en vigueur
 
+1983
+1981
+1961
+1967
 1966
 1964
 1994
@@ -832,6 +862,10 @@ Entrée en vigueur
 1968
 1992
 
+19 octobre
+1er octobre
+17 juin
+10 juillet
 29 novembre
 23 décembre
 17 mars
@@ -851,6 +885,10 @@ Entrée en vigueur
 19 juin
 22 septembre
 
+1984
+1982
+1962
+1968
 1967
 1965
 1995
@@ -870,22 +908,20 @@ Entrée en vigueur
 1969
 1993
 
-*
-
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être obtenus à la Direction du droit international public (DDIP),
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-a Du 10 janv. 1966 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
+Du 10 janv. 1966 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention
 est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-b Applicable sans modification.
-c Du 13 sept. 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base
+Applicable sans modification.
+Du 13 sept. 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base
 d'une déclaration d'extension territoriale du Portugal. A partir du 20 déc. 1999, Macao
-est devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 13 juillet 1999, la Convention est également
+est devenue une Région administrative spéciale (RAS) de la République populaire de
+Chine. En vertu de la déclaration chinoise du 13 juillet 1999, la Convention est également
 applicable à la RAS Macao à partir du 20 déc. 1999.
 
 15
