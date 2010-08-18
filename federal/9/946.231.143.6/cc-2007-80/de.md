@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/80"
 title: "Verordnung vom 14. Februar 2007 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2010-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20100623/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20100623-de-pdf-a.pdf"
+version: "2010-08-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20100819/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20100819-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ Islamischen Republik Iran
 
 946.231.143.6
 
-vom 14. Februar 2007 (Stand am 23. Juni 2010)
+vom 14. Februar 2007 (Stand am 19. August 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
-in Ausführung der Resolutionen 1737 (2006), 1747 (2007) und 1803 (2008)2 des
-Sicherheitsrates der Vereinten Nationen,3
+in Ausführung der Resolutionen 1737 (2006), 1747 (2007), 1803 (2008) und 1929
+(2010)2 des Sicherheitsrates der Vereinten Nationen (UNO-Sicherheitsrates),3
 verordnet:
 
 1. Abschnitt: Zwangsmassnahmen
@@ -29,37 +29,39 @@ Art. 1
 Verbot der Lieferung und der Beschaffung von Gütern im Bereich
 Kernwaffen und Trägersysteme
 
-1 Die Lieferung, der Verkauf und die Durchfuhr von Gütern, einschliesslich Techno-
+1 Die Lieferung, der Verkauf, die Ausfuhr und die Durchfuhr von Gütern, ein-
 
-logien und Software, nach Anhang 1 nach der Islamischen Republik Iran sind verboten.
+schliesslich Technologien und Software, nach Anhang 1 nach der Islamischen
+Republik Iran sind verboten.4
 2 Die Beschaffung von Gütern, einschliesslich Technologien und Software, nach
 
 Anhang 2 aus der Islamischen Republik Iran ist verboten.
-3 Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleis-
+3 Dienstleistungen jeder Art, einschliesslich Finanzdienstleistungen, Vermittlungs-
 
-tungen, Vermittlungsdienste und technische Beratung, die Gewährung von Finanzmitteln und die Tätigung von Investitionen im Zusammenhang mit der Lieferung,
-dem Verkauf, der Durchfuhr, der Herstellung oder der Verwendung von Gütern nach
-Absatz 1 sind verboten.
+diensten und technischer Beratung, die Gewährung von Finanzmitteln sowie Investitionen im Zusammenhang mit der Lieferung, dem Verkauf, der Ausfuhr, der
+Durchfuhr, der Entwicklung, der Herstellung oder der Verwendung von Gütern nach
+Anhang 1 sind verboten.5
 4 Das Verbot nach Absatz 3 gilt auch im Zusammenhang mit sonstigen Gütern, die
 
 ganz oder teilweise für die Aktivitäten der Islamischen Republik Iran im Bereich der
 Anreicherung von Uran, der Wiederaufarbeitung von Kernbrennstoffen, des Schweren Wassers oder der Entwicklung von Trägersystemen für Kernwaffen bestimmt
 sind oder bestimmt sein könnten.
-5 Das Staatssekretariat für Wirtschaft (SECO) kann im Verfahren nach Artikel 16
-
-der Güterkontrollverordnung vom 25. Juni 19974 (GKV) sowie in Übereinstimmung
-mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen von den Verboten der Absätze 1, 3 und 4 gewähren.
 
 AS 2007 403
 1
 SR 946.231
 2
-S/RES/1737 (2006), S/RES/1747 (2007) und S/RES/1803 (2008); abrufbar unter
-folgender Internetadresse der UNO: www.un.org/documents/scres.htm
+S/RES/1737 (2006), S/RES/1747 (2007), S/RES/1803 (2008) und S/RES/1929 (2010);
+abrufbar unter folgender Internetadresse der UNO: www.un.org/documents/scres.htm
 3
-Fassung gemäss Ziff. I der V vom 23. April 2008 (AS 2008 1821).
+Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 19. Aug. 2010
+(AS 2010 3569).
 4
-SR 946.202.1
+Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 19. Aug. 2010
+(AS 2010 3569).
+5
+Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 19. Aug. 2010
+(AS 2010 3569).
 
 1
 
@@ -67,17 +69,104 @@ SR 946.202.1
 
 Aussenhandel
 
+5 Das Staatssekretariat für Wirtschaft (SECO) kann im Verfahren nach Artikel 16
+
+der Güterkontrollverordnung vom 25. Juni 19976 (GKV) sowie in Übereinstimmung
+mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen von den Verboten der Absätze 1, 3 und 4 gewähren.
 6 Vorbehalten bleiben die Bestimmungen des Güterkontrollgesetzes vom 13. De-
 
-zember 19965 und des Kriegsmaterialgesetzes vom 13. Dezember 19966.
-Art. 1a7
+zember 19967 und des Kriegsmaterialgesetzes vom 13. Dezember 19968.
+Art. 1a9
 
-Verbot der Beschaffung von Rüstungsgütern und
+Verbot der Lieferung und Beschaffung von Rüstungsgütern und
 verwandtem Material
 
-Die Beschaffung, die Einfuhr, die Durchfuhr und die Vermittlung von Rüstungsgütern jeder Art, einschliesslich Waffen und Munition, Militärfahrzeuge und
--ausrüstung, paramilitärische Ausrüstung sowie Zubehör und Ersatzteile dafür, aus
+1 Die Beschaffung, die Einfuhr, die Durchfuhr und die Vermittlung von Rüstungs-
+
+gütern jeder Art, einschliesslich Waffen und Munition, Militärfahrzeugen und
+-ausrüstung, paramilitärischer Ausrüstung sowie Zubehör und Ersatzteilen dafür, aus
 der Islamischen Republik Iran sind verboten.
+2 Die Lieferung, der Verkauf, die Ausfuhr und die Durchfuhr von Kampfpanzern,
+
+gepanzerten Kampffahrzeugen, grosskalibrigen Artilleriesystemen, Kampfflugzeugen, Angriffshelikoptern, Kriegsschiffen, Raketen und Raketensystemen sowie von
+Zubehör und Ersatzteilen dafür nach der Islamischen Republik Iran sind verboten.
+3 Die Bereitstellung von technischer Ausbildung, Finanzmitteln oder Finanzdienst-
+
+leistungen, Beratung, anderen Dienst- oder Hilfeleistungen im Zusammenhang mit
+der Lieferung, dem Verkauf, der Ausfuhr, der Durchfuhr, der Entwicklung, der
+Herstellung, dem Unterhalt oder der Verwendung von Gütern nach Absatz 2 sind
+verboten.
+Art. 1b10
+
+Beteiligungsverbot
+
+1 Es
+
+ist natürlichen Personen, Unternehmen und Organisationen nach Absatz 2
+verboten, Beteiligungen an Unternehmen zu erwerben, die:
+a.
+
+im Uranabbau tätig sind;
+
+b.
+
+Güter, einschliesslich Technologien und Software, gemäss Artikel 1 der
+Kernenergieverordnung vom 10. Dezember 200411 (KEV) und Anhang 2
+Teil 1 GKV12 entwickeln, herstellen oder verwenden;
+
+c.
+
+Güter, einschliesslich Technologien und Software, im Zusammenhang mit
+ballistischen Raketen, die Kernwaffen tragen können, entwickeln, herstellen
+oder verwenden.
+
+2 Das Beteiligungsverbot betrifft folgende natürlichen Personen, Unternehmen und
+
+Organisationen:
+6
+7
+8
+9
+10
+11
+12
+
+2
+
+SR 946.202.1
+SR 946.202
+SR 514.51
+Eingefügt durch Ziff. I der V vom 23. April 2008 (AS 2008 1821). Fassung gemäss Ziff. I
+der V vom 18. Aug. 2010, in Kraft seit 19. Aug. 2010 (AS 2010 3569).
+Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 19. Aug. 2010
+(AS 2010 3569).
+SR 732.11
+SR 946.202.1
+
+Massnahmen gegenüber der Islamischen Republik Iran
+
+946.231.143.6
+
+a.
+
+die Regierung der Islamischen Republik Iran;
+
+b.
+
+iranische Staatsangehörige und in der Islamischen Republik Iran eingetragene oder ihrer Hoheitsgewalt unterstehende Unternehmen und Organisationen;
+
+c.
+
+natürliche Personen, Unternehmen und Organisationen, die im Namen oder
+auf Anweisung von unter den Buchstaben a und b erwähnten natürlichen
+Personen, Unternehmen und Organisationen handeln;
+
+d.
+
+Unternehmen und Organisationen, die sich im Eigentum von unter den
+Buchstaben a und b erwähnten natürlichen Personen, Unternehmen und
+Organisationen befinden oder von diesen kontrolliert werden.
+
 Art. 2
 
 Sperrung von Geldern und wirtschaftlichen Ressourcen
@@ -102,13 +191,6 @@ Art. 3
 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
-
-5
-6
-7
-
-2
-
 a.
 
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
@@ -124,54 +206,50 @@ b.
 
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
 
-SR 946.202
-SR 514.51
-Eingefügt durch Ziff. I der V vom 23. April 2008 (AS 2008 1821).
-
-Massnahmen gegenüber der Islamischen Republik Iran
-
-946.231.143.6
-
 c.
 
 wirtschaftliche Ressourcen: Vermögenswerte jeder Art, unabhängig davon,
-ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach
-Buchstabe a;
+ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbe3
 
+946.231.143.6
+
+Aussenhandel
+
+sondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach
+Buchstabe a;
 d.
 
 Sperrung wirtschaftlicher Ressourcen: die Verhinderung ihrer Verwendung
 zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des
 Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
 
-Art. 3a8
+Art. 3a13
 
 Verbot der Erfüllung bestimmter Forderungen
 
-Es ist verboten, Forderungen der folgenden Personen, Unternehmen und Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen
-sind, dessen Durchführung direkt oder indirekt durch Massnahmen verhindert oder
-beeinträchtigt wurde, die vom UNO-Sicherheitsrat im Rahmen der Resolutionen
-1737 (2006), 1747 (2007) und 1803 (2008) beschlossen wurden:
+Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen und
+Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung direkt oder indirekt durch Massnahmen verhindert oder beeinträchtigt wurde, die vom UNO-Sicherheitsrat im Rahmen der
+Resolutionen 1737 (2006), 1747 (2007), 1803 (2008) und 1929 (2010) beschlossen
+wurden:
 a.
 
-die Regierung der Islamischen Republik Iran;
+der Regierung der Islamischen Republik Iran;
 
 b.
 
-natürliche Personen, Unternehmen und Organisationen in der Islamischen
-Republik Iran;
+von natürlichen Personen, Unternehmen und Organisationen in der Islamischen Republik Iran;
 
 c.
 
-natürliche Personen, Unternehmen und Organisationen nach den Anhängen 3 und 4;
+von natürlichen Personen, Unternehmen und Organisationen nach den
+Anhängen 3 und 4;
 
 d.
 
-natürliche Personen, Unternehmen und Organisationen, die im Auftrag oder
-zugunsten einer unter den Buchstaben a–c erwähnten Person, Unternehmung
-oder Organisation handeln.
+von natürlichen Personen, Unternehmen und Organisationen, die im Auftrag
+oder zugunsten von unter den Buchstaben a–c erwähnten Personen, Unternehmen oder Organisationen handeln.
 
-Art. 3b9
+Art. 3b14
 
 Ein- und Durchreiseverbot
 
@@ -187,33 +265,31 @@ Kontrolle und Vollzug
 
 1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1,
 
-1a, 2 und 3a. Es meldet dem zuständigen Komitee des UNO-Sicherheitsrates und
-der Internationalen Atomenergieorganisation die Lieferung von Gütern, einschliesslich Technologien und Software, in Übereinstimmung mit den Resolutionen 1737
-(2006) und 1803 (2008).10
+1a, 1b, 2 und 3a. Es meldet dem zuständigen Komitee des UNO-Sicherheitsrates
+und der Internationalen Atomenergieorganisation die Lieferung von Gütern, einschliesslich Technologien und Software, in Übereinstimmung mit den Resolutionen
+1737 (2006) und 1803 (2008).15
+13
+14
+15
 
-8
-9
-10
+4
 
+Eingefügt durch Ziff. I der V vom 23. April 2008 (AS 2008 1821). Fassung gemäss Ziff. I
+der V vom 18. Aug. 2010, in Kraft seit 19. Aug. 2010 (AS 2010 3569).
 Eingefügt durch Ziff. I der V vom 23. April 2008 (AS 2008 1821).
-Eingefügt durch Ziff. I der V vom 23. April 2008 (AS 2008 1821).
-Fassung gemäss Ziff. I der V vom 23. April 2008 (AS 2008 1821).
+Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 19. Aug. 2010
+(AS 2010 3569).
 
-3
+Massnahmen gegenüber der Islamischen Republik Iran
 
 946.231.143.6
 
-Aussenhandel
-
-1bis Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 3b.11
-2 Das EDA unterrichtet das zuständige Komitee des UNO-Sicherheitsrates, wenn
-
-natürliche Personen nach Anhang 3 in die Schweiz einreisen oder durch die Schweiz
-durchreisen.
+1bis Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 3b.16
+2 …17
 3 Das BFM erlässt die zum Vollzug von Absatz 2 erforderlichen Weisungen an die
 
 Grenzkontrollorgane, die Auslandvertretungen und die anderen im Ausland zur
-Visumausstellung ermächtigten Stellen.12
+Visumausstellung ermächtigten Stellen.18
 4 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 5 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
@@ -228,39 +304,41 @@ Meldepflichten
 lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
 nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 1bis Personen und Institutionen, die Gelder oder wirtschaftliche Ressourcen von
-Unternehmen nach Anhang 5 halten oder verwalten, müssen dies dem SECO unverzüglich melden.13
+Unternehmen nach Anhang 5 halten oder verwalten, müssen dies dem SECO unverzüglich melden.19
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
-der Gelder und wirtschaftlichen Ressourcen enthalten.14
+der Gelder und wirtschaftlichen Ressourcen enthalten.20
 Art. 6
 
 Strafbestimmungen
 
-1 Wer gegen Artikel 1, 1a, 2, 3a oder 3b verstösst, wird nach Artikel 9 EmbG be-
+1 Wer gegen Artikel 1, 1a, 1b, 2, 3a oder 3b verstösst, wird nach Artikel 9 EmbG
 
-straft.15
+bestraft.21
 2 Wer gegen Artikel 5 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-11
-12
-13
-14
-15
-
-4
+16
+17
+18
+19
+20
+21
 
 Eingefügt durch Ziff. I der V vom 23. April 2008 (AS 2008 1821).
+Aufgehoben durch Ziff. I der V vom 18. Aug. 2010, mit Wirkung seit 19. Aug. 2010
+(AS 2010 3569).
 Fassung gemäss Ziff. I der V vom 23. April 2008 (AS 2008 1821).
 Eingefügt durch Ziff. I der V vom 27. Aug. 2008, in Kraft seit 28. Aug. 2008
 (AS 2008 4101).
 Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 28. Aug. 2008
 (AS 2008 4101).
-Fassung gemäss Ziff. I der V vom 23. April 2008 (AS 2008 1821).
+Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 19. Aug. 2010
+(AS 2010 3569).
 
-Massnahmen gegenüber der Islamischen Republik Iran
+5
 
 946.231.143.6
 
@@ -268,34 +346,33 @@ Massnahmen gegenüber der Islamischen Republik Iran
 Art. 7
 Diese Verordnung tritt am 15. Februar 2007 in Kraft.
 
-5
-
-946.231.143.6
+6
 
 Aussenhandel
 
-Anhang 116
+Massnahmen gegenüber der Islamischen Republik Iran
+
+946.231.143.6
+Anhang 122
 (Art. 1 Abs. 1)
 
 Güter, einschliesslich Technologien und Software, die unter das
 Verbot nach Artikel 1 Absatz 1 fallen
 
-16
-17
+22
+23
 
-18
-19
-
-6
+24
+25
 
 1.
 
-Güter nach Anhang 2 Teil 1 GKV17. Ausgenommen sind Güter der Exportkontrollnummer 0A001, sofern sie ausschliesslich für Leichtwasserreaktoren
+Güter nach Anhang 2 Teil 1 GKV23. Ausgenommen sind Güter der Exportkontrollnummer 0A001, sofern sie ausschliesslich für Leichtwasserreaktoren
 bestimmt sind.
 
 2.
 
-Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 200418 (KEV). Ausgenommen ist niedrig angereichertes Uran in fertig
+Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 200424 (KEV). Ausgenommen ist niedrig angereichertes Uran in fertig
 gestellten Brennelementen für Leichtwasserreaktoren.
 
 3.
@@ -317,7 +394,7 @@ sind, die der Islamischen Republik Iran von der Internationalen Atomenergieorgan
 
 Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten
 Luftfahrzeugsystemen nach Ziffer 3 verwendet werden können und die von
-Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199819 (KMV) erfasst werden.
+Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199825 (KMV) erfasst werden.
 
 Fassung gemäss Ziff. II der V vom 23. April 2008 (AS 2008 1821).
 Anhang 2 GKV (SR 946.202.1) ist abrufbar unter folgender Internetadresse des SECO:
@@ -325,27 +402,32 @@ www.seco.admin.ch (> Themen > Aussenwirtschaft > Exportkontrollen > Industriepro
 SR 732.11
 SR 514.511
 
-Massnahmen gegenüber der Islamischen Republik Iran
+7
 
 946.231.143.6
+
+Aussenhandel
+
 Anhang 2
 (Art. 1 Abs. 2)
 
 Güter, einschliesslich Technologien und Software,
 die unter das Verbot nach Artikel 1 Absatz 2 fallen
 
-20
+26
 
-21
-22
+27
+28
+
+8
 
 1.
 
-Güter nach Anhang 2 Teil 1 GKV20.
+Güter nach Anhang 2 Teil 1 GKV26.
 
 2.
 
-Kernmaterialien nach Artikel 1 KEV21.
+Kernmaterialien nach Artikel 1 KEV27.
 
 3.
 
@@ -361,20 +443,17 @@ und 201–299.
 
 Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten
 Luftfahrzeugsystemen nach Ziffer 3 verwendet werden können und die von
-Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 KMV22 erfasst werden.
+Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 KMV28 erfasst werden.
 
 Anhang 2 GKV (SR 946.202.1) ist abrufbar unter folgender Internetadresse des SECO:
 www.seco.admin.ch (> Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten).
 SR 732.11
 SR 514.511
 
-7
+Massnahmen gegenüber der Islamischen Republik Iran
 
 946.231.143.6
-
-Aussenhandel
-
-Anhang 323
+Anhang 329
 (Art. 2 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen,
@@ -424,16 +503,16 @@ aka
 owned and controlled by the DIO
 Ammunition Industries Group (E.37.A.6.)
 
-23
-
-8
+29
 
 Fassung gemäss Ziff. I der V des EVD vom 18. Juni 2010, in Kraft seit 23. Juni 2010
 (AS 2010 2879).
 
-Massnahmen gegenüber der Islamischen Republik Iran
+9
 
 946.231.143.6
+
+Aussenhandel
 
 Referenznum- Name
 mer der UNO
@@ -504,16 +583,17 @@ Location: Pasdaran Ave, PO Box
 19585/777, Tehran, Iran
 E.29.I.4.
 
+10
+
 Doostan International
 Company (DICO)
 
 Doostan International Company supplies
 elements to Iran’s ballistic missile program.
-9
+
+Massnahmen gegenüber der Islamischen Republik Iran
 
 946.231.143.6
-
-Aussenhandel
 
 Referenznum- Name
 mer der UNO
@@ -584,14 +664,14 @@ Jalan Merdeka, 87000 WP Labuan,
 Malaysia; Business Registration Number
 LL06889 (Malaysia)
 
-10
+11
 
-Massnahmen gegenüber der Islamischen Republik Iran
+946.231.143.6
 
 Referenznum- Name
 mer der UNO
 
-946.231.143.6
+Aussenhandel
 
 Identifizierungsinformation
 
@@ -660,11 +740,9 @@ E.03.III.7. Joza Industrial Co.
 AIO front-company, involved in the
 ballistic missile programme
 
-11
+12
 
-946.231.143.6
-
-Aussenhandel
+Massnahmen gegenüber der Islamischen Republik Iran
 
 Referenznum- Name
 mer der UNO
@@ -674,6 +752,8 @@ Identifizierungsinformation
 E.37.A.3. Kala-Electric
 
 Provider for PFEP Natanz
+
+946.231.143.6
 
 aka
 Kalaye Electric
@@ -737,11 +817,11 @@ M. Babaie Industries
 Location: P.O. Box 16535-76, Tehran,
 16548, Iran
 
-12
-
-Massnahmen gegenüber der Islamischen Republik Iran
+13
 
 946.231.143.6
+
+Aussenhandel
 
 Referenznum- Name
 mer der UNO
@@ -809,11 +889,11 @@ Rahkar Industries
 Location: Arak, Iran
 Rahkar Sanaye Company
 Rahkar Sanaye Novin
-13
+14
+
+Massnahmen gegenüber der Islamischen Republik Iran
 
 946.231.143.6
-
-Aussenhandel
 
 Referenznum- Name
 mer der UNO
@@ -891,14 +971,14 @@ Iran
 E.03.III.10. Pishgam (Pioneer) Energy
 Industries
 
-14
-
 Has participated in construction of the
 Uranium Conversion Facility at Esfahan
 
-Massnahmen gegenüber der Islamischen Republik Iran
+15
 
 946.231.143.6
+
+Aussenhandel
 
 Referenznum- Name
 mer der UNO
@@ -979,14 +1059,14 @@ Group (SHIG)
 
 Subordinate entity of AIO
 
+16
+
 Location: Damavand Tehran Highway,
 Tehran, Iran
 
-15
+Massnahmen gegenüber der Islamischen Republik Iran
 
 946.231.143.6
-
-Aussenhandel
 
 Referenznum- Name
 mer der UNO
@@ -1046,8 +1126,6 @@ Location: Pasdaran Avenue, PO Box
 
 E.03.III.12. TAMAS Company
 
-16
-
 Involved in enrichment-related activities.
 TAMAS is the overarching body, under
 which four subsidiaries have been
@@ -1056,9 +1134,11 @@ extraction to concentration and another
 in charge of uranium processing,
 enrichment and waste.
 
-Massnahmen gegenüber der Islamischen Republik Iran
+17
 
 946.231.143.6
+
+Aussenhandel
 
 Referenznum- Name
 mer der UNO
@@ -1148,13 +1228,13 @@ Asgarpour
 
 Behman
 
+18
+
 Operational Manager (Arak)
 
-17
+Massnahmen gegenüber der Islamischen Republik Iran
 
 946.231.143.6
-
-Aussenhandel
 
 Referenznum- Name
 mer der UNO
@@ -1284,11 +1364,11 @@ Seyyed Hussein AEOI (E.37.A.1.) official involved in
 the heavy water research reactor
 project at Arak
 
-18
-
-Massnahmen gegenüber der Islamischen Republik Iran
+19
 
 946.231.143.6
+
+Aussenhandel
 
 Referenznum- Name
 mer der UNO
@@ -1404,11 +1484,11 @@ Mohammad
 AEOI (E.37.A.1.) Vice President for
 Research & Development
 
-19
+20
+
+Massnahmen gegenüber der Islamischen Republik Iran
 
 946.231.143.6
-
-Aussenhandel
 
 Referenznum- Name
 mer der UNO
@@ -1538,12 +1618,9 @@ MohammadBaqer
 General, IRGC officer, Deputy
 Interior Minister for Security Affairs
 
-20
-
-Massnahmen gegenüber der Islamischen Republik Iran
+21
 
 946.231.143.6
-
 Abkürzungen:
 AEOI
 AIO
@@ -1559,6 +1636,8 @@ SBIG
 SHIG
 UCF
 aka
+
+22
 
 Atomic Energy Organisation of Iran
 Aerospace Industries Organisation
@@ -1576,13 +1655,12 @@ Shahid Hemmat Industrial Group
 Uranium Conversion Facility
 also known as
 
-21
-
-946.231.143.6
-
 Aussenhandel
 
-Anhang 424
+Massnahmen gegenüber der Islamischen Republik Iran
+
+946.231.143.6
+Anhang 430
 (Art. 3b Abs. 1)
 
 Natürliche Personen, gegen die sich die Massnahmen
@@ -1692,9 +1770,7 @@ I.47.C.8.
 
 Derakhshandeh Ahmad
 
-24
-
-22
+30
 
 Head of the AIO
 Chairman and Managing Director of
@@ -1706,9 +1782,11 @@ subordinates, including SHIG
 Eingefügt durch Ziff. III der V vom 23. April 2008 (AS 2008 1821). Fassung gemäss
 Ziff. I der V des EVD vom 18. Juni 2010, in Kraft seit 23. Juni 2010 (AS 2010 2879).
 
-Massnahmen gegenüber der Islamischen Republik Iran
+23
 
 946.231.143.6
+
+Aussenhandel
 
 Referenznum- Name
 mer der UNO
@@ -1828,11 +1906,11 @@ Technical Adviser to the AEOI
 (E.37.A.1.), in charge of managing
 the production of valves for centrifuges
 
-23
+24
+
+Massnahmen gegenüber der Islamischen Republik Iran
 
 946.231.143.6
-
-Aussenhandel
 
 Referenznum- Name
 mer der UNO
@@ -1950,14 +2028,14 @@ Safari
 
 Morteza
 
-24
-
 Rear Admiral, Commander of IRGC
 Navy
 
-Massnahmen gegenüber der Islamischen Republik Iran
+25
 
 946.231.143.6
+
+Aussenhandel
 
 Referenznum- Name
 mer der UNO
@@ -2040,6 +2118,8 @@ SBIG
 SHIG
 UCF
 
+26
+
 Atomic Energy Organisation of Iran
 Aerospace Industries Organisation
 Islamic Revolutionary Guard Corps
@@ -2050,13 +2130,10 @@ Shahid Bagheri Industrial Group
 Shahid Hemmat Industrial Group
 Uranium Conversion Facility
 
-25
+Massnahmen gegenüber der Islamischen Republik Iran
 
 946.231.143.6
-
-Aussenhandel
-
-Anhang 525
+Anhang 531
 (Art. 5 Abs. 1bis)
 
 Unternehmen, die der Meldepflicht nach Artikel 5 Absatz 1bis
@@ -2081,16 +2158,10 @@ worldwide, including Future Bank
 (Bahrain) and Arian Bank
 (Afghanistan)
 
-25
-
-26
+31
 
 Eingefügt durch Ziff. II der V vom 27. Aug. 2008, in Kraft seit 28. Aug. 2008
 (AS 2008 4101).
-
-Massnahmen gegenüber der Islamischen Republik Iran
-
-946.231.143.6
 
 27
 

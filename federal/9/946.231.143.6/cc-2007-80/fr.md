@@ -4,24 +4,24 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/80"
 title: "Ordonnance du 14 février 2007 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2010-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20100623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20100623-fr-pdf-a.pdf"
+version: "2010-08-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20100819/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20100819-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
 instituant des mesures à l’encontre de la
 République islamique d’Iran
-du 14 février 2007 (Etat le 23
+du 14 février 2007 (Etat le 19
 
 946.231.143.6
 
-juin 2010)
+août 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
-en exécution des résolutions 1737 (2006), 1747 (2007) et 1803 (2008)2 du Conseil
-de sécurité des Nations Unies,3
+en exécution des résolutions 1737 (2006), 1747 (2007), 1803 (2008) et 1929 (2010)2
+du Conseil de sécurité des Nations Unies,3
 arrête:
 
 Section 1
@@ -33,38 +33,38 @@ Art. 1
 Interdiction de fournir et d’acquérir des biens dans les domaines des
 armes nucléaires et des vecteurs
 
-1 La fourniture, la vente et le transit à destination de la République islamique d’Iran
+1 La fourniture, la vente, l’exportation et le transit des biens, y compris les techno-
 
-des biens, y compris les technologies et les logiciels, cités à l’annexe 1 sont interdits.
+logies et les logiciels, cités à l’annexe 1, à destination de la République islamique
+d’Iran sont interdits. 4
 2 L’acquisition en provenance de la République islamique d’Iran des biens, y com-
 
 pris les technologies et les logiciels, cités à l’annexe 2 est interdite.
-3 La fourniture de services de toutes sortes, y compris les services financiers, les
+3 Les services de toutes sortes, y compris les services financiers, les services de
 
-services de courtage et la formation technique, l’octroi de moyens financiers et la
-réalisation d’investissements liés à la livraison, à la vente, au transit, à la fabrication
-ou à l’utilisation des biens cités à l’al. 1 sont interdits.
+courtage et la formation technique, l’octroi de moyens financiers et les investissements liés à la livraison, à la vente, à l’exportation, au transit, au développement, à
+la fabrication ou à l’utilisation des biens cités à l’annexe 1 sont interdits. 5
 4 L’interdiction aux termes de l’al. 3 vaut également en relation avec les autres biens
 
 qui sont destinés ou pourraient l’être, en totalité ou partie, aux activités de la République islamique d’Iran dans les domaines de l’enrichissement de l’uranium, du
 retraitement de combustible nucléaire, de l’eau lourde ou du développement de
 vecteurs d’armes nucléaires.
-5 Dans le cadre de la procédure de l’art. 16 de l’ordonnance du 25 juin 1997 sur le
-
-contrôle des biens (OCB)4 et en conformité avec les décisions du Comité compétent
-du Conseil de sécurité de l’ONU, le Secrétariat d’Etat à l’économie (SECO) peut
-accorder des dérogations aux interdictions prévues aux al. 1, 3 et 4.
 
 RO 2007 403
 1
 RS 946.231
 2
-S/RES/1737 (2006), S/RES/1747 (2007) et S/RES/1803 (2008); accessibles sur le site de
-l’ONU à l’adresse: www.un.org/french/documents/scres.htm.
+S/RES/1737 (2006), S/RES/1747 (2007), S/RES/1803 (2008) et S/RES/1929 (2010);
+accessibles sur le site de l’ONU à l’adresse: www.un.org/french/documents/scres.htm.
 3
-Nouvelle teneur selon le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 19 août 2010
+(RO 2010 3569).
 4
-RS 946.202.1
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 19 août 2010
+(RO 2010 3569).
+5
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 19 août 2010
+(RO 2010 3569).
 
 1
 
@@ -72,18 +72,103 @@ RS 946.202.1
 
 Commerce extérieur
 
-6 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens5 et de la
+5 Dans le cadre de la procédure de l’art. 16 de l’ordonnance du 25 juin 1997 sur le
 
-loi fédérale du 13 décembre 1996 sur le matériel de guerre6 sont réservées.
-Art. 1a7
+contrôle des biens (OCB)6 et en conformité avec les décisions du Comité compétent
+du Conseil de sécurité de l’ONU, le Secrétariat d’Etat à l’économie (SECO) peut
+accorder des dérogations aux interdictions prévues aux al. 1, 3 et 4.
+6 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens7 et de la
 
-Interdiction d’acquérir des biens
+loi fédérale du 13 décembre 1996 sur le matériel de guerre8 sont réservées.
+Art. 1a9
+
+Interdiction de fournir et d’acquérir des biens
 d’équipement militaires et du matériel connexe
 
-L’acquisition, l’importation, le transit et le courtage en provenance de la République
-islamique d’Iran de biens d’équipement militaires de toute sorte, y compris d’armes
-et de munitions, de véhicules et d’équipement militaires, de matériels paramilitaires,
-de même que leurs accessoires et pièces de rechange, sont interdits.
+1 L’acquisition, l’importation, le transit et le courtage de biens d’équipement militai-
+
+res de toute sorte, y compris d’armes et de munitions, de véhicules et d’équipement
+militaires, de matériels paramilitaires, de même que leurs accessoires et pièces de
+rechange, en provenance de la République islamique d’Iran sont interdits.
+2 La fourniture, la vente, l’exportation et le transit de chars de combat, de véhicules
+
+blindés de combat, de systèmes d’artillerie de gros calibre, d’avions de combat,
+d’hélicoptères d’attaque, de navires de guerre, de missiles et lanceurs de missiles
+ainsi que de leurs accessoires et pièces de rechange, à destination de la République
+islamique d’Iran sont interdits.
+3 La
+
+fourniture de toute formation technique, ressources financières ou services
+financiers, conseils, autres services ou aide liés à la fourniture, à la vente, à
+l’exportation, au transit, au développement, à la fabrication, à l’entretien ou à
+l’utilisation des biens cités à l’al. 2 est interdite.
+Art. 1b10
+
+Interdiction de participation
+
+1 Il est interdit aux personnes physiques, entreprises et organisations mentionnées à
+
+l’al. 2 d’acquérir une participation dans une entreprise qui:
+a.
+
+est active dans l’extraction d’uranium;
+
+b.
+
+développe, produit ou utilise des biens, y compris les technologies et les
+logiciels, cités à l’art. 1 de l’ordonnance du 10 décembre 2004 sur l’énergie
+nucléaire (OENu)11 et à l’annexe 2, partie 1, OCB12;
+
+c.
+
+développe, produit ou utilise des biens, y compris les technologies et les
+logiciels, liés aux missiles balistiques pouvant emporter des armes nucléaires.
+
+2 L’interdiction de participation vise les personnes physiques, entreprises et organi-
+
+sations suivantes:
+6
+7
+8
+9
+10
+11
+12
+
+2
+
+RS 946.202.1
+RS 946.202
+RS 514.51
+Introduit par le ch. I de l’O du 23 avril 2008 (RO 2008 1821). Nouvelle teneur selon le
+ch. I de l’O du 18 août 2010, en vigueur depuis le 19 août 2010 (RO 2010 3569).
+Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 19 août 2010
+(RO 2010 3569).
+RS 732.11
+RS 946.202.1
+
+Mesures à l'encontre de la République d'Iran
+
+946.231.143.6
+
+a.
+
+le gouvernement de la République islamique d’Iran;
+
+b.
+
+les nationaux et les sociétés constituées en la République islamique d’Iran ou
+relevant de sa juridiction;
+
+c.
+
+les personnes physiques, entreprises et organisations agissant selon les instructions ou pour le compte des personnes physiques, entreprises et organisations visées aux let. a et b;
+
+d.
+
+les entreprises et organisations qui sont la propriété ou sous le contrôle des
+personnes physiques, entreprises et organisations visées aux let. a et b.
+
 Art. 2
 
 Gel des avoirs et des ressources économiques
@@ -105,13 +190,6 @@ Art. 3
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-
-5
-6
-7
-
-2
-
 a.
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
@@ -131,31 +209,28 @@ gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
 l’utilisation des avoirs, à l’exception des actions administratives normales
 effectuées par des instituts financiers;
 
-RS 946.202
-RS 514.51
-Introduit par le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
-
-Mesures à l'encontre de la République d'Iran
-
-946.231.143.6
-
 c.
 
 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
 
+3
+
+946.231.143.6
 d.
+
+Commerce extérieur
 
 gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
 que ce soit, y compris par leur vente, leur location ou leur hypothèque.
 
-Art. 3a8
+Art. 3a13
 
 Interdiction de satisfaire certaines créances
 
-1 Il est interdit de satisfaire les créances des personnes physiques, entreprises et
-
-entités suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont
-l’exécution a été empêchée ou affectée directement ou indirectement par des mesures imposées par le Conseil de sécurité des Nations Unies dans le cadre des résolutions 1737 (2006), 1747 (2007) ou 1803 (2008):
+Il est interdit de satisfaire les créances des personnes physiques, entreprises et organisations suivantes lorsque ces créances résultent d’un contrat ou d’une affaire dont
+l’exécution a été empêchée ou affectée directement ou indirectement par des
+mesures imposées par le Conseil de sécurité des Nations Unies dans le cadre des
+résolutions 1737 (2006), 1747 (2007), 1803 (2008) ou 1929 (2010): 14
 a.
 
 le gouvernement de la République islamique d’Iran;
@@ -173,7 +248,7 @@ d.
 
 les personnes physiques, entreprises et organisations agissant selon les instructions ou pour le compte des personnes physiques, entreprises et organisations visées aux let. a à c.
 
-Art. 3b9
+Art. 3b15
 
 Interdiction d’entrée en Suisse et de transit par la Suisse
 
@@ -185,18 +260,6 @@ citées à l’annexe 4.
 mité avec les décisions du comité compétent du Conseil de sécurité des Nations
 Unies.
 
-8
-9
-
-Introduit par le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
-Introduit par le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
-
-3
-
-946.231.143.6
-
-Commerce extérieur
-
 Section 2
 
 Exécution et dispositions pénales
@@ -205,20 +268,39 @@ Art. 4
 
 Contrôle et exécution
 
-1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1, 1a, 2
+1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1, 1a,
 
-et 3a. En conformité avec les résolutions 1737 (2006) et 1803 (2008), il notifie au
-Comité compétent du Conseil de sécurité de l’ONU et à l’Agence internationale de
-l’énergie atomique la fourniture des biens, y compris les technologies et les logiciels.10
+1b, 2 et 3a. En conformité avec les résolutions 1737 (2006) et 1803 (2008), il notifie
+au Comité compétent du Conseil de sécurité de l’ONU et à l’Agence internationale
+de l’énergie atomique la fourniture des biens, y compris les technologies et les
+logiciels. 16
+
+13
+14
+15
+16
+
+4
+
+Introduit par le ch. I de l’O du 23 avril 2008 (RO 2008 1821). Nouvelle teneur selon le
+ch. I de l’O du 18 août 2010, en vigueur depuis le 19 août 2010 (RO 2010 3569).
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 19 août 2010
+(RO 2010 3569).
+Introduit par le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 19 août 2010
+(RO 2010 3569).
+
+Mesures à l'encontre de la République d'Iran
+
+946.231.143.6
+
 1bis L’ODM surveille l’exécution de l’interdiction d’entrée et de transit prévue à
-l’art. 3b.11
-2 Le DFAE notifie au Comité compétent du Conseil de sécurité de l’ONU l’entrée en
-
-Suisse ou le transit par la Suisse des personnes physiques citées à l’annexe 3.
+l’art. 3b.17
+2 ... 18
 3 L’ODM édicte, à l’attention des organes de contrôle à la frontière, représentations
 
 à l’étranger et autres services à l’étranger habilités à délivrer des visas, les directives
-nécessaires à l’exécution de l’al. 2.12
+nécessaires à l’exécution de l’al. 2.19
 4 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 5 Sur instruction du SECO, les autorités compétentes prennent les mesures nécessai-
 
@@ -235,82 +317,80 @@ coup du gel des avoirs prévu à l’art. 2, al. 1, doivent les déclarer sans d
 SECO.
 1bis Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou des
 ressources économiques d’entreprises mentionnées à l’annexe 5 doivent les déclarer
-sans délai au SECO.13
+sans délai au SECO.20
 2 La déclaration doit mentionner le nom des bénéficiaires, l’objet et la valeur des
-avoirs et des ressources économiques.14
+avoirs et des ressources économiques.21
 
 Art. 6
 
 Dispositions pénales
 
-1 Quiconque viole les dispositions des art. 1, 1a, 2, 3a et 3b est puni conformément à
+1 Quiconque viole les dispositions des art. 1, 1a, 1b, 2, 3a et 3b est puni conformé-
 
-l’art. 9 LEmb.15
-10
-11
-12
-13
-14
-15
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
-Introduit par le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
-Nouvelle teneur selon le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
-Introduit par le ch. I de l’O du 27 août 2008, en vigueur depuis le 28 août 2008
-(RO 2008 4101).
-Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 28 août 2008
-(RO 2008 4101).
-Nouvelle teneur selon le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
-
-Mesures à l'encontre de la République d'Iran
-
-946.231.143.6
-
+ment à l’art. 9 LEmb. 22
 2 Quiconque viole les dispositions de l’art. 5 est puni conformément à l’art. 10
 LEmb.
 3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
 
 ordonner des saisies ou des confiscations.
 
+17
+18
+19
+20
+21
+22
+
+Introduit par le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
+Abrogé par le ch. I de l’O du 18 août 2010, avec effet au 19 août 2010 (RO 2010 3569).
+Nouvelle teneur selon le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
+Introduit par le ch. I de l’O du 27 août 2008, en vigueur depuis le 28 août 2008
+(RO 2008 4101).
+Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 28 août 2008
+(RO 2008 4101).
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 19 août 2010
+(RO 2010 3569).
+
+5
+
+946.231.143.6
+
 Section 3
+
+Commerce extérieur
 
 Entrée en vigueur
 
 Art. 7
 La présente ordonnance entre en vigueur le 15 février 2007.
 
-5
+6
+
+Mesures à l'encontre de la République d'Iran
 
 946.231.143.6
-
-Commerce extérieur
-
-Annexe 116
+Annexe 123
 (art. 1, al. 1)
 
 Biens, y compris les technologies et les logiciels, visés par
 les interdictions prévues à l’art. 1, al. 1
 
-16
-17
+23
+24
 
-18
-19
-
-6
+25
+26
 
 1.
 
-Les biens cités à l’annexe 2, partie 1, OCB17. Sont exclus les biens portant le
+Les biens cités à l’annexe 2, partie 1, OCB24. Sont exclus les biens portant le
 numéro de liste 0A001 pour autant qu’ils soient exclusivement destinés à des
 réacteurs à eau légère.
 
 2.
 
 Les matières nucléaires citées à l’art. 1 de l’ordonnance du 10 décembre
-2004 sur l’énergie nucléaire (OENu)18. Est exclu l’uranium faiblement enrichi incorporé à des assemblages d’éléments combustibles destinés à des
+2004 sur l’énergie nucléaire (OENu)25. Est exclu l’uranium faiblement enrichi incorporé à des assemblages d’éléments combustibles destinés à des
 réacteurs à eau légère.
 
 3.
@@ -333,7 +413,7 @@ l’Agence internationale de l’énergie atomique.
 
 Tous les autres biens pouvant être utilisés en relation avec des systèmes de
 fusées et de véhicules aériens sans pilote visés au point 3 et qui sont cités à
-l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)19.
+l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)26.
 
 Nouvelle teneur selon le ch. II de l’O du 23 avril 2008 (RO 2008 1821).
 L’annexe 2, OCB (RS 946.202.1) est accessible sur le site du SECO à l’adresse:
@@ -342,27 +422,32 @@ l’exportation > Produits industriels > Bases légales/Liste des biens).
 RS 732.11
 RS 514.511
 
-Mesures à l'encontre de la République d'Iran
+7
 
 946.231.143.6
+
+Commerce extérieur
+
 Annexe 2
 (art. 1, al. 2)
 
 Biens, y compris les technologies et les logiciels, visés par
 les interdictions prévues à l’art. 1, al. 2
 
-20
+27
 
-21
-22
+28
+29
+
+8
 
 1.
 
-Biens cités à l’annexe 2, partie 1, OCB20.
+Biens cités à l’annexe 2, partie 1, OCB27.
 
 2.
 
-Matières nucléaires citées à l’art. 1 OENu21.
+Matières nucléaires citées à l’art. 1 OENu28.
 
 3.
 
@@ -378,7 +463,7 @@ codes du régime de contrôle 101 à 199 et 201 à 299.
 
 Tous les autres biens pouvant être utilisés en relation avec des systèmes de
 fusées et de véhicules aériens sans pilote visés au point 3 et qui sont cités à
-l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 OMG22.
+l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 OMG29.
 
 L’annexe 2, OCB (RS 946.202.1) est accessible sur le site du SECO à l’adresse:
 www.seco.admin.ch (Thèmes > Politique économique extérieure > Contrôles à
@@ -386,13 +471,11 @@ l’exportation > Produits industriels > Bases légales/Liste des biens).
 RS 732.11
 RS 514.511
 
-7
-
 946.231.143.6
 
-Commerce extérieur
+Mesures à l'encontre de la République d'Iran
 
-Annexe 323
+Annexe 330
 (art. 2, al. 1)
 
 Personnes physiques, entreprises et entités visées
@@ -442,9 +525,7 @@ Ammunition Industries
 Group
 E.29.I.2.
 
-23
-
-8
+30
 
 Armament Industries Group
 (AIG)
@@ -463,15 +544,17 @@ Industries Complex.
 Nouvelle teneur selon le ch. I de l’O du DFE du 18 juin 2010, en vigueur depuis le
 23 juin 2010 (RO 2010 2879).
 
-946.231.143.6
+9
 
-Mesures à l'encontre de la République d'Iran
+946.231.143.6
 
 Numéro de
 référence de
 l’ONU
 
 Nom
+
+Commerce extérieur
 
 Information d’identification
 
@@ -534,22 +617,22 @@ Company (DICO)
 E.03.III.3. Electro Sanam Company
 (E. S. Co./E. X. Co.)
 
+10
+
 Doostan International Company supplies
 elements to Iran’s ballistic missile program.
 AIO front-company, involved in the
 ballistic missile programme
 
-9
-
 946.231.143.6
+
+Mesures à l'encontre de la République d'Iran
 
 Numéro de
 référence de
 l’ONU
 
 Nom
-
-Commerce extérieur
 
 Information d’identification
 
@@ -614,17 +697,17 @@ E.29.II.2. Gharagahe Sazandegi Ghaem Gharagahe Sazandegi Ghaem is owned
 or controlled by Khatam al-Anbiya
 (E.29.II.7.).
 
-10
+11
 
 946.231.143.6
-
-Mesures à l'encontre de la République d'Iran
 
 Numéro de
 référence de
 l’ONU
 
 Nom
+
+Commerce extérieur
 
 Information d’identification
 
@@ -699,14 +782,14 @@ Kalaye Electric
 E.47.A.5. Karaj Nuclear Research
 Centre
 
+12
+
 Part of AEOI’s (E.37.A.1.) research
 division
 
-11
-
 946.231.143.6
 
-Commerce extérieur
+Mesures à l'encontre de la République d'Iran
 
 Numéro de
 référence de
@@ -772,16 +855,16 @@ Location: P.O. Box 16535-76, Tehran,
 16548, Iran
 E.29.II.8. Makin
 
-12
-
 Makin is owned or controlled by or
 acting on behalf of Khatam al-Anbiya
 (E.29.II.7.), and is a subsidiary of
 Khatam al-Anbiya.
 
+13
+
 946.231.143.6
 
-Mesures à l'encontre de la République d'Iran
+Commerce extérieur
 
 Numéro de
 référence de
@@ -850,12 +933,15 @@ Rahkar Sanaye Novin
 E.03.III.9. Niru Battery Manufacturing
 Company
 
+14
+
 Subsidiary of the DIO (E.37.A.6.). Its
 role is to manufacture power units for the
 Iranian military including missile systems.
-13
 
 946.231.143.6
+
+Mesures à l'encontre de la République d'Iran
 
 Numéro de
 référence de
@@ -875,8 +961,6 @@ Research and Nuclear
 Medicine
 Karaji Agricultural and
 Medical Research Center
-
-Commerce extérieur
 
 Information d’identification
 
@@ -930,20 +1014,20 @@ Iran
 E.03.III.10. Pishgam (Pioneer) Energy
 Industries
 
-14
-
 Has participated in construction of the
 Uranium Conversion Facility at Esfahan
 
-946.231.143.6
+15
 
-Mesures à l'encontre de la République d'Iran
+946.231.143.6
 
 Numéro de
 référence de
 l’ONU
 
 Nom
+
+Commerce extérieur
 
 Information d’identification
 
@@ -1021,12 +1105,14 @@ Group (SHIG)
 
 Subordinate entity of AIO
 
+16
+
 Location: Damavand Tehran Highway,
 Tehran, Iran
 
-15
-
 946.231.143.6
+
+Mesures à l'encontre de la République d'Iran
 
 Numéro de
 référence de
@@ -1034,29 +1120,25 @@ l’ONU
 
 Nom
 
-Commerce extérieur
+E.29.I.17. Shahid Karrazi Industries
 
 Information d’identification
-
-E.29.I.17. Shahid Karrazi Industries
 
 Shahid Karrazi Industries is owned or
 controlled by, or act on behalf of, SBIG
 (E.37.B.2.).
+Location: Tehran, Iran
 
 E.29.I.18. Shahid Satarri Industries
-
-Shahid Sattari Industries is owned or
-controlled by, or acts on behalf of, SBIG
-(E.37.B.2.).
-
-Location: Tehran, Iran
 aka
 Shahid Sattari Group
 Equipment Industries
 E.29.I.19. Shahid Sayyade Shirazi
 Industries (SSSI)
 
+Shahid Sattari Industries is owned or
+controlled by, or acts on behalf of, SBIG
+(E.37.B.2.).
 Location: Southeast Tehran, Iran
 Shahid Sayyade Shirazi Industries is
 owned or controlled by, or acts on behalf
@@ -1093,21 +1175,21 @@ Location: Pasdaran Avenue, PO Box
 
 E.03.III.12. TAMAS Company
 
-16
-
 Involved in enrichment-related activities.
 TAMAS is the overarching body, under
 which four subsidiaries have been established, including one for uranium
 extraction to concentration and another
 in charge of uranium processing, enrichment and waste.
 
-946.231.143.6
+17
 
-Mesures à l'encontre de la République d'Iran
+946.231.143.6
 
 Numéro de
 référence de
 l’ONU
+
+Commerce extérieur
 
 Nom
 
@@ -1200,13 +1282,13 @@ Asgarpour
 
 Behman
 
-Operational Manager (Arak)
+18
 
-17
+Operational Manager (Arak)
 
 946.231.143.6
 
-Commerce extérieur
+Mesures à l'encontre de la République d'Iran
 
 Numéro de
 référence de
@@ -1338,13 +1420,13 @@ Seyyed Hussein AEOI (E.37.A.1.) official involved in
 the heavy water research reactor
 project at Arak
 
-18
-
 Head of the AIO
+
+19
 
 946.231.143.6
 
-Mesures à l'encontre de la République d'Iran
+Commerce extérieur
 
 Numéro de
 référence de
@@ -1463,11 +1545,11 @@ Mohammad
 AEOI (E.37.A.1.) Vice President for
 Research & Development
 
-19
+20
 
 946.231.143.6
 
-Commerce extérieur
+Mesures à l'encontre de la République d'Iran
 
 Numéro de
 référence de
@@ -1599,12 +1681,9 @@ MohammadBaqer
 General, IRGC officer, Deputy
 Interior Minister for Security Affairs
 
-20
-
-Mesures à l'encontre de la République d'Iran
+21
 
 946.231.143.6
-
 Abréviations:
 AEOI
 AIO
@@ -1620,6 +1699,8 @@ SBIG
 SHIG
 UCF
 aka
+
+22
 
 Atomic Energy Organisation of Iran
 Aerospace Industries Organisation
@@ -1637,13 +1718,13 @@ Shahid Hemmat Industrial Group
 Uranium Conversion Facility
 also known as
 
-21
+Commerce extérieur
 
 946.231.143.6
 
-Commerce extérieur
+Mesures à l'encontre de la République d'Iran
 
-Annexe 424
+Annexe 431
 (art. 3b, al. 1)
 
 Personnes physiques visées par les mesures prévues à l’art. 3b
@@ -1769,9 +1850,7 @@ Eslami
 Dr., Head of Defence Industries
 Training and Research Institute
 
-24
-
-22
+31
 
 Mohammad
 
@@ -1780,9 +1859,11 @@ Head of the AIO
 Introduite par le ch. III de l’O du 23 avril 2008 (RO 2008 1821). Nouvelle teneur selon le
 ch. I de l’O du DFE du 18 juin 2010, en vigueur depuis le 23 juin 2010 (RO 2010 2879).
 
+23
+
 946.231.143.6
 
-Mesures à l'encontre de la République d'Iran
+Commerce extérieur
 
 Numéro de
 référence de
@@ -1904,11 +1985,12 @@ Ehsan
 
 Construction Project Manager,
 Natanz
-23
+
+24
 
 946.231.143.6
 
-Commerce extérieur
+Mesures à l'encontre de la République d'Iran
 
 Numéro de
 référence de
@@ -2035,11 +2117,11 @@ Yahya Rahim
 Maj Gen, Commander, IRGC
 (Pasdaran)
 
-24
+25
 
 946.231.143.6
 
-Mesures à l'encontre de la République d'Iran
+Commerce extérieur
 
 Numéro de
 référence de
@@ -2116,6 +2198,8 @@ SBIG
 SHIG
 UCF
 
+26
+
 Atomic Energy Organisation of Iran
 Aerospace Industries Organisation
 Islamic Revolutionary Guard Corps
@@ -2126,13 +2210,11 @@ Shahid Bagheri Industrial Group
 Shahid Hemmat Industrial Group
 Uranium Conversion Facility
 
-25
-
 946.231.143.6
 
-Commerce extérieur
+Mesures à l'encontre de la République d'Iran
 
-Annexe 525
+Annexe 532
 (art. 5, al. 1bis)
 
 Entreprises soumises à la déclaration obligatoire prévue
@@ -2157,9 +2239,15 @@ worldwide, including Future Bank
 (Bahrain) and Arian Bank
 (Afghanistan)
 
-25
-
-26
+32
 
 Introduite par le ch. II de l’O du 27 août 2008, en vigueur depuis le 28 août 2008
 (RO 2008 4101).
+
+27
+
+946.231.143.6
+
+28
+
+Commerce extérieur
