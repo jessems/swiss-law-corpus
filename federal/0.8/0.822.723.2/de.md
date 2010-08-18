@@ -4,8 +4,8 @@ sr: "0.822.723.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749"
 title: "Übereinkommen Nr. 132 vom 24. Juni 1970 über den bezahlten Jahresurlaub (Neufassung vom Jahre 1970)"
 lang: "de"
-version: "2005-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749/20050329/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1749_1749_1749-20050329-de-pdf-a.pdf"
+version: "2010-08-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749/20100819/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1749_1749_1749-20100819-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 28. Januar 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Juli 1992
 In Kraft getreten für die Schweiz am 9. Juli 1993
 
-(Stand am 24. Mai 2005)
+(Stand am 19. August 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -34,15 +34,14 @@ Die Konferenz nimmt heute, am 24. Juni 1970, das folgende Übereinkommen an,
 das als Übereinkommen über den bezahlten Urlaub (Neufassung), 1970, bezeichnet
 wird:
 Art. 1
-Die Bestimmungen dieses Übereinkommens sind durch die innerstaatliche Gesetzgebung durchzuführen, soweit ihre Durchführung nicht durch Gesamtarbeitsverträge, Schiedssprüche, gerichtliche Entscheidungen, amtliche Verfahren zur Lohnfestsetzung oder auf irgendeine andere, den innerstaatlichen Gepflogenheiten
-entsprechende Art und Weise erfolgt, die unter Berücksichtigung der besonderen
+Die Bestimmungen dieses Übereinkommens sind durch die innerstaatliche Gesetzgebung durchzuführen, soweit ihre Durchführung nicht durch Gesamtarbeitsverträge, Schiedssprüche, gerichtliche Entscheidungen, amtliche Verfahren zur Lohnfestsetzung oder auf irgendeine andere, den innerstaatlichen Gepflogenheiten entsprechende Art und Weise erfolgt, die unter Berücksichtigung der besonderen
 Verhältnisse jedes Landes geeignet erscheint.
 Art. 2
 1. Dieses Übereinkommen gilt für alle Arbeitnehmer mit Ausnahme der Seeleute.
 2. Soweit notwendig, können von der zuständigen Stelle oder durch geeignete
 Verfahren in jedem Land nach Anhörung der beteiligten Arbeitgeber- und Arbeitnehmerverbände, soweit solche bestehen, Massnahmen getroffen werden, um begrenzte Arbeitnehmergruppen von der Anwendung dieses Übereinkommens auszuschliessen, wenn im Hinblick auf die Art ihrer Beschäftigung im Zusammenhang mit
 
-AS 1993 II 1749; BBl 1991 III 869
+AS 1993 1749; BBl 1991 III 869
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
@@ -57,11 +56,13 @@ Arbeitnehmerschutz
 
 der Durchführung oder mit verfassungsrechtlichen oder gesetzgeberischen Fragen
 besondere Probleme von erheblicher Bedeutung entstehen.
-3. Jedes Mitglied, das dieses Übereinkommen ratifiziert, hat in seinem ersten Bericht, den es gemäss Artikel 22 der Verfassung der Internationalen Arbeitsorganisation3 über die Durchführung des Übereinkommens vorzulegen hat, die Gruppen
-anzugeben, die gegebenenfalls aufgrund von Absatz 2 dieses Artikels von der Anwendung ausgeschlossen worden sind, unter Angabe der Gründe für deren Ausschluss, und in den folgenden Berichten den Stand seiner Gesetzgebung und Praxis
-in bezug auf die ausgeschlossenen Gruppen anzugeben und mitzuteilen, in welchem
-Umfang dem Übereinkommen in bezug auf diese Gruppen entsprochen wurde oder
-entsprochen werden soll.
+3. Jedes Mitglied, das dieses Übereinkommen ratifiziert, hat in seinem ersten Bericht, den es gemäss Artikel 22 der Verfassung der Internationalen Arbeitsorganisation3 über die Durchführung des Übereinkommens vorzulegen hat, die
+Gruppen anzugeben, die gegebenenfalls aufgrund von Absatz 2 dieses Artikels von
+der Anwendung ausgeschlossen worden sind, unter Angabe der Gründe für deren
+Ausschluss, und in den folgenden Berichten den Stand seiner Gesetzgebung und
+Praxis in bezug auf die ausgeschlossenen Gruppen anzugeben und mitzuteilen, in
+welchem Umfang dem Übereinkommen in bezug auf diese Gruppen entsprochen
+wurde oder entsprochen werden soll.
 Art. 3
 1. Jede Person, für die dieses Übereinkommen gilt, hat Anspruch auf einen bezahlten Jahresurlaub von einer bestimmten Mindestdauer.
 2. Jedes Mitglied, das dieses Übereinkommen ratifiziert, hat in einer seiner Ratifikationsurkunde beigefügten Erklärung die Dauer des Urlaubs anzugeben.
@@ -164,15 +165,16 @@ Von der zuständigen Stelle oder durch geeignete Verfahren in jedem Land können
 besondere Regelungen für Fälle festgelegt werden, in denen der Arbeitnehmer
 während des Urlaubs eine Erwerbstätigkeit ausübt, die mit dem Urlaubszweck
 unvereinbar ist.
-Art. 14
-Es sind mit der Art der Durchführung dieses Übereinkommens im Einklang stehende
-wirksame Massnahmen zu treffen, um die ordnungsgemässe Anwendung und
+
 4
 
 Bezahlter Jahresurlaub
 
 0.822.723.2
 
+Art. 14
+Es sind mit der Art der Durchführung dieses Übereinkommens im Einklang stehende
+wirksame Massnahmen zu treffen, um die ordnungsgemässe Anwendung und
 Durchsetzung der Vorschriften oder Bestimmungen über den bezahlten Urlaub
 durch eine angemessene Aufsicht oder durch sonstige Mittel zu gewährleisten.
 Art. 15
@@ -218,7 +220,6 @@ nicht aus.
 Art. 17
 Die förmlichen Ratifikationen dieses Übereinkommens sind dem Generaldirektor
 des Internationalen Arbeitsamtes zur Eintragung mitzuteilen.
-
 5
 
 0.822.723.2
@@ -293,49 +294,52 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 29. März 2005
+Geltungsbereich am 19. August 20105
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
-Belgiena
-Bosnien und Herzegowinab
-Brasilienc
-Burkina Fasod
-Deutschlandb
-Finnlande
-Guinead
-Irakf
-Irlandg
-Italienf
-Jemenh
-Kamerunf
-Keniai
-Kroatienb
-Lettlandj
-Luxemburgk
-Madagaskarf
-Maltai
-Mazedonienb
-Moldaue
-Norwegene
-Portugall
-Ruandam
-Schwedenn
-Schweizo
-Serbien und Montenegrob
-Slowenienb
-Spanieng
-Tschade
-Tschechische Republikf
-Ukrainee
-Ungarnp
-Uruguayp
+Armeniena
+Belgienb
+Bosnien und Herzegowinac
+Brasiliend
+Burkina Fasoe
+Deutschlandc
+Finnlandf
+Guineae
+Irakg
+Irlandh
+Italieng
+Jemeni
+Kamerung
+Keniaj
+Kroatienc
+Lettlandk
+Luxemburgl
+Madagaskarg
+Maltaj
+Mazedonienc
+Moldauf
+Montenegroc
+Norwegenf
+Portugalm
+Ruandan
+Schwedeno
+Schweizp
+Serbienc
+Slowenienc
+Spanienh
+Tschadf
+Tschechische Republikg
+Ukrainef
+Ungarnq
+Uruguayq
 
+27. Januar
+2006
 2. Juni
 2003
 2. Juni
@@ -373,6 +377,8 @@ Uruguayp
 17. November 1991 N
 27. Januar
 1998
+3. Juni
+2006 N
 22. Juni
 1973
 17. März
@@ -398,6 +404,8 @@ Uruguayp
 2. Juni
 1977
 
+27. Januar
+2007
 2. Juni
 2004
 2. Juni
@@ -435,6 +443,8 @@ Uruguayp
 17. November 1991
 27. Januar
 1999
+3. Juni
+2006
 22. Juni
 1974
 17. März
@@ -461,7 +471,11 @@ Uruguayp
 2. Juni
 1978
 
+5
+
 8
+
+AS 1993 1756, 2005 2199 und 2010 3993. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 Bezahlter Jahresurlaub
 
@@ -481,41 +495,44 @@ m
 n
 o
 p
+q
 
 0.822.723.2
 
+Angegebene Urlaubsdauer: 28 Tage. Hat die Bestimmungen von Art. 15 Abs. 1
+Bst. a) und b) angenommen.
 Minimale Urlaubsdauer: 24 Tage. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a und b
 angenommen.
-Angegebene Urlaubsdauer: 18 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a
-und b angenommen.
+Angegebene Urlaubsdauer: 18 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1
+Bst. a und b angenommen.
 Angegebene Urlaubsdauer: 30 Kalendertage. Hat die Bestimmungen von Art. 15 Abs. 1
 Bst. a und b angenommen.
 Angegebene Urlaubsdauer: 1 Kalendermonat. Hat die Bestimmungen von Art. 15 Abs. 1
 Bst. a und b angenommen.
-Angegebene Urlaubsdauer: 24 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a
-und b angenommen.
-Angegebene Urlaubsdauer: 3 Wochen. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a
-und b angenommen.
+Angegebene Urlaubsdauer: 24 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1
+Bst. a und b angenommen.
+Angegebene Urlaubsdauer: 3 Wochen. Hat die Bestimmungen von Art. 15 Abs. 1
+Bst. a und b angenommen.
 Angegebene Urlaubsdauer: 3 Wochen. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a
 angenommen.
-Angegebene Urlaubsdauer: 21 Tage für die Arbeiter und 30 Tage für die Angestellten. Hat
-die Bestimmungen von Art. 15 Abs. 1 Bst. a angenommen.
-Angegebene Urlaubsdauer: 21 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a
-und b angenommen.
-Angegebene Urlaubsdauer: 4 Wochen. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a
-und b angenommen.
-Angegebene Urlaubsdauer: 25 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a
-und b angenommen.
-Angegebene Urlaubsdauer: 21 Tage. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a und
-b angenommen.
+Angegebene Urlaubsdauer: 21 Tage für die Arbeiter und 30 Tage für die Angestellten.
+Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a angenommen.
+Angegebene Urlaubsdauer: 21 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1
+Bst. a und b angenommen.
+Angegebene Urlaubsdauer: 4 Wochen. Hat die Bestimmungen von Art. 15 Abs. 1
+Bst. a und b angenommen.
+Angegebene Urlaubsdauer: 25 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1
+Bst. a und b angenommen.
+Angegebene Urlaubsdauer: 21 Tage. Hat die Bestimmungen von Art. 15 Abs. 1
+Bst. a und b angenommen.
 Angegebene Urlaubsdauer: 18 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a
 angenommen.
-Angegebene Urlaubsdauer: 5 Wochen. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a
-und b angenommen.
+Angegebene Urlaubsdauer: 5 Wochen. Hat die Bestimmungen von Art. 15 Abs. 1
+Bst. a und b angenommen.
 Angegebene Urlaubsdauer: 4 Wochen für die Arbeitnehmer und 5 Wochen für die noch
 nicht 20 Jährigen. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a und b angenommen.
-Angegebene Urlaubsdauer: 20 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a
-und b angenommen.
+Angegebene Urlaubsdauer: 20 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1
+Bst. a und b angenommen.
 
 9
 
