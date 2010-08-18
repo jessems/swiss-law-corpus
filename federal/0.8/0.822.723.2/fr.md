@@ -4,8 +4,8 @@ sr: "0.822.723.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749"
 title: "Convention n<sup>o</sup> 132 du 24 juin 1970 concernant les congés annuels payés (révisée en 1970)"
 lang: "fr"
-version: "2005-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749/20050329/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1749_1749_1749-20050329-fr-pdf-a.pdf"
+version: "2010-08-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749/20100819/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1749_1749_1749-20100819-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 28 janvier 19921
 Instrument de ratification déposé par la Suisse le 9 juillet 1992
 Entrée en vigueur pour la Suisse le 9 juillet 1993
 
-(Etat le 24 mai 2005)
+(Etat le 19 août 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -43,7 +43,7 @@ de travailleurs intéressées, là où il en existe, prendre des mesures pour ex
 l’application de la convention des catégories limitées de personnes employées lorsque cette application soulèverait des problèmes particuliers d’exécution ou d’ordre
 constitutionnel ou législatif revêtant une certaine importance.
 
-RO 1993 II 1749; FF 1991 III 898
+RO 1993 1749; FF 1991 III 898
 1
 Art. 1 al. 1 let. b de l’AF du 28 janv. 1992 (RO 1993 1737).
 
@@ -53,11 +53,12 @@ Art. 1 al. 1 let. b de l’AF du 28 janv. 1992 (RO 1993 1737).
 
 Protection des travailleurs
 
-3. Tout Membre qui ratifie la convention devra, dans le premier rapport sur l’application de celle-ci qu’il est tenu de présenter en vertu de l’article 22 de la Constitution de l’Organisation internationale du Travail2, indiquer, avec motifs à l’appui, les
-catégories qui ont été l’objet d’une exclusion en application du paragraphe 2 du
-présent article et exposer, dans les rapports ultérieurs, l’état de sa législation et de sa
-pratique quant auxdites catégories, en précisant dans quelle mesure il a été donné
-effet ou il est proposé de donner effet à la convention en ce qui concerne les catégories en question.
+3. Tout Membre qui ratifie la convention devra, dans le premier rapport sur l’application de celle-ci qu’il est tenu de présenter en vertu de l’art. 22 de la Constitution
+de l’Organisation internationale du Travail2, indiquer, avec motifs à l’appui, les
+catégories qui ont été l’objet d’une exclusion en application du par. 2 du présent
+article et exposer, dans les rapports ultérieurs, l’état de sa législation et de sa pratique quant auxdites catégories, en précisant dans quelle mesure il a été donné effet ou
+il est proposé de donner effet à la convention en ce qui concerne les catégories en
+question.
 Art. 3
 1. Toute personne à laquelle la convention s’applique aura droit à un congé annuel
 payé d’une durée minimum déterminée.
@@ -71,7 +72,7 @@ durée du congé spécifiée au moment de sa ratification.
 Art. 4
 1. Toute personne ayant accompli, au cours d’une année déterminée, une période de
 service d’une durée inférieure à la période requise pour ouvrir droit à la totalité du
-congé prescrit à l’article 3 ci-dessus aura droit, pour ladite année, à un congé payé
+congé prescrit à l’art. 3 ci-dessus aura droit, pour ladite année, à un congé payé
 d’une durée proportionnellement réduite.
 2. Aux fins du présent article, le terme «année» signifie une année civile ou toute
 autre période de même durée fixée par l’autorité compétente ou par l’organisme
@@ -104,18 +105,18 @@ de service.
 Art. 6
 1. Les jours fériés officiels et coutumiers, qu’ils se situent ou non dans la période de
 congé annuel, ne seront pas comptés dans le congé payé annuel minimum prescrit au
-paragraphe 3 de l’article 3 ci-dessus.
+par. 3 de l’art. 3 ci-dessus.
 2. Dans des conditions à déterminer par l’autorité compétente ou par l’organisme
-approprié dans chaque pays, les périodes d’incapacité de travail résultant de maladies ou d’accidents ne peuvent pas être comptées dans le congé payé annuel minimum prescrit au paragraphe 3 de l’article 3 de la présente convention.
+approprié dans chaque pays, les périodes d’incapacité de travail résultant de maladies ou d’accidents ne peuvent pas être comptées dans le congé payé annuel minimum prescrit au par. 3 de l’art. 3 de la présente convention.
 Art. 7
 1. Toute personne prenant le congé visé par la présente convention doit, pour toute
-la durée dudit congé, recevoir au moins sa rémunération normale ou moyenne
-(y compris, lorsque cette rémunération comporte des prestations en nature, la contrevaleur en espèces de celles-ci, à moins qu’il ne s’agisse de prestations permanentes
+la durée dudit congé, recevoir au moins sa rémunération normale ou moyenne (y
+compris, lorsque cette rémunération comporte des prestations en nature, la contrevaleur en espèces de celles-ci, à moins qu’il ne s’agisse de prestations permanentes
 dont l’intéressé jouit indépendamment du congé payé), calculée selon une méthode à
 déterminer par l’autorité compétente ou par l’organisme approprié dans chaque pays.
-2. Les montants dus au titre du paragraphe 1 ci-dessus devront être versés à la
-personne employée intéressée avant son congé, à moins qu’il n’en soit convenu
-autrement par un accord liant l’employeur et ladite personne.
+2. Les montants dus au titre du par. 1 ci-dessus devront être versés à la personne
+employée intéressée avant son congé, à moins qu’il n’en soit convenu autrement par
+un accord liant l’employeur et ladite personne.
 Art. 8
 1. Le fractionnement du congé annuel payé pourra être autorisé par l’autorité compétente ou par l’organisme approprié dans chaque pays,
 2. A moins qu’il n’en soit convenu autrement par un accord liant l’employeur et la
@@ -123,10 +124,9 @@ personne employée intéressée, et à condition que la durée du service de cet
 personne lui donne droit à une telle période de congé, l’une des fractions de congé
 devra correspondre au moins à deux semaines de travail ininterrompues.
 Art. 9
-1. La partie ininterrompue du congé annuel payé mentionnée au paragraphe 2 de
-l’article 8 de la présente convention devra être accordée et prise dans un délai d’une
-année au plus, et le reste du congé annuel payé dans un délai de dix-huit mois au
-plus à compter de la fin de l’année ouvrant droit au congé.
+1. La partie ininterrompue du congé annuel payé mentionnée au par. 2 de l’art. 8 de
+la présente convention devra être accordée et prise dans un délai d’une année au
+plus, et le reste du congé annuel payé dans un délai de dix-huit mois au plus à compter de la fin de l’année ouvrant droit au congé.
 2. Toute partie du congé annuel dépassant un minimum prescrit pourra, avec
 l’accord de la personne employée intéressée, être ajournée pour une période limitée
 au-delà du délai fixé au paragraphe 1 du présent article.
@@ -151,15 +151,15 @@ sentences arbitrales ou de toute autre manière conforme à la pratique national
 2. Pour fixer l’époque à laquelle le congé sera pris, il sera tenu compte des nécessités du travail et des possibilités de repos et de détente qui s’offrent à la personne
 employée.
 Art. 11
-Toute personne employée ayant accompli la période minimum de service correspondant à celle qui peut être exigée conformément au paragraphe 1 de l’article 5 de la
-présente convention doit bénéficier, en cas de cessation de la relation de travail, soit
-d’un congé payé proportionnel à la durée de la période de service pour laquelle elle
-n’a pas encore eu un tel congé, soit d’une indemnité compensatoire, soit d’un crédit
-de congé équivalent.
+Toute personne employée ayant accompli la période minimum de service correspondant à celle qui peut être exigée conformément au par. 1 de l’art. 5 de la présente
+convention doit bénéficier, en cas de cessation de la relation de travail, soit d’un
+congé payé proportionnel à la durée de la période de service pour laquelle elle n’a
+pas encore eu un tel congé, soit d’une indemnité compensatoire, soit d’un crédit de
+congé équivalent.
 Art. 12
 Tout accord portant sur l’abandon du droit au congé annuel payé minimum prescrit
-au paragraphe 3 de l’article 3 de la présente convention ou sur la renonciation audit
-congé, moyennant une indemnité ou de toute autre manière, doit, selon les conditions nationales, être nul de plein droit ou interdit.
+au par. 3 de l’art. 3 de la présente convention ou sur la renonciation audit congé,
+moyennant une indemnité ou de toute autre manière, doit, selon les conditions nationales, être nul de plein droit ou interdit.
 Art. 13
 L’autorité compétente ou l’organisme approprié dans chaque pays peut adopter des
 règles particulières visant les cas où une personne employée exerce durant son congé
@@ -187,12 +187,12 @@ b)
 pour les personnes employées dans l’agriculture.
 
 2. Tout Membre doit préciser, dans sa ratification, s’il accepte les obligations de la
-convention pour les personnes visées à l’alinéa a) du paragraphe 1 ci-dessus, ou pour
-les personnes visées à l’alinéa b) dudit paragraphe, ou pour les unes et les autres.
+convention pour les personnes visées à l’al. a) du par. 1 ci-dessus, ou pour les personnes visées à l’al. b) dudit paragraphe, ou pour les unes et les autres.
 3. Tout Membre qui, lors de sa ratification, n’a accepté les obligations de la présente
-convention que pour les personnes visées à l’alinéa a) ou pour les personnes visées à
-l’alinéa b) du paragraphe 1 ci-dessus peut ultérieurement notifier au Directeur général du Bureau international du Travail qu’il accepte les obligations de la convention
-pour toutes les personnes auxquelles s’applique la présente convention.
+convention que pour les personnes visées à l’al. a) ou pour les personnes visées à
+l’al. b) du par. 1 ci-dessus peut ultérieurement notifier au Directeur général du
+Bureau international du Travail qu’il accepte les obligations de la convention pour
+toutes les personnes auxquelles s’applique la présente convention.
 Art. 16
 La présente convention porte révision de la convention sur les congés payés, 1936,
 et de la convention sur les congés payés (agriculture), 1952, dans les conditions
@@ -251,10 +251,9 @@ Membres de l’Organisation sur la date à laquelle la présente convention entr
 vigueur.
 Art. 21
 Le Directeur général du Bureau international du Travail communiquera au Secrétaire
-général des Nations Unies, aux fins d’enregistrement, conformément à l’article 102
-de la Charte des Nations Unies3, des renseignements complets au sujet de toutes
-ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément
-aux articles précédents.
+général des Nations Unies, aux fins d’enregistrement, conformément à l’art. 102 de
+la Charte des Nations Unies3, des renseignements complets au sujet de toutes ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément aux
+articles précédents.
 Art. 22
 Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application
 de la présente convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la
@@ -276,8 +275,9 @@ totale ou partielle de la présente convention, et à moins que la nouvelle conv
 ne dispose autrement:
 a)
 
-la ratification par un Membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’article 19 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention
-portant révision soit entrée en vigueur;
+la ratification par un Membre de la nouvelle convention portant révision
+entraînerait de plein droit, nonobstant l’art. 19 ci-dessus, dénonciation
+immédiate de la présente convention, sous réserve que la nouvelle convention portant révision soit entrée en vigueur;
 
 b)
 
@@ -297,7 +297,7 @@ foi.
 
 Protection des travailleurs
 
-Champ d’application le 29 mars 2005
+Champ d’application le 19 août 20104
 Etats parties
 
 Ratification
@@ -305,37 +305,43 @@ Déclaration de
 succession (S)
 
 Allemagnea
-Belgiqueb
+Arménieb
+Belgiquec
 Bosnie et Herzégovinea
-Brésilc
-Burkina Fasod
-Cameroune
+Brésild
+Burkina Fasoe
+Camerounf
 Croatiea
-Espagnef
-Finlandeg
-Guinéed
-Hongrieh
-Iraqe
-Irlandef
-Italiee
-Kenyai
-Lettoniej
-Luxembourgk
+Espagneg
+Finlandeh
+Guinéee
+Hongriei
+Iraqf
+Irlandeg
+Italief
+Kenyaj
+Lettoniek
+Luxembourgl
 Macédoinea
-Madagascare
-Maltei
-Moldovag
-Norvègeg
-Portugall
-République tchèquee
-Rwandam
-Serbie-et-Monténégroa
+Madagascarf
+Maltej
+Moldovah
+Monténégroa
+Norvègeh
+Portugalm
+République tchèquef
+Rwandan
+Serbiea
 Slovéniea
-Suèden
-Suisseo
-Tchadg
+Suèdeo
+Suissep
+Tchadh
+Ukraineh
+Uruguayi
+Yémenq
 
 1er octobre
+27 janvier
 2 juin
 2 juin
 23 septembre
@@ -356,6 +362,7 @@ Tchadg
 8 février
 9 juin
 27 janvier
+3 juin
 22 juin
 17 mars
 23 août
@@ -365,12 +372,18 @@ Tchadg
 7 juin
 9 juillet
 15 décembre
+25 octobre
+2 juin
+1er novembre
+
+4
 
 8
 
 Entrée en vigueur
 
 1975
+2006
 2003
 1993 S
 1998
@@ -391,6 +404,7 @@ Entrée en vigueur
 1972
 1988
 1998
+2006 S
 1973
 1981
 1996
@@ -400,8 +414,12 @@ Entrée en vigueur
 1978
 1992
 2000
+2001
+1977
+1976
 
 1er octobre
+27 janvier
 2 juin
 2 juin
 23 septembre
@@ -422,6 +440,7 @@ Entrée en vigueur
 30 juin
 9 juin
 27 janvier
+3 juin
 22 juin
 17 mars
 23 août
@@ -431,8 +450,12 @@ Entrée en vigueur
 7 juin
 9 juillet
 15 décembre
+25 octobre
+2 juin
+1er novembre
 
 1976
+2007
 2004
 1993
 1999
@@ -453,6 +476,7 @@ Entrée en vigueur
 1973
 1989
 1999
+2006
 1974
 1982
 1997
@@ -462,83 +486,68 @@ Entrée en vigueur
 1979
 1993
 2001
+2002
+1978
+1977
 
-0.822.723.2
+RO 1993 1756, 2005 2199 et 2010 3993.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 Congés annuels payés
 
-Etats parties
-
-Ratification
-Déclaration de
-succession (S)
-
-Entrée en vigueur
-
-Ukraineg
-Uruguayh
-Yémenp
-
-25 octobre
-2001
-2 juin
-1977
-1er novembre 1976
-
-25 octobre
-2002
-2 juin
-1978
-1er novembre 1977
-
 a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
 
-Durée du congé spécifiée: 18 jours ouvrables. A accepté les dispositions de l’art. 15, par. 1,
-al. a) et b).
+0.822.723.2
+
+Durée du congé spécifiée: 18 jours ouvrables. A accepté les dispositions de l’art. 15,
+par. 1, al. a) et b).
+Durée du congé spécifiée: 28 jours. A accepté les dispositions de l’art. 15, par. 1 a) et b).
 Durée minimum du congé spécifique: 24 jours civils. A accepté les dispositions de l’art. 15
 par. 1 al. a) et b).
-c
-Durée du congé spécifiée: 30 jours civil. A accepté les dispositions de l’art. 15, par. 1, al. a)
-et b).
-d
-Durée du congé spécifiée: 1 mois civil. A accepté les dispositions de l’art. 15, par. 1, al. a)
-et b).
-e
-Durée du congé spécifiée: 3 semaines. A accepté les dispositions de l’art. 15, par. 1, al. a)
-et b).
-f
+Durée du congé spécifiée: 30 jours civil. A accepté les dispositions de l’art. 15, par. 1,
+al. a) et b).
+Durée du congé spécifiée: 1 mois civil. A accepté les dispositions de l’art. 15, par. 1,
+al. a) et b).
+Durée du congé spécifiée: 3 semaines. A accepté les dispositions de l’art. 15, par. 1,
+al. a) et b).
 Durée du congé spécifiée: 3 semaines. A accepté les dispositions de l’art 15, par. 1, al. a).
-g
 Durée de congé spécifiée: 24 jours ouvrables. A accepté les dispositions de l’art. 15, par. 1,
 al. a) et b)
-h
-Durée du congé spécifiée: 20 jours ouvrables. A accepté les dispositions de l’art. 15, par. 1,
+Durée du congé spécifiée: 20 jours ouvrables. A accepté les dispositions de l’art. 15,
+par. 1, al. a) et b).
+Durée du congé spécifiée: 21 jours ouvrables. A accepté les dispositions de l’art. 15,
+par. 1, al. a) et b).
+Durée du congé spécifiée: 4 semaines. A accepté les dispositions de l’art. 15, par. 1,
 al. a) et b).
-i
-Durée du congé spécifiée: 21 jours ouvrables. A accepté les dispositions de l’art. 15, par. 1,
+Durée du congé spécifiée: 25 jours ouvrables. A accepté les dispositions de l’art. 15,
+par. 1, al. a) et b).
+Durée du congé spécifiée: 21 jours. A accepté les dispositions de l’art. 15, par. 1,
 al. a) et b).
-j
-Durée du congé spécifiée: 4 semaines. A accepté les dispositions de l’art. 15, par. 1, al. a)
-et b).
-k
-Durée du congé spécifiée: 25 jours ouvrables. A accepté les dispositions de l’art. 15, par. 1,
+Durée du congé spécifiée: 18 jours ouvrables. A accepté les dispositions de l’art. 15,
+par. 1, al. a).
+Durée du congé spécifiée: 5 semaines. A accepté les dispositions de l’art. 15, par. 1,
 al. a) et b).
-l
-Durée du congé spécifiée: 21 jours. A accepté les dispositions de l’art. 15, par. 1, al. a)
-et b).
-m
-Durée du congé spécifiée: 18 jours ouvrables. A accepté les dispositions de l’art. 15, par. 1,
-al. a).
-n
-Durée du congé spécifiée: 5 semaines. A accepté les dispositions de l’art. 15, par. 1, al. a)
-et b).
-o
 Durée du congé spécifiée: 4 semaines pour les travailleurs et 5 semaines pour les moins
 de vingt ans. A accepté les dispositions de l’art. 15, par. 1, al. a) et b).
-p
 Durée du congé spécifiée: 21 jours pour les ouvriers et 30 jours pour les employés.
 A accepté les dispositions de l’art. 15, par. 1, al. a).
-b
 
 9
 
