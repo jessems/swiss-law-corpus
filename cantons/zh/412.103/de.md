@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/132367/de"
+version: "2010-08-23"
+source: "https://www.lexfind.ch/tolv/132370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ ausgeprägter Begabung auf eigene Kosten über die im 2. Abschnitt ausgeprägter
 dieser Verordnung genannten Massnahmen hinausgehende Angebote Begabung
 zur Verfügung stellen.
 
-1. 4. 10 - 68
+1. 1. 11 - 71
 
 1
 
@@ -58,9 +58,8 @@ Unterrichtsform
 
 § 6. 1 Integrative Förderung ist die zusätzliche Unterstützung von
 Schülerinnen und Schülern in der Regelklasse durch eine Förderlehrperson.
-2 Die Förderlehrperson setzt mindestens einen Drittel ihres Pensums für den gemeinsamen Unterricht mit den Regellehrpersonen ein.
-Liegen besondere Umstände vor, kann dieser Anteil unterschritten
-werden.
+2 Die Förderlehrperson setzt in Absprache mit der Regellehrperson einen Teil ihres Pensums für den gemeinsamen Unterricht ein. Bei
+Uneinigkeit entscheidet die Schulleitung über den Umfang des gemeinsamen Unterrichts.7
 3 Die Regel- und die Förderlehrperson sprechen sich über die
 gemeinsam erteilten Lektionen, über die Lernziele und über die Beurteilung ab.
 
@@ -81,12 +80,13 @@ Abs. 1 VSG.
 
 Mindestangebot
 
-§ 8. 1 Die Gemeinden setzen pro 100 Schülerinnen oder Schüler
+§ 8.7 1 Die Gemeinden setzen pro 100 Schülerinnen und Schüler
 mindestens folgende Anteile der ihnen gemäss § 3 des Lehrerpersonalgesetzes5 zugeteilten Vollzeiteinheiten für Förderlehrpersonen ein:
 a. 0,4 auf der Kindergartenstufe,
-b. 0,5 auf der Primarstufe,
-c. 0,3 auf der Sekundarstufe.
-2 Soweit eine Gemeinde das Höchstangebot für Therapien gemäss
+b. 0,5 auf der Primarstufe.
+2 Auf der Sekundarstufe legen die Gemeinden Art und Umfang der
+Integrativen Förderung fest.
+3 Soweit eine Gemeinde das Höchstangebot für Therapien gemäss
 § 11 nicht ausschöpft, kann sie die ihr zugeteilten Vollzeiteinheiten im
 Umfang dieser Differenz auf eigene Kosten erhöhen. Die Erhöhung
 bedarf der Bewilligung durch die Bildungsdirektion.
@@ -126,7 +126,7 @@ folgendem Umfang an:
 a. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Kindergartenstufe,
 b. zwei Wochenlektionen pro Schülerin oder Schüler auf der Primarund der Sekundarstufe im ersten Jahr (Anfangsunterricht),
 c. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Primarund der Sekundarstufe im zweiten und im dritten Jahr (Aufbauunterricht).
-1. 4. 10 - 68
+1. 1. 11 - 71
 
 3
 
@@ -212,7 +212,7 @@ Sonderschulung
 in einer Regelklasse statt.
 2 Die Schülerinnen oder Schüler werden administrativ einer Sonderschule zugeteilt. Diese trifft in Zusammenarbeit mit der Regelschule die notwendigen sonder- oder sozial-pädagogischen Massnahmen.
 Sie sorgt insbesondere dafür, dass die erforderliche Tagesstruktur eingerichtet wird.
-1. 4. 10 - 68
+1. 1. 11 - 71
 
 5
 
@@ -300,7 +300,7 @@ lehrpersonen und Lehrpersonen in der Sonderschulung benötigen ein
 von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Hochschuldiplom in Sonderpädagogik mit
 Vertiefungsrichtung Schulische Heilpädagogik.
 
-1. 4. 10 - 68
+1. 1. 11 - 71
 
 7
 
@@ -358,8 +358,10 @@ LS 412.100.
 5 LS 412.31. Heute: Lehrpersonalgesetz.
 6 Fassung gemäss RRB vom 16. Dezember 2009 (OS 65, 17; ABl 2009, 2651). In
 Kraft seit 1. Februar 2010.
+7 Fassung gemäss RRB vom 7. Juli 2010 (OS 65, 598; ABl 2010, 1515). In Kraft
+seit 23. August 2010.
 2
 
-1. 4. 10 - 68
+1. 1. 11 - 71
 
 9
