@@ -4,8 +4,8 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Übereinkommen Nr. 138 vom 26. Juni 1973 über das Mindestalter für die Zulassung zur Beschäftigung"
 lang: "de"
-version: "2006-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20060913/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20060913-de-pdf-a.pdf"
+version: "2010-08-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20100823/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20100823-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. März 19992
 Schweizerische Ratifikationsurkunde hinterlegt am 17. August 19993
 In Kraft getreten für die Schweiz am 17. August 20004
 
-(Stand am 24. Oktober 2006)
+(Stand am 23. August 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -38,7 +38,8 @@ Arbeiten), 1937, des Übereinkommens über das Mindestalter (Fischer), 1959, und
 des Übereinkommens über das Mindestalter (Untertagearbeiten), 19658,
 AS 2001 1427; BBl 1999 513
 1
-Der französische Originaltext befindet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext befindet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 2001 1426
 3
@@ -49,8 +50,8 @@ Wirkung auf den 17. August 2000 gekündigt:
 Übereinkommen Nr. 123 über das Mindestalter (Untertagearbeiten) vom 22. Juni 1965
 [AS 1968 166].
 4
-Mit In-Kraft-Treten wird die Schweiz mit sofortiger Wirkung von den Verpflichtungen
-der folgenden ILO-Übereinkommen befreit:
+Mit Inkrafttreten wird die Schweiz mit sofortiger Wirkung von den Verpflichtungen der
+folgenden ILO-Übereinkommen befreit:
 Übereinkommen Nr. 5 über das Mindestalter (Industrie) vom 28. November 1919
 [BS 14 9; AS 1962 1357 1359 Art. 1];
 Übereinkommen Nr. 15 über das Mindestalter (Kohlenzieher oder Heizer) vom
@@ -90,7 +91,8 @@ Generaldirektor des Internationalen Arbeitsamtes durch weitere Erklärungen davo
 in Kenntnis setzen, dass es ein höheres als das früher angegebene Mindestalter festlegt.
 3. Das gemäss Absatz 1 dieses Artikels anzugebende Mindestalter darf nicht unter
 dem Alter, in dem die Schulpflicht endet, und auf keinen Fall unter 15 Jahren liegen.
-4. Ungeachtet der Bestimmungen in Absatz 3 dieses Artikels kann ein Mitglied, dessen Wirtschaft und schulische Einrichtungen ungenügend entwickelt sind, nach
+4. Ungeachtet der Bestimmungen in Absatz 3 dieses Artikels kann ein Mitglied,
+dessen Wirtschaft und schulische Einrichtungen ungenügend entwickelt sind, nach
 Anhörung der beteiligten Arbeitgeber- und Arbeitnehmerverbände, soweit solche
 bestehen, anfangs ein Mindestalter von 14 Jahren angeben.
 5. Jedes Mitglied, das gemäss den Bestimmungen des vorstehenden Absatzes ein
@@ -116,10 +118,9 @@ Mindestalter für die Zulassung zur Beschäftigung
 0.822.723.8
 
 Art. 3
-1. Das Mindestalter für die Zulassung zu einer Beschäftigung oder Arbeit, die wegen
-ihrer Art oder der Verhältnisse, unter denen sie verrichtet wird, voraussichtlich für
-das Leben, die Gesundheit oder die Sittlichkeit der Jugendlichen gefährlich ist, darf
-nicht unter 18 Jahren liegen.
+1. Das Mindestalter für die Zulassung zu einer Beschäftigung oder Arbeit, die
+wegen ihrer Art oder der Verhältnisse, unter denen sie verrichtet wird, voraussichtlich für das Leben, die Gesundheit oder die Sittlichkeit der Jugendlichen gefährlich
+ist, darf nicht unter 18 Jahren liegen.
 2. Die Arten der Beschäftigung oder Arbeit, für die Absatz 1 dieses Artikels gilt,
 sind von der innerstaatlichen Gesetzgebung oder der zuständigen Stelle nach Anhörung der beteiligten Arbeitgeber- und Arbeitnehmerverbände, soweit solche bestehen, zu bestimmen.
 3. Ungeachtet der Bestimmungen in Absatz 1 dieses Artikels kann die innerstaatliche Gesetzgebung oder die zuständige Stelle nach Anhörung der beteiligten Arbeitgeber- und Arbeitnehmerverbände, soweit solche bestehen, eine Beschäftigung
@@ -254,15 +255,14 @@ Verfügung zu stellen sind; diese Aufzeichnungen oder Unterlagen haben Namen,
 Alter oder Geburtsdatum, soweit möglich ordnungsgemäss bescheinigt, der von ihm
 beschäftigten oder für ihn arbeitenden Personen unter 18 Jahren zu enthalten.
 Art. 10
-1. Dieses Übereinkommen ändert die folgenden Übereinkommen nach Massgabe der
-Bestimmungen dieses Artikels: Übereinkommen über das Mindestalter in gewerblichen Betrieben, 1919, Übereinkommen über das Mindestalter (Arbeit auf See),
-1920, Übereinkommen über das Mindestalter (Landwirtschaft), 1921, Übereinkommen über das Mindestalter (Kohlenzieher und Heizer), 1921, Übereinkommen über
-das Mindestalter (nichtgewerbliche Arbeiten), 1932, Abgeändertes Übereinkommen
-über das Mindestalter (Arbeit auf See), 1936, Abgeändertes Übereinkommen über
-das Mindestalter (Gewerbe), 1937, Abgeändertes Übereinkommen über das Mindestalter (nichtgewerbliche Arbeiten), 1937, Übereinkommen über das Mindestalter
-(Fischer), 1959, und Übereinkommen über das Mindestalter (Untertagearbeiten),
-1965.
-2. Das Inkrafttreten dieses Übereinkommens schliesst weitere Ratifikationen der folgenden Übereinkommen nicht aus: Abgeändertes Übereinkommen über das Mindestalter (Arbeit auf See), 1936, Abgeändertes Übereinkommen über das Mindestalter (Gewerbe), 1937, Abgeändertes Übereinkommen über das Mindestalter (nichtgewerbliche Arbeiten), 1937, Übereinkommen über das Mindestalter (Fischer),
+1. Dieses Übereinkommen ändert die folgenden Übereinkommen nach Massgabe
+der Bestimmungen dieses Artikels: Übereinkommen über das Mindestalter in gewerblichen Betrieben, 1919, Übereinkommen über das Mindestalter (Arbeit auf
+See), 1920, Übereinkommen über das Mindestalter (Landwirtschaft), 1921, Übereinkommen über das Mindestalter (Kohlenzieher und Heizer), 1921, Übereinkommen über das Mindestalter (nichtgewerbliche Arbeiten), 1932, Abgeändertes Übereinkommen über das Mindestalter (Arbeit auf See), 1936, Abgeändertes
+Übereinkommen über das Mindestalter (Gewerbe), 1937, Abgeändertes Übereinkommen über das Mindestalter (nichtgewerbliche Arbeiten), 1937, Übereinkommen
+über das Mindestalter (Fischer), 1959, und Übereinkommen über das Mindestalter
+(Untertagearbeiten), 1965.
+2. Das Inkrafttreten dieses Übereinkommens schliesst weitere Ratifikationen der
+folgenden Übereinkommen nicht aus: Abgeändertes Übereinkommen über das Mindestalter (Arbeit auf See), 1936, Abgeändertes Übereinkommen über das Mindestalter (Gewerbe), 1937, Abgeändertes Übereinkommen über das Mindestalter (nichtgewerbliche Arbeiten), 1937, Übereinkommen über das Mindestalter (Fischer),
 1959, und Übereinkommen über das Mindestalter (Untertagearbeiten), 1965.
 3. Das Übereinkommen über das Mindestalter in gewerblichen Betrieben, 1919, das
 Übereinkommen über das Mindestalter (Arbeit auf See), 1920, das Übereinkommen
@@ -288,17 +288,18 @@ das Mindestalter (nichtgewerbliche Arbeiten), 1932, durch ein Mitglied, das
 jenes Übereinkommen ratifiziert hat, schliesst ohne weiteres die sofortige
 Kündigung des vorgenannten Übereinkommens in sich,
 
-c)
-
-in Bezug auf nichtgewerbliche Arbeiten im Sinne des Abgeänderten Übereinkommens über das Mindestalter (nichtgewerbliche Arbeiten), 1937, durch
-
 Mindestalter für die Zulassung zur Beschäftigung
 
 0.822.723.8
 
+c)
+
+in Bezug auf nichtgewerbliche Arbeiten im Sinne des Abgeänderten Übereinkommens über das Mindestalter (nichtgewerbliche Arbeiten), 1937, durch
 ein Mitglied, das jenes Übereinkommen ratifiziert hat und gemäss Artikel 2
 dieses Übereinkommens ein Mindestalter angibt, das nicht unter 15 Jahren
-liegt, schliesst ohne weiteres die sofortige Kündigung des vorgenannten Übereinkommens in sich,
+liegt, schliesst ohne weiteres die sofortige Kündigung des vorgenannten
+Übereinkommens in sich,
+
 d)
 
 in Bezug auf die Beschäftigung in der Seeschifffahrt durch ein Mitglied, das
@@ -340,15 +341,16 @@ das Mindestalter (Kohlenzieher und Heizer), 1921, gemäss Artikel 12 jenes
 Übereinkommens in sich,
 
 vorausgesetzt, dass dieses Übereinkommen in Kraft getreten ist.
-Art. 11
-Die förmlichen Ratifikationen dieses Übereinkommens sind dem Generaldirektor
-des Internationalen Arbeitsamtes zur Eintragung mitzuteilen.
+
 7
 
 0.822.723.8
 
 Arbeitnehmerschutz
 
+Art. 11
+Die förmlichen Ratifikationen dieses Übereinkommens sind dem Generaldirektor
+des Internationalen Arbeitsamtes zur Eintragung mitzuteilen.
 Art. 12
 1. Dieses Übereinkommen bindet nur diejenigen Mitglieder der Internationalen
 Arbeitsorganisation, deren Ratifikation durch den Generaldirektor eingetragen ist.
@@ -360,8 +362,9 @@ Art. 13
 1. Jedes Mitglied, das dieses Übereinkommen ratifiziert hat, kann es nach Ablauf
 von zehn Jahren, gerechnet von dem Tag, an dem es zum ersten Mal in Kraft getreten ist, durch Anzeige an den Generaldirektor des Internationalen Arbeitsamtes kündigen. Die Kündigung wird von diesem eingetragen. Ihre Wirkung tritt erst ein Jahr
 nach der Eintragung ein.
-2. Jedes Mitglied, das dieses Übereinkommen ratifiziert hat und innerhalb eines Jahres nach Ablauf des im vorigen Absatz genannten Zeitraumes von zehn Jahren von
-dem in diesem Artikel vorgesehenen Kündigungsrecht keinen Gebrauch macht,
+2. Jedes Mitglied, das dieses Übereinkommen ratifiziert hat und innerhalb eines
+Jahres nach Ablauf des im vorigen Absatz genannten Zeitraumes von zehn Jahren
+von dem in diesem Artikel vorgesehenen Kündigungsrecht keinen Gebrauch macht,
 bleibt für einen weiteren Zeitraum von zehn Jahren gebunden. In der Folge kann es
 dieses Übereinkommen jeweils nach Ablauf eines Zeitraumes von zehn Jahren nach
 Massgabe dieses Artikels kündigen.
@@ -376,8 +379,7 @@ Art. 15
 Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der
 Vereinten Nationen12 vollständige Auskünfte über alle von ihm nach Massgabe der
 vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
-Art. 16
-Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
+
 12
 
 8
@@ -388,6 +390,8 @@ Mindestalter für die Zulassung zur Beschäftigung
 
 0.822.723.8
 
+Art. 16
+Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
 Art. 17
 1. Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende
 Übereinkommen ganz oder teilweise abändert, und sieht das neue Übereinkommen
@@ -416,14 +420,13 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 13. September 200613
+Geltungsbereich am 23. August 201013
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägyptena
 Albanienb
@@ -462,8 +465,7 @@ Dschibutib
 Ecuadora
 El Salvadora
 Eritreaa
-Fidschic
-Finnlandc
+Estlandc
 
 9. Juni
 1999
@@ -535,10 +537,8 @@ Finnlandc
 1996
 22. Februar
 2000
-3. Januar
-2002
-13. Januar
-1976
+15. März
+2007
 
 9. Juni
 16. Februar
@@ -577,8 +577,7 @@ Finnlandc
 19. September
 23. Januar
 22. Februar
-3. Januar
-13. Januar
+15. März
 
 13
 
@@ -621,24 +620,25 @@ Finnlandc
 2001
 1997
 2001
-2004
-1977
+2008
 
+AS 2001 1436, 2005 1751, 2006 4207 und 2010 3995.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
-
-Mindestalter für die Zulassung zur Beschäftigung
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.822.723.8
+
+Mindestalter für die Zulassung zur Beschäftigung
 
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Fidschic
+Finnlandc
 Frankreichb
 Gambiaa
 Georgienc
@@ -646,7 +646,9 @@ Grenadab
 Griechenlandc
 Guatemalaa
 Guineab
+Guinea-Bissaua
 Guyanac
+Haitia
 Hondurasa
 Indonesienc
 Irakc
@@ -664,6 +666,7 @@ Kasachstanb
 Katarb
 Keniab
 Kirgisistanb
+Kiribatia
 Kolumbiena
 Komorenc
 Kongo (Brazzaville)a
@@ -677,13 +680,11 @@ Lesothoc
 Lettlandc
 Libanona
 Libyenc
-Litauenb
-Luxemburgc
-Madagaskarc
-Malawia
-Malaysiac
-Maltab
 
+3. Januar
+2002
+13. Januar
+1976
 13. Juli
 1990
 4. September 2000
@@ -696,8 +697,12 @@ Maltab
 1990
 6. Juni
 2003
+5. März
+2009
 15. April
 1998
+3. Juni
+2009
 9. Juni
 1980
 7. Juni
@@ -731,6 +736,8 @@ Maltab
 1979
 31. März
 1992
+17. Juni
+2009
 2. Februar
 2001
 17. März
@@ -755,17 +762,9 @@ Maltab
 2003
 19. Juni
 1975
-22. Juni
-1998
-24. März
-1977
-31. Mai
-2000
-19. November 1999
-9. September 1997
-9. Juni
-1988
 
+3. Januar
+13. Januar
 13. Juli
 4. September
 23. September
@@ -773,7 +772,9 @@ Maltab
 14. März
 27. April
 6. Juni
+5. März
 15. April
+3. Juni
 9. Juni
 7. Juni
 13. Februar
@@ -791,6 +792,7 @@ Maltab
 3. Januar
 9. April
 31. März
+17. Juni
 2. Februar
 17. März
 26. November
@@ -804,13 +806,9 @@ Maltab
 2. Juni
 10. Juni
 19. Juni
-22. Juni
-24. März
-31. Mai
-19. November
-9. September
-9. Juni
 
+2004
+1977
 1991
 2001
 1997
@@ -818,7 +816,9 @@ Maltab
 1987
 1991
 2004
+2010
 1999
+2010
 1981
 2000
 1986
@@ -836,6 +836,7 @@ Maltab
 2007
 1980
 1993
+2010
 2002
 2005
 2000
@@ -849,12 +850,7 @@ Maltab
 2007
 2004
 1976
-1999
-1978
-2001
-2000
-1998
-1989
+
 11
 
 0.822.723.8
@@ -864,18 +860,24 @@ Arbeitnehmerschutz
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Litauenb
+Luxemburgc
+Madagaskarc
+Malawia
+Malaysiac
 Malic
+Maltab
 Marokkoc
 Mauretaniena
 Mauritiusc
 Mazedonienc
 Moldaub
 Mongoleic
+Montenegroc
 Mosambikc
 Namibiaa
 Nepala
@@ -899,23 +901,26 @@ Ruandaa
 Rumänienb
 Russlandb
 Sambiac
+Samoac
 San Marinob
 São Tomé und Príncipea
 Schwedenc
 Schweiz* c
 Senegal* c
 Serbienc
-Seychellen c
-Simbabwe
-Singapurc
-Slowakeic
-Slowenienc
-Spanienc
-Sri Lankaa
-St. Kitts und Nevisb
 
+22. Juni
+1998
+24. März
+1977
+31. Mai
+2000
+19. November 1999
+9. September 1997
 11. März
 2002
+9. Juni
+1988
 6. Januar
 2000
 3. Dezember 2001
@@ -924,6 +929,8 @@ St. Kitts und Nevisb
 17. November 1991 N
 21. September 1999
 16. Dezember 2002
+3. Juni
+2006 N
 16. Juni
 2003
 15. November 2000
@@ -963,6 +970,8 @@ St. Kitts und Nevisb
 1979
 9. Februar
 1976
+29. Oktober
+2008
 1. Februar
 1995
 4. Mai
@@ -973,6 +982,145 @@ St. Kitts und Nevisb
 1999
 15. Dezember 1999
 24. November 2000 N
+
+22. Juni
+24. März
+31. Mai
+19. November
+9. September
+11. März
+9. Juni
+6. Januar
+3. Dezember
+30. Juli
+17. November
+21. September
+16. Dezember
+3. Juni
+16. Juni
+15. November
+30. Mai
+2. November
+14. September
+24. März
+4. Dezember
+2. Oktober
+8. Juli
+21. Juli
+18. September
+6. Juli
+31. Oktober
+2. Juni
+3. März
+13. November
+4. Juni
+22. März
+20. Mai
+15. April
+19. November
+3. Mai
+9. Februar
+29. Oktober
+1. Februar
+4. Mai
+23. April
+17. August
+15. Dezember
+6. Dezember
+
+12
+
+1999
+1978
+2001
+2000
+1998
+2003
+1989
+2001
+2002
+1991
+1991
+2000
+2003
+2006
+2004
+2001
+1998
+1982
+1977
+1987
+1979
+2003
+1981
+2006
+2001
+2007
+2001
+2001
+2005
+2003
+1999
+1979
+1999
+1982
+1976
+1980
+1977
+2009
+1996
+2006
+1991
+2000
+2000
+1984
+
+0.822.723.8
+
+Mindestalter für die Zulassung zur Beschäftigung
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Seychellenc
+Simbabwe
+Singapurc
+Slowakeic
+Slowenienc
+Spanienc
+Sri Lankaa
+St. Kitts und Nevisb
+St. Vincent und die
+Grenadinena
+Südafrikac
+Sudana
+Swasilandc
+Syrienc
+Tadschikistanb
+Tansaniaa
+Thailand* c
+Togoa
+Trinidad und Tobagob
+Tschada
+Tschechische Republikc
+Tunesienb
+Türkeic
+Ugandaa
+Ukraineb
+Ungarnb
+Uruguayc
+Usbekistanc
+Venezuelaa
+Vereinigte Arabische Emiratec
+Vereinigtes Königreich* b
+Vietnamc
+Zentralafrikanische Republika
+Zypernc
+
 7. März
 2000
 6. Juni
@@ -988,126 +1136,23 @@ St. Kitts und Nevisb
 3. Juni
 2005
 
-11. März
-2003
-6. Januar
-2001
-3. Dezember 2002
-30. Juli
-1991
-17. November 1991
-21. September 2000
-16. Dezember 2003
-16. Juni
-2004
-15. November 2001
-30. Mai
-1998
-2. November 1982
-14. September 1977
-24. März
-1987
-4. Dezember 1979
-2. Oktober
-2003
-8. Juli
-1981
-21. Juli
-2006
-18. September 2001
-6. Juli
-2007
-31. Oktober
-2001
-2. Juni
-2001
-3. März
-2005
-13. November 2003
-4. Juni
-1999
-22. März
-1979
-20. Mai
-1999
-15. April
-1982
-19. November 1976
-3. Mai
-1980
-9. Februar
-1977
-1. Februar
-1996
-4. Mai
-2006
-23. April
-1991
-17. August
-2000
-15. Dezember 2000
-6. Dezember 1984
 7. März
-2001
 6. Juni
-2001
-7. November 2006
-29. September 1998
+7. November
+29. September
 29. Mai
-1993
 16. Mai
-1978
 11. Februar
-2001
 3. Juni
+
+2001
+2001
 2006
-
-12
-
-Mindestalter für die Zulassung zur Beschäftigung
-
-Vertragsstaaten
-
-St. Vincent und die
-Grenadinena
-Südafrikac
-Sudana
-Swasilandc
-Syrienc
-Tadschikistanb
-Tansaniaa
-Thailand* c
-Togoa
-Trinidad und Tobagob
-Tschada
-Tunesienb
-Türkeic
-Ugandaa
-Ukraineb
-Ungarnb
-Uruguayc
-Venezuelaa
-Vereinigte Arabische Emiratec
-Vereinigtes Königreich* b
-Vietnamc
-Zentralafrikanische Republika
-Zypernc
-*
-
-a
-b
-c
-d
-e
-f
-
-0.822.723.8
-
-Ratifikation
-Nachfolgeerklärung
-(N)
-
-In-Kraft-Treten
+1998
+1993
+1978
+2001
+2006
 
 25. Juli
 2006
@@ -1127,6 +1172,8 @@ In-Kraft-Treten
 3. September 2004
 21. März
 2005
+26. April
+2007
 19. Oktober
 1995
 30. Oktober
@@ -1139,6 +1186,8 @@ In-Kraft-Treten
 1998
 2. Juni
 1977
+6. März
+2009
 15. Juli
 1987
 2. Oktober
@@ -1163,12 +1212,14 @@ In-Kraft-Treten
 16. März
 3. September
 21. März
+26. April
 19. Oktober
 30. Oktober
 25. März
 3. Mai
 28. Mai
 2. Juni
+6. März
 15. Juli
 2. Oktober
 7. Juni
@@ -1187,12 +1238,14 @@ In-Kraft-Treten
 1985
 2005
 2006
+2008
 1996
 1999
 2004
 1980
 1999
 1978
+2009
 1988
 1999
 2001
@@ -1200,8 +1253,17 @@ In-Kraft-Treten
 2001
 1998
 
+*
+
+a
+b
+c
+d
+e
+f
+
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Internationalen Arbeitsorganisation:
 http://www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
@@ -1212,15 +1274,15 @@ Anwendung mit Abweichungen.
 Anwendung ohne Abweichungen.
 Nicht anwendbar auf die Färöer-Inseln und Grönland.
 
+13
+
+0.822.723.8
+
+Arbeitnehmerschutz
+
 Vorbehalte und Erklärungen
 Schweiz
 Im Sinne von Artikel 3 des Übereinkommens liegt das Mindestalter bei Untertagearbeiten beim vollendeten 19. Lebensjahr und beim vollendeten 20. Lebensjahr bei
 Lehrlingen.
 
-13
-
-0.822.723.8
-
 14
-
-Arbeitnehmerschutz
