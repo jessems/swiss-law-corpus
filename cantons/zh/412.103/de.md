@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2010-02-01"
-source: "https://zh.odat.ch/cc/412.103-068.html"
+version: "2010-08-23"
+source: "https://zh.odat.ch/cc/412.103-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -50,7 +50,7 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>1</sup> Integrative Förderung ist die zusätzliche Unterstützung von Schülerinnen und Schülern in der Regelklasse durch eine Förderlehrperson.
 
-<sup>2</sup> Die Förderlehrperson setzt mindestens einen Drittel ihres Pensums für den gemeinsamen Unterricht mit den Regellehrpersonen ein. Liegen besondere Umstände vor, kann dieser Anteil unterschritten werden.
+<sup>2</sup> Die Förderlehrperson setzt in Absprache mit der Regellehrperson einen Teil ihres Pensums für den gemeinsamen Unterricht ein. Bei Uneinigkeit entscheidet die Schulleitung über den Umfang des gemeinsamen Unterrichts.[^4]
 
 <sup>3</sup> Die Regel- und die Förderlehrperson sprechen sich über die gemeinsam erteilten Lektionen, über die Lernziele und über die Beurteilung ab.
 
@@ -65,15 +65,16 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>3</sup> Die Regellehrperson trägt die Verantwortung im Sinne von § 26 Abs. 1 VSG.
 
-###### § 8 Mindestangebot
+###### § 8[^4] Mindestangebot
 
-<sup>1</sup> Die Gemeinden setzen pro 100 Schülerinnen oder Schüler mindestens folgende Anteile der ihnen gemäss § 3 des Lehrerpersonalgesetzes[^4] zugeteilten Vollzeiteinheiten für Förderlehrpersonen ein:
+<sup>1</sup> Die Gemeinden setzen pro 100 Schülerinnen und Schüler mindestens folgende Anteile der ihnen gemäss § 3 des Lehrerpersonalgesetzes[^5] zugeteilten Vollzeiteinheiten für Förderlehrpersonen ein:
 
 - a. 0,4 auf der Kindergartenstufe,
-- b. 0,5 auf der Primarstufe,
-- c. 0,3 auf der Sekundarstufe.
+- b. 0,5 auf der Primarstufe.
 
-<sup>2</sup> Soweit eine Gemeinde das Höchstangebot für Therapien gemäss § 11 nicht ausschöpft, kann sie die ihr zugeteilten Vollzeiteinheiten im Umfang dieser Differenz auf eigene Kosten erhöhen. Die Erhöhung bedarf der Bewilligung durch die Bildungsdirektion.
+<sup>2</sup> Auf der Sekundarstufe legen die Gemeinden Art und Umfang der Integrativen Förderung fest.
+
+<sup>3</sup> Soweit eine Gemeinde das Höchstangebot für Therapien gemäss § 11 nicht ausschöpft, kann sie die ihr zugeteilten Vollzeiteinheiten im Umfang dieser Differenz auf eigene Kosten erhöhen. Die Erhöhung bedarf der Bewilligung durch die Bildungsdirektion.
 
 ## B. Therapien
 
@@ -183,7 +184,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 - c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
 - d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
 
-<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^5] Anwendung.
+<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^6] Anwendung.
 
 ###### § 22 Integrierte Sonderschulung
 
@@ -282,7 +283,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>1</sup> Diese Verordnung tritt auf Beginn des Schuljahres 2008/09 (18. August 2008) in Kraft.
 
-<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^6] gelten die Bestimmungen dieser Verordnung
+<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^7] gelten die Bestimmungen dieser Verordnung
 
 - a. für die Gemeinden der ersten Staffel ab dem Schuljahr 2008/09, ausgenommen §§ 8 und 11,
 - b. für die Gemeinden der zweiten und dritten Staffel ein bzw. zwei Jahre später.
@@ -292,6 +293,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 [^1]: Fassung gemäss RRB vom 16. Dezember 2009 (OS 65, 17; ABl 2009, 2651). In Kraft seit 1. Februar 2010.
 [^2]: OS 62, 305; Begründung siehe ABl 2007, 1407.
 [^3]: LS 412.100.
-[^4]: LS 412.31. Heute: Lehrpersonalgesetz.
-[^5]: LS 412.101.
-[^6]: LS 412.100.2.
+[^4]: Fassung gemäss RRB vom 7. Juli 2010 (OS 65, 598; ABl 2010, 1515). In Kraft seit 23. August 2010.
+[^5]: LS 412.31. Heute: Lehrpersonalgesetz.
+[^6]: LS 412.101.
+[^7]: LS 412.100.2.
