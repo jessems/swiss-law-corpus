@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convenzione di Stoccolma del 22 maggio 2001 sugli inquinanti organici persistenti (Convenzione POP) (con allegati)"
 lang: "it"
-version: "2010-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20100421/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20100421-it-pdf-a.pdf"
+version: "2010-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20100826/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20100826-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 giugno 20032
 Ratificata con strumenti depositati dalla Svizzera il 30 luglio 2003
 Entrata in vigore per la Svizzera il 17 maggio 2004
 
-(Stato 21 aprile 2010)
+(Stato 26 agosto 2010)
 
 Le Parti alla presente Convenzione,
 riconoscendo che gli inquinanti organici persistenti possiedono proprietà tossiche,
@@ -1404,7 +1404,7 @@ Fatto a Stoccolma il ventidue maggio duemilauno.
 
 Inquinanti organici persistenti
 
-Allegato A
+Allegato A6
 
 Eliminazione
 Parte I
@@ -1412,7 +1412,7 @@ Sostanza chimica
 
 Attività
 
-Deroga specifica
+Deroga specifica7
 
 Aldrina*
 N. CAS: 309-00-2
@@ -1424,19 +1424,78 @@ Nessuna
 Ectoparassiticida locale
 Insetticida
 
-Clordano*
-N. CAS: 57-74-9
+Alfaesaclorocicloesano*
+N. CAS: 319-84-6
 
 Produzione
 Uso
 
-Come ammessa per le Parti iscritte nel registro
+Nessuna
+Nessuno
+
+Betaesaclorocicloesano*
+N. CAS: 319-85-7
+
+Produzione
+Uso
+
+Nessuna
+Nessuno
+
+Clordano*
+N. CAS: 57-74-9
+
+Produzione
+
+Come ammessa per le Parti iscritte nel
+registro
 Ectoparassiticida locale
 Insetticida
 Insetticida contro le termiti
-Insetticida contro le termiti in edifici e dighe
+Insetticida contro le termiti in edifici e
+dighe
 Insetticida contro le termiti su strade
 Additivo in adesivi per compensati
+
+Uso
+
+Clordecone*
+N. CAS: 143-50-0
+
+6
+
+7
+
+Produzione
+Uso
+
+Nessuna
+Nessuno
+
+Aggiornato dalle Dec. n. SC-4/10 a SC-4/18 della Conferenza delle Parti adottate
+l'8 mag. 2009, in vigore dal 26 ago. 2010 (RU 2011 4405). Giusta l'art. 22 par. 4
+della Conv. le mod. sono in vigore per il Canada dal 4 apr. 2011 e per la Spagna dal
+14 nov. 2011. Giusta l’art. 22 par. 3 lett. b e c, nonché al par. 4 della Conv., la Nuova
+Zelanda ha sottoposto una notifica al depositario. Per tale Stato parte gli emendamenti
+non sono dunque entrati in vigore.
+Va rilevato che in data 17 mag. 2009 nessuna delle Parti era registrata per le deroghe
+specifiche elencate nell’allegato A concernenti l’aldrina, il clordano, la dieldrina,
+l’eptacloro, l’esaclorobenzene e il mirex. Pertanto, conformemente all’art. 4 par. 9 della
+Convenzione, per dette deroghe, indicate in corsivo nella presente tabella, non possono
+essere ammesse nuove registrazioni.
+
+25
+
+0.814.03
+
+Protezione dell'equilibrio ecologico
+
+Colonel D
+Sostanza chimica
+
+Attività
+
+Deroga specifica
 
 Dieldrina*
 N. CAS: 60-57-1
@@ -1454,71 +1513,143 @@ Produzione
 Uso
 
 Nessuna
-Nessuna
+Nessuno
 
 Eptacloro*
 N. CAS: 76-44-8
 
 Produzione
+
+Nessuna
+
+Uso
+
+Insetticida contro le termiti
+Insetticida contro le termiti in strutture
+di case
+Insetticida contro le termiti
+(sotterraneo)
+Trattamento del legno
+In cassette di diramazione dei cavi
+interrate
+
+Esabromobifenile*
+N. CAS: 36355-01-8
+
+Produzione
 Uso
 
 Nessuna
-Insetticida contro le termiti
-Insetticida contro le termiti in strutture di case
-Insetticida contro le termiti (sotterraneo)
-Trattamento del legno
-In cassette di diramazione dei cavi interrate
+Nessuno
+
+Esabromodifeniletere*
+e
+eptabromodifeniletere*
+
+Produzione
+Uso
+
+Nessuna
+Articoli conformemente alle
+disposizioni della parte IV del presente
+allegato
 
 Esaclorobenzene
 N. CAS: 118-74-1
 
 Produzione
-Uso
 
-Come ammessa per le Parti iscritte nel registro
+Come ammessa per le Parti iscritte nel
+registro
 Prodotto intermedio
 Solvente nei pesticidi
-Prodotto intermedio in sistemi chiusi limitati a
-un sito
+Prodotto intermedio in sistemi chiusi
+limitati a un sito8
+
+Uso
+
+Lindano*
+N. CAS: 58-89-9
+
+Produzione
+Uso
+
+Nessuna
+Prodotto farmaceutico per il trattamento
+di seconda linea dei pidocchi e della
+scabbia nelle persone
 
 Mirex*
+
 Produzione
-N. CAS: 2385-85-5 Uso
 
-Come ammessa per le Parti iscritte nel registro
-Insetticida contro le termiti
+Come ammessa per le Parti iscritte nel
+registro
 
-25
+8
+
+26
+
+Si rileva che, benché la deroga specifica per l’utilizzo dell’esaclorobenzene quale prodotto intermedio in sistemi chiusi limitati a un sito non sia più valida, tale utilizzo rimane
+possibile conformemente alla nota (iii).
 
 0.814.03
 
-Sostanza chimica
+Inquinanti organici persistenti
 
-Protezione dell'equilibrio ecologico
+Sostanza chimica
 
 Attività
 
 Deroga specifica
 
+N. CAS: 2385-85-5
+
+Uso
+
+Insetticida contro le termiti
+
+Pentaclorobenzene*
+N. CAS: 608-93-5
+
 Produzione
-Toxafene*
-N. CAS: 8001-35-2 Uso
-
-Nessuna
-Nessuna
-
-Bifenili policlorurati Produzione
-(PCB)*
 Uso
 
 Nessuna
-Articoli in uso conformemente alle disposizioni
-della parte II del presente allegato
+Nessuno
+
+Bifenili policlorurati
+(PCB)*
+
+Produzione
+Uso
+
+Nessuna
+Articoli in uso conformemente alle
+disposizioni della parte II del presente
+allegato
+
+Tetrabromodifeniletere* Produzione
+e
+Uso
+pentabromodifeniletere*
+
+Nessuna
+Articoli conformemente alle disposizioni della parte V del presente allegato
+
+Toxafene*
+N. CAS: 8001-35-2
+
+Produzione
+Uso
+
+Nessuna
+Nessuno
 
 Note:
 i)
 
-Salvo diversa disposizione nella presente Convenzione, i quantitativi di una
+Salvo diversa disposizione della presente Convenzione, i quantitativi di una
 sostanza chimica presenti non intenzionalmente in prodotti e articoli sotto
 forma di contaminanti traccia sono esclusi dal presente allegato.
 
@@ -1527,45 +1658,55 @@ ii)
 La presente nota non va intesa come una deroga specifica riguardante la
 produzione e l’uso ai fini dell’articolo 3 paragrafo 2. I quantitativi di una
 sostanza chimica presenti sotto forma di costituenti di articoli fabbricati
-oppure già in uso prima dell’entrata in vigore o alla data di entrata in vigore
-dell’obbligo corrispondente per detta sostanza chimica sono esclusi dal presente allegato, a condizione che le Parti interessate abbiano notificato al
-Segretariato che quel particolare tipo di articolo resta in uso sul loro territorio. Il Segretariato rende pubbliche tali notifiche.
+oppure già in uso prima o al momento dell’entrata in vigore dell’obbligo
+corrispondente per detta sostanza chimica sono esclusi dal presente allegato,
+a condizione che le Parti interessate abbiano notificato al Segretariato che
+quel particolare tipo di articolo rimane in uso sul loro territorio. Il
+Segretariato rende pubbliche tali notifiche.
 
 iii) La presente nota, che non si applica alle sostanze chimiche il cui nome è
-seguito da un asterisco nella colonna «sostanza chimica» della parte I del
+seguito da un asterisco nella colonna «Sostanza chimica» della parte I del
 presente allegato, non va intesa come una deroga specifica riguardante la
 produzione e l’uso ai fini dell’articolo 3 paragrafo 2. Visto che nell’ambito
 della produzione e dell’uso di un prodotto intermedio in sistemi chiusi limitati a un sito non dovrebbero esserci quantitativi apprezzabili della sostanza
 chimica che raggiungono l’essere umano o l’ambiente, una Parte, previa
 notifica al Segretariato, può autorizzare la produzione e l’uso, quale prodotto
 intermedio in sistemi chiusi limitati a un sito, di quantitativi di una sostanza
-chimica inclusa nel presente allegato che è trasformata chimicamente durante la produzione di altre sostanze chimiche che, in base ai criteri dell’allegato D paragrafo 1, non presentano le caratteristiche degli inquinanti organici
-persistenti. Detta notifica deve includere informazioni sulla produzione totale e sull’uso della sostanza chimica, o una stima realistica di tali dati, e
-informazioni concernenti la natura del processo in sistema chiuso limitato a
-un sito, compresa la quantità di qualsiasi inquinante organico persistente
+chimica inclusa nel presente allegato che è trasformata chimicamente
+durante la produzione di altre sostanze chimiche che, in base ai criteri
+dell’allegato D paragrafo 1, non presentano le caratteristiche degli inquinanti
+organici persistenti. Detta notifica deve includere i dati relativi alla produzione totale e all’uso della sostanza chimica, o una stima realistica di tali
+dati, e informazioni concernenti la natura del processo in sistema chiuso
+27
+
+0.814.03
+
+Protezione dell'equilibrio ecologico
+
+limitato a un sito, compresa la quantità di inquinante organico persistente
 utilizzato come materiale di partenza non trasformato e presente non intenzionalmente sotto forma di contaminante traccia nel prodotto finale. Questa
-procedura si applica salvo diversa disposizione nel presente allegato. Il
+procedura si applica salvo diversa disposizione del presente allegato. Il
 Segretariato mette queste notifiche a disposizione della Conferenza delle
 Parti e del pubblico. Questa produzione o utilizzazione non è considerata
 una deroga specifica riguardante la produzione e l’uso e va sospesa dopo un
 periodo di dieci anni, a meno che la Parte interessata non presenti una nuova
 notifica al Segretariato, nel qual caso il termine sarà prorogato di altri dieci
-26
-
-Inquinanti organici persistenti
-
-0.814.03
-
 anni, a meno che la Conferenza delle Parti non decida diversamente, dopo
 aver esaminato la produzione e l’uso. La procedura di notifica può essere
 ripetuta.
-iv) Tutte le deroghe specifiche previste dal presente allegato possono essere fatte valere dalle Parti che le hanno fatte iscrivere nel registro conformemente
-all’articolo 4, fatta eccezione per la deroga concernente l’uso di bifenili policlorurati negli articoli in uso conformemente alle disposizioni della parte II
-del presente allegato, che può essere fatta valere da tutte le Parti.
+iv) Tutte le deroghe specifiche previste dal presente allegato possono essere
+fatte valere dalle Parti che le hanno fatte iscrivere nel registro conformemente all’articolo 4, fatta eccezione per le deroghe concernenti l’uso di bifenili
+policlorurati negli articoli in uso conformemente alle disposizioni della parte
+II, deroghe di cui tutte le parti possono prevalersi, l’uso di esabromodifeniletere e di eptabromodifeniletere conformemente alle disposizioni della
+parte IV, nonché l’uso di tetrabromodifeniletere e di pentabromodifeniletere
+conformemente alle disposizioni della parte V del presente allegato.
 
 Parte II
 Bifenili policlorurati
 Ciascuna Parte:
+
+28
+
 a)
 
 ai fini dell’eliminazione dell’uso di bifenili policlorurati nelle attrezzature
@@ -1588,7 +1729,14 @@ bifenili policlorurati:
 i) uso unicamente in attrezzature intatte ed ermetiche e solo in aree in cui
 i rischi di emissione nell’ambiente possono essere ridotti al minimo e vi
 si può rimediare rapidamente,
-ii) rinuncia all’uso in attrezzature situate in aree associate alla produzione
+
+Inquinanti organici persistenti
+
+0.814.03
+
+ii)
+
+rinuncia all’uso in attrezzature situate in aree associate alla produzione
 o alla trasformazione di alimenti per l’essere umano o per gli animali,
 iii) in caso di uso in aree popolate, compresi gli ospedali e le scuole, adozione di tutte le misure ragionevoli per prevenire i guasti ai sistemi elettrici che potrebbero provocare un incendio e ispezione regolare delle
 attrezzature per individuare eventuali perdite;
@@ -1604,13 +1752,6 @@ d)
 salvo per le operazioni di manutenzione e servizio, non autorizza il ricupero
 ai fini di una riutilizzazione in altre attrezzature di liquidi con un tenore di
 bifenili policlorurati superiore allo 0,005 per cento;
-27
-
-0.814.03
-
-28
-
-Protezione dell'equilibrio ecologico
 
 e)
 
@@ -1638,11 +1779,99 @@ Conferenza delle Parti esamina i progressi fatti nell’eliminazione dei bifenil
 policlorurati a intervalli di cinque anni, o in base a un’altra periodicità
 opportuna, tenendo conto di questi rapporti.
 
+Parte III
+Definizioni
+Ai fini del presente allegato:
+a.
+
+«Esabromodifeniletere» e «eptabromodifeniletere» designano il 2,2',4,4',5,5'esabromodifeniletere (BDE-153, N. CAS: 68631-49-2), il 2,2',4,4',5,6'esabromodifeniletere (BDE-154, N. CAS: 207122-15-4), il 2,2',3,3',4,5',6eptabromodifeniletere (BDE-175, N. CAS: 446255-22-7), il 2,2',3,4,4',5',6eptabromodifeniletere (BDE-183, N. CAS: 207122-16-5), nonché gli altri
+esa- ed eptabromodifenileteri presenti nell’octabromodifeniletere in commercio.
+
+29
+
 0.814.03
+b.
+
+Protezione dell'equilibrio ecologico
+
+«Tetrabromodifeniletere» e «pentabromodifeniletere» designano il 2,2',4,4'tetrabromodifeniletere (BDE-47, N. CAS: 5436-43-1), il 2,2',4,4',5pentabromodiphényléther (BDE-99, N. CAS: 60348-60-9) nonché gli altri
+tetra- e pentabromodifenileteri presenti nel pentabromodifeniletere in commercio.
+
+Parte IV
+Esabromodifeniletere e eptabromodifeniletere
+1 Una Parte può autorizzare il riciclaggio di articoli contenenti o che potrebbero
+
+contenere esabromodifeniletere e eptabromodifeniletere, come pure l’utilizzo e lo
+smaltimento definitivo di articoli fabbricati a partire da materiali riciclati contenenti
+o che potrebbero contenere esabromodifeniletere e eptabromodifeniletere, purché:
+a.
+
+il riciclaggio e lo smaltimento definitivo siano effettuati in modo ecologico e
+non permettano di recuperare esabromodifeniletere e eptabromodifeniletere
+ai fini del riutilizzo;
+
+b.
+
+la Parte adotti misure per impedire l’esportazione di articoli contenenti
+concentrazioni di esabromodifeniletere e di eptabromodifeniletere superiori
+a quelle autorizzate negli articoli venduti, utilizzati, importati o fabbricati sul
+proprio territorio;
+
+c.
+
+la Parte abbia espresso al Segretariato la propria intenzione di ricorrere alla
+presente deroga.
+
+2 Nel corso della sua sesta riunione ordinaria e, in seguito, durante una riunione
+
+ordinaria su due, la Conferenza delle Parti valuterà i progressi compiuti dalle Parti
+nella realizzazione del loro fine ultimo di eliminare l’esabromodifeniletere e
+l’eptabromodifeniletere contenuti negli articoli e vaglierà l’opportunità di mantenere
+la presente deroga. In ogni caso, quest’ultima scadrà al più tardi nel 2030.
+
+Parte V
+Tetrabromodifeniletere e pentabromodifeniletere
+1 Una Parte può autorizzare il riciclaggio di articoli contenenti o che potrebbero
+
+contenere tetrabromodifeniletere e pentabromodifeniletere, nonché l’utilizzo e lo
+smaltimento definitivo di articoli fabbricati a partire da materiali riciclati contenenti
+o che potrebbero contenere tetrabromodifeniletere e pentabromodifeniletere, purché:
+
+30
+
+a.
+
+il riciclaggio e lo smaltimento definitivo siano effettuati in modo razionale
+dal profilo ecologico e non permettano di recuperare tetrabromodifeniletere
+e pentabromodifeniletere ai fini del riutilizzo;
+
+b.
+
+la Parte non consenta che la presente deroga comporti l’esportazione di articoli contenenti concentrazioni di tetrabromodifeniletere e di pentabromodifeniletere superiori a quelle autorizzate sul proprio territorio;
 
 Inquinanti organici persistenti
 
-Allegato B
+c.
+
+0.814.03
+
+la Parte abbia espresso al Segretariato la propria intenzione di ricorrere alla
+presente deroga.
+
+2 Nel corso della sua sesta riunione ordinaria e, in seguito, durante una riunione
+
+ordinaria su due, la Conferenza delle Parti valuterà i progressi compiuti dalle Parti
+nella realizzazione del loro fine ultimo di eliminare il tetrabromodifeniletere e il
+pentabromodifeniletere contenuti negli articoli e vaglierà l’opportunità di mantenere
+la presente deroga. In ogni caso, quest’ultima scadrà al più tardi nel 2030.
+
+31
+
+0.814.03
+
+Protezione dell'equilibrio ecologico
+
+Allegato B9
 
 Limitazione
 Parte I
@@ -1650,7 +1879,7 @@ Sostanza chimica
 
 Attività
 
-Scopo accettabile o deroga specifica
+Scopo accettabile o deroga specifica10
 
 DDT
 
@@ -1679,49 +1908,192 @@ Deroga specifica:
 produzione di dicofol
 prodotto intermedio
 
+9
+
+10
+
+32
+
+Aggiornato dalle Dec. n. SC-4/10 a SC-4/18 della Conferenza delle Parti adottate
+l'8 mag. 2009, in vigore dal 26 ago. 2010 (RU 2011 4405). Giusta l'art. 22 par. 4
+della Conv. le mod. sono in vigore per il Canada dal 4 apr. 2011 e per la Spagna dal
+14 nov. 2011. Giusta l’art. 22 par. 3 lett. b e c, nonché al par. 4 della Conv., la Nuova
+Zelanda ha sottoposto una notifica al depositario. Per tale Stato parte gli emendamenti
+non sono dunque entrati in vigore.
+Va rilevato che in data 17 mag. 2009 nessuna delle Parti era registrata per le deroghe
+specifiche elencate nell’allegato B concernenti il DDT. Pertanto, conformemente all’art. 4
+par. 9 della Convenzione, per detta deroga, indicata in corsivo nella presente tabella, non
+possono essere ammesse nuove registrazioni.
+
+0.814.03
+
+Inquinanti organici persistenti
+
+Sostanza chimica
+
+Attività
+
+Scopo accettabile o deroga specifica
+
+Acido perfluorottano
+solfonico
+(N. CAS: 1763-23-1), i suoi
+salia e
+fluoruro di perfluorottano
+sulfonile
+(N. CAS: 307-35-7)
+
+Produzione
+
+Scopo accettabile:
+conformemente alla parte III del
+presente allegato, produzione di altre
+sostanze chimiche destinate
+esclusivamente agli usi elencati qui
+di seguito;
+produzione finalizzata agli usi
+elencati qui di seguito.
+
+a Per esempio:
+
+perfluorottano solfonato di
+potassio
+(N. CAS: 2795-39-3);
+perfluorottano solfonato
+di litio
+(N. CAS: 29457-72-5);
+perfluorottano solfonato di
+ammonio
+(N. CAS: 29081-56-9);
+perfluorottano solfonato di
+dietanolammonio
+(N. CAS: 70225-14-8);
+perfluorottano solfonato di
+tetraetilammonio
+(N. CAS: 56773-42-3);
+perfluorottano solfonato di
+didecildimetilammonio
+(N. CAS: 251099-16-8)
+
+Uso
+
+Deroga specifica:
+come ammessa per le Parti iscritte
+nel registro.
+Scopo accettabile:
+uso conforme alla parte III del
+presente allegato nei seguenti scopi
+accettabili o in quanto prodotto
+intermedio per la produzione di
+sostanze chimiche nei seguenti scopi
+accettabili:
+– fotografia e produzione di
+immagini
+– resine fotosensibili e rivestimenti
+antiriflesso per semiconduttori
+– agente di attacco per l’incisione di
+semiconduttori composti e di filtri
+ceramici
+– fluidi idraulici per l’aviazione
+– metallizzazione (rivestimento in
+metallo duro) in sistemi a circuito
+chiuso
+– determinati apparecchi medici
+(come i fogli di copolimero di
+etilene e di tetrafuoroetilene
+(ETFE) e produzione dell’ETFE
+radio-opaco, apparecchiature di
+diagnosi medica in vitro e filtri
+colorati per sensori CCD)
+– schiuma antincendio–
+esche
+per la lotta contro le formiche
+tagliafoglie dei generi Atta spp. e
+Acromyrmex spp.
+
+33
+
+0.814.03
+
+Sostanza chimica
+
+Protezione dell'equilibrio ecologico
+
+Attività
+
+Scopo accettabile o deroga specifica
+
+Deroga specifica:
+per gli usi specifici o l’uso in quanto
+prodotto intermedio finalizzato alla
+produzione di sostanze chimiche
+destinate agli usi specifici seguenti:
+– fotomaschere nelle industrie dei
+semiconduttori e degli schermi a
+cristalli liquidi
+– metallizzazione (rivestimento in
+metallo duro)
+– metallizzazione (rivestimento
+decorativo in metallo)
+– componenti elettrici ed elettronici
+di determinate stampanti e
+fotocopiatrici colore
+– insetticidi per la lotta contro le
+formiche del fuoco rosse importate
+e le termiti
+– produzione petrolifera
+chimicamente assistita
+– tappeti
+– cuoio e abbigliamento
+– tessili e imbottiture
+– carta e imballaggi
+– rivestimenti e additivi per
+rivestimenti
+– caucciù e materie plastiche
 Note:
 i)
 
-Salvo diversa disposizione nella presente Convenzione, i quantitativi di una
+Salvo diversa disposizione della presente Convenzione, i quantitativi di una
 sostanza chimica presenti non intenzionalmente in prodotti e articoli sotto
 forma di contaminanti traccia sono esclusi dal presente allegato.
 
 ii)
 
 La presente nota non va intesa come un fine accettabile o una deroga specifica riguardante la produzione e l’uso ai fini dell’articolo 3 paragrafo 2. I
-quantitativi di una sostanza chimica presenti sotto forma di costituenti di articoli fabbricati oppure già in uso prima dell’entrata in vigore o alla data di
-entrata in vigore dell’obbligo corrispondente per detta sostanza chimica sono
-esclusi dal presente allegato, a condizione che una Parte abbia notificato al
-Segretariato che quel particolare tipo di articolo resta in uso sul proprio territorio. Il Segretariato rende pubbliche tali notifiche.
+quantitativi di una sostanza chimica presenti sotto forma di costituenti di
+articoli fabbricati oppure già in uso prima o al momento dell’entrata in
+vigore dell’obbligo corrispondente per detta sostanza chimica sono esclusi
+dal presente allegato, a condizione che una Parte abbia notificato al Segretariato che quel particolare tipo di articolo rimane in uso sul proprio territorio.
+Il Segretariato rende pubbliche tali notifiche.
 
 iii) La presente nota non va intesa come una deroga specifica riguardante la
 produzione e l’uso ai fini dell’articolo 3 paragrafo 2. Visto che nell’ambito
-della produzione e dell’uso di un prodotto intermedio in sistemi chiusi limitati a un sito non dovrebbero esserci quantitativi apprezzabili della sostanza
-chimica che raggiungono l’essere umano o l’ambiente, una Parte, previa
-notifica al Segretariato, può autorizzare la produzione e l’uso, quale prodotto
-29
+della produzione e dell’uso di un prodotto intermedio in sistemi chiusi limi34
+
+Inquinanti organici persistenti
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
-
+tati a un sito non dovrebbero esserci quantitativi apprezzabili della sostanza
+chimica che raggiungono l’essere umano o l’ambiente, una Parte, previa
+notifica al Segretariato, può autorizzare la produzione e l’uso, quale prodotto
 intermedio in sistemi chiusi limitati a un sito, di quantitativi di una sostanza
-chimica inclusa nel presente allegato che è trasformata chimicamente durante la produzione di altre sostanze chimiche che, in base ai criteri dell’allegato
-D paragrafo 1, non presentano le caratteristiche degli inquinanti organici
-persistenti. Detta notifica deve includere informazioni sulla produzione totale e sull’uso della sostanza chimica, o una stima realistica di tali dati, e
-informazioni concernenti la natura del processo in sistema chiuso limitato a
-un sito, compresa la quantità di qualsiasi inquinante organico persistente utilizzato come materiale di partenza non trasformato e presente non intenzionalmente sotto forma di contaminante traccia nel prodotto finale. Questa
-procedura si applica salvo diversa disposizione nel presente allegato. Il
+chimica inclusa nel presente allegato che è trasformata chimicamente
+durante la produzione di altre sostanze chimiche che, in base ai criteri
+dell’allegato D paragrafo 1, non presentano le caratteristiche degli inquinanti
+organici persistenti. Detta notifica deve includere i dati relativi alla produzione totale e all’uso della sostanza chimica, o una stima realistica di tali
+dati, e informazioni concernenti la natura del processo in sistema chiuso
+limitato a un sito, compresa la quantità di inquinante organico persistente
+utilizzato come materiale di partenza non trasformato e presente non intenzionalmente sotto forma di contaminante traccia nel prodotto finale. Questa
+procedura si applica salvo diversa disposizione del presente allegato. Il
 Segretariato mette queste notifiche a disposizione della Conferenza delle
-Parti e del pubblico. Questa produzione o utilizzazione non è considerata
-una deroga specifica riguardante la produzione e l’uso e va sospesa dopo un
-periodo di dieci anni, a meno che la Parte interessata non presenti una nuova
-notifica al Segretariato, nel qual caso il termine sarà prorogato di altri dieci
-anni, a meno che la Conferenza delle Parti non decida diversamente, dopo
-aver esaminato la produzione e l’uso. La procedura di notifica può essere
-ripetuta.
-iv) Tutte le deroghe specifiche previste dal presente allegato possono essere fatte valere dalle Parti che le hanno fatte iscrivere nel registro conformemente
-all’articolo 4.
+Parti e del pubblico. Questa produzione o uso non è considerata una deroga
+specifica riguardante la produzione o l’uso e va sospesa dopo un periodo di
+dieci anni, a meno che la Parte interessata non presenti una nuova notifica al
+Segretariato, nel qual caso il termine sarà prorogato di altri dieci anni, a
+meno che la Conferenza delle Parti non decida diversamente, dopo aver esaminato la produzione e l’uso. La procedura di notifica può essere ripetuta.
+iv) Tutte le deroghe specifiche previste dal presente allegato possono essere
+fatte valere dalle Parti che le hanno fatte iscrivere nel registro conformemente all’articolo 4.
 
 Parte II
 DDT (1,1,1-tricloro-2,2-bis(4-clorofenil)etano)
@@ -1743,12 +2115,11 @@ zione mondiale della sanità informazioni sui quantitativi utilizzati, sulle con
 di tale impiego e sul suo interesse per la strategia profilattica di detta Parte, nella
 forma decisa dalla Conferenza delle Parti in consultazione con l’Organizzazione
 mondiale della sanità.
-
-30
-
-Inquinanti organici persistenti
+35
 
 0.814.03
+
+Protezione dell'equilibrio ecologico
 
 5 Al fine di ridurre e, progressivamente, eliminare l’uso del DDT, la Conferenza
 
@@ -1797,120 +2168,230 @@ queste alternative in condizioni di sicurezza.
 tramite notifica scritta al Segretariato. Il ritiro entra in vigore alla data indicata nella
 notifica.
 
-31
+Parte III
+Acido perfluorottano solfonico, i suoi sali e fluoruro di perfluorottano sulfonile
+1 La produzione e l’uso di acido perfluorottano solfonico, dei suoi sali e di fluoruro
+di perfluorottano sulfonile sono abbandonati da tutte le Parti, salvo nei casi previsti
+nella prima parte del presente allegato per le Parti che hanno espresso al Segretariato
+l’intenzione di produrli o di utilizzarli per uno scopo accettabile. La presente Convenzione istituisce un Registro degli scopi accettabili accessibile al pubblico. La
 
-0.814.03
-
-Protezione dell'equilibrio ecologico
-
-Allegato C
-
-Produzione non intenzionale
-Parte I:
-Inquinanti organici persistenti soggetti ai requisiti dell’articolo 5
-Il presente allegato si applica ai seguenti inquinanti organici persistenti prodotti ed
-emessi non intenzionalmente da fonti antropiche:
-Sostanza chimica
-
-Policlorodibenzo-p-diossine e dibenzofurani (PCDD/PCDF)
-Esaclorobenzene (HCB) (N. CAS: 118-74-1)
-Bifenili policlorurati (PCB)
-
-Parte II: Categorie di fonti
-Le policlorodibenzo-p-diossine e i dibenzofurani, l’esaclorobenzene e i bifenili
-policlorurati sono prodotti ed emessi non intenzionalmente durante processi termici
-che utilizzano materie organiche e cloro a causa di una combustione incompleta o di
-reazioni chimiche. Le seguenti categorie di fonti industriali presentano un potenziale
-relativamente elevato di produzione ed emissione nell’ambiente di dette sostanze
-chimiche:
-
-32
-
-a)
-
-l’incenerimento dei rifiuti, compreso il coincenerimento di rifiuti urbani,
-pericolosi o sanitari o di fanghi di depurazione;
-
-b)
-
-la combustione di rifiuti pericolosi in forni di cemento;
-
-c)
-
-la produzione di pasta di cellulosa mediante cloro elementare o sostanze
-chimiche che generano cloro elementare per lo sbianchimento;
-
-d)
-
-i seguenti processi termici nell’industria metallurgica:
-i) la produzione secondaria di rame,
-ii) gli impianti di sinterizzazione nell’industria del ferro e dell’acciaio,
-iii) la produzione secondaria di alluminio,
-iv) la produzione secondaria di zinco.
+36
 
 Inquinanti organici persistenti
 
 0.814.03
 
-Parte III: Categorie di fonti
-Le policlorodibenzo-p-diossine e i dibenzofurani, l’esaclorobenzene e i bifenili
-policlorurati possono essere prodotti ed emessi non intenzionalmente anche dalle
-seguenti categorie di fonti, tra cui:
-a)
+tenuta di detto Registro è garantita dal Segretariato. Se una Parte non iscritta al
+registro constata l’esigenza di ricorrere all’acido perfluorottano solfonico, ai suoi
+sali o al fluoruro di perfluorottano sulfonile per uno scopo accettabile menzionato
+nella prima parte del presente allegato, deve notificarlo quanto prima al Segretariato
+in modo tale da poter essere immediatamente iscritta nel registro.
+2 Le Parti che producono o utilizzano queste sostanze tengono conto, se del caso,
+
+degli orientamenti forniti nei passaggi pertinenti delle indicazioni generali sulle
+migliori tecniche disponibili e sulle migliori prassi ambientali di cui alla parte V
+dell’allegato C alla presente Convenzione.
+3 Ogni Parte che utilizza e/o produce queste sostanze stende, a scadenza quadrienna-
+
+le, un rapporto sui propri progressi nell’eliminazione dell’acido perfluorottano
+solfonico, dei suoi sali e del fluoruro di perfluorottano sulfonile e trasmette le informazioni su detti progressi alla Conferenza delle Parti nel quadro dell’obbligo di
+rapporto in virtù dell’articolo 15 della Convenzione.
+4 Al fine di ridurre e, a termine, di eliminare l’uso e/o la produzione di queste
+
+sostanze, la Conferenza delle Parti sollecita:
+a.
+
+le Parti che utilizzano queste sostanze ad adottare misure al fine di eliminarne gli usi per i quali sono disponibili prodotti o altre soluzioni alternativi;
+
+b
+
+le Parti che utilizzano e/o producono queste sostanze a elaborare e attuare un
+piano d’azione nel quadro del piano d’attuazione di cui all’articolo 7;
+
+c
+
+le Parti a promuovere, nella misura dei mezzi a loro disposizione, la ricerca e
+lo sviluppo di prodotti, processi, strategie e metodi alternativi chimici e non
+chimici che non comportino rischi per le Parti che fanno uso di dette
+sostanze, pertinenti alla situazione di questi Paesi. I fattori da privilegiare
+nello studio di soluzioni alternative o di soluzioni combinate includono i
+rischi per la salute umana e gli effetti di dette soluzioni sull’ambiente.
+
+5 La Conferenza delle Parti valuta se queste sostanze permangono necessarie per i
+
+vari scopi accettabili e per le deroghe specifiche menzionate in precedenza, sulla
+base di informazioni scientifiche, tecniche, ambientali ed economiche disponibili,
+segnatamente:
+a
+
+le informazioni fornite nei rapporti di cui al paragrafo 3;
+
+b
+
+le informazioni sulla produzione e sull’uso di tali sostanze;
+
+c
+
+le informazioni sulla disponibilità, la pertinenza e l’applicazione delle soluzioni alternative di tali sostanze;
+
+d
+
+le informazioni sui progressi compiuti nell’ambito del rafforzamento della
+capacità dei Paesi di ricorrere a dette soluzioni alternative in tutta sicurezza.
+
+6 La valutazione summenzionata avrà luogo per la prima volta nel 2015 al più tardi
+
+e, in seguito, ogni quattro anni, in occasione di una riunione ordinaria della
+Conferenza delle Parti.
+7 Data la complessità del loro uso e il coinvolgimento di numerosi settori della
+
+società, potrebbero esistere altre applicazioni di queste sostanze di cui i Paesi non
+
+37
+
+0.814.03
+
+Protezione dell'equilibrio ecologico
+
+sono a conoscenza. Le Parti che sono a conoscenza di tali usi sono invitate a
+informarne quanto prima il Segretariato.
+8 In qualsiasi momento, una Parte può ritirarsi dal registro degli scopi accettabili
+
+tramite notifica scritta al Segretariato. Il ritiro entra in vigore alla data indicata nella
+notifica.
+9 Le disposizioni della nota iii) della parte I dell’allegato B non si applicano a queste
+
+sostanze.
+
+38
+
+Inquinanti organici persistenti
+
+0.814.03
+Allegato C11
+
+Produzione non intenzionale
+Parte I
+Inquinanti organici persistenti soggetti ai requisiti dell’articolo 5
+Il presente allegato si applica ai seguenti inquinanti organici persistenti prodotti ed
+emessi non intenzionalmente da fonti antropiche:
+Sostanza chimica
+
+Esaclorobenzene (HCB) (N. CAS: 118-74-1)
+Pentaclorobenzene (PeCB) (N. CAS: 608-93-5)
+Bifenili policlorurati (PCB)
+Policlorodibenzo-p-diossine e policlorodibenzofurani (PCDD/PCDF)
+
+Parte II
+Categorie di fonti
+L’esaclorobenzene, il pentaclorobenzene, i bifenili policlorurati, i policlorodibenzop-diossine e i policlorodibenzofurani sono prodotti ed emessi non intenzionalmente,
+a causa di una combustione incompleta o di reazioni chimiche, durante i processi
+termici che utilizzano materie organiche e cloro. Le seguenti categorie di fonti
+industriali presentano un potenziale relativamente elevato di produzione ed
+emissione nell’ambiente di dette sostanze chimiche:
+
+11
+
+a.
+
+l’incenerimento dei rifiuti, compreso il coincenerimento di rifiuti urbani,
+pericolosi o sanitari o di fanghi di depurazione;
+
+b.
+
+la combustione di rifiuti pericolosi in forni di cemento;
+
+c.
+
+la produzione di pasta di cellulosa mediante cloro elementare o sostanze
+chimiche che generano cloro elementare per lo sbianchimento;
+
+d.
+
+i seguenti processi termici nell’industria metallurgica:
+i) la produzione secondaria di rame,
+ii) gli impianti di sinterizzazione nell’industria del ferro e dell’acciaio,
+iii) la produzione secondaria di alluminio,
+
+Aggiornato dalle Dec. n. SC-4/10 a SC-4/18 della Conferenza delle Parti adottate
+l'8 mag. 2009, in vigore dal 26 ago. 2010 (RU 2011 4405). Giusta l'art. 22 par. 4
+della Conv. le mod. sono in vigore per il Canada dal 4 apr. 2011 e per la Spagna dal
+14 nov. 2011. Giusta l’art. 22 par. 3 lett. b e c, nonché al par. 4 della Conv., la Nuova
+Zelanda ha sottoposto una notifica al depositario. Per tale Stato parte gli emendamenti
+non sono dunque entrati in vigore.
+
+39
+
+0.814.03
+
+Protezione dell'equilibrio ecologico
+
+iv) la produzione secondaria di zinco.
+
+Parte III
+Categorie di fonti
+L’esaclorobenzene, il pentaclorobenzene, i bifenili policlorurati, i policlorodibenzop-diossine e i policlorodibenzofurani possono essere prodotti ed emessi non intenzionalmente anche dalle seguenti categorie di fonti, tra cui:
+a.
 
 la combustione all’aria aperta di rifiuti, compresa la combustione nelle
 discariche;
 
-b)
+b.
 
 i processi termici dell’industria metallurgica non menzionati nella parte II;
 
-c)
+c.
 
 le fonti di combustione domestiche;
 
-d)
+d.
 
 le centrali elettriche e le caldaie industriali alimentate con combustibili
 fossili;
 
-e)
+e.
 
-gli impianti di combustione di legna e altri combustibili ricavati dalla biomassa;
+gli impianti di combustione di legna e altri combustibili ricavati dalla
+biomassa;
 
-f)
+f.
 
-i processi specifici di produzione di sostanze chimiche, che emettono inquinanti organici persistenti formatisi spontaneamente, segnatamente la produzione di clorofenoli e cloranil;
+i processi specifici di produzione di sostanze chimiche, che emettono
+inquinanti organici persistenti formatisi spontaneamente, segnatamente la
+produzione di clorofenoli e cloranil;
 
-g)
+g.
 
 i forni crematori;
 
-h)
+h.
 
 i veicoli a motore, segnatamente quelli che utilizzano benzina contenente
 piombo;
 
-i)
+i.
 
 la distruzione di carcasse di animali;
 
-j)
+j.
 
-la tintura (con cloranil) e la finitura (con estrazione alcalina) di tessili e cuoio;
+la tintura (con cloranil) e la finitura (con estrazione alcalina) di tessili e
+cuoio;
 
-k)
+k.
 
 gli impianti di rottamazione dei veicoli fuori uso;
 
-l)
+l.
 
 la combustione lenta di cavi di rame;
 
-m) le raffinerie degli oli usati.
+m. le raffinerie degli oli usati.
 
 Parte IV: Definizioni
 1 Ai fini del presente allegato:
+
+40
 
 a)
 
@@ -1923,16 +2404,15 @@ b)
 
 per «policlorodibenzo-p-diossine» e «policlorodibenzofurani» si intendono i
 composti aromatici triciclici formati da due anelli benzenici collegati da due
-atomi di ossigeno per le policlorodibenzo-p-diossine e da un atomo di ossigeno e un legame carbonio-carbonio per i policlorodibenzofurani, e i cui
-atomi di idrogeno possono essere sostituiti da un numero di atomi di cloro da
-uno ad otto.
+atomi di ossigeno per le policlorodibenzo-p-diossine e da un atomo di ossi-
 
-33
+Inquinanti organici persistenti
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
-
+geno e un legame carbonio-carbonio per i policlorodibenzofurani, e i cui
+atomi di idrogeno possono essere sostituiti da un numero di atomi di cloro da
+uno ad otto.
 2 Nel presente allegato, la tossicità delle policlorodibenzo-p-diossine e dei dibenzo-
 
 furani è espressa mediante il concetto di equivalenza tossica, che misura l’attività
@@ -1954,9 +2434,6 @@ disponibili, sia le migliori prassi ambientali
 La priorità va data all’esame dei metodi che permettono di prevenire la formazione e
 l’emissione di sostanze chimiche elencate nella parte I. Tra le misure utili possono
 figurare le seguenti:
-
-34
-
 a)
 
 uso di tecnologie che producono pochi rifiuti;
@@ -1986,10 +2463,11 @@ combustione nelle discariche. Nell’ambito dello studio dei progetti di costruz
 conto delle alternative, come le attività volte a ridurre al minimo la produzione di rifiuti urbani e sanitari, tra cui il recupero delle risorse, la riutilizzazione, il riciclaggio, la separazione dei rifiuti e la promozione di prodotti
 che producono meno rifiuti. Nell’ambito di questo approccio, va riservata
 un’attenzione particolare alle preoccupazioni concernenti la salute pubblica;
-
-Inquinanti organici persistenti
+41
 
 0.814.03
+
+Protezione dell'equilibrio ecologico
 
 g)
 
@@ -2010,6 +2488,9 @@ chimiche elencate nella parte I sono le stesse. Nel determinare le migliori tecn
 disponibili, bisognerebbe prestare particolare attenzione, sia in generale sia nei casi
 specifici, ai seguenti fattori, tenendo presenti i costi e i benefici prevedibili e le
 considerazioni inerenti alla precauzione e alla prevenzione:
+
+42
+
 a)
 
 considerazioni generali:
@@ -2039,11 +2520,9 @@ i) uso di metodi perfezionati per la depurazione dei gas di combustione,
 come l’ossidazione termica o catalitica, la precipitazione delle polveri o
 l’assorbimento,
 
-35
+Inquinanti organici persistenti
 
 0.814.03
-
-Protezione dell'equilibrio ecologico
 
 ii)
 
@@ -2059,11 +2538,12 @@ C. Migliori prassi ambientali
 La Conferenza delle Parti può elaborare indicazioni concernenti le migliori prassi
 ambientali.
 
-36
-
-Inquinanti organici persistenti
+43
 
 0.814.03
+
+Protezione dell'equilibrio ecologico
+
 Allegato D
 
 Obblighi d’informazione e criteri di selezione
@@ -2071,6 +2551,9 @@ Obblighi d’informazione e criteri di selezione
 
 allegati A, B e/o C identifica detta sostanza come descritto nella lettera a) e fornisce
 informazioni sulla sostanza chimica e, se del caso, sui suoi prodotti di trasformazione secondo i criteri di selezione enunciati nelle lettere b)–e):
+
+44
+
 a)
 
 identità della sostanza chimica:
@@ -2109,11 +2592,9 @@ ii) dati di monitoraggio che mostrano un possibile trasporto della sostanza
 chimica a lunga distanza nell’ambiente attraverso l’aria, l’acqua o specie migratrici, con un potenziale trasferimento in un ambiente ricevente,
 oppure
 
-37
+Inquinanti organici persistenti
 
 0.814.03
-
-Protezione dell'equilibrio ecologico
 
 iii) proprietà della sostanza relative al suo comportamento nell’ambiente
 e/o risultati di modelli che dimostrano che la sostanza chimica può
@@ -2142,11 +2623,12 @@ zioni supplementari che giustifichino l’esame della proposta ai sensi dell’a
 paragrafo 6. Per elaborare tale proposta, la Parte può fare appello alle competenze
 tecniche di qualsiasi fonte.
 
-38
-
-Inquinanti organici persistenti
+45
 
 0.814.03
+
+Protezione dell'equilibrio ecologico
+
 Allegato E
 
 Obblighi d’informazione per il profilo di rischio
@@ -2154,6 +2636,9 @@ Lo scopo dell’esame è valutare se una sostanza chimica può, essendo trasport
 lunga distanza nell’ambiente, provocare sensibili effetti nocivi per la salute umana
 e/o l’ambiente, tali da giustificare un’azione a livello mondiale. A tal fine, è elaborato un profilo di rischio, che completa e valuta le informazioni di cui all’allegato D e
 include, nei limiti del possibile, i seguenti tipi di informazioni:
+
+46
+
 a)
 
 fonti, compresi se del caso:
@@ -2192,12 +2677,9 @@ g)
 
 status della sostanza chimica ai sensi delle convenzioni internazionali.
 
-39
+Inquinanti organici persistenti
 
 0.814.03
-
-Protezione dell'equilibrio ecologico
-
 Allegato F
 
 Informazioni di natura socio-economica
@@ -2208,9 +2690,6 @@ essere fornite informazioni pertinenti sull’impatto socioeconomico delle possi
 misure di controllo, in modo da consentire alla Conferenza delle Parti di prendere
 una decisione. Tali informazioni dovrebbero tenere debitamente conto delle differenti capacità e situazioni delle Parti e includere un’analisi dei punti che figurano nel
 seguente elenco indicativo:
-
-40
-
 a)
 
 efficacia ed efficienza delle possibili misure di controllo per conseguire gli
@@ -2258,10 +2737,13 @@ g)
 qualsiasi misura di controllo nazionale o regionale adottata, comprese informazioni sulle alternative e altre informazioni pertinenti concernenti la
 gestione dei rischi.
 
-Inquinanti organici persistenti
+47
 
 0.814.03
-Allegato G6
+
+Protezione dell'equilibrio ecologico
+
+Allegato G12
 
 Composizione delle controversie
 I. Procedura di arbitrato
@@ -2296,16 +2778,16 @@ dell’arbitrato una delle Parti in causa non ha nominato un arbitro, l’altra 
 informare il Segretario Generale delle Nazioni Unite, che designerà un arbitro entro
 un nuovo termine di due mesi.
 
-6
+12
+
+48
 
 Introdotto dalla Dec. n. SC-1/2 della Conferenza delle Parti adottata il 6 mag. 2005, in
 vigore per la Svizzera dal 27 mar. 2007 (RU 2007 3715).
 
-41
+Inquinanti organici persistenti
 
 0.814.03
-
-Protezione dell'equilibrio ecologico
 
 2. Se entro due mesi dalla nomina del secondo arbitro non è stato designato il presidente del tribunale arbitrale, il Segretario Generale delle Nazioni Unite procede, su
 richiesta di una delle Parti, alla designazione del presidente entro un nuovo termine
@@ -2345,11 +2827,11 @@ Ogni Parte avente, per quanto concerne l’oggetto della controversia, un intere
 d’ordine giuridico suscettibile di essere leso, può intervenire nel procedimento
 previo consenso del tribunale.
 
-42
-
-Inquinanti organici persistenti
+49
 
 0.814.03
+
+Protezione dell'equilibrio ecologico
 
 Art. 11
 Il tribunale arbitrale può ascoltare e decidere delle domande riconvenzionali direttamente legate all’oggetto della controversia.
@@ -2379,11 +2861,11 @@ Art. 17
 Qualsiasi controversia che potrebbe sorgere fra le Parti vincolate dalla decisione
 definitiva ai sensi dell’articolo 16 per quanto concerne l’interpretazione o l’esecuzione di detta decisione può essere sottoposta da una di tali Parti al tribunale arbitrale che ha pronunciato la decisione definitiva.
 
-43
+50
+
+Inquinanti organici persistenti
 
 0.814.03
-
-Protezione dell'equilibrio ecologico
 
 II. Procedura di conciliazione
 La procedura di conciliazione prevista per gli scopi di cui all’articolo 18 paragrafo 6
@@ -2412,11 +2894,11 @@ Art. 6
 Le decisioni della commissione di conciliazione sono prese a maggioranza dei suoi
 membri.
 
-44
-
-Inquinanti organici persistenti
+51
 
 0.814.03
+
+Protezione dell'equilibrio ecologico
 
 Art. 7
 Entro dodici mesi dalla sua istituzione, la commissione di conciliazione presenta un
@@ -2429,13 +2911,13 @@ Art. 9
 Le spese della commissione sono sostenute dalle Parti in causa secondo le proporzioni da esse convenute. La commissione tiene un registro di tutte le proprie spese e
 ne fornisce un estratto finale alle.
 
-45
+52
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Inquinanti organici persistenti
 
-Campo d’applicazione il 21 aprile 20107
+Campo d’applicazione il 21 aprile 201013
 Stati partecipanti
 
 Ratifica
@@ -2515,9 +2997,7 @@ Cipro
 13 agosto
 7 marzo
 
-7
-
-46
+13
 
 Entrata in vigore
 
@@ -2595,11 +3075,6 @@ Entrata in vigore
 11 novembre
 5 giugno
 
-Completa quelli in RU 2004 2836 4353, 2005 4443, 2006 849, 2007 597 5089,
-2009 3725 e 2010 2299.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-
 2005
 2006
 2007
@@ -2637,9 +3112,16 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2004
 2005
 
+Completa quelli in RU 2004 2836 4353, 2005 4443, 2006 849, 2007 597 5089,
+2009 3725 e 2010 2299.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+53
+
 0.814.03
 
-Inquinanti organici persistenti
+Protezione dell'equilibrio ecologico
 
 Stati partecipanti
 
@@ -2733,6 +3215,8 @@ Islanda
 28 settembre
 6 febbraio
 29 maggio
+
+54
 
 Entrata in vigore
 
@@ -2868,11 +3352,9 @@ Entrata in vigore
 2006
 2004
 
-47
-
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Inquinanti organici persistenti
 
 Stati partecipanti
 
@@ -2966,8 +3448,6 @@ Pakistan
 19 gennaio
 28 gennaio
 17 aprile
-
-48
 
 Entrata in vigore
 
@@ -3103,9 +3583,11 @@ Entrata in vigore
 2004
 2008
 
+55
+
 0.814.03
 
-Inquinanti organici persistenti
+Protezione dell'equilibrio ecologico
 
 Stati partecipanti
 
@@ -3199,6 +3681,8 @@ Ungheria
 25 settembre
 20 luglio
 14 marzo
+
+56
 
 Entrata in vigore
 
@@ -3334,11 +3818,9 @@ Entrata in vigore
 2004
 2008
 
-49
-
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Inquinanti organici persistenti
 
 Stati partecipanti
 
@@ -3396,4 +3878,10 @@ a La Conv. non vale per le Isole Färoer e la Groenlandia.
 b La Conv. non vale per Tokelau.
 c Al Regno in Europa.
 
-50
+57
+
+0.814.03
+
+58
+
+Protezione dell'equilibrio ecologico
