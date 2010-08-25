@@ -4,8 +4,8 @@ sr: "0.515.092"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/431"
 title: "Übereinkommen vom 18. September 1997 über das Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von Anti-Personenminen und über deren Vernichtung"
 lang: "de"
-version: "2007-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20070423/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20070423-de-pdf-a.pdf"
+version: "2010-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20100826/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20100826-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ format: "pdf"
 
 Übereinkommen
 über das Verbot des Einsatzes, der Lagerung, der Herstellung
-und der Weitergabe von Anti-Personenminen und über deren Vernichtung
+und der Weitergabe von Anti-Personenminen und
+über deren Vernichtung
 Abgeschlossen in Oslo am 18. September 1997
 Von der Bundesversammlung genehmigt am 4. März 19982
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. März 1998
 In Kraft getreten für die Schweiz am 1. März 1999
 
-(Stand am 23. April 2007)
+(Stand am 26. August 2010)
 
 Präambel
 Die Vertragsstaaten,
@@ -103,7 +104,7 @@ Anti-Personenminen zu entwickeln, herzustellen, auf andere Weise zu erwerben, zu
 oder mittelbar weiterzugeben;
 
 Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von
-Anti-Personenminen und deren Vernichtung – Übereink.
+Anti-Personenminen und deren Vernichtung. Übereink.
 
 c)
 
@@ -141,9 +142,8 @@ Art. 3
 
 Ausnahmen
 
-1. Unbeschadet der allgemeinen Verpflichtungen nach Artikel 1 ist die Zurückbehaltung oder Weitergabe einer Anzahl von Anti-Personenminen für die Entwicklung
-von Verfahren zur Minensuche, Minenräumung oder Minenvernichtung und die
-Ausbildung in diesen Verfahren zulässig. Die für die genannten Zwecke absolut
+1. Unbeschadet der allgemeinen Verpflichtungen nach Artikel 1 ist die Zurückbehaltung oder Weitergabe einer Anzahl von Anti-Personenminen für die Entwicklung von Verfahren zur Minensuche, Minenräumung oder Minenvernichtung und
+die Ausbildung in diesen Verfahren zulässig. Die für die genannten Zwecke absolut
 erforderliche Mindestanzahl von Minen darf nicht überschritten werden.
 2. Die Weitergabe von Anti-Personenminen zum Zweck ihrer Vernichtung ist
 zulässig.
@@ -204,7 +204,7 @@ d)
 sonstige für das Ersuchen um die vorgeschlagene Fristverlängerung sachdienliche Informationen.
 
 Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von
-Anti-Personenminen und deren Vernichtung – Übereink.
+Anti-Personenminen und deren Vernichtung. Übereink.
 
 0.515.092
 
@@ -249,9 +249,9 @@ Listen von Fachleuten, Expertenagenturen oder nationalen Kontaktstellen für Min
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-7. Vertragsstaaten können die Vereinten Nationen, regionale Organisationen,
-andere Vertragsstaaten oder andere zuständige zwischenstaatliche oder nichtstaatliche Gremien ersuchen, ihre Behörden bei der Ausarbeitung eines innerstaatlichen
-Minenräumprogramms zu unterstützen, um unter anderem folgendes festzulegen:
+7. Vertragsstaaten können die Vereinten Nationen, regionale Organisationen, andere
+Vertragsstaaten oder andere zuständige zwischenstaatliche oder nichtstaatliche
+Gremien ersuchen, ihre Behörden bei der Ausarbeitung eines innerstaatlichen Minenräumprogramms zu unterstützen, um unter anderem folgendes festzulegen:
 a)
 
 Umfang und Ausmass der durch Anti-Personenminen verursachten Probleme;
@@ -311,7 +311,7 @@ Entwicklung von Verfahren zur Minensuche, Minenräumung und Minenvernichtung und
 weitergegebenen oder zum Zweck der Vernichtung weitergegebenen AntiPersonenminen sowie über die Stellen, die durch den betreffenden Vertrags-
 
 Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von
-Anti-Personenminen und deren Vernichtung – Übereink.
+Anti-Personenminen und deren Vernichtung. Übereink.
 
 0.515.092
 
@@ -337,8 +337,8 @@ von Anti-Personenminen bei Vernichtung nach Artikel 4;
 
 h)
 
-über die technischen Merkmale jeder hergestellten Art von Anti-Personenminen, soweit sie bekannt sind, sowie über die technischen Merkmale jeder derzeit im Eigentum oder Besitz des betreffenden Vertragsstaats befindlichen Art von Anti-Personenminen und liefert nach Möglichkeit
-Informationen, die geeignet sind, die Identifizierung und Räumung von Anti-Personenminen zu erleichtern; dazu gehören zumindest die Abmessungen,
+über die technischen Merkmale jeder hergestellten Art von Anti-Personenminen, soweit sie bekannt sind, sowie über die technischen Merkmale jeder
+derzeit im Eigentum oder Besitz des betreffenden Vertragsstaats befindlichen Art von Anti-Personenminen und liefert nach Möglichkeit Informationen, die geeignet sind, die Identifizierung und Räumung von AntiPersonenminen zu erleichtern; dazu gehören zumindest die Abmessungen,
 die Zündvorrichtung, der Sprengstoff- und der Metallanteil, Farbfotos und
 sonstige Informationen, welche die Minenräumung erleichtern können;
 
@@ -347,9 +347,8 @@ i)
 über die Massnahmen, die zur unverzüglichen und wirksamen Warnung der
 Bevölkerung in Bezug auf alle nach Artikel 5 Absatz 2 identifizierten Gebiete getroffen worden sind.
 
-2. Die nach diesem Artikel gelieferten Informationen werden von den Vertragsstaaten alljährlich auf den neuesten Stand gebracht; spätestens am 30. April eines
-jeden Jahres wird dem Generalsekretär der Vereinten Nationen ein Bericht über das
-jeweils vorangegangene Kalenderjahr vorgelegt.
+2. Die nach diesem Artikel gelieferten Informationen werden von den Vertragsstaaten alljährlich auf den neuesten Stand gebracht; spätestens am 30. April eines jeden
+Jahres wird dem Generalsekretär der Vereinten Nationen ein Bericht über das jeweils vorangegangene Kalenderjahr vorgelegt.
 3. Der Generalsekretär der Vereinten Nationen leitet alle ihm zugegangenen Berichte an die Vertragsstaaten weiter.
 Art. 8
 
@@ -359,19 +358,17 @@ des Übereinkommens
 1. Die Vertragsstaaten vereinbaren, in Bezug auf die Durchführung dieses Übereinkommens einander zu konsultieren und zusammenzuarbeiten und im Geist der
 Zusammenarbeit gemeinsam auf die Erleichterung der Einhaltung der Verpflichtungen der Vertragsstaaten aus diesem Übereinkommen hinzuwirken.
 2. Wünscht ein Vertragsstaat oder wünschen mehrere Vertragsstaaten die Klarstellung und Lösung von Fragen, die sich auf die Einhaltung dieses Übereinkommens
-durch einen anderen Vertragsstaat beziehen, so kann er oder können sie dem
-
+durch einen anderen Vertragsstaat beziehen, so kann er oder können sie dem betroffenen Vertragsstaat über den Generalsekretär der Vereinten Nationen ein Ersuchen
 7
 
 0.515.092
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-betroffenen Vertragsstaat über den Generalsekretär der Vereinten Nationen ein
-Ersuchen um Klarstellung dieser Angelegenheit vorlegen. Ein solches Ersuchen ist
-mit allen sachdienlichen Informationen zu versehen. Jeder Vertragsstaat unterlässt
-unbegründete Ersuchen um Klarstellung in dem Bemühen, Missbrauch zu vermeiden. Ein Vertragsstaat, der ein Ersuchen um Klarstellung erhält, legt dem ersuchenden Vertragsstaat über den Generalsekretär der Vereinten Nationen binnen 28 Tagen
-alle der Klarstellung dieser Angelegenheit dienlichen Informationen vor.
+um Klarstellung dieser Angelegenheit vorlegen. Ein solches Ersuchen ist mit allen
+sachdienlichen Informationen zu versehen. Jeder Vertragsstaat unterlässt unbegründete Ersuchen um Klarstellung in dem Bemühen, Missbrauch zu vermeiden. Ein
+Vertragsstaat, der ein Ersuchen um Klarstellung erhält, legt dem ersuchenden Vertragsstaat über den Generalsekretär der Vereinten Nationen binnen 28 Tagen alle der
+Klarstellung dieser Angelegenheit dienlichen Informationen vor.
 3. Erhält der ersuchende Vertragsstaat innerhalb dieses Zeitraums keine Antwort
 über den Generalsekretär der Vereinten Nationen oder hält er die Antwort auf das
 Ersuchen um Klarstellung für unbefriedigend, so kann er die Angelegenheit über
@@ -384,9 +381,9 @@ Vertragsstaat den Generalsekretär der Vereinten Nationen ersuchen, zur Erleicht
 5. Der ersuchende Vertragsstaat kann über den Generalsekretär der Vereinten
 Nationen vorschlagen, zur Prüfung der Angelegenheit ein Sondertreffen der Vertragsstaaten einzuberufen. Der Generalsekretär der Vereinten Nationen übermittelt
 diesen Vorschlag und alle von den betroffenen Vertragsstaaten vorgelegten Informationen an alle Vertragsstaaten mit der Aufforderung, mitzuteilen, ob sie ein Sondertreffen der Vertragsstaaten zur Prüfung der Angelegenheit befürworten. Befürwortet
-innerhalb von 14 Tagen nach Übermittlung mindestens ein Drittel der Vertragsstaaten ein Sondertreffen, so beruft der Generalsekretär der Vereinten
-Nationen dieses Sondertreffen der Vertragsstaaten innerhalb weiterer 14 Tage ein.
-Das Treffen ist beschlussfähig, wenn die Mehrheit der Vertragsstaaten anwesend ist.
+innerhalb von 14 Tagen nach Übermittlung mindestens ein Drittel der Vertragsstaaten ein Sondertreffen, so beruft der Generalsekretär der Vereinten Nationen dieses
+Sondertreffen der Vertragsstaaten innerhalb weiterer 14 Tage ein. Das Treffen ist
+beschlussfähig, wenn die Mehrheit der Vertragsstaaten anwesend ist.
 6. Das Treffen der Vertragsstaaten beziehungsweise das Sondertreffen der Vertragsstaaten legt unter Berücksichtigung aller von den betroffenen Vertragsstaaten vorgelegten Informationen zunächst fest, ob die Angelegenheit weiter geprüft werden soll.
 Das Treffen der Vertragsstaaten beziehungsweise das Sondertreffen der Vertragsstaaten bemüht sich nach Kräften, einen Beschluss durch Konsens zu fassen. Kommt
 trotz aller diesbezüglichen Anstrengungen eine Einigung nicht zustande, so wird der
@@ -398,14 +395,14 @@ Missionen zur Tatsachenermittlung.
 8. Ist eine weitere Klarstellung erforderlich, so wird auf dem Treffen der Vertragsstaaten beziehungsweise dem Sondertreffen der Vertragsstaaten mit der Mehrheit
 der anwesenden und abstimmenden Vertragsstaaten eine Mission zur Tatsachenermittlung ermächtigt und deren Auftrag beschlossen. Der ersuchte Vertragsstaat kann
 eine Mission zur Tatsachenermittlung jederzeit in sein Hoheitsgebiet einladen. Diese
-8
+wird tätig, ohne dass das Treffen der Vertragsstaaten beziehungsweise ein Sonder8
 
 Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von
-Anti-Personenminen und deren Vernichtung – Übereink.
+Anti-Personenminen und deren Vernichtung. Übereink.
 
 0.515.092
 
-wird tätig, ohne dass das Treffen der Vertragsstaaten beziehungsweise ein Sondertreffen der Vertragsstaaten einen Beschluss zur Ermächtigung dieser Mission fasst.
+treffen der Vertragsstaaten einen Beschluss zur Ermächtigung dieser Mission fasst.
 Die Mission, die aus bis zu neun nach den Absätzen 9 und 10 bestellten und genehmigten Fachleuten besteht, kann zusätzliche Informationen an Ort und Stelle oder an
 anderen Orten unter der Hoheitsgewalt oder Kontrolle des ersuchten Vertragsstaats
 einholen, die unmittelbar mit der behaupteten Nichteinhaltung im Zusammenhang
@@ -428,10 +425,10 @@ Unterbringung der Mission; solange sich die Mission in einem Gebiet unter seiner
 Kontrolle aufhält, ist er in grösstmöglichem Umfang für ihre Sicherheit verantwortlich.
 12. Unbeschadet der Souveränität des ersuchten Vertragsstaats kann die Mission zur
 Tatsachenermittlung die erforderliche Ausrüstung, die ausschliesslich der Einholung
-von Informationen über die behauptete Nichteinhaltung dient, in das
-Hoheitsgebiet des ersuchten Vertragsstaats verbringen. Vor ihrer Ankunft teilt die
-Mission dem ersuchten Vertragsstaat mit, welche Ausrüstung sie im Verlauf ihrer
-Mission zur Tatsachenermittlung zu verwenden beabsichtigt.
+von Informationen über die behauptete Nichteinhaltung dient, in das Hoheitsgebiet
+des ersuchten Vertragsstaats verbringen. Vor ihrer Ankunft teilt die Mission dem
+ersuchten Vertragsstaat mit, welche Ausrüstung sie im Verlauf ihrer Mission zur
+Tatsachenermittlung zu verwenden beabsichtigt.
 13. Der ersuchte Vertragsstaat bemüht sich nach Kräften, dafür zu sorgen, dass die
 Mission zur Tatsachenermittlung die Möglichkeit erhält, mit allen Personen zu
 sprechen, die in diesem Zusammenhang gegebenenfalls Informationen über die
@@ -443,10 +440,8 @@ behauptete Nichteinhaltung liefern können.
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-14. Der ersuchte Vertragsstaat gewährt der Mission zur Tatsachenermittlung
-Zugang zu allen Bereichen und Einrichtungen unter seiner Kontrolle, in denen
-Tatsachen im Zusammenhang mit der Frage der Nichteinhaltung ermittelt werden
-könnten. Dies geschieht vorbehaltlich aller Regelungen, die der ersuchte Vertragsstaat für erforderlich hält
+14. Der ersuchte Vertragsstaat gewährt der Mission zur Tatsachenermittlung Zugang zu allen Bereichen und Einrichtungen unter seiner Kontrolle, in denen Tatsachen im Zusammenhang mit der Frage der Nichteinhaltung ermittelt werden könnten. Dies geschieht vorbehaltlich aller Regelungen, die der ersuchte Vertragsstaat für
+erforderlich hält
 a)
 
 zum Schutz sicherheitsempfindlicher Ausrüstungsgegenstände, Informationen und Bereiche;
@@ -486,7 +481,7 @@ Zusammenarbeit nach Artikel 6.
 10
 
 Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von
-Anti-Personenminen und deren Vernichtung – Übereink.
+Anti-Personenminen und deren Vernichtung. Übereink.
 
 0.515.092
 
@@ -564,9 +559,8 @@ Art. 12
 Überprüfungskonferenzen
 
 1. Fünf Jahre nach Inkrafttreten dieses Übereinkommens beruft der Generalsekretär
-der Vereinten Nationen eine Überprüfungskonferenz ein. Weitere Überprüfungskonferenzen werden vom Generalsekretär der Vereinten Nationen auf Ersuchen
-eines Vertragsstaats oder mehrerer Vertragsstaaten einberufen, wobei der Abstand
-zwischen den einzelnen Überprüfungskonferenzen mindestens fünf Jahre betragen
+der Vereinten Nationen eine Überprüfungskonferenz ein. Weitere Überprüfungskonferenzen werden vom Generalsekretär der Vereinten Nationen auf Ersuchen eines
+Vertragsstaats oder mehrerer Vertragsstaaten einberufen, wobei der Abstand zwischen den einzelnen Überprüfungskonferenzen mindestens fünf Jahre betragen
 muss. Alle Vertragsstaaten dieses Übereinkommens werden zu diesen Überprüfungskonferenzen eingeladen.
 2. Zweck der Überprüfungskonferenz ist es,
 a)
@@ -605,7 +599,7 @@ spätestens 30 Tage nach Weiterleitung des Vorschlags, dass sie eine weitere Pr�
 12
 
 Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von
-Anti-Personenminen und deren Vernichtung – Übereink.
+Anti-Personenminen und deren Vernichtung. Übereink.
 
 0.515.092
 
@@ -705,7 +699,7 @@ Der Generalsekretär der Vereinten Nationen wird hiermit zum Depositar dieses
 14
 
 Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von
-Anti-Personenminen und deren Vernichtung – Übereink.
+Anti-Personenminen und deren Vernichtung. Übereink.
 
 Art. 22
 
@@ -725,13 +719,14 @@ Geschehen in Oslo am 18. September 1997.
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-Geltungsbereich am 23. April 20074
+Geltungsbereich am 26. August 20104
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Albanien
@@ -771,8 +766,6 @@ Dschibuti
 Ecuador
 El Salvador
 Eritrea
-Estland
-Fidschi
 
 11. September 2002 B
 29. Februar
@@ -838,10 +831,6 @@ Fidschi
 1999
 27. August
 2001 B
-12. Mai
-2004 B
-10. Juni
-1998
 
 1. März
 2003
@@ -912,19 +901,17 @@ Fidschi
 1999
 1. Februar
 2002
-1. November 2004
-1. März
-1999
 
 4
 
 16
 
+AS 2003 3147, 2005 4785, 2007 3755 und 2010 3985.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von
-Anti-Personenminen und deren Vernichtung – Übereink.
+Anti-Personenminen und deren Vernichtung. Übereink.
 
 0.515.092
 
@@ -932,9 +919,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Estland
+Fidschi
 Frankreich
 Gabun
 Gambia
@@ -949,6 +939,7 @@ Haiti
 Heiliger Stuhl
 Honduras
 Indonesien
+Irak
 Irland
 Island
 Italien
@@ -968,18 +959,18 @@ Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Kroatien
+Kuwait
 Lesotho
 Lettland
 Liberia
 Liechtenstein
 Litauen*
 Luxemburg
-Madagaskar
-Malawi
-Malaysia
-Malediven
-Mali
 
+12. Mai
+2004 B
+10. Juni
+1998
 23. Juli
 1998
 8. September 2000
@@ -1004,6 +995,8 @@ Mali
 24. September 1998
 16. Februar
 2007
+15. August
+2007 B
 3. Dezember 1997
 5. Mai
 1999
@@ -1033,6 +1026,8 @@ Mali
 2002 B
 20. Mai
 1998
+30. Juli
+2007 B
 2. Dezember 1998
 1. Juli
 2005 B
@@ -1043,15 +1038,10 @@ Mali
 2003
 14. Juni
 1999
-16. September 1999
-13. August
-1998
-22. April
-1999
-7. September 2000
-2. Juni
-1998
 
+1. November 2004
+1. März
+1999
 1. März
 1999
 1. März
@@ -1077,6 +1067,8 @@ Mali
 1999
 1. August
 2007
+1. Februar
+2008
 1. März
 1999
 1. November 1999
@@ -1111,6 +1103,8 @@ Mali
 1. November 2002
 1. März
 1999
+1. Januar
+2008
 1. Juni
 1999
 1. Januar
@@ -1121,16 +1115,6 @@ Mali
 2000
 1. November 2003
 1. Dezember 1999
-1. März
-2000
-1. März
-1999
-1. Oktober
-1999
-1. März
-2001
-1. März
-1999
 17
 
 0.515.092
@@ -1141,9 +1125,15 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Madagaskar
+Malawi
+Malaysia
+Malediven
+Mali
 Malta
 Mauretanien
 Mauritius*
@@ -1163,6 +1153,7 @@ Nigeria
 Niue
 Norwegen
 Österreich*
+Palau
 Panama
 Papua-Neuguinea
 Paraguay
@@ -1171,9 +1162,6 @@ Philippinen
 Portugal
 Ruanda
 Rumänien
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
 Salomoninseln
 Sambia
 Samoa
@@ -1184,12 +1172,15 @@ Schweiz*
 Senegal
 Serbien*
 Seychellen
-Sierra Leone
-Simbabwe
-Slowakei
-Slowenien
-Spanien
 
+16. September 1999
+13. August
+1998
+22. April
+1999
+7. September 2000
+2. Juni
+1998
 7. Mai
 2001
 21. Juli
@@ -1221,6 +1212,7 @@ Spanien
 1998
 29. Juni
 1998
+19. November 2007 B
 7. Oktober
 1998
 28. Juni
@@ -1235,11 +1227,6 @@ Spanien
 8. Juni
 2000
 30. November 2000
-2. Dezember 1998
-13. April
-1999
-1. August
-2001
 26. Januar
 1999
 23. Februar
@@ -1257,17 +1244,17 @@ Spanien
 18. September 2003 B
 2. Juni
 2000
-25. April
-2001
-18. Juni
-1998
-25. Februar
-1999
-27. Oktober
-1998
-19. Januar
-1999
 
+1. März
+2000
+1. März
+1999
+1. Oktober
+1999
+1. März
+2001
+1. März
+1999
 1. November 2001
 1. Januar
 2001
@@ -1304,6 +1291,8 @@ Spanien
 1999
 1. März
 1999
+1. Mai
+2008
 1. April
 1999
 1. Dezember 2004
@@ -1318,12 +1307,6 @@ Spanien
 1. Dezember 2000
 1. Mai
 2001
-1. Juni
-1999
-1. Oktober
-1999
-1. Februar
-2002
 1. Juli
 1999
 1. August
@@ -1342,6 +1325,125 @@ Spanien
 1. März
 2004
 1. Dezember 2000
+
+18
+
+Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von
+Anti-Personenminen und deren Vernichtung. Übereink.
+
+0.515.092
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Sierra Leone
+Simbabwe
+Slowakei
+Slowenien
+Spanien
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika*
+Sudan
+Suriname
+Swasiland
+Tadschikistan
+Tansania
+Thailand
+Timor-Leste
+Togo
+Trinidad und Tobago
+Tschad
+Tschechische Republik*
+Tunesien
+Türkei
+Turkmenistan
+Uganda
+Ukraine
+Ungarn*
+Uruguay
+Vanuatu
+Venezuela
+Vereinigtes Königreich*
+Akrotiri und Dhekelia
+Anguilla
+Bermudas
+Britische Jungferninseln
+Britisches Antarktis-Territorium
+Britisches Territorium im
+Indischen Ozean
+Falkland-Inseln und abhängige
+Gebiete (Südgeorgien und
+Südliche Sandwich-Inseln)
+Guernsey
+Insel Man
+Jersey
+
+25. April
+2001
+18. Juni
+1998
+25. Februar
+1999
+27. Oktober
+1998
+19. Januar
+1999
+2. Dezember 1998
+13. April
+1999
+1. August
+2001
+26. Juni
+1998
+13. Oktober
+2003
+23. Mai
+2002
+22. Dezember 1998
+12. Oktober
+1999 B
+13. November 2000
+27. November 1998
+7. Mai
+2003 B
+9. März
+2000
+27. April
+1998
+6. Mai
+1999
+26. Oktober
+1999
+9. Juli
+1999
+25. September 2003 B
+19. Januar
+1998
+25. Februar
+1999
+27. Dezember 2005
+6. April
+1998
+7. Juni
+2001
+16. September 2005
+14. April
+1999
+31. Juli
+1998
+4. Dezember 2001
+4. Dezember 2001
+4. Dezember 2001
+4. Dezember 2001
+4. Dezember 2001
+
 1. Oktober
 2001
 1. März
@@ -1352,118 +1454,12 @@ Spanien
 1999
 1. Juli
 1999
-
-18
-
-Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von
-Anti-Personenminen und deren Vernichtung – Übereink.
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Südafrika*
-26. Juni
-1998
-Sudan
-13. Oktober
-2003
-Suriname
-23. Mai
+1. Juni
+1999
+1. Oktober
+1999
+1. Februar
 2002
-Swasiland
-22. Dezember 1998
-Tadschikistan
-12. Oktober
-1999 B
-Tansania
-13. November 2000
-Thailand
-27. November 1998
-Timor-Leste
-7. Mai
-2003 B
-Togo
-9. März
-2000
-Trinidad und Tobago
-27. April
-1998
-Tschad
-6. Mai
-1999
-Tschechische Republik*
-26. Oktober
-1999
-Tunesien
-9. Juli
-1999
-Türkei
-25. September 2003 B
-Turkmenistan
-19. Januar
-1998
-Uganda
-25. Februar
-1999
-Ukraine
-27. Dezember 2005
-Ungarn*
-6. April
-1998
-Uruguay
-7. Juni
-2001
-Vanuatu
-16. September 2005
-Venezuela
-14. April
-1999
-Vereinigtes Königreich*
-31. Juli
-1998
-Akrotiri und Dhekelia
-4. Dezember 2001
-Anguilla
-4. Dezember 2001
-Bermudas
-4. Dezember 2001
-Britische Jungferninseln
-4. Dezember 2001
-Britisches Antarktis-Territorium 4. Dezember 2001
-Britisches Territorium im Indischen Ozean
-4. Dezember 2001
-Falkland-Inseln und abhängige
-Gebiete (Südgeorgien und Südliche Sandwich-Inseln)
-4. Dezember 2001
-Guernsey
-3. April
-2002
-Insel Man
-3. April
-2002
-Jersey
-3. April
-2002
-Kaimaninseln
-4. Dezember 2001
-Montserrat
-4. Dezember 2001
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)
-4. Dezember 2001
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
-4. Dezember 2001
-Südgeorgien und Südliche Sandwichinseln
-4. Dezember 2001
-
-0.515.092
-
-In-Kraft-Treten
-
 1. März
 1999
 1. April
@@ -1508,7 +1504,11 @@ In-Kraft-Treten
 4. Dezember 2001
 4. Dezember 2001
 4. Dezember 2001
+
 4. Dezember 2001
+
+4. Dezember 2001
+
 4. Dezember 2001
 3. April
 2002
@@ -1516,11 +1516,14 @@ In-Kraft-Treten
 2002
 3. April
 2002
+
 4. Dezember 2001
-4. Dezember 2001
-4. Dezember 2001
-4. Dezember 2001
-4. Dezember 2001
+3. April
+2002
+3. April
+2002
+3. April
+2002
 19
 
 0.515.092
@@ -1531,18 +1534,38 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kaimaninseln
+Montserrat
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
 Turks- und Caicosinseln
 Zentralafrikanische Republik
 Zypern
 
 4. Dezember 2001
+4. Dezember 2001
+
+4. Dezember 2001
+4. Dezember 2001
+
+4. Dezember 2001
+
+4. Dezember 2001
+
+4. Dezember 2001
+4. Dezember 2001
 8. November 2002 B
 17. Januar
 2003
 
+4. Dezember 2001
 4. Dezember 2001
 1. Mai
 2003
@@ -1551,15 +1574,12 @@ Zypern
 
 *
 
-**
-
 a
 
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
 der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Erklärung siehe hiernach.
 Für das Königreich in Europa.
 
 Erklärung der Schweiz5
