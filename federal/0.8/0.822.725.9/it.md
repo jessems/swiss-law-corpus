@@ -4,8 +4,8 @@ sr: "0.822.725.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/967_967_967"
 title: "Convenzione n. 159 del 20 giugno 1983 concernente la riabilitazione professionale e l'impiego delle persone andicappate"
 lang: "it"
-version: "2005-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20050629/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20050629-it-pdf-a.pdf"
+version: "2010-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20100826/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20100826-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 21 marzo 19852
 Ratificata con strumenti depositati dalla Svizzera il 20 giugno 1985
 Entrata in vigore per la Svizzera il 20 giugno 1986
 
-(Stato 6 settembre 2005)
+(Stato 26 agosto 2010)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio di Amministrazione dell’Ufficio internazionale
@@ -74,8 +74,8 @@ andicap fisico o mentale debitamente riconosciuto.
 della riabilitazione professionale è di consentire alle persone andicappate di ottenere e
 di conservare un impiego adeguato, e di progredire professionalmente, e pertanto di
 facilitare il loro inserimento o il loro reinserimento nella società.
-3. Ogni Membro dovrà applicare le disposizioni della presente Convenzione mediante misure adeguate alle condizioni del proprio Paese e conformi alle consuetudini
-ivi vigenti.
+3. Ogni Membro dovrà applicare le disposizioni della presente Convenzione
+mediante misure adeguate alle condizioni del proprio Paese e conformi alle consuetudini ivi vigenti.
 4. Le disposizioni della presente Convenzione si applicano a tutte le categorie di
 persone andicappate.
 
@@ -215,13 +215,14 @@ I due testi francese ed inglese della presente Convenzione fanno ugualmente fede
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 29 giugno 2005
+Campo d'applicazione il 26 agosto 20104
 Stati partecipanti
 
 Ratifica
 Dichiarazione di
 successione (S)
 
+Afghanistan
 Argentina
 Australia
 Azerbaigian
@@ -230,6 +231,7 @@ Bolivia
 Bosnia e Erzegovina
 Brasile
 Burkina Faso
+Ceca, Repubblica
 Cile
 Cina
 Cipro
@@ -240,6 +242,7 @@ Côte d'Ivoire
 Croazia
 Cuba
 Danimarca
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -257,14 +260,8 @@ Guinea
 Irlanda
 Islanda
 Italia
-Kirghizistan
-Kuwait
-Libano
-Lituania
-Lussemburgo
-Macedonia
-Madagascar
 
+7 aprile
 13 aprile
 7 agosto
 19 maggio
@@ -273,6 +270,7 @@ Madagascar
 2 giugno
 18 maggio
 26 maggio
+1° gennaio
 14 ottobre
 2 febbraio
 13 aprile
@@ -283,6 +281,7 @@ Madagascar
 8 ottobre
 3 ottobre
 1° aprile
+20 giugno
 20 maggio
 3 agosto
 19 dicembre
@@ -300,18 +299,14 @@ Madagascar
 6 giugno
 22 giugno
 7 giugno
-31 marzo
-26 giugno
-23 febbraio
-26 settembre
-21 marzo
-17 novembre
-3 giugno
+
+4
 
 6
 
 Entrata in vigore
 
+2010
 1987
 1990
 1992 S
@@ -320,6 +315,7 @@ Entrata in vigore
 1993 S
 1990
 1989
+1993 S
 1994
 1988
 1987
@@ -330,6 +326,7 @@ Entrata in vigore
 1991 S
 1996
 1985
+1994
 1988
 1988
 1986
@@ -347,14 +344,8 @@ Entrata in vigore
 1986
 1990
 2000
-1992 S
-1998
-2000
-1994
-2001
-1991 S
-1998
 
+7 aprile
 13 aprile
 7 agosto
 19 maggio
@@ -363,6 +354,7 @@ Entrata in vigore
 2 giugno
 18 maggio
 26 maggio
+1° gennaio
 14 ottobre
 2 febbraio
 13 aprile
@@ -373,6 +365,7 @@ Entrata in vigore
 8 ottobre
 3 ottobre
 1° aprile
+20 giugno
 20 maggio
 3 agosto
 19 dicembre
@@ -390,14 +383,8 @@ Entrata in vigore
 6 giugno
 22 giugno
 7 giugno
-31 marzo
-26 giugno
-23 febbraio
-26 settembre
-21 marzo
-17 novembre
-3 giugno
 
+2011
 1988
 1991
 1992
@@ -406,6 +393,7 @@ Entrata in vigore
 1993
 1991
 1990
+1993
 1995
 1989
 1988
@@ -416,6 +404,7 @@ Entrata in vigore
 1991
 1997
 1986
+1995
 1989
 1989
 1987
@@ -433,13 +422,11 @@ Entrata in vigore
 1987
 1991
 2001
-1992
-1999
-2001
-1995
-2002
-1991
-1999
+
+RU 1986 972, 1987 1460, 1989 1424, 1990 1608, 1992 725, 2002 2757, 2005 4449 e 2010
+4233.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 Riabilitazione professionale e impiego delle personne andicappate
 
@@ -449,12 +436,20 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Kirghizistan
+Kuwait
+Libano
+Lituania
+Lussemburgo
+Macedonia
+Madagascar
 Malawi
 Mali
 Malta
 Maurizio
 Messico
 Mongolia
+Montenegro
 Norvegia
 Paesi Bassi
 Pakistan
@@ -463,10 +458,9 @@ Paraguay
 Perù
 Polonia
 Portogallo
-Repubblica Ceca
-Repubblica Dominicana
 Russia
 San Marino
+Serbia
 São Tomé e Príncipe
 Slovacchia
 Slovenia
@@ -474,6 +468,7 @@ Spagna
 Svezia
 Svizzera
 Tagikistan
+Thailandia
 Trinidad e Tobago
 Tunisia
 Turchia
@@ -485,12 +480,20 @@ Yemen
 Zambia
 Zimbabwe
 
+31 marzo
+26 giugno
+23 febbraio
+26 settembre
+21 marzo
+17 novembre
+3 giugno
 1° ottobre
 12 giugno
 9 giugno
 9 giugno
 5 aprile
 3 febbraio
+3 giugno
 13 agosto
 15 febbraio
 25 ottobre
@@ -499,10 +502,9 @@ Zimbabwe
 16 giugno
 2 dicembre
 3 maggio
-1° gennaio
-20 giugno
 3 giugno
 23 maggio
+24 novembre
 17 giugno
 1° gennaio
 29 maggio
@@ -510,6 +512,7 @@ Zimbabwe
 12 giugno
 20 giugno
 26 novembre
+11 ottobre
 3 giugno
 5 settembre
 26 giugno
@@ -525,12 +528,20 @@ Zimbabwe
 
 Entrata in vigore
 
+1992 S
+1998
+2000
+1994
+2001
+1991 S
+1998
 1986
 1995
 1988
 2004
 2001
 1998
+2006 S
 1984
 1988
 1994
@@ -539,10 +550,9 @@ Entrata in vigore
 1986
 2004
 1999
-1993 S
-1994
 1988
 1985
+2000 S
 1992
 1993 S
 1992 S
@@ -550,6 +560,7 @@ Entrata in vigore
 1984
 1985
 1993 S
+2007
 1999
 1989
 2000
@@ -561,12 +572,20 @@ Entrata in vigore
 1989
 1998
 
+31 marzo
+26 giugno
+23 febbraio
+26 settembre
+21 marzo
+17 novembre
+3 giugno
 1° ottobre
 12 giugno
 9 giugno
 9 giugno
 5 aprile
 3 febbraio
+3 giugno
 13 agosto
 15 febbraio
 25 ottobre
@@ -575,10 +594,9 @@ Entrata in vigore
 16 giugno
 2 dicembre
 3 maggio
-1° gennaio
-20 giugno
 3 giugno
 23 maggio
+20 gennaio
 17 giugno
 1° gennaio
 29 maggio
@@ -586,6 +604,7 @@ Entrata in vigore
 20 giugno
 20 giugno
 26 novembre
+11 ottobre
 3 giugno
 5 settembre
 26 giugno
@@ -597,12 +616,20 @@ Entrata in vigore
 5 gennaio
 27 agosto
 
+1992
+1999
+2001
+1995
+2002
+1991
+1999
 1987
 1996
 1989
 2005
 2002
 1999
+2006
 1985
 1989
 1995
@@ -611,10 +638,9 @@ Entrata in vigore
 1987
 2005
 2000
-1993
-1995
 1989
 1986
+1985
 1993
 1993
 1992
@@ -622,6 +648,7 @@ Entrata in vigore
 1985
 1986
 1993
+2008
 2000
 1990
 2001
