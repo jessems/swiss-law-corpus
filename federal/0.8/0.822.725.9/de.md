@@ -4,8 +4,8 @@ sr: "0.822.725.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/967_967_967"
 title: "Übereinkommen Nr. 159 vom 20. Juni 1983 über die berufliche Rehabilitation und die Beschäftigung der Behinderten"
 lang: "de"
-version: "2005-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20050629/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20050629-de-pdf-a.pdf"
+version: "2010-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20100826/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20100826-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 21. März 19852
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Juni 1985
 In Kraft getreten für die Schweiz am 20. Juni 1986
 
-(Stand am 6. September 2005)
+(Stand am 26. August 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -114,9 +114,8 @@ Jedes Mitglied hat durch die Gesetzgebung oder auf andere den innerstaatlichen
 Verhältnissen und Gepflogenheiten entsprechende Weise die Massnahmen zu treffen, die zur Durchführung der Artikel 2, 3, 4 und 5 dieses Übereinkommens erforderlich sind.
 Art. 7
 Die zuständigen Stellen haben Massnahmen zu treffen, um Berufsberatungs-,
-Berufsausbildungs-, Arbeitsvermittlungs-, Beschäftigungs- und andere damit
-zusammenhängende Dienste bereitzustellen und zu bewerten, damit Behinderte in
-die Lage versetzt werden, eine Beschäftigung zu finden und beizubehalten sowie
+Berufsausbildungs-, Arbeitsvermittlungs-, Beschäftigungs- und andere damit zusammenhängende Dienste bereitzustellen und zu bewerten, damit Behinderte in die
+Lage versetzt werden, eine Beschäftigung zu finden und beizubehalten sowie
 beruflich aufzusteigen; wo immer dies möglich und angebracht ist, sollte auf die für
 die Arbeitnehmer allgemein bestehenden Dienste zurückgegriffen werden, wobei die
 erforderlichen Anpassungen vorzunehmen sind.
@@ -213,15 +212,15 @@ SR 0.120
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 29. Juni 2005
+Geltungsbereich am 26. August 20104
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Afghanistan
 Ägypten
 Argentinien
 Aserbaidschan
@@ -235,7 +234,7 @@ Burkina Faso
 Chile
 China
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
@@ -259,12 +258,9 @@ Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
-Libanon
-Litauen
-Luxemburg
-Madagaskar
-Malawi
 
+7. April
+2010
 3. August
 1988
 13. April
@@ -286,8 +282,8 @@ Malawi
 1989
 14. Oktober
 1994
-2. Februar
 1988
+2. Februar
 23. Juli
 1991
 22. Oktober
@@ -328,20 +324,13 @@ Malawi
 15. November 1999
 8. Oktober
 1991 N
-3. Oktober
 1996
+3. Oktober
 26. Juni
 1998
-23. Februar
-2000
-26. September 1994
-21. März
-2001
-3. Juni
-1998
-1. Oktober
-1986
 
+7. April
+2011
 3. August
 1989
 13. April
@@ -409,36 +398,37 @@ Malawi
 1997
 26. Juni
 1999
-23. Februar
-2001
-26. September 1995
-21. März
-2002
-3. Juni
-1999
-1. Oktober
-1987
+
+4
 
 6
 
-Berufliche Rehabilitation und Beschäftigung der Behinderten
+AS 1986 972, 1987 1460, 1989 1424, 1990 1608, 1992 725, 2002 2757, 2005 4449 und
+2010 4233. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 0.822.725.9
+
+Berufliche Rehabilitation und Beschäftigung der Behinderten
 
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Libanon
+Litauen
+Luxemburg
+Madagaskar
+Malawi
 Mali
 Malta
 Mauritius
 Mazedonien
 Mexiko
 Mongolei
+Montenegro
 Niederlande
 Norwegen
 Pakistan
@@ -460,6 +450,7 @@ Slowakei
 Slowenien
 Spanien
 Tadschikistan
+Thailand
 Trinidad und Tobago
 Tschechische Republik
 Tunesien
@@ -470,6 +461,15 @@ Ungarn
 Uruguay
 Zypern
 
+23. Februar
+2000
+26. September 1994
+21. März
+2001
+3. Juni
+1998
+1. Oktober
+1986
 12. Juni
 1995
 9. Juni
@@ -479,16 +479,18 @@ Zypern
 17. November 1991 N
 5. April
 2001
-3. Februar
 1998
+3. Februar
+3. Juni
+2006 N
 15. Februar
 1988
 13. August
 1984
 25. Oktober
 1994
-28. Januar
 1994
+28. Januar
 2. Mai
 1991
 16. Juni
@@ -520,6 +522,8 @@ Zypern
 2. August
 1990
 26. November 1993 N
+11. Oktober
+2007
 3. Juni
 1999
 1. Januar
@@ -538,6 +542,15 @@ Zypern
 13. April
 1987
 
+23. Februar
+2001
+26. September 1995
+21. März
+2002
+3. Juni
+1999
+1. Oktober
+1987
 12. Juni
 1996
 9. Juni
@@ -549,6 +562,8 @@ Zypern
 2002
 3. Februar
 1999
+3. Juni
+2006
 15. Februar
 1989
 13. August
@@ -589,6 +604,8 @@ Zypern
 2. August
 1991
 26. November 1993
+11. Oktober
+2008
 3. Juni
 2000
 1. Januar
