@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants (Convention POP) (avec annexes)"
 lang: "fr"
-version: "2010-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20100421/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20100421-fr-pdf-a.pdf"
+version: "2010-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20100826/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20100826-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 30 juillet 2003
 Entrée en vigueur pour la Suisse le 17 mai 2004
 
-(Etat le 21 avril 2010)
+(Etat le 26 août 2010)
 
 Les Parties à la présente Convention,
 reconnaissant que les polluants organiques persistants possèdent des propriétés toxiques, résistent à la dégradation, s’accumulent dans les organismes vivants et sont
@@ -1399,7 +1399,7 @@ Fait à Stockholm, le vingt-deux mai deux mille un.
 
 Polluants organiques persistants
 
-Annexe A
+Annexe A5
 
 Elimination
 Partie I
@@ -1407,10 +1407,10 @@ Substance chimique
 
 Activité
 
-Dérogation spécifique
+Dérogation spécifique6
 
 Aldrine*
-Nº de CAS: 309-00-2
+No de CAS: 309-00-2
 
 Production
 Utilisation
@@ -1419,8 +1419,26 @@ Néant
 Ectoparasiticide local
 Insecticide
 
+Alpha-hexachlorocyclohexane*
+No de CAS: 319-84-6
+
+Production
+Utilisation
+
+Néant
+Néant
+
+Bêta-hexachlorocyclohexane*
+No de CAS: 319-85-7
+
+Production
+Utilisation
+
+Néant
+Néant
+
 Chlordane*
-Nº de CAS: 57-74-9
+No de CAS: 57-74-9
 
 Production
 
@@ -1429,16 +1447,53 @@ inscrites sur le registre
 Ectoparasiticide local
 Insecticide
 Termiticide
-Termiticide dans les bâtiments et les
-barrages
+Termiticide dans les bâtiments et
+les barrages
 Termiticide sur les routes
 Additif dans les adhésifs pour
 contre-plaqués
 
 Utilisation
 
+Chlordécone*
+No de CAS: 143-50-0
+
+5
+
+6
+
+Production
+Utilisation
+
+Néant
+Néant
+
+Mise à jour selon les D. n. SC-4/10 à SC-4/18 de la Conférence des Parties adoptées le 8
+mai 2009, en vigueur depuis le 26 août 2010 (RO 2011 4405). Conformément au par. 4 de
+l’art. 22 de la Conv., les mod. sont entrées en vigueur pour le Canada le 4 avril 2011 et
+pour l’Espagne le 14 nov. 2011. La Nouvelle-Zélande a soumis une notification au
+dépositaire conformément aux al. b et c du par. 3, et au par. 4 de l’art. 22 de la Conv. Les
+amendements ne sont pas entrés en vigueur pour cet Etat partie.
+Il convient de souligner qu’en date du 17 mai 2009, aucune Partie n’était enregistrée
+pour les dérogations spécifiques énumérées à l’Annexe A concernant l’aldrine, le chlordane, la dieldrine, l’heptachlore, l’hexachlorobenzène et le mirex. Par conséquent,
+conformément au par. 9 de l’art. 4 de la Convention, aucun nouvel enregistrement ne peut
+être accepté pour ces dérogations spécifiques, lesquelles sont indiquées en italique dans le
+tableau ci-dessus.
+
+25
+
+0.814.03
+
+Protection de l'équilibre écologique
+
+Substance chimique
+
+Activité
+
+Dérogation spécifique
+
 Dieldrine*
-Nº de CAS: 60-57-1
+No de CAS: 60-57-1
 
 Production
 Utilisation
@@ -1447,7 +1502,7 @@ Néant
 Activités agricoles
 
 Endrine*
-Nº de CAS: 72-20-8
+No de CAS: 72-20-8
 
 Production
 Utilisation
@@ -1456,7 +1511,7 @@ Néant
 Néant
 
 Heptachlore*
-Nº de CAS: 76-44-8
+No de CAS: 76-44-8
 
 Production
 Utilisation
@@ -1465,48 +1520,86 @@ Néant
 Termiticide
 Termiticide dans la charpente des
 maisons
-Termicitide (souterrain)
+Termiticide (souterrain)
 Traitement du bois
 Boîtiers de câbles souterrains
 
-Hexachlorobenzène
-Nº de CAS: 118-74-1
+Hexabromobiphényle*
+No de CAS: 36355-01-8
 
 Production
+Utilisation
+
+Néant
+Néant
+
+Hexabromodiphényléther* Production
+et
+Utilisation
+Heptabromodiphényléther*
+
+Néant
+Articles, conformément aux dispositions de la partie IV de la présente
+Annexe
+
+Hexachlorobenzène
+No de CAS: 118-74-1
 
 Telle qu’autorisée pour les Parties
 inscrites sur le registre
 Produit intermédiaire
 Solvant dans les pesticides
-Intermédiaire en circuit fermé sur un
-site déterminé
-
-Utilisation
-
-25
-
-0.814.03
-
-Substance chimique
-
-Protection de l'équilibre écologique
-
-Activité
-
-Dérogation spécifique
+Intermédiaire en circuit fermé sur
+un site déterminé7
 
 Production
-Mirex*
-Nº de CAS: 2385-85-5
 Utilisation
+
+Lindane*
+No de CAS: 58-89-9
+
+Production
+Utilisation
+
+Néant
+Produit pharmaceutique pour le
+traitement de deuxième ligne des
+poux et de la gale chez l’homme
+
+Mirex*
+No de CAS: 2385-85-5
+
+Production
 
 Telle qu’autorisée pour les Parties
 inscrites sur le registre
 Termiticide
 
-Toxaphène*
+Utilisation
+
+7
+
+26
+
+Veuillez noter que, si la dérogation spécifique pour l’utilisation de l’hexachlorobenzène
+en tant qu’intermédiaire en circuit fermé sur un site déterminé n’est plus valable, cette
+utilisation reste néanmoins possible en vertu de la note (iii).
+
+0.814.03
+
+Polluants organiques persistants
+
+Substance chimique
+
+Activité
+
+Dérogation spécifique
+
+Pentachlorobenzène*
+No de CAS: 608-93-5
+
 Production
-Nº de CAS: 8001-35-2 Utilisation
+Utilisation
 
 Néant
 Néant
@@ -1514,13 +1607,32 @@ Néant
 Polychlorobiphényles
 (PCB)*
 
+Production
+Utilisation
+
 Néant
-Articles en circulation conformément
-aux dispositions de la partie II de la
-présente annexe
+Articles en circulation conformément aux dispositions de la partie II
+de la présente annexe
+
+Tétrabromodiphényléther*
+et
+Pentabromodiphényléther*
 
 Production
 Utilisation
+
+Néant
+Articles, conformément aux dispositions de la partie V de la présente
+Annexe
+
+Toxaphène*
+No de CAS: 8001-35-2
+
+Production
+Utilisation
+
+Néant
+Néant
 
 Notes:
 i)
@@ -1542,25 +1654,20 @@ iii) La présente note, qui ne s’applique pas aux substances chimiques dont le
 nom est suivi d’un astérisque dans la colonne «Substance chimique» de la
 partie I de la présente annexe, ne doit pas être considérée comme constituant
 une dérogation spécifique concernant la production et l’utilisation aux fins
-du par. 2 de l’art. 3. Etant donné que des quantités appréciables de la substance chimique ne sont pas censées atteindre les êtres humains et
-l’environnement lors de la production et de l’utilisation d’un intermédiaire
-en circuit fermé sur un site déterminé, une Partie qui en notifie le Secrétariat
-peut autoriser la production et l’utilisation, comme intermédiaire en circuit
-fermé sur un site déterminé, de quantités d’une substance chimique inscrite à
-la présente annexe chimiquement transformées lors de la fabrication d’autres
-substances chimiques qui, compte tenu des critères énoncés au par. 1 de
-l’annexe D, ne présentent pas les caractéristiques d’un polluant organique
-persistant. Cette notification comprend des données sur la production totale
-et l’utilisation de cette substance chimique ou une estimation plausible de
-ces données et des informations sur la nature du processus en circuit fermé
-sur un site déterminé, y compris la quantité de polluant organique persistant
-26
-
-Polluants organiques persistants
+du par. 2 de l’art. 3. Etant donné que des quantités appréciables de la substance chimique ne sont pas censées atteindre les êtres humains et l’environnement lors de la production et de l’utilisation d’un intermédiaire en circuit
+fermé sur un site déterminé, une Partie qui en notifie le Secrétariat peut autoriser la production et l’utilisation, comme intermédiaire en circuit fermé sur
+un site déterminé, de quantités d’une substance chimique inscrite à la présente annexe chimiquement transformées lors de la fabrication d’autres substances chimiques qui, compte tenu des critères énoncés au par. 1 de l’annexe
+D, ne présentent pas les caractéristiques d’un polluant organique persistant.
+27
 
 0.814.03
 
-utilisée comme matière de départ non transformée et présente non intentionnellement sous forme de contaminant à l’état de trace dans le produit final.
+Protection de l'équilibre écologique
+
+Cette notification comprend des données sur la production totale et l’utilisation de cette substance chimique ou une estimation plausible de ces données
+et des informations sur la nature du processus en circuit fermé sur un site
+déterminé, y compris la quantité de polluant organique persistant utilisée
+comme matière de départ non transformée et présente non intentionnellement sous forme de contaminant à l’état de trace dans le produit final.
 Cette procédure s’applique sauf disposition contraire de la présente annexe.
 Le Secrétariat met ces notifications à la disposition de la Conférence des
 Parties et du public. Cette production ou utilisation n’est pas considérée
@@ -1571,24 +1678,33 @@ Parties en décide autrement, après examen de la production et de l’utilisati
 iv) Les Parties les ayant fait enregistrer en ce qui les concerne conformément à
 l’art. 4 peuvent se prévaloir de toutes les dérogations spécifiques prévues par
 la présente annexe, à l’exception de l’utilisation de polychlorobiphényles
-dans les articles en circulation conformément aux dispositions de la partie II
-de la présente annexe, dérogation dont toutes les Parties peuvent se prévaloir.
+dans les articles en circulation conformément aux dispositions de la partie II,
+dérogations dont toutes les Parties peuvent se prévaloir, de l’utilisation
+d’hexabromodiphényléther et d’heptabromodiphényléther conformément
+aux dispositions de la partie IV, et de l’utilisation de tétrabromodiphényléther et de pentabromodiphényléther conformément aux dispositions de la
+partie V de la présente annexe.
 
 Partie II
 Polychlorobiphényles
 Chaque Partie:
 a.
 
+28
+
 s’agissant de l’élimination de l’utilisation des polychlorobiphényles dans les
 équipements (par exemple transformateurs, condensateurs, ou autres réceptacles contenant des liquides) d’ici à 2025, sous réserve d’examen par la
 Conférence des Parties, prend des mesures conformément aux priorités
 ci-après:
 i) s’employer résolument à identifier, étiqueter et retirer de la circulation
-les équipements contenant plus de 10 % et de 5 litres de polychlorobiphényles;
+les équipements contenant plus de 10 % et de 5 litres de polychlorobiphényles,
 ii) s’employer résolument à identifier, étiqueter et retirer de la circulation
-les équipements contenant plus de 0,05 % et de 5 litres de polychlorobiphényles;
+les équipements contenant plus de 0,05 % et de 5 litres de polychlorobiphényles,
 iii) s’efforcer d’identifier et de retirer de la circulation les équipements
 contenant plus de 0,005 % et de 0,05 litres de polychlorobiphényles;
+
+Polluants organiques persistants
+
+0.814.03
 
 b.
 
@@ -1597,24 +1713,13 @@ ci-après visant à réduire l’exposition et les risques en vue de réglemente
 l’emploi des polychlorobiphényles:
 i) utilisation uniquement dans des équipements intacts et qui ne fuient
 pas et seulement dans des lieux où les risques de rejet dans l’environnement peuvent être réduits au minimum et où il peut y être rapidement
-remédié;
-
-27
-
-0.814.03
-
-Protection de l'équilibre écologique
-
-ii)
-
-aucune utilisation dans des équipements situés dans des lieux ayant un
+remédié,
+ii) aucune utilisation dans des équipements situés dans des lieux ayant un
 rapport avec la production ou le traitement de denrées alimentaires ou
-d’aliments pour animaux;
+d’aliments pour animaux,
 iii) dans le cas d’une utilisation dans des zones peuplées, y compris des
 écoles et des hôpitaux, adoption de toutes les mesures pouvant raisonnablement être prises pour prévenir les pannes électriques qui pourraient provoquer un incendie, et inspection à intervalles réguliers des
 équipements pour déceler les fuites;
-
-28
 
 c.
 
@@ -1651,11 +1756,104 @@ Conférence des Parties examine les progrès accomplis dans l’élimination des
 polychlorobiphényles tous les cinq ans ou selon une autre périodicité, le cas
 échéant, compte tenu des rapports susvisés.
 
+29
+
 0.814.03
+
+Protection de l'équilibre écologique
+
+Partie III
+Définitions
+Aux fins de la présente Annexe:
+a.
+
+«Hexabromodiphényléther» et «heptabromodiphényléther» désignent le
+2,2',4,4',5,5'-hexabromodiphényléther (BDE-153, No de CAS: 68631-49-2),
+le 2,2',4,4',5,6'-hexabromodiphényléther (BDE-154, No de CAS:
+207122-15-4), le 2,2',3,3',4,5',6-heptabromodiphényléther (BDE-175,
+No de CAS: 446255-22-7) et le 2,2',3,4,4',5',6-heptabromodiphényléther
+(BDE-183, No de CAS: 207122-16-5) ainsi que les autres hexa- et heptabromodiphényléthers présents dans l’octabromodiphényléther commercial.
+
+b.
+
+«Tétrabromodiphényléther» et «pentabromodiphényléther» désignent le
+2,2',4,4'-tétrabromodiphényléther (BDE-47, No de CAS: 5436-43-1) et le
+2,2',4,4',5-pentabromodiphényléther (BDE-99, No de CAS: 60348-60-9) ainsi que les autres tétra- et pentabromodiphényléthers présents dans le pentabromodiphényléther commercial.
+
+Partie IV
+Hexabromodiphényléther et heptabromodiphényléther
+1 Une
+
+Partie peut autoriser le recyclage d’articles contenant ou susceptibles de
+contenir de l’hexabromodiphényléther et de l’heptabromodiphényléther, ainsi que
+l’utilisation et l’élimination définitive d’articles fabriqués à partir de matériaux
+recyclés contenant ou susceptibles de contenir de l’hexabromodiphényléther et de
+l’heptabromodiphényléther, pourvu que:
+a.
+
+Le recyclage et l’élimination définitive se fassent de manière écologiquement rationnelle et ne permettent pas de récupérer de l’hexabromodiphényléther et de l’heptabromodiphényléther à des fins de réutilisation;
+
+b.
+
+La Partie prenne des mesures pour empêcher l’exportation d’articles contenant des concentrations d’hexabromodiphényléther et d’heptabromodiphényléther supérieures à celles autorisées dans les articles vendus, utilisés,
+importés ou manufacturés sur son territoire;
+
+c.
+
+La Partie ait signifié au Secrétariat son intention de recourir à la présente
+dérogation.
+
+2 A sa sixième réunion ordinaire et, par la suite, lors d’une réunion ordinaire sur
+
+deux, la Conférence des Parties évaluera les progrès faits par les Parties dans la
+réalisation de leur objectif ultime d’éliminer l’hexabromodiphényléther et l’heptabromodiphényléther contenus dans les articles et déterminera s’il est nécessaire de
+maintenir la présente dérogation. Dans tous les cas, celle-ci expirera au plus tard en
+2030.
+
+30
 
 Polluants organiques persistants
 
-Annexe B
+0.814.03
+
+Partie V
+Tétrabromodiphényléther et pentabromodiphényléther
+1 Une
+
+Partie peut autoriser le recyclage d’articles contenant ou susceptibles de
+contenir du tétrabromodiphényléther et du pentabromodiphényléther, ainsi que
+l’utilisation et l’élimination définitive d’articles fabriqués à partir de matériaux
+recyclés contenant ou susceptibles de contenir du tétrabromodiphényléther et du
+pentabromodiphényléther, pourvu que:
+a.
+
+Le recyclage et l’élimination définitive se fassent de manière écologiquement rationnelle et ne permettent pas de récupérer du tétrabromodiphényléther et du pentabromodiphényléther à des fins de réutilisation;
+
+b.
+
+La Partie ne permette pas que la présente dérogation conduise à l’exportation
+d’articles contenant des concentrations de tétrabromodiphényléther et de
+pentabromodiphényléther supérieures à celles autorisées sur son territoire;
+
+c.
+
+La Partie ait signifié au Secrétariat son intention de recourir à la présente
+dérogation.
+
+2 A sa sixième réunion ordinaire et, par la suite, lors d’une réunion ordinaire sur
+
+deux, la Conférence des Parties évaluera les progrès faits par les Parties dans la
+réalisation de leur objectif ultime d’éliminer le tétrabromodiphényléther et le pentabromodiphényléther contenus dans les articles et déterminera s’il est nécessaire de
+maintenir la présente dérogation. Dans tous les cas, celle-ci expirera au plus tard en
+2030.
+
+31
+
+0.814.03
+
+Protection de l'équilibre écologique
+
+Annexe B8
 
 Restriction
 Partie I
@@ -1663,7 +1861,7 @@ Substance chimique
 
 Activité
 
-But acceptable ou dérogation spécifique
+But acceptable ou dérogation spécifique9
 
 DDT
 
@@ -1690,7 +1888,143 @@ Dérogation spécifique:
 Production de dicofol
 Produit intermédiaire
 
+8
+
+9
+
+32
+
+Mise à jour selon les D. n. SC-4/10 à SC-4/18 de la Conférence des Parties adoptées le 8
+mai 2009, en vigueur depuis le 26 août 2010 (RO 2011 4405). Conformément au par. 4 de
+l’art. 22 de la Conv., les mod. sont entrées en vigueur pour le Canada le 4 avril 2011 et
+pour l’Espagne le 14 nov. 2011. La Nouvelle-Zélande a soumis une notification au
+dépositaire conformément aux al. b et c du par. 3, et au par. 4 de l’art. 22 de la Conv. Les
+amendements ne sont pas entrés en vigueur pour cet Etat partie.
+Il convient de souligner qu’en date du 17 mai 2009, aucune Partie n’était enregistrée pour
+les dérogations spécifiques listées à l’Annexe B concernant le DDT. Par conséquent,
+conformément au par. 9 de l’art. 4 de la Convention, aucun nouvel enregistrement ne peut
+être accepté pour cette dérogation spécifique, laquelle est indiquée en italique dans le
+tableau ci-dessus.
+
+0.814.03
+
+Polluants organiques persistants
+
+Substance chimique
+
+Activité
+
+But acceptable ou dérogation spécifique
+
+Acide perfluorooctane
+sulfonique
+(No de CAS: 1763-23-1),
+ses selsa et fluorure de
+perfluorooctane sulfonyle*
+(No de CAS: 307-35-7)
+
+Production
+
+But acceptable:
+Conformément à la partie III de la
+présente Annexe, production d’autres
+substances chimiques destinées
+exclusivement aux utilisations énumérées ci-après.
+Production pour les utilisations
+énumérées ci-après.
+Dérogation spécifique:
+Telle qu’autorisée pour les Parties
+inscrites au registre
+
+a Par exemple:
+
+perfluorooctane sulfonate de
+potassium
+(No de CAS: 2795-39-3);
+perfluorooctane sulfonate de
+lithium
+(No de CAS: 29457-72-5);
+perfluorooctane sulfonate
+d’ammonium
+(No de CAS: 29081-56-9);
+perfluorooctane sulfonate de
+diéthanolammonium
+(No de CAS: 70225-14-8);
+perfluorooctane sulfonate de
+tétraéthylammonium
+(No de CAS: 56773-42-3);
+perfluorooctane sulfonate de
+didécyldiméthylammonium
+(No de CAS: 251099-16-8)
+
+Utilisation
+
+But acceptable:
+Utilisation conforme à la partie III de
+la présente Annexe dans les buts
+acceptables suivants ou en tant que
+produit intermédiaire pour la production de substances chimiques dans
+les buts acceptables suivants:
+– Photo-imagerie
+– Photorésines et revêtements antireflet pour semi-conducteurs
+– Agent d’attaque pour la gravure de
+semi-conducteurs composés et de
+filtres céramiques
+– Fluides hydrauliques pour
+l’aviation
+– Métallisation (revêtement métallique dur) en circuit fermé
+– Certains appareils médicaux (tels
+que les feuilles de copolymère
+d’éthylène et de tétrafluoroéthylène (ETFE) et production de
+l’ETFE radio-opaque, appareils de
+diagnostic médical in-vitro et
+filtres couleur pour capteurs à
+couplage de charge)
+– Mousse anti-incendie
+– Appâts pour la lutte contre les
+fourmis coupeuses de feuilles
+Atta spp. et Acromyrmex spp.
+
+33
+
+0.814.03
+
+Substance chimique
+
+Protection de l'équilibre écologique
+
+Activité
+
+But acceptable ou dérogation spécifique
+
+Dérogation spécifique:
+Pour les utilisations spécifiques ou
+l’utilisation en tant que produit
+intermédiaire pour la production de
+substances chimiques destinées aux
+utilisations spécifiques suivantes:
+– Photomasques dans les industries
+des semi-conducteurs et des
+écrans à cristaux liquides
+– Métallisation (revêtement métallique dur)
+– Métallisation (revêtement métallique décoratif)
+– Composants électriques et électroniques de certaines imprimantes et
+photocopieuses en couleur
+– Insecticides pour la lutte contre les
+fourmis de feu rouges importées et
+les termites
+– Production pétrolière chimiquement assistée
+– Tapis
+– Cuir et habillement
+– Textiles et capitonnage
+– Papier et emballages
+– Revêtements et additifs pour
+revêtements
+– Caoutchouc et matières plastiques
 Notes:
+
+34
+
 i)
 
 Sauf disposition contraire de la Convention, les quantités d’une substance
@@ -1701,31 +2035,34 @@ ii)
 
 La présente note ne doit pas être considérée comme constituant une dérogation spécifique ou dans un but acceptable concernant la production ou
 l’utilisation aux fins du par. 2 de l’art. 3. Les quantités d’une substance chimique présentes sous forme de constituants d’articles manufacturés ou déjà
-en circulation avant ou à la date d’entrée en vigueur de l’obligation pertinente en ce qui concerne cette substance ne sont pas considérées comme relevant de la présente annexe, pour autant que la Partie ait notifié le Secrétariat qu’un type particulier d’article est toujours en circulation dans cette
+en circulation avant ou à la date d’entrée en vigueur de l’obligation pertinente en ce qui concerne cette substance ne sont pas considérées comme
+relevant de la présente annexe, pour autant que la Partie ait notifié le Secrétariat qu’un type particulier d’article est toujours en circulation dans cette
 Partie. Le Secrétariat met ces notifications à la disposition du public.
+
+Polluants organiques persistants
+
+0.814.03
 
 iii) La présente note ne doit pas être considérée comme constituant une dérogation spécifique concernant la production ou l’utilisation aux fins du par. 2 de
 l’art. 3. Etant donné que des quantités appréciables de la substance chimique
 ne sont pas censées atteindre les êtres humains et l’environnement lors de la
-29
-
-0.814.03
-
-Protection de l'équilibre écologique
-
 production et de l’utilisation d’un intermédiaire en circuit fermé sur un site
 déterminé, une Partie qui en notifie le Secrétariat peut autoriser la production et l’utilisation, comme intermédiaire en circuit fermé sur un site déterminé, de quantités d’une substance chimique inscrite à la présente annexe
-chimiquement transformées lors de la fabrication d’autres substances chimiques qui, compte tenu des critères énoncés au par. 1 de l’annexe D, ne présentent pas les caractéristiques d’un polluant organique persistant. Cette notification comprend des données sur la production totale et l’utilisation de
+chimiquement transformées lors de la fabrication d’autres substances chimiques qui, compte tenu des critères énoncés au par. 1 de l’annexe D, ne présentent pas les caractéristiques d’un polluant organique persistant. Cette
+notification comprend des données sur la production totale et l’utilisation de
 cette substance chimique ou une estimation plausible de ces données et des
 informations sur la nature du processus en circuit fermé sur un site déterminé, y compris la quantité de polluant organique persistant utilisée comme
 matière de départ non transformée et présente non intentionnellement sous
 forme de contaminant à l’état de trace dans le produit final. Cette procédure
 s’applique sauf disposition contraire de la présente annexe. Le Secrétariat
-met ces notifications à la disposition de la Conférence des Parties et du public. Cette production ou utilisation n’est pas considérée comme une dérogation spécifique en matière de production ou d’utilisation. Il est mis fin à cette
-production et à cette utilisation au bout de dix ans, à moins que la Partie
-considérée n’adresse au Secrétariat une nouvelle notification, auquel cas le
-délai est prolongé de dix ans, sauf si la Conférence des Parties en décide autrement, après un examen de la production et de l’utilisation. La procédure
-de notification peut être répétée.
+met ces notifications à la disposition de la Conférence des Parties et du
+public. Cette production ou utilisation n’est pas considérée comme une
+dérogation spécifique en matière de production ou d’utilisation. Il est mis fin
+à cette production et à cette utilisation au bout de dix ans, à moins que la
+Partie considérée n’adresse au Secrétariat une nouvelle notification, auquel
+cas le délai est prolongé de dix ans, sauf si la Conférence des Parties en
+décide autrement, après un examen de la production et de l’utilisation. La
+procédure de notification peut être répétée.
 iv) Les Parties les ayant fait enregistrer en ce qui les concerne conformément à
 l’art. 4 peuvent se prévaloir de toutes les dérogations spécifiques prévues par
 la présente annexe.
@@ -1743,15 +2080,16 @@ l’utilisation du DDT et ce, pour autant que la Partie en question ne dispose p
 solutions de rechange locales sûres, efficaces et abordables.
 3 Dans le cas où une Partie ne figurant pas sur le registre DDT détermine qu’elle a
 
-besoin de DDT pour la lutte contre les vecteurs pathogènes, elle le notifie au Secrétariat aussitôt que possible pour être immédiatement inscrite sur le registre DDT.
-Elle le notifie en même temps à l’Organisation mondiale de la santé.
+besoin de DDT pour la lutte contre les vecteurs pathogènes, elle le notifie au Secré-
 
-30
-
-Polluants organiques persistants
+35
 
 0.814.03
 
+Protection de l'équilibre écologique
+
+tariat aussitôt que possible pour être immédiatement inscrite sur le registre DDT.
+Elle le notifie en même temps à l’Organisation mondiale de la santé.
 4 Chaque Partie qui utilise du DDT fournit tous les trois ans au Secrétariat et à
 
 l’Organisation mondiale de la santé des informations sur la quantité utilisée, les
@@ -1767,9 +2105,9 @@ toute Partie utilisant du DDT à élaborer et exécuter un plan d’action dans 
 cadre du plan de mise en œuvre visé à l’art. 7. Ce plan d’action comprend:
 i) la mise au point de mécanismes réglementaires et autres pour faire en
 sorte que l’utilisation du DDT soit limitée à la lutte contre les vecteurs
-pathogènes;
+pathogènes,
 ii) l’utilisation de produits, méthodes et stratégies de remplacement adéquats, y compris des stratégies de gestion des résistances pour s’assurer
-que ces solutions de remplacement restent efficaces;
+que ces solutions de remplacement restent efficaces,
 iii) des mesures pour renforcer les soins de santé et réduire l’incidence de
 la maladie;
 
@@ -1808,14 +2146,104 @@ solutions de remplacement en toute sécurité.
 7 Une Partie peut à tout moment se retirer du registre DDT, moyennant notification
 
 écrite au Secrétariat. Ce retrait prend effet à la date indiquée dans la notification.
+36
 
-31
+Polluants organiques persistants
+
+0.814.03
+
+Partie III
+Acide perfluorooctane sulfonique, ses sels et fluorure de perfluorooctane
+sulfonyle
+1 La production et l’utilisation d’acide perfluorooctane sulfonique, de ses sels et de
+
+fluorure de perfluorooctane sulfonyle sont abandonnées par toutes les Parties, sauf
+dans les cas prévus dans la première partie de la présente annexe pour les Parties qui
+ont signifié au Secrétariat leur intention de les produire ou les utiliser dans un but
+acceptable. Il est créé par les présentes un Registre des buts acceptables accessible
+au public. La tenue de ce Registre est assurée par le Secrétariat. Toute Partie non
+inscrite au Registre qui constate qu’elle a besoin de recourir à l’acide perfluorooctane sulfonique, à ses sels ou au fluorure de perfluorooctane sulfonyle dans un but
+acceptable figurant dans la première partie de la présente annexe le signale au Secrétariat dès que possible afin de pouvoir être immédiatement portée au Registre.
+2 Les Parties qui produisent ou utilisent ces substances tiennent compte, s’il y a lieu,
+
+des orientations fournies dans les passages pertinents des directives générales sur les
+meilleures techniques disponibles et les meilleures pratiques environnementales
+figurant dans la partie V de l’Annexe C à la Convention.
+3 Tous les quatre ans, chaque Partie qui utilise et/ou produit ces substances établit un
+rapport sur ses progrès dans l’élimination de l’acide perfluorooctane sulfonique, de
+ses sels et du fluorure de perfluorooctane sulfonyle et soumet des informations sur
+ces progrès à la Conférence des Parties dans le cadre de la communication d’informations en vertu de l’art. 15 de la Convention.
+4 Dans l’objectif de réduire et, à terme, d’éliminer l’utilisation et/ou la production de
+ces substances, la Conférence des Parties encourage:
+
+a.
+
+Toute Partie utilisant ces substances à prendre des mesures en vue d’éliminer
+les utilisations pour lesquelles des produits ou autres solutions de remplacement sont disponibles;
+
+b.
+
+Toute Partie utilisant et/ou produisant ces substances à élaborer et exécuter
+un plan d’action dans le cadre du plan de mise en oeuvre visé à l’art. 7;
+
+c.
+
+Les Parties à promouvoir, dans la mesure de leurs moyens, la recherchedéveloppement de produits, procédés, méthodes et stratégies de remplacement chimiques et non chimiques sans danger pour les Parties utilisant ces
+substances, en rapport avec la situation de ces pays. Les facteurs à privilégier pour l’étude des solutions de remplacement ou des combinaisons de
+solutions de remplacement comprennent les risques pour la santé humaine et
+les incidences sur l’environnement de ces solutions de remplacement.
+
+5 La Conférence des Parties évalue si ces substances restent nécessaires pour les
+
+divers buts acceptables et dérogations spécifiques précédents, en se basant sur les
+informations scientifiques, techniques, environnementales et économiques disponibles, notamment:
+a.
+
+Les informations fournies dans les rapports visés au par. 3;
+
+b.
+
+Les informations sur la production et l’utilisation de ces substances;
+
+37
 
 0.814.03
 
 Protection de l'équilibre écologique
 
-Annexe C
+c.
+
+Les informations sur la disponibilité, la pertinence et l’application des solutions de remplacement de ces substances;
+
+d.
+
+Les informations sur les progrès faits dans le renforcement de la capacité des
+pays à recourir à ces solutions de remplacement en toute sécurité.
+
+6 L’évaluation susmentionnée aura lieu au plus tard en 2015 pour la première et, par
+
+la suite, tous les quatre ans, à l’occasion d’une réunion ordinaire de la Conférence
+des Parties.
+7 En raison de la complexité de leur utilisation et des nombreux secteurs de la
+
+société qu’elles touchent, il pourrait exister d’autres applications de ces substances
+dont les pays ne sont pas au courant. Les Parties qui ont connaissance de telles
+utilisations sont encouragées à en informer le Secrétariat dès que possible.
+8 Toute Partie peut à tout moment se retirer du Registre des buts acceptables sur
+
+notification écrite adressée au Secrétariat. Le retrait prend effet à la date indiquée
+dans la notification.
+9 Les dispositions de la note iii) de la première partie de l’Annexe B ne s’appliquent
+
+pas à ces substances.
+
+38
+
+0.814.03
+
+Polluants organiques persistants
+
+Annexe C10
 
 Production non intentionnelle
 Partie I
@@ -1824,19 +2252,19 @@ Polluants organiques persistants soumis aux obligations énoncées
 La présente annexe s’applique aux polluants organiques persistants suivants, lorsqu’ils sont produits et rejetés involontairement par des sources anthropiques:
 Substance chimique
 
-Polychlorodibenzo-р-dioxines et dibenzofuranes (PCDD/PCDF)
-Hexachlorobenzène (HCB) (Nº de CAS: 118-74-1)
+Hexachlorobenzène (HCB) (No de CAS: 118-74-1)
+Pentachlorobenzène (PeCB) (No de CAS: 608-93-5)
 Polychlorobiphényles (PCB)
+Polychlorodibenzo-р-dioxines et polychlorodibenzofuranes (PCDD/PCDF)
 
 Partie II
 Catégories de sources
-Les polychlorodibenzo-р-dioxines et dibenzofuranes, l’hexachlorobenzène et les
-polychlorobiphényles sont produits et rejetés involontairement lors de procédés
-thermiques faisant intervenir des matières organiques et du chlore, du fait d’une
-combustion incomplète ou de réactions chimiques. Les catégories suivantes de sources industrielles ont un potentiel relativement élevé de production et de rejet de ces
-substances dans l’environnement:
+L’hexachlorobenzène, le pentachlorobenzène, les polychlorobiphényles, les polychlorodibenzo-р-dioxines et polychlorodibenzofuranes sont produits et rejetés involontairement lors de procédés thermiques faisant intervenir des matières organiques
+et du chlore, du fait d’une combustion incomplète ou de réactions chimiques. Les
+catégories suivantes de sources industrielles ont un potentiel relativement élevé de
+production et de rejet de ces substances dans l’environnement:
 
-32
+10
 
 a.
 
@@ -1850,23 +2278,30 @@ c.
 
 la production de pâte utilisant le chlore élémentaire, ou des substances chimiques générant du chlore élémentaire, pour le blanchiment;
 
-d.
+Nouvelle teneur selon l’annexe A des D. n. SC-4/10 à SC-4/18 de la Conférence des
+Parties du 8 mai 2009, en vigueur pour la Suisse depuis le 26 août 2010 (RO 2011 4405).
+Les Amendements des décisions SC-4/10 à SC-4/18 aux Annexes A, B et C sont entrés en
+vigueur pour tous les Etats parties le 26 août 2010, selon l’art. 22, par. 3, al. c, de la
+Convention, sauf pour le Canada, le 4 avril 2011, et l’Espagne, le 14 nov. 2011, conformément à l’art. 22, par. 4, de la Convention. La Nouvelle-Zélande a soumis une notification au dépositaire conformément aux al. b et c du par. 3, et au par. 4 de l’art. 22 de la
+Convention. Les Amendements ne sont pas entrés en vigueur pour cet Etat partie.
 
-les procédés thermiques suivants dans l’industrie métallurgique:
-i) production secondaire de cuivre;
-ii) installations de frittage de l’industrie métallurgique;
-iii) production secondaire d’aluminium;
-iv) production secondaire de zinc.
-
-Polluants organiques persistants
+39
 
 0.814.03
+d.
+
+Protection de l'équilibre écologique
+
+les procédés thermiques suivants dans l’industrie métallurgique:
+i) production secondaire de cuivre,
+ii) installations de frittage de l’industrie métallurgique,
+iii) production secondaire d’aluminium,
+iv) production secondaire de zinc.
 
 Partie III
 Catégories de sources
-Les polychlorodibenzo-р-dioxines et dibenzofuranes, l’hexachlorobenzène et les
-polychlorobiphényles peuvent également être produits et rejetés involontairement
-par les catégories de sources suivantes, notamment:
+L’hexachlorobenzène, le pentachlorobenzène, les polychlorobiphényles, les polychlorodibenzo-р-dioxines et polychlorodibenzofuranes peuvent également être
+produits et rejetés involontairement par les catégories de sources suivantes, notamment:
 a.
 
 la combustion à ciel ouvert de déchets, y compris dans les décharges;
@@ -1891,7 +2326,8 @@ les installations de brûlage de bois et de combustibles issus de la biomasse;
 f.
 
 les procédés spécifiques de production de substances chimiques entraînant
-des rejets de polluants organiques persistants produits involontairement, notamment la production de chlorophénols et de chloranile;
+des rejets de polluants organiques persistants produits involontairement,
+notamment la production de chlorophénols et de chloranile;
 
 g.
 
@@ -1907,7 +2343,8 @@ la destruction de carcasses d’animaux;
 
 j.
 
-la teinture des textiles ou du cuir (au chloranile) et la finition (extraction alcaline);
+la teinture des textiles ou du cuir (au chloranile) et la finition (extraction
+alcaline);
 
 k.
 
@@ -1918,6 +2355,12 @@ l.
 le chauffage lent de câbles en cuivre;
 
 m. les raffineries d’huiles usées.
+
+40
+
+Polluants organiques persistants
+
+0.814.03
 
 Partie IV
 Définitions
@@ -1936,12 +2379,6 @@ des composés aromatiques tricycliques formés par deux cycles benzéniques
 reliés par deux atomes d’oxygène dans le cas des polychlorodibenzo-рdioxines et par un atome d’oxygène et un lien carbone-carbone dans le cas
 des polychlorodibenzofuranes, et dont les atomes d’hydrogène peuvent être
 remplacés par un nombre d’atomes de chlore allant jusqu’à huit.
-
-33
-
-0.814.03
-
-Protection de l'équilibre écologique
 
 2 Dans la présente annexe, la toxicité des polychlorodibenzo-р-dioxines et dibenzo-
 
@@ -1962,9 +2399,6 @@ techniques disponibles que les meilleures pratiques environnementales
 Il conviendrait de donner la priorité à l’examen des méthodes permettant de prévenir
 la formation et le rejet des substances chimiques énumérées à la partie I. Parmi les
 mesures utiles, on peut citer les suivantes:
-
-34
-
 a.
 
 utilisation d’une technologie produisant peu de déchets;
@@ -1976,6 +2410,12 @@ utilisation de substances chimiques moins dangereuses;
 c.
 
 promotion de la récupération et du recyclage des déchets, ainsi que des substances produites et utilisées dans les procédés appliqués;
+
+41
+
+0.814.03
+
+Protection de l'équilibre écologique
 
 d.
 
@@ -1996,10 +2436,6 @@ compris la récupération des ressources, la réutilisation, le recyclage, la s�
 cet égard, les préoccupations de santé publique devraient être soigneusement
 prises en compte;
 
-Polluants organiques persistants
-
-0.814.03
-
 g.
 
 réduction au minimum de ces substances chimiques comme contaminants
@@ -2018,20 +2454,26 @@ Pour déterminer en quoi consistent les meilleures techniques disponibles, il fa
 de façon générale comme dans les cas particuliers, accorder une attention particulière aux facteurs énumérés ci-après, en ayant à l’esprit les coûts et avantages probables de la mesure envisagée et les considérations de précaution et de prévention:
 a.
 
-considérations générales:
-i) nature, effets et masse des rejets concernés; les techniques peuvent varier en fonction des dimensions de la source;
-ii) date de mise en service des installations nouvelles ou existantes;
-iii) délai nécessaire pour introduire les meilleures techniques disponibles;
-iv) nature et consommation des matières premières utilisées pour le procédé considéré, et efficacité énergétique de ce procédé;
-v) nécessité de prévenir ou de réduire au minimum l’impact global des rejets dans l’environnement et les risques pour l’environnement;
-vi) nécessité de prévenir les accidents ou d’en réduire au minimum les
-conséquences pour l’environnement;
-vii) nécessité de protéger la santé des travailleurs et d’assurer leur sécurité
-sur le lieu de travail;
-viii) procédés, installations ou modes d’exploitation comparables qui ont été
-testés avec succès à une échelle industrielle;
-ix) progrès de la technique et évolution des connaissances scientifiques;
+42
 
+considérations générales:
+i) nature, effets et masse des rejets concernés; les techniques peuvent varier en fonction des dimensions de la source,
+ii) date de mise en service des installations nouvelles ou existantes,
+iii) délai nécessaire pour introduire les meilleures techniques disponibles,
+iv) nature et consommation des matières premières utilisées pour le procédé considéré, et efficacité énergétique de ce procédé,
+v) nécessité de prévenir ou de réduire au minimum l’impact global des rejets dans l’environnement et les risques pour l’environnement,
+vi) nécessité de prévenir les accidents ou d’en réduire au minimum les
+conséquences pour l’environnement,
+vii) nécessité de protéger la santé des travailleurs et d’assurer leur sécurité
+sur le lieu de travail,
+viii) procédés, installations ou modes d’exploitation comparables qui ont été
+testés avec succès à une échelle industrielle,
+
+Polluants organiques persistants
+
+0.814.03
+
+ix) progrès de la technique et évolution des connaissances scientifiques;
 b.
 
 mesures générales de réduction des rejets: Lors de l’examen de propositions
@@ -2042,42 +2484,39 @@ en priorité les procédés, techniques ou méthodes de remplacement qui présen
 section A de la partie V, on pourrait envisager les mesures de réduction
 ci-après pour déterminer les meilleures techniques disponibles:
 i) recours à de meilleures méthodes pour le nettoyage des gaz de combustion, telles que l’oxydation thermique ou catalytique, la précipitation
-des poussières ou l’adsorption;
-35
+des poussières ou l’adsorption,
+ii) traitement des résidus, des eaux usées, des déchets et des boues
+d’égouts par traitement thermique, traitement les rendant inertes ou
+procédé chimique les détoxifiant, par exemple,
+iii) modification des procédés entraînant une réduction ou une élimination
+des rejets, telle que le recours à des systèmes en circuit fermé,
+iv) modification de la conception des procédés pour améliorer la combustion et empêcher la formation des substances chimiques énumérées
+dans la présente annexe, grâce au contrôle de paramètres tels que la
+température d’incinération et le temps de séjour.
+
+C. Meilleures pratiques environnementales
+La Conférence des Parties pourra établir des directives au sujet des meilleures pratiques environnementales.
+
+43
 
 0.814.03
 
 Protection de l'équilibre écologique
 
-ii)
-
-traitement des résidus, des eaux usées, des déchets et des boues
-d’égouts par traitement thermique, traitement les rendant inertes ou
-procédé chimique les détoxifiant, par exemple;
-iii) modification des procédés entraînant une réduction ou une élimination
-des rejets, telle que le recours à des systèmes en circuit fermé;
-iv) modification de la conception des procédés pour améliorer la combustion et empêcher la formation des substances chimiques énumérées
-dans la présente annexe, grâce au contrôle de paramètres tels que la
-température d’incinération et le temps de séjour.
-C. Meilleures pratiques environnementales
-La Conférence des Parties pourra établir des directives au sujet des meilleures pratiques environnementales.
-
-36
-
-Polluants organiques persistants
-
-0.814.03
 Annexe D
 
 Informations requises et critères de sélection
 1 Une Partie qui soumet une proposition d’inscription d’une substance chimique aux
 
 annexes A, B et/ou C identifie cette substance de la manière décrite à l’al. a) et fournit des informations sur cette substance, et le cas échéant sur ses produits de transformation, qui ont trait aux critères de sélection énoncés aux al. b) à e):
+
+44
+
 a.
 
 identité de la substance chimique:
 i) appellations, y compris appellation(s) commerciale(s), nom(s) de marque(s) et synonymes, numéro de fichier du Service des résumés analytiques de chimie (CAS), appellation de l’Union internationale de chimie
-pure et appliquée (UICPA); et
+pure et appliquée (UICPA), et
 ii) structure, y compris spécification des isomères, le cas échéant, et structure de la classe chimique;
 
 b.
@@ -2085,7 +2524,7 @@ b.
 persistance:
 i) preuve que la demi-période de vie de la substance chimique dans l’eau
 est supérieure à deux mois, ou que dans le sol elle est supérieure à six
-mois, ou que dans les sédiments elle est supérieure à six mois; ou
+mois, ou que dans les sédiments elle est supérieure à six mois, ou
 ii) preuve que la substance est par ailleurs suffisamment persistante pour
 en justifier l’examen dans le cadre de la présente Convention;
 
@@ -2094,9 +2533,9 @@ c.
 bioaccumulation:
 i) preuve que le facteur de bioconcentration ou le facteur de bioaccumulation correspondant à la substance chimique dans les espèces aquatiques
 est supérieur à 5000 ou, en l’absence de données sur ces facteurs, que le
-log Koe est supérieur à 5;
+log Koe est supérieur à 5,
 ii) preuve que la substance chimique donne d’autres motifs de préoccupation, comme une bioaccumulation élevée dans d’autres espèces ou une
-toxicité ou écotoxicité élevée; ou
+toxicité ou écotoxicité élevée, ou
 iii) données provenant de la surveillance des biotes indiquant que le potentiel de bioaccumulation de la substance est suffisant pour en justifier
 l’examen dans le cadre de la présente Convention;
 
@@ -2104,15 +2543,13 @@ d.
 
 potentiel de propagation à longue distance dans l’environnement:
 i) concentrations de la substance chimique relevées en des lieux éloignés
-des sources de rejet potentiellement préoccupantes;
+des sources de rejet potentiellement préoccupantes,
 ii) données de surveillance indiquant qu’une propagation à longue distance de la substance par l’air, l’eau ou des espèces migratrices, avec un
-potentiel de transfert dans un environnement récepteur, peut s’être produite; ou
+potentiel de transfert dans un environnement récepteur, peut s’être produite, ou
 
-37
+Polluants organiques persistants
 
 0.814.03
-
-Protection de l'équilibre écologique
 
 iii) propriétés de la substance du point de vue de son devenir dans l’environnement et/ou résultats de modèles démontrant qu’elle peut être propagée dans l’environnement sur de longues distances par l’air, l’eau ou
 des espèces migratrices, et aboutir à un environnement récepteur en des
@@ -2137,11 +2574,12 @@ ses moyens, fournit des informations supplémentaires à l’appui de l’examen
 proposition visé au par. 6 de l’art. 8. Pour élaborer une telle proposition, une Partie
 peut faire appel aux compétences techniques de n’importe quelle source.
 
-38
-
-Polluants organiques persistants
+45
 
 0.814.03
+
+Protection de l'équilibre écologique
+
 Annexe E
 
 Informations requises pour le descriptif des risques
@@ -2149,11 +2587,14 @@ Le but de l’examen est d’évaluer si une substance chimique est susceptible,
 de sa propagation à longue distance dans l’environnement, d’avoir des effets nocifs
 importants sur la santé humaine et/ou l’environnement, justifiant l’adoption de mesures au niveau mondial. A cette fin, un descriptif des risques qui complète et évalue
 les informations visées à l’annexe D est élaboré; ce descriptif comporte, dans la mesure du possible, les types d’informations suivants:
+
+46
+
 a.
 
 sources, y compris, le cas échéant, des indications sur:
-i) la production, y compris la quantité et le lieu;
-ii) les utilisations;
+i) la production, y compris la quantité et le lieu,
+ii) les utilisations,
 iii) la dissémination sous forme de rejets, pertes et émissions;
 
 b.
@@ -2188,12 +2629,9 @@ g.
 
 statut de la substance chimique au regard des conventions internationales.
 
-39
+Polluants organiques persistants
 
 0.814.03
-
-Protection de l'équilibre écologique
-
 Annexe F
 
 Informations se rapportant aux considérations
@@ -2205,39 +2643,36 @@ cette fin, des informations pertinentes devraient être fournies sur les inciden
 Conférence des Parties de prendre une décision. Ces informations devraient tenir
 dûment compte des capacités et des situations différentes des Parties, et devraient
 inclure l’examen des éléments énumérés dans la liste indicative qui suit:
-
-40
-
 a.
 
 efficacité et efficience des éventuelles mesures de réglementation pour répondre aux objectifs de réduction des risques:
-i) faisabilité technique;
+i) faisabilité technique,
 ii) coûts, y compris coûts pour l’environnement et la santé;
 
 b.
 
 autres solutions (produits et procédés):
-i) faisabilité technique;
-ii) coûts, y compris coûts pour l’environnement et la santé;
-iii) efficacité;
-iv) risque;
-v) disponibilité;
+i) faisabilité technique,
+ii) coûts, y compris coûts pour l’environnement et la santé,
+iii) efficacité,
+iv) risque,
+v) disponibilité,
 vi) accessibilité;
 
 c.
 
 incidences positives et/ou négatives sur la société de l’application d’éventuelles mesures de réglementation:
-i) santé, y compris santé publique, environnementale et professionnelle;
-ii) agriculture, y compris aquaculture et sylviculture;
-iii) biotes (biodiversité);
-iv) aspects économiques;
-v) évolution vers le développement durable;
+i) santé, y compris santé publique, environnementale et professionnelle,
+ii) agriculture, y compris aquaculture et sylviculture,
+iii) biotes (biodiversité),
+iv) aspects économiques,
+v) évolution vers le développement durable,
 vi) coûts sociaux;
 
 d.
 
 Effets des déchets et de l’élimination (en particulier stocks obsolètes de pesticides et décontamination de sites contaminés):
-i) faisabilité technique;
+i) faisabilité technique,
 ii) coût;
 
 e.
@@ -2252,11 +2687,13 @@ g.
 
 toute mesure nationale ou régionale de réglementation adoptée, y compris
 informations sur les solutions de remplacement et autres informations pertinentes sur la gestion des risques.
-
-Polluants organiques persistants
+47
 
 0.814.03
-Annexe G5
+
+Protection de l'équilibre écologique
+
+Annexe G11
 
 Procédure d’arbitrage
 I. Procédure d’arbritrage
@@ -2286,16 +2723,16 @@ d’arbitrage par la partie défenderesse, l’une des parties au différend ne 
 la nomination d’un arbitre, l’autre partie peut saisir le Secrétaire général de
 l’Organisation des Nations Unies, qui procède à cette désignation dans un nouveau
 délai de deux mois.
-5
+11
+
+48
 
 Introduite par la D. n. SC-1/2 de la Conférence des Parties du 6 mai 2005, en vigueur
 pour la Suisse depuis le 27 mars 2007 (RO 2007 3715).
 
-41
+Polluants organiques persistants
 
 0.814.03
-
-Protection de l'équilibre écologique
 
 2. Si, dans un délai de deux mois après la nomination du deuxième arbitre, le Président du tribunal arbitral n’est pas désigné, le Secrétaire général de l’Organisation des
 Nations Unies procède, à la requête d’une partie, à sa désignation dans un nouveau
@@ -2331,11 +2768,11 @@ Art. 10
 Toute Partie ayant, en ce qui concerne l’objet du différend, un intérêt d’ordre juridique susceptible d’être affecté par la décision en l’espèce peut intervenir dans la
 procédure avec le consentement du tribunal.
 
-42
-
-Polluants organiques persistants
+49
 
 0.814.03
+
+Protection de l'équilibre écologique
 
 Art. 11
 Le tribunal peut connaître et décider des demandes reconventionnelles directement
@@ -2371,11 +2808,11 @@ surgir entre les parties liées par la sentence définitive en application de l�
 être soumise par l’une ou l’autre des parties à la décision du tribunal arbitral qui a
 prononcé la sentence.
 
-43
+50
+
+Polluants organiques persistants
 
 0.814.03
-
-Protection de l'équilibre écologique
 
 II. Procédure de conciliation
 La procédure de conciliation aux fins du par. 6 de l’art. 18 de la Convention est la
@@ -2410,11 +2847,11 @@ Art. 6
 La commission de conciliation prend ses décisions à la majorité des voix de ses
 membres.
 
-44
-
-Polluants organiques persistants
+51
 
 0.814.03
+
+Protection de l'équilibre écologique
 
 Art. 7
 La commission de conciliation présente, dans les douze mois suivant sa création, un
@@ -2428,13 +2865,13 @@ Les frais de la commission sont supportés par les parties au différend dans de
 proportions dont elles conviennent. La commission tient un relevé de tous ses frais
 et en fournit un état final aux parties.
 
-45
+52
 
 0.814.03
 
-Protection de l'équilibre écologique
+Polluants organiques persistants
 
-Champ d’application le 21 avril 20106
+Champ d’application le 21 avril 201012
 Etats parties
 
 Ratification
@@ -2516,9 +2953,7 @@ Comores
 22 octobre
 23 février
 
-6
-
-46
+12
 
 Entrée en vigueur
 
@@ -2638,11 +3073,13 @@ Entrée en vigueur
 
 RO 2004 2837 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725 et 2010 2299.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
+
+53
 
 0.814.03
 
-Polluants organiques persistants
+Protection de l'équilibre écologique
 
 Etats parties
 
@@ -2736,6 +3173,8 @@ Jordanie
 1er juin
 30 août
 8 novembre
+
+54
 
 Entrée en vigueur
 
@@ -2871,11 +3310,9 @@ Entrée en vigueur
 2004
 2005
 
-47
-
 0.814.03
 
-Protection de l'équilibre écologique
+Polluants organiques persistants
 
 Etats parties
 
@@ -2969,8 +3406,6 @@ Papouasie-Nouvelle-Guinée
 17 avril
 5 mars
 7 octobre
-
-48
 
 Entrée en vigueur
 
@@ -3106,9 +3541,11 @@ Entrée en vigueur
 2004
 2004
 
+55
+
 0.814.03
 
-Polluants organiques persistants
+Protection de l'équilibre écologique
 
 Etats parties
 
@@ -3206,6 +3643,8 @@ Vanuatu*
 16 novembre
 9 février
 16 septembre
+
+56
 
 Entrée en vigueur
 
@@ -3346,11 +3785,10 @@ Entrée en vigueur
 2005
 2004
 2005
-49
 
 0.814.03
 
-Protection de l'équilibre écologique
+Polluants organiques persistants
 
 Etats parties
 
@@ -3373,8 +3811,6 @@ a
 b
 c
 
-50
-
 Entrée en vigueur
 
 2005
@@ -3387,6 +3823,11 @@ Entrée en vigueur
 17 mai
 5 octobre
 
+2005
+2004
+2004
+2006
+
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
@@ -3396,7 +3837,10 @@ La Convention ne s’applique pas aux îles Féroés et au Groenland.
 La Convention ne s’applique pas aux Tokélaou.
 Pour le Royaume en Europe.
 
-2005
-2004
-2004
-2006
+57
+
+0.814.03
+
+58
+
+Protection de l'équilibre écologique
