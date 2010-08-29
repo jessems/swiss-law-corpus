@@ -4,8 +4,8 @@ sr: "0.822.728.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/168"
 title: "Übereinkommen Nr. 182 vom 17. Juni 1999 über das Verbot und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit"
 lang: "de"
-version: "2006-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20060913/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20060913-de-pdf-a.pdf"
+version: "2010-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20100830/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20100830-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 20002
 Schweizerische Ratifikationsurkunde hinterlegt am 28. Juni 2000
 In Kraft getreten für die Schweiz am 28. Juni 2001
 
-(Stand am 24. Oktober 2006)
+(Stand am 30. August 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -116,7 +116,7 @@ SR 0.822.713.9
 SR 0.311.371
 
 Verbot und unverzügliche Massnahmen zur Beseitigung
-der schlimmsten Formen der Kinderarbeit – Übereink. Nr. 182
+der schlimmsten Formen der Kinderarbeit. Übereink. Nr. 182
 
 0.822.728.2
 
@@ -206,7 +206,7 @@ zehn Jahren nach Massgabe dieses Artikels kündigen.
 4
 
 Verbot und unverzügliche Massnahmen zur Beseitigung
-der schlimmsten Formen der Kinderarbeit – Übereink. Nr. 182
+der schlimmsten Formen der Kinderarbeit. Übereink. Nr. 182
 
 0.822.728.2
 
@@ -228,9 +228,6 @@ Art. 15
 1. Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende
 Übereinkommen ganz oder teilweise neu fasst, und sieht das neue Übereinkommen
 nichts anderes vor, so gilt Folgendes:
-
-7
-
 a)
 
 Die Ratifikation des neu gefassten Übereinkommens durch ein Mitglied hat
@@ -241,6 +238,12 @@ b)
 Vom Zeitpunkt des Inkrafttretens des neu gefassten Übereinkommens an
 kann das vorliegende Übereinkommen von den Mitgliedern nicht mehr ratifiziert werden.
 
+2. In jedem Fall bleibt das vorliegende Übereinkommen nach Form und Inhalt für
+diejenigen Mitglieder in Kraft, die dieses, nicht jedoch das neu gefasste Übereinkommen ratifiziert haben.
+Art. 16
+Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise verbindlich.
+7
+
 SR 0.120
 
 5
@@ -249,25 +252,10 @@ SR 0.120
 
 Arbeitnehmerschutz
 
-2. In jedem Fall bleibt das vorliegende Übereinkommen nach Form und Inhalt für
-diejenigen Mitglieder in Kraft, die dieses, nicht jedoch das neu gefasste Übereinkommen ratifiziert haben.
-Art. 16
-Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise verbindlich.
-
-6
-
-Verbot und unverzügliche Massnahmen zur Beseitigung
-der schlimmsten Formen der Kinderarbeit – Übereink. Nr. 182
-
-0.822.728.2
-
-Geltungsbereich am 13. September 20068
+Geltungsbereich am 30. August 20108
 Vertragsstaaten
 
-Ratifikation
-
-In-Kraft-Treten
-
+Afghanistan
 Ägypten
 Albanien
 Algerien
@@ -278,6 +266,7 @@ Argentinien
 Armenien
 Aserbaidschan
 Äthiopien
+Australien
 Bahamas
 Bahrain
 Bangladesch
@@ -290,6 +279,7 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Burundi
@@ -302,12 +292,18 @@ Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
-Ecuador
-El Salvador
-Estland
-Fidschi
-Finnland
 
+8
+
+6
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+7. April
+2010
 6. Mai
 2002
 2. August
@@ -319,13 +315,14 @@ Finnland
 16. September 2002
 13. August
 2001
-5. Februar
 2001
+5. Februar
 2. Januar
 2006
 30. März
 2004
 2. September 2003
+19. Dezember 2006
 14. Juni
 2001
 23. März
@@ -349,6 +346,8 @@ Finnland
 2000
 2. Februar
 2000
+9. Juni
+2008
 28. Juli
 2000
 25. Juli
@@ -369,17 +368,11 @@ Finnland
 4. Januar
 2001
 15. November 2000
-28. Februar
 2005
-19. September 2000
-12. Oktober
-2000
-24. September 2001
-17. April
-2002
-17. Januar
-2000
+28. Februar
 
+7. April
+2011
 6. Mai
 2003
 2. August
@@ -398,6 +391,7 @@ Finnland
 30. März
 2005
 2. September 2004
+19. Dezember 2007
 14. Juni
 2002
 23. März
@@ -421,6 +415,8 @@ Finnland
 2001
 2. Februar
 2001
+9. Juni
+2009
 28. Juli
 2001
 25. Juli
@@ -443,32 +439,23 @@ Finnland
 15. November 2001
 28. Februar
 2006
-19. September 2001
-12. Oktober
-2001
-24. September 2002
-17. April
-2003
-17. Januar
-2001
 
-8
-
+AS 2003 933, 2005 1781, 2006 4209 und 2010 4235.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
-
-7
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.822.728.2
 
-Arbeitnehmerschutz
+Verbot und unverzügliche Massnahmen zur Beseitigung
+der schlimmsten Formen der Kinderarbeit. Übereink. Nr. 182
 
 Vertragsstaaten
 
-Ratifikation
-
-In-Kraft-Treten
-
+Ecuador
+El Salvador
+Estland
+Fidschi
+Finnland
 Frankreich
 Gabun
 Gambia
@@ -478,7 +465,9 @@ Grenada
 Griechenland
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
+Haiti
 Honduras
 Indonesien
 Irak
@@ -499,22 +488,26 @@ Kasachstan
 Katar
 Kenia
 Kirgisistan
+Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
-Kroatien
-Kuwait
-Laos
-Lesotho
-Lettland
-Libanon
-Liberia
-Libyen
-Litauen
-Luxemburg
 
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+19. September 2000
+12. Oktober
+2000
+24. September 2001
+17. April
+2002
+17. Januar
+2000
 11. September 2001
 28. März
 2001
@@ -527,12 +520,16 @@ Luxemburg
 14. Mai
 2003
 6. November 2001
-11. Oktober
 2001
+11. Oktober
 6. Juni
 2003
+26. August
+2008
 15. Januar
 2001
+19. Juli
+2007
 25. Oktober
 2001
 28. März
@@ -564,14 +561,16 @@ Luxemburg
 2000
 23. Oktober
 2001
-26. Februar
 2003
+26. Februar
 30. Mai
 2000
 7. Mai
 2001
 11. Mai
 2004
+17. Juni
+2009
 28. Januar
 2005
 17. März
@@ -582,25 +581,15 @@ Luxemburg
 2001
 29. März
 2001
-17. Juli
-2001
-15. August
-2000
-13. Juni
-2005
-14. Juni
-2001
-2. Juni
-2006
-11. September 2001
-2. Juni
-2003
-4. Oktober
-2000
-29. September 2003
-21. März
-2001
 
+19. September 2001
+12. Oktober
+2001
+24. September 2002
+17. April
+2003
+17. Januar
+2001
 11. September 2002
 28. März
 2002
@@ -617,8 +606,12 @@ Luxemburg
 2002
 6. Juni
 2004
+26. August
+2009
 15. Januar
 2002
+19. Juli
+2008
 25. Oktober
 2002
 28. März
@@ -658,6 +651,8 @@ Luxemburg
 2002
 11. Mai
 2005
+17. Juni
+2010
 28. Januar
 2006
 17. März
@@ -668,38 +663,22 @@ Luxemburg
 2002
 29. März
 2002
-17. Juli
-2002
-15. August
-2001
-13. Juni
-2006
-14. Juni
-2002
-2. Juni
-2007
-11. September 2002
-2. Juni
-2004
-4. Oktober
-2001
-29. September 2004
-21. März
-2002
-
-8
-
-Verbot und unverzügliche Massnahmen zur Beseitigung
-der schlimmsten Formen der Kinderarbeit – Übereink. Nr. 182
+7
 
 0.822.728.2
 
 Vertragsstaaten
 
-Ratifikation
-
-In-Kraft-Treten
-
+Kroatien
+Kuwait
+Laos
+Lesotho
+Lettland
+Libanon
+Liberia
+Libyen
+Litauen
+Luxemburg
 Madagaskar
 Malawi
 Malaysia
@@ -712,6 +691,7 @@ Mazedonien
 Mexiko
 Moldau
 Mongolei
+Montenegro
 Mosambik
 Namibia
 Nepal
@@ -731,20 +711,34 @@ Peru
 Philippinen
 Polen
 Portugal
-Ruanda
-Rumänien
-Russland
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Sambia
-San Marino
-São Tomé und Príncipe
-Saudi-Arabien
-Schweden
-Schweiz
-Senegal
 
+8
+
+Arbeitnehmerschutz
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+17. Juli
+2001
+15. August
+2000
+13. Juni
+2005
+14. Juni
+2001
+2. Juni
+2006
+11. September 2001
+2. Juni
+2003
+2000
+4. Oktober
+29. September 2003
+21. März
+2001
 4. Oktober
 2001
 19. November 1999
@@ -766,6 +760,8 @@ Senegal
 2002
 26. Februar
 2001
+3. Juni
+2006 N
 16. Juni
 2003
 15. November 2000
@@ -799,29 +795,25 @@ Senegal
 2002
 15. Juni
 2000
-23. Mai
-2000
-13. Dezember 2000
-25. März
-2003
-12. Oktober
-2000
-6. Dezember 2000
-4. Dezember 2001
-10. Dezember 2001
-15. März
-2000
-4. Mai
-2005
-8. Oktober
+
+17. Juli
+2002
+15. August
 2001
 13. Juni
+2006
+14. Juni
+2002
+2. Juni
+2007
+11. September 2002
+2. Juni
+2004
+4. Oktober
 2001
-28. Juni
-2000
-1. Juni
-2000
-
+29. September 2004
+21. März
+2002
 4. Oktober
 2002
 19. November 2000
@@ -843,6 +835,8 @@ Senegal
 2003
 26. Februar
 2002
+3. Juni
+2006
 16. Juni
 2004
 15. November 2001
@@ -876,40 +870,25 @@ Senegal
 2003
 15. Juni
 2001
-23. Mai
-2001
-13. Dezember 2001
-25. März
-2004
-12. Oktober
-2001
-6. Dezember 2001
-4. Dezember 2002
-10. Dezember 2002
-15. März
-2001
-4. Mai
-2006
-8. Oktober
-2002
-13. Juni
-2002
-28. Juni
-2001
-1. Juni
-2001
-9
 
 0.822.728.2
 
-Arbeitnehmerschutz
+Verbot und unverzügliche Massnahmen zur Beseitigung
+der schlimmsten Formen der Kinderarbeit. Übereink. Nr. 182
 
 Vertragsstaaten
 
-Ratifikation
-
-In-Kraft-Treten
-
+Ruanda
+Rumänien
+Russland
+Sambia
+Samoa
+San Marino
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
 Serbien
 Seychellen
 Simbabwe
@@ -918,6 +897,9 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Suriname
@@ -926,6 +908,7 @@ Syrien
 Tadschikistan
 Tansania
 Thailand
+Timor-Leste
 Togo
 Trinidad und Tobago
 Tschad
@@ -936,15 +919,33 @@ Uganda
 Ukraine
 Ungarn
 Uruguay
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
-Vereinigtes Königreich
-Guernseyb
-Vietnam
-Zentralafrikanische Republik
-Zypern
+Usbekistan
 
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+23. Mai
+2000
+13. Dezember 2000
+25. März
+2003
+10. Dezember 2001
+30. Juni
+2008
+15. März
+2000
+4. Mai
+2005
+8. Oktober
+2001
+13. Juni
+2001
+28. Juni
+2000
+1. Juni
+2000
 10. Juli
 2003
 28. September 1999
@@ -958,6 +959,10 @@ Zypern
 2001
 1. März
 2001
+12. Oktober
+2000
+6. Dezember 2000
+4. Dezember 2001
 7. Juni
 2000
 7. März
@@ -973,6 +978,8 @@ Zypern
 12. September 2001
 16. Februar
 2001
+16. Juni
+2009
 19. September 2000
 23. April
 2003
@@ -990,20 +997,29 @@ Zypern
 2000
 3. August
 2001
-8. Juni
-2005
-28. Juni
-2001
-2. Dezember 1999
-22. März
-2000
-15. Oktober
-2001
-19. Dezember 2000
-28. Juni
-2000
-27. November 2000
+24. Juni
+2008
 
+23. Mai
+2001
+13. Dezember 2001
+25. März
+2004
+10. Dezember 2002
+30. Juni
+2009
+15. März
+2001
+4. Mai
+2006
+8. Oktober
+2002
+13. Juni
+2002
+28. Juni
+2001
+1. Juni
+2001
 10. Juli
 2004
 19. November 2000
@@ -1017,6 +1033,10 @@ Zypern
 2002
 1. März
 2002
+12. Oktober
+2001
+6. Dezember 2001
+4. Dezember 2002
 7. Juni
 2001
 7. März
@@ -1032,6 +1052,8 @@ Zypern
 12. September 2002
 16. Februar
 2002
+16. Juni
+2010
 19. September 2001
 23. April
 2004
@@ -1049,6 +1071,53 @@ Zypern
 2001
 3. August
 2002
+24. Juni
+2008
+
+9
+
+0.822.728.2
+
+Vertragsstaaten
+
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
+Vereinigtes Königreich
+Guernseyb
+Vietnam
+Zentralafrikanische Republik
+Zypern
+*
+a
+b
+
+Arbeitnehmerschutz
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+28. August
+2006
+8. Juni
+2005
+28. Juni
+2001
+2. Dezember 1999
+22. März
+2000
+15. Oktober
+2001
+19. Dezember 2000
+28. Juni
+2000
+27. November 2000
+
+28. August
+2007
 8. Juni
 2006
 28. Juni
@@ -1063,21 +1132,10 @@ Zypern
 2001
 27. November 2001
 
-*
-a
-b
-
-10
-
 Mitteilung siehe hiernach.
 Nicht anwendbar auf die Färöer-Inseln und Grönland.
 Anwendung ohne Abweichungen auf Guernsey (mit Ausnahme des «Bailiwick»
 Guernsey, welchem die Inseln Alderney und Sark unterstehen).
-
-Verbot und unverzügliche Massnahmen zur Beseitigung
-der schlimmsten Formen der Kinderarbeit – Übereink. Nr. 182
-
-0.822.728.2
 
 Mitteilung
 Vereinigte Staaten
@@ -1103,14 +1161,19 @@ dass sich der in Artikel 7 des Übereinkommens 182 festgehaltene Ausdruck
 Bevor der Generaldirektor des Internationalen Arbeitsamtes die Eintragung der
 Ratifizierung des Übereinkommens durch die Vereinigten Staaten von Amerika
 vornahm, hat er der Regierung der USA eine auf den 9. Februar 2000 datierte Mitteilung mit folgendem Inhalt zukommen lassen:
-Ich nehme zur Kenntnis, dass im Instrument vermerkt ist, die Erlaubnis zur
-Ratifizierung sei an zwei Betrachtungen gebunden, in denen die Interpretation gewisser Bestimmungen des Übereinkommens durch die Regierung
-dargelegt wird. Als Bevollmächtigter bin ich befugt, die Ratifizierung unter
-diesen Bedingungen zu akzeptieren, da diese Betrachtungen lediglich den
-Sinn des Übereinkommens bezüglich nationaler Gesetzgebung oder Praxis
-klären oder präzisieren, oder Fragen behandeln, die mit der Umsetzung des
-Übereinkommens auf nationaler Ebene zusammenhängen und nicht zum
-Ziel haben, Vorbehalte zur Änderung oder Einschränkung der internationalen Verpflichtungen des Landes anzubringen.
+
+10
+
+Verbot und unverzügliche Massnahmen zur Beseitigung
+der schlimmsten Formen der Kinderarbeit. Übereink. Nr. 182
+
+0.822.728.2
+
+Ich nehme zur Kenntnis, dass im Instrument vermerkt ist, die Erlaubnis zur Ratifizierung sei an zwei Betrachtungen gebunden, in denen die Interpretation
+gewisser Bestimmungen des Übereinkommens durch die Regierung dargelegt wird. Als Bevollmächtigter bin ich befugt, die Ratifizierung unter diesen
+Bedingungen zu akzeptieren, da diese Betrachtungen lediglich den Sinn des
+Übereinkommens bezüglich nationaler Gesetzgebung oder Praxis klären
+oder präzisieren, oder Fragen behandeln, die mit der Umsetzung des Übereinkommens auf nationaler Ebene zusammenhängen und nicht zum Ziel haben, Vorbehalte zur Änderung oder Einschränkung der internationalen Verpflichtungen des Landes anzubringen.
 In der ersten Betrachtung steht, dass sich Artikel 3 d) des Übereinkommens
 nicht auf «die Situation, in der Kinder durch ein Elternteil oder eine Person
 mit elterlicher Gewalt in einem Betrieb zur Arbeit herangezogen werden, der
@@ -1120,19 +1183,18 @@ ihrer Natur nach oder auf Grund der Umstände, unter denen sie verrichtet
 wird, voraussichtlich für die Gesundheit, die Sicherheit oder die Sittlichkeit
 von Kindern schädlich ist», zu den «schlimmsten Formen der Kinderarbeit»
 im Sinne des Übereinkommens zu rechnen ist. Aus Sicht des Internationalen
-Arbeitsamtes kann diese Bestimmung als solche keine spezifische Wirt11
-
-0.822.728.2
-
-Arbeitnehmerschutz
-
-schaftsbranche oder Unternehmensart betreffen oder ausschliessen. Diese
+Arbeitsamtes kann diese Bestimmung als solche keine spezifische Wirtschaftsbranche oder Unternehmensart betreffen oder ausschliessen. Diese
 Bestimmung sollte auch nicht losgelöst von Artikel 4 Abschnitt 1 gelesen
 werden, der besagt, dass die betreffenden Formen der Arbeit und die Art der
 Verrichtung der Arbeit durch das Mitgliedsland, unter Beachtung der im Abschnitt definierten Bedingungen, selbst bestimmt werden. Unter diesen Umständen kann das in der ersten Betrachtung anvisierte Ziel erreicht werden.
 Aus diesen Feststellungen schliesse ich, dass die Regierung der Vereinigten
 Staaten von Amerika nicht die Absicht hat, ihre Ratifizierung des Übereinkommens über die schlimmsten Formen der Kinderarbeit, die 1999 stattgefunden hat, an Vorbehalte irgendeiner Art zu knüpfen, und kann kraft
-meiner Befugnisse die Eintragung für das oben genannte Instrument zur
-Ratifizierung vornehmen.
+meiner Befugnisse die Eintragung für das oben genannte Instrument zur Ratifizierung vornehmen.
+
+11
+
+0.822.728.2
 
 12
+
+Arbeitnehmerschutz

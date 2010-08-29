@@ -4,8 +4,8 @@ sr: "0.822.728.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/168"
 title: "Convention n<sup>o</sup> 182 du 17 juin 1999 concernant l'interdiction des pires formes de travail des enfants et l'action immédiate en vue de leur élimination"
 lang: "fr"
-version: "2006-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20060913/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20060913-fr-pdf-a.pdf"
+version: "2010-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20100830/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20100830-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,29 +21,29 @@ Approuvée par l’Assemblée fédérale le 9 mars 20001
 Instrument de ratification déposé par la Suisse le 28 juin 2000
 Entrée en vigueur pour la Suisse le 28 juin 2001
 
-(Etat le 24 octobre 2006)
+(Etat le 30 août 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
-Travail, et s’y étant réunie le 1er juin 1999, en sa quatre-vingt-septième session;
+Travail, et s’y étant réunie le 1er juin 1999, en sa quatre-vingt-septième session,
 considérant la nécessité d’adopter de nouveaux instruments visant l’interdiction et
 l’élimination des pires formes de travail des enfants en tant que priorité majeure de
 l’action nationale et internationale, notamment de la coopération et de l’assistance
 internationales, pour compléter la Convention2 et la Recommandation concernant
-l’âge minimum d’admission à l’emploi, 1973, qui demeurent des instruments fondamentaux en ce qui concerne le travail des enfants;
+l’âge minimum d’admission à l’emploi, 1973, qui demeurent des instruments fondamentaux en ce qui concerne le travail des enfants,
 considérant que l’élimination effective des pires formes de travail des enfants exige
 une action d’ensemble immédiate, qui tienne compte de l’importance d’une éducation de base gratuite et de la nécessité de soustraire de toutes ces formes de travail
 les enfants concernés et d’assurer leur réadaptation et leur intégration sociale, tout en
-prenant en considération les besoins de leurs familles;
+prenant en considération les besoins de leurs familles,
 rappelant la résolution concernant l’élimination du travail des enfants adoptée par la
-Conférence internationale du Travail à sa quatre-vingt-troisième session, en 1996;
+Conférence internationale du Travail à sa quatre-vingt-troisième session, en 1996,
 reconnaissant que le travail des enfants est pour une large part provoqué par la pauvreté et que la solution à long terme réside dans la croissance économique soutenue
 menant au progrès social, et en particulier à l’atténuation de la pauvreté et à
-l’éducation universelle;
+l’éducation universelle,
 rappelant la Convention relative aux droits de l’enfant3, adoptée le 20 novembre
-1989 par l’Assemblée générale des Nations Unies;
+1989 par l’Assemblée générale des Nations Unies,
 rappelant la Déclaration de l’OIT relative aux principes et droits fondamentaux au
-travail et son suivi, adoptée par la Conférence internationale du Travail à sa quatrevingt-sixième session, en 1998;
+travail et son suivi, adoptée par la Conférence internationale du Travail à sa quatrevingt-sixième session, en 1998,
 
 RO 2003 927; FF 2000 292
 1
@@ -63,11 +63,13 @@ rappelant que certaines des pires formes de travail des enfants sont couvertes p
 d’autres instruments internationaux, en particulier la Convention sur le travail forcé4,
 1930, et la Convention supplémentaire des Nations Unies relative à l’abolition de
 l’esclavage, de la traite des esclaves et des institutions et pratiques analogues à
-l’esclavage5, 1956;
+l’esclavage5, 1956,
 après avoir décidé d’adopter diverses propositions relatives au travail des enfants,
-question qui constitue le quatrième point à l’ordre du jour de la session;
+question qui constitue le quatrième point à l’ordre du jour de la session,
 après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
-adopte, ce dix-septième jour de juin mil neuf cent quatre-vingt-dix-neuf, la Convention ci-après, qui sera dénommée Convention sur les pires formes de travail des enfants, 1999.
+adopte, ce dix-septième jour de juin mil neuf cent quatre-vingt-dix-neuf,
+la Convention ci-après, qui sera dénommée Convention sur les pires formes de
+travail des enfants, 1999.
 Art. 1
 Tout Membre qui ratifie la présente Convention doit prendre des mesures immédiates et efficaces pour assurer l’interdiction et l’élimination des pires formes de travail
 des enfants et ce, de toute urgence.
@@ -75,7 +77,8 @@ Art. 2
 Aux fins de la présente Convention, le terme «enfant» s’applique à l’ensemble des
 personnes de moins de 18 ans.
 Art. 3
-Aux fins de la présente Convention, l’expression «les pires formes de travail des enfants» comprend:
+Aux fins de la présente Convention, l’expression «les pires formes de travail des
+enfants» comprend:
 
 4
 5
@@ -86,7 +89,8 @@ a)
 
 toutes les formes d’esclavage ou pratiques analogues, telles que la vente et la
 traite des enfants, la servitude pour dettes et le servage ainsi que le travail
-forcé ou obligatoire, y compris le recrutement forcé ou obligatoire des enfants en vue de leur utilisation dans des conflits armés;
+forcé ou obligatoire, y compris le recrutement forcé ou obligatoire des
+enfants en vue de leur utilisation dans des conflits armés;
 
 b)
 
@@ -95,7 +99,8 @@ de production de matériel pornographique ou de spectacles pornographiques;
 
 c)
 
-l’utilisation, le recrutement ou l’offre d’un enfant aux fins d’activités illicites, notamment pour la production et le trafic de stupéfiants, tels que les définissent les conventions internationales pertinentes;
+l’utilisation, le recrutement ou l’offre d’un enfant aux fins d’activités illicites, notamment pour la production et le trafic de stupéfiants, tels que les
+définissent les conventions internationales pertinentes;
 
 d)
 
@@ -106,7 +111,7 @@ RS 0.822.713.9
 RS 0.311.371
 
 Interdiction des pires formes de travail des enfants
-et action immédiate en vue de leur élimination - conv. no 182
+et action immédiate en vue de leur élimination – conv. no 182
 
 0.822.728.2
 
@@ -128,14 +133,16 @@ Art. 6
 d’éliminer en priorité les pires formes de travail des enfants.
 2. Ces programmes d’action doivent être élaborés et mis en œuvre en consultation
 avec les institutions publiques compétentes et les organisations d’employeurs et de
-travailleurs, le cas échéant en prenant en considération les vues d’autres groupes intéressés.
+travailleurs, le cas échéant en prenant en considération les vues d’autres groupes
+intéressés.
 Art. 7
 1. Tout Membre doit prendre toutes les mesures nécessaires pour assurer la mise en
 œuvre effective et le respect des dispositions donnant effet à la présente Convention,
 y compris par l’établissement et l’application de sanctions pénales ou, le cas
 échéant, d’autres sanctions.
 2. Tout Membre doit, en tenant compte de l’importance de l’éducation en vue de
-l’élimination du travail des enfants, prendre des mesures efficaces dans un délai déterminé pour:
+l’élimination du travail des enfants, prendre des mesures efficaces dans un délai
+déterminé pour:
 a)
 
 empêcher que des enfants ne soient engagés dans les pires formes de travail
@@ -173,7 +180,8 @@ Les Membres doivent prendre des mesures appropriées afin de s’entraider pour 
 assistance internationale renforcées, y compris par des mesures de soutien au développement économique et social, aux programmes d’éradication de la pauvreté et à
 l’éducation universelle.
 Art. 9
-Les ratifications formelles de la présente Convention seront communiquées au Directeur général du Bureau international du Travail et par lui enregistrées.
+Les ratifications formelles de la présente Convention seront communiquées au
+Directeur général du Bureau international du Travail et par lui enregistrées.
 Art. 10
 1. La présente Convention ne liera que les Membres de l’Organisation internationale du Travail dont la ratification aura été enregistrée par le Directeur général du
 Bureau international du Travail.
@@ -195,7 +203,7 @@ Convention à l’expiration de chaque période de dix années dans les conditio
 4
 
 Interdiction des pires formes de travail des enfants
-et action immédiate en vue de leur élimination - conv. no 182
+et action immédiate en vue de leur élimination – conv. no 182
 
 0.822.728.2
 
@@ -215,12 +223,14 @@ Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bure
 de la présente Convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la
 Conférence la question de sa révision totale ou partielle.
 Art. 15
-1. Au cas où la Conférence adopterait une nouvelle convention portant révision totale ou partielle de la présente Convention, et à moins que la nouvelle convention ne
-dispose autrement:
+1. Au cas où la Conférence adopterait une nouvelle convention portant révision
+totale ou partielle de la présente Convention, et à moins que la nouvelle convention
+ne dispose autrement:
 a)
 
-la ratification par un Membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’art. 11 ci-dessus, dénonciation immédiate de la présente Convention, sous réserve que la nouvelle convention
-portant révision soit entrée en vigueur;
+la ratification par un Membre de la nouvelle convention portant révision
+entraînerait de plein droit, nonobstant l’art. 11 ci-dessus, dénonciation
+immédiate de la présente Convention, sous réserve que la nouvelle convention portant révision soit entrée en vigueur;
 
 b)
 
@@ -228,8 +238,8 @@ b)
 révision, la présente Convention cesserait d’être ouverte à la ratification des
 Membres.
 
-2. La présente Convention demeurerait en tout cas en vigueur dans sa forme et teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention
-portant révision.
+2. La présente Convention demeurerait en tout cas en vigueur dans sa forme et
+teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention portant révision.
 
 6
 
@@ -245,11 +255,10 @@ Art. 16
 Les versions française et anglaise du texte de la présente Convention font également
 foi.
 
-Champ d’application le 13 septembre 20067
+Champ d’application le 30 août 20107
 Etats parties
 
-Ratification
-
+Afghanistan
 Afrique du Sud
 Albanie
 Algérie
@@ -259,6 +268,7 @@ Antigua-et-Barbuda
 Arabie Saoudite
 Argentine
 Arménie
+Australie
 Autriche
 Azerbaïdjan
 Bahamas
@@ -273,6 +283,7 @@ Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
+Brunéi
 Bulgarie
 Burkina Faso
 Burundi
@@ -280,177 +291,171 @@ Cambodge
 Cameroun
 Canada
 Cap-Vert
+7
+
+6
+
+Ratification
+Déclaration de
+succession (S)
+
+7 avril
+7 juin
+2 août
+9 février
+18 avril
+13 juin
+16 septembre
+8 octobre
+5 février
+2 janvier
+19 décembre
+4 décembre
+30 mars
+14 juin
+23 mars
+12 mars
+23 octobre
+31 octobre
+8 mai
+6 mars
+6 novembre
+6 juin
+5 octobre
+3 janvier
+2 février
+9 juin
+28 juillet
+25 juillet
+11 juin
+14 mars
+5 juin
+6 juin
+23 octobre
+
+Entrée en vigueur
+
+2010
+2000
+2001
+2001
+2002
+2001
+2002
+2001
+2001
+2006
+2006
+2001
+2004
+2001
+2001
+2001
+2000
+2000
+2002
+2000
+2001
+2003
+2001
+2000
+2000
+2008
+2000
+2001
+2002
+2006
+2002
+2000
+2001
+
+7 avril
+7 juin
+2 août
+9 février
+18 avril
+13 juin
+16 septembre
+8 octobre
+5 février
+2 janvier
+19 décembre
+4 décembre
+30 mars
+14 juin
+23 mars
+12 mars
+23 octobre
+31 octobre
+8 mai
+6 mars
+6 novembre
+6 juin
+5 octobre
+3 janvier
+2 février
+9 juin
+28 juillet
+25 juillet
+11 juin
+14 mars
+5 juin
+6 juin
+23 octobre
+
+2011
+2001
+2002
+2002
+2003
+2002
+2003
+2002
+2002
+2007
+2007
+2002
+2005
+2002
+2002
+2002
+2001
+2001
+2003
+2001
+2002
+2004
+2002
+2001
+2001
+2009
+2001
+2002
+2003
+2007
+2003
+2001
+2002
+
+RO 2003 933, 2005 1781, 2006 4209 et 2010 4235.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+Interdiction des pires formes de travail des enfants
+et action immédiate en vue de leur élimination – conv. no 182
+
+Etats parties
+
 Chili
 Chine
 Chypre
 Colombie
 Comores
-
-7 juin
-2 août
-9 février
-18 avril
-13 juin
-16 septembre
-8 octobre
-5 février
-2 janvier
-4 décembre
-30 mars
-14 juin
-23 mars
-12 mars
-23 octobre
-31 octobre
-8 mai
-6 mars
-6 novembre
-6 juin
-5 octobre
-3 janvier
-2 février
-28 juillet
-25 juillet
-11 juin
-14 mars
-5 juin
-6 juin
-23 octobre
-17 juillet
-8 août
-27 novembre
-28 janvier
-17 mars
-
-7
-
-6
-
-Entrée en vigueur
-
-2000
-2001
-2001
-2002
-2001
-2002
-2001
-2001
-2006
-2001
-2004
-2001
-2001
-2001
-2000
-2000
-2002
-2000
-2001
-2003
-2001
-2000
-2000
-2000
-2001
-2002
-2006
-2002
-2000
-2001
-2000
-2002
-2000
-2005
-2004
-
-7 juin
-2 août
-9 février
-18 avril
-13 juin
-16 septembre
-8 octobre
-5 février
-2 janvier
-4 décembre
-30 mars
-14 juin
-23 mars
-12 mars
-23 octobre
-31 octobre
-8 mai
-6 mars
-6 novembre
-6 juin
-5 octobre
-3 janvier
-2 février
-28 juillet
-25 juillet
-11 juin
-14 mars
-5 juin
-6 juin
-23 octobre
-17 juillet
-8 août
-27 novembre
-28 janvier
-17 mars
-
-2001
-2002
-2002
-2003
-2002
-2003
-2002
-2002
-2007
-2002
-2005
-2002
-2002
-2002
-2001
-2001
-2003
-2001
-2002
-2004
-2002
-2001
-2001
-2001
-2002
-2003
-2007
-2003
-2001
-2002
-2001
-2003
-2001
-2006
-2005
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
-
-Interdiction des pires formes de travail des enfants
-et action immédiate en vue de leur élimination - conv. no 182
-
-Etats parties
-
-Ratification
-
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Danemarka
 Djibouti
@@ -475,12 +480,200 @@ Grenade
 Guatemala
 Guinée
 Guinée équatoriale
+Guinée-Bissau
 Guyana
+Haïti
 Honduras
 Hongrie
 Indonésie
 Iran
 Iraq
+
+Ratification
+Déclaration de
+succession (S)
+
+17 juillet
+8 août
+27 novembre
+28 janvier
+17 mars
+29 avril
+20 juin
+29 mars
+10 septembre
+7 février
+17 juillet
+14 août
+28 février
+4 janvier
+6 mai
+12 octobre
+28 juin
+19 septembre
+2 avril
+24 septembre
+2 décembre
+2 septembre
+17 avril
+17 janvier
+11 septembre
+28 mars
+3 juillet
+24 juillet
+13 juin
+6 novembre
+14 mai
+11 octobre
+6 juin
+13 août
+26 août
+15 janvier
+19 juillet
+25 octobre
+20 avril
+28 mars
+8 mai
+9 juillet
+
+0.822.728.2
+
+Entrée en vigueur
+
+2000
+2002
+2000
+2005
+2004
+2002
+2001
+2001
+2001
+2003
+2001
+2000
+2005
+2001
+2002
+2000
+2001
+2000
+2001
+2001
+1999
+2003
+2002
+2000
+2001
+2001
+2001
+2002
+2000
+2001
+2003
+2001
+2003
+2001
+2008
+2001
+2007
+2001
+2000
+2000
+2002
+2001
+
+17 juillet
+8 août
+27 novembre
+28 janvier
+17 mars
+29 avril
+20 juin
+29 mars
+10 septembre
+7 février
+17 juillet
+14 août
+28 février
+4 janvier
+6 mai
+12 octobre
+28 juin
+19 septembre
+2 avril
+24 septembre
+2 décembre
+2 septembre
+17 avril
+17 janvier
+11 septembre
+28 mars
+3 juillet
+24 juillet
+13 juin
+6 novembre
+14 mai
+11 octobre
+6 juin
+13 août
+26 août
+15 janvier
+19 juillet
+25 octobre
+20 avril
+28 mars
+8 mai
+9 juillet
+
+2001
+2003
+2001
+2006
+2005
+2003
+2002
+2002
+2002
+2004
+2002
+2001
+2006
+2002
+2003
+2001
+2002
+2001
+2002
+2002
+2000
+2004
+2003
+2001
+2002
+2002
+2002
+2003
+2001
+2002
+2004
+2002
+2004
+2002
+2009
+2002
+2008
+2002
+2001
+2001
+2003
+2002
+7
+
+0.822.728.2
+
+Etats parties
+
 Irlande
 Islande
 Israël
@@ -491,204 +684,7 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
-
-29 avril
-20 juin
-29 mars
-10 septembre
-7 février
-17 juillet
-14 août
-28 février
-4 janvier
-6 mai
-12 octobre
-28 juin
-19 septembre
-2 avril
-24 septembre
-2 décembre
-2 septembre
-17 avril
-17 janvier
-11 septembre
-28 mars
-3 juillet
-24 juillet
-13 juin
-6 novembre
-14 mai
-11 octobre
-6 juin
-13 août
-15 janvier
-25 octobre
-20 avril
-28 mars
-8 mai
-9 juillet
-20 décembre
-29 mai
-15 mars
-7 juin
-13 octobre
-18 juin
-20 avril
-26 février
-7 mai
-11 mai
-
-0.822.728.2
-
-Entrée en vigueur
-
-2002
-2001
-2001
-2001
-2003
-2001
-2000
-2005
-2001
-2002
-2000
-2001
-2000
-2001
-2001
-1999
-2003
-2002
-2000
-2001
-2001
-2001
-2002
-2000
-2001
-2003
-2001
-2003
-2001
-2001
-2001
-2000
-2000
-2002
-2001
-1999
-2000
-2005
-2000
-2003
-2001
-2000
-2003
-2001
-2004
-
-29 avril
-20 juin
-29 mars
-10 septembre
-7 février
-17 juillet
-14 août
-28 février
-4 janvier
-6 mai
-12 octobre
-28 juin
-19 septembre
-2 avril
-24 septembre
-2 décembre
-2 septembre
-17 avril
-17 janvier
-11 septembre
-28 mars
-3 juillet
-24 juillet
-13 juin
-6 novembre
-14 mai
-11 octobre
-6 juin
-13 août
-15 janvier
-25 octobre
-20 avril
-28 mars
-8 mai
-9 juillet
-20 décembre
-29 mai
-15 mars
-7 juin
-13 octobre
-18 juin
-20 avril
-26 février
-7 mai
-11 mai
-
-2003
-2002
-2002
-2002
-2004
-2002
-2001
-2006
-2002
-2003
-2001
-2002
-2001
-2002
-2002
-2000
-2004
-2003
-2001
-2002
-2002
-2002
-2003
-2001
-2002
-2004
-2002
-2004
-2002
-2002
-2002
-2001
-2001
-2003
-2002
-2000
-2001
-2006
-2001
-2005
-2002
-2001
-2004
-2002
-2005
-7
-
-0.822.728.2
-
-Protection des travailleurs
-
-Etats parties
-
-Ratification
-
+Kiribati
 Koweït
 Laos
 Lesotho
@@ -710,6 +706,7 @@ Mauritanie
 Mexique
 Moldova
 Mongolie
+Monténégro
 Mozambique
 Namibie
 Népal
@@ -720,21 +717,26 @@ Norvège
 Nouvelle-Zélande
 Oman
 Ouganda
-Pakistan
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas
-Pérou
-Philippines
-Pologne
-Portugal
-Qatar
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
+Ouzbékistan
+8
 
+Protection des travailleurs
+
+Ratification
+Déclaration de
+succession (S)
+
+20 décembre
+29 mai
+15 mars
+7 juin
+13 octobre
+18 juin
+20 avril
+26 février
+7 mai
+11 mai
+17 juin
 15 août
 13 juin
 14 juin
@@ -756,6 +758,7 @@ Roumanie
 30 juin
 14 juin
 26 février
+3 juin
 16 juin
 15 novembre
 3 janvier
@@ -766,25 +769,21 @@ Roumanie
 14 juin
 11 juin
 21 juin
-11 octobre
-31 octobre
-2 juin
-7 mars
-14 février
-10 janvier
-28 novembre
-9 août
-15 juin
-30 mai
-28 juin
-15 novembre
-19 juin
-13 décembre
-
-8
+24 juin
 
 Entrée en vigueur
 
+1999
+2000
+2005
+2000
+2003
+2001
+2000
+2003
+2001
+2004
+2009
 2000
 2005
 2001
@@ -806,6 +805,7 @@ Entrée en vigueur
 2000
 2002
 2001
+2006 S
 2003
 2000
 2002
@@ -816,21 +816,19 @@ Entrée en vigueur
 2001
 2001
 2001
-2001
-2000
-2000
-2001
-2002
-2002
-2000
-2002
-2000
-2000
-2000
-2000
-2001
-2000
+2008
 
+20 décembre
+29 mai
+15 mars
+7 juin
+13 octobre
+18 juin
+20 avril
+26 février
+7 mai
+11 mai
+17 juin
 15 août
 13 juin
 14 juin
@@ -852,6 +850,7 @@ Entrée en vigueur
 30 juin
 14 juin
 26 février
+3 juin
 16 juin
 15 novembre
 3 janvier
@@ -862,21 +861,19 @@ Entrée en vigueur
 14 juin
 11 juin
 21 juin
-11 octobre
-31 octobre
-2 juin
-7 mars
-14 février
-10 janvier
-28 novembre
-9 août
-15 juin
-30 mai
-28 juin
-15 novembre
-19 juin
-13 décembre
+24 juin
 
+2000
+2001
+2006
+2001
+2005
+2002
+2001
+2004
+2002
+2005
+2010
 2001
 2006
 2002
@@ -898,6 +895,7 @@ Entrée en vigueur
 2001
 2003
 2002
+2006
 2004
 2001
 2003
@@ -908,28 +906,27 @@ Entrée en vigueur
 2002
 2002
 2002
-2002
-2001
-2001
-2002
-2003
-2003
-2001
-2003
-2001
-2001
-2001
-2001
-2002
-2001
+2008
 
 Interdiction des pires formes de travail des enfants
-et action immédiate en vue de leur élimination - conv. no 182
+et action immédiate en vue de leur élimination – conv. no 182
 
 Etats parties
 
-Ratification
-
+Pakistan
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie
 Royaume-Uni
 Guerneseyb
 Russie
@@ -938,6 +935,7 @@ Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
+Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie
@@ -956,18 +954,27 @@ Tadjikistan
 Tanzanie
 Tchad
 Thaïlande
+Timor-Leste
 Togo
-Trinité-et-Tobago
-Tunisie
-Turquie
-Ukraine
-Uruguay
-Venezuela
-Vietnam
-Yémen
-Zambie
-Zimbabwe
 
+Ratification
+Déclaration de
+succession (S)
+
+11 octobre
+31 octobre
+2 juin
+7 mars
+14 février
+10 janvier
+28 novembre
+9 août
+15 juin
+30 mai
+28 juin
+15 novembre
+19 juin
+13 décembre
 22 mars
 15 octobre
 25 mars
@@ -976,6 +983,7 @@ Zimbabwe
 12 octobre
 15 mars
 4 décembre
+30 juin
 4 mai
 1er juin
 10 juillet
@@ -994,22 +1002,27 @@ Zimbabwe
 12 septembre
 6 novembre
 16 février
+16 juin
 19 septembre
-23 avril
-28 février
-2 août
-14 décembre
-3 août
-8 juin
-19 décembre
-15 juin
-10 décembre
-11 décembre
 
 0.822.728.2
 
 Entrée en vigueur
 
+2001
+2000
+2000
+2001
+2002
+2002
+2000
+2002
+2000
+2000
+2000
+2000
+2001
+2000
 2000
 2001
 2003
@@ -1018,6 +1031,7 @@ Entrée en vigueur
 2000
 2000
 2001
+2008
 2005
 2000
 2003
@@ -1036,18 +1050,23 @@ Entrée en vigueur
 2001
 2000
 2001
-2000
-2003
-2000
-2001
-2000
-2001
-2005
-2000
-2000
-2001
+2009
 2000
 
+11 octobre
+31 octobre
+2 juin
+7 mars
+14 février
+10 janvier
+28 novembre
+9 août
+15 juin
+30 mai
+28 juin
+15 novembre
+19 juin
+13 décembre
 22 mars
 15 octobre
 25 mars
@@ -1056,6 +1075,7 @@ Entrée en vigueur
 12 octobre
 15 mars
 4 décembre
+30 juin
 4 mai
 1er juin
 10 juillet
@@ -1074,18 +1094,23 @@ Entrée en vigueur
 12 septembre
 6 novembre
 16 février
+16 juin
 19 septembre
-23 avril
-28 février
-2 août
-14 décembre
-3 août
-8 juin
-19 décembre
-15 juin
-10 décembre
-11 décembre
 
+2002
+2001
+2001
+2002
+2003
+2003
+2001
+2003
+2001
+2001
+2001
+2001
+2002
+2001
 2001
 2001
 2004
@@ -1094,6 +1119,7 @@ Entrée en vigueur
 2001
 2001
 2002
+2009
 2006
 2001
 2004
@@ -1112,36 +1138,97 @@ Entrée en vigueur
 2002
 2001
 2002
+2010
 2001
+9
+
+0.822.728.2
+
+Etats parties
+
+Trinité-et-Tobago
+Tunisie
+Turquie
+Ukraine
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
+Yémen
+Zambie
+Zimbabwe
+*
+a
+b
+
+Protection des travailleurs
+
+Ratification
+Déclaration de
+succession (S)
+
+23 avril
+28 février
+2 août
+14 décembre
+3 août
+28 août
+8 juin
+19 décembre
+15 juin
+10 décembre
+11 décembre
+
+Entrée en vigueur
+
+2003
+2000
+2001
+2000
+2001
+2006
+2005
+2000
+2000
+2001
+2000
+
+23 avril
+28 février
+2 août
+14 décembre
+3 août
+28 août
+8 juin
+19 décembre
+15 juin
+10 décembre
+11 décembre
+
 2004
 2001
 2002
 2001
 2002
+2007
 2006
 2001
 2001
 2002
 2001
 
-* Communication, voir ci-après.
-a Non applicable aux îles Féroé et au Groenland.
-b Applicable sans modification à Guernesey (à l’exception de "Bailiwick" de Guernesey dont
-l’autorité s’étend aux îles d’Aurigny et Sercq).
-
-9
-
-0.822.728.2
-
-Protection des travailleurs
+Communication, voir ci-après.
+Non applicable aux îles Féroé et au Groenland.
+Applicable sans modification à Guernesey (à l’exception de «Bailiwick» de Guernesey
+dont l’autorité s’étend aux îles d’Aurigny et Sercq).
 
 Communication
 Etats-Unis
-Les Etats-Unis ont ratifié la Convention (n° 182) sur les pires formes de travail des
+Les Etats-Unis ont ratifié la Convention (no 182) sur les pires formes de travail des
 enfants, 1999, en formulant les considérations (understandings) suivantes:
 1)
 
-Enfants travaillant dans des exploitations agricoles: les Etats-Unis considèrent que l’art. 3 d) de la Convention n° 182 ne couvre pas les situations dans
+Enfants travaillant dans des exploitations agricoles: les Etats-Unis considèrent que l’art. 3 d) de la Convention no 182 ne couvre pas les situations dans
 lesquelles les enfants sont employés par un parent ou par une personne ayant
 l’autorité parentale dans une exploitation agricole qui appartient à ce parent
 ou à cette personne ou qu’ils exploitent, et ne modifie pas ou n’a pas vocation à modifier les dispositions sur l’emploi dans le secteur agricole ou toute
@@ -1150,7 +1237,7 @@ autre disposition de la Loi sur les normes de travail équitables aux EtatsUnis.
 2)
 
 Education de base: les Etats-Unis considèrent que l’expression «éducation
-de base» figurant à l’art. 7 de la Convention n° 182 s’entend d’une éducation
+de base» figurant à l’art. 7 de la Convention no 182 s’entend d’une éducation
 primaire plus une année, à savoir huit ou neuf années de scolarité basée sur
 le programme d’études et non sur l’âge.
 
@@ -1160,29 +1247,30 @@ Travail a adressé au gouvernement des Etats-Unis une communication en date du
 J’ai pris note que l’instrument indique que l’autorisation de ratification est
 assortie de deux considérations exposant l’interprétation du gouvernement à
 propos de certaines dispositions de la convention. En tant que dépositaire,
-j’ai autorité pour accepter la ratification dans ces circonstances, dans la mesure où ces considérations clarifient ou précisent le sens de la convention au
-regard de la législation ou la pratique nationales ou traitent d’une question
-accessoire touchant à l’application de la convention au niveau national, et
-n’ont pas pour objet de constituer des réserves modifiant ou limitant les
-obligations internationales du pays.
-La première considération indique que l’art. 3 d) de la convention «ne couvre pas les situations dans lesquelles les enfants sont employés par un parent
-ou par une personne ayant l’autorité parentale dans une exploitation agricole
-qui appartient à ce parent ou à cette personne ou qu’ils exploitent». A cet
-égard, l’art. 3 d) de la convention dispose que «les travaux qui, par leur nature ou les conditions dans lesquelles ils s’exercent, sont susceptibles de
-nuire à la santé, à la sécurité ou à la moralité de l’enfant» doivent être compris parmi «les pires formes de travail des enfants» au sens de la convention.
-Du point de vue du Bureau, cette disposition en soi ne couvre ni n’exclut aucune branche d’activité économique ou type d’entreprise spécifique et ne
-devrait pas être lue séparément du par. 1 de l’art. 4 qui prévoit que les types
-de travail concernés, y compris la manière dont le travail est effectué, sont
-déterminés par le Membre ayant ratifié dans les conditions prévues à ce paragraphe. Dans ces circonstances, le résultat de la première considération
-peut être atteint.
-
+j’ai autorité pour accepter la ratification dans ces circonstances, dans la
+mesure où ces considérations clarifient ou précisent le sens de la convention
 10
 
 Interdiction des pires formes de travail des enfants
-et action immédiate en vue de leur élimination - conv. no 182
+et action immédiate en vue de leur élimination – conv. no 182
 
 0.822.728.2
 
+au regard de la législation ou la pratique nationales ou traitent d’une question accessoire touchant à l’application de la convention au niveau national,
+et n’ont pas pour objet de constituer des réserves modifiant ou limitant les
+obligations internationales du pays.
+La première considération indique que l’art. 3 d) de la convention «ne
+couvre pas les situations dans lesquelles les enfants sont employés par un
+parent ou par une personne ayant l’autorité parentale dans une exploitation
+agricole qui appartient à ce parent ou à cette personne ou qu’ils exploitent».
+A cet égard, l’art. 3 d) de la convention dispose que «les travaux qui, par
+leur nature ou les conditions dans lesquelles ils s’exercent, sont susceptibles
+de nuire à la santé, à la sécurité ou à la moralité de l’enfant» doivent être
+compris parmi «les pires formes de travail des enfants» au sens de la
+convention. Du point de vue du Bureau, cette disposition en soi ne couvre ni
+n’exclut aucune branche d’activité économique ou type d’entreprise spécifique et ne devrait pas être lue séparément du par. 1 de l’art. 4 qui prévoit que
+les types de travail concernés, y compris la manière dont le travail est effectué, sont déterminés par le Membre ayant ratifié dans les conditions prévues
+à ce paragraphe. Dans ces circonstances, le résultat de la première considération peut être atteint.
 En conséquence, j’en conclus que le gouvernement des Etats-Unis
 d’Amérique n’a pas l’intention d’assortir sa ratification de la convention sur
 les pires formes de travail des enfants, 1999, d’aucune réserve et je considère avoir l’autorité nécessaire pour enregistrer l’instrument de ratification
