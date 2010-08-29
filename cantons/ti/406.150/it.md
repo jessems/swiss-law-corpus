@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "406.150"
 title: "Regolamento concernente l'onere d'insegnamento dei docenti"
 lang: "it"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/101318/it"
+version: "2010-08-30"
+source: "https://www.lexfind.ch/tolv/101322/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19753"
 format: "pdf"
 ---
@@ -94,10 +94,9 @@ compensare - rispettivamente recuperare - nel biennio successivo.
 4
 Al momento del pensionamento totale il saldo orario del docente è, di regola, nullo. Nel caso in cui il saldo
 fosse positivo il docente ha diritto al relativo pagamento; nel caso in cui il saldo fosse negativo il docente
-deve compensarlo tramite le gratiﬁche per anzianità di servizio ancora valide, ma non utilizzate, le ore di
-supplenza da svolgere successivamente al pensionamento, il rimborso ﬁnanziario allo Stato o altre modalità
+deve compensarlo tramite le gratiﬁche per anzianità di servizio ancora valide, ma non utilizzate, il rimborso
 [9]
-da concordare con la Sezione amministrativa del DECS.
+finanziario allo Stato o altre modalità da concordare con la Sezione amministrativa del DECS.
 Docenti dell’Alta scuola pedagogica
 [10]
 1
@@ -218,19 +217,24 @@ docente di classe
 
 SM; SMS; SP
 
+docente di pratica
+professionale ASP
+
+SM; SMS; Ssp
+
 SM; SMS; Ssp; SP
 
 Nomina o
 incarico
 
-SP
+Nomina o
+incarico
+Nomina o
+incarico
+Nomina o
+incarico
 
-Nomina o
-incarico
-Nomina o
-incarico
-Nomina o
-incarico
+SP
 
 Nomina o
 incarico
@@ -256,18 +260,21 @@ incarico
 
 Nomina o
 incarico
+
+Nomina o
+incarico
+
+Nomina o
+incarico
 25
+Nomina o
+incarico
 
 Genere di attività di Attività di regola
 non insegnamento o presente nei gradi
 attività particolari
 e negli ordini
 scolastici
-docente di pratica
-professionale ASP
-
-SM; SMS; Ssp
-
 docente mediatore
 
 SP
@@ -284,10 +291,6 @@ SM
 SMS
 Ssp
 SP
-Nomina o Nomina o Nomina o
-incarico
-incarico
-incarico
 25
 24
 
@@ -438,6 +441,7 @@ Pubblicato nel BU 1997, 435.
 [4]
 [5]
 [6]
+[7]
 
 Art. modificato dal R 15.6.2004; in vigore dal 1.9.2004 - BU 2004, 262.
 Lett. abrogata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 378.
@@ -445,16 +449,14 @@ Cifra modificata dal R 21.8.2007; in vigore dal 1.9.2007 - BU 2007, 589.
 Lett. abrogata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 378.
 Lett. modificata dal R 23.6.2009; in vigore dal 1.9.2009 - BU 2009, 286.
 Lett. abrogata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 378.
-
-[7]
-[8]
-
 Lett. abrogata dal R 23.6.2009; in vigore dal 1.9.2009 - BU 2009, 286.
+
+[8]
 
 Cpv. modifcato dal R 27.6.2006; in vigore dal 30.6.2006 - BU 2006, 199; precedenti modiﬁche: BU 1998, 444;
 BU 2003, 425.
 [9]
-Cpv. introdotto dal R 27.6.2006; in vigore dal 30.6.2006 - BU 2006, 199.
+Cpv. modificato dal R 17.8.2010; in vigore dal 30.8.2010 - BU 2010, 306; precedente modifica: BU 2006, 199.
 [10]
 Art. modiﬁcato dal R 15.6.2004; in vigore dal 1.9.2004 - BU 2004, 262; introdotto dal R 2.7.2002 - BU 2002,
 187.
