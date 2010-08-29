@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.72"
 title: "Règlement relatif à la formation gymnasiale au collège pour adultes Alice-Rivaz"
 lang: "fr"
-version: "2009-05-14"
-source: "https://www.lexfind.ch/tolv/178075/fr"
+version: "2010-08-30"
+source: "https://www.lexfind.ch/tolv/178077/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31671"
 format: "pdf"
 ---
@@ -147,20 +147,13 @@ Art. 16 Travail de maturité
 commentaire rédigé et d’une présentation orale.
 2 Dans le cas d'un travail d'équipe, la note de chaque élève rend compte de son apport personnel. (3)
 3 Le titre et la note du travail figurent sur le certificat de maturité. (3)
-Art. 16A(3) Fraude ou plagiat dans le cadre du travail de maturité
-1 Suivant la gravité de la faute commise par l'élève, les mesures et sanctions suivantes peuvent être décidées :
-a) par la direction de l'établissement :
-1° annuler le travail de maturité,
-2° imposer un nouveau travail de maturité pour autant que les circonstances aggravantes de la lettre b ci-dessous ne soient pas remplies. Ce nouveau travail se réalise selon
-le calendrier de la volée suivante. L'élève, après avoir rendu et soutenu le nouveau travail obtient, en cas de réussite, le certificat de maturité au plus tôt au mois de janvier
-qui suit ses examens de maturité;
-b) par la conseillère ou le conseiller d'Etat chargé du département :
-– exclure l'élève du Collège pour adultes Alice-Rivaz. Cette sanction ne peut être prononcée qu'en cas de faute grave répétée, en particulier de volonté avérée de tromper.
-Elle doit être précédée d'un avertissement écrit de la direction attirant clairement l'attention de l'élève, et sur la menace d'exclusion du Collège pour adultes Alice-Rivaz en
-cas de nouveau plagiat ou fraude.
-2 Les faits qui fondent une mesure ou une sanction doivent être établis par la direction d'établissement conformément aux articles 18 et suivants de la loi sur la procédure
-administrative, du 12 septembre 1985.
-3 Les dispositions de l'article 33 du règlement de l'enseignement secondaire, du 14 octobre 1998, demeurent réservées.
+Art. 16A(4) Fraude ou plagiat dans le cadre du travail de maturité
+1 En cas de fraude ou de plagiat, la direction de l'établissement peut prendre les mesures et sanctions suivantes :
+a) annuler le travail de maturité;
+b) imposer un nouveau travail. Ce nouveau travail se réalise selon le calendrier de la volée suivante. Après avoir rendu et soutenu le nouveau travail et en cas de réussite, l'élève
+obtient le certificat de maturité au plus tôt au mois de janvier qui suit ses examens de maturité.
+2 Selon la gravité de la faute commise, l'élève peut faire en outre l'objet de sanctions disciplinaires. Les dispositions des articles 34B à 34D du règlement de l'enseignement secondaire,
+du 14 octobre 1998, sont applicables.
 Art. 17 Notes d'examen
 1 Les notes des maîtres et du juré sont établies à la demie, conformément à l’échelle de notes définie dans le règlement de l’enseignement secondaire, du 14 octobre 1998.
 2 La note d’un examen écrit ou oral est la moyenne arithmétique, établie au dixième, des notes du maître et du juré.
@@ -181,13 +174,13 @@ Art. 19 Critères de réussite
 a) le double de la somme de tous les écarts vers le bas par rapport à la note 4,0 n'est pas supérieur à la somme simple de tous les écarts vers le haut par rapport à cette même
 note;
 b) 4 notes au plus sont inférieures à 4,0;
-
 c) un total minimal de 16 est obtenu pour les disciplines suivantes : français, langue 2, mathématiques et option spécifique. (3)
 3 Le certificat de maturité gymnasiale est délivré avec mention si la moyenne générale est égale ou supérieure à 5,0.
 4 L’élève auquel le certificat a été refusé en application du présent règlement a le droit de se présenter une seconde fois à condition qu’il refasse l’année terminale avec toutes ses
 exigences.
 Art. 20 Attribution du certificat de maturité gymnasiale
 1 La directrice ou le directeur, sur proposition de la conférence de maturité siégeant à huis clos, décide de l’attribution des certificats.
+
 2 Font partie de droit de la conférence de maturité tous les maîtres et maîtresses qui ont attribué au moins une note prise en compte pour l’obtention du certificat.
 3 En cas de vote, toutes les disciplines d’enseignement ont le même poids.
 Art. 21 Absence et fraude lors des examens
@@ -242,9 +235,14 @@ Entrée en vigueur
 13.04.2006
 14.05.2009
 
+30.06.2010
+
+30.08.2010
+
 Modifications :
 1. n.t. : 4/2
 2. n. : 16A-16B; n.t. : 4/1, 9, 11, 13/1
 3. n. : 16/3, 25/2;
 n.t. : 3, 8/1, 13/1c, 16/2, 18/2b, 18/2c, 18/3, 19/2, 22/g, 22/h;
 a. : 16A (d. : 16B >> 16A), 18/2d
+4. n.t. : 16A
