@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.44"
 title: "Règlement de l’école d’ingénieurs de Genève"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/170433/fr"
+version: "2010-08-30"
+source: "https://www.lexfind.ch/tolv/170434/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30943"
 format: "pdf"
 ---
@@ -94,8 +94,8 @@ e) les groupes d’études mandatés par la direction.
 Art. 21 Ecole d’enseignement technique – Coordination externe
 1 Pour l’école d’enseignement technique, la coordination externe est assurée par la direction en liaison avec les milieux professionnels en général par une commission consultative
 instaurée conformément à l’article 139 de la loi sur la formation professionnelle.
-
 2 Le conseil central interprofessionnel, institué conformément à l’article 137 de la loi sur la formation professionnelle et le travail des jeunes gens, du 21 juin 1985, donne des avis à
+
 l’intention du conseiller ou de la conseillère d’Etat chargé du département sur les questions générales relatives à la maturité technique. Il est en particulier consulté sur le plan d’études
 ainsi que sur les conditions générales de stage en entreprise.
 
@@ -141,23 +141,9 @@ département détermine dans quelle mesure une indemnité spéciale peut lui êt
 Chapitre IX Voies de droit
 Art. 28(2)
 Art. 29(1)
-Art. 30 Ecole d’enseignement technique – Recours au chef du département
-1 L’échec au certificat de maturité technique peut faire l’objet d’un recours auprès du conseiller d’Etat chargé du département dans les limites de l’article 31 du présent règlement.
-2 Le délai de recours est de 30 jours dès la communication de la décision attaquée.
-3 La décision du conseiller d’Etat chargé du département peut faire l’objet d’un recours au Tribunal administratif dans les 30 jours dès sa communication dans les limites de l’article 31
-du présent règlement.
-Recours hiérarchique
-
-4 Sous réserve de l’alinéa 1 du présent article et des dispositions particulières relatives aux sanctions disciplinaires prévues dans le règlement de l’enseignement secondaire et dans la
-loi fédérale, et dans les limites de l’article 31 du présent règlement, toute décision de l’école peut faire l’objet d’un recours adressé par écrit à l’instance supérieure dans un délai de 30
-jours à compter de sa communication.
-Art. 31 Ecole d’enseignement technique – Contrôle des notes scolaires
-1 Une note scolaire ou d’examen(s) ne peut être revue qu’à l’occasion :
-a) d’une non-promotion;
-b) d’un refus du certificat annuel;
-c) de l’attribution d’une note finale de discipline insuffisante, reprise ultérieurement comme note de discipline de maturité;
-d) de l’échec à la maturité technique.
-2 Dans ces cas, le recours ne peut toutefois être formé que pour violation du droit. L’établissement arbitraire d’un point de fait est assimilé à la violation du droit.
+Art. 30(4) Ecole d'enseignement technique – Voies de recours
+Les voies de recours sont régies par les articles 29 et 30 du règlement de l'enseignement secondaire, du 14 octobre 1998.
+Art. 31(4)
 
 Chapitre X Dispositions diverses, transitoires et finales
 Art. 32 Règlement interne de l’école d’ingénieurs
@@ -191,12 +177,15 @@ Entrée en vigueur
 17.05.2000
 02.11.2005
 17.03.2008
+30.06.2010
 
 25.05.2000
 15.10.2005
 01.04.2008
+30.08.2010
 
 Modifications :
 1. n.t. : 28; a. : 29
 2. a. : chap. II, 3-8, 12/2, 16-19, 27/3, 28
 3. n.t. : 2°cons., 6°cons.
+4. n.t. : 30; a. :31
