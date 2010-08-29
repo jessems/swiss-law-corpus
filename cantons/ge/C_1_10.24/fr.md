@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.24"
 title: "Règlement de l’enseignement secondaire"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172716/fr"
+version: "2010-08-30"
+source: "https://www.lexfind.ch/tolv/172717/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31169"
 format: "pdf"
 ---
@@ -161,9 +161,8 @@ côté, elles peuvent exprimer leur avis et demander des informations générale
 
 Titre II Conditions d’admission, d’évaluation du travail et de promotion
 Chapitre I Cycle d’orientation ou enseignement secondaire I
-Art. 12(3) Cursus de l’élève
-Les dispositions concernant les conditions d’admission, d’évaluation du travail, ainsi que de promotion et d’orientation des élèves sont fixées par le règlement du cycle d’orientation, du
-10 octobre 2001.
+Art. 12(13) Cursus de l’élève
+Les dispositions concernant les conditions d'admission, d'évaluation du travail, ainsi que de promotion et d'orientation des élèves sont fixées par les règlements du cycle d'orientation.
 
 Chapitre II Enseignement secondaire postobligatoire ou enseignement secondaire II et formations
 subséquentes
@@ -242,8 +241,9 @@ ou annulé sauf exception pour motif reconnu valable par la direction de l’ét
 signé par le maître ou la maîtresse de classe ou responsable de groupe et visé par les parents ou le répondant des élèves mineurs ou par les élèves majeurs.
 8 Les établissements peuvent décerner un certificat aux élèves qui en remplissent les conditions déterminées par les règlements de formation ou d’études, exceptionnellement par un
 règlement du Conseil d’Etat concernant une école ou un type d’école.
-Art. 20 Fraude
-Toute fraude ou tentative de fraude entraîne l’annulation du travail au cours duquel elle a eu lieu (note 1) et, le cas échéant, des sanctions disciplinaires.
+Art. 20(14) Fraude
+1 Toute fraude ou tentative de fraude entraîne l'annulation du travail au cours duquel elle a lieu (note 1) et, le cas échéant, une intervention pédagogique et/ou une sanction disciplinaire.
+2 Demeurent réservées, le cas échéant, les dispositions spécifiques des règlements propres à chaque type de formation.
 
 Section 3 Conditions de promotion
 Art. 21 Principes
@@ -275,7 +275,6 @@ services compétents.
 2 L'année scolaire de l'élève qui a quitté l'école avant le 31 janvier n'est pas prise en considération dans l'application de l'article 22. (9)
 
 Section 4 Obtention du certificat ou diplôme final
-
 Art. 25 Candidat ou candidate aux examens finals
 1 Sont admis aux examens finals les élèves qui ont suivi régulièrement les cours pendant toute la dernière année.
 2 Les élèves qui ne sont pas admis aux examens finals sont astreints à refaire l’année terminale avec toutes ses exigences. (6)
@@ -294,74 +293,101 @@ disciplines.
 3 Par ailleurs, le candidat ou la candidate peut passer des examens dans les disciplines dont l’enseignement se termine avant la classe terminale et pour lesquelles il a obtenu une note
 inférieure à 5,0. Dans ce cas, la première note est annulée.
 Art. 28 Tentative supplémentaire d’obtention du titre
-1 Dans des cas exceptionnels, le conseiller ou la conseillère d’Etat responsable du département (12) peut autoriser un candidat ou une candidate à se présenter une troisième et
-dernière fois.
+1 Dans des cas exceptionnels, la direction générale de l’enseignement secondaire postobligatoire peut autoriser un candidat ou une candidate à se présenter une troisième et dernière
+fois.(14)
 2 Les notes obtenues dans les deux premières sessions sont alors annulées et le candidat ou la candidate doit refaire l’année terminale avec toutes ses exigences et subir à nouveau
 tous les examens.
 
 Section 5 Voies de droit
-Art. 29(1) Recours hiérarchique
-1 Les décisions d’une direction d’établissement peuvent faire l’objet d’un recours adressé par écrit, dans un délai de 30 jours dès leur communication :
-a) à la conseillère ou au conseiller d’Etat chargé du département, contre le refus d’un diplôme ou d’un certificat de fin d’études;
-b) à la direction générale de l’enseignement secondaire postobligatoire dans tous les autres cas.
-2 Toute décision de la direction générale de l’enseignement secondaire postobligatoire peut faire l’objet d’un recours à la conseillère ou au conseiller d’Etat chargé du département qui
-statue définitivement, sauf dans les cas qui peuvent faire l’objet d’un recours au Tribunal administratif, conformément à l’article 30 du présent règlement.
-3 Les notes scolaires ainsi que l’évaluation, chiffrée ou non, d’un travail ou d’un stage ne peuvent être revues par l’autorité de recours. Elles ne peuvent pas faire l’objet d’un recours
-sauf pour motif d’illégalité ou d’arbitraire dans les cas suivants :
+Art. 29(14) Recours hiérarchique
+1 Les décisions d'une direction d'établissement d'enseignement secondaire postobligatoire (ci-après : établissement), d'une direction d'école de formation professionnelle (ci-après :
+école) ou d'une direction d'un centre de formation professionnelle (ci-après : centre) peuvent faire l'objet d'un recours en première instance à la direction générale de l'enseignement
+secondaire postobligatoire. Le recours lui est adressé par écrit dans un délai de 30 jours dès la communication de la décision.
+2 Demeurent réservées les voies de droit relatives aux décisions de l’office pour l’orientation, la formation professionnelle et continue, prévues aux articles 48, 82, alinéa 6, et 83 de la
+loi sur la formation professionnelle, du 15 juin 2007.
+3 Les notes scolaires ainsi que l'évaluation, chiffrée ou non, d'un travail ou d'un stage ne peuvent être revues par l'autorité de recours. Elles ne peuvent pas faire l'objet d'un recours,
+sauf pour motif d'illégalité ou d'arbitraire dans les cas suivants :
 a) non-promotion;
-b) attribution d’une note ou appréciation insuffisante, annuelle ou de promotion, reprise ultérieurement comme note ou appréciation de diplôme ou de certificat final. Le délai de
-recours courant dès la communication de la note ou appréciation doit être respecté sous peine d’irrecevabilité d’un recours ultérieur.
-4 Lorsque le recours porte sur le résultat de travaux écrits, les requérantes et requérants peuvent consulter les travaux qui font l’objet du recours.
-5 L’autorité qui a pris la décision doit la reconsidérer, en cas de fait nouveau déterminant, en cas d’erreur manifeste dans l’appréciation d’un fait ou dans l’application d’une prescription
-formelle. Lorsqu’un recours est introduit, cette reconsidération peut intervenir aussi longtemps que l’instruction du recours n’est pas close.
-Art. 30(1) Recours au Tribunal administratif
-1 Le recours au Tribunal administratif est ouvert contre les décisions de la conseillère ou du conseiller d’Etat chargé du département portant sur :
-a) l’admission dans une voie ou une filière d’enseignement;
-b) l’exclusion définitive d’une voie ou d’une filière d’enseignement;
-c) la promotion au degré supérieur;
-d) le refus d’un diplôme, d’un certificat ou d’une mention;
-e) la décision relative à un recours concernant le prononcé d’une sanction supérieure à un renvoi de 3 jours scolaires ou de stage.
-2 L’article 29, alinéa 3, est applicable.
+b) attribution d'une note ou appréciation insuffisante, annuelle ou de promotion, reprise ultérieurement comme note ou appréciation de diplôme ou de certificat final. Le délai de
+recours court dès la communication de la note ou de l'appréciation.
+4 Lorsque le recours porte sur le résultat de travaux écrits, les requérantes et requérants peuvent consulter les travaux qui font l'objet du recours.
+5 L'autorité qui a pris la décision doit la reconsidérer dans les cas visés par la loi sur la procédure administrative, du 12 septembre 1985.
+Art. 30(14) Recours au Tribunal administratif
+Le recours au Tribunal administratif est ouvert contre les décisions de la direction générale de l’enseignement secondaire postobligatoire. Le délai de recours est de 30 jours pour les
+décisions finales et de 10 jours pour les décisions incidentes.
 
 Titre III Comportement des élèves
-Art. 31 Principes
-La direction et le corps enseignant des établissements d’enseignement secondaire attendent des élèves l’observation des règlements, la ponctualité et le respect d’autrui. Ils doivent
-pouvoir compter sur la collaboration des parents.
+Art. 31(14) Principes
+1 La direction et le corps enseignant des établissements, des écoles et des centres attendent des élèves l'observation des lois, des règlements cantonaux, du règlement interne de
+l’établissement, de l'école ou du centre, la ponctualité et le respect d'autrui. Ils doivent pouvoir compter sur la collaboration des parents ou des représentants légaux.
+2 Une tenue vestimentaire correcte et adaptée au lieu scolaire est exigée des élèves.
+3 Les élèves qui enfreignent ces règles, soit intentionnellement, soit par négligence, commettent une faute disciplinaire et peuvent faire l'objet d'interventions pédagogiques et/ou d’une
+sanction disciplinaire, selon la gravité de l'infraction.
+4 Une agression contre un membre de la communauté scolaire ou une atteinte à ses biens, commise hors du périmètre de l'établissement, de l'école ou du centre et en dehors d'une
+activité organisée par ou placée sous la responsabilité de ceux-ci, peut également fonder une sanction disciplinaire.
+5 Les parents ou les représentants légaux des élèves mineurs sont informés des sanctions prises.
 Art. 32 Contrôle de la fréquentation scolaire
 1 La participation aux cours est obligatoire. Les directions d’écoles, et les maîtres ou maîtresses, par délégation, assurent le contrôle de la fréquentation scolaire.
-2 Lorsqu’une absence dure plus de 2 jours, les parents (respectivement les répondants) de l’élève mineur ou l’élève majeur doivent avertir immédiatement le maître ou la maîtresse de
-classe (le responsable de groupe). En cas d’absence pour maladie, un certificat médical peut être exigé.
-3 Après trois jours d’absence non excusée, le maître ou la maîtresse de classe ou le responsable de groupe informe les parents ou les répondants de l’élève mineur.
+2 Lorsqu'une absence dure plus de 2 jours, les parents ou les représentants légaux de l'élève mineur ou l'élève majeur doivent avertir immédiatement la maîtresse ou le maître de
+classe, ou la ou le responsable de groupe. En cas d'absence pour maladie, un certificat médical peut être exigé.(14)
+3 Après 3 jours d'absence non excusée, la maîtresse ou le maître de classe, ou la ou le responsable de groupe, informe les parents ou les représentants légaux de l'élève mineur. (14)
 4 Pour toute absence qui peut être prévue, l’autorisation préalable doit être demandée suffisamment à l’avance à la direction de l’école.
 5 L’élève est tenu de faire tout ce qui est en son pouvoir pour récupérer le retard scolaire lié à une absence.
-Art. 33 Sanctions disciplinaires
-1 Sous réserve des articles 20 et 24, alinéa 2, du présent règlement, une faute disciplinaire ne peut entraîner qu’une des sanctions prévues à l’alinéa 3 du présent article.
-2 La conduite des élèves mineurs hors de l’école est régie par le règlement sur la surveillance des mineurs, du 25 mai 1945.
-3 Les infractions à la discipline et les absences ou arrivées tardives sans motif valable peuvent entraîner les sanctions suivantes, prises par un maître ou une maîtresse responsable de
-l’élève :
-a) un travail supplémentaire,
-b) une observation dans le document scolaire (bulletin scolaire),
-c) le renvoi de la leçon,
-d) une retenue à l’école.
-4 Sont de la compétence des directions d’établissement les sanctions suivantes :
-a) l’exclusion des leçons d’une demi-journée à 2 semaines,
-b) l’exclusion temporaire d’un cours,
-c) un travail d’intérêt général.
-5 Sont de la compétence des directions générales de l’enseignement secondaire les sanctions suivantes :
-a) l’exclusion de l’école de plus de 2 semaines,
-b) l’exclusion d’un cours pour la durée de l’année scolaire, cette exclusion pouvant entraîner l’annulation de la note annuelle et l’obligation de faire un examen d’admission dans la
-classe supérieure.
-6 Sont de la compétence de la conseillère ou du conseiller d’Etat chargé du département, le renvoi de plus d’un mois et le renvoi définitif d’une filière ou d’un établissement scolaire. (1)
-7 Pour le renvoi dépassant 3 jours scolaires ou de stage, les élèves ainsi que les parents, ou répondants si l’élève est mineur, sont toujours entendus par la direction qui les décide ou,
-dans les cas cités aux alinéas 5 et 6, qui les propose. (1)
-8 Les recours éventuels présentés par les responsables légaux des élèves doivent être adressés par écrit à l’instance compétente, supérieure à celle qui a pris la sanction, au maximum
-une semaine après la communication de la sanction à l’intéressé. Cette instance est tenue, dans un délai de 30 jours, d’informer l’auteur de la demande des suites données à son
-recours.
-Art. 34 Dégâts aux locaux et au matériel
-1 Les élèves sont tenus de respecter le bâtiment, le mobilier et le matériel de l’école.
-2 En cas de dégâts volontaires au bâtiment, au mobilier ou au matériel de l’école, les élèves fautifs sont punis et sont tenus de supporter les frais de réparation ou de remplacement, le
-cas échéant, leurs parents ou leur répondant.
-3 En outre, les auteurs de dégâts volontaires sont passibles d’amendes proportionnées à l’importance de la faute commise.
+Art. 33(14) Dégâts aux lieux, aux locaux et au matériel
+En cas de violation intentionnelle ou par négligence des règles et usages en matière de respect des lieux, du bâtiment, du mobilier et du matériel de l'établissement, de l’école ou du
+centre, les élèves peuvent faire l'objet d'interventions pédagogiques et/ou d'une sanction disciplinaire selon la gravité de la faute et sont tenus de supporter les frais de réparation ou de
+remplacement. Le cas échéant, leurs parents ou leurs représentants légaux sont tenus de la réparation.
+Art. 34(14) Interventions pédagogiques et sanctions disciplinaires
+Sous réserve de l'article 20, alinéa 2, une faute disciplinaire ne peut entraîner que les interventions pédagogiques et/ou l'une des sanctions prévues aux articles 34A à 34D.
+Art. 34A(14) Interventions pédagogiques
+1 Les interventions pédagogiques sont prises par une enseignante ou un enseignant, une maîtresse ou un maître responsable de l'élève.
+2 Elles sont les suivantes :
+a) un travail supplémentaire;
+b) une observation dans le bulletin scolaire;
+c) le renvoi d'une partie du cours ou de tout le cours;
+d) la remise en état des lieux, des locaux et du matériel.
+3 Les interventions pédagogiques sont cumulables entre elles et peuvent être assorties d'une sanction prise par la direction de l'établissement, de l'école ou du centre ou par le conseil
+de discipline.
+4 Même cumulées, les interventions pédagogiques ne sont pas sujettes à recours.
+Art. 34B(14) Sanctions disciplinaires
+1 Sont de la compétence de la direction d'un établissement ou d'une école (ou d'un centre si celui-ci ne comporte pas de direction d'école) les sanctions suivantes :
+a) une retenue dans l'établissement ou l'école, d’une durée maximum de 4 heures;
+b) une activité d'intérêt général hors du temps scolaire et dans le cadre de l'établissement ou de l'école, d’une durée maximum de 2 semaines;
+c) l'exclusion d'un ou de plusieurs cours, d'une durée d'une demi-journée à un maximum de 30 jours scolaires d'affilée.
+2 Est de la compétence de la direction d'un établissement l'exclusion de l'établissement, d'une durée maximum de 30 jours scolaires d'affilée.
+3 Est de la compétence de la direction d'une école (ou d'un centre si celui-ci ne comporte pas de direction d'école) l'exclusion de l'école, d'une durée maximum de 5 jours.
+4 Est de la compétence de la direction du centre l'exclusion, d'une durée de plus de 5 jours jusqu'à un maximum de 30 jours scolaires d'affilée.
+
+5 Sont de la compétence du conseil de discipline :
+a) l'exclusion d'un établissement, d'une école ou d'un centre, de plus de 30 jours scolaires d'affilée;
+b) l'exclusion, pour 1 année au plus, de toute filière à plein temps d'une école ou d'un centre de formation professionnelle;
+c) l’exclusion d'une filière à plein temps, pour 3 ans au plus.
+6 L'exclusion d'un élève peut être au besoin assortie d'une mesure d'accompagnement éducatif ou de soutien psychologique, après consultation des parents ou des représentants
+légaux des élèves mineurs. Les services de l'office de la jeunesse, l'office médico-pédagogique, ou d'autres institutions peuvent être sollicités à cet effet.
+7 Les sanctions disciplinaires sont consignées dans le dossier de l'élève.
+Art. 34C(14) Conseil de discipline
+1 Le conseil de discipline est saisi par la secrétaire générale ou le secrétaire général du département ou par sa représentante ou son représentant, au plus tard 5 jours scolaires après
+la commission des faits ou la prise de connaissance de ceux-ci par la direction de l'établissement ou du centre.
+2 Le conseil de discipline statue dans les 30 jours dès sa saisine.
+3 Les conditions de la rémunération de l'activité déployée par les membres du conseil de discipline au sein du conseil et de remboursement de leurs frais sont fixées par un arrêté du
+Conseil d'Etat.
+Art. 34D(14) Suspension provisoire
+1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la direction de l'établissement ou de l'école, à compter du jour où elle apprend
+les faits, dans l'attente d'une sanction disciplinaire.
+2 La suspension provisoire ne peut excéder 2 semaines scolaires d'affilée. Elle peut être assortie au besoin d'une mesure d'accompagnement éducatif ou de soutien psychologique,
+après consultation des parents ou des représentants légaux. Les services de l'office de la jeunesse, l'office médico-pédagogique ou d'autres institutions peuvent être sollicités à cet effet
+par la direction.
+Art. 34E (14) Voies de droit
+Recours hiérarchique
+
+1 Les décisions de la direction d'un établissement, d'une école ou d'un centre prises en application des articles 34B et 34D peuvent faire l’objet d’un recours en première instance auprès
+de la direction générale de l'enseignement secondaire postobligatoire, dans un délai de 10 jours dès leur communication.
+2 La direction générale de l'enseignement secondaire postobligatoire statue dans un délai de 10 jours dès réception du recours.
+3 L'autorité qui a pris la décision doit la reconsidérer dans les cas visés par la loi sur la procédure administrative, du 12 septembre 1985.
+Recours au Tribunal administratif
+
+4 Les décisions prises en première instance par la direction générale de l'enseignement secondaire postobligatoire ainsi que les décisions du conseil de discipline peuvent faire l'objet
+d’un recours auprès du Tribunal administratif. Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.
 
 Titre IV Gratuité des études, taxes et fournitures scolaires, fonds spéciaux, prix et concours
 Art. 35 Enseignement secondaire, gratuité des études, taxes
@@ -447,7 +473,6 @@ a) maturité gymnasiale;
 b) maturité professionnelle, sous réserve de l’alinéa 2 du présent article;
 c) maturité technique;
 d) culture générale menant au diplôme de culture générale;
-
 e) études commerciales menant au diplôme de commerce.
 2 Pour les formations d’horticulteur complet et de fleuriste, dispensées par le centre de Lullier, qui mènent chacune à un diplôme professionnel équivalant à un certificat fédéral de
 capacité, ces précisions figurent dans un règlement d’études soumis pour approbation préalable à la conseillère ou au conseiller d’Etat chargé du département et à l’autorité fédérale
@@ -509,11 +534,15 @@ Entrée en vigueur
 17.03.2008
 07.10.2009
 18.05.2010
+09.06.2010
+30.06.2010
 
 26.04.2007
 01.04.2008
 31.10.2009
 18.05.2010
+30.08.2010
+30.08.2010
 
 Modifications :
 1. n.t. : 29-30, 33/6-7
@@ -530,3 +559,6 @@ a. :16/5-6
 10. n.t. : 46/3
 11. a. : 34/4
 12. n.t. : rectification selon 7C/1, B 2 05 (3/1c, 13, 28/1)
+13. n.t. : 12
+14. n. : 34A, 34B, 34C, 34D, 34E;
+n.t. : 20, 28/1, 29, 30, 31, 32/2, 32/3, 33, 34
