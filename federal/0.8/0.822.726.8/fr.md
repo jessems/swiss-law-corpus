@@ -4,8 +4,8 @@ sr: "0.822.726.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1914_1914_1914"
 title: "Convention n<sup>o</sup> 168 du 21 juin 1988 concernant la promotion de l'emploi et la protection contre le chômage"
 lang: "fr"
-version: "2006-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1914_1914_1914/20060518/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1914_1914_1914-20060518-fr-pdf-a.pdf"
+version: "2010-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1914_1914_1914/20100830/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1914_1914_1914-20100830-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 21 juin 19901
 Instrument de ratification déposé par la Suisse le 17 octobre 1990
 Entrée en vigueur pour la Suisse le 17 octobre 1991
 
-(Etat le 25 juillet 2006)
+(Etat le 30 août 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -223,7 +223,8 @@ susceptibles d’avoir des difficultés à trouver un emploi durable, telles que
 femmes, les jeunes travailleurs, les personnes handicapées, les travailleurs âgés, les
 chômeurs de longue durée, les travailleurs migrants en situation régulière et les
 travailleurs affectés par des changements structuraux.
-2. Tout Membre doit spécifier, dans ses rapports au titre de l’art. 22 de la Constitution de l’Organisation internationale du Travail7, les catégories de personnes en faveur desquelles il s’engage à promouvoir des mesures d’emploi.
+2. Tout Membre doit spécifier, dans ses rapports au titre de l’art. 22 de la Constitution de l’Organisation internationale du Travail7, les catégories de personnes en
+faveur desquelles il s’engage à promouvoir des mesures d’emploi.
 3. Tout Membre doit s’efforcer d’étendre progressivement la promotion de l’emploi
 productif à un nombre de catégories plus élevé que celui qui est couvert à l’origine.
 Art. 9
@@ -318,7 +319,8 @@ temporaire de travail sans cessation de la relation de travail, si cette derniè
 périodiques calculés de la manière suivante:
 a)
 
-lorsque ces indemnités sont déterminées en rapport avec les cotisations versées par la personne protégée ou en son nom ou avec son gain antérieur, elles doivent être fixées à 50 % au moins du gain antérieur dans la limite
+lorsque ces indemnités sont déterminées en rapport avec les cotisations versées par la personne protégée ou en son nom ou avec son gain antérieur,
+elles doivent être fixées à 50 % au moins du gain antérieur dans la limite
 éventuelle de maximums d’indemnité ou de gain liés par exemple au salaire
 d’un ouvrier qualifié ou au salaire moyen des travailleurs dans la région
 considérée;
@@ -342,7 +344,8 @@ b)
 soit à 45 % du salaire minimal légal ou du salaire du manœuvre ordinaire,
 sans que ce pourcentage puisse être inférieur au montant minimal indispensable pour les dépenses essentielles.
 
-3. Si cela est approprié, les pourcentages spécifiés aux par. 1 et 2 peuvent être atteints en comparant les paiements périodiques nets d’impôt et de cotisation avec le
+3. Si cela est approprié, les pourcentages spécifiés aux par. 1 et 2 peuvent être
+atteints en comparant les paiements périodiques nets d’impôt et de cotisation avec le
 gain net d’impôt et de cotisation.
 Art. 16
 Nonobstant les dispositions de l’art. 15, les indemnités versées après la durée initiale
@@ -385,11 +388,13 @@ b)
 en cas de prolongation du chômage à l’expiration de cette période initiale
 d’indemnisation, la durée de versement des indemnités calculées éventuellement en fonction des ressources du bénéficiaire et de sa famille, conformément aux dispositions de l’art. 16, peut être limitée à une période prescrite.
 
-3. Si la législation d’un Membre prévoit que la durée initiale de versement des indemnités visées à l’art. 15 est échelonnée selon la durée du stage, la moyenne des
+3. Si la législation d’un Membre prévoit que la durée initiale de versement des
+indemnités visées à l’art. 15 est échelonnée selon la durée du stage, la moyenne des
 durées prévues pour le versement des indemnités doit atteindre au moins vingt-six
 semaines.
 4. Lorsqu’une déclaration faite en vertu de l’art. 5 est en vigueur, la durée de versement des indemnités peut être limitée à treize semaines au cours d’une période de
-douze mois ou à une moyenne de treize semaines si la législation prévoit que la durée initiale du versement est échelonnée selon la durée du stage.
+douze mois ou à une moyenne de treize semaines si la législation prévoit que la
+durée initiale du versement est échelonnée selon la durée du stage.
 8
 
 Promotion de l’emploi et protection contre le chômage
@@ -415,7 +420,8 @@ lorsque, selon l’appréciation de l’autorité compétente, l’intéressé a
 
 c)
 
-lorsque, selon l’appréciation de l’autorité compétente, l’intéressé a quitté volontairement son emploi sans motif légitime;
+lorsque, selon l’appréciation de l’autorité compétente, l’intéressé a quitté
+volontairement son emploi sans motif légitime;
 
 d)
 
@@ -435,7 +441,8 @@ conversion professionnelle ou de réinsertion dans un emploi convenable;
 
 g)
 
-aussi longtemps que l’intéressé reçoit une autre prestation de maintien du revenu prévue par la législation du Membre concerné, à l’exception d’une
+aussi longtemps que l’intéressé reçoit une autre prestation de maintien du
+revenu prévue par la législation du Membre concerné, à l’exception d’une
 prestation familiale, sous réserve que la partie des indemnités qui est suspendue ne dépasse pas l’autre prestation.
 
 Art. 21
@@ -454,7 +461,8 @@ l’emploi est disponible en raison directe d’un arrêt du travail dû à un c
 Protection des travailleurs
 
 Art. 22
-Lorsqu’une personne protégée a reçu directement de son employeur ou de toute autre source, en vertu de la législation nationale ou d’une convention collective, une
+Lorsqu’une personne protégée a reçu directement de son employeur ou de toute
+autre source, en vertu de la législation nationale ou d’une convention collective, une
 indemnité de départ ayant pour principale fonction de contribuer à compenser la
 perte de gain subie en cas de chômage complet:
 a)
@@ -464,17 +472,21 @@ suspendues pendant une période correspondant à celle durant laquelle l’indem
 
 b)
 
-l’indemnité de départ peut être réduite d’un montant correspondant à la valeur convertie en un versement unique des indemnités de chômage auxquelles l’intéressé aurait droit pendant une période correspondant à celle durant
-laquelle l’indemnité de départ permet de compenser la perte de gain subie,
+l’indemnité de départ peut être réduite d’un montant correspondant à la
+valeur convertie en un versement unique des indemnités de chômage auxquelles l’intéressé aurait droit pendant une période correspondant à celle
+durant laquelle l’indemnité de départ permet de compenser la perte de gain
+subie,
 
 au choix de chaque Membre.
 Art. 23
-1. Tout Membre dont la législation couvre les soins médicaux et en subordonne directement ou indirectement le droit à une condition d’activité professionnelle doit
+1. Tout Membre dont la législation couvre les soins médicaux et en subordonne
+directement ou indirectement le droit à une condition d’activité professionnelle doit
 s’efforcer de garantir, dans des conditions prescrites, les soins médicaux aux bénéficiaires des indemnités de chômage, ainsi qu’aux personnes à leur charge.
 2. Lorsqu’une déclaration faite en vertu de l’art. 5 est en vigueur, la mise en œuvre
 du par. 1 peut être différée.
 Art. 24
-1. Tout Membre doit, dans des conditions prescrites, s’efforcer de garantir aux bénéficiaires des indemnités de chômage la prise en considération des périodes au
+1. Tout Membre doit, dans des conditions prescrites, s’efforcer de garantir aux
+bénéficiaires des indemnités de chômage la prise en considération des périodes au
 cours desquelles ces indemnités sont versées:
 a)
 
@@ -569,8 +581,11 @@ Protection des travailleurs
 VIII. Garanties juridiques, administratives et financières
 Art. 27
 1. En cas de refus, de suppression, de suspension, de réduction des indemnités ou de
-contestation sur leur montant, tout requérant doit avoir le droit de présenter une réclamation devant l’organisme qui administre le régime des prestations et d’exercer
-ultérieurement un recours devant un organe indépendant. Le requérant doit être informé par écrit des procédures applicables, lesquelles doivent être simples et rapides.
+contestation sur leur montant, tout requérant doit avoir le droit de présenter une
+réclamation devant l’organisme qui administre le régime des prestations et d’exercer
+ultérieurement un recours devant un organe indépendant. Le requérant doit être
+informé par écrit des procédures applicables, lesquelles doivent être simples et
+rapides.
 2. La procédure de recours doit permettre au requérant, conformément à la législation et à la pratique nationales, de se faire représenter ou assister par une personne
 qualifiée de son choix, par un délégué d’une organisation représentative de travailleurs ou par un délégué d’une organisation représentative des personnes protégées.
 Art. 28
@@ -620,9 +635,8 @@ auront été enregistrées par le Directeur général.
 après la date où sa ratification aura été enregistrée.
 Art. 34
 1. Tout Membre ayant ratifié la présente convention peut la dénoncer à l’expiration
-d’une période de dix années après la date de la mise en vigueur initiale de la
-convention, par un acte communiqué au Directeur général du Bureau international
-du Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
+d’une période de dix années après la date de la mise en vigueur initiale de la convention, par un acte communiqué au Directeur général du Bureau international du
+Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
 avoir été enregistrée.
 2. Tout Membre ayant ratifié la présente convention qui, dans le délai d’une année
 après l’expiration de la période de dix années mentionnée au paragraphe précédent,
@@ -647,16 +661,16 @@ Protection des travailleurs
 Art. 36
 Le Directeur général du Bureau international du Travail communiquera au Secrétaire
 général des Nations Unies, aux fins d’enregistrement, conformément à l’art. 102 de
-la Charte des Nations Unies9, des renseignements complets au sujet de toutes
-ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément
-aux articles précédents.
+la Charte des Nations Unies9, des renseignements complets au sujet de toutes ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément aux
+articles précédents.
 Art. 37
 Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application
 de la présente convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la
 Conférence la question de sa révision totale ou partielle.
 Art. 38
-1. Au cas où la Conférence adopterait une nouvelle convention portant révision totale ou partielle de la présente convention, et à moins que la nouvelle convention ne
-dispose autrement:
+1. Au cas où la Conférence adopterait une nouvelle convention portant révision
+totale ou partielle de la présente convention, et à moins que la nouvelle convention
+ne dispose autrement:
 a)
 
 la ratification par un Membre de la nouvelle convention portant révision
@@ -669,8 +683,8 @@ b)
 révision, la présente convention cesserait d’être ouverte à la ratification des
 Membres.
 
-2. La présente convention demeurerait en tout cas en vigueur dans sa forme et teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention
-portant révision.
+2. La présente convention demeurerait en tout cas en vigueur dans sa forme et
+teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention portant révision.
 Art. 39
 Les versions française et anglaise du texte de la présente convention font également
 foi.
@@ -686,11 +700,12 @@ RS 0.120
 
 Promotion de l’emploi et protection contre le chômage
 
-Champ d'application le 18 mai 200610
+Champ d’application le 30 août 201010
 Etats parties
 
 Ratification
 
+Albanie*
 Brésil
 Finlande
 Norvège
@@ -698,6 +713,7 @@ Roumanie
 Suède
 Suisse
 
+4 août
 24 mars
 19 décembre
 19 juin
@@ -705,10 +721,9 @@ Suisse
 18 décembre
 17 octobre
 
-10
-
 Entrée en vigueur
 
+2006
 1993
 1990
 1990
@@ -716,6 +731,7 @@ Entrée en vigueur
 1990
 1990
 
+4 août
 24 mars
 19 décembre
 17 octobre
@@ -723,6 +739,7 @@ Entrée en vigueur
 18 décembre
 17 octobre
 
+2007
 1994
 1991
 1991
@@ -730,8 +747,21 @@ Entrée en vigueur
 1991
 1991
 
+*
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet
+de l’Organisation internationale du travail:
+http://www.ilo.org/ilolex/french/convdisp1.htm
+ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+
+10
+
+RO 1991 1927, 2006 2979 et 2010 4001.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 15
 

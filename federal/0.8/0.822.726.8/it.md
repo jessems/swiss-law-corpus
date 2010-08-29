@@ -4,8 +4,8 @@ sr: "0.822.726.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1914_1914_1914"
 title: "Convenzione n. 168 del 21 giugno 1988 concernente la promozione dell'impiego e la protezione contro la disoccupazione"
 lang: "it"
-version: "2006-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1914_1914_1914/20060518/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1914_1914_1914-20060518-it-pdf-a.pdf"
+version: "2010-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1914_1914_1914/20100830/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1914_1914_1914-20100830-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 21 giugno 19902
 Strumento di ratifica depositato dalla Svizzera il 17 ottobre 1990
 Entrata in vigore per la Svizzera il 17 ottobre 1991
 
-(Stato 25 luglio 2006)
+(Stato 30 agosto 2010)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio di amministrazione dell’Ufficio internazionale
@@ -109,7 +109,8 @@ protezione contro la disoccupazione e la sua politica dell’occupazione. All’
 deve provvedere affinché il suo sistema di protezione contro la disoccupazione e in
 2
 
-Promozione dell’impiego e protezione contro la disoccupazione Convenzione n.168
+Promozione dell’impiego e protezione contro la disoccupazione.
+Conv. n.168
 
 0.822.726.8
 
@@ -167,6 +168,8 @@ b)
 
 aumentare il numero delle persone protette;
 
+Tutela dei lavoratori
+
 c)
 
 aumentare l’ammontare delle indennità;
@@ -174,8 +177,6 @@ aumentare l’ammontare delle indennità;
 d)
 
 ridurre la durata dei termine d’attesa;
-
-Tutela dei lavoratori
 
 e)
 
@@ -215,17 +216,18 @@ segnatamente i servizi dell’impiego, la formazione e l’orientamento professi
 Art. 8
 1. Ogni Membro deve adoperarsi per stabilire, fatte salve la legislazione e la prassi
 nazionali, provvedimenti speciali per promuovere ulteriori possibilità d’impiego e di
-assistenza dell’impiego e facilitare il lavoro produttivo e liberamente scelto di determinate categorie di persone sfavorite che abbiano avuto o possano avere difficoltà
-nel trovare un impiego duraturo, come le donne, i giovani lavoratori, gli andicappati,
+assistenza dell’impiego e facilitare il lavoro produttivo e liberamente scelto di
+determinate categorie di persone sfavorite che abbiano avuto o possano avere difficoltà nel trovare un impiego duraturo, come le donne, i giovani lavoratori, gli andi-
 
 4
 
-Promozione dell’impiego e protezione contro la disoccupazione Convenzione n.168
+Promozione dell’impiego e protezione contro la disoccupazione.
+Conv. n.168
 
 0.822.726.8
 
-i lavoratori anziani, i disoccupati di lunga durata, i lavoratori migranti in situazione
-regolare ed i lavoratori colpiti da cambiamenti strutturali.
+cappati, i lavoratori anziani, i disoccupati di lunga durata, i lavoratori migranti in
+situazione regolare ed i lavoratori colpiti da cambiamenti strutturali.
 2. Ogni Membro deve specificare, nei suoi rapporti giusta l’articolo 22 della Costituzione dell’Organizzazione internazionale del Lavoro8, le categorie di persone a
 favore delle quali s’impegna a promuovere provvedimenti d’occupazione.
 3. Ogni Membro deve adoperarsi per estendere progressivamente la promozione
@@ -237,8 +239,8 @@ raccomandazione sulla valorizzazione delle risorse umane, 1975, ed alla raccoman
 
 III. Eventualità coperte
 Art. 10
-1. Le eventualità coperte devono comprendere, nelle condizioni prescritte, la disoccupazione totale definita come perdita di guadagno dovuta all’impossibilità d’ottenere un impiego adeguato, tenendo debitamente conto delle disposizioni del paragrafo 2 dell’articolo 21, per una persona capace di lavorare, disponibile per il lavoro ed
-effettivamente in cerca d’impiego.
+1. Le eventualità coperte devono comprendere, nelle condizioni prescritte, la disoccupazione totale definita come perdita di guadagno dovuta all’impossibilità d’ottenere un impiego adeguato, tenendo debitamente conto delle disposizioni del paragrafo 2 dell’articolo 21, per una persona capace di lavorare, disponibile per il lavoro
+ed effettivamente in cerca d’impiego.
 2. Ogni Membro deve adoperarsi per estendere la protezione della convenzione,
 nelle condizioni prescritte, alle eventualità seguenti:
 a)
@@ -304,7 +306,8 @@ essere legate ai metodi di protezione.
 
 6
 
-Promozione dell’impiego e protezione contro la disoccupazione Convenzione n.168
+Promozione dell’impiego e protezione contro la disoccupazione.
+Conv. n.168
 
 0.822.726.8
 
@@ -321,7 +324,8 @@ a)
 se sono determinate in rapporto con i contributi versati dalla persona protetta
 o in suo nome o con il suo guadagno anteriore, le indennità devono essere
 fissate al 50 per cento almeno del guadagno anteriore nel limite eventuale di
-massimi d’indennità o di guadagno legati per esempio al salario di un operaio qualificato o al salario medio dei lavoratori nella regione considerata;
+massimi d’indennità o di guadagno legati per esempio al salario di un
+operaio qualificato o al salario medio dei lavoratori nella regione considerata;
 
 b)
 
@@ -402,7 +406,8 @@ provvedimenti specificati nella parte II.
 
 8
 
-Promozione dell’impiego e protezione contro la disoccupazione Convenzione n.168
+Promozione dell’impiego e protezione contro la disoccupazione.
+Conv. n.168
 
 0.822.726.8
 
@@ -509,7 +514,8 @@ paragrafo 1 può essere differita.
 
 10
 
-Promozione dell’impiego e protezione contro la disoccupazione Convenzione n.168
+Promozione dell’impiego e protezione contro la disoccupazione.
+Conv. n.168
 
 0.822.726.8
 
@@ -626,7 +632,8 @@ c)
 
 la legislazione nazionale può prevedere anche la partecipazione di rappresentanti delle autorità pubbliche.
 
-Promozione dell’impiego e protezione contro la disoccupazione Convenzione n.168
+Promozione dell’impiego e protezione contro la disoccupazione.
+Conv. n.168
 
 0.822.726.8
 
@@ -703,15 +710,17 @@ fede.
 
 RS 0.120
 
-Promozione dell’impiego e protezione contro la disoccupazione Convenzione n.168
+Promozione dell’impiego e protezione contro la disoccupazione.
+Conv. n.168
 
 0.822.726.8
 
-Campo d'applicazione il 18 maggio 200611
+Campo d'applicazione il 30 agosto 201011
 Stati partecipanti
 
 Ratifica
 
+Albania*
 Brasile
 Finlandia
 Norvegia
@@ -719,6 +728,7 @@ Romania
 Svezia
 Svizzera
 
+4 agosto
 24 marzo
 19 dicembre
 19 giugno
@@ -726,10 +736,9 @@ Svizzera
 18 dicembre
 17 ottobre
 
-11
-
 Entrata in vigore
 
+2006
 1993
 1990
 1990
@@ -737,6 +746,7 @@ Entrata in vigore
 1990
 1990
 
+4 agosto
 24 marzo
 19 dicembre
 17 ottobre
@@ -744,6 +754,7 @@ Entrata in vigore
 18 dicembre
 17 ottobre
 
+2007
 1994
 1991
 1991
@@ -751,8 +762,19 @@ Entrata in vigore
 1991
 1991
 
-Una versione del campo d'applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+*
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+internazionale del lavoro: http://www.ilo.org/ilolex/french/convdisp1.htm oppure ottenuto
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+11
+
+Completa quelli in RU 1991 1927, 2006 2979 e 2010 4001.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 15
 

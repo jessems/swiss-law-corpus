@@ -4,8 +4,8 @@ sr: "0.822.726.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1914_1914_1914"
 title: "Übereinkommen Nr. 168 vom 21. Juni 1988 über Beschäftigungsförderung und den Schutz gegen Arbeitslosigkeit"
 lang: "de"
-version: "2006-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1914_1914_1914/20060518/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1914_1914_1914-20060518-de-pdf-a.pdf"
+version: "2010-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1914_1914_1914/20100830/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1914_1914_1914-20100830-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19902
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Oktober 1990
 In Kraft getreten für die Schweiz am 17. Oktober 1991
 
-(Stand am 25. Juli 2006)
+(Stand am 30. August 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -84,8 +84,9 @@ hat beschlossen, verschiedene Anträge anzunehmen betreffend Beschäftigungsför
 über die Arbeitslosigkeit, 1934, und
 dabei bestimmt, dass diese Anträge die Form eines internationalen Übereinkommens
 erhalten sollen.
-Die Konferenz nimmt heute, am 21. Juni 1988, das folgende Übereinkommen an, das
-als Übereinkommen über Beschäftigungsförderung und den Schutz gegen Arbeitslosigkeit, 1988, bezeichnet wird.
+Die Konferenz nimmt heute, am 21. Juni 1988, das folgende Übereinkommen an,
+das als Übereinkommen über Beschäftigungsförderung und den Schutz gegen
+Arbeitslosigkeit, 1988, bezeichnet wird.
 
 I. Allgemeine Bestimmungen
 Art. 1
@@ -134,8 +135,6 @@ durch den begrenzten Umfang seines Systems der Sozialen Sicherheit gerechtfertig
 ist, durch eine seiner Ratifikation beigefügte Erklärung die vorübergehenden Ausnahmen für sich in Anspruch nehmen, die in Artikel 10 Absatz 4, Artikel 11 Absatz 3, Artikel 15 Absatz 2, Artikel 18 Absatz 2, Artikel 19 Absatz 4, Artikel 23
 Absatz 2, Artikel 24 Absatz 2 und Artikel 25 Absatz 2 vorgesehen sind. In dieser
 Erklärung sind die Gründe anzugeben, die diese Ausnahmen rechtfertigen.
-3. Jedes Mitglied, das eine Erklärung nach Absatz 1 oder Absatz 2 abgegeben hat,
-hat in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisa-
 
 3
 
@@ -143,7 +142,8 @@ hat in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisa
 
 Arbeitnehmerschutz
 
-tion7 vorzulegenden Berichten über die Durchführung dieses Übereinkommens in
+3. Jedes Mitglied, das eine Erklärung nach Absatz 1 oder Absatz 2 abgegeben hat,
+hat in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation7 vorzulegenden Berichten über die Durchführung dieses Übereinkommens in
 Bezug auf jede von ihm in Anspruch genommene Ausnahme anzugeben,
 a)
 
@@ -707,11 +707,14 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 18. Mai 200611
+Geltungsbereich am 30. August 201011
 Vertragsstaaten
 
 Ratifikation
 
+Inkrafttreten
+
+Albanien*
 Brasilien
 Finnland
 Norwegen
@@ -719,39 +722,39 @@ Rumänien
 Schweden
 Schweiz
 
+4. August
+2006
 24. März
-19. Dezember
+1993
+19. Dezember 1990
 19. Juni
-15. Dezember
-18. Dezember
+1990
+15. Dezember 1992
+18. Dezember 1990
+1990
 17. Oktober
+
+4. August
+2007
+24. März
+1994
+19. Dezember 1991
+17. Oktober
+1991
+15. Dezember 1993
+18. Dezember 1991
+17. Oktober
+1991
+
+*
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: http://www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 11
 
+AS 1991 1928, 2006 2979 und 2010 4001. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+
 16
-
-Inkrafttreten
-
-1993
-1990
-1990
-1992
-1990
-1990
-
-24. März
-19. Dezember
-17. Oktober
-15. Dezember
-18. Dezember
-17. Oktober
-
-1994
-1991
-1991
-1993
-1991
-1991
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
