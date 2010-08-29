@@ -4,8 +4,8 @@ sr: "0.822.726.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1572_1572_1572"
 title: "Convention n<sup>o</sup> 163 du 8 octobre 1987 concernant le bien-être des gens de mer, en mer et dans les ports"
 lang: "fr"
-version: "2005-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1572_1572_1572/20050907/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1572_1572_1572-20050907-fr-pdf-a.pdf"
+version: "2010-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1572_1572_1572/20100830/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1572_1572_1572-20100830-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 21 juin 19891
 Instrument de ratification déposé par la Suisse le 15 novembre 1989
 Entrée en vigueur pour la Suisse le 15 novembre 1990
 
-(Etat le 15 novembre 2005)
+(Etat le 30 août 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -144,10 +144,9 @@ Protection des travailleurs
 
 Art. 11
 Le Directeur général du Bureau international du Travail communiquera au Secrétaire
-général des Nations Unies, aux fins d’enregistrement, conformément à l’article 102
-de la Charte des Nations Unies2, des renseignements complets au sujet de toutes
-ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément
-aux articles précédents.
+général des Nations Unies, aux fins d’enregistrement, conformément à l’art. 102 de
+la Charte des Nations Unies2, des renseignements complets au sujet de toutes ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément aux
+articles précédents.
 Art. 12
 Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application
 de la présente convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la
@@ -158,7 +157,8 @@ totale ou partielle de la présente convention, et à moins que la nouvelle conv
 ne dispose autrement:
 a)
 
-la ratification par un Membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’article 9 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention portant révision soit entrée en vigueur;
+la ratification par un Membre de la nouvelle convention portant révision
+entraînerait de plein droit, nonobstant l’art. 9 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention portant révision soit entrée en vigueur;
 
 b)
 
@@ -183,7 +183,7 @@ RS 0.120
 
 Bien-être des gens de mer, en mer et dans les ports
 
-Champ d’application le 7 septembre 2005
+Champ d’application le 30 août 20103
 Etats parties
 
 Ratification
@@ -195,11 +195,13 @@ Espagne
 Finlande
 France
 Géorgie
+Guatemala
 Hongrie
 Mexique
 Norvège
 République tchèque
 Roumanie
+Russie
 Slovaquie
 Suède
 Suisse
@@ -211,16 +213,16 @@ Suisse
 30 juin
 27 avril
 22 juin
+3 novembre
 14 mars
 5 octobre
 26 novembre
 1er janvier
 11 mars
+18 octobre
 1er janvier
 21 février
 15 novembre
-
-a
 
 Entrée en vigueur
 
@@ -231,11 +233,13 @@ Entrée en vigueur
 1992
 2004
 2004
+2008
 1989
 1990
 1993
 1993 S
 2002
+2006
 1993 S
 1990
 1989
@@ -247,11 +251,13 @@ Entrée en vigueur
 30 juin
 27 avril
 22 juin
+3 novembre
 3 octobre
 5 octobre
 26 novembre
 1er janvier
 11 mars
+18 octobre
 1er janvier
 21 février
 15 novembre
@@ -263,16 +269,26 @@ Entrée en vigueur
 1993
 2005
 2005
+2009
 1990
 1991
 1994
 1993
 2003
+2007
 1993
 1991
 1990
 
+a
+
 La Convention ne s’applique pas aux Iles Féroé et Groenland
+
+3
+
+RO 1990 1576, 2005 5017 et 2010 3999.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 5
 
