@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.50"
 title: "Règlement du centre de formation professionnelle santé-social"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/171458/fr"
+version: "2010-08-30"
+source: "https://www.lexfind.ch/tolv/171459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31039"
 format: "pdf"
 ---
@@ -258,50 +258,19 @@ Art. 21 Absence
 1 La présence régulière aux enseignements théoriques et pratiques ainsi qu’aux stages est obligatoire.
 2 Toute absence doit être annoncée immédiatement à la direction de l’école, et justifiée.
 3 Des absences non justifiées peuvent entraîner des sanctions disciplinaires.
-Art. 22(12) Sanctions disciplinaires
-1 L’étudiante ou l’étudiant qui enfreint les dispositions du présent règlement, ou qui perturbe par son comportement le déroulement normal des cours, travaux cliniques et pratiques,
-ainsi que celui des stages, peut faire l’objet de sanctions énumérées aux alinéas 2 à 5 du présent article :
-2 Sont de la compétence de l’enseignante ou de l’enseignant :
-a) l’avertissement;
-b) le renvoi de la leçon ou de la séance de travail clinique ou pratique.
-3 Sont de la compétence de la direction d’école :
-a) le blâme;
-b) l’exclusion temporaire d’un cours ou le renvoi d’un stage.
-4 Sont de la compétence de la direction du centre :
-a) l’exclusion de l’école de plus de 2 semaines;
-b) l’exclusion d’un cours pour la durée de l’année scolaire, cette exclusion pouvant entraîner l’annulation de la note annuelle et l’obligation de faire un examen d’admission au
-degré supérieur.
-5 Est de la compétence de la conseillère d’Etat ou du conseiller d’Etat chargé du département, le renvoi de plus d’un mois ainsi que le renvoi définitif d’une école ou du centre.
-Droit d’être entendu
-
-6 Dans les cas cités à l’alinéa 3, l’étudiante ou l’étudiant est entendu préalablement par la directrice ou le directeur, le cas échéant par la ou le responsable de filière, dans les cas cités
-aux alinéas 4 et 5, il est entendu préalablement par la directrice ou le directeur du centre.
-Art. 23(12) Voies de recours
-Recours hiérarchique
-
-1 Les décisions d’une direction d’école ou, le cas échéant, d’une responsable ou d’un responsable de filière, peuvent faire l’objet d’un recours adressé par écrit, dans un délai de 30
-jours dès leur communication :
-a) à la conseillère d’Etat ou au conseiller d’Etat chargé du département, contre le refus d’un diplôme ou d’un certificat de fin d’études;
-b) à la direction du centre dans tous les autres cas.
-2 Les décisions de la direction du centre peuvent faire l’objet d’un recours à la conseillère d’Etat ou au conseiller d’Etat chargé du département. Sous réserve des cas de recours au
-Tribunal administratif cités à l’article 24 du présent règlement, les décisions sur recours de la conseillère d’Etat ou du conseiller d’Etat chargé du département sont définitives.
-3 Les notes ainsi que l’évaluation, chiffrée ou non, d’un travail ou d’un stage ne peuvent être revues par l’autorité de recours; une note ne peut pas faire l’objet d’un recours sauf pour
-motif d’illégalité ou d’arbitraire et ce, dans les cas suivants :
-a) non-promotion;
-b) attribution d’une note insuffisante, note annuelle ou note de promotion, reprise ultérieurement comme note de diplôme ou de certificat final. Le délai de recours courant dès la
-
-communication de la note doit être respecté sous peine d’irrecevabilité d’un recours ultérieur.
-Lorsque le recours porte sur le résultat de travaux écrits, les requérantes et requérants peuvent consulter les travaux qui font l’objet du recours.
-4 L’autorité qui a pris la décision doit la reconsidérer, en cas de fait nouveau déterminant, en cas d’erreur manifeste dans l’appréciation d’un fait ou dans l’application d’une prescription
-formelle. Lorsqu’un recours est introduit, cette reconsidération peut intervenir aussi longtemps que l’instruction du recours n’est pas close.
-Art. 24(12) Recours au Tribunal administratif
-1 Le recours au Tribunal administratif est ouvert contre les décisions de la conseillère d’Etat ou du conseiller d’Etat chargé du département portant sur :
-a) l’admission dans une filière de formation;
-b) l’exclusion définitive d’une filière de formation ou du centre;
-c) la promotion à un degré supérieur;
-d) le refus d’un diplôme, d’un certificat;
-la décision relative à un recours concernant le prononcé d’une sanction supérieure à un renvoi de trois jours scolaires ou de stage.
-2 L’article 23, alinéa 3, est applicable.
+Art. 22(21) Comportement des élèves
+1 La direction et le corps enseignant des écoles du centre et la direction du centre attendent des élèves l'observation des lois, des règlements cantonaux, du règlement interne des
+écoles, la ponctualité et le respect d'autrui. Ils doivent pouvoir compter sur la collaboration des parents ou des représentants légaux des élèves mineurs.
+2 Une tenue vestimentaire correcte et adaptée au lieu scolaire est exigée des élèves.
+3 Les élèves qui enfreignent ces règles, soit intentionnellement, soit par négligence, commettent une faute disciplinaire et peuvent faire l'objet d'interventions pédagogiques et/ou d’une
+sanction disciplinaire proportionnées à la gravité de l'infraction, selon les articles 34 à 34D du règlement de l'enseignement secondaire, du 14 octobre 1998.
+4 Une agression contre un membre de la communauté scolaire ou une atteinte à ses biens, commise hors du périmètre de l'établissement scolaire et en dehors d'une activité organisée
+par ou placée sous la responsabilité de l'école ou du centre, peut également fonder une sanction disciplinaire.
+5 Les parents ou les représentants légaux des élèves mineurs sont informés des sanctions prises.
+Art. 23(21) Voies de recours
+1 Les voies de recours sont régies par les articles 29 et 30 du règlement de l'enseignement secondaire, du 14 octobre 1998.
+2 En matière de sanctions, les voies de recours sont régies par l'article 34E du règlement de l'enseignement secondaire, du 14 octobre 1998.
+Art. 24(21)
 Art. 24A(7) Fournitures et matériel scolaires
 Un émolument est perçu en contrepartie de la valeur des fournitures et du matériel scolaires mis à disposition des étudiants. Un dépôt de garantie peut être demandé pour les
 fournitures et le matériel scolaires appartenant à l’école, mis à disposition des étudiants.
@@ -312,6 +281,7 @@ Art. 25 Ouverture des inscriptions
 1 La direction du centre ouvre chaque année une inscription et fait connaître, pour chaque école de niveau tertiaire, le délai d'inscription et le contingent de candidates et candidats qui
 peut être admis en première année d’étude. Les contingents sont déterminés par les directions d’école en fonction des places d’études disponibles et, en particulier, de celles sur les
 lieux de stages.(16)
+
 2 L’ouverture de l’inscription et l’effectif des contingents sont annoncés dans la Feuille d’avis officielle, en principe au mois de février pour des études commençant au début de l’année
 scolaire suivante.(13)
 Art. 26(12) Conditions
@@ -376,7 +346,6 @@ b) le responsable scientifique ou, à défaut, un délégué de la commission co
 c) un maître de formation professionnelle.
 4 Les autres membres sont choisis par le directeur d’école, d’entente avec la direction du centre.
 Art. 32(12) Tâches et attributions
-
 1 La commission d’admission récapitule, en séance plénière, les résultats des épreuves et classe les candidates et candidats.
 2 Elle examine les dossiers des candidates et candidats et les apprécie de façon à pouvoir :
 a) déceler les inaptitudes évidentes en relation avec la profession envisagée;
@@ -399,6 +368,7 @@ Admission différée
 
 Chapitre III Assurances, horaire et vacances
 Art. 35(7) Assurance-accidents
+
 1 Les étudiantes et étudiants sont au bénéfice d’une assurance-accidents complémentaire à la loi sur l'assurance maladie, du 18 mars 1994, couvrant les accidents survenant pendant
 les activités scolaires, à l’école et sur les lieux de stage, ainsi que sur le trajet direct pour se rendre de leur résidence au lieu où elles se déroulent et pour en revenir. La prime annuelle
 est à la charge de l’étudiante et de l'étudiant. (16)
@@ -458,7 +428,6 @@ Art. 45(12) Examinatrices ou examinateurs
 désigné par la direction d’école.
 2 La note d’examen est la moyenne arrondie au demi-point des notes attribuées par l’enseignantes ou l’enseignant et le juré.
 3 Tout examen écrit est évalué par la maîtresse ou le maître responsable de l’enseignement.
-
 Art. 46 Absence au contrôle périodique et aux examens
 1 L’absence à un contrôle périodique ou à un examen est sanctionnée par la note 0, à l’exception de cas de force majeure dûment attesté.
 2 Lorsque le motif d’absence est reconnu valable, l’étudiant est autorisé à rattraper l’épreuve manquée ou à se représenter à l’examen lors de la prochaine session d’examens. (7)
@@ -541,7 +510,6 @@ s’appliquent par analogie aux personnes en formation qui fréquentent des éco
 Art. 59(16) Gratuité de l’enseignement professionnel, taxes
 Sauf dispositions expresses de la loi fédérale sur la formation professionnelle, les dispositions de l’article 49 du présent règlement s’appliquent par analogie aux apprenties et apprentis
 des écoles professionnelles du centre.
-
 Art. 60 Absence aux contrôles périodiques
 1 L’absence à un contrôle périodique est sanctionnée par la note 1, hormis les cas de force majeure dûment attestés.
 2 Lorsque le motif d’absence est reconnu valable, l’apprenti est autorisé à rattraper l’épreuve manquée.
@@ -561,6 +529,7 @@ selon la loi sur la santé, du 7 avril 2006.(17)
 Art. 72(7)
 
 Titre IV Dispositions finales et transitoires
+
 Art. 73 Clause abrogatoire
 Sont abrogés :
 a) le règlement sur les écoles des professions de la santé, du 25 avril 1979;
@@ -639,8 +608,10 @@ R du centre de formation professionnelle santé-social
 03.07.2008
 
 11.11.2008
+30.06.2010
 
 11.11.2008
+30.08.2010
 
 Modifications :
 1. n.t. : 26/5e, chap. II du titre II, 30/1, 40/1 (note), 62
@@ -674,3 +645,4 @@ a. : 18/2 (d. : 18/3-5 >> 18/2-4), 20/3, 26/5g, 49/3
 n.t. : 15;
 a. : 7/2, 17 (sous-notes), 17/3, 17/4, 17/5
 20. n.t. : rectification selon 7C/1, B 2 05 (1/3, 11/1)
+21. n.t. : 22, 23; a. : 24
