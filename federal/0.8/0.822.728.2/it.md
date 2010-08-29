@@ -4,8 +4,8 @@ sr: "0.822.728.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/168"
 title: "Convenzione n. 182 del 17 giugno 1999 concernente il divieto delle forme più manifeste di sfruttamento del fanciullo sul lavoro e l'azione immediata volta alla loro abolizione"
 lang: "it"
-version: "2006-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20060913/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20060913-it-pdf-a.pdf"
+version: "2010-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20100830/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20100830-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,19 +22,19 @@ Approvata dall’Assemblea federale il 9 marzo 2000 2
 Ratificata con strumenti depositati dalla Svizzera il 28 giugno 2000
 Entrata in vigore per la Svizzera il 28 giugno 2001
 
-(Stato 24 ottobre 2006)
+(Stato 30 agosto 2010)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
 lavoro e quivi riunita il 1° giugno 1999 per la sua 87a sessione;
 considerando la necessità di adottare nuovi strumenti volti al divieto e all’abolizione
-delle forme più manifeste di sfruttamento del fanciullo sul lavoro quale priorità nazionale e internazionale, segnatamente della cooperazione e dell’assistenza internazionali, in vista di completare la Convenzione3 e raccomandazione concernenti l’età
-minima di ammissione al lavoro, 1973, che restano tuttora strumenti fondamentali nel
-settore del lavoro dei fanciulli;
+delle forme più manifeste di sfruttamento del fanciullo sul lavoro quale priorità
+nazionale e internazionale, segnatamente della cooperazione e dell’assistenza internazionali, in vista di completare la Convenzione3 e raccomandazione concernenti
+l’età minima di ammissione al lavoro, 1973, che restano tuttora strumenti fondamentali nel settore del lavoro dei fanciulli;
 considerando che l’abolizione effettiva delle forme più manifeste di sfruttamento del
 fanciullo sul lavoro esige un’azione comune immediata, che tenga conto dell’importanza dell’istruzione di base gratuita e della necessità di sottrarre a queste forme di
-lavoro i fanciulli interessati, assicurandone la riabilitazione e l’integrazione
-sociale, pur senza dimenticare i bisogni delle loro famiglie;
+lavoro i fanciulli interessati, assicurandone la riabilitazione e l’integrazione sociale,
+pur senza dimenticare i bisogni delle loro famiglie;
 ricordando la risoluzione relativa all’abolizione del lavoro dei fanciulli adottata nel
 1996 dalla Conferenza internazionale del lavoro in occasione della sua 83a sessione;
 ricordando che il lavoro dei fanciulli è largamente causato dalla povertà e che, a lunga
@@ -72,7 +72,8 @@ avendo deciso di adottare diverse proposte relative al lavoro dei fanciulli, que
 che è elencata al quarto punto dell’ordine del giorno della sessione;
 avendo deciso che queste proposte prenderanno la forma di una Convenzione internazionale,
 addotta addì diciassette giugno millenovecentonovantanove, la Convenzione qui
-appresso, denominata Convenzione concernente le forme più manifeste di sfruttamento del fanciullo sul lavoro, 1999.
+appresso, denominata Convenzione concernente le forme più manifeste di
+sfruttamento del fanciullo sul lavoro, 1999.
 Art. 1
 Ciascun Membro che ratifica la presente Convenzione deve prendere provvedimenti
 immediati ed efficaci per garantire il divieto e l’abolizione delle forme più manifeste
@@ -116,7 +117,7 @@ RS 0.822.713.9
 RS 0.311.371
 
 Divieto delle forme più manifeste di sfruttamento del fanciullo
-sul lavoro e l’azione immediata volta alla loro abolizione - Conv. n. 182
+sul lavoro e l’azione immediata volta alla loro abolizione. Conv. n. 182
 
 0.822.728.2
 
@@ -207,7 +208,7 @@ previste nel presente articolo.
 4
 
 Divieto delle forme più manifeste di sfruttamento del fanciullo
-sul lavoro e l’azione immediata volta alla loro abolizione - Conv. n. 182
+sul lavoro e l’azione immediata volta alla loro abolizione. Conv. n. 182
 
 0.822.728.2
 
@@ -258,11 +259,14 @@ RS 0.120
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 13 settembre 20068
+Campo d'applicazione il 30 agosto 20108
 Stati partecipanti
 
 Ratifica
+Dichiarazione di
+successione (S)
 
+Afghanistan
 Albania
 Algeria
 Angola
@@ -270,6 +274,7 @@ Antigua e Barbuda
 Arabia Saudita
 Argentina
 Armenia
+Australia
 Austria
 Azerbaigian
 Bahamas
@@ -284,6 +289,7 @@ Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile
+Brunei
 Bulgaria
 Burkina Faso
 Burundi
@@ -291,10 +297,179 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina
 Cipro
+
+7 aprile
+2 agosto
+9 febbraio
+13 giugno
+16 settembre
+8 ottobre
+5 febbraio
+2 gennaio
+19 dicembre
+4 dicembre
+30 marzo
+14 giugno
+23 marzo
+12 marzo
+23 ottobre
+31 ottobre
+8 maggio
+6 marzo
+6 novembre
+6 giugno
+5 ottobre
+3 gennaio
+2 febbraio
+9 giugno
+28 luglio
+25 luglio
+11 giugno
+14 marzo
+5 giugno
+6 giugno
+23 ottobre
+19 giugno
+6 novembre
+17 luglio
+8 agosto
+27 novembre
+
+8
+
+6
+
+Entrata in vigore
+
+2010 S
+2001
+2001
+2001
+2002
+2001
+2001
+2006
+2006
+2001
+2004
+2001
+2001
+2001
+2000
+2000
+2002
+2000
+2001
+2003
+2001
+2000
+2000
+2008
+2000
+2001
+2002
+2006
+2002
+2000
+2001
+2001
+2000
+2000
+2002
+2000
+
+7 aprile
+2 agosto
+9 febbraio
+13 giugno
+16 settembre
+8 ottobre
+5 febbraio
+2 gennaio
+19 dicembre
+4 dicembre
+30 marzo
+14 giugno
+23 marzo
+12 marzo
+23 ottobre
+31 ottobre
+8 maggio
+6 marzo
+6 novembre
+6 giugno
+5 ottobre
+3 gennaio
+2 febbraio
+9 giugno
+28 luglio
+25 luglio
+11 giugno
+14 marzo
+5 giugno
+6 giugno
+23 ottobre
+19 giugno
+6 novembre
+17 luglio
+8 agosto
+27 novembre
+
+2011
+2002
+2002
+2002
+2003
+2002
+2002
+2007
+2007
+2002
+2005
+2002
+2002
+2002
+2001
+2001
+2003
+2001
+2002
+2004
+2002
+2001
+2001
+2009
+2001
+2002
+2003
+2007
+2003
+2001
+2002
+2002
+2001
+2001
+2003
+2001
+
+RU 2003 933, 2005 1781, 2006 4209 e 2010 4235.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati
+
+Divieto delle forme più manifeste di sfruttamento del fanciullo
+sul lavoro e l’azione immediata volta alla loro abolizione. Conv. n. 182
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
 Colombia
 Comore
 Congo (Brazzaville)
@@ -304,192 +479,8 @@ Costa Rica
 Côte d'Ivoire
 Croazia
 Danimarcaa
-
-2 agosto
-9 febbraio
-13 giugno
-16 settembre
-8 ottobre
-5 febbraio
-2 gennaio
-4 dicembre
-30 marzo
-14 giugno
-23 marzo
-12 marzo
-23 ottobre
-31 ottobre
-8 maggio
-6 marzo
-6 novembre
-6 giugno
-5 ottobre
-3 gennaio
-2 febbraio
-28 luglio
-25 luglio
-11 giugno
-14 marzo
-5 giugno
-6 giugno
-23 ottobre
-6 novembre
-17 luglio
-8 agosto
-27 novembre
-28 gennaio
-17 marzo
-29 aprile
-20 giugno
-29 marzo
-10 settembre
-7 febbraio
-17 luglio
-14 agosto
-
-8
-
-6
-
-Entrata in vigore
-
-2001
-2001
-2001
-2002
-2001
-2001
-2006
-2001
-2004
-2001
-2001
-2001
-2000
-2000
-2002
-2000
-2001
-2003
-2001
-2000
-2000
-2000
-2001
-2002
-2006
-2002
-2000
-2001
-2000
-2000
-2002
-2000
-2005
-2004
-2002
-2001
-2001
-2001
-2003
-2001
-2000
-
-2 agosto
-9 febbraio
-13 giugno
-16 settembre
-8 ottobre
-5 febbraio
-2 gennaio
-4 dicembre
-30 marzo
-14 giugno
-23 marzo
-12 marzo
-23 ottobre
-31 ottobre
-8 maggio
-6 marzo
-6 novembre
-6 giugno
-5 ottobre
-3 gennaio
-2 febbraio
-28 luglio
-25 luglio
-11 giugno
-14 marzo
-5 giugno
-6 giugno
-23 ottobre
-6 novembre
-17 luglio
-8 agosto
-27 novembre
-28 gennaio
-17 marzo
-29 aprile
-20 giugno
-29 marzo
-10 settembre
-7 febbraio
-17 luglio
-14 agosto
-
-2002
-2002
-2002
-2003
-2002
-2002
-2007
-2002
-2005
-2002
-2002
-2002
-2001
-2001
-2003
-2001
-2002
-2004
-2002
-2001
-2001
-2001
-2002
-2003
-2007
-2003
-2001
-2002
-2001
-2001
-2003
-2001
-2006
-2005
-2003
-2002
-2002
-2002
-2004
-2002
-2001
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
-
-Divieto delle forme più manifeste di sfruttamento del fanciullo
-sul lavoro e l’azione immediata volta alla loro abolizione - Conv. n. 182
-
-Stati partecipanti
-
-Ratifica
-
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -514,28 +505,24 @@ Grenada
 Guatemala
 Guinea
 Guinea equatoriale
+Guinea-Bissau
 Guyana
+Haiti
 Honduras
 Indonesia
 Iran
-Iraq
-Irlanda
-Islanda
-Israele
-Italia
-Kazakstan
-Kenya
-Kirghizistan
-Kuwait
-Laos
-Lesotho
-Lettonia
-Libano
-Liberia
-Libia
-Lituania
 
+28 gennaio
+17 marzo
+29 aprile
+20 giugno
+29 marzo
+10 settembre
+7 febbraio
+17 luglio
+14 agosto
 4 gennaio
+15 novembre
 19 settembre
 6 maggio
 12 ottobre
@@ -560,78 +547,70 @@ Lituania
 11 ottobre
 6 giugno
 13 agosto
+26 agosto
 15 gennaio
+19 luglio
 25 ottobre
 28 marzo
 8 maggio
-9 luglio
-20 dicembre
-29 maggio
-15 marzo
-7 giugno
-26 febbraio
-7 maggio
-11 maggio
-15 agosto
-13 giugno
-14 giugno
-2 giugno
-11 settembre
-2 giugno
-4 ottobre
-29 settembre
 
 0.822.728.2
 
 Entrata in vigore
 
-2001
-2000
-2002
-2000
-2001
-2001
-2003
-2002
-2000
-2000
-2001
-2001
-2001
-2002
-2002
-2000
-2003
-2001
 2005
-2000
-2001
-2003
-2001
-2003
-2001
-2001
-2001
-2000
-2002
-2001
-1999
-2000
-2005
-2000
-2003
-2001
 2004
+2002
+2001
+2001
+2001
+2003
+2001
 2000
+2001
+2000
+2000
+2002
+2000
+2001
+2001
+2003
+2002
+2000
+2000
+2001
+2001
+2001
+2002
+2002
+2000
+2003
+2001
 2005
-2001
-2006
-2001
-2003
 2000
+2001
 2003
+2001
+2003
+2001
+2008
+2001
+2007
+2001
+2000
+2002
 
+28 gennaio
+17 marzo
+29 aprile
+20 giugno
+29 marzo
+10 settembre
+7 febbraio
+17 luglio
+14 agosto
 4 gennaio
+15 novembre
 19 settembre
 6 maggio
 12 ottobre
@@ -656,28 +635,24 @@ Entrata in vigore
 11 ottobre
 6 giugno
 13 agosto
+26 agosto
 15 gennaio
+19 luglio
 25 ottobre
 28 marzo
 8 maggio
-9 luglio
-20 dicembre
-29 maggio
-15 marzo
-7 giugno
-26 febbraio
-7 maggio
-11 maggio
-15 agosto
-13 giugno
-14 giugno
-2 giugno
-11 settembre
-2 giugno
-4 ottobre
-29 settembre
 
+2006
+2005
+2003
 2002
+2002
+2002
+2004
+2002
+2001
+2002
+2001
 2001
 2003
 2001
@@ -702,26 +677,13 @@ Entrata in vigore
 2002
 2004
 2002
+2009
 2002
+2008
 2002
 2001
 2003
-2002
-2000
-2001
-2006
-2001
-2004
-2002
-2005
-2001
-2006
-2002
-2007
-2002
-2004
-2001
-2004
+
 7
 
 0.822.728.2
@@ -731,7 +693,26 @@ Tutela dei lavoratori
 Stati partecipanti
 
 Ratifica
+Dichiarazione di
+successione (S)
 
+Iraq
+Irlanda
+Islanda
+Israele
+Italia
+Kazakstan
+Kenya
+Kirghizistan
+Kiribati
+Kuwait
+Laos
+Lesotho
+Lettonia
+Libano
+Liberia
+Libia
+Lituania
 Lussemburgo
 Macedonia
 Madagascar
@@ -745,6 +726,7 @@ Maurizio
 Messico
 Moldova
 Mongolia
+Montenegro
 Mozambico
 Namibia
 Nepal
@@ -756,6 +738,192 @@ Nuova Zelanda
 Oman
 Paesi Bassi
 Pakistan
+
+9 luglio
+20 dicembre
+29 maggio
+15 marzo
+7 giugno
+26 febbraio
+7 maggio
+11 maggio
+17 giugno
+15 agosto
+13 giugno
+14 giugno
+2 giugno
+11 settembre
+2 giugno
+4 ottobre
+29 settembre
+21 marzo
+30 maggio
+4 ottobre
+19 novembre
+10 novembre
+14 luglio
+15 giugno
+26 gennaio
+3 dicembre
+8 giugno
+30 giugno
+14 giugno
+26 febbraio
+3 giugno
+16 giugno
+15 novembre
+3 gennaio
+6 novembre
+23 ottobre
+2 ottobre
+21 dicembre
+14 giugno
+11 giugno
+14 febbraio
+11 ottobre
+
+8
+
+Entrata in vigore
+
+2001
+1999
+2000
+2005
+2000
+2003
+2001
+2004
+2009
+2000
+2005
+2001
+2006
+2001
+2003
+2000
+2003
+2001
+2002
+2001
+1999
+2000
+2000
+2001
+2001
+2001
+2000
+2000
+2002
+2001
+2006 S
+2003
+2000
+2002
+2000
+2000
+2002
+2000
+2001
+2001
+2002
+2001
+
+9 luglio
+20 dicembre
+29 maggio
+15 marzo
+7 giugno
+26 febbraio
+7 maggio
+11 maggio
+17 giugno
+15 agosto
+13 giugno
+14 giugno
+2 giugno
+11 settembre
+2 giugno
+4 ottobre
+29 settembre
+21 marzo
+30 maggio
+4 ottobre
+19 novembre
+10 novembre
+14 luglio
+15 giugno
+26 gennaio
+3 dicembre
+8 giugno
+30 giugno
+14 giugno
+26 febbraio
+3 giugno
+16 giugno
+15 novembre
+3 gennaio
+6 novembre
+23 ottobre
+2 ottobre
+21 dicembre
+14 giugno
+11 giugno
+14 febbraio
+11 ottobre
+
+2002
+2000
+2001
+2006
+2001
+2004
+2002
+2005
+2010
+2001
+2006
+2002
+2007
+2002
+2004
+2001
+2004
+2002
+2003
+2002
+2000
+2001
+2001
+2002
+2002
+2002
+2001
+2001
+2003
+2002
+2006
+2004
+2001
+2003
+2001
+2001
+2003
+2001
+2002
+2002
+2003
+2002
+
+Divieto delle forme più manifeste di sfruttamento del fanciullo
+sul lavoro e l’azione immediata volta alla loro abolizione. Conv. n. 182
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
 Panama
 Papua Nuova Guinea
 Paraguay
@@ -766,213 +934,16 @@ Qatar
 Regno Unito
 Guerneseyb
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Russia
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
+Samoa
 San Marino
 São Tomé e Príncipe
 Seicelle
-
-21 marzo
-30 maggio
-4 ottobre
-19 novembre
-10 novembre
-14 luglio
-15 giugno
-26 gennaio
-3 dicembre
-8 giugno
-30 giugno
-14 giugno
-26 febbraio
-16 giugno
-15 novembre
-3 gennaio
-6 novembre
-23 ottobre
-2 ottobre
-21 dicembre
-14 giugno
-11 giugno
-14 febbraio
-11 ottobre
-31 ottobre
-2 giugno
-7 marzo
-10 gennaio
-9 agosto
-15 giugno
-30 maggio
-22 marzo
-15 ottobre
-28 giugno
-19 giugno
-15 novembre
-13 dicembre
-23 maggio
-25 marzo
-12 ottobre
-6 dicembre
-4 dicembre
-15 marzo
-4 maggio
-28 settembre
-
-8
-
-Entrata in vigore
-
-2001
-2002
-2001
-1999
-2000
-2000
-2001
-2001
-2001
-2000
-2000
-2002
-2001
-2003
-2000
-2002
-2000
-2000
-2002
-2000
-2001
-2001
-2002
-2001
-2000
-2000
-2001
-2002
-2002
-2000
-2000
-2000
-2001
-2000
-2001
-2000
-2000
-2000
-2003
-2000
-2000
-2001
-2000
-2005
-1999
-
-21 marzo
-30 maggio
-4 ottobre
-19 novembre
-10 novembre
-14 luglio
-15 giugno
-26 gennaio
-3 dicembre
-8 giugno
-30 giugno
-14 giugno
-26 febbraio
-16 giugno
-15 novembre
-3 gennaio
-6 novembre
-23 ottobre
-2 ottobre
-21 dicembre
-14 giugno
-11 giugno
-14 febbraio
-11 ottobre
-31 ottobre
-2 giugno
-7 marzo
-10 gennaio
-9 agosto
-15 giugno
-30 maggio
-22 marzo
-15 ottobre
-28 giugno
-19 giugno
-15 novembre
-13 dicembre
-23 maggio
-25 marzo
-12 ottobre
-6 dicembre
-4 dicembre
-15 marzo
-4 maggio
-19 novembre
-
-2002
-2003
-2002
-2000
-2001
-2001
-2002
-2002
-2002
-2001
-2001
-2003
-2002
-2004
-2001
-2003
-2001
-2001
-2003
-2001
-2002
-2002
-2003
-2002
-2001
-2001
-2002
-2003
-2003
-2001
-2001
-2001
-2001
-2001
-2002
-2001
-2001
-2001
-2004
-2001
-2001
-2002
-2001
-2006
-2000
-
-Divieto delle forme più manifeste di sfruttamento del fanciullo
-sul lavoro e l’azione immediata volta alla loro abolizione - Conv. n. 182
-
-Stati partecipanti
-
-Ratifica
-
 Senegal
 Serbia
 Singapore
@@ -991,20 +962,30 @@ Swaziland
 Tagikistan
 Tanzania
 Thailandia
+Timor-Leste
 Togo
 Trinidad e Tobago
-Tunisia
-Turchia
-Ucraina
-Uganda
-Ungheria
-Uruguay
-Venezuela
-Vietnam
-Yemen
-Zambia
-Zimbabwe
 
+31 ottobre
+2 giugno
+7 marzo
+10 gennaio
+9 agosto
+15 giugno
+30 maggio
+22 marzo
+15 ottobre
+28 giugno
+13 dicembre
+23 maggio
+25 marzo
+12 ottobre
+6 dicembre
+4 dicembre
+30 giugno
+15 marzo
+4 maggio
+28 settembre
 1° giugno
 10 luglio
 14 giugno
@@ -1023,24 +1004,34 @@ Zimbabwe
 8 giugno
 12 settembre
 16 febbraio
+16 giugno
 19 settembre
 23 aprile
-28 febbraio
-2 agosto
-14 dicembre
-21 giugno
-20 aprile
-3 agosto
-8 giugno
-19 dicembre
-15 giugno
-10 dicembre
-11 dicembre
 
 0.822.728.2
 
 Entrata in vigore
 
+2000
+2000
+2001
+2002
+2002
+2000
+2000
+2000
+2001
+2000
+2000
+2000
+2003
+2000
+2000
+2001
+2008
+2000
+2005
+1999
 2000
 2003
 2001
@@ -1059,20 +1050,30 @@ Entrata in vigore
 2005
 2001
 2001
+2009
 2000
 2003
-2000
-2001
-2000
-2001
-2000
-2001
-2005
-2000
-2000
-2001
-2000
 
+31 ottobre
+2 giugno
+7 marzo
+10 gennaio
+9 agosto
+15 giugno
+30 maggio
+22 marzo
+15 ottobre
+28 giugno
+13 dicembre
+23 maggio
+25 marzo
+12 ottobre
+6 dicembre
+4 dicembre
+30 giugno
+15 marzo
+4 maggio
+19 novembre
 1° giugno
 10 luglio
 14 giugno
@@ -1091,20 +1092,30 @@ Entrata in vigore
 8 giugno
 12 settembre
 16 febbraio
+16 giugno
 19 settembre
 23 aprile
-28 febbraio
-2 agosto
-14 dicembre
-21 giugno
-20 aprile
-3 agosto
-8 giugno
-19 dicembre
-15 giugno
-10 dicembre
-11 dicembre
 
+2001
+2001
+2002
+2003
+2003
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2004
+2001
+2001
+2002
+2009
+2001
+2006
+2000
 2001
 2004
 2002
@@ -1123,32 +1134,9 @@ Entrata in vigore
 2006
 2002
 2002
+2010
 2001
 2004
-2001
-2002
-2001
-2002
-2001
-2002
-2006
-2001
-2001
-2002
-2001
-
-Riserve e dichiarazioni, vedi qui appresso.
-Non si applica alle Isole Faeröer né alla Groenlandia.
-b S'applica senza modifiche a Guernesey (ad eccezione di «Bailiwick» di Guernesey, la cui
-autorità si estende alle isole di Aurigny e Sercq).
-*
-a
-
-Riserve e dichiarazioni
-Stati Uniti
-Gli Stati Uniti hanno ratificato la Convenzione (n. 182) concernente le forme più
-manifeste di sfruttamento del fanciullo sul lavoro, 1999, formulando le considerazioni
-(understandings) seguenti:
 
 9
 
@@ -1156,6 +1144,98 @@ manifeste di sfruttamento del fanciullo sul lavoro, 1999, formulando le consider
 
 Tutela dei lavoratori
 
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Tunisia
+Turchia
+Ucraina
+Uganda
+Ungheria
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+
+28 febbraio
+2 agosto
+14 dicembre
+21 giugno
+20 aprile
+3 agosto
+24 giugno
+28 agosto
+8 giugno
+19 dicembre
+15 giugno
+10 dicembre
+11 dicembre
+
+*
+a
+b
+
+Entrata in vigore
+
+2000
+2001
+2000
+2001
+2000
+2001
+2008
+2006
+2005
+2000
+2000
+2001
+2000
+
+28 febbraio
+2 agosto
+14 dicembre
+21 giugno
+20 aprile
+3 agosto
+24 giugno
+28 agosto
+8 giugno
+19 dicembre
+15 giugno
+10 dicembre
+11 dicembre
+
+2001
+2002
+2001
+2002
+2001
+2002
+2009
+2007
+2006
+2001
+2001
+2002
+2001
+
+Comunicazione, vedi qui appresso.
+Non si applica alle Isole Faeröer né alla Groenlandia.
+S’applica senza modifiche a Guernesey (ad eccezione di «Bailiwick» di Guernesey, la cui
+autorità si estende alle isole di Aurigny e Sercq).
+
+Comunicazione
+Stati Uniti
+Gli Stati Uniti hanno ratificato la Convenzione (n. 182) concernente le forme più
+manifeste di sfruttamento del fanciullo sul lavoro, 1999, formulando le considerazioni
+(understandings) seguenti:
 1)
 
 Fanciulli che lavorano nelle aziende agricole: gli Stati Uniti considerano che
@@ -1177,7 +1257,14 @@ lavoro ha indirizzato al Governo degli Stati Uniti una comunicazione datata
 9 febbraio 2000, del tenore seguente:
 Ho preso nota che lo strumento indica che l’autorizzazione della ratifica è
 subordinata a due considerazioni che espongono l’interpretazione del
-Governo in merito a talune disposizioni della Convenzione. In quanto depositario ho l’autorità di accettare la ratifica in queste circostanze, nella misura
+Governo in merito a talune disposizioni della Convenzione. In quanto depo10
+
+Divieto delle forme più manifeste di sfruttamento del fanciullo
+sul lavoro e l’azione immediata volta alla loro abolizione. Conv. n. 182
+
+0.822.728.2
+
+sitario ho l’autorità di accettare la ratifica in queste circostanze, nella misura
 in cui tali considerazioni chiarificano o precisano il senso della Convenzione
 in merito alla legislazione o alla pratica nazionali o si riferiscono a una questione accessoria che concerne l’applicazione della Convenzione a livello
 nazionale, e non hanno l’obiettivo di apportare una riserva che modifica o
@@ -1198,6 +1285,13 @@ circostanze può essere realizzato l’obiettivo della prima considerazione.
 Di conseguenza concludo che il Governo degli Stati Uniti non ha l’intenzione
 di vincolare la sua ratifica della Convenzione concernente le forme più
 manifeste di sfruttamento del fanciullo sul lavoro, 1999, a nessuna riserva e
-ritengo avere l’autorità necessaria per registrare il strumento di ratifica summenzionato.
+ritengo avere l’autorità necessaria per registrare il strumento di ratifica
+summenzionato.
 
-10
+11
+
+0.822.728.2
+
+12
+
+Tutela dei lavoratori
