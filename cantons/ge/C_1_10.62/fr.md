@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.62"
 title: "Règlement de l’école des arts décoratifs"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170765/fr"
+version: "2010-08-30"
+source: "https://www.lexfind.ch/tolv/170766/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30981"
 format: "pdf"
 ---
@@ -84,8 +84,8 @@ dispositions en matière d’évaluation de travaux et d’examens demeurent ré
 2 (4)
 3 Pour l’école d’arts appliqués, la participation des élèves et de leurs parents est assurée conformément aux articles 10 et 11 du règlement de l’enseignement secondaire, du 14 octobre
 1998.
-Art. 13 Devoirs relatifs au comportement des étudiants et élèves en général
-Les règles générales concernant la discipline et la fréquentation des études est définies par le règlement de l’enseignement secondaire, du 14 octobre 1998.
+Art. 13(7) Devoirs relatifs au comportement des étudiants et élèves en général
+Les règles générales concernant la discipline et la fréquentation des études sont définies par le règlement de l'enseignement secondaire, du 14 octobre 1998.
 
 Chapitre VI Coordination interne et externe
 [Art. 14, 15, 16, 17] (4)
@@ -237,24 +237,9 @@ département détermine dans quelle mesure une indemnité spéciale peut lui êt
 Chapitre XII Voies de droit
 Art. 40(4)
 Art. 41(1)
-Art. 42 Ecole d’arts appliqués – Recours au chef du département
-1 L’échec au certificat fédéral de capacité ainsi que l’échec au certificat de maturité professionnelle peuvent faire l’objet d’un recours auprès de la conseillère ou du conseiller d’Etat
-chargé du département dans les limites de l’article 43 du présent règlement.
-2 Le délai de recours est de 30 jours dès la communication de la décision attaquée.
-3 La décision de la conseillère ou du conseiller d’Etat chargé du département peut faire l’objet d’un recours au Tribunal administratif dans les 30 jours dès sa communication dans les
-limites de l’article 43 du présent règlement.
-Recours hiérarchique
-
-4 Sous réserve de l’alinéa 1 du présent article et des dispositions particulières relatives aux sanctions disciplinaires prévues dans le règlement de l’enseignement secondaire, du 14
-octobre 1998, et dans la loi fédérale, et dans les limites de l’article 43 du présent règlement, toute décision de l’école peut faire l’objet d’un recours adressé par écrit à l’instance
-supérieure dans un délai de 30 jours à compter de sa communication.
-Art. 43 Ecole d’arts appliqués – Contrôle des notes scolaires
-1 Une note scolaire ou d’examen(s) ne peut être revue qu’à l’occasion :
-a) d’une non-promotion;
-b) d’un refus de certificat ou diplôme de fin d’études;
-c) de l’attribution d’une note finale de discipline insuffisante, reprise ultérieurement comme note de discipline d’examen de fin d’apprentissage ou de maturité professionnelle;
-d) de l’échec au certificat fédéral de capacité ou à la maturité professionnelle.
-2 Dans ces cas, le recours ne peut toutefois être formé que pour violation du droit. L’établissement arbitraire d’un point de fait est assimilé à la violation du droit.
+Art. 42(7) Ecoles d'arts appliqués – Voies de recours
+Les voies de recours sont régies par les articles 29 et 30 du règlement de l'enseignement secondaire, du 14 octobre 1998.
+Art. 43(7)
 
 Chapitre XIII Dispositions diverses, transitoires et finales
 Art. 44 Règlement interne de l’école des arts décoratifs
@@ -289,6 +274,7 @@ Entrée en vigueur
 02.11.2005
 17.03.2008
 18.05.2010
+30.06.2010
 
 25.05.2000
 26.06.2003
@@ -296,6 +282,7 @@ Entrée en vigueur
 15.10.2005
 01.04.2008
 18.05.2010
+30.08.2010
 
 Modifications :
 1. n.t. : 40; a. : 41
@@ -304,3 +291,4 @@ Modifications :
 4. a. : chap. II, 3-8, 12/2, 14-17, 39/3, 40
 5. n.t. : 2°cons., 6°cons.
 6. n.t. : rectification selon 7C/1, B 2 05 (11/2)
+7. n.t. : 13, 42; a. : 43
