@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.74"
 title: "Règlement relatif à la maturité professionnelle"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176901/fr"
+version: "2010-08-30"
+source: "https://www.lexfind.ch/tolv/176902/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31551"
 format: "pdf"
 ---
@@ -286,25 +286,10 @@ L’obtention du certificat fédéral de maturité professionnelle post-diplôme
 a) réussite du diplôme commercial permettant l’accès à la maturité professionnelle commerciale post-diplôme;
 b) une note finale de travail de maturité égale ou supérieure à 4,0.
 
-Chapitre V Demande de réexamen, réclamation et recours
-Art. 32(6) Recours hiérarchique
-1 Conformément à l’article 29 du règlement de l’enseignement secondaire, les décisions d’une direction d’établissement peuvent faire l’objet d’un recours adressé par écrit, dans un
-délai de 30 jours dès leur communication :
-a) au conseiller ou à la conseillère d’Etat chargé ou chargée du département, contre le refus du certificat de maturité professionnelle;
-b) à la direction générale de l’enseignement secondaire postobligatoire dans tous les autres cas.
-2 Toute décision de la direction générale de l’enseignement secondaire postobligatoire peut faire l’objet d’un recours au conseiller ou à la conseillère d’Etat chargé ou chargée du
-département qui statue définitivement, sauf dans les cas qui peuvent faire l’objet d’un recours au Tribunal administratif, conformément à l’article 33 du présent règlement.
-3 Les notes scolaires ainsi que l’évaluation, chiffrée ou non, d’un travail ou d’un stage ne peuvent être revues par l’autorité de recours. Elles ne peuvent pas faire l’objet d’un recours
-sauf pour motif d’illégalité ou d’arbitraire dans les cas énumérés à l’article 29, alinéa 3, du règlement de l’enseignement secondaire.
-4 L'autorité qui a pris la décision doit la reconsidérer, en cas de fait nouveau déterminant, en cas d'erreur manifeste dans l'appréciation d'un fait ou dans l'application d'une prescription
-formelle. Lorsqu'un recours est introduit, cette reconsidération peut intervenir aussi longtemps que l'instruction du recours n'est pas close.
-Art. 33(6) Recours au Tribunal administratif
-1 Le recours au Tribunal administratif est ouvert contre les décisions du conseiller ou de la conseillère d'Etat chargé ou chargée du département portant sur :
-a) l'admission dans la filière de maturité professionnelle;
-b) l'exclusion définitive de la filière de maturité professionnelle;
-c) le refus du certificat de maturité professionnelle;
-d) la décision relative à un recours concernant le prononcé d’une sanction supérieure à un renvoi de trois jours de stage.
-2 L'article 32, alinéa 3, est applicable.
+Chapitre V(9) Recours
+Art. 32(9) Voies de recours
+Les voies de recours sont régies par les articles 29 et 30 du règlement de l'enseignement secondaire, du 14 octobre 1998.
+Art. 33(9)
 
 Chapitre VI Autorités d’exécution et consultation
 Art. 34(5) Autorités d’exécution
@@ -351,6 +336,7 @@ a. : 8A (d. : 8B >> 8A), 25A, 26A
 7. n. : (d. : 24/d-e >> 24/e-f) 24/d;
 n.t. : 1/1, 1/2c, 1/2d, 7/1, 7/3, 8/1, 10A/c, 10A/e, 10A/f, 11, 12/3, 26, 35, 36
 8. n.t. : rectification selon 7C/1, B 2 05 (1/1, 7/1)
+9. n.t. : chap. V, 32; a. :33
 
 25.10.1995 02.11.1995
 
@@ -362,3 +348,4 @@ n.t. : 1/1, 1/2c, 1/2d, 7/1, 7/3, 8/1, 10A/c, 10A/e, 10A/f, 11, 12/3, 26, 35, 36
 
 15.09.2008 23.09.2008
 18.05.2010 18.05.2010
+30.06.2010 30.08.2010
