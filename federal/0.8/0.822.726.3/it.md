@@ -4,8 +4,8 @@ sr: "0.822.726.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1572_1572_1572"
 title: "Convenzione n. 163 dell'8 ottobre 1987 relativa al miglioramento delle condizioni di vita della gente di mare, in mare e nei porti"
 lang: "it"
-version: "2005-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1572_1572_1572/20050907/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1572_1572_1572-20050907-it-pdf-a.pdf"
+version: "2010-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1572_1572_1572/20100830/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1572_1572_1572-20100830-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 21 giugno 19892
 Ratificata dalla Svizzera con strumento depositato il 15 novembre 1989
 Entrata in vigore per la Svizzera il 15 novembre 1990
 
-(Stato 15 novembre 2005)
+(Stato 30 agosto 2010)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale
@@ -103,7 +103,7 @@ assicurare la cooperazione tra le parti impegnate ed interessate nella promozion
 e nei porti.
 
 Miglioramento delle condizioni di vita della gente di mare,
-in mare e nei porti - Convenzione n.163
+in mare e nei porti. Conv. n.163
 
 0.822.726.3
 
@@ -119,8 +119,8 @@ la data di registrazione della sua ratifica.
 Art. 9
 1. Ogni membro che abbia ratificato la presente Convenzione potrà denunciarla allo
 scadere di un periodo di dieci anni dopo la data di entrata in vigore iniziale della
-medesima, mediante un atto comunicato al Direttore generale dell’Ufficio internazionale del Lavoro e da esso registrato. La denuncia avrà effetto un anno dopo la sua
-registrazione.
+medesima, mediante un atto comunicato al Direttore generale dell’Ufficio internazionale del Lavoro e da esso registrato. La denuncia avrà effetto un anno dopo la
+sua registrazione.
 2. Ogni Membro che abbia ratificato la presente Convenzione e che, entro il termine
 di un anno dopo lo scadere del periodo di dieci anni di cui al paragrafo precedente,
 non si avvalga della facoltà di denuncia prevista dal presente articolo sarà vincolato
@@ -159,7 +159,8 @@ revisione totale o parziale della presente Convenzione ed a meno che la nuova
 Convenzione non disponga altrimenti:
 a)
 
-la ratifica, da parte di un Membro, della nuova Convenzione riveduta comporterebbe di diritto, nonostante l’articolo 9 qui innanzi, la denuncia immediata della presente Convenzione, fermo stante che la nuova Convenzione riveduta sia entrata in vigore;
+la ratifica, da parte di un Membro, della nuova Convenzione riveduta comporterebbe di diritto, nonostante l’articolo 9 qui innanzi, la denuncia immediata della presente Convenzione, fermo stante che la nuova Convenzione
+riveduta sia entrata in vigore;
 
 b)
 
@@ -178,23 +179,27 @@ Le versioni in lingua francese e inglese della presente Convenzione fanno ugualm
 0.822.726.3
 
 Miglioramento delle condizioni di vita della gente di mare,
-in mare e nei porti - Convenzione n.163
+in mare e nei porti. Conv. n.163
 
-Campo d'applicazione il 7 settembre 2005
+Campo d'applicazione il 30 agosto 20104
 Stati partecipanti
 
 Ratifica
+Dichiarazione di
+successione (S)
 
 Brasile
 Bulgaria
+Ceca, Repubblica
 Danimarcaa
 Finlandia
 Francia
 Georgia
+Guatemala
 Messico
 Norvegia
-Repubblica Ceca
 Romania
+Russia
 Slovacchia
 Spagna
 Svezia
@@ -203,34 +208,36 @@ Ungheria
 
 4 marzo
 1° marzo
+1° gennaio
 16 settembre
 30 giugno
 27 aprile
 22 giugno
+3 novembre
 5 ottobre
 26 novembre
-1° gennaio
 11 marzo
+18 ottobre
 1° gennaio
 3 ottobre
 21 febbraio
 15 novembre
 14 marzo
 
-a
-
 Entrata in vigore
 
 1997
 2004
+1993 S
 1993
 1992
 2004
 2004
+2008
 1990
 1993
-1993 S
 2002
+2006
 1993 S
 1989
 1990
@@ -239,37 +246,49 @@ Entrata in vigore
 
 4 marzo
 1° marzo
+1° gennaio
 16 settembre
 30 giugno
 27 aprile
 22 giugno
+3 novembre
 5 ottobre
 26 novembre
-1° gennaio
 11 marzo
+18 ottobre
 1° gennaio
 3 ottobre
 21 febbraio
 15 novembre
 3 ottobre
 
+a
+
+La Conv. non s’applica né alle Isole Faeröer, né alla Groenlandia.
+
+4
+
+RU 1990 1576, 2005 5017 e 2010 3999.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 1998
 2005
+1993
 1994
 1993
 2005
 2005
+2009
 1991
 1994
-1993
 2003
+2007
 1993
 1990
 1991
 1990
 1990
-
-La Conv. non s'applica né alle Isole Faeröer, né alla Groenlandia.
 
 5
 
