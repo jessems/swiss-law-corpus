@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.53"
 title: "Règlement du centre d’enseignement professionnel technique et artisanal"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172232/fr"
+version: "2010-08-30"
+source: "https://www.lexfind.ch/tolv/172233/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31124"
 format: "pdf"
 ---
@@ -283,45 +283,22 @@ duale.
 5 En cas d’absence justifiée le jour fixé pour une épreuve, l’élève doit, dans le plus bref délai demander à subir une épreuve de remplacement.
 6 Un travail non exécuté, non remis à temps, sans excuse valable, reçoit la note minimale.
 7 Des sanctions disciplinaires sont prises dans le cas d’absences non excusées ou dont le motif n’est pas reconnu valable.
-Art. 34 Sanctions disciplinaires
-1 Les sanctions disciplinaires sont énumérées de façon exhaustive aux articles 19 et 20 du règlement de l’enseignement secondaire, ainsi qu’à l’article 71 de la loi fédérale.
-2 Demeurent réservées les compétences du département selon l’article 155 de la loi sur la formation professionnelle.
-3 Sont de la compétence du maître :
+Art. 34(7) Interventions pédagogiques et sanctions disciplinaires
+1 Les interventions pédagogiques et les sanctions disciplinaires sont énumérées de façon exhaustive aux articles 34 à 34D du règlement de l'enseignement secondaire, du 14 octobre
+1998.
+2 Les parents ou les responsables légaux des élèves mineurs sont informés des sanctions prises.
 
-a) l’avertissement;
-b) la diminution de la note de conduite;
-c) un travail de punition;
-d) le renvoi de la leçon;
-e) une retenue en classe.
-4 Sont de la compétence de la direction, le renvoi jusqu’à 2 semaines.
-5 Le répondant et l’employeur, de même que l’office, sont informés dans les cas jugés graves par l’autorité compétente.
-Art. 35 Dégâts aux locaux et au matériel
-1 Les élèves sont tenus de respecter le bâtiment, le mobilier et le matériel de l’école.
-2 En cas de dégâts volontaires au bâtiment, au mobilier ou au matériel de l’école, les élèves fautifs sont punis; les apprentis, leurs parents ou leur répondant peuvent être appelés à
-supporter les frais de réparation ou de remplacement.
-3 En outre, les auteurs de dégâts volontaires sont passibles d’amendes proportionnées à l’importance de la faute commise conformément à l’article 71 de la loi fédérale pour les
-apprentis en formation duale et conformément à l’article 15A de la loi sur l’instruction publique pour les autres élèves.
+3 L'employeur de même que l'office pour l'orientation, la formation professionnelle et continue sont informés dans les cas jugés graves par l'autorité compétente.
+Art. 35(7) Dégâts aux lieux, aux locaux et au matériel
+En cas de violation intentionnelle ou par négligence des règles et usages en matière de respect des lieux, du bâtiment, du mobilier et du matériel du centre, les élèves peuvent faire
+l'objet d'interventions pédagogiques et/ou d'une sanction disciplinaire selon la gravité de la faute et sont tenus de supporter les frais de réparation ou de remplacement. Le cas échéant,
+leurs parents ou leurs représentants légaux sont tenus de la réparation.
 
 Chapitre XIII Voies de droit des élèves
-Art. 36 Recours en cas d’échec au certificat fédéral de capacité
-1 L’office décerne le certificat fédéral de capacité à tous les apprentis qui remplissent les conditions d’obtention.
-2 En cas d’échec, l’apprenti peut déposer un recours motivé auprès du conseiller ou de la conseillère d’Etat chargé du département dans les 30 jours dès sa communication.
-3 Si l’échec est confirmé par le département, l’apprenti peut recourir auprès du Tribunal administratif dans les 30 jours.
-Art. 37 Recours en cas d’échec au diplôme de technicien ET
-1 En cas d’échec au diplôme de technicien ET, l’élève peut déposer un recours motivé auprès du conseiller ou de la conseillère d’Etat chargé du département dans les 30 jours dès sa
-communication.
-2 Si l’échec est confirmé par le département, l’élève peut recourir auprès du Tribunal administratif dans les 30 jours.
-Art. 38 Recours hiérarchique
-Sous réserve de l’article 37 du présent règlement, toute décision du centre peut faire l’objet d’un recours adressé par écrit à l’instance supérieure dans un délai de 30 jours à compter de
-sa communication.
-Art. 39 Contrôle des notes
-1 Une note scolaire ou d’examen(s) ne peut être revue qu’à l’occasion :
-a) d’une non-promotion;
-b) de l’attribution d’une note finale de discipline insuffisante, reprise ultérieurement comme note de discipline d’examen de fin d’apprentissage;
-c) d’un échec à un certificat ou à un diplôme.
-Seule la violation d’une prescription formelle de la loi ou d’un règlement peut être invoquée.
-2 Demeurent réservées les dispositions particulières relatives aux sanctions disciplinaires prévues dans le règlement de l’enseignement secondaire ainsi que celles qui figurent dans la
-loi fédérale.
+Art. 36(7) Voies de recours
+1 Les voies de recours sont régies par les articles 29 et 30 du règlement de l'enseignement secondaire, du 14 octobre 1998.
+2 En matière de sanctions, les voies de recours sont régies par l'article 34E du règlement de l'enseignement secondaire, du 14 octobre 1998.
+[Art. 37, 38, 39] (7)
 
 Chapitre XIV Dispositions finales et transitoires(3)
 Art. 40 Dispositions internes
@@ -368,6 +345,7 @@ Entrée en vigueur
 17.03.2008
 11.11.2008
 18.05.2010
+30.06.2010
 
 26.06.2003
 26.05.2005
@@ -375,6 +353,7 @@ Entrée en vigueur
 01.04.2008
 11.11.2008
 18.05.2010
+30.08.2010
 
 Modifications :
 1. n.t. : 7°cons., 1/1, 3/4, 13/2-4
@@ -383,3 +362,4 @@ Modifications :
 4. n.t. : 1°cons., 2°cons., 6°cons.
 5. n.t. : rectification selon 7C/1, B 2 05 (3/3)
 6. n.t. : rectification selon 7C/1, B 2 05 (13/2, 43/1, 43/2)
+7. n.t. : 34, 35, 36; a. : 37, 38, 39
