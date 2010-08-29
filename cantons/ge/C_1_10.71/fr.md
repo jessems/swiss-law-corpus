@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.71"
 title: "Règlement relatif à la formation gymnasiale au collège de Genève"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175823/fr"
+version: "2010-08-30"
+source: "https://www.lexfind.ch/tolv/175826/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31457"
 format: "pdf"
 ---
@@ -151,20 +151,13 @@ Art. 22 Travail de maturité
 commentaire rédigé et d’une présentation orale.
 2 Dans le cas d'un travail d'équipe, la note de chaque élève rend compte de son apport personnel. (4)
 3 Le titre et la notedu travail figurent sur le certificat de maturité. (4)
-Art. 22A(4) Fraude ou plagiat dans le cadre du travail de maturité
-1 Suivant la gravité de la faute commise par l'élève, les mesures et sanctions suivantes peuvent être décidées :
-a) par la direction de l'établissement :
-1° annuler le travail de maturité;
-2° imposer un nouveau travail de maturité pour autant que les circonstances aggravantes de la lettre b ci-dessous ne soient pas remplies. Ce nouveau travail se réalise selon
-le calendrier de la volée suivante. L'élève, après avoir rendu et soutenu le nouveau travail obtient, en cas de réussite, le certificat de maturité au plus tôt au mois de janvier
-qui suit ses examens de maturité;
-b) par la conseillère ou le conseiller d’Etat chargé du département :
-– exclure l’élève du collège de Genève. Cette sanction ne peut être prononcée qu’en cas de faute grave répétée, en particulier de volonté avérée de tromper. Elle doit être
-précédée d’un avertissement écrit de la direction attirant clairement l’attention de l’élève, et, s’il est mineur, de ses parents, sur la menace d’exclusion du collège de Genève
-en cas de nouveau plagiat ou fraude.
-2 Les faits qui fondent une mesure ou une sanction doivent être établis par la direction d'établissement conformément aux articles 18 et suivants de la loi sur la procédure
-administrative.
-3 Les dispositions de l'article 33 du règlement de l’enseignement secondaire demeurent réservées.
+Art. 22A(6) Fraude ou plagiat dans le cadre du travail de maturité
+1 En cas de fraude ou de plagiat, la direction de l'établissement peut prendre les mesures et sanctions suivantes :
+a) annuler le travail de maturité;
+b) imposer un nouveau travail. Ce nouveau travail se réalise selon le calendrier de la volée suivante. Après avoir rendu et soutenu le nouveau travail et en cas de réussite, l'élève
+obtient le certificat de maturité au plus tôt au mois de janvier qui suit ses examens de maturité.
+2 Selon la gravité de la faute commise, l'élève peut faire en outre l'objet de sanctions disciplinaires. Les dispositions des articles 34B à 34D du règlement de l'enseignement secondaire,
+du 14 octobre 1998, sont applicables.
 Art. 23 Notes d’examen
 1 Les notes des maîtres et du juré sont établies à la demie, conformément à l’échelle de notes définie dans le règlement de l’enseignement secondaire.
 2 La note d’un examen écrit ou oral est la moyenne arithmétique, établie au dixième, des notes du maître et du juré.
@@ -179,16 +172,19 @@ b) en sciences expérimentales, sur la base des résultats de la deuxième anné
 collège de Genève;
 c) en sciences humaines, sur la base des résultats de la dernière année d’enseignement de chaque discipline, selon une pondération définie dans le règlement interne du collège
 de Genève;
-
 d) dans les autres disciplines de maturité, sur la base des résultats de la dernière année enseignée.
 3 La moyenne générale est la moyenne arithmétique, établie au dixième, des notes des neuf disciplines de maturité définies à l’article 14.
 Art. 25 Critères de réussite
 1 Les critères de réussite sont définis à l’article 16 de l’ordonnance/règlement sur la maturité gymnasiale.
 2 Le certificat est obtenu si pour l'ensemble des 14 notes de maturité :
+
 a) le double de la somme de tous les écarts vers le bas par rapport à la note 4 n'est pas supérieur à la somme simple de tous les écarts vers le haut par rapport à cette même
 note;
 b) 4 notes au plus sont inférieures à 4;
 c) un total minimal de 16 est obtenu pour les disciplines suivantes : français, langue 2, mathématiques et option spécifique. (4)
+3 Le certificat de maturité gymnasiale est délivré avec mention si la moyenne générale est égale ou supérieure à 5,0.
+4 Le candidat auquel le certificat a été refusé en application du présent règlement a le droit de se présenter une seconde fois à condition qu’il refasse l’année terminale avec toutes ses
+exigences.
 Art. 26(2) Attribution du certificat de maturité gymnasiale
 1 La directrice ou le directeur, sur proposition de la conférence de maturité siégeant à huis clos, décide de l'attribution des certificats.
 2 Font partie de droit de la conférence de maturité les maîtresses et les maîtres qui ont attribué au moins une note prise en compte pour l'obtention du certificat, ainsi que la maîtresse
@@ -244,8 +240,10 @@ Entrée en vigueur
 23.09.2008
 
 18.05.2010
+30.06.2010
 
 18.05.2010
+30.08.2010
 
 Modifications :
 1. n.t. : 2/3
@@ -255,3 +253,4 @@ Modifications :
 n.t. : 3/2, 3/4, 3/5, 6, 14 (note), 14/1, 22/2, 25/2, 28/g, 28/h;
 a. : 22A (d. : 22B >> 22A)
 5. n.t. : rectification selon 7C/1, B 2 05 (6)
+6. n.t. : 22A
