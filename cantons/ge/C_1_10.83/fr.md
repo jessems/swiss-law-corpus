@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.83"
 title: "Règlement relatif à l’enseignement privé"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/175476/fr"
+version: "2010-08-30"
+source: "https://www.lexfind.ch/tolv/175477/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31429"
 format: "pdf"
 ---
@@ -177,7 +177,7 @@ déterminé.
 Art. 15 Enseignement obligatoire en milieu privé
 1 L’enseignement en milieu privé est soumis à certaines dispositions :
 a) du règlement de l’enseignement primaire, du 7 juillet 1993;
-b) du règlement du cycle d’orientation, du 10 octobre 2001.
+b) des règlements du cycle d'orientation. (3)
 Enseignement en école privée
 
 2 Les écoles privées au sens de l’article 1 du présent règlement, recevant des élèves en âge de scolarité obligatoire, sont tenues d’annoncer sans délai au département l’arrivée et le
@@ -215,10 +215,13 @@ Entrée en vigueur
 
 10.03.2010
 18.05.2010
+09.06.2010
 
 01.06.2010
 18.05.2010
+30.08.2010
 
 Modifications :
 1. n. : 13/3
 2. n.t. : rectification selon 7C/1, B 2 05 (1/5, 13/1a)
+3. n.t. : 15/1b
