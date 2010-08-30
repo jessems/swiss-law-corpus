@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174664/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/174665/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -137,7 +137,6 @@ c) prestation de serment des députés;
 d) élection du bureau;
 e) prestation de serment du doyen d’âge.
 Art. 19 Séance d’installation du Conseil d’Etat
-
 1 L’ordre du jour de la séance d’installation du Conseil d’Etat à Saint-Pierre est le suivant :
 a) exhortation;
 b) appel nominal des députés;
@@ -288,9 +287,9 @@ Chapitre IX(26) Fonctionnement du Grand Conseil
 Art. 40(26) Fonctionnement du Grand Conseil
 1 Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit. (76) Le personnel du Grand Conseil est rattaché
 hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est
-appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre
-1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973. L’acte formel
-de nomination du personnel est effectué par le Conseil d’Etat.(39)
+appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics
+médicaux (89), du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements
+hospitaliers(89), du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat. (39)
 Budget
 
 2 Les moyens nécessaires au fonctionnement du Grand Conseil et de son secrétariat général font l'objet d'une inscription annuelle au budget de l'Etat, votée par le Grand Conseil, dans
@@ -1906,6 +1905,7 @@ a. : 2/n, 49/b, 87, 95/1b 8°, chap. XIV du titre III, 175, 180/1b, 182/1a, sect
 a. : 139
 88. n. : (d. : 97/4 >> 97/5) 97/4;
 n.t. : 95/3, 97/3
+89. n.t. : rectification selon 7C/1, B 2 05 (40/1)
 
 14.06.2007 28.08.2007
 
@@ -1930,3 +1930,4 @@ n.t. : 95/3, 97/3
 22.01.2009 31.10.2009
 17.12.2009 16.02.2010
 19.03.2010 18.05.2010
+31.08.2010 31.08.2010
