@@ -1,18 +1,18 @@
 ---
 jurisdiction: "GE"
 number: "B 5 15.01"
-title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers"
+title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2010-08-05"
-source: "https://www.lexfind.ch/tolv/171017/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/171018/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
 
 Règlement d’application de la loi concernant le
 traitement et les diverses prestations alloués aux
-membres du personnel de l’Etat et des
-établissements hospitaliers
+membres du personnel de l’Etat, du pouvoir
+judiciaire et des établissements hospitaliers(30)
 (RTrait)
 
 B 5 15.01
@@ -21,13 +21,14 @@ Tableau historique
 du 17 octobre 1979
 (Entrée en vigueur : 1 er janvier 1980)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu les titres I et II de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu les titres I et II de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers (30),
+du 21 décembre 1973,
 arrête :
 Art. 1 Champ d’application
-Sous réserve des dispositions particulières prévues expressément à l’article 1 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat
-et des établissements hospitaliers, du 21 décembre 1973 (ci-après : loi), le présent règlement s’applique aux membres du personnel de l’administration cantonale et des établissements
-hospitaliers.
+Sous réserve des dispositions particulières prévues expressément à l’article 1 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat,
+du pouvoir judiciaire et des établissements hospitaliers(30), du 21 décembre 1973 (ci-après : la loi), le présent règlement s’applique aux membres du personnel de l’administration
+cantonale et des établissements hospitaliers.
 Art. 2 Classification
 La classe prévue pour la fonction est déterminée par le résultat de l’évaluation des fonctions. La liste des fonctions, mise à jour et approuvée par le Conseil d’Etat, est à disposition à
 l’office du personnel de l’Etat.
@@ -58,8 +59,8 @@ b) qu’il doit améliorer ses prestations dans un ou plusieurs domaines;
 c) qu’une nouvelle analyse doit être faite dans un délai maximum de 12 mois, au plus tard avant la fin de la période probatoire;
 d) que si les résultats de cette nouvelle analyse ne sont toujours pas satisfaisants, une autre affectation lui est proposée. Si cette solution n’est pas possible, il est avisé que les
 rapports de service doivent cesser au plus tard à la fin de la période probatoire.
-5 Demeurent réservées les dispositions des chapitres I et II du titre III de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4
-décembre 1997.(15)
+5 Demeurent réservées les dispositions des chapitres I et II du titre III de la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements
+publics médicaux (30), du 4 décembre 1997. (15)
 Art. 5A (12) Prolongation de la période probatoire
 La période probatoire de 2 ans peut être prolongée : (21)
 a) d'un an au maximum en cas de changement de fonction ainsi qu'en cas de transfert, lié ou non à un changement de fonction, intervenant durant la 2 e année probatoire; (21)
@@ -90,11 +91,12 @@ d) le niveau salarial du titulaire promu ne peut être inférieur aux normes fix
 Art. 9 Changement de fonction avec rétrogradation (19)
 1 Lorsqu’un titulaire postule une fonction moins bien classée que celle qu’il occupe et que sa demande est acceptée, son nouveau traitement est fixé dans la classe correspondant à sa
 nouvelle fonction.
-2 Lorsqu’un titulaire est affecté dans une fonction moins bien classée que celle qu’il occupe pour des motifs relevant de l’article 12, alinéa 3, de la loi générale sur le personnel de
-l’administration et des établissements publics médicaux, du 4 décembre 1997, son nouveau traitement est fixé dans la classe correspondant à sa nouvelle fonction.(19)
+2 Lorsqu’un titulaire est affecté dans une fonction moins bien classée que celle qu’il occupe pour des motifs relevant de l’article 12, alinéa 3, de la loi générale relative au personnel de
+l’administration, du pouvoir judiciaire et des établissements publics médicaux(30), du 4 décembre 1997, son nouveau traitement est fixé dans la classe correspondant à sa nouvelle
+
+fonction. (19)
 3 Les normes prévues lors de la promotion s’appliquent dans ce cas de manière inverse; toutefois, le niveau de rémunération atteint ne subit pas de réduction lorsqu’il est inférieur au
 montant maximum de la nouvelle classe. Le traitement est, dans ce cas, bloqué jusqu’au moment où, par le jeu des annuités, le niveau salarial fixé dans la nouvelle classe dépasse le
-
 traitement antérieur. Le titulaire bénéficie alors d’un déblocage de sa rémunération et d’un coulissement dans la classe de sa nouvelle fonction.
 4 En aucun cas, le montant maximum de la classe de la nouvelle fonction ne peut être dépassé.
 5 Les fonctionnaires en poste depuis 20 ans au moins et qui se trouvent dans cette situation pour raison de santé conservent leur traitement de base ancien.
@@ -175,9 +177,9 @@ La liste des fonctions concernées est énoncée à l’annexe du présent règl
 Art. 14 Clause abrogatoire
 1 Le règlement concernant la classification des fonctions exercées dans l’administration cantonale, du 23 octobre 1964, est abrogé.
 2 Le règlement d’exécution de la loi accordant diverses prestations aux magistrats, au personnel de l’Etat ainsi qu’au personnel des établissements hospitaliers, du 6 juin 1977, est
+
 abrogé.(1)
 Art. 15 Entrée en vigueur
-
 Le présent règlement entre en vigueur le 1 er janvier 1980.
 Art. 16(23) Dispositions transitoires
 Compensation
@@ -327,8 +329,6 @@ Département des finances
 
 4.10
 4.11
-4.12
-4.13
 
 Secrétariat général – DF
 
@@ -374,14 +374,6 @@ AFC – Taxation personnes morales, titres et immobilier
 
 Directeur personnes morales – AFC
 
-Administration fiscale cantonale
-
-Directeur général – AFC
-
-DGFE – Trésorerie générale
-
-Directeur trésorerie de l’Etat – DGFE
-
 32
 27
 27
@@ -393,9 +385,9 @@ Directeur trésorerie de l’Etat – DGFE
 27
 29
 27
-32
-27
 
+4.12
+4.13
 4.14
 4.15
 4.16
@@ -407,7 +399,15 @@ Directeur trésorerie de l’Etat – DGFE
 4.22
 4.23
 
-30
+32
+
+Administration fiscale cantonale
+
+Directeur général – AFC
+
+DGFE – Trésorerie générale
+
+Directeur trésorerie de l’Etat – DGFE
 
 Direction générale des finances de l’Etat
 
@@ -455,6 +455,8 @@ Préposé poursuites ou faillites
 
 28(28)
 
+27
+30
 30
 28
 27
@@ -596,7 +598,6 @@ Département de la sécurité, de la police et de l’environnement (28)
 6.10
 6.11
 6.12
-6.13
 
 32
 
@@ -666,15 +667,10 @@ Chef de la police judiciaire remplaçant
 
 27(28)
 
-Corps de police
-
-Chef d’état-major
-
-28(28)
-
 33
 27
 
+6.13
 6.14
 6.15
 6.16
@@ -685,6 +681,12 @@ Chef d’état-major
 6.21
 6.22
 7.
+
+Corps de police
+
+Chef d’état-major
+
+28(28)
 
 Corps de police
 
@@ -751,15 +753,7 @@ Département des constructions et des technologies de l'information
 7.8
 7.9
 
-7.10
-7.11
-7.12
-7.13
-7.14
-
 Secrétariat général – DCTI
-
-Secrétaire général de département
 
 Direction générale du projet quartier Praille-Acacias-Vernet (PAV) Chargée de mission – PAV
 Office des autorisations de construire
@@ -790,7 +784,13 @@ Centre des technologies de l’information
 
 Directeur général – CTI
 
-Centre des technologies de l’information
+7.10 Centre des technologies de l’information
+7.11
+7.12
+7.13
+7.14
+
+Secrétaire général de département
 
 Directeur opérationnel – CTI
 
@@ -908,7 +908,6 @@ Département de l’intérieur et de la mobilité (28)
 8.5
 8.6
 8.7
-8.8
 
 32
 
@@ -952,18 +951,19 @@ Directeur général de la nature et du paysage
 
 28(28)
 
-SG – Service de l’organisation et des systèmes d’information
-
-Directeur du service d’organisation et des systèmes d’information
-
-27(28)
-
+8.8
 8.9
 8.10
 8.11
 8.12
 8.13
 9.
+
+SG – Service de l’organisation et des systèmes d’information
+
+Directeur du service d’organisation et des systèmes d’information
+
+27(28)
 
 DGI – Service de la mensuration officielle
 
@@ -1035,8 +1035,6 @@ Département de la solidarité et de l’emploi
 12.1
 12.2
 12.3
-12.4
-12.5
 
 Secrétariat général – DSE
 
@@ -1228,20 +1226,12 @@ Haute école de gestion et d’information documentaire
 
 Directeur d'école HES
 
-Haute école d’art et de design
-
-Directeur d'école HES
-
-Haute école du paysage, d'ingénierie et d'architecture
-
-Directeur d'école HES
-
 30
 28
 28
-28
-28(27)
 
+12.4
+12.5
 12.6
 12.7
 12.8
@@ -1287,9 +1277,14 @@ Directeur d'école HES
 17.22
 17.23
 17.24
-17.25
-17.26
-17.27
+
+Haute école d’art et de design
+
+Directeur d'école HES
+
+Haute école du paysage, d'ingénierie et d'architecture
+
+Directeur d'école HES
 
 Haute école en travail social
 
@@ -1303,6 +1298,8 @@ HES
 
 Directeur financier HES
 
+28
+28(27)
 28
 28
 27(29)
@@ -1480,18 +1477,6 @@ AP – Service d'anesthésiologie « AR »
 
 Médecin chef de service
 
-NS – Rééducation – « INV »
-
-Médecin chef de service
-
-RA – Médecine nucléaire
-
-Médecin chef de service
-
-MGL – Iccc-encadrement
-
-Médecin chef de service
-
 32
 28
 27
@@ -1516,10 +1501,10 @@ Médecin chef de service
 28
 28
 28
-28
-28
-28
 
+17.25
+17.26
+17.27
 17.28
 17.29
 17.30
@@ -1563,9 +1548,18 @@ Médecin chef de service
 17.68
 17.69
 17.70
-17.71
-17.72
-17.73
+
+NS – Rééducation – « INV »
+
+Médecin chef de service
+
+RA – Médecine nucléaire
+
+Médecin chef de service
+
+MGL – Iccc-encadrement
+
+Médecin chef de service
 
 GO – Service de gynécologie NC
 
@@ -1739,18 +1733,9 @@ MGL – Service de génétique médicale NC
 
 Médecin chef de service
 
-MGL – Laboratoire national de référence d'histocom
-
-Médecin adjoint agrégé resp. d’unité
-
-MGL – Spc-unité de cytopathologie
-
-Médecin adjoint agrégé resp. d’unité
-
-MGL – Laboratoire d'hémostase
-
-Médecin adjoint agrégé resp. d’unité
-
+28
+28
+28
 28
 28
 28
@@ -1789,15 +1774,15 @@ Médecin adjoint agrégé resp. d’unité
 27
 27
 27
-28
-28
-28
 28
 28
 28
 28
 28
 
+17.71
+17.72
+17.73
 17.74
 17.75
 17.76
@@ -1841,9 +1826,18 @@ Médecin adjoint agrégé resp. d’unité
 17.114
 17.115
 17.116
-17.117
-17.118
-17.119
+
+MGL – Laboratoire national de référence d'histocom
+
+Médecin adjoint agrégé resp. d’unité
+
+MGL – Spc-unité de cytopathologie
+
+Médecin adjoint agrégé resp. d’unité
+
+MGL – Laboratoire d'hémostase
+
+Médecin adjoint agrégé resp. d’unité
 
 MGL – Laboratoire central de sérologie transfusion
 
@@ -2017,92 +2011,62 @@ GO – Service de gynécologie NC
 
 Médecin adj. resp. d’unité (sans privat doc.) / 7
 
-RA – Radiologie générale et oncologique
+28
+28
+28
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+27
+27
+27
 
-Médecin chef de service
-
-RA – Informatique médicale
-
-Médecin adjoint agrégé resp. d’unité
-
-RA – Radio-oncologie
-
-Médecin chef de service
-
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-27
-27
-27
-28
-28
-28
-
+17.117
+17.118
+17.119
 17.120
 17.121
 17.122
 17.123
 17.124
-
-RA – Informatique médicale
-
-Médecin chef de service
-
-RA – Neuroradiologie
-
-Médecin adjoint agrégé resp. d’unité
-
-RA – Radiologie générale et oncologique
-
-Médecin adjoint agrégé resp. d’unité
-
-RA – Radiologie générale et oncologique
-
-Médecin adjoint agrégé resp. d’unité
-
-RA – Radio-pédiatrie
-
-Médecin adjoint agrégé resp. d’unité
-
-17.125 RA – Radiologie générale et oncologique
+17.125
 17.126
 17.127
 17.128
@@ -2140,9 +2104,40 @@ Médecin adjoint agrégé resp. d’unité
 17.160
 17.161
 17.162
-17.163
-17.164
-17.165
+
+RA – Radiologie générale et oncologique
+
+Médecin chef de service
+
+RA – Informatique médicale
+
+Médecin adjoint agrégé resp. d’unité
+
+RA – Radio-oncologie
+
+Médecin chef de service
+
+RA – Informatique médicale
+
+Médecin chef de service
+
+RA – Neuroradiologie
+
+Médecin adjoint agrégé resp. d’unité
+
+RA – Radiologie générale et oncologique
+
+Médecin adjoint agrégé resp. d’unité
+
+RA – Radiologie générale et oncologique
+
+Médecin adjoint agrégé resp. d’unité
+
+RA – Radio-pédiatrie
+
+Médecin adjoint agrégé resp. d’unité
+
+RA – Radiologie générale et oncologique
 
 Médecin adjoint agrégé resp. d’unité
 
@@ -2294,18 +2289,9 @@ ME – Unité hémato-oncologie 5FL
 
 Médecin adjoint agrégé
 
-ME – Service de pneumologie
-
-Médecin adjoint agrégé
-
-ME – Service de médecine interne générale
-
-Médecin adjoint agrégé
-
-ME – Hématologie
-
-Médecin adjoint agrégé
-
+28
+28
+28
 28
 28
 28
@@ -2339,9 +2325,6 @@ Médecin adjoint agrégé
 28
 28
 28
-27
-27
-27
 27
 27
 27
@@ -2353,6 +2336,9 @@ Médecin adjoint agrégé
 27
 27
 
+17.163
+17.164
+17.165
 17.166
 17.167
 17.168
@@ -2396,11 +2382,20 @@ Médecin adjoint agrégé
 17.206
 17.207
 17.208
-17.209
-18.
-18.1
 
 27
+
+ME – Service de pneumologie
+
+Médecin adjoint agrégé
+
+ME – Service de médecine interne générale
+
+Médecin adjoint agrégé
+
+ME – Hématologie
+
+Médecin adjoint agrégé
 
 ME – Centre transf. sanguine
 
@@ -2582,12 +2577,9 @@ Médecin adjoint responsable d'unité
 
 27(27)
 
-RA – Radiologie générale et oncologique
-
-Médecin adjoint responsable d'unité
-
-27(27)
-
+27
+27
+27
 27
 27
 27
@@ -2627,13 +2619,9 @@ Médecin adjoint responsable d'unité
 27
 27
 
-Clinique de Joli-Mont
-Médical
-
-Médecin-chef
-
-31
-
+17.209
+18.
+18.1
 19.
 19.1
 20.
@@ -2645,6 +2633,19 @@ Médecin-chef
 20.6
 21.
 21.1
+
+RA – Radiologie générale et oncologique
+
+Médecin adjoint responsable d'unité
+
+27(27)
+
+Clinique de Joli-Mont
+Médical
+
+Médecin-chef
+
+31
 
 Clinique genevoise de Montana
 Médical
@@ -2704,7 +2705,7 @@ Intitulé
 B 5 15.01
 
 R d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du
-personnel de l’Etat et des établissements hospitaliers
+personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers
 
 Date
 d'adoption
@@ -2716,80 +2717,25 @@ vigueur
 
 01.01.1980
 
-1. n. : 13A-13F, 14/2;
 03.02.1982
-n.t. : 3/1 tableau annexe, 6/1a, 6/1b;
-a. : 6/1c
-2. n.t. : 13D
-15.05.1984
-3. n.t. : 2/2, 3-4
-20.11.1985
-4. n.t. : 13D-13E
-27.03.1991
-5. n.t. : 5/5, 8/4b
-23.12.1992
-6. n.t. : 3/2
-03.11.1993
-7. n. : 5A; n.t. : 5/1, 6/1 phr. 1, 6/1b
-26.01.1994
-8. n.t. : 3/2
-21.12.1994
-9. n.t. : 5A/1c
-13.03.1995
-10. n. : 11A-11B; n.t. : 11/3, 11/3 (sous-note)
-30.07.1997
-a. ad 12 : les modifications du 30.07.1997 touchant l’art.12, dont l’entrée en vigueur a été différée par règlement du 22.12.1997, ont été abrogées le 01.07.1998
-—
-11. n.t. : 12
-01.07.1998
-12. n.t. : 5A
-24.02.1999
-13. n.t. : 3, 10
-07.03.2001
-14. n. : 11C
-14.11.2001
-15. n. : 16;
-05.06.2002
-n.t. : 3, 4, 5/5, 13;
-a. : 2/2, 5/3, 5A/2, 6, tableaux
-16. n. : 16/2
-20.11.2002
-17. n.t. : 16/2
-29.10.2003
-18. n.t. : 16/2
-27.09.2004
-19. n. : (d. : 9/2-4 >> 9/3-5) 9/2; n.t. : 9 (note)
-26.04.2006
-20. a. : 16
-09.05.2007
-21. n.t. : 5/1 phr. 1, 5A phr. 1, 5A/a, 5A/d
-09.05.2007
-22. n.t. : 11C
-23.07.2008
-23. n. : 8/5, 9/6, 16; n.t. : 3/2, 13A, 13C, 13F
-18.12.2008
-24. n. : 13G, annexe; n.t. : 16/1b
-14.01.2009
-25. n.t. : 13E/2
-01.04.2009
-26. n. : annexe (6.20, 7.16, 7.17, 7.18, 7.19, 10.14);
-13.05.2009
-n.t. : annexe (5.16, 6.9, 6.16, 8.15, 9.3, 9.5)
-27. n. : annexe (4.21, 11.3, 11.4, 11.5, 17.205, 17.206, 17.207, 17.208, 17.209);
-14.10.2009
-n.t. : annexe (12.5)
-28. n. : annexe (3.6, 4.22, 4.23, 6.13, 6.19, 6.20, 6.21, 6.22, 7.19, 7.20, 7.21, 7.22, 7.23, 7.24, 8.13, 10.15, 10.16, 21.2);
-03.02.2010
-n.t. : annexe (5 (note), 6 (note), 8 (note), 10 (note), 11.1);
-a. : annexe (6.4 (d. : 6.5-6.13 >> 6.4-6.12), 6.14-6.15 ( d. : 6.16-6.20 >> 6.14-6.18), 7.15 ( d. : 7.16-7.19 >> 7.15-7.18), 8.2, 8.7, 8.11, 8.13, 8.15, 8.16 ( d. : 8.3-8.18 >>
-8.2-8.12))
-29. n. : annexe (3.7, 3.8, 5.19, 11.6, 12.8, 16.4);
-28.07.2010
-n.t. : annexe (16.1, 16.2, 16.3)
 
 01.02.1982
 
-Modifications et commentaire :
+15.05.1984
+20.11.1985
+27.03.1991
+23.12.1992
+03.11.1993
+26.01.1994
+21.12.1994
+13.03.1995
+30.07.1997
+—
+01.07.1998
+24.02.1999
+07.03.2001
+14.11.2001
+05.06.2002
 
 24.05.1984
 01.01.1986
@@ -2807,6 +2753,18 @@ Modifications et commentaire :
 22.11.2001
 01.07.2002
 
+20.11.2002
+29.10.2003
+27.09.2004
+26.04.2006
+09.05.2007
+09.05.2007
+23.07.2008
+18.12.2008
+14.01.2009
+01.04.2009
+13.05.2009
+
 28.11.2002
 06.11.2003
 07.10.2004
@@ -2818,7 +2776,62 @@ Modifications et commentaire :
 01.01.2009
 25.08.2009
 21.05.2009
+
+14.10.2009
+
 22.10.2009
+
+03.02.2010
+
 11.02.2010
 
+28.07.2010
+
 05.08.2010
+
+31.08.2010
+
+31.08.2010
+
+Modifications et commentaire :
+1. n. : 13A-13F, 14/2;
+n.t. : 3/1 tableau annexe, 6/1a, 6/1b;
+a. : 6/1c
+2. n.t. : 13D
+3. n.t. : 2/2, 3-4
+4. n.t. : 13D-13E
+5. n.t. : 5/5, 8/4b
+6. n.t. : 3/2
+7. n. : 5A; n.t. : 5/1, 6/1 phr. 1, 6/1b
+8. n.t. : 3/2
+9. n.t. : 5A/1c
+10. n. : 11A-11B; n.t. : 11/3, 11/3 (sous-note)
+a. ad 12 : les modifications du 30.07.1997 touchant l’art.12, dont l’entrée en vigueur a été différée par règlement du 22.12.1997, ont été abrogées le 01.07.1998
+11. n.t. : 12
+12. n.t. : 5A
+13. n.t. : 3, 10
+14. n. : 11C
+15. n. : 16;
+n.t. : 3, 4, 5/5, 13;
+a. : 2/2, 5/3, 5A/2, 6, tableaux
+16. n. : 16/2
+17. n.t. : 16/2
+18. n.t. : 16/2
+19. n. : (d. : 9/2-4 >> 9/3-5) 9/2; n.t. : 9 (note)
+20. a. : 16
+21. n.t. : 5/1 phr. 1, 5A phr. 1, 5A/a, 5A/d
+22. n.t. : 11C
+23. n. : 8/5, 9/6, 16; n.t. : 3/2, 13A, 13C, 13F
+24. n. : 13G, annexe; n.t. : 16/1b
+25. n.t. : 13E/2
+26. n. : annexe (6.20, 7.16, 7.17, 7.18, 7.19, 10.14);
+n.t. : annexe (5.16, 6.9, 6.16, 8.15, 9.3, 9.5)
+27. n. : annexe (4.21, 11.3, 11.4, 11.5, 17.205, 17.206, 17.207, 17.208, 17.209);
+n.t. : annexe (12.5)
+28. n. : annexe (3.6, 4.22, 4.23, 6.13, 6.19, 6.20, 6.21, 6.22, 7.19, 7.20, 7.21, 7.22, 7.23, 7.24, 8.13, 10.15, 10.16, 21.2);
+n.t. : annexe (5 (note), 6 (note), 8 (note), 10 (note), 11.1);
+a. : annexe (6.4 (d. : 6.5-6.13 >> 6.4-6.12), 6.14-6.15 ( d. : 6.16-6.20 >> 6.14-6.18), 7.15 ( d. : 7.16-7.19 >> 7.15-7.18), 8.2, 8.7, 8.11, 8.13, 8.15, 8.16 ( d. : 8.3-8.18 >>
+8.2-8.12))
+29. n. : annexe (3.7, 3.8, 5.19, 11.6, 12.8, 16.4);
+n.t. : annexe (16.1, 16.2, 16.3)
+30. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, cons., 1, 5/5, 9/2)
