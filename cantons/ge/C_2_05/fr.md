@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176387/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/176388/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -543,7 +543,8 @@ e) d’étudier les propositions des associations professionnelles concernant l�
 Art. 77 Règlement du conseil interprofessionnel pour la formation
 L’organisation du conseil interprofessionnel pour la formation est précisée par voie réglementaire.
 Art. 78 Commissions de formation professionnelle
-1 Après consultation du conseil interprofessionnel pour la formation, il est institué une commission de formation professionnelle par profession ou champ professionnel.
+1 Après consultation du conseil interprofessionnel pour la formation, il est institué une commission de formation professionnelle par profession ou champ professionnel, dont les
+membres sont nommés par le Conseil d'Etat.(8)
 2 Les commissions de formation professionnelle ont pour tâche de veiller au bon fonctionnement de la formation professionnelle, dans l’ensemble des filières aux niveaux secondaire et
 tertiaire non universitaire, et de faire toutes les propositions nécessaires à son développement et à son amélioration.
 3 L’organisation des commissions de formation professionnelle est définie par voie réglementaire.
@@ -567,18 +568,13 @@ travailleurs et de travailleuses de la profession ou des diverses professions co
 2 Les commissions de formation professionnelle désignent pour 2 ans leur président ou présidente et leur vice-président ou vice-présidente, choisis alternativement parmi les personnes
 représentant les associations professionnelles des employeurs et des employeuses ainsi que des travailleurs et des travailleuses de la profession ou des diverses professions
 concernées.
-3 Les membres des commissions de formation professionnelle sont nommés pour 4 ans par le département. Les représentants des employeurs et des employeuses ainsi que des
-travailleurs et des travailleuses sont proposés par les associations professionnelles intéressées.
+3 Les représentants des employeurs et des employeuses ainsi que des travailleurs et des travailleuses sont proposés par les associations professionnelles intéressées.
 4 En cas de désaccord, l’office demande au conseil interprofessionnel pour la formation de donner son préavis sur la répartition des sièges en tenant compte de la représentativité des
 associations professionnelles.
 Art. 81 Membres des commissions de formation professionnelle
-1 Les membres des commissions de formation professionnelle (ci-après : commissions) doivent remplir les conditions suivantes :
-a) présenter toutes les garanties de moralité;
-b) être qualifiés pour cette fonction.
-2 Le département peut révoquer les membres qui ne remplissent pas les devoirs découlant de la présente loi.
-3 En cas de besoin, l’office peut remplacer un membre pour la période administrative en cours sur proposition de l’association professionnelle concernée.
-4 L’office prend toutes les mesures nécessaires pour assurer la formation des membres des commissions.
-5 Les membres des commissions reçoivent des jetons de présence dont le montant est fixé par le Conseil d’Etat.
+1 Les membres des commissions de formation professionnelle (ci-après : commissions) doivent remplir les conditions posées par la loi sur les commissions officielles, du 18 septembre
+2009, et en outre présenter toute garantie de moralité.(8)
+2 L’office prend toutes les mesures nécessaires pour assurer la formation des membres des commissions. (8)
 Art. 82 Commission de validation des acquis
 1 Selon les besoins, l’office constitue pour chaque domaine de formation une commission de validation des acquis dont la composition est la suivante :
 a) des personnes représentant à part égale les organisations du monde du travail représentatives du domaine de formation concerné;
@@ -602,11 +598,11 @@ différends de droit civil entre un employeur ou une employeuse et une personne 
 
 Chapitre II Dispositions pénales et disciplinaires
 Art. 85 Infractions à la loi et abus de titres
-
 1 Est puni de l’amende quiconque :
 a) forme des personnes sans en avoir obtenu l’autorisation de la part de l’office;
 b) forme des personnes sans avoir conclu un contrat d’apprentissage, sans avoir soumis le contrat d’apprentissage à l’approbation de l’office ou en le lui soumettant tardivement;
 c) porte un titre protégé sans avoir réussi l’examen correspondant ou sans avoir suivi avec succès une procédure de qualification équivalente;
+
 d) utilise un titre donnant l’impression qu’il a réussi l’examen correspondant ou suivi avec succès une procédure de qualification équivalente .
 2 Les dispositions pénales de la loi fédérale contre la concurrence déloyale, du 19 décembre 1986, sont réservées.
 3 Dans les cas visés aux lettres a et b de l'alinéa 1, l’amende peut être remplacée par un avertissement en cas de faute légère. Le département peut le prononcer.
@@ -683,12 +679,12 @@ e) il encourage par des subventions et par d’autres mesures l’assistance pé
 d’appui, de rattrapage et de dépannage, afin de leur permettre de réussir leur formation professionnelle;
 f) il délivre des récompenses aux meilleurs apprentis et élèves;
 g) il encourage les institutions spécialisées pour l’éducation professionnelle des invalides, les oeuvres d’entraide professionnelle, les foyers d’apprentis et de jeunes travailleurs;
-
 h) il s’assure que tout intéressé a la possibilité de suivre des cours en vue de son perfectionnement professionnel, de son recyclage ou de sa reconversion; il facilite leur
 fréquentation en accordant des remboursements de taxes de cours, des prêts et des subsides pour l’achat d’outillage et d’ouvrages professionnels ainsi que des allocations;
 i) il participe à la gestion du fonds prévu à l’article 87, avec les associations professionnelles;
 j) il favorise et encourage la formation continue des adultes en octroyant des chèques annuels de formation, conformément aux articles 9, 10, 11 et 12, de la loi sur la formation
 continue des adultes, du 18 mai 2000 (ci‑après : la loi sur la formation continue);
+
 k) il promeut les bilans de compétence et met en œuvre un système de validation et de reconnaissance des acquis.
 
 Section 4 Allocations d’apprentissage
@@ -778,11 +774,11 @@ articles 97 à 100.
 3 Le montant de l’allocation spéciale est fixé conformément aux articles 101 à 104.
 Art. 106 Prêt
 1 Sur demande motivée de l’intéressé, le service peut accorder un prêt à un apprenti majeur.
-
 2 Le prêt mis à disposition de l’apprenti majeur ne peut dépasser le montant maximal d’une allocation complète.
 3 Les modalités de remboursement du prêt sont fixées par le règlement.
 Art. 107 Exonérations et remboursements de taxes
 1 Des exonérations et remboursements de taxes peuvent être accordés :
+
 a) à des apprentis pour des cours en relation directe avec leur formation pour autant que l’école professionnelle n’organise pas de cours facultatifs similaires;
 b) à des personnes désirant acquérir une formation de base au sens de l’article 41, alinéa 1, de la loi fédérale.
 2 Les conditions et modalités d’octroi prévues à l’article 117, alinéas 1, 2 et 4 de la présente loi, sont applicables par analogie.
@@ -866,6 +862,7 @@ Section 5A Stages en entreprises
 Art. 119A Nature et durée du stage
 1 En vue de permettre à des personnes de 18 ans révolus au moins de compléter ou parfaire leur formation sur le plan linguistique et professionnel par des stages en entreprise, le
 service accorde des allocations ou des prêts.
+
 2 Ces stages, d’une durée de 3 mois au moins et de 6 mois au plus, doivent être accomplis dans une région non francophone.
 Art. 119B Bénéficiaires
 1 Les allocations et les prêts peuvent être accordés :
@@ -926,9 +923,11 @@ L sur la formation professionnelle
 
 27.09.2009
 18.05.2010
+02.07.2010
 
 01.01.2010
 18.05.2010
+31.08.2010
 
 Modifications :
 1. n.t. : annexe : 98/5a, 99/1b, 118/1
@@ -940,3 +939,5 @@ n.t. : titre VII, chap. II du titre VII, 60/1;
 Remplacement de « fonds » par « fondation » : 60/2, 60/3, 61 (note), 61/1, 61/2, 61/3a, 61/3b, 61/6, 64/2, 67/2, 69 (note), 69/1, 70/1, 70/2, 70/3, 71
 6. n.t. : annexe : 100/c, 117/1c
 7. n.t. : rectification selon 7C/1, B 2 05 (4/1)
+8. n.t. : 78/1, 81/1;
+a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
