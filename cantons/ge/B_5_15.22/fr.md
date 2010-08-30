@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.22"
 title: "Règlement relatif à l’allocation unique de vie chère"
 lang: "fr"
-version: "2009-02-12"
-source: "https://www.lexfind.ch/tolv/177981/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/177982/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31662"
 format: "pdf"
 ---
@@ -19,9 +19,9 @@ Tableau historique
 du 4 février 2009
 (Entrée en vigueur : 12 février 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu les articles 2, 14 et 14A de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre
-1973 (ci-après : loi),
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu les articles 2, 14 et 14A de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements
+hospitaliers(1), du 21 décembre 1973 (ci-après : la loi),
 arrête :
 Art. 1 Allocation unique de vie chère
 1 L'allocation unique de vie chère, calculée au sens des articles 14, alinéas 4 à 6, et 14A de la loi, s'élève pour l'année 2008 à 1,39%.
@@ -39,10 +39,17 @@ B 5 15.22
 
 R relatif à l’allocation unique de vie chère
 
-Modification : néant
-
 Date d'adoption
-04.02.2009
 
 Entrée en vigueur
+
+04.02.2009
+
 12.02.2009
+
+31.08.2010
+
+31.08.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (cons.)
