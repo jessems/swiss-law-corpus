@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über die Tierseuchen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/27129/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/27130/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 1er juillet 1966 sur les mesures à prendre pour
 combattre les épizooties (ci-après : loi sur les épizooties) ;
 Vu l’ordonnance fédérale d’exécution du 15 décembre 1967 relative à la
-loi fédérale sur les mesures à prendre pour combattre les épizooties du 1er
+loi fédérale sur les mesures à prendre pour combattre les épizooties du 1 er
 juillet 1966 (ci-après : ordonnance fédérale) ;
 Vu la loi cantonale du 14 mai 1964 sur l’assurance contre la mortalité des
 espèces bovine et porcine ;
@@ -54,7 +54,10 @@ lutte contre les épizooties et, pour autant qu’une tâche particulière ne
 soit pas confiée à une autre autorité, le trafic d’animaux, de produits
 animaux et d’autres objets ;
 b) l’Etablissement d’assurance des animaux de rente en ce qui concerne
-l’allocation des indemnités prescrite par la législation fédérale.
+l’allocation des indemnités prescrite par la législation fédérale ;
+c) le Service de l’agriculture en ce qui concerne les enregistrements
+prévus aux articles 7 et 18a de l’ordonnance fédérale du 27 juin 1995
+sur les épizooties.
 II. Service vétérinaire et vétérinaire cantonal
 Art. 3
 Le Service vétérinaire est l’autorité compétente pour rendre les décisions
@@ -71,19 +74,18 @@ III. Vétérinaires officiels
 Art. 6
 Les vétérinaires officiels et leurs suppléants sont nommés par le Conseil
 d’Etat et sont placés sous la surveillance du vétérinaire cantonal.
-Art. 7
-1 Chaque vétérinaire officiel se voit confier un cercle d’activité. Le nombre
-et l’étendue des cercles d’activité sont définis dans une ordonnance
-particulière.
+
 2
 
 Epizooties – A
 
 914.10.11
 
-2
-
-Les tâches des vétérinaires officiels sont celles qui ressortent de la
+Art. 7
+1 Chaque vétérinaire officiel se voit confier un cercle d’activité. Le nombre
+et l’étendue des cercles d’activité sont définis dans une ordonnance
+particulière.
+2 Les tâches des vétérinaires officiels sont celles qui ressortent de la
 législation fédérale sur les épizooties.
 3 Les vétérinaires officiels exécutent en outre les mandats qui leur sont
 confiés par le Service vétérinaire dans le domaine :
@@ -97,6 +99,7 @@ Art. 8 à 10
 V. Inspecteurs des ruchers
 Art. 11
 1 Le territoire du canton est divisé en cercles d’inspection des ruchers ; le
+
 nombre et la délimitation de ces cercles sont arrêtés par le Conseil d’Etat.
 2 Les inspecteurs des ruchers et leurs suppléants sont nommés par le
 Conseil d’Etat sur proposition de la Fédération cantonale d’apiculture.
@@ -108,15 +111,16 @@ d’assurance des animaux de rente.
 VI. Destruction des cadavres
 Art. 12 et 13
 ...
-VII. Professions para-vétérinaires
-Art. 14
-...
+
 3
 
 Epizooties – A
 
 914.10.11
 
+VII. Professions para-vétérinaires
+Art. 14
+...
 Trafic d’animaux, de produits d’animaux et d’autres objets
 VIII. Identification
 Art. 15
@@ -133,11 +137,9 @@ sur les épizooties.
 XI. Foires, marchés, expositions de bétail et autres manifestations
 Art. 21
 ...
+
 XII. Transhumance
 Art. 22
-...
-XIII. Viandes et déchets destinés à l’affouragement
-Art. 23
 ...
 
 4
@@ -146,6 +148,9 @@ Epizooties – A
 
 914.10.11
 
+XIII. Viandes et déchets destinés à l’affouragement
+Art. 23
+...
 XIV. Indemnités pour pertes de bétail
 Art. 24
 ...
@@ -166,7 +171,13 @@ après avoir été approuvé par le Conseil fédéral.
 Art. 29
 ...
 
+5
+
+Epizooties – A
+
+914.10.11
+
 Approbation
 Cet arrêté a été approuvé par le Conseil fédéral le 17.5.1971.
 
-5
+6
