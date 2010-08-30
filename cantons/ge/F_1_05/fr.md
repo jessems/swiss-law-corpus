@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/171180/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/171181/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -277,7 +277,8 @@ ses fonctions.
 2 Les gratifications données aux fonctionnaires de police par des particuliers sont versées aux fondations instituées en faveur du personnel.
 Art. 33(38) Secret de fonction
 1 Tout fonctionnaire de police est tenu au secret de fonction pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions dans la mesure où la loi sur
-l’information du public et l’accès aux documents, du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui.
+l’information du public, l’accès aux documents et la protection des données personnelles(58), du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à
+autrui.
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
 4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du
@@ -332,8 +333,8 @@ indemnisés et disposent d'un secrétariat.
 Mission
 
 3 Le commissariat à la déontologie est chargé d'examiner les dénonciations, rapports et constats en matière d'usage de la force par la police et le personnel pénitentiaire; il donne, s'il le
-juge utile, son avis au chef du département. Il en va de même en cas d'allégations de mauvais traitements.
 
+juge utile, son avis au chef du département. Il en va de même en cas d'allégations de mauvais traitements.
 4 Il peut procéder à des investigations. Le secret de fonction ne lui est pas opposable.
 5 Le rapport de gestion du Conseil d'Etat comprend un compte rendu du commissariat à la déontologie portant sur son activité et les recommandations qu'il a pu formuler.
 Art. 39(28) Suspension provisoire
@@ -374,7 +375,7 @@ Chapitre VIA(39) Statut et traitement des agents de la police de la sécurité i
 Art. 43A(39) Missions et organisation
 Le Conseil d'Etat fixe par règlement les missions et l'organisation de la police de la sécurité internationale, ainsi que les conditions d'engagement et de promotion de ses agents.
 Art. 43B(39) Statut
-1 Sous réserve de l'alinéa 2, les agents de la police de la sécurité internationale sont soumis aux dispositions de la loi générale sur le personnel de l'administration cantonale, du
+1 Sous réserve de l'alinéa 2, les agents de la police de la sécurité internationale sont soumis aux dispositions de la loi générale relative au personnel de l'administration cantonale, du
 pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997.
 2 Les articles 27, alinéas 7 et 8, 29, 30, 30A, 33, 34, 36 à 41 et 43 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale.
 
@@ -554,7 +555,7 @@ Renumérotation des articles et chapitres :
 10.08.1974
 01.07.1975
 
-Modifications et commentaires :
+Modifications et commentaire :
 
 09.08.1975
 23.06.1977
@@ -690,7 +691,10 @@ n.t. : 30A/2, 30A/3, 34/1, 43B/2, 43C, 44, 45, 47, 48, 49
 01.06.2010
 
 57. n.t. : rectification selon 7C/1, B 2 05 (1)
+58. n.t. : rectification selon 7C/1, B 2 05 (33/1)
 
 18.05.2010
+31.08.2010
 
 18.05.2010
+31.08.2010
