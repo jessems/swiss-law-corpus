@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 15.01"
 title: "Règlement sur les caisses de secours et primes d’ancienneté des sapeurs-pompiers des trois arrondissements ruraux du canton de Genève : lac et Arve, Arve et Rhône, Rhône et lac"
 lang: "fr"
-version: "2009-07-30"
-source: "https://www.lexfind.ch/tolv/170163/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/170164/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30916"
 format: "pdf"
 ---
@@ -106,7 +106,7 @@ a) les dates des décès en cours d’exercice;
 b) les dates des stages dans plusieurs compagnies.
 2 Pour les années de service, les fractions de moins de 6 mois ne comptent pas, celles de plus de 6 mois comptent pour l’année entière.
 Art. 17(10) Déclarations des inspecteurs d’arrondissements
-L'office de la sécurité civile signale aux bureaux des caisses les sanctions appliquées à des contrevenants.
+Le service de la sécurité civile (11) signale aux bureaux des caisses les sanctions appliquées à des contrevenants.
 Art. 18 Déclaration pour l’assurance
 Les délégués fournissent un état nominatif de leur compagnie, arrêté au 31 décembre, avec les mutations en cours d’exercice. Cet état est contresigné par le chef de compagnie et visé
 par la mairie.
@@ -114,7 +114,7 @@ Art. 19 Souveraineté de l’assemblée
 L’assemblée générale des délégués statue souverainement sur tous les cas non prévus dans ce règlement.
 Art. 20 Clause abrogatoire
 Le règlement pour les caisses de secours et primes d’ancienneté des sapeurs-pompiers des 3 arrondissements ruraux du canton de Genève : lac et Arve, Arve et Rhône, Rhône et lac,
-du 3 mai 1939, non publié au Recueil systématique, est abrogé.
+du 3 mai 1939, non publié au Recueil systématique de la législation genevoise, est abrogé.
 
 RSG
 
@@ -153,11 +153,13 @@ vigueur
 25.08.2004
 30.05.2006
 22.07.2009
+31.08.2010
 
 30.05.2002
 02.09.2004
 30.05.2006
 30.07.2009
+31.08.2010
 
 Modifications :
 1. n.t. : 5/2; a. : 5/3
@@ -171,3 +173,4 @@ n.t. : 3, 10/1
 8. n.t. : 10/5
 9. n.t. : rectification selon 7C/1, B 2 05 (10)
 10. n.t. : 17
+11. n.t. : rectification selon 7C/1, B 2 05 (17)
