@@ -3,53 +3,45 @@ jurisdiction: "GE"
 number: "B 4 38"
 title: "Loi sur la publicité relative aux biens immobiliers des personnes morales de droit public"
 lang: "fr"
-version: "2002-03-01"
-source: "https://www.lexfind.ch/tolv/173612/fr"
+version: "2010-08-31"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_b4_38.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31257"
-format: "pdf"
+format: "portal-html"
 ---
 
-Loi sur la publicité relative aux biens immobiliers
-des personnes morales de droit public
-(LPBI)
+**Dernières modifications au 31 août 2010**
 
-B 4 38
+Loi sur la publicité relative aux biens immobiliers des personnes morales de droit public<br>(LPBI)
 
-Tableau historique
 du 3 décembre 1992
+
 (Entrée en vigueur : 30 janvier 1993)
 
 Le GRAND CONSEIL de la République et canton de Genève
+
 décrète ce qui suit :
-Art. 1 (1) Accès à l'information
-1 L'Etat garantit à toute personne, sans qu'elle ait à justifier d'un intérêt, l'accès à l'information sur les immeubles et droits réels immobiliers appartenant aux institutions régies par la loi
-sur l'information du public et l'accès aux documents, du 5 octobre 2001.
-2 Les organes des personnes morales de droit privé concernées informent l'autorité compétente de tout transfert de participations.
-3 Les terrains et ouvrages nécessitant le maintien du secret conformément à des prescriptions fédérales sont exclus de l'accès à l'information.
-Art. 2 Emolument
-L'Etat perçoit un émolument lorsqu'il délivre l'information.
-Art. 3 Autorité compétente
-Le Conseil d'Etat désigne le département chargé d'appliquer la présente loi.
 
-RSG
+###### Art. 1[^1] Accès à l’information
 
-Intitulé
+<sup>1</sup> L’Etat garantit à toute personne, sans qu’elle ait à justifier d’un intérêt, l’accès à l’information sur les immeubles et droits réels immobiliers appartenant aux institutions régies par la loi sur l’information du public, l’accès aux documents et la protection des données personnelles[^2], du 5 octobre 2001.
 
-B 4 38
+<sup>2</sup> Les organes des personnes morales de droit privé concernées informent l’autorité compétente de tout transfert de participations.
 
-L sur la publicité relative aux biens immobiliers des personnes morales de droit public
+<sup>3</sup> Les terrains et ouvrages nécessitant le maintien du secret conformément à des prescriptions fédérales sont exclus de l’accès à l’information.
 
-Date d'adoption
+###### Art. 2 Emolument
 
-Entrée en vigueur
+L’Etat perçoit un émolument lorsqu’il délivre l’information.
 
-03.12.1992
+###### Art. 3 Autorité compétente
 
-30.01.1993
+Le Conseil d’Etat désigne le département chargé d’appliquer la présente loi.
 
-05.10.2001
+# Tableau des modifications
 
-01.03.2002
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| B 4 38 L sur la publicité relative aux biens immobiliers des personnes morales de droit public | 03.12.1992 | 30.01.1993 |
 
-Modification :
-1. n.t. : 1
+[^1]: *n.t.* : 1 (adopté 05.10.2001, en vigueur 01.03.2002)
+[^2]: *n.t.* : rectification selon 7C/1, B 2 05 (1/1) (adopté 31.08.2010, en vigueur 31.08.2010)
