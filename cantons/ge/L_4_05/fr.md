@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/170597/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/170598/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30961"
 format: "pdf"
 ---
@@ -442,9 +442,9 @@ Composition et présidence
 2 Cette commission est composée comme suit : (5)
 a) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier; (5)
 b) 3 membres sur proposition de l’Association des communes genevoises, dont 1 désigné par la Ville de Genève; (5)
-c) 11 membres titulaires et 3 membres suppléants, dont une majorité des membres titulaires et suppléants doivent être des délégués d'associations d'importance cantonale
-poursuivant par pur idéal les buts énoncés à l'article 1, les autres membres comprenant un délégué d'AgriGenève et des spécialistes des domaines soumis à l'appréciation de la
-commission. (25)
+c) au maximum 11 membres titulaires et 3 membres suppléants, dont une majorité des membres titulaires et suppléants doivent être des délégués d'associations d'importance
+cantonale poursuivant les buts énoncés à l'article 1, les autres membres comprenant un délégué d'AgriGenève et des spécialistes des domaines soumis à l'appréciation de la
+commission. (32)
 3 La commission est présidée par l’un de ses membres, élu pour une année, sous réserve d’approbation du Conseil d’Etat. Ce mandat est renouvelable. (b)
 Art. 47 Compétence
 1 La commission est consultative. Elle donne son préavis sur tous les objets qui, à raison de la matière, sont de son ressort.
@@ -452,8 +452,9 @@ Art. 47 Compétence
 3 Elle peut déléguer ses pouvoirs à des sous-commissions permanentes ou occasionnelles.
 Art. 48 Attributions et fonctionnement
 Le Conseil d’Etat fixe, par voie réglementaire, les attributions spécifiques et le mode de fonctionnement de la commission des monuments, de la nature et des sites.
-Art. 49 Rapport annuel
-Le Conseil d’Etat présente au Grand Conseil un rapport sur l’activité de la commission des monuments, de la nature et des sites.
+Art. 49(32) Rapport annuel
+Le rapport rédigé par la commission conformément à l’article 14, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009, est transmis par le Conseil d’Etat au Grand
+Conseil.
 
 Chapitre VIII Mesures administratives, sanctions, recouvrement des amendes et des frais
 Section 1 Mesures administratives
@@ -462,8 +463,8 @@ Les diverses mesures qui peuvent être ordonnées par l’autorité compétente 
 a) l’exécution de travaux;
 b) la suspension de travaux;
 c) un mode particulier d’utilisation ou l’interdiction d’utiliser une installation ou une chose;
-d) la remise en état, la réparation, le remplacement et la modification d’une installation ou d’une chose;
 
+d) la remise en état, la réparation, le remplacement et la modification d’une installation ou d’une chose;
 e) la suppression d’une installation ou d’une chose.
 Art. 51 Procédure
 L’autorité compétente notifie aux intéressés, par lettre recommandée, les mesures qu’elle ordonne. Elle fixe un délai pour leur exécution, à moins qu’elle n’invoque l’urgence.
@@ -546,8 +547,8 @@ réserve expresse, elles prévalent sur les autres dispositions de la législati
 Art. 66 Dispositions réservées
 Les dispositions des lois et règlements fédéraux et cantonaux, ainsi que les droits des tiers sont réservés; aucune autorisation délivrée en vertu de la présente loi ne leur est opposable.
 Art. 67 Clause abrogatoire
-La loi pour la conservation des monuments et la protection des sites, du 19 juin 1920, est abrogée.
 
+La loi pour la conservation des monuments et la protection des sites, du 19 juin 1920, est abrogée.
 Art. 68(21)
 Art. 69 Entrée en vigueur
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
@@ -667,11 +668,13 @@ Entrée en vigueur
 21.09.2007
 13.12.2007
 18.09.2008
+02.07.2010
 
 27.01.2007
 01.01.2008
 12.02.2008
 01.01.2009
+31.08.2010
 
 Modifications et commentaires :
 a. ad 62/4b : FAO du 16.07.1976
@@ -718,3 +721,4 @@ a. : 39A
 29. n.t. : 42/2b
 30. n.t. : 22/1
 31. n.t. : 42H/2, 62/2
+32. n.t. : 46/2c, 49
