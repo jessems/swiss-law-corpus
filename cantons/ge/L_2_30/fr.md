@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30"
 title: "Loi sur l’énergie"
 lang: "fr"
-version: "2010-08-05"
-source: "https://www.lexfind.ch/tolv/177550/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/177551/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31615"
 format: "pdf"
 ---
@@ -140,7 +140,8 @@ Art. 8 Obligation de renseigner
 Les fournisseurs et consommateurs publics ou privés ainsi que les distributeurs d’énergie, sont tenus de fournir à l’autorité compétente les renseignements et documents nécessaires.
 Art. 9 (8) Protection des informations
 Les personnes dont l’autorité compétente s’assure la collaboration doivent observer le secret sur les renseignements dont elles acquièrent la connaissance en fournissant cette
-collaboration dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, s’oppose à leur communication.
+collaboration dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles (11), du 5 octobre 2001, s’oppose à leur
+communication.
 Art. 10(4) Conception générale
 Projets
 
@@ -211,8 +212,8 @@ Bâtiments neufs
 
 1 Les prescriptions minimales fixées par le règlement dans les domaines régis par l'article 14, alinéa 1, de la présente loi sont respectées lors de la construction, de l'équipement et de
 l'exploitation d'un nouveau bâtiment ou de l'extension d'un bâtiment existant. Ils respectent des standards de haute performance énergétique.
-2 Tout nouveau bâtiment ou toute extension d'un bâtiment existant sont en principe équipés de capteurs solaires thermiques, lesquels couvrent au minimum 30% des besoins de
 
+2 Tout nouveau bâtiment ou toute extension d'un bâtiment existant sont en principe équipés de capteurs solaires thermiques, lesquels couvrent au minimum 30% des besoins de
 chaleur admissibles pour l'eau chaude sanitaire. Le règlement prévoit des exceptions, notamment lorsque ces besoins sont couverts par d'autres énergies renouvelables, ou en cas de
 toiture mal orientée, de locaux inoccupés pendant l'été ou de faible besoin en eau chaude sanitaire en raison notamment de l'affectation de l'immeuble.
 3 Le règlement peut prévoir des exceptions aux alinéas 1 et 2.
@@ -318,7 +319,6 @@ Certificats énergétiques
 
 9 Lors d'un projet de rénovation, de construction ou d'extension de bâtiments conformes à un standard de haute performance énergétique, le requérant en autorisation de construire
 remet à l'autorité compétente avant l'ouverture des travaux un certificat énergétique calculé. Ce dernier est actualisé et remis à l'autorité compétente lors de la réception de l'ouvrage et
-
 des installations.
 10 Pour les bâtiments et installations ayant fait l'objet d'un contrôle conformément à l'article 14, alinéa 3, de la présente loi, un certificat énergétique mesuré est établi aux frais du
 propriétaire et est fourni à l'autorité compétente en même temps que les documents permettant à cette dernière de contrôler le respect des prescriptions énergétiques applicables.
@@ -403,8 +403,8 @@ par le Conseil d'Etat.(10)
 Art. 22A(7) Chauffage d’endroits ouverts
 1 Les installations de chauffage d’endroits ouverts tels que terrasses, rampes, passages et autres emplacements analogues, ainsi que les piscines et rideaux d’air chaud à l’entrée des
 immeubles, ne sont autorisées que si ce chauffage se fait exclusivement à l’aide d’énergies renouvelables ou de rejets de chaleur.
-2 L’autorité compétente peut accorder des dérogations si le requérant justifie d’un besoin impératif, d’un intérêt public ou de mesures visant à la conservation de l’énergie.
 
+2 L’autorité compétente peut accorder des dérogations si le requérant justifie d’un besoin impératif, d’un intérêt public ou de mesures visant à la conservation de l’énergie.
 Art. 22B(10) Climatisation
 Autorisation
 
@@ -495,9 +495,9 @@ Le propriétaire a l’obligation d’informer au préalable et par écrit les l
 individuelle d’énergie de chauffage et d’eau chaude sanitaire.
 
 Chapitre IV Sanctions administratives et voies de recours
+
 Art. 23 Sanctions administratives
 1 Est passible d’une amende administrative de 100 F à 60 000 F tout contrevenant :
-
 a) à la présente loi;
 b) aux règlements et arrêtés en vertu de la présente loi.
 2 Il est tenu compte, dans la fixation du montant de l’amende, du degré de gravité de l’infraction.
@@ -565,6 +565,10 @@ Entrée en vigueur
 01.01.2009
 05.08.2010
 
+31.08.2010
+
+31.08.2010
+
 Modifications :
 1. n.t. : 27 (concrétisation partielle de l’IN 5)
 2. n.t. : 4/2
@@ -581,3 +585,4 @@ n.t. : 4/2, 6/3, 15B/2-3, 21A, 24
 10. n. : 3/2, 15D, 22/3, 22/4, 26;
 n.t. : 6, 11, 13, 14, 15, 15A, 15B, 15C, 16, 20/1, 21, 22 (note), 22/1, 22B, 22E/2, 22F/4 phr. 1, 22F/4 phr. 2, 22F/5, chap. V;
 a. : 6A/3, 6A/4, 22I/2
+11. n.t. : rectification selon 7C/1, B 2 05 (9)
