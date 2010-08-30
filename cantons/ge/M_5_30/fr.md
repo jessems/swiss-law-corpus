@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 30"
 title: "Loi visant à encourager l’implantation, la sauvegarde et l’entretien de surfaces de compensation écologique"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172119/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/172120/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31109"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ Art. 10 Commission consultative
 1 Une commission consultative assiste la direction générale (2) dans l’application des tâches relevant de la loi.
 2 Elle lui donne les préavis que la direction générale (2) sollicite à propos des requêtes dont celle-ci est saisie.
 3 Elle procède régulièrement à une évaluation d’ensemble de l’application de la loi et lui fait rapport à ce propos.
-4 Elle est nommée au début de chaque législature par le Conseil d’Etat et comprend 6 membres :
+4 Elle est nommée par le Conseil d’Etat et comprend 6 membres : (4)
 a) 1 représentant du département chargé de l’agriculture (ci-après : département);
 b) 1 représentant du département chargé de la nature et du paysage (3);
 c) 2 représentants des milieux agricoles, sur proposition d'AgriGenève; (1)
@@ -111,12 +111,15 @@ Entrée en vigueur
 21.10.2004
 11.11.2008
 18.05.2010
+02.07.2010
 
 01.01.2005
 11.11.2008
 18.05.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 10/4c
 2. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/2, 10/1, 10/2, 11/1, 12/2, 12/3, 13)
 3. n.t. : rectification selon 7C/1, B 2 05 (10/4b)
+4. n.t. : 10/4 phr. 1
