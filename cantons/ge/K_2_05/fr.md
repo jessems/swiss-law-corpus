@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 lang: "fr"
-version: "2010-07-06"
-source: "https://www.lexfind.ch/tolv/177400/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/177401/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31598"
 format: "pdf"
 ---
@@ -112,8 +112,8 @@ d’administration.
 Art. 9 (25) Secret de fonction
 1 Les conseils d’administration, les directeurs et le personnel des établissements sont soumis au secret de fonction, sans préjudice de leur soumission, pour ceux qui y sont tenus, au
 secret professionnel institué par l’article 321 du code pénal.(30)
-2 Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public et l’accès aux
-documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
+2 Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux
+documents et la protection des données personnelles(34), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
 3 Le personnel médical et ses auxiliaires ne communiquent des indications sur les affections des malades et les traitements suivis par eux au personnel non médical que dans les
 limites nécessaires à l’administration des soins et à leur facturation.
 4 L’obligation de garder le secret subsiste après la cessation des rapports de service.
@@ -178,8 +178,8 @@ La facturation et le recouvrement des frais relatifs aux prestations dispensées
 
 Chapitre VI Services sociaux
 Art. 14 Activités
-1 Les services sociaux des établissements collaborent avec l’administration et les services médicaux dans le cadre de leurs attributions.
 
+1 Les services sociaux des établissements collaborent avec l’administration et les services médicaux dans le cadre de leurs attributions.
 2 Ils coordonnent leurs activités avec celles d’autres services sociaux.
 
 Chapitre VII Admission des malades
@@ -258,10 +258,10 @@ Conseil d’Etat prévu par l’article 38 de cette loi institue une commission 
 n'exerçant pas simultanément une fonction professorale lorsque, d'une part, la spécificité et le bon fonctionnement d'un service médical le requièrent et que, d'autre part, l'université
 n'envisage pas la création d'un poste professoral.
 5 Les médecins chefs de service sont engagés pour un premier mandat de trois ans. Durant cette période, chacune des parties peut mettre fin aux rapports de service, moyennant un
-préavis de 6 mois pour la fin d'un mois. La loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 14 décembre 1997, est applicable
-pour le surplus.
-6 Les prestations des médecins chefs de service exerçant simultanément une fonction universitaire sont soumises à une procédure d'appréciation hospitalo-universitaire définie
+préavis de 6 mois pour la fin d'un mois. La loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(34), du 4
+décembre 1997, est applicable pour le surplus.
 
+6 Les prestations des médecins chefs de service exerçant simultanément une fonction universitaire sont soumises à une procédure d'appréciation hospitalo-universitaire définie
 conjointement par les Hôpitaux universitaires de Genève et par l'université.
 7 L'appréciation porte sur les aptitudes cliniques, pédagogiques, scientifiques, d'organisation et de gestion.
 8 L'université est consultée par les Hôpitaux universitaires de Genève avant toute résiliation de rapports de service d'un médecin chef de service exerçant simultanément une fonction
@@ -386,22 +386,6 @@ a. : chap. II du titre II (22-25), chap. III du titre II (26-29), chap. IV du ti
 20. n.t. : 17A/5
 21. n.t. : 17C/6
 22. n. : 11B; n.t. : 11/A (note)
-23. n. : 2/2e
-24. n. : 17E/2;
-n.t. : 10A, 17A/1c, 17C/1, 17C/6;
-a. : 11A/4
-25. n.t. : 9
-26. n. : 21A bis; a. : 21A/2
-27. n.t. : 6/4
-28. n. : (d. : 20/2-6 >> 20/3-7) 20/2;
-n.t. : 20/1a
-29. n.t. : rectification selon 7C/1, B 2 05 (17B)
-30. n. : 9A;
-n.t. : 9/1, 9/9, 10A, 17;
-a. : chap. VIII, 17A-17E
-31. n.t. : 11/2, 21A bis/3
-32. n. : (d. : 11/2 >> 11/3) 11/2
-33. n.t. : rectification selon 7C/1, B 2 05 (5/3, 12/2b)
 
 15.09.1988
 
@@ -434,18 +418,17 @@ a. : chap. VIII, 17A-17E
 
 23.03.1995
 14.09.1995
-21.02.1997
-21.01.2000
+21.02.19976
+11
+21.01.200026
 11.05.2001
 
 13.05.1995
 11.11.1995
 12.04.1997
-18.03.2000
-01.09.2001
 
 05.10.2001
-25.10.2002
+25.10.200239
 18.03.2005
 15.12.2005
 
@@ -454,7 +437,7 @@ a. : chap. VIII, 17A-17E
 14.05.2005
 14.02.2006
 
-28.02.2006
+28.02.200652
 07.04.2006
 
 28.02.2006
@@ -463,13 +446,36 @@ a. : chap. VIII, 17A-17E
 13.06.2008
 07.05.2010
 18.05.2010
+31.08.2010
 
 17.03.2009
 06.07.2010
 18.05.2010
+31.08.2010
 
 a. loi publiée sous l’ancienne référence
 J 6 1,5 puis changée en K 2 1 lors de sa promulgation
 Modifications :
 
+23. n. : 2/2e
+24. n. : 17E/2;
+n.t. : 10A, 17A/1c, 17C/1, 17C/6;
+a. : 11A/4
+25. n.t. : 9
+26. n. : 21A bis; a. : 21A/2
+27. n.t. : 6/4
+28. n. : (d. : 20/2-6 >> 20/3-7) 20/2;
+n.t. : 20/1a
+29. n.t. : rectification selon 7C/1, B 2 05 (17B)
+30. n. : 9A;
+n.t. : 9/1, 9/9, 10A, 17;
+a. : chap. VIII, 17A-17E
+31. n.t. : 11/2, 21A bis/3
+32. n. : (d. : 11/2 >> 11/3) 11/2
+33. n.t. : rectification selon 7C/1, B 2 05 (5/3, 12/2b)
+34. n.t. : rectification selon 7C/1, B 2 05 (9/2, 21A bis/5)
+
 01.01.1988
+
+18.03.2000
+01.09.2001
