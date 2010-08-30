@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10"
 title: "Loi sur les allocations familiales"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/170639/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/170640/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30966"
 format: "pdf"
 ---
@@ -187,21 +187,23 @@ c) si elle offre la garantie d’une saine gestion, assurée par un conseil qui,
 d’employeurs et de salariés.
 2 Sont également autorisées à appliquer la présente loi les caisses privées qui sont gérées par une caisse de compensation AVS et qui se sont préalablement annoncées au fonds
 cantonal de compensation des allocations familiales prévu par l'article 31. (13)
-Art. 15 Procédure d’autorisation
-Les associations qui veulent obtenir une autorisation de pratiquer pour une caisse d’allocations familiales doivent présenter une demande écrite au Conseil d’Etat et joindre les statuts de
-la caisse, ainsi que les documents nécessaires pour déterminer si les conditions de l’article 14 sont réalisées.
+Art. 15(14) Procédure d’autorisation
+1 Les associations qui veulent obtenir une autorisation de pratiquer pour une caisse d'allocations familiales doivent présenter une demande écrite au département de la solidarité et de
+l’emploi (ci-après : département) et joindre les statuts de la caisse, ainsi que les documents nécessaires pour déterminer si les conditions de l'article 14 sont réalisées.
+2 La décision du département peut faire l’objet d’un recours, dans un délai de 30 jours à partir de sa notification, devant le Tribunal cantonal des assurances sociales.
 Art. 16(13) Fusion et dissolution d'une caisse; retrait de l'autorisation
-1 Toute décision de fusion ou de dissolution doit être prise par l'organe compétent de la caisse et portée sans délai à la connaissance du Conseil d'Etat qui fixe la date de la fusion ou
-de la dissolution.
+1 Toute décision de fusion ou de dissolution doit être prise par l'organe compétent de la caisse et portée sans délai à la connaissance du département qui fixe la date de la fusion ou de
+la dissolution.(14)
 2 Lorsque l'une des conditions énumérées à l'article 14 n'est plus remplie de façon permanente ou que les organes d'une caisse se sont rendus coupables de manquements graves et
-réitérés à leurs devoirs, le Conseil d'Etat retire l'autorisation de pratiquer ou dissout la caisse.
+réitérés à leurs devoirs, le département retire l'autorisation de pratiquer ou dissout la caisse. La décision du département peut faire l’objet d’un recours, dans un délai de 30 jours à partir
+de sa notification, devant le Tribunal cantonal des assurances sociales.(14)
 3 L'excédent de liquidation est versé au fonds cantonal de compensation des allocations familiales, sous réserve d'une reprise de cet excédent par une autre caisse ou par les
 associations fondatrices, pour les allocations familiales de leurs membres, lorsqu'il y a fusion ou dissolution.
 Art. 17 Contrôle et révision
 1 Les caisses doivent être contrôlées chaque année par un organe de révision neutre.
 2 La révision doit s’étendre à la comptabilité, à la gestion ainsi qu’à l’application conforme des dispositions légales.
-3 Au plus tard à la fin du 2 e trimestre de chaque année, les caisses fournissent au Conseil d’Etat le rapport des vérificateurs et les comptes spécifiques au régime légal des allocations
-familiales pour le canton de Genève, établis sur le modèle du plan comptable de la sécurité sociale fédérale.(6)
+3 Au plus tard à la fin du 2 e trimestre de chaque année, les caisses fournissent au département le rapport des vérificateurs et les comptes spécifiques au régime légal des allocations
+familiales pour le canton de Genève, établis sur le modèle du plan comptable de la sécurité sociale fédérale.(14)
 4 Les caisses doivent en outre indiquer le pourcentage affecté à la couverture des frais de gestion ainsi que le nombre et le genre des allocations versées. (6)
 
 Chapitre III Caisses d’allocations familiales publiques
@@ -262,7 +264,6 @@ survivants, applicable par analogie.
 
 Titre V Couverture financière
 Art. 26(13) Principe
-
 1 A l'exclusion des prestations versées par la caisse d'allocations familiales pour personnes sans activité, les allocations familiales sont financées par :
 a) les contributions des employeurs;
 b) les contributions des personnes physiques tenues de s'affilier à une caisse d'allocations familiales.
@@ -341,9 +342,9 @@ de la procédure.
 Art. 38A(9) Recours et action
 1 Les décisions sur opposition, et celles contre lesquelles la voie de l'opposition n'est pas ouverte, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances
 sociales, dans un délai de 30 jours à partir de leur notification.
+
 2 Le Tribunal cantonal des assurances sociales, saisi par la voie d'action directe, statue sur les différends entre caisses d'allocations familiales relatifs à l'application de la présente loi.
 Art. 38B(9) Révision et reconsidération
-
 1 Les décisions et les décisions sur opposition formellement passées en force sont soumises à révision si le bénéficiaire ou les caisses, respectivement le fonds cantonal de
 compensation des allocations familiales, découvrent subséquemment des faits nouveaux importants ou trouvent des nouveaux moyens de preuve qui ne pouvaient être produits avant.
 2 Les caisses ou le fonds cantonal de compensation des allocations familiales peuvent revenir sur les décisions ou les décisions sur opposition formellement passées en force
@@ -461,7 +462,11 @@ L sur les allocations familiales
 01.07.2008
 01.01.2009
 
-Modifications et commentaires :
+02.07.2010
+
+31.08.2010
+
+Modifications et commentaire :
 a. ad 2/1b, 28 : (entrée en vigueur différée)
 1. n.t.: 27/2, 28/1 (ATF du 30.10.1997)
 2. n.t. : 32
@@ -480,3 +485,4 @@ a. : 19, 23/4, 24/4, 28-29, 30/2, 33-34
 13. n. : 2A, 2B, 3A, 3B, 3C, 4/4d, 7A, 11/3, 12B/5, 14/2, 49/e;
 n.t. : 2, 3, 5, 6, 7, 8, 10, 12, 12A, 16, 18, 21, 22/1, 22/3, 23, 24/1, 24/2, 26, 27/3, 27/4, 30/3, 31/1, 31/2, 32, 35/1, 35/2, 38C/c, titre VII, 43, 44/5, 45;
 a. : 9, 31/7, 42
+14. n.t. : 15, 16/1, 16/2, 17/3
