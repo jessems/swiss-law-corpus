@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174867/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/174868/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -140,8 +140,8 @@ e) la formation continue des enseignants. (12)
 4 Il assure la coordination dans le domaine de la formation initiale du corps enseignant à l'université de Genève. (12)
 Art. 10(12) Attributions de la directrice ou du directeur d'établissement scolaire
 1 La directrice ou le directeur est responsable de la direction pédagogique et administrative de l'établissement scolaire dont la direction lui est confiée. Les dispositions relatives aux
-droits et devoirs de la directrice ou du directeur d'établissement scolaire figurent dans le règlement d'application de la loi générale relative au personnel de l'administration cantonale et
-des établissements publics médicaux, du 24 février 1999, et dans celui sur les cadres supérieurs de l'administration cantonale, du 22 décembre 1975.
+droits et devoirs de la directrice ou du directeur d'établissement scolaire figurent dans le règlement d'application de la loi générale relative au personnel de l'administration cantonale, du
+pouvoir judiciaire et des établissements publics médicaux (19), du 24 février 1999, et dans celui sur les cadres supérieurs de l'administration cantonale, du 22 décembre 1975.
 2 Sur les plans administratif et pédagogique, la directrice ou le directeur d’établissement scolaire est chargé de mettre en œuvre les conditions d'une formation des élèves efficace et
 équitable. A cette fin et en fonction des objectifs pédagogiques du projet d'établissement, elle ou il est responsable :
 a) du bon fonctionnement et de l'évolution de l'établissement dans le domaine de l'enseignement;
@@ -237,6 +237,14 @@ correspondant notamment à ses aptitudes. Ils s’efforcent en outre de placer l
 Art. 20(14) Présence obligatoire à l’école
 Les parents ne peuvent garder leurs enfants à la maison que s'ils y sont expressément autorisés par la directrice ou le directeur d'établissement scolaire. Ce principe est également
 applicable aux élèves admis en scolarité facultative, conformément à l'article 7A de la loi sur l'instruction publique, du 6 novembre 1940.
+Art. 20A(18) Eloignement momentané
+1 La direction de l'établissement scolaire peut éloigner un élève de l'établissement, momentanément et avec effet immédiat, pour une durée qui ne peut dépasser 1 semaine scolaire
+d'affilée, ni excéder 3 semaines au cours de la même année scolaire.
+2 L’éloignement momentané est une mesure de protection urgente de l'élève ou d'autres élèves, ou de la communauté scolaire, indépendante de toute infraction à la discipline.
+3 Il est assorti en principe :
+a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou des représentants légaux ou, le cas échéant, au sein de l'établissement;
+b) et/ou, au besoin, d'un accompagnement éducatif ou d'un soutien psychologique, avec l'accord des parents ou des représentants légaux.
+4 La direction de l'établissement peut demander la contribution des services de l'office de la jeunesse, de l'office médico-pédagogique ou d'autres institutions.
 
 Section 2 Inscriptions
 Art. 21 Inscriptions
@@ -275,6 +283,7 @@ Art. 26 Classes prescrites – Enseignement spécialisé
 1 Lorsque la santé ou le développement de l’enfant le commande, le département, après examen approfondi de la situation, peut placer l’élève dans une autre classe ou une autre
 école.
 2 L'élève peut être placé dans une classe ou institution spécialisée selon les procédures internes établies entre le service médico-pédagogique et la direction générale de
+
 l'enseignement primaire.(12)
 3 Dans les cas cités aux alinéas 1 et 2, les parents doivent être préalablement entendus. S’ils ne peuvent admettre les décisions prises, ils renoncent de ce fait à faire instruire leurs
 enfants dans une école publique.
@@ -283,7 +292,6 @@ Section 4 Absences, arrivées tardives
 Art. 27 Absences
 1 Dès leur admission en scolarité facultative ou obligatoire, les élèves sont autorisés à s’absenter en cas de maladie, d’accident, de deuil ou de force majeure.
 2 Une attestation du médecin traitant est exigée lorsque l’enfant relève d’une maladie contagieuse.
-
 3 Pour toute absence qui peut être prévue, les parents sont tenus d’adresser préalablement à la directrice ou au directeur d'établissement scolaire une demande de congé écrite et
 motivée, le cas échéant, avec une pièce justificative à l’appui.(12)
 4 En cas d'absence non motivée ou dont le motif n'est pas reconnu valable, une sanction peut être infligée, soit à l'enfant, soit à ses parents. L'amende infligée aux parents ne peut en
@@ -356,17 +364,43 @@ informations de même nature. (12)
 7 Au niveau cantonal, l’association faîtière est informée et consultée par la direction générale de l’enseignement primaire sur des questions d’intérêt général concernant l’enseignement
 et la vie de l’école publique genevoise. Réciproquement, l’association faîtière peut exprimer son avis et demander des informations de même nature.(9)
 
-Section 8 Voies de recours
-Art. 38(5) Recours
-1 Toute décision d’une directrice ou d'un directeur d'établissement scolaire, d'une inspectrice ou d’un inspecteur spécialisé peut faire l’objet d’un recours auprès de la direction générale
-de l’enseignement primaire dans un délai de 30 jours.(12)
-2 Les décisions de la direction générale de l’enseignement primaire peuvent faire l’objet d’un recours auprès de la conseillère ou du conseiller d’Etat chargé du département dans les 30
-jours dès la communication de la décision.
-3 Les décisions de la conseillère ou du conseiller d’Etat chargé du département, relatives à l’orientation scolaire, à la promotion au degré supérieur ainsi qu’au prononcé d’une sanction
-supérieure à 3 jours de renvoi scolaire, peuvent faire l’objet d’un recours au Tribunal administratif. Les autres décisions de la conseillère ou du conseiller d’Etat chargé du département
-sont définitives.
-4 Les notes scolaires, ainsi que l’évaluation chiffrée ou non d’un travail, ne peuvent être revues par l’autorité de recours. Elles ne peuvent pas faire l’objet d’un recours sauf pour motif
-d’illégalité ou d’arbitraire en cas de non-promotion ou de changement d’orientation scolaire exclusivement.
+Section 8(18) Discipline et sanctions
+Art. 38(18) Discipline
+
+1 L'élève qui, dans le cadre scolaire ou lors d'activités organisées par ou placées sous la responsabilité de l'établissement, enfreint les lois ou les règlements ou ne se conforme pas
+aux instructions des membres du personnel de l'établissement ou d'une autorité scolaire, soit intentionnellement, soit par négligence, commet une faute disciplinaire.
+2 Une tenue vestimentaire correcte et adaptée au lieu scolaire est exigée des élèves.
+3 L'usage des appareils de communication mobiles est interdit dans les bâtiments scolaires.
+4 Une agression contre un membre de la communauté scolaire ou une atteinte à ses biens, commise hors périmètre de l'établissement scolaire et en dehors d'une activité organisée par
+ou placée sous la responsabilité de l'école, peut également être considérée comme une faute disciplinaire.
+5 Une faute disciplinaire entraîne une intervention pédagogique et/ou une sanction disciplinaire, figurant aux articles 38A à 38C, proportionnées à la gravité de l'infraction.
+6 Toute intervention pédagogique ou toute sanction doit, dans la mesure du possible, revêtir un caractère éducatif.
+Art. 38A(18) Interventions pédagogiques
+1 Sont de la compétence de l'enseignante ou de l'enseignant les interventions pédagogiques suivantes :
+a) la notification écrite aux parents ou aux représentants légaux de la transgression commise par l'élève;
+b) la demande à l'élève de réparer sa faute dans la mesure du possible et le cas échéant de présenter ses excuses orales ou écrites;
+c) la rédaction par l'élève d'un travail de réflexion;
+d) l'entretien avec l'élève et ses parents ou ses représentants légaux, suivi le cas échéant d'une confirmation écrite et d'une mise en garde de l'élève;
+e) l'exclusion de l'élève de la classe pour 2 heures au plus, accompagnée d'une prise en charge complète dans une autre classe de l'établissement scolaire.
+2 Les interventions pédagogiques peuvent être cumulées entre elles.
+3 Les interventions pédagogiques, même cumulées, ne sont pas sujettes à recours.
+Art. 38B(18) Sanctions disciplinaires
+1 Sont de la compétence de la directrice ou du directeur d'établissement scolaire les sanctions disciplinaires suivantes :
+a) une retenue à l'école hors du temps scolaire d'une demi-journée au plus assortie d'un encadrement adéquat;
+b) le renvoi temporaire de l'établissement scolaire d'une durée maximale d'une semaine scolaire d'affilée et n'excédant pas 3 semaines au cours de la même année scolaire,
+assorti d'un encadrement adéquat.
+2 Toute sanction est assortie d'un travail scolaire à effectuer par l'élève, selon les cas à l'école ou à domicile sous la responsabilité de ses parents ou de ses représentants légaux.
+3 Toute sanction peut au besoin être assortie d'un accompagnement éducatif ou d'un soutien psychologique de l'élève avec l'accord des parents ou des représentants légaux. Les
+services de l'office de la jeunesse, l'office médico-pédagogique ou d'autres institutions peuvent être sollicités à cet effet.
+4 Les parents ou les représentants légaux sont informés à l'avance de l'exécution de la sanction et du travail attendu de l'élève.
+Art. 38C(18) Suspension provisoire
+1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la direction de l'établissement scolaire, à compter du jour où elle apprend les
+faits, dans l'attente du prononcé d'une sanction disciplinaire.
+2 La suspension provisoire ne peut excéder 1 semaine scolaire d’affilée.
+3 Elle est assortie :
+a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou des représentants légaux ou, le cas échéant, au sein de l'établissement scolaire;
+b) et/ou, au besoin, d'un accompagnement éducatif ou d’un soutien psychologique avec l'accord des parents ou des représentants légaux.
+4 La direction de l'établissement scolaire peut demander la contribution des services de l'office de la jeunesse, de l'office médico-pédagogique ou d'autres institutions.
 
 Chapitre VI Evaluation scolaire
 Section 1(10) Principes
@@ -508,6 +542,7 @@ consultation des enseignantes et des enseignants intervenant auprès de l'élèv
 estobligatoirement assorti de mesures d'accompagnement, prises selon les modalités précisées à l'alinéa 2. Mention est faite dans le livret scolaire de la décision de redoublement ou
 de la décision de passage par dérogation avec mesures d'accompagnement.(12)
 Art. 52(10) Redoublement
+
 1 Un redoublement d'une année durant l'école primaire peut être décidé à titre exceptionnel. En règle générale, il ne peut cependant intervenir qu'une seule fois pendant la scolarité
 primaire de l'élève. En cas de nouvelle insuffisance en fin d'année, des mesures particulières doivent alors être mises en place.
 2 La décision de redoublement d'une année est prononcée par la directrice ou le directeur d'établissement scolaire. (12) Elle est fondée sur :
@@ -519,14 +554,14 @@ e) si nécessaire, une évaluation pédagogique complémentaire de l'élève con
 3 Le programme et les conditions d'apprentissage pendant le redoublement sont définis en référence aux objectifs et en fonction des besoins de l'élève et de son développement.
 Art. 53(10) Passage au cycle d'orientation
 1 L'élève qui a obtenu une note au moins égale à 3,0 de moyenne annuelle dans les disciplines français I (communication), français II (grammaire, vocabulaire, conjugaison,
-orthographe), et mathématiques passe au cycle d'orientation. Il est admis dans l'un des trois regroupements dont il remplit les conditions définies par le règlement du cycle d'orientation,
-du 10 octobre 2001.
+orthographe) et mathématiques passe au cycle d'orientation. Il est admis dans l'un des 3 regroupements dont il remplit les conditions définies par le règlement du cycle d'orientation, du
+9 juin 2010. (17)
 2 Lorsque l'élève n'a pas obtenu la note 3,0 de moyenne annuelle dans l'une de ces disciplines, la directrice ou le directeur d'établissement scolaire décide, après consultation des
 enseignantes et des enseignants et des parents, d'un redoublement ou non de la 6 e année primaire. Si la décision ne donne pas lieu à un redoublement, l'orientation de l'élève est faite
 de cas en cas en concertation avec le cycle d'orientation et les écoles pré-professionnelles.(12)
 3 L'orientation de l'élève, admis ou admis par dérogation au cycle d'orientation, est de la responsabilité de ce dernier.
-Art. 54(10) Admission au cycle d'orientation
-Pour le surplus, l'admission au cycle d'orientation de l'enseignement secondaire est déterminée par le règlement du cycle d'orientation, du 10 octobre 2001.
+Art. 54(17) Admission au cycle d'orientation
+Pour le surplus, l'admission au cycle d'orientation de l'enseignement secondaire est déterminée par les règlements du cycle d'orientation.
 Art. 55(10) Livret de scolarité
 1 L'enseignant tient à jour le livret de scolarité obligatoire, établi pour tout enfant scolarisé.
 2 L'état civil de l'enfant, ses changements de domicile, ses mutations au cours de la scolarité, ses notes annuelles de travail sont inscrites dans ce livret.
@@ -537,28 +572,34 @@ Art. 56(10) Fête des promotions
 1 L’année scolaire se termine par la fête des promotions. Celle-ci a lieu dans la semaine qui précède les vacances d’été, au plus tôt le mercredi.
 2 La présence des enseignants et des élèves aux manifestations organisées par l’autorité communale à l’occasion de cette fête est obligatoire.
 
-Section 7(10) Travaux à domicile, discipline et sécurité
+Section 7(18) Travaux à domicile et sécurité
 Art. 57(10) Travaux à domicile
 1 En règle générale, pour les degrés 4P, 5P et 6P, l'enseignant donne des travaux à faire à domicile. Toutefois, il peut modifier cette pratique en renseignant précisément les parents de
 ses élèves et avec l'accord de la directrice ou du directeur d'établissement scolaire. Des dispositions internes en précisent les modalités d'application.(12)
-
 2 Les devoirs doivent être préparés ou choisis de telle sorte que les enfants puissent les faire sans aide. La nature et la durée des travaux à domicile sont fixées dans les dispositions
 internes.
 Etudes surveillées
 
 3 Des études surveillées sont organisées par la direction de l'établissement scolaire en fonction des besoins recensés. (12)
-Art. 58(10) Discipline
-1 L’enseignant a le devoir d’intervenir envers tout élève qui, par son comportement, enfreint les règles qui sont à la base du bon fonctionnement de la classe ou de l’école. Il doit choisir
-une sanction à valeur éducative (réprimande, réparation du dommage, travail supplémentaire ou autre intervention pédagogique) et prévenir les parents. Un enfant ne peut être mis à la
-porte de la classe pour des raisons de discipline.
-2 Dans les cas graves, il avise la directrice ou le directeur d'établissement scolaire qui informe, si nécessaire, le service compétent de l'office de la jeunesse. (12)
-3 Une sanction collective infligée à toute une classe est une mesure exceptionnelle.
-4 Le renvoi temporaire de l'école est du ressort de la directrice ou du directeur d'établissement scolaire, ou de l'inspectrice ou de l’inspecteur spécialisé. (12)
+Art. 58(18)
 Art. 59(10) Mesures de sécurité contre l’incendie
 En prévision d’un sinistre, les élèves doivent être habitués à évacuer l’école sans incident, dans le minimum de temps. A cet effet, des exercices sont organisés chaque année scolaire;
 le premier exercice d’évacuation doit avoir lieu dans le courant du mois de septembre.
 
-Chapitre VII Prestations des services de l’office de la jeunesse
+Chapitre VII(18) Voies de recours
+Art. 59A(18) Recours hiérarchique
+1 Toute décision d'une directrice ou d'un directeur d'établissement scolaire peut faire l'objet d'un recours auprès de la direction générale de l'enseignement primaire.
+2 Le délai de recours contre les décisions prises en application des articles 20A, 38A, 38B et 38C est de 10 jours dès la communication de la décision. La direction générale statue dans
+un délai de 10 jours dès réception du recours.
+3 Dans les autres cas, le délai de recours est de 30 jours dès la communication de la décision.
+4 Les notes scolaires, ainsi que l'évaluation chiffrée ou non d'un travail, ne peuvent être revues par l'autorité de recours. Elles ne peuvent pas faire l'objet d'un recours sauf pour motif
+d'illégalité ou d'arbitraire en cas de non-promotion ou de changement d'orientation scolaire exclusivement.
+Art. 59B(18) Recours au Tribunal administratif
+1 Les décisions de la direction générale relatives aux articles 20A et 38A à 38C ainsi que celles relatives à l'orientation scolaire ou à la promotion au degré supérieur peuvent faire l'objet
+d'un recours au Tribunal administratif. Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.
+2 L’article 59A, alinéa 4, est applicable.
+
+Chapitre VIII(18) Prestations des services de l’office de la jeunesse
 Art. 60(10) Signalement
 1 Le corps enseignant signale au service de l’office de la jeunesse compétent un élève dont les difficultés familiales, sociales ou médicales ne peuvent être résolues dans le cadre
 scolaire.
@@ -580,6 +621,7 @@ scolaire ou de l'inspectrice ou de l'inspecteur spécialisé.(12)
 2 Il organise en outre des activités sportives, artistiques, culturelles et de loisirs lors du congé hebdomadaire ainsi que des camps et autres activités durant les vacances scolaires.
 3 Il informe sur les diverses activités périscolaires organisées à l’intention des jeunes.
 Art. 64(10) Service médico-pédagogique
+
 1 Le service médico-pédagogique, compétent pour toutes les questions relatives à l'hygiène et à la santé mentale des mineurs, intervient sur demande des parents, de la directrice ou
 du directeur d'établissement scolaire, de l'inspectrice ou de l'inspecteur spécialisé, du corps enseignant ou d'autres instances, en faveur des enfants qui présentent des difficultés
 particulières de comportement, de relation, de compréhension, d'acquisition ou tout autre problème de développement psychosensoriel.(12)
@@ -613,7 +655,7 @@ Soins
 
 2 Sur demande, la clinique dentaire de la jeunesse fournit des soins aux enfants. Les critères d’admission ainsi que les tarifs sont établis par le département (16).
 
-Chapitre VIII Rôle et charges des communes
+Chapitre IX(18) Rôle et charges des communes
 Art. 72(10) Rôle et charges
 Dans le cadre de l’enseignement primaire, les autorités communales ont les compétences et charges suivantes :
 Application des lois et règlements
@@ -624,7 +666,6 @@ Locaux et mobiliers scolaires
 
 b) elles mettent à disposition les locaux et le mobilier scolaires nécessaires à l'enseignement primaire selon les indications fournies par les directrices et directeurs
 d'établissement scolaire (division ordinaire) ou les inspecteurs et inspectrices (division spécialisée) et en conformité avec le règlement relatif à la construction, à la rénovation et à
-
 la transformation des locaux scolaires de l'enseignement primaire, du 28 juin 1989;(12)
 Entretien et énergie
 
@@ -655,11 +696,11 @@ conformément à l'article 27A, alinéas 1 et 2, de la loi sur l'instruction pub
 primaire.
 Les classes élémentaires de la Ville de Genève mises à part, la fête des promotions a lieu dans la semaine qui précède les vacances d'été, au plus tôt le jeudi. (12)
 
-Chapitre IX Dispositions finales et transitoires
-Art. 73(10) Dispositions internes
-1 La direction générale de l’enseignement primaire complète et précise le présent règlement par des dispositions internes établies et mises à jour en liaison avec les associations
-représentatives du personnel, les associations de parents et l’association des communes genevoises. Ces associations sont consultées sur les questions générales les concernant
-directement.
+Chapitre X(18) Dispositions finales et transitoires
+Art. 73(10) Directives internes(18)
+1 La direction générale de l'enseignement primaire complète et précise le présent règlement par des directives internes établies et mises à jour en liaison avec les associations
+représentatives du personnel, les associations de parents et l'Association des communes genevoises. Ces associations sont consultées sur les questions générales les concernant
+directement.(18)
 2 Au niveau de l'établissement scolaire, la directrice ou le directeur établit et précise les délégations de responsabilité ainsi que les directives complémentaires nécessaires en liaison
 avec le corps enseignant ou ses représentants.(12)
 Art. 74(10) Clause abrogatoire
@@ -722,6 +763,14 @@ a. : 27/4 phr. 2, 62
 11.11.2008
 16. n.t. : rectification selon 7C/1, B 2 05 (11/3, 71/2)
 18.05.2010
+17. n.t. : 53/1, 54
+09.06.2010
+18. n. : 20A, 38A, 38B, 38C, ( d. : chap. VII-IX >> chap. VIII-X) chap. VII, 59A, 59B;
+23.06.2010
+n.t. : section 8 du chap. V, 38, section 7 du chap. VI, 73 (note), 73/1;
+a. : 58
+19. n.t. : rectification selon 7C/1, B 2 05 (10/1)
+31.08.2010
 
 14.09.1995
 23.03.1996
@@ -742,3 +791,7 @@ a. : 27/4 phr. 2, 62
 11.09.2008
 11.11.2008
 18.05.2010
+30.08.2010
+30.08.2010
+
+31.08.2010
