@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.14"
 title: "Règlement concernant la formation des maîtresses et maîtres de disciplines spéciales de l’enseignement primaire"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171372/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/171373/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31030"
 format: "pdf"
 ---
@@ -133,9 +133,9 @@ l’Association suisse des thérapeutes en psychomotricité travaillant dans le 
 4 Conformément à la procédure prévue aux articles 43 à 48 du règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes
 écoles, du 12 juin 2002, la nomination intervient au terme d'une période d'emploi de 3 ans qui comprend l'année de formation pédagogique.(4)
 Art. 13 Indemnités d’études
-En application de l’article 30 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21
-décembre 1973, les candidats reçoivent, durant leur année de formation pédagogique, une indemnité correspondant aux 90% du traitement initial de la classe prévue pour la fonction à
-laquelle ils appartiennent, au prorata du nombre d’heures d’activité.
+En application de l’article 30 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements
+hospitaliers(6), du 21 décembre 1973, les candidats reçoivent, durant leur année de formation pédagogique, une indemnité correspondant aux 90% du traitement initial de la classe
+prévue pour la fonction à laquelle ils appartiennent, au prorata du nombre d’heures d’activité.
 Art. 14 Autres dispositions applicables
 Outre les dispositions du présent règlement, les candidats aux fonctions de maîtresses et maîtres de disciplines spéciales sont soumis aux lois, règlements, instructions et ordres de
 service concernant le personnel de l’enseignement primaire.
@@ -167,12 +167,14 @@ Entrée en vigueur
 12.06.2002
 25.06.2008
 18.05.2010
+31.08.2010
 
 22.11.1990
 05.04.2001
 01.09.2002
 03.07.2008
 18.05.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 4/c
@@ -180,3 +182,4 @@ Modifications :
 3. n.t. : 11/2, 12/4
 4. n.t. : 11/2, 12/4
 5. n.t. : rectification selon 7C/1, B 2 05 (1)
+6. n.t. : rectification selon 7C/1, B 2 05 (13)
