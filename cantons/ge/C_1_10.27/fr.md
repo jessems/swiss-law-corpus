@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "C 1 10.27"
-title: "Règlement du cycle d’orientation"
+title: "Règlement du cycle d'orientation 2001"
 lang: "fr"
-version: "2008-07-03"
-source: "https://www.lexfind.ch/tolv/173347/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/173348/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31231"
 format: "pdf"
 ---
 
-Règlement du cycle d’orientation
-(RCO)
+Règlement du cycle d'orientation 2001(6)
+(RCO-2001)
 
 C 1 10.27
 
@@ -18,14 +18,19 @@ Tableau historique
 du 10 octobre 2001
 (Entrée en vigueur : 27 août 2001)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu le concordat intercantonal sur la coordination scolaire, du 29 octobre 1970, en particulier ses articles 2, 3 et 4;
-vu la loi sur l’instruction publique, du 6 novembre 1940 (ci-après : loi sur l’instruction publique), en particulier ses articles 4, 5, 6, 7A, 7B, 8A, 9 à 13, 20B à 20D, 44, 44A, 45 à 48;
+vu la loi sur l'instruction publique, du 6 novembre 1940 (ci-après : la loi sur l'instruction publique); (6)
 vu le règlement de l’enseignement secondaire, du 14 octobre 1998, titres I, III, IV et VI,
 arrête :
 
-Chapitre I Objectifs du cycle d’orientation
-Art. 1 Objectifs généraux
+Chapitre I(6) Champ d’application et objectifs du cycle d’orientation
+Art. 1 (6) Champ d'application
+Le présent règlement s'applique :
+a) pour l'année scolaire 2010-2011 aux élèves des 7 e , 8 e et 9 e années;
+b) pour l'année scolaire 2011-2012 aux élèves des 10 e et 11e années;
+c) pour l'année scolaire 2012-2013 aux élèves de 11 e année.
+Art. 1A (6) Objectifs généraux
 1 Le cycle d’orientation regroupe les degrés 7, 8 et 9 de la scolarité obligatoire. Il représente le secondaire I.
 2 Il dispense un enseignement de culture générale et vise à développer l’ouverture d’esprit, la faculté de discernement, l’autonomie, la solidarité, toutes compétences qui contribuent à
 l’éducation citoyenne. A l’articulation entre l’école primaire et le secondaire II, il assure un équilibre dans le développement des différentes aptitudes (intellectuelles, manuelles,
@@ -65,8 +70,8 @@ notamment dans les domaines de l’enseignement, des programmes, des manuels, de
 Chapitre III Corps enseignant
 Art. 6 Statut et missions de la maîtresse ou du maître
 1 Le statut des maîtresses et des maîtres du cycle d'orientation est défini au titre V, chapitre III, de la loi sur l'instruction publique, et au titre IV de la loi concernant le traitement et les
-diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973, ainsi qu'au règlement fixant le statut des membres du corps
-enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002.(5)
+diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(8), du 21 décembre 1973, ainsi qu'au règlement fixant le statut
+des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002.(5)
 2 La maîtresse ou le maître est responsable de l’enseignement qui lui est confié. Elle ou il doit participer à l’éducation des élèves. Elle ou il applique les prescriptions légales et
 réglementaires. A cette fin, elle ou il reçoit des autorités scolaires les moyens nécessaires pour approfondir ses connaissances, notamment dans le cadre de la formation continue.
 3 Dans le cadre des dispositions fédérales et intercantonales, elle ou il participe à l’établissement des plans d’études avec les collègues de sa discipline.
@@ -90,6 +95,7 @@ sur la vie générale de l’école. A cette occasion, elles ou ils peuvent donn
 2 La présence des maîtresses et des maîtres à cette conférence est obligatoire.
 Art. 9 Assemblée des maîtres
 Trois fois par an, les maîtresses et les maîtres d’un collège peuvent se réunir en assemblée de maîtres pendant l’horaire scolaire, selon des modalités définies dans le règlement interne
+
 du cycle d’orientation.
 Art. 10 Groupes d’études
 1 Pour tout le cycle d’orientation, les maîtresses et les maîtres d’une même discipline ou d’un même ensemble de disciplines forment un groupe dont la présidence est élue par
@@ -97,12 +103,11 @@ l’ensemble des maîtresses ou maîtres concernés. La direction générale fix
 2 Dans chaque établissement du cycle d’orientation, les enseignantes et les enseignants d’une même discipline ou d’un groupe de disciplines élisent une représentante ou un
 représentant de discipline du collège. Elle ou il participe aux réunions convoquées par la présidence du groupe et relaie les intentions du groupe auprès de ses collègues. En lien étroit
 avec la direction du collège, elle ou il développe les actions nécessaires à l’évolution de sa discipline. La directrice ou le directeur peut réunir une assemblée des représentantes et des
-
 représentants de discipline du collège.
 3 La présidence de groupe réunit les représentantes et les représentants de discipline du collège ou des commissions désignées dans ce groupe, ou l’ensemble des maîtresses et
 maîtres de la discipline pour discuter des questions qui lui sont soumises par la direction générale ou pour étudier spontanément toute question touchant à la discipline concernée.
 4 Les groupes peuvent être appelés à préaviser des questions touchant à l’enseignement, aux plans d’études, aux méthodes et aux moyens d’enseignement. En collaboration avec la
-direction générale, les groupes sontchargés de définir les modalités de l’évaluation commune dans les disciplines concernées et de l’élaboration des tests et des épreuves.
+direction générale, les groupes sont chargés de définir les modalités de l’évaluation commune dans les disciplines concernées et de l’élaboration des tests et des épreuves.
 5 Les présidences de groupe peuvent se réunir en conférence pour examiner les problèmes concernant une ou plusieurs disciplines.
 6 Le mode de désignation et le cahier des charges de la présidence de la conférence, des présidences de groupe et des représentantes et représentants de discipline du collège sont
 définis dans le règlement interne du cycle d’orientation.
@@ -175,6 +180,7 @@ permanente dans le canton.
 Art. 22 Taxe scolaire
 Les élèves qui remplissent les conditions de l’article 21, alinéa 1, bénéficient de la gratuité de la formation.
 Art. 23 Assurances
+
 Les enfants domiciliés dans le canton et qui fréquentent le cycle d’orientation doivent être assurés pour les soins en cas de maladie auprès d’un assureur autorisé par l’Office fédéral
 des assurances sociales à pratiquer l’assurance-maladie sociale conformément à la loi fédérale de l’assurance-maladie (LAMal), du 18 mars 1994.
 Art. 24 Mutations
@@ -182,7 +188,6 @@ Tout changement de nom, de prénom, de nationalité (de même que tout changemen
 du collège.
 
 Chapitre VIII Normes d’admission
-
 Art. 25 Admission au 7 e degré
 1 L’admission au 7 e degré des élèves promus de 6 e primaire prend en compte :
 a) l’évaluation en français et en mathématiques;
@@ -215,10 +220,11 @@ Art. 29 Objectifs
 Les savoirs et compétences scolaires font l’objet d’une validation utile à l’orientation permettant à chaque élève l’accès à un enseignement du secondaire II.
 Art. 30 Bases d’évaluation
 1 Les savoirs et les compétences scolaires sont évalués notamment par des travaux exécutés en classe, des interrogations écrites ou orales, des travaux personnels ou de groupe.
-2 La valeur des travaux des élèves est exprimée selon une échelle progressive de 1 à 6. Une précision supérieure à la fraction ½ n’est pas autorisée.
+2 La valeur des travaux des élèves est exprimée selon une échelle progressive de 1 à 6, sous réserve de l'alinéa 5. Une précision supérieure à la fraction ½ n'est pas autorisée. (7)
 3 Les notes égales ou supérieures à 3,5 sont suffisantes et celles inférieures à 3,5 sont insuffisantes.
 4 L’élève empêché, même pour un motif reconnu valable, de faire un travail écrit, peut être tenu de le faire à une autre date fixée par la maîtresse ou le maître.
-5 Sauf exceptions pour motifs valables, la note zéro est attribuée à un travail non rendu ou non exécuté. En cas de fraude ou tentative de fraude, le travail se voit attribué la note zéro.
+5 Sauf exceptions pour motifs valables, la note 1 est attribuée à un travail non rendu ou non exécuté. En cas de fraude ou tentative de fraude, le travail se voit attribuer la note 0. La
+fraude ou tentative de fraude peut en outre faire l'objet d'interventions pédagogiques et/ou d'une sanction disciplinaire selon sa gravité.(7)
 6 L’évaluation d’un travail met en valeur les acquisitions de l’élève.
 7 L’appréciation générale de l’activité scolaire des élèves tient compte des situations particulières telles que l’état de santé, la langue maternelle et la situation familiale.
 Art. 31 Evaluation commune
@@ -258,6 +264,7 @@ a) au degré 7, l’enseignement est donné en classes hétérogènes et certain
 b) aux degrés 8 et 9, l’enseignement est donné en classes hétérogènes, un système de cours à niveaux régit l’enseignement de l’allemand et des mathématiques. Les autres
 disciplines sont enseignées dans des classes hétérogènes. Dans les niveaux, l’enseignement vise les mêmes objectifs des plans d’études, mais les développements et les
 approfondissements sont différenciés. Certains cours sont donnés en option.
+
 4 Des classes répondent à des besoins pédagogiques plus spécifiques :
 a) les classes d’accueil, recevant des enfants non francophones jusqu’à leur intégration dans une classe ordinaire;
 b) les classes-atelier, recevant des élèves qui accomplissent leur dernière année de scolarité obligatoire, qui ont de trop grandes lacunes sur le plan scolaire pour suivre dans un
@@ -266,7 +273,6 @@ c) les classes « sport et art » destinées à des élèves qui ont atteint un 
 Art. 38 Promotion et admission au 10 e degré
 1 La promotion de l’élève est soumise aux conditions suivantes :
 a) Norme de base : une moyenne annuelle de 3,5 est requise pour chaque discipline.
-
 b) Tolérances : l’élève qui ne remplit pas la norme de base est néanmoins promu à condition que sa moyenne générale annuelle soit au moins égale à 4,0 et qu’il n’ait pas plus de
 trois notes entre 3 et 3,4 ou pas plus de deux notes entre 2,5 et 3,4.
 c) La note minimum de 3 est exigée en français et en mathématiques.
@@ -332,79 +338,127 @@ La direction, en particulier sur proposition du conseil de classe, peut priver d
 envers un élève ou un adulte, une atteinte aux biens d’autrui, l’inobservation d’une consigne touchant à la sécurité.
 
 Chapitre XII Comportement des élèves
-Art. 46 Principes
-1 La direction, les enseignantes et les enseignants attendent des élèves qu’ils respectent les personnes et le cadre de vie afin que l’établissement scolaire puisse être un espace
-favorisant l’étude, l’apprentissage et la vie en commun.
-2 La direction, les enseignantes et les enseignants tendent à développer chez leurs élèves l’esprit de collaboration, d’entraide et de solidarité, ainsi que le sens des responsabilités.
-3 Les élèves doivent collaborer à la bonne tenue générale de la classe et au maintien de la discipline.
-4 Les règles de comportement sont définies dans le règlement interne de l’établissement.
+Art. 46(7) Principes
+1 Afin que l'établissement scolaire puisse être un espace favorisant l'étude, l'apprentissage et la vie en commun, la direction du collège, les enseignantes et les enseignants attendent
+des élèves qu'ils respectent les personnes et le cadre de vie, qu'ils observent les lois, les règlements cantonaux, le règlement interne du collège, les directives et les consignes ainsi
+que la ponctualité.
+2 Une tenue vestimentaire correcte et adaptée au lieu scolaire est exigée des élèves.
+3 L'usage des appareils de communication mobiles est interdit dans les bâtiments scolaires.
+4 Les élèves qui enfreignent ces règles, soit intentionnellement, soit par négligence, commettent une faute disciplinaire et peuvent faire l'objet d'interventions pédagogiques et/ou d'une
+sanction disciplinaire, selon la gravité de l'infraction.
+5 Une agression contre un membre de la communauté scolaire ou une atteinte à ses biens, commise par l'élève hors de l'établissement scolaire et en dehors d'une activité organisée
+par ou placée sous la responsabilité de l'école peut également fonder une sanction disciplinaire.
+6 La direction du collège, les enseignantes et les enseignants tendent à développer chez leurs élèves l'esprit de collaboration, d'entraide et de solidarité, ainsi que le sens des
+responsabilités.
+7 Les élèves doivent collaborer à la bonne tenue générale de la classe et au maintien de la discipline.
+8 Les règles de comportement sont définies dans le règlement interne de l'établissement.
+9 En matière disciplinaire, l'autorité des adultes de l'école s'exerce sur tous les élèves de l'établissement.
+Art. 46A(7) Eloignement momentané
+1 La direction du collège peut éloigner un élève du collège, momentanément et avec effet immédiat, pour une durée qui ne peut dépasser 10 jours scolaires d’affilée.
+2 L’éloignement momentané est une mesure de protection urgente de l'élève ou d'autres élèves, ou de la communauté scolaire, indépendante de toute infraction à la discipline.
+
+3 Il est assorti en principe :
+a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou des représentants légaux, ou, le cas échéant, au sein du collège;
+b) et/ou, au besoin, d'un accompagnement éducatif ou d’un soutien psychologique. Les parents ou les représentants légaux sont informés et leur collaboration peut être sollicitée.
+4 La direction du collège peut demander la contribution des services de l'office de la jeunesse, de l'office médico-pédagogique ou d'autres institutions.
 Art. 47 Obligation de suivre les cours
 1 Les élèves sont tenus de suivre tous les cours prévus à leur horaire, sauf dispense accordée par la direction du collège.
-2 En cas de modification exceptionnelle et/ou temporaire et prévisible de l’horaire de l’élève, la direction du collège prend les mesures nécessaires pour informer les parents.
+2 En cas de modification exceptionnelle et/ou temporaire et prévisible de l'horaire de l'élève, la direction du collège prend les mesures nécessaires pour informer les parents ou les
+représentants légaux.(7)
 Art. 48 Contrôle de la fréquentation scolaire
 Les enseignantes et les enseignants contrôlent la fréquentation scolaire, en conservent la trace et peuvent en rendre compte tout au long de l’année.
-Art. 49 Absences des élèves
-1 Les élèves ne sont autorisés à s’absenter que dans les cas de maladie, d’accident, de deuil ou de force majeure dûment motivés.
-2 Pour toute absence prévisible les parents sont tenus d’adresser au moins 15 jours auparavant à la direction du collège une demande de congé écrite et motivée, le cas échéant avec
-pièce justificative à l’appui.
-3 Si une absence qui n’a pu être prévue et signalée dure plus de 2 jours, les parents doivent en informer la maîtresse ou maître de classe.
-4 L’enfant qui a manqué l’école sans avoir présenté de demande préalable de congé est tenu de fournir, à son retour en classe, un message écrit, signé des parents ou du répondant,
-indiquant le motif précis et la durée de l’absence. En cas d’absence pour maladie, un certificat médical peut être exigé.
-5 Si, après 3 jours d’absence, la maîtresse ou le maître de classe n’a pas de nouvelles de l’élève, elle ou il doit prendre contact avec les parents ou la représentante ou le représentant
-légal et en informer la direction.
-6 En cas d’absence non motivée ou dont le motif n’est pas reconnu valable, une sanction prévue à l’article 53 peut être infligée à l’élève.
-7 Selon les cas, un rapport d’infraction aux dispositions légales sur l’instruction obligatoire peut être adressé à l’autorité de police compétente pour infliger une contravention selon
-l’article 13 de la loi sur l’instruction publique.
+Art. 49(7) Absences des élèves
+1 Les élèves ne sont autorisés à s'absenter que dans les cas de maladie, d'accident, de deuil ou de force majeure dûment motivés.
+2 Pour toute absence prévisible, les parents ou les représentants légaux sont tenus d'adresser au moins 15 jours auparavant à la direction du collège une demande de congé écrite et
+motivée, le cas échéant avec pièce justificative à l'appui.
+3 Si une absence qui n'a pu être prévue et signalée dure plus de 2 jours, les parents ou les représentants légaux doivent en informer la maîtresse ou le maître de classe.
+4 L'élève qui a manqué l'école sans avoir présenté de demande préalable de congé est tenu de fournir, à son retour en classe, un message écrit, signé des parents ou des
+représentants légaux, indiquant le motif précis et la durée de l'absence. En cas d'absence pour maladie, un certificat médical peut être exigé.
+5 Si, après 3 jours d'absence, la maîtresse ou le maître de classe n'a pas de nouvelles de l'élève, elle ou il doit prendre contact avec les parents ou les représentants légaux et en
+informer la direction du collège.
+6 Une absence non motivée ou dont le motif n’est pas reconnu valable peut faire l'objet d'interventions pédagogiques et/ou d'une sanction.
+7 Selon les cas, un rapport d'infraction aux dispositions légales sur l'instruction obligatoire peut être adressé par la direction du collège à la direction générale du cycle d'orientation,
+compétente pour prononcer les amendes selon l'article 13 de la loi sur l'instruction publique.
 Art. 50 Participation à des manifestations ou séjours pendant les heures et les périodes scolaires.
 1 Les élèves peuvent exceptionnellement participer à des célébrations, à des manifestations ou à des séjours organisés pendant le temps réservé à l’enseignement s’ils y sont
-
-expressément autorisés par la direction du collège, la direction générale ou le chef du département.
-2 Les demandes, écrites et motivées par les parents, doivent être adressées au moins 15 jours à l’avance :
-a) à la direction du collège, s’il s’agit d’un seul élève ou d’un groupe d’élèves de la même classe ou de la même école;
-b) à la direction générale du cycle d’orientation, s’il s’agit d’un groupe d’élèves répartis dans plusieurs écoles différentes;
-c) à la présidence du département, s’il s’agit d’un groupe d’élèves appartenant à plusieurs ordres d’enseignement.
+expressément autorisés par la direction du collège, la direction générale, ou la conseillère ou le conseiller d’Etat chargé du département du département.
+2 Les demandes, écrites et motivées par les parents ou les représentants légaux, doivent être adressées au moins 15 jours à l'avance :
+a) à la direction du collège, s'il s'agit d'un seul élève ou d'un groupe d'élèves de la même classe ou de la même école;
+b) à la direction générale du cycle d'orientation, s'il s'agit d'un groupe d'élèves répartis dans plusieurs écoles différentes;
+c) à la conseillère ou au conseiller d’Etat chargé du département, s'il s'agit d'un groupe d'élèves appartenant à plusieurs niveaux d'enseignement. (7)
 Art. 51 Arrivées tardives
 1 Les élèves sont tenus de se présenter à l’école aux heures fixées à l’horaire.
-2 En cas d’arrivée tardive non motivée ou dont le motif n’est pas reconnu valable, une sanction peut être infligée.
+2 Une arrivée tardive non motivée ou dont le motif n'est pas reconnu valable peut faire l'objet d'interventions pédagogiques et/ou d'une sanction. (7)
 3 Les arrivées tardives répétées et non motivées ou dont le motif n’est pas reconnu valable sont considérées comme une infraction aux dispositions concernant la scolarité obligatoire.
-Art. 52 Discipline
-1 En matière disciplinaire, l’autorité des adultes de l’école s’exerce sur tous les élèves de l’établissement.
-2 Dans le cadre scolaire et lors des activités organisées par l’école, les adultes sont tenus de faire respecter le règlement interne de l’établissement.
-3 L’élève dont la conduite est répréhensible dans ou hors de l’école peut être l’objet de sanctions conformément à l’article 53 du présent règlement.
-4 Dans certains cas d’indiscipline grave telle que violence verbale ou physique, l’élève peut être momentanément suspendu des cours par la direction de l’établissement en attente
-d’une solution concernant la poursuite de sa scolarité.
-Art. 53 Sanctions disciplinaires
-1 Toute sanction doit, dans la mesure du possible, revêtir un caractère éducatif.
-2 Une faute disciplinaire ne peut entraîner qu’une sanction disciplinaire. Elle ne peut être infligée sans que l’élève ne soit informé et, dans les cas graves, sans que l’élève, les parents
-ou les représentants légaux ne soient entendus.
-3 Les infractions à la discipline et les absences ou arrivées tardives sans motif valable peuvent entraîner les sanctions suivantes prises par la maîtresse ou le maître :
-a) un travail supplémentaire;
-b) une observation dans le carnet de l’élève;
-c) le renvoi de toute ou partie de la leçon. L’école assure la surveillance de l’élève renvoyé et informe les parents;
-d) une retenue à l’école.
-4 Sont de la compétence de la direction du collège les sanctions suivantes :
-a) l’exclusion des leçons d’une demi-journée à deux semaines. L’école détermine le travail scolaire à effectuer à l’école ou à domicile sous la responsabilité des parents;
-b) l’exclusion temporaire d’un cours. L’école détermine le travail scolaire à effectuer à l’école ou à domicile sous la responsabilité des parents;
-c) un travail d’intérêt général dans le cadre de l’école.
-5 Est de la compétence de la direction générale l’exclusion de l’école de plus de 2 semaines.
-6 Est de la compétence de la conseillère ou du conseiller d’Etat chargé du département le renvoi de plus d’un mois.
-Art. 54 Dégâts aux locaux et au matériel
-1 Les élèves sont tenus de respecter le bâtiment, le mobilier et le matériel de l’école ainsi que les objets propriété de tiers.
-2 En cas de dégâts causés par les élèves au bâtiment, au mobilier et/ou au matériel se trouvant dans le périmètre de l’école, des sanctions peuvent être prises à leur encontre; leurs
-parents ou leurs représentants légaux peuvent être appelés à supporter les frais de réparation ou de remise en état.
-3 En outre, les auteurs de dégâts volontaires peuvent être dénoncés à l’autorité judiciaire.
+Art. 52(7) Dégâts aux lieux, aux locaux et au matériel
+En cas de violation intentionnelle ou par négligence des règles et usages en matière de respect des lieux, du bâtiment, du mobilier et du matériel de l'école, les élèves peuvent, selon la
+gravité de l'infraction, faire l'objet d'interventions pédagogiques et/ou d'une sanction disciplinaire et sont tenus de supporter les frais de réparation ou de remplacement. Le cas échéant,
+leurs parents ou leurs représentants légaux sont tenus de la réparation.
+Art. 53(7) Infractions à la discipline
+1 Sous réserve de l'article 30, alinéa 5, une faute disciplinaire ne peut entraîner que les interventions pédagogiques et/ou l'une des sanctions disciplinaires figurant aux articles 54 à
+54E, selon la gravité de l’infraction.
+2 Toute intervention pédagogique ou toute sanction doit, dans la mesure du possible, revêtir un caractère éducatif.
+Art. 54(7) Interventions pédagogiques
+1 Les interventions pédagogiques sont de la compétence de l'enseignante, de l'enseignant, de la maîtresse ou du maître de classe.
+2 Elles sont les suivantes :
+a) l'exécution d’un travail supplémentaire;
+b) l'observation dans le carnet de l'élève;
+c) le renvoi d’une partie du cours ou de tout le cours. L'école assure la surveillance de l'élève renvoyé. Le renvoi est inscrit dans le dossier de l'élève;
+d) la remise en état des lieux, des locaux et du matériel.
+3 Selon les circonstances, les interventions pédagogiques peuvent être cumulées entre elles ou être accompagnées d'une sanction, prise par la direction du collège ou la direction
+générale du cycle d’orientation, ou par le conseil de discipline.
+4 Les interventions pédagogiques, même cumulées, ne sont pas sujettes à recours.
+Art. 54A(7) Sanctions disciplinaires – Dispositions générales
+1 Toute exclusion d'un ou de plusieurs cours ou de l'école est assortie d'un travail scolaire à effectuer par l'élève à l'école ou à domicile sous la responsabilité des parents.
+2 Les parents ou les représentants légaux sont informés à l'avance de l'exécution de la sanction et du travail attendu de l'élève.
+3 Toute sanction peut, au besoin, être assortie d'un accompagnement éducatif ou d'un soutien psychologique de l'élève. Les services de l'office de la jeunesse, l'office médicopédagogique ou d'autres institutions peuvent être sollicités à cet effet.
+4 Les parents ou les représentants légaux sont informés et leur collaboration peut être sollicitée.
+5 Les sanctions disciplinaires sont consignées dans le dossier de l'élève.
+Art. 54B(7) Direction du collège
+1 Sont de la compétence de la direction du collège les sanctions suivantes :
+a) la retenue à l'école hors du temps scolaire, d'une durée maximum de 4 heures;
+b) une activité d'intérêt général hors du temps ou de l'année scolaire, d'une durée maximale de 10 jours;
+c) l’exclusion temporaire d'un ou de plusieurs cours, d'une durée maximale d'un trimestre;
+d) l’exclusion temporaire du collège, d'une demi-journée à 10 jours scolaires d'affilée.
+Art. 54C(7) Direction générale du cycle d’orientation
+1 Est de la compétence de la direction générale du cycle d’orientation l'exclusion du collège d'une durée de plus de 10 jours jusqu'à 20 jours scolaires d'affilée, au cours de la même
+année scolaire.
+2 L'exclusion peut être en tout ou partie convertie en activité d'intérêt général qui sera le cas échéant effectuée en dehors du temps ou de l'année scolaire.
+Art. 54D(7) Conseil de discipline
+1 Est de la compétence du conseil de discipline l'exclusion du collège d'une durée dépassant 20 jours scolaires d'affilée, et jusqu'à 50 jours scolaires d’affilée au maximum, au cours de
+la même année scolaire.
+2 Le conseil de discipline est saisi par la secrétaire générale ou le secrétaire général du département ou par sa représentante ou son représentant, sur proposition de la direction
+générale du cycle d'orientation, au plus tard 5 jours scolaires après la commission des faits ou la prise de connaissance de ceux-ci par la direction du collège.
+3 Le conseil de discipline statue dans les 30 jours dès sa saisine.
+4 Les conditions de la rémunération de l'activité déployée par les membres du conseil de discipline au sein du conseil et de remboursement de leurs frais sont fixées par un arrêté du
+Conseil d'Etat.
+Art. 54E (7) Suspension provisoire
+1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la direction du collège, à compter du jour où elle apprend les faits, dans l'attente
+du prononcé d'une sanction disciplinaire.
+2 La suspension provisoire ne peut excéder 10 jours scolaires d’affilée.
+
+3 Elle est assortie :
+a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou des représentants légaux ou le cas échéant au sein du collège;
+b) et/ou, au besoin, d'un accompagnement éducatif ou d’un soutien psychologique.
+4 Les parents ou les représentants légaux sont informés et leur collaboration peut être sollicitée. La direction du collège peut demander la contribution des services de l'office de la
+jeunesse, de l'office médico-pédagogique ou d'autres institutions.
 
 Chapitre XIII Voies de recours
-Art. 55 Recours
-1 Toute décision d’une direction de collège peut faire l’objet d’un recours auprès de la direction générale dans un délai de 30 jours.
-2 Les décisions de la direction générale peuvent faire l’objet d’un recours auprès de la conseillère ou du conseiller d’Etat chargé du département dans les 30 jours dès la communication
-de la décision.
-3 Les décisions de la conseillère ou du conseiller d’Etat chargé du département relatives à l’orientation scolaire, à la promotion au degré supérieur, au refus du certificat, ainsi qu’au
-prononcé d’une sanction supérieure à 3 jours de renvoi scolaire, peuvent faire l’objet d’un recours au Tribunal administratif. Les autres décisions de la conseillère ou conseiller d’Etat
-chargé du département sont définitives.
-4 Le résultat d’une évaluation scolaire ou d’aptitude, exprimé ou non sous forme de note, ne peut être revu que lorsqu’il constitue le fondement direct d’une orientation scolaire, d’une
-promotion au degré suivant et de l’obtention du certificat et pour autant qu’il constitue une violation du droit.
-5 L’instance de recours ne peut contrôler que la légalité du résultat contesté selon l’article 20D de la loi sur l’instruction publique.
+Art. 55(7) Recours hiérarchique
+1 Toute décision d'une direction de collège peut faire l'objet d'un recours en première instance auprès de la direction générale du cycle d’orientation.
+2 Le délai de recours contre les décisions prises en application des articles 46A, 54A, 54B et 54E est de 10 jours dès la communication de la décision. La direction générale statue dans
+un délai de 10 jours dès réception du recours.
+3 Dans les autres cas, le délai de recours est de 30 jours dès la communication de la décision.
+4 Le résultat d'une évaluation scolaire ou d'aptitude, exprimé ou non sous forme de note, ne peut être revu par l’autorité de recours.
+5 Il ne peut pas faire l’objet d’un recours, sauf pour motif d’illégalité ou d’arbitraire et uniquement lorsqu'il constitue le fondement direct :
+a) d'une orientation scolaire;
+b) d'une promotion au degré suivant;
+c) de l'obtention du certificat.
+6 L'autorité qui a pris la décision doit la reconsidérer dans les cas visés par la loi sur la procédure administrative, du 12 septembre 1985.
+Art. 55A(7) Recours au Tribunal administratif
+1 Les décisions de la direction générale du cycle d’orientation et celles du conseil de discipline peuvent faire l'objet d'un recours au Tribunal administratif.
+2 Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.
+3 L'article 55, alinéas 4 et 5, est applicable.
 
 Chapitre XIV Dispositions finales et transitoires
 Art. 56 Clause abrogatoire
@@ -420,31 +474,47 @@ Intitulé
 
 C 1 10.27
 
-R du cycle d'orientation
-
-Date d'adoption
-
-Entrée en vigueur
+R du cycle d'orientation 2001
 
 10.10.2001
 
+Date d'adoption
+
 27.08.2001
+
+Entrée en vigueur
+
+1. n.t. : 6/1
+2. n.t. : 13/4
+3. n. : 25/3; n.t. : 25/2
+4. n.t. : 25/2
+5. n.t. : 6/1, 12
+6. n. : (d. : 1 >> 1A) 1;
+n.t. : intitulé du règlement, 2°cons., chap. I
+7. n. : 46A, 54A, 54B, 54C, 54D, 54E, 55A;
+n.t. : 30/2, 30/5, 46, 47/2, 49, 50/2, 51/2, 52, 53, 54, 55
+8. n.t. : rectification selon 7C/1, B 2 05 (6/1)
 
 12.06.2002
 23.03.2005
 17.08.2005
 04.04.2007
 25.06.2008
+09.06.2010
 
 01.09.2002
 02.04.2005
 22.08.2005
 27.08.2007
 03.07.2008
+30.08.2010
+
+23.06.2010
+
+30.08.2010
+
+31.08.2010
+
+31.08.2010
 
 Modifications :
-1. n.t. : 6/1
-2. n.t. : 13/4
-3. n. : 25/3; n.t. : 25/2
-4. n.t. : 25/2
-5. n.t. : 6/1, 12
