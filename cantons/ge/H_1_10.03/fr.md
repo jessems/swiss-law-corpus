@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 10.03"
 title: "Règlement concernant la circulation et le stationnement des véhicules sur les terrains privés"
 lang: "fr"
-version: "2006-12-21"
-source: "https://www.lexfind.ch/tolv/172523/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/172524/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31150"
 format: "pdf"
 ---
@@ -20,12 +20,12 @@ Tableau historique
 du 26 juillet 1961
 (Entrée en vigueur : 2 août 1961)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 11, lettre c, de la loi d’application du code civil, du 3 mai 1911;
 vu l’article 37, alinéa 2, de la loi pénale genevoise, du 20 septembre 1941,
 arrête :
 Art. 1 Requête
-Lorsqu’un propriétaire entend interdire la circulation ou le stationnement des véhicules sur son fonds, il doit en faire la demande au département du territoire (2) (ci-après : département).
+Lorsqu’un propriétaire entend interdire la circulation ou le stationnement des véhicules sur son fonds, il doit en faire la demande au département de l’intérieur et de la mobilité (4) (ciaprès : département).
 Art. 2 Pièces à joindre
 1 Le propriétaire doit, à l’appui de sa requête, produire un bulletin cadastral et un extrait du plan cadastral de la parcelle.
 2 Dans le cas d’une propriété collective, il doit en outre produire une déclaration favorable de tous les autres propriétaires.
@@ -82,12 +82,15 @@ Entrée en vigueur
 22.12.1993
 28.02.2006
 13.12.2006
+31.08.2010
 
 01.01.1994
 28.02.2006
 21.12.2006
+31.08.2010
 
 Modifications :
 1. n.t. : dénomination du département (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
 3. n.t. : 8
+4. n.t. : rectification selon 7C/1, B 2 05 (1)
