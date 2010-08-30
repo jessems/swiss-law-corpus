@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.01"
 title: "Règlement sur l’organisation et le personnel de la prison"
 lang: "fr"
-version: "2010-06-03"
-source: "https://www.lexfind.ch/tolv/176206/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/176207/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31492"
 format: "pdf"
 ---
@@ -63,8 +63,8 @@ h) de préparer les rapports journaliers et de nuit à l’intention du conseil 
 3 A tour de rôle, les gardiens sous-chefs sont désignés comme responsables du jour et sont consignés pour la nuit.
 4 Ils se remplacent mutuellement.
 Art. 5 Personnel administratif
-1 Le personnel administratif est soumis à la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et à son
-règlement d'application, du 24 février 1999.(4)
+1 Le personnel administratif est soumis à la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (11), du 4
+décembre 1997, et à son règlement d'application, du 24 février 1999.(4)
 2 Sont réservés les articles 1 à 5 de la loi et les articles 8 et 9 du présent règlement.
 Art. 6 Ordres de service
 1 Les ordres de service sont transmis au directeur de l'office pénitentiaire. (4)
@@ -191,8 +191,8 @@ Accidents de service
 b) du règlement relatif aux accidents de service des fonctionnaires du corps de police et de la prison, du 27 octobre 1982;
 Statut du personnel
 
-c) de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et de son règlement d'application, du 24
-février 1999, à titre subsidiaire et sous réserve des nécessités du service.(8)
+c) de la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (11), du 4 décembre 1997, et de son
+règlement d'application, du 24 février 1999, à titre subsidiaire et sous réserve des nécessités du service.(8)
 Art. 29A(5) Délégation de compétences
 1 Le chef du département de la sécurité, de la police et de l’environnement (9) est habilité à exercer les compétences énoncées aux articles 6, alinéa 6, 6A, alinéa 2, 14A, alinéa 2, 15,
 alinéa 3, et 15A, alinéa 2, de la loi.
@@ -241,9 +241,11 @@ Entrée en vigueur
 
 18.05.2010
 26.05.2010
+31.08.2010
 
 18.05.2010
 03.06.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 5/1, 29/d
@@ -258,3 +260,4 @@ n.t. : 28;
 a. : 29/c (d. : 29/d >> 29/c)
 9. n.t. : rectification selon 7C/1, B 2 05 (7, 29A/1)
 10. n.t. : 9A (note), 9A/1, 9A/5, 9A/6
+11. n.t. : rectification selon 7C/1, B 2 05 (5/1, 29/c)
