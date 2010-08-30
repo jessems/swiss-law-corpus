@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 13"
 title: "Loi sur la Fondation des parkings"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171689/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/171690/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31059"
 format: "pdf"
 ---
@@ -94,10 +94,8 @@ Art. 14 Durée du mandat
 première séance du nouveau conseil de fondation, convoqué par le Conseil d’Etat.
 2 Le mandat de conseiller d’Etat et celui de conseiller administratif délégués prennent fin à l’expiration de leur charge publique.
 
-3 La limite d’âge est celle fixée par la loi concernant les membres des commissions officielles, du 24 septembre 1965. Cette disposition ne s’applique pas au mandat de conseiller
-d’Etat et de conseiller administratif délégués.
-4 En cas de décès, de démission ou d’exclusion d’un membre du conseil de fondation, il est pourvu à son remplacement pour la période restant en cours jusqu’au renouvellement du
-conseil.
+3 En cas de décès, de démission ou d’exclusion d’un membre du conseil de fondation, il est pourvu à son remplacement pour la période restant en cours jusqu’au renouvellement du
+conseil.(6)
 Art. 15 Indemnités
 Le Conseil d’Etat fixe le montant des jetons de présence et indemnités éventuelles versées aux membres du conseil.
 Art. 16 Incompatibilité
@@ -167,11 +165,13 @@ Entrée en vigueur
 16.03.2006
 14.03.2008
 18.05.2010
+02.07.2010
 
 28.02.2006
 16.05.2006
 15.05.2008
 18.05.2010
+31.08.2010
 
 Modifications :
 1. n. : 13A-13B;
@@ -181,3 +181,4 @@ a. : 13/2
 3. n.t. : 20
 4. n.t. : 19;a. : 18/2 (d. : 18/3-4 >> 18/2-3)
 5. n.t. : rectification selon 7C/1, B 2 05 (13/a)
+6. a. : 14/3 (d. : 14/4 >> 14/3)
