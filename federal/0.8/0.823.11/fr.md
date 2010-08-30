@@ -4,8 +4,8 @@ sr: "0.823.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/39/214_219_217"
 title: "Convention internationale n<sup>o</sup> 2 du 28 novembre 1919 concernant le chômage"
 lang: "fr"
-version: "2004-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/214_219_217/20040512/fr/pdf-a/fedlex-data-admin-ch-eli-cc-39-214_219_217-20040512-fr-pdf-a.pdf"
+version: "2010-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/214_219_217/20100831/fr/pdf-a/fedlex-data-admin-ch-eli-cc-39-214_219_217-20100831-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,15 +21,16 @@ Instrument de ratification déposé par la Suisse le 9 octobre 1922
 Entrée en vigueur pour la Suisse le 9 octobre 1922
 Amendée par les conventions nos 803 et 1164
 
-(Etat le 8 juin 2004)
+(Etat le 31 août 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
-Convoquée à Washington par le Gouvernement des Etats-Unis d’Amérique, le
+convoquée à Washington par le Gouvernement des Etats-Unis d’Amérique, le
 29 octobre 1919,
-Après avoir décidé d’adopter diverses propositions «relatives aux moyens de prévenir le chômage et de remédier à ses conséquences», question formant le deuxième
-point de l’ordre du jour de la Conférence tenue à Washington, et
-Après avoir décidé que ces propositions seraient rédigées sous forme d’une convention internationale,
-Adopte la Convention ci-après, qui sera dénommée Convention sur le chômage,
+après avoir décidé d’adopter diverses propositions «relatives aux moyens de prévenir
+le chômage et de remédier à ses conséquences», question formant le deuxième point
+de l’ordre du jour de la Conférence tenue à Washington, et
+après avoir décidé que ces propositions seraient rédigées sous forme d’une convention internationale,
+adopte la Convention ci-après, qui sera dénommée Convention sur le chômage,
 1919, à ratifier par les membres de l’Organisation internationale du Travail, conformément aux dispositions de la Constitution de l’Organisation internationale du Travail:
 
 RO 39 219 et RS 14 91; FF 1920 V 443
@@ -39,10 +40,11 @@ Travail et signée par le président et le secrétaire général de cette sessio
 devenait partie à cette convention qu’après avoir déposé son instrument de ratification
 (art. 7).
 Par suite de la dissolution de la Société des Nations et de l’amendement de la Constitution
-de l’Organisation internationale du Travail, certaines modifications de la présente convention sont devenues nécessaires en vue d’assurer l’exercice des fonctions de chancellerie
-qui étaient confiées précédemment au secrétaire général de la Société des Nations. Il a été
-tenu compte dans le présent texte de ces modifications apportées par le conv. du 9 oct.
-1946 (RS 0.822.719.0).
+de l’Organisation internationale du Travail, certaines modifications de la présente
+convention sont devenues nécessaires en vue d’assurer l’exercice des fonctions de
+chancellerie qui étaient confiées précédemment au secrétaire général de la Société des
+Nations. Il a été tenu compte dans le présent texte de ces modifications apportées par la
+conv. du 9 oct. 1946 (RS 0.822.719.0).
 2
 RO 39 217
 3
@@ -57,17 +59,22 @@ RS 0.822.721.6
 Marché du travail
 
 Art. 1
-Chaque Membre ratifiant la présente Convention communiquera au Bureau international du Travail à des intervalles aussi courts que possible et qui ne devront pas dépasser trois mois, toute information disponible, statistique ou autre, concernant le
+Chaque Membre ratifiant la présente Convention communiquera au Bureau international du Travail à des intervalles aussi courts que possible et qui ne devront pas
+dépasser trois mois, toute information disponible, statistique ou autre, concernant le
 chômage, y compris tous renseignements sur les mesures prises ou à prendre en vue
-de lutter contre le chômage. Toutes les fois que ce sera possible les informations devront être recueillies de telle façon que communication puisse en être faite dans les
-trois mois suivant la fin de la période à laquelle elles se rapportent.
+de lutter contre le chômage. Toutes les fois que ce sera possible les informations
+devront être recueillies de telle façon que communication puisse en être faite dans
+les trois mois suivant la fin de la période à laquelle elles se rapportent.
 Art. 25
-1. Chaque Membre ratifiant la présente Convention devra établir un système de bureaux publics de placement gratuit placé sous le contrôle d’une autorité centrale. Des
-Comités qui devront comprendre des représentants des patrons et des ouvriers seront
-nommés et consultés pour tout ce qui concerne le fonctionnement de ces bureaux6.
+1. Chaque Membre ratifiant la présente Convention devra établir un système de
+bureaux publics de placement gratuit placé sous le contrôle d’une autorité centrale.
+Des Comités qui devront comprendre des représentants des patrons et des ouvriers
+seront nommés et consultés pour tout ce qui concerne le fonctionnement de ces
+bureaux6.
 2. Lorsque coexistent des bureaux gratuits publics et privés, des mesures devront
 être prises pour coordonner les opérations de ces bureaux sur un plan national.7
-3. Le fonctionnement des différents systèmes nationaux sera coordonné par le Bureau international du Travail, d’accord avec les pays intéressés.
+3. Le fonctionnement des différents systèmes nationaux sera coordonné par le
+Bureau international du Travail, d’accord avec les pays intéressés.
 Art. 3
 Les Membres de l’Organisation internationale du Travail qui ratifieront la présente
 Convention et qui ont établi un système d’assurance contre le chômage, devront,
@@ -90,11 +97,11 @@ au Directeur général du Bureau internationale du Travail et par lui enregistr�
 Voir aussi la conv. no 88 du 9 juillet 1948 concernant l’organisation du service de
 l’emploi (RS 0.823.111).
 Voir la LF du 6 oct. 1989 sur le service de l’emploi et la location de services (RS 823.11)
-et l'O du 16 janv. 1991 (RS 823.111).
+et l’O du 16 janv. 1991 (RS 823.111).
 Voir la LF du 6 oct. 1989 sur le service de l’emploi et la location de services (RS 823.11)
-et l'O du 16 janv. 1991 (RS 823.111).
+et l’O du 16 janv. 1991 (RS 823.111).
 
-Chomâge
+Chômage
 
 0.823.11
 
@@ -104,12 +111,12 @@ Convention s’engage à l’appliquer à celles des ses colonies ou possessions
 de ses protectorats qui ne se gouvernent pas pleinement eux-mêmes, sous les réserves suivantes:
 a)
 
-Que les dispositions de la Convention ne soient pas rendues inapplicable par
+que les dispositions de la Convention ne soient pas rendues inapplicable par
 les conditions locales;
 
 b)
 
-Que les modifications qui seraient nécessaires pour adapter la Convention
+que les modifications qui seraient nécessaires pour adapter la Convention
 aux conditions locales puissent être introduites dans celle-ci.
 
 2. Chaque Membre devra notifier au Bureau international du Travail sa décision en
@@ -123,7 +130,8 @@ La présente Convention entrera en vigueur à la date où cette notification aur
 effectuée par le Directeur général du Bureau international du Travail; elle ne liera
 que les Membres qui auront fait enregistrer leur ratification au Bureau international
 du Travail. Par la suite, cette Convention entrera en vigueur au regard de tout autre
-Membre à la date où la ratification de ce Membre aura été enregistrée au Bureau international du Travail.
+Membre à la date où la ratification de ce Membre aura été enregistrée au Bureau
+international du Travail.
 Art. 8
 Tout Membre qui ratifie la présente Convention s’engage à appliquer ses dispositions au plus tard le 1er juillet 1921 et à prendre telles mesures qui seront nécessaires
 pour rendre effectives ces dispositions.
@@ -153,19 +161,19 @@ Les textes français et anglais de la présente Convention feront foi l’un et 
 4
 
 Nouvelle teneur selon l’art. 1 de la conv. no 116 du 26 juin 1961, approuvée par l’Ass.
-féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov.1962 (RS 0.822.721.6).
+féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962 (RO 1962 1404
+1403; FF 1962 I 1412).
 
 0.823.11
 
-Chomâge
+Chômage
 
-Champ d’application de la convention le 12 mai 2004
+Champ d’application le 31 août 20109
 Etats parties
 
 Ratification
-Déclaration de succession (S)
-
-Entrée en vigueur
+Déclaration de
+succession (S)
 
 Afrique du Sud
 Allemagne
@@ -187,8 +195,7 @@ Espagne
 Estonie
 Ethiopie
 Finlande
-France
-Comores
+France*
 Nouvelle-Calédonie
 Polynésie française
 Saint-Pierre-et-Miquelon
@@ -205,10 +212,8 @@ Macédoine
 Malte
 Maroc
 Maurice
+Monténégro
 Myanmar
-Nicaragua
-Norvège
-Nouvelle-Zélande
 
 20 février
 6 juin
@@ -261,7 +266,6 @@ Nouvelle-Zélande
 27 novembre
 27 novembre
 27 novembre
-27 novembre
 19 novembre
 8 juin
 1er mars
@@ -275,10 +279,8 @@ Nouvelle-Zélande
 4 janvier
 14 octobre
 2 décembre
+3 juin
 18 mai
-12 avril
-23 novembre
-29 mars
 
 1997
 1965
@@ -292,7 +294,6 @@ Nouvelle-Zélande
 1966
 1921
 1925
-1974
 1974
 1974
 1974
@@ -309,10 +310,8 @@ Nouvelle-Zélande
 1965 S
 1960
 1969 S
+2006 S
 1948 S
-1934
-1921
-1938
 
 1er juillet
 8 octobre
@@ -329,7 +328,6 @@ Nouvelle-Zélande
 27 novembre
 27 novembre
 27 novembre
-27 novembre
 14 juillet
 8 juin
 1er mars
@@ -343,10 +341,8 @@ Nouvelle-Zélande
 4 janvier
 14 octobre
 2 décembre
+3 juin
 18 mai
-12 avril
-23 novembre
-29 mars
 
 1997
 1965
@@ -363,7 +359,6 @@ Nouvelle-Zélande
 1974
 1974
 1974
-1974
 1921
 1966
 1928
@@ -377,10 +372,17 @@ Nouvelle-Zélande
 1965
 1960
 1969
+2006
 1948
-1934
-1921
-1938
+
+9
+
+Entrée en vigueur
+
+RO 1973 1627, 1975 2481, 1982 730, 1984 310, 2004 2847 et 2010 4237.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 5
 
 0.823.11
@@ -390,28 +392,25 @@ Marché du travail
 Etats parties
 
 Ratification
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Nicaragua
+Norvège
+Nouvelle-Zélande
 Papouasie-Nouvelle-Guinée
 Pays-Bas*
 Antilles néerlandaises
 Aruba
-Suriname
 Pologne
 République centrafricaine
 Roumanie
 Royaume-Uni*
-Bahamas
-Basoutoland
-Gambie
 Gibraltar
-Guernesey
-Ile de Man
-Jersey
-Rhodésie du Nord
-Singapour
-Swaziland
-Serbie-et-Monténégro
+Guernesey*
+Ile de Man*
+Jersey*
+Serbie
 Seychelles
 Slovénie
 Soudan
@@ -422,52 +421,54 @@ Turquie
 Ukraine
 Venezuela
 
+12 avril
+23 novembre
+29 mars
 1er mai
 6 février
 13 juillet
 1er janvier
-13 juillet
 21 juin
 9 juin
 13 juin
 
+1934
+1921
+1938
 1976 S
 1932
 1951
 1986
-1951
 1924
 1964
 1921
 
+12 avril
+23 novembre
+29 mars
 1er mai
 6 février
 13 juillet
 1er janvier
-13 juillet
 21 juin
 9 juin
 14 juillet
 
+1934
+1921
+1938
 1976
 1932
 1951
 1986
-1951
 1924
 1964
 1921
 
-3 avril
-7 juillet
-21 mai
 7 mars
 14 juillet
 14 juillet
 14 juillet
-20 août
-3 avril
-5 septembre
 24 novembre
 6 février
 29 mai
@@ -480,15 +481,9 @@ Venezuela
 20 novembre
 
 1963
-1964
-1964
-1963
 1921
 1921
 1921
-1963
-1963
-1966
 2000 S
 1978 S
 1992 S
@@ -500,16 +495,10 @@ Venezuela
 1994
 1944
 
-3 avril
-7 juillet
-21 mai
 7 mars
 14 juillet
 14 juillet
 14 juillet
-20 août
-3 avril
-5 septembre
 24 novembre
 6 février
 29 mai
@@ -521,16 +510,10 @@ Venezuela
 16 mai
 20 novembre
 
-1963
-1964
-1964
 1962
 1921
 1921
 1921
-1963
-1963
-1966
 2000
 1978
 1992
@@ -544,68 +527,13 @@ Venezuela
 
 *
 
-Entrée en vigueur
-
-Réserves et déclarations, voir ci-après.
-
-Réserves et déclarations
-Australie
-Le 15 juin 1973, l’Australie a déclaré que la ratification ne s’applique pas à l’île de
-Norfolk.
-Belgique
-La Convention a été ratifiée par la Belgique, à l’exclusion du Congo belge et des
-territoires sous mandat de la Belgique.
-
 6
 
-Chomâge
+Entrée en vigueur
 
-0.823.11
-
-Chine
-Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention
-est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Danemark
-Le 2 décembre 1957, le Danemark a déclaré qu’il ne peut plus s’engager, dans
-l’avenir, à appliquer la Convention aux Iles Féroé.
-Japon
-La ratification du Japon ne s’applique pas à la Corée, à Formose, à Karafuto et au
-territoire sous mandat de Kwantung.
-Pays-Bas
-Au 1er janvier 1986 l’île d’Aruba qui faisait partie des Antilles néerlandaises, a
-acquis son autonomie interne au sein du Royaume des Pays-Bas. Ce changement
-n’affecte que le fonctionnement des relations constitutionnelles internes au sein du
-Royaume.
-Royaume-Uni
-Bahamas
-L’application de l’article 3 est exclue du fait qu’il n’existe pas d’assurance-chômage.
-Gambie
-Article 1er. Il n’existe pas actuellement de dispositions administratives pour la publication périodique d’informations concernant le chômage qui pourraient être communiquées au Bureau international du travail.
-Rhodésie du Nord
-Article 2, 1er alinéa. Même réserve que celle formulée pour Singapour.
-Singapour
-Article 2, 1er alinéa. Il n’existe pas de comités distincts susceptibles d’être consultés
-pour tout ce qui concerne le fonctionnement des bureaux de placement.
-Article 3. Il n’existe pas de système d’assurance-chômage.
-Surinam et Antilles néerlandaises
-1. La communication des statistiques et autre informations concernant le chômage,
-prévue à l’article premier de la convention, ne sera pas faite tous les trois mois, mais
-lors de la présentation du rapport annuel.
-2. Pour le moment, la création, auprès des bureaux de placement, des comités
-consultatifs, visés par l’article 2, 1er alinéa, de la convention et comprenant des représentants des employeurs et des ouvriers, n’est pas considérée comme étant nécessaire.
-7
-
-0.823.11
-
-Marché du travail
-
-Swaziland
-L’article 1er est accepté en principe, mais ne peut être pleinement appliqué à l’heure
-actuelle par suite du manque de personnel.
-L’article 3 est exclu, du fait qu’il n’y a pas encore de système d’assurance contre le
-chômage.
-
-8
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet de l’Organisation internationale
+du travail: http://www.ilo.org/ilolex/french/convdisp1.htm
+ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
