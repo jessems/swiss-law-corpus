@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176000/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/176001/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -343,7 +343,8 @@ le délai fixé par le règlement du conseil municipal. Il est soumis à l’app
 séance.
 4 Après approbation, le procès-verbal est signé par le président et le secrétaire du conseil municipal. Si ce dernier ne fait pas partie du conseil, le procès-verbal doit être également
 signé par un conseiller municipal.
-5 Seuls des procès-verbaux approuvés sont le cas échéant communiqués au public en application de la loi sur l'information du public et l'accès aux documents, du 5 octobre 2001. (24)
+5 Seuls des procès-verbaux approuvés sont le cas échéant communiqués au public en application de la loi sur l'information du public, l'accès aux documents et la protection des
+données personnelles (33), du 5 octobre 2001. (24)
 Art. 26 Enregistrement
 L’enregistrement des débats sur bande magnétique ou selon un autre procédé peut être effectué par le secrétaire du conseil ou le mémorialiste, sauf si le conseil siège à huis clos.
 Art. 27(23)
@@ -392,8 +393,8 @@ o) la modification des limites du territoire de la commune;
 p) les plans d’utilisation du sol et leurs règlements d’application; (3)
 q) le préavis à donner sur la modification des limites de zones de constructions de la commune;
 r) le préavis à donner sur des projets de plans localisés de quartier, de plans de sites et leurs règlements, ainsi que sur les projets de plans d’extraction; (16)
-s) l’accord à donner lors d’une autorisation pour un projet de construction en ordre contigu en cinquième zone dont la surface de plancher habitable excède 25% de la surface du
 
+s) l’accord à donner lors d’une autorisation pour un projet de construction en ordre contigu en cinquième zone dont la surface de plancher habitable excède 25% de la surface du
 terrain;
 t) la création de fondations d’intérêt public communal, de fondations de droit privé ou de sociétés au capital desquelles la commune veut participer;
 u) la création de groupements intercommunaux, l’adhésion de la commune et son retrait;
@@ -478,8 +479,8 @@ cas échéant, être approuvé lors de la même séance.
 Art. 36D(5) Acceptation
 1 Le maire ou le conseil administratif présente un projet de délibération conforme à l’initiative au plus tard 3 mois après la décision sur la prise en considération. Le conseil municipal se
 prononce au plus tard 24 mois après la constatation de l’aboutissement de l’initiative.
-2 Le refus du projet de délibération ou l’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 1 a pour effet que l’initiative est soumise à la votation populaire sans
 
+2 Le refus du projet de délibération ou l’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 1 a pour effet que l’initiative est soumise à la votation populaire sans
 contreprojet.
 Art. 36E (5) Refus
 Sans contreprojet
@@ -563,9 +564,9 @@ e) de présenter au conseil municipal un rapport administratif annuel;
 f) d’assermenter les agents de la police municipale, les contrôleurs municipaux du stationnement ainsi que les autres personnes qui sont tenues au secret par une disposition
 légale expresse; (12)
 g) d’exécuter les délibérations du conseil municipal;
+
 h) de préaviser sur tous les objets qui ne sont pas expressément de la compétence du conseil municipal;
 i) d’accepter les donations ou legs faits avec ou sans destination, s’ils ne contiennent ni charge ni condition ou ne consistent qu’en biens meubles;
-
 j) d’opérer des placements financiers;
 k) de notifier, à l’échéance du délai prévu par la loi, que le droit de préemption n’est pas exercé;
 l) de conclure des baux dont la durée n’excède pas 12 ans;
@@ -647,8 +648,8 @@ Art. 62 Droit d’assister aux séances du conseil municipal
 Le Conseil d’Etat peut se faire représenter aux séances du conseil municipal, avec voix consultative.
 Art. 63 Information aux communes
 1 Les départements doivent informer les communes des problèmes de portée générale concernant ces dernières, notamment avant de prendre toute décision d’exécution.
-2 A leur demande, les autorités communales doivent être entendues.
 
+2 A leur demande, les autorités communales doivent être entendues.
 Art. 64 Préavis
 Lorsque le préavis qu’une commune est appelée à donner conformément à la législation en vigueur ne peut pas être suivi, le département concerné est tenu de l’en informer par écrit,
 avec motifs à l’appui.
@@ -665,36 +666,42 @@ Art. 67 Annulation de délibération
 Le Conseil d’Etat annule toute délibération du conseil municipal prise :
 a) en dehors des séances légalement convoquées;
 b) en violation des lois et règlements en vigueur.
-Art. 68 Approbation du département
+Art. 68(32) Approbation du département
 1 Ne sont exécutoires qu’après avoir été approuvées par le département les délibérations du conseil municipal concernant :
-a) les crédits supplémentaires et les crédits d’engagement et complémentaires dont le montant excède : (9)
-1° 50 000 F dans les communes jusqu’à 3 000 habitants,
-2° 300 000 F dans les communes de plus de 3 000 habitants,
-3° 1 000 000 F en Ville de Genève;
-b) la création de fonds;
-c) les baux d’une durée qui excède 12 ans;
-d) les donations ou legs faits à la commune avec ou sans destination, mais avec charge ou condition;
-2 Le département doit statuer dans le plus bref délai.
-Art. 69 Recours au Conseil d’Etat
-1 Lorsqu’une délibération du conseil municipal visée par l’article 68, ne reçoit pas l’approbation du département, ce dernier communique sa décision au conseil administratif ou au maire
-de la commune, qui peut recourir au Conseil d’Etat dans un délai de 30 jours.
-2 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
-Art. 70 Approbation du Conseil d’Etat
-1 Ne sont exécutoires qu’après avoir été approuvées par le Conseil d’Etat, les délibérations du conseil municipal concernant :
-a) le budget de fonctionnement, le compte de fonctionnement et le compte d’investissement annuel; (9)
+a) le budget de fonctionnement, le compte de fonctionnement et le compte d’investissement annuel, à l'exception de la Ville de Genève;
 b) les emprunts communaux;
-c) la mise en gage des bien communaux;
+c) la mise en gage des biens communaux;
 d) les cautionnements communaux;
 e) les achats ou ventes d’immeubles, l’échange ou le partage des biens communaux, la constitution de servitudes et d’autres droits réels;
 f) les projets de construction, de transformation ou de démolition d’immeubles communaux et de travaux publics;
-g) l’ouverture, la suppression ainsi que les changements d’assiettes de voies publiques communales; (9)
-h) les plans d’utilisation du sol et leurs règlements de quartier;
-i) l’expropriation pour cause d’utilité publique communale;
-j) la clause d’urgence;
-k) le règlement du conseil municipal fixant la procédure des délibérations;
-l) la garantie financière accordée à des entreprises privées;
-m) la création d’un groupement intercommunal, ses statuts, ainsi que l’adhésion et le retrait d’une commune.
-2 Le Conseil d’Etat doit statuer dans le plus bref délai. Il peut, dans tous les cas précités, accorder une autorisation partielle lorsqu’il le juge opportun.
+g) l’ouverture, la suppression ainsi que les changements d’assiettes de voies publiques communales;
+h) la garantie financière accordée à des entreprises privées;
+i) les crédits supplémentaires et les crédits d’engagement et complémentaires dont le montant excède :
+1° 50 000 F dans les communes jusqu’à 3 000 habitants,
+2° 300 000 F dans les communes de plus de 3 000 habitants,
+3° 1 000 000 F en Ville de Genève;
+j) la création de fonds;
+k) les baux d’une durée qui excède 12 ans;
+l) les donations ou legs faits à la commune avec ou sans destination, mais avec charge ou condition.
+2 Le département doit statuer dans le plus bref délai.
+3 Lorsqu'une délibération du conseil municipal visée ci-dessus ne reçoit pas l'approbation du département, ce dernier la communique au Conseil d'Etat qui statue par voie d'arrêté.
+4 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
+Art. 69(32)
+Art. 70(32) Approbation du Conseil d’Etat
+1 Ne sont exécutoires qu’après avoir été approuvées par le Conseil d’Etat les délibérations du conseil municipal concernant :
+a) le budget de fonctionnement, le compte de fonctionnement et le compte d’investissement annuel de la Ville de Genève;
+b) les plans d’utilisation du sol et leurs règlements de quartier;
+c) l’expropriation pour cause d’utilité publique communale;
+d) l'exercice d'un droit de préemption;
+e) la clause d’urgence;
+f) le règlement du conseil municipal fixant la procédure des délibérations;
+g) la création d’un groupement intercommunal, ses statuts, ainsi que l’adhésion et le retrait d’une commune.
+2 Le Conseil d’Etat statue sur toutes les annulations totales ou partielles de délibérations.
+3 Le Conseil d’Etat peut statuer sur toute autre délibération, soit en se saisissant du dossier, soit sur renvoi du département.
+4 Le Conseil d’Etat doit statuer dans le plus bref délai. Il peut, dans tous les cas précités, accorder une autorisation partielle lorsqu’il le juge opportun.
+5 Lorsqu'une délibération du conseil municipal est annulée totalement ou partiellement par le Conseil d'Etat, ce dernier communique sa décision au conseil administratif ou au maire de
+la commune, qui peut recourir au Tribunal administratif dans un délai de 30 jours.
+6 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
 Art. 71(4) Naturalisations
 Les délibérations relatives aux naturalisations sont approuvées par le Conseil d’Etat.
 Art. 72 Approbation en vertu d’une loi
@@ -713,10 +720,10 @@ b) que le rapport de la fiduciaire sera transmis au département par les soins d
 commune.
 Art. 74 Budget
 1 Le budget de fonctionnement doit être approuvé par le conseil municipal le 15 novembre au plus tard. Il est transmis au département. (9)
-2 Il est approuvé par arrêté du Conseil d’Etat avant le 31 décembre.
+2 Il est approuvé par décision du département avant le 31 décembre. (32)
 3 Le budget de fonctionnement de la Ville de Genève doit être approuvé par le conseil municipal le 31 décembre au plus tard. Il est approuvé par arrêté du Conseil d’Etat le 20 février
 au plus tard.(9)
-4 Si le budget de fonctionnement ne peut être approuvé par le Conseil d’Etat avant le 31 décembre, le conseil municipal doit voter un ou plusieurs douzièmes provisionnels. (9)
+4 Si le budget de fonctionnement ne peut être approuvé par le département avant le 31 décembre, le conseil municipal doit voter un ou plusieurs douzièmes provisionnels. (32)
 5 Le Conseil d’Etat approuve par un arrêté le nombre des centimes additionnels communaux à percevoir pour l’exercice budgétisé.
 6 En approuvant le budget, le conseil municipal ne peut pas dépasser la somme totale des charges fixées par le maire ou le conseil administratif, sans prévoir concurremment la
 couverture financière de ce dépassement. L’emprunt ne peut être considéré comme une couverture financière. (11)
@@ -724,13 +731,13 @@ Art. 75 Approbation des comptes
 1 Le compte de fonctionnement, le compte d’investissements, le financement des investissements, le compte de variation de la fortune, le bilan et le compte rendu financier doivent
 être approuvés par le conseil municipal le 15 mai au plus tard.(9)
 2 Ce délai est fixé au 30 septembre pour la Ville de Genève.
+
 Art. 76(9) Inscription d’office
 1 Lorsqu’une charge que la loi rend obligatoire pour une commune n’a pas été portée au budget de fonctionnement, le Conseil d’Etat invite le conseil municipal à l’y inscrire.
 2 En cas de refus, le Conseil d’Etat par arrêté inscrit d’office cette charge au budget de fonctionnement de la commune; il en prévoit la couverture, soit en réduisant lui-même les
 charges qui lui paraissent susceptibles de réduction, soit en proposant au Grand Conseil d’augmenter le nombre des centimes additionnels.
 Art. 77 Equilibre du budget
 1 Le budget de fonctionnement de la commune doit être équilibré. (9)
-
 2 Toutefois, la commune peut présenter un budget de fonctionnement comportant un excédent de charges à concurrence maximale de ses amortissements, pour autant que cet
 excédent soit couvert par sa fortune nette.(9)
 3 Le règlement fixe les conditions d’application. (6)
@@ -786,7 +793,7 @@ Art. 86(15) Délibérations
 2 Le Tribunal administratif peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de l’article 67 de la présente loi.
 Art. 86A(15)(a) Personnel communal
 1 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au
-personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997.(29)
+personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (33), du 4 décembre 1997. (29)
 2 Le statut du personnel peut également instituer une instance de recours spéciale pour connaître des litiges relatifs à son application. (29)
 
 Titre VII Dispositions finales et transitoires
@@ -882,10 +889,14 @@ Entrée en vigueur
 03.04.2009
 —
 18.05.2010
+02.07.2010
+31.08.2010
 
 09.06.2009
 —
 18.05.2010
+31.08.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 86/2
@@ -924,3 +935,5 @@ a. : 86A/1, 86A/3, 86A/4
 30. n.t. : 30A/2
 a. rectification selon 7B/3, B 2 05 (erreur de publication dans la FAO du 03.10.2008 et du 24.11.2008)
 31. n.t. : rectification selon 7C/1, B 2 05 (49/1)
+32. n.t. : 68, 70, 74/2, 74/4; a. : 69
+33. n.t. : rectification selon 7C/1, B 2 05 (25/5, 86A/1)
