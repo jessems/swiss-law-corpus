@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.03"
 title: "Règlement sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173459/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/173460/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31240"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 22 janvier 2003
 (Entrée en vigueur : 1 er février 2003)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la protection de la population et sur la protection civile, du 4 octobre 2002, notamment le titre 2;
 vu les articles 116 et 125, 126 et 127 de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu la loi sur la police, du 26 octobre 1957;
@@ -44,7 +44,7 @@ a) d'une délégation du Conseil d'Etat à la protection de la population (ci‑
 5° du chancelier d’Etat, qui peut être représenté par le secrétaire général de la chancellerie;
 b) d'une commission de la protection de la population composée :
 1° du chef de la police (président),
-2° du directeur de l’office de la sécurité civile (5) (vice-président),
+2° du directeur du service de la sécurité civile (9) (vice-président),
 3° du responsable de la gestion administrative de la protection de la population,
 4° du chef d'état-major de la police,
 5° du commandant du service d'incendie et de secours de la Ville de Genève (ci-après : service d'incendie et de secours),
@@ -56,8 +56,8 @@ b) d'une commission de la protection de la population composée :
 Le président de la commission de la protection de la population peut en outre y associer des responsables des cellules mentionnées à l'article 14 du présent règlement. (2)
 2 La police assure les moyens humains et logistiques qui ne relèvent pas d’une autre entité en vue de la mise en œuvre du présent règlement, en particulier l’ensemble des
 communications.
-3 Le département chargé de l'office de la sécurité civile assure les tâches de gestion administrative prévues à l'article 30, en étroite collaboration avec la police et, le cas échéant, les
-autres services concernés.(6)
+3 Le département chargé du service de la sécurité civile (9) assure les tâches de gestion administrative prévues à l'article 30, en étroite collaboration avec la police et, le cas échéant,
+les autres services concernés.(6)
 Art. 3 Principe de fonctionnement
 1 Lorsque la nature ou l’intensité d’un dommage réel ou potentiel excède la capacité d’intervention propre de la police, des sapeurs-pompiers, des services sanitaires ou d’un autre
 corps d’intervention, le dispositif prévu par le présent règlement pour l’organisation de l’intervention dans des situations exceptionnelles (dispositif Osiris) est mis sur pied.
@@ -134,7 +134,7 @@ h) ordonne le déclenchement de la procédure d’alarme de la population;
 i) constate la fin de l’intervention.
 Art. 14 Composition
 1 L'état-major des opérations est composé des responsables de cellules constituées et tenues à disposition (service de piquet) dont la mobilisation est fonction de la nature du
-dommage potentiel ou réel, placés sous l'autorité du chef de la police ou de son remplaçant, assisté du directeur de l’office de la sécurité civile(5) ou de son remplaçant et d'un officier
+dommage potentiel ou réel, placés sous l'autorité du chef de la police ou de son remplaçant, assisté du directeur du service de la sécurité civile(9) ou de son remplaçant et d'un officier
 de police ou de son remplaçant. Pour des événements planifiables ou si l'évolution de l'intervention le nécessite, la délégation du Conseil d'Etat peut décider de confier la mission de
 chef de l'état-major à un autre intervenant que le chef de la police.(2)
 2 Les cellules organisées en vue de fournir des moyens supplémentaires en cas d’intervention dans des situations exceptionnelles sont les suivantes :
@@ -166,7 +166,7 @@ Art. 16 Cellule police
 Art. 17 Cellule sauvetage
 1 Elle est chargée d’analyser la situation relative aux problèmes d’incendie, explosion, inondation, pollution par hydrocarbures, accident aérien ou ferroviaire.
 2 Elle planifie tous les moyens techniques supplémentaires nécessaires à l’intervention ou à la relève.
-3 Le responsable de cette cellule est un chef de service de l'office de la sécurité civile ou son remplaçant. (6)
+3 Le responsable de cette cellule est un chef de service du service de la sécurité civile (9) ou son remplaçant. (6)
 Art. 18 Cellule sanitaire
 1 Elle est chargée d’analyser la situation du point de vue sanitaire et de planifier tous les moyens supplémentaires nécessaires à l’intervention ou à la relève (notamment l’engagement
 et la conduite des samaritains) en vue :
@@ -180,7 +180,7 @@ Art. 19 Cellule secours
 1 Elle est chargée, lorsque la vie ou l’intégrité corporelle d’un grand nombre de personnes sont menacées, d’analyser la situation sur le plan des secours, soit :
 a) coordination de l'engagement des organisations de protection civile; (7)
 b) organisation de l’hébergement et de l’assistance.(7)
-2 Le responsable de cette cellule est un chef de service de l'office de la sécurité civile ou son remplaçant. (6)
+2 Le responsable de cette cellule est un chef de service du service de la sécurité civile (9) ou son remplaçant. (6)
 Art. 20 Cellule nucléaire-radiologique-biologique-chimique (4)
 1 La cellule nucléaire-radiologique-biologique-chimique est chargée d'analyser la situation nucléaire-radiologique-biologique-chimique et de déterminer les mesures adéquates pour
 
@@ -239,7 +239,7 @@ les domaines à des dommages aux personnes, à l’environnement ou aux biens, e
 2 Elle veille à assurer dans l’administration l’évaluation régulière des risques et la préparation de plans de secours et d’intervention adéquats.
 3 Elle s’inscrit dans une perspective de compatibilité, de collaboration et de réciprocité avec les mesures similaires mises en œuvre au niveau fédéral, dans le canton de Vaud et en
 France voisine.
-4 La délégation est assistée par la commission et par le responsable de la gestion administrative de la protection de la population au sein de l’office de la sécurité civile (5).(2)
+4 La délégation est assistée par la commission et par le responsable de la gestion administrative de la protection de la population au sein du service de la sécurité civile (9).(2)
 Art. 30(2) Gestion administrative
 Les tâches de gestion administrative de la protection de la population sont notamment les suivantes :
 a) établir et tenir à jour une base de données centralisée des risques;
@@ -312,6 +312,7 @@ Entrée en vigueur
 22.07.2009
 26.08.2009
 18.05.2010
+31.08.2010
 
 07.06.2007
 04.09.2008
@@ -319,6 +320,7 @@ Entrée en vigueur
 30.07.2009
 03.09.2009
 18.05.2010
+31.08.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 34)
@@ -331,3 +333,4 @@ a. : 32, 35
 6. n.t. : 2/3, 17/3, 19/2
 7. n.t. : 19/1a; a. : 19/1b (d. : 19/1c >> 19/1b)
 8. n.t. : rectification selon 7C/1, B 2 05 (2/1a 1°, 2/1a 2°, 2/1a 3°, 34/3)
+9. n.t. : rectification selon 7C/1, B 2 05 (2/1b 2°, 2/3, 14/1, 17/3, 19/2, 29/4)
