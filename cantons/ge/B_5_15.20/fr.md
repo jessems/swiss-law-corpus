@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.20"
 title: "Règlement relatif à l’adaptation des traitements au coût de la vie"
 lang: "fr"
-version: "2009-02-12"
-source: "https://www.lexfind.ch/tolv/176616/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/176617/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31527"
 format: "pdf"
 ---
@@ -19,17 +19,17 @@ Tableau historique
 du 4 février 2009
 (Entrée en vigueur : 12 février 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu les articles 2 et 14 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu les articles 2 et 14 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements
+hospitaliers(1), du 21 décembre 1973,
 arrête :
-Art. 1 Echelle des traitements en 2009L'échelle des traitements au 1 er janvier 2009 est fixée conformément au tableau suivant :
-Classe
+Art. 1 Echelle des traitements en 2009
+L'échelle des traitements au 1 er janvier 2009 est fixée conformément au tableau suivant :
+Classe Minimum Maximum
 
-Minimum
-
-Maximum Augmentations annuelles
-
+Augmentations annuelles
 Pos. 1 à 3 et 12 à 22 Pos. 4 à 11
+
 F
 
 F
@@ -190,9 +190,7 @@ F
 
 19
 
-100 870
-
-136 388
+100 870 136 388
 
 1 009
 
@@ -200,9 +198,7 @@ F
 
 20
 
-105 410
-
-142 532
+105 410 142 532
 
 1 055
 
@@ -210,9 +206,7 @@ F
 
 21
 
-110 154
-
-148 942
+110 154 148 942
 
 1 102
 
@@ -220,9 +214,7 @@ F
 
 22
 
-115 111
-
-155 647
+115 111 155 647
 
 1 152
 
@@ -230,9 +222,7 @@ F
 
 23
 
-120 291
-
-162 637
+120 291 162 637
 
 1 203
 
@@ -240,9 +230,7 @@ F
 
 24
 
-125 705
-
-169 973
+125 705 169 973
 
 1 258
 
@@ -250,9 +238,7 @@ F
 
 25
 
-131 362
-
-177 614
+131 362 177 614
 
 1 314
 
@@ -260,9 +246,7 @@ F
 
 26
 
-137 274
-
-185 600
+137 274 185 600
 
 1 373
 
@@ -270,9 +254,7 @@ F
 
 27
 
-143 452
-
-193 958
+143 452 193 958
 
 1 435
 
@@ -280,9 +262,7 @@ F
 
 28
 
-149 908
-
-202 692
+149 908 202 692
 
 1 500
 
@@ -290,9 +270,7 @@ F
 
 29
 
-156 654
-
-211 808
+156 654 211 808
 
 1 567
 
@@ -300,9 +278,7 @@ F
 
 30
 
-163 704
-
-221 348
+163 704 221 348
 
 1 638
 
@@ -310,9 +286,7 @@ F
 
 31
 
-171 071
-
-231 297
+171 071 231 297
 
 1 711
 
@@ -320,9 +294,7 @@ F
 
 32
 
-178 770
-
-241 706
+178 770 241 706
 
 1 788
 
@@ -330,9 +302,7 @@ F
 
 33
 
-186 815
-
-252 589
+186 815 252 589
 
 1 869
 
@@ -351,10 +321,40 @@ B 5 15.20
 
 R relatif à l'adaptation des traitements au coût de la vie
 
-Modification : néant
+Modification :
+1. n.t. : : rectification selon 7C/1, B 2 05 (cons.)
 
 Date d'adoption
-04.02.2009
 
 Entrée en vigueur
+
+04.02.2009
+
 12.02.2009
+
+31.08.2010
+
+31.08.2010
+
+RSG
+
+Intitulé
+
+B 5 15.20
+
+R relatif à l'adaptation des traitements au coût de la vie
+
+Modification :
+1. n.t. : : rectification selon 7C/1, B 2 05 (cons.)
+
+Date d'adoption
+
+Entrée en vigueur
+
+04.02.2009
+
+12.02.2009
+
+31.08.2010
+
+31.08.2010
