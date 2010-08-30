@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 25.01"
 title: "Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/170669/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/170670/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30970"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 24 mars 1982
 (Entrée en vigueur : 3 avril 1982)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983; (12)
 vu l’ordonnance sur la protection de l’air, du 16 décembre 1985; (12)
 vu la loi sur le ramonage et les contrôles spécifiques des émanations de fumée, du 17 décembre 1981, (12)
@@ -29,11 +29,11 @@ arrête :
 Chapitre I Autorités compétentes
 Art. 1 (11) Département
 1 Le département des constructions et des technologies de l’information (ci‑après : département) est chargé de l'application du présent règlement.
-2 Il dispose du concours de l’office de la sécurité civile (14) et d'une commission consultative.
+2 Il dispose du concours du service de la sécurité civile (15) et d'une commission consultative.
 3 Il peut déléguer certains travaux à d'autres départements.
 Art. 2 Commission consultative
 1 Sont membres de la commission consultative :
-a) le directeur de l’office de la sécurité civile (14);
+a) le directeur du service de la sécurité civile (15);
 b) le directeur du service de protection de l’air (14);
 c) le chef du service de l’énergie de la Ville de Genève;
 d) le président de l’Association des maîtres ramoneurs du canton de Genève;
@@ -43,11 +43,11 @@ g) un membre de la commission technique de l’Association professionnelle des g
 h) le président du rassemblement en faveur d’une politique sociale du logement;
 i) un représentant d’associations de techniciens en chauffage et en climatisation; (12)
 j) un représentant de l’Association genevoise des entreprises de chauffage et de ventilation. (13)
-2 La présidence de la commission est assurée de droit par le directeur de l’office de la sécurité civile (14).(11)
+2 La présidence de la commission est assurée de droit par le directeur du service de la sécurité civile (15).(11)
 3 La commission est convoquée par son président lorsque les circonstances le justifient, mais au moins une fois par année.
 4 La commission rend ses préavis à la majorité des membres présents. Le président départage en cas d’égalité des voix.
 5 Elle peut demander des avis extérieurs.
-6 Le secrétariat est tenu par l’office de la sécurité civile (14).(11)
+6 Le secrétariat est tenu par le service de la sécurité civile (15).(11)
 
 Chapitre II Concession et arrondissements
 Art. 3 (6) Requête
@@ -136,10 +136,7 @@ Art. 17(12) Définition
 Les installations ménagères de production de chaleur sont destinées au chauffage des locaux, à la production d’eau chaude sanitaire et à la cuisson à l’exception des cuisinières à gaz.
 Art. 18(12) Fréquence minimale
 La fréquence minimale de ramonage des installations ménagères de production de chaleur est la suivante :
-Fréquences
-annuelles
-minimales
-de ramonage
+Fréquences annuelles minimales de ramonage
 a) Installations à combustible solide uniquement
 1° Installations de chauffage à tirage naturel
 
@@ -165,11 +162,9 @@ b) Installations à combustible liquide uniquement
 Le ramonage des calorifères à mazout comprend le nettoyage du pot de combustion et du filtre de la cuve à niveau constant.
 c) Installations à combustible gazeux uniquement
 1° Installations avec brûleur à air pulsé dont la puissance calorifique est inférieure ou égale à 70 kW
-
-tous les 2 ans
-
 2° Installations avec brûleur à air pulsé dont la puissance calorifique est supérieure à 70 kW
 
+tous les 2 ans
 1
 
 d) Installations à combustibles solides, liquides et gazeux
@@ -181,12 +176,12 @@ Le ramonage d’une chaudière mixte est effectué à la fréquence correspondan
 § 3 Installations professionnelles de production de chaleur (12)
 Art. 21(12) Définition
 Les installations professionnelles de production de chaleur sont destinées à l’exécution d’opérations de nature artisanale, cette chaleur pouvant être utilisée directement ou transportée
-
 à l’aide de fluides caloporteurs (eau chaude - eau surchauffée - vapeur d’eau - fluide organique - air, notamment).
 Art. 22(12) Fréquence
 1 La fréquence minimale pour ces installations est la suivante :
-Fréquences
-annuelles minimales de ramonage
+
+Fréquences annuelles minimales de ramonage
+
 a) Fumoir de charcuterie
 
 2
@@ -201,9 +196,11 @@ b) Four de boulangerie
 2
 
 3° à combustible gazeux
-c) Four de pizzeria
 
 tous les 2 ans
+
+c) Four de pizzeria
+
 4
 
 d) Fourneau potager d’hôtel
@@ -290,6 +287,7 @@ Autorisation
 
 2 L’autorisation doit être demandée au département au moins 48 heures avant l’exécution des travaux.
 3 Elle est délivrée contre un émolument administratif de 15 F.
+
 4 Elle est établie en 3 exemplaires, à charge par le requérant d’en transmettre 1 exemplaire au service du feu, 1 au poste de gendarmerie du quartier ou de la commune, au plus tard 24
 heures avant le brûlage.
 Mesures de précaution
@@ -327,12 +325,11 @@ Art. 55(3) Remise en état de l’installation
 maître ramoneur ordonne la remise en état de l’installation qui est effectuée par une entreprise spécialisée, reconnue par le département et dont les employés ont subi avec succès un
 cours de formation agréé par celui-ci; il fixe un délai raisonnable pour l’exécution des travaux.(12)
 2 Un nouveau contrôle ayant valeur de « déclaration des émissions » est ensuite effectué par l’entreprise spécialisée ou par le maître ramoneur. (8)
-3 Le résultat de ce contrôle est inscrit sur un formulaire ad hoc et remis à l’office de la sécurité civile (14) pour quittance.(11)
-4 Si l’installation ne peut être remise en état, un délai d’assainissement est alors fixé par le département conformément aux articles 8 et 10 de l’ordonnance fédérale sur la protection de
-l’air.(6)
+3 Le résultat de ce contrôle est inscrit sur un formulaire ad hoc et remis au service de la sécurité civile (15) pour quittance.(11)
+4 Si l’installation ne peut être remise en état, un délai d’assainissement est alors fixé par le département conformément aux articles 8 et 10 de l’ordonnance sur la protection de l’air. (6)
 Art. 56(5) Contrôle des appareils
-1 Les appareils destinés aux contrôles spécifiques doivent être contrôlés une fois par année par un laboratoire agréé par l’office fédéral de métrologie et d’accréditation. (12)
-2 Une copie du procès-verbal du laboratoire est remise par l'entreprise intéressée à l’office de la sécurité civile (14) avant le 30 septembre de chaque année. (11)
+1 Les appareils destinés aux contrôles spécifiques doivent être contrôlés une fois par année par un laboratoire agréé par l’Office fédéral de métrologie et d’accréditation. (12)
+2 Une copie du procès-verbal du laboratoire est remise par l'entreprise intéressée au service de la sécurité civile (15) avant le 30 septembre de chaque année. (11)
 3 Les frais sont à la charge des maîtres ramoneurs et entreprises spécialisées.
 Art. 57(5)
 
@@ -390,12 +387,12 @@ par conduit supplémentaire
 
 3° Cheminée collective
 supplément par étage
+Les sous-sols et les combles comptent pour un étage à partir de 3 m de longueur de cheminée
+4° Cheminée de salon
 
 29,40 F
 2,10 F
 
-Les sous-sols et les combles comptent pour un étage à partir de 3 m de longueur de cheminée
-4° Cheminée de salon
 4.1°
 
 4.2°
@@ -571,12 +568,13 @@ pièce
 
 1,05 F
 
+24° Contrôle spécifique des émanations de fumée des installations jusqu’à 70 kW
+24.1° 1 re installation
+
 tarif de base
 
 55 F
 
-24° Contrôle spécifique des émanations de fumée des installations jusqu’à 70 kW
-24.1° 1 re installation
 24.2° par installation suivante (dans le même local et pour le même utilisateur)
 
 33 F
@@ -720,9 +718,11 @@ Entrée en vigueur
 
 02.06.2008
 11.11.2008
+31.08.2010
 
 10.06.2008
 11.11.2008
+31.08.2010
 
 Modifications :
 1. n. : 13A; n.t. : 58/d 24°
@@ -747,3 +747,4 @@ a. : 30E, 32-54
 a. : paragraphe 2 de la section 2 du chap. IV, 19, 20
 13. n. : 2/1j
 14. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2/1a, 2/1b, 2/2, 2/6, 55/3, 56/2)
+15. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2/1a, 2/2, 2/6, 55/3, 56/2)
