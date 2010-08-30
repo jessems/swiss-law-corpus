@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.06"
 title: "Règlement d’application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l’environnement"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175022/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/175023/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31378"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ c) d’édicter des directives relatives à l’information de la population sur
 d) de rendre régulièrement compte au Conseil d’Etat du suivi de ses activités.
 Art. 4 (3) Composition
 1 La commission est composée de l'ingénieur de sécurité du département et des représentants des services suivants, nommés par le Conseil d'Etat :
-a) l’office de la sécurité civile (7);
+a) le service de la sécurité civile (9);
 b) la direction générale de l'eau (7);
 c) l'office cantonal de l'inspection et des relations du travail (ci-après : l'office);
 d) la police;
@@ -100,7 +100,7 @@ i) de coordonner le prononcé de décisions, dans les cas où plusieurs autorit�
 j) de se prononcer, dans le cadre des études d’impact sur l’environnement (EIE), sur les aspects liés à la protection contre les accidents majeurs;
 k) de recevoir ou requérir les rapports sur les accidents majeurs survenus dans des entreprises et d’informer les autorités concernées (art. 11, al. 3 et 4, OPAM);
 
-l) de fournir périodiquement à l’office fédéral de l’environnement, des forêts et du paysage les informations exigées par les articles 16 et 17, OPAM;
+l) de fournir périodiquement à l’Office fédéral de l’environnement, des forêts et du paysage les informations exigées par les articles 16 et 17, OPAM;
 m) de renseigner, sur demande, la direction générale de l’aménagement du territoire (7) dans le cadre de la coordination prévue par l’article 8 de la loi fédérale sur l’aménagement
 du territoire, en ce qui concerne l’implantation de nouvelles installations soumises à l’OPAM dans des zones à forte densité de population (zones d’habitation, centres
 commerciaux, stades de sport, etc.), ainsi que l’utilisation des zones à bâtir dans le voisinage d’installations existantes soumises à l’OPAM.(3)
@@ -153,7 +153,7 @@ j) de coordonner le prononcé de décisions dans les cas où plusieurs autorité
 k) de recevoir ou requérir les rapports sur les accidents majeurs survenus sur des voies de communication et d’informer les autorités concernées (art. 11, al. 3 et 4, OPAM);
 l) de fournir annuellement à l’office cantonal de l’inspection et des relations du travail les renseignements nécessaires à l’établissement du cadastre des risques;
 m) de se prononcer, dans le cadre des études d’impact sur l’environnement (EIE), sur les aspects liés à la protection contre les accidents majeurs;
-n) de fournir périodiquement à l’office fédéral de l’environnement, des forêts et du paysage les informations exigées par les articles 16 et 17, OPAM.
+n) de fournir périodiquement à l’Office fédéral de l’environnement, des forêts et du paysage les informations exigées par les articles 16 et 17, OPAM.
 
 Section 4 Autres constructions et installations
 Art. 14 Compétence
@@ -183,10 +183,10 @@ Art. 18 Attributions
 1 La direction générale de l’agriculture (7) est chargée :
 a) de surveiller l’observation du devoir de diligence relatif à l’utilisation d’organismes dans l’environnement, au sens de l’article 26, ODE;
 b) le cas échéant, de représenter le canton dans le cadre du groupe fédéral de suivi, au sens de l’article 27, ODE;
-c) d’assurer le contrôle ultérieur (surveillance du marché) dans les cas où le service du pharmacien cantonal ou le service de protection de la consommation ne l’effectuent pas
-déjà en vertu d’autres prescriptions(art. 28 et 29, ODE);
+c) d’assurer le contrôle ultérieur (surveillance du marché) dans les cas où le service du pharmacien cantonal ou le service de la consommation et des affaires vétérinaires ne
+l’effectuent pas déjà en vertu d’autres prescriptions(art. 28 et 29, ODE);
 d) sur demande, de fournir à la population les renseignements disponibles (art. 34, ODE);
-e) elle est également compétente pour lutter contre les organismes nuisibles pour l’environnement et d’en informer l’office fédéral de l’environnement (art. 32, al. 1 et 2, ODE). (3)
+e) elle est également compétente pour lutter contre les organismes nuisibles pour l’environnement et d’en informer l’Office fédéral de l’environnement (art. 32, al. 1 et 2, ODE). (3)
 2 La direction générale de l’agriculture (7) fournit son préavis aux autorités fédérales compétentes :
 a) lors des demandes d’autorisation de dissémination expérimentales (art. 14 et 18, al. 4, lettre c, ODE);
 b) lors de l’octroi des autorisations de dissémination expérimentales (art. 19, al. 1, ODE).
@@ -248,6 +248,7 @@ vigueur
 23.05.2007
 11.11.2008
 18.05.2010
+31.08.2010
 
 03.03.2005
 28.02.2006
@@ -257,6 +258,7 @@ vigueur
 31.05.2007
 11.11.2008
 18.05.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 11/1a
@@ -267,3 +269,4 @@ Modifications :
 6. n.t. : 20/3, 20/4
 7. n.t. : rectification selon 7C/1, B 2 05 (4/1a, 4/1b, 4/1f, 4/1g, 8/m, 14/1, 17, 18/1, 18/2, 20/3, 20/4)
 8. n.t. : rectification selon 7C/1, B 2 05 (2/1, 12/2)
+9. n.t. : rectification selon 7C/1, B 2 05 (4/1a)
