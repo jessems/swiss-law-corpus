@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 13"
 title: "Loi concernant le traitement et la retraite des magistrats de la Cour des comptes"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/179255/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/179256/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31789"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ décrète ce qui suit :
 Chapitre I Traitement et indemnités
 Art. 1 Principe
 1 Le traitement des membres titulaires de la Cour des comptes est déterminé selon l'échelle prévue à l'article 2, alinéa 1, de la loi concernant le traitement et les diverses prestations
-alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973.
+alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers (2), du 21 décembre 1973.
 2 Il est adapté chaque année, conformément aux dispositions prévues à l'article 14 de la loi citée à l'alinéa 1.
 Art. 2 (1) Membres titulaires de la Cour des comptes
 Le traitement des membres de la Cour des comptes correspond au maximum de la classe 32 de l'échelle des traitements.
@@ -119,8 +119,11 @@ Entrée en vigueur
 01.01.2007
 
 13.03.2009
+31.08.2010
 
 01.01.2009
+31.08.2010
 
 Modifications :
 1. n.t. : 2, 4, 5/2, 6/1, 7/1, 8/1, 9/1, 10
+2. n.t. : rectification selon 7C/1, B 2 05 (1/1)
