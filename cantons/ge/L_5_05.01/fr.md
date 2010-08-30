@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2009-09-03"
-source: "https://www.lexfind.ch/tolv/176277/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/176278/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -165,12 +165,11 @@ rapport technique établi sur formule officielle (2 ex.);(67)
 i) un plan situant les arbres à abattre et à conserver; les emplacements réservés pour de nouvelles
 plantations doivent pareillement être mentionnés. Cas échéant, la décision de constatation de la nature
 forestière doit également être présentée;(78)
+j) pour les constructions et installations faisant l'objet d'un concept énergétique au sens de la loi sur
 
-j) pour les constructions et les installations visées par l’article 13B du règlement d’application de la loi sur
-l’énergie, du 31 août 1988, le cahier des charges du concept énergétique validé par le service de
-l’énergie(99);(83)
-
+l'énergie, du 18 septembre 1986, le cahier des charges de ce concept et ses annexes;(103)
 k) les éléments du calcul du ratio des places de parcs et au besoin les pièces nécessaires à l’octroi d’une
+
 éventuelle dérogation à ce calcul, selon les dispositions du règlement relatif aux places de stationnement
 sur fonds privés, du 23 juillet 2008 (2 ex.).(98)
 
@@ -241,8 +240,8 @@ service du plan de l’aménagement du département (5 ex.);(66)
 n) un relevé des niveaux du terrain naturel existant établi par un ingénieur-géomètre officiel (5 ex.);(66)
 o) plan et coupes des travaux de terrassement de nature à modifier sensiblement le terrain naturel, tels
 que remblais ou déblais (5 ex.);(66)
-
 p) pour les constructions établies sur des rues en pente, plan indiquant les niveaux des angles de la
+
 construction, tant sur rue que sur cour (5 ex.);(66)
 q) formules de renseignements concernant les services publics (eau, gaz, électricité, téléphone) délivrées
 par le département, complétées et visées par lesdits services;(66)
@@ -257,8 +256,8 @@ u) attestation éventuelle du mandat;(66)
 
 v) pour des installations de stockage d’hydrocarbures et liquides assimilés, le plan de situation doit
 préciser le tracé de la voie de cheminement des camions qui transportent les hydrocarbures et liquides
-
 assimilés. Sur le plan cadastral, la surface de l’installation projetée doit être figurée et cotée par rapport
+
 aux limites de propriété et les emplacements des camions transportant les hydrocarbures et liquides
 assimilés à destination de l’installation doivent être précisés. Doivent également être joints à la
 demande :
@@ -275,13 +274,10 @@ w) pour les installations stationnaires visées par le règlement transitoire su
 rayonnement non ionisant des installations stationnaires, du 29 septembre 1999, les pièces visées à
 l’article 5, lettres a et b dudit règlement;(77)
 
-x) pour les constructions et installations consommant de l’énergie, le justificatif de la qualité thermique
-de l’enveloppe du bâtiment;(83)
-y) pour les constructions et les installations visées par l’article 13B du règlement d’application de la loi sur
-l’énergie, du 31 août 1988, le concept énergétique validé par le service de l’énergie(99);(83)
-z) pour les constructions de haut standard énergétique, le justificatif de haute performance énergétique
-
-validé par le service de l'énergie(99).(89)
+x) pour les constructions et installations consommant de l'énergie, le formulaire énergétique ainsi que
+ses annexes;(103)
+y) pour les constructions et installations faisant l'objet d'un concept énergétique au sens de la loi sur
+l'énergie, du 18 septembre 1986, le concept énergétique.(103)
 
 3 Lorsqu’il s’agit de constructions en ordre contigu, les documents fournis, plans, coupes élévation font figurer
 
@@ -294,12 +290,12 @@ l’emploi et des affaires extérieures).(56)
 5 Qu'il y ait ou non obligation de construire un abri de protection civile au sens de la législation fédérale, les
 
 plans des sous-sols ou, si la construction n'en comporte pas, ceux du rez-de-chaussée joints à la demande
-doivent porter le visa d'approbation accordé par l'office de la sécurité civile.(101)
-
+doivent porter le visa d'approbation accordé par le service de la sécurité civile(104).(101)
 6 Pour les constructions destinées au logement des travailleurs saisonniers, une série complète des
 
 documents et plans énumérés à l’alinéa 2 doit porter le visa d’approbation accordé par le service du logement
 (département de l’intérieur, de l’agriculture et de l’environnement).(56)
+
 7 Pour les constructions profondes, à plusieurs étages en sous-sol ou pénétrant de plus de 4 mètres en
 
 dessous du niveau naturel du terrain, il est exigé un rapport géotechnique précisant :
@@ -392,13 +388,10 @@ m) pour les installations stationnaires visées par le règlement transitoire su
 rayonnement non ionisant des installations stationnaires, du 29 septembre 1999, les pièces visées à
 l’article 5, lettres a et b dudit règlement;(77)
 
-n) pour les constructions et installations consommant de l’énergie, le justificatif de la qualité thermique
-de l’enveloppe du bâtiment;(83)
-o) pour les constructions et les installations visées par l’article 13B du règlement d’application de la loi
-sur l’énergie, du 31 août 1988, le concept énergétique validé par le service de l’énergie(99);(83)
-
-p) pour les constructions de haut standard énergétique, le justificatif de haute performance énergétique
-validé par le service de l'énergie(99).(89)
+n) pour les constructions et installations consommant de l'énergie, le formulaire énergétique ainsi que
+ses annexes;(103)
+o) pour les constructions et installations faisant l'objet d'un concept énergétique au sens de la loi sur
+l'énergie, du 18 septembre 1986, le concept énergétique.(103)
 
 3 L’article 9, alinéas 3 et 4, sont applicables par analogie à la demande accélérée.
 
@@ -435,7 +428,6 @@ de l’aménagement, de l’équipement et du logement. » (Voir croquis n° IX)
 Art. 13 Enregistrement des demandes
 1 Les demandes ne sont valablement déposées et, partant, l’autorité saisie, que si les prescriptions concernant
 les documents et pièces à joindre ont été respectées et si l’émolument d’enregistrement a été acquitté. Les
-
 dossiers incomplets sont retournés pour complément. Ils ne sont pas enregistrés.
 2 Lorsqu’une demande est recevable au sens de l’alinéa 1, le département adresse au requérant un accusé de
 réception précisant le numéro d’enregistrement de la demande et rappelant le délai d’examen.
@@ -517,19 +509,19 @@ Art. 20 Niveau inférieur du gabarit
 
 d'aménagement ou des prescriptions du département ou, à défaut, à partir du niveau moyen du terrain naturel
 adjacent.(88)
-
 2 En bordure des voies en pente, le point de référence est mesuré à l'axe des sections de façades,
 
 conformément aux dispositions des articles 35, alinéa 2, et 63, alinéa 2, de la loi (voir croquis n° VII).(88)
 3 Le point de référence du sol du gabarit des constructions situées à l'angle de 2 rues en pente est mesuré du
 niveau moyen des 2 rues.(88)
 4 Pour les constructions basses ou de peu d’importance, édifiées à la limite de propriété, le niveau considéré
-est celui de la parcelle sur laquelle elles reposent.
 
+est celui de la parcelle sur laquelle elles reposent.
 Art. 21(88) Mesure du gabarit théorique
 1 Dans les 4 premières zones, les constructions doivent s'inscrire dans un gabarit théorique défini par le
+
 gabarit mesuré conformément aux dispositions de la loi pour chaque zone et le gabarit de toiture défini à
-l'article 36 de la loi (voir croquis n° I, n° II et n° III).
+l'article 36 de la loi (voir croquis n° I, II et III).
 2 En 5 e zone, le gabarit est mesuré du niveau indiqué à l'article 20 et jusque au-dessus :
 
 a) de la faîtière pour les faces-pignons;
@@ -556,7 +548,6 @@ Art. 25(17) Saillies
 1 En dehors de l’alignement ou à front des voies publiques ou privées, peuvent être autorisés :(56)
 
 a) les saillies, telles que socles, vitrines, consoles, cordons, tablettes, pilastres et chaînages, à condition
-
 qu’elles ne dépassent pas l’alignement de plus d’un centième (1/100) de la distance entre bâtiments,
 mesurée selon les dispositions légales et en aucun cas 0,30 m au-dessus de 2,70 m de hauteur, et 0,20
 m au-dessous de cette mesure;
@@ -608,9 +599,9 @@ Art. 28 Distances sur angles
 on raccorde par des courbes tangentes la limite des distances nécessaires à chaque façade (voir croquis n°
 IX).
 2 Des dérogations à ce principe (vues droites croisées) peuvent être accordées, sur préavis de la commission
+
 d’architecture, dans les première, deuxième et troisième zones, si elles sont nécessaires à la construction de
 maisons d’angle dans les groupes de maisons en voie d’achèvement.
-
 Art. 29(46) Rapports de surface
 La surface des constructions, selon les dispositions des articles 59 et 62 de la loi, comprend les constructions
 annexes faisant corps avec le bâtiment principal, à l’exclusion de celles qui seraient admises comme
@@ -685,12 +676,12 @@ soit effectuée par un géomètre agréé.
 Art. 35 Pose de canalisations
 L’avis des travaux de canalisations doit parvenir au département avant le raccord des canalisations privées
 au(x) collecteur(s) et le remblayage de celles-ci.
-
 Art. 36 Pose de citerne
 L’avis des travaux d’étanchéité du local et de la citerne doit parvenir au département 8 jours avant le début de
 ceux-ci.
 
 Section 4A(51) Cadastre technique du sous-sol
+
 Art. 36A(51) Report au cadastre technique du sous-sol
 Lorsque la réalisation d’une construction ou de tout autre ouvrage entraîne une occupation permanente du
 sous-sol par des objets tels qu’ancrages, parois moulées, pieux de fondation, conduites, etc., le bénéficiaire de
@@ -768,11 +759,11 @@ hospitaliers, sont soumises aux dispositions des articles 14 et 121 de la loi.(3
 qu’elles provoquent, la source ou la cause de dangers, de bruits, d’émanations ou d’autres inconvénients qui
 ne peuvent être tolérés au voisinage des établissements hospitaliers.
 3 Ces dispositions ne sont pas applicables aux constructions d’intérêt public nécessitées par l’exploitation des
-
 établissements hospitaliers.
 Art. 45(56)
 
 Chapitre V Dispositions applicables dans toutes les zones
+
 Section 1 Dispositions extérieures et de sécurité
 Art. 46(39) Champ d’application
 En application des articles 120 et 121 de la loi, le département peut exiger, si les conditions de sécurité ou de
@@ -847,12 +838,13 @@ stabilité des échafaudages installés pour l’entretien des façades.
 Art. 51 Clôtures
 Les excavations telles que pièce d’eau, fosse, puits ou canal doivent être entourées de protections suffisantes.
 Art. 52 Escaliers
-
 1 La largeur minimale des escaliers et des paliers doit être 0,9 m pour les villas et les appartements en duplex
 et de 1,2 m pour les autres bâtiments. Des dérogations peuvent être accordées par le département s'il s'agit
 d'équiper une construction ancienne, au sens de l'article 12 de la loi, d'un ascenseur ou d'un montecharge.(88)
 
-2 Toute porte parallèle au nez de la première marche d’un escalier doit être distante de 1 m au moins de celleci. Aucune porte ne doit être à plus de 30 m d’une sortie donnant sur l’extérieur ou de l’escalier le plus proche
+2 Toute porte parallèle au nez de la première marche d’un escalier doit être distante de 1 m au moins de celle-
+
+ci. Aucune porte ne doit être à plus de 30 m d’une sortie donnant sur l’extérieur ou de l’escalier le plus proche
 aboutissant à l’extérieur.(74)
 
 3 La pente d’un escalier ne peut excéder 35°.(74)
@@ -930,7 +922,6 @@ Art. 59 Antenne unique
 Les immeubles neufs ou complètement transformés ne peuvent être équipés que d’un collecteur unique,
 faisant partie d’une installation radioélectrique réceptrice de radiodiffusion sonore et visuelle, avec distribution
 collective.
-
 Art. 60 Prescriptions réservées
 Les prescriptions de l’administration fédérale des téléphones concernant les concessions radiophoniques et
 l’établissement des antennes de réception demeurent expressément réservées.
@@ -1004,11 +995,11 @@ aménagé spécialement en vue du stockage du combustible liquide en fûts.
 Art. 77 Fonctionnement
 1 Les installations de chauffage doivent répondre aux progrès de la technique et offrir toutes garanties de
 sécurité et de bon fonctionnement.
-
 2 Toute chaufferie doit être pourvue d’instructions précises sur le fonctionnement des installations.
 
 3 Les installations de chauffage doivent être révisées, au moins une fois par an, par une personne qualifiée.
 Art. 77A(3) Economies d’énergie
+
 1 Les installations de chauffage doivent être munies d’une régulation adéquate, permettant notamment une
 
 adaptation automatique de la température du fluide à la température extérieure, aux horaires naturels et aux
@@ -1074,15 +1065,16 @@ Art. 95A(85)
 Section 11 Voies d’accès(74)
 Art. 96(74) Voies d’accès
 1 Hormis les villas, toute construction au sens de l’article 1, lettres a à c, doit être facilement accessible aux
+
 engins du service du feu.
 2 Des emplacements résistants doivent être aménagés permettant aux engins de sauvetage du service du feu
 d’atteindre par les façades chaque cellule de la construction; cette exigence ne concerne pas les bâtiments
 élevés.
 3 Si ces conditions ne peuvent être réalisées, un escalier en façade, ouvert sur l’extérieur, sur toute la hauteur
 de l’immeuble doit être exigé; cette exigence ne concerne pas les bâtiments élevés.
-4 Les passages élevés sur cour, pour les véhicules des services de sauvetage doivent être conformes à la
+4 Les passages élevés sur cour pour les véhicules des services de sauvetage doivent être conformes à la
 
-directive No 8 du règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention
+directive N° 7 du règlement d'application de la loi sur la prévention des sinistres, l'organisation et l'intervention
 des sapeurs-pompiers, du 25 juillet 1990.(101)
 Art. 97(74)
 Art. 98(74) Accès au sous-sol
@@ -1103,8 +1095,9 @@ Art. 105A(24) Accès aux immeubles et aux locaux de service
 aux groupes de secours, aux accumulateurs, aux chaufferies, aux locaux abritant les installations aérauliques,
 aux locaux des machines d'ascenseurs et de monte-charge ainsi qu'aux aires délimitées par des chaînes,
 doivent être garantis depuis le domaine public pour les interventions :
-a) des Services industriels de Genève, du service d'incendie et de secours de la Ville de Genève, de
-l'office de la sécurité civile, du service de la police du feu et des compagnies communales de sapeurspompiers;(101)
+a) des Services industriels de Genève, du service d'incendie et de secours de la Ville de Genève, du
+service de la sécurité civile(104), du service de la police du feu et des compagnies communales de
+sapeurs-pompiers;(101)
 b) de la police et des entreprises d'ambulances agréées par le Conseil d'Etat, en ce qui concerne les
 accès aux immeubles;
 c) du service d’intervention environnementale(99);(94)
@@ -1112,12 +1105,13 @@ c) du service d’intervention environnementale(99);(94)
 d) des entreprises privées de dépannage et d'interventions, les agences de sécurité, les agents de ville et
 les services techniques d'immeubles appelés à intervenir en tout temps sur les installations techniques
 précitées, sous réserve, en ce qui concerne l'accès depuis le domaine public, des dispositions de l'article
-105E, alinéa 3 du présent règlement.(84)
+105E, alinéa 3, du présent règlement.(84)
 
 2 Les articles 105A à 105G ne s’appliquent pas aux villas.
 
 Art. 105B(24) Mode de fermeture
 1 Les accès aux immeubles et aux installations mentionnées à l’article 105A ne peuvent être verrouillés que
+
 par une serrure à double cylindre ou un système équivalent agréé par les Service industriels de Genève;
 lorsqu’il existe plusieurs accès, les « portes équipées » de la serrure à double cylindre sont déterminées par les
 Services industriels de Genève après consultation du service de la police du feu(99).(94)
@@ -1143,12 +1137,12 @@ est publiée dans la Feuille d'avis officielle.(84)
 correspondant.
 
 Art. 105E(84) « Clés de service »
-
 1 Les clés des cylindres de service, dénommées « clés de service », sont détenues par les Services industriels
 de Genève, le service d'incendie et de secours de la Ville de Genève, le service d'intervention
-environnementale, l'office de la sécurité civile, le service de la police du feu, les compagnies communales de
-sapeurs-pompiers, la police et les entreprises d'ambulances agréées par le Conseil d'Etat.(101)
+environnementale, le service de la sécurité civile(104), le service de la police du feu, les compagnies
+communales de sapeurs-pompiers, la police et les entreprises d'ambulances agréées par le Conseil
 
+d'Etat.(101)
 2 Les « clés de service » sont également remises, par les Services industriels de Genève, aux entreprises
 
 définies sous l’article 105A, alinéa 1, lettre d.(94)
@@ -1157,7 +1151,6 @@ définies sous l’article 105A, alinéa 1, lettre d.(94)
 aux seuls services mentionnés à l'article 105A, alinéa 1, lettres a et b, pourront munir, à leurs frais, les accès
 d'un cylindre d'une hiérarchie limitant cet accès aux seuls services susmentionnés.
 4 Les frais relatifs à la distribution et la gestion des « clés de service » sont facturés aux requérants.
-
 Art. 105F(24) Sanctions administratives
 Tout usage abusif ou contrefaçon des clés de service expose le contrevenant aux sanctions prévues par la loi.
 Art. 105G(84) Réclamation
@@ -1222,9 +1215,9 @@ L’eau doit être distribuée dans tous les W.-C., salles d’eau, cuisines et 
 Art. 122 Courettes
 Toutes les cours et courettes doivent être maintenues dans un état constant de propreté dans toutes leurs
 parties. Elles doivent être pourvues à cet effet d’un moyen d’accès facile fermé par une porte.
-
 Art. 123 Logements en sous-sol
 Lors de toutes transformations qui permettent la création d’un nouvel appartement, les logements existant en
+
 sous-sol doivent être supprimés.
 Art. 124(46) Hauteur
 Les locaux existants ayant moins de 2,20 m de hauteur (vide d’étage) sur la moitié ou plus de leur surface ne
@@ -1301,9 +1294,9 @@ L’éclairage artificiel est électrique partout où le raccordement au réseau
 
 Chapitre VI Dispositions applicables à certaines catégories
 de constructions
-
 Section 1 Bâtiments élevés(74)
 Art. 133(74) Lutte contre l’incendie
+
 1 Sont réputées bâtiments élevés les constructions dont le haut des garde-corps du niveau supérieur se situe
 à plus de 27 m au-dessus de la voie d'accès utilisable par les véhicules d'intervention des sapeurspompiers.(87)
 
@@ -1368,12 +1361,11 @@ département le juge nécessaire.
 [Art. 159, 160, 161, 162, 163, 164, 165, 166, 167](74)
 Art. 168 Eclairage
 1 L’éclairage général d’une salle de spectacle doit pouvoir être commandé de 2 points différents, dont l’un au
-
 moins doit se trouver dans la salle ou dans ses abords immédiats mais en dehors de la cage de scène.
 2 L’éclairage général d’une salle de cinéma doit être indépendant de la ligne d’alimentation des appareils de
 projection et pouvoir être commandé de la cabine de projection et de la salle ou de ses abords
-immédiats.(74)
 
+immédiats.(74)
 Art. 169(74) Lampes de sûreté
 Dans les cinémas, théâtres, dancings, salles de spectacles et de conférences, notamment, il est installé un
 éclairage dit de « sûreté » destiné au repérage des obstacles tels qu’escaliers, portes, etc.; cet éclairage
@@ -1434,9 +1426,9 @@ inférieure à 5 m et que la visibilité est insuffisante.
 Art. 200 Définition
 
 Les garages collectifs sont ceux de plus de 50 m2 de surface.
-
 [Art. 201, 202, 203](74)
 Art. 204(56) Impact sur l’environnement et exploitation des garages collectifs
+
 1 Le département établit des directives pour l’établissement de l’impact sur l’environnement des garages
 collectifs.
 2 D’entente avec le département de justice, police et sécurité, il fixe les conditions d’exploitation de tels
@@ -1508,11 +1500,11 @@ b) l’accès à la contre-route depuis la route principale doit comporter une v
 présélection d’une largeur de 3 m au moins, d’une longueur minimum de 40 m pour une vitesse de 60
 km/h et de 50 m pour une vitesse de 80 km/h;
 c) la chaussée de la contre-route doit avoir une largeur de 5 m au moins; elle doit assurer en outre la
-
 continuité du passage des cyclistes et des piétons;
 d) la contre-route doit avoir une longueur minimum de 150 m. Une dimension supérieure peut être
 exigée en vue d’assurer la sécurité de la circulation ou de satisfaire à d’autres exigences découlant des
 conditions locales;
+
 e) le débouché de la contre-route sur la route principale doit être aménagé de manière à éviter les
 dangers ou les gênes pour la circulation;
 f) la distance comprise entre les points de jonction de la route principale à la contre-route, d’une part, et
@@ -1571,12 +1563,12 @@ Art. 218 Autorisation
 La création et la modification d’un camp sont soumises à l’octroi d’une autorisation de construire, à teneur de
 l’article 1 de la loi.
 Art. 219 Occupation du terrain
-
 1 Le taux d’occupation maximum d’un camp est de 33 personnes pour 1000 m2 de terrain utilisable (chemins
+
 et installations sanitaires compris).
 2 On compte en moyenne 3 personnes par installation, ce qui détermine donc une surface de 90 m2 par
-installation.
 
+installation.
 Art. 220 Accès
 1 L’accès au camp doit être prévu de manière à faciliter le passage des automobiles et des caravanes.
 Limites
@@ -1624,8 +1616,9 @@ Chapitre VII Dispositions applicables dans les différentes
 zones
 Section 1 Première zone
 Art. 226 Gabarits de hauteur
-Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabarits figurés aux croquis n° I et
-n° II (voir également : modes de calcul, articles 20 à 31).
+
+Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabarits figurés aux croquis nos I et II
+(voir également : modes de calcul, articles 20 à 31).
 Art. 227 Constructions en limite de propriété
 1 Ne peuvent être édifiés à la limite de 2 propriétés privées en dérogation aux dispositions sur les distances
 
@@ -1648,14 +1641,15 @@ partant de la base inférieure des jours (croquis n° V).
 précédent.
 
 Art. 229 Cour couverte
-Le croquis n° II indique la réduction possible de la distance sur cour entre un bâtiment et la limite de
-propriété, si la cour est couverte de constructions sur toute sa surface.
+Le croquis n° II indique la réduction possible de la distance sur cour entre un bâtiment et la limite de propriété,
+si la cour est couverte de constructions sur toute sa surface.
 
 Section 2 Deuxième zone
-
 Art. 230 Gabarits de hauteur
-Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabarits figurés aux croquis n° I et
-n° II (voir également : modes de calcul, articles 20 à 31).
+
+Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabarits figurés aux croquis nos I et II
+(voir également : modes de calcul, articles 20 à 31).
+
 Art. 231 Constructions en limite de propriété
 1 Ne peuvent être édifiés à la limite de 2 propriétés privées en dérogation aux dispositions sur les distances
 entre bâtiments que :
@@ -1678,13 +1672,14 @@ partant de la base inférieure des jours (croquis n° V).
 précédent.
 
 Art. 233 Cour couverte
-Le croquis n° II indique la réduction possible de la distance sur cour entre un bâtiment et la limite de
-propriété, si la cour est couverte de constructions sur toute sa surface.
+Le croquis n° II indique la réduction possible de la distance sur cour entre un bâtiment et la limite de propriété,
+si la cour est couverte de constructions sur toute sa surface.
 
 Section 3 Troisième zone
 Art. 234 Gabarits de hauteur
-Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabarits figurés aux croquis n° I et
-n° II (voir également : modes de calcul, articles 20 à 31).
+
+Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabarits figurés aux croquis nos I et II
+(voir également : modes de calcul, articles 20 à 31).
 Art. 235(39) Profondeur des constructions
 La profondeur des constructions autorisées en limite de propriété, selon les dispositions de l’article 28, alinéa
 1, de la loi, est mesurée selon les indications du croquis n° VI.
@@ -1697,6 +1692,7 @@ b) des constructions de peu d’importance;
 c) des constructions en sous-sol;
 d) des constructions basses, même au-delà des limites fixées par les articles 28, alinéa 1, et 33, alinéa
 1, de la loi, lorsqu’un plan localisé de quartier le prévoit.(39)
+
 2 Restent réservées les dispositions sur les droits de jour et celles des plans d’aménagement et d’extension.
 Art. 237 Constructions sur cour
 1 Exceptionnellement, notamment lorsqu’un plan localisé de quartier le prévoit, des constructions basses
@@ -1712,8 +1708,8 @@ précédent.
 
 Section 4 Quatrième zone
 Art. 238 Gabarits de hauteur
-Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabarits figurés au croquis n° III
-(voir également : modes de calcul, articles 20 à 31).
+Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabarits figurés au croquis n° III (voir
+également : modes de calcul, articles 20 à 31).
 Art. 239(39) Profondeur des constructions
 La profondeur des constructions autorisées en limite de propriété, selon les dispositions de l’article 33, alinéa
 1, de la loi, est mesurée selon les indications du croquis n° VI.
@@ -1730,7 +1726,6 @@ d) des constructions basses, même au-delà des limites fixées par les articles
 e) des serres s’inscrivant dans un gabarit limité par :
 1° une ligne verticale dont la hauteur n’excède pas 2,50 m,
 2° une ligne oblique formant, avec l’horizontale partant du sommet de la ligne verticale, un angle de
-
 30°,
 3° une ligne horizontale de faîtage située à 6 m du sol au maximum.
 Pour les serres, l’approbation écrite du propriétaire voisin est nécessaire.
@@ -1805,12 +1800,12 @@ atteinte au site.
 
 restriction, qui est soumise à l’approbation préalable du requérant, fait l’objet d’une mention au registre foncier.
 Art. 250 Clapiers et poulaillers
-
 1 Les clapiers, les poulaillers et leurs parcs ne peuvent être implantés à moins de 15 m de la limite de la
-
 parcelle, sauf en quatrième zone rurale et en zone agricole.(39)
+
 2 Dans toutes les zones, les précautions nécessaires doivent être prises pour éviter les bruits et les odeurs de
 nature à incommoder le voisinage.
+
 Art. 251 Ventilation et eaux usées
 1 Les écuries, étables et porcheries doivent être pourvues de moyens de ventilation suffisants et d’une rigole
 
@@ -1882,6 +1877,10 @@ réel de ceux-ci.
 Art. 259 Tarif
 Le tarif des émoluments est le suivant :
 1 Emoluments d’enregistrement de dossier :
+
+A. Immeubles d’habitation, commerciaux,
+bâtiments industriels
+
 Demande
 préalable
 
@@ -1890,9 +1889,6 @@ définitive
 
 Demande
 démolition
-
-A. Immeubles d’habitation, commerciaux,
-bâtiments industriels
 
 110 F
 
@@ -2102,15 +2098,14 @@ Fixe
 7. Parc de stationnement à ciel ouvert
 8. Piscines
 9. Aménagements extérieurs et remblayages
-
 10. Collecteurs d’eaux usées et pluviales
 
 —
 
+— 110 F
+
 11. Transformations
 12. Autres autorisations
-
-— 110 F
 
 11 F
 
@@ -2297,15 +2292,14 @@ IV. Divers
 
 3. Double d’autorisation
 (par document)
+4. Autorisations complémentaires
+définitives ou préalables
 
 —
 
 —
 
 11 F
-
-4. Autorisations complémentaires
-définitives ou préalables
 
 de 10 à 50% de la taxe perçue primitivement y compris la
 surtaxe « zone de développement »
@@ -3109,3 +3103,17 @@ a. : 7/2d, 9/2d, 10/2d, 10B/2d, 28/3
 26.08.2009
 
 03.09.2009
+
+103. n. : 33/4;
+n.t. : 7/2j, 9/2x, 9/2y, 10B/2n, 10B/2o;
+a. : 9/2z, 10B/2p
+
+28.07.2010
+
+05.08.2010
+
+104. n.t. : rectification selon 7C/1, B 2 05 (9/5, 105A/1a, 105E/1)
+
+31.08.2010
+
+31.08.2010
