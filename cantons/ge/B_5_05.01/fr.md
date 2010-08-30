@@ -1,17 +1,18 @@
 ---
 jurisdiction: "GE"
 number: "B 5 05.01"
-title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux"
+title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2010-06-03"
-source: "https://www.lexfind.ch/tolv/169602/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/169603/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
 
 Règlement d’application de la loi générale relative
-au personnel de l’administration cantonale et des
-établissements publics médicaux
+au personnel de l’administration cantonale, du
+pouvoir judiciaire et des établissements publics
+médicaux(19)
 (RPAC)
 
 B 5 05.01
@@ -20,8 +21,9 @@ Tableau historique
 du 24 février 1999
 (Entrée en vigueur : 1 er juillet 1999)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l’article 33 de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997 (ci‑après : la loi),
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu l’article 33 de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (19), du 4 décembre 1997 (ci‑après : la
+loi),
 arrête :
 
 Titre I Généralités
@@ -89,9 +91,9 @@ service.
 Art. 11 Exercice d’un mandat électif
 1 Les conditions de l'exercice d'un mandat électif font l'objet d'un accord entre le membre du personnel et le chef du département. (15)
 2 Cet accord fixe, notamment, le temps de congé nécessaire et une éventuelle réduction de traitement.
+
 Art. 12 Perfectionnement professionnel
 1 Le perfectionnement professionnel des membres du personnel de l’administration est garanti; à cet effet, ils peuvent demander ou être appelés à suivre des cours ou à effectuer des
-
 stages :
 a) dans des écoles spécialisées;
 b) dans un autre service ou un autre département;
@@ -176,9 +178,9 @@ Art. 23A Utilisation du téléphone et des ressources informatiques (18)
 communication électronique mis à disposition par l'Etat doit utiliser ces ressources à des fins professionnelles.(18)
 2 Leur utilisation à titre privé n'est tolérée que si elle est minime en temps et en fréquence, qu'elle n'entraîne qu'une utilisation négligeable des ressources informatiques, qu'elle ne
 compromet ni n'entrave l'activité professionnelle ou celle du service, qu'elle ne relève pas d'une activité lucrative privée, et qu'elle n'est ni illicite, ni contraire à la bienséance ou à la
+
 décence.
 3 Toute propagande politique ou religieuse est interdite.
-
 4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
 5 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
 un accès à la liste des appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département ou son secrétaire
@@ -374,8 +376,8 @@ si l'Etat devait être mis abusivement à contribution en payant le traitement e
 cette période.
 
 Chapitre III Assurances
-Art. 42(7)
 
+Art. 42(7)
 Art. 43 Assurance-accidents
 1 L’Etat pourvoit à l’assurance des membres du personnel contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur l’assuranceaccidents, du 20 mars 1981.
 2 La prime d’assurance contre les accidents non professionnels est à la charge du membre du personnel.
@@ -453,7 +455,6 @@ Art. 52 Choix
 2 Les candidats sont informés de la décision. (15)
 
 Chapitre IV Traitement
-
 Art. 53 Principe
 1 Le traitement du fonctionnaire est fixé dans les limites des lois et règlements. (15)
 2 Le fonctionnaire a droit à son traitement dès le jour où il occupe sa fonction et jusqu’au jour où il cesse de l’occuper, pour cause de démission ou pour toute autre cause.
@@ -531,6 +532,7 @@ exerçant une activité régulière faisant l’objet d’une rétribution mensu
 2 Dans ce cas, les articles 41 et 59 s’appliquent.
 
 Chapitre III Assurances
+
 Art. 65(7)
 
 Titre IX Dispositions relatives aux apprentis
@@ -606,8 +608,8 @@ Chapitre IV Assurances
 Art. 81(7)
 
 Chapitre V Fin des rapports de service
-Art. 82 Résiliation des rapports de service
 
+Art. 82 Résiliation des rapports de service
 1 Pendant toute la durée du stage, l’Etat et le stagiaire peuvent l’un et l’autre résilier les rapports de service.
 2 Si le stage a duré moins d’un an, le délai de résiliation est d’un mois pour la fin d’un mois.
 3 S’il a duré un an ou plus, il est de 2 mois pour la fin d’un mois.
@@ -691,8 +693,8 @@ Intitulé
 
 B 5 05.01
 
-R d’application de la loi générale relative au personnel de l’administration cantonale et des établissements
-publics médicaux
+R d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et
+des établissements publics médicaux
 
 Date
 d'adoption
@@ -750,6 +752,10 @@ vigueur
 09.04.2009
 03.06.2010
 
+31.08.2010
+
+31.08.2010
+
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
 Modifications :
@@ -780,3 +786,4 @@ a. : 49, 61
 17. n. : 34B; n.t. : 33/1c
 18. n. : 94/2;
 n.t. : 23A (note), 23A/1, 23A/5, 23A/6
+19. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, cons.)
