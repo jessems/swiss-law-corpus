@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 10"
 title: "Loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/177469/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/177471/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31607"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ institutions visées à l’article 11 de la présente loi.
 Art. 6 (8) Objectifs
 L'inspection a pour mission, en particulier :
 a) de s'assurer que l'information financière fournie par les entités présente notamment les caractéristiques de clarté, de sincérité, d’exactitude et de transparence et soit conforme
-aux prescriptions de la loi sur la gestion administrative et financière de l’Etat de Genève du 7 octobre 1993;
+aux prescriptions de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993;
 b) de s'assurer que le système organisationnel et de gestion des entités présente les caractéristiques d’efficacité et d’efficience et soit conforme aux prescriptions de la loi sur la
 gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993;
 c) de permettre aux entités d'atteindre leurs objectifs, en évaluant, par une approche systématique et méthodique, leurs processus de management des risques, de contrôle et de
@@ -68,9 +68,9 @@ Art. 7 (8) Organisation
 1 L'inspection soumet au Conseil d'Etat et au Grand Conseil son budget annuel qui est inscrit au budget de l’Etat dans une rubrique spécifique à cet effet.
 2 Le Conseil d’Etat nomme le directeur de l'inspection, après accord de la commission des finances et de la commission de contrôle de gestion.
 3 Le Conseil d'Etat est l'autorité d'engagement et de nomination du personnel de l'inspection; le Conseil d'Etat peut déléguer à l'office du personnel, agissant d'entente avec le
-Département des finances, la compétence de procéder à l'engagement des membres du personnel de l'inspection n'ayant pas la qualité de fonctionnaire.
+département des finances, la compétence de procéder à l'engagement des membres du personnel de l'inspection n'ayant pas la qualité de fonctionnaire.
 4 Le Conseil d'Etat fixe l’échelle des traitements du personnel rattaché à l'inspection. Celui-ci est soumis au statut de la fonction publique selon la loi générale relative au personnel de
-l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997.
+l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (14), du 4 décembre 1997.
 5 Le personnel de l'inspection est assermenté. Il doit vouer tout son temps à sa fonction et ne peut accepter aucune autre fonction rétribuée d’ordre public ou d’ordre privé.
 Art. 8 (8) Appel à des experts
 1 L'inspection peut recourir à des collaborations extérieures en cas de nécessité ou peut s’adjoindre des spécialistes lorsqu’un mandat nécessite des compétences particulières.
@@ -247,9 +247,9 @@ autorité dans le domaine de la gestion économique et politique.
 3 Ces personnes sont indépendantes. Elles ne peuvent appartenir en particulier ni à l’administration cantonale, ni aux pouvoirs politiques de l’Etat de Genève, ni aux conseils d’entités
 dépendant à un titre ou à un autre de l’Etat, ni à l’administration d’établissements de droit privé dans lesquels l’Etat détient une participation lui conférant une influence prépondérante.
 4 Les membres de la commission d’évaluation sont assermentés.
-Art. 32(8) Durée du mandat
-1 Les membres de la commission d’évaluation sont désignés pour une période de 8 ans non renouvelable.
-2 L’organe est renouvelé par moitié tous les 4 ans.
+Art. 32(13) Durée du mandat
+En dérogation à l’article 2, alinéa 1, de la loi sur les commissions officielles, du 18 septembre 2009, les membres de la commission d’évaluation sont désignés pour une période de 8
+ans non renouvelable.
 Art. 33(8) Nomination du président
 1 Le Conseil d’Etat nomme pour 4 ans le président de la commission d’évaluation parmi les membres de celle-ci après consultation de la commission de contrôle de gestion et de la
 commission des finances. Il est rééligible une fois.
@@ -259,8 +259,7 @@ Art. 34(8) Secrétariat
 département des finances.
 
 2 Le secrétaire de la commission d’évaluation a le statut d’agent spécialisé.
-Art. 35(8) Honoraires
-Les honoraires des membres de la commission d’évaluation sont fixés par le Conseil d’Etat.
+Art. 35(13)
 Art. 36(8) Secret
 1 Les membres de la commission d’évaluation sont tenus au secret de fonction, de même que les personnes qui les assistent. Ils ne peuvent en aucun cas, lors d’une activité étrangère
 à leur mandat, faire état de renseignements dont ils ont eu connaissance dans l’exercice de ce mandat.
@@ -293,7 +292,8 @@ rapport.
 2 Elle transmet ensuite ce rapport au Conseil d’Etat pour qu’il se prononce par écrit à ce sujet.
 3 Si le rapport concerne une entité dépendant de l’Etat ou qui, sans en dépendre, est subventionnée par lui, la réponse du Conseil d’Etat mentionne l’avis de l’entité en cause.
 Art. 42(8) Rapport annuel
-1 La commission d’évaluation établit chaque année son rapport d’activité qu’elle adresse au Conseil d’Etat et au Grand Conseil avant le 30 avril.
+1 En dérogation à l’article 14, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009, la commission d’évaluation établit chaque année son rapport d’activité qu’elle
+adresse au Conseil d’Etat et au Grand Conseil avant le 30 avril. (13)
 2 Le rapport annuel contient au moins le mandat et les conclusions des rapports déposés durant l’année.
 
 RSG
@@ -343,11 +343,15 @@ Entrée en vigueur
 26.06.2008
 26.06.2009
 29.01.2010
+02.07.2010
+31.08.2010
 
 16.05.2006
 02.09.2008
 01.06.2010
 30.03.2010
+31.08.2010
+31.08.2010
 
 Modifications :
 1. n. : 5/e
@@ -368,3 +372,5 @@ n.t. : chap. I à IV, art. 1 à 33
 10. n.t. : 11/b
 11. n. : (d. : 1/2 >> 1/3) 1/2
 12. n.t. : 28/3
+13. n.t. : 32, 42/1; a. : 35
+14. n.t. : rectification selon 7C/1, B 2 05 (7/4)
