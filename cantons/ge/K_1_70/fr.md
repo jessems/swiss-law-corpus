@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70"
 title: "Loi d’application de la loi fédérale sur la protection de l’environnement"
 lang: "fr"
-version: "2009-08-25"
-source: "https://www.lexfind.ch/tolv/173030/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/173031/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31197"
 format: "pdf"
 ---
@@ -82,7 +82,8 @@ Art. 7 Moyens
 1 Le canton, par des publications et des campagnes d’information et de sensibilisation ou tout autre moyen approprié, informe le public et les milieux concernés sur l’état de
 l’environnement et les mesures visant à réduire les nuisances.
 2 Il conseille les autorités communales et les particuliers.
-3 La loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, et l’article 6 de la loi fédérale déterminent les informations à fournir. (3)
+3 La loi sur l’information du public, l’accès aux documents et la protection des données personnelles (7), du 5 octobre 2001, et l’article 6 de la loi fédérale déterminent les informations à
+fournir.(3)
 
 Chapitre V Mesures d’encouragement
 Art. 8 Soutien aux activités respectueuses de l’environnement
@@ -93,8 +94,8 @@ Art. 9 Mesures d’incitation
 Dans les limites de ses compétences, le canton met en œuvre des instruments économiques de protection de l’environnement.
 Art. 10 Partenariat
 1 Le canton peut conclure des accords sectoriels avec les milieux économiques en vue de réaliser les objectifs de la protection de l’environnement.
-2 Avant d’édicter des prescriptions d’exécution contraignantes, il examine les mesures que les milieux concernés ont prises de leur plein gré et les intègre, dans la mesure du possible,
 
+2 Avant d’édicter des prescriptions d’exécution contraignantes, il examine les mesures que les milieux concernés ont prises de leur plein gré et les intègre, dans la mesure du possible,
 dans ses propres prescriptions.
 
 Chapitre VI(6) Dispositions d’application de la loi et des ordonnances fédérales
@@ -173,9 +174,9 @@ Art. 20(6) Emoluments
 d'application.
 2 Le Conseil d'Etat fixe le tarif des émoluments.
 Art. 21(6) Frais des mesures en matière de substances dangereuses dans l'environnement bâti
+
 1 Le propriétaire d'une construction ou d'une installation supporte les frais des mesures ordonnées en cas de présence de substances dangereuses ou pour en déterminer la présence
 dans ladite construction ou installation.
-
 2 Les coûts liés aux expertises ordonnées par le département, sauf en cas de suspicion de présence d'amiante, sont pris en charge par l'Etat, s'il s'avère que la construction ou
 l'installation n'est pas polluée par des substances dangereuses.
 Art. 22(6) Frais des travaux d'office
@@ -241,6 +242,10 @@ vigueur
 27.01.2007
 25.08.2009
 
+31.08.2010
+
+31.08.2010
+
 Modifications :
 1. n.t. : 17/3
 2. n.t. : chap. VII, 17
@@ -251,3 +256,4 @@ Modifications :
 (d. : 17 >> 26) 17, section 2 du chap. VII, ( d. : 18 >> 19; 19 >> 27) 18, section 3 du chap. VII, ( d. : 20 >> 28) 20, 21, 22, 23, 24, section 4 du chap. VII, 25, chap.
 VIII;
 n.t. : 6/3, 6/4, chap. VI, chap. VII, 16
+7. n.t. : rectification selon 7C/1, B 2 05 (7/3)
