@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 55"
 title: "Loi sur les commissions d’urbanisme et d’architecture"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170481/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/170482/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30949"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ choisis en raison de leur connaissance des problèmes touchant à l'urbanisme et
 2 Elle élit son président pour une année, sous réserve de l'approbation du Conseil d'Etat. Ce mandat est renouvelable. (7)
 3 Ses membres, dans leur majorité, doivent être établis dans le canton. (7)
 Art. 3 Nomination de la commission
-1 La commission d’urbanisme est nommée par le Conseil d’Etat, au début de chaque législature, pour la durée de celle-ci.
+1 La commission d’urbanisme est nommée par le Conseil d’Etat. (10)
 2 La commission d’urbanisme présente un rapport d’activité en fin de législature. (3)
 
 Chapitre II Commission d’architecture
@@ -52,7 +52,7 @@ des représentants des utilisateurs, dont des handicapés, et des organisations 
 2 Un titulaire et un suppléant au moins sont choisis parmi les membres de la commission d’urbanisme.
 3 Ses membres, dans leur majorité, doivent être établis dans le canton.
 Art. 6 (2) Nomination et présidence
-1 La commission d’architecture est nommée par le Conseil d’Etat, au début de chaque législature, pour la durée de celle-ci.
+1 La commission d’architecture est nommée par le Conseil d’Etat. (10)
 2 Elle élit son président pour une année, sous réserve d’approbation du Conseil d’Etat. Ce mandat est renouvelable.
 
 Chapitre III Dispositions finales et transitoires
@@ -88,6 +88,7 @@ Entrée en vigueur
 01.04.2004
 30.05.2006
 18.05.2010
+02.07.2010
 
 06.11.1965
 01.07.1974
@@ -98,6 +99,7 @@ Entrée en vigueur
 29.05.2004
 30.05.2006
 18.05.2010
+31.08.2010
 
 Modifications :
 1. a. : 3/2, 6/2
@@ -109,3 +111,4 @@ Modifications :
 7. n. : (d. : 2/2 >> 2/3) 2/2; n.t. : 2/1
 8. n.t. : rectification selon 7C/1, B 2 05 (1, 4)
 9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
+10. n.t. : 3/1, 6/1
