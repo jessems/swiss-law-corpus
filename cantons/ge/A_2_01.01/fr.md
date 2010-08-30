@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 01.01"
 title: "Règlement de l'Assemblée constituante de la République et canton de Genève"
 lang: "fr"
-version: "2009-02-02"
-source: "https://www.lexfind.ch/tolv/179516/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/179517/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31828"
 format: "pdf"
 ---
@@ -200,8 +200,8 @@ Art. 36 Principe
 2 Le secrétariat général est composé d’un secrétaire général ou d’une secrétaire générale, d’un secrétaire juriste ou d’une secrétaire juriste et de personnel de secrétariat.
 Art. 37 Engagement et statut
 1 Le bureau détermine le cahier des charges des membres du secrétariat général et procède à leur engagement pour une durée déterminée.
-2 Les rapports de travail des membres du secrétariat général sont régis par le droit public et soumis par analogie à la loi générale relative au personnel de l’administration cantonale et
-des établissements publics médicaux, du 4 décembre 1997.
+2 Les rapports de travail des membres du secrétariat général sont régis par le droit public et soumis par analogie à la loi générale relative au personnel de l’administration cantonale, du
+pouvoir judiciaire et des établissements publics médicaux (1), du 4 décembre 1997.
 3 Le bureau exerce toutes les compétences conférées au Conseil d’Etat par la loi précitée.
 4 Le personnel est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau.
 
@@ -420,8 +420,6 @@ Les Verts et Associatifs
 
 2
 
-AVIVO (9)
-
 1
 
 2
@@ -432,91 +430,86 @@ AVIVO (9)
 
 2
 
+1
+
+2
+
+2
+
+1
+
+1
+
+2
+
+2
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+2
+
+1
+
+1
+
+1
+
+2
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+AVIVO (9)
 Radical
 Ouverture (7)
-
-1
-
-2
-
-2
-
-1
-
-1
-
 UDC (7)
-
-2
-
-2
-
-1
-
-1
-
-1
-
 G[e]’avance (6)
-
-1
-
-1
-
-1
-
-1
-
-2
-
 PDC (6)
-
-1
-
-1
-
-1
-
-2
-
-1
-
 MCG (5)
-
-1
-
-1
-
-1
-
-1
-
-1
-
 SolidaritéS (5)
-
-1
-
-1
-
-1
-
-1
-
-1
-
 Associations de Genève
 (5)
-
-1
-
-1
-
-1
-
-1
-
-1
 
 RSG
 
@@ -526,10 +519,17 @@ A 2 01.01
 
 R de l'Assemblée constituante de la République et canton de Genève
 
-Modification : néant
-
 Date d'adoption
-02.02.2009
 
 Entrée en vigueur
+
 02.02.2009
+
+02.02.2009
+
+31.08.2010
+
+31.08.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (37/2)
