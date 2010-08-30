@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 26"
 title: "Loi cantonale sur les Hautes écoles spécialisées"
 lang: "fr"
-version: "2010-07-06"
-source: "https://www.lexfind.ch/tolv/171393/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/171394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31032"
 format: "pdf"
 ---
@@ -293,12 +293,12 @@ Les statuts de la fondation, tels qu'ils sont annexés à la présente loi, sont
 Chapitre V Personnel
 Art. 21 Statut
 1 Le corps enseignant des écoles HES est soumis au statut de droit public des fonctionnaires de l’instruction publique genevoise. (2)
-2 Leur personnel administratif et technique est soumis à la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre
-1997.(2)
-3 Les conditions de rémunération sont celles définies par la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements
-hospitaliers, du 21 décembre 1973.
+2 Leur personnel administratif et technique est soumis à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics
+médicaux (13), du 4 décembre 1997. (2)
+3 Les conditions de rémunération sont celles définies par la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et
+des établissements hospitaliers (13), du 21 décembre 1973.
 4 Pour le personnel administratif et technique, les mesures disciplinaires et les voies de recours sont celles instituées par la loi générale relative au personnel de l'administration
-cantonale et des établissements publics médicaux, du 4 décembre 1997. (2)
+cantonale, du pouvoir judiciaire et des établissements publics médicaux(13), du 4 décembre 1997. (2)
 Art. 21A(5) Domicile
 1 Le Conseil d’Etat peut exiger des membres du corps professoral occupant une fonction permanente l’obligation de résidence dans le canton de Genève si l'intérêt public le
 commande, notamment quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service ou de fonction.
@@ -519,9 +519,11 @@ L cantonale sur les Hautes écoles spécialisées
 
 07.05.2010
 18.05.2010
+31.08.2010
 
 06.07.2010
 18.05.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 32; a. : 33
@@ -544,3 +546,4 @@ a. : 28A/2 (d. : 28A/3 >> 28A/2)
 a. : 8/1b (d. : 8/1c-d >> 8/1b-c), 9D/2, 9E/3, 12/1d, 20D
 11. n.t. : 23A
 12. n.t. : rectification selon 7C/1, B 2 05 (9, 9C, 11/4b, 11/4j, 12A/1, 12A/3c, 21A/2, 22A/1, 23/1, 23/4, 28/3, 28/5, 31 (note), 31/1, 38/2, 39A/1)
+13. n.t. : rectification selon 7C/1, B 2 05 (21/2, 21/3, 21/4)
