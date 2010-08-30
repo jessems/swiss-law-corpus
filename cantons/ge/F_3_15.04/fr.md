@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 15.04"
 title: "Règlement sur la propreté, la salubrité et la sécurité publiques"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/175775/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/175776/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31451"
 format: "pdf"
 ---
@@ -73,7 +73,7 @@ Art. 11(24) Fumier(35)
 Sauf à la campagne, l’enlèvement et le transport de fumier ne peuvent avoir lieu qu’au moyen de véhicules soigneusement bâchés, les jours ouvrables et en dehors des heures de
 pointe de la circulation, soit de 11 h 30 à 12 h 30, de 13 h 30 à 14 h 30 et de 17 h à 19 h.
 Art. 12(28) Os et chiffons
-Tout dépôt intérieur ou extérieur d’os, chiffons ou matières insalubres doit être autorisé par le département du territoire. (32)
+Tout dépôt intérieur ou extérieur d’os, chiffons ou matières insalubres doit être autorisé par le département chargé de l’environnement (36).
 Art. 13 Cardage
 Dans les agglomérations, il est interdit de carder du crin et de rebattre des matelas à l’air libre.
 Art. 14 Torchons, tapis
@@ -88,14 +88,14 @@ publique.
 2 Il est interdit de jeter quoi que ce soit par les fenêtres.
 Art. 15B(10) Pigeons
 Il est interdit de déposer, sur le territoire de la ville de Genève et de la ville de Carouge, en quelque endroit que ce soit, de la nourriture destinée aux pigeons bizets, à l’exception de
-
 graines traitées.
+
 Art. 16 Fontaines publiques
 Il est interdit de laver quoi que ce soit dans les bassins des fontaines publiques qui ne sont pas spécialement affectés à cet usage par l’autorité.
 Art. 17 Fumiers
 1 Il est interdit d’entasser le fumier dans les écuries.
 2 Aucun fumier ne peut être adossé aux habitations et aux bâtiments publics ou déposé au-dessus d’une colonne d’eau potable.
-3 L’autorité municipale ou le département du territoire (32) peuvent en tout temps ordonner l’enlèvement des fumiers. (28)
+3 L’autorité municipale ou le département chargé de l’environnement (36) peuvent en tout temps ordonner l’enlèvement des fumiers. (28)
 Art. 18 Purin
 1 Tout dépôt de fumier doit être aménagé de manière à éviter la stagnation du purin. Le purin est recueilli et évacué par une conduite fermée dans une fosse étanche entièrement
 couverte et sans aucun orifice de trop-plein.
@@ -221,11 +221,11 @@ Entrée en vigueur
 13.04.1994
 25.10.2000
 22.11.2000
-06.12.200447
-28.02.200651
-13.12.200655
-09.05.200756
-15.10.200863
+06.12.2004
+28.02.2006
+13.12.2006
+09.05.2007
+15.10.2008
 
 06.05.1956
 24.02.1957
@@ -262,6 +262,10 @@ Entrée en vigueur
 21.12.2006
 17.05.2007
 01.11.2008
+
+31.08.2010
+
+31.08.2010
 
 Modifications :
 1. n.t. : 41/3-4
@@ -300,3 +304,4 @@ Modifications :
 34. n. : 30
 35. n.t. : cons., 10 (note), 11 (note), 42;
 a. : 30, 31A
+36. n.t. : rectification selon 7C/1, B 2 05 (12, 17/3)
