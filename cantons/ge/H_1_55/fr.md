@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 55"
 title: "Loi sur les Transports publics genevois"
 lang: "fr"
-version: "2008-05-15"
-source: "https://www.lexfind.ch/tolv/171899/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/171900/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31083"
 format: "pdf"
 ---
@@ -108,7 +108,6 @@ Art. 13 Durée des fonctions
 1 Quel que soit leur mode de nomination, les membres du conseil d’administration sont nommés pour 5 ans et sont rééligibles.
 2 Le mandat des magistrats prend fin, de plein droit, à l’expiration de leur charge publique.
 3 Il en est de même pour les membres nommés par le personnel des TPG, lorsqu’ils cessent d’en faire partie.
-4 La limite d’âge est celle fixée par la loi concernant les membres des commissions officielles, du 24 septembre 1965. Cette limite ne s’applique pas aux magistrats.
 Art. 14 Responsabilité
 Les membres du conseil d’administration sont personnellement responsables envers les TPG, ainsi qu’envers les tiers, des dommages qu’ils causent en manquant, intentionnellement
 ou par négligence, aux devoirs de leurs fonctions.
@@ -178,8 +177,8 @@ Art. 21 Composition et mode de nomination
 par le conseil d’administration, chaque année. Ils sont rééligibles.
 2 Le conseil de direction est présidé par le président ou, à défaut, par le vice-président du conseil d’administration.
 3 Ne peuvent faire partie du conseil de direction, les membres du conseil d’administration choisis parmi le personnel des TPG.
-
 4 Le secrétariat du conseil de direction est assumé par le secrétaire du conseil d’administration.
+
 Art. 22 Séances
 1 Le conseil de direction se réunit aussi souvent qu’il est nécessaire pour la bonne marche des TPG et l’exécution des affaires dont il est chargé.
 2 Il est convoqué par le président ou, à défaut, par le vice-président.
@@ -260,8 +259,8 @@ b) les modifications du capital de dotation.
 a) les budgets annuels de fonctionnement et d’investissement;
 b) le rapport annuel de gestion comportant le compte de profits et pertes et le bilan;
 c) la mise en oeuvre du contrat de prestations et la réalisation de l’offre.
-
 Art. 37 Conseil d’Etat
+
 Sont soumis à l’approbation du Conseil d’Etat :
 a) les augmentations de tarif de transport excédant la hausse de l’indice genevois des prix à la consommation, l’indice de base étant celui du 31 décembre 1998, majoré chaque
 année de 0,5%;(5)
@@ -337,19 +336,21 @@ Entrée en vigueur
 15.12.2005
 17.11.2006
 14.03.2008
+02.07.2010
 
 01.01.2006
 05.07.2007
 15.05.2008
+31.08.2010
 
 Modifications :
 1. n. : 7A
 2. n.t. : 1/1, 1/5
-3. a. : 30, 37/f-g;
-n. : (d. : 1/6-7 >> 1/7-8) 1/6,
+3. n. : (d. : 1/6-7 >> 1/7-8) 1/6,
 (d. : 19/h-s >> 19/i-t) 19/h,
 (d. : 37/b, d, e, h >> 37/g-j) 37/b-f;
-n.t. : 9/2, 19/d, 19/g, 19/o, 28/3, 29, 36, 37/a, 37/c, 38
+n.t. : 9/2, 19/d, 19/g, 19/o, 28/3, 29, 36, 37/a, 37/c, 38;
+a. : 30, 37/f-g
 4. n.t. : 9/1a
 5. n.t. : 19/2j, 37/a
 6. n. : (d. : 1/6-8 >> 1/7-9) 1/6,
@@ -357,3 +358,4 @@ n.t. : 9/2, 19/d, 19/g, 19/o, 28/3, 29, 36, 37/a, 37/c, 38
 7. n.t. : 28/3
 8. n.t. : 3
 9. n.t. : 38/1
+10. a. : 13/4
