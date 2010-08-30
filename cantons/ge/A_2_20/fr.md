@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20"
 title: "Loi sur les commissions officielles"
 lang: "fr"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/169525/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/169526/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30862"
 format: "pdf"
 ---
@@ -111,8 +111,8 @@ publiques; elles ne se déroulent à huis clos que si la loi le prévoit.
 2 La commission établit chaque année avant le 31 juillet un rapport annuel d’activité, qu’elle remet au Conseil d’Etat, qui le rend public.
 3 Ni la commission, ni les sous-commissions ou groupes de travail en dépendant, ni les personnes mentionnées à l’article 11, alinéa 6, ne doivent communiquer spontanément au
 public des informations sur leurs travaux, sauf disposition légale ou réglementaire contraire, ou accord préalable du Conseil d’Etat.
-4 Les requêtes individuelles d’accès à des documents susceptibles d’être communiqués au sens de la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001,
-doivent être adressées au président de la commission, qui statue.
+4 Les requêtes individuelles d’accès à des documents susceptibles d’être communiqués au sens de la loi sur l’information du public, l’accès aux documents et la protection des
+données personnelles (1), du 5 octobre 2001, doivent être adressées au président de la commission, qui statue.
 Art. 15 Procès-verbaux
 1 Toutes les séances de commission et de sous-commissions font l’objet de procès-verbaux, qui ne sont pas publics.
 2 Le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département concerné, en reçoit systématiquement copie.
@@ -162,10 +162,17 @@ A 2 20
 
 L sur les commissions officielles
 
-Modification : néant
-
 Date d'adoption
-18.09.2009
 
 Entrée en vigueur
+
+18.09.2009
+
 01.12.2009
+
+31.08.2010
+
+31.08.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (14/4)
