@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/171573/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/171574/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -401,7 +401,8 @@ Art. 56D(146) Protection civile
 Le Tribunal administratif connaît en instance unique des contestations prévues à l'article 67, alinéa 1, de la loi fédérale sur la protection de la population et sur la protection civile, du 4
 octobre 2002.
 Art. 56E (116) Droit de rectification des institutions
-Le Tribunal administratif connaît en instance unique des contestations prévues à l’article 38 de la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001.
+Le Tribunal administratif connaît en instance unique des contestations prévues à l’article 38 de la loi sur l’information du public, l’accès aux documents et la protection des données
+personnelles (153), du 5 octobre 2001.
 Art. 56F(145) Plénum et section
 1 Le Tribunal administratif siège en section de 3 juges.
 2 Il siège toutefois au nombre de 5 juges :
@@ -465,8 +466,8 @@ qualifications professionnelles des réviseurs particulièrement qualifiés, du 
 Art. 56R(117) Compétences
 1 La commission de surveillance des offices des poursuites et des faillites est compétente pour ordonner en qualité d’autorité cantonale de surveillance toutes les mesures imposées
 par ses tâches d’inspection et de contrôle.
-2 Elle prononce également les mesures disciplinaires prévues par l’article 14, alinéa 2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. (136)
 
+2 Elle prononce également les mesures disciplinaires prévues par l’article 14, alinéa 2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. (136)
 3 La commission de surveillance des offices des poursuites et des faillites est l’autorité compétente pour statuer sur les plaintes conformément à l’article 17 de la loi fédérale.
 Art. 56S (117) Procédure
 La loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite règle la procédure.
@@ -546,8 +547,8 @@ En matière pénale, la compétence des tribunaux genevois est réglée par le c
 Art. 59(44)
 
 Titre II Dispositions générales concernant les autorités judiciaires
-Art. 60(15)
 
+Art. 60(15)
 Sous réserve des conditions d’âge énumérées à l’article 60B, les conditions d’éligibilité aux fonctions de magistrat du pouvoir judiciaire sont les suivantes :
 a) être citoyen suisse laïque et avoir l’exercice de ses droits politiques dans le canton; (71)
 b) n’avoir subi aucune condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur;
@@ -711,8 +712,8 @@ Art. 75E (148)
 2 Le secrétaire général du pouvoir judiciaire est choisi par la commission de gestion sur préavis de la conférence des présidents de juridiction.
 3 Il est chargé :
 a) de diriger le personnel du pouvoir judiciaire;
-b) de la préparation des projets de budget de fonctionnement, de comptes et de rapport de gestion du pouvoir judicaire;
 
+b) de la préparation des projets de budget de fonctionnement, de comptes et de rapport de gestion du pouvoir judicaire;
 c) d'assurer l'exécution des décisions de la commission de gestion;
 d) d'assurer le secrétariat et l'exécution des décisions de la conférence des présidents de juridiction;
 e) de toute autre tâche déléguée par la commission de gestion et la conférence des présidents de juridiction.
@@ -791,8 +792,8 @@ c) s’il est maître, associé ou commensal de l’une des parties ou s’il ex
 d) s’il est tuteur, subrogé-tuteur, curateur, conseiller judiciaire, conseiller tutélaire ou curatélaire de l’une des parties;
 e) s’il est administrateur de quelque établissement, société ou direction partie dans la cause.
 Art. 91
-Tout juge est récusable :
 
+Tout juge est récusable :
 a) s’il a donné conseil, plaidé ou écrit sur le différend;
 b) s’il a sollicité, recommandé ou fourni aux frais du procès;
 c) s’il en a précédemment connu comme juge dans une autre juridiction, comme arbitre ou comme expert; (52)
@@ -1004,6 +1005,10 @@ Art. 149E(77) Décision
 Art. 149F (77) Dénonciation
 Si la procédure a été ouverte sur une dénonciation, l’auteur de cette dernière est avisé de la suite qui lui a été donnée. Il n’a pas accès au dossier et il ne lui est pas donné
 connaissance des considérants de la décision.
+Art. 149G(152) Commission de taxation
+Le Conseil d'Etat nomme une commission de taxation composée du président du Tribunal de première instance, qui la préside, de 2 membres titulaires et de 2 suppléants, lesquels sont
+nommés par le Conseil d'Etat.Un membre titulaire et un suppléant doivent être pris parmi les huissiers judiciaires. En cas d'empêchement ou de récusation, le président du tribunal est
+remplacé par un autre juge de ce tribunal, les membres nommés par le Conseil d'Etat par leurs suppléants.
 Art. 150 (25) Règlements
 Le Conseil d’Etat fixe par règlement :
 a) les obligations des huissiers judiciaires et leur service près les tribunaux;
@@ -1029,7 +1034,6 @@ du 16 mars 1912.
 
 Titre IX(128) Médiateurs
 Chapitre I(128) Médiateurs pénaux
-
 Art. 156 (113) Médiateur pénal
 1 Dans les cas prévus par la loi, un médiateur pénal (ci-après : médiateur) peut être chargé de rechercher une solution librement négociée entre des personnes en litige pour des faits
 susceptibles de constituer une infraction pénale.(134)
@@ -1110,19 +1114,18 @@ participé ou assisté.
 2 Les tribunaux ne sont pas autorisés à ordonner l'apport du dossier du médiateur civil.
 
 Chapitre III(128) Dispositions communes
+
 Art. 161G(128) Commission de préavis
 1 Le Conseil d'Etat instaure une commission composée de sept membres : un représentant du département chargé de la justice, deux magistrats ou anciens magistrats du pouvoir
 judiciaire désignés par la commission de gestion du pouvoir judiciaire et quatre autres membres médiateurs désignés par le Conseil d'Etat.
-2 La commission est nommée pour une période de quatre ans.
-
+2 (152)
 3 La commission est compétente pour donner un préavis au Conseil d'Etat sur :
 a) l'inscription, la mise à jour et la radiation des médiateurs et des institutions de médiation aux tableaux des médiateurs;
 b) la conformité des règles de déontologie des institutions à celles énoncées aux articles 158 à 160 et 161C à 161E;
 c) une éventuelle sanction disciplinaire.
 4 Lors d'une demande d'inscription, la commission examine si le médiateur ou l'institution remplit les conditions énumérées aux articles 156 et 161A.
 5 Si nécessaire, elle entend le médiateur ou un membre du comité de l'institution de médiation.
-6 La récusation des membres de la commission est régie par les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, relatives à la récusation des membres
-des autorités administratives.
+6 (152)
 7 La commission s'organise elle-même, sous réserve des dispositions du règlement visé à l'article 161K.
 Art. 161H(128) Sanctions disciplinaires
 1 En cas de manquement aux dispositions du présent titre ou aux règles de déontologie qui leur sont applicables, les médiateurs peuvent faire l'objet d'une sanction disciplinaire
@@ -1191,6 +1194,21 @@ absolue des votants au premier tour, à la majorité relative au second tour. En
 a) sont chargés, sous la direction du procureur général, de préparer la mise en œuvre, au sein du Ministère public, de la loi sur l’organisation judiciaire, du 9 octobre 2009 [loi
 10462]. Ils n’exercent pas à ce titre de fonctions juridictionnelles ni hiérarchiques spécifiques;
 b) entrent en fonction le 1 er janvier 2011 en qualité de premiers procureurs, conformément à l’article 145, alinéa 4, de la loi précitée. (149)
+Modification du 2 juillet 2010
+
+19 Dans les 3 mois à compter de l'entrée en vigueur de la présente loi, les juges titulaires de la Cour de justice, du Tribunal administratif, du Tribunal cantonal des assurances sociales
+et de la commission de surveillance des offices des poursuites et des faillites, réunis en séance, élisent parmi eux le président et les vice-présidents de la Cour de justice instituée par
+les articles 117 et suivants de la loi 10462 sur l'organisation judiciaire, du 9 octobre 2009.(151)
+20 Cette séance est convoquée et présidée par le premier en rang des juges précités, au sens de l'article 31 de la loi 10462 sur l'organisation judiciaire, du 9 octobre 2009. (151)
+21 L'élection a lieu conformément à la procédure prévue à l'article 30 de la loi 10462 sur l'organisation judiciaire, du 9 octobre 2009. (151)
+22 Les magistrats ainsi désignés entrent en fonction le 1 er janvier 2011.(151)
+23 Ils sont chargés dans l'intervalle de préparer la mise en œuvre de la loi 10462 sur l'organisation judiciaire, du 9 octobre 2009. (151)
+24 Ils ne bénéficient d'aucune indemnité pour cette dernière tâche mais sont déchargés dans la mesure nécessaire de leurs fonctions juridictionnelles ou hiérarchiques jusqu'au 31
+
+décembre 2010.(151)
+25 Dès l'entrée en vigueur de la présente modification, le Tribunal pénal prévu par les articles 91 et suivants de la loi 10462 sur l'organisation judiciaire, du 9 octobre 2009, peut être
+saisi par anticipation conformément au droit en vigueur au 1 er janvier 2011. Le juge du Tribunal de police exerce alors les compétences dévolues à la direction de la procédure par le
+code de procédure pénale suisse, du 5 octobre 2007. (151)
 Art. 163 (139) Clause abrogatoire
 1 La loi fixant le nombre de certains magistrats du pouvoir judiciaire, du 25 janvier 2002, est abrogée.
 2 La loi d'application de la législation fédérale sur l'agriculture, du 11 juin 1999, est abrogée. (145)
@@ -1797,10 +1815,16 @@ a. : 2/1, 2/2, 2/3
 
 11.02.2010
 18.05.2010
+02.07.2010
+02.07.2010
+31.08.2010
 
 01.06.2010
 17.04.2010
 18.05.2010
+31.08.2010
+31.08.2010
+31.08.2010
 
 n.t. : 14/1, 56B/2, 56B/3, 56F, 56G (note), 56G/1, 85/1b, 85/2, 89/a, 90/a;
 a. : 56B/4, 149D/4
@@ -1812,3 +1836,6 @@ a. : 111;
 n.t. : 75C
 149. n. :162/8, 162/9, 162/10, 162/11, 162/12, 162/13, 162/14, 162/15, 162/16, 162/17, 162/18
 150. n.t. : rectification selon 7C/1, B 2 05 (35A/1d, 37G/6, 75B/1, 148/3)
+151. n. : 162/19, 162/20, 162/21, 162/22, 162/23, 162/24, 162/25
+152. n. : 149G; a. : 161G/2, 161G/6
+153. n.t. : rectification selon 7C/1, B 2 05 (56E)
