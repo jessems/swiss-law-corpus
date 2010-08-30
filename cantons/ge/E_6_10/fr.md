@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 10"
 title: "Loi sur la profession d’avocat"
 lang: "fr"
-version: "2009-08-25"
-source: "https://www.lexfind.ch/tolv/174816/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/174817/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31362"
 format: "pdf"
 ---
@@ -133,10 +133,11 @@ représentation en justice en Suisse de manière permanente sous leur titre d’
 barreau.
 2 L’article 21, alinéa 2, est applicable par analogie.
 Art. 23 Avocats étrangers non membres de l’UE ou de l’AELE
-1 Le Conseil d’Etat peut autoriser un avocat d’un Etat non membre de l’Union européenne ou de l’Association européenne de libre échange à assister une partie devant les tribunaux du
-canton. L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat
-exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle devant laquelle il désire intervenir et qu’il présente des
-garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut être requise.
+1 Le département de la sécurité, de la police et de l’environnement (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association
+européenne de libre échange à assister une partie devant les tribunaux du canton.(3) L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une
+attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même
+nature que celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue
+française. La preuve de la réciprocité peut être requise.
 2 L’avocat autorisé ne peut se présenter en justice ou ne peut rendre visite à son client, s’il est détenu, qu’aux côtés d’un avocat inscrit à un registre cantonal. Il peut intervenir en cours
 de procédure et plaider, sans pouvoir représenter la partie qu’il est appelé à assister.
 
@@ -170,16 +171,17 @@ reconnaissance mutuelle des diplômes;
 f) être au bénéfice d’un engagement auprès d’un maître de stage;
 g) avoir prêté le serment professionnel d’avocat.
 Art. 27 Serment professionnel
-Avant de requérir son inscription au registre des avocats stagiaires, la personne qui remplit les conditions de l’article 26, lettres a à f, prête devant le Conseil d’Etat le serment suivant :
+Avant de requérir son inscription au registre des avocats stagiaires, la personne qui remplit les conditions de l'article 26, lettres a à f, prête devant le conseiller d'Etat chargé du
+département le serment suivant :(3)
 « Je jure ou je promets solennellement :
 d’exercer ma profession dans le respect des lois et des usages professionnels avec honneur, dignité, conscience, indépendance et humanité;
 de ne jamais m’écarter du respect dû aux tribunaux et aux autorités;
 de n’employer sciemment, pour soutenir les causes qui me seront confiées, aucun moyen contraire à la vérité, de ne pas chercher à tromper les juges par aucun artifice, ni par
 aucune exposition fausse des faits ou de la loi;
 de m’abstenir de toute personnalité offensante et de n’avancer aucun fait contre l’honneur et la réputation des parties, s’il n’est indispensable à la cause dont je serai chargé;
+
 de n’inciter personne, par passion ou par intérêt, à entreprendre ou à poursuivre un procès;
 de défendre fidèlement et sans compromission les intérêts qui me seront confiés;
-
 de ne point rebuter, par des considérations qui me soient personnelles, la cause du faible, de l’étranger et de l’opprimé. »
 Art. 28 Durée de l’inscription et radiation
 1 L’inscription sur le registre des avocats stagiaires est autorisée pour une durée maximale de 5 ans. Si, à l’expiration de cette durée, l’intéressé n’a pas subi avec succès l’examen de
@@ -205,12 +207,15 @@ L’avocat stagiaire ne peut faire des actes de procédure et d’instruction, s
 l’avocat chez lequel il accomplit son stage, à moins qu’il n’en soit requis d’office. Dans ce dernier cas, il jouit, sur le plan cantonal, des mêmes droits que les avocats.
 Art. 32 Examen de fin de stage
 1 L’examen de fin de stage est subi devant une commission d’examens nommée par le Conseil d’Etat et comprenant des membres ou d’anciens membres du pouvoir judiciaire, des
-professeurs à la faculté de droit, des avocats ou d’anciens avocats. Il porte sur les connaissances théoriques et pratiques des candidats.
+professeurs à la faculté de droit, des avocats ou d’anciens avocats. Il porte sur les connaissances théoriques et pratiques des candidats. En dérogation à l’article 8, alinéa 1, lettre a, de
+la loi sur les commissions officielles, du 18 septembre 2009, des magistrats du pouvoir judiciaire peuvent siéger au sein de la commission d’examens; en application de l’article 16,
+alinéa 1, in fine, de la loi sur les commissions officielles, du 18 septembre 2009, les magistrats du pouvoir judiciaire ne sont pas rémunérés, sauf pour la préparation et la correction
+des examens écrits.(4)
 2 La commission d’examens est également compétente pour faire passer l’épreuve d’aptitude ou l’entretien de vérification des compétences professionnelles des avocats des Etats
 membres de l’Union européenne ou de l’Association européenne de libre échange désirant être inscrits au registre cantonal.
 3 L’organisation de la commission et les modalités d’examens sont fixées par le règlement d’application de la présente loi.
-Art. 33 Brevet
-Le brevet d’avocat est délivré par le Conseil d’Etat au requérant qui a subi avec succès l’examen de fin de stage.
+Art. 33(3) Brevet
+Le brevet d'avocat est délivré par le département, au nom du Conseil d’Etat, au requérant qui a subi avec succès l'examen de fin de stage.
 
 Chapitre V Honoraires
 Art. 34 Principe
@@ -256,12 +261,12 @@ Art. 42 Compétence
 2 La compétence de la commission du barreau s’étend également aux avocats d’un autre barreau autorisés à assister ou représenter une partie devant les tribunaux genevois, pour
 l’activité qu’ils exercent sur le territoire du canton, ainsi qu’aux avocats stagiaires inscrits au registre.
 3 La commission dénonce d’office les contraventions prévues à l’article 51. (1)
+
 Art. 43 Manquements aux devoirs professionnels
 1 La commission du barreau statue sur tout manquement aux devoirs professionnels. Si un tel manquement est constaté, elle peut, suivant la gravité du cas, prononcer les sanctions
 énoncées à l’article 17 de la loi fédérale sur la libre circulation des avocats, du 23 juin 2000. La prescription est régie par l’article 19 de cette même loi.
 2 Le président de la commission peut classer les dénonciations qui lui apparaissent manifestement mal fondées, en informant la commission à sa plus proche séance. Si le
 dénonciateur, dûment avisé, persiste, la commission plénière statue.
-
 3 La commission du barreau peut prononcer des injonctions propres à imposer à l'avocat le respect des règles professionnelles. En cas d'urgence, le bureau de la commission est
 compétent pour prononcer des mesures provisionnelles; l'avocat faisant l'objet d'une injonction prononcée par le bureau peut demander que la mesure soit soumise à la commission
 plénière. Dans ce dernier cas, les membres du bureau participent également à la délibération.(2)
@@ -328,10 +333,16 @@ Entrée en vigueur
 
 17.11.2006
 25.06.2009
+02.07.2010
+02.07.2010
 
 27.01.2007
 25.08.2009
+31.08.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 42/3, 51
 2. n. : 43/3; n.t. : 9/1, 10/2
+3. n.t. : 23/1 phr. 1, 27 phr. 1, 33
+4. n. : 32/1 phr. 3
