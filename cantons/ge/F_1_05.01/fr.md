@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.01"
 title: "Règlement d'application de la loi sur la police"
 lang: "fr"
-version: "2010-06-03"
-source: "https://www.lexfind.ch/tolv/179324/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/179325/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31799"
 format: "pdf"
 ---
@@ -76,8 +76,8 @@ humaines soit présent.
 police dans le délai imparti.
 Art. 10 Reclassement
 1 Lorsque les éléments constitutifs d'un motif fondé de résiliation sont dûment établis lors d'entretiens de service, un reclassement selon l'article 21, alinéa 3, de la loi générale relative
-au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997, est proposé pour autant qu'un poste soit disponible au sein de l'administration
-et que l'intéressé au bénéfice d'une nomination dispose des capacités nécessaires pour l'occuper.
+au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (6), du 4 décembre 1997, est proposé pour autant qu'un poste soit disponible au
+sein de l'administration et que l'intéressé au bénéfice d'une nomination dispose des capacités nécessaires pour l'occuper.
 2 Dans la mesure du possible, le reclassement au sein du corps de police est favorisé.
 3 Des mesures de développement et de réinsertion professionnels propres à favoriser le reclassement sont proposées.
 4 L'intéressé est tenu de collaborer. Il peut faire des suggestions.
@@ -89,8 +89,8 @@ agit d'entente avec le chef de la police.
 Art. 11 Résiliation des rapports de service
 En cas de refus, d'échec ou d'absence du reclassement, une décision motivée de résiliation des rapports de service pour motif fondé intervient.
 Art. 12 Perte du statut de policier ou du pouvoir d'autorité
-1 Le fonctionnaire de police ou le fonctionnaire doté d'un pouvoir d'autorité peut perdre son statut de policier ou son pouvoir d'autorité lors de son reclassement.
 
+1 Le fonctionnaire de police ou le fonctionnaire doté d'un pouvoir d'autorité peut perdre son statut de policier ou son pouvoir d'autorité lors de son reclassement.
 2 Dans la mesure du possible, le maintien du statut de fonctionnaire de police ou de fonctionnaire doté d'un pouvoir d'autorité est favorisé.
 3 Les mesures nécessaires au changement de statut de l'intéressé sont entreprises dans les plus brefs délais. Tout ce qui a trait à la prévoyance professionnelle est réglé
 conformément aux statuts de la caisse de prévoyance.
@@ -158,12 +158,14 @@ Entrée en vigueur
 18.05.2010
 26.05.2010
 01.06.2010
+31.08.2010
 
 27.11.2008
 01.01.2010
 18.05.2010
 03.06.2010
 01.06.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 17/5, 17/6
@@ -171,3 +173,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 4. n.t. : 17 (note), 17/1, 17/5, 17/6
 5. n. : (d. : chap. IX >> chap. XI) chap. IX, (d. : 18 >> 20) 18, chap. X, 19
+6. n.t. : rectification selon 7C/1, B 2 05 (10/1)
