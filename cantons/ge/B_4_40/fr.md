@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 40"
 title: "Loi sur la statistique publique cantonale"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/175966/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/175967/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31467"
 format: "pdf"
 ---
@@ -161,8 +161,8 @@ Art. 18 Sanctions administratives
 2 En cas de violation de l’obligation de renseigner, l’amende ne pourra être infligée par l’autorité compétente au contrevenant que s’il n’a pas obtempéré après avoir été dûment averti
 par écrit des conséquences de son refus.
 3 Indépendamment de l’amende prévue à l’alinéa 1, tout membre du personnel qui a violé le secret statistique est passible des sanctions disciplinaires prévues dans la loi générale
-relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et de son règlement d’application, du 24 février 1999.(3) Demeurent
-réservées les peines prévues à l’article 320 du code pénal. (1)
+relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(7), du 4 décembre 1997, et de son règlement d’application, du 24
+février 1999.(3) Demeurent réservées les peines prévues à l’article 320 du code pénal. (1)
 
 Chapitre VII Dispositions finales et transitoires
 Art. 19 Règlement d’exécution
@@ -198,11 +198,13 @@ Entrée en vigueur
 18.09.2008
 09.10.2008
 03.04.2009
+31.08.2010
 
 16.08.2001
 01.01.2009
 01.01.2010
 03.11.2009
+31.08.2010
 
 Modifications :
 1. n.t. : 18/3
@@ -213,3 +215,4 @@ a. : 17
 4. n.t. : 15/4; a. : 5/2
 5. n.t. : 13/2; a. : 14/4 (d. :14/5 >> 14/4)
 6. n. : 7/1 phr. 3
+7. n.t. : rectification selon 7C/1, B 2 05 (18/3)
