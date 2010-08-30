@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30.15"
 title: "Règlement sur le personnel hospitalo-universitaire"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/179431/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/179432/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31814"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 9 mars 2009
 (Entrée en vigueur : 17 mars 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 38 de la loi sur l’université, du 13 juin 2008;
 vu la proposition conjointe du rectorat de l'Université de Genève et des Hôpitaux universitaires de Genève,
 arrête :
@@ -33,11 +33,12 @@ Chapitre I Champ d’application
 Art. 1 Champ d’application
 Les membres du corps professoral et du corps des collaborateurs de l’enseignement et de la recherche (ci-après : corps enseignant) qui exercent également des fonctions aux Hôpitaux
 universitaires de Genève sont soumis aux dispositions :
-a) de la loi sur l’instruction publique, du 6 novembre 1940, pour ce qui à trait à l’exercice de leur fonction à l’université;
-b) de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973;
+a) de la loi sur l’instruction publique, du 6 novembre 1940, pour ce qui a trait à l’exercice de leur fonction à l’université;
+b) de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers (2), du 21
+décembre 1973;
 c) de la loi sur l’université, du 13 juin 2008;
-d) de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997, pour ce qui a trait à l’exercice de leur
-fonction aux Hôpitaux universitaires de Genève;
+d) de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (2), du 4 décembre 1997, pour ce qui a trait à
+l’exercice de leur fonction aux Hôpitaux universitaires de Genève;
 e) de la loi sur les établissements publics médicaux, du 19 septembre 1980;
 f) du règlement sur le personnel de l’université, pour autant que les règles du présent règlement n’en disposent pas autrement;
 g) du présent règlement.
@@ -97,9 +98,9 @@ c) la présidence de la commission de structure.
 3 Lors de son enquête préalable, la commission de structure établit, notamment, la nécessité :
 a) de restructurer la subdivision concernée;
 b) de maintenir, de transformer ou de supprimer le poste;
+
 c) de redéfinir le cahier des charges du poste.
 Elle veille à la coordination régionale.
-
 4 Par ailleurs, si la commission de structure l'estime opportun, elle peut procéder à un appel d'offres, par voie d'annonce, dont le but est de déterminer l'intérêt suscité par l'ouverture
 d'une procédure de nomination.
 5 Dans la règle, la commission de structure commence ses travaux 3 ans avant le départ à la retraite d'un professeur ou dès l'annonce du départ d'une autre nature d'un professeur.
@@ -187,8 +188,8 @@ Art. 15 Autorité de nomination
 2 Cette compétence est déléguée au décanat de l’UPER de médecine s’agissant de la nomination des maîtres assistants, des post-doctorants, des assistants, des auxiliaires de
 recherche et d’enseignement et des chercheurs invités. L’autorité de nomination nomme et renouvelle les mandats des membres du corps des collaborateurs de l’enseignement et de la
 recherche par un acte de nomination. Le cahier des charges est signé par l’intéressé et annexé à l’acte.
-Art. 16 Procédures de nomination, de renouvellement,
 
+Art. 16 Procédures de nomination, de renouvellement,
 de non‑renouvellement, de prolongation ou de promotion
 Les dispositions du règlement sur le personnel de l’université concernant les procédures de nomination, de renouvellement, de non-renouvellement, de prolongation ou de promotion
 des membres du corps des collaborateurs de l’enseignement et de la recherche de l’université sont applicables aux membres du corps des collaborateurs de l’enseignement et de la
@@ -308,8 +309,6 @@ Professeur ordinaire
 Chargé de cours 4
 
 5.2.1. —
-
-(1 ou 2 h)
 
 Médecin chef de clinique ou d’institut
 
@@ -475,6 +474,8 @@ cl. 29-1 = cl. 28 28.4 à 28.22
 
 23.22
 
+(1 ou 2 h)
+
 3.3.1.
 
 cl. 29-1 = cl. 28 28.4 à 28.22
@@ -610,7 +611,7 @@ cl. 31-3 = cl. 28
 30.0 à 30.22
 
 N.B. – Les classes et niveaux de traitement des colonnes 2, 3 et 5 se réfèrent à l’article 2 de la loi concernant le traitement et les diverses prestations alloués aux membres du
-personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973.
+personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(2), du 21 décembre 1973.
 
 Chapitre VI Dispositions finales et transitoires
 Art. 23 Entrée en vigueur
@@ -633,8 +634,11 @@ Entrée en vigueur
 17.03.2009
 
 18.05.2010
+31.08.2010
 
 18.05.2010
+31.08.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (5, 6/7)
+2 n.t. : rectification selon 7C/1, B 2 05 (1/b, 1/d, 22)
