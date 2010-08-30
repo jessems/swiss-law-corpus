@@ -4,8 +4,8 @@ sr: "0.823.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1952/121_123_122"
 title: "Convenzione n. 88 del 9 luglio 1948 concernente l'organizzazione del servizio di collocamento"
 lang: "it"
-version: "2004-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/121_123_122/20041102/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-121_123_122-20041102-it-pdf-a.pdf"
+version: "2010-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/121_123_122/20100831/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-121_123_122-20100831-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Traduzione1
 
 0.823.111
 
-Convenzione
+Convenzione n. 88
 concernente l’organizzazione del servizio di collocamento
 Adottata a San Francisco il 9 luglio 1948
 Approvata dall’Assemblea federale l’11 aprile 19512
@@ -21,7 +21,7 @@ Ratificata dalla Svizzera con strumento depositato il 19 gennaio 1952
 Entrata in vigore per la Svizzera il 19 gennaio 1953
 Emendata dalla convenzione n. 1163
 
-(Stato 19 aprile 2005)
+(Stato 31 agosto 2010)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 Convocata a San Francisco dal Consiglio d’Amministrazione dell’Ufficio internazionale del Lavoro e ivi riunitasi il 17 giugno 1948, nella sua trentunesima sessione,
@@ -37,8 +37,7 @@ in vigore la presente convenzione, deve mantenere o vigilare che sia mantenuto u
 servizio pubblico e gratuito di collocamento.
 2. Compito essenziale del servizio di collocamento dev’essere quello di attuare, ove
 necessario in collaborazione con altri enti pubblici e privati interessati, la migliore
-organizzazione possibile del mercato del lavoro, come parte integrante del
-programma nazionale inteso a garantire e a mantenere l’occupazione integrale, come
+organizzazione possibile del mercato del lavoro, come parte integrante del programma nazionale inteso a garantire e a mantenere l’occupazione integrale, come
 pure a sviluppare e a utilizzare le risorse produttive.
 Art. 2
 Il servizio di collocamento dev’essere costituito da un sistema nazionale di uffici di
@@ -98,13 +97,11 @@ a.
 aiutare i lavoratori a trovare un’occupazione conveniente e i datori di lavoro
 a reclutare dei lavoratori adatti ai bisogni delle imprese; in particolare esso
 deve, conformemente alle norme stabilite nell’ambito nazionale;
-I. registrare i lavoratori in cerca di un posto; prendere nota delle loro
-qualificazioni professionali, delle loro esperienze e dei loro desideri,
-esaminare con loro la questione del loro impiego, controllare, se necessario, le loro attitudini fisiche e professionali e, ove ciò sia indicato,
+I. registrare i lavoratori in cerca di un posto; prendere nota delle loro qualificazioni professionali, delle loro esperienze e dei loro desideri, esaminare con loro la questione del loro impiego, controllare, se necessario, le loro attitudini fisiche e professionali e, ove ciò sia indicato,
 assisterli nella ricerca di un orientamento, o nel conseguimento di una
 formazione o di una rieducazione professionali;
 
-Organizzazione del servizio di collocamento - Convenzione
+Organizzazione del servizio di collocamento. Conv.
 
 0.823.111
 
@@ -122,8 +119,7 @@ b.
 
 prendere provvedimenti adeguati per:
 I. facilitare il passaggio da una professione all’altra allo scopo di adeguare
-l’offerta di mano d’opera alle possibilità di occupazione nelle varie
-professioni;
+l’offerta di mano d’opera alle possibilità di occupazione nelle varie professioni;
 II. facilitare il passaggio da un luogo di lavoro all’altro per promuovere il
 trasferimento di lavoratori verso le regioni che offrono adeguate possibilità di occupazione;
 III. facilitare i trasferimenti temporanei di lavoratori da una regione all’altra, per rimediare a uno squilibrio locale e momentaneo tra l’offerta e la
@@ -154,9 +150,8 @@ Art. 7
 Devono essere presi provvedimenti per:
 a.
 
-facilitare, in seno ai vari uffici di collocamento, la specializzazione per
-professioni e per industrie, come l’agricoltura o qualsiasi altro ramo
-d’attività in cui tale specializzazione possa essere utile;
+facilitare, in seno ai vari uffici di collocamento, la specializzazione per professioni e per industrie, come l’agricoltura o qualsiasi altro ramo d’attività in
+cui tale specializzazione possa essere utile;
 
 b.
 
@@ -201,7 +196,7 @@ intenda ricorrere alle disposizioni del presente articolo ed esporre i motivi pe
 
 4
 
-Organizzazione del servizio di collocamento - Convenzione
+Organizzazione del servizio di collocamento. Conv.
 
 0.823.111
 
@@ -294,9 +289,6 @@ Art. 16
 generale le ratificazioni di due Membri.
 3. In seguito, la presente convenzione entrerà in vigore per ciascun Membro dodici
 mesi dopo la data in cui sarà stata registrata la sua ratificazione.
-Art. 17
-1. Ogni Membro che abbia ratificato la presente convenzione può disdirla al termine
-di un periodo di dieci anni dopo l’entrata in vigore iniziale della convenzione, con
 
 5
 
@@ -304,10 +296,13 @@ di un periodo di dieci anni dopo l’entrata in vigore iniziale della convenzion
 
 RS 0.120
 
-Organizzazione del servizio di collocamento - Convenzione
+Organizzazione del servizio di collocamento. Conv.
 
 0.823.111
 
+Art. 17
+1. Ogni Membro che abbia ratificato la presente convenzione può disdirla al termine
+di un periodo di dieci anni dopo l’entrata in vigore iniziale della convenzione, con
 un atto comunicato al Direttore generale dell’Ufficio internazionale del Lavoro e da
 questo registrato. La disdetta avrà effetto solo un anno dopo essere stata registrata.
 2. Ogni Membro che abbia ratificato la presente convenzione e che, entro un anno
@@ -335,25 +330,27 @@ Conferenza generale, ogni qualvolta lo reputi necessario, un rapporto sull’app
 della conferenza la questione della sua revisione totale o parziale.
 Art. 21
 1. Qualora la conferenza adottasse una nuova convenzione a totale o parziale revisione della presente, e a meno che la nuova convenzione non disponesse altrimenti:
-a.
 
 6
 7
 
-la ratificazione da parte di un Membro della nuova convenzione riveduta
-implicherebbe di pieno diritto, nonostante il precedente articolo 17, la
-disdetta immediata della presente convenzione, con riserva che la nuova
-convenzione riveduta sia entrata in vigore;
 RS 0.120
-Nuovo testo giusta l’art. 1 della Conv. n. 116 del 26 giu. 1961, approvato dall’Ass. fed. il
-2 ott. 1962 (RS 0.822.721.6).
+Nuovo testo giusta l’art. 1 della Conv. n. 116 del 26 giu. 1961, approvato dall’AF il 2 ott.
+1962 (RU 1962 1413; FF 1962 947).
 
 7
 
 0.823.111
-b.
 
 Mercato del lavoro
+
+a.
+
+la ratificazione da parte di un Membro della nuova convenzione riveduta
+implicherebbe di pieno diritto, nonostante il precedente articolo 17, la disdetta immediata della presente convenzione, con riserva che la nuova
+convenzione riveduta sia entrata in vigore;
+
+b.
 
 a contare dalla data dell’entrata in vigore della nuova convenzione riveduta,
 la presente convenzione cesserebbe di essere aperta alla ratificazione dei
@@ -366,60 +363,58 @@ I testi francese e inglese della presente convenzione sono parimente autentici.
 
 8
 
-Organizzazione del servizio di collocamento - Convenzione
-
 0.823.111
 
-Campo d'applicazione il 2 novembre 2004
+Organizzazione del servizio di collocamento. Conv.
+
+Campo d’applicazione il 31 agosto 20108
 Stati partecipanti
 
 Ratifica
 Dichiarazione di
 successione (S)
 
+Albania
 Algeria
 Angola
 Argentina
-Australia*
+Australia* a
 Austria
 Azerbaigian
 Bahamas
+Belarus
 Belgio
 Belize
-Bielorussia
 Bolivia
 Bosnia e Erzegovina
 Brasile
 Canada
+Ceca, Repubblica
 Cipro
 Colombia
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
 Cuba
-Danimarca*
+Danimarca* b
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
 Etiopia
 Filippine
 Finlandia
-Francia*
+Francia* c
 Nuova Caledonia
 Polinesia francese
 St. Pierre e Miquelon
 Georgia
-Germania*
+Germania
 Ghana
 Giappone
 Gibuti
-Grecia
-Guatemala
-Guinea-Bissau
-India
-Indonesia
-Iraq
 
+7 gennaio
 19 ottobre
 4 giugno
 24 settembre
@@ -427,13 +422,14 @@ Iraq
 25 settembre
 11 marzo
 25 maggio
+25 settembre
 16 marzo
 15 dicembre
-25 settembre
 31 gennaio
 2 giugno
 25 aprile
 24 agosto
+1° gennaio
 23 settembre
 31 ottobre
 16 giugno
@@ -441,6 +437,7 @@ Iraq
 2 giugno
 29 aprile
 30 novembre
+22 settembre
 26 agosto
 3 luglio
 15 giugno
@@ -456,15 +453,12 @@ Iraq
 4 aprile
 20 ottobre
 3 agosto
-16 giugno
-13 febbraio
-21 febbraio
-24 giugno
-8 agosto
-22 giugno
+
+8
 
 Entrata in vigore
 
+2009
 1962 S
 1976 S
 1956
@@ -472,13 +466,14 @@ Entrata in vigore
 1973
 1993
 1976 S
+1995
 1953
 1983 S
-1995
 1977
 1993 S
 1957
 1950
+1993 S
 1960 S
 1967
 1969
@@ -486,6 +481,7 @@ Entrata in vigore
 1960
 1952
 1972
+1953
 1975
 1954
 1995
@@ -501,13 +497,8 @@ Entrata in vigore
 1961
 1953
 1978 S
-1955
-1952
-1977 S
-1959
-2002
-1951
 
+7 gennaio
 19 ottobre
 4 giugno
 24 settembre
@@ -515,13 +506,14 @@ Entrata in vigore
 25 settembre
 11 marzo
 25 maggio
+25 settembre
 16 marzo
 15 dicembre
-25 settembre
 31 gennaio
 2 giugno
 25 aprile
 24 agosto
+1° gennaio
 23 settembre
 31 ottobre
 16 giugno
@@ -529,6 +521,7 @@ Entrata in vigore
 2 giugno
 29 aprile
 30 novembre
+22 settembre
 26 agosto
 3 luglio
 15 giugno
@@ -544,13 +537,8 @@ Entrata in vigore
 4 aprile
 20 ottobre
 3 agosto
-16 giugno
-13 febbraio
-21 febbraio
-24 giugno
-8 agosto
-22 giugno
 
+2010
 1962
 1976
 1957
@@ -558,13 +546,14 @@ Entrata in vigore
 1974
 1994
 1976
+1996
 1954
 1983
-1996
 1978
 1993
 1958
 1951
+1993
 1960
 1968
 1970
@@ -572,6 +561,7 @@ Entrata in vigore
 1961
 1953
 1973
+1954
 1976
 1955
 1996
@@ -587,12 +577,11 @@ Entrata in vigore
 1962
 1954
 1978
-1956
-1953
-1977
-1960
-2003
-1952
+
+RU 1973 1674, 1975 2499, 1982 844, 1985 306, 1992 675, 2005 1783 e 2010 4239.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 9
 
 0.823.111
@@ -605,6 +594,12 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Grecia
+Guatemala
+Guinea-Bissau
+India
+Indonesia
+Iraq
 Irlanda
 Israele
 Kazakstan
@@ -619,24 +614,23 @@ Malaysia
 Malta
 Maurizio
 Moldova
+Montenegro
 Mozambico
 Nicaragua
 Nigeria
 Norvegia
-Nuova Zelanda*
+Nuova Zelanda* d
 Paesi Bassi
 Antille olandesi*
-Aruba* a
+Aruba* e
 Panama
 Perù
 Portogallo
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 San Marino
 São Tomé e Príncipe
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -644,12 +638,13 @@ Slovacchia
 Slovenia
 Spagna
 Suriname
-Svezia
-Svizzera
-Tanzania
-Thailandia
-Tunisia
 
+16 giugno
+13 febbraio
+21 febbraio
+24 giugno
+8 agosto
+22 giugno
 29 ottobre
 21 agosto
 18 maggio
@@ -664,6 +659,7 @@ Tunisia
 4 gennaio
 3 settembre
 12 agosto
+3 giugno
 6 giugno
 1° ottobre
 16 giugno
@@ -676,8 +672,6 @@ Tunisia
 6 aprile
 23 giugno
 9 giugno
-1° gennaio
-22 settembre
 6 giugno
 23 maggio
 1° giugno
@@ -689,16 +683,17 @@ Tunisia
 29 maggio
 30 maggio
 15 giugno
-25 novembre
-19 gennaio
-30 gennaio
-26 febbraio
-11 ottobre
 
 10
 
 Entrata in vigore
 
+1955
+1952
+1977 S
+1959
+2002
+1951
 1969
 1959
 2001
@@ -713,6 +708,7 @@ Entrata in vigore
 1965 S
 2004
 1996
+2006 S
 1977
 1981
 1961
@@ -725,8 +721,6 @@ Entrata in vigore
 1962
 1972
 1964
-1993 S
-1953
 1973
 1985
 1982 S
@@ -738,12 +732,13 @@ Entrata in vigore
 1992 S
 1960
 1976 S
-1949
-1952
-1962 S
-1969
-1968
 
+16 giugno
+13 febbraio
+21 febbraio
+24 giugno
+8 agosto
+22 giugno
 29 ottobre
 21 agosto
 18 maggio
@@ -758,6 +753,7 @@ Entrata in vigore
 4 gennaio
 3 settembre
 12 agosto
+3 giugno
 6 giugno
 1° ottobre
 16 giugno
@@ -770,8 +766,6 @@ Entrata in vigore
 6 aprile
 23 giugno
 9 giugno
-1° gennaio
-22 settembre
 6 giugno
 23 maggio
 1° giugno
@@ -783,12 +777,13 @@ Entrata in vigore
 29 maggio
 30 maggio
 15 giugno
-25 novembre
-19 gennaio
-9 dicembre
-26 febbraio
-11 ottobre
 
+1956
+1953
+1977
+1960
+2003
+1952
 1970
 1960
 2002
@@ -803,6 +798,7 @@ Entrata in vigore
 1965
 2005
 1997
+2006
 1978
 1982
 1962
@@ -815,8 +811,6 @@ Entrata in vigore
 1963
 1973
 1965
-1993
-1954
 1974
 1986
 1982
@@ -828,13 +822,10 @@ Entrata in vigore
 1992
 1961
 1976
-1950
-1953
-1961
-1970
-1969
 
-Organizzazione del servizio di collocamento - Convenzione
+0.823.111
+
+Organizzazione del servizio di collocamento. Conv.
 
 Stati partecipanti
 
@@ -842,37 +833,72 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Svezia
+Svizzera
+Tanzania
+Thailandia
+Tunisia
 Turchia
 Ungheria
 Venezuela
 
+25 novembre
+19 gennaio
+30 gennaio
+26 febbraio
+11 ottobre
 14 luglio
 4 gennaio
 16 novembre
 
-0.823.111
+*
+
+a
+b
+c
+d
+e
 
 Entrata in vigore
 
+1949
+1952
+1962 S
+1969
+1968
 1950
 1994
 1964
 
+25 novembre
+19 gennaio
+9 dicembre
+26 febbraio
+11 ottobre
 14 luglio
 4 gennaio
 16 novembre
 
+1950
+1953
+1961
+1970
+1969
 1951
 1995
 1965
 
-*
-
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
-ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna.
-a Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+internazionale del lavoro: http://www.ilo.org/ilolex/french/convdisp1.htm oppure ottenuto
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+La Conv. non è applicabile a Norfolk.
+La Conv. non è applicabile né alle Isole Faeröer, né alla Groenlandia.
+La Conv. non è applicabile ai dipartimenti d'oltremare Guadeloupe, Guyane, Martinique e
+Réunion.
+La Conv. non è applicabile alle Isole Cook, Niue e Tokelau.
+Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
 l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
 unicamente sulle relazioni di diritto costituzionale interne al Regno.
 

@@ -4,8 +4,8 @@ sr: "0.823.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1952/121_123_122"
 title: "Übereinkommen Nr. 88 vom 9. Juli 1948 über die Organisation der Arbeitsmarktverwaltung"
 lang: "de"
-version: "2004-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/121_123_122/20041102/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-121_123_122-20041102-de-pdf-a.pdf"
+version: "2010-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/121_123_122/20100831/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-121_123_122-20100831-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 
 0.823.111
 
-Übereinkommen
+Übereinkommen Nr. 88
 über die Organisation der Arbeitsmarktverwaltung
 Angenommen in San Francisco am 9. Juli 1948
 Von der Bundesversammlung genehmigt am 11. April 19512
@@ -21,7 +21,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 19. Januar 1952
 In Kraft getreten für die Schweiz am 19. Januar 1953
 Geändert durch das Übereinkommen Nr. 1163
 
-(Stand am 19. April 2005)
+(Stand am 31. August 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation, die vom
 Verwaltungsrate des Internationalen Arbeitsamtes nach San Francisco einberufen
@@ -34,9 +34,9 @@ als Übereinkommen über die Arbeitsmarktverwaltung, 1948, bezeichnet wird.
 Art. 1
 1. Jedes Mitglied der Internationalen Arbeitsorganisation, für das dieses Übereinkommen in Kraft ist, hat eine öffentliche, unentgeltliche Arbeitsmarktverwaltung zu
 unterhalten oder für das Bestehen einer solchen Verwaltung zu sorgen.
-2. Die Arbeitsmarktverwaltung hat zur Hauptaufgabe, nötigenfalls in Zusammenarbeit mit andern beteiligten öffentlichen und privaten Stellen, die bestmögliche Organisation des Arbeitsmarktes als einen wesentlichen Teil des staatlichen Programmes
-zur Erzielung und Aufrechterhaltung der Vollbeschäftigung sowie zur Steigerung
-und Ausnützung der Produktionskräfte zu verwirklichen.
+2. Die Arbeitsmarktverwaltung hat zur Hauptaufgabe, nötigenfalls in Zusammenarbeit mit andern beteiligten öffentlichen und privaten Stellen, die bestmögliche
+Organisation des Arbeitsmarktes als einen wesentlichen Teil des staatlichen Programmes zur Erzielung und Aufrechterhaltung der Vollbeschäftigung sowie zur
+Steigerung und Ausnützung der Produktionskräfte zu verwirklichen.
 Art. 2
 Die Arbeitsmarktverwaltung hat aus einem das ganze Land umfassenden System
 von Arbeitsämtern unter Leitung einer Zentralbehörde zu bestehen.
@@ -92,12 +92,14 @@ a.
 2
 
 den Arbeitnehmern beim Aufsuchen einer passenden Stelle und den Arbeitgebern beim Einstellen geeigneter Arbeitskräfte behilflich zu sein; insbesondere hat die Verwaltung gemäss Vorschriften, die für das ganze Land zu erlassen sind,
-I. die Stellensuchenden einzutragen, ihre beruflichen Fähigkeiten, ihre Erfahrung und ihre Wünsche zu ermitteln, die Frage ihrer Anstellung mit
 
 Organisation der Arbeitsmarktverwaltung
 
 0.823.111
 
+I.
+
+die Stellensuchenden einzutragen, ihre beruflichen Fähigkeiten, ihre Erfahrung und ihre Wünsche zu ermitteln, die Frage ihrer Anstellung mit
 ihnen zu erörtern, nötigenfalls ihre körperliche und berufliche Eignung
 zu prüfen und ihnen je nach den Umständen zu einer Berufsberatung,
 einer Berufsausbildung oder einer beruflichen Um- oder Nachschulung
@@ -138,19 +140,20 @@ e.
 soweit notwendig andere öffentliche oder private Stellen bei der Ausarbeitung von sozialen und wirtschaftlichen Plänen zu unterstützen, die geeignet
 sind, den Arbeitsmarkt günstig zu beeinflussen.
 
-Art. 7
-Massnahmen sind zu treffen, die
-a.
-
-innerhalb der verschiedenen Arbeitsämter die Spezialisierung nach Berufen
-und Wirtschaftszweigen – wie Landwirtschaft oder andere Zweige wirt3
+3
 
 0.823.111
 
 Arbeitsmarkt
 
-schaftlicher Tätigkeit – gestatten, soweit eine solche Spezialisierung von
+Art. 7
+Massnahmen sind zu treffen, die
+a.
+
+innerhalb der verschiedenen Arbeitsämter die Spezialisierung nach Berufen
+und Wirtschaftszweigen – wie Landwirtschaft oder andere Zweige wirtschaftlicher Tätigkeit – gestatten, soweit eine solche Spezialisierung von
 Nutzen sein kann,
+
 b.
 
 den Bedürfnissen besonderer Gruppen von Stellensuchenden, wie der Invaliden, in befriedigender Weise Rechnung tragen.
@@ -174,18 +177,19 @@ Art. 11
 Die zuständigen Behörden haben alle notwendigen Massnahmen für eine wirksame
 Zusammenarbeit zwischen der Arbeitsmarktverwaltung und den nicht auf Gewinn
 gerichteten privaten Arbeitsvermittlungsbüros zu treffen.
-Art. 12
-1. Umfasst das Gebiet eines Mitgliedes ausgedehnte Landesteile, in denen die
-zuständige Behörde die Bestimmungen dieses Übereinkommens wegen der Spärlichkeit der Bevölkerung oder des Grades ihrer Entwicklung für undurchführbar hält,
-so kann sie diese Landesteile von der Durchführung des Übereinkommens entweder
-allgemein oder mit den ihr angemessen erscheinenden Ausnahmen in bezug auf
-bestimmte Betriebe oder Arbeiten befreien.
+
 4
 
 Organisation der Arbeitsmarktverwaltung
 
 0.823.111
 
+Art. 12
+1. Umfasst das Gebiet eines Mitgliedes ausgedehnte Landesteile, in denen die
+zuständige Behörde die Bestimmungen dieses Übereinkommens wegen der Spärlichkeit der Bevölkerung oder des Grades ihrer Entwicklung für undurchführbar hält,
+so kann sie diese Landesteile von der Durchführung des Übereinkommens entweder
+allgemein oder mit den ihr angemessen erscheinenden Ausnahmen in bezug auf
+bestimmte Betriebe oder Arbeiten befreien.
 2. Jedes Mitglied hat in seinem ersten Jahresberichte, den es auf Grund von Artikel
 22 der Verfassung der Internationalen Arbeitsorganisation4 über die Durchführung
 dieses Übereinkommens vorzulegen hat, alle Landesteile, für die es von diesem
@@ -221,13 +225,7 @@ für die es sich die Entscheidung vorbehält.
 3. Jedes Mitglied kann die in der ursprünglichen Erklärung nach Absatz 1 b, c und d
 dieses Artikels mitgeteilten Vorbehalte jederzeit durch eine spätere Erklärung ganz
 oder teilweise zurückziehen.
-4. Jedes Mitglied kann dem Generaldirektor zu jedem Zeitpunkt, in dem das Übereinkommen nach Artikel 17 gekündigt werden kann, eine Erklärung übermitteln,
-durch die der Inhalt jeder früheren Erklärung in sonstiger Weise abgeändert und die
-in dem betreffenden Zeitpunkt in bestimmten Gebieten bestehende Lage angegeben
-wird.
-Art. 14
-1. Fällt der Gegenstand dieses Übereinkommens unter die Selbstregierungsbefugnisse eines ausserhalb des Mutterlandes gelegenen Gebietes, so kann das für die
-internationalen Beziehungen dieses Gebietes verantwortliche Mitglied im Benehmen
+
 4
 5
 
@@ -240,6 +238,13 @@ SR 0.820.1
 
 Arbeitsmarkt
 
+4. Jedes Mitglied kann dem Generaldirektor zu jedem Zeitpunkt, in dem das Übereinkommen nach Artikel 17 gekündigt werden kann, eine Erklärung übermitteln,
+durch die der Inhalt jeder früheren Erklärung in sonstiger Weise abgeändert und die
+in dem betreffenden Zeitpunkt in bestimmten Gebieten bestehende Lage angegeben
+wird.
+Art. 14
+1. Fällt der Gegenstand dieses Übereinkommens unter die Selbstregierungsbefugnisse eines ausserhalb des Mutterlandes gelegenen Gebietes, so kann das für die
+internationalen Beziehungen dieses Gebietes verantwortliche Mitglied im Benehmen
 mit dessen Regierung dem Generaldirektor des Internationalen Arbeitsamtes eine
 Erklärung übermitteln, durch die es die Verpflichtungen aus diesem Übereinkommen im Namen des betreffenden Gebietes übernimmt.
 2. Eine Erklärung betreffend die Übernahme der Verpflichtungen aus diesem Übereinkommen kann dem Generaldirektor des Internationalen Arbeitsamtes übermittelt
@@ -265,16 +270,6 @@ oder teilweise verzichten.
 Übereinkommen gemäss Artikel 17 gekündigt werden kann, eine Erklärung übermitteln, durch die der Inhalt jeder früheren Erklärung in sonstiger Weise abgeändert und
 die in dem betreffenden Zeitpunkte bestehende Lage in bezug auf die Durchführung
 dieses Übereinkommens angegeben wird.
-Art. 15
-Die förmlichen Ratifikationen dieses Übereinkommens sind dem Generaldirektor
-des Internationalen Arbeitsamtes zur Eintragung mitzuteilen.
-Art. 16
-1. Dieses Übereinkommen bindet nur diejenigen Mitglieder der Internationalen
-Arbeitsorganisation, deren Ratifikation durch den Generaldirektor eingetragen ist.
-2. Es tritt in Kraft zwölf Monate, nachdem die Ratifikationen zweier Mitglieder
-durch den Generaldirektor eingetragen worden sind.
-3. In der Folge tritt dieses Übereinkommen für jedes Mitglied zwölf Monate nach
-der Eintragung seiner Ratifikation in Kraft.
 
 6
 
@@ -286,6 +281,16 @@ Organisation der Arbeitsmarktverwaltung
 
 0.823.111
 
+Art. 15
+Die förmlichen Ratifikationen dieses Übereinkommens sind dem Generaldirektor
+des Internationalen Arbeitsamtes zur Eintragung mitzuteilen.
+Art. 16
+1. Dieses Übereinkommen bindet nur diejenigen Mitglieder der Internationalen
+Arbeitsorganisation, deren Ratifikation durch den Generaldirektor eingetragen ist.
+2. Es tritt in Kraft zwölf Monate, nachdem die Ratifikationen zweier Mitglieder
+durch den Generaldirektor eingetragen worden sind.
+3. In der Folge tritt dieses Übereinkommen für jedes Mitglied zwölf Monate nach
+der Eintragung seiner Ratifikation in Kraft.
 Art. 17
 1. Jedes Mitglied, das dieses Übereinkommen ratifiziert hat, kann es nach Ablauf
 von zehn Jahren, gerechnet von dem Tag, an dem es zum ersten Mal in Kraft getreten ist, durch Anzeige an den Generaldirektor des Internationalen Arbeitsamtes
@@ -308,15 +313,9 @@ Art. 19
 Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der
 Vereinten Nationen7 vollständige Auskünfte über alle von ihm nach Massgabe der
 vorausgehenden Artikel eingetragenen Ratifikationen, Erklärungen und Kündigungen.
-Art. 208
-Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
-
 7
-8
 
 SR 0.120
-Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers
-genehmigt am 2. Okt. 1962 (SR 0.822.721.6).
 
 7
 
@@ -324,6 +323,8 @@ genehmigt am 2. Okt. 1962 (SR 0.822.721.6).
 
 Arbeitsmarkt
 
+Art. 208
+Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
 Art. 21
 1. Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende
 Übereinkommen ganz oder teilweise abändert, und sieht das neue Übereinkommen
@@ -347,11 +348,16 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 8
 
+8
+
+Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers
+genehmigt am 2. Okt. 1962 (AS 1962 1359 1357; BBl 1962 I 1365).
+
 0.823.111
 
 Organisation der Arbeitsmarktverwaltung
 
-Geltungsbereich am 2. November 2004
+Geltungsbereich am 31. August 20109
 Vertragsstaaten
 
 Ratifikation
@@ -360,12 +366,13 @@ Nachfolgeerklärung (N)
 Inkrafttreten
 
 Ägypten
+Albanien
 Algerien
 Angola
 Argentinien
 Aserbaidschan
 Äthiopien
-Australien*
+Australien* a
 Bahamas
 Belarus
 Belgien
@@ -374,14 +381,14 @@ Bolivien
 Bosnien und Herzegowina
 Brasilien
 Costa Rica
-Dänemark*
-Deutschland*
+Dänemark* b
+Deutschland
 Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
 Finnland
-Frankreich*
+Frankreich* c
 Französisch Polynesien
 Neukaledonien
 St-Pierre und Miquelon
@@ -396,14 +403,11 @@ Irak
 Irland
 Israel
 Japan
-Kanada
-Kasachstan
-Kenia
-Kolumbien
-Kongo (Kinshasa)
 
 3. Juli
 1954
+7. Januar
+2009
 19. Oktober
 1962 N
 4. Juni
@@ -420,8 +424,8 @@ Kongo (Kinshasa)
 16. März
 1953
 15. Dezember 1983 N
-31. Januar
 1977
+31. Januar
 2. Juni
 1993 N
 25. April
@@ -449,8 +453,8 @@ Kongo (Kinshasa)
 1961
 16. Juni
 1955
-13. Februar
 1952
+13. Februar
 21. Februar
 1977 N
 24. Juni
@@ -465,19 +469,11 @@ Kongo (Kinshasa)
 1959
 20. Oktober
 1953
-24. August
-1950
-18. Mai
-2001
-13. Januar
-1964 N
-31. Oktober
-1967
-16. Juni
-1969
 
 3. Juli
 1955
+7. Januar
+2010
 19. Oktober
 1962
 4. Juni
@@ -539,16 +535,13 @@ Kongo (Kinshasa)
 1960
 20. Oktober
 1954
-24. August
-1951
-18. Mai
-2002
-13. Januar
-1964
-31. Oktober
-1968
-16. Juni
-1970
+
+9
+
+AS 1973 1674, 1975 2499, 1982 844, 1985 306, 1992 675, 2005 1783 und 2010 4239.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
 9
 
 0.823.111
@@ -560,25 +553,29 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
-Inkrafttreten
-
+Kanada
+Kasachstan
+Kenia
+Kolumbien
+Kongo (Kinshasa)
 Korea (Süd-)
 Kuba
 Libanon
+Libyen
 Litauen
 Luxemburg
-Lybien
 Madagaskar
 Malaysia
 Malta
 Mauritius
 Mazedonien
 Moldau
+Montenegro
 Mosambik
-Neuseeland*
+Neuseeland* d
 Nicaragua
 Niederlande
-Aruba* a
+Aruba* e
 Niederländische Antillen*
 Nigeria
 Norwegen
@@ -592,111 +589,129 @@ San Marino
 Sao Tomé und Principe
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Sierra Leone
 Singapur
 Slowakei
 Slowenien
 Spanien
-Surinam
+Suriname
 Syrien
-Tansania
-Thailand
-Tschechische Republik
-Tunesien
-Türkei
-Ungarn
 
-27. Dezember 2001
-29. April
-1952
-1. Juni
-1977
-26. September 1994
-3. März
-1958
-20. Juni
-1962
-3. Juni
-1998
-6. Juni
-1974
-4. Januar
-1965 N
-3. September 2004
-17. November 1991 N
-12. August
-1996
-6. Juni
-1977
-3. Dezember 1949
-1. Oktober
-1981
-7. März
-1950
-1. Januar
-1986
-25. Juni
-1951
+24. August
+18. Mai
+13. Januar
+31. Oktober
 16. Juni
-1961
-4. Juli
-1949
-25. September 1973
-19. Juni
-1970
-6. April
-1962
-29. Dezember 1953
-23. Juni
-1972
-6. Juni
-1973
-23. Mai
-1985
+27. Dezember
+29. April
 1. Juni
-1982 N
-25. November 1949
-19. Januar
-1952
-24. November 2000 N
-13. Juni
-1961 N
-25. Oktober
-1965 N
-1. Januar
-1993 N
-29. Mai
-1992 N
-30. Mai
-1960
-15. Juni
-1976 N
-30. Oktober
-1961 N
-30. Januar
-1962 N
-26. Februar
-1969
-1. Januar
-1993 N
-11. Oktober
-1968
-14. Juli
-1950
+20. Juni
+26. September
+3. März
+3. Juni
+6. Juni
 4. Januar
-1994
+3. September
+17. November
+12. August
+3. Juni
+6. Juni
+3. Dezember
+1. Oktober
+7. März
+1. Januar
+25. Juni
+16. Juni
+4. Juli
+25. September
+19. Juni
+6. April
+29. Dezember
+23. Juni
+6. Juni
+23. Mai
+1. Juni
+25. November
+19. Januar
+24. November
+13. Juni
+25. Oktober
+1. Januar
+29. Mai
+30. Mai
+15. Juni
+30. Oktober
 
+10
+
+Inkrafttreten
+
+1950
+2001
+1964 N
+1967
+1969
+2001
+1952
+1977
+1962
+1994
+1958
+1998
+1974
+1965 N
+2004
+1991 N
+1996
+2006 N
+1977
+1949
+1981
+1950
+1986
+1951
+1961
+1949
+1973
+1970
+1962
+1953
+1972
+1973
+1985
+1982 N
+1949
+1952
+2000 N
+1961 N
+1965 N
+1993 N
+1992 N
+1960
+1976 N
+1961 N
+
+24. August
+1951
+18. Mai
+2002
+13. Januar
+1964
+31. Oktober
+1968
+16. Juni
+1970
 27. Dezember 2002
 29. April
 1953
 1. Juni
 1978
+20. Juni
+1963
 26. September 1995
 3. März
 1959
-20. Juni
-1963
 3. Juni
 1999
 6. Juni
@@ -707,6 +722,8 @@ Ungarn
 17. November 1991
 12. August
 1997
+3. Juni
+2006
 6. Juni
 1978
 3. Dezember 1950
@@ -755,6 +772,56 @@ Ungarn
 1976
 30. Oktober
 1961
+
+0.823.111
+
+Organisation der Arbeitsmarktverwaltung
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Tansania
+Thailand
+Tschechische Republik
+Tunesien
+Türkei
+Ungarn
+Venezuela
+Zentralafrikanische Republik
+Zypern
+
+30. Januar
+26. Februar
+1. Januar
+11. Oktober
+14. Juli
+4. Januar
+16. November
+9. Juni
+23. September
+
+*
+
+a
+b
+c
+d
+e
+
+Inkrafttreten
+
+1962 N
+1969
+1993 N
+1968
+1950
+1994
+1964
+1964
+1960 N
+
 9. Dezember 1961
 26. Februar
 1970
@@ -766,42 +833,20 @@ Ungarn
 1951
 4. Januar
 1995
-
-10
-
-0.823.111
-
-Organisation der Arbeitsmarktverwaltung
-
-Vertragsstaaten
-
-Ratifikation
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-Venezuela
-Zentralafrikanische Republik
-Zypern
-
-16. November 1964
-9. Juni
-1964
-23. September 1960 N
-
 16. November 1965
 9. Juni
 1965
 23. September 1960
 
-*
-
-a
-
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
-3003 Bern, bezogen werden.
+und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: http://www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereinkommen findet keine Anwendung auf die Insel Norfolk.
+Das Übereinkommen findet keine Anwendung auf Grönland und die Färöer-Inseln.
+Das Übereinkommen findet keine Anwendung auf die überseeischen Departemente
+Guadeloupe, Guyane, Martinique und Réunion.
+Das Übereinkommen findet keine Anwendung auf die Inseln Cook, Niue und Tokelau.
 Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
 die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änd. betrifft nur
 die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der
