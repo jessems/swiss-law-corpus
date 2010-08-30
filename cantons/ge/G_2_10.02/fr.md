@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 2 10.02"
 title: "Règlement d’application des dispositions fédérales sur la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176113/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/176114/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31478"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ h) un représentant des communes genevoises désigné par l’Association des co
 Art. 5 Secrétariat
 Le secrétariat de la commission est assuré par l’office.
 Art. 6 (7) Organe d’exécution
-L'office, rattaché à l'office de la sécurité civile, est l'organe d'exécution du département.
+L'office, rattaché au service de la sécurité civile (10), est l'organe d'exécution du département.
 
 Chapitre II Tâches du canton, des communes et des particuliers
 Art. 7 Tâches du canton
@@ -137,8 +137,10 @@ Entrée en vigueur
 03.09.2009
 
 18.05.2010
+31.08.2010
 
 18.05.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 12/1
@@ -155,3 +157,4 @@ a. : 7/c 1° phr. 2-3
 8. n.t. : cons.;
 a. : chap. III et chap. V (d. : chap. IV >> chap. III), 10 et 12 (d. : 11 >> 10)
 9. n.t. : rectification selon 7C/1, B 2 05 (1)
+10. n.t. : rectification selon 7C/1, B 2 05 (6)
