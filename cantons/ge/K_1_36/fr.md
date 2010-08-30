@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/174974/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/174975/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31374"
 format: "pdf"
 ---
@@ -341,11 +341,12 @@ Art. 43(4) Statut du personnel
 fixées par le conseil d’administration en application du droit privé.
 Art. 44(4) Secret de fonction
 1 Les membres du conseil d’administration, la direction et les membres du personnel des EPI sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance
-dans l’exercice de leurs fonctions, dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
+dans l’exercice de leurs fonctions, dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(11), du 5 octobre 2001, ne leur
+permet pas de les communiquer à autrui.
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 Les membres du personnel qui sont cités à comparaître dans un procès civil, pénal ou administratif, pour y être entendus comme témoins sur des informations parvenues à leur
-connaissance dans l’exercice de leurs fonctions, doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne
 
+connaissance dans l’exercice de leurs fonctions, doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne
 peuvent témoigner que dans le cadre de l’autorisation reçue.
 4 L’autorité supérieure habilitée à lever le secret de fonction, au sens de l’article 320, chiffre 2, du code pénal, est le conseil d’administration, soit pour lui son président, et, en ce qui
 concerne ce dernier, le Conseil d’Etat.
@@ -392,7 +393,7 @@ c) 1 représentant des personnes handicapées;
 d) 3 représentants responsables de l'accueil ou de l'hébergement au sein des établissements représentatifs des différents types de handicaps;
 e) 2 représentants des services d'aide, de soins et d'accompagnement à domicile;
 f) 2 personnes dont les compétences sont utiles au travail de la commission.
-2 Les membres de la commission d'indication sont nommés par le Conseil d'Etat par période de quatre ans.
+2 Les membres de la commission sont nommés par le Conseil d’Etat. (10)
 3 Le secrétariat de la commission est assuré par le département.
 Art. 49(6) Compétences de la commission d'indication
 1 La commission d'indication examine :
@@ -411,7 +412,6 @@ Art. 49A(6) Fonctionnement de la commission d'indication
 3 Un avis médical extérieur peut être demandé par la commission d'indication.
 4 Dans les limites de son budget de fonctionnement, la commission d'indication peut créer des groupes de travail ayant une mission limitée dans le temps. En outre, elle peut également
 s'adjoindre des experts.
-5 Les dispositions de la loi concernant les membres des commissions officielles, du 24 septembre 1965, sont applicables pour le surplus.
 
 Chapitre VIII(4) Contentieux
 Art. 50(4) Généralités
@@ -528,10 +528,14 @@ vigueur
 11.11.2008
 14.11.2008
 14.11.2008
+02.07.2010
+31.08.2010
 
 11.11.2008
 13.01.2009
 01.01.2010
+31.08.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 39/1
@@ -547,3 +551,5 @@ a. : 10/1b (d. : 10/1c >> 10/1b), 21/g
 7. n.t. : rectification selon 7C/1, B 2 05 (49/1b, 49/2b)
 8. n. : 24/5, 59C; n.t. : 24/2
 9. n.t. : 8/2
+10. n.t. : 48A/2; a. : 49A/5
+11. n.t. : rectification selon 7C/1, B 2 05 (44/1)
