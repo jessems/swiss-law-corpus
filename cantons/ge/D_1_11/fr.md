@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 11"
 title: "Loi sur les indemnités et les aides financières"
 lang: "fr"
-version: "2009-02-10"
-source: "https://www.lexfind.ch/tolv/178539/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/178541/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31715"
 format: "pdf"
 ---
@@ -65,8 +65,9 @@ se conforment aux principes définis dans le présent chapitre.
 3 Sauf exception contenue dans une loi spéciale, la présente loi ne donne aucun droit à une aide financière cantonale.
 Art. 6 Légalité
 1 La base légale mentionne les conditions de l'octroi, notamment le but, la nature, la durée et le montant des indemnités et des aides financières cantonales.
-2 Toutefois, les aides financières uniques, égales ou inférieures à 200 000 F ou annuelles, du même montant, et dont la durée d’octroi ne dépasse pas 4 ans, peuvent être accordées
-par le Conseil d'Etat par voie d'arrêté.
+2 En dérogation à l'alinéa 1, les aides financières uniques, égales ou inférieures à 200 000 F ou annuelles, du même montant, et dont la durée d’octroi ne dépasse pas 4 ans peuvent
+être accordées par le Conseil d'Etat par voie d'arrêté.(5)
+3 En dérogation à l'alinéa 2, les aides financières uniques, égales ou inférieures à 20 000 F peuvent être accordées par le département concerné par voie de décision. (5)
 Art. 7 Opportunité
 1 Une indemnité ou une aide financière est opportune lorsque :
 a) la tâche pour laquelle elle est prévue répond à l’intérêt public;
@@ -96,8 +97,8 @@ Art. 11 Contrat de droit public, décision, instances compétentes et procédure
 2 L’octroi d’indemnités revêt la forme d’un contrat écrit de droit public. Elles peuvent être accordées par une décision lorsque la loi le permet et que l’accomplissement des tâches est
 garanti.
 3 Le rejet d’une demande fait l’objet d’une décision.
-4 Lorsqu'une indemnité ou une aide financière fait l'objet d'un contrat de droit public, il est adopté par le Conseil d'Etat et annexé au projet de loi soumis au Grand Conseil. L'adoption de
 
+4 Lorsqu'une indemnité ou une aide financière fait l'objet d'un contrat de droit public, il est adopté par le Conseil d'Etat et annexé au projet de loi soumis au Grand Conseil. L'adoption de
 la loi par le Grand Conseil porte ratification du contrat de droit public.(1)
 Art. 12 Forme de la demande
 1 Les indemnités et les aides financières ne sont octroyées que sur requête écrite formée auprès du département concerné.
@@ -110,7 +111,7 @@ présentation des états financiers;(1)
 b) un document énumérant toutes les indemnités et les aides financières qu’il perçoit;
 c) son organigramme, son système salarial et ses conditions de travail;
 d) tous autres renseignements requis par l’autorité compétente.
-Art. 13 Évaluation préalable
+Art. 13 Evaluation préalable
 Quelle que soit la forme qu’elles revêtent au sens de l’article 3, les indemnités et les aides financières font l’objet d’une évaluation, en termes de coûts totaux, avant leur octroi.
 Art. 14 Garanties de la part du bénéficiaire
 1 Le requérant doit démontrer qu’il tire pleinement parti de ses propres ressources, ainsi que des autres indemnités et aides financières déjà accordées.
@@ -255,14 +256,17 @@ Entrée en vigueur
 25.01.2008
 18.09.2008
 05.12.2008
+02.07.2010
 
 15.01.2008
 08.04.2008
 01.01.2009
 10.02.2009
+31.08.2010
 
 Modifications :
 1. n.t. : 11/4, 12/3 phr. 1, 12/3a, 34/2
 2. n. : 23/1d
 3. n.t. : chap. IX; a. : 33
 4. n.t. : 34/2
+5. n. : 6/3; n.t. : 6/2
