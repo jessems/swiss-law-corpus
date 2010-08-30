@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20"
 title: "Loi sur la gestion des déchets"
 lang: "fr"
-version: "2009-08-25"
-source: "https://www.lexfind.ch/tolv/172107/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/172108/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31108"
 format: "pdf"
 ---
@@ -51,16 +51,16 @@ l’élimination. Ne sont pas considérés comme élimination la collecte et le 
 5 On entend par installations d’élimination des déchets toutes choses immobilières ou mobilières, ainsi que leurs parties intégrantes et accessoires, destinées à l’élimination des
 déchets, à l’exclusion des décharges.
 Art. 4 Surveillance générale
-1 Le Conseil d’Etat désigne le département chargé de l’application de la présente loi (ci-après : le département).
+1 Le Conseil d’Etat désigne le département chargé de l’application de la présente loi (ci-après : département).
 2 A ce titre, le département exerce la surveillance générale de la gestion des déchets et veille plus particulièrement à ce que la récupération et l’élimination des déchets s’effectuent
 conformément à la législation fédérale et cantonale en la matière. Il prend des mesures pour réduire la production de déchets, favoriser leur recyclage ou leur valorisation et veille à ce
 que les déchets soient éliminés de manière respectueuse de l’environnement. Il peut imposer la valorisation de certains déchets. Il coordonne les activités cantonales, communales et
 privées en matière de gestion des déchets.
 3 Pour atteindre les objectifs précités, le département établit et tient à jour l’inventaire des déchets et le plan cantonal de gestion des déchets au sens des articles 15 et 16 de
-l’ordonnance fédérale sur le traitement des déchets, du 10 décembre 1990 (OTD, ci-après : ordonnance fédérale sur le traitement des déchets). Il collabore avec les communes.
+l’ordonnance fédérale sur le traitement des déchets, du 10 décembre 1990 (OTD, ci-après : l’ordonnance fédérale sur le traitement des déchets). Il collabore avec les communes.
 Art. 5 Commission de gestion globale des déchets :
 a)Composition
-1 Il est créé une commission de gestion globale des déchets de 17 membres nommés par le Conseil d’Etat pour une période de 4 ans, au début de chaque législature.
+1 Il est créé une commission de gestion globale des déchets de 17 membres nommés par le Conseil d’Etat. (8)
 2 La commission est présidée par le chef du département.
 3 La commission est composée de :
 a) 6 représentants des communes dont 2 représentant la Ville de Genève;
@@ -449,9 +449,11 @@ Entrée en vigueur
 
 18.09.2008
 25.06.2009
+02.07.2010
 
 01.01.2009
 25.08.2009
+31.08.2010
 
 Modifications :
 1. n.t. : 49-51
@@ -463,3 +465,4 @@ n.t. : 32A, 32B/2a, 32D/2, 32D/3;
 a. : 32F, 32H
 6. n.t. : 50
 7. n.t. : 43/1 phr. 1
+8. n.t. : 5/1
