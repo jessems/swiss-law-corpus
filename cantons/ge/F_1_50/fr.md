@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50"
 title: "Loi sur l’organisation et le personnel de la prison"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171066/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/171067/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31004"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ décrète ce qui suit :
 Chapitre I Dispositions générales
 Art. 1 Champ d’application
 1 La présente loi détermine l’organisation de la prison, ainsi que les droits et obligations du personnel.
-2 Les articles 6 à 32 ne sont pas applicables aux personnes soumises notamment à la loi générale relative au personnel de l’administration cantonale et des établissements publics
-médicaux, du 4 décembre 1997, et à son règlement d’application.(8)
+2 Les articles 6 à 32 ne sont pas applicables aux personnes soumises notamment à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des
+établissements publics médicaux(19), du 4 décembre 1997, et à son règlement d’application. (8)
 3 Le Conseil d’Etat fixe, par règlement, le régime intérieur de la prison et le statut des personnes incarcérées. (13)
 4 Sont réservées en particulier les dispositions du droit fédéral, des concordats conclus entre l’Etat de Genève et d’autres cantons, ainsi que du code de procédure pénale, du 29
 septembre 1977.
@@ -98,7 +98,7 @@ Art. 8B (11) Horaire à temps partiel
 3 Ils ne peuvent exercer une autre activité professionnelle, sauf cas exceptionnel soumis à l’autorisation du Conseil d’Etat.
 Art. 9 (10) Secret de fonction
 1 Le personnel de la prison est tenu au secret de fonction pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions dans la mesure où la loi sur l’information
-du public et l’accès aux documents, du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui.
+du public, l’accès aux documents et la protection des données personnelles(19), du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui.
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
 4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du
@@ -126,8 +126,8 @@ Art. 14A(14) Résiliation des rapports de service
 exigences du poste, lorsque leur continuation n'est pas compatible avec le bon fonctionnement de la prison.
 2 Le Conseil d'Etat peut déléguer cette compétence au chef du département agissant d'entente avec l'office du personnel de l'Etat.
 3 Le délai de résiliation des rapports de service est de trois mois pour la fin d'un mois.
-4 Les articles 12, alinéa 3, 18, 19 et 21, alinéa 3, de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997,
-s'appliquent par analogie.
+4 Les articles 12, alinéa 3, 18, 19 et 21, alinéa 3, de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (19),
+du 4 décembre 1997, s'appliquent par analogie.
 5 L'article 15 de la présente loi demeure réservé.
 Art. 15(14) Mise à la retraite pour cause d’invalidité
 1 Le fonctionnaire de la prison qui est devenu incapable en permanence de remplir les devoirs de sa charge ou d’une charge dans l’administration cantonale pour laquelle il est qualifié
@@ -193,8 +193,8 @@ traitement brut à l'exclusion de tout autre élément de rémunération; concer
 
 Chapitre IV Traitements et autres prestations
 Art. 21(17) Traitements
-Les fonctionnaires de la prison sont soumis à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers,
-du 21 décembre 1973, et à ses dispositions d’exécution, sous réserve des dispositions particulières de la présente loi.
+Les fonctionnaires de la prison sont soumis à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des
+établissements hospitaliers(19), du 21 décembre 1973, et à ses dispositions d’exécution, sous réserve des dispositions particulières de la présente loi.
 [Art. 22, 23] (17)
 Art. 24(17) Indemnité pour risques inhérents à la fonction
 Les fonctionnaires de la prison reçoivent une indemnité pour les risques inhérents à la fonction.
@@ -290,11 +290,13 @@ Entrée en vigueur
 13.11.2008
 17.12.2009
 18.05.2010
+31.08.2010
 
 01.01.2009
 01.01.2009
 16.02.2010
 18.05.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 1/2
@@ -317,3 +319,4 @@ a. : 30, 31
 16. n.t. : 22/b, 24
 17. n. : 26A; n.t. : 21, 24; a. : 22, 23
 18. n.t. : rectification selon 7C/1, B 2 05 (3/3, 4/1)
+19. n.t. : rectification selon 7C/1, B 2 05 (1/2, 9/1, 14A/4, 21)
