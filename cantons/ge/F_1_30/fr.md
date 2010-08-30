@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 30"
 title: "Loi sur les violences domestiques"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178597/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/178598/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31721"
 format: "pdf"
 ---
@@ -34,6 +34,7 @@ personne avec laquelle elle est liée par un rapport familial, conjugal, de part
 professionnels du domaine.
 
 Chapitre II Moyens
+Section 1(3) En général
 Art. 3 Soutien
 1 L’Etat soutient les institutions publiques ou privées actives dans la lutte contre les violences domestiques.
 2 Il encourage et développe la formation et la recherche dans le domaine des violences domestiques.
@@ -49,45 +50,52 @@ Art. 5 Information et protection des données
 Art. 6 Organisation
 1 Le Conseil d’Etat confie à un délégué aux violences domestiques qui lui est directement subordonné, le soin de remplir des tâches de coordination, d’évaluation et d’information.
 2 Ce délégué est rattaché administrativement au département de la sécurité, de la police et de l’environnement (2).
-3 Il travaille en collaboration avec une commission consultative sur les violences domestiques, constituée par le Conseil d’Etat et composée de représentants des pouvoirs publics et de
-personnes expérimentées provenant de milieux privés.
+3 Il travaille en collaboration avec une commission consultative sur les violences domestiques, constituée par le Conseil d'Etat et composée de représentants des pouvoirs publics, dont
+des magistrats du pouvoir judiciaire, et de personnes expérimentées provenant de milieux privés.(4)
 4 Le délégué et la commission consultative adressent annuellement un rapport unique d’activité au Conseil d’Etat.
 5 Le délégué développe un concept d’intervention et de prévention, lequel, une fois adopté par le Conseil d’Etat, fait l’objet d’une mise en œuvre au plan cantonal.
 Art. 7 Mesures d’information par la police
 1 En sus de ses activités de maintien de l’ordre, la police est tenue d’informer toute personne faisant état d’actes de violences domestiques des ressources et moyens d’intervention à sa
 disposition.
 2 Elle procède également à cette information lors d’interventions liées aux violences domestiques.
-Art. 8 Mesures d’éloignement administratif
-1 Lorsque la commission d’actes de violences domestiques apparaît vraisemblable, s’il est nécessaire d’agir sans délai pour l’empêcher et si aucune autre mesure plus légère n’est
-propre à écarter le danger, un officier de police peut prononcer une mesure d’éloignement immédiat à l’encontre de l’auteur présumé de ces actes.
-2 Une telle mesure consiste à contraindre cet auteur à ne pas quitter le territoire qui lui est assigné, à ne pas pénétrer dans des lieux déterminés, ou à ne pas contacter ou approcher
-une ou plusieurs personnes. Elle doit viser et être propre à éviter la commission d’actes de violences domestiques.
-3 Elle ne peut excéder une durée d’un mois, doit être clairement délimitée dans l’espace et doit obéir au principe de proportionnalité. Elle doit notamment tenir compte des droits de la
-personnalité des personnes touchées par la mesure d’éloignement.
-4 L’officier de police, après avoir, dans la mesure du possible, entendu les personnes directement concernées par les violences, donne connaissance à l’auteur présumé de violences
-domestiques de la proposition de mesure d’éloignement le concernant. Il lui donne l’occasion de s’exprimer à ce sujet.
-5 Au besoin, un lieu d’hébergement est proposé à la personne éloignée de son domicile.
-6 Accompagnée d’un policier, celle-ci peut emporter les objets dont elle a absolument besoin. Elle doit déposer les clefs de son logement auprès de l’officier de police, et fournir une
-adresse à laquelle on peut lui adresser des notifications juridiques.
-7 Les personnes concernées par la mesure sont informées des décisions prises.
-8 Un éventuel accompagnement socio-thérapeutique ou juridique en faveur des personnes directement concernées est prévu par le concept d'intervention et de prévention mentionné à
-l'article 6, alinéa 5.
-9 Celui qui fait l'objet de la mesure peut demander en tout temps, par simple opposition, à en faire examiner la légalité et la proportionnalité par le juge de paix. L'officier de police
-informe par écrit l'intéressé de cette possibilité, de la procédure et de l'ensemble de ses droits. Le cas échéant, il transmet immédiatement l'opposition de celui-ci au juge de paix.
-L'opposition n'a pas d'effet suspensif.(1)
-10 La mesure est transmise immédiatement au juge de paix aux fins de décision si elle porte sur une durée de plus de 8 jours.
-11 Après avoir convoqué la personne faisant l'objet de la mesure, le juge de paix confirme, réforme ou annule la décision de l'officier de police. Il dispose d'un délai de 96 heures pour
-statuer à partir de la réception de l'opposition ou de la mesure. Dans la mesure du possible, il entend les personnes directement concernées par les violences. La loi sur la procédure
-administrative, du 12 septembre 1985, s'applique pour le surplus.(1)
-12 Les mesures d’éloignement n’ont pas d’effet sur les obligations conjugales ou familiales de ceux qui en font l’objet.
-Art. 9 Coordination avec d’autres procédures
-Les mesures prévues à l’article 8 peuvent être reprises ou modifiées par un juge dans la mesure de ses compétences dans le cadre de procédures civiles ou pénales liées à des
-violences domestiques.
-Art. 10 Sanctions pénales
-Les mesures prises sur la base de l’article 8 sont assorties de la menace des peines prévues à l’article 292 du code pénal suisse, du 21 décembre 1937.
+
+Section 2(3) Mesures d’éloignement
+Art. 8 (3) Principe
+1 La police peut prononcer une mesure d’éloignement à l’encontre de l’auteur présumé d’actes de violence domestique, si la mesure paraît propre à empêcher la réitération de tels
+actes.
+2 Une mesure d’éloignement consiste à interdire à l’auteur présumé de :
+a) pénétrer dans un secteur ou dans des lieux déterminés;
+b) contacter ou approcher une ou plusieurs personnes.
+3 La mesure d'éloignement est prononcée pour une durée de 10 jours au moins et de 30 jours au plus.
+Art. 9 (3) Procédure
+1 La police entend l’auteur présumé et les personnes directement concernées par les violences et les informe qu’une mesure d’éloignement est envisagée. Elle leur donne l’occasion de
+s’exprimer à ce sujet.
+2 La mesure d’éloignement est prononcée par un officier de police et notifiée séance tenante. Un formulaire d’opposition est remis à la personne éloignée au moment de la notification.
+L’opposition peut être formulée directement auprès de l’officier de police, qui la transmet sans délai à l’autorité compétente.
+3 Une liste de lieux d'hébergement est remise à la personne éloignée. 4 Accompagnée d'un policier, la personne éloignée peut emporter les objets dont elle a besoin. Si elle est
+éloignée d’un lieu dont elle dispose des moyens d’accès, elle est tenue de les remettre à la police.
+5 Lorsqu’un mineur ou une personne sous tutelle est susceptible d’être touché par les effets de la mesure, la police en informe le service de protection des mineurs, respectivement
+l’autorité tutélaire.
+6 La police informe par écrit la personne éloignée et les personnes directement concernées de leurs droits.
+Art. 10(3) Entretien socio-thérapeutique et juridique
+1 La personne éloignée est tenue, dans un délai de 3 jours ouvrables après notification de la décision, de prendre contact et de convenir d’un entretien avec une institution habilitée à
+recevoir les auteurs présumés de violence domestique.
+2 Elle est tenue de se présenter à cet entretien. Cette obligation est mentionnée dans la décision d’éloignement.
+3 L’entretien est destiné à aider la personne éloignée à évaluer sa situation. Elle reçoit à cette occasion des informations socio-thérapeutiques et juridiques.
+4 La police s’assure du respect des obligations imposées à la personne éloignée.
+Art. 11(3) Opposition et prolongation
+1 La personne éloignée peut s’opposer à la mesure d’éloignement dans un délai de 6 jours dès sa notification, par simple déclaration écrite adressée à la commission cantonale de
+recours en matière administrative. L’opposition n’a pas d’effet suspensif.
+2 Toute personne directement touchée par la mesure d’éloignement a le droit d’en solliciter la prolongation auprès de la commission cantonale de recours en matière administrative, au
+plus tard 4 jours avant l’expiration de la mesure. La prolongation est prononcée pour 30 jours au plus. Depuis le prononcé initial de la mesure, sa durée totale ne peut excéder 90 jours.
+3 La commission cantonale de recours en matière administrative dispose pour statuer d’un délai de 4 jours dès réception de l’opposition. En cas de demande de prolongation, elle statue
+
+avant l’expiration de la mesure. Son pouvoir d’examen s’étend à l’opportunité. Si elle n’a pas statué à l’échéance du délai, la mesure cesse de déployer ses effets.
+Art. 12(3) Sanctions pénales
+Les mesures prises en application de la présente section sont assorties de la menace des peines prévues à l’article 292 du code pénal suisse, du 21 décembre 1937.
 
 Chapitre III Dispositions finales et transitoires
-Art. 11 Dispositions d'application
+Art. 13(3) Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 
 RSG
@@ -108,10 +116,19 @@ Entrée en vigueur
 
 18.09.2008
 18.05.2010
+18.06.2010
 
 01.01.2009
 18.05.2010
+31.08.2010
+
+02.07.2010
+
+31.08.2010
 
 Modifications :
 1. n.t. : 8/9, 8/11
 2. n.t. : rectification selon 7C/1, B 2 05 (6/2)
+3. n. : section 1 du chap. II, section 2 du chap. II, ( d. : 11 >> 13) 11, 12;
+n.t. : 8, 9, 10
+4. n.t. : 6/3
