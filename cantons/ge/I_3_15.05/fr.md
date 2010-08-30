@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.05"
 title: "Règlement relatif à la répartition des bénéfices de la Loterie romande"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/179555/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/179556/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31833"
 format: "pdf"
 ---
@@ -81,8 +81,8 @@ romandes);
 c) de veiller à une utilisation des dons accordés conforme aux projets présentés;
 d) de mettre en place et maintenir le système de contrôle interne;
 e) d'assurer la gestion du fonds et l'établissement des états financiers;
-f) d'engager et de licencier le personnel éventuel du fonds, soumis par analogie à la loi générale relative au personnel de l'administration cantonale et des établissements publics
-médicaux, du 4 décembre 1997;
+f) d'engager et de licencier le personnel éventuel du fonds, soumis par analogie à la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des
+établissements publics médicaux(2),du 4 décembre 1997;
 g) d'établir un règlement de fonctionnement qui doit être soumis à la ratification du département;
 h) d'établir et de publier un rapport annuel, conformément à l'article 9 du présent règlement.
 Art. 14 Critères de répartition
@@ -130,8 +130,11 @@ Entrée en vigueur
 01.12.2009
 
 10.03.2010
+31.08.2010
 
 01.06.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 11; a. : 12
+2. n.t. : rectification selon 7C/1, B 2 05 (13/f)
