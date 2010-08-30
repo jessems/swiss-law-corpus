@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.17"
 title: "Règlement fixant le statut du corps enseignant HES de l'unité décentralisée de Neuchâtel de la Haute école de musique - Conservatoire supérieur de musique de Genève"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/179480/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/179482/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31822"
 format: "pdf"
 ---
@@ -27,7 +27,8 @@ vu le concordat intercantonal créant une Haute école spécialisée de Suisse o
 vu la convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande, du 6 juillet 2001;
 vu la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998;
 vu le règlement fixant le statut du corps enseignant HES, du 10 octobre 2001;
-vu la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973;
+vu la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers (2), du 21 décembre
+1973;
 vu la décision du Conseil fédéral, du 15 décembre 2003;
 vu la prise de position de l’Office fédéral de la formation professionnelle et de la technologie, du 18 avril 2007;
 vu la décision du Comité stratégique HES-S2, du 3 avril 2008;
@@ -41,8 +42,8 @@ enseignant) est soumis au règlement fixant le statut du corps enseignant HES, d
 2 Les membres du corps enseignant qui enseignent à la fois à Genève et sur le site de l’unité décentralisée sont en principe soumis au régime du lieu où prédomine leur enseignement.
 Si l’enseignement est donné à parts égales dans les deux lieux, l’enseignante ou l’enseignant est en principe soumis au présent règlement.
 Art. 2 Traitement
-1 Le traitement des membres du corps enseignant est fixé conformément à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des
-établissements hospitaliers, du 21 décembre 1973, et à son règlement d’application, du 17 octobre 1979, sous réserve des dispositions suivantes.
+1 Le traitement des membres du corps enseignant est fixé conformément à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du
+pouvoir judiciaire et des établissements hospitaliers(2), du 21 décembre 1973, et à son règlement d’application, du 17 octobre 1979, sous réserve des dispositions suivantes.
 2 Le traitement initial est imputé d’une déduction prenant en considération la différence de niveau de vie entre Genève et Neuchâtel, sans égard au lieu de résidence des enseignantes
 ou enseignants.
 3 Cette déduction équivaut à la différence entre l’indemnité de résidence allouée pour la Ville de Genève et celle allouée pour la ville de Neuchâtel par la Confédération à son
@@ -51,7 +52,7 @@ personnel. Elle est proportionnelle au taux d’activité.
 Art. 3 Contrat
 1 Le contrat d’engagement fait l’objet d’une lettre adressée à l’intéressé par la direction de la Haute école de musique – Conservatoire supérieur de musique de Genève.
 2 La lettre d’engagement mentionne notamment :
-a) la délégation de pouvoirs du département de l’instruction publique, de la culture et du sport (1) à l’autorité d’engagement;
+a) la délégation de pouvoirs du département de l’instruction publique, de la formation et de la jeunesse (3) à l’autorité d’engagement;
 b) l’engagement ainsi que la fonction;
 c) la durée de l’engagement;
 d) l’indication du traitement et de la déduction;
@@ -105,8 +106,11 @@ vigueur
 25.06.2009
 
 18.05.2010
+31.08.2010
 
 18.05.2010
+31.08.2010
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/2a)
+2. n.t. : rectification selon 7C/1, B 2 05 (6°cons., 2/1)
