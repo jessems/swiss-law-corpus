@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 20"
 title: "Loi concernant le traitement et la retraite des conseillers d’Etat et du chancelier d’Etat"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/170096/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/170097/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30910"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ décrète ce qui suit :
 Chapitre I Traitement
 Art. 1 Principe
 1 Le traitement des conseillers d’Etat et celui du chancelier d’Etat sont déterminés selon l’échelle prévue à l’article 2, alinéa 1, de la loi concernant le traitement et les diverses
-prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973. (1)
+prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers (6), du 21 décembre 1973. (1)
 2 Ils sont adaptés chaque année, conformément aux dispositions prévues à l’article 14 (1) de la loi citée à l’alinéa 1.
 Art. 2 Conseillers d’Etat
 Le traitement des conseillers d’Etat correspond au maximum de la classe 33 de l’échelle des traitements, majoré de 4,5%.
@@ -89,8 +89,8 @@ pour une année entière.
 Art. 14 Chancelier d’Etat
 1 La présente loi est applicable par analogie au chancelier d’Etat et à ses survivants.
 2 Si, au moment de sa nomination, le chancelier d’Etat est membre d’une caisse de prévoyance publique de l’Etat de Genève ou des institutions qui en dépendent, le Conseil d’Etat
-
 peut, à la demande de l’intéressé, décider que ses pensions de retraite ou d’invalidité et celles de ses survivants doivent être assurées par cette caisse publique conformément à ses
+
 statuts, et qu’il continue à en faire partie. Dans ce cas, la présente loi ne s’applique pas.
 Art. 15 Clause abrogatoire
 Sont abrogées :
@@ -104,7 +104,7 @@ des dispositions de la loi accordant des allocations de vie chère aux retraité
 Modification du 13 novembre 2008
 
 2 Le traitement des conseillers d'Etat et du chancelier d'Etat, en fonction au 31 décembre 2008, est fixé selon l'échelle prévue par la loi concernant le traitement et les diverses
-prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973.(5)
+prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(6), du 21 décembre 1973. (5)
 3 Toutefois, s'agissant du chancelier d'Etat, dans l'hypothèse où le montant de son traitement mensuel ainsi déterminé, part du 13 e salaire incluse, serait moins élevé que le montant
 du traitement calculé sur la base de l'échelle 2008 indexée, part de la prime de fidélité incluse, la différence ainsi calculée et indexée sera versée en sus du traitement mensuel. (5)
 4 Les modalités de calcul de la différence de traitement sont définies par voie réglementaire. (5)
@@ -132,12 +132,14 @@ Entrée en vigueur
 14.09.1989
 24.01.2008
 13.11.2008
+31.08.2010
 
 01.01.1977
 01.04.1983
 11.11.1989
 01.07.2008
 01.01.2009
+31.08.2010
 
 Modifications :
 1. n.t. : 1/1-2
@@ -145,3 +147,4 @@ Modifications :
 3. n.t. : 5
 4. n.t. : 9
 5. n. : 10A, 17/2, 17/3, 17/4, 17/5; n.t. : 11
+6. n.t. : rectification selon 7C/1, B 2 05 (1/1, 17/2)
