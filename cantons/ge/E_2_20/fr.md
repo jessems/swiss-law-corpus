@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 20"
 title: "Loi instituant un conseil supérieur de la magistrature et une Cour d’appel de la magistrature"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/172128/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/172129/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31110"
 format: "pdf"
 ---
@@ -88,7 +88,8 @@ Art. 8 (5) Décisions
 Cour d'appel de la magistrature.
 Art. 9 (2) Publicité
 1 Le conseil présente au Grand Conseil un rapport annuel portant sur ses activités.
-2 La publicité des décisions du conseil supérieur de la magistrature est régie par la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001.
+2 La publicité des décisions du conseil supérieur de la magistrature est régie par la loi sur l’information du public, l’accès aux documents et la protection des données personnelles (6),
+du 5 octobre 2001.
 Art. 10 Elections judiciaires
 1 Chaque parti siégeant au Grand Conseil désigne un représentant que le président du conseil informe des sanctions rendues à l’encontre d’un magistrat appelé à changer de fonction
 au cours de sa carrière ou à être réélu à l’occasion de l’élection générale.(4)
@@ -158,6 +159,10 @@ Entrée en vigueur
 01.06.2004
 01.01.2009
 
+31.08.2010
+
+31.08.2010
+
 Modifications :
 1. n. : (d. : 3/4-5 >> 3/5-6) 3/4
 2. n.t. : 8/3, 9; a. : 8/4
@@ -165,3 +170,4 @@ Modifications :
 4. n.t. : 10/1
 5. n. : titre I, titre II, 11A, 11B, 11C;
 n.t. : intitulé de la loi, 8
+6. n.t. : rectification selon 7C/1, B 2 05 (9/2)
