@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 21"
 title: "Loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177687/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/177688/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31627"
 format: "pdf"
 ---
@@ -83,7 +83,6 @@ Art. 10 Commission consultative
 1 Il est institué une commission consultative qui veille au bon fonctionnement de la centrale et des transports sanitaires urgents.
 2 Cette commission consultative se compose d’un président et de 9 membres nommés par le Conseil d’Etat. Elle comprend notamment des représentants des services publics, des
 entreprises privées, des assureurs-maladie, des médecins privés et des utilisateurs.
-3 Le Conseil d’Etat fixe par arrêté les modalités de fonctionnement de la commission consultative.
 Art. 11 Tarif
 1 Un tarif unique pour tout transport sanitaire d’urgence, régulé par la centrale, est fixé chaque année par le Conseil d’Etat. Ce tarif est indépendant du temps consacré, de la distance
 parcourue et du moment de l’intervention.
@@ -95,8 +94,8 @@ c) un forfait par course fixé conformément aux principes posés par la législ
 médecin est facturée en sus.
 4 Chaque intervenant facture directement son intervention accompagnée du bon délivré par la centrale justifiant du caractère d’urgence de la course sanitaire effectuée.
 Art. 12 Aéroport international de Genève
-
 1 La présente loi ne définit pas l’organisation des transports ambulanciers sur le territoire de l’aéroport international de Genève.
+
 2 Ceux-ci restent placés, dans le cadre des dispositions internationales et fédérales en la matière, sous la responsabilité de l’aéroport.
 Art. 13 Sanctions pour les agents publics
 En cas d’infraction aux dispositions de la présente loi et de ses dispositions d’application, les agents publics sont soumis aux sanctions disciplinaires découlant des statuts et
@@ -149,12 +148,14 @@ Entrée en vigueur
 07.04.2006
 17.11.2006
 18.05.2010
+02.07.2010
 
 01.09.2001
 28.02.2006
 01.09.2006
 27.01.2007
 18.05.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 4/a
@@ -162,3 +163,4 @@ Modifications :
 3. n.t. : 4/a
 4. a. : 16
 5. n.t. : rectification selon 7C/1, B 2 05 (14/1)
+6. a. : 10/3
