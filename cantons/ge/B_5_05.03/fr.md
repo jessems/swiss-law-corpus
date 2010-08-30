@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.03"
 title: "Règlement sur les cadres supérieurs de l’administration cantonale"
 lang: "fr"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/173681/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/173682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31265"
 format: "pdf"
 ---
@@ -19,19 +19,19 @@ Tableau historique
 du 22 décembre 1975
 (Entrée en vigueur : 8 janvier 1976)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 (8) Statut
-1 Outre les dispositions de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et de son règlement
-d'application, du 24 février 1999, qui leur sont applicables, les cadres supérieurs sont soumis au présent règlement.
+1 Outre les dispositions de la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (9), du 4 décembre 1997, et
+de son règlement d'application, du 24 février 1999, qui leur sont applicables, les cadres supérieurs sont soumis au présent règlement.
 2 Le Conseil d'Etat est l'autorité compétente pour les secrétaires généraux et les directeurs généraux.
 3 Le chef du département est l'autorité compétente pour l’engagement des autres cadres supérieurs. Il peut déléguer cette compétence par arrêté départemental au secrétaire général,
 respectivement au directeur général.
 Art. 2 Définition
 1 Sont nommés en qualité de cadres supérieurs les fonctionnaires appelés, par leurs responsabilités hiérarchiques ou fonctionnelles, à préparer, proposer ou prendre toute mesure ou
 décision propre à l’élaboration et à l’exécution des tâches fondamentales de pouvoir exécutif.
-2 Leur fonction se situe à compter de la classe 23 de l’échelle fixée par la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des
-établissements hospitaliers, du 21 décembre 1973.(2)
+2 Leur fonction se situe à compter de la classe 23 de l’échelle fixée par la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du
+pouvoir judiciaire et des établissements hospitaliers(9), du 21 décembre 1973. (2)
 Art. 3 Responsabilité
 1 Les fonctions de cadre supérieur exigent de leurs titulaires, outre la préoccupation constante des intérêts de l’Etat et l’accomplissement des devoirs généraux liés à l’exercice de la
 fonction publique, le maintien d’un haut niveau de qualification et un sens élevé de la mission confiée.
@@ -87,6 +87,7 @@ Entrée en vigueur
 14.11.2001
 05.12.2007
 23.07.2008
+31.08.2010
 
 01.01.1981
 01.01.1982
@@ -96,6 +97,7 @@ Entrée en vigueur
 22.11.2001
 18.12.2007
 01.10.2008
+31.08.2010
 
 Modifications :
 1. n. : 6; n.t. : 2/2
@@ -106,3 +108,4 @@ Modifications :
 6. n. : (d. : 7 >> 8) 7
 7. n. : 7/7; n.t. : 7/1
 8. n.t. : 1, 4, 5/1, 5/3
+9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/2)
