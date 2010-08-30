@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 40"
 title: "Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/176073/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/176074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31475"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ décrète ce qui suit :
 Chapitre I(22) Traitements
 Art. 1 (33) Principe
 1 Les traitements des magistrats du pouvoir judiciaire (ci-après : magistrats) sont déterminés selon l’échelle prévue à l’article 2 de la loi concernant le traitement et les diverses
-prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : loi sur les traitements).
+prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers (36), du 21 décembre 1973 (ci-après : la loi sur les traitements).
 2 Ils sont adaptés conformément aux dispositions prévues par l’article 14 de la loi sur les traitements.
 3 Les articles 10 et 12 de la loi sur les traitements sont également applicables aux magistrats.
 Art. 2 (25) Traitements
@@ -144,7 +144,8 @@ Lorsqu’un événement assuré engage la responsabilité d’un tiers, le membr
 droits à la caisse de prévoyance, à concurrence de ses prestations.
 Art. 15(26) Indemnité en cas de non-réélection ou de suppression de charge
 1 Le magistrat dont le mandat n’est pas renouvelé, bien qu’il ait fait acte de candidature, ou dont la charge est supprimée, a droit, s’il ne bénéficie pas d’une pension, à une indemnité
-calculée selon l’article 23 de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997.(31)
+calculée selon l’article 23 de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(36), du 4 décembre
+1997.(31)
 2 En cas de réélection, le magistrat qui a touché l’indemnité mentionnée à l’alinéa 1 doit la rembourser, avec intérêts composés à 4,5% l’an, s’il entend bénéficier d’une pension calculée
 sur la totalité de ses années de magistrature.(28)
 Art. 16(26) Prestation de libre-passage
@@ -170,8 +171,8 @@ réservataires éventuels sont sauvegardés ou que ceux-ci renoncent à les fair
 reste acquis à la caisse de prévoyance.(28)
 8 Lorsqu’un magistrat pensionné décède, un capital est dû dans les mêmes conditions que pour le magistrat actif; toutefois, les aréages de pensions versés jusqu’au moment du décès
 sont déduits du capital. Le solde éventuel est soumis aux dispositions des alinéas 3 à 7.(28)
-Art. 17(26) Dispositions communes
 
+Art. 17(26) Dispositions communes
 1 Dans le calcul des pensions de retraite ou d’invalidité prévues par la présente loi, les années de magistrature sont comptées à partir de la date d’entrée en fonction, une année
 entamée étant comptée pour une année entière.
 2 Les pensions et indemnités doivent être au moins équivalentes aux prestations prévues par la loi fédérale. L’administration de la caisse de prévoyance tient compte des avoirs de
@@ -182,8 +183,7 @@ le plus élevé, pondéré par le taux moyen d’activité, la pension allouée 
 survivant, le taux-limite ci-dessus est ramené à 50%. Les dispositions de la loi fédérale sur la surindemnisation et la coordination avec d’autres assurances sociales, sont en outre
 applicables. (37)
 4 Les pensions sont payables par mensualités, la première fois à la fin du mois qui suit l’ouverture du droit à la pension.
-5 L’indexation des pensions au coût de la vie suit les règles de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des
-établissements hospitaliers, du 21 décembre 1973.(28)
+5 L’indexation des pensions au coût de la vie suit les règles de la loi sur les traitements. (28)
 Art. 18(26) Dispositions transitoires
 Disposition du 14 septembre 1989 (33)
 
@@ -288,6 +288,10 @@ Entrée en vigueur
 31.07.1999
 
 17.11.2000
+14.11.2002
+29.08.2003
+24.01.2008
+13.11.2008
 
 01.01.2001
 01.06.2002
@@ -295,6 +299,10 @@ Entrée en vigueur
 01.01.2003
 01.07.2008
 01.01.2009
+
+31.08.2010
+
+31.08.2010
 
 Modifications :
 1. n.t. : 1/7°
@@ -338,8 +346,4 @@ n. : 2/3; n.t. : 2/1b, 2/2; a. : 2/1c, 3
 34. n.t. : 12 (note), 12/1 phr. 1, 12/1a, 12/2, 12/3, 12/4, 12/5, 13/5, 16A/1, 17/3
 35. n. : 18/5, 18/6, 18/7;
 n.t. : 2/1a, 4/1, 9/2, 16/1, 16A/2
-
-14.11.2002
-29.08.2003
-24.01.2008
-13.11.2008
+36. n.t. : rectification selon 7C/1, B 2 05 (1/1, 15/1)
