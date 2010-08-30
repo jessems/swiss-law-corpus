@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 38"
 title: "Loi instituant une commission consultative de la diversité biologique"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/178308/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/178309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31691"
 format: "pdf"
 ---
@@ -47,12 +47,12 @@ d) toute autre mesure de sa compétence, par l’effet d’une loi ou d’un rè
 4 Elle est informée quant à l’utilisation du fonds de compensation en faveur de la faune et du fonds forestier cantonal.
 Art. 4 Composition et présidence
 1 Le Conseil d’Etat désigne le président de la commission.
-2 Les membres de la commission sont nommés pour une période de 4 ans, au début de chaque législature, à raison d’un représentant par parti siégeant au Grand Conseil et désigné
-par lui et de 15 représentants nommés par le Conseil d’Etat.
+2 Les membres de la commission sont nommés à raison d’un représentant par parti siégeant au Grand Conseil et désigné par lui et de 13 représentants nommés par le Conseil d’Etat,
+l’effectif total de la commission ne devant en aucun cas dépasser 20 membres.(3)
 3 Les membres nommés par le Conseil d’Etat doivent comprendre :
 a) 3 représentants des milieux de protection de la nature, dont un membre de la commission constitutionnelle de la faune;
-b) 3 spécialistes de la flore, de la faune, ainsi que des sites et biotopes;
-c) 3 représentants des milieux agricoles;
+b) au maximum 3 spécialistes de la flore, de la faune, ainsi que des sites etbiotopes; (3)
+c) au maximum 3 représentants des milieux agricoles; (3)
 d) 1 représentant de l’Association des communes genevoises;
 e) 1 représentant des milieux cynégétiques;
 f) 1 représentant des milieux de protection des animaux, membre de la commission constitutionnelle de la faune;
@@ -109,10 +109,13 @@ Entrée en vigueur
 
 30.05.2006
 11.11.2008
+02.07.2010
 
 30.05.2006
 11.11.2008
+31.08.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (5)
 2. n.t. : rectification selon 7C/1, B 2 05 (5/3)
+3. n.t. : 4/2, 4/3b, 4/3c
