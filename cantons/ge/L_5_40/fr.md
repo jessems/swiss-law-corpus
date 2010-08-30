@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 40"
 title: "Loi sur l’exercice des professions d’architecte et d’ingénieur"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/170700/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/170701/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30974"
 format: "pdf"
 ---
@@ -103,11 +103,7 @@ Art. 11 Mission
 a) donner son préavis sur la réalisation des conditions d’inscription et de radiation au tableau;
 b) sanctionner les violations de la présente loi, les manquements aux usages professionnels et les actes de concurrence déloyale; (4)
 c) proposer au Conseil d’Etat la radiation du tableau pour une durée supérieure à 2 ans ou à titre définitif. (4)
-Art. 12 Récusation
-1 Les membres de la chambre et leurs suppléants doivent se récuser spontanément ou être récusés si leurs relations avec l’une des parties sont de nature à compromettre leur
-impartialité.
-2 La demande de récusation est adressée au président de la chambre, qui statue et désigne, le cas échéant, un suppléant. En cas de nécessité, ce dernier peut être choisi en dehors
-des membres titulaires et suppléants. La demande de récusation du président est adressée au Conseil d’Etat, qui statue.
+Art. 12(8)
 Art. 13 Pouvoir disciplinaire
 1 La chambre peut :
 a) prononcer un avertissement;
@@ -171,10 +167,12 @@ Entrée en vigueur
 28.04.1994
 11.06.1999
 28.02.2006
+02.07.2010
 
 25.06.1994
 01.01.2000
 28.02.2006
+31.08.2010
 
 Modifications :
 1. n.t. : 15
@@ -188,3 +186,4 @@ a. : 4/1d (d. : 4/1e >> 4/1d),
 5. n.t. : dénomination du département (3/4)
 6. a. : 15
 7. n.t. : rectification selon 7C/1, B 2 05 (3)
+8. a. : 12
