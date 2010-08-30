@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2010-08-05"
-source: "https://www.lexfind.ch/tolv/172503/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/172504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -402,9 +402,9 @@ semaines de vacances.
 
 Chapitre VII Traitement
 Art. 35 Principe
-1 Le traitement des membres du corps enseignant est fixé conformément à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des
-établissements hospitaliers, du 21 décembre 1973, et à son règlement d’application, du 17 octobre 1979, sous réserve des dispositions du présent chapitre.
+1 Le traitement des membres du corps enseignant est fixé conformément à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du
 
+pouvoir judiciaire et des établissements hospitaliers(23), du 21 décembre 1973, et à son règlement d’application, du 17 octobre 1979, sous réserve des dispositions du présent chapitre.
 2 Le membre du corps enseignant a droit à son traitement dès le jour où il occupe sa fonction et jusqu’au jour où il cesse de l’occuper, pour cause de démission ou de toute autre cause
 dans les limites des dispositions relatives aux congés, aux vacances, aux absences pour maladie, accident, maternité ouservice obligatoire.
 Art. 36 Traitement initial – principes
@@ -483,8 +483,8 @@ Classe de traitement différente – coulissement
 
 2 Sous réserve des alinéas 3 et 4 ci-dessous, l’intéressée ou l’intéressé, qui a été préalablement engagé dans une classe de traitement différente, bénéficie du coulissement dans la
 nouvelle classe de traitement selon les dispositions des articles 8, alinéa 4, lettres a à c, et 9 du règlement d’application de la loi concernant le traitement et les diverses prestations
-alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 17 octobre 1979. Le niveau salarial de la titulaire ou du titulaire promu ne peut être inférieur à celui
-découlant des dispositions de l'article 36 du présent règlement.(1)
+alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(23), du 17 octobre 1979. Le niveau salarial de la titulaire ou du titulaire promu ne
+peut être inférieur à celui découlant des dispositions de l'article 36 du présent règlement. (1)
 Limites inférieures et supérieures
 
 3 Le niveau de rémunération ne peut être inférieur à celui correspondant à la classe de traitement position 0, ni supérieur à celui correspondant à la classe de traitement position 22.
@@ -561,8 +561,8 @@ Art. 43 Augmentations annuelles
 1 Les membres du corps enseignant sont mis au bénéfice des augmentations annuelles dès leur engagement. Le traitement minimal correspond à la classe de traitement position 0 de
 l’échelle des traitements, le traitement maximal à la classe de traitement position 22.(14)
 2 Lorsque le traitement initial se situe en dessous de la classe de traitement, le traitement des membres du corps enseignant est coulissé dans sa classe de traitement à l’obtention du
-titre requis pour la fonction.
 
+titre requis pour la fonction.
 Art. 44 Réintégration
 1 Les membres du corps enseignant qui réintègrent l’enseignement après une interruption d’une année au plus se voient octroyer la contre-valeur du nombre d’augmentations annuelles
 acquises au moment de la démission.
@@ -649,9 +649,9 @@ concerné, l'incapacité de remplir les devoirs de service doit être constatée
 médecin de la caisse de prévoyance et le ou les médecins traitants de l'intéressée ou de l'intéressé.(12)
 4 Les statuts de la caisse de prévoyance sont réservés.
 Art. 52(9) Résiliation des rapports de service pour motif fondé
+
 1 La conseillère ou le conseiller d'Etat chargé du département peut, pour motif fondé, résilier les rapports de service d'un membre du corps professoral HES nommé. La décision est
 motivée.(12)
-
 2 La conseillère ou le conseiller d'Etat chargé du département peut, pour motif fondé, résilier les rapports de service d'un membre du corps enseignant non nommé, dans les cas graves,
 avec effet immédiat.
 3 Il y a motif fondé lorsque la continuation des rapports de service n'est plus compatible avec le bon fonctionnement de l'institution, soit notamment en raison de :
@@ -730,9 +730,9 @@ l'instruction publique, du 6 novembre 1940, sont envisagées, une représentante
 d'infraction aux devoirs une mesure d'éloignement ou une résiliation pour motif fondé au sens de l'article 129A de la loi sur l’instruction publique, du 6 novembre 1940, sont envisagées
 à titre exceptionnel.
 4 La convocation précise la nature, le motif de l’entretien et les personnes présentes pour l'employeur. Elle rappelle le droit de se faire accompagner.
+
 5 A la demande d'un des participants, un compte rendu d'entretien est établi. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le membre du
 personnel enseignant dans le délai imparti.
-
 Art. 64 Résiliation en temps inopportun
 1 Les articles 336c et 336d du code des obligations sont applicables par analogie, sous réserve de l’alinéa 2.
 2 Après l’accouchement, le délai de protection de la mère est de 20 semaines. Le fait d’être enceinte au moment de l’échéance d’un contrat n’empêche pas le renouvellement de ce
@@ -814,7 +814,6 @@ Non-renouvellement
 
 2 Le non-renouvellement de l’engagement n’est cependant possible que dans les cas suivants :
 a) s’il résulte de l’engagement d’une ou d’un professeur HES, d’une ou d’un chargé de cours HES ou d'une ou d'un chargé d'enseignement HES nommé; (1)
-
 b) si les prestations sont jugées insuffisantes; (9)
 c) en cas de suppression de possibilités d’enseignement;
 d) en cas de refus de suivre la formation didactique exigée ou si l’intéressée ou l'intéressé ne la réussit pas; (1)
@@ -874,8 +873,8 @@ par année passée au service de l'Etat ou de l'établissement, une année entam
 nombre de mois restant à courir jusqu'à l'âge légal de retraite du fonctionnaire.
 6 Le délai de résiliation est de 4 mois pour la fin d'un mois.
 7 Aucune indemnité n'est due en cas de transfert du fonctionnaire dans une corporation publique genevoise, un établissement public genevois, une fondation de droit public genevoise
-ou toute autre entité qui se réfère, pour son personnel, à la présente loi ou à la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux,
-du 4 décembre 1997.
+ou toute autre entité qui se réfère, pour son personnel, à la présente loi ou à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des
+établissements publics médicaux (23), du 4 décembre 1997.
 8 Les statuts de la caisse de prévoyance sont réservés.
 
 Chapitre II Professeure ou professeur HES
@@ -899,8 +898,8 @@ Art. 85 Autres caractéristiques liées à la fonction
 1 La ou le professeur HES exerce son activité principale dans une école genevoise HES.
 2 Il est rattaché, sur le plan administratif, à une école genevoise HES.
 3 La ou le professeur HES n’est en principe pas remplacé, sauf exception en cas d’absence de longue durée.
-Art. 85A(1) Responsable de filière
 
+Art. 85A(1) Responsable de filière
 1 Sur mandat, la professeure ou le professeur HES assure en outre l'une des charges suivantes décrites dans un cahier des charges :
 a) responsable de filière ou d'unité d'enseignement et de recherche;
 b) responsable de la coordination de la recherche;
@@ -980,6 +979,7 @@ honoraire.
 par une professeure ou un professeur HES de l’école.
 4 La directrice ou le directeur d’école, d’entente avec la direction générale de la Haute Ecole de Genève, peut autoriser, à titre exceptionnel, les professeures et professeurs HES
 honoraires à poursuivre des travaux de recherche d'envergure selon des modalités définies d'entente entre la direction de l’école, le corps professoral de l’unité de recherche concernée
+
 et la professeure ou le professeur HES honoraire.
 5 Les professeures et professeurs HES honoraires ne peuvent recevoir de traitement sous aucune forme.
 
@@ -1059,9 +1059,9 @@ Art. 100 Responsabilités
 3 Il participe à des activités d’enseignement dans son domaine de spécialisation, en particulier pour les cours et études postgrades.
 Art. 101 Autres caractéristiques liées à la fonction
 1 L’adjointe ou l’adjoint scientifique HES est un professionnel ou un artiste expérimenté qui s’est spécialisé dans un domaine particulier, en principe par le biais de cours ou études
+
 postgrades.(1)
 2 Son engagement est lié à un projet, financé ou non par un tiers, de recherche appliquée, de recherche fondamentale ou d’expérimentation.
-
 3 La durée de son engagement, ainsi que le taux d’activité, sont déterminés par la nature et l’étendue du projet. En principe, elle ne dépasse pas trois ans. Dans des cas exceptionnels,
 et lorsque les besoins de l’école l’exigent, l’engagement peut être renouvelé pour une deuxième période de trois ans au plus. Un congé maternité ou un congé parental d’une année au
 maximum peut, le cas échéant, être déduit de la durée maximale du mandat.
@@ -1137,8 +1137,8 @@ qui veillent, de manière concertée, à une représentation équitable des éco
 4 La commission paritaire se réunit au moins une fois par trimestre sur convocation de la présidente ou du président ou en tout temps sur demande de la moitié de ses membres.
 
 Titre V Dispositions finales et transitoires
-Art. 106 (2) Dispositions transitoires
 
+Art. 106 (2) Dispositions transitoires
 1 Dans les écoles genevoises de la HES-SO et à l'école supérieure des beaux-arts, la phase transitoire de mise en application s'étend du 1 er octobre 2001 au 30 septembre 2006.
 2 Dans les écoles genevoises de la HES-S2, la phase transitoire de mise en application s'étend du 1 er janvier 2005 au 31 décembre 2009.
 3 Le membre du personnel enseignant de la fondation de l'Institut d'études sociales ou de la fondation de l'école de soins infirmiers et de sages-femmes « Le Bon Secours » qui n'est
@@ -1232,6 +1232,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 20. n. : 19A
 21. n.t. : 104/1
 22. a. : 38
+23. n.t. : rectification selon 7C/1, B 2 05 (35/1, 39/2, 83/7)
 
 22.10.2003 30.10.2003
 
@@ -1258,6 +1259,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 26.05.2010
 28.07.2010
 28.07.2010
+31.08.2010
 
 01.01.2009
 09.04.2009
@@ -1268,3 +1270,4 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 03.06.2010
 01.03.2010
 05.08.2010
+31.08.2010
