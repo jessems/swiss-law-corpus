@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177632/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/177633/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 22 décembre 1993
 (Entrée en vigueur : 1 er janvier 1994)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur le tourisme, du 24 juin 1993 (ci-après : la loi)
 arrête :
 
@@ -47,8 +47,8 @@ La Fondation pour le tourisme est autorisée à constituer une réserve, d'un mo
 à caractère international contribuant au rayonnement de Genève.
 
 Chapitre II Office du tourisme
-Art. 6 (11) « Genève tourisme et Bureau des congrès »
-1 « Genève tourisme et Bureau des congrès » communique à la Fondation au plus tard le 30 juin ses comptes et son rapport d'activité, et au plus tard le 31 octobre son budget dûment
+Art. 6 (11) Genève Tourisme & Bureau des congrès (13)
+1 Genève Tourisme & Bureau des congrès (13) communique à la Fondation au plus tard le 30 juin ses comptes et son rapport d'activité, et au plus tard le 31 octobre son budget dûment
 motivé pour l'année suivante.
 2 Le Conseil de fondation arrête sur la base de ces documents le montant des fonds nécessaires au fonctionnement de l'association, et lui transfère ce montant conformément aux
 principes retenus à l'article 33 de la loi.
@@ -571,6 +571,8 @@ n.t. : 1, 6, 9, 10, titre IV, 12 (note), 12/1, 12/2, chap. IV du titre IV, 24/1,
 a. : 2, chap. II du titre IV, chap. III du titre IV, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24/2, 24/3 ( d. : 24/4 >> 24/2), 25, 36A
 12. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 18.05.2010
+13. n.t. : rectification selon 7C/1, B 2 05 (6 (note), 6/1)
+31.08.2010
 
 18.06.1994
 
@@ -588,3 +590,4 @@ Modifications :
 01.01.2007
 
 18.05.2010
+31.08.2010
