@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30"
 title: "Loi sur l'université"
 lang: "fr"
-version: "2009-03-17"
-source: "https://www.lexfind.ch/tolv/169692/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/169693/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30877"
 format: "pdf"
 ---
@@ -70,11 +70,11 @@ Art. 11 Représentation
 L’expression des vues et intérêts des membres de la communauté universitaire s’effectue notamment par des représentantes et représentants élus au scrutin direct ou indirect.
 Art. 12 Personnel
 1 Le corps professoral et le corps des collaboratrices et collaborateurs de l’enseignement et de la recherche sont soumis aux dispositions de la loi sur l’instruction publique, du 6
-novembre 1940, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973.
-Pour le surplus, les prescriptions nécessaires concernant leur statut sont fixées dans le règlement sur le personnel.
-2 Le corps du personnel administratif et technique est soumis aux dispositions de la loi générale relative au personnel de l’administration cantonale et des établissements publics
-médicaux, du 4 décembre 1997, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21
-décembre 1973.
+novembre 1940, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(1),
+du 21 décembre 1973. Pour le surplus, les prescriptions nécessaires concernant leur statut sont fixées dans le règlement sur le personnel.
+2 Le corps du personnel administratif et technique est soumis aux dispositions de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des
+établissements publics médicaux(1), du 4 décembre 1997, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir
+judiciaire et des établissements hospitaliers(1), du 21 décembre 1973.
 3 Le rapport d’emploi des personnes engagées au sein de l’université pour exercer des activités temporaires est soumis au droit privé lorsque ces dernières sont liées à des fonds
 extérieurs, publics ou privés; l’université favorise leur engagement prioritaire au titre des alinéas 1 ou 2.
 4 Les membres du personnel disposent d’un cahier des charges établi préalablement et revu régulièrement avec leur collaboration; les postes et leurs titulaires font l’objet d’évaluations
@@ -83,9 +83,9 @@ régulières.
 Art. 13 Règlement sur le personnel
 1 L’université est l’employeur de son personnel.
 2 Pour ce qui a trait au personnel de l’université, les compétences qui appartiennent au Conseil d’Etat, respectivement à l’office du personnel, à teneur de la loi sur l’instruction publique,
-du 6 novembre 1940, de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et de la loi concernant le
-traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973, sont déléguées aux organes de l’université
-selon les modalités définies par le règlement sur le personnel de l’université approuvé par le Conseil d’Etat.
+du 6 novembre 1940, de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (1), du 4 décembre 1997, et de
+la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(1), du 21 décembre 1973,
+sont déléguées aux organes de l’université selon les modalités définies par le règlement sur le personnel de l’université approuvé par le Conseil d’Etat.
 3 Sauf dérogation prévue par le règlement sur le personnel de l’université, la procédure d’engagement de celui-ci s’ouvre par une inscription publique. Pour les postes renouvelables du
 corps professoral et du corps des collaboratrices et collaborateurs de l’enseignement et de la recherche, à qualifications équivalentes, la préférence est donnée à la personne qui
 appartient au sexe sous-représenté.
@@ -93,8 +93,8 @@ appartient au sexe sous-représenté.
 rachat de caisse de pension ou dépasser l’âge de la retraite ou le montant maximum du traitement pour la fonction afin de s’assurer ou de conserver la collaboration d’une professeure
 éminente ou d’un professeur éminent.
 Art. 14 Activités accessoires
-1 Les activités accessoires de membres du personnel doivent être compatibles avec leurs fonctions et les règles d’éthique et de déontologie de l’université.
 
+1 Les activités accessoires de membres du personnel doivent être compatibles avec leurs fonctions et les règles d’éthique et de déontologie de l’université.
 2 Les membres du personnel tiennent à disposition de l’université toutes informations pertinentes sur leurs activités accessoires; celles-ci sont annoncées et soumises à l’autorisation
 de l’université qui peut prévoir une rétrocession sur les revenus qu’elles procurent. Elles sont rendues publiques par l’université.
 3 Les frais encourus par l’université pour l’utilisation de ses ressources dans l’exercice d’une activité accessoire doivent lui être remboursés.
@@ -270,8 +270,8 @@ Art. 32 Attributions
 de la politique universitaire et le fonctionnement de l’université.
 2 L’assemblée de l’université :
 a) désigne la rectrice ou le recteur proposé à la nomination par le Conseil d’Etat;
-b) peut proposer au Conseil d’Etat, 12 mois au moins avant son échéance, le renouvellement du mandat de la rectrice ou du recteur.
 
+b) peut proposer au Conseil d’Etat, 12 mois au moins avant son échéance, le renouvellement du mandat de la rectrice ou du recteur.
 3 Sur proposition du rectorat, l’assemblée de l’université :
 a) adopte le statut, en vue de l’approbation du Conseil d’Etat;
 b) donne son préavis sur le plan stratégique à long terme avant son adoption par le rectorat;
@@ -349,19 +349,19 @@ et/ou de recherche.
 Art. 38 Médecine
 1 L’unité principale d’enseignement et de recherche dans le domaine de la médecine fait l’objet de dispositions particulières. Elles sont arrêtées par un règlement du Conseil d’Etat sur
 proposition du rectorat et des Hôpitaux universitaires de Genève.
-2 La loi sur l’instruction publique, du 6 novembre 1940, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements
-hospitaliers, du 21 décembre 1973, ainsi que le règlement sur le personnel sont applicables aux membres du corps professoral et aux membres du corps des collaboratrices et
-collaborateurs de l’enseignement et de la recherche qui exercent également des fonctions aux Hôpitaux universitaires de Genève, pour ce qui a trait à l’exercice de leurs fonctions à
-l’université de Genève.
-3 La loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et la loi concernant le traitement et les diverses
-prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973, sont applicables aux membres du corps du personnel administratif et
-technique qui exercent également des fonctions aux Hôpitaux universitaires de Genève, pour ce qui a trait à l’exercice de leurs fonctions à l’université de Genève.
+2 La loi sur l’instruction publique, du 6 novembre 1940, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et
+des établissements hospitaliers (1), du 21 décembre 1973, ainsi que le règlement sur le personnel sont applicables aux membres du corps professoral et aux membres du corps des
+collaboratrices et collaborateurs de l’enseignement et de la recherche qui exercent également des fonctions aux Hôpitaux universitaires de Genève, pour ce qui a trait à l’exercice de
+leurs fonctions à l’Université de Genève.
+3 La loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (1), du 4 décembre 1997, et la loi concernant le
+traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(1), du 21 décembre 1973, sont applicables
+aux membres du corps du personnel administratif et technique qui exercent également des fonctions aux Hôpitaux universitaires de Genève, pour ce qui a trait à l’exercice de leurs
+fonctions à l’Université de Genève.
 Art. 39 Faculté autonome de théologie protestante
 La loi concernant la fondation de la faculté autonome de théologie protestante, du 2 novembre 1927, est réservée.
 
 Section 8 Compétences réservées au Conseil d’Etat
 Art. 40 Attributions
-
 1 Le Conseil d’Etat nomme :
 a) la rectrice ou le recteur;
 b) les membres du conseil d’orientation stratégique;
@@ -427,10 +427,18 @@ C 1 30
 
 L sur l’université
 
-Modification : néant
-
-Date d'adoption
 13.06.2008
 
-Entrée en vigueur
+Date d'adoption
+
 17.03.2009
+
+Entrée en vigueur
+
+1. n.t. : rectification selon 7C/1, B 2 05 (12/1, 12/2, 13/2, 38/2, 38/3)
+
+31.08.2010
+
+31.08.2010
+
+Modifications :
