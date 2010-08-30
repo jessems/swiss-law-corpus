@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50"
 title: "Loi sur la viticulture"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/178320/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/178321/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31692"
 format: "pdf"
 ---
@@ -51,8 +51,8 @@ b) pour la production non vineuse : de s’assurer que le raisin provenant de su
 Art. 5 (1)
 Art. 6 Compétences de l’Interprofession
 1 L’Interprofession est un organe consultatif de droit privé, habilité à formuler des propositions.
-2 Le Conseil d’Etat peut lui confier des tâches spécifiques en matière de viticulture. Lorsque tel est le cas, les représentants de l’Interprofession sont soumis à la loi concernant les
-membres des commissions officielles, du 24 septembre 1965.
+2 Le Conseil d’Etat peut lui confier des tâches spécifiques en matière de viticulture. Lorsque tel est le cas, les représentants de l'Interprofession sont soumis à la loi sur les
+commissions officielles, du 18 septembre 2009. (4)
 Art. 7 Définitions
 1 On entend par vigne toute surface, au sens de l’article 1 de l’ordonnance fédérale sur la viticulture, du 7 décembre 1998 (ci-après : l’ordonnance fédérale), destinée à la production de
 raisins, à des fins vinicoles ou non vinicoles.
@@ -212,9 +212,11 @@ Entrée en vigueur
 
 17.11.2006
 11.11.2008
+02.07.2010
 
 27.01.2007
 11.11.2008
+31.08.2010
 
 Modifications :
 1. n. : 3/e;
@@ -222,3 +224,4 @@ n.t. : 2/1, 23/1, 24/1, 25, 27;
 a. : 5
 2. n.t. : 32/3; a. : 33/2
 3. n.t. : rectification selon 7C/1, B 2 05 (3/d)
+4. n.t. : 6/2
