@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 30"
 title: "Loi concernant l’adaptation au coût de la vie des pensions servies aux retraités et pensionnés de l’Etat, des établissements hospitaliers et des caisses de prévoyance"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/170839/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/170840/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30987"
 format: "pdf"
 ---
@@ -27,16 +27,16 @@ décrète ce qui suit :
 Chapitre I Principe
 Art. 1 Champ d’application
 La présente loi s’applique aux retraités, pensionnés et ayants droit (ci-après : pensionnés) :
-a) de l’Etat (y compris les anciens ouvriers du département des constructions et des technologies de l’information); (3)
+a) de l’Etat (y compris les anciens ouvriers du département des constructions et des technologies de l’information (3));
 b) de la caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de l’administration du canton de Genève (CIA);
 c) de la caisse de prévoyance des fonctionnaires de police et de la prison (CP);
 d) de la caisse de prévoyance du personnel des établissements hospitaliers du canton de Genève (CEH);
-e) des établissements dépendant de l’assistance médicale (hôpital cantonal universitaire, institutions universitaires de gériatrie, hôpital de Loëx, cliniques genevoises de Jolimont
-et de Montana, institutions universitaires de psychiatrie).(1)
+e) des établissements dépendant de l’assistance médicale (Hôpitaux universitaires de Genève, institutions universitaires de gériatrie, hôpital de Loëx, cliniques genevoises de
+Joli-Mont et de Montana, institutions universitaires de psychiatrie).(1)
 Art. 2 Adaptation au coût de la vie
 Les prestations versées aux pensionnés sont indexées au coût de la vie selon des règles identiques à celles qui sont prévues par l’article 14 de la loi concernant le traitement et les
-diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers et en tenant compte des prestations de l’assurance fédérale vieillesse et survivants
-(AVS).
+diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(5), du 21 décembre 1973, et en tenant compte des prestations
+de l’assurance fédérale vieillesse et survivants (AVS).
 
 Chapitre II Pension complémentaire
 Art. 3 Pension complémentaire
@@ -75,7 +75,8 @@ Catégories Pourcentage de la pension de base
 
 Montant fixe
 
-Maximum (sur pension de base)
+Maximum (sur
+pension de base)
 
 1
 
@@ -174,7 +175,8 @@ Catégories Pourcentage de la pension de base
 
 Montant fixe
 
-Maximum (sur pension de base)
+Maximum (sur
+pension de base)
 
 1
 
@@ -269,7 +271,10 @@ moins 36% de la pension de base, jusqu’à 13 333,35 F
 c) Bénéficiaires de pensions d’orphelin
 Catégories
 
-Pourcentage de la pension de base Montant fixe Maximum (sur pension de base)
+Pourcentage de la pension de base Montant fixe
+
+Maximum (sur
+pension de base)
 
 Jusqu’à la 6 e
 
@@ -337,8 +342,8 @@ e) en raison de circonstances particulières, il y a lieu de compléter les pres
 Chapitre IV Dispositions finales et transitoires
 Art. 14 Clause abrogatoire
 La loi accordant des allocations de vie chère aux retraités et pensionnés, du 30 mars 1963, est abrogée.
-Art. 15 Entrée en vigueur
 
+Art. 15 Entrée en vigueur
 La présente loi entre en vigueur le 1 er janvier 1978.
 
 RSG
@@ -364,14 +369,17 @@ vigueur
 28.04.1994
 28.02.2006
 24.01.2008
+31.08.2010
 
 12.01.1991
 25.06.1994
 28.02.2006
 01.07.2008
+31.08.2010
 
 Modifications :
 1. n.t. : 1/e
 2. n.t. : dénomination du département (1/a)
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
 4. n.t. : 5/2b phr. 1
+5. n.t. : rectification selon 7C/1, B 2 05 (2)
