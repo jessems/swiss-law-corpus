@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60"
 title: "Loi sur le tourisme"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/176442/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/176443/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31512"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ c) à soutenir l’économie par le développement du tourisme.
 Art. 2 Organismes en charge du tourisme
 Les organismes en charge du tourisme sont :
 a) la Fondation pour le tourisme (ci-après : la fondation);
-b) Genève Tourisme.(5)
+b) Genève Tourisme & Bureau des congrès (9).(5)
 
 Chapitre II Fondation pour le tourisme
 Art. 3 Principes
@@ -47,29 +47,30 @@ Art. 4 Tâches
 1 La fondation a notamment pour tâches de :
 a) recevoir et gérer le produit des taxes de séjour et de tourisme après déduction des frais de perception, ainsi que les subventions des collectivités publiques;
 b) recevoir et gérer tous les dons, legs ou autres contributions volontaires;
-c) conclure avec Genève Tourisme un contrat de prestations précisant les tâches et les objectifs à réaliser, ainsi que les droits et obligations de chacune des parties; lui attribuer,
-sur cette base, les fonds nécessaires à son activité après examen et approbation du concept touristique, de son budget et de ses résultats.(5)
-d) décider, après consultation de Genève Tourisme, de l’octroi d’une aide financière à des projets privés ou publics en faveur du développement du tourisme. (5)
-2 Les décisions de la fondation prises en application de l’alinéa 1, lettres c et d sont définitives. (3)
+c) conclure avec Genève Tourisme & Bureau des congrès (9) un contrat de prestations précisant les tâches et les objectifs à réaliser, ainsi que les droits et obligations de chacune
+des parties; lui attribuer, sur cette base, les fonds nécessaires à son activité après examen et approbation du concept touristique, de son budget et de ses résultats. (5)
+d) décider, après consultation de Genève Tourisme & Bureau des congrès (9), de l’octroi d’une aide financière à des projets privés ou publics en faveur du développement du
+tourisme.(5)
+2 Les décisions de la fondation prises en application de l’alinéa 1, lettres c et d, sont définitives. (3)
 Art. 5 Ressources
 1 Les ressources gérées par la fondation sont constituées par :
 a) les subventions de l’Etat, de la Ville de Genève et des autres communes concernées;
 b) le produit de la taxe de séjour;
 c) le produit des taxes de tourisme;
 d) les dons, legs, contributions volontaires et autres ressources propres.
-2 Ces différentes ressources sont en priorité affectées au financement des tâches de Genève Tourisme. (5)
+2 Ces différentes ressources sont en priorité affectées au financement des tâches de Genève Tourisme & Bureau des congrès (9).(5)
 
-Chapitre III Genève Tourisme(5)
+Chapitre III Genève Tourisme & Bureau des congrès(9)
 Art. 6 (5) Principes
-1 Genève Tourisme est une association au sens des articles 60 à 79 du code civil suisse. Elle est déclarée d’utilité publique.
+1 Genève Tourisme & Bureau des congrès (9) est une association au sens des articles 60 à 79 du code civil suisse. Elle est déclarée d’utilité publique.
 2 Ses statuts sont soumis à l’approbation du Conseil d’Etat.
-3 Genève Tourisme soumet chaque année à l'approbation de la fondation son budget, ses comptes et son rapport d'activité, sous la forme prévue par le contrat de prestations conclu
-avec cette dernière. Genève Tourisme est soumis au contrôle de l’Inspection cantonale des finances (ICF).
-4 Indépendamment des revenus que Genève Tourisme se constitue par sa propre activité, elle reçoit de la fondation les fonds nécessaires à l’exécution de ses tâches, conformément
-au contrat de prestations visé à l’article 4, alinéa 1, lettre c.
-5 Genève Tourisme veille à une utilisation rationnelle et efficace des ressources mises à sa disposition.
+3 Genève Tourisme & Bureau des congrès (9) soumet chaque année à l'approbation de la fondation son budget, ses comptes et son rapport d'activité, sous la forme prévue par le
+contrat de prestations conclu avec cette dernière. Genève Tourisme & Bureau des congrès (9) est soumise au contrôle de l’inspection cantonale des finances (ICF).
+4 Indépendamment des revenus que Genève Tourisme & Bureau des congrès (9) se constitue par sa propre activité, elle reçoit de la fondation les fonds nécessaires à l’exécution de ses
+tâches, conformément au contrat de prestations visé à l’article 4, alinéa 1, lettre c.
+5 Genève Tourisme & Bureau des congrès (9) veille à une utilisation rationnelle et efficace des ressources mises à sa disposition.
 Art. 7 (5) Tâches
-1 Genève Tourisme est chargée de promouvoir et développer le tourisme pour Genève.
+1 Genève Tourisme & Bureau des congrès (9) est chargée de promouvoir et développer le tourisme pour Genève.
 2 A cet effet, elle a notamment pour tâche :
 a) de proposer à la fondation le concept touristique de Genève, de l’appliquer et de l’actualiser si nécessaire;
 b) d’assurer l’accueil, l’information et l’assistance touristiques;
@@ -78,7 +79,7 @@ d) d’encourager et coordonner toutes les actions de développement et de promo
 e) de mettre en œuvre une politique active de promotion touristique de Genève, en Suisse et à l'étranger;
 f) de veiller au développement coordonné des activités et de la promotion touristique à l’échelle régionale, nationale et internationale;
 g) de donner son préavis à la fondation sur l’octroi d’une aide financière à des projets privés ou publics en faveur du développement du tourisme.
-3 Genève Tourisme tient compte, dans l'accomplissement de ses tâches, des exigences liées au développement durable. (5)
+3 Genève Tourisme & Bureau des congrès (9) tient compte, dans l'accomplissement de ses tâches, des exigences liées au développement durable. (5)
 
 Titre II Taxe de séjour
 Art. 8 Principe
@@ -92,9 +93,9 @@ Art. 10 Exonération
 Sont exonérés de cette taxe :
 a) les personnes qui ont leur domicile fiscal dans le canton au sens de l'article 2 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009; (8)
 b) les personnes incorporées dans l’armée et la protection civile, lorsqu’elles sont en service commandé;
+
 c) les patients et pensionnaires d’hôpitaux, de cliniques, de homes et d’établissements pour personnes âgées ou handicapées;
 d) les personnes qui séjournent de manière durable dans le canton pour y fréquenter un établissement public d’instruction, un institut ou un pensionnat, ou encore pour y faire un
-
 apprentissage.
 Art. 11 Mode de perception
 La taxe de séjour est perçue par personne et par nuitée ou par forfait.
@@ -179,9 +180,9 @@ entre 80 et 130 F
 
 e) 5 étoiles entre 130 et 180 F
 3 Le Conseil d'Etat détermine les modalités de classification des établissements d'hébergement.
+
 4 La taxe annuelle est calculée en multipliant la taxe de base par le nombre de lits de l'établissement concerné.
 Art. 25B(5) Imposition dans le temps
-
 1 La taxe est exigible dès le 1 er janvier pour l'année civile en cours. En cas de nouvelle activité assujettie à la taxe de promotion du tourisme au sens de l'article 25, la taxe est calculée
 au prorata du nombre de mois restant à courir jusqu'à la fin de l'année civile.
 2 En cas de cessation de l'activité en cours d'année civile, l'autorité de perception émet un bordereau calculé au prorata du nombre de mois durant lesquels l'activité a été exercée et, le
@@ -286,10 +287,12 @@ Entrée en vigueur
 17.11.2006
 26.06.2008
 27.09.2009
+31.08.2010
 
 27.01.2007
 01.01.2009
 01.01.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 20/2
@@ -302,3 +305,4 @@ a. : 17/1a, 17/1b, 17/1c, chap. II du titre III 20-21, chap. III du titre III 22
 6. n.t. : 35
 7. n.t. : 32/1, 32/2, 32/3
 8. n.t. : 10/a
+9. n.t. : rectification selon 7C/1, B 2 05 (2/b, 4/1c, 4/1d, 5/2, chap. III du titre I, 6/1, 6/3, 6/4, 6/5, 7/1, 7/3)
