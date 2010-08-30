@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 25"
 title: "Loi sur les prestations cantonales accordées aux chômeurs en fin de droit"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/175118/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/175119/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31388"
 format: "pdf"
 ---
@@ -238,7 +238,8 @@ pièces nécessaires à l’application de la présente loi.
 tous les renseignements et toutes les pièces utiles au contrôle des éléments déterminants.
 Art. 35(4) Secret de fonction
 1 Les membres du personnel chargés d’appliquer la présente loi sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs
-fonctions dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
+fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(10), du 5 octobre 2001, ne leur permet pas de les
+communiquer à autrui.
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 Les membres du personnel chargés d’appliquer la présente loi qui sont cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des
 informations parvenues à leur connaissance dans l’exercice de leurs fonctions doivent demander sans retard au conseil d’administration de l’Hospice général, par l’intermédiaire de leur
@@ -257,8 +258,8 @@ Art. 37(5) Opposition
 décision, auprès du président du conseil d'administration de l'Hospice général.
 2 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l’autorité auprès de laquelle il peut
 être formé recours.
-Art. 38(5) Recours
 
+Art. 38(5) Recours
 Si l'intéressé ou son représentant légal s'estime lésé par une décision sur opposition du président du conseil d'administration de l'Hospice général, il peut former recours, par écrit et
 dans les trente jours qui suivent la notification de la décision sur opposition, auprès du Tribunal cantonal des assurances sociales.
 Art. 39 Remise
@@ -311,8 +312,10 @@ Entrée en vigueur
 01.07.2008
 
 27.09.2009
+31.08.2010
 
 01.01.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 25/4, 31/1a, 37-38
@@ -325,3 +328,4 @@ Modifications :
 8. n.t. : 3/1, 5/2a, 7/4, 8/1, 18/4, 22/3, 25/3;
 a. : 7/5
 9. n.t. : 7/1 phr. 1, 7/2
+10. n.t. : rectification selon 7C/1, B 2 05 (35/1)
