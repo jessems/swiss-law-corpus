@@ -1,19 +1,22 @@
 ---
 jurisdiction: "GE"
 number: "B 5 15.10"
-title: "Règlement relatif au traitement des chargées et chargés d'enseignement, maîtresses et maîtres en formation de l'enseignement secondaire, et suppléantes et suppléants"
+title: "Règlement relatif au traitement des chargées et chargés d'enseignement, maîtresses et maîtres en formation de l'enseignement secondaire, maîtresses et maîtres stagiaires en responsabilité, suppléantes et suppléants dans l'enseignement primaire, ainsi que suppléantes et suppléants dans l'enseignement secondaire"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171985/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/171987/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31095"
 format: "pdf"
 ---
 
 Règlement relatif au traitement des chargées et
 chargés d'enseignement, maîtresses et maîtres
-en formation de l'enseignement secondaire, et
-suppléantes et suppléants
-(RTrCE)
+en formation de l'enseignement secondaire,
+maîtresses et maîtres stagiaires en
+responsabilité, suppléantes et suppléants dans
+l'enseignement primaire, ainsi que suppléantes et
+suppléants dans l'enseignement secondaire(6)
+(RTrEns)
 
 B 5 15.10
 
@@ -24,8 +27,8 @@ du 26 février 2003
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'accord du 21 juin 1999, entre la Communauté européenne et ses Etats membres, d'une part, et la Confédération suisse, d'autre part, sur la libre circulation des personnes, en
 particulier la directive 89/48/CEE, du 21 décembre 1988;
-vu la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : la loi), en
-particulier son article 25, et son règlement d’application, du 17 octobre 1979;
+vu la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers (7), du 21 décembre
+1973 (ci-après : la loi), en particulier son article 25, et son règlement d’application, du 17 octobre 1979;
 vu la loi sur l'instruction publique, du 6 novembre 1940, en particulier ses articles 134, 135, 135A, 153, 154 et 156,
 arrête :
 
@@ -80,8 +83,8 @@ Classe de fonction différente – coulissement
 
 2 Sous réserve des alinéas 3 et 4 du présent article, l'intéressé qui a été préalablement engagé dans une classe de fonction différente bénéficie du coulissement dans la nouvelle classe
 de fonction selon les dispositions des articles 8, alinéa 4, lettres a à c, et 9 du règlement d'application de la loi concernant le traitement et les diverses prestations alloués aux membres
-du personnel de l'Etat et des établissements hospitaliers, du 17 octobre 1979. Le niveau salarial du titulaire promu ne peut être inférieur à celui découlant des dispositions des articles 2
-ou 4 du présent règlement.(1)
+du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(7), du 17 octobre 1979. Le niveau salarial du titulaire promu ne peut être inférieur à celui découlant des
+dispositions des articles 2 ou 4 du présent règlement. (1)
 Limites inférieures et supérieures
 
 3 Le niveau de rémunération ne peut être inférieur à celui correspondant à la classe de fonction, position 0, ni supérieur à celui correspondant à la classe de fonction, position 22. Les
@@ -100,19 +103,21 @@ Art. 7 Analyse des prestations durant la période probatoire
 laquelle l’enseignant est rattaché au plan administratif.
 2 Demeure réservé l’avis de non-renouvellement selon les dispositions du statut des membres du corps enseignant.
 Art. 8 Augmentations annuelles
+
 1 Les maîtresses et maîtres sont mis au bénéfice des augmentations annuelles prévues dans la loi dès leur engagement. Le traitement minimal correspond à la classe de fonction
 position 0 de l’échelle des traitements, le traitement maximal à la classe de fonction, position 12, sous réserve des augmentations dites « supplémentaires ».
 2 Lorsque le traitement initial se situe en dessous de la classe de fonction, le traitement de la maîtresse ou du maître est coulissé dans sa classe de fonction à l'obtention du titre requis
 pour l'enseignement.
 
 Chapitre II Enseignement primaire
-Art. 9 Catégories de maîtresses et maîtres non-nommés
+Art. 9 (6) Catégories de maîtresses et maîtres non-nommés
 Les différentes catégories de maîtresses et maîtres sont les suivantes :
 a) chargées et chargés d'enseignement au bénéfice de la licence en sciences de l'éducation, mention « enseignement » de la faculté de psychologie et de sciences de l'éducation
-de l'Université de Genève ou d'un titre jugé équivalent, notamment le brevet genevois d'aptitude à l'enseignement primaire décerné jusqu'en 1995, ou le diplôme d'enseignement
-d'un autre canton reconnu conformément à l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février 1993;
-b) suppléantes et suppléants qui ne sont pas au bénéfice du titre requis pour l'enseignement en cas de pénurie de maîtresses et maîtres au bénéfice de tous les titres requis pour
-l'enseignement.
+de l'Université de Genève, d'un baccalauréat universitaire et d'un certificat complémentaire d'une année, mention « enseignement primaire », délivré par l'Institut universitaire de
+formation des enseignants (IUFE) ou d'un titre jugé équivalent, notamment le brevet genevois d'aptitude à l'enseignement primaire décerné jusqu'en 1995, ou le diplôme
+d'enseignement d'un autre canton reconnu conformément à l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février 1993;
+b) suppléantes et suppléants au bénéfice d'une maîtrise universitaire, mais non du titre requis pour l'enseignement, en cas de pénurie de maîtresses et maîtres au bénéfice de
+tous les titres requis pour l'enseignement.
 Art. 10(3) Traitements applicables
 Les traitements applicables dans l'enseignement primaire sont basés sur l'échelle des traitements selon les classifications suivantes :
 a) chargées et chargés d'enseignement :
@@ -134,56 +139,91 @@ classe 16
 classe 16
 
 Chapitre III Enseignement secondaire
-Art. 11 Catégories de maîtresses et maîtres
+Art. 11(6) Catégories de maîtresses et maîtres
 Les différentes catégories de membres du corps enseignant secondaire sont les suivantes :
-a) chargées et chargés d’enseignement au bénéfice du grade universitaire ou du diplôme professionnel et de culture générale exigés, titulaires du certificat d’aptitude à
-l’enseignement secondaire ou du certificat de formation pédagogique, ou de titres jugés équivalents;
-b) maîtresses ou maîtres en formation au bénéfice du grade universitaire ou du diplôme professionnel et de culture générale et, le cas échéant, de l’expérience professionnelle
-exigée;
-c) suppléantes ou suppléants qui ne sont pas au bénéfice des titres ou de l’expérience professionnelle requis pour l'enseignement en cas de pénurie de maîtresses et maîtres qui
-remplissent toutes les conditions d’engagement.
-Art. 12 Traitements applicables
+a) chargées et chargés d'enseignement au bénéfice du grade universitaire ou du diplôme professionnel et de culture générale exigés, titulaires du diplôme d'enseignement requis
+par le règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité, du 4 juin 1998, et le règlement concernant la reconnaissance des
+diplômes de hautes écoles pour les enseignantes et enseignants du degré secondaire I, du 26 août 1999, adoptés par la Conférence suisse des directeurs cantonaux de
+l'instruction publique, ou d'un diplôme ou d'une formation pédagogique conforme à la législation fédérale sur la formation professionnelle;
+b) maîtresses et maîtres en formation dans l'enseignement professionnel au bénéfice du grade d'une haute école ou du diplôme professionnel et de culture générale et de
+l'expérience professionnelle exigée engagés pour faire face à une pénurie de candidats formés et qui suivent régulièrement, dès l'engagement et en cours d'emploi, une formation
+pédagogique conforme à la législation fédérale sur la formation professionnelle;
+c) maîtresses et maîtres stagiaires en responsabilité au bénéfice du grade universitaire exigé et inscrits à la formation dispensée par l'Institut universitaire de formation des
+enseignants ou dans tout institut de formation d'enseignantes et d'enseignants ayant conclu une convention de partenariat avec le département de l’instruction publique, de la
+culture et du sport, en vue d'obtenir un diplôme d'enseignement requis par le règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité,
+du 4 juin 1998, et le règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants du degré secondaire I, du 26 août 1999,
+adoptés par la Conférence suisse des directeurs cantonaux de l'instruction publique;
+d) suppléantes et suppléants dans l'enseignement secondaire au bénéfice du titre d'une haute école exigé pour l'enseignement secondaire, engagés pour une durée dûment
+précisée inférieure à une année scolaire et qui ne sont pas inscrits en formation professionnelle initiale ou engagés pour une durée égale à une année scolaire et dont l'inscription
+à une formation professionnelle initiale ne peut être requise;
+e) suppléantes et suppléants auxiliaires dans l'enseignement secondaire engagés pour une année scolaire ou pour une durée inférieure dûment précisée afin de suppléer à un
+manque circonstanciel d'enseignants titulaires des grades des hautes écoles exigés pour l'enseignement tout en poursuivant régulièrement leurs études en vue de l'obtention d'un
+titre requis.
+Art. 12(6) Traitements applicables
 Les traitements applicables dans l'enseignement secondaire sont basés sur l'échelle des traitements selon les classifications suivantes :
-a) chargées et chargés d’enseignement :
-1° maîtresses et maîtres d’enseignement général ou technique et d’enseignement technique spécialisé, cheffes et chefs de culture :(2) classe 20
-2° maîtresses et maîtres d’ateliers et de métiers, maîtresses et maîtres de culture pratique : (2)
+a) chargées et chargés d'enseignement :
+1° maîtresses et maîtres d'enseignement général ou professionnel, cheffes et chefs de culture : classe 20
+2° maîtresses et maîtres de métiers, maîtresses et maîtres de culture pratique :
 
 classe 19
 
-3° maîtresses et maîtres d’enseignement spécial :
+3° maîtresses et maîtres de disciplines spéciales :
 – éducation physique :
 
 classe 17
 
-– autres disciplines (alimentation et textile ainsi que travaux manuels) :
+– autres disciplines (économie familiale, alimentation et textile ainsi que travaux manuels) :
 
 classe 16
 
-b) maîtresses et maîtres en formation :
-1° maîtresses et maîtres d’enseignement général ou technique et d’enseignement technique spécialisé, cheffes et chefs de culture :(2) classe 18
-2° maîtresses et maîtres d’ateliers et de métiers, maîtresses et maîtres de culture pratique : (2)
+b) maîtresses et maîtres en formation dans l'enseignement professionnel :
+1° maîtresses et maîtres d'enseignement professionnel, cheffes et chefs de culture :
+
+classe 18
+
+2° maîtresses et maîtres de métiers, maîtresses et maîtres de culture pratique :
 
 classe 17
 
-3° maîtresses et maîtres d’enseignement spécial :
+c) maîtresses et maîtres stagiaires en responsabilité :
+1° maîtresses et maîtres d'enseignement général :
+
+classe 18
+
+2° maîtresses et maîtres de disciplines spéciales :
 – éducation physique :
 
 classe 15
 
-– autres disciplines (alimentation et textile ainsi que travaux manuels) :
+– autres disciplines (économie familiale, alimentation et textile, ainsi que travaux manuels) : classe 14
+d) suppléantes et suppléants dans l'enseignement secondaire :
+1° maîtresses et maîtres d'enseignement général ou professionnel :
+
+classe 18
+
+2° maîtresses et maîtres de métiers, maîtresses et maîtres de culture pratique :
+
+classe 17
+
+3° maîtresses et maîtres d'enseignement spécial :
+– éducation physique :
+
+classe 15
+
+– autres disciplines (alimentation et textile, ainsi que travaux manuels) :
 
 classe 14
 
-c) suppléantes et suppléants :
-1° maîtresses et maîtres d’enseignement général ou technique et d’enseignement technique spécialisé :
+e) suppléantes et suppléants auxiliaires :
+1° maîtresses et maîtres d'enseignement général ou professionnel :
 
 classe 16
 
-2° maîtresses et maîtres d’ateliers et de métiers, maîtresses et maîtres de culture pratique : (2)
+2° maîtresses et maîtres de métiers, maîtresses et maîtres de culture pratique :
 
 classe 15
 
-3° maîtresses et maîtres d’enseignement spécial :
+3° maîtresses et maîtres d'enseignement spécial :
 – éducation physique :
 
 classe 13
@@ -204,6 +244,7 @@ Dispositions du 26 février 2003
 annuelles au 1er septembre 2002. Dès cette date, la position dans la classe de traitement est en conséquence augmentée de trois unités.
 2 Les maîtresses et maîtres en formation admis à l’institut de formation de l’enseignement secondaire à la rentrée 2000-2001 se voient octroyer la contre-valeur de deux augmentations
 annuelles au 1er septembre 2002. Dès cette date, la position dans la classe de traitement est en conséquence augmentée de deux unités.
+
 3 Les maîtresses et maîtres en formation admis à l’institut de formation de l’enseignement secondaire à la rentrée 2001-2002 se voient octroyer la contre-valeur d'une augmentation
 annuelle au 1er septembre 2002. Dès cette date, la position dans la classe de traitement est en conséquence augmentée d'une unité.
 
@@ -213,30 +254,14 @@ Intitulé
 
 B 5 15.10
 
-Règlement relatif au traitement des chargées et chargés d'enseignement, maîtresses et maîtres en
-formation de l'enseignement secondaire, et suppléantes et suppléants
+Règlement relatif au traitement des chargées et chargés d'enseignement, maîtresses et maîtres en formation de
+l'enseignement secondaire, maîtresses et maîtres stagiaires en responsabilité, suppléantes et suppléants dans
+l'enseignement primaire, ainsi que suppléantes et suppléants dans l'enseignement secondaire
 
 Date
-d'adoption
-
 Entrée en
-vigueur
-
-26.02.2003
-
-01.01.2003
-
-22.10.2003
-29.11.2004
-27.06.2007
-18.12.2008
-18.05.2010
-
-30.10.2003
-01.09.2003
-01.09.2007
-01.01.2009
-18.05.2010
+d'adoption vigueur
+26.02.2003 01.01.2003
 
 Modifications :
 1. n.t. : 5/2
@@ -244,3 +269,13 @@ Modifications :
 3. n.t. : 10
 4. n.t. : chap. I, 2/3, 4/4, 5/3
 5. n.t. : rectification selon 7C/1, B 2 05 (2/2b, 4/2)
+6. n.t. : intitulé du règlement, 9, 11, 12
+7. n.t. : rectification selon 7C/1, B 2 05 (2°cons., 5/2)
+
+22.10.2003 30.10.2003
+29.11.2004 01.09.2003
+27.06.2007 01.09.2007
+18.12.2008 01.01.2009
+18.05.2010 18.05.2010
+09.06.2010 15.08.2010
+31.08.2010 31.08.2010
