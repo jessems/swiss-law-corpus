@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 19.03"
 title: "Règlement fixant les émoluments de l'administration fiscale cantonale"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/179822/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/179823/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31863"
 format: "pdf"
 ---
@@ -118,9 +118,9 @@ Entrée en vigueur
 
 01.01.2010
 
-—
+31.08.2010
 
-—
+31.08.2010
 
 Modification et commentaire :
 a. changement de la référence du règlement (anc. D 3 05.05)
