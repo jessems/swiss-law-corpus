@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2010-07-06"
-source: "https://www.lexfind.ch/tolv/178388/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/178389/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -318,8 +318,7 @@ o) 3 représentants des autres assureurs au sens de l’article 13 LAMal et de l
 p) 3 représentants des organisations d’aide et de soins à domicile;
 q) 3 représentants des organisations d’ergothérapie;
 r) 3 représentants des logopédistes-orthophonistes.
-2 Ses membres doivent être de nationalité suisse et domiciliés dans le canton de Genève. La loi du 24 septembre 1965 concernant les membres des commissions officielles leur est
-applicable.
+2 Ses membres doivent être de nationalité suisse et domiciliés dans le canton de Genève. (23)
 Art. 41 Conciliation
 Le tribunal ne peut entrer en matière avant que le cas ait été soumis à un organisme de conciliation prévu par convention ou à une tentative de conciliation conformément aux
 dispositions de l’article 45.
@@ -448,12 +447,14 @@ Entrée en vigueur
 27.09.2009
 19.03.2010
 07.05.2010
+02.07.2010
 
 01.01.2009
 11.11.2008
 01.01.2010
 18.05.2010
 06.07.2010
+31.08.2010
 
 Modifications :
 1. n. : 23A; n.t. : 29/1; a. : 29/2-3
@@ -487,3 +488,4 @@ n.t. : 20/3, 23/6, 23/7, 37/c
 20. n.t. : 27/a
 21. n.t. : 40/1a, 46/1
 22. a. : 3/2b
+23. a. : 40/2 phr. 2
