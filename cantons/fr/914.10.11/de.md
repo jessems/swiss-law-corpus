@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über die Tierseuchen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/27129/de"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/27130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "pdf"
 ---
@@ -51,7 +51,10 @@ Tierseuchen betrifft, und, soweit eine bestimmte Aufgabe nicht einer
 anderen Behörde übertragen ist, was den Verkehr mit Tieren, tierischen
 Stoffen und anderen Gegenständen betrifft;
 b) die Nutztierversicherungsanstalt, was die von der Bundesgesetzgebung
-vorgeschriebenen Entschädigungen betrifft.
+vorgeschriebenen Entschädigungen betrifft;
+c) das Amt für Landwirtschaft, für die Registrierungen nach den Artikeln
+7 und 18a der eidgenössischen Tierseuchenverordnung vom 27. Juni
+1995.
 II. Veterinäramt und Kantonstierarzt
 Art. 3
 Das Veterinäramt fällt Entscheide oder trifft Massnahmen, für die die
@@ -72,29 +75,30 @@ Art. 7
 1 Jedem Amtstierarzt wird ein Tätigkeitsgebiet anvertraut. Die Anzahl und
 Grösse der Tätigkeitsgebiete werden in einer besonderen Verordnung
 festgelegt.
-2 Die Aufgaben der Amtstierärzte gehen aus der Tierseuchengesetzgebung
-des Bundes hervor.
-
 2
 
 Tierseuchen – B
 
 914.10.11
 
-3
+2 Die Aufgaben der Amtstierärzte gehen aus der Tierseuchengesetzgebung
 
+des Bundes hervor.
 Die Amtstierärzte führen ausserdem die Aufträge aus, die ihnen vom
 Veterinäramt in folgenden Bereichen anvertraut werden:
 a) Tierschutz;
 b) Überwachung des Verzeichnisses verabreichter Antibiotika gemäss
 Artikel 160 Abs. 8 des Bundesgesetzes vom 29. April 1998 über die
 Landwirtschaft.
+
+3
+
 IV. Viehinspektoren
 Art. 8–10
 ...
 V. Bieneninspektoren
 Art. 11
-1 Das Kantonsgebiet ist in mehrere Bienen-Inspektionskreise eingeteilt,
+Das Kantonsgebiet ist in mehrere Bienen-Inspektionskreise eingeteilt,
 deren Zahl und Abgrenzung vom Staatsrat bestimmt werden.
 2 Die Bieneninspektoren und ihre Stellvertreter werden durch den Staatsrat
 auf Antrag des kantonalen Verbandes freiburgischer Bienenzüchter
@@ -103,13 +107,14 @@ ihrem Pflichtenheft hervor.
 3 ...
 4 Die Bieneninspektoren werden von der Nutztierversicherungsanstalt
 entschädigt.
+1
+
 VI. Tierkörperbeseitigung
 Art. 12 und 13
 ...
 VII. Para-tierärztliche Berufe
 Art. 14
 ...
-
 3
 
 Tierseuchen – B
