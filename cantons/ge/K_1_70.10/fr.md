@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174188/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/174189/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -114,8 +114,8 @@ a) le service de protection contre le bruit et les rayonnements non ionisants (5
 b) l’office des autorisations de construire (5);
 c) l'office cantonal de l'inspection et des relations du travail;
 d) le service du commerce;(4)
-e) le service de protection de la consommation; (4)
-f) l’office de la sécurité civile (5);
+e) le service de la consommation et des affaires vétérinaires; (4)
+f) le service de la sécurité civile (7);
 g) la gendarmerie.(1)
 4 La commission est présidée par un représentant de l’office des autorisations de construire (5). Pour le surplus, la commission s'organise librement.
 Art. 8 Information au public
@@ -245,8 +245,10 @@ vigueur
 11.11.2008
 
 18.05.2010
+31.08.2010
 
 18.05.2010
+31.08.2010
 
 Modifications :
 1. n. : 7/3g, (d. : 9/2 >> 9/3) 9/2; n.t. : 4/1g
@@ -256,3 +258,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (4/1, 6/2c, 6/3a, 6/3b, 6/3c, 6/3d, 6/3e, 6/3g, 6/4, 7/3a, 7/3b, 7/3f, 7/4, 8/2, 9/1, 9/2, 10/1, 10/4, 12/1, 13, 14/1, 15/3, 15/4, 16/1,
 16/2, 16/3, 17/2, 17/3)
 6. n.t. : rectification selon 7C/1, B 2 05 (4/1, 4/2, 5, 12/2, 17/1)
+7. n.t. : rectification selon 7C/1, B 2 05 (7/3f)
