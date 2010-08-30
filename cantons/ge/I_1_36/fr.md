@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 36"
 title: "Loi en faveur du développement de l’économie et de l’emploi"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173257/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/173258/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31223"
 format: "pdf"
 ---
@@ -90,23 +90,22 @@ c) de formuler ses préavis sur les questions et rapports que le Conseil d’Eta
 d) de saisir ce dernier des propositions qu’il élabore de sa propre initiative dans ce même domaine.
 Composition
 
-2 Le conseil se compose de 15 membres désignés par le Conseil d’Etat en fonction de leurs compétences pour une durée de 4 ans. Il compte :
+2 Le conseil se compose de 15 membres désignés par le Conseil d’Etat. (8)Il compte :
 a) 4 représentants des partenaires sociaux dont un de l’Union des associations patronales genevoises (UAPG), un de la Chambre de commerce et d’industrie de Genève et deux
 de la Communauté genevoise d’action syndicale (CGAS);
 b) 4 représentants issus de l’université de Genève, de la Ville de Genève, des autres communes genevoises et de la Genève internationale;
 c) 7 experts concernés par la problématique du développement économique dont des spécialistes dans les domaines du développement durable et de la recherche.
-3 Le Conseil d’Etat veille à une représentation équitable des deux sexes.
-4 Le directeur du service de la promotion économique (6) et les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil peut en sus
-se faire assister d’autres personnes en fonction des objets qu’il aborde.
+3 Le directeur du service de la promotion économique (6) et les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil peut en sus
+se faire assister d’autres personnes en fonction des objets qu’il aborde.(8)
 Périodicité
 
-5 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département des affaires régionales, de l’économie et de la
-santé(7) ou du suppléant qu’il désigne. 5 membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent.
+4 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département des affaires régionales, de l’économie et de la
+santé(7) ou du suppléant qu’il désigne. 5 membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent. (8)
 Art. 7 Information
 1 Chaque année, le Conseil d’Etat fournit un rapport au Grand Conseil portant notamment sur les objets suivants :
 a) l’évolution globale de l’économie du canton;
-
 b) les résultats de la promotion économique en général et en particulier sur l’emploi;
+
 c) la mise en œuvre de la loi et des mesures qu'elle prévoit. (5)
 2 Ce rapport contient en annexe les rapports d’activité de chaque organisme d’aide aux entreprises subventionné par l’Etat.
 3 Une fois par législature, le Conseil d’Etat confie à l’Université une évaluation générale de la politique de promotion économique. Le mandat de cette évaluation est élaboré en
@@ -178,9 +177,11 @@ Entrée en vigueur
 
 11.11.2008
 18.05.2010
+02.07.2010
 
 11.11.2008
 18.05.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 9
@@ -192,3 +193,4 @@ n.t. : 4/2, 5, 7/1c;
 a. : 4/3 (d. : 4/4-5 >> 4/3-4), chap. III, 8
 6. n.t. : rectification selon 7C/1, B 2 05 (6/4)
 7. n.t. : rectification selon 7C/1, B 2 05 (6/5)
+8. n.t. : 6/2 phr.1; a. : 6/3 (d. : 6/4-5 >> 6/3-4)
