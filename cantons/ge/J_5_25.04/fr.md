@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 25.04"
 title: "Règlement instaurant une carte pour familles nombreuses"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/177909/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/177910/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31653"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ autocollant soulignant leur appartenance au réseau. Un établissement qui en in
 réseau les établissements qui ne consentent pas dans les faits les prestations annoncées. Après consultation des présidents des partis représentés au Grand Conseil, le Conseil d’Etat
 désigne un représentant par parti pour conseiller la fondation dans la phase de lancement de la carte et du réseau Gigogne.
 3 Les prestations consenties sont répertoriées par établissement et par nature sur le site Internet www.ge.ch/gigogne, qui renvoie au site Internet officiel de l’Etat. Cette liste est
-également disponible dans diverses administrations, notamment auprès du centre de documentation et publication(1) de la chancellerie d’Etat et de l’office cantonal de la population.
+également disponible dans diverses administrations, notamment auprès du centre de documentation et publications(2) de la chancellerie d’Etat et de l’office cantonal de la population.
 Art. 5 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2001.
 Art. 6 Dispositions transitoires
@@ -83,8 +83,11 @@ Entrée en vigueur
 01.01.2001
 
 11.11.2008
+31.08.2010
 
 11.11.2008
+31.08.2010
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4/3)
+2. n.t. : rectification selon 7C/1, B 2 05 (4/3)
