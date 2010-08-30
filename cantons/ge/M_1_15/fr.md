@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 15"
 title: "Loi d’application de la loi fédérale sur le bail à ferme agricole"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175493/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/175494/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31430"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 6 mai 1988 (a)
 (Entrée en vigueur : 3 septembre 1988)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l’article 58 de la loi fédérale sur le bail à ferme agricole, du 4 octobre 1985 (ci-après : loi fédérale),
+vu l’article 58 de la loi fédérale sur le bail à ferme agricole, du 4 octobre 1985 (ci-après : la loi fédérale),
 décrète ce qui suit :
 
 Chapitre I Dispositions générales
@@ -95,7 +95,7 @@ a) 2 représentants des fermiers;
 b) 2 représentants des propriétaires non exploitants;
 c) 1 représentant d'AgriGenève. (4)
 3 La commission élit sont président et est assistée d’un juriste du département.
-4 Elle est nommée par le Conseil d’Etat au début de chaque législature pour la durée de celle-ci.
+4 Elle est nommée par le Conseil d’Etat.(10)
 5 Le Conseil d’Etat édicte les prescriptions nécessaires concernant l’organisation de la commission.
 
 Art. 14(2) Autorité de recours
@@ -160,8 +160,10 @@ Entrée en vigueur
 13.01.2009
 
 18.05.2010
+02.07.2010
 
 18.05.2010
+31.08.2010
 
 a. approuvée par le Conseil fédéral
 le 03.11.1988
@@ -179,3 +181,4 @@ Modifications :
 a. : 11/c (d. : 11/d-f >> 11/c-e), 12/b
 (d. : 12/c-e >> 12/b-d)
 9. n.t. : rectification selon 7C/1, B 2 05 (11)
+10. n.t. : 13/4
