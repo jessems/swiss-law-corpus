@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/179617/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/179618/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31840"
 format: "pdf"
 ---
@@ -93,11 +93,13 @@ compétences qui leur sont attribuées.
 3 Les agents de la police municipale peuvent procéder à une fouille sommaire de la personne interpellée, si cela s'avère indispensable à la sécurité.
 4 Ils peuvent prononcer une mesure d'éloignement au sens de l'article 22B, alinéa 1, de la loi sur la police, du 26 octobre 1957.
 5 Les articles 114A et 114B du code de procédure pénale s'appliquent par analogie.
-Art. 12 Commission consultative de sécurité municipale
-Le Conseil d'Etat nomme tous les 4 ans une commission composée de représentants du département, de l'Association des communes genevoises et de la Ville de Genève,
+Art. 12(1) Commission consultative de sécurité municipale
 
-compétente pour formuler des propositions sur l'application de la présente loi et ses dispositions d'exécution, en particulier la coordination entre les services cantonaux et les agents de
-la police municipale.
+1 Le Conseil d'Etat nomme une commission, composée de représentants du département, de l'Association des communes genevoises et de la Ville de Genève, compétente pour
+formuler des propositions sur l'application de la présente loi et ses dispositions d'exécution, en particulier la coordination entre les services cantonaux et les agents de la police
+municipale.
+2 Les membres de la commission ne sont pas rémunérés par l’Etat de Genève.
+3 Le secrétariat de la commission est assuré par l'Association des communes genevoises.
 
 Chapitre II Contrôleurs municipaux du stationnement et gardes auxiliaires
 Art. 13 Contrôleurs municipaux du stationnement
@@ -144,6 +146,11 @@ auxiliaires des communes
 
 20.02.2009
 
-Modification : néant
-
 01.01.2010
+
+02.07.2010
+
+31.08.2010
+
+Modification :
+1. n.t. : 12
