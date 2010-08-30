@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 05"
 title: "Loi sur les spectacles et les divertissements"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175863/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/175864/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31460"
 format: "pdf"
 ---
@@ -150,7 +150,7 @@ l’instruction publique, de la culture et du sport(6) avant la première projec
 Art. 27 Commission du cinéma
 1 Il est créé une commission du cinéma, chargée de délivrer au département de l’instruction publique, de la culture et du sport (6) le préavis prévu par l’article 28.
 2 La commission peut également avoir à préaviser sur l’adoption d’une limite d’âge pour l’admission à des spectacles particuliers, conformément à l’article 18, alinéa 2.
-3 Elle comporte 10 à 12 membres, nommés pour 4 ans par le Conseil d’Etat. Le mandat est renouvelable deux fois.
+3 Elle comporte 10 à 12 membres, nommés par le Conseil d'Etat. Le mandat est renouvelable 2 fois. (7)
 4 Elle est composée de personnes ayant une expérience pédagogique ou des connaissances cinématographiques et en principe d’un représentant au moins de l’enseignement
 secondaire supérieur, du cycle d’orientation, des centres de loisirs et des associations de parents d’élèves.
 5 Son président est désigné par le département de l’instruction publique, de la culture et du sport (6).
@@ -265,6 +265,7 @@ a. : chap. III du titre II, 16, 32
 4. n.t. : rectification selon 7C/1, B 2 05 (8, 19)
 5. n.t. : 6/2; a. : 6/2 (d. : 6/3 >> 6/2)
 6. n.t. : rectification selon 7C/1, B 2 05 (8/1, 18/2, 21/2, 25/2, 25/3, 26, 27/1, 27/5, 27/6, 28/1, 28/3, 37/1)
+7. n.t. : 27/3
 
 28.04.1994
 11.06.1999
@@ -277,9 +278,11 @@ a. : chap. III du titre II, 16, 32
 30.05.2006
 22.01.2009
 18.05.2010
+02.07.2010
 
 30.05.2006
 31.10.2009
 18.05.2010
+31.08.2010
 
 Modifications :
