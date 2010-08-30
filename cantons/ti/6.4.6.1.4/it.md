@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2010-02-09"
-source: "https://www.lexfind.ch/tolv/123854/it"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/123860/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -385,6 +385,15 @@ per il sistema di fatturazione secondo APDRG e per le tariﬀe di riabilitazione
 95).
 DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Fondazione Varini, Orselina e
 santésuisse - 9 febbraio 2010 (BU 2010, 108).
+DE conc. la convenzione e i relativi allegati sottoscritti tra il servizio Lo Scricciolo cure a domicilio,
+Cadempino e santésuisse per la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute
+secondo LAMal - 30 giugno 2010 (BU 2010, 335).
+DE conc. la convenzione e i relativi allegati sottoscritti tra il servizio curasuisse di Giuseppe Gulino,
+
+Bellinzona e santésuisse per la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute
+secondo LAMal - 30 giugno 2010 (BU 2010, 348).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Luganese SA, sede di Moncucco,
+Lugano e santésuisse - 31 agosto 2010 (BU 2010, 405).
 
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto all’Uﬃcio
 della legislazione e delle pari opportunità a Bellinzona - tel. 091 814 30 10.
