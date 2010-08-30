@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 12"
 title: "Loi instituant une Cour des comptes"
 lang: "fr"
-version: "2008-09-02"
-source: "https://www.lexfind.ch/tolv/178638/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/178640/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31726"
 format: "pdf"
 ---
@@ -50,8 +50,8 @@ g) les organismes privés bénéficiant d’une subvention de l’Etat, au sens 
 
 Chapitre II Organisation
 Art. 4 Composition
-1 La Cour des comptes est une institution autonome et indépendante composée de 3 magistrats à plein tempset de 3 suppléants élus par le Conseil général pour des périodes de six
-ans. Avant d’entrer en fonction, ils prêtent le serment suivant devant le Grand Conseil :
+1 La Cour des comptes est une institution autonome et indépendante composée de 3 magistrats à plein tempset de 3 suppléants élus par le Conseil général pour des périodes de 6 ans.
+Avant d’entrer en fonction, ils prêtent le serment suivant devant le Grand Conseil :
 « Je jure ou je promets solennellement d’être fidèle à la République et canton de Genève, de prendre pour seuls guides dans l’exercice de mes fonctions les intérêts de la
 République selon les lumières de ma conscience, de rester strictement attaché aux prescriptions de la constitution et des lois et de ne jamais perdre de vue que mes attributions
 ne sont qu’une délégation de la suprême autorité du peuple; de remplir avec dévouement les devoirs de la charge à laquelle je suis appelé;
@@ -79,15 +79,15 @@ préalable par l’inspection cantonale des finances.
 Art. 6 Personnel
 1 La Cour des comptes est assistée d’un personnel qui lui est rattaché hiérarchiquement et dont elle détermine les qualifications et les attributions.
 2 La Cour des comptes choisit librement son personnel dans le cadre de son budget de fonctionnement approuvé par le Grand Conseil.
-3 Le personnel de la Cour est géré administrativement par l’Office du personnel de l’Etat, sur délégation de la Cour des comptes.
-4 Lors de l’engagement de son personnel, la Cour des comptes détermine son statut lequel peut être :
-a) un statut de droit public, régi par la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997 et la loi
-concernant le traitement et les diverses prestations allouées aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973. L’acte formel de
-nomination du personnel de la Cour est effectué par le Conseil d’Etat, sur préavis de la Cour des comptes;
-b) un statut de droit privé régi par le code fédéral des obligations, du 30 mars 1911 (220), sous réserve des dérogations prévues par la présente loi.
-5 Le personnel de la Cour des comptes est soumis au secret de fonction, au sens de l’article 9A de la loi générale relative au personnel de l’administration cantonale et des
-établissements publics médicaux, du 4 décembre 1997, et assermenté par la Cour des comptes, conformément à l’article 4, alinéa 1, de la loi sur la prestation des serments du 24
-septembre 1965.
+3 Le personnel de la Cour est géré administrativement par l’office du personnel de l’Etat, sur délégation de la Cour des comptes.
+4 Lors de l’engagement de son personnel, la Cour des comptes détermine son statut, lequel peut être :
+a) un statut de droit public, régi par la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (3), du 4
+décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements
+hospitaliers(3), du 21 décembre 1973. L’acte formel de nomination du personnel de la Cour est effectué par le Conseil d’Etat, sur préavis de la Cour des comptes;
+b) un statut de droit privé régi par le code des obligations, du 30 mars 1911, sous réserve des dérogations prévues par la présente loi.
+5 Le personnel de la Cour des comptes est soumis au secret de fonction, au sens de l’article 9A de la loi générale relative au personnel de l’administration cantonale, du pouvoir
+judiciaire et des établissements publics médicaux(3), du 4 décembre 1997, et assermenté par la Cour des comptes, conformément à l’article 4, alinéa 1, de la loi sur la prestation des
+serments, du 24 septembre 1965.
 
 Chapitre III Moyens
 Art. 7 Moyens d’investigation
@@ -99,12 +99,13 @@ b) procéder à des auditions;
 c) faire procéder à des expertises;
 d) procéder à des auditions de témoins;
 e) se rendre dans les locaux de l’entité contrôlée pour procéder à des investigations, en avisant celle-ci au préalable, sauf circonstance particulière.
-2 La Cour des comptes informe le conseiller d’Etat, en tant qu’autorité hiérarchique ou de surveillance de l’une des entités mentionnées à l’article 3, de l’ouverture d’une procédure de
 
+2 La Cour des comptes informe le conseiller d’Etat, en tant qu’autorité hiérarchique ou de surveillance de l’une des entités mentionnées à l’article 3, de l’ouverture d’une procédure de
 contrôle au sein de celle-ci.
 3 Les personnes astreintes au secret de fonction sont déliées de celui-ci à l'égard de la Cour des comptes.
 Art. 8 Contrôle
-1 Le contrôle des entités concernées est exercé conformément aux dispositions de l'article 174A, alinéa 1, de la constitution de manière à vérifier :
+1 Le contrôle des entités concernées est exercé conformément aux dispositions de l'article 174A, alinéa 1, de la constitution de la République et canton de Genève, du 24 mai 1847, de
+manière à vérifier :
 a) la régularité des comptes;
 b) la légalité des activités et des opérations;
 c) le bon emploi des crédits, fonds, biens et valeurs mis à disposition.
@@ -148,14 +149,17 @@ Entrée en vigueur
 26.01.2006
 
 15.12.2005
-—————
+—
 26.06.2008
+31.08.2010
 
 01.01.2006
+—
+02.09.2008
+31.08.2010
 
-Modification et commentaire:
+Modifications et commentaire :
 1. n.t. : 3/g
 a. ad 4/2a : refus de la garantie par l’Assemblée fédérale, selon arrêté du 15.03.2007
 2. n.t. : 3/c
-
-02.09.2008
+3. n.t. : rectification selon 7C/1, B 2 05 (6/4a, 6/5)
