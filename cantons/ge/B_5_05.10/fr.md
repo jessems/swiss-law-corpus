@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.10"
 title: "Règlement relatif à la protection de la personnalité à l'Etat de Genève"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/179408/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/179409/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31811"
 format: "pdf"
 ---
@@ -90,8 +90,8 @@ d) de déposer une plainte écrite formelle dans la perspective d'une investigat
 e) de s'adresser au service de santé du personnel ou à un autre organisme.
 5 Le groupe de confiance peut proposer à l'autorité d'engagement :
 a) une intervention au sein du service considéré, laquelle pourrait déboucher sur des mesures collectives et/ou des recommandations de type organisationnel;
-b) l'ouverture d'une enquête administrative, notamment dans les cas prévus à l'article 27, alinéa 2, de la loi générale relative au personnel de l’administration cantonale et des
-établissements publics médicaux, du 4 décembre 1997.
+b) l'ouverture d'une enquête administrative, notamment dans les cas prévus à l'article 27, alinéa 2, de la loi générale relative au personnel de l’administration cantonale, du
+pouvoir judiciaire et des établissements publics médicaux (1), du 4 décembre 1997.
 6 Le groupe de confiance peut refuser d'entrer en matière en présence d'une requête manifestement infondée, téméraire ou choquante.
 
 Art. 12 Médiation
@@ -169,10 +169,17 @@ B 5 05.10
 
 R relatif à la protection de la personnalité à l’Etat de Genève
 
-Modification : néant
-
 Date d'adoption
-18.06.2008
 
 Entrée en vigueur
+
+18.06.2008
+
 01.01.2009
+
+31.08.2010
+
+31.08.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (11/5b)
