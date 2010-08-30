@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 71"
 title: "Loi d'application de la législation fédérale sur les sites contaminés"
 lang: "fr"
-version: "2009-08-25"
-source: "https://www.lexfind.ch/tolv/172316/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/172317/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31134"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 31 janvier 2003
 (Entrée en vigueur : 27 mars 2003)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983;
+vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983 (ci‑après : la loi fédérale), (4)
 vu l'ordonnance fédérale sur l'assainissement des sites pollués, du 26 août 1998;
 vu l'article 160D de la constitution de la République et canton de Genève, du 24 mai 1847,
 décrète ce qui suit :
@@ -54,11 +54,11 @@ a) la nécessité d’assainir ou de surveiller le site;
 b) les buts et l’urgence de l’assainissement;
 c) les mesures qu’il a prises ou prescrites en vue de protéger l’environnement.
 2 Le département rend une décision constatant la nécessité d'assainir ou de surveiller un site.
-3 Il supprime l’inscription d’un site pollué au cadastre :
-a) si les investigations démontrent qu’il n’est pas pollué par des substances dangereuses pour l’environnement; ou
-b) si les substances dangereuses pour l’environnement ont été éliminées.
-4 Les coûts liés aux investigations demandées par le département sont pris en charge par l’Etat si celles-ci démontrent que le site n’est pas pollué par des substances dangereuses
-pour l’environnement.
+3 Il supprime l'inscription d'un site pollué au cadastre :
+a) si les investigations demandées par le département ou décidées par une personne concernée démontrent que ce site n'est pas pollué par des substances dangereuses pour
+l'environnement; ou
+b) si les substances dangereuses pour l'environnement ont été éliminées. (4)
+4 La prise en charge éventuelle des frais d'investigation par l'Etat est réglée à l'article 7A, alinéa 2. (4)
 Art. 6 Mention « site contaminé »
 1 La nécessité d'assainir un site, figurant sur le cadastre des sites pollués, fait l'objet d'une mention « site contaminé » inscrite au registre foncier.
 2 La réquisition émane du département une fois la décision constatant la nécessité d'assainir entrée en force. Elle est accompagnée des renseignements prescrits par l'ordonnance.
@@ -72,6 +72,10 @@ qu'il estime nécessaires.
 3 Aucune mesure d'assainissement ne peut être prise sans avoir été auparavant soumise à l'approbation du département.
 4 En cas de restriction de l'utilisation du sol, demeurent réservées les procédures relatives aux plans d'affectation du sol visés aux articles 13 et suivants de la loi d'application de la loi
 fédérale sur l'aménagement du territoire, du 4 juin 1987.
+Art. 7A (4) Frais à charge de l'Etat
+1 L'Etat prend à sa charge la part des frais due par les personnes à l'origine des mesures, qui ne peuvent être identifiées ou qui sont insolvables.
+2 Les frais des mesures d'investigation nécessaires sont également pris en charge par l'Etat s'il résulte de ces dernières que le site n'est pas pollué. Sont nécessaires les investigations
+dont le cahier des charges a été approuvé par le département.
 Art. 8 Coordination des procédures
 1 Lorsque le projet d'assainissement prévoit la construction d'une installation nécessitant l'octroi d'une autorisation de construire au sens de la loi sur les constructions et les
 installations diverses, du 14 avril 1988, la coordination des procédures est assurée de la manière suivante :
@@ -90,12 +94,12 @@ Art. 9 Nature des mesures
 Le département peut ordonner les mesures suivantes :
 a) l’exécution d'investigations, de surveillance et de travaux d'assainissement;
 b) la suspension de travaux d’assainissement;
+
 c) la remise en état, la réparation et la modification d’une installation ou d’un bien naturel ou environnemental lésé;
 d) toutes mesures nécessaires à la réhabilitation d’un bien naturel ou environnemental lésé.
 Art. 10 Procédure
 Le département notifie aux intéressés les mesures qu’il ordonne. Il fixe un délai pour leur exécution, à moins qu’il n’invoque le danger imminent.
 Art. 11 Travaux d'office
-
 1 En cas d’urgence, les mesures qui n’ont pas été exécutées dans les 10 jours qui suivent la notification sont entreprises d’office.
 2 Toutefois, en cas de danger imminent, le département peut prendre immédiatement les mesures nécessaires. Il en informe les intéressés dans les délais les plus courts.
 3 Dans les autres cas, si le délai d’exécution est expiré sans résultat, il n’est procédé d’office aux mesures ordonnées qu’à l’échéance d’un nouveau délai de 5 jours au moins.
@@ -121,7 +125,10 @@ l’environnement et de tous dommages-intérêts éventuels.
 Chapitre VI Financement
 Art. 16 Etude et assainissements de peu d’importance
 1 Le Conseil d'Etat est autorisé à engager les dépenses nécessaires à l'exécution de mesures urgentes, aux investigations préalables et à l'élaboration de projets d'assainissement au
-sens de l'ordonnance, jusqu'à concurrence de 600 000 F par année. Le cas échéant, cette somme peut également servir à financer des travaux d'assainissement de peu d'importance.
+sens de l'ordonnance, jusqu'à concurrence de 600 000 F par année. Le cas échéant, cette somme peut également servir à financer des travaux d'assainissement de peu d'importance,
+les coûts résultant de l'évacuation des matériaux d'excavation de sites pollués à charge de l'Etat en application de l'article 32b bis de la loi fédérale sur la protection de l'environnement,
+du 7 octobre 1983, ainsi que les coûts d'investigation nécessaires dont il résulte que le site n'est pas pollué (art. 32d, al. 5, de la loi fédérale sur la protection de l’environnement, du 7
+octobre 1983, et 7A, al. 2, de la présente loi).(4)
 2 Il en informe régulièrement le Grand Conseil.
 Art. 17 Crédit d'investissement
 Le Conseil d'Etat soumet à l'approbation du Grand Conseil, sous forme de projet de loi ouvrant un crédit d'investissement, le financement de projets d'assainissement dans lequel l'Etat
@@ -186,13 +193,16 @@ Entrée en vigueur
 17.11.2006
 18.09.2008
 25.06.2009
+18.06.2010
 
 27.01.2007
 01.01.2009
 25.08.2009
+31.08.2010
 
 Modifications :
 
 1. n.t. : 14/2; a. : 14/3, 14/4
 2. n.t. : 22
 3. n.t. : 14/1 phr. 1
+4. n. : 7A; n.t. : 1°cons., 5/3, 5/4, 16/1 phr. 2
