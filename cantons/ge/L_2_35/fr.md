@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 35"
 title: "Loi sur l’organisation des Services industriels de Genève"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/175709/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/175710/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31448"
 format: "pdf"
 ---
@@ -73,21 +73,15 @@ avant le 10 juillet 1931, un droit de préemption préférable à celui de l’E
 Art. 3 Constitution du capital de dotation
 1 Le capital de dotation des Services industriels est de cent millions de francs (100 000 000 F).
 2 L’Etat de Genève, la Ville de Genève et les autres communes genevoises participent à la constitution du capital de dotation selon les proportions suivantes :
-a)
-
-l’Etat de Genève, pour 55%, soit
+a) l’Etat de Genève, pour 55%, soit
 
 55 000 000 F
 
-b)
-
-la Ville de Genève, pour 30%, soit
+b) la Ville de Genève, pour 30%, soit
 
 30 000 000 F
 
-c)
-
-les autres communes genevoises, pour 15%, soit
+c) les autres communes genevoises, pour 15%, soit
 
 15 000 000 F
 
@@ -113,10 +107,10 @@ Les Services industriels sont exempts des impôts cantonaux et communaux.
 
 Titre II Organisation administrative
 Chapitre I Organes administratifs
+
 Art. 5A Conseils
 Les organes administratifs des Services industriels sont :
 a) le conseil d’administration;
-
 b) le conseil de direction.
 
 Chapitre II Conseil d’administration
@@ -143,8 +137,6 @@ municipale sur la gestion des Services industriels et l’activité du conseil d
 Art. 10 Durée des fonctions
 1 Quel que soit leur mode de nomination, les membres du conseil d’administration sont nommés pour 4 ans et sont rééligibles deux fois de suite. (3)
 2 Le mandat du conseiller d’Etat et celui du conseiller administratif de la Ville de Genève prennent fin de plein droit à l’expiration de leur charge publique.
-3 La limite d’âge est celle fixée par la loi du 24 septembre 1965 concernant les membres des commissions officielles. Cette limite ne s’applique pas au conseiller d’Etat et au conseiller
-administratif délégués.
 Art. 11 Responsabilité
 Les administrateurs sont personnellement responsables envers les Services industriels ainsi qu’envers les tiers des dommages qu’ils causent en manquant intentionnellement ou par
 négligence aux devoirs de leurs fonctions.
@@ -202,6 +194,7 @@ Art. 17 Séances
 4 La présence de la majorité des administrateurs est nécessaire pour la validité des délibérations. A défaut, une nouvelle séance est convoquée. Le conseil d’administration peut alors
 délibérer valablement, quel que soit le nombre des administrateurs présents.
 5 Les décisions sont prises à la majorité des administrateurs présents, le président ne prenant pas part au vote. En cas d’égalité, le président départage.
+
 6 Les délibérations du conseil d’administration sont constatées par des procès-verbaux, avec mention des membres présents.
 7 Le directeur général assiste aux séances du conseil d’administration. (3)
 
@@ -282,9 +275,9 @@ b) les dépenses d’administration générale;
 c) les dépenses de renouvellement;
 d) les charges financières;
 e) les redevances dues à l’Etat, à la Ville de Genève et autres communes genevoises pour l’utilisation du domaine public;
+
 f) les amortissements effectués en conformité de l’article 25, alinéas 1 et 2;
 g) les intérêts sur les participations au capital de dotation, prévus par l’article 3, alinéa 6.
-
 2 Le solde éventuel est attribué :
 a) aux dépenses d’aménagements, constructions et installations, à concurrence de 30% des investissements nouveaux de l’exercice considéré;
 b) au fonds d’assurance à concurrence de 15% du solde restant jusqu’à ce qu’il atteigne 10% de la valeur comptable des immobilisations portées au bilan;
@@ -308,7 +301,7 @@ les tarifs réglementaires :
 – 0% pour l’exercice 2003.
 2 Ces conditions ne s’appliquent que pour ce qui concerne directement les besoins administratifs ou d’intérêt public.
 3 Les montants correspondant à la suppression progressive des rabais pour les exercices 1999 à 2002 sont versés pour moitié au fonds énergie des collectivités publiques prévu par la
-loi instituant deux fonds pour le développement des énergies renouvelables et les économies d’énergie, du 20 novembre 1998.
+loi instituant 2 fonds pour le développement des énergies renouvelables et les économies d’énergie, du 20 novembre 1998.
 4 Dès le 1 er janvier 2003, les Services industriels facturent à l’Etat, à la Ville de Genève et aux autres communes genevoises les tarifs réglementaires pour la fourniture de l’eau, du
 gaz et de l’électricité. Ils versent le 10% du produit au financement spécial mentionné à l’alinéa précédent.
 Art. 32 Utilisation du domaine public – Redevances annuelles
@@ -369,9 +362,9 @@ g) le statut du personnel;
 h) les nominations aux fonctions supérieures de l’administration désignées par le statut du personnel.
 Art. 39 Justification de la gestion
 1 Le conseil d'administration remet d'office au Conseil d'Etat au plus tard le 31 mars de chaque année pour l'exercice annuel écoulé :
+
 a) les comptes de clôture;
 b) le rapport de gestion;
-
 c) le rapport du service de contrôle financier et, éventuellement, tout autre rapport de contrôle. (15)
 2 Tous dossiers et pièces justificatives peuvent être requis par le Conseil d’Etat.
 Art. 40 Clause abrogatoire
@@ -444,6 +437,7 @@ n.t. : 1/1, 1/5, 16/2i, 16/2q, 25/2, 38/a
 14. n.t. : 38/a
 15. n.t. : 24/1, 39/1
 16. n. : 1A; n.t. : 1/7, 32/2, 32/3
+17. a. : 10/3
 
 20.11.1998
 17.12.1998
@@ -471,6 +465,7 @@ n.t. : 1/1, 1/5, 16/2i, 16/2q, 25/2, 38/a
 25.01.2007
 14.03.2008
 10.10.2008
+02.07.2010
 
 30.12.2003
 22.02.2005
@@ -479,5 +474,6 @@ n.t. : 1/1, 1/5, 16/2i, 16/2q, 25/2, 38/a
 01.01.2008
 15.05.2008
 01.01.2009
+31.08.2010
 
 Modifications :
