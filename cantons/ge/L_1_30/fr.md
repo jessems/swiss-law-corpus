@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172423/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/172424/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -67,8 +67,7 @@ a) de se tenir informée quant à la mise en œuvre du Projet d'agglomération f
 b) d’assurer un accompagnement de ce projet;
 c) de veiller à la diffusion la plus large possible des informations sur les enjeux et étapes de réalisation du projet auprès des institutions et associations qu'elle représente;
 d) de faire des propositions au conseiller d'Etat chargé de la coprésidence du comité de pilotage du projet. (47)
-3 La commission, qui est présidée par le chef du département, est nommée par le Conseil d'Etat au début de chaque législature pour la durée de celle-ci. Elle est composée des
-membres suivants :
+3 La commission, qui est présidée par le chef du département, est nommée par le Conseil d'Etat. (51) Elle est composée des membres suivants :
 a) le conseiller d’Etat chargé du département;
 b) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;
 c) les présidents et vice-présidents de la commission d’aménagement du canton et de la commission des affaires communales, régionales, et internationales;
@@ -102,8 +101,8 @@ Art. 6 (48) Modification du plan directeur cantonal
 1 Les communes peuvent en tout temps, si les conditions de l’article 9, alinéa 2, de la loi fédérale sont remplies, proposer des modifications du plan directeur cantonal en s’adressant à
 cet effet au Conseil d’Etat.
 2 En cas de modification du plan, la procédure prévue pour son adoption doit être suivie (art. 3 à 5).
-
 3 Toutefois, si la modification est mineure, le Conseil d’Etat peut statuer sans suivre la procédure visée à l’alinéa 2. Il publie la décision dans la Feuille d’avis officielle et la communique
+
 pour approbation à l’office fédéral compétent.
 4 Les autorités concernées peuvent toutefois exiger que la procédure complète soit suivie, si elles estiment la modification importante.
 Art. 7 (48) Réexamen
@@ -204,6 +203,7 @@ Zones ordinaires
 Zones de développement
 
 4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le
+
 Grand Conseil peut délimiter des périmètres de développement, dits zones de développement, dont il fixe le régime d’affectation. A l’intérieur de ces périmètres, le Conseil d’Etat peut,
 en vue de la délivrance d’une autorisation de construire, autoriser le département(43) à faire application des normes résultant de la zone de développement, en lieu et place de celles de
 la zone à laquelle elle se substitue.
@@ -295,7 +295,6 @@ Avant-projet de loi
 1 L’avant-projet de loi doit être soumis à une enquête publique de 30 jours, annoncée par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune. Des avis
 personnels sont envoyés par le département, sous pli recommandé, aux propriétaires des terrains compris dans le périmètre lorsque le nombre de communications individuelles
 n’excède pas 50.(30)
-
 Observations
 
 2 Pendant la durée de l’enquête, chacun peut prendre connaissance de l’avant-projet de loi à la mairie ou au département et adresser à ce dernier ses observations.
@@ -483,8 +482,8 @@ Art. 27D(36) Exceptions de droit cantonal hors zone à bâtir
 dignes d’être protégées au sens et aux conditions fixées à l’article 24d de la loi fédérale.
 2 Constituent des mesures de protection au sens de l’article 24d, alinéa 2, lettre a, de la loi fédérale, celles qui sont prévues par la loi sur la protection des monuments, de la nature et
 des sites, du 4 juin 1976, à savoir :
-
 a) le classement;
+
 b) la mise à l'inventaire, dans les limites fixées par le règlement d'application de la présente loi;
 c) le maintien par un plan de site.
 
@@ -784,6 +783,7 @@ a. : 26A
 a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 49. n.t. : 15/2
 50. n.t. : rectification selon 7C/1, B 2 05 (2/4)
+51. n.t. : 4/3 phr. 1
 
 03.04.2009
 
@@ -791,8 +791,10 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 
 18.09.2009
 18.05.2010
+02.07.2010
 
 24.11.2009
 18.05.2010
+31.08.2010
 
 Modifications et commentaire :
