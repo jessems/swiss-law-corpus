@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 04"
 title: "Loi relative à l'office cantonal des assurances sociales"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/169671/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/169672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30875"
 format: "pdf"
 ---
@@ -84,8 +84,8 @@ d) il approuve chaque année, préalablement pour l’office mais définitivemen
 e) il désigne l’organe de révision et se prononce sur son rapport annuel;
 f) il arrête les principes de la perception et le taux des contributions aux frais administratifs de la caisse, sur proposition de cette dernière;
 g) il nomme et révoque la direction de l’OCAS ainsi que des institutions qu'il regroupe;
-h) il établit le statut du personnel et fixe les traitements après consultation des organisations représentatives du personnel; la loi générale relative au personnel de l'administration
-cantonale et des établissements publics médicaux, du 4 décembre 1997, s'applique;
+h) il établit le statut du personnel et fixe les traitements après consultation des organisations représentatives du personnel; la loi générale relative au personnel de l’administration
+cantonale, du pouvoir judiciaire et des établissements publics médicaux(8), du 4 décembre 1997, s'applique;
 i) il exerce la surveillance sur les caisses cantonales publiques d’allocations familiales (art. 20, loi cantonale sur les allocations familiales, du 1 er mars 1996). Il peut en confier
 l'exécution à la caisse.
 j) d’une manière générale, il prend toutes les dispositions pour l’exécution de la mission qui lui est assignée par l’article 2, ordonne toutes études et tous actes que requièrent la
@@ -117,8 +117,8 @@ Art. 11 Secret
 l'article 33 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000 (ci-après : LPGA). Les articles 50a LAVS et 66a LAI sont réservés.(2)
 2 En matière de lutte contre le travail au noir, les articles 11 et 12 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005 (ci-après : loi
 fédérale contre le travail au noir), ainsi que le chapitre IVA de la loi sur l'inspection et les relations du travail, du 12 mars 2004, sont applicables.(6)
-3 Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l'exercice de leurs fonctions dans la mesure où la loi sur l'information du public et l'accès aux
-documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.(6)
+3 Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l'exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux
+documents et la protection des données personnelles(8), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. (6)
 4 Le personnel médical et ses auxiliaires communiquent des indications sur les affections des assurés au personnel non médical dans les limites nécessaires à l’administration de
 l’assurance, et dans le respect de la protection des données.(6)
 5 Les membres du personnel cités à comparaître dans un procès civil, pénal ou administratif, pour être entendus comme témoins sur les constatations qu’ils ont pu faire en raison de
@@ -304,6 +304,10 @@ Entrée en vigueur
 08.04.2008
 01.01.2009
 
+31.08.2010
+
+31.08.2010
+
 Modifications :
 1. n.t. : 27
 2. n. : 27A-D;
@@ -315,3 +319,4 @@ a. : 20
 6. n. : (d. : 11/2-6 >> 11/3-7) 11/2, 21/2, 25/2
 7. n. : (d. : 13/c-f >> 13/d-g) 13/c,
 (d. : 16/2 >> 16/3) 16/2
+8. n.t. : rectification selon 7C/1, B 2 05 (6/h, 11/3)
