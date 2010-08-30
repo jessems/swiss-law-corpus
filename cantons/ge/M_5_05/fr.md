@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 05"
 title: "Loi sur la faune"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177175/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/177176/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31577"
 format: "pdf"
 ---
@@ -190,7 +190,8 @@ une levée partielle de l’interdiction de chasser.
 3 Un représentant de la direction générale de la nature et du paysage (8) assiste aux séances de la commission, avec voix consultative. Il peut être fait appel, en cas de besoin, au
 vétérinaire cantonal.(2)
 Art. 38 Rapport de gestion
-1 Pour chaque législature, la commission consultative de la diversité biologique soumet au Grand Conseil un rapport sur son activité durant l’exercice écoulé. (2)
+1 Le rapport rédigé par la commission consultative de la diversité biologique conformément à l’article 14, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009, est
+transmis par le Conseil d’Etat au Grand Conseil.(10)
 2 Le Grand Conseil en prend acte après l’avoir étudié.
 
 Chapitre VIII Dispositions financières
@@ -250,6 +251,7 @@ Entrée en vigueur
 04.05.2007
 11.11.2008
 18.05.2010
+02.07.2010
 
 25.06.1994
 01.01.2000
@@ -260,6 +262,7 @@ Entrée en vigueur
 01.01.2008
 11.11.2008
 18.05.2010
+31.08.2010
 
 Modifications :
 1. n.t. : dénomination du département (5/2)
@@ -271,3 +274,4 @@ Modifications :
 7. n. : 40/d, 40/e, 40/f; n.t. : 39
 8. n.t. : rectification selon 7C/1, B 2 05 (21, 28/1, 37/3)
 9. n.t. : rectification selon 7C/1, B 2 05 (5/2)
+10. n.t. : 38/1
