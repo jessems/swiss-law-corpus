@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 05"
 title: "Loi de procédure civile"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/169498/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/169499/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30859"
 format: "pdf"
 ---
@@ -710,7 +710,8 @@ de la notification est faite en marge de la minute des jugements.
 
 Section 3 Copies et expéditions
 Art. 150 (23) Délivrance à des tiers
-La délivrance de copies ou d’extraits de jugements à des tiers est régie par la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001.
+La délivrance de copies ou d’extraits de jugements à des tiers est régie par la loi sur l’information du public, l’accès aux documents et la protection des données personnelles (33), du 5
+octobre 2001.
 Art. 151 Expéditions exécutoires
 1 Les expéditions exécutoires sont revêtues de la formule requise par la loi sur l’organisation judiciaire.
 2 Elles ne sont délivrées qu’aux parties en faveur desquelles les jugements ont été rendus, ou à leurs ayants droit.
@@ -718,6 +719,7 @@ Art. 151 Expéditions exécutoires
 Art. 152 Nouvelle expédition
 1 Une nouvelle expédition exécutoire n’est délivrée à la même partie qu’en vertu d’une ordonnance rendue par le président, les parties présentes ou dûment appelées.
 2 L’ordonnance du président reste annexée à la minute du jugement.
+
 3 Mention est faite à la suite de la nouvelle expédition, ainsi que de la somme qui reste due, si le jugement est acquitté en partie.
 
 Chapitre II Interprétation et révision
@@ -801,8 +803,8 @@ Art. 172 Objet
 Le tribunal, par le même jugement ou par un jugement séparé, suivant la nature de l’affaire, statue sur le fond même de la contestation qui a été l’objet du jugement rétracté.
 Art. 173 Contradiction de jugements
 Le tribunal, en admettant la demande en révision à raison de contrariété de deux jugements, rétracte le dernier rendu et ordonne l’exécution du premier.
-Art. 174 Mention sur la minute
 
+Art. 174 Mention sur la minute
 Le greffier fait mention du jugement d’interprétation ou de révision en marge de la minute du jugement primitif.
 Art. 175 Irrecevabilité d’une nouvelle demande
 La demande en interprétation et celle en révision ne sont jamais recevables :
@@ -886,8 +888,8 @@ Art. 192 Mesures probatoires
 Faits contestés
 
 1 Le juge, en statuant sur les conclusions des parties relatives aux mesures probatoires, retient les faits qu’il considère comme constants, soit à raison des déclarations des parties, soit
-en vertu d’une présomption légale.
 
+en vertu d’une présomption légale.
 2 Les procédures probatoires portent seulement sur les faits contestés, à moins que la loi ne prescrive au juge de constater lui-même la réalité des faits dont son jugement dépend.
 Art. 193 Refus
 1 Le juge peut, s’il a des éléments d’appréciation suffisants, écarter aussi les demandes relatives à des mesures probatoires dont l’exécution nécessite des délais trop étendus.
@@ -962,7 +964,6 @@ Art. 211 Refus de répondre ou absence
 Si la partie refuse de répondre ou si, sans justifier d’aucun empêchement légitime, elle ne comparaît pas en personne, le juge peut tenir contre elle les faits pour avérés.
 
 Section 2(9) Exception au mode ordinaire de procéder
-
 Art. 212 En cas de maladie ou d’infirmité
 Si une partie allègue une maladie ou infirmité grave qui l’empêche de comparaître, le juge peut se transporter, avec le greffier, pour l’entendre dans sa demeure, en présence de l’autre
 partie ou hors de sa présence, suivant les circonstances.
@@ -1043,7 +1044,6 @@ Les parties sont admises à articuler, soit à l’audience d’enquête, soit d
 ont été recueillis et le juge doit les apprécier.
 
 Section 3 Audition des témoins
-
 Art. 229 Ordre
 Les témoins sont, successivement, introduits et entendus séparément dans l’ordre réglé par celui qui les produit, en commençant par ceux du demandeur ou de la partie qui soutient les
 faits.
@@ -1120,8 +1120,8 @@ Art. 248 Exécution et avance des frais
 1 L’envoi de la commission rogatoire est fait par les soins du greffe.
 2 En statuant sur la commission rogatoire, le juge impartit à la partie qui l’a demandée un délai pour faire l’avance des frais.
 3 Si l’avance n’est pas faite dans ce délai, l’ordonnance de la commission rogatoire est nulle et non avenue et l’enquête est close si l’audition d’autres témoins n’a pas été réservée. Si,
-dans les 5 jours suivants, l’autre partie a fait l’avance des frais, l’ordonnance est exécutée.
 
+dans les 5 jours suivants, l’autre partie a fait l’avance des frais, l’ordonnance est exécutée.
 Art. 249 Requête d’une juridiction hors du canton
 1 Les commissions rogatoires décernées aux tribunaux genevois sont exécutées par le Tribunal de première instance qui délègue à cet effet l’un de ses juges, à moins que la
 commission rogatoire ne spécifie que l’exécution en est demandée à une autre juridiction.
@@ -2541,3 +2541,5 @@ n.t. : 23, 30/2, 61/1, 68/c, 82/2, 131, 176/3, 225/2, chap. IV du titre XVI, 361
 482/a, 483/1b, 491, 496/a
 32. n.t. : rectification selon 7C/1, B 2 05 (421/1)
 18.05.2010 18.05.2010
+33. n.t. : rectification selon 7C/1, B 2 05 (150)
+31.08.2010 31.08.2010
