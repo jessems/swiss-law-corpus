@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 15.01"
 title: "Règlement d’application de la loi concernant la Chambre des relations collectives de travail"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/173664/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/173666/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31262"
 format: "pdf"
 ---
@@ -19,8 +19,8 @@ Tableau historique
 du 7 juillet 1999
 (Entrée en vigueur : 15 juillet 1999)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999 (ci-après : loi),
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999 (ci-après : la loi),
 arrête :
 
 Chapitre I Procédure applicable à la conciliation
@@ -31,9 +31,9 @@ a) les associations d’employeurs et de salariés;
 b) les groupements d’employeurs ou de salariés qui, sans remplir les conditions prévues à la lettre précédente, justifient ou paraissent représenter une fraction importante de leur
 profession;
 c) l’employeur qui a un différend d’ordre collectif avec ses salariés ou, inversement, lesdits salariés avec leur employeur.
-2 Sont notamment considérées comme autorités et ayant qualité pour requérir la réunion de la chambre au sens de l’article 8, alinéa 1, de la loi :
+2 Sont notamment considérés comme autorités et ayant qualité pour requérir la réunion de la chambre au sens de l’article 8, alinéa 1, de la loi :
 a) le Conseil d’Etat;
-b) le département de la solidarité et de l’emploi; (2)
+b) le département de la solidarité et de l’emploi (2);
 c) l’office cantonal de l’inspection et des relations du travail.
 Art. 2 Différends d’ordre collectif
 1 Un différend est considéré comme étant d’ordre collectif lorsque 6 salariés au moins sont directement concernés par celui-ci.
@@ -122,7 +122,7 @@ Art. 19 Conventions collectives
 1 Si, dans le cadre de la chambre, employeurs et salariés se mettent unanimement d’accord sur les termes d’une convention collective en conformité des dispositions du code des
 obligations, la convention proprement dite est revêtue des seules signatures des parties. Un procès-verbal est annexé afin de constater la régularité de la procédure.
 2 Les parties peuvent également, d’un commun accord, charger la chambre, en sa qualité de tribunal arbitral public, de rédiger pour leur compte une convention collective.
-3 La convention collective est communiquée au service des relations du travail, conformément à la loi instituant un service des relations du travail, du 6 octobre 1943.
+3 La convention collective est communiquée au service de l’inspection du travail (3), conformément à la loi sur l'inspection et les relations du travail, du 12 mars 2004 (3).
 4 Si l’établissement d’une convention collective n’a pas pu aboutir, le procès-verbal contient le résumé des propositions faites de part et d’autre par les parties.
 Art. 20(1) Contrats types de travail
 1 La chambre édicte les contrats types de travail conformément aux articles 359 à 360f du code des obligations.
@@ -161,10 +161,13 @@ Entrée en vigueur
 
 23.02.2005
 28.02.2006
+31.08.2010
 
 03.03.2005
 28.02.2006
+31.08.2010
 
 Modifications :
 1. n. : 20A; n.t. : 20
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
+3. n.t. : rectification selon 7C/1, B 2 05 (19/3)
