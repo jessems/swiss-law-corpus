@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2009-07-30"
-source: "https://www.lexfind.ch/tolv/173072/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/173073/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ K 1 70.08
 
 Tableau historique
 du 19 juin 2002
-(Entrée en vigueur :1er août 2002)
+(Entrée en vigueur : 1 er août 2002)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
 vu la loi fédérale sur la protection de l'environnement du 7 octobre 1983 (LPE, ci-après : la loi fédérale);
@@ -66,10 +66,13 @@ technique et l'exploitation permettent et qui sont économiquement supportables.
 
 Section 2 Installations stationnaires
 Art. 6 Limitation préventive des émissions (autorisation)
-1 Les installations stationnaires au sens de l'ordonnance sont soumises à autorisation, sauf indication contraire résultant du présent règlement.
-2 Pour le surplus toutes les installations stationnaires doivent être équipées et exploitées de manière à ce qu'elles respectent la limitation des émissions fixée dans les annexes de
-l'ordonnance. Les articles 3 à 7 de l'ordonnance relative à la limitation préventive des émissions sont directement applicables.
-3 Sont réservées les autorisations qui doivent être délivrées en vertu d'autres lois ou ordonnances.
+1 La mise en place, le renouvellement ou la transformation d'une installation stationnaire productrice de chaleur alimentée en combustibles d'origine renouvelable visés par le Plan de
+mesures OPair, d'une puissance supérieure à 70 kW, est soumise à autorisation délivrée par le service de l'énergie, sur préavis du service de protection de l'air. La procédure est réglée
+à l'article 13J du règlement d'application de la loi sur l'énergie, du 31 août 1988.(8)
+2 Les installations stationnaires au sens de l'ordonnance sont soumises à autorisation, sauf indication contraire résultant du présent règlement. (8)
+3 Pour le surplus toutes les installations stationnaires doivent être équipées et exploitées de manière à ce qu'elles respectent la limitation des émissions fixée dans les annexes de
+l'ordonnance. Les articles 3 à 7 de l'ordonnance relative à la limitation préventive des émissions sont directement applicables.(8)
+4 Sont réservées les autorisations qui doivent être délivrées en vertu d'autres lois ou ordonnances. (8)
 Art. 7 Déclaration des émissions
 1 Quiconque exploite ou entend construire une installation qui émet des polluants atmosphériques doit fournir à l'autorité compétente les renseignements sur :
 a) la nature et la quantité des émissions;
@@ -95,17 +98,16 @@ l'installation pour la durée de l'assainissement.
 
 Section 3 Autorités compétentes
 Art. 10(7) Installations stationnaires destinées au chauffage
-
 Installations nouvelles
 
-1 Les installateurs ont l'obligation d'annoncer toute nouvelle installation destinée au chauffage à l'office de la sécurité civile.
-2 Lorsque l'installation est d'une puissance calorifique inférieure à 350 kW, l'office de la sécurité civile procède au contrôle de la limitation préventive des émissions.
-3 Lorsque l'installation nouvelle est d'une puissance calorifique supérieure à 350 kW, l'office de la sécurité civile transmet le dossier au service de protection de l'air qui délivre
+1 Les installateurs ont l'obligation d'annoncer toute nouvelle installation destinée au chauffage au service de la sécurité civile (9).
+2 Lorsque l'installation est d'une puissance calorifique inférieure à 350 kW, le service de la sécurité civile (9) procède au contrôle de la limitation préventive des émissions.
+3 Lorsque l'installation nouvelle est d'une puissance calorifique supérieure à 350 kW, le service de la sécurité civile (9) transmet le dossier au service de protection de l'air qui délivre
 l'autorisation, procède au contrôle de la limitation préventive des émissions et le cas échéant ordonne l'assainissement.
 Installations existantes
 
 4 Le contrôle de la limitation préventive des émissions et l'assainissement des installations stationnaires existantes destinées au chauffage des locaux d'une puissance calorifique :
-a) inférieure ou égale à 1000 kW est du ressort de l'office de la sécurité civile;
+a) inférieure ou égale à 1000 kW est du ressort du service de la sécurité civile (9);
 b) supérieure à 1000 kW est du ressort du service de protection de l'air.
 Art. 11(6)
 Art. 12 Installations stationnaires des entreprises
@@ -176,11 +178,11 @@ Une commission est chargée du suivi du plan de mesures. Elle est composée comm
 a) 1 représentant du service de protection de l'air (5);
 b) 1 représentant de la direction générale de la mobilité (5);
 c) 1 représentant du secteur de protection de l'environnement des entreprises de l'office cantonal de l'inspection et des relations du travail;
-d) 1 représentant de l'office de la sécurité civile; (7)
+
+d) 1 représentant du service de la sécurité civile (9);(7)
 e) 1 représentant du service de l'énergie (5);
 f) 1 représentant du service de l'information et de la communication du département chargé de la protection de l'environnement; (6)
 g) 1 représentant du département chargé de l'aménagement du territoire; (6)
-
 h) 1 représentant de la Ville de Genève; (6)
 i) 1 représentant de l'Association des communes genevoises. (6)
 Art. 21 Suivi du plan de mesures
@@ -268,8 +270,12 @@ R sur la protection de l'air
 11.06.2009
 
 22.07.2009
+28.07.2010
+31.08.2010
 
 30.07.2009
+05.08.2010
+31.08.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (20/b)
@@ -282,3 +288,5 @@ Modifications :
 n.t. : 10/4, 13, 18A/1, 18B/1, 20/d, 21/4;
 a. : 11
 7. n.t. : 10, 20/d
+8. n. : (d. : 6/1-3 >> 6/2-4) 6/1
+9. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2, 10/3, 10/4a, 20/d)
