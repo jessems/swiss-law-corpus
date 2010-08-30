@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 05.01"
 title: "Règlement d’exécution de la loi sur les heures d’ouverture des magasins"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/169934/fr"
+version: "2010-08-31"
+source: "https://www.lexfind.ch/tolv/169936/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30893"
 format: "pdf"
 ---
@@ -121,7 +121,7 @@ b) Salon international de l’automobile;
 c) TELECOM;
 d) fêtes de commerçants ou artisans d’un quartier ou d’une commune;
 e) animations d’associations ou de groupes de magasins d’un ou plusieurs secteurs du commerce de détail.
-2 Lorsqu'un intérêt touristique est invoqué, le service peut également prendre l'avis de Genève Tourisme. (13)
+2 Lorsqu'un intérêt touristique est invoqué, le service peut également prendre l'avis de Genève Tourisme & Bureau des congrès (16).(13)
 Art. 9C (9) Périodicité
 1 Les dérogations se rapportant aux manifestations spéciales prévues à l’article 9B, alinéa 1, lettres d et e, ne sont accordées, dans la règle, qu’une fois par année pour chaque type
 d’événement.
@@ -142,8 +142,8 @@ Chapitre IV Dispositions finales et transitoires
 Art. 10(13) Sanctions
 Les contrevenants aux dispositions du présent règlement sont passibles des sanctions administratives et des amendes prévues aux articles 32 et 34 de la loi.
 Art. 11 Clause abrogatoire
-Le règlement sur la fermeture des magasins du 26 décembre 1958 et l’arrêté du département du commerce, de l’industrie et du travail fixant les limites de l’agglomération urbaine en
-matière de fermeture des magasins du 16 juillet 1963 sont abrogés.
+Le règlement sur la fermeture des magasins, du 26 décembre 1958, et l’arrêté du département du commerce, de l’industrie et du travail fixant les limites de l’agglomération urbaine en
+matière de fermeture des magasins, du 16 juillet 1963, sont abrogés.
 Art. 12 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er février 1969.
 Art. 13(12) Dispositions transitoires
@@ -200,9 +200,11 @@ Entrée en vigueur
 
 16.12.2009
 18.05.2010
+31.08.2010
 
 24.12.2009
 18.05.2010
+31.08.2010
 
 Modifications :
 1. n.t. : 8/2
@@ -222,3 +224,4 @@ a. : 2
 a. : 2/5
 14. n.t. : intitulé du règlement, 1
 15. n.t. : rectification selon 7C/1, B 2 05 (6/5)
+16. n.t. : rectification selon 7C/1, B 2 05 (9B/2)
