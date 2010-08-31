@@ -4,8 +4,8 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/63"
 title: "Ordinanza del 22 dicembre 2004 concernente gli elementi di protezione industriale e gli elementi mobili applicabili all'importazione di prodotti agricoli trasformati"
 lang: "it"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/63/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-63-20060801-it-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/63/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-63-20100901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente gli elementi di protezione industriale
 e gli elementi mobili applicabili all’importazione
 di prodotti agricoli trasformati
-del 22 dicembre 2004 (Stato 18 luglio 2006)
+del 22 dicembre 2004 (Stato 1° settembre 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 e 10 della legge federale del 13 dicembre 19741 su l’importazione e
@@ -42,8 +42,8 @@ Determinazione degli elementi mobili
 finanze fissa l’importo degli elementi mobili.
 2 L’importo degli elementi mobili viene esaminato ogni anno ed eventualmente
 
-ridefinito, nella misura in cui variazioni di prezzo importanti non richiedano termini
-più brevi.
+ridefinito, sempre che variazioni di prezzo importanti o una modifica delle aliquote di
+dazio dei rispettivi prodotti di base non richiedano termini più brevi.2
 Art. 4
 
 Calcolo degli elementi mobili per importazioni in regime
@@ -52,16 +52,19 @@ preferenziale da Paesi membri dell’UE
 1 Per le importazioni in regime preferenziale da Paesi membri dell’UE, l’elemento
 
 mobile viene stabilito in conformità delle disposizioni contenute nella tabella IV del
-protocollo n. 2 del 26 ottobre 20042 concernente determinati prodotti agricoli trasformati.
-2 Qualora l’evoluzione dei prezzi determinasse notevoli scarti rispetto alle differenze
+protocollo n. 2 del 26 ottobre 20043 concernente determinati prodotti agricoli trasformati.
+2 Il
 
-di prezzo stabilite nel protocollo n. 2 (cpv. 1), il Dipartimento federale delle finanze,
-d’intesa con il Dipartimento dell’economia, può fissare temporaneamente elementi
+Dipartimento federale delle finanze, d’intesa con il Dipartimento federale
+dell’economia, può adattare temporaneamente gli elementi mobili, in base alla
+differenza tra i prezzi di mercato nazionali e quelli del mercato UE o a una modifica
 
 RU 2005 523
 1
 RS 632.111.72
 2
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° set. 2010 (RU 2010 3543).
+3
 RS 0.632.401.2
 
 1
@@ -70,8 +73,8 @@ RS 0.632.401.2
 
 Tariffa doganale svizzera
 
-mobili più bassi, in base alla differenza tra i prezzi di mercato nazionali e quelli
-comunitari.
+delle aliquote di dazio dei rispettivi prodotti di base. Gli importi di base secondo la
+tabella IV del protocollo n. 2 non devono essere superati.4
 Art. 5
 
 Calcolo degli elementi mobili per importazioni in regime
@@ -90,7 +93,7 @@ differenze di prezzo del grano tenero.
 4 Per le uova, il grasso vegetale e lo zucchero cristallizzato si parte dal presupposto
 
 che la differenza tra i prezzi svizzeri ed esteri dei prodotti di base corrisponde ai tributi
-riscossi all’importazione di uova in guscio della voce 3 0407.0010, di altri grassi
+riscossi all’importazione di uova in guscio della voce 5 0407.0010, di altri grassi
 alimentari preparati, senza grasso butirico, della voce 1517.9099, rispettivamente di
 zucchero cristallizzato della voce 1701.9999 della tariffa doganale.
 Art. 6
@@ -104,21 +107,23 @@ Art. 7
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 18 ottobre 1995 4 concernente il calcolo degli elementi mobili
+L’ordinanza del 18 ottobre 1995 6 concernente il calcolo degli elementi mobili
 applicabili all’importazione di prodotti agricoli trasformati è abrogata.
 Art. 8
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° febbraio 2005.5
+La presente ordinanza entra in vigore il 1° febbraio 2005.7
 
-3
 4
 5
+6
+7
 
 2
 
-RS 632.10, Allegato
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° set. 2010 (RU 2010 3543).
+RS 632.10, All.
 [RU 1995 4798 5214 5692, 1998 1592 art. 2, 1999 303 n. I 7 314 art. 3 1514 art. 2 1517
 n. II 1653 1710 3579 n. II, 2001 2091 all. n. 8]
 Il D d’entrata in vigore è stato oggetto di una Dec. presidenziale del 26 gen. 2005.
@@ -128,7 +133,7 @@ ed elementi mobili applicabili all'importazione di prodotti agricoli trasformati
 
 632.111.722
 
-Allegato6
+Allegato8
 (art. 2 e 5 cpv. 1)
 
 Fr. per
@@ -162,7 +167,7 @@ lordi
 1704.9010
 1704.9020
 
-6
+8
 
 10.—
 10.—
