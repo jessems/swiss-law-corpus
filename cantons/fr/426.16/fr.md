@@ -1,106 +1,84 @@
 ---
 jurisdiction: "FR"
 number: "426.16"
-title: "Beschluss über das Schulgeld und die Gebühren der Hochschule für Technik und Architektur Freiburg"
+title: "Verordnung über die Einschreibe- und Studiengebühren und weitere Beiträge zulasten der immatrikulierten Studierenden der Hochschule für Technik und Architektur Freiburg --> 432.12.52"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22075/fr"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/22077/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5036"
 format: "pdf"
 ---
 
 426.16
-Arrêté
-du 22 décembre 1992
+Ordonnance
+du 21 septembre 2010
 
-fixant les écolages et les taxes d’examens à l’Ecole
-d’ingénieurs et d’architectes de Fribourg
+concernant la finance d’inscription, les taxes et les
+émoluments dus par les étudiants et étudiantes
+immatriculés à l’Ecole d’ingénieurs et d’architectes de
+Fribourg
 
 Le Conseil d’Etat du canton de Fribourg
-Vu l’article 18 de la loi du 13 novembre 1991 sur l’Ecole d’ingénieurs ;
+Vu le concordat intercantonal du 9 janvier 1997 créant une Haute Ecole
+spécialisée de Suisse occidentale (HES-SO) ;
+Vu la loi du 2 octobre 2001 sur la Haute Ecole fribourgeoise de technique
+et de gestion (LHEF-TG) ;
+Vu la décision du 2 février 2008 du comité directeur de la HES-SO sur
+l’harmonisation de la taxe d’inscription ;
+Vu la loi du 13 octobre 2005 sur le tourisme ;
 Considérant :
-Compte tenu de l’évolution des frais de formation, il y a lieu de procéder à
-une adaptation partielle du montant des écolages et d’introduire des taxes
-d’examens à l’Ecole d’ingénieurs et dans les unités de formation placées
-sous sa responsabilité.
-Sur la proposition de la Direction de l’économie, des transports et de
-l’énergie,
+La taxe d’inscription et les taxes de cours perçues auprès des étudiants et
+étudiantes immatriculés dans les institutions de la HES-SO font l’objet
+d’une harmonisation ; elles sont fixées par les comités stratégique et
+directeur de la HES-SO.
+Par ailleurs, selon la loi sur le tourisme, l’Ecole d’ingénieurs et
+d’architectes de Fribourg (EIA-FR) a l’obligation de percevoir la taxe de
+séjour auprès des étudiants et étudiantes assujettis et d’en verser les
+montants à l’Union fribourgeoise du tourisme.
+Enfin, avec le développement des infrastructures informatiques et
+l’utilisation, devenue systématique, par les étudiants et étudiantes d’un
+ordinateur portable, les frais dans ce domaine, et notamment ceux qui sont
+liés aux consommables, ont sensiblement augmenté. Les coûts de
+reprographie, en particulier, ne sauraient être entièrement à la charge de
+l’EIA-FR.
+Sur la proposition de la Direction de l’économie et de l’emploi,
 
 Arrête :
-Art. 1
-Le tarif des écolages et des examens à l’Ecole d’ingénieurs et d’architectes
-de Fribourg est le suivant :
-I. Etudiants réguliers
-Fr.
-
-1. Inscription (versement unique)
-2. Ecolage (par semestre) :
-a) étudiants dont les parents sont domiciliés
-dans le canton de Fribourg
-b) étudiants dont les parents sont domiciliés
-dans un autre canton
-c) étudiants dont les parents ne sont pas domiciliés
-en Suisse
-
-50.–
-
-350.–
-1650.–
-2700.–
 1
 
-Ecole d'ingénieurs et d’architectes, écolages et taxes d'examens – A
-
-d) étudiants immatriculés mais en congé
-d’études
-3. Taxe d’examen final
+Ecole d'ingénieurs et d'architectes, taxes et émoluments – O
 
 426.16
 
-50.–
-200.–
-
-II. Auditeurs
-Fr.
-
-1. Inscription (par année)
-2. Ecolage (par heure hebdomadaire et par semestre) :
-30 francs, mais au minimum
-
-50.–
-150.–
-
-III. Stagiaires
-Les étudiants admis comme stagiaires paient les mêmes écolages que les
-étudiants réguliers dont les parents sont domiciliés dans le canton de
-Fribourg.
-IV. Perfectionnement et formation continue
-Pour les cours de perfectionnement et de formation continue, les écolages
-sont fixés de cas en cas par la Direction de l’économie et de l’emploi, sur
-la proposition de la direction de l’école.
+Art. 1
+Une finance d’inscription de 150 francs, non remboursable, est perçue lors
+du dépôt de la demande d’admission auprès de l’Ecole d’ingénieurs et
+d’architectes de Fribourg (EIA-FR).
 Art. 2
-Pour les nouveaux étudiants, l’écolage est dû dès que les études ont
-commencé. Les étudiants qui quittent l’école en cours de semestre ne
-peuvent prétendre à un remboursement partiel de l’écolage.
+Les étudiants et étudiantes s’acquittent d’une taxe semestrielle de cours de
+500 francs.
 Art. 3
-1 Lorsque des circonstances exceptionnelles le justifient, les frais d’écolage
-peuvent être réduits.
-2 La Direction de l’économie et de l’emploi décide des réductions, sur la
-proposition de la direction de l’école, et en fixe le montant.
+Le montant de la finance d’inscription et de la taxe de cours est fixé chaque
+année par les organes compétents de la HES-SO.
 Art. 4
-L’arrêté du 26 juin 1990 fixant les écolages à l’Ecole d’ingénieurs de
-Fribourg et écoles affiliées est abrogé.
+La Direction de l’économie et de l’emploi peut exceptionnellement
+accorder, dans des cas particuliers et sur requête motivée, une dispense
+totale ou partielle du paiement de la taxe de cours.
+Art. 5
+L’EIA-FR peut percevoir un montant maximal de 200 francs par an
+comprenant :
+a) le paiement de la taxe de séjour des étudiants et étudiantes qui y sont
+assujettis ;
+b) une contribution aux frais d’infrastructures informatiques et aux coûts
+des consommables informatiques utilisés par les étudiants et étudiantes.
+Art. 6
+La perception de toutes les contributions susmentionnées relève de
+l’administration de l’EIA-FR.
+Art. 7
+L’arrêté du 22 décembre 1992 fixant les écolages et les taxes d’examens à
+l’Ecole d’ingénieurs et d’architectes de Fribourg (RSF 426.16) est abrogé.
+Art. 8
+La présente ordonnance entre en vigueur avec effet rétroactif au 1er
+septembre 2010.
 
 2
-
-Ecole d'ingénieurs et d’architectes, écolages et taxes d'examens – A
-
-426.16
-
-Art. 5
-1 Cet arrêté entre en vigueur le 1er janvier 1993 ; il s’applique pour la
-première fois à l’écolage dû pour le semestre d’été 1993.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-imprimé en livrets.
-
-3
