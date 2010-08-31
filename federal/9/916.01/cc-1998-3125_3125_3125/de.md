@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100801-de-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. August 2010)
+vom 7. Dezember 1998 (Stand am 1. September 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -1231,8 +1231,8 @@ Ziff. I der V vom 1. März 2006 (AS 2006 889), Ziff. II Abs. 1 der V vom 9. Juni
 der V vom 16. Mai 2007 (AS 2007 2327), Ziff. III Abs. 1 der V vom 14. Nov. 2007
 (AS 2007 6225), Ziff. IV Abs. 1 der V vom 25. Juni 2008 (AS 2008 3559), Ziff. I der
 V vom 6. Mai 2009 (AS 2009 2585), Ziff. I der V des EVD vom 18. Juni 2009
-(AS 2009 3141) und vom 21. Juni 2010 (AS 2010 2851 2855) sowie Ziff. I der V des
-BLW vom 22. Juli 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3413).
+(AS 2009 3141), vom 21. Juni 2010 (AS 2010 2851 2855) und Ziff. I der V des BLW
+vom 23. Aug. 2010, in Kraft seit 1. Sept. 2010 (AS 2010 3841).
 
 20
 
@@ -2507,17 +2507,17 @@ Tarif-Nr. Zollansatz
 
 6.00
 5.00
-9.00 *
+6.00 *
 4.85
-9.00 *
+6.00 *
 0.35
-0.80 *
-8.00 *
+0.50 *
+5.00 *
 4.85
-8.00 *
+5.00 *
 0.35
-0.80 *
-9.00 *
+0.50 *
+6.00 *
 4.85
 0.00
 0.00
@@ -2529,16 +2529,16 @@ Tarif-Nr. Zollansatz
 0.95
 51.00
 0.95
-1.50
+0.25 *
 45.90
 0.00
-3.00
+1.00 *
 13.00
 0.15
 0.95
 28.35
+10.00 *
 16.00 *
-20.00 *
 3.00
 
 Tarif-Nr. Zollansatz
@@ -2581,40 +2581,40 @@ Tarif-Nr. Zollansatz
 1102.9062
 
 6.00
-8.00 *
-0.90 *
-9.00 *
+5.00 *
+0.60 *
+6.00 *
 4.85
-8.00 *
+5.00 *
 1.25
-0.80 *
-8.00 *
+0.50 *
+5.00 *
 4.85
-8.00 *
+5.00 *
 0.35
-0.90 *
+0.60 *
 17.00
 0.00
 0.00
 0.00
 5.00
-16.00 *
-16.00 *
-15.00 *
-9.00
-18.00
-1.10
-43.00
 10.00 *
+10.00 *
+11.00 *
+5.50 *
+11.00 *
+0.20 *
+43.00
+8.00 *
 0.95
 3.35
 0.40
 0.95
 8.00
-20.00 *
-0.50 *
-18.00 *
-21.00 *
+13.00 *
+0.30 *
+14.00 *
+15.00 *
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2656,39 +2656,39 @@ Tarif-Nr. Zollansatz
 1103.1111
 
 0.00
-10.00 *
-1.25
-0.90 *
-8.00 *
-4.85
 8.00 *
 1.25
-0.80 *
-8.00 *
+0.60 *
+5.00 *
 4.85
-8.00 *
+5.00 *
+1.25
+0.50 *
+5.00 *
+4.85
+5.00 *
 0.35
 0.00
 2.00
 2.00
 5.00
 0.00
-1.60 *
-1.60 *
-1.50 *
-0.55
-2.70
+1.00 *
+1.00 *
+1.10 *
+0.35 *
+1.65 *
 45.90
 0.85
-1.00 *
+0.80 *
 0.00
 0.00
 0.95
 0.00
 0.25
-2.00 *
-21.00 *
-12.00 *
+1.30 *
+15.00 *
+10.00 *
 4.85
 
 Tarif-Nr. Zollansatz
@@ -2731,18 +2731,18 @@ Tarif-Nr. Zollansatz
 1103.1112
 
 5.00
-10.00 *
-9.00 *
+8.00 *
+6.00 *
 0.35
-0.80 *
-8.00 *
+0.50 *
+5.00 *
 4.85
-8.00 *
+5.00 *
 1.25
-0.80 *
-8.00 *
+0.50 *
+5.00 *
 4.85
-9.00 *
+6.00 *
 0.00
 0.00
 0.00
@@ -2751,10 +2751,10 @@ Tarif-Nr. Zollansatz
 40.00
 55.00
 51.50
-4.15
+2.55 *
 42.00
-6.00
-2.50 *
+1.00 *
+2.00 *
 0.95
 3.35
 0.95
@@ -2762,9 +2762,9 @@ Tarif-Nr. Zollansatz
 0.00
 57.00
 0.95
-18.00 *
-23.00 *
-21.00 *
+12.00 *
+16.00 *
+15.00 *
 
 31
 
@@ -2845,7 +2845,7 @@ Tarif-Nr. Zollansatz
 10.35
 10.35
 10.35
-12.00 *
+9.00 *
 3.00
 5.00
 0.00
@@ -2951,16 +2951,16 @@ Tarif-Nr. Zollansatz
 1504.1091
 1505.0091
 
-21.00 *
-21.00 *
-1.00
-21.00 *
-23.00 *
-21.00 *
-27.00 *
 15.00 *
+17.00 *
+1.00
+15.00 *
+17.00 *
+15.00 *
+21.00 *
+13.00 *
 2.00
-26.00 *
+20.00 *
 2.00
 20.00
 0.00
@@ -3185,15 +3185,15 @@ Tarif-Nr. Zollansatz
 1504.3010
 1506.0012
 
-15.00 *
-19.00
-23.00 *
-21.00 *
-22.00
-26.00
-22.00
-20.00 *
-26.00
+13.00 *
+14.00 *
+17.00 *
+17.00 *
+17.00 *
+19.00 *
+17.00 *
+14.00 *
+19.00 *
 6.00
 12.00
 0.00
@@ -3288,10 +3288,10 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 0.00
-2.00
+0.00 *
 0.00
 0.00
-10.00 *
+6.00 *
 0.00
 2.00
 0.00
@@ -3345,14 +3345,14 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 10.00
-10.00 *
-10.00 *
-7.00 *
+6.00 *
+6.00 *
+3.00 *
 1.00
 0.00
 2.00
 6.00
-163.70 *
+163.35 *
 13.00
 0.00
 
@@ -3399,14 +3399,14 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 17.00
-10.00 *
+6.00 *
 0.00
 0.00
 0.00
 0.00
 4.00
-4.00
-10.90 *
+2.00 *
+7.25 *
 19.00
 
 Tarif-Nr. Zollansatz
@@ -3452,14 +3452,14 @@ Tarif-Nr. Zollansatz
 3.00
 0.00
 19.00
-14.00 *
+10.00 *
 15.00
 0.00
 0.00
-5.00 *
+3.00 *
 0.00
-10.90 *
-10.90 *
+7.25 *
+7.25 *
 0.00
 
 [1] Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
@@ -4029,8 +4029,6 @@ Tarifnummer
 1093
 1098
 9020
-9063
-9068
 
 38
 
@@ -4093,8 +4091,6 @@ brutto
 82.65
 85.45
 1.00
-245.05
-244.40
 
 Ergänzender Text
 
@@ -4110,6 +4106,8 @@ brutto
 [1]
 (Fr.)
 
+9063
+9068
 9071
 9079
 9081
@@ -4119,6 +4117,8 @@ brutto
 
 Ergänzender Text
 
+245.05
+244.40
 225.50
 239.00
 204.20
@@ -5134,8 +5134,6 @@ Kopra
 0010
 
 48.00
-43.00
-43.00
 
 9010
 9040
@@ -5147,6 +5145,9 @@ Rapssamen
 andere:
 Rübsensamen
 Rapssamen
+
+43.00
+43.00
 
 0010
 0040
@@ -5872,8 +5873,9 @@ und Teilzollkontingente bei der
 Einfuhr von Landwirtschaftsprodukten
 1. Marktordnung Tiere der Pferdegattung
 Nummer des
-Erzeugnis
 Zollkontingentes
+
+Erzeugnis
 
 Tarifnummer(n)
 
@@ -5898,7 +5900,7 @@ Tiere der Pferdegattung
 9021
 9095
 
-3322
+3 822
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
@@ -5906,23 +5908,22 @@ Tiere der Pferdegattung
 
 52
 
-Bereinigt gemäss Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628), Ziff. I Abs. 2 der
-V vom 10. Jan. 2001 (AS 2001 299), Anhang Ziff. 14 der V vom 3. Juli 2001
-(AS 2001 2091), Ziff. II Abs. 1 der V vom 21. Sept. 2001 (AS 2001 2583), Ziff. I der
-V vom 8. März 2002 (AS 2002 1482), Ziff. II der V vom 26. Juni 2002 (AS 2002 1789),
-Ziff. II der V vom 16. Okt. 2002 (AS 2002 3486), Ziff. II Abs. 1 der V vom
-26. Nov. 2003 (AS 2003 5397), Anhang Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang
-mit Abkommen vom 26. Okt. 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Anhang Ziff. 5 der V vom
-1. März 2006 über die Änderung der Anhänge zum Zolltarifgesetz und weiterer Erlasse
-im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetreide (AS 2006 867),
-Ziff. II der V vom 9. Juni 2006 (AS 2006 2507), Anhang 4 Ziff. II 11 der V vom
+Bereinigt gemäss Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628), Ziff. I Abs. 2 der V
+vom 10. Jan. 2001 (AS 2001 299), Anhang Ziff. 14 der V vom 3. Juli 2001 (AS 2001
+2091), Ziff. II Abs. 1 der V vom 21. Sept. 2001 (AS 2001 2583), Ziff. I der V vom
+8. März 2002 (AS 2002 1482), Ziff. II der V vom 26. Juni 2002 (AS 2002 1789), Ziff. II
+der V vom 16. Okt. 2002 (AS 2002 3486), Ziff. II Abs. 1 der V vom 26. Nov. 2003 (AS
+2003 5397), Anhang Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im
+Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom
+26. Okt. 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Anhang Ziff. 5 der V vom 1. März 2006 über die Änderung
+der Anhänge zum Zolltarifgesetz und weiterer Erlasse im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetreide (AS 2006 867), Anhang 4 Ziff. II 11 der V vom
 28. Juni 2006 (AS 2006 2995), Ziff. I Abs. 1 der V vom 8. Nov. 2006 (AS 2006 4845),
-Ziff. II Abs. 1 der V vom 16. Mai 2007 (AS 2007 2327), Ziff. III 2 der V vom
-27. Juni 2007 (AS 2007 3417), Ziff. I der V des EVD vom 17. Okt. 2007 (AS 2007 4971),
-Ziff. III Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. IV der V des EVD vom
-25. Juni 2008 (AS 2008 3559), Ziff. II Abs. 1 der V vom 18. Nov. 2009 (AS 2009 5871)
-und Ziff. I der V des BLW vom 10. Juni 2010, in Kraft seit 10. Juni 2010
-(AS 2010 2761).
+Ziff. II Abs. 1 der V vom 16. Mai 2007 (AS 2007 2327), Ziff. III 2 der V vom 27. Juni
+2007 (AS 2007 3417), Ziff. I der V des EVD vom 17. Okt. 2007 (AS 2007 4971), Ziff. III
+Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. IV der V des EVD vom 25. Juni
+2008 (AS 2008 3559), Ziff. II Abs. 1 der V vom 18. Nov. 2009 (AS 2009 5871) und Ziff.
+I der V des BLW vom 10. Juni 2010 (AS 2010 2761) und Ziff. I der V vom 18. Aug.
+2010, in Kraft seit 1. Sept. 2010 (AS 2010 3565).
 
 916.01
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100801-it-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 1° agosto 2010)
+del 7 dicembre 1998 (Stato 1° settembre 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -1243,13 +1243,13 @@ dal n. II cpv. 1 delle O del 26 nov. 2003 (RU 2003 5397), del 23 giu. 2004 (RU 2
 3055), dal n. 5 dell’all. all’ O del 22 dic. 2004 concernente la modifica della tariffa
 doganale allegata alla L sulla tariffa delle dogane e altri decreti in correlazione con l’Acc.
 del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasformati
-(RU 2005 503), dal n. I dell’O del 1° mar. 2006 (RU 2006 889), dal n. II cpv. 1 dell’O del
-9 giu. 2006 (RU 2006 2507), dal n. II 11 dell’all. 4 all’O del 28 giu. 2006 (RU 2006
+(RU 2005 503), dal n. I dell’O del 1° mar. 2006 (RU 2006 889), dal n. II cpv. 1 dell’O
+del 9 giu. 2006 (RU 2006 2507), dal n. II 11 dell’all. 4 all’O del 28 giu. 2006 (RU 2006
 2995), dal n. II cpv. 1 dell’O del 16 mag. 2007 (RU 2007 2327), dal n. III cpv. 1 dell’O
 del 14 nov. 2007 (RU 2007 6225), dal n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 2008
 3559), dal n. I dell’O del 6 mag. 2009 (RU 2009 2585), dai n. I delle O del DFE del
-18 giu. 2009 (RU 2009 3141), del 21 giu. 2010 (RU 2010 2851 2855) e dell'UFAG del
-22 lug. 2010, in vigore dal 1° ago. 2010 (RU 2010 3413).
+18 giu. 2009 (RU 2009 3141), del 21 giu. 2010 (RU 2010 2851 2855), e del 23 ago. 2010,
+in vigore dal 1° ago. 2010 (RU 2010 3841).
 
 19
 
@@ -2480,8 +2480,8 @@ Testo complementare
 
 Agricoltura
 
-13. Disciplinamento del mercato: cereali da semina, alimenti per
-animali e semi oleosi
+13. Disciplinamento del mercato: cereali da semina,
+alimenti per animali e semi oleosi
 13.1 Aliquote di dazio
 Voce di
 tariffa
@@ -2545,17 +2545,17 @@ di dazio
 
 6.00
 5.00
-9.00 *
+6.00 *
 4.85
-9.00 *
+6.00 *
 0.35
-0.80 *
-8.00 *
+0.50 *
+5.00 *
 4.85
-8.00 *
+5.00 *
 0.35
-0.80 *
-9.00 *
+0.50 *
+6.00 *
 4.85
 0.00
 0.00
@@ -2567,16 +2567,16 @@ di dazio
 0.95
 51.00
 0.95
-1.50
+0.25 *
 45.90
 0.00
-3.00
+1.00 *
 13.00
 0.15
 0.95
 28.35
+10.00 *
 16.00 *
-20.00 *
 3.00
 38.00
 38.00
@@ -2589,7 +2589,7 @@ di dazio
 10.35
 10.35
 10.35
-12.00 *
+9.00 *
 3.00
 5.00
 0.00
@@ -2653,50 +2653,50 @@ di dazio
 [1]
 
 6.00
-8.00 *
-0.90 *
-9.00 *
+5.00 *
+0.60 *
+6.00 *
 4.85
-8.00 *
+5.00 *
 1.25
-0.80 *
-8.00 *
+0.50 *
+5.00 *
 4.85
-8.00 *
+5.00 *
 0.35
-0.90 *
+0.60 *
 17.00
 0.00
 0.00
 0.00
 5.00
-16.00 *
-16.00 *
-15.00 *
-9.00
-18.00
-1.10
-43.00
 10.00 *
+10.00 *
+11.00 *
+5.50 *
+11.00 *
+0.20 *
+43.00
+8.00 *
 0.95
 3.35
 0.40
 0.95
 8.00
-20.00 *
-0.50 *
-18.00 *
-21.00 *
-21.00 *
-21.00 *
-1.00
-21.00 *
-23.00 *
-21.00 *
-27.00 *
+13.00 *
+0.30 *
+14.00 *
 15.00 *
+15.00 *
+17.00 *
+1.00
+15.00 *
+17.00 *
+15.00 *
+21.00 *
+13.00 *
 2.00
-26.00 *
+20.00 *
 2.00
 20.00
 0.00
@@ -2762,39 +2762,39 @@ di dazio
 [1]
 
 0.00
-10.00 *
-1.25
-0.90 *
-8.00 *
-4.85
 8.00 *
 1.25
-0.80 *
-8.00 *
+0.60 *
+5.00 *
 4.85
-8.00 *
+5.00 *
+1.25
+0.50 *
+5.00 *
+4.85
+5.00 *
 0.35
 0.00
 2.00
 2.00
 5.00
 0.00
-1.60 *
-1.60 *
-1.50 *
-0.55
-2.70
+1.00 *
+1.00 *
+1.10 *
+0.35 *
+1.65 *
 45.90
 0.85
-1.00 *
+0.80 *
 0.00
 0.00
 0.95
 0.00
 0.25
-2.00 *
-21.00 *
-12.00 *
+1.30 *
+15.00 *
+10.00 *
 4.85
 4.85
 10.35
@@ -2871,18 +2871,18 @@ di dazio
 [1]
 
 5.00
-10.00 *
-9.00 *
+8.00 *
+6.00 *
 0.35
-0.80 *
-8.00 *
+0.50 *
+5.00 *
 4.85
-8.00 *
+5.00 *
 1.25
-0.80 *
-8.00 *
+0.50 *
+5.00 *
 4.85
-9.00 *
+6.00 *
 0.00
 0.00
 0.00
@@ -2891,10 +2891,10 @@ di dazio
 40.00
 55.00
 51.50
-4.15
+2.55 *
 42.00
-6.00
-2.50 *
+1.00 *
+2.00 *
 0.95
 3.35
 0.95
@@ -2902,18 +2902,18 @@ di dazio
 0.00
 57.00
 0.95
-18.00 *
-23.00 *
-21.00 *
+12.00 *
+16.00 *
 15.00 *
-19.00
-23.00 *
-21.00 *
-22.00
-26.00
-22.00
-20.00 *
-26.00
+13.00 *
+14.00 *
+17.00 *
+17.00 *
+17.00 *
+19.00 *
+17.00 *
+14.00 *
+19.00 *
 6.00
 12.00
 0.00
@@ -2927,31 +2927,6 @@ Importazione di prodotti agricoli
 
 Voce di
 tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
 
 1108.1320
 1108.1912
@@ -3010,6 +2985,10 @@ di dazio
 1802.0010
 2102.2021
 
+Aliquota
+di dazio
+[1]
+
 0.00
 5.00
 6.00
@@ -3064,8 +3043,29 @@ di dazio
 0.00
 0.00
 0.00
-2.00
+0.00 *
 0.00
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
 
 1108.1410
 1108.1991
@@ -3434,7 +3434,7 @@ di dazio
 [1]
 
 0.00
-10.00 *
+6.00 *
 0.00
 2.00
 0.00
@@ -3462,14 +3462,14 @@ Aliquota
 di dazio
 [1]
 
-10.00 *
-10.00 *
-7.00 *
+6.00 *
+6.00 *
+3.00 *
 1.00
 0.00
 2.00
 6.00
-163.70 *
+163.35 *
 13.00
 0.00
 
@@ -3490,14 +3490,14 @@ di dazio
 2309.9082
 3809.1010
 
-10.00 *
+6.00 *
 0.00
 0.00
 0.00
 0.00
 4.00
-4.00
-10.90 *
+2.00 *
+7.25 *
 19.00
 
 Voce di
@@ -3517,17 +3517,17 @@ Aliquota
 di dazio
 [1]
 
-14.00 *
+10.00 *
 15.00
 0.00
 0.00
-5.00 *
+3.00 *
 0.00
-10.90 *
-10.90 *
+7.25 *
+7.25 *
 0.00
 
-[1] Le nuove aliquote di dazio sono contrassegnate con un «*».
+[1] Le nuove aliquote di dazio sono contrassegnate con «*».
 
 13.2 Per le seguenti voci di tariffa non è richiesto alcun PGI
 0713.1012
@@ -5433,6 +5433,9 @@ Frazioni di olio di arachide aventi un punto di fusione più
 elevato (parzialmente idrogenate/frazionate)
 Altri (raffinati)
 
+95.00
+76.00
+
 1010
 9010
 
@@ -5447,9 +5450,6 @@ Altri (raffinati)
 Altri oli di oliva, miscele
 
 60.00
-
-95.00
-76.00
 
 Nel contempo prezzo soglia
 Nel contempo prezzo soglia
@@ -5910,7 +5910,17 @@ Prodotto
 
 Voce(i) di tariffa
 
-Volume del contingente doganale (capi)
+Volume del
+contingente doganale
+(capi)
+
+[1]
+
+[1]
+
+[1]
+
+[1]
 
 01
 
@@ -5921,7 +5931,9 @@ Animali della specie equina
 9021
 9095
 
-3322
+3 822
+
+[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
 2. Disciplinamento del mercato: animali da allevamento
 e da reddito, sperma di bovini
@@ -5971,14 +5983,16 @@ II cpv. 1 dell’O del 21 set. 2001(RU 2001 2583), il n. I dell’O dell’8 mar
 n. II cpv. 1 dell’O del 26 nov. 2003 (RU 2003 5397), il n. 5 dell’all. all’O del 22 dic. 2004
 concernente la modifica della tariffa doganale allegata alla L sulla tariffa delle dogane e
 altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti
-i prodotti agricoli trasformati (RU 2005 503), il n. 5 dell’all. all’O del 1° mar. 2006 concernente la modifica degli allegati alla legge sulla tariffa delle dogane e di altri atti legislativi nell’ambito della soppressione della denaturazione di cereali panificabili (RU 2006
-867), il n. II cpv. 1 dell’O del 9 giu. 2006 (RU 2006 2507), il n. II 11 dell’all. 4 all’O del
-28 giu. 2006 (RU 2006 2995), il n. I cpv. 1 dell’O dell’8 nov. 2006 (RU 2006 4845), il n.
-II cpv. 1 dell’O del 16 mag. 2007 (RU 2007 2327), il n. I dell’O del DFE del 17 ott. 2007
-(RU 2007 4971), il n. III 2 dell’O dell’UFAG del 27 giu. 2007 (RU 2007 3417), il n. III
-cpv. 1 dell’O del 14 nov. 2007 (RU 2007 6225), il n. IV cpv. 1 dell’O del 25 giu. 2008
-(RU 2008 3559), il n. II cpv. 1 dell'O del 18 nov. 2009 (RU 2009 5871) e dal n. I dell'O
-dell'UFAG del 10 giu. 2010, in vigore dal 10 giu. 2010 (RU 2010 2761).
+i prodotti agricoli trasformati (RU 2005 503), il n. 5 dell’all. all’O del 1° mar. 2006
+concernente la modifica degli allegati alla legge sulla tariffa delle dogane e di altri atti legislativi nell’ambito della soppressione della denaturazione di cereali panificabili (RU
+2006 867), il n. II 11 dell’all. 4 all’O del 28 giu. 2006 (RU 2006 2995), il n. I cpv. 1
+dell’O dell’8 nov. 2006 (RU 2006 4845), il n. II cpv. 1 dell’O del 16 mag. 2007 (RU 2007
+2327), il n. I dell’O del DFE del 17 ott. 2007 (RU 2007 4971), il n. III 2 dell’O
+dell’UFAG del 27 giu. 2007 (RU 2007 3417), il n. III cpv. 1 dell’O del 14 nov. 2007
+(RU 2007 6225), il n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 2008 3559), il n. II cpv. 1
+dell'O del 18 nov. 2009 (RU 2009 5871), il n. I dell'O dell'UFAG del 10 giu. 2010
+(RU 2010 2761) e il n. I dell'O del 18 ago. 2010, in vigore dal 1° set. 2010 (RU 2010
+3565).
 
 49
 
@@ -6089,11 +6103,6 @@ specie bovina
 2110
 2210
 2910
-0204. 1010
-Carne koscher di animali della specie
-ovina
-2110
-2210
 
 05.1
 
@@ -6103,6 +6112,10 @@ ovina
 05.4
 
 50
+
+Carne koscher di animali della specie
+
+0204. 1010
 
 22 500
 
@@ -6137,20 +6150,10 @@ doganale
 
 [1]
 
-05.5
+ovina
 
-Carne halal di animali della specie
-Bovina
-
-05.6
-
-Carne halal di animali della specie
-Ovina
-
-05.7
-
-Altre carni
-
+2110
+2210
 2310
 3010
 4110
@@ -6202,8 +6205,20 @@ Altre carni
 2091
 3011
 3091
-0204. 1010
-2110
+
+05.5
+
+Carne halal di animali della specie
+Bovina
+
+05.6
+
+Carne halal di animali della specie
+Ovina
+
+05.7
+
+Altre carni
 
 350
 
@@ -6237,6 +6252,8 @@ doganale
 
 [1]
 
+0204. 1010
+2110
 2210
 2310
 3010
@@ -6266,8 +6283,6 @@ doganale
 
 05.712
 
-05.713
-
 52
 
 di cui carne della specie bovina dei
@@ -6283,14 +6298,14 @@ di cui carne del cosiddetto US-Style-Beef: 0201. 2091
 0202. 2091
 3091
 [b] quantità minima
-di cui carne della specie bovina della
 0201. 1011
+di cui carne della specie bovina della
 qualità «high grade», conforme alle
 1091
 disposizioni dell’Ufficio federale
 2011
-delle voci seguenti:
 2091
+delle voci seguenti:
 3011
 3091
 0202. 1011
@@ -6300,11 +6315,6 @@ delle voci seguenti:
 3011
 3091
 [c] quantità minima
-di cui il rimanente:
-0201. 2091
-3091
-0202. 2091
-3091
 
 2000
 [a]
@@ -6314,8 +6324,6 @@ di cui il rimanente:
 
 500
 [c]
-
-–
 
 916.01
 
@@ -6341,6 +6349,12 @@ doganale
 
 [1]
 
+05.713
+
+di cui il rimanente:
+
+–
+
 05.72
 
 di cui carne ovina delle voci seguenti:
@@ -6350,17 +6364,10 @@ di cui carne ovina delle voci seguenti:
 [d] quantità minima
 di cui carne equina delle voci seguenti:
 
-06
-06.1
-
-06.2
-
-06.3
-
-06.4
-
-77
-
+0201. 2091
+3091
+0202. 2091
+3091
 0206. 1011
 2110
 0204. 1010
@@ -6372,6 +6379,20 @@ di cui carne equina delle voci seguenti:
 4210
 4310
 0205. 0010
+
+4000
+[e]
+
+06
+06.1
+
+06.2
+
+06.3
+
+06.4
+
+77
 
 [e] quantità minima
 Animali per la macellazione, carne
@@ -6408,16 +6429,10 @@ di pollame
 1481
 1491
 2410
-2510
-2611
-2621
-2791
 
 4500
 [d]
 
-4000
-[e]
 54 500
 583
 
@@ -6458,6 +6473,10 @@ doganale
 
 [1]
 
+2510
+2611
+2621
+2791
 3211
 3291
 3311
@@ -6521,33 +6540,19 @@ Latte e latticini, in equivalente latte:
 
 0401.
 
-0406
-[2]
-
-0401.
-
-1010
-2010
-
 di cui:
-07.1
 
 54
-
-Latte proveniente dalle zone franche
 
 Contingente
 doganale
 (tonnellate)
 [1]
 
+0406
+[2]
+
 527 000
-(litri al giorno)
-
-62 128
-[3]
-
-(tonnellate)
 
 916.01
 
@@ -6566,6 +6571,26 @@ tariffa
 [1]
 
 [1]
+
+07.1
+
+Latte proveniente dalle zone franche
+
+0401.
+
+Contingente
+doganale
+(tonnellate)
+[1]
+(litri al giorno)
+
+1010
+2010
+
+62 128
+[3]
+
+(tonnellate)
 
 07.2
 
@@ -6596,11 +6621,6 @@ Burro e altre materie grasse del latte
 07.6
 
 Altri latticini
-
-Contingente
-doganale
-(tonnellate)
-[1]
 
 9051
 ex0403.9091
@@ -6652,12 +6672,6 @@ ex
 3090
 4010
 4021
-4029
-4081
-4089
-9011
-9019
-9021
 
 100
 
@@ -6693,6 +6707,12 @@ doganale
 (tonnellate)
 [1]
 
+4029
+4081
+4089
+9011
+9019
+9021
 9031
 9039
 9051
@@ -6731,8 +6751,6 @@ Contingente doganale (tonnellate, lordo)
 09.1
 09.1.1
 
-09.2.1
-
 Uova di volatili, in guscio, di cui
 0407. 0010
 Uova di consumo
@@ -6753,11 +6771,8 @@ all’allegato 1 tabella 9 dell’ordinanza del
 23 aprile 200880 sulla protezione degli
 animali.
 
-10
-
-Prodotti di uova essiccate
-
 09.2
+09.2.1
 
 78
 79
@@ -6769,17 +6784,11 @@ Valido dal 1° dic. 2009
 Valido dal 1° dic. 2009
 RS 455.1
 
-0408. 1110
-9110
-3502. 1110
-
 33 735
 16 428
 1 000
 17 307
 1 000
-
-977
 
 916.01
 
@@ -6799,6 +6808,16 @@ Contingente doganale (tonnellate, lordo)
 [1]
 
 [1]
+
+10
+
+Prodotti di uova essiccate
+
+0408. 1110
+9110
+3502. 1110
+
+977
 
 11
 
@@ -6870,7 +6889,6 @@ Patate, comprese patate da semina
 14.1
 14.1.1
 14.1.2
-14.2
 
 81
 82
@@ -6879,7 +6897,6 @@ Aumento temporaneo del contingente
 doganale per il 201081
 Aumento temporaneo del contingente
 doganale per il 201082
-Prodotti a base di patate
 
 0701.1010
 9010
@@ -6890,16 +6907,6 @@ Prodotti a base di patate
 0701.9010
 
 800
-
-0710.1010
-9021
-0712.9021
-1105.1011
-2011
-2001.9031
-2004.1012
-
-4 000
 
 3 300
 
@@ -6928,6 +6935,17 @@ doganale (tonnellate)
 
 [1]
 
+14.2
+
+Prodotti a base di patate
+
+0710.1010
+9021
+0712.9021
+1105.1011
+2011
+2001.9031
+2004.1012
 1013
 1092
 1093
@@ -6939,6 +6957,9 @@ doganale (tonnellate)
 2093
 9921
 9951
+
+4 000
+
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
 8. Disciplinamento del mercato: ortaggi e legumi
@@ -6963,8 +6984,6 @@ Ortaggi o legumi
 0702.
 
 0703.
-
-0704.
 
 58
 
@@ -6997,14 +7016,6 @@ doganale
 1071
 9010
 9011
-9020
-9021
-9090
-1010
-1011
-1020
-1021
-1090
 
 166.076
 [2]
@@ -7027,6 +7038,8 @@ di tariffa
 
 [1]
 
+0704.
+
 0705.
 
 Contingente
@@ -7034,6 +7047,14 @@ doganale
 (tonnellate)
 [1]
 
+9020
+9021
+9090
+1010
+1011
+1020
+1021
+1090
 1091
 2010
 2011
@@ -7081,14 +7102,6 @@ doganale
 2921
 2930
 2931
-2940
-2941
-2950
-2951
-2960
-2961
-2970
-2971
 
 59
 
@@ -7102,10 +7115,12 @@ doganale
 Agricoltura
 
 Prodotto
-[1]
 
 Voce/i
 di tariffa
+
+[1]
+
 [1]
 
 0706.
@@ -7123,6 +7138,14 @@ doganale
 (tonnellate)
 [1]
 
+2940
+2941
+2950
+2951
+2960
+2961
+2970
+2971
 1010
 1011
 1020
@@ -7170,14 +7193,6 @@ doganale
 2011
 2090
 3010
-3011
-4010
-4011
-4020
-4021
-4090
-4091
-6011
 
 916.01
 
@@ -7202,6 +7217,14 @@ doganale
 (tonnellate)
 [1]
 
+3011
+4010
+4011
+4020
+4021
+4090
+4091
+6011
 6012
 6090
 7010
