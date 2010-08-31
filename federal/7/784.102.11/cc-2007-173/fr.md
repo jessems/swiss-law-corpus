@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Ordonnance de l'OFCOM du 9 mars 2007 sur la gestion des fréquences et les concessions de radiocommunication (OOGC)"
 short: "OOGC"
 lang: "fr"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20100401-fr-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20100901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20100901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de radiocommunication
 
 784.102.11
 
-du 9 mars 2007 (Etat le 1er avril 2010)
+du 9 mars 2007 (Etat le 1er septembre 2010)
 
 L’Office fédéral de la communication,
 vu les art. 8, al. 2, 10, al. 4, 12, 16 al. 1, 32, et 56, al. 2, de l’ordonnance du
@@ -734,8 +734,8 @@ Annexe 17
 
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 sept. 2007 (RO 2007 4429). Mise à jour selon le ch. II de l’O de l’OFCOM du 30 nov. 2007,
 (RO 2007 7087), le ch. I des O de l’OFCOM du 28 avril 2008 (RO 2008 1915) du 5 déc. 2008 (RO 2008 6475), le ch. II al. 1 de l’O de l’OFCOM du
-18 mars 2009 (RO 2009 1089), le ch. I des O de l’OFCOM du 17 août 2009 (RO 2009 4231), du 4 déc. 2009 (RO 2009 6545) et du 15 mars 2010, en vigueur
-depuis le 1er avril 2010 (RO 2010 961).
+18 mars 2009 (RO 2009 1089), le ch. I des O de l’OFCOM du 17 août 2009 (RO 2009 4231), du 4 déc. 2009 (RO 2009 6545), du 15 mars 2010 (RO 2010 961)
+et du 16 août 2010, en vigueur depuis le 1er sept. 2010 (RO 2010 3551).
 Voir RS 784.101.21 annexe 2
 
 148,500
@@ -1089,47 +1089,53 @@ Télécommunications
 
 9
 
-–
+40,990
+
+40,990
 
 –
 
 40,665
 
-40,710
+40,710 –
 
-161,2875 –
+40,710 –
 
 –
 
-161,3125 MHz
+–
+
+87,500
+
+121,450
+
+72,2375 –
+
+40,695
+
+–
+
+40,660
 
 MHz
 
-148,775
+MHz
+
+MHz
 
 MHz
 
 MHz
 
-148,100
+MHz
+
+MHz
+
+MHz
 
 121,550
 
 108,000
-
-121,5125 MHz
-
-–
-
-121,450
-
-MHz
-
-MHz
-
-MHz
-
-MHz
 
 MHz
 
@@ -1137,49 +1143,33 @@ MHz
 
 72,2625 MHz
 
-40,990
-
-40,695
-
 40,700
 
 40,700
+
+–
 
 35,225
 
+–
+
+40,660
+
 39,600
-
-kHz
-
-kHz
-
-121,4875 –
-
-–
-
-87,500
-
-72,2375 –
-
-–
-
-–
-
-40,660
-
-–
-
-40,660
-
-–
 
 34,995
 
-– 27880,000
+37,500
 
-27810,000
+31,400 –
 
-31,400
+kHz
+
+27810,000 – 27880,000
+
+30,000 –
+
+kHz
 
 – 27100,000
 
@@ -1187,12 +1177,6 @@ kHz
 
 kHz
 42
-
-2,5
-
-1
-
-250
 
 100
 
@@ -1206,23 +1190,25 @@ kHz
 
 100
 
+100
+
 10
 
 100
 
 100
 
+1
+
 100
-
-W ERP
-
-mW ERP
-
-W
 
 mW ERP
 
 nW ERP
+
+mW ERP
+
+mW ERP
 
 mW ERP
 
@@ -1276,6 +1262,8 @@ Gamme de fréquences
 
 1009-01
 
+1006-04
+
 1013-02
 
 1002-02
@@ -1284,24 +1272,14 @@ Gamme de fréquences
 
 Equipements radio pour services d’urgences
 
-Recherche et suivi d’animaux
-
-Fréquence d’urgence aéronautique
-
-Equipements radio pour services d’urgences
-
 Applications audio sans fil
 
 Applications sylvicoles
 
-Télécommande de modèles réduits (aéronef)
+Télécommande de modèles réduits
+(véhicules et bateaux)
 
-0504-01
-
-1003-02
-
-0101-01
-0101-02
+Télécommande de modèles réduits (aéronefs)
 
 0104-01
 0504-02
@@ -1311,6 +1289,8 @@ Télécommande de modèles réduits (aéronef)
 1013-19
 
 1021-08
+
+1007-05
 
 1007-04
 
@@ -1323,6 +1303,8 @@ Applications à courte portée non spécifiques
 Télécommande de modèles réduits (aéronef)
 
 Microphones sans fil
+
+Implants médicaux
 
 Applications audio sans fil (surveillance de bébés)
 
@@ -1340,7 +1322,11 @@ Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
 10
 
+169,5875 MHz
+
 169,6000 MHz
+
+169,4875 –
 
 169,5875 –
 
@@ -1354,27 +1340,9 @@ Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
 242,950 –
 
-–
-
-–
-
-–
-
-–
-
 401,000
 
-401,000
-
-402,000
-
-405,000
-
-406,000
-
-405,000
-
-402,000
+–
 
 173,350
 
@@ -1394,23 +1362,17 @@ MHz
 
 MHz
 
-MHz
-
-MHz
-
-MHz
-
 173,100
-
-169,5875 MHz
-
-169,4875 –
-
-170,5125 MHz
 
 169,4875 MHz
 
 169,4750 –
+
+170,5125 MHz
+
+169,4750 MHz
+
+169,4000 –
 
 173,1125 MHz
 
@@ -1426,17 +1388,21 @@ MHz
 
 170,4875 –
 
-169,4750 MHz
+161,3125 MHz
 
-169,4000 –
+161,2875 –
 
-10
+MHz
 
-0,25
+148,775
 
-25
+148,100
 
-25
+–
+
+121,5125 MHz
+
+121,4875 –
 
 0,25
 
@@ -1462,11 +1428,13 @@ MHz
 
 500
 
-µW ERP
+10
 
-µW ERP
+2,5
 
-µW ERP
+1
+
+250
 
 µW ERP
 
@@ -1494,6 +1462,12 @@ mW ERP
 
 mW ERP
 
+W ERP
+
+mW ERP
+
+W
+
 1001-01
 
 1001-08
@@ -1506,12 +1480,11 @@ mW ERP
 
 1003-03
 
-Implants médicaux (Duty Cycle max 0,1 %)
+1009-07
 
-Implants médicaux
+0504-01
 
-Implants médicaux avec LBT (Listen Before Talk)
-et AFA (Adaptative Frequency Agility)
+1003-02
 
 Implants médicaux (Duty Cycle max 0,1 %)
 
@@ -1520,12 +1493,6 @@ Equipements radio pour services d’urgences
 Aide à l’audition
 
 Télémétrie médicale
-
-1006-08
-
-1006-02
-
-1006-07
 
 1006-07
 
@@ -1556,7 +1523,14 @@ Systèmes de relevé de compteurs
 
 Aide à l’audition
 
-1009-07
+Equipements radio pour services d’urgences
+
+Recherche et suivi d’animaux
+
+Fréquence d’urgence aéronautique
+
+0101-01
+0101-02
 
 RIR
 
@@ -1576,131 +1550,93 @@ Télécommunications
 
 –
 
+446,200
+
+446,100
+
+–
+
+MHz
+
+MHz
+
+MHz
+
+446,100
+
+MHz
+
+446,000
+
+434,790
+
+MHz
+
+434,790
+
 –
 
 433,050
 
+434,790
+
+MHz
+
+–
+
+–
+
 433,050
-
-434,790
-
-434,790
 
 406,100
 
 MHz
 
-MHz
-
-MHz
-
-MHz
-
-–
-
-–
-
-446,000
-
-446,100
-
-862,000
-
-–
-
-–
-
-–
-
-790,000
-
-863,000
-
-863,000
-
-865,000
-
-865,000
-
-470,000
-
-460,000
-
-446,200
-
-446,100
-
-434,790
-
-–
-
 434,040
 
-MHz
+–
+
+406,000
+
+406,000
 
 MHz
 
 MHz
-
-MHz
-
-MHz
-
-MHz
-
-MHz
-
-434,2125 MHz
-
-433,6375 –
 
 434,5125 MHz
 
 –
 
-406,000
+405,000
 
 406,000
 
-433,2375 –
+405,000
+
+434,2125 MHz
 
 –
 
 405,000
 
-10
+MHz
 
-10
+433,6375 –
 
-1
-mW ERP
+–
 
-mW ERP
+402,000
 
-mW ERP
+402,000
 
-mW ERP
-dBm EIRP/1250 kHz
+433,2375 –
+
+–
+
+401,000
 
 500
-
-mW ERP
-
-mW ERP
-
-W ERP
-
-mW ERP
-
-mW ERP
-
-mW ERP
-
-W ERP
-
-µW ERP
-
-–17
 
 500
 
@@ -1718,6 +1654,36 @@ W ERP
 
 25
 
+0,25
+
+25
+
+25
+
+mW ERP
+
+mW ERP
+
+mW ERP
+
+W ERP
+
+mW ERP
+
+mW ERP
+
+mW ERP
+
+W ERP
+
+µW ERP
+
+µW ERP
+
+µW ERP
+
+µW ERP
+
 1008-05
 
 1008-18
@@ -1726,15 +1692,11 @@ W ERP
 0504-02
 0601-16
 
-Applications audio sans fil
+1006-08
 
-Microphones sans fil
+1006-08
 
-Microphones sans fil
-
-Stations de base GSM exploitées à partir d’une
-altitude de 3000 mètres au dessus du sol à bord
-d’aéronefs servant au transport de personnes
+1006-02
 
 PMR 446 digital
 
@@ -1742,14 +1704,6 @@ PMR 446
 
 Applications à courte portée non spécifiques
 (voix et audio exclus)
-
-1013-01
-
-1009-05
-
-1009-04
-
-0501-10
 
 0507-25
 
@@ -1772,7 +1726,14 @@ Equipements radio pour services d’urgences
 Implants médicaux avec LBT (Listen Before Talk)
 et AFA (Adaptative Frequency Agility)
 
-1006-08
+Implants médicaux (Duty Cycle max 0,1 %)
+
+Implants médicaux
+
+Implants médicaux avec LBT (Listen Before Talk)
+et AFA (Adaptative Frequency Agility)
+
+1006-07
 
 RIR
 
@@ -1790,6 +1751,8 @@ Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
 12
 
+862,000
+
 865,000
 
 868,000
@@ -1804,10 +1767,6 @@ Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
 867,300
 
-867,000
-
-867,900
-
 –
 
 –
@@ -1829,6 +1788,16 @@ Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 –
 
 –
+
+–
+
+790,000
+
+863,000
+
+863,000
+
+863,000
 
 864,100
 
@@ -1846,23 +1815,17 @@ Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
 866,500
 
-866,800
-
-867,100
-
-867,400
-
-867,600
-
 868,100
-
-–
-
-863,000
 
 865,000
 
-MHz
+865,000
+
+865,000
+
+470,000
+
+460,000
 
 MHz
 
@@ -1886,44 +1849,12 @@ MHz
 
 MHz
 
-Identification par fréquence radio (RFID)
-Interrogator
+MHz
 
-dBm/100 kHz ERP
-
-–25
-W ERP
-
-Identification par fréquence radio (RFID)
-Tag
+MHz
 
 dBm ERP
-
-–20
-2
-
-Identification par fréquence radio (RFID)
-Interrogator
-
-Identification par fréquence radio (RFID)
-Tag
-
-Identification par fréquence radio (RFID)
-Interrogator
-
-Identification par fréquence radio (RFID)
-Tag
-
-Identification par fréquence radio (RFID)
-Interrogator
-
-W ERP
-
 dBm/100 kHz ERP
-
-2
-
-dBm ERP
 
 -25
 
@@ -1943,15 +1874,63 @@ W ERP
 
 dBm/100 kHz ERP
 
-–25
 2
+
+dBm ERP
+
+–25
+
+mW ERP
+
+mW ERP
+
+mW ERP
+
+mW ERP
+
+mW ERP
+
+mW ERP
+
+mW ERP
+
+dBm EIRP/1250 kHz
+
+–20
+
+25
+
+10
+
+10
+
+25
+
+10
+
+10
+
+1
+
+–17
 
 Identification par fréquence radio (RFID)
 Tag
 
-dBm ERP
+Identification par fréquence radio (RFID)
+Interrogator
 
-–20
+Identification par fréquence radio (RFID)
+Tag
+
+Identification par fréquence radio (RFID)
+Interrogator
+
+Identification par fréquence radio (RFID)
+Tag
+
+Applications à courte portée non spécifiques
+(audio et vidéo analogiques exclues)
 
 Applications audio sans fil
 
@@ -1960,30 +1939,15 @@ Téléphones sans fil (CT2)
 Applications à courte portée non spécifiques
 (audio et vidéo analogiques exclus)
 
-Applications à courte portée non spécifiques
-(audio et vidéo analogiques exclues)
+Applications audio sans fil
 
-mW ERP
+Microphones sans fil
 
-mW ERP
+Microphones sans fil
 
-mW ERP
-
-mW ERP
-
-25
-
-10
-
-10
-
-25
-
-1011-07
-
-1011-07
-
-1011-07
+Stations de base GSM exploitées à partir d’une
+altitude de 3000 mètres au dessus du sol à bord
+d’aéronefs servant au transport de personnes
 
 1011-07
 
@@ -2003,6 +1967,14 @@ mW ERP
 
 1008-08
 
+1013-01
+
+1009-05
+
+1009-04
+
+0501-10
+
 RIR
 
 Utilisation
@@ -2019,7 +1991,11 @@ Télécommunications
 
 13
 
-–
+867,900
+
+867,600
+
+868,600
 
 –
 
@@ -2044,6 +2020,10 @@ Télécommunications
 –
 
 –
+
+867,100
+
+867,400
 
 868,000
 
@@ -2067,18 +2047,6 @@ Télécommunications
 
 869,700
 
-869,700
-
-885,000
-
-887,000
-
-870,000
-
-870,000
-
-869,700
-
 869,650
 
 869,650
@@ -2095,7 +2063,11 @@ Télécommunications
 
 868,600
 
-868,600
+867,000
+
+–
+
+866,800
 
 MHz
 
@@ -2122,12 +2094,6 @@ MHz
 MHz
 
 MHz
-
-10
-
-25
-
-5
 
 25
 
@@ -2169,19 +2135,27 @@ mW ERP
 
 mW ERP
 
-mW ERP
+W ERP
 
-mW ERP
+dBm/100 kHz ERP
 
-mW ERP
+2
 
-Téléphones sans fil (CT1+)
+dBm ERP
 
-Applications à courte portée non spécifiques
-(audio et vidéo analogiques exclus)
+–25
 
-Applications à courte portée non spécifiques
-(audio et vidéo exclus)
+W ERP
+
+–20
+
+2
+
+1008-06
+
+1011-07
+
+1011-07
 
 Systèmes d’alarme
 
@@ -2201,12 +2175,6 @@ Applications à courte portée non spécifiques
 (vidéo analogique exclue)
 
 Systèmes d’alarme
-
-0503-02
-
-1008-27
-
-1008-10
 
 1001-04
 
@@ -2229,7 +2197,16 @@ Applications à courte portée non spécifiques (aéronef) 1008-17
 Applications à courte portée non spécifiques
 (vidéo analogique exclue)
 
-1008-06
+Identification par fréquence radio (RFID)
+Interrogator
+
+Identification par fréquence radio (RFID)
+Tag
+
+Identification par fréquence radio (RFID)
+Interrogator
+
+1011-07
 
 RIR
 
@@ -2245,61 +2222,65 @@ ou valeur de champ maximale
 
 Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
-–
-
-– 2700,000
-
-– 2700,000
-
-– 1800,000
-
-– 1800,000
-
-– 1800,000
-
-930,000
-
-1600,000
-
-1600,000
-
-1785,000
-
-1785,000
-
-1795,000
-
 14
-
-– 2483,500
-
-2400,000
-
-2170,000
-
-2110,000 –
-
-– 2500,000
 
 1900,000
 
+– 1800,000
+
+1795,000
+
 1880,000 –
 
-2200,000
+– 1800,000
+
+1785,000
 
 1880,000
 
+– 1800,000
+
+1785,000
+
 1805,000 –
+
+– 2700,000
+
+1600,000
 
 932,000
 
 –
 
-921,000
+– 2700,000
+
+930,000
 
 960,000
 
-MHz
+887,000
+
+870,000
+
+870,000
+
+1600,000
+
+–
+
+–
+
+921,000
+
+–
+
+869,700
+
+885,000
+
+–
+
+869,700
 
 MHz
 
@@ -2323,12 +2304,7 @@ MHz
 
 MHz
 
-100
-
-–50
-–10
-
-1
+MHz
 
 250
 4,0
@@ -2338,13 +2314,6 @@ MHz
 10
 
 50
-
-mW EIRP
-
-dBm/MHz EIRP (moyenne)
-dBm/50MHz EIRP (crête)
-
-dBm EIRP/3840 kHz
 
 mW peak
 W peak EIRP
@@ -2367,45 +2336,28 @@ dBm/50MHz (crête)
 dBm/MHz EIRP (moyenne)
 dBm/50MHz (crête)
 
+–85
+–45
+
 mW ERP
 
 dBm EIRP/200 kHz
 
-–85
-–45
+10
+
+mW ERP
 
 10
 
+mW ERP
+
+mW ERP
+
 –19
 
-0501-10
+25
 
-0503-01
-
-0501-10
-
-1013-18
-
-1009-09
-
-1009-09
-
-1023-03
-
-1023-02
-
-0503-02
-
-Systèmes de transmissions de donnés à large bande
-
-1010-01
-
-Applications d’analyse des matériaux de construction 1023-05
-(BMA) à bande ultra-large (UWB)
-
-Stations de base GSM exploitées à partir d’une
-altitude de 3000 mètres au dessus du sol à bord
-d’aéronefs servant au transport de personnes
+5
 
 Téléphones sans fil (DECT)
 
@@ -2432,7 +2384,37 @@ Stations de base GSM exploitées à partir d’une
 altitude de 3000 mètres au dessus du sol à bord
 d’aéronefs servant au transport de personnes
 
+Téléphones sans fil (CT1+)
+
+Applications à courte portée non spécifiques
+(audio et vidéo analogiques exclus)
+
+Applications à courte portée non spécifiques
+(audio et vidéo exclus)
+
+0503-01
+
 0501-10
+
+1013-18
+
+1009-09
+
+1009-09
+
+1023-03
+
+1023-02
+
+0503-02
+
+0501-10
+
+0503-02
+
+1008-27
+
+1008-10
 
 RIR
 
@@ -2452,51 +2434,51 @@ Télécommunications
 
 – 2483,500
 
-– 2454,000
-
-– 2454,000
-
-– 2454,000
-
-– 2690,000
-
-– 2690,000
-
-– 2690,000
-
-– 2700,000
-
-– 3400,000
-
-– 3400,000
-
-2400,000
-
-2400,000
-
-2446,000
-
-2446,000
-
-2446,000
-
-2500,000
-
-2500,000
-
-2500,000
-
-2690,000
-
-2700,000
-
-2700,000
-
-15
+– 2483,500
 
 – 2483,500
 
+– 2454,000
+
+– 2454,000
+
+– 2454,000
+
+– 2690,000
+
+– 2690,000
+
+– 2690,000
+
 2400,000
+
+2400,000
+
+2400,000
+
+2400,000
+
+2446,000
+
+2446,000
+
+2446,000
+
+2500,000
+
+2500,000
+
+2500,000
+
+15
+
+– 2500,000
+
+2170,000
+
+2200,000
+
+2110,000 –
 
 MHz
 
@@ -2527,23 +2509,6 @@ dBm/50MHz EIRP (crête)
 
 –50
 –10
-
-dBm/MHz EIRP (moyenne)
-dBm/50MHz EIRP (crête)
-dBm/MHz EIRP (moyenne)
-dBm/50MHz (crête)
-dBm/MHz EIRP (moyenne)
-dBm/50MHz (crête)
-
-–55
-–15
-
-–70
-–36
-
-–70
-–36
-
 dBm/4750 kHz EIRP
 
 dBm/MHz EIRP (moyenne)
@@ -2566,6 +2531,13 @@ mW EIRP
 
 mW EIRP
 
+mW EIRP
+
+dBm/MHz EIRP (moyenne)
+dBm/50MHz EIRP (crête)
+
+dBm EIRP/3840 kHz
+
 500
 
 4
@@ -2578,6 +2550,13 @@ mW EIRP
 
 17
 
+100
+
+–50
+–10
+
+1
+
 1002-01
 
 1011-01
@@ -2588,25 +2567,15 @@ mW EIRP
 
 1004-01
 
-0510-10
+0503-04
 
-Applications à bande ultra-large (UWB) pour une
-utilisation à l’intérieur des véhicules routiers et
-ferroviaires
-
-Applications à bande ultra-large (UWB) pour une
-utilisation à l’intérieur des bâtiments
-
-1023-03
-
-1023-02
-
-Applications d’analyse des matériaux de construction 1023-05
-(BMA) à bande ultra-large (UWB)
+1010-01
 
 Stations de base GSM exploitées à partir d’une
 altitude de 3000 mètres au dessus du sol à bord
 d’aéronefs servant au transport de personnes
+
+0510-10
 
 Applications d’analyse des matériaux de construction 1023-05
 (BMA) à bande ultra-large (UWB) avec LBT
@@ -2628,7 +2597,16 @@ Détection de mouvements
 
 Téléphones sans fil (DECT)
 
-0503-04
+Systèmes de transmissions de donnés à large bande
+
+Applications d’analyse des matériaux de construction 1023-05
+(BMA) à bande ultra-large (UWB)
+
+Stations de base GSM exploitées à partir d’une
+altitude de 3000 mètres au dessus du sol à bord
+d’aéronefs servant au transport de personnes
+
+0501-10
 
 RIR
 
@@ -2646,6 +2624,12 @@ Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
 – 3400,000
 
+– 3400,000
+
+– 3400,000
+
+– 3400,000
+
 – 3800,000
 
 – 3800,000
@@ -2656,11 +2640,11 @@ Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
 – 4800,000
 
-– 4200,000
+2700,000
 
-– 4200,000
+2700,000
 
-– 4800,000
+2700,000
 
 2700,000
 
@@ -2674,17 +2658,11 @@ Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
 3400,000
 
-3800,000
-
-3800,000
-
-4200,000
-
 16
 
-– 3400,000
+– 2700,000
 
-2700,000
+2690,000
 
 MHz
 
@@ -2711,9 +2689,6 @@ RIR
 dBm/MHz EIRP (moyenne)
 dBm/50MHz EIRP (crête)
 dBm/MHz EIRP (moyenne)
-dBm/50MHz EIRP (crête)
-dBm/MHz EIRP (moyenne)
-dBm/MHz EIRP (moyenne)
 dBm/50MHz (crête)
 dBm/MHz EIRP (moyenne)
 dBm/50MHz (crête)
@@ -2722,11 +2697,23 @@ dBm/50MHz EIRP (crête)
 dBm/MHz EIRP (moyenne)
 dBm/50MHz EIRP (crête)
 dBm/MHz EIRP (moyenne)
-dBm/50MHz (crête)
 dBm/MHz EIRP (moyenne)
 dBm/50MHz (crête)
 dBm/MHz EIRP (moyenne)
 dBm/50MHz (crête)
+dBm/MHz EIRP (moyenne)
+dBm/50MHz EIRP (crête)
+dBm/MHz EIRP (moyenne)
+dBm/50MHz EIRP (crête)
+
+–55
+–15
+
+–70
+–36
+
+–70
+–36
 
 –82
 –42
@@ -2748,14 +2735,9 @@ dBm/50MHz (crête)
 –50
 –10
 
-–70
-–30
+1023-03
 
-–70
-–30
-
-–41,3
-0
+1023-02
 
 1023-01
 
@@ -2764,22 +2746,6 @@ dBm/50MHz (crête)
 1023-02
 
 1023-01
-
-Applications à bande ultra-large (UWB) pour une
-utilisation à l’intérieur des bâtiments
-
-Applications à bande ultra-large (UWB) pour une
-utilisation à l’intérieur des véhicules routiers et
-ferroviaires
-
-Applications à bande ultra-large (UWB) pour une
-utilisation à l’intérieur des bâtiments
-
-1023-02
-
-1023-03
-
-1023-02
 
 Applications d’analyse des matériaux de construction 1023-05
 (BMA) à bande ultra-large (UWB)
@@ -2804,6 +2770,16 @@ Applications d’analyse des matériaux de construction 1023-05
 Applications d’analyse des matériaux de construction 1023-05
 (BMA) à bande ultra-large (UWB)
 
+Applications à bande ultra-large (UWB) pour une
+utilisation à l’intérieur des véhicules routiers et
+ferroviaires
+
+Applications à bande ultra-large (UWB) pour une
+utilisation à l’intérieur des bâtiments
+
+Applications d’analyse des matériaux de construction 1023-05
+(BMA) à bande ultra-large (UWB)
+
 Utilisation
 
 Gamme de fréquences
@@ -2816,51 +2792,45 @@ ou valeur de champ maximale
 
 Télécommunications
 
-17
+MHz
 
-– 5795,000
+– 4800,000
 
-5725,000
+– 4800,000
 
-– 5250,000
-
-5150,000
-
-– 5350,000
-
-– 8000,000
-
-5000,000
-
-– 5725,000
-
-– 6000,000
-
-4800,000
-
-5470,000
-
-– 6000,000
-
-4800,000
-
-5250,000
+– 4800,000
 
 – 7000,000
 
 – 5000,000
 
-4500,000
+– 6000,000
 
-– 4800,000
+– 6000,000
 
 4200,000
+
+4200,000
+
+4200,000
+
+4500,000
 
 4800,000
 
-– 4800,000
+4800,000
 
-4200,000
+4800,000
+
+5000,000 – 8000,000
+
+17
+
+MHz
+
+– 4200,000
+
+3800,000
 
 MHz
 
@@ -2876,18 +2846,42 @@ MHz
 
 MHz
 
-MHz
+– 4200,000
 
-MHz
-
-MHz
+3800,000
 
 MHz
 
 dBm/MHz EIRP (moyenne)
 dBm/50MHz (crête)
 dBm/MHz EIRP (moyenne)
+dBm/50MHz (crête)
+dBm/MHz EIRP (moyenne)
+dBm/50MHz (crête)
+
+–41,3
+0
+
+–53,3
+–12
+
+–41,3
+0
+
+dBm/MHz EIRP (moyenne)
+dBM/50MHz (crête)
+dBm/MHz EIRP (moyenne)
+dBm/50MHz (crête)
+dBm/MHz EIRP (moyenne)
+dBm/50MHz (crête)
+dBm/MHz EIRP (moyenne)
 dBM/50MHz EIRP (crête)
+
+–55
+–15
+
+–70
+–30
 
 –70
 –30
@@ -2895,18 +2889,7 @@ dBM/50MHz EIRP (crête)
 –50
 –10
 
-23
-
-1
-
-200
 dBm EIRP/MHz
-
-W EIRP
-
-mW EIRP
-
-mW EIRP/MHz
 
 dBm/MHz EIRP (moyenne)
 dBm/50MHz (crête)
@@ -2914,28 +2897,13 @@ dBm/50MHz (crête)
 –70
 –30
 
-200
-
-dBm EIRP/MHz
-dBm/MHz EIRP (moyenne)
-dBM/50MHz (crête)
-
-–55
-–15
-
-dBm/MHz EIRP (moyenne)
-dBm/50MHz (crête)
-
-–41,3
-0
-
 –41,3
 
 dBm/MHz EIRP (moyenne)
 dBm/50MHz (crête)
 
-–53,3
-–12
+–70
+–30
 
 1004-09
 
@@ -2945,23 +2913,11 @@ dBm/50MHz (crête)
 
 1023-02
 
-Systèmes d’accès fixes sans fil à large bande
-(BFWA – broadband fixed wireless access)
+1023-03
 
-Systèmes de transmission de donnés à large bande
+1023-03
 
-Systèmes de transmission de donnés à large bande
-
-Systèmes de transmission de donnés à large bande
-(à l’intérieur des bâtiments)
-
-0301-05
-
-1010-04
-
-1010-06
-
-1010-05
+1023-02
 
 Applications d’analyse des matériaux de construction 1023-05
 (BMA) à bande ultra-large (UWB)
@@ -2986,7 +2942,17 @@ Applications à bande ultra-large (UWB) pour une
 utilisation à l’intérieur des véhicules routiers et
 ferroviaires
 
-1023-03
+Applications à bande ultra-large (UWB) pour une
+utilisation à l’intérieur des bâtiments
+
+Applications à bande ultra-large (UWB) pour une
+utilisation à l’intérieur des véhicules routiers et
+ferroviaires
+
+Applications à bande ultra-large (UWB) pour une
+utilisation à l’intérieur des bâtiments
+
+1023-02
 
 RIR
 
@@ -3002,6 +2968,8 @@ ou valeur de champ maximale
 
 Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
+– 5805,000
+
 – 5875,000
 
 – 5875,000
@@ -3016,11 +2984,7 @@ Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
 – 8500,000
 
-– 10600,000
-
-– 10600,000
-
-– 10600,000
+5795,000
 
 5815,000
 
@@ -3036,17 +3000,11 @@ Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
 6000,000
 
-8500,000
-
-8500,000
-
-8500,000
-
 18
 
-– 5805,000
+MHz
 
-5795,000
+– 5795,000
 
 MHz
 
@@ -3066,11 +3024,13 @@ MHz
 
 MHz
 
-MHz
+5470,000 – 5725,000
+
+5725,000
 
 MHz
 
-2
+5150,000 – 5350,000
 
 dBm EIRP
 dBm/MHz EIRP
@@ -3080,11 +3040,6 @@ dBm/MHz EIRP (moyenne)
 dBm/50MHz EIRP (crête)
 dBm/MHz EIRP (moyenne)
 dBm/50MHz EIRP (crête)
-dBm/MHz EIRP (moyenne)
-dBm/50MHz (crête)
-dBm/MHz EIRP (moyenne)
-dBm/50MHz (crête)
-dBm EIRP/MHz
 
 –41,3
 0
@@ -3094,14 +3049,6 @@ dBm EIRP/MHz
 
 –41,3
 0
-
-–65
-–25
-
-–65
-–25
-
-–41,3
 
 dBm EIRP
 dBm/MHz EIRP
@@ -3113,8 +3060,11 @@ dBm EIRP/MHz
 
 W EIRP
 
-33
-23
+dBm EIRP/MHz
+
+W EIRP
+
+mW EIRP/MHz
 
 33
 23
@@ -3122,16 +3072,18 @@ W EIRP
 33
 23
 
+33
 23
 
-Cuve avec détection de niveau par onde radio
+23
 
-Applications à bande ultra-large (UWB) pour une
-utilisation à l’intérieur des véhicules routiers et
-ferroviaires
+2
 
-Applications à bande ultra-large (UWB) pour une
-utilisation à l’intérieur des bâtiments
+23
+
+1
+
+200
 
 Applications à bande ultra-large (UWB) pour une
 utilisation à l’intérieur des véhicules routiers et
@@ -3158,11 +3110,13 @@ Systèmes d’accès fixes sans fil à large bande
 
 Télématique des transports et du trafic routiers
 
-1004-10
+Systèmes d’accès fixes sans fil à large bande
+(BFWA – broadband fixed wireless access)
 
-1023-03
+Systèmes de transmission de données à large bande
 
-1023-02
+Systèmes de transmission de données à large bande
+(à l’intérieur des bâtiments)
 
 1023-03
 
@@ -3179,6 +3133,12 @@ Télématique des transports et du trafic routiers
 0301-05
 
 1012-01
+
+0301-05
+
+1010-04
+
+1010-05
 
 RIR
 
@@ -3200,29 +3160,37 @@ Télécommunications
 
 –
 
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+10,500
+
+13,400
+
+17,000
+
+17,100
+
+21,650
+
 24,000
 
 24,000
 
-66,000
+24,000
 
-63,000
-
-61,500
-
-57,000 –
-
-58,000 –
-
-61,000
-
-–
-
-34,500
-
-64,000
-
-–
+24,050
 
 27,000
 
@@ -3242,47 +3210,13 @@ Télécommunications
 
 10,600
 
-57,000 –
-
-34,200
-
-–
-
-21,650
-
-–
-
-–
-
-17,100
-
-–
-
-–
-
-17,000
-
-24,050
-
-–
-
-13,400
-
-24,000
-
-–
-
-10,500
-
 10,500
 
 – 9975,000
 
-9500,000
-
 –
 
-9300,000
+9500,000
 
 10,450
 
@@ -3290,17 +3224,21 @@ Télécommunications
 
 – 9500,000
 
+– 10600,000
+
+8500,000
+
+9300,000
+
+– 10600,000
+
+8500,000
+
 9200,000
 
-GHz
+– 10600,000
 
-GHz
-
-GHz
-
-GHz
-
-GHz
+8500,000
 
 GHz
 
@@ -3328,31 +3266,15 @@ MHz
 
 MHz
 
-25
+MHz
 
-mW EIRP
+MHz
 
-100
+MHz
 
-55
-
-40
-13
+dBm EIRP/MHz
 
 –41,3
-
-500
-
-mW EIRP
-
-dBm EIRP
-
-dBm EIRP
-dBm/MHz EIRP
-
-dBm/MHz EIRP
-
-mW EIRP
 
 mW EIRP
 dBm EIRP/MHz
@@ -3401,50 +3323,21 @@ W EIRP
 
 10
 
-Détection de mouvements
+mW EIRP
 
-1004-12
+dBm/MHz EIRP (moyenne)
+dBm/50MHz (crête)
 
-1108-02
+–65
+–25
 
-1004-11
+25
 
-1108-01
+dBm/MHz EIRP (moyenne)
+dBm/50MHz (crête)
 
-1008-13
-
-1004-07
-
-1012-05
-
-1010-03
-
-1004-14
-
-1004-06
-
-1004-05
-
-1004-04
-
-1004-03
-
-0604-04
-
-Applications à courte portée non spécifiques
-
-Faisceaux hertziens point à point
-
-1008-14
-
-0302-47
-
-Systèmes de transmissions de données à large bande 1010-07
-(installations fixes à l’extérieur des bâtiments exclues)
-
-Cuve avec détection de niveau par onde radio
-
-Radiolocalisation civile (sécurité routière)
+–65
+–25
 
 Cuve avec détection de niveau par onde radio
 
@@ -3471,7 +3364,48 @@ Détection de mouvements
 
 Réflecteur radar actif
 
+Détection de mouvements
+
+Cuve avec détection de niveau par onde radio
+
+Applications à bande ultra-large (UWB) pour une
+utilisation à l’intérieur des véhicules routiers et
+ferroviaires
+
+Applications à bande ultra-large (UWB) pour une
+utilisation à l’intérieur des bâtiments
+
+1004-11
+
+1108-01
+
+1008-13
+
+1004-07
+
+1012-05
+
+1010-03
+
+1004-14
+
+1004-06
+
+1004-05
+
+1004-04
+
+1004-03
+
+0604-04
+
 1004-02
+
+1004-10
+
+1023-03
+
+1023-02
 
 RIR
 
@@ -3489,6 +3423,10 @@ Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
 20
 
+61,500
+
+77,000
+
 81,000
 
 –
@@ -3498,6 +3436,10 @@ Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 –
 
 –
+
+–
+
+75,000
 
 76,000
 
@@ -3511,13 +3453,29 @@ Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
 123,000
 
-77,000
+85,000
+
+63,000
 
 –
 
-75,000
+61,000
 
-85,000
+66,000
+
+57,000 –
+
+58,000 –
+
+34,500
+
+64,000
+
+–
+
+57,000 –
+
+34,200
 
 GHz
 
@@ -3528,17 +3486,26 @@ GHz
 GHz
 
 GHz
+
+GHz
+
+GHz
+
+GHz
+
+GHz
+
+GHz
+
+500
+
+mW EIRP
 
 100
 
 100
 
 316
-
-316
-
-–41,3
-
 mW EIRP
 
 mW EIRP
@@ -3548,6 +3515,32 @@ W peak EIRP
 W peak EIRP
 
 dBm EIRP/MHz
+
+–41,3
+
+316
+
+mW EIRP
+
+dBm EIRP
+
+dBm EIRP
+dBm/MHz EIRP
+
+dBm/MHz EIRP
+
+100
+
+55
+
+40
+13
+
+–41,3
+
+Radiolocalisation civile (sécurité routière)
+
+1004-12
 
 Applications à courte portée non spécifiques
 
@@ -3559,6 +3552,10 @@ Télématique des transports et du trafic routiers
 
 Cuve avec détection de niveau par onde radio
 
+Applications à courte portée non spécifiques
+
+Faisceaux hertziens point à point
+
 1008-16
 
 1008-15
@@ -3568,6 +3565,17 @@ Cuve avec détection de niveau par onde radio
 1012-03
 
 1004-13
+
+1008-14
+
+0302-47
+
+Systèmes de transmissions de données à large bande 1010-07
+(installations fixes à l’extérieur des bâtiments exclues)
+
+Cuve avec détection de niveau par onde radio
+
+1108-02
 
 RIR
 
