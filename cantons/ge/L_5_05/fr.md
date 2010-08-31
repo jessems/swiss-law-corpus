@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2010-08-05"
-source: "https://www.lexfind.ch/tolv/171242/fr"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/171243/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -161,7 +161,7 @@ cette publication et la fin de la procédure, y compris une éventuelle instance
 délivrées par le département en relation avec l’autorisation principale et nécessaires à la réalisation du projet,
 telles les autorisations de démolir ou de transformer, est prolongée jusqu’à l’échéance de validité reportée de
 l’autorisation de construire. Le présent alinéa s’applique par analogie aux autorisations énergétiques et aux
-autorisations d’abattage d’arbres délivrées par le département de l’intérieur et de la mobilité(45) en relation
+autorisations d’abattage d’arbres délivrées par le département de l’intérieur et de la mobilité(46) en relation
 avec une autorisation de construire.(30)
 Prolongation
 
@@ -217,21 +217,36 @@ d’extinction de son mandat.
 3 A défaut de mandataire annoncé ou en cas de cessation de mandat, le département peut interdire
 l’ouverture du chantier ou ordonner la suspension des travaux.
 
-Art. 7 Autorisation d’occuper
-1 Nul ne peut, sans y avoir été autorisé par le département, occuper, faire occuper ou utiliser à un titre
+Art. 7(43) Entrée en occupation
+1 Les constructions ou installations neuves ou modifiées, destinées à :
 
-quelconque des constructions ou installations neuves ou modifiées, destinées à :
-a) l’habitation ou au travail;
-b) la réception du public;
-c) la confection, le dépôt ou la vente de denrées alimentaires;
-d) la confection, le dépôt ou la vente de matières inflammables, explosives ou dangereuses pour toute
-autre cause.
+a) l'habitation ou au travail;
+b) la confection, le dépôt ou la vente de denrées alimentaires;
+c) la confection, le dépôt ou la vente de matières inflammables, explosives ou dangereuses pour toute
+autre cause,
+ne peuvent être occupées ou utilisées à un titre quelconque avant le dépôt au département d'un dossier de
+plans conformes à l'exécution et d'une attestation de conformité établie par un mandataire
+professionnellement qualifié, cas échéant le requérant, dans les cas prévus par les articles 2, alinéa 3, 2e
+phrase, et 6.
 Conditions de l’autorisation
 
-2 Cette autorisation n’est donnée, si la construction remplit les conditions requises, que sur présentation d’un
-extrait du cadastre attestant l’immatriculation de la nouvelle construction et, le cas échéant, qu’après
-paiement des amendes infligées lors de la construction.
+2 L'attestation certifie que les constructions ou installations sont conformes à l'autorisation de construire, aux
 
+conditions de celle-ci, ainsi qu'aux lois et règlements applicables au moment d'entrée en force de l'autorisation
+de construire.
+3 Suivant la nature du dossier et si le mandataire ou le requérant l’estime nécessaire, l’un ou l’autre peut
+joindre à sa propre attestation celles des autres mandataires spécialisés intervenus dans le cadre de la
+réalisation des travaux et/ou l’attestation du propriétaire selon laquelle il n’a sollicité aucune réalisation
+contraire à la loi.
+Constructions ou installations ouvertes à un large public
+
+4 Nul ne peut, sans y avoir été autorisé par le département, occuper, faire occuper ou utiliser à un titre
+quelconque des constructions ou installations neuves ou modifiées ouvertes à un large public.
+Dossier de cadastration
+
+5 Pour les bâtiments neufs ou qui ont subi une transformation de leur surface ou de leur affectation, un dossier
+de cadastration doit être communiqué au service de la mensuration officielle du département de l'intérieur et
+de la mobilité.
 Art. 8 Visite des constructions, installations et dépôts
 1 Le département peut faire visiter en tout temps par ses agents ou ceux des départements intéressés les
 
@@ -270,7 +285,6 @@ degré d’occupation des terrains, les dimensions, le caractère architectural,
 constructions afin de conserver ou d’assurer le caractère, l’harmonie ou l’aménagement de certains quartiers.
 Dans les zones protégées, le préavis de la commission des monuments, de la nature et des sites est requis en
 lieu et place de celui de la commission d’architecture.
-
 2 Ces règlements peuvent prescrire des hauteurs inférieures ou supérieures à celles qui sont prévues par la
 
 présente loi. Ils peuvent de même imposer l’obligation d’atteindre la hauteur maximum autorisée par la loi ou
@@ -339,6 +353,7 @@ constructions ni les qualités minimales des logements fixés à l’article 25 
 protection des locataires, du 4 décembre 1977.
 Art. 12B(18)
 L’article 12A est applicable dès son entrée en vigueur aux demandes en cours d’instruction.
+
 Art. 12C(18) Durée de validité
 1 Les dispositions de l’article 12A restent en vigueur pendant 3 ans à dater de la promulgation de la présente
 
@@ -491,6 +506,7 @@ plus de 6 m la distance fixée entre alignements (H ≤ D + 6). La hauteur du ga
 aux limites de propriétés privées, conformément aux dispositions de l'article 25, alinéa 2 (H ≤ 2D + 6).(41)
 
 6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m (H ≤ 24). Afin de permettre la
+
 construction de logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du
 gabarit ne peut dépasser nulle part 30 m (H ≤ 30).(41)
 
@@ -506,7 +522,6 @@ Art. 24 Constructions à la limite de propriétés
 2 Le département peut subordonner l’autorisation d’édifier des constructions avec mur en attente à la
 
 présentation préalable par le demandeur d’un plan d’ensemble dont l’exécution soit assurée dans un délai
-
 maximum de 10 ans.
 Art. 25 Distances aux limites de propriétés
 1 Lorsqu'une construction n'est pas édifiée à la limite de propriétés privées, la distance entre cette
@@ -621,6 +636,7 @@ distance fixée entre alignements
 dispositions de l'article 34 (H ≤ D).
 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 15 m en zone urbaine et 10 m en zone
 rurale; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier
+
 au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9
 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 15 ou H ≤ 10).(7)
 
@@ -696,6 +712,7 @@ localités, du 9 mars 1929, et de la loi générale sur les zones de développem
 
 Section 2 Constructions sur cour et constructions basses ou de peu
 d’importance
+
 Art. 41 Cours couvertes
 Il est interdit de couvrir les cours au-dessus des jours des pièces habitables.
 Art. 42(3) Constructions basses sur cour(7)
@@ -710,9 +727,7 @@ Art. 43 Constructions basses ou de peu d’importance
 
 distance inférieure à celle prévue pour les distances aux limites de propriétés, dans les conditions fixées par le
 règlement d’application.
-
 2 En 3 e et 4e zones, seules des constructions de peu d’importance peuvent être édifiées à la limite des
-
 propriétés ou à une distance inférieure à celle prévue pour les distances aux limites de propriétés, dans les
 conditions fixées par le règlement d’application.
 
@@ -774,6 +789,7 @@ publique.(3)
 2,60 m, s’il ne comporte aucun local destiné au travail ou à l’habitation.(3)
 5 Toutefois, lorsqu’il en résulte un avantage prépondérant pour la construction et que le caractère architectural
 d’une rue n’en est pas affecté, notamment par une rupture de l’harmonie d’une série de bâtiments contigus, le
+
 département peut réduire le vide d’étage jusqu’à 2,40 m aux fins de construction de logements. Cette
 disposition est également applicable aux combles.(3)
 Art. 50 Locaux de travail
@@ -785,7 +801,6 @@ Le règlement d’application fixe, pour les différentes catégories de constru
 d’aération, les dimensions et toutes les autres conditions de sécurité et d’hygiène des dégagements, des
 escaliers, des cages d’escaliers et des locaux des services communs.
 Art. 52 Surface des pièces
-
 1 Toute pièce pouvant servir à l’habitation et toute cuisine (laboratoires-cuisines exceptés) doit avoir en
 principe 9 m2 mais au minimum 6 m2 de surface.
 2 Elle doit être aérée et éclairée par un jour vertical ouvrant sur l’extérieur.
@@ -836,7 +851,7 @@ Art. 59 Rapport des surfaces
 parcelle. Cette surface peut être portée à 22% lorsque la construction est conforme à un standard de haute
 performance énergétique, respectivement à 24% lorsque la construction est conforme à un standard de très
 haute performance énergétique, reconnue comme telle par le service compétent. Ces pourcentages sont
-également applicables aux constructions rénovées qui respectent l'un de ces standards.(43)
+également applicables aux constructions rénovées qui respectent l'un de ces standards.(44)
 2 Par surface de plancher prise en considération dans le calcul du rapport des surfaces, il faut entendre la
 
 surface brute de plancher de la totalité de la construction hors sol.(3)
@@ -850,9 +865,9 @@ c) des garages de dimensions modestes, lorsque ceux-ci font partie intégrante d
 d) des serres, jardins d’hiver ou constructions analogues en matériaux légers et de dimensions
 modestes.
 4 Lorsque les circonstances le justifient et que cette mesure est compatible avec le caractère, l'harmonie et
-
 l'aménagement du quartier, le département :
 a) peut autoriser, après consultation de la commune et de la commission d'architecture, un projet de
+
 construction en ordre contigu dont la surface de plancher habitable n'excède pas 25% de la surface du
 terrain, 27,5% lorsque la construction est conforme à un standard de haute performance énergétique,
 30% lorsque la construction est conforme à un standard de très haute performance énergétique,
@@ -867,8 +882,8 @@ est instruit sous forme de demande préalable, les préavis et la délibération
 mention de la possibilité d'augmenter le taux d'utilisation du sol lorsque la construction est de haut
 standard énergétique.
 Ces pourcentages sont également applicables aux constructions rénovées qui respectent l'un de ces
+standards.(44)
 
-standards.(43)
 5 L’application de l’alinéa 4 peut être subordonnée à des conditions analogues à celles prescrites par l’article 5
 de la loi générale sur les zones de développement, du 29 juin 1957.
 6 Lorsque plusieurs constructions sont érigées sur la même parcelle ou lorsqu’une construction comprend
@@ -934,6 +949,7 @@ Art. 64 Toitures et superstructures
 
 excéder 35°. Des dérogations peuvent toutefois être accordées, sur préavis de la commission d’architecture,
 si des motifs d’esthétique le justifient.
+
 2 Des dérogations peuvent également être accordées en vue de faciliter la pose d’installations de captage de
 l’énergie solaire.
 3 Lorsque les constructions sont couvertes par un toit à pentes, les combles formés par cette toiture ne
@@ -947,7 +963,6 @@ Art. 66 Distances sur rue
 
 dispositions applicables dans chaque zone au gabarit de hauteur des constructions ainsi qu’aux dispositions de
 la présente section.
-
 2 Restent réservées les dispositions des règlements de quartier et des plans localisés de quartier.
 
 Section 3 Rapport des constructions avec les limites de propriétés
@@ -1024,8 +1039,8 @@ d) des espaces libres suffisants sont assurés;
 e) il n’en résulte pas d’inconvénient pour la salubrité des habitations et pour le voisinage.
 3 Le département peut accorder des dérogations pour des constructions édifiées en ordre contigu ou sous
 forme d’habitat groupé.(15)
-Art. 76 Sous-sol
 
+Art. 76 Sous-sol
 1 Les locaux dont le plancher se trouve au-dessous du niveau général du sol adjacent ne peuvent servir à
 l’habitation.
 
@@ -1093,6 +1108,7 @@ raison de leur caractère ou d’un motif prépondérant d’intérêt général
 3 Dans les quartiers de la Vieille-Ville, en cas de rénovation ou de transformation, les structures intérieures de
 même que les autres éléments dignes de protection doivent, en règle générale, être sauvegardés.
 4 Dans le secteur sud des anciennes fortifications, en cas de rénovation ou de transformation, les structures
+
 porteuses de même que les éléments particulièrement dignes de protection doivent, en règle générale, être
 sauvegardés.
 5 Dans tous les cas, l’architecture notamment le volume, l’échelle, les matériaux et la couleur des
@@ -1104,7 +1120,6 @@ Art. 84 Dispositions applicables
 Sous réserve des dispositions spéciales de la présente section, les dispositions générales de la loi sont
 applicables à la zone de la Vieille-Ville et du secteur sud des anciennes fortifications.
 Art. 85(36) Préavis
-
 1 Les demandes d'autorisation, ainsi que les travaux de réfection de façades et de toiture sont soumis, pour
 préavis, à la commission des monuments, de la nature et des sites.
 2 Ce préavis est motivé.
@@ -1168,9 +1183,9 @@ Art. 93A(14) Normes spéciales
 habitations, ainsi que des locaux à usage administratif et un garage collectif souterrain, dont les modalités
 d’exploitation sont fixées par le Conseil d’Etat.
 2 Les constructions doivent s’harmoniser avec celles de la zone protégée de la Vieille-Ville et du secteur sud
-
 des anciennes fortifications selon l’article 83, ainsi qu’avec la salle de spectacle existante de l’Alhambra. Des
 liaisons entre la basse et la haute ville doivent être aménagées.
+
 3 Les demandes d'autorisation sont soumises, pour préavis, à la commission des monuments, de la nature et
 des sites. Ce préavis est motivé.(36)
 
@@ -1180,7 +1195,6 @@ Rôtisserie-Pélisserie.
 
 Section 3 Vieux Carouge
 § 1 Dispositions générales
-
 Art. 94 Principes et buts
 1 L’aménagement et le caractère architectural historique du centre de la ville de Carouge (vieux Carouge)
 doivent être préservés.
@@ -1198,7 +1212,7 @@ Dispositions applicables
 2 Sous réserve des dispositions de la présente section, et de celles pouvant résulter des plans de site, les
 dispositions relatives à la 4e zone urbaine sont applicables à la zone du vieux Carouge.
 
-Art. 96(44) Préavis
+Art. 96(45) Préavis
 Les demandes d'autorisation ainsi que les travaux de réfection de façades et de toitures sont soumis aux
 préavis de la commune de Carouge et de la commission des monuments, de la nature et des sites.
 
@@ -1212,13 +1226,13 @@ Art. 98 Gabarit des constructions
 2 Le même gabarit doit être appliqué à toutes les faces d'une construction, à l'exception des murs en attente
 (art. 31). Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des
 sites, accorder les dérogations en vue de faciliter la rénovation du vieux Carouge, s'il n'en résulte pas
-d'atteinte au caractère architectural.(44)
+d'atteinte au caractère architectural.(45)
 Art. 99 Toitures
 1 Les constructions doivent être couvertes par un toit dont la pente ne peut excéder 40° ni être inférieure à
 30°. Le faîtage ne doit pas, par sa hauteur, nuire au caractère d’ensemble.
 2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites,
 accorder des dérogations aux dispositions de l'alinéa 1 pour harmoniser la toiture d'une construction avec
-celles des constructions voisines, ou pour d'autres motifs d'ordre esthétique.(44)
+celles des constructions voisines, ou pour d'autres motifs d'ordre esthétique.(45)
 
 Art. 100 Lucarnes
 1 Des lucarnes isolées ou groupées peuvent être établies sur cour au-dessus du gabarit défini par l’article 98, si
@@ -1233,7 +1247,7 @@ aucun cas inférieure à 4 m
 2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites,
 
 accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues
-droites croisées). Les conditions sont fixées par voie de règlement.(44)
+droites croisées). Les conditions sont fixées par voie de règlement.(45)
 Art. 102 Vides d’étages
 1 Les vides d’étages (hauteur entre planchers et plafonds) ne peuvent être inférieurs à 2,80 m pour le rez-dechaussée et 2,50 m pour tous les autres étages éclairés au-dessous de la corniche. Dans l’étage éclairé audessus de la corniche, la hauteur peut être réduite à 2,30 m.
 2 Les locaux en rez-de-chaussée ne peuvent être utilisés pour l’habitation que si leur plancher est situé à
@@ -1241,6 +1255,7 @@ Art. 102 Vides d’étages
 0,30 m au-dessus du niveau général du trottoir adjacent. Dans ce cas, le vide d’étage ne peut être inférieur à
 2,50 m.
 3 En vue de maintenir les structures existantes, le département peut accorder des dérogations aux
+
 dispositions des alinéas précédents : demeurent réservées les conditions fixées par voie de règlement.
 Art. 103 Aménagements et assainissement des îlots
 1 En vue :
@@ -1251,9 +1266,9 @@ c) d'améliorer l'aménagement de cours et de jardins,
 le département peut, sur préavis de la commission des monuments, de la nature et des sites, subordonner la
 délivrance d'une autorisation de construire ou de transformer à certaines mesures, telles que le remaniement
 parcellaire ou la cession fiduciaire des droits à l'Etat, ainsi que la démolition partielle ou totale de bâtiments,
-l'exécution de terrassements ou la suppression de murs de clôture, de dépôts ou de parcs à voitures.(44)
-2 L’aménagement de parcs à voitures en plein air ne peut être autorisé qu’à bien plaire et à la condition qu’ils
+l'exécution de terrassements ou la suppression de murs de clôture, de dépôts ou de parcs à voitures.(45)
 
+2 L’aménagement de parcs à voitures en plein air ne peut être autorisé qu’à bien plaire et à la condition qu’ils
 ne nuisent pas à l’esthétique et à la salubrité.
 3 Des constructions basses peuvent être autorisées, dans les cours, lors d’une réalisation d’ensemble,
 prévoyant la reconstruction au niveau supérieur de nouvelles cours ou de jardins.
@@ -1266,7 +1281,7 @@ Section 4 Villages protégés
 Art. 105 Limites de zone
 Sous réserve des dispositions de l’article 15 de la loi d’application de la loi fédérale sur l’aménagement du
 territoire, du 4 juin 1987, les limites exactes de zone des villages protégés sont déterminées par des plans de
-détail adoptés par le Conseil d’Etat sur préavis du département(45), de la commune intéressée, de la
+détail adoptés par le Conseil d’Etat sur préavis du département(46), de la commune intéressée, de la
 commission d’urbanisme et de la commission des monuments, de la nature et des sites.
 
 Art. 106 Dispositions spéciales
@@ -1324,6 +1339,7 @@ c) dans les nouveaux immeubles collectifs de logements.
 constructions provisoires, ceci pour autant que les aménagements en faveur des personnes handicapées
 n’entraînent pas de frais disproportionnés.
 3 Dans les nouveaux immeubles de logements bénéficiant de l’aide des pouvoirs publics, mis au bénéfice des
+
 normes de la zone de développement, il peut être exigé qu’un certain nombre de logements soient conçus
 pour des utilisateurs handicapés – notamment pour des personnes qui se déplacent en fauteuil roulant – ou
 soient facilement adaptables à leurs besoins.
@@ -1338,7 +1354,6 @@ b) se heurtent à des difficultés techniques majeures;
 c) sont incompatibles avec des impératifs liés à la protection du patrimoine bâti.
 Dans ce dernier cas, le département statue sur préavis de la commission d’architecture ou, pour les objets qui
 sont de son ressort, de la commission des monuments, de la nature et des sites.
-
 Art. 110 Exploitations rurales
 1 Les étables et écuries, les clapiers, les poulaillers et les constructions assimilées peuvent être autorisés en 4e
 zone rurale.
@@ -1378,7 +1393,7 @@ Isolation thermique
 isolation et une inertie adéquates selon des normes fixées dans le règlement d’application. Des exigences
 peuvent également être imposées pour les bâtiments existants, telles notamment l’isolation des embrasures
 et fenêtres.(40)
-Art. 114A(43)Isolation périphérique de constructions existantes
+Art. 114A(44)Isolation périphérique de constructions existantes
 1 En cas d'isolation périphérique de constructions existantes, celle-ci n'est pas prise en compte dans le calcul
 
 des rapports de surface.
@@ -1404,6 +1419,7 @@ Au surplus, les dispositions de la loi sur l’énergie, du 18 septembre 1986, s
 Titre IV Sécurité des constructions et installations
 Art. 120 Champ d’application
 Les dispositions du présent titre sont applicables à toutes les constructions, quelle que soit la date de leur
+
 établissement.
 Art. 121 Entretien des constructions
 1 Une construction, une installation et, d’une manière générale, toute chose doit remplir en tout temps les
@@ -1417,7 +1433,6 @@ sont régies par la norme de protection incendie et les directives de l’Associ
 d’assurance incendie (AEAI).(21)
 
 3 Une construction, une installation et, d’une manière générale, toute chose doit être maintenue en tel état et
-
 utilisée de telle sorte que :
 a) sa présence, son exploitation ou son utilisation ne puisse, à l’égard des usagers, du voisinage ou du
 public :
@@ -1428,12 +1443,13 @@ fait que la surface de la parcelle sur laquelle elle est établie est insuffisan
 de protection;
 b) elle ne crée pas, par sa nature, sa situation ou le trafic que provoque sa destination ou son
 exploitation, un danger ou une gêne pour la circulation.(21)
+
 Art. 122 Responsabilité des propriétaires
 Les propriétaires sont responsables, dans l’application de la présente loi et sous réserve des droits civils, de la
 sécurité et de la salubrité des constructions et installations.
 Art. 123 Eau de puits
 L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département
-des affaires régionales, de l’économie et de la santé(45).
+des affaires régionales, de l’économie et de la santé(46).
 Art. 124 Contrôle
 Le département compétent contrôle la propreté des réservoirs d’eau, la qualité de l’eau des puits et des
 fontaines alimentées par des sources.
@@ -1484,6 +1500,7 @@ disposer d’un accès satisfaisant à la voie publique.
 4 Le règlement d’application fixe les normes relatives aux dimensions et à l’aménagement des locaux.
 
 Titre V Mesures administratives
+
 Art. 129 Nature des mesures
 Dans les limites des dispositions de l’article 130, le département peut ordonner, à l’égard des constructions,
 des installations ou d’autres choses les mesures suivantes :
@@ -1495,7 +1512,6 @@ e) la remise en état, la réparation, la modification, la suppression ou la dé
 Art. 130 Cas d’application
 Ces mesures peuvent être ordonnées par le département lorsque l’état d’une construction, d’une installation
 ou d’une autre chose n’est pas conforme aux prescriptions de la présente loi, des règlements qu’elle prévoit
-
 ou des autorisations délivrées en application de ces dispositions légales ou réglementaires.
 Art. 131 Obligation
 Les propriétaires ou leurs mandataires, les entrepreneurs et les usagers sont tenus de se conformer aux
@@ -1529,24 +1545,30 @@ registre foncier.
 Titre VI Sanctions et voies de recours
 Chapitre I Sanctions administratives
 Art. 137 Amendes
-1 Est passible d’une amende administrative de 100 F à 60 000 F tout contrevenant :
+1 Est passible d’une amende administrative de 100 F à 150 000 F tout contrevenant :
 
 a) à la présente loi;
 b) aux règlements et arrêtés édictés en vertu de la présente loi;
 c) aux ordres donnés par le département dans les limites de la présente loi et des règlements et arrêtés
-édictés en vertu de celle-ci.
+édictés en vertu de celle-ci.(43)
 
 2 Le montant maximum de l’amende est de 20 000 F lorsqu’une construction, une installation ou tout autre
+
 ouvrage a été entrepris sans autorisation mais que les travaux sont conformes aux prescriptions légales.
-3 (38)
-4 (38)
-5 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une
+3 Il est tenu compte, dans la fixation du montant de l'amende, du degré de gravité de l'infraction. Constituent
+
+notamment des circonstances aggravantes la violation des prescriptions susmentionnées par cupidité, les cas
+de récidive et l'établissement, par le mandataire professionnellement qualifié ou le requérant, d'une attestation,
+au sens de l'article 7, non conforme à la réalité.(43)
+4 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une
 
 société en nom collectif ou d’une entreprise à raison individuelle, les sanctions sont applicables aux personnes
 qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l’entreprise
 individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou
-entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes responsables.
-6 L'action pénale se prescrit par 5 ans.(38)
+entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes responsables.(43)
+
+5 La poursuite et la sanction administrative se prescrivent par 7 ans.(43)
+
 Art. 138 Procès-verbaux
 1 Les amendes sont infligées par le département sans préjudice de plus fortes peines en cas de crimes ou
 
@@ -1556,10 +1578,10 @@ de veiller à l’observation de la loi.
 
 Art. 139 Redevance
 1 Lorsqu’une construction ou une installation n’est pas conforme à l’autorisation donnée ou si, entreprise sans
-
 autorisation, elle n’est pas conforme aux prescriptions légales, le Conseil d’Etat peut la laisser subsister, à titre
 précaire, si elle ne nuit pas à la sécurité, à la salubrité ou à l’esthétique, moyennant le paiement, en plus de
 l’amende, d’une redevance annuelle dont il fixe le montant et la durée selon la gravité de l’infraction.
+
 2 Cette redevance doit être au moins égale au bénéfice annuel résultant de l’infraction et sa durée ne peut être
 supérieure à 30 ans. En cas de vente, le nouveau propriétaire est tenu du paiement de cette redevance.
 3 En cas de retard dans le paiement, la redevance est productive d’intérêts au taux de 5% l’an dès son
@@ -1573,8 +1595,8 @@ d’un bordereau par le département. Ce bordereau peut être frappé d’un rec
 dispositions de la présente loi.
 2 Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont solidairement obligées envers l’Etat
 au paiement de ces frais.
-
 3 La créance de l’Etat est productive d’intérêts au taux de 5% l’an dès la notification du bordereau.
+
 Art. 141 Poursuites
 1 Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985,
 
@@ -1646,6 +1668,7 @@ Composition de la commission
 4 En cas de recours formé contre les décisions rendues en vertu de la présente loi et de la loi sur les
 
 démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier 1996, la commission siège
+
 dans la composition prévue à l’article 45, alinéa 3, de cette dernière loi.(19)
 Art. 146 Moyens
 1 Le recours dirigé contre une autorisation définitive, précédée d’une autorisation préalable en force au sens de
@@ -1659,9 +1682,9 @@ Art. 147(39) Publication des recours
 1 La commission de recours publie dans la Feuille d'avis officielle tous les recours dont elle est saisie contre les
 autorisations délivrées par le département ou les refus.
 2 L'avis publié par la commission de recours mentionne que les tiers disposent d'un délai de 30 jours pour
-
 intervenir dans la procédure et que, s'ils s'abstiennent de cette démarche, ils n'auront plus la possibilité de
 recourir contre la décision de la commission, ni de participer aux procédures ultérieures.
+
 Art. 148 Ouvrage d’utilité publique
 Le recours dirigé contre une autorisation définitive concernant un ouvrage déclaré d’utilité publique par le Grand
 Conseil n’a pas d’effet suspensif, à moins qu’il ne soit restitué sur requête du recourant.
@@ -1993,19 +2016,26 @@ a. : 150
 
 01.01.2009
 
-43. n. :114A; n.t. : 59/1, 59/4
+43. n. : (d. : 137/5-6 >> 137/4-5) 137/3;
+n.t. : 7, 137/1, 137/5
+
+17.09.2009
+
+01.09.2010
+
+44. n. :114A; n.t. : 59/1, 59/4
 
 07.03.2010
 
 05.08.2010
 
-44. n.t. : 96, 98/2, 99/2, 101/2, 103/1
+45. n.t. : 96, 98/2, 99/2, 101/2, 103/1
 
 19.03.2010
 
 18.05.2010
 
-45. n.t. : rectification selon 7C/1, B 2 05 (4/6, 105, 123)
+46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 105, 123)
 
 18.05.2010
 
