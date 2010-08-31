@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/124709/de"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/124719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -7613,11 +7613,19 @@ Ausbildungshilfsmittel wie
 Broschüren, Anleitungen,
 Programme, Disketten usw.
 
+30 bis 1000
+
+4.2 [Eingefügt am 30. 6. 2010]
+
+Dienstleistungen im Bereich des
+Registerwesens, namentlich
+Datenbekanntgaben
+
+nach Zeitaufwand
+
 5.
 
 ... [Aufgehoben am 20. 10. 2004]
-
-30 bis 1000
 
 Anhang VII [Fassung vom 27. 11. 2002]
 Gebührentarif der Erziehungsdirektion
@@ -7702,8 +7710,6 @@ vom 25. 6. 2003]
 
 Wiederholung
 
-200
-
 2.2.3
 
 Anerkennungsprüfung [Eingefügt 200
@@ -7719,6 +7725,8 @@ Berufsbildungsamt
 Fachmittelschulbildungsgänge
 [Fassung vom 7. 11. 2007]
 
+200
+
 3.1.1
 
 Fachmittelschulausweisprüfung
@@ -7729,9 +7737,10 @@ Fachmittelschulausweisprüfung
 3.1.2
 
 Fachmaturitätsprüfung [Fassung
-vom 7. 5. 2008]
 
 200
+
+vom 7. 5. 2008]
 
 3.2
 
@@ -8005,6 +8014,8 @@ Reprographierechten für nicht
 wissenschaftliche Zwecke pro
 Aufnahme
 
+Nach Mietvertrag
+
 150
 
 5.2
@@ -8015,8 +8026,6 @@ wissenschaftliche Zwecke pro
 Std.
 
 80
-
-Nach Mietvertrag
 
 5.3
 
@@ -8099,14 +8108,12 @@ für unter der Aufsicht des
 Bundes stehende
 Rohrleitungsanlagen
 
+1000 bis 20 000
+
 b
 
 Bewilligungen für den Bau von
 Rohrleitungsanlagen
-
-1000 bis 20 000
-
-600 bis 3000
 
 c
 
@@ -8121,6 +8128,8 @@ gesetzlichen Mindestabstände
 einer bestehenden oder in
 Ausführung begriffenen
 Rohrleitungsanlage
+
+600 bis 3000
 
 200 bis 500
 
@@ -8194,10 +8203,6 @@ Bodenbedeckung, Einzel- und
 Linienelemente sowie
 Rohrleitungen
 
--
-
-Toleranzstufen 1 und 2
-
 8
 2
 0.5
@@ -8206,7 +8211,9 @@ Toleranzstufen 1 und 2
 3
 0.75
 
-16
+-
+
+Toleranzstufen 1 und 2
 
 -
 
@@ -8219,6 +8226,8 @@ Toleranzstufen 4 und 5
 d
 
 Informationsebene Höhen
+
+16
 
 4
 1
@@ -8297,13 +8306,6 @@ Toleranzstufe 3
 
 Toleranzstufen 4 und 5
 
-c
-
-Informationsebene
-Bodenbedeckung, Einzel- und
-Linienelemente sowie
-Rohrleitungen
-
 1.2
 0.4
 0.1
@@ -8311,6 +8313,13 @@ Rohrleitungen
 1.8
 0.6
 0.15
+
+c
+
+Informationsebene
+Bodenbedeckung, Einzel- und
+Linienelemente sowie
+Rohrleitungen
 
 -
 
@@ -8327,10 +8336,6 @@ Toleranzstufen 4 und 5
 d
 
 Informationsebene Höhen
-
-2.4
-0.8
-0.2
 
 gemäss Tarif des Bundesamtes für
 Landestopografie (swisstopo)
@@ -8392,6 +8397,11 @@ Vermessungsdaten
 Die Gebühren richten sich nach den
 Vorschriften des Bundes.
 
+2.4
+
+0.8
+0.2
+
 2.3
 
 Geografische Daten in numerischer
@@ -8401,12 +8411,12 @@ a
 erster Datensatz pro
 Bestellung
 
-135
-
 b
 
 jeder weitere Datensatz der
 gleichen Bestellung
+
+135
 
 60
 
@@ -8467,6 +8477,10 @@ Hypothekarvolumens,
 mindestens jedoch 5 000
 Hypothekarvolumen über eine
 Milliarde Franken
+
+0.008 Promille des
+Hypothekarvolumens
+
 b
 
 Gebäudeversicherung
@@ -8474,11 +8488,10 @@ Gebäudeversicherung
 c
 
 Gemeinden [Fassung vom 14.
-10. 2009]
 
-0.008 Promille des
-Hypothekarvolumens
 5 000
+
+10. 2009]
 
 Bemessungsgrundlage bildet die
 150 + P* 0.30
@@ -8539,15 +8552,14 @@ Versorgungs- und
 Entsorgungswerke [Fassung
 vom 14. 10. 2009]
 
+2 000
+
 Bemessungsgrundlage bildet die
 Anzahl der durch das Werk
 versorgten Personen (P). Die Gebühr
 berechnet sich nach folgender
 Formel:
 36* √ P
-
-2 000
-
 Für die Anzahl der versorgten
 Personen sind die Verhältnisse am
 31. Dezember des Vorjahres
@@ -8649,13 +8661,13 @@ c
 Vermietung von technischen
 Instrumenten
 
-d
-
-Kleinbezüge
-
 5 bis 25
 5 bis 25
 50 bis 250 pro Tag
+
+d
+
+Kleinbezüge
 
 10 bis 50
 
@@ -8755,6 +8767,9 @@ Gewässerschutzgesetzgebung
 
 Wasserbaubewilligungen,
 Wasserbaupolizeibewilligungen:
+
+3.3.8
+
 a
 
 Pauschal-/Grundgebühr
@@ -8763,11 +8778,13 @@ b
 
 Bearbeitungsgebühr
 
-3.3.8
-
 Spezialfälle im öffentlichen Interesse
 (z. B. Konzessionen für
 Wärmepumpen)
+
+120
+100 bis 2 000
+gebührenfrei
 
 3.4
 
@@ -8779,11 +8796,6 @@ Schwemmholzentsorgung
 Benützung des Transportschiffes pro
 Stunde
 (ohne Bedienungspersonal):
-
-120
-100 bis 2 000
-gebührenfrei
-
 a
 
 ohne Benützung Ladekran
@@ -8882,6 +8894,8 @@ a
 
 Gewässerschutzbewilligungen
 
+100 bis 4 000
+
 b
 
 Stichprobenweise
@@ -8890,7 +8904,6 @@ zu keinen Beanstandungen
 führen und die nachfolgend
 nicht speziell geregelt sind.
 
-100 bis 4 000
 gebührenfrei
 
 Für Leistungen, die im Rahmen der
@@ -8968,7 +8981,6 @@ Tankanlagen
 
 200 bis 500
 200 bis 800
-
 300 bis 800
 100 bis 800
 
@@ -9462,10 +9474,10 @@ Gewässern
 
 Anhang IX
 Gebührentarif für die Regierungsstatthalterämter
-
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
 ist Artikel 8 des allgemeinen Teils anzuwenden.
+
 Taxpunkte
 1.
 
@@ -9561,11 +9573,10 @@ erwerbsfähigen Mündel
 Jedes Mündel bezahlt zudem
 einen Zuschlag bei einem reinen
 Vermögen
-
-20
-
 von über Fr. 10 000.– bis Fr. 20
 000.–
+
+20
 
 15
 
@@ -10333,3 +10344,5 @@ Fleischkontrollverordnung, BAG 09–125 (II.), in Kraft am 1. 1. 2010
 1. 2010
 23.12.2009 V
 BAG 10–10, in Kraft am 1. 3. 2010
+30.6.2010 V
+über die Harmonisierung amtlicher Register, BAG 10–60 (II.), in Kraft am 1. 9. 2010
