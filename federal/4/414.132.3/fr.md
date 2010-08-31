@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordonnance du 14 juin 2004 sur la formation menant au bachelor et au master de l'École polytechnique fédérale de Lausanne (Ordonnance sur la formation à l'EPFL)"
 lang: "fr"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20090901-fr-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20100901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20100901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Ecole polytechnique fédérale de Lausanne
 414.132.3
 
 (Ordonnance sur la formation à l’EPFL)
-du 14 juin 2004 (Etat le 1er janvier 2009)
+du 14 juin 2004 (Etat le 1er septembre 2010)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne (EPFL),
 vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ
@@ -365,7 +365,7 @@ Ingénieur en environnement
 (ing. env. dipl. EPF)
 
 Bachelor of Science BSc
-Master of Science MSc
+Master* of Science MSc
 
 Génie mécanique
 Mechanical Engineering
@@ -382,11 +382,8 @@ Microengineering
 Ingénieur en microtechnique
 (ing. microtechn. dipl. EPF)
 
-Bachelor of Science BSc
-Master of Science MSc
-
-Génie électrique et
-électronique
+Bachelor of Science BSc Génie électrique et
+Master** of Science MSc électronique
 Electrical and Electronic
 Engineering
 
@@ -406,43 +403,39 @@ de communication
 
 Bachelor of Science BSc
 Master of Science MSc
+Master* of Science MSc
 
 Physique
 Physics
+Ingénierie physique
+Applied Physics
 
-Selon le choix du titulaire
 Physicien (phys. dipl. EPF)
-ou
 Ingénieur physicien
 (ing. phys. dipl. EPF)
 
-Master** of Science MSc Génie nucléaire
-Nuclear Engineering
+Master* of Science MSc
 EPF Lausanne – ETH
-Zürich
+Zürich***
+
+Génie nucléaire
+Nuclear Engineering
+
+Ingénieur en génie nucléaire
+(ing. nucl. dipl. EPF)
+
 Bachelor of Science BSc
-Master of Science MSc
+
+Chimie et génie chimique
+Chemistry and Chemical
+Engineering
 
 11
 
 6
 
-Chimie et génie chimique
-Chemistry and Chemical
-Engineering
-Chimie moléculaire et
-biologique
-Molecular and Biological
-Chemistry
-
-Ingénieur en génie nucléaire
-(ing. nucl. dipl. EPF)
-
-Chimiste
-(chim. dipl. EPF)
-
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 2 juin 2008, en vigueur
-depuis le 1er janv. 2009 (RO 2008 3729).
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 3 mai 2010, en vigueur
+depuis le 1er sept. 2010 (RO 2010 3313).
 
 414.132.3
 
@@ -452,7 +445,17 @@ Bachelor et master
 
 Sections / Domaines
 
+Désignation professionnelle
+accompagnant le master
+
 Master of Science MSc
+
+Chimie moléculaire et
+biologique
+Molecular and Biological
+Chemistry
+
+Master* of Science MSc
 
 Génie chimique et
 Ingénieur chimiste
@@ -467,13 +470,24 @@ Mathématiques
 Mathematics
 Mathématiques
 Mathematics
-Ingénierie mathématique
-Mathematical Sciences
 
 Mathématicien
 (math. dipl. EPF)
+
+Master* of Science MSc
+
+Ingénierie mathématique
+Applied Mathematics
+
 Ingénieur mathématicien
 (ing. math. dipl. EPF)
+
+Master* of Science MSc
+
+Science et ingénierie com- Ingénieur en sciences computationnelles
+putationnelles
+Computational Science and (ing. sc. comput. dipl. EPF)
+Engineering
 
 Bachelor of Science BSc
 Master of Science MSc
@@ -512,19 +526,19 @@ Sciences et technologies
 du vivant
 Life Sciences and
 Technology
-Bioingénierie et
-biotechnologie
-Bioengineering and
-Biotechnology
 
 Ingénieur en sciences et
 technologies du vivant
 (ing. sc. technol. viv. dipl.
 EPF)
-Ingénieur en bioingénierie et
-biotechnologie
-(ing. bioing. & biotech. dipl.
-EPF)
+
+Master* of Science MSc
+
+Bioingénierie
+Bioengineering
+
+Ingénieur en bioingénierie
+(ing. bioing. dipl. EPF)
 
 Master* of Science MSc
 
@@ -535,8 +549,28 @@ Ingénieur en sciences
 financières
 (ing. fin. dipl. EPF)
 
-Master*** of Science
-MSc
+Master of Science MSc
+
+Chimiste
+(chim. dipl. EPF)
+
+7
+
+414.132.3
+
+Bachelor et master
+
+Haute école
+
+Sections / Domaines
+
+Désignation professionnelle
+accompagnant le master
+
+Master* of Science MSc
+
+*
+**
 
 Management de la technologie et entrepreneuriat
 Management of
@@ -548,59 +582,31 @@ de la technologie et entrepreneuriat
 (ing. manag. techn. entrepr.
 dipl. EPF)
 
-Master of Science MSc
-Master of Science MSc
-
-Master* of Science MSc
-
-Désignation professionnelle
-accompagnant le master
-
-*
 master à 120 crédits ECTS (cycle master à 90 crédits)
-** master décerné en commun avec l’EPFZ
-*** master ouvert uniquement aux titulaires d’un MSc
+master offrant également une voie de formation spécialisée en Micro- and Nanotechnologies in Integrated Systems, de 120 crédits, aboutissant à un master of science en Génie
+électrique et électronique décerné en commun avec deux autres institutions universitaires
+*** master décerné en commun avec l’EPFZ
 
-7
+8
+
+Ordonnance sur la formation à l’EPFL
 
 414.132.3
-
-Haute école
-
 Annexe II
 (art. 14)
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-
-1. Ordonnance du 8 mai 1995 concernant l’admission
-à l’Ecole polytechnique fédérale de Lausanne12
-Aux art. 9, al. 1, 3 et 4, 10, al. 2, 16, al. 2, et. 26, al. 1, l’expression «vice-président
-pour la formation» est remplacée par «…».
-
-2. Ordonnance du 26 janvier 1998 sur le doctorat délivré
-par l’Ecole polytechnique fédérale de Lausanne13
-A l’art. 4, al. 1, let. a, le terme «diplôme» est remplacé par «…».
-A l’art. 4, al. 1, let. c, le terme «diplôme EPF» est remplacé par «…».
-A l’art. 6, al. 1, le terme «diplôme EPF» est remplacé par «…».
-Aux art. 1, al. 2, 5, al. 2, 6, al. 2, 3 et 4, 8, al. 2, 10, al. 1 et 2, 12, al. 1, 13, al. 2, 14,
-15, al. 4, 16, al. 1, 17, et 18, al. 3, l’expression «vice-président pour la formation»
-est remplacée par «…».
-
-3. Ordonnance du 13 décembre 1999 sur la postformation
-à l’Ecole polytechnique fédérale de Lausanne14
-A l’art. 4, al. 1 et 2, l’expression «vice-président pour la formation» est remplacée
-par «…».
-A l’art.7, al. 1, le terme «diplôme EPF» est remplacé par «…».
+…12
 
 12
-13
-14
 
-8
+Les modifications peuvent être consultées au RO 2004 4335.
 
-RS 414.110.422.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 414.133.2. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-[RO 2001 1499, 2002 2764. RO 2005 4229 art. 19 ch. 1]
+9
+
+414.132.3
+
+10
+
+Haute école
