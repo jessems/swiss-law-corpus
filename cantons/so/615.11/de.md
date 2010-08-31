@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/77028/de"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/77031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif
-KRB vom 24. Oktober 1979 (Stand 1. März 2010)
+KRB vom 24. Oktober 1979 (Stand 1. September 2010)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 371 des Gesetzes über die Einführung des Schweizerischen
@@ -1278,24 +1278,24 @@ Franken
 
 § 53. )
 Erteilung, Änderung oder Entzug einer Bewilligung
-a) nach Wasserrechtsgesetzgebung
-b) zur Nutzung der Erdwärme
+a) nach der Gesetzgebung über Wasser, Boden und Abfall
+5
+b) ... )
 2
-Abnahme und Kontrolle von Anlagen, die nach der Wasserrechtsgesetzgebung oder zur Nutzung der Erdwärme bewil5
-ligt wurden )
+Abnahme und Kontrolle von Anlagen, die nach der Gesetzgebung über Wasser, Boden und Abfall bewilligt wurden
 1
 
 100-15'000
-400-3'000
+
 300-3'000
 
 6
 
 § 54. )
+1
 Bewilligung von Materialentnahmestellen und Deponien
 2
 Überwachung von Materialentnahmestellen, pro Jahr
-1
 
 400-75’000
 1'000-3'000
@@ -1331,8 +1331,8 @@ bis
 § 52 eingefügt am 7. November 2006.
 BGS 614.71.
 Neue Departementsbezeichnung ab 1. August 2000.
-§ 53 Fassung vom 27. August 1996; GS 93, 1026.
-§ 53 Absatz 2 Fassung vom 4. September 2001.
+§ 53 Fassung vom 17. März 2010.
+§ 53 Absatz 1 Buchstabe b aufgehoben am 17. März 2010.
 § 54 Fassung vom 27. August 1996; GS 93, 1026.
 
 615.11
@@ -1348,18 +1348,30 @@ a) Dauernde und vorübergehende Nutzungsgebühren
 3
 - zusätzlich für effektive Wassermenge, pro m
 mindestens
-Die Gebühren nach Ziffer 1 für die Entnahme von Oberflächenwasser können für Industrie, Gewerbe, Landwirtschaft und zu gemeinnützigen Zwecken um 20% ermässigt werden.
-2. Entnahme von Grundwasser
+Die Gebühren nach Ziffer 1 für die Entnahme von
+Oberflächenwasser können für Nutzungen im öffent2
+lichen Interesse um 20% ermässigt werden. )
+bis 3
+1 . ) Wasserentnahme aus Oberflächengewässern für die
+Bewässerung landwirtschaftlicher Kulturen
+- bewilligte oder konzedierte Entnahmemenge,
+pro Minutenliter
+mindestens
+4
+2. Entnahme von Grund- und Quellwasser )
 Kategorie A: private Nutzung als Trinkwasser
 - Wasserrechtszins, pro Minutenliter
 3
 - Wasserverbrauchszins, pro m
 mindestens
-Kategorie B: öffentliche Nutzung als Trinkwasser
+5
+Kategorie B: ) öffentliche Nutzung als Trinkwasser
 - Wasserrechtszins, pro Minutenliter
 3
 - Wasserverbrauchszins, pro m
 mindestens
+Wird die Fassung allein für die Trinkwasserversorgung
+in Notlagen betriebsbereit gehalten, können Wasserrechts- wie Wasserverbrauchszins reduziert werden.
 Kategorie C: Nutzung für industrielle und gewerbliche
 Zwecke
 - Wasserrechtszins, pro Minutenliter
@@ -1372,20 +1384,13 @@ kühlen) bei Wiederversickerung
 3
 - Wasserrechtszins, pro m
 mindestens
-Kategorie E: Nutzung zur Bewässerung von landwirtschaftlichen Kulturen
-- Wasserrechtszins, pro Minutenliter
-3
-- Wasserverbrauchszins, pro m
-mindestens
-Kategorie F: Grundwasserabsenkung (bei Ableitung in
-Vorflut, usw.)
-- Wasserrechtszins, pro Minutenliter
-mindestens
-3. Betrieb von Erdsonden im Grundwassergebiet,
-pro MJ/h
+Kategorie E: Nutzung zur Bewässerung von landwirt-
 
 –.65
 –.007
+100
+
+–.50
 100
 
 4
@@ -1403,29 +1408,44 @@ pro MJ/h
 –.005
 300
 
-4
-–.02
-300
-
-10
-400
-2
-
 ________________
 1
 
 )
+)
+)
+4
+)
+5
+)
+2
+3
 
 § 56 Fassung vom 27. August 1996; GS 93, 1027.
+§ 56 Absatz 1 Buchstabe a Ziffer 1 letzter Satz Fassung vom 17. März 2010.
+bis
+§ 56 Buchstabe a Ziffer 1 eingefügt am 17. März 2010.
+§ 56 Buchstabe a Überschrift Ziffer 2 Fassung vom 17. März 2010.
+§ 56 Buchstabe a Ziffer 2 Kategorie B Fassung vom 17. März 2010.
 
 17
 
 615.11
-Franken
+schaftlichen Kulturen
+- Wasserrechtszins, pro Minutenliter
+3
+- Wasserverbrauchszins, pro m
+mindestens
+Kategorie F: Grundwasserabsenkung (bei Ableitung in
+Vorflut, usw.)
+- Wasserrechtszins, pro Minutenliter
+mindestens
+1
+3. ... )
 4. Betrieb von Wärmepumpeanlagen durch Oberflächenwasser, pro MJ/h
 5. Entnahme von Wasser zur Kühlung von Kernkraftwer3
 ken, pro m verdunstetes Wasser (Differenz zwischen
-1
+2
 Wasserentnahme und Wasserrückgabe) )
 2
 6. Schiffshäuser und andere Bauten, pro m beanspruchte Wasserfläche
@@ -1455,26 +1475,26 @@ mindestens
 2
 Nutzung und Ort des Objektes, pro m Nutzfläche
 mindestens
-4. Entnahme von Sand, Kies und anderem Material,
-3
-je nach Wert des gewonnenen Materials, pro m
-mindestens
-5. Einbauten in Grundwasser
-Bewilligung
-3
-Konzession, pro m umbauten Raum
-- bis zum mittleren Grundwasserspiegel
-- unterhalb des mittleren Grundwasserspiegels
-mindestens
 
 ________________
 1
 
 )
+)
+
+2
 
 18
 
+§ 56 Buchstabe a Ziffer 3 aufgehoben am 17. März 2010.
 § 56 Absatz 1 litera a Ziffer 5 Fassung vom 4. September 2001.
+
+4
+–.02
+300
+
+10
+400
 
 1
 –.22
@@ -1499,15 +1519,28 @@ ________________
 70-700
 10-85
 100
+
+615.11
+Franken
+4. Entnahme von Sand, Kies und anderem Material,
+3
+je nach Wert des gewonnenen Materials, pro m
+mindestens
+5. Einbauten in Grundwasser
+Bewilligung
+3
+Konzession, pro m umbauten Raum
+- bis zum mittleren Grundwasserspiegel
+- unterhalb des mittleren Grundwasserspiegels
+mindestens
+
 3-30
 150
-300-3'000
+300-3’000
 –.10-1
 1-10
 200
 
-615.11
-Franken
 bis 1
 
 § 56 . )
@@ -1539,23 +1572,6 @@ nung ) und der eidgenössischen Schall- und Laserverord6
 nung )
 a) Erlass einer Verfügung
 b) Bewilligung, Kontrolle, Messungen
-6
-Tätigkeiten nach der eidgenössischen technischen Verord7
-nung über Abfälle ), der eidgenössischen Verordnung über
-8
-den Verkehr mit Abfällen ) und der kantonalen Verordnung
-9
-über die Abfälle )
-a) Betriebs- und andere Bewilligungen
-b) Erlass einer Verfügung
-c) Kontrollen und Untersuchungen
-d) Kontrolle und Erfassen von Listen und Berichten pro Seite
-resp. Bericht
-7
-Tätigkeiten nach dem eidgenössischen Strahlenschutzge10
-setz )
-a) Durchführen von Messungen
-b) Kontrolle und Erlass einer Verfügung
 
 100-10'000
 50-20'000
@@ -1567,14 +1583,6 @@ b) Kontrolle und Erlass einer Verfügung
 100-10'000
 100-30'000
 5
-
-100-2'000
-100-10'000
-
-100-20'000
-100-5'000
-100-10'000
-20-500
 
 100-2'000
 100-10'000
@@ -1592,14 +1600,6 @@ ________________
 )
 6
 )
-7
-)
-8
-)
-9
-)
-10
-)
 2
 
 bis
@@ -1610,20 +1610,36 @@ SR 814.012.
 SR 814.318.142.1.
 SR 814.41.
 SR 814.49.
-SR 814.015.
-SR 814.610.
-BGS 812.52.
-SR 814.50.
 
 19
 
 615.11
 Franken
-8
+6
 
-Tätigkeiten nach der eidgenössischen Altlasten1
-Verordnung ) und der kantonalen Verordnung über die Ab2
-fälle )
+Tätigkeiten nach der eidgenössischen technischen Verord1
+nung über Abfälle ), der eidgenössischen Verordnung über
+2
+den Verkehr mit Abfällen ) und den die Abfallwirtschaft
+betreffenden Bestimmungen des kantonalen Gesetzes über
+3 4
+Wasser, Boden und Abfall (GWBA) ) )
+a) Betriebs- und andere Bewilligungen
+b) Erlass einer Verfügung
+c) Kontrollen und Untersuchungen
+d) Kontrolle und Erfassen von Listen und Berichten pro Seite
+resp. Bericht
+7
+Tätigkeiten nach dem eidgenössischen Strahlenschutzge5
+setz )
+a) Durchführen von Messungen
+b) Kontrolle und Erlass einer Verfügung
+8
+Tätigkeiten nach der eidgenössischen Altlasten6
+Verordnung ) und den die Abfallwirtschaft betreffenden
+Bestimmungen des kantonalen Gesetzes über Wasser, Boden
+7
+und Abfall (GWBA) )
 a) Genehmigung von Pflichtenheften für technische Untersuchungen
 b) Begleitung von Voruntersuchungen
 c) Begleitung von Detailuntersuchungen und Sanierungen
@@ -1631,24 +1647,69 @@ d) Erlass einer Verfügung
 e) Erteilung von Auskünften
 9
 Verfügung nach der eidgenössischen Verordnung über
-3
+8
 Belastungen des Bodens )
 10
 Tätigkeiten nach der Verordnung über den Umgang mit
-4
-Organismen in geschlossenen Systemen ) und der Verord5
+9
+Organismen in geschlossenen Systemen ) und der Verord10
 nung über den Umgang mit Organismen in der Umwelt )
 a) Kontrolle und Erlass einer Verfügung
 b) Erhebung und Untersuchung von Proben
 11
 Tätigkeiten nach der eidgenössischen Verordnung über den
-6
+1
 Schutz vor nichtionisierender Strahlung )
 a) Überprüfung der Berechnungsgrundlagen
 b) Veranlassen von Messungen, Beurteilung, Verfassen des
 Messberichtes
 c) Verfassen spezieller Berichte
 d) Ausnahmebewilligungen
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+8
+)
+9
+)
+10
+)
+2
+3
+
+20
+
+SR 814.015.
+SR 814.610.
+BGS 712.15.
+bis
+§ 56 Absatz 6 Fassung vom 17. März 2010.
+SR 814.50.
+SR 814.680.
+bis
+§ 56 Absatz 8 Fassung vom 17. März 2010.
+SR 814.12.
+SR 814.912.
+SR 814.911.
+
+100-20'000
+100-5'000
+100-10'000
+20-500
+
+100-2'000
+100-10'000
 
 200-10'000
 200-30'000
@@ -1665,7 +1726,9 @@ d) Ausnahmebewilligungen
 200-1'000
 200-2'000
 
-ter 7
+615.11
+Franken
+ter 2
 
 § 56 . )
 1
@@ -1681,41 +1744,11 @@ Unterhaltsdienst für Abfalldeponien, pro m Deponiematerial (fest)
 Die Gebühren nach Absatz 2 werden für die langfristige
 Überwachung der Abfalldeponien verwendet.
 
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-2
-3
-
-20
-
-SR 814.680.
-BGS 812.52.
-SR 814.12.
-SR 814.912.
-SR 814.911.
-SR 814.710.
-ter
-§ 56 eingefügt am 22. März 2006.
-
 3
 1
 5
 
-615.11
-Franken
-quater 1
+quater 3
 
 § 56
 .)
@@ -1741,7 +1774,7 @@ i) Beratungen und Expertisen
 50-200
 100-5'000
 
-quinquies 2
+quinquies 4
 
 .)
 § 56
@@ -1756,26 +1789,54 @@ d) Überprüfung von Sicherheitsdatenblättern
 100-5'000
 100-2'000
 
-sexies 3
+sexies 5
 
 § 56 . )
-Tätigkeiten nach der eidgenössischen Pflanzenschutzmittel4
+Tätigkeiten nach der eidgenössischen Pflanzenschutzmittel1
 verordnung )
 a) Erhebung, Untersuchung und Beurteilung von Proben
 b) Kontrollen
 c) Erlass einer Verfügung
 d) Überprüfung von Sicherheitsdatenblättern
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
 
 100-10'000
 100-5'000
 100-5'000
 100-2'000
 
-septies 5
-
-.)
+SR 814.710.
+ter
+§ 56 eingefügt am 22. März 2006.
+quater
 § 56
-6
+eingefügt am 22. März 2006.
+quinquies
+§ 56
+eingefügt am 22. März 2006.
+sexies
+§ 56
+eingefügt am 22. März 2006.
+
+21
+
+615.11
+Franken
+septies 2
+
+§ 56
+.)
+3
 Tätigkeiten nach der eidgenössischen Dünger-Verordnung )
 a) Erhebung, Untersuchung und Beurteilung von Proben
 b) Kontrollen
@@ -1787,46 +1848,11 @@ d) Überprüfung von Sicherheitsdatenblättern
 100-5'000
 100-2'000
 
-________________
-1
-
-)
-)
-3
-)
-4
-)
-5
-)
-6
-)
-2
-
-quater
-
-§ 56
-eingefügt am 22. März 2006.
-quinquies
-§ 56
-eingefügt am 22. März 2006.
-sexies
-§ 56
-eingefügt am 22. März 2006.
-SR 916.161.
-septies
-§ 56
-eingefügt am 22. März 2006.
-SR 916.171.
-
-21
-
-615.11
-Franken
-octies 1
+octies 4
 
 § 56 . )
 Tätigkeiten nach der eidgenössischen Verordnung über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter
-2
+5
 auf Strasse, Schiene und Gewässern )
 a) Kontrollen
 b) Erlass einer Verfügung
@@ -1836,7 +1862,7 @@ c) Registrierung von Gefahrgutbeauftragten
 100-5'000
 50-200
 
-3
+6
 
 § 57. )
 1
@@ -1853,7 +1879,7 @@ d) Langfristige Belegung mit kommerzieller Nutzung (insbesondere Kreisel-Innenfl
 der beanspruchten Fläche, pro Jahr
 e) Langfristige Belegung ohne kommerzielle Nutzung (insbesondere Kreisel-Innenflächen, Areal neben Verkehrsflächen etc.) unter Berücksichtigung des Realwertes der beanspruchten Fläche, pro Jahr
 f) Abgeltung Durchleitungsrecht, pro Laufmeter, je nach
-4
+7
 Charakter der Strasse )
 
 150-1'500
@@ -1870,27 +1896,11 @@ Charakter der Strasse )
 Bewilligung zur Sondernutzung von Kantonsstrassenareal
 mit Auswirkungen auf den Verkehrsfluss
 a) Bewilligungsgebühr (Grundgebühr)
-b) Kurzfristige Nutzung mit Verkehrsbeeinträchtigung verbunden (insbesondere Baustelle mit Lichtsignalanlage,
-Aufhebung von Fussgängerpassagen, Fahrspurreduktion
-5
-etc.), pro Tag, je nach Charakter der Strasse )
 
-150-1'500
-
-5-300
-
-3
-
-Bewilligung von Verankerungen im Strassenareal, je nach
-6
-Tonnen Zugkraft )
-
-________________
 1
 
 )
 )
-3
 )
 4
 )
@@ -1898,36 +1908,56 @@ ________________
 )
 6
 )
+7
+)
 2
+3
 
 22
 
+SR 916.161.
+septies
+§ 56
+eingefügt am 22. März 2006.
+SR 916.171.
 octies
-
 § 56
 eingefügt am 22. März 2006.
 SR 741.622.
 § 57 Fassung vom 4. Dezember 1991; GS 92, 267.
 § 57 Absatz 1 Fassung vom 4. September 2001.
-§ 57 Absatz 2 Fassung vom 4. September 2001.
-§ 57 Absatz 3 eingefügt am 4. September 2001.
 
-150-10'000
+150-1'500
 
 615.11
 Franken
+b) Kurzfristige Nutzung mit Verkehrsbeeinträchtigung verbunden (insbesondere Baustelle mit Lichtsignalanlage,
+Aufhebung von Fussgängerpassagen, Fahrspurreduktion
 1
+etc.), pro Tag, je nach Charakter der Strasse )
+
+5-300
+
+3
+
+Bewilligung von Verankerungen im Strassenareal, je nach
+2
+Tonnen Zugkraft )
+
+150-10'000
+
+3
 
 § 58. )
 Tätigkeiten
-der Kreisbauämter nach der kantonalen Bauver2
+der Kreisbauämter nach der kantonalen Bauver4
 ordnung )
 Auskünfte, Beratungen, Abklärungen, soweit sie das übliche
 Mass überschreiten und keine spezielle Gebühr verlangt wird
 
 150-2'000
 
-3
+5
 
 § 59. ... )
 § 60.
@@ -1939,7 +1969,7 @@ Bewilligung zum Bau von Skiliften
 
 50-700
 
-bis 4
+bis 6
 
 § 61 . )
 Bewilligungen zur Beförderung von Personen
@@ -1954,25 +1984,18 @@ Bewilligung zum Bau oder zur Änderung von Rohrleitungsanlagen
 § 63.
 Bewilligung zum Bauen ausserhalb der Bauzone
 § 64.
-Genehmigung von Nutzungsplänen und Baulandumlegun5
+Genehmigung von Nutzungsplänen und Baulandumlegun7
 gen )
 
 50-700
 
 200-15'000
 
-bis 6
+bis 8
 
 § 64 . )
-Ausnahmebewilligung nach der Verordnung über den Natur7
+Ausnahmebewilligung nach der Verordnung über den Natur9
 und Heimatschutz vom 14. November 1980 )
-
-100-1’000
-
-ter 8
-
-§ 64 . )
-Bewilligung zur Unterschreitung des gesetzlichen Waldabstandes
 
 100-1’000
 
@@ -1992,9 +2015,13 @@ ________________
 )
 8
 )
+9
+)
 2
 3
 
+§ 57 Absatz 2 Fassung vom 4. September 2001.
+§ 57 Absatz 3 eingefügt am 4. September 2001.
 § 58 Fassung vom 4. September 2001.
 BGS 711.61.
 § 59 aufgehoben am 4. September 2001.
@@ -2004,23 +2031,28 @@ bis
 bis
 § 64 eingefügt am 4. Dezember 1991.
 BGS 435.141.
-ter
-§ 64 eingefügt am 16. Dezember 1998.
 
 23
 
 615.11
-1
+Franken
+ter 1
+
+§ 64 . )
+Bewilligung zur Unterschreitung des gesetzlichen Waldabstandes
+
+100-1’000
+
+2
 
 9. ... )
-Franken
 § 65.
 1
-2
+3
 Zulassung zu einem Rechtspraktikum )
 2
 Ablegen von Prüfungen
-3
+4
 a) als Rechtsanwalt )
 als Notar
 b) als Gerichtsschreiber
@@ -2036,22 +2068,22 @@ b) einer mündlichen Prüfung
 100
 200
 
-bis 4
+bis 5
 
 § 65 . )
 Bewilligung nach § 10 Absatz 1 des Anwaltsgesetzes
-5
+6
 vom 10. Mai 2000 ) (Substitution)
 
 100-500
 
-6
+7
 
 § 66. )
 1
 Ermächtigung zur Ausübung des Notariates
 2
-7
+8
 Befreiung eines Notars von der Schweigepflicht )
 
 250
@@ -2062,22 +2094,22 @@ Begnadigung
 
 100-2’000
 
-8
+9
 
 §§ 68-69... )
 § 70.
 Entscheid über Enteignung
 a) des Kantonsrates
 b) des Regierungsrates
-9
+10
 
 § 71. ... )
-
 ________________
 1
 
 )
 )
+3
 )
 4
 )
@@ -2091,12 +2123,16 @@ ________________
 )
 9
 )
+10
+)
 2
-3
 
 24
 
-Bezeichnung ’Justizdepartement’ gestrichen am 21. Oktober 2003.
+ter
+
+§ 64 eingefügt am 16. Dezember 1998.
+Bezeichnung 'Justizdepartement' gestrichen am 21. Oktober 2003.
 § 65 Absatz 1 Fassung vom 10. Mai 2000.
 § 65 Absatz 2 litera a Fassung vom 10. Mai 2000.
 bis
@@ -2228,7 +2264,6 @@ quinquies 3
 Der kantonale Gebührentarif zum Bundesgesetz über Aufenthalt und
 4
 Niederlassung der Ausländer vom 7. Juli 1987 ) ist aufgehoben.
-Franken
 5
 
 § 79. ... )
@@ -4339,6 +4374,7 @@ Inkrafttreten der Änderungen vom:
 - 28. August 2007 am 1. Januar 2008;
 - 12. März 2008 am 1. Januar 2009;
 - 3. September 2008 am 1. Januar 2009;
-- 24. Juni 2009 am 1. März 2010.
+- 24. Juni 2009 am 1. März 2010;
+- 17. März 2010 am 1. September 2010.
 
 53
