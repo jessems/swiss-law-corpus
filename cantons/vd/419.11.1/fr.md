@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "419.11.1"
 title: "RÈGLEMENT d’application de la loi du 12 décembre 2007 sur la Haute école pédagogique"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/135479/fr"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/135481/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24217"
 format: "pdf"
 ---
 
-Adopté le 03.06.2009, entrée en vigueur le 01.08.2009 - Etat au 01.08.2009 (en vigueur)
+Adopté le 03.06.2009, entrée en vigueur le 01.08.2009 - Etat au 01.09.2010 (en vigueur)
 
 RÈGLEMENT
 d’application de la loi du 12 décembre 2007 sur la Haute école pédagogique
@@ -676,10 +676,10 @@ d’études, après consultation de la Commission interinstitutionnelle.
 La liste des disciplines d’enseignement est fixée en fonction de la réglementation intercantonale sur la reconnaissance des
 titres.
 Art. 56
-Diplôme d’enseignement spécialisé, orientation enseignement spécialisé
+Diplôme d’enseignement spécialisé, orientation enseignement spécialisé 1
 1
-L’accès à la procédure d’admission est ouvert aux candidats en possession d’un diplôme pour l’enseignement reconnu,
-d’un titre jugé équivalent ou qui le seront au plus tard au 31 juillet de l’année où se déroule la procédure d’admission.
+L'accès à la procédure d'admission est ouvert aux candidats en possession d'un diplôme pour l'enseignement reconnu ou
+qui le seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission.
 2
 
 Le règlement d’études fixe les modalités d’admission des porteurs d’un titre délivré par une haute école suisse dans un
@@ -1128,15 +1128,18 @@ Mise en vigueur
 Le Département de la formation, de la jeunesse et de la culture est chargé de l’exécution du présent règlement qui entre en
 vigueur le 1er août 2009.
 
-419.11.1
-
 Tableau des modifications ( RLHEP )
 
+419.11.1
+
 en vigueur
-Etat au 01.08.2009
+Etat au 01.09.2010
 
 Règlement d’application de la loi du 12 décembre 2007 sur la Haute
 école pédagogique (RLHEP)
+
+419.11.1-01
+
 du 03.06.2009
 
 (RA/FAO 12.06.2009)
@@ -1144,6 +1147,29 @@ du 03.06.2009
 ev le 01.08.2009
 
 (RA/FAO 12.06.2009)
+
+modif. en
+
+(RA/FAO 17.09.2010)
+
+ev le 01.09.2010
+
+(RA/FAO 17.09.2010)
+
+bloc le 08.09.2010
+Actes liés
+Art.
+56
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 419.11.1
 
@@ -1175,9 +1201,9 @@ Art. 25
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
 Comm. B : Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de
-Vaud ( RSV 172.31.1)
+Vaud (RSV 172.31.1)
 
 Art. 34
 
