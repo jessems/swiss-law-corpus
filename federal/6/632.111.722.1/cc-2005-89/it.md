@@ -4,8 +4,8 @@ sr: "632.111.722.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/89"
 title: "Ordinanza del DFF del 27 gennaio 2005 concernente gli elementi mobili applicabili all'importazione di prodotti agricoli trasformati"
 lang: "it"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20100201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20100201-it-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20100901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFF
 concernente gli elementi mobili applicabili
 all’importazione di prodotti agricoli trasformati
-del 27 gennaio 2005 (Stato 1° febbraio 2010)
+del 27 gennaio 2005 (Stato 1° settembre 2010)
 
 Il Dipartimento federale delle finanze,
 visti l’articolo 3 capoverso 1 dell’ordinanza del 22 dicembre 20041 concernente gli
@@ -106,10 +106,10 @@ Elemento
 mobile per le
 importazioni
 preferenziali
-dall’UE
+dall’ UE
 
 Elemento mobile
-per le altri
+per le altre
 importazioni
 
 Fr. per 100 kg
@@ -255,10 +255,10 @@ Elemento
 mobile per le
 importazioni
 preferenziali
-dall’UE
+dall’ UE
 
 Elemento mobile
-per le altri
+per le altre
 importazioni
 
 Fr. per 100 kg
@@ -297,20 +297,20 @@ lordi
 17.40
 8.70
 0.00
-133.20
-98.40
-85.00
-73.30
-59.25
-30.00
-35.10
+132.90
+98.00
+84.60
+72.90
+58.85
+29.45
+34.45
 46.75
 46.75
-49.30
+48.80
 46.75
-255.80
-168.40
-114.90
+255.25
+167.70
+114.35
 
 80.75
 94.50
@@ -417,10 +417,10 @@ Elemento
 mobile per le
 importazioni
 preferenziali
-dall’UE
+dall’ UE
 
 Elemento mobile
-per le altri
+per le altre
 importazioni
 
 Fr. per 100 kg
@@ -430,41 +430,41 @@ massa netta
 Fr. per 100 kg
 lordi
 
-78.05
-57.30
-295.00
-144.90
-108.50
-76.35
-60.30
-48.60
-46.75
-46.75
-46.55
-46.75
+77.55
+56.75
+294.50
+144.40
+107.95
+75.80
+59.75
+47.70
+45.95
+45.95
+45.95
+45.95
 0.00
 0.00
-599.90
-441.80
+599.80
+441.65
 272.90
-201.60
-96.30
-86.35
-77.00
-388.20
-330.60
+201.55
+96.25
+85.85
+76.50
+388.05
+330.45
 214.40
 147.20
 53.60
 28.10
 25.00
-304.00
-169.30
-72.35
-340.50
-144.90
-58.70
-32.40
+303.55
+168.80
+71.85
+340.15
+144.40
+58.15
+31.80
 7.25
 8.55
 6.25
@@ -476,7 +476,7 @@ lordi
 1.60
 9.10
 21.50
-16.45
+16.40
 0.00
 12.85
 1.20
@@ -586,10 +586,10 @@ Elemento
 mobile per le
 importazioni
 preferenziali
-dall’UE
+dall’ UE
 
 Elemento mobile
-per le altri
+per le altre
 importazioni
 
 Fr. per 100 kg
@@ -603,40 +603,40 @@ lordi
 8.25
 34.00
 31.25
-72.50
-61.80
-35.00
-40.65
-27.00
-134.20
-111.75
-72.20
-60.50
-56.00
-45.85
-34.25
-30.65
-51.30
-57.85
-55.85
-50.45
-43.35
-56.70
-51.30
-59.40
-56.70
-51.30
+72.15
+61.45
+34.65
+40.30
+26.50
+133.70
+111.25
+71.70
+60.00
+55.50
+45.35
+33.75
+30.15
+50.35
+57.45
+54.95
+49.65
+42.95
+55.65
+50.35
+58.30
+55.65
+50.35
 46.75
 46.75
-49.30
+48.80
 46.75
-127.45
-60.40
-64.35
-56.70
-43.20
-56.70
-27.00
+127.40
+59.55
+64.00
+55.65
+42.85
+55.65
+26.50
 0.00
 52.50
 120.25
@@ -733,10 +733,10 @@ Elemento
 mobile per le
 importazioni
 preferenziali
-dall’UE
+dall’ UE
 
 Elemento mobile
-per le altri
+per le altre
 importazioni
 
 Fr. per 100 kg
@@ -758,7 +758,7 @@ lordi
 46.80
 23.40
 0.00
-15.05
+15.00
 97.65
 87.55
 71.45
@@ -804,10 +804,10 @@ Elemento
 mobile per le
 importazioni
 preferenziali
-dall’UE
+dall’ UE
 
 Elemento mobile
-per le altri
+per le altre
 importazioni
 
 Fr. per 100 kg
@@ -843,7 +843,7 @@ lordi
 .9019
 .9099
 
-46.10
+45.95
 536.00
 326.00
 268.00
@@ -903,7 +903,7 @@ Secondo l’O del 18 giu. 2008 sul libero scambio 1 (RS 632.421.0)
 
 3
 
-Nuovo testo giusta il n. I dell’O del DFF dell’8 gen. 2010, in vigore dal 1° feb. 2010
-(RU 2010 361).
+Nuovo testo giusta il n. I dell’O del DFF del 13 ago. 2010, in vigore dal 1° set. 2010
+(RU 2010 3545).
 
 4

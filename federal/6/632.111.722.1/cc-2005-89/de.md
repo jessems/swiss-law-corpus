@@ -4,8 +4,8 @@ sr: "632.111.722.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/89"
 title: "Verordnung des EFD vom 27. Januar 2005 über die anwendbaren beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten"
 lang: "de"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20100201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20100201-de-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20100901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20100901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EFD
 über die anwendbaren beweglichen Teilbeträge
 bei der Einfuhr von Erzeugnissen aus
 Landwirtschaftsprodukten
-vom 27. Januar 2005 (Stand am 1. Februar 2010)
+vom 27. Januar 2005 (Stand am 1. September 2010)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 3 Absatz 1 der Verordnung vom 22. Dezember 20041 über
@@ -109,7 +109,7 @@ Eigengewicht
 .2011
 .2012
 .2013
-.2014
+1806.2014
 
 2
 
@@ -215,7 +215,7 @@ präferenzberech- andere Einfuhren
 tigte Einfuhren
 aus der EU
 
-1806.2015
+.2015
 .2019
 .2071
 .2072
@@ -257,7 +257,7 @@ aus der EU
 .2019
 .2081
 .2082
-.2084
+1901.2084
 .2085
 
 58.50
@@ -289,21 +289,21 @@ aus der EU
 17.40
 8.70
 0.00
-133.20
-98.40
-85.00
-73.30
-59.25
-30.00
-35.10
+132.90
+98.00
+84.60
+72.90
+58.85
+29.45
+34.45
 46.75
 46.75
-49.30
+48.80
 46.75
-255.80
-168.40
-114.90
-78.05
+255.25
+167.70
+114.35
+77.55
 
 Fr. je 100 kg
 brutto
@@ -370,7 +370,7 @@ aus der EU
 Fr. je 100 kg
 Eigengewicht
 
-1901.2089
+.2089
 .2091
 .2092
 .2094
@@ -417,43 +417,43 @@ Eigengewicht
 .4090
 1904.1010
 .1090
-.2000
+1904.2000
 .3000
 
-57.30
-295.00
-144.90
-108.50
-76.35
-60.30
-48.60
-46.75
-46.75
-46.55
-46.75
+56.75
+294.50
+144.40
+107.95
+75.80
+59.75
+47.70
+45.95
+45.95
+45.95
+45.95
 0.00
 0.00
-599.90
-441.80
+599.80
+441.65
 272.90
-201.60
-96.30
-86.35
-77.00
-388.20
-330.60
+201.55
+96.25
+85.85
+76.50
+388.05
+330.45
 214.40
 147.20
 53.60
 28.10
 25.00
-304.00
-169.30
-72.35
-340.50
-144.90
-58.70
-32.40
+303.55
+168.80
+71.85
+340.15
+144.40
+58.15
+31.80
 7.25
 8.55
 6.25
@@ -465,12 +465,15 @@ Eigengewicht
 1.60
 9.10
 21.50
-16.45
+16.40
 0.00
 12.85
 1.20
 
 Tarif-Nummera
+
+Fr. je 100 kg
+Eigengewicht
 
 Fr. je 100 kg
 brutto
@@ -532,10 +535,8 @@ Teilbetrag für
 präferenzberech- andere Einfuhren
 tigte Einfuhren
 aus der EU
-Fr. je 100 kg
-Eigengewicht
 
-1904.9010
+.9010
 .9090
 1905.1010
 .1020
@@ -582,45 +583,47 @@ Eigengewicht
 .9043
 2005.2011
 .2012
+2007.1000
+.9120
 
 0.80
 8.25
 34.00
 31.25
-72.50
-61.80
-35.00
-40.65
-27.00
-134.20
-111.75
-72.20
-60.50
-56.00
-45.85
-34.25
-30.65
-51.30
-57.85
-55.85
-50.45
-43.35
-56.70
-51.30
-59.40
-56.70
-51.30
+72.15
+61.45
+34.65
+40.30
+26.50
+133.70
+111.25
+71.70
+60.00
+55.50
+45.35
+33.75
+30.15
+50.35
+57.45
+54.95
+49.65
+42.95
+55.65
+50.35
+58.30
+55.65
+50.35
 46.75
 46.75
-49.30
+48.80
 46.75
-127.45
-60.40
-64.35
-56.70
-43.20
-56.70
-27.00
+127.40
+59.55
+64.00
+55.65
+42.85
+55.65
+26.50
 0.00
 52.50
 120.25
@@ -630,6 +633,8 @@ Eigengewicht
 0.00
 120.25
 92.15
+0.00
+0.00
 
 Fr. je 100 kg
 brutto
@@ -681,6 +686,8 @@ brutto
 12.10
 126.90
 91.55
+1.05
+5.25
 
 3
 
@@ -700,8 +707,6 @@ aus der EU
 Fr. je 100 kg
 Eigengewicht
 
-2007.1000
-.9120
 .9921
 .9929
 2008.1110
@@ -724,11 +729,11 @@ Eigengewicht
 .9021
 .9022
 .9023
+.9040
+2106.9050
 a
 b
 
-0.00
-0.00
 0.00
 0.00
 36.25
@@ -739,7 +744,7 @@ b
 46.80
 23.40
 0.00
-15.05
+15.00
 97.65
 87.55
 71.45
@@ -751,6 +756,8 @@ b
 0.00
 0.00
 0.00
+0.00
+45.95
 
 Tarif-Nummera
 
@@ -760,8 +767,6 @@ Eigengewicht
 Fr. je 100 kg
 brutto
 
-1.05
-5.25
 5.25
 5.25
 39.05
@@ -784,6 +789,8 @@ brutto
 9.25
 7.85
 5.85
+12.50
+54.25
 
 Beweglicher
 Beweglicher
@@ -793,8 +800,6 @@ präferenzberech- andere Einfuhren
 tigte Einfuhren
 aus der EU
 
-2106.9040
-.9050
 .9060
 .9061
 .9062
@@ -823,8 +828,6 @@ aus der EU
 Fr. je 100 kg
 brutto
 
-0.00
-46.10
 536.00
 326.00
 268.00
@@ -850,8 +853,6 @@ brutto
 4.40
 376.25
 
-12.50
-54.25
 594.90
 370.00
 296.85
@@ -885,5 +886,5 @@ Gestützt auf die Freihandelsverordnung 1 vom 18. Juni 2008 (SR 632.421.0)
 
 4
 
-Fassung gemäss Ziff. I der V des EFD vom 8. Jan. 2010, in Kraft seit 1. Febr. 2010
-(AS 2010 361).
+Fassung gemäss Ziff. I der V des EFD vom 13. Aug. 2010, in Kraft seit 1. Sept. 2010
+(AS 2010 3545).
