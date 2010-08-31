@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "331.514"
-title: "Regierungsbeschluss über den Tarif für stationäre Behandlungen in der allgemeinen Abteilung der Reha-Klinik Walenstadtberg"
+title: "Regierungsbeschluss über den Vertrag zwischen der Stiftung Reha-Klinik Walenstadtberg und santésuisse - Die Schweizer Krankenversicherer betreffend stationäre Behandlungen in der allgemeinen Abteilung der Reha-Klinik Walenstadtberg"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/81443/de"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/81445/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16523"
 format: "pdf"
 ---
@@ -12,9 +12,10 @@ format: "pdf"
 331.514
 
 Regierungsbeschluss
-über den Tarif für stationäre Behandlungen in der allgemeinen
-Abteilung der Reha-Klinik Walenstadtberg
-vom 15. Juni 20101
+über den Vertrag zwischen der Stiftung Reha-Klinik Walenstadtberg
+und santésuisse – Die Schweizer Krankenversicherer betreffend
+stationäre Behandlungen in der allgemeinen Abteilung der RehaKlinik Walenstadtberg
+vom 21. Dezember 2010 1
 Die Regierung des Kantons St.Gallen
 erlässt
 in Anwendung von Art. 47 Abs. 1 des Bundesgesetzes über die
@@ -22,30 +23,17 @@ Krankenversicherung vom 18. März 19942
 als Beschluss:
 
 Art. 1.
-1 Dieser Erlass legt die von den Krankenversicherern zu leistenden
-Tagespauschalen für stationäre Behandlungen in der allgemeinen Abteilung
-der Reha-Klinik Walenstadtberg fest.
+1 Der zwischen der Stiftung Reha-Klinik Walenstadtberg und santésuisse –
+Die Schweizer Krankenversicherer abgeschlossene Vertrag betreffend
+stationäre Rehabilitationsbehandlungen in der allgemeinen Abteilung der
+Reha-Klinik Walenstadtberg vom 19. November 2010 wird genehmigt.
 Art. 2.
-1 Die Tagespauschalen betragen im Fachbereich:
-a)
-b)
-c)
-
-Innere Medizin
-Neurologie
-Geriatrie
-
-Fr. 243.–
-Fr. 280.–
-Fr. 243.–
-
+1 Der Regierungsbeschluss über den Tarif für stationäre Behandlungen in der
+allgemeinen Abteilung der Reha-Klinik Walenstadtberg vom 15. Juni 20103
+wird aufgehoben.
 Art. 3.
-1 Der Regierungsbeschluss zum Tarifvertrag über die Vergütungen der
-Krankenversicherer für stationäre Behandlungen in der Reha-Klinik
-Walenstadtberg vom 13. März 20073 wird aufgehoben.
+1 Dieser Erlass wird ab 1. Januar 2011 angewendet.
 Art. 4.
-1 Dieser Erlass wird ab 1. Januar 2010 angewendet.
-Art. 5.
 1 Gegen diesen Erlass kann nach Art. 53 des Bundesgesetzes über die
 Krankenversicherung vom 18. März 19944 Beschwerde beim
 Bundesverwaltungsgericht geführt werden.
@@ -54,8 +42,8 @@ Willi Haag
 Der Staatssekretär:
 Canisius Braun
 
-1 Im Amtsblatt veröffentlicht am 28. Juni 2010; ABl 2010, 2000; in Vollzug
-ab 1. Januar 2010.
+1 Im Amtsblatt veröffentlicht am 3. Januar 2011, ABl 2011, 8; in Vollzug ab
+1. Januar 2011.
 2 SR 832.10.
-3 nGS 42–69 (sGS 331.514).
+3 nGS 45–73 (sGS 331.514).
 4 SR 832.10.
