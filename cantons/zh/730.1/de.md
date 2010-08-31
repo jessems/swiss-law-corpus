@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/730.1-069.html"
+version: "2010-09-01"
+source: "https://zh.odat.ch/cc/730.1-070.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,14 +16,16 @@ Energiegesetz (EnerG)[^1]
 
 # I. Allgemeines
 
-###### § 1 Zweck
+###### § 1[^3] Zweck
 
 Dieses Gesetz bezweckt,
 
 - a. eine ausreichende, wirtschaftliche und umweltschonende Energieversorgung zu fördern,
-- b. [^3] die Effizienz der Energieanwendung zu fördern,
-- c. die einseitige Abhängigkeit von einzelnen Energieträgern zu verhüten oder zu mindern,
-- d. die Anwendung erneuerbarer Energien zu fördern.
+- b. den sparsamen Umgang mit Primärenergien zu fördern, insbesondere mit nichterneuerbaren Energieträgern,
+- c. den Energieverbrauch kontinuierlich zu senken,
+- d. die Effizienz der Energieanwendung zu fördern und im Rahmen des kantonalen Zuständigkeitsbereiches bis ins Jahr 2050 den CO <sub>2</sub>- Ausstoss auf 2,2 Tonnen pro Einwohnerin und Einwohner und Jahr zu senken,
+- e. die einseitige Abhängigkeit von einzelnen Energieträgern zu verhüten oder zu mindern,
+- f. die Anwendung erneuerbarer Energien zu fördern.
 
 ###### § 2 Energieversorgung durch Kanton und Gemeinden
 
@@ -39,11 +41,11 @@ Dieses Gesetz bezweckt,
 
 # II. Energieplanung
 
-###### § 4 1. Energieplanung des Kantons – a. Zuständigkeit
+###### § 4[^3] 1. Energieplanung des Kantons – a. Zuständigkeit
 
-<sup>1</sup> Die Energieplanung des Kantons[^1] ist Sache des Regierungsrates, der dem Kantonsrat darüber Bericht erstattet.
+<sup>1</sup> Die Energieplanung des Kantons[^1] ist Sache des Regierungsrates. Er erstattet darüber alle vier Jahre Bericht. Der Bericht untersteht der Genehmigung durch den Kantonsrat.
 
-<sup>2</sup> Sie ist im Bereich der Energieversorgung und -nutzung Entscheidungsgrundlage für Massnahmen der Raumplanung, Projektierung von Anlagen und Förderungsmassnahmen.
+<sup>2</sup> Die Energieplanung ist im Bereich der Energieversorgung und -nutzung Entscheidungsgrundlage für Massnahmen der Raumplanung, Projektierung von Anlagen und Förderungsmassnahmen.
 
 <sup>3</sup> Sie dient den Gemeinden als Grundlage für ihre Energieplanung.
 
@@ -67,7 +69,7 @@ Die Gemeinden und die in der Energieversorgung tätigen Unternehmen sind zur Mit
 
 <sup>3</sup> Die kommunale Energieplanung unterliegt der Genehmigung der Direktion.
 
-###### § 8[^3] Effiziente Energieanwendung; Richtlinien
+###### § 8[^6] Effiziente Energieanwendung; Richtlinien
 
 Die kantonale[^1] und die kommunale Energieplanung enthalten Richtlinien für eine effiziente Energieanwendung, die für Unternehmen gemäss § 2 Abs. 1 verbindlich sind.
 
@@ -75,17 +77,17 @@ Die kantonale[^1] und die kommunale Energieplanung enthalten Richtlinien für ei
 
 ## 1. Energiesparmassnahmen
 
-###### § 9[^6] Installationspflicht
+###### § 9[^7] Installationspflicht
 
 Neue, zentral beheizte Gebäude mit mindestens fünf Wärmebezügern sind mit Geräten zur Erfassung und Regulierung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
 
-###### § 10[^7]
+###### § 10[^8]
 
-###### § 10a[^8] Höchstanteil an nichterneuerbaren Energien
+###### § 10a[^9] Höchstanteil an nichterneuerbaren Energien
 
 Neubauten müssen so ausgerüstet werden, dass höchstens 80% des zulässigen Energiebedarfs für Heizung und Warmwasser mit nichterneuerbaren Energien gedeckt werden.
 
-###### § 10b[^9] Ergänzung von Elektroheizungen
+###### § 10b[^10] Ergänzung von Elektroheizungen
 
 Der Regierungsrat kann für ortsfeste Elektroheizungen mit Wasserverteilsystemen vorschreiben, dass sie innert angemessener Frist mit einer Wärmepumpe ergänzt werden.
 
@@ -103,7 +105,7 @@ Der Regierungsrat kann für ortsfeste Elektroheizungen mit Wasserverteilsystemen
 
 <sup>2</sup> Freiluftbäder und Heizungen im Freien sind mit erneuerbaren Energien oder nicht anders nutzbarer Abwärme zu betreiben. Abweichungen sind möglich für Aussensitzplätze sowie bei Heizungen im Freien, wenn Gefahren nicht anders abwendbar sind. Bei Freiluftbädern dürfen vom 1. Mai bis zum 30. September elektrische Wärmepumpen eingesetzt werden.[^5]
 
-###### § 12a[^9] Kompostierbare Abfälle
+###### § 12a[^10] Kompostierbare Abfälle
 
 Kompostierbare Abfälle, die nicht dezentral kompostiert werden können, sind unter Ausschöpfung des Energiepotenzials in zentralen Anlagen zu marktfähigen Produkten zu verwerten, soweit dies technisch möglich und wirtschaftlich ist.
 
@@ -121,15 +123,15 @@ Kompostierbare Abfälle, die nicht dezentral kompostiert werden können, sind un
 
 ###### § 14 Rechtsschutz
 
-Streitigkeiten über die Anwendung der §§ 9, 11, 12 und 13 werden gemäss § 329 des Planungs- und Baugesetzes[^10] in erster Instanz durch die Baurekurskommission, in zweiter Instanz durch das Verwaltungsgericht entschieden.
+Streitigkeiten über die Anwendung der §§ 9, 11, 12 und 13 werden gemäss § 329 des Planungs- und Baugesetzes[^11] in erster Instanz durch die Baurekurskommission, in zweiter Instanz durch das Verwaltungsgericht entschieden.
 
-## 2. Förderung[^9]
+## 2. Förderung[^10]
 
 ###### § 15 Gemeinden
 
 Die Gemeinden fördern die Information und die Beratung in Energiefragen.
 
-###### § 16[^3] Kanton
+###### § 16[^6] Kanton
 
 <sup>1</sup> Der Kanton[^1] kann die Energieplanung, Massnahmen zur rationellen Energienutzung und zur Nutzung von Abwärme und erneuerbaren Energien, die Ausarbeitung von Unterlagen für die Energieversorgung sowie die Information und die berufliche Weiterbildung auf den Gebieten der Energieversorgung und -nutzung fördern.
 
@@ -149,38 +151,39 @@ Die Gemeinden fördern die Information und die Beratung in Energiefragen.
 
 <sup>2</sup> Die Verordnung bedarf der Genehmigung durch den Kantonsrat.
 
-###### § 18[^11] Strafbestimmung
+###### § 18[^12] Strafbestimmung
 
 Wer den Bestimmungen der §§ 10, 11, 12 und 13 sowie ausführenden Erlassen zu § 9 zuwiderhandelt, wird mit Busse bestraft.
 
 ###### § 19 Änderung bisherigen Rechts
 
-Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt geändert: . . .[^12]
+Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt geändert: . . .[^13]
 
 ###### § 20 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^13].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^14].
 
-# Übergangsbestimmungen[^6]
+# Übergangsbestimmungen[^7]
 
 - 1.11
-- 2. [^5] Während der Geltungsdauer des Energienutzungsbeschlusses vom 14. Dezember 1990[^14] finden die §§ 12 Abs. 2 und 13 Abs. 2 des Energiegesetzes keine Anwendung.
+- 2. [^5] Während der Geltungsdauer des Energienutzungsbeschlusses vom 14. Dezember 1990[^15] finden die §§ 12 Abs. 2 und 13 Abs. 2 des Energiegesetzes keine Anwendung.
 - 3. Bestehende lüftungstechnische Anlagen sind spätestens fünf Jahre nach Inkrafttreten dieser Gesetzesänderung mit Wärmerückgewinnungseinrichtungen auszurüsten, soweit dies im Einzelfall wirtschaftlich ist.
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 48, 757.
-[^3]: Fassung gemäss G vom 26. August 2002 (OS 57, 350). In Kraft seit 1. Juni 2003 (OS 58, 115).
+[^3]: Fassung gemäss G vom 31. August 2009 (OS 65, 460; ABl 2008, 758). In Kraft seit 1. September 2010.
 [^4]: Fassung gemäss G über selbstständige Gemeindeanstalten vom 25. Oktober 2004 (OS 60, 71). In Kraft seit 1. April 2005 (OS 60, 73).
 [^5]: Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
-[^6]: Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
-[^7]: Aufgehoben durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
-[^8]: Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
-[^9]: Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
-[^10]: LS 700.1.
-[^11]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^12]: Text siehe OS 48, 757.
-[^13]: In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
-[^14]: Aufgehoben per 1. Januar 1999.
-[^15]: Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002 (OS 57, 157).
+[^6]: Fassung gemäss G vom 26. August 2002 (OS 57, 350). In Kraft seit 1. Juni 2003 (OS 58, 115).
+[^7]: Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
+[^8]: Aufgehoben durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
+[^9]: Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
+[^10]: Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
+[^11]: LS 700.1.
+[^12]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^13]: Text siehe OS 48, 757.
+[^14]: In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
+[^15]: Aufgehoben per 1. Januar 1999.
+[^16]: Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002 (OS 57, 157).
