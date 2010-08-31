@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20100401-de-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20100901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20100901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. April 2010)
+vom 14. Juni 2002 (Stand am 1. September 2010)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
@@ -486,7 +486,7 @@ Bereinigt gemäss Ziff. I der V des BAKOM vom 21. Nov. 2005 (AS 2005 5139) und
 Ziff. II der V des BAKOM vom 17. Aug. 2009, in Kraft seit 1. Sept. 2009
 (AS 2009 4229).
 SR 0.747.363.33
-Abl. Nr. L 46 vom 17. 2.1997. Der Text der Richtlinie kann beim Bundesamt für
+ABl. Nr. L 46 vom 17. 2.1997. Der Text der Richtlinie kann beim Bundesamt für
 Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
 
 7
@@ -570,8 +570,8 @@ Drahtlose Anwendungen im Gesundheitswesen
 4
 4
 1
-6
-8
+7
+9
 6
 11
 7
@@ -593,7 +593,7 @@ Drahtlose Anwendungen im Gesundheitswesen
 5
 8
 7
-5
+6
 
 25
 
@@ -603,8 +603,8 @@ Drahtlose Anwendungen im Gesundheitswesen
 
 Fassung gemäss Ziff. I der V des BAKOM vom 5. Dez 2008 (AS 2008 6471). Bereinigt
 gemäss Ziff. II der V des BAKOM vom 17. Aug. 2009 (AS 2009 4229), Ziff. I der V des
-BAKOM vom 30. Nov. 2009 (AS 2009 6543) und vom 15. März 2010, in Kraft seit 1.
-April 2010 (AS 2010 959).
+BAKOM vom 30. Nov. 2009 (AS 2009 6543), vom 15. März 2010 (AS 2010 959) und
+vom 16. Aug. 2010, in Kraft seit 1. Sept. 2010 (AS 2010 3549).
 Die vorgeschriebene Schnittstellen können beim Bundesamt für Kommunikation,
 Zukunftstrasse 44, Postfach, 2501 Biel oder unter der Adresse www.bakom.ch,
 «Das BAKOM», «Rechtliche Grundlagen», «Vollzugspraxis», «Geräte & Anlagen»,
@@ -644,10 +644,10 @@ Amateurfunkanlagen
 CB-Funkanlagen
 Funkortung (zivil)
 
-3
+4
 8
-10
-7
+11
+8
 7
 5
 8

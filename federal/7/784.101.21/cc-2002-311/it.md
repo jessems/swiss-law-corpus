@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20100401-it-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20100901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 1° aprile 2010)
+del 14 giugno 2002 (Stato 1° settembre 2010)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -526,9 +526,9 @@ Sorveglianza aeronautica
 1
 Sistemi d’emergenza aeronautica
 Emittenti di radiodiffusione terrestre
-6
+7
 Impianti ausiliari di radiodiffusione (ENG/OB e SAP/SAB)
-8
+9
 6
 Ponti radio punto a multipunto
 Ponti radio punto a punto
@@ -570,7 +570,7 @@ Radiodeterminazione
 8
 Applicazioni induttive
 7
-5
+6
 Applicazioni senza filo nel settore sanitario
 
 24
@@ -583,10 +583,10 @@ Edizione
 
 Nuovo testo giusta il n. II dell’O dell’UFCOM del 5 dic. 2008 (RU 2008 6471).
 Aggiornato dal n. II dell’O dell’UFCOM del 17 ago. 2009 (RU 2009 4229), dai n. I delle
-O dell'UFCOM del 30 nov. 2009 (RU 2009 6543) e del 15 mar. 2010, in vigore dal
-1° apr. 2010 (RU 2010 959).
+O dell'UFCOM del 30 nov. 2009 (RU 2009 6543), del 15 mar. 2010 (RU 2010 959) e del
+16 ago. 2010, in vigore dal 1° set. 2010 (RU 2010 3549).
 Le prescrizioni relative alle interfacce sono ottenibili presso l’Ufficio federale delle
-comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne, oppure sul sito Internet
+comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure sul sito Internet
 «www.ufcom.ch» alla rubrica «L’UFCOM», e in seguito «Basi legali», «Prassi
 d’esecuzione», «Apparecchi e impianti», «Prescrizioni tecniche delle interfacce (RIR)».
 
@@ -628,10 +628,10 @@ Impianti per radioamatori
 Impianti di radiocomunicazione CB
 Radiolocalizzazione (civile)
 
-3
+4
 8
-10
-7
+11
+8
 7
 5
 8
