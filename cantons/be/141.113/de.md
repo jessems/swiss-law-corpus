@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.113"
 title: "Verordnung über das Stimmregister"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/128815/de"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/128820/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22949"
 format: "pdf"
 ---
@@ -160,8 +160,13 @@ die ZPV-Nummer der Zentralen Personenverwaltung der Kantonsverwaltung; [Fassung 
 
 h
 
+die Angaben gemäss Ziffer 5 des Anhangs 1 der Verordnung vom 12. März 2008 über die
+Harmonisierung amtlicher Register [BSG 152.051]; [Fassung vom 30. 6. 2010]
+
+i
+
 bei Streichungen das Datum und der Grund der Streichung, bei Anmerkungen auch deren Dauer.
-[Entspricht dem bisherigen Buchstaben g]
+[Entspricht dem bisherigen Buchstaben h]
 
 2 Der Gemeinderat kann ausserdem die Angabe des Berufes vorschreiben. [Fassung vom 23. 10. 2002]
 
@@ -207,7 +212,6 @@ Kenntnis.
 2 ... [Aufgehoben am 23. 10. 2002]
 
 Art. 18
-
 Abschluss des Stimmregisters
 1 Vor einer Abstimmung oder Wahl ist das Stimmregister rechtzeitig abzuschliessen (Art. 15 Abs. 2).
 2 Eintragungen sind vorzunehmen, wenn feststeht, dass die Teilnahmevoraussetzungen am
@@ -271,6 +275,7 @@ Art. 24
 Kirchgemeinden
 Auf die Stimmregister der Kirchgemeinden ist diese Verordnung sinngemäss anwendbar, soweit die
 Verordnung vom 8. Mai 1996 über die Pfarrwahlen [Aufgehoben durch V vom 31. 5. 2006 über die
+
 Pfarrwahlen, BSG 410.131] nicht etwas anderes bestimmt. [Fassung vom 23. 10. 2002]
 
 Art. 25
@@ -301,3 +306,10 @@ BAG 02–80, in Kraft am 1. 1. 2003
 über die Harmonisierung amtlicher Register, BAG 08–40 (Art. 36), in Kraft am 1. 6. 2008
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+30.6. 2010 V
+über die Harmonisierung amtlicher Register, BAG 10–60 (II.), in Kraft am 1. 9. 2010
+Übergangsbestimmungen
+1. Die Berechtigung des Amtes für Migration und Personenstand zum Zugriff auf die Merkmale
+gemäss Ziffern 1.6.1 bis 1.6.10 des Anhangs 1 zur RegV gilt erst ab dem 1. Januar 2011.
+2. Die Gemeinden setzen Artikel 14 Buchstabe h der Verordnung über das Stimmregister bis
+spätestens am 30. November 2011 um.
