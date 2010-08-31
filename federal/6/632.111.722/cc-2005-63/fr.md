@@ -4,8 +4,8 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/63"
 title: "Ordonnance du 22 décembre 2004 concernant les éléments de protection industrielle et les éléments mobiles applicables à l'importation de produits agricoles transformés"
 lang: "fr"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/63/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-63-20060801-fr-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/63/20100901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-63-20100901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 concernant les éléments de protection industrielle
 et les éléments mobiles applicables à l’importation
 de produits agricoles transformés
-du 22 décembre 2004 (Etat le 18 juillet 2006)
+du 22 décembre 2004 (Etat le 1er septembre 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 1 et 10 de la loi fédérale du 13 décembre 1974
@@ -42,7 +42,8 @@ Fixation des éléments mobiles
 accord avec le Département fédéral de l’économie.
 2 Ces montants sont vérifiés une fois par an et nouvellement fixés s’il y a lieu, à
 
-moins que des variations importantes de prix ne requièrent des délais plus courts.
+moins que des variations importantes de prix ou une modification des droits de
+douane des produits de base correspondants ne requièrent des délais plus courts.2
 Art. 4
 
 Calcul des éléments mobiles pour les importations provenant de pays
@@ -52,25 +53,29 @@ membres de l’UE et bénéficiant d’un traitement préférentiel
 
 et bénéficiant d’un traitement préférentiel est fixé conformément aux dispositions
 figurant dans le tableau IV du Protocole no 2 du 26 octobre 2004 concernant certains
-produits agricoles transformés2.
-2 Si les prix évoluent de sorte à entraîner de grands écarts par rapport aux différences
+produits agricoles transformés3.
 
-de prix fixées dans le Protocole no 2 (al. 1), le Département fédéral des finances
-peut, en accord avec le Département fédéral de l’économie, fixer temporairement
-des éléments mobiles plus bas, en se fondant sur la différence entre les prix suisses
-et les prix du marché de l’UE.
 RO 2005 523
 1
 RS 632.111.72
 2
+Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 1er sept. 2010
+(RO 2010 3543).
+3
 RS 0.632.401.2
 
 1
 
 632.111.722
-Art. 5
 
 Tarif douanier suisse
+
+2 Le Département fédéral des finances peut, en accord avec le Département fédéral
+
+de l’économie, adapter à titre provisoire les éléments mobiles, en se fondant sur la
+différence entre les prix suisses et les prix du marché de l’UE ou sur une modification des droits de douane des produits de base correspondants; il veillera à ce que les
+montants de base figurant au tableau IV du Protocole no 2 ne soient pas dépassés. 4
+Art. 5
 
 Calcul des éléments mobiles pour les importations
 autres que provenant de pays membres de l’UE et bénéficiant
@@ -93,7 +98,7 @@ produits de base pour le calcul des éléments mobiles.
 entre les prix représentatifs suisses et étrangers des produits de base correspond aux
 taxes prélevées à l’importation des œufs en coquille du no 0407.0010, des graisses
 alimentaires préparées, ne contenant pas de graisse du lait, du no 1517.9099 et du
-sucre cristallisé du no 1701.9999 du tarif des douanes3.
+sucre cristallisé du no 1701.9999 du tarif des douanes5.
 Art. 6
 
 Publication
@@ -104,19 +109,22 @@ Art. 7
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 18 octobre 1995 concernant le calcul des éléments mobiles applicables à l’importation de produits agricoles transformés4 est abrogée.
+L’ordonnance du 18 octobre 1995 concernant le calcul des éléments mobiles applicables à l’importation de produits agricoles transformés6 est abrogée.
 Art. 8
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er février 2005.5
+La présente ordonnance entre en vigueur le 1er février 2005.7
 
-3
 4
 5
+6
+7
 
 2
 
+Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 1er sept. 2010
+(RO 2010 3543).
 RS 632.10 annexe
 [RO 1995 4798 5214 5692, 1998 1592 art. 2, 1999 303 ch. I 7 314 art. 3 1514 art. 2
 1517 ch. II 1653 1710 3579 ch. II, 2001 2091 annexe ch. 8]
@@ -127,7 +135,7 @@ L’arrêté de mise en vigueur fait l’objet d’une décision présidentielle
 Eléments de protection industrielle et éléments mobiles applicables
 à l'importation de produits agricoles transformés
 
-Annexe6
+Annexe8
 (art. 2 et 5, al. 1)
 
 Fr.
@@ -159,7 +167,7 @@ kg brut
 1704.1020
 1704.1030
 1704.9010
-6
+8
 
 10.—
 10.—
@@ -303,25 +311,8 @@ Fr.
 par 100
 kg brut
 
-Graisse végétale
-
-Pommes de terre
-à l’état frais
-
-Quantité de produits de base en kilo par 100 kg de poids du produit fini
-
 1704.9020
 1704.9031
-
-53.—
-53.—
-
-21
-16
-
-53
-40
-
 1704.9032
 1704.9041
 1704.9042
@@ -353,59 +344,49 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 1806.3111
 1806.3119
 1806.3121
-
-1.—
-53.—
-53.—
-53.—
-53.—
-53.—
-53.—
-53.—
-53.—
-10.—
-10.—
-1.—
-1.—
-1.—
-1.—
-1.—
-1.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-
-16
-24
-56
-72
-61
-61
-
-10
-80
-60
-37
-46
-45
-80
-60
-40
-90
-60
+1806.3129
 
 4
+
+53.—
+53.—
+1.—
+53.—
+53.—
+53.—
+53.—
+53.—
+53.—
+53.—
+53.—
+10.—
+10.—
+1.—
+1.—
+1.—
+1.—
+1.—
+1.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+
+Graisse végétale
+
+Pommes de terre
+à l’état frais
 
 Œufs
 
@@ -440,6 +421,17 @@ tarif douanier
 
 Tarif douanier suisse
 
+Quantité de produits de base en kilo par 100 kg de poids du produit fini
+
+21
+16
+16
+24
+56
+72
+61
+61
+
 11
 
 105
@@ -466,6 +458,22 @@ Tarif douanier suisse
 2
 8
 
+53
+40
+10
+80
+60
+37
+46
+45
+80
+60
+40
+90
+60
+
+10
+
 15
 30
 10
@@ -485,8 +493,7 @@ Tarif douanier suisse
 40
 45
 45
-
-10
+55
 
 20
 8
@@ -500,10 +507,6 @@ Tarif douanier suisse
 Fr.
 par 100
 kg brut
-
-1806.3129
-
-10.—
 
 1806.3211
 1806.3212
@@ -535,6 +538,9 @@ kg brut
 1901.2089
 1901.2091
 1901.2092
+1901.2094
+1901.2095
+1901.2096
 
 10.—
 10.—
@@ -564,6 +570,9 @@ kg brut
 10.—
 10.—
 10.—
+20.—
+20.—
+20.—
 20.—
 20.—
 
@@ -610,8 +619,6 @@ Eléments de protection industrielle et éléments mobiles applicables
 
 Quantité de produits de base en kilo par 100 kg de poids du produit fini
 
-55
-
 28
 17
 9
@@ -641,6 +648,9 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 52
 50
 50
+55
+55
+55
 
 50
 25
@@ -694,42 +704,51 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 1
 50
 22
-
-15
-15
-15
-
-17
 12
 6
-17
-12
-6
+3
 
-4
-4
-4
-4
-
-8
-8
-8
-8
-
-5
-5
-5
-5
-
-8
-8
-8
-
-5
-5
-5
-
+15
+15
+15
 25
+20
+20
+20
+
+17
+12
+6
+17
+12
+6
+
+4
+4
+4
+4
+
+8
+8
+8
+8
+
+5
+5
+5
+5
+
+8
+8
+8
+
+5
+5
+5
+
+10
+10
+10
 
 5
 
@@ -738,6 +757,78 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 Fr.
 par 100
 kg brut
+
+1901.2098
+1901.9011
+1901.9012
+1901.9018
+1901.9019
+1901.9021
+1901.9022
+1901.9031
+1901.9032
+1901.9033
+1901.9034
+1901.9035
+1901.9036
+1901.9037
+1901.9041
+1901.9042
+1901.9043
+1901.9044
+1901.9045
+1901.9046
+1901.9047
+1901.9081
+1901.9082
+1901.9089
+1901.9091
+1901.9092
+1901.9093
+1901.9094
+1901.9095
+1901.9096
+1902.1110
+1902.1190
+1902.1910
+1902.1990
+
+6
+
+20.—
+5.—
+5.—
+5.—
+5.—
+20.—
+20.—
+1.35
+3.—
+25.—
+37.—
+31.—
+41.—
+1.—
+44.—
+44.—
+44.—
+44.—
+44.—
+44.—
+44.—
+10.—
+10.—
+10.—
+20.—
+20.—
+20.—
+20.—
+20.—
+20.—
+3.—
+3.—
+3.—
+3.—
 
 Graisse végétale
 
@@ -779,104 +870,13 @@ Tarif douanier suisse
 
 Quantité de produits de base en kilo par 100 kg de poids du produit fini
 
-1901.2094
-1901.2095
-
-20.—
-20.—
-
-55
-55
-
-12
-6
-
-20
-20
-
-10
-10
-
-1901.2096
-1901.2098
-1901.9011
-1901.9012
-1901.9018
-1901.9019
-1901.9021
-1901.9022
-1901.9031
-1901.9032
-1901.9033
-1901.9034
-1901.9035
-1901.9036
-1901.9037
-1901.9041
-1901.9042
-1901.9043
-1901.9044
-1901.9045
-1901.9046
-1901.9047
-1901.9081
-1901.9082
-1901.9089
-1901.9091
-1901.9092
-1901.9093
-1901.9094
-1901.9095
-1901.9096
-
-20.—
-20.—
-5.—
-5.—
-5.—
-5.—
-20.—
-20.—
-1.35
-3.—
-25.—
-37.—
-31.—
-41.—
-1.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-10.—
-10.—
-10.—
-20.—
-20.—
-20.—
-20.—
-20.—
-20.—
-
-55
 90
 60
 60
 60
 60
 
-3
-
 20
-20
-
-10
-
-6
-
 5
 5
 5
@@ -932,6 +932,11 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 15
 30
 
+145
+30 115
+160
+30 130
+
 5
 15
 10
@@ -978,12 +983,82 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 20
 5
 8
+15
+15
 
 30
 
 Fr.
 par 100
 kg brut
+
+1902.2000
+1902.3000
+1902.4011
+1902.4019
+1902.4090
+1904.1010
+1904.1090
+1904.2000
+1904.3000
+1904.9010
+1904.9090
+1905.1010
+1905.1020
+1905.2011
+1905.2012
+1905.2013
+1905.2020
+1905.2030
+1905.3111
+1905.3112
+1905.3113
+1905.3114
+1905.3191
+1905.3192
+1905.3193
+1905.3194
+1905.3210
+1905.3220
+1905.4010
+1905.4021
+1905.4029
+1905.9025
+1905.9029
+
+44.—
+44.—
+3.—
+3.—
+44.—
+44.—
+1.—
+44.—
+10.—
+5.—
+44.—
+15.—
+60.—
+60.—
+60.—
+60.—
+60.—
+60.—
+60.—
+60.—
+60.—
+60.—
+60.—
+60.—
+60.—
+60.—
+27.—
+60.—
+27.—
+60.—
+60.—
+1.—
+1.—
 
 Graisse végétale
 
@@ -1028,88 +1103,12 @@ Eléments de protection industrielle et éléments mobiles applicables
 
 Quantité de produits de base en kilo par 100 kg de poids du produit fini
 
-1902.1110
-
-3.—
-
-145
-
-15
-
-1902.1190
-1902.1910
-1902.1990
-1902.2000
-1902.3000
-1902.4011
-1902.4019
-1902.4090
-1904.1010
-1904.1090
-1904.2000
-1904.3000
-1904.9010
-1904.9090
-1905.1010
-1905.1020
-1905.2011
-1905.2012
-1905.2013
-1905.2020
-1905.2030
-1905.3111
-1905.3112
-1905.3113
-1905.3114
-1905.3191
-1905.3192
-1905.3193
-1905.3194
-1905.3210
-
-3.—
-3.—
-3.—
-44.—
-44.—
-3.—
-3.—
-44.—
-44.—
-1.—
-44.—
-10.—
-5.—
-44.—
-15.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-27.—
-
-30 115
-160
-30 130
 60
 60
 160
 30 130
 60
 25
-
-15
-
 35
 
 5
@@ -1145,6 +1144,9 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 5
 136
 125
+
+16
+
 35
 35
 35
@@ -1158,6 +1160,12 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 50
 50
 50
+95
+40
+90
+80
+40
+105
 95
 
 10
@@ -1183,6 +1191,9 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 20
 20
 20
+20
+5
+25
 
 15
 
@@ -1193,6 +1204,10 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 13
 5
 2.5
+25
+5
+5
+15
 
 7
 
@@ -1201,6 +1216,78 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 Fr.
 par 100
 kg brut
+
+1905.9031
+1905.9032
+1905.9039
+1905.9071
+1905.9072
+1905.9078
+1905.9079
+1905.9081
+1905.9082
+1905.9083
+1905.9084
+1905.9085
+1905.9086
+1905.9089
+2001.9020
+2004.1012
+2004.1014
+2004.1092
+2004.1094
+2004.9013
+2004.9043
+2005.2011
+2005.2012
+2007.1000
+2007.9120
+2007.9921
+2007.9929
+2008.1110
+2008.9998
+2101.1211
+2101.1291
+2101.1299
+2101.2011
+2101.2091
+
+8
+
+15.—
+15.—
+15.—
+5.—
+5.—
+5.—
+5.—
+27.—
+27.—
+60.—
+60.—
+60.—
+60.—
+60.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+44.—
+10.—
+44.—
+44.—
+44.—
+44.—
+44.—
 
 Graisse végétale
 
@@ -1242,88 +1329,6 @@ Tarif douanier suisse
 
 Quantité de produits de base en kilo par 100 kg de poids du produit fini
 
-1905.3220
-1905.4010
-
-60.—
-27.—
-
-40
-90
-
-20
-
-25
-5
-
-1905.4021
-1905.4029
-1905.9025
-1905.9029
-1905.9031
-1905.9032
-1905.9039
-1905.9071
-1905.9072
-1905.9078
-1905.9079
-1905.9081
-1905.9082
-1905.9083
-1905.9084
-1905.9085
-1905.9086
-1905.9089
-2001.9020
-2004.1012
-2004.1014
-2004.1092
-2004.1094
-2004.9013
-2004.9043
-2005.2011
-2005.2012
-2007.1000
-2007.9120
-2007.9921
-2007.9929
-
-60.—
-60.—
-1.—
-1.—
-15.—
-15.—
-15.—
-5.—
-5.—
-5.—
-5.—
-27.—
-27.—
-60.—
-60.—
-60.—
-60.—
-60.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-
-80
-40
-105
-95
 110
 105
 95
@@ -1338,16 +1343,6 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 35
 105
 50
-
-5
-25
-
-5
-15
-
-8
-
-16
 
 16
 
@@ -1401,24 +1396,31 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 100
 100
 2
+
+2
+
 10
 50
 50
 50
+25
+100
+20
+10
+6
+20
+10
 
-2
+45
+35
+5
+55
+35
 
-Fr.
-par 100
-kg brut
+15
+10
+10
 
-2008.1110
-2008.9998
-2101.1211
-2101.1291
-2101.1299
-2101.2011
-2101.2091
 2101.2099
 2104.2000
 2105.0010
@@ -1445,14 +1447,14 @@ kg brut
 2106.9068
 2106.9069
 2106.9071
+2106.9072
+2106.9073
+2106.9074
+2106.9075
+2106.9076
+2106.9094
+2106.9095
 
-44.—
-10.—
-44.—
-44.—
-44.—
-44.—
-44.—
 44.—
 2.—
 10.—
@@ -1479,8 +1481,13 @@ kg brut
 44.—
 44.—
 44.—
-
-Graisse végétale
+44.—
+44.—
+44.—
+44.—
+44.—
+44.—
+44.—
 
 Œufs
 
@@ -1505,6 +1512,12 @@ Seigle
 
 Blé dur
 
+Graisse végétale
+
+Fr.
+par 100
+kg brut
+
 Blé tendre
 
 Elément de
@@ -1521,33 +1534,19 @@ Pommes de terre
 Eléments de protection industrielle et éléments mobiles applicables
 à l'importation de produits agricoles transformés
 
+40
+
+3
+
 Quantité de produits de base en kilo par 100 kg de poids du produit fini
 
-25
-100
-20
-10
-6
-20
-10
 6
 
-45
-35
 5
-55
-35
-5
-
-15
-10
-10
 
 5
 
 10
-
-40
 
 12
 
@@ -1577,8 +1576,6 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 55
 45
 
-3
-
 13
 7
 5
@@ -1606,6 +1603,12 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 10
 5
 20
+20
+15
+15
+10
+10
+5
 
 5
 
@@ -1620,12 +1623,27 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 30
 30
 
+25
+25
+35
+35
+60
+35
+
+6
+6
+
 30
 30
 30
 30
 30
 70
+50
+32
+18
+10
+5
 
 9
 
@@ -1635,13 +1653,6 @@ Fr.
 par 100
 kg brut
 
-2106.9072
-2106.9073
-2106.9074
-2106.9075
-2106.9076
-2106.9094
-2106.9095
 2106.9096
 2905.4300
 3501.1010
@@ -1652,18 +1663,22 @@ kg brut
 10
 
 44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
 1.50
 1.—
 1.—
 1.—
 1.—
+
+Quantité de produits de base en kilo par 100 kg de poids du produit fini
+
+40
+
+20
+300
+301
+301
+301
+301
 
 Graisse végétale
 
@@ -1702,37 +1717,3 @@ Numéro du
 tarif douanier
 
 Tarif douanier suisse
-
-Quantité de produits de base en kilo par 100 kg de poids du produit fini
-
-20
-15
-15
-10
-10
-5
-
-25
-25
-35
-35
-60
-35
-
-40
-
-6
-6
-
-20
-300
-301
-301
-301
-301
-
-50
-32
-18
-10
-5
