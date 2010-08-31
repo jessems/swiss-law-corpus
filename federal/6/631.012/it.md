@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100801-it-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° agosto 2010)
+del 4 aprile 2007 (Stato 1° settembre 2010)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -293,13 +293,12 @@ RS 916.01
 
 Ordinanza sulle agevolazioni doganali
 
-b.
-
 631.012
 
-l’allegato 2 all’ordinanza del DFE del 7 dicembre 19988 concernente le agevolazioni doganali applicabili agli alimenti per animali e ai semi oleosi, se
-sono state tassate alle aliquote di dazio delle linee tariffali «per l’alimentazione umana», «per usi tecnici» o «per la fabbricazione di derrate alimentari».
-
+b.8 l’allegato 2 cifra 1 all’ordinanza del DFE del 7 dicembre 19989 concernente
+le agevolazioni doganali, i valori di resa e le ricette standard, se sono state
+tassate alle aliquote di dazio delle linee tariffali «per l’alimentazione
+umana», «per usi tecnici» o «per la fabbricazione di derrate alimentari».
 2 Esse sono ammesse in franchigia doganale se sono destinate all’alimentazione di:
 
 a.
@@ -362,7 +361,10 @@ o venduti.
 termine per completarla.
 
 8
+9
 
+Nuovo testo giusta il n. I dell’O del DFF del 4 ago. 2010, in vigore dal 1° set. 2010
+(RU 2010 3503).
 RS 916.112.231
 
 5
@@ -428,7 +430,7 @@ i documenti di vendita e di fornitura.
 3 Per le merci consegnate per le quali è stata accordata o viene accordata una restitu-
 
 zione occorre apporre sui documenti di vendita e di fornitura la riserva d’impiego
-secondo l’allegato 2.9
+secondo l’allegato 2.10
 Art. 18
 
 Controllo della fabbricazione e statistica di vendita
@@ -437,7 +439,7 @@ Controllo della fabbricazione e statistica di vendita
 
 prodotto:
 
-9
+10
 
 6
 
@@ -637,17 +639,17 @@ Diritto previgente: abrogazione
 
 Le seguenti ordinanze sono abrogate:
 
-10
-
 11
+
+12
 
 1.
 
-Ordinanza del 20 settembre 199910 sulle agevolazioni doganali;
+Ordinanza del 20 settembre 199911 sulle agevolazioni doganali;
 
 2.
 
-Ordinanza del 20 maggio 199611 concernente la restituzione di dazi riscossi
+Ordinanza del 20 maggio 199612 concernente la restituzione di dazi riscossi
 sugli alimenti per animali di giardini zoologici, di laboratorio e altri.
 
 [RU 1999 2474, 2001 129, 2004 81 453 1841 2351 2965 3381 4127 4349 4563 4969,
@@ -673,11 +675,11 @@ La presente ordinanza entra in vigore il 1° maggio 2007.
 
 Ordinanza sulle agevolazioni doganali
 
-Allegato 112
+Allegato 113
 (art. 3)
 
 Agevolazioni doganali in base allo scopo d’impiego
-Voce di tariffa13 Designazione della merce
+Voce di tariffa14 Designazione della merce
 
 Impiego
 
@@ -706,9 +708,9 @@ Frattaglie commestibili di animali delle
 90 90
 0206.
 
-12
-
 13
+
+14
 
 Cotenna di maiale fresca, refrigerata o
 30 91 congelata
@@ -739,25 +741,26 @@ peso lordo
 
 —.10
 
-Aggiornato dai n. I dell'O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD del 6
+Aggiornato dai n. I dell’O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD del 6
 giu. 2007 (RU 2007 2883), del DFF del 29 giu. 2007 (RU 2007 3413), della DGD dei 30
 giu. 2007 (RU 2007 3415), 24 lug. 2007 (RU 2007 3721), 31 ago. 2007 (RU 2007 4311),
 del DFF del 27 set. 2007 (RU 2007 4643), della DGD dei 28 set. 2007 (RU 2007 4645),
 31 ott. 2007 (RU 2007 5257), del DFF del 17 dic. 2007 (RU 2008 3), della DGD dei 27
-feb. 2008 (RU 2008 687), 29 mag. 2008 (RU 2008 2625), del DFF dei 30 giu. 2008
-(RU 2008 3157), 30 giu. 2008 (RU 2008 3219), della DGD dei 28 lug. 2008 (RU 2008
-3677), 29 ago. 2008 (RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008
-(RU 2008 5161), 26 nov. 2008 (RU 2008 5991), del DFF del 19 dic. 2008 (RU 2009 87),
-della DGD dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 2009
-(RU 2009 1021), 25 mar. 2009 (RU 2009 1507), 29 apr. 2009 (RU 2009 1837), 27 mag.
-2009 (RU 2009 2619), 28 giu. 2009 (RU 2009 3549), dal n. II dell'O del DFF del
-17 lug. 2009 (RU 2009 3731), dal n. I delle O della DGD dei 29 lug. 2009 (RU 2009
-3945), 28 ago. 2009 (RU 2009 4551), 30 set. 2009 (RU 2009 5175), 29 ott. 2009
-(RU 2009 5691), 25 nov. 2009 (RU 2009 6509), 23 dic. 2009 (RU 2010 67), 29 gen. 2010
-(RU 2010 531), 23 feb. 2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497), 28 apr. 2010
-(RU 2010 2053), 26 mag. 2010 (RU 2010 2211), dell'O del DFF del 26 mag. 2010
-(RU 2010 2307), delle O della DGD del 29 giu. 2010 (RU 2010 2961) e del 29 lug. 2010,
-in vigore dal 1° ago. 2010 (RU 2010 3443).
+feb. 2008 (RU 2008 687), 29 mag. 2008 (RU 2008 2625), del DFF dei 30 giu. 2008 (RU
+2008 3157), 30 giu. 2008 (RU 2008 3219), della DGD dei 28 lug. 2008 (RU 2008 3677),
+29 ago. 2008 (RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008 (RU 2008
+5161), 26 nov. 2008 (RU 2008 5991), del DFF del 19 dic. 2008 (RU 2009 87), della DGD
+dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 2009 (RU 2009
+1021), 25 mar. 2009 (RU 2009 1507), 29 apr. 2009 (RU 2009 1837), 27 mag. 2009 (RU
+2009 2619), 28 giu. 2009 (RU 2009 3549), dal n. II dell’O del DFF del 17 lug. 2009 (RU
+2009 3731), dal n. I delle O della DGD del 29 lug. 2009 (RU 2009 3945), 28 ago. 2009
+(RU 2009 4551), 30 set. 2009 (RU 2009 5175), 29 ott. 2009 (RU 2009 5691), 25 nov.
+2009 (RU 2009 6509), 23 dic. 2009 (RU 2010 67), 29 gen. 2010 (RU 2010 531), 23 feb.
+2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497), 28 apr. 2010 (RU 2010 2053), 26
+mag. 2010 (RU 2010 2211), dell’O del DFF del 26 mag. 2010 (RU 2010 2307), dell’O
+della DGD del 29 giu. 2010 (RU 2010 2961), 29 lug. 2010 (RU 2010 3443), dal n. II
+dell’O del DFF del 4 ago. 2010 (RU 2010 3503) e dal n. I dell’O della DGD del 30 ago.
+2010, in vigore dal 1° set. 2010 (RU 2010 3979).
 RS 632.10 all.
 
 11
@@ -1262,15 +1265,15 @@ esenti
 
 4.––
 
-10. —
+6.50
 
-8. —
+5.––
 
 20.—
 20.—
 20.—
 
-9.50
+8.50
 4.50
 40.—
 4.50
@@ -1485,13 +1488,13 @@ sgrassatura parziale
 
 1.—
 
-13.20
+10.20
 
 10.—
 4.50
 
 10.—
-15.60
+11.40
 
 10.—
 10.—
@@ -2695,7 +2698,6 @@ Grassi e oli animali o vegetali e loro
 20 98 salmisti, parzialmente o totalmente
 idrogenati, interesterificati, riesterificati
 o elaidinizzati, raffinati, ma non altrimenti preparati, raffinati
-Osservazione:
 
 per raffinazione successiva e poi fabbricazione
 di grassi ed oli
@@ -2748,6 +2750,7 @@ Ordinamento generale
 
 Designazione della merce
 
+Osservazione:
 L’agevolazione doganale è accordata
 solo se le frazioni subiscono un
 procedimento di fabbricazione per
@@ -2782,16 +2785,16 @@ Zucchero cristallizzato, allo stato
 Zuccheri greggi, allo stato solido, non
 11 00 lavorati, senza aggiunta di aromatizzanti
 12 00 o di coloranti
-1702.
-Glucosio, allo stato solido, chimica30 29 mente puro o no
+Glucosio, allo stato solido, chimica1702.
+30 29 mente puro o no
 30 38
-1702.
 Sciroppo di glucosio
+1702.
 30 48
 
 1904.
 
-14
+15
 
 30
 
@@ -2801,10 +2804,7 @@ Merci nel traffico con la Comunità
 economica europea, con l’Associazione
 europea di libero scambio e con paesi
 che beneficiano di agevolazioni secondo
-l’ordinanza del 25 giugno 199514 sulle
-aliquote di dazio per le merci nel traffico
-con gli Stati con cui esistono accordi di
-libero scambio: fr. 4.80.
+l’ordinanza del 25 giugno 199515 sulle
 
 RS 632.319
 
@@ -2844,8 +2844,6 @@ per la raffinazione
 –.10
 esente
 
-esente
-
 per usi tecnici
 
 ––.60
@@ -2860,6 +2858,8 @@ simili
 
 ––.10
 
+esente
+
 6.—
 
 631.012
@@ -2870,15 +2870,10 @@ Voce di tariffa
 
 Designazione della merce
 
+aliquote di dazio per le merci nel
+traffico con gli Stati con cui esistono
+accordi di libero scambio: fr. 4.80.
 2001.
-
-Impiego
-
-Dazio dii
-favore
-Fr. / 100 kg
-peso lordo
-
 Cipolle argentate, in recipienti
 10 10 eccedenti 50 kg
 2001.
@@ -2887,14 +2882,6 @@ Cetriolini, in recipienti
 2001.
 Peperoncini (capsicum annuum L.),
 90 98 in recipienti eccedenti 50 kg
-
-per l’ulteriore
-lavorazione industriale
-per l’ulteriore
-lavorazione industriale
-per l’ulteriore
-lavorazione industriale
-
 2002.
 
 Polpe, puré e concentrati di pomodori, in
@@ -2904,43 +2891,10 @@ composti di pomodori e acqua, con o
 senza aggiunta di sale o altre sostanze di
 conservazione o di condimento
 
-esenti
-
 2002.
 
 Polpe di pomodori, il cui tenore in
 90 10 estratto secco è di 7 a 10 % in peso
-
-per l’ulteriore lavorazione e condizionamento in recipienti
-ermeticamente chiusi di
-5 kg o meno, nonché
-fabbricazione
-industriale di polvere di
-pomodoro
-per la fabbricazione di
-salse pronte per il
-consumo
-per la produzione di
-minestre e salse pronte
-per la cottura o il
-consumo
-per l’ulteriore
-lavorazione industriale
-per l’ulteriore lavorazione industriale
-
-per la fabbricazione di
-prodotti della voce di
-tariffa 2007
-
-––.10
-
-per la fabbricazione di
-sostanze di base per
-l’ulteriore lavorazione
-per la fabbricazione
-di chips
-
-10.––
 
 2005.
 
@@ -2977,9 +2931,56 @@ Aloe vera
 Patate dolci, tagliate, imbianchite in
 99 99 acqua bollente, immerse in una soluzione zuccherina e congelate
 
+Impiego
+
+per l’ulteriore
+lavorazione industriale
+per l’ulteriore
+lavorazione industriale
+per l’ulteriore
+lavorazione industriale
+
+Dazio dii
+favore
+Fr. / 100 kg
+peso lordo
+
 3.—
 3.—
 3.—
+
+per l’ulteriore lavorazione e condizionamento in recipienti
+ermeticamente chiusi di
+5 kg o meno, nonché
+fabbricazione
+industriale di polvere di
+pomodoro
+per la fabbricazione di
+salse pronte per il
+consumo
+per la produzione di
+minestre e salse pronte
+per la cottura o il
+consumo
+per l’ulteriore
+lavorazione industriale
+per l’ulteriore lavorazione industriale
+
+esenti
+
+per la fabbricazione di
+prodotti della voce di
+tariffa 2007
+
+––.10
+
+per la fabbricazione di
+sostanze di base per
+l’ulteriore lavorazione
+per la fabbricazione
+di chips
+
+10.––
 
 esenti
 4.50
@@ -3182,12 +3183,15 @@ ALP.
 2903.
 Cloroformio (triclorometano)
 13 00 tecnico
+2915.
 3823.
 
 3824.
 
+21 00
 11 90
 
+Acido acetico
 Acido stearico
 
 Preparazioni a base di caolino
@@ -3195,12 +3199,12 @@ Preparazioni a base di caolino
 3906.
 Copolimero aggiunto di acrilonitrile90 90 metacrilato su elastomero di
 butadine/acrilonitrile
-3920
 Massa fibrosa costituita da fibrille
+3920
 10 00 di polietilene, sotto forma di lastre
 rettangolari inzuppate d’acqua
-3920.
 Altre lastre, altri fogli e pellicole di
+3920.
 10 00/ materie plastiche non alveolari, diversi
 73 00 da quelli di fibra vulcanizzata, non
 79 90/ rinforzati né stratificati, né parimenti
@@ -3232,6 +3236,8 @@ cortile
 per usi come solvente,
 per la raffinazione e
 sintesi
+per la fabbricazione
+di cheteni o dichetene
 per la fabbricazione di
 materie ausiliarie tessili
 e per spalmare la carta
@@ -3254,6 +3260,7 @@ peso lordo
 esenti
 
 1.50
+––.10
 1.—
 
 —.03
@@ -3272,8 +3279,6 @@ adesivo per l’emulsione
 sensibilizzata; per la
 fabbricazione di film
 antistatici o con
-trattamento di superficie, su uno o ambedue
-i lati
 
 10.—
 
@@ -3317,9 +3322,50 @@ Carta e cartone Kraft
 
 34
 
+—.30
+
+21 00
+31 00
+40 00
+91 00
+
+Paste chimiche di legno, al solfato,
+11 00 diverse da quelle per dissoluzione
+19 00
+29 00
+4703.
+Paste chimiche di legno, al solfato,
+21 00 diverse da quelle per dissoluzione
+
+4804.
+
+trattamento di superficie, su uno o ambedue i
+lati
 per la concia
 
-—.30
+Dazio dii
+favore
+Fr. / 100 kg
+peso lordo
+
+10 00
+
+4703.
+
+4804.
+
+Impiego
+
+19 00
+
+Carta e cartone Kraft
+
+Carta Kraft in cui almeno l’80 % in peso
+21 00 della massa fibrosa totale è costituito da
+fibre di legno ottenute con procedimento
+chimico al solfato o alla soda, di peso
+per m2 superiore a 115 g e con resistenza minima alla rottura (metodo Mullen)
+di 393 kPa
 
 per la fabbricazione di
 carte e cartoni, pannolini e simili
@@ -3351,45 +3397,6 @@ di cartone di imballaggi
 o di display
 
 ––.10
-
-21 00
-31 00
-40 00
-91 00
-
-Paste chimiche di legno, al solfato,
-11 00 diverse da quelle per dissoluzione
-19 00
-29 00
-4703.
-Paste chimiche di legno, al solfato,
-21 00 diverse da quelle per dissoluzione
-
-4804.
-
-Dazio dii
-favore
-Fr. / 100 kg
-peso lordo
-
-10 00
-
-4703.
-
-4804.
-
-Impiego
-
-19 00
-
-Carta e cartone Kraft
-
-Carta Kraft in cui almeno l’80 % in peso
-21 00 della massa fibrosa totale è costituito da
-fibre di legno ottenute con procedimento
-chimico al solfato o alla soda, di peso
-per m2 superiore a 115 g e con resistenza minima alla rottura (metodo Mullen)
-di 393 kPa
 
 —.10
 
@@ -3575,9 +3582,9 @@ Filati da multifilamenti di poliammidi,
 Filati di filamenti sintetici (diversi dai
 11 00 filati per cucire), di poliammidi, greggi,
 19 00 imbianchiti od appannati in bianco, non
-44 00 testurizzati, non ritorti, di 16,7 decitex o
-45 00 meno, non condizionati per la vendita al
-51 00 minuto
+45 00 testurizzati, non ritorti, di 16,7 decitex o
+51 00 meno, non condizionati per la vendita al
+minuto
 5402.
 Filati da multifilamenti di poliesteri,
 20 00 aventi un titolo di 220 à 5500 decitex
@@ -3587,9 +3594,9 @@ Cordura, filati testurizzati, di poliam31 00 midi, aventi un titolo variante tra
 Cordura, filati testurizzati, di poli32 00 ammidi, aventi un titolo di 560 dtex
 5402.
 Filati di filamenti sintetici (fili di
-49 00 elastomero), di poliuretano, greggi,
-59 00 imbianchiti od appannati in bianco, non
-testurizzati, non ritorti, non condizionati
+44 00 elastomero), di poliuretano, greggi,
+49 00 imbianchiti od appannati in bianco, non
+59 00 testurizzati, non ritorti, non condizionati
 per la vendita al minuto
 5404.
 Monofili (fili di elastomero) di
@@ -3618,7 +3625,7 @@ e cinghie
 per la torcitura o la
 tessitura
 
-10.—
+10.––
 
 ––.50
 55.—
@@ -3635,7 +3642,7 @@ spirale
 
 10.—
 
-10.—
+10.––
 
 631.012
 
@@ -4009,7 +4016,7 @@ Allegato 2
 
 Testo della riserva d’impiego (art. 8 cpv. 1)
 La merce fornita è stata importata a un’aliquota di dazio ridotta. Essa può essere
-utilizzata solo per [15]. Un’eventuale modifica dello scopo d’impiego deve essere
+utilizzata solo per [16]. Un’eventuale modifica dello scopo d’impiego deve essere
 previamente notificata alla Direzione generale delle dogane e la differenza dei tributi
 d’entrata deve essere pagata a posteriori (art. 14 e 26 LD).
 
@@ -4024,7 +4031,7 @@ devono essere pagati a posteriori (art. 14 e 26 LD).
 Per animali da reddito nell’agricoltura s’intendono gli animali delle specie equina,
 bovina, ovina, caprina e suina nonché i conigli e il pollame domestico.
 
-15
+16
 
 40
 
