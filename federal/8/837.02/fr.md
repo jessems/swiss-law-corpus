@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100601-fr-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.02
 
 (Ordonnance sur l’assurance-chômage, OACI)
-du 31 août 1983 (Etat le 1er juin 2010)
+du 31 août 1983 (Etat le 1er septembre 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -4228,7 +4228,7 @@ réduction de l’horaire de travail ou en cas d’intempéries.295
 Art. 111
 
 Rapport et décision de révision296
-(art. 83, al. 1, let. d, 83, al. 3, et 95, al. 2 et 3, LACI)297
+(art. 83, al. 1, let. d, 83a, al. 3, et 95, al. 2 et 3, LACI)297
 
 1 L’organe de compensation consigne le résultat de la révision des versements dans
 
@@ -5326,32 +5326,14 @@ Région de Moutier
 1er avril 2010–
 30 septembre 2010
 
-Canton du Jura
+Canton du Tessin
 
 30 ans et plus
 
 120
 
-1er mai 2010–
-31 octobre 2010
-
-Canton de Genève
-
-30 ans et plus
-
-120
-
-1er mai 2010–
-31 octobre 2010
-
-Canton de Neuchâtel
-
-30 ans et plus
-
-120
-
-1er janvier 2010–
-31 août 2010
+1er juin 2010–
+30 novembre 2010
 
 Canton de Vaud
 
@@ -5362,21 +5344,39 @@ Canton de Vaud
 1er juin 2010–
 30 novembre 2010
 
-Canton du Tessin
+Canton de Neuchâtel
 
 30 ans et plus
 
 120
 
-1er juin 2010–
-30 novembre 2010
+1er septembre 2010–
+31 décembre 2010
+
+Canton de Genève
+
+30 ans et plus
+
+120
+
+1er mai 2010–
+31 octobre 2010
+
+Canton du Jura
+
+30 ans et plus
+
+120
+
+1er mai 2010–
+31 octobre 2010
 
 363
 
-Introduite par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Mise à jour selon le
-ch. I des O du 17 fév. 2010 (RO 2010 669), du 5 mars 2010 (RO 2010 1055), du 31 mars
-2010 (RO 2010 1509) et du 12 mai 2010, en vigueur depuis le 1er juin 2010
-(RO 2010 2081).
+Introduite par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Mise à jour selon le ch. I
+des O du 5 mars 2010 (RO 2010 1055), du 31 mars 2010 (RO 2010 1509)
+du 12 mai 2010 (RO 2010 2081) et du 18 août 2010, en vigueur depuis le 1er sept. 2010
+(RO 2010 3563.
 
 79
 
