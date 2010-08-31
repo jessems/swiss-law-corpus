@@ -4,8 +4,8 @@ sr: "0.831.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626"
 title: "Convenzione n. 102 del 28 giugno 1952 concernente le norme minime della sicurezza sociale (con All.)"
 lang: "it"
-version: "2006-05-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20060524/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20060524-it-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20100901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 23 giugno 19772
 Ratificata dalla Svizzera con strumento depositato il 18 ottobre 1977
 Entrata in vigore per la Svizzera il 18 ottobre 1978
 
-(Stato 25 luglio 2006)
+(Stato 1° settembre 2010)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale
@@ -60,7 +60,7 @@ RU 1978 1626; FF 1976 III 1313
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-Art. 1 cpv. 2 del DF del 23 giugno 1977 (RU 1978 1491).
+Art. 1 cpv. 2 del DF del 23 giu. 1977 (RU 1978 1491).
 
 1
 
@@ -71,8 +71,7 @@ Assicurazione per la vecchiaia e i superstiti
 e)
 
 il termine «figlio» designa un fanciullo al di sotto dell’età in cui è prosciolto
-dall’obbligo scolastico oppure un fanciullo d’età inferiore ai quindici anni,
-secondo quanto è prescritto;
+dall’obbligo scolastico oppure un fanciullo d’età inferiore ai 15 anni, secondo quanto è prescritto;
 
 f)
 
@@ -122,7 +121,7 @@ sia che rinuncia ad avvalersi della deroga a contare da una data determinata.
 
 RS 0.820.1
 
-Norme minime della sicurezza sociale - Convenzione
+Norme minime della sicurezza sociale. Conv.
 
 0.831.102
 
@@ -227,7 +226,7 @@ altri enti riconosciuti dalle autorità pubbliche.
 
 4
 
-Norme minime della sicurezza sociale - Convenzione
+Norme minime della sicurezza sociale. Conv.
 
 0.831.102
 
@@ -272,7 +271,7 @@ c)
 
 sia tutti i residenti le cui risorse, durante l’evento, non eccedono i limiti prescritti conformemente alle disposizioni dell’articolo 67;
 
-Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1o cpv. 2).
+Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1 cpv. 2).
 
 5
 
@@ -281,7 +280,8 @@ d)
 
 Assicurazione per la vecchiaia e i superstiti
 
-sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per cento dell’insieme dei salariati operanti in aziende industriali che occupano
+sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per
+cento dell’insieme dei salariati operanti in aziende industriali che occupano
 almeno 20 persone.
 
 Art. 16
@@ -320,9 +320,9 @@ conformemente agli articoli seguenti di detta parte.
 
 6
 
-Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1o cpv. 2).
+Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1 cpv. 2).
 
-Norme minime della sicurezza sociale - Convenzione
+Norme minime della sicurezza sociale. Conv.
 
 0.831.102
 
@@ -360,8 +360,8 @@ Art. 24
 tenuto conto che la durata della prestazione può essere limitata:
 a)
 
-qualora siano protette categorie di salariati, a tredici settimane nel corso di
-un periodo di 12 mesi;
+qualora siano protette categorie di salariati, a 13 settimane nel corso di un
+periodo di 12 mesi;
 
 b)
 
@@ -379,9 +379,10 @@ comprende almeno 13 settimane nel corso di un periodo di 12 mesi.
 
 Assicurazione per la vecchiaia e i superstiti
 
-3. La prestazione può essere omessa durante un periodo di attesa stabilito ai 7 primi
-giorni, in ogni caso di sospensione del guadagno, contando i giorni di disoccupazione prima e dopo un impiego temporaneo non eccedente una durata prescritta,
-come facenti parte del medesimo caso di sospensione del guadagno.
+3. La prestazione può essere omessa durante un periodo di attesa stabilito ai sette
+primi giorni, in ogni caso di sospensione del guadagno, contando i giorni di
+disoccupazione prima e dopo un impiego temporaneo non eccedente una durata
+prescritta, come facenti parte del medesimo caso di sospensione del guadagno.
 4. Ove trattisi di stagionali, la durata della prestazione e il periodo di attesa possono
 essere adeguati alle condizioni di impiego.
 
@@ -418,10 +419,11 @@ sia tutti i residenti le cui risorse, durante l’evento, non eccedono i limiti 
 
 d)
 
-sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per cento dell’insieme dei salariati, operanti in aziende industriali che occupano
+sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per
+cento dell’insieme dei salariati, operanti in aziende industriali che occupano
 almeno 20 persone.
 
-Norme minime della sicurezza sociale - Convenzione
+Norme minime della sicurezza sociale. Conv.
 
 0.831.102
 
@@ -442,7 +444,7 @@ almeno:
 a)
 
 a una persona protetta che abbia compiuto, prima dell’evento e secondo le
-norme prescritte, uno «stage» che può consistere sia in trenta anni di contribuzione o di impiego, sia in 20 anni di residenza;
+norme prescritte, uno «stage» che può consistere sia in 30 anni di contribuzione o di impiego, sia in 20 anni di residenza;
 
 b)
 
@@ -461,16 +463,15 @@ b)
 se, di norma, sono protette tutte le persone attive, a una persona protetta che
 ha compiuto uno «stage» prescritto di contribuzione e a nome della quale è
 stata versata, nel corso del periodo attivo della sua vita, la metà del numero
-medio annuo di contributi prescritti, cui si riferisce l’alinea b) del paragrafo
-1 del presente articolo.
+medio annuo di contributi prescritti, cui si riferisce l’alinea b) del paragrafo 1 del presente articolo.
 
 3. Le disposizioni del paragrafo 1 del presente articolo sono considerate soddisfatte
 qualora una prestazione, calcolata conformemente alla parte XI, ma secondo
 un’aliquota inferiore di 10 unità a quella indicata nella tavola allegata a detta parte
-per il beneficiario-tipo, sia garantita almeno a ogni persona protetta che abbia compiuto, secondo le norme prescritte, sia 10 anni di contribuzione o di impiego, sia
-5 anni di residenza.
+per il beneficiario-tipo, sia garantita almeno a ogni persona protetta che abbia compiuto, secondo le norme prescritte, sia dieci anni di contribuzione o di impiego, sia
+cinque anni di residenza.
 4. Una riduzione proporzionale dell’aliquota indicata nella tavola allegata alla parte
-XI può essere eseguita qualora lo «stage» per la prestazione corrispondente all’aliquota ridotta sia superiore a 10 anni di contribuzione o di impiego, ma inferiore a
+XI può essere eseguita qualora lo «stage» per la prestazione corrispondente all’aliquota ridotta sia superiore a dieci anni di contribuzione o di impiego, ma inferiore a
 30 anni di contribuzione o di impiego. Se il suddetto «stage» è superiore a 15 anni, è
 concessa una prestazione ridotta conformemente al paragrafo 2 del presente articolo.
 5. Se la concessione della prestazione indicata nei paragrafi 1, 3 o 4 del presente
@@ -530,7 +531,7 @@ sia categorie prescritte di salariati, costituenti complessivamente almeno il
 di morte del sostegno di famiglia, parimente le mogli e i figli dei salariati di
 queste categorie;
 
-Norme minime della sicurezza sociale - Convenzione
+Norme minime della sicurezza sociale. Conv.
 
 b)
 
@@ -564,7 +565,8 @@ medico;
 
 e)
 
-le forniture odontoiatriche, farmaceutiche e altre forniture mediche o chirurgiche, ivi compresi gli apparecchi protetici e la loro manutenzione, come anche gli occhiali;
+le forniture odontoiatriche, farmaceutiche e altre forniture mediche o chirurgiche, ivi compresi gli apparecchi protetici e la loro manutenzione, come
+anche gli occhiali;
 
 f)
 
@@ -644,7 +646,7 @@ agli articoli seguenti di detta Parte.
 
 12
 
-Norme minime della sicurezza sociale - Convenzione
+Norme minime della sicurezza sociale. Conv.
 
 0.831.102
 
@@ -667,7 +669,8 @@ sia tutti i residenti le cui risorse, durante l’evento, non eccedono i limiti 
 
 d)
 
-sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per cento dell’insieme dei salariati operanti in aziende industriali che occupano
+sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per
+cento dell’insieme dei salariati operanti in aziende industriali che occupano
 almeno 20 persone.
 
 Art. 42
@@ -688,7 +691,7 @@ sia una combinazione delle prestazioni di cui alle lettere a) e b).
 Art. 43
 Le prestazioni di cui all’articolo 42 devono essere garantite almeno a una persona
 protetta che abbia compiuto, nel corso di un periodo prescritto, uno «stage» che può
-consistere sia in 3 mesi di contribuzione o di impiego, sia in 1 anno di residenza,
+consistere sia in tre mesi di contribuzione o di impiego, sia in 1 anno di residenza,
 secondo quanto è prescritto.
 Art. 44
 Il valore totale delle prestazioni concesse conformemente all’articolo 42 alle persone
@@ -746,17 +749,18 @@ Art. 49
 1. Per quanto concerne la gravidanza, il parto e le loro conseguenze le prestazioni
 medicali di maternità comprendono le cure mediche di cui ai paragrafi 2 e 3 del
 presente articolo.
-2. Le cure mediche comprendono almeno:
+
 7
 
 14
 
 Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1 cpv. 2).
 
-Norme minime della sicurezza sociale - Convenzione
+Norme minime della sicurezza sociale. Conv.
 
 0.831.102
 
+2. Le cure mediche comprendono almeno:
 a)
 
 le cure prenatali, le cure durante il parto e le cure postparto, prestate sia da
@@ -822,7 +826,8 @@ sia tutti i residenti, le cui risorse, durante l’evento, non eccedono i limiti
 
 d)
 
-sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per cento dell’insieme dei salariati, operanti in aziende industriali che occupano
+sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per
+cento dell’insieme dei salariati, operanti in aziende industriali che occupano
 almeno 20 persone.
 
 Art. 56
@@ -841,12 +846,12 @@ Art. 57
 a)
 
 a una persona protetta che abbia compiuto, prima dell’evento e secondo le
-norme prescritte, uno «stage» che può consistere sia in 15 anni di contribuzione o di impiego, sia in 10 anni di residenza;
+norme prescritte, uno «stage» che può consistere sia in 15 anni di contribuzione o di impiego, sia in dieci anni di residenza;
 
 b)
 
 quando, di norma, sono protette tutte le persone attive, a una persona protetta
-che abbia compiuto uno «stage» di 3 anni di contribuzione e a nome della
+che abbia compiuto uno «stage» di tre anni di contribuzione e a nome della
 quale siano stati versati, nel corso del periodo attivo della sua vita, dei contributi il cui numero medio annuo raggiunge una cifra prescritta.
 
 2. Se la concessione della prestazione di cui al paragrafo 1 è subordinata al compimento di un periodo minimo di contribuzione o di impiego è garantita una prestazione ridotta almeno:
@@ -855,27 +860,27 @@ a)
 16
 
 a una persona protetta che abbia compiuto, prima dell’evento, secondo le
-norme prescritte, uno «stage» di 5 anni di contribuzione o di impiego;
+norme prescritte, uno «stage» di cinque anni di contribuzione o di impiego;
 
-Norme minime della sicurezza sociale - Convenzione
+Norme minime della sicurezza sociale. Conv.
 
 b)
 
 0.831.102
 
 se, di norma sono protette tutte le persone attive, a una persona protetta che
-abbia compiuto uno «stage» di 3 anni di contribuzione e a nome della quale
+abbia compiuto uno «stage» di tre anni di contribuzione e a nome della quale
 è stata versata, nel corso del periodo attivo della sua vita, la metà del numero
-medio annuo di contributi prescritti, cui si riferisce l’alinea b) del paragrafo
-1 del presente articolo.
+medio annuo di contributi prescritti, cui si riferisce l’alinea b) del paragrafo 1 del presente articolo.
 
 3. Le disposizioni del paragrafo 1 del presente articolo sono considerate soddisfatte,
 qualora una prestazione, calcolata conformemente alla parte XI, ma secondo
 un’aliquota inferiore di 10 unità a quella indicata nella tavola allegata a questa parte
-per il beneficiario-tipo, sia garantita almeno a ogni persona protetta che abbia compiuto, secondo le norme prescritte, 5 anni di contribuzione, di impiego o di residenza.
+per il beneficiario-tipo, sia garantita almeno a ogni persona protetta che abbia compiuto, secondo le norme prescritte, cinque anni di contribuzione, di impiego o di
+residenza.
 4. Una riduzione proporzionale dell’aliquota indicata nella tavola allegata alla parte
-XI può essere eseguita qualora lo «stage» per la prestazione corrispondente all’aliquota ridotta sia superiore a 5 anni di contribuzione o di impiego, ma inferiore a
-15 anni di contribuzione o di impiego. Una prestazione ridotta è concessa conformemente al paragrafo 2 del presente articolo.
+XI può essere eseguita qualora lo «stage» per la prestazione corrispondente all’aliquota ridotta sia superiore a cinque anni di contribuzione o di impiego, ma inferiore
+a 15 anni di contribuzione o di impiego. Una prestazione ridotta è concessa conformemente al paragrafo 2 del presente articolo.
 Art. 58
 Le prestazioni di cui agli articoli 56 e 57 devono essere concesse per tutta la durata
 dell’evento o fino alla loro sostituzione mediante una prestazione di vecchiaia.
@@ -941,45 +946,47 @@ a)
 
 a una persona protetta il cui sostegno di famiglia ha compiuto, secondo le
 norme prescritte, uno «stage» che può consistere sia in un periodo di 15 anni
-di contribuzione o di impiego, sia in 10 anni di residenza;
+di contribuzione o di impiego, sia in dieci anni di residenza;
 
 b)
 
 se di norma, sono protette le mogli e i figli di tutte le persone attive, a una
-persona protetta il cui sostegno di famiglia ha compiuto uno «stage» di 3 anni di contribuzione, a condizione che siano stati versati, in nome di questo
-sostegno di famiglia, nel corso del periodo attivo della sua vita, dei contributi il cui numero medio annuo raggiunge una cifra prescritta.
+persona protetta il cui sostegno di famiglia ha compiuto uno «stage» di
+tre anni di contribuzione, a condizione che siano stati versati, in nome di
+questo sostegno di famiglia, nel corso del periodo attivo della sua vita, dei
+contributi il cui numero medio annuo raggiunge una cifra prescritta.
 
 2. Se la concessione della prestazione di cui al capoverso 1 è subordinata al compimento di un periodo minimo di contribuzione o di impiego, una prestazione ridotta è
 garantita almeno:
+a)
 
 18
 
-a)
-
 a una persona protetta il cui sostegno di famiglia ha compiuto, secondo le
-norme prescritte, uno «stage» di 5 anni di contribuzione o di impiego;
+norme prescritte, uno «stage» di cinque anni di contribuzione o di impiego;
+
+Norme minime della sicurezza sociale. Conv.
 
 b)
 
-se, di norma, sono protette le mogli e i figli di tutte le persone attive, a una
-persona protetta il cui sostegno di famiglia abbia compiuto uno «stage» di
-
-Norme minime della sicurezza sociale - Convenzione
-
 0.831.102
 
-3 anni di contribuzione, a condizione che sia stata versata, in nome di questo
-sostegno di famiglia, nel corso del periodo attivo della sua vita, la metà del
-numero medio annuo di contributi prescritto, cui si riferisce l’alinea b) del
-paragrafo 1 del presente articolo.
+se, di norma, sono protette le mogli e i figli di tutte le persone attive, a una
+persona protetta il cui sostegno di famiglia abbia compiuto uno «stage» di
+tre anni di contribuzione, a condizione che sia stata versata, in nome di questo sostegno di famiglia, nel corso del periodo attivo della sua vita, la metà
+del numero medio annuo di contributi prescritto, cui si riferisce l’alinea b)
+del paragrafo 1 del presente articolo.
+
 3. Le disposizioni del paragrafo 1 del presente articolo sono considerate soddisfatte
 qualora una prestazione, calcolata conformemente alla parte XI, ma secondo un’aliquota inferiore di 10 unità a quella indicata nella tavola allegata a detta parte per il
 beneficiario-tipo, sia garantita almeno a ogni persona protetta il cui sostegno di
-famiglia ha compiuto, secondo le norme prescritte, 5 anni di contribuzione, di impiego o di residenza.
+famiglia ha compiuto, secondo le norme prescritte, cinque anni di contribuzione, di
+impiego o di residenza.
 4. Una riduzione proporzionale dell’aliquota indicata nella tavola allegata alla parte
 XI può essere eseguita qualora lo «stage» per la prestazione corrispondente
-all’aliquota ridotta sia superiore a 5 anni di contribuzione o di impiego, ma inferiore
-a 15 anni di contribuzione o di impiego. Una prestazione ridotta è concessa conformemente al paragrafo 2 del presente articolo.
+all’aliquota ridotta sia superiore a cinque anni di contribuzione o di impiego, ma
+inferiore a 15 anni di contribuzione o di impiego. Una prestazione ridotta è concessa
+conformemente al paragrafo 2 del presente articolo.
 5. Affinché una vedova senza figli, della quale si presume l’incapacità di far fronte
 ai suoi bisogni, abbia diritto ad una prestazione di superstite, può essere prescritta
 una durata minima del matrimonio.
@@ -1003,14 +1010,14 @@ può essere calcolato secondo i guadagni di base delle classi cui hanno apparten
 3. Può essere prescritto un limite massimo per l’ammontare della prestazione o per
 il guadagno computato per il calcolo della prestazione, purché il limite massimo sia
 stabilito in modo che le disposizioni del paragrafo 1 del presente articolo siano
-soddisfatte, qualora il guadagno precedente del beneficiario o del suo sostegno di
-famiglia sia inferiore o uguale al salario di un operaio qualificato di sesso maschile.
 19
 
 0.831.102
 
 Assicurazione per la vecchiaia e i superstiti
 
+soddisfatte, qualora il guadagno precedente del beneficiario o del suo sostegno di
+famiglia sia inferiore o uguale al salario di un operaio qualificato di sesso maschile.
 4. Il guadagno precedente del beneficiario o del suo sostegno di famiglia, il salario
 dell’operaio qualificato di sesso maschile, la prestazione e gli assegni familiari sono
 calcolati sugli stessi tempi di base.
@@ -1055,15 +1062,16 @@ gli infortuni sul lavoro e le malattie professionali (ad eccezione di quelli che
 l’incapacità al lavoro), per l’invalidità e per il decesso del sostegno di famiglia sono
 riesaminati non appena si verificano variazioni sensibili del livello generale dei
 guadagni, risultanti da oscillazioni sensibili del costo della vita.
-Art. 66
-1. Per ogni pagamento periodico cui si applica il presente articolo, l’ammontare
-della prestazione, aumentato della somma degli assegni familiari pagati durante
+
 20
 
-Norme minime della sicurezza sociale - Convenzione
+Norme minime della sicurezza sociale. Conv.
 
 0.831.102
 
+Art. 66
+1. Per ogni pagamento periodico cui si applica il presente articolo, l’ammontare
+della prestazione, aumentato della somma degli assegni familiari pagati durante
 l’evento, deve essere, per il beneficiario-tipo di cui alla tavola allegata alla presente
 parte, almeno uguale, per l’evento in questione, alla percentuale indicata in detta
 tavola in rapporto al totale del salario di un operaio non qualificato, adulto, di sesso
@@ -1105,8 +1113,6 @@ applicato, è considerato il salario medio.
 infortuni sul lavoro e per le malattie professionali (ad eccezione di quelli che coprono l’incapacità al lavoro), per l’invalidità e per il decesso del sostegno di famiglia
 sono riesaminati non appena si verificano variazioni sensibili del livello generale dei
 guadagni, risultanti da oscillazioni sensibili del costo della vita.
-Art. 67
-Per ogni pagamento periodico cui si applica il presente articolo:
 
 21
 
@@ -1114,6 +1120,8 @@ Per ogni pagamento periodico cui si applica il presente articolo:
 
 Assicurazione per la vecchiaia e i superstiti
 
+Art. 67
+Per ogni pagamento periodico cui si applica il presente articolo:
 a)
 
 l’ammontare della prestazione deve essere stabilito secondo una scala prescritta, o secondo una scala stabilita dalle autorità pubbliche competenti,
@@ -1202,7 +1210,7 @@ X
 
 22
 
-Norme minime della sicurezza sociale - Convenzione
+Norme minime della sicurezza sociale. Conv.
 
 0.831.102
 
@@ -1256,18 +1264,18 @@ f)
 
 qualora l’evento sia stato provocato intenzionalmente dall’interessato;
 
-g)
-
-in determinati casi, qualora l’interessato ometta di utilizzare i servizi medicali o i servizi di riabilitazione a sua disposizione ovvero non ottemperi le
-
 23
 
 0.831.102
 
 Assicurazione per la vecchiaia e i superstiti
 
+g)
+
+in determinati casi, qualora l’interessato ometta di utilizzare i servizi medicali o i servizi di riabilitazione a sua disposizione ovvero non ottemperi le
 norme prescritte per verificare l’esistenza dell’evento o per la con dotta dei
 beneficiari di prestazioni;
+
 h)
 
 per quanto concerne la prestazione di disoccupazione, qualora l’interessato
@@ -1309,15 +1317,13 @@ sul lavoro e di malattie professionali, se quest’ultime competono a un settore
 servizio delle prestazioni concesse in applicazione della presente convenzione e
 prendere ogni necessario provvedimento per conseguire questo scopo; esso deve, se
 del caso, assicurarsi che siano svolti periodicamente, in ogni caso prima di qualsiasi
-modificazione delle prestazioni, del saggio di contribuzione o delle imposte destina-
-
 24
 
-Norme minime della sicurezza sociale - Convenzione
+Norme minime della sicurezza sociale. Conv.
 
 0.831.102
 
-te alla copertura degli eventi in questione, gli studi e i calcoli attuariali necessari,
+modificazione delle prestazioni, del saggio di contribuzione o delle imposte destinate alla copertura degli eventi in questione, gli studi e i calcoli attuariali necessari,
 relativi all’equilibrio finanziario.
 Art. 72
 1. Se l’amministrazione non è assicurata da un’istituzione disciplinata dalle autorità
@@ -1341,7 +1347,8 @@ b)
 
 alle prestazioni concesse per eventi sopravvenuti dopo l’entrata in vigore
 della parte corrispondente della convenzione per il Membro interessato, nella
-misura in cui i diritti a tali prestazioni procedano da periodi anteriori alla data della suddetta entrata in vigore.
+misura in cui i diritti a tali prestazioni procedano da periodi anteriori alla
+data della suddetta entrata in vigore.
 
 Art. 74
 La presente convenzione non deve essere considerata un atto di revisione di una
@@ -1351,15 +1358,16 @@ Se però così venisse disposto in una convenzione successivamente adottata dall
 Conferenza e inerente a una o a parecchie materie trattate nella presente convenzione, le disposizioni della presente convenzione, che verranno specificate nella
 nuova convenzione, cesserebbero di applicarsi a qualsiasi Membro avente ratificato
 quest’ultima, a contare dalla data della sua entrata in vigore per il Membro interessato.
-Art. 76
-1. Qualsiasi Membro che ratifica la presente convenzione si obbliga a fornire, nel
-rapporto annuo che dovrà presentare in applicazione della convenzione, conforme25
+
+25
 
 0.831.102
 
 Assicurazione per la vecchiaia e i superstiti
 
-mente all’articolo 22 della Costituzione dell’Organizzazione internazionale del
+Art. 76
+1. Qualsiasi Membro che ratifica la presente convenzione si obbliga a fornire, nel
+rapporto annuo che dovrà presentare in applicazione della convenzione, conformemente all’articolo 22 della Costituzione dell’Organizzazione internazionale del
 Lavoro:
 a)
 
@@ -1399,7 +1407,7 @@ una qualsiasi delle parti da II a X compresa nella ratificazione.
 
 26
 
-Norme minime della sicurezza sociale - Convenzione
+Norme minime della sicurezza sociale. Conv.
 
 0.831.102
 
@@ -1410,9 +1418,10 @@ Le ratificazioni formali della presente convenzione sono comunicate al Direttore
 generale dell’Ufficio internazionale del Lavoro e registrate dal medesimo.
 Art. 79
 1. La presente convenzione vincola soltanto i Membri dell’Organizzazione internazionale del Lavoro la cui ratificazione è stata registrata dal Direttore generale.
-2. Essa entrerà in vigore dodici mesi dopo che le ratificazioni di due Membri saranno state registrate dal Direttore generale.
+2. Essa entrerà in vigore 12 mesi dopo che le ratificazioni di due Membri saranno
+state registrate dal Direttore generale.
 3. Successivamente, la presente convenzione entrerà in vigore per ciascun Membro
-dodici mesi dopo la data in cui sarà stata registrata la sua ratificazione.
+12 mesi dopo la data in cui sarà stata registrata la sua ratificazione.
 Art. 80
 1. Le dichiarazioni comunicate al Direttore generale dell’Ufficio internazionale del
 Lavoro, conformemente al paragrafo 2 dell’articolo 35 della Costituzione dell’Organizzazione internazionale del Lavoro, devono indicare:
@@ -1423,8 +1432,8 @@ della convenzione o di talune sue parti siano applicate senza modificazione;
 
 b)
 
-i territori per i quali esso si obbliga affinché le disposizioni della convenzione o di talune sue parti siano applicate con modificazioni nonché la natura di
-dette modificazioni;
+i territori per i quali esso si obbliga affinché le disposizioni della convenzione o di talune sue parti siano applicate con modificazioni nonché la natura
+di dette modificazioni;
 
 c)
 
@@ -1441,7 +1450,8 @@ effetti.
 3. Ciascun Membro può rinunciare, mediante una nuova dichiarazione, integralmente o parzialmente, alle riserve contenute nella sua dichiarazione precedente in virtù
 degli alinea b), c) e d) del primo paragrafo del presente articolo.
 4. Ciascun Membro può, durante i periodi nel corso dei quali la presente convenzione può essere disdetta conformemente alle disposizioni dell’articolo 82, comunicare
-al Direttore generale una nuova dichiarazione modificante sotto ogni aspetto i termini di qualsiasi dichiarazione precedente e indicante la situazione in territori determinati.
+al Direttore generale una nuova dichiarazione modificante sotto ogni aspetto i termini di qualsiasi dichiarazione precedente e indicante la situazione in territori
+determinati.
 
 27
 
@@ -1480,14 +1490,15 @@ Membri dell’Organizzazione internazionale del Lavoro la registrazione di ogni
 ratificazione, dichiarazione e disdetta comunicatagli, dai Membri dell’Organizzazione.
 2. Notificando ai Membri dell’Organizzazione la registrazione della seconda ratificazione comunicatagli, il Direttore generale avvertirà i Membri dell’Organizzazione
 riguardo alla data in cui la presente convenzione entrerà in vigore.
-Art. 84
-Il Direttore generale dell’Ufficio internazionale del Lavoro comunicherà al Segretario generale delle Nazioni Unite, a scopo di registrazione, conformemente all’ar28
 
-Norme minime della sicurezza sociale - Convenzione
+28
+
+Norme minime della sicurezza sociale. Conv.
 
 0.831.102
 
-ticolo 102 della Carta delle Nazioni Unite8, informazioni complete riguardo a ogni
+Art. 84
+Il Direttore generale dell’Ufficio internazionale del Lavoro comunicherà al Segretario generale delle Nazioni Unite, a scopo di registrazione, conformemente all’articolo 102 della Carta delle Nazioni Unite8, informazioni complete riguardo a ogni
 ratificazione, dichiarazione o atto di disdetta, registrati conformemente agli articoli
 precedenti.
 Art. 85
@@ -1607,7 +1618,7 @@ Costruzione
 
 30
 
-Norme minime della sicurezza sociale - Convenzione
+Norme minime della sicurezza sociale. Conv.
 
 51.
 52.
@@ -1660,18 +1671,22 @@ Attività non descritta adeguatamente
 
 Assicurazione per la vecchiaia e i superstiti
 
-Campo d'applicazione il 24 maggio 20069
+Campo d'applicazione il 1° settembre 20109
 Stati partecipanti
 
 Ratifica
 Dichiarazione di
 successione (S)
 
+Albania
 Austria
 Barbados
 Belgio
 Bolivia*
 Bosnia e Erzegovina
+Brasile
+Bulgaria
+Ceca, Repubblica
 Cipro
 Congo (Kinshasa)
 Costa Rica
@@ -1691,6 +1706,7 @@ Lussemburgo
 Macedonia
 Mauritania
 Messico
+Montenegro
 Niger
 Norvegia
 Paesi Bassi
@@ -1699,19 +1715,17 @@ Polonia
 Portogallo
 Regno Unito
 Isola di Man
-Repubblica Ceca
-Senegal
-Serbia
-Slovacchia
-Slovenia
-Spagna
-Svezia
+Romania
 
+18 gennaio
 4 novembre
 11 luglio
 26 novembre
 31 gennaio
 2 giugno
+15 giugno
+14 luglio
+1° gennaio
 3 settembre
 3 aprile
 16 marzo
@@ -1731,6 +1745,7 @@ Svezia
 17 novembre
 15 luglio
 12 ottobre
+3 giugno
 9 agosto
 30 settembre
 11 ottobre
@@ -1739,13 +1754,7 @@ Svezia
 17 marzo
 27 aprile
 22 settembre
-1° gennaio
-22 ottobre
-24 novembre
-1° gennaio
-29 maggio
-29 giugno
-12 agosto
+15 ottobre
 
 9
 
@@ -1753,10 +1762,14 @@ Svezia
 
 Entrata in vigore
 
+2006
 1969
 1972
 1959
 1977
+1993 S
+2009
+2008
 1993 S
 1991
 1987
@@ -1777,6 +1790,7 @@ Entrata in vigore
 1991 S
 1968
 1961
+2006 S
 1966
 1954
 1962
@@ -1785,19 +1799,17 @@ Entrata in vigore
 1994
 1954
 1960
-1993 S
-1962
-2000 S
-1993 S
-1992 S
-1988
-1953
+2009
 
+18 gennaio
 4 novembre
 11 luglio
 26 novembre
 31 gennaio
 2 giugno
+15 giugno
+14 luglio
+1° gennaio
 3 settembre
 3 aprile
 16 marzo
@@ -1817,6 +1829,7 @@ Entrata in vigore
 17 novembre
 15 luglio
 12 ottobre
+3 giugno
 9 agosto
 30 settembre
 11 ottobre
@@ -1825,18 +1838,20 @@ Entrata in vigore
 17 marzo
 27 aprile
 22 settembre
-1° gennaio
-22 ottobre
-20 dicembre
-1° gennaio
-29 maggio
-29 giugno
-27 aprile
+15 ottobre
 
+RU 1978 1657, 1985 307, 1989 1480, 2002 2661, 2006 2983 e 2010 4241.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+2007
 1970
 1973
 1960
 1978
+1993
+2010
+2009
 1993
 1992
 1988
@@ -1857,6 +1872,7 @@ Entrata in vigore
 1991
 1969
 1962
+2006
 1967
 1955
 1963
@@ -1865,20 +1881,11 @@ Entrata in vigore
 1995
 1955
 1960
-1993
-1963
-1955
-1993
-1992
-1989
-1955
-
-Una versione del campo d'applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+2010
 
 0.831.102
 
-Norme minime della sicurezza sociale - Convenzione
+Norme minime della sicurezza sociale. Conv.
 
 Stati partecipanti
 
@@ -1886,10 +1893,22 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Svizzera*
-Turchia
+Senegal
+Serbia
+Slovacchia
+Slovenia
+Spagna
+Svezia
+Svizzera
+Turchia*
 Venezuela
 
+22 ottobre
+24 novembre
+1° gennaio
+29 maggio
+29 giugno
+12 agosto
 18 ottobre
 29 gennaio
 5 novembre
@@ -1898,14 +1917,32 @@ Venezuela
 
 Entrata in vigore
 
+1962
+2000 S
+1993 S
+1992 S
+1988
+1953
 1977
 1975
 1982
 
+22 ottobre
+20 dicembre
+1° gennaio
+29 maggio
+29 giugno
+27 aprile
 18 ottobre
 29 gennaio
 5 novembre
 
+1963
+1955
+1993
+1992
+1989
+1955
 1978
 1976
 1983
