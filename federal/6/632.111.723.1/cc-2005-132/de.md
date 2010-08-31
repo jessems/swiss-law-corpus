@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100801-de-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 1. August 2010)
+vom 27. Januar 2005 (Stand am 1. September 2010)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -35,8 +35,8 @@ Ausfuhren nach bestimmten Ländern
 nach den schweizerischen Zollausschlussgebieten werden den Ausfuhren nach
 EU-Mitgliedstaaten gleichgestellt.
 2 Für ausgeführte Waren, die im Rahmen eines bilateralen Abkommens mit der
-
 Schweiz ins Bestimmungsland eingeführt werden, unterliegen die Ausfuhrbeitragsansätze den Bestimmungen des betreffenden Abkommens.
+
 Art. 3
 
 Aufhebung bisherigen Rechts
@@ -81,12 +81,12 @@ Referenzprodukt (Kurzbezeichnung)
 Anteil
 Milchfett
 
-a 
+(a )
 
 Anteil
 Milchprotein
 
-b 
+(b )
 
 ex 0402.1000
 ex 0402.2111/
@@ -122,15 +122,15 @@ Butter (BUT)
 2. Zur Berechnung der Ausfuhrbeitragsansätze gelten folgende Preisunterschiede
 und Inlandbeihilfen:
 
-c 
+(c )
 
-cWelt 
+(cWelt )
 
-d 
+(d )
 
-e EU  c EU  d 
+(e EU = c EU + d )
 
-eWelt  cWelt  d 
+(eWelt = cWelt + d )
 
 Kurzbezeichnung
 
@@ -163,27 +163,64 @@ MMP
 VMP
 BUT
 
-88.50
-195.45
-544.00
+119.20
+213.60
+548.15
 
-83.80
-183.65
-540.35
+117.85
+218.95
+560.20
 
-88.50
-195.45
-544.00
+119.20
+213.60
+548.15
 
-83.80
-183.65
-540.35
+117.85
+218.95
+560.20
 
 EU
 
 0.00
 0.00
 0.00
+
+3. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein kleiner als 1,04
+ist, gelten folgende Ansätze:
+Ausfuhren nach EU-Mitgliedstaaten
+
+Ansatz Milchfett EU =
+
+Ansatz in
+Fr. je 100 kg
+
+MMP
+VMP
+e VMP
+− e MMP
+EU ⋅ b
+EU ⋅ b
+
+aVMP ⋅ b MMP − a MMP ⋅ b VMP
+
+Ansatz Milchprotein EU =
+
+MMP
+VMP
+e VMP
+− e MMP
+EU ⋅ a
+EU ⋅ a
+
+b VMP ⋅ a MMP − b MMP ⋅ a VMP
+
+=
+
+491.20
+
+=
+
+343.50
 
 ?
 
@@ -193,89 +230,53 @@ EU
 2
 
 Bereinigt gemäss Ziff. I der V des EFD vom 13. April 2010 (AS 2010 1499) und vom
-30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3445).
+14. Sept. 2010, in Kraft seit 1. Sept. 2010 (AS 2010 4091).
 SR 632.10 Anhang
-
-632.111.723.1
 
 Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe
 
-3. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein kleiner als 1,04
-ist, gelten folgende Ansätze:
-Ausfuhren nach EU-Mitgliedstaaten
-
-Ansatz Milchfett EU 
-
-Ansatz in
-Fr. je 100 kg
-
-MMP
-VMP
-e VMP
- e MMP
-EU  b
-EU  b
-
-aVMP  b MMP  a MMP  b VMP
-
-Ansatz Milchprotein EU 
-
-MMP
-VMP
-e VMP
- e MMP
-EU  a
-EU  a
-
-b VMP  a MMP  b MMP  a VMP
-
-=
-
-507.90
-
-=
-
-253.60
+632.111.723.1
 
 Andere Ausfuhren6
 
-Ansatz Milchfett Welt 
-
 Ansatz in
 Fr. je 100 kg
-MMP
-MMP
-e VMP
- e Welt
- b VMP
-Welt  b
 
-aVMP  b MMP  a MMP  b VMP
-
-Ansatz Milchprotein Welt 
+Ansatz Milchfett Welt =
 
 MMP
 MMP
 e VMP
- e Welt
- a VMP
-Welt  a
+− e Welt
+⋅ b VMP
+Welt ⋅ b
 
-b VMP  a MMP  b MMP  a VMP
+aVMP ⋅ b MMP − a MMP ⋅ b VMP
+
+Ansatz Milchprotein Welt =
+
+MMP
+MMP
+e VMP
+− e Welt
+⋅ a VMP
+Welt ⋅ a
+
+b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-475.40
+515.90
 
 =
 
-240.20
+339.30
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
 Ausfuhren nach EU-Mitgliedstaaten
 
-Ansatz Milchfett EU 
+Ansatz Milchfett EU =
 
 Ansatz in
 Fr. je 100 kg
@@ -283,35 +284,75 @@ Fr. je 100 kg
 VMP
 BUT
 e BUT
- e VMP
-EU  b
-EU  b
+− e VMP
+EU ⋅ b
+EU ⋅ b
 
-a BUT  b VMP  a VMP  b BUT
+a BUT ⋅ b VMP − a VMP ⋅ b BUT
 
-Ansatz Milchprotein EU 
+Ansatz Milchprotein EU =
 
 VMP
 BUT
 e BUT
- e VMP
-EU  a
-EU  a
+− e VMP
+EU ⋅ a
+EU ⋅ a
 
-b BUT  a VMP  b VMP  a BUT
-
-=
-
-662.30
+b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-93.00
+666.50
+
+=
+
+161.20
+
+Andere Ausfuhren7
+
+Ansatz Milchfett Welt =
+
+Ansatz in
+Fr. je 100 kg
+
+BUT
+BUT
+e Welt
+⋅ b VMP − e VMP
+Welt ⋅ b
+
+a BUT ⋅ b VMP − a VMP ⋅ b BUT
+
+Ansatz Milchprotein Welt =
+
+BUT
+BUT
+e Welt
+⋅ a VMP − e VMP
+Welt ⋅ a
+
+b BUT ⋅ a VMP − b VMP ⋅ a BUT
+
+=
+
+681.10
+
+=
+
+167.40
+
+5. Die berechneten Ausfuhrbeitragsansätze werden um die Inlandbeihilfen reduziert,
+und das Resultat wird um 50 Prozent gekürzt.
+6. Abweichend von den Ziffern 3–5 gelten für die nachstehend genannten Milchgrundstoffe folgende Ansätze, sofern das verarbeitete Landwirtschaftsprodukt einen
+Wassergehalt von mehr als 60 Gewichtsprozent aufweist und nach EU-Mitgliedstaaten ausgeführt wird:
 
 ?
 
 6
+7
 
+Unter Vorbehalt von Art. 2 Abs. 2.
 Unter Vorbehalt von Art. 2 Abs. 2.
 
 3
@@ -320,43 +361,6 @@ Unter Vorbehalt von Art. 2 Abs. 2.
 
 Schweizerischer Zolltarif
 
-Andere Ausfuhren7
-
-Ansatz in
-Fr. je 100 kg
-
-Ansatz Milchfett Welt 
-
-BUT
-BUT
-e Welt
- b VMP  e VMP
-Welt  b
-
-a BUT  b VMP  a VMP  b BUT
-
-Ansatz Milchprotein Welt 
-
-BUT
-BUT
-e Welt
- a VMP  e VMP
-Welt  a
-
-b BUT  a VMP  b VMP  a BUT
-
-=
-
-658.40
-
-=
-
-49.90
-
-5. Die berechneten Ausfuhrbeitragsansätze werden um die Inlandbeihilfen reduziert,
-und das Resultat wird um 50 Prozent gekürzt.
-6. Abweichend von den Ziffern 3–5 gelten für die nachstehend genannten Milchgrundstoffe folgende Ansätze, sofern das verarbeitete Landwirtschaftsprodukt einen
-Wassergehalt von mehr als 60 Gewichtsprozent aufweist und nach EU-Mitgliedstaaten ausgeführt wird:
 Zolltarifnummer
 
 Grundstoffbezeichnung
@@ -401,61 +405,6 @@ ex
 2918
 ex
 3089
-ex
-
-Ansatz in Fr. je 100 kg
-Für Ausfuhren
-nach EU-Mitgliedstaaten
-
-Für Ausfuhren
-nach anderen Ländern
-
-107.57a
-41.47a
-78.36a
-21.61a
-26.50c
-26.50c
-26.50c
-26.50c
-26.50c
-26.50c
-26.50c
-26.50c
-14.40e
-
-107.57a
-41.47a, b
-78.36a
-21.61a
-26.30d
-26.30d
-26.30d
-26.30d
-26.30d
-26.30d
-26.30d
-26.30d
-14.40e
-
-?
-
-7
-
-4
-
-Unter Vorbehalt von Art. 2 Abs. 2.
-
-632.111.723.1
-
-Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe
-
-Zolltarifnummer
-
-Ansatz in Fr. je 100 kg
-Für Ausfuhren
-nach EU-Mitgliedstaaten
-
 1701. 1200
 9999
 1702. 1100/1900
@@ -481,44 +430,69 @@ nach EU-Mitgliedstaaten
 9033
 9034
 9038
-1703. 1010
-1090
-9010
-9099
+ex
 
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
+4
+
+Ansatz in Fr. je 100 kg
+Für Ausfuhren
+nach EU-Mitgliedstaaten
 
 Für Ausfuhren
 nach anderen Ländern
 
+107.57a
+41.47a
+78.36a
+21.61a
+26.50c
+26.50c
+26.50c
+26.50c
+26.50c
+26.50c
+26.50c
+26.50c
+14.40e
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+107.57a
+41.47a, b
+78.36a
+21.61a
+25.60d
+25.60d
+25.60d
+25.60d
+25.60d
+25.60d
+25.60d
+25.60d
+14.40e
 0.00
 0.00
 14.65f, g
@@ -544,6 +518,30 @@ nach anderen Ländern
 0.00
 11.00f
 11.00f
+
+632.111.723.1
+
+Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe
+
+Zolltarifnummer
+
+Ansatz in Fr. je 100 kg
+Für Ausfuhren
+nach EU-Mitgliedstaaten
+
+1703. 1010
+1090
+9010
+9099
+
+0.00
+0.00
+0.00
+0.00
+
+Für Ausfuhren
+nach anderen Ländern
+
 53.55f
 10.50f
 53.55f
