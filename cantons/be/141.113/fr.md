@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.113"
 title: "Verordnung über das Stimmregister"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/128815/fr"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/128820/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22949"
 format: "pdf"
 ---
@@ -174,8 +174,13 @@ le numéro GCP de la Gestion centrale des personnes de l'administration cantonal
 
 h
 
+les données figurant au chiffre 5 de l'annexe 1 de l'ordonnance du 12 mars 2008 sur
+l'harmonisation des registres officiels [RSB 152.051]; [Teneur du 30. 6. 2010]
+
+i
+
 en cas de radiation de l'inscription, la date et le motif de la radiation; en cas d'annotation, la durée
-de celle-ci. [Ancienne lettre g]
+de celle-ci. [Ancienne lettre h]
 
 2 En outre, le conseil communal peut exiger la mention de la profession.
 
@@ -213,8 +218,8 @@ requêtes déposées. Il leur octroie un délai de dix jours pour le dépôt d'u
 3 Avant une votation ou une élection, le délai de réponse peut être réduit de façon appropriée. Il ne doit
 
 toutefois pas être inférieur à trois jours.
-Art. 17
 
+Art. 17
 Décision
 1 Le service chargé de la tenue du registre des électeurs statue sur la requête et donne connaissance de
 
@@ -284,8 +289,8 @@ Bourgeoisies dans les communes mixtes
 En application de la présente ordonnance et par analogie, les communes mixtes établissent une liste de
 leurs ayants droit au vote en matière bourgeoisiale (art. 121 [Teneur du 23. 10. 2002] de la loi sur les
 communes [RSB 170.11]).
-Art. 23
 
+Art. 23
 Communes bourgeoises et corporations bourgeoises
 Les prescriptions de la présente ordonnance sont applicables par analogie à l'établissement et à la tenue
 des registres des électeurs des communes bourgeoises et des corporations bourgeoises.
@@ -323,5 +328,12 @@ ROB 02–80; en vigueur dès le 1. 1. 2003
 12.3.2008 O
 ROB 08–40 (art. 36); O sur l'harmonisation des registres officiels (OReg); en vigueur dès le 1. 6. 2008
 29.10.2008 O
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+30.6.2010 O
+ROB 10–60 (II.); O sur l'harmonisation des registres officiels (OReg); en vigueur dès le 1. 9. 2010
+Dispositions transitoires
+1. Le droit de l'Office de la population et des migrations d'accéder aux caractères des chiffres 1.6.1
+à 1.6.10 de l'annexe 1 de l'OReg ne s'applique qu'à partir du 1er janvier 2011.
+2. Les communes mettent en œuvre l'article 14, lettre h de l'ordonnance concernant le registre des
+électeurs jusqu'au 30 novembre 2011 au plus tard.
