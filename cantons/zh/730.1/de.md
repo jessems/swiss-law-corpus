@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/126962/de"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/126965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
 format: "pdf"
 ---
@@ -16,13 +16,24 @@ Energiegesetz (EnerG)
 Energiegesetz (EnerG)15
 (vom 19. Juni 1983)1
 I. Allgemeines
-§ 1. Dieses Gesetz bezweckt,
+a.
+b.
+c.
+d.
+
+e.
+f.
+
+§ 1.16 Dieses Gesetz bezweckt,
 Zweck
 eine ausreichende, wirtschaftliche und umweltschonende Energieversorgung zu fördern,
-b.12 die Effizienz der Energieanwendung zu fördern,
-c. die einseitige Abhängigkeit von einzelnen Energieträgern zu verhüten oder zu mindern,
-d. die Anwendung erneuerbarer Energien zu fördern.
-a.
+den sparsamen Umgang mit Primärenergien zu fördern, insbesondere mit nichterneuerbaren Energieträgern,
+den Energieverbrauch kontinuierlich zu senken,
+die Effizienz der Energieanwendung zu fördern und im Rahmen
+des kantonalen Zuständigkeitsbereiches bis ins Jahr 2050 den CO2Ausstoss auf 2,2 Tonnen pro Einwohnerin und Einwohner und Jahr
+zu senken,
+die einseitige Abhängigkeit von einzelnen Energieträgern zu verhüten oder zu mindern,
+die Anwendung erneuerbarer Energien zu fördern.
 
 § 2. 1 Kanton15 und Gemeinden können in Körperschaften und EnergieAnstalten des öffentlichen und des privaten Rechts an der Versorgung versorgung 15
 durch Kanton
@@ -37,24 +48,30 @@ Lieferung ab. Der Verkauf zu Tagespreisen ist zulässig, um überschüssige Ener
 tatsächlichen Kosten und die Art des Energiebezugs berücksichtigt.
 
 II. Energieplanung
-§ 4. 1 Die Energieplanung des Kantons15 ist Sache des Regie- 1. Energieplanung des
-rungsrates, der dem Kantonsrat darüber Bericht erstattet.
-Kantons15
-2 Sie ist im Bereich der Energieversorgung und -nutzung Entscheia. Zuständigkeit
-dungsgrundlage für Massnahmen der Raumplanung, Projektierung
-von Anlagen und Förderungsmassnahmen.
-3 Sie dient den Gemeinden als Grundlage für ihre Energieplanung.
-§ 5. Die Gemeinden und die in der Energieversorgung tätigen b. Mitwirkung
-Unternehmen sind zur Mitwirkung an der Energieplanung verpflichtet. Sie sind rechtzeitig anzuhören und liefern, wie die Verbraucher,
-dem Kanton15 die für die Energieplanung erforderlichen Auskünfte.
+§ 4.16 1 Die Energieplanung des Kantons15 ist Sache des Regie- 1. Energierungsrates. Er erstattet darüber alle vier Jahre Bericht. Der Bericht un- planung 15des
+Kantons
+tersteht der Genehmigung durch den Kantonsrat.
 
-1. 7. 10 - 69
+a. Zuständigkeit
+
+1. 10. 10 - 70
 
 1
 
 730.1
 
 Energiegesetz (EnerG)
+
+2 Die Energieplanung ist im Bereich der Energieversorgung und
+-nutzung Entscheidungsgrundlage für Massnahmen der Raumplanung,
+Projektierung von Anlagen und Förderungsmassnahmen.
+3 Sie dient den Gemeinden als Grundlage für ihre Energieplanung.
+
+b. Mitwirkung
+
+§ 5. Die Gemeinden und die in der Energieversorgung tätigen
+Unternehmen sind zur Mitwirkung an der Energieplanung verpflichtet. Sie sind rechtzeitig anzuhören und liefern, wie die Verbraucher,
+dem Kanton15 die für die Energieplanung erforderlichen Auskünfte.
 
 c. Inhalt
 
@@ -85,27 +102,20 @@ Richtlinien
 
 § 8.12 Die kantonale15 und die kommunale Energieplanung enthalten Richtlinien für eine effiziente Energieanwendung, die für Unternehmen gemäss § 2 Abs. 1 verbindlich sind.
 
-III. Besondere Massnahmen
-1. Energiesparmassnahmen
-Installationspflicht
-
-§ 9.10 Neue, zentral beheizte Gebäude mit mindestens fünf
-Wärmebezügern sind mit Geräten zur Erfassung und Regulierung des
-individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
-§ 10.8
-
-Höchstanteil
-an nichterneuerbaren Energien
-
-§ 10 a.9 Neubauten müssen so ausgerüstet werden, dass höchstens 80% des zulässigen Energiebedarfs für Heizung und Warmwasser
-mit nichterneuerbaren Energien gedeckt werden.
-
 2
 
 Energiegesetz (EnerG)
 
 730.1
 
+III. Besondere Massnahmen
+1. Energiesparmassnahmen
+§ 9.10 Neue, zentral beheizte Gebäude mit mindestens fünf InstallationsWärmebezügern sind mit Geräten zur Erfassung und Regulierung des pflicht
+individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
+§ 10.8
+§ 10 a.9 Neubauten müssen so ausgerüstet werden, dass höchs- Höchstanteil
+tens 80% des zulässigen Energiebedarfs für Heizung und Warmwasser an nichterneuerbaren Energien
+mit nichterneuerbaren Energien gedeckt werden.
 § 10 b.6 Der Regierungsrat kann für ortsfeste Elektroheizungen Ergänzung
 mit Wasserverteilsystemen vorschreiben, dass sie innert angemessener von Elektroheizungen
 Frist mit einer Wärmepumpe ergänzt werden.
@@ -126,17 +136,8 @@ dies technisch möglich und wirtschaftlich ist.
 § 13. 1 Die Bewilligung von Heizanlagen mit einer geeigneten Dezentrale
 Leistungsgrösse kann mit der Auflage zur Erstellung einer Wärme- Wärmekraftkopplungskraftkopplungsanlage verbunden werden.
 anlagen
-2 Die Elektrizitätswerke der Gemeinden sind verpflichtet, Elektrizität aus dezentralen Wärmekraftkopplungsanlagen auf ihrem Gebiet
-in einer für das Netz geeigneten Form abzunehmen. Der Preis richtet
-sich nach den Gestehungskosten für gleichwertige elektrische Energie,
-die das Werk zusätzlich anderweitig beschaffen müsste. Für Werke im
-Versorgungsgebiet der Elektrizitätswerke des Kantons Zürich und ihrer Wiederverkäufer gelten die mengenmässigen Einschränkungen
-aus den Verpflichtungen des Kantons15 gegenüber den Nordostschweizerischen Kraftwerken.
-§ 13 a. 1 Grossverbraucher mit einem jährlichen Wärmeverbrauch Grossvon mehr als fünf Gigawattstunden oder einem jährlichen Elektri- verbraucher
-zitätsverbrauch von mehr als einer halben Gigawattstunde können
-durch die Direktion oder auf ihrem Gebiet durch die Städte Zürich
-und Winterthur verpflichtet werden, ihren Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsreduktion zu realisieren.15
-1. 7. 10 - 69
+
+1. 10. 10 - 70
 
 3
 
@@ -144,6 +145,19 @@ und Winterthur verpflichtet werden, ihren Energieverbrauch zu analysieren und zu
 
 Energiegesetz (EnerG)
 
+2 Die Elektrizitätswerke der Gemeinden sind verpflichtet, Elektrizität aus dezentralen Wärmekraftkopplungsanlagen auf ihrem Gebiet
+in einer für das Netz geeigneten Form abzunehmen. Der Preis richtet
+sich nach den Gestehungskosten für gleichwertige elektrische Energie,
+die das Werk zusätzlich anderweitig beschaffen müsste. Für Werke im
+Versorgungsgebiet der Elektrizitätswerke des Kantons Zürich und ihrer Wiederverkäufer gelten die mengenmässigen Einschränkungen
+aus den Verpflichtungen des Kantons15 gegenüber den Nordostschweizerischen Kraftwerken.
+
+Grossverbraucher
+
+§ 13 a. 1 Grossverbraucher mit einem jährlichen Wärmeverbrauch
+von mehr als fünf Gigawattstunden oder einem jährlichen Elektrizitätsverbrauch von mehr als einer halben Gigawattstunde können
+durch die Direktion oder auf ihrem Gebiet durch die Städte Zürich
+und Winterthur verpflichtet werden, ihren Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsreduktion zu realisieren.15
 2 Absatz 1 ist nicht anwendbar für Grossverbraucher, die sich verpflichten, individuell oder in einer Gruppe vom Regierungsrat vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten. Überdies kann sie der Regierungsrat von der Einhaltung näher zu
 bezeichnender energietechnischer Vorschriften entbinden.
 
@@ -165,6 +179,13 @@ Kanton15
 zur rationellen Energienutzung und zur Nutzung von Abwärme und
 erneuerbaren Energien, die Ausarbeitung von Unterlagen für die
 Energieversorgung sowie die Information und die berufliche Weiterbildung auf den Gebieten der Energieversorgung und -nutzung fördern.
+
+4
+
+Energiegesetz (EnerG)
+
+730.1
+
 2 Der Kantonsrat bewilligt einen Rahmenkredit, aus dem der Regierungsrat oder die Direktion Subventionen gewähren kann15
 1. bis zur Hälfte der beitragsberechtigten Ausgaben
 a. an die Energieplanung der Gemeinden nach ihrer finanziellen
@@ -176,12 +197,6 @@ Energien;
 Weiterbildung auf dem Gebiet der Energieversorgung und -nutzung erfüllen;
 3. bis höchstens 400 Franken pro einsparbare oder nutzbare Jahresmegawattstunde an Massnahmen zur rationellen Energienutzung
 sowie zur Nutzung von Abwärme und erneuerbaren Energien.
-
-4
-
-Energiegesetz (EnerG)
-
-730.1
 
 IV. Schlussbestimmungen
 § 17. 1 Der Regierungsrat regelt durch Verordnung die Durch- Vollzug
@@ -199,7 +214,15 @@ geändert: . . .4
 § 20. 1 Dieses Gesetz untersteht der Volksabstimmung.
 2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens5.
 
+1. 10. 10 - 70
+
 Inkrafttreten
+
+5
+
+730.1
+
+Energiegesetz (EnerG)
 
 Übergangsbestimmungen10
 1.11
@@ -219,19 +242,7 @@ LS 700.1.
 5 In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
 6 Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996
 (OS 53, 302).
-2
-
-1. 7. 10 - 69
-
-5
-
-730.1
-
-7
-
-Energiegesetz (EnerG)
-
-Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996
+7 Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996
 (OS 53, 302).
 8 Aufgehoben durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober
 1997 (OS 54, 120).
@@ -250,5 +261,8 @@ des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 15 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
+16 Fassung gemäss G vom 31. August 2009 (OS 65, 460; ABl 2008, 758). In Kraft
+seit 1. September 2010.
+2
 
 6
