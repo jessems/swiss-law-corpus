@@ -1,232 +1,150 @@
 ---
 jurisdiction: "FR"
 number: "413.1.11"
-title: "Reglement zum Gesetz vom 22. November 1985 über die Schul- und Berufsberatung"
+title: "Reglement über die Berufs-, Studien- und Laufbahnberatung"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26911/fr"
+version: "2010-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.1.11/versions/5177/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5843"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.1.11
-Règlement
-du 19 juin 1990
 
-d’exécution de la loi du 22 novembre 1985 sur l’orientation
-scolaire et professionnelle
+Règlement sur l'orientation professionnelle, universitaire et de carrière
 
-Le Conseil d’Etat du canton de Fribourg
-Vu la loi du 22 novembre 1985 sur l’orientation scolaire et professionnelle
-(en abrégé : LOSP) ;
-Sur la proposition de la Direction de l’instruction publique et des affaires
-culturelles,
+du 11.05.2010 (version entrée en vigueur le 01.09.2010)
 
-Arrête :
-CHAPITRE PREMIER
-Dispositions générales
-Art. 1
-Consultants (art. 1 à 3 LOS)
-L’orientation scolaire et professionnelle (ci-après : l’orientation) est au
-service de toute personne résidant dans le canton de Fribourg ou y suivant
-une formation.
-Art. 2
-Information générale (art. 4 LOS)
-1 L’information générale a pour but la préparation au choix scolaire et
-professionnel, au moyen notamment de séances d’information et de
-sensibilisation en classe et en dehors du temps de classe, de réunions de
-parents, de visites, de stages préprofessionnels et de mise à disposition de
-documentation.
-2 Dans les écoles, elle est dispensée par des conseillers en orientation ou
-par des maîtres formés à cet effet.
-Art. 3
-Consultations (art. 4 LOS)
-1 Les consultations se font à la demande des personnes concernées ou de
-leurs représentants légaux. Les conseillers en orientation veillent toutefois
-1
+Le Conseil d'Etat du canton de Fribourg
 
-Orientation scolaire et professionnelle – R
+Vu la loi du 14 mars 2007 sur l'orientation professionnelle, universitaire et de carrière;
 
-413.1.11
+Sur la proposition de la Direction de l'instruction publique, de la culture et du sport,
 
-à ce que les jeunes gens se préoccupent de leur choix scolaire et
-professionnel.
-2 Par des entretiens et des examens spécifiques à l’orientation, les
-consultations visent à permettre aux personnes intéressées de choisir en
-toute connaissance de cause une orientation correspondant à leurs aptitudes
-et à leurs goûts.
-3 Au besoin, les consultations peuvent également comprendre l’aide à la
-réalisation du choix effectué.
-4 Les personnes qui le souhaitent peuvent également adresser leur demande
-de consultation à un autre centre d’orientation que celui de leur région.
-Pour les jeunes gens en âge de scolarité obligatoire, cette démarche est
-toutefois soumise à l’autorisation préalable du Service.
-Art. 4
-Orientation continue (art. 4 LOS)
-1 L’orientation continue des adolescents est assurée par des séances
-d’information générale, organisées tout au long de leur scolarité au cycle
-d’orientation.
-2 Elle est également favorisée par des consultations et par une
-collaboration adéquate entre le conseiller en orientation, les représentants
-légaux des adolescents, les maîtres et le directeur d’école.
-CHAPITRE II
-Organisation et fonctionnement
-Art. 4a
+Arrête:
 
-Service de l’orientation professionnelle et de la formation des
-adultes
-1. En général
-Le service chargé de l’orientation scolaire et professionnelle au sens de
-l’article 6 LOSP est le Service de l’orientation professionnelle et de la
-formation des adultes (en abrégé : le Service).
-Art. 5
-2. Coordination et surveillance (art. 7 LOSP)
-L’activité de coordination et de surveillance du Service s’exerce
-notamment dans les domaines suivants :
-a) information générale et consultations ;
-b) collaboration avec les représentants légaux des jeunes gens ;
-c) collaboration avec les institutions de formation scolaire et
-professionnelle ;
-2
+# 1 Dispositions générales
 
-Orientation scolaire et professionnelle – R
+###### Art. 1 Objet
 
-413.1.11
+<sup>1</sup> Le présent règlement fixe les modalités d'application de la loi sur l'orientation professionnelle, universitaire et de carrière.
 
-d) collaboration entre les centres d’orientation.
-Art. 6
-3. Centre de documentation (art. 7 LOSP)
-1 Le centre de documentation du Service est géré par un documentaliste.
-2 Le centre a les attributions suivantes :
-a) il est responsable de la documentation du Service ;
-b) il élabore la documentation d’intérêt cantonal ;
-c) il assure la mise à jour des informations et de la documentation scolaire
-et professionnelle ;
-d) il diffuse les informations et la documentation à l’intention des centres
-d’orientation et des consultants ;
-e) il collabore avec les services de documentation des autres cantons.
-Art. 7
-4. Autres attributions (art. 7 LOSP)
-1 Le Service peut exercer des tâches d’orientation en faveur de personnes
-qui projettent de s’établir dans le canton de Fribourg ou d’autres groupes
-spécifiques de consultants.
-2 En collaboration avec le Service de la formation professionnelle, il met à
-la disposition des centres d’orientation les données nécessaires concernant
-la recherche des places d’apprentissage.
-3 Sur le plan cantonal, il coordonne les contacts avec les milieux
-économiques.
-Art. 8
-Centre d’orientation universitaire (art. 8 LOSP)
-1 Le centre d’orientation universitaire est chargé de l’orientation des élèves
-du degré secondaire supérieur qui se destinent aux études supérieures ou
-qui choisissent une autre voie de formation. Il est également à la
-disposition des étudiants de l’université.
-2 Il tient à la disposition des consultants la documentation relative aux
-études supérieures ainsi que des documents d’information professionnelle.
-3 Il peut se voir confier par le Service d’autres tâches d’information
-générale et de consultation.
-Art. 9
+###### Art. 2 Consultations
 
-Centres régionaux (art. 9 et 10 LOSP)
-1. Organisation
-Il y a au moins un centre régional par cercle scolaire du cycle
-d’orientation.
+<sup>1</sup> L'orientation professionnelle, universitaire et de carrière (ci-après: l'orientation) est au service de toute personne résidant dans le canton de Fribourg ou y suivant une formation. Des personnes d'autres cantons peuvent bénéficier de prestations sur la base d'un accord de réciprocité avec leur canton de domicile portant sur l'accès et/ou la gratuité des prestations.
 
-3
+<sup>2</sup> Les consultations se font à la demande des personnes concernées. Les conseillers et conseillères en orientation veillent toutefois à ce que les élèves se préoccupent de leur choix professionnel et les incitent à entreprendre les démarches nécessaires.
 
-Orientation scolaire et professionnelle – R
+###### Art. 3 Prestations payantes
 
-413.1.11
+<sup>1</sup> Les prestations payantes comprennent notamment les bilans de compétences réalisés dans le cadre de la procédure de reconnaissance et de validation des acquis ainsi que le travail accompli dans le cadre d'un mandat ou d'une convention de prestation.
 
-Art. 10
-2. Fonctionnement
-1 Les centres régionaux exercent leurs activités dans l’intérêt des
-consultants et le respect des directives relatives au mode de collaboration
-entre l’orientation scolaire et professionnelle et les écoles.
-2 Les consultations pour les personnes libérées de la scolarité obligatoire et
-les adultes se déroulent selon des formes et des méthodes adaptées à leur
-situation.
-Art. 11
+###### Art. 4 Qualité
 
-Conseillers en orientation
-1. Formation requise (art. 11 LOS)
-Les candidats à un poste de conseiller en orientation doivent être au
-bénéfice d’une formation reconnue au sens de l’article 6 de l’ordonnance
-fédérale du 7 novembre 1979 sur la formation professionnelle.
-Art. 12
-2. Devoirs généraux (art. 12 LOS)
-1 La Direction de l’instruction publique, de la culture et du sport (ci-après :
-la Direction) établit le cahier des charges des conseillers en orientation.
-2 Les conseillers en orientation organisent l’information générale dispensée
-sous leur responsabilité, de concert avec le directeur d’école ; ils
-collaborent étroitement avec les maîtres auxquels des tâches d’information
-générale sont confiées.
-3 Ils se tiennent informés de l’évolution des voies de formation et veillent à
-perfectionner leurs connaissances du monde du travail en général et leurs
-compétences personnelles dans le domaine de la consultation.
-Art. 13
-3. Devoirs particuliers (art. 13 LOS)
-1 Les conseillers en orientation exercent leur activité en tant que personne
-de confiance du consultant.
-2 Toutefois, ils n’ont aucun pouvoir de décision en matière de choix
-scolaire et professionnel.
-3 Le Service peut confier aux conseillers en orientation des tâches
-particulières.
-Art. 14
+<sup>1</sup> L'orientation met en place une démarche régulière d'analyse de la qualité de ses prestations.
 
-Perfectionnement (art. 14 LOS)
-1. Perfectionnement obligatoire
-1 La Direction décide du caractère obligatoire des journées et des cours de
-perfectionnement organisés par le Service, sous sa responsabilité ou avec
-sa collaboration.
+###### Art. 5 Préparation au premier choix professionnel
 
-4
+<sup>1</sup> La préparation au premier choix professionnel se fait notamment au moyen de séances d'information et de sensibilisation en classe, de réunions de parents, de visites, de stages d'information professionnelle et de fourniture de documentation. Elle suit un processus continu durant le cycle d'orientation.
 
-Orientation scolaire et professionnelle – R
+<sup>2</sup> Dans les écoles, elle est dispensée par des conseillers et conseillères en orientation ou par des enseignants et enseignantes formés à cet effet.
 
-413.1.11
+<sup>3</sup> Les parents sont les premiers responsables de l'orientation professionnelle de leur enfant. Leur implication dans le processus du choix est encouragée.
 
-2 Sont notamment considérés comme obligatoires les journées d’études et
+###### Art. 6 Places d'apprentissage
 
-les séminaires organisés par l’Office.
-Art. 15
-2. Perfectionnement facultatif
-1 Les journées et cours de perfectionnement, qui sont organisés sans la
-participation du Service, sont facultatifs ; toutefois, les conseillers en
-orientation accomplissent au moins trois journées de perfectionnement par
-année parmi les possibilités offertes par les organes de l’orientation
-scolaire et professionnelle sur le plan intercantonal.
-2 L’inscription aux journées et cours de perfectionnement facultatifs est
-soumise à l’autorisation de la Direction.
-Art. 16
-3. Compétence et organisation
-1 La Direction peut déléguer au Service ses compétences en matière de
-cours de perfectionnement.
-2 Les cours et les journées de perfectionnement auxquels participent les
-conseillers en orientation comptent comme temps de travail.
-CHAPITRE III
-Financement
-Art. 17
-Frais des centres régionaux (art. 16 LOSP)
-Les centres régionaux remettent au Service à titre d’information le budget
-et le décompte de leurs frais supportés par les communes.
-CHAPITRE IV
-Dispositions finales
-Art. 18
-Abrogation (art. 17 LOS)
-Les articles 5 à 8 du règlement du 19 décembre 1972 d’exécution de la loi
-du 4 février 1969 d’application de la loi fédérale du 20 septembre 1963 sur
-la formation professionnelle sont abrogés.
-Art. 19
-Entrée en vigueur (art. 18 LOS)
-1 Ce règlement entre en vigueur le 1er juillet 1990.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-imprimé en livrets.
+<sup>1</sup> En collaboration avec le Service de la formation professionnelle, le Service de l'orientation professionnelle et de la formation des adultes (ci-après: le Service) assure la gestion de l'offre des places d'apprentissage, en particulier par le biais d'un site Internet y relatif.
 
-5
+# 2 Organisation et fonctionnement
 
-Orientation scolaire et professionnelle – R
+###### Art. 7 Service de l'orientation professionnelle et de la formation des adultes
 
-413.1.11
+<sup>1</sup> Outre celles qui sont prévues par la loi, le Service exerce les attributions suivantes:
 
-6
+- a) il établit une planification annuelle de ses activités;
+- b) en collaboration avec les conseillers et conseillères en orientation, il définit les méthodes, instruments et programmes utilisés pour assurer les prestations de l'orientation;
+- c) il coordonne, sur le plan cantonal, les contacts avec les milieux économiques;
+- d) il est responsable de l'organisation de la formation continue obligatoire du personnel;
+- e) dans le cadre de la production documentaire, il élabore la documentation d'intérêt cantonal, collabore à la production documentaire intercantonale, assure la mise à jour du site Internet du Service et coopère au site national.
+
+<sup>2</sup> Il peut confier aux conseillers et conseillères en orientation des tâches particulières.
+
+###### Art. 8 Centres régionaux d'information et d'orientation
+
+<sup>1</sup> Les élèves s'adressent en priorité au centre d'information et d'orientation de leur région.
+
+<sup>2</sup> Une attention particulière est vouée aux élèves en grande difficulté scolaire.
+
+<sup>3</sup> L'orientation des élèves en situation de handicap se fait en collaboration avec les services compétents.
+
+<sup>4</sup> Le mode de collaboration avec les écoles du cycle d'orientation fait l'objet de directives de la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction).
+
+###### Art. 9 Centre d'orientation universitaire
+
+<sup>1</sup> Le centre d'orientation universitaire est chargé de l'orientation des élèves du degré secondaire supérieur. Il est également à la disposition des étudiants et étudiantes des hautes écoles ainsi que des adultes intéressés par les formations du domaine tertiaire.
+
+<sup>2</sup> Il collabore avec les écoles du degré secondaire supérieur et celles du tertiaire.
+
+###### Art. 10 Centre d'information et d'orientation pour les adultes
+
+<sup>1</sup> Le centre d'information et d'orientation pour les adultes est spécialisé dans le conseil et l'information aux adultes.
+
+<sup>2</sup> Il met à leur disposition une documentation spécifique en matière de formation, de perfectionnement et de réinsertion.
+
+<sup>3</sup> Il utilise des outils de conseil adaptés aux adultes.
+
+###### Art. 11 Collaborateurs et collaboratrices
+
+<sup>1</sup> Le temps de travail des conseillers et conseillères en orientation travaillant dans les écoles est adapté aux besoins spécifiques du Service.
+
+<sup>2</sup> Les conseillers et conseillères en orientation travaillant dans les écoles peuvent démissionner en respectant un délai de résiliation de trois mois. La démission est présentée pour la fin d'une année scolaire ou la fin d'un semestre. Elle peut être présentée pour un autre terme en cas de justes motifs ou si les parties en conviennent.
+
+<sup>3</sup> Les collaborateurs et collaboratrices peuvent être affectés sur un autre lieu de travail en fonction de l'évolution des besoins d'orientation de la population.
+
+<sup>4</sup> La Direction est compétente pour décider de la reconnaissance de formations des conseillers et conseillères en orientation lors de leur engagement.
+
+###### Art. 12 Tâches particulières
+
+<sup>1</sup> Les collaborateurs et collaboratrices participent aux groupes de travail et aux mandats définis sur les plans cantonal et intercantonal.
+
+<sup>2</sup> Ils participent aux manifestations d'information organisées à l'intention du public, notamment aux soirées de parents.
+
+<sup>3</sup> Ils transmettent au Service les informations et statistiques demandées.
+
+<sup>4</sup> Ils établissent une planification annuelle de leurs activités.
+
+# 3 Financement
+
+###### Art. 13 Frais des centres régionaux
+
+<sup>1</sup> Les centres régionaux d'information et d'orientation remettent au Service, à titre d'information, le budget et le décompte de leurs frais supportés par les communes.
+
+# 4 Dispositions finales
+
+###### Art. 14 Abrogation
+
+<sup>1</sup> Le règlement du 19 juin 1990 d'exécution de la loi du 22 novembre 1985 sur l'orientation scolaire et professionnelle (RSF 413.1.11) est abrogé.
+
+###### Art. 15 Modification
+
+<sup>1</sup> Le règlement du 6 juillet 2004 relatif au personnel enseignant de la Direction de l'instruction publique, de la culture et du sport (RPens) (RSF 415.0.11) est modifié comme il suit:
+
+...
+
+###### Art. 16 Entrée en vigueur
+
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> septembre 2010.
+
+2010_057
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 11.05.2010 | Acte | acte de base | 01.09.2010 | 2010_057 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 11.05.2010 | 01.09.2010 | 2010_057 |
