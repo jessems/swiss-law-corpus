@@ -3,417 +3,314 @@ jurisdiction: "SO"
 number: "712.14"
 title: "Verordnung über den Abwasser- und Altlastenfonds"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/79143/de"
+version: "2010-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/712.14/versions/3728/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15929"
-format: "pdf"
+format: "lexwork"
 ---
 
 712.14
-Verordnung über den Abwasser- und
-Altlastenfonds
-KRB vom 8. September 1999
+
+Verordnung über den Abwasser- und Altlastenfonds
+
+Vom 08.09.1999 (Stand 01.09.2010)
 
 Der Kantonsrat von Solothurn
-sexies
-des Gesetzes über die Rechte am Wasser vom
-gestützt auf § 38
-1
-27. September 1959 )
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
-10. August 1999
+
+gestützt auf § 38<sup>sexies</sup> des Gesetzes über die Rechte am Wasser vom 27. September 1959[^1]
+
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 10. August 1999\*
+
 beschliesst:
 
-I. Allgemeines
-§ 1.
-Geltungsbereich
-Die Verordnung regelt die beitragsberechtigten Projekte, die Parameter
-der Abgabepflicht, die Höhe der Abgabe sowie die Grundzüge der Gebührenüberwälzung im Bereich des Abwasser- und Altlastenfonds.
-§ 2.
-Gesuchseingabe
-1
-Beiträge werden nur auf Gesuch hin gewährt.
-2
-Die Beitragsgesuche haben alle für die Überprüfung der gesetzlichen und
-technischen Voraussetzungen erforderlichen Angaben und Unterlagen zu
-enthalten. Dem zuständigen Amt ist Einsicht in die Akten und den Zutritt
-an Ort und Stelle zu gewähren.
-3
-Beitragsgesuche sind beim zuständigen Amt einzureichen und werden
-vom Regierungsrat behandelt.
-4
-Beitragsgesuche für umfangreiche Vorhaben können etappenweise behandelt werden.
-§ 3.
-Aufgaben und Befugnisse
-1
-Der Regierungsrat hat folgende Aufgaben und Befugnisse:
-a) Entscheid über Beitragsgesuch;
-b) Beitragszusicherung für die Bearbeitung der durch Abfälle belasteten
-Standorte;
-c) Entscheid über Erleichterungen nach § 11;
-d) Abweisung von Projekten und Projektänderungen;
-e) Verweigerung von Bewilligungen zum vorzeitigen Baubeginn von
-Abwasseranlagen oder vorzeitigen Beginn der Bearbeitung von belasteten Standorten.
-________________
-1
+# 1. Allgemeines
 
-)
+###### § 1 Geltungsbereich
 
-BGS 712.11.
+<sup>1</sup> Die Verordnung regelt die beitragsberechtigten Projekte, die Parameter der Abgabepflicht, die Höhe der Abgabe sowie die Grundzüge der Gebührenüberwälzung im Bereich des Abwasser- und Altlastenfonds.
 
-1
+###### § 2 Gesuchseingabe
 
-712.14
-2
+<sup>1</sup> Beiträge werden nur auf Gesuch hin gewährt.
 
-Das zuständige Departement:
-a) genehmigt die Projekte und Projektänderungen;
-b) erteilt die Bewilligungen zum vorzeitigen Baubeginn von Abwasseranlagen oder vorzeitigen Beginn der Bearbeitung von belasteten
-Standorten.
-3
-Die zuständigen Ämter haben insbesondere folgende Aufgaben und
-Befugnisse:
-a) Erlass von Weisungen und Richtlinien über den Inhalt der Gesuche;
-b) Erlass von technischen Richtlinien;
-c) Begleitung und Abnahme der beitragsberechtigten Projekte;
-d) Genehmigung der Abrechnungen;
-e) Einforderung der Beiträge in den Abwasser- und Altlastenfonds.
-§ 4.
-Fonds
-1
-Die Beiträge gemäss dieser Verordnung werden aus dem Abwasser- und
-dem Altlastenfonds geleistet.
-2
-Die Fonds sind im Finanzplan, im Budget und in der Staatsrechnung aufzuführen.
-§ 5.
-Beitragsempfänger
-1
-Beitragsempfänger für Mittel aus dem Abwasserfonds können alle öffentlich- und privatrechtlichen Trägerschaften sein, die Aufgaben im öffentlichen Interesse auf dem Gebiet der Abwasserbeseitigung erfüllen.
-2
-Beitragsempfänger für Mittel aus dem Altlastenfonds können alle öffentlich- und privatrechtlichen Trägerschaften sein, die belastete Standorte im Sinne des Gesetzes zu bearbeiten haben.
-3
-Beitragsempfänger für Mittel aus dem Abwasser- und Altlastenfonds
-quinquies
-nach § 38
-Absätze 3 und 4 des Gesetzes über die Rechte am Wasser
-können alle öffentlich- und privatrechtlichen Trägerschaften sein, die
-Aufgaben im öffentlichen Interesse auf dem Gebiete der Abwasser- und
-Abfallbeseitigung erfüllen.
-§ 6.
-Prioritätenordnung
-Das zuständige Amt erstellt für die eingereichten oder zu erwartenden
-Beitragsgesuche eine Prioritätenordnung über die Verwendung der verfügbaren Mittel unter Berücksichtigung der Dringlichkeit, Wichtigkeit und
-Wirkung im Hinblick auf Gewässer- und Umweltschutz, nach der die Gesuche zu behandeln sind.
-2
-Für die Bearbeitung von belasteten Standorten werden dazu die Einträge
-im Kataster berücksichtigt.
-3
-quinquies
-Projekte gemäss § 38
-Absätze 3 und 4 des Gesetzes über die Rechte
-am Wasser erhalten nur ausnahmsweise Beiträge.
-1
+<sup>2</sup> Die Beitragsgesuche haben alle für die Überprüfung der gesetzlichen und technischen Voraussetzungen erforderlichen Angaben und Unterlagen zu enthalten. Dem zuständigen Amt ist Einsicht in die Akten und den Zutritt an Ort und Stelle zu gewähren.
 
-§ 7.
-Vorzeitige Ausführung der Arbeiten
-Wird vor der Beitragszusicherung oder ohne Bewilligung zum vorzeitigen
-Beginn mit dem Bau von Abwasseranlagen oder der Bearbeitung von
-belasteten Standorten begonnen, werden keine Beiträge ausgerichtet.
+<sup>3</sup> Beitragsgesuche sind beim zuständigen Amt einzureichen und werden vom Regierungsrat behandelt.
 
-2
+<sup>4</sup> Beitragsgesuche für umfangreiche Vorhaben können etappenweise behandelt werden.
 
-712.14
-§ 8.
-Auszahlung
-Die Beiträge werden im Rahmen der verfügbaren Fondsmittel und entsprechend dem Fortschritt in angemessenen Abschlagszahlungen ausbezahlt.
-2
-Das zuständige Amt belegt die Abschlagszahlungen mit einem angemessenen Rückbehalt, der in der Regel erst mit der Genehmigung der Schlussabrechnung freigegeben wird.
-3
-Die Schlusszahlung erfolgt aufgrund der genehmigten Schlussabrechnung gemäss den Richtlinien des zuständigen Amtes.
-1
+###### § 3 Aufgaben und Befugnisse
 
-§ 9.
-Verfall
-1
-Beitragszusicherungen verfallen, sofern mit den Arbeiten nicht innerhalb
-von vier Jahren seit der Zusicherung begonnen wird.
-2
-Die Zahlung verfällt, sofern die Schlussabrechnung nicht innerhalb von
-zwei Jahren seit der Inbetriebnahme der Abwasseranlage oder der abgeschlossenen Bearbeitung des belasteten Standortes eingereicht wird.
-3
-Bei Vorliegen besonderer Umstände kann das zuständige Amt eine angemessene Fristverlängerung gewähren.
-§ 10. Rückforderung
-1
-Zu Unrecht bezogene Beiträge werden durch das zuständige Amt zurückgefordert. Die Rückforderung erfolgt auch, wenn eine Anlage oder
-Einrichtung ihrem Zweck entfremdet wird oder die Beitragsbedingungen
-und –auflagen nicht eingehalten wurden.
-2
-Die Rückforderungsansprüche verjähren nach Ablauf eines Jahres, nachdem das zuständige Amt davon Kenntnis erhalten hat, in jedem Fall aber
-nach Ablauf von zehn Jahren seit der Entstehung des Anspruchs.
-§ 11. Erleichterung für Abgaben an den Abwasser- und Altlastenfonds
-Der Regierungsrat kann Betrieben, deren Belastung durch die Abgabe an
-den Abwasser- und Altlastenfonds zusammen im Jahr mehr als 600 Franken pro Beschäftigten beträgt, bis zu 90 % der diesen Betrag übersteigenden Kosten zurückerstatten.
+<sup>1</sup> Der Regierungsrat hat folgende Aufgaben und Befugnisse:
 
-II. Abwasserbeseitigung
-§ 12. Allgemeine Verwendung der Beiträge
-1
-Die Mittel des Abwasserfonds werden verwendet für Beiträge an:
-a) die Ersterstellung von Anlagen und Einrichtungen zur weitergehenden
-Behandlung der Abwässer bei zentralen Abwasserreinigungsanlagen,
-namentlich zur Nitrifikation, Denitrifikation oder Filtration;
-b) Kanalisationen, die anstelle von Anlagen und Einrichtungen nach
-Buchstabe a erstellt werden;
-c) die Ersterstellung von Anlagen und Einrichtungen zur weitergehenden
-Behandlung von Klärschlamm, namentlich zur Trocknung;
-d) die Beratung für landwirtschaftliche Klärschlammverwertung;
+- a) Entscheid über Beitragsgesuch;
+- b) Beitragszusicherung für die Bearbeitung der durch Abfälle belasteten Standorte;
+- c) Entscheid über Erleichterungen nach § 11;
+- d) Abweisung von Projekten und Projektänderungen;
+- e) Verweigerung von Bewilligungen zum vorzeitigen Baubeginn von Abwasseranlagen oder vorzeitigen Beginn der Bearbeitung von belasteten Standorten.
 
-3
+<sup>2</sup> Das zuständige Departement:
 
-712.14
-e) die Erstellung der kommunalen und regionalen generellen Entwässerungsplanung, wenn die Gesuche vor dem 1. November 2002 eingereicht werden.
-2
-Wenn bis 31. Dezember 2001 mit dem Bau begonnen wird, werden Beiträge geleistet an:
-a) die Ersterstellung von Anlagen zur Entwässerung und Hygienisierung
-des Klärschlamms;
-b) die Ersterstellung von Regenwasserbehandlungsanlagen wie Regenbecken oder Fangkanäle.
-3
-An Abwasseranlagen werden zudem nur Beiträge gewährt, wenn ihr
-Einzugsgebiet mindestens 30 ständige Einwohner oder eine Siedlung von
-mindestens fünf ständig bewohnten Gebäuden umfasst.
-§ 13.
+- a) genehmigt die Projekte und Projektänderungen;
+- b) erteilt die Bewilligungen zum vorzeitigen Baubeginn von Abwasseranlagen oder vorzeitigen Beginn der Bearbeitung von belasteten Standorten.
+- c)\* fordert die Beiträge in den Abwasser- und den Altlastenfonds ein.
 
-Verwendung der Beiträge für Erneuerungen und
-Standardmassnahmen
-1
-An die Erneuerung von Abwasseranlagen und –einrichtungen sowie an
-die Ersterstellung von Standardmassnahmen in der Abwasserbehandlung
-von mechanischen und biologischen Abwasserbehandlungen und Phosphatfällung werden Beiträge ausgerichtet, wenn aufgrund des generellen
-Entwässerungsplanes durch den Beitragsempfänger der Nachweis erbracht
-wird, dass die gesamten jährlichen, über die Lebensdauer der Anlagen
-gemittelten, Werterhaltungskosten einer Gemeinde mehr als 200 Franken
-pro Einwohnergleichwert betragen.
-2
-Die Einwohnergleichwerte werden aus dem Durchschnitt der mittleren
-biologischen Belastung (Basiswert 50 g BSB5 pro Einwohnergleichwert und
-Tag) und der mittleren hydraulischen Belastung (Basiswert 500 l pro Einwohnergleichwert und Tag) bestimmt.
-§ 14. Beitragssätze
-Die Beitragssätze für Beiträge aus dem Abwasserfonds betragen für:
-a) Erneuerungen von Abwasseranlagen und -einrichtungen, Standardmassnahmen der Abwasserbehandlung sowie Regenwasserbehandlungsanlagen 25%;
-b) Düngerberatung gemäss Ziffer 242 und 243 Anhang 4.5 der Verord1
-nung über umweltgefährdende Stoffe ) sowie die Erhebung und Analyse von Bodenproben im Zusammenhang mit der landwirtschaftlichen
-Klärschlammverwertung 100%;
-c) übrige Massnahmen 35%.
-§ 15. Höhe der Abgabe
-quater
-Die Abgabe nach § 38
-Buchstabe a des Gesetzes über die Rechte am
-Wasser vom 27. September 1959 beträgt:
-3
-a) fünf Rappen pro m gereinigtes Abwasser;
-b) einen Franken pro kg chemischem Sauerstoffbedarf (CSB) im Auslauf;
-c) vier Franken pro kg Ammoniumstickstoff (NH4-N) im Auslauf;
-d) einen Franken pro kg Nitratstickstoff (NO3-N) im Auslauf;
-e) 30 Franken pro kg Gesamt-Phosphor im Auslauf;
-1
+<sup>3</sup> Das zuständige Amt hat insbesondere folgende Aufgaben und Befugnisse:\*
 
-________________
-1
+- a) Erlass von Weisungen und Richtlinien über den Inhalt der Gesuche;
+- b) Erlass von technischen Richtlinien;
+- c) Begleitung und Abnahme der beitragsberechtigten Projekte;
+- d) Genehmigung der Abrechnungen;
+- e)\* …
 
-)
+###### § 4 Fonds
 
-4
+<sup>1</sup> Die Beiträge gemäss dieser Verordnung werden aus dem Abwasser- und dem Altlastenfonds geleistet.
 
-SR 814.013.
+<sup>2</sup> Die Fonds sind im Finanzplan, im Budget und in der Staatsrechnung aufzuführen.
 
-712.14
-2
+###### § 5\* …
 
-Die Abgabe wird gesamthaft um 25% erhöht, wenn das gereinigte Abwasser die Anforderungen an die Ableitung von verschmutztem Abwasser
-1
-gemäss Gewässerschutzverordnung ) bis 31. Dezember 2003 nicht einhält.
+###### § 6\* Prioritätenordnung
 
-§ 16. Abwasserbeseitigung in ausserkantonalen Anlagen
-Wird Abwasser in ausserkantonalen Abwasserreinigungsanlagen gereinigt, können die Gemeinden mit den Anlagenbetreibern vereinbaren, dass
-diese die Abgabe direkt entrichten.
-2
-Die Vereinbarungen sind dem zuständigen Amt zur Genehmigung einzureichen.
-1
+<sup>1</sup> Das zuständige Amt erstellt eine Prioritätenordnung über die Verwendung der verfügbaren Mittel unter Berücksichtigung der Dringlichkeit, Wichtigkeit und Wirkung im Hinblick auf den Gewässer- und den Umweltschutz.
 
-§ 17. Anschlüsse von ausserkantonalen Gemeinden
-Bei Abwasserreinigungsanlagen mit Anschlüssen von ausserkantonalen
-Gemeinden wird eine Abgabereduktion gemäss Kostenverteiler des Betreibers der Abwasserreinigungsanlage vorgenommen.
-§ 18. Ermittlung von Restverschmutzung und Abwassermenge
-1
-Die Abgabepflichtigen ermitteln Restverschmutzung und Menge des
-gereinigten Abwassers.
-2
-Können Restverschmutzung oder Abwassermenge nicht ermittelt werden, werden sie aufgrund der Messwerte der entsprechenden Periode des
-Vorjahres ermittelt oder aufgrund der Anzahl Einwohner und Einwohnergleichwerte im Kanalisationsbereich geschätzt.
-3
-War die Restverschmutzung infolge von Umbauten oder Sanierungen von
-Abwasserreinigungsanlagen vorübergehend erhöht, wird auf die Messwerte der entsprechenden Periode des Vorjahres abgestellt, wenn:
-a) der Nachweis erbracht wird, dass der Umbau oder die Sanierung im
-Sinne des Gewässerschutzes erfolgte, zeitlich eng begrenzt war und die
-Restverschmutzung soweit als möglich reduziert wurde und
-b) das zuständige Departement das Projekt genehmigt hat.
-4
-Die Abgabepflichtigen teilen dem zuständigen Amt monatlich, jeweils bis
-Ende des folgenden Monats die ermittelte Restverschmutzung und Abwassermenge bzw. die für deren Schätzung nötigen Daten mit.
-5
-Das zuständige Amt führt Kontrollmessungen durch und korrigiert bei
-Bedarf die durch die Abgabepflichtigen mitgeteilten Messwerte.
-6
-Bei der Berechnung der frachtabhängigen Abwasserabgaben und der
-Erhebung der Tageswerte auf Kläranlagen müssen die Richtlinien des
-zuständigen Amtes eingehalten werden.
-§ 19. Bezug
-1
-Das zuständige Amt stellt die Abgabe jährlich aufgrund der ermittelten
-oder geschätzten Restverschmutzung und Abwassermenge des Vorjahres
-in Rechnung. Die Abgabe wird in zwei Raten erhoben.
-2
-Die Abgabepflichtigen stellen dem zuständigen Amt alle nötigen Unterlagen und Beweismittel zur Verfügung, die zur Überprüfung der Angaben
-erforderlich sind. Das zuständige Amt ist berechtigt, Kontrollen durchzuführen.
-________________
-1
+###### § 7\* Vorzeitige Ausführung der Arbeiten
 
-)
+<sup>1</sup> Wird vor der Beitragszusicherung oder ohne Bewilligung zum vorzeitigen Beginn mit dem Bau von Abwasseranlagen oder mit der technischen Bearbeitung von belasteten Standorten begonnen, werden keine Beiträge ausgerichtet.
 
-SR 814.201.
+###### § 8 Auszahlung
 
-5
+<sup>1</sup> Die Beiträge werden im Rahmen der verfügbaren Fondsmittel und entsprechend dem Fortschritt in angemessenen Abschlagszahlungen ausbezahlt.
 
-712.14
-§ 20. Gebührenüberwälzung
-Für die Abgaben müssen die Gemeinden von den Verursachern nach den
-bis
-Grundsätzen gemäss § 35 des Gesetzes über die Rechte am Wasser vom
-27. September 1959 Gebühren erheben.
+<sup>2</sup> Das zuständige Amt belegt die Abschlagszahlungen mit einem angemessenen Rückbehalt, der in der Regel erst mit der Genehmigung der Schlussabrechnung freigegeben wird.
 
-III. Bearbeitung und Sanierung von belasteten
-Standorten
-§ 21. Verwendung der Beiträge
-1
-Beiträge an die Bearbeitung und Sanierung von belasteten Standorten
-quinqies
-werden nach § 38
-Absatz 2 des Gesetzes über die Rechte am Wasser
-gewährt.
-2
-Beiträge werden nur geleistet, wenn die Bearbeitung der belasteten
-Standorte den Vorschriften der Altlasten-Verordnung entspricht.
-3
-Ist der Kanton verpflichtet, die Bearbeitung und Sanierung von belasteten Standorten selber vorzunehmen, so kann aus dem Altlastenfonds ein
-Vorschuss geleistet werden. Der Vorschuss richtet sich nach der mutmasslichen Beitragshöhe nach § 22 hiernach.
-§ 22. Beitragshöhe
-Die Beitragssätze für Beiträge aus dem Altlastenfonds betragen für:
-a) Kosten, welche der Kanton übernehmen muss, weil sie nicht dem Inhaber übertragen werden können oder dieser zahlungsunfähig ist, 100 %
-quinqies
-(§ 38
-Absatz 2 Buchstabe a des Gesetzes über die Rechte am Wasser);
-b) Kosten, welche der Kanton übernehmen muss, weil der Verursacher
-quinqies
-nicht ermittelt werden kann oder zahlungsunfähig ist, 100 % (§ 38
-Absatz 2 Buchstabe b des Gesetzes über die Rechte am Wasser);
-c) Detailuntersuchung, Ausarbeitung eines Sanierungsprojektes, Sanierungen und Überwachung von Deponien und anderen belasteten
-Standorten, auf welchen zu wesentlichen Teilen Siedlungsabfälle abgelagert worden sind und bei denen sich ein Sanierungsbedarf aus diequinqies
-sen Ablagerungen ergibt, 35 % (§ 38
-Absatz 2 Buchstabe b des Gesetzes über die Rechte am Wasser).
-§ 23. Abgabepflicht
-1
-quater
-Der Abgabe nach § 38
-des Gesetzes über die Rechte am Wasser unterliegen mit Ausnahme des Klärschlamms sämtliche Abfälle, die in Kehrichtverbrennungsanlagen angeliefert werden.
-2
-Als Kehrichtverbrennungsanlagen gelten Anlagen, in welchen vorwiegend Siedlungsabfälle verbrannt werden.
-3
-Abfälle auf Reaktordeponien sind abgabepflichtig. Ausgenommen sind
-Verbrennungsrückstände aus abgabepflichtigen Kehrichtverbrennungsanlagen.
+<sup>3</sup> Die Schlusszahlung erfolgt aufgrund der genehmigten Schlussabrechnung gemäss den Richtlinien des zuständigen Amtes.
 
-6
+###### § 9 Verfall
 
-712.14
-§ 24. Abfallentsorgung in ausserkantonalen Anlagen
-Werden Abfälle in ausserkantonalen Anlagen entsorgt, können die Gemeinden mit den Anlagenbetreibern vereinbaren, dass diese die Abgabe
-direkt entrichten.
-2
-Die Vereinbarungen sind dem zuständigen Amt zur Genehmigung einzureichen.
-1
+<sup>1</sup> Beitragszusicherungen verfallen, sofern mit den Arbeiten nicht innerhalb von vier Jahren seit der Zusicherung begonnen wird.
 
-§ 25. Entsorgung ausserkantonaler Abfälle
-Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über
-Abfalllieferungen über die Kantonsgrenze hinaus treffen, insbesondere
-quater
-Abfälle von der Abgabe nach § 38
-des Gesetzes über die Rechte am
-Wasser insoweit befreien, als sie bereits im Kanton, in welchem sie behandelt werden, einer Abgabe unterliegen.
-1
+<sup>2</sup> Die Zahlung verfällt, sofern die Schlussabrechnung nicht innerhalb von zwei Jahren seit der Inbetriebnahme der Abwasseranlage oder der abgeschlossenen Bearbeitung des belasteten Standortes eingereicht wird.
 
-§ 26. ) Abgabehöhe
-1
-Die Abgabe beträgt für Kehrichtverbrennungsanlagen 15 Franken pro
-Tonne angelieferter Abfälle und für Reaktordeponien 5 Franken pro Tonne angelieferter Abfälle.
-2
-Verändern sich die Rahmenbedingungen wesentlich, insbesondere durch
-Erhöhung oder Reduktion der eidgenössischen Abgaben oder durch massgebliche Änderung der Abgabenhöhe in den Nachbarkantonen, kann der
-Regierungsrat eine Anpassung der Abgabe innerhalb des Rahmens von 5
-bis 25 Franken beschliessen.
-§ 27. Statistiken und Abrechnung
-1
-Die abgabepflichtigen Anlagenbetreiber und Gemeinden stellen dem
-zuständigen Amt jeweils per Ende Januar jedes Jahres die Statistik über
-die Abfallmengen des vergangenen Jahres resp. nach einer Deponievermessung das berechnete eingelagerte Deponievolumen seit der letzten
-Deponievermessung zu.
-2
-Das zuständige Amt stellt die Abgabe im Voraus halbjährlich aufgrund
-der zu erwartenden Abfallmengen in Rechnung.
-3
-Die Schlussabrechnung erfolgt jährlich:
-a) bei den Kehrichtverbrennungsanlagen aufgrund des tatsächlichen
-angelieferten Gewichts am Jahresende;
-b) bei den Reaktordeponien aufgrund des tatsächlich eingelagerten Gewichts am Jahresende oder aufgrund des eingelagerten Deponievolu3
-mens in m (fest) anhand der regelmässig durchgeführten Deponie3
-vermessung. Der Umrechnungsfaktor von m (fest) in Tonnen wird
-jährlich aufgrund der eingelagerten Abfälle vom zuständigen Amt
-festgelegt. Dabei wird die Abgabe gemäss § 23 Absatz 3 reduziert.
-4
-Die Abgabepflichtigen stellen dem zuständigen Amt alle nötigen Unterlagen und Beweismittel zur Verfügung, die zur Überprüfung der Angaben
-erforderlich sind. Das zuständige Amt ist berechtigt, Kontrollen durchzuführen.
+<sup>3</sup> Bei Vorliegen besonderer Umstände kann das zuständige Amt eine angemessene Fristverlängerung gewähren.
 
-________________
-1
+###### § 10\* Rückforderung
 
-)
+<sup>1</sup> Zu Unrecht bezogene Beiträge werden durch das Departement zurückgefordert. Die Rückforderung erfolgt auch, wenn eine Anlage oder Einrichtung ihrem Zweck entfremdet wird oder die Beitragsbedingungen und -auflagen nicht eingehalten wurden.
 
-§ 26 Fassung vom 6. Mai 2002.
+<sup>2</sup> Die Rückforderungsansprüche verjähren nach Ablauf eines Jahres, nachdem das Departement davon Kenntnis erhalten hat, in jedem Fall aber nach Ablauf von zehn Jahren seit der Entstehung des Anspruchs.
 
-7
+###### § 11\* Erleichterung für die Abgabe an den Altlastenfonds
 
-712.14
-§ 28. Gebührenüberwälzung
-Für die Abgaben müssen die Gemeinden von den Verursachern nach den
-ter
-Grundsätzen gemäss § 35 des Gesetzes über die Rechte am Wasser vom
-27. September 1959 und § 30 der kantonalen Verordnung über die Abfäl1
-le ) Gebühren erheben.
+<sup>1</sup> Der Regierungsrat kann Betrieben, deren Belastung durch die Abgabe an den Altlastenfonds im Jahr mehr als 600 Franken pro Beschäftigten beträgt, bis zu 90% der diesen Betrag übersteigenden Abgabe zurückerstatten.
 
-IV. Schlussbestimmungen
-§ 29. Inkrafttreten
-2
-Diese Verordnung tritt auf den 1. Januar 2000 in Kraft. )
+# 2. Abwasserfonds\*
+
+###### § 12\* Verwendung der Fondsmittel im Allgemeinen
+
+<sup>1</sup> Die Mittel des Abwasserfonds werden verwendet für Beiträge an die Planung und den Bau von:
+
+- a) Anlagen und Einrichtungen zur weitergehenden Behandlung der Abwässer bei zentralen Abwasserreinigungsanlagen, namentlich zur Nitrifikation, Denitrifikation, Filtration, Ozonierung oder anderweitigen Elimination von Mikroverunreinigungen;
+- b) Kanalisationen, die anstelle von Anlagen oder Einrichtungen nach Buchstabe a erstellt werden;
+- c) Anlagen und Einrichtungen zur weitergehenden Behandlung von Klärschlamm, namentlich zur Trocknung.
+
+<sup>2</sup> …\*
+
+<sup>3</sup> Beiträge nach Absatz 1 werden nur gewährt, wenn das Einzugsgebiet mindestens 30 ständige Einwohner oder eine Siedlung von mindestens fünf ständig bewohnten Gebäuden umfasst.
+
+###### § 13\* Beiträge an Ausbauten und Erneuerungen
+
+<sup>1</sup> An den Ausbau und die Erneuerung von öffentlichen Abwasseranlagen und -einrichtungen werden Beiträge ausgerichtet, wenn aufgrund des generellen Entwässerungsplanes durch den Beitragsempfänger der Nachweis erbracht wird, dass die gesamten jährlichen, über die Lebensdauer der Anlagen gemittelten Werterhaltungskosten einer Gemeinde mehr als 200 Franken pro Einwohnerwert betragen.
+
+<sup>2</sup> Die Einwohnerwerte werden aus dem Durchschnitt der mittleren biologischen Belastung (Basiswert 50 g BSB_5 pro Einwohnerwert und Tag) und der mittleren hydraulischen Belastung (Basiswert 500 l pro Einwohnerwert und Tag) bestimmt.
+
+###### § 13<sup>bis</sup>\* Beiträge an ausserordentliche Massnahmen im Kanalnetz
+
+<sup>1</sup> An die Kosten von Anpassungen des öffentlichen Kanalnetzes, welche nötig werden im Zusammenhang mit wasserbaulichen Massnahmen zum Schutz gegen Hochwasser, können Beiträge ausgerichtet werden, wenn sie insgesamt mehr als 20% der Kosten der Massnahmen des Hochwasserschutzes ausmachen oder aber über 100'000 Franken betragen.
+
+###### § 14\* Beitragssätze
+
+<sup>1</sup> Die Beitragssätze für Beiträge aus dem Abwasserfonds betragen für:
+
+- a) den Ausbau und die Erneuerung von öffentlichen Abwasseranlagen und -einrichtungen (§ 13) 25%;
+- b)\* …
+- c) übrige Massnahmen 35%.
+
+###### § 15\* …
+
+###### § 16\* …
+
+###### § 17\* …
+
+###### § 18\* …
+
+###### § 19\* …
+
+###### § 20\* …
+
+# 3. Altlastenfonds\*
+
+###### § 21 Verwendung der Fondsmittel\*
+
+<sup>1</sup> Beiträge aus dem Altlastenfonds an die Bearbeitung und Sanierung von belasteten Standorten werden nach § 141 des Gesetzes über Wasser, Boden und Abfall (GWBA) vom 4. März 2009[^2] gewährt.\*
+
+<sup>2</sup> Beiträge werden nur geleistet, wenn die Bearbeitung der belasteten Standorte den Vorschriften der Altlasten-Verordnung entspricht.
+
+<sup>3</sup> Ist der Kanton verpflichtet, die Bearbeitung und Sanierung von belasteten Standorten selber vorzunehmen, so kann aus dem Altlastenfonds ein Vorschuss geleistet werden. Der Vorschuss richtet sich nach der mutmasslichen Beitragshöhe nach § 22 hiernach.
+
+###### § 22\* Beitragshöhe
+
+<sup>1</sup> Die Beitragssätze für Beiträge aus dem Altlastenfonds betragen für:
+
+- a) Kosten, welche der Kanton übernehmen muss, weil der Inhaber zahlungsunfähig ist, 100% (§ 141 Bst. a GWBA);
+- b) Kosten, welche der Kanton übernehmen muss, weil der Verursacher nicht ermittelt werden kann oder zahlungsunfähig ist, 100% (§ 141 Bst. a GWBA);
+- c) Kosten der Voruntersuchung, Detailuntersuchung, Ausarbeitung eines Sanierungsprojektes, Sanierungen und Überwachung von belasteten Standorten, auf welchen zu wesentlichen Teilen Siedlungsabfälle abgelagert worden sind und bei denen sich ein Sanierungsbedarf aus diesen Ablagerungen ergibt, 35% (§ 141 Bst. b GWBA);
+- d) Kosten, welche der Kanton gemäss Artikel 32d Absatz 5 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^3] tragen muss, 100% (§ 141 Bst. c GWBA).
+
+###### § 23 Abgabepflicht
+
+<sup>1</sup> …\*
+
+<sup>2</sup> Als Kehrichtverbrennungsanlagen im Sinne des Gesetzes gelten Anlagen, in welchen vorwiegend Siedlungsabfälle verbrannt werden.\*
+
+<sup>3</sup> Abfälle auf Reaktordeponien sind abgabepflichtig. Ausgenommen sind Verbrennungsrückstände aus abgabepflichtigen Kehrichtverbrennungsanlagen.
+
+###### § 24 Abfallentsorgung in ausserkantonalen Anlagen
+
+<sup>1</sup> Werden Abfälle in ausserkantonalen Anlagen entsorgt, können die Gemeinden mit den Anlagenbetreibern vereinbaren, dass diese die Abgabe direkt entrichten.
+
+<sup>2</sup> Die Vereinbarungen sind dem zuständigen Amt zur Genehmigung einzureichen.
+
+###### § 25\* Entsorgung ausserkantonaler Abfälle
+
+<sup>1</sup> Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über Abfalllieferungen über die Kantonsgrenze hinaus treffen, insbesondere Abfälle von der Abgabe befreien, wenn diese bereits im Herkunftskanton einer Abgabe unterliegen.
+
+<sup>2</sup> Der Regierungsrat kann auf die Erhebung der Abgabe auf ausserkantonalen Abfällen ganz oder teilweise verzichten, wenn sich die Wettbewerbsbedingungen der abgabenpflichtigen Abfallanlagen durch die Abgabenerhebung massgeblich verschlechtern würden.
+
+###### § 26\* Abgabehöhe
+
+<sup>1</sup> Die Abgabe beträgt für Kehrichtverbrennungsanlagen 15 Franken pro Tonne angelieferter Abfälle und für Reaktordeponien 5 Franken pro Tonne angelieferter Abfälle.
+
+<sup>2</sup> Verändern sich die Rahmenbedingungen wesentlich, insbesondere durch Erhöhung oder Reduktion der eidgenössischen Abgaben oder durch massgebliche Änderung der Abgabenhöhe in den Nachbarkantonen, kann der Regierungsrat eine Anpassung der Abgabe innerhalb des Rahmens von 5 bis 25 Franken beschliessen.
+
+###### § 27 Statistiken und Abrechnung
+
+<sup>1</sup> Die abgabepflichtigen Anlagenbetreiber und Gemeinden stellen dem zuständigen Amt jeweils per Ende Januar jedes Jahres die Statistik über die Abfallmengen des vergangenen Jahres zu.\*
+
+<sup>2</sup> Das zuständige Amt stellt die Abgabe im Voraus halbjährlich aufgrund der zu erwartenden Abfallmengen in Rechnung.
+
+<sup>3</sup> Die Schlussabrechnung erfolgt jährlich:\*
+
+- a) bei den Kehrichtverbrennungsanlagen aufgrund des tatsächlich angelieferten Gewichts am Jahresende;
+- b) bei den Reaktordeponien aufgrund des tatsächlich eingelagerten Gewichts am Jahresende.
+
+<sup>4</sup> Die Abgabepflichtigen stellen dem zuständigen Amt alle nötigen Unterlagen und Beweismittel zur Verfügung, die zur Überprüfung der Angaben erforderlich sind. Das zuständige Amt ist berechtigt, Kontrollen durchzuführen.
+
+###### § 28\* …
+
+# 4. Übergangs- und Schlussbestimmungen\*
+
+###### § 29 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2000 in Kraft.
+
+###### § 30\* Anwendbarkeit der Änderungen vom 17. März 2010
+
+<sup>1</sup> Die vom Kantonsrat am 17. März 2010 beschlossenen Änderungen sind grundsätzlich auf alle bei ihrem Inkrafttreten bestehenden Rechtsverhältnisse und hängigen Verfahren anwendbar.
+
+<sup>2</sup> Bei Inkrafttreten der Änderungen noch nicht geleistete Abgaben in den Abwasserfonds betreffend die Jahre 2009 und früher werden nach bisherigem Recht (§§ 11 und 15 - 20) erhoben.
+
+<sup>3</sup> Bei Inkrafttreten der Änderungen bereits rechtskräftig zugesicherte, aber noch nicht ausgerichtete Beiträge bleiben unberührt.
+
 Die Referendumsfrist ist am 23. Dezember 1999 unbenutzt abgelaufen.
+
 Publiziert im Amtsblatt vom 7. Januar 2000.
 
-________________
-1
+GS 94, 901
 
-)
-)
+# \* Änderungstabelle - Nach Beschluss
 
-2
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 08.09.1999 | 01.01.2000 | Erlass | Erstfassung | GS 94, 901 |
+| 06.05.2003 | 01.01.2001 | § 26 | totalrevidiert | - |
+| 17.03.2010 | 01.09.2010 | Ingress | geändert | - |
+| 17.03.2010 | 01.09.2010 | § 3 Abs. 2, c) | eingefügt | - |
+| 17.03.2010 | 01.09.2010 | § 3 Abs. 3 | geändert | - |
+| 17.03.2010 | 01.09.2010 | § 3 Abs. 3, e) | aufgehoben | - |
+| 17.03.2010 | 01.09.2010 | § 5 | aufgehoben | - |
+| 17.03.2010 | 01.09.2010 | § 6 | totalrevidiert | - |
+| 17.03.2010 | 01.09.2010 | § 7 | totalrevidiert | - |
+| 17.03.2010 | 01.09.2010 | § 10 | totalrevidiert | - |
+| 17.03.2010 | 01.09.2010 | § 11 | totalrevidiert | - |
+| 17.03.2010 | 01.09.2010 | Titel 2. | geändert | - |
+| 17.03.2010 | 01.09.2010 | § 12 | totalrevidiert | - |
+| 17.03.2010 | 01.09.2010 | § 12 Abs. 2 | aufgehoben | - |
+| 17.03.2010 | 01.09.2010 | § 13 | totalrevidiert | - |
+| 17.03.2010 | 01.09.2010 | § 13<sup>bis</sup> | eingefügt | - |
+| 17.03.2010 | 01.09.2010 | § 14 | totalrevidiert | - |
+| 17.03.2010 | 01.09.2010 | § 14 Abs. 1, b) | aufgehoben | - |
+| 17.03.2010 | 01.09.2010 | § 15 | aufgehoben | - |
+| 17.03.2010 | 01.09.2010 | § 16 | aufgehoben | - |
+| 17.03.2010 | 01.09.2010 | § 17 | aufgehoben | - |
+| 17.03.2010 | 01.09.2010 | § 18 | aufgehoben | - |
+| 17.03.2010 | 01.09.2010 | § 19 | aufgehoben | - |
+| 17.03.2010 | 01.09.2010 | § 20 | aufgehoben | - |
+| 17.03.2010 | 01.09.2010 | Titel 3. | geändert | - |
+| 17.03.2010 | 01.09.2010 | § 21 | Sachüberschrift geändert | - |
+| 17.03.2010 | 01.09.2010 | § 21 Abs. 1 | geändert | - |
+| 17.03.2010 | 01.09.2010 | § 22 | totalrevidiert | - |
+| 17.03.2010 | 01.09.2010 | § 23 Abs. 1 | aufgehoben | - |
+| 17.03.2010 | 01.09.2010 | § 23 Abs. 2 | geändert | - |
+| 17.03.2010 | 01.09.2010 | § 25 | totalrevidiert | - |
+| 17.03.2010 | 01.09.2010 | § 27 Abs. 1 | geändert | - |
+| 17.03.2010 | 01.09.2010 | § 27 Abs. 3 | geändert | - |
+| 17.03.2010 | 01.09.2010 | § 28 | aufgehoben | - |
+| 17.03.2010 | 01.09.2010 | Titel 4. | geändert | - |
+| 17.03.2010 | 01.09.2010 | § 30 | eingefügt | - |
 
-8
+# \* Änderungstabelle - Nach Artikel
 
-BGS 812.52.
-Inkfrafttreten der Änderungen vom:
-- 6. Mai 2003 am 1. Januar 2001.
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.09.1999 | 01.01.2000 | Erstfassung | GS 94, 901 |
+| Ingress | 17.03.2010 | 01.09.2010 | geändert | - |
+| § 3 Abs. 2, c) | 17.03.2010 | 01.09.2010 | eingefügt | - |
+| § 3 Abs. 3 | 17.03.2010 | 01.09.2010 | geändert | - |
+| § 3 Abs. 3, e) | 17.03.2010 | 01.09.2010 | aufgehoben | - |
+| § 5 | 17.03.2010 | 01.09.2010 | aufgehoben | - |
+| § 6 | 17.03.2010 | 01.09.2010 | totalrevidiert | - |
+| § 7 | 17.03.2010 | 01.09.2010 | totalrevidiert | - |
+| § 10 | 17.03.2010 | 01.09.2010 | totalrevidiert | - |
+| § 11 | 17.03.2010 | 01.09.2010 | totalrevidiert | - |
+| Titel 2. | 17.03.2010 | 01.09.2010 | geändert | - |
+| § 12 | 17.03.2010 | 01.09.2010 | totalrevidiert | - |
+| § 12 Abs. 2 | 17.03.2010 | 01.09.2010 | aufgehoben | - |
+| § 13 | 17.03.2010 | 01.09.2010 | totalrevidiert | - |
+| § 13<sup>bis</sup> | 17.03.2010 | 01.09.2010 | eingefügt | - |
+| § 14 | 17.03.2010 | 01.09.2010 | totalrevidiert | - |
+| § 14 Abs. 1, b) | 17.03.2010 | 01.09.2010 | aufgehoben | - |
+| § 15 | 17.03.2010 | 01.09.2010 | aufgehoben | - |
+| § 16 | 17.03.2010 | 01.09.2010 | aufgehoben | - |
+| § 17 | 17.03.2010 | 01.09.2010 | aufgehoben | - |
+| § 18 | 17.03.2010 | 01.09.2010 | aufgehoben | - |
+| § 19 | 17.03.2010 | 01.09.2010 | aufgehoben | - |
+| § 20 | 17.03.2010 | 01.09.2010 | aufgehoben | - |
+| Titel 3. | 17.03.2010 | 01.09.2010 | geändert | - |
+| § 21 | 17.03.2010 | 01.09.2010 | Sachüberschrift geändert | - |
+| § 21 Abs. 1 | 17.03.2010 | 01.09.2010 | geändert | - |
+| § 22 | 17.03.2010 | 01.09.2010 | totalrevidiert | - |
+| § 23 Abs. 1 | 17.03.2010 | 01.09.2010 | aufgehoben | - |
+| § 23 Abs. 2 | 17.03.2010 | 01.09.2010 | geändert | - |
+| § 25 | 17.03.2010 | 01.09.2010 | totalrevidiert | - |
+| § 26 | 06.05.2003 | 01.01.2001 | totalrevidiert | - |
+| § 27 Abs. 1 | 17.03.2010 | 01.09.2010 | geändert | - |
+| § 27 Abs. 3 | 17.03.2010 | 01.09.2010 | geändert | - |
+| § 28 | 17.03.2010 | 01.09.2010 | aufgehoben | - |
+| Titel 4. | 17.03.2010 | 01.09.2010 | geändert | - |
+| § 30 | 17.03.2010 | 01.09.2010 | eingefügt | - |
+
+[^1]: Heute: §§ 127 Absatz 1 und 142 Absatz 1 des Gesetzes über Wasser, Boden und Abfall (GWBA) vom 4. März 2009 (BGS 712.15).
+[^2]: BGS 712.15.
+[^3]: SR 814.01.
