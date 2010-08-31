@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/176278/fr"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/176279/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -290,7 +290,7 @@ l’emploi et des affaires extérieures).(56)
 5 Qu'il y ait ou non obligation de construire un abri de protection civile au sens de la législation fédérale, les
 
 plans des sous-sols ou, si la construction n'en comporte pas, ceux du rez-de-chaussée joints à la demande
-doivent porter le visa d'approbation accordé par le service de la sécurité civile(104).(101)
+doivent porter le visa d'approbation accordé par le service de la sécurité civile(105).(101)
 6 Pour les constructions destinées au logement des travailleurs saisonniers, une série complète des
 
 documents et plans énumérés à l’alinéa 2 doit porter le visa d’approbation accordé par le service du logement
@@ -632,11 +632,9 @@ Art. 32 Plaque de contrôle
 1 Si le département accorde l’autorisation, sa délivrance peut s’accompagner de la remise d’une plaque de
 contrôle portant le numéro de l’autorisation.
 2 La plaque de contrôle doit être apposée sur le chantier dès son ouverture et jusqu’à l’achèvement des
-
 travaux, de manière à être nettement visible de la voie publique ou de l’accès principal au chantier.
-3 La plaque de contrôle doit être restituée à l’achèvement des travaux, soit lors de la délivrance du permis
+3 La plaque de contrôle doit être restituée à l'achèvement des travaux.(104)
 
-d’habiter, d’occuper ou d’exploiter.
 4 Si les travaux n’ont pas été entrepris, la plaque de contrôle doit être restituée au plus tard à l’échéance du
 
 délai de validité de l’autorisation.
@@ -651,8 +649,14 @@ une formule ad hoc.
 protection civile, les documents requis par la sécurité civile doivent lui être adressés, conformément à l'article
 27 du règlement d'exécution de la loi d'application des dispositions fédérales en matière de protection civile, du
 26 août 2009.(102)
+
 3 Avant l’ouverture d’un chantier ayant pour objet la démolition d’une construction, un certificat de
+
 dératisation établi par une maison spécialisée doit être adressé au département.(7)
+4 Au moins 30 jours avant l'ouverture d'un chantier ayant pour objet une nouvelle construction ou l'extension
+d'un bâtiment existant, un dossier énergétique complet, incluant le formulaire relatif à la performance
+énergétique de cette dernière et ses annexes, est remis au département chargé de l'énergie pour
+validation.(103)
 
 Art. 33A(39) Commencement des travaux
 1 Le commencement des travaux, au sens de l’article 4 de la loi, implique l’ouverture effective du chantier et la
@@ -678,10 +682,10 @@ L’avis des travaux de canalisations doit parvenir au département avant le rac
 au(x) collecteur(s) et le remblayage de celles-ci.
 Art. 36 Pose de citerne
 L’avis des travaux d’étanchéité du local et de la citerne doit parvenir au département 8 jours avant le début de
+
 ceux-ci.
 
 Section 4A(51) Cadastre technique du sous-sol
-
 Art. 36A(51) Report au cadastre technique du sous-sol
 Lorsque la réalisation d’une construction ou de tout autre ouvrage entraîne une occupation permanente du
 sous-sol par des objets tels qu’ancrages, parois moulées, pieux de fondation, conduites, etc., le bénéficiaire de
@@ -690,28 +694,43 @@ spéciale, délivrée par l’administration, dûment complétée, accompagnée 
 à l’exécution. Ces documents comportent toutes indications utiles, renseignant sur la nature, la fonction, la
 situation en plan et dans l’espace de ces objets.
 
-Section 5(21) Permis d’occuper
-Art. 37 Demandes du permis d’occuper
-1 Les demandes de permis d’habiter, d’occuper ou d’exploiter doivent être adressées au département sur
+Section 5(104) Entrée en occupation
+Art. 37(104) Attestations de conformité
+1 L’attestation prévue par l’article 7, alinéas 1 et 2, de la loi doit être adressée au département sur formule
 
-formule délivrée par celui-ci.
-2 Pour les bâtiments neufs ou les bâtiments transformés qui ont subi une modification dans leur surface, un
-bulletin avec plan de cadastration doit être joint à la demande.
+délivrée par celui-ci.
+2 Le département peut accepter des attestations partielles pour des parties de constructions ou d’installations
 
-Art. 38 Permis d’occuper
-1 Le permis d’habiter, d’occuper ou d’exploiter n’est délivré que :
+achevées.
+3 Les constructions ou installations ouvertes au public, mais qui n’atteignent pas les seuils fixés à l’article 38 du
+présent règlement, sont soumises à la procédure de l’article 7, alinéa 1, de la loi.
 
-a) si les locaux satisfont aux conditions prévues par les lois et règlements;
-b) si la construction est conforme aux plans approuvés et aux conditions fixées dans l’autorisation de
+Art. 38(104) Permis d’occuper ou d’utiliser
+1 Sont notamment considérés comme constructions ou installations ouvertes à un large public, au sens de
+l’article 7, alinéa 4, de la loi :
+a) les établissements publics, tels que cafés, restaurants, musées, salles de spectacle et de
+divertissement publics, pouvant accueillir 100 personnes ou plus;
+b) les administrations publiques, écoles publiques ou privées, lieux de culte, installations sportives,
+pouvant accueillir 100 personnes ou plus;
+c) les hôpitaux, cliniques, établissements médico-sociaux, de 20 lits et plus;
+d) les crèches, jardins d'enfants et garderies pouvant accueillir 20 enfants ou plus;
+e) les hôtels de 30 lits et plus;
+f) les commerces ou centres commerciaux de 1200 m2 et plus;
+
+g) les parkings publics couverts ou en sous-sol de 4000 m2 et plus.
+2 La demande de permis d’occuper ou d’utiliser doit être adressée par écrit au département.
+3 Le permis d’occuper ou d’utiliser n’est délivré que si :
+
+a) les locaux satisfont aux conditions prévues par les lois et règlements;
+b) la construction est conforme aux plans approuvés et aux conditions fixées dans l’autorisation de
 construire;
-c) si les travaux extérieurs et intérieurs de la construction sont achevés et suffisamment secs pour
-sauvegarder la sécurité et la santé des occupants.
+c) les travaux extérieurs et intérieurs de la construction sont achevés.
 
-2 Le département peut exiger la présentation des plans des travaux exécutés.
+4 Le département peut exiger la présentation d’un dossier de plans conformes à l’exécution.
 
-Art. 39 Permis provisoire
-Le département peut accorder à titre provisoire un permis d’habiter, d’occuper ou d’exploiter les constructions
-qui ne sont que partiellement terminées lorsqu’il n’en peut résulter aucun danger ni inconvénient grave pour les
+Art. 39(104) Permis provisoire
+Le département peut accorder à titre provisoire un permis d'occuper ou d’utiliser les constructions qui ne sont
+que partiellement terminées lorsqu'il ne peut en résulter aucun danger ni inconvénient grave pour les
 occupants.
 
 Chapitre III Alignements
@@ -746,6 +765,7 @@ lisières de l'aire forestière (art. 11) sont réservées.(81)
 
 Chapitre IV Règlements spéciaux
 Art. 43 Installations et engins de levage
+
 Les installations et engins de levage ne doivent pas dépasser les cotes d’altitude fixées par le plan n° 20158
 délimitant les zones de sécurité de l’aéroport.
 Art. 44(17) Constructions à proximité de l’hôpital cantonal
@@ -763,7 +783,6 @@ ne peuvent être tolérés au voisinage des établissements hospitaliers.
 Art. 45(56)
 
 Chapitre V Dispositions applicables dans toutes les zones
-
 Section 1 Dispositions extérieures et de sécurité
 Art. 46(39) Champ d’application
 En application des articles 120 et 121 de la loi, le département peut exiger, si les conditions de sécurité ou de
@@ -827,6 +846,7 @@ Les dispositions sur les gardes-corps sont régies par la norme 358, édition 19
 Ingénieurs et Architectes (SIA).
 Art. 50A(31) Garde-corps provisoires
 Afin de faciliter l’installation de garde-corps en bordure de vide lors des travaux d’entretien des toits plats, un
+
 système de fixation permanente et efficace doit être noyé dans la dalle de béton.
 Art. 50B(31) Ancrage des échafaudages
 1 Les constructions doivent être conçues de manière à permettre l’ancrage des échafaudages.
@@ -842,9 +862,7 @@ Art. 52 Escaliers
 et de 1,2 m pour les autres bâtiments. Des dérogations peuvent être accordées par le département s'il s'agit
 d'équiper une construction ancienne, au sens de l'article 12 de la loi, d'un ascenseur ou d'un montecharge.(88)
 
-2 Toute porte parallèle au nez de la première marche d’un escalier doit être distante de 1 m au moins de celle-
-
-ci. Aucune porte ne doit être à plus de 30 m d’une sortie donnant sur l’extérieur ou de l’escalier le plus proche
+2 Toute porte parallèle au nez de la première marche d’un escalier doit être distante de 1 m au moins de celleci. Aucune porte ne doit être à plus de 30 m d’une sortie donnant sur l’extérieur ou de l’escalier le plus proche
 aboutissant à l’extérieur.(74)
 
 3 La pente d’un escalier ne peut excéder 35°.(74)
@@ -909,6 +927,7 @@ Section 3 Antennes
 Art. 57 Types des nouvelles antennes
 Les nouveaux collecteurs d’ondes (antennes extérieures) doivent être conformes à l’un des types agréés par
 le département, du point de vue de la sécurité publique et de l’esthétique. Ils doivent grouper sur un seul
+
 support la réception des ondes radio, UKW et télévision.
 Art. 58 Antennes existantes
 1 Les antennes existantes qui ne sont pas conformes à l’un des types agréés doivent être modifiées ou
@@ -985,8 +1004,8 @@ installations de chauffage et de production d’eau chaude doivent avoir une cap
 annuels.(17)
 
 2 Le rapport est de 3 litres par mètre cube; il est réduit à 2,5 litres par mètre cube si le combustible ne sert
-qu’au chauffage.
 
+qu’au chauffage.
 Art. 72 Dépôts de combustible
 1 Dans les constructions qui ne sont pas pourvues d’installations de chauffage central, un local doit être
 aménagé spécialement en vue du stockage du combustible liquide en fûts.
@@ -999,9 +1018,7 @@ sécurité et de bon fonctionnement.
 
 3 Les installations de chauffage doivent être révisées, au moins une fois par an, par une personne qualifiée.
 Art. 77A(3) Economies d’énergie
-
 1 Les installations de chauffage doivent être munies d’une régulation adéquate, permettant notamment une
-
 adaptation automatique de la température du fluide à la température extérieure, aux horaires naturels et aux
 horaires d’utilisation.
 2 En règle générale, les corps de chauffe doivent être munis de vannes thermostatiques agréées par le
@@ -1052,6 +1069,7 @@ l’inspection fédérale des installations à courant fort.
 [Art. 92, 93](17)
 Art. 94(9) Inspections
 1 Le département peut faire procéder par les Services industriels de Genève à des inspections des installations
+
 d’électricité, notamment lorsque celles-ci ne sont pas régulièrement contrôlées par un organe compétent.
 2 Il prescrit les mesures jugées nécessaires pour l’entretien et le bon fonctionnement de ces installations ainsi
 que pour la sécurité des personnes.
@@ -1065,7 +1083,6 @@ Art. 95A(85)
 Section 11 Voies d’accès(74)
 Art. 96(74) Voies d’accès
 1 Hormis les villas, toute construction au sens de l’article 1, lettres a à c, doit être facilement accessible aux
-
 engins du service du feu.
 2 Des emplacements résistants doivent être aménagés permettant aux engins de sauvetage du service du feu
 d’atteindre par les façades chaque cellule de la construction; cette exigence ne concerne pas les bâtiments
@@ -1096,7 +1113,7 @@ aux groupes de secours, aux accumulateurs, aux chaufferies, aux locaux abritant 
 aux locaux des machines d'ascenseurs et de monte-charge ainsi qu'aux aires délimitées par des chaînes,
 doivent être garantis depuis le domaine public pour les interventions :
 a) des Services industriels de Genève, du service d'incendie et de secours de la Ville de Genève, du
-service de la sécurité civile(104), du service de la police du feu et des compagnies communales de
+service de la sécurité civile(105), du service de la police du feu et des compagnies communales de
 sapeurs-pompiers;(101)
 b) de la police et des entreprises d'ambulances agréées par le Conseil d'Etat, en ce qui concerne les
 accès aux immeubles;
@@ -1125,11 +1142,13 @@ pouvoir actionner indépendamment le pêne dormant; cette serrure est installée
 frais.
 2 L’entaille inférieure est réservée au cylindre de service; ce dernier est posé exclusivement par les Services
 industriels de Genève aux frais du propriétaire.
+
 3 L’entaille supérieure doit être munie d’un cylindre privé dont les caractéristiques sont laissées au choix du
 propriétaire qui est responsable de sa mise en place.
 
 Art. 105D(24) Changement des cylindres
 1 Les Services industriels de Genève, après consultation du département, du service d'incendie et de secours
+
 de la Ville de Genève et de l'Association professionnelle des gérants d'immeubles, décident de l'échange
 général ou partiel des cylindres de service lorsque les garanties de sécurité ne sont plus réunies; cette décision
 est publiée dans la Feuille d'avis officielle.(84)
@@ -1139,10 +1158,10 @@ correspondant.
 Art. 105E(84) « Clés de service »
 1 Les clés des cylindres de service, dénommées « clés de service », sont détenues par les Services industriels
 de Genève, le service d'incendie et de secours de la Ville de Genève, le service d'intervention
-environnementale, le service de la sécurité civile(104), le service de la police du feu, les compagnies
+environnementale, le service de la sécurité civile(105), le service de la police du feu, les compagnies
 communales de sapeurs-pompiers, la police et les entreprises d'ambulances agréées par le Conseil
-
 d'Etat.(101)
+
 2 Les « clés de service » sont également remises, par les Services industriels de Genève, aux entreprises
 
 définies sous l’article 105A, alinéa 1, lettre d.(94)
@@ -1203,6 +1222,7 @@ peuvent en aucun cas servir de cheminée de ventilation.
 
 Art. 118(7) Soupiraux
 1 Les caves en sous-sol doivent être ventilées par un moyen naturel ou mécanique approprié.
+
 2 Si les soupiraux sont établis, ils doivent l’être de manière à empêcher la chute éventuelle d’objets dans la
 cave et être pourvus à cet effet d’un obstacle incombustible approprié.
 
@@ -1217,7 +1237,6 @@ Toutes les cours et courettes doivent être maintenues dans un état constant de
 parties. Elles doivent être pourvues à cet effet d’un moyen d’accès facile fermé par une porte.
 Art. 123 Logements en sous-sol
 Lors de toutes transformations qui permettent la création d’un nouvel appartement, les logements existant en
-
 sous-sol doivent être supprimés.
 Art. 124(46) Hauteur
 Les locaux existants ayant moins de 2,20 m de hauteur (vide d’étage) sur la moitié ou plus de leur surface ne
@@ -1279,6 +1298,7 @@ Art. 131(90) Eclairage des endroits accessibles au public
 1 Les locaux accessibles au public tels que les allées, cours, escaliers, cages d’escaliers, dégagements, ou
 locaux des services communs, doivent pouvoir être éclairés instantanément et de manière sûre en tout
 temps.
+
 2 Doivent être éclairés en permanence :
 
 a) les voies d'évacuation telles que couloirs, escaliers et cages d'escaliers des établissements hébergeant
@@ -1296,7 +1316,6 @@ Chapitre VI Dispositions applicables à certaines catégories
 de constructions
 Section 1 Bâtiments élevés(74)
 Art. 133(74) Lutte contre l’incendie
-
 1 Sont réputées bâtiments élevés les constructions dont le haut des garde-corps du niveau supérieur se situe
 à plus de 27 m au-dessus de la voie d'accès utilisable par les véhicules d'intervention des sapeurspompiers.(87)
 
@@ -1348,11 +1367,10 @@ soient occupés qu’occasionnellement.
 Art. 157(56) Compétence
 1 La surveillance et le contrôle des mesures de sécurité incendie dans les établissements existants, au sens de
 l'article 5 du règlement d'application de la loi sur la prévention des sinistres, l'organisation et l'intervention des
-sapeurs-pompiers, du 25 juillet 1990, incombent au service de la police du feu.(101)
 
+sapeurs-pompiers, du 25 juillet 1990, incombent au service de la police du feu.(101)
 2 Les mesures et sanctions y relatives sont prises conformément aux dispositions prévues à cet effet dans la
 loi susmentionnée.
-
 Art. 158(74) Application
 Les établissements actuellement en possession d’une autorisation d’exploiter peuvent être soumis en tout ou
 partie aux dispositions de la présente section ainsi qu’à celles des prescriptions de l’Association s’ils changent
@@ -1364,8 +1382,8 @@ Art. 168 Eclairage
 moins doit se trouver dans la salle ou dans ses abords immédiats mais en dehors de la cage de scène.
 2 L’éclairage général d’une salle de cinéma doit être indépendant de la ligne d’alimentation des appareils de
 projection et pouvoir être commandé de la cabine de projection et de la salle ou de ses abords
-
 immédiats.(74)
+
 Art. 169(74) Lampes de sûreté
 Dans les cinémas, théâtres, dancings, salles de spectacles et de conférences, notamment, il est installé un
 éclairage dit de « sûreté » destiné au repérage des obstacles tels qu’escaliers, portes, etc.; cet éclairage
@@ -1414,6 +1432,7 @@ d’un type et d’un débit agréés par le département.
 Art. 191 Définition des boxes
 
 Les garages particuliers sont les garages-boxes de 50 m2 de surface au maximum. Chaque box doit s’ouvrir
+
 directement à l’air libre.
 Art. 192 Sortie
 La sortie de tout box directement sur une voie publique est interdite :
@@ -1428,7 +1447,6 @@ Art. 200 Définition
 Les garages collectifs sont ceux de plus de 50 m2 de surface.
 [Art. 201, 202, 203](74)
 Art. 204(56) Impact sur l’environnement et exploitation des garages collectifs
-
 1 Le département établit des directives pour l’établissement de l’impact sur l’environnement des garages
 collectifs.
 2 D’entente avec le département de justice, police et sécurité, il fixe les conditions d’exploitation de tels
@@ -1484,6 +1502,7 @@ règlement.
 
 Art. 214 Autoroutes et semi-autoroutes cantonales
 1 Il appartient au département de désigner les endroits où peuvent être implantées des stations le long d’une
+
 autoroute, d’une semi-autoroute cantonales ou d’une route qui leur est assimilée.
 2 Le département arrête les normes applicables à la construction ou à la transformation de telles stations.
 3 Le réseau des routes soumises aux dispositions du présent article est figuré sur le plan n° 25674/600.
@@ -1504,14 +1523,12 @@ continuité du passage des cyclistes et des piétons;
 d) la contre-route doit avoir une longueur minimum de 150 m. Une dimension supérieure peut être
 exigée en vue d’assurer la sécurité de la circulation ou de satisfaire à d’autres exigences découlant des
 conditions locales;
-
 e) le débouché de la contre-route sur la route principale doit être aménagé de manière à éviter les
 dangers ou les gênes pour la circulation;
 f) la distance comprise entre les points de jonction de la route principale à la contre-route, d’une part, et
 les points de jonction reliant les voies desservant la station à la contre-route, d’autre part, doit être de
 50 m au moins; cette distance est calculée sur la base de la trajectoire théorique des véhicules quittant
 ou rejoignant la route principale, entrant ou sortant de la station.
-
 3 La transformation d’une station située le long d’une route principale ou d’une route qui lui est assimilée est
 
 soumise aux conditions suivantes :
@@ -1532,6 +1549,8 @@ de la chaussée et séparées par une distance, mesurée le long de l’axe de l
 6 Le département peut déroger à la présente disposition s’il ne s’agit pas de construire ou de transformer une
 station-service ou un poste de distribution de carburants et pour autant que la dérogation soit compatible
 avec les exigences de la circulation.
+
+Image sans description
 
 Section 5 Stationnement et utilisation de roulottes
 Art. 216 Lieux de stationnement
@@ -1567,8 +1586,8 @@ Art. 219 Occupation du terrain
 
 et installations sanitaires compris).
 2 On compte en moyenne 3 personnes par installation, ce qui détermine donc une surface de 90 m2 par
-
 installation.
+
 Art. 220 Accès
 1 L’accès au camp doit être prévu de manière à faciliter le passage des automobiles et des caravanes.
 Limites
@@ -2413,6 +2432,12 @@ Chapitre XIII Dispositions finales et transitoires
 Art. 272 Clause abrogatoire
 Le règlement d’application de la loi sur les constructions et les installations diverses, du 9 mai 1961, est
 abrogé.
+Art. 273(104) Dispositions transitoires
+
+Modifications du 28 juillet 2010
+
+Les modifications s’appliquent à toute construction ou installation, neuve ou modifiée, dont le chantier s’est
+ouvert après le 31 août 2010.
 
 ANNEXES : Croquis I à X.
 
@@ -3112,7 +3137,14 @@ a. : 9/2z, 10B/2p
 
 05.08.2010
 
-104. n.t. : rectification selon 7C/1, B 2 05 (9/5, 105A/1a, 105E/1)
+104. n. : 273;
+n.t. : 32/3, section 5 du chap. II, 37, 38, 39
+
+28.07.2010
+
+01.09.2010
+
+105. n.t. : rectification selon 7C/1, B 2 05 (9/5, 105A/1a, 105E/1)
 
 31.08.2010
 
