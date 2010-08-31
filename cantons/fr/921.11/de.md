@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/18466/de"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/18467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "pdf"
 ---
@@ -704,7 +704,7 @@ Waldarbeiterinnen und Waldarbeiter, Landwirtinnen und Landwirte und
 interessierte Waldeigentümerinnen und -eigentümer. Es nutzt dabei soweit
 wie möglich die Infrastrukturen des Instituts.
 2 Für Personen, die in der Holzgewinnung oder mit der Motorsäge für
-Dritte oder öffentliche Körperschaften arbeiten, ist der Grundkurs
+Dritte oder öffentliche Körperschaften arbeiten, sind die Grundkurse
 obligatorisch. Das Amt regelt die Durchführung mit der
 Lehraufsichtskommission für Forstwartinnen und -warte.
 3 Die Teilnehmerinnen und Teilnehmer kommen zur Hälfte für die
