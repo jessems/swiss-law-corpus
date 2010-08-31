@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Ordinanza dell'UFCOM del 9 marzo 2007 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OOGC)"
 short: "OOGC"
 lang: "it"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20100401-it-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20100901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di radiocomunicazione
 
 784.102.11
 
-del 9 marzo 2007 (Stato 1° aprile 2010)
+del 9 marzo 2007 (Stato 1° settembre 2010)
 
 L’Ufficio federale delle comunicazioni,
 visti gli articoli 8 capoverso 2, 10 capoverso 4, 12, 16 capoverso 1, 32 e
@@ -634,10 +634,10 @@ Allegato 17
 
 784.102.11
 
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 set. 2007 (RU 2007 4429). Aggiornato dal n. II dell’O dell’UFCOM del 30 nov. 2007 (RU 2007 7087),
-dai n. I delle O dell’UFCOM del 28 apr. 2008 (RU 2008 1915), del 5 dic. 2008 (RU 2008 6475), dal n. II cpv. 1 dell’O dell’UFCOM del 18 mar. 2009
-(RU 2009 1089), dai n. I delle O dell’UFCOM del 17 ago. 2009 (RU 2009 4231), del 4 dic. 2009 (RU 2009 6545) e del 15 marz. 2010, in vigore dal
-1° apr. 2010 (RU 2010 961).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 set. 2007 (RU 2007 4429). Aggiornato dal n. II dell’O dell’UFCOM del 30 nov. 2007 (RU 2007 7087), dai
+n. I delle O dell’UFCOM del 28 apr. 2008 (RU 2008 1915), del 5 dic. 2008 (RU 2008 6475), dal n. II cpv. 1 dell’O dell’UFCOM del 18 mar. 2009 (RU 2009
+1089), dai n. I delle O dell’UFCOM del 17 ago. 2009 (RU 2009 4231), del 4 dic. 2009 (RU 2009 6545), del 15 mar. 2010 (RU 2010 961) e del 16 ago. 2010, in
+vigore dal 1° set. 2010 (RU 2010 3551).
 Vedi RS 784.101.21, all. 2.
 
 70,000 kHz
@@ -866,6 +866,16 @@ Telecomunicazioni
 
 50 nW ERP
 
+35,225 MHz
+
+40,700 MHz
+
+40,700 MHz
+
+40,695 MHz
+
+40,990 MHz
+
 40,990 MHz
 
 72,2625 MHz
@@ -874,9 +884,15 @@ Telecomunicazioni
 
 121,550 MHz
 
-121,5125 MHz
+34,995 –
 
-148,775 MHz
+40,660 –
+
+40,660 –
+
+40,665 –
+
+40,710 –
 
 40,710 –
 
@@ -886,15 +902,7 @@ Telecomunicazioni
 
 121,450 –
 
-121,4875 –
-
-148,100 –
-
 100 mW ERP
-
-1 mW ERP
-
-250 W
 
 100 mW ERP
 
@@ -902,33 +910,25 @@ Telecomunicazioni
 
 100 mW ERP
 
-40,700 MHz
-
-40,695 MHz
+100 mW ERP
 
 10 mW ERP
 
 100 mW ERP
 
-40,665 –
-
-40,660 –
-
 100 mW ERP
-
-100 mW ERP
-
-40,660 –
-
-35,225 MHz
-
-40,700 MHz
-
-34,995 –
 
 39,600 MHz
 
 31,400 –
+
+1 mW ERP
+
+100 mW ERP
+
+37,500 MHz
+
+30,000 –
 
 27810,000 – 27880,000 kHz
 
@@ -954,16 +954,14 @@ Applicazioni non specifiche a corta portata
 
 1021-02
 
-Ricerca e seguito di animali
-
-Frequenze d’emergenza aeronautica
-
 Impianti di radiocomunicazione del servizio
 di emergenza
 
 Impianti audio senza filo
 
 Applicazioni forestali
+
+Telecomandi di modelli ridotti (veicoli e navi)
 
 Telecomandi di modelli ridotti (aeromodellismo)
 
@@ -977,10 +975,7 @@ Telecomandi di modelli ridotti (aeromodellismo)
 
 Microfoni senza filo
 
-1003-02
-
-0101-01
-0101-02
+Dispositivi medici impiantati
 
 0104-01
 0504-02
@@ -990,6 +985,8 @@ Microfoni senza filo
 1013-19
 
 1021-08
+
+1007-05
 
 1007-04
 
@@ -1002,6 +999,8 @@ Microfoni senza filo
 1007-02
 
 1009-01
+
+1006-04
 
 Impianti audio senza filo (impianti di sorveglianza di bebè) 1013-02
 
@@ -1029,6 +1028,20 @@ Gestione delle frequenze e concessioni di radiocomunicazione. O dell'UFCOM
 
 10
 
+148,775 MHz
+
+161,3125 MHz
+
+169,4750 MHz
+
+169,4750 MHz
+
+169,4750 MHz
+
+169,4875 MHz
+
+169,5875 MHz
+
 169,6000 MHz
 
 170,5125 MHz
@@ -1043,9 +1056,21 @@ Gestione delle frequenze e concessioni di radiocomunicazione. O dell'UFCOM
 
 243,050 MHz
 
-402,000 MHz
+148,100 –
 
-402,000 MHz
+161,2875–
+
+169,4000–
+
+169,4000–
+
+169,4000–
+
+169,4750–
+
+169,4875–
+
+169,5875–
 
 170,4875–
 
@@ -1059,59 +1084,24 @@ Gestione delle frequenze e concessioni di radiocomunicazione. O dell'UFCOM
 
 242,950 –
 
-401,000 –
+121,5125 MHz
 
-401,000 –
-
-169,4875–
-
-169,5875–
-
-169,4875 MHz
-
-169,5875 MHz
-
-169,4750–
-
-169,4750 MHz
-
-169,4750 MHz
-
-169,4000–
-
-169,4750 MHz
-
-169,4000–
-
-169,4000–
-
-161,3125 MHz
-
-161,2875–
-
-2,5
+121,4875 –
 
 W ERP
 
 W ERP
-
-mW ERP
-
-mW ERP
-
-mW ERP
-
-25
-
-µW ERP
-
-0,25 µW ERP
 
 100
 
 10
 
 1
+mW ERP
+
+mW ERP
+
+mW ERP
 
 100 mW ERP
 
@@ -1131,7 +1121,41 @@ mW ERP
 
 10 mW ERP
 
-1006-07
+2,5
+
+1 mW ERP
+
+250 W
+
+Impianti di radiocomunicazione del servizio d’emergenza
+
+Apparecchi acustici
+
+Telemetria medica
+
+Telecomando, trasmissione di dati e telemetria
+
+Telecomando, trasmissione di dati e telemetria
+
+Sistemi d’allarme
+
+Allarmi sociali
+
+Apparecchi acustici
+
+Allarmi sociali
+
+Dispositivi di localizzazione e inseguimento oggetti
+
+Sistemi di lettura dei contatori
+
+Apparecchi acustici
+
+Impianti di radiocomunicazione del servizio di emergenza
+
+Ricerca e seguito di animali
+
+Frequenze d’emergenza aeronautica
 
 0104-01
 0504-02
@@ -1160,40 +1184,12 @@ mW ERP
 
 1009-07
 
-Dispositivi medici impiantati con LBT
-1006-07
-(Listen Before Talk) e AFA (Adaptative Frequency Agility)
-
-Dispositivi medici impiantati
-(Duty Cycle max 0,1 %)
-
-Impianti di radiocomunicazione del servizio d’emergenza
-
-Apparecchi acustici
-
-Telemetria medica
-
-Telecomando, trasmissione di dati e telemetria
-
-Telecomando, trasmissione di dati e telemetria
-
-Sistemi d’allarme
-
-Allarmi sociali
-
-Apparecchi acustici
-
-Allarmi sociali
-
-Dispositivi di localizzazione e inseguimento oggetti
-
-Sistemi di lettura dei contatori
-
-Apparecchi acustici
-
-Impianti di radiocomunicazione del servizio di emergenza
-
 0504-01
+
+1003-02
+
+0101-01
+0101-02
 
 RIR
 
@@ -1210,6 +1206,10 @@ o valore di campo massimo
 Telecomunicazioni
 
 11
+
+402,000 MHz
+
+402,000 MHz
 
 405,000 MHz
 
@@ -1231,9 +1231,9 @@ Telecomunicazioni
 
 446,100 MHz
 
-446,200 MHz
+401,000 –
 
-470,000 MHz
+401,000 –
 
 402,000 –
 
@@ -1255,41 +1255,33 @@ Telecomunicazioni
 
 446,000 –
 
-446,100 –
-
-460,000 –
+µW ERP
 
 µW ERP
 
-Stazioni di base GSM esercitate a partire da un’altitudine di 0501-10
-3000 metri al di sopra del suolo a bordo di aeronavi per il
-trasporto di persone
+500 mW ERP
 
-0507-25
+10 mW ERP
 
-PMR 446 digitale
-
-0507-07
-
-1008-19
-
-1021-06
-
-1021-05
-
-1008-05
-
-1008-18
-
-0104-01
-0504-02
-0601-16
-
-1006-08
-
-1006-08
+2,5 W ERP
 
 500 mW ERP
+
+10 mW ERP
+
+1 mW ERP
+
+5 W ERP
+
+25 µW ERP
+
+0,25 µW ERP
+
+25
+
+25
+
+0,25 µW ERP
 
 PMR 446
 
@@ -1318,29 +1310,36 @@ Dispositivi medici impiantati
 
 Dispositivi medici impiantati
 
-–17 dBm EIRP/1250 kHz
+0507-07
 
-500 mW ERP
+1008-19
 
-10 mW ERP
+1021-06
 
-2,5 W ERP
+1021-05
 
-500 mW ERP
+1008-05
 
-10 mW ERP
+1008-18
 
-1 mW ERP
+0104-01
+0504-02
+0601-16
 
-5 W ERP
+1006-08
 
-25 µW ERP
-
-0,25 µW ERP
-
-25
+1006-08
 
 1006-02
+
+Dispositivi medici impiantati con LBT
+1006-07
+(Listen Before Talk) e AFA (Adaptative Frequency Agility)
+
+Dispositivi medici impiantati
+(Duty Cycle max 0,1 %)
+
+1006-07
 
 RIR
 
@@ -1357,6 +1356,10 @@ o valore di campo massimo
 Gestione delle frequenze e concessioni di radiocomunicazione. O dell'UFCOM
 
 12
+
+446,200 MHz
+
+470,000 MHz
 
 862,000 MHz
 
@@ -1380,9 +1383,9 @@ Gestione delle frequenze e concessioni di radiocomunicazione. O dell'UFCOM
 
 866,400 MHz
 
-867,300 MHz
+446,100 –
 
-867,000 MHz
+460,000 –
 
 790,000 –
 
@@ -1406,15 +1409,6 @@ Gestione delle frequenze e concessioni di radiocomunicazione. O dell'UFCOM
 
 866,200 –
 
-866,500 –
-
-866,800 –
-
-1 mW ERP
-
-dBm ERP
-dBm/100 kHz ERP
-
 dBm ERP
 dBm/100 kHz ERP
 
@@ -1422,17 +1416,6 @@ dBm/100 kHz ERP
 
 –20
 –25
-
-2 W ERP
-
-–20
-–25
-
-Impianti d’identificazione per frequenze radio (RFID)
-Interrogator
-
-Impianti d’identificazione per frequenze radio (RFID)
-Tag
 
 Impianti d’identificazione per frequenze radio (RFID)
 Interrogator
@@ -1464,23 +1447,19 @@ Impianti audio senza filo
 
 Microfoni senza filo
 
+25 mW ERP
+
+10 mW ERP
+
+10 mW ERP
+
+25 mW ERP
+
+10 mW ERP
+
+10 mW ERP
+
 Microfoni senza filo
-
-25 mW ERP
-
-10 mW ERP
-
-10 mW ERP
-
-25 mW ERP
-
-10 mW ERP
-
-10 mW ERP
-
-1011-07
-
-1011-07
 
 1011-07
 
@@ -1504,6 +1483,20 @@ Microfoni senza filo
 
 1009-04
 
+Stazioni di base GSM esercitate a partire da un’altitudine di 0501-10
+3000 metri al di sopra del suolo a bordo di aeronavi per il
+trasporto di persone
+
+1 mW ERP
+
+PMR 446 digitale
+
+500 mW ERP
+
+–17 dBm EIRP/1250 kHz
+
+0507-25
+
 RIR
 
 Utilizzo
@@ -1519,6 +1512,10 @@ o valore di campo massimo
 Telecomunicazioni
 
 13
+
+867,300 MHz
+
+867,000 MHz
 
 867,900 MHz
 
@@ -1542,9 +1539,9 @@ Telecomunicazioni
 
 869,650 MHz
 
-869,700 MHz
+866,500 –
 
-870,000 MHz
+866,800 –
 
 867,100 –
 
@@ -1568,13 +1565,8 @@ Telecomunicazioni
 
 869,400 –
 
-869,650 –
-
-869,700 –
-
-5 mW ERP
-
-25 mW ERP
+dBm ERP
+dBm/100 kHz ERP
 
 25 mW ERP
 
@@ -1599,10 +1591,10 @@ Telecomunicazioni
 –20 dBm ERP
 –25 dBm/100 kHz ERP
 
-Applicazioni non specifiche a corta portata
-(audio e video esclusi)
+2 W ERP
 
-Sistemi d’allarme
+–20
+–25
 
 Applicazioni non specifiche a corta portata
 (audio e video analogici esclusi)
@@ -1633,9 +1625,11 @@ Interrogator
 Impianti d’identificazione per frequenze radio (RFID)
 Tag
 
-1008-10
+Impianti d’identificazione per frequenze radio (RFID)
+Interrogator
 
-1001-04
+Impianti d’identificazione per frequenze radio (RFID)
+Tag
 
 1008-26
 
@@ -1659,6 +1653,10 @@ Tag
 
 1011-07
 
+1011-07
+
+1011-07
+
 RIR
 
 Utilizzo
@@ -1675,37 +1673,36 @@ Gestione delle frequenze e concessioni di radiocomunicazione. O dell'UFCOM
 
 14
 
+10 mW ERP
+
+Telefoni senza filo (CT1+)
+
 Stazioni di base GSM esercitate a partire da
 un’altitudine di 3000 metri al di sopra del suolo
 a bordo di aeronavi per il trasporto di persone
 
-250
-4,0
-
-1880,000 – 1900,000 MHz
-
-mW peak
-W peak EIRP
-
-Telefoni senza filo (DECT)
-
-Impianti audio senza filo
+Stazioni di base GSM esercitate a partire da
+un’altitudine di 3000 metri al di sopra del suolo
+a bordo di aeronavi per il trasporto di persone
 
 dBm EIRP/200 kHz
 
-10 mW EIRP
-
 –13
-
-Microfoni senza filo portati a contatto con il corpo
-
-Microfoni senza filo
 
 1805,000 – 1880,000 MHz
 
+Microfoni senza filo portati a contatto con il corpo
+Impianti audio senza filo
+
 50 mW EIRP
 
+10 mW EIRP
+
 1795,000 – 1800,000 MHz
+
+Microfoni senza filo
+
+1785,000 – 1800,000 MHz
 
 20 mW EIRP
 
@@ -1714,43 +1711,27 @@ Microfoni senza filo
 Applicazioni a banda ultra larga (UWB) per utilizzo
 all’interno dei veicoli stradali e per ferrovia
 
-–85 dBm/MHz EIRP (media)
-–45 dBm/50MHz (picco)
+932,000 MHz
 
-1600,000 – 2700,000 MHz
+930,000 –
 
-1785,000 – 1800,000 MHz
-
-Applicazioni a banda ultra larga (UWB) per utilizzo
-all’interno degli edifici
-
-Stazioni di base GSM esercitate a partire da
-un’altitudine di 3000 metri al di sopra del suolo
-a bordo di aeronavi per il trasporto di persone
+–19 dBm EIRP/200 kHz
 
 Telefoni senza filo (CT1+)
 
 –85 dBm/MHz EIRP (media)
 –45 dBm/50MHz (picco)
-
-932,000 MHz
-
-930,000 –
-
-10 mW ERP
-
-–19 dBm EIRP/200 kHz
-
-1600,000 – 2700,000 MHz
 
 960,000 MHz
 
 921,000 –
 
+10 mW ERP
+
 Applicazioni non specifiche a corta portata
 (audio e video analogici esclusi)
 
-Telefoni senza filo (CT1+)
+1600,000 – 2700,000 MHz
 
 887,000 MHz
 
@@ -1758,13 +1739,34 @@ Telefoni senza filo (CT1+)
 
 25 mW ERP
 
-10 mW ERP
+Applicazioni non specifiche a corta portata
+(audio e video esclusi)
+
+Sistemi d’allarme
+
+Applicazioni a banda ultra larga (UWB) per utilizzo
+all’interno degli edifici
 
 870,000 MHz
 
 869,700 –
 
-0503-01
+5 mW ERP
+
+25 mW ERP
+
+–85 dBm/MHz EIRP (media)
+–45 dBm/50MHz (picco)
+
+870,000 MHz
+
+869,700 –
+
+1600,000 – 2700,000 MHz
+
+869,700 MHz
+
+869,650 –
 
 0501-10
 
@@ -1785,6 +1787,10 @@ Telefoni senza filo (CT1+)
 0503-02
 
 1008-27
+
+1008-10
+
+1001-04
 
 RIR
 
@@ -1824,9 +1830,6 @@ a banda ultra larga (UWB) con LBT (Listen Before Talk)
 
 1,9
 
-–55 dBm/MHz EIRP (media)
-–15 dBm/50MHz EIRP (picco)
-
 2400,000 – 2483,500 MHz
 
 2400,000 – 2483,500 MHz
@@ -1842,8 +1845,6 @@ a banda ultra larga (UWB) con LBT (Listen Before Talk)
 2500,000 – 2690,000 MHz
 
 2500,000 – 2690,000 MHz
-
-2690,000 – 2700,000 MHz
 
 dBm/4750 kHz EIRP
 
@@ -1875,11 +1876,6 @@ Applicazioni ferroviarie (AVI)
 
 0501-10
 
-Applicazioni d’analisi di materiali di costruzione (BMA)
-a banda ultra larga (UWB)
-
-1023-05
-
 Stazioni di base GSM esercitate a partire da un’altitudine di 0510-10
 3000 metri al di sopra del suolo a bordo di aeronavi per il
 trasporto di persone
@@ -1910,14 +1906,26 @@ a bordo di aeronavi per il trasporto di persone
 
 dBm EIRP/3840 kHz
 
+Telefoni senza filo (DECT)
+
 –50 dBm/MHz EIRP (media)
 –10 dBm/50MHz EIRP (picco)
 
 1
 
+2110,000 – 2170,000 MHz
+
+mW peak
+W peak EIRP
+
 2200,000 – 2500,000 MHz
 
-2110,000 – 2170,000 MHz
+250
+4,0
+
+1880,000 – 1900,000 MHz
+
+0503-01
 
 RIR
 
@@ -1935,6 +1943,8 @@ Gestione delle frequenze e concessioni di radiocomunicazione. O dell'UFCOM
 
 16
 
+Applicazioni d’analisi di materiali di costruzione (BMA)
+a banda ultra larga (UWB)
 Applicazioni a banda ultra larga (UWB) per utilizzo
 all’interno degli edifici
 Applicazioni a banda ultra larga (UWB) per utilizzo
@@ -1955,8 +1965,9 @@ Applicazioni d’analisi di materiali di costruzione (BMA) a
 banda ultra larga (UWB)
 Applicazioni a banda ultra larga (UWB) per utilizzo
 all’interno degli edifici
-Applicazioni a banda ultra larga (UWB) per utilizzo
-all’interno dei veicoli stradali e per ferrovia
+
+–55 dBm/MHz EIRP (media)
+–15 dBm/50MHz EIRP (picco)
 
 –70 dBm/MHz EIRP (media)
 –36 dBm/50MHz (picco)
@@ -1987,8 +1998,7 @@ all’interno dei veicoli stradali e per ferrovia
 –70 dBm/MHz EIRP (media)
 –30 dBm/50MHz (picco)
 
-–70 dBm/MHz EIRP (media)
-–30 dBm/50MHz (picco)
+2690,000 – 2700,000 MHz
 
 2700,000 – 3400,000 MHz
 
@@ -2010,10 +2020,6 @@ all’interno dei veicoli stradali e per ferrovia
 
 3800,000 – 4200,000 MHz
 
-3800,000 – 4200,000 MHz
-
-1023-03
-
 1023-02
 
 1023-05
@@ -2033,6 +2039,8 @@ all’interno dei veicoli stradali e per ferrovia
 1023-03
 
 1023-02
+
+1023-05
 
 RIR
 
@@ -2051,6 +2059,8 @@ Telecomunicazioni
 17
 
 Applicazioni a banda ultra larga (UWB) per utilizzo
+all’interno dei veicoli stradali e per ferrovia
+Applicazioni a banda ultra larga (UWB) per utilizzo
 all’interno dei veicoli stradali e per ferrovia con TPC
 (transmit Power Control)
 Cisterna con rilevamento di livello via radio
@@ -2062,6 +2072,9 @@ Applicazioni a banda ultra larga (UWB) per utilizzo
 all’interno dei veicoli stradali e per ferrovia
 Applicazioni d’analisi di materiali di costruzione (BMA)
 a banda ultra larga (UWB)
+
+–53,3 dBm/MHz EIRP (media)
+–12 dBm/50MHz (picco)
 
 –41,3 dBm/MHz EIRP (media)
 0 dBm/50MHz (picco)
@@ -2081,11 +2094,11 @@ a banda ultra larga (UWB)
 –10 dBm/50MHz (picco)
 
 200 mW EIRP
-
-200 mW EIRP
 1 W EIRP
 
 23
+
+4200,000 – 4800,000 MHz
 
 4200,000 – 4800,000 MHz
 
@@ -2099,33 +2112,13 @@ a banda ultra larga (UWB)
 
 5000,000 – 8000,000 MHz
 
-5150,000 – 5250,000 MHz
-
-5250,000 – 5350,000 MHz
+5150,000 – 5350,000 MHz
 
 5470,000 – 5725,000 MHz
 
 5725,000 – 5795,000 MHz
 
 dBm EIRP/MHz
-
-Applicazioni a banda ultra larga (UWB) per utilizzo
-all’interno dei veicoli stradali e per ferrovia
-
-–53,3 dBm/MHz EIRP (media)
-–12 dBm/50MHz (picco)
-
-4200,000 – 4800,000 MHz
-
-Sistemi di accesso fisso senza filo a larga banda
-(BFWA – broadband fixed wireless access)
-
-Sistemi di trasmissione dati a banda larga
-
-Sistemi di trasmissione dati a banda larga
-
-Sistemi di trasmissione dati a banda larga
-(all’interno degli edifici)
 
 Applicazioni a banda ultra larga (UWB) per utilizzo
 all’interno degli edifici
@@ -2135,11 +2128,24 @@ all’interno degli edifici
 
 4200,000 – 4800,000 MHz
 
+Sistemi di accesso fisso senza filo a larga banda
+
+Sistemi di trasmissione dati a banda larga
+
+Sistemi di trasmissione dati a banda larga
+(all’interno degli edifici)
+
+Applicazioni a banda ultra larga (UWB) per utilizzo
+all’interno dei veicoli stradali e per ferrovia
+
+–70 dBm/MHz EIRP (media)
+–30 dBm/50MHz (picco)
+
+3800,000 – 4200,000 MHz
+
 0301-05
 
 1010-04
-
-1010-06
 
 1010-05
 
@@ -2159,6 +2165,8 @@ all’interno degli edifici
 
 1023-02
 
+1023-03
+
 RIR
 
 Utilizzo
@@ -2175,6 +2183,8 @@ Gestione delle frequenze e concessioni di radiocomunicazione. O dell'UFCOM
 
 18
 
+(BFWA – broadband fixed wireless access)
+
 Sistemi di trasporto intelligenti con LBT
 (Listen Before Talk) e TPC (Transmit Power Control)
 Applicazioni a banda ultra larga (UWB) per utilizzo
@@ -2187,10 +2197,6 @@ all’interno dei veicoli stradali e per ferrovia con TPC
 Applicazioni a banda ultra larga (UWB) per utilizzo
 all’interno degli edifici
 Applicazioni a banda ultra larga (UWB) per utilizzo
-all’interno dei veicoli stradali e per ferrovia
-Cisterna con rilevamento di livello via radio
-
-23 dBm EIRP/MHz
 
 33 dBm EIRP
 23 dBm/MHz EIRP
@@ -2214,11 +2220,6 @@ Cisterna con rilevamento di livello via radio
 –25 dBm/50MHz (picco)
 
 –65 dBm/MHz EIRP (media)
-–25 dBm/50MHz (picco)
-
-–41,3 dBm EIRP/MHz
-
-5815,000 – 5875,000 MHz
 
 5855,000 – 5875,000 MHz
 
@@ -2236,7 +2237,7 @@ Cisterna con rilevamento di livello via radio
 
 8500,000 – 10600,000 MHz
 
-8500,000 – 10600,000 MHz
+Telematica dei trasporti e del traffico stradali
 
 Sistemi di trasporto intelligenti con LBT
 (Listen Before Talk) e TPC (Transmit Power Control)
@@ -2246,19 +2247,19 @@ Sistemi di trasporto intelligenti con LBT
 Sistemi di accesso fisso senza filo a larga banda
 (BFWA – broadband fixed wireless access)
 
-Telematica dei trasporti e del traffico stradali
-
 2 W EIRP
 
-5795,000 – 5805,000 MHz
+23 dBm EIRP/MHz
+
+5815,000 – 5875,000 MHz
 
 Applicazioni non specifiche a corta portata
+
+5795,000 – 5805,000 MHz
 
 25 mW EIRP
 
 5725,000 – 5875,000 MHz
-
-1004-10
 
 1023-03
 
@@ -2298,8 +2299,6 @@ Telecomunicazioni
 
 19
 
-25 mW EIRP
-
 21,650 –
 
 34,500 GHz
@@ -2308,17 +2307,9 @@ Telecomunicazioni
 
 66,000 GHz
 
-63,000 GHz
-
-61,500 GHz
-
 34,200 –
 
 57,000 –
-
-58,000 –
-
-61,000 –
 
 24,050 –
 
@@ -2358,22 +2349,12 @@ Telecomunicazioni
 
 Rilevamento di movimento
 
-dBm EIRP
-
-100 mW EIRP
-
-55
-
 40 dBm EIRP
 13 dBm/MHz EIRP
 
 –41,3 dBm/MHz EIRP
 
 500 mW EIRP
-
-Applicazioni non specifiche a corta portata
-
-Ponti radio punto a punto
 
 Sistemi di trasmissione dati a banda larga (esclusi
 gli impianti fissi all’esterno degli edifici)
@@ -2426,11 +2407,11 @@ Riflettore radar attivo
 
 500 mW EIRP
 
-9500,000 – 9975,000 MHz
+25 mW EIRP
 
 10,500 GHz
 
-9300,000 – 9500,000 MHz
+9500,000 – 9975,000 MHz
 
 10,450 –
 
@@ -2438,11 +2419,19 @@ Riflettore radar attivo
 
 10 W EIRP
 
+9300,000 – 9500,000 MHz
+
+Cisterna con rilevamento di livello via radio
+
+all’interno dei veicoli stradali e per ferrovia
+
+–41,3 dBm EIRP/MHz
+
+–25 dBm/50MHz (picco)
+
 9200,000 – 9500,000 MHz
 
-1008-14
-
-0302-47
+8500,000 – 10600,000 MHz
 
 1010-07
 
@@ -2476,6 +2465,8 @@ Riflettore radar attivo
 
 1004-02
 
+1004-10
+
 RIR
 
 Utilizzo
@@ -2498,10 +2489,6 @@ Gestione delle frequenze e concessioni di radiocomunicazione. O dell'UFCOM
 
 244,000 –
 
-100 mW EIRP
-
-100 mW EIRP
-
 316 W peak EIRP
 
 81,000 GHz
@@ -2512,17 +2499,9 @@ Gestione delle frequenze e concessioni di radiocomunicazione. O dell'UFCOM
 
 122,000 –
 
-316 W peak EIRP
+100 mW EIRP
 
-77,000 GHz
-
-76,000 –
-
-–41,3 dBm EIRP/MHz
-
-85,000 GHz
-
-75,000 –
+100 mW EIRP
 
 Applicazioni non specifiche a corta portata
 
@@ -2534,6 +2513,35 @@ Telematica dei trasporti e del traffico stradali
 
 Cisterna con rilevamento di livello via radio
 
+316 W peak EIRP
+
+77,000 GHz
+
+76,000 –
+
+Ponti radio punto a punto
+
+–41,3 dBm EIRP/MHz
+
+85,000 GHz
+
+75,000 –
+
+dBm EIRP
+Applicazioni non specifiche a corta portata
+
+55
+
+61,000 –
+
+100 mW EIRP
+
+63,000 GHz
+
+61,500 GHz
+
+58,000 –
+
 1008-16
 
 1008-15
@@ -2543,6 +2551,10 @@ Cisterna con rilevamento di livello via radio
 1012-03
 
 1004-13
+
+1008-14
+
+0302-47
 
 RIR
 
@@ -2599,8 +2611,8 @@ radioamatori principianti
 2
 
 Nuovo testo giusta il n. II cpv. 2 dell’O dell’UFCOM del 18 mar. 2009 (RU 2009 1089).
-Aggiornato dal n. I dell'O dell’UFCOM del 17 ago. 2009, in vigore dal 1° set. 2009
-(RU 2009 4231).
+Aggiornato dal n. I dell'O dell’UFCOM del 17 ago. 2009, in vigore
+dal 1° set. 2009 (RU 2009 4231).
 Il testo delle prescrizioni d’esame è ottenibile presso l’Ufficio federale delle
 comunicazioni, Rue de l’Avenir 44, Casella postale, 2501 Bienne oppure sul sito
 Internet www.ufcom.ch, alla rubrica «Frequenze e antenne», e in seguito «Esami di
