@@ -1,106 +1,77 @@
 ---
 jurisdiction: "FR"
 number: "426.16"
-title: "Beschluss über das Schulgeld und die Gebühren der Hochschule für Technik und Architektur Freiburg"
+title: "Verordnung über die Einschreibe- und Studiengebühren und weitere Beiträge zulasten der immatrikulierten Studierenden der Hochschule für Technik und Architektur Freiburg --> 432.12.52"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22075/de"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/22077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5036"
 format: "pdf"
 ---
 
 426.16
-Beschluss
-vom 22. Dezember 1992
+Verordnung
+vom 21. September 2010
 
-über das Schulgeld und die Gebühren der Hochschule für
-Technik und Architektur Freiburg
+über die Einschreibe- und Studiengebühren und weitere
+Beiträge zulasten der immatrikulierten Studierenden der
+Hochschule für Technik und Architektur Freiburg
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf den Artikel 18 des Gesetzes vom 13. November 1991 über die
-Ingenieurschule;
+gestützt auf das Interkantonale Konkordat vom 9. Januar 1997 über die
+Errichtung der Fachhochschule der Westschweiz (FH Westschweiz);
+gestützt auf das Gesetz vom 2. Oktober 2001 über die Fachhochschule
+Freiburg für Technik und Wirtschaft (FHF-TWG);
+gestützt auf den Beschluss des Leitungsausschusses der HES-SO vom 2.
+Februar 2008 über die Harmonisierung der Einschreibegebühren;
+gestützt auf das Gesetz vom 13. Oktober 2005 über den Tourismus;
 in Erwägung:
-In Anbetracht der Entwicklung der Ausbildungskosten ist es nötig, die
-Höhe des Schulgeldes teilweise anzupassen und an der Ingenieurschule
-sowie den ihr unterstellten Einheiten Examensgebühren einzuführen.
-Auf Antrag der Volkswirtschafts-, Verkehrs- und Energiedirektion,
+Die Einschreibe- und Studiengebühren zulasten der Studierenden, die in
+einer der Ausbildungsstätten der HES-SO immatrikuliert sind, werden
+harmonisiert; sie werden vom strategischen Ausschuss und vom
+Leitungsausschuss der HES-SO festgelegt.
+Gestützt auf das Gesetz über den Tourismus ist die Hochschule für Technik
+und Architektur Freiburg (HTA-FR) darüber hinaus verpflichtet, bei den
+unterstellten Studierenden die Aufenthaltstaxen zu erheben und sie dem
+Freiburger Tourismusverband zu überweisen.
+Aufgrund der Entwicklung der Informatikinfrastrukturen und der
+inzwischen systematischen Verwendung von Laptops durch die
+Studierenden sind die Kosten in diesem Bereich besonders bei den
+Verbrauchsartikeln stark angestiegen. Insbesondere für die Druckkosten
+sollte die HTA-FR nicht vollständig aufkommen müssen.
+Auf Antrag der Volkswirtschaftsdirektion,
 
 beschliesst:
-Art. 1
-Das Schulgeld und die Examensgebühren für die Hochschule für Technik
-und Architektur Freiburg werden wie folgt festgesetzt:
-I. Ordentliche Studenten
-Fr.
-
-1. Einschreibung (einmalige Leistung)
-2. Schulgeld (pro Semester):
-a) Studenten, deren Eltern im Kanton Wohnsitz haben
-
-50.–
-350.–
 
 1
 
-Hochschule für Technik und Architektur, Schulgeld und Gebüren - B
-
-b) Studenten, deren Eltern in einem anderen Kanton
-Wohnsitz haben
-c) Studenten, deren Eltern nicht in der Schweiz
-Wohnsitz haben
-d) Eingeschriebene Studenten auf Studienurlaub
-3. Gebühr für das Schlussexamen
-
 426.16
-
-1650.–
-2700.–
-50.–
-200.–
-
-II. Hörer
-Fr.
-
-1. Einschreibung (pro Jahr)
-2. Schulgeld (pro Wochenstunde und pro Semester):
-30 Franken, mindestens jedoch
-
-50.–
-150.–
-
-III. Praktikanten
-Die als Praktikanten zugelassenen Studenten bezahlen das gleiche
-Schulgeld wie die ordentlichen Studenten, deren Eltern im Kanton
-Wohnsitz haben.
-IV. Fort- und Weiterbildung
-Für die Fort- und Weiterbildungskurse wird das Schulgeld von der
-Volkswirtschaftsdirektion, auf Vorschlag der Schuldirektion, von Fall zu
-Fall festgelegt.
+Art. 1
+Bei der Einreichung des Gesuchs zur Aufnahme in die Hochschule für
+Technik und Architektur Freiburg (HTA-FR) wird eine nicht rückzahlbare
+Einschreibegebühr von 150 Franken erhoben.
 Art. 2
-Für die neuen Studenten ist das Schulgeld beim Studienbeginn fällig.
-Studenten, die die Schule während des Semesters verlassen, haben keinen
-Anspruch auf teilweise Rückerstattung des Schulgeldes.
+Für jedes Semester wird eine Studiengebühr von 500 Franken erhoben.
 Art. 3
-1 Eine Ermässigung des Schulgeldes kann gewährt werden, falls
-ausserordentliche Umstände dies rechtfertigen.
-2
-Die Volkswirtschaftsdirektion entscheidet auf Vorschlag der
-Schuldirektion über die Herabsetzung des Schulgeldes und setzt den
-Betrag fest.
-
-2
-
-Hochschule für Technik und Architektur, Schulgeld und Gebüren - B
-
-426.16
-
+Die Höhe der Einschreibe- und Studiengebühren wird jährlich von den
+zuständigen Organen der HES-SO festgelegt.
 Art. 4
-Der Beschluss vom 26. Juni 1990 über das Schulgeld an der
-Ingenieurschule und den angegliederten Schulen wird aufgehoben.
+Die Volkswirtschaftsdirektion kann ausnahmsweise die Studiengebühr in
+Einzelfällen und auf begründetes Gesuch hin ganz oder teilweise erlassen.
 Art. 5
-1 Dieser Beschluss tritt am 1. Januar 1993 in Kraft. Er ist zum ersten Mal
-auf die Schulgelder des Sommersemesters 1993 anwendbar.
-2
-Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+Die HTA-FR kann eine Gebühr von bis zu 200 Franken pro Jahr erheben:
+a) für die Zahlung der Aufenthaltstaxe der betroffenen Studierenden;
+b) für die Benützung der Informatikinfrastrukturen und für
+Informatikverbrauchsartikel.
+Art. 6
+Für die Erhebung der oben erwähnten Gebühren ist die Verwaltung der
+HTA-FR zuständig.
+Art. 7
+Der Beschluss vom 22. Dezember 1992 über das Schulgeld und die
+Gebühren der Hochschule für Technik und Architektur Freiburg (SGF
+426.16) wird aufgehoben.
+Art. 8
+Diese Verordnung wird rückwirkend auf den 1. September 2010 in Kraft
+gesetzt.
 
-3
+2
