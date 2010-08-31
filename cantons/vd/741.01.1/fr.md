@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "741.01.1"
 title: "RÈGLEMENT d'application de la loi vaudoise sur la circulation routière"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/59f7129a-b615-41ea-b5f6-9d21a092a46f/html"
+version: "2010-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/defaa5ba-568e-4060-b8a4-8bac2cd0f1c1/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19388"
 format: "portal-html"
 ---
@@ -49,7 +49,7 @@ arrête
 
 ###### Art. 2[^6]
 
-<sup>1</sup> Le trafic des véhicules lourds (art. 91 à 93 OCR) est interdit, outre le dimanche, les jours fériés énumérés dans la loi d'application de la législation fédérale sur le travail (du 29 novembre 1967 art. 6).
+<sup>1</sup> Le trafic des véhicules lourds est interdit tous les dimanches et les jours fériés suivants : Nouvel An, Vendredi Saint, lundi de Pâques, Ascension, lundi de Pentecôte, 1er août et Noël.
 
 # Chapitre III Prescriptions complémentaires de circulation routière (art. 106, al. 3, LCR; art. 2, ch. 6, LVCR)
 
