@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.451"
 title: "Direktionsverordnung über die Gebühren für Autopsien des Instituts für Pathologie der Medizinischen Fakultät der Universität Bern"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/131920/fr"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/131928/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23484"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 1er juin 2008
 
 Ordonnance de Direction
-fixant les émoluments pour les autopsies de l’Institut de pathologie
-de la Faculté de médecine de l’Université de Berne (ODEmo PAT)
-La Direction de l’instruction publique du canton de Berne,
-vu l’article 68, alinéa 2 de la loi du 5 septembre 1996 sur l’Université (LUni) [RSB 436.11] et l’article 122a
-de l’ordonnance du 27 mai 1998 sur l’Université (ordonnance sur l’Université, OUni) [RSB 436.111.1] ,
+fixant les émoluments pour les autopsies de l'Institut de pathologie
+de la Faculté de médecine de l'Université de Berne (ODEmo PAT)
+La Direction de l'instruction publique du canton de Berne,
+vu l'article 68, alinéa 2 de la loi du 5 septembre 1996 sur l'Université (LUni) [RSB 436.11] et l'article 122a
+de l'ordonnance du 27 mai 1998 sur l'Université (ordonnance sur l'Université, OUni) [RSB 436.111.1] ,
 arrête:
 
 Art. 1
@@ -51,7 +51,7 @@ en cas d’accidents (SUVA), l’assurance militaire (AM) ou des compagnies d’
 de pathologie facture ses prestations selon le tarif TARMED en vigueur.
 Art. 5
 Autopsies pratiquées pour les hôpitaux
-1 Pour les prestations qu’il fournit en faveur d’hôpitaux publics et privés, l’Institut de pathologie perçoit les
+1 Pour les prestations qu'il fournit en faveur d'hôpitaux publics et privés, l'Institut de pathologie perçoit les
 
 émoluments suivants:
 a
@@ -77,26 +77,25 @@ moelle épinière après fixation
 
 d
 
-section d’une cavité corporelle
+section d'une cavité corporelle
 
 500 points tarifaires.
 
 2 La valeur du point tarifaire est égale à 1 franc.
-3 La Direction de l’instruction publique peut, à la demande de l’Université, adapter la valeur du point
+3 La Direction de l'instruction publique peut, à la demande de l'Université, adapter la valeur du point
 
 tarifaire par la voie de la présente ordonnance.
-4 En dérogation à l’article 1, alinéa 2, lorsque les prestations concernent des personnes domiciliées dans
+4 ... [Abrogé le 9. 8. 2010]
+5 ... [Abrogé le 9. 8. 2010]
 
-le canton de Berne, les émoluments sont dus à raison de deux tiers par le canton (Direction de la santé
-publique et de la prévoyance sociale) et d’un tiers par l’hôpital qui délivre le mandat.
-5 Lorsque les prestations concernent des personnes domiciliées hors du canton de Berne, les
-
-émoluments sont entièrement dus par l’hôpital qui a délivré le mandat.
 Art. 6
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er août 2008.
 Berne, le 1er juin 2008
-Le directeur de l’instruction publique: Pulver
+Le directeur de l'instruction publique: Pulver
 Appendice
 1.6.2008 OD
 ROB 08–67; en vigueur dès le 1. 8. 2008
+Modification
+9.8.2010 OD
+ROB 10–62; en vigueur dès le 1. 9. 2010

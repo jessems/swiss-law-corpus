@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.451"
 title: "Direktionsverordnung über die Gebühren für Autopsien des Instituts für Pathologie der Medizinischen Fakultät der Universität Bern"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/131920/de"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/131928/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23484"
 format: "pdf"
 ---
@@ -49,36 +49,42 @@ Unfallversicherungsanstalt (SUVA), die Militärversicherung (MV) oder Privatvers
 erhebt das Institut für Pathologie Gebühren nach dem jeweils gültigen Medizinaltarif TARMED.
 Art. 5
 Autoptische Leistungen für auftraggebende Spitäler
-1 Für öffentliche oder private Spitäler berechnet das Pathologische Institut für seine autoptischen
+1 Für öffentliche oder private Spitäler berechnet das Institut für Pathologie für seine autoptischen
 
-Leistungen Gebühren nach folgendem Tarif:
+Leistungen Gebühren nach folgendem Tarif: [Fassung vom 9. 8. 2010]
 a
-b
-c
-d
 
-Autopsien inkl. Hirnsektion,
-Autopsien ohne Hirnsektion,
-Sektion fixiertes Gehirn oder Rückenmark,
-Sektion einer Körperhöhle.
+Autopsien mit Hirnsektion,
 
 1300 Taxpunkte
+
+[Fassung vom 9. 8. 2010]
+
+b
+
+Autopsien ohne Hirnsektion,
+
 1000 Taxpunkte
-500 Taxpunkte
+
+c
+
+Sektion fixiertes Gehirn oder
+Rückenmark,
+
 500 Taxpunkte
 
+d
+
+Sektion einer Körperhöhle.
+
 2 Der Wert des Taxpunktes beträgt einen Franken.
+
 3 Die Erziehungsdirektion kann den Wert des Taxpunktes auf Antrag der Universität mit dieser
 
 Direktionsverordnung anpassen.
+4 ... [Aufgehoben am 9. 8. 2010]
+5 ... [Aufgehoben am 9. 8. 2010]
 
-4 Betreffen die Leistungen Patientinnen und Patienten mit Wohnsitz im Kanton Bern, ist die Gebühr in
-
-Abweichung von Artikel 1 Absatz 2 zu zwei Dritteln vom Kanton (Gesundheits- und Fürsorgedirektion) und
-zu einem Drittel vom Auftrag gebenden Spital geschuldet.
-5 Betreffen die Leistungen Patienten mit Wohnsitz ausserhalb des Kantons Bern, ist die Gebühr
-
-vollumfänglich vom Spital, das den Auftrag erteilt hat, geschuldet.
 Art. 6
 Inkrafttreten
 Diese Verordnung tritt am 1. August 2008 in Kraft.
@@ -87,3 +93,6 @@ Der Erziehungsdirektor: Pulver
 Anhang
 1.6.2008 DV
 BAG 08–67, in Kraft am 1. 8. 2008
+Änderungen
+9.8.2010 DV
+BAG 10–62, in Kraft am1. 9. 2010
