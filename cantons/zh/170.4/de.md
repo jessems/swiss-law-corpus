@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.4"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/170.4-069.html"
+version: "2010-09-01"
+source: "https://zh.odat.ch/cc/170.4-070.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23437"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,17 +12,17 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Gesetz über die Information und den Datenschutz (IDG)
 
-(vom 12. Februar 2007)[^1]
+(vom 12. Februar 2007)[^1][^2]
 
 Der Kantonsrat,
 
-nach Einsichtnahme in die Anträge des Regierungsrates vom 9. November 2005[^2] und der Kommission für Staat und Gemeinden vom 15. September 2006,
+nach Einsichtnahme in die Anträge des Regierungsrates vom 9. November 2005[^3] und der Kommission für Staat und Gemeinden vom 15. September 2006,
 
 beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1[^3] Gegenstand und Zweck
+###### § 1 Gegenstand und Zweck
 
 <sup>1</sup> Dieses Gesetz regelt den Umgang der öffentlichen Organe mit Informationen.
 
@@ -31,13 +31,13 @@ beschliesst:
 - a. das Handeln der öffentlichen Organe transparent zu gestalten und damit die freie Meinungsbildung und die Wahrnehmung der demokratischen Rechte zu fördern sowie die Kontrolle des staatlichen Handelns zu erleichtern,
 - b. die Grundrechte von Personen zu schützen, über welche die öffentlichen Organe Daten bearbeiten.
 
-###### § 2[^3] Geltungsbereich
+###### § 2 Geltungsbereich
 
 <sup>1</sup> Dieses Gesetz gilt für die öffentlichen Organe. Für die Gerichte gilt es nur, soweit sie Verwaltungsaufgaben erfüllen.
 
 <sup>2</sup> Es gilt nicht, soweit öffentliche Organe am wirtschaftlichen Wettbewerb teilnehmen und dabei nicht hoheitlich handeln.
 
-###### § 3[^3] Begriffe
+###### § 3 Begriffe
 
 In diesem Gesetz bedeuten:
 
@@ -57,11 +57,11 @@ In diesem Gesetz bedeuten:
 
 ## 1. Im Allgemeinen
 
-###### § 4[^3] Transparenzprinzip
+###### § 4 Transparenzprinzip
 
 Das öffentliche Organ gestaltet den Umgang mit Informationen so, dass es rasch, umfassend und sachlich informieren kann.
 
-###### § 5[^3] Informationsverwaltung
+###### § 5 Informationsverwaltung
 
 <sup>1</sup> Das öffentliche Organ verwaltet seine Informationen so, dass das Verwaltungshandeln nachvollziehbar und die Rechenschaftsfähigkeit gewährleistet ist. Bearbeiten mehrere öffentliche Organe einen gemeinsamen Informationsbestand, regeln sie die Verantwortlichkeiten.
 
@@ -71,13 +71,13 @@ Das öffentliche Organ gestaltet den Umgang mit Informationen so, dass es rasch,
 
 <sup>4</sup> Für die kantonale Verwaltung regelt der Regierungsrat das Nähere in einer Verordnung.
 
-###### § 6[^3] Bearbeiten im Auftrag
+###### § 6 Bearbeiten im Auftrag
 
 <sup>1</sup> Das öffentliche Organ kann das Bearbeiten von Informationen Dritten übertragen, sofern keine rechtliche Bestimmung oder vertragliche Vereinbarung entgegensteht.
 
 <sup>2</sup> Es bleibt für den Umgang mit Informationen nach diesem Gesetz verantwortlich.
 
-###### § 7[^3] Informationssicherheit
+###### § 7 Informationssicherheit
 
 <sup>1</sup> Das öffentliche Organ schützt Informationen durch angemessene organisatorische und technische Massnahmen.
 
@@ -93,35 +93,35 @@ Das öffentliche Organ gestaltet den Umgang mit Informationen so, dass es rasch,
 
 ## 2. Besondere Grundsätze im Umgang mit Personendaten
 
-###### § 8[^3] Gesetzmässigkeit
+###### § 8 Gesetzmässigkeit
 
 <sup>1</sup> Das öffentliche Organ darf Personendaten bearbeiten, soweit dies zur Erfüllung seiner gesetzlich umschriebenen Aufgaben geeignet und erforderlich ist.
 
 <sup>2</sup> Das Bearbeiten besonderer Personendaten bedarf einer hinreichend bestimmten Regelung in einem formellen Gesetz.
 
-###### § 9[^3] Zweckbindung
+###### § 9 Zweckbindung
 
 <sup>1</sup> Das öffentliche Organ darf Personendaten nur zu dem Zweck bearbeiten, zu dem sie erhoben worden sind, soweit nicht eine rechtliche Bestimmung ausdrücklich eine weitere Verwendung vorsieht oder die betroffene Person im Einzelfall einwilligt.
 
 <sup>2</sup> Zu einem nicht personenbezogenen Zweck darf das öffentliche Organ Personendaten bearbeiten, wenn sie anonymisiert werden und aus den Auswertungen keine Rückschlüsse auf betroffene Personen möglich sind.
 
-###### § 10[^3] Vorabkontrolle
+###### § 10 Vorabkontrolle
 
 Das öffentliche Organ unterbreitet eine beabsichtigte Bearbeitung von Personendaten mit besonderen Risiken für die Rechte und Freiheiten der betroffenen Personen vorab der oder dem Beauftragten für den Datenschutz zur Prüfung.
 
-###### § 11[^3] Vermeidung des Personenbezugs
+###### § 11 Vermeidung des Personenbezugs
 
 <sup>1</sup> Das öffentliche Organ gestaltet Datenbearbeitungssysteme und -programme so, dass möglichst wenig Personendaten anfallen, die zur Aufgabenerfüllung nicht notwendig sind.
 
 <sup>2</sup> Es löscht, anonymisiert oder pseudonymisiert solche Personendaten, sobald und soweit dies möglich ist.
 
-###### § 12[^3] Erkennbarkeit der Beschaffung
+###### § 12 Erkennbarkeit der Beschaffung
 
 <sup>1</sup> Die Beschaffung von Personendaten und insbesondere der Zweck ihrer Bearbeitung müssen für die betroffene Person erkennbar sein.
 
 <sup>2</sup> Bei der Beschaffung von besonderen Personendaten ist der Inhaber der Datensammlung verpflichtet, die betroffene Person über den Zweck ihrer Bearbeitung zu informieren.
 
-###### § 13[^3] Qualitätssicherung
+###### § 13 Qualitätssicherung
 
 <sup>1</sup> Das öffentliche Organ kann zur Sicherstellung der Qualität der Informationsbearbeitung seine Verfahren, seine Organisation und seine technischen Einrichtungen durch eine unabhängige und anerkannte Stelle prüfen und bewerten lassen.
 
@@ -129,7 +129,7 @@ Das öffentliche Organ unterbreitet eine beabsichtigte Bearbeitung von Personend
 
 # III. Bekanntgabe von Informationen
 
-###### § 14[^3] Informationstätigkeit von Amtes wegen
+###### § 14 Informationstätigkeit von Amtes wegen
 
 <sup>1</sup> Das öffentliche Organ informiert von sich aus über seine Tätigkeiten von allgemeinem Interesse.
 
@@ -139,13 +139,13 @@ Das öffentliche Organ unterbreitet eine beabsichtigte Bearbeitung von Personend
 
 <sup>4</sup> Es macht ein Verzeichnis seiner Informationsbestände und deren Zwecke öffentlich zugänglich. Es kennzeichnet Informationsbestände, die Personendaten enthalten.
 
-###### § 15[^3] Medien
+###### § 15 Medien
 
 <sup>1</sup> Das öffentliche Organ nimmt bei seiner Informationstätigkeit nach Möglichkeit Rücksicht auf die Bedürfnisse der Medien.
 
 <sup>2</sup> Es kann die Akkreditierung von Medienschaffenden vorsehen.
 
-###### § 16[^3] Bekanntgabe von Personendaten – a. Allgemein
+###### § 16 Bekanntgabe von Personendaten – a. Allgemein
 
 <sup>1</sup> Das öffentliche Organ gibt Personendaten bekannt, wenn
 
@@ -155,7 +155,7 @@ Das öffentliche Organ unterbreitet eine beabsichtigte Bearbeitung von Personend
 
 <sup>2</sup> Einem anderen öffentlichen Organ sowie den Organen anderer Kantone oder des Bundes gibt es im Einzelfall Personendaten ausserdem bekannt, wenn das Organ, das Personendaten verlangt, diese zur Erfüllung seiner gesetzlichen Aufgaben benötigt.
 
-###### § 17[^3] b. Besondere Personendaten
+###### § 17 b. Besondere Personendaten
 
 <sup>1</sup> Das öffentliche Organ gibt besondere Personendaten bekannt, wenn
 
@@ -165,13 +165,13 @@ Das öffentliche Organ unterbreitet eine beabsichtigte Bearbeitung von Personend
 
 <sup>2</sup> Einem anderen öffentlichen Organ sowie den Organen anderer Kantone oder des Bundes gibt es im Einzelfall besondere Personendaten ausserdem bekannt, wenn das Organ, das besondere Personendaten verlangt, diese zur Erfüllung seiner gesetzlichen Aufgaben benötigt.
 
-###### § 18[^3] c. Für nicht personenbezogene Zwecke
+###### § 18 c. Für nicht personenbezogene Zwecke
 
 <sup>1</sup> Das öffentliche Organ kann Personendaten zur Bearbeitung für nicht personenbezogene Zwecke bekannt geben, sofern dies nicht durch eine rechtliche Bestimmung ausgeschlossen ist.
 
 <sup>2</sup> Die Empfängerin oder der Empfänger hat nachzuweisen, dass die Personendaten anonymisiert werden, aus den Auswertungen keine Rückschlüsse auf betroffene Personen möglich sind und die ursprünglichen Personendaten nach der Auswertung vernichtet werden.
 
-###### § 19[^3] d. Grenzüberschreitend
+###### § 19 d. Grenzüberschreitend
 
 An Empfängerinnen und Empfänger, die dem Europarats-Übereinkommen zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten nicht unterstehen, gibt das öffentliche Organ Personendaten bekannt, wenn
 
@@ -181,7 +181,7 @@ An Empfängerinnen und Empfänger, die dem Europarats-Übereinkommen zum Schutz 
 
 # IV. Informationszugangsrecht und weitere Rechtsansprüche
 
-###### § 20[^3] Zugang zu Informationen
+###### § 20 Zugang zu Informationen
 
 <sup>1</sup> Jede Person hat Anspruch auf Zugang zu den bei einem öffentlichen Organ vorhandenen Informationen.
 
@@ -189,7 +189,7 @@ An Empfängerinnen und Empfänger, die dem Europarats-Übereinkommen zum Schutz 
 
 <sup>3</sup> In nicht rechtskräftig abgeschlossenen Verwaltungs- und Verwaltungsjustizverfahren richtet sich das Recht auf Zugang zu Information nach dem massgeblichen Verfahrensrecht.
 
-###### § 21[^3] Schutz eigener Personendaten
+###### § 21 Schutz eigener Personendaten
 
 Die betroffene Person kann vom öffentlichen Organ verlangen, dass es
 
@@ -198,7 +198,7 @@ Die betroffene Person kann vom öffentlichen Organ verlangen, dass es
 - c. die Folgen des widerrechtlichen Bearbeitens beseitigt,
 - d. die Widerrechtlichkeit des Bearbeitens feststellt.
 
-###### § 22[^3] Sperren von Personendaten
+###### § 22 Sperren von Personendaten
 
 <sup>1</sup> Die betroffene Person kann die Bekanntgabe ihrer Personendaten an Private sperren lassen, wenn das öffentliche Organ aufgrund einer spezialgesetzlichen Bestimmung Personendaten voraussetzungslos bekannt geben kann.
 
@@ -206,7 +206,7 @@ Die betroffene Person kann vom öffentlichen Organ verlangen, dass es
 
 # V. Einschränkungen im Einzelfall
 
-###### § 23[^3] Interessenabwägung
+###### § 23 Interessenabwägung
 
 <sup>1</sup> Das öffentliche Organ verweigert die Bekanntgabe von Informationen ganz oder teilweise oder schiebt sie auf, wenn eine rechtliche Bestimmung oder ein überwiegendes öffentliches oder privates Interesse entgegensteht.
 
@@ -222,37 +222,37 @@ Die betroffene Person kann vom öffentlichen Organ verlangen, dass es
 
 # VI. Verfahren auf Zugang zu Information
 
-###### § 24[^3] Gesuch
+###### § 24 Gesuch
 
 <sup>1</sup> Wer Zugang zu Informationen gemäss § 20 Abs. 1 will, stellt ein schriftliches Gesuch.
 
 <sup>2</sup> Auf mündliche Anfragen hin kann das öffentliche Organ mündlich Auskunft erteilen.
 
-###### § 25[^3] Prüfung des Gesuchs
+###### § 25 Prüfung des Gesuchs
 
 <sup>1</sup> Das öffentliche Organ kann ein Gesuch ablehnen, wenn es sich auf Informationen bezieht, die bereits öffentlich sind und auf angemessene Weise zur Verfügung stehen. Dabei ist diese Quelle anzugeben.
 
 <sup>2</sup> Verursacht die Bearbeitung des Gesuchs dem öffentlichen Organ einen unverhältnismässigen Aufwand, kann es den Zugang zur Information vom Nachweis eines schutzwürdigen Interesses der gesuchstellenden Person abhängig machen.
 
-###### § 26[^3] Anhörung betroffener Dritter
+###### § 26 Anhörung betroffener Dritter
 
 <sup>1</sup> Will das öffentliche Organ Zugang zur Information gewähren und betrifft das Gesuch Personendaten oder als vertraulich klassifizierte Informationen, gibt das öffentliche Organ den betroffenen Dritten Gelegenheit zur Stellungnahme innert angemessener Frist.
 
 <sup>2</sup> Betrifft das Gesuch besondere Personendaten, lehnt das öffentliche Organ das Gesuch ab, wenn die betroffenen Dritten dem Zugang nicht ausdrücklich zustimmen.
 
-###### § 27[^3] Verfügung
+###### § 27 Verfügung
 
 <sup>1</sup> Das öffentliche Organ erlässt eine Verfügung, wenn es den Zugang zur gewünschten Information verweigern, einschränken oder aufschieben will.
 
 <sup>2</sup> Will es entgegen dem Willen Dritter Informationszugang gewähren, so teilt es dies den betroffenen Dritten mittels Verfügung mit.
 
-###### § 28[^3] Fristen
+###### § 28 Fristen
 
 <sup>1</sup> Das öffentliche Organ gewährt innert 30 Tagen seit dem Eingang des Gesuchs Zugang zur Information oder erlässt eine Verfügung über die Beschränkung des Zugangsrechts.
 
 <sup>2</sup> Kann das öffentliche Organ diese Frist nicht einhalten, teilt es vor deren Ablauf der gesuchstellenden Person unter Angabe der Gründe mit, wann der Entscheid über das Gesuch vorliegen wird.
 
-###### § 29[^3] Gebühren und Entgelte
+###### § 29 Gebühren und Entgelte
 
 <sup>1</sup> Das öffentliche Organ erhebt für die Bearbeitung von Gesuchen Privater eine Gebühr.
 
@@ -268,25 +268,27 @@ Die betroffene Person kann vom öffentlichen Organ verlangen, dass es
 
 # VII. Beauftragte oder Beauftragter für Datenschutz
 
-###### § 30[^4] Stellung
+###### § 30[^4][^5] Stellung und Lohn
 
 <sup>1</sup> Der Regierungsrat wählt eine Beauftragte oder einen Beauftragten für den Datenschutz auf eine Amtsdauer von vier Jahren. Die Wahl bedarf der Genehmigung durch den Kantonsrat.
 
-<sup>2</sup> Die oder der Beauftragte für den Datenschutz ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet. Sie oder er ist unabhängig.
+<sup>2</sup> Der Lohn der oder des Beauftragten für den Datenschutz entspricht 83% des Höchstbetrags der obersten Lohnklasse der kantonalen Angestellten.
+
+<sup>3</sup> Die oder der Beauftragte für den Datenschutz ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet. Sie oder er ist unabhängig.
 
 ###### § 31[^4] Personal
 
 <sup>1</sup> Das Personalrecht des Kantons findet auf die Beauftragte oder den Beauftragten und sein Personal Anwendung. Die Bestimmungen dieses Gesetzes bleiben vorbehalten.
 
-<sup>2</sup> Die oder der Beauftragte ist für die Einstellungen und Beförderungen seines Personals im Rahmen des vom Kantonsrat genehmigten Budgets zuständig.[^5]
+<sup>2</sup> Die oder der Beauftragte ist für die Einstellungen und Beförderungen seines Personals im Rahmen des vom Kantonsrat genehmigten Budgets zuständig.[^6]
 
 <sup>3</sup> Aufsichtsbehörde über die oder den Beauftragten ist die Geschäftsleitung des Kantonsrates.
 
-###### § 32[^5] Haushaltführung, Controlling und Rechnungslegung
+###### § 32[^6] Haushaltführung, Controlling und Rechnungslegung
 
-<sup>1</sup> Die oder der Beauftragte ist dem Gesetz über Contolling und Rechnungslegung (CRG)[^6] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+<sup>1</sup> Die oder der Beauftragte ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^7] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
-<sup>2</sup> Sie oder er ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 CRG[^6] gelten sinngemäss.
+<sup>2</sup> Sie oder er ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 CRG[^7] gelten sinngemäss.
 
 <sup>3</sup> Die oder der Beauftragte führt eine eigene Rechnung. Sie oder er unterbreitet dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie die Rechnung.
 
@@ -296,7 +298,7 @@ Die betroffene Person kann vom öffentlichen Organ verlangen, dass es
 
 <sup>2</sup> Die Gemeinden und die Organisationen gemäss § 3 regeln Wahl und Organisation selbstständig. Sie stellen sicher, dass die Beauftragten über die notwendigen fachlichen Voraussetzungen verfügen und in der Ausübung ihrer Aufgaben und Befugnisse unabhängig sind. Die oder der kantonale Beauftragte übt die Oberaufsicht aus.
 
-###### § 34[^3] Aufgaben
+###### § 34 Aufgaben
 
 Die oder der Beauftragte
 
@@ -308,43 +310,43 @@ Die oder der Beauftragte
 - f. beurteilt Erlasse und Vorhaben, die den Datenschutz betreffen,
 - g. bietet Aus- und Weiterbildungen in Fragen des Datenschutzes an.
 
-###### § 35[^3] Kontrollbefugnisse
+###### § 35 Kontrollbefugnisse
 
 <sup>1</sup> Die oder der Beauftragte kann bei öffentlichen Organen und bei beauftragten Dritten gemäss § 6 ungeachtet einer allfälligen Geheimhaltungspflicht Auskunft über das Bearbeiten von Daten einholen, Einsicht in die Daten nehmen und sich Bearbeitungen vorführen lassen, soweit es für ihre oder seine Tätigkeit notwendig ist.
 
 <sup>2</sup> Die öffentlichen Organe und die beauftragten Dritten wirken an der Feststellung des Sachverhaltes mit.
 
-###### § 36[^3] Empfehlungen und Einwirkungsbefugnisse
+###### § 36 Empfehlungen und Einwirkungsbefugnisse
 
 <sup>1</sup> Stellt die oder der Beauftragte eine Verletzung von Bestimmungen über den Datenschutz fest, so gibt sie oder er dem öffentlichen Organ eine Empfehlung ab, welche Massnahmen zu ergreifen sind.
 
 <sup>2</sup> Will das öffentliche Organ einer Empfehlung nicht folgen, erlässt es eine Verfügung.
 
-<sup>3</sup> Die oder der Beauftragte ist berechtigt, die Verfügung nach Massgabe des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^7] anzufechten.
+<sup>3</sup> Die oder der Beauftragte ist berechtigt, die Verfügung nach Massgabe des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^8] anzufechten.
 
-###### § 37[^3] Zusammenarbeit
+###### § 37 Zusammenarbeit
 
 Die oder der Beauftragte arbeitet zur Erfüllung der Kontrollaufgabe gemäss § 35 mit den Organen der anderen Kantone, des Bundes und des Auslandes, welche die gleichen Aufgaben erfüllen, zusammen.
 
-###### § 38[^3] Schweigepflicht
+###### § 38 Schweigepflicht
 
 Die oder der Beauftragte sowie die Mitarbeitenden sind in Bezug auf Informationen, die sie bei ihrer Tätigkeit zur Kenntnis nehmen, zur gleichen Verschwiegenheit verpflichtet wie das bearbeitende öffentliche Organ.
 
-###### § 39[^3] Berichterstattung
+###### § 39 Berichterstattung
 
 Die oder der Beauftragte berichtet dem Wahlorgan periodisch über Umfang und Schwerpunkte der Tätigkeiten, über wichtige Feststellungen und Beurteilungen sowie über die Wirkung des Gesetzes. Der Bericht wird veröffentlicht.
 
-###### § 39a[^8] Rechtsschutz
+###### § 39a[^9] Rechtsschutz
 
 <sup>1</sup> Gegen Anordnungen der oder des Beauftragten in personalrechtlichen oder administrativen Belangen kann bei der Verwaltungskommission der Geschäftsleitung des Kantonsrates Rekurs erhoben werden.
 
 <sup>2</sup> Die Schweigepflicht gemäss § 38 gilt auch für die Rechtsmittelinstanzen.
 
-<sup>3</sup> Im Übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^7].
+<sup>3</sup> Im Übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^8].
 
 # VIII. Strafbestimmungen
 
-###### § 40[^3] Vertragswidriges Bearbeiten von Personendaten
+###### § 40 Vertragswidriges Bearbeiten von Personendaten
 
 <sup>1</sup> Wer als beauftragte Person gemäss § 6 ohne ausdrückliche Ermächtigung des auftraggebenden öffentlichen Organs Personendaten für sich oder andere verwendet oder anderen bekannt gibt, wird mit Busse bestraft.
 
@@ -352,54 +354,55 @@ Die oder der Beauftragte berichtet dem Wahlorgan periodisch über Umfang und Sch
 
 # IX. Schluss- und Übergangsbestimmungen
 
-###### § 41[^3] Übergangsrecht
+###### § 41 Übergangsrecht
 
 Informationsbestände mit besonderen Personendaten, die bei Inkrafttreten dieses Gesetzes bestehen, darf das öffentliche Organ während fünf Jahren nach Inkrafttreten dieses Gesetzes bearbeiten oder bekannt geben, ohne dass die Voraussetzungen von § 8 Abs. 2 bzw. § 17 Abs. 1 lit. a erfüllt sind.
 
-###### § 42[^3] Anpassung von Bezeichnungen
+###### § 42 Anpassung von Bezeichnungen
 
 <sup>1</sup> In den folgenden Gesetzen wird der Ausdruck «Datenschutzgesetz» oder «Gesetz über den Schutz der Personendaten» ersetzt durch den Ausdruck «Gesetz über die Information und den Datenschutz»:
 
-- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^9]: § 3 Abs. 1 und 2,
-- b. Steuergesetz[^10]: § 122 Abs. 2.
+- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^10]: § 3 Abs. 1 und 2,
+- b. Steuergesetz[^11]: § 122 Abs. 2.
 
 <sup>2</sup> In den folgenden Gesetzen wird der Ausdruck «besonders schützenswerte Personendaten» oder «besonders schützenswerte Daten» ersetzt durch den Ausdruck «besondere Personendaten»:
 
-- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^9]: § 3 Abs. 1,
-- b. Finanzkontrollgesetz[^11]: § 25 Abs. 2.
+- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^10]: § 3 Abs. 1,
+- b. Finanzkontrollgesetz[^12]: § 25 Abs. 2.
 
-###### § 43[^3] Aufhebung bisherigen Rechts
+###### § 43 Aufhebung bisherigen Rechts
 
 Mit Inkrafttreten dieses Gesetzes wird das Datenschutzgesetz vom 6. Juni 1993 aufgehoben.
 
-###### § 44[^3] Anpassung anderer Erlasse
+###### § 44 Anpassung anderer Erlasse
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 
-- a. Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni 1926[^12]: . . .[^13]
-- b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981[^14]: . . .[^13]
-- c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungs-rechtspflegegesetz) vom 24. Mai 1959[^7]: . . .[^13]
-- d. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personal-gesetz) vom 27. September 1998[^15]: . . .[^13]
-- e. Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993[^16]: . . .[^13]
-- f. Archivgesetz vom 24. September 1995[^17]: . . .[^13]
-- g. Gesetz über den öffentlichen Personenverkehr vom 6. März 1988[^18]: . . .[^13]
-- h. Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 2006[^6]: . . .[^13]
+- a. Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni 1926[^13]: . . .[^14]
+- b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981[^15]: . . .[^14]
+- c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungs-rechtspflegegesetz) vom 24. Mai 1959[^8]: . . .[^14]
+- d. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personal-gesetz) vom 27. September 1998[^16]: . . .[^14]
+- e. Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993[^17]: . . .[^14]
+- f. Archivgesetz vom 24. September 1995[^18]: . . .[^14]
+- g. Gesetz über den öffentlichen Personenverkehr vom 6. März 1988[^19]: . . .[^14]
+- h. Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 2006[^7]: . . .[^14]
 
 [^1]: OS 62, 121.
-[^2]: ABl 2005, 1283.
-[^3]: In Kraft seit 1. Oktober 2008 (OS 63, 317).
+[^2]: Inkrafttreten: 1. Oktober 2008 (OS 63, 317).
+[^3]: ABl 2005, 1283.
 [^4]: §§ 30–33 in Kraft seit 1. Juni 2007 (OS 62, 136).
-[^5]: Fassung gemäss § 44 lit. h des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 135; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
-[^6]: LS 611.
-[^7]: LS 175.2.
-[^8]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^9]: LS 172.71.
-[^10]: LS 631.1.
-[^11]: LS 614.
-[^12]: LS 131.1.
-[^13]: Text siehe OS 62, 121.
-[^14]: LS 171.1.
-[^15]: LS 177.10.
-[^16]: LS 177.201.
-[^17]: LS 432.11.
-[^18]: LS 740.1.
+[^5]: Fassung gemäss G vom 12. April 2010 (OS 65, 518; ABl 2009, 2315). In Kraft seit 1. September 2010.
+[^6]: Fassung gemäss § 44 lit. h des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 135; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
+[^7]: LS 611.
+[^8]: LS 175.2.
+[^9]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^10]: LS 172.71.
+[^11]: LS 631.1.
+[^12]: LS 614.
+[^13]: LS 131.1.
+[^14]: Text siehe OS 62, 121.
+[^15]: LS 171.1.
+[^16]: LS 177.10.
+[^17]: LS 177.201.
+[^18]: LS 432.11.
+[^19]: LS 740.1.
