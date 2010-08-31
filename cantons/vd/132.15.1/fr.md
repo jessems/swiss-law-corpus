@@ -3,16 +3,16 @@ jurisdiction: "VD"
 number: "132.15.1"
 title: "TABLEAU des 19 districts et des 376 communes du Canton de Vaud"
 lang: "fr"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/133095/fr"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/133103/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23710"
 format: "pdf"
 ---
 
-Adopté le 16.06.1952, entrée en vigueur le 16.06.1952 - Etat au 01.01.2009 (en vigueur)
+Adopté le 16.06.1952, entrée en vigueur le 16.06.1952 - Etat au 01.09.2010 (en vigueur)
 
 TABLEAU
-des 19 districts et des 375 communes du Canton de Vaud
+des 19 districts et des 365 communes du Canton de Vaud
 (TDiCom)
 
 132.15.1
@@ -20,14 +20,16 @@ des 19 districts et des 375 communes du Canton de Vaud
 du 16 juin 1952
 
 Le présent tableau a été adopté par le Conseil d'Etat le 16.06.1952. Il comptait alors 388 communes. Après la fusion des
-communes de Bussy-sur-Morges et de Chardonney-sur-Morges (décret du 20.02.1961) ainsi que celle des communes de
-Montreux-Châtelard et de Montreux-Planches (décret du 16.05.1961), le Conseil d'Etat a adopté, en date du 06.02.1962, un
-nouveau tableau qui comprenait alors 386 communes. Suite à la fusion des communes de Romainmôtier et d'Envy (décret
-du 08.09.1969), de Lussery et de Villars-Lussery (décret du 13.05.1998), de Champmartin et de Cudrefin (décret
-du 03.07.2001), de La Rogivue et de Maracon (décret du 28.05.2002), d'Arrissoules et de Rovray (décret du 29.06.2004),
-de Rossens, de Sédeilles et de Villarzel (décret du 17.05.2005) d'Avenches et de Donatyre (décret du 20.09.2005) de
-Donneloye, de Mézery-près-Donneloye et de Gossens (décret du 04.09.2007) et d'Assens et de Malapalud (décret
-du 01.07.2008) le tableau comporte actuellement 375 communes.
+communes de Bussy-sur-Morges et Chardonney-sur-Morges (décret du 20.02.1961) ainsi que celle des communes de
+Montreux-Châtelard et Montreux-Planches (décret du 16.05.1961), le Conseil d'Etat a adopté, en date du 06.02.1962, un
+nouveau tableau qui comprenait alors 386 communes. Suite à la fusion des communes de Romainmôtier et Envy (décret
+du 08.09.1969), de Lussery et Villars-Lussery (décret du 13.05.1998), de Champmartin et Cudrefin (décret du 03.07.2001),
+de La Rogivue et Maracon (décret du 28.05.2002), d'Arrissoules et Rovray (décret du 29.06.2004), de Rossens, Sédeilles et
+Villarzel (décret du 17.05.2005) d'Avenches et Donatyre (décret du 20.09.2005) de Donneloye, Mézery-près-Donneloye et
+Gossens (décret du 04.09.2007) , d'Assens et Malapalud (décret du 01.07.2008), de Cully, Epesses, Grandvaux, Riex et
+Villette (décret du 02.02.2010), de Colombier, Echichens, Monnaz et Saint-Saphorin-sur-Morges (décret du 02.02.2010) et
+de Fontanezier, Romairon, Vaugondry et Villars-Burquin (décret du 15.06.2010), le tableau comporte
+actuellement 365 communes.
 Les numéros indiqués sont les numéros d'archives, invariables. Suite à certaines fusions de communes, la numération n'est
 donc pas toujours consécutive.
 décrète
@@ -281,7 +283,7 @@ Vuarrens
 106
 Art. 6
 
-DISTRICT DE GRANDSON (20 communes)
+DISTRICT DE GRANDSON (17 communes) 14
 
 1
 
@@ -292,7 +294,6 @@ Concise
 Corcelles-près-Concise
 Fiez
 Fontaines-sur-Grandson
-Fontanezier
 Giez
 Grandevent
 Grandson
@@ -301,10 +302,8 @@ Mutrux
 Novalles
 Onnens (Vaud)
 Provence
-Romairon
 Sainte-Croix
-Vaugondry
-Villars-Burquin
+Téveron
 Art. 7
 
 107
@@ -314,7 +313,6 @@ Art. 7
 111
 112
 113
-114
 115
 116
 117
@@ -323,9 +321,7 @@ Art. 7
 120
 121
 122
-123
 124
-125
 126
 
 DISTRICT DE LAUSANNE (12 communes)
@@ -375,38 +371,28 @@ Art. 9
 139
 140
 141
-DISTRICT DE LAVAUX (12 communes)
+DISTRICT DE LAVAUX (8 communes) 12
 
 1
 
+Bourg-en-Lavaux
+143
 Chexbres
-Cully
-Epesses
+142
 Forel (Lavaux)
-Grandvaux
+145
 Lutry
+147
 Puidoux
-Riex
+148
 Rivaz
-Saint-Saphorin (Lavaux)
+150
+Saint-Saphorin (Lavaux) 151
 Savigny
-Villette (Lavaux)
+152
 Art. 10
 
-142
-143
-144
-145
-146
-147
-148
-149
-150
-151
-152
-153
-
-DISTRICT DE MORGES ( 34 communes) 1
+DISTRICT DE MORGES (31 communes) 1, 13
 
 1
 
@@ -418,7 +404,6 @@ Bussy-Chardonney
 Chavannes-près-Renens
 Chigny
 Clarmont
-Colombier (Vaud)
 Denens
 Denges
 Echandens
@@ -429,13 +414,11 @@ Lavigny
 Lonay
 Lully (Vaud)
 Lussy-sur-Morges
-Monnaz
 Morges
 Préverenges
 Reverolle
 Romanel-sur-Morges
 Saint-Prex
-Saint-Saphorin-sur-Morges
 Saint-Sulpice (Vaud)
 Tolochenaz
 Vaux-sur-Morges
@@ -453,7 +436,6 @@ Yens
 160
 161
 162
-163
 164
 165
 166
@@ -464,13 +446,11 @@ Yens
 171
 172
 173
-174
 175
 176
 177
 178
 179
-180
 181
 182
 183
@@ -795,11 +775,15 @@ DISTRICT DU PAYS-D'ENHAUT (3 communes)
 Château-d'Oex
 Rossinière
 Rougemont
-Art. 17
 
 323
 324
 325
+
+132.15.1
+Art. 17
+
+Tableau des districts et des communes
 
 DISTRICT DE ROLLE (13 communes)
 
@@ -818,6 +802,7 @@ Perroy
 Rolle
 Tartegnin
 Vinzel
+Art. 18
 
 326
 327
@@ -832,11 +817,6 @@ Vinzel
 336
 337
 338
-
-132.15.1
-Art. 18
-
-Tableau des districts et des communes
 
 DISTRICT DE VEVEY (10 communes) 2
 
@@ -937,6 +917,11 @@ Yverdon-les-Bains
 387
 Yvonand
 388
+
+Division du territoire
+
+132.15.1
+
 Art. 20
 1
 
@@ -950,9 +935,9 @@ Tableau des modifications ( TDiCom )
 132.15.1
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.09.2010
 
-Tableau des 19 districts et des 375 communes du Canton de
+Tableau des 19 districts et des 365 communes du Canton de
 Vaud (TDiCom)
 
 132.15.1-01
@@ -1202,6 +1187,75 @@ Modification
 historique
 5
 
+132.15.1-12
+
+modif. en
+
+(RA/FAO 19.02.2010)
+
+ev le 01.05.2010
+
+(RA/FAO 16.04.2010)
+
+bloc le 02.02.2010
+Cette modiﬁcation résulte du décret du 02.02.2010 sur la fusion des communes de Cully, Epesses, Grandvaux, Riex et Villette, devenues Bourg-enLavaux, dès le 01.07.2011
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+02.05.2010
+historique
+Modification
+historique
+9
+
+132.15.1-13
+
+modif. en
+
+(RA/FAO 19.02.2010)
+
+ev le 01.05.2010
+
+(RA/FAO 16.04.2010)
+
+bloc le 02.02.2010
+Cette modiﬁcation résulte du décret du 02.02.2010 sur la fusion des communes de Colombier, Echichens, Monnaz et Saint-Saphorin-sur-Morges,
+devenues Echichens, dès le 01.07.2011
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+Modification
+historique
+10
+
+132.15.1-14
+
+modif. en
+
+(RA/FAO 25.06.2010)
+
+ev le 01.09.2010
+
+(RA/FAO 24.08.2010)
+
+bloc le 15.06.2010
+Cette modiﬁcation résulte du décret du 15.06.2010 sur la fusion des communes de Fontanezier, Romairon, Vaugondry et Villars-Burquin, devenues
+Tévenon , dès le 01.07.2011
+
+Art.
+6
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
 132.15.1
 
 Tableau des commentaires (TDiCom)
@@ -1210,5 +1264,5 @@ en vigueur
 
 lien vers acte en vigueur
 
-Tableau des 19 districts et des 375 communes du Canton de Vaud (TDiCom)
+Tableau des 19 districts et des 365 communes du Canton de Vaud (TDiCom)
 du 16.06.1952
