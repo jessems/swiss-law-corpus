@@ -4,8 +4,8 @@ sr: "0.831.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626"
 title: "Convention n<sup>o</sup> 102 du 28 juin 1952 concernant la norme minimum de la sécurité sociale (avec annexe)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20060524/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20060524-fr-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20100901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20100901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,17 +20,19 @@ Approuvée par l’Assemblée fédérale le 23 juin 19771
 Instrument de ratification déposé par la Suisse le 18 octobre 1977
 Entrée en vigueur pour la Suisse le 18 octobre 1978
 
-(Etat le 25 juillet 2006)
+(Etat le 1er septembre 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
-Convoquée à Genève par le Conseil d’administration du Bureau international du
+convoquée à Genève par le Conseil d’administration du Bureau international du
 Travail, et s’y étant réunie le 4 juin 1952, en sa trente-cinquième session,
-Après avoir décidé d’adopter diverses propositions relatives à la norme minimum de
+après avoir décidé d’adopter diverses propositions relatives à la norme minimum de
 la sécurité sociale, question qui est comprise dans le cinquième point à l’ordre du
 jour de la session,
-Après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
+après avoir décidé que ces propositions prendraient la forme d’une convention
+internationale,
 adopte, ce vingt-huitième jour de juin mil neuf cent cinquante-deux, la convention
-ci-après, qui sera dénommée Convention concernant la sécurité sociale (norme minimum), 1952:
+ci-après, qui sera dénommée Convention concernant la sécurité sociale (norme
+minimum), 1952:
 
 Partie I
 Dispositions générales
@@ -82,9 +84,9 @@ Tout Membre pour lequel la présente convention est en vigueur devra:
 a)
 
 appliquer:
-i) la Partie I;
-ii) trois au moins des Parties II, III, IV, V, VI, VII, VIII, IX et X, comprenant l’une au moins des Parties IV, V, VI, IX et X;
-iii) les dispositions correspondantes des Parties XI, XII et XIII;
+i) la Partie I,
+ii) trois au moins des Parties II, III, IV, V, VI, VII, VIII, IX et X, comprenant l’une au moins des Parties IV, V, VI, IX et X,
+iii) les dispositions correspondantes des Parties XI, XII et XIII,
 iv) la Partie XIV;
 
 b)
@@ -92,7 +94,8 @@ b)
 spécifier dans sa ratification quelles sont celles des Parties II à X pour lesquelles il accepte les obligations découlant de la convention.
 
 Art. 3
-1. Un Membre dont l’économie et les ressources médicales n’ont pas atteint un développement suffisant peut, si l’autorité compétente le désire et aussi longtemps
+1. Un Membre dont l’économie et les ressources médicales n’ont pas atteint un
+développement suffisant peut, si l’autorité compétente le désire et aussi longtemps
 qu’elle le juge nécessaire, se réserver le bénéfice, par une déclaration annexée à sa
 ratification, des dérogations temporaires figurant dans les articles suivants: 9 d);
 12 (2); 15 d); 18 (2); 21 c); 27 d); 33 b); 34 (3); 41 d); 48 c); 55 d) et 61 d).
@@ -129,7 +132,8 @@ Norme minimum de la sécurité sociale
 Art. 5
 Lorsqu’en vue de l’application de l’une quelconque des Parties II à X de la présente
 convention visées par sa ratification, un Membre est tenu de protéger des catégories
-prescrites de personnes formant au total au moins un pourcentage déterminé des salariés ou résidants, ce Membre doit s’assurer, avant de s’engager à appliquer ladite
+prescrites de personnes formant au total au moins un pourcentage déterminé des
+salariés ou résidants, ce Membre doit s’assurer, avant de s’engager à appliquer ladite
 Partie, que le pourcentage en question est atteint.
 Art. 6
 En vue d’appliquer les Parties II, III, IV, V, VIII (en ce qui concerne les soins médicaux), IX ou X de la présente convention, un Membre peut prendre en compte la
@@ -153,8 +157,8 @@ aux dispositions de la convention qui leur sont relatives.
 Partie II
 Soins médicaux3
 Art. 7
-Tout Membre pour lequel la présente Partie de la Convention est en vigueur doit garantir l’attribution de prestations aux personnes protégées lorsque leur état nécessite
-des soins médicaux de caractère préventif ou curatif, conformément aux articles
+Tout Membre pour lequel la présente Partie de la Convention est en vigueur doit
+garantir l’attribution de prestations aux personnes protégées lorsque leur état nécessite des soins médicaux de caractère préventif ou curatif, conformément aux articles
 ci-après de ladite Partie.
 Art. 8
 L’éventualité couverte doit comprendre tout état morbide quelle qu’en soit la cause,
@@ -162,7 +166,7 @@ la grossesse, l’accouchement et leurs suites.
 
 3
 
-Cette partie n’est pas appliquée par la Suisse (RO 1978 1491 art 1 al. 2).
+Cette partie n’est pas appliquée par la Suisse (RO 1978 1491 art. 1 al. 2).
 
 3
 
@@ -202,17 +206,17 @@ a)
 
 en cas d’état morbide:
 i) les soins de praticiens de médecine générale, y compris les visites à
-domicile;
+domicile,
 ii) les soins de spécialistes donnés dans des hôpitaux à des personnes hospitalisées ou non hospitalisées et les soins de spécialistes qui peuvent
-être donnés hors des hôpitaux;
+être donnés hors des hôpitaux,
 iii) la fourniture des produits pharmaceutiques essentiels sur ordonnance
-d’un médecin ou d’un autre praticien qualifié;
+d’un médecin ou d’un autre praticien qualifié,
 iv) l’hospitalisation lorsqu’elle est nécessaire;
 
 b)
 
 en cas de grossesse, d’accouchement et de leurs suites:
-i) les soins prénatals, les soins pendant l’accouchement et les soins postnatals, donnés soit par un médecin, soit par une sage-femme diplômée;
+i) les soins prénatals, les soins pendant l’accouchement et les soins postnatals, donnés soit par un médecin, soit par une sage-femme diplômée,
 ii) l’hospitalisation lorsqu’elle est nécessaire.
 
 2. Le bénéficiaire ou son soutien de famille peut être tenu de participer aux frais des
@@ -233,7 +237,9 @@ considérés comme appropriés, à recourir aux services généraux de santé mi
 disposition par les autorités publiques ou par d’autres organismes reconnus par les
 autorités publiques.
 Art. 11
-Les prestations mentionnées à l’art. 10 doivent, dans l’éventualité couverte, être garanties au moins aux personnes protégées qui ont accompli ou dont le soutien de famille a accompli un stage pouvant être considéré comme nécessaire pour éviter les
+Les prestations mentionnées à l’art. 10 doivent, dans l’éventualité couverte, être
+garanties au moins aux personnes protégées qui ont accompli ou dont le soutien de
+famille a accompli un stage pouvant être considéré comme nécessaire pour éviter les
 abus.
 Art. 12
 1. Les prestations mentionnées à l’art. 10 doivent être accordées pendant toute la
@@ -248,8 +254,8 @@ reconnu que des soins prolongés sont nécessaires.
 Partie III
 Indemnités de maladie4
 Art. 13
-Tout Membre pour lequel la présente Partie de la convention est en vigueur doit garantir aux personnes protégées l’attribution d’indemnités de maladie, conformément
-aux articles ci-après de ladite Partie.
+Tout Membre pour lequel la présente Partie de la convention est en vigueur doit
+garantir aux personnes protégées l’attribution d’indemnités de maladie, conformément aux articles ci-après de ladite Partie.
 Art. 14
 L’éventualité couverte doit comprendre l’incapacité de travail résultant d’un état
 morbide et entraînant la suspension du gain telle qu’elle est définie par la législation
@@ -257,7 +263,7 @@ nationale.
 
 4
 
-Cette partie n’est pas appliquée par la Suisse (RO 1978 1491 art 1 al. 2).
+Cette partie n’est pas appliquée par la Suisse (RO 1978 1491 art. 1 al. 2).
 
 5
 
@@ -323,9 +329,11 @@ Norme minimum de la sécurité sociale
 Partie IV
 Prestations de chômage5
 Art. 19
-Tout Membre pour lequel la présente Partie de la convention est en vigueur doit garantir aux personnes protégées l’attribution de prestations de chômage, conformément aux articles ci-après de ladite Partie.
+Tout Membre pour lequel la présente Partie de la convention est en vigueur doit
+garantir aux personnes protégées l’attribution de prestations de chômage, conformément aux articles ci-après de ladite Partie.
 Art. 20
-L’éventualité couverte doit comprendre la suspension du gain – telle qu’elle est définie par la législation nationale – due à l’impossibilité d’obtenir un emploi convenable dans le cas d’une personne protégée qui est capable de travailler et disponible
+L’éventualité couverte doit comprendre la suspension du gain – telle qu’elle est
+définie par la législation nationale – due à l’impossibilité d’obtenir un emploi convenable dans le cas d’une personne protégée qui est capable de travailler et disponible
 pour le travail.
 Art. 21
 Les personnes protégées doivent comprendre:
@@ -357,7 +365,7 @@ comme nécessaire pour éviter les abus.
 
 5
 
-Cette partie n’est pas appliquée par la Suisse (RO 1978 1491 art 1 al. 2).
+Cette partie n’est pas appliquée par la Suisse (RO 1978 1491 art. 1 al. 2).
 
 7
 
@@ -380,7 +388,9 @@ l’éventualité n’excèdent pas des limites prescrites, à 26 semaines au co
 d’une période de 12 mois.
 
 2. Au cas où la durée de la prestation serait échelonnée, en vertu de la législation
-nationale, selon la durée de la cotisation ou selon les prestations antérieurement reçues au cours d’une période prescrite, les dispositions de l’al. a) du par. 1 seront réputées satisfaites si la durée moyenne de la prestation comporte au moins
+nationale, selon la durée de la cotisation ou selon les prestations antérieurement
+reçues au cours d’une période prescrite, les dispositions de l’al. a) du par. 1 seront
+réputées satisfaites si la durée moyenne de la prestation comporte au moins
 13 semaines au cours d’une période de 12 mois.
 3. La prestation peut ne pas être versée pendant un délai de carence fixé aux sept
 premiers jours dans chaque cas de suspension du gain, en comptant les jours de
@@ -392,12 +402,14 @@ carence peuvent être adaptés aux conditions d’emploi.
 Partie V
 Prestations de vieillesse
 Art. 25
-Tout Membre pour lequel la présente Partie de la convention est en vigueur doit garantir aux personnes protégées l’attribution de prestations de vieillesse, conformément aux articles ci-après de ladite Partie.
+Tout Membre pour lequel la présente Partie de la convention est en vigueur doit
+garantir aux personnes protégées l’attribution de prestations de vieillesse, conformément aux articles ci-après de ladite Partie.
 Art. 26
 1. L’éventualité couverte sera la survivance au-delà d’un âge prescrit.
 2. L’âge prescrit ne devra pas dépasser soixante-cinq ans. Toutefois, un âge supérieur pourra être fixé par les autorités compétentes, eu égard à la capacité de travail
 des personnes âgées dans le pays dont il s’agit.
-3. La législation nationale pourra suspendre les prestations si la personne qui y aurait eu droit exerce certaines activités rémunérées prescrites, ou pourra réduire les
+3. La législation nationale pourra suspendre les prestations si la personne qui y
+aurait eu droit exerce certaines activités rémunérées prescrites, ou pourra réduire les
 prestations contributives lorsque le gain du bénéficiaire excède un montant prescrit,
 et les prestations non contributives lorsque le gain du bénéficiaire, ou ses autres ressources, ou les deux ensemble, excèdent un montant prescrit.
 
@@ -439,7 +451,8 @@ protégées des catégories de salariés ou des catégories de la population act
 
 b)
 
-conformément aux dispositions de l’art. 67, lorsque sont protégés tous les résidants dont les ressources pendant l’éventualité n’excèdent pas des limites
+conformément aux dispositions de l’art. 67, lorsque sont protégés tous les
+résidants dont les ressources pendant l’éventualité n’excèdent pas des limites
 prescrites.
 
 Art. 29
@@ -480,8 +493,9 @@ lorsqu’une prestation calculée conformément à la Partie XI, mais selon un p
 accompli, selon des règles prescrites, soit 10 années de cotisation ou d’emploi, soit 5
 années de résidence.
 4. Une réduction proportionnelle du pourcentage indiqué dans le tableau annexé à la
-Partie XI peut être opérée lorsque le stage pour la prestation qui correspond au pourcentage réduit est supérieur à 10 ans de cotisation ou d’emploi, mais inférieur à 30
-ans de cotisation ou d’emploi. Lorsque ledit stage est supérieur à 15 ans, une prestation réduite sera attribuée conformément au par. 2 du présent article.
+Partie XI peut être opérée lorsque le stage pour la prestation qui correspond au pourcentage réduit est supérieur à 10 ans de cotisation ou d’emploi, mais inférieur à
+30 ans de cotisation ou d’emploi. Lorsque ledit stage est supérieur à 15 ans, une
+prestation réduite sera attribuée conformément au par. 2 du présent article.
 5. Lorsque l’attribution de la prestation mentionnée aux par. 1, 3 ou 4 du présent
 article est subordonnée à l’accomplissement d’une période minimum de cotisation
 ou d’emploi, une prestation réduite doit être garantie, dans les conditions prescrites,
@@ -529,24 +543,26 @@ partielle sera permanente, ou diminution correspondante de l’intégrité physi
 
 d)
 
-perte de moyens d’existence subie par la veuve ou les enfants du fait du décès du soutien de famille; dans le cas de la veuve, le droit à la prestation peut
-être subordonné à la présomption, conformément à la législation nationale,
-qu’elle est incapable de subvenir à ses propres besoins.
+perte de moyens d’existence subie par la veuve ou les enfants du fait du
+décès du soutien de famille; dans le cas de la veuve, le droit à la prestation
+peut être subordonné à la présomption, conformément à la législation nationale, qu’elle est incapable de subvenir à ses propres besoins.
 
 Art. 33
 Les personnes protégées doivent comprendre:
 a)
 
 soit des catégories prescrites de salariés, formant au total 50 % au moins de
-l’ensemble des salariés et, pour les prestations auxquelles ouvre droit le décès du soutien de famille, également les épouses et les enfants des salariés de
-ces catégories;
+l’ensemble des salariés et, pour les prestations auxquelles ouvre droit le
+décès du soutien de famille, également les épouses et les enfants des salariés
+de ces catégories;
 
 b)
 
 soit, lorsqu’une déclaration a été faite en application de l’art. 3, des catégories prescrites de salariés, formant au total 50 % au moins de l’ensemble des
 salariés travaillant dans les entreprises industrielles qui emploient
-20 personnes au moins et, pour les prestations auxquelles ouvre droit le décès du soutien de famille, également les épouses et les enfants des salariés de
-ces catégories.
+20 personnes au moins et, pour les prestations auxquelles ouvre droit le
+décès du soutien de famille, également les épouses et les enfants des salariés
+de ces catégories.
 
 Art. 34
 1. En ce qui concerne un état morbide, les prestations doivent comprendre les soins
@@ -654,7 +670,8 @@ durée de l’éventualité; toutefois, en ce qui concerne l’incapacité de tr
 Partie VII
 Prestations aux familles
 Art. 39
-Tout Membre pour lequel la présente Partie de la convention est en vigueur doit garantir aux personnes protégées l’attribution de prestations aux familles, conformément aux articles ci-après de ladite Partie.
+Tout Membre pour lequel la présente Partie de la convention est en vigueur doit
+garantir aux personnes protégées l’attribution de prestations aux familles, conformément aux articles ci-après de ladite Partie.
 Art. 40
 L’éventualité couverte sera la charge d’enfants selon ce qui sera prescrit.
 Art. 41
@@ -709,7 +726,8 @@ La valeur totale des prestations attribuées conformément à l’art. 42 aux pe
 protégées devra être telle qu’elle représente:
 a)
 
-soit 3 pour cent du salaire d’un manœuvre ordinaire adulte masculin déterminé conformément aux règles posées à l’art. 66, multiplié par le nombre total des enfants de toutes les personnes protégées;
+soit 3 pour cent du salaire d’un manœuvre ordinaire adulte masculin déterminé conformément aux règles posées à l’art. 66, multiplié par le nombre
+total des enfants de toutes les personnes protégées;
 
 b)
 
@@ -717,19 +735,21 @@ soit 1,5 % du salaire susdit multiplié par le nombre total des enfants de tous
 les résidants.
 
 Art. 45
-Lorsque les prestations consistent en un paiement périodique, elles doivent être accordées pendant toute la durée de l’éventualité.
+Lorsque les prestations consistent en un paiement périodique, elles doivent être
+accordées pendant toute la durée de l’éventualité.
 
 Partie VIII
 Prestations de maternité6
 Art. 46
-Tout Membre pour lequel la présente Partie de la convention est en vigueur doit garantir aux personnes protégées l’attribution de prestations de maternité, conformément aux articles ci-après de ladite Partie.
+Tout Membre pour lequel la présente Partie de la convention est en vigueur doit
+garantir aux personnes protégées l’attribution de prestations de maternité, conformément aux articles ci-après de ladite Partie.
 Art. 47
 L’éventualité couverte sera la grossesse, l’accouchement et leurs suites, et la suspension du gain qui en résulte, telle qu’elle est définie par la législation nationale.
 6
 
 14
 
-Cette partie n’est pas appliquée par la Suisse (RO 1978 1471 art 1 al. 2).
+Cette partie n’est pas appliquée par la Suisse (RO 1978 1471 art. 1 al. 2).
 
 Norme minimum de la sécurité sociale
 
@@ -775,11 +795,13 @@ l’hospitalisation lorsqu’elle est nécessaire.
 
 3. Les soins médicaux mentionnés au par. 2 du présent article doivent tendre à préserver, à rétablir ou à améliorer la santé de la femme protégée, ainsi que son aptitude
 à travailler et à faire face à ses besoins personnels.
-4. Les départements gouvernementaux ou institutions attribuant les prestations médicales en cas de maternité doivent encourager les femmes protégées, par tous les
+4. Les départements gouvernementaux ou institutions attribuant les prestations
+médicales en cas de maternité doivent encourager les femmes protégées, par tous les
 moyens qui peuvent être considérés comme appropriés, à recourir aux services généraux de santé mis à leur disposition par les autorités publiques ou par d’autres organismes reconnus par les autorités publiques.
 Art. 50
-En ce qui concerne la suspension du gain résultant de la grossesse, de l’accouchement et de leurs suites, la prestation sera un paiement périodique calculé conformément aux dispositions soit de l’art. 65, soit de l’art. 66. Le montant du paiement périodique peut varier au cours de l’éventualité, à condition que le montant moyen soit
-conforme aux dispositions susdites.
+En ce qui concerne la suspension du gain résultant de la grossesse, de l’accouchement et de leurs suites, la prestation sera un paiement périodique calculé conformément aux dispositions soit de l’art. 65, soit de l’art. 66. Le montant du paiement
+périodique peut varier au cours de l’éventualité, à condition que le montant moyen
+soit conforme aux dispositions susdites.
 
 15
 
@@ -803,7 +825,8 @@ pourront pas être limités à une période de moindre durée.
 Partie IX
 Prestations d’invalidité
 Art. 53
-Tout Membre pour lequel la présente Partie de la convention est en vigueur doit garantir aux personnes protégées l’attribution de prestations d’invalidité, conformément aux articles ci-après de ladite Partie.
+Tout Membre pour lequel la présente Partie de la convention est en vigueur doit
+garantir aux personnes protégées l’attribution de prestations d’invalidité, conformément aux articles ci-après de ladite Partie.
 Art. 54
 L’éventualité couverte sera l’inaptitude à exercer une activité professionnelle, d’un
 degré prescrit, lorsqu’il est probable que cette inaptitude sera permanente ou lorsqu’elle subsiste après la cessation de l’indemnité de maladie.
@@ -846,7 +869,8 @@ protégées des catégories de salariés ou des catégories de la population act
 
 b)
 
-conformément aux dispositions de l’art. 67, lorsque sont protégés tous les résidants dont les ressources pendant l’éventualité n’excèdent pas des limites
+conformément aux dispositions de l’art. 67, lorsque sont protégés tous les
+résidants dont les ressources pendant l’éventualité n’excèdent pas des limites
 prescrites.
 
 Art. 57
@@ -898,7 +922,8 @@ durée de l’éventualité ou jusqu’à leur remplacement par une prestation d
 Partie X
 Prestations de survivants
 Art. 59
-Tout Membre pour lequel la présente Partie de la convention est en vigueur doit garantir aux personnes protégées l’attribution de prestations de survivants, conformément aux articles ci-aprês de ladite Partie.
+Tout Membre pour lequel la présente Partie de la convention est en vigueur doit
+garantir aux personnes protégées l’attribution de prestations de survivants, conformément aux articles ci-aprês de ladite Partie.
 Art. 60
 1. L’éventualité couverte doit comprendre la perte de moyens d’existence subie par
 la veuve ou les enfants du fait du décès du soutien de famille; dans le cas de la
@@ -948,29 +973,33 @@ protégées des catégories de salariés ou des catégories de la population act
 
 b)
 
-conformément aux dispositions de l’art. 67, lorsque sont protégés tous les résidants dont les ressources pendant l’éventualité n’excèdent pas des limites
+conformément aux dispositions de l’art. 67, lorsque sont protégés tous les
+résidants dont les ressources pendant l’éventualité n’excèdent pas des limites
 prescrites.
 
 Art. 63
 1. La prestation mentionnée à l’art. 62 doit, dans l’éventualité couverte, être garantie au moins:
 a)
 
-à une personne protégée dont le soutien de famille a accompli, selon des règles prescrites, un stage qui peut consister soit en 15 années de cotisation ou
-d’emploi, soit en 10 années de résidence;
+à une personne protégée dont le soutien de famille a accompli, selon des
+règles prescrites, un stage qui peut consister soit en 15 années de cotisation
+ou d’emploi, soit en 10 années de résidence;
 
 b)
 
 lorsqu’en principe les femmes et les enfants de toutes les personnes actives
 sont protégés, à une personne protégée dont le soutien de famille a accompli
 un stage de trois années de cotisation, à la condition qu’aient été versées, au
-nom de ce soutien de famille, au cours de la période active de sa vie, des cotisations dont le nombre moyen annuel atteint un chiffre prescrit.
+nom de ce soutien de famille, au cours de la période active de sa vie, des
+cotisations dont le nombre moyen annuel atteint un chiffre prescrit.
 
 2. Lorsque l’attribution de la prestation mentionnée au par. 1 est subordonnée à
 l’accomplissement d’une période minimum de cotisation ou d’emploi, une prestation
 réduite doit être garantie au moins:
 a)
 
-à une personne protégée dont le soutien de famille a accompli, selon des règles prescrites, un stage de 5 années de cotisation ou d’emploi;
+à une personne protégée dont le soutien de famille a accompli, selon des
+règles prescrites, un stage de 5 années de cotisation ou d’emploi;
 
 b)
 
@@ -995,7 +1024,8 @@ par. 2 du présent article.
 
 Assurance-vieillesse et survivants
 
-5. Pour qu’une veuve sans enfant présumée incapable de subvenir à ses propres besoins, ait droit à une prestation de survivant, une durée minimum du mariage peut
+5. Pour qu’une veuve sans enfant présumée incapable de subvenir à ses propres
+besoins, ait droit à une prestation de survivant, une durée minimum du mariage peut
 être prescrite.
 Art. 64
 Les prestations mentionnées aux art. 62 et 63 doivent être accordées pendant toute la
@@ -1038,7 +1068,8 @@ soit un ouvrier qualifié type défini conformément aux dispositions du paragra
 c)
 
 soit une personne dont le gain est égal ou supérieur aux gains de 75 % de
-toutes les personnes protégées, ces gains étant déterminés sur une base annuelle ou sur la base d’une période plus courte, selon ce qui sera prescrit;
+toutes les personnes protégées, ces gains étant déterminés sur une base
+annuelle ou sur la base d’une période plus courte, selon ce qui sera prescrit;
 
 Norme minimum de la sécurité sociale
 
@@ -1052,14 +1083,18 @@ personnes protégées.
 7. L’ouvrier qualifié type pour l’application de l’al. b) du paragraphe précédent sera
 choisi dans la classe occupant le plus grand nombre de personnes du sexe masculin
 protégées pour l’éventualité considérée, ou de soutiens de famille de personnes protégées, dans la branche qui occupe elle-même le plus grand nombre de ces personnes
-protégées ou de ces soutiens de famille; à cet effet, on utilisera la classification internationale type, par industrie, de toutes les branches d’activité économique, adoptée par le Conseil économique et social de l’Organisation des Nations Unies à sa
-septième session, le 27 août 1948, et qui est reproduite en annexe à la présente
+protégées ou de ces soutiens de famille; à cet effet, on utilisera la classification
+internationale type, par industrie, de toutes les branches d’activité économique,
+adoptée par le Conseil économique et social de l’Organisation des Nations Unies à
+sa septième session, le 27 août 1948, et qui est reproduite en annexe à la présente
 convention, compte tenu de toute modification qui pourrait lui être apportée.
-8. Lorsque les prestations varient d’une région à une autre, un ouvrier masculin qualifié pourra être choisi dans chacune des régions, conformément aux dispositions des
-par. 6 et 7 du présent article.
+8. Lorsque les prestations varient d’une région à une autre, un ouvrier masculin
+qualifié pourra être choisi dans chacune des régions, conformément aux dispositions
+des par. 6 et 7 du présent article.
 9. Le salaire de l’ouvrier masculin qualifié sera déterminé sur la base du salaire pour
 un nombre normal d’heures de travail fixé soit par des conventions collectives, soit,
-le cas échéant, par la législation nationale ou en vertu de celle-ci, soit par la coutume, y compris les allocations de vie chère s’il en est; lorsque les salaires ainsi déterminés diffèrent d’une région à l’autre et que le par. 8 du présent article n’est pas
+le cas échéant, par la législation nationale ou en vertu de celle-ci, soit par la coutume, y compris les allocations de vie chère s’il en est; lorsque les salaires ainsi
+déterminés diffèrent d’une région à l’autre et que le par. 8 du présent article n’est pas
 appliqué, on prendra le salaire médian.
 10. Les montants des paiements périodiques en cours attribués pour la vieillesse,
 pour les accidents du travail et les maladies professionnelles (à l’exception de ceux
@@ -1097,8 +1132,11 @@ Assurance-vieillesse et survivants
 5. Le manœuvre-type pour l’application de l’al. b) du paragraphe précédent sera
 choisi dans la classe occupant le plus grand nombre de personnes du sexe masculin
 protégées pour l’éventualité considérée, ou de soutiens de famille de personnes protégées, dans la branche qui occupe elle-même le plus grand nombre de ces personnes
-protégées ou de ces soutiens de famille; à cet effet, on utilisera la classification internationale type, par industrie, de toutes les branches d’activité économique, adoptée par le Conseil économique et social de l’Organisation des Nations Unies à sa
-septième session, le 27 août 1948, et qui est reproduite en annexe à la présente convention, compte tenu de toute modification qui pourrait lui être apportée.
+protégées ou de ces soutiens de famille; à cet effet, on utilisera la classification
+internationale type, par industrie, de toutes les branches d’activité économique,
+adoptée par le Conseil économique et social de l’Organisation des Nations Unies à
+sa septième session, le 27 août 1948, et qui est reproduite en annexe à la présente
+convention, compte tenu de toute modification qui pourrait lui être apportée.
 6. Lorsque les prestations varient d’une région à une autre, un manœuvre ordinaire
 adulte masculin pourra être choisi dans chacune des régions, conformément aux dispositions des par. 4 et 5 du présent article.
 7. Le salaire du manœuvre ordinaire adulte masculin sera déterminé sur la base du
@@ -1124,7 +1162,8 @@ des règles prescrites;
 
 b)
 
-le montant de la prestation ne peut être réduit que dans la mesure où les autres ressources de la famille du bénéficiaire dépassent des montants substantiels prescrits ou arrêtés par les autorités publiques compétentes conformément à des règles prescrites;
+le montant de la prestation ne peut être réduit que dans la mesure où les
+autres ressources de la famille du bénéficiaire dépassent des montants substantiels prescrits ou arrêtés par les autorités publiques compétentes conformément à des règles prescrites;
 
 c)
 
@@ -1136,7 +1175,8 @@ aux dispositions de l’art. 66;
 d)
 
 Les dispositions de l’al. c) seront considérées comme satisfaites si le montant total des prestations payées en vertu de la Partie en question dépasse
-d’au moins 30 % le montant total des prestations que l’on obtiendrait en appliquant les dispositions de l’art. 66 et les dispositions de:
+d’au moins 30 % le montant total des prestations que l’on obtiendrait en
+appliquant les dispositions de l’art. 66 et les dispositions de:
 
 0.831.102
 
@@ -1147,9 +1187,9 @@ ii)
 iii)
 iv)
 
-l’al. b) de l’art. 15 pour la Partie III;
-l’al. b) de l’art. 27 pour la Partie V;
-l’al. b) de l’art. 55 pour la Partie IX;
+l’al. b) de l’art. 15 pour la Partie III,
+l’al. b) de l’art. 27 pour la Partie V,
+l’al. b) de l’art. 55 pour la Partie IX,
 l’al. b) de l’art. 61 pour la Partie X.
 Tableau (annexe à la Partie XI)
 
@@ -1243,8 +1283,11 @@ aux personnes qui sont à la charge du bénéficiaire,
 
 c)
 
-aussi longtemps que l’intéressé reçoit en espèces une autre prestation de sécurité sociale à l’exception d’une prestation familiale, et pendant toute période durant laquelle il est indemnisé pour la même éventualité par une tierce
-partie, sous réserve que la partie de la prestation qui est suspendue ne dépasse pas l’autre prestation ou l’indemnité provenant d’une tierce partie;
+aussi longtemps que l’intéressé reçoit en espèces une autre prestation de
+sécurité sociale à l’exception d’une prestation familiale, et pendant toute
+période durant laquelle il est indemnisé pour la même éventualité par une
+tierce partie, sous réserve que la partie de la prestation qui est suspendue ne
+dépasse pas l’autre prestation ou l’indemnité provenant d’une tierce partie;
 
 d)
 
@@ -1261,9 +1304,10 @@ lorsque l’éventualité a été provoquée par une faute intentionnelle de l�
 
 g)
 
-dans les cas appropriés, lorsque l’intéressé néglige d’utiliser les services médicaux ou les services de réadaptation qui sont à sa disposition ou n’observe
-pas les règles prescrites pour la vérification de l’existence de l’éventualité ou
-pour la conduite des bénéficiaires de prestations;
+dans les cas appropriés, lorsque l’intéressé néglige d’utiliser les services
+médicaux ou les services de réadaptation qui sont à sa disposition ou
+n’observe pas les règles prescrites pour la vérification de l’existence de
+l’éventualité ou pour la conduite des bénéficiaires de prestations;
 
 h)
 
@@ -1301,7 +1345,8 @@ sont représentées, le droit d’appel peut n’être pas accordé.
 Art. 71
 1. Le coût des prestations attribuées en application de la présente convention et les
 frais d’administration de ces prestations doivent être financés collectivement par
-voie de cotisations ou d’impôts, ou par les deux voies conjointement, selon des modalités qui évitent que les personnes de faibles ressources n’aient à supporter une
+voie de cotisations ou d’impôts, ou par les deux voies conjointement, selon des
+modalités qui évitent que les personnes de faibles ressources n’aient à supporter une
 trop lourde charge et qui tiennent compte de la situation économique du Membre et
 de celle des catégories de personnes protégées.
 2. Le total des cotisations d’assurance à la charge des salariés protégés ne doit pas
@@ -1311,13 +1356,14 @@ des prestations en cas d’accidents du travail et de maladies professionnelles,
 dernières relèvent d’une branche spéciale.
 3. Le Membre doit assumer une responsabilité générale en ce qui concerne le service des prestations attribuées en application de la présente convention et prendre
 toutes les mesures nécessaires en vue d’atteindre ce but; il doit, s’il y a lieu,
-s’assurer que les études et calculs actuariels nécessaires concernant l’équilibre financier sont établis périodiquement et en tout cas préalablement à toute modification
-des prestations, du taux des cotisations d’assurance ou des impôts affectés à la couverture des éventualités en question.
+s’assurer que les études et calculs actuariels nécessaires concernant l’équilibre
+financier sont établis périodiquement et en tout cas préalablement à toute modification des prestations, du taux des cotisations d’assurance ou des impôts affectés à la
+couverture des éventualités en question.
 Art. 72
 1. Lorsque l’administration n’est pas assurée par une institution réglementée par les
 autorités publiques ou par un département gouvernemental responsable devant un
-parlement, des représentants des personnes protégées doivent participer à
-l’administration ou y être associés avec pouvoir consultatif dans des conditions prescrites; la législation nationale peut aussi prévoir la participation de représentants des
+parlement, des représentants des personnes protégées doivent participer à l’administration ou y être associés avec pouvoir consultatif dans des conditions prescrites;
+la législation nationale peut aussi prévoir la participation de représentants des
 employeurs et des autorités publiques.
 2. Le Membre doit assumer une responsabilité générale pour la bonne administration des institutions et services qui concourent à l’application de la présente convention.
 
@@ -1367,11 +1413,11 @@ b)
 les preuves qu’il a satisfait aux exigences statistiques formulées par:
 i) les art. 9 a), b), c) ou d); 15 a), b) ou d); 21 a) ou c); 27 a), b) ou d); 33
 a) ou b); 41 a), b) ou d); 48 a), b) ou c); 55 a), b) ou d); 61 a), b) ou d)
-quant au nombre des personnes protégées;
-ii) les art. 44, 65, 66 ou 67 quant aux montants des prestations;
-iii) l’al. a) du par. 2 de l’art. 18 quant à la durée des indemnités de maladie;
-iv) le par. 2 de l’art. 24 quant à la durée des prestations de chômage;
-v) le par. 2 de l’art. 71 quant à la proportion des ressources qui proviennent des cotisations d’assurance des salariés protégés;
+quant au nombre des personnes protégées,
+ii) les art. 44, 65, 66 ou 67 quant aux montants des prestations,
+iii) l’al. a) du par. 2 de l’art. 18 quant à la durée des indemnités de maladie,
+iv) le par. 2 de l’art. 24 quant à la durée des prestations de chômage,
+v) le par. 2 de l’art. 71 quant à la proportion des ressources qui proviennent des cotisations d’assurance des salariés protégés,
 
 RS 0.820.1
 
@@ -1394,7 +1440,8 @@ des gens de mer, 19468, et dans la convention sur les pensions des gens de mer,
 19469.
 2. Un Membre peut exclure les marins et les marins pêcheurs du nombre, soit des
 salariés, soit des personnes de la population active, soit des résidants, pris en compte
-pour le calcul du pourcentage des salariés ou des résidants qui sont protégés en application de l’une quelconque des Parties II à X couvertes par la ratification.
+pour le calcul du pourcentage des salariés ou des résidants qui sont protégés en
+application de l’une quelconque des Parties II à X couvertes par la ratification.
 
 Partie XV
 Dispositions finales
@@ -1444,8 +1491,8 @@ plus approfondi de la situation à l’égard desdits territoires.
 2. Les engagements mentionnés aux al. a) et b) du par. 1 du présent article seront
 réputés parties intégrantes de la ratification et porteront des effets identiques.
 3. Tout Membre pourra renoncer, par une nouvelle déclaration, à tout ou partie des
-réserves contenues dans sa déclaration antérieure en vertu des al. b), c) et d) du par.
-1 du présent article.
+réserves contenues dans sa déclaration antérieure en vertu des al. b), c) et d) du
+par. 1 du présent article.
 4. Tout Membre pourra, pendant les périodes au cours desquelles la présente convention peut être dénoncée conformément aux dispositions de l’art. 82, communiquer au Directeur général une nouvelle déclaration modifiant à tout autre égard les
 termes de toute déclaration antérieure et faisant connaître la situation dans des territoires déterminés.
 Art. 81
@@ -1454,7 +1501,8 @@ Travail conformément aux par. 4 et 5 de l’art. 35 de la Constitution de
 l’Organisation internationale du Travail11 doivent indiquer si les dispositions de la
 convention ou des Parties auxquelles elles se réfèrent seront appliquées dans le territoire avec ou sans modifications; lorsque la déclaration indique que les dispositions
 de la convention ou de certaines de ses Parties s’appliquent sous réserve de modifications, elle doit spécifier en quoi consistent lesdites modifications.
-2. Le Membre ou les Membres ou l’autorité internationale intéressés pourront renoncer entièrement ou partiellement, par une déclaration ultérieure, au droit
+2. Le Membre ou les Membres ou l’autorité internationale intéressés pourront
+renoncer entièrement ou partiellement, par une déclaration ultérieure, au droit
 d’invoquer une modification indiquée dans une déclaration antérieure.
 3. Le Membre ou les Membres ou l’autorité internationale intéressés pourront, pendant les périodes au cours desquelles la convention peut être dénoncée conformément aux dispositions de l’art. 82, communiquer au Directeur général une nouvelle
 
@@ -1529,8 +1577,8 @@ b)
 revision, la présente convention cesserait d’être ouverte à la ratification des
 Membres.
 
-2. La présente convention demeurerait en tout cas en vigueur dans sa forme et teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention
-portant revision.
+2. La présente convention demeurerait en tout cas en vigueur dans sa forme et
+teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention portant revision.
 Art. 87
 Les versions française et anglaise du texte de la présente convention font également
 foi.
@@ -1575,7 +1623,17 @@ Branches 2 – 3. Industries manufacturières:
 22.
 23.
 24.
-
+25.
+26.
+27.
+28.
+29.
+30.
+31.
+32.
+33.
+34.
+35.
 36.
 37.
 38.
@@ -1604,25 +1662,11 @@ Construction de machines (à l’exclusion des machines électriques)
 Construction de machines, appareils et fournitures électriques
 Construction de matériel de transport
 Industries manufacturières diverses
+Branche 4. Construction:
 
 40.
 
 Construction
-
-25.
-26.
-27.
-28.
-29.
-30.
-31.
-32.
-33.
-34.
-35.
-
-Branche 4. Construction:
-
 31
 
 0.831.102
@@ -1655,6 +1699,7 @@ Branche 7. Transports, entrepôts et communications:
 Transports
 Entrepôts et magasins
 Communications
+Branche 8. Services:
 
 81.
 82.
@@ -1665,34 +1710,34 @@ Services gouvernementaux
 Services fournis au public et aux entreprises
 Services des loisirs
 Services personnels
+Branche 9. Activités mal désignées:
 
 90.
 
-Activités mal désignées
-
-Branche 8. Services:
-
-Branche 9. Activités mal désignées:
-
 32
+
+Activités mal désignées
 
 0.831.102
 
 Norme minimum de la sécurité sociale
 
-Champ d'application le 24 mai 200613
+Champ d’application le 1er septembre 201013
 Etats parties
 
 Ratification
 Déclaration de
 succession (S)
 
+Albanie
 Allemagne
 Autriche
 Barbade
 Belgique
 Bolivie*
 Bosnie et Herzégovine
+Brésil
+Bulgarie
 Chypre
 Congo (Kinshasa)
 Costa Rica
@@ -1712,6 +1757,7 @@ Luxembourg
 Macédoine
 Mauritanie
 Mexique
+Monténégro
 Niger
 Norvège
 Pays-Bas
@@ -1721,17 +1767,17 @@ Portugal
 République tchèque
 Royaume-Uni
 Ile de Man
-Sénégal
-Serbie
-Slovaquie
-Slovénie
+Roumanie
 
+18 janvier
 21 février
 4 novembre
 11 juillet
 26 novembre
 31 janvier
 2 juin
+15 juin
+14 juillet
 3 septembre
 3 avril
 16 mars
@@ -1751,6 +1797,7 @@ Slovénie
 17 novembre
 15 juillet
 12 octobre
+3 juin
 9 août
 30 septembre
 11 octobre
@@ -1760,21 +1807,21 @@ Slovénie
 1er janvier
 27 avril
 22 septembre
-22 octobre
-24 novembre
-1er janvier
-29 mai
+15 octobre
 
 13
 
 Entrée en vigueur
 
+2006
 1958
 1969
 1972
 1959
 1977
 1993 S
+2009
+2008
 1991
 1987
 1972
@@ -1794,6 +1841,7 @@ Entrée en vigueur
 1991 S
 1968
 1961
+2006 S
 1966
 1954
 1962
@@ -1803,17 +1851,17 @@ Entrée en vigueur
 1993 S
 1954
 1960
-1962
-2000 S
-1993 S
-1992 S
+2009
 
+18 janvier
 21 février
 4 novembre
 11 juillet
 26 novembre
 31 janvier
 2 juin
+15 juin
+14 juillet
 3 septembre
 3 avril
 16 mars
@@ -1833,6 +1881,7 @@ Entrée en vigueur
 17 novembre
 15 juillet
 12 octobre
+3 juin
 9 août
 30 septembre
 11 octobre
@@ -1842,17 +1891,17 @@ Entrée en vigueur
 1er janvier
 27 avril
 22 septembre
-22 octobre
-20 décembre
-1er janvier
-29 mai
+15 octobre
 
+2007
 1959
 1970
 1973
 1960
 1978
 1993
+2010
+2009
 1992
 1988
 1973
@@ -1872,6 +1921,7 @@ Entrée en vigueur
 1991
 1969
 1962
+2006
 1967
 1955
 1963
@@ -1881,13 +1931,11 @@ Entrée en vigueur
 1993
 1955
 1960
-1963
-1955
-1993
-1992
+2010
 
+RO 1978 1657, 1985 307, 1989 1480, 2002 2661, 2006 2983 et 2010 4241.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 33
 
@@ -1901,11 +1949,19 @@ Ratification
 Déclaration de
 succession (S)
 
+Sénégal
+Serbie
+Slovaquie
+Slovénie
 Suède
 Suisse*
 Turquie
 Venezuela
 
+22 octobre
+24 novembre
+1er janvier
+29 mai
 12 août
 18 octobre
 29 janvier
@@ -1915,16 +1971,28 @@ Venezuela
 
 Entrée en vigueur
 
+1962
+2000 S
+1993 S
+1992 S
 1953
 1977
 1975
 1982
 
+22 octobre
+20 décembre
+1er janvier
+29 mai
 27 avril
 18 octobre
 29 janvier
 5 novembre
 
+1963
+1955
+1993
+1992
 1955
 1978
 1976
@@ -1935,8 +2003,8 @@ Réserves et déclarations, voir ci-après.
 Réserves et déclarations
 Bolivie
 En vertu de l’art. 3, par. 1, de la convention, le gouvernement se réserve le bénéfice
-des dérogations temporaires figurant dans les art. 9 d), 12 (2), 15 d), 18 (2), 27 d), 33
-b), 34 (3), 41 d), 48 c), 55 d) et 61 d).
+des dérogations temporaires figurant dans les art. 9 d), 12 (2), 15 d), 18 (2), 27 d),
+33 b), 34 (3), 41 d), 48 c), 55 d) et 61 d).
 Suisse14
 En application de l’art. 2 b) de la convention, la Suisse a accepté les obligations des
 parties V, VI, VII, IX et X.
