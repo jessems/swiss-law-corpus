@@ -4,8 +4,8 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/63"
 title: "Verordnung vom 22. Dezember 2004 über die Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten"
 lang: "de"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/63/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-63-20060801-de-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/63/20100901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-63-20100901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Industrieschutzelemente und
 die beweglichen Teilbeträge bei der Einfuhr
 von Erzeugnissen aus Landwirtschaftsprodukten
-vom 22. Dezember 2004 (Stand am 18. Juli 2006)
+vom 22. Dezember 2004 (Stand am 1. September 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 und 10 des Bundesgesetzes vom 13. Dezember 19741
@@ -42,7 +42,8 @@ Festlegung der beweglichen Teilbeträge
 Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement festgesetzt.
 2 Sie werden jährlich überprüft und bei Bedarf neu festgesetzt, sofern nicht wesent-
 
-liche Preisänderungen kürzere Fristen bedingen.
+liche Preisänderungen oder eine Änderung der Zollansätze der entsprechenden
+Grundstoffe kürzere Fristen bedingen.2
 Art. 4
 
 Berechnung der beweglichen Teilbeträge für präferenzberechtigte
@@ -51,27 +52,30 @@ Einfuhren aus EU-Mitgliedsländern
 1 Für präferenzberechtigte Einfuhren aus EU-Mitgliedsländern wird der bewegliche
 
 Teilbetrag gemäss den Bestimmungen in der Tabelle IV des Protokolls Nr. 2 vom
-26. Oktober 20042 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse
+26. Oktober 20043 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse
 festgesetzt.
-2 Bei
+2 Das Eidgenössische Finanzdepartement kann im Einvernehmen mit dem Eidge-
 
-Preisentwicklungen, die zu starken Abweichungen von den im Protokoll
-Nr. 2 (Abs. 1) festgelegten Preisunterschieden führen, kann das Eidgenössischen
-Finanzdepartement im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement aufgrund des Unterschiedes zwischen den inländischen und den
-EU-Marktpreisen vorübergehend kleinere bewegliche Teilbeträge festsetzen.
-
+nössischen Volkswirtschaftsdepartement aufgrund des Unterschiedes zwischen den
 AS 2005 523
 1
 SR 632.111.72
 2
+Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Sept. 2010
+(AS 2010 3543).
+3
 SR 0.632.401.2
 
 1
 
 632.111.722
-Art. 5
 
 Schweizerischer Zolltarif
+
+inländischen und den EU-Marktpreisen oder aufgrund einer Änderung der Zollansätze der entsprechenden Grundstoffe die beweglichen Teilbeträge vorübergehend
+anpassen; dabei dürfen die Grundbeträge nach Tabelle IV des Protokolls Nr. 2 nicht
+überschritten werden. 4
+Art. 5
 
 Berechnung für andere als präferenzberechtigte Einfuhren
 aus EU-Mitgliedsländern
@@ -91,7 +95,7 @@ ausländischen Preise von den Preisunterschieden bei Weichweizen abgeleitet.
 4 Bei Eiern, Pflanzenfett und Kristallzucker entspricht der Unterschied zwischen den
 
 in- und ausländischen Grundstoffpreisen den Abgaben, die bei der Einfuhr von Eiern
-in Schalen der Zolltarif-Nummer3 0407.0010, von anderen zubereiteten Speisefetten,
+in Schalen der Zolltarif-Nummer5 0407.0010, von anderen zubereiteten Speisefetten,
 ohne Milchfettgehalt, der Zolltarif-Nummer 1517.9099 bzw. von Kristallzucker der
 Zolltarif-Nummer 1701.9999 erhoben werden.
 Art. 6
@@ -104,21 +108,24 @@ Art. 7
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Oktober 19954 über die Berechnung der beweglichen
+Die Verordnung vom 18. Oktober 19956 über die Berechnung der beweglichen
 Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten wird
 aufgehoben.
 Art. 8
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Februar 2005 in Kraft.5
+Diese Verordnung tritt am 1. Februar 2005 in Kraft.7
 
-3
 4
 5
+6
+7
 
 2
 
+Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Sept. 2010
+(AS 2010 3543).
 SR 632.10 Anhang
 [AS 1995 4798 5214, 1998 1592 Art. 2, 1999 303 Ziff. I 7 314 Art. 3 1514 Art. 2 1517
 Ziff. II 1653 1710 3579 Ziff. II, 2001 2091 Anhang Ziff. 8]
@@ -129,7 +136,7 @@ Der Beschluss über das Inkrafttreten erfolgte mit Präsidialentscheid vom 26. J
 Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr
 von Erzeugnissen aus Landwirtschaftsprodukten
 
-Anhang6
+Anhang8
 (Art. 2 und 5 Abs. 1)
 
 Fr. je
@@ -162,7 +169,7 @@ brutto
 1704.1030
 1704.9010
 1704.9020
-6
+8
 
 10.—
 10.—
