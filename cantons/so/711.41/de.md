@@ -3,775 +3,511 @@ jurisdiction: "SO"
 number: "711.41"
 title: "Kantonale Verordnung über Grundeigentümerbeiträge und -gebühren"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/77631/de"
+version: "2010-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/711.41/versions/3271/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15585"
-format: "pdf"
+format: "lexwork"
 ---
 
 711.41
-Kantonale Verordnung über
-Grundeigentümerbeiträge und
--gebühren1)
-(Grundeigentümerbeitragsverordnung)
-KRB vom 3. Juli 1978 (Stand 1. Januar 2008)
+
+Kantonale Verordnung über Grundeigentümerbeiträge und -gebühren\*
+
+Vom 03.07.1978 (Stand 01.09.2010)
 
 Der Kantonsrat von Solothurn
-2
-gestützt auf § 117 des Planungs- und Baugesetzes vom 3. Juli 1978 )
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
-9. März 1967, sowie nach Kenntnisnahme von Botschaft und Entwurf vom
-11. September 1990
+
+gestützt auf § 117 des Planungs- und Baugesetzes (PBG) vom 3. Juli 1978[^1] und §§ 117 bis 121 des Gesetzes über Wasser, Boden und Abfall (GWBA) vom 4. März 2009[^2]
+
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 9. März 1967, sowie nach Kenntnisnahme von Botschaft und Entwurf vom 11. September 1990\*
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-I. Geltungs- und Anwendungsbereich
-§ 1.
-1. Geltungsbereich
-3
-Diese Verordnung ) vollzieht die Vorschriften des Planungs- und Baugesetzes über Erschliessungsbeiträge und -gebühren. Sie gilt unter Vorbehalt
-von § 2 für alle Gemeinden des Kantons .
-4
+# 1. Allgemeine Bestimmungen
 
-§ 2. )
+## 1.1. Geltungs- und Anwendungsbereich
 
-2. Reglemente der Gemeinden
-a) fakultativer Inhalt
-1
-Die Gemeinden können neben den in dieser Verordnung ausdrücklich
-genannten Fällen abweichende Bestimmungen erlassen über:
-a) die Berechnungsgrundlage für die Erschliessungsbeiträge an Anlagen
-der Abwasserbeseitigung und Wasserversorgung in dem Sinne, dass –
-unter Einhaltung der Mindestansätze und Beachtung der Grundsätze
-2
-zu §§ 10–12 – Pauschalansätze pro m erschlossenen Landes erhoben
-werden;
-b) die von den Grundeigentümern zu übernehmenden Anteile an die
-Erschliessungskosten, wobei die Mindestansätze von §§ 42, 44 und 48
-zu beachten sind;
-c) die Berechnungsgrundlage zur Bemessung der Gebühren;
-d) die Zuständigkeit der Gemeindebehörden.
-________________
-1
+###### § 1 1. Geltungsbereich
 
-)
-)
-)
-4
-)
-2
-3
+<sup>1</sup> Diese Verordnung vollzieht die Vorschriften des Planungs- und Baugesetzes (PBG) sowie des Gesetzes über Wasser, Boden und Abfall (GWBA) über Erschliessungsbeiträge und -gebühren. Sie gilt unter Vorbehalt von § 2 für alle Gemeinden des Kantons.\*
 
-Titel Fassung vom 26. Februar 1992; GS 92, 406.
-Fassung vom 17. Mai 1992; BGS 711.11.
-Fassung vom 26. Februar 1992.
-§ 2 Fassung vom 26. Februar 1992.
+###### § 2\* 2. Reglemente der Gemeinden a) fakultativer Inhalt
 
-1
+<sup>1</sup> Die Gemeinden können neben den in dieser Verordnung ausdrücklich genannten Fällen abweichende Bestimmungen erlassen über:
 
-711.41
-2
+- a) die Berechnungsgrundlage für die Erschliessungsbeiträge an Anlagen der Abwasserbeseitigung und Wasserversorgung in dem Sinne, dass – unter Einhaltung der Mindestansätze und Beachtung der Grundsätze zu §§ 10-12 - Pauschalansätze pro m² erschlossenen Landes erhoben werden;
+- b) die von den Grundeigentümern zu übernehmenden Anteile an die Erschliessungskosten, wobei die Mindestansätze von §§ 42, 44 und 48 zu beachten sind;
+- c)\* die Berechnungsgrundlage zur Bemessung der Gebühren, wobei die von § 47 Absatz 1 und § 51 vorgesehene Aufteilung der Benützungsgebühr in eine Grund- und eine Verbrauchsgebühr zwingend ist;
+- d) die Zuständigkeit der Gemeindebehörden.
 
-Die Gemeinden können im übrigen ergänzende Bestimmungen erlassen,
-1
-wenn diese Verordnung ) ein Gebiet nicht abschliessend regelt.
-§ 3.
-b) obligatorischer Inhalt
-Die Gemeinden haben in einem Reglement zu regeln:
-a) die Gebührenansätze für den Anschluss an die Anlagen der Abwasserbeseitigung und der Wasserversorgung;
-b) die Gebührenansätze für die Benützung der Anlagen der Abwasserbeseitigung und der Wasserversorgung;
-c) die Höhe der Ersatzabgaben für Abstellplätze.
-§ 4.
-3. Genehmigung des Regierungsrates
-Die Reglementsvorschriften der Gemeinden bedürfen zu ihrer Gültigkeit
-der Genehmigung durch den Regierungsrat.
-2
+<sup>2</sup> Die Gemeinden können im übrigen ergänzende Bestimmungen erlassen, wenn diese Verordnung ein Gebiet nicht abschliessend regelt.
 
-§ 5. ) 4. Anwendungsbereich
-1
-Diese Verordnung findet Anwendung auf die öffentlichen Erschliessungsanlagen, welche dem Verkehr, der Abwasserbeseitigung und
-der Wasserversorgung dienen. Die Gemeinden können es auch für andere
-Erschliessungsanlagen als anwendbar erklären.
-2
-Öffentliche Erschliessungsanlagen sind Anlagen, die in den Erschliessungsplänen enthalten sind oder welche sich bereits im Eigentum der
-Gemeinde befinden.
-3
-Neu erschlossen im Sinne von § 108 Absatz 2 Planungs- und Baugesetz
-wird ein Gebiet, wenn es bis anhin entweder
-a) gar keine oder
-b) keine öffentlichen oder
-c) keine der früheren Nutzungsplanung (wie generelles Kanalisationsprojekt oder Wasserprojekt) entsprechenden oder
-d) keine dem Bundesgesetz über den Gewässerschutz genügenden Erschliessungsanlagen aufweist.
-4
-Gestützt auf die Erschliessungspläne werden die Detailprojekte erstellt,
-welche die Grundlage für die Beitragspläne bilden.
+###### § 3 b) obligatorischer Inhalt
 
-II. Beiträge
-§ 6.
+<sup>1</sup> Die Gemeinden haben in einem Reglement zu regeln:
 
-Beitragspflicht
-a) Grundsatz
-1
-Die Eigentümer von Grundstücken, welche durch den Neubau - bei Verkehrsanlagen auch durch Ausbau und Korrektion - einer öffentlichen Erschliessungsanlage Mehrwerte oder Sondervorteile erhalten, haben der
-3
-Gemeinde dafür Beiträge zu leisten. )
-2
-Die Gemeinde kann gesondert Beiträge erheben, wenn sie für eine Erschliessungsanlage vorsorglich Land erwirbt oder eine private Erschlies________________
-1
+- a) die Gebührenansätze für den Anschluss an die Anlagen der Abwasserbeseitigung und der Wasserversorgung;
+- b) die Gebührenansätze für die Benützung der Anlagen der Abwasserbeseitigung und der Wasserversorgung;
+- c) die Höhe der Ersatzabgaben für Abstellplätze.
 
-)
-)
-)
+###### § 4 3. Genehmigung des Regierungsrates
 
-2
-3
+<sup>1</sup> Die Reglementsvorschriften der Gemeinden bedürfen zu ihrer Gültigkeit der Genehmigung durch den Regierungsrat.
 
-2
+###### § 5\* 4. Anwendungsbereich
 
-§ 5 Fassung vom 26. Februar 1992; GS 92, 406.
-§ 5 Fassung vom 26. Februar 1992; GS 92, 406.
-§ 6 Absatz 1 Fassung vom 26. Februar 1992; GS 92, 406.
+<sup>1</sup> Diese Verordnung findet Anwendung auf die öffentlichen Erschliessungsanlagen, welche dem Verkehr, der Abwasserbeseitigung und der Wasserversorgung dienen. Die Gemeinden können es auch für andere Erschliessungsanlagen als anwendbar erklären.
 
-711.41
-sungsanlage übernimmt und dafür eine Entschädigung zahlt. Dabei gelten
-die Ansätze nach §§ 42, 44 und 48.
-§ 7.
-b) Begriffe
-Unter Neubau einer öffentlichen Erschliessungsanlage ist das Erstellen
-einer neuen Strasse oder einer neuen Abwasserbeseitigungs- oder Wasserversorgungsanlage zu verstehen.
-2
-Strassenausbau bedeutet die wesentliche Verbesserung oder Verbreiterung einer bestehenden Strasse, das erstmalige Auftragen eines Hartbela1
-ges oder die Erneuerung des Strassenunterbaus. )
-3
-Unter Korrektion ist die Veränderung der Linienführung der Verkehr2
-sanlage oder die Umgestaltung des Strassenraumes zu verstehen. )
-1
+<sup>2</sup> Öffentliche Erschliessungsanlagen sind Anlagen, die in den Erschliessungsplänen enthalten sind oder welche sich bereits im Eigentum der Gemeinde befinden.
 
-§ 8.
-c) Nicht beitragspflichtige Erschliessungsmassnahmen
-1
-Beiträge werden nicht erhoben
-a) für ordentliche Unterhaltsarbeiten (wiederkehrende Belagserneuerung,
-Kanalreinigung usw.);
-b) für Anlagen, die nicht der unmittelbaren Erschliessung des Grundstük3
-kes dienen (Basiserschliessung). )
-2
-Die Gemeinden können die Beitragspflicht auch für die Basiserschliessung
-und für Kosten einführen, die ihnen aus der Beteiligung an den Erschlie4
-ssungskosten einer anderen Gemeinde erwachsen. )
-5
+<sup>3</sup> Neu erschlossen im Sinne von § 108 Absatz 2 Planungs- und Baugesetz wird ein Gebiet, wenn es bis anhin entweder
 
-§ 9. ) 2. Beitragsplan
-Der Gemeinderat setzt die Beitragspflicht und die voraussichtliche Höhe
-der einzelnen Beiträge in der Regel vor der Bauausführung nach dem
-Kostenvoranschlag in einem Beitragsplan fest (vgl. Anhang).
-§ 10.
+- a) gar keine oder
+- b) keine öffentlichen oder
+- c) keine der früheren Nutzungsplanung (wie generelles Kanalisationsprojekt oder Wasserprojekt) entsprechenden oder
+- d) keine dem Bundesgesetz über den Gewässerschutz genügenden Erschliessungsanlagen aufweist.
 
-3. Berechnungsgrundlage
-a) Grundsatz
-1
-Der von der Gesamtheit der Grundeigentümer zu übernehmende Anteil
-an die Erschliessungskosten (§§ 42, 44 und 48 ) ist auf die einzelnen Grundstücke oder Grundstückteile, welche der Beitragsplan umfasst, nach ihrer
-massgebenden Fläche zu verteilen.
-2
-Haben die in den Beitragsplan einbezogenen Grundstücke oder Grundstückteile verschiedene Ausnützungsziffern, ist die massgebende Fläche
-mit diesen zu multiplizieren. Fehlen Ausnützungsziffern und haben die
-Grundstücke verschiedene Ausnützungsmöglichkeiten, sind die Ausnützungsfaktoren nach § 11 Absatz 2 massgebend.
-§ 11.
+<sup>4</sup> Gestützt auf die Erschliessungspläne werden die Detailprojekte erstellt, welche die Grundlage für die Beitragspläne bilden.
 
-Grundstücksfläche und Ausnützungsfaktor
-b) Massgebende
-1
-Die einbezogene Fläche ist bis zu einer vom Gemeinderat zu bestimmenden, dem Grundstück nach dem Zonenplan üblicherweise entsprechenden
-________________
-1
+# 1.2. Beiträge
 
-)
-)
-)
-4
-)
-5
-)
-2
-3
+###### § 6 Beitragspflicht a) Grundsatz
 
-§ 7 Absatz 2 Fassung vom 26. Februar 1992.
-§ 7 Absatz 3 Fassung vom 26. Februar 1992.
-§ 8 Absatz 1 Fassung vom 17. Mai 2000 Strassengesetz.
-§ 8 Absatz 2 eingefügt am 17. Mai 2000 Strassengesetz.
-§ 9 Fassung vom 26. Juni 2007.
+<sup>1</sup> Die Eigentümer von Grundstücken, welche durch den Neubau - bei Verkehrsanlagen auch durch Ausbau und Korrektion - einer öffentlichen Erschliessungsanlage Mehrwerte oder Sondervorteile erhalten, haben der Gemeinde dafür Beiträge zu leisten.\*
 
-3
+<sup>2</sup> Die Gemeinde kann gesondert Beiträge erheben, wenn sie für eine Erschliessungsanlage vorsorglich Land erwirbt oder eine private Erschlies-sungsanlage übernimmt und dafür eine Entschädigung zahlt. Dabei gelten die Ansätze nach §§ 42, 44 und 48.
 
-711.41
-Bautiefe voll und darüber hinaus mindestens mit der Hälfte der erschlossenen Fläche zu berechnen.
-2
-Der Ausnützungsfaktor wird vom Gemeinderat im Beitragsplan festgesetzt. Er ergibt sich aus der möglichen Ausnützung des Grundstückes oder
-des Grundstückteils nach dem Zonenplan und wird in der Regel von der
-zulässigen Geschosszahl abgeleitet.
-1
+###### § 7 b) Begriffe
 
-§ 12. ) c) Sonderfälle
-1
-Beträgt der Abstand zwischen 2 Erschliessungsanlagen, an welche angeschlossen werden kann und darf, weniger als 2 Bautiefen nach § 11 Absatz 1, wird für die nach dem Beitragsplan massgebende Grenze eine Mittellinie gezogen.
-2
-Bei Eckgrundstücken verläuft diese Grenze als Winkelhalbierende zwischen den sich kreuzenden Erschliessungsanlagen.
-3
-Bei Anlagen der Abwasserbeseitigung und der Wasserversorgung sind in
-der Regel die generellen Projekte massgebend.
-2
+<sup>1</sup> Unter Neubau einer öffentlichen Erschliessungsanlage ist das Erstellen einer neuen Strasse oder einer neuen Abwasserbeseitigungs- oder Wasserversorgungsanlage zu verstehen.
 
-§ 13. ... )
-§ 14. 4. Massgebende Kosten
-1
-Die Beiträge werden bei Verkehrsanlagen von den durch die Gemeinde nach Abzug allfälliger Beiträge des Kantons und Dritter - zu tragenden
-Erstellungskosten (Nettoanlagekosten) berechnet. Bei den Abwasserbeseitigungs- und Wasserversorgungsanlagen sind die aufgrund von §§ 45 und
-49 errechneten Bruttoanlagekosten massgebend.
-2
-Zu den Erstellungskosten gehören namentlich:
-a) die Bau- und Einrichtungskosten sowie die Kosten der Gestaltung des
-3
-Strassenraumes; )
-b) die Projektierungs- und Bauleitungskosten;
-c) die Landerwerbskosten;
-d) die Vermessungs- und Vermarkungskosten;
-e) die Inkonvenienzen;
-f) die Finanzierungskosten;
-g) die Kosten der Strassenbeleuchtung inklusive Stromkabel.
-3
-Bei Anlagen des Kantons und anderer öffentlicher Erschliessungsträger
-ist der Kostenanteil der Gemeinde massgebend.
-4
-Der Gemeinderat kann bestimmen, dass die Mehrkosten, die durch
-ausserordentliche Massnahmen (z.B. Erwerb und Abbruch von Gebäuden,
-Bau von grösseren Brücken und Unterführungen, Errichtung von Dükern,
-Busschleifen usw.) entstehen, nicht oder nur teilweise auf die Grundeigentümer abgewälzt werden.
-§ 15.
+<sup>2</sup> Strassenausbau bedeutet die wesentliche Verbesserung oder Verbreiterung einer bestehenden Strasse, das erstmalige Auftragen eines Hartbelages oder die Erneuerung des Strassenunterbaus.\*
 
-5. Beitragsverfahren
-a) Auflage
-Der Gemeinderat legt den Beitragsplan während 30 Tagen öffentlich auf.
-Die Auflage ist im Publikationsorgan der Gemeinde zu veröffentlichen und
-________________
-1
+<sup>3</sup> Unter Korrektion ist die Veränderung der Linienführung der Verkehrsanlage oder die Umgestaltung des Strassenraumes zu verstehen.\*
 
-)
-)
-)
+###### § 8 c) Nicht beitragspflichtige Erschliessungsmassnahmen
 
-2
-3
+<sup>1</sup> Beiträge werden nicht erhoben\*
 
-4
+- a) für ordentliche Unterhaltsarbeiten (wiederkehrende Belagserneuerung, Kanalreinigung usw.)
+- b) für Anlagen, die nicht der unmittelbaren Erschliessung des Grundstückes dienen (Basiserschliessung).
 
-§ 12 Fassung vom 26. Februar 1992; GS 92, 406.
-§ 13 aufgehoben am 26. Februar 1992.
-§ 14 Absatz 2 Buchstabe a Fassung vom 26. Februar 1992.
+<sup>2</sup> Die Gemeinden können die Beitragspflicht auch für die Basiserschliessung und für Kosten einführen, die ihnen aus der Beteiligung an den Erschliessungskosten einer anderen Gemeinde erwachsen.\*
 
-711.41
-den beitragspflichtigen Grundeigentümern, soweit sie in der Schweiz
-wohnen und ihre Adressen bekannt sind, zusammen mit dem voraussichtlichen Betreffnis mit eingeschriebenem Brief mitzuteilen.
-§ 16. b) Einsprache
-Gegen den Beitragsplan kann während der Auflagefrist beim Gemeinderat Einsprache erhoben werden.
-2
-Die Einsprache ist schriftlich einzureichen und zu begründen.
-1
+###### § 9\* 2. Beitragsplan
 
-§ 17. c) Beschwerde
-Gegen den Einspracheentscheid kann innert 10 Tagen bei der Kantonalen
-Schätzungskommission und gegen deren Entscheid innert der gleichen
-Frist beim Kantonalen Verwaltungsgericht Beschwerde erhoben werden.
-§ 18. d) Definitive Beitragsverfügung
-1
-Nach Erstellung der Anlage teilt der Gemeinderat den Grundeigentümern
-die Abrechnungssumme und die sich daraus ergebenden definitiven Beiträge mit eingeschriebenem Brief mit. Die definitive Beitragssumme darf
-den Betrag des voraussichtlichen Betreffnisses nach § 15 um nicht mehr als
-20% übersteigen. Mehrkosten hat die Gemeinde zu tragen.
-2
-Einsprachen können sich nur noch gegen die Abrechnungssumme richten.
-Sie sind innert 10 Tagen seit der Zustellung der Beitragsverfügung beim
-Gemeinderat einzureichen.
-3
-Für Beschwerden gilt § 17.
-§ 19. e) Wirkung des Einsprache- oder Beschwerdeentscheides
-Bei Gutheissung einer Einsprache oder Beschwerde gegen den Beitragsplan wird in der Regel kein neuer Beitragsplan aufgelegt. Der Gemeinderat teilt, sofern nach dem Entscheid der Rechtsmittelinstanz nicht die Gemeinde den Streitwertbetrag zu übernehmen hat, den vom Beitragsplan
-erfassten Grundeigentümern das zusätzliche Betreffnis unter Ansetzung
-einer Einsprachefrist von 30 Tagen mit eingeschriebenem Brief mit.
-§ 20.
+<sup>1</sup> Der Gemeinderat setzt die Beitragspflicht und die voraussichtliche Höhe der einzelnen Beiträge in der Regel vor der Bauausführung nach dem Kostenvoranschlag in einem Beitragsplan fest (vgl. Anhang).
 
-6. Fälligkeit und Zahlung
-a) Grundsatz
-1
-Die Beiträge werden mit der Zustellung der definitiven Beitragsverfügung fällig.
-2
-Nach Ablauf einer Zahlungsfrist von 30 Tagen wird die Beitragsforderung
-zum Zinssatz der Solothurner Kantonalbank für erste Hypotheken verzinslich. Dies gilt auch, wenn die Fälligkeit durch die Ergreifung eines Rechtsmittels hinausgeschoben wird.
-3
-Zahlungspflichtig ist der Eigentümer des Grundstückes im Zeitpunkt der
-Zustellung der definitiven Beitragsverfügung beziehungsweise der Festsetzung der Abschlagszahlung. Mit ihm haftet der frühere Eigentümer während 5 Jahren solidarisch, wenn seit der Auflage des Beitragsplanes
-(§ 15 ) das Eigentum gewechselt hat.
-4
-Bei Baurechtsverhältnissen ist der Eigentümer beitragspflichtig, auch
-wenn er durch interne Vereinbarung die Beitragspflicht auf den Baurechtnehmer abgewälzt hat.
-5
-Der Gemeinderat ist berechtigt, dem Fortgang der Arbeiten entsprechende Teilzahlungen einzufordern, sofern dem Grundeigentümer schon
-5
+###### § 10 3. Berechnungsgrundlage a) Grundsatz
 
-711.41
-vor Vollendung der Erschliessungsanlage Sondervorteile oder Mehrwerte
-erwachsen.
-1
+<sup>1</sup> Der von der Gesamtheit der Grundeigentümer zu übernehmende Anteil an die Erschliessungskosten (§§ 42, 44 und 48 ) ist auf die einzelnen Grundstücke oder Grundstückteile, welche der Beitragsplan umfasst, nach ihrer massgebenden Fläche zu verteilen.
 
-§ 21. ) b) Vorzeitige Erstellung- überbaute Grundstücke
-1
-Erstellt die Gemeinde Erschliessungsanlagen früher als im Erschliessungsprogramm vorgesehen, wird das Beitragsverfahren ebenfalls durchgeführt.
-2
-Der erste Bauinteressent, der den Bau der Erschliessungsanlage veranlasst, hat seinen Erschliessungsbeitrag zu leisten und die gesamten Erstellungskosten zu bevorschussen. Jeder weitere Bauinteressent hat seinen
-Erschliessungsbeitrag zu leisten. Der Gemeinderat erhebt die Beiträge vor
-Erteilung der Baubewilligung und überweist sie der Person, die den Kostenvorschuss geleistet hat.
-3
-Der Kostenvorschuss ist – unter Abzug des geschuldeten Beitrages – spätestens nach 15 Jahren ohne Zins zurückzuerstatten. Eine frühere Rückerstattung ist zulässig.
-4
-Die Beitragspflicht ist eine öffentlich-rechtliche Eigentumsbeschränkung.
-Sie ist für gestundete Beiträge auf Anmeldung des Gemeinderates im
-Grundbuch anzumerken.
-§ 22. - unüberbaute Grundstücke
-1
-Für unüberbaute Grundstücke werden die Beiträge zinslos gestundet bis
-sie überbaut werden, spätestens aber bis zum Zeitpunkt, in dem die Ge2
-meinde den Kostenvorschuss nach § 21 zurückzuerstatten hat. )
-2
-Der Gemeinderat hat die eingehenden Beiträge den Bauinteressenten,
-welche die Kosten vorgeschossen haben, auf Anrechnung an ihr Guthaben
-zu überweisen.
-3
-Die Beitragspflicht ist eine öffentlich-rechtliche Eigentumsbeschränkung.
-Sie ist für gestundete Beiträge auf Anmeldung des Gemeinderates im
-Grundbuch anzumerken.
-§ 23. c) Ausserhalb der Bauzone
-1
-Beim Bau von öffentlichen Erschliessungsanlagen, welche der Erschliessung von Grundstücken ausserhalb der Bauzone dienen, ist das Beitragsverfahren ebenfalls durchzuführen. Die Beitragspflicht entsteht aber für
-unüberbaute Grundstücke erst im Zeitpunkt der Einzonung in die Bauzone
-oder der Überbauung.
-2
-Die Beitragspflicht nach Absatz 1 ist eine öffentlich-rechtliche Eigentumsbeschränkung, welche auf Anmeldung des Gemeinderates im Grundbuch anzumerken ist.
-3
-Für Eigentümer von überbauten Grundstücken ausserhalb der Bauzone
-besteht die ordentliche Beitragspflicht. Für die Festlegung der massgebenden Fläche gilt § 11 Absatz 1 sinngemäss. § 13 Absatz 1 ist anwendbar.
-§ 24. 7. Grundpfandrecht
-1
-Die Gemeinde kann für nicht bezahlte Beiträge innerhalb von 3 Monaten
-seit Fälligkeit ein gesetzliches Grundpfandrecht (§ 284 lit. a und § 285 EG
-ZGB) eintragen lassen.
-________________
-1
+<sup>2</sup> Haben die in den Beitragsplan einbezogenen Grundstücke oder Grundstückteile verschiedene Ausnützungsziffern, ist die massgebende Fläche mit diesen zu multiplizieren. Fehlen Ausnützungsziffern und haben die Grundstücke verschiedene Ausnützungsmöglichkeiten, sind die Ausnützungsfaktoren nach § 11 Absatz 2 massgebend.
 
-)
-)
+###### § 11 Grundstücksfläche und Ausnützungsfaktor b) Massgebende
 
-2
+<sup>1</sup> Die einbezogene Fläche ist bis zu einer vom Gemeinderat zu bestimmenden, dem Grundstück nach dem Zonenplan üblicherweise entsprechenden Bautiefe voll und darüber hinaus mindestens mit der Hälfte der erschlossenen Fläche zu berechnen.
 
-6
+<sup>2</sup> Der Ausnützungsfaktor wird vom Gemeinderat im Beitragsplan festgesetzt. Er ergibt sich aus der möglichen Ausnützung des Grundstückes oder des Grundstückteils nach dem Zonenplan und wird in der Regel von der zulässigen Geschosszahl abgeleitet.
 
-§ 21 Fassung vom 26. Februar 1992; GS 92, 406.
-§ 22 Absatz 1 Fassung vom 26. Februar 1992; GS 92, 406.
+###### § 12\* c) Sonderfälle
 
-711.41
-2
+<sup>1</sup> Beträgt der Abstand zwischen 2 Erschliessungsanlagen, an welche angeschlossen werden kann und darf, weniger als 2 Bautiefen nach § 11 Absatz 1, wird für die nach dem Beitragsplan massgebende Grenze eine Mittellinie gezogen.
 
-Im Falle der Weigerung des Eigentümers hat die Gemeinde beim Amtsgerichtspräsidenten die vorläufige Eintragung (§ 285 Abs.4 EG ZGB) zu verlangen, welche innert derselben Frist zu erfolgen hat.
-§ 25.
+<sup>2</sup> Bei Eckgrundstücken verläuft diese Grenze als Winkelhalbierende zwischen den sich kreuzenden Erschliessungsanlagen.
 
-8. Härtefälle
-a) allgemein
-Der Gemeinderat hat in Härtefällen auf Gesuch hin die Bezahlung der
-Beiträge in höchstens 10 Jahresraten zu gestatten. Während der Stundung
-ist die Schuld zum Zinsfuss der Solothurner Kantonalbank für erste Hypotheken zu verzinsen, sofern nicht der Gemeinderat eine Herabsetzung
-oder Aufhebung der Zinspflicht anordnet.
-1
+<sup>3</sup> Bei Anlagen der Abwasserbeseitigung und der Wasserversorgung sind in der Regel die generellen Projekte massgebend.
 
-§ 26. ... )
-§ 27. 9. Vollstreckung
-Die rechtskräftige definitive Beitragsverfügung und die Aufforderung zur
-Teilzahlung (§ 20 Abs. 5) bilden einen definitiven Rechtsöffnungstitel nach
-Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Kon2
-kurs ) (§ 85 VRG).
+###### § 13\* …
 
-III. Gebühren
-§ 28. 1. Gebührenpflicht
-1
-Für die Benützung der öffentlichen Anlagen der Abwasserbeseitigung
-und der Wasserversorgung haben die Grundeigentümer und Benützer
-Anschluss- und Benützungsgebühren zu entrichten.
-2
-Diese dienen zur Finanzierung von Betrieb und Unterhalt der Erschliessungsanlagen. Ihre Höhe ist so zu bemessen, dass sich die Anlagen selbst
-erhalten (Deckung der Kosten von Verwaltung, Unterhalt, Abschreibung,
-3
-Verzinsung usw.). )
-3
-Anschlussgebühren können auch für die Finanzierung der nicht durch
-Beiträge (§ 6) gedeckten Erstellungskosten erhoben werden.
-§ 29.
+###### § 14 4. Massgebende Kosten
 
-2. Anschlussgebühren
-a) Grundsatz
-1
-Für den Anschluss an die öffentliche Wasserversorgungs- und Abwasserbeseitigungsanlagen erhebt die Gemeinde eine einmalige Anschlussgebühr. Diese wird aufgrund der Gesamtversicherungssumme der Solothurnischen Gebäudeversicherung (Gebäudeversicherungssumme) der angeschlossenen Gebäude berechnet, sofern die Gemeinde nicht eine andere
-Berechnungsgrundlage beschliesst.
-2
-Die Ansätze sind von der Gemeinde in einem Reglement nach § 3 litera a)
-festzulegen. Dabei kann sie für Erschliessungsanlagen, die nur durch Ge4
-bühren finanziert werden, höhere Ansätze bestimmen. )
-________________
-1
+<sup>1</sup> Die Beiträge werden bei Verkehrsanlagen von den durch die Gemeinde - nach Abzug allfälliger Beiträge des Kantons und Dritter - zu tragenden Erstellungskosten (Nettoanlagekosten) berechnet. Bei den Abwasserbeseitigungs- und Wasserversorgungsanlagen sind die aufgrund von §§ 45 und 49 errechneten Bruttoanlagekosten massgebend.
 
-)
-)
-)
-4
-)
-2
-3
+<sup>2</sup> Zu den Erstellungskosten gehören namentlich:
 
-§ 26 aufgehoben am 26. Februar 1992; GS 92, 406.
-SR 281.1.
-§ 28 Absatz 2 Fassung vom 26. Juni 2007.
-§ 29 Absatz 2 Fassung vom 26. Februar 1992.
+- a)\* die Bau- und Einrichtungskosten sowie die Kosten der Gestaltung des Strassenraumes;
+- b) die Projektierungs- und Bauleitungskosten;
+- c) die Landerwerbskosten;
+- d) die Vermessungs- und Vermarkungskosten;
+- e) die Inkonvenienzen;
+- f) die Finanzierungskosten;
+- g) die Kosten der Strassenbeleuchtung inklusive Stromkabel.
 
-7
+<sup>3</sup> Bei Anlagen des Kantons und anderer öffentlicher Erschliessungsträger ist der Kostenanteil der Gemeinde massgebend.
 
-711.41
-3
+<sup>4</sup> Der Gemeinderat kann bestimmen, dass die Mehrkosten, die durch ausserordentliche Massnahmen (z.B. Erwerb und Abbruch von Gebäuden, Bau von grösseren Brücken und Unterführungen, Errichtung von Dükern, Busschleifen usw.) entstehen, nicht oder nur teilweise auf die Grundeigentümer abgewälzt werden.
 
-Bei einer Erhöhung der Gebäudeversicherungssumme infolge Neu- oder
-Umbauten ist eine Nachzahlung zu leisten. Die Gemeinde kann bestimmen, dass bei einer Erhöhung der Gebäudeversicherungssumme um weniger als 5 % keine Anschlussgebühr nachzuzahlen ist.
-§ 30. b) Fälligkeit
-1
-Die Anschlussgebühr wird mit der Inanspruchnahme der Erschliessungsanlage fällig und ist innert 30 Tagen seit Rechnungsstellung zu bezahlen.
-2
-Nach Ablauf dieser Frist wird die Gebührenforderung zum Zinssatz der
-Solothurner Kantonalbank für erste Hypotheken verzinslich. Dies gilt auch,
-wenn die Fälligkeit durch die Ergreifung eines Rechtsmittels hinausgeschoben wird.
-3
-Zahlungspflichtig ist der Eigentümer des angeschlossenen Gebäudes im
-Zeitpunkt des Anschlusses.
-§ 31. c) Ausnahmefälle
-Führt die Bemessung der Gebühren auf der Grundlage von § 29 im Einzelfall zu offensichtlich unangemessenen Beträgen, weicht insbesondere die
-Höhe der geforderten Gebühr zu weit von der tatsächlichen Leistung der
-Gemeinde ab, so hat der Gemeinderat die Gebühr zu ermässigen.
-§ 32.
+###### § 15 5. Beitragsverfahren a) Auflage
 
-3. Benützungsgebühren
-a) Grundsatz
-Zur Deckung der Betriebs- und Unterhaltskosten für die öffentlichen Wasserversorgungs- und Abwasserbeseitigungsanlagen erhebt die Gemeinde
-wiederkehrende Benützungsgebühren, deren Höhe in einem Reglement
-nach § 3 litera b festzusetzen ist.
-§ 33. b) Fälligkeit
-1
-Die Benützungsgebühren werden mit der Rechnungsstellung fällig und
-sind innert 30 Tagen zu bezahlen.
-2
-Nach Ablauf dieser Frist wird die Gebührenforderung zum Zinssatz der
-Solothurner Kantonalbank für erste Hypotheken verzinslich. Dies gilt auch,
-wenn die Fälligkeit durch die Ergreifung eines Rechtsmittels hinausgeschoben wird.
-§ 34. 4. Grundpfandrecht und Vollstreckung
-Für die Eintragung des gesetzlichen Grundpfandrechtes und die Vollstreckbarkeit der Gebührenverfügung gelten §§ 24 und 27 sinngemäss.
-§ 35. 5. Einsprache
-1
-Gegen die Gebührenverfügung kann innert 10 Tagen beim Gemeinderat
-Einsprache erhoben werden.
-2
-Die Einsprache ist schriftlich einzureichen und zu begründen.
-§ 36. 6. Beschwerde
-Gegen den Einspracheentscheid des Gemeinderates kann innert 10 Tagen
-bei der Kantonalen Schätzungskommission und gegen deren Entscheid
-innert der gleichen Frist beim Kantonalen Verwaltungsgericht Beschwerde
-erhoben werden.
-8
+<sup>1</sup> Der Gemeinderat legt den Beitragsplan während 30 Tagen öffentlich auf. Die Auflage ist im Publikationsorgan der Gemeinde zu veröffentlichen und den beitragspflichtigen Grundeigentümern, soweit sie in der Schweiz wohnen und ihre Adressen bekannt sind, zusammen mit dem voraussichtlichen Betreffnis mit eingeschriebenem Brief mitzuteilen.
 
-711.41
-§ 37. 7. Gemeindereglemente
-Im übrigen gelten die Bestimmungen der Gemeindereglemente.
+###### § 16 b) Einsprache
 
-B. Besondere Bestimmungen
-I. Verkehrsanlagen
-§ 38. 1. Begriff
-Als beitragspflichtige Verkehrsanlagen gelten Strassen, Fusswege und
-Trottoirs.
-§ 39. 2. Kategorien
-1
-Die Strassen im Gemeindegebiet werden eingeteilt in:
-a) Erschliessungsstrassen
-Feinerschliessung
-b) Sammelstrassen
-Groberschliessung
-1
-Groberschliessung
-c) Hauptverkehrsstrassen )
+<sup>1</sup> Gegen den Beitragsplan kann während der Auflagefrist beim Gemeinderat Einsprache erhoben werden.
+
+<sup>2</sup> Die Einsprache ist schriftlich einzureichen und zu begründen.
+
+###### § 17 c) Beschwerde
+
+<sup>1</sup> Gegen den Einspracheentscheid kann innert 10 Tagen bei der Kantonalen Schätzungskommission und gegen deren Entscheid innert der gleichen Frist beim Kantonalen Verwaltungsgericht Beschwerde erhoben werden.
+
+###### § 18 d) Definitive Beitragsverfügung
+
+<sup>1</sup> Nach Erstellung der Anlage teilt der Gemeinderat den Grundeigentümern die Abrechnungssumme und die sich daraus ergebenden definitiven Beiträge mit eingeschriebenem Brief mit. Die definitive Beitragssumme darf den Betrag des voraussichtlichen Betreffnisses nach § 15 um nicht mehr als 20% übersteigen. Mehrkosten hat die Gemeinde zu tragen.
+
+<sup>2</sup> Einsprachen können sich nur noch gegen die Abrechnungssumme richten. Sie sind innert 10 Tagen seit der Zustellung der Beitragsverfügung beim Gemeinderat einzureichen.
+
+<sup>3</sup> Für Beschwerden gilt § 17.
+
+###### § 19 e) Wirkung des Einsprache- oder Beschwerdeentscheides
+
+<sup>1</sup> Bei Gutheissung einer Einsprache oder Beschwerde gegen den Beitragsplan wird in der Regel kein neuer Beitragsplan aufgelegt. Der Gemeinderat teilt, sofern nach dem Entscheid der Rechtsmittelinstanz nicht die Gemeinde den Streitwertbetrag zu übernehmen hat, den vom Beitragsplan erfassten Grundeigentümern das zusätzliche Betreffnis unter Ansetzung einer Einsprachefrist von 30 Tagen mit eingeschriebenem Brief mit.
+
+###### § 20 6. Fälligkeit und Zahlung a) Grundsatz
+
+<sup>1</sup> Die Beiträge werden mit der Zustellung der definitiven Beitragsverfügung fällig.
+
+<sup>2</sup> Nach Ablauf einer Zahlungsfrist von 30 Tagen wird die Beitragsforderung zum Zinssatz der Solothurner Kantonalbank für erste Hypotheken verzinslich. Dies gilt auch, wenn die Fälligkeit durch die Ergreifung eines Rechtsmittels hinausgeschoben wird.
+
+<sup>3</sup> Zahlungspflichtig ist der Eigentümer des Grundstückes im Zeitpunkt der Zustellung der definitiven Beitragsverfügung beziehungsweise der Festsetzung der Abschlagszahlung. Mit ihm haftet der frühere Eigentümer während 5 Jahren solidarisch, wenn seit der Auflage des Beitragsplanes (§ 15 ) das Eigentum gewechselt hat.
+
+<sup>4</sup> Bei Baurechtsverhältnissen ist der Eigentümer beitragspflichtig, auch wenn er durch interne Vereinbarung die Beitragspflicht auf den Baurechtnehmer abgewälzt hat.
+
+<sup>5</sup> Der Gemeinderat ist berechtigt, dem Fortgang der Arbeiten entsprechende Teilzahlungen einzufordern, sofern dem Grundeigentümer schon vor Vollendung der Erschliessungsanlage Sondervorteile oder Mehrwerte erwachsen.
+
+###### § 21\* b) Vorzeitige Erstellung- überbaute Grundstücke
+
+<sup>1</sup> Erstellt die Gemeinde Erschliessungsanlagen früher als im Erschliessungsprogramm vorgesehen, wird das Beitragsverfahren ebenfalls durchgeführt.
+
+<sup>2</sup> Der erste Bauinteressent, der den Bau der Erschliessungsanlage veranlasst, hat seinen Erschliessungsbeitrag zu leisten und die gesamten Erstellungskosten zu bevorschussen. Jeder weitere Bauinteressent hat seinen Erschliessungsbeitrag zu leisten. Der Gemeinderat erhebt die Beiträge vor Erteilung der Baubewilligung und überweist sie der Person, die den Kostenvorschuss geleistet hat.
+
+<sup>3</sup> Der Kostenvorschuss ist - unter Abzug des geschuldeten Beitrages - spätestens nach 15 Jahren ohne Zins zurückzuerstatten. Eine frühere Rückerstattung ist zulässig.
+
+<sup>4</sup> Die Beitragspflicht ist eine öffentlich-rechtliche Eigentumsbeschränkung. Sie ist für gestundete Beiträge auf Anmeldung des Gemeinderates im Grundbuch anzumerken.
+
+###### § 22 - unüberbaute Grundstücke
+
+<sup>1</sup> Für unüberbaute Grundstücke werden die Beiträge zinslos gestundet bis sie überbaut werden, spätestens aber bis zum Zeitpunkt, in dem die Gemeinde den Kostenvorschuss nach § 21 zurückzuerstatten hat.\*
+
+<sup>2</sup> Der Gemeinderat hat die eingehenden Beiträge den Bauinteressenten, welche die Kosten vorgeschossen haben, auf Anrechnung an ihr Guthaben zu überweisen.
+
+<sup>3</sup> Die Beitragspflicht ist eine öffentlich-rechtliche Eigentumsbeschränkung. Sie ist für gestundete Beiträge auf Anmeldung des Gemeinderates im Grundbuch anzumerken.
+
+###### § 23 c) Ausserhalb der Bauzone
+
+<sup>1</sup> Beim Bau von öffentlichen Erschliessungsanlagen, welche der Erschlies-sung von Grundstücken ausserhalb der Bauzone dienen, ist das Beitragsverfahren ebenfalls durchzuführen. Die Beitragspflicht entsteht aber für unüberbaute Grundstücke erst im Zeitpunkt der Einzonung in die Bauzone oder der Überbauung.
+
+<sup>2</sup> Die Beitragspflicht nach Absatz 1 ist eine öffentlich-rechtliche Eigentumsbeschränkung, welche auf Anmeldung des Gemeinderates im Grundbuch anzumerken ist.
+
+<sup>3</sup> Für Eigentümer von überbauten Grundstücken ausserhalb der Bauzone besteht die ordentliche Beitragspflicht. Für die Festlegung der massgebenden Fläche gilt § 11 Absatz 1 sinngemäss. § 13 Absatz 1 ist anwendbar.
+
+###### § 24 7. Grundpfandrecht
+
+<sup>1</sup> Die Gemeinde kann für nicht bezahlte Beiträge innerhalb von 3 Monaten seit Fälligkeit ein gesetzliches Grundpfandrecht (§ 284 lit. a und § 285 EG ZGB) eintragen lassen.
+
+<sup>2</sup> Im Falle der Weigerung des Eigentümers hat die Gemeinde beim Amtsgerichtspräsidenten die vorläufige Eintragung (§ 285 Abs.4 EG ZGB) zu verlangen, welche innert derselben Frist zu erfolgen hat.
+
+###### § 25 8. Härtefälle a) allgemein
+
+<sup>1</sup> Der Gemeinderat hat in Härtefällen auf Gesuch hin die Bezahlung der Beiträge in höchstens 10 Jahresraten zu gestatten. Während der Stundung ist die Schuld zum Zinsfuss der Solothurner Kantonalbank für erste Hypotheken zu verzinsen, sofern nicht der Gemeinderat eine Herabsetzung oder Aufhebung der Zinspflicht anordnet.
+
+###### § 26\* …
+
+###### § 27 9. Vollstreckung
+
+<sup>1</sup> Die rechtskräftige definitive Beitragsverfügung und die Aufforderung zur Teilzahlung (§ 20 Abs. 5) bilden einen definitiven Rechtsöffnungstitel nach Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^3] (§ 85 VRG).
+
+## 1.3. Gebühren
+
+###### § 28 1. Gebührenpflicht
+
+<sup>1</sup> Für die Benützung der öffentlichen Anlagen der Abwasserbeseitigung und der Wasserversorgung haben die Grundeigentümer und Benützer Anschluss- und Benützungsgebühren zu entrichten.
+
+<sup>2</sup> Diese dienen zur Finanzierung von Betrieb und Unterhalt der Erschliessungsanlagen. Ihre Höhe ist so zu bemessen, dass sich die Anlagen selbst erhalten (Deckung der Kosten von Verwaltung, Unterhalt, Abschreibung, Verzinsung usw.).\*
+
+<sup>3</sup> Anschlussgebühren können auch für die Finanzierung der nicht durch Beiträge (§ 6) gedeckten Erstellungskosten erhoben werden.
+
+###### § 29 2. Anschlussgebühren a) Grundsatz
+
+<sup>1</sup> Für den Anschluss an die öffentliche Wasserversorgungs- und Abwasserbeseitigungsanlagen erhebt die Gemeinde eine einmalige Anschlussgebühr. Diese wird aufgrund der Gesamtversicherungssumme der Solothurnischen Gebäudeversicherung (Gebäudeversicherungssumme) der angeschlossenen Gebäude berechnet, sofern die Gemeinde nicht eine andere Berechnungsgrundlage beschliesst.
+
+<sup>2</sup> Die Ansätze sind von der Gemeinde in einem Reglement nach § 3 litera a) festzulegen. Dabei kann sie für Erschliessungsanlagen, die nur durch Gebühren finanziert werden, höhere Ansätze bestimmen.\*
+
+<sup>3</sup> Bei einer Erhöhung der Gebäudeversicherungssumme infolge Neu- oder Umbauten ist eine Nachzahlung zu leisten. Die Gemeinde kann bestimmen, dass bei einer Erhöhung der Gebäudeversicherungssumme um weniger als 5 % keine Anschlussgebühr nachzuzahlen ist.
+
+###### § 30 b) Fälligkeit
+
+<sup>1</sup> Die Anschlussgebühr wird mit der Inanspruchnahme der Erschliessungsanlage fällig und ist innert 30 Tagen seit Rechnungsstellung zu bezahlen.
+
+<sup>2</sup> Nach Ablauf dieser Frist wird die Gebührenforderung zum Zinssatz der Solothurner Kantonalbank für erste Hypotheken verzinslich. Dies gilt auch, wenn die Fälligkeit durch die Ergreifung eines Rechtsmittels hinausgeschoben wird.
+
+<sup>3</sup> Zahlungspflichtig ist der Eigentümer des angeschlossenen Gebäudes im Zeitpunkt des Anschlusses.
+
+###### § 31 c) Ausnahmefälle
+
+<sup>1</sup> Führt die Bemessung der Gebühren auf der Grundlage von § 29 im Einzelfall zu offensichtlich unangemessenen Beträgen, weicht insbesondere die Höhe der geforderten Gebühr zu weit von der tatsächlichen Leistung der Gemeinde ab, so hat der Gemeinderat die Gebühr zu ermässigen.
+
+###### § 32 3. Benützungsgebühren a) Grundsatz
+
+<sup>1</sup> Zur Deckung der Betriebs- und Unterhaltskosten für die öffentlichen Wasserversorgungs- und Abwasserbeseitigungsanlagen erhebt die Gemeinde wiederkehrende Benützungsgebühren, deren Höhe in einem Reglement nach § 3 litera b festzusetzen ist.
+
+###### § 33 b) Fälligkeit
+
+<sup>1</sup> Die Benützungsgebühren werden mit der Rechnungsstellung fällig und sind innert 30 Tagen zu bezahlen.
+
+<sup>2</sup> Nach Ablauf dieser Frist wird die Gebührenforderung zum Zinssatz der Solothurner Kantonalbank für erste Hypotheken verzinslich. Dies gilt auch, wenn die Fälligkeit durch die Ergreifung eines Rechtsmittels hinausgeschoben wird.
+
+###### § 34 4. Grundpfandrecht und Vollstreckung
+
+<sup>1</sup> Für die Eintragung des gesetzlichen Grundpfandrechtes und die Vollstreckbarkeit der Gebührenverfügung gelten §§ 24 und 27 sinngemäss.
+
+###### § 35 5. Einsprache
+
+<sup>1</sup> Gegen die Gebührenverfügung kann innert 10 Tagen beim Gemeinderat Einsprache erhoben werden.
+
+<sup>2</sup> Die Einsprache ist schriftlich einzureichen und zu begründen.
+
+###### § 36 6. Beschwerde
+
+<sup>1</sup> Gegen den Einspracheentscheid des Gemeinderates kann innert 10 Tagen bei der Kantonalen Schätzungskommission und gegen deren Entscheid innert der gleichen Frist beim Kantonalen Verwaltungsgericht Beschwerde erhoben werden.
+
+###### § 37 7. Gemeindereglemente
+
+<sup>1</sup> Im übrigen gelten die Bestimmungen der Gemeindereglemente.
+
+# 2. Besondere Bestimmungen
+
+## 2.1. Verkehrsanlagen
+
+###### § 38 1. Begriff
+
+<sup>1</sup> Als beitragspflichtige Verkehrsanlagen gelten Strassen, Fusswege und Trottoirs.
+
+###### § 39 2. Kategorien
+
+<sup>1</sup> Die Strassen im Gemeindegebiet werden eingeteilt in:
+
+- a) Erschliessungsstrassen
+- b) Sammelstrassen
+- c)\* Hauptverkehrsstrassen
+
 Die Gemeinde kann weitere Kategorien schaffen.
-2
-Der Gemeinderat teilt sämtliche im Erschliessungsplan enthaltenen bestehenden und projektierten Strassen in eine dieser Kategorien ein.
-3
-Gegen die Einteilung kann beim Gemeinderat Einsprache erhoben wer2
-den. Für das Verfahren gelten §§ 15 ff. des Planungs- und Baugesetzes )
-(Nutzungsplanverfahren) sinngemäss.
-4
-Die Einsprache im Beitragsverfahren (§ 16) unter Berufung auf die Änderung der Verhältnisse bleibt vorbehalten.
-§ 40. 3. Einteilungsmerkmale
-1
-Erschliessungsstrassen dienen der parzellenweisen Erschliessung eines
-Quartiers oder einer Gesamtüberbauung.
-2
-Sammelstrassen sammeln den Verkehr der einzelnen Erschliessungsstrassen und führen ihn den Hauptstrassen zu.
-3
-Hauptverkehrsstrassen sind Ortsverbindungsstrassen oder Strassen, wel3
-che grössere Ortsgebiete miteinander verbinden. )
-§ 41. 4. Trottoirs und Fusswege
-1
-Trottoirs sind für Fussgänger bestimmte, mit der Strasse in Beziehung
-stehende Anlagen, die unmittelbar an diese anschliessen oder aus Gründen der räumlichen Gestaltung getrennt geführt werden.
-2
-Fusswege sind für Fussgänger bestimmte, von Strassen unabhängige
-Anlagen, die der unmittelbaren Erschliessung von Grundstücken dienen.
 
-________________
-1
+<sup>2</sup> Der Gemeinderat teilt sämtliche im Erschliessungsplan enthaltenen bestehenden und projektierten Strassen in eine dieser Kategorien ein.
 
-)
-)
-)
+<sup>3</sup> Gegen die Einteilung kann beim Gemeinderat Einsprache erhoben werden. Für das Verfahren gelten §§ 15 ff. des Planungs- und Baugesetzes[^4] (Nutzungsplanverfahren) sinngemäss.
 
-2
-3
+<sup>4</sup> Die Einsprache im Beitragsverfahren (§ 16) unter Berufung auf die Änderung der Verhältnisse bleibt vorbehalten.
 
-Fassung vom 26. Februar 1992; GS 92, 406.
-Fassung vom 17. Mai 1992; BGS 711.11.
-§ 40 Absatz 3 Fassung vom 26. Februar 1992.
+###### § 40 3. Einteilungsmerkmale
 
-9
+<sup>1</sup> Erschliessungsstrassen dienen der parzellenweisen Erschliessung eines Quartiers oder einer Gesamtüberbauung.
 
-711.41
-§ 42. 5. Beiträge
-1
-Die Gesamtheit der Grundeigentümer, deren Grundstücke durch den
-Neubau einer Strasse einen Mehrwert oder Sondervorteil erhalten, haben
-an die Erstellungskosten der Gemeinde folgende Beiträge zu bezahlen:
-a) für Erschliessungsstrassen und Fusswege 80% der Kosten;
-b) für Sammelstrassen 60% der Kosten;
-c) für Hauptverkehrsstrassen 40% der Kosten. Für den Gemeindeanteil
-bei Kantonsstrassen ist litera b) massgebend.
-1
-Die Gemeinde kann diese Ansätze erhöhen. )
-2
-Für Trottoirs bis zu 2 m Breite gelten die Ansätze für die jeweilige
-Strasse.
-3
-Beim Ausbau und der Korrektion bestehender Strassen kann der Gemeinderat die Ansätze nach Absatz 1 ermässigen. Dabei hat er zu berücksichtigen, ob bereits an den Neubau Beiträge geleistet worden sind.
-4
-Bei Überbauungen und Anlagen mit grossem Verkehrsaufkommen, wie
-Einkaufszentren, Lagerhäuser, Industrieanlagen, Deponien und Ausbeutungen gehen die entstehenden Mehrkosten der Verkehrserschliessung
-voll zulasten des Verursachers.
-5
-2
-... )
-6
-3
-... )
-4
+<sup>2</sup> Sammelstrassen sammeln den Verkehr der einzelnen Erschliessungsstrassen und führen ihn den Hauptstrassen zu.
 
-§ 43. ) 6. Ersatzabgabe für Abstellplätze
-Kann oder darf der Grundeigentümer die erforderlichen Abstellflächen
-für Fahrzeuge nicht in geeigneter Lage erstellen und hat er dafür der
-Gemeinde eine Ersatzabgabe zu bezahlen, so gelten für das Einspracheund Beschwerdeverfahren §§ 16 und 17 sinngemäss.
-2
-Die Höhe der Ersatzabgabe für jeden erforderlichen Abstellplatz ist im
-Reglement der Gemeinde (§ 3) festzulegen.
-3
-Die Gemeinde hat die Ersatzabgabe in einen Fonds zu legen, dessen
-Gelder für öffentliche Abstellflächen und für Ausgaben des öffentlichen
-Verkehrs zu verwenden sind.
-1
+<sup>3</sup> Hauptverkehrsstrassen sind Ortsverbindungsstrassen oder Strassen, welche grössere Ortsgebiete miteinander verbinden.\*
 
-II. Abwasserbeseitigungsanlagen
-5
+###### § 41 4. Trottoirs und Fusswege
 
-§ 44. ) 1. Beiträge
-a) Anteil
-Die Gesamtheit der Grundeigentümer, deren Grundstücke durch den Neubau einer Kanalisationsleitung oder anderer der unmittelbaren Erschliessung dienender Abwasserbeseitigungsanlagen Mehrwerte oder Sondervorteile erhalten, haben an die Erstellungskosten 70% der aufgrund von § 45
-errechneten Kostensumme zu bezahlen, sofern die Gemeinde nicht gestützt auf § 2 einen höheren Ansatz beschliesst.
-________________
-1
+<sup>1</sup> Trottoirs sind für Fussgänger bestimmte, mit der Strasse in Beziehung stehende Anlagen, die unmittelbar an diese anschliessen oder aus Gründen der räumlichen Gestaltung getrennt geführt werden.
 
-)
-)
-)
-4
-)
-5
-)
-2
-3
+<sup>2</sup> Fusswege sind für Fussgänger bestimmte, von Strassen unabhängige Anlagen, die der unmittelbaren Erschliessung von Grundstücken dienen.
 
-10
+###### § 42 5. Beiträge
 
-§ 42 Absatz 1 Fassung vom 26. Februar 1992; GS 92, 406.
-§ 42 Absatz 5 aufgehoben am 26. Februar 1992.
-§ 42 Absatz 6 aufgehoben am 26. Februar 1992.
-§ 43 Fassung vom 26. Februar 1992.
-§ 44 Fassung vom 26. Februar 1992; GS 92, 406.
+<sup>1</sup> Die Gesamtheit der Grundeigentümer, deren Grundstücke durch den Neubau einer Strasse einen Mehrwert oder Sondervorteil erhalten, haben an die Erstellungskosten der Gemeinde folgende Beiträge zu bezahlen:\*
 
-711.41
-§ 45. b) Massgebende Kosten
-1
-Grundlage für die Berechnung der massgebenden Kosten nach § 14 bilden beim Mischsystem die angenommenen, aufgrund der tatsächlichen
-Verhältnisse (Länge und Leitung, Bautiefe, Baugrund usw.) entstehenden
-Erstellungskosten für einen Normalabwasserkanal vom 250 mm Durchmesser.
-2
-Beim Trennsystem ist bei der Berechnung der massgebenden Kosten nach
-Absatz 1 von einem Normalabwasserkanal von 250 mm Durchmesser für
-Meteorwasser und einem solchen von 200 mm Durchmesser für Schmutzwasser auszugehen.
-§ 46. 2. Anschlussgebühr
-1
-Die Anschlussgebühr berechnet sich nach § 29 dieser Verordnung ), sofern
-die Gemeinde nicht eine andere Berechnungsgrundlage beschliesst.
-§ 47. 3. Benützungsgebühr
-Für die Benützung der Abwasserbeseitigungsanlagen wird eine wiederkehrende Benützungsgebühr erhoben. Diese berechnet sich aufgrund des
-gemessenen Wasserkonsums.
-2
-Für laufende Brunnen, die von einer privaten Quelle gespiesen werden
-und an die öffentliche Kanalisationsleitung angeschlossen werden dürfen,
-ist vom Grundeigentümer zusätzlich eine jährliche Benützungsgebühr
-nach Tarifordnung zu entrichten.
-3
-Bei privaten Wasserversorgungen wird auf den Wasserzins abgestellt, der
-anhand des geschätzten oder gemessenen Verbrauchs zu bezahlen wäre.
-4
-Bei besonders grosser Verschmutzung der Abwasser kann der Gemeinderat die Gebühren angemessen erhöhen.
-5
-Sofern bei Industrie- und Gewerbebetrieben nur ein kleiner Teil des bezogenen Frischwassers als Abwasser anfällt, erfolgt unter Berücksichtigung
-der tatsächlich eingeleiteten Abwassermengen eine angemessene Reduktion der Gebühr (z.B. bei Gärtnereien, Landwirtschaftsbetrieben, Kühlwasser mit direkter Ableitung in ein Gewässer u. ä.). Der erforderliche Nachweis ist vom Benützer zu erbringen.
-1
+- a) für Erschliessungsstrassen und Fusswege 80% der Kosten;
+- b) für Sammelstrassen 60% der Kosten;
+- c) für Hauptverkehrsstrassen 40% der Kosten. Für den Gemeindeanteil bei Kantonsstrassen ist litera b) massgebend.
 
-III. Wasserversorgungsanlagen
-2
+Die Gemeinde kann diese Ansätze erhöhen.
 
-§ 48. ) 1. Beiträge
-a) Anteil
-Die Gesamtheit der Grundeigentümer, deren Grundstücke durch den Neubau einer Wasserleitung oder anderer der unmittelbaren Erschliessung
-dienender Wasserversorgungsanlagen Mehrwerte oder Sondervorteile
-erhalten, haben an die Erstellungskosten 70% der aufgrund von § 49 errechneten Kostensumme zu bezahlen, sofern die Gemeinde nicht gestützt
-auf § 2 einen höheren Ansatz beschliesst.
+<sup>2</sup> Für Trottoirs bis zu 2 m Breite gelten die Ansätze für die jeweilige Strasse.
 
-________________
-1
+<sup>3</sup> Beim Ausbau und der Korrektion bestehender Strassen kann der Gemeinderat die Ansätze nach Absatz 1 ermässigen. Dabei hat er zu berücksichtigen, ob bereits an den Neubau Beiträge geleistet worden sind.
 
-)
-)
+<sup>4</sup> Bei Überbauungen und Anlagen mit grossem Verkehrsaufkommen, wie Einkaufszentren, Lagerhäuser, Industrieanlagen, Deponien und Ausbeutungen gehen die entstehenden Mehrkosten der Verkehrserschliessung voll zulasten des Verursachers.
 
-2
+<sup>5</sup> …\*
 
-Fassung vom 26. Februar 1992.
-§ 48 Fassung vom 26. Februar 1992; GS 92, 406.
+<sup>6</sup> …\*
 
-11
+###### § 43\* 6. Ersatzabgabe für Abstellplätze
 
-711.41
-§ 49. b) Massgebende Kosten
-Grundlage für die Berechnung der massgebenden Kosten nach § 14 bilden
-die angenommenen, aufgrund der tatsächlichen Verhältnisse (Länge der
-Leitung, Bautiefe, Baugrund usw.) entstehenden Erstellungskosten für
-eine Normalwasserleitung von 125 mm Durchmesser.
-§ 50. 2. Anschlussgebühr
-1
-Die Anschlussgebühr berechnet sich nach § 29 dieser Verordnung ), sofern
-die Gemeinde nicht eine andere Berechnungsgrundlage beschliesst.
-§ 51. 3. Benützungsgebühr
-Für die Benützung der Wasserversorgungsanlagen wird eine wiederkehrende Benützungsgebühr erhoben.
+<sup>1</sup> Kann oder darf der Grundeigentümer die erforderlichen Abstellflächen für Fahrzeuge nicht in geeigneter Lage erstellen und hat er dafür der Gemeinde eine Ersatzabgabe zu bezahlen, so gelten für das Einsprache- und Beschwerdeverfahren §§ 16 und 17 sinngemäss.
 
-C. Schluss- und Übergangsbestimmungen
-§ 52. 1. Verhältnis zu den Gemeindereglementen
-1
-Die Reglemente der Gemeinden sind mit dem Inkrafttreten dieser Ver2
-ordnung ) aufgehoben, soweit sie ihm widersprechen.
-2
-Die Gemeinden haben ihre Reglemente, soweit notwendig, innert 2 Jahren dem neuen Recht anzupassen.
-§ 53.
-1
-Beiträge, für welche der Beitragsplan vor dem Inkrafttreten dieser Ver3
-ordnung ) aufgelegt worden ist, und Gebühren, welche für den Anschluss
-von Bauten geschuldet werden, deren Bewilligung vor diesem Zeitpunkt
-erteilt worden ist, sind nach altem Recht zu erheben.
-2
-Das alte Recht ist auch massgebend, wenn eine Abwasserbeseitigungsanlage oder eine Wasserversorgungsanlage vor Inkrafttreten dieser Ver4
-ordnung ) fertiggestellt wurde und die Erstellungskosten durch Erhebung
-von Anschlussgebühren finanziert werden.
-3
-Bei Benützungsgebühren ist auf den Zeitpunkt der Fälligkeit abzustellen.
-§ 54. b) bei gestundeten Beiträgen
-Für die Bezahlung von bisher gestundeten Beiträgen gilt das alte Recht.
-§ 55. 3. Zustimmung des Bundesrates
-Die Bestimmungen über die Grundbuchanmerkung bedürfen der Zustimmung des Bundesrates.
+<sup>2</sup> Die Höhe der Ersatzabgabe für jeden erforderlichen Abstellplatz ist im Reglement der Gemeinde (§ 3) festzulegen.
 
-________________
-1
+<sup>3</sup> Die Gemeinde hat die Ersatzabgabe in einen Fonds zu legen, dessen Gelder für öffentliche Abstellflächen und für Ausgaben des öffentlichen Verkehrs zu verwenden sind.
 
-)
-)
-)
-4
-)
-2
-3
+## 2.2. Abwasserbeseitigungsanlagen
 
-12
+###### § 44\* 1. Beiträge a) Anteil
 
-Fassung vom 26. Februar 1992
-Fassung vom 26. Februar 1992
-Fassung vom 26. Februar 1992; GS 92, 406.
-Fassung vom 26. Februar 1992; GS 92, 406.
+<sup>1</sup> Die Gesamtheit der Grundeigentümer, deren Grundstücke durch den Neubau einer Kanalisationsleitung oder anderer der unmittelbaren Erschlies-sung dienender Abwasserbeseitigungsanlagen Mehrwerte oder Sondervorteile erhalten, haben an die Erstellungskosten 70% der aufgrund von § 45 errechneten Kostensumme zu bezahlen, sofern die Gemeinde nicht gestützt auf § 2 einen höheren Ansatz beschliesst.
 
-711.41
-§ 56. 4. Zeitpunkt des Inkrafttretens
-1
-Diese Verordnung ) tritt auf den vom Regierungsrat zu bestimmenden
-2
-Zeitpunkt in Kraft. )
+###### § 45 b) Massgebende Kosten
+
+<sup>1</sup> Grundlage für die Berechnung der massgebenden Kosten nach § 14 bilden beim Mischsystem die angenommenen, aufgrund der tatsächlichen Verhältnisse (Länge und Leitung, Bautiefe, Baugrund usw.) entstehenden Erstellungskosten für einen Normalabwasserkanal vom 250 mm Durchmesser.
+
+<sup>2</sup> Beim Trennsystem ist bei der Berechnung der massgebenden Kosten nach Absatz 1 von einem Normalabwasserkanal von 250 mm Durchmesser für Meteorwasser und einem solchen von 200 mm Durchmesser für Schmutzwasser auszugehen.
+
+###### § 46 2. Anschlussgebühr
+
+<sup>1</sup> Die Anschlussgebühr berechnet sich nach § 29 dieser Verordnung[^5], sofern die Gemeinde nicht eine andere Berechnungsgrundlage beschliesst.
+
+###### § 47 3. Benützungsgebühr
+
+<sup>1</sup> Für die Benützung der Abwasserbeseitigungsanlagen wird eine wiederkehrende Benützungsgebühr erhoben. Diese setzt sich aus einer Grund- und einer Verbrauchsgebühr zusammen. Der Verbrauch berechnet sich aufgrund des gemessenen Wasserkonsums.\*
+
+<sup>2</sup> Für laufende Brunnen, die von einer privaten Quelle gespiesen werden und an die öffentliche Kanalisationsleitung angeschlossen werden dürfen, ist vom Grundeigentümer zusätzlich eine jährliche Benützungsgebühr nach Tarifordnung zu entrichten.
+
+<sup>3</sup> Bei privaten Wasserversorgungen wird auf den Wasserzins abgestellt, der anhand des geschätzten oder gemessenen Verbrauchs zu bezahlen wäre.
+
+<sup>4</sup> Bei besonders grosser Verschmutzung der Abwasser kann der Gemeinderat die Gebühren angemessen erhöhen.
+
+<sup>5</sup> Sofern bei Industrie- und Gewerbebetrieben nur ein kleiner Teil des bezogenen Frischwassers als Abwasser anfällt, erfolgt unter Berücksichtigung der tatsächlich eingeleiteten Abwassermengen eine angemessene Reduktion der Gebühr (z.B. bei Gärtnereien, Landwirtschaftsbetrieben, Kühlwasser mit direkter Ableitung in ein Gewässer u. ä.). Der erforderliche Nachweis ist vom Benützer zu erbringen.
+
+## 2.3. Wasserversorgungsanlagen
+
+###### § 48\* 1. Beiträge a) Anteil
+
+<sup>1</sup> Die Gesamtheit der Grundeigentümer, deren Grundstücke durch den Neubau einer Wasserleitung oder anderer der unmittelbaren Erschliessung dienender Wasserversorgungsanlagen Mehrwerte oder Sondervorteile erhalten, haben an die Erstellungskosten 70% der aufgrund von § 49 errechneten Kostensumme zu bezahlen, sofern die Gemeinde nicht gestützt auf § 2 einen höheren Ansatz beschliesst.
+
+###### § 49 b) Massgebende Kosten
+
+<sup>1</sup> Grundlage für die Berechnung der massgebenden Kosten nach § 14 bilden die angenommenen, aufgrund der tatsächlichen Verhältnisse (Länge der Leitung, Bautiefe, Baugrund usw.) entstehenden Erstellungskosten für eine Normalwasserleitung von 125 mm Durchmesser.
+
+###### § 50 2. Anschlussgebühr
+
+<sup>1</sup> Die Anschlussgebühr berechnet sich nach § 29 dieser Verordnung[^6], sofern die Gemeinde nicht eine andere Berechnungsgrundlage beschliesst.
+
+###### § 51\* 3. Benützungsgebühr
+
+<sup>1</sup> Für die Benützung der Wasserversorgungsanlagen wird eine wiederkehrende Benützungsgebühr erhoben. Diese setzt sich aus einer Grund- und einer Verbrauchsgebühr zusammen.
+
+# 3. Schluss- und Übergangsbestimmungen
+
+###### § 52 1. Verhältnis zu den Gemeindereglementen
+
+<sup>1</sup> Die Reglemente der Gemeinden sind mit dem Inkrafttreten dieser Verordnung[^7] aufgehoben, soweit sie ihm widersprechen.
+
+<sup>2</sup> Die Gemeinden haben ihre Reglemente, soweit notwendig, innert 2 Jahren dem neuen Recht anzupassen.
+
+###### § 53
+
+<sup>1</sup> Beiträge, für welche der Beitragsplan vor dem Inkrafttreten dieser Verordnung[^8] aufgelegt worden ist, und Gebühren, welche für den Anschluss von Bauten geschuldet werden, deren Bewilligung vor diesem Zeitpunkt erteilt worden ist, sind nach altem Recht zu erheben.
+
+<sup>2</sup> Das alte Recht ist auch massgebend, wenn eine Abwasserbeseitigungsanlage oder eine Wasserversorgungsanlage vor Inkrafttreten dieser Verordnung[^9] fertiggestellt wurde und die Erstellungskosten durch Erhebung von Anschlussgebühren finanziert werden.
+
+<sup>3</sup> Bei Benützungsgebühren ist auf den Zeitpunkt der Fälligkeit abzustellen.
+
+###### § 54 b) bei gestundeten Beiträgen
+
+<sup>1</sup> Für die Bezahlung von bisher gestundeten Beiträgen gilt das alte Recht.
+
+###### § 55 3. Zustimmung des Bundesrates
+
+<sup>1</sup> Die Bestimmungen über die Grundbuchanmerkung bedürfen der Zustimmung des Bundesrates.
+
+###### § 56 4. Zeitpunkt des Inkrafttretens
+
+<sup>1</sup> Diese Verordnung[^10] tritt auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
+
 Inkrafttreten am 1. November 1980.
-Vom Schweizerischen Bundesrat am 28. Mai 1979 genehmigt
 
-________________
-1
+Vom Schweizerischen Bundesrat am 28. Mai 1979 genehmigt.
 
-)
-)
+GS 87, 501
 
-2
+# Anhänge
 
-Fassung vom 26. Februar 1992; GS 92, 406.
-Inkrafttreten der Änderungen vom:
-- 26. Februar 1992 am 1. September 1992;
-- 17. Mai 2000 Strassengesetz am 1. Januar 2001;
-- 26. Juni 2007 am 1. Januar 2008.
+- [Anhang 1: Verkehrsanlage/Beitragsplan](https://bgs.so.ch/api/annex_document_dictionaries/54)
+- [Anhang 2: Verkehrsanlage/Beitragsberechnung](https://bgs.so.ch/api/annex_document_dictionaries/55)
+- [Anhang 3: Abwasserbeseitigungsanlage/Beitragsplan](https://bgs.so.ch/api/annex_document_dictionaries/56)
+- [Anhang 4: Abwasserbeseitigungsanlage/Beitragsberechnung](https://bgs.so.ch/api/annex_document_dictionaries/57)
 
-13
+# \* Änderungstabelle - Nach Beschluss
 
-711.41
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 03.07.1978 | 01.11.1980 | Erlass | Erstfassung | GS 87, 501 |
+| 26.02.1992 | 01.09.1992 | Erlasstitel | geändert | - |
+| 26.02.1992 | 01.09.1992 | § 2 | totalrevidiert | - |
+| 26.02.1992 | 01.09.1992 | § 5 | totalrevidiert | - |
+| 26.02.1992 | 01.09.1992 | § 6 Abs. 1 | geändert | - |
+| 26.02.1992 | 01.09.1992 | § 7 Abs. 2 | geändert | - |
+| 26.02.1992 | 01.09.1992 | § 7 Abs. 3 | geändert | - |
+| 26.02.1992 | 01.09.1992 | § 12 | totalrevidiert | - |
+| 26.02.1992 | 01.09.1992 | § 13 | aufgehoben | - |
+| 26.02.1992 | 01.09.1992 | § 14 Abs. 2, a) | geändert | - |
+| 26.02.1992 | 01.09.1992 | § 21 | totalrevidiert | - |
+| 26.02.1992 | 01.09.1992 | § 22 Abs. 1 | geändert | - |
+| 26.02.1992 | 01.09.1992 | § 26 | aufgehoben | - |
+| 26.02.1992 | 01.09.1992 | § 39 Abs. 1, c) | geändert | - |
+| 26.02.1992 | 01.09.1992 | § 40 Abs. 3 | geändert | - |
+| 26.02.1992 | 01.09.1992 | § 42 Abs. 1 | geändert | - |
+| 26.02.1992 | 01.09.1992 | § 42 Abs. 5 | aufgehoben | - |
+| 26.02.1992 | 01.09.1992 | § 42 Abs. 6 | aufgehoben | - |
+| 26.02.1992 | 01.09.1992 | § 43 | totalrevidiert | - |
+| 26.02.1992 | 01.09.1992 | § 44 | totalrevidiert | - |
+| 26.02.1992 | 01.09.1992 | § 48 | totalrevidiert | - |
+| 24.09.2000 | 01.01.2001 | § 8 Abs. 1 | geändert | - |
+| 24.09.2000 | 01.01.2001 | § 8 Abs. 2 | eingefügt | - |
+| 26.06.2007 | 01.01.2008 | § 9 | totalrevidiert | - |
+| 26.06.2007 | 01.01.2008 | § 28 Abs. 2 | geändert | - |
+| 26.06.2007 | 01.01.2008 | § 29 Abs. 2 | geändert | - |
+| 17.03.2010 | 01.09.2010 | Ingress | geändert | - |
+| 17.03.2010 | 01.09.2010 | § 1 Abs. 1 | geändert | - |
+| 17.03.2010 | 01.09.2010 | § 2 Abs. 1, c) | geändert | - |
+| 17.03.2010 | 01.09.2010 | § 47 Abs. 1 | geändert | - |
+| 17.03.2010 | 01.09.2010 | § 51 | totalrevidiert | - |
 
-14
+# \* Änderungstabelle - Nach Artikel
 
-711.41
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.07.1978 | 01.11.1980 | Erstfassung | GS 87, 501 |
+| Erlasstitel | 26.02.1992 | 01.09.1992 | geändert | - |
+| Ingress | 17.03.2010 | 01.09.2010 | geändert | - |
+| § 1 Abs. 1 | 17.03.2010 | 01.09.2010 | geändert | - |
+| § 2 | 26.02.1992 | 01.09.1992 | totalrevidiert | - |
+| § 2 Abs. 1, c) | 17.03.2010 | 01.09.2010 | geändert | - |
+| § 5 | 26.02.1992 | 01.09.1992 | totalrevidiert | - |
+| § 6 Abs. 1 | 26.02.1992 | 01.09.1992 | geändert | - |
+| § 7 Abs. 2 | 26.02.1992 | 01.09.1992 | geändert | - |
+| § 7 Abs. 3 | 26.02.1992 | 01.09.1992 | geändert | - |
+| § 8 Abs. 1 | 24.09.2000 | 01.01.2001 | geändert | - |
+| § 8 Abs. 2 | 24.09.2000 | 01.01.2001 | eingefügt | - |
+| § 9 | 26.06.2007 | 01.01.2008 | totalrevidiert | - |
+| § 12 | 26.02.1992 | 01.09.1992 | totalrevidiert | - |
+| § 13 | 26.02.1992 | 01.09.1992 | aufgehoben | - |
+| § 14 Abs. 2, a) | 26.02.1992 | 01.09.1992 | geändert | - |
+| § 21 | 26.02.1992 | 01.09.1992 | totalrevidiert | - |
+| § 22 Abs. 1 | 26.02.1992 | 01.09.1992 | geändert | - |
+| § 26 | 26.02.1992 | 01.09.1992 | aufgehoben | - |
+| § 28 Abs. 2 | 26.06.2007 | 01.01.2008 | geändert | - |
+| § 29 Abs. 2 | 26.06.2007 | 01.01.2008 | geändert | - |
+| § 39 Abs. 1, c) | 26.02.1992 | 01.09.1992 | geändert | - |
+| § 40 Abs. 3 | 26.02.1992 | 01.09.1992 | geändert | - |
+| § 42 Abs. 1 | 26.02.1992 | 01.09.1992 | geändert | - |
+| § 42 Abs. 5 | 26.02.1992 | 01.09.1992 | aufgehoben | - |
+| § 42 Abs. 6 | 26.02.1992 | 01.09.1992 | aufgehoben | - |
+| § 43 | 26.02.1992 | 01.09.1992 | totalrevidiert | - |
+| § 44 | 26.02.1992 | 01.09.1992 | totalrevidiert | - |
+| § 47 Abs. 1 | 17.03.2010 | 01.09.2010 | geändert | - |
+| § 48 | 26.02.1992 | 01.09.1992 | totalrevidiert | - |
+| § 51 | 17.03.2010 | 01.09.2010 | totalrevidiert | - |
 
-15
-
-711.41
-
-16
-
-711.41
-
-Abwasserbeseitigungsanlaqe
-Beitragsplan
-Abwasserbeseitigungsanlage
-
-17
+[^1]: BGS 711.1.
+[^2]: BGS 712.15.
+[^3]: SR 281.1.
+[^4]: Fassung vom 17. Mai 1992; BGS 711.11.
+[^5]: Fassung vom 26. Februar 1992.
+[^6]: Fassung vom 26. Februar 1992.
+[^7]: Fassung vom 26. Februar 1992.
+[^8]: Fassung vom 26. Februar 1992; GS 92, 406.
+[^9]: Fassung vom 26. Februar 1992; GS 92, 406.
+[^10]: Fassung vom 26. Februar 1992; GS 92, 406.
