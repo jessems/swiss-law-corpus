@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100601-it-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la disoccupazione e l’indennità per insolvenza
 837.02
 
 (Ordinanza sull’assicurazione contro la disoccupazione, OADI1)
-del 31 agosto 1983 (Stato 1° giugno 2010)
+del 31 agosto 1983 (Stato 1° settembre 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -3297,8 +3297,7 @@ Ordinanza sull’assicurazione contro la disoccupazione
 di dodici mesi al massimo se, in base alla situazione personale dell’assicurato, si
 deve dedurre che lo scopo dell’introduzione al lavoro non possa essere raggiunto in
 sei mesi.231
-2 L’articolo 81g capoverso 1 si applica per analogia al termine di presentazione della
-
+2 L’articolo 81e capoverso 1 si applica per analogia al termine di presentazione della
 domanda di assegni per il periodo di introduzione.232
 3 Il servizio cantonale esamina presso il datore di lavoro se sono adempiuti i presup-
 
@@ -5049,33 +5048,14 @@ Regione di Moutier
 1° aprile 2010–
 30 settembre 2010
 
-Cantone Giura
+Cantone Ticino
 
 30 anni e oltre
 
 120
 
-1° maggio 2010–
-31 ottobre 2010
-
-Cantone di Ginevra
-
-30 anni e oltre
-
-120
-
-1° maggio 2010–
-31 ottobre 2010
-
-Cantone di
-Neuchâtel
-
-30 anni e oltre
-
-120
-
-1° marzo 2010–
-31 agosto 2010
+1° giugno 2010–
+30 novembre 2010
 
 Cantone di Vaud
 
@@ -5086,20 +5066,36 @@ Cantone di Vaud
 1° giugno 2010–
 30 novembre 2010
 
-Cantone Ticino
+Cantone di Neuchâtel 30 anni e oltre
+
+120
+
+1° settembre 2010–
+31 dicembre 2010
+
+Cantone di Ginevra
 
 30 anni e oltre
 
 120
 
-1° giugno 2010–
-30 novembre 2010
+1° maggio 2010–
+31 ottobre 2010
+
+Cantone Giura
+
+30 anni e oltre
+
+120
+
+1° maggio 2010–
+31 ottobre 2010
 
 357
 
 Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Aggiornato dai n. I delle O
-del 17 feb. 2010 (RU 2010 669), del 5 mar. 2010 (RU 2010 1055), del 31 mar. 2010
-(RU 2010 1509) e del 12 mag. 2010, in vigore dal 1° giu. 2010 (RU 2010 2081).
+del 5 mar. 2010 (RU 2010 1055), del 31 mar. 2010 (RU 2010 1509), del 12 mag. 2010
+(RU 2010 2081) e del 18 ago. 2010, in vigore dal 1° set. 2010 (RU 2010 3563).
 
 75
 
