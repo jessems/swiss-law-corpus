@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.412"
 title: "Reglement über die Zulassung für das Studium an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/122170/de"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/122174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22050"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Konferenz der kantonalen Erziehungsdirektoren (EDK)*.
 der Vorschulstufe und der Primarstufe vom 10. Juni 1999; Reglement über die
 Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom
 26. August 1999
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 1
 
@@ -113,11 +113,10 @@ und Examinatoren sowie Expertinnen und Experten. Die Prüfungs- führung
 Aufnahmegebühr richtet sich nach der Verordnung über die Studiengebühren an prüfung
 der Zürcher Fachhochschule2.
 § 10.6 1 Für die Anforderungen, die an der Aufnahmeprüfung Anforderungen
-gestellt werden, sind definierte Aufnahmestandards massgebend.
-Diese werden vom Prorektorat Ausbildung genehmigt. Es werden
-fachliche und überfachliche Kompetenzen geprüft.
-2 Die Aufnahmestandards für die Studiengänge Primarstufe und
-Sekundarstufe I entsprechen einer Allgemeinbildung auf Maturitätsniveau.
+gestellt werden, sind definierte Aufnahmestandards massgebend. Diese
+werden vom Prorektorat Ausbildung genehmigt. Es werden fachliche
+und überfachliche Kompetenzen geprüft.
+2 Die Aufnahmestandards für die Studiengänge Kindergarten-Unterstufe, Primarstufe und Sekundarstufe I entsprechen einer Allgemeinbildung auf Maturitätsniveau.11
 § 11.6 1 Alle Kandidatinnen und Kandidaten werden in folgenden Inhalt der
 AufnahmeFächern geprüft:
 prüfung
@@ -131,7 +130,7 @@ obligatorische Prüfung in einer Fremdsprache erlassen: Sprachdiplom
 Niveau B2 gemäss europäischem Sprachenportfolio (DELF B2, First
 Certificate of Cambridge, PLIDA B).
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 3
 
@@ -142,9 +141,9 @@ Kompetenzen
 
 Zulassung für das Studium an der Pädagogischen Hochschule – R
 
-3 Kandidatinnen und Kandidaten für die Studiengänge Primarstufe
-und Sekundarstufe I werden je nach Vorbildung zusätzlich in folgenden Fächern geprüft:
-a. Geschichte oder Geographie,
+3 Kandidatinnen und Kandidaten für die Studiengänge Kindergarten-Unterstufe, Primarstufe und Sekundarstufe I werden je nach
+Vorbildung zusätzlich in folgenden Fächern geprüft:11
+a. Geschichte oder Geografie,
 b. Musik oder Gestalten/Kunst oder Sport.
 4 Kandidatinnen und Kandidaten für den Studiengang Vorschulstufe werden zusätzlich in folgenden Fächern geprüft:
 a. Musik und Rhythmik,
@@ -212,8 +211,9 @@ Die Wiederholung hat innert Jahresfrist zu erfolgen. Diese Frist kann
 durch die Ressortleitung Aufnahmeverfahren aus wichtigen Gründen
 um höchstens ein Jahr erstreckt werden. Die Wiederholung umfasst
 die Prüfungsteile, die mit einer Note unter 4 bewertet worden sind. Die
-Aufnahmeprüfung gilt als bestanden, wenn nach der Wiederholungsprüfung das ungerundete Mittel aller Prüfungsfächer mindestens 4
-beträgt.
+Aufnahmeprüfung gilt als bestanden, wenn nach der Wiederholungsprüfung das ungerundete Mittel aller Prüfungsfächer mindestens 4 ist
+und die Summe der Notenabweichungen von 4 nach unten nicht mehr
+als einen Punkt beträgt.11
 2 Das Assessment kann einmal wiederholt werden, frühestens zwei
 Jahre nach dem ersten Termin. Die Bestehensnorm entspricht § 14.
 3 Personen, welche die Wiederholungsprüfung nicht bestehen, werden definitiv vom Studium an der PHZH ausgeschlossen.
@@ -223,17 +223,21 @@ aus wichtigen Gründen erstreckt werden.
 
 C. Besondere Voraussetzungen
 § 19.7
-§ 20. 1 Zur Zulassung zu Weiterbildungsveranstaltungen, die auf Weiterbildung
-einer Grundausbildung als Lehrkraft aufbauen, sind grundsätzlich und Lehrverandieselben Voraussetzungen zu erfüllen wie für die entsprechende staltungen
-Grundausbildung. Die Hochschulleitung kann hinsichtlich der allgemeinen Voraussetzungen Ausnahmen vorsehen.9
-1. 10. 09 - 66
+
+1. 1. 11 - 71
 
 5
 
 414.412
+Weiterbildung
+und Lehrveranstaltungen
 
 Zulassung für das Studium an der Pädagogischen Hochschule – R
 
+§ 20. 1 Zur Zulassung zu Weiterbildungsveranstaltungen, die auf
+einer Grundausbildung als Lehrkraft aufbauen, sind grundsätzlich
+dieselben Voraussetzungen zu erfüllen wie für die entsprechende
+Grundausbildung. Die Hochschulleitung kann hinsichtlich der allgemeinen Voraussetzungen Ausnahmen vorsehen.9
 2 Es wird grundsätzlich davon ausgegangen, dass bei mehrjähriger
 Bewährung im Schuldienst die persönlichen Voraussetzungen für die
 Zulassung erfüllt sind. Auf Anordnung des zuständigen Prorektorats
@@ -263,13 +267,14 @@ f. eine persönliche Standortbestimmung in Bezug auf berufsrelevante Kompetenzen
 g. weitere im Einzelfall verlangte Unterlagen.
 2 Bewerberinnen und Bewerber, die zuvor eine andere Hochschule
 besuchten, haben die Bescheinigung der Exmatrikulation einzureichen.
-3 Für die Anmeldung zu Weiterbildungs- und anderen Veranstaltungen richten sich die einzureichenden Unterlagen nach den Bestimmungen für das jeweilige Angebot.
 
 6
 
 Zulassung für das Studium an der Pädagogischen Hochschule – R
 
 414.412
+
+3 Für die Anmeldung zu Weiterbildungs- und anderen Veranstaltungen richten sich die einzureichenden Unterlagen nach den Bestimmungen für das jeweilige Angebot.
 
 § 23. Falls die erforderlichen Unterlagen nicht in deutscher, fran- Übersetzung
 zösischer, italienischer oder englischer Sprache abgefasst sind, ist eine
@@ -297,7 +302,7 @@ schule ist nicht gestattet.
 § 28.6 Die Studierenden sind verpflichtet, die Immatrikulation Immatrikulasemesterweise zu bestätigen und die Semestergebühr zu bezahlen, tionspflicht
 solange sie die Leistungen der PHZH beziehen.
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 7
 
@@ -386,7 +391,7 @@ OS 60, 299. Vom Schulrat der Pädagogischen Hochschule genehmigt am
 2006.
 5 Eingefügt durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September
 2007.
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 9
 
@@ -405,5 +410,7 @@ Fassung gemäss B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September
 2009.
 10 Fassung gemäss B vom 18. Mai 2009 (OS 64, 346). In Kraft seit 1. Oktober
 2009.
+11 Fassung gemäss B vom 12. Juli 2010 (OS 65, 600; ABl 2010, 1744). In Kraft seit
+1. September 2010.
 
 10
