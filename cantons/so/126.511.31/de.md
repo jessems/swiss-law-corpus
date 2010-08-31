@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.511.31"
 title: "Verordnung über die Sitzungsgelder und die Sitzungspauschalen"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/79609/de"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/79610/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16058"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 126.511.31
 Verordnung über die Sitzungsgelder und
 die Sitzungspauschalen
-RRB vom 23. September 2002 (Stand 1. Juli 2010)
+RRB vom 23. September 2002 (Stand 1. September 2010)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt § 451 Absatz 3 des Gesetzes über das Staatspersonal vom 27. September 1992 )
@@ -580,7 +580,8 @@ am 1. Januar 2006, jene betreffend 'Finanzausgleich' und 'Finanzausgleichskommis
 - 30. August 2005 am 1. Januar 2006;
 - 22. April 2008 am 1. Juli 2008;
 - 27. Januar 2009 am 1. April 2009;
-- 8. März 2010 am 1. Juli 2010.
+- 8. März 2010 am 1. Juli 2010;
+- 20. April 2010 am 1. September 2010.
 
 126.511.31
 Anhang 1
@@ -770,15 +771,15 @@ Begleitkommission Mehrjahresprogramm Landwirtschaft
 4
 Fachkommission Bürgerrecht )
 Kategorie 3: 120 Franken pro Sitzung:
-Aufsichtskommission über AHV, IV und die Familienausgleichskassen
-Begleitkommission Mehrjahresprogramm Landwirtschaft
 5
+... )
+Begleitkommission Mehrjahresprogramm Landwirtschaft
+6
 Finanzausgleichskommission )
 Kategorie 4: 140 Franken pro Sitzung:
 Kommission für Investitionshilfen in der Landwirtschaft
 Kommission der Kantonalen Arbeitsmarktpolitik
 Kantonales Einigungsamt
-Wirtschaftsrat
 ________________
 1
 
@@ -789,6 +790,8 @@ ________________
 )
 5
 )
+6
+)
 2
 3
 
@@ -796,16 +799,20 @@ Stiftungsräte der 4 Spitäler aufgehoben am 12. Juli 2005.
 Ethikkommission aufgehoben am 12. Juli 2005.
 'Kantonale Einbürgergungskommission' aufgehoben am 12. Juli 2005.
 Zeile 5 angefügt am 12. Juli 2005.
-angefügt am 12. Juli 2005.
+Zeile 1 aufgehoben am 20. April 2010.
+Zeile 3 angefügt am 12. Juli 2005.
 
 11
 
 126.511.31
+Wirtschaftsrat
 Kategorie 5: 160 Franken pro Sitzung:
 Verwaltungskommission SGV
+Verwaltungsrat der Ausgleichskasse des Kantons Solothurn und der Invalidenversi1
+cherungs-Stelle des Kantons Solothurn )
 
 Gerichte )
-1
+2
 
 Kategorie 3: 120 Franken pro Sitzung
 Arbeitsgerichte
@@ -824,9 +831,13 @@ ________________
 1
 
 )
+)
+
+2
 
 12
 
+Zeile 2 angefügt am 20. April 2010.
 Abschnitt Gerichte angefügt am 27. Januar 2009.
 
 126.511.31
@@ -1071,8 +1082,18 @@ Franken
 
 Fachkommission Bürgerrecht )
 Mitglieder: für Zirkularbeschlüsse pro Sendung
+Verwaltungsrat der Ausgleichskasse des Kantons
+Solothurn und der Invalidenversicherungs-Stelle
+2
+des Kantons Solothurn )
+Präsident oder Präsidentin: für das Aktenstudium,
+pro Jahr (zahlbar an die Staatskasse)
+Mitglieder: für das Aktenstudium, pro Jahr
 
 100
+
+5'000
+3‘000
 
 Gerichte
 Obergericht / Verwaltungsgericht / Versicherungsgericht
@@ -1089,6 +1110,22 @@ Amtsrichter oder Amtsrichterin und Ersatzrichter oder Ersatzrichterin:
 für das Aktenstudium; pro Sitzung, unabhängig von der Anzahl Fälle
 Sofern das Aktenstudium besonders zeitraubend ist, kann der Amtsgerichtspräsident oder die Amtsgerichtspräsidentin diese Entschädigung angemessen erhöhen
 Für Sitzungen sowie deren Vor- und Nachbereitung, pro Stunde
+Arbeitsgericht
+Arbeitsrichter und Ersatzrichter: für das Aktenstudium; pro Sitzung,
+unabhängig von deren Dauer und der Anzahl Fälle
+
+________________
+1
+
+)
+)
+
+2
+
+16
+
+Abschnitt angefügt am 12. Juli 2005.
+Abschnitt angefügt am 20. April 2010.
 
 130
 
@@ -1099,38 +1136,18 @@ bis 700
 bis 700
 70
 
-Arbeitsgericht
-Arbeitsrichter und Ersatzrichter: für das Aktenstudium; pro Sitzung,
-unabhängig von deren Dauer und der Anzahl Fälle
-
 150
 
+126.511.31
 Jugendgericht
 Jugendrichter und Ersatzrichter: für das Aktenstudium; pro Sitzung,
 unabhängig von deren Dauer und der Anzahl Fälle
-
-200
-
 Steuergericht
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen;
 jährlich
 Vizepräsident oder Vizepräsidentin: für Arbeiten ausserhalb der
 Sitzungen bei Übernahme des Vorsitzes bei Sitzungen, pauschal
 jährlich
-________________
-1
-
-)
-
-16
-
-Abschnitt angefügt am 12. Juli 2005.
-
-25‘000
-
-1‘000
-
-126.511.31
 Vizepräsident oder Vizepräsidentin, Mitglieder, Ersatzrichter oder
 Ersatz-Richterin und Stellvertretungen des Sekretärs oder der Sekretärin: für das Aktenstudium; pro Sitzung, unabhängig von deren
 Dauer und der Anzahl Fälle
@@ -1140,12 +1157,6 @@ den Präsidenten oder die Präsidentin festgesetzt. Es kommt der gleiche Stunden
 –richtern des Obergerichts
 Stellvertreter oder Stellvertreterin des Sekretärs oder der Sekretärin:
 für die Formulierung der an der Sitzung gefällten Urteile; pro Sitzung, unabhängig von deren Dauer und der Anzahl Fälle
-
-Franken
-
-130
-
-450
 Kantonale Schätzungskommission
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen;
 pauschal jährlich
@@ -1168,6 +1179,17 @@ Schiedsgericht in der Kranken- und Unfallversicherung
 Mitglieder: für das Aktenstudium; pro Sitzung, unabhängig
 von deren Dauer und der Anzahl Fälle
 Selbständigerwerbende: pro Sitzung zusätzlich
+
+200
+
+25‘000
+
+1‘000
+Franken
+
+130
+
+450
 
 10‘000
 4‘000
