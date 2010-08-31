@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "412.100"
-title: "Vollziehungsreglement zum Gesetz, welches das Bundesgesetz über die Berufsbildung vollzieht"
+title: "Verordnung zum Einführungsgesetz des Bundesgesetzes über die Berufsbildung"
 lang: "de"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/98056/de"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/98059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19230"
 format: "pdf"
 ---
@@ -12,653 +12,791 @@ format: "pdf"
 412.100
 -1-
 
-Vollziehungsreglement
-zum Gesetz, welches das Bundesgesetz
-über die Berufsbildung vollzieht
-vom 20. Februar 1985
+Verordnung
+zum Einführungsgesetz des Bundesgesetzes über
+die Berufsbildung (VOEGBBG)
+vom 9. Februar 2011
+______________________________________________________________
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Bestimmungen des Artikels 64 des Gesetzes vom 14. November 1984, welches das Bundesgesetz über die Berufsbildung vom 19. April
-1978 vollzieht;
-auf Antrag des Erziehungsdepartementes,
+eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
+eingesehen Artikel 89 des Gesetzes über die Organisation der Räte und die
+Beziehungen zwischen den Gewalten;
+eingesehen das Einführungsgesetz zum Bundesgesetz über die Berufsbildung;
+auf Antrag des Departements für Erziehung, Kultur und Sport,
 beschliesst:
 
-1. Kapitel: Kantonale Berufsbildungskommission
+1. Kapitel: Allgemeine Bestimmungen
 Art. 1
-Vertretene Wirtschaftszweige
-1
-Die verschiedenen Wirtschaftszweige des Kantons sollen in der kantonalen
-Berufsbildungskommission vertreten sein, namentlich:
-a) der Hoch- und Tiefbau;
-b) der Handel;
-c) die Industrie und das Gewerbe;
-d) der Tourismus.
-2
-Jede der drei Landesgegenden ist in der Kommission durch mindestens drei
-Mitglieder vertreten.
-
-2. Kapitel: Berufslehre
+Geltungsbereich
+Die vorliegende Verordnung deckt sämtliche Sektoren der Berufsbildung, die
+gesetzlich geregelt sind ab. Vorbehalten bleiben die Verordnungen und spezifischen Reglemente betreffend:
+a) die Organisation und das Funktionieren der Berufsfachschulen;
+b) die Aufgaben und das Funktionieren der Berufs-, Studien- und Laufbahnberatung;
+c) die Berufsmaturität;
+d) Institutionelle Anerkennung und die Validierung erworbener Fähigkeiten.
 Art. 2
-Aufsicht
-Vor der Zustimmung zu einem Lehrvertrag kann das kantonale Amt für Berufsbildung (nachfolgend Amt genannt) das Gutachten entweder einer Ortslehrlingskommission, eines Berufsverbandes eines kantonalen Berufskommissärs oder eines Lehrabschlussprüfungsexperten einverlangen.
+Wirtschaftszweige
+Folgende Berufszweige sind durch diese Verordnung abgedeckt:
+a) Hoch- und Tiefbau;
+b) Handel und Industrie;
+c) Gewerbe und Landwirtschaft;
+d) Tourismus, Hotellerie und Gastgewerbe;
+e) Gesundheit, Soziales und Kunst.
 Art. 3
-Lehrvertrag
-1
-Der Lehrvertrag ist in drei Exemplaren zu erstellen.
-2
-Nach der Genehmigung übergibt das Amt ein Exemplar dem Lehrmeister
-und ein solches dem gesetzlichen Vertreter des Lehrlings.
-3
-Das Amt teilt die Genehmigung des Vertrages den Berufsbildungskommissionen der Wohnsitzgemeinde der Unternehmung, welche als Lehrmeister den
-Vertrag abgeschlossen hat, sowie der Berufsschule mit.
+Gleichstellungsprinzip
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder der
+Funktion in gleicher Weise für Mann oder Frau.
 
 412.100
--2Art. 4
-Ärztliches Zeugnis
+-2-
+
+2. Kapitel: Berufliche Grundausbildung
+1. Abschnitt: Allgemeines
+Art. 4
+Qualitätsentwicklung
 1
-Beim Abschluss des Lehrvertrages kann der Lehrmeister verlangen, dass ihm
-der Lehrling ein ärztliches Zeugnis vorweist, welches bescheinigt, dass keine
-Krankheit, kein Gebrechen und keine Wachstumsstörung der vorgesehenen
-Lehre entgegensteht.
+Die Dienststelle für Berufsbildung (nachstehend DB) überwacht die Entwicklung der Qualität in den verschiedenen Lernorten.
 2
-Die Kosten der ärztlichen Untersuchung gehen zu Lasten des Lehrlings, oder
-bei einem Minderjährigen zu Lasten seines gesetzlichen Vertreters.
-Art. 5
-Ärztlicher Dienst
-1
-Alle Lehrlinge des ersten Lehrjahres erhalten die Gelegenheit, in den Genuss
-einer kostenlosen anamnestischen und klinischen Arztuntersuchung im Sinne
-der von privaten oder öffentlichen Versicherungsgesellschaften verlangten
-Untersuchungen zu gelangen. Wenn immer möglich findet diese Untersuchung zu Beginn des Schuljahres statt.
-2
-Der beratende Arzt jeder Berufsschule, der vom Erziehungsdepartement
-(nachfolgend Departement genannt) auf Vorschlag des Kantonsarztes bestimmt wird, ist berechtigt, diese Untersuchung durchzuführen.
+Die Berufsfachschulen führen die Zertifizierung eines vom Departement für
+Erziehung, Kultur und Sport (nachstehend Departement) vorgeschriebenen
+und anerkannten Qualitätsmanagementsystems ein, um die dauerhafte Verbesserung ihrer Leistungen zu gewährleisten.
 3
-Der Staat übernimmt die diesbezüglichen Kosten.
+Mit dem Ziel, die Qualität ihrer Ausbildungsgänge kontinuierlich zu verbessern, sind die Berufsverbände und die Ausbildungsbetriebe ihrerseits dazu
+angehalten, die in den eidgenössischen Verordnungen für die Berufsbildung
+oder von den interkantonalen Organismen vorgeschlagenen Arbeitsinstrumente einzusetzen (Qualicarte, Bildungspläne und Modellehrgänge, halbjährlicher Bildungsbericht, Arbeitsbuch, Ausbildungshandbücher u.a.).
 4
-Wenn die ärztliche Untersuchung im Sinne von Absatz 1 zum Schluss führt,
-es seien zusätzliche paraklinische Untersuchungen oder gar vollständige Expertisen notwendig, sollten diese Kosten der Krankenversicherung des Lehrlings belastet werden.
+Die Ausbildungsbetriebe müssen die in den eidgenössischen Verordnungen
+vorgesehenen betrieblichen Erfahrungsnoten am Ende jeden Semesters den
+Behörden zur Verfügung stellen, sowie alle weiteren Elemente welche für das
+Qualifikationsverfahren vorgesehen sind, dies gemäss Richtlinien der DB.
+5
+Die DB kann den anderen Anbietern der Berufsbildung auf Anfrage Methoden der Qualitätsentwicklung empfehlen.
+Art. 5
+Aufsicht
+1
+Die Anbieter der Berufsbildung erstellen ein internes Kontrollsystem, das
+von der DB beaufsichtigt wird.
+2
+Diese Kontrolle umfasst insbesondere die Betreuung des Ausbildungsprogramms im Lehrbetrieb und die von den Schuldirektionen und den Direktionen der Institutionen für Berufsbildner und Lehrkräfte im Sinne der Artikel 45
+bis 47 BBG ausgeübte pädagogische Betreuung.
+3
+Die DB kann jederzeit eine teilweise oder vollständige Überprüfung vornehmen und alle Massnahmen ergreifen, welche sie zur Erfüllung ihrer Aufgabe als nötig erachtet.
+4
+Sie kann von den Anbietern der Berufsbildung alle zur Ausübung ihres
+Mandats nötigen Auskünfte und Unterlagen verlangen.
 Art. 6
+Übertritt
+1
+Das Departement, insbesondere durch die kompetenten Dienststellen und die
+Berufs-, Studien- und Laufbahnberatung (nachstehend BSL), bestimmt die
+notwendigen Massnahmen, in Zusammenarbeit mit anderen zuständigen
+Dienststellen, den Berufsverbänden, der Wirtschaft und der Industrie, um den
+Übertritt am Ende der Sekundarstufe I in die Berufliche Grundbildung sicherzustellen und die Duale Ausbildung aufzuwerten.
+2
+Im Rahmen des Gesetzes über die Orientierungsschule, trifft die BSL alle
+nötigen Massnahmen, damit jeder Schüler, sofern möglich, am Ende der obligatorischen Schulzeit ein realistisches und realisierbares Berufsziel vor Augen
+
+412.100
+-3hat.
+3
+Jugendliche, die am Ende ihrer obligatorischen Schulzeit keine Lehre in Angriff nehmen können, haben Anrecht auf die Massnahmen, die in Artikel 40
+BBG vorgesehen sind.
+Art. 7
+Durchlässigkeit des Systems
+Unter Berücksichtigung der interkantonalen Empfehlungen (EDK, SBBK,
+BBT) und der eidgenössischen Bildungsverordnungen erlässt das Departement die Richtlinien betreffend den Transfer und den Übertritt von einer Bildung zur andern.
+Art. 8
+Lernkanton
+Wenn keine Möglichkeit besteht, eine Ausbildung im Kanton zu erlangen, ist
+die DB befugt, die Bewilligung zur Absolvierung einer Ausbildung ausserhalb
+des Kantons zu erteilen. Sie berücksichtigt insbesondere folgende Punkte:
+a) erfolglose schriftliche Suche nach einem Ausbildungsplatz innerhalb des
+Kantons sowohl in dualer als auch vollzeitlicher Ausbildung;
+b) von der Berufs-, Studien- und Laufbahnberatung bestätigte Berufseignung
+und Berufswahl;
+c) Noten und Resultate der obligatorischen Schule;
+d) diesbezügliche interkantonale Praktiken.
+Art. 9
+Leistungsaufträge
+1
+Die Zusammenarbeit mit den verschiedenen Anbietern der Berufsbildung,
+die nicht der DB unterstehen, erfolgt auf der Grundlage von Leistungsaufträgen.
+2
+Der Auftrag wird zwischen dem Departement und dem Anbieter der Bildung
+grundsätzlich für eine Dauer von vier Jahren abgeschlossen.
+3
+Der Auftrag betrifft folgende Leistungen:
+a) die Vorbereitungs- und Eingliederungsmassnahmen;
+b) die berufliche Grundbildung, die berufsorientierte Weiterbildung und die
+höhere Berufsbildung;
+c) die weiteren im BBG und im EGBBG vorgesehenen Massnahmen.
+4
+Er bestimmt insbesondere:
+a) die zu erreichenden Ziele;
+b) die Bedingungen im Bereich des Controllings und die Auswertung der
+Umsetzung der gesetzten Ziele;
+c) Konsequenzen im Falle des nicht Ausführens, bzw. der nicht dem Mandat
+entsprechenden Ausführung;
+d) die Anpassungs-Bedingungen;
+e) die Verfahren zur Beilegung von Differenzen und die Mediation;
+f) die Beschreibung und die Begünstigten der Leistungen;
+g) die global bewilligten finanziellen Mittel, unter Einbezug des Beschäftigungsgrades und des Umfeldes;
+h) die Finanzaufsicht.
+
+412.100
+-45
+
+Im begrenzten Rahmen des Leistungsauftrags handelt der Anbieter der Bildung eigenständig.
+6
+Das Departement übt, durch die DB, die Aufsicht auf die Anbieter aus.
+
+2. Abschnitt: Gesundheit und Sozialleistungen
+Art. 10
+Grundsatz
+Für alle in der vorliegenden Verordnung nicht vorgesehenen Fälle wird auf
+die entsprechenden Bestimmungen der Gesamtarbeitsverträge beziehungsweise des Obligationenrechts verwiesen.
+Art. 11
+Arztzeugnis
+1
+Beim Abschluss des Lehrvertrags kann der Lehrbetrieb vom Lernenden ein
+Arztzeugnis verlangen, welches bescheinigt, dass weder eine Krankheit noch
+ein Gebrechen oder eine Wachstumsstörung der beabsichtigten Lehre entgegenstehen.
+2
+Die Kosten des Arztbesuches gehen zu Lasten des Lernenden oder, wenn er
+minderjährig ist, seines gesetzlichen Vertreters.
+Art. 12
 Unfallversicherung
 1
-Der Lehrling muss obligatorisch nach den Bestimmungen des Unfallversicherungsgesetzes (UVG) versichert werden.
+Der Lernende muss gemäss den Bestimmungen des Bundesgesetzes über die
+Unfallversicherung (UVG) obligatorisch versichert werden.
 2
-Die Prämien für die Betriebsunfallversicherung gehen zu Lasten des Lehrmeisters.
+Die Versicherungsprämien gegen Betriebsunfälle gehen zu Lasten des Lehrbetriebs.
 3
-Die Prämien für die Nichtbetriebsunfallversicherung gehen zu Lasten des
-Lehrlings oder seines gesetzlichen Vertreters. Vorbehalten bleibt jede andere
-Übereinkunft zu Gunsten des Lehrlings, die im Lehrvertrag zu verankern ist.
-Art. 71
-Krankenversicherung
+Die Versicherungsprämien gegen Nichtbetriebsunfälle gehen zu Lasten des
+Lernenden oder seines gesetzlichen Vertreters. Jede andere Vereinbarung zu
+Gunsten des Lernenden bleibt vorbehalten und muss im Lehrvertrag festgehalten werden.
+Art. 13
+Lohnausfallversicherung bei Krankheit
 1
-Bei den Berufen ohne Gesamtarbeitsvertrag und mit einem Gesamtarbeitsvertrag, welcher die Leistungen, auf welche der Arbeiter in Sachen Krankenversicherung Anspruch hat, nicht regelt, müssen die Lehrlinge gegen die Gefahr von Erkrankungen versichert werden gemäss folgenden Normen:
-a) Arzt-, Apotheke- und Hospitalisierungskosten.
-Der Lehrling muss gegen die Gefahr von Erkrankungen nach den einschlägigen Bestimmungen des Bundes und des Kantons bei einer im Sinne des
-KVG anerkannten Krankenkasse oder einer privaten Kasse, welche die
-gleichen Leistungen garantiert, versichert werden.
-aa) Für den Abschluss des Versicherungsvertrages ist der Lehrling/die
-Lehrtochter oder, falls er/sie minderjährig ist, sein/ihr gesetzlicher Vertreter verantwortlich.
-ab) Die Prämie bezahlt der Lehrling/die Lehrtochter, oder falls er/sie minderjährig ist, sein/ihr gesetzlicher Vertreter.
-
-412.100
--3b) Taggeldentschädigung.
-Der Lehrling muss vom dritten Tag an in den Genuss von Leistungen der
-Versicherung kommen, die wenigstens vier Fünftel seines Lohnes decken,
-aber einem Taggeld von mindestens
-1. Fr. 7.- im ersten Lehrjahr
-2. Fr. 10.- im zweiten Lehrjahr
-3. Fr. 13.- im dritten Lehrjahr
-4. Fr. 16.- im vierten Lehrjahr entsprechen;
-ba) Für den Abschluss des Versicherungsvertrages ist der Lehrmeister verantwortlich.
-bb) Die Prämie bezahlt der Lehrmeister.
-c) Aufgehoben.
-d) Durch die Bezahlung seines Teiles der Prämien wird der Lehrmeister von
-der Lohnzahlungspflicht gemäss Artikel 324a des Obligationenrechtes befreit. Der Artikel bleibt jedoch anwendbar im Falle von Krankheiten, die
-von der Versicherung im Augenblick von deren Abschluss ausgeschlossen
-wurden.
+Der Lehrbetrieb schliesst eine Lohnausfallversicherung bei Krankheit ab, die
+mindestens 80 Prozent des Lohnes abdeckt und bezahlt mindestens 50 Prozent
+der Prämie.
 2
-Aufgehoben.
-Art. 8
+Der Artikel 324a des Obligationenrechts bleibt jedoch anwendbar bei
+Krankheiten, die zum Zeitpunkt des Versicherungsabschlusses von der Versicherung ausgeschlossen wurden.
+Art. 14
 Reiseentschädigungen
 In den Berufen ohne Gesamtarbeitsvertrag oder mit einem Gesamtarbeitsvertrag, der die Reiseentschädigungen, welche dem Arbeiter zukommen sollen,
-nicht regelt, haben die Lehrlinge Anspruch auf folgende Vergütungen:
-a) wenn der Lehrling ausserhalb des gewöhnlichen Arbeitsortes beschäftigt
-wird, gehen die Reisespesen zu Lasten des Lehrmeisters;
+nicht regelt, haben die Lernenden Anspruch auf folgende Vergütungen:
+a) wenn der Lernende ausserhalb des gewöhnlichen Arbeitsortes beschäftigt
+wird, gehen die Reisespesen zu Lasten der Lehrbetriebs;
 b) wenn die Dauer der Abwesenheit mehr als einen halben Tag beträgt, so hat
-der Lehrmeister dem Lehrling eine angemessene Vergütung für das Mittagessen zu leisten;
-c) wenn der Lehrling bei einer längeren Abwesenheit von der gewöhnlichen
-Arbeitsstätte auswärts übernachten muss, so hat der Lehrmeister auf eigene
+der Lehrbetrieb dem Lernenden eine angemessene Vergütung für das Mittagessen zu leisten;
+
+412.100
+-5c) wenn der Lernende bei einer längeren Abwesenheit von der gewöhnlichen
+Arbeitsstätte auswärts übernachten muss, so hat der Lehrbetrieb auf eigene
 Kosten ihm ein annehmbares Zimmer und eine angemessene Pension zu
 besorgen.
-Art. 9
-Arbeitsbuch
-Ein Lehrling, der aufgrund des Ausbildungsreglementes in seinem Beruf zur
-Führung eines Arbeitsbuches verpflichtet ist, hat dieses der kantonalen Behörde auf Verlangen zur Kontrolle vorzuweisen.
 
-3. Kapitel: Zulassung
-1. Abschnitt: Berufsschule
-Art. 10
-Lehrling
-1
-Zur Berufsschule wird zugelassen, wer im Besitze eines vom Amt genehmigten Lehrvertrages ist.
-2
-Jugendliche, die bei Beginn des Schuljahres diese Bedingung noch nicht
-erfüllen, können vorläufig aufgenommen werden. Ihre Lage muss vom Lehr-
-
-412.100
--4meister oder von ihrem gesetzlichen Vertreter in Ordnung gebracht werden
-und zwar innert der vom Amt von Fall zu Fall festgesetzten Frist.
-Art. 11
-Kandidaten nach Artikel 41 BBG
-Wer sich gemäss Artikel 41 des Bundesgesetzes vom 19. April 1978 über die
-Berufsbildung (nachfolgend mit BBG bezeichnet) zur Lehrabschlussprüfung
-stellen will, kann vom Amte zum Besuch des beruflichen Unterrichtes zugelassen werden, wenn er die nötigen Berufskenntnisse nicht erworben hat.
-Art. 12
-Zusatzlehre
-Der Lehrling, welcher eine Zusatzlehre macht, ist vom Besuch der Kurse über
-die Fächer, in welchen er bei den neuen Examen nicht geprüft werden wird,
-befreit.
-Art. 13
-Befreiung vom Besuch gewisser Fächer
-Wer bei der Lehrabschlussprüfung durchgefallen ist und das letzte Jahr der
-Berufsschule wiederholt, braucht dabei die Kurse über die Fächer, in welchen
-er beim neuen Examen nicht geprüft werden wird, nicht zu besuchen.
-Art. 14
-Hospitant
-1
-Personen, die sich auf einen Beruf vorbereiten, der im Sinne des BBG nicht
-anerkannt ist, dürfen in bestimmten Lektionen zusammen mit den Lehrlingen
-eines verwandten Berufes als Hörer zugelassen werden. Die Bewilligung wird
-durch das Amt ausgesprochen.
-2
-Es kann eine Gebühr erhoben werden, die vom Staatsrat festgesetzt wird.
+3. Abschnitt: Bildung in beruflicher Praxis
 Art. 15
-Reiseentschädigungen
-1
-Als zusätzliche Reisespesen gelten die Kosten, die durch die Reisestrecke
-vom Arbeitsort zum Berufsschulort entstehen.
-2
-In der Regel sind die Lehrlinge verpflichtet, die öffentlichen Transportmittel
-zu benützen. Sie haben Anrecht auf Vergütung der effektiven Kosten (Abonnemente 2. Klasse SBB oder PTT für Einheimische).
-3
-Werden andere Transportmittel benützt, darf gegen Vorweisung einer Bestätigung ein Höchstbetrag vergütet werden, der dem Abonnementspreis gemäss
-Absatz 2 entspricht.
-4
-Die Reisespesen zwischen dem Wohnort und dem üblichen Arbeitsort werden nicht vergütet.
-5
-Muss ein Lehrling wegen der Reisezeit auswärts übernachten darf ihm eine
-angemessene Entschädigung pro Nacht ausgerichtet werden, sofern er effektive Auslagen hatte.
-6
-Bei unentschuldigten Schulabsenzen darf die Vergütung der Reisespesen für
-den entsprechenden Monat verweigert werden.
+Anbieter der Bildung in beruflicher Praxis
+Die Anbieter der Bildung in beruflicher Praxis haben die Lernenden nach dem
+im Lehrplan festgelegten Programm auszubilden. Sie müssen dies fachgerecht
+und systematisch tun und dafür sorgen, dass die Ausbildung mit der schulischen Bildung koordiniert wird.
 Art. 16
-Disziplin
-Disziplinarverfehlungen im beruflichen Unterricht werden gegen die im
-Schulreglement vorgesehenen Sanktionen verhängt.
-
-412.100
--5Art. 17
-Aufsicht über den Unterricht
-Der Inspektor des Berufsschulunterrichtes hat namentlich folgende Aufgaben:
-a) er führt und kontrolliert den Gewerbelehrer in seiner pädagogischen Tätigkeit;
-b) er bietet den Direktoren der Gewerbeschulen und den Lehrern seine Unterstützung und seine Ratschläge an;
-c) er schlägt dem Amt Massnahmen zur Verbesserung des Unterrichtes vor;
-d) er wacht über die Einhaltung der gesetzlichen Vorschriften.
-
-2. Abschnitt: Berufsmittelschule
-Art. 18
-Zweck
+Berufsbildner im Betrieb
 1
-Die Berufsmittelschule vermittelt begabten und leistungswilligen Lehrlingen
-als Ergänzung zum Pflichtunterricht eine breitere, der beruflichen und persönlichen Entwicklung dienende Bildung, die ihnen auch den Zugang zu anspruchsvolleren Bildungsgängen erleichtert.
+Die Berufsbildner sind verpflichtet obligatorische Zusatzausbildungen zu
+besuchen, insbesondere betreffend den Inhalt der neuen Verordnungen über
+die berufliche Grundausbildung.
 2
-Sie muss der sachbezogenen Bundesgesetzgebung entsprechen.
-Art. 19
-Aufnahmebedingungen
-Die Aufnahme in die Berufsmittelschule hängt grundsätzlich vom Bestehen
-einer Aufnahmeprüfung ab, die jedes Jahr im Monat September in folgenden
-Fächern durchgeführt wird: Muttersprache, zweite Landessprache und Mathematik. Schüler, die beim Austritt aus der obligatorischen Schulpflicht einen
-genügenden Gesamtdurchschnitt, der von der BMS-Schulkommission festgesetzt wird, erreicht haben, dürfen prüfungsfrei aufgenommen werden.
-Art. 20
-Aufsicht
-1
-Die Berufsmittelschule ist der Aufsicht des Departementes unterstellt. Sie
-wird einer kaufmännischen oder gewerblichen Berufsschule angegliedert.
-2
-Das Departement setzt eine Kommission ein, die den Auftrag hat, die Interessen dieser Schule zu wahren und für die Einhaltung der gesetzlichen Vorschriften des Bundes zu sorgen. Die interessierten Kreise müssen in der
-Kommission vertreten sein.
-Art. 21
-Abschlussprüfung
-Am Ende des Unterrichtes der Berufsmittelschule stellt sich der Kandidat zur
-Abschlussprüfung, die den Weisungen des Bundes entsprechen muss. Wenn
-das Ergebnis ausreicht, erhält er einen Prüfungsausweis der Berufsmittelschule, der auf einem Formular des Bundesamtes für Industrie, Gewerbe und Arbeit erstellt wird.
-
-4. Kapitel: Zwischenprüfungen
-Art. 22
-Zweck
-1
-Die Zwischenprüfungen bezwecken einen Überblick über die vom Lehrling
-bis dahin erworbenen Kenntnisse.
-
-412.100
--62
-
-Sie erlauben es, das in den Schulklassen der verschiedenen Berufszweige
-festgestellte Programm zu beurteilen.
-Art. 23
-Zeitpunkt
-Die Zwischenprüfungen werden am Ende des Schuljahres für jedes Lehrjahr
-durchgeführt; ausgenommen ist das Lehrjahr in dem der Lehrling seine Abschlussprüfung ablegt.
-Art. 24
-Organisation
-1
-Die Zwischenprüfungen sind gemäss den vom Erziehungsdepartement aufgestellten Richtlinien durch die Berufsschulen durchzuführen, die zudem die
-Prüfungsaufgaben bestimmen und die Korrektur derselben besorgen.
-2
-Die Vorbereitung der Prüfungsaufgaben in den berufskundlichen Fächern
-erfolgt jedoch in Zusammenarbeit mit den Berufsorganisationen, wenn diese
-es verlangt haben. Dieses Gesuch wird, einmal gestellt, als genügend angesehen, ohne dass es jedes Jahr erneuert werden muss.
-Art. 25
-Ungenügende Ergebnisse
-1
-Wenn die Resultate eines Lehrlings ungenügend sind, so teilt der Direktor
-der Berufsschule dies dem gesetzlichen Vertreter des Lehrlings und dessen
-Lehrmeister mit; zugleich ersucht er dieselben die im Interesse des Lehrlings
-beste Lösung zu überprüfen. Aufgrund der gemachten Feststellungen schlägt
-der Direktor angemessene Massnahmen vor, namentlich:
-a) die Wiederholung des Schuljahres mit Verlängerung der Lehrzeit um ein
-Jahr;
-b) einen Berufswechsel;
-c) ein neues Studium der Berufswahl.
-2
-Eine Änderung des Vertrages kann nur durch übereinstimmenden Beschluss
-der Parteien beschlossen werden; sie ist schriftlich festzuhalten und von den
-Beteiligten zu unterzeichnen. Die Berufsschule übermittelt dieses Schriftstück
-dem Amt. Wenn das Amt mit der Abänderung des Vertrages einverstanden
-ist, trägt es dieselbe ins Register ein und teilt seinen Entscheid den Parteien
-und der Berufsschule mit.
+Diejenigen Berufsbildner, die für die Erlangung des Kursnachweises bereits
+erbrachte Bildungsleistungen geltend machen, können eine Gleichwertigkeit
+erlangen und von einem Teil oder der Gesamtheit der Ausbildung befreit werden.
 3
-Scheint die von den Parteien gewählte Lösung nicht dazu angebracht, das
-Lehrziel zu erreichen, so übermittelt die Berufsschule die Akten dem Amt
-zum Entscheid. Das Amt entscheidet nach Einholung der Vernehmlassung der
-interessierten Berufsorganisation.
-Art. 26
-Wiederholung der Prüfung
-Ein Lehrling, welcher bei der Zwischenprüfung am Ende des Schuljahres ein
-ungenügendes Ergebnis erhalten hat, kann sich zu einer neuen Prüfung stellen
-und zwar bei der Eröffnung des neuen Schuljahres.
-Art. 27
-Abwesenheit
-Die Lehrlinge, welche aus triftigen Gründen (Krankheit, Militärdienst) nicht
-an der Prüfung teilnehmen können, sind von der Schulleitung für eine neue
-Prüfung am Anfang des Schuljahres persönlich einzuberufen.
+Die Berufsbildner, welche Praktikanten während einer Dauer von mehr als
+sechs Monaten ausbilden, haben das Ausbildungsmodul für Praktikumsleiter
+zu besuchen, das zur Ausbildung für Lehrmeister gehört.
+Art. 17
+Ausbildungsbewilligung
+Die Anbieter der Bildung in beruflicher Praxis müssen im Besitz einer Ausbildungsbewilligung für den entsprechenden Beruf sein, bevor sie einen Lernenden anstellen.
+Art. 18
+Provisorische Bewilligung
+1
+Die DB kann für Unternehmen, die nicht alle Bedingungen zur Ausbildung
+im Sinne des Gesetzes erfüllen, aber die Garantie abgeben, die Gesetzeskonformität innert nützlicher Frist herzustellen, provisorische und zeitlich begrenzte Ausbildungsbewilligungen ausstellen.
+2
+Sie legt die Frist und die minimalen Bedingungen fest, die erfüllt sein müssen, damit das Unternehmen Anspruch auf eine definitive Bewilligung erheben kann.
+3
+Die Qualität der Ausbildung unterliegt einer Beurteilung und wird beim
+Schlussentscheid mit einbezogen.
+Art. 19
+Anzahl Lernenden
+1
+Bei Mangel an Grundausbildungsplätzen in einer Branche oder bei aussergewöhnlichen Umständen kann die DB eine zeitweilige Abweichung der Anzahl Lernenden bewilligen, die gleichzeitig in einem Unternehmen, einer Institution oder einem Betriebsverbund ausgebildet werden oder besondere Be-
+
+412.100
+-6dingungen gewähren.
+2
+Zusätzliche Anforderungen, die durch gewisse Bildungsverordnungen an die
+Berufsbildner gerichtet werden, können nach Stellungnahme des betreffenden
+Berufsverbandes Gegenstand einer von der DB bewilligten Ausnahmeregelung sein.
+Art. 20
+
+Entzug der Bewilligung
+
+Wenn die Anforderungen für die Ausbildungsbewilligung nicht mehr erfüllt
+sind, erteilt die DB, nach Anhörung des zuständigen Berufsverbandes, einen
+Verweis mit einer Frist zur Bereinigung der Situation. Wenn in der Folge dieses Verweises das Unternehmen nicht garantieren kann, dass die Ausbildung
+einwandfrei erfolgt, entzieht die DB die entsprechende Bewilligung.
+Art. 21
+
+Lehrvertrag
+
+1
+
+Ein Lehrvertrag kann von einem Anbieter der Bildung in beruflicher Praxis
+unterzeichnet werden, wenn er im Besitz einer Ausbildungsbewilligung für
+den entsprechenden Beruf ist.
+2
+Die DB liefert die Formulare zum Erstellen der Lehrverträge. Der Lehrvertrag wird in drei Exemplaren ausgestellt.
+3
+Der Berufsbildner hat den Lehrvertrag vor Beginn der Ausbildung, spätestens aber am 15. Juli der DB zur Genehmigung vorzulegen. Die Entscheidungen in anderen diese Jugendlichen betreffenden Sonderfällen liegen in der
+Kompetenz der DB.
+4
+Um den sprachlichen Austausch und den Verbund von Unternehmungen zu
+fördern, kann die Gesamtheit der Ausbildung durch mehrere Verträge abgedeckt werden. Diese sind der DB zur Genehmigung vorzulegen.
+5
+Nach der Genehmigung übergibt die DB je ein Exemplar dem Lehrmeister
+und dem Lernenden oder seinem gesetzlichen Vertreter.
+6
+Nach der Genehmigung des Vertrags setzt die DB die Gemeindekommission
+der Standortgemeinde des Lehrbetriebs sowie der Wohnsitzgemeinde des Lernenden, die Berufsfachschule und den Organisator der überbetrieblichen Kurse davon in Kenntnis.
+Art. 22
+1
+
+Praktikumsvertrag
+
+Die Praktika, die mehr als sechs Monate dauern, bilden Gegenstand eines
+Praktikumsvertrags, der vor Beginn des Praktikums von der DB ausgestellt
+und genehmigt wird.
+2
+Das Departement definiert die minimalen Anforderungen welche vom Anbieter des Praktikums für die Aufnahme von Personen in Ausbildung während
+einer Dauer von mehr als sechs Monaten zu erfüllen sind.
+3
+Bevor die DB den Praktikumsvertrag genehmigt, kann sie den Lehrbetrieb
+oder die Ausbildungsinstitution, sowie die Person in Ausbildung beiziehen.
 
 412.100
 -7-
 
-5. Kapitel: Lehrabschlussprüfung
-Art. 28
-Ordentliche Session
-In der Regel findet die gewöhnliche Prüfungssession am Ende des Schuljahres
-statt.
-Art. 29
-Prüfung der Lehrlinge aus gewerblich industriellen Berufsschulen
-A. Fach «Allgemeinbildung»
-1
-Jeder Lehrling macht die Prüfung im Fach Allgemeinbildung in der Schule,
-deren Kurse er besucht hat.
-2
-Diese Prüfung findet in allen Berufsschulen des Kantons am gleichen Datum
-statt.
-3
-Innert 15 Tagen nach Ablauf der Prüfung übergibt die Leitung der Berufsschule dem Departement die Akten mit den verbesserten Prüfungsaufgaben,
-den Ergebnissen und dem Prüfungsbericht.
-B. Berufskundliche Fächer
-1
-Grundsätzlich finden die Prüfungen in Berufskunde und in Fachzeichnen am
-gleichen Ort statt wie die Prüfung in den praktischen Arbeiten.
-2
-Prüfungen in einer Berufsschule:
-a) Für die Prüfungen der berufskundlichen Fächer, die in einer Berufsschule
-stattfinden, werden die Daten in Übereinstimmung zwischen der Leitung
-der Schule und dem Chef-Experten angesetzt auf der Grundlage der Anzahl der Prüflinge in jedem Beruf, wobei den vorhandenen Arbeitsplätzen
-und den zur Verfügung stehenden Experten Rechnung getragen werden
-muss;
-b) Die Gesamtliste dieser Prüfungen ist sodann von der Berufsschule dem
-Departement zur Genehmigung zu unterbreiten;
-c) Innert 15 Tagen nach dem Abschluss der Prüfung hat der Chef-Experte der
-Direktion der Berufsschule zuhanden des Departementes die Akten mit den
-verbesserten Prüfungsaufgaben, den Ergebnissen und dem Prüfungsbericht
-zu übergeben.
-3
-Prüfungen ausserhalb einer Berufsschule:
-a) Für die Prüfungen der berufskundlichen Fächer, die nicht in einer Berufsschule durchgeführt werden, werden die Daten auf Antrag des ChefExperten vom Departement ausgewählt;
-b) Innert 15 Tagen nach dem Abschluss der Prüfungen hat der Chef-Experte
-die Akten mit den verbesserten Prüfungsaufgaben, den Ergebnissen und
-den Prüfungsbericht dem Departement zu übergeben.
-C. Prüfungsaufgaben
-1
-Die Prüfungsaufgaben im Fach Allgemeinbildung werden vom Departement
-vorbereitet
-2
-Die Prüfungsaufgaben der berufskundlichen Fächer, die den Anforderungen
-des Ausbildungs- und Prüfungsreglementes des Berufes entsprechen müssen,
-werden durch den Chef-Experten vorbereitet. Vorbehalten bleibt die Genehmigung des Departementes.
-
-412.100
--8Art. 30
-Prüfung der Lehrlinge der kaufmännischen Berufsschulen
-A. Organisation
-1
-Jeder Lehrling macht die vollständige Prüfung in der Schule, deren Kurse er
-besucht hat.
-2
-Die Daten werden von der Leitung der Schule vorgeschlagen und stehen auf
-der Gesamtliste der Prüfungen, welche dem Departement zur Genehmigung
-unterbreitet wird.
-3
-Innert 15 Tagen nach Abschluss der Prüfung übergibt die Leitung der Schule
-die Akten mit den verbesserten Prüfungsaufgaben, den Ergebnissen und dem
-Prüfungsbericht dem Departement.
-B. Prüfungsaufgaben
-Die Prüfungsaufgaben werden vom Departement den Leitungen der Schulen
-abgegeben.
-Art. 31
+4. Abschnitt: Schulische Ausbildung
+Art. 23
 Zulassung
-Die Prüfung findet in der gewöhnlichen Jahressession statt, in welcher der
-Lehrling seine Lehre beendigt. Die Zulassung bedingt, dass er das vollständige Programm des von der Berufsschule erteilten obligatorischen Unterrichtes
-besucht hat.
-Art. 32
-Einberufung
-Der Prüfling wird wenigstens fünfzehn Tage vor der Prüfung einberufen.
-Art. 33
-Prüfungsmaterial
-Entspricht das vom Lehrmeister zur Verfügung gestellte Prüfungsmaterial den
-Anforderungen nicht, sind die Experten ermächtigt, das Material auf Kosten
-des Lehrmeisters zu ersetzen.
-Art. 34
-Ergebnisse
 1
-Die Prüfungsnoten sind dem Lehrling und dem Lehrmeister mitzuteilen,
-sobald das Ergebnis feststeht.
+Personen, welche eine Berufsfachschule besuchen möchten, müssen im Besitz eines von der DB genehmigten Lehrvertrags sein.
 2
-Die Experten beachten absolute Verschwiegenheit über die erbrachten Leistungen und enthalten sich, den Kandidaten oder Drittpersonen Noten mitzuteilen.
-Art. 35
-Fähigkeitszeugnis
+Personen, die zu Beginn des Schuljahres über keinen gültigen Lehrvertrag
+verfügen und die Berufsfachschule besuchen möchten, müssen sich mit der
+DB in Verbindung setzen.
+3
+Falls zu Beginn des Schuljahres kein Lehrvertrag vorliegt oder der Lehrvertrag aufgelöst wird, kann der Interessierte während einer Dauer von höchstens
+drei Monaten eine Walliser Berufsfachschule besuchen. In diesem Fall informiert die DB die Wohnsitzgemeinde des Lernenden.
+4
+Über Sonderfälle entscheidet die DB von Fall zu Fall.
+5
+Während den im vorgenannten Abschnitt vorgesehenen drei Monaten, muss
+der Interessierte:
+a) dem Reglement der Berufsfachschule unterstellt werden;
+b) alles unternehmen um eine Lehrstelle zu finden um die Ausbildung weiterzuführen;
+c) den Nachweis erbringen das er motiviert ist den gewählten Beruf zu erlernen.
+6
+Erwachsene Personen im Sinn des Artikels 32 der Berufsbildungsverordnung
+vom 19. November 2003 über die Berufsbildung (BBV) können eine Berufsfachschule gemäss den vom Departement festgelegten Bedingungen besuchen.
+Art. 24
+Promotion
 1
-In der Regel ist das Fähigkeitszeugnis bei einer Schlussfeier, die am Ende
-des Kalenderjahres stattfindet, zu überreichen.
+Am Ende jedes Schulsemesters übergibt die Schule dem Lehrmeister ein
+Zeugnis in dem die in den verschiedenen Unterrichtsfächern erzielten Resultate festgehalten sind. Der Lehrmeister leitet das Zeugnis an den Lernenden,
+oder seinen gesetzlichen Vertreter, weiter.
 2
-Der Lehrmeister, welcher gegen die Übergabe dieser Urkunde an seinen
-Lehrling Einspruch erheben will, hat dies dem Departement innert der im
-Amtsblatt des Kantons Wallis publizierten Frist unter Angabe der Gründe
-mitzuteilen.
+Bei jedem Schuljahresabschluss wird ein Zeugnis erstellt, das insbesondere
+den Gesamt-Jahresdurchschnitt enthält.
+3
+Der Lernende hat bestanden, wenn:
+a) der Gesamtdurchschnitt mindesten 4.0 beträgt;
+b) die Bedingungen der entsprechenden Lehrabschlussprüfung betreffend die
+Berufskenntnisse erfüllt sind.
+4
+Die in den schweizerischen Verordnungen über die Grundbildung und die
+Berufsmaturitäten festgelegten Promotionsverfahren bleiben vorbehalten.
+5
+In Sonderfällen oder falls die Berufsfachschule und der Ausbildungsbetrieb
+zu keiner Einigung gelangen, kann die Direktion der Berufsfachschule, nach
+Anhörung des Lernenden, das Dossier der DB für eine Entscheidfassung vorlegen.
+Art. 25
+Nichtpromovierung
+1
+Wenn die Resultate ungenügend sind, informiert die Schuldirektion den Lernenden oder seinen gesetzlichen Vertreter und den Lehrmeister. Sie lädt diese
+dazu ein, die bestmögliche Lösung für die Zukunft des Lernenden zu überprüfen. Aufgrund der gemachten Feststellungen schlägt sie zweckmässige Mass-
 
 412.100
--9Art. 36
-Ausländische Kandidaten
-Ausländer, welche die Bedingungen des Artikels 41 des BBG erfüllen, sind
-zur Lehrabschlussprüfung zugelassen, unabhängig von ihrem Aufenthaltsstatut im Kanton.
+-8nahmen vor, die in Betracht gezogen werden können, insbesondere:
+a) die Wiederholung des Jahres mit der Verlängerung der Lehre um ein Jahr;
+b) einen Berufs- oder Niveauwechsel.
+2
+Bei Uneinigkeit zwischen der Schule und dem Ausbildungsbetrieb, und nach
+Anhörung des Lernenden, übergibt die Schuldirektion das Dossier zum Entscheid an die DB.
+Art. 26
+Freikurse und Stützkurse
+1
+Die in den schweizerischen Verordnungen über die Grundbildung vorgesehenen Freikurse, sowie die Stützkurse der Berufsfachschule, sind so zu organisieren, dass der Besuch ohne grössere Beeinträchtigung der Bildung in beruflicher Praxis möglich ist.
+2
+Die Berufsfachschulen haben die Berechtigung Stützkurse zu organisieren,
+wenn die Anzahl der Teilnehmenden pro Kurs mindesten fünf beträgt.
+3
+Die Notwendigkeit des Besuchs dieser Kurse für einen Lernenden wird periodisch überprüft, indem die Organisation, sein Verhalten, die festgestellten
+Resultate und die von den Bildungsverordnungen festgelegten Normen berücksichtigt werden.
+Art. 27
+Von den Gemeinden organisierte Stützkurse
+Der Lernende kann seine Wohngemeinde um die Organisation von Stützkursen ersuchen. Diese erhält vom Kanton eine vom Staatsrat beschlossene Entschädigung.
+Art. 28
+Freikurse
+Sind Leistungen oder Verhalten in der Berufsfachschule oder im Lehrbetrieb
+ungenügend, kann die Schule den Lernenden im Einvernehmen mit dem
+Lehrbetrieb von den Freikursen ausschliessen.
+Art. 29
+Unentgeltlichkeit des Unterrichts
+1
+Die Personen in Ausbildung mit einem von der DB genehmigtem Lehrvertrag haben Anspruch auf unentgeltliche Fachkurse, Freikurse und Stützkurse,
+welche von Berufsschule organisiert werden, mit Ausnahme der Vorbereitungskurse für die Berufsmaturitäten.
+2
+Die Anmeldung ausserhalb des Kantons wird von der DB vorgenommen;
+auch in diesem Fall ist die Ausbildung unentgeltlich.
+3
+Denjenigen Personen, die über ein von der DB zugestandenen Zuhörerstatuts
+verfügen, werden die Fachkurse und die Kosten für den Besuch der überbetrieblichen Kurse gemäss den vom Departement festgesetzten Tarifen verrechnet.
+4
+In Sonderfällen entscheidet die DB insbesondere über die Lernorte bei der
+Weiterführung der Lehre nach einem Wohnortswechsel, bei einem Umzug des
+Lehrbetriebs, bei einem Wechsel des Arbeitgebers oder bei Gründen des Erwerbs einer anderen Landessprache. Dabei berücksichtigt sie die interkantonalen Praktiken.
+
+412.100
+-95
+
+Für Schüler der kantonalen Lehrwerkstätten oder in Vollzeitausbildung
+kommen die interkantonalen Abkommen zur Anwendung.
+6
+Die Lernenden und die Personen in Ausbildung aus anderen Kantonen werden gemäss den geltenden interkantonalen Vereinbarungen in den Berufsfachschulen des Kantons aufgenommen.
+7
+Die Unterrichtshilfen, Lehrmitteln sowie das persönliche Material, welches
+während der Ausbildung benutzt wird, gehen zu Lasten des Lernenden.
+Art. 30
+Reisespesen
+1
+Als Reisespesen gelten diejenigen Kosten, die durch die Reisestrecke vom
+privaten Wohnort des Lernenden zum Ort des berufsbildenden Unterrichts
+(obligatorischen Unterricht und Berufsmaturitätskurse) und zum Ort der überbetrieblichen Kurse entstehen.
+2
+Als Lernende gilt jede Person, die über einen von der zuständigen Behörde
+genehmigten Lehrvertrag verfügt, den steuerlichen Wohnsitz im Wallis hat
+und eine duale oder vollzeitliche Ausbildung in den kantonalen Berufsfachschulen absolviert oder im Besitz einer Bewilligung für den Besuch einer beruflichen Grundausbildung ausserhalb des Kantons ist.
+3
+Die Lernenden werden dazu angehalten, die öffentlichen Verkehrsmittel zu
+benutzen (mit Ausnahme jener, denen der Besuch der Berufsfachschule nur
+mit dem Privatfahrzeug möglich ist). Sie haben Anrecht auf Vergütung der
+effektiven Kosten auf Grundlage der günstigsten öffentlichen Tarife.
+4
+Müssen die Lernenden wegen der Reisezeit ausserhalb ihres Wohnortes
+übernachten, kann ihnen eine angemessene Entschädigung pro Nacht ausgerichtet werden, sofern sie effektive Auslagen hatten und diese mittels Rechnungsbeleg geltend machen können.
+5
+Die Reisespesen und die Spesen für die Unterkunft für den Besuch des berufsbildenden Unterrichts und der überbetrieblichen Kurse im Kanton, werden
+von der Wohngemeinde übernommen.
+6
+Diese Kosten werden im Voraus vom Kanton übernommen. Der Gesamtbetrag dieser Kosten wird durch die Anzahl aller Lernenden mit Wohnsitz im
+Wallis geteilt, die über einen von der zuständigen Dienststelle, gemäss Ausbildungsort, bewilligten Lehrvertrag verfügen. Dies ergibt den Betrag pro
+Lernender, der den Gemeinden im Verhältnis zu den in der Gemeinde wohnhaften Lernenden in Rechnung gestellt wird.
+7
+Der kantonale Berufsbildungsfonds übernimmt die zusätzlichen Kosten die
+durch den Besuch von ausserkantonal organisierten überbetrieblichen Kursen
+entstehen.
+
+5. Abschnitt: Überbetriebliche Kurse
+Art. 31
+Grundsätze - Bedingungen
+1
+Die überbetrieblichen Kurse sind in den Verordnungen über die berufliche
+Grundbildung jedes Berufs festgelegt.
+
+412.100
+- 10 2
+
+Bei den Gesuchen um Befreiung vom Besuch der obligatorischen überbetrieblichen Kurse, berücksichtigt die DB, zusätzlich zu den im Artikel 57 Absatz 3 EGBBG festgelegten Bedingungen, die Einhaltung der eidgenössischen
+Anforderungen durch den Anbieter, insbesondere die Qualifikationen der Referenten.
+Art. 32
+Kantonale Beteiligung
+1
+Die kantonale Beteiligung an den überbetrieblichen Kursen, mit Ausnahme
+jener die im Artikel 33 definiert werden, basiert auf den bestehenden regionalen und/oder eidgenössischen Vereinbarungen.
+2
+Die kantonale Beteiligung wird ebenfalls an Unternehmen ausbezahlt, die
+vom Besuch der obligatorischen, überbetrieblichen Kurse befreit sind.
+Art. 33
+
+Überbetriebliche Kurse in staatlichen Räumlichkeiten Vereinbarung
+1
+Wenn überbetriebliche Kurse für einen Berufsverband in den Räumlichkeiten des Staats organisiert werden, wird eine Vereinbarung zwischen dem Berufsverband und dem Departement unterzeichnet. Sie regelt insbesondere folgende Punkte:
+a) die Zurverfügungstellung der Lehrpersonen und der Werkstätten;
+b) die Zurverfügungstellung des Verbrauchsmaterials und dessen Kostenübernahme;
+c) den an den Berufsverband oder den Lehrbetrieb zu verrechnenden Betrag
+als Beteiligung an die Investitions- und Betriebskosten (Lehrpersonen,
+Verbrauchsmaterial, usw.).
+2
+Der Bau, die Anschaffung, Unterhalt und Erneuerung der Räumlichkeiten,
+die für die überbetrieblichen Kurse genutzt werden, sowie die Ausrüstung, die
+Maschinen und die für den Unterricht benötigten Werkzeuge werden vom
+Staat finanziert.
+3
+Die Berufsverbände, werden im Zusammenhang mit der Wahl im Rahmen
+der Beschaffung und Erneuerung der Ausrüstung, der Maschinen und der für
+den Unterricht notwendigen Werkzeuge angehört und sind aufgerufen sich an
+den Kosten zu beteiligen.
+4
+Die Kurse stehen unter der Verantwortung einer vom betreffenden Berufsverband ernannten Kommission. Die Direktion der Berufsfachschule ist darin
+von Amtes wegen vertreten. Die Befugnisse dieser Kommission werden in der
+Vereinbarung festgehalten.
+5
+Die Lehrpersonen und die Teilnehmer sind dem Reglement der Berufsfachschule unterstellt, in der die überbetrieblichen Kurse stattfinden. Bei Meinungsverschiedenheiten zwischen der Kurskommission und der Schuldirektion entscheidet der Dienstchef der DB nach Anhörung der Parteien.
+
+6. Abschnitt: zweijährige Grundbildung
+Art. 34
+Grundsätze
+1
+Im Gegensatz zu den drei- und vierjährigen Grundausbildungen vermittelt
+die zweijährige Grundausbildung den Lernenden einfachere spezifische beruf-
+
+412.100
+- 11 liche Qualifikationen im Rahmen von anzahlmässig angepassten Schulklassen. Sie berücksichtigt die individuellen Voraussetzungen der Lernenden mit
+einem besonders differenzierten Lernangebot und angepasster Didaktik.
+2
+Die zweijährige Grundbildung kann um höchstens ein Jahr verkürzt oder
+verlängert werden, auf Basis von Artikel 17 Absatz 2 Buchstabe e und Artikel
+41 Absatz 1 EGBBG.
+Art. 35
+Individuelle Begleitung
+1
+Ist der Bildungserfolg des Lernenden gefährdet, so entscheidet die DB nach
+Anhörung des Lernenden oder seines gesetzlichen Vertreters zusammen mit
+den Anbietern der Bildung über eine fachkundige individuelle Begleitung des
+Lernenden.
+2
+Die fachkundige individuelle Begleitung umfasst schulische, sozialpädagogische und betriebliche Aspekte.
+3
+Die Massnahmen werden aufgehoben sobald das Bedürfnis nicht mehr besteht oder der Vertrag aufgelöst wird.
+4
+Die Begleitmassnahmen sind in der Regel für die Vertragsparteien unentgeltlich.
+Art. 36
+Kantonale Ausbildungen
+In Übereinkunft mit den betreffenden kantonalen Berufsverbänden kann der
+Kanton kantonale Ausbildungen anbieten oder kantonale Titel ausstellen, insbesondere:
+a) für die Bereiche, in denen keine eidgenössische Ausbildung existiert;
+b) für die Bereiche, welche nicht alle vom Bundesgesetz vorgesehenen
+Grundausbildungen anbieten;
+c) für die Jugendlichen, welche nicht alle Fähigkeiten für den Erwerb eines
+eidgenössischen Titels in der Grundausbildung besitzen;
+d) für Jugendliche mit vorwiegend praktischen Fähigkeiten, welche gezielt
+gefördert werden sollen.
+
+7. Abschnitt: Qualifikationsverfahren
 Art. 37
-Kosten
-Wenn ein Kandidat die Lehrabschlussprüfung ausserhalb des Wallis abzulegen hat und in einem andern Kanton als dem, in welchem er den obligatorischen Berufsschulunterricht besucht hat, so werden ihm die daraus erwachsenen Reisekosten vom Staate rückvergütet.
-Art. 38
 Prüfungskommission
 1
-Die kantonale Berufsbildungskommission ist auch Prüfungskommission.
+Die kantonale Berufsbildungskommission ist gleichzeitig auch Prüfungskommission.
 2
-Diese Kommission hat folgende Aufgaben:
-a) Sie überwacht den Ablauf der Prüfungen. Zu diesem Zwecke stellt das
-Amt den Mitgliedern der Kommission ein Exemplar der Tabelle jeder Prüfungssession zu und legt Weisungen über die auszuübende Kontrolle bei;
-b) Sie gibt dem Departement ihre Vormeinung ab über die ihr unterbreiteten
-Fragen betreffend die Prüfungen.
+Die DB stellt den Kommissionsmitgliedern jeweils ein Exemplar der Tabelle
+jeder Prüfungssession zu. Sie legt Weisungen über die auszuübende Kontrolle
+bei.
 3
-Sie verhängt die in Artikel 39 dieses Reglementes vorgesehenen Disziplinarstrafen.
+Die Kommission hat folgende Aufgaben:
+a) sie überwacht den Ablauf der Prüfungen;
+b) sie erstellt der DB einen Bericht über den Ablauf der besuchten Prüfungssessionen;
+c) sie gibt dem Departement ihre Stellungnahme über die ihr vorgelegten
+Fragen betreffend die Prüfungen ab;
+d) sie spricht die im Artikel 47 vorgesehenen Sanktionen aus.
+
+412.100
+- 12 Art. 38
+Prüfungssession
+In der Regel findet die ordentliche jährliche Prüfungssession am Ende des
+Schuljahres statt.
 Art. 39
-Disziplin
-1
-Während der ganzen Dauer der Prüfungen unterstehen die Kandidaten der
-Amtsgewalt des Departementes.
-2
-Das Departement übt dieselbe aus durch die Prüfungskommission, die
-Schuldirektion und die Experten.
-3
-Über Disziplinarvergehen hat der Chef-Experte einen schriftlichen Bericht
-zu verfassen, der zuhanden der Prüfungskommission an das Departement zu
-richten ist.
-4
-Die Prüfungskommission kann die Fehlbaren mit einer Busse bis zu
-100 Franken bestrafen, ungeachtet des allfällig zu bezahlenden Schadenersatzes.
-
-6. Kapitel: Anlehre
+Zulassung
+Der Lernende wird zur ordentlichen Prüfungssession zugelassen, welche im
+Jahr der Beendigung seiner Lehre stattfindet, unter der Voraussetzung, dass er
+das gesamte Programm des von der Berufsfachschule erteilten obligatorischen
+Unterrichts absolviert hat und im Besitz eines Lehrvertrags ist. Die Behandlung von Sonderfällen untersteht der Kompetenz der DB.
 Art. 40
-Zweck
+Spezielle Zulassungsbedingungen
 1
-Die Anlehre soll Jugendlichen, die vornehmlich praktisch begabt und den
-Anforderungen einer Lehre nicht gewachsen sind, die notwendigen Fertigkeiten und Kenntnisse zur Beherrschung einfacher Fabrikations- oder Arbeitsprozesse vermitteln.
+Die Schüler von privaten Berufsfachschulen werden zum Qualifikationsverfahren zugelassen, wenn sie über eine gesetzeskonforme Ausbildung verfügen, die von der DB anerkannt ist.
 2
-Sie muss der diesbezüglichen Bundesgesetzgebung entsprechen.
+Um an einem Qualifikationsverfahren teilnehmen zu können, müssen Personen, die einen Beruf in einem anderen Rahmen als durch einen reglementierten Ausbildungsgang erlernt haben, folgende Auflagen erfüllen:
+a) eine Berufserfahrung von mindestens fünf Jahren nachweisen ;
+b) den Nachweis erbringen, dass sie den berufsspezifischen Unterricht besucht haben oder die beruflichen Kenntnisse auf eine andere Weise erworben haben.
 Art. 41
-Vertrag
-1
-Der Anlehrvertrag darf nur nach Eingabe folgender Dokumente genehmigt
-werden:
-a) Das besondere Gesuch des Anlehrmeisters;
-
-412.100
-- 10 b) Das Gutachten der Studien- und Berufsberatungsstelle oder der Invalidenversicherungsstelle für berufliche Eingliederung;
-c) Die Schulzeugnisse;
-d) Das betriebliche Ausbildungsprogramm.
-2
-Das Amt prüft im besondern:
-a) Die während der obligatorischen Schulzeit erreichten Ergebnisse;
-b) Die Schlussfolgerungen des Gutachtens der Studien- und Berufsberatungsstelle oder der regionalen Invalidenversicherungsstelle für berufliche Eingliederung;
-c) Den Inhalt des betrieblichen Ausbildungsprogrammes, welches dem Anlehrvertrag beigelegt ist.
+Einberufung
+Der Kandidat wird von der DB gemäss dem vom Chefexperten, in Absprache
+mit der Direktion der betreffend Berufsfachschule, erstellten Prüfungsprogramm mindestens 30 Tage im Voraus einberufen.
 Art. 42
-Beruflicher Unterricht
-1
-Anlehrlinge sind nach der Bundesgesetzgebung zum Besuch des beruflichen
-Unterrichtes verpflichtet.
-2
-Sie können auch dazu verpflichtet werden, die Einführungskurse zu besuchen wenn das Amt dies als notwendig erachtet. In jedem Falle wird die Bewilligung der Kurskommission der Einführungskurse eingeholt.
+Prüfungsmaterial
+Entspricht das vom Lehrbetrieb zur Verfügung gestellte Prüfungsmaterial
+nicht den Anforderungen, sind die Experten dazu berechtigt, dieses auf Kosten
+des Lehrbetriebs zu ersetzen.
 Art. 43
-Aufsicht
+Ergebnisse
 1
-Die Vorschriften über die Lehre sind sinngemäss anwendbar.
+Innerhalb einer Frist von 15 Tagen nach Beendigung der Prüfung übergeben
+die Schuldirektion und die Chefexperten dem Departement die Resultate der
+Prüfungsaufgaben, für die sie verantwortlich sind.
 2
-Wenigstens einmal pro Jahr wird eine Kontrolle über die Ausbildung im
-Lehrbetrieb durchgeführt.
-
-7. Kapitel: Praktische Lehre
+Sobald das Ergebnis bekannt ist, teilt die DB dem Lernenden und dem
+Lehrmeister die Prüfungsnoten spätestens einen Monat nach Abschluss der
+Prüfungen mit.
+3
+Die Chef-Experten und die Experten halten betreffend die Leistungen absolute Verschwiegenheit ein und unterlassen es, den Kandidaten oder Drittpersonen Noten und/oder Resultate mitzuteilen.
 Art. 44
-Zweck
+Eidgenössisches Fähigkeitszeugnis, eidgenössischer Berufsattest
 1
-Die praktische Lehre will Jugendlichen mit einem Anlehr-Ausweis oder mit
-einer anderen Ausbildung, die vom Amt als gleichwertig anerkannt wird, die
-Möglichkeit bieten, die Ausbildung zu ergänzen, um so den gesamten Stoff
-der im Ausbildungsreglement des gewählten Berufes enthaltenen praktischen
-Arbeiten zu beherrschen.
-2
-Die gesamte Dauer der Anlehre und der praktischen Lehre ist zumindest
-gleich lang wie die im Ausbildungsreglement des gewählten Berufes festgesetzte Lehrzeit.
+Grundsätzlich wird das eidgenössische Fähigkeitszeugnis oder das eidgenössische Berufsattest anlässlich einer Schlussfeier übergeben.
+
+412.100
+- 13 2
+
+Der Lehrmeister, welcher gegen die Übergabe dieser Urkunde an seinen
+Lernenden Einspruch erheben will, hat dies dem Departement innert der im
+Amtsblatt des Kantons Wallis veröffentlichten Frist unter Angabe der Gründe
+mitzuteilen.
 Art. 45
-Vertrag
-1
-Der Lehrvertrag darf nur nach Eingabe folgender Dokumente genehmigt
-werden:
-a) Der Anlehrausweis oder ein Beschluss über eine gleichwertige Ausbildung;
-b) Das besondere Gesuch eines Lehrmeisters.
-2
-Als Vertrag werden die gleichen Formulare benützt wie für die Lehrlinge.
-3
-Die Dauer der vertraglichen Ausbildungszeit wird von Fall zu Fall im Einvernehmen mit den Eltern und mit dem Lehrmeister in objektiver Weise ange-
-
-412.100
-- 11 setzt, damit das im Ausbildungsreglement des Berufes festgelegte Ziel im
-Bereich der praktischen Arbeiten erreicht wird.
+Spesen
+Muss ein Kandidat sein Qualifikationsverfahren ausserhalb des Wallis, in
+einem anderen Kanton als demjenigen, in dem er den obligatorischen Unterricht absolviert hat, ablegen, werden ihm die daraus entstehenden Reisekosten
+von der Wohngemeinde zurückerstattet. Muss der Lernende wegen der Reisezeit auswärts übernachten, kann ihm eine angemessene Entschädigung pro
+Nacht ausgerichtet werden, sofern er effektive Auslagen hatte und diese mittels Rechnungsbeleg nachweisen kann.
 Art. 46
-Beruflicher Unterricht
-1
-Die Lehrlinge der praktischen Lehre sind vom Besuch des beruflichen Unterrichts befreit. Es darf jedoch ein besonderer Unterricht aufgebaut werden,
-wenn es die Anzahl Kandidaten der praktischen Lehre erlaubt.
-2
-Diese Lehrlinge werden in die Einführungskurse des entsprechenden Berufes
-integriert.
-Art. 47
-Prüfungen
-1
-Diese Lehrlinge werden nur im Fach "Praktische Arbeiten" geprüft. Die Anforderungen sind im Reglement des gewählten Berufes enthalten.
-2
-Ferner sind die Bestimmungen über die Lehrabschlussprüfungen sinngemäss
-anwendbar.
-Art. 48
-Ausweis
-Wenn die Prüfung bestanden ist, erhält der Lehrling einen kantonalen Ausweis über die praktische Lehre.
-
-8. Kapitel: Weiterbildungskurse und Einführungskurse
-Art. 49
-Weiterbildungskurse
-Das Departement stellt den Berufsverbänden für die Durchführung von Weiterbildungskursen im Rahmen des Möglichen Lokale, Maschinen und Instrumente einer Berufsschule zur Verfügung.
-Art. 50
-Einführungskurse
-1
-Werden Einführungskurse durch das Departement oder durch einen Berufsverband in staatseigenen Räumen durchgeführt, darf der Staat auch die Lehrer
-der Lehrwerkstätten, die Einrichtungen, die Maschinen und die Werkzeuge
-zur Verfügung stellen.
-2
-Die Kurse stehen unter der Leitung einer Kommission, die vom zuständigen
-Berufsverband ernannt wird, wie dies im Reglement der Einführungskurse des
-Berufes vorgesehen ist. Der Direktor der Berufsschule und der betroffene
-Abteilungsleiter sind von Amtes wegen Mitglied der Kommission.
-3
-Die Zuständigkeiten der Kommission werden im Reglement der Einführungskurse des Berufes umschrieben.
-4
-Lehrer und Kursteilnehmer sind dem Schulreglement der Schule unterstellt,
-in der Einführungskurse durchgeführt werden. Bei Meinungsverschiedenheiten zwischen Kurskommission und Schulleitung entscheidet der Abteilungschef nach Anhören der Parteien.
-5
-Unterhalt und Erneuerung der bestehenden Einrichtungen gehen zu Lasten
-des Staates.
-
-412.100
-- 12 6
-
-Der Ankauf von zusätzlichen Maschinen und Werkzeugen wird auf Antrag
-der Kurskommission vom Staate getätigt, der über dessen Zweckmässigkeit
-entscheidet und die Gegenstände übernimmt.
-7
-In einem Vertrag, der vom Departementsvorsteher und vom zuständigen
-Berufsverband unterzeichnet wird, sind die Beibringung des Verbrauchsmaterials, der zu Lasten der Kurskommission oder der Lehrmeister zu fakturierende Betrag und alle in diesem Reglement nicht behandelten Fragen geregelt.
-8
-Führen Berufsverbände Einführungskurse ausserhalb der staatlichen Räume
-oder aufgrund interkantonaler Abkommen durch, kann ein Beitrag zugesprochen werden.
-Art. 51
 Disziplin
 1
-Immer wenn Lokale einer Berufsschule einer Berufsorganisation zur Durchführung von Fortbildungs- und von Einführungskursen zur Verfügung gestellt
-werden, so sind sowohl die Lehrkräfte, welche den Unterricht erteilen, als
-auch die Teilnehmer an den Kursen dem Schulreglement und der Autorität des
-Schuldirektors unterworfen.
+Während der Dauer der Prüfungen unterstehen die Kandidaten der Aufsicht
+des DEKS, welche von der Prüfungskommission, der Schuldirektionen und
+den Experten ausgeübt wird.
 2
-Die Leitung der Schule und die Berufsorganisation haben sich über die Modalitäten der Durchführung dieser Kurse zu einigen. Im Falle von Meinungsverschiedenheiten entscheidet das Amt.
+Disziplinarvergehen sind Gegenstand eines schriftlichen Berichts, den der
+Chefexperte zuhanden der Prüfungskommission an das Departement richtet.
+3
+Die Fehlbaren können mit einer Busse bis zu 200 Franken bestraft werden,
+welche von der Prüfungskommission ausgesprochen wird. Ein allfälliger zusätzlicher Schadenersatz bleibt vorbehalten.
+Art. 47
+Ausschluss von der Prüfung
+1
+Ein Kandidat wird von der Prüfung ausgeschlossen welcher unter anderem:
+a) Dokumente, Werkzeuge oder andere nicht erlaubte Hilfsmittel verwendet;
+b) Informationen/Prüfungsunterlagen erhält oder weiterleitet;
+c) Vorbereitete Arbeiten von zuhause mitnimmt oder nach Hause nimmt.
+2
+Der von Examensbetrug betroffene Kandidat kann die Prüfungssession bis
+zum Entscheid der Examenskommission fortsetzen.
+3
+Die möglichen Sanktionen entsprechend der Schwere des vorgefallenen
+Grundes sind:
+a) Note 1 in der betroffenen Prüfung;
+b) Nichtbestehen des Qualifikationsverfahrens.
+
+3. Kapitel: Bildungsdefizite
+Art. 48
+Vorbereitungsmassnahmen - Grundsätze
+1
+Die Vorbereitung auf die berufliche Grundbildung besteht aus praxis- und
+arbeitsweltbezogenen Angeboten im Rahmen der Verlängerung der obligatorischen Schulzeit, welche dieses Programm vervollständigen und den Personen, die daran teilnehmen, einen Einstieg in eine berufliche Grundausbildung
+ermöglichen sollen.
+2
+Die Angebote zur Vorbereitung auf die berufliche Grundausbildung dauern
+höchstens ein Jahr und sind zeitlich auf das Schuljahr abgestimmt.
+3
+Sie werden mit einer Beurteilung abgeschlossen.
+
+412.100
+- 14 Art. 49
+Vorhandene Massnahmen
+1
+Am Ende der obligatorischen Schulzeit stehen den Schülern mit einem Bildungsdefizit folgende Massnahmen zur Verfügung:
+a) Massnahmen welche im Gesetz über die Orientierungsschule vorgesehen
+sind;
+b) die Schule für Berufsvorbereitung (SfB).
+2
+Für Jugendliche mit Migrationshintergrund werden Integrationsklassen auf
+nachobligatorischer Stufe (CASPO) gebildet. Diese bieten eine vorübergehende Ausbildung an, damit diese Jugendlichen eine Berufsbildung aufnehmen,
+eine schulische Ausbildung fortsetzen oder in das Berufsleben eintreten können. Die angebotenen Kurse zielen darauf ab, die Integration dieser fremdsprachlichen Jugendlichen in unsere Gesellschaft zu erleichtern.
+Art. 50
+Verkürzte Vorbereitungsmassnahmen
+Für Schüler, welche vor einigen Jahren die Schulstrukturen verlassen haben,
+und die in den unter Artikel 49 erwähnten Strukturen nicht mehr aufgenommen werden können und Mühe bekunden, eine Lehrstelle zu finden, kann das
+Departement in Berufsfachschulen oder privaten Organisationen verkürzte
+Vorbereitungsangebote schaffen.
+Art. 51
+Koordination
+Die DB koordiniert sämtliche Übergangsmassnahmen zwischen der Sekundarstufe I und der Sekundarstufe II Berufsschule in Zusammenarbeit mit den
+anderen Dienststellen und den betreffenden privaten Organen.
 Art. 52
-Unfallversicherung
-1
-Personen, die nicht im Besitze eines gültigen Lehrvertrages sind, kann die
-Teilnahme an einem Fortbildungs- und Einführungskurs in den Werkstätten
-der Berufsschulen nur gestattet werden, wenn sie gegen die Gefahren der Betriebs- und Nichtbetriebsunfälle wie Lehrlinge versichert sind.
-2
-Die Direktion der Schule kann die Vorweisung eines Versicherungsausweises verlangen.
 
-9. Kapitel: 1. Abschnitt: Beiträge an die Schaffung
-und den Ausbau von Heimen
+Zusammenarbeit mit dem Jugendlichen oder seinem gesetzlichen
+Vertreter
+1
+Die verschiedenen Massnahmen welche in dieser Verordnung vorgesehen
+sind sowie weitere vorübergehende Massnahmen basieren auf der Unterstützung der Jugendlichen und ihrer Familien.
+2
+Um in den Genuss der vorgesehenen Massnahmen zu kommen, muss der
+Jugendliche oder der gesetzliche Vertreter:
+a) vorgeschlagene, konkrete Massnahmen akzeptieren;
+b) sich den beruflichen Anforderungen die ihm vorgeschlagen werden unterordnen;
+c) sich nach Möglichkeit einsetzen und alles Notwendige unternehmen um
+die vorgeschlagenen Ziele zu erreichen;
+d) sein Einverständnis geben, dass seine persönlichen Daten in eine Datenbank integriert werden und von den Verbundpartnern eingesehen werden
+können unter Vorbehalt, dass die Daten vertraulich behandelt werden.
+Nach Beendigung der Ausbildung wird die Datenbank vernichtet.
+
+4. Kapitel: Kantonale Berufsbildungskommission –
+Berufsverbände – Gemeinden
 Art. 53
-Bedingungen
-Die Bedingungen für die Beitragsleistung des Kantons an die Lehrlingsheime
-sind die gleichen wie sie der Bund für seine Beiträge im BBG und in seiner
-Verordnung vom 7. November 1979 festgelegt hat (BBV).
+Vertretung
+1
+Die verschiedenen, in Artikel 2 aufgezählten, beruflichen Wirtschaftszweige
+des Kantons Wallis müssen in der kantonalen Berufsbildungskommission
+
+412.100
+- 15 vertreten sein.
+2
+Die drei in der Verfassung festgelegten Regionen sind mindestens durch
+jeweils drei Mitglieder vertreten.
 Art. 54
-Höhe des Beitrages
+Berufsverbände
 1
-Die Höhe des Beitrages wird in jedem Einzelfall festgesetzt.
+Die Berufsverbände erarbeiten ebenfalls die Hilfsmittel für die Bildung in
+beruflicher Praxis, insbesondere das Arbeitsbuch und den Lehrgang.
 2
-In der Regel ist er nicht höher als der Beitrag des Bundes und kann den vom
-Bund total geleisteten Beitrag nicht übersteigen.
-
-2. Abschnitt: Verschiedene Beiträge
+Sie schlagen der DB qualifiziertes und ausgebildetes Personal vor, um die
+gesetzlichen Aufgaben zu erfüllen, unter anderem diejenigen der Branchenkommissäre und der Experten beim Qualifikationsverfahren.
 Art. 55
-Bedingungen und Höhe des Beitrages
-1
-In der Regel wird ein Kantonsbeitrag für die in Artikel 58 des Gesetzes vom
-14. November 1984 über die Berufsbildung aufgeführten Einrichtungen und
-
-412.100
-- 13 Veranstaltungen nur gewährt, wenn der Bund seinerseits ebenfalls einen angemessenen Beitrag leistet. Er übersteigt keinesfalls den zur Deckung des
-Ausgabenüberschusses notwendigen Betrag.
-2
-Die Ansätze werden vom Departement zwischen 20 und 35 Prozent der anrechenbaren Ausgaben festgesetzt.
-3
-Für Berufslehren, die ausserhalb des Kantons in einer vom Bundesamt für
-Industrie, Gewerbe und Arbeit anerkannten Lehrwerkstätte oder Kunstgewerbeschule absolviert werden, darf der Beitrag die Höhe desjenigen der Universitätsstudenten erreichen. Der Beitrag wird nur gewährt, wenn im Kanton keine ebenbürtige Ausbildungsmöglichkeit besteht.
-
-10. Kapitel: Zivilrechtliche Streitigkeiten
+Zusammenarbeit mit den Berufsverbänden
+Die Zusammenarbeit mit den Berufsverbänden beruht insbesondere auf häufigen formellen und informellen Kontakten, auf der Teilnahme an Versammlungen und, falls nötig, auf Leistungsaufträgen.
 Art. 56
-Verfahren
+Aufgabe und Verantwortung der Gemeinden
 1
-Führt der Vermittlungsversuch vor der kantonalen Berufsbildungskommission, unterstützt durch die Berufsbildungskommission der Gemeinde zu keiner
-Einigung, kann die Partei ihre Ansprüche bei den ordentlichen Instanzen geltend machen
+Die Wohnsitzgemeinden der Lernenden erhalten von der DB alle nötigen
+Informationen über die Jugendlichen, die an den Berufsschulen eingetragen
+sind, über die genehmigten Lehrverträge und die entsprechenden Änderungen.
 2
-Wenn die Summe 5000 Franken nicht überschreitet untersucht und beurteilt
-das kantonale Schiedsgericht den Streitfall im beschleunigten mündlichen
-Verfahren gemäss Artikel 32 des kantonalen Arbeitsgesetzes.
+Die Gemeinde unterstützt, durch ihre Ausbildungskommission, die Jugendlichen in ihrem Vorgehen und bei der Suche nach Lehrstellen, indem sie den
+Erhalt der bestehenden Lehrstellen sichert und die Schaffung von neuen Lehrstellen fördert.
 3
-Für Streitfragen, deren Summe 5000 Franken übersteigt, sind die ordentlichen Gerichte zuständig, die Zivilklagen im beschleunigten Verfahren nach
-Artikel 339 der Zivilprozessordnung behandeln.
+Die Gemeinden bemühen sich, innerhalb ihrer Verwaltung oder in einem
+weiteren Rahmen mittels ihrer diversen Partnerschaften/Zusammenarbeit
+(Verbände, Gesellschaften, usw.) Lehrstellen anzubieten, die den Anforderungen der Bildungsverordnungen entsprechen.
+4
+Die kommunalen Ausbildungskommissionen sind in Zusammenarbeit mit
+der DB und den Branchenkommissären für die Aufsicht über die Lehrangebote in den Lehrbetrieben ihrer Gemeinde verantwortlich.
+5
+Die Gemeinden informieren die DB regelmässig über die Ergebnisse ihres
+Vorgehens und ihrer Massnahmen.
 
-11. Kapitel: Strafvorschriften
+5. Kapitel: Höhere Berufsbildung und berufsorientierte
+Weiterbildung
 Art. 57
-Verfahren
+Höhere kantonale Schulen
 1
-Bei Verletzung der Bestimmungen der Artikel 70, 71 und 72 BBG benachrichtigt das Amt den Fehlbaren durch eingeschriebenen Brief und setzt ihm
-eine Frist von 20 Tagen, um gegebenenfalls seine Bemerkungen schriftlich
-vorzubringen.
+Personen mit Wohnsitz im Kanton, die vollzeitlich oder berufsbegleitend
+eine höhere Fachschule besuchen, gelangen in den Genuss einer unentgeltlichen Ausbildung, mit Ausnahme des vom Staatsrat festgelegten Schulgeldes.
 2
-Wenn der Fehlbare das 18. Altersjahr noch nicht erreicht hat, ist die Mitteilung auch an dessen gesetzlichen Vertreter zu richten.
-3
-Nach Ablauf dieser Frist ist der Fall der kantonalen Lehrlingskommission zu
-unterbreiten, die nach den Bestimmungen von Artikel 61 des Gesetzes vom
-14. November 1984, welches das Bundesgesetz über die Berufsbildung vom
-19. April 1978 vollzieht, vorgeht.
-
-12. Kapitel: Schlussbestimmungen
+Diese Unentgeltlichkeit wird entsprechend den Bestimmungen der interkantonalen Vereinbarungen gewährt.
 Art. 58
-Aufhebungsklausel
-Dieses Reglement hebt alle ihm widersprechenden Bestimmungen auf, besonders jene des Ausführungsreglementes vom 2. April 1969 zum kantonalen
-Gesetz über die Berufsbildung vom 10. Mai 1967.
+Höhere ausserkantonale Schulen
+Der Besuch einer höheren Berufsbildung ausserhalb des Kantons unterliegt
+den Bedingungen, die in den vom Kanton unterzeichneten interkantonalen
 
 412.100
-- 14 Art. 59
-Inkrafttreten
-Dieses Reglement tritt gleichzeitig mit dem Gesetz vom 14. November 1984
-in Kraft und wird im Amtsblatt des Kantons Wallis veröffentlicht.
-So beschlossen im Staatsrat, in Sitten, am 20. Februar 1985.
-Der Präsident des Staatsrates: H. Wyer
-Der Staatskanzler: G. Moulin
-Titel und Änderungen
-Vollziehungsreglement zum G welches das
-Bundesgesetz über die Berufsbildung vollzieht vom 20. Februar 1985
+- 16 Vereinbarungen oder den geltenden interkantonalen Praktiken festgehalten
+sind.
+Art. 59
+Leistungen des Staates
 1
-Änderung vom 13. August 1996: n.W.: Art.
-7
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+Für die Weiterbildungskurse (höhere Berufsbildung und berufsorientierte
+Weiterbildung) stellt das Departement den Berufsverbänden/Organisationen
+auf Anfrage nach Möglichkeit die Räumlichkeiten, die Ausrüstung der Berufsfachschulen für weiterführende Kurse (höhere Berufsbildung und berufliche
+Weiterbildung im Anschluss an die Grundbildung.
+2
+Sämtliche zur Verfügung gestellte Leistungen können dem Berufsverband/Organisator gemäss Vereinbarung verrechnet werden.
+3
+Personen, welche eine höhere Ausbildung absolvieren, die mit einer eidgenössischen Berufsprüfung oder einer eidgenössischen höheren Fachprüfung
+abgeschlossen wird, können gemäss interkantonalen Vereinbarungen in den
+Genuss einer Unterstützung gelangen, die gemäss den vom Staatsrat festgelegten Modalitäten und Bedingungen folgende Formen annehmen kann:
+a) direkte Hilfe durch eine teilweise oder vollständige Übernahme der vom
+Organisator der Bildung verrechneten Schulkosten;
+b) indirekte Hilfe durch die Zahlung einer Subvention an den Anbieter der
+Bildung.
+Art. 60
+Berufsorientierte Weiterbildung
+Der Staatsrat legt die Anforderungen für die Anerkennung und die Finanzierung der Anbieter der berufsorientierten Weiterbildung fest, insbesondere:
+a) die entsprechende Schulstruktur;
+b) die Qualitätsnormen (Qualifikation der Lehrkräfte, Dauer, Teilnehmerzahl,
+usw.);
+c) die paritätische Finanzierung durch die Partner.
 
-Publikation
+6. Kapitel: Finanzen
+Art. 61
+Beteiligung des Bundes – Kantonale Verwaltung
+1
+Die DB verwaltet die Gesamtheit der Beiträge – Pauschalen und Subventionen im Sinne der Artikel 52 bis 56 BBG – die vom Bund an den Kanton ausgerichtet werden in Bezug auf die Beteiligung an die Kosten der beruflichen
+Ausbildung.
+2
+Ein prozentualer Anteil der erhaltenen Pauschalbeiträge wird einem Spezialfinanzierungskonto zugewiesen und ist vorgesehen für die Finanzierung von
+Bauten, Ausrüstungen, Umbauten und langfristige Investitionen. Ein vom
+Staatsrat erlassenes Reglement legt die prozentuale Verwendung und Zusprache der Beiträge fest.
+3
+Gemäss Artikel 9 dieser Verordnung wird bei der Vergabe eines Leistungsauftrags an Anbieter, die nicht der DB unterstehen, die zugewiesenen finanziellen Beiträge in Form eines Pauschalbetrags ebenfalls angeführt.
 
-In Kraft
+412.100
+- 17 Art. 62
+Gebühren
+1
+Die Bedingungen der Rechnungsstellung, die Beträge der Einschreibegebühren, die Beträge für Auditoren, die Gebühren, die Materialkosten und alle
+übrigen im Gesetz und in der vorliegenden Verordnung nicht ausdrücklich
+vorgesehenen Fällen von Verrechnungen an die Lernenden werden durch einen Staatsratsbeschluss geregelt.
+2
+Die Schule ist für die Erhebung dieser Beträge verantwortlich.
+Art. 63
+Gebäude und Einrichtungen
+Die für die Berufsbildung bestimmten öffentlichen Gebäude sind insbesondere diejenigen, welche in Beziehung stehen zur beruflichen Grundbildung: Berufsfachschulen, Lehrwerkstätten, Werkstatt-Schulen, Schulsporthallen und
+Foyers.
+Art. 64
+Entschädigungen und Reisespesen
+1
+Die Entschädigungen und Reisespesen für die Mitglieder der kantonalen
+Berufsbildungskommission, die Branchenkommissäre und die Experten der
+Qualifikationsverfahren werden vom Staatsrat festgelegt.
+2
+Die Entschädigungen werden alle fünf Jahre überprüft oder spätestens wenn
+der Landesindex der Konsumentenpreise um mehr als drei Prozent seit der
+letzten Index-Festlegung gestiegen ist.
 
-GS/VS 1985, 215
-
-8.3.1985
-
-GS/VS 1996, 430
-
-1.7.1996
+7. Kapitel : Schlussbestimmungen
+Art. 65
+Aufhebung
+Das Vollziehungsreglement vom 20. Februar 1985 zum Gesetz, welches das
+Bundesgesetz über die Berufsbildung vollzieht, wird aufgehoben.
+Art. 66
+Inkrafttreten
+Die vorliegende Verordnung tritt am 1. September 2010 in Kraft.
+So angenommen im Staatsrat zu Sitten, den 9. Februar 2011.
+Der Präsident des Staatsrates: Jean-Michel Cina
+Der Staatskanzler: Philipp Spörri
