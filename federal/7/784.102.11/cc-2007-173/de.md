@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Verordnung des BAKOM vom 9. März 2007 über Frequenzmanagement und Funkkonzessionen (VFKV)"
 short: "VFKV"
 lang: "de"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20100401-de-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20100901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20100901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Frequenzmanagement und Funkkonzessionen
-vom 9. März 2007 (Stand am 1. April 2010)
+vom 9. März 2007 (Stand am 1. September 2010)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf die Artikel 8 Absatz 2, 10 Absatz 4, 12, 16 Absatz 1, 32 und 56
@@ -690,8 +690,8 @@ Anhang 17
 
 Fassung gemäss Ziff. I der V des BAKOM vom 17. Sept. 2007 (AS 2007 4429). Bereinigt gemäss Ziff. II der V des BAKOM vom 30. Nov. 2007
 (AS 2007 7087), Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1915), Ziff. I der V des BAKOM vom 5. Dez. 2008 (AS 2008 6475), Ziff. II Abs. 1
-der V des BAKOM vom 18. März 2009 (AS 2009 1089) und Ziff. I der V des BAKOM vom 17. Aug. 2009 (AS 2009 4231), vom 4. Dez. 2009 (AS 2009 6545)
-und vom 15. März 2010, in Kraft seit 1. April 2010 (AS 2010 961).
+der V des BAKOM vom 18. März 2009 (AS 2009 1089), Ziff. I der V des BAKOM vom 17. Aug. 2009 (AS 2009 4231), vom 4. Dez. 2009 (AS 2009 6545),
+vom 15. März 2010 (AS 2010 961) und vom 16. Aug. 2010, in Kraft seit 1. Sept. 2010 (AS 2010 3551).
 Siehe SR 784.101.21 Anhang 2
 
 70,000
@@ -769,45 +769,39 @@ kHz
 
 kHz
 
+kHz
+
+kHz
+
+kHz
+
 600,000
 
 600,000
 
 457,200
 
-8516,000
-
-7484,000
-
-3400,000
-
-6795,000
-
-456,800 –
-
-516,000 –
-
-984,000 –
-
-3155,000 –
-
-6765,000 –
-
-6765,000 –
-
-7300,000 – 23000,000
-
-8800,000
+315,000 –
 
 400,000 –
 
+456,800 –
+
+516,000 – 8516,000
+
+984,000 – 7484,000
+
+3155,000 – 3400,000
+
 5000,000 – 30000,000
 
-6795,000
+6765,000 – 6795,000
 
-315,000 –
+6765,000 – 6795,000
 
-7400,000 –
+7300,000 – 23000,000
+
+7400,000 – 8800,000
 
 10200,000 – 11000,000
 
@@ -824,12 +818,6 @@ kHz
 26957,000 – 27283,000
 
 26957,000 – 27283,000
-
-kHz
-
-kHz
-
-kHz
 
 kHz
 
@@ -1013,25 +1001,27 @@ RIR
 
 9
 
+MHz
+
+MHz
+
 121,5125 MHz
 
-148,775
+MHz
 
-161,3125 MHz
+MHz
 
 121,4875 –
 
-148,100 –
+40,990
 
-161,2875 –
-
-MHz
-
-MHz
-
-MHz
+40,710 –
 
 121,550
+
+40,990
+
+40,710 –
 
 MHz
 
@@ -1039,15 +1029,15 @@ MHz
 
 121,450 –
 
-40,990
-
-40,710 –
-
-72,2625 MHz
-
 40,695
 
 40,665 –
+
+72,2625 MHz
+
+40,700
+
+40,660 –
 
 MHz
 
@@ -1061,9 +1051,9 @@ MHz
 
 87,500 –
 
-40,700
+35,225
 
-40,660 –
+34,995 –
 
 MHz
 
@@ -1071,25 +1061,25 @@ MHz
 
 72,2375 –
 
-35,225
+39,600
 
 kHz
 
 27810,000 – 27880,000
 
-39,600
+37,500
 
 kHz
 
 27090,000 – 27100,000
 
-34,995 –
+31,400 –
 
 kHz
 
 26990,000 – 27200,000
 
-31,400 –
+30,000 –
 
 kHz
 
@@ -1098,20 +1088,17 @@ kHz
 Frequenzbereich
 (Sammelfrequenzen)
 
-2,5
-
-W ERP
-
 mW ERP
 
 W
 
 250
-1
+
+nW ERP
 
 mW ERP
 
-nW ERP
+mW ERP
 
 mW ERP
 
@@ -1147,11 +1134,15 @@ mW ERP
 
 100
 
+100
+
 10
 
 100
 
 100
+
+1
 
 100
 
@@ -1166,9 +1157,29 @@ oder maximale Feldstärke
 
 Frequenzmanagement und Funkkonzessionen. V des BAKOM
 
-Funkanlagen für Notfalldienste
+1007-04
 
-Suchen und Verfolgen von Tieren
+1021-03
+
+1007-03
+
+1008-04
+
+1007-02
+
+1009-01
+
+1006-04
+
+1013-02
+
+1002-02
+
+1007-01
+
+1021-02
+
+RIR
 
 Flugfunk / Notruffrequenz
 
@@ -1177,32 +1188,6 @@ Funkanlagen für Notfalldienste
 Drahtlose Audioanlagen
 
 Forstwirtschaftliche Anwendungen
-
-Modell-Fernsteuerungen (Flugzeuge)
-
-Fernsteuern, Fernmessen und Datenübertragung
-
-Modell-Fernsteuerungen
-
-Allgemeiner Kurzstreckenfunk
-
-Modell-Fernsteuerungen (Flugzeuge)
-
-Drahtlose Mikrofonanlagen
-
-Drahtlose Audioanlagen (Babyphone)
-
-Eisenbahnanwendungen (Eurobalise)
-
-Modell-Fernsteuerungen
-
-Fernsteuern, Fernmessen und Datenübertragung
-
-Anwendung
-
-0504-01
-
-1003-02
 
 0101-01
 0101-02
@@ -1216,27 +1201,31 @@ Anwendung
 
 1021-08
 
-1007-04
+Modell-Fernsteuerungen (Fahrzeuge und Boote) 1007-05
 
-1021-03
+Modell-Fernsteuerungen (Flugzeuge)
 
-1007-03
+Fernsteuern, Fernmessen und Datenübertragung
 
-1008-04
+Modell-Fernsteuerungen
 
-1007-02
+Allgemeiner Kurzstreckenfunk
 
-1009-01
+Modell-Fernsteuerungen (Flugzeuge)
 
-1013-02
+Drahtlose Mikrofonanlagen
 
-1002-02
+Medizinal-Implantate
 
-1007-01
+Drahtlose Audioanlagen (Babyphone)
 
-1021-02
+Eisenbahnanwendungen (Eurobalise)
 
-RIR
+Modell-Fernsteuerungen
+
+Fernsteuern, Fernmessen und Datenübertragung
+
+Anwendung
 
 784.102.11
 
@@ -1254,8 +1243,6 @@ RIR
 
 405,000
 
-406,000
-
 174,000 –
 
 242,950 –
@@ -1265,10 +1252,6 @@ RIR
 401,000 –
 
 402,000 –
-
-405,000 –
-
-MHz
 
 MHz
 
@@ -1286,23 +1269,27 @@ MHz
 
 173,350
 
-174,000 –
-
 169,6000 MHz
 
 169,5875 –
 
-173,100 –
+174,000 –
 
 169,5875 MHz
 
 169,4875 –
 
-170,5125 MHz
+173,100 –
 
 169,4875 MHz
 
 169,4750 –
+
+170,5125 MHz
+
+169,4750 MHz
+
+169,4000 –
 
 173,1125 MHz
 
@@ -1318,9 +1305,15 @@ MHz
 
 170,4875 –
 
-169,4750 MHz
+161,3125 MHz
 
-169,4000 –
+161,2875 –
+
+MHz
+
+148,775
+
+148,100 –
 
 Frequenzbereich
 (Sammelfrequenzen)
@@ -1351,15 +1344,16 @@ mW ERP
 
 mW ERP
 
-µW ERP
+W ERP
 
-µW ERP
-
-0,25 µW ERP
+mW ERP
 
 25
 
 25
+µW ERP
+
+µW ERP
 
 0,25 µW ERP
 
@@ -1387,10 +1381,12 @@ mW ERP
 
 500
 
+2,5
+
+1
+
 Maximale Leistung maximale Dichte
 oder maximale Feldstärke
-
-Medizinal-Implantate (Duty Cycle max 0,1 %)
 
 Medizinal-Implantate
 
@@ -1423,9 +1419,11 @@ Suchen und Verfolgen von Objekten
 
 Auslesesysteme für Zähler
 
-Anwendung
+Funkanlagen für Notfalldienste
 
-1006-08
+Suchen und Verfolgen von Tieren
+
+Anwendung
 
 1006-02
 
@@ -1460,59 +1458,59 @@ Anwendung
 
 1003-03
 
+0504-01
+
+1003-02
+
 RIR
 
 784.102.11
 
 11
 
+406,100
+
+434,790
+
+434,790
+
+434,5125 MHz
+
+434,2125 MHz
+
+434,790
+
+446,100
+
+446,200
+
+470,000
+
 862,000
 
 865,000
 
-865,000
+406,000 –
 
-863,000 –
+433,050 –
 
-863,000 –
-
-446,100
-
-446,000 –
-
-790,000 –
-
-434,790
-
-434,040 –
-
-446,200
-
-434,2125 MHz
-
-433,6375 –
-
-470,000
-
-434,5125 MHz
+433,050 –
 
 433,2375 –
 
-460,000 –
+433,6375 –
 
-434,790
+434,040 –
 
-433,050 –
+446,000 –
 
 446,100 –
 
-434,790
+460,000 –
 
-433,050 –
+790,000 –
 
-MHz
-
-MHz
+863,000 –
 
 MHz
 
@@ -1530,9 +1528,13 @@ MHz
 
 MHz
 
-406,100
+MHz
 
-406,000 –
+MHz
+
+406,000
+
+405,000 –
 
 MHz
 
@@ -1545,19 +1547,17 @@ Frequenzbereich
 
 10
 
-10
-
-1
 mW ERP
 
 mW ERP
 
-mW ERP
-
-mW ERP
 dBm EIRP/1250 kHz
 
-500
+–17
+
+1
+
+mW ERP
 
 mW ERP
 
@@ -1575,7 +1575,7 @@ W ERP
 
 µW ERP
 
-–17
+500
 
 500
 
@@ -1593,12 +1593,12 @@ W ERP
 
 25
 
+0,25 µW ERP
+
 Maximale Leistung maximale Dichte
 oder maximale Feldstärke
 
 Frequenzmanagement und Funkkonzessionen. V des BAKOM
-
-Drahtlose Audioanlagen
 
 Drahtlose Mikrofonanlagen
 
@@ -1631,9 +1631,9 @@ Funkanlagen für Notfalldienste
 Medizinal-Implantate mit LBT (Listen Before
 Talk) und AFA (Adaptative Frequency Agility)
 
-Anwendung
+Medizinal-Implantate (Duty Cycle max 0,1 %)
 
-1013-01
+Anwendung
 
 1009-05
 
@@ -1661,11 +1661,15 @@ Anwendung
 
 1006-08
 
+1006-08
+
 RIR
 
 784.102.11
 
 12
+
+865,000
 
 865,000
 
@@ -1689,7 +1693,7 @@ RIR
 
 867,900
 
-867,600
+863,000 –
 
 863,000 –
 
@@ -1712,8 +1716,6 @@ RIR
 866,800 –
 
 867,100 –
-
-867,400 –
 
 Frequenzbereich
 (Sammelfrequenzen)
@@ -1744,8 +1746,6 @@ MHz
 
 MHz
 
-2
-
 –20
 –25
 
@@ -1758,8 +1758,6 @@ MHz
 
 –20
 –25
-
-W ERP
 
 dBm ERP
 dBm/100 kHz ERP
@@ -1782,6 +1780,8 @@ dBm/100 kHz ERP
 –20
 –25
 2
+
+mW ERP
 
 mW ERP
 
@@ -1798,12 +1798,11 @@ mW ERP
 10
 
 25
+
+10
 
 Maximale Leistung maximale Dichte
 oder maximale Feldstärke
-
-Hochfrequenz-Identifikationsanlagen (RFID)
-Interrogator
 
 Hochfrequenz-Identifikationsanlagen (RFID)
 Tag
@@ -1836,9 +1835,9 @@ Drahtlose Telefone (CT2)
 Allgemeiner Kurzstreckenfunk
 (Audio und Video analog ausgeschlossen)
 
-Anwendung
+Drahtlose Audioanlagen
 
-1011-07
+Anwendung
 
 1011-07
 
@@ -1862,32 +1861,34 @@ Anwendung
 
 1008-08
 
+1013-01
+
 RIR
 
 784.102.11
 
 13
 
+868,600
+
+868,700
+
+869,200
+
 869,250
 
 869,300
+
+868,000 –
+
+868,600 –
+
+868,700 –
 
 869,200 –
 
 869,250 –
 
-869,700
-
-869,200
-
-868,700 –
-
-869,650 –
-
-868,700
-
-868,600 –
-
 869,650
 
 868,600
@@ -1896,33 +1897,33 @@ RIR
 
 869,400 –
 
-868,600
-
-868,000 –
-
-869,400
-
 868,000
 
 865,600 –
 
-869,650
+869,400
 
 867,600
 
 865,600 –
 
-869,400 –
+869,650
 
 868,000
 
 865,000 –
 
-869,300 –
+869,400 –
 
 868,600
 
 868,000 –
+
+869,300 –
+
+867,600
+
+867,400 –
 
 Frequenzbereich
 (Sammelfrequenzen)
@@ -1957,8 +1958,6 @@ MHz
 
 25
 
-25
-
 500
 
 10
@@ -1983,7 +1982,7 @@ MHz
 
 25
 
-mW ERP
+2
 
 mW ERP
 
@@ -2011,12 +2010,12 @@ mW ERP
 
 mW ERP
 
+W ERP
+
 Maximale Leistung maximale Dichte
 oder maximale Feldstärke
 
 Frequenzmanagement und Funkkonzessionen. V des BAKOM
-
-Alarmanlagen
 
 Allgemeiner Kurzstreckenfunk
 (Audio und Video analog ausgeschlossen)
@@ -2050,9 +2049,10 @@ Hochfrequenz-Identifikationsanlagen (RFID)
 Allgemeiner Kurzstreckenfunk
 (Video analog ausgeschlossen)
 
-Anwendung
+Hochfrequenz-Identifikationsanlagen (RFID)
+Interrogator
 
-1001-04
+Anwendung
 
 1008-26
 
@@ -2080,6 +2080,8 @@ Anwendung
 
 1008-06
 
+1011-07
+
 RIR
 
 784.102.11
@@ -2092,81 +2094,30 @@ MHz
 
 MHz
 
-887,000
+MHz
 
-960,000
+MHz
 
-932,000
+MHz
 
-2700,000
+1600,000 – 2700,000
 
-2700,000
+1785,000 – 1800,000
 
-1800,000
-
-1800,000
-
-885,000 –
-
-921,000 –
-
-930,000 –
-
-1600,000 –
-
-1600,000 –
-
-1785,000 –
-
-1785,000 –
+1785,000 – 1800,000
 
 1795,000 – 1800,000
 
 1805,000 – 1880,000
 
-MHz
-
-MHz
-
-MHz
-
-MHz
-
-MHz
-
-MHz
-
-MHz
-
-870,000
-
-869,700 –
-
-MHz
-
-870,000
-
-869,700 –
-
-Frequenzbereich
-(Sammelfrequenzen)
-
-Fernmeldeverkehr
-
-dBm/MHz EIRP (average)
-dBm/50MHz (peak)
-
-–85
-–45
-
 mW EIRP
 dBm EIRP/200 kHz
 
-–13
+10
 
 mW EIRP
 
-10
+–13
 
 50
 
@@ -2177,31 +2128,82 @@ dBm/50MHz (peak)
 
 –85
 –45
-
 20
+
+dBm/MHz EIRP (average)
+dBm/50MHz (peak)
+
+–85
+–45
+
+mW ERP
+
+10
+
+MHz
+
+932,000
+
+930,000 –
+
+1600,000 – 2700,000
 
 mW ERP
 
 dBm EIRP/200 kHz
 
-10
+921,000 –
+
+MHz
+
+25
 
 mW ERP
-
-10
-
-mW ERP
-
 mW ERP
 
 –19
 
-25
+960,000
+
+885,000 –
+
+MHz
 
 5
 
+25
+
+MHz
+
+887,000
+
+869,700 –
+
+MHz
+
+MHz
+
+mW ERP
+
+870,000
+
+869,700 –
+
 Maximale Leistung maximale Dichte
 oder maximale Feldstärke
+
+10
+
+869,700
+
+870,000
+
+869,650 –
+
+Frequenzbereich
+(Sammelfrequenzen)
+
+Fernmeldeverkehr
 
 GSM-Basisstationen, die ab 3000 Metern
 Höhe über Grund an Bord von Luftfahrzeugen
@@ -2236,6 +2238,8 @@ Allgemeiner Kurzstreckenfunk
 Allgemeiner Kurzstreckenfunk
 (Audio und Video ausgeschlossen)
 
+Alarmanlagen
+
 Anwendung
 
 0501-10
@@ -2260,6 +2264,8 @@ Anwendung
 
 1008-10
 
+1001-04
+
 RIR
 
 784.102.11
@@ -2274,55 +2280,41 @@ MHz
 
 MHz
 
-MHz
-
-MHz
-
-2500,000
-
-2483,500
-
-2483,500
-
-2483,500
-
-2483,500
-
-2454,000
-
-2200,000 –
-
-2400,000 –
-
-2400,000 –
-
-2400,000 –
-
-2400,000 –
-
-2446,000 –
-
-2446,000 – 2454,000
-
 2446,000 – 2454,000
 
 2500,000 – 2690,000
 
-2500,000 –
+2500,000 – 2690,000
 
-2690,000
+MHz
+
+2400,000 – 2483,500
+
+2446,000 – 2454,000
+
+MHz
+
+2400,000 – 2483,500
+
+MHz
+
+MHz
+
+2400,000 – 2483,500
+
+MHz
+
+MHz
+
+2200,000 – 2500,000
+
+2446,000 – 2454,000
 
 MHz
 
 2110,000 – 2170,000
 
-MHz
-
-MHz
-
-MHz
-
-MHz
+2400,000 – 2483,500
 
 MHz
 
@@ -2447,42 +2439,6 @@ Anwendung
 
 MHz
 
-2700,000
-
-3400,000
-
-3400,000
-
-3400,000
-
-3400,000
-
-3800,000
-
-3800,000
-
-3800,000
-
-4800,000
-
-2690,000 –
-
-2700,000 –
-
-2700,000 –
-
-2700,000 –
-
-2700,000 –
-
-3100,000 –
-
-3400,000 –
-
-3400,000 –
-
-3400,000 –
-
 MHz
 
 MHz
@@ -2503,12 +2459,34 @@ MHz
 
 2500,000 – 2690,000
 
+2690,000 – 2700,000
+
+2700,000 – 3400,000
+
+2700,000 – 3400,000
+
+2700,000 – 3400,000
+
+2700,000 – 3400,000
+
+3100,000 – 3800,000
+
+3400,000 – 3800,000
+
+3400,000 – 3800,000
+
+3400,000 – 4800,000
+
 Frequenzbereich
 (Sammelfrequenzen)
 
 Fernmeldeverkehr
 
 dBm/MHz EIRP (average)
+dBm/50MHz EIRP (peak)
+dBm/MHz EIRP (average)
+dBm/50MHz (peak)
+dBm/MHz EIRP (average)
 dBm/50MHz (peak)
 dBm/MHz EIRP (average)
 dBm/50MHz EIRP (peak)
@@ -2519,7 +2497,11 @@ dBm/MHz EIRP (average)
 dBm/50MHz (peak)
 dBm/MHz EIRP (average)
 dBm/50MHz (peak)
+dBm/MHz EIRP (average)
+dBm/50MHz EIRP (peak)
 
+–70
+–36
 –70
 –36
 –82
@@ -2531,21 +2513,8 @@ dBm/50MHz (peak)
 –40
 –80
 –40
-
-dBm/MHz EIRP (average)
-dBm/50MHz EIRP (peak)
-
-dBm/MHz EIRP (average)
-dBm/50MHz (peak)
-
-–70
-–36
-
 –41,3
 0
-
-dBm/MHz EIRP (average)
-dBm/50MHz EIRP (peak)
 
 dBm/4750 kHz EIRP
 
@@ -2612,46 +2581,6 @@ Anwendung
 
 MHz
 
-4200,000
-
-4200,000
-
-4800,000
-
-4800,000
-
-4800,000
-
-7000,000
-
-5000,000
-
-6000,000
-
-6000,000
-
-8000,000
-
-3800,000 –
-
-3800,000 –
-
-4200,000 –
-
-4200,000 –
-
-4200,000 –
-
-4500,000 –
-
-4800,000 –
-
-4800,000 –
-
-4800,000 –
-
-5000,000 –
-
 MHz
 
 MHz
@@ -2673,6 +2602,26 @@ MHz
 MHz
 
 3400,000 – 4800,000
+
+3800,000 – 4200,000
+
+3800,000 – 4200,000
+
+4200,000 – 4800,000
+
+4200,000 – 4800,000
+
+4200,000 – 4800,000
+
+4500,000 – 7000,000
+
+4800,000 – 5000,000
+
+4800,000 – 6000,000
+
+4800,000 – 6000,000
+
+5000,000 – 8000,000
 
 Frequenzbereich
 (Sammelfrequenzen)
@@ -2697,7 +2646,7 @@ dBm/50MHz (peak)
 dBm/MHz EIRP (average)
 dBm/50MHz (peak)
 dBm/MHz EIRP (average)
-dBM/50MHz EIRP (peak)
+dBM/50 MHz EIRP (peak)
 
 –50
 –10
@@ -2726,7 +2675,8 @@ oder maximale Feldstärke
 
 Frequenzmanagement und Funkkonzessionen. V des BAKOM
 
-Baumaterialanalysen (BMA) mittels UltraBreitband (UWB)
+Baumaterialanalysen (BMA) mittels
+Ultra-Breitband (UWB)
 
 Ultra-Breitband-Anwendungen (UWB) im
 Innern von Strassenfahrzeugen und Zügen
@@ -2790,101 +2740,70 @@ MHz
 
 MHz
 
-5795,000
+MHz
 
-5875,000
+MHz
 
-5875,000
+MHz
 
-5905,000
+MHz
 
-5925,000
+MHz
 
-8500,000
+MHz
 
-8500,000
+MHz
 
-8500,000
+MHz
 
-5725,000 –
+MHz
 
-5815,000 –
+5150,000 – 5350,000
 
-5855,000 –
+5470,000 – 5725,000
 
-5875,000 –
+5725,000 – 5795,000
 
-5905,000 –
+5815,000 – 5875,000
 
-6000,000 –
+5855,000 – 5875,000
 
-6000,000 –
+5875,000 – 5905,000
 
-6000,000 –
+5905,000 – 5925,000
+
+6000,000 – 8500,000
+
+6000,000 – 8500,000
+
+6000,000 – 8500,000
 
 8500,000 – 10600,000
-
-MHz
-
-MHz
-
-MHz
-
-MHz
-
-MHz
-
-MHz
-
-MHz
-
-MHz
-
-MHz
-
-5350,000
-
-5725,000
-
-5470,000 –
-
-MHz
-
-5250,000 –
-
-5250,000
-
-5150,000 –
 
 Frequenzbereich
 (Sammelfrequenzen)
 
 Fernmeldeverkehr
 
+dBm EIRP
+dBm/MHz EIRP
 dBm/MHz EIRP (average)
 dBm/50MHz EIRP (peak)
 dBm/MHz EIRP (average)
 dBm/50MHz EIRP (peak)
+dBm/MHz EIRP (average)
+dBm/50MHz EIRP (peak)
+dBm/MHz EIRP (average)
+dBm/50MHz (peak)
 
+–41,3
+0
 –53,3
 –12
 –41,3
 0
-
-dBm/MHz EIRP (average)
-dBm/50MHz (peak)
-
-dBm/MHz EIRP (average)
-dBm/50MHz EIRP (peak)
-
-–41,3
-0
-
 –65
 –25
-
-dBm EIRP
-dBm/MHz EIRP
 
 dBm EIRP
 dBm/MHz EIRP
@@ -2897,8 +2816,6 @@ dBm EIRP/MHz
 dBm EIRP/MHz
 
 W EIRP
-
-mW EIRP
 
 mW EIRP/MHz
 
@@ -2919,14 +2836,10 @@ mW EIRP/MHz
 
 200
 
-200
-
 Maximale Leistung maximale Dichte
 oder maximale Feldstärke
 
 1010-04
-
-1010-06
 
 1010-05
 
@@ -2974,8 +2887,6 @@ Ortsfeste breitbandige drahtlose Zugangssysteme 0301-05
 Breitband-Datenübertragungssysteme
 
 Breitband-Datenübertragungssysteme
-
-Breitband-Datenübertragungssysteme
 (innerhalb von Gebäuden)
 
 Anwendung
@@ -2983,22 +2894,6 @@ Anwendung
 784.102.11
 
 19
-
-MHz
-
-GHz
-
-GHz
-
-9500,000
-
-9500,000
-
-9975,000
-
-10,500
-
-10,600
 
 14,000
 
@@ -3019,14 +2914,6 @@ GHz
 34,500
 
 64,000
-
-9300,000 –
-
-9500,000 –
-
-10,450 –
-
-10,500 –
 
 13,400 –
 
@@ -3068,15 +2955,33 @@ GHz
 
 GHz
 
-MHz
+GHz
+
+GHz
 
 MHz
+
+9500,000 – 9975,000
+
+10,600
+
+MHz
+
+9300,000 – 9500,000
+
+10,500
+
+MHz
+
+9200,000 – 9500,000
+
+10,500 –
 
 MHz
 
 8500,000 – 10600,000
 
-9200,000 –
+10,450 –
 
 MHz
 
