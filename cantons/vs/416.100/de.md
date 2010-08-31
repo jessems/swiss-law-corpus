@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Reglement zur Berechnung der Stipendien und Ausbildungsdarlehen"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/94695/de"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/94698/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "pdf"
 ---
@@ -321,7 +321,7 @@ R zur Berechnung der Stipendien und Ausbil dungsdarlehen vom 16. Juni 2000
 2
 Änderung vom 8. Juni 2005: n.W.: Art. 1, 3
 3
-Änderung vom 6. Mai 2009: n.W.: Anhang
+Änderung vom 9. Juni 2010: n.W.: Anhang
 a.: aufgehoben; n.: neu; n. W.: neuer Wortlaut
 
 Publikation
@@ -332,11 +332,11 @@ In Kraft
 GS/VS 2000, 209
 GS/VS 2003, 215
 GS/VS 2005, 236
-Abl. Nr. 27/2009
+Abl. Nr. 26/2010
 
 9.2003
 9.2005
-9.2009
+9.2010
 
 416.100
 -7-
@@ -344,7 +344,6 @@ Abl. Nr. 27/2009
 Anhang 3
 Tabelle für die Berechnung des Elternbeitrages
 Massgebendes Einkommen in Franken
-26 000.–
 30 000.–
 35 000.–
 40 000.–
@@ -362,47 +361,48 @@ Massgebendes Einkommen in Franken
 100 000.–
 105 000.–
 110 000.–
-115 000.– und mehr
+115 000.–
+120 000.– und mehr
 
 Beitrag der Eltern in Franken
 Für Stipendien
 für Darlehen
 278.–
-1 533.–
-3 280.–
-5 100.–
-6 982.–
-9 110.–
-12 202.–
-15 502.–
-18 986.–
-22 313.–
-25 596.–
-28 899.–
-32 899.–
-37 149.–
-41 649.–
-46 149.–
-50 649.–
-55 149.–
+1 868.–
+3 651.–
+5 480.–
+7 374.–
+9 670.–
+12 842.–
+16 222.–
+19 668.–
+22 993.–
+26 239.–
+29 699.–
+33 749.–
+38 049.–
+42 549.–
+47 049.–
+51 549.–
+55 619.–
 50 %
 
-152.–
-843.–
-1 804.–
-2 805.–
-3 840.–
-5 010.–
-6 711.–
-8 526.–
-10 442.–
-12 272.–
-14 077.–
-15 894.–
-18 094.–
-20 431.–
-22 906.–
-25 381.–
-27 856.–
-30 331.–
-27,5 %
+139.–
+934.–
+1 825.–
+2 740.–
+3 687.–
+4 835.–
+6 421.–
+8 111.–
+9 834.–
+11 496.–
+13 119.–
+14 849.–
+16 874.–
+19 024.–
+21 274.–
+23 524.–
+25 774.–
+27 809.–
+25 %
