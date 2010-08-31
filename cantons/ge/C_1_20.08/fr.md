@@ -1,16 +1,18 @@
 ---
 jurisdiction: "GE"
 number: "C 1 20.08"
-title: "Règlement concernant le remboursement partiel des écolages aux élèves des écoles de musique"
+title: "Règlement concernant le remboursement partiel des écolages aux élèves des écoles accréditées pour l'enseignement de la musique, de la rythmique, de la danse et du théâtre"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/175524/fr"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/175525/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31432"
 format: "pdf"
 ---
 
 Règlement concernant le remboursement partiel
-des écolages aux élèves des écoles de musique
+des écolages aux élèves des écoles accréditées
+pour l'enseignement de la musique, de la
+rythmique, de la danse et du théâtre (15)
 (RRPEM)
 
 C 1 20.08
@@ -19,11 +21,11 @@ Tableau historique
 du 22 juillet 1981
 (Entrée en vigueur : 1 er septembre 1981)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
-Art. 1 Principe
-Les élèves des divisions préparatoires, élémentaires, secondaires et post-secondaires des écoles de musique de Genève, à savoir le Conservatoire de musique de Genève, le
-Conservatoire populaire de musique de Genève et l’Institut Jaques-Dalcroze, ont droit, aux conditions définies à l’article 3, au remboursement partiel des écolages.
+Art. 1 (15) Principe
+Les élèves réguliers des écoles accréditées pour l'enseignement de la musique, de la rythmique, de la danse et du théâtre ont droit au remboursement partiel des écolages, aux
+conditions définies ci-après.
 Art. 2 Elèves
 Par élève, il faut entendre au sens du présent règlement :
 a) les enfants mineurs;
@@ -76,11 +78,14 @@ Intitulé
 
 C 1 20.08
 
-R concernant le remboursement partiel des écolages aux élèves des écoles de musique
+R concernant le remboursement partiel des écolages aux élèves des écoles accréditées pour
+l'enseignement de la musique, de la rythmique, de la danse et du théâtre
 
-Date d'adoption
+Date
+d'adoption
 
-Entrée en vigueur
+Entrée en
+vigueur
 
 22.07.1981
 
@@ -100,6 +105,7 @@ Entrée en vigueur
 28.08.2002
 01.11.2006
 11.11.2008
+09.06.2010
 
 01.09.1982
 01.09.1983
@@ -115,6 +121,7 @@ Entrée en vigueur
 01.09.2002
 01.01.2007
 11.11.2008
+01.09.2010
 
 Modifications :
 1. n.t. : 5/1
@@ -131,3 +138,4 @@ Modifications :
 12. n.t. : 5/1 phr. 1
 13. n.t. : 5/1 phr. 1, 5/1b, 6/1a, 6/1c
 14. n.t. : rectification selon 7C/1, B 2 05 (7/2, 8/1, 8/2)
+15. n.t. : intitulé du règlement, 1
