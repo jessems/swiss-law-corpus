@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "419.11.1"
 title: "RÈGLEMENT d’application de la loi du 12 décembre 2007 sur la Haute école pédagogique"
 lang: "fr"
-version: "2009-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9356320f-2268-4c13-a7f6-aca930727fae/html"
+version: "2010-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e71d331e-57d2-4187-a831-d289fec481ca/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24217"
 format: "portal-html"
 ---
@@ -421,7 +421,7 @@ arrête
 
 ###### Art. 56 Diplôme d'enseignement spécialisé, orientation enseignement spécialisé[^28]
 
-<sup>1</sup> L'accès à la procédure d'admission est ouvert aux candidats en possession d'un diplôme pour l'enseignement reconnu, d'un titre jugé équivalent ou qui le seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission.
+<sup>1</sup> L'accès à la procédure d'admission est ouvert aux candidats en possession d'un diplôme pour l'enseignement reconnu ou qui le seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission.
 
 <sup>2</sup> Le règlement d'études fixe les modalités d'admission des porteurs d'un titre délivré par une haute école suisse dans un domaine d'études voisin, conformément à la réglementation intercantonale sur la reconnaissance des titres.
 
