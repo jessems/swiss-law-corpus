@@ -3,18 +3,18 @@ jurisdiction: "NW"
 number: "811.1"
 title: "Gesetz über die Förderung der Wirtschaft"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/63931/de"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/63936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12218"
 format: "pdf"
 ---
 
-811.1 Gesetz über die Förderung der Wirtschaft (Wirtschaftsförderungsgesetz)
+811.1 Gesetz über die Förderung der Wirtschaft (Wirtschaftsförderungsgesetz, WFG 7 )
 vom 20. Oktober 1999 1
 Der Landrat von Nidwalden,
-gestützt auf Art. 30 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 21 März 1997 über
-Investitionshilfe für Berggebiete (IHG) 2 ,
-beschliesst:
+gestützt auf Art. 30 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 6. Oktober 2006 über
+Regionalpolitik 2 ,
+beschliesst: 7
 I.
 
 ALLGEMEINE BESTIMMUNGEN
@@ -78,115 +78,80 @@ eine ausreichende Beteiligung aufgrund anderer Erlasse nicht oder nicht in genü
 die Mittel privater Initiative nicht ausreichen und nicht genügend anderweitige Hilfe zur Verfügung steht.
 2 Auf Leistungen nach diesem Gesetz besteht kein Rechtsanspruch.
 
-II.
-
-INVESTITIONSHILFE FÜR BERGGEBIETE
-
-A.
-
-Investitionshilfe
-
+II. 7
 Art. 4
 
-Darlehen
-1. allgemein
-
-1 Der Kanton gewährt Investitionshilfe gemäss dem IHG 2 in Form von Darlehen.
-2 Für die Gewährung der Darlehen gelten die Voraussetzungen sowie die Auflagen und Bedingungen des
-Bundesrechts; der Regierungsrat kann zusätzliche Auflagen und Bedingungen festlegen.
-3 Die Investitionshilfedarlehen werden in Form von Pauschalbeträgen gewährt.
-
-Art. 5
-
-2. Höhe
-
-Die kantonale Investitionshilfe darf in der Regel höchstens einen Viertel des gesamten für die Verwirklichung eines
-Vorhabens erforderlichen Betrages erreichen.
-
-Art. 6
-
-3. Finanzierung
-
-1 Für Investitionshilfedarlehen des Kantons wird ein Betrag von höchstens acht Millionen Franken zur Verfügung
-gestellt.
-2 Die Darlehensforderungen sind in der Bestandesrechnung zu aktivieren.
-3 Zu Lasten der Laufenden Rechnung sind zu verbuchen:
-
-1.
-
-die Zinskosten;
-
-2.
-
-die Verluste aus Investitionshilfedarlehen;
-
-3.
-
-die Kosten aus der Haftung des Kantons für die Darlehensverluste des Bundes.
-
-Art. 7
-
-Finanzhilfen
-
-Der Kanton beteiligt sich an der Finanzierung der Leistungen und Aufwendungen nach Art. 18 Abs. 1 IHG 2 mit 25
-Prozent.
-B.
-
-Organisation und Verfahren
-
-Art. 8
-
+REGIONALPOLITIK
 Region
 
 1 Die Gemeinden des Kantons Nidwalden und die Gemeinde Engelberg bilden die Region Nidwalden/Engelberg.
-2 Der Regierungsrat regelt den Einbezug der Gemeinde Engelberg in einer Vereinbarung.
-3 Der Regierungsrat ist zuständig:
+2 Der Regierungsrat kann diese Zusammensetzung ändern sowie andere Regionen festlegen.
+3 Er regelt die Zusammenarbeit mit Kantonen, ausserkantonalen Gemeinden oder anderen öffentlich-rechtlichen oder
+privaten Körperschaften oder Verbänden durch Vereinbarung.
 
-1.
-
-geringfügige Änderungen des örtlichen Geltungsbereichs beim Bundesrat zu beantragen;
-
-2.
-
-mit den Gemeinden die Zusammensetzung der Region zu ändern.
-
-Art. 9
+Art. 5
 
 Entwicklungsträger
 
-Die Region errichtet einen geeigneten Entwicklungsträger mit eigener Rechtspersönlichkeit und einer Geschäftsstelle.
+1 Die Region errichtet einen Entwicklungsträger mit eigener Rechtspersönlichkeit und einer Geschäftsstelle.
+2 Der Regierungsrat schliesst mit dem regionalen Entwicklungsträger eine Leistungsvereinbarung ab.
+
+Art. 6
+
+Kantonales Umsetzungsprogramm
+
+1 Die Direktion erarbeitet das kantonale Umsetzungsprogramm in Zusammenarbeit mit dem regionalen
+Entwicklungsträger.
+2 Der Regierungsrat genehmigt das kantonale Umsetzungsprogramm; er stellt die Koordination mit dem kantonalen
+Richtplan sicher.
+3 Die Direktion stellt die Wirkungsmessung der geförderten Initiativen, Programme, Projekte und Infrastrukturvorhaben
+sicher.
+
+Art. 7
+
+Leistungen
+
+1 Der Kanton kann im Rahmen der verfügbaren Mittel Leistungen gemäss dem Bundesgesetz über Regionalpolitik 2 in
+Form von Beiträgen oder Darlehen gewähren.
+2 Leistungen des Kantons können nebst den Bedingungen und Auflagen des Bundesrechts von weiteren Bedingungen
+abhängig gemacht und an Auflagen geknüpft werden.
+3 Leistungen werden in Form von Pauschalbeträgen gewährt.
+
+Art. 8
+
+Gesuche
+
+1 Gesuche für Leistungen sind mit den erforderlichen Unterlagen bei der Geschäftsstelle des Entwicklungsträgers
+einzureichen, welche diese mit dem Antrag des Entwicklungsträgers an die Direktion weiterleitet. Diese kann
+ergänzende Unterlagen verlangen und weitere Abklärungen treffen.
+2 Der Regierungsrat entscheidet über die Gewährung von Leistungen.
+3 Bei interkantonalen Projekten regelt der Regierungsrat die Zusicherung von Leistungen und die Zuständigkeit für die
+Durchführung des Verfahrens.
+
+Art. 9
+
+Finanzierung
+
+1 Der Abschluss der Programmvereinbarungen und der Beschluss über die erforderlichen Rahmenkredite richten sich
+nach dem Finanzhaushaltgesetz (FHG) 8 . Für die Beiträge und die Darlehen sind zwei verschiedene Rahmenkredite zu
+beschliessen.
+2 Die dem Kanton zustehenden Darlehensrückzahlungen werden zugunsten der Investitionsrechnung verbucht.
+
 Art. 10
 
-Entwicklungskonzept
-
-1 Das Entwicklungskonzept ist vom regionalen Entwicklungsträger zu erarbeiten.
-2 Der Regierungsrat prüft dieses zuhanden des Landrats und stellt die Koordination mit der kantonalen Richtplanung
-sicher.
-3 Das Entwicklungskonzept bedarf der Genehmigung durch den Landrat, soweit dieses sich auf den Kanton Nidwalden
-bezieht.
+… 7
 
 Art. 11
 
-Mehrjahresprogramm
+… 7
 
-Das Mehrjahresprogramm und seine Anpassungen sind dem Regierungsrat zur Kenntnisnahme zu unterbreiten.
 Art. 12
 
-Gesuche für Investitionshilfe
-
-1 Gesuche für Investitionshilfe sind mit den erforderlichen Unterlagen bei der Geschäftsstelle der Region einzureichen,
-welche diese mit dem Antrag des Entwicklungsträgers an das zuständige Amt weiterleitet. Dieses kann ergänzende
-Unterlagen verlangen und weitere Abklärungen treffen.
-2 Der Regierungsrat entscheidet über die Festlegung und die Zusicherung von Investitionshilfe.
+… 7
 
 Art. 13
 
-Gesuche für Finanzhilfen
-
-1 Gesuche für Finanzhilfen sind mit den erforderlichen Unterlagen beim zuständigen Amt einzureichen. Gesuche für
-
-Beiträge nach Art. 18 Abs. 1 lit. d und e IHG 2 sind an das Bundesamt weiterzuleiten.
-2 Die Beiträge nach Art. 18 Abs. 1 lit. a-c IHG 2 werden von der zuständigen Direktion festgelegt.
+… 7
 
 III.
 
@@ -197,7 +162,6 @@ Art. 14
 Kontaktstelle für Wirtschaftsfragen
 
 1 Die zuständige Direktion führt für bestehende und ansiedlungsinteressierte Unternehmen eine Kontaktstelle für
-
 Wirtschaftsfragen.
 2 Die Kontaktstelle hat insbesondere:
 
@@ -226,6 +190,7 @@ Beratung von Unternehmen
 1. Beiträge
 
 1 Der Kanton kann zur Umsetzung von zukunftsorientierten Projekten finanzielle Beiträge für die Beratung und
+
 fachliche Unterstützung von Unternehmen durch Dritte gewähren.
 2 Zukunftsorientiert sind insbesondere Projekte, die:
 
@@ -329,6 +294,7 @@ Art. 22
 Finanzierung
 
 Der Landrat beschliesst mit dem Voranschlag die Kredite zur Gewährung von Beiträgen an Massnahmen zur
+
 Wirtschaftsförderung.
 IV.
 
@@ -370,11 +336,14 @@ Gebühren 5
 Beim Vollzug dieses Gesetzes werden keine Gebühren erhoben.
 Art. 27
 
-Rechtsmittel
+Rechtsmittel 7
 
-1 Verfügungen der Fachkommission und der zuständigen Direktion können binnen 20 Tagen nach erfolgter Zustellung
-schriftlich und begründet mit Beschwerde beim Regierungsrat angefochten werden.
-2 Der Regierungsrat entscheidet endgültig; vorbehalten bleibt Art. 24 IHG 2 .
+1 Verfügungen der Fachkommission und der Direktion können binnen 20 Tagen nach erfolgter Zustellung schriftlich
+und begründet mit Beschwerde beim Regierungsrat angefochten werden.
+2 Entscheide des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung schriftlich und begründet mit
+Beschwerde beim Verwaltungsgericht angefochten werden.
+3 Der Regierungsrat entscheidet im Bereich der Regionalpolitik als letzte kantonale Instanz. Die Rechtsmittel des
+Bundes richten sich nach Art. 23 des Bundesgesetzes über Regionalpolitik 2 .
 
 V.
 
@@ -393,6 +362,16 @@ das Einführungsgesetz vom 30. April 1978 zur Bundesgesetzgebung über Investiti
 
 der Landratsbeschluss vom 22. März 1995 über die Erhöhung des Finanzierungsbeitrages des Kantons betreffend
 die Investitionshilfeleistungen für Berggebiete 4 .
+
+Art. 28a
+
+Übergangsbestimmungen 7
+
+1 Für die bestehenden Investitionshilfedarlehen gelten bis zu deren vollständigen Rückzahlungen das Bundesgesetz
+
+vom 21. März 1997 über Investitionshilfen für Berggebiete (IHG) 9 sowie die eidgenössischen und kantonalen
+Ausführungsbestimmungen 10 dazu.
+2 Darlehensrückzahlungen werden zugunsten der Investitionsrechnung verbucht.
 
 Art. 29
 
@@ -426,3 +405,19 @@ Fassung gemäss Landratsbeschluss vom 27. Juni 2001, A 2001, 935, 1252; in Kraft
 6
 
 Fassung gemäss Landratsbeschluss vom 30. Mai 2007, A 2007, 887, 1463; in Kraft seit 1. September 2007
+
+7
+
+Fassung gemäss Landratsbeschluss vom 26. Mai 2010, A 2010, 975, 1575; in Kraft seit 1. September 2010
+
+8
+
+NG 511.1
+
+9
+
+AS 1997, 2995
+
+10
+
+A 1999, 1473; A 2000, 75
