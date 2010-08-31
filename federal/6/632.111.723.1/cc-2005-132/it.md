@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100801-it-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° agosto 2010)
+del 27 gennaio 2005 (Stato 1° settembre 2010)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -36,10 +36,10 @@ Esportazioni verso determinati Paesi
 
 nonché verso le enclavi doganali svizzere sono equiparate alle esportazioni verso gli
 Stati membri dell’UE.
-2 Per le merci esportate, introdotte nel Paese di destinazione nell’ambito di un accor-
 
-do bilaterale con la Svizzera, le aliquote dei contributi all’esportazione soggiacciono
+2 Per le merci esportate, introdotte nel Paese di destinazione nell’ambito di un accordo bilaterale con la Svizzera, le aliquote dei contributi all’esportazione soggiacciono
 alle disposizioni del relativo accordo.
+
 Art. 3
 
 Diritto previgente: abrogazione
@@ -70,21 +70,18 @@ Tariffa doganale svizzera
 Allegato4
 (art. 1)
 
-A
-
 Modalità di calcolo dei contributi all’esportazione
 delle materie prime del latte
-
 1. Per il calcolo delle aliquote dei contributi all’esportazione delle materie prime del
 latte fanno stato le quote parte di materie grasse e di proteine del latte qui appresso:
 
-a 
+(a )
 
 Quota parte
 di proteine
 del latte
 
-b 
+(b )
 
 Latte scremato in polvere (MMP) 0,35 %
 Latte intero in polvere (VMP)
@@ -128,9 +125,9 @@ latte
 
 2. Per il calcolo delle aliquote dei contributi all’esportazione fanno stato le differenze di prezzo e gli aiuti interni qui appresso:
 
-cUE 
+(cUE )
 
-cmondo 
+(cmondo )
 
 Designazione
 abbreviata
@@ -148,19 +145,24 @@ MMP
 VMP
 BUT
 
-88.50
-195.45
-544.00
+119.20
+213.60
+548.15
 
-83.80
-183.65
-540.35
+4
+5
 
-d 
+2
 
-eUE  cUE  d 
+117.85
+218.95
+560.20
 
-emondo  c mondo  d 
+(d )
+
+(eUE = cUE + d )
+
+(emondo = c mondo + d )
 
 Aiuto interno
 (fr./100 kg)
@@ -175,142 +177,138 @@ la Svizzera e gli altri
 Paesi + aiuto interno
 (fr./100 kg)
 
-88.50
-195.45
-544.00
+119.20
+213.60
+548.15
 
-83.80
-183.65
-540.35
+117.85
+218.95
+560.20
 
 0.00
 0.00
 0.00
 
-3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
-
-4
-5
-
-2
-
-Aggiornato dai n. I delle O del DFF del 13 apr. 2010 (RU 2010 1499) e del 30 lug. 2010,
-in vigore dal 1° ago. 2010 (RU 2010 3445).
+Aggiornato dai n. I delle O del DFF del 13 apr. 2010 (RU 2010 1499) e del 14 set. 2010,
+in vigore dal 1° set. 2010 (RU 2010 4091).
 RS 632.10 all.
 
 Contributi all’esportazione dei prodotti agricoli di base
 
 632.111.723.1
 
+3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
 
-Aliquota materie grasse del latte UE 
+Aliquota materie grasse del latte UE =
 
-Aliquota proteine del latte UE 
+Aliquota proteine del latte UE =
 
 Aliquota
 (fr./100 kg)
-MMP
-MMP
-e VMP
- e UE
- b VMP
-UE  b
-
-aVMP  b MMP  a MMP  b VMP
 
 MMP
 MMP
 e VMP
- e UE
- a VMP
-UE  a
+− e UE
+⋅ b VMP
+UE ⋅ b
 
-b VMP  a MMP  b MMP  a VMP
+aVMP ⋅ b MMP − a MMP ⋅ b VMP
+
+MMP
+MMP
+e VMP
+− e UE
+⋅ a VMP
+UE ⋅ a
+
+b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-507.90
+491.20
 
 =
 
-253.60
+343.50
 
 Altre esportazioni6
 
 Aliquota
 (fr./100 kg)
 
-Aliquota materie grasse del latte mondo 
+Aliquota materie grasse del latte mondo =
 
-Aliquota proteine del latte mondo 
-
-MMP
-MMP
-e VMP
- e mondo
- b VMP
-mondo  b
-
-aVMP  b MMP  a MMP  b VMP
+Aliquota proteine del latte mondo =
 
 MMP
 MMP
 e VMP
- e mondo
- a VMP
-mondo  a
+− e mondo
+⋅ b VMP
+mondo ⋅ b
 
-b VMP  a MMP  b MMP  a VMP
+aVMP ⋅ b MMP − a MMP ⋅ b VMP
+
+MMP
+MMP
+e VMP
+− e mondo
+⋅ a VMP
+mondo ⋅ a
+
+b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-475.40
+515.90
 
 =
 
-240.20
+339.30
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
 
-Aliquota materie grasse del latte UE 
+Aliquota materie grasse del latte UE =
 
-Aliquota proteine del latte UE 
+Aliquota proteine del latte UE =
 
 Aliquota
 (fr./100 kg)
-BUT
-BUT
-e UE
- b VMP  e VMP
-UE  b
-
-a BUT  b VMP  a VMP  b BUT
 
 BUT
 BUT
 e UE
- a VMP  e VMP
-UE  a
+⋅ b VMP − e VMP
+UE ⋅ b
 
-b BUT  a VMP  b VMP  a BUT
+a BUT ⋅ b VMP − a VMP ⋅ b BUT
+
+BUT
+BUT
+e UE
+⋅ a VMP − e VMP
+UE ⋅ a
+
+b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-662.30
+666.50
 
 =
 
-93.00
+161.20
 Aliquota
 (fr./100 kg)
 
 Altre esportazioni7
 
-Aliquota materie grasse del latte mondo 
+Aliquota materie grasse del latte mondo =
 
-Aliquota proteine del latte mondo 
+Aliquota proteine del latte mondo =
 
 6
 7
@@ -318,29 +316,29 @@ Aliquota proteine del latte mondo 
 BUT
 BUT
 e mondo
- b VMP  e VMP
-mondo  b
+⋅ b VMP − e VMP
+mondo ⋅ b
 
-a BUT  b VMP  a VMP  b BUT
+a BUT ⋅ b VMP − a VMP ⋅ b BUT
 
 BUT
 BUT
 e mondo
- a VMP  e VMP
-mondo  a
+⋅ a VMP − e VMP
+mondo ⋅ a
 
-b BUT  a VMP  b VMP  a BUT
-
-=
-
-658.40
+b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-49.90
+681.10
 
-Fatto salvo l’art. 2 cpv. 2.
-Fatto salvo l’art. 2 cpv. 2.
+=
+
+167.40
+
+Fatto salvo l’art. 2 n. 2.
+Fatto salvo l’art. 2 n. 2.
 
 3
 
@@ -456,14 +454,14 @@ verso altri Paesi
 41.47a, b
 78.36a
 21.61a
-26.30d
-26.30d
-26.30d
-26.30d
-26.30d
-26.30d
-26.30d
-26.30d
+25.60d
+25.60d
+25.60d
+25.60d
+25.60d
+25.60d
+25.60d
+25.60d
 14.40e
 0.00
 0.00
