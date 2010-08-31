@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.412"
 title: "Reglement über die Zulassung für das Studium an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2009-10-01"
-source: "https://zh.odat.ch/cc/414.412-066.html"
+version: "2010-09-01"
+source: "https://zh.odat.ch/cc/414.412-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22050"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -85,7 +85,7 @@ Für Organisation und Durchführung der Prüfung ist das Ressort Aufnahmeverfahr
 
 <sup>1</sup> Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind definierte Aufnahmestandards massgebend. Diese werden vom Prorektorat Ausbildung genehmigt. Es werden fachliche und überfachliche Kompetenzen geprüft.
 
-<sup>2</sup> Die Aufnahmestandards für die Studiengänge Primarstufe und Sekundarstufe I entsprechen einer Allgemeinbildung auf Maturitätsniveau.
+<sup>2</sup> Die Aufnahmestandards für die Studiengänge Kindergarten-Unterstufe, Primarstufe und Sekundarstufe I entsprechen einer Allgemeinbildung auf Maturitätsniveau.[^8]
 
 ###### § 11[^2] Inhalt der Aufnahmeprüfung
 
@@ -98,9 +98,9 @@ Für Organisation und Durchführung der Prüfung ist das Ressort Aufnahmeverfahr
 
 <sup>2</sup> Kandidatinnen und Kandidaten, welche bei der Anmeldung über eines der folgenden anerkannten Sprachdiplome verfügen, wird die obligatorische Prüfung in einer Fremdsprache erlassen: Sprachdiplom Niveau B2 gemäss europäischem Sprachenportfolio (DELF B2, First Certificate of Cambridge, PLIDA B).
 
-<sup>3</sup> Kandidatinnen und Kandidaten für die Studiengänge Primarstufe und Sekundarstufe I werden je nach Vorbildung zusätzlich in folgenden Fächern geprüft:
+<sup>3</sup> Kandidatinnen und Kandidaten für die Studiengänge Kindergarten-Unterstufe, Primarstufe und Sekundarstufe I werden je nach Vorbildung zusätzlich in folgenden Fächern geprüft:[^8]
 
-- a. Geschichte oder Geographie,
+- a. Geschichte oder Geografie,
 - b. Musik oder Gestalten/Kunst oder Sport.
 
 <sup>4</sup> Kandidatinnen und Kandidaten für den Studiengang Vorschulstufe werden zusätzlich in folgenden Fächern geprüft:
@@ -118,7 +118,7 @@ Für Organisation und Durchführung der Prüfung ist das Ressort Aufnahmeverfahr
 
 *Umfang der Aufnahmeprüfungen*
 
-| § 12.<sup>[^8]</sup> <sup>1</sup>Deutsch: | 4 Stunden schriftlich und 20 Minuten mündlich |
+| § 12.<sup>[^9]</sup> <sup>1</sup>Deutsch: | 4 Stunden schriftlich und 20 Minuten mündlich |
 |---|---|
 | Mathematik: | 3 Stunden schriftlich und 20 Minuten mündlich |
 | Naturwissenschaften: | 2 Stunden schriftlich oder 30 Minuten mündlich\* |
@@ -144,7 +144,7 @@ Nach Anmeldetermin wird vom Ressort Aufnahmeverfahren festgelegt, ob in den ents
 
 ###### § 14 Bestehen
 
-<sup>1</sup> Das Prorektorat Ausbildung entscheidet auf Antrag der Aufnahmekommission über das Bestehen der Aufnahmeprüfung. Die Prüfung gilt als bestanden, wenn in den fachlichen Kompetenzen das ungerundete Mittel aller Noten mindestens 4 und die Summe der Notenabweichungen von 4 nach unten nicht mehr als einen Punkt beträgt.[^9]
+<sup>1</sup> Das Prorektorat Ausbildung entscheidet auf Antrag der Aufnahmekommission über das Bestehen der Aufnahmeprüfung. Die Prüfung gilt als bestanden, wenn in den fachlichen Kompetenzen das ungerundete Mittel aller Noten mindestens 4 und die Summe der Notenabweichungen von 4 nach unten nicht mehr als einen Punkt beträgt.[^10]
 
 <sup>2</sup> Das Assessment gilt als bestanden, wenn von der maximal möglichen Punktezahl 75% erreicht worden sind.
 
@@ -158,9 +158,9 @@ Nach Anmeldetermin wird vom Ressort Aufnahmeverfahren festgelegt, ob in den ents
 
 Werden unerlaubte Mittel verwendet, gelten alle Prüfungsteile als nicht bestanden.
 
-###### § 17[^9] Wiederholung
+###### § 17[^10] Wiederholung
 
-<sup>1</sup> Die Aufnahmeprüfung kann einmal wiederholt werden. Die Wiederholung hat innert Jahresfrist zu erfolgen. Diese Frist kann durch die Ressortleitung Aufnahmeverfahren aus wichtigen Gründen um höchstens ein Jahr erstreckt werden. Die Wiederholung umfasst die Prüfungsteile, die mit einer Note unter 4 bewertet worden sind. Die Aufnahmeprüfung gilt als bestanden, wenn nach der Wiederholungsprüfung das ungerundete Mittel aller Prüfungsfächer mindestens 4 beträgt.
+<sup>1</sup> Die Aufnahmeprüfung kann einmal wiederholt werden. Die Wiederholung hat innert Jahresfrist zu erfolgen. Diese Frist kann durch die Ressortleitung Aufnahmeverfahren aus wichtigen Gründen um höchstens ein Jahr erstreckt werden. Die Wiederholung umfasst die Prüfungsteile, die mit einer Note unter 4 bewertet worden sind. Die Aufnahmeprüfung gilt als bestanden, wenn nach der Wiederholungsprüfung das ungerundete Mittel aller Prüfungsfächer mindestens 4 ist und die Summe der Notenabweichungen von 4 nach unten nicht mehr als einen Punkt beträgt.[^8]
 
 <sup>2</sup> Das Assessment kann einmal wiederholt werden, frühestens zwei Jahre nach dem ersten Termin. Die Bestehensnorm entspricht § 14.
 
@@ -172,7 +172,7 @@ Die Aufnahmeprüfung gilt während zweier Jahre als Nachweis für das Erfüllen 
 
 ## C. Besondere Voraussetzungen
 
-###### § 19[^10]
+###### § 19[^11]
 
 ###### § 20 Weiterbildung und Lehrveranstaltungen
 
@@ -291,7 +291,7 @@ Die Streichung der Immatrikulation wird bewirkt durch:
 
 <sup>1</sup> Dieses Reglement tritt auf den 1. Januar 2005 in Kraft und ersetzt das Reglement vom 9. September 2002.
 
-<sup>2</sup> Es ist auf dem Intranet und Internet der PHZH zu publizieren. § 37.[^10]
+<sup>2</sup> Es ist auf dem Intranet und Internet der PHZH zu publizieren. § 37.[^11]
 
 [^1]: OS 60, 299. Vom Schulrat der Pädagogischen Hochschule genehmigt am 3. Februar 2005.
 [^2]: Fassung gemäss B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
@@ -300,6 +300,7 @@ Die Streichung der Immatrikulation wird bewirkt durch:
 [^5]: Fassung gemäss B vom 22. Mai 2006 (OS 62, 54). In Kraft seit 23. Oktober 2006.
 [^6]: Eingefügt durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
 [^7]: LS 414.20.
-[^8]: Fassung gemäss B vom 7. Januar 2008 (OS 63, 70). In Kraft seit 18. Februar 2008.
-[^9]: Fassung gemäss B vom 18. Mai 2009 (OS 64, 346). In Kraft seit 1. Oktober 2009.
-[^10]: Aufgehoben durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
+[^8]: Fassung gemäss B vom 12. Juli 2010 (OS 65, 600; ABl 2010, 1744). In Kraft seit 1. September 2010.
+[^9]: Fassung gemäss B vom 7. Januar 2008 (OS 63, 70). In Kraft seit 18. Februar 2008.
+[^10]: Fassung gemäss B vom 18. Mai 2009 (OS 64, 346). In Kraft seit 1. Oktober 2009.
+[^11]: Aufgehoben durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
