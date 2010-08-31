@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/22579/de"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/22581/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
@@ -32,58 +32,74 @@ Allgemeine Bestimmungen
 Art. 1
 Gegenstand
 Dieses Reglement beinhaltet die besonderen und ergänzenden
-Bestimmungen zum Gesetz über das Staatspersonal und zum
-dazugehörigen Ausführungsreglement, zum Schulgesetz und zum
-dazugehörigen Ausführungsreglement, sowie zum Gesetz über die
-Mittelschulen und zum dazugehörigen Ausführungsreglement.
+Bestimmungen zum Gesetz über das Staatspersonal und zum dazugehörigen
+Ausführungsreglement, zum Schulgesetz und zum dazugehörigen
+Ausführungsreglement, sowie zum Gesetz über die Mittelschulen und zum
+dazugehörigen Ausführungsreglement.
 Art. 2
 Geltungsbereich
 1 Das vorliegende Reglement gilt für das Lehrpersonal, das der Direktion
 für Erziehung, Kultur und Sport (die Direktion) und dem Gesetz über das
 Staatspersonal untersteht.
+2 Die Mitglieder des Lehrkörpers der Universität, der Pädagogischen
+Hochschule, der Krankenpflegeschule und der Hochschule für Soziale
+Arbeit unterstehen nicht diesem Reglement.
 
 1
 
 Lehrpersonal – R
 
+Art. 3
+
 415.0.11
 
-2
-
-Die Mitglieder des Lehrkörpers der Universität, der Pädagogischen
-Hochschule, der Krankenpflegeschule und der Hochschule für Soziale
-Arbeit unterstehen nicht diesem Reglement.
-Art. 3
 Lehrpersonal
+
 Lehrpersonal im Sinne dieses Reglements sind:
 a) die Lehrpersonen des Kindergartens, der Primarschule, der
 Sonderklassen und der Orientierungsschule;
 b) die Lehrpersonen und die Vorsteherinnen und Vorsteher der
 Mittelschulen.
 Art. 4
+
 Amt für Ressourcen
+
 1 Das Amt für Ressourcen ist die Verwaltungseinheit, die das Personal der
+
 Direktion verwaltet.
 2 Die Direktion als Anstellungsbehörde kann einen Teil ihrer Befugnisse in
+
 der Personalverwaltung an das Amt für Ressourcen delegieren.
 Art. 5
 
 Befugnisse und Delegation der Kompetenzen der
 Dienstchefinnen und Dienstchefs
 1 Die Befugnisse, die nach den Artikeln 67 Abs. 1, 68 Abs. 1 Bst. a, 70
-Abs. 1 Bst. a für Urlaube bis zu einem Tag, 79 Abs. 2 und 123 Abs. 2
-StPR den Dienstchefinnen und Dienstchefs zustehen, werden ausgeübt
-von:
+Abs. 1 Bst. a für Urlaube bis zu einem Tag, 79 Abs. 2 und 123 Abs. 2 StPR
+den Dienstchefinnen und Dienstchefs zustehen, werden ausgeübt von:
 a) den Schulinspektorinnen und Schulinspektoren für das Lehrpersonal
 des Kindergartens und der Primarschule;
 b) den Schuldirektionen für das Lehrpersonal der anderen Schulstufen.
 2 Die übrigen Befugnisse der Dienstchefinnen und Dienstchefs nach dem
-Reglement über das Staatspersonal werden je nach Unterrichtsstufe von
-den zuständigen Dienstchefinnen und Dienstchefs der Direktion ausgeübt.
+Reglement über das Staatspersonal werden je nach Unterrichtsstufe von den
+zuständigen Dienstchefinnen und Dienstchefs der Direktion ausgeübt.
 Art. 6
+
 Administratives Jahr
+
 Für das Lehrpersonal beginnt das administrative Jahr am 1. September und
 endet am 31. August.
+2. KAPITEL
+Anstellungsverfahren
+Art. 7
+
+Stellenausschreibung
+
+1 Für die Stellenausschreibung ist die Anstellungsbehörde zuständig.
+2 Anstellungen von einer Dauer von weniger als einem Jahr oder mit einem
+
+Beschäftigungsgrad von 20 % und weniger werden in der Regel nicht
+ausgeschrieben.
 
 2
 
@@ -91,21 +107,18 @@ Lehrpersonal – R
 
 415.0.11
 
-2. KAPITEL
-Anstellungsverfahren
-Art. 7
-Stellenausschreibung
-1 Für die Stellenausschreibung ist die Anstellungsbehörde zuständig.
-2 Anstellungen von einer Dauer von weniger als einem Jahr oder mit einem
-Beschäftigungsgrad von 20 % und weniger werden in der Regel nicht
-ausgeschrieben.
 3 Die Anstellungsbehörde kann auf eine externe Ausschreibung verzichten,
+
 wenn die Stelle voraussichtlich intern besetzt werden kann.
 4 Die Stellenausschreibung erfolgt, sobald die Vakanz bekannt ist, jedoch
+
 frühestens sechs Monate, bevor die Stelle frei ist.
-5 Sie erfolgt in Form einer Anzeige, in der die freie Stelle, die
+Sie erfolgt in Form einer Anzeige, in der die freie Stelle, die
 Anforderungen, der Arbeitsort, der Beschäftigungsgrad und die
 Bewerbungsfrist angegeben werden.
+
+5
+
 Art. 8
 
 Ausschreibung
@@ -133,23 +146,15 @@ Anstellungsbehörde eine Liste der Kandidatinnen und Kandidaten.
 Art. 10
 Sonderfälle
 Wird innerhalb von drei Monaten nach der Ausschreibung einer
-bestimmten Stelle eine ähnliche Stelle frei, so kann die
-Anstellungsbehörde auf eine erneute Ausschreibung verzichten und aus
-den Bewerberinnen und Bewerbern der ersten Ausschreibung auswählen.
-
-1
-
-3
-
-Lehrpersonal – R
-
-415.0.11
-
+bestimmten Stelle eine ähnliche Stelle frei, so kann die Anstellungsbehörde
+auf eine erneute Ausschreibung verzichten und aus den Bewerberinnen und
+Bewerbern der ersten Ausschreibung auswählen.
 2 Wird eine Stelle während des Schuljahres frei, so wird sie durch eine
-
 stellvertretende Lehrperson besetzt, die für eine bestimmte Dauer,
 höchstens jedoch bis zum letzten Unterrichtstag des Schuljahres, angestellt
 wird. Die Stelle wird für das folgende Schuljahr ausgeschrieben.
+1
+
 Art. 11
 
 Prüfung der Bewerbungen
@@ -159,31 +164,44 @@ Prüfung der Bewerbungen
 die eingegangenen Bewerbungen.
 Die Auswahl unter den Bewerberinnen und Bewerbern erfolgt den
 Anforderungen der Stelle entsprechend aufgrund ihrer wissenschaftlichen
+
+2
+
+3
+
+Lehrpersonal – R
+
+415.0.11
+
 und pädagogischen Ausbildung, ihrer beruflichen Qualifikationen, ihrer
 Fähigkeiten, ihrer Erfahrung und ihrer menschlichen Qualitäten.
 3 Die von der Spezialgesetzgebung bezeichnete Schulbehörde, die oder der
-direkte Vorgesetzte sowie die Dienstchefin oder der Dienstchef arbeiten
-bei der Auswahl zusammen und nehmen Stellung zuhanden der
+direkte Vorgesetzte sowie die Dienstchefin oder der Dienstchef arbeiten bei
+der Auswahl zusammen und nehmen Stellung zuhanden der
 Anstellungsbehörde, die entscheidet.
 4 Die ausgewählten Kandidatinnen und Kandidaten werden von der
 Anstellungsbehörde informiert.
-5 Die Schulkommissionen oder die Schuldirektionen informieren im
-Namen der Anstellungsbehörde die nicht berücksichtigten Bewerberinnen
-und Bewerber unmittelbar nach Abschluss des Bewerbungsverfahrens und
+5 Die Schulkommissionen oder die Schuldirektionen informieren im Namen
+der Anstellungsbehörde die nicht berücksichtigten Bewerberinnen und
+Bewerber unmittelbar nach Abschluss des Bewerbungsverfahrens und
 senden ihnen die Bewerbungsunterlagen zurück.
-2
-
 Art. 12
+
 Anstellungsvertrag
+
+1
+
 Die Anstellung erfolgt mit einem Vertrag von bestimmter oder
 unbestimmter Dauer.
 2 Der Vertrag wird schriftlich abgeschlossen. Ein mündlicher Vertrag ist
 ausreichend, sofern die Vertragsdauer weniger als drei Monate beträgt oder
 besondere Umstände es erfordern.
+Art. 13
+
+Vertragsabschluss
+
 1
 
-Art. 13
-Vertragsabschluss
 Die Anstellungsbehörde erstellt und unterzeichnet den schriftlichen
 Vertrag und verschickt ihn in zwei Exemplaren an die betroffene Person.
 Diese sendet ein Exemplar unterschrieben an die Anstellungsbehörde
@@ -192,29 +210,37 @@ zurück.
 Vorgesetzten, das Amt für Personal und Organisation und die
 Pensionskasse des Staatspersonals erhalten von der Anstellungsbehörde je
 ein Vertragsexemplar.
-1
-
-4
-
-415.0.11
-
-Lehrpersonal – R
-3
-
-Im Fall des mündlichen Vertrags gilt der Abschluss nach der
+3 Im Fall des mündlichen Vertrags gilt der Abschluss nach der
 gegenseitigen Zustimmung.
 4 Bewerberinnen oder Bewerber, die die Stelle nicht antreten wollen,
 müssen dies der Anstellungsbehörde innerhalb von 5 Tagen nach der
 Anstellungsbestätigung mitteilen. Nach Ablauf dieser Frist wird
 angenommen, dass sie mit der Anstellung einverstanden sind.
 Art. 14
+
 Probezeit
+
 1 Die Dauer der Probezeit beträgt:
-– einen Monat bei einer Anstellung von weniger als vier Monaten;
-– zwei Monate bei einer Anstellung von weniger als sechs Monaten;
-– vier Monate bei einer Anstellung von weniger als zwölf Monaten;
-– sechs Monate für eine Anstellung von einem Jahr;
-– ein Jahr bei einer Anstellung von mehr als einem Jahr oder von
+
+–
+
+einen Monat bei einer Anstellung von weniger als vier Monaten;
+
+4
+
+415.0.11
+
+Lehrpersonal – R
+
+–
+–
+–
+–
+
+zwei Monate bei einer Anstellung von weniger als sechs Monaten;
+vier Monate bei einer Anstellung von weniger als zwölf Monaten;
+sechs Monate für eine Anstellung von einem Jahr;
+ein Jahr bei einer Anstellung von mehr als einem Jahr oder von
 unbestimmter Dauer.
 2 Während der Probezeit kann das Dienstverhältnis frei von beiden Seiten
 mit Lettre signature aufgelöst werden.
@@ -224,20 +250,20 @@ vierten Monat kann das Dienstverhältnis einen Monat im Voraus auf Ende
 Monat aufgelöst werden.
 4 Die Anstellungsbehörde kann bei der Anstellung oder während der
 Probezeit auf einen Teil oder die gesamte Probezeit verzichten, sofern die
-Person bereits vorher eine ähnliche Funktion ausgeübt hat. Ebenso kann
-die Anstellungsbehörde einer Lehrperson eine Probezeit vorschreiben,
-wenn sich während der Anstellung der Beschäftigungsgrad wesentlich
-erhöht.
+Person bereits vorher eine ähnliche Funktion ausgeübt hat. Ebenso kann die
+Anstellungsbehörde einer Lehrperson eine Probezeit vorschreiben, wenn
+sich während der Anstellung der Beschäftigungsgrad wesentlich erhöht.
 Art. 15
 
 Stellengarantie
 
 1 Die Stellengarantie wird im Vertrag in Form von Unterrichtseinheiten in
 
-Lehrpersonenkategorien
-
 Bezug zu einem Vollpensum einer entsprechenden Lehrpersonenkategorie
 ausgedrückt. Es gibt fünf Möglichkeiten:
+
+Lehrpersonenkategorien
+
 Garantierte Einheiten gemäss Anstellungsvertrag
 6/19
 
@@ -279,12 +305,6 @@ Garantierte Einheiten gemäss Anstellungsvertrag
 
 24/24
 
-5
-
-415.0.11
-
-Lehrpersonal – R
-
 8/26
 
 13/26
@@ -305,21 +325,31 @@ Lehrpersonal – R
 
 28/28
 
-2 Wenn der Beschäftigungsgrad auf Verlangen der Lehrperson für eine
+2
+
+Wenn der Beschäftigungsgrad auf Verlangen der Lehrperson für eine
 Dauer von maximal 2 Jahren reduziert wird, kann ein entsprechender
 unbezahlter Teilurlaub unter Beibehaltung der Stellengarantie gewährt
 werden.
+
+5
+
+Lehrpersonal – R
+
+415.0.11
 
 3. KAPITEL
 Berufsauftrag
 Art. 16
 Definition
-Der Berufsauftrag setzt sich aus einem qualitativen und einem
-quantitativen Beschrieb der beruflichen Tätigkeiten für den gesamten
-Lehrkörper zusammen. Er besteht aus der Beschreibung der
-Arbeitsbereiche und der dafür notwendigen Arbeitszeit.
+Der Berufsauftrag setzt sich aus einem qualitativen und einem quantitativen
+Beschrieb der beruflichen Tätigkeiten für den gesamten Lehrkörper
+zusammen. Er besteht aus der Beschreibung der Arbeitsbereiche und der
+dafür notwendigen Arbeitszeit.
 Art. 17
+
 Beschreibung der Arbeitsbereiche
+
 Die Aufgaben einer Lehrperson werden in vier Arbeitsbereiche aufgeteilt:
 a) Unterricht (Vorbereitung und Planung des Unterrichts, eigentlicher
 Unterricht,
@@ -349,16 +379,18 @@ d) Weiterbildung (Aktualisierung des Fachwissens, Entwicklung der
 persönlichen und sozialen Kompetenzen, Evaluation der eigenen
 Arbeit, Besuch von Weiterbildungskursen, Studium von Fachliteratur,
 Super- und Intervision).
-
-6
-
-Lehrpersonal – R
-
-415.0.11
-
 Art. 18
+
 Festlegung der Arbeitszeit
-Die jährliche Arbeitszeit einer Lehrperson ist jener des
+
+Die
+jährliche
+Arbeitszeit
+einer
+Lehrperson
+ist
+jener
+des
 Verwaltungspersonals
 gleichgestellt
 und
@@ -366,18 +398,28 @@ beträgt
 bei
 einer
 Vollzeitanstellung in der Regel 1900 Stunden. Sie verteilt sich je nach
-Schulstufe und Rahmenbedingungen wie folgt auf die vier
-Arbeitsbereiche:
+Schulstufe und Rahmenbedingungen wie folgt auf die vier Arbeitsbereiche:
 a) Unterricht: 80–85 %;
 b) Begleitung der Schülerinnen und Schüler: 5–10 %;
 c) Schulleben: 5–10 %;
 d) Weiterbildung: 3–5 %.
+
+6
+
+Lehrpersonal – R
+
 Art. 19
+
+415.0.11
+
 Pflichtenheft
-Ein Pflichtenheft für jede Schulstufe legt die Aufgaben der Lehrpersonen
-in den vier Arbeitsbereichen konkret und genau fest.
+
+Ein Pflichtenheft für jede Schulstufe legt die Aufgaben der Lehrpersonen in
+den vier Arbeitsbereichen konkret und genau fest.
 Art. 20
+
 Wöchentliche Unterrichtseinheiten der Lehrpersonen
+
 Die Anzahl wöchentlicher Unterrichtseinheiten beträgt bei einem
 Vollpensum:
 a) im Kindergarten:
@@ -389,19 +431,12 @@ c) für die Orientierungsschule:
 Real- und Werkklassen sowie der Fächer Technisches Gestalten
 textil, Hauswirtschaft und Religion;
 – 28 Unterrichtseinheiten für die Lehrpersonen der übrigen
-Sonderfächer (Bewegung und Sport, Technisches und
-Bildnerisches Gestalten, Musik);
+Sonderfächer (Bewegung und Sport, Technisches und Bildnerisches
+Gestalten, Musik);
 d) für die Mittelschulen:
 – 24 Lektionen für die Lehrpersonen der allgemeinen Fächer;
 – 26 Lektionen für die Lehrpersonen der übrigen Sonderfächer
 (Bewegung und Sport, Bildnerisches Gestalten, Musik).
-
-7
-
-Lehrpersonal – R
-
-415.0.11
-
 Art. 21
 Altersentlastung
 1 Lehrpersonen, die für mindestens ein Jahr und mehr angestellt sind, wird
@@ -423,17 +458,29 @@ Besoldungsberechnung berücksichtigt wird.
 Geburtstag folgt, beanspruchen möchten, erhalten auf ihr Gesuch hin ab
 Schuljahresbeginn bis zum Geburtstagsmonat einen entsprechenden
 Teilurlaub.
+
+7
+
+Lehrpersonal – R
+
 Art. 22
+
+415.0.11
+
 Entlastung der Klassenlehrperson
+
 Die Klassenlehrperson der Orientierungsschule und der Sekundarstufe 2
 wird um eine wöchentliche Unterrichtseinheit entlastet.
 Art. 23
+
 Präsenzzeit am Arbeitsort
+
 1 Zusätzlich zur eigentlichen Unterrichtszeit sind die Lehrpersonen einige
+
 Minuten vor und nach dem Unterricht zur Beaufsichtigung der
 Schülerinnen und Schüler anwesend.
-2 Für eine gute Ausführung der Aufgaben gemäss Art. 17 Bst. c erfüllen
-die Lehrpersonen zudem eine Präsenzzeit nach besonderer Planung des
+2 Für eine gute Ausführung der Aufgaben gemäss Art. 17 Bst. c erfüllen die
+Lehrpersonen zudem eine Präsenzzeit nach besonderer Planung des
 Schulkreises oder der Schuldirektion. Im Kindergarten und in der
 Primarschule wird dafür in erster Priorität der Mittwochnachmittag
 eingesetzt.
@@ -451,13 +498,6 @@ a) einen verbindlichen Teil, der in der Regel in Kursform von der
 Anstellungsbehörde, von einer von ihr beauftragte Institution oder von
 den direkten Vorgesetzten organisiert wird; er ist unabhängig vom
 Beschäftigungsgrad für alle Lehrpersonen verpflichtend;
-
-8
-
-Lehrpersonal – R
-
-415.0.11
-
 b) einen freiwilligen Teil, der individuell aus dem Kursangebot der
 Weiterbildungsstelle der Pädagogischen Hochschule Freiburg oder
 einer anderen von der Direktion anerkannten Weiterbildungsinstitution
@@ -472,18 +512,27 @@ Kurse haben keine Kosten für die Lehrpersonen zur Folge. Deren
 Direktion entscheidet über die Beteiligung des Staates an den Kosten der
 freiwilligen Kurse und an den Kosten des Besuches. Die allfällige
 Kostenbeteiligung des Staates richtet sich nach dem Nutzen des Kurses für
+
+8
+
+Lehrpersonal – R
+
+415.0.11
+
 die Ausführung der gegenwärtigen und zukünftigen Aufgaben der
 Lehrperson im Dienste der Freiburger Schule.
 4. KAPITEL
 Über- und Zusatzstunden
 Art. 25
+
 Definition
+
+1
+
 Überstunden sind Unterrichtslektionen, die zusätzlich zu einem
 Vollpensum geleistet werden.
 2 Zusatzstunden sind Unterrichtslektionen, die zusätzlich zu einem
 Teilpensum geleistet werden.
-1
-
 Art. 26
 
 Grundsätze
@@ -499,20 +548,15 @@ Unterrichtseinheiten umfassen und nicht länger als zwei Jahre geleistet
 werden.
 4 Die Überstunden dürfen nicht zu Lasten einer festen Teilanstellung
 zugeteilt werden.
-
-9
-
-Lehrpersonal – R
-
-415.0.11
-
 Art. 27
 Kompensation und Vergütung der Überstunde
-1 Die jährliche Überstunde wird in der Regel nach Vereinbarung im
+Die jährliche Überstunde wird in der Regel nach Vereinbarung im
 nachfolgenden Jahr kompensiert.
 2 Die Überstunde kann vergütet werden.
 – Im Fall, dass es sich um eine gelegentliche Überstunde handelt, wird
 die Vergütung wird wie folgt berechnet:
+1
+
 Jährliche Grundbesoldung für ein Vollpensum der Lehrperson
 Anzahl wöchentlicher Unterrichtseinheiten des Vollzeitunterrichts × 52 Wochen
 
@@ -526,7 +570,14 @@ Anzahl wöchentlicher Unterrichtseinheiten des Vollzeitunterrichts × 52 Wochen
 3 Diese Überstunden sind bei der Pensionskasse des Staatspersonals nicht
 
 versichert.
+
+9
+
+Lehrpersonal – R
+
 Art. 28
+
+415.0.11
 
 Vergütung der Zusatzstunden
 
@@ -553,15 +604,8 @@ wovon vier aufeinander folgende Wochen im Sommer.
 im Sommer können Lehrpersonen zu Weiterbildungskursen und zu
 Veranstaltungen, die von der Anstellungsbehörde oder von den direkten
 Vorgesetzten organisiert werden, aufgeboten werden.
-1
-
-10
-
-Lehrpersonal – R
-
-415.0.11
-
 3 Artikel 62 StPR ist nicht anwendbar.
+1
 
 Art. 30
 
@@ -577,16 +621,29 @@ Ferienanspruch darf jedoch nicht länger als vier Wochen sein. Die oder der
 unmittelbar Vorgesetzte bestimmt nach den Bedürfnissen des Unterrichts
 und nach den Wünschen der Lehrperson, wann die verschobenen Ferien zu
 beziehen sind.
+
+10
+
+Lehrpersonal – R
+
 Art. 31
+
+415.0.11
+
 b) bei Mutterschaftsurlaub, Militär- oder Zivildienst
+
 Die Ferien der Lehrperson werden nicht aufgeschoben, wenn sie mit dem
 Mutterschaftsurlaub, dem Militär-, dem Zivildienst oder mit
 Zivilschutzkursen zusammenfallen.
 Art. 32
+
 Unbezahlter Urlaub oder unbezahlter Teilurlaub
+
 1 Der Lehrperson kann von der Anstellungsbehörde ein unbezahlter Urlaub
+
 von höchstens zwei Jahren gewährt werden.
 2 Es besteht kein Anrecht auf unbezahlten Urlaub. Dieser kann aufgrund
+
 der Bedürfnisse des Unterrichts verweigert werden.
 Art. 33
 Besoldungskürzung bei unbezahltem Urlaub
@@ -594,26 +651,25 @@ Bezieht eine Lehrperson einen unbezahlten Urlaub, so wird die Besoldung
 im Verhältnis zur Feriendauer und zur Dauer der unterrichtsfreien Zeit
 gekürzt. Die Kürzung wird wie folgt berechnet:
 a) Urlaub von 1 bis zu 20 Tagen: die Einheiten für den nicht erteilten
-Unterricht werden entsprechend der Formel nach Artikel 28
-abgezogen;
+Unterricht werden entsprechend der Formel nach Artikel 28 abgezogen;
 b) Urlaub von 21 bis zu 364 Tagen: die Gehaltszahlung wird für eine Zeit
 von 9,6 Tagen pro nicht erteilte Unterrichtswoche unterbrochen;
 c) Urlaub von einen Jahr und mehr: die Gehaltszahlung wird während der
 ganzen Urlaubsdauer unterbrochen.
-
-11
-
-Lehrpersonal – R
-
-415.0.11
-
 Art. 34
+
 Urlaub bei Heirat oder Eintragung einer Partnerschaft
+
 Der Heiratsurlaub oder der Urlaub bei Eintragung einer Partnerschaft kann
-nur zum Zeitpunkt des betreffenden Ereignisses und an den
-vorhergehenden oder darauf folgenden Tagen bezogen werden.
-Art. 34a Urlaub im 15. Dienstjahr
-1 Den Lehrpersonen des Kindergartens, der Primarschule und der
+nur zum Zeitpunkt des betreffenden Ereignisses und an den vorhergehenden
+oder darauf folgenden Tagen bezogen werden.
+Art. 34a
+
+Urlaub im 15. Dienstjahr
+
+1
+
+Den Lehrpersonen des Kindergartens, der Primarschule und der
 Orientierungsschule wird nach dem vollendeten 15. Dienstjahr ein
 bezahlter Urlaub gewährt.
 2 Der Urlaub beträgt, je nach dem Beschäftigungsgrad im 15. Dienstjahr,
@@ -624,14 +680,18 @@ vorgesetzten Person nach Massgabe der Bedürfnisse der Schule festgesetzt.
 4 Bei Aufgabe der Arbeitstätigkeit wird der fällig gewordene, aber nicht
 bezogene Urlaub auf der Grundlage des letzten Monatsgehalts im
 entsprechenden Verhältnis ausbezahlt.
+
+11
+
+415.0.11
+
+Lehrpersonal – R
+
 6. KAPITEL
 Vergütung für Dienstreisen
 Art. 35
-
 Dienstreisen
-
 1 Als Dienstreise im Sinne des StPR gilt die von der oder dem zuständigen
-
 Vorgesetzten angeordnete Reise der Lehrperson zu einem vom
 Unterrichtsort verschiedenen Arbeitsort.
 2 Die Dienstreise gibt Anspruch auf Fahrkostenvergütung gemäss Artikel
@@ -644,16 +704,10 @@ Arbeitsorten des Kindergartens und der Primarschule
 Kleinklassen mit mehreren Arbeitsorten, Lehrpersonen für Stützunterricht
 und stellvertretende Lehrpersonen in einer Jahresanstellung sowie
 Lehrpersonen für Technisches Gestalten mit mehreren Arbeitsorten.
-2 Die Lehrpersonen mit mehreren Arbeitsorten werden für folgende
-Fahrten entschädigt:
+2 Die Lehrpersonen mit mehreren Arbeitsorten werden für folgende Fahrten
+entschädigt:
 a) zum Arbeitsort ausserhalb der Wohngemeinde, sofern die
 Wohngemeinde ebenfalls ein Arbeitsort ist;
-12
-
-415.0.11
-
-Lehrpersonal – R
-
 b) an Arbeitsorte, die ausserhalb eines Radius liegen, der der Distanz von
 der Wohngemeinde zum nächstgelegenen Arbeitsort entspricht, wenn
 alle Arbeitsorte ausserhalb der Wohngemeinde liegen. Die oder der
@@ -672,6 +726,13 @@ Art. 38
 Vergütung der Fahrkosten
 Die Vergütung der Fahrkosten wird nach der Tabelle im Anhang II StPR
 berechnet.
+
+12
+
+Lehrpersonal – R
+
+415.0.11
+
 7. KAPITEL
 Anerkennung einer früheren Tätigkeit bei der Besoldungseinstufung
 Art. 39
@@ -694,12 +755,6 @@ Lehrtätigkeit.
 4 Nach Erwerb eines Diploms einer nachfolgenden Unterrichtsstufe
 entspricht das neue Gehalt bei Personen, die die Unterrichtsstufe wechseln,
 mindestens dem bisherigen Gehalt, erhöht um eine Gehaltsstufe.
-13
-
-Lehrpersonal – R
-
-415.0.11
-
 Art. 40
 
 b) an einer öffentlichen Schule eines anderen Kantons oder
@@ -723,6 +778,13 @@ Anerkennung anderer Tätigkeiten
 1 Berufliche Erfahrungen, die ausserhalb des Unterrichtswesens gesammelt
 
 wurden und einem Beschäftigungsgrad von mindestens 50 % entsprachen,
+
+13
+
+Lehrpersonal – R
+
+415.0.11
+
 können bei der Festsetzung des Gehalts durch die Gewährung einer bis zu
 drei Gehaltsstufen ebenfalls berücksichtigt werden.
 2 Personen, die ihre berufliche Tätigkeit unterbrochen haben, um sich der
@@ -738,20 +800,15 @@ sozialpädagogischen, soziokulturellen oder humanitären Bereich ausgeübt
 haben, wird eine Gehaltstufe pro drei vollständige Jahre bis zu maximal
 drei Gehaltsstufen gewährt.
 Art. 43
+
 Ergänzende Ausbildung
+
 Bei einer Wiederanstellung stellt die Anstellungsbehörde sicher, dass die
 Lehrperson über aktuelle Kenntnisse und Kompetenzen verfügt. Die
 Anstellungsbehörde kann, wenn nötig, eine ergänzende Ausbildung
 verlangen. Zu ergänzende Elemente und finanzielle Auswirkungen werden
 in einer Vereinbarung zwischen der Anstellungsbehörde und der
 betroffenen Person festgelegt.
-
-14
-
-Lehrpersonal – R
-
-415.0.11
-
 8. KAPITEL
 Entschädigung von Stellvertretungen
 Art. 44
@@ -761,19 +818,30 @@ Stellvertreter
 Die Gehälter der Stellvertreterinnen und Stellvertreter sind die folgenden:
 a) Lehrpersonen, die bereits unter Vertrag stehen, bleiben in derselben
 Lohnklasse wie bisher eingereiht;
-b) Lehrpersonen mit weniger als drei Jahren Unterrichtserfahrung
-erhalten die der Funktion zugeordneten Lohnklasse Stufe 0;
+b) Lehrpersonen mit weniger als drei Jahren Unterrichtserfahrung erhalten
+die der Funktion zugeordneten Lohnklasse Stufe 0;
 c) Lehrpersonen mit drei Jahren und mehr, aber weniger als sechs Jahren
 Unterrichtserfahrung erhalten die der Funktion zugeordneten
 Lohnklasse Stufe 4;
 d) Lehrpersonen mit mehr als sechs Jahren Unterrichtserfahrung erhalten
 die der Funktion zugeordneten Lohnklasse Stufe 7.
 Art. 45
+
 Stellvertretungen von unter drei Monaten
+
 Stellvertretungen von unter drei Monaten werden entsprechend der Formel
 nach Artikel 28 pro erteilte Unterrichtslektion bezahlt.
+
+14
+
+Lehrpersonal – R
+
 Art. 46
+
+415.0.11
+
 Stellvertretungen von drei Monaten und mehr
+
 Stellvertretungen von drei Monaten und mehr werden im Monatslohn
 bezahlt. Um dem Ferienanspruch und der unterrichtsfreien Zeit Rechnung
 zu tragen, wird der Lohn für eine Dauer von 9,6 Tagen pro geleistete
@@ -782,28 +850,19 @@ Unterrichtswoche bezahlt.
 Gehälter von Personen ohne entsprechendes Diplom
 Art. 47
 Personen in Ausbildung
-1 Die Anstellungsbehörde kann Personen in Ausbildung für ein
-Teilpensum beschäftigen.
+1 Die Anstellungsbehörde kann Personen in Ausbildung für ein Teilpensum
+beschäftigen.
 2 Die oder der Studierende muss an einer Universität oder einer
 Pädagogischen Hochschule eingeschrieben sein, und das Pensum beträgt
 weniger als 50 %.
-
-15
-
-Lehrpersonal – R
-
-415.0.11
-
-3
-
-Der Vertrag wird für ein Jahr ausgestellt, mit der Möglichkeit einer
+3 Der Vertrag wird für ein Jahr ausgestellt, mit der Möglichkeit einer
 höchstens zweimaligen Verlängerung um ein Jahr. In diesem Fall wird
 keine Gehaltsstufenerhöhung gewährt.
 4 Die Einstufung erfolgt sechs Gehaltsklassen unter der Funktion der
 zugeordneten Lohnklasse. Hat die Person die gesamte wissenschaftliche
-Ausbildung für die zu unterrichtende Schulstufe abgeschlossen, so wird
-das Gehalt drei Lohnklassen unter der Lohnklasse der entsprechenden
-Funktion festgesetzt.
+Ausbildung für die zu unterrichtende Schulstufe abgeschlossen, so wird das
+Gehalt drei Lohnklassen unter der Lohnklasse der entsprechenden Funktion
+festgesetzt.
 Art. 48
 
 Lehrpersonen mit einem Lehrdiplom für eine andere
@@ -820,36 +879,39 @@ einer tieferen Schulstufe, so entspricht ihr Gehalt bei gleicher Gehaltsstufe
 der Funktionsklasse der neuen Unterrichtsstufe.
 4 Nach einer von der die Anstellungsbehörde verlangten Zusatzausbildung
 kann die Lehrperson eine Unterrichtsbewilligung erhalten. Diese
-Bewilligung kann der Person denselben Gehaltsanspruch geben wie dem
-diplomierten Lehrpersonal.
-10. KAPITEL
-Schlussbestimmungen
-Art. 49
-Übergangsbestimmungen
-Das Reglement vom 20. August 1991 betreffend die besonderen
-Bestimmungen über das Dienstverhältnis des Lehrpersonals, das der
-Direktion für Erziehung, Kultur und Sport untersteht, wird für die
-Berufsberaterinnen und Berufsberater bis zum Inkrafttreten eines
-besonderen Reglements für diese Personen weiterhin angewendet.
-Art. 50
-Aufhebung
-Das Reglement vom 20. August 1991 über die besonderen Bestimmungen
-betreffend die besonderen Bestimmungen über das Dienstverhältnis des
-16
+
+15
 
 Lehrpersonal – R
 
 415.0.11
 
-Lehrpersonals, das der Direktion für Erziehung, Kultur und Sport
-untersteht (SGF 415.0.11), wird aufgehoben.
+Bewilligung kann der Person denselben Gehaltsanspruch geben wie dem
+diplomierten Lehrpersonal.
+10. KAPITEL
+Schlussbestimmungen
+Art. 49
+
+Übergangsbestimmungen
+
+…
+Art. 50
+Aufhebung
+Das Reglement vom 20. August 1991 über die besonderen Bestimmungen
+betreffend die besonderen Bestimmungen über das Dienstverhältnis des
+Lehrpersonals, das der Direktion für Erziehung, Kultur und Sport untersteht
+(SGF 415.0.11), wird aufgehoben.
 Art. 51
+
 Änderung bisherigen Rechts
+
 Das Reglement vom 27. Juni 1995 über den Mittelschulunterricht (SGF
 412.0.11) wird wie folgt geändert:
 …
 Art. 52
+
 Inkrafttreten
+
 Dieses Reglement tritt am 1. September 2004 in Kraft.
 
-17
+16
