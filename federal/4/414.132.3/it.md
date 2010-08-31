@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordinanza del 14 giugno 2004 sulla formazione che porta al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla formazione al PFL)"
 lang: "it"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20090901-it-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20100901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ presso il Politecnico federale di Losanna
 414.132.3
 
 (Ordinanza sulla formazione al PFL)
-del 14 giugno 2004 (Stato 1° gennaio 2009)
+del 14 giugno 2004 (Stato 1° settembre 2010)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 visto l’articolo 3 capoverso 1 lettera b dell’ordinanza del 13 novembre 20031
@@ -319,7 +319,7 @@ Allegato I11
 Titoli e designazioni professionali
 Bachelor e master
 
-Sezione / Campo
+Sezione/Campo
 
 Designazione professionale
 del titolare del master
@@ -345,7 +345,7 @@ Ingegnere ambientale
 (ing. amb. dipl. PF)
 
 Bachelor of Science BSc
-Master of Science MSc
+Master* of Science MSc
 
 Ingegneria meccanica
 Mechanical Engineering
@@ -362,11 +362,8 @@ Microengineering
 Ingegnere in microtecnica
 (ing. microtecn. dipl. PF)
 
-Bachelor of Science BSc
-Master of Science MSc
-
-Ingegneria elettrica e
-elettronica
+Bachelor of Science BSc Ingegneria elettrica e
+Master** of Science MSc elettronica
 Electrical and Electronic
 Engineering
 
@@ -382,40 +379,49 @@ Communication Systems comunicazione
 
 Bachelor of Science BSc
 Master of Science MSc
+Master* of Science MSc
 
 Fisica
 Physics
+Ingegneria fisica
+Applied Physics
 
-Master** of Science MSc Ingegneria nucleare
-EPF Lausanne – ETH
-Nuclear Engineering
-Zürich
-Bachelor of Science BSc
-
-Master of Science MSc
-
-11
-
-6
-
-Fisico (fis. dipl. PF) o a scelta
-del titolare ingegnere fisico
+Fisico (fis. dipl. PF)
+Ingegnere fisico
 (ing. fis. dipl. PF)
+
+Master* of Science MSc
+EPF Lausanne –
+ETH Zürich***
+
+Ingegneria nucleare
+Nuclear Engineering
+
 Ingegnere nucleare
 (ing. nucl. dipl. PF)
+
+Bachelor of Science BSc
 
 Chimica e ingegneria
 chimica
 Chemistry and Chemical
 Engineering
-Chimico (chim. dipl. PF)
+
+Master of Science MSc
+
 Chimica molecolare e
+Chimico
 biologica
+(chim. dipl. PF)
 Molecular and Biological
 Chemistry
 
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° gen. 2009 (RU 2008 3729).
+11
+
+6
+
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 3 mag. 2010, in vigore dal
+1° set. 2010 (RU 2010 3313).
 
 414.132.3
 
@@ -423,9 +429,9 @@ O sulla formazione al PFL
 
 Bachelor e master
 
-Sezione / Campo
+Sezione/Campo
 
-Master of Science MSc
+Master* of Science MSc
 
 Ingegneria chimica e
 Ingegnere chimico
@@ -448,13 +454,24 @@ del titolare del master
 
 Matematico (mat. dipl. PF)
 
-Master of Science MSc
+Master* of Science MSc
 
 Ingegneria matematica
-Mathematical Sciences
+Applied Mathematics
 
 Ingegnere matematico
 (ing. mat. dipl. PF)
+
+Master* of Science MSc
+
+Scienze e ingegneria
+computazionali
+Computational Science
+and Ingeneering
+
+Ingegnere in scienze
+computazionali (ing. sc.
+comput. dipl. PF)
 
 Bachelor of Science BSc
 Master of Science MSc
@@ -501,15 +518,11 @@ dipl. PF)
 
 Master* of Science MSc
 
-Bioingegneria e
-biotecnologia
-Bioengineering and
-Biotechnology
+Bioingegneria
+Bioengineering
 
-Ingegnere in bioingegneria e
-biotecnologia
-(ing. bioing. e biotecn.
-dipl. PF)
+Ingegnere in bioingegneria
+(ing. bioing. dipl. PF)
 
 Master* of Science MSc
 
@@ -519,17 +532,24 @@ Financial Engineering
 Ingegnere finanziario
 (ing. fin. dipl. PF)
 
-Master*** of Science MSc Gestione della tecnologia Ingegnere in gestione della
+Master* of Science MSc
+
+Gestione della tecnologia Ingegnere in gestione della
 tecnologia e imprenditoria
 e imprenditoria
 (ing. gest. tecn. imp. dipl. PF)
 Management of
 Technology and
 Entrepreneurship
+
 *
-per il master sono richiesti 120 crediti ECTS (per il ciclo master 90 crediti)
-** titolo conferito in comune con il PFZ
-*** master riservato ai titolari di un MSc
+**
+
+Per il master sono richiesti 120 crediti ECTS (per il ciclo master 90 crediti)
+Master che offre anche un percorso di formazione specialistica in micro e nanotecnologie
+per sistemi integrati, di 120 crediti, che si conclude con un Master of Science in ingegneria
+elettrica ed elettronica conferito in comune con altre due istituzioni universitarie
+*** Titolo conferito in comune con il PFZ
 
 7
 
@@ -542,40 +562,10 @@ Allegato II
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-
-1. Ordinanza dell’8 maggio 199512 sull’ammissione al Politecnico
-federale di Losanna
-Sostituzione di un’espressione
-Negli articoli 9 capoversi 1, 3 e 4, 10 capoverso 2, 16 capoverso 2 e 26 capoverso 1
-l’espressione «vicepresidente della formazione» è sostituita con «…».
-
-2. Ordinanza del 26 gennaio 199813 sul dottorato conferito
-dal Politecnico federale di Losanna
-Sostituzione di espressioni
-Nell’articolo 4 capoverso 1 lettera a l’espressione «diploma» è sostituita con «…».
-Nell’articolo 4 capoverso 1 lettera c l’espressione «diploma PFL» è sostituita con
-«…».
-Nell’articolo 6 capoverso 1 l’espressione «diploma PF» è sostituita con «…».
-Negli articoli 1 capoverso 2, 5 capoverso 2, 6 capoversi 2, 3 e 4, 8 capoverso 2, 10
-capoversi 1 e 2, 12 capoverso 1, 13 capoverso 2, 15 capoverso 4, 16 capoverso 1, 17
-e 18 capoverso 3 l’espressione «vicepresidente dell’insegnamento» è sostituito con
-«…».
-Nell’articolo 14 il termine «vicepresidente e direttore della formazione» è sostituito
-con «…».
-
-3. Ordinanza del 13 dicembre 199914 sulla postformazione
-presso il Politecnico federale di Losanna
-Sostituzione di un’espressione
-Nell’articolo 4 capoversi 1 e 2 l’espressione «vicepresidente dell’insegnamento» è
-sostituita con «…».
-Nell’articolo 7 capoverso 1 l’espressione «diploma PF» è sostituita con «…».
+…12
 
 12
-13
-14
 
 8
 
-RS 414.110.422.3. La modifica qui appresso é inserita nell’O menzionata.
-RS 414.133.2. Le modifiche qui appresso sono inserite nell’O menzionata.
-[RU 2001 1499, 2002 2764, 2004 4335 all. II n. 3]
+Le modifiche possono essere consultate alla RU 2004 4335.

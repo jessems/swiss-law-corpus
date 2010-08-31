@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Verordnung der ETH Lausanne vom 14. Juni 2004 über das Bachelor- und das Masterstudium (Ausbildungsverordnung ETHL)"
 lang: "de"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20090901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20090901-de-pdf-a.pdf"
+version: "2010-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20100901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20100901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der ETH Lausanne
 414.132.3
 
 (Ausbildungsverordnung ETHL)
-vom 14. Juni 2004 (Stand am 1. Januar 2009)
+vom 14. Juni 2004 (Stand am 1. September 2010)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne (ETHL),
 gestützt auf Artikel 3 Absatz 1 Buchstabe b der ETHZ-ETHL-Verordnung vom
@@ -53,12 +53,7 @@ b.
 
 Master.
 
-2 Die Urkunde trägt das Siegel der ETHL und den Namen des Inhabers oder der
-
-Inhaberin. Sie ist unterschrieben vom Präsidenten oder von der Präsidentin der
-ETHL, vom Vizepräsidenten oder von der Vizepräsidentin für akademische Angelegenheiten und vom Vorsteher oder der Vorsteherin der Sektion. Sie wird ergänzt
-durch das «Diploma Supplement», das Auskunft gibt über Stufe, Einbettung, Inhalt
-und Status des erfolgreich absolvierten Studiengangs. Die Urkunde nennt das FachAS 2004 4335
+AS 2004 4335
 1
 SR 414.110.37
 2
@@ -73,7 +68,12 @@ Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 12. Juni 2006, in Kraft 
 
 Hochschule
 
-gebiet und – für den Master – die Berufsbezeichnung des Inhabers oder der Inhaberin sowie gegebenenfalls die besondere thematischen Ausrichtung.
+2 Die Urkunde trägt das Siegel der ETHL und den Namen des Inhabers oder der
+
+Inhaberin. Sie ist unterschrieben vom Präsidenten oder von der Präsidentin der
+ETHL, vom Vizepräsidenten oder von der Vizepräsidentin für akademische Angelegenheiten und vom Vorsteher oder der Vorsteherin der Sektion. Sie wird ergänzt
+durch das «Diploma Supplement», das Auskunft gibt über Stufe, Einbettung, Inhalt
+und Status des erfolgreich absolvierten Studiengangs. Die Urkunde nennt das Fachgebiet und – für den Master – die Berufsbezeichnung des Inhabers oder der Inhaberin sowie gegebenenfalls die besondere thematischen Ausrichtung.
 3 Der Bachelortitel soll die Zulassung zum Masterstudium an einer anderen Hochschule erleichtern. Er wird Studierenden verliehen, die sich vor dem Masterabschluss an der ETHL exmatrikulieren.
 4 Inhaberinnen und Inhaber eines ETHL-Diploms (Art. 15 Abs. 1) sind befugt, sich
 Inhaberin oder Inhaber eines Masters der ETHL zu nennen (Anhang I).
@@ -113,10 +113,6 @@ Erforderliche Anzahl ECTS-Kreditpunkte
 1 Das Bachelorstudium hat erfolgreich durchlaufen, wer die 180 ECTS-Kreditpunkte
 
 gemäss der Studienkontrollverordnung ETHL vom 14. Juni 20045 und den Vollzugsreglementen nach Artikel 6 Absatz 1 besagter Verordnung erworben hat.
-2 Das Masterstudium hat erfolgreich durchlaufen, wer, entsprechend der Studien-
-
-kontrollverordnung ETHL vom 14. Juni 2004 und den Vollzugsreglementen,
-zusätzlich zum Bachelor 60 ECTS-Kreditpunkte beziehungsweise 90 ECTS-Kreditpunkte in den Sektionen, welche dies gemäss Anhang I verlangen, erworben sowie
 
 4
 5
@@ -130,7 +126,12 @@ Ausbildungsverordnung ETHL
 
 414.132.3
 
-die Masterarbeit, für die 30 Kreditpunkte vergeben werden, erfolgreich abgeschlossen hat.6
+2 Das Masterstudium hat erfolgreich durchlaufen, wer, entsprechend der Studien-
+
+kontrollverordnung ETHL vom 14. Juni 2004 und den Vollzugsreglementen, zusätzlich zum Bachelor 60 ECTS-Kreditpunkte beziehungsweise 90 ECTS-Kreditpunkte
+in den Sektionen, welche dies gemäss Anhang I verlangen, erworben sowie die
+Masterarbeit, für die 30 Kreditpunkte vergeben werden, erfolgreich abgeschlossen
+hat.6
 
 2. Abschnitt: Bachelor
 Art. 6
@@ -177,16 +178,12 @@ Sozialwissenschaften.
 
 den. Der erfolgreiche Abschluss der Bachelorstufe ist die Voraussetzung für die
 Zulassung zum Masterprogramm. Artikel 31 Absatz 1 der Studienkontrollverordnung ETHL vom 14. Juni 20047 bleibt vorbehalten.8
-
 6
 7
-8
 
 Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 12. Juni 2006, in Kraft seit
 23. Okt. 2006 (AS 2006 3307).
 SR 414.132.2
-Dritter Satz eingefügt durch Ziff. III der V der ETHL-Schulleitung vom 2. Juni 2008,
-in Kraft seit 1. Sept. 2008 (AS 2008 3721).
 
 3
 
@@ -240,8 +237,8 @@ Masterarbeit
 1 Wer die Masterarbeit erfolgreich abschliesst, erwirbt 30 ECTS-Kreditpunkte.
 2 Die bestandene Masterstufe ist Voraussetzung für die Inangriffnahme der Master-
 
-arbeit. Artikel 31 Absatz 3 der Studienkontrollverordnung ETHL vom 14. Juni
-20049 bleibt vorbehalten.10
+arbeit. Artikel 31 Absatz 3 der Studienkontrollverordnung ETHL vom 14. Juni 20049
+bleibt vorbehalten.10
 
 4. Abschnitt: Studiendauer
 Art. 12
@@ -252,12 +249,14 @@ Auflagen betreffend die Studiendauer
 
 Studienabschnitte festgesetzten Fristen zu erwerben. Eine Unterbrechung des Studiums zwischen der Grund und der Bachelorstufe sowie zwischen der Masterstufe und
 der Masterarbeit ist nicht zulässig.
-
+8
 9
 10
 
 4
 
+Dritter Satz eingefügt durch Ziff. III der V der ETHL-Schulleitung vom 2. Juni 2008,
+in Kraft seit 1. Sept. 2008 (AS 2008 3721).
 SR 414.132.2
 Fassung gemäss Ziff. III der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
 1. Sept. 2008 (AS 2008 3721).
@@ -323,7 +322,7 @@ Anhang I11
 Titel und Berufsbezeichnungen
 Bachelor und Master
 
-Sektionen / Lehrgebieten
+Sektionen/Lehrgebiete
 
 Den Master begleitende
 Berufsbezeichnung
@@ -348,7 +347,7 @@ Umweltingenieur/in
 (Dipl. Umwelt-Ing. ETH)
 
 Bachelor of Science BSc
-Master of Science MSc
+Master* of Science MSc
 
 Maschineningenieurwesen Maschineningenieur/in
 Mechanical Engineering
@@ -360,16 +359,12 @@ Master of Science MSc
 Mikrotechnik
 Microengineering
 
-Mikrotechnikingenieur/in
-(Dipl. Mikrotech.-Ing. ETH)
-
-Bachelor of Science BSc
-Master of Science MSc
-
-Elektrotechnik
-Electrical and Electronic
+Bachelor of Science BSc Elektrotechnik
+Master** of Science MSc Electrical and Electronic
 Engineering
 
+Mikrotechnikingenieur/in
+(Dipl. Mikrotech.-Ing. ETH)
 Elektroingenieur/in
 (Dipl. El.-Ing. ETH)
 
@@ -383,19 +378,24 @@ Kommunikationssystemingenieur/in (Dipl. Kom.Syst.-Ing. ETH)
 
 Bachelor of Science BSc
 Master of Science MSc
+Master* of Science MSc
 
 Physik
 Physics
+Physik-Wissenschaften
+Applied Physics
 
-Wahlweise: Physiker/in
-(Dipl. Phys. ETH) oder
+Physiker/in
+(Dipl. Phys. ETH)
 Physikingenieur/in
 (Dipl. Phys.-Ing. ETH)
 
-Master** of Science MSc Kerntechnik
+Master* of Science MSc
+EPF Lausanne –
+ETH Zürich***
+
+Kerntechnik
 Nuclear Engineering
-EPF Lausanne –ETH
-Zürich
 
 Kerntechnikingenieur/in
 (Dipl. Kerntech.-Ing. ETH)
@@ -407,6 +407,24 @@ Chemieingenieurwesen
 Chemistry and Chemical
 Engineering
 
+11
+
+6
+
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 3. Mai 2010, in Kraft seit
+1. Sept. 2010 (AS 2010 3313).
+
+414.132.3
+
+Ausbildungsverordnung ETHL
+
+Bachelor und Master
+
+Sektionen/Lehrgebiete
+
+Den Master begleitende
+Berufsbezeichnung
+
 Master of Science MSc
 
 Molekulare und
@@ -415,54 +433,43 @@ Molecular and Biological
 Chemistry
 
 Chemiker/in
-
-Chemie- und
-
-Chemieingenieur/in
-
-Master of Science MSc
-11
-
-6
-
 (Dipl. Chem. ETH)
 
-Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
-1. Jan. 2009 (AS 2008 3729).
+Master* of Science MSc
 
-414.132.3
-
-Ausbildungsverordnung ETHL
-
-Bachelor und Master
-
-Sektionen / Lehrgebieten
-
-Den Master begleitende
-Berufsbezeichnung
-
+Chemie- und
+Chemieingenieur/in
 Biochemie-Ingenieurwesen (Dipl. Chem.-Ing. ETH)
 Chemical and Biochemical
 Engineering
+
 Bachelor of Science BSc
-Master of Science MSc
 
 Mathematik
 Mathematics
 Mathematik
 Mathematics
 
-Mathematiker
+Mathematiker/in
 (Dipl. Math. ETH)
 
-Master of Science MSc
+Master* of Science MSc
 
 Mathematische
 Wissenschaften
-Mathematical Sciences
+Applied Mathematics
 
 Mathematikingenieur/in
 (Dipl. Math.-Ing. ETH)
+
+Master* of Science MSc
+
+Rechnergestützte
+Wissenschaften
+
+Ingenieur/in in rechnergestützten Wissenschaften
+(Dipl. Rechnerwiss.-Ing
+ETH)
 
 Bachelor of Science BSc
 Master of Science MSc
@@ -505,13 +512,11 @@ Ingenieur/in in Lebenswissenschaften und Technologie
 
 Master* of Science MSc
 
-Bioingenieurwesen und
-Biotechnologie
-Bioengineering and
-Biotechnology
+Bioingenieurwesen
+Bioengineering
 
-Ingenieur/in Bioingenieurwesen und Biotechnologie
-(Dipl. Bioing. & Biotech.Ing. ETH)
+Ingenieur/in Bioingenieurwesen
+(Dipl. Bio.-Ing. ETH)
 
 Master* of Science MSc
 
@@ -522,8 +527,23 @@ Ingenieur/in im Bereich
 Finanzen (Dipl. Finanz-Ing.
 ETH)
 
-Master*** of Science
-MSc
+Master of Science MSc
+
+7
+
+414.132.3
+
+Hochschule
+
+Bachelor und Master
+
+Sektionen/Lehrgebiete
+
+Den Master begleitende
+Berufsbezeichnung
+
+Master* of
+Science MSc
 
 Technologiemanagement
 und Unternehmensführung
@@ -538,52 +558,34 @@ und Unternehmensführung
 ETH)
 
 *
-Master zu 120 ECTS-Kreditpunkten (Masterstufe im Umfang von 90 Kreditpunkten).
-** Dieser Master wird zusammen mit der ETHZ verliehen
-*** Dieser Master steht nur Inhaber/innen eines MSc offen
+**
 
-7
+Master zu 120 ECTS-Kreditpunkten (Masterstufe im Umfang von 90 Kreditpunkten).
+Masterstudiengang, der auch eine Fachausbildung «Mikro- und Nanotechnologie in
+integrierten Systemen» beinhaltet. Der Studiengang mit 120 ECTS-Punkten führt zum
+Master of Science in Elektrotechnik und wird gemeinsam mit zwei anderen universitären
+Institutionen vergeben.
+*** Dieser Master wird gemeinsam mit der ETHZ verliehen.
+
+8
+
+Ausbildungsverordnung ETHL
 
 414.132.3
-
-Hochschule
-
 Anhang II
 (Art. 14)
 
 Änderung bisherigen Rechts
-Die nachstehenden Verordnungen werden wie folgt geändert:
-
-1. Verordnung vom 8. Mai 199512 über die Zulassung
-zur Eidgenössischen Technischen Hochschule Lausanne
-In Artikel 9 Absätze 1, 3 und 4, Artikel 10 Absatz 2, Artikel 16 Absatz 2 und Artikel
-26 Absatz 1 wird der Ausdruck «Vizepräsident bzw. Vizepräsidentin für Lehre»
-durch «…» ersetzt.
-
-2. Verordnung vom 26. Januar 199813 über das Doktorat
-an der Eidgenössischen Technischen Hochschule Lausanne
-In Artikel 4 Absatz 1 Buchstabe a wird der Ausdruck «Diplom» durch «…» ersetzt.
-In Artikel 4 Absatz 1 Buchstabe c wird der Ausdruck «ETH-Diplom» durch «…»
-ersetzt.
-In Artikel 6 Absatz 1 wird der Ausdruck «ETH-Diplom» durch «…» ersetzt.
-In Artikel 1 Absatz 2, Artikel 5 Absatz 2, Artikel 6 Absätze 2, 3 und 4, Artikel 8
-Absatz 2, Artikel 10 Absätze 1 und 2, Artikel 12 Absatz 1, Artikel 13 Absatz 2, Artikel 14, Artikel 15 Absatz 4, Artikel 16 Absatz 1, Artikel 17 und Artikel 18 Absatz 3
-wird der Ausdruck «Vizepräsident bzw. Vizepräsidentin für Lehre» durch «…»
-ersetzt.
-
-3. Verordnung vom 13. Dezember 199914 über die
-Nachdiplomausbildung an der Eidgenössischen Technischen
-Hochschule Lausanne
-In Artikel 7 Absatz 1 wird der Ausdruck «ETH-Diplom» durch «…» ersetzt.
-In Artikel 4 Absätze 1 und 2 wird der Ausdruck «Vizepräsident oder Vizepräsidentin
-für den Bereich Lehre» durch «…» ersetzt.
+…12
 
 12
-13
-14
 
-8
+Die Änderungen können unter AS 2004 4335 konsultiert werden.
 
-SR 414.110.422.3. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 414.133.2. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-[AS 2001 1499, 2002 2764, 2004 4335 Anhang II Ziff. 3. AS 2005 4229 Art. 19 Ziff. 1]
+9
+
+414.132.3
+
+10
+
+Hochschule
