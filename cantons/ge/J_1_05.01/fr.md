@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174495/fr"
+version: "2010-09-01"
+source: "https://www.lexfind.ch/tolv/174496/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -120,7 +120,8 @@ réservées pour le surplus.
 Art. 15 Autorisation d'exploiter
 1 Une fois l'aménagement terminé, la demande d'autorisation d'exploiter une entreprise industrielle ou assimilée doit être adressée à l'office.
 2 Celui-ci requiert le préavis du secrétariat d'Etat à l'économie et, si nécessaire, celui de la CNA.
-3 L'autorisation d'exploiter est délivrée par l'office. Elle réserve les dispositions de la loi sur les constructions et de son règlement d'application relatives au permis d'occuper.
+3 L'autorisation d'exploiter est délivrée par l'office. Elle réserve les dispositions de la loi sur les constructions et les installations diverses, du 14 avril 1988, et de son règlement
+d'application relatives à l’attestation de conformité, respectivement au permis d’occuper ou d’utiliser. (12)
 
 Section 3 Durée du travail et du repos
 Art. 16 Autorisations et dérogations
@@ -180,8 +181,8 @@ b) le Bureau suisse de prévention des accidents (bpa);
 c) la fondation Agri-Sécurité Suisse (agriss);
 d) la Société Suisse de l'Industrie du Gaz et des Eaux (SSIGE);
 e) l'Association suisse pour la technique du soudage (ASS);
-f) l'Association suisse d'inspection technique (ASIT);
 
+f) l'Association suisse d'inspection technique (ASIT);
 g) l'Organe de contrôle du Concordat intercantonal pour téléphériques et skilifts (IKSS).
 [Art. 23, 24, 25] (8)
 Art. 26 Règlements d'entreprise
@@ -266,8 +267,8 @@ e) faire procéder, par sondage, aux prises d'échantillons afin de tester les m
 2 L'office peut déléguer ces tâches à des tiers, conformément à l'article 43 de la loi sur la protection de l'environnement, du 7 octobre 1983.
 
 Chapitre IIIA(8) Main-d'œuvre étrangère
-Art. 35A(8) Décisions rendues par l'office
 
+Art. 35A(8) Décisions rendues par l'office
 L'office rend les décisions qui relèvent de sa compétence en application :
 a) de la loi fédérale sur les étrangers, du 16 décembre 2005, de l'ordonnance relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24 octobre 2007, et de
 leurs textes cantonaux d'application;
@@ -437,8 +438,8 @@ b) fournir des informations aux particuliers et à l'administration, dans les li
 c) mettre à jour le registre fédéral des entreprises et établissements;
 d) servir de base à des travaux statistiques.
 Art. 59 Contenu
-Chaque entreprise ou entité fait l'objet d'un enregistrement contenant les données suivantes :
 
+Chaque entreprise ou entité fait l'objet d'un enregistrement contenant les données suivantes :
 a) numéro d'identification;
 b) nom, raison sociale ou enseigne;
 c) adresse topographique;
@@ -824,10 +825,12 @@ Entrée en vigueur
 11.11.2008
 22.07.2009
 18.05.2010
+28.07.2010
 
 11.11.2008
 30.07.2009
 18.05.2010
+01.09.2010
 
 Modifications :
 1. n.t. : 38/1a, 39
@@ -843,3 +846,4 @@ a. : 23, 24, 25, 67/4
 9. n.t. : rectification selon 7C/1, B 2 05 (14/1a, 70/2)
 10. n.t. : 14/1a phr. 2
 11. n.t. : rectification selon 7C/1, B 2 05 (6/c, 14/2, 32/3, 52/b)
+12. n.t. : 15/3 phr. 2
