@@ -4,8 +4,8 @@ sr: "0.631.250.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/647_647_647"
 title: "Zollabkommen vom 2. Dezember 1972 über Behälter von 1972 (mit Anlagen und Unterzeichnungsprotokoll)"
 lang: "de"
-version: "2008-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20080720/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20080720-de-pdf-a.pdf"
+version: "2010-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20100902/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20100902-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 17. März 19762
 Schweizerische Ratifikationsurkunde hinterlegt am 12. Oktober 1976
 In Kraft getreten für die Schweiz am 12. April 1977
 
-(Stand am 20. Juli 2008)
+(Stand am 2. September 2010)
 
 Präambel
 Die Vertragsparteien,
@@ -46,8 +46,7 @@ c)
 
 «Behälter» ein Transportgefäss (Möbeltransportbehälter, abnehmbarer Tank
 oder anderes ähnliches Gefäss), das
-i) einen zur Aufnahme von Waren bestimmten ganz oder teilweise
-geschlossenen Hohlkörper darstellt;
+i) einen zur Aufnahme von Waren bestimmten ganz oder teilweise geschlossenen Hohlkörper darstellt;
 ii) von dauerhafter Beschaffenheit und daher genügend widerstandsfähig
 ist, um wiederholt verwendet werden zu können;
 iii) besonders dafür gebaut ist, um die Beförderung von Waren durch einen
@@ -71,8 +70,7 @@ der Umladung von einem Verkehrsträger auf einen anderen;
 v) so gebaut ist, dass es leicht beladen und entladen werden kann, und
 vi) einen Rauminhalt von mindestens einem Kubikmeter hat.
 Der Begriff «Behälter» schliesst das Zubehör und die Ausrüstung des Behälters je nach seiner Art ein, sofern Zubehör und Ausrüstung mit dem Behälter
-zusammen befördert werden. Der Begriff «Behälter» schliesst weder Fahrzeuge noch deren Zubehör oder Ersatzteile noch Umschliessungen ein.
-Abnehmbare Karosserien gelten als Behälter.3
+zusammen befördert werden. Der Begriff «Behälter» schliesst weder Fahrzeuge noch deren Zubehör oder Ersatzteile noch Umschliessungen ein. Abnehmbare Karosserien gelten als Behälter.3
 d)
 
 «Binnenverkehr» die Beförderung von Waren, die innerhalb des Hoheitsgebietes eines Staates eingeladen werden, um auch innerhalb des Hoheitsgebietes dieses Staates wieder ausgeladen zu werden.
@@ -217,8 +215,7 @@ Verfahren der internationalen Beförderung unter Zollverschluss anerkannt.
 4. Jede Vertragspartei behält sich das Recht vor, die Zulassung von Behältern, die
 den Vorschriften der Anlage 4 nicht entsprechen, nicht als gültig anzuerkennen. Die
 Vertragsparteien werden jedoch eine Verzögerung der Beförderung vermeiden,
-wenn die festgestellten Mängel unbedeutend sind und keine Schmuggelgefahr
-besteht.
+wenn die festgestellten Mängel unbedeutend sind und keine Schmuggelgefahr besteht.
 5. Ein Behälter, dessen Zulassung nicht mehr anerkannt wird, darf erst dann wieder
 zur Warenbeförderung unter Zollverschluss verwendet werden, wenn sein Zustand,
 der seine Zulassung gerechtfertigt hatte, wiederhergestellt oder der Behälter erneut
@@ -349,11 +346,11 @@ festgesetzten späteren Tage in Kraft.
 Nationen die Einberufung einer Konferenz zur Revision dieses Abkommens beantragen. Der Generalsekretär notifiziert den Antrag allen Vertragsparteien und beruft
 eine Revisionskonferenz ein, wenn ihm mindestens ein Drittel der Vertragsparteien
 binnen vier Monaten nach dem Tag dieser Notifikation ihre Zustimmung zu dem
-Antrag notifiziert. Der Generalsekretär beruft eine solche Konferenz auch auf
-Antrag des Verwaltungsausschusses ein. Der Verwaltungsausschuss stellt einen solchen Antrag, wenn er von der Mehrheit seiner anwesenden und abstimmenden
-Mitglieder gebilligt wird. Wird eine Konferenz nach diesem Absatz einberufen, so
-fordert der Generalsekretär der Vereinten Nationen alle in Artikel 18 bezeichneten
-Staaten zur Teilnahme auf.
+Antrag notifiziert. Der Generalsekretär beruft eine solche Konferenz auch auf Antrag des Verwaltungsausschusses ein. Der Verwaltungsausschuss stellt einen solchen
+Antrag, wenn er von der Mehrheit seiner anwesenden und abstimmenden Mitglieder
+gebilligt wird. Wird eine Konferenz nach diesem Absatz einberufen, so fordert der
+Generalsekretär der Vereinten Nationen alle in Artikel 18 bezeichneten Staaten zur
+Teilnahme auf.
 Art. 22
 
 Sonderverfahren zur Änderung der Anlagen 1, 4, 5 und 6
@@ -376,18 +373,15 @@ Behälter-Zollabkommen von 1972
 4. Der Generalsekretär der Vereinten Nationen übermittelt den Änderungsvorschlag
 den Vertragsparteien zur Annahme und den in Artikel 18 bezeichneten Staaten, die
 keine Vertragsparteien sind, zur Kenntnisnahme.
-5. Der Änderungsvorschlag gilt als angenommen, wenn nicht binnen zwölf Monaten nach dem Tag, an dem der Generalsekretär der Vereinten Nationen den Vertragsparteien den Änderungsvorschlag mitgeteilt hat, ein Fünftel der Vertragsparteien, mindestens aber fünf Vertragsparteien dem Generalsekretär der Vereinten
-Nationen
-notifiziert haben, dass sie gegen den Änderungsvorschlag Einspruch erheben. Ein
-Änderungsvorschlag, der nicht angenommen wird, bleibt ohne jede Wirkung.
+5. Der Änderungsvorschlag gilt als angenommen, wenn nicht binnen zwölf Monaten nach dem Tag, an dem der Generalsekretär der Vereinten Nationen den Vertragsparteien den Änderungsvorschlag mitgeteilt hat, ein Fünftel der Vertragsparteien, mindestens aber fünf Vertragsparteien dem Generalsekretär der Vereinten Nationen notifiziert haben, dass sie gegen den Änderungsvorschlag Einspruch erheben.
+Ein Änderungsvorschlag, der nicht angenommen wird, bleibt ohne jede Wirkung.
 6. Wird die Änderung angenommen, so tritt sie für alle Vertragsparteien, die keinen
 Einspruch erhoben haben, drei Monate nach Ablauf der in Absatz 5 genannten Frist
 von zwölf Monaten oder an einem vom Ausschuss im Zeitpunkt der Annahme der
 Änderung festgesetzten späteren Tage in Kraft. Im Zeitpunkt der Annahme einer
 Änderung kann der Ausschuss ferner bestimmen, dass die bisherigen Anlagen während einer Übergangszeit ganz oder teilweise neben der Änderung in Kraft bleiben.
 7. Der Generalsekretär der Vereinten Nationen notifiziert den Vertragsparteien den
-Tag des Inkrafttretens der Änderung und unterrichtet davon die in Artikel 18
-bezeichneten Staaten, die keine Vertragsparteien sind.
+Tag des Inkrafttretens der Änderung und unterrichtet davon die in Artikel 18 bezeichneten Staaten, die keine Vertragsparteien sind.
 Art. 23
 
 Kündigung
@@ -417,6 +411,7 @@ Schiedsgerichtsvorsitzenden zu ernennen.
 2. Die Entscheidung des nach Absatz 1 gebildeten Schiedsgerichts ist für die an der
 Streitigkeit beteiligten Parteien bindend.
 3. Das Schiedsgericht beschliesst seine eigene Geschäftsordnung.
+
 9
 
 0.631.250.112
@@ -575,8 +570,7 @@ abhängig zu machen:
 
 a)
 
-Der Beförderungsweg bringt den Behälter so unmittelbar, wie es billigerweise erwartet werden kann, an den Ort oder näher an den Ort, an dem der
-Behälter mit Ausfuhrwaren beladen oder leer wiederausgeführt werden soll;
+Der Beförderungsweg bringt den Behälter so unmittelbar, wie es billigerweise erwartet werden kann, an den Ort oder näher an den Ort, an dem der Behälter mit Ausfuhrwaren beladen oder leer wiederausgeführt werden soll;
 
 b)
 
@@ -628,24 +622,20 @@ a)
 
 Die Bestandteile des Behälters (Wände, Boden, Türen, Dach, Pfosten, Rahmen, Querträger usw.) müssen entweder durch Vorrichtungen, die von aussen nicht entfernt und wieder angebracht werden können, ohne sichtbare
 Spuren zu hinterlassen, oder durch eine Konstruktion zusammengefügt sein,
-die ohne Hinterlassung sichtbarer Spuren nicht verändert werden kann.
-Bestehen Wände, Boden, Türen und Dach aus verschiedenen Stücken, so
-müssen diese den gleichen Erfordernissen entsprechen und genügend widerstandsfähig sein.
+die ohne Hinterlassung sichtbarer Spuren nicht verändert werden kann. Bestehen Wände, Boden, Türen und Dach aus verschiedenen Stücken, so müssen diese den gleichen Erfordernissen entsprechen und genügend widerstandsfähig sein.
 
 b)
 
 Türen und alle anderen Abschlusseinrichtungen (einschliesslich Hähne,
 Mannlochdeckel, Flanschen usw.) müssen mit einer Vorrichtung versehen
 sein, an der ein Zollverschluss angebracht werden kann. Diese Vorrichtung
-muss so beschaffen sein, dass sie von aussen nicht entfernt und wieder angebracht werden kann, ohne sichtbare Spuren zu hinterlassen und die
-Abschlusseinrichtung nicht geöffnet werden kann, ohne den Zollverschluss
-zu verletzen. Dieser muss ausreichend geschützt sein. Schiebedächer sind
-zulässig.
+muss so beschaffen sein, dass sie von aussen nicht entfernt und wieder angebracht werden kann, ohne sichtbare Spuren zu hinterlassen und die Abschlusseinrichtung nicht geöffnet werden kann, ohne den Zollverschluss zu
+verletzen. Dieser muss ausreichend geschützt sein. Schiebedächer sind zulässig.
 
 Bereinigt gemäss der vom BR am 11. Aug. 1982 angenommenen Änd. (AS 1983 336),
-der vom BR am 13. März 1995 angenommenen Änd. (AS 1997 738) und der am 21. April
-2008 vom EFD genehmigten und am 20. Juli 2008 für die Schweiz in Kraft getretenen
-Änd. (AS 2008 4863).
+der vom BR am 13. März 1995 angenommenen Änd. (AS 1997 738) und der am
+21. April 2008 vom EFD genehmigten und am 20. Juli 2008 für die Schweiz in Kraft
+getretenen Änd. (AS 2008 4863).
 
 15
 
@@ -673,8 +663,7 @@ ii)
 
 wenn die Verkleidung die Wand nicht in ihrer ganzen Höhe bedeckt und
 wenn die Zwischenräume zwischen Verkleidung und Aussenwand nicht
-vollständig geschlossen sind, sowie in allen sonstigen Fällen, in denen konstruktionsbedingte Hohlräume entstehen, muss deren Zahl auf ein Mindestmass beschränkt sein; die Hohlräume müssen für die Zollkontrolle leicht
-zugänglich sein.
+vollständig geschlossen sind, sowie in allen sonstigen Fällen, in denen konstruktionsbedingte Hohlräume entstehen, muss deren Zahl auf ein Mindestmass beschränkt sein; die Hohlräume müssen für die Zollkontrolle leicht zugänglich sein.
 
 Art. 3
 
@@ -694,10 +683,10 @@ anwendbar sind. Ausserdem müssen diese Behälter den Bestimmungen dieses Artike
 Gewebe bestehen. Sie muss in gutem Zustand und so hergerichtet sein, dass nach
 Anlegen der Verschlussvorrichtung ein Zugang zur Ladung nicht möglich ist, ohne
 sichtbare Spuren zu hinterlassen.
-3. Ist die Schutzdecke aus mehreren Stücken zusammengesetzt, so müssen die Ränder der Stücke ineinandergefaltet und durch zwei mindestens 15 mm voneinander
+3. Ist die Schutzdecke aus mehreren Stücken zusammengesetzt, so müssen die Ränder der Stücke ineinander gefaltet und durch zwei mindestens 15 mm voneinander
 entfernte Nähte miteinander verbunden sein. Diese Nähte müssen entsprechend der
 diesen Vorschriften beigefügten Zeichnung 1 ausgeführt sein; wenn es jedoch bei
-gewissen Teilen der Schutzdecke (wie z.B bei Überfällen und verstärkten Ecken)
+gewissen Teilen der Schutzdecke (wie z. B. bei Überfällen und verstärkten Ecken)
 nicht möglich ist, die Stücke auf diese Weise zusammenzunähen, so genügt es, dass
 nur der Rand des oberen Teiles umgefaltet und entsprechend der diesen Vorschriften
 beigefügten Zeichnung 2 oder 2a angenäht ist. Die eine Naht, deren Faden sich in
@@ -718,7 +707,7 @@ Schweissverfahren zu überdecken. Das Kunststoffband und ein Streifen von mindes
 deutlich sichtbaren Narbung zu versehen. Das Verschweissen muss so ausgeführt
 sein, dass die Stücke nicht getrennt und danach wieder zusammengefügt werden
 können, ohne sichtbare Spuren zu hinterlassen.
-5. Ausbesserungen sind nach dem in der Zeichnung 4 dargestellten Verfahren auszuführen; die Ränder müssen ineinandergefaltet und durch zwei sichtbare, mindestens 15 mm voneinander entfernte Nähte miteinander verbunden sein; die Farbe des
+5. Ausbesserungen sind nach dem in der Zeichnung 4 dargestellten Verfahren auszuführen; die Ränder müssen ineinander gefaltet und durch zwei sichtbare, mindestens 15 mm voneinander entfernte Nähte miteinander verbunden sein; die Farbe des
 auf der Innenseite sichtbaren Fadens muss sich von der Farbe des auf der Aussenseite sichtbaren Fadens und von der Farbe der Schutzdecke unterscheiden; alle
 Nähte müssen mit der Maschine genäht sein. Wenn zur Ausbesserung einer Schutzdecke, die an den Rändern beschädigt ist, an den schadhaften Stellen Flicken eingesetzt werden müssen, so können die Nähte auch nach Absatz 3 entsprechend der
 Zeichnung 1 ausgeführt werden. Ausbesserungen von Schutzdecken aus kunststoffbeschichtetem Gewebe können auch nach dem in Absatz 4 beschriebenen Verfahren
@@ -746,8 +735,8 @@ hergestellt werden.
 
 c)
 
-Wenn ein Schutzdeckenverschlusssystem verwendet wird, so muss es in
-geschlossener Stellung die Schutzdecke fest mit der Aussenseite des Behälters verbinden (s. als Beispiel Zeichnung 6).
+Wenn ein Schutzdeckenverschlusssystem verwendet wird, so muss es in geschlossener Stellung die Schutzdecke fest mit der Aussenseite des Behälters
+verbinden (s. als Beispiel Zeichnung 6).
 17
 
 0.631.250.112
@@ -810,9 +799,8 @@ ebenfalls nicht erforderlich.
 b)
 
 Ein besonderes Schutzdeckenverschlusssystem, durch das die Ränder der
-Schutzdecken zusammengehalten werden, nachdem der Behälter geschlossen und mit einem Zollverschluss versehen ist. Das System ist mit einer Öffnung ausgestattet, durch die ein in Absatz 6 dieses Artikels angeführter
-Metallring gezogen und durch das in Absatz 9 dieses Artikels angeführte
-Seil gesichert werden kann (s. als Beispiel Zeichnung 8).
+Schutzdecken zusammengehalten werden, nachdem der Behälter geschlossen und mit einem Zollverschluss versehen ist. Das System ist mit einer Öffnung ausgestattet, durch die ein in Absatz 6 dieses Artikels angeführter Metallring gezogen und durch das in Absatz 9 dieses Artikels angeführte Seil
+gesichert werden kann (s. als Beispiel Zeichnung 8).
 
 12. Die Schutzdecke darf keinesfalls die Aufschrift nach Anlage 1 und die Zulassungstafel nach Anlage 5 verdecken.
 Art. 5
@@ -824,7 +812,7 @@ darauf anwendbar sind. Ausserdem müssen diese Behälter den Bestimmungen dieses
 Artikels entsprechen.
 2. Schiebeplanen, Boden, Türen und andere Bestandteile des Behälters müssen den
 Erfordernissen in Artikel 4, Absätze 6, 8, 9 und 11 oder denen in nachstehenden
-Buchstaben a)−f) entsprechen:
+Buchstaben a)f) entsprechen:
 a)
 
 Schiebeplane, Boden, Türen und alle weiteren Bestandteile des Behälters
@@ -838,18 +826,14 @@ des tatsächlichen Abstands zwischen den Spanngurten überdecken. Die
 Schutzdecke muss den festen Teil am Behälterboden um mindestens 50 mm
 überdecken. Die horizontale Öffnung zwischen der Schutzdecke und dem
 festen Teil des Behälters darf 10 mm, senkrecht an einer beliebigen Stelle
-der Längsachse des Behälters gemessen, nicht überschreiten, wenn der
-Behälter zollamtlich verschlossen ist.
+der Längsachse des Behälters gemessen, nicht überschreiten, wenn der Behälter zollamtlich verschlossen ist.
 
 c)
 
-Die Führung der Schiebeplane und andere bewegliche Teile müssen so
-zusammengefügt sein, dass zollamtlich verschlossene Türen und andere
-bewegliche Teile nicht ohne Hinterlassung sichtbarer Spuren von aussen
-geöffnet oder geschlossen werden können. Die Führung der Schiebeplane
-und andere bewegliche Teile müssen so zusammengefügt sein, dass der
-Zugang zum Behälter ohne Hinterlassung sichtbarer Spuren nicht möglich
-ist. Das System ist in Zeichnung 9 im Anhang zu diesen Bestimmungen dargestellt.
+Die Führung der Schiebeplane und andere bewegliche Teile müssen so zusammengefügt sein, dass zollamtlich verschlossene Türen und andere bewegliche Teile nicht ohne Hinterlassung sichtbarer Spuren von aussen geöffnet oder geschlossen werden können. Die Führung der Schiebeplane und
+andere bewegliche Teile müssen so zusammengefügt sein, dass der Zugang
+zum Behälter ohne Hinterlassung sichtbarer Spuren nicht möglich ist. Das
+System ist in Zeichnung 9 im Anhang zu diesen Bestimmungen dargestellt.
 
 d)
 
@@ -859,6 +843,7 @@ Abstand kann auch grösser sein, darf jedoch höchstens 300 mm auf jeder
 Seite des Holms betragen, wenn die Art der Konstruktion des Behälters und
 die Schutzdecke als solche jeden Zugang zum Behälter verhindern. Die in
 Buchstabe b) enthaltenen Bestimmungen müssen in jedem Fall erfüllt sein.
+
 19
 
 0.631.250.112
@@ -873,9 +858,8 @@ Der Abstand zwischen den Spanngurten darf höchstens 600 mm betragen.
 
 f)
 
-Die Befestigungsmittel zur Befestigung der Schutzdecke an den festen
-Bestandteilen des Behälters müssen den Erfordernissen in Artikel 4,
-Absatz 9 entsprechen.
+Die Befestigungsmittel zur Befestigung der Schutzdecke an den festen Bestandteilen des Behälters müssen den Erfordernissen in Artikel 4, Absatz 9
+entsprechen.
 
 Behälter-Zollabkommen von 1972
 
@@ -984,8 +968,7 @@ Zollordnung im Allgemeinen
 Aluminium verbunden. Die Öffnungen der Schutzdecke sind über ihre ganze Länge
 mit einem durch einen Saum geführten Seil versehen (Zeichnung 8.1), so dass die
 Schutzdecke nicht aus dem Verschlussprofil gezogen werden kann. Der Saum ist an
-der Aussenseite angebracht und entsprechend Anlage 4 Artikel 4 Absatz 4 verschweisst. Die Ränder werden in die offenen Profile der Verschlussstange aus Aluminium eingeführt und in zwei über die ganze Länge parallellaufende Kanäle
-geschoben, die an ihren unteren Enden geschlossen sind. Befindet sich die Verschlussstange in senkrechter Stellung, sind die Ränder der Schutzdecke miteinander
+der Aussenseite angebracht und entsprechend Anlage 4 Artikel 4 Absatz 4 verschweisst. Die Ränder werden in die offenen Profile der Verschlussstange aus Aluminium eingeführt und in zwei über die ganze Länge parallellaufende Kanäle geschoben, die an ihren unteren Enden geschlossen sind. Befindet sich die Verschlussstange in senkrechter Stellung, sind die Ränder der Schutzdecke miteinander
 verbunden. Die Verschlussstange wird am oberen Ende der Öffnung durch eine an
 die Schutzdecke genietete durchsichtige Kunststoffkappe gesichert (Zeichnung 8.2).
 Die Verschlussstange besteht aus zwei Teilen, die durch ein vernietetes Scharnier
@@ -1084,14 +1067,12 @@ Allgemeines
 1. Behälter können zur Warenbeförderung unter Zollverschluss zugelassen werden
 a)
 
-auf der Herstellungsstufe nach dem Konstruktionstyp (Verfahren für die
-Zulassung auf der Herstellungsstufe) oder
+auf der Herstellungsstufe nach dem Konstruktionstyp (Verfahren für die Zulassung auf der Herstellungsstufe) oder
 
 b)
 
 auf einer späteren Stufe als der der Herstellung entweder einzeln oder für
-eine bestimmte Zahl von Behältern des gleichen Typs (Verfahren für die
-Zulassung auf einer späteren Stufe als der der Herstellung).
+eine bestimmte Zahl von Behältern des gleichen Typs (Verfahren für die Zulassung auf einer späteren Stufe als der der Herstellung).
 
 Gemeinsame Bestimmungen für beide Zulassungsverfahren
 2. Die für die Zulassung zuständige Behörde stellt dem Antragsteller nach der
@@ -1319,12 +1300,12 @@ Anlage 112
 
 1.1
 
-Absatz 1 – Verwendung von Kunststoffolien für Ientifikationszeichen
+Absatz 1 – Verwendung von Kunststofffolien für Identifikationszeichen
 und -nummern auf Behältern
 
 1.1-1
 
-Damit die mit Kunststoffolien auf Behältern angebrachten Identifikationszeichen und -nummern als dauerhafte Bezeichnung gelten, müssen
+Damit die mit Kunststofffolien auf Behältern angebrachten Identifikationszeichen und -nummern als dauerhafte Bezeichnung gelten, müssen
 die nachstehenden Bedingungen erfüllt sein:
 a)
 
@@ -1345,7 +1326,7 @@ b) Wenn die Identifikationszeichen und -nummern verändert werden
 müssen, ist der zu ersetzende Streifen, vor dem Anbringen eines
 neuen, vollständigen zu entfernen. Das Anbringen eines neuen
 Streifens auf einen bereits aufgeklebten ist nicht zulässig.
-Die Bestimmungen des Unterabsatzes 1.1-1 dieser Erläuterungen betreffend die Verwendung von Kunststoffolien zur Kennzeichnung von
+Die Bestimmungen des Unterabsatzes 1.1-1 dieser Erläuterungen betreffend die Verwendung von Kunststofffolien zur Kennzeichnung von
 Behältern schliessen die Möglichkeit der Verwendung anderer Verfahren
 zur dauerhaften Kennzeichnung nicht aus.
 
@@ -1387,7 +1368,7 @@ angebracht sein, ins Innere durchgehen und dort gut gesichert sein
 (z.B. vernietet, verschweisst, mit Schliessring versehen oder verschraubt und die Muttern vernietet oder verschweisst).13 Dagegen
 dürfen herkömmliche Nieten (d.h. Nieten, bei deren Anbringung
 beide Seiten der verbundenen Teile zugänglich sein müssen) auch
-von innen angebracht sein. Dessenungeachtet kann der Boden des
+von innen angebracht sein. Dessen ungeachtet kann der Boden des
 Behälters durch Gewindeschneidschrauben oder mittels Treibladungen oder Druckluft eingeschlossene Nieten oder Bolzen, die von
 innen angebracht sind und im rechten Winkel durch den Boden und
 die darunterliegenden Querträger aus Metall hindurchgehen, befestigt sein, sofern bei einigen – Gewindeschneideschrauben ausgenommen – das Ende mit der Aussenseite des Querträgers planeben
@@ -1645,9 +1626,9 @@ die Schutzdecke am Behälter in einer Weise befestigt ist, die genau
 der in Artikel 1 Buchstabe a) der Anlage 4 festgelegten Bedingung
 entspricht.
 
-Geänderte Fassung, vom BR angenommen am 11. Aug. 1982, in Kraft seit 8. März
+Geänderte Fassung, vom BR angenommen am 11. Aug. 1982, in Kraft seit 8. März 1983
 (AS 1983 336).
-Geänderte Fassung, vom BR angenommen am 11. Aug. 1982, in Kraft seit 8. März
+Geänderte Fassung, vom BR angenommen am 11. Aug. 1982, in Kraft seit 8. März 1983
 (AS 1983 336).
 
 45
@@ -1728,8 +1709,7 @@ Absatz 11 Buchstabe a)i)40 – Spannüberfall bei Schutzdecken
 ermöglicht es, die Schutzdecke mit Seilen oder ähnlichen Vorrichtungen
 zu spannen.
 Diese Überfälle sind dazu benutzt worden, um horizontale Einschnitte in
-die Schutzdecke zu verbergen, durch die man sich widerrechtlich
-Zugang zu den im Behälter beförderten Waren verschafft hat. Es wird
+die Schutzdecke zu verbergen, durch die man sich widerrechtlich Zugang zu den im Behälter beförderten Waren verschafft hat. Es wird
 deshalb empfohlen, die Verwendung von Überfällen dieser Art nicht
 zuzulassen. Statt dessen lassen sich insbesondere folgende Vorrichtungen verwenden:
 a) Spannüberfälle ähnlicher Art, die an der Innenseite der Schutzdecke
@@ -1944,13 +1924,11 @@ Die zuständigen Verwaltungen der Vertragsparteien übermitteln dem Rat für die
 Zusammenarbeit auf dem Gebiet des Zollwesens ihre Vorschläge zur Änderung des
 Abkommens unter Angabe der Gründe sowie ihre Wünsche wegen der Aufnahme
 von Fragen in die Tagesordnung der Ausschusstagungen. Der Rat für die Zusammenarbeit auf dem Gebiete des Zollwesens unterrichtet davon die zuständigen
-Verwaltungen der Vertragsparteien und der in Artikel 18 dieses Abkommens
-bezeichneten Staaten, die keine Vertragsparteien sind.
+Verwaltungen der Vertragsparteien und der in Artikel 18 dieses Abkommens bezeichneten Staaten, die keine Vertragsparteien sind.
 Art. 5
 1. Der Rat für die Zusammenarbeit auf dem Gebiete des Zollwesens beruft den Ausschuss auf ein von diesem festgesetztes Datum ein, mindestens aber einmal alle zwei
 Jahre und auch wenn es die zuständigen Verwaltungen von mindestens fünf Vertragsparteien wünschen.51 Er übermittelt den zuständigen Verwaltungen der Vertragsparteien und den in Artikel 18 dieses Abkommens bezeichneten Staaten, die
-keine Vertragsparteien sind, den Entwurf der Tagesordnung mindestens sechs
-Wochen vor der Tagung des Ausschusses.
+keine Vertragsparteien sind, den Entwurf der Tagesordnung mindestens sechs Wochen vor der Tagung des Ausschusses.
 2. Liegt ein Beschluss des Ausschusses nach vorstehendem Artikel 1 Absatz 2 vor,
 so fordert der Rat für die Zusammenarbeit auf dem Gebiete des Zollwesens die
 51
@@ -2022,13 +2000,12 @@ dieses Abkommens ihnen ermöglichen wird; in diesem Sinne werden sie sich bemüh
 
 Zollordnung im Allgemeinen
 
-Geltungsbereich am 9. Februar 200754
+Geltungsbereich am 2. September 201054
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -2039,12 +2016,13 @@ Australien
 Belarus*
 Bulgarien
 China
-Hongkong
+Hongkonga
 Finnland
 Georgien
 Indonesien
 Kanada
 Kasachstan
+Kirgisistan
 Korea (Süd-)
 Kuba*
 Liberia
@@ -2056,14 +2034,17 @@ Neuseeland*
 Polen
 Rumänien*
 Russland*
+Saudi-Arabien
 Schweiz*
 Serbien
 Slowakei
 Spanien*
 Trinidad und Tobago
 Tschechische Republik
+Tunesien
 Türkei*
 Ukraine*
+Ungarn
 
 14. Dezember 1978 B
 9. Juni
@@ -2087,6 +2068,8 @@ Ukraine*
 10. Dezember 1975
 25. Januar
 2005 B
+22. Oktober
+2007 B
 19. Oktober
 1984
 23. November 1984 B
@@ -2106,6 +2089,7 @@ Ukraine*
 1975
 23. August
 1976
+23. Dezember 2008 B
 12. Oktober
 1976
 6. September 2001 B
@@ -2117,9 +2101,12 @@ Ukraine*
 1990 B
 2. Juni
 1993 N
+11. März
+2009 B
 13. Juli
 1994
 1. September 1976
+12. Dezember 1973
 
 14. Juni
 1979
@@ -2145,6 +2132,8 @@ Ukraine*
 1976
 25. Juli
 2005
+22. April
+2008
 19. April
 1985
 23. Mai
@@ -2163,6 +2152,8 @@ Ukraine*
 6. Dezember 1975
 23. Februar
 1977
+23. Juni
+2009
 12. April
 1977
 6. März
@@ -2173,17 +2164,19 @@ Ukraine*
 23. September 1990
 1. Januar
 1993
+11. September 2009
 13. Januar
 1995
 1. März
 1977
+6. Dezember 1975
 
 54
 
 60
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1977 691, 1982 2090, 1985 748, 1987 1022, 1990 1528, 2004 3909, 2007 1907 und
+2010 3987. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 0.631.250.112
 
@@ -2193,32 +2186,36 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Ungarn
 Usbekistan
 Vereinigte Staaten
 
-12. Dezember 1973
-27. November 1996 B
+27. November 1996 A
 12. November 1984
 
-6. Dezember 1975
 27. Mai
-1997
 12. Mai
-1985
 
 *
 
+a
+
+1997
+1985
+
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Bis zum 30. Juni 1997 war das Abkommen auf Basis der Gebietserweiterung des
+Vereinigten Königreichs auch auf Hongkong anwendbar. Seit dem 1. Juli 1997 bildet
+Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
+Grund der chinesischen Erklärung vom 20. Juni 1997 ist das Abkommen seit dem
+1. Juli 1997 auch in der SAR Hongkong anwendbar.
 
 Vorbehalte und Erklärungen
 Schweiz

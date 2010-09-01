@@ -4,8 +4,8 @@ sr: "0.631.250.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/647_647_647"
 title: "Convenzione doganale del 2 dicembre 1972 concernente i contenitori, 1972 (con alllegati e protocollo di firma)"
 lang: "it"
-version: "2008-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20080720/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20080720-it-pdf-a.pdf"
+version: "2010-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20100902/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20100902-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 17 marzo 19762
 Istrumento di ratificazione depositato dalla Svizzera il 12 ottobre 1976
 Entrata in vigore per la Svizzera il 12 aprile 1977
 
-(Stato 20 luglio 2008)
+(Stato 2 settembre 2010)
 
 Preambolo
 Le Parti contraenti,
@@ -1296,9 +1296,11 @@ iv) Le note esplicative costituiscono uno strumento per l’applicazione delle d
 delle tecniche e delle esigenze d’ordine economico.
 
 0.
-0.1
 
 Tenore delle Convenzione
+
+0.1
+
 Articolo 1
 Lettera c), i) – Contenitori parzialmente chiusi
 
@@ -1387,9 +1389,9 @@ Introdotto dalla mod. adottata dal CF il 6 ott. 1986, in vigore dal 1° gen. 198
 
 0.631.250.112
 
-4.
-
 Ordinamento generale
+
+4.
 
 Allegato 4
 
@@ -2073,7 +2075,7 @@ Convenzione e dichiarano di voler intensificare gli sforzi per giungere a tale r
 
 Contenitori. Conv. del 1972
 
-Campo d’applicazione il 9 febbraio 200753
+Campo d'applicazione il 2 settembre 201053
 Stati partecipanti
 
 Ratifica
@@ -2082,6 +2084,7 @@ Dichiarazione di
 successione (S)
 
 Algeria
+Arabia Saudita
 Armenia
 Australia
 Austria
@@ -2091,13 +2094,14 @@ Bulgaria
 Canada
 Ceca, Repubblica
 Cina
-Hong Kong
+Hong Konga
 Corea (Sud)
 Cuba*
 Finlandia
 Georgia
 Indonesia
 Kazakstan
+Kirghizistan
 Liberia
 Lituania
 Marocco
@@ -2112,10 +2116,10 @@ Spagna*
 Stati Uniti
 Svizzera*
 Trinidad e Tobago
-Turchia*
-Ucraina*
+Tunisia
 
 14 dicembre
+23 dicembre
 9 giugno
 10 novembre
 17 giugno
@@ -2132,6 +2136,7 @@ Ucraina*
 2 giugno
 11 ottobre
 25 gennaio
+22 ottobre
 16 settembre
 27 marzo
 14 agosto
@@ -2146,14 +2151,14 @@ Ucraina*
 12 novembre
 12 ottobre
 23 marzo
-13 luglio
-1° settembre
+11 marzo
 
 53
 
 Entrata in vigore
 
 1978 A
+2008 A
 2006 A
 1975 A
 1977
@@ -2170,6 +2175,7 @@ Entrata in vigore
 1999 A
 1989 A
 2005 A
+2007 A
 2005 A
 2002 A
 1990 A
@@ -2184,10 +2190,10 @@ Entrata in vigore
 1984
 1976
 1990 A
-1994
-1976
+2009 A
 
 14 giugno
+23 giugno
 9 dicembre
 10 maggio
 17 dicembre
@@ -2204,6 +2210,7 @@ Entrata in vigore
 2 dicembre
 11 aprile
 25 luglio
+22 aprile
 16 marzo
 27 settembre
 14 febbraio
@@ -2218,10 +2225,10 @@ Entrata in vigore
 12 maggio
 12 aprile
 23 settembre
-13 gennaio
-1° marzo
+11 settembre
 
 1979
+2009
 2006
 1976
 1977
@@ -2238,6 +2245,7 @@ Entrata in vigore
 1999
 1990
 2005
+2008
 2006
 2002
 1991
@@ -2252,11 +2260,12 @@ Entrata in vigore
 1985
 1977
 1990
-1995
-1977
+2009
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+RU 1977 691, 1982 2090, 1985 748, 1987 1022, 1990 1528, 2004 3909, 2007 1907 e
+2010 3987.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 59
 
@@ -2271,22 +2280,34 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Turchia*
+Ucraina*
 Ungheria
 Uzbekistan
 
+13 luglio
+1° settembre
 12 dicembre
 27 novembre
 
 *
 
+a
+
 Entrata in vigore
 
+1994
+1976
 1973
 1996 A
 
+13 gennaio
+1° marzo
 6 dicembre
 27 maggio
 
+1995
+1977
 1975
 1997
 
@@ -2296,6 +2317,9 @@ nella RU. I testi francesi e inglesi si possono consultare sul sito Internet
 dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
 Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
 3003 Berna.
+Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS)
+della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la
+Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.
 
 Riserve e dichiarazioni
 Svizzera
