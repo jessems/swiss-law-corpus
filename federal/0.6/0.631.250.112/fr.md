@@ -4,8 +4,8 @@ sr: "0.631.250.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/647_647_647"
 title: "Convention douanière du 2 décembre 1972 relative aux conteneurs 1972 (avec annexes et protocole de signature)"
 lang: "fr"
-version: "2008-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20080720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20080720-fr-pdf-a.pdf"
+version: "2010-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20100902/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20100902-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 17 mars 19761
 Instrument de ratification déposé par la Suisse le 12 octobre 1976
 Entrée en vigueur pour la Suisse le 12 avril 1977
 
-(Etat le 20 juillet 2008)
+(Etat le 2 septembre 2010)
 
 Préambule
 Les Parties contractantes,
@@ -803,8 +803,7 @@ pourront être entourés d’une gaine en matière plastique transparente non ex
 Dans les cas où la bâche doit être fixée à l’armature dans un système de
 construction qui, par ailleurs, est conforme aux dispositions du par. 6 a) du
 présent article, on peut utiliser une lanière comme moyen de fixation (le croquis No 7, joint au présent Règlement, montre un exemple de système de
-construction de ce type). La lanière doit être conforme aux prescriptions stipulées au par. 11 c) en ce qui concerne sa matière, ses dimensions et sa
-forme.
+construction de ce type). La lanière doit être conforme aux prescriptions stipulées au par. 11 c) en ce qui concerne sa matière, ses dimensions et sa forme.
 
 10. Chaque câble ou corde devra être d’une seule pièce et muni d’un embout de
 métal dur à chaque extrémité. Le dispositif d’attache de chaque embout métallique
@@ -1781,7 +1780,7 @@ de la présente Convention et elles s’efforceront de parvenir à ce résultat.
 
 Conteneurs – Conv. de 1972
 
-Champ d’application le 9 février 200712
+Champ d’application le 2 septembre 201012
 Etats parties
 
 Ratification
@@ -1792,6 +1791,7 @@ succession (S)
 Entrée en vigueur
 
 Algérie
+Arabie Saoudite
 Arménie
 Australie
 Autriche
@@ -1810,6 +1810,7 @@ Géorgie
 Hongrie
 Indonésie
 Kazakhstan
+Kirghizistan
 Libéria
 Lituanie
 Maroc
@@ -1825,6 +1826,7 @@ Slovaquie
 Suisse*
 
 14 décembre 1978 A
+23 décembre 2008 A
 9 juin
 2006 A
 10 novembre 1975 A
@@ -1855,6 +1857,8 @@ Suisse*
 1989 A
 25 janvier
 2005 A
+22 octobre
+2007 A
 16 septembre 2005 A
 27 mars
 2002 A
@@ -1879,6 +1883,7 @@ Suisse*
 1976
 
 14 juin
+23 juin
 9 décembre
 10 mai
 17 décembre
@@ -1897,6 +1902,7 @@ Suisse*
 6 décembre
 11 avril
 25 juillet
+22 avril
 16 mars
 27 septembre
 14 février
@@ -1914,6 +1920,7 @@ Suisse*
 12
 
 1979
+2009
 2006
 1976
 1977
@@ -1932,6 +1939,7 @@ Suisse*
 1975
 1990
 2005
+2008
 2006
 2002
 1991
@@ -1946,8 +1954,10 @@ Suisse*
 1993
 1977
 
+RO 1977 691, 1982 2090, 1985 748, 1987 1022, 1990 1528, 2004 3909, 2007 1907 et
+2010 3987.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 57
 
@@ -1965,24 +1975,31 @@ succession (S)
 Entrée en vigueur
 
 Trinité-et-Tobago
+Tunisie
 Turquie*
 Ukraine*
 
 23 mars
 1990 A
+11 mars
+2009 A
 13 juillet
 1994
 1er septembre 1976
 
-23 septembre 1990
+23 septembre
+11 septembre
 13 janvier
-1995
 1er mars
-1977
 
 *
 
 a
+
+1990
+2009
+1995
+1977
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
