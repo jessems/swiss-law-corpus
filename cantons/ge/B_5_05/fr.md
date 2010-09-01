@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2010-07-06"
-source: "https://www.lexfind.ch/tolv/174229/fr"
+version: "2010-09-02"
+source: "https://www.lexfind.ch/tolv/174230/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -95,7 +95,7 @@ Art. 9 Personnel en formation
 2 Est un stagiaire le membre du personnel engagé en cette qualité pour, notamment, acquérir ou compléter une formation professionnelle.
 Art. 9A (4) Secret de fonction
 1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la
-mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
+mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(17), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
 4 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
@@ -114,7 +114,7 @@ sollicité par lui.
 Art. 11(9) Délégation
 1 Le Conseil d’Etat peut déléguer aux chefs de département et au chancelier d’Etat la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement et à la
 nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres
-du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : la loi sur les traitements).
+du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(17), du 21 décembre 1973 (ci-après : la loi sur les traitements).
 2 Le Conseil d’Etat peut autoriser la sous-délégation, en faveur des services des départements et de la chancellerie d’Etat, de la compétence de procéder, d’entente avec l’office du
 personnel de l’Etat, à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les
 traitements.
@@ -234,9 +234,8 @@ Chapitre III Disposition de procédure et contentieux
 Section 1 Procédure pour sanctions disciplinaires (9)
 Art. 27 Etablissement des faits
 1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l’établissement des faits (art. 18 et suivants).
-2 Le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration peut en tout temps ordonner l'ouverture d'une enquête administrative confiée à un ou
-plusieurs magistrats ou fonctionnaires, en fonction ou retraités. L'autorité doit le faire dans les hypothèses visées aux articles 16, alinéa 1, lettre c (retour au statut d'employé en période
-probatoire), 21, alinéa 2, lettre b, et 22 (résiliation pour un motif objectivement fondé).(12)
+2 Le Conseil d’Etat, la commission de gestion du pouvoir judiciaire ou le conseil d’administration peut en tout temps ordonner l’ouverture d’une enquête administrative qu’il confie à une
+personne qui a les compétences requises. Il doit le faire dans les hypothèses visées à l’article 16, alinéa 1, lettre c.(18)
 3 L’intéressé est informé de l’enquête dès son ouverture et il peut se faire assister d’un conseil de son choix.
 4 L'enquête doit, en principe, être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les
 parties, ainsi que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.(9)
@@ -352,6 +351,10 @@ n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 
 07.05.2010
 16. n.t. : rectification selon 216A/3a, B 1 01 (1)
 27.05.2010
+17. n.t. : rectification selon 7C/1, B 2 05 (9A/1, 11/1)
+31.08.2010
+18. n.t. : rectification selon 216A/3a, B 1 01 (27/2)
+02.09.2010
 
 01.01.2000
 16.08.2001
@@ -373,3 +376,5 @@ Modifications :
 01.06.2010
 06.07.2010
 01.06.2010
+31.08.2010
+02.09.2010
