@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 10.01"
 title: "Règlement d’application de la loi sur la profession d’avocat"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/172073/fr"
+version: "2010-09-02"
+source: "https://www.lexfind.ch/tolv/172074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31104"
 format: "pdf"
 ---
@@ -94,8 +94,10 @@ remplit les conditions de l'article 26, lettres a à f, de la loi.
 4 Le Conseil d'Etat reçoit le serment. (6)
 
 Art. 11 Inscription au registre
-1 L’avocat-stagiaire qui requiert son inscription au registre (art. 25 de la loi) doit présenter une demande écrite à la commission du barreau et indiquer s’il est personnellement couvert
-par une assurance responsabilité civile professionnelle contractée par le chef de l’étude pour les causes dans lesquelles il est commis d’office.
+1 L'avocat-stagiaire qui requiert son inscription au registre (art. 25 de la loi) doit présenter une demande écrite à la commission du barreau et indiquer s'il est personnellement couvert
+par une assurance responsabilité civile professionnelle contractée par le chef de l'étude pour les causes dans lesquelles il est commis d'office. Lorsque l'inscription est autorisée à la
+suite d'une reprise du stage consécutive à un abandon (art. 28, al. 2, de la loi), le temps qui s'est écoulé pendant l'interruption du stage n'entre pas dans le compte de la durée
+maximale de 5 ans (art. 28, al. 1, de la loi). (8)
 2 En cas de cessation de l’assurance ou de changement d’étude, l’avocat-stagiaire doit en aviser la commission du barreau et lui fournir tous renseignements nécessaires.
 3 A défaut d’une telle couverture, la commission du barreau doit signaler ce fait au département chargé de la justice, afin de permettre à l’avocat-stagiaire d’être mis au bénéfice de
 l’assurance collective contractée par l’Etat de Genève (art. 30 de la loi).
@@ -169,8 +171,8 @@ c) l’annulation de l’examen dans son entier avec, le cas échéant, l’inte
 2 En outre, dans les cas graves ou en cas de récidive, la commission du barreau est saisie. (1)
 Art. 23(1) Notes
 La note maximale pour chaque épreuve est 6. Les notes sont arrondies au quart.
-Art. 24(1) Certificat d’examen final
 
+Art. 24(1) Certificat d’examen final
 Le président de la commission d’examens délivre au candidat un certificat mentionnant la note obtenue pour chaque épreuve.
 Art. 25(1) Procès-verbal
 Le résultat de l’examen final est consigné dans un procès-verbal qui est conservé par le département chargé de la justice.
@@ -272,8 +274,10 @@ Entrée en vigueur
 01.08.2009
 
 10.03.2010
+25.08.2010
 
 01.06.2010
+02.09.2010
 
 Modifications :
 1. n. : 13A, 39;
@@ -285,3 +289,4 @@ n.t. : 12/2, 12/4, 13, 16-18, 19 (note), 19/1, 20/2b-c, 21, 22/1 phr. 1, 22/2, 2
 6. n.t. : 4/2, 8/2, 10A/2;
 a. : 4/3 (d. : 4/4 >> 4/3), 8/3 ( d. : 8/4 >> 8/3), 10A/3 ( d. : 10A/4-5 >> 10A/3-4)
 7. n.t. : 17/1, 17/3
+8. n.t. : 11/1
