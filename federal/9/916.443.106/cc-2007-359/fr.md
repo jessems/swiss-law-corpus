@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100901-fr-pdf-a.pdf"
+version: "2010-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100902/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100902-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er septembre 2010)
+du 16 mai 2007 (Etat le 2 septembre 2010)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -245,9 +245,10 @@ du 13 janv. 2009 (RO 2009 161), du 23 fév. 2009, (RO 2009 875), du 6 mars 2009
 du 7 oct. 2009 (RO 2009 5193), du 5 nov. 2009 (RO 2009 5659), du 18 nov. 2009
 (RO 2009 6095), du 11 déc. 2009 (RO 2009 6851), du 10 déc. 2009 (RO 2009 6853),
 du 21 déc. 2009 (RO 2009 7095), du 16 fév. 2010 (RO 2010 671), du 30 mars 2010
-(RO 2010 1441), du 3 mai 2010 (RO 2010 1875), du 15 juin 2010 (RO 2010 2797 2801),
-du 21 juin 2010 (RO 2010 2859), du 28 juin 2010 (RO 2010 2981), du 15 juillet 2010
-(RO 2010 3321), du 20 juillet 2010 (RO 2010 3323) et du 16 août 2010, en vigueur depuis le 1er sept. 2010 (RO 2010 3567).
+(RO 2010 1441), du 3 mai 2010 (RO 2010 1875), du 15 juin 2010 (RO 2010 2797), du
+21 juin 2010 (RO 2010 2859), du 28 juin 2010 (RO 2010 2981), du 15 juillet 2010 (RO
+2010 3321), du 20 juillet 2010 (RO 2010 3323), du 16 août 2010 (RO 2010 3567) et du
+31 août 2010, en vigueur depuis le 2 sept. 2010 (RO 2010 3851).
 
 Ordonnance sur les contrôles OITE
 
@@ -328,14 +329,13 @@ les importations d’équidés vivants et de sperme, d’ovules et
 d’embryons de l’espèce équine, et modifiant les décisions
 93/195/CEE et 94/63/CE
 (JO L 73 du 11.3.2004, p. 1)
-modifiée en dernier lieu par la décision 2010/333/UE de la
-Commission du 14 juin 2010 modifiant la décision
-2004/211/CE en ce qui concerne les mentions relatives à
-Bahreïn et au Brésil figurant sur la liste des pays tiers et des
-parties de ces pays en provenance desquels l’introduction dans
-l’Union européenne d’équidés vivants et de sperme, d’ovules et
-d’embryons de l’espèce équine est autorisée
-(JO L 150 du 16.6.2010, p. 53)
+modifiée en dernier lieu par la décision 2010/463/UE de la
+Commission du 20 août 2010 modifiant les décisions
+92/260/CEE, 93/195/CEE, 93/197/CEE et 2004/211/CE en ce
+qui concerne l’admission temporaire, la réadmission après
+exportation temporaire et l’importation de chevaux enregistrés
+ainsi que l’importation de sperme de l’espèce équine en provenance de certaines parties d’Égypte
+(JO L 220 du 21.8.2010, p. 74)
 
 4. volailles; poussins d’un
 jour; œufs à couver; œufs
@@ -1029,12 +1029,13 @@ Décision 92/260/CEE de la Commission, du 10 avril 1992,
 relative aux conditions sanitaires et à la certification sanitaire
 requises pour l’admission temporaire de chevaux enregistrés
 (JO L 130 du 15.5.1992, p. 67)
-modifiée en dernier lieu par la décision 2010/266/UE de la
-Commission du 30 avril 2010 modifiant les décisions
+modifiée en dernier lieu par la décision 2010/463/UE de la
+Commission du 20 août 2010 modifiant les décisions
 92/260/CEE, 93/195/CEE, 93/197/CEE et 2004/211/CE en ce
-qui concerne l’importation de chevaux enregistrés en provenance de certaines parties de la Chine et adaptant certaines
-dénominations de pays tiers
-(JO L 117 du 11.5.2010, p. 85)
+qui concerne l’admission temporaire, la réadmission après
+exportation temporaire et l’importation de chevaux enregistrés
+ainsi que l’importation de sperme de l’espèce équine en provenance de certaines parties d’Égypte
+(JO L 220 du 21.8.2010, p. 74)
 Décision 2008/698/CE de la Commission du 8 août 2008
 concernant l’admission temporaire et les importations dans la
 Communauté de chevaux enregistrés en provenance d’Afrique
@@ -1049,11 +1050,11 @@ manifestations culturelles
 Décision 93/195/CEE de la Commission du 2 février 1993,
 relative aux conditions sanitaires et à la certification sanitaire
 requises pour la réadmission de chevaux enregistrés en vue des
-courses, de la compétition et de manifestations culturelles
-après exportation temporaire
+courses, de la compétition et de manifestations culturelles après
+exportation temporaire
 (JO L 86 du 6.4.1993, p. 1)
-modifiée en dernier lieu par la décision 2010/266/UE de la
-Commission du 30 avril 2010 modifiant les décisions
+modifiée en dernier lieu par la décision 2010/463/UE de la
+Commission du 20 août 2010 modifiant les décisions
 92/260/CEE, 93/195/CEE, 93/197/CEE et 2004/211/CE en ce
 
 16
@@ -1066,9 +1067,10 @@ Catégorie
 
 Texte législatif communautaire
 
-qui concerne l’importation de chevaux enregistrés en provenance de certaines parties de la Chine et adaptant certaines
-dénominations de pays tiers
-(JO L 117 du 11.5.2010, p. 85)
+qui concerne l’admission temporaire, la réadmission après
+exportation temporaire et l’importation de chevaux enregistrés
+ainsi que l’importation de sperme de l’espèce équine en provenance de certaines parties d’Égypte
+(JO L 220 du 21.8.2010, p. 74)
 5. équidés de boucherie
 
 Décision 93/196/CEE de la Commission du 5 février 1993,
@@ -1095,12 +1097,13 @@ relative aux conditions sanitaires et à la certification sanitaire
 requises pour les importations d’équidés enregistrés ainsi que
 d’équidés d’élevage et de rente
 (JO L 86 du 6.4.1993, p. 16)
-modifiée en dernier lieu par la décision 2010/266/UE de la
-Commission du 30 avril 2010 modifiant les décisions
+modifiée en dernier lieu par la décision 2010/463/UE de la
+Commission du 20 août 2010 modifiant les décisions
 92/260/CEE, 93/195/CEE, 93/197/CEE et 2004/211/CE en ce
-qui concerne l’importation de chevaux enregistrés en provenance de certaines parties de la Chine et adaptant certaines
-dénominations de pays tiers
-(JO L 117 du 11.5.2010, p. 85)
+qui concerne l’admission temporaire, la réadmission après
+exportation temporaire et l’importation de chevaux enregistrés
+ainsi que l’importation de sperme de l’espèce équine en provenance de certaines parties d’Égypte
+(JO L 220 du 21.8.2010, p. 74)
 
 7. ...
 8. volailles; poussins d’un
@@ -1120,12 +1123,10 @@ Communauté et transiter par celle-ci ainsi que les règles en
 matière de certification vétérinaire
 (JO L 226 du 23.8.2008, p. 1)
 
-modifié en dernier lieu par le règlement (CE) no 332/2010 de la
-Commission du 22 avril 2010 modifiant les données relatives à
-Israël dans la liste de pays tiers, de territoires, de zones ou de
-compartiments figurant à l’annexe I du règlement (CE)
+modifié en dernier lieu par le règlement (CE) no 332/2010 de
+la Commission du 22 avril 2010 modifiant les données relatives à Israël dans la liste de pays tiers, de territoires, de zones
+ou de compartiments figurant à l’annexe I du règlement (CE)
 no 798/2008
-(JO L 102 du 23.4.2010, p. 10)
 
 17
 
@@ -1137,6 +1138,7 @@ Agriculture
 
 Texte législatif communautaire
 
+(JO L 102 du 23.4.2010, p. 10)
 Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie
@@ -1197,8 +1199,6 @@ d’origine animale dans la Communauté dans le cadre des
 décisions 79/542/CEE, 92/260/CEE, 93/195/CEE,
 93/196/CEE, 93/197/CEE, 95/328/CE, 96/333/CE,
 96/539/CE, 96/540/CE, 2000/572/CE, 2000/585/CE,
-2000/666/CE, 2002/613/CE, 2003/56/CE, 2003/779/CE,
-2003/804/CE, 2003/858/CE, 2003/863/CE, 2003/881/CE,
 
 18
 
@@ -1210,6 +1210,8 @@ Catégorie
 
 Texte législatif communautaire
 
+2000/666/CE, 2002/613/CE, 2003/56/CE, 2003/779/CE,
+2003/804/CE, 2003/858/CE, 2003/863/CE, 2003/881/CE,
 2004/407/CE, 2004/438/CE, 2004/595/CE, 2004/639/CE et
 2006/168/CE
 (JO L 104 du 21.4.2007, p. 37)
@@ -1268,8 +1270,6 @@ modifié en dernier lieu par le règlement (UE) no 239/2010 de
 la Commission du 22 mars 2010 modifiant le règlement (CE)
 no 318/2007 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans la Communauté et les conditions de quarantaine qui leur sont applicables
 (JO L 75 du 23.3.2010, p. 18)
-Décision 2007/25/CE de la Commission du 22 décembre
-2006 relative à certaines mesures de protection en relation
 
 19
 
@@ -1281,6 +1281,8 @@ Agriculture
 
 Texte législatif communautaire
 
+Décision 2007/25/CE de la Commission du 22 décembre
+2006 relative à certaines mesures de protection en relation
 avec l’influenza aviaire hautement pathogène et
 l’introduction dans la Communauté d’oiseaux de compagnie
 accompagnant leur propriétaire
@@ -1343,8 +1345,6 @@ Décision 2000/572/CE de la Commission du 8 septembre
 provenance de pays tiers et abrogeant la décision 97/29/CE
 (JO L 240 du 23.9.2000, p. 19)
 modifiée en dernier lieu par la décision 2008/592/CE de la
-Commission du 3 juillet 2008 modifiant la décision
-2000/572/CE définissant les conditions de police sanitaire,
 
 20
 
@@ -1356,6 +1356,8 @@ Catégorie
 
 Texte législatif communautaire
 
+Commission du 3 juillet 2008 modifiant la décision
+2000/572/CE définissant les conditions de police sanitaire,
 les conditions sanitaires et la certification vétérinaire requises
 à l’importation dans la Communauté de préparations à base
 de viandes en provenance de pays tiers
@@ -1418,8 +1420,6 @@ consommation humaine
 (JO L 273 du 10.10.2002, p. 1)
 modifié en dernier lieu par le règlement (UE) no 595/2010 de
 la Commission du 2 juillet 2010 modifiant les annexes VIII, X
-et XI du règlement (CE) no 1774/2002 du Parlement européen
-et du Conseil établissant des règles sanitaires applicables aux
 
 21
 
@@ -1431,6 +1431,8 @@ Agriculture
 
 Texte législatif communautaire
 
+et XI du règlement (CE) no 1774/2002 du Parlement européen
+et du Conseil établissant des règles sanitaires applicables aux
 sous-produits animaux non destinés à la consommation humaine
 (JO L 173 du 8.7.2010, p. 1)
 Décision 2007/453/CE de la Commission du 29 juin 2007
@@ -1486,8 +1488,6 @@ et (CE) no 882/2004 du Parlement européen et du Conseil,
 portant dérogation au règlement (CE) no 852/2004 du Parlement européen et du Conseil et modifiant les règlements (CE)
 no 853/2004 et (CE) no 854/2004
 (JO L 338 du 22.12.2005, p. 27)
-modifié en dernier lieu par le règlement (CE) no 1250/2008
-de la Commission du 12 décembre 2008 modifiant le règle-
 
 22
 
@@ -1499,7 +1499,8 @@ Catégorie
 
 Texte législatif communautaire
 
-ment (CE) no 2074/2005 en ce qui concerne les exigences de
+modifié en dernier lieu par le règlement (CE) no 1250/2008
+de la Commission du 12 décembre 2008 modifiant le règlement (CE) no 2074/2005 en ce qui concerne les exigences de
 certification applicables à l’importation des produits de la
 pêche ainsi que des mollusques bivalves, échinodermes,
 tuniciers et gastéropodes marins vivants destinés à la
@@ -1553,7 +1554,6 @@ l’organisation des contrôles officiels prévus par les règlements (CE) no 85
 et (CE) no 882/2004 du Parlement européen et du Conseil,
 portant dérogation au règlement (CE) no 852/2004 du Parlement européen et du Conseil et modifiant les règlements (CE)
 no 853/2004 et (CE) no 854/2004
-(JO L 338 du 22.12.2005, p. 27)
 
 23
 
@@ -1565,6 +1565,7 @@ Agriculture
 
 Texte législatif communautaire
 
+(JO L 338 du 22.12.2005, p. 27)
 modifié en dernier lieu par le règlement (CE) no 1250/2008
 de la Commission du 12 décembre 2008 modifiant le règlement (CE) no 2074/2005 en ce qui concerne les exigences de
 certification applicables à l’importation des produits de la
@@ -1615,8 +1616,6 @@ produits d’origine animale, à l’exclusion des produits de la
 pêche, originaires de Madagascar
 (JO L 88 du 25.3.2006, p. 63)
 Décision 2008/825/CE de la Commission du 23 octobre 2008
-modifiant la décision 2006/241/CE concernant l’importation
-de certaines espèces d’escargots originaires de Madagascar
 
 24
 
@@ -1628,6 +1627,8 @@ Catégorie
 
 Texte législatif communautaire
 
+modifiant la décision 2006/241/CE concernant l’importation
+de certaines espèces d’escargots originaires de Madagascar
 destinés à la consommation humaine
 (JO L 290 du 31.10.2008, p. 23)
 2. viandes fraîches de
