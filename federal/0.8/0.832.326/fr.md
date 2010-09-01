@@ -4,533 +4,238 @@ sr: "0.832.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/703_703_703"
 title: "Convention n<sup>o</sup> 136 du 23 juin 1971 concernant la protection contre les risques d'intoxication dus au benzène"
 lang: "fr"
-version: "2004-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/703_703_703/20041126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-703_703_703-20041126-fr-pdf-a.pdf"
-format: "pdf"
+version: "2010-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/703_703_703/20100902/fr/xml/fedlex-data-admin-ch-eli-cc-1976-703_703_703-20100902-fr-xml-2.xml"
+format: "akn"
 ---
+
+0.832.326
+
+RO**1976** 703; FF **1974** I 1577
 
 Texte original
 
-0.832.326
+Convention n<sup>o</sup> 136<br>concernant la protection contre les risques d’intoxication dus au benzène
 
-Convention no 136
-concernant la protection contre les risques d’intoxication
-dus au benzène
 Conclue à Genève le 23 juin 1971
-Approuvée par l’Assemblée fédérale le 26 novembre 19741
+
+Approuvée par l’Assemblée fédérale le 26 novembre 1974[^1]
+
 Instrument de ratification déposé par la Suisse le 25 mars 1975
+
 Entrée en vigueur pour la Suisse le 25 mars 1976
 
-(Etat le 26 avril 2005)
+(Etat le 2 septembre 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
-Convoquée à Genève par le Conseil d’administration du Bureau international du
-Travail, et s’y étant réunie le 2 juin 1971, en sa cinquante-sixième session;
-Après avoir décidé d’adopter diverses propositions relatives à la protection contre
-les risques dus au benzène, question qui constitue le sixième point à l’ordre du jour
-de la session;
+
+Convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 2 juin 1971, en sa cinquante‑sixième session;
+
+Après avoir décidé d’adopter diverses propositions relatives à la protection contre les risques dus au benzène, question qui constitue le sixième point à l’ordre du jour de la session;
+
 Après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
-adopte, ce vingt-troisième jour de juin mil neuf cent soixante et onze, la convention
-ci-après, qui sera dénommée Convention sur le benzène, 1971:
-Art. 1
-La présente convention s’applique à toutes les activités entraînant l’exposition des
-travailleurs:
-a)
 
-à l’hydrocarbure aromatique benzène C6H6, ci-après dénommé «benzène»;
+adopte, ce vingt‑troisième jour de juin mil neuf cent soixante et onze, la convention ci‑après, qui sera dénommée Convention sur le benzène, 1971:
 
-b)
+###### Art. 1
 
-aux produits dont le taux en benzène dépasse 1 % en volume, ci-après
-dénommés «produits renfermant du benzène».
+La présente convention s’applique à toutes les activités entraînant l’exposition des travailleurs:
 
-Art. 2
-1. Toutes les fois que des produits de remplacement inoffensifs ou moins nocifs
-sont disponibles, ils doivent être substitués au benzène ou aux produits renfermant
-du benzène.
-2. Le par. 1 du présent article n’est pas applicable:
-a)
+- a) à l’hydrocarbure aromatique benzène C<sub>6</sub>H<sub>6</sub>, ci‑après dénommé «benzène»;
+- b) aux produits dont le taux en benzène dépasse 1 % en volume, ci-après dénommés «produits renfermant du benzène».
 
-à la production du benzène;
+###### Art. 2
 
-b)
+<sup>1.</sup> Toutes les fois que des produits de remplacement inoffensifs ou moins nocifs sont disponibles, ils doivent être substitués au benzène ou aux produits renfermant du benzène.
 
-à l’emploi du benzène dans les travaux de synthèse chimique;
+<sup>2.</sup>
 
-c)
+Le par. 1 du présent article n’est pas applicable:
 
-à l’emploi du benzène dans les carburants;
+- a) à la production du benzène;
+- b) à l’emploi du benzène dans les travaux de synthèse chimique;
+- c) à l’emploi du benzène dans les carburants;
+- d) aux travaux d’analyse ou de recherche dans les laboratoires.
 
-d)
+###### Art. 3
 
-aux travaux d’analyse ou de recherche dans les laboratoires.
+<sup>1.</sup> L’autorité compétente dans chaque pays pourra accorder des dérogations temporaires au taux fixé par l’al. b) de l’art. 1 et aux dispositions du par. 1 de l’art. 2 de la présente convention, dans des limites et des délais à fixer après consultation des organisations les plus représentatives des employeurs et des travailleurs intéressées, s’il en existe.
 
-RO 1976 703; FF 1974 I 1577
-1
-Art. 1 al. 1 let. b de l’AF du 26 nov. 1974 (RO 1976 687)
+<sup>2.</sup> En pareil cas, le Membre intéressé indiquera, dans ses rapports sur l’application de la présente convention qu’il est tenu de présenter en vertu de l’art. 22 de la Constitution de l’Organisation internationale du Travail[^2], l’état de sa législation et de sa pratique quant aux questions faisant l’objet de ces dérogations et les progrès réalisés en vue de l’application complète des dispositions de la convention.
 
-1
+<sup>3.</sup> A l’expiration d’une période de trois années après l’entrée en vigueur initiale de la présente convention, le Conseil d’administration du Bureau international du Travail présentera à la Conférence un rapport spécial concernant l’application des par. 1 et 2 ci‑dessus et contenant telles propositions qu’il jugera opportunes en vue de mesures à prendre à cet égard.
 
-0.832.326
+###### Art. 4
 
-Prévention des maladies professionnelles
+<sup>1.</sup> L’utilisation du benzène et de produits renfermant du benzène doit être interdite dans certains travaux à déterminer par la législation nationale.
 
-Art. 3
-1. L’autorité compétente dans chaque pays pourra accorder des dérogations temporaires au taux fixé par l’al. b) de l’art. 1 et aux dispositions du par. 1 de l’art. 2 de la
-présente convention, dans des limites et des délais à fixer après consultation des organisations les plus représentatives des employeurs et des travailleurs intéressées,
-s’il en existe.
-2. En pareil cas, le Membre intéressé indiquera, dans ses rapports sur l’application
-de la présente convention qu’il est tenu de présenter en vertu de l’art. 22 de la Constitution de l’Organisation internationale du Travail2, l’état de sa législation et de sa
-pratique quant aux questions faisant l’objet de ces dérogations et les progrès réalisés
-en vue de l’application complète des dispositions de la convention.
-3. A l’expiration d’une période de trois années après l’entrée en vigueur initiale de
-la présente convention, le Conseil d’administration du Bureau international du Travail présentera à la Conférence un rapport spécial concernant l’application des par. 1
-et 2 ci-dessus et contenant telles propositions qu’il jugera opportunes en vue de mesures à prendre à cet égard.
-Art. 4
-1. L’utilisation du benzène et de produits renfermant du benzène doit être interdite
-dans certains travaux à déterminer par la législation nationale.
-2. Cette interdiction doit au moins viser l’utilisation du benzène et de produits renfermant du benzène comme solvants ou diluants, sauf pour les opérations
-s’effectuant en appareil clos ou par d’autres procédés présentant les mêmes conditions de sécurité.
-Art. 5
-Des mesures de prévention technique et d’hygiène du travail doivent être mises en
-œuvre afin d’assurer une protection efficace des travailleurs exposés au benzène ou à
-des produits renfermant du benzène.
-Art. 6
-1. Dans les locaux où sont fabriqués, manipulés ou utilisés du benzène ou des produits renfermant du benzène, toutes mesures nécessaires doivent être prises afin de
-prévenir le dégagement de vapeurs de benzène dans l’atmosphère des lieux de travail.
-2. Lorsque les travailleurs sont exposés au benzène ou à des produits renfermant du
-benzène, l’employeur doit faire en sorte que la concentration de benzène dans
-l’atmosphère des lieux de travail ne dépasse pas un maximum à fixer par l’autorité
-compétente, à un niveau n’excédant pas la valeur plafond de 25 parties par million
-(80 mg/m3).
+<sup>2.</sup> Cette interdiction doit au moins viser l’utilisation du benzène et de produits renfermant du benzène comme solvants ou diluants, sauf pour les opérations s’effectuant en appareil clos ou par d’autres procédés présentant les mêmes conditions de sécurité.
 
-2
+###### Art. 5
 
-2
+Des mesures de prévention technique et d’hygiène du travail doivent être mises en œuvre afin d’assurer une protection efficace des travailleurs exposés au benzène ou à des produits renfermant du benzène.
 
-RS 0.820.1
+###### Art. 6
 
-Protection contre les risques d’intoxication dus au benzène
+<sup>1.</sup> Dans les locaux où sont fabriqués, manipulés ou utilisés du benzène ou des produits renfermant du benzène, toutes mesures nécessaires doivent être prises afin de prévenir le dégagement de vapeurs de benzène dans l’atmosphère des lieux de travail.
 
-0.832.326
+<sup>2.</sup> Lorsque les travailleurs sont exposés au benzène ou à des produits renfermant du benzène, l’employeur doit faire en sorte que la concentration de benzène dans l’atmosphère des lieux de travail ne dépasse pas un maximum à fixer par l’autorité compétente, à un niveau n’excédant pas la valeur plafond de 25 parties par million (80 mg/m<sup>3</sup>).
 
-3. Des directives de l’autorité compétente doivent définir la manière de procéder
-pour déterminer la concentration de benzène dans l’atmosphère des lieux de travail.
-Art. 7
-1. Les travaux comportant l’utilisation de benzène ou de produits renfermant du
-benzène doivent se faire, autant que possible, en appareil clos.
-2. Lorsqu’il n’est pas possible de faire usage d’appareils clos, les emplacements de
-travail où sont utilisés du benzène ou des produits renfermant du benzène doivent
-être équipés de moyens efficaces assurant l’évacuation des vapeurs de benzène dans
-la mesure nécessaire pour protéger la santé des travailleurs.
-Art. 8
-1. Les travailleurs qui peuvent entrer en contact avec du benzène liquide ou des
-produits liquides renfermant du benzène doivent être munis de moyens de protection
-individuelle adéquats contre les risques d’absorption percutanée.
-2. Les travailleurs, qui, pour des raisons particulières, peuvent se trouver exposés à
-des concentrations de benzène dans l’atmosphère des lieux de travail dépassant le
-maximum visé au par. 2 de l’art. 6 de la présente convention, doivent être munis de
-moyens de protection individuelle adéquats contre les risques d’inhalation de vapeurs de benzène; la durée de l’exposition doit autant que possible être limitée.
-Art. 9
-1. Lorsque des travailleurs sont appelés à effectuer des travaux entraînant l’exposition au benzène ou à des produits renfermant du benzène, ils doivent être soumis:
-a)
+<sup>3.</sup> Des directives de l’autorité compétente doivent définir la manière de procéder pour déterminer la concentration de benzène dans l’atmosphère des lieux de travail.
 
-à un examen médical approfondi d’aptitude, préalable à l’emploi, comportant un examen du sang;
+###### Art. 7
 
-b)
+<sup>1.</sup> Les travaux comportant l’utilisation de benzène ou de produits renfermant du benzène doivent se faire, autant que possible, en appareil clos.
 
-à des examens ultérieurs périodiques comportant des examens biologiques
-(y compris un examen du sang) et dont la fréquence est déterminée par la
-législation nationale.
+<sup>2.</sup> Lorsqu’il n’est pas possible de faire usage d’appareils clos, les emplacements de travail où sont utilisés du benzène ou des produits renfermant du benzène doivent être équipés de moyens efficaces assurant l’évacuation des vapeurs de benzène dans la mesure nécessaire pour protéger la santé des travailleurs.
 
-2. Après consultation des organisations les plus représentatives des employeurs et
-des travailleurs intéressées, s’il en existe, l’autorité compétente dans chaque pays
-peut accorder des dérogations aux obligations visées au paragraphe 1 du présent article à l’égard de catégories déterminées de travailleurs.
-Art. 10
-1. Les examens médicaux prévus au par. 1 de l’art. 9 de la présente convention doivent:
-a)
+###### Art. 8
 
-être effectués sous la responsabilité d’un médecin qualifié agréé par l’autorité compétente, avec l’aide, le cas échéant, de laboratoires compétents;
+<sup>1.</sup> Les travailleurs qui peuvent entrer en contact avec du benzène liquide ou des produits liquides renfermant du benzène doivent être munis de moyens de protection individuelle adéquats contre les risques d’absorption percutanée.
 
-b)
+<sup>2.</sup> Les travailleurs, qui, pour des raisons particulières, peuvent se trouver exposés à des concentrations de benzène dans l’atmosphère des lieux de travail dépassant le maximum visé au par. 2 de l’art. 6 de la présente convention, doivent être munis de moyens de protection individuelle adéquats contre les risques d’inhalation de vapeurs de benzène; la durée de l’exposition doit autant que possible être limitée.
 
-être attestés de façon appropriée.
+###### Art. 9
 
-2. Ces examens médicaux ne doivent entraîner aucune dépense pour les travailleurs.
-3
+<sup>1.</sup>
 
-0.832.326
+Lorsque des travailleurs sont appelés à effectuer des travaux entraînant l’exposition au benzène ou à des produits renfermant du benzène, ils doivent être soumis:
 
-Prévention des maladies professionnelles
+- a) à un examen médical approfondi d’aptitude, préalable à l’emploi, comportant un examen du sang;
+- b) à des examens ultérieurs périodiques comportant des examens biologiques (y compris un examen du sang) et dont la fréquence est déterminée par la législation nationale.
 
-Art. 11
-1. Les femmes en état de grossesse médicalement constatée et les mères pendant
-l’allaitement ne doivent pas être occupées à des travaux comportant l’exposition au
-benzène ou aux produits renfermant du benzène.
-2. Les jeunes gens de moins de dix-huit ans ne doivent pas être occupés à des travaux comportant l’exposition au benzène ou à des produits renfermant du benzène;
-toutefois cette interdiction peut ne pas s’appliquer aux jeunes gens recevant une éducation ou une formation s’ils sont sous un contrôle technique et médical adéquat.
-Art. 12
-Le mot «Benzène» et les symboles de danger nécessaires doivent être clairement
-visibles sur tout récipient contenant du benzène ou des produits renfermant du
-benzène.
-Art. 13
-Chaque Membre doit prendre toutes mesures utiles afin que tout travailleur exposé
-au benzène ou à des produits renfermant du benzène reçoive les instructions appropriées sur les mesures de prévention à prendre en vue de sauvegarder la santé et
-d’éviter les accidents, ainsi que sur les mesures à prendre au cas où des symptômes
-d’intoxication se manifesteraient.
-Art. 14
+<sup>2.</sup> Après consultation des organisations les plus représentatives des employeurs et des travailleurs intéressées, s’il en existe, l’autorité compétente dans chaque pays peut accorder des dérogations aux obligations visées au par. 1 du présent article à l’égard de catégories déterminées de travailleurs.
+
+###### Art. 10
+
+<sup>1.</sup>
+
+Les examens médicaux prévus au par. 1 de l’art. 9 de la présente convention doivent:
+
+- a) être effectués sous la responsabilité d’un médecin qualifié agréé par l’autorité compétente, avec l’aide, le cas échéant, de laboratoires compétents;
+- b) être attestés de façon appropriée.
+
+<sup>2.</sup> Ces examens médicaux ne doivent entraîner aucune dépense pour les travailleurs.
+
+###### Art. 11
+
+<sup>1.</sup> Les femmes en état de grossesse médicalement constatée et les mères pendant l’allaitement ne doivent pas être occupées à des travaux comportant l’exposition au benzène ou aux produits renfermant du benzène.
+
+<sup>2.</sup> Les jeunes gens de moins de dix‑huit ans ne doivent pas être occupés à des travaux comportant l’exposition au benzène ou à des produits renfermant du benzène; toutefois cette interdiction peut ne pas s’appliquer aux jeunes gens recevant une éducation ou une formation s’ils sont sous un contrôle technique et médical adéquat.
+
+###### Art. 12
+
+Le mot «Benzène» et les symboles de danger nécessaires doivent être clairement visibles sur tout récipient contenant du benzène ou des produits renfermant du benzène.
+
+###### Art. 13
+
+Chaque Membre doit prendre toutes mesures utiles afin que tout travailleur exposé au benzène ou à des produits renfermant du benzène reçoive les instructions appropriées sur les mesures de prévention à prendre en vue de sauvegarder la santé et d’éviter les accidents, ainsi que sur les mesures à prendre au cas où des symptômes d’intoxication se manifesteraient.
+
+###### Art. 14
+
 Chaque Membre qui ratifie la présente convention:
-a)
 
-prendra, par voie de législation ou par toute autre méthode conforme à la
-pratique et aux conditions nationales, les mesures nécessaires pour donner
-effet aux dispositions de la présente convention;
+- a) prendra, par voie de législation ou par toute autre méthode conforme à la pratique et aux conditions nationales, les mesures nécessaires pour donner effet aux dispositions de la présente convention;
+- b) désignera, conformément à la pratique nationale, la ou les personnes auxquelles incombe l’obligation d’assurer l’application des dispositions de la présente convention;
+- c) s’engagera à charger des services d’inspection appropriés du contrôle de l’application des dispositions de la présente convention, ou à vérifier qu’une inspection adéquate est assurée.
 
-b)
+###### Art. 15
 
-désignera, conformément à la pratique nationale, la ou les personnes
-auxquelles incombe l’obligation d’assurer l’application des dispositions de la
-présente convention;
+Les ratifications formelles de la présente convention seront communiquées au Directeur général du Bureau international du Travail et par lui enregistrées.
 
-c)
+###### Art. 16
 
-s’engagera à charger des services d’inspection appropriés du contrôle de
-l’application des dispositions de la présente convention, ou à vérifier qu’une
-inspection adéquate est assurée.
+<sup>1.</sup> La présente convention ne liera que les Membres de l’Organisation internationale du Travail dont la ratification aura été enregistrée par le Directeur général.
 
-Art. 15
-Les ratifications formelles de la présente convention seront communiquées au
-Directeur général du Bureau international du Travail et par lui enregistrées.
+<sup>2.</sup> Elle entrera en vigueur douze mois après que les ratifications de deux Membres auront été enregistrées par le Directeur général.
 
-4
+<sup>3.</sup> Par la suite, cette convention entrera en vigueur pour chaque Membre douze mois après la date où sa ratification aura été enregistrée.
 
-Protection contre les risques d’intoxication dus au benzène
+###### Art. 17
 
-0.832.326
+<sup>1.</sup> Tout Membre ayant ratifié la présente convention peut la dénoncer à l’expiration d’une période de dix années après la date de la mise en vigueur initiale de la convention, par un acte communiqué au Directeur général du Bureau international du Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après avoir été enregistrée.
 
-Art. 16
-1. La présente convention ne liera que les Membres de l’Organisation internationale
-du Travail dont la ratification aura été enregistrée par le Directeur général.
-2. Elle entrera en vigueur douze mois après que les ratifications de deux Membres
-auront été enregistrées par le Directeur général.
-3. Par la suite, cette convention entrera en vigueur pour chaque Membre douze mois
-après la date où sa ratification aura été enregistrée.
-Art. 17
-1. Tout Membre ayant ratifié la présente convention peut la dénoncer à l’expiration
-d’une période de dix années après la date de la mise en vigueur initiale de la
-convention, par un acte communiqué au Directeur général du Bureau international
-du Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
-avoir été enregistrée.
-2. Tout Membre ayant ratifié la présente convention qui, dans le délai d’une année
-après l’expiration de la période de dix années mentionnée au paragraphe précédent,
-ne fera pas usage de la faculté de dénonciation prévue par le présent article sera lié
-pour une nouvelle période de dix années et, par la suite, pourra dénoncer la présente
-convention à l’expiration de chaque période de dix années dans les conditions prévues au présent article.
-Art. 18
-1. Le Directeur général du Bureau international du Travail notifiera à tous les
-Membres de l’Organisation internationale du Travail l’enregistrement de toutes les
-ratifications et dénonciations qui lui seront communiquées par les Membres de
-l’Organisation.
-2. En notifiant aux Membres de l’Organisation l’enregistrement de la deuxième
-ratification qui lui aura été communiquée, le Directeur général appellera l’attention
-des Membres de l’Organisation sur la date à laquelle la présente convention entrera
-en vigueur.
-Art. 19
-Le Directeur général du Bureau international du Travail communiquera au Secrétaire
-général des Nations Unies, aux fins d’enregistrement, conformément à l’art. 102 de
-la Charte des Nations Unies3, des renseignements complets au sujet de toutes
-ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément
-aux articles précédents.
+<sup>2.</sup> Tout Membre ayant ratifié la présente convention qui, dans le délai d’une année après l’expiration de la période de dix années mentionnée au paragraphe précédent, ne fera pas usage de la faculté de dénonciation prévue par le présent article sera lié pour une nouvelle période de dix années et, par la suite, pourra dénoncer la présente convention à l’expiration de chaque période de dix années dans les conditions prévues au présent article.
 
-3
+###### Art. 18
 
-RS 0.120
+<sup>1.</sup> Le Directeur général du Bureau international du Travail notifiera à tous les Membres de l’Organisation internationale du Travail l’enregistrement de toutes les ratifications et dénonciations qui lui seront communiquées par les Membres de l’Organisation.
 
-5
+<sup>2.</sup> En notifiant aux Membres de l’Organisation l’enregistrement de la deuxième ratification qui lui aura été communiquée, le Directeur général appellera l’attention des Membres de l’Organisation sur la date à laquelle la présente convention entrera en vigueur.
 
-0.832.326
+###### Art. 19
 
-Prévention des maladies professionnelles
+Le Directeur général du Bureau international du Travail communiquera au Secrétaire général des Nations Unies, aux fins d’enregistrement, conformément à l’art. 102 de la Charte des Nations Unies[^3], des renseignements complets au sujet de toutes ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément aux articles précédents.
 
-Art. 20
-Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application
-de la présente convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la
-Conférence la question de sa révision totale ou partielle.
-Art. 21
-1. Au cas où la Conférence adopterait une nouvelle convention portant révision
-totale ou partielle de la présente convention, et à moins que la nouvelle convention
-ne dispose autrement:
-a)
+###### Art. 20
 
-la ratification par un Membre de la nouvelle convention portant révision
-entraînerait de plein droit, nonobstant l’art. 17 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention
-portant révision soit entrée en vigueur;
+Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application de la présente convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la Conférence la question de sa révision totale ou partielle.
 
-b)
+###### Art. 21
 
-à partir de la date de l’entrée en vigueur de la nouvelle convention portant
-révision, la présente convention cesserait d’être ouverte à la ratification des
-Membres.
+<sup>1.</sup>
 
-2. La présente convention demeurerait en tout cas en vigueur dans sa forme et
-teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la
-convention portant révision.
-Art. 22
-Les versions française et anglaise du texte de la présente convention font également
-foi.
+Au cas où la Conférence adopterait une nouvelle convention portant révision totale ou partielle de la présente convention, et à moins que la nouvelle convention ne dispose autrement:
 
-6
+- a) la ratification par un Membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’art. 17 ci‑dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention portant révision soit entrée en vigueur;
+- b) à partir de la date de l’entrée en vigueur de la nouvelle convention portant révision, la présente convention cesserait d’être ouverte à la ratification des Membres.
 
-0.832.326
+<sup>2.</sup> La présente convention demeurerait en tout cas en vigueur dans sa forme et teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention portant révision.
 
-Protection contre les risques d’intoxication dus au benzène
+###### Art. 22
 
-Champ d’application le 26 novembre 2004
-Etats parties
+Les versions française et anglaise du texte de la présente convention font également foi.
 
-Ratification
-Déclaration de
-succession (S)
+Champ d’application le 2 septembre 2010
 
-Allemagne
-Bolivie
-Bosnie et Herzégovine
-Brésil
-Chili
-Colombie
-Côte d’Ivoire
-Croatie
-Cuba
-Equateur
-Espagne
-Finlande
-France
-Comores
-Guadeloupe
-Martinique
-Nouvelle-Calédonie
-Polynésie française
-Réunion
-Saint-Pierre-et-Miquelon
-Grèce
-Guinée
-Guyana
-Hongrie
-Inde
-Iraq
-Israël
-Italie
-Koweït
-Liban
-Macédoine
-Malte
-Maroc
-Nicaragua
-République tchèque
-Roumanie
-Serbie-et-Monténégro
-Slovaquie
-Slovénie
+| Etats parties | Ratification<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+|---|---|---|---|---|
+| Allemagne | 26 septembre | 1973 | 26 septembre | 1974 |
+| Bolivie | 31 janvier | 1977 | 31 janvier | 1978 |
+| Bosnie et Herzégovine | 2 juin | 1993 S | 2 juin | 1993 |
+| Brésil | 24 mars | 1993 | 24 mars | 1994 |
+| Chili | 14 octobre | 1994 | 14 octobre | 1995 |
+| Colombie | 16 novembre | 1976 | 16 novembre | 1977 |
+| Côte d’Ivoire | 21 février | 1973 | 21 février | 1974 |
+| Croatie | 8 octobre | 1991 S | 8 octobre | 1991 |
+| Cuba | 17 novembre | 1972 | 17 novembre | 1973 |
+| Equateur | 27 mars | 1975 | 27 mars | 1976 |
+| Espagne | 8 mai | 1973 | 8 mai | 1974 |
+| Finlande | 13 janvier | 1976 | 13 janvier | 1977 |
+| France | 30 juin | 1972 | 27 juillet | 1973 |
+| [tab]Comores | 27 novembre | 1974 | 27 novembre | 1974 |
+| [tab]Guadeloupe | 27 novembre | 1974 | 27 novembre | 1974 |
+| [tab]Martinique | 27 novembre | 1974 | 27 novembre | 1974 |
+| [tab]Nouvelle-Calédonie | 27 novembre | 1974 | 27 novembre | 1974 |
+| [tab]Polynésie française | 27 novembre | 1974 | 27 novembre | 1974 |
+| [tab]Réunion | 27 novembre | 1974 | 27 novembre | 1974 |
+| [tab]Saint-Pierre-et-Miquelon | 27 novembre | 1974 | 27 novembre | 1974 |
+| Grèce | 24 janvier | 1977 | 24 janvier | 1978 |
+| Guinée | 26 mai | 1977 | 26 mai | 1978 |
+| Guyana | 10 janvier | 1983 S | 10 janvier | 1983 |
+| Hongrie | 11 septembre | 1972 | 11 septembre | 1973 |
+| Inde | 11 juin | 1991 | 11 juin | 1992 |
+| Iraq | 27 juillet | 1972 | 27 juillet | 1973 |
+| Israël | 21 juin | 1979 | 21 juin | 1980 |
+| Italie | 23 juin | 1981 | 23 juin | 1982 |
+| Koweït | 29 mars | 1974 | 29 mars | 1975 |
+| Liban | 23 février | 2000 | 23 février | 2001 |
+| Luxembourg | 8 avril | 2008 | 8 avril | 2009 |
+| Macédoine | 17 novembre | 1991 S | 17 novembre | 1991 |
+| Malte | 18 mai | 1990 | 18 mai | 1991 |
+| Maroc | 22 juillet | 1974 | 22 juillet | 1975 |
+| Monténégro | 3 juin | 2006 S | 3 juin | 2006 |
+| Nicaragua | 1<sup>er</sup> octobre | 1981 | 1<sup>er</sup> octobre | 1982 |
+| République tchèque | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
+| Roumanie | 6 novembre | 1975 | 6 novembre | 1976 |
+| Serbie | 24 novembre | 2000 S | 24 juin | 1976 |
+| Slovaquie | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
+| Slovénie | 29 mai | 1992 S | 29 mai | 1992 |
+| Suisse | 25 mars | 1975 | 25 mars | 1976 |
+| Syrie | 7 février | 1977 | 7 février | 1978 |
+| Uruguay | 2 juin | 1977 | 2 juin | 1978 |
+| Zambie | 24 mai | 1973 | 24 mai | 1974 |
 
-26 septembre
-31 janvier
-2 juin
-24 mars
-14 octobre
-16 novembre
-21 février
-8 octobre
-17 novembre
-27 mars
-8 mai
-13 janvier
-30 juin
-27 novembre
-27 novembre
-27 novembre
-27 novembre
-27 novembre
-27 novembre
-27 novembre
-24 janvier
-26 mai
-10 janvier
-11 septembre
-11 juin
-27 juillet
-21 juin
-23 juin
-29 mars
-23 février
-17 novembre
-18 mai
-22 juillet
-1er octobre
-1er janvier
-6 novembre
-24 novembre
-1er janvier
-29 mai
-
-Entrée en vigueur
-
-1973
-1977
-1993 S
-1993
-1994
-1976
-1973
-1991 S
-1972
-1975
-1973
-1976
-1972
-1974
-1974
-1974
-1974
-1974
-1974
-1974
-1977
-1977
-1983 S
-1972
-1991
-1972
-1979
-1981
-1974
-2000
-1991 S
-1990
-1974
-1981
-1993 S
-1975
-2000 S
-1993 S
-1992 S
-
-26 septembre
-31 janvier
-2 juin
-24 mars
-14 octobre
-16 novembre
-21 février
-8 octobre
-17 novembre
-27 mars
-8 mai
-13 janvier
-27 juillet
-27 novembre
-27 novembre
-27 novembre
-27 novembre
-27 novembre
-27 novembre
-27 novembre
-24 janvier
-26 mai
-10 janvier
-11 septembre
-11 juin
-27 juillet
-21 juin
-23 juin
-29 mars
-23 février
-17 novembre
-18 mai
-22 juillet
-1er octobre
-1er janvier
-6 novembre
-24 juin
-1er janvier
-29 mai
-
-1974
-1978
-1993
-1994
-1995
-1977
-1974
-1991
-1973
-1976
-1974
-1977
-1973
-1974
-1974
-1974
-1974
-1974
-1974
-1974
-1978
-1978
-1983
-1973
-1992
-1973
-1980
-1982
-1975
-2001
-1991
-1991
-1975
-1982
-1993
-1976
-1976
-1993
-1992
-
-7
-
-0.832.326
-
-Prévention des maladies professionnelles
-
-Etats parties
-
-Ratification
-Déclaration de
-succession (S)
-
-Suisse
-Syrie
-Uruguay
-Zambie
-
-25 mars
-7 février
-2 juin
-24 mai
-
-8
-
-Entrée en vigueur
-
-1975
-1977
-1977
-1973
-
-25 mars
-7 février
-2 juin
-24 mai
-
-1976
-1978
-1978
-1974
+[^1]: Art. 1 al. 1 let. b de l’AF du 26 nov. 1974 (RO 1976 687)
+[^2]: RS 0.820.1
+[^3]: RS 0.120
