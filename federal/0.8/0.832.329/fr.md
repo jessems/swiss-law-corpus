@@ -4,8 +4,8 @@ sr: "0.832.329"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1862_1862_1862"
 title: "Convention n<sup>o</sup> 139 du 24 juin 1974 concernant la prévention et le contrôle des risques professionnels causés par les substances et agents cancérogènes (avec recommandation)"
 lang: "fr"
-version: "2004-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1862_1862_1862/20041126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1862_1862_1862-20041126-fr-pdf-a.pdf"
+version: "2010-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1862_1862_1862/20100902/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1862_1862_1862-20100902-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,9 @@ Approuvée par l’Assemblée fédérale le 18 mars 19761
 Instrument de ratification déposé par la Suisse le 28 octobre 1976
 Entrée en vigueur pour la Suisse le 28 octobre 1977
 
-(Etat le 26 avril 2005)
+(Etat le 2
+
+septembre 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -38,12 +40,14 @@ cancer, avec lesquelles l’Organisation internationale du Travail collabore;
 Après avoir décidé d’adopter diverses propositions relatives à la prévention et au
 contrôle des risques professionnels causés par les substances et agents cancérogènes,
 question qui constitue le cinquième point à l’ordre du jour de la session;
-Après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
+Après avoir décidé que ces propositions prendraient la forme d’une convention
+internationale,
 adopte, ce vingt-quatrième jour de juin mil neuf cent soixante-quatorze, la convention ci-après, qui sera dénommée Convention sur le cancer professionnel, 1974.
 Art. 1
 1. Tout Membre qui ratifie la présente convention devra déterminer périodiquement
-les substances et agents cancérogènes auxquels l’exposition professionnelle sera interdite ou soumise à autorisation ou à contrôle ainsi que ceux auxquels s’appliquent
-d’autres dispositions de la présente convention.
+les substances et agents cancérogènes auxquels l’exposition professionnelle sera
+interdite ou soumise à autorisation ou à contrôle ainsi que ceux auxquels
+s’appliquent d’autres dispositions de la présente convention.
 2. Une dérogation à l’interdiction ne pourra être accordée que par un acte
 d’autorisation individuel spécifiant les conditions à remplir.
 RO 1977 1862; FF 1975 II 370
@@ -65,8 +69,9 @@ conviendra de prendre en considération les plus récentes données contenues da
 recueils de directives pratiques ou les guides que le Bureau international du Travail
 pourrait élaborer ainsi que les informations émanant d’autres organismes compétents.
 Art. 2
-1. Tout Membre qui ratifie la présente convention devra s’efforcer de faire remplacer les substances et agents cancérogènes auxquels les travailleurs peuvent être exposés au cours de leur travail par des substances ou agents non cancérogènes ou par
-des substances ou agents moins nocifs; dans le choix des substances ou agents de
+1. Tout Membre qui ratifie la présente convention devra s’efforcer de faire remplacer les substances et agents cancérogènes auxquels les travailleurs peuvent être
+exposés au cours de leur travail par des substances ou agents non cancérogènes ou
+par des substances ou agents moins nocifs; dans le choix des substances ou agents de
 remplacement, il conviendra de tenir compte de leurs propriétés cancérogènes, toxiques ou autres.
 2. Le nombre des travailleurs exposés à des substances ou agents cancérogènes ainsi
 que la durée et le niveau de l’exposition devront être réduits au minimum compatible
@@ -119,9 +124,8 @@ auront été enregistrées par le Directeur général.
 après la date où sa ratification aura été enregistrée.
 Art. 9
 1. Tout Membre ayant ratifié la présente convention peut la dénoncer à l’expiration
-d’une période de dix années après la date de la mise en vigueur initiale de la
-convention, par un acte communiqué au Directeur général du Bureau international
-du Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
+d’une période de dix années après la date de la mise en vigueur initiale de la convention, par un acte communiqué au Directeur général du Bureau international du
+Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
 avoir été enregistrée.
 2. Tout Membre ayant ratifié la présente convention qui, dans le délai d’une année
 après l’expiration de la période de dix années mentionnée au paragraphe précédent,
@@ -146,9 +150,8 @@ Prévention des maladies professionnelles
 Art. 11
 Le Directeur général du Bureau international du Travail communiquera au Secrétaire
 général des Nations Unies, aux fins d’enregistrement, conformément à l’art. 102 de
-la Charte des Nations Unies4, des renseignements complets au sujet de toutes
-ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément
-aux articles précédents.
+la Charte des Nations Unies4, des renseignements complets au sujet de toutes ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément aux
+articles précédents.
 Art. 12
 Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application
 de la présente convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la
@@ -160,8 +163,7 @@ ne dispose autrement:
 a)
 
 la ratification par un Membre de la nouvelle convention portant révision
-entraînerait de plein droit, nonobstant l’art. 9 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention
-portant révision soit entrée en vigueur;
+entraînerait de plein droit, nonobstant l’art. 9 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention portant révision soit entrée en vigueur;
 
 b)
 
@@ -169,8 +171,8 @@ b)
 révision, la présente convention cesserait d’être ouverte à la ratification des
 Membres.
 
-2. La présente convention demeurerait en tout cas en vigueur dans sa forme et teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention
-portant révision.
+2. La présente convention demeurerait en tout cas en vigueur dans sa forme et
+teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention portant révision.
 Art. 14
 Les versions française et anglaise du texte de la présente convention font également
 foi.
@@ -215,6 +217,7 @@ tenir compte de leurs propriétés cancérogènes, toxiques ou autres.
 que la durée et le niveau de l’exposition devraient être réduits au minimum compatible avec la sécurité.
 3. (1) L’autorité compétente devrait prescrire les mesures à prendre pour protéger
 les travailleurs contre les risques d’exposition aux substances ou agents cancérogènes.
+(2) L’autorité compétente devrait tenir ces mesures à jour en prenant en considération les recueils de directives pratiques ou les guides que le Bureau international du Travail pourrait élaborer, les conclusions des réunions d’experts
 
 5
 
@@ -222,10 +225,8 @@ les travailleurs contre les risques d’exposition aux substances ou agents canc
 
 Prévention des maladies professionnelles
 
-(2) L’autorité compétente devrait tenir ces mesures à jour en prenant en
-considération les recueils de directives pratiques ou les guides que le Bureau
-international du Travail pourrait élaborer, les conclusions des réunions
-d’experts qui pourraient être convoquées par le Bureau international du Travail ainsi que toutes informations émanant d’autres organismes compétents.
+qui pourraient être convoquées par le Bureau international du Travail ainsi
+que toutes informations émanant d’autres organismes compétents.
 4. (1) Les employeurs devraient s’efforcer de recourir à des procédés de travail qui
 ne donnent pas lieu à la formation, ni surtout à l’émission dans le milieu de
 travail de substances ou d’agents cancérogènes en tant que produit principal,
@@ -234,7 +235,8 @@ produit intermédiaire, sous-produit, déchet ou autre.
 n’est pas possible, les employeurs devraient, en consultation avec les travailleurs et leurs organisations et compte tenu des avis émanant de sources
 autorisées – et notamment des services de médecine du travail –, mettre en
 œuvre tous les moyens appropriés en vue de supprimer l’exposition ou de
-réduire au minimum le nombre des personnes exposées, la durée et les niveaux d’exposition.
+réduire au minimum le nombre des personnes exposées, la durée et les
+niveaux d’exposition.
 (3) Les employeurs devraient, dans des cas à déterminer par l’autorité compétente, prendre les dispositions nécessaires pour surveiller systématiquement
 la durée et les niveaux d’exposition aux substances ou agents cancérogènes
 dans l’environnement de travail.
@@ -255,16 +257,13 @@ conclusions des réunions d’experts que le Bureau international du Travail pou
 convoquer ainsi que les informations émanant d’autres organismes compétents.
 8. L’autorité compétente peut accorder des dérogations à l’interdiction par un acte
 d’autorisation individuel précisant:
-a)
 
 6
 
+a)
+
 les mesures techniques, les mesures d’hygiène et les mesures de protection
 individuelle à appliquer;
-
-Risques professionnels causés par les substances cancérogènes
-
-0.832.329
 
 b)
 
@@ -274,16 +273,20 @@ c)
 
 les données à enregistrer;
 
+Risques professionnels causés par les substances cancérogènes
+
 d)
 
-les qualifications professionnelles requises des personnes chargées de
-surveiller l’exposition à ces substances ou agents.
+0.832.329
+
+les qualifications professionnelles requises des personnes chargées de surveiller l’exposition à ces substances ou agents.
 
 9. (1) Pour les substances et agents soumis à autorisation ou à contrôle, l’autorité
 compétente devrait:
 a) obtenir les avis nécessaires notamment quant à l’existence de produits
-ou méthodes de remplacement, quant aux mesures techniques, aux mesures d’hygiène et aux mesures de protection individuelle et quant à la
-surveillance médicale ou aux examens ou investigations à pratiquer
+ou méthodes de remplacement, quant aux mesures techniques, aux
+mesures d’hygiène et aux mesures de protection individuelle et quant à
+la surveillance médicale ou aux examens ou investigations à pratiquer
 avant, pendant et après l’affectation des travailleurs à des tâches comportant l’exposition aux substances ou agents en cause;
 b) exiger que les mesures appropriées soient prises.
 (2) L’autorité compétente devrait en outre établir les critères permettant de
@@ -328,7 +331,8 @@ travailleurs.
 
 Prévention des maladies professionnelles
 
-14. Si, à la suite de toute action prise en vertu de la présente recommandation, il apparaît inopportun de continuer à exposer un travailleur à des substances ou agents
+14. Si, à la suite de toute action prise en vertu de la présente recommandation, il
+apparaît inopportun de continuer à exposer un travailleur à des substances ou agents
 cancérogènes du fait de son emploi normal, tous les moyens raisonnables devraient
 être mis en œuvre pour muter ce travailleur à un autre emploi convenable.
 15. (1) L’autorité compétente devrait, dès que possible, élaborer et maintenir, avec
@@ -339,7 +343,8 @@ b) l’échange d’informations.
 (2) Pour établir un tel système d’enregistrement des données et d’échange
 d’informations, il conviendrait de prendre en considération l’aide que peuvent apporter les organisations internationales et nationales, y compris les
 organisations d’employeurs et de travailleurs, ainsi que les employeurs individuels.
-(3) En cas de fermeture d’une entreprise, les données et les informations recueillies en application du présent paragraphe devraient être traitées selon les directives de l’autorité compétente.
+(3) En cas de fermeture d’une entreprise, les données et les informations recueillies en application du présent paragraphe devraient être traitées selon les
+directives de l’autorité compétente.
 (4) Dans tout pays où l’autorité compétente n’établirait pas un tel système
 d’enregistrement des données et des informations, les employeurs devraient,
 en consultation avec les représentants des travailleurs, s’efforcer d’appliquer
@@ -349,8 +354,7 @@ IV. Information et éducation
 16. (1) L’autorité compétente devrait promouvoir des études épidémiologiques et
 autres ainsi que rassembler et diffuser des informations concernant les risques de cancer professionnel, avec le concours, le cas échéant, d’organisations nationales et internationales, y compris les organisations d’employeurs
 et de travailleurs.
-(2) Elle devrait s’efforcer d’établir des critères pour déterminer le pouvoir
-cancérogène d’une substance ou d’un agent.
+(2) Elle devrait s’efforcer d’établir des critères pour déterminer le pouvoir cancérogène d’une substance ou d’un agent.
 17. L’autorité compétente devrait élaborer, pour les employeurs et les travailleurs,
 des manuels d’éducation adéquats concernant les substances et agents susceptibles
 de provoquer le cancer professionnel.
@@ -397,7 +401,8 @@ dispositions de la présente recommandation, ou vérifier qu’une inspection
 adéquate est assurée.
 
 23. En donnant effet aux dispositions de la présente recommandation, l’autorité
-compétente devrait consulter les organisations les plus représentatives des employeurs et des travailleurs intéressées.
+compétente devrait consulter les organisations les plus représentatives des
+employeurs et des travailleurs intéressées.
 
 9
 
@@ -405,7 +410,7 @@ compétente devrait consulter les organisations les plus représentatives des em
 
 Prévention des maladies professionnelles
 
-Champ d’application le 26 novembre 2004
+Champ d’application le 2 septembre 20105
 Etats parties
 
 Ratification
@@ -433,20 +438,20 @@ Islande
 Italie
 Japon
 Liban
+Luxembourg
 Macédoine
+Monténégro
 Nicaragua
 Norvège
 Pérou
 Portugal
 République tchèque
-Serbie-et-Monténégro
+Serbie
 Slovaquie
 Slovénie
 Suède
 Suisse
 Syrie
-Uruguay
-Venezuela
 
 16 mai
 23 août
@@ -469,7 +474,9 @@ Venezuela
 23 juin
 26 juillet
 23 février
+8 avril
 17 novembre
+3 juin
 1er octobre
 14 juin
 16 novembre
@@ -481,10 +488,10 @@ Venezuela
 23 septembre
 28 octobre
 1er février
-31 juillet
-5 juillet
 
-*
+5
+
+10
 
 Entrée en vigueur
 
@@ -509,7 +516,9 @@ Entrée en vigueur
 1981
 1977
 2000
+2008
 1991 S
+2006 S
 1981
 1977
 1976
@@ -521,8 +530,6 @@ Entrée en vigueur
 1975
 1976
 1979
-1980
-1983
 
 16 mai
 23 août
@@ -545,7 +552,9 @@ Entrée en vigueur
 23 juin
 26 juillet
 23 février
+8 avril
 17 novembre
+3 juin
 1er octobre
 14 juin
 16 novembre
@@ -557,15 +566,6 @@ Entrée en vigueur
 23 septembre
 28 octobre
 1er février
-31 juillet
-5 juillet
-
-Déclarations, voir ci-après.
-
-Déclaration
-Danemark
-La convention n’est pas applicable au Groenland et aux Iles Féroé.
-10
 
 1980
 1977
@@ -588,7 +588,9 @@ La convention n’est pas applicable au Groenland et aux Iles Féroé.
 1982
 1978
 2001
+2009
 1991
+2006
 1982
 1978
 1977
@@ -600,5 +602,56 @@ La convention n’est pas applicable au Groenland et aux Iles Féroé.
 1976
 1977
 1980
+
+RO 1977 1872, 1982 1829, 1983 265, 1985 1799, 1987 1359, 1992 938, 2005 1861 et
+2010 4945.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+0.832.329
+
+Risques professionnels causés par les substances cancérogènes
+
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
+Ukraine
+Uruguay
+Venezuela
+
+17 juin
+31 juillet
+5 juillet
+
+*
+
+Entrée en vigueur
+
+2010
+1980
+1983
+
+17 juin
+31 juillet
+5 juillet
+
+2011
 1981
 1984
+
+Déclarations, voir ci-après.
+
+Déclaration
+Danemark
+La convention n’est pas applicable au Groenland et aux Iles Féroé.
+
+11
+
+0.832.329
+
+12
+
+Prévention des maladies professionnelles

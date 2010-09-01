@@ -4,8 +4,8 @@ sr: "0.832.329"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1862_1862_1862"
 title: "Übereinkommen Nr. 139 vom 24. Juni 1974 über die Verhütung und Bekämpfung der durch krebserzeugende Stoffe und Einwirkungen verursachten Berufsgefahren (mit Empfehlung)"
 lang: "de"
-version: "2004-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1862_1862_1862/20041126/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1862_1862_1862-20041126-de-pdf-a.pdf"
+version: "2010-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1862_1862_1862/20100902/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1862_1862_1862-20100902-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Genehmigt von der Bundesversammlung am 18. März 19762
 Schweizerische Ratifikationsurkunde hinterlegt am 28. Oktober 1976
 In Kraft getreten für die Schweiz am 28. Oktober 1977
 
-(Stand am 26. April 2005)
+(Stand am 2. September 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -385,8 +385,7 @@ entsprechend seinen innerstaatlichen Gepflogenheiten die Stellen oder Personen b
 
 c)
 
-geeignete Aufsichtsdienste mit der Überwachung der Durchführung der Bestimmungen dieser Empfehlung beauftragen oder sich vergewissern, dass
-eine angemessene Aufsicht ausgeübt wird.
+geeignete Aufsichtsdienste mit der Überwachung der Durchführung der Bestimmungen dieser Empfehlung beauftragen oder sich vergewissern, dass eine angemessene Aufsicht ausgeübt wird.
 
 23. Bei der Durchführung der Bestimmungen dieser Empfehlung sollte die zuständige Stelle die massgebenden beteiligten Arbeitgeber- und Arbeitnehmerverbände
 anhören.
@@ -397,7 +396,7 @@ anhören.
 
 Verhütung von Berufskrankheiten
 
-Geltungsbereich am 26. November 2004
+Geltungsbereich am 2. September 20106
 Vertragsstaaten
 
 Ratifikation
@@ -413,7 +412,7 @@ Bosnien und Herzegowina
 Brasilien
 Dänemark*
 Deutschland
-Ekuador
+Ecuador
 Finnland
 Frankreich
 Guinea
@@ -425,21 +424,20 @@ Italien
 Japan
 Kroatien
 Libanon
+Luxemburg
 Mazedonien
+Montenegro
 Nicaragua
 Norwegen
 Peru
 Portugal
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Syrien
 Tschechische Republik
-Ungarn
-Uruguay
-Venezuela
 
 16. Mai
 1979
@@ -479,9 +477,13 @@ Venezuela
 1977
 8. Oktober
 1991 N
-23. Februar
 2000
+23. Februar
+8. April
+2008
 17. November 1991 N
+3. Juni
+2006 N
 1. Oktober
 1981
 14. Juni
@@ -490,8 +492,8 @@ Venezuela
 3. Mai
 1999
 23. September 1975
-28. Oktober
 1976
+28. Oktober
 24. November 2000 N
 1. Januar
 1993 N
@@ -501,12 +503,6 @@ Venezuela
 1979
 1. Januar
 1993 N
-10. Juni
-1975
-31. Juli
-1980
-5. Juli
-1983
 
 16. Mai
 1980
@@ -548,7 +544,11 @@ Venezuela
 1991
 23. Februar
 2001
+8. April
+2009
 17. November 1991
+3. Juni
+2006
 1. Oktober
 1982
 14. Juni
@@ -569,23 +569,54 @@ Venezuela
 1980
 1. Januar
 1993
-10. Juni
-1976
-31. Juli
-1981
-5. Juli
-1984
 
-*
+6
 
 10
 
-Erklärung siehe hiernach.
+AS 1977 1872, 1982 1829, 1983 265, 1985 1799, 1987 1359, 1992 938, 2005 1861 und
+2010 4945. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+
+0.832.329
 
 Verhütung und Bekämpfung der durch krebserzeugende Stoffe
 und Einwirkungen verursachten Berufsgefahren
 
-0.832.329
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Ukraine
+Ungarn
+Uruguay
+Venezuela
+
+17. Juni
+10. Juni
+31. Juli
+5. Juli
+
+*
+
+Inkrafttreten
+
+2010
+1975
+1980
+1983
+
+17. Juni
+10. Juni
+31. Juli
+5. Juli
+
+2011
+1976
+1981
+1984
+
+Erklärung siehe hiernach.
 
 Erklärung
 Dänemark

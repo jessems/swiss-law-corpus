@@ -4,13 +4,14 @@ sr: "0.832.329"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1862_1862_1862"
 title: "Convenzione n. 139 del 24 giugno 1974 concernente la prevenzione ed il controllo dei rischi professionali cagionati dalle sostanze e dagli agenti cancerogeni (con raccomandazione)"
 lang: "it"
-version: "2004-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1862_1862_1862/20041126/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1862_1862_1862-20041126-it-pdf-a.pdf"
+version: "2010-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1862_1862_1862/20100902/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1862_1862_1862-20100902-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.832.329
 Traduzione1
+
+0.832.329
 
 Convenzione (n. 139)
 concernente la prevenzione ed il controllo
@@ -21,7 +22,7 @@ Approvata dall’Assemblea federale il 18 marzo 19762
 Ratificata dalla Svizzera con strumento depositato il 28 ottobre 1976
 Entrata in vigore per la Svizzera il 28 ottobre 1977
 
-(Stato 26 aprile 2005)
+(Stato 2 settembre 2010)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -41,7 +42,8 @@ internazionale, adotta, il ventiquattresimo giorno del giugno millenovecentosett
 Art. 1
 1. Ciascun Membro che ratifica la presente convenzione deve determinare periodicamente le sostanze e gli agenti cancerogeni, riguardo ai quali l’esposizione professionale deve essere vietata o sottoposta ad autorizzazione oppure a controllo come
 anche quelli cui si applicano altre disposizioni della presente convenzione.
-
+2. Una deroga al divieto può essere unicamente concessa mediante un atto
+d’auto-rizzazione individuale che specifica le condizioni da soddisfare.
 RU 1977 1862; FF 1975 II 343
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’edizione francese della
@@ -57,8 +59,6 @@ RS 0.814.502.1
 
 Prevenzione delle malattie professionali
 
-2. Una deroga al divieto può essere unicamente concessa mediante un atto
-d’auto-rizzazione individuale che specifica le condizioni da soddisfare.
 3. Per stabilire, conformemente al paragrafo 1, le sostanze e gli agenti, occorre tener
 conto dei dati più recenti contenuti nelle raccolte di direttive pratiche o nelle guide che
 l’Ufficio internazionale del lavoro potrebbe elaborare, come anche delle informazioni
@@ -137,15 +137,16 @@ ratificazione e disdetta comunicategli dai Membri dell’Organizzazione.
 2. Il Direttore generale, notificando ai Membri dell’Organizzazione la registrazione
 della seconda ratificazione comunicatagli, avverte i Membri dell’Organizzazione
 circa la data in cui la presente convenzione entrerà in vigore.
-Art. 11
-Il Direttore generale dell’Ufficio internazionale del Lavoro comunica al Segretario
-generale delle Nazioni Unite, per la registrazione, conformemente all’articolo 102
+
 3
 
 0.832.329
 
 Prevenzione delle malattie professionali
 
+Art. 11
+Il Direttore generale dell’Ufficio internazionale del Lavoro comunica al Segretario
+generale delle Nazioni Unite, per la registrazione, conformemente all’articolo 102
 della Carta delle Nazioni Unite4, informazioni complete riguardo a qualsiasi ratificazione e qualsiasi atto di disdetta che ha registrato conformemente agli articoli precedenti.
 Art. 12
 Ogni qualvolta lo giudica necessario, il Consiglio d’amministrazione dell’Ufficio
@@ -153,7 +154,7 @@ internazionale del Lavoro presenta alla Conferenza generale un rapporto sull’a
 giorno della Conferenza il tema della sua revisione totale o parziale.
 Art. 13
 1. Nel caso in cui la Conferenza adottasse una nuova convenzione concernente la
-revisione totale o parziale della presente convenzione, e purché la nuova conven-zione
+revisione totale o parziale della presente convenzione, e purché la nuova convenzione
 non disponga altrimenti:
 a)
 
@@ -235,9 +236,8 @@ delle loro organizzazioni e tenuto conto dei pareri provenienti da fonti
 autorizzate – e segnatamente dai servizi di medicina del lavoro – intraprendere qualsiasi sforzo adeguato per sopprimere l’esposizione o per ridurre al
 minimo il numero delle persone esposte, la durata e il grado d’esposizione.
 (3) I datori di lavoro dovrebbero, in casi da determinare dall’autorità competente,
-adottare le necessarie disposizioni per sorvegliare sistematicamente,
-nell’ambiente di lavoro, la durata e il grado d’esposizione alle sostanze o agli
-agenti cancerogeni.
+adottare le necessarie disposizioni per sorvegliare sistematicamente, nell’ambiente di lavoro, la durata e il grado d’esposizione alle sostanze o agli agenti
+cancerogeni.
 (4) Nel caso in cui sostanze o agenti cancerogeni siano trasportati o depositati,
 dovrebbero essere presi tutti i provvedimenti adeguati per prevenire qualsiasi
 fuga o contaminazione.
@@ -336,7 +336,8 @@ misura ragionevole per trasferire detto lavoratore a un altro posto di lavoro co
 Prevenzione delle malattie professionali
 
 15. (1) L’autorità competente dovrebbe, non appena possibile, elaborare e mantenere,
-in collaborazione con i singoli datori di lavoro e con i rappresentanti dei lavoratori, un sistema di prevenzione del cancro professionale comprendente:
+in collaborazione con i singoli datori di lavoro e con i rappresentanti dei
+lavoratori, un sistema di prevenzione del cancro professionale comprendente:
 a) la registrazione dei dati, il loro aggiornamento, la loro conservazione e
 ritrasmissione;
 b) lo scambio d’informazioni.
@@ -355,7 +356,8 @@ per applicare il presente paragrafo.
 IV. Informazione ed educazione
 16. (1) L’autorità competente dovrebbe promuovere studi epidemiologici e altri
 come anche raccogliere e diffondere informazioni concernenti i rischi del
-cancro professionale, con la collaborazione, se necessario, delle organizzazioni nazionali e internazionali, comprese le organizzazioni dei datori di lavoro e dei lavoratori.
+cancro professionale, con la collaborazione, se necessario, delle organizzazioni nazionali e internazionali, comprese le organizzazioni dei datori di
+lavoro e dei lavoratori.
 (2) Essa dovrebbe adoperarsi per istituire criteri atti a determinare il potere cancerogeno di una sostanza o di un agente.
 17. L’autorità competente dovrebbe elaborare, per i datori di lavoro e i lavoratori,
 manuali d’educazione adeguati concernenti le sostanze e gli agenti che possono
@@ -370,7 +372,7 @@ sostanze o agenti cancerogeni, il rischio derivante sia segnalato adeguamente, n
 luogo di lavoro, a qualsiasi lavoratore che può esservi esposto.
 20. I datori di lavoro dovrebbero istruire i lavoratori, prima della loro attribuzione e,
 in seguito, regolarmente, come anche al momento dell’introduzione di una nuova
-sostanza o di un nuovo agente cancerogeno, riguardo ai rischi inerenti all’esposi-zione
+sostanza o di un nuovo agente cancerogeno, riguardo ai rischi inerenti all’esposizione
 a queste sostanze o agenti cancerogeni nonché circa i provvedimenti necessari.
 
 8
@@ -413,7 +415,7 @@ dei lavoratori interessati.
 
 Prevenzione delle malattie professionali
 
-Campo d’applicazione il 26 novembre 2004
+Campo d’applicazione il 2 settembre 20105
 Stati partecipanti
 
 Ratifica
@@ -425,6 +427,7 @@ Argentina
 Belgio
 Bosnia e Erzegovina
 Brasile
+Ceca, Repubblica
 Croazia
 Danimarca*
 Ecuador
@@ -440,27 +443,28 @@ Irlanda
 Islanda
 Italia
 Libano
+Lussemburgo
 Macedonia
+Montenegro
 Nicaragua
 Norvegia
 Perù
 Portogallo
-Repubblica Ceca
-Serbia e Montenegro
+Serbia
 Siria
 Slovacchia
 Slovenia
 Svezia
 Svizzera
+Ucraina
 Ungheria
-Uruguay
-Venezuela
 
 16 maggio
 15 giugno
 11 ottobre
 2 giugno
 27 giugno
+1° gennaio
 8 ottobre
 6 giugno
 27 marzo
@@ -476,25 +480,23 @@ Venezuela
 21 giugno
 23 giugno
 23 febbraio
+8 aprile
 17 novembre
+3 giugno
 1° ottobre
 14 giugno
 16 novembre
 3 maggio
-1° gennaio
 24 novembre
 1° febbraio
 1° gennaio
 29 maggio
 23 settembre
 28 ottobre
+17 giugno
 10 giugno
-31 luglio
-5 luglio
 
-Riserve e dichiarazioni, vedi qui appresso.
-
-*
+5
 
 10
 
@@ -505,6 +507,7 @@ Entrata in vigore
 1996
 1993 S
 1990
+1993 S
 1991 S
 1978
 1975
@@ -520,27 +523,28 @@ Entrata in vigore
 1991
 1981
 2000
+2008
 1991 S
+2006 S
 1981
 1977
 1976
 1999
-1993 S
 2000 S
 1979
 1993 S
 1992 S
 1975
 1976
+2010
 1975
-1980
-1983
 
 16 maggio
 15 giugno
 11 ottobre
 2 giugno
 27 giugno
+1° gennaio
 8 ottobre
 6 giugno
 10 giugno
@@ -556,27 +560,28 @@ Entrata in vigore
 21 giugno
 23 giugno
 23 febbraio
+8 aprile
 17 novembre
+3 giugno
 1° ottobre
 14 giugno
 16 novembre
 3 maggio
-1° gennaio
 19 agosto
 1° febbraio
 1° gennaio
 29 maggio
 23 settembre
 28 ottobre
+17 giugno
 10 giugno
-31 luglio
-5 luglio
 
 1980
 1979
 1997
 1993
 1991
+1993
 1991
 1979
 1976
@@ -592,26 +597,58 @@ Entrata in vigore
 1992
 1982
 2001
+2009
 1991
+2006
 1982
 1978
 1977
 2000
-1993
 1978
 1980
 1993
 1992
 1976
 1977
+2011
 1976
-1981
-1984
+
+RU 1977 1872, 1982 1829, 1983 265, 1985 1799, 1987 1359, 1992 938, 2005 1861 e
+2010 4945.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
+
+0.832.329
 
 Prevenzione e controllo dei rischi professionali cagionati
 dalle sostanze e dagli agenti cancerogeni
 
-0.832.329
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Uruguay
+Venezuela
+
+31 luglio
+5 luglio
+
+*
+
+Entrata in vigore
+
+1980
+1983
+
+31 luglio
+5 luglio
+
+1981
+1984
+
+Riserve e dichiarazioni, vedi qui appresso.
 
 Dichiarazione
 Danimarca
