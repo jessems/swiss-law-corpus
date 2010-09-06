@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen)"
 lang: "de"
-version: "2010-06-22"
-source: "https://www.lexfind.ch/tolv/68041/de"
+version: "2010-09-07"
+source: "https://www.lexfind.ch/tolv/68043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13265"
 format: "pdf"
 ---
@@ -275,8 +275,6 @@ Kommunikation und Öffentlichkeitsarbeit
 
 Controlling
 
-b.
-
 6.
 
 Rechtsberatung und Beschwerdeinstruktion
@@ -284,6 +282,11 @@ Rechtsberatung und Beschwerdeinstruktion
 7.
 
 öffentliches Beschaffungswesen
+
+8. 4
+b.
+
+öffentlicher Verkehr und Projektentwicklung
 
 Tiefbauamt
 
@@ -409,10 +412,6 @@ Aufsicht über die Ausübung der Volksrechte und über den gesetzmässigen Besta
 
 Rechtshilfe
 
-10.
-
-Gleichstellung von Frau und Mann
-
 b.
 
 c.
@@ -420,6 +419,10 @@ c.
 d.
 
 e.
+
+10.
+
+Gleichstellung von Frau und Mann
 
 11.
 
@@ -687,10 +690,9 @@ Schulpsychologischer Dienst
 Weiterbildung von Lehrpersonen
 
 6.
+c.
 
 Sport
-
-c.
 
 Amt für Berufsbildung und Mittelschule
 
@@ -823,11 +825,11 @@ Strukturverbesserungen (Hoch- und Tiefbau)
 
 Bäuerliches Bodenrecht und Pachtrecht
 
+c.
+
 5.
 
 Viehversicherung
-
-c.
 
 6.
 
@@ -972,8 +974,6 @@ b.
 
 c.
 
-d.
-
 Direktionssekretariat
 1.
 
@@ -1101,8 +1101,9 @@ Suchtmittelabhängige
 Koordination der Zusammenarbeit der mit Gewalt, Drohung und Nachstellung befassten Instanzen und
 Beratungsstellen
 
-Amt für Asyl und Flüchtlinge
+d.
 
+Amt für Asyl und Flüchtlinge
 1.
 
 Sozialhilfe für Asylbewerberinnen und Asylbewerber, Personen mit einem Nichteintretensentscheid, vorläufig
@@ -1234,20 +1235,24 @@ Lotterien, Wetten
 
 transnationale Ehe- und Partnerschaftsvermittlung
 
-–
+2.
+
+d.
 
 Konsumkredit
 
 –
-2.
-
-c.
-
-d.
 
 Schutz vor Passivrauchen 2
 
 Standortentwicklung
+
+3. 4
+
+c.
+
+–
+
 –
 
 Wirtschaftsförderung
@@ -1260,9 +1265,7 @@ Regionale Entwicklung
 
 Tourismus
 
-3.
-
-Öffentlicher Verkehr
+…
 
 4.
 
@@ -1312,3 +1315,7 @@ Fassung gemäss Regierungsratsbeschluss vom 12. Januar 2010, A 2010, 72
 3
 
 Fassung gemäss Regierungsratsbeschluss vom 22. Juni 2010, A 2010, 1253
+
+4
+
+Fassung gemäss Regierungsratsbeschluss vom 7. September 2010, A 2010, 1679
