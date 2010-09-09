@@ -1,140 +1,120 @@
 ---
 jurisdiction: "TI"
 number: "770.110"
-title: "Regolamento concernente le funivie e le sciovie esonerate dalla concessione federale"
+title: "Regolamento di applicazione della Legge cantonale sulle funi metalliche"
 lang: "it"
-version: "2007-04-20"
-source: "https://www.lexfind.ch/tolv/122430/it"
+version: "2010-09-10"
+source: "https://www.lexfind.ch/tolv/122444/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22086"
 format: "pdf"
 ---
 
-7.4.4.1.1: R concernente le funivie e le sciovie esonerate dalla concessione federale - 14 dicembre 1982
-
 7.4.4.1.1
 Regolamento
-concernente le funivie e le sciovie esonerate
-dalla concessione federale
-(del 14 dicembre 1982)
+di applicazione della Legge cantonale sulle funi metalliche (RLFM)
+(del 7 settembre 2010)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visto l’articolo 11 dell’Ordinanza federale del 22 marzo 1972 sulle funivie esenti dalla concessione federale
-e le sciovie;
-visto il concordato intercantonale del 15 ottobre 1951/27 novembre 1972 concernente le funivie e le sciovie
-esonerate dalla concessione federale, approvato dal Consiglio federale il 17 giugno 1955/30 maggio 1973
-ed il relativo regolamento concernente la costruzione e l’esercizio di funivie e sciovie;
-visto il decreto legislativo del 23 giugno 1955 concernente l’adesione del Cantone Ticino al predetto
-concordato intercantonale,
-d e c r e t a :
-[1]
+richiamata la Legge sulle funi metalliche del 17 dicembre 2009 (LFM),
+decreta:
+Scopo e campo di applicazione
 Art. 1
-Il presente regolamento disciplina gli impianti di trasporto a fune, o con altro sistema di
-trazione, adibiti al trasporto di persone e di merci, segnatamente funivie, sciovie, funicolari, ascensori
-inclinati, a cremagliera e simili, piste artificiali per slittini e simili ad esclusione:
-a) degli impianti di trasporto a fune che soggiacciono all’obbligo della concessione federale;
-b) degli impianti di trasporto a fune che servono esclusivamente al trasporto di merci (teleferiche), purché
-non costituiscano pericolo per il traffico o per gli impianti pubblici;
-c) dei telefori disciplinati dalla legge sulle funi metalliche del 13 dicembre 1912.
-[2]
+Il presente regolamento disciplina l’applicazione delle norme della Legge sulle funi
+metalliche del 17 dicembre 2009.
+Autorità competenti
+1La Sezione forestale:
 Art. 2
-Il Dipartimento del territorio (in seguito Dipartimento) è incaricato dell’esecuzione del presente
-regolamento.
-Il Dipartimento svolge i propri compiti tramite la Sezione della mobilità.
-[3]
+a) verifica dal punto di vista formale le notifiche federali concernenti gli impianti a fune metallica
+ai sensi dell’art. 3 della legge e le trasmette all’Ufficio federale dell’aviazione civile (UFAC);
+b) istituisce e tiene aggiornata la banca dati cantonale prevista dall’art. 3 della legge;
+c) ordina la rimozione degli impianti in disuso o non più a beneficio di un’autorizzazione;
+d) fa rimuovere, previa diffida, gli impianti in disuso e senza proprietario conosciuto che
+costituiscono un ostacolo alla navigazione aerea o intralciano la gestione del bosco;
+e) persegue e giudica le contravvenzioni previste dalla legge;
+f) nell’ambito del campo di applicazione del presente regolamento, adotta i provvedimenti e
+prende le decisioni non altrimenti attribuite per competenza ad altri servizi.
+2Gli Uffici forestali di circondario:
+a) ricevono le notifiche federali concernenti gli impianti a fune metallica ai sensi dell’art. 3 della
+legge e le verificano dal punto di vista formale e tecnico;
+b) esaminano le richieste di rilascio o di rinnovo dell’autorizzazione d’esercizio di un impianto a
+fune metallica e curano la relativa procedura istruttoria;
+c) rilasciano l’autorizzazione d’esercizio di un impianto a fune metallica;
+d) ricevono la comunicazione dell’avvenuto smantellamento di un impianto a fune metallica;
+e) svolgono il compito di vigilanza previsto dalla legge.
+Banca dati cantonale
+1Nella banca dati cantonale sono inseriti i dati relativi a tutti gli impianti a fune metallica
 Art. 3
-Per la costruzione e l’esercizio degli impianti di cui all’art. 1 è applicabile la procedura prevista
-dalla legge edilizia e dal relativo regolamento d’applicazione, tranne che per le mini-sciovie di cui all’art. 5
-del presente regolamento.
-[4]
-1
+e i dati relativi ai cavi portanti delle condotte aeree ritenuti importanti per la sicurezza della
+navigazione aerea.
+2Sono importanti i cavi portanti che si trovano su terreno particolarmente esposto, come ad
+esempio quelli che attraversano valli, superano pareti rocciose o che si trovano su luoghi
+potenzialmente idonei a operazioni con mezzi aerei, anche in prossimità del suolo.
+Autorizzazione d’esercizio
+1La domanda di autorizzazione d’esercizio di un impianto a fune metallica va inoltrata
 Art. 4
-La messa in esercizio degli impianti è subordinata al rilascio dell’autorizzazione d’esercizio ,
-che deve essere tempestivamente chiesta alla Sezione della mobilità.
-2
-Ricevuta la domanda all’autorizzazione d’esercizio, la Sezione della mobilità svolge un collaudo tecnico, in
-base al quale rilascia l’autorizzazione d’esercizio con le relative condizioni.
-3
-Dopo la messa in esercizio, la Sezione della mobilità ordina la verifica tecnica periodica degli impianti.
-[5]
+all’Ufficio forestale di circondario, mediante il formulario ufficiale, unitamente a una copia dei
+seguenti documenti:
+a) autorizzazione dell’Ufficio federale dell’aviazione civile per ostacoli alla navigazione aerea (se
+necessaria);
+b) licenza edilizia e avviso cantonale;
+c) autocertificazione tecnica dell’impianto (art. 5 cpv. 2 lett. c della legge);
+d) certificato assicurativo per la copertura della responsabilità civile per l’impianto (art. 5 cpv. 2
+lett. d della legge);
+e) garanzia per la copertura dei costi di rimozione (art. 5 cpv. 2 della legge);
+f) contratti di servitù con i proprietari dei fondi dove sorgono i manufatti e dei fondi sorvolati (art.
+5 cpv. 2 lett. e della legge).
+2La richiesta di rinnovo dell’autorizzazione, unitamente ai documenti indicati alle lettere c), d) ed e)
+del precedente capoverso, va inoltrata mediante il formulario ufficiale all’Ufficio forestale di
+circondario almeno tre mesi prima della scadenza dell’autorizzazione.
+
+1
+
+Necessità dell’impianto
 Art. 5
-La domanda per l’autorizzazione ad esercitare una mini-sciovia od un tappeto mobile (impianti
-senza installazioni ﬁsse) deve essere inoltrata alla Sezione della mobilità tramite il Municipio, usando i
-previsti formulari e presentando la documentazione richiesta. Ogni cambiamento d’ubicazione dev’essere
-notificato alla Sezione della mobilità.
-[6]
+L’impianto a fune metallica è considerato necessario ai sensi dell’art. 5 lett b della
+legge se, per il trasporto di materiale, non si può far capo in modo ragionevole e più razionale ad
+altre infrastrutture di trasporto che servono la stessa destinazione.
+Copertura assicurativa
+1Il proprietario dell’impianto deve essere a beneficio di un’assicurazione che copre le
 Art. 6
-L’autorizzazione d’esercizio ha una durata di almeno cinque anni. Una durata inferiore può
-essere stabilita in considerazione di particolari limitazioni riscontrate sull’impianto. Per gli impianti di
-particolare importanza la durata può essere anche superiore, ﬁno a un massimo di venti anni.
-L’autorizzazione può essere rinnovata se sono adempiute le condizioni di legge per la concessione.
-[7]
+conseguenze della responsabilità civile per l’utilizzo dell’impianto di fr. 2’000’000.--.
+2L’importo dell’assicurazione può essere aumentato fino a fr. 5’000’000.-- se l’impianto sorvola
+immobili di valore considerevole.
+Garanzie
 Art. 7
-Il proprietario e l’esercente sono responsabili della costante e buona manutenzione
-dell’impianto. Deve inoltre essere garantita una regolare manutenzione come pure una adeguata copertura
-assicurativa per la responsabilità civile che corrisponda almeno alle raccomandazioni emanate dall’Organo
-di controllo del Concordato IKSS/CITT.
+A garanzia della copertura dei costi di rimozione dell’impianto, in casi motivati, l’Ufficio
+forestale di circondario può chiedere al proprietario di fornire una garanzia bancaria o assicurativa
+a prima richiesta o il deposito di una caparra su un conto vincolato per un valore da definire in
+base ai presumibili costi di rimozione dell’impianto.
+Tasse
+1Per il rilascio e il rinnovo dell’autorizzazione il proprietario dell’impianto è tenuto a
 Art. 8
-
-Per le disposizioni particolari e tecniche si richiamano gli articoli del predetto concordato
-
-intercantonale e del relativo regolamento.
-[8]
-1
+pagare una tassa base di fr. 100.-- e, in base ai dati tecnici, i seguenti supplementi:
+a) supplemento per impianto soggetto a notifica UFAC: fr. 60.--;
+b) supplemento per impianto con altezza massima superiore a 6 metri: fr. 30.--;
+c) supplemento per impianto con lunghezza massima orizzontale superiore a 30 metri: fr. 20.--.
+2Gli importi di cui alle lettere a), b) e c) sono intesi per anno di validità dell’autorizzazione.
+3Restano riservate le tasse amministrative o di decisione previste dalla Legge di procedura per le
+cause amministrative del 19 aprile 1966.
+Ricorsi
 Art. 9
-Gravi o ripetute violazioni delle disposizioni contenute nel concordato e relativo regolamento,
-comporteranno la sospensione o la revoca dell’autorizzazione d’esercizio.
-2
-Se il proprietario rinuncia all’esercizio o se l’autorizzazione d’esercizio è scaduta o revocata l’impianto
-deve essere smantellato a cura e spese dell’ultimo proprietario.
-[9]
+Contro le decisioni della Sezione forestale e degli Uffici forestali di circondario rese in
+applicazione della legge e del presente regolamento è dato ricorso al Consiglio di Stato entro il
+termine di quindici giorni.
+Norma abrogativa
 Art. 10
-I Municipi sono tenuti a vigilare l’osservanza del presente regolamento e a notiﬁcare
-tempestivamente alla Sezione della mobilità eventuali difetti o abusi.
-[10]
-1
+Le Norme per la fissazione delle tasse di autorizzazione per l’impianto di fili a sbalzo e
+teleferiche del 28 settembre 1982 sono abrogate.
+Entrata in vigore
 Art. 11
-Le domande, il collaudo e i successivi controlli tecnici sono soggetti al pagamento delle
-spese e di una tassa di cancelleria da fr. 50.-- a fr. 500.-- a carico dei proprietari degli impianti. Esse sono
-determinate dalla categoria degli impianti sulla base della ripartizione degli oneri ﬁssata nell’ambito del
-Concordato intercantonale e da tipo, scopo, potenza e importanza degli stessi.
+Il presente regolamento viene pubblicato nel Bollettino ufficiale delle leggi e degli atti
+1
+esecutivi ed entra immediatamente in vigore.
+
+Pubblicato nel BU 2010, 390.
+
+1
+
+Entrata in vigore: 10 settembre 2010 - BU 2010, 390.
+
 2
-Le autorizzazioni d’esercizio ed i successivi rinnovi sono soggetti ad una tassa di concessione da fr. 100.-a fr. 2’500.-- (determinata per analogia a quanto stabilito al cpv. 1).
-3
-Gli Enti d’interesse pubblico possono essere esonerati dal pagamento della tassa di cancelleria stabilita al
-cpv. 1.
-Art. 12
-I proprietari degli impianti esistenti, se non già in possesso di regolare autorizzazione, devono
-conformarsi alle norme del presente regolamento, notiﬁcando entro sei mesi l’esistenza dell’impianto al
-Dipartimento.
-Art. 13
-
-Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-[11]
-entra immediatamente in vigore
-. È abrogato il regolamento concernente le funivie e le sciovie esonerate
-dalla concessione federale del 4 febbraio 1975.
-Pubblicato nel BU 1982, 300.
-
-[1]
-[2]
-[3]
-[4]
-[5]
-[6]
-[7]
-[8]
-[9]
-[10]
-[11]
-
-Art. modificato dal R 17.4.2007; in vigore dal 20.4.2007 - BU 2007, 139.
-Art. modificato dal R 17.4.2007; in vigore dal 20.4.2007 - BU 2007, 139; precedente modifica: BU 2003, 354.
-Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 354.
-Art. modificato dal R 17.4.2007; in vigore dal 20.4.2007 - BU 2007, 139.
-Art. modificato dal R 17.4.2007; in vigore dal 20.4.2007 - BU 2007, 139.
-Art. modificato dal R 17.4.2007; in vigore dal 20.4.2007 - BU 2007, 139.
-Art. modificato dal R 17.4.2007; in vigore dal 20.4.2007 - BU 2007, 139.
-Art. modificato dal R 17.4.2007; in vigore dal 20.4.2007 - BU 2007, 139.
-Art. modificato dal R 17.4.2007; in vigore dal 20.4.2007 - BU 2007, 139.
-Art. modificato dal R 17.4.2007; in vigore dal 20.4.2007 - BU 2007, 139.
-Entrata in vigore: 21 dicembre 1982 - BU 1982, 300.
