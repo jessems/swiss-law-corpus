@@ -4,8 +4,8 @@ sr: "0.452"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/291"
 title: "Europäisches Übereinkommen vom 6. November 2003 über den Schutz von Tieren beim internationalen Transport (revidiert)"
 lang: "de"
-version: "2006-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/291/20060324/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-291-20060324-de-pdf-a.pdf"
+version: "2010-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/291/20100913/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-291-20100913-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. März 20052
 Ratifikationsurkunde von der Schweiz hinterlegt am 23. September 2005
 In Kraft getreten für die Schweiz am 24. März 2006
 
-(Stand am 16. Mai 2006)
+(Stand am 13. September 2010)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen,
@@ -63,12 +63,11 @@ Definitionen
 1. Der Begriff «Internationaler Transport» bezeichnet jeden Transport von einem
 Land in ein anderes Land. Hierzu gehören jedoch nicht Transporte unter 50 km und
 Transporte zwischen den Mitgliedstaaten der Europäischen Gemeinschaft.
-2. Der Begriff «ermächtigter Tierarzt» bezeichnet einen von der zuständigen
-Behörde benannten Tierarzt.
+2. Der Begriff «ermächtigter Tierarzt» bezeichnet einen von der zuständigen Behörde benannten Tierarzt.
 3. Der Begriff «für den Transport von Tieren verantwortliche Person» bezeichnet
-die Person, welche die Gesamtaufsicht bei Organisation, Durchführung und
-Abschluss des Transports hat, ungeachtet dessen, ob die Aufgaben an andere Parteien während des Transports weitervergeben werden. Bei dieser Person handelt es
-sich gewöhnlich um die Person, die plant, Vorkehrungen trifft und die Bedingungen
+die Person, welche die Gesamtaufsicht bei Organisation, Durchführung und Abschluss des Transports hat, ungeachtet dessen, ob die Aufgaben an andere Parteien
+während des Transports weitervergeben werden. Bei dieser Person handelt es sich
+gewöhnlich um die Person, die plant, Vorkehrungen trifft und die Bedingungen
 festlegt, die von anderen Parteien zu erfüllen sind.
 4. Der Begriff «für das Wohlbefinden der Tiere beauftragte Person» bezeichnet die
 Person, die für die Betreuung der Tiere während des Transports unmittelbar verantwortlich ist. Dies kann der Betreuer oder der Fahrer eines Fahrzeugs bei gleicher
@@ -104,7 +103,7 @@ Kontrolle und Aufsicht verantwortlich.
 
 2
 
-Schutz von Tieren beim internationalen Transport - Europäisches Übereink.
+Schutz von Tieren beim internationalen Transport. Europäisches Übereink.
 
 0.452
 
@@ -204,7 +203,7 @@ Wetterveränderungen bieten. Insbesondere das sich direkt über den Tieren befin
 sein. Die Böden müssen so konzipiert und gebaut sein und gewartet werden, dass
 das Wohlbefinden der Tiere nicht beeinträchtigt wird und sie vor Unbehagen, Lei4
 
-Schutz von Tieren beim internationalen Transport - Europäisches Übereink.
+Schutz von Tieren beim internationalen Transport. Europäisches Übereink.
 
 0.452
 
@@ -244,15 +243,12 @@ Veterinärbescheinigungen);
 
 c.
 
-Versandort und -land, Umladeorte, Entlade- und Ruheorte für die Tiere
-sowie Bestimmungsort und -land.
+Versandort und -land, Umladeorte, Entlade- und Ruheorte für die Tiere sowie Bestimmungsort und -land.
 
 3. Die für den Transport verantwortliche Person trägt dafür Sorge, dass der vorgesehene Transport den einschlägigen Vorschriften der Versand-, Durchfuhr- und
 Bestimmungsländer entspricht.
-4. Die für das Wohlbefinden der Tiere verantwortliche Person trägt in das in
-Absatz 2 genannte Dokument unmittelbar die Zeiten und Orte ein, an denen die
-beförderten Tiere gefüttert und getränkt wurden sowie eine Ruhepause erhalten
-haben. Dieses Dokument ist der zuständigen Behörde auf Verlangen vorzulegen.
+4. Die für das Wohlbefinden der Tiere verantwortliche Person trägt in das in Absatz 2 genannte Dokument unmittelbar die Zeiten und Orte ein, an denen die beförderten Tiere gefüttert und getränkt wurden sowie eine Ruhepause erhalten haben.
+Dieses Dokument ist der zuständigen Behörde auf Verlangen vorzulegen.
 5. Ein Tier ist nur zu transportieren, wenn die für den Transport verantwortliche
 Person zuvor ausreichende Vorkehrungen getroffen hat, um sein Wohlbefinden
 während des Transports sicherzustellen. Gegebenenfalls sind Vorkehrungen zu
@@ -267,8 +263,7 @@ während des Transports und bei Ankunft am Bestimmungsort sicherstellen. Zu
 diesem Zweck hat vor dem Transport eine entsprechende Mitteilung zu erfolgen.
 6. Um Verzögerungen zu vermeiden, müssen Sendungen von Tieren von geeigneten
 Papieren begleitet werden. An Stellen, an denen Einfuhr- und Durchfuhrformalitäten
-erledigt werden müssen, ist die entsprechende Person so früh wie möglich zu
-benachrichtigen.
+erledigt werden müssen, ist die entsprechende Person so früh wie möglich zu benachrichtigen.
 7. Die für den Transport verantwortliche Person trägt dafür Sorge, dass die Verantwortung für das Wohlbefinden der Tiere während des Transports vom Zeitpunkt der
 Abfahrt bis zur Ankunft am Bestimmungsort, einschliesslich Ver- und Ausladen,
 eindeutig zuzuweisen ist.
@@ -299,15 +294,13 @@ Transportfähigkeit
 
 1. Ein Tier, dass für den geplanten Transport nicht transportfähig ist, ist nicht zu
 transportieren.
-2. Kranke oder verletzte Tiere sind als nicht transportfähig anzusehen. Diese
-Bestimmung findet jedoch keine Anwendung auf:
+2. Kranke oder verletzte Tiere sind als nicht transportfähig anzusehen. Diese Bestimmung findet jedoch keine Anwendung auf:
 
 6
 
 a.
 
-leicht verletzte oder erkrankte Tiere, denen durch den Transport keine
-zusätzlichen Leiden zugefügt würden;
+leicht verletzte oder erkrankte Tiere, denen durch den Transport keine zusätzlichen Leiden zugefügt würden;
 
 b.
 
@@ -318,7 +311,7 @@ c.
 
 Tiertransporte unter tierärztlicher Aufsicht für eine oder nach einer Notbehandlung.
 
-Schutz von Tieren beim internationalen Transport - Europäisches Übereink.
+Schutz von Tieren beim internationalen Transport. Europäisches Übereink.
 
 0.452
 
@@ -410,7 +403,7 @@ fallen.
 
 8
 
-Schutz von Tieren beim internationalen Transport - Europäisches Übereink.
+Schutz von Tieren beim internationalen Transport. Europäisches Übereink.
 
 Art. 14
 
@@ -526,7 +519,7 @@ während des Transports berücksichtigt werden.
 beeinträchtigt wird.
 10
 
-Schutz von Tieren beim internationalen Transport - Europäisches Übereink.
+Schutz von Tieren beim internationalen Transport. Europäisches Übereink.
 
 0.452
 
@@ -619,7 +612,7 @@ jedes Mal dann zu kontrollieren, wenn das Fahrzeug stillsteht oder sich die Wett
 
 12
 
-Schutz von Tieren beim internationalen Transport - Europäisches Übereink.
+Schutz von Tieren beim internationalen Transport. Europäisches Übereink.
 
 Art. 28
 
@@ -714,7 +707,7 @@ Transports in einem geeigneten Bereich gehalten werden können.
 
 14
 
-Schutz von Tieren beim internationalen Transport - Europäisches Übereink.
+Schutz von Tieren beim internationalen Transport. Europäisches Übereink.
 
 0.452
 
@@ -814,7 +807,7 @@ Tag des Monats in Kraft, der auf einen Zeitabschnitt von einem Monat nach dem
 
 16
 
-Schutz von Tieren beim internationalen Transport - Europäisches Übereink.
+Schutz von Tieren beim internationalen Transport. Europäisches Übereink.
 
 0.452
 
@@ -840,17 +833,16 @@ Art. 36
 Beilegung von Streitigkeiten
 
 1. Bei Streitigkeiten über die Auslegung oder Anwendung dieses Übereinkommens
-werden die zuständigen Behörden der betreffenden Vertragsparteien einander konsultieren. Jede Vertragspartei übermittelt dem Generalsekretär des Europarats
-Namen und Anschrift ihrer zuständigen Behörden.
+werden die zuständigen Behörden der betreffenden Vertragsparteien einander konsultieren. Jede Vertragspartei übermittelt dem Generalsekretär des Europarats Namen und Anschrift ihrer zuständigen Behörden.
 2. Kann eine Streitigkeit auf diese Weise nicht beigelegt werden, so ist sie auf
 Antrag einer der Streitparteien einem Schiedsverfahren zu unterwerfen. Jede Partei
-benennt einen Schiedsrichter, und die beiden Schiedsrichter benennen einen
-Obmann. Hat eine der beiden Streitparteien binnen drei Monaten nach Beantragung
-des Schiedsverfahrens ihren Schiedsrichter nicht benannt, so wird dieser auf Antrag
-der anderen Streitpartei vom Präsidenten des Europäischen Gerichtshofs für Menschenrechte benannt. Besitzt der Präsident die Staatsangehörigkeit einer der Streitparteien, so wird diese Aufgabe vom Vizepräsidenten des Gerichtshofs oder, wenn
-auch dieser die Staatsangehörigkeit einer der Streitparteien besitzt, vom dienstältesten Richter des Gerichtshofs wahrgenommen, der nicht die Staatsangehörigkeit einer
-der Streitparteien besitzt. Das gleiche Verfahren ist zu befolgen, wenn sich die
-Schiedsrichter nicht über die Wahl des Obmanns einigen können.
+benennt einen Schiedsrichter, und die beiden Schiedsrichter benennen einen Obmann. Hat eine der beiden Streitparteien binnen drei Monaten nach Beantragung des
+Schiedsverfahrens ihren Schiedsrichter nicht benannt, so wird dieser auf Antrag der
+anderen Streitpartei vom Präsidenten des Europäischen Gerichtshofs für Menschenrechte benannt. Besitzt der Präsident die Staatsangehörigkeit einer der Streitparteien,
+so wird diese Aufgabe vom Vizepräsidenten des Gerichtshofs oder, wenn auch
+dieser die Staatsangehörigkeit einer der Streitparteien besitzt, vom dienstältesten
+Richter des Gerichtshofs wahrgenommen, der nicht die Staatsangehörigkeit einer der
+Streitparteien besitzt. Das gleiche Verfahren ist zu befolgen, wenn sich die Schiedsrichter nicht über die Wahl des Obmanns einigen können.
 Bei einer Streitigkeit zwischen zwei Vertragsparteien, bei denen eine Partei Mitgliedstaat der Europäischen Gemeinschaft ist, wobei letztere selbst eine Vertragspar17
 
 0.452
@@ -899,7 +891,7 @@ bis zum Inkrafttreten dieses Übereinkommens weiterhin anwenden wird.
 
 AS 1970 1215
 
-Schutz von Tieren beim internationalen Transport - Europäisches Übereink.
+Schutz von Tieren beim internationalen Transport. Europäisches Übereink.
 
 0.452
 
@@ -943,8 +935,7 @@ Art. 41
 Notifikationen
 
 Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Europarats,
-der Europäischen Gemeinschaft und jedem Staat, der diesem Übereinkommen
-beigetreten ist oder der eingeladen wurde, ihm beizutreten:
+der Europäischen Gemeinschaft und jedem Staat, der diesem Übereinkommen beigetreten ist oder der eingeladen wurde, ihm beizutreten:
 4
 
 SR 0.192.030
@@ -980,54 +971,79 @@ zum Beitritt zu diesem Übereinkommen eingeladenen Staaten beglaubigte Abschrift
 
 20
 
-Schutz von Tieren beim internationalen Transport - Europäisches Übereink.
+Schutz von Tieren beim internationalen Transport. Europäisches Übereink.
 
 0.452
 
-Geltungsbereich am 4. Januar 2006
+Geltungsbereich am 13. September 20105
 Vertragsstaaten
 
 Ratifikation
 
+Deutschland
+Estland
 Griechenland
 Luxemburg*
+Niederlande*
 Norwegen*
+Rumänien
 Schweden*
 Schweiz
 
+8. Februar
+16. Mai
 13. September
 2. Mai
+7. Februar
 2. März
+17. Juli
 6. November
 23. September
 
-*
-
 Inkrafttreten
 
+2007
+2008
 2005
 2005
+2008
 2004
+2006
 2003
 2005
 
+9. August
+17. November
 14. März
 14. März
+8. August
 14. März
+18. Januar
 14. März
 24. März
 
+2007
+2008
 2006
 2006
+2008
 2006
+2007
 2006
 2006
 
+*
+
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite des Europarates:
-http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite des Europarates:
+http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
+
+5
+
+AS 2006 1877 und 2010 4059. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 21
 

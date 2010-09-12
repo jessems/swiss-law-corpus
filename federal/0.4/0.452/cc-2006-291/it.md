@@ -4,8 +4,8 @@ sr: "0.452"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/291"
 title: "Convenzione europea del 6 novembre 2003 sulla protezione degli animali nel trasporto internazionale (riveduta)"
 lang: "it"
-version: "2006-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/291/20060324/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-291-20060324-it-pdf-a.pdf"
+version: "2010-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/291/20100913/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-291-20100913-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 18 marzo 20052
 Strumento di ratifica depositato dalla Svizzera il 23 settembre 2005
 Entrata in vigore per la Svizzera il 24 marzo 2006
 
-(Stato 16 maggio 2006)
+(Stato 13 settembre 2010)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
@@ -108,7 +108,7 @@ efficace che tenga conto delle disposizioni della presente Convenzione.
 
 2
 
-Protezione degli animali nel trasporto internazionale - Conv. europea
+Protezione degli animali nel trasporto internazionale. Conv. europea
 
 0.452
 
@@ -208,7 +208,7 @@ e accudirli.
 
 4
 
-Protezione degli animali nel trasporto internazionale - Conv. europea
+Protezione degli animali nel trasporto internazionale. Conv. europea
 
 0.452
 
@@ -330,7 +330,7 @@ della gravidanza e dopo aver partorito, durante almeno una settimana;
 i mammiferi molto giovani non devono essere trasportati prima che
 l’ombelico non sia del tutto cicatrizzato.
 
-Protezione degli animali nel trasporto internazionale - Conv. europea
+Protezione degli animali nel trasporto internazionale. Conv. europea
 
 0.452
 
@@ -427,7 +427,7 @@ elettriche; tali strumenti possono comunque essere utilizzati soltanto per i bov
 suini adulti che rifiutano di muoversi e solamente se gli animali dispongono davanti
 8
 
-Protezione degli animali nel trasporto internazionale - Conv. europea
+Protezione degli animali nel trasporto internazionale. Conv. europea
 
 0.452
 
@@ -540,7 +540,7 @@ dell’operazione di carico e a intervalli di non oltre dodici ore durante il vi
 
 10
 
-Protezione degli animali nel trasporto internazionale - Conv. europea
+Protezione degli animali nel trasporto internazionale. Conv. europea
 
 Art. 22
 
@@ -644,7 +644,7 @@ animali sia ai guardiani.
 
 12
 
-Protezione degli animali nel trasporto internazionale - Conv. europea
+Protezione degli animali nel trasporto internazionale. Conv. europea
 
 0.452
 
@@ -735,7 +735,7 @@ richiede, a consultazioni multilaterali in seno al Consiglio d’Europa.
 Generale del Consiglio d’Europa.
 14
 
-Protezione degli animali nel trasporto internazionale - Conv. europea
+Protezione degli animali nel trasporto internazionale. Conv. europea
 
 0.452
 
@@ -845,7 +845,7 @@ arbitro e i due arbitri così designati cooptano un superarbitro. Se una delle p
 causa non ha designato il proprio arbitro entro tre mesi dalla domanda d’arbitrato,
 16
 
-Protezione degli animali nel trasporto internazionale - Conv. europea
+Protezione degli animali nel trasporto internazionale. Conv. europea
 
 0.452
 
@@ -944,7 +944,7 @@ del Segretario Generale.
 
 RS 0.192.030
 
-Protezione degli animali nel trasporto internazionale - Conv. europea
+Protezione degli animali nel trasporto internazionale. Conv. europea
 
 Art. 41
 
@@ -987,50 +987,73 @@ Convenzione.
 
 Protezione della natura e del paesaggio
 
-Campo d’applicazione il 4 gennaio 2006
-Stati parte
+Campo d'applicazione il 13 settembre 20105
+Stati partecipanti
 
 Ratifica
 
+Estonia
+Germania
 Grecia
 Lussemburgo*
 Norvegia*
+Paesi Bassi*
+Romania
 Svezia*
 Svizzera
 
+16 maggio
+8 febbraio
 13 settembre
 2 maggio
 2 marzo
+7 febbraio
+17 luglio
 6 novembre
 23 settembre
 
-*
-
-20
-
 Entrata in vigore
 
+2008
+2007
 2005
 2005
 2004
+2008
+2006
 2003
 2005
 
+17 novembre
+9 agosto
 14 marzo
 14 marzo
 14 marzo
+8 agosto
+18 gennaio
 14 marzo
 24 marzo
 
+2008
+2007
 2006
 2006
 2006
+2008
+2007
 2006
 2006
 
+*
+
 Riserve e dichiarazioni.
-Le riserve e le dichirazioni non sono pubblicate nella RU. I testi francesi e inglesi
-possono essere consultati sul sito Internet del Consilio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm oppure ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
+possono consultare sul sito Internet del Consiglio d’Europa http://conventions.coe.int od
+ottenere alla Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.
+
+5
+
+RU 2006 1877 e 2010 4059. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (http://www.dfae.admin.ch/trattati).
+
+20
