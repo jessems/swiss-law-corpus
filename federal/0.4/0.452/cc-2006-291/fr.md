@@ -4,8 +4,8 @@ sr: "0.452"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/291"
 title: "Convention européenne du 6 novembre 2003 sur la protection des animaux en transport international (révisée)"
 lang: "fr"
-version: "2006-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/291/20060324/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-291-20060324-fr-pdf-a.pdf"
+version: "2010-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/291/20100913/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-291-20100913-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 18 mars 20051
 Instrument de ratification déposé par la Suisse le 23 septembre 2005
 Entrée en vigueur pour la Suisse le 24 mars 2006
 
-(Etat le 16 mai 2006)
+(Etat le 13
+
+septembre 2010)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
@@ -843,9 +845,8 @@ Protection des animaux en transport international - Conv. européenne
 0.452
 
 ou qui a été invité à adhérer à la présente Convention, conformément aux dispositions de l’art. 38.
-2. Tout amendement proposé conformément aux dispositions du paragraphe précédent est examiné, au moins six mois après la date de sa transmission par le Secrétaire Général, lors d’une consultation multilatérale où cet amendement peut être
-adopté à la majorité des deux tiers des Parties. Le texte adopté est communiqué aux
-Parties.
+2. Tout amendement proposé conformément aux dispositions du paragraphe précédent est examiné, au moins six mois après la date de sa transmission par le Secrétaire Général, lors d’une consultation multilatérale où cet amendement peut être adopté
+à la majorité des deux tiers des Parties. Le texte adopté est communiqué aux Parties.
 3. Le premier jour du mois suivant l’expiration d’une période de dix-huit mois après
 son adoption lors d’une consultation multilatérale, à moins qu’un tiers des Parties
 n’aient notifié des objections, tout amendement entre en vigueur à l’égard des Parties n’ayant notifié aucune objection.
@@ -879,13 +880,13 @@ arbitral. Il en est de même lorsque l’Etat membre et la Communauté se consti
 conjointement parties au différend.
 3. Le tribunal arbitral fixera sa procédure. Ses décisions seront prises à la majorité
 des voix. Sa sentence, qui sera basée sur la présente Convention, est définitive.
+4. La procédure de règlement des différends ne s’applique pas aux différends relatifs aux questions qui relèvent de la compétence de la Communauté européenne ou
 17
 
 0.452
 
 Protection de la nature et du paysage
 
-4. La procédure de règlement des différends ne s’applique pas aux différends relatifs aux questions qui relèvent de la compétence de la Communauté européenne ou
 qui concernent la définition de l’étendue de cette compétence, entre des Parties qui
 sont membres de la Communauté européenne ou entre ces membres et la Communauté.
 
@@ -925,6 +926,7 @@ représentants des Etats contractants ayant le droit de siéger au Comité des M
 2. Pour tout Etat adhérant, la présente Convention entrera en vigueur six mois après
 le dépôt de l’instrument d’adhésion auprès du Secrétaire Général du Conseil de
 l’Europe.
+
 2
 3
 
@@ -1000,55 +1002,80 @@ certifiée conforme à chacun des Etats membres du Conseil de l’Europe, à la 
 
 20
 
-Protection des animaux en transport international - Conv. européenne
-
 0.452
 
-Champ d’application le 4 janvier 2006
+Protection des animaux en transport international - Conv. européenne
+
+Champ d’application le 13 septembre 20104
 Etats parties
 
 Ratification
 
+Allemagne
+Estonie
 Grèce
 Luxembourg*
 Norvège*
+Pays-Bas*
+Roumanie
 Suède*
 Suisse
 
+8 février
+16 mai
 13 septembre
 2 mai
 2 mars
+7 février
+17 juillet
 6 novembre
 23 septembre
 
-*
-
 Entrée en vigueur
 
+2007
+2008
 2005
 2005
 2004
+2008
+2006
 2003
 2005
 
+9 août
+17 novembre
 14 mars
 14 mars
 14 mars
+8 août
+18 janvier
 14 mars
 24 mars
 
+2007
+2008
 2006
 2006
 2006
+2008
+2007
 2006
 2006
+
+*
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
-international public (DDIP), Section des traités
-internationaux, 3003 Berne.
+http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+
+4
+
+RO 2006 1877 et 2010 4059.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 21
 
