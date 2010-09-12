@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Übereinkommen vom 20. März 1958 der Vereinten Nationen über die Annahme harmonisierter technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Regelungen erteilt wurden (mit R und Anhängen)"
 lang: "de"
-version: "2007-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20070326/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20070326-de-pdf-a.pdf"
+version: "2010-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20100913/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20100913-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -27,7 +27,7 @@ In Kraft getreten für die Schweiz am 28. August 1973
 Änderungen angenommen am 18. August 1994
 In Kraft getreten am 16. Oktober 1995
 
-(Stand am 26. März 2007)
+(Stand am 13. September 2010)
 
 Präambel
 Die Vertragsparteien
@@ -75,18 +75,17 @@ bezeichnet der Ausdruck «Radfahrzeuge, Ausrüstungsgegenstände und Teile» all
 Radfahrzeuge, Ausrüstungsgegenstände und Teile, deren Merkmale einen Einfluss
 auf die Strassenverkehrssicherheit, den Umweltschutz und das Energiesparen haben;
 bezeichnet die Benennung «Typengenehmigung nach einer Regelung» ein verwaltungstechnisches Verfahren, nach dem die zuständigen Behörden einer Vertragspartei nachdem sie die vorgeschriebenen Nachprüfungen durchgeführt haben, erklären,
-dass ein Fahrzeug, ein Ausrüstungsgegenstand oder Teile, die vom Hersteller vorgeführt worden sind, den Vorschriften der betreffenden Regelung entsprechen.
-Anschliessend bescheinigt der Hersteller, dass alle auf den Markt gebrachten Fahrzeuge, Ausrüstungsgegenstände oder Teile so beschaffen sind, dass sie dem genehmigten Produkt entsprechen.
+dass ein Fahrzeug, ein Ausrüstungsgegenstand oder Teile, die vom Hersteller vorgeführt worden sind, den Vorschriften der betreffenden Regelung entsprechen. Anschliessend bescheinigt der Hersteller, dass alle auf den Markt gebrachten Fahrzeuge, Ausrüstungsgegenstände oder Teile so beschaffen sind, dass sie dem
+genehmigten Produkt entsprechen.
 Die Regelungen können nach verschiedenen verwaltungstechnischen Verfahren als
 Alternativen zur Typengenehmigung angewendet werden. Das einzige allgemein
 bekannte und in einigen Mitgliedstaaten der Wirtschaftskommission für Europa
 angewandte alternative Verfahren ist die Selbstzertifizierung, bei der der Hersteller
-ohne vorherige behördliche Kontrolle bescheinigt, dass jedes auf den Markt
-gebrachte Produkt der betreffenden Regelung entspricht; die zuständigen Verwaltungsbehörden können mit Hilfe von Zufallsstichproben auf dem Markt nachprüfen,
+ohne vorherige behördliche Kontrolle bescheinigt, dass jedes auf den Markt gebrachte Produkt der betreffenden Regelung entspricht; die zuständigen Verwaltungsbehörden können mit Hilfe von Zufallsstichproben auf dem Markt nachprüfen,
 ob die selbstzertifizierten Produkte den Vorschriften der betreffenden Regelung
 entsprechen.
-2. Dem Verwaltungsausschuss gehören nach den in Anhang 1 aufgeführten Verfahrensregeln alle Vertragsparteien an. Eine nach dem Verfahren in Anhang 1 erarbeitete Regelung wird dem Generalsekretär der Vereinten Nationen, im folgenden
-«Generalsekretär» genannt, vom Verwaltungsausschuss zugeleitet. Danach übermittelt der Generalsekretär den Vertragsparteien diese Regelung so schnell wie möglich.
+2. Dem Verwaltungsausschuss gehören nach den in Anhang 1 aufgeführten Verfahrensregeln alle Vertragsparteien an. Eine nach dem Verfahren in Anhang 1 erarbeitete Regelung wird dem Generalsekretär der Vereinten Nationen, im folgenden «Generalsekretär» genannt, vom Verwaltungsausschuss zugeleitet. Danach übermittelt
+der Generalsekretär den Vertragsparteien diese Regelung so schnell wie möglich.
 Die Regelung gilt als angenommen, sofern nicht innerhalb von sechs Monaten nach
 Übermittlung durch den Generalsekretär mehr als ein Drittel der Vertragsparteien
 zum Zeitpunkt der Übermittlung dem Generalsekretär mitgeteilt haben, dass sie der
@@ -124,7 +123,7 @@ Die Regelung kann gegebenenfalls Hinweise auf die von den zuständigen Behörden
 anerkannten Prüfstellen enthalten, bei denen die Typenprüfungen an Radfahrzeugen,
 Ausrüstungsgegenständen oder Teilen durchzuführen sind.
 3. Ist eine Regelung angenommen, so notifiziert der Generalsekretär dies so schnell
-wie möglich allen Vertragsparteien und teilt ihnen mit, weiche Vertragspartelen
+wie möglich allen Vertragsparteien und teilt ihnen mit, weiche Vertragsparteien
 Einwendungen erhoben haben beziehungsweise für welche Vertragsparteien die
 Regelung nicht in Kraft tritt.
 4. Die angenommene Regelung tritt an dem (den) darin genannten Datum (Daten)
@@ -164,9 +163,7 @@ Strassenverkehr
 
 –
 
-weiterhin die zuständigen Behörden anderer Vertragsparteien von der
-Zurücknahme von Genehmigungen nach den Vorschriften des Artikels 5
-benachrichtigen;
+weiterhin die zuständigen Behörden anderer Vertragsparteien von der Zurücknahme von Genehmigungen nach den Vorschriften des Artikels 5 benachrichtigen;
 
 –
 
@@ -181,9 +178,8 @@ Regelung für eine neue Vertragspartei aufgrund dieses Absatzes in Kraft tritt.
 Vertragsparteien bezeichnet, für die diese Regelung wirksam ist.
 Art. 2
 Jede Vertragspartei, die Regelungen grösstenteils im Rahmen der Typengenehmigung anwendet, erteilt die Typengenehmigungen für die in der Regelung vorgesehenen Typen der Radfahrzeuge, Ausrüstungsgegenstände oder Teile und teilt Genehmigungszeichen entsprechend der Beschreibung in jeder Regelung zu, wenn sie über
-die technische Zuständigkeit verfügt und die in Anhang 2 wiedergegebenen Regelungen für die Gewährleistung der Übereinstimmung der Produktion mit dem
-genehmigten Typ für ausreichend erachtet. Jede Vertragspartei, die eine Regelung
-im Rahmen der Typengenehmigung anwendet, verweigert die Erteilung von Typengenehmigungen und die Zuteilung von Genehmigungszeichen nach der Regelung,
+die technische Zuständigkeit verfügt und die in Anhang 2 wiedergegebenen Regelungen für die Gewährleistung der Übereinstimmung der Produktion mit dem genehmigten Typ für ausreichend erachtet. Jede Vertragspartei, die eine Regelung im
+Rahmen der Typengenehmigung anwendet, verweigert die Erteilung von Typengenehmigungen und die Zuteilung von Genehmigungszeichen nach der Regelung,
 wenn die vorstehenden Voraussetzungen nicht erfüllt sind.
 Art. 3
 Radfahrzeuge, Ausrüstungsgegenstände oder Teile, für die von einer Vertragspartei
@@ -216,9 +212,9 @@ Art. 5
 Die zuständigen Behörden jeder Vertragspartei, die die Regelungen im Wege der
 Typengenehmigung anwendet, übersenden den zuständigen Behörden der anderen
 Vertragsparteien monatlich eine Liste der Genehmigungen von Radfahrzeugen,
-Ausrüstungsgegenständen oder Teilen, die sie in dein Monat verweigert oder
-zurückgenommen haben; darüber hinaus übersenden sie auf Ersuchen der zuständigen Behörde einer anderen Vertragspartei, die eine Regelung im Rahmen der
-Typengenehmigung anwendet, dieser zuständigen Behörde unverzüglich alle wichtigen Informationen, auf die sie sich bei ihrer Entscheidung hinsichtlich der Erteilung
+Ausrüstungsgegenständen oder Teilen, die sie in dein Monat verweigert oder zurückgenommen haben; darüber hinaus übersenden sie auf Ersuchen der zuständigen
+Behörde einer anderen Vertragspartei, die eine Regelung im Rahmen der Typengenehmigung anwendet, dieser zuständigen Behörde unverzüglich alle wichtigen
+Informationen, auf die sie sich bei ihrer Entscheidung hinsichtlich der Erteilung
 Verweigerung oder Zurücknahme einer Genehmigung für ein Radfahrzeug, Ausrüstungsgegenstände oder Teile nach dieser Regelung gestützt hat.
 Art. 6
 1. Die Mitgliedsländer der Wirtschaftskommission für Europa, Länder, die nach
@@ -230,8 +226,7 @@ des Übereinkommens werden.
 Zur Ermittlung der Stimmenzahl nach Artikel 1 Absatz 2 und Artikel 12 Absatz 2
 stimmen Organisationen für regionale Wirtschaftsintegration mit der Stimmenzahl
 ihrer Mitgliedstaaten ab, die der Wirtschaftskommission für Europa angehören.
-2. Die Mitgliedstaaten der Vereinten Nationen, die sich nach Absatz 11 der
-Geschäftsordnung der Wirtschaftskommission für Europa an bestimmten Arbeiten
+2. Die Mitgliedstaaten der Vereinten Nationen, die sich nach Absatz 11 der Geschäftsordnung der Wirtschaftskommission für Europa an bestimmten Arbeiten
 dieser Kommission beteiligen können, und Organisationen für regionale Wirtschaftsintegration dieser Länder, denen ihre Mitgliedstaaten Befugnisse in den
 Bereichen, die Gegenstand dieses Übereinkommens sind, einschliesslich der Befugnis, für ihre Mitgliedstaaten verbindliche Entscheidungen zu treffen, übertragen
 haben, können Vertragsparteien dieses Übereinkommens werden.
@@ -309,13 +304,10 @@ Verfahren geändert werden:
 Artikel 1 Absatz 2 und nach dem in Anhang 1 genannten Verfahren erarbeitet. Gegebenenfalls kann eine Änderung die bestehenden Vorschriften als
 Alternative enthalten. Die Vertragsparteien geben an, welche Alternativen in
 den Regelungen anwenden werden. Vertragsparteien, die eine Alternative
-(Alternativen) in einer Regelung anwenden, sind nicht verpflichtet, Genehmigungen aufgrund vorhergehender Alternativen in derselben Regelung
-anzuerkennen. Vertragsparteien, die lediglich die neuesten Änderungen
-anwenden, sind nicht verpflichtet, Genehmigungen aufgrund vorhergehender
+(Alternativen) in einer Regelung anwenden, sind nicht verpflichtet, Genehmigungen aufgrund vorhergehender Alternativen in derselben Regelung anzuerkennen. Vertragsparteien, die lediglich die neuesten Änderungen anwenden, sind nicht verpflichtet, Genehmigungen aufgrund vorhergehender
 Änderungen oder nicht geänderter Regelungen anzuerkennen. Vertragsparteien, die eine frühere Änderungsserie oder die Regelung in ihrer ursprünglichen Fassung anwenden, sind verpflichtet, Genehmigungen nach der neuesten Änderung anzuerkennen. Eine abgestimmte Änderung der Regelung
 wird dem Generalsekretär vom Verwaltungsausschuss zugeleitet. Danach
-notifiziert der Generalsekretär den Vertragsparteien, die die Regelung
-anwenden, diese Änderung so schnell wie möglich.
+notifiziert der Generalsekretär den Vertragsparteien, die die Regelung anwenden, diese Änderung so schnell wie möglich.
 
 2.
 
@@ -328,16 +320,14 @@ ein Drittel der Vertragsparteien, die die Regelung zum Zeitpunkt der Notifikatio
 
 Strassenverkehr
 
-von weniger als einem Drittel der Vertragsparteien, die diese Regelung
-anwenden, Erklärungen hinsichtlich der Nichtzustimmung erhalten hat,
-erklärt der Generalsekretär die Änderung so schnell wie möglich für angenommen und für verbindlich für die Vertragsparteien, die die Regelung
-anwenden und die sich nicht ablehnend geäussert haben. Wenn eine geänderte Regelung keine Wahlmöglichkeit enthält und mindestens ein Fünftel der
-Vertragsparteien, die die Regelung in ihrer ursprünglichen Fassung anwenden, anschliessend erklären, dass sie die Regelung in ihrer ursprünglichen
-Fassung weiterhin anwenden möchten, so gilt diese ungeänderte Regelung
-als Alternative gegenüber der geänderten Regelung und wird von dem Tag
-der Annahme der Änderung oder ihres Inkrafttretens als solche formal in die
-Regelung aufgenommen. In diesem Fall sind die Verpflichtungen der Vertragsparteien, die die Regelung anwenden, die gleichen wie die in Absatz 1
-genannten.
+von weniger als einem Drittel der Vertragsparteien, die diese Regelung anwenden, Erklärungen hinsichtlich der Nichtzustimmung erhalten hat, erklärt
+der Generalsekretär die Änderung so schnell wie möglich für angenommen
+und für verbindlich für die Vertragsparteien, die die Regelung anwenden und
+die sich nicht ablehnend geäussert haben. Wenn eine geänderte Regelung
+keine Wahlmöglichkeit enthält und mindestens ein Fünftel der Vertragsparteien, die die Regelung in ihrer ursprünglichen Fassung anwenden, anschliessend erklären, dass sie die Regelung in ihrer ursprünglichen Fassung
+weiterhin anwenden möchten, so gilt diese ungeänderte Regelung als Alternative gegenüber der geänderten Regelung und wird von dem Tag der Annahme der Änderung oder ihres Inkrafttretens als solche formal in die Regelung aufgenommen. In diesem Fall sind die Verpflichtungen der
+Vertragsparteien, die die Regelung anwenden, die gleichen wie die in Absatz
+1 genannten.
 3.
 
 Ist in der Zeit zwischen der Notifikation der Änderung einer Regelung durch
@@ -357,15 +347,14 @@ anderen Länder nach Artikel 6 Absatz 1 davon unterrichtet.
 2.
 
 Jeder nach Absatz 1 übermittelte Änderungsentwurf gilt als angenommen,
-wenn innerhalb von sechs Monaten nach dem Tag der Übermittlung des
-Änderungsentwurfes durch den Generalsekretär keine Vertragspartei Einwendungen erhebt.
+wenn innerhalb von sechs Monaten nach dem Tag der Übermittlung des Änderungsentwurfes durch den Generalsekretär keine Vertragspartei Einwendungen erhebt.
 
 3.
 
 Der Generalsekretär notifiziert so schnell wie möglich allen Vertragsparteien, wenn eine Einwendung gegen den Änderungsentwurf erhoben worden
 ist. Ist eine Einwendung gegen den Änderungsentwurf erhoben worden, so
 ist dieser als abgelehnt anzusehen und ist ohne jede Wirkung. Anderenfalls
-tritt die Änderun- für alle Vertragsparteien drei Monate nach Ablauf der in
+tritt die Änderung für alle Vertragsparteien drei Monate nach Ablauf der in
 Absatz 2 vorgesehenen Frist von sechs Monaten in Kraft.
 
 Einheitliche technische Vorschriften für Radfahrzeuge
@@ -497,8 +486,7 @@ Anwendungsbereiches mitzuteilen.
 Nach Erhalt eines Ersuchens von der Behörde eines anderen Mitgliedstaates
 übersendet ihr die Genehmigungsbehörde unverzüglich die im letzten Satz
 des Absatzes 1.2 genannte Erklärung über die Einhaltung der Vorschriften
-oder teilt ihr mit, dass sie nicht in der Lage ist, eine solche Erklärung
-abzugeben.
+oder teilt ihr mit, dass sie nicht in der Lage ist, eine solche Erklärung abzugeben.
 
 2.
 
@@ -547,8 +535,8 @@ nicht mehr als zehn Jahre betragen;
 2.3.4
 
 die bei jeder Art der Prüfungen erzielten Ergebnisse analysieren, um die
-Beständigkeit der Eigenschaften des Produktes zu überprüfen und zu
-gewährleisten, wobei zulässige Abweichungen bei der industriellen Fertigung zu berücksichtigen sind;
+Beständigkeit der Eigenschaften des Produktes zu überprüfen und zu gewährleisten, wobei zulässige Abweichungen bei der industriellen Fertigung
+zu berücksichtigen sind;
 
 2.3.5
 
@@ -564,9 +552,7 @@ Es sind alle erforderlichen Massnahmen zur Wiederherstellung der Übereinstimmun
 
 Die Behörde, die die Typengenehmigung erteilt hat, kann jederzeit die in
 jeder Produktionsanlage angewandten Verfahren zur Kontrolle der Übereinstimmung überprüfen. Die normale Häufigkeit dieser Überprüfungen muss
-mit den nach Absatz 1.2 oder 1.3 dieses Anhanges anerkannten Bestimmungen (falls solche vorhanden sind) vereinbar und so gewählt sein, dass
-gewährleistet ist, dass die entsprechenden Kontrollen in einem Zeitraum
-überprüft werden, der mit dem von der Genehmigungsbehörde geschaffenen
+mit den nach Absatz 1.2 oder 1.3 dieses Anhanges anerkannten Bestimmungen (falls solche vorhanden sind) vereinbar und so gewählt sein, dass gewährleistet ist, dass die entsprechenden Kontrollen in einem Zeitraum überprüft werden, der mit dem von der Genehmigungsbehörde geschaffenen
 Vertrauensklima vereinbar ist.
 
 2.4.1
@@ -613,13 +599,12 @@ möglich wiederhergestellt wird.
 
 Strassenverkehr
 
-Geltungsbereich am 26. März 20075
+Geltungsbereich am 13. September 20105
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
@@ -634,8 +619,7 @@ Bulgarien*
 Dänemark*
 Deutschland*
 Estland*
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union*
 Finnland
 Frankreich
 Griechenland
@@ -654,13 +638,14 @@ Niederlande
 Norwegen
 Österreich*
 Polen*
-Portugal*
+Portugal
 Rumänien*
 Russland*
 Schweden
 Schweiz
 Serbien
 Slowakei
+Slowenien
 
 15. April
 2002 B
@@ -673,29 +658,11 @@ Slowakei
 12. Januar
 1994 N
 22. November 1999 B
-21. Oktober
 1976 B
+21. Oktober
 29. November 1965
 2. März
 1995 B
-
-14. Juni
-2002
-25. April
-2000
-2. Juli
-1995
-5. September 1959
-6. März
-1992
-21. Januar
-2000
-20. Dezember 1976
-28. Januar
-1966
-1. Mai
-1995
-
 23. Januar
 1998 B
 19. Juli
@@ -711,8 +678,8 @@ Slowakei
 17. März
 1994 N
 19. November 1998 B
-28. Januar
 2002 B
+28. Januar
 13. Oktober
 1971 B
 3. Februar
@@ -733,7 +700,7 @@ Slowakei
 29. Januar
 1980 B
 23. Dezember 1976 B
-19. Dezember 1986
+19. Dezember 1986 B
 21. April
 1959 B
 29. Juni
@@ -742,7 +709,24 @@ Slowakei
 2001 N
 28. Mai
 1993 N
+3. November 1992 N
 
+14. Juni
+2002
+25. April
+2000
+2. Juli
+1995
+5. September 1959
+6. März
+1992
+21. Januar
+2000
+20. Dezember 1976
+28. Januar
+1966
+1. Mai
+1995
 24. März
 1998
 17. September 1976
@@ -789,13 +773,16 @@ Slowakei
 1992
 1. Januar
 1993
+25. Juni
+1991
 
 5
 
 14
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1973 1475, 1977 767, 1978 518, 1980 673, 1987 1185, 1996 2170, 2005 1235,
+2007 4401 und 2010 4213. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 0.741.411
 
@@ -805,24 +792,22 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
-Slowenien
 Spanien*
 Südafrika*
 Thailand*
-Tschechische Republik*
+Tschechische Republik
+Tunesien
 Türkei*
 Ukraine*
 Ungarn*
 Vereinigtes Königreich
 
-3. November 1992 N
 11. August
 1961 B
 18. April
@@ -831,6 +816,7 @@ Vereinigtes Königreich
 2006 B
 2. Juni
 1993 N
+2. November 2007 B
 29. Dezember 1995 B
 1. Mai
 2000 B
@@ -839,10 +825,10 @@ Vereinigtes Königreich
 15. Januar
 1963 B
 
-25. Juni
 10. Oktober
 17. Juni
 1. Mai
+1. Januar
 1. Januar
 27. Februar
 30. Juni
@@ -851,11 +837,11 @@ Vereinigtes Königreich
 
 *
 
-1991
 1961
 2001
 2006
 1993
+2008
 1996
 2000
 1960
@@ -863,9 +849,9 @@ Vereinigtes Königreich
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 15
 
@@ -889,7 +875,7 @@ Die Texte der Reglemente mit den entsprechenden Geltungsbereichen werden in der
 Amtlichen Sammlung des Bundesrechts nicht veröffentlicht. Sie sind beim Bundesamt für
 Strassen, 3003 Bern, erhältlich.
 Die Geltungsbereiche können auch auf der Internet Seite der Vereinten Nationen:
-http://www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html,
+http://www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
 eingesehen werden.
 
 Einheitliche technische Vorschriften für Radfahrzeuge

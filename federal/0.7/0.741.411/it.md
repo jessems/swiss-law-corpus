@@ -4,14 +4,13 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accordo del 20 marzo 1958 concernente l'adozione di regolamenti tecnici armonizzati delle Nazioni Unite per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni concesse sulla base di tali regolamenti delle Nazioni Unite (con R e All.)"
 lang: "it"
-version: "2007-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20070326/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20070326-it-pdf-a.pdf"
+version: "2010-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20100913/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20100913-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.741.411
+Traduzione1
 
 Accordo
 concernente l’accettazione di prescrizioni tecniche uniformi
@@ -27,7 +26,7 @@ Entrato in vigore per la Svizzera il 28 agosto 1973
 Emendamenti adottati il 18 agosto 1994
 Entrata in vigore il 16 ottobre 1995
 
-(Stato 26 marzo 2007)
+(Stato 13 settembre 2010)
 
 Preambolo
 Le Parti contraenti,
@@ -45,12 +44,12 @@ similmente omologati conformemente a dette prescrizioni dalle autorità competen
 di un’altra Parte contraente, hanno convenuto quanto segue:
 Art. 1
 1. Le Parti contraenti stabiliscono, mediante un Comitato d’amministrazione composto da tutte le Parti contraenti conformemente al regolamento interno riprodotto
-nell’appendice 1, e sulla base delle disposizioni dei paragrafi e degli articoli seguenti, regolamenti concernenti i veicoli a ruote, gli equipaggiamenti e i pezzi che possoRU 1996 2158
+nell’appendice 1, e sulla base delle disposizioni dei paragrafi e degli articoli seguenRU 1996 2158
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-Titolo precedente: Accordo del 20 marzo 1958 concernente l’accettazione di condizioni
+Titolo precedente: Acc. del 20 mar. 1958 concernente l’accettazione di condizioni
 uniformi d’omologazione e il riconoscimento reciproco dell’omologazione degli
 equipaggiamenti e dei pezzi di veicoli a motore.
 3
@@ -64,7 +63,7 @@ RU 1973 1468; FF 1972 II 205
 
 Circolazione stradale
 
-no essere installati o usati in veicoli a ruote. All’occorrenza, le prescrizioni tecniche
+ti, regolamenti concernenti i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote. All’occorrenza, le prescrizioni tecniche
 comportano varianti e, nella misura del possibile, sono imperniate sulle prestazioni e
 prevedono metodi di prova. Condizioni concernenti la concessione di omologazioni
 di tipo e il loro riconoscimento reciproco sono previsti ad uso delle Parti contraenti
@@ -549,7 +548,7 @@ riconoscimento reciproco di omologazioni – Acc.
 
 Circolazione stradale
 
-Campo d'applicazione il 26 marzo 20075
+Campo d’applicazione dell'accordo il 13 settembre 20105
 Stati partecipanti
 
 Ratifica
@@ -568,8 +567,7 @@ Belarus
 Belgio*
 Bosnia e Erzegovina
 Bulgaria*
-Ceca, Repubblica*
-Comunità europea (CE/UE/CEE)*
+Ceca, Repubblica
 Corea (Sud)*
 Croazia
 Danimarca*
@@ -590,14 +588,13 @@ Norvegia
 Nuova Zelanda*
 Paesi Bassi
 Polonia*
-Portogallo*
+Portogallo
 Regno Unito
 Romania*
 Russia*
 Serbia
 Slovacchia
 Slovenia
-Spagna*
 
 25 febbraio
 2000 A
@@ -614,8 +611,6 @@ Spagna*
 22 novembre 1999 A
 2 giugno
 1993 S
-23 gennaio
-1998 A
 1° novembre 2004 A
 17 marzo
 1994 S
@@ -662,8 +657,6 @@ Spagna*
 28 maggio
 1993 S
 3 novembre 1992 S
-11 agosto
-1961 A
 
 25 aprile
 11 maggio
@@ -673,7 +666,6 @@ Spagna*
 6 marzo
 21 gennaio
 1° gennaio
-24 marzo
 31 dicembre
 8 ottobre
 20 dicembre
@@ -701,14 +693,15 @@ Spagna*
 27 aprile
 1° gennaio
 25 giugno
-10 ottobre
 
 5
 
 14
 
+RU 1973 1476, 1977 767, 1978 518, 1980 673, 1987 1185, 1996 2172, 2005 1235,
+2007 4401 e 2010 4213.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 2000
 1971
@@ -718,7 +711,6 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1992
 2000
 1993
-1998
 2004
 1991
 1976
@@ -746,7 +738,6 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1992
 1993
 1991
-1961
 
 0.741.411
 
@@ -762,49 +753,64 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Spagna*
 Sudafrica*
 Svezia
 Svizzera
 Thailandia*
+Tunisia
 Turchia*
 Ucraina*
 Ungheria*
+Unione europea*
 
+11 agosto
 18 aprile
 21 aprile
 29 giugno
 2 marzo
+2 novembre
 29 dicembre
 1° maggio
 3 maggio
+23 gennaio
 
 *
 
 Entrata in vigore
 
+1961 A
 2001 A
 1959 A
 1973 A
 2006 A
+2007 A
 1995 A
 2000 A
 1960
+1998 A
 
+10 ottobre
 17 giugno
 20 giugno
 28 agosto
 1° maggio
+1° gennaio
 27 febbraio
 30 giugno
 2 luglio
+24 marzo
 
+1961
 2001
 1959
 1973
 2006
+2008
 1996
 2000
 1960
+1998
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e in
