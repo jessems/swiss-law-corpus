@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/133"
 title: "Verordnung des EDI vom 14. Februar 2007 über genetische Untersuchungen beim Menschen (GUMV-EDI)"
 short: "GUMV-EDI"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20090701-de-pdf-a.pdf"
+version: "2010-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20100915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20100915-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,9 +14,9 @@ format: "pdf"
 Verordnung des EDI
 über genetische Untersuchungen beim Menschen
 (GUMV-EDI)
-vom 14. Februar 2007 (Stand am 1. Juli 2009)
+vom 14. Februar 2007 (Stand am 15. September 2010)
 
-Das Eidgenössische Departement des Innern,
+Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 11 Absatz 2 der Verordnung vom 14. Februar 20071
 über genetische Untersuchungen beim Menschen,
 verordnet:
@@ -78,6 +78,10 @@ imperfecta, Ehlers Danlos, Ichthyosis,
 Marfan-Syndrom); direkte oder indirekte
 Mutationsanalyse
 
+2
+
+2
+
 I
 
 P
@@ -88,10 +92,30 @@ x
 
 x
 
+MP
+
 x
 
 Creutzfeldt-Jakob-Krankheiten, fatale familiäre
 Insomnie, Gerstmann-Sträussler-Krankheit
+
+x
+
+Familiäre Krebssyndrome; direkte oder indirekte
+Mutationsanalyse bei Prädispositionen für Karzinome, Sarkome, Lymphome, Leukämien, neurogene, melanozytäre oder embryonale Tumore
+
+x
+
+Genetische Untersuchungen zur Typisierung von
+Blutgruppen sowie Blut- und Gewebemerkmalen
+im Rahmen der Abklärung einer Erbkrankheit
+oder einer Krankheitsveranlagung
+
+x
+
+x
+
+x
 
 x
 
@@ -102,19 +126,25 @@ x
 
 x
 
+x
+
+x
+
+Bereinigt gemäss Ziff. I der V des EDI vom 15. Juni 2009 (AS 2009 2803) und vom
+18. Aug. 2010, in Kraft seit 15. Sept. 2010 (AS 2010 3833).
+
+810.122.122
+
+Genetische Untersuchungen beim Menschen - V des EDI
+
+Untersuchung
+
 Hämochromatose, familiäre; direkte Mutationsanalyse
 
-x
+Zugelassen für
+C
 
-x
-
-x
-
-x
-
-x
-
-x
+H
 
 x
 
@@ -124,9 +154,13 @@ Hämostasestörungen; direkte oder indirekte
 Mutationsanalyse bei Hämophilien A und B,
 Faktor II-, Faktor V-Störung
 
-2
+x
 
-2
+Immunmangelkrankheiten, erbliche; direkte oder
+indirekte Mutationsanalyse bei chronischer
+Granulomatose, SCID, Wiskott-Aldrich-Syndrom
+
+P
 
 MP
 
@@ -136,91 +170,42 @@ x
 
 x
 
-Bereinigt gemäss Ziff. I der V des EDI vom 15. Juni 2009, in Kraft seit 1. Juli 2009
-(AS 2009 2803).
+x
 
 x
 
-810.122.122
+x
 
-Genetische Untersuchungen beim Menschen - V des EDI
+x
 
-Untersuchung
+x
 
-Zugelassen für
-C
+I
 
-Immunmangelkrankheiten, erbliche; direkte oder
-indirekte Mutationsanalyse bei chronischer
-Granulomatose, SCID, Wiskott-Aldrich-Syndrom
+x
+
+x
+
 Kohlenhydratstoffwechselkrankheiten; direkte
 oder indirekte Mutationsanalyse bei FruktoseIntoleranz, Galaktosämie, Glukose-GalaktoseIntoleranz, Glykogenosen, Mucopolysacharidosen
 
 x
 
-H
-
-I
-
-P
-
 x
 
-x
-
-x
-
-x
-
-x
-
-Krebserkrankungen, familiäre Prädisposition;
-direkte oder indirekte Mutationsanalyse bei:
-– Cardio-Facio-Cutanem Syndrom
-– Costello-Syndrom
-– Gastrointestinalem Stromatumor (GIST)
-– Hereditärem nicht-polypösem kolorektalem
-Karzinom (hereditary non polypotic colon
-cancer HNPCC)
-– hereditärem Paragangliom/Pheochromocytom
-– Hyperparathyreoidismus-KiefertumorSyndrom
-– Juveniler myelomonozytärer Leukämie
-– Li-Fraumeni-Syndrom
-– Lungenkarzinom
-– Mastozytose
-– Multipler endokriner Neoplasie
-(Typ 1, Typ 2a und 2b)
-– Noonan-Syndrom
-– von Hippel-Lindau-Erkrankung
 Lysosomale Speicherkrankheiten; direkte
 oder indirekte Mutationsanalyse bei AlphaGalaktosidase-Mangel (M. Fabry),
 Beta-Glucosidase-Mangel (M. Gaucher),
 Hexosaminidase-A- und B-Mangel
 (M. Sandhoff)
+
+x
+
+x
+
 McCune-Albright-Syndrom, fibröse Dysplasie
 
-MP
-
 x
-
-x
-
-x
-
-3
-
-810.122.122
-
-Untersuchung
-
-Zugelassen für
-C
-
-H
-
-I
-
-P
 
 Metabolische und endokrine Störungen;
 direkte oder indirekte Mutationsanalyse bei
@@ -234,10 +219,6 @@ x
 
 x
 
-x
-
-x
-
 Methylentetrahydrofolat-Reduktase-Mangel
 (MTHFR); Homocysteinämie
 
@@ -245,11 +226,9 @@ x
 
 x
 
-MP
-
 x
 
-Morbus Hirschsprung
+x
 
 x
 
@@ -257,13 +236,46 @@ Morbus Crohn (Prädisposition)
 
 x
 
+Morbus Hirschsprung
+
+x
+
+3
+
+810.122.122
+
+Untersuchung
+
+Medizin und Menschenwürde
+
+Zugelassen für
+C
+
+4
+
 Skeletterkrankungen; direkte oder indirekte
 Mutationsanalyse bei Achondroplasie, Hypochondroplasie, Pfeiffer-Syndrom, Jackson-WeisSyndrom, Apert-Syndrom, Crouzon-Syndrom,
 thanatophorem Zwergwuchs
 
-4
+x
 
-Medizin und Menschenwürde
+Pharmakogenetische Untersuchungen zur Abklärung der Wirkung einer geplanten Therapie
+
+x
+
+H
+
+I
+
+P
+
+MP
+
+x
+
+x
+
+x
 
 x
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/133"
 title: "Ordonnance du DFI du 14 février 2007 sur l'analyse génétique humaine (OAGH-DFI)"
 short: "OAGH-DFI"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20090701-fr-pdf-a.pdf"
+version: "2010-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20100915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20100915-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ sur l’analyse génétique humaine
 810.122.122
 
 (OAGH-DFI)
-du 14 février 2007 (Etat le 1er juillet 2009)
+du 14 février 2007 (Etat le 15 septembre 2010)
 
-Le Département fédéral de l’intérieur,
+Le Département fédéral de l’intérieur (DFI),
 vu l’art. 11, al. 2, de l’ordonnance du 14 février 2007 sur l’analyse génétique
 humaine1,
 arrête:
@@ -73,6 +73,38 @@ C
 
 H
 
+I
+
+P
+
+Analyses génétiques visant la typisation des
+groupes sanguins et des caractéristiques sanguines
+et tissulaires afin de détecter une maladie génétique ou une prédisposition à une maladie
+
+x
+
+x
+
+x
+
+x
+
+Analyses pharmacogénétiques effectuées dans
+le but de déterminer l’efficacité d’une thérapie
+prévue
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
 Ataxie télangiectasie (syndrome de Louis-Bar);
 recherche d’une mutation ou d’un polymorphisme
 lié
@@ -81,13 +113,9 @@ imparfaite, Ehlers Danlos, Ichthyose, syndrome
 de Marfan); recherche d’une mutation ou d’un
 polymorphisme lié
 
-I
-
-P
-
 x
 
-x
+2
 
 x
 
@@ -95,6 +123,10 @@ x
 
 Maladie de Creuzfeldt-Jakob; Insomnie fatale
 familiale; Syndrome de Gerstmann-Sträussler
+
+2
+
+PM
 
 x
 
@@ -114,35 +146,12 @@ x
 
 x
 
-x
+Mise à jour selon le ch. I des O du DFI du 15 juin 2009 (RO 2009 2803) et du
+18 août 2010, en vigueur depuis le 15 sept. 2010 (RO 2010 3833).
 
 x
-
 x
 
-x
-
-Hémoglobinopathies; recherche d’une mutation
-ou d’un polymorphisme lié lors de thalassémie,
-anémie falciforme
-Maladies d’hémostase; recherche d’une mutation
-ou d’un polymorphisme lié lors d’hémophilies A
-et B, troubles du facteur II et du facteur V
-
-2
-
-2
-
-PM
-
-x
-
-x
-
-Mise à jour selon le ch. I de l'O du DFI du 15 juin 2009, en vigueur depuis le
-1er juillet 2009 (RO 2009 2803).
-
-x
 x
 
 810.122.122
@@ -154,10 +163,42 @@ Analyse
 Est autorisé à l’effectuer
 C
 
+Hémoglobinopathies; recherche d’une mutation
+ou d’un polymorphisme lié lors de thalassémie,
+anémie falciforme
+Maladies d’hémostase; recherche d’une mutation
+ou d’un polymorphisme lié lors d’hémophilies A
+et B, troubles du facteur II et du facteur V
+
+x
+
 Déficits immunitaires, héréditaires; recherche
 d’une mutation ou d’un polymorphisme lié lors
 de maladie granulomateuse chronique, SCID,
 syndrome de Wiskott-Aldrich
+
+H
+
+I
+
+P
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
 Déficit de la méthylène tétrahydrofolate-réductase
 (MTHFR); homocystéinémie
 
@@ -169,62 +210,21 @@ au fructose, galactosémie, intolérance au glucosegalactose, glycogénose, muco
 
 x
 
-H
-
-I
-
-P
-
 x
 
-x
-
-x
-
-x
-
-x
-x
-
-x
-
-Cancers, prédisposition héréditaire; recherche
-d’une mutation ou d’un polymorphisme lié lors de:
-– Syndrome cardio-facio-cutané
-– Syndrome de Costello
-– Tumeur stromale gastro-intestinale
-– Cancer colorectal héréditaire non polypoïde
-– Paragangliome familial/phéochromocytome
-– Hyperparathyroïdie – tumeur mandibulaire
-– Leucémie myélomonocytaire juvénile
-– Syndrome de Li Fraumeni
-– Cancer du poumon
-– Mastocytose
-– Néoplasie endocrinienne multiple de type 1,
-2a et 2b
-– Syndrome de Noonan
-– Maladie de von Hippel-Lindau
 Maladies lysosomiales; recherche d’une mutation
 ou d’un polymorphisme lié lors de déficit en
 alpha-galactosidase (maladie de Fabry), déficit en
 bêtaglucosidase (maladie de Gaucher), déficit en
 hexosaminidase A et B (maladie de Sandhoff)
+
+x
+
+x
+
+x
+
 Syndrome de McCune-Albright, dysplasie fibreuse
-
-PM
-
-x
-
-x
-
-x
-
-3
-
-810.122.122
-
-Analyse
-
 Troubles métaboliques et endocriniens; recherche
 d’une mutation ou d’un polymorphisme lié lors de
 déficit en alpha 1-antitrypsine, déficit en acyl-CoA
@@ -233,24 +233,16 @@ déficit en glycerolkinase, déficit en 21-hydroxylase,
 maladie de Wilson, déficit en ornithinetranscarbamylase, porphyrines, testicule féminisant, déficit en
 stéroïde sulfatase, déficit en hormone de croissance
 
-Est autorisé à l’effectuer
-C
-
-H
-
-I
-
-P
-
-x
-
-x
-
-x
-
-x
-
 PM
+
+x
+x
+
+x
+
+x
+
+x
 
 Maladie de Hirschsprung
 
@@ -260,15 +252,37 @@ Maladie de Crohn (prédisposition)
 
 x
 
+3
+
+810.122.122
+
+Analyse
+
+Médecine et dignité humaine
+
+Est autorisé à l’effectuer
+C
+
 Maladies du squelette; recherche d’une mutation
 ou d’un polymorphisme lié lors d’achondroplasie,
 hypochondroplasie, syndrome de Pfeiffer, de
 Jackson-Weis, d’Apert, de Crouzon, nanisme
 thanatophorique
+Syndromes cancéreux familiaux; analyse de
+mutation directe ou indirecte en cas de prédisposition au développement d’un carcinome, sarcome,
+lymphome, d’une leucémie, d’une tumeur nerveuse, mélanocytaire ou embryonnaire
 
 4
 
-Médecine et dignité humaine
+x
+
+H
+
+I
+
+P
+
+PM
 
 x
 

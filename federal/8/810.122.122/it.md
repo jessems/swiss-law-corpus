@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/133"
 title: "Ordinanza del DFI del 14 febbraio 2007 sugli esami genetici sull'essere umano (OEGU-DFI)"
 short: "OEGU-DFI"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20090701-it-pdf-a.pdf"
+version: "2010-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20100915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20100915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ sugli esami genetici sull’essere umano
 810.122.122
 
 (OEGU-DFI)
-del 14 febbraio 2007 (Stato 1° luglio 2009)
+del 14 febbraio 2007 (Stato 15 settembre 2010)
 
-Il Dipartimento federale dell’interno,
+Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 11 capoverso 2 dell’ordinanza del 14 febbraio 20071
 sugli esami genetici sull’essere umano,
 ordina:
@@ -36,9 +36,8 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1º aprile 2007.
 
 RU 2007 665
-RS 810.122.1
-
 1
+RS 810.122.1
 
 1
 
@@ -75,30 +74,10 @@ C
 H
 
 Atassia telangiectasia (sindrome di LouisBar); analisi diretta o indiretta delle mutazioni
-Malattie dei tessuti connettivi (Osteogenesi
-imperfetta, sindrome di Ehlers-Danlos, Ittiosi,
-sindrome di Marfan); analisi diretta o indiretta
-delle mutazioni
-
-I
-
-P
-
-x
-
-x
-
-x
-
-x
-
-Malattie di Creutzfeldt-Jakob, insonnia familiare fatale, malattia di Gerstmann-Sträussler
 
 2
 
 2
-
-x
 
 Deficit di metilentetraidrofolatoreduttasi
 (MTHFR), omocisteinemia
@@ -114,62 +93,30 @@ x
 
 x
 
-Emocromatosi familiare; analisi diretta della
-mutazione
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Emoglobinopatie; analisi diretta o indiretta
-delle mutazioni in caso di talassemie, anemia
-drepanocitica
-
-MP
-
-x
-x
-
-x
-
-Aggiornato dal n. I dell’O del DFI del 15 giu. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2803).
-
-x
-
-810.122.122
-
-Esami genetici sull’essere umano. O del DFI
-
-Esame
-
 Disturbi della emostasi; analisi diretta o
 indiretta delle mutazioni in caso di emofilie A
 e B, disturbi al fattore II e V
 
-Autorizzato per
-C
+x
 
-H
+x
+
+Disturbi metabolici ed endocrini; analisi
+diretta o indiretta delle mutazioni in caso di
+deficit di alfa 1- antitripsina, deficit di AcylCoA (catena media) deidrogenasi, diabete
+insipido, deficit della glicerolo-chinasi, deficit
+della idrossilasi-21, morbo di Wilson, deficit
+della ornitina-transcarbamilasi, porfirie,
+femminizzazione testicolare, deficit di
+steriodi-solfatase, deficit dell’ormone
+della crescita
 
 x
 
 x
 
-Malattie immunodeficitarie, ereditarie; analisi
-diretta o indiretta delle mutazioni in caso
-di granulomatosi cronica, SCID, sindrome
-di Wiskott-Aldrich
-Malattie di metabolismo dei carboidrati;
-analisi diretta o indiretta delle mutazioni in
-caso di intolleranza al fruttosio, galattosemia,
-intolleranza al glucosio
+Emocromatosi familiare; analisi diretta della
+mutazione
 
 x
 
@@ -183,40 +130,121 @@ x
 
 x
 
+MP
+
+x
+x
+
+x
 x
 
 x
 
-Malattie tumorali, predisposizione familiare;
-analisi diretta o indiretta delle mutazioni in
-caso di:
-– sindrome cardio-facio-cutanea
-– sindrome di Costello
-– tumore stromale del tratto gastrointestinale
-(GIST)
-– carcinoma colorettale non poliposo
-ereditario (hereditary non polypotic colon
-cancer HNPCC)
-– paraganglio ereditario/feocromocitoma
-– sindrome di tumore mascellare da
-iperparatiroidismo
-– leucemia mielomonocitaria giovanile
-– sindrome di Li-Fraumeni
-– carcinoma polmonare
-– mastocitosi
-– neoplasia endocrina multipla (tipi 1, 2a
-e 2b)
-– sindrome di Noonan
-– malattia di von Hippel-Lindau
+x
+
+x
+
+x
+
+Aggiornato dai n. I delle O del DFI del 15 giu. 2009 (RU 2009 2803) e del 18 ago. 2010,
+in vigore dal 15 set. 2010 (RU 2010 3833).
+
+810.122.122
+
+Esami genetici sull’essere umano. O del DFI
+
+Esame
+
+Autorizzato per
+C
+
+Emoglobinopatie; analisi diretta o indiretta
+delle mutazioni in caso di talassemie, anemia
+drepanocitica
+
+H
+
+I
+
+x
+
+P
+
+x
+
+Esami farmacogenetici per determinare
+l’effetto di una terapia prevista
+
+x
+
+x
+
+x
+
+x
+
+Esami genetici per la tipizzazione di gruppi
+sanguigni nonché di caratteristiche ematiche e
+tissutali nell’ambito della determinazione di
+una malattia ereditaria o della predisposizione
+a una malattia
+
+x
+
+x
+
+x
+
+x
+
+Malattie dei tessuti connettivi (Osteogenesi
+imperfetta, sindrome di Ehlers-Danlos, Ittiosi,
+sindrome di Marfan); analisi diretta o indiretta
+delle mutazioni
+
+x
+
+x
+
 Malattie di accumulo lisosomale; analisi
 diretta o indiretta delle mutazioni in caso
 di deficit alfagalactosidasi (M. Fabry), deficit
 di betaglucosidasi (M. Gaucher), deficit
 di esosamminidasi A e B (M. Sandhoff)
-Sindrome di McCune-Albright, displasia
-fibrosa
+
+x
+
+x
+
+Malattie di Creutzfeldt-Jakob, insonnia familiare fatale, malattia di Gerstmann-Sträussler
+Malattie di metabolismo dei carboidrati;
+analisi diretta o indiretta delle mutazioni in
+caso di intolleranza al fruttosio, galattosemia,
+intolleranza al glucosio
+
+Morbo di Crohn (predisposizione)
+
+x
+
+x
+x
+
+Malattie immunodeficitarie, ereditarie; analisi
+diretta o indiretta delle mutazioni in caso
+di granulomatosi cronica, SCID, sindrome
+di Wiskott-Aldrich
+Malattie ossee; analisi diretta o indiretta delle
+mutazioni in caso di Acondroplasia, Ipocondroplasia, Sindrome di Pfeiffer, Sindrome di
+Jackson-Weis, Sindrome di Apert, Sindrome
+di Crouzon, nanismo tanatoforo
 
 MP
+
+x
+
+x
+
+x
 
 x
 
@@ -232,18 +260,12 @@ x
 
 Esame
 
-Disturbi metabolici ed endocrini; analisi
-diretta o indiretta delle mutazioni in caso di
-deficit di alfa 1- antitripsina, deficit di AcylCoA (catena media) deidrogenasi, diabete
-insipido, deficit della glicerolo-chinasi, deficit
-della idrossilasi-21, morbo di Wilson, deficit
-della ornitina-transcarbamilasi, porfirie,
-femminizzazione testicolare, deficit di
-steriodi-solfatase, deficit dell’ormone
-della crescita
+Medicina e dignità umana
 
 Autorizzato per
 C
+
+4
 
 H
 
@@ -251,33 +273,19 @@ I
 
 P
 
-x
-
-x
-
-x
-
-x
-
 MP
 
 Morbo di Hirschsprung
 
 x
 
-Morbo di Crohn (predisposizione)
+Sindrome di McCune-Albright, displasia
+fibrosa
 
 x
 
-Malattie ossee; analisi diretta o indiretta delle
-mutazioni in caso di Acondroplasia, Ipocondroplasia, Sindrome di Pfeiffer, Sindrome di
-Jackson-Weis, Sindrome di Apert, Sindrome
-di Crouzon, nanismo tanatoforo
-
-4
-
-Medicina e dignità umana
-
-x
+Sindrome tumorale familiare; analisi diretta o
+indiretta delle mutazioni in caso di predisposizioni ai carcinomi, ai sarcomi, ai linfomi,
+alle leucemie, ai tumori neurogeni, melanocitici o embrionali
 
 x
