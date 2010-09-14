@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/132"
 title: "Ordinanza del 14 febbraio 2007 sugli esami genetici sull'essere umano (OEGU)"
 short: "OEGU"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20090101-it-pdf-a.pdf"
+version: "2010-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20100915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20100915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli esami genetici sull’essere umano
 810.122.1
 
 (OEGU)
-del 14 febbraio 2007 (Stato 1° gennaio 2009)
+del 14 febbraio 2007 (Stato 15 settembre 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8 capoversi 2 e 3 lettera b, 12 capoverso 4 e 35 capoverso 1 della
@@ -41,18 +41,17 @@ le condizioni e la procedura di rilascio dell’autorizzazione a effettuare depi
 
 c.
 
-la composizione e l’organizzazione della Commissione di esperti per gli
-esami genetici sull’essere umano (Commissione di esperti).
+la composizione e l’organizzazione della Commissione di esperti per gli esami genetici sull’essere umano (Commissione di esperti).
 
 2 La presente ordinanza determina inoltre gli esami genetici che non sono sottoposti
 
 ad autorizzazione.
-Art. 2
+Art. 22
 
 Servizio federale competente
 
-L’Ufficio federale della sanità pubblica (Ufficio federale) è il servizio federale
-competente ai sensi degli articoli 8 capoverso 2 lettera a e 12 capoverso 4 LEGU.
+L’Ufficio federale della sanità pubblica (UFSP) è il servizio federale competente
+secondo gli articoli 8 capoverso 2 lettera a e 12 capoverso 4 LEGU.
 Art. 3
 
 Stato della scienza e della tecnica
@@ -63,28 +62,22 @@ essere effettuati conformemente allo stato della scienza e della tecnica.
 RU 2007 651
 1
 RS 810.12
+2
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+(RU 2010 3829).
 
 1
 
 810.122.1
-Art. 4
+Art. 43
 
 Medicina e dignità umana
 
 Deroghe all’obbligo dell’autorizzazione
 
-Possono essere eseguiti senza autorizzazione gli esami genetici seguenti:
-a.
-
-determinazione di gruppi sanguigni ABO e dell’antigene D;
-
-b.
-
-tipizzazione HLA;
-
-c.
-
-tipizzazione dei trombociti.
+L’autorizzazione non è necessaria per eseguire gli esami genetici per la tipizzazione
+di gruppi sanguigni nonché di caratteristiche ematiche e tissutali a meno che gli
+esami non siano eseguiti per determinare se vi è una malattia ereditaria o una predisposizione a una malattia.
 
 Capitolo 2:
 Esecuzione di esami citogenetici e genetico-molecolari
@@ -111,7 +104,7 @@ Art. 6
 
 Qualifica del capo di laboratorio
 
-1 Il capo di laboratorio deve possedere uno dei titoli seguenti:
+1 Il capo di laboratorio deve possedere uno dei seguenti titoli o diplomi di studio:4
 
 a.
 
@@ -133,61 +126,108 @@ e.
 
 specialista FAMH in analisi di medicina di laboratorio (pluridisciplinare);
 
-f.
+f.5
 
-medico specialista FMH in patologia, principalmente in patologia molecolare.
+medico specialista in patologia secondo la legge del 23 giugno 20066 sulle
+professioni mediche (LPMed) con riconoscimento della specializzazione
+principale FMH in patologia molecolare;
 
-2 Se un titolo di cui al capoverso 1 lettere b-e è stato conseguito prima del 1° marzo
+g.7 una formazione completa nel settore della chimica, della biochimica, della
+microbiologia o della biologia ottenuta in un’università ai sensi dell’arti-
 
-2003, è necessario il complemento «incl. diagnostica DNA/RNA».
-3 Un titolo equivalente può essere riconosciuto al posto dei titoli di cui al capover-
-
-so 1. Il Dipartimento federale dell’interno (Dipartimento) decide sull’equipollenza.
-4 I laboratori che effettuano esclusivamente esami concernenti malattie rare e che
-
-non sono effettuati in un laboratorio autorizzato sotto la guida di un capo di laboratorio ai sensi dell’articolo 6 capoversi 1–3 possono essere diretti da una persona con
-una formazione secondo l’articolo 7 capoverso 1 lettera d o e.
+3
+4
+5
+6
+7
 
 2
 
-Esami genetici sull’essere umano – O
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+(RU 2010 3829).
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+(RU 2010 3829).
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+(RU 2010 3829).
+RS 811.11
+Introdotta dal n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
 
-Art. 7
+Esami genetici sull’essere umano – O
 
 810.122.1
 
+colo 3 capoverso 1 della legge dell’8 ottobre 19998 sull’aiuto alle università
+o in un’università estera riconosciuta dallo Stato o accreditata;
+h.9 una formazione universitaria completa in medicina umana, medicina dentaria, medicina veterinaria o farmacia secondo la LPMed.
+2 Se un titolo di cui al capoverso 1 lettere b-e è stato conseguito prima del 1° marzo
+
+2003, è necessario il complemento «incl. diagnostica DNA/RNA».
+3 Il Dipartimento federale dell’interno (DFI) decide sull’equivalenza dei titoli esteri
+
+con i titoli di cui al capoverso 1 lettere a–e.10
+3bis Ai laboratori il cui capo dispone di un altro titolo o diploma di studio l’UFSP
+
+può concedere un’autorizzazione limitata alla durata della procedura concernente il
+riconoscimento dell’equivalenza.11
+4 ...12
+
+Art. 713
+
 Qualifica del personale di laboratorio
 
-1 Almeno la metà delle persone incaricate dell’esecuzione di analisi deve poter
+Almeno la metà delle persone incaricate dell’esecuzione di analisi deve poter attestare:
 
-attestare:
+8
+9
+10
+11
+12
+13
+14
+15
+16
+
 a.
 
-una formazione quale laboratorista medico con diploma rilasciato da una
-scuola riconosciuta dalla Croce Rossa Svizzera;
+uno dei seguenti diplomi secondo la legge del 13 dicembre 200214 sulla formazione professionale (LFPr):
+1. un diploma federale come tecnico in analisi biomediche,
+2. una formazione professionale di laboratorista AFC (biologia),
+3. una formazione professionale completa conseguita all’estero, riconosciuta come equivalente ai diplomi di cui ai numeri 1 e 2, in virtù
+dell’articolo 68 LFPr;
 
 b.
 
-un diploma federale di tecnico in analisi biomediche SS;
+una formazione completa nel settore della chimica, della biochimica, della
+microbiologia o della biologia ottenuta in un’università ai sensi dell’articolo 3 capoverso 1 della legge dell’8 ottobre 199915 sull’aiuto alle università, oppure in una scuola universitaria estera riconosciuta dallo Stato o accreditata;
 
 c.
 
-una formazione professionale quale laboratorista biologico con attestato
-federale di capacità secondo la legge del 13 dicembre 20022 sulla formazione professionale;
+uno studio di diploma completo di una scuola universitaria professionale ai
+sensi della legge federale del 6 ottobre 199516 sulle scuole universitarie professionali (LSUP) o un diploma estero riconosciuto nel campo della chimica,
+della biochimica, della microbiologia o della biologia in virtù dell’articolo 7
+capoverso 5 LSUP; o
+RS 414.20
+Introdotta dal n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+(RU 2010 3829).
+Introdotto dal n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
+Abrogato dal n. I dell'O del 18 ago. 2010, con effetto dal 15 set. 2010 (RU 2010 3829).
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+(RU 2010 3829).
+RS 412.10
+RS 414.20
+RS 414.71
 
+3
+
+810.122.1
 d.
 
-una formazione completa di una scuola universitaria svizzera in chimica,
-biochimica, microbiologia o biologia; oppure
-
-e.3 una formazione completa di una scuola universitaria in medicina umana,
-medicina dentaria, medicina veterinaria o farmacia ai sensi della legge del
-23 giugno 20064 sulle professioni mediche.
-2 Una formazione equivalente può essere riconosciuta al posto delle formazioni di
-
-cui al capoverso 1. Il Dipartimento decide sull’equipollenza.
 Art. 8
 
+Medicina e dignità umana
+
+una formazione universitaria completa in medicina umana, medicina dentaria, medicina veterinaria o farmacia secondo la LPMed17.
 Condizioni d’esercizio
 
 Gli esami citogenetici e genetico-molecolari devono essere effettuati in locali e con
@@ -200,12 +240,8 @@ Domanda d’autorizzazione
 
 1 La domanda d’autorizzazione a effettuare esami citogenetici e genetico-molecolari
 
-deve essere presentata all’Ufficio federale.
+deve essere presentata all’UFSP18.
 2 La domanda deve comprendere:
-
-2
-3
-4
 
 a.
 
@@ -223,17 +259,7 @@ d.
 
 un elenco degli esami previsti e delle procedure utilizzate a tal fine.
 
-RS 412.10
-Nuovo testo giusta il n. 1 dell' all. 2 all'O del 26 nov. 2008 sugli esami LPMed,
-in vigore dal 1° gen. 2009 (RS 811.113.3).
-RS 811.11
-
-3
-
-810.122.1
 Art. 10
-
-Medicina e dignità umana
 
 Durata di validità dell’autorizzazione
 
@@ -249,52 +275,72 @@ Portata materiale dell’autorizzazione
 1 I laboratori diretti da uno specialista FAMH in analisi medico-genetica sono auto-
 
 rizzati a effettuare tutte le analisi citogenetiche e molecolari.
-2 Il Dipartimento determina le analisi molecolari che i laboratori diretti da uno
+2 Il DFI19 determina le analisi molecolari che i laboratori diretti da uno specialista
 
-specialista con un titolo di cui all’articolo 6 capoverso 1 lettere b-f possono effettuare. A tal fine, tiene conto dei requisiti tecnici necessari all’esecuzione delle singole
-analisi.
+con un titolo di cui all’articolo 6 capoverso 1 lettere b-f possono effettuare. A tal
+fine, tiene conto dei requisiti tecnici necessari all’esecuzione delle singole analisi.
+3 I laboratori il cui capo dispone di un diploma di studio di cui all’articolo 6 capoverso 1 lettera g o h possono essere autorizzati a eseguire esami genetici non eseguiti
+da alcun laboratorio autorizzato secondo l’articolo 8 LEGU. Il capo di laboratorio
+
+17
+18
+19
+
+4
+
+RS 811.11
+Nuova espressione giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+(RU 2010 3829). Di detta modifica è tenuto conto in tutto il presente testo.
+Nuova espressione giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+(RU 2010 3829). Di detta modifica è tenuto conto in tutto il presente testo.
+
+Esami genetici sull’essere umano – O
+
+810.122.1
+
+deve dimostrare che dispone delle competenze professionali necessarie per eseguire
+e interpretare questi esami.20
+4 A condizione che il capo di laboratorio dimostri che continua a disporre delle
+
+necessarie competenze professionali, un’autorizzazione secondo il capoverso 3 può
+essere rinnovata anche se, dopo la sua concessione, un laboratorio autorizzato conformemente all’articolo 8 LEGU offre i medesimi esami. In caso di cambiamento
+del capo di laboratorio, l’UFSP concede soltanto un’autorizzazione secondo il capoverso 1 o 2.21
 Art. 12
 
 Controllo
 
-1 L’Ufficio federale controlla, segnatamente mediante ispezioni periodiche, se le
+1 L’UFSP controlla, segnatamente mediante ispezioni periodiche, se le disposizioni
 
-disposizioni della presente ordinanza sono rispettate.
-2 L’Ufficio federale può in ogni momento effettuare o ordinare ispezioni con o senza
+della presente ordinanza sono rispettate.
+2 L’UFSP può in ogni momento effettuare o ordinare ispezioni con o senza preavvi-
 
-preavviso.
-3 Per effettuare le ispezioni, l’Ufficio federale può avvalersi di periti esterni.
-4 Il laboratorio deve garantire all’Ufficio federale e ai suoi periti l’accesso ai propri
+so.
+3 Per effettuare le ispezioni, l’UFSP può avvalersi di periti esterni.
+4 Il laboratorio deve garantire all’UFSP e ai suoi periti l’accesso ai propri locali e
 
-locali e strumenti, nonché fornire tutte le informazioni necessarie ai fini dell’ispezione.
+strumenti, nonché fornire tutte le informazioni necessarie ai fini dell’ispezione.
 Art. 13
 
 Laboratori accreditati
 
 1 Se un laboratorio autorizzato in virtù dell’articolo 8 capoverso 1 LEGU è accredi-
 
-tato conformemente all’ordinanza del 17 giugno 19965 sull’accreditamento e sulla
+tato conformemente all’ordinanza del 17 giugno 199622 sull’accreditamento e sulla
 designazione, i controlli successivi del Servizio d’accreditamento svizzero sostituiscono nel settore accreditato le ispezioni periodiche di cui all’articolo 12 capoverso 1.
-2 Il Servizio d’accreditamento svizzero informa costantemente l’Ufficio federale sul
+2 Il Servizio d’accreditamento svizzero informa costantemente l’UFSP sul rilascio, il
 
-rilascio, il rinnovo, la revoca o la sospensione di un accreditamento nel settore della
-genetica medica.
-
-5
-
-4
-
-RS 946.512
-
-Esami genetici sull’essere umano – O
-
+rinnovo, la revoca o la sospensione di un accreditamento nel settore della genetica
+medica.
 Art. 14
-
-810.122.1
 
 Revoca, sospensione o modifica dell’autorizzazione
 
-L’Ufficio federale può ritirare, sospendere o modificare l’autorizzazione se:
+L’UFSP può ritirare, sospendere o modificare l’autorizzazione se:
+
+20
+21
+22
+
 a.
 
 le condizioni per l’autorizzazione non sono più adempite;
@@ -307,6 +353,16 @@ c.
 
 gli obblighi di cui agli articoli 15–21 non sono rispettati.
 
+Introdotto dal n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
+Introdotto dal n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
+RS 946.512
+
+5
+
+810.122.1
+
+Medicina e dignità umana
+
 Sezione 3: Obblighi del laboratorio
 Art. 15
 
@@ -315,10 +371,10 @@ Sistema di gestione della qualità e controllo esterno della qualità
 1 Per effettuare esami citogenetici o genetico-molecolari, il laboratorio deve applica-
 
 re un sistema appropriato di gestione della qualità; a tal fine, tiene conto delle norme
-di cui all’allegato 1. Il Dipartimento può pubblicare una guida apposita.
-2 I laboratori, eccettuati quelli di cui all’articolo 6 capoverso 4, devono sottoporsi
+di cui all’allegato 1. Il DFI può pubblicare una guida apposita.
+2 Il laboratorio deve sottoporsi regolarmente ai controlli esterni della qualità secondo
 
-periodicamente al controllo esterno della qualità secondo l’allegato 2.
+l’allegato 2.23
 Art. 16
 
 Conservazione dei documenti
@@ -326,12 +382,12 @@ Conservazione dei documenti
 1 I documenti allestiti in base al sistema di gestione della qualità e al controllo ester-
 
 no della qualità, nonché i protocolli di laboratorio, devono essere conservati per
-almeno cinque anni e, su richiesta, messi a disposizione dell’Ufficio federale.
+almeno cinque anni e, su richiesta, messi a disposizione dell’UFSP.
 2 I rapporti relativi agli esami devono essere conservati per 30 anni.
 3 Se l’attività del laboratorio cessa prima della scadenza di tale termine, i rapporti
 
 relativi agli esami devono essere conservati in modo sicuro o, se ciò non fosse
-possibile, consegnati all’Ufficio federale.
+possibile, consegnati all’UFSP.
 4 Il laboratorio deve provvedere, mediante misure tecniche e organizzative, affinché
 
 i rapporti relativi agli esami e altri dati relativi ai pazienti siano protetti da qualsiasi
@@ -350,24 +406,34 @@ Accettazione di mandati
 Il laboratorio può accettare unicamente mandati di esecuzione di un esame citogenetico o genetico-molecolare conferiti da:
 a. un medico abilitato al libero esercizio della professione o all’esercizio della
 professione sotto vigilanza;
-b. un laboratorio autorizzato, nell’ambito di un subappalto.
-5
+b. un laboratorio autorizzato, nell’ambito di un subappalto;
+c.24laboratori all’estero che nel loro Paese hanno diritto di eseguire esami
+genetici.
 
-810.122.1
+23
+24
+
+6
+
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+(RU 2010 3829).
+Introdotta dal n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
+
+Esami genetici sull’essere umano – O
+
 Art. 19
 
-Medicina e dignità umana
+810.122.1
 
 Obbligo di notificare e di riferire
 
-1 Il laboratorio deve notificare entro 30 giorni all’Ufficio federale il cambiamento
+1 Il laboratorio deve notificare entro 30 giorni all’UFSP il cambiamento del capo di
 
-del capo di laboratorio o il trasferimento dei locali.
-2 Il laboratorio deve presentare all’Ufficio federale un rapporto d’attività annuale.
-3 Il rapporto deve essere presentato all’Ufficio federale al più tardi alla fine del mese
+laboratorio o il trasferimento dei locali.
+2 Il laboratorio deve presentare all’UFSP un rapporto d’attività annuale.
+3 Il rapporto sull’anno precedente deve essere presentato all’UFSP al più tardi entro
 
-di marzo dell’anno civile seguente e deve comprendere in particolare le informazioni
-seguenti:
+la fine giugno e deve comprendere in particolare le informazioni seguenti:25
 a.
 
 il numero e il tipo degli esami citogenetici o genetico-molecolari effettuati;
@@ -378,14 +444,10 @@ i metodi applicati;
 
 c.
 
-in caso di subappalti affidati all’estero: il tipo e il numero degli esami citogenetici o genetico-molecolari, nonché il nome e l’indirizzo del laboratorio
-beneficiario del subappalto;
+in caso di subappalti affidati all’estero: il tipo e il numero degli esami citogenetici o genetico-molecolari, nonché il nome e l’indirizzo del laboratorio beneficiario del subappalto;
 
-d.
-
-una copia delle valutazioni e del certificato relativo al controllo esterno della
-qualità secondo l’articolo 15 capoverso 2.
-
+d.26 una sintesi delle valutazioni dei controlli esterni della qualità secondo
+l’articolo 15 capoverso 2.
 Art. 20
 
 Subappalti
@@ -408,17 +470,23 @@ un laboratorio estero soltanto se ne è garantita la conformità con lo stato de
 quale laboratorio estero affida il mandato.
 3 Per la trasmissione di dati relativi ai pazienti a un laboratorio estero si applicano le
 
-condizioni di cui all’articolo 6 della legge federale del 19 giugno 19926 sulla protezione dei dati.
+condizioni di cui all’articolo 6 della legge federale del 19 giugno 199227 sulla protezione dei dati.
 
-6
+25
+26
+27
 
-6
-
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+(RU 2010 3829).
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+(RU 2010 3829).
 RS 235.1
 
-Esami genetici sull’essere umano – O
+7
 
 810.122.1
+
+Medicina e dignità umana
 
 Capitolo 3: Esecuzione di depistaggi genetici
 Art. 22
@@ -427,7 +495,7 @@ Domanda di autorizzazione
 
 1 La domanda di autorizzazione per l’esecuzione di depistaggi genetici deve essere
 
-presentata all’Ufficio federale.
+presentata all’UFSP.
 2 La domanda deve comprendere:
 
 a.
@@ -452,15 +520,14 @@ Art. 24
 
 Notificazioni
 
-1 Il titolare dell’autorizzazione deve notificare entro 30 giorni all’Ufficio federale la
+1 Il titolare dell’autorizzazione deve notificare entro 30 giorni all’UFSP la conclu-
 
-conclusione del depistaggio genetico.
+sione del depistaggio genetico.
 2 In caso di interruzione del depistaggio genetico, tale termine si riduce a 15 giorni.
 
 Nella notificazione occorre specificare i motivi dell’interruzione.
 3 Entro sei mesi dall’interruzione o dalla conclusione del depistaggio genetico, il
-titolare dell’autorizzazione deve presentare all’Ufficio federale un rapporto finale.
-Tale rapporto deve contenere in particolare:
+titolare dell’autorizzazione deve presentare all’UFSP un rapporto finale. Tale rapporto deve contenere in particolare:
 
 a.
 
@@ -480,8 +547,10 @@ Rapporto
 
 1 Il titolare dell’autorizzazione deve presentare periodicamente, ma almeno una volta
 
-all’anno, un rapporto all’Ufficio federale.
+all’anno, un rapporto all’UFSP.
 2 Il rapporto deve comprendere in particolare gli elementi seguenti:
+
+8
 
 a.
 
@@ -495,16 +564,15 @@ c.
 
 fatti imprevisti.
 
-7
-
 810.122.1
-Art. 26
 
-Medicina e dignità umana
+Esami genetici sull’essere umano – O
+
+Art. 26
 
 Revoca, sospensione o modifica dell’autorizzazione
 
-1 L’Ufficio federale può revocare, sospendere o modificare l’autorizzazione se:
+1 L’UFSP può revocare, sospendere o modificare l’autorizzazione se:
 
 a.
 
@@ -520,21 +588,21 @@ nuove conoscenze scientifiche lo richiedono.
 
 2 Importanti modifiche nel programma di depistaggio richiedono la previa autorizza-
 
-zione dell’Ufficio federale.
+zione dell’UFSP.
 
 Capitolo 4: Informazione
 Art. 27
 
 Informazione al pubblico
 
-L’Ufficio federale pubblica annualmente un elenco contenente indicazioni circa le
-autorizzazioni a effettuare esami citogenetici o genetico-molecolari e depistaggi
-genetici da esso rilasciate.
+L’UFSP pubblica annualmente un elenco contenente indicazioni circa le autorizzazioni a effettuare esami citogenetici o genetico-molecolari e depistaggi genetici da
+esso rilasciate.
 Art. 28
 
 Informazione ai Cantoni
 
-L’Ufficio federale informa i Cantoni sul rilascio, il rinnovo, la revoca o la sospensione delle autorizzazioni a effettuare esami citogenetici o genetico-molecolari.
+L’UFSP informa i Cantoni sul rilascio, il rinnovo, la revoca o la sospensione delle
+autorizzazioni a effettuare esami citogenetici o genetico-molecolari.
 
 Capitolo 5: Emolumenti
 Art. 29
@@ -558,19 +626,19 @@ ispezione (per mezza giornata e ispettore)
 
 2 Per le decisioni e le prestazioni di cui all’articolo 5 capoverso 3 dell’ordinanza
 
-generale dell’8 settembre 20047 sugli emolumenti (OgeEm) può essere riscosso un
+generale dell’8 settembre 200428 sugli emolumenti (OgeEm) può essere riscosso un
 supplemento fino al 50 per cento della tariffa ordinaria.
 3 Per il rimanente, si applicano le disposizioni dell’OgeEm.
 
-7
-
-8
+28
 
 RS 172.041.1
 
-Esami genetici sull’essere umano – O
+9
 
 810.122.1
+
+Medicina e dignità umana
 
 Capitolo 6: Commissione di esperti
 Art. 30
@@ -619,7 +687,7 @@ Commissione può dichiararli pubblici.
 2 I membri della Commissione di esperti e tutte le persone di cui la Commissione si
 
 avvale per adempiere i suoi compiti sono tenuti a mantenere il segreto d’ufficio,
-salvo che il Dipartimento li liberi espressamente da tale vincolo.
+salvo che il DFI li liberi espressamente da tale vincolo.
 Art. 32
 
 Organizzazione interna e segreteria
@@ -632,7 +700,7 @@ regolamento.
 tivo.
 3 La segreteria è subordinata, sotto il profilo tecnico, al presidente della Commissio-
 
-ne di esperti e, sotto quello amministrativo, all’Ufficio federale.
+ne di esperti e, sotto quello amministrativo, all’UFSP.
 Art. 33
 
 Rapporto
@@ -640,120 +708,135 @@ Rapporto
 La Commissione di esperti presenta ogni anno un rapporto d’attività al Consiglio
 federale.
 
-9
+10
 
-810.122.1
+Esami genetici sull’essere umano – O
+
 Art. 34
 
-Medicina e dignità umana
+810.122.1
 
 Finanziamento
 
-1 Le attività della Commissione di esperti sono finanziate dal Dipartimento.
+1 Le attività della Commissione di esperti sono finanziate dal DFI.
 2I
 
 membri della Commissione di esperti sono indennizzati conformemente
-all’ordinanza del 12 dicembre 19968 sulle diarie e indennità dei membri delle commissioni extraparlamentari.
+all’ordinanza del 12 dicembre 199629 sulle diarie e indennità dei membri delle
+commissioni extraparlamentari.
 Art. 35
 
 Diritto applicabile
 
-Per il rimanente, si applicano le disposizioni dell’ordinanza del 3 giugno 19969 sulle
-commissioni.
+Per il rimanente, si applicano le disposizioni dell’ordinanza del 3 giugno 199630
+sulle commissioni.
 
 Capitolo 7: Disposizioni finali
 Art. 36
 
 Aggiornamento degli allegati
 
-Il Dipartimento può aggiornare gli allegati tenendo conto degli sviluppi internazionale o dei progressi della tecnica. Per gli aggiornamenti che potrebbero comportare
-ostacoli tecnici al commercio procede d’intesa con il Dipartimento federale dell’economia.
+Il DFI può aggiornare gli allegati tenendo conto degli sviluppi internazionale o dei
+progressi della tecnica. Per gli aggiornamenti che potrebbero comportare ostacoli
+tecnici al commercio procede d’intesa con il Dipartimento federale dell’economia.
 Art. 37
 
 Modifica del diritto vigente
 
 Le ordinanze qui appresso sono modificate come segue:
-1. Ordinanza del 4 dicembre 200010 sulla Commissione nazionale d’etica in materia
-di medicina umana
-Art. 2 cpv. 2 lett. d
-...
-2. Ordinanza del 27 giugno 199511 sull’assicurazione malattie
-Art. 53 lett. ebis
-...
-Art. 134 cpv. 3
-...
-
-8
-9
-10
-11
-
-10
-
-RS 172.311
-RS 172.31
-RS 810.113. La modifica qui appresso é inserita nell’O menzionata.
-RS 832.102. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-Esami genetici sull’essere umano – O
-
+...31
 Art. 38
-
-810.122.1
 
 Disposizione transitoria
 
-L’Ufficio federale può rilasciare un’autorizzazione per tre anni al massimo ai laboratori che hanno effettuato esami genetici prima dell’entrata in vigore della presente
-ordinanza e che non adempiono i requisiti di cui all’articolo 6 capoversi 1–3 e
-all’articolo 7, a condizione che soddisfino le altre condizioni richieste per l’autorizzazione.
+L’UFSP può rilasciare un’autorizzazione per tre anni al massimo ai laboratori che
+hanno effettuato esami genetici prima dell’entrata in vigore della presente ordinanza
+e che non adempiono i requisiti di cui all’articolo 6 capoversi 1–3 e all’articolo 7, a
+condizione che soddisfino le altre condizioni richieste per l’autorizzazione.
+Art. 38a32
+
+Disposizioni transitorie della modifica del 18 agosto 2010
+
+1 L’UFSP può concedere un’autorizzazione per al massimo tre anni ai laboratori che:
+
+a.
+
+29
+30
+31
+32
+
+già prima dell’entrata in vigore della modifica del 18 agosto 2010 della presente ordinanza, eseguivano esami genetici per la tipizzazione di gruppi sanguigni nonché di caratteristiche ematiche e tissutali d’ora innanzi sottoposti
+all’obbligo di autorizzazione;
+
+[RU 1997 167. RU 2009 6137 II n. 2]. Vedi ora l'O del del 25 nov. 1998
+sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
+[RU 1996 1651, 2000 1157, 2008 5949. RU 2009 6137 II n. 1]. Vedi ora l'O del del 25
+nov. 1998 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
+Le modifiche possono essere consultate alla RU 2007 651.
+Introdotto dal n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
+
+11
+
+810.122.1
+b.
+
+Medicina e dignità umana
+
+soddisfano le condizioni di autorizzazione con l’eccezione di quelle previste
+all’articolo 6 capoversi 1–3 e all’articolo 7.
+
+2 Le domande di autorizzazione devono essere presentate entro tre mesi dall’entrata
+
+in vigore della presente modifica. Durante la procedura di concessione dell’autorizzazione i laboratori possono proseguire la loro attività.
+
 Art. 39
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2007.
 
-11
+12
+
+Esami genetici sull’essere umano – O
+
+810.122.1
+Allegato 133
+(art. 15 cpv. 1)
+
+Sistema di gestione della qualità
+La norma europea ISO/CEI 17025:2005 (Requisiti generali per la competenza dei
+laboratori di prova e di taratura) o ISO 15189:2007 (Laboratori medici – Requisiti
+particolari riguardanti la qualità e la competenza).34
+
+33
+34
+
+Nuovo testo giusta il n. II dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+(RU 2010 3829).
+Il testo delle presenti norme può essere visionato presso l’Ufficio federale della sanità
+pubblica, 3003 Berna; è inoltre ottenibile presso l’Associazione svizzera di normalizzazione (switec), Bürglistrasse 29, 8400 Winterthur o all’indirizzo Internet www.snv.ch.
+
+13
 
 810.122.1
 
 Medicina e dignità umana
 
-Allegato 1
-(art. 15 cpv. 1)
-
-Sistema di gestione della qualità
-La norma europea EN ISO/CEI 17025 (2005) (Requisiti generali per la competenza
-dei laboratori di prova e di taratura) o EN ISO/CEI 15189 (2003) (Laboratori medici
-– Requisiti particolari riguardanti la qualità e la competenza).12
-
-12
-
-12
-
-Le norme europee EN ISO/CEI sono ottenibili presso l’Associazione svizzera di
-normalizzazione, Bürglistrasse 29, 8400 Winterthur o all’indirizzo Internet www.snv.ch.
-
-810.122.1
-
-Esami genetici sull’essere umano – O
-
-Allegato 2
+Allegato 235
 (art. 15 cpv. 2)
 
 Controllo esterno della qualità
 Concetto per l’assicurazione della qualità nei laboratori di analisi mediche
-(QUALAB, versione 1.1.1999).13
+(QUALAB, versione 1.1.1999)36 o un controllo esterno della qualità equivalente.
 
-13
-
-Il testo del concetto è ottenibile presso la segreteria della Commissione svizzera per
-l’assicurazione di qualità nel laboratorio medico (QUALAB), Casella postale 44,
-2054 Les Vieux-Prés o all’indirizzo Internet www.qualab.ch.
-
-13
-
-810.122.1
+35
+36
 
 14
 
-Medicina e dignità umana
+Nuovo testo giusta il n. II dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+(RU 2010 3829).
+Il testo del concetto è ottenibile presso il segretariato della Commissione svizzera per
+l’assicurazione di qualità nel laboratorio medico (QUALAB), Ottikerstrasse 40,
+Casella postale 2567, 8033 Zurigo o all’indirizzo Internet www.qualab.ch.
