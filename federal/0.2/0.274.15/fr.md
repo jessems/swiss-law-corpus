@@ -4,8 +4,8 @@ sr: "0.274.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910"
 title: "Convention du 20 juin 1956 sur le recouvrement des aliments à l'étranger"
 lang: "fr"
-version: "2006-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910/20061108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1910_1910_1910-20061108-fr-pdf-a.pdf"
+version: "2010-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910/20100916/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1910_1910_1910-20100916-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 17 décembre 19751
 Instrument d’adhésion déposé par la Suisse le 5 octobre 1977
 Entrée en vigueur pour la Suisse le 4 novembre 1977
 
-(Etat le 3 janvier 2007)
+(Etat le 16
+
+septembre 2010)
 
 Préambule
 Considérant l’urgence de la solution du problème humanitaire qui se pose pour les
@@ -44,12 +46,15 @@ Art. 2
 
 Désignation des Institutions
 
-1. Chaque Partie contractante désigne, au moment du dépôt de l’instrument de ratification ou d’adhésion, une ou plusieurs autorités administratives ou judiciaires qui
-exerceront sur son territoire les fonctions d’Autorités expéditrices.
-2. Chaque Partie contractante désigne, au moment du dépôt de l’instrument de ratification ou d’adhésion, un organisme public ou privé qui exercera sur son territoire les
-fonctions d’Institution intermédiaire.
-
-RO 1977 1910 ; FF 1975 I 1581
+1. Chaque Partie contractante désigne, au moment du dépôt de l’instrument de
+ratification ou d’adhésion, une ou plusieurs autorités administratives ou judiciaires
+qui exerceront sur son territoire les fonctions d’Autorités expéditrices.
+2. Chaque Partie contractante désigne, au moment du dépôt de l’instrument de
+ratification ou d’adhésion, un organisme public ou privé qui exercera sur son territoire les fonctions d’Institution intermédiaire.
+3. Chaque Partie contractante communique sans retard au Secrétaire général des
+Nations Unies les désignations faites en application des par. 1 et 2 et toute
+modification qui surviendrait à cet égard.
+RO 1977 1910; FF 1975 I 1581
 1
 RO 1977 1909
 
@@ -59,7 +64,6 @@ RO 1977 1909
 
 Procédure civile
 
-3. Chaque Partie contractante communique sans retard au Secrétaire général des Nations Unies les désignations faites en application des paragraphes 1 et 2 et toute modification qui surviendrait à cet égard.
 4. Les Autorités expéditrices et les Institutions intermédiaires peuvent entrer directement en rapport avec les Autorités expéditrices et les Institutions intermédiaires
 des autres Parties contractantes.
 Art. 3
@@ -103,29 +107,28 @@ Transmission du dossier
 par l’Etat du débiteur à moins qu’elle ne considère la demande comme téméraire.
 2. Avant de transmettre le dossier, l’Autorité expéditrice s’assure que les pièces à
 fournir sont, d’après la loi de l’Etat du créancier, en bonne et due forme.
+3. L’Autorité expéditrice peut faire part à l’Institution intermédiaire de son opinion
+sur le bien-fondé de la demande et recommander que le créancier bénéficie de l’assistance judiciaire et de l’exemption des frais.
 
 2
 
 Recouvrement des aliments à l'étranger
 
-0.274.15
-
-3. L’Autorité expéditrice peut faire part à l’Institution intermédiaire de son opinion
-sur le bien-fondé de la demande et recommander que le créancier bénéficie de l’assistance judiciaire et de l’exemption des frais.
 Art. 5
+
+0.274.15
 
 Transmission des jugements et autres actes judiciaires
 
 1. L’Autorité expéditrice transmet, à la demande du créancier et conformément aux
-dispositions de l’article 4, toute décision provisoire ou définitive ou tout autre acte
+dispositions de l’art. 4, toute décision provisoire ou définitive ou tout autre acte
 judiciaire d’ordre alimentaire intervenus en faveur du créancier dans un tribunal
 compétent de l’une des Parties contractantes, et, s’il est nécessaire et possible, le
 compte rendu des débats au cours desquels cette décision a été prise.
-2. Les décisions et actes judiciaires visés au paragraphe précédent peuvent remplacer
-ou compléter les pièces mentionnées à l’article 3.
-3. La procédure prévue à l’article 6 peut être selon la loi de l’Etat du débiteur, soit
-une procédure d’exequatur ou d’enregistrement, soit une nouvelle action fondée sur
-la décision transmise en vertu des dispositions du paragraphe 1.
+2. Les décisions et actes judiciaires visés au paragraphe précédent peuvent remplacer ou compléter les pièces mentionnées à l’art. 3.
+3. La procédure prévue à l’art. 6 peut être selon la loi de l’Etat du débiteur, soit une
+procédure d’exequatur ou d’enregistrement, soit une nouvelle action fondée sur la
+décision transmise en vertu des dispositions du paragraphe 1.
 Art. 6
 
 Fonctions de l’Institution intermédiaire
@@ -153,33 +156,33 @@ au tribunal compétent de l’autre Partie contractante, soit à toute autre aut
 
 b)
 
-Afin que les Parties puissent y assister ou s’y faire représenter, l’autorité requise est obligée d’informer l’Autorité expéditrice et l’Institution intermédiaire intéressées, ainsi que le débiteur, de la date et du lieu où il sera procédé à la mesure sollicitée.
-
-3
-
-0.274.15
-
-Procédure civile
+Afin que les Parties puissent y assister ou s’y faire représenter, l’autorité
+requise est obligée d’informer l’Autorité expéditrice et l’Institution intermédiaire intéressées, ainsi que le débiteur, de la date et du lieu où il sera procédé à la mesure sollicitée.
 
 c)
 
 La Commission rogatoire doit être exécutée avec toute la diligence voulue;
 si elle n’est pas exécutée dans un délai de quatre mois à partir du moment de
-la réception de la commission par l’autorité requise, l’autorité requérante devra être informée des raisons de la non-exécution ou du retard.
+la réception de la commission par l’autorité requise, l’autorité requérante
+devra être informée des raisons de la non-exécution ou du retard.
 
 d)
 
 L’exécution de la commission rogatoire ne pourra donner lieu au remboursement de taxes ou de frais de quelque nature que ce soit.
+3
 
+0.274.15
 e)
+
+Art. 8
+
+Procédure civile
 
 L’exécution de la commission rogatoire ne pourra être refusée que:
 1. Si l’authenticité du document n’est pas établie;
 2. Si la Partie contractante sur le territoire de laquelle l’exécution devait
-avoir lieu la juge de nature à porter atteinte à sa souveraineté ou à sa sécurité.
-
-Art. 8
-
+avoir lieu la juge de nature à porter atteinte à sa souveraineté ou à sa
+sécurité.
 Modification des décisions judiciaires
 
 Les dispositions de la présente Convention sont également applicables aux demandes tendant à la modification des décisions judiciaires rendues en matière d’obligations alimentaires.
@@ -205,16 +208,13 @@ Art. 11
 Clause fédérale
 
 Dans le cas d’un Etat fédératif ou non unitaire, les dispositions ci-après s’appliqueront:
-a)
 
 4
 
+a)
+
 En ce qui concerne les articles de la présente Convention dont la mise en
 oeuvre relève de l’action législative du pouvoir législatif fédéral, les obligations du Gouvernement fédéral seront, dans cette mesure, les mêmes que celles des Parties qui ne sont pas des Etats fédératifs;
-
-Recouvrement des aliments à l'étranger
-
-0.274.15
 
 b)
 
@@ -222,19 +222,30 @@ En ce qui concerne les articles de la présente Convention dont l’application
 relève de l’action législative de chacun des Etats, provinces ou cantons constituants, qui ne sont pas, en vertu du système constitutionnel de la Fédération, tenus de prendre des mesures législatives, le Gouvernement fédéral portera le plus tôt possible, et avec son avis favorable, lesdits articles à la
 connaissance des autorités compétentes des Etats, provinces ou cantons.
 
-c)
+Recouvrement des aliments à l'étranger
 
-Un Etat fédératif Partie à la présente Convention communiquera, à la demande de toute autre Partie contractante qui lui aura été transmise par le Secrétaire général, un exposé de la législation et des pratiques en vigueur dans
-la Fédération et ses unités constituantes en ce qui concerne telle ou telle disposition de la Convention indiquant la mesure dans laquelle effet a été donné, par une action législative ou autre, à ladite disposition.
+c)
 
 Art. 12
 
+0.274.15
+
+Un Etat fédératif Partie à la présente Convention communiquera, à la
+demande de toute autre Partie contractante qui lui aura été transmise par le
+Secrétaire général, un exposé de la législation et des pratiques en vigueur
+dans la Fédération et ses unités constituantes en ce qui concerne telle ou telle
+disposition de la Convention indiquant la mesure dans laquelle effet a été
+donné, par une action législative ou autre, à ladite disposition.
 Application territoriale
 
-Les dispositions de la présente Convention s’étendent ou s’appliquent, dans les mêmes conditions, aux territoires non autonomes, sous tutelle ou à tout territoire dont
-une Partie contractante assure les relations internationales, à moins que ladite Partie
-contractante, en ratifiant la présente Convention ou en y adhérant, ne déclare que la
-Convention ne s’appliquera pas à tel ou tel de ces territoires. Toute Partie contractante qui aura fait cette déclaration pourra ultérieurement, à tout moment, par notification adressée au Secrétaire général, étendre l’application de la Convention aux territoires ainsi exclus ou à l’un quelconque d’entre eux.
+Les dispositions de la présente Convention s’étendent ou s’appliquent, dans les
+mêmes conditions, aux territoires non autonomes, sous tutelle ou à tout territoire
+dont une Partie contractante assure les relations internationales, à moins que ladite
+Partie contractante, en ratifiant la présente Convention ou en y adhérant, ne déclare
+que la Convention ne s’appliquera pas à tel ou tel de ces territoires. Toute Partie
+contractante qui aura fait cette déclaration pourra ultérieurement, à tout moment, par
+notification adressée au Secrétaire général, étendre l’application de la Convention
+aux territoires ainsi exclus ou à l’un quelconque d’entre eux.
 Art. 13
 
 Signature, ratification et adhésion
@@ -244,16 +255,17 @@ tout Etat Membre de l’Organisation des Nations Unies, de tout Etat non membre 
 est Partie au Statut de la Cour internationale de Justice2 ou membre d’une institution
 spécialisée, ainsi que de tout autre Etat non membre invité par le Conseil économique et social à devenir Partie à la Convention.
 2. La présente Convention sera ratifiée. Les instruments de ratification seront déposés auprès du Secrétaire général.
-3. Tout Etat mentionné au paragraphe 1 du présent article pourra, à tout moment,
-adhérer à la présente Convention. Les instruments d’adhésion seront déposés auprès
-du Secrétaire général.
+3. Tout Etat mentionné au par. 1 du présent article pourra, à tout moment, adhérer à
+la présente Convention. Les instruments d’adhésion seront déposés auprès du Secrétaire général.
 Art. 14
 
 Entrée en vigueur
 
 1. La présente Convention entrera en vigueur le trentième jour qui suivra la date du
 dépôt du troisième instrument de ratification ou d’adhésion, effectué conformément
-aux dispositions de l’article 13.
+aux dispositions de l’art. 13.
+2. A l’égard de chacun des Etats qui la ratifiera ou y adhérera après le dépôt du troisième instrument de ratification ou d’adhésion, la Convention entrera en vigueur le
+trentième jour qui suivra la date du dépôt par cet Etat de son instrument de ratification ou d’adhésion.
 
 2
 
@@ -262,18 +274,15 @@ RS 0.193.501
 5
 
 0.274.15
+Art. 15
 
 Procédure civile
-
-2. A l’égard de chacun des Etats qui la ratifiera ou y adhérera après le dépôt du troisième instrument de ratification ou d’adhésion, la Convention entrera en vigueur le
-trentième jour qui suivra la date du dépôt par cet Etat de son instrument de ratification ou d’adhésion.
-Art. 15
 
 Dénonciation
 
 1. Toute Partie contractante pourra dénoncer la présente Convention par notification
 adressée au Secrétaire général. La dénonciation pourra également s’appliquer à l’un
-quelconque ou à l’ensemble des territoires mentionnés à l’article 12.
+quelconque ou à l’ensemble des territoires mentionnés à l’art. 12.
 2. La dénonciation prendra effet un an après la date à laquelle la notification sera
 parvenue au Secrétaire général, étant entendu qu’elle ne s’appliquera pas aux affaires en cours au moment où elle prendra effet.
 Art. 16
@@ -291,7 +300,8 @@ Réserves
 
 1. Si au moment de la signature, de la ratification ou de l’adhésion, un Etat fait une
 réserve à l’un des articles de la présente Convention, le Secrétaire général communiquera le texte de la réserve à tous les Etats qui sont Parties à cette Convention et
-aux autres Etats visés à l’article 13. Toute Partie contractante qui n’accepte pas ladite réserve peut, dans un délai de quatre-vingt-dix jours à partir de la date de cette
+aux autres Etats visés à l’art. 13. Toute Partie contractante qui n’accepte pas ladite
+réserve peut, dans un délai de quatre-vingt-dix jours à partir de la date de cette
 communication, notifier au Secrétaire général qu’elle n’accepte pas la réserve et,
 dans ce cas, la Convention n’entrera pas en vigueur entre l’Etat qui soulève l’objection et l’Etat auteur de la réserve. Tout Etat qui, par la suite, adhérera à la Convention pourra, au moment de son adhésion, procéder à une notification de ce genre.
 2. Une partie contractante pourra à tout moment retirer une réserve qu’elle aura faite
@@ -302,52 +312,54 @@ Réciprocité
 
 Une Partie contractante ne peut se réclamer des dispositions de la présente Convention contre d’autres Parties contractantes que dans la mesure où elle est elle-même
 liée par la présente Convention.
-
-6
-
-Recouvrement des aliments à l'étranger
-
 Art. 19
-
-0.274.15
 
 Notifications par le Secrétaire général
 
 1. Le Secrétaire général notifiera à tous les Etats Membres des Nations Unies et aux
-Etats non membres visés à l’article 13:
+Etats non membres visés à l’art. 13:
+
+6
+
 a)
 
-Les communications prévues au paragraphe 3 de l’article 2;
+Les communications prévues au par. 3 de l’art. 2;
 
 b)
 
-Les renseignements fournis conformément aux dispositions du paragraphe 2
-de l’article 3;
+Les renseignements fournis conformément aux dispositions du par. 2 de
+l’art. 3;
 
 c)
 
 Les déclarations et notifications faites conformément aux dispositions de
-l’article 12;
+l’art. 12;
+
+Recouvrement des aliments à l'étranger
+
+0.274.15
 
 d)
 
-Les signatures, ratifications et adhésions faites conformément aux dispositions de l’article 13;
+Les signatures, ratifications et adhésions faites conformément aux dispositions de l’art. 13;
 
 e)
 
-La date à laquelle la Convention est entrée en vigueur conformément au paragraphe 1 de l’article 14;
+La date à laquelle la Convention est entrée en vigueur conformément au
+par. 1 de l’art. 14;
 
 f)
 
-Les dénonciations faites conformément aux dispositions du paragraphe 1 de
-l’article 15;
+Les dénonciations faites conformément aux dispositions du par. 1 de
+l’art. 15;
 
 g)
 
 Les réserves et notifications faites conformément aux dispositions de
-l’article 17.
+l’art. 17.
 
-2. Le Secrétaire général notifiera également à toutes les Parties contractantes les demandes de revision et les réponses faites à ces demandes en vertu de l’article 20.
+2. Le Secrétaire général notifiera également à toutes les Parties contractantes les
+demandes de revision et les réponses faites à ces demandes en vertu de l’art. 20.
 Art. 20
 
 Revision
@@ -362,7 +374,7 @@ Art. 21
 Dépôt de la Convention et langues
 
 L’original de la présente Convention, dont les textes anglais, chinois, espagnol, français et russe font également foi, sera déposé auprès du Secrétaire général, qui en fera
-tenir des copies certifiées conformes à tous les Etats visés à l’article 13.
+tenir des copies certifiées conformes à tous les Etats visés à l’art. 13.
 (Suivent les signatures)
 
 7
@@ -371,7 +383,7 @@ tenir des copies certifiées conformes à tous les Etats visés à l’article 1
 
 Procédure civile
 
-Champ d’application le 8 novembre 20063
+Champ d’application le 16 septembre 20103
 Etats parties
 
 Ratification
@@ -393,7 +405,6 @@ Brésil
 Burkina Faso
 Cap-Vert
 Chili
-Chine (Taiwan)
 Chypre
 Colombie
 Croatie
@@ -416,7 +427,6 @@ Haïti
 Hongrie
 Irlande
 Israël*
-Italie
 
 10 septembre
 20 juillet
@@ -432,7 +442,6 @@ Italie
 27 août
 13 septembre
 9 janvier
-25 juin
 8 mai
 10 novembre
 20 septembre
@@ -455,7 +464,6 @@ Italie
 23 juillet
 26 octobre
 4 avril
-28 juillet
 
 3
 
@@ -477,7 +485,6 @@ Entrée en vigueur
 1962 A
 1985 A
 1961 A
-1957
 1986 A
 1999
 1993 S
@@ -500,7 +507,6 @@ Entrée en vigueur
 1957 A
 1995 A
 1957
-1958
 
 10 octobre
 19 août
@@ -516,7 +522,6 @@ Entrée en vigueur
 26 septembre
 13 octobre
 8 février
-25 juillet
 7 juin
 10 décembre
 8 octobre
@@ -539,10 +544,6 @@ Entrée en vigueur
 22 août
 25 novembre
 25 mai
-27 août
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 1969
 1959
@@ -558,7 +559,6 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 1962
 1985
 1961
-1957
 1986
 1999
 1991
@@ -581,7 +581,10 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 1957
 1995
 1957
-1958
+
+RO 1977 1918, 1985 1471, 1987 711, 1990 715, 2004 2517, 2007 11 et 2010 4131.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.274.15
 
@@ -594,6 +597,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Italie
 Kazakhstan
 Kirghizistan
 Libéria
@@ -628,7 +632,10 @@ Sri Lanka
 Suède*
 Suisse
 Suriname
+Taipei chinois (Taïwan)
+Tunisie*
 
+28 juillet
 28 mars
 27 mai
 16 septembre
@@ -663,9 +670,12 @@ Suriname
 1er octobre
 5 octobre
 12 octobre
+25 juin
+16 octobre
 
 Entrée en vigueur
 
+1958
 2000 A
 2004 A
 2005 A
@@ -700,12 +710,15 @@ Entrée en vigueur
 1958
 1977 A
 1979 A
+1957
+1968 A
 
+27 août
 27 avril
 26 juin
 16 octobre
 1er décembre
-17 septembre
+17 novembre
 25 mai
 22 août
 23 août
@@ -735,7 +748,10 @@ Entrée en vigueur
 31 octobre
 4 novembre
 11 novembre
+25 juillet
+15 novembre
 
+1958
 2000
 2004
 2005
@@ -770,6 +786,8 @@ Entrée en vigueur
 1958
 1977
 1979
+1957
+1968
 
 9
 
@@ -784,15 +802,20 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Tunisie*
+Entrée en vigueur
+
 Turquie
 Ukraine
 Uruguay
 
-16 octobre
 2 juin
-19 septembre
-18 septembre
+1971 A
+19 septembre 2006 A
+18 septembre 1995 A
+
+2 juillet
+19 octobre
+18 octobre
 
 *
 **
@@ -801,19 +824,6 @@ a
 
 10
 
-Entrée en vigueur
-
-1968 A
-1971 A
-2006 A
-1995 A
-
-15 novembre
-2 juillet
-19 octobre
-18 octobre
-
-1968
 1971
 2006
 1995
