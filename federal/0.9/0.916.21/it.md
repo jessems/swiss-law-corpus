@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convenzione di Rotterdam del 10 settembre 1998 concernente la procedura di assenso preliminare con conoscenza di causa per taluni prodotti chimici e pesticidi nel commercio internazionale (con all.)"
 lang: "it"
-version: "2009-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20090422/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20090422-it-pdf-a.pdf"
+version: "2010-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20100916/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20100916-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea nazionale svizzera il 26 settembre 20012
 Ratificata con strumenti depositati dalla Svizzera il 10 gennaio 2002
 Entrata in vigore per la Svizzera il 24 febbraio 2004
 
-(Stato 28 maggio 2009)
+(Stato 16 settembre 2010)
 
 Le Parti alla presente Convenzione,
 consapevoli degli effetti nocivi che hanno sulla salute umana e sull’ambiente taluni
@@ -220,11 +220,12 @@ Autorità nazionali designate
 1 Ciascuna delle Parti designa una o più autorità nazionali, che saranno abilitate a
 
 espletare in suo nome le funzioni amministrative richieste dalla presente Convenzione.
+
 2 Ciascuna delle Parti provvede affinché la o le autorità da essa designate disponga-
 
 no di mezzi sufficienti all’efficace adempimento delle loro attribuzioni.
-3 Al più tardi il giorno dell’entrata in vigore della presente Convenzione, le Parti
 
+3 Al più tardi il giorno dell’entrata in vigore della presente Convenzione, le Parti
 notificano al Segretariato il nome e l’indirizzo delle autorità designate. In seguito
 esse notificano al Segretariato ogni eventuale cambiamento del nome o dell’indirizzo di dette autorità.
 4 Il Segretariato informa immediatamente le Parti delle notifiche ricevute in applica-
@@ -241,12 +242,14 @@ iscritto al Segretariato. La notifica deve essere trasmessa il più presto possi
 comunque non oltre novanta giorni dopo l’entrata in vigore dell’atto normativo
 definitivo di cui trattasi e deve recare, se disponibili, le informazioni richieste
 nell’allegato I.
+
 2 Al momento dell’entrata in vigore della presente Convenzione, le Parti notificano
 
 per iscritto al Segretariato i rispettivi atti normativi definitivi vigenti a quella data.
 Tuttavia, le Parti che abbiano già notificato i loro atti normativi definitivi ai sensi
 degli orientamenti di Londra modificati o del codice di condotta internazionale non
 devono più notificarli.
+
 3 Il Segretariato verifica quanto prima possibile, e comunque non oltre sei mesi dopo
 il ricevimento di una notifica ai sensi dei paragrafi 1 e 2, se la notifica stessa contiene tutte le informazioni richieste nell’allegato I. Se la notifica contiene le informazioni richieste, il Segretariato invia immediatamente a tutte le Parti un riassunto
 delle informazioni ricevute. Se la notifica non contiene le informazioni richieste, il
@@ -259,20 +262,21 @@ Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 0.916.21
 
 4 Ogni sei mesi, il Segretariato comunica alle Parti una sintesi delle informazioni
+
 ricevute ai sensi dei paragrafi 1 e 2, comprese le informazioni relative alle notifiche
 non contenenti tutte le informazioni richieste nell’allegato I.
-5 Dopo che il Segretariato ha ricevuto almeno due notifiche provenienti da regioni
 
+5 Dopo che il Segretariato ha ricevuto almeno due notifiche provenienti da regioni
 partecipanti al sistema di assenso preliminare con conoscenza di causa, concernenti
 lo stesso prodotto chimico, e ne ha verificato la corrispondenza ai requisiti dell’allegato I, trasmette le notifiche in questione al Comitato di esame dei prodotti chimici.
 La composizione delle regioni aderenti al sistema internazionale di assenso preliminare con conoscenza di causa sarà definita mediante decisione da adottarsi
 all’unanimità in occasione della prima riunione della Conferenza delle Parti.
 6 Il Comitato di esame dei prodotti chimici esamina le informazioni contenute nelle
+
 notifiche suddette e, sulla base dei criteri enunciati nell’allegato II, raccomanda o
 meno alla Conferenza delle Parti di assoggettare il prodotto chimico in questione
 alla procedura di assenso preliminare con conoscenza di causa e quindi di includerlo
 nell’allegato III.
-
 Art. 6
 
 Procedure relative ai formulati antiparassitari altamente pericolosi
@@ -292,10 +296,10 @@ Segretariato avvisa in merito la Parte proponente.
 
 nell’allegato IV, parte 2, in merito alle proposte trasmesse in applicazione del paragrafo 2.
 4 Se i requisiti di cui ai precedenti paragrafi 2 e 3 sono soddisfatti in relazione a un
-
 formulato antiparassitario altamente pericoloso, il Segretariato trasmette la proposta
 e le relative informazioni al Comitato di esame dei prodotti chimici.
 5 Il Comitato di esame dei prodotti chimici esamina le informazioni contenute nella
+
 proposta nonché le informazioni supplementari acquisite e, sulla base dei criteri
 enunciati nell’allegato IV, parte 3, raccomanda o meno alla Conferenza delle Parti di
 assoggettare il formulato antiparassitario in questione alla procedura di assenso
@@ -341,11 +345,13 @@ disponibili nel momento in cui era stata presa la decisione di includere un prod
 chimico nell’allegato III, dalle quali risulti che l’indicazione di detto prodotto
 nell’allegato III non è più giustificata in base ai criteri dell’allegato II o dell’allegato IV, il Segretariato trasmette tali informazioni al Comitato di esame dei prodotti
 chimici.
+
 2 Il Comitato di esame dei prodotti chimici esamina le informazioni ricevute ai sensi
 
 del paragrafo 1. Se il Comitato di esame dei prodotti chimici decide, alla luce dei
 pertinenti criteri enunciati nell’allegato II o, se del caso, nell’allegato IV, di raccomandare l’eliminazione di un prodotto chimico dall’allegato III, elabora un progetto
 modificato di documento orientativo per la decisione.
+
 3 La raccomandazione di cui al paragrafo 2 è trasmessa alla Conferenza delle Parti
 
 unitamente al progetto di documento orientativo. Se la Conferenza delle Parti decide
@@ -355,6 +361,7 @@ documento orientativo.
 
 dall’allegato III e ha approvato il relativo documento orientativo, il Segretariato ne
 informa immediatamente tutte le Parti.
+
 6
 
 Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
@@ -366,17 +373,15 @@ Art. 10
 Obblighi connessi all’importazione di prodotti chimici elencati
 nell’allegato III
 
-1 Le
-
-Parti adottano gli opportuni provvedimenti legislativi o amministrativi per
+1 Le Parti adottano gli opportuni provvedimenti legislativi o amministrativi per
 garantire che vengano prese decisioni tempestive in merito all’importazione di
 prodotti chimici figuranti nell’allegato III.
-
 2 Ciascuna delle Parti trasmette al Segretariato quanto prima possibile, e comunque
 
 non oltre nove mesi dopo la data di spedizione del documento orientativo di cui
 all’articolo 7 paragrafo 3, una risposta concernente le future importazioni del prodotto chimico in oggetto. Se una delle Parti modifica tale risposta, essa trasmette immediatamente al Segretariato il testo modificato.
 3 Alla scadenza del termine di cui al paragrafo 2, il Segretariato invia una lettera di
+
 sollecito alle Parti che non hanno trasmesso la suddetta risposta. Qualora una Parte
 sia impossibilitata a fornire la risposta in parola, il Segretariato le presta assistenza,
 per quanto possibile, affinché la risposta venga inoltrata entro il termine fissato
@@ -409,7 +414,6 @@ decisione definitiva deve essere corredata da una descrizione delle misure
 legislative o amministrative su cui è basata.
 
 7 Al più tardi il giorno dell’entrata in vigore della presente Convenzione, le Parti
-
 trasmettono al Segretariato le rispettive risposte riguardo a ciascuno dei prodotti
 chimici elencati nell’allegato III. Tuttavia, le Parti che hanno già inviato le loro
 risposte ai sensi degli orientamenti di Londra modificati o del codice di condotta
@@ -425,6 +429,7 @@ Agricoltura
 
 interessati nell’ambito della loro giurisdizione, conformemente alle disposizioni
 legislative o amministrative applicabili.
+
 9 Se, ai sensi dei precedenti paragrafi 2 e 4 nonché dell’articolo 11, paragrafo 2, una
 
 delle Parti decide di non autorizzare l’importazione di un prodotto chimico o di
@@ -519,10 +524,10 @@ atto normativo definitivo. In seguito, la notifica di esportazione sarà trasmes
 anteriormente alla prima esportazione che ha luogo nel corso di un qualunque anno
 civile. L’autorità nazionale designata della Parte importatrice può rinunciare a esigere che la notifica preceda l’esportazione.
 3 La Parte esportatrice invia una notifica di esportazione aggiornata dopo l’adozione
-
 di un atto normativo definitivo che introduce una modifica sostanziale del divieto o
 delle rigorose restrizioni cui è soggetto il prodotto chimico.
 4 Allorché la Parte importatrice riceve la prima notifica dopo l’adozione dell’atto
+
 normativo definitivo, essa ne accusa ricevuta. Se la Parte esportatrice non riceve
 l’avviso di ricezione entro trenta giorni dalla data di spedizione della notifica di
 esportazione, essa invia una seconda notifica. La Parte esportatrice si adopera, nella
@@ -567,15 +572,15 @@ restrizioni nel loro territorio siano sottoposti, all’atto dell’esportazione
 etichettatura tali da fornire sufficienti informazioni circa i rischi e/o i pericoli per la
 salute umana o per l’ambiente, conformemente alle pertinenti norme internazionali
 in materia.
+
 3 Fatte salve eventuali pretese della Parte importatrice, le Parti possono esigere che i
+
 prodotti chimici soggetti a particolari obblighi di etichettatura per motivi ambientali
 o sanitari nel loro territorio siano sottoposti, all’atto dell’esportazione, a requisiti di
 etichettatura tali da fornire sufficienti informazioni circa i rischi e/o i pericoli per la
 salute umana o per l’ambiente, conformemente alle pertinenti norme internazionali
 in materia.
-4 Relativamente ai prodotti chimici di cui al paragrafo 2, destinati a uso professiona-
-
-le, la Parte esportatrice dispone che venga inviata a ciascun importatore una scheda
+4 Relativamente ai prodotti chimici di cui al paragrafo 2, destinati a uso professionale, la Parte esportatrice dispone che venga inviata a ciascun importatore una scheda
 di dati di sicurezza compilata secondo un modello internazionalmente riconosciuto,
 recante le informazioni più aggiornate di cui si possa disporre.
 5 Le informazioni figuranti sull’etichetta e sulla scheda di dati di sicurezza dovreb-
@@ -606,9 +611,7 @@ la comunicazione alle altre Parti, direttamente o tramite il Segretariato, di
 informazioni relative agli atti che sottopongono a sostanziali restrizioni uno
 o più usi di un prodotto chimico.
 
-2 Le Parti che scambiano informazioni in virtù della presente Convenzione provve-
-
-dono a tutelare le informazioni riservate, secondo quanto convenuto.
+2 Le Parti che scambiano informazioni in virtù della presente Convenzione provvedono a tutelare le informazioni riservate, secondo quanto convenuto.
 3 Le
 
 seguenti informazioni non sono considerate riservate ai fini della presente
@@ -647,7 +650,6 @@ i risultati sintetici degli esami tossicologici ed ecotossicologici.
 
 data di produzione non è generalmente considerata come un’informazione
 riservata ai fini della presente Convenzione.
-
 5 Qualsiasi Parte che desideri ricevere informazioni sui movimenti di transito attra-
 
 verso il proprio territorio dei prodotti chimici elencati nell’allegato III può farne
@@ -678,16 +680,13 @@ la promozione di accordi volontari, tenuto conto anche del disposto dell’artic
 mente informato sulle modalità di manipolazione e di impiego dei prodotti chimici,
 sul modo di procedere in caso di incidente e sui prodotti alternativi che sono più
 sicuri per l’uomo o per l’ambiente rispetto a quelli dell’allegato III.
-3 Le
-
-Parti convengono di cooperare all’attuazione della presente Convenzione,
+3 Le Parti convengono di cooperare all’attuazione della presente Convenzione,
 direttamente o tramite le organizzazioni internazionali competenti a livello subregionale, regionale e mondiale.
-
 4 Nessuna disposizione della presente Convenzione deve essere interpretata come
-
 limitativa del diritto delle Parti di adottare provvedimenti più rigorosi di quelli
 prescritti dalla presente Convenzione ai fini della protezione della salute umana e
 dell’ambiente, a condizione che tali provvedimenti siano compatibili con le disposizioni della presente Convenzione e conformi al diritto internazionale.
+
 Art. 16
 
 Assistenza tecnica
@@ -721,10 +720,12 @@ direttore esecutivo del Programma delle Nazioni Unite per l’ambiente e dal dir
 generale dell’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura,
 al più tardi un anno dopo l’entrata in vigore della presente Convenzione. In seguito,
 la Conferenza delle Parti tiene riunioni ordinarie a intervalli regolari, la cui frequenza è determinata dalla Conferenza stessa.
+
 3 La Conferenza delle Parti indice riunioni straordinarie ogniqualvolta lo ritenga
 
 necessario o su richiesta scritta di una delle Parti, a condizione che tale richiesta sia
 appoggiata da almeno un terzo delle Parti.
+
 4 In occasione della sua prima riunione, la Conferenza delle Parti delibera e adotta
 
 all’unanimità il regolamento interno e il regolamento finanziario applicabili alla
@@ -816,11 +817,11 @@ e.
 eseguire le altre funzioni conferite al Segretariato dalla presente Convenzione, nonché eventuali altre funzioni determinate dalla Conferenza delle Parti.
 
 3 Ai fini della presente Convenzione, le funzioni del Segretariato sono eseguite sotto
+
 la responsabilità congiunta del direttore esecutivo dell’UNEP e del direttore generale
 della FAO, in base agli accordi tra essi conclusi e approvati dalla Conferenza delle
 Parti.
 4 A maggioranza di tre quarti delle Parti presenti e votanti, la Conferenza delle Parti
-
 può decidere di affidare le funzioni del Segretariato a una o più organizzazioni
 internazionali competenti, qualora ritenga che il Segretariato non adempie debitamente il proprio incarico.
 
@@ -837,7 +838,9 @@ Composizione delle controversie
 
 all’applicazione della presente Convenzione mediante trattative o con qualsiasi altro
 mezzo pacifico di loro scelta.
-2 All’atto della ratifica, dell’accettazione, dell’approvazione o dell’adesione alla
+2 All’atto
+
+della ratifica, dell’accettazione, dell’approvazione o dell’adesione alla
 presente Convenzione, o in qualsiasi altro momento successivo, le Parti che non
 costituiscono un’organizzazione d’integrazione economica regionale possono
 dichiarare, in un documento scritto inoltrato presso il depositario, che, in relazione a
@@ -845,7 +848,6 @@ qualsiasi controversia concernente l’interpretazione o l’applicazione della 
 Convenzione, esse riconoscono come obbligatori nei confronti di qualsiasi Parte che
 accetti lo stesso obbligo uno dei seguenti mezzi di composizione delle controversie o
 entrambi:
-
 a.
 
 arbitrato secondo una procedura adottata al più presto possibile dalla Conferenza delle Parti in allegato alla presente Convenzione;
@@ -858,13 +860,11 @@ deferimento della controversia alla Corte internazionale di giustizia.
 
 rilasciare una dichiarazione di effetto analogo relativamente all’arbitrato secondo la
 procedura di cui al paragrafo 2 lettera a).
-4 Una dichiarazione effettuata a norma del paragrafo 2 rimane in vigore fino alla
 
+4 Una dichiarazione effettuata a norma del paragrafo 2 rimane in vigore fino alla
 scadenza in essa stabilita o fino a un termine di tre mesi a decorrere dalla data in cui
 è stato notificato al depositario un preavviso scritto di revoca della stessa.
-5 La scadenza di una dichiarazione, di un preavviso di revoca o di una nuova dichia-
-
-razione non pregiudica in alcun modo i procedimenti in corso dinanzi a un tribunale
+5 La scadenza di una dichiarazione, di un preavviso di revoca o di una nuova dichiarazione non pregiudica in alcun modo i procedimenti in corso dinanzi a un tribunale
 arbitrale o alla Corte internazionale di giustizia, salvo se le parti alla vertenza
 convengono diversamente.
 6 Se le parti a una controversia non hanno accettato la stessa procedura ai sensi del
@@ -881,15 +881,14 @@ Art. 21
 Modifiche della Convenzione
 
 1 Qualsiasi Parte può proporre di modificare la presente Convenzione.
-2 Le modifiche della presente Convenzione sono adottate in occasione di una riunio-
-
-ne della Conferenza delle Parti. Il testo della modifica proposta è comunicato alle
+2 Le modifiche della presente Convenzione sono adottate in occasione di una riunione della Conferenza delle Parti. Il testo della modifica proposta è comunicato alle
 Parti dal Segretariato almeno sei mesi prima della riunione in cui si prevede di
 procedere alla sua adozione. Il Segretariato comunica altresì le modifiche proposte
 ai firmatari della presente Convenzione e, per informazione, al depositario.
 3 Le Parti si adoperano per raggiungere un’intesa unanime sulle proposte di modifica
 
 della presente Convenzione. Qualora, nonostante gli sforzi compiuti, l’unanimità
+
 14
 
 Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
@@ -899,7 +898,9 @@ Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 non possa essere raggiunta, la modifica sarà adottata a maggioranza di tre quarti
 delle Parti presenti e votanti.
 4 La modifica è notificata dal depositario a tutte le Parti per ratifica, accettazione o
+
 approvazione.
+
 5 La ratifica, l’accettazione o l’approvazione di una modifica sono notificate per
 
 iscritto al depositario. Una modifica adottata conformemente al paragrafo 3 entra in
@@ -917,10 +918,12 @@ Adozione e modifica degli allegati
 salvo espressa disposizione contraria, ogni riferimento alla presente Convenzione si
 intende come riferimento anche ai relativi allegati.
 2 Gli allegati hanno per oggetto esclusivamente questioni procedurali, scientifiche,
-tecniche o amministrative.
-3 Per la proposta, l’adozione e l’entrata in vigore di nuovi allegati alla presente
-Convenzione si applica la procedura seguente:
 
+tecniche o amministrative.
+
+3 Per la proposta, l’adozione e l’entrata in vigore di nuovi allegati alla presente
+
+Convenzione si applica la procedura seguente:
 a.
 
 gli allegati aggiuntivi sono proposti e adottati secondo la procedura esposta
@@ -942,6 +945,7 @@ Parti che non hanno presentato una notifica di non accettazione ai sensi della
 precedente lettera b.
 
 4 Eccetto per l’allegato III, la proposta, l’adozione e l’entrata in vigore di modifiche
+
 agli allegati della presente Convenzione sono soggette alla stessa procedura prevista
 per la proposta, l’adozione e l’entrata in vigore di allegati aggiuntivi.
 5 Per la proposta, l’adozione e l’entrata in vigore di modifiche dell’allegato III si
@@ -978,10 +982,12 @@ Diritto di voto
 1 Fatto salvo il disposto del paragrafo 2, ciascuna delle Parti alla presente Conven-
 
 zione dispone di un voto.
+
 2 Un’organizzazione d’integrazione economica regionale esercita il diritto di voto
 
 nelle materie di sua competenza con un numero di voti uguale al numero dei suoi
 Stati membri che sono Parti alla presente Convenzione. L’organizzazione non esercita il diritto di voto se qualunque dei suoi Stati membri lo esercita, e viceversa.
+
 3 Ai fini della presente Convenzione, si intende per «Parti presenti e votanti» le Parti
 
 che sono presenti alla votazione e che esprimono un voto favorevole o contrario.
@@ -1003,7 +1009,6 @@ regionale a partire dal momento in cui non è più aperta alla firma. Gli strume
 ratifica, di accettazione, di approvazione o di adesione vengono depositati presso il
 depositario.
 2 Qualsiasi organizzazione d’integrazione economica regionale che diventa Parte
-
 alla presente Convenzione senza che alcuno dei suoi Stati membri ne sia Parte è
 soggetta a tutti gli obblighi derivanti dalla Convenzione. Se invece uno o più degli
 Stati membri di siffatta organizzazione sono Parti alla Convenzione, l’organizzazione e i suoi Stati membri stabiliscono le rispettive competenze quanto all’adempimento degli obblighi derivanti dalla Convenzione. In questo caso, l’organizzazione e gli Stati membri non possono esercitare parallelamente i diritti conferiti
@@ -1037,7 +1042,6 @@ depositato il cinquantesimo strumento di ratifica, di accettazione, di approvazi
 di adesione, la Convenzione entra in vigore il novantesimo giorno successivo alla
 data di deposito dello strumento di ratifica, di accettazione, di approvazione o di
 adesione da parte di tale Stato od organizzazione.
-
 3 Ai fini dei paragrafi 1 e 2, qualsiasi strumento depositato da un’organizzazione
 
 d’integrazione economica regionale non si considera complementare agli strumenti.
@@ -1054,10 +1058,10 @@ Recesso
 
 può in qualsiasi momento recedere dalla Convenzione inviando notifica scritta al
 depositario.
-2 Il recesso di cui sopra ha effetto al termine di un anno dalla data in cui il deposita-
 
-rio ha ricevuto la notifica di recesso, oppure in data ulteriore precisata nella notifica
+2 Il recesso di cui sopra ha effetto al termine di un anno dalla data in cui il depositario ha ricevuto la notifica di recesso, oppure in data ulteriore precisata nella notifica
 stessa.
+
 Art. 29
 
 Depositario
@@ -1588,12 +1592,14 @@ ne fornisce un estratto finale alle Parti.
 
 Agricoltura
 
-Campo d'applicazione il 25 maggio 20095
+Campo d'applicazione il 16 settembre 20105
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Albania
+Antigua e Barbuda
 Arabia Saudita
 Argentina
 Armenia
@@ -1620,19 +1626,20 @@ Hong Kong
 Macao
 Cipro
 Colombia
-Comunità europea (CE/UE/CEE)*
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
+Costa Rica
 Côte d'Ivoire
 Croazia
 Cuba
 Danimarcaa
 Dominica
 Dominicana, Repubblica
-Ecuador
 
+9 agosto
+23 agosto
 7 settembre
 11 giugno
 26 novembre
@@ -1659,18 +1666,17 @@ Ecuador
 22 marzo
 17 dicembre
 3 dicembre
-20 dicembre
 13 luglio
 23 marzo
 6 febbraio
 11 agosto
+13 agosto
 20 gennaio
 16 novembre
 22 febbraio
 15 gennaio
 30 dicembre
 24 marzo
-4 maggio
 
 5
 
@@ -1678,6 +1684,8 @@ Ecuador
 
 Entrata in vigore
 
+2010 A
+2010 A
 2000 A
 2004
 2003
@@ -1704,19 +1712,20 @@ Entrata in vigore
 2005
 2004
 2008
-2002
 2006
 2005
 2004 A
 2003
+2009
 2004
 2007 A
 2008
 2004
 2005 A
 2006 A
-2004
 
+7 novembre
+21 novembre
 24 febbraio
 9 settembre
 24 febbraio
@@ -1743,22 +1752,24 @@ Entrata in vigore
 20 giugno
 17 marzo
 3 marzo
-24 febbraio
 11 ottobre
 21 giugno
 6 maggio
 24 febbraio
+11 novembre
 19 aprile
 14 febbraio
 22 maggio
 14 aprile
 30 marzo
 22 giugno
-2 agosto
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 2004 3491, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167 e 2010 4243.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
+2010
+2010
 2004
 2004
 2004
@@ -1785,18 +1796,17 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 2005
 2005
 2009
-2004
 2006
 2005
 2004
 2004
+2009
 2004
 2008
 2008
 2004
 2006
 2006
-2004
 
 0.916.21
 
@@ -1809,6 +1819,7 @@ Adesione (A)
 
 Entrata in vigore
 
+Ecuador
 El Salvador
 Emirati Arabi Uniti
 Eritrea
@@ -1827,6 +1838,7 @@ Giappone
 Gibuti
 Giordania
 Grecia
+Guatemala
 Guinea
 Guinea equatoriale
 Guinea-Bissau
@@ -1837,7 +1849,7 @@ Irlanda
 Isole Cook
 Isole Marshall
 Italia
-Kazakistan
+Kazakstan
 Kenya
 Kirghizistan
 Kuwait
@@ -1849,10 +1861,12 @@ Libia
 Liechtenstein
 Lituania
 Lussemburgo
+Macedonia
 Madagascar
 Malawi
-Malaysia
 
+4 maggio
+2004
 8 settembre 1999
 10 settembre 2002 A
 10 marzo
@@ -1884,6 +1898,8 @@ Malaysia
 22 luglio
 2002 A
 23 dicembre 2003
+19 aprile
+2010 A
 7 settembre 2000 A
 7 febbraio
 2003 A
@@ -1924,11 +1940,13 @@ Malaysia
 2004 A
 28 agosto
 2002
+12 agosto
+2010 A
 22 settembre 2004
 27 febbraio
 2009 A
-4 settembre 2002 A
 
+2 agosto
 24 febbraio
 24 febbraio
 8 giugno
@@ -1947,10 +1965,11 @@ Malaysia
 8 febbraio
 24 febbraio
 22 marzo
+18 luglio
 24 febbraio
 24 febbraio
 10 settembre
-29 agosto
+23 settembre
 22 agosto
 24 novembre
 8 settembre
@@ -1969,12 +1988,13 @@ Malaysia
 16 settembre
 15 giugno
 24 febbraio
+10 novembre
 21 dicembre
 28 maggio
-24 febbraio
 
 2004
 2004
+2004
 2005
 2006
 2004
@@ -1991,6 +2011,7 @@ Malaysia
 2005
 2004
 2004
+2010
 2004
 2004
 2008
@@ -2013,10 +2034,9 @@ Malaysia
 2004
 2004
 2004
+2010
 2004
 2009
-2004
-
 31
 
 0.916.21
@@ -2028,6 +2048,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Malaysia
 Maldive
 Mali
 Mauritania
@@ -2035,6 +2056,7 @@ Maurizio
 Messico
 Moldova*
 Mongolia
+Mozambico
 Namibia
 Nepal
 Nicaragua
@@ -2043,7 +2065,7 @@ Nigeria
 Norvegia*
 Nuova Zelandab
 Oman
-Paesi Bassic
+Paesi Bassi* c
 Pakistan
 Panama
 Paraguay
@@ -2056,10 +2078,12 @@ Romania
 Ruanda
 Samoa
 Senegal
+Serbia
 Singapore
 Siria*
 Slovacchia
 Slovenia
+Somalia
 Spagna
 Sri Lanka
 Sudafrica
@@ -2069,9 +2093,8 @@ Svezia
 Svizzera
 Tanzania
 Thailandia
-Togo
-Ucraina
 
+4 settembre
 17 ottobre
 5 giugno
 22 luglio
@@ -2079,6 +2102,7 @@ Ucraina
 4 maggio
 27 gennaio
 8 marzo
+15 aprile
 24 giugno
 9 febbraio
 19 settembre
@@ -2100,10 +2124,12 @@ Ucraina
 7 gennaio
 30 maggio
 20 luglio
+31 luglio
 24 maggio
 24 settembre
 26 gennaio
 17 novembre
+26 luglio
 2 marzo
 19 gennaio
 4 settembre
@@ -2113,13 +2139,12 @@ Ucraina
 10 gennaio
 26 agosto
 19 febbraio
-23 giugno
-6 dicembre
 
 32
 
 Entrata in vigore
 
+2002 A
 2006 A
 2003
 2005
@@ -2127,6 +2152,7 @@ Entrata in vigore
 2005 A
 2005 A
 2001
+2010 A
 2005
 2007 A
 2008 A
@@ -2145,13 +2171,15 @@ Entrata in vigore
 2004 A
 2004
 2003 A
-2004
+2004 A
 2002 A
 2001
+2009 A
 2005 A
 2003
 2007 A
 1999
+2010 A
 2004
 2006 A
 2002 A
@@ -2161,9 +2189,8 @@ Entrata in vigore
 2002
 2002
 2002 A
-2004
-2002 A
 
+24 febbraio
 15 gennaio
 24 febbraio
 20 ottobre
@@ -2171,6 +2198,7 @@ Entrata in vigore
 2 agosto
 27 aprile
 24 febbraio
+14 luglio
 22 settembre
 10 maggio
 18 dicembre
@@ -2192,10 +2220,12 @@ Entrata in vigore
 6 aprile
 24 febbraio
 24 febbraio
+29 ottobre
 22 agosto
 24 febbraio
 26 aprile
 24 febbraio
+24 ottobre
 31 maggio
 19 aprile
 24 febbraio
@@ -2205,9 +2235,8 @@ Entrata in vigore
 24 febbraio
 24 febbraio
 24 febbraio
-21 settembre
-24 febbraio
 
+2004
 2007
 2004
 2005
@@ -2215,6 +2244,7 @@ Entrata in vigore
 2005
 2005
 2004
+2010
 2005
 2007
 2008
@@ -2236,16 +2266,16 @@ Entrata in vigore
 2004
 2004
 2004
+2009
 2005
 2004
 2007
 2004
+2010
 2004
 2006
 2004
 2005
-2004
-2004
 2004
 2004
 2004
@@ -2261,15 +2291,25 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Togo
+Tonga
+Trinidad e Tobago
+Ucraina
 Uganda
 Ungheria
+Unione Europea (UE)
 Uruguay
 Venezuela
 Vietnam
 Yemen
 
+23 giugno
+31 marzo
+16 dicembre
+6 dicembre
 18 agosto
 31 ottobre
+20 dicembre
 4 marzo
 19 aprile
 7 maggio
@@ -2283,21 +2323,36 @@ c
 
 Entrata in vigore
 
+2004
+2010 A
+2009 A
+2002 A
 2008 A
 2000
+2002
 2003
 2005 A
 2007 A
 2006 A
 
+21 settembre
+29 giugno
+16 marzo
+24 febbraio
 16 novembre
+24 febbraio
 24 febbraio
 24 febbraio
 18 luglio
 5 agosto
 5 maggio
 
+2004
+2010
+2010
+2004
 2008
+2004
 2004
 2004
 2005
@@ -2305,12 +2360,12 @@ Entrata in vigore
 2006
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Esclusione territoriale nei confronti delle Isole Féré e della Groenlandia.
-La Conv. non vale il Tokelau.
+Le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si potevano
+consultare sul sito Internet della Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ od ottenere alla Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
+Esclusione territoriale nei confronti delle Isole Faroe e della Groenlandia.
+La Conv. non vale per il Tokelau.
 Per il Regno in Europa.
 
 33
