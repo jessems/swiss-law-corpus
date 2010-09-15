@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2010-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20100826/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20100826-de-pdf-a.pdf"
+version: "2010-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20100916/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20100916-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 26. August 2010)
+vom 2. Oktober 2000 (Stand am 16. September 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -80,6 +80,7 @@ der natürlichen und juristischen Personen, Gruppen und Organisationen nach Anha
 
 Gruppen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
 Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
+
 3 Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen für Demokratisie-
 
 rungsprojekte oder humanitäre Massnahmen von den Bestimmungen der Absätze 1
@@ -98,6 +99,7 @@ Meldepflicht
 
 men ist, dass sie unter die Sperre nach Artikel 3 Absatz 1 fallen, müssen diese dem
 SECO unverzüglich melden.
+
 2 Personen und Institutionen, die Kenntnisse über wirtschaftliche Ressourcen haben,
 
 von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 3 Absatz 1
@@ -105,6 +107,7 @@ fallen, müssen diese dem SECO unverzüglich melden.14
 3 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.15
+
 Art. 4a16
 
 Ein- und Durchreise
@@ -138,9 +141,9 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 946.203
 
 2 Das Bundesamt für Migration18 kann in Übereinstimmung mit den Beschlüssen
+
 des Sicherheitsrates der Vereinten Nationen oder zur Wahrung schweizerischer
 Interessen Ausnahmen gewähren.
-
 Art. 4b19
 
 Vollzug der Sperrung wirtschaftlicher Ressourcen
@@ -210,11 +213,12 @@ Strafbestimmungen
 1 Wer gegen die Artikel 1, 3 und 4a dieser Verordnung verstösst, wird nach Arti-
 
 kel 9 des Embargogesetzes bestraft.
+
 2 Wer gegen Artikel 4 dieser Verordnung verstösst, wird nach Artikel 10 des Em-
 
 bargogesetzes bestraft.
-3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom SECO
 
+3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom SECO
 verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 4 Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
 
@@ -291,8 +295,8 @@ http://www.un.org/sc/committees/1267/removed.shtml
 Fassung gemäss Ziff. I der V des EVD und vom 3. März 2010 (AS 2010 1085). Siehe
 auch die Änd. vom 9. März 2010 (AS 2010 891), vom 22. März 2010 (AS 2010 1235),
 vom 21. April 2010 (AS 2010 1607), vom 19. Mai 2010 (AS 2010 2183), vom 19. Juli
-2010 (AS 2010 3331), vom 6. Aug. 2010 (AS 2010 3515) und vom 24. Aug. 2010, in
-Kraft seit 26. Aug. 2010 (AS 2010 3627).
+2010 (AS 2010 3331), vom 6. Aug. 2010 (AS 2010 3515), vom 14. Aug. 2010 (AS 2010
+3627) und vom 10. Sept. 2010, in Kraft seit 16. Sept. 2010 (AS 2010 4057).
 Der aktualisierte Anhang 2 wird alle sechs Monate in der AS veröffentlicht. Der vollständige Text des Anhangs 2 in der letzten aktualisierten Fassung sowie nachfolgende
 Änderungen sind beim Staatssekretariat für Wirtschaft (SECO), Task Force Sanktionen,
 Effingerstrasse 27, 3003 Bern erhältlich. Anhang 2 und seine Änderungen sind auch
@@ -660,9 +664,9 @@ Fassung
 
 946.203
 
-Aussenhandel
-
 Inkrafttreten
+
+Aussenhandel
 
 Fassung
 

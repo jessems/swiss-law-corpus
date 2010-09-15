@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban"
 lang: "fr"
-version: "2010-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20100826/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20100826-fr-pdf-a.pdf"
+version: "2010-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20100916/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20100916-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ au groupe «Al-Qaïda» ou aux Taliban1
 
 946.203
 
-du 2 octobre 2000 (Etat le 26 août 2010)
+du 2 octobre 2000 (Etat le 16 septembre 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -27,18 +27,14 @@ Art. 14
 Interdiction de fournir de l’équipement militaire et des biens
 similaires
 
-1 La
-
-fourniture, la vente et le courtage d’armements de toute sorte, y compris
+1 La fourniture, la vente et le courtage d’armements de toute sorte, y compris
 d’armes et de munitions, de véhicules et d’équipement militaires, de matériels paramilitaires de même que leurs accessoires et pièces de rechange aux personnes physiques et morales, aux groupes ou aux entités cités à l’annexe 2 sont interdits.5
-
 2 ...6
 3 La
 
 fourniture, la vente et le courtage de conseils techniques et de moyens
 d’assistance ou d’entraînement liés aux activités militaires aux personnes physiques
 et morales, aux groupes ou aux entités cités à l’annexe 2 sont interdits.7
-
 4 Les al. 1 et 3 ne s’appliquent que dans la mesure où la loi du 13 décembre 1996 sur
 
 le contrôle des biens8, la loi fédérale du 13 décembre 1996 sur le matériel de guerre9
@@ -82,6 +78,7 @@ Gel des avoirs et des ressources économiques
 
 morales, aux groupes ou aux entités cités à l’annexe 2 ou contrôlés par ces derniers
 sont gelés.
+
 2 Il est interdit de fournir des fonds aux personnes physiques et morales aux groupes
 
 ou aux entités cités à l’annexe 2 ou de mettre à leur disposition, directement ou indirectement, des fonds ou des ressources économiques.
@@ -100,9 +97,11 @@ Déclaration obligatoire
 1 Quiconque détient ou gère des avoirs dont il faut admettre qu’ils tombent sous le
 
 coup du gel des avoirs défini à l’art. 3, al. 1, doit les déclarer sans délai au SECO.
+
 2 Les personnes ou les institutions qui ont connaissance de ressources économiques
 
 dont il faut admettre qu’elles tombent sous le coup du gel des ressources économiques défini à l’art. 3, al. 1, doivent les déclarer sans délai au SECO.14
+
 3 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.15
@@ -137,6 +136,7 @@ Entrée en Suisse et transit
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées à l’annexe 2.17
+
 2 L’Office fédéral des migrations18 peut, en conformité avec les décisions du Conseil
 de sécurité des Nations Unies ou pour la protection d’intérêts suisses, accorder des
 dérogations.
@@ -211,14 +211,15 @@ Dispositions pénales
 1 Quiconque aura violé les dispositions des art. 1, 3 et 4a sera puni conformément à
 
 l’art. 9 de la loi sur les embargos.
+
 2 Quiconque aura violé les dispositions de l’art. 4 sera puni conformément à l’art. 10
 
 de la loi sur les embargos.
+
 3 Le SECO est chargé de la poursuite et du jugement des infractions
 
 au sens des art.
 9 et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
-
 4 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
 Art. 7 à 1025
@@ -297,8 +298,8 @@ http://www.un.org/sc/committees/1267/removed.shtml
 Nouvelle teneur selon le ch. I de l’O du DFE du 3 mars 2010 (RO 2010 1085).
 Voir aussi les modifications du 9 mars 2010 (RO 2010 891), du 22 mars 2010 (RO 2010
 1235), du 21 avril 2010 (RO 2010 1607), du 19 mai 2010 (RO 2010 2183),
-du 19 juillet 2010 (RO 2010 3331), du 6 août 2010 (RO 2010 3515) et du 24 août 2010,
-en vigueur depuis le 26 août 2010 (RO 2010 3627).
+du 19 juillet 2010 (RO 2010 3331), du 6 août 2010 (RO 2010 3515), du 24 août 2010
+(RO 2010 3627) et du 10 sept. 2010, en vigueur depuis le 16 sept. 2010 (RO 2010 4057).
 Une mise à jour de l’annexe 2 est publiée au RO tous les six mois. La version la plus
 récente du texte complet de l’annexe 2 ainsi que les modifications subséquentes peuvent
 être obtenues auprès du Secrétariat d’Etat à l’économie (SECO), Secteur Sanctions,
@@ -668,9 +669,9 @@ Version
 
 946.203
 
-Commerce extérieur
-
 Entrée en vigueur
+
+Commerce extérieur
 
 Version
 
