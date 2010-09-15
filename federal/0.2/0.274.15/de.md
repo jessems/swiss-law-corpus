@@ -4,8 +4,8 @@ sr: "0.274.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910"
 title: "Übereinkommen vom 20. Juni 1956 über die Geltendmachung von Unterhaltsansprüchen im Ausland"
 lang: "de"
-version: "2006-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910/20061108/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1910_1910_1910-20061108-de-pdf-a.pdf"
+version: "2010-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910/20100916/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1910_1910_1910-20100916-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 19752
 Schweizerische Beitrittsurkunde hinterlegt am 5. Oktober 1977
 In Kraft getreten für die Schweiz am 4. November 1977
 
-(Stand am 3. Januar 2007)
+(Stand am 16. September 2010)
 
 Präambel
 In Anbetracht der Dringlichkeit einer Lösung des humanitären Problems, das sich
@@ -64,22 +64,23 @@ Zivilrechtspflege
 
 2. Jeder Vertragsstaat bezeichnet in dem Zeitpunkt, an dem er seine Ratifikationsoder Beitrittsurkunde hinterlegt, eine öffentliche oder private Stelle, die in seinem
 Gebiet als Empfangsstelle tätig wird.
-3. Jeder Vertragsstaat unterrichtet den Generalsekretär der Vereinten Nationen unverzüglich über die Bezeichnungen, die er nach den Absätzen 1 und 2 getroffen hat,
-und über die Änderungen, die nachträglich in dieser Hinsicht eintreten.
+3. Jeder Vertragsstaat unterrichtet den Generalsekretär der Vereinten Nationen
+unverzüglich über die Bezeichnungen, die er nach den Absätzen 1 und 2 getroffen
+hat, und über die Änderungen, die nachträglich in dieser Hinsicht eintreten.
 4. Die Übermittlungs- und Empfangsstellen dürfen mit den Übermittlungs- und
 Empfangsstellen der anderen vertragsschliessenden Teile unmittelbar verkehren.
 Art. 3
 
 Einreichung von Gesuchen bei der Übermittlungsstelle
 
-1. Befindet sich ein Gläubiger im Gebiet eines Vertragsstaates, nachfolgend als Staat
-des Gläubigers bezeichnet, und untersteht der Schuldner der Gerichtsbarkeit eines
-anderen Vertragsstaates, nachfolgend als Staat des Schuldners bezeichnet, so kann
-der Gläubiger bei einer Übermittlungsstelle des Staates, in dem er sich befindet, ein
-Gesuch einreichen, mit dem er einen Unterhaltsanspruch gegen den Schuldner geltend macht.
+1. Befindet sich ein Gläubiger im Gebiet eines Vertragsstaates, nachfolgend als
+Staat des Gläubigers bezeichnet, und untersteht der Schuldner der Gerichtsbarkeit
+eines anderen Vertragsstaates, nachfolgend als Staat des Schuldners bezeichnet, so
+kann der Gläubiger bei einer Übermittlungsstelle des Staates, in dem er sich befindet, ein Gesuch einreichen, mit dem er einen Unterhaltsanspruch gegen den Schuldner geltend macht.
 2. Jeder Vertragsstaat teilt dem Generalsekretär mit, welche Beweise nach dem
 Recht des Staates der Empfangsstelle für den Nachweis von Unterhaltsansprüchen in
-der Regel erforderlich sind, wie diese Beweise beigebracht und welche anderen Erfordernisse nach diesem Recht erfüllt werden müssen.
+der Regel erforderlich sind, wie diese Beweise beigebracht und welche anderen
+Erfordernisse nach diesem Recht erfüllt werden müssen.
 3. Dem Gesuch sind alle erheblichen Urkunden beizufügen einschliesslich einer
 etwa erforderlichen Vollmacht, welche die Empfangsstelle ermächtigt, in Vertretung
 des Gläubigers tätig zu werden oder eine andere Person hierfür zu bestellen. Ferner
@@ -143,14 +144,16 @@ Art. 6
 
 Aufgaben der Empfangsstelle
 
-1. Die Empfangsstelle unternimmt im Rahmen der ihr vom Gläubiger erteilten Ermächtigung und in seiner Vertretung alle zur Geltendmachung des Unterhaltsanspruchs geeigneten Schritte; dazu gehört insbesondere eine Regelung des Anspruchs
+1. Die Empfangsstelle unternimmt im Rahmen der ihr vom Gläubiger erteilten
+Ermächtigung und in seiner Vertretung alle zur Geltendmachung des Unterhaltsanspruchs geeigneten Schritte; dazu gehört insbesondere eine Regelung des Anspruchs
 im Wege des Vergleichs und, falls erforderlich, die Einleitung und Durchführung
 einer Unterhaltsklage sowie die Vollstreckung einer Entscheidung oder eines anderen gerichtlichen Titels auf Leistung von Unterhalt.
 2. Die Empfangsstelle unterrichtet laufend die Übermittlungsstelle. Kann sie nicht
 tätig werden, so teilt sie der Übermittlungsstelle die Gründe hierfür mit und sendet
 die Unterlagen zurück.
 3. Ungeachtet der Vorschriften dieses Übereinkommens ist bei der Entscheidung
-aller Fragen, die sich bei einer Klage oder in einem Verfahren auf Leistung von Unterhalt ergeben, das Recht des Staates des Schuldners einschliesslich des internationalen Privatrechts dieses Staates anzuwenden.
+aller Fragen, die sich bei einer Klage oder in einem Verfahren auf Leistung von
+Unterhalt ergeben, das Recht des Staates des Schuldners einschliesslich des internationalen Privatrechts dieses Staates anzuwenden.
 
 3
 
@@ -178,8 +181,7 @@ dem Schuldner den Zeitpunkt und den Ort der Durchführung des Rechtshilfeersuche
 c)
 
 Rechtshilfeersuchen sind mit möglichster Beschleunigung auszuführen; ist
-ein Ersuchen nicht innerhalb von vier Monaten nach Eingang bei der ersuchten Behörde ausgeführt worden, so sind der ersuchenden Behörde die
-Gründe für die Nichterledigung oder Verzögerung mitzuteilen.
+ein Ersuchen nicht innerhalb von vier Monaten nach Eingang bei der ersuchten Behörde ausgeführt worden, so sind der ersuchenden Behörde die Gründe für die Nichterledigung oder Verzögerung mitzuteilen.
 
 d)
 
@@ -259,21 +261,19 @@ Art. 12
 Die Bestimmungen dieses Übereinkommens sind auf alle Gebiete ohne Selbstregierung, Treuhand- oder andere Gebiete, für deren internationale Beziehungen ein
 Vertragsstaat verantwortlich ist, anzuwenden, es sei denn, dass er bei der Ratifikation des Übereinkommens oder bei seinem Beitritt erklärt hat, dass es auf eines oder
 mehrere dieser Gebiete keine Anwendung findet. Jeder Vertragsstaat, der eine solche
-Erklärung abgegeben hat, kann in der Folge jederzeit durch eine an den Generalsekretär zu richtende Mitteilung die Anwendung des Übereinkommens auf irgendeines
-oder alle dieser Gebiete ausdehnen.
+Erklärung abgegeben hat, kann in der Folge jederzeit durch eine an den Generalsekretär zu richtende Mitteilung die Anwendung des Übereinkommens auf irgendeines oder alle dieser Gebiete ausdehnen.
+
+5
+
+0.274.15
 Art. 13
+
+Zivilrechtspflege
 
 Unterzeichnung, Ratifikation und Beitritt
 
 1. Dieses Übereinkommen liegt bis zum 31. Dezember 1956 zur Unterzeichnung
 durch jedes Mitglied der Vereinten Nationen und jeden Nichtmitgliedstaat auf, der
-
-5
-
-0.274.15
-
-Zivilrechtspflege
-
 dem Statut des Internationalen Gerichtshofes3 beigetreten ist, der Mitglied einer
 Spezialorganisation ist oder der vom Wirtschafts- und Sozialrat eingeladen wurde,
 Vertragsstaat dieses Übereinkommens zu werden.
@@ -310,10 +310,6 @@ Vorbehalte
 
 1. Macht ein Staat im Zeitpunkt der Unterzeichnung, der Ratifikation oder des Beitritts einen Vorbehalt zu einem Artikel dieses Übereinkommens, so übermittelt der
 Generalsekretär den Wortlaut des Vorbehalts allen Vertragsstaaten dieses Übereinkommens sowie den andern in Artikel 13 erwähnten Staaten. Jeder Vertragsstaat, der
-dem Vorbehalt widerspricht, kann innerhalb von neunzig Tagen nach dem Zeitpunkt
-dieser Übermittlung dem Generalsekretär bekanntgeben, dass er den Vorbehalt nicht
-anerkennt; in einem solchen Fall tritt das Übereinkommen zwischen dem Staat, der
-Widerspruch erhoben hat, und dem Staat, der den Vorbehalt gemacht hat, nicht in
 3
 
 6
@@ -324,6 +320,10 @@ Geltendmachung von Unterhaltsansprüchen im Ausland
 
 0.274.15
 
+dem Vorbehalt widerspricht, kann innerhalb von neunzig Tagen nach dem Zeitpunkt
+dieser Übermittlung dem Generalsekretär bekanntgeben, dass er den Vorbehalt nicht
+anerkennt; in einem solchen Fall tritt das Übereinkommen zwischen dem Staat, der
+Widerspruch erhoben hat, und dem Staat, der den Vorbehalt gemacht hat, nicht in
 Kraft. Jeder später beitretende Staat kann eine solche Erklärung bei seinem Beitritt
 abgeben.
 2. Ein Vertragsstaat kann einen Vorbehalt, den er gemacht hat, jederzeit zurückziehen; er hat dies dem Generalsekretär mitzuteilen.
@@ -368,8 +368,7 @@ g)
 
 die Vorbehalte und Mitteilungen nach Artikel 17.
 
-2. Der Generalsekretär unterrichtet ferner alle Vertragsstaaten über Revisionsanträge
-und die Antworten darauf, die nach Artikel 20 eingegangen sind.
+2. Der Generalsekretär unterrichtet ferner alle Vertragsstaaten über Revisionsanträge und die Antworten darauf, die nach Artikel 20 eingegangen sind.
 Art. 20
 
 Revision
@@ -378,7 +377,13 @@ Revision
 Mitteilung die Revision dieses Übereinkommens beantragen.
 2. Der Generalsekretär übermittelt diese Mitteilung jedem der Vertragsstaaten mit
 dem Ersuchen, ihm innerhalb von vier Monaten bekannt zu geben, ob er die Einberufung einer Konferenz zur Beratung der vorgeschlagenen Revision für wünschenswert erachtet. Spricht sich die Mehrheit der Vertragsstaaten für die Einberufung einer Konferenz aus, so wird sie durch den Generalsekretär einberufen.
+
+7
+
+0.274.15
 Art. 21
+
+Zivilrechtspflege
 
 Sprachen und Hinterlegung des Übereinkommens
 
@@ -386,18 +391,22 @@ Die Originalausfertigung dieses Übereinkommens, dessen chinesischer, englischer
 Französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist,
 wird beim Generalsekretär hinterlegt; dieser übermittelt allen in Artikel 13 erwähnten Staaten beglaubigte Abschriften.
 (Es folgen die Unterschriften)
-7
+
+8
 
 0.274.15
 
-Zivilrechtspflege
+Geltendmachung von Unterhaltsansprüchen im Ausland
 
-Geltungsbereich am 8. November 20064
+Geltungsbereich am 16. September 20104
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Algerien*
 Argentinien*
@@ -410,13 +419,13 @@ Bosnien und Herzegowina
 Brasilien
 Burkina Faso
 Chile
-China (Taiwan)
+Chinesisches Taipei (Taiwan)
 Dänemark
 Deutschland
 Ecuador
 Estland
 Finnland
-Frankreich
+Frankreich*
 Französisch Guyana
 Französisch Polynesien
 Guadeloupe
@@ -437,187 +446,164 @@ Kirgisistan
 Kolumbien
 Kroatien
 Liberia
-Luxemburg
 
-10. September
-29. November
+10. September 1969 B
+29. November 1972 B
 12. Februar
+1985 B
 12. Februar
+1985 B
 18. Juni
-14. November
+1970 B
+14. November 1996 B
 1. Juli
-1. September
-14. November
+1966 B
+1. September 1993 N
+14. November 1960
 27. August
+1962 B
+1961 B
 9. Januar
 25. Juni
+1957
 22. Juni
+1959
 20. Juli
+1959
 4. Juni
+1974
 8. Januar
-13. September
+1997 B
+13. September 1962 B
 24. Juni
+1960
 24. Juni
+1960 B
 24. Juni
+1960 B
 24. Juni
+1960 B
 24. Juni
+1960 B
 24. Juni
+1960 B
 24. Juni
+1960 B
 24. Juni
-1. November
+1960 B
+1. November 1965
 25. April
+1957
 12. Februar
+1958
+1964
 5. Oktober
 26. Oktober
+1995 B
 4. April
+1957
 28. Juli
-13. September
+1958
+13. September 1985 B
 28. März
+2000 B
 27. Mai
-10. November
-20. September
-16. September
-1. November
+2004 B
+10. November 1999
+20. September 1993 N
+16. September 2005 B
+
+10. Oktober
+1969
+29. Dezember 1972
+14. März
+1985
+14. März
+1985
+18. Juli
+1970
+14. Dezember 1996
+31. Juli
+1966
+6. März
+1992
+14. Dezember 1960
+26. September 1962
+8. Februar
+1961
+25. Juli
+1957
+22. Juli
+1959
+19. August
+1959
+4. Juli
+1974
+7. Februar
+1997
+13. Oktober
+1962
+24. Juli
+1960
+24. Juli
+1960
+24. Juli
+1960
+24. Juli
+1960
+24. Juli
+1960
+24. Juli
+1960
+24. Juli
+1960
+24. Juli
+1960
+1. Dezember 1965
+25. Mai
+1957
+14. März
+1958
+4. November 1964
+25. November 1995
+25. Mai
+1957
+27. August
+1958
+13. Oktober
+1985
+27. April
+2000
+26. Juni
+2004
+10. Dezember 1999
+8. Oktober
+1991
+16. Oktober
+2005
 
 4
 
-8
-
-In-Kraft-Treten
-
-1969 B
-1972 B
-1985 B
-1985 B
-1970 B
-1996 B
-1966 B
-1993 N
-1960
-1962 B
-1961 B
-1957
-1959
-1959
-1974
-1997 B
-1962 B
-1960
-1960 B
-1960 B
-1960 B
-1960 B
-1960 B
-1960 B
-1960 B
-1965
-1957
-1958
-1964
-1995 B
-1957
-1958
-1985 B
-2000 B
-2004 B
-1999
-1993 N
-2005 B
-1971 B
-
-10. Oktober
-29. Dezember
-14. März
-14. März
-18. Juli
-14. Dezember
-31. Juli
-6. März
-14. Dezember
-26. September
-8. Februar
-25. Juli
-22. Juli
-19. August
-4. Juli
-7. Februar
-13. Oktober
-24. Juli
-24. Juli
-24. Juli
-24. Juli
-24. Juli
-24. Juli
-24. Juli
-24. Juli
-1. Dezember
-25. Mai
-14. März
-4. November
-25. November
-25. Mai
-27. August
-13. Oktober
-27. April
-26. Juni
-10. Dezember
-8. Oktober
-16. Oktober
-1. Dezember
-
+AS 1977 1918, 1985 1471, 1987 711, 1990 715, 2004 2517, 2007 11 und 2010 4131.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
-1969
-1972
-1985
-1985
-1970
-1996
-1966
-1992
-1960
-1962
-1961
-1957
-1959
-1959
-1974
-1997
-1962
-1960
-1960
-1960
-1960
-1960
-1960
-1960
-1960
-1965
-1957
-1958
-1964
-1995
-1957
-1958
-1985
-2000
-2004
-1999
-1991
-2005
-1971
+9
 
 0.274.15
 
-Geltendmachung von Unterhaltsansprüchen im Ausland
+Zivilrechtspflege
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Luxemburg
 Marokko
 Mazedonien
 Mexiko
@@ -654,165 +640,166 @@ Vereinigtes Königreich* **
 Insel Man
 Jersey
 Zentralafrikanische Republik
-Zypern
 
+1. November 1971 B
 18. März
+1957 B
 10. März
+1994 N
 23. Juli
+1992
 24. Juli
+2006 B
 28. Juni
+1961
 23. Oktober
+2006 N
 26. Februar
+1986 B
 31. Juli
+1962
 12. August
+1969
 15. Februar
+1965 B
 25. Oktober
+1957 B
 16. Juli
+1969
 14. Juli
+1959 B
 21. März
+1968
 13. Oktober
+1960 B
+1965 B
 25. Januar
 10. April
+1991 B
 1. Oktober
+1958
+1977 B
 5. Oktober
 12. März
-1. November
+2001 N
+1. November 2004 B
 28. Mai
+1993 N
 6. Juli
+1992 N
 6. Oktober
+1966 B
 7. August
+1958
 12. Oktober
-30. September
+1979 B
+30. September 1993 N
+1968 B
 16. Oktober
 2. Juni
-19. September
+1971 B
+19. September 2006 B
 23. Juli
-18. September
+1957 B
+18. September 1995 B
 13. März
-29. November
+1975 B
+29. November 1984 B
 30. Juli
+2003
 15. Oktober
-8. Mai
+1962 B
 
+1. Dezember 1971
+25. Mai
+1957
+17. November 1991
+22. August
+1992
+23. August
+2006
+28. Juli
+1961
+3. Juni
+2006
+28. März
+1986
+30. August
+1962
+12. August
+1969
+17. März
+1965
+24. November 1957
+15. August
+1969
+13. August
+1959
+20. April
+1968
+12. November 1960
+24. Februar
+1965
+10. Mai
+1991
+31. Oktober
+1958
+4. November 1977
+27. April
+1992
+1. Dezember 2004
+1993
+1. Januar
+25. Juni
+1991
+5. November 1966
+6. September 1958
+11. November 1979
+1. Januar
+1993
+15. November 1968
+2. Juli
+1971
+19. Oktober
+2006
+22. August
+1957
+18. Oktober
+1995
+12. April
+1975
+1. Dezember 1984
+30. Juli
+2003
+14. November 1962
+
+10
+
+0.274.15
+
+Geltendmachung von Unterhaltsansprüchen im Ausland
+
+Vertragsstaaten
+
+Zypern
 *
 **
 
 a
 
-In-Kraft-Treten
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
 
-1957 B
-1994 N
-1992
-2006 B
-1961
-2006 N
-1986 B
-1962
-1969
-1965 B
-1957 B
-1969
-1959 B
-1968
-1960 B
-1965 B
-1991 B
-1958
-1977 B
-2001 N
-2004 B
-1993 N
-1992 N
-1966 B
-1958
-1979 B
-1993 N
-1968 B
-1971 B
-2006 B
-1957 B
-1995 B
-1975 B
-1984 B
-2003
-1962 B
+8. Mai
+
+Inkrafttreten
+
 1986 B
 
-25. Mai
-17. September
-22. August
-23. August
-28. Juli
-3. Juni
-28. März
-30. August
-12. August
-17. März
-24. November
-15. August
-13. August
-20. April
-12. November
-24. Februar
-10. Mai
-31. Oktober
-4. November
-27. April
-1. Dezember
-1. Januar
-25. Juni
-5. November
-6. September
-11. November
-1. Januar
-15. November
-2. Juli
-19. Oktober
-22. August
-18. Oktober
-12. April
-1. Dezember
-30. Juli
-14. November
 7. Juni
 
-1957
-1991
-1992
-2006
-1961
-2006
-1986
-1962
-1969
-1965
-1957
-1969
-1959
-1968
-1960
-1965
-1991
-1958
-1977
-1992
-2004
-1993
-1991
-1966
-1958
-1979
-1993
-1968
-1971
-2006
-1957
-1995
-1975
-1984
-2003
-1962
 1986
 
 Vorbehalte und Erklärungen
@@ -823,10 +810,10 @@ Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völker
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. ist nicht anwendbar auf die Cookinseln, Niue und Tokelau.
 
-9
+11
 
 0.274.15
 
-10
+12
 
 Zivilrechtspflege

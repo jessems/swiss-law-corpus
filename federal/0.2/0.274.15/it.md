@@ -4,8 +4,8 @@ sr: "0.274.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910"
 title: "Convenzione del 20 giugno 1956 sull'esazione delle prestazioni alimentari all'estero"
 lang: "it"
-version: "2006-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910/20061108/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1910_1910_1910-20061108-it-pdf-a.pdf"
+version: "2010-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910/20100916/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1910_1910_1910-20100916-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 17 dicembre 19752
 Istrumento d’adesione depositato dalla Svizzera il 5 ottobre 1977
 Entrata in vigore per la Svizzera il 4 novembre 1977
 
-(Stato 3 gennaio 2007)
+(Stato 16 settembre 2010)
 
 Preambolo
 Considerata l’urgenza di risolvere il problema umanitario delle persone nel bisogno
@@ -38,8 +38,7 @@ Oggetto della Convenzione
 pretende aver diritto da parte di una persona, appresso debitore, che si trova sotto la
 giurisdizione di un’altra Parte contraente. Gli organismi impiegati a tal fine sono
 appresso designati Autorità speditrici e Istituzioni intermediarie.
-2. Le vie di diritto previste nella presente Convenzione completano, senza sostituirla,
-qualsiasi altra via di diritto esistente secondo il diritto interno o internazionale.
+2. Le vie di diritto previste nella presente Convenzione completano, senza sostituirla, qualsiasi altra via di diritto esistente secondo il diritto interno o internazionale.
 Art. 2
 
 Designazione delle Istituzioni
@@ -50,7 +49,9 @@ sul suo territorio le funzioni d’Autorità speditrici.
 2. Ogni Parte contraente, al momento del deposito dello strumento di ratificazione o
 d’adesione, designa un organismo pubblico o privato che eserciterà sul suo territorio
 le funzioni di Istituzione intermediaria.
-
+3. Ogni Parte contraente comunica senza indugio al Segretario generale delle
+Nazioni Unite le designazioni fatte in applicazione dei paragrafi 1 e 2 e qualsiasi
+modificazione in riguardo.
 RU 1977 1910; FF 1975 I 1557
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -64,9 +65,6 @@ RU 1977 1909
 
 Procedura civile
 
-3. Ogni Parte contraente comunica senza indugio al Segretario generale delle
-Nazioni Unite le designazioni fatte in applicazione dei paragrafi 1 e 2 e qualsiasi
-modificazione in riguardo.
 4. Le Autorità speditrici e le Istituzioni intermediarie possono mettersi direttamente
 in contatto con le Autorità speditrici e le Istituzioni intermediarie delle altre Parti
 contraenti.
@@ -78,12 +76,9 @@ Presentazione della domanda all’Autorità speditrice
 creditore, e se il debitore si trova sotto la giurisdizione di un’altra Parte contraente,
 appresso Stato del debitore, il primo può indirizzare una domanda a un’Autorità
 speditrice dello Stato in cui si trova per ottenere gli alimenti da parte del debitore.
-2. Ogni Parte contraente informa il Segretario generale degli elementi di prova
-normalmente richiesti a sostegno delle domande alimentari della legge dello Stato
-dell’Istituzione intermediaria, delle condizioni in cui quest’ultimi devono essere
-prodotti per essere ricevibili e delle altre condizioni stabilite dalla legge in parola.
+2. Ogni Parte contraente informa il Segretario generale degli elementi di prova normalmente richiesti a sostegno delle domande alimentari della legge dello Stato dell’Istituzione intermediaria, delle condizioni in cui quest’ultimi devono essere prodotti per essere ricevibili e delle altre condizioni stabilite dalla legge in parola.
 3. La domanda dev’essere corredata di tutti i documenti pertinenti e segnatamente,
-all’occorrenza, di una procedura autorizzante l’Istituzione intermediaria ad agire in
+all’occorrenza, di una procura autorizzante l’Istituzione intermediaria ad agire in
 nome del creditore o a designare una persona abilitata ad agire in nome del creditore;
 dev’essere pure allegata una fotografia del creditore e, se possibile, una del debitore.
 4. L’Autorità speditrice prende tutti i provvedimenti possibili per garantire l’osservanza delle esigenze poste dalla legge dello Stato dell’Istituzione intermediaria;
@@ -116,6 +111,7 @@ produrre siano in buona e debita forma secondo la legge dello Stato del creditor
 3. L’Autorità speditrice può comunicare all’Istituzione intermediaria la sua opinione
 quanto alla fondatezza della domanda e raccomandare che il creditore benefici
 dell’assistenza giudiziaria e dell’esenzione dalle spese.
+
 2
 
 Esazione delle prestazioni alimentari all'estero
@@ -128,10 +124,10 @@ Trasmissione delle sentenze e di altri atti giudiziari
 
 1. L’Autorità speditrice, a richiesta del creditore e conformemente alle disposizioni
 dell’articolo 4, trasmette tutte le decisioni provvisorie o definitive o tutti gli altri atti
-giudiziari d’ordine alimentare intervenuti in favore del creditore da parte di un
-tribunale competente d’una Parte contraente e, se è necessario e possibile, il rendiconto dei dibattiti nel corso dei quali tale decisione è stata presa.
-2. Le decisioni e gli atti giudiziari di cui al paragrafo precedente possono sostituire o
-completare i documenti menzionati nell’articolo 3.
+giudiziari d’ordine alimentare intervenuti in favore del creditore da parte di un tribunale competente d’una Parte contraente e, se è necessario e possibile, il rendiconto
+dei dibattiti nel corso dei quali tale decisione è stata presa.
+2. Le decisioni e gli atti giudiziari di cui al paragrafo precedente possono sostituire
+o completare i documenti menzionati nell’articolo 3.
 3. La procedura prevista nell’articolo 6 può, secondo la legge dello Stato del debitore, essere sia una procedura d’exequatur o di registrazione, sia una nuova azione
 fondata sulla decisione trasmessa in virtù delle disposizioni del paragrafo 1.
 Art. 6
@@ -155,8 +151,7 @@ rogatorie, le disposizioni seguenti sono applicabili:
 a)
 
 Il tribunale investito dell’azione alimentare può, per ottenere documenti o
-altre prove, domandare l’esecuzione di una commissione rogatoria sia al
-tribunale competente dell’altra Parte contraente sia a qualsiasi altra autorità o
+altre prove, domandare l’esecuzione di una commissione rogatoria sia al tribunale competente dell’altra Parte contraente sia a qualsiasi altra autorità o
 istituzione designata dalla Parte contraente in cui la commissione dev’essere
 eseguita.
 
@@ -186,7 +181,7 @@ Art. 8
 Procedura civile
 
 L’esecuzione della commissione rogatoria può essere negata soltanto:
-1. se l’autenticità del documento non è accertata;
+1. se l’autenticità del documento non è accertata,
 2. se la Parte contraente sul cui territorio doveva avvenire l’esecuzione la
 giudica tale da pregiudicare la sua sovranità o la sua sicurezza.
 Modificazione delle decisioni giudiziarie
@@ -202,8 +197,7 @@ Esenzioni e agevolazioni
 trattamento e delle esenzioni concessi ai creditori risiedenti nello Stato in cui l’azione è intentata o del quale sono cittadini.
 2. I creditori stranieri o non residenti non possono essere tenuti a prestare cauzione
 judicatum solvi, né a far alcun altro pagamento o deposito.
-3. Nessuna rimunerazione può essere percepita dalle Autorità speditrici e dalle
-Istituzioni intermediarie per i servizi resi conformemente alle disposizioni della presente Convenzione.
+3. Nessuna rimunerazione può essere percepita dalle Autorità speditrici e dalle Istituzioni intermediarie per i servizi resi conformemente alle disposizioni della presente Convenzione.
 Art. 10
 
 Trasferimenti di fondi
@@ -228,8 +222,9 @@ quelli delle Parti che non sono Stati federativi;
 
 b)
 
-Per quanto concerne gli articoli della presente Convenzione la cui applicazione ricade nella competenza dell’operato legislativo dei singoli Stati,
-province o Cantoni costituenti, che non sono, in virtù del sistema costituzionale della Federazione, tenuti a prendere provvedimenti legislativi, il Governo federale deve, il più presto possibile e con il proprio parere favorevole,
+Per quanto concerne gli articoli della presente Convenzione la cui applicazione ricade nella competenza dell’operato legislativo dei singoli Stati, province o Cantoni costituenti, che non sono, in virtù del sistema costituzionale
+della Federazione, tenuti a prendere provvedimenti legislativi, il Governo
+federale deve, il più presto possibile e con il proprio parere favorevole,
 comunicare i detti articoli alle autorità competenti degli Stati, province o
 Cantoni;
 
@@ -243,8 +238,10 @@ Art. 12
 
 Uno Stato federativo partecipe della presente Convenzione deve, a richiesta
 di qualsiasi altra Parte contraente trasmessagli dal Segretario generale,
-comunicare un esposto della legislazione e delle pratiche in vigore nella Federazione e nelle sue unità costituenti per quanto concerne tal o tal’altra disposizione della Convenzione indicante la misura in cui è stato dato effetto,
-con un’azione legislativa o d’altra natura, alla detta disposizione.
+comunicare un esposto della legislazione e delle pratiche in vigore nella
+Federazione e nelle sue unità costituenti per quanto concerne tal o tal’altra
+disposizione della Convenzione indicante la misura in cui è stato dato
+effetto, con un’azione legislativa o d’altra natura, alla detta disposizione.
 Applicazione territoriale
 
 Le disposizioni della presente Convenzione si estendono o si applicano, nelle stesse
@@ -259,10 +256,10 @@ Art. 13
 
 Firma, ratificazione e adesione
 
-1. La presente Convenzione è, fino al 31 dicembre 1956, aperta alla firma di
-qualsiasi Stato Membro dell’Organizzazione delle Nazioni Unite, di qualsiasi Stato
-non membro partecipe dello Statuto della Corte internazionale di Giustizia3 o membro di un’istituzione specializzata, come anche di qualsiasi altro Stato non membro
-invitato dal Consiglio economico e sociale a divenire Parte contraente.
+1. La presente Convenzione è, fino al 31 dicembre 1956, aperta alla firma di qualsiasi Stato Membro dell’Organizzazione delle Nazioni Unite, di qualsiasi Stato non
+membro partecipe dello Statuto della Corte internazionale di Giustizia3 o membro di
+un’istituzione specializzata, come anche di qualsiasi altro Stato non membro invitato
+dal Consiglio economico e sociale a divenire Parte contraente.
 2. La presente Convenzione sarà ratificata. Gli strumenti di ratificazione saranno
 depositati presso il Segretario generale.
 3. Qualsiasi Stato citato nel paragrafo 1 del presente articolo potrà, in qualsiasi
@@ -293,8 +290,8 @@ Procedura civile
 
 Disdetta
 
-1. Qualsiasi Parte contraente potrà disdire la presente Convenzione con notificazione
-indirizzata al Segretario generale. La disdetta potrà parimente applicarsi a uno qualsiasi o all’insieme dei territori citati nell’articolo 12.
+1. Qualsiasi Parte contraente potrà disdire la presente Convenzione con notificazione indirizzata al Segretario generale. La disdetta potrà parimente applicarsi a uno
+qualsiasi o all’insieme dei territori citati nell’articolo 12.
 2. La disdetta avrà effetto un anno dopo la data in cui la notificazione sarà giunta al
 Segretario generale, restando inteso che essa non s’applicherà agli affari in corso nel
 momento in cui avrà effetto.
@@ -312,8 +309,7 @@ Riserve
 
 1. Se al momento della firma, della ratificazione o dell’adesione uno Stato fa una
 riserva a un articolo della presente Convenzione, il Segretario generale ne comunicherà il testo a tutti gli Stati partecipi della presente Convenzione e agli altri Stati
-menzionati nell’articolo 13. Qualsiasi Parte contraente che non accetti la detta
-riserva può, entro novanta giorni a contare da questa comunicazione, notificare al
+menzionati nell’articolo 13. Qualsiasi Parte contraente che non accetti la detta riserva può, entro novanta giorni a contare da questa comunicazione, notificare al
 Segretario generale che essa non accetta la riserva e, in questo caso, la Convenzione
 non entrerà in vigore tra lo Stato che muove l’obiezione e quello che ha fatto la
 riserva. Qualsiasi Stato che aderirà successivamente alla Convenzione potrà, al
@@ -325,8 +321,7 @@ Art. 18
 Reciprocità
 
 Una Parte contraente può avvalersi delle disposizioni della presente Convenzione
-contro altre Parti contraenti soltanto nella misura in cui essa sia vincolata dalla
-presente Convenzione.
+contro altre Parti contraenti soltanto nella misura in cui essa sia vincolata dalla presente Convenzione.
 Art. 19
 
 Notificazioni da parte del Segretario generale
@@ -342,8 +337,7 @@ le comunicazioni previste nel paragrafo 3 dell’articolo 2;
 
 b)
 
-le indicazioni fornite conformemente alle disposizioni del paragrafo 2
-dell’articolo 3;
+le indicazioni fornite conformemente alle disposizioni del paragrafo 2 dell’articolo 3;
 
 c)
 
@@ -351,12 +345,11 @@ le dichiarazioni e notificazioni fatte conformemente alle disposizioni dell’ar
 
 Esazione delle prestazioni alimentari all'estero
 
-d)
-
 0.274.15
 
-le firme, ratificazioni e adesioni fatte conformemente alle disposizioni
-dell’articolo 13;
+d)
+
+le firme, ratificazioni e adesioni fatte conformemente alle disposizioni dell’articolo 13;
 
 e)
 
@@ -394,7 +387,7 @@ farà tenere copie certificate conformi a tutti gli Stati menzionati nell’arti
 
 Procedura civile
 
-Campo d’applicazione l’8 novembre 20064
+Campo d'applicazione il 16 settembre 20104
 Stati partecipanti
 
 Ratifica
@@ -418,7 +411,6 @@ Burkina Faso
 Capo Verde
 Ceca, Repubblica**
 Cile
-Cina (Taiwan)
 Cipro
 Colombia
 Croazia
@@ -439,10 +431,6 @@ Germania
 Grecia
 Guatemala
 Haiti
-Irlanda
-Israele*
-Italia
-Kazakstan
 
 10 settembre 1969 A
 29 novembre 1972 A
@@ -465,8 +453,6 @@ Kazakstan
 30 settembre 1993 S
 9 gennaio
 1961 A
-25 giugno
-1957
 8 maggio
 1986 A
 10 novembre 1999
@@ -503,14 +489,6 @@ Kazakstan
 1957
 12 febbraio
 1958
-26 ottobre
-1995 A
-4 aprile
-1957
-28 luglio
-1958
-28 marzo
-2000 A
 
 10 ottobre
 29 dicembre
@@ -526,7 +504,6 @@ Kazakstan
 13 ottobre
 1° gennaio
 8 febbraio
-25 luglio
 7 giugno
 10 dicembre
 8 ottobre
@@ -547,17 +524,10 @@ Kazakstan
 1° dicembre
 25 maggio
 14 marzo
-25 novembre
-25 maggio
-27 agosto
-27 aprile
 
 4
 
 8
-
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 1969
 1972
@@ -573,7 +543,6 @@ DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 1985
 1993
 1961
-1957
 1986
 1999
 1991
@@ -594,10 +563,10 @@ DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 1965
 1957
 1958
-1995
-1957
-1958
-2000
+
+RU 1977 1918, 1985 1471, 1987 711, 1990 715, 2004 2517, 2007 11 e 2010 4131. Una
+versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 0.274.15
 
@@ -612,6 +581,10 @@ successione (S)
 
 Entrata in vigore
 
+Irlanda
+Israele*
+Italia
+Kazakstan
 Kirghizistan
 Liberia
 Lussemburgo
@@ -623,9 +596,8 @@ Monaco
 Montenegro
 Niger
 Norvegia
-Nuova Zelandaa
+Nuova Zelanda a
 Paesi Bassi*
-Antille olandesi*
 Pakistan
 Polonia**
 Portogallo
@@ -644,12 +616,19 @@ Sri Lanka
 Suriname
 Svezia*
 Svizzera
+Taipei cinese (Taiwan)
 Tunisia*
 Turchia
 Ucraina
-Ungheria
-Uruguay
 
+26 ottobre
+1995 A
+4 aprile
+1957
+28 luglio
+1958
+28 marzo
+2000 A
 27 maggio
 2004 A
 16 settembre 2005 A
@@ -674,8 +653,6 @@ Uruguay
 1986 A
 31 luglio
 1962
-12 agosto
-1969
 14 luglio
 1959 A
 13 ottobre
@@ -710,19 +687,22 @@ Uruguay
 1958
 5 ottobre
 1977 A
+25 giugno
+1957
 16 ottobre
 1968 A
 2 giugno
 1971 A
 19 settembre 2006 A
-23 luglio
-1957 A
-18 settembre 1995 A
 
+25 novembre
+25 maggio
+27 agosto
+27 aprile
 26 giugno
 16 ottobre
 1° dicembre
-17 settembre
+17 novembre
 25 maggio
 22 agosto
 23 agosto
@@ -732,7 +712,6 @@ Uruguay
 24 novembre
 28 marzo
 30 agosto
-12 agosto
 13 agosto
 12 novembre
 24 febbraio
@@ -751,17 +730,15 @@ Uruguay
 11 novembre
 31 ottobre
 4 novembre
+25 luglio
 15 novembre
 2 luglio
 19 ottobre
-22 agosto
-18 ottobre
 
-*
-**
-
-a
-
+1995
+1957
+1958
+2000
 2004
 2005
 1971
@@ -775,7 +752,6 @@ a
 1957
 1986
 1962
-1969
 1959
 1960
 1965
@@ -794,9 +770,45 @@ a
 1979
 1958
 1977
+1957
 1968
 1971
 2006
+
+9
+
+0.274.15
+
+Procedura civile
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Ungheria
+Uruguay
+
+23 luglio
+18 settembre
+
+*
+**
+
+a
+
+10
+
+Entrata in vigore
+
+1957 A
+1995 A
+
+22 agosto
+18 ottobre
+
 1957
 1995
 
@@ -805,12 +817,4 @@ Obiezioni.
 Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
 possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
 Sezione trattati internazionali, 3003 Berna.
-La convenzione non è applicabile alle isole Cook, Nioué e Tokelau
-
-9
-
-0.274.15
-
-10
-
-Procedura civile
+La Conv. non è applicabile alle isole Cook, Nioué e Tokelau
