@@ -4,8 +4,8 @@ sr: "415.75"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/59"
 title: "Verordnung des VBS vom 14. Januar 2005 über die Bachelor- und Masterstudiengänge Sport an der Eidgenössischen Hochschule für Sport"
 lang: "de"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/59/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-59-20071201-de-pdf-a.pdf"
+version: "2010-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/59/20100920/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-59-20100920-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ an der Eidgenössischen Hochschule für Sport1
 
 415.75
 
-vom 14. Januar 2005 (Stand am 1. Dezember 2007)
+vom 14. Januar 2005 (Stand am 20. September 2010)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 gestützt auf Artikel 37 Absatz 3 der Sportförderungsverordnung
@@ -27,7 +27,6 @@ Art. 1
 1 Die
 
 Bachelorstudiengänge vermitteln die Kenntnisse und die praktisch-methodischen Fähigkeiten, die zur Ausübung eines Berufs im Bereich des Sportunterrichts, der Gesundheitsförderung durch Sport, des Leistungssports oder des Sportmanagements erforderlich sind.
-
 2 Die Masterstudiengänge bauen auf den Bachelorstudiengängen auf; sie vermitteln
 
 zusätzliche wissenschaftliche Kenntnisse für Berufstätigkeiten im Bereich des
@@ -89,11 +88,8 @@ c.
 
 das Lebensretterbrevet I der Schweizerischen Lebensrettungsgesellschaft;
 
-d.6
-
-eine Leiterausbildung Jugend+Sport in zwei Sportarten oder eine andere
+d.6 eine Leiterausbildung Jugend+Sport in zwei Sportarten oder eine andere
 gleichwertige Ausbildung;
-
 e.
 
 einen guten Leumund (Leumundzeugnis oder Strafregisterauszug).
@@ -110,7 +106,6 @@ Inhalt der Eignungsabklärung
 
 der Eignungsabklärung werden die sportpraktischen Voraussetzungen der
 Kandidatinnen und Kandidaten beurteilt.
-
 2 Es werden die konditionellen und koordinativen Fähigkeiten und die fachspezifi-
 
 schen Fertigkeiten in den folgenden Bereichen geprüft:
@@ -141,6 +136,7 @@ Gymnastik und Tanz.
 3 Pro Bereich können höchstens 6 Punkte erreicht werden, im Bereich Spiel höchs-
 
 tens 12 Punkte.
+
 4 Die Eignungsabklärung ist bestanden, wenn:
 
 5
@@ -169,11 +165,14 @@ Fachhochschulstudiengänge Sport
 5 Wer die Eignungsabklärung nicht besteht, kann sie einmal wiederholen. Bei der
 
 Wiederholung werden alle Bereiche noch einmal geprüft.
-Art. 6
-
 Aufbau des Studiums
 
-Das Bachelorstudium umfasst folgende Studienbereiche:
+Art. 67
+
+1 Das Bachelorstudium teilt sich auf in ein Grundstudium und ein Fachstudium.
+2 Es setzt sich aus Modulen und Kursen in den folgenden Studienbereichen zusam-
+
+men:
 a.
 
 wissenschaftliche Ausbildung;
@@ -186,53 +185,49 @@ c.
 
 Ausbildung in Berufsfeldern.
 
-Art. 7
+Art. 78
 
-Module, Kreditpunkte und Promotion
+Grundstudium
 
-1 Die
+1 Das Grundstudium besteht aus einem obligatorischen Modul.
+2 Das Modul beinhaltet Kurse zu den Themen Sportwissenschaft, wissenschaftliches
+Arbeiten, transversale Kompetenzen, Sportpraxis (praktisch-methodische Ausbildung) und Trainingsgrundlagen.
+3 Für das Modul werden 60 Kreditpunkte vergeben.
 
-Studienbereiche bestehen aus obligatorischen Modulen sowie aus Wahlpflichtmodulen. Diese sind zusammen mit den darin erreichbaren Kreditpunkten in
-Anhang 1 festgelegt.
-
-2 Die Studierenden werden in jedem Modul beurteilt. Die Beurteilung erfolgt durch
-Noten oder den Vermerk «erfüllt» oder «nicht erfüllt».
-3 Die Leistungen können mit den Noten 6 bis 1 bewertet werden. 6 ist die beste,
-
-1 die schlechteste Note. Noten unter 4 stehen für ungenügende Leistungen.
-4 Module, die mit einer genügenden Note oder dem Vermerk «erfüllt» abgeschlossen
-
-werden, sind bestanden. Die Studierenden erhalten die festgelegte Anzahl Kreditpunkte.
-5 Wer in einem Studienjahr mindestens 30 Kreditpunkte erreicht, wird zum nächsten
-
-Studienjahr zugelassen.7
-6 Nicht bestandene Module können einmal wiederholt werden. Die Wiederholung
-
-muss innerhalb eines Jahres nach dem nicht bestandenen Modul absolviert werden,
-sonst gilt das Modul als nicht bestanden.8
 Art. 7a9
 
-Übertritte von anderen Hochschulen
+Fachstudium
 
-Das BASPO entscheidet bei Übertritten von anderen Hochschulen über die Anrechnung der dort erbrachten Studienleistungen.
-Art. 810
+1 Das Fachstudium baut auf dem Grundstudium auf.
+2 Die Module und Kurse des Fachstudiums sind in Anhang 1 festgelegt.
+3 Für die Module des Fachstudiums werden insgesamt 120 Kreditpunkte vergeben.
 
-Studienabschluss
+Art. 7b10
 
-Das Bachelorstudium ist erfolgreich abgeschlossen, wenn 180 Kreditpunkte erworben und alle obligatorischen Module erfolgreich absolviert worden sind.
+Beurteilung der Leistungen und Promotion
+
+1 Die Studierenden werden in jedem Kurs beurteilt. Die Beurteilung erfolgt durch
+
+Noten oder den Vermerk «erfüllt» oder «nicht erfüllt».
+2 Die Leistungen können mit den Noten 6 bis 1 bewertet werden. 6 ist die beste,
+
+1 die schlechteste Note. Noten unter 4 stehen für ungenügende Leistungen.
+3 Module sind bestanden, wenn sich aus dem Durchschnitt der gewichteten Kursnoten ein Wert von mindestens 4.00 ergibt. Die Gewichtung erfolgt entsprechend
+der den Kursen zugewiesenen Kreditpunkten. Die Studierenden erhalten für bestandene Module die festgelegte Anzahl Kreditpunkte.
+
 7
 8
 9
 10
 
-Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 4299).
-Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 4299).
-Eingefügt durch Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 4299).
-Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 4299).
+Fassung gemäss Ziff. I der V des VBS vom 1. Sept. 2010, in Kraft seit 20. Sept. 2010
+(AS 2010 3869).
+Fassung gemäss Ziff. I der V des VBS vom 1. Sept. 2010, in Kraft seit 20. Sept. 2010
+(AS 2010 3869).
+Eingefügt durch Ziff. I der V des VBS vom 5. Juli 2007 (AS 2007 4299). Fassung gemäss
+Ziff. I der V des VBS vom 1. Sept. 2010, in Kraft seit 20. Sept. 2010 (AS 2010 3869).
+Eingefügt durch Ziff. I der V des VBS vom 1. Sept. 2010, in Kraft seit 20. Sept. 2010
+(AS 2010 3869).
 
 3
 
@@ -240,6 +235,19 @@ Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 20
 
 Turnen und Sport
 
+4 Nicht bestandene Kurse können einmal wiederholt werden. Wird der nicht bestandene Kurs nicht innerhalb eines Jahres wiederholt, so gilt das Modul als nicht
+bestanden.
+
+Art. 7c11
+
+Übertritte von anderen Hochschulen
+
+Das BASPO entscheidet bei Übertritten von anderen Hochschulen über die Anrechnung der dort erbrachten Studienleistungen.
+Art. 812
+
+Studienabschluss
+
+Das Bachelorstudium ist erfolgreich abgeschlossen, wenn 180 Kreditpunkte erworben und alle obligatorischen Module erfolgreich absolviert worden sind.
 Art. 9
 
 Diplom und Zeugnis für erbrachte Leistungen
@@ -270,13 +278,31 @@ einen «Bachelor of Science» im Bereich Sport; oder
 b.
 
 eine äquivalente Ausbildung auf Hochschulstufe und mehrjährige Erfahrung
-im Spitzensport.11
+im Spitzensport.13
 
 2 Wird im Masterstudium eine Spezialisierung belegt, für die im Bachelorstudium
 
 keine Grundlagen erworben wurden, so kann die Zulassung vom nachträglichen
 Bestehen entsprechender Module abhängig gemacht werden.
-Art. 1212
+
+11
+12
+13
+
+4
+
+Eingefügt durch Ziff. I der V des VBS vom 1. Sept. 2010, in Kraft seit 20. Sept. 2010
+(AS 2010 3869).
+Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 4299).
+Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 4299).
+
+Fachhochschulstudiengänge Sport
+
+Art. 1214
+
+415.75
 
 Aufbau des Studiums
 
@@ -291,37 +317,18 @@ b.
 
 Sport und Bildung.
 
-Art. 13
+Art. 1315
 
-Module, Kreditpunkte und Promotion
+Module
 
-1 Die
+Die Studienbereiche bestehen aus obligatorischen Modulen und aus Wahlpflichtmodulen. Die Module und die erreichbaren Kreditpunkte sind in Anhang 2 festgelegt.
+Art. 13a16
 
-Studienbereiche bestehen aus obligatorischen Modulen sowie aus Wahlpflichtmodulen. Diese sind zusammen mit den darin erreichbaren Kreditpunkten in
-Anhang 2 festgelegt.
+Beurteilung der Leistungen und Promotion
 
-2 Artikel 7 Absätze 2–4 und 6 gelten sinngemäss. Für die Anrechnung von Studien-
-
-leistungen ist Artikel 7a anwendbar.13
-
-11
-12
-13
-
-4
-
-Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 4299).
-Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 4299).
-Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 4299).
-
-Fachhochschulstudiengänge Sport
-
-Art. 1414
-
-415.75
+Artikel 7b gilt sinngemäss. Für die Anrechnung von Studienleistungen ist Artikel 7c
+anwendbar.
+Art. 1417
 
 Studienabschluss
 
@@ -335,37 +342,54 @@ Diplom und Zeugnis für erbrachte Leistungen
 
 erfolgreichem Abschluss des Masterstudiums wird ein Diplom sowie ein
 Zeugnis mit den erbrachten Leistungen abgegeben.
-
 2 Wer die Bedingungen für den Studienabschluss nicht erfüllt, erhält nur das Zeugnis
 
 mit den erbrachten Leistungen.
 
 4. Abschnitt: Eliteathletinnen und -athleten
-Art. 1615
+Art. 1618
 1 Das BASPO kann im Einzelfall ausgewiesene Eliteathletinnen und -athleten aufgrund einer Eignungsabklärung, die den besonderen Voraussetzungen angepasst ist,
 zum Bachelorstudium zulassen.
-2 Es kann das Bachelorstudium auf höchstens sechs Jahre und das Masterstudium
+14
+15
+16
+17
+18
 
+Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 4299).
+Fassung gemäss Ziff. I der V des VBS vom 1. Sept. 2010, in Kraft seit 20. Sept. 2010
+(AS 2010 3869).
+Eingefügt durch Ziff. I der V des VBS vom 1. Sept. 2010, in Kraft seit 20. Sept. 2010
+(AS 2010 3869).
+Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 4299).
+Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 4299).
+
+5
+
+415.75
+
+Turnen und Sport
+
+2 Es kann das Bachelorstudium auf höchstens sechs Jahre und das Masterstudium
 auf höchstens vier Jahre verlängern.
 3 Es kann Eliteathletinnen und -athleten vom Besuch gewisser Module, die durch die
 
 Athletenausbildung abgedeckt sind, freistellen.
+
 4 Die Ausbildung richtet sich nach einem speziellen Studienplan, den die Eliteathle-
 
 tinnen und -athleten mit der zuständigen Betreuungsperson ausarbeiten und der
 jährlich angepasst wird.
 
 5. Abschnitt: Organisation
-Art. 1716
+Art. 1719
 
 Leitung der Studiengänge
 
 Die Leitung der Studiengänge hat folgende Aufgaben:
-
-14
-15
-16
-
 a.
 
 Ausarbeitung und Anpassung der Reglemente für die Studien und den Studienbetrieb;
@@ -378,33 +402,22 @@ c.
 
 Vorsitz in der Prüfungskonferenz;
 
-Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 4299).
-Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 4299).
-Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 4299).
-
-5
-
-415.75
 d.
-
-Turnen und Sport
 
 Überprüfung, ob die Voraussetzungen für die Zulassung zur Eignungsabklärung für das Bachelorstudium erfüllt sind.
 
-Art. 1817
+Art. 1820
 
 Prüfungskommission
 
 1 Die EHSM setzt eine Prüfungskommission ein. Diese besteht aus mindestens drei
 
 Mitgliedern.
+
 2 Die Prüfungskommission bereitet den Entscheid über die Zulassung zu den Studien
 
 und über die Promotionen vor.
-Art. 1918
+Art. 1921
 
 Prüfungskonferenz
 
@@ -412,10 +425,15 @@ Prüfungskonferenz
 
 Prüfungskonferenz bereitet den Entscheid über den Studienabschluss der
 Bachelor- und Masterstudien vor.
-
 2 Sie setzt sich zusammen aus:
 
 a.
+
+19
+20
+21
+
+6
 
 der Leitung der Studiengänge;
 
@@ -427,8 +445,18 @@ c.
 
 den für die betreffenden Prüfungen beigezogenen Prüfungsexpertinnen und
 -experten.
+Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 4299).
+Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 4299).
+Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 4299).
 
-Art. 2019
+Fachhochschulstudiengänge Sport
+
+Art. 2022
+
+415.75
 
 Ausstellung der Diplome
 
@@ -440,13 +468,6 @@ Art. 21
 Disziplinarfehler
 
 Studierende können disziplinarisch belangt werden, wenn sie:
-
-17
-18
-19
-
-6
-
 a.
 
 die Organe oder die Mitglieder der Institution bei der Ausübung ihrer Arbeit
@@ -464,18 +485,7 @@ d.
 
 bei Studienarbeiten oder bei Prüfungen unehrlich handeln.
 
-Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 4299).
-Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 4299).
-Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 4299).
-
-Fachhochschulstudiengänge Sport
-
-Art. 2220
-
-415.75
+Art. 2223
 
 Disziplinarmassnahmen
 
@@ -503,43 +513,22 @@ Urheberrecht und Archivierung
 1 Wer eine schriftliche Studienarbeit verfasst, gilt als ihr Urheber oder ihre Urhebe-
 
 rin bzw. als ihr Miturheber oder ihre Miturheberin. Der urheberrechtliche Schutz
-richtet sich nach dem Urheberrechtsgesetz vom 9. Oktober 199221.
+richtet sich nach dem Urheberrechtsgesetz vom 9. Oktober 199224.
 2 Schriftliche Studienarbeiten können von den betreffenden Organisationseinheiten
+der EHSM archiviert werden.25
 
-der EHSM archiviert werden.22
-3 Schriftliche Prüfungsarbeiten und Protokolle zu mündlichen Prüfungen werden
-
-nach der Verfügung des Prüfungsergebnisses 6 Monate lang aufbewahrt und
-anschliessend vernichtet. Ausnahmen bei hängigen Verfahren bleiben vorbehalten.
-Art. 24
-
-Titel «Sportlehrer FH/Sportlehrerin FH»
-
-Personen, die das Diplom Sportlehrer ESSM oder Sportlehrerin ESSM im Jahre
-1999 erworben haben, können den bisherigen Fachhochschultitel «Sportlehrer FH»
-oder «Sportlehrerin FH» beantragen, sofern sie sich über den Besuch eines Nachdiplomkurses auf Hochschulstufe oder über eine mindestens fünfjährige Berufspraxis im Bereich Sport ausweisen können.
-Art. 2523
-
-Gebühren
-
-Die Gebühren für die Studien, für die Prüfungen sowie für weitere Dienstleistungen
-richten sich nach der Verordnung vom 8. November 200624 über die Gebühren des
-VBS.
-
-20
-21
 22
 23
 24
+25
 
+Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 4299).
 Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
 (AS 2007 4299).
 SR 231.1
 Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
 (AS 2007 4299).
-Fassung gemäss Ziff. II der V vom VBS vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4787).
-SR 172.045.103
 
 7
 
@@ -547,111 +536,142 @@ SR 172.045.103
 
 Turnen und Sport
 
+3 Schriftliche Prüfungsarbeiten und Protokolle zu mündlichen Prüfungen werden
+
+nach der Verfügung des Prüfungsergebnisses 6 Monate lang aufbewahrt und
+anschliessend vernichtet. Ausnahmen bei hängigen Verfahren bleiben vorbehalten.
+
+Art. 24
+
+Titel «Sportlehrer FH/Sportlehrerin FH»
+
+Personen, die das Diplom Sportlehrer ESSM oder Sportlehrerin ESSM im Jahre
+1999 erworben haben, können den bisherigen Fachhochschultitel «Sportlehrer FH»
+oder «Sportlehrerin FH» beantragen, sofern sie sich über den Besuch eines Nachdiplomkurses auf Hochschulstufe oder über eine mindestens fünfjährige Berufspraxis im Bereich Sport ausweisen können.
+Art. 2526
+
+Gebühren
+
+Die Gebühren für die Studien, für die Prüfungen sowie für weitere Dienstleistungen
+richten sich nach der Verordnung vom 8. November 200627 über die Gebühren des
+VBS.
+
 8. Abschnitt: Schlussbestimmungen
 Art. 26
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des VBS vom 20. Mai 199825 über das Fachhochschul-Diplomstudium Sport wird aufgehoben.
+Die Verordnung des VBS vom 20. Mai 199828 über das Fachhochschul-Diplomstudium Sport wird aufgehoben.
 Art. 27
 
 Änderung bisherigen Rechts
 
-Der Anhang der Verordnung des VBS vom 8. November 200126 über die Gebühren
+Der Anhang der Verordnung des VBS vom 8. November 200129 über die Gebühren
 des Bundesamtes für Sport erhält die neue Fassung gemäss Beilage.
 Art. 28
 
 Übergangsbestimmungen
 
-Für Personen, die bei Inkrafttreten dieser Verordnung ihr Studium bereits aufgenommen haben, gilt das bisherige Recht.
+1 Für Personen, die bei Inkrafttreten dieser Verordnung ihr Studium bereits aufge-
+
+nommen haben, gilt das bisherige Recht.
+2 Für Personen, die bei Inkrafttreten der Änderung vom 1. September 2010 ihr
+
+Studium bereits aufgenommen haben, gilt das bisherige Recht.30
 Art. 29
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 2005 in Kraft.
-
-25
 26
+27
+28
+29
+30
 
 8
 
+Fassung gemäss Ziff. II der V vom VBS vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4787).
+SR 172.045.103
 [AS 1998 1504, 2000 1551, 2003 3675]
 [AS 2001 3330. AS 2006 4787 Ziff. I 1]
+Eingefügt durch Ziff. I der V des VBS vom 1. Sept. 2010, in Kraft seit 20. Sept. 2010
+(AS 2010 3869).
+
+415.75
 
 Fachhochschulstudiengänge Sport
 
-415.75
-Anhang 127
+Anhang 131
 (Art. 7 Abs. 1)
 
-Module für das Bachelorstudium
+Module und Kurse für das Fachstudium im Bachelorstudium
+A
+
+Module und Kurse
+
 1
 
-Wissenschaftliche Ausbildung
+Modul «Sportwissenschaft»
+Das Modul beinhaltet folgende Kurse: Bewegungslehre; Trainingslehre;
+Bewegung, Sport und Gesundheit; Sportpsychologie; Sportmedizin; Sportmanagement.
 
-1.1
+2
 
-Modulgruppe «Erziehungswissenschaftliche Ausbildung»
+Modul «Wissenschaftliches Arbeiten»
+Das Modul beinhaltet folgende Kurse: wissenschaftliches Schreiben; Statistik; Methodenlehre; Englisch; Informatik.
 
-1.1.1
+3
 
-Die Module dieser Gruppe sind obligatorisch und ergeben mindestens
-24 Kreditpunkte.
+Modul «Transversale Kompetenzen»
+Das Modul beinhaltet folgende Kurse: Betriebswirtschaftslehre; Sport und
+Umwelt; praktische Einsätze im Ausbildungsbereich.
 
-1.1.2
+4
 
-Es sind dies namentlich: Anthropologische Grundlagen, Erwachsenenbildung, Erziehungswissenschaftliche Theorien und Aspekte, Kommunikation,
-Mediendidaktik, Psychologie, Sportdidaktik, Sport und Gesellschaft, Sport
-und Bewegungskultur.
+Modul «Sportpraxis»
+Das Modul beinhaltet Kurse zu Sportspielen, Schneesport, Wassersport,
+Outdoorsport, Individualsport, Indoorsport.
 
-1.2
+5
 
-Modulgruppe «Sportwissenschaftliche Ausbildung»
+Modul «Ausserschulische Bereiche»
+Das Modul beinhaltet folgende Kurse: Wettkampfsport; Gesundheitssport;
+Freizeitsport; Ernährung; Bewegungsanalyse; Medien und Kommunikation;
+Monitoringmethoden; praktische Einsätze im ausserschulischen Bereich.
 
-1.2.1
+6
 
-Die Module dieser Gruppe sind obligatorisch und ergeben mindestens
-40 Kreditpunkte.
+Modul «Lehrbefähigung Sekundarstufe II und ausserschulische Bereiche»
+Das Modul beinhaltet Kurse zu Erziehungswissenschaft, Allgemeine Didaktik, Fachdidaktik, Unterrichtspraktika.
 
-1.2.2
+7
 
-Es sind dies namentlich: Anatomie, Bewegungslernen, Grundlagen Bewegung-Sport-Gesundheit, Entspannung und Ernährung, Ethik-Doping-Missbrauch, Interaktion im Sport, Mathematisch-naturwissenschaftliche Grundlagen, Sportpsychologie, Sportanlagenbau, Sportbiologie, Sportmedizin,
-Sport und Umwelt, Trainingslehre, Wissenschaftliches Arbeiten.
+Modul «Bachelor-Arbeit»
 
-1.2.3
+B
 
-Bestandteil dieser Gruppe ist auch das obligatorische Modul Abschlussarbeit. Dieses ergibt zusätzlich 12 Kreditpunkte.
+Festlegungen im Studienreglement
 
-1.3
+Das Studienreglement legt fest:
 
-Modulgruppe «Praktika»
+31
 
-1.3.1
+a.
 
-Die Module dieser Gruppe sind obligatorisch und ergeben 8 Kreditpunkte.
+die Anzahl Kreditpunkte, die pro Modul erreicht werden müssen;
 
-1.3.2
+b.
 
-Es sind dies namentlich: Verteilte Praktika, Blockpraktika.
+die Anzahl Kreditpunkte, die in den einzelnen Kursen erreicht werden
+können;
 
-1.4
+c.
 
-Modulgruppe «Allgemeinbildung»
-
-1.4.1
-
-Die Module dieser Gruppe sind obligatorisch und ergeben mindestens
-18 Kreditpunkte.
-
-1.4.2
-
-Es sind dies namentlich: Arbeitstechnik, Englisch Grundlagen, Informatik,
-Sportmanagement Grundlagen, Sportstrukturen.
-
-27
-
-Fassung gemäss Ziff. II der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 4299).
+die Kurse innerhalb eines Moduls, die obligatorisch sind.
+Fassung gemäss Ziff. II Abs. 1der V des VBS vom 1. Sept. 2010, in Kraft seit
+20. Sept. 2010 (AS 2010 3869).
 
 9
 
@@ -659,81 +679,7 @@ Fassung gemäss Ziff. II der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2
 
 Turnen und Sport
 
-2
-
-Praktisch-methodische Ausbildung in Sportfächern
-
-2.1
-
-Modulgruppe «Mannschaftsspiele»
-Aus den nachgenannten Wahlpflichtmodulen müssen 9 Kreditpunkte erworben werden: Basketball, Eissport, Fussball, Handball, Hockeyspiele, Volleyball.
-
-2.2
-
-Modulgruppe «Rückschlagspiele»
-Aus den nachgenannten Wahlpflichtmodulen müssen 4 Kreditpunkte erworben werden: Badminton, Squash, Tischtennis, Tennis.
-
-2.3
-
-Modulgruppe «Gymnastik, Tanz, Musik und Bewegung»
-Aus den nachgenannten Wahlpflichtmodulen müssen 4 Kreditpunkte erworben werden: Gymnastik und Tanz, Musik und Bewegung.
-
-2.4
-
-Modulgruppe «Gelände- und Bergsport»
-Aus den nachgenannten Wahlpflichtmodulen müssen 7 Kreditpunkte erworben werden: Bergsteigen, Mountainbike, Orientierungslauf, Skitouren,
-Sportklettern, Trekking.
-
-2.5
-
-Modulgruppe «Wassersport»
-Aus den nachgenannten Wahlpflichtmodulen müssen 1,5 Kreditpunkte
-erworben werden: Kanufahren, Segeln, Windsurfen.
-
-2.6
-
-Modulgruppe «Schneesport»
-Aus den nachgenannten Wahlpflichtmodulen müssen 4,5 Kreditpunkte
-erworben werden: Skifahren, Skilanglauf, Snowboard.
-
-2.7
-
-Modulgruppe «Diverse Fächer»
-Aus den nachgenannten Wahlpflichtmodulen müssen 10,5 Kreditpunkte
-erworben werden: Geräteturnen, Kampfsport, Leichtathletik, Moderate
-Bewegungsformen, Schwimmen, Trampolinspringen, Wasserspringen.
-
-3
-
-Ausbildung in Berufsfeldern
-Aus den nachgenannten Wahlpflichtmodulen müssen 30 Kreditpunkte
-erworben werden:
-
-3.1
-
-Spezialisierung Sport und Bildung (Sport and Education): Grundlagen Sport
-und Bildung, Zweitfach Schule.
-
-3.2
-
-Spezialisierung Gesundheitsförderung (Sport and Health Promotion):
-Gesundheit/Adapted physical activity, Gesundheit/Fitness.
-
-3.3
-
-Spezialisierung Leistungssport (Competitive Sports): Wettkampfsport.
-
-3.4
-
-Spezialisierung Sportmanagement (Sports Management): Sport und Tourismus, Sportmanagement.
-
-10
-
-415.75
-
-Fachhochschulstudiengänge Sport
-
-Anhang 228
+Anhang 232
 (Art. 13 Abs. 1)
 
 Module für das Masterstudium
@@ -743,33 +689,35 @@ Wissenschaftliche Ausbildung/Spezialisierung Spitzensport
 
 1.1
 
-Modulgruppe «Wissenschaftliches Arbeiten»
-Aus den Pflichtmodulen Wissenschaftliches Arbeiten 1 und Wissenschaftliches Arbeiten 2 müssen 16 Kreditpunkte erworben werden.
+Modul «Wissenschaftliche Grundlagen»
+Das Modul ist obligatorisch und ergibt 13 Kreditpunkte.
 
 1.2
 
-Modulgruppe «Trainingswissenschaftliche Ausbildung»
-Aus den Pflichtmodulen Trainingswissenschaften 1 und Trainingswissenschaften 2 müssen 22 Kreditpunkte erworben werden.
+Modul «Trainingswissenschaften 1»
+Das Modul ist obligatorisch und ergibt 22 Kreditpunkte.
 
 1.3
 
-Modulgruppe «Sportmanagement»
-Aus den Pflichtmodulen Sportmanagement 1 und Sportmanagement 2 müssen 8 Kreditpunkte erworben werden.
+Modul «Sportmanagement 1»
+Das Modul ist obligatorisch und ergibt 8 Kreditpunkte.
 
 1.4
 
-Wahlpflichtmodule
-Eines der beiden Wahlpflichtmodule Trainingswissenschaften 3 oder Sportmanagement 3 muss belegt und bestanden werden. Dies ergibt 10 Kreditpunkte.
+Module «Trainingswissenschaften 2» und «Sportmanagement 2»
+Eines der beiden Wahlpflichtmodule muss belegt werden. Dieses ergibt
+10 Kreditpunkte.
 
 1.5
 
 Modul «Praktika»
-Das Modul Praktika ist obligatorisch und ergibt 4 Kreditpunkte.
 
 1.6
 
-Modul «Masterarbeit»
-Das Modul Masterarbeit ist obligatorisch und ergibt 30 Kreditpunkte.
+Modul «Master-Arbeit»
+
+Das Modul ist obligatorisch und ergibt 4 Kreditpunkte.
+Das Modul ist obligatorisch und ergibt 33 Kreditpunkte.
 
 2
 
@@ -788,17 +736,18 @@ Modul Zweitfach
 In einem für den Schulunterricht auf der Sekundarstufe I oder II geeigneten
 Zweitfach müssen an einer Hochschule mindestens 30 Kreditpunkte erworben werden.
 
-28
+32
 
-Fassung gemäss Ziff. II der V des VBS vom 5. Juli 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 4299).
+10
 
-11
+Fassung gemäss Ziff. II Abs. 2 der V des VBS vom 5. Juli 2007 (AS 2007 4299). Bereinigt gemäss Ziff. II der V des VBS vom 1. Sept. 2010, in Kraft seit 20. Sept. 2010
+(AS 2010 3869).
 
-415.75
+Fachhochschulstudiengänge Sport
+
 2.3
 
-Turnen und Sport
+415.75
 
 Modul «Praktika»
 Das Modul Praktika ist obligatorisch und ergibt 4 Kreditpunkte.
@@ -808,4 +757,10 @@ Das Modul Praktika ist obligatorisch und ergibt 4 Kreditpunkte.
 Modul «Masterarbeit»
 Das Modul Masterarbeit ist obligatorisch und ergibt 30 Kreditpunkte.
 
+11
+
+415.75
+
 12
+
+Turnen und Sport
