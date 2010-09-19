@@ -4,18 +4,19 @@ sr: "415.75"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/59"
 title: "Ordonnance du DDPS du 14 janvier 2005 sur les filières d'études bachelor et master en sport de la Haute école fédérale de sport"
 lang: "fr"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/59/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-59-20071201-fr-pdf-a.pdf"
+version: "2010-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/59/20100920/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-59-20100920-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du DDPS
 sur les filières d’études bachelor et master en sport
 de la Haute école fédérale de sport1
+du 14 janvier 2005 (Etat le 20
 
 415.75
 
-du 14 janvier 2005 (Etat le 1er décembre 2007)
+septembre 2010)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -33,6 +34,7 @@ Art. 1
 pratiques et méthodologiques nécessaires à l’exercice d’une profession relevant de
 l’enseignement du sport, de la promotion de la santé par le sport, du sport de performance ou du management du sport.
 2 La filière d’études master fait suite à la filière d’études bachelor; elle permet
+
 d’acquérir les connaissances scientifiques complémentaires nécessaires à l’exercice
 des professions dans le domaine du sport qui requièrent de telles connaissances.
 
@@ -46,7 +48,6 @@ Durée des études
 
 1 La filière d’études bachelor dure trois ans au moins et cinq ans au plus.
 2 Pour des cas fondés, notamment lorsque des étudiants souffrent de problèmes de
-
 santé, ont des engagements sociaux ou pratiquent un sport d’élite, la direction des
 filières d’études peut autoriser une prolongation des études jusqu’à six ans au maximum.
 
@@ -78,6 +79,7 @@ Admission dans la filière bachelor
 dans la filière bachelor est subordonnée à la réussite d’un test
 
 d’aptitude.
+
 2 Le test d’aptitude est organisé par la Haute école fédérale de sport de Macolin
 
 (HEFSM).5
@@ -111,17 +113,17 @@ jouir d’une bonne réputation (certificat de bonnes moeurs ou extrait du
 casier judiciaire).
 
 2 Les candidats ayant suivi une formation purement scolaire doivent non seulement
-
 remplir les conditions fixées à l’al. 1, mais pouvoir aussi justifier d’au moins une
 année d’expérience professionnelle réglementée.
+
 Art. 5
 
 Contenu du test d’aptitude
 
 1 Le test d’aptitude a pour but d’évaluer les capacités sportives des candidats.
 2 Sont jugées, lors du test d’aptitude, la condition physique ainsi que les habiletés
-
 techniques et motrices dans les domaines suivants:
+
 a.
 
 gymnastique aux agrès;
@@ -175,11 +177,13 @@ n’obtient pas moins de 4 points dans plus de trois domaines.
 5 Le candidat qui a échoué au test d’aptitude peut se représenter à une prochaine
 
 session. Il repasse le test dans son entier.
-Art. 6
+Art. 67
 
 Structure de la filière
 
-La filière bachelor comprend les domaines de formation suivants:
+1 La filière bachelor comprend des études de base et des études spécialisées.
+2 Elle se compose de modules et de cours dans les domaines de formation suivants:
+
 a.
 
 formation scientifique;
@@ -192,54 +196,55 @@ c.
 
 formation dans les options professionnelles.
 
-Art. 7
+Art. 78
 
-Modules, crédits et promotion
+Etudes de base
 
-1 Les domaines de formation sont constitués de modules obligatoires et de modules à
+1 Les études de base sont constituées d’un module obligatoire.
+2 Le module comporte des cours sur les thèmes suivants: sciences du sport, travail
 
-option obligatoires. Ceux-ci sont définis dans l’annexe 1, avec le nombre de crédits
-ECTS correspondants.
-2 Les étudiants sont évalués dans chaque module. L’appréciation prend la forme
+scientifique, compétences transversales, pratique du sport (formation pratique et
+méthodologique) et bases de l’entraînement.
+3 Il permet d’obtenir un total de 60 crédits.
 
-d’une note ou de la mention «suffisant» ou «insuffisant».
-3 Les prestations peuvent être notées de 1 à 6, 6 étant la note la plus élevée, 1 la plus
-
-basse. Les notes en dessous de 4 sanctionnent des prestations jugées insuffisantes.
-4 Les modules achevés avec une note suffisante ou la mention «suffisant» sont
-
-réputés réussis. Les étudiants obtiennent le nombre de crédits correspondants.
-5 Les étudiants ayant totalisé un minimum de 30 crédits au cours de l’année universi-
-
-taire sont autorisés à passer dans l’année supérieure.7
-6 Les modules non réussis peuvent être répétés une fois. La répétition doit se faire
-
-dans l’année qui suit l’échec sinon le module est réputé non réussi.8
 Art. 7a9
 
-Transfert depuis une autre haute école
+Etudes spécialisées
 
-L’OFSPO statue, en cas de transfert depuis une autre haute école, sur la prise en
-compte des prestations d’études fournies dans cette haute école.
-Art. 810
+1 Les études spécialisées font suite aux études de base.
+2 Les modules et cours qui composent les études spécialisées sont définis dans
 
-Fin des études
+l’annexe 1.
 
-La filière bachelor est achevée avec succès lorsque l’étudiant totalise 180 crédits et
-qu’il a réussi tous les modules obligatoires.
+3 Les modules des études spécialisées permettent d’obtenir un total de 120 crédits.
+
+Art. 7b10
+
+Appréciation des prestations et promotion
+
+1 Les étudiants sont évalués dans chaque cours. L’appréciation prend la forme d’une
+
+note ou de la mention «suffisant» ou «insuffisant».
+
+2 Les prestations peuvent être notées de 1 à 6, la note la plus élevée étant 6 et la plus
+
+basse 1. Les notes inférieures à 4 sanctionnent les prestations jugées insuffisantes.
+
 7
 8
 9
+
 10
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
-Introduit par le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
+Nouvelle teneur selon le ch. I de l'O du DDPS du 1er sept. 2010, en vigueur depuis le
+20 sept. 2010 (RO 2010 3869).
+Nouvelle teneur selon le ch. I de l'O du DDPS du 1er sept. 2010, en vigueur depuis le
+20 sept. 2010 (RO 2010 3869).
+Introduit par le ch. I de l’O du DDPS du 5 juillet 2007 (RO 2007 4299). Nouvelle teneur
+selon le ch. I de l'O du DDPS du 1er sept. 2010, en vigueur depuis le 20 sept. 2010
+(RO 2010 3869).
+Introduit par le ch. I de l'O du DDPS du 1er sept. 2010, en vigueur depuis le 20 sept. 2010
+(RO 2010 3869).
 
 3
 
@@ -247,6 +252,26 @@ Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur de
 
 Gymnastique et sport
 
+3 Les modules sont réussis si la moyenne des notes pondérées des cours atteint au
+
+minimum 4,00. La pondération s’effectue en fonction des crédits attribués aux cours.
+Les étudiants obtiennent pour chaque module réussi le nombre de crédits correspondant.
+
+4 Les cours non réussis peuvent être répétés une fois. Si le cours non réussi n’est pas
+
+répété dans l’année qui suit l’échec, le module est considéré comme non réussi.
+Art. 7c11
+
+Transfert depuis une autre haute école
+
+L’OFSPO statue, en cas de transfert depuis une autre haute école, sur la prise en
+compte des prestations d’études fournies dans cette haute école.
+Art. 812
+
+Fin des études
+
+La filière bachelor est achevée avec succès lorsque l’étudiant totalise 180 crédits et
+qu’il a réussi tous les modules obligatoires.
 Art. 9
 
 Diplôme et certificat pour les prestations réalisées
@@ -254,6 +279,7 @@ Diplôme et certificat pour les prestations réalisées
 1 Lorsque la filière bachelor est achevée avec succès, le lauréat obtient un diplôme et
 
 un certificat indiquant les prestations réalisées.
+
 2 Le candidat qui ne remplit pas les conditions d’obtention du diplôme n’obtient que
 
 le certificat.
@@ -280,12 +306,29 @@ d’un «Bachelor of Science» dans le domaine du sport; ou
 b.
 
 d’une formation de niveau haute école équivalente et d’une expérience de
-plusieurs années dans le sport d’élite.11
+plusieurs années dans le sport d’élite.13
 
 2 Si la filière master intègre une spécialisation pour laquelle le candidat n’a pas
 
 acquis les bases nécessaires dans la filière bachelor, l’admission peut être subordonnée à l’obtention a posteriori des modules nécessaires.
-Art. 1212
+11
+12
+13
+
+4
+
+Introduit par le ch. I de l'O du DDPS du 1er sept. 2010, en vigueur depuis le 20 sept. 2010
+(RO 2010 3869).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 4299).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 4299).
+
+Filières d’études bachelor et master en sport de la Haute école fédérale de sport
+
+Art. 1214
+
+415.75
 
 Structure de la filière
 
@@ -300,36 +343,20 @@ b.
 
 sport et éducation.
 
-Art. 13
+Art. 1315
 
-Modules, crédits et promotion
+Modules
 
-1 Les domaines de formation sont constitués de modules obligatoires et de modules à
+Les domaines de formation sont constitués de modules obligatoires et de modules à
+option obligatoires. Ces modules et le nombre de crédits qu’ils permettent d’obtenir
+sont définis dans l’annexe 2.
+Art. 13a16
 
-option obligatoires. Ceux-ci sont définis dans l’annexe 2, avec le nombre de crédits
-ECTS correspondants.
-2 L’art. 7, al. 2 à 4 et 6, s’applique par analogie. La prise en compte des prestations
+Appréciation des prestations et promotion
 
-d’études est régie par l’art. 7a.13
-
-11
-12
-13
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
-
-Filières d’études bachelor et master en sport de la Haute école fédérale de sport
-
-Art. 1414
-
-415.75
+L’art. 7b s’applique par analogie. La prise en compte des prestations d’études est
+régie par l’art. 7c.
+Art. 1417
 
 Fin des études
 
@@ -342,6 +369,7 @@ Diplôme et certificat pour les prestations réalisées
 1 Lorsque la filière master est achevée avec succès, le lauréat obtient un diplôme et
 
 un certificat indiquant les prestations réalisées.
+
 2 Le candidat qui ne remplit pas les conditions d’obtention du diplôme n’obtient que
 
 le certificat.
@@ -350,15 +378,39 @@ Section 4
 
 Sportifs d’élite
 
-Art. 1615
+Art. 1618
 1 L’OFSPO peut, au cas par cas, admettre dans la filière bachelor des sportifs d’élite
 
 reconnus, sur la base d’un test d’aptitude ad hoc.
+
+14
+15
+16
+17
+18
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 4299).
+Nouvelle teneur selon le ch. I de l'O du DDPS du 1er sept. 2010, en vigueur depuis le
+20 sept. 2010 (RO 2010 3869).
+Introduit par le ch. I de l'O du DDPS du 1er sept. 2010, en vigueur depuis le 20 sept. 2010
+(RO 2010 3869).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 4299).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 4299).
+
+5
+
+415.75
+
+Gymnastique et sport
+
 2 Il peut prolonger la filière bachelor jusqu’à six ans au maximum et la filière master
 
 jusqu’à quatre ans au maximum.
-3 Il peut dispenser les sportifs d’élite de certains modules déjà compris dans leur
 
+3 Il peut dispenser les sportifs d’élite de certains modules déjà compris dans leur
 formation spécifique.
 4 La formation est établie selon un plan d’études personnel, élaboré et revu chaque
 
@@ -368,16 +420,11 @@ Section 5
 
 Organisation
 
-Art. 1716
+Art. 1719
 
 Direction des filières d’études
 
 La direction des filières d’études a pour tâches:
-
-14
-15
-16
-
 a.
 
 d’élaborer et d’adapter les règlements applicables aux études et à l’organisation des études;
@@ -395,30 +442,18 @@ d.
 de vérifier que les conditions d’admission au test d’aptitude pour la filière
 bachelor sont remplies.
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
-
-5
-
-415.75
-
-Gymnastique et sport
-
-Art. 1817
+Art. 1820
 
 Commission d’examen
 
 1 La HEFSM nomme une commission d’examen. Celle-ci est composée de trois
 
 membres au moins.
+
 2 La commission d’examen prépare la décision concernant l’admission aux études et
 
 les promotions.
-Art. 1918
+Art. 1921
 
 Conférence d’examen
 
@@ -426,6 +461,12 @@ Conférence d’examen
 
 sanctionnant les études de bachelor et de master.
 2 Elle se compose:
+
+19
+20
+21
+
+6
 
 a.
 
@@ -439,7 +480,18 @@ c.
 
 des experts qui assistent aux examens.
 
-Art. 2019
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 4299).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 4299).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 4299).
+
+Filières d’études bachelor et master en sport de la Haute école fédérale de sport
+
+Art. 2022
+
+415.75
 
 Etablissement des diplômes
 
@@ -455,13 +507,6 @@ Art. 21
 Faute disciplinaire
 
 Les étudiants peuvent être poursuivis pour faute disciplinaire lorsqu’ils:
-
-17
-18
-19
-
-6
-
 a.
 
 entravent les organes ou les membres de l’institution dans l’exercice de leurs
@@ -479,18 +524,7 @@ d.
 
 agissent d’une façon malhonnête lors d’un travail ou d’un examen.
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
-
-Filières d’études bachelor et master en sport de la Haute école fédérale de sport
-
-Art. 2220
-
-415.75
+Art. 2223
 
 Mesures disciplinaires
 
@@ -520,10 +554,29 @@ Droit d’auteur et archivage
 
 1 Celui qui rédige un travail écrit est considéré comme son auteur ou co-auteur. Le
 
-droit d’auteur est protégé par la loi du 9 octobre 1992 sur le droit d’auteur21.
+droit d’auteur est protégé par la loi du 9 octobre 1992 sur le droit d’auteur24.
 2 Les travaux écrits peuvent être archivés par les unités d’organisation compétentes
+de la HEFSM.25
 
-de la HEFSM.22
+22
+23
+24
+25
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 4299).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 4299).
+RS 231.1
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 4299).
+
+7
+
+415.75
+
+Gymnastique et sport
+
 3 Les examens écrits et les rapports des examens oraux sont conservés pendant
 
 6 mois après ’la décision consignant les résultats, puis détruits. Des exceptions en
@@ -536,34 +589,13 @@ Les personnes qui ont obtenu le diplôme de maître ou maîtresse de sport EFSM 
 1999 peuvent demander que le titre de «maître de sport HES»/«maîtresse de sport
 HES» en vigueur leur soit décerné si elles justifient d’une pratique professionnelle
 de 5 ans au minimum ou de la fréquentation d’un cours postgrade de niveau universitaire.
-Art. 2523
+Art. 2526
 
 Emoluments
 
 Les émoluments concernant les études, les examens et les autres prestations sont
 fixés conformément à l’ordonnance du 8 novembre 2006 sur les émoluments du
-DDPS24.
-
-20
-21
-22
-23
-24
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
-RS 231.1
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
-Nouvelle teneur selon le ch. II de l’O du DDPS du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4787).
-RS 172.045.103
-
-7
-
-415.75
-
-Gymnastique et sport
+DDPS27.
 
 Section 8
 
@@ -573,195 +605,135 @@ Art. 26
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DDPS du 20 mai 1998 concernant les études de diplôme en sport25
+L’ordonnance du DDPS du 20 mai 1998 concernant les études de diplôme en sport28
 HES est abrogée.
 Art. 27
 
 Modification du droit en vigueur
 
 L’ordonnance du DDPS du 8 novembre 2001 sur les taxes et émoluments perçus par
-l’Office fédéral du sport26 est modifiée conformément à l’appendice.
+l’Office fédéral du sport29 est modifiée conformément à l’appendice.
 Art. 28
 
 Dispositions transitoires
 
-Le droit en vigueur est applicable aux personnes qui ont déjà commencé leurs études
-lors de l’entrée en vigueur de la présente ordonnance.
+1 Le droit en vigueur est applicable aux personnes qui ont déjà commencé leurs
+
+études lors de l’entrée en vigueur de la présente ordonnance.
+2 Le droit en vigueur est applicable aux personnes qui ont déjà commencé leurs
+études lors de l’entrée en vigueur de la modification du 1er septembre 2010. 30
+
 Art. 29
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 2005.
-
-25
 26
+27
+28
+29
+30
 
 8
 
+Nouvelle teneur selon le ch. II de l’O du DDPS du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4787).
+RS 172.045.103
 [RO 1998 1504, 2000 1551 ch. I et II, 2003 3675 ch. I et II]
 [RO 2001 3330, 2005 487. RO 2006 4787 ch. I 2]
-
-415.75
+Introduit par le ch. I de l'O du DDPS du 1er sept. 2010, en vigueur depuis le 20 sept. 2010
+(RO 2010 3869).
 
 Filières d’études bachelor et master en sport de la Haute école fédérale de sport
 
-Annexe 127
-(art. 7, al. 1)
+415.75
+Annexe 131
+(art. 7a, al. 2)
 
-Modules de la filière bachelor
+Modules et cours composant les études spécialisées
+de la filière bachelor
+A
+
+Modules et cours
+
 1
 
-Formation scientifique
+Module «Sciences du sport»
+Ce module comporte les cours suivants: apprentissage psychomoteur; théorie de l’entraînement; activité physique, sport et santé; psychologie du sport;
+médecine du sport; management du sport.
 
-1.1
+2
 
-Groupe de modules «Formation en sciences de l’éducation»
+Module «Travail scientifique»
+Ce module comporte les cours suivants: rédaction scientifique; statistiques;
+méthodologie; anglais; informatique.
 
-1.1.1
+3
 
-Les modules de ce groupe sont obligatoires et rapportent au moins 24 crédits.
+Module «Compétences transversales»
+Ce module comporte les cours suivants: économie d’entreprise; sport et
+environnement; engagements pratiques dans la formation.
 
-1.1.2
+4
 
-Ce groupe comporte notamment les modules suivants: bases anthropologiques, communication, didactique des médias, didactique du sport, formation
-des adultes, psychologie, sport et culture du mouvement, sport et société,
-théories et aspects des sciences de l’éducation.
+Module «Pratique du sport»
+Ce module comporte des cours sur les jeux sportifs, les sports de neige, les
+sports aquatiques, les sports de plein air, les sports individuels et les sports
+en salle.
 
-1.2
+5
 
-Groupe de modules «Formation en sciences du sport»
+Module «Domaines extrascolaires»
+Ce module comporte les cours suivants: sport de compétition; sport-santé;
+sport de loisirs; alimentation; analyse du mouvement; médias et communication; méthodes de monitorage; engagements pratiques dans le secteur
+extrascolaire.
 
-1.2.1
+6
 
-Les modules de ce groupe sont obligatoires et rapportent au moins 40 crédits.
+Module «Enseignement au degré secondaire II et domaines extrascolaires»
+Ce module comporte des cours sur les sciences de l’éducation, la didactique
+générale, la didactique spécialisée et les stages pratiques.
 
-1.2.2
+7
 
-Ce groupe comporte notamment les modules suivants: anatomie, apprentissage psychomoteur, bases de mathématiques et de sciences naturelles, bases
-mouvement-sport-santé, biologie du sport, éthique-dopage-abus, installations sportives, interactions dans le sport, médecine du sport, psychologie du
-sport, relaxation et alimentation, sport et environnement, théorie de l’entraînement, travaux scientifiques.
+31
 
-1.2.3
+Module «Travail de bachelor»
 
-Fait également partie de ce groupe le module obligatoire constitué par le
-travail de diplôme. Ce module rapporte 12 crédits supplémentaires.
-
-1.3
-
-Groupe de modules «Stages pratiques»
-
-1.3.1
-
-Les modules de ce groupe sont obligatoires et rapportent 8 crédits.
-
-1.3.2
-
-Ce groupe comporte notamment les modules suivants: stages fractionnés,
-stages compacts.
-
-1.4
-
-Groupe de modules «Formation générale»
-
-1.4.1
-
-Les modules de ce groupe sont obligatoires et rapportent au moins 18 crédits.
-
-1.4.2
-
-Ce groupe comporte notamment les modules suivants: bases d’anglais, bases
-de management du sport, informatique, structures du sport, technique de travail.
-
-27
-
-Nouvelle teneur selon le ch. II de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
+Nouvelle teneur selon le ch. II al. 1 de l’O du DDPS du 1er sept. 2010, en vigueur depuis
+le 20 sept. 2010 (RO 2010 3869).
 
 9
 
 415.75
 
+B
+
 Gymnastique et sport
 
-2
+Données définies dans le règlement d’études
 
-Formation pratique et méthodologique propre
-aux disciplines sportives
-
-2.1
-
-Groupe de modules «Sports collectifs»
-Parmi les modules à option obligatoires suivants, 9 crédits doivent être
-obtenus: basketball, football, handball, jeux de hockey, sports de glace, volleyball.
-
-2.2
-
-Groupe de modules «Jeux de renvoi»
-Parmi les modules à option obligatoires suivants, 4 crédits doivent être
-obtenus: badminton, tennis, tennis de table, squash.
-
-2.3
-
-Groupe de modules «Gymnastique, danse, musique et mouvement»
-Parmi les modules à option obligatoires suivants, 4 crédits doivent être
-obtenus: gymnastique et danse, musique et mouvement.
-
-2.4
-
-Groupe de modules «Sports de plein air et de montagne»
-Parmi les modules à option obligatoires suivants, 7 crédits doivent être
-obtenus: alpinisme, course d’orientation, escalade sportive, excursions à
-skis, trekking, VTT.
-
-2.5
-
-Groupe de modules «Sports nautiques»
-Parmi les modules à option obligatoires suivants, 1,5 crédit doit être obtenu:
-canoë-kayak, planche à voile, voile.
-
-2.6
-
-Groupe de modules «Sports de neige»
-Parmi les modules à option obligatoires suivants, 4,5 crédits doivent être
-obtenus: ski alpin, ski nordique, snowboard.
-
-2.7
-
-Groupe de modules «Disciplines diverses»
-Parmi les modules à option obligatoires suivants, 10,5 crédits doivent être
-obtenus: athlétisme, formes d’activité physique modérées, gymnastique aux
-agrès, natation, plongeon, sports de combat, trampoline.
-
-3
-
-Formation dans les options professionnelles
-Parmi les modules à option obligatoires suivants, 30 crédits doivent être
-obtenus:
-
-3.1
-
-Spécialisation «sport et éducation» (Sport and Education): bases, deuxième
-branche école.
-
-3.2
-
-Spécialisation «sport et promotion de la santé» (Sport and Health Promotion): santé/activités physiques adaptées, santé/fitness.
-
-3.3
-
-Spécialisation «sport de performance» (Competitive Sports): sport de compétition.
-
-3.4
-
-Spécialisation «management du sport» (Sports Management): sport et tourisme, management du sport.
+Le règlement d’études définit:
 
 10
+
+a.
+
+le nombre de crédits qui doivent être obtenus dans chacun des modules;
+
+b.
+
+le nombre de crédits qui peuvent être obtenus dans chacun des cours;
+
+c.
+
+les cours obligatoires pour chacun des modules.
 
 415.75
 
 Filières d’études bachelor et master en sport de la Haute école fédérale de sport
 
-Annexe 228
+Annexe 232
 (art. 13, al. 1)
 
 Modules de la filière master
@@ -771,37 +743,34 @@ Formation scientifique/Spécialisation «sport d’élite»
 
 1.1
 
-Groupe de modules «Travail scientifique»
-Parmi les modules obligatoires «Travail scientifique 1» et «Travail scientifique 2», 16 crédits doivent être obtenus.
+Module «Bases scientifiques»
 
 1.2
 
-Groupe de modules «Formation en sciences de l’entraînement»
-Parmi les modules obligatoires «Sciences de l’entraînement 1» et «Sciences
-de l’entraînement 2», 22 crédits doivent être obtenus.
+Module «Sciences de l’entraînement 1»
 
 1.3
 
-Groupe de modules «Management du sport»
-Parmi les modules obligatoires «Management du sport 1» et «Management
-du sport 2», 8 crédits doivent être obtenus.
+Module «Management du sport 1»
 
 1.4
 
-Modules à option obligatoires
-L’un des deux modules à option obligatoires, à savoir «Sciences de
-l’entraînement 3» ou «Management du sport 3», doit être suivi et réussi. Le
-module rapporte 10 crédits.
+Modules «Sciences de l’entraînement 2» et «Management du sport 2»
 
+Ce module est obligatoire et permet d’obtenir 13 crédits.
+Ce module est obligatoire et permet d’obtenir 22 crédits.
+Ce module est obligatoire et permet d’obtenir 8 crédits.
+L’un de ces deux modules à option obligatoires doit être suivi. Il permet
+d’obtenir 10 crédits.
 1.5
 
 Module «Stages pratiques»
-Le module «Stages pratiques» est obligatoire et rapporte 4 crédits.
+Ce module est obligatoire et permet d’obtenir 4 crédits.
 
 1.6
 
 Module «Mémoire de master»
-Le module «Mémoire de master» est obligatoire et rapporte 30 crédits.
+Ce module est obligatoire et permet d’obtenir 33 crédits.
 
 2
 
@@ -819,24 +788,26 @@ Module «Deuxième branche»
 Dans une deuxième branche enseignable au degré secondaire I ou II,
 30 crédits au moins doivent être obtenus dans une haute école.
 
-28
-
-Nouvelle teneur selon le ch. II de l’O du DDPS du 5 juillet 2007, en vigueur depuis le
-1er déc. 2007 (RO 2007 4299).
-
-11
-
-415.75
 2.3
 
-Gymnastique et sport
-
 Module «Stages pratiques»
-Le module «Stages pratiques» est obligatoire et rapporte 4 crédits.
 
 2.4
 
 Module «Mémoire de master»
+
+Le module «Stages pratiques» est obligatoire et rapporte 4 crédits.
 Le module «Mémoire de master» est obligatoire et rapporte 30 crédits.
+32
+
+Nouvelle teneur selon le ch. II de l’O du DDPS du 5 juillet 2007 (RO 2007 4299). Mise à
+jour selon le ch. II al. 2 de l’O du DDPS du 1er sept. 2010, en vigueur depuis le
+20 sept. 2010 (RO 2010 3869).
+
+11
+
+415.75
 
 12
+
+Gymnastique et sport

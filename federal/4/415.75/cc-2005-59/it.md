@@ -4,8 +4,8 @@ sr: "415.75"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/59"
 title: "Ordinanza del DDPS del 14 gennaio 2005 sui cicli di studi di bachelor e di master presso la Scuola universitaria federale dello sport"
 lang: "it"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/59/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-59-20071201-it-pdf-a.pdf"
+version: "2010-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/59/20100920/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-59-20100920-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ presso la Scuola universitaria federale dello sport1
 
 415.75
 
-del 14 gennaio 2005 (Stato 1° dicembre 2007)
+del 14 gennaio 2005 (Stato 20 settembre 2010)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport,
@@ -26,11 +26,10 @@ ordina:
 Sezione 1: Obiettivi dei cicli di studi di bachelor e di master3
 Art. 1
 1 Il ciclo di studi di bachelor consente di acquisire le conoscenze e le capacità pratiche
-
-e metodologiche necessarie all’esercizio di una professione nei settori dell’insegnamento dello sport, della promozione della salute per mezzo dello sport, dello sport
-di competizione e del management dello sport.
+e metodologiche necessarie all’esercizio di una professione nei settori
+dell’insegnamento dello sport, della promozione della salute per mezzo dello sport,
+dello sport di competizione e del management dello sport.
 2 Il ciclo di studi di master sussegue il ciclo di studi di bachelor; esso consente di
-
 acquisire le conoscenze scientifiche supplementari necessarie per l’esercizio di
 determinate attività professionali nel campo dello sport.
 
@@ -71,9 +70,11 @@ Ammissione al corso di bachelor
 1 L’ammissione al corso di bachelor avviene sulla base di una valutazione delle
 
 attitudini.
+
 2 La valutazione delle attitudini è eseguita dalla Scuola universitaria federale dello
 
 sport (SUFSM).5
+
 Art. 4
 
 Ammissione alla valutazione delle attitudini
@@ -114,6 +115,7 @@ Contenuto della valutazione delle attitudini
 1 La valutazione delle attitudini ha lo scopo di giudicare le capacità sportive dei
 
 candidati.
+
 2 Sono valutate la condizione fisica, le capacità di coordinamento e le capacità tec-
 
 niche nelle seguenti discipline:
@@ -172,11 +174,13 @@ non più di tre discipline sono state valutate con meno di 4 punti.
 5 Il candidato che non ha superato la valutazione delle attitudini può ripresentarsi una
 
 sola volta. In tale occasione sono ripetute tutte le discipline.
-Art. 6
+Art. 67
 
 Struttura degli studi
 
-Il corso di bachelor comprende i campi di studio seguenti:
+1 Il corso di bachelor è suddiviso in studi di base e in studi specialistici.
+2 Esso comprende diversi moduli e corsi nei seguenti campi di studio:
+
 a.
 
 formazione scientifica;
@@ -189,48 +193,52 @@ c.
 
 formazione nelle opzioni professionali.
 
-Art. 7
+Art. 78
 
-Moduli, punti di credito e promozione
+Studi di base
 
-1 I campi di studio si compongono di moduli obbligatori e di moduli obbligatori a
+1 Gli studi di base consistono in un modulo obbligatorio.
+2 Il modulo comprende corsi in diverse materie quali scienze dello sport, metodologia
 
-scelta. Tali moduli, unitamente ai corrispondenti punti di credito, sono stabiliti
-nell’allegato 1.
-2 Gli studenti sono valutati in ogni modulo. La valutazione è espressa mediante note
+del lavoro scientifico, competenze trasversali, pratica sportiva (formazione pratica e
+metodologica) e basi della teoria dell’allenamento.
+
+3 Per il modulo sono attribuiti 60 punti di credito.
+
+Art. 7a9
+
+Studi specialistici
+
+1 Gli studi specialistici si innestano sugli studi di base.
+2 I moduli e i corsi degli studi specialistici sono stabiliti nell’allegato 1.
+3 Per i moduli degli studi specialistici sono attribuiti in totale 120 punti di credito.
+
+Art. 7b10
+
+Valutazione delle prestazioni e promozione
+
+1 Gli studenti sono valutati in ogni corso. La valutazione è espressa mediante note
 
 oppure con le qualificazioni «sufficiente» o «insufficiente».
-3 Le prestazioni possono essere valutate con note da 1 a 6; la nota 6 è la migliore, la
+
+2 Le prestazioni possono essere valutate con note da 1 a 6; la nota 6 è la migliore, la
 
 nota 1 è la peggiore. Le prestazioni insufficienti sono valutate con una nota inferiore a
 4.
-4 I moduli conclusi con una nota sufficiente o con la qualificazione «sufficiente» sono
-
-considerati superati. Gli studenti ottengono il numero di punti di credito stabiliti.
-5 Gli studenti che ottengono almeno 30 punti di credito in un anno di studi sono
-
-ammessi all’anno di studi successivo.7
-6 I moduli non superati possono essere ripetuti una sola volta. La ripetizione deve
-
-avvenire entro un anno dal momento in cui il modulo non è stato superato, altrimenti
-lo stesso è considerato non superato.8
-Art. 7a9
-
-Passaggio da altre scuole universitarie
-
-In caso di passaggio da altre scuole universitarie, l’UFSPO decide come calcolare le
-prestazioni di studio fornite altrove.
 
 7
 8
 9
+10
 
-Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
-(RU 2007 4299).
-Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
-(RU 2007 4299).
-Introdotto dal n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
-(RU 2007 4299).
+Nuovo testo giusta il n. I dell'O del DDPS del 1° set. 2010, in vigore dal 20 set. 2010
+(RU 2010 3869).
+Nuovo testo giusta il n. I dell'O del DDPS del 1° set. 2010, in vigore dal 20 set. 2010
+(RU 2010 3869).
+Introdotto dal n. I dell’O del DDPS del 5 lug. 2007 (RU 2007 4299). Nuovo testo giusta
+il n. I dell'O del DDPS del 1° set. 2010, in vigore dal 20 set. 2010 (RU 2010 3869).
+Introdotto dal n. I dell'O del DDPS del 1° set. 2010, in vigore dal 20 set. 2010
+(RU 2010 3869).
 
 3
 
@@ -238,7 +246,21 @@ Introdotto dal n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 20
 
 Ginnastica e sport
 
-Art. 810
+3 I moduli sono superati se la media delle note ponderate dei corsi è di almeno 4,00.
+
+La ponderazione si effettua in funzione dei punti di credito attribuiti ai corsi. Per i
+moduli superati gli studenti ottengono il numero di punti di credito stabiliti.
+
+4 I corsi non superati possono essere ripetuti una sola volta. Se il corso non superato
+non viene ripetuto entro un anno, il modulo è considerato non superato.
+
+Art. 7c11
+
+Passaggio da altre scuole universitarie
+
+In caso di passaggio da altre scuole universitarie, l’UFSPO decide come calcolare le
+prestazioni di studio fornite altrove.
+Art. 812
 
 Conclusione degli studi
 
@@ -274,23 +296,35 @@ un «bachelor of science» nel campo dello sport; oppure
 b.
 
 una formazione equivalente a livello di scuola universitaria e un’esperienza
-pluriennale nello sport d’élite.11
+pluriennale nello sport d’élite.13
 
 2 Se il corso di master integra una specializzazione per la quale non sono state
 
 acquisite le basi nel corso di bachelor, l’ammissione può essere subordinata al superamento a posteriori dei pertinenti moduli.
-Art. 1212
+
+11
+12
+13
+
+4
+
+Introdotto dal n. I dell'O del DDPS del 1° set. 2010, in vigore dal 20 set. 2010
+(RU 2010 3869).
+Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
+(RU 2007 4299).
+Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
+(RU 2007 4299).
+
+Cicli di studi universitari professionali nel campo dello sport
+
+Art. 1214
+
+415.75
 
 Struttura degli studi
 
 1 Nel corso di master viene approfondita la formazione scientifica.
 2 Gli studenti scelgono una delle seguenti specializzazioni:
-
-10
-11
-12
-
-4
 
 a.
 
@@ -300,29 +334,19 @@ b.
 
 sport ed educazione.
 
-Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
-(RU 2007 4299).
-Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
-(RU 2007 4299).
-Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
-(RU 2007 4299).
+Art. 1315
 
-Cicli di studi universitari professionali nel campo dello sport
+Moduli
 
-Art. 13
+I campi di studio si compongono di moduli obbligatori e di moduli obbligatori a
+scelta. Tali moduli e i corrispondenti punti di credito sono stabiliti nell’allegato 2.
+Art. 13a16
 
-415.75
+Valutazione delle prestazioni e promozione
 
-Moduli, punti di credito e promozione
-
-1 I campi di studio si compongono di moduli obbligatori e di moduli obbligatori a
-
-scelta. Tali moduli, unitamente ai corrispondenti punti di credito, sono stabiliti
-nell’allegato 2.
-2 L’articolo 7 capoversi 2–4 e 6 è applicabile per analogia. Per il calcolo di prestazioni
-
-di studio si applica l’articolo 7a.13
-Art. 1414
+L’articolo 7b è applicabile per analogia. Per il calcolo di prestazioni di studio si
+applica l’articolo 7c.
+Art. 1417
 
 Conclusione degli studi
 
@@ -340,27 +364,24 @@ attestato con i risultati conseguiti.
 ricevono soltanto un attestato con i risultati conseguiti.
 
 Sezione 4: Sportivi d’élite
-Art. 1615
+Art. 1618
 1 In singoli casi l’UFSPO può ammettere al corso di bachelor sportivi d’élite rico-
 
 nosciuti sulla base di una valutazione delle attitudini che tenga conto della situazione
 particolare.
-2 Può prorogare la durata del corso di bachelor fino a sei anni al massimo e del corso
 
-di master fino a quattro anni al massimo.
-3 Può dispensare gli sportivi d’élite da alcuni moduli già compresi nella formazione
-
-atletica.
-4 La formazione si fonda su uno speciale programma di studi elaborato dagli sportivi
-
-d’élite in collaborazione con l’assistente competente e adeguato annualmente.
-
-13
 14
 15
+16
+17
+18
 
 Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
 (RU 2007 4299).
+Nuovo testo giusta il n. I dell'O del DDPS del 1° set. 2010, in vigore dal 20 set. 2010
+(RU 2010 3869).
+Introdotto dal n. I dell'O del DDPS del 1° set. 2010, in vigore dal 20 set. 2010
+(RU 2010 3869).
 Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
 (RU 2007 4299).
 Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
@@ -372,8 +393,20 @@ Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° 
 
 Ginnastica e sport
 
+2 Può prorogare la durata del corso di bachelor fino a sei anni al massimo e del corso
+
+di master fino a quattro anni al massimo.
+
+3 Può dispensare gli sportivi d’élite da alcuni moduli già compresi nella formazione
+
+atletica.
+
+4 La formazione si fonda su uno speciale programma di studi elaborato dagli sportivi
+
+d’élite in collaborazione con l’assistente competente e adeguato annualmente.
+
 Sezione 5: Organizzazione
-Art. 1716
+Art. 1719
 
 Direzione dei cicli di studi
 
@@ -395,7 +428,7 @@ d.
 verifica che siano date le premesse per l’ammissione alla valutazione delle
 attitudini in vista del corso di bachelor.
 
-Art. 1817
+Art. 1820
 
 Commissione d’esame
 
@@ -405,7 +438,7 @@ almeno tre membri.
 2 La commissione d’esame prepara la decisione concernente l’ammissione agli studi e
 
 le promozioni.
-Art. 1918
+Art. 1921
 
 Conferenza d’esame
 
@@ -415,6 +448,12 @@ dei corsi di bachelor e dei corsi di master.
 2 La conferenza si compone:
 
 a.
+
+19
+20
+21
+
+6
 
 della direzione dei cicli di studi;
 
@@ -426,22 +465,6 @@ c.
 
 degli esperti che assistono agli esami.
 
-Art. 2019
-
-Consegna dei diplomi
-
-I diplomi sono rilasciati congiuntamente dalla SUFSM e dalla Scuola universitaria
-professionale di Berna.
-
-16
-17
-18
-19
-
-6
-
-Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
-(RU 2007 4299).
 Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
 (RU 2007 4299).
 Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
@@ -451,7 +474,14 @@ Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° 
 
 Cicli di studi universitari professionali nel campo dello sport
 
+Art. 2022
+
 415.75
+
+Consegna dei diplomi
+
+I diplomi sono rilasciati congiuntamente dalla SUFSM e dalla Scuola universitaria
+professionale di Berna.
 
 Sezione 6: Ordinamento disciplinare
 Art. 21
@@ -476,7 +506,7 @@ d.
 
 agiscono in modo disonesto nei lavori di studio o durante gli esami.
 
-Art. 2220
+Art. 2223
 
 Misure disciplinari
 
@@ -504,19 +534,18 @@ Diritti d’autore e archiviazione
 
 1 Chi redige un lavoro di studio scritto ne è considerato l’autore o il coautore. La
 
-protezione del diritto d’autore si fonda sulla legge del 9 ottobre 199221 sul diritto
+protezione del diritto d’autore si fonda sulla legge del 9 ottobre 199224 sul diritto
 d’autore.
 2 I lavori di studio scritti possono essere archiviati dalle competenti unità organizza-
 
-tive della SUFSM.22
-3 Gli elaborati degli esami scritti e i verbali degli esami orali sono conservati per
-
-6 mesi dalla data di delibera dei risultati e in seguito distrutti. Sono fatte salve eccezioni per i procedimenti pendenti.
-
-20
-21
+tive della SUFSM.25
 22
+23
+24
+25
 
+Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
+(RU 2007 4299).
 Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
 (RU 2007 4299).
 RS 231.1
@@ -526,9 +555,13 @@ Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2007, in vigore dal 1° 
 7
 
 415.75
-Art. 24
 
 Ginnastica e sport
+
+3 Gli elaborati degli esami scritti e i verbali degli esami orali sono conservati per
+
+6 mesi dalla data di delibera dei risultati e in seguito distrutti. Sono fatte salve eccezioni per i procedimenti pendenti.
+Art. 24
 
 Titolo «Maestro di sport SUP»
 
@@ -536,41 +569,47 @@ Le persone che hanno ottenuto il diploma di maestro di sport SFSM nel 1999 posso
 domandare la concessione del titolo di «Maestro di sport SUP», sempre che siano in
 grado di dimostrare di avere frequentato un corso postdiploma di livello universitario
 o di possedere un’esperienza professionale di almeno cinque anni in ambito sportivo.
-Art. 2523
+Art. 2526
 
 Tasse ed emolumenti
 
 Le tasse e gli emolumenti per gli studi, gli esami o altre prestazioni si fondano
-sull’ordinanza dell’8 novembre 200624 sugli emolumenti del DDPS.
+sull’ordinanza dell’8 novembre 200627 sugli emolumenti del DDPS.
 
 Sezione 8: Disposizioni finali
 Art. 26
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DDPS del 20 maggio 199825 sugli studi universitari professionali di
+L’ordinanza del DDPS del 20 maggio 199828 sugli studi universitari professionali di
 diploma nel campo dello sport è abrogata.
 Art. 27
 
 Modifica del diritto vigente
 
-L’ordinanza del DDPS dell’8 novembre 200126 sugli emolumenti dell’Ufficio federale dello sport è modificata secondo la versione qui annessa.
+L’ordinanza del DDPS dell’8 novembre 200129 sugli emolumenti dell’Ufficio federale dello sport è modificata secondo la versione qui annessa.
 Art. 28
 
 Disposizioni transitorie
 
-Il diritto previgente è applicabile alle persone che hanno già iniziato i loro studi al
+1 Il diritto previgente è applicabile alle persone che hanno già iniziato i loro studi al
+
 momento dell’entrata in vigore della presente ordinanza.
+
+2 Alle persone che al momento dell’entrata in vigore della modifica del 1° settembre
+
+2010 hanno già iniziato i loro studi si applica il diritto anteriore. 30
 Art. 29
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2005.
 
-23
-24
-25
 26
+27
+28
+29
+30
 
 8
 
@@ -579,86 +618,84 @@ Nuovo testo giusta il n. I dell’O del DDPS del 20 nov. 2006, in vigore dal 1°
 RS 172.045.103
 [RU 1998 1504, 2000 1551, 2003 3675]
 [RU 2001 3330. RU 2006 4787 n. I 1]
+Introdotto dal n. I dell'O del DDPS del 1° set. 2010, in vigore dal 20 set. 2010
+(RU 2010 3869).
+
+415.75
 
 Cicli di studi universitari professionali nel campo dello sport
 
-415.75
-Allegato 127
-(art. 7 cpv. 1)
+Allegato 131
+(art. 7 cpv. 2)
 
-Moduli del corso di bachelor
+Moduli e corsi degli studi specialistici del corso di bachelor
+A
+
+Moduli e corsi
+
 1
 
-Formazione scientifica
+Modulo «Scienze dello sport»
+Il modulo comprende i seguenti corsi: teoria del movimento; teoria
+dell’allenamento; movimento, sport e salute; psicologia dello sport; medicina
+dello sport; management dello sport.
 
-1.1
+2
 
-Gruppo di moduli «Formazione in scienze dell’educazione».
+Modulo «Metodologia del lavoro scientifico»
+Il modulo comprende i seguenti corsi: redazione scientifica; statistica; principi metodologici; inglese; informatica.
 
-1.1.1
+3
 
-I moduli di questo gruppo sono obbligatori e danno diritto ad almeno 24 punti
-di credito.
+Modulo «Competenze trasversali»
+Il modulo comprende i seguenti corsi: economia aziendale; sport e ambiente;
+impieghi pratici nel campo della formazione.
 
-1.1.2
+4
 
-Questo gruppo comprende segnatamente i moduli seguenti: basi di antropologia, formazione degli adulti, teorie e aspetti delle scienze dell’educazione,
-comunicazione, didattica dei media, psicologia, didattica dello sport, sport e
-società, sport e cultura del movimento.
+Modulo «Pratica sportiva»
+Il modulo comprende corsi su giochi sportivi, sport sulla neve, sport acquatici,
+sport all’aperto, sport individuali e sport indoor.
 
-1.2
+5
 
-Gruppo di moduli «Formazione in scienze dello sport»
+Modulo «Ambiti extrascolastici»
+Il modulo comprende i seguenti corsi: sport di competizione; sport per la
+salute; sport nel tempo libero; alimentazione; analisi del movimento; media e
+comunicazione; metodi di monitoraggio; stage pratici in ambito extrascolastico.
 
-1.2.1
+6
 
-I moduli di questo gruppo sono obbligatori e danno diritto ad almeno 40 punti
-di credito.
+Modulo «Abilitazione all’insegnamento a livello medio superiore II e ambiti
+extrascolastici».
+Il modulo comprende corsi in scienze dell’educazione, didattica generale,
+didattica specializzata, stage pratici d’insegnamento.
 
-1.2.2
+7
 
-Questo gruppo comprende segnatamente i moduli seguenti: anatomia,
-apprendimento psicomotorio, basi di movimento-sport-salute, distensione e
-alimentazione, etica-doping-abuso, interazione in ambito sportivo, basi di
-matematica e di scienze naturali, psicologia dello sport, impianti sportivi,
-biologia dello sport, medicina dello sport, sport e ambiente, teoria dell’allenamento, metodologia del lavoro scientifico.
+Modulo «Tesi di bachelor».
 
-1.2.3
+B
 
-È parte integrante di questo gruppo anche il modulo obbligatorio «Lavoro
-finale». Tale modulo dà diritto ad ulteriori 12 punti di credito.
+Elementi definiti nel regolamento degli studi
 
-1.3
+Il regolamento degli studi stabilisce:
+a.
 
-Gruppo di moduli «Stage pratici»
+31
 
-1.3.1
+il numero di punti di credito che devono essere raggiunti per ciascun modulo;
 
-I moduli di questo gruppo sono obbligatori e danno diritto a 8 punti di credito.
+b.
 
-1.3.2
+il numero di punti di credito che possono essere raggiunti nei singoli corsi;
 
-Questo gruppo comprende segnatamente i moduli seguenti: stage pratici
-frazionati, stage pratici compatti.
+c.
 
-1.4
+i corsi obbligatori in ciascun modulo.
 
-Gruppo di moduli «Formazione generale»
-
-1.4.1
-
-I moduli di questo gruppo sono obbligatori e danno diritto ad almeno 18 punti
-di credito.
-
-1.4.2
-
-Questo gruppo comprende segnatamente i moduli seguenti: tecnica di lavoro,
-basi di inglese, informatica, basi di management dello sport, strutture sportive.
-
-27
-
-Nuovo testo giusta il n. II dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
-(RU 2007 4299).
+Nuovo testo giusta il n. II cpv. 1 dell'O del DDPS del 1° set. 2010, in vigore dal 20 set. 2010
+(RU 2010 3869).
 
 9
 
@@ -666,130 +703,45 @@ Nuovo testo giusta il n. II dell’O del DDPS del 5 lug. 2007, in vigore dal 1°
 
 Ginnastica e sport
 
-2
-
-Formazione pratica e metodologica in discipline sportive
-
-2.1
-
-Gruppo di moduli «Giochi di squadra».
-Tra i moduli obbligatori a scelta indicati qui di seguito devono essere ottenuti
-9 punti di credito: pallacanestro, sport su ghiaccio, calcio, pallamano, giochi
-di hockey, pallavolo.
-
-2.2
-
-Gruppo di moduli «Giochi di racchetta».
-Tra i moduli obbligatori a scelta indicati qui di seguito devono essere ottenuti
-4 punti di credito: badminton, squash, tennis da tavolo, tennis.
-
-2.3
-
-Gruppo di moduli «Ginnastica, danza, musica e movimento».
-Tra i moduli obbligatori a scelta indicati qui di seguito devono essere ottenuti
-4 punti di credito: ginnastica e danza, musica e movimento.
-
-2.4
-
-Gruppo di moduli «Sport sul terreno e sport alpini».
-Tra i moduli obbligatori a scelta indicati qui di seguito devono essere ottenuti
-7 punti di credito: alpinismo, mountainbike, corsa d’orientamento,
-sci-escursionismo, arrampicata sportiva, trekking.
-
-2.5
-
-Gruppo di moduli «Sport nautici».
-Tra i moduli obbligatori a scelta indicati qui di seguito devono essere ottenuti
-1,5 punti di credito: canottaggio, vela, windsurf.
-
-2.6
-
-Gruppo di moduli «Sport della neve».
-Tra i moduli obbligatori a scelta indicati qui di seguito devono essere ottenuti
-4,5 punti di credito: sci, sci di fondo, snowboard.
-
-2.7
-
-Gruppo di moduli «Diverse discipline».
-Tra i moduli obbligatori a scelta indicati qui di seguito devono essere ottenuti
-10,5 punti di credito: ginnastica agli attrezzi, sport di combattimento, atletica
-leggera, forme moderate di attività motoria, nuoto, salto dal trampolino, tuffi.
-
-3
-
-Formazione nelle opzioni professionali
-Tra i moduli obbligatori a scelta indicati qui di seguito devono essere ottenuti
-30 punti di credito:
-
-3.1
-
-Specializzazione «Sport ed educazione» (Sport and Education): basi di sport
-ed educazione, seconda materia «scuola».
-
-3.2
-
-Specializzazione «Promozione della salute» (Sport and Health Promotion):
-salute/adapted physical activity, salute/fitness.
-
-3.3
-
-Specializzazione «Sport di competizione» (Competitive Sports): sport di
-competizione.
-
-3.4
-
-Specializzazione «Management dello sport» (Sports Management): sport e
-turismo, management dello sport.
-
-10
-
-415.75
-
-Cicli di studi universitari professionali nel campo dello sport
-
-Allegato 228
-(art. 13 cpv. 1)
+Allegato 232
+(art. 13)
 
 Moduli del corso di master
 1
 
-Formazione scientifica/Specializzazione Sport d’élite
+Formazione scientifica/Specializzazione Sport d’elite
 
 1.1
 
-Gruppo di moduli «Lavori scientifici».
-Nei moduli obbligatori Lavori scientifici 1 e Lavori scientifici 2 devono
-essere ottenuti 16 punti di credito.
+Modulo «Basi scientifiche»
+Il modulo è obbligatorio e dà diritto a 13 punti di credito.
 
 1.2
 
-Gruppo di moduli «Formazione in scienze dell’allenamento».
-Nei moduli obbligatori Scienze dell’allenamento 1 e Scienze dell’allenamento
-2 devono essere ottenuti 22 punti di credito.
+Modulo «Scienze dell’allenamento 1»
+Il modulo è obbligatorio e dà diritto a 22 punti di credito.
 
 1.3
 
-Gruppo di moduli «Management dello sport».
-Nei moduli obbligatori Management dello sport 1 e Management dello sport 2
-devono essere ottenuti 8 punti di credito.
+Modulo «Management dello sport 1»
+Il modulo è obbligatorio e dà diritto a 8 punti di credito.
 
 1.4
 
-Moduli obbligatori a scelta.
-È necessario frequentare e superare uno dei due moduli obbligatori a scelta
-Scienze dell’allenamento 3 o Management dello sport 3. Ciò da diritto a
-10 punti di credito.
+Moduli «Scienze dell’allenamento 2» e «Management dello sport 2»
+È necessario frequentare uno dei due moduli. Il modulo scelto dà diritto a 10
+punti di credito.
 
 1.5
 
-Modulo «Stage pratici».
+Modulo «Stage pratici»
 
 1.6
 
-Modulo «Progetto di master».
+Modulo «Tesi di master»
 
-Il modulo Stage pratici è obbligatorio e dà diritto a 4 punti di credito.
-Il modulo Progetto di master è obbligatorio e dà diritto a 30 punti di credito.
+Il modulo è obbligatorio e dà diritto a 4 punti di credito.
+Il modulo è obbligatorio e dà diritto a 33 punti di credito.
 
 2
 
@@ -809,24 +761,20 @@ In una seconda materia adatta per i corsi a livello di insegnamento medio
 superiore I o II devono essere ottenuti presso una scuola universitaria almeno
 30 punti di credito.
 
-28
-
-Nuovo testo giusta il n. II dell’O del DDPS del 5 lug. 2007, in vigore dal 1° dic. 2007
-(RU 2007 4299).
-
-11
-
-415.75
 2.3
 
-Ginnastica e sport
-
 Modulo «Stage pratici»
-Il modulo Stage pratici è obbligatorio e dà diritto a 4 punti di credito.
 
 2.4
 
 Modulo «Progetto di master»
+
+Il modulo Stage pratici è obbligatorio e dà diritto a 4 punti di credito.
 Il modulo Progetto di master è obbligatorio e dà diritto 30 punti di credito.
 
-12
+32
+
+10
+
+Nuovo testo giusta il n. II dell’O del DDPS del 5 lug. 2007 (RU 2007 4299). Aggiornato dal
+n. II cpv. 2 dell'O del DDPS del 1° set. 2010, in vigore dal 20 set. 2010 (RU 2010 3869).
