@@ -4,8 +4,8 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Convenzione del 4 gennaio 1960 istitutiva dell'Associazione europea di libero scambio (AELS) (con allegati, Alto finale e Dichiarazioni)"
 lang: "it"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20100901-it-pdf-a.pdf"
+version: "2010-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20100920/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20100920-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 14 dicembre 20013
 Istrumenti di ratificazione depositati dalla Svizzera il 12 aprile 2002
 Entrata in vigore 1° giugno 2002
 
-(Stato 1° settembre 2010)
+(Stato 20 settembre 2010)
 
 La Repubblica d’Islanda,
 il Principato del Liechtenstein,
@@ -1175,9 +1175,9 @@ FF 1992 IV 481
 
 0.632.31
 
-Allegato H
-
 Ordinamento tariffale AELS
+
+Allegato H
 
 Procedura di notifica relativa ai progetti di regolamentazioni
 tecniche e di regole relative ai servizi della società dell’informazione
@@ -1262,8 +1262,8 @@ strumenti di ratifica.
 
 22
 
-Nuovo testo giusta il n. 1 della Dec. n. 2/2009 del Consiglio del 16 giu. 2009,
-in vigore dal 1° set. 2010 (RU 2010 4063).
+Nuovo testo giusta il n. 1 della Dec. n. 2/2009 del Consiglio del 16 giu. 2009, in vigore
+dal 1° set. 2010 (RU 2010 4063).
 
 0.632.31
 
@@ -2292,22 +2292,22 @@ Carni e frattaglie commestibili
 – diversi dalla carne di balena (ex 0208.90)
 Latte e derivati del latte; uova di volatili; miele naturale; prodotti
 commestibili di origine animale, non nominati né compresi altrove
-ex capitolo 4
 – diversi dai prodotti della voce 0403, con aggiunta di aromatizzanti frutta o
+ex capitolo 4
 cacao
 0504.
 Budella, vesciche e stomaci di animali, interi o in pezzi, diversi da quelli di
 pesci:
-– diversi dai prodotti seguenti: budella, vesciche e stomaci, commestibili,
 ex 0504
+– diversi dai prodotti seguenti: budella, vesciche e stomaci, commestibili,
 interi o in pezzi, di ovini, porcini o bovini
 0511.
 Prodotti di origine animale, non nominati né compresi altrove; animali morti
 dei capitoli 1 o 3, non atti all’alimentazione umana
 Capitolo 6 Piante vive e prodotti della floricoltura
 Capitolo 7 Ortaggi o legumi, piante, radici e tuberi mangerecci:
-– esclusi:
 ex capitolo 7
+– esclusi:
 (a) gli agli, freschi o refrigerati (0703.20) o gli agli essiccati, tritati o
 polverizzati ma non altrimenti preparati (ex 0712.90)
 (b) il mais dolce (Zea mays var. saccharata) (ex 0710.40 e ex 0711.90)
@@ -2332,8 +2332,8 @@ emulsionati, non mescolati né altrimenti preparati
 1506.
 Altri grassi e oli animali e loro frazioni, anche raffinati, ma non modificati
 chimicamente:
-– diversi dall’olio di piede di bue, per usi tecnici
 ex 1506
+– diversi dall’olio di piede di bue, per usi tecnici
 1507 a 1515 Grassi e oli vegetali e loro frazioni fisse, anche raffinati, ma non modificati
 chimicamente, esclusi:
 – gli oli estratti da residui di olive mediante prodotti chimici, per usi tecnici
@@ -2851,10 +2851,10 @@ ex 0407
 
 Uova di volatili, in guscio, fresche, conservate o
 cotte.
-– uova di gallina:
 0407. 00
-0407. 00 11 – – per l’incubazione
+– uova di gallina:
 272 %
+0407. 00 11 – – per l’incubazione
 0407. 00 19 – – altre
 12,59
 ex 0511
@@ -2862,12 +2862,12 @@ Prodotti di origine animale, non nominati né
 compresi altrove; animali morti dei capitoli 1 o 3,
 non atti all’alimentazione umana.
 – altri:
-0511. 99
 – – altri:
+0511. 99
 – – – sangue in polvere, non atto all’alimentazione
 umana:
-0511. 99 11 – – – – per l’alimentazione di animali
 3,53
+0511. 99 11 – – – – per l’alimentazione di animali
 0511. 99 21 – – – – altri:
 0,36
 0604
@@ -2879,17 +2879,17 @@ mazzi o per ornamento, freschi, essiccati, imbianchiti, tinti, impregnati o altr
 – altri:
 0604. 91
 – – freschi:
-0604. 91 10 – – – adianto e asparagi, dal 1° giugno
 67 %
+0604. 91 10 – – – adianto e asparagi, dal 1° giugno
 al 31 ottobre
 – – – altri:
-0604. 91 91 – – – – adianto e asparagi, dal 1° novembre
 0,12
+0604. 91 91 – – – – adianto e asparagi, dal 1° novembre
 al 31 maggio
 0604. 91 92 – – – – alberi di Natale
 0,12
-91 99 – – – – altri
 0,12
+91 99 – – – – altri
 99 00 – – altri
 3,9 %
 
@@ -2952,8 +2952,8 @@ ex 0705
 Lattughe (Lactuca sativa) e cicorie (Cichorium spp.),
 fresche o refrigerate.
 – lattughe:
-– – a cappuccio:
 ex 0705. 11
+– – a cappuccio:
 – – lattuga iceberg:
 0705. 11 30 – – – dal 1° dicembre al 28-29 febbraio
 esente
@@ -2961,10 +2961,10 @@ ex 0706
 Carote, navoni, barbabietole da insalata, scorzonera
 (salsefrica), sedani-rapa, ravanelli e simili radici
 commestibili, freschi o refrigerati.
-– carote e navoni:
 ex 0706. 10
-0706. 10 11 – – carote dal 1° maggio al 31 agosto
+– carote e navoni:
 2,61
+0706. 10 11 – – carote dal 1° maggio al 31 agosto
 0706. 10 21 – – carote dal 1° settembre al 30 aprile
 1,15
 ex 0707
@@ -2972,52 +2972,52 @@ Cetrioli e cetriolini, freschi o refrigerati.
 – cocomeri serpentini:
 0707. 00 20 – – dal 1° novembre al 30 novembre
 0,60
-esente
 0707. 00 30 – – dal 1° dicembre al 9 marzo
+esente
 ex 0709
 Altri ortaggi, freschi o refrigerati.
 – funghi e tartufi:
-– – funghi:
 0709. 51
-0709. 51 10 – – – funghi coltivati (champignos)
+– – funghi:
 0,30
+0709. 51 10 – – – funghi coltivati (champignos)
 ex 0804
 Datteri, fichi, ananassi, avocadi, guaiave, manghi
 e mangostani, freschi o secchi.
-ex 0804. 20
 – fichi:
+ex 0804. 20
 0804. 20 90 – – altri (diversi da quelli freschi)
 0,01
 ex 0809
 Albicocche, ciliegie, pesche (comprese le pesche
 noci), prugne e prugnole, fresche.
-– pesche, comprese le pesche noci:
 0809. 30
+– pesche, comprese le pesche noci:
 – – pesche:
-0809. 30.10 – – – dal 16 maggio al 15 agosto
 0,12
+0809. 30.10 – – – dal 16 maggio al 15 agosto
 0809. 30 20 – – – dal 16 agosto al 15 maggio
 0,24
 – – pesche noci:
-0809. 30 30 – – – dal 16 maggio al 15 agosto
 0,12
+0809. 30 30 – – – dal 16 maggio al 15 agosto
 0809. 30 90 – – – dal 16 agosto al 15 maggio
 0,24
 ex 8010
 Altre frutta, fresche.
-0810. 10
 – fragole:
+0810. 10
 0810. 10 11 – – dal 15 aprile all’8 giugno
 0,18
 – – dal 9 giugno al 31 ottobre:
-0810. 10 23 – – – dal 9 giugno al 30 giugno
 7,21
+0810. 10 23 – – – dal 9 giugno al 30 giugno
 0810. 10 24 – – – dal 1° luglio al 9 settembre
 7,21
 0810. 10 25 – – – dal 10 settembre al 31 ottobre
 1,92
-0810. 10 30 – – dal 1° novembre al 31 marzo
 0,36
+0810. 10 30 – – dal 1° novembre al 31 marzo
 0810. 10 40 – – dal 1° aprile al 14 aprile
 0,36
 0810. 50 00 – kiwi
@@ -3111,8 +3111,8 @@ Lolium perenne L.)
 14,81
 – altri:
 – – semi di ortaggi o legumi:
-– – – di cetrioli, cavolfiori, carote, cipolle,
 0,18
+– – – di cetrioli, cavolfiori, carote, cipolle,
 scalogni, porri, prezzemolo, indivia e lattuga
 – – – altri (diversi dai semi di cavoli)
 0,72
@@ -3140,8 +3140,8 @@ Altri grassi e oli animali e loro frazioni, anche
 raffinati, ma non modificati chimicamente.
 – altri (diversi da quelli per l’alimentazione
 di animali):
-– – grasso e olio di ossa e olio di piede di bue,
 0,05
+– – grasso e olio di ossa e olio di piede di bue,
 di animali della specie bovina
 – – altri:
 – – – frazioni solide
@@ -3519,12 +3519,12 @@ Cavalli, asini, muli e bardotti, vivi:
 n. cont. 1)
 – – altri:
 – – – da macello:
-90.–
 – – – – importati nei limiti del contingente
+90.–
 doganale (n. cont. 5)
 – – – altri:
-120.–
 – – – – importati nei limiti del contingente
+120.–
 doganale (n. cont. 1)
 Altri animali vivi:
 – altri:
@@ -3606,8 +3606,8 @@ favorita (NPF)
 0205.
 Carni di animali delle specie equina, asinina o
 mulesca, fresche, refrigerate o congelate:
-00 10 – importate nei limiti del contingente doganale
 20.–
+00 10 – importate nei limiti del contingente doganale
 n. cont. 5)
 0406.
 Formaggi e latticini, importati nei limiti del contin- 21.– a
@@ -3618,30 +3618,30 @@ pezzi diversi da quelli di pesci, freschi, refrigerati,
 congelati, salati o in salamoia, secchi o affumicati:
 – altri stomaci di animali delle voci 0101-0104;
 trippe:
-00 31 – – per l’alimentazione umana
 765.–
+00 31 – – per l’alimentazione umana
 00 39 – – altri
 –.50
-esente
 00 90 – altri
+esente
 0602.
 Altre piante vive (comprese le loro radici), talee e
 marze; bianco di funghi (micelio):
-6.80
 10 00 – talee senza radici e marze
+6.80
 – alberi, arbusti, arboscelli e cespugli, di specie
 di frutta o noci commestibili, anche innestati:
 – – piantimi (ottenuti da semi o da moltiplicazione
 vegetativa):
 – – – altri:
-6.80
 20 51 – – – – con radici nude
-20 59 – – – altri
+6.80
 5.20
+20 59 – – – altri
 – – altri:
 – – – con radici nude:
-20 79 – – – – altri
 22.–
+20 79 – – – – altri
 – – – altri:
 20 89 – – – – altri
 19.60
@@ -3652,13 +3652,13 @@ funghi (micelio):
 90 11 – – – piantimi di ortaggi e manti erbosi in rotoli 1.40
 90 12 – – – bianco di funghi (micelio)
 –.20
-90 19 – – – altri
 5.20
+90 19 – – – altri
 – – altri:
 90 91 – – – con radici nude
 22.–
-90 99 – – – altri
 19.60
+90 99 – – – altri
 0603.
 Fiori e boccioli di fiori, recisi, per mazzi o per
 ornamento, freschi, essiccati, imbianchiti, tinti,
@@ -3849,22 +3849,22 @@ favorita (NPF)
 10 40 – – – – dal 16 maggio al 29 maggio
 2.90
 – – – – dal 30 maggio al 15 maggio:
-10 41 – – – – – nei limiti del contingente doganale
 2.90
+10 41 – – – – – nei limiti del contingente doganale
 (n. cont. 15)
 – – – cipolle mangerecce con un diametro
 di 70 mm o più:
 10 50 – – – – dal 16 maggio al 29 maggio
 2.90
 – – – – dal 30 maggio al 15 maggio:
-10 51 – – – – – nei limiti del contingente doganale
 2.90
+10 51 – – – – – nei limiti del contingente doganale
 (n. cont. 15)
 – – – cipolle mangerecce, con diametro inferiore
 a 70 mm, varietà rossa e bianca, diverse
 da quelle delle voci 0703.1030/1039:
-2.90
 10 60 – – – – dal 16 maggio al 29 maggio
+2.90
 – – – – dal 30 maggio al 15 maggio:
 10 61 – – – – – nei limiti del contingente doganale
 2.90
@@ -3873,8 +3873,8 @@ da quelle delle voci 0703.1030/1039:
 10 70 – – – – dal 16 maggio al 29 maggio
 2.90
 – – – – dal 30 maggio al 15 maggio:
-10 71 – – – – – nei limiti del contingente doganale
 2.90
+10 71 – – – – – nei limiti del contingente doganale
 (n. cont. 15)
 10 80 – – – scalogni
 2.90
@@ -3890,8 +3890,8 @@ fresche o refrigerate:
 11 20 – – – – dal 1° gennaio alla fine di febbraio
 7.–
 – – – altri:
-11 91 – – – – dall’11 dicembre alla fine di febbraio
 10.–
+11 91 – – – – dall’11 dicembre alla fine di febbraio
 0707.
 Cetrioli e cetriolini, freschi o refrigerati:
 – cetrioli:
@@ -3899,17 +3899,17 @@ Cetrioli e cetriolini, freschi o refrigerati:
 00 10 – – – dal 21 ottobre al 14 aprile
 10.–
 – – cetrioli nostrani o cetrioli–slicer:
-00 20 – – – dal 21 ottobre al 14 aprile
 10.–
+00 20 – – – dal 21 ottobre al 14 aprile
 – – cetrioli per conserva, di una lunghezza
 superiore a 6 cm ma non eccedente 12 cm:
-00 30 – – – dal 21 ottobre al 14 aprile
 10.–
+00 30 – – – dal 21 ottobre al 14 aprile
 0709.
 Altri ortaggi, freschi o refrigerati:
 – – peperoni:
-60 11 – – – dal 1° novembre al 31 marzo
 6.–
+60 11 – – – dal 1° novembre al 31 marzo
 0711.
 Ortaggi o legumi temporaneamente conservati
 (p. es., con anidride solforosa o in acqua salata,
@@ -3965,15 +3965,15 @@ Legumi da granella, secchi, sgranati, anche
 decorticati o spezzati:
 – ceci:
 – – in grani intieri, non lavorati:
-20 19 – – – altri (non destinati all’alimentazione di
 esente
+20 19 – – – altri (non destinati all’alimentazione di
 animali, per usi tecnici o la fabbricazione
 della birra)
 0802.
 Altre frutta a guscio, fresche o secche, anche
 sgusciate o decorticate:
-esente
 50 00 – pistacchi
+esente
 – altri:
 ex
 90 90 – – altri, pinoli
@@ -3987,8 +3987,8 @@ Meloni (compresi i cocomeri) e papaie, freschi:
 – meloni (compresi i cocomeri):
 11 00 – – cocomeri
 2.–
-2.–
 19 00 – – altri
+2.–
 0904.
 Pepe (del genere «Piper»); pimenti del genere
 «Capsicum» o del genere «Pimenta», essiccati o
@@ -3996,8 +3996,8 @@ tritati o polverizzati:
 – pepe:
 11 00 – – non tritato né polverizzato
 esente
-7.50
 12 00 – – tritato o polverizzato
+7.50
 – pimenti essiccati o tritati o polverizzati:
 20 10 – – non lavorati
 esente
@@ -4016,8 +4016,8 @@ o alla fabbricazione dell’olio)
 Semi, frutti e spore da sementa:
 – semi di barbabietole:
 – – semi di barbabietole da zucchero:
-11 90 – – – altri
 esente
+11 90 – – – altri
 – – altri:
 19 90 – – – altri
 esente
@@ -4025,14 +4025,14 @@ esente
 barbabietole:
 21 00 – – di erba medica
 esente
-22 00 – – di trifoglio (Trifolium spp.)
 esente
+22 00 – – di trifoglio (Trifolium spp.)
 23 00 – – di festuca
 esente
 24 00 – – di fienarola o gramigna dei prati del Kentucky esente
 (poa pratensis L.)
-25 00 – – di loglio (Lolium multiflorum Lam.,
 esente
+25 00 – – di loglio (Lolium multiflorum Lam.,
 Lolium perenne L.)
 
 esente
@@ -4087,21 +4087,21 @@ esente
 – – – di vecce e di lupino:
 29 19 – – – – altri
 esente
-29 80 – – – di erba mazzolina, di avena bionda,
 esente
+29 80 – – – di erba mazzolina, di avena bionda,
 di fromentale, di cimmino e di altri semi
 di piante erbacee
-esente
 29 90 – – – altri
+esente
 30 00 – semi di piante erbacee utilizzate principalmente esente
 per i loro fiori
 – altri:
-91 00 – – semi di ortaggi o legumi
 esente
+91 00 – – semi di ortaggi o legumi
 – – altri:
 – – – altri:
-99 99 – – – – altri
 esente
+99 99 – – – – altri
 1212.
 Carrube, alghe, barbabietole da zucchero e canne da
 zucchero, fresche, refrigerate, congelate o secche,
@@ -4112,8 +4112,8 @@ sativum) impiegati principalmente nell’alimentazione umana, non nominati né c
 – altri:
 – – altri:
 – – – radici di cicoria, essiccate:
-esente
 99 19 – – – – altri
+esente
 – – – altri:
 99 99 – – – – altri
 esente
@@ -4138,9 +4138,9 @@ ex
 Grassi di animali della specie bovina, ovina o
 caprina, diversi da quelli della voce 1503:
 – altri:
+1.–
 ex
 00 91 – – in cisterne o fusti metallici, per usi tecnici
-1.–
 ex
 00 99 – – altri, per usi tecnici
 1.–
@@ -4151,9 +4151,9 @@ raffinati, ma non modificati chimicamente:
 ex
 00 91 – – in cisterne o fusti metallici, per usi tecnici
 1.–
+1.–
 ex
 00 99 – – altri, per usi tecnici
-1.–
 1602.
 Altre preparazioni e conserve di carni, di frattaglie o
 di sangue:
@@ -9935,13 +9935,12 @@ Liechtenstein
 Norvegia
 Svizzera
 
-Klínísk lífefnafræði
-
 Paese
 
-Titolo del diploma
-
+Klínísk lífefnafræði
 Medisinsk biokjemi
+
+Titolo del diploma
 
 Organismo che
 rilascia il diploma
@@ -10468,13 +10467,12 @@ Liechtenstein
 Norvegia
 Svizzera
 
-Klínísk taugalífeðlisfræði
-
 Paese
 
-Titolo del diploma
-
+Klínísk taugalífeðlisfræði
 Klinisk nevrofysiologi
+
+Titolo del diploma
 
 Organismo che
 rilascia il diploma
@@ -10592,8 +10590,8 @@ listed in the present Annex
 Norvegia
 
 1. Vitnemål for bestått sykepleieru- 1. Høgskole
-tdanning
 2. Universitet
+tdanning
 2. Vitnemål for fullført grad
 bachelor i sykepleie
 
@@ -11586,37 +11584,61 @@ Allegato L82
 
 Riserve dell’Islanda relative agli investimenti e ai servizi
 
+82
+
+200
+
+Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto, sotto forma
+di estratto, presso la SECO, 3003 Berna.
+
+0.632.31
+
+AELS. Conv.
+
 Allegato M83
 
 Riserve del Liechtenstein relative agli investimenti e ai servizi
+
+83
+
+Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
+sotto forma di estratto, presso la SECO, 3003 Berna.
+
+201
+
+0.632.31
+
+Ordinamento tariffale AELS
 
 Allegato N84
 
 Riserve della Norvegia relative agli investimenti e ai servizi
 
-Allegato O85
-
-Riserve della Svizzera relative agli investimenti e ai servizi
-
-82
-83
 84
-85
 
-200
+202
 
-Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
-sotto forma di estratto, presso la SECO, 3003 Berna.
-Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
-sotto forma di estratto, presso la SECO, 3003 Berna.
-Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
-sotto forma di estratto, presso la SECO, 3003 Berna.
-Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
-sotto forma di estratto, presso la SECO, 3003 Berna.
+Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto, sotto forma
+di estratto, presso la SECO, 3003 Berna.
 
 0.632.31
 
 AELS. Conv.
+
+Allegato O85
+
+Riserve della Svizzera relative agli investimenti e ai servizi
+
+85
+
+Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
+sotto forma di estratto, presso la SECO, 3003 Berna.
+
+203
+
+0.632.31
+
+Ordinamento tariffale AELS
 
 Allegato P
 
@@ -11654,14 +11676,15 @@ trasporto su strada o da imprese ferroviarie con sede in uno degli Stati membri.
 
 86
 
+204
+
 RS 0.740.72
 
-201
-
 0.632.31
-Art. 3
 
-Ordinamento tariffale AELS
+AELS. Conv.
+
+Art. 3
 
 Definizioni
 
@@ -11724,14 +11747,13 @@ legislazione dello Stato membro;
 Ai fini del presente allegato si intende per:
 –
 
-202
-
 impresa ferroviaria: qualsiasi impresa, privata o pubblica, la cui attività principale sia la prestazione di servizi di trasporto di merci e/o passeggeri per
 ferrovia e che garantisca obbligatoriamente la trazione;
+205
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 –
 
@@ -11798,11 +11820,11 @@ cabotaggio, il transito e i trasporti triangolari.
 3. Gli accordi citati nel paragrafo 1 sono menzionati nell’appendice 9 del presente
 allegato.
 
-203
+206
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Titolo II: Trasporti stradali internazionali
 A. Disposizioni comuni
@@ -11857,11 +11879,11 @@ una tariffa per l’uso dell’infrastruttura, secondo le modalità previste ai 
 2. L’Islanda riceve un contingente di 4 autorizzazioni, il Liechtenstein un contingente di 4000 autorizzazioni e la Norvegia un contingente di 900 autorizzazioni sia
 per il 2001 che per il 2002.
 
-204
+207
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 3. L’Islanda riceve un contingente di 7 autorizzazioni, il Liechtenstein un contingente di 5000 autorizzazioni e la Norvegia un contingente di 1200 autorizzazioni sia
 per il 2003 che per il 2004.
@@ -11905,11 +11927,11 @@ comune accordo dopo la conclusione dell’accordo necessario fra uno qualsiasi d
 Stati membri ed il Paese terzo interessato. Tale regime è volto a garantire la reciprocità di trattamento fra gli operatori degli Stati membri relativamente a tale tipo di
 trasporti.
 
-205
+208
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 2. In attesa della conclusione di accordi fra gli Stati membri e i Paesi terzi interessati, il presente allegato non modifica le disposizioni relative ai trasporti triangolari
 contenute negli accordi bilaterali conclusi fra gli Stati membri riguardo al trasporto
@@ -11960,11 +11982,11 @@ Accesso al mercato
 1. I servizi occasionali definiti nell’articolo 1 numero 2.1 dell’appendice 7 sono
 esentati da qualsiasi autorizzazione.
 
-206
+209
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 2. I servizi regolari specializzati, definiti nell’articolo 1 numero 1.2 dell’appendice 7
 sono esentati da qualsiasi autorizzazione purché siano regolati, nel territorio degli
@@ -12008,12 +12030,13 @@ Procedure
 Le procedure in materia di rilascio, uso, rinnovo e scadenza delle autorizzazioni e le
 procedure relative alla reciproca assistenza sono disciplinate dalle disposizioni dell’appendice 7 del presente allegato.
 
-207
+210
 
 0.632.31
-Art.18
 
-Ordinamento tariffale AELS
+AELS. Conv.
+
+Art.18
 
 Disposizione transitoria
 
@@ -12062,11 +12085,11 @@ ferroviaria o per ogni domanda di transito, e, di conseguenza, per il diritto di
 cui è stabilita. Gli Stati membri non rilasciano licenze né prorogano la loro validità
 nei casi in cui non siano riuniti i requisiti fissati dal presente allegato.
 
-208
+211
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 3. Le licenze sono rilasciate dall’autorità responsabile e appositamente designata,
 alle imprese esistenti ed ad imprese nuove, sotto la responsabilità degli Stati membri.
@@ -12114,11 +12137,11 @@ altri organismi corrispondenti interessati. Questi ultimi adottano una decisione
 tardi entro un mese dalla data di ricevimento delle informazioni necessarie; ciascun
 organismo di ripartizione può respingere una domanda. L’organismo di ripartizione
 cui è stata presentata la domanda decide in merito ad essa, di concerto con gli altri
-209
+212
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 organismi corrispondenti interessati, al più tardi entro due mesi dalla data di presentazione di tutte le informazioni necessarie. Le procedure per il trattamento di una
 domanda di capacità di infrastruttura sono disciplinate dalle disposizioni figuranti
@@ -12159,13 +12182,12 @@ consultazione del gestore dell’infrastruttura. Le tariffe per servizi di natur
 6. Il gestore dell’infrastruttura comunica in tempo utile alle imprese ferroviarie o ai
 raggruppamenti internazionali che usano le sue infrastrutture per effettuare i servizi
 di cui all’articolo 20 ogni modifica rilevante della qualità o capacità dell’infrastruttura in questione.
-210
+213
 
 0.632.31
-
-AELS. Conv.
-
 Art. 25
+
+Ordinamento tariffale AELS
 
 Ricorso
 
@@ -12215,13 +12237,13 @@ Comitato
 3. Può raccomandare in particolare al Consiglio di modificare le disposizioni delle
 appendici 1 e 3–9 del presente allegato.
 
-211
+214
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
-Allegato P – Appendice 1
+Allegato P – Appendice 187
 
 Disposizioni applicabili
 Per conseguire gli obiettivi del presente allegato e in base alle scadenze stabilite
@@ -12248,118 +12270,222 @@ nell’Accordo Svizzera-CE.
 Sezione 2:
 –
 
-Regolamento (CEE) n. 3821/85 del Consiglio, del 20 dicembre 1985, relativo all’apparecchio di controllo nel settore dei trasporti su strada (GU L 370
-del 31.12.1985, pag. 8), modificato da ultimo dal regolamento (CE)
-n. 2135/98 del Consiglio, del 24 settembre 1998 (GU L 274 del 9.10.1998,
-pag. 1).
+Regolamento (CEE) n. 3821/85 del Consiglio, del 20 dicembre 1985,
+relativo all’apparecchio di controllo nel settore dei trasporti su strada
+(GU L 370 del 31.12.1985, pag. 8), modificato da ultimo dal regolamento (CE) n. 1360/2002 della Commissione del 13 giugno 2002 (GU
+L 207 del 5.8.2002, pag. 1).
 
-Le disposizioni del regolamento devono essere lette con gli adeguamenti seguenti:
-(a) Nel capitolo IV A dell’allegato I B, il numero 3 (a) relativo alla pagina 1 della carta del conducente è completato con i seguenti dati:
-«ch: Fahrerkarte
-Carte de conducteur
-Carta del conducente»
+Ai fini della Convenzione, le disposizioni del regolamento sono modificate
+come segue:
+Il punto 1 (Dati visibili) del capitolo IV dell’allegato I B, relativo al lato
+anteriore della carta del conducente è modificato come segue:
 
-212
+87
 
-AELS. Conv.
+Aggiornato dal n. 1 della Dec. n. 3/2010 del Consiglio del 20 set. 2010, in vigore dal 20
+set. 2010 (RU 2011 1551)
 
-0.632.31
-
-«is: Ökumannskort»
-«fl: Fahrerkarte»
-«no: Sjåførkort»
-(b) Nel capitolo IV A dell’allegato I B relativo alla pagina 1 della carta del conducente, la frase introduttiva del numero 3 (c) va letta nel seguente modo:
-«Il segno distintivo dello Stato membro che rilascia la carta cerchiato
-dall’ellisse menzionato nell’articolo 37 della Convenzione ONU dell’8 novembre 1968 sulla circolazione stradale ha il medesimo sfondo della carta
-del conducente; il segno distintivo è il seguente:»
-(c) Nel capitolo IV A dell’allegato I B relativo alla pagina 1 della carta del conducente, il numero 3 (c) è completato dai seguenti dati:
-«IS Islanda
-FL Liechtenstein
-N Norvegia
-CH Svizzera».
-–
-
-Regolamento (CEE) n. 3820/85 del Consiglio del 20 dicembre 1985, relativo
-all’armonizzazione di alcune disposizioni in materia sociale nel settore dei
-trasporti su strada (GU L 370 del 31.12.1985, pag. 1), oppure delle regole
-equivalenti stabilite dall’Accordo AETR e dai suoi emendamenti.
-
-Le disposizioni del Regolamento devono essere lette con gli adeguamenti seguenti:
-Le disposizioni dell’articolo 3 non sono applicabili.
-–
-
-Direttiva 88/599/CEE del Consiglio del 23 novembre 1988, sulle procedure
-uniformi concernenti l’applicazione del regolamento (CEE) n. 3820/85, relativo all’armonizzazione di alcune disposizioni in materia sociale nel settore
-dei trasporti su strada e del regolamento (CEE) n. 3821/85 relativo
-all’apparecchio di controllo nel settore dei trasporti su strada (GU L 325 del
-29.11.1988, pag. 55), modificato da ultimo dal regolamento (CE) n. 2135/98
-del Consiglio del 24 settembre 1998 (GU L 274 del 9.10.1998, pag. 1).
-
-–
-
-Direttiva 76/914/CEE del Consiglio del 16 dicembre 1976, sul livello minimo di formazione di alcuni conducenti di veicoli adibiti al trasporto su strada
-(GU L 357 del 29.12.1976, pag. 36).
-
-Sezione 3:
-–
-
-Direttiva 96/53/CE del Consiglio, del 25 luglio 1996, che stabilisce, per taluni veicoli stradali che circolano nella Comunità, le dimensioni massime
-autorizzate nel traffico nazionale e internazionale e i pesi massimi autorizzati
-nel traffico internazionale (GU L 235 del 17.9.1996, pag. 59).
-
-–
-
-Direttiva 96/96/CE del Consiglio, del 20 dicembre 1996, concernente il ravvicinamento delle legislazioni degli Stati membri relative al controllo tecnico dei veicoli a motore e dei loro rimorchi (GU L 46 del 17.2.1997, pag. 1).
-
-213
+215
 
 0.632.31
 
 Ordinamento tariffale AELS
 
+i)
+
+La tabella che figura come stampa di fondo della carta è completata
+come segue:
+«IS Ökumannskort
+«FL Fahrerkarte
+«NO Sjåførkort
+
+Eftirlitskort
+Kontrollkarte
+Kontrollkort
+
+Verkstæðiskort Fyrirtækiskort»
+Werkstattkarte Unternehmenskarte»
+Verkstedkort
+Bedriftkort»
+Verkstadkort
+
+ii)
+
+La frase introduttiva concernente i segni distintivi è modificata come
+segue:
+«Il segno distintivo dello Stato membro che rilascia la carta, cerchiato
+dall’ellisse menzionato nell’articolo 37 della Convenzione ONU dell’8
+novembre 1968 sulla circolazione stradale, ha il medesimo sfondo della
+carta del conducente; i segni distintivi sono i seguenti:».
+iii) L’elenco dei segni distintivi è completato come segue:
+«IS Islanda
+FL Liechtenstein
+N Norvegia
+CH Svizzera».
+– Regolamento (CEE) n. 3820/85 del Consiglio del 20 dicembre 1985,
+relativo all’armonizzazione di alcune disposizioni in materia sociale nel
+settore dei trasporti su strada (GU L 370 del 31.12.1985, pag. 1), oppure
+delle regole equivalenti stabilite dall’Accordo AETR e dai suoi emendamenti.
+Ai fini della Convenzione, le disposizioni del regolamento sono modificate
+come segue:
+Le disposizioni dell’articolo 3 non sono applicabili.
+– Regolamento (CE) n. 484/2002 del Parlamento europeo e del Consiglio,
+del 1° marzo 2002, che modifica il regolamento (CEE) n. 881/92 del
+Consiglio e il regolamento (CEE) n. 3118/93 del Consiglio al fine di
+istituire un attestato di conducente (GU L 76, 19.3.2002, pag. 1).
+Ai fini della Convenzione, le disposizioni del regolamento sono modificate
+come segue:
+(a) È applicabile solo l’articolo 1.
+(b) Gli Stati membri esentano reciprocamente i cittadini degli altri Stati
+membri dall’obbligo di possedere un attestato di conducente.
+– Direttiva 2006/22/CE del Parlamento europeo e del Consiglio, del
+15 marzo 2006, sulle norme minime per l’applicazione dei regolamenti (CEE) n. 3820/85 e (CEE) n. 3821/85 del Consiglio relativi
+a disposizioni in materia sociale nel settore dei trasporti su strada e
+che abroga la direttiva 88/599/CEE del Consiglio (GU L 102,
+11.4.2006, pag. 35).
+– Direttiva 2003/59/CE del Parlamento europeo e del Consiglio, del
+15 luglio 2003, sulla qualificazione iniziale e formazione periodica
+dei conducenti di taluni veicoli stradali adibiti al trasporto di merci
+o passeggeri, che modifica il regolamento (CEE) 3820/85 del Con-
+
+216
+
+AELS. Conv.
+
+0.632.31
+siglio e la direttiva 91/439/CEE del Consiglio e che abroga la
+direttiva 76/914/CEE del Consiglio (GU L 226, 10.9.2003, p. 4).
+
+Ai fini della Convenzione, le disposizioni della direttiva sono modificate
+come segue:
+(a) All’articolo 9 va aggiunto il seguente paragrafo:
+«I conducenti di cui all’articolo 1 solitamente residenti e operanti nel
+Liechtenstein sono legittimati in via sussidiaria ad assolvere la formazione periodica di cui all’articolo 7 in Svizzera, Austria e Germania,
+qualora la formazione periodica offerta in questi Stati rispetti completamente le disposizioni della presente direttiva.»
+(b) Gli Stati membri possono rilasciare una carta di qualificazione del conducente in ottemperanza alle disposizioni di questa direttiva, modificate
+come segue:
+(i) Al punto 2 (c) dell’allegato II concernente il lato 1 della carta,
+dopo la sigla del Regno Unito va aggiunto il seguente testo:
+«la sigla distintiva dello Stato membro che rilascia la carta cerchiata dall’ellisse menzionato nell’articolo 37 della Convenzione
+ONU dell’8 novembre 1968 sulla circolazione stradale ha il medesimo sfondo della carta; le sigle distintive sono le seguenti:
+IS: Islanda
+FL: Liechtenstein
+N: Norvegia
+CH: Svizzera»
+(ii) Per quanto concerne gli Stati membri che sono parti contraenti
+dell’Accordo sullo Spazio Economico Europeo, al punto 2(e)
+dell’allegato II concernente il lato 1 della carta, la dicitura «modello delle Comunità europee» va sostituita con la dicitura «modello
+SEE».
+(iii) Al punto 2 (e) dell’allegato II concernente il lato 1 della carta, va
+aggiunto quanto segue:
+«atvinnuskírteini ökumanns
+yrkessjåførbevis/yrkessjåførprov»
+(iv) Il punto 2 (f) dell’allegato II concernente il lato 1 della carta non si
+applica agli Stati membri che sono parti contraenti dell’Accordo
+sullo Spazio Economico Europeo.
+(v) Al punto 2 (b) dell’allegato II concernente il lato 2 della carta, le
+parole «svedese e tedesco» vanno sostituite da «svedese, tedesco,
+islandese e norvegese».
+(vi) Al punto 2 (b) dell’allegato II concernente il lato 2 della carta, va
+aggiunto il seguente paragrafo:
+«Ogni riferimento alla lingua norvegese va inteso come riferimento sia al norvegese standard (‹yrkessjåførbevis›) sia al nuovo
+norvegese (‹yrkessjåførprov›).»
+
+217
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Sezione 3:
 –
 
-Direttiva 91/542/CEE del Consiglio, del 1º ottobre 1991, che modifica la direttiva 88/77/CEE concernente il ravvicinamento delle legislazioni degli Stati membri relative ai provvedimenti da prendere contro l’emissione di gas
-inquinanti prodotti dai motori ad accensione spontanea destinati alla propulsione di veicoli (GU L 295 del 25.10.1991, pag. 1).
+–
 
 –
 
-Direttiva 92/6/CEE del Consiglio, del 10 febbraio 1992, concernente il montaggio e l’impiego di limitatori di velocità per talune categorie di autoveicoli
-nella Comunità (GU L 57 del 23.2.1992, pag. 27).
+–
 
 –
 
-Direttiva 92/24/CEE del Consiglio, del 31 marzo 1992, relativa ai dispositivi
-di limitazione della velocità o sistemi analoghi di limitazione della velocità
-montati a bordo di talune categorie di veicoli a motore (GU L 129 del
-14.5.1992, pag. 154).
+–
 
 –
 
-Direttiva 92/97/CEE del Consiglio, del 10 novembre 1992, che modifica la
-direttiva 70/157/CEE concernente il ravvicinamento delle legislazioni degli
-Stati membri relative al livello sonoro ammissibile e al dispositivo di scappamento dei veicoli a motore (GU L 371 del 19.12.1992, pag. 1).
+–
+–
+
+218
+
+Regolamento (CE) n. 2411/98 del Consiglio, del 3 novembre 1998,
+relativo al riconoscimento intracomunitario del segno distintivo dello
+Stato membro di immatricolazione dei veicoli a motore e dei loro
+rimorchi (GU L 299 del 10.11.1998, pag. 1).
+Direttiva 91/542/CEE del Consiglio, del 1° ottobre 1991, che modifica
+la direttiva 88/77/CEE concernente il ravvicinamento delle legislazioni
+degli Stati membri relative ai provvedimenti da prendere contro l’emissione di gas inquinanti prodotti dai motori ad accensione spontanea
+destinati alla propulsione di veicoli (GU L 295 del 25.10.1991, pag. 1).
+Direttiva 92/6/CEE del Consiglio, del 10 febbraio 1992, concernente il
+montaggio e l’impiego di limitatori di velocità per talune categorie di
+autoveicoli nella Comunità (GU L 57 del 23.2.1992, pag. 27), modificata da ultimo dalla direttiva 2002/85/CE del Parlamento europeo e del
+Consiglio del 5 novembre 2002 (GU L 327 del 4.12.2002, pag. 8).
+Direttiva 92/24/CEE del Consiglio, del 31 marzo 1992, relativa ai
+dispositivi di limitazione della velocità o sistemi analoghi di limitazione
+della velocità montati a bordo di talune categorie di veicoli a motore
+(GU L 129 del 14.5.1992, pag. 154).
+Direttiva 92/97/CEE del Consiglio, del 10 novembre 1992, che modifica la direttiva 70/157/CEE concernente il ravvicinamento delle legislazioni degli Stati membri relative al livello sonoro ammissibile e al
+dispositivo di scappamento dei veicoli a motore (GU L 371 del
+19.12.1992, pag. 1).
+Direttiva 96/53/CE del Consiglio, del 25 luglio 1996, che stabilisce, per
+taluni veicoli stradali che circolano nella Comunità, le dimensioni massime autorizzate nel traffico nazionale e internazionale e i pesi massimi
+autorizzati nel traffico internazionale (GU L 235 del 17.9.1996,
+pag. 59), modificata da ultimo dalla direttiva 2002/7/CE del Parlamento
+europeo e del Consiglio del 18 febbraio 2002 (GU L 67 del 9.3.2002,
+pag. 47).
+Direttiva 96/96/CE del Consiglio del 20 dicembre 1996 concernente il
+ravvicinamento delle legislazioni degli Stati Membri relative al controllo tecnico dei veicoli a motore e dei loro rimorchi (GU L 46,
+17.2.1997, pag. 1), modificata da ultimo dalla direttiva 2003/27/CE
+della Commissione del 3 aprile 2003 (GU L 90, 8.4.2003, pag. 41).
+Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del
+6 giugno 2000, relativa ai controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203 del 10.8.2000, pag. 1).
+Direttiva 2003/20/CE del Parlamento europeo e del Consiglio, dell’8
+aprile 2003, che modifica la direttiva 91/671/CEE del Consiglio per il
+ravvicinamento delle legislazioni degli Stati membri relative all’uso
+obbligatorio delle cinture di sicurezza sugli autoveicoli di peso inferiore
+a 3,5 tonnellate (GU L 115 del 9.5.2003, pag. 63).
+
+AELS. Conv.
 
 –
 
-Direttiva 94/55/CE del Consiglio, del 21 novembre 1994, concernente il ravvicinamento delle legislazioni degli Stati membri relative al trasporto di
-merci pericolose su strada (GU L 319 del 12.12.1994, pag. 7).
+–
 
 –
 
-Direttiva 95/50/CE del Consiglio, del 6 ottobre 1995, sull’adozione di procedure uniformi in materia di controllo dei trasporti su strada di merci pericolose (GU L 249 del 17.10.1995, pag. 35).
+–
 
 –
 
-Direttiva 96/35/CE del Consiglio, del 3 giugno 1996, relativa alla designazione e alla qualificazione professionale dei consulenti per la sicurezza dei
-trasporti su strada, per ferrovia o per via navigabile di merci pericolose (GU
-L 145 del 19.6.1996, pag. 10).
-
-–
-
-Direttiva 96/86/CE della Commissione, del 13 dicembre 1996, che adegua al
-progresso tecnico la direttiva 94/55/CE del Consiglio concernente il ravvicinamento delle legislazioni degli Stati membri relative al trasporto di merci
-pericolose su strada (GU L 335 del 24.12.1996, pag. 43).
+0.632.31
+Direttiva 2003/26/CE della Commissione, del 3 aprile 2003, che adegua
+al progresso tecnico la direttiva 2000/30/CE del Parlamento europeo e
+del Consiglio relativamente ai limitatori di velocità e alle emissioni di
+gas di scarico dei veicoli commerciali (GU L 90 dell’8.4.2003, pag. 37).
+Direttiva 94/55/CE del Consiglio, del 21 novembre 1994, concernente il
+ravvicinamento delle legislazioni degli Stati membri relative al trasporto di merci pericolose su strada (GU L 319, 12.12.1994, pag. 7),
+modificata da ultimo dalla direttiva 2006/89/CE della Commissione del
+3 novembre 2006 (GU L 305, 4.11.2006, pag. 4).
+Direttiva 95/50/CE del Consiglio, del 6 ottobre 1995, sull’adozione di
+procedure uniformi in materia di controllo dei trasporti su strada di
+merci pericolose (GU L 249, 17.10.1995, pag. 35), modificata da ultimo
+dalla direttiva 2004/112/CE della Commissione del 13 dicembre 2004
+(GU L 367, 14.12.2004, pag. 23).
+Direttiva 96/35/CE del Consiglio del 3 giugno 1996 relativa alla designazione e alla qualificazione professionale dei consulenti per la sicurezza dei trasporti su strada, per ferrovia o per via navigabile di merci
+pericolose (GU L 145, 19.6.1996, pag. 10).
+Direttiva 2000/18/CE del Parlamento europeo e del Consiglio, del
+17 aprile 2000, relativa alle prescrizioni minime applicabili all’esame di
+consulente per la sicurezza dei trasporti su strada, per ferrovia e per via
+navigabile di merci pericolose (GU L 118, 19.5.2000, pag. 41).
 
 Sezione 4:
 –
@@ -12376,27 +12502,15 @@ l’utilizzo dell’infrastruttura (GU L 143 del 27.6.1995, pag. 75).
 
 Direttiva 91/440/CEE del Consiglio, del 29 luglio 1991, relativa allo sviluppo delle ferrovie comunitarie (GU L 237 del 24.8.1991, pag. 25).
 
-214
-
-AELS. Conv.
-
-0.632.31
-
 Sezione 5:
 –
 
-Direttiva 96/49/CE del Consiglio, del 23 luglio 1996, per il ravvicinamento
-delle legislazioni degli Stati membri relative al trasporto di merci pericolose
-per ferrovia (GU L 235 del 17.9.1996, pag. 25).
+Direttiva 96/49/CE del Consiglio del 23 luglio 1996 per il ravvicinamento delle legislazioni degli Stati membri relative al trasporto di merci
+pericolose per ferrovia (GU L 235, 17.9.1996, pag. 25), modificata da
+ultimo dalla direttiva 2006/90/CE della Commissione del 3 novembre
+2006 (GU L 305, 4.11.2006, pag. 6).
 
-–
-
-Direttiva 96/87/CE della Commissione, del 13 dicembre 1996, che adegua al
-progresso tecnico la direttiva 96/49/CE del Consiglio per il ravvicinamento
-delle legislazioni degli Stati membri relative al trasporto di merci pericolose
-per ferrovia (GU L 335 del 24.12.1996, pag. 45).
-
-215
+219
 
 0.632.31
 
@@ -12415,7 +12529,7 @@ supera 40 t e che percorrono una distanza di 300 km attraverso la catena alpina,
 di 300 CHF per un veicolo che non soddisfa le norme EURO, 240 CHF per un
 veicolo che soddisfa la norma EURO I e 210 CHF per un veicolo che rispetta almeno la norma EURO II.
 
-216
+220
 
 0.632.31
 
@@ -12429,7 +12543,7 @@ Modello d’autorizzazione
 (Testo redatto nella lingua ufficiale o in una delle lingue ufficiali dello Stato AELS
 che rilascia l’autorizzazione)
 Stato che rilascia l’autorizzazione
-Sigla distintiva dello Stato87
+Sigla distintiva dello Stato88
 
 Denominazione dell’autorità o
 dell’organismo competente
@@ -12441,9 +12555,9 @@ La presente autorizzazione permette a
 ......................................................................................................................................
 ......................................................................................................................................
 di effettuare, su tutte le relazioni di traffico, per i tragitti o parti di tragitti effettuati
-sul territorio della Comunità europea, dell’Islanda, del Liechtenstein e della Norvegia88 trasporti internazionali di merci su strada per conto terzi secondo la definizione
+sul territorio della Comunità europea, dell’Islanda, del Liechtenstein e della Norvegia89 trasporti internazionali di merci su strada per conto terzi secondo la definizione
 del regolamento (CEE) n. 881/92 del Consiglio, del 26 marzo 1992 adeguato agli
-obiettivi dell’Accordo sullo Spazio economico europeo89 (Accordo SEE), e conformemente alle disposizioni generali della presente autorizzazione.
+obiettivi dell’Accordo sullo Spazio economico europeo90 (Accordo SEE), e conformemente alle disposizioni generali della presente autorizzazione.
 Osservazioni particolari:
 ......................................................................................................................................
 ......................................................................................................................................
@@ -12451,19 +12565,19 @@ Osservazioni particolari:
 ......................................................................................................................................
 La presente autorizzazione è valida dal ...................................... al ............................
 Rilasciata a......................................................................., il .......................................
-.................................................................................................................................. 90
+.................................................................................................................................. 91
 
-87
 88
 89
 90
+91
 
 Sigla distintiva del Paese: IS (Islanda), FL (Liechtenstein), N (Norvegia).
 Designati di seguito «Stati dell’AELS».
 FF 1992 IV 481
 Firma e timbro dell’autorità o organismo competente che rilascia l’autorizzazione.
 
-217
+221
 
 0.632.31
 
@@ -12508,7 +12622,7 @@ abbia omesso di osservare tutte le condizioni cui è soggetto l’uso dell’aut
 abbia fornito informazioni inesatte circa i dati richiesti per il rilascio o il rinnovo dell’autorizzazione.
 
 L’originale dell’autorizzazione deve essere conservato dall’impresa di trasporto.
-Una copia certificata conforme dell’autorizzazione deve trovarsi a bordo del veicolo91.
+Una copia certificata conforme dell’autorizzazione deve trovarsi a bordo del veicolo92.
 Nel caso di un veicolo combinato, essa deve accompagnare il veicolo a motore e si
 riferisce al veicolo combinato anche nel caso in cui il rimorchio o il semirimorchio
 non siano immatricolati o ammessi alla circolazione a nome del titolare dell’autorizzazione stessa o siano immatricolati o ammessi alla circolazione in un altro Stato
@@ -12516,9 +12630,9 @@ membro della CE o dell’AELS.
 L’autorizzazione deve essere esibita ogniqualvolta gli agenti preposti al controllo ne
 facciano richiesta.
 
-91
+92
 
-218
+222
 
 Per «veicolo» s’intende un veicolo a motore immatricolato in uno Stato membro
 dell’AELS o un veicolo combinato di cui almeno il veicolo a motore sia immatricolato in
@@ -12532,7 +12646,7 @@ Il titolare è tenuto a rispettare sul territorio di ogni Stato membro della CE 
 dell’AELS le disposizioni legislative, regolamentari e amministrative in vigore in
 tale Stato, in particolare quelle in materia di trasporto e di circolazione.
 
-219
+223
 
 0.632.31
 
@@ -12579,7 +12693,7 @@ le attività dell’impresa.
 
 5. I trasporti di medicinali, apparecchi e attrezzature mediche, nonché di altri articoli necessari in caso di soccorsi urgenti, soprattutto in caso di calamità naturali.
 
-220
+224
 
 AELS. Conv.
 
@@ -12591,15 +12705,15 @@ stradali conclusi fra i diversi Stati membri relativi al trasporto di
 merci nel traffico triangolare:
 –
 
-Accordo del 26 maggio 199892 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
+Accordo del 26 maggio 199893 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
 di merci su strada
 Art. 4: trasporti di merci
 
-92
+93
 
 RS 0.741.619.598
 
-221
+225
 
 0.632.31
 
@@ -12646,13 +12760,14 @@ per i percorsi stradali iniziali e finali di un trasporto combinato, di norma en
 Sono previste le eccezioni seguenti al divieto di circolare la notte e la domenica:
 a)
 
-b)
-
 senza autorizzazione speciale:
 – i viaggi effettuati per prestare i primi soccorsi in caso di catastrofi;
 – i viaggi effettuati per prestare i primi soccorsi in caso di incidenti in
 servizio, in particolare nelle imprese di trasporti pubblici e nei trasporti
 aerei;
+
+b)
+
 con autorizzazione speciale:
 Per il trasporto di merci che, per la loro stessa natura, giustificano viaggi di
 notte e, per motivi fondati, di domenica, vale a dire
@@ -12661,7 +12776,7 @@ civile;
 – suini e pollame destinati alla macellazione;
 – latte fresco e prodotti lattiero-caseari deperibili;
 
-222
+226
 
 AELS. Conv.
 
@@ -12678,7 +12793,7 @@ Per agevolare le procedure di autorizzazione, possono essere rilasciate autorizz
 4. Le esenzioni dal divieto di circolare la notte sono concesse in via non discriminatoria e possono essere ritirate presso un unico sportello. Esse sono concesse pagando
 un importo destinato a coprire i costi amministrativi.
 
-223
+227
 
 0.632.31
 
@@ -12728,7 +12843,7 @@ la procedura di cui alla sezione I.
 agiscono per conto del medesimo committente. I nomi dei trasportatori, nonché, se
 del caso, i punti in cui si effettuano le coincidenze durante il percorso, sono comunicati alle autorità competenti degli Stati membri secondo modalità da definirsi ad
 opera del Comitato.
-224
+228
 
 0.632.31
 
@@ -12789,7 +12904,7 @@ riguardo ai documenti di trasporto dei viaggiatori mediante autobus (GU L 268 de
 5. L’autorizzazione abilita il suo titolare o i suoi titolari ad effettuare servizi regolari
 sul territorio degli Stati membri.
 
-225
+229
 
 0.632.31
 
@@ -12820,7 +12935,7 @@ Stati membri all’infuori della Svizzera è effettuata conformemente alle dispo
 dell’articolo 6 del regolamento (CEE) n. 684/92, modificato dal regolamento (CE)
 n. 11/98 e integrato nell’Accordo SEE e nell’Accordo Svizzera-CE sui trasporti
 terrestri, e la presentazione delle domande di autorizzazione da parte degli operatori
-svizzeri conformemente alle disposizioni del capitolo 5 dell’ordinanza del 25 novembre 199893 sulle concessioni per il trasporto di viaggiatori (OCTV). Per i servizi
+svizzeri conformemente alle disposizioni del capitolo 5 dell’ordinanza del 25 novembre 199894 sulle concessioni per il trasporto di viaggiatori (OCTV). Per i servizi
 esonerati da autorizzazione in uno Stato membro ma soggetti ad autorizzazione in un
 altro Stato membro, la presentazione delle domande di autorizzazione da parte degli
 operatori svizzeri sarà effettuata presso le autorità competenti dello Stato in cui
@@ -12844,9 +12959,9 @@ L’autorità di rilascio inoltra a queste ultime – nonché alle autorità com
 Stati membri il cui territorio è attraversato senza che siano presi a bordo o deposti
 viaggiatori – una copia della domanda e di ogni altra documentazione utile, insieme
 con la propria valutazione.
-93
+94
 
-226
+230
 
 [RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 app. n. II 5, 2008 3547. RU 2009 6027
 art. 82 n. 1]. Vedi ora l'O del 4 nov. 2009 sul trasporto di viaggiatori (RS 745.11).
@@ -12903,7 +13018,7 @@ compatibili con il presente allegato.
 6. Se la procedura per il raggiungimento dell’accordo di cui al paragrafo 1 non ha
 esito positivo, si può adire il Comitato.
 
-227
+231
 
 0.632.31
 
@@ -12952,7 +13067,7 @@ a tali informazioni.
 d’intesa con il titolare dell’autorizzazione, modifiche alle condizioni di esercizio di
 un servizio regolare.
 
-228
+232
 
 0.632.31
 
@@ -13014,7 +13129,7 @@ esibita agli agenti preposti al controllo che ne facciano richiesta, l’attesta
 una copia conforme di essa). Nel caso dei servizi di cui all’articolo 14 paragrafo 2
 dell’allegato, il contratto, o una copia autenticata di esso, funge da documento di
 controllo.
-229
+233
 
 0.632.31
 
@@ -13061,7 +13176,7 @@ Tali sanzioni sono determinate in funzione della gravità dell’infrazione comm
 dal titolare della licenza rilasciata da uno Stato membro, e del numero totale delle
 copie conformi di cui egli dispone per il suo traffico internazionale.
 
-230
+234
 
 0.632.31
 
@@ -13074,7 +13189,7 @@ bilaterali conclusi fra gli Stati membri relative al rilascio di
 autorizzazioni al trasporto di viaggiatori nel traffico triangolare:
 –
 
-Accordo del 4 marzo 199994 fra il Consiglio federale svizzero e il Governo
+Accordo del 4 marzo 199995 fra il Consiglio federale svizzero e il Governo
 del Principato del Liechtenstein relativo ai trasporti transfrontalieri stradali
 di viaggiatori
 Art. 3: trasporti occasionali di viaggiatori
@@ -13083,18 +13198,18 @@ Art. 5: trasporti interni
 
 –
 
-Accordo del 26 maggio 199895 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
+Accordo del 26 maggio 199896 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
 di merci su strada
 Art. 3: trasporti di persone
 Art. 6: divieto di trasporti all’interno del Paese
 
-94
 95
+96
 
 RS 0.741.619.514.1
 RS 0.741.619.598
 
-231
+235
 
 0.632.31
 
@@ -13107,24 +13222,24 @@ e interamente o parzialmente relativi al campo di applicazione
 materiale dell’allegato:
 –
 
-Accordo del 26 maggio 199896 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
+Accordo del 26 maggio 199897 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
 di merci su strada
 
 –
 
-Trattato del 29 marzo 192397 di unione doganale conchiuso tra la Confederazione Svizzera e il Principato del Liechtenstein
+Trattato del 29 marzo 192398 di unione doganale conchiuso tra la Confederazione Svizzera e il Principato del Liechtenstein
 
 –
 
-Accordo del 4 marzo 199998 fra il Consiglio federale svizzero e il Governo
+Accordo del 4 marzo 199999 fra il Consiglio federale svizzero e il Governo
 del Principato del Liechtenstein relativo ai trasporti transfrontalieri stradali
 di viaggiatori
 
-96
 97
 98
+99
 
-232
+236
 
 RS 0.741.619.598
 RS 0.631.112.514
@@ -13138,20 +13253,20 @@ Allegato P – Appendice 10
 Zona di frontiera della Svizzera
 La zona di frontiera è definita nell’allegato 4 del verbale della 5a riunione del Comitato misto istituito nel quadro dell’Accordo del 1992, svoltasi a Bruxelles il 2 aprile
 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato a
-partire dall’ufficio doganale99.
+partire dall’ufficio doganale100.
 
-99
+100
 
 Questo documento può essere ottenuto presso il Ministero dei trasporti di qualsiasi Stato
 membro (in Svizzera: Ufficio federale dei trasporti, 3003 Berna).
 
-233
+237
 
 0.632.31
 
 Ordinamento tariffale AELS
 
-Allegato Q100
+Allegato Q101
 
 Trasporto aereo
 (art. 29 della Convenzione)
@@ -13191,9 +13306,9 @@ Società
 comprese le società cooperative, e le altre persone giuridiche contemplate dal diritto
 pubblico o privato, a eccezione delle società che non si prefiggono scopi di lucro.
 
-100
+101
 
-234
+238
 
 Aggiornato dalle Dec. n. 3/2004 del Consiglio del 5 nov. 2004 (RU 2005 1639 2201),
 1/2006 del Consiglio del 3 feb. 2006 (RU 2009 297) e n. 5/2007 del 13 dic. 2007, in
@@ -13258,7 +13373,7 @@ delle disposizioni dell’articolo 6 e, se necessario, può presentare osservazi
 che sia assunta una decisione definitiva. Su richiesta di uno Stato membro, il Consiglio esamina qualsiasi misura opportuna che si renda necessaria ai fini e per gli
 effetti del presente allegato.
 
-235
+239
 
 0.632.31
 Art. 8
@@ -13293,7 +13408,7 @@ della stagione aeronautica in corso a tali date.
 presente allegato e delle norme del regolamento (CEE) n. 2407/92 del Consiglio
 richiamate dall’appendice al presente allegato.
 
-236
+240
 
 0.632.31
 
@@ -13339,7 +13454,7 @@ Regolamento del Consiglio, del 23 luglio 1992, sulle tariffe aeree per il traspo
 passeggeri e di merci
 (Art. 1–11)
 
-237
+241
 
 0.632.31
 
@@ -13381,7 +13496,7 @@ La Svizzera applica la direttiva dopo un periodo di transizione di durata pari a
 periodo di attuazione previsto dalla direttiva per gli Stati membri della Comunità,
 che inizia il 22 aprile 2004.
 
-238
+242
 
 AELS. Conv.
 
@@ -13421,7 +13536,7 @@ modifica il regolamento (CE) n. 2027/97 sulla responsabilità del vettore aereo 
 caso di incidenti.
 (Art. 1 e 2)
 
-239
+243
 
 0.632.31
 
@@ -13471,7 +13586,7 @@ regolamento (CE) n. 1592/2002 del Parlamento europeo e del Consiglio recante
 regole comuni nel settore dell’aviazione civile e che istituisce un’Agenzia europea
 per la sicurezza aerea.
 
-240
+244
 
 AELS. Conv.
 
@@ -13519,7 +13634,7 @@ domestici negli aeroporti situati sul territorio del Liechtenstein.
 b)
 
 Le misure fissate in questo regolamento non sono applicabili alle infrastrutture dell’aviazione civile situate sul territorio del Liechtenstein.
-241
+245
 
 0.632.31
 
@@ -13560,7 +13675,7 @@ fornitura di servizi di navigazione aerea nel cielo unico europeo (‹regolament
 fornitura di servizi›)
 Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
 
-242
+246
 
 AELS. Conv.
 
@@ -13575,7 +13690,7 @@ b)
 
 Per quanto concerne l’Islanda, l’ultimo periodo dell’articolo 14 si intende
 modificato come segue:
-‹Questo sistema è compatibile con l’articolo 15 della Convenzione internazionale per l’aviazione civile di Chicago101 del 1944 relativa all’aviazione
+‹Questo sistema è compatibile con l’articolo 15 della Convenzione internazionale per l’aviazione civile di Chicago102 del 1944 relativa all’aviazione
 civile internazionale e con il sistema di tasse di Eurocontrol relativo alle tasse di rotta o agli accordi di finanziamento congiunto amministrati dall’ICAO
 per la regione nord-atlantica.›
 
@@ -13583,12 +13698,12 @@ c)
 
 Per quanto riguarda l’Islanda, l’espressione seguente è aggiunta alla fine del
 primo periodo dell’articolo 15 paragrafo 2 lettera b:
+‹o la regione nord-atlantica.›
 
 d)
 
 Questo regolamento non si applica al Liechtenstein.
 
-‹o la regione nord-atlantica.›
 n. 551/2004
 Regolamento del Parlamento europeo e del Consiglio, del 10 marzo 2004,
 sull’organizzazione e l’uso dello spazio aereo nel cielo unico europeo (‹regolamento
@@ -13617,11 +13732,11 @@ n. 2150/2005
 Regolamento n. 2150/2005 della Commissione, del 23 dicembre 2005, recante
 norme comuni per l’uso flessibile dello spazio aereo.
 
-101
+102
 
 RS 0.748.0
 
-243
+247
 
 0.632.31
 
@@ -13641,7 +13756,7 @@ istituisce regole comuni in materia di compensazione ed assistenza ai passeggeri
 caso di negato imbarco, di cancellazione del volo o di ritardo prolungato e che
 abroga il regolamento (CEE) n. 295/91. (Art. 1–18)»
 
-244
+248
 
 0.632.31
 
@@ -13679,9 +13794,9 @@ servizio al pubblico nel campo della produzione, del trasporto o della
 distribuzione di gas o di calore o l’approvvigionamento di queste reti in
 gas o calore,
 (ii) lo sfruttamento di un’area geografica per la prospezione o l’estrazione
-di petrolio, gas, carbone o altri combustibili solidi102;
+di petrolio, gas, carbone o altri combustibili solidi103;
 
-102
+103
 
 In seguito ai cambiamenti delle norme nazionali concernenti gli enti che assicurano un
 servizio al pubblico in Norvegia, ed essendo state stabilite norme alternative che
@@ -13695,13 +13810,13 @@ sua richiesta, in seguito a una Dec. dell’Autorità di vigilanza AELS che sanc
 Norvegia ha correttamente trasposto la Direttiva 94/22/CE del Parlamento europeo e del
 Consiglio del 30 mag. 1994, una condizione indispensabile per la concessione di una simile esenzione.
 
-245
+249
 
 0.632.31
 
 Ordinamento tariffale AELS
 
-(c) «enti privati che forniscono un servizio al pubblico» gli enti che, pur esulando dall’ambito dell’AAP103, beneficiano di diritti esclusivi o speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di
+(c) «enti privati che forniscono un servizio al pubblico» gli enti che, pur esulando dall’ambito dell’AAP104, beneficiano di diritti esclusivi o speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di
 uno degli Stati membri, tra le cui attività rientrino una o più di quelle citate
 ai punti da (i) a (v) qui di seguito:
 (i) la messa a disposizione o la gestione di reti fisse destinate a fornire un
@@ -13741,9 +13856,9 @@ Servizi
 Per quanto concerne i servizi, compresi quelli di costruzione, il presente allegato si
 applica a quelli enumerati alle appendici 10 e 11 del presente allegato.
 
-103
+104
 
-246
+250
 
 RS 0.632.231.422. Testo in vigore il 21 giu. 2001.
 
@@ -13779,7 +13894,7 @@ Per quanto riguarda le procedure e le pratiche di aggiudicazione degli appalti a
 sotto dei valori soglia fissati nell’articolo 5, gli Stati membri s’impegnano a incoraggiare i rispettivi enti interessati a trattare i fornitori e i prestatori di servizi di altri
 Stati membri conformemente alle disposizioni dell’articolo 37 paragrafo 2 della
 Convenzione. Tale disposizione non pregiudica i provvedimenti resi necessari dallo
-sviluppo del mercato interno svizzero104 o altri provvedimenti notificati dagli Stati
+sviluppo del mercato interno svizzero105 o altri provvedimenti notificati dagli Stati
 membri e che figurano nell’appendice 12 del presente allegato.
 Art. 8
 
@@ -13794,14 +13909,14 @@ Gli Stati membri assicurano che le procedure di aggiudicazione e di contestazion
 siano non discriminatorie e trasparenti. Le procedure di aggiudicazione e di contestazione specificate nell’appendice 14 sono applicabili agli enti previsti dal presente
 allegato.
 
-104
+105
 
 Questa esenzione interessa unicamente le procedure di contestazione previste dalla LF del
 6 ott. 1995 sul mercato interno mediante procedure di aggiudicazione al di sotto dei valori
 soglia (RS 943.02). La legge tratta dello sviluppo del mercato interno svizzero tenendo
 conto della struttura federale della Svizzera.
 
-247
+251
 
 0.632.31
 Art. 10
@@ -13823,7 +13938,7 @@ allegato.
 allegato e delle appendici.
 3. Il Consiglio può modificare l’articolo 5 e le appendici del presente allegato.
 
-248
+252
 
 0.632.31
 
@@ -13846,7 +13961,7 @@ Enti di produzione, trasporto e distribuzione di acqua potabile. Tali enti opera
 conformemente alla legislazione cantonale o locale, oppure in base ad accordi individuali conformi a tale legislazione.
 Ad esempio: Wasserversorgung Zug AG, Wasserversorgung Düdingen.
 
-249
+253
 
 0.632.31
 
@@ -13871,18 +13986,18 @@ jf. kap. V (LOV 1917-12-14 16, kap. 1), oppure
 Vassdragsreguleringsloven (LOV 1917-12-14 17) oppure Energiloven (LOV 199006-29 50).
 Svizzera
 Enti di trasporto e di distribuzione di energia elettrica ai quali può essere accordato il
-diritto di esproprio a norma della legge federale del 24 giugno 1902105 concernente
+diritto di esproprio a norma della legge federale del 24 giugno 1902106 concernente
 gli impianti elettrici a corrente forte e a corrente debole.
 Enti di produzione di energia elettrica a norma della legge federale del 22 dicembre
-1916106 sull’utilizzazione delle forze idriche e della legge federale del 23 dicembre
-1959107 sull’uso pacifico dell’energia nucleare e la protezione contro le radiazioni.
+1916107 sull’utilizzazione delle forze idriche e della legge federale del 23 dicembre
+1959108 sull’uso pacifico dell’energia nucleare e la protezione contro le radiazioni.
 Ad esempio: CKW, ATEL, EGL.
 
-105
 106
 107
+108
 
-250
+254
 
 RS 734.0
 RS 721.80
@@ -13908,17 +14023,17 @@ Enti che trasportano o distribuiscono il calore secondo la Lov om produksjon, om
 (Energiloven).
 Svizzera
 Enti preposti al trasporto o alla distribuzione di gas in virtù di una concessione a
-norma dell’articolo 2 della legge federale del 4 ottobre 1963108 sugli impianti di
+norma dell’articolo 2 della legge federale del 4 ottobre 1963109 sugli impianti di
 trasporto in condotta di combustibili e carburanti liquidi o gassosi.
 Enti che si occupano di trasporto o di distribuzione del calore in virtù di una concessione cantonale.
 Ad esempio: SWISSGAS AG, Gaznat SA, Gasverbund Ostschweiz AG, REFUNA
 AG, Cadbar SA.
 
-108
+109
 
 RS 746.1
 
-251
+255
 
 0.632.31
 
@@ -13938,14 +14053,14 @@ undersøkelse etter og utvinning av petroleum i grunnen under norsk landomrade
 (LOV 1973-05-04 21).
 Svizzera
 Enti preposti alla prospezione e allo sfruttamento di giacimenti di petrolio o di gas in
-conformità del Concordato del 24 settembre 1955109 concernente la ricerca e lo
+conformità del Concordato del 24 settembre 1955110 concernente la ricerca e lo
 sfruttamento di giacimenti petroliferi tra i Cantoni di Zurigo, Svitto, Glarona, Zugo,
 Sciaffusa, Appenzello esterno, Appenzello interno, San Gallo, Argovia e Turgovia.
 Ad esempio : Seag AG.
 
-109
+110
 
-252
+256
 
 RU 1957 169
 
@@ -13965,7 +14080,7 @@ Norvegia
 Svizzera
 –
 
-253
+257
 
 0.632.31
 
@@ -13985,14 +14100,14 @@ jernbane, herunder sporvei, tunnelbane og forstadsbane m.m (LOV 1993-06-11 100)
 Svizzera
 Ferrovie federali svizzere (FFS)
 Enti ai sensi dell’articolo 1 capoverso 2 e dell’articolo 2 capoverso 1 della legge
-federale del 20 dicembre 1957110 sulle ferrovie, nella misura in cui gestiscano servizi
-di trasporto pubblico per ferrovia a scartamento normale e ridotto.111
+federale del 20 dicembre 1957111 sulle ferrovie, nella misura in cui gestiscano servizi
+di trasporto pubblico per ferrovia a scartamento normale e ridotto.112
 Ad esempio: BLS, MthB, Chemin de fer du Jura, RhB, FO, GFM.
 
-110
 111
+112
 
-254
+258
 
 RS 742.101
 Ad eccezione delle partecipazioni finanziarie e delle imprese che non operano direttamente nel settore dei trasporti.
@@ -14018,29 +14133,29 @@ av jernbane, herunder sporvei, tunnelbane og forstadsbane m.m (LOV 1993-06-11
 100) (Jernbaneloven).
 Svizzera
 Enti che gestiscono servizi di tramvia a norma dell’articolo 2 capoverso 1 della
-legge federale del 20 dicembre 1957112 sulle ferrovie.
+legge federale del 20 dicembre 1957113 sulle ferrovie.
 Enti che offrono servizi di trasporto pubblico a norma dell’articolo 4 capoverso 1
-della legge federale del 29 marzo 1950113 sulle imprese filoviarie.
+della legge federale del 29 marzo 1950114 sulle imprese filoviarie.
 Enti che, a titolo professionale, effettuano percorsi regolari di trasporto di passeggeri
 secondo un orario in forza di una concessione a norma dell’articolo 4 della legge
-federale del 18 giugno 1993114 sul trasporto di viaggiatori e l’accesso alle professioni di trasportatore su strada qualora le loro linee abbiano una funzione di collegamento ai sensi dell’articolo 5 capoverso 3 dell’ordinanza del 18 dicembre 1995115
+federale del 18 giugno 1993115 sul trasporto di viaggiatori e l’accesso alle professioni di trasportatore su strada qualora le loro linee abbiano una funzione di collegamento ai sensi dell’articolo 5 capoverso 3 dell’ordinanza del 18 dicembre 1995116
 concernente le indennità, i prestiti e gli aiuti finanziari secondo la legge federale
 sulle ferrovie.
 
-112
 113
 114
+115
 
 RS 742.101
 RS 744.21
 [RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2, 2006 5753 all. n. 2 .
 RU 2009 5631 art. 64]. Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori
 (RS 745.1).
-115 [RU 1996 443 2747, 1999 1070 art. 28 n. 1. RU 2009 5981 art. 26 lett. a]. Vedi ora
+116 [RU 1996 443 2747, 1999 1070 art. 28 n. 1. RU 2009 5981 art. 26 lett. a]. Vedi ora
 l'O del 4 nov. 2009 sulle concessioni e sul finanziamentodell’infrastruttura ferroviaria
 (RS 742.120).
 
-255
+259
 
 0.632.31
 
@@ -14058,12 +14173,12 @@ Enti attivi nel campo degli impianti aeroportuali secondo la Luftfartsloven (LOV
 1993-06-11 101).
 Svizzera
 Enti che gestiscono aeroporti in forza di una concessione a norma dell’articolo 37
-capoverso 1 della legge federale del 21 dicembre 1948116 sulla navigazione aerea.
+capoverso 1 della legge federale del 21 dicembre 1948117 sulla navigazione aerea.
 Ad esempio: Bern-Belp, Birrfeld, Grenchen, Samedan.
 
-116
+117
 
-256
+260
 
 RS 748.0
 
@@ -14085,7 +14200,7 @@ Enti secondo la Havneloven (LOV 1984-06-08 51).
 Svizzera
 –
 
-257
+261
 
 0.632.31
 
@@ -14104,7 +14219,7 @@ Servizi di manutenzione e riparazione
 
 6112, 6122, 633, 886
 
-Servizi di trasporto terrestre117, compresi quelli
+Servizi di trasporto terrestre118, compresi quelli
 effettuati con veicoli blindati e i servizi di corriere,
 ma esclusi i trasporti di posta
 
@@ -14123,7 +14238,7 @@ di trasporti per ferrovia) e per via aerea
 
 Servizi di telecomunicazione
 
-752118
+752119
 
 Servizi finanziari:
 
@@ -14135,7 +14250,7 @@ servizi assicurativi
 
 b)
 
-servizi bancari e d’investimento119
+servizi bancari e d’investimento120
 
 812, 814
 
@@ -14155,7 +14270,7 @@ Servizi di studio di mercato e di sondaggio
 Servizi di consulenza nel campo della gestione e
 servizi connessi
 
-865, 866120
+865, 866121
 
 867
 Servizi d’architettura; servizi d’ingegneria,
@@ -14164,20 +14279,20 @@ del paesaggio, servizi connessi di consultazione scientifica e tecnica; servizi 
 e di analisi tecnica
 Servizi pubblicitari
 
-117
 118
+119
 
 871
 
 Esclusi i servizi di trasporto per ferrovia.
 Esclusi i servizi di telefonia vocale, di telex, di radiotelefonia, di radioavviso e di
 telecomunicazione via satellite.
-119 Esclusi gli appalti di servizi finanziari relativi a emissione, acquisto, vendita e
+120 Esclusi gli appalti di servizi finanziari relativi a emissione, acquisto, vendita e
 trasferimento di titoli o di altri strumenti finanziari, come pure dei servizi forniti dalle
 banche centrali.
-120 Esclusi i servizi d’arbitraggio e di conciliazione.
+121 Esclusi i servizi d’arbitraggio e di conciliazione.
 
-258
+262
 
 0.632.31
 
@@ -14200,16 +14315,16 @@ rifiuti: servizi di risanamento e servizi affini
 Gli impegni presi dagli Stati membri nel campo dei servizi in forza dell’allegato,
 compresi quelli relativi all’edilizia, sono circoscritti agli impegni iniziali specificati
 negli elenchi degli impegni specifici del 15 aprile 1994 presentati nell’ambito
-dell’Accordo generale sugli scambi di servizi121.
+dell’Accordo generale sugli scambi di servizi122.
 Il presente allegato non si applica:
 
-121
 122
+123
 
 1.
 
 agli appalti di servizi aggiudicati a un ente che sia esso stesso un’amministrazione aggiudicatrice ai sensi del presente allegato e degli allegati 1, 2 o 3
-dell’AAP122 in base a un diritto esclusivo, di cui tale ente beneficia in forza
+dell’AAP123 in base a un diritto esclusivo, di cui tale ente beneficia in forza
 di disposizioni legislative, regolamentari o amministrative pubblicate;
 
 2.
@@ -14238,7 +14353,7 @@ appalti relativi alle fasce orarie per le trasmissioni.
 RS 0.632.20 All. 1B
 RS 0.632.231.422
 
-259
+263
 
 0.632.31
 
@@ -14287,11 +14402,11 @@ Altri servizi
 
 Gli impegni presi dagli Stati membri nell’ambito dei servizi di costruzione conformemente al presente allegato sono circoscritti agli impegni iniziali specificati negli
 elenchi degli impegni specifici del 15 aprile 1994 presentati nell’ambito
-dell’Accordo generale sugli scambi di servizi123 (GATS).
+dell’Accordo generale sugli scambi di servizi124 (GATS).
 
-123
+124
 
-260
+264
 
 RS 0.632.20 All. 1B
 
@@ -14304,15 +14419,15 @@ Provvedimenti notificati dagli Stati membri
 Provvedimenti notificati dalla Svizzera:
 –
 
-124
+125
 
 I mezzi di ricorso di cui all’articolo 9 dell’allegato introdotti nei Cantoni e
 nei Comuni per gli appalti inferiori alle soglie disposte dalla legge federale
-sul mercato interno del 6 ottobre 1995124.
+sul mercato interno del 6 ottobre 1995125.
 
 RS 943.02
 
-261
+265
 
 0.632.31
 
@@ -14353,7 +14468,7 @@ attribuiscono per fini diversi dal perseguimento delle loro attività di cui all
 dell’allegato, ovvero per perseguire le proprie attività al di fuori di ciascuno Stato
 membro, non utilizzando la rete o l’area geografica di tale Stato membro.
 
-262
+266
 
 AELS. Conv.
 
@@ -14389,7 +14504,7 @@ agli acquisti che esercitano un’attività ai sensi dell’articolo 2(a) dell�
 questi contratti hanno per oggetto il rifinanziamento secondo il modello «sale and
 lease back» di un appalto aggiudicato conformemente alle regole dell’allegato.
 
-263
+267
 
 0.632.31
 
@@ -14398,7 +14513,7 @@ Ordinamento tariffale AELS
 Allegato R – Appendice 14
 
 Procedure di aggiudicazione e di contestazione
-Le seguenti disposizioni dell’AAP125 sono applicabili all’allegato:
+Le seguenti disposizioni dell’AAP126 sono applicabili all’allegato:
 Articolo II
 
 Valutazione degli appalti
@@ -14472,9 +14587,9 @@ Articolo XXIV (6) (a & b)
 
 Disposizioni finali (Rettifiche o modifiche)
 
-125
+126
 
-264
+268
 
 RS 0.632.231.422
 
@@ -14486,18 +14601,18 @@ Allegato S
 Organi, comitati e altri organismi istituiti dal Consiglio
 (art. 43 par. 3 della Convenzione)
 Comitati
-1. ...126
-2. Comitato degli esperti in materia di ostacoli tecnici agli scambi127
-3. Comitato degli esperti in materia di origine e dogana128
-4. ...129
-5. Comitato economico130
-6. ...131
-7. Comitato di parlamentari132
-8. Comitato consultivo133
-9. Comitato del bilancio134
-10. Commissione di revisione dei conti135
-11. ...136
-12. Comitato per le relazioni con i Paesi terzi137
+1. ...127
+2. Comitato degli esperti in materia di ostacoli tecnici agli scambi128
+3. Comitato degli esperti in materia di origine e dogana129
+4. ...130
+5. Comitato economico131
+6. ...132
+7. Comitato di parlamentari133
+8. Comitato consultivo134
+9. Comitato del bilancio135
+10. Commissione di revisione dei conti136
+11. ...137
+12. Comitato per le relazioni con i Paesi terzi138
 13. Comitato in materia di sementi (allegato E)
 14. Comitato in materia di agricoltura biologica (allegato F)
 15. Comitato istituito nell’allegato I
@@ -14505,8 +14620,7 @@ Comitati
 17. Comitato in materia di trasporti terrestri (allegato P)
 18. Comitato in materia di trasporto aereo (allegato Q)
 19. Comitato in materia di appalti pubblici (allegato R)
-20. Comitato di facilitazione del commercio138
-126
+20. Comitato di facilitazione del commercio139
 127
 128
 129
@@ -14519,6 +14633,7 @@ Comitati
 136
 137
 138
+139
 
 Dec. del Consiglio n. 2/2010 (RU 2010 3531).
 Dec. del Consiglio n. 10/84, emendata dalle Dec. n. 8/88 e 4/94.
@@ -14536,16 +14651,16 @@ Dec. del Consiglio n. 2/2010 (RU 2010 3531).
 Dec. del Consiglio n. 2/96.
 Dec. del Consiglio n. 1/2010 (RU 2010 3989).
 
-265
+269
 
 0.632.31
 
 Gruppo di esperti
-1. a 6. ...139
+1. a 6. ...140
 
-139
+140
 
-266
+270
 
 Dec. del Consiglio n. 2/2010 (RU 2010 3531).
 
@@ -14596,7 +14711,7 @@ formulare proposte orali.
 del tribunale arbitrale. Con l’accordo delle parti della controversia, è possibile prorogare questo termine di tre mesi.
 10. Le parti della controversia si assumono in misura uguale le spese del tribunale
 arbitrale, compresi gli onorari dei suoi membri. Gli onorari e le spese dovuti ai
-267
+271
 
 0.632.31
 
@@ -14648,7 +14763,7 @@ un effetto equivalente al pregiudizio subìto.
 giorni dalla data della richiesta di cui al paragrafo 2 o entro un altro termine pattuito
 dalle parti della controversia.
 
-268
+272
 
 AELS. Conv.
 
@@ -14662,7 +14777,7 @@ dell’AELS del 21 giugno 2001, il Regno di Norvegia può esentare il territorio
 Svalbard dall’applicazione della Convenzione, eccetto nell’ambito degli scambi di
 merci.
 
-269
+273
 
 0.632.31
 
@@ -14700,7 +14815,7 @@ Allegato VI
 Allegato VII
 Allegato VIII
 
-270
+274
 
 Allegato Dbis della Convenzione – Elenco delle concessioni
 tariffali relative ai prodotti agricoli
@@ -14786,7 +14901,7 @@ Allegato XIII
 Allegato XIV
 Allegato XV
 
-271
+275
 
 0.632.31
 
@@ -14854,7 +14969,7 @@ della Norvegia e della Svizzera relativa al protocollo 1, appendice 2 dell’all
 I plenipotenziari degli Stati dell’AELS hanno infine preso atto dell’errata corrige
 allegata al presente Atto finale.
 
-272
+276
 
 0.632.31
 
@@ -14896,7 +15011,7 @@ Entrata in vigore
 2002
 2002
 
-273
+277
 
 0.632.31
 
@@ -14906,17 +15021,17 @@ Dichiarazione comune
 
 Evoluzione del diritto
 Gli Stati membri assicurano un aggiornamento regolare della Convenzione in modo
-da adeguarla all’evoluzione dell’Accordo sullo Spazio economico europeo140 e agli
-Accordi bilaterali del 21 giugno 1999141 tra la Confederazione Svizzera, da una
+da adeguarla all’evoluzione dell’Accordo sullo Spazio economico europeo141 e agli
+Accordi bilaterali del 21 giugno 1999142 tra la Confederazione Svizzera, da una
 parte, e la CE ed eventualmente i suoi Stati membri, dall’altra. Nei tre mesi successivi all’entrata in vigore dell’Accordo di emendamento della Convenzione istitutiva
 dell’AELS del 21 giugno 2001, gli Stati membri adeguano la Convenzione tenendo
 conto degli sviluppi comuni dell’Accordo SEE e degli Accordi bilaterali Svizzera–
 CE.
 
-140
 141
+142
 
-274
+278
 
 FF 1992 IV 481
 RS 0.142.112.681, 0.172.052.68, 0.420.513.1, 0.740.72, 0.748.127.192.68, 0.916.026.81,
@@ -14938,7 +15053,7 @@ particolare le notifiche, le consultazioni e gli scambi di informazioni, allo sc
 facilitare un’applicazione efficace dell’articolo 18 (ex art. 15). Gli Stati membri
 concludono accordi di cooperazione qualora lo ritengano auspicabile.
 
-275
+279
 
 0.632.31
 
@@ -14953,7 +15068,7 @@ reciproco riconoscimento in materia di valutazione della conformità a condizion
 che le modalità previste agli articoli 53 e 59 della Convenzione (versione consolidata) e all’articolo 10 dell’allegato I non ostacolino il buon funzionamento della cooperazione in questo ambito, anche nei confronti della Comunità europea. Gli Stati
 membri riesaminano tali modalità se necessario.
 
-276
+280
 
 AELS. Conv.
 
@@ -14965,17 +15080,17 @@ sul reciproco riconoscimento in materia di valutazione
 della conformità e dell’Accordo sul reciproco riconoscimento
 tra la Svizzera e la CE
 Gli Stati membri convengono che l’allegato deve essere applicato parallelamente
-all’accordo tra la Svizzera e la CE sul reciproco riconoscimento in materia di valutazione della conformità142.
+all’accordo tra la Svizzera e la CE sul reciproco riconoscimento in materia di valutazione della conformità143.
 Gli Stati membri si impegnano ad aggiornare le appendici dell’allegato I (versione
 consolidata) al più tardi un mese dopo l’entrata in vigore di quest’ultimo.
 Per evitare ogni dubbio gli Stati membri confermano che, ai sensi dell’allegato, i
 rapporti, i certificati, le autorizzazioni e i marchi di conformità rilasciati da organismi riconosciuti in virtù dell’ARR tra la Svizzera e la CE sono accettati.
 
-142
+143
 
 RS 0.946.526.81
 
-277
+281
 
 0.632.31
 
@@ -14997,7 +15112,7 @@ delle sperimentazioni cliniche nella Comunità europea, il reciproco riconoscime
 del controllo ufficiale di dette sperimentazioni dovrà essere esaminato dettagliatamente in un futuro prossimo e le modalità pratiche dovranno essere fissate in un
 capitolo distinto.
 
-278
+282
 
 AELS. Conv.
 
@@ -15009,7 +15124,7 @@ Per quanto concerne gli articoli 8 paragrafi 2 e 3 e 26 dell’allegato P sui tr
 terrestri (versione consolidata), gli Stati membri dichiarano di riesaminare gli accordi conclusi in considerazione delle proprie esperienze e dei propri bisogni. La Svizzera trasmetterà regolarmente al Consiglio le statistiche e le informazioni riguardanti
 l’utilizzazione dei contingenti per i veicoli pesanti.
 
-279
+283
 
 0.632.31
 
@@ -15021,7 +15136,7 @@ Protezione degli investimenti in relazione con Stati terzi
 Gli Stati membri intendono convenire linee direttive comuni per proteggere gli
 investimenti dei loro rispettivi investitori in Stati terzi.
 
-280
+284
 
 AELS. Conv.
 
@@ -15036,10 +15151,10 @@ disoccupazione, le disposizioni di cui ai paragrafi 1.2 e 1.3 del protocollo 1, 
 mercato del lavoro di Norvegia e Svizzera prima dell’entrata in vigore dell’Accordo
 di emendamento della Convenzione istitutiva dell’AELS del 21 giugno 2001.
 
-281
+285
 
 0.632.31
 
-282
+286
 
 Ordinamento tariffale AELS
