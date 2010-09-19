@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/268"
 title: "Europäisches Übereinkommen vom 1. Juli 1970 über die Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals (AETR) (mit Anhang)"
 short: "AETR"
 lang: "de"
-version: "2007-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20070216/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-268-20070216-de-pdf-a.pdf"
+version: "2010-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20100920/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-268-20100920-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19992
 Ratifikationsurkunde von der Schweiz hinterlegt am 7. April 2000
 In Kraft getreten für die Schweiz am 4. Oktober 2000
 
-(Stand am 16. Februar 2007)
+(Stand am 20. September 2010)
 
 Die Vertragsparteien,
 von dem Wunsche geleitet, die Entwicklung und Verbesserung des internationalen
@@ -70,23 +70,22 @@ AS 2003 1764
 1
 
 0.822.725.22
+e)
 
 Arbeitnehmerschutz
-
-e)
 
 «miteinander verbundene Fahrzeuge» solche miteinander verbundenen
 Fahrzeuge, die am Strassenverkehr als Einheit teilnehmen;
 
-f)
+f)3 «höchstzulässige Gesamtmasse» die von der zuständigen Behörde des Zulassungsstaates als zulässig erklärte Höchstmasse des beladenen Fahrzeugs;
+g)4 «Beförderung im Strassenverkehr» jede ganz oder teilweise auf einer öffentlichen Straße durchgeführte Fahrt eines zum Personen- oder Sachentransport
+verwendeten leeren oder beladenen Fahrzeugs;
 
-«höchstzulässiges Gesamtgewicht» das Höchstgewicht des beladenen Fahrzeugs, das von der zuständigen Behörde des Zulassungsstaats als zulässig
-erklärt wurde;
+3
+4
+5
 
-g)
-
-«Strassenverkehr» jede Fortbewegung eines zum Personen- oder Sachentransport benutzten leeren oder beladenen Fahrzeugs auf Strassen, zu denen
-die Öffentlichkeit Zugang hat;
+2
 
 h)
 
@@ -107,11 +106,12 @@ die Beförderung von Arbeitnehmern zur Arbeitsstelle und von dort zu ihrer
 Wohnung und die Beförderung von Schülern zur Lehranstalt und von dort zu
 ihrer Wohnung – werden als «Sonderformen des Linienverkehrs» bezeichnet;
 
-j)
+j)5
 
-«Führer» jede Person, gleichviel ob im Arbeitsverhältnis stehend oder nicht,
+«Fahrer» jede Person, gleichviel ob im Arbeitsverhältnis stehend oder nicht,
 die das Fahrzeug, sei es auch nur für kurze Zeit, selbst lenkt oder sich im
-Fahrzeug befindet, um es gegebenenfalls lenken zu können;
+Rahmen ihrer Funktion im Fahrzeug befindet, um es gegebenenfalls lenken zu
+können;
 
 k)
 
@@ -125,69 +125,185 @@ eingesetzten Fahrzeugs begleitet und beauftragt ist, insbesondere die
 Fahrausweise oder sonstigen Ausweise, die zur Fahrt berechtigen, zu
 verkaufen und zu kontrollieren;
 
-l)
-
-«Woche» der Zeitraum zwischen Montag 00.00 Uhr und Sonntag 24.00 Uhr;
-
-m) «Ruhezeit» jeden ununterbrochenen Zeitraum von mindestens 1 Stunde, in
-dem der Fahrer frei über seine Zeit verfügen kann.
-
-2
+Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
 
 Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
 
-Art. 2
+l)
 
 0.822.725.22
 
-Geltungsbereich
+«Woche» der Zeitraum zwischen Montag 00.00 Uhr und Sonntag 24.00 Uhr;
 
-1. Dieses Übereinkommen gilt im Hoheitsgebiet einer Vertragspartei für den internationalen Strassenverkehr mit jedem Fahrzeug, das im Hoheitsgebiet dieser oder
-einer anderen Vertragspartei zugelassen ist.
-2. Jedoch
-a)
+m)6 «Ruhezeit» jeden ununterbrochenen Zeitraum, in dem der Fahrer frei über
+seine Zeit verfügen kann;
+n)7 «Unterbrechung» jeden Zeitraum, in dem der Fahrer nicht berechtigt ist, das
+Fahrzeug zu lenken oder andere Aufgaben wahrzunehmen, und der dem
+Fahrer ausschliesslich dazu dient, sich auszuruhen;
+o)8 «tägliche Ruhezeit» den Zeitraum im Verlauf eines Tages, in dem ein Fahrer
+frei über seine Zeit verfügen kann und der eine «regelmässige tägliche Ruhezeit» oder eine «reduzierte tägliche Ruhezeit» sein kann:
+– «regelmässige tägliche Ruhezeit» ist eine Ruhezeit von mindestens
+11 Stunden Dauer. Diese tägliche Ruhezeit kann auch in zwei Tranchen
+bezogen werden, wovon die erste ein ununterbrochener Zeitraum von
+mindestens 3 Stunden und die zweite ein ununterbrochener Zeitraum von
+mindestens 9 Stunden sein muss,
+– «reduzierte tägliche Ruhezeit» ist eine Ruhezeit von mindestens 9 Stunden, aber weniger als 11 Stunden;
+p)9 «wöchentliche Ruhezeit» den wöchentlichen Zeitraum, in dem ein Fahrer frei
+über seine Zeit verfügen kann und der eine «regelmässige wöchentliche Ruhezeit» oder eine «reduzierte wöchentliche Ruhezeit» sein kann:
+– «regelmässige wöchentliche Ruhezeit» ist eine Ruhezeit von mindestens
+45 Stunden Dauer,
+– «reduzierte wöchentliche Ruhezeit» ist eine Ruhezeit von weniger als 45
+Stunden. Diese kann, vorbehaltlich der in Artikel 8 Absatz 6 dieses
+Übereinkommens aufgeführten Bedingungen, auf ein Minimum von 24
+aufeinander folgenden Stunden reduziert werden;
+q)10 «andere Aufgaben» jede Tätigkeit mit Ausnahme der Fahrtätigkeit, einschliesslich jeder für denselben oder einen anderen Arbeitgeber durchgeführten Tätigkeit innerhalb oder ausserhalb des Transportsektors. Die
+Wartezeit und die Nicht-Lenkzeit, die in einem fahrenden Fahrzeug, auf einer
+Fähre oder in einem Zug verbracht werden, gelten nicht als «andere Aufgaben»;
 
-braucht eine Vertragspartei dieses Übereinkommen auf Mitglieder des
-Fahrpersonals nicht anzuwenden, die in der Regel nur in ihrem Hoheitsgebiet
-beschäftigt sind, wenn sie dieses während einer Beförderung im internationalen Strassenverkehr nicht verlassen;
+6
+7
+8
+9
+10
 
-b)
+Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
 
-gilt vorbehaltlich einer abweichenden Vereinbarung zwischen Vertragsparteien, deren Hoheitsgebiet befahren wird, dieses Übereinkommen nicht für
-den Sachentransport im internationalen Strassenverkehr mit
-1. Fahrzeugen, die zum Sachentransport dienen und deren zulässiges Gesamtgewicht, einschliesslich Anhänger oder Sattelanhänger,
-3,5 Tonnen nicht übersteigt;
-2. Fahrzeugen, die zum Personentransport dienen und die nach ihrer Bauart
-und Ausstattung geeignet und dazu bestimmt sind, bis zu neun Personen
-– einschliesslich des Führers – zu befördern;
-3. Fahrzeugen, die zum Personentransport im Linienverkehr dienen, wenn
-die Linienstrecke nicht mehr als 50 km beträgt;
-4. Fahrzeugen mit einer zulässigen Höchstgeschwindigkeit von nicht mehr
-als 30 km/h;
-5. Fahrzeugen, die von den Streitkräften, dem Zivilschutz, der Feuerwehr
-und den für die Aufrechterhaltung der öffentlichen Ordnung zuständigen
-Kräften selbst oder unter deren Aufsicht verwendet werden;
-6. Fahrzeugen, die von den zuständigen Stellen für Kanalisation, Hochwasserschutz, der Wasser-, Gas- und Elektrizitätswerke, der Strassenbauämter, der Müllabfuhr, des Telegrafen- und Fernsprechdienstes,
-des Postsachenbeförderungsdienstes, von Rundfunk und Fernsehen
-oder für die Erkennung von Rundfunk- und Fernsehübertragungen oder -empfang eingesetzt werden;
-7. Fahrzeugen, die in Notfällen oder für Rettungsmassnahmen eingesetzt
-werden;
-8. Spezialfahrzeugen für ärztliche Aufgaben;
-9. Fahrzeugen, die für Beförderungen im Zirkus- oder Schaustellergewerbe
-verwendet werden;
-10. besonderen Pannenhilfefahrzeugen;
-11. Fahrzeugen, mit denen zum Zwecke der technischen Entwicklung oder
-bei Reparatur- oder Wartungsarbeiten Probefahrten auf der Strasse gemacht werden, und neuen oder umgebauten Fahrzeugen, die noch nicht
-in Betrieb genommen worden sind;
-12. Fahrzeugen, die zum nichtgewerblichen Sachentransport, für private
-Zwecke verwendet werden;
 3
 
 0.822.725.22
 
 Arbeitnehmerschutz
 
-13. Fahrzeugen, die zum Abholen von Milch bei landwirtschaftlichen Betrieben und zur Rückgabe von Milchbehältern oder von Milcherzeugnissen für Futterzwecke an diese Betriebe verwendet werden.
+r)11 «Lenkzeit» die Lenkzeit, die automatisch oder halbautomatisch oder manuell
+gemäss den im vorliegenden Übereinkommen definierten Bedingungen erfasst wird;
+s)12 «Tageslenkzeit» die summierte Gesamtlenkzeit zwischen dem Ende einer
+täglichen Ruhezeit und dem Beginn der darauf folgenden täglichen Ruhezeit
+oder zwischen einer täglichen und einer wöchentlichen Ruhezeit;
+t)13 «wöchentliche Lenkzeit» die summierte Gesamtlenkzeit innerhalb einer
+Woche;
+u)14 «Lenkzeit» die summierte Lenkzeit zwischen dem Zeitpunkt, an dem der
+Fahrer sich nach einer Ruhezeit oder einer Pause ans Steuer setzt, und dem
+Zeitpunkt, an dem er eine Ruhezeit oder Pause einlegt. Die Lenkzeit kann
+ununterbrochen oder unterbrochen sein;
+v)15 «Mehrfachbesatzung» den Fall, in dem während einer Lenkdauer zwischen
+zwei aufeinander folgenden täglichen Ruhezeiten oder zwischen einer täglichen und einer wöchentlichen Ruhezeit mindestens zwei Fahrer im Fahrzeug
+zum Lenken eingesetzt sind. Während der ersten Stunde der Mehrfachbesatzung ist die Anwesenheit eines anderen Fahrers oder anderer Fahrer fakultativ, während der restlichen Fahrtdauer jedoch obligatorisch;
+w)16 «Verkehrsunternehmen» jede natürliche oder juristische Person und jede
+Vereinigung oder Gruppe von Personen ohne Rechtspersönlichkeit mit oder
+ohne Erwerbszweck sowie jede eine eigene Rechtspersönlichkeit besitzende
+oder einer Behörde mit Rechtspersönlichkeit unterstehende offizielle Stelle,
+die Strassentransporte auf Rechnung Dritter oder auf eigene Rechnung
+durchführt;
+Art. 217
+
+Geltungsbereich
+
+1. Dieses Übereinkommen gilt im Hoheitsgebiet jeder Vertragspartei für den internationalen Strassenverkehr mit jedem Fahrzeug, das im Hoheitsgebiet dieser oder
+einer anderen Vertragspartei zugelassen ist.
+
+11
+12
+13
+14
+15
+16
+17
+
+4
+
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+
+0.822.725.22
+
+2. Jedoch gilt, vorbehaltlich einer abweichenden Vereinbarung zwischen Vertragsparteien, deren Hoheitsgebiet befahren wird, dieses Übereinkommen nicht für den
+Sachentransport im internationalen Strassenverkehr mit:
+a)
+
+Fahrzeugen, die zum Sachentransport dienen und deren zulässige Gesamtmasse, einschliesslich Anhänger oder Sattelanhänger, 3,5 Tonnen nicht
+übersteigt;
+
+b)
+
+Fahrzeugen, die zum Personentransport dienen und die nach ihrer Bauart und
+Ausstattung geeignet und dazu bestimmt sind, bis zu neun Personen – einschliesslich des Fahrers – zu befördern;
+
+c)
+
+Fahrzeugen, die zum Personentransport im Linienverkehr dienen, sofern die
+Linienstrecke nicht mehr als 50 km beträgt;
+
+d)
+
+Fahrzeugen mit einer zulässigen Höchstgeschwindigkeit von nicht mehr als
+40 km/h;
+
+e)
+
+Fahrzeugen, die von der Armee, dem Zivilschutz, der Feuerwehr und den für
+die Aufrechterhaltung der öffentlichen Ordnung zuständigen Stellen verwendet oder von diesen ohne Fahrer gemietet werden, wenn der Transport
+unter die eigentlichen Aufgaben dieser Stellen fällt und unter deren Leitung
+durchgeführt wird;
+
+f)
+
+Fahrzeugen, die in Notfällen oder für Rettungsmassnahmen, einschliesslich
+nicht gewerblicher Transporte für humanitäre Hilfe, eingesetzt werden;
+
+g)
+
+Spezialfahrzeugen für ärztliche Aufgaben;
+
+h)
+
+Fahrzeugen, die für die Pannenhilfe speziell ausgerüstet sind und innerhalb
+eines Umkreises von 100 km um ihren Standort eingesetzt werden;
+
+i)
+
+Fahrzeugen, mit denen zum Zweck der technischen Entwicklung oder bei
+Reparatur- oder Wartungsarbeiten Probefahrten auf der Strasse gemacht
+werden, und neuen oder umgebauten Fahrzeugen, die noch nicht in Betrieb
+genommen worden sind;
+
+j)
+
+Fahrzeugen mit einer zulässigen Gesamtmasse von höchstens 7,5 Tonnen, die
+für nichtgewerbliche Sachentransporte eingesetzt werden;
+
+k)
+
+Nutzfahrzeugen, die nach geltendem Recht der Vertragspartei, auf deren
+Hoheitsgebiet sie benützt werden, als historisch gelten und die nicht für gewerbliche Sachen- oder Personentransporte eingesetzt werden.
+
 Art. 3
 
 Anwendungen von Bestimmungen des Übereinkommens
@@ -195,11 +311,23 @@ auf den Strassenverkehr mit Fahrzeugen aus Nichtvertragsstaaten
 
 1. Jede Vertragspartei wendet in ihrem Hoheitsgebiet auf den internationalen Strassenverkehr mit Fahrzeugen, die in Nichtvertragsstaaten zugelassen sind, mindestens
 ebenso strenge Bestimmungen an, wie in den Artikeln 5–10 vorgesehen sind.
-2. Es bleibt jeder Vertragspartei überlassen, bei einem Fahrzeug, das in einem
-Nichtvertragsstaat zugelassen ist, anstelle eines Kontrollgerätes, das den Spezifikationen im Anhang dieses Übereinkommens entspricht, nur Tageskontrollblätter zu
-verlangen, die vom Führer handschriftlich auszufüllen sind.
+
+5
+
+0.822.725.22
+
+Arbeitnehmerschutz
+
+2.18 a) Es bleibt jedoch jeder Vertragspartei überlassen, bei einem Fahrzeug, das in
+einem Nichtvertragsstaat zugelassen ist, anstelle eines Kontrollgeräts, das den
+Spezifikationen im Anhang dieses Übereinkommens entspricht, nur Tageskontrollblätter zu verlangen. Diese sind von jedem Mitglied des Fahrpersonals handschriftlich auszufüllen, und zwar für den Zeitraum seit der Einfahrt
+in das Hoheitsgebiet der ersten Vertragspartei.
+b)
+
 Art. 4
 
+Zu diesem Zweck erfasst jedes Mitglied des Fahrpersonals auf dem Einlageblatt die Zeit, die es für seine berufliche Tätigkeit und seine Ruhezeiten aufgewendet hat. Dabei sind die entsprechenden grafischen Symbole zu verwenden, wie sie in Artikel 12 des Anhangs zu diesem Übereinkommen
+definiert werden.
 Allgemeine Grundsätze
 
 Jede Vertragspartei kann höhere Mindestwerte oder niedrigere Höchstwerte als nach
@@ -229,11 +357,16 @@ Die im Personenverkehr im Umkreis von mehr als 50 km um den Standort des
 Fahrzeugs eingesetzten Fahrer müssen ausserdem
 a)
 
-4
+18
+
+6
 
 mindestens ein Jahr lang die Tätigkeit eines im Güterverkehr eingesetzten
 Fahrers von Fahrzeugen mit einem zulässigen Höchstgewicht von mehr als
 3,5 Tonnen ausgeübt haben, oder
+
+Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
 
 Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
 
@@ -251,106 +384,182 @@ Inhaber eines Befähigungsnachweises über den erfolgreichen Abschluss
 einer von einer der Vertragsparteien anerkannten Ausbildung für Fahrer im
 Personenkraftverkehr sein.
 
-Art. 6
+Art. 619
 
 Lenkzeiten
 
-1. Die nachstehend «Tageslenkzeit» genannte Gesamtlenkzeit zwischen zwei täglichen Ruhezeiten oder einer täglichen und einer wöchentlichen Ruhezeit darf
-9 Stunden nicht überschreiten. Sie darf zweimal pro Woche auf 10 Stunden verlängert
-werden.
-Der Fahrer muss nach höchstens sechs Tageslenkzeiten eine wöchentliche Ruhezeit
-im Sinne von Artikel 8 Absatz 3 einlegen.
-Die wöchentliche Ruhezeit kann bis zum Ende des sechsten Tages verschoben
-werden, falls die Gesamtlenkzeit während der sechs Tage nicht die Höchstdauer
-übersteigt, die sechs Tageslenkzeiten entspricht.
-Im internationalen Personenverkehr, ausser dem Linienverkehr, werden die in den
-Unterabsätzen 2 und 3 genannten Zahlenangaben «sechs» und «sechsten» durch
-«zwölf» und «zwölften» ersetzt.
-2. Die Gesamtlenkzeit darf innerhalb eines Zeitraums von zwei aufeinander folgenden Wochen 90 Stunden nicht überschreiten.
+1. Die Tageslenkzeit im Sinne von Artikel 1 Buchstabe s dieses Übereinkommens
+darf 9 Stunden nicht überschreiten. Sie darf höchstens zweimal pro Woche auf
+maximal 10 Stunden verlängert werden.
+2. Die wöchentliche Lenkzeit im Sinne von Artikel 1 Buchstabe t dieses Übereinkommens darf 56 Stunden nicht überschreiten.
+3. Die während zwei aufeinander folgenden Wochen summierte Gesamtlenkzeit darf
+90 Stunden nicht überschreiten.
+4. Die Lenkzeit umfasst alle in den Hoheitsgebieten der Vertragsparteien oder der
+Nicht-Vertragsparteien geleisteten Lenkzeiten.
+5. Der Fahrer erfasst die Zeiten im Sinne von Artikel Buchstabe q sowie alle Lenkzeiten in einem Fahrzeug, das für gewerbliche Zwecke ausserhalb des Anwendungsbereichs des vorliegenden Übereinkommens verwendet wird, als «andere
+Aufgaben»; zudem erfasst er die verbrachten Bereitschaftszeiten im Sinne von Artikel
+12 Absatz 3 Buchstabe c des Anhangs zu diesem Übereinkommen. Diese Zeiten sind
+entweder handschriftlich auf einem Einlageblatt oder einem Ausdruck oder manuell
+in das Kontrollgerät einzugeben.
 Art. 7
 
 Unterbrechungen
 
-1. Nach einer Lenkzeit von 41/2 Stunden ist eine Unterbrechung von mindestens
-45 Minuten einzulegen, sofern der Führer keine Ruhezeit nimmt.
-2. Diese Unterbrechung kann durch Unterbrechungen von jeweils mindestens
-15 Minuten ersetzt werden, die in die Lenkzeit oder unmittelbar nach dieser so
-einzufügen sind, dass Absatz 1 eingehalten wird.
-3. Der Führer darf während dieser Unterbrechungen keine anderen Arbeiten ausführen. Für die Anwendung dieses Artikels gelten die Wartezeit und die
-Nicht-Lenkzeit, die in einem fahrenden Fahrzeug, auf einer Fähre oder in einem Zug
-verbracht werden, nicht als «andere Arbeiten».
-4. Nach diesem Artikel eingelegte Unterbrechungen dürfen nicht als tägliche Ruhezeit betrachtet werden.
-Art. 8
+1.20
 
-Ruhezeiten
+Nach einer Lenkzeit von viereinhalb Stunden muss der Fahrer eine ununterbrochene Pause von mindestens 45 Minuten einlegen, sofern er keine Ruhezeit
+nimmt.
 
-1. Der Führer legt innerhalb jeden Zeitraumes von 24 Stunden eine tägliche Ruhezeit
-von mindestens 11 zusammenhängenden Stunden ein, die höchstens dreimal pro
-Woche auf nicht weniger als 9 zusammenhängende Stunden verkürzt werden darf,
-5
+2.21 Diese Unterbrechung im Sinne von Artikel 1 Buchstabe n dieses Übereinkommens kann durch eine Unterbrechung von 15 Minuten, gefolgt von einer Unterbrechung von mindestens 30 Minuten, ersetzt werden. Jede dieser beiden Unterbrechungen ist in die Lenkzeit oder unmittelbar danach so einzufügen, dass die
+Bestimmungen von Absatz 1 eingehalten werden.
+
+19
+20
+21
+
+Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+
+7
 
 0.822.725.22
 
 Arbeitnehmerschutz
 
-sofern bis zum Ende der folgenden Woche eine entsprechende Ruhezeit zum Ausgleich gewährt wird.
-Die Ruhezeit kann an den Tagen, an denen sie nicht nach Unterabsatz 1 verkürzt wird,
-innerhalb von 24 Stunden in zwei oder drei Zeitabschnitten genommen werden, von
-denen einer mindestens 8 zusammenhängende Stunden betragen muss. In diesem
-Falle erhöht sich die Mindestruhezeit auf 12 Stunden.
-2. Während jeden Zeitraumes von 30 Stunden, in dem sich mindestens zwei Führer
-im Fahrzeug befinden, muss jeder von ihnen eine tägliche Ruhezeit von mindestens 8
-zusammenhängenden Stunden einlegen.
-3. In jeder Woche muss eine der in den Absätzen 1 und 2 genannten Ruhezeiten als
-wöchentliche Ruhezeit auf insgesamt 45 zusammenhängende Stunden ausgedehnt
-werden. Diese Ruhezeit kann am Standort des Fahrzeugs oder am Wohnort des
-Führers auf eine Mindestdauer von 36 zusammenhängenden Stunden oder ausserhalb
-dieser Orte auf eine Mindestdauer von 24 zusammenhängenden Stunden verkürzt
-werden. Jede Verkürzung ist durch eine zusammenhängende Ruhezeit auszugleichen,
-die vor Ende der auf die betreffende Woche folgenden dritten Woche zu nehmen ist.
-4. Eine wöchentliche Ruhezeit, die in einer Woche beginnt und in die darauf folgende
-Woche hineinreicht, kann der einen oder anderen der beiden Wochen zugerechnet
-werden.
-5. Im Personenverkehr, auf den Artikel 6 Absatz 1 Unterabsatz 4 anzuwenden ist,
-kann eine wöchentliche Ruhezeit auf die Woche übertragen werden, die auf die
-Woche folgt, für welche die Ruhezeit genommen werden muss, und an die wöchentliche Ruhezeit dieser zweiten Woche angehängt werden.
-6. Jede als Ausgleich für die Verkürzung der täglichen und/oder der wöchentlichen
-Ruhezeit genommene Ruhezeit muss zusammen mit einer anderen mindestens
-achtstündigen Ruhezeit genommen werden und ist dem Betroffenen auf dessen
-Antrag hin am Aufenthaltsort des Fahrzeugs oder am Wohnort des Fahrers zu gewähren.
-7. Die tägliche Ruhezeit kann im Fahrzeug verbracht werden, sofern es mit einer
-Schlafkabine ausgestattet ist und nicht fährt.
-8. Begleitet ein Führer im Güter- oder Personenverkehr ein Fahrzeug, das auf einem
-Fährschiff oder mit der Eisenbahn befördert wird, so darf abweichend von Absatz 1
-die tägliche Ruhezeit einmal unterbrochen werden, sofern folgende Voraussetzungen
-erfüllt sind:
+3.22 Für die Anwendung dieses Artikels gelten die Wartezeit und die Nicht-Lenkzeit,
+die in einem fahrenden Fahrzeug, auf einer Fähre oder in einem Zug verbracht
+werden, nicht als «andere Aufgaben» im Sinne Artikel 1 Buchstabe q dieses Übereinkommens und können als «Unterbrechungen» betrachtet werden.
+4. Nach diesem Artikel eingelegte Unterbrechungen dürfen nicht als tägliche Ruhezeit betrachtet werden.
+Art. 823
 
-6
+Ruhezeiten
 
-–
+1. Der Fahrer muss tägliche und wöchentliche Ruhezeiten im Sinne von Artikel 1
+Buchstaben o und p einhalten.
+2. Innerhalb von vierundzwanzig Stunden nach dem Ende seiner vorangegangenen
+täglichen oder wöchentlichen Ruhezeit muss der Fahrer eine neue tägliche Ruhezeit
+genommen haben.
+Beträgt der Teil der täglichen Ruhezeit, der in diesen 24-Stunden-Zeitraum fällt,
+mindestens 9 Stunden, jedoch weniger als 11 Stunden, so gilt diese tägliche Ruhezeit
+als reduzierte tägliche Ruhezeit.
+3. In Abweichung von Absatz 2 muss ein Fahrer, der Teil einer Mehrfachbesatzung
+eines Fahrzeugs ist, innerhalb von 30 Stunden nach dem Ende einer täglichen oder
+wöchentlichen Ruhezeit eine neue tägliche Ruhezeit von mindestens 9 Stunden
+genommen haben.
+4. Eine tägliche Ruhezeit kann verlängert werden, sodass sich eine regelmässige
+wöchentliche Ruhezeit oder eine reduzierte wöchentliche Ruhezeit ergibt.
+5. Der Fahrer darf zwischen zwei wöchentlichen Ruhezeiten höchstens drei reduzierte tägliche Ruhezeiten einlegen.
+6. a)
+
+22
+23
+
+8
+
+In zwei jeweils aufeinander folgenden Wochen hat der Fahrer mindestens
+folgende Ruhezeiten einzuhalten:
+i) zwei regelmässige wöchentliche Ruhezeiten; oder
+ii) eine regelmässige wöchentliche Ruhezeit und eine reduzierte wöchentliche Ruhezeit von mindestens 24 Stunden. Dabei ist die Reduzierung
+jedoch durch eine gleichwertige und ununterbrochene Ruhezeit innerhalb der folgenden drei Wochen auszugleichen.
+Eine wöchentliche Ruhezeit muss spätestens am Ende von sechs
+24-Stunden-Zeiträumen nach dem Ende der vorangegangenen wöchentlichen Ruhezeit beginnen.
+
+Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+
+0.822.725.22
+
+b)
+
+Abweichend von Absatz 6 Buchstabe a darf ein Fahrer im grenzüberschreitenden Personenverkehr für eine einzelne Personentransportfahrt, nicht aber
+für den Linienverkehr, seine wöchentliche Ruhezeit auf bis zu zwölf
+24-Stunden-Zeiträume nach dem Ende der vorangegangenen wöchentlichen
+Ruhezeit verschieben, sofern folgende Voraussetzungen erfüllt sind:
+i) die Fahrt dauert mindestens 24 aufeinander folgende Stunden im Hoheitsgebiet einer Vertragspartei oder eines anderen Staats als desjenigen,
+in dem die Fahrt begonnen wurde; und
+ii) der Fahrer bezieht nach Verschiebung der wöchentlichen Ruhezeit die
+folgenden Ruhezeiten:
+a. entweder zwei regelmässige wöchentliche Ruhezeiten,
+b. oder eine regelmässige wöchentliche Ruhezeit und eine reduzierte
+wöchentliche Ruhezeit von mindestens 24 Stunden. Die Reduzierung ist durch eine gleichwertige und ununterbrochene Ruhezeit
+innerhalb der folgenden drei Wochen auszugleichen;
+und
+iii) das Fahrzeug wird innerhalb von vier Jahren nach Einführung des digitalen Fahrtschreibers durch das Land, in dem das Fahrzeug zugelassen
+ist, mit einem Kontrollgerät in Übereinstimmung mit Anlage 1B des
+Anhangs zu diesem Übereinkommen ausgerüstet; und
+iv) das Fahrzeug wird nach dem 1. Januar 2014 bei Fahrten zwischen 22.00
+Uhr und 06.00 Uhr mit einer Mehrfachbesatzung ausgestattet oder die in
+Artikel 7 erwähnte Lenkzeit wird auf drei Stunden verkürzt.
+
+c)
+
+Abweichend von Absatz 6 Buchstabe a muss jeder Fahrer, der Teil einer
+Mehrfachbesatzung ist, eine wöchentliche Ruhezeit von mindestens
+45 Stunden nehmen. Diese Ruhezeit kann auf ein Minimum von 24 Stunden
+reduziert werden (reduzierte wöchentliche Ruhezeit). Jede solche Reduzierung muss jedoch durch eine gleichwertige und ununterbrochene Ruhezeit
+innerhalb der folgenden drei Wochen ausgeglichen werden.
+Eine wöchentliche Ruhezeit muss spätestens nach Abschluss von sechs
+24-Stunden-Zeiträumen nach dem Ende der vorangegangenen wöchentlichen
+Ruhezeit beginnen.
+
+7. Jede Ruhezeit, die als Ausgleich für eine reduzierte wöchentliche Ruhezeit eingelegt wird, ist an eine andere Ruhezeit von mindestens 9 Stunden anzuhängen.
+8. Auf Wunsch des Fahrers können nicht am Standort des Fahrzeugs eingelegte
+tägliche Ruhezeiten und reduzierte wöchentliche Ruhezeiten im Fahrzeug verbracht
+werden, sofern das Fahrzeug abgestellt ist und mit geeigneten – vom Hersteller beim
+Bau des Fahrzeugs vorgesehenen – Schlafmöglichkeiten für jeden Fahrer ausgerüstet
+ist.
+9. Eine wöchentliche Ruhezeit, die in einer Woche beginnt und in die folgende
+Woche hineinreicht, kann der einen oder der anderen, nicht aber beiden Wochen
+zugerechnet werden.
+
+9
+
+0.822.725.22
+Art. 8bis 24
+
+Arbeitnehmerschutz
+
+Ausnahmen zu Artikel 8
+
+1. Wenn ein Fahrer ein Fahrzeug begleitet, das auf einem Fährschiff oder mit der
+Eisenbahn befördert wird, und dieser Fahrer eine regelmässige tägliche Ruhezeit
+einlegt, darf diese Ruhezeit in Abweichung von Artikel 8 höchstens zweimal durch
+andere Tätigkeiten unterbrochen werden, sofern folgende Voraussetzungen erfüllt
+sind:
+a)
 
 der an Land verbrachte Teil der täglichen Ruhezeit muss vor oder nach dem
 auf dem Fährschiff oder in der Eisenbahn verbrachten Teil der täglichen
 Ruhezeit liegen;
 
-–
+b)
 
-der Zeitraum zwischen den beiden Teilen der täglichen Ruhezeit muss so kurz
-wie möglich sein und darf auf keinen Fall vor der Verladung des Fahrzeugs
-oder nach dem Verlassen der Eisenbahn oder des Schiffs durch das Fahrzeug
-1 Stunde übersteigen; dabei umfasst der Vorgang der Verladung bzw. des
-Verlassens auch die Zollformalitäten;
+der Zeitraum zwischen den Teilen der täglichen Ruhezeit muss so kurz wie
+möglich sein und darf auf keinen Fall vor der Verladung des Fahrzeugs oder
+nach dem Verlassen der Eisenbahn oder des Schiffs durch das Fahrzeug 1
+Stunde übersteigen; dabei umfasst der Vorgang der Verladung bzw. des
+Verlassens auch die Zollformalitäten.
 
-Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
-
-–
-
-0.822.725.22
-
-während der beiden Teile der täglichen Ruhezeit muss dem Führer ein Bett
-oder eine Schlafkabine zur Verfügung stehen.
-
-Die in dieser Weise unterbrochene tägliche Ruhezeit ist um 2 Stunden zu erhöhen.
+Während aller Teile der täglichen Ruhezeit muss dem Fahrer eine Schlafkabine zur
+Verfügung stehen.
+2. Die von einem Fahrer verbrachte Zeit, um zu einem in den Geltungsbereich dieses
+Übereinkommens fallenden Fahrzeug anzureisen, das sich nicht am Wohnsitz des
+Fahrers oder bei der Betriebsstätte des Arbeitgebers, welcher der Fahrer normalerweise zugeordnet ist, befindet, oder von diesem Fahrzeug zurückzureisen, wird nur
+dann als Ruhezeit oder Pause verbucht, wenn sich der Fahrer auf einem Fährschiff
+oder in einem Zug befindet und Zugang zu geeigneten Schlafmöglichkeiten hat.
+3. Die von einem Fahrer verbrachte Zeit, um mit einem nicht in den Geltungsbereich
+dieses Übereinkommens fallenden Fahrzeug zu einem in den Geltungsbereich dieses
+Übereinkommens fallenden Fahrzeug anzureisen, das sich nicht am Wohnsitz des
+Fahrers oder bei der Betriebsstätte des Arbeitgebers, welcher der Fahrer normalerweise zugeordnet ist, befindet, oder von diesem Fahrzeug zurückzureisen, wird als
+«andere Aufgaben» verbucht.
 Art. 9
 
 Ausnahmen
@@ -359,69 +568,42 @@ Wenn es mit der Sicherheit im Strassenverkehr vereinbar ist, kann der Führer, u
 einen geeigneten Halteplatz zu erreichen, von diesem Übereinkommen abweichen,
 soweit dies erforderlich ist, um die Sicherheit der Fahrgäste, des Fahrzeugs oder
 seiner Ladung zu gewährleisten. Der Fahrer hat Art und Grund der Abweichung von
-den Bestimmungen auf dem Einlageblatt des Kontrollgeräts oder in seinem Arbeitszeitplan zu vermerken.
-Art. 10
+den Bestimmungen spätestens bei seiner Ankunft am geeigneten Halteplatz auf dem
+Einlageblatt oder einem Ausdruck des Kontrollgeräts oder in seinem Arbeitszeitplan
+zu vermerken.25
+
+24
+25
+
+10
+
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Letzter Satzteil eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit
+20. Sept. 2010 (AS 2010 5727).
+
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+
+Art. 1026
+
+0.822.725.22
 
 Kontrollgerät
 
 1. Die Vertragsparteien schreiben für die in ihrem Hoheitsgebiet zugelassenen
-Fahrzeuge den Einbau und die Benutzung eines Kontrollgerätes nach Massgabe der
-folgenden Bestimmungen vor:
-a)
-
-das Kontrollgerät muss hinsichtlich Bauart, Einbau, Benutzung und Prüfung
-den Vorschriften dieses Übereinkommens und des Anhangs einschliesslich
-der Anlagen, die Bestandteile des Übereinkommens sind, entsprechen. Ein
-Kontrollgerät, das in Bezug auf Konstruktion, Installation, Einsatz und Test
-die Bestimmungen der Verordnung des Rates No. 3821/85 (EWG) vom
-20. Dezember 1985 erfüllt, wird so betrachtet, als erfülle es die Bestimmungen dieses Artikels;
-
-b)
-
-ist die ordnungsgemässe Benutzung eines im Fahrzeug eingebauten Kontrollgerätes nicht möglich, muss jedes Mitglied des Fahrpersonals handschriftlich unter Verwendung der entsprechenden Symbole die Angaben über
-seine Zeiten der beruflichen Tätigkeiten und seine Ruhezeiten auf seinem
-Einlageblatt vermerken;
-
-c)
-
-können die Mitglieder des Fahrpersonals infolge des Verlassens des Fahrzeugs das Kontrollgerät nicht benutzen, so müssen sie unter Verwendung der
-entsprechenden Symbole auf ihrem Einlageblatt die verschiedenen Zeiten
-ihrer beruflichen Tätigkeiten, während der sie vom Fahrzeug entfernt waren,
-vermerken;
-
-d)
-
-die Mitglieder des Fahrpersonals müssen die Einlageblätter für die laufende
-Woche und für den letzten Tag der vorangegangenen Woche, an dem sie
-gefahren sind, mit sich führen und bei Kontrollen vorlegen können;
-
-e)
-
-die Mitglieder des Fahrpersonals müssen für den ordnungsgemässen Betrieb
-und das Bedienen des Kontrollgerätes sorgen; im Falle einer Betriebsstörung
-muss es so schnell wie möglich instand gesetzt werden.
-
-2. Der Unternehmer händigt den Führern eine ausreichende Anzahl Einlageblätter
-aus, wobei dem persönlichen Charakter dieser Einlageblätter, der Dauer des Dienstes
-und der Möglichkeit Rechnung zu tragen ist, dass beschädigte oder von einem
-zuständigen Kontrollbeamten beschlagnahmte Einlageblätter ersetzt werden müssen.
-7
-
-0.822.725.22
-
-Arbeitnehmerschutz
-
-Der Unternehmer händigt den Führern nur solche Einlageblätter aus, die einem
-amtlich genehmigten Muster entsprechen und die sich für das in das Fahrzeug eingebaute Gerät eignen.
-3. Die Unternehmen haben die gemäss Absatz 1 Buchstaben b), c) und d) ausgefüllten Einlageblätter gut geordnet für einen Zeitraum von mindestens 12 Monaten
-nach dem Zeitpunkt der letzten Eintragung aufzubewahren und den Kontrollorganen
-auf Verlangen vorzulegen.
+Fahrzeuge den Einbau und die Benutzung eines Kontrollgeräts gemäss den Bestimmungen dieses Übereinkommens einschliesslich seines Anhangs und seiner Anlagen
+vor.
+2. Das Kontrollgerät im Sinne dieses Übereinkommens muss hinsichtlich Bauart,
+Einbau, Benutzung und Prüfung den Vorschriften dieses Übereinkommens einschliesslich seines Anhangs und seiner Anlagen entsprechen.
+3. Ein Kontrollgerät, das hinsichtlich Bauart, Einbau, Benutzung und Prüfung der
+Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 entspricht, wird
+so betrachtet, als erfülle es die Bestimmungen dieses Übereinkommens einschliesslich seines Anhangs und seiner Anlagen.
 Art. 11
 
 Überwachung durch das Unternehmen
 
-1. Das Unternehmen muss seinen Fahrbetrieb so einrichten, dass die Mitglieder des
-Fahrpersonals dieses Übereinkommen einhalten können.
+1.27 Das Unternehmen muss seinen Fahrbetrieb so einrichten und den Mitgliedern
+des Fahrpersonals Anweisungen solcher Art erteilen, dass die Mitglieder des Fahrpersonals die Bestimmungen dieses Übereinkommens einhalten können.
 2. Das Unternehmen hat die Dauer der Lenkzeiten und der weiteren Arbeiten sowie
 die Ruhezeiten regelmässig zu überwachen und sich hierbei aller ihm zur Verfügung
 stehenden Unterlagen zu bedienen, wie zum Beispiel der persönlichen Kontrollbücher. Stellt das Unternehmen Verstösse gegen dieses Übereinkommen fest, so
@@ -431,47 +613,234 @@ Fahrstrecken.
 3. Führer im Lohnverhältnis dürfen nicht nach Massgabe der zurückgelegten Strecke
 und/oder der Menge der beförderten Güter entlohnt werden, auch nicht in Form von
 Prämien oder Zuschlägen für diese Fahrstrecke oder Gütermengen, es sei denn, dass
-diese Entgelte nicht geeignet sind, die Sicherheit im Strassenverkehr zu beeinträchtigen.
-Art. 12
+diese Entgelte nicht geeignet sind, die Sicherheit im Strassenverkehr zu beeinträchtigen oder zu Verstössen gegen dieses Übereinkommen zu verleiten.28
+4.29 Das Verkehrsunternehmen haftet für Verstösse von Fahrern des Unternehmens,
+selbst wenn der Verstoss im Hoheitsgebiet einer anderen Vertragspartei oder eines
+Nichtvertragsstaats begangen wurde.
+Unbeschadet des Rechts der Vertragsparteien, Verkehrsunternehmen uneingeschränkt haftbar zu machen, können die Vertragsparteien diese Haftung von einem
+Verstoss des Unternehmens gegen die Absätze 1 und 2 abhängig machen. Die Vertragsparteien können alle Beweise prüfen, die belegen, dass das Verkehrsunternehmen billigerweise nicht für den begangenen Verstoss haftbar gemacht werden kann.
+26
+27
+28
+29
+
+Fassung gemäss Änd. vom 27. Febr. 2004/16. Juni 2006 (AS 2007 2209).
+Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Fassung des letzten Satzes gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit
+20. Sept. 2010 (AS 2010 5727).
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+
+11
+
+0.822.725.22
+
+Arbeitnehmerschutz
+
+5.30 Unternehmen, Spediteure, Verlader, Reiseveranstalter, Speditionsunternehmen,
+Subunternehmer und Fahrervermittlungsagenturen stellen sicher, dass die vertraglich
+vereinbarten Beförderungszeitpläne nicht gegen dieses Übereinkommen verstossen.
+Art. 1231
 
 Durchführungsmassnahmen
 
 1. Jede Vertragspartei trifft alle geeigneten Massnahmen, um die Beachtung dieses
-Übereinkommens sicherzustellen, insbesondere durch einen angemessenen Umfang
-von Strassen- und Betriebskontrollen. Die zuständigen Verwaltungsbehörden der
-Vertragsparteien halten einander über die zu diesem Zweck getroffenen allgemeinen
-Massnahmen auf dem Laufenden.
-2. Die Vertragsparteien gewähren einander Beistand im Hinblick auf die Anwendung
-dieses Übereinkommens und die Überwachung der Anwendung.
-3. Im Rahmen dieses gegenseitigen Beistandes übermitteln die zuständigen Behörden der Vertragsparteien einander regelmässig alle verfügbaren Angaben über
-–
+Übereinkommens sicherzustellen, insbesondere durch Kontrollen auf der Strasse und
+in den Geschäftsräumen der Unternehmen. Diese Kontrollen umfassen jährlich einen
+bedeutenden und repräsentativen Anteil aller Fahrer, Unternehmen und Fahrzeuge,
+die in den Geltungsbereich dieses Übereinkommens fallen:
+a)32 Die zuständigen Behörden der Vertragsparteien gestalten diese Kontrollen
+wie folgt:
+i) Im Laufe eines Kalenderjahrs werden mindestens 1 % der Arbeitstage
+der Lenker von Fahrzeugen, die diesem Übereinkommen unterstellt sind,
+kontrolliert; ab 1. Januar 2010 beträgt dieser Prozentsatz mindestens 2 %
+und ab 1. Januar 2012 mindestens 3 %;
+ii) Mindestens 15 % der kontrollierten Arbeitstage werden auf der Strasse
+und mindestens 25 % in den Geschäftsräumen der Unternehmen kontrolliert. Ab 1. Januar 2010 werden mindestens 30 % der kontrollierten
+Arbeitstage auf der Strasse und mindestens 50 % in den Geschäftsräumen der Unternehmen kontrolliert.
+b)33 Auf der Strasse werden kontrolliert:
+i) die Tageslenkzeiten und wöchentlichen Lenkzeiten, die Unterbrechungen, die täglichen und wöchentlichen Ruhezeiten;
+ii) die Einlageblätter der vorangegangenen Tage, die im Fahrzeug mitgeführt werden müssen, und/oder die für denselben Zeitraum auf der
+Fahrerkarte und/oder im Speicher des Kontrollgeräts gespeicherten Daten und/oder gegebenenfalls die auf den Ausdrucken enthaltenen Daten;
+iii) das fehlerfreie Funktionieren des Kontrollgeräts.
+Diese Kontrollen sind ohne Diskriminierung nach gebietsansässigen oder
+gebietsfremden Fahrzeugen, Unternehmen und Fahrern sowie unabhängig
+von Ausgangspunkt und Ziel der Fahrt sowie vom Typ des Fahrtschreibers
+durchzuführen.
 
-die von Gebietsfremden begangenen Zuwiderhandlungen gegen die Bestimmungen dieses Übereinkommens und ihre Ahndung;
+30
+31
+32
+33
 
-–
+12
 
-die von einer Vertragspartei verhängten Massnahmen zur Ahndung von Zuwiderhandlungen, die ihre Gebietsansässigen auf dem Territorium einer anderen Vertragspartei begangen haben. In Fällen von schweren Verstössen
-enthalten diese Informationen auch die verhängte Strafe.
-
-4. Legt das Ergebnis einer Strassenkontrolle, der der Fahrer eines im Hoheitsgebiet
-einer anderen Vertragspartei zugelassenen Fahrzeugs unterzogen wird, den Verdacht
-auf Verstösse nahe, die während der Kontrolle nicht aufgedeckt werden können, weil
-8
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Fassung gemäss Änd. vom 27. Febr. 2004/16. Juni 2006 (AS 2007 2209).
+Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
 
 Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
 
 0.822.725.22
 
+c)34 In den Geschäftsräumen der Unternehmen werden zusätzlich zu den bei den
+Strassenkontrollen überprüften Punkten und der Einhaltung der Bestimmungen von Artikel 11 Absatz 2 des Anhangs kontrolliert:
+i) die wöchentlichen Ruhezeiten und die Lenkzeiten zwischen diesen Ruhezeiten;
+ii) die zweiwöchige Begrenzung der Lenkzeiten;
+iii) der Ausgleich für die Verkürzung der wöchentlichen Ruhezeiten in
+Übereinstimmung mit Artikel 8 Absatz 6;
+iv) die Verwendung der Einlageblätter und/oder der von den Bordgeräten
+und der Fahrerkarte stammenden Daten und Papierkopien und/oder die
+Planung der Arbeitszeiten der Fahrer.
+2. Im Rahmen eines gegenseitigen Beistandes übermitteln die zuständigen Behörden
+der Vertragsparteien einander regelmässig alle verfügbaren Angaben über:
+–
+
+die von Gebietsfremden begangenen Zuwiderhandlungen gegen die Bestimmungen diese Übereinkommen und ihre Ahndung;
+
+–
+
+die von einer Vertragspartei verhängten Massnahmen zur Ahndung von Zuwiderhandlungen, die ihre Gebietsansässigen auf dem Territorium einer anderen Vertragspartei begangen haben.
+
+In Fällen von schweren Verstössen enthalten diese Informationen auch die verhängte
+Strafe.
+3. Legt das Ergebnis einer Strassenkontrolle, der der Fahrer eines im Hoheitsgebiet
+einer anderen Vertragspartei zugelassenen Fahrzeugs unterzogen wird, den Verdacht
+auf Verstösse nahe, die während der Kontrolle nicht aufgedeckt werden können, weil
 die erforderlichen Angaben fehlen, so leisten die zuständigen Behörden der betreffenden Vertragsparteien einander bei der Klärung Amtshilfe. Führt die zuständige
 Vertragspartei hierzu eine Kontrolle auf den Geschäftsgrundstücken des Unternehmens durch, so werden die Ergebnisse dieser Kontrolle der betreffenden anderen
 Vertragspartei mitgeteilt.
-Art. 13
+4. Die Vertragsparteien arbeiten bei der Durchführung von Strassenkontrollen
+zusammen.
+5. Die Europäische Wirtschaftskommission der Vereinten Nationen veröffentlicht
+alle zwei Jahre einen Bericht über die Einhaltung des Absatzes 1 dieses Artikels durch
+die Vertragsparteien.
+6.35 a) Die Vertragsparteien ermächtigen die zuständigen Behörden, gegen einen
+Fahrer bei einem in ihrem Hoheitsgebiet festgestellten Verstoss gegen dieses
+Übereinkommen eine Sanktion zu verhängen, sofern hierfür noch keine
+Sanktion verhängt wurde, und zwar selbst dann, wenn der Verstoss im Hoheitsgebiet einer anderen Vertragspartei oder eines Nichtvertragsstaats begangen wurde.
+34
+35
+
+Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+
+13
+
+0.822.725.22
+b)
+
+Arbeitnehmerschutz
+
+Die Vertragsparteien ermächtigen die zuständigen Behörden, gegen ein Unternehmen bei einem in ihrem Hoheitsgebiet festgestellten Verstoss gegen
+dieses Übereinkommen eine Sanktion zu verhängen, sofern hierfür noch
+keine Sanktion verhängt wurde, und zwar selbst dann, wenn der Verstoss im
+Hoheitsgebiet einer anderen Vertragspartei oder eines Nichtvertragsstaats
+begangen wurde.
+
+Dabei gilt folgende Ausnahmeregelung: Wird ein Verstoss festgestellt, der von einem
+Unternehmen mit Sitz im Hoheitsgebiet einer anderen Vertragspartei oder eines
+Nichtvertragsstaats begangen wurde, wird die Sanktion gemäss dem im bilateralen
+Strassenverkehrsabkommen zwischen diesen beiden Vertragsparteien vorgesehenen
+Verfahren verhängt.
+Die Vertragsparteien prüfen ab 2011 die Möglichkeit, die in Absatz 6 Buchstabe b
+vorgesehene Ausnahmeregelung aufzuheben; dies unter der Voraussetzung, dass alle
+Vertragsparteien dies wünschen.
+7.36 Leitet eine Vertragspartei in Bezug auf einen bestimmten Verstoss ein Verfahren
+ein oder verhängt eine Sanktion, so muss sie dem Fahrer angemessene schriftliche
+Belege vorlegen.
+8.37 Die Vertragsparteien stellen sicher, dass ein System verhältnismässiger Sanktionen, die finanzielle Sanktionen umfassen können, für den Fall besteht, dass Unternehmen oder mit ihnen verbundene Spediteure, Verlader, Reiseveranstalter, Speditionsunternehmen, Subunternehmer und Fahrervermittlungsagenturen gegen das
+vorliegende Übereinkommen verstossen.
+Art. 12bis 38
+
+Vorlagen Musterformulare
+
+1. Um die Strassenkontrollen auf internationaler Ebene zu vereinfachen, werden im
+Anhang zu diesem Übereinkommen, sofern erforderlich, Vorlagen für Musterformulare eingefügt. Zu diesem Zweck wird der Anhang mit einer neuen Anlage 3
+ergänzt. Diese Formulare werden gemäss dem in Artikel 22ter definierten Verfahren
+eingeführt oder geändert.
+2. Die Formulare in Anlage 3 sind nicht rechtsverbindlich. Werden sie jedoch
+verwendet, dann ist ihr Inhalt zu übernehmen, insbesondere bezüglich Nummerierung, Reihenfolge und Bezeichnung der Rubriken.
+3. Die Vertragsparteien können diese Angaben mit weiteren Informationen ergänzen,
+um damit nationalen oder regionalen Anforderungen zu entsprechen. Diese zusätzlichen Informationen dürfen jedoch keinesfalls für Transporte aus dem Hoheitsgebiet
+einer anderen Vertragspartei oder eines Drittstaats verlangt werden. Deshalb müssen
+diese zusätzlichen Informationen im Formular strikt getrennt von den für den internationalen Verkehr definierten Angaben sein.
+36
+37
+38
+
+14
+
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+
+0.822.725.22
+
+4. Diese Formulare müssen akzeptiert werden, wenn sie bei Verkehrskontrollen im
+Hoheitsgebiet der Vertragsparteien dieses Übereinkommens vorgewiesen werden.
+Art. 1339
 
 Übergangsbestimmungen
 
-Die Vorschriften des neuen Artikels 10 – Kontrollgerät – werden für die Vertragsparteien dieses Übereinkommens nicht vor dem 24. April 1995 verbindlich. Bis dahin
-finden die Vorschriften des alten Artikels 12 – Persönliches Kontrollbuch – und des
-alten Artikels 12a – Kontrollgerät – weiterhin Anwendung.
+1. Alle neuen Bestimmungen dieses Übereinkommens, einschliesslich seines Anhangs und seiner Anlagen 1B und 2, hinsichtlich der Einführung eines digitalen
+Kontrollgeräts werden für alle Vertragsparteien spätestens vier Jahre nach Inkrafttreten der Änderungen gemäss dem Verfahren nach Artikel 21 verbindlich. Nach
+Ablauf dieser Frist müssen somit alle Fahrzeuge, die diesem Übereinkommen unterstellt sind und neu zum Verkehr zugelassen werden, mit einem Kontrollgerät gemäss
+den neuen Anforderungen ausgerüstet werden. Während dieser Frist von vier Jahren
+haben Vertragsparteien, die diese Änderungen noch nicht eingeführt haben, Fahrzeuge, die von einer anderen Vertragspartei zugelassen und bereits mit einem digitalen Kontrollgerät ausgerüstet sind, auf ihrem Hoheitsgebiet zu tolerieren und
+entsprechend zu kontrollieren.
+2. a)
+
+Die Vertragsparteien ergreifen die erforderlichen Massnahmen, um die
+Fahrerkarten gemäss dem geänderten Anhang dieses Übereinkommens spätestens drei Monate vor Ablauf der in Absatz 1 vorgesehenen Frist von vier
+Jahren auszustellen. Diese Frist von drei Monaten gilt auch für Vertragsparteien, die die Bestimmungen hinsichtlich des digitalen Kontrollgeräts nach
+der Anlage 1B des Anhangs vor Ablauf der Frist von vier Jahren einführen.
+Diese Vertragsparteien halten das Sekretariat der Arbeitsgruppe Strassenverkehr der Europäischen Wirtschaftskommission über die Fortschritte dieser
+Einführung auf dem Laufenden.
+
+b)
+
+Sofern die Ausstellung der Karten gemäss Buchstabe (a) nicht fristgemäss
+erfolgen kann, gelten für Fahrer, die Fahrzeuge mit einem elektronischen
+Kontrollgerät gemäss Anlage 1B lenken müssen, die Bestimmungen von Artikel 14 des Anhangs.
+
+3. Für jede Ratifikation oder jeden Beitritt eines Staates zu diesem Abkommen, die
+nach Inkrafttreten der vorliegenden Änderungen erfolgen, gilt das geänderte Übereinkommen, inkl. des Umsetzungstermins nach Absatz 1.
+Falls ein Beitritt weniger als zwei Jahre vor Ablauf der Frist nach Absatz 1 erfolgt,
+informiert der beitretende Staat den Depositär bei der Hinterlegung seiner Ratifizierungs- oder Beitrittsurkunde über den Zeitpunkt der tatsächlichen Einführung des
+digitalen Kontrollgeräts auf seinem Hoheitsgebiet. Dieser Staat kann eine Übergangsfrist von höchstens zwei Jahren ab dem Inkrafttreten dieses Übereinkommens
+auf seinem Hoheitsgebiet geltend machen. Der Depositär informiert alle Vertragsparteien darüber.
+Die Bestimmungen des vorstehenden Abschnittes sind auch für den Fall anwendbar,
+dass ein Staat nach Ablauf der Frist von vier Jahren gemäss Absatz 1 beitritt.
+
+39
+
+Fassung gemäss Änd. vom 27. Febr. 2004/16. Juni 2006 (AS 2007 2209).
+
+15
+
+0.822.725.22
+Art. 13bis 40
+
+Arbeitnehmerschutz
+
+Übergangsbestimmungen
+
+Die am Ende der Absätze 7 Buchstabe a und 7 Buchstabe b von Artikel 12 des
+Anhangs zu diesem Übereinkommen enthaltenen Bestimmungen erlangen 3 Monate
+nach Inkrafttreten der vorliegenden Änderungen Gültigkeit.
 Art. 14
 
 Schlussbestimmungen
@@ -498,16 +867,22 @@ beträgt.
 Art. 17
 1. Jeder Staat kann bei Unterzeichnung dieses Übereinkommens, bei Hinterlegung
 seiner Ratifikations- oder Beitrittsurkunde oder zu jedem späteren Zeitpunkt durch
-9
-
-0.822.725.22
-
-Arbeitnehmerschutz
-
 eine an den Generalsekretär der Vereinten Nationen gerichtete Notifikation erklären,
 dass sich die Gültigkeit dieses Übereinkommens auf alle oder einzelne Hoheitsgebiete
 erstreckt, deren internationale Beziehungen er wahrnimmt. Das Übereinkommen wird
 für jedes in der Notifikation genannte Hoheitsgebiet am hundertachtzigsten Tage nach
+
+40
+
+16
+
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+
+0.822.725.22
+
 Eingang der Notifikation beim Generalsekretär oder, falls das Übereinkommen dann
 noch nicht in Kraft getreten ist, mit seinem Inkrafttreten wirksam.
 2. Jeder Staat, der nach Absatz 1 erklärt hat, dass sich dieses Übereinkommen auf ein
@@ -541,14 +916,15 @@ nicht berücksichtigt, deren Beitritt oder Ratifikation wegen von ihnen erhobene
 Vorbehalte auf Grund dieses Absatzes ungültig ist.
 3. Jede Vertragspartei, deren Vorbehalt im Unterzeichnungsprotokoll zu diesem
 Übereinkommen angenommen worden ist oder die nach Absatz 1 einen Vorbehalt
-10
+gemacht hat oder die einen Vorbehalt hat, der nach Absatz 2 angenommen worden ist,
+kann ihn jederzeit durch eine an den Generalsekretär gerichtete Notifikation zurückziehen.
 
-Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+17
 
 0.822.725.22
 
-gemacht hat oder die einen Vorbehalt hat, der nach Absatz 2 angenommen worden ist,
-kann ihn jederzeit durch eine an den Generalsekretär gerichtete Notifikation zurückziehen.
+Arbeitnehmerschutz
+
 Art. 20
 1. Ist dieses Übereinkommen drei Jahre lang in Kraft gewesen, so kann jede Vertragspartei durch eine an den Generalsekretär der Vereinten Nationen gerichtete
 Notifikation die Einberufung einer Konferenz zur Revision des Übereinkommens
@@ -587,19 +963,18 @@ erheben.
 erhoben, so gilt er als nicht angenommen und bleibt ohne jede Wirkung.
 5. Ist kein Einspruch nach den Absätzen 2 und 3 gegen den Änderungsvorschlag
 erhoben worden, so gilt er zu folgendem Zeitpunkt als angenommen:
-
-11
-
-0.822.725.22
-
-Arbeitnehmerschutz
-
 a)
+
+18
 
 wenn keine Vertragspartei eine Mitteilung nach Absatz 2 Buchstabe b
 gemacht hat, mit Ablauf der in Absatz 2 vorgesehenen Frist von sechs Monaten;
 
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+
 b)
+
+0.822.725.22
 
 wenn mindestens eine Vertragspartei eine Mitteilung nach Absatz 2 Buchstabe b gemacht hat, zum früheren der folgenden zwei Zeitpunkte:
 – sobald alle Vertragsparteien, die eine derartige Mitteilung gemacht
@@ -608,6 +983,11 @@ notifiziert haben, jedoch frühestens mit Ablauf der in Absatz 2 vorgesehenen Fr
 diesem Zeitpunkt notifiziert worden sind;
 – mit Ablauf der in Absatz 3 vorgesehenen Frist von neun Monaten.
 
+5bis. Tritt ein Staat diesem Übereinkommen zwischen der Übermittlung eines Änderungsvorschlags und dessen Annahme bei, so informiert das Sekretariat der Arbeitsgruppe Strassenverkehr der Europäischen Wirtschaftskommission den neuen
+Vertragsstaat unverzüglich über den Änderungsvorschlag. Dieser Vertragsstaat kann
+den Generalsekretär vor Ablauf der Frist von sechs Monaten ab der Übermittlung des
+ursprünglichen Änderungsvorschlags an alle Vertragsparteien über seine allfällige
+Einsprache in Kenntnis setzen.41
 6. Jede Änderung tritt drei Monate nach dem Zeitpunkt in Kraft, zu dem sie als
 angenommen gilt.
 7. Der Generalsekretär notifiziert sobald als möglich allen Vertragsparteien, ob
@@ -629,26 +1009,98 @@ Anhang ganz oder teilweise neben dem neuen in Kraft bleibt.
 Art. 22
 1. Die Anlagen 1 und 2 zum Anhang dieses Übereinkommens können entsprechend
 dem in diesem Artikel festgelegten Verfahren geändert werden.
+
+41
+
+Eingefügt durch Änd. vom 27. Febr. 2004/16. Juni 2006 (AS 2007 2209).
+
+19
+
+0.822.725.22
+
+Arbeitnehmerschutz
+
 2. Auf Antrag einer Vertragspartei wird jede von ihr vorgeschlagene Änderung der
 Anlagen 1 und 2 zum Anhang dieses Übereinkommens vom Hauptausschuss Strassenverkehr der Europäischen Wirtschaftskommission geprüft.
 3. Wird eine Änderung durch die Mehrheit der anwesenden und abstimmenden
 Mitglieder angenommen und stellt diese Mehrheit die Mehrheit der anwesenden und
 abstimmenden Vertragsparteien dar, wird sie der Generalsekretär an die zuständigen
 Behörden aller Vertragsparteien zwecks Zustimmung mitteilen.
+4. Die Änderung ist angenommen, wenn innerhalb eines Zeitraums von sechs
+Monaten nach dieser Mitteilung weniger als ein Drittel der zuständigen Behörden der
+Vertragsparteien dem Generalsekretär ihren Einspruch gegen diese Änderung bekannt geben.
+4bis. Tritt ein Staat diesem Übereinkommen zwischen der Übermittlung eines Änderungsvorschlags und dessen Annahme bei, so informiert das Sekretariat der Arbeitsgruppe Strassenverkehr der Europäischen Wirtschaftskommission den neuen
+Vertragsstaat unverzüglich über den Änderungsvorschlag. Dieser Vertragsstaat kann
+den Generalsekretär vor Ablauf der Frist von sechs Monaten ab der Übermittlung des
+ursprünglichen Änderungsvorschlags an alle Vertragsparteien über seine allfällige
+Einsprache in Kenntnis setzen.42
+5. Jede angenommene Änderung wird durch den Generalsekretär allen Vertragsparteien mitgeteilt und tritt drei Monate nach dem Zeitpunkt ihrer Bekanntmachung in
+Kraft.
+Art. 22bis 43
 
-12
+Verfahren zur Änderung der Anlage 1B
+
+1. Die Anlage 1B zum Anhang dieses Übereinkommens wird entsprechend dem in
+diesem Artikel festgelegten Verfahren geändert.
+2. Änderungen für die einleitenden Artikel der Anlage 1B werden von der Arbeitsgruppe Strassenverkehr der Europäischen Wirtschaftskommission mit Mehrheitsbeschluss der anwesenden und abstimmenden Vertragsparteien angenommen. Das
+Sekretariat der Arbeitsgruppe teilt diese Änderungen dem Generalsekretär mit, der sie
+allen Vertragsparteien mitteilt. Die Änderungen treten drei Monate nach dieser
+Mitteilung in Kraft.
+3. Angesichts der Tatsache, dass die Anlage 1B, die gemäss Artikel 10 dieses Übereinkommens dem Anhang 1B44 der Verordnung (EWG) Nr. 3821/85 entspricht und
+damit direkt von weiteren Änderungen dieses Anhangs durch die Europäischen Union
+abhängt, sind alle Änderungen des Anhangs 1B nach folgendem Vorgehen auch auf
+die Anlage 1B anwendbar:
+
+42
+43
+44
+
+20
+
+Eingefügt durch Änd. vom 27. Febr. 2004/16. Juni 2006 (AS 2007 2209).
+Eingefügt durch Änd. vom 27. Febr. 2004/16. Juni 2006 (AS 2007 2209).
+Zuletzt ergänzt durch die Verordnung der Kommission (EG) Nr. 1360/2002 vom
+13. Juni 2002 (ABl. L 207 vom 5. Aug. 2002, Berichtigung ABl. L 77 vom 13. März 2004)
+und Nr. 432/2004 vom 5. März 2004 (ABl. L 71 vom 10. März 2004).
 
 Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
 
 0.822.725.22
 
-4. Die Änderung ist angenommen, wenn innerhalb eines Zeitraums von sechs
-Monaten nach dieser Mitteilung weniger als ein Drittel der zuständigen Behörden der
-Vertragsparteien dem Generalsekretär ihren Einspruch gegen diese Änderung bekannt geben.
-5. Jede angenommene Änderung wird durch den Generalsekretär allen Vertragsparteien mitgeteilt und tritt drei Monate nach dem Zeitpunkt ihrer Bekanntmachung in
-Kraft.
+–
+
+Das Sekretariat der Arbeitsgruppe Strassenverkehr der Europäischen Wirtschaftskommission informiert die zuständigen Behörden aller Vertragsparteien über die Veröffentlichung von Änderungen des Anhangs 1B der Europäischen Verordnung im Amtsblatt der Europäischen Union und teilt dies
+auch dem Generalsekretär unter Beilage der massgeblichen Texte mit.
+
+–
+
+Die genannten Änderungen treten für die Anlage 1B drei Monate nach der
+Mitteilung an die Vertragsparteien in Kraft.
+
+4. Falls ein Änderungsvorschlag für den Anhang dieses Übereinkommens auch eine
+Änderung der Anlage 1B beinhaltet, treten die Änderungen der Anlage nicht vor den
+Änderungen des Anhangs in Kraft. In solchen Fällen wird das Inkrafttreten von
+Änderungen der Anlage 1B gemäss dem Vorgehen nach Artikel 21 bestimmt.
+Art. 22ter 45
+
+Verfahren zur Änderung der Anlage 3
+
+1. Die Anlage 3 im Anhang zu diesem Übereinkommen wird gemäss folgendem
+Verfahren geändert:
+2. Die Vorschläge zur Einfügung von Musterformularen in Anlage 3 gemäss Artikel 12bis dieses Übereinkommens oder zur Änderung der bestehenden Formulare
+werden der Arbeitsgruppe Strassenverkehr der Wirtschaftskommission für Europa
+der Vereinten Nationen vorgelegt. Die Vorschläge gelten als genehmigt, wenn sie mit
+Mehrheitsbeschluss der anwesenden und abstimmenden Vertragsparteien angenommen werden.
+Das Sekretariat der Wirtschaftskommission für Europa der Vereinten Nationen
+informiert darauf offiziell die zuständigen Stellen aller Vertragsparteien des Übereinkommens über die Annahme dieser Änderungen und teilt dies gleichzeitig dem
+Generalsekretär unter Beilage der massgeblichen Texte mit.
+3. Die so genehmigten Musterformulare dürfen ab einem Zeitpunkt von drei Monaten nach der Mitteilung an die Vertragsparteien des Übereinkommens verwendet
+werden.
 Art. 23
 Ausser den Notifikationen, die nach den Artikeln 20 und 21 vorgesehen sind, notifiziert der Generalsekretär der Vereinten Nationen den in Artikel 14 Absatz 1 bezeichneten Staaten:
+
+45
+
 a)
 
 die Ratifikationen und Beitritte nach Artikel 14;
@@ -666,6 +1118,12 @@ d)
 
 das Ausserkrafttreten dieses Übereinkommens nach Artikel 16;
 
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+
+21
+
+0.822.725.22
 e)
 
 die Notifikationen nach Artikel 17;
@@ -678,6 +1136,8 @@ g)
 
 das Inkrafttreten jeder Änderung nach Artikel 21.
 
+Arbeitnehmerschutz
+
 Art. 24
 Das Unterzeichnungsprotokoll zu diesem Übereinkommen hat dieselbe Gültigkeit,
 Wirkung und Dauer wie das Übereinkommen selbst und gilt als Bestandteil desselben.
@@ -689,141 +1149,525 @@ Geschehen zu Genf am 1. Juli 1970, in einer Urschrift in englischer und französ
 Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
 (Es folgen die Unterschriften)
 
-13
+22
+
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
 
 0.822.725.22
-
-Arbeitnehmerschutz
-
-Anhang
+Anhang46
 
 Kontrollgerät
 Allgemeine Vorschriften
 I. Bauartgenehmigung
 Art. 1
-Jeder Antrag auf eine Bauartgenehmigung für ein Kontrollgerät- oder ein Einlageblatt-Muster wird zusammen mit einer entsprechenden Beschreibung vom Hersteller
-oder einem Beauftragten bei einer Vertragspartei eingereicht. Für ein und dasselbe
-Kontrollgerät- oder Einlageblatt-Muster kann dieser Antrag nur bei einer Vertragspartei gestellt werden.
+Mit «Kontrollgerät» im Sinne dieses Kapitels ist immer «Kontrollgerät und seine
+Bestandteile» gemeint.
+Jeder Antrag auf eine Bauartgenehmigung für eine Kontrollgerät-, ein Einlageblattoder ein Kontrollgerätkarten-Muster wird zusammen mit einer entsprechenden
+Beschreibung vom Hersteller oder einem Beauftragten bei einer Vertragspartei
+eingereicht. Für ein und dasselbe Kontrollgerät-, Einlageblatt- oder Kontrollgerätkarten-Muster kann ein solcher Antrag nur bei einer Vertragspartei gestellt werden.
 Art. 2
-Jede Vertragspartei erteilt die Bauartgenehmigung für alle Kontrollgerät- oder
-Einlageblatt-Muster, wenn diese den Vorschriften der Anlage 1 zu diesem Anhang
-entsprechen und wenn die Vertragspartei die Möglichkeit hat, die Übereinstimmung
-der Fertigung mit dem zugelassenen Muster zu überwachen.
-Änderungen oder Ergänzungen eines Musters, für das die Bauartgenehmigung bereits
-erteilt ist, bedürfen einer Nachtrags-Bauartgenehmigung der Vertragspartei, die die
-ursprüngliche Bauartgenehmigung erteilt hat.
+Jede Vertragspartei erteilt die Bauartgenehmigung für alle Kontrollgerät-, Einlageblatt- oder Kontrollgerätkarten-Muster, wenn diese den Vorschriften den Anlagen 1
+oder 1B entsprechen und wenn die Vertragspartei die Möglichkeit hat, die Übereinstimmung der Fertigung mit dem Muster zu überwachen.
+Ein Kontrollgerät gemäss Anlage 1B wird nur dann bauartgenehmigt, wenn nachgewiesen wird, dass das Gesamtsystem (Gerät selber, Kontrollgerätkarten und
+Getriebesensor) gegen Eingriffe und Manipulationen der Lenkzeitdaten gesichert ist.
+Die dazu erforderlichen Prüfungen werden von Fachleuten durchgeführt, die mit den
+neuesten Manipulationsmethoden vertraut sind.
+Änderungen und Ergänzungen eines Musters, für das die Bauartgenehmigung bereits
+erteilt wurde, bedürfen einer Nachtrags-Bauartgenehmigung der Vertragspartei, die
+die ursprüngliche Bauartgenehmigung erteilt hat.
 Art. 3
-Die Vertragsparteien erteilen dem Antragsteller für jedes gemäss Artikel 2 zugelassene Kontrollgerät- oder Einlageblatt-Muster ein Prüfzeichen entsprechend dem
-Muster im Anhang-Anlage 2.
+Die Vertragsparteien erteilen dem Antragsteller für jedes gemäss Artikel 2 zugelassene Kontrollgerät-, Einlageblatt- oder Kontrollgerätkarten-Muster ein Prüfzeichen
+entsprechend dem Muster in der Anlage 2.
 Art. 4
-Die zuständigen Behörden der Vertragspartei, bei der die Bauartgenehmigung beantragt worden ist, übermitteln den Behörden der anderen Vertragsparteien innerhalb
-eines Monats eine Durchschrift des Genehmigungsbogens sowie eine Durchschrift
-der erforderlichen Beschreibung für jedes genehmigte Kontrollgerät- oder Einlageblatt-Muster. Sie unterrichten sie über jede Ablehnung eines Genehmigungsantrages;
-im Falle der Ablehnung teilen sie die Gründe dafür mit.
-Art. 5
-1. Stellt eine Vertragspartei, die eine Bauartgenehmigung gemäss Artikel 2 erteilt
-hat, fest, dass Kontrollgeräte oder Einlageblätter mit dem von ihr erteilten Prüfzeichen nicht dem von ihr zugelassenen Muster entsprechen, so trifft sie die erforderlichen Massnahmen, um die Übereinstimmung der Fertigung mit dem zugelassenen
-14
+Die zuständige Behörde der Vertragspartei, bei der die Bauartgenehmigung beantragt
+wird, übermitteln den Behörden der anderen Vertragsparteien innerhalb eines Monats
+eine Durchschrift des Genehmigungsbogens sowie eine Durchschrift der erforderli46
 
-Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+Fassung gemäss Änd. vom 27. Febr. 2004/16. Juni 2006 (AS 2007 2209). Bereinigt gemäss
+Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010 (AS 2010 5727).
 
-0.822.725.22
-
-Muster sicherzustellen. Diese können gegebenenfalls bis zum Entzug der Bauartgenehmigung gehen.
-2. Die Vertragspartei, die eine Bauartgenehmigung erteilt hat, muss diese widerrufen, wenn das Kontrollgerät oder das Einlageblatt, wofür die Bauartgenehmigung
-erteilt worden ist, als nicht im Einklang mit diesem Anhang einschliesslich seiner
-Anlagen stehend anzusehen ist oder bei seiner Verwendung einen Fehler allgemeiner
-Art erkennen lässt, der es für seinen Zweck ungeeignet macht.
-3. Wird die Vertragspartei, die eine Bauartgenehmigung erteilt hat, von einer anderen
-Vertragspartei darüber unterrichtet, dass einer der in den Nummern 1 und 2 genannten
-Fälle vorliegt, so trifft sie nach Anhörung dieser Vertragspartei ebenfalls die in diesen
-Absätzen vorgesehenen Massnahmen vorbehaltlich der Nummer 5.
-4. Die Vertragspartei, die einen der in Nummer 2 genannten Fälle festgestellt hat,
-kann den Vertrieb und die Inbetriebnahme der Kontrollgeräte oder Einlageblätter bis
-auf weiteres untersagen. Dasselbe gilt für den in Nummer 1 vorgesehenen Fall, wenn
-der Hersteller nach erfolgter Anmahnung die Übereinstimmung der von der Ersteichung befreiten Kontrollgeräte oder Einlageblätter mit der zugelassenen Bauart
-bzw. mit den Anforderungen dieses Anhangs nicht herbeigeführt hat. Auf jeden Fall
-teilen die zuständigen Behörden der Vertragsparteien einander innerhalb eines
-Monats den Entzug einer Bauartgenehmigung oder andere in Übereinstimmung mit
-den Nummern 1, 2 und 3 getroffene Massnahmen sowie die dafür massgeblichen
-Gründe mit.
-5. Bestreitet eine Vertragspartei, die eine Bauartgenehmigung erteilt hat, dass die in
-den Nummern 1 und 2 genannten Fälle, auf die sie hingewiesen worden ist, gegeben
-sind, so bemühen sich die betreffenden Vertragsparteien um die Beilegung des
-Streitfalls.
-Art. 6
-1. Beim Antrag auf eine Bauartgenehmigung für ein Einlageblatt-Muster ist anzugeben, für welches Kontrollgerät (welche Kontrollgeräte) dieses Einlageblatt
-bestimmt ist; für Prüfungen des Einlageblatts ist ausserdem ein geeignetes Kontrollgerät des (der) entsprechenden Typs (Typen) zur Verfügung zu stellen.
-2. Die zuständigen Behörden einer jeden Vertragspartei geben auf dem Bauartgenehmigungsbogen des Einlageblatt-Musters an, in welchem Kontrollgerät (welchen
-Kontrollgeräten) dieses Einlageblatt-Muster verwendet werden kann.
-Art. 7
-Die Vertragsparteien dürfen die Zulassung oder die Benutzung der mit dem Kontrollgerät ausgerüsteten Fahrzeuge nicht aus Gründen ablehnen bzw. verbieten, die
-mit dieser Ausrüstung zusammenhängen, wenn das Gerät das in Artikel 6 bezeichnete
-Prüfzeichen und die in Artikel 9 genannte Einbauplakette aufweist.
-
-15
+23
 
 0.822.725.22
 
 Arbeitnehmerschutz
 
+chen Beschreibung für jedes genehmigte Kontrollgerät-, Einlageblatt- oder Kontrollgerätkarten-Muster. Sie unterrichten sie über jede Ablehnung eines Genehmigungsantrages; im Falle der Ablehnung teilt sie die Gründe dafür mit.
+Art. 5
+1. Stellt eine Vertragspartei, die eine Bauartgenehmigung gemäss Artikel 2 erteilt
+hat, fest, dass Kontrollgeräte, Einlageblätter oder Kontrollgerätkarten mit dem von ihr
+erteilten Prüfzeichen nicht dem von ihr zugelassenen Muster entsprechen, so trifft sie
+die erforderlichen Massnahmen, um die Übereinstimmung der Fertigung mit dem
+zugelassenen Muster sicherzustellen. Diese können gegebenenfalls bis zum Entzug
+der Bauartgenehmigung gehen.
+2. Die Vertragspartei, die eine Bauartgenehmigung erteilt hat, muss diese widerrufen,
+wenn das Kontrollgerät, das Einlageblatt oder die Kontrollgerätkarte, wofür die
+Bauartgenehmigung erteilt worden ist, als nicht im Einklang mit diesem Anhang
+einschliesslich seiner Anlagen stehend anzusehen sind oder bei ihrer Verwendung
+einen Fehler allgemeiner Art erkennen lassen, der sie für ihren Zweck ungeeignet
+machen.
+3. Wird die Vertragspartei, die eine Bauartgenehmigung erteilt hat, von einer anderen
+Vertragspartei darüber unterrichtet, dass einer der in den Absätzen 1 und 2 genannten
+Fälle vorliegt, so trifft sie nach Anhörung dieser Vertragspartei ebenfalls die in diesen
+Absätzen vorgesehenen Massnahmen vorbehaltlich Absatz 5.
+4. Die Vertragspartei, die einen der in Absatz 2 genannten Fälle festgestellt hat, kann
+den Vertrieb und die Inbetriebnahme der Kontrollgeräte, Einlageblätter oder Kontrollgerätkarten bis auf weiteres untersagen. Dasselbe gilt für Fälle nach Absatz 1,
+wenn der Hersteller nach erfolgter Anmahnung die Übereinstimmung der von der
+Ersteichung befreiten Kontrollgeräte, Einlageblätter oder Kontrollgerätkarten mit der
+zugelassenen Bauart bzw. mit den Anforderungen des vorliegenden Anhangs nicht
+herbeigeführt hat.
+Auf jeden Fall teilen die zuständigen Behörden der Vertragsparteien einander innerhalb eines Monats den Entzug einer Bauartgenehmigung oder andere in Übereinstimmung mit den Absätzen 1, 2 und 3 getroffene Massnahmen sowie die dafür
+massgeblichen Gründe mit.
+5. Bestreitet eine Vertragspartei, die eine Bauartgenehmigung erteilt hat, dass die in
+den Absätzen 1 und 2 genannten Fälle, auf die sie hingewiesen worden ist, gegeben
+sind, so bemühen sich die betreffenden Vertragsparteien um Beilegung des Streitfalls.
+Art. 6
+1. Beim Antrag auf eine Bauartgenehmigung für ein Einlageblatt-Muster ist anzugeben, für welches Kontrollgerät (welche Kontrollgeräte) dieses Einlageblatt
+bestimmt ist; für Prüfungen des Einlageblatts ist ausserdem ein geeignetes Kontrollgerät des (der) entsprechenden Typs (Typen) zur Verfügung zu stellen.
+
+24
+
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+
+0.822.725.22
+
+2. Die zuständigen Behörden einer jeden Vertragspartei geben auf dem Bauartgenehmigungsbogen des Einlageblatt-Musters an, in welchem Kontrollgerät (welchen Kontrollgeräten) dieses Einlageblatt verwendet werden kann.
+Art. 7
+Die Vertragsparteien dürfen die Zulassung oder die Benutzung der mit dem Kontrollgerät ausgerüsteten Fahrzeuge nicht aus Gründen ablehnen oder verbieten, die mit
+der Ausrüstung zusammenhängen, wenn das Gerät das in Artikel 6 bezeichnete
+Prüfzeichen und die in Artikel 9 genannte Einbauplakette aufweist.
 Art. 8
 Jede Verfügung auf Grund dieses Anhangs, durch die eine Bauartgenehmigung für
-ein Kontrollgerät- oder Einlageblatt-Muster verweigert oder entzogen wird, ist
-eingehend zu begründen. Sie ist dem Betreffenden unter Angabe der Rechtsmittel und
-der Rechtsmittelfristen mitzuteilen, die nach dem geltenden Recht der Vertragsparteien vorgesehen sind.
+ein Kontrollgerät-, ein Einlageblatt- oder ein Kontrollgerätkarten-Muster verweigert
+oder entzogen wird, ist eingehend zu begründen. Sie ist dem Betreffenden unter
+Angabe der Rechtsmittel und der Rechtsmittelfristen mitzuteilen, die nach dem
+geltenden Recht der Vertragsparteien vorgesehen sind.
 
 II. Einbau und Prüfung
 Art. 9
 1. Einbau und Reparaturen des Kontrollgeräts dürfen nur von Installateuren oder
 Werkstätten vorgenommen werden, die von den zuständigen Behörden der Vertragsparteien hierzu zugelassen worden sind, wobei diese Behörden vor der Zulassung
 die beteiligten Hersteller anhören können.
-2. Der zugelassene Installateur oder die zugelassene Werkstatt versehen die durchgeführten Plombierungen mit einem besonderen Zeichen. Die zuständigen Behörden
-einer jeden Vertragspartei führen ein Verzeichnis der verwendeten Zeichen.
-3. Die zuständigen Behörden der Vertragsparteien teilen einander das Verzeichnis
-der zugelassenen Installateure oder Werkstätten mit und übermitteln eine Abschrift
-der verwendeten Zeichen.
-4. Durch die Einbauplakette nach Anlage 1 wird bescheinigt, dass der Einbau des
-Kontrollgeräts entsprechend den Vorschriften dieses Anhangs erfolgt ist.
+Die Gültigkeitsdauer der zugelassenen Werkstätten und der zugelassenen Installateure darf ein Jahr nicht überschreiten.
+Bei Erneuerung, Beschädigung, Fehlfunktion, Verlust oder Diebstahl der den zugelassenen Werkstätten oder den zugelassenen Installateuren ausgestellten Karten stellt
+die ausstellende Behörde binnen fünf Werktagen nach Eingang eines entsprechenden
+begründeten Antrags eine Ersatzkarte aus.
+Wird eine neue Karte ausgestellt, die die alte ersetzt, erhält die neue Karte die gleiche
+Werkstattinformationsnummer, der Index wird jedoch um eins erhöht. Die ausstellende Behörde führt ein Verzeichnis der verlorenen, gestohlenen und defekten Karten.
+Die Vertragsparteien ergreifen alle erforderlichen Massnahmen, um die Möglichkeit
+einer Fälschung der den zugelassenen Werkstätten oder den zugelassenen Installateuren ausgestellten Karten auszuschliessen.
+2. Der zugelassene Installateur oder die zugelassene Werkstatt versehen die von
+ihnen angebrachten Plombierungen mit einem besonderen Zeichen; ausserdem geben
+sie im Fall von Kontrollgeräten gemäss Anlage 1B die elektronischen Sicherheitsdaten ein, anhand deren sich insbesondere die Authentifizierungskontrollen durchführen lassen. Die zuständigen Behörden der Vertragsparteien führen ein Verzeichnis
+
+25
+
+0.822.725.22
+
+Arbeitnehmerschutz
+
+der verwendeten Zeichen und elektronischen Sicherheitsdaten sowie der den zugelassenen Werkstätten und den zugelassenen Installateuren ausgestellten Karten.
+3. Die zuständigen Behörden der Vertragsparteien übermitteln einander das Verzeichnis der zugelassenen Installateure und Werkstätten sowie der ihnen ausgestellten
+Karten; ausserdem übermitteln sie ihr eine Abschrift der verwendeten Zeichen und
+die erforderlichen Informationen betreffend die verwendeten elektronischen Sicherheitsdaten.
+4. Durch die Einbauplakette nach den Anlagen 1 oder 1B wird bescheinigt, dass der
+Einbau des Kontrollgeräts den Vorschriften dieses Anhangs entsprechend erfolgt ist.
+5. Alle Plombierungen können von Installateuren oder Werkstätten, die gemäss
+Absatz 1 von den zuständigen Behörden zugelassen sind, oder unter den in den
+Anlagen 1 und 1B beschriebenen Umständen entfernt werden.
 
 III. Benutzungsvorschriften
 Art. 10
-Der Unternehmer und die Fahrer sorgen für das ordnungsgemässe Funktionieren und
-die richtige Verwendung des Geräts.
+Der Unternehmer und die Fahrer sorgen für das einwandfreie Funktionieren und die
+ordnungsgemässe Benutzung des Kontrollgeräts sowie der Fahrerkarte, wenn der
+Fahrer ein Fahrzeug benutzt, das mit einem Kontrollgerät gemäss Anlage 1B ausgerüstet ist.
 Art. 11
-1. Die Führer dürfen keine angeschmutzten oder beschädigten Einlageblätter verwenden. Die Einlageblätter müssen deshalb in angemessener Weise geschützt werden.
-Wird ein Einlageblatt, welches Aufzeichnungen enthält, beschädigt, so haben die
-Führer das beschädigte Einlageblatt dem ersatzweise verwendeten Reserveblatt
-beizufügen.
-2. Die Führer benutzen für jeden Tag, an dem sie lenken, ab dem Zeitpunkt, an dem
-sie das Fahrzeug übernehmen, Einlageblätter. Das Einlageblatt wird erst nach der
-täglichen Arbeitszeit entnommen, es sei denn, eine Entnahme ist auf andere Weise
+1. Der Unternehmer händigt den Fahrern von Fahrzeugen mit einem Kontrollgerät
+gemäss Anlage 1 eine ausreichende Anzahl Einlageblätter aus, wobei dem persönlichen Charakter dieser Einlageblätter, der Dauer des Dienstes und der Möglichkeit
+Rechnung zu tragen ist, dass beschädigte oder von einem zuständigen Kontrollbeamten beschlagnahmte Einlageblätter ersetzt werden müssen. Der Unternehmer
+händigt den Fahrern nur solche Einlageblätter aus, die einem amtlich genehmigten
+Muster entsprechen und die sich für das in das Fahrzeug eingebaute Gerät eignen.
+Ist ein Fahrzeug mit einem Kontrollgerät gemäss Anlage 1B ausgerüstet, tragen der
+Unternehmer und der Fahrer dafür Sorge, dass im Fall einer Kontrolle der Ausdruck
+gemäss Anlage 1B unter Berücksichtigung der Dauer des Dienstes auf Anforderung
+ordnungsgemäss erfolgen kann.
+2. a)
 
-16
+26
+
+Das Unternehmen bewahrt die Einlageblätter und die Ausdrucke – sofern
+Ausdrucke gemäss Artikel 12 Absatz 1 erstellt wurden – nach der Benutzung
+in chronologischer Reihenfolge und in lesbarer Form mindestens ein Jahr lang
+auf und händigt den betreffenden Fahrern auf Verlangen eine Kopie aus. Das
+Unternehmen händigt den betreffenden Fahrern ferner auf Verlangen eine
+Kopie der von den Fahrerkarten heruntergeladenen Daten sowie Ausdrucke
+davon aus. Die Einlageblätter, die Ausdrucke und die heruntergeladenen
+Daten sind jedem befugten Kontrollbeamten auf Verlangen vorzulegen oder
+auszuhändigen.
+
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+
+b)
+
+0.822.725.22
+
+Jedes Verkehrsunternehmen, das Fahrzeuge einsetzt, die unter das vorliegende Übereinkommen fallen und mit einem Kontrollgerät in Übereinstimmung mit Anlage 1B dieses Anhangs ausgestattet sind, stellt sicher, dass:
+i) alle Daten von dem Bordgerät und der Fahrerkarte so regelmässig heruntergeladen werden, wie es die Vertragspartei vorschreibt, und dass die
+relevanten Daten in kürzeren Abständen heruntergeladen werden, damit
+sichergestellt ist, dass alle von dem oder für das Unternehmen durchgeführten Tätigkeiten heruntergeladen werden;
+ii) alle sowohl vom Bordgerät als auch von der Fahrerkarte heruntergeladenen Daten nach ihrer Aufzeichnung mindestens 12 Monate lang aufbewahrt werden und für einen Kontrollbeamten auf Verlangen entweder
+direkt oder zur Fernabfrage in den Geschäftsräumen des Unternehmens
+zugänglich sind;
+
+Im Sinne dieses Absatzes wird der Ausdruck «heruntergeladen» entsprechend der
+Begriffsbestimmung in Anlage 1B Kapitel I Buchstabe s ausgelegt.
+3. Die in der Anlage 1B beschriebene Fahrerkarte wird dem Fahrer auf seinen Antrag
+von der zuständigen Behörde des Vertragsstaates, in dem er seinen gewöhnlichen
+Wohnsitz hat, erteilt.
+Ein Vertragsstaat kann verlangen, dass jeder Fahrer, der diesem Übereinkommen
+unterliegt und seinen gewöhnlichen Wohnsitz im Hoheitsgebiet dieses Vertragsstaates hat, Inhaber der Fahrerkarte ist:
+(a) Im Sinne dieses Übereinkommens gilt als «gewöhnlicher Wohnsitz» der Ort,
+an dem eine Person wegen persönlicher und beruflicher Bindungen oder – im
+Falle einer Person ohne berufliche Bindungen – wegen persönlicher Bindungen, die enge Beziehungen zwischen der Person und dem Wohnort erkennen lassen, gewöhnlich, d.h. während mindestens 185 Tagen im Kalenderjahr, wohnt.
+Jedoch gilt als gewöhnlicher Wohnsitz eine Person, deren berufliche Bindungen an einem anderen Ort als dem ihrer persönlichen Bindungen liegen
+und die daher veranlasst ist, sich abwechselnd an verschiedenen Orten in zwei
+oder mehr Mitgliedstaaten aufzuhalten, der Ort ihrer persönlichen Bindungen,
+sofern sie regelmässig dorthin zurückkehrt. Dies ist nicht erforderlich, wenn
+sich die Person in einem Mitgliedstaat zur Ausführung eines Auftrags von
+bestimmter Dauer aufhält.
+(b) Die Fahrer erbringen den Nachweis über ihren gewöhnlichen Wohnsitz anhand aller geeigneten Mittel, insbesondere des Personalausweises oder jedes
+anderen beweiskräftigen Dokuments.
+(c) Bestehen bei den zuständigen Behörden der Vertragspartei, die die Fahrerkarte ausstellt, Zweifel über die Richtigkeit der Angaben des gewöhnlichen
+Wohnsitzes nach Buchstabe (b) oder sollen bestimmte spezifische Kontrollen
+vorgenommen werden, so können diese Behörden nähere Auskünfte oder
+zusätzliche Belege verlangen.
+
+27
+
+0.822.725.22
+
+Arbeitnehmerschutz
+
+(d) Die zuständigen Behörden der ausstellenden Vertragspartei vergewissern sich
+im Rahmen des Möglichen, dass der Antragsteller nicht bereits Inhaber einer
+gültigen Fahrerkarte ist.
+4. (a) Die zuständige Behörde der Vertragspartei versieht gemäss Anlage 1B die
+Fahrerkarte mit den persönlichen Daten des Fahrers.
+Die Geltungsdauer der Fahrerkarte darf fünf Jahre nicht überschreiten.
+Ein Fahrer darf nur Inhaber einer einzigen gültigen Fahrerkarte sein. Er darf
+nur seine eigene persönliche Fahrerkarte benutzen. Er darf weder eine defekte
+Fahrerkarte benutzen, noch eine Fahrerkarte, deren Gültigkeit abgelaufen ist.
+Wird eine neue Karte ausgestellt, die die alte ersetzt, erhält die neue Karte die
+gleiche Ausstellungsnummer, der Index wird jedoch um eins erhöht. Die
+ausstellende Behörde führt ein Verzeichnis der ausgestellten, gestohlenen,
+verlorenen und defekten Fahrerkarten, in dem die Fahrerkarten mindestens
+bis zum Ablauf ihrer Gültigkeit aufgeführt sind.
+Bei Beschädigung, Fehlfunktion, Verlust oder Diebstahl der Fahrerkarte stellt
+die ausstellende Behörde binnen fünf Werktagen nach Eingang eines entsprechend begründeten Antrags eine Ersatzkarte aus.
+Bei Antrag auf Erneuerung einer Karte, deren Gültigkeitsdauer abläuft, stellt
+die Behörde vor Ablauf der Gültigkeit eine neue Karte aus, sofern sie den
+Antrag bis zu der in Artikel 12 Absatz 1 Unterabsatz 4 genannten Frist erhalten hat.
+(b) Fahrerkarten werden nur Antragstellern ausgestellt, die den Bestimmungen
+dieses Übereinkommens unterliegen.
+(c) Die Fahrerkarte ist persönlich. Während ihrer Gültigkeitsdauer darf sie unter
+keinen Umständen entzogen oder ihre Gültigkeit ausgesetzt werden, es sei
+denn, die zuständige Behörde einer Vertragspartei stellt fest, dass die Karte
+gefälscht worden ist, der Fahrer eine Karte verwendet, deren Inhaber er nicht
+ist, oder die Ausstellung der Karte auf der Grundlage falscher Erklärungen
+und/oder gefälschter Dokumente erwirkt wurde. Werden die vorgenannten
+Massnahmen zum Entzug oder zur Aussetzung der Gültigkeit der Karte von
+einer anderen als der ausstellenden Vertragspartei getroffen, so sendet diese
+Vertragspartei die Karte an die Behörden der ausstellenden Vertragspartei
+zurück und begründet ihr Vorgehen.
+(d) Die Fahrerkarten werden von den Vertragsparteien gegenseitig anerkannt.
+Hat der Inhaber einer von einer Vertragspartei ausgestellten gültigen Fahrerkarte seinen gewöhnlichen Wohnsitz in einer anderen Vertragspartei begründet, so kann er einen Antrag auf Umtausch seiner Karte gegen eine
+gleichwertige Fahrerkarte stellen; es ist Sache der umtauschenden Vertragspartei, gegebenenfalls zu prüfen, ob die vorgelegte Karte tatsächlich noch
+gültig ist.
+Die Vertragsparteien, die einen Umtausch vornehmen, senden die einbehaltene Karte den Behörden der ausstellenden Vertragspartei zurück und begründen ihr Vorgehen.
+28
 
 Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
 
 0.822.725.22
 
-zulässig. Kein Einlageblatt darf über den Zeitraum, für den es bestimmt ist, hinaus
+(e) Wird eine Fahrerkarte von einer Vertragspartei ersetzt oder umgetauscht, so
+wird dieser Vorgang ebenso wie jede weitere Ersetzung oder Erneuerung in
+der betreffenden Vertragspartei erfasst.
+(f) Die Vertragsparteien ergreifen alle für die Vermeidung einer Fälschung von
+Fahrerkarten erforderlichen Massnahmen.
+5. Die Vertragsparteien tragen dafür Sorge, dass die für die Überwachung und
+Einhaltung dieses Übereinkommens erforderlichen Daten, die von den Kontrollgeräten gemäss Anlage 1B dieses Anhangs aufgezeichnet und gespeichert werden, nach
+ihrer Aufzeichnung mindestens 365 Tage gespeichert bleiben und unter solchen
+Bedingungen, die die Sicherheit und Richtigkeit der Angaben garantieren, zugänglich
+gemacht werden können.
+Die Vertragsparteien ergreifen alle erforderlichen Massnahmen, um sicherzustellen,
+dass die Weiterveräusserung oder Stilllegung von Kontrollgeräten insbesondere die
+ordnungsgemässe Anwendung dieses Absatzes nicht beeinträchtigen kann.
+Art. 12
+1. Die Fahrer dürfen keine angeschmutzten oder beschädigten Einlageblätter oder
+Fahrerkarten verwenden. Die Einlageblätter oder die Fahrerkarten müssen deshalb in
+angemessener Weise geschützt werden.
+Wird ein Einlageblatt, welches Aufzeichnungen enthält, oder eine Fahrerkarte beschädigt, so haben die Fahrer das beschädigte Einlageblatt oder die Fahrerkarte dem
+ersatzweise verwendeten Reserveblatt beizufügen.
+Bei Beschädigung, Fehlfunktion, Verlust oder Diebstahl der Fahrerkarte müssen die
+Fahrer bei den zuständigen Behörden der Vertragspartei, in dem sie ihren gewöhnlichen Wohnsitz haben, binnen sieben Kalendertagen einen Antrag auf Ersetzung der
+Karten stellen.
+Fahrer, die die Erneuerung ihrer Fahrerkarte wünschen, müssen bei den zuständigen
+Behörden der Vertragspartei, in der sie ihren gewöhnlichen Wohnsitz haben, spätestens 15 Werktage vor Ablauf der Gültigkeit der Karte einen entsprechenden Antrag
+stellen.
+2. a)
+
+Die Fahrer benutzen für jeden Tag, an dem sie lenken, ab dem Zeitpunkt, an
+dem sie das Fahrzeug übernehmen, Einlageblätter oder Fahrerkarten. Das
+Einlageblatt oder die Fahrerkarte wird erst nach der täglichen Arbeitszeit
+entfernt, es sei denn, eine Entnahme ist auf andere Weise zulässig. Kein
+Einlageblatt oder Fahrerkarte darf über den festgelegten Zeitraum hinaus
 verwendet werden.
-Wenn die Führer sich nicht in der Nähe des Fahrzeugs aufhalten und daher nicht in der
-Lage sind, das in das Fahrzeug eingebaute Gerät zu betätigen, müssen die Zeiträume
-von Hand, durch automatische Aufzeichnung oder auf andere Weise lesbar und ohne
-Beschmutzung des Einlageblatts eingetragen werden.
-Wenn sich mehr als ein Führer im Fahrzeug befindet, nehmen die Führer auf den
-Einlageblättern die erforderlichen Änderungen so vor, dass die in Kapitel II Nummern 1–3 der Anlage 1 genannten Angaben auf dem Einlageblatt des Führers, der
-tatsächlich lenkt, aufgezeichnet werden.
-3. Das Gerät muss so beschaffen sein, dass die Kontrollbeamten nach etwaiger
-Öffnung des Gerätes, ohne das Einlageblatt bleibend zu verformen, zu beschädigen
-oder zu verschmutzen, die Aufzeichnungen der letzten neun Stunden vor dem Kontrollzeitpunkt ablesen können.
+Befindet sich an Bord eines mit einem Kontrollgerät gemäss Anlage 1B
+ausgestatteten Fahrzeugs mehr als ein Fahrer, so stellt jeder Fahrer sicher,
+dass seine Fahrerkarte in den richtigen Schlitz im Fahrtschreiber eingeschoben wird.
+
+b)
+
+Wenn die Fahrer sich nicht im Fahrzeug aufhalten und daher nicht in der Lage
+sind, das in das Fahrzeug eingebaute Gerät zu betätigen, müssen die in Absatz
+3 zweiter Gedankenstrich Buchstaben b, c und d genannten Zeiträume:
+29
+
+0.822.725.22
+i)
+
+ii)
+
+c)
+
+Arbeitnehmerschutz
+
+wenn das Fahrzeug mit einem Kontrollgerät gemäss Anlage 1 des Anhangs ausgestattet ist: von Hand, durch automatische Aufzeichnung oder
+auf andere Weise lesbar und ohne Beschmutzung des Einlageblatts
+eingetragen werden; oder
+wenn das Fahrzeug mit einem Kontrollgerät gemäss Anlage 1B des
+Anhangs ausgestattet ist: mittels der manuellen Eingabevorrichtung des
+Kontrollgeräts auf der Fahrerkarte eingetragen werden;
+
+Wenn sich mehr als ein Fahrer im Fahrzeug befindet, nehmen die Fahrer die
+auf den Einlageblättern erforderlichen Änderungen so vor, dass die in Absatz
+3 zweiter Gedankenstrich Buchstaben b, c und d genannten Angaben auf dem
+Einlageblatt des Fahrers, der tatsächlich lenkt, aufgezeichnet werden.
+
+3. Der Fahrer:
+–
+
+achtet darauf, dass die Zeitmarkierung auf dem Einlageblatt mit der gesetzlichen Zeit des Landes übereinstimmt, in dem das Fahrzeug zugelassen ist;
+
+–
+
+betätigt die Schaltvorrichtung des Kontrollgeräts so, dass folgende Zeiten
+getrennt und unterscheidbar aufgezeichnet werden:
+(a) unter dem Zeichen
+(b) unter dem Zeichen
+(c) unter dem Zeichen
+–
+
+–
+–
+
+oder
+oder
+
+*
+
+: die Lenkzeiten,
+
+*
+
+: alle sonstigen Arbeitszeiten,
+
+*
+
+: die Bereitschaftszeit, also:
+
+Wartezeit, d. h. die Zeit, in der die Fahrer nur an ihrem Arbeitsplatz
+verbleiben müssen, um der etwaigen Aufforderung nachzukommen, die Fahrtätigkeit aufzunehmen bzw. wieder aufzunehmen oder
+andere Arbeiten zu verrichten,
+die während der Fahrt neben dem Fahrer verbrachte Zeit,
+die während der Fahrt in einer Schlafkabine verbrachte Zeit,
+
+(d) unter dem Zeichen
+*
+
+oder
+
+Symbol des digitalen Fahrtschreibers.
+
+oder
+
+*
+
+: die Arbeitsunterbrechungen und
+die Tagesruhezeiten.
+
+4. Jeder Vertragsstaat kann gestatten, dass die in Absatz 3 zweiter Gedankenstrich
+Buchstaben (b) und (c) genannten Zeiträume in die Einlageblätter, die für die in
+seinem Hoheitsgebiet zugelassenen Fahrzeuge verwendet werden, sämtlich unter dem
+Zeichen
+eingetragen werden.
+5. Jedes Mitglied des Fahrerteams hat auf dem Einlageblatt folgende Angaben
+einzutragen:
+(a) bei Beginn der Benutzung des Blattes: seinen Namen und Vornamen;
+(b) bei Beginn und am Ende der Benutzung des Blattes: den Zeitpunkt und den
+Ort;
+(c) die Kennzeichennummer des Fahrzeugs, das ihm zugewiesen ist, und zwar
+vor der ersten auf dem Blatt verzeichneten Fahrt und in der Folge im Falle des
+Fahrzeugwechsels während der Benutzung des Einlageblattes;
+30
+
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+
+0.822.725.22
+
+(d) den Stand des Kilometerzählers:
+– vor der ersten auf dem Blatt verzeichneten Fahrt,
+– am Ende der letzten auf dem Blatt verzeichneten Fahrt,
+– im Falle des Fahrzeugwechsels während des Arbeitstages (Zähler des
+vorherigen Fahrzeugs und Zähler des neuen Fahrzeugs);
+(e) gegebenenfalls die Uhrzeit des Fahrzeugwechsels.
+5bis. Der Fahrer gibt in das Kontrollgerät gemäss Anlage 1B das Symbol des Landes,
+in dem er seinen Arbeitstag beginnt, und das Symbol des Landes ein, in dem er seinen
+Arbeitstag beendet.
+Die Eingaben der vorgenannten Daten werden vom Fahrer vorgenommen; sie können
+entweder völlig manuell oder, wenn das Kontrollgerät an ein satellitengestütztes
+Standortbestimmungssystem angeschlossen ist, automatisch sein.
+6. Das Kontrollgerät Anlage 1 muss so beschaffen sein, dass die Kontrollbeamten
+nach etwaiger Öffnung des Geräts, ohne das Einlageblatt bleibend zu verformen, zu
+beschädigen oder zu verschmutzen, die Aufzeichnungen der letzten neuen Stunden
+vor dem Kontrollzeitpunkt ablesen können.
 Das Gerät muss ausserdem so beschaffen sein, dass ohne Öffnung des Gehäuses
 nachgeprüft werden kann, ob die Aufzeichnungen erfolgen.
-4. Der Führer muss den zuständigen Kontrollbeamten auf Verlangen jederzeit die
-Einlageblätter für die laufende Woche sowie in jedem Fall das Einlageblatt für den
-letzten Tag der vorangegangenen Woche, an dem er gefahren ist, vorlegen können.
+7. a)
 
-17
+Lenkt der Fahrer ein Fahrzeug, das mit einem Kontrollgerät gemäss Anlage 1
+ausgerüstet ist, muss er den Kontrollbeamten auf Verlangen jederzeit Folgendes vorlegen können:
+i) die Einlageblätter der laufenden Woche und die vom Fahrer in den 15
+vorangehenden Kalendertagen verwendeten Einlageblätter;
+ii) die Fahrerkarte, falls er Inhaber einer solchen Karte ist; und
+iii) alle in der laufenden Woche und den vorangehenden 15 Kalendertagen
+erstellten handschriftlichen Aufzeichnungen und Ausdrucke, die gemäss
+diesem Übereinkommen vorgeschrieben sind.
+Von dem in Artikel 13bis dieses Übereinkommens festgelegten Gültigkeitszeitpunkt an umfassen die in den Ziffern i) und iii) genannten Zeiträume jedoch den laufenden Tag und die vorangehenden 28 Kalendertage.
+
+b)
+
+Lenkt der Fahrer ein Fahrzeug, das mit einem Kontrollgerät gemäss Anlage 1B ausgerüstet ist, muss er den Kontrollbeamten auf Verlangen jederzeit
+Folgendes vorlegen können:
+i) die Fahrerkarte, deren Inhaber er ist; und
+ii) alle in der laufenden Woche und den vorangehenden 15 Kalendertagen
+erstellten handschriftlichen Aufzeichnungen und Ausdrucke, die gemäss
+diesem Übereinkommen vorgeschrieben sind;
+iii) die Einlageblätter für den gleichen Zeitraum wie in Ziffer ii), falls er in
+diesem Zeitraum ein Fahrzeug gelenkt hat, das mit einem Kontrollgerät
+gemäss Anlage 1 ausgerüstet ist.
+
+31
+
+0.822.725.22
+
+Arbeitnehmerschutz
+
+Von dem in Artikel 13bis dieses Übereinkommens festgelegten Gültigkeitszeitpunkt an umfassen die in den Ziffer ii) genannten Zeiträume jedoch den
+laufenden Tag und die vorangehenden 28 Tage.
+c)
+
+Ein ermächtigter Kontrollbeamter kann die Einhaltung dieses Übereinkommens überprüfen, indem er die Einlageblätter, die im Kontrollgerät oder auf
+der Fahrerkarte gespeicherten Daten (mittels Anzeige oder Ausdruck) oder
+andernfalls jedes andere beweiskräftige Dokument, das die Nichteinhaltung
+einer Bestimmung (beispielsweise der Bestimmungen des Artikels 13 Absätze 2 und 3) rechtfertigt, analysiert.
+
+8. Die Verfälschung, Unterdrückung oder Vernichtung von Aufzeichnungen auf dem
+Einlageblatt, des Speicherinhalts des Kontrollgeräts bzw. der Fahrerkarte sowie der
+von dem Kontrollgerät gemäss Anlage 1B ausgedruckten Dokumente ist verboten.
+Dies gilt in gleicher Weise für Manipulationen am Kontrollgerät, am Einlageblatt
+oder an der Fahrerkarte, durch die Aufzeichnungen und/oder die ausgedruckten
+Dokumente verfälscht, unterdrückt oder vernichtet werden können. Im Fahrzeug darf
+keine Einrichtung vorhanden sein, die zu diesem Zweck verwendet werden kann.
+Art. 13
+1. Bei Betriebsstörung oder bei mangelhaftem Funktionieren des Gerätes muss der
+Unternehmer die Reparatur, sobald die Umstände dies gestatten, von einem zugelassenen Installateur oder einer zugelassenen Werkstatt durchführen lassen.
+Kann die Rückkehr zum Sitz des Unternehmens erst nach mehr als einer Woche nach
+dem Tag des Eintritts der Störung oder der Feststellung des mangelhaften Funktionierens erfolgen, so ist die Reparatur unterwegs vorzunehmen.
+Die Vertragsparteien vorsehen, dass die zuständigen Behörden die Benutzung des
+Fahrzeugs verbieten können, wenn eine Betriebsstörung oder ein mangelhaftes
+Funktionieren nicht gemäss den Unterabsätzen 1 und 2 des vorliegenden Artikels
+behoben wird.
+2. a)
+
+Während einer Betriebsstörung oder bei Fehlfunktion des Kontrollgeräts hat
+der Fahrer auf dem Einlageblatt (den Einlageblättern) oder auf einem besonderen, entweder dem Einlageblatt oder der Fahrerkarte beizufügenden
+Blatt die vom Kontrollgerät nicht mehr einwandfrei aufgezeichneten oder
+ausgedruckten Angaben über die Zeitgruppen zu vermerken, zusammen mit
+Angaben zu seiner Person (Name und Nummer seines Führerausweises oder
+Name und Nummer seiner Fahrerkarte) und seiner Unterschrift.
+
+b)
+
+Ist eine Fahrerkarte beschädigt, nicht funktionsfähig, verloren gegangen oder
+nicht im Besitz des Fahrers, so hat dieser:
+i) zu Beginn seiner Fahrt die Angaben über das von ihm gelenkte Fahrzeug
+auszudrucken und auf dem Ausdruck Folgendes einzutragen:
+– die Angaben, mit denen der Fahrer identifiziert werden kann (Name, Nummer der Fahrerkarte oder des Führerausweises), sowie
+seine Unterschrift,
+– die in Artikel 12 Absatz 3 zweiter Gedankenstrich Buchstaben b, (c)
+und (d) dieses Anhangs genannten Zeiten;
+
+32
+
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+
+ii)
+
+0.822.725.22
+
+am Ende seiner Fahrt die Angaben über die vom Kontrollgerät aufgezeichneten Zeiten auszudrucken, die vom Fahrtschreiber nicht erfassten
+Zeiten, in denen er seit dem Erstellen des Ausdrucks bei Fahrtantritt
+andere Aufgaben ausgeübt hat, Bereitschaft hatte oder eine Ruhezeit
+eingelegt hat, zu vermerken und auf diesem Dokument die Angaben
+einzutragen, mit denen der Fahrer identifiziert werden kann (Name,
+Nummer der Fahrerkarte oder des Führerausweises), sowie seine Unterschrift anzubringen.
+
+3. Bei Beschädigung oder Fehlfunktion der Fahrerkarte gibt der Fahrer diese Karte
+der zuständigen Behörde der Vertragspartei, in der er seinen gewöhnlichen Wohnsitz
+hat, zurück. Der Diebstahl einer Fahrerkarte ist den zuständigen Behörden des
+Staates, in dem sich der Diebstahl ereignet hat, ordnungsgemäss zu melden.
+Der Verlust einer Fahrerkarte ist den zuständigen Behörden des ausstellenden Staates
+sowie, sofern es sich nicht um denselben Staat handelt, den zuständigen Behörden des
+Vertragsstaates, in dem der Fahrer seinen gewöhnlichen Wohnsitz hat, ordnungsgemäss zu melden.
+Der Fahrer darf seine Fahrt ohne Fahrerkarte während eines Zeitraums von höchstens
+15 Kalendertagen fortsetzen, bzw. während eines längeren Zeitraums, wenn das für
+die Rückkehr des Fahrzeugs zu dem Standort des Unternehmens erforderlich ist,
+sofern er nachweisen kann, dass es unmöglich war, die Fahrerkarte während dieses
+Zeitraums vorzulegen oder zu benutzen.
+Handelt es sich bei den Behörden des Mitgliedstaats, in dem der Fahrer seinen
+gewöhnlichen Wohnsitz hat, nicht um die Behörden, die die Fahrerkarte ausgestellt
+haben, und müssen diese die Fahrerkarte erneuern, ersetzen oder austauschen, teilen
+sie den Behörden, die die bisherige Karte ausgestellt haben, die genauen Gründe für
+die Erneuerung, die Ersetzung oder den Austausch mit.
+Art. 14
+1. Gestützt auf Artikel 13 Absatz 2 Buchstabe (b) dieses Übereinkommens müssen
+Fahrer, die während der vierjährigen Übergangsfrist gemäss Absatz 1 desselben
+Artikels im internationalen Verkehr ein Fahrzeug lenken, das mit einem digitalen
+Kontrollgerät gemäss Anlage 1B des vorliegenden Anhangs ausgerüstet ist, und
+denen die zuständigen Behörden noch keine Fahrerkarten ausstellen können, auf
+Verlangen jederzeit die Ausdrucke bzw. Einlageblätter der laufenden Woche und in
+jedem Fall den Ausdruck bzw. das Einlageblatt des letzten Tages der vorangehenden
+Woche, an dem sie gefahren sind, vorweisen können.
+2. Absatz 1 gelangt für Länder nicht zur Anwendung, die eine Fahrerkartenpflicht
+kennen. Die Fahrer müssen jedoch auf Verlangen jederzeit Ausdrucke vorweisen
+können.
+3. Die Ausdrucke gemäss Absatz 1 müssen alle zur Identifikation des Fahrers
+erforderlichen Informationen enthalten (Name und Nummer des Führerausweises),
+sowie seine Unterschrift aufweisen.
+
+33
 
 0.822.725.22
 
@@ -858,7 +1702,7 @@ Form ausgedrückt: 1 = … mm.
 II. Allgemeine Funktionsmerkmale des Kontrollgerätes
 Das Gerät muss folgende Angaben aufzeichnen:
 
-18
+34
 
 1.
 
@@ -930,7 +1774,7 @@ Wiedereinschalten der Stromversorgung,
 des Geschwindigkeits- und Weggebers und jede Unterbrechung der
 Signalleitung zum Geschwindigkeits- und Weggeber auf dem Einlageblatt gesondert markiert wird.
 
-19
+35
 
 0.822.725.22
 
@@ -990,7 +1834,7 @@ maximalen Aufzeichnungsdauer des Einlageblatts (der Einlageblätter) liegen.
 
 7. Beleuchtung und Schutz
 
-20
+36
 
 a)
 
@@ -1069,7 +1913,7 @@ betragen. Bei Bandschreibern muss der gradlinige Vorschub des Bandes
 mindestens 10 mm in der Stunde betragen, wenn die Transporteinrichtung
 durch das Uhrwerk angetrieben wird.
 
-21
+37
 
 0.822.725.22
 d)
@@ -1146,7 +1990,7 @@ Arbeitsplatz verbleiben müssen, um der etwaigen Aufforderung
 nachzukommen, die Fahrtätigkeit aufzunehmen bzw. wieder aufzunehmen oder andere Arbeiten zu verrichten;
 – die während der Fahrt neben dem Fahrer verbrachte Zeit;
 – die während der Fahrt in einer Schlafkabine verbrachte Zeit;
-22
+38
 
 Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
 
@@ -1211,7 +2055,7 @@ Fabriknummer und Baujahr;
 –
 
 Prüfzeichen des Gerätetyps;
-23
+39
 
 0.822.725.22
 
@@ -1230,7 +2074,7 @@ gegebenenfalls Geschwindigkeitsmessbereich in der unter Nummer 1 angegebenen For
 falls das Gerät so neigungsempfindlich ist, dass hierdurch die zulässigen
 Fehlergrenzen bei den Angaben des Geräts überschritten werden: die zulässige Neigung in der Form
 
-wobei α der von der waagerechten Stellung der (nach oben geneigten) Vorderseite des betreffenden Gerätes aus gemessene Winkel ist; β und γ sind die
+wobei  der von der waagerechten Stellung der (nach oben geneigten) Vorderseite des betreffenden Gerätes aus gemessene Winkel ist;  und  sind die
 höchstzulässigen Neigungsausschläge nach oben und unten gegenüber dem
 Winkel.
 F. Zulässige Fehlergrenzen (Anzeige- und Schreibeinrichtungen)
@@ -1270,7 +2114,7 @@ Zeit:
 
 3. Im Betrieb
 
-24
+40
 
 a)
 
@@ -1342,7 +2186,7 @@ eingriffsfreien Aufzeichnungen zu verlängern, so müssen die Verbindungen der
 einzelnen Einlageblätter so ausgeführt sein, dass die Aufzeichnungen an den Übergangsstellen von einem Einlageblatt zum nächsten weder Unterbrechungen noch
 Überlappungen aufweisen.
 
-25
+41
 
 0.822.725.22
 
@@ -1397,7 +2241,7 @@ Ermittlung der Abschnitte von 5 Minuten ermöglicht.
 D. Freier Raum für handschriftliche Eintragungen
 Auf dem Einlageblatt muss Raum für mindestens folgende handschriftliche Eintragungen des Führers vorgesehen sein:
 
-26
+42
 
 –
 
@@ -1490,7 +2334,7 @@ f)
 
 die unter Kapitel III Abschnitt A Nummer 7 Buchstabe b) vorgesehenen
 Gehäuse.
-27
+43
 
 0.822.725.22
 
@@ -1534,7 +2378,7 @@ der technischen Überwachung der Kraftfahrzeuge durchgeführt werden.
 – Unversehrtheit der Plomben des Gerätes und der anderen Einbauteile;
 – wirksamer Umfang der Reifen.
 
-28
+44
 
 Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
 
@@ -1568,15 +2412,230 @@ Bewegung des Fahrzeugs: das Fahrzeug muss sich mit eigener Motorkraft
 geradlinig auf ebenem Gelände und mit einer Geschwindigkeit von 50
 ±5 km/h fortbewegen; die Messung kann auch auf einem geeigneten Prüfstand durchgeführt werden, sofern sie eine vergleichbare Genauigkeit bietet.
 
-29
+45
 
 0.822.725.22
 
 Arbeitnehmerschutz
 
-Anlage 2
+Anlage 1B47
 
-Prüfzeichen und Bauartgenehmigungsbogen
+Vorschriften über Bau, Prüfung, Einbau und Kontrolle
+des im Strassentransport verwendeten digitalen
+Registrierungsmaterials
+Art. 1
+
+Präambel
+
+1. Diese Anlage ist eine Anpassung des Anhangs 1B der Verordnung (EWG)
+Nr. 3821/85 vom 20. Dezember 1985 über das Kontrollgerät im Strassenverkehr48.
+Der Inhalt dieses Anhangs wird im AETR wegen seines Umfangs und äusserst
+technischen Charakters nicht wiedergegeben. Den offiziellen Gesetzestext finden die
+Vertragsparteien im Amtsblatt der Europäischen Union.
+Die Anlage 1B beschränkt sich darum darauf, die bibliographischen Angaben der
+relevanten Texte der Europäischen Union und ihre Veröffentlichung im Amtsblatt
+aufzuführen und mit Querverweisen auf jene Einzelpunkte hinzuweisen, für die der
+Anhang an den Kontext des AETR angepasst werden muss.
+2. Zur einfacheren Lesbarkeit dieses Anhangs und seinen Anpassungen, die im
+Zusammenhang mit dem AETR nötig sind, und um einen Gesamtüberblick dieses
+Anhangs zu erhalten, erarbeitet das Sekretariat der UN-Wirtschaftskommission für
+Europa eine konsolidierte Version. Dieser wird jedoch keine Gesetzeskraft zukommen. Sie wird in den offiziellen Sprachen der UN-ECE verfasst und nach Bedarf
+nachgeführt.
+Art. 2
+
+Einleitende Bestimmungen zur Anlage 1B
+
+1.
+
+In Übereinstimmung mit dem vorangehenden Artikel 1 Absatz 1 sind die
+Vertragsparteien aufgefordert, den Wortlaut von Anhang 1B in den Verordnungen (EG) Nr. 1360/2002 des Rates vom 13. Juni 2002 und Nr. 432/2004
+vom 5. März 2004 (betreffend Veröffentlichung im Amtsblatt der Europäischen Union siehe Fussnote), zur siebten und achten Anpassung der Verordnung (EWG) Nr. 3821/85 des Rates über das Kontrollgerät im Strassenverkehr an den technischen Fortschritt.
+
+2.
+
+Im Rahmen der Anlage 1B:
+
+2.1
+
+Die Begriffe in der linken Spalte werden durch die Begriffe in der rechten
+Spalte ersetzt:
+
+47
+48
+
+46
+
+Eingefügt durch Änd. vom 27. Febr. 2004/16. Juni 2006 (AS 2007 2209).
+Geändert durch die Verordnung (EG) Nr. 2135/98 des Rates vom 24. Sept. 1998
+(ABl. L 274 vom 9. Okt. 1998), sowie die Verordnungen (EG) Nr. 1360/2002 der Kommission vom 13. Juni 2002 (ABl. L 207 vom 5. August 2002, Berichtigung ABl. L 77 vom
+13. März 2004) und Nr. 432/2004 vom 5. März 2004 (ABl. L 71 vom 10. März 2004).
+
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+
+Begriffe in Anhang 1 B
+
+Begriffe in AETR
+
+Mitgliedstaaten
+
+Vertragsparteien
+
+MS
+
+VP
+
+Anhang (1B)
+Anlage
+
+Ersetzt durch
+
+0.822.725.22
+
+Anlage (1B)
+Unteranlage
+
+Verordnung
+
+Übereinkommen oder AETR
+
+Gemeinschaft
+
+UN-ECE
+
+2.2
+
+Die Referenzen der Rechtstexte in der linken Spalte werden durch die Referenzen in der rechten Spalte ersetzt:
+
+Rechtstexte der Europäischen
+Gemeinschaft
+
+Rechtstexte der UN-Wirtschaftskommission für Europa
+
+Verordnung
+Nr. 3821/85/EWG
+des Rates
+
+AETR
+
+Richtlinie
+Nr. 92/23/EWG
+des Rates
+
+ECE-Reglement Nr. 54
+
+Richtlinie Nr. 95/54/EG
+der Kommission zur
+Anpassung der Richtlinie
+Nr. 72/245/EWG des
+Rates an den technischen
+Fortschritt
+
+Ersetzt durch
+
+ECE-Reglement Nr. 10
+
+2.3
+
+Die folgende Referenzliste umfasst Texte oder Bestimmungen, für die kein
+ECE-Dokument besteht oder die weitere wichtige Informationen liefern.
+Diese Referenzen dienen ausschliesslich der Dokumentation.
+
+2.3.1
+
+Der Höchstwert für die Einstellung von Geschwindigkeitsbegrenzungseinrichtung gemäss I (Begriffsbestimmungen) bb) Anhang 1B/Anlage 1B
+entspricht den Bestimmungen der Richtlinie Nr. 92/6/EWG des Rates vom
+10. Februar 1992 (ABl. L 57 vom 2.3.1992).
+
+2.3.2
+
+Die Messung der Wegstrecken gemäss I (Begriffsbestimmungen) u) in
+Anhang I B/Anlage 1B entspricht den Bestimmungen der Richtlinie
+Nr. 97/27/EG des Rates vom 22. Juli 1997 in der letzten Fassung (ABl. L 233
+vom 25.8.1997).
+
+2.3.3
+
+Die Fahrzeugkennung gemäss I (Begriffsbestimmungen) nn) in Anhang 1B/
+Anlage 1B entspricht den Bestimmungen der Richtlinie Nr. 76/114/EWG des
+Rates vom 18. Dezember 1975 (ABl. L 24 vom 30.1.1976).
+
+47
+
+0.822.725.22
+
+Arbeitnehmerschutz
+
+2.3.4
+
+Die Sicherheitsbestimmungen entsprechen den Bestimmungen der Empfehlung Nr. 95/144/EG des Rates vom 7. April 1995 über gemeinsame Kriterien
+für die Bewertung der Sicherheit von Systemen der Informationstechnik
+(ITSEC) (ABl. L 93 vom 26.4.1995).
+
+2.3.5
+
+Der Schutz der natürlichen Personen bei der Verarbeitung personenbezogener
+Daten und der freie Verkehr dieser Daten entspricht den Bestimmungen der
+Richtlinie Nr. 95/46/EG des Rates vom 24. Oktober 1995 in der letzten Fassung (ABl. L 281 vom 23.11.1995).
+
+2.4
+
+Andere Änderungen und Löschungen:
+
+2.4.1
+
+Der Text der Ziffer 172 wird gelöscht und ersetzt durch: «Vorbehalten».
+
+2.4.2
+
+Ziffer 174 wird wie folgt geändert:
+«das Unterscheidungszeichen der ausstellenden Vertragspartei. Die Unterscheidungszeichen von Nicht-EU-Staaten entsprechen den im Wiener Übereinkommen von 1968 über den Strassenverkehr49 und im Genfer Abkommen
+von 1949 über den Strassenverkehr definierten Unterscheidungszeichen.»
+
+2.4.3
+
+2.4.4
+
+Ziffer 178: EU-Flagge mit Kürzel «MS» («Mitgliedstaat») wird ersetzt durch:
+«VP» («Vertragspartei»). Die Verwendung der Flagge von Vertragsparteien,
+die nicht Mitgliedstaaten der EU sind, ist freiwillig.
+Ziffer 181 wird wie folgt geändert:
+«Die
+Vertragsparteien
+können
+nach
+Absprache
+mit
+dem
+UNO-ECE-Sekretariat, unbeschadet der übrigen Bestimmungen dieser Anlage, Farben oder Zeichen als Sicherheitsmerkmale hinzufügen.»
+
+2.4.5
+
+Ziffer 278 wird wie folgt geändert:
+«Interoperabilitätsprüfungen werden von einer einzigen Prüfstelle durchgeführt.»
+
+2.4.6
+
+Ziffern 291–295 werden gelöscht und ersetzt durch: «Vorbehalten».
+
+2.4.7
+
+Anlage 9/Unteranlage 9 AETR («Bauartgenehmigung – Mindestanforderungen an die durchzuführenden Prüfungen»), 1, 1-1, erster Satz wird wie
+folgt geändert:
+«Die Bauartgenehmigung von Kontrollgeräten (oder deren Komponenten)
+oder einer Fahrtschreiberkarte beruht auf:»
+
+49
+
+48
+
+SR 0.741.10
+
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+
+0.822.725.22
+Anlage 250
+
+Prüfzeichen und Bauartgenehmigungsbögen
 I. Prüfzeichen
 1. Das Prüfzeichen besteht
 –
@@ -1586,83 +2645,133 @@ Kennzahl des Landes, das die Bauartgenehmigung erteilt hat, und zwar
 Deutschland
 Frankreich
 Italien
-
-– 1
-– 2
-– 3
-
-Österreich
-Luxemburg
-Norwegen
-
-– 12
-– 13
-– 16
-
 Niederlande
 Schweden
 Belgien
+Ungarn
 
-– 4
-– 5
-– 6
+–
+–
+–
+–
+–
+–
+–
+
+1
+2
+3
+4
+5
+6
+7
 
 Dänemark
 Rumänien
 Polen
+Portugal
+Russische Föderation
+Griechenland
+Irland
 
 – 18
 – 19
 – 20
+– 21
+– 22
+– 23
+– 24
 
 Tschechische
 Republik
 Spanien
+Serbien
+Vereinigtes
+Königreich
+Österreich
+Luxemburg
+Schweiz
+Norwegen
+Finnland
+
+– 16
+– 17
+
+Bulgarien
+Kasachstan
+Litauen
+Türkei
+Turkmenistan
+Aserbaidschan
+Ex-jugoslawische
+Republik von
+Mazedonien
+Andorra
+
+– 34
+– 35
+– 36
+– 37
+– 38
+– 39
+– 40
 
 – 8
 
-Portugal
+Kroatien
 
-– 21
+– 25
 
 – 9
-
-– 22
-
-Jugoslawien
-Vereinigtes
-Königreich
-
 – 10
 – 11
 
-Russische
-Föderation
-Griechenland
-Irland
-
-Kroatien
 Slowenien
-Slowakische
-Republik
+– 26
+Slowakische Republik – 27
 Belarus
+– 28
+
+Usbekistan
+Zypern
+Malta
+
+– 44
+– 49
+– 50
+
+– 12
+– 13
+– 14
+
 Estland
-Moldau,
-Republik
+Moldau, Republik
 BosnienHerzegowina
 Lettland
+Liechtenstein
 
-– 25
-– 26
-– 27
-– 28
 – 29
 – 30
 – 31
-– 32
 
-– 23
-– 24
+Albanien
+Armenien
+Montenegro
+
+– 54
+– 55
+– 56
+
+– 32
+– 33
+
+San Marino
+Monaco
+
+– 57
+– 59
+
+– 41
 
 Nachfolgende Nummern werden zugeteilt:
 i)
@@ -1682,36 +2791,42 @@ aus einer Bauartgenehmigungsnummer, die der Nummer des für das Muster
 des Kontrollgeräts oder des Einlageblatts ausgestellten Bauartgenehmigungsbogens entspricht und an einer beliebigen Stelle in der Nähe des
 Rechtecks anzubringen ist.
 
+50
+
+Bereinigt gemäss Änd. vom 27. Febr. 2004/16. Juni 2006 (AS 2007 2209) und vom
+20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010 (AS 2010 5727).
+
+49
+
+0.822.725.22
+
+Arbeitnehmerschutz
+
 Anmerkung: Um eine künftige Übereinstimmung zwischen den Ländernummern im
 Abkommen von 1958 und den im AETR-Abkommen festgelegten Nummern zu
 gewährleisten, sollte neu beitretenden Ländern in beiden Abkommen dieselbe
 Nummer zugewiesen werden.
 2. Das Prüfzeichen wird auf dem Typenschild eines jeden Gerätes und auf jedem
 Einlageblatt angebracht. Das Prüfzeichen muss unverwischbar und gut lesbar sein.
-
-30
-
-Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
-
-0.822.725.22
-
 3. Die nachstehend angegebenen Abmessungen des Prüfzeichens sind in Millimetern
 ausgedrückt und stellen die Mindestabmessungen dar. Die Relationen zwischen
 diesen Abmessungen müssen eingehalten werden.
 
 (1) Diese Zahlen sind lediglich als Beispiel angeführt
 
-31
-
-0.822.725.22
-
-Arbeitnehmerschutz
-
-II. Bauartgenehmigungsbogen
+II. Bauartgenehmigungsbogen für Produkte in Übereinstimmung
+mit Anlage 1
 Die Vertragspartei, die eine Bauartgenehmigung erteilt hat, stellt dem Antragsteller
 eine Bauartgenehmigung nach folgendem Muster aus. Für die Bekanntgabe der
 erteilten Bauartgenehmigung oder etwaigen Entzugs verwendet jede Vertragspartei
 Durchschriften dieses Dokuments.
+
+50
+
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+
+0.822.725.22
+
 Bauartgenehmigungsbogen
 Name der zuständigen Behörde .....................................................................................
 Mitteilung betreffend*
@@ -1719,41 +2834,230 @@ Mitteilung betreffend*
 – den Entzug der Bauartgenehmigung für das Muster eines Kontrollgerätes
 – die Genehmigung für ein Einlageblatt
 – den Entzug der Genehmigung für ein Einlageblatt
-Nr. der Bauartgenehmigung...........................................................................................
+Nr. der Bauartgenehmigung ..........................................................................................
 1. Fabrik- oder Handelsmarke ...................................................................................
 2. Bezeichnung des Musters ......................................................................................
 3. Name des Herstellers .............................................................................................
 4. Adresse des Herstellers ..........................................................................................
 5. Zur Bauartgenehmigung vorgelegt am ..................................................................
 6. Prüfstelle ................................................................................................................
-7. Datum und Nummer des Prüfprotokolls................................................................
+7. Datum und Nummer des Prüfprotokolls ................................................................
 8. Datum der Bauartgenehmigung .............................................................................
 9. Datum des Entzugs der Bauartgenehmigung.........................................................
 10. Muster des Gerätes (oder der Geräte), für das (die) das Einlageblatt zulässig
 ist............................................................................................................................
 11. Ort ..........................................................................................................................
-12. Datum.....................................................................................................................
+12. Datum ....................................................................................................................
 13. Beilagen (Beschreibungen usw.) ...........................................................................
 14. Bemerkungen
 ............................................................
 (Unterschrift)
 *
 
-32
-
 Unzutreffendes ist zu streichen.
+
+51
+
+0.822.725.22
+
+Arbeitnehmerschutz
+
+III. Bauartgenehmigungsbogen für Produkte in Übereinstimmung
+mit Anlage 1B
+Die Vertragspartei, die eine Bauartgenehmigung erteilt hat, stellt dem Antragsteller
+einen Bauartgenehmigungsbogen nach folgendem Muster aus. Für die Bekanntgabe
+der erteilten oder allenfalls entzogenen Bauartgenehmigungen verwendet jede Vertragspartei Kopien dieses Dokuments.
+
+Bauartgenehmigungsbogen für Produkte, die die Anforderungen von
+Anlage 1B erfüllen
+Name der zuständigen Behörde .....................................................................................
+Mitteilung betreffend (1):
+ Bauartgenehmigung für
+ Entzug der Bauartgenehmigung für
+ ein Muster eines Kontrollgerätes
+ eine Komponente eines Kontrollgerätes(2)
+ eine Fahrerkarte
+ eine Werkstattkarte
+ eine Unternehmenskarte
+ eine Kontrollkarte
+Nr. der Bauartgenehmigung
+1. Hersteller- oder Handelsmarke ..............................................................................
+2. Modellbezeichnung ................................................................................................
+3. Name des Herstellers .............................................................................................
+4. Adresse des Herstellers ..........................................................................................
+5. Zur Bauartgenehmigung vorgelegt am ..................................................................
+6. Prüfstelle(n) ...........................................................................................................
+7. Datum und Nummer der Prüfprotokolle ................................................................
+8. Datum der Bauartgenehmigung .............................................................................
+9. Datum des Entzugs der Bauartgenehmigung .........................................................
+10. Muster der Komponente(n) des Kontrollgeräts, die mit diesem verwendet wird
+(werden) .................................................................................................................
+11. Ort ..........................................................................................................................
+12. Datum.....................................................................................................................
+13. Anlagen (Beschreibungen usw.) ............................................................................
+14. Bemerkungen (inkl. Position der Plomben, wenn erforderlich)
+............................................................
+(Unterschrift)
+(1) Zutreffendes ankreuzen.
+(2) Komponente angeben, auf die sich die Mitteilung bezieht.
+
+52
+
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+
+0.822.725.22
+Anlage 351
+
+Musterformulare
+Gemäss Artikel 12bis dieses Übereinkommens können die Verkehrsunternehmer die
+folgenden Musterformulare verwenden, um so die Strassenkontrollen zu erleichtern:
+1. Das Formular BESCHEINIGUNG VON TÄTIGKEITEN ist zu verwenden, wenn
+ein Fahrer krankheits- oder ferienbedingt abwesend war oder wenn er ein anderes
+Fahrzeug gelenkt hat, das nicht in den AETR-Geltungsbereich im Sinne von Artikel 2
+dieses Übereinkommens fällt.
+Anweisungen für den Gebrauch des Formulars. (Wenn möglich auf der Rückseite des
+Formulars erneut aufzuführen)
+a)
+
+Alle Felder dieses Formulars sind vor der Fahrt durch das Verkehrsunternehmen und den jeweiligen Fahrer auszufüllen.
+
+b)
+
+Der Formulartext darf nicht verändert werden.
+
+c)
+
+Um gültig zu sein, muss das Formular sowohl vom bevollmächtigten Vertreter des Verkehrsunternehmens als auch vom Fahrer selbst unterzeichnet
+werden. Bei Einzelunternehmen unterzeichnet der Fahrer einmal im Namen
+des Unternehmens und ein zweites Mal als Fahrer. Nur das unterzeichnete
+Originaldokument ist gültig.
+
+d)
+
+Das Formular darf mit dem Logo des Unternehmens ausgedruckt werden. Die
+Rubriken 1–5 dürfen vorgedruckt sein. Die Unterschrift des Unterzeichneten
+darf nicht durch den Stempel des Unternehmens ersetzt werden, doch sie kann
+durch den Stempel ergänzt werden.
+
+e)
+
+Zusätzliche nationale oder regionale Angaben sind auf der Rückseite des
+Formulars aufzuführen.
+
+f)
+
+Wird das Formular in einer anderen Sprache als Englisch oder Französisch
+erstellt, muss der Titel des Formulars in der jeweiligen nationalen Sprache
+unter dem englischen und französischen Titel stehen. Der englische und der
+französische Titel müssen beibehalten werden. Die Überschriften zu den
+Rubriken im Innern des Formulars müssen auf Englisch wiederholt werden,
+wenn das Originaldokument in einer anderen Sprache als Englisch erstellt
+wird (siehe beigefügte Formularvorlage).
+
+2. (Reserviert für ein eventuelles weiteres Formular)
+
+51
+
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
+
+53
+
+0.822.725.22
+
+Arbeitnehmerschutz
+
+Anlage 3 des Anhangs zum AETR
+Formulaire d’attestation d’activités*/attestation of activities*
+Bescheinigung von Tätigkeiten*
+(règlement [CE] No 561/2006 ou l’AETR**)/(Regulation [EC] 561/2006 or the AETR**)
+(Verordnung [EG] Nr. 561/2006 oder AETR**)
+Vor jeder Fahrt maschinenschriftlich auszufüllen und zu unterschreiben/
+To be filled in by typing in Latin characters and signed before a journey.
+Zusammen mit den Original-Kontrollgeräteaufzeichnungen aufbewahren/
+To be kept with the original control device records wherever they are required to be kept.
+Falsche Bescheinigungen stellen einen Verstoss gegen geltendes Recht dar/
+False attestations constitute an infringement.
+Vom Unternehmen auszufüllender Teil (Part to be filled in by the undertaking)
+1 Name des Unternehmens/Name of the undertaking:
+2 Strasse, Postleitzahl, Ort/Street address, postal code, city:
+,
+,
+Land/Country:
+3 Telefon-Nr. (mit internationaler Vorwahl)/Telephone number (including international prefix):
+4 Fax-Nr. (mit internationaler Vorwahl)/Fax number (including international prefix):
+5 E-Mail Adresse/E-mail address:
+Ich der/die Unterzeichnete (I, the undersigned):
+6 Name und Vorname/Name and first name:
+7 Position im Unternehmen/Position in the undertaking:
+erkläre, dass sich der Fahrer/die Fahrerin/declare that the driver:
+8 Name und Vorname/Name and first name:
+9 Geburtsdatum (Tag/Monat/Jahr)/Date of birth (day/month/year):
+/
+/
+10 Nummer des Führerscheins, des Personalausweises oder des Reisepasses/
+Driving licence or identity card or passport number:
+11 der/die im Unternehmen tätig ist seit (Tag/Monat/Jahr)/
+/
+/
+who has started to work at the undertaking on (day/month/year):
+im Zeitraum/for the period:
+12 von (Uhrzeit/Tag/Monat/Jahr)/from (hour/day/month/year):
+/
+/
+/
+13 bis (Uhrzeit/Tag/Monat/Jahr)/to (hour/day/month/year):
+/
+/
+/
+14
+sich im Krankheitsurlaub befand***/was on sick leave
+15
+sich im Erholungsurlaub befand***/was on annual leave
+16
+sich im Urlaub oder in Ruhezeit befand***/was on leave or rest
+17
+ein vom Anwendungsbereich der Verordnung (EG) Nr. 561/2006 oder des AETR ausgenommenes
+Fahrzeug gelenkt hat***/drove a vehicle exempted from the scope of Regulation (EC) 561/2006 or the AETR
+18
+andere Tätigkeiten als Lenktätigkeiten ausgeführt hat***/performed other work than driving
+19
+zur Verfügung stand***/was available
+20 Ort/place:
+Datum/date:
+Unterschrift/signature:
+21 Ich, der Fahrer/die Fahrerin, bestätige, dass ich im vorstehend genannten Zeitraum kein unter den
+Anwendungsbereich der Verordnung (EG) Nr. 561/2006 oder des AETR fallendes Fahrzeug gelenkt habe/I, the
+driver, confirm that I have not been driving a vehicle falling under the scope of Regulation (EC) 561/2006 or the
+AETR during the period mentioned above.
+22 Ort/place:
+
+Datum/date:
+
+Unterschrift des Fahrers/der Fahrerin (signature of the driver):
+*
+**
+***
+
+54
+
+Eine elektronische und druckfähige Fassung dieses Formulars ist verfügbar unter der Internetadresse/
+This Form is available in electronic and printable versions at the following address:
+http://www.unece.org/trans/main/sc1/aetr.html.
+Europäisches Übereinkommen über die Arbeit des im internationalen Strassenverkehr beschäftigen Fahrpersonals/
+European Agreement concerning the Work of Crews of Vehicles engaged in International Road Transport.
+Nur ein Kästchen ankreuzen/Choose only one box.
 
 Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
 
 0.822.725.22
 
-Geltungsbereich am 16. Februar 20073
+Geltungsbereich am 16. Februar 200752
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1940,12 +3244,12 @@ Spanien*
 5. Januar
 1975
 
-3
+52
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+(http://www.eda.admin.ch/vertraege).
 
-33
+55
 
 0.822.725.22
 
@@ -1955,8 +3259,7 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1972,7 +3275,7 @@ Zypern
 2. Juni
 1993 N
 16. Januar
-2001.B
+2001 B
 18. September 1996 B
 3. Februar
 2006
@@ -1995,7 +3298,7 @@ Zypern
 
 *
 
-34
+56
 
 1993
 2001
@@ -2006,7 +3309,19 @@ Zypern
 1978
 2004
 
-Vorbehalte und Erklärungen
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
+
+0.822.725.22
+
+57
+
+0.822.725.22
+
+58
+
+Arbeitnehmerschutz
