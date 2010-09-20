@@ -4,14 +4,13 @@ sr: "0.631.251.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/1062_1110_1107"
 title: "Convenzione doganale del 18 maggio 1956 concernente l'importazione temporanea, per uso privato, di imbarcazioni da diporto e di aeromobili (con All. e Protocollo di firma)"
 lang: "it"
-version: "1960-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1062_1110_1107/19601025/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1062_1110_1107-19601025-it-pdf-a.pdf"
+version: "2010-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1062_1110_1107/20100921/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1062_1110_1107-20100921-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione 1
-
 0.631.251.7
+Traduzione 1
 
 Convenzione doganale
 concernente l’importazione temporanea,
@@ -22,11 +21,11 @@ Approvata dall’Assemblea federale il 10 marzo 19602
 Istrumento di ratificazione depositato dalla Svizzera il 7 luglio 1960
 Entrata in vigore per la Svizzera il 5 ottobre 1960
 
-(Stato 10 agosto 2004)
+(Stato 21 settembre 2010)
 
 Preambolo
 Le Parti contraenti,
-Considerato che l’Accordo concernente l’applicazione provvisoria dei Disegni di
+considerato che l’Accordo concernente l’applicazione provvisoria dei Disegni di
 Convenzioni internazionali doganali sul turismo, sui veicoli per i trasporti stradali
 commerciali e sul trasporto internazionale delle merci su strada, conchiuso a Ginevra il 16 giugno 19493, e in particolare l’articolo V del medesimo, il quale reca che,
 se delle convenzioni mondiali su materie disciplinate nei Disegni di Convenzioni
@@ -35,17 +34,17 @@ Governo aderente al presente Accordo che partecipasse all’una o all’altra di
 convenzioni, sarà ipso facto considerato, a contare dal giorno della sua entrata in
 vigore, come se avesse disdetto il presente accordo per quanto concerne i Disegni di
 Convenzioni corrispondenti alla convenzione o alle convenzioni alle quali esso avrà
-aderito»;
-Vista la Convenzione sulle agevolezze doganali a favore del turismo4 e la Convenzione doganale per l’importazione temporanea di veicoli stradali privati5, entrambe
-conchiuse a Nuova York il 4 giugno 1954;
-Considerato che, contrariamente al Disegno di Convenzione internazionale doganale
+aderito»,
+vista la Convenzione sulle agevolezze doganali a favore del turismo4 e la Convenzione doganale per l’importazione temporanea di veicoli stradali privati5, entrambe
+conchiuse a Nuova York il 4 giugno 1954,
+considerato che, contrariamente al Disegno di Convenzione internazionale doganale
 sul turismo, mandato temporaneamente a effetto in virtù dell’Accordo del 16 giugno
-19496, le dette Convenzioni non contengono alcuna norma sull’importazione in
+1949, le dette Convenzioni non contengono alcuna norma sull’importazione in
 franchigia temporanea degli aeromobili e delle imbarcazioni da diporto diverse dai
-caiacchi e dalle canoe, adoperati, d’una lunghezza inferiore a 5,5 m;
-Animate dal desiderio di promuovere il turismo internazionale con imbarcazioni da
-diporto e aeromobili;
-Hanno convenuto le disposizioni seguenti:
+caiacchi e dalle canoe, adoperati, d’una lunghezza inferiore a 5,5 m,
+animate dal desiderio di promuovere il turismo internazionale con imbarcazioni da
+diporto e aeromobili,
+hanno convenuto le disposizioni seguenti:
 RU 1960 1107; FF 1960 1705 ediz. ted. 725 ediz. franc.
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
@@ -58,8 +57,6 @@ RU 1960 1081
 RS 0.631.250.21
 5
 RS 0.631.251.4
-6
-[RU 1950 I 96 583]
 
 1
 
@@ -112,12 +109,14 @@ Art. 2
 
 d’importazione, senza divieti nè restrizioni d’importazione, con l’onere della riesportazione e le altre condizioni previste nella presente Convenzione, le imbarcazioni e gli aeromobili appartenenti a persone che risiedono ordinariamente fuori del
 suo territorio, importati e impiegati per il loro uso privato con l’occasione d’una loro
-visita temporanea così dai proprietari di tali imbarcazioni e aeromobili, come da altre persone le quali risiedono ordinariamente fuori del suo territorio.
+visita temporanea così dai proprietari di tali imbarcazioni e aeromobili, come da
+altre persone le quali risiedono ordinariamente fuori del suo territorio.
 2 Tali imbarcazioni e aeromobili sono trattati con un documento di importazione
 
 temporanea che assicuri il pagamento dei diritti e delle tasse d’importazione e, se è il
 caso, delle multe doganali inflitte, con riserva delle disposizioni speciali dell’articolo
 27, capoverso 4.
+
 2
 
 Importazione temporanea, per uso privato,
@@ -131,7 +130,9 @@ d’importazione, qualora servano esclusivamente all’imbarcazione o all’aero
 se i serbatoi, nei quali sono contenuti, abbiano una capacità usuale, siano collocati in
 luoghi abituali e siano collegati con i motori.
 Art. 4
-1 I pezzi di ricambio importati per la riparazione d’una imbarcazione o di un aeromobile determinato, importato temporaneamente, sono ammessi temporaneamente
+1 I pezzi di ricambio importati per la riparazione d’una imbarcazione o di un aero-
+
+mobile determinato, importato temporaneamente, sono ammessi temporaneamente
 in franchigia di diritti e tasse d’importazione, e senza divieti nè restrizioni
 d’importazione. Le Parti contraenti possono esigere che tali pezzi siano trattati con
 un documento d’importazione temporanea.
@@ -152,12 +153,12 @@ Art. 6
 liate a un’organizzazione internazionale, di concedere, sia direttamente sia per il
 tramite di associazioni corrispondenti, e con le cautele e condizioni che avesse a stabilire, i documenti d’importazione temporanea previsti nella presente Convenzione.
 2 I documenti d’importazione temporanea possono essere validi per un solo Paese o
-
 territorio doganale, o per parecchi paesi o territori doganali.
 3 La validità di questi documenti non deve eccedere lo spazio di un anno a contare
 
 dal giorno dell’emissione.
 Art. 7
+
 1 I documenti d’importazione temporanea valevoli per i territori di tutte le Parti
 
 contraenti, oppure di alcune, sono denominati libretti di passaggio in dogana (Carnets de passages en douane); questi sono conformi, per le imbarcazioni, al modulo
@@ -172,14 +173,17 @@ riprodotto nell’allegato 2 della presente Convenzione e, per gli aeromobili, a
 
 l’associazione che lo concede ne fa menzione su la copertina e i tagliandi d’entrata
 del medesimo.
+
 3 I documenti d’importazione temporanea validi soltanto per il territorio d’una delle
 
 Parti contraenti possono essere conformi al modulo riprodotto nell’allegato 3 della
-presente Convenzione. Le Parti contraenti hanno facoltà di far uso anche di altri documenti, secondo la legislazione e l’ordinamento loro.
+presente Convenzione. Le Parti contraenti hanno facoltà di far uso anche di altri
+documenti, secondo la legislazione e l’ordinamento loro.
 4 La durata della validità dei documenti d’importazione temporanea diversi da quelli
 
 concessi, conformemente all’articolo 6, dalle associazioni autorizzate è determinata
 da ciascuna Parte contraente secondo la legislazione o l’ordinamento di essa.
+
 5 Ogni Parte contraente trasmette alle altre Parti, che ne facciano domanda, i moduli
 
 dei documenti d’importazione temporanea, validi sul suo territorio, diversi da quelli
@@ -201,11 +205,14 @@ l’imbarcazione o dell’aeromobile senza carico. Esso è menzionato secondo le
 del sistema metrico decimale. Se il documento è valevole soltanto per un Paese, le
 autorità doganali di questo possono prescrivere l’uso d’un altro sistema metrico.
 2 Il valore da dichiararsi nel documento d’importazione temporanea valevole per un
+
 solo Paese è menzionato nella moneta di questo. Il valore da dichiararsi in un libretto
 di passaggi in dogana è menzionato nella moneta del Paese in cui questo viene
 emesso.
-3 Gli oggetti e gli attrezzi d’equipaggiamento usuale dell’imbarcazione o dell’aeromobile non devono essere specificati nei documenti d’importazione temporanea.
-4 Se le autorità doganali ne esigono la dichiarazione, i pezzi di ricambio e gli accessori, che non siano considerati equipaggiamento usuale dell’imbarcazione o del-
+
+3 Gli oggetti e gli attrezzi d’equipaggiamento usuale dell’imbarcazione o dell’aero-
+
+mobile non devono essere specificati nei documenti d’importazione temporanea.
 
 4
 
@@ -214,11 +221,14 @@ di imbarcazioni da diporto e di aeromobili
 
 0.631.251.7
 
-l’aeromobile, sono menzionati, nei documenti d’importazione temporanea, con le
+4 Se le autorità doganali ne esigono la dichiarazione, i pezzi di ricambio e gli acces-
+
+sori, che non siano considerati equipaggiamento usuale dell’imbarcazione o dell’aeromobile, sono menzionati, nei documenti d’importazione temporanea, con le
 indicazioni necessarie (p. e. peso e valore) e sono ripresentati all’uscita dal Paese.
 Art. 10
-Ogni modificazione recata nel documento d’importazione temporanea dall’associazione emittente dev’essere approvata da questa o dall’associazione garante. Il documento che sia stato accettato dalle autorità doganali del Paese d’importazione non
-può essere modificato senza il consenso delle medesime.
+Ogni modificazione recata nel documento d’importazione temporanea dall’associazione emittente dev’essere approvata da questa o dall’associazione garante. Il
+documento che sia stato accettato dalle autorità doganali del Paese d’importazione
+non può essere modificato senza il consenso delle medesime.
 
 Capo V
 Condizioni per l’importazione temporanea
@@ -228,7 +238,8 @@ Art. 11
 nea possono essere adoperati, per il loro uso privato, da altre persone le quali ne
 siano debitamente autorizzate dal titolare del documento, abbiano la loro residenza
 abituale fuori del Paese d’importazione e adempiano le altre condizioni previste
-nella presente Convenzione. Le autorità doganali delle Parti contraenti hanno il diritto di esigere la prova, che le dette persone siano debitamente autorizzate dal titolare del documento e adempiano quelle condizioni. Le autorità doganali, qualora non
+nella presente Convenzione. Le autorità doganali delle Parti contraenti hanno il
+diritto di esigere la prova, che le dette persone siano debitamente autorizzate dal titolare del documento e adempiano quelle condizioni. Le autorità doganali, qualora non
 giudichino bastevoli le giustificazioni fornite, possono vietare, nel loro Paese, l’impiego di tali imbarcazioni e aeromobili. Per le imbarcazioni e gli aeromobili noleggiati, ogni Parte contraente può esigere che il conduttore sia presente durante l’importazione.
 2 Per derogazione alle disposizioni del capoverso 1, le autorità doganali delle Parti
 
@@ -237,28 +248,29 @@ nel paese d’importazione della imbarcazione o dell’aeromobile, segnatamente 
 d’importazione temporanea.
 Art. 12
 1 L’imbarcazione o l’aeromobile trattato con documento d’importazione temporanea
-
 dev’essere esportato nello stato in cui era all’importazione, tenuto conto dell’usura
 ordinaria, e nel termine di validità del documento. Se l’imbarcazione o l’aeromobile
 è noleggiato, le autorità doganali delle Parti contraenti hanno il diritto di esigerne
 l’esportazione nel momento in cui il conduttore lascia il Paese d’importazione temporanea.
-2 L’esportazione dev’essere comprovata mediante un visto d’uscita apposto rego-
 
-larmente, sul documento d’importazione temporanea, dalle autorità doganali del
-Paese nel quale l’imbarcazione o l’aeromobile è stato importato temporaneamente.
 5
 
 0.631.251.7
 
 Ordinamento generale
 
-3 Nondimeno, per lo scarico del documento d’importazione temporanea d’un aero-
+2 L’esportazione dev’essere comprovata mediante un visto d’uscita apposto rego-
 
-mobile, le Parti contraenti possono esigere la prova che questo sia arrivato in territorio straniero.
+larmente, sul documento d’importazione temporanea, dalle autorità doganali del
+Paese nel quale l’imbarcazione o l’aeromobile è stato importato temporaneamente.
+
+3 Nondimeno, per lo scarico del documento d’importazione temporanea d’un aeromobile, le Parti contraenti possono esigere la prova che questo sia arrivato in territorio straniero.
+
 Art. 13
 1 Nonostante l’obbligo della riesportazione previsto nell’articolo 12, questa non sarà
 
-richiesta, se l’imbarcazione o l’aeromobile abbia subito danno per un sinistro debitamente accertato, purchè, conformemente alle disposizioni date dalle autorità
+richiesta, se l’imbarcazione o l’aeromobile abbia subito danno per un sinistro
+debitamente accertato, purchè, conformemente alle disposizioni date dalle autorità
 doganali:
 a.
 
@@ -279,22 +291,23 @@ che i residui e i pezzi ricuperati vengano assoggettati ai diritti e tasse d’i
 zione temporanea è sospeso durante lo spazio di tempo in cui l’imbarcazione o
 l’aeromobile non possa essere esportato perchè staggito, sempre che il sequestro non
 sia stato operato a domanda di privati.
-3 Le autorità doganali comunicheranno possibilmente all’associazione garante i se-
-
-questri operati da loro, o a loro proposta, su imbarcazioni o aeromobili trattati con
+3 Le autorità doganali comunicheranno possibilmente all’associazione garante i
+sequestri operati da loro, o a loro proposta, su imbarcazioni o aeromobili trattati con
 documento d’importazione temporanea, e garantiti dalla detta associazione, e l’avviseranno delle misure che saranno per prendere.
+
 Art. 14
 Un’imbarcazione o un aeromobile importato nel territorio di una Parte contraente
 con documento d’importazione temporanea non può essere adoperato, nemmeno
-occasionalmente, per trasporti eseguiti a prezzo, a premio o per altro vantaggio materiale, tra punti situati nell’interno dei confini di quel territorio oppure partendo
+occasionalmente, per trasporti eseguiti a prezzo, a premio o per altro vantaggio
+materiale, tra punti situati nell’interno dei confini di quel territorio oppure partendo
 dallo stesso. Tale imbarcazione o aeromobile non può essere noleggiato dopo l’importazione e, se era noleggiato quando fu importato, non può essere ceduto nuovamente in locazione a persone diverse dal conduttore iniziale, nè sublocato.
 Art. 15
 Le persone cui spettano le agevolezze dell’importazione temporanea hanno, durante
 la validità del documento d’importazione temporanea, il diritto d’importare quante
 volte occorra l’imbarcazione o l’aeromobile menzionato nel documento, sempre che,
-a richiesta delle autorità doganali, facciano accertare, con un visto degli agenti doganali interessati, ciascun passaggio (entrata e uscita). Potranno nondimeno essere
+a richiesta delle autorità doganali, facciano accertare, con un visto degli agenti
+doganali interessati, ciascun passaggio (entrata e uscita). Potranno nondimeno essere
 emessi dei documenti valevoli per un solo viaggio.
-
 6
 
 Importazione temporanea, per uso privato,
@@ -325,7 +338,8 @@ Capo VI
 Proroga della validità e rinnuovo dei documenti
 d’importazione temporanea
 Art. 20
-La mancanza dell’accertamento della riesportazione, nel termine prefisso, delle imbarcazioni o aeromobili importati temporaneamente non è rilevante, qualora siano
+La mancanza dell’accertamento della riesportazione, nel termine prefisso, delle
+imbarcazioni o aeromobili importati temporaneamente non è rilevante, qualora siano
 presentati, per la riesportazione, alle autorità doganali entro i quattordici giorni successivi alla scadenza del documento, e il ritardo venga giustificato.
 Art. 21
 Ogni Parte contraente riconosce valide le proroghe di libretti di passaggi in dogana
@@ -340,7 +354,6 @@ Ordinamento generale
 
 Art. 22
 1 Le domande di proroga della validità dei documenti d’importazione temporanea
-
 devono essere presentate alle competenti autorità doganali prima della scadenza,
 salvo impedimento cagionato da forza maggiore. Se il documento fu emesso da
 un’associazione autorizzata, la domanda di proroga dev’essere presentata dall’associazione garante.
@@ -350,10 +363,11 @@ aeromobili, o dei pezzi di ricambio, importati temporaneamente, sono concesse
 quando gli interessati possano bastevolmente provare alle autorità doganali d’essere
 stati impediti, per forza maggiore, di esportarli nel termine prefisso.
 Art. 23
+
 Ogni Parte contraente autorizza, con riserva delle misure di vigilanza che stimerà di
-stabilire, il rinnuovo dei documenti d’importazione temporanea concessi dalle associazioni autorizzate e attenenti a imbarcazioni, aeromobili, o pezzi di ricambio, importati temporaneamente sul suo territorio, sempre che sussistano le condizioni per
-l’importazione temporanea. La domanda di rinnuovo è presentata dall’associazione
-garante.
+stabilire, il rinnuovo dei documenti d’importazione temporanea concessi dalle associazioni autorizzate e attenenti a imbarcazioni, aeromobili, o pezzi di ricambio,
+importati temporaneamente sul suo territorio, sempre che sussistano le condizioni
+per l’importazione temporanea. La domanda di rinnuovo è presentata dall’associazione garante.
 
 Capo VII
 Sanazione di documenti d’importazione temporanea
@@ -369,12 +383,13 @@ pezzi di ricambio le sono stati presentati e si trovano fuori del Paese d’impo
 Tali autorità possono parimente accettare ogni altro documento comprovante che
 l’imbarcazione, l’aeromobile o i pezzi di ricambio si trovano fuori del Paese d’importazione. Se il documento d’importazione temporanea non è un libretto di passaggi in dogana, e sia ancora valevole, le autorità doganali possono esigere che
 venga loro consegnato soltanto quando sia stato accertato che l’imbarcazione, o
-l’aeromobile si trova fuori del territorio d’importazione temporanea. Se il documento è un libretto, esse tengono conto, come prova della riesportazione
-dell’imbarcazione, dell’aeromobile o dei pezzi di ricambio, di visti di passaggio,
-apposti dalle autorità doganali dei Paesi visitati successivamente.
-2 Se il documento d’importazione temporanea non scaricato regolarmente, ma attenente a un’imbarcazione, aeromobile o pezzi di ricambio, sia andato distrutto, smarrito o rubato, le autorità doganali del Paese di importazione accettano, come prova
-della riesportazione, un certificato conforme al modulo riprodotto nell’allegato 5
+l’aeromobile si trova fuori del territorio d’importazione temporanea. Se il documento è un libretto, esse tengono conto, come prova della riesportazione dell’imbarcazione, dell’aeromobile o dei pezzi di ricambio, di visti di passaggio, apposti dalle
+autorità doganali dei Paesi visitati successivamente.
 
+2 Se il documento d’importazione temporanea non scaricato regolarmente, ma atte-
+
+nente a un’imbarcazione, aeromobile o pezzi di ricambio, sia andato distrutto, smarrito o rubato, le autorità doganali del Paese di importazione accettano, come prova
+della riesportazione, un certificato conforme al modulo riprodotto nell’allegato 5
 8
 
 Importazione temporanea, per uso privato,
@@ -392,7 +407,8 @@ o i pezzi di ricambio si trovano fuori del Paese d’importazione.
 l’imbarcazione, l’aeromobile o i pezzi di ricambio si trovano sul territorio d’una
 Parte contraente, le autorità doganali di questa, a domanda dell’associazione interessata, accettano un documento succedaneo, la cui validità cessa con quella del libretto
 al quale è sostituito. Questa accettazione annulla quella anteriore fondata sul libretto
-distrutto, smarrito o rubato. Se per la riesportazione dell’imbarcazione, dell’aeromobile o dei pezzi di ricambio sia stata concessa, in luogo d’un documento succedaneo, una licenza d’esportazione oppure un documento analogo, il visto d’uscita appostovi è accettato come prova della riesportazione.
+distrutto, smarrito o rubato. Se per la riesportazione dell’imbarcazione, dell’aeromobile o dei pezzi di ricambio sia stata concessa, in luogo d’un documento succedaneo, una licenza d’esportazione oppure un documento analogo, il visto d’uscita
+appostovi è accettato come prova della riesportazione.
 4 Ove
 
 accada che un’imbarcazione o un aeromobile venga rubato dopo la sua
@@ -406,17 +422,16 @@ Le autorità doganali non hanno il diritto d’esigere dall’associazione garan
 pezzi di ricambio, se il nondiscarico del documento di importazione temporanea non
 le sia stato notificato nel termine di un anno a contare dalla scadenza del medesimo.
 Art. 27
-
 1 La prova della riesportazione dell’imbarcazione, dell’aeromobile, o dei pezzi di
 
 ricambio, in conformità delle norme della presente convenzione, dev’essere fornita,
 dall’associazione garante, nel termine di un anno dalla notificazione del nondiscarico del titolo d’importazione temporanea.
 2 Se questa prova non è fornita nel termine prescritto, l’associazione garante, deve
+
 depositare senza indugio, o pagare temporaneamente, i diritti e tasse d’importazione.
 Il deposito o il pagamento diverrà definitivo dopo un anno dal giorno in cui è stato
 operato. Durante il decorso di questo termine, l’associazione garante può ancora
 godere delle agevolezze previste nel capoverso 1, allo scopo d’ottenere la restituzione delle somme depositate o pagate.
-
 9
 
 0.631.251.7
@@ -428,11 +443,14 @@ Ordinamento generale
 mento temporaneo di diritti e tasse d’importazione, le riscossioni fatte secondo il
 capoverso 2 sono definitive; le somme riscosse possono nondimeno essere restituite,
 qualora siano adempiute le condizioni previste nel presente articolo.
+
 4 Quando il documento d’importazione temporanea non sia stato scaricato, l’asso-
 
-ciazione garante non è tenuta a pagare una somma maggiore dell’ammontare dei diritti e tasse d’importazione applicabili all’imbarcazione, all’aeromobile o ai pezzi di
-ricambio non riesportati, accresciuto, se occorra, dell’interesse moratorio.
+ciazione garante non è tenuta a pagare una somma maggiore dell’ammontare dei
+diritti e tasse d’importazione applicabili all’imbarcazione, all’aeromobile o ai pezzi
+di ricambio non riesportati, accresciuto, se occorra, dell’interesse moratorio.
 Art. 28
+
 Le disposizioni della presente Convenzione non toccano il diritto delle Parti contraenti di perseguire, nel caso di frode, contravvenzione o abuso, i possessori di titoli
 d’importazione temporanea e coloro che si valgano di essi, allo scopo di conseguire
 il pagamento di diritti e tasse d’importazione oppure d’infliggere le pene nelle quali
@@ -454,10 +472,9 @@ Nessuna disposizione della presente Convenzione esclude, per le Parti contraenti
 costituitesi in unione doganale o economica, il diritto di emanare norme particolari,
 applicabili alle persone che risiedono ordinariamente sul territorio della medesima.
 Art. 32
-Nessuna disposizione della presente Convenzione può essere interpretata come menomante il diritto di ogni Parte contraente d’applicare, alle importazioni temporanee
-di imbarcazioni da diporto e d’aeromobili, dei divieti o delle restrizioni fondati su
-considerazioni che non siano economiche, ma attengano, per esempio, alla moralità,
-alla sicurezza o alla sanità pubblica.
+Nessuna disposizione della presente Convenzione può essere interpretata come
+menomante il diritto di ogni Parte contraente d’applicare, alle importazioni temporanee di imbarcazioni da diporto e d’aeromobili, dei divieti o delle restrizioni fondati
+su considerazioni che non siano economiche, ma attengano, per esempio, alla moralità, alla sicurezza o alla sanità pubblica.
 10
 
 Importazione temporanea, per uso privato,
@@ -488,13 +505,12 @@ aderendovi.
 
 l’Europa, conformemente al paragrafo Il del mandato conferito alla medesima, possono divenire Parti contraenti della presente convenzione, aderendovi dopo che sia
 entrata in vigore.
-3 La Convenzione è aperta alla firma fino al 31 agosto 1956. A contare da tale gior-
-
-no, essa è aperta all’adesione.
+3 La Convenzione è aperta alla firma fino al 31 agosto 1956. A contare da tale giorno, essa è aperta all’adesione.
 4 La ratificazione o l’adesione si opera mediante il deposito d’uno strumento presso
 
 il Segretario generale dell’Organizzazione delle Nazioni Unite.
 Art. 34
+
 1 La presente Convenzione entra in vigore il novantesimo giorno dopo che cinque
 
 dei Paesi menzionati nel capoverso 1 dell’articolo 33 l’abbiano firmata senza riserva
@@ -508,9 +524,11 @@ Art. 35
 1 Ogni Parte contraente può disdire la presente convenzione mediante notificazione
 
 indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite.
-2 La disdetta ha effetto quindici mesi dopo il giorno in cui sia stata notificata al Se-
 
-gretario generale.
+2 La disdetta ha effetto quindici mesi dopo il giorno in cui sia stata notificata al
+
+Segretario generale.
+
 3 La disdetta non menoma la validità dei documenti d’importazione temporanea
 
 emessi prima del giorno in cui abbia effetto, nè l’obbligo di garanzia delle associazioni. Del pari, essa non è operante rispetto alle proroghe accordate secondo l’articolo 21.
@@ -530,27 +548,35 @@ Art. 37
 mento di ratificazione o d’adesione, oppure in qualsiasi momento successivo, può
 dichiarare, mediante notificazione indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite, che la Convenzione è applicabile a tutti o a parti dei
 territori che rappresenta nelle faccende internazionali. La Convenzione sarà applicabile al territorio o ai territori menzionati nella notificazione, a contare dal novantesimo giorno in cui questa sia pervenuta al Segretario generale, oppure, se la Convenzione non fosse ancora entrata in vigore, a contare dalla sua entrata in vigore.
-2 Ogni Paese che, in conformità del capoverso 1, abbia fatto una dichiarazione intesa
 
-a estendere a un territorio che egli rappresenta nelle faccende internazionali gli effetti della presente Convenzione, potrà disdirla, rispetto a quel territorio, in conformità dell’articolo 35.
+2 Ogni Paese che, in conformità del capoverso 1, abbia fatto una dichiarazione intesa
+a estendere a un territorio che egli rappresenta nelle faccende internazionali gli
+effetti della presente Convenzione, potrà disdirla, rispetto a quel territorio, in conformità dell’articolo 35.
+
 Art. 38
 1 Ogni controversia tra due o parecchie Parti contraenti, concernente l’interpreta-
 
-zione o l’applicazione della presente Convenzione, sarà al possibile composta mediante negoziato tra le Parti in litigio.
+zione o l’applicazione della presente Convenzione, sarà al possibile composta
+mediante negoziato tra le Parti in litigio.
+
 2 Ogni controversia che non sia stata accomodata mediante negoziato sarà sottoposta
+
 all’arbitrato, se una qualsiasi delle Parti contraenti in litigio ne faccia istanza, e sarà
 per conseguenza rimessa in uno o più arbitri eletti di comune accordo dalle medesime. Qualora queste non s’accordino sulla scelta dell’arbitro, o degli arbitri, nei tre
 mesi che seguono la istanza d’arbitrato, una qualsiasi di loro potrà domandare al
 Segretario generale dell’Organizzazione delle Nazioni Unite di designare un arbitro
 unico, nel quale sarà rimessa la controversia.
+
 3 La sentenza dell’arbitro o degli arbitri designati secondo il capoverso 2 è obbliga-
 
 toria per le Parti contraenti in litigio.
 Art. 39
+
 1 Ogni Parte contraente può, nel firmare o ratificare la presente Convenzione, oppure
 
 nell’aderirvi, dichiarare che non si considera vincolata per l’articolo 38 della Convenzione. Rispetto a tale Parte, non vi saranno vincolate nemmeno le altre Parti
 contraenti.
+
 2 Ogni Parte contraente che abbia significato una riserva secondo il capoverso 1 può
 
 revocarla, in ogni momento, mediante notificazione indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite.
@@ -573,13 +599,13 @@ e convocherà una conferenza di revisione, qualora, nell’intervallo di quattro
 contare dalla notificazione, almeno un terzo delle Parti contraenti gli significhi che
 consenta all’istanza.
 2 Se viene convocata una conferenza secondo il capoverso 1, il Segretario generale
-
 ne dà avviso a tutte le Parti contraenti e le invita a presentare, nel termine di tre
 mesi, le proposte che desiderino siano esaminate nella medesima. Il Segretario generale comunicherà a tutte le Parti contraenti l’ordine provvisorio delle trattande e il
 testo di tali proposte, tre mesi prima del giorno d’apertura della conferenza.
-3 Il Segretario generale invita a ogni conferenza convocata secondo il presente articolo tutti i Paesi indicati nel capoverso 1 dell’articolo 33, e i Paesi divenuti Parti
-contraenti secondo il capoverso 2 dell’articolo 33.
+3 Il Segretario generale invita a ogni conferenza convocata secondo il presente arti-
 
+colo tutti i Paesi indicati nel capoverso 1 dell’articolo 33, e i Paesi divenuti Parti
+contraenti secondo il capoverso 2 dell’articolo 33.
 Art. 41
 1 Ogni Parte contraente può proporre uno o parecchi emendamenti alla presente
 
@@ -640,7 +666,7 @@ l’entrata in vigore di ogni emendamento secondo l’articolo 41.
 Art. 43
 Non appena una Parte contraente dell’Accordo concernente l’applicazione provvisoria dei Disegni di Convenzioni internazionali doganali sul turismo, sui veicoli
 per i trasporti stradali commerciali e sul trasporto delle merci su strada, conchiuso a
-Ginevra il 16 giugno 19497, sarà divenuta Parte contraente della presente Convenzione, provvederà, secondo l’articolo IV di quell’Accordo, a disdirlo in quanto
+Ginevra il 16 giugno 19496, sarà divenuta Parte contraente della presente Convenzione, provvederà, secondo l’articolo IV di quell’Accordo, a disdirlo in quanto
 concerne il Disegno di Convenzione internazionale doganale sul turismo, sempre
 che una siffatta disdetta già non risulti ipso facto per l’articolo V del detto Accordo.
 Art. 44
@@ -655,7 +681,7 @@ Convenzione.
 Fatto a Ginevra, il diciotto maggio milienovecentocinquantasei, in un solo esemplare, nelle lingue inglese e francese, i cui testi fanno ugualmente fede.
 (Seguono le firme)
 
-7
+6
 
 14
 
@@ -671,12 +697,15 @@ Allegato 1
 Libretto di passaggi in dogana per aeromobile
 Tutte le menzioni stampate del libretto sono compilate in francese.
 Le dimensioni del libretto sono di 33 × 24 cm.
+
 Allegato 2
 
 Libretto di passaggi in dogana per imbarcazione da diporto
 Tutte le menzioni stampate del libretto sono compilate in francese.
 Le dimensioni del libretto sono di 22 × 27 cm.
-L’associazione che emette il libretto deve far apporre il suo nome su ciascun tagliando, seguito dalle iniziali dell’Organizzazione internazionale cui è affiliata.
+L’associazione che emette il libretto deve far apporre il suo nome su ciascun
+tagliando, seguito dalle iniziali dell’Organizzazione internazionale cui è affiliata.
+
 Allegato 3
 
 Trittico per imbarcazione da diporto
@@ -713,35 +742,38 @@ b.
 
 L’associazione garante, se giudica che la domanda può essere presentata alla
 dogana, stampa, mediante uno stampino umido, la formula menzionata nel
-capoverso 1, sulla copertina del libretto di passaggi in dogana, nel luogo riservato a tale scopo.
+capoverso 1, sulla copertina del libretto di passaggi in dogana, nel luogo
+riservato a tale scopo.
 
 c.
 
 L’associazione garante indica, nella parte sinistra della formula, il giorno (in
 lettere e cifre) fino al quale è chiesta la proroga. Il presidente dell’associazione, o il suo delegato, vi appone la sua firma e il bollo dell’associazione.
-Paese ....................................................
+Paese .....................................................
 
 N. ...........................................................
 
 Associazione garante ............................
-La proroga per tutti i Paesi nei quali il
-libretto è valido è domandata fino al
 
 Proroga concessa fino al .......................
 
-...............................................................
+La proroga per tutti i Paesi nei quali il
+libretto è valido è domandata fino al
+
+................................................................
 
 ...............................................................
 
-...............................................................
+................................................................
 
+................................................................
 ...............................................................
-...............................................................
+(in
+lettere e cifre)
 (in lettere e cifre)
-(in lettere e cifre)
-.......................... , il ............. 19 ............
+.......................... , il ............. 19 ...........
 
-.......................... , il .............. 19 ...........
+.......................... , il .............. 19...........
 
 Bollo ufficiale
 dell’associazione garante
@@ -772,15 +804,18 @@ in dogana :
 
 e.
 
-Successivamente, l’associazione garante trasmette il libretto all’autorità doganale competente del suo Paese. Essa vi allega la domanda del titolare, corredata dei documenti giustificativi.
+Successivamente, l’associazione garante trasmette il libretto all’autorità
+doganale competente del suo Paese. Essa vi allega la domanda del titolare,
+corredata dei documenti giustificativi.
 
 f.
 
 L’autorità doganale risolve se la proroga debba essere accordata. Essa può
 restringere la durata della proroga domandata, oppure negarla assolutamente.
 Se la proroga è concessa, il funzionario doganale competente completa la
-formula impressa sulla copertina del libretto dall’associazione garante, le assegna un numero d’ordine o di registrazione, vi menziona il luogo, il giorno
-e la sua qualità. Indi, firma la formula e vi appone il bollo ufficiale della dogana.
+formula impressa sulla copertina del libretto dall’associazione garante, le
+assegna un numero d’ordine o di registrazione, vi menziona il luogo, il giorno e la sua qualità. Indi, firma la formula e vi appone il bollo ufficiale della
+dogana.
 
 g.
 
@@ -802,32 +837,32 @@ a. Aeromobile
 sarebbe dovuto essere scaricato il documento d’importazione temporanea, oppure da
 un’autorità ufficiale (dogana, polizia, sindaco, usciere, ecc.) del Paese nel quale è stato
 presentato l’aeromobile).
-................................................................................................................ (nome del Paese)
-L’autorità sottoscritta .........................................................................................................
-............................................................................................................................................
-attesta, che oggi ......................................................... 19.................... (specificare la data)
-un aeromobile è stato presentato in ...........................................................(luogo e Paese)
-da ............................................................................................(cognome, nomi, indirizzo)
+.................................................................................................................. (nome del Paese)
+L’autorità sottoscritta ...........................................................................................................
+...............................................................................................................................................
+attesta, che oggi ......................................................... 19................... (specificare la data)
+un aeromobile è stato presentato in ............................................................(luogo e Paese)
+da ............................................................................................. (cognome, nomi, indirizzo)
 S’è riscontrato che il detto aeromobile ha i contrassegni seguenti:
-Genere dell’aeromobile* ....................................................................................................
-............................................................................................................................................
-Anno di costruzione ...........................................................................................................
-Contrassegni di nazionalità e d’immatricolazione .............................................................
-Rivestimento o involucro: Materiale ...............................................................................
-Colore ...................................................................................
-Volume in metri cubi, o .....................................................................................................
-Apertura d’ali, in metri ......................................................................................................
-Motore(i) (Quantità ............................................................................)
-(Marca ................................................................................)
-(Numero[i] .........................................................................)
-Apparecchio radiofonico (marca e tipo) ............................................................................
-Diversi, segnatamente gli strumenti speciali di bordo .......................................................
-............................................................................................................................................
-............................................................................................................................................
+Genere dell’aeromobile* ......................................................................................................
+...............................................................................................................................................
+Anno di costruzione .............................................................................................................
+Contrassegni di nazionalità e d’immatricolazione ..............................................................
+Rivestimento o involucro: Materiale ................................................................................
+Colore .....................................................................................
+Volume in metri cubi, o .......................................................................................................
+Apertura d’ali, in metri ........................................................................................................
+Motore(i) (Quantità ............................................................................. )
+(Marca ................................................................................. )
+(Numero[i] .......................................................................... )
+Apparecchio radiofonico (marca e tipo) ..............................................................................
+Diversi, segnatamente gli strumenti speciali di bordo ........................................................
+...............................................................................................................................................
+...............................................................................................................................................
 Questo esame è stato fatto sul fondamento dei documenti d’importazione temporanea seguenti, emessi per
-l’aeromobile dianzi descritto .....................................
+l’aeromobile dianzi descritto ......................................
 Formula
-da adope...................................................................................
+da adope.....................................................................................
 1a formula
 rare
 (numero d’ordine, giorno e luogo dell’emissione del
@@ -837,11 +872,11 @@ il caso
 dell’associazione che l’ha emesso).
 Non è stato presentato alcun documento d’importa2a formula
 zione temporanea.
-Fatto in ......................................................................
-li ................................................................................
-Firma(e) .....................................................................
+Fatto in ........................................................................
+li ..................................................................................
+Firma(e) ......................................................................
 Qualità del (dei) firmatario(ri)
-....................................................................................
+.....................................................................................
 * Indicare il genere dell’aeromobile [pallone sferico, dirigibile, aeroplano, anfibio, idroplano, aliante (monoplano,
 biplano, triplano), autogiro, elicottero] e, se occorre, la denominazione data dal costruttore.
 
@@ -859,45 +894,48 @@ b. Imbarcazione da diporto
 sarebbe dovuto essere scaricato il documento d’importazione temporanea, oppure da
 un’autorità ufficiale (dogana, polizia, sindaco, usciere, ecc.) del Paese nel quale è stata
 presentata l’imbarcazione).
-................................................................................................................. (nome del Paese)
-L’autorità sottoscritta .........................................................................................................
-............................................................................................................................................
+...................................................................................................................(nome del Paese)
+L’autorità sottoscritta ...........................................................................................................
+...............................................................................................................................................
 attesta, che oggi ........................................................ 19 ................... (specificare la data)
-un’imbarcazione da diporto è stata presentata in ...................................... (luogo e Paese)
-da ........................................................................................... (cognome, nomi, indirizzo)
+un’imbarcazione da diporto è stata presentata in .......................................(luogo e Paese)
+da ............................................................................................ (cognome, nomi, indirizzo)
 S’è riscontrato che la detta imbarcazione ha i contrassegni seguenti:
-Genere dell’imbarcazione* .................................................................................................
-Immatricolata in ............................................................ sotto il n. ................................**
+Genere dell’imbarcazione*...................................................................................................
+Immatricolata in ............................................................ sotto il n. .................................**
 Scafo
-Materiale ................................................................................................
-Lunghezza ..............................................................................................
-Larghezza esterna ..................................................................................
+Materiale ..................................................................................................
+Lunghezza ...............................................................................................
+Larghezza esterna ....................................................................................
 Motore
-Marca .....................................................................................................
-Numero ..................................................................................................
-Quantità dei cilindri ...............................................................................
-Apparecchio radiofonico (marca e tipo) ............................................................................
-Diversi ................................................................................................................................
-............................................................................................................................................
-............................................................................................................................................
-Questo esame è stato fatto sul fondamento dei documenti d’importazione temporanea seguenti, emessi per
-l’imbarcazione dianzi descritto .................................
+Marca .......................................................................................................
+Numero ....................................................................................................
+Quantità dei cilindri .................................................................................
+Apparecchio radiofonico (marca e tipo) ..............................................................................
+Diversi ..................................................................................................................................
+...............................................................................................................................................
+...............................................................................................................................................
 Formula
-da adope....................................................................................
-a formula
-1
-rare
-(numero d’ordine, giorno e luogo dell’emissione del
+da adoperare
 secondo
-libretto di passaggi in dogana o del trittico, nome delil caso
-l’associazione che l’ha emesso).
-Non è stato presentato alcun documento d’importa2a formula
-zione temporanea.
-Fatto in .......................................................................
-li .................................................................................
-Firma(e) .....................................................................
+il caso
+
+1a formula
+
+2a formula
+
+Questo esame è stato fatto sul fondamento dei documenti d’importazione temporanea seguenti, emessi per
+l’imbarcazione dianzi descritto ..................................
+.....................................................................................
+(numero d’ordine, giorno e luogo dell’emissione del
+libretto di passaggi in dogana o del trittico, nome dell’associazione che l’ha emesso).
+Non è stato presentato alcun documento d’importazione temporanea.
+Fatto in ........................................................................
+li ..................................................................................
+Firma(e) ......................................................................
 Qualità del (dei) firmatario(ri)
-....................................................................................
+.....................................................................................
+
 *
 
 Indicare il genere: barca a remi, a pagaie (da turismo o da sport), con o senza motore ausiliario; canoa, caiacco,
@@ -922,22 +960,22 @@ occorre, la denominazione data dal costruttore.
 
 Questo libretto può essere adoperato nei Paesi seguenti:
 
-e recante i contrassegni di nazionalità e d’immatricolazione seguenti: .................................................................................................................
+e recante i contrassegni di nazionalità e d’immatricolazione seguenti: ...............................................................................................................
 
-Per un* ......................................................................... immatricolato in** .........................................................................................................
+Per un* ......................................................................... immatricolato in** ........................................................................................................
 
 (in lettere maiuscole)
 
-Titolare ........................................................... Residenza abituale o sede dell’esercizio .....................................................................................
+Titolare ........................................................... Residenza abituale o sede dell’esercizio.....................................................................................
 
-Concesso da ............................................................................................................................................................................................................
+Concesso da ........................................................................................................................................................................................................
 
 sempre che il titolare non cessi d’adempiere, durante questo spazio, le condizioni previste dalle leggi e dagli ordinamenti doganali dei Paesi
 visitati.
 
 (scrivere la data con inchiostro rosso)
 
-Valido un anno, ossia fino al.................................................................................................................................................................. compreso,
+Valido un anno, ossia fino al ................................................................................................................................................................ compreso,
 
 n.
 
@@ -953,43 +991,47 @@ Proroga della validità
 
 * Vedi la nota (*) sulla faccia del foglio di copertina.
 
+Firma del possessore:
+
+Firma del Segretario generale
+dell’Organizzazione internazionale:
+
+Firma del delegato dell’associazione
+che concede il libretto:
+
 21
 
 Allegato 1 – Pagina 2
 
 0.631.251.7
 
-Concesso in ...................................................................., li ......................................................... 19................,
 Con la condizione che il titolare abbia a riesportare l’aeromobile nel termine prefisso e a osservare le leggi e i regolamenti doganali sull’importazione temporanea degli aeromobili nei Paesi visitati, e con la garanzia, in ogni Paese nel quale il documento è valevole, dell’associazione autorizzata, affiliata
 all’organizzazione internazionale sottoscritta.
 Il libretto scaduto dev’essere restituito all’associazione che l’ha emesso.
-Firma del possessore:
-Firma del Segretario generale
-Firma del delegato dell’associazione
-dell’Organizzazione internazionale:
-che concede il libretto:
 
-7 Genere d’aeromobile* ............................................................................
-8 Anno di costruzione ...............................................................................
+Concesso in ...................................................................., li ......................................................... 19................,
+
+7 Genere d’aeromobile* .............................................................................
+8 Anno di costruzione ................................................................................
 9 Contrassegni di nazionalità e d’immatricolazione .................................
-................................................................................................................
-10 Valore dell’aeromobile ..........................................................................
-11 Peso dell’aeromobile senza carico .........................................................
+..................................................................................................................
+10 Valore dell’aeromobile ...........................................................................
+11 Peso dell’aeromobile senza carico ..........................................................
 12 Rivestimento o involucro:
-materiale ................................................................................................
-13 colore .....................................................................................................
+materiale ..................................................................................................
+13 colore .......................................................................................................
 14 Volume in metri cubi, o
-15 apertura d’ali, in metri, ..........................................................................
-16 Motore(i) (Quantità ..................................................)
+15 apertura d’ali, in metri, ...........................................................................
+16 Motore(i) (Quantità .................................................. )
 17
-(Marca .....................................................)
+(Marca ..................................................... )
 18
-(Numero[ri] .............................................)
-19 Apparecchio radiofonico (marca e tipo) ................................................
-................................................................................................................
+(Numero[ri] ............................................. )
+19 Apparecchio radiofonico (marca e tipo) .................................................
+..................................................................................................................
 20 Diversi, segnatamente gli strumenti speciali di bordo ...........................
-21 ................................................................................................................
-22 ................................................................................................................
+21 ..................................................................................................................
+22 ..................................................................................................................
 
 Descrizione dell’aeromobile
 
@@ -1019,7 +1061,7 @@ doganale
 
 1
 
-_______________________________________________
+________________________________________________
 
 8 Firma dell’agente doganale:
 
@@ -1040,25 +1082,22 @@ _______________________________________________
 
 0.631.251.7
 
+27
+
+27
+
 28 Firma dell’agente doganale:
-.............................................................................................
+...........................................................................................
 29 Osservazione: L’ufficio doganale di partenza deve
 compilare le righe 29 e 30 del tagliando qui a lato.
 * Vedi la nota (*) sulla faccia del foglio di copertina.
 
 28 Firma dell’agente doganale:
-.............................................................................................
+...........................................................................................
 29 Tagliando da inviare all’ufficio doganale di partenza di
-.............................................................................................
+...........................................................................................
 30 dove il libretto è stato accettato sotto il n. ........................
 * Vedi la nota (*) sulla faccia del foglio di copertina.
-
-Bollo dell’ufficio
-doganale
-
-27
-
-27
 
 Bollo dell’ufficio
 doganale
@@ -1068,32 +1107,33 @@ doganale
 4 Concesso da ......................................................................
 5 Titolare ............................................................................
 6 Residenza abituale ............................................................
-7 Genere dell’aeromobile*...................................................
+7 Genere dell’aeromobile* ...................................................
 8 Anno di costruzione .........................................................
 9 Contrassegni di nazionalità e d’immatriculazione ...........
-.............................................................................................
+...........................................................................................
 10 Valore dell’aeromobile ....................................................
 11 Peso dell’aeromobile senza carico ...................................
 12 Rivestimento o involucro: materiale ................................
 13 Colore ...............................................................................
 14 Volume in metri cubi, o ...................................................
 15 apertura d’ali, in metri ......................................................
-16 Motore(i) (Quantità .........................................)
-17 Motore(i) (Marca.............................................)
-18 Motore(i) (Numero(ri).....................................)
+16 Motore(i) (Quantità ......................................... )
+17 Motore(i) (Marca............................................. )
+18 Motore(i) (Numero(ri)..................................... )
 19 Apparecchio radiofonico (marca e tipo) ..........................
 20 Diversi, segnatamente gli strumenti speciali di bordo
 21 ...........................................................................................
 22 ...........................................................................................
-23 La partenza da (nome del Paese) .....................................
+23 La partenza da (nome del Paese) ......................................
 24 è avvenuto il .....................................................................
 25 per l’ufficio doganale di ...................................................
 26 dove il presente tagliando è stato iscritto sotto il n.
-.............................................................................................
+...........................................................................................
+
+Bollo dell’ufficio
+doganale
 
 1 Tagliando per la partenza dal Paese d’origine
-
-1
 
 2 del libretto n.
 3 Valido fino al ....................................................................
@@ -1103,14 +1143,14 @@ doganale
 7 Genere dell’aeromobile* ...................................................
 8 Anno di costruzione ..........................................................
 9 Contrassegni di nazionalità e d’immatriculazione ...........
-.............................................................................................
+...........................................................................................
 10 Valore dell’aeromobile .....................................................
 11 Peso dell’aeromobile senza carico ....................................
 12 Rivestimento o involucro: materiale ................................
 13 Colore ...............................................................................
 14 Volume in metri cubi, o ....................................................
 15 Apertura d’ali, in metri .....................................................
-16 Motore(i) (Quantità ........................................ )
+16 Motore(i) (Quantità......................................... )
 17 Motore(i) (Marca ............................................ )
 18 Motore(i) (Numero(ri) .................................... )
 19 Apparecchio radiofonico (marca e tipo) ...........................
@@ -1121,7 +1161,9 @@ doganale
 24 è avvenuto il ......................................................................
 25 per l’ufficio doganale di ...................................................
 26 dove il presente tagliando è stato iscritto sotto il n.
-.............................................................................................
+...........................................................................................
+
+1
 
 1 Tagliando per il ritorno nel Paese d’origine
 
@@ -1148,8 +1190,9 @@ sul verso, durante il suo soggiorno fuori di*.
 (qui si potrebbe recare una copia della dichiarazione fatta
 nell’esportazione)
 
-Firma del titolare ...............................................................
-______________________________________________
+Firma
+del titolare ...............................................................
+_____________________________________________
 
 Data ...................................................................................
 
@@ -1165,7 +1208,7 @@ in corsivo.
 ............................................................................................
 ............................................................................................
 ............................................................................................
-______________________________________________
+_____________________________________________
 
 Data ...................................................................................
 
@@ -1223,7 +1266,7 @@ doganale
 
 2
 
-_______________________________________________
+________________________________________________
 
 8 Firma dell’agente doganale:
 
@@ -1245,15 +1288,15 @@ _______________________________________________
 0.631.251.7
 
 28 Firma dell’agente doganale:
-.............................................................................................
+...........................................................................................
 29 Osservazione: L’ufficio doganale d’entrata deve
 compilare le righe 29 e 30 del tagliando qui a lato.
 * Vedi la nota (*) sulla faccia del foglio di copertina..
 
 28 Firma dell’agente doganale:
-.............................................................................................
+...........................................................................................
 29 Tagliando da inviare all’ufficio doganale di partenza di
-.............................................................................................
+...........................................................................................
 30 dove il libretto è stato accettato sotto il n. ........................
 * Vedi la nota (*) sulla faccia de foglio di copertina.
 
@@ -1262,29 +1305,31 @@ doganale
 
 27
 
-27
-
 Bollo dell’ufficio
 doganale
+
+27
+
+1 Tagliando d’entrata
 
 2 del libretto n.
 3 Valido fino al ...................................................................
 4 Concesso da ......................................................................
 5 Titolare ............................................................................
 6 Residenza abituale ............................................................
-7 Genere dell’aeromobile*...................................................
+7 Genere dell’aeromobile* ...................................................
 8 Anno di costruzione .........................................................
 9 Contrassegni di nazionalità e d’immatriculazione ...........
-.............................................................................................
+...........................................................................................
 10 Valore dell’aeromobile ....................................................
 11 Peso dell’aeromobile senza carico ...................................
 12 Rivestimento o involucro: materiale ................................
 13 Colore ...............................................................................
 14 Volume in metri cubi, o ...................................................
 15 apertura d’ali, in metri ......................................................
-16 Motore(i) (Quantità .........................................)
-17 Motore(i) (Marca.............................................)
-18 Motore(i) (Numero(ri).....................................)
+16 Motore(i) (Quantità ......................................... )
+17 Motore(i) (Marca............................................. )
+18 Motore(i) (Numero(ri)..................................... )
 19 Apparecchio radiofonico (marca e tipo) ..........................
 20 Diversi, segnatamente gli istrumenti speciali di bordo
 21 ...........................................................................................
@@ -1293,9 +1338,7 @@ doganale
 24 è avvenuto il .....................................................................
 25 per l’ufficio doganale di ...................................................
 26 dove il presente tagliando è stato iscritto sotto il n.
-.............................................................................................
-
-1 Tagliando d’entrata
+...........................................................................................
 
 2
 
@@ -1307,14 +1350,14 @@ doganale
 7 Genere dell’aeromobile* ...................................................
 8 Anno di costruzione ..........................................................
 9 Contrassegni di nazionalità e d’immatricolazione ...........
-.............................................................................................
+...........................................................................................
 10 Valore dell’aeromobile .....................................................
 11 Peso dell’aeromobile senza carico ....................................
 12 Rivestimento o involucro: materiale ................................
 13 Colore ...............................................................................
 14 Volume in metri cubi, o ....................................................
 15 Apertura d’ali, in metri .....................................................
-16 Motore(i) (Quantità ........................................ )
+16 Motore(i) (Quantità......................................... )
 17 Motore(i) (Marca ............................................ )
 18 Motore(i) (Numero(ri) .................................... )
 19 Apparecchio radiofonico (marca e tipo) ...........................
@@ -1325,7 +1368,7 @@ doganale
 24 è avvenuta il ......................................................................
 25 per l’ufficio doganale di ...................................................
 26 dove il presente tagliando è stato iscritto sotto il n.
-.............................................................................................
+...........................................................................................
 
 1 Tagliando d’uscita
 
@@ -1361,8 +1404,6 @@ Ordinamento generale
 
 (in lettere maiuscole)
 
-(Paese)
-
 * Se manca il numero d’immatricolazione, indicare il nome o il contrassegno.
 
 Questo libretto può essere adoperato nei Paesi seguenti:
@@ -1370,13 +1411,15 @@ Questo libretto può essere adoperato nei Paesi seguenti:
 
 (città)
 
+(Paese)
+
 Per un’imbarcazione immatricolata in ............................................................................................................ sotto il n. ...................................*
 
 (in lettere maiuscole)
 
-Titolare ........................................................... Residenza abituale o sede dell’esercizio .....................................................................................
+Titolare ........................................................... Residenza abituale o sede dell’esercizio.....................................................................................
 
-Concesso da ............................................................................................................................................................................................................
+Concesso da ........................................................................................................................................................................................................
 
 sempre che il titolare non cessi d’adempiere, durante questo spazio, le condizioni previste dalle leggi e dagli ordinamenti doganali dei Paesi
 visitati.
@@ -1390,7 +1433,7 @@ Pagina 1
 
 0.631.251.7
 
-Valido un anno, ossia fino al................................................................................................................................................................. compreso,
+Valido un anno, ossia fino al ............................................................................................................................................................... compreso,
 
 n.
 
@@ -1425,33 +1468,34 @@ a benzina o a olio pesante.
 
 Firma del possessore:
 
-Concesso in ...................................................................., li ......................................................... 19................,
 con la condizione che il titolare abbia a riesportare l’imbarcazione nel termine prefisso e a osservare le leggi e i regolamenti doganali sull’importazione temporanea delle imbarcazioni nei Paesi visitati, e con la garanzia, in ogni Paese nel quale il documento è valevole, dell’associazione autorizzata, affiliata
 all’organizzazione internazionale sottoscritta. Il libretto scaduto dev’essere restituito all’associazione che l’ha concesso.
 
+Concesso in ...................................................................., li ......................................................... 19................,
+
 9 Scafo
-Materiale ....................................................................
+Materiale .....................................................................
 10
-Lunghezza .................................................................
+Lunghezza ..................................................................
 11
-Larghezza esterna ......................................................
+Larghezza esterna .......................................................
 12 Motore
-Marca .........................................................................
+Marca ..........................................................................
 13
-Numero ......................................................................
+Numero .......................................................................
 14
 Quantità dei cilindri
-15 Apparecchio radiofonico (marca e tipo) ................................................
-16 Diversi ...................................................................................................
-17 ................................................................................................................
-18 ................................................................................................................
-19 Peso netto dell’imbarcazione in kg ........................................................
-22 Valore dell’imbarcazione .......................................................................
+15 Apparecchio radiofonico (marca e tipo) .................................................
+16 Diversi .....................................................................................................
+17 ..................................................................................................................
+18 ..................................................................................................................
+19 Peso netto dell’imbarcazione in kg .........................................................
+22 Valore dell’imbarcazione ........................................................................
 
 (città)
 
-7 Genere dell’imbarcazione *....................................................................
-8 Immatricolata ................................... sotto il n. .................................**
+7 Genere dell’imbarcazione * .....................................................................
+8 Immatricolata ................................... sotto il n. ..................................**
 
 Descrizione dell’imbarcazione
 
@@ -1475,7 +1519,7 @@ doganale
 
 9 L’uscita da ........................................................................
 
-_______________________________________________
+________________________________________________
 
 8 Firma dell’agente doganale:
 
@@ -1497,19 +1541,19 @@ _______________________________________________
 (Faccia dei fogli interni)
 
 25 Firma dell’agente doganale:
-.............................................................................................
+...........................................................................................
 26 Osservazione: l’ufficio doganale d’entrata deve compilare
 le righe 26 e 27 del tagliando d’uscita, qui a lato.
-.............................................................................................
+...........................................................................................
 ** Vedi la nota *(*) a pagina 2 della copertina.
 ** Vedi la nota (**) a pagina 2 della copertina.
 
 25 Firma dell’agente doganale:
-.............................................................................................
+...........................................................................................
 26 Tagliando da inviare all’ufficio doganale d’entrata di
-.............................................................................................
+...........................................................................................
 27 dove il libretto è stato accettato sotto il n.
-.............................................................................................
+...........................................................................................
 ** Vedi la nota *(*) a pagina 2 della copertina.
 ** Vedi la nota (**) a pagina 2 della copertina.
 
@@ -1518,17 +1562,19 @@ doganale
 
 24
 
-24
-
 Bollo dell’ufficio
 doganale
+
+24
+
+1 Tagliando d’entrata
 
 2 del libretto n.
 3 valido fino a .....................................................................
 4 concesso da ......................................................................
 5 Titolare (in lettere maiuscole) ..........................................
 6 Residenza abituale (in lettere maiuscole) ........................
-.............................................................................................
+...........................................................................................
 7 Genere dell’imbarcazione* ...............................................
 8 Immatricolata in .......................... sotto il n. ................ **
 9 Scafo
@@ -1553,8 +1599,6 @@ Quantità dei cilindri ...................................
 22 per l’ufficio doganale di ...................................................
 23 Tagliando accettato sotto il n. ..........................................
 
-1 Tagliando d’entrata
-
 1
 
 29
@@ -1568,9 +1612,9 @@ Allegato 2 – Pagina 3
 4 concesso da .......................................................................
 5 Titolare (in lettere maiuscole) ..........................................
 6 Residenza abituale (in lettere maiuscole) .........................
-.............................................................................................
-7 Genere dell’imbarcazione*................................................
-8 Immatricolata in .......................... sotto il n. ................**
+...........................................................................................
+7 Genere dell’imbarcazione* ................................................
+8 Immatricolata in .......................... sotto il n. ................. **
 9 Scafo
 Materiale .....................................................
 10
@@ -1661,9 +1705,9 @@ _______________________________________
 
 Garanti par ..............................................................................
 Délivré par ..............................................................................
-Titulaire ........................................................... ) (en lettres
-Résidence normale .......................................... ) majuscules)
-Genre d’embarcation*.............................................................
+Titulaire ............................................................) (en lettres
+Résidence normale ...........................................) majuscules)
+Genre d’embarcation* .............................................................
 Immatriculée à .............................................................. sous
 (Ville)
 (Pays)
@@ -1710,9 +1754,9 @@ _________________________________________
 
 Garanti par ..............................................................................
 Délivré par ..............................................................................
-Titulaire ........................................................... ) (en lettres
-Résidence normale .......................................... ) majuscules)
-Genre d’embarcation*.............................................................
+Titulaire ............................................................) (en lettres
+Résidence normale ...........................................) majuscules)
+Genre d’embarcation* .............................................................
 Immatriculée à .............................................................. sous
 (Ville)
 (Pays)
@@ -1762,10 +1806,12 @@ de douane
 Date de réexportation définitive ...............................................
 par le bureau de ........................................................................
 
+33
+
 Signature de l’agent de la douane:
 Ne pas omettre de remplir de la même façon la partie
 correspondante des volets nos 1 et 2.
-__________________________________________________
+___________________________________________________
 
 Timbre
 du bureau
@@ -1775,8 +1821,6 @@ Date ...........................................................................
 par le bureau de ........................................................................
 ...................................................................................................
 Volets pris en charge sous le no ...............................................
-
-33
 
 0.631.251.7
 
@@ -1811,7 +1855,7 @@ ________________________________________
 
 Garantie par .............................................................................
 Délivré par ..............................................................................
-Titulaire ............................................................) (en lettres
+Titulaire ............................................................ ) (en lettres
 Résidence normale ..........................................) majuscules)
 Genre d’embarcation*..............................................................
 Immatriculée à .............................................................. sous
@@ -1848,7 +1892,7 @@ Signature du titulaire .........................................................
 Signature du sécretaire
 de l’association garante ..........................................................
 
-......................................................, le ...................... 19..........
+......................................................, le ...................... 19 ..........
 
 Cette embarcation est admise à l’importation à charge pour
 le titulaire de la réexporter au plus tard à la date mentionnée
@@ -1879,7 +1923,9 @@ première entrée.
 
 Ordinamento generale
 
-* Voir renvoi (*) au recto. ** Voir renvoi (**) au recto.
+* Voir renvoi (*) au recto.
+
+** Voir renvoi (**) au recto.
 
 Signature de l’agent de la douane:
 Ne pas omettre de remplir de la même façon la partie
@@ -1895,7 +1941,7 @@ par le bureau de ...............................................................
 Signature de l’agent de la douane:
 Ne pas omettrer de remplir de la même façon la partie
 correspondante des volets nos 1 et 3.
-_________________________________________________
+__________________________________________________
 
 Timbre
 du bureau
@@ -1924,9 +1970,8 @@ Convenzione si applicano mutatis mutandis.
 
 Le Parti contraenti non intendono restringere le maggiori agevolezze che talune di
 loro accordano o abbiano ad accordare sull’importazione temporanea delle imbarcazioni da diporto e degli aeromobili.
-3 Le Parti contraenti si riservano il diritto d’accordare i medesimi vantaggi alle per-
 
-sone residenti abitualmente sul territorio di Paesi non contraenti.
+3 Le Parti contraenti si riservano il diritto d’accordare i medesimi vantaggi alle persone residenti abitualmente sul territorio di Paesi non contraenti.
 4 Le Parti contraenti riconoscono che una buona applicazione della presente Con-
 
 venzione ricerca la concessione d’agevolezze alle associazioni autorizzate, per
@@ -1958,15 +2003,15 @@ Fatto a Ginevra, il diciotto maggio millenovecentocinquantasei, in un solo esemp
 Importazione temporanea, per uso privato,
 di imbarcazioni da diporto e di aeromobili
 
-Campo di applicazione della convenzione il 3 maggio 2004
+Campo d’applicazione il 21 settembre 20107
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-
-Entrata in vigore
 
 Algeria*
 Austria
@@ -1986,9 +2031,10 @@ Italia
 Lussemburgo
 Malta
 Maurizio
-Paesi Bassi
+Montenegro
+Paesi Bassib
 Antille olandesi
-Arubab
+Arubac
 Portogallo
 Regno Unito
 Gibilterra
@@ -1997,17 +2043,13 @@ Isola di Man
 Isole Falkland
 Jersey
 Montserrat
-Sant'Elena e dipendenze
+Sant’Elena e dipendenze
 (Ascension e Tristan da
 Cunha)
 Salomone, Isole
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Slovenia
-Spagna*
-Svezia
-Svizzera*
-Trinidad e Tobago
 
 31 ottobre
 13 novembre
@@ -2039,6 +2081,7 @@ Trinidad e Tobago
 13 ottobre
 3 maggio
 18 luglio
+23 ottobre
 27 luglio
 27 luglio
 27 luglio
@@ -2065,6 +2108,7 @@ Trinidad e Tobago
 1964
 1966 S
 1969 S
+2006 S
 1960
 1960 A
 1960 A
@@ -2091,6 +2135,7 @@ Trinidad e Tobago
 11 gennaio
 21 settembre
 12 marzo
+3 giugno
 25 ottobre
 25 ottobre
 25 ottobre
@@ -2117,6 +2162,7 @@ Trinidad e Tobago
 1965
 1964
 1968
+2006
 1960
 1960
 1960
@@ -2134,40 +2180,31 @@ Trinidad e Tobago
 12 marzo
 13 marzo
 3 novembre
-2 ottobre
-16 gennaio
-7 luglio
-11 aprile
 
 1959 A
 1981 S
 2001 S
 1962 S
 1992 S
-1958 A
-1958
-1960
-1966 S
 
 11 agosto
 7 luglio
 27 aprile
 27 aprile
 25 giugno
-1° gennaio
-1° gennaio
-5 ottobre
-31 agosto
 
 1959
 1978
 1992
 1961
 1991
-1959
-1959
-1960
-1962
+
+7
+
+RU 1960 1131, 1975 470, 1983 151, 2004 3671 e 2010 4133.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 37
 
 0.631.251.7
@@ -2181,32 +2218,54 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Spagna*
+Svezia
+Svizzera*
+Trinidad e Tobago
 Ungheria
 
+2 ottobre
+16 gennaio
+7 luglio
+11 aprile
 23 luglio
 
 *
+a
+
+b
+c
 
 Entrata in vigore
 
+1958 A
+1958
+1960
+1966 S
 1957
 
 1° gennaio
+1° gennaio
+5 ottobre
+31 agosto
+1° gennaio
 
+1959
+1959
+1960
+1962
 1959
 
 Riserve e dichiarazioni vedi qui appresso
-
-a
-
-Dal 10 agosto 1960 al 30 giugno 1997, la Convenzione era applicabile a Hong Kong in base
-a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° luglio 1997, Hong
-Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
-Cinese. In virtù della dichiarazione cinese del 6 giugno 1997, la Convenzione è applicabile
-anche alla RAS Hong Kong dal 1° luglio 1997.
-b Il 1° gennaio 1986 l'isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
-l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno.Campo d’applicazione della
-convenzione il 1° luglio 1982
+Dal 10 ago. 1960 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
+Per il Regno in Europa.
+Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
+l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
+unicamente sulle relazioni di diritto costituzionale interne al Regno.
 
 Riserve e dichiarazioni
 Algeria
