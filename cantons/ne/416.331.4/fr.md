@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.331.4"
 title: "Règlement d’études et d’examens des Maîtrises universitaires en Faculté des sciences économiques"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/63748/fr"
+version: "2010-09-21"
+source: "https://www.lexfind.ch/tolv/63750/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12172"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Règlement
 d’études et d’examens des Maîtrises universitaires en
 Faculté des sciences économiques1)
 
-Etat en
-septembre 2009
+Etat au
+21 septembre 2010
 
 Le Conseil de faculté de la faculté des sciences économiques,
 vu les articles 36, alinéa 2, lettre c, et 70, alinéa 2, de la loi sur l'Université
@@ -47,8 +47,8 @@ MScSTAT).
 
 Objet
 
-Art. 2 Le présent règlement fixe les conditions et la procédure d’acquisition
-du titre pour les filières mentionnées à l'article 1.
+Art. 24) Le présent règlement fixe les conditions et la procédure d’acquisition
+du titre pour les cursus mentionnés à l'article 1.
 
 Gestion et
 organisation
@@ -60,6 +60,9 @@ l’Université de Neuchâtel enseignant dans ce master, attribue cette
 responsabilité et prend toutes les mesures utiles pour la définition du
 programme d’études.
 
+Immatriculation et
+admission
+
 1)
 
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
@@ -69,14 +72,13 @@ FO 2008 N 42
 RSN 416.10
 3)
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
+4)
+Teneur selon A du 29 avril 2010 (FO 2010 N° 24) avec effet au 21 septembre 2010
 
 1
 
 416.331.4
-Immatriculation et
-admission
-
-Art. 44) 1Les candidats doivent remplir les conditions générales
+Art. 45) 1Les candidats doivent remplir les conditions générales
 d’immatriculation requises par l’Université de Neuchâtel pour le niveau du
 master.
 2
@@ -84,7 +86,6 @@ master.
 L’admission au MScIBD est ouverte aux titulaires d’un Bachelor of Science en
 sciences économiques, délivré par une université suisse, ou d’un autre titre
 universitaire jugé équivalent.
-
 2bis
 
 L’admission au MScECON est ouverte aux titulaires d’un Bachelor of
@@ -96,7 +97,6 @@ d’un autre titre universitaire jugé équivalent.
 L’admission au MScPsyTO est ouverte aux titulaires d’un Bachelor of Science
 en psychologie, délivré par une université suisse, ou d’un autre titre
 universitaire jugé équivalent.
-
 4
 
 L’admission au MScStat est ouverte aux titulaires d’un baccalauréat
@@ -108,7 +108,6 @@ université suisse, ou d’un autre titre universitaire jugé équivalent.
 
 Le doyen décide de l’équivalence en appliquant le cas échéant les directives
 de la CRUS.
-
 6
 
 Les candidats qui possèdent un autre baccalauréat universitaire que ceux
@@ -118,13 +117,12 @@ de compléter les bases théoriques manquantes par une formation
 complémentaire qui fera l’objet d’un contrat pédagogique. Le doyen décide de
 cette formation complémentaire sur proposition du comité de programme, en
 appliquant le cas échéant les directives de la CRUS.
-
 Validation des
 prestations
 d'études et calcul
 des crédits ECTS
 
-Art. 5 1Toutes les prestations d'études sont exprimées en crédits ECTS
+Art. 56) 1Toutes les prestations d'études sont exprimées en crédits ECTS
 (European Credit Transfer System) et doivent être validées par l'un des modes
 d'évaluation prévus à l'article 10.
 2
@@ -138,8 +136,7 @@ réussite définies par l'article 19.
 4
 
 Les prestations d’études acquises et les crédits ECTS y relatifs ne peuvent
-être comptabilisés qu'une seule fois dans le cadre des différentes filières
-d'études.
+être comptabilisés qu'une seule fois dans le cadre des différents cursus.
 
 CHAPITRE 2
 Programme d’études et organisation
@@ -147,17 +144,19 @@ Durée des études
 et nombre de
 crédits ECTS
 
-Art. 65) 1Le programme d’études comporte 90 crédits ECTS pour le MScIBD,
+Art. 67) 1Le programme d’études comporte 90 crédits ECTS pour le MScIBD,
 le MScECON ainsi que le MScSTAT et 120 crédits ECTS pour le MScPsyTO,
 répartis entre des cours, séminaires, stages et mémoire. Les enseignements
 sont donnés en français ou en anglais. Chaque évaluation réussie selon le
 
-4)
 5)
+6)
+7)
 
 2
 
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
+Teneur selon A du 29 avril 2010 (FO 2010 N° 24) avec effet au 21 septembre 2010
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
 
 416.331.4
@@ -170,14 +169,12 @@ principe de 3 semestres mais ne peut en aucun cas dépasser 6 semestres, y
 compris la validation du mémoire. La durée des études du MScPsyTO est en
 principe de 4 semestres mais ne peut en aucun cas dépasser 6 semestres, y
 compris la validation du mémoire.
-
 3
 
 Lorsqu’il existe des motifs légitimes (comme une activité professionnelle ou
 des obligations familiales), le décanat peut autoriser des études à temps
 partiel. Les modalités sont réglées dans un contrat pédagogique entre le
 décanat et l’étudiant concerné.
-
 Plan d'études
 
 Art. 7 1Sur proposition du comité de programme, le plan d'études est adopté
@@ -218,12 +215,10 @@ obtenus.
 
 Le décanat décide des équivalences en tenant compte des conventions de
 mobilité existantes.
-
 4
 
 Le nombre de crédits ECTS obtenus dans le cadre de programmes de
 mobilité ne peut pas dépasser 30.
-
 Equivalences au
 moment de
 l'admission
@@ -240,7 +235,6 @@ décanat une demande d'équivalence.
 
 La demande d'équivalence doit contenir tous les éléments mentionnés à
 l'article 8.
-
 3
 
 Le nombre de crédits ECTS obtenus dans le cadre de ce type de demande ne
@@ -259,21 +253,21 @@ Les prestations faisant l’objet d’une évaluation notée reçoivent une note
 de 1 à 6, la note minimale de réussite étant 4, la meilleure note étant 6. Seule
 la fraction 0,5 est admise. En cas d’absence injustifiée, de fraude ou de
 plagiat, l’étudiant est sanctionné d’un échec.
-
 Inscription aux
 enseignements
 
-Art. 11 1Les étudiants doivent s’inscrire en début de semestre à chaque
+Art. 118) 1Les étudiants doivent s’inscrire en début de semestre à chaque
 enseignement qu’ils veulent suivre, selon les délais communiqués par la
-faculté.
+faculté. Ils doivent s’inscrire à au moins trois enseignements obligatoires, sous
+peine d’échec définitif.
 2
 
 En cas de justes motifs et sur demande écrite, le doyen peut accorder un
 prolongement du délai.
 3
 
-L'inscription à un enseignement donne le droit de s'inscrire à l'évaluation
-correspondante.
+L'inscription à un enseignement est une condition nécessaire pour s'inscrire à
+l'évaluation correspondante.
 Inscription aux
 évaluations et
 sessions
@@ -291,12 +285,10 @@ correspondant au semestre pour lequel il est inscrit au cours. Pour sa seconde
 tentative, l’étudiant doit s’inscrire soit à l’évaluation de la session de rattrapage
 ultérieure, soit à l'évaluation correspondant au semestre durant lequel le cours
 est à nouveau dispensé.
-
 3
 
 Des sessions ordinaires d’examens sont organisées à la fin de chacun des
 semestres d’automne et de printemps.
-
 4
 
 Une session de rattrapage est organisée selon les mêmes modalités avant le
@@ -306,20 +298,28 @@ de justes motifs ou s'étant retirés conformément à l'article 13.
 
 Le décanat peut organiser des sessions extraordinaires.
 
+8)
+
+4
+
+Teneur selon A du 29 avril 2010 (FO 2010 N° 24) avec effet au 21 septembre 2010
+
+416.331.4
 Retrait de la
 session
 d’examens
 
-Art. 13 1Une fois inscrite, la personne candidate peut se retirer de la session
+Art. 139) 1Une fois inscrite, la personne candidate peut se retirer de la session
 d’examens, moyennant un avis écrit qui doit parvenir au secrétariat de la
 faculté au plus tard quatorze jours avant le premier jour de la session.
 2
 
 L’inscription est alors caduque pour tous les examens de la session.
 
-4
+3
 
-416.331.4
+Aucun retrait au sens de cet article n’est accepté pour la session d’examens
+qui suit la fin du premier semestre.
 Retrait avant le
 premier examen
 
@@ -330,7 +330,6 @@ au plus tard dans les trois jours qui suivent l’apparition du cas de force
 majeure, accompagnée des justificatifs nécessaires.
 Le doyen décide dans les trois jours, mais au plus tard la veille du premier
 examen de la personne concernée, si le retrait est admis ou non.
-
 2
 
 Lorsque le retrait est admis, l'inscription à tous les examens de la session est
@@ -342,7 +341,6 @@ caduque.
 Si, en revanche, le retrait n'est pas admis, l'inscription est valable et la
 personne concernée doit se présenter aux examens. A défaut, elle est réputée
 avoir échoué.
-
 Retrait en cours de Art. 15
 session
 
@@ -369,14 +367,13 @@ L’article 14, alinéa 1, s'applique au surplus.
 
 Fraude
 
-Art. 166) 1En cas de fraude à un examen, l’étudiant est réputé avoir échoué à
+Art. 1610) 1En cas de fraude à un examen, l’étudiant est réputé avoir échoué à
 tous les examens de la session auxquels il est inscrit, y compris les examens
 auxquels il s’est déjà présenté, quel que soit le résultat.
 2
 
 En cas de fraude à un mode alternatif d'évaluation, l'étudiant est réputé avoir
 échoué à celui-ci.
-
 3
 
 En cas de fraude, une procédure disciplinaire est réservée. Des sanctions
@@ -387,29 +384,30 @@ Examens oraux
 
 Art. 17 1Les examens oraux sont publics. La durée est fixée dans les plans
 d’études et elle ne peut être inférieure à quinze minutes.
+
+9)
+10)
+
+Teneur selon A du 29 avril 2010 (FO 2010 N° 24) avec effet au 21 septembre 2010
+Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
+
+5
+
+416.331.4
 2
 
 L’examen se passe dans la langue dans laquelle l’enseignement a été
 dispensé. Si l’étudiant le demande, il peut s’exprimer en français.
-
 3
 
 Les examens se déroulent devant un jury de deux membres au moins, dont la
 personne titulaire de l’enseignement concerné; en cas d’empêchement de
 cette dernière, le doyen désigne un remplaçant et peut faire appel à un
 membre du corps professoral d’une autre université.
-
 4
 
 Les autres membres du jury sont désignés par le doyen.
 
-6)
-
-Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
-
-5
-
-416.331.4
 Examens écrits
 
 Art. 18 1La durée des examens écrits, fixée dans les plans d’études, est de
@@ -418,7 +416,6 @@ deux ou quatre heures.
 
 L’examen se passe dans la langue dans laquelle l’enseignement a été
 dispensé. Si l’étudiant le demande, il peut s’exprimer en français.
-
 3
 
 Les examens se déroulent sous la surveillance d'un membre du corps
@@ -429,25 +426,24 @@ L’examen est évalué par un jury de deux membres au moins, dont la
 personne titulaire de l’enseignement concerné; en cas d'empêchement de
 cette dernière, le doyen désigne un remplaçant et peut faire appel à un
 membre du corps professoral d'une autre université.
-
 Conditions de
 réussite d’une
 épreuve
 
-Art. 197) 1Une épreuve est considérée comme réussie si le candidat obtient
+Art. 1911) 1Une épreuve est considérée comme réussie si le candidat obtient
 une note égale ou supérieure à 4. Dans ce cas, la note et le nombre de crédits
 ECTS correspondant sont acquis.
 2
 
 Les enseignements du premier semestre permettent de juger la capacité de
-l'étudiant à poursuivre le cursus. Dès lors, l'étudiant qui n'obtient pas, en
-première tentative, 18 crédits ECTS réussis, est en échec définitif et n'est donc
-pas autorisé à poursuivre son cursus.
+l'étudiant à poursuivre le cursus. Dès lors, l'étudiant qui n’a pas obtenu, en
+première tentative, une note supérieure ou égale à 4 à trois enseignements
+obligatoires au minimum est en échec définitif et n'est donc pas autorisé à
+poursuivre le cursus de Master dans lequel il est inscrit.
 3
 
 Pour chaque épreuve, dont les crédits ECTS ne sont pas acquis, le candidat a
 droit à une seconde et dernière tentative.
-
 4Dans le cas d’une note inférieure à 4 mais égale ou supérieure à 3, l’étudiant
 
 peut conserver sa note.
@@ -455,7 +451,6 @@ peut conserver sa note.
 
 Lorsqu’une évaluation est répétée, la dernière note obtenue est prise en
 compte.
-
 6
 
 Abrogé.
@@ -463,7 +458,7 @@ Abrogé.
 Conditions de
 réussite du titre
 
-Art. 19bis8) 1Sur l’ensemble du Master, le nombre total de crédits ECTS
+Art. 19bis12) 1Sur l’ensemble du Master, le nombre total de crédits ECTS
 obtenus avec des évaluations dont le résultat est inférieur à 4 mais supérieur
 ou égal à 3 ne doit pas excéder 9 crédits pour les masters à 90 crédits et 12
 crédits pour les masters à 120 crédits.
@@ -474,11 +469,20 @@ pondérée par les crédits ECTS, doit être égale ou supérieure à 4. Les
 éventuelles équivalences accordées, si elles sont notées, entrent dans le
 calcul de la moyenne.
 
+11)
+
+Teneur selon A du 28 avril 2009 (FO 2009 N° 33) et A du 29 avril 2010 (FO 2010 N° 24)
+avec effet au 21 septembre 2010
+12)
+Introduit par A du 28 avril 2009 (FO 2009 N° 33)
+
+6
+
+416.331.4
 3
 
 Les crédits supplémentaires acquis, non requis pour l’obtention du titre, ne
 comptent pas pour le calcul de la moyenne.
-
 Mémoire
 
 Art. 20 1Le mémoire, dont le sujet aura préalablement été approuvé par un
@@ -491,20 +495,10 @@ responsable peut alors demander à l’étudiant une nouvelle version qu'il doit
 rendre au plus tard six semaines avant la session d’examens immédiatement
 consécutive. En cas d'échec de la nouvelle version du mémoire, l'étudiant est
 définitivement éliminé.
-
-7)
-8)
-
-6
-
-Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
-Introduit par A du 28 avril 2009 (FO 2009 N° 33)
-
-416.331.4
 Stage et mémoire
 de stage
 
-Art. 219) 1Avant d’effectuer un stage prévu dans le plan d’études du master,
+Art. 2113) 1Avant d’effectuer un stage prévu dans le plan d’études du master,
 l’étudiant doit demander l'agrément de son projet de stage auprès du comité
 de programme et annoncer le thème de son mémoire de stage. Le stage est
 supervisé par un professeur enseignant dans le master et donne lieu à la
@@ -520,13 +514,11 @@ La durée et les modalités du stage sont fixées par le plan d'études. Afin d'
 documenter précisément les éléments constitutifs, le stage fait l'objet d'une
 convention individuelle avec signature tripartite: comité de programme,
 étudiant et entreprise.
-
 4
 
 L'étudiant doit faire agréer le sujet et le plan de son mémoire de stage par le
 professeur responsable. Le mémoire de stage est remis pour évaluation au
 professeur responsable au plus tard 6 semaines après la fin du stage.
-
 5
 
 Un mémoire de stage qui obtient une note inférieure à 4 n’est pas validé. Le
@@ -535,7 +527,6 @@ professeur responsable peut alors demander un complément sous forme
 remis au professeur responsable au plus tard six semaines avant la fin des
 études. Si le complément n’est pas accepté, l’étudiant est définitivement
 éliminé.
-
 Procédure
 d’évaluation
 spéciale
@@ -547,17 +538,14 @@ personnes qui se trouvent en situation éliminatoire.
 
 Le doyen convoque au besoin les membres du corps professoral concernés
 qui doivent se tenir à disposition.
-
 3
 
 Avec l'accord du jury de l'examen concerné, le doyen peut corriger le résultat
 en faveur de l’étudiant.
-
 4
 
 Les membres du corps professoral n'ont aucune compétence pour modifier de
 leur propre chef les notes décernées.
-
 Communication
 des résultats,
 procès-verbal
@@ -565,17 +553,23 @@ d’examens
 
 Art. 23 1Les résultats des examens ne sont pas communiqués avant la fin de
 la session.
+
+13)
+
+Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
+
+7
+
+416.331.4
 2
 
 Chaque étudiant reçoit la communication de ses résultats par voie
 électronique.
-
 3
 
 Les décisions d'échec définitif sont communiquées sous forme de procèsverbal d'examens, au sens de l'article 27, alinéa 2. Sur demande de l'étudiant,
 les autres résultats peuvent aussi faire l'objet d'un procès-verbal d'examens au
 sens de l'article 27, alinéa 2.
-
 Mention
 
 Art. 24 Le titre de Master délivré porte la mention «excellent (summa cum
@@ -583,13 +577,7 @@ laude)» si la moyenne générale est d’au moins 5.75, la mention «très bien
 (magna cum laude)» si la moyenne générale est d’au moins 5.5, la mention
 «bien (cum laude)» si la moyenne générale est d’au moins 5 et aucune
 mention si la moyenne générale est inférieure à 5.
-9)
 
-Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
-
-7
-
-416.331.4
 Echec simple
 
 Art. 25 Subit un échec à un examen d’une session le candidat:
@@ -601,9 +589,15 @@ l’article 19, alinéa 4.
 
 Echec définitif
 
-Art. 2610) Subit un échec définitif le candidat:
-a) qui n'a pas obtenu, en première tentative, 18 crédits ECTS à l'issue du
-premier semestre (art. 19, al. 2);
+Art. 2614)
+
+1
+
+Subit un échec définitif le candidat:
+
+a) qui n'a pas obtenu, en première tentative, une note supérieure ou égale à 4
+à trois enseignements obligatoires au minimum à l'issue du premier
+semestre (art. 19, al. 2);
 b) qui subit deux échecs dans une évaluation rendue obligatoire par le plan
 d’études;
 c) qui n’a pas obtenu les 90 crédits ECTS du MScIBD, du MScECON ou du
@@ -616,6 +610,10 @@ l'article 21;
 g) dont la moyenne de l’ensemble des notes du Master, pondérée par les
 crédits ECTS et calculée au centième, est inférieure à 4 au sens de l’article
 19bis alinéa 2.
+2
+
+Un candidat en échec définitif n’est plus autorisé à poursuivre le cursus de
+Master dans lequel il est inscrit.
 
 CHAPITRE 4
 Dispositions finales
@@ -624,13 +622,20 @@ applicable
 
 Art. 27 1Les mesures prises en application du présent règlement font l’objet
 d’une décision du doyen ou du décanat.
+14)
+
+8
+
+Teneur selon A du 28 avril 2009 (FO 2009 N° 33) et A du 29 avril 2010 (FO 2010 N° 24)
+avec effet au 21 septembre 2010
+
+416.331.4
 Les procès-verbaux d’examens valent décision dans tous les cas.
 
 2
 
 Au surplus, les règles de procédure de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197911), sont applicables.
-
+administratives (LPJA), du 27 juin 197915), sont applicables.
 3
 
 Voies de recours
@@ -643,29 +648,18 @@ Abrogation
 
 Art. 29 Sont abrogés:
 a) le règlement d'études et d'examens de la Maîtrise universitaire en gestion,
-orientation développement International des affaires, du 7 juin 200512);
+orientation développement International des affaires, du 7 juin 200516);
 b) le règlement d'études et d'examens de la Maîtrise universitaire en
 psychologie du travail et des organisations (Master of Science in
-
-10)
-
-Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
-RSN 152.130
-12)
-FO 2006 N° 8
-11)
-
-8
-
-416.331.4
 Psychology, major Work and organizational Psychology), du 25 janvier
-200613);
+200617);
 c) le règlement d'études et d'examens de la Maîtrise universitaire en sciences
 économiques, orientation économie publique (Master of Science in
 Economics, major in Public Economics) de l'Université de Neuchâtel, du 19
-juin 200714);
+juin 200718);
 d) le règlement d'études et d'examens de la Maîtrise universitaire en
-statistique (Master of Science in Statistics), du 19 juin 200715).
+statistique (Master of Science in Statistics), du 19 juin 200719).
+
 Entrée en vigueur
 
 Art. 30
@@ -680,12 +674,16 @@ Le présent règlement sera publié dans la Feuille officielle et inséré au Re
 de la législation neuchâteloise.
 Règlement ratifié par le rectorat le 7 juillet 2008.
 
-13)
-
-FO 2006 N° 80
-FO 2007 N° 61
 15)
+
+RSN 152.130
+FO 2006 N° 8
+17)
+FO 2006 N° 80
+18)
+FO 2007 N° 61
+19)
 FO 2007 N° 79
-14)
+16)
 
 9
