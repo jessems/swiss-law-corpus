@@ -4,8 +4,8 @@ sr: "0.631.251.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/1062_1110_1107"
 title: "Zollabkommen vom 18. Mai 1956 über die vorübergehende Einfuhr von Wasserfahrzeugen und Luftfahrzeugen zum eigenen Gebrauch (mit Anlagen und Unterzeichnungsprotokoll)"
 lang: "de"
-version: "1960-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1062_1110_1107/19601025/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1062_1110_1107-19601025-de-pdf-a.pdf"
+version: "2010-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1062_1110_1107/20100921/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1062_1110_1107-20100921-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 10. März 19602
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 1960
 In Kraft getreten für die Schweiz am 5. Oktober 1960
 
-(Stand am 10. August 2004)
+(Stand am 21. September 2010)
 
 Präambel
 Die Vertragsparteien,
@@ -38,8 +38,7 @@ In der Erwägung, dass im Gegensatz zu dem durch die Vereinbarung vom 16. Juni
 über den Reiseverkehr die genannten Abkommen keine Bestimmung über die vorübergehende abgabenfreie Einfuhr von Wasserfahrzeugen und Luftfahrzeugen mit
 Ausnahme von im Gebrauch befindlichen Kajaks und Kanus unter 5½ m Länge
 enthalten;
-In dem Wunsche, die Entwicklung des internationalen Reiseverkehrs mit Wasserfahrzeugen und Luftfahrzeugen zu erleichtern;
-sind wie folgt übereingekommen:
+
 AS 1960 1062; BBl 1960 I 705
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
@@ -59,10 +58,16 @@ SR 0.631.251.4
 
 Zollordnung im allgemeinen
 
+In dem Wunsche, die Entwicklung des internationalen Reiseverkehrs mit Wasserfahrzeugen und Luftfahrzeugen zu erleichtern;
+sind wie folgt übereingekommen:
+
 Kapitel I
 Begriffsbestimmungen
 Art. 1
 Im Sinne dieses Abkommens bedeutet der Begriff
+
+2
+
 a.
 
 «Eingangsabgaben» nicht nur die Zölle, sondern auch alle andern aus Anlass
@@ -99,30 +104,26 @@ f.
 «Personen» sowohl natürliche als auch juristische Personen, soweit sich aus
 dem Zusammenhang nichts anderes ergibt.
 
-Kapitel II
-Vorübergehende Einfuhr ohne Entrichtung der Eingangsabgaben
-und frei von Einfuhrverboten und Einfuhrbeschränkungen
-Art. 2
-1 Unter dem Vorbehalt der Wiederausfuhr und unter den anderen in diesem Ab-
-
-kommen vorgesehenen Bedingungen lässt jede Vertragspartei diejenigen Wasserfahrzeuge und Luftfahrzeuge ohne Entrichtung der Eingangsabgaben und ohne
-Anwendung von Einfuhrverboten und Einfuhrbeschränkungen vorübergehend zur
-Einfuhr zu, deren Eigentümer ihren gewöhnlichen Wohnort ausserhalb ihres
-Gebietes haben; Voraussetzung dafür ist, dass die Wasserfahrzeuge oder Luftfahrzeuge von den Eigentümern selbst oder von anderen Personen, die ihren gewöhnlichen Wohnort ausserhalb ihres Gebietes haben, bei einem vorübergehenden
-Aufenthalt zu ihrem eigenen Gebrauch eingeführt und benützt werden.
-
-2
-
 Vorübergehende Einfuhr von Wasserfahrzeugen
 und Luftfahrzeugen zum eigenen Gebrauch
 
 0.631.251.7
 
-2 Für diese Wasserfahrzeuge und Luftfahrzeuge muss ein Ausweis für die vorüber-
+Kapitel II
+Vorübergehende Einfuhr ohne Entrichtung der Eingangsabgaben
+und frei von Einfuhrverboten und Einfuhrbeschränkungen
+Art. 2
+1 Unter
 
-gehende Einfuhr vorliegen, durch den die Entrichtung der Eingangsabgaben und
-erforderlichenfalls auch der verwirkten Zollbussen gesichert wird, wobei die
-besonderen Bestimmungen des Artikels 27 Absatz 4 zu beachten sind.
+dem Vorbehalt der Wiederausfuhr und unter den anderen in diesem
+Abkommen vorgesehenen Bedingungen lässt jede Vertragspartei diejenigen Wasserfahrzeuge und Luftfahrzeuge ohne Entrichtung der Eingangsabgaben und ohne
+Anwendung von Einfuhrverboten und Einfuhrbeschränkungen vorübergehend zur
+Einfuhr zu, deren Eigentümer ihren gewöhnlichen Wohnort ausserhalb ihres
+Gebietes haben; Voraussetzung dafür ist, dass die Wasserfahrzeuge oder Luftfahrzeuge von den Eigentümern selbst oder von anderen Personen, die ihren gewöhnlichen Wohnort ausserhalb ihres Gebietes haben, bei einem vorübergehenden
+Aufenthalt zu ihrem eigenen Gebrauch eingeführt und benützt werden.
+2 Für diese Wasserfahrzeuge und Luftfahrzeuge muss ein Ausweis für die vorübergehende Einfuhr vorliegen, durch den die Entrichtung der Eingangsabgaben und
+erforderlichenfalls auch der verwirkten Zollbussen gesichert wird, wobei die besonderen Bestimmungen des Artikels 27 Absatz 4 zu beachten sind.
+
 Art. 3
 Der Treibstoff, der sich in den Fahrzeugtanks der vorübergehend eingeführten
 Wasserfahrzeuge oder Luftfahrzeuge befindet, wird frei von Eingangsabgaben und
@@ -135,11 +136,19 @@ Art. 4
 
 führten Wasserfahrzeuges oder Luftfahrzeuges dienen sollen, werden frei von Eingangsabgaben und frei von Einfuhrverboten und Einfuhrbeschränkungen zur vorübergehenden Einfuhr zugelassen. Die Vertragsparteien können für diese Teile die
 Abfertigung mit Ausweis für die vorübergehende Einfuhr vorsehen.
+
 2 Für die ersetzten, nicht wieder ausgeführten Teile sind die Eingangsabgaben zu
 
 entrichten, wenn sie nicht nach den Vorschriften des betreffenden Landes kostenlos
 dem Staat überlassen oder unter amtlicher Aufsicht auf Kosten der Beteiligten
 vernichtet werden.
+
+3
+
+0.631.251.7
+
+Zollordnung im allgemeinen
+
 Art. 5
 Vordrucke für Ausweise für die vorübergehende Einfuhr werden frei von Eingangsabgaben und frei von Einfuhrverboten und Einfuhrbeschränkungen zugelassen,
 wenn sie den zur Ausgabe dieser Ausweise ermächtigten Verbänden von den mit
@@ -154,25 +163,21 @@ Art. 6
 und festgesetzten Bedingungen, Verbände, insbesondere solche, die einer internationalen Organisation angehören, ermächtigen, selbst oder durch die mit ihnen in
 Verbindung stehenden Verbände, die in diesem Abkommen vorgesehenen Ausweise
 für die vorübergehende Einfuhr auszugeben.
-
-3
-
-0.631.251.7
-
-Zollordnung im allgemeinen
-
 2 Die Ausweise für die vorübergehende Einfuhr können entweder für ein einziges
 
 Land oder Zollgebiet oder auch für mehrere Länder oder Zollgebiete gültig sein.
+
 3 Die Gültigkeitsdauer dieser Ausweise darf ein Jahr vom Tage der Ausgabe an nicht
 
 überschreiten.
 Art. 7
+
 1 Die für die Gebiete aller oder mehrerer Vertragsparteien gültigen Ausweise für die
 
 vorübergehende Einfuhr werden als «Carnets de passages en douane» bezeichnet;
 sie müssen für Wasserfahrzeuge dem Vordruck der Anlage 2 und für Luftfahrzeuge
 dem Vordruck der Anlage 1 zu diesem Abkommen entsprechen.
+
 2 Wenn ein Carnet de passages en douane für ein Gebiet oder mehrere Gebiete nicht
 
 gültig ist, so muss der ausstellende Verband dies auf dem Umschlagblatt und auf den
@@ -182,14 +187,22 @@ Eingangsabschnitten des Carnet vermerken.
 Gebiet einer einzigen Vertragspartei gültig sind, können dem Vordruck der Anlage 3
 zu diesem Abkommen entsprechen. Die Vertragsparteien können aber auch andere
 Ausweise entsprechend ihren Rechts- oder sonstigen Vorschriften verwenden.
+
 4 Die Gültigkeitsdauer der Ausweise für die vorübergehende Einfuhr, die nicht nach
 
 Artikel 6 von den ermächtigen Verbänden ausgegeben werden, kann von jeder
 Vertragspartei nach ihren Rechts- oder sonstigen Vorschriften festgesetzt werden.
-5 Jede Vertragspartei übersendet den anderen Vertragsparteien auf Wunsch Vordru-
+5 Jede Vertragspartei übersendet den anderen Vertragsparteien auf Wunsch Vor-
 
-cke der Ausweise für die vorübergehende Einfuhr, die für ihr Gebiet gültig und nicht
-in den Anlagen zu diesem Abkommen enthalten sind.
+drucke der Ausweise für die vorübergehende Einfuhr, die für ihr Gebiet gültig und
+nicht in den Anlagen zu diesem Abkommen enthalten sind.
+
+4
+
+Vorübergehende Einfuhr von Wasserfahrzeugen
+und Luftfahrzeugen zum eigenen Gebrauch
+
+0.631.251.7
 
 Kapitel IV
 Angaben in den Ausweisen für die vorübergehende Einfuhr
@@ -206,34 +219,33 @@ Art. 9
 
 der Wasserfahrzeuge oder Luftfahrzeuge zu deklarieren. Es ist in Einheiten des
 metrischen Systems anzugeben. Sind die Ausweise nur für ein Land gültig, so
-4
-
-Vorübergehende Einfuhr von Wasserfahrzeugen
-und Luftfahrzeugen zum eigenen Gebrauch
-
-0.631.251.7
-
 können die Zollbehörden dieses Landes die Anwendung eines anderen Systems vorschreiben.
 2 Der Wert ist in den Ausweisen für die vorübergehende Einfuhr, die nur für ein
-
 Land gültig sind, in der Währung dieses Landes zu deklarieren. Der in einem Carnet
 de passages en douane zu deklarierende Wert ist in der Währung des Landes anzugeben, in dem das Carnet ausgegeben wird.
 3 Gegenstände und Werkzeuge, die die normale Ausrüstung der Wasserfahrzeuge
 
 oder Luftfahrzeuge bilden, brauchen in den Ausweisen für die vorübergehende
 Einfuhr nicht gesondert deklariert zu werden.
-4 Auf Verlangen der Zollbehörden müssen die Ersatzteile und das Zubehör, die nicht
 
+4 Auf Verlangen der Zollbehörden müssen die Ersatzteile und das Zubehör, die nicht
 zur normalen Ausrüstung des Wasserfahrzeuges oder Luftfahrzeuges zu rechnen
 sind, in den Ausweisen für die vorübergehende Einfuhr mit den erforderlichen
 Angaben, wie Gewicht und Wert, deklariert werden; sie müssen beim Ausgang aus
 dem besuchten Land der Zollbehörde vorgeführt werden.
+
 Art. 10
 Die Angaben des ausstellenden Verbandes in den Ausweisen für die vorübergehende
 Einfuhr dürfen nur mit Zustimmung des ausstellenden oder des haftenden Verbandes
 geändert werden. Nach Abfertigung durch die Zollbehörden des Einfuhrlandes
 dürfen Änderungen in den Ausweisen nur noch mit Zustimmung dieser Behörden
 vorgenommen werden.
+
+5
+
+0.631.251.7
+
+Zollordnung im allgemeinen
 
 Kapitel V
 Bestimmungen für die Abfertigung zur vorübergehenden Einfuhr
@@ -242,28 +254,23 @@ Art. 11
 
 Luftfahrzeuge dürfen auch von dritten Personen zu ihrem eigenen Gebrauch benützt
 werden, wenn diese von den Inhabern der Ausweise gehörig dazu ermächtigt worden sind, ihren gewöhnlichen Wohnort ausserhalb des Einfuhrlandes haben und auch
-die anderen in diesem Abkommen festgelegten Bedingungen erfüllen. Die Zollbehörden der Vertragsparteien haben das Recht, den Nachweis darüber zu verlangen,
-dass diese dritten Personen von den Inhabern der Ausweise gehörig ermächtigt
+die anderen in diesem Abkommen festgelegten Bedingungen erfüllen. Die Zollbehörden der Vertragsparteien haben das Recht, den Nachweis darüber zu verlangen, dass diese dritten Personen von den Inhabern der Ausweise gehörig ermächtigt
 worden sind und die vorerwähnten Bedingungen erfüllen. Erscheint dieser Nachweis
 nicht ausreichend, so können die Zollbehörden die Benützung der Wasserfahrzeuge
 und Luftfahrzeuge unter Verwendung dieser Ausweise in ihrem Lande verweigern.
 Bei gemieteten Wasserfahrzeugen und Luftfahrzeugen kann jede Vertragspartei
 verlangen, dass der Mieter bei der Einfuhr des Wasserfahrzeuges oder Luftfahrzeuges anwesend ist.
+
 2 Ungeachtet der Bestimmungen des Absatzes 1 können die Zollbehörden der Ver-
 
 tragsparteien unter Bedingungen, deren Festsetzung ihrem Ermessen überlassen ist,
 gestatten, dass die Besatzung eines mit Ausweis für die vorübergehende Einfuhr
-5
-
-0.631.251.7
-
-Zollordnung im allgemeinen
-
 abgefertigten Wasserfahrzeuges oder Luftfahrzeuges aus Personen besteht, die ihren
 gewöhnlichen Wohnort im Einfuhrland haben; dies gilt insbesondere dann, wenn die
 Besatzung auf Rechnung oder nach den Weisungen des Inhabers des Ausweises für
 die vorübergehende Einfuhr handelt.
 Art. 12
+
 1 Die in den Ausweisen für die vorübergehende Einfuhr bezeichneten Wasserfahr-
 
 zeuge oder Luftfahrzeuge müssen innerhalb der Gültigkeitsdauer der Ausweise in
@@ -273,10 +280,17 @@ die Zollbehörden der Vertragsparteien das Recht, zu verlangen, dass das Wasserf
 2 Die Wiederausfuhr ist durch die Ausgangsbescheinigung nachzuweisen, die die
 
 Zollbehörden des Landes, in das das Wasserfahrzeug oder Luftfahrzeug vorübergehend eingeführt worden ist, auf dem Ausweis für die vorübergehende Einfuhr ordnungsgemäss angebracht haben.
-3 Die Vertragsparteien können jedoch die Erledigung eines Ausweises für die vorü-
 
-bergehende Einfuhr eines Luftfahrzeuges auch von dem Nachweis der Ankunft des
+3 Die Vertragsparteien können jedoch die Erledigung eines Ausweises für die vorübergehende Einfuhr eines Luftfahrzeuges auch von dem Nachweis der Ankunft des
 Luftfahrzeuges im Ausland abhängig machen.
+
+6
+
+Vorübergehende Einfuhr von Wasserfahrzeugen
+und Luftfahrzeugen zum eigenen Gebrauch
+
+0.631.251.7
+
 Art. 13
 1 Ungeachtet der in Artikel 12 festgelegten Verpflichtung zur Wiederausfuhr ist im
 
@@ -306,13 +320,6 @@ von ihnen oder auf ihre Veranlassung mit Ausweis für die vorübergehende Einfuh
 abgefertigte Wasserfahrzeuge oder Luftfahrzeuge beschlagnahmt worden sind, für
 deren Eingangsabgaben der betreffende Verband haftet; sie teilen ihm ferner die
 beabsichtigten Massnahmen mit.
-6
-
-Vorübergehende Einfuhr von Wasserfahrzeugen
-und Luftfahrzeugen zum eigenen Gebrauch
-
-0.631.251.7
-
 Art. 14
 Ein Wasserfahrzeug oder Luftfahrzeug, das unter Verwendung eines Ausweises für
 die vorübergehende Einfuhr in das Gebiet einer Vertragspartei eingeführt worden ist,
@@ -327,6 +334,13 @@ der Gültigkeitsdauer dieser Ausweise nach Bedarf beliebig oft einführen; Vorau
 Zollbeamten bescheinigen lassen, wenn die Zollbehörden dies verlangen. Es können
 jedoch auch Ausweise für die vorübergehende Einfuhr ausgegeben werden, die nur
 für eine einzige Reise gültig sind.
+
+7
+
+0.631.251.7
+
+Zollordnung im allgemeinen
+
 Art. 16
 Werden Ausweise für die vorübergehende Einfuhr von Wasserfahrzeugen verwendet, die keine bei jedem Grenzübertritt abtrennbaren Abschnitte aufweisen, so haben
 die Bescheinigungen der Zollbeamten zwischen dem ersten Eingang und dem endgültigen Ausgang nur provisorischen Charakter. Ist die letzte Bescheinigung eine
@@ -339,17 +353,9 @@ Erledigung des Ausweises dar.
 Art. 18
 Haben die Zollbehörden eines Landes einen Ausweis für die vorübergehende Einfuhr endgültig und vorbehaltlos erledigt, so können sie vom haftenden Verband die
 Entrichtung der Eingangsabgaben nicht mehr verlangen, es sei denn, dass die Erledigungsbescheinigung missbräuchlich oder betrügerisch erwirkt worden ist.
-
-7
-
-0.631.251.7
-
-Zollordnung im allgemeinen
-
 Art. 19
-Bescheinigungen auf den Ausweisen für die vorübergehende Einfuhr, die nach
-diesem Abkommen verwendet werden, sind gebührenfrei, wenn diese Bescheinigungen auf dem Amtsplatz eines Zollamtes während seiner Amtsstunden ausgestellt
-werden.
+Bescheinigungen auf den Ausweisen für die vorübergehende Einfuhr, die nach diesem Abkommen verwendet werden, sind gebührenfrei, wenn diese Bescheinigungen
+auf dem Amtsplatz eines Zollamtes während seiner Amtsstunden ausgestellt werden.
 
 Kapitel VI
 Verlängerung der Gültigkeitsdauer und Erneuerung der Ausweise
@@ -363,11 +369,18 @@ Art. 21
 Jede Vertragspartei anerkennt Verlängerungen der Gültigkeitsdauer von Carnets de
 passages en douane, die von anderen Vertragsparteien nach dem in der Anlage 4 zu
 diesem Abkommen festgelegten Verfahren gewährt worden sind, als gültig.
-Art. 22
-1 Anträge auf Verlängerung der Gültigkeitsdauer der Ausweise für die vorüberge-
+8
 
-hende Einfuhr sind vor Ablauf der Gültigkeitsdauer bei den zuständigen Zollbehörden zu stellen, wenn dies nicht infolge höherer Gewalt unmöglich ist. Ist der Ausweis für die vorübergehende Einfuhr von einem ermächtigten Verband ausgegeben
-worden, so ist der Antrag auf Verlängerung der Gültigkeitsdauer vom haftenden
+Vorübergehende Einfuhr von Wasserfahrzeugen
+und Luftfahrzeugen zum eigenen Gebrauch
+
+0.631.251.7
+
+Art. 22
+1 Anträge auf Verlängerung der Gültigkeitsdauer der Ausweise für die vorüber-
+
+gehende Einfuhr sind vor Ablauf der Gültigkeitsdauer bei den zuständigen Zollbehörden zu stellen, wenn dies nicht infolge höherer Gewalt unmöglich ist. Ist der
+Ausweis für die vorübergehende Einfuhr von einem ermächtigten Verband ausgegeben worden, so ist der Antrag auf Verlängerung der Gültigkeitsdauer vom haftenden
 Verband zu stellen.
 2 Die Wiederausfuhrfrist für vorübergehend eingeführte Wasserfahrzeuge, Luftfahr-
 
@@ -380,13 +393,6 @@ von den ermächtigten Verbänden ausgestellt worden sind und vorübergehend in i
 Gebiet eingeführte Wasserfahrzeuge, Luftfahrzeuge oder Ersatzteile betreffen; dies
 gilt nicht, wenn die Voraussetzungen für die vorübergehende Einfuhr nicht mehr
 gegeben sind. Die Anträge auf Erneuerung sind vom haftenden Verband zu stellen.
-
-8
-
-Vorübergehende Einfuhr von Wasserfahrzeugen
-und Luftfahrzeugen zum eigenen Gebrauch
-
-0.631.251.7
 
 Kapitel VII
 Bereinigung von Ausweisen für die vorübergehende Einfuhr
@@ -402,11 +408,18 @@ betreffenden Ersatzteile dieser Stelle vorgeführt worden sind und sich ausserha
 Einfuhrlandes befinden. Diese Zollbehörden können auch einen anderen schriftlichen Nachweis, dass sich das Wasserfahrzeug, Luftfahrzeug oder die Ersatzteile
 ausserhalb des Einfuhrlandes befinden, anerkennen. Ist der Ausweis für die
 vorübergehende Einfuhr kein Carnet de passages en douane und ist er noch nicht
-abgelaufen, so können diese Zollbehörden seine Aushändigung verlangen, bevor bescheinigt wird, dass das Wasserfahrzeug oder Luftfahrzeug sich ausserhalb des Einfuhrlandes befindet. Bei Carnets sind die Bescheinigungen, die von den Zollbehörden der später besuchten Länder angebracht worden sind, für den Nachweis
+abgelaufen, so können diese Zollbehörden seine Aushändigung verlangen, bevor
+bescheinigt wird, dass das Wasserfahrzeug oder Luftfahrzeug sich ausserhalb des
+Einfuhrlandes befindet. Bei Carnets sind die Bescheinigungen, die von den Zollbehörden der später besuchten Länder angebracht worden sind, für den Nachweis
 der Wiederausfuhr der Wasserfahrzeuge, Luftfahrzeuge oder Ersatzteile zu berücksichtigen.
 
-2 Bei Vernichtung, Verlust oder Diebstahl von Ausweisen für die vorübergehende
+9
 
+0.631.251.7
+
+Zollordnung im allgemeinen
+
+2 Bei Vernichtung, Verlust oder Diebstahl von Ausweisen für die vorübergehende
 Einfuhr, die nicht ordnungsgemäss erledigt worden sind, sich aber auf wieder ausgeführte Wasserfahrzeuge, Luftfahrzeuge oder Ersatzteile beziehen, anerkennen die
 Zollbehörden des Einfuhrlandes als Nachweis der Wiederausfuhr eine Bescheinigung nach dem Vordruck der Anlage 5 zu diesem Abkommen, die von einer amtlichen Stelle (Konsul, Zollstelle, Polizei, Bürgermeister, Gerichtsbeamter u. dgl.)
 ausgestellt und in der bescheinigt ist, dass das betreffende Wasserfahrzeug, Luftfahrzeug oder die betreffenden Ersatzteile dieser Stelle vorgeführt worden sind und
@@ -422,12 +435,6 @@ dieses Ausweises macht das vernichtete, verloren gegangene oder gestohlene Carne
 ungültig. Wird für die Wiederausfuhr des Wasserfahrzeuges, Luftfahrzeuges oder
 der Ersatzteile anstelle des Ersatzausweises eine Ausfuhrbewilligung oder ein ähnliches Papier ausgestellt, so gilt die Ausgangsbescheinigung auf dieser Bewilligung
 oder auf diesem Papier als genügender Nachweis der Wiederausfuhr.
-9
-
-0.631.251.7
-
-Zollordnung im allgemeinen
-
 4 Wird ein Wasserfahrzeug oder ein Luftfahrzeug nach der Wiederausfuhr aus dem
 
 Einfuhrland gestohlen und ist weder die Wiederausfuhr ordnungsgemäss auf dem
@@ -442,6 +449,14 @@ Die Zollbehörden sind nicht berechtigt, vom haftenden Verband die Eingangsabgab
 zu verlangen, wenn die Nichterledigung der Ausweise für die vorübergehende
 Einfuhr diesem Verband nicht innerhalb eines Jahres vom Tage des Ablaufes der
 Gültigkeitsdauer dieser Ausweise an mitgeteilt worden ist.
+
+10
+
+Vorübergehende Einfuhr von Wasserfahrzeugen
+und Luftfahrzeugen zum eigenen Gebrauch
+
+0.631.251.7
+
 Art. 27
 1 Die haftenden Verbände können innerhalb eines Jahres vom Tage der Mitteilung
 
@@ -462,14 +477,6 @@ werden, wenn die in diesem Artikel festgelegten Bedingungen erfüllt sind.
 
 haftenden Verband verlangte Betrag nicht höher sein als die Summe der für die nicht
 wiederausgeführten Wasserfahrzeuge, Luftfahrzeuge oder Ersatzteile zu entrichtenden Eingangsabgaben zuzüglich etwaiger Zinsen.
-
-10
-
-Vorübergehende Einfuhr von Wasserfahrzeugen
-und Luftfahrzeugen zum eigenen Gebrauch
-
-0.631.251.7
-
 Art. 28
 Das Recht der Vertragsparteien, im Falle des Schmuggels, einer anderen Zuwiderhandlung oder eines Missbrauches gegen die Inhaber oder Benützer der Ausweise
 für die vorübergehende Einfuhr die erforderlichen Massnahmen zur Einbringung der
@@ -481,9 +488,16 @@ Verschiedene Bestimmungen
 Art. 29
 Die Vertragsparteien werden sich bemühen, keine Zollformalitäten einzuführen, die
 die Entwicklung des internationalen Reiseverkehrs behindern könnten.
+
 Art. 30
 Jede Verletzung dieses Abkommens, jede Unterschiebung, falsche Deklaration oder
-Handlung, die bewirkt, dass eine Person oder ein Gegenstand einen ungerechtfertigten Vorteil aus der Einfuhrregelung dieses Abkommens erlangt, macht den Schuldigen nach den Rechtsvorschriften des Landes, in dem die Zuwiderhandlung begangen
+Handlung, die bewirkt, dass eine Person oder ein Gegenstand einen ungerechtfertig11
+
+0.631.251.7
+
+Zollordnung im allgemeinen
+
+ten Vorteil aus der Einfuhrregelung dieses Abkommens erlangt, macht den Schuldigen nach den Rechtsvorschriften des Landes, in dem die Zuwiderhandlung begangen
 worden ist, strafbar.
 Art. 31
 Die Bestimmungen dieses Abkommens schliessen nicht aus, dass Vertragsparteien,
@@ -496,12 +510,6 @@ und Luftfahrzeugen Verbote oder Beschränkungen anzuwenden, die aus anderen als
 wirtschaftlichen Gründen erlassen worden sind, beispielsweise aus Gründen der
 öffentlichen Sittlichkeit, der öffentlichen Sicherheit, der öffentlichen Gesundheit
 oder Hygiene.
-
-11
-
-0.631.251.7
-
-Zollordnung im allgemeinen
 
 Kapitel IX
 Schlussbestimmungen
@@ -532,9 +540,18 @@ werden.
 3 Das Abkommen liegt bis einschliesslich 31. August 1956 zur Unterzeichnung auf.
 
 Nach diesem Tage steht es zum Beitritt offen.
+
 4 Die Ratifikation oder der Beitritt erfolgt durch Hinterlegung einer Urkunde beim
 
 Generalsekretär der Vereinten Nationen.
+
+12
+
+Vorübergehende Einfuhr von Wasserfahrzeugen
+und Luftfahrzeugen zum eigenen Gebrauch
+
+0.631.251.7
+
 Art. 34
 1 Dieses Abkommen tritt am neunzigsten Tage in Kraft, nachdem fünf der in Arti-
 
@@ -547,29 +564,22 @@ Art. 35
 1 Jede Vertragspartei kann dieses Abkommen durch Notifizierung an den General-
 
 sekretär der Vereinten Nationen kündigen.
+
 2 Die Kündigung wird fünfzehn Monate nach Eingang der Notifizierung beim Gene-
 
 ralsekretär wirksam.
+
 3 Die Gültigkeitsdauer der Ausweise für die vorübergehende Einfuhr, die vor dem
 
 Tage, an dem die Kündigung wirksam wird, ausgegeben worden sind, wird durch
 die Kündigung nicht berührt; ebenso bleibt die Haftung der Verbände bestehen. Die
 nach Artikel 21 gewährten Verlängerungen bleiben ebenfalls gültig.
-
-12
-
-Vorübergehende Einfuhr von Wasserfahrzeugen
-und Luftfahrzeugen zum eigenen Gebrauch
-
-0.631.251.7
-
 Art. 36
 Dieses Abkommen tritt ausser Kraft, wenn zu irgendeinem Zeitpunkt nach seinem
 Inkrafttreten die Zahl der Vertragsparteien während zwölf aufeinanderfolgender
 Monate weniger als fünf beträgt.
 Art. 37
 1 Jedes Land kann, wenn es dieses Abkommen ohne Vorbehalt der Ratifikation
-
 unterzeichnet oder bei Hinterlegung seiner Ratifikations- oder Beitrittsurkunde oder
 zu jedem späteren Zeitpunkt, durch Notifizierung dem Generalsekretär der Vereinten Nationen erklären, dass dieses Abkommen für alle oder für einzelne der Gebiete
 gilt, deren internationale Beziehungen es wahrnimmt. Das Abkommen wird für das
@@ -585,6 +595,12 @@ Art. 38
 
 die Auslegung oder Anwendung dieses Abkommens wird, soweit möglich, durch
 Verhandlungen zwischen den beteiligten Parteien beigelegt.
+13
+
+0.631.251.7
+
+Zollordnung im allgemeinen
+
 2 Jede Meinungsverschiedenheit, die nicht durch Verhandlungen beigelegt werden
 
 kann, wird einem Schiedsspruch unterworfen, wenn eine der am Streitfall beteiligten
@@ -595,21 +611,17 @@ beteiligten Parteien binnen drei Monaten nach dem Antrag auf schiedsgerichtliche
 Entscheidung über die Wahl eines Schiedsrichters oder der Schiedsrichter nicht
 einigen, so kann jede dieser Parteien den Generalsekretär der Vereinten Nationen
 ersuchen, einen einzigen Schiedsrichter zu ernennen, dem der Streitfall zur Entscheidung übertragen wird.
-3 Die Entscheidung des oder der nach Absatz 2 ernannten Schiedsrichter ist für die
-beteiligten Vertragsparteien bindend.
 
+3 Die Entscheidung des oder der nach Absatz 2 ernannten Schiedsrichter ist für die
+
+beteiligten Vertragsparteien bindend.
 Art. 39
+
 1 Jede Vertragspartei kann bei Unterzeichnung, bei Ratifikation oder beim Beitritt zu
 
 diesem Abkommen erklären, dass sie sich durch Artikel 38 nicht als gebunden
 betrachtet. Die anderen Vertragsparteien sind gegenüber jeder Vertragspartei, die
 einen solchen Vorbehalt gemacht hat, durch Artikel 38 nicht gebunden.
-
-13
-
-0.631.251.7
-
-Zollordnung im allgemeinen
 
 2 Jede Vertragspartei, die einen Vorbehalt nach Absatz 1 gemacht hat, kann diesen
 
@@ -624,7 +636,6 @@ Konferenz zur Revision des Abkommens verlangen. Der Generalsekretär teilt diese
 Verlangen allen Vertragsparteien mit und beruft eine Revisionskonferenz ein, wenn
 binnen vier Monaten nach seiner Mitteilung mindestens ein Drittel der Vertragsparteien ihm die Zustimmung zu dem Verlangen notifiziert.
 2 Wird eine Konferenz nach Absatz 1 einberufen, so teilt der Generalsekretär dies
-
 allen Vertragsparteien mit und lädt sie ein, binnen drei Monaten die Vorschläge
 einzureichen, die nach ihrem Wunsch von der Konferenz behandelt werden sollen.
 Der Generalsekretär teilt allen Vertragsparteien die vorläufige Tagesordnung der
@@ -634,6 +645,14 @@ der Konferenz mit.
 
 in Artikel 33 Absatz 1 bezeichneten Länder sowie die Länder ein, die auf Grund des
 Artikels 33 Absatz 2 Vertragsparteien geworden sind.
+
+14
+
+Vorübergehende Einfuhr von Wasserfahrzeugen
+und Luftfahrzeugen zum eigenen Gebrauch
+
+0.631.251.7
+
 Art. 41
 1 Jede
 
@@ -652,18 +671,11 @@ gegen den Änderungsvorschlag eine Einwendung erhoben worden ist. Ist gegen den
 nicht angenommen und bleibt ohne jede Wirkung. Wird keine Einwendung erhoben,
 so tritt die Änderung drei Monate nach Ablauf der in Absatz 2 festgelegten Frist von
 sechs Monaten für alle Vertragsparteien in Kraft.
+
 4 Unabhängig von dem in den Absätzen 1, 2 und 3 vorgesehenen Änderungsverfah-
 
 ren können die Anlagen zu diesem Abkommen durch Vereinbarung zwischen den
 zuständigen Verwaltungen aller Vertragsparteien geändert werden. Der Generalsekretär setzt den Tag des Inkrafttretens des neuen Wortlautes fest, der sich aus derartigen Änderungen ergibt.
-
-14
-
-Vorübergehende Einfuhr von Wasserfahrzeugen
-und Luftfahrzeugen zum eigenen Gebrauch
-
-0.631.251.7
-
 Art. 42
 Ausser den in den Artikeln 40 und 41 vorgesehenen Mitteilungen notifiziert der
 Generalsekretär der Vereinten Nationen den in Artikel 33 Absatz 1 bezeichneten
@@ -697,6 +709,12 @@ g.
 
 das Inkrafttreten jeder Änderung nach Artikel 41.
 
+15
+
+0.631.251.7
+
+Zollordnung im allgemeinen
+
 Art. 43
 Sobald ein Land, das Vertragspartei der am 16. Juni 19496 in Genf abgeschlossenen
 Vereinbarung betreffend die vorläufige Anwendung der Entwürfe zu den internationalen Zollabkommen über den Touristenverkehr, über den Verkehr mit Nutzfahrzeugen und über den internationalen Warenverkehr auf der Strasse ist, Vertragspartei des vorliegenden Abkommens wird, trifft es die in Artikel IV der genannten
@@ -708,25 +726,19 @@ Abkommen selbst.
 Art. 45
 Nach dem 3 1. August 19 5 6 wird die Urschrift dieses Abkommens beim Generalsekretär der Vereinten Nationen hinterlegt, der allen in Artikel 33 Absätze 1 und 2
 bezeichneten Ländern beglaubigte Abschriften übersendet.
+
 Zu Urkund dessen haben die dazu gehörig Bevollmächtigten dieses Abkommen
 unterzeichnet.
-
-6
-
-[AS 1950 I 96]
-
-15
-
-0.631.251.7
-
-Zollordnung im allgemeinen
-
 Geschehen zu Genf, am achtzehnten Mai neunzehnhundertsechsundfünfzig, in einer
 einzigen Ausfertigung in englischer und französischer Sprache, wobei jeder Text in
 gleicher Weise authentisch ist.
 (Es folgen die Unterschriften)
 
+6
+
 16
+
+[AS 1950 I 96]
 
 Vorübergehende Einfuhr von Wasserfahrzeugen
 und Luftfahrzeugen zum eigenen Gebrauch
@@ -784,20 +796,23 @@ Ist der haftende Verband der Ansicht, dass der Verlängerungsantrag der
 Zollbehörde zur Genehmigung zugeleitet werden kann, so bringt er den in
 Absatz 1 erwähnten Stempelaufdruck in dem auf dem Umschlagblatt des
 Carnet dafür vorgesehenen Platz an.
-Land .....................................................
+Land ......................................................
 
-Nr. .........................................................
+Nr. ..........................................................
 
 Haftender Verband ...............................
+
+Verlängerung bewilligt bis ....................
+
 Es wird die Verlängerung der Gültigkeitsdauer für alle Länder, in denen das
 Carnet gültig ist, beantragt
 
-Verlängerung bewilligt bis ....................
+................................................................
 
 bis .........................................................
 ...............................................................
 (in Worten und Ziffern)
-.......................... , den ............. 19 ........
+.......................... , den ............. 19 .......
 
 Stempel
 des haftenden Verbandes
@@ -808,9 +823,8 @@ des haftenden Verbandes
 
 18
 
-...............................................................
-...............................................................
-...............................................................
+................................................................
+................................................................
 (in Worten und Ziffern)
 .......................... , den .............. 19 .......
 
@@ -869,42 +883,44 @@ a. für ein Luftfahrzeug
 werden, in dem der Ausweis für die vorübergehende Einfuhr hätte erledigt werden
 sollen oder von einer anderen amtlichen Stelle [Zollstelle, Polizei, Bürgermeister, Gerichtsbeamter und dergleichen] des Landes, in dem das Luftfahrzeug vorgeführt wurde.)
 ................................................................................................ (Bezeichnung des Landes)
-Die unterzeichnete Stelle ....................................................................................................
-............................................................................................................................................
-bestätigt, dass heute ....................................... 19............ . (Angabe des genauen Datums)
-ein Luftfahrzeug vorgeführt worden ist in.................................................. (Ort und Land)
-durch ................................................................................ (Name, Vorname und Adresse)
+Die unterzeichnete Stelle ......................................................................................................
+...............................................................................................................................................
+bestätigt, dass heute ....................................... 19............ (Angabe des genauen Datums)
+ein Luftfahrzeug vorgeführt worden ist in .................................................. (Ort und Land)
+durch ................................................................................. (Name, Vorname und Adresse)
 Es wurde festgestellt, dass dieses Luftfahrzeug folgende Merkmale aufweist:
-Art des Luftfahrzeuges* .....................................................................................................
-............................................................................................................................................
-Baujahr ..............................................................................................................................
-Staatszugehörigkeits- und Eintragungszeichen .................................................................
-Aussenbespannung oder Hülle: Material ........................................................................
-Farbe ............................................................................
-Rauminhalt in Kubikmetern oder .......................................................................................
-Spannweite der Tragfläche in Metern ...............................................................................
-Motor(en) (Zahl ...................................................................................)
-(Marke ...............................................................................)
-(Nummer[n] .......................................................................)
-Radioapparat (Marke und Type).........................................................................................
-Verschiedenes, insbesondere Spezialinstrumente .............................................................
-............................................................................................................................................
-............................................................................................................................................
-Diese Überprüfung erfolgte auf Grund der nachstehend angeführten Ausweise für die vorübergehende Einfuhr, die für das oben beschriebene Luftfahrzeug ausgestellt wurden ......................................
+Art des Luftfahrzeuges* .......................................................................................................
+...............................................................................................................................................
+Baujahr .................................................................................................................................
+Staatszugehörigkeits- und Eintragungszeichen ...................................................................
+Aussenbespannung oder Hülle: Material .........................................................................
+Farbe ..............................................................................
+Rauminhalt in Kubikmetern oder .........................................................................................
+Spannweite der Tragfläche in Metern .................................................................................
+Motor(en) (Zahl .................................................................................... )
+(Marke ................................................................................. )
+(Nummer[n] ........................................................................ )
+Radioapparat (Marke und Type) ..........................................................................................
+Verschiedenes, insbesondere Spezialinstrumente ...............................................................
+...............................................................................................................................................
+...............................................................................................................................................
+Diese Überprüfung erfolgte auf Grund der nachstehend angeführten Ausweise für die vorübergehende
+Einfuhr, die für das oben beschriebene Luftfahrzeug
+ausgestellt wurden ......................................................
 1. Vermerk
 Vermerk
-....................................................................................
+.....................................................................................
 je nach
 (Ausgabennummer des Carnet oder Triptyk sowie
 Sachlage
 Datum und Ort der Ausstellung; Name des ausstellenden Verbandes)
 Es wurde kein Ausweis für die vorübergehende Ein2. Vermerk
 fuhr vorgelegt.
-Ausgefertigt in ...........................................................
-am ..............................................................................
-Unterschrift(en) .........................................................
+Ausgefertigt in ............................................................
+am ...............................................................................
+Unterschrift(en) ..........................................................
 am Diensteigenschaft des (der) Unterzeichneten
-....................................................................................
+.....................................................................................
 * Angabe der Art des Luftfahrzeuges (Ballon, Luftschiff, Landflugzeug, Amphibienflugzeug, Wasserflugzeug,
 Segelflugzeug [Eindecker, Zweidecker, Dreidecker], Tragschrauber, Hubschrauber) und gegebenenfalls
 die vom Hersteller gegebene Bezeichnung.
@@ -925,44 +941,50 @@ sollen oder von einer anderen amtlichen Stelle [Zollstelle Polizei, Bürgermeist
 Gerichtsbeamter und dergleichen] des Landes, in dem das Wasserfahrzeug vorgeführt
 wurde.)
 ................................................................................................ (Bezeichnung des Landes)
-Die unterzeichnete Stelle ...................................................................................................
-............................................................................................................................................
+Die unterzeichnete Stelle .....................................................................................................
+...............................................................................................................................................
 bestätigt, dass heute ......................................... 19............ (Angabe des genauen Datums)
-ein Wasserfahrzeug vorgeführt worden ist in ............................................(Ort und Land)
-durch ............................................................................... (Name, Vorname und Adresse)
+ein Wasserfahrzeug vorgeführt worden ist in ............................................. (Ort und Land)
+durch ................................................................................ (Name, Vorname und Adresse)
 Es wurde festgestellt, dass dieses Fahrzeug folgende Merkmale aufweist:
-Art des Wasserfahrzeuges*.................................................................................................
+Art des Wasserfahrzeuges* ..................................................................................................
 eingetragen in ............................................................ unter Nr. .....................................**
 (Stadt)
 
 Schiffskörper
 
-Material ..................................................................................................
-Länge .....................................................................................................
-grösste Breite .........................................................................................
+Material ...................................................................................................
+Länge .......................................................................................................
+grösste Breite ...........................................................................................
 Motor
-Marke .....................................................................................................
-Nummer .................................................................................................
-Anzahl der Zylinder ...............................................................................
-Radioapparat (Marke und Type) ........................................................................................
-Verschiedenes ....................................................................................................................
-............................................................................................................................................
-............................................................................................................................................
-Diese Überprüfung erfolgt auf Grund der nachstehend angeführten Ausweise für die vorübergehende Einfuhr, die für das oben beschriebene Wasserfahrzeug ausgestellt wurden...................................
+Marke .......................................................................................................
+Nummer ...................................................................................................
+Anzahl der Zylinder ................................................................................
+Radioapparat (Marke und Type) .........................................................................................
+Verschiedenes ......................................................................................................................
+...............................................................................................................................................
+...............................................................................................................................................
+
 Vermerk
-1. Vermerk
-....................................................................................
 je nach
-(Ausgabennummer des Carnet oder Triptyk sowie
 Sachlage
-Datum und Ort der Ausstellung; Name des ausstellenden Verbandes)
+
+1. Vermerk
+
 2. Vermerk
+
+Diese Überprüfung erfolgt auf Grund der nachstehend angeführten Ausweise für die vorübergehende
+Einfuhr, die für das oben beschriebene Wasserfahrzeug ausgestellt wurden ........................................
+.....................................................................................
+(Ausgabennummer des Carnet oder Triptyk sowie
+Datum und Ort der Ausstellung; Name des ausstellenden Verbandes)
 Es wurde kein Ausweis für die vorübergehende Einfuhr vorgelegt.
-Ausgefertigt in ...........................................................
-am ..............................................................................
-Unterschrift(en) .........................................................
+Ausgefertigt in ............................................................
+am ...............................................................................
+Unterschrift(en) ..........................................................
 Diensteigenschaft des (der) Unterzeichneten
-....................................................................................
+.....................................................................................
+
 *
 
 Angabe der Art: Ruder- oder Paddelboot (zu Sport- oder Vergnügungszwecken) mit oder ohne Hilfsmotor;
@@ -976,15 +998,15 @@ oder Barkasse. Bei Wasserfahrzeugen mit Motor (Hilfs- oder anderem Motor) ist an
 
 Dieses Carnet kann in nachstehenden Ländern verwendet werden:
 
-das folgende Staatszugehörigkeits- und Eintragungszeichen trägt: .......................................................................................................................
+das folgende Staatszugehörigkeits- und Eintragungszeichen trägt: .....................................................................................................................
 
-Für ein* ......................................................................... eingetragen in**............................................................................................................
+Für ein* ......................................................................... eingetragen in** ..........................................................................................................
 
 (in Grossbuchstaben)
 
-Inhaber ........................................................... Gewöhnlicher Wohnort oder Geschäftssitz .................................................................................
+Inhaber ........................................................... Gewöhnlicher Wohnort oder Geschäftssitz ................................................................................
 
-Ausgestellt von .......................................................................................................................................................................................................
+Ausgestellt von ...................................................................................................................................................................................................
 
 unter der Bedingung, dass der Inhaber während dieses Zeitraumes die Zollgesetze und die anderen Zollvorschriften der besuchten Länder
 beachtet.
@@ -1002,7 +1024,7 @@ Seite 1
 
 0.631.251.7
 
-Gültig für ein Jahr, das ist bis ........................................................................................................................................................ einschliesslich,
+Gültig für ein Jahr, das ist bis ...................................................................................................................................................... einschliesslich,
 
 Nr.
 
@@ -1014,49 +1036,53 @@ Carnet de passages en douane für Luftfahrzeuge
 
 Zollordnung im allgemeinen
 
+Unterschrift des Inhabers:
+
+Unterschrift des Generalsekretärs
+der internationalen Organisation:
+
+Anlage 1 – Seite 2
+
+0.631.251.7
+
+Unterschrift des Vertreters des Verbandes,
+der das Carnet ausgestellt hat:
+
+unter der Bedingung, dass der Inhaber das Luftfahrzeug innerhalb der Gültigkeitsdauer wiederausführt und die
+Zollgesetze und die anderen Zollvorschriften über die vorübergehende Einfuhr von Luftfahrzeugen der besuchten Länder
+beachtet. Hiefür haftet in jedem Land, für das das Carnet gilt, der ermächtigte Verband, der der unterzeichneten
+internationalen Organisation angeschlossen ist. Bei Ablauf der Gültigkeitsdauer ist das Carnet dem ausstellenden Verband
+zurückzugeben.
+
 * Siehe Fussnote (*) auf der Vorderseite des Umschlagblattes.
 
 23
 
 Verlängerung der Gültigkeitsdauer
 
-Anlage 1 – Seite 2
-
-0.631.251.7
-
 Ausgestellt in ...................................................................., am ......................................................... 19................,
-unter der Bedingung, dass der Inhaber das Luftfahrzeug innerhalb der Gültigkeitsdauer wiederausführt und die
-Zollgesetze und die anderen Zollvorschriften über die vorübergehende Einfuhr von Luftfahrzeugen der besuchten Länder
-beachtet. Hiefür haftet in jedem Land, für das das Carnet gilt, der ermächtigte Verband, der der unterzeichneten
-internationalen Organisation angeschlossen ist. Bei Ablauf der Gültigkeitsdauer ist das Carnet dem ausstellenden Verband
-zurückzugeben.
-Unterschrift des Inhabers:
-Unterschrift des Generalsekretärs
-Unterschrift des Vertreters des Verbandes,
-der internationalen Organisation:
-der das Carnet ausgestellt hat:
 
-7 Art des Luftfahrzeuges* .........................................................................
-8 Baujahr ...................................................................................................
-9 Staatszugehörigkeits- und Eintragungszeichen ......................................
-10 Wert des Luftfahrzeuges ........................................................................
-11 Leergewicht des Luftfahrzeuges ............................................................
+7 Art des Luftfahrzeuges* ..........................................................................
+8 Baujahr ....................................................................................................
+9 Staatszugehörigkeits- und Eintragungszeichen .......................................
+10 Wert des Luftfahrzeuges .........................................................................
+11 Leergewicht des Luftfahrzeuges .............................................................
 12 Aussenbespannung oder Hülle:
-Material ..................................................................................................
-13 Farbe .......................................................................................................
+Material ...................................................................................................
+13 Farbe.........................................................................................................
 14 Rauminhalt in Kubikmetern oder
 15 Spannweite der Tragflächen in Metern ..................................................
-16 Motor(en) (Zahl ........................................................)
+16 Motor(en) (Zahl ........................................................ )
 17
-(Marke .....................................................)
+(Marke ..................................................... )
 18
-(Nummer[n] .............................................)
-19 Radioapparat (Marke und Typ) .............................................................
-................................................................................................................
+(Nummer[n] ............................................. )
+19 Radioapparat (Marke und Typ) ..............................................................
+..................................................................................................................
 20 Verschiedenes, insbesondere Spezialinstrumente ..................................
-................................................................................................................
-21 ................................................................................................................
-22 ................................................................................................................
+..................................................................................................................
+21 ..................................................................................................................
+22 ..................................................................................................................
 
 Beschreibung des Luftfahrzeuges
 
@@ -1086,7 +1112,7 @@ des Zollamtes
 
 1
 
-_______________________________________________
+________________________________________________
 
 8 Unterschrift des Zollbeamten
 
@@ -1137,7 +1163,7 @@ des Zollamtes
 4 Ausgestellt von ................................................................
 5 Inhaber .............................................................................
 6 Gewöhnlicher Wohnort ....................................................
-7 Art des Luftfahrzeuges*....................................................
+7 Art des Luftfahrzeuges* ....................................................
 8 Baujahr ............................................................................
 9 Staatszugehörigkeits- und Eintragungszeichen ...............
 10 Wert des Luftfahrzeuges ..................................................
@@ -1146,9 +1172,9 @@ des Zollamtes
 13 Farbe .................................................................................
 14 Rauminhalt in Kubikmetern oder .....................................
 15 Spannweite der Tragflächen in Metern ...........................
-16 Motor(en) (Zahl...............................................)
-17 Motor(en) (Marke ...........................................)
-18 Motor(en) (Nummer(n) ...................................)
+16 Motor(en) (Zahl............................................... )
+17 Motor(en) (Marke ........................................... )
+18 Motor(en) (Nummer(n) ................................. )
 19 Radioapparat (Marke und Typ) ........................................
 20 Verschiedenes, insbesondere Spezialinstrumente
 21 ...........................................................................................
@@ -1173,19 +1199,19 @@ eingetragen wurde.
 9 Staatszugehörigkeits- und Eintragungszeichen ...............
 10 Wert des Luftfahrzeuges ...................................................
 11 Leergewicht des Luftfahrzeuges ......................................
-12 Aussenbespannung oder Hülle: Material .........................
+12 Aussenbespannung oder Hülle: Material ..........................
 13 Farbe .................................................................................
 14 Rauminhalt in Kubikmetern oder .....................................
 15 Spannweite der Tragflächen in Metern ...........................
 16 Motor(en) (Zahl .............................................. )
 17 Motor(en) (Marke ........................................... )
-18 Motor(en) (Nummer(n) .................................. )
+18 Motor(en) (Nummer(n)................................... )
 19 Radioapparat (Marke und Typ) ........................................
 20 Verschiedenes, insbesondere Spezialinstrumente
 21 ...........................................................................................
 22 ...........................................................................................
 23 Die Rückkehr nach (Name des Landes) ...........................
-24 ist erfolgt am .....................................................................
+24 ist erfolgt am ....................................................................
 25 über das Zollamt ...............................................................
 26 bei dem dieser Abschnitt unter Nr. ..................................
 eingetragen wurde.
@@ -1210,7 +1236,7 @@ Erklärung bei der Ausfuhr des Luftfahrzeuges
 Ich, der Unterzeichnete, .....................................................
 wohnhaft in (Anschrift) .....................................................
 verpflichte mich, der zuständigen Zollbehörde bei der
-Rückkehr des auf der Rückseite beschriebenen Luftfahrzeuges nach*.......................................................................
+Rückkehr des auf der Rückseite beschriebenen Luftfahrzeuges nach* .......................................................................
 alle Änderungen, Ergänzungen oder Instandsetzungen
 (ausser den laufenden Instandhaltungsarbeiten) anzuzeigen, die im Ausland an dem Luftfahrzeug vorgenommen
 worden sind. Ich verpflichte mich, das Luftfahrzeug beim
@@ -1224,8 +1250,9 @@ Abflug aus dem Heimatland)
 
 (Hier kann die bei der Ausfuhr abgegebene Erklärung eingefügt werden.)
 
-Unterschrift des Inhabers ..................................................
-______________________________________________
+Unterschrift
+des Inhabers ..................................................
+_____________________________________________
 
 Datum ................................................................................
 
@@ -1240,7 +1267,7 @@ Kursivschrift gedruckten Worte.
 ............................................................................................
 ............................................................................................
 ............................................................................................
-______________________________________________
+_____________________________________________
 
 Datum ................................................................................
 
@@ -1290,7 +1317,7 @@ des Zollamtes
 
 2
 
-_______________________________________________
+________________________________________________
 
 8 Unterschrift des Zollbeamten
 
@@ -1343,7 +1370,7 @@ des Zollamtes
 4 Ausgestellt von ................................................................
 5 Inhaber .............................................................................
 6 Gewöhnlicher Wohnort ....................................................
-7 Art des Luftfahrzeuges*....................................................
+7 Art des Luftfahrzeuges* ....................................................
 8 Baujahr ............................................................................
 9 Staatszugehörigkeits- und Eintragungszeichen ...............
 10 Wert des Luftfahrzeuges ..................................................
@@ -1352,9 +1379,9 @@ des Zollamtes
 13 Farbe .................................................................................
 14 Rauminhalt in Kubikmetern oder .....................................
 15 Spannweite der Tragflächen in Metern ...........................
-16 Motor(en) (Zahl...............................................)
-17 Motor(en) (Marke ...........................................)
-18 Motor(en) (Nummer(n) ...................................)
+16 Motor(en) (Zahl............................................... )
+17 Motor(en) (Marke ........................................... )
+18 Motor(en) (Nummer(n) ................................... )
 19 Radioapparat (Marke und Typ) ........................................
 20 Verschiedenes, insbesondere Spezialinstrumente
 21 ...........................................................................................
@@ -1379,13 +1406,13 @@ eingetragen wurde.
 9 Staatszugehörigkeits- und Eintragungszeichen ...............
 10 Wert des Luftfahrzeuges ...................................................
 11 Leergewicht des Luftfahrzeuges ......................................
-12 Aussenbespannung oder Hülle: Material .........................
+12 Aussenbespannung oder Hülle: Material ..........................
 13 Farbe .................................................................................
 14 Rauminhalt in Kubikmetern oder .....................................
 15 Spannweite der Tragflächen in Metern ...........................
 16 Motor(en) (Zahl .............................................. )
 17 Motor(en) (Marke ........................................... )
-18 Motor(en) (Nummer(n) .................................. )
+18 Motor(en) (Nummer(n)................................... )
 19 Radioapparat (Marke und Typ) ........................................
 20 Verschiedenes, insbesondere Spezialinstrumente
 21 ...........................................................................................
@@ -1437,13 +1464,13 @@ Dieses Carnet kann in nachstehenden Ländern verwendet werden:
 
 (Land)
 
-Für ein in ............................................................................................................... unter Nr. ............................ * eingetragenes Wasserfahrzeug.
+Für ein in ............................................................................................................... unter Nr. ........................... * eingetragenes Wasserfahrzeug.
 
 (in Grossbuchstaben))
 
-Inhaber ........................................................... Gewöhnlicher Wohnort oder Geschäftssitz .................................................................................
+Inhaber ........................................................... Gewöhnlicher Wohnort oder Geschäftssitz ................................................................................
 
-Ausgestellt von .......................................................................................................................................................................................................
+Ausgestellt von ...................................................................................................................................................................................................
 
 unter der Bedingung, dass der Inhaber während dieses Zeitraumes die Zollgesetze und die anderen Zollvorschriften der besuchten Länder
 beachtet.
@@ -1459,7 +1486,7 @@ Seite 1
 
 0.631.251.7
 
-Gültig für ein Jahr, das ist bis ....................................................................................................................................................... einschliesslich,
+Gültig für ein Jahr, das ist bis ..................................................................................................................................................... einschliesslich,
 
 Nr.
 
@@ -1494,32 +1521,33 @@ mit Benzin- oder Dieselmotor angetrieben werden.
 
 Unterschrift des Inhabers:
 
-Ausgestellt in ...................................................................., am ......................................................... 19................,
 unter der Bedingung, dass der Inhaber das Wasserfahrzeug innerhalb der Gültigkeitsdauer wiederausführt, und die Zollgesetze und die anderen Zollvorschriften über die vorübergehende Einfuhr von Wasserfahrzeugen der besuchten Länder beachtet. Hiefür haftet in jedem Land, für das das Carnet gilt, der ermächtigte Verband, der der unterzeichneten internationalen Organisation angeschlossen ist. Bei Ablauf der Gültigkeitsdauer ist das Carnet dem ausstellenden
 Verband zurückzugeben.
 
+Ausgestellt in ...................................................................., am ......................................................... 19................,
+
 9 Schiffskörper
-Material .....................................................................
+Material ......................................................................
 10
-Länge .........................................................................
+Länge ..........................................................................
 11
-grösste Breite .............................................................
+grösste Breite ..............................................................
 12 Motor
-Marke .........................................................................
+Marke ..........................................................................
 13
-Nummer .....................................................................
+Nummer ......................................................................
 14
 Anzahl der Zylinder
-15 Radioapparat (Marke und Typ) .............................................................
-16 Verschiedenes ........................................................................................
-17 ................................................................................................................
-18 ................................................................................................................
-19 Leergewicht des Wasserfahrzeuges in kg ..............................................
-22 Wert des Wasserfahrzeuges ...................................................................
+15 Radioapparat (Marke und Typ) ..............................................................
+16 Verschiedenes .........................................................................................
+17 ..................................................................................................................
+18 ..................................................................................................................
+19 Leergewicht des Wasserfahrzeuges in kg ...............................................
+22 Wert des Wasserfahrzeuges ....................................................................
 
 (Stadt)
 
-7 Art des Wasserfahrzeuges*.....................................................................
+7 Art des Wasserfahrzeuges*......................................................................
 8 Eingetragen in ................................... unter Nr. .................................**
 
 Beschreibung des Wasserfahrzeuges
@@ -1546,7 +1574,7 @@ des Zollamtes
 
 9 Die Rückkehr nach (Name des Landes) ...........................
 
-_______________________________________________
+________________________________________________
 
 8 Unterschrift des Zollbeamten
 
@@ -1589,10 +1617,12 @@ des Zollamtes
 
 24
 
-24
-
 Stempel
 des Zollamtes
+
+24
+
+1 Eingangsabschnitt
 
 2 Das Carnet Nr.
 3 Gültig bis ..........................................................................
@@ -1600,7 +1630,7 @@ des Zollamtes
 5 Inhaber (in Grossbuchstaben) ..........................................
 6 Gewöhnlicher Wohnort (in Grossbuchstaben)..................
 ...........................................................................................
-7 Art des Wasserfahrzeuges*...............................................
+7 Art des Wasserfahrzeuges* ...............................................
 8 Eingetragen in ............................ unter Nr. .................. **
 9 Schiffskörper Material ...................................................
 10
@@ -1623,8 +1653,6 @@ Anzahl Zylinder ......................................
 22 über das Zollamt ...............................................................
 23 Abschnitt eingetragen unter Nr. .......................................
 
-1 Eingangsabschnitt
-
 1
 
 Anlage 2 – Seite 3
@@ -1636,9 +1664,9 @@ Anlage 2 – Seite 3
 4 Ausgestellt von ................................................................
 5 Inhaber (in Grossbuchstaben) ...........................................
 6 Gewöhnlicher Wohnort (in Grossbuchstaben) ..................
-...........................................................................................
+.........................................................................................
 7 Art des Wasserfahrzeuges* ...............................................
-8 Eingetragen in ............................ unter Nr. ..................**
+8 Eingetragen in ............................ unter Nr. .................. **
 9 Schiffskörper Material ...................................................
 10
 Länge .......................................................
@@ -1647,7 +1675,7 @@ grösste Breite ...........................................
 12 Motor
 Marke ......................................................
 13
-Nummer ..................................................
+Nummer ...................................................
 14
 Anzahl Zylinder ......................................
 15 Radioapparat (Marke und Typ) ........................................
@@ -1707,9 +1735,9 @@ _______________________________________
 
 Garanti par ..............................................................................
 Délivré par ..............................................................................
-Titulaire ........................................................... ) (en lettres
-Résidence normale .......................................... ) majuscules)
-Genre d’embarcation*.............................................................
+Titulaire ............................................................) (en lettres
+Résidence normale ...........................................) majuscules)
+Genre d’embarcation* .............................................................
 Immatriculée à .............................................................. sous
 (Ville)
 (Pays)
@@ -1747,9 +1775,9 @@ _________________________________________
 
 Garanti par ..............................................................................
 Délivré par ..............................................................................
-Titulaire ........................................................... ) (en lettres
-Résidence normale .......................................... ) majuscules)
-Genre d’embarcation*.............................................................
+Titulaire ............................................................) (en lettres
+Résidence normale ...........................................) majuscules)
+Genre d’embarcation* .............................................................
 Immatriculée à .............................................................. sous
 (Ville)
 (Pays)
@@ -1802,7 +1830,7 @@ par le bureau de ...............................................................
 Signature de l’agent de la douane:
 Ne pas omettre de remplir de la même façon la partie
 correspondante des volets nos 1 et 2.
-__________________________________________________
+___________________________________________________
 
 Timbre
 du bureau
@@ -1848,8 +1876,8 @@ ________________________________________
 
 Garanti par ..............................................................................
 Délivré par ..............................................................................
-Titulaire ............................................................) (en lettres
-Résidence normale ...........................................) majuscules)
+Titulaire ............................................................ ) (en lettres
+Résidence normale ........................................... ) majuscules)
 Genre d’embarcation*..............................................................
 Immatriculée à .............................................................. sous
 (Ville)
@@ -1885,7 +1913,7 @@ Signature du titulaire .........................................................
 Signature du sécretaire
 de l’association garante ..........................................................
 
-......................................................, le ...................... 19..........
+......................................................, le ...................... 19 ..........
 
 Cette embarcation est admise à l’importation, à charge pour
 le titulaire de la réexporter au plus tard à la date mentionnée
@@ -1936,7 +1964,7 @@ par le bureau de ...............................................................
 Signature de l’agent de la douane:
 Ne pas omettrer de remplir de la même façon la partie
 correspondante des volets nos 1 et 3.
-_________________________________________________
+__________________________________________________
 
 Timbre
 du bureau
@@ -1956,17 +1984,16 @@ Unterzeichnungsprotokoll
 Bei Unterzeichnung des Abkommens, das das Datum des heutigen Tages trägt,
 geben die gehörig Bevollmächtigten folgende Erklärungen ab:
 1 Wenn eine Vertragspartei die Ausstellung von Carnets de passages en douane für
+
 gewisse gewerbliche Luftfahrzeuge für unerlässlich hält, so gilt dieses Abkommen
 entsprechend.
-2 Dieses Abkommen legt Mindesterleichterungen fest. Die Vertragsparteien beab-
 
-sichtigen nicht, weitergehende Erleichterungen zu beschränken, die einige von ihnen
+2 Dieses Abkommen legt Mindesterleichterungen fest. Die Vertragsparteien beabsichtigen nicht, weitergehende Erleichterungen zu beschränken, die einige von ihnen
 bei der vorübergehenden Einfuhr von Wasserfahrzeugen und Luftfahrzeugen gegenwärtig oder künftig gewähren.
 3 Die
 
 Vertragsparteien behalten sich das Recht vor, die gleichen Vorteile auch
 Personen zu gewähren, die ihren gewöhnlichen Wohnort im Gebiet einer Nichtvertragspartei haben.
-
 4 Die Vertragsparteien anerkennen, dass es für die zufrieden stellende Anwendung
 
 dieses Abkommens erforderlich ist, den ermächtigten Verbänden Erleichterungen zu
@@ -2000,7 +2027,7 @@ gleicher Weise authentisch ist.
 Vorübergehende Einfuhr von Wasserfahrzeugen
 und Luftfahrzeugen zum eigenen Gebrauch
 
-Geltungsbereich des Abkommens am 3. Mai 2004
+Geltungsbereich am 21. September 20107
 Vertragsstaaten
 
 Ratifikation
@@ -2024,15 +2051,16 @@ Kroatien
 Luxemburg
 Malta
 Mauritius
-Niederlande
-Arubab
+Montenegro
+Niederlandeb
+Arubac
 Niederländische Antillen
 Österreich
 Portugal
 Salomoninseln
 Schweden
 Schweiz*
-Serbien und Montenegro
+Serbien
 Sierra Leone
 Slowenien
 Spanien*
@@ -2044,7 +2072,6 @@ Gibraltar
 Guernsey
 Insel Man
 Jersey
-Montserrat
 
 31. Oktober
 18. Februar
@@ -2072,6 +2099,7 @@ Montserrat
 13. Oktober
 3. Mai
 18. Juli
+23. Oktober
 27. Juli
 27. Juli
 27. Juli
@@ -2092,7 +2120,6 @@ Montserrat
 3. Oktober
 3. Oktober
 3. Oktober
-13. Mai
 
 1997
 1961
@@ -2108,6 +2135,7 @@ Montserrat
 1964
 1966 N
 1969 N
+2006 N
 1960
 1960 B
 1960 B
@@ -2128,7 +2156,6 @@ Montserrat
 1958 B
 1958 B
 1958 B
-1959 B
 
 1. Juli
 21. Januar
@@ -2144,6 +2171,7 @@ Montserrat
 11. Januar
 21. September
 12. März
+3. Juni
 25. Oktober
 25. Oktober
 25. Oktober
@@ -2164,7 +2192,6 @@ Montserrat
 1. Januar
 1. Januar
 1. Januar
-11. August
 
 1997
 1962
@@ -2180,6 +2207,7 @@ Montserrat
 1965
 1964
 1968
+2006
 1960
 1960
 1960
@@ -2200,11 +2228,16 @@ Montserrat
 1959
 1959
 1959
-1959
+
+7
 
 39
 
-In-Kraft-Treten
+Inkrafttreten
+
+AS 1960 1087, 1975 470, 1983 151, 2004 3671 und 2010 4133.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.631.251.7
 
@@ -2216,12 +2249,19 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Montserrat
+13. Mai
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
 13. Mai
+*
+a
 
-In-Kraft-Treten
+b
+c
+
+Inkrafttreten
 
 1959 B
 
@@ -2229,29 +2269,32 @@ In-Kraft-Treten
 
 1959
 
-*
+1959 B
+
+11. August
+
+1959
 
 Vorbehalte und Erklärungen siehe hiernach.
-Vom 10. August 1960 bis zum 30. Juni 1997 war das Abkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997
-bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
-Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli
-1997 auch in der SAR Hongkong anwendbar.
-b Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
-die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft
-nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande.
-
-a
+Vom 10. August 1960 bis zum 30. Juni 1997 war das Abkommen auf Grund einer
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Für das Königreich in Europa.
+Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen
+war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung
+betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs
+der Niederlande.
 
 Vorbehalte und Erklärungen
 Algerien
 Algerien betrachtet sich durch die Bestimmungen über das obligatorische Schiedsverfahren in Artikel 38 des Abkommens nicht als gebunden.
 Schweiz
 Das Abkommen erstreckt sich auch auf das Fürstentum Liechtenstein, solange dieses
-durch einen Zollanschlussvertrag7 mit der Schweiz verbunden ist.
+durch einen Zollanschlussvertrag8 mit der Schweiz verbunden ist.
 Spanien
 Spanien betrachtet sich durch Artikel 38 des Abkommens nicht als gebunden.
 
-7
+8
 
 40
 
